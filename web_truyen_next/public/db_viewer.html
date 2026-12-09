@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thiết Kế Cơ Sở Dữ Liệu - TruyenOffline</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="db_data.js"></script>
+  <style>
+    body { background-color: #0f172a; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; }
+    .card { background-color: #1e293b; border: 1px solid #334155; }
+    .badge-sql { background: rgba(59, 130, 246, 0.2); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+    .table-erd { border-collapse: separate; border-spacing: 0; width: 100%; border-radius: 8px; overflow: hidden; }
+  </style>
+</head>
+<body class="p-4 md:p-8 max-w-7xl mx-auto">
+
+  <!-- Header -->
+  <header class="flex flex-col md:flex-row justify-between items-start md:items-center pb-6 border-b border-slate-700 gap-4">
+    <div>
+      <div class="flex items-center gap-3">
+        <span class="p-2.5 bg-blue-600 rounded-lg text-white shadow-lg shadow-blue-500/30">
+          <i class="fa-solid fa-database text-xl"></i>
+        </span>
+        <div>
+          <h1 class="text-2xl font-bold text-white tracking-tight">Thiết Kế Cơ Sở Dữ Liệu Truyện</h1>
+          <p class="text-sm text-slate-400">Kiến trúc: SQLite 3NF Chuẩn Hóa + Hỗ trợ Serverless Turso (Vercel) & J2 Prime (RAM 1.5GB)</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="index.html" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-medium rounded-lg transition border border-slate-700 flex items-center gap-2">
+        <i class="fa-solid fa-book-open"></i> Về Web Truyện
+      </a>
+      <span class="px-3 py-1.5 badge-sql text-xs font-semibold rounded-full flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> DB Chuẩn: SQLite / LibSQL
+      </span>
+    </div>
+  </header>
+
+  <!-- Đánh giá so sánh: SQL vs NoSQL -->
+  <section class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="card p-5 rounded-xl border-l-4 border-l-blue-500">
+      <div class="flex items-center gap-2 text-blue-400 font-bold mb-2">
+        <i class="fa-solid fa-circle-check text-lg"></i>
+        <h3>LỰA CHỌN: SQL (SQLite / Turso LibSQL)</h3>
+      </div>
+      <ul class="text-sm text-slate-300 space-y-2 list-disc list-inside">
+        <li><strong>Samsung J2 Prime (Android 6.0):</strong> Tích hợp native sẵn trong Android, footprint RAM chỉ < 2MB, không gây crash Out-Of-Memory (OOM).</li>
+        <li><strong>Triển khai Vercel:</strong> Chạy mượt mà 100% qua Turso (LibSQL Serverless), free-tier 9GB, latency < 15ms.</li>
+        <li><strong>Độ mượt khi phình to:</strong> B-Tree Indexing đọc từng chương/byte-offset tức thì, không nạp toàn bộ truyện vào bộ nhớ.</li>
+      </ul>
+    </div>
+
+    <div class="card p-5 rounded-xl border-l-4 border-l-amber-500">
+      <div class="flex items-center gap-2 text-amber-400 font-bold mb-2">
+        <i class="fa-solid fa-triangle-exclamation text-lg"></i>
+        <h3>LÝ DO KHÔNG DÙNG: NoSQL (MongoDB / JSON Heap)</h3>
+      </div>
+      <ul class="text-sm text-slate-300 space-y-2 list-disc list-inside">
+        <li><strong>Tràn RAM thiết bị yếu:</strong> Lưu Document dạng JSON lồng hàng nghìn chương sẽ làm máy J2 Prime tràn RAM (1.5GB) khi parse file.</li>
+        <li><strong>Dữ liệu phình to:</strong> Không tối ưu cho việc nhảy trang ngẫu nhiên (seek random) trong các bộ truyện > 3.000 chương.</li>
+        <li><strong>Chi phí Serverless:</strong> NoSQL cloud (như Mongo Atlas) trên serverless tốn chi phí và latency kết nối cao hơn LibSQL edge.</li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <!-- Đánh Giá Tương Thích Vercel & Đề Xuất Cải Thiện -->
+  <section class="mt-8 card p-6 rounded-xl border border-amber-500/30 bg-slate-900/90">
+    <div class="flex items-center justify-between border-b border-slate-700 pb-3 mb-4">
+      <div class="flex items-center gap-2 text-amber-400 font-bold text-lg">
+        <i class="fa-solid fa-cloud-arrow-up"></i>
+        <h2>ĐÁNH GIÁ TƯƠNG THÍCH VERCEL SERVERLESS (TURSO / LIBSQL)</h2>
+      </div>
+      <span class="px-3 py-1 text-xs font-semibold rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40">
+        Cần 4 điểm cải thiện cốt lõi
+      </span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+      <!-- Điểm nghẽn 1 -->
+      <div class="p-4 rounded-lg bg-red-950/30 border border-red-500/40">
+        <div class="font-bold text-red-400 flex items-center gap-2 mb-1">
+          <i class="fa-solid fa-triangle-exclamation"></i> 1. Tử huyệt byte_offset & folder_path
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          <span class="text-red-300 font-semibold">Vấn đề:</span> Trên Vercel là môi trường Stateless/Serverless (không có ổ cứng vật lý lưu file .txt). <code>byte_offset</code> và <code>folder_path</code> chỉ chạy được trên app offline Android, không thể đọc trên web Vercel.<br>
+          <span class="text-emerald-400 font-semibold">Giải pháp:</span> Thêm bảng <code>chapter_contents(chapter_id, content TEXT)</code> hoặc lưu file chương trên Cloudflare R2 / S3 miễn phí (CDN) và lưu <code>content_url</code> vào DB.
+        </p>
+      </div>
+
+      <!-- Điểm nghẽn 2 -->
+      <div class="p-4 rounded-lg bg-amber-950/30 border border-amber-500/40">
+        <div class="font-bold text-amber-400 flex items-center gap-2 mb-1">
+          <i class="fa-solid fa-bolt"></i> 2. Thiếu Composite Index (story_id, chapter_index)
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          <span class="text-amber-300 font-semibold">Vấn đề:</span> Truy vấn đọc chương luôn gọi <code>WHERE story_id = ? AND chapter_index = ?</code>. Với >100.000 chương, thiếu Index sẽ gây Full Table Scan, làm tăng latency và ngốn quota đọc Turso.<br>
+          <span class="text-emerald-400 font-semibold">Giải pháp:</span> Bổ sung <code>CREATE INDEX idx_chap_story_idx ON chapters(story_id, chapter_index);</code>
+        </p>
+      </div>
+
+      <!-- Điểm nghẽn 3 -->
+      <div class="p-4 rounded-lg bg-blue-950/30 border border-blue-500/40">
+        <div class="font-bold text-blue-400 flex items-center gap-2 mb-1">
+          <i class="fa-solid fa-magnifying-glass-chart"></i> 3. Thiếu Metadata SEO cho Next.js ISR
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          <span class="text-blue-300 font-semibold">Vấn đề:</span> Bảng <code>stories</code> thiếu <code>slug</code>, <code>cover_url</code>, <code>description</code>, <code>views_count</code>, <code>rating</code> và <code>updated_at</code>.<br>
+          <span class="text-emerald-400 font-semibold">Giải pháp:</span> Bổ sung các trường này để Next.js SSR/ISR tự động render thẻ OpenGraph, sitemap và cache thông minh trên Edge Vercel.
+        </p>
+      </div>
+
+      <!-- Điểm nghẽn 4 -->
+      <div class="p-4 rounded-lg bg-emerald-950/30 border border-emerald-500/40">
+        <div class="font-bold text-emerald-400 flex items-center gap-2 mb-1">
+          <i class="fa-solid fa-layer-group"></i> 4. Tách bảng Metadata và Nội dung chương
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          <span class="text-emerald-300 font-semibold">Tối ưu chuẩn:</span> Giữ <code>chapters</code> siêu nhẹ (chỉ id, story_id, index, title) để load mục lục 100 chương < 5ms. Chỉ nạp nội dung từ <code>chapter_contents</code> khi độc giả thực sự mở chương đó ra đọc.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sơ đồ ERD (Entity Relationship Diagram) -->
+  <section class="mt-8 card p-6 rounded-xl">
+    <h2 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+      <i class="fa-solid fa-sitemap text-blue-400"></i> Sơ Đồ Cấu Trúc Bảng (ERD 3NF)
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs font-mono">
+      <!-- Stories -->
+      <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-700">
+        <div class="font-bold text-blue-400 text-sm mb-2 border-b border-slate-700 pb-1 flex justify-between">
+          <span>TABLE: stories</span>
+          <span class="text-slate-500">Gốc</span>
+        </div>
+        <p class="text-amber-400">🔑 id (INTEGER PK)</p>
+        <p>🏷️ code (TEXT UNIQUE)</p>
+        <p>📖 title (TEXT)</p>
+        <p>🇨🇳 original_title (TEXT)</p>
+        <p class="text-sky-300">🔗 author_id (FK -> authors.id)</p>
+        <p>📊 total_chapters (INT)</p>
+        <p>✅ translated_chapters (INT)</p>
+        <p>🚦 status (TEXT)</p>
+        <p>📁 folder_path (TEXT)</p>
+      </div>
+
+      <!-- Categories & Authors -->
+      <div class="space-y-4">
+        <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-700">
+          <div class="font-bold text-emerald-400 text-sm mb-2 border-b border-slate-700 pb-1 flex justify-between">
+            <span>TABLE: categories</span>
+            <span class="text-slate-500">Danh mục</span>
+          </div>
+          <p class="text-amber-400">🔑 id (INTEGER PK)</p>
+          <p>🏷️ code (TEXT UNIQUE)</p>
+          <p>📚 name (TEXT)</p>
+        </div>
+        <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-700">
+          <div class="font-bold text-purple-400 text-sm mb-2 border-b border-slate-700 pb-1 flex justify-between">
+            <span>TABLE: authors</span>
+            <span class="text-slate-500">Tác giả</span>
+          </div>
+          <p class="text-amber-400">🔑 id (INTEGER PK)</p>
+          <p>✍️ name (TEXT)</p>
+          <p>🇨🇳 original_name (TEXT)</p>
+        </div>
+      </div>
+
+      <!-- Story Categories & Chapters -->
+      <div class="space-y-4">
+        <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-700">
+          <div class="font-bold text-cyan-400 text-sm mb-2 border-b border-slate-700 pb-1">
+            <span>TABLE: story_categories (N:N)</span>
+          </div>
+          <p class="text-sky-300">🔗 story_id (FK -> stories.id)</p>
+          <p class="text-sky-300">🔗 category_id (FK -> categories.id)</p>
+        </div>
+        <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-700">
+          <div class="font-bold text-pink-400 text-sm mb-2 border-b border-slate-700 pb-1">
+            <span>TABLE: chapters</span>
+          </div>
+          <p class="text-amber-400">🔑 id (INTEGER PK)</p>
+          <p class="text-sky-300">🔗 story_id (FK -> stories.id)</p>
+          <p>🔢 chapter_index (INT)</p>
+          <p>📑 title (TEXT)</p>
+          <p>⚡ byte_offset (INT)</p>
+          <p>📏 byte_length (INT)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Database Records -->
+  <section class="mt-8 card p-6 rounded-xl">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-lg font-bold text-white flex items-center gap-2">
+        <i class="fa-solid fa-table-cells text-emerald-400"></i> Dữ Liệu Truyện Trong CSDL (Live SQLite Data)
+      </h2>
+      <span id="record-count" class="text-xs text-slate-400 bg-slate-800 px-3 py-1 rounded-full border border-slate-700"></span>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-left text-sm text-slate-300">
+        <thead class="bg-slate-900 text-slate-400 uppercase text-xs border-b border-slate-700">
+          <tr>
+            <th class="p-3">ID</th>
+            <th class="p-3">Tên Truyện</th>
+            <th class="p-3">Tác Giả</th>
+            <th class="p-3">Danh Mục</th>
+            <th class="p-3 text-center">Tiến Độ</th>
+            <th class="p-3 text-center">Trạng Thái</th>
+          </tr>
+        </thead>
+        <tbody id="story-rows" class="divide-y divide-slate-800">
+          <!-- Rendered dynamically -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-8 pt-4 border-t border-slate-800 text-center text-xs text-slate-500">
+    Hệ thống TruyenOffline - Thiết kế & Duyệt bởi Worker #10
+  </footer>
+
+  <script>
+    if (window.DB_DATA && window.DB_DATA.stories_full) {
+      const stories = window.DB_DATA.stories_full;
+      document.getElementById('record-count').innerText = `${stories.length} Truyện đã nạp`;
+      const tbody = document.getElementById('story-rows');
+      tbody.innerHTML = stories.map(s => {
+        const percent = s.total_chapters > 0 ? Math.round((s.translated_chapters / s.total_chapters) * 100) : 0;
+        let statusBadge = '<span class="px-2 py-0.5 rounded text-xs bg-slate-700 text-slate-300">Raw</span>';
+        if (s.status === 'completed') statusBadge = '<span class="px-2 py-0.5 rounded text-xs bg-emerald-900/60 text-emerald-300 border border-emerald-500/40">Hoàn thành</span>';
+        if (s.status === 'translating') statusBadge = '<span class="px-2 py-0.5 rounded text-xs bg-blue-900/60 text-blue-300 border border-blue-500/40 animate-pulse">Đang dịch</span>';
+
+        return `
+          <tr class="hover:bg-slate-800/50 transition">
+            <td class="p-3 font-mono text-xs text-slate-500">#${s.id}</td>
+            <td class="p-3">
+              <div class="font-semibold text-white">${s.title}</div>
+              <div class="text-xs text-slate-400 italic">${s.original_title || ''}</div>
+            </td>
+            <td class="p-3">
+              <span class="text-purple-300 font-medium">${s.author_name}</span>
+            </td>
+            <td class="p-3">
+              <span class="inline-block bg-slate-800 text-slate-300 px-2 py-0.5 rounded text-xs border border-slate-700">${s.categories || 'Chưa phân loại'}</span>
+            </td>
+            <td class="p-3 text-center">
+              <div class="text-xs font-mono font-bold text-slate-200 mb-1">${s.translated_chapters} / ${s.total_chapters} ch</div>
+              <div class="w-24 bg-slate-800 h-1.5 rounded-full mx-auto overflow-hidden">
+                <div class="bg-blue-500 h-full rounded-full" style="width: ${percent}%"></div>
+              </div>
+            </td>
+            <td class="p-3 text-center">${statusBadge}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+  </script>
+</body>
+</html>

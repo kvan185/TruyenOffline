@@ -1,0 +1,42 @@
+{
+  "range": "1..30",
+  "chapters_compiled": 30,
+  "total_pairs": 1608,
+  "total_qc_before": 17,
+  "total_qc_after": 3,
+  "remaining_issues": [
+    {
+      "ch": 6,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 47,
+          "type": "GLOSSARY",
+          "detail": "李火旺 -> expected Lý Hỏa Vượng"
+        }
+      ]
+    },
+    {
+      "ch": 21,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 36,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Rửa cái đầu lão phu… Ngươi chớ quên, đây là viện trị bệnh thần kinh… L"
+        }
+      ]
+    },
+    {
+      "ch": 23,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 10,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Hôm nay là mùng một, tháng này ta không ăn thứ Hắc Thái Tuế ghê tởm đó"
+        }
+      ]
+    }
+  ]
+}

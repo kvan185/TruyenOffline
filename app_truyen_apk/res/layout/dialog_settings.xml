@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_backdrop"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#80000000"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Bottom Sheet gọn gàng, nút bấm to rộng dễ chạm bằng ngón tay cái -->
+    <LinearLayout
+        android:id="@+id/dialog_sheet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/sheet_bg"
+        android:orientation="vertical"
+        android:paddingTop="10dp"
+        android:paddingBottom="12dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- Header: Tiêu đề + Nút đóng ✕ to rõ -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_alignParentLeft="true"
+                android:text="⚙️ ĐIỀU KHIỂN"
+                android:textColor="#F8FAFC"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btn_close_panel"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:text="✕"
+                android:textColor="#CBD5E1"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:background="@drawable/btn_primary_selector" />
+        </RelativeLayout>
+
+        <!-- Thân bảng điều khiển -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Hàng 1: [📑 Mục Lục Chương] To rõ dễ bấm -->
+                <Button
+                    android:id="@+id/btn_nav_chapters"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:layout_marginBottom="7dp"
+                    android:text="📑 MỤC LỤC CHƯƠNG"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/btn_primary_selector" />
+
+                <!-- Hàng 2: Cỡ chữ & Giao diện màu (Font + Theme) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/card_section_bg"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp"
+                    android:layout_marginBottom="7dp">
+
+                    <Button
+                        android:id="@+id/btn_font_minus"
+                        android:layout_width="34dp"
+                        android:layout_height="30dp"
+                        android:text="A-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <TextView
+                        android:id="@+id/tv_font_size_val"
+                        android:layout_width="38dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="16"
+                        android:textColor="#F59E0B"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_font_plus"
+                        android:layout_width="34dp"
+                        android:layout_height="30dp"
+                        android:text="A+"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="22dp"
+                        android:layout_marginLeft="6dp"
+                        android:layout_marginRight="6dp"
+                        android:background="#334155" />
+
+                    <Button
+                        android:id="@+id/btn_theme_eink"
+                        android:layout_width="0dp"
+                        android:layout_height="30dp"
+                        android:layout_weight="1"
+                        android:text="E-Ink"
+                        android:textColor="#111111"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <Button
+                        android:id="@+id/btn_theme_oled"
+                        android:layout_width="0dp"
+                        android:layout_height="30dp"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="4dp"
+                        android:text="OLED"
+                        android:textColor="#FFFFFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <Button
+                        android:id="@+id/btn_theme_warm"
+                        android:layout_width="0dp"
+                        android:layout_height="30dp"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="4dp"
+                        android:text="Giấy Ngà"
+                        android:textColor="#FFFFFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+                </LinearLayout>
+
+                <!-- Hàng 3: Độ Sáng (☀️ - [SeekBar] + 50%) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/card_section_bg"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:layout_marginBottom="7dp">
+
+                    <TextView
+                        android:layout_width="22dp"
+                        android:layout_height="wrap_content"
+                        android:text="☀️"
+                        android:textSize="13sp" />
+
+                    <Button
+                        android:id="@+id/btn_brightness_minus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:text="-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <SeekBar
+                        android:id="@+id/sb_brightness"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:max="100"
+                        android:progress="50"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_brightness_plus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:text="+"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <TextView
+                        android:id="@+id/tv_brightness_val"
+                        android:layout_width="40dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center_vertical"
+                        android:text="50%"
+                        android:textColor="#F59E0B"
+                        android:textSize="11.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Hàng 4: Âm Lượng (🔊 - [SeekBar] + 10) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/card_section_bg"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:layout_marginBottom="7dp">
+
+                    <TextView
+                        android:layout_width="22dp"
+                        android:layout_height="wrap_content"
+                        android:text="🔊"
+                        android:textSize="13sp" />
+
+                    <Button
+                        android:id="@+id/btn_volume_minus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:text="-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <SeekBar
+                        android:id="@+id/sb_volume"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:max="15"
+                        android:progress="10"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_volume_plus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:text="+"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <TextView
+                        android:id="@+id/tv_volume_val"
+                        android:layout_width="40dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center_vertical"
+                        android:text="10"
+                        android:textColor="#10B981"
+                        android:textSize="11.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Hàng 5: Bluetooth & Loa Ngoài -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/card_section_bg"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp"
+                    android:layout_marginBottom="7dp">
+
+                    <Button
+                        android:id="@+id/btn_bluetooth_toggle"
+                        android:layout_width="80dp"
+                        android:layout_height="30dp"
+                        android:text="📶 Bật BT"
+                        android:textColor="#FFFFFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <TextView
+                        android:id="@+id/tv_bluetooth_status"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="8dp"
+                        android:layout_marginRight="6dp"
+                        android:text="🔴 Tắt"
+                        android:textColor="#EF4444"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:singleLine="true"
+                        android:ellipsize="end" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="22dp"
+                        android:layout_marginRight="6dp"
+                        android:background="#334155" />
+
+                    <CheckBox
+                        android:id="@+id/cb_allow_speaker"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Loa ngoài"
+                        android:textColor="#CBD5E1"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <!-- Hàng 6: Nút Phát / Tạm Dừng Âm Thanh TTS Lớn Rõ -->
+                <Button
+                    android:id="@+id/btn_tts_toggle_dialog"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:layout_marginBottom="7dp"
+                    android:text="▶ PHÁT GIỌNG ĐỌC (TTS)"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/btn_green_selector" />
+
+                <TextView
+                    android:id="@+id/tv_tts_dialog_status"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:visibility="gone" />
+
+                <!-- Hàng 7: Tốc độ đọc Song ngữ (Việt & Trung) Nút bấm rộng rãi -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/card_section_bg"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:layout_marginBottom="7dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Việt:"
+                        android:textColor="#94A3B8"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_tts_speed_minus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:layout_marginLeft="6dp"
+                        android:text="-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <TextView
+                        android:id="@+id/tv_tts_speed_val"
+                        android:layout_width="34dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="1.2x"
+                        android:textColor="#F59E0B"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_tts_speed_plus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:text="+"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="22dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:background="#334155" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Trung:"
+                        android:textColor="#94A3B8"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_zh_speed_minus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:layout_marginLeft="6dp"
+                        android:text="-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <TextView
+                        android:id="@+id/tv_zh_speed_val"
+                        android:layout_width="34dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="0.8x"
+                        android:textColor="#38BDF8"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_zh_speed_plus"
+                        android:layout_width="32dp"
+                        android:layout_height="30dp"
+                        android:text="+"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+                </LinearLayout>
+
+                <!-- Hàng 8: [📱 Cài Đặt Gốc] [🔒 Khóa Màn Hình] -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_open_android_settings"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:text="📱 Cài Đặt Gốc"
+                        android:textColor="#FFFFFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_primary_selector" />
+
+                    <Button
+                        android:id="@+id/btn_dialog_lock"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="6dp"
+                        android:text="🔒 Khóa Màn Hình"
+                        android:textColor="#FFFFFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/btn_red_selector" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</RelativeLayout>

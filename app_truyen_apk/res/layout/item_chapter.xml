@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_chapter_item_root"
+    android:layout_width="match_parent"
+    android:layout_height="42dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp">
+
+    <!-- Cột 1: Tự co giãn theo độ dài dải chương (Chương 1 - 10:), tối thiểu 96dp -->
+    <TextView
+        android:id="@+id/tv_chapter_prefix"
+        android:layout_width="wrap_content"
+        android:minWidth="96dp"
+        android:paddingRight="6dp"
+        android:layout_height="wrap_content"
+        android:gravity="left|start|center_vertical"
+        android:textColor="#E2E8F0"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:singleLine="true" />
+
+    <!-- Cột 2: Tên chương hiển thị trên 1 dòng duy nhất, bắt đầu thẳng hàng tuyệt đối từ trên xuống -->
+    <TextView
+        android:id="@+id/tv_chapter_title_rest"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginLeft="6dp"
+        android:gravity="left|start|center_vertical"
+        android:textColor="#CBD5E1"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+</LinearLayout>

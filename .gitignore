@@ -1,0 +1,84 @@
+# ====================================================================
+# TruyenOffline — .gitignore (SECURITY-FIRST & LEAN REPO)
+# ====================================================================
+
+# 1. BẢO MẬT TUYỆT ĐỐI: CẤM ĐẨY API KEYS, SECRETS, KEYSTORE LÊN GIT
+*keys*.txt
+*key*.txt
+keys/
+**/keys/
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.p12
+
+# 2. Dữ liệu thô khổng lồ, backup, kho tải cũ & file nhị phân nặng
+TruyenDaTai/
+Kho_APK_vBook/
+KhaiCucKeLuaDao/
+TaiTruyenPC/TruyenDaTai/
+TaiTruyenPC/Khai_Cuc_Ke_Lua_Dao_*.txt
+TaiTruyenPC/*.db
+TaiTruyenPC/*.db-shm
+TaiTruyenPC/*.db-wal
+TaiTruyenPC/*.log
+TaiTruyenPC/*.json
+TaiTruyenPC/ho_so_thuc_the/
+kho_tu_dien_han_viet/VietPhrase.txt
+
+# Các bản truyện cũ / backup nặng ở thư mục gốc (>20MB mỗi file)
+/Full_2008_Chuong.txt
+/full_novel.txt
+/Khai_Cuc_Ke_Lua_Dao_*.txt*
+/danh_dau.txt
+/skipped_chapters.json
+/sensitive_words.txt
+/*.png
+/*.mp3
+/*.wav
+
+# 3. File trung gian / bản nháp cũ trong DaoQuyDiTien (chỉ giữ bản sạch v3 & raw đã vá)
+DaoQuyDiTien/378403.zip
+DaoQuyDiTien/raw_cn_full.txt
+DaoQuyDiTien/raw_chapters/
+DaoQuyDiTien/translated_vi/
+DaoQuyDiTien/v2_pass1/
+DaoQuyDiTien/Dao_Quy_Di_Tien_Song_Ngu.txt
+DaoQuyDiTien/Dao_Quy_Di_Tien_30Ch_SachSan_*.txt
+DaoQuyDiTien/build_dao_quy_di_tien_bilingual.py
+DaoQuyDiTien/pipeline_4step_clean.py
+DaoQuyDiTien/qc_report_30ch.json
+DaoQuyDiTien/raw_patches.json
+DaoQuyDiTien/terms.json
+
+# 4. Android App build artifacts & file truyện duplicate trong app_truyen_apk
+app_truyen_apk/bin/
+app_truyen_apk/gen/
+app_truyen_apk/.gradle/
+app_truyen_apk/Khai_Cuc_Ke_Lua_Dao_Full_2008_Chuong.txt
+web_truyen_next/public/TruyenOffline.apk
+*.apk
+*.dex
+*.class
+
+# 5. Next.js build & dependencies
+web_truyen_next/node_modules/
+web_truyen_next/.next/
+web_truyen_next/out/
+node_modules/
+
+# 6. Python / OS / Editor caches
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.epub
+*.pdf

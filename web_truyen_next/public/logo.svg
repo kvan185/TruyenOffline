@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48">
+  <defs>
+    <linearGradient id="bookBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#1e3a5f" />
+      <stop offset="100%" stopColor="#0f1f33" />
+    </linearGradient>
+    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#38bdf8" />
+      <stop offset="100%" stopColor="#0284c7" />
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#fbbf24" />
+      <stop offset="100%" stopColor="#d97706" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Biểu tượng cuốn sách AI Song Ngữ -->
+  <g transform="translate(4, 4)" filter="url(#shadow)">
+    <rect width="40" height="40" rx="10" fill="url(#bookBg)" stroke="#38bdf8" stroke-width="1.5" />
+    
+    <!-- Trang sách mở cách điệu -->
+    <path d="M8 29 C12 26, 16 26, 20 28 C24 26, 28 26, 32 29 V14 C28 11, 24 11, 20 13 C16 11, 12 11, 8 14 Z" fill="url(#pageGrad)" />
+    <path d="M20 13 V28" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+    
+    <!-- Dòng chữ tượng trưng sách -->
+    <line x1="11" y1="17" x2="18" y2="18" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
+    <line x1="11" y1="21" x2="18" y2="22" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
+    <line x1="22" y1="18" x2="29" y2="17" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
+    <line x1="22" y1="22" x2="29" y2="21" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
+    
+    <!-- Ngôi sao / Bookmark vàng biểu tượng Offline & Song Ngữ -->
+    <polygon points="20,5 23,12 19.5,12 21.5,18 17.5,11 20,11" fill="url(#accentGold)" />
+  </g>
+
+  <!-- Chữ TRUYỆN OFFLINE -->
+  <g transform="translate(54, 8)">
+    <text x="0" y="22" font-family="'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" font-size="21" font-weight="900" fill="#ffffff" letter-spacing="0.5">TRUYỆN</text>
+    <text x="83" y="22" font-family="'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" font-size="21" font-weight="900" fill="#fbbf24" letter-spacing="0.5">OFFLINE</text>
+    
+    <!-- Badge Pro/Bilingual -->
+    <rect x="175" y="6" width="28" height="16" rx="4" fill="#0284c7" />
+    <text x="189" y="18" font-family="'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">PRO</text>
+    
+    <!-- Slogan phụ -->
+    <text x="1" y="34" font-family="'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="600" fill="#94a3b8" letter-spacing="0.8">CSDL NGUYÊN TÁC • ĐỌC SONG NGỮ</text>
+  </g>
+</svg>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reader_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/eink_bg">
+
+    <!-- Khung Nội Dung Đọc Sách Zero-Lag (Toàn màn hình tràn viền) -->
+    <LinearLayout
+        android:id="@+id/content_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/bottom_bar"
+        android:orientation="vertical"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="2dp">
+
+        <!-- Tiêu Đề Chương: Nhỏ Gọn (11px, opacity 0.60) Dịu Mắt -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="22dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tv_reader_chapter_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:textColor="@color/eink_text"
+                android:textSize="11sp"
+                android:alpha="0.60"
+                android:singleLine="true"
+                android:ellipsize="end" />
+        </RelativeLayout>
+
+        <!-- Văn Bản Đọc Sách Chính -->
+        <vn.truyen.j2.JustifiedTextView
+            android:id="@+id/tv_reader_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="left|start|top"
+            android:textColor="@color/eink_text"
+            android:textSize="16sp"
+            android:lineSpacingMultiplier="1.25" />
+    </LinearLayout>
+
+    <!-- Đáy Trang: Tối giản siêu mỏng 22dp tiết kiệm diện tích (Ẩn 2 nút, dùng 2 phím ngang HOME) -->
+    <RelativeLayout
+        android:id="@+id/bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="22dp"
+        android:layout_alignParentBottom="true"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:gravity="center">
+
+        <!-- Góc Trái: Nút Khóa Màn Hình (Đã ẩn để tiết kiệm diện tích, dùng nút ngang HOME) -->
+        <Button
+            android:id="@+id/btn_reader_lock"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
+
+        <!-- Chính Giữa: Trang X/Y -->
+        <TextView
+            android:id="@+id/tv_reader_page_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Trang 1/4"
+            android:textColor="#64748B"
+            android:textSize="11sp" />
+
+        <!-- Góc Phải: Nút TTS (Đã ẩn để tiết kiệm diện tích, dùng nút ngang HOME) -->
+        <Button
+            android:id="@+id/btn_reader_tts"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <!-- VÙNG CẢM ỨNG 1/4 - 1/2 - 1/4 THUẦN CHẠM (BỎ HOÀN TOÀN VUỐT & NHẤN GIỮ) -->
+    <LinearLayout
+        android:id="@+id/touch_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/bottom_bar"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <!-- 1/4 Trái: Lùi Trang -->
+        <View
+            android:id="@+id/touch_left"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="false" />
+
+        <!-- 1/2 Giữa: Bật Bảng Điều Khiển Duy Nhất -->
+        <View
+            android:id="@+id/touch_center"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:clickable="true"
+            android:focusable="false" />
+
+        <!-- 1/4 Phải: Tiến Trang -->
+        <View
+            android:id="@+id/touch_right"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="false" />
+    </LinearLayout>
+
+</RelativeLayout>

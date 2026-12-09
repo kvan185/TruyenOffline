@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_chapters_backdrop"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#99000000"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:id="@+id/dialog_chapters_sheet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#0F172A"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tv_dialog_chapters_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_alignParentLeft="true"
+                android:text="📚 MỤC LỤC CHƯƠNG"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btn_close_chapters"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:text="✕"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/btn_primary_selector" />
+        </RelativeLayout>
+
+        <!-- Chapter ListView -->
+        <ListView
+            android:id="@+id/lv_dialog_chapters"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:divider="#1E293B"
+            android:dividerHeight="1dp"
+            android:cacheColorHint="#00000000"
+            android:scrollingCache="false"
+            android:smoothScrollbar="true"
+            android:overScrollMode="never"
+            android:fastScrollEnabled="true"
+            android:scrollbars="vertical" />
+
+    </LinearLayout>
+</RelativeLayout>
