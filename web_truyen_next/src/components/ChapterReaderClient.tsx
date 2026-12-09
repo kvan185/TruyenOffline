@@ -64,6 +64,25 @@ interface ChapterReaderClientProps {
 const CJK_RE = /[\u3400-\u9FFF\uF900-\uFAFF]/;
 const TTS_CONTINUE_KEY = 'to_tts_auto_continue';
 
+export const VI_SERVER_VOICES = [
+  { id: 'vi-hoaimy', label: 'Hoài My (AI Nữ ấm)' },
+  { id: 'vi-namminh', label: 'Nam Minh (AI Nam chuẩn)' },
+  { id: 'vi-namminh-deep', label: 'Nam Minh Trầm (AI Nam kể chuyện)' },
+  { id: 'vi-hoaimy-clear', label: 'Hoài My Thanh (AI Nữ trẻ)' },
+  { id: 'google-vi', label: 'Google (Nữ tốc độ cao)' },
+] as const;
+
+export const ZH_SERVER_VOICES = [
+  { id: 'zh-yunxi', label: 'Vân Hi (AI Nam kể chuyện)' },
+  { id: 'zh-xiaoxiao', label: 'Hiểu Hiểu (AI Nữ ấm)' },
+  { id: 'zh-yunjian', label: 'Vân Kiện (AI Nam trầm)' },
+  { id: 'zh-yunyang', label: 'Vân Dương (AI Nam phát thanh)' },
+  { id: 'zh-xiaoyi', label: 'Hiểu Y (AI Nữ trẻ)' },
+  { id: 'zh-hsiaochen', label: 'Hiểu Chân (Nữ Đài Loan)' },
+  { id: 'zh-hiugaai', label: 'Hiểu Giai (Nữ Quảng Đông)' },
+  { id: 'google-zh', label: 'Google (Phổ thông tốc độ cao)' },
+] as const;
+
 // Client-side dictionary cache so repeated clicks on the same word are 0ms
 const clientDictCache = new Map<string, DictLookupResponse>();
 
@@ -76,6 +95,30 @@ function pickBestVoice(voices: SpeechSynthesisVoice[], langPrefix: 'zh' | 'vi'):
   );
   if (exact) return exact;
   return voices.find((v) => v.lang.toLowerCase().startsWith(langPrefix)) || null;
+}
+
+function resolveSelectedNativeVoice(
+  voices: SpeechSynthesisVoice[],
+  langPrefix: 'zh' | 'vi',
+  selectedId: string
+): SpeechSynthesisVoice | null {
+  if (!selectedId || !selectedId.startsWith('native:')) return null;
+  const target = selectedId.slice('native:'.length);
+  if (!voices.length) return null;
+  if (target === 'auto') return pickBestVoice(voices, langPrefix);
+  return (
+    voices.find(
+      (v) =>
+        (v.voiceURI === target || v.name === target) &&
+        v.lang.toLowerCase().startsWith(langPrefix)
+    ) || pickBestVoice(voices, langPrefix)
+  );
+}
+
+function resolveServerVoiceParam(lang: 'zh' | 'vi', selectedId: string): string {
+  const fallback = lang === 'zh' ? 'zh-yunxi' : 'vi-hoaimy';
+  if (!selectedId || selectedId.startsWith('native:')) return fallback;
+  return selectedId;
 }
 
 export default function ChapterReaderClient({
@@ -125,10 +168,33 @@ export default function ChapterReaderClient({
   const paraRefs = useRef<(HTMLDivElement | null)[]>([]);
   const ttsRunIdRef = useRef(0);
   const ttsAudioRef = useRef<HTMLAudioElement | null>(null);
+  const previewAudioRef = useRef<HTMLAudioElement | null>(null);
   const ttsUsingAudioRef = useRef(false);
   const ttsErrorCountRef = useRef(0);
   const settingsRef = useRef<ReaderSettings>(settings);
   settingsRef.current = settings;
+
+  const nativeViVoices = useMemo(() => {
+    const seen = new Set<string>();
+    return voices.filter((v) => {
+      if (!v.lang.toLowerCase().startsWith('vi')) return false;
+      const key = v.voiceURI || v.name;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }, [voices]);
+
+  const nativeZhVoices = useMemo(() => {
+    const seen = new Set<string>();
+    return voices.filter((v) => {
+      if (!v.lang.toLowerCase().startsWith('zh')) return false;
+      const key = v.voiceURI || v.name;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }, [voices]);
 
   const hasChinese = useMemo(
     () => chapter.paragraphs.some((p) => p.cn && p.cn.trim().length > 0),
@@ -270,8 +336,14 @@ export default function ChapterReaderClient({
 
   // 4. Stop TTS helper (stops both Web Speech API and HTML5 Audio fallback)
   const cleanupAudioElement = useCallback(() => {
+    const preview = previewAudioRef.current;
+    if (preview) {
+      preview.pause();
+      preview.removeAttribute('src');
+    }
     const audio = ttsAudioRef.current;
     if (audio) {
+      audio.onplaying = null;
       audio.onended = null;
       audio.onerror = null;
       audio.pause();
@@ -309,9 +381,9 @@ export default function ChapterReaderClient({
     };
   }, [chapter.id, cleanupAudioElement]);
 
-  // 5. Core Hybrid TTS speech queue engine (Native Voice when available + Server /api/tts MP3 fallback)
+  // 5. Core Multi-Voice TTS speech queue engine (AI Neural / Google Server MP3 + optional Native OS Voice)
   const speakFromParagraph = useCallback(
-    (startIdx: number) => {
+    (startIdx: number, startPhaseOverride?: 'zh' | 'vi') => {
       if (typeof window === 'undefined') return;
       cleanupAudioElement();
       if ('speechSynthesis' in window) {
@@ -325,8 +397,15 @@ export default function ChapterReaderClient({
       setTtsPlaying(true);
       setTtsPaused(false);
 
-      const buildTtsUrl = (lang: 'zh' | 'vi', text: string) =>
-        `/api/tts?lang=${lang}&text=${encodeURIComponent(text)}`;
+      const getVoiceSetting = (lang: 'zh' | 'vi') =>
+        lang === 'zh' ? settingsRef.current.zhVoice : settingsRef.current.viVoice;
+
+      const buildTtsUrl = (lang: 'zh' | 'vi', text: string) => {
+        const voiceParam = resolveServerVoiceParam(lang, getVoiceSetting(lang));
+        return `/api/tts?lang=${lang}&voice=${encodeURIComponent(
+          voiceParam
+        )}&text=${encodeURIComponent(text)}`;
+      };
 
       const resolveStep = (
         paraIdx: number,
@@ -372,10 +451,12 @@ export default function ChapterReaderClient({
         if (!nextInfo || !nextInfo.text) return;
         const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
         const curVoices = synth ? synth.getVoices() : [];
-        const hasNative = Boolean(
-          pickBestVoice(curVoices.length ? curVoices : voices, nextInfo.lang)
+        const nativeVoice = resolveSelectedNativeVoice(
+          curVoices.length ? curVoices : voices,
+          nextInfo.lang,
+          getVoiceSetting(nextInfo.lang)
         );
-        if (!hasNative) {
+        if (!nativeVoice) {
           void fetch(buildTtsUrl(nextInfo.lang, nextInfo.text)).catch(() => {});
         }
       };
@@ -401,7 +482,12 @@ export default function ChapterReaderClient({
         audio.playbackRate = rate;
         audio.defaultPlaybackRate = rate;
 
-        prefetchNextAudio(nextParaIdx, nextPhase);
+        let prefetched = false;
+        audio.onplaying = () => {
+          if (ttsRunIdRef.current !== runId || prefetched) return;
+          prefetched = true;
+          prefetchNextAudio(nextParaIdx, nextPhase);
+        };
 
         audio.onended = () => {
           if (ttsRunIdRef.current !== runId) return;
@@ -484,13 +570,16 @@ export default function ChapterReaderClient({
 
         const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
         const currentVoices = synth ? synth.getVoices() : [];
-        const chosenVoice = synth
-          ? pickBestVoice(currentVoices.length ? currentVoices : voices, langToSpeak)
+        const chosenNativeVoice = synth
+          ? resolveSelectedNativeVoice(
+              currentVoices.length ? currentVoices : voices,
+              langToSpeak,
+              getVoiceSetting(langToSpeak)
+            )
           : null;
 
-        // If browser lacks a native voice for this language (e.g. Cốc Cốc lacks vi-VN,
-        // Linux Electron/Antigravity lacks both zh-CN & vi-VN), use /api/tts HTML5 <audio> directly!
-        if (!synth || !chosenVoice) {
+        // Use Server AI Neural / Google MP3 unless the user explicitly selected an available device voice ("native:...")
+        if (!synth || !chosenNativeVoice) {
           playViaServerAudio(langToSpeak, textToSpeak, nextParaIdx, nextPhase);
           return;
         }
@@ -499,8 +588,8 @@ export default function ChapterReaderClient({
         prefetchNextAudio(nextParaIdx, nextPhase);
 
         const utter = new SpeechSynthesisUtterance(textToSpeak);
-        utter.lang = langToSpeak === 'zh' ? 'zh-CN' : 'vi-VN';
-        utter.voice = chosenVoice;
+        utter.lang = chosenNativeVoice.lang || (langToSpeak === 'zh' ? 'zh-CN' : 'vi-VN');
+        utter.voice = chosenNativeVoice;
         utter.rate =
           langToSpeak === 'zh' ? settingsRef.current.zhRate : settingsRef.current.viRate;
 
@@ -521,10 +610,76 @@ export default function ChapterReaderClient({
       };
 
       const curMode = settingsRef.current.mode;
-      const initialPhase: 'zh' | 'vi' = curMode === 'vi' ? 'vi' : 'zh';
+      const initialPhase: 'zh' | 'vi' =
+        curMode === 'vi'
+          ? 'vi'
+          : curMode === 'cn'
+          ? 'zh'
+          : startPhaseOverride || 'zh';
       speakStep(Math.max(0, startIdx), initialPhase);
     },
     [chapter.paragraphs, cleanupAudioElement, nextChapter, novelSlug, router, voices]
+  );
+
+  // Switch voice and immediately apply to active speech if currently reading that language
+  const handleVoiceChange = useCallback(
+    (lang: 'zh' | 'vi', newVoice: string) => {
+      const patch = lang === 'zh' ? { zhVoice: newVoice } : { viVoice: newVoice };
+      settingsRef.current = { ...settingsRef.current, ...patch };
+      updateSettings(patch);
+      if (ttsPlaying && !ttsPaused && ttsActiveLang === lang) {
+        speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : 0, lang);
+      }
+    },
+    [updateSettings, ttsPlaying, ttsPaused, ttsActiveLang, ttsActiveIdx, speakFromParagraph]
+  );
+
+  // Short voice sample audition inside Aa Settings Drawer
+  const previewVoice = useCallback(
+    (lang: 'zh' | 'vi') => {
+      if (typeof window === 'undefined') return;
+      if (ttsPlaying && !ttsPaused) {
+        speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : 0, lang);
+        return;
+      }
+      const sample =
+        lang === 'zh'
+          ? '你好道友，祝你听书愉快。'
+          : 'Xin chào đạo hữu, chúc bạn nghe truyện vui vẻ.';
+      const voiceId = lang === 'zh' ? settingsRef.current.zhVoice : settingsRef.current.viVoice;
+      const rate = lang === 'zh' ? settingsRef.current.zhRate : settingsRef.current.viRate;
+
+      if (previewAudioRef.current) {
+        previewAudioRef.current.pause();
+        previewAudioRef.current.removeAttribute('src');
+      }
+      const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+      const curVoices = synth ? synth.getVoices() : [];
+      const nativeVoice = synth
+        ? resolveSelectedNativeVoice(curVoices.length ? curVoices : voices, lang, voiceId)
+        : null;
+
+      if (synth && nativeVoice) {
+        synth.cancel();
+        const utter = new SpeechSynthesisUtterance(sample);
+        utter.lang = nativeVoice.lang || (lang === 'zh' ? 'zh-CN' : 'vi-VN');
+        utter.voice = nativeVoice;
+        utter.rate = rate;
+        synth.speak(utter);
+        return;
+      }
+
+      const voiceParam = resolveServerVoiceParam(lang, voiceId);
+      const a = new Audio(
+        `/api/tts?lang=${lang}&voice=${encodeURIComponent(voiceParam)}&text=${encodeURIComponent(
+          sample
+        )}`
+      );
+      a.playbackRate = rate;
+      previewAudioRef.current = a;
+      void a.play().catch(() => {});
+    },
+    [ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph, voices]
   );
 
   // Auto-continue TTS if user came from auto-advance on previous chapter
@@ -637,23 +792,31 @@ export default function ChapterReaderClient({
   const speakWordZh = useCallback(
     (word: string) => {
       if (!word || typeof window === 'undefined') return;
+      const zhVoice = settingsRef.current.zhVoice;
+      const voiceParam = resolveServerVoiceParam('zh', zhVoice);
+      const fallbackUrl = `/api/tts?lang=zh&voice=${encodeURIComponent(
+        voiceParam
+      )}&text=${encodeURIComponent(word)}`;
+
       const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
       const curVoices = synth ? synth.getVoices() : [];
-      const v = synth ? pickBestVoice(curVoices.length ? curVoices : voices, 'zh') : null;
+      const v = synth
+        ? resolveSelectedNativeVoice(curVoices.length ? curVoices : voices, 'zh', zhVoice)
+        : null;
       if (synth && v) {
         synth.cancel();
         const utter = new SpeechSynthesisUtterance(word);
-        utter.lang = 'zh-CN';
+        utter.lang = v.lang || 'zh-CN';
         utter.voice = v;
         utter.rate = Math.min(1.0, settingsRef.current.zhRate);
         utter.onerror = () => {
-          const a = new Audio(`/api/tts?lang=zh&text=${encodeURIComponent(word)}`);
+          const a = new Audio(fallbackUrl);
           a.playbackRate = Math.min(1.0, settingsRef.current.zhRate);
           void a.play().catch(() => {});
         };
         synth.speak(utter);
       } else {
-        const a = new Audio(`/api/tts?lang=zh&text=${encodeURIComponent(word)}`);
+        const a = new Audio(fallbackUrl);
         a.playbackRate = Math.min(1.0, settingsRef.current.zhRate);
         void a.play().catch(() => {});
       }
@@ -858,6 +1021,88 @@ export default function ChapterReaderClient({
                   ))}
                 </div>
               </div>
+
+              <div className="setting-group">
+                <span className="setting-label">Giọng Việt</span>
+                <div className="setting-pills">
+                  <select
+                    aria-label="Chọn giọng đọc tiếng Việt"
+                    className="setting-voice-select"
+                    value={settings.viVoice}
+                    onChange={(e) => handleVoiceChange('vi', e.target.value)}
+                  >
+                    <optgroup label="Giọng AI trực tuyến">
+                      {VI_SERVER_VOICES.map((v) => (
+                        <option key={v.id} value={v.id}>
+                          {v.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                    {nativeViVoices.length > 0 && (
+                      <optgroup label="Giọng trên thiết bị">
+                        {nativeViVoices.map((v) => {
+                          const id = `native:${v.voiceURI || v.name}`;
+                          return (
+                            <option key={id} value={id}>
+                              {v.name}
+                            </option>
+                          );
+                        })}
+                      </optgroup>
+                    )}
+                  </select>
+                  <button
+                    type="button"
+                    className="pill-btn"
+                    onClick={() => previewVoice('vi')}
+                    title="Nghe thử giọng tiếng Việt đang chọn"
+                  >
+                    🔊 Thử
+                  </button>
+                </div>
+              </div>
+
+              {hasChinese && (
+                <div className="setting-group">
+                  <span className="setting-label">Giọng Trung</span>
+                  <div className="setting-pills">
+                    <select
+                      aria-label="Chọn giọng đọc tiếng Trung"
+                      className="setting-voice-select"
+                      value={settings.zhVoice}
+                      onChange={(e) => handleVoiceChange('zh', e.target.value)}
+                    >
+                      <optgroup label="Giọng AI trực tuyến">
+                        {ZH_SERVER_VOICES.map((v) => (
+                          <option key={v.id} value={v.id}>
+                            {v.label}
+                          </option>
+                        ))}
+                      </optgroup>
+                      {nativeZhVoices.length > 0 && (
+                        <optgroup label="Giọng trên thiết bị">
+                          {nativeZhVoices.map((v) => {
+                            const id = `native:${v.voiceURI || v.name}`;
+                            return (
+                              <option key={id} value={id}>
+                                {v.name}
+                              </option>
+                            );
+                          })}
+                        </optgroup>
+                      )}
+                    </select>
+                    <button
+                      type="button"
+                      className="pill-btn"
+                      onClick={() => previewVoice('zh')}
+                      title="Nghe thử giọng tiếng Trung đang chọn"
+                    >
+                      🔊 Thử
+                    </button>
+                  </div>
+                </div>
+              )}
 
               {hasChinese && effectiveMode === 'bilingual' && (
                 <div className="setting-group">
@@ -1178,31 +1423,89 @@ export default function ChapterReaderClient({
 
             <div className="tts-options">
               {hasChinese && effectiveMode !== 'vi' && (
-                <label className="tts-rate">
-                  <span>Trung {settings.zhRate.toFixed(1)}x</span>
-                  <input
-                    type="range"
-                    min="0.5"
-                    max="1.5"
-                    step="0.1"
-                    value={settings.zhRate}
-                    onChange={(e) => updateSettings({ zhRate: parseFloat(e.target.value) })}
-                  />
-                </label>
+                <div className="tts-voice-group">
+                  <select
+                    aria-label="Giọng đọc tiếng Trung"
+                    className="tts-voice-select"
+                    value={settings.zhVoice}
+                    onChange={(e) => handleVoiceChange('zh', e.target.value)}
+                    title="Đổi giọng đọc tiếng Trung"
+                  >
+                    <optgroup label="Giọng AI trực tuyến">
+                      {ZH_SERVER_VOICES.map((v) => (
+                        <option key={v.id} value={v.id}>
+                          Trung: {v.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                    {nativeZhVoices.length > 0 && (
+                      <optgroup label="Giọng trên thiết bị">
+                        {nativeZhVoices.map((v) => {
+                          const id = `native:${v.voiceURI || v.name}`;
+                          return (
+                            <option key={id} value={id}>
+                              Trung: {v.name}
+                            </option>
+                          );
+                        })}
+                      </optgroup>
+                    )}
+                  </select>
+                  <label className="tts-rate">
+                    <span>{settings.zhRate.toFixed(1)}x</span>
+                    <input
+                      type="range"
+                      min="0.5"
+                      max="1.5"
+                      step="0.1"
+                      value={settings.zhRate}
+                      onChange={(e) => updateSettings({ zhRate: parseFloat(e.target.value) })}
+                    />
+                  </label>
+                </div>
               )}
 
               {effectiveMode !== 'cn' && (
-                <label className="tts-rate">
-                  <span>Việt {settings.viRate.toFixed(1)}x</span>
-                  <input
-                    type="range"
-                    min="0.7"
-                    max="2.0"
-                    step="0.1"
-                    value={settings.viRate}
-                    onChange={(e) => updateSettings({ viRate: parseFloat(e.target.value) })}
-                  />
-                </label>
+                <div className="tts-voice-group">
+                  <select
+                    aria-label="Giọng đọc tiếng Việt"
+                    className="tts-voice-select"
+                    value={settings.viVoice}
+                    onChange={(e) => handleVoiceChange('vi', e.target.value)}
+                    title="Đổi giọng đọc tiếng Việt"
+                  >
+                    <optgroup label="Giọng AI trực tuyến">
+                      {VI_SERVER_VOICES.map((v) => (
+                        <option key={v.id} value={v.id}>
+                          Việt: {v.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                    {nativeViVoices.length > 0 && (
+                      <optgroup label="Giọng trên thiết bị">
+                        {nativeViVoices.map((v) => {
+                          const id = `native:${v.voiceURI || v.name}`;
+                          return (
+                            <option key={id} value={id}>
+                              Việt: {v.name}
+                            </option>
+                          );
+                        })}
+                      </optgroup>
+                    )}
+                  </select>
+                  <label className="tts-rate">
+                    <span>{settings.viRate.toFixed(1)}x</span>
+                    <input
+                      type="range"
+                      min="0.7"
+                      max="2.0"
+                      step="0.1"
+                      value={settings.viRate}
+                      onChange={(e) => updateSettings({ viRate: parseFloat(e.target.value) })}
+                    />
+                  </label>
+                </div>
               )}
 
               <label className="tts-auto-next">

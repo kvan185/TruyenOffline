@@ -13,6 +13,8 @@ export interface ReaderSettings {
   ttsMode: TtsLangMode;
   zhRate: number;
   viRate: number;
+  viVoice: string;
+  zhVoice: string;
   autoNextChapter: boolean;
 }
 
@@ -36,6 +38,8 @@ export const DEFAULT_READER_SETTINGS: ReaderSettings = {
   ttsMode: 'zh-vi',
   zhRate: 0.9,
   viRate: 1.2,
+  viVoice: 'vi-hoaimy',
+  zhVoice: 'zh-yunxi',
   autoNextChapter: true,
 };
 
@@ -62,6 +66,14 @@ export function loadReaderSettings(): ReaderSettings {
       lineHeight: Math.min(2.2, Math.max(1.5, Number(parsed.lineHeight) || DEFAULT_READER_SETTINGS.lineHeight)),
       zhRate: Math.min(1.5, Math.max(0.5, Number(parsed.zhRate) || DEFAULT_READER_SETTINGS.zhRate)),
       viRate: Math.min(2.0, Math.max(0.7, Number(parsed.viRate) || DEFAULT_READER_SETTINGS.viRate)),
+      viVoice:
+        typeof parsed.viVoice === 'string' && parsed.viVoice.trim()
+          ? parsed.viVoice.trim()
+          : DEFAULT_READER_SETTINGS.viVoice,
+      zhVoice:
+        typeof parsed.zhVoice === 'string' && parsed.zhVoice.trim()
+          ? parsed.zhVoice.trim()
+          : DEFAULT_READER_SETTINGS.zhVoice,
     };
   } catch {
     return DEFAULT_READER_SETTINGS;
