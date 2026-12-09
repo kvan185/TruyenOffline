@@ -1,7 +1,7 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from 'next';
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'http://localhost:8088';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:8088';
 
   return {
     rules: [

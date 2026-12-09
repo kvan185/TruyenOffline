@@ -5,9 +5,11 @@
   "scripts": {
     "dev": "next dev -p 8088",
     "build": "next build",
-    "start": "next start -p 8088"
+    "start": "next start -p 8088",
+    "sync-data": "node scripts/sync-data.mjs"
   },
   "dependencies": {
+    "@libsql/client": "^0.18.0",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

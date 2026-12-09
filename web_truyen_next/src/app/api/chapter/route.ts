@@ -1,48 +1,53 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { extractChapter } from '@/lib/chapterExtractor';
-import { getStoryBySlug } from '@/lib/database';
+import { getChapterData, getNovelBySlug, parseChapterParam } from '@/lib/novels';
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
   const slug = searchParams.get('slug');
-  const noStr = searchParams.get('no') || searchParams.get('chapNo');
+  const rawId = searchParams.get('id') || searchParams.get('no') || searchParams.get('chapNo');
 
-  if (!slug || !noStr) {
-    return NextResponse.json({ error: 'Missing slug or chapter number' }, { status: 400 });
+  if (!slug || !rawId) {
+    return NextResponse.json(
+      { success: false, error: 'Missing slug or chapter id' },
+      { status: 400 }
+    );
   }
 
-  const chapNo = parseInt(noStr, 10);
-  if (isNaN(chapNo) || chapNo < 1) {
-    return NextResponse.json({ error: 'Invalid chapter number' }, { status: 400 });
+  const chapId = parseChapterParam(rawId);
+  if (!chapId) {
+    return NextResponse.json(
+      { success: false, error: 'Invalid chapter id' },
+      { status: 400 }
+    );
   }
 
-  // Extract real chapter
-  const realChapter = extractChapter(slug, chapNo);
-  if (realChapter) {
-    return NextResponse.json({
+  const novel = getNovelBySlug(slug);
+  if (!novel) {
+    return NextResponse.json(
+      { success: false, error: 'Novel not found' },
+      { status: 404 }
+    );
+  }
+
+  const chapter = getChapterData(slug, chapId);
+  if (!chapter) {
+    return NextResponse.json(
+      { success: false, error: 'Chapter not found' },
+      { status: 404 }
+    );
+  }
+
+  return NextResponse.json(
+    {
       success: true,
-      chapter: realChapter
-    });
-  }
-
-  // Fallback to database sample or generic chapter if not found
-  const story = getStoryBySlug(slug);
-  const sample = story?.sampleChapters.find(c => c.no === chapNo);
-  if (sample) {
-    return NextResponse.json({
-      success: true,
-      chapter: sample
-    });
-  }
-
-  return NextResponse.json({
-    success: true,
-    chapter: {
-      no: chapNo,
-      title_vi: `Chương ${chapNo}`,
-      title_cn: `第${chapNo}章`,
-      content_vi: `Đang cập nhật nội dung chương ${chapNo}...`,
-      content_cn: `第${chapNo}章内容更新中...`
+      novel: novel.novel,
+      slug: novel.slug,
+      chapter,
+    },
+    {
+      headers: {
+        'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400',
+      },
     }
-  });
+  );
 }

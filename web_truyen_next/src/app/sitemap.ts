@@ -1,25 +1,27 @@
-import { MetadataRoute } from 'next';
-import { getAllStories } from '@/lib/stories';
+import type { MetadataRoute } from 'next';
+import { getAllNovels, getNovelBySlug } from '@/lib/novels';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'http://localhost:8088';
-  const stories = getAllStories();
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:8088';
+  const novels = getAllNovels();
 
-  const storyEntries: MetadataRoute.Sitemap = stories.map((s) => ({
-    url: `${baseUrl}/truyen/${s.slug}`,
+  const novelEntries: MetadataRoute.Sitemap = novels.map((n) => ({
+    url: `${baseUrl}/truyen/${n.slug}`,
     lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.8,
+    changeFrequency: 'daily',
+    priority: 0.9,
   }));
 
-  const chapterEntries: MetadataRoute.Sitemap = stories.flatMap((s) =>
-    s.chapters.map((ch) => ({
-      url: `${baseUrl}/truyen/${s.slug}/chuong-${ch.number}`,
+  const chapterEntries: MetadataRoute.Sitemap = novels.flatMap((n) => {
+    const detail = getNovelBySlug(n.slug);
+    if (!detail) return [];
+    return detail.chapters.map((ch) => ({
+      url: `${baseUrl}/truyen/${n.slug}/${ch.id}`,
       lastModified: new Date(),
-      changeFrequency: 'monthly',
+      changeFrequency: 'monthly' as const,
       priority: 0.7,
-    }))
-  );
+    }));
+  });
 
   return [
     {
@@ -28,13 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority: 1.0,
     },
-    {
-      url: `${baseUrl}/profile`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.5,
-    },
-    ...storyEntries,
+    ...novelEntries,
     ...chapterEntries,
   ];
 }

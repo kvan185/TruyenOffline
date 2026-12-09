@@ -9,6 +9,7 @@ keys/
 **/keys/
 .env
 .env.*
+!.env.example
 *.keystore
 *.jks
 *.pem
@@ -67,6 +68,14 @@ web_truyen_next/public/TruyenOffline.apk
 web_truyen_next/node_modules/
 web_truyen_next/.next/
 web_truyen_next/out/
+web_truyen_next/.vercel/
+web_truyen_next/tsconfig.tsbuildinfo
+web_truyen_next/data/private/
+web_truyen_next/data/novels/
+web_truyen_next/data/dict/
+*.db
+*.db-shm
+*.db-wal
 node_modules/
 
 # 6. Python / OS / Editor caches
