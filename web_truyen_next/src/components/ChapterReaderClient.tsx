@@ -113,8 +113,9 @@ export default function ChapterReaderClient({
   const [ttsPaused, setTtsPaused] = useState(false);
   const [ttsActiveIdx, setTtsActiveIdx] = useState<number>(-1);
   const [ttsActiveLang, setTtsActiveLang] = useState<'zh' | 'vi' | null>(null);
-  const [ttsSupported, setTtsSupported] = useState(true);
+  const [ttsErrorMsg, setTtsErrorMsg] = useState<string | null>(null);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const ttsSupported = true; // Universal support via /api/tts HTML5 <audio> fallback
 
   // Lazy mount comments chunk only when reader scrolls near bottom of chapter
   const [mountComments, setMountComments] = useState(false);
@@ -123,6 +124,9 @@ export default function ChapterReaderClient({
   const chapterBodyRef = useRef<HTMLDivElement | null>(null);
   const paraRefs = useRef<(HTMLDivElement | null)[]>([]);
   const ttsRunIdRef = useRef(0);
+  const ttsAudioRef = useRef<HTMLAudioElement | null>(null);
+  const ttsUsingAudioRef = useRef(false);
+  const ttsErrorCountRef = useRef(0);
   const settingsRef = useRef<ReaderSettings>(settings);
   settingsRef.current = settings;
 
@@ -175,10 +179,9 @@ export default function ChapterReaderClient({
     return () => observer.disconnect();
   }, [novelSlug, chapter.id]);
 
-  // 2. Detect Web Speech API voices
+  // 2. Detect Web Speech API voices (optional acceleration when native voice exists)
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      setTtsSupported(false);
       return;
     }
     const loadVoices = () => {
@@ -191,6 +194,17 @@ export default function ChapterReaderClient({
       window.speechSynthesis.removeEventListener('voiceschanged', loadVoices);
     };
   }, []);
+
+  // Keep live HTML5 <audio> playbackRate synced when user drags speed sliders
+  useEffect(() => {
+    const audio = ttsAudioRef.current;
+    if (!audio || !ttsUsingAudioRef.current) return;
+    if (ttsActiveLang === 'zh') {
+      audio.playbackRate = settings.zhRate;
+    } else if (ttsActiveLang === 'vi') {
+      audio.playbackRate = settings.viRate;
+    }
+  }, [settings.zhRate, settings.viRate, ttsActiveLang]);
 
   // 3. Save reading progress in background & track chapter-body scroll percentage
   useEffect(() => {
@@ -254,9 +268,26 @@ export default function ChapterReaderClient({
     });
   }, []);
 
-  // 4. Stop TTS helper
+  // 4. Stop TTS helper (stops both Web Speech API and HTML5 Audio fallback)
+  const cleanupAudioElement = useCallback(() => {
+    const audio = ttsAudioRef.current;
+    if (audio) {
+      audio.onended = null;
+      audio.onerror = null;
+      audio.pause();
+      audio.removeAttribute('src');
+      try {
+        audio.load();
+      } catch {
+        // ignore
+      }
+    }
+    ttsUsingAudioRef.current = false;
+  }, []);
+
   const stopTts = useCallback(() => {
     ttsRunIdRef.current += 1;
+    cleanupAudioElement();
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
@@ -264,29 +295,155 @@ export default function ChapterReaderClient({
     setTtsPaused(false);
     setTtsActiveIdx(-1);
     setTtsActiveLang(null);
-  }, []);
+    setTtsErrorMsg(null);
+  }, [cleanupAudioElement]);
 
   // Cleanup TTS on chapter change or unmount
   useEffect(() => {
     return () => {
       ttsRunIdRef.current += 1;
+      cleanupAudioElement();
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
     };
-  }, [chapter.id]);
+  }, [chapter.id, cleanupAudioElement]);
 
-  // 5. Core TTS speech queue engine
+  // 5. Core Hybrid TTS speech queue engine (Native Voice when available + Server /api/tts MP3 fallback)
   const speakFromParagraph = useCallback(
     (startIdx: number) => {
-      if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-      const synth = window.speechSynthesis;
-      synth.cancel();
+      if (typeof window === 'undefined') return;
+      cleanupAudioElement();
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
 
       const runId = ++ttsRunIdRef.current;
+      ttsErrorCountRef.current = 0;
+      setTtsErrorMsg(null);
       setShowTtsDock(true);
       setTtsPlaying(true);
       setTtsPaused(false);
+
+      const buildTtsUrl = (lang: 'zh' | 'vi', text: string) =>
+        `/api/tts?lang=${lang}&text=${encodeURIComponent(text)}`;
+
+      const resolveStep = (
+        paraIdx: number,
+        phase: 'zh' | 'vi'
+      ): {
+        lang: 'zh' | 'vi';
+        text: string;
+        nextParaIdx: number;
+        nextPhase: 'zh' | 'vi';
+      } | null => {
+        if (paraIdx < 0 || paraIdx >= chapter.paragraphs.length) return null;
+        const p = chapter.paragraphs[paraIdx];
+        const curMode = settingsRef.current.mode;
+        const mode: 'vi' | 'zh' | 'zh-vi' =
+          curMode === 'vi' ? 'vi' : curMode === 'cn' ? 'zh' : 'zh-vi';
+
+        const cnText = (p.cn || '').trim();
+        const viText = (p.vi || '').trim();
+
+        if (mode === 'vi') {
+          return { lang: 'vi', text: viText, nextParaIdx: paraIdx + 1, nextPhase: 'vi' };
+        }
+        if (mode === 'zh') {
+          return { lang: 'zh', text: cnText, nextParaIdx: paraIdx + 1, nextPhase: 'zh' };
+        }
+        if (phase === 'zh') {
+          if (cnText) {
+            return {
+              lang: 'zh',
+              text: cnText,
+              nextParaIdx: viText ? paraIdx : paraIdx + 1,
+              nextPhase: viText ? 'vi' : 'zh',
+            };
+          }
+          return { lang: 'vi', text: viText, nextParaIdx: paraIdx + 1, nextPhase: 'zh' };
+        }
+        return { lang: 'vi', text: viText, nextParaIdx: paraIdx + 1, nextPhase: 'zh' };
+      };
+
+      // Silently warm up HTTP cache for the upcoming utterance so transitions have ~0ms gap
+      const prefetchNextAudio = (nIdx: number, nPhase: 'zh' | 'vi') => {
+        const nextInfo = resolveStep(nIdx, nPhase);
+        if (!nextInfo || !nextInfo.text) return;
+        const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+        const curVoices = synth ? synth.getVoices() : [];
+        const hasNative = Boolean(
+          pickBestVoice(curVoices.length ? curVoices : voices, nextInfo.lang)
+        );
+        if (!hasNative) {
+          void fetch(buildTtsUrl(nextInfo.lang, nextInfo.text)).catch(() => {});
+        }
+      };
+
+      const playViaServerAudio = (
+        lang: 'zh' | 'vi',
+        text: string,
+        nextParaIdx: number,
+        nextPhase: 'zh' | 'vi'
+      ) => {
+        if (ttsRunIdRef.current !== runId) return;
+        let audio = ttsAudioRef.current;
+        if (!audio) {
+          audio = new Audio();
+          audio.preload = 'auto';
+          ttsAudioRef.current = audio;
+        }
+        cleanupAudioElement();
+        ttsUsingAudioRef.current = true;
+
+        const rate = lang === 'zh' ? settingsRef.current.zhRate : settingsRef.current.viRate;
+        audio.src = buildTtsUrl(lang, text);
+        audio.playbackRate = rate;
+        audio.defaultPlaybackRate = rate;
+
+        prefetchNextAudio(nextParaIdx, nextPhase);
+
+        audio.onended = () => {
+          if (ttsRunIdRef.current !== runId) return;
+          ttsErrorCountRef.current = 0;
+          ttsUsingAudioRef.current = false;
+          speakStep(nextParaIdx, nextPhase);
+        };
+
+        audio.onerror = () => {
+          if (ttsRunIdRef.current !== runId) return;
+          ttsUsingAudioRef.current = false;
+          ttsErrorCountRef.current += 1;
+          if (ttsErrorCountRef.current >= 3) {
+            // Circuit breaker: NEVER spiral into runaway paragraph/chapter skipping!
+            setTtsPlaying(false);
+            setTtsPaused(false);
+            setTtsErrorMsg('Không thể tải âm thanh TTS — vui lòng kiểm tra kết nối.');
+            return;
+          }
+          setTimeout(() => {
+            if (ttsRunIdRef.current === runId) {
+              speakStep(nextParaIdx, nextPhase);
+            }
+          }, 400);
+        };
+
+        const playPromise = audio.play();
+        if (playPromise !== undefined) {
+          playPromise.catch((err: unknown) => {
+            if (ttsRunIdRef.current !== runId) return;
+            const errName = err instanceof Error ? err.name : '';
+            if (errName === 'AbortError') return;
+            if (errName === 'NotAllowedError') {
+              setTtsPlaying(false);
+              setTtsPaused(false);
+              setTtsErrorMsg(' Bấm nút "Phát" để cho phép trình duyệt phát âm thanh.');
+              return;
+            }
+            audio?.onerror?.(new Event('error'));
+          });
+        }
+      };
 
       const speakStep = (paraIdx: number, phase: 'zh' | 'vi') => {
         if (ttsRunIdRef.current !== runId) return;
@@ -307,56 +464,15 @@ export default function ChapterReaderClient({
           return;
         }
 
-        const p = chapter.paragraphs[paraIdx];
-        const curMode = settingsRef.current.mode;
-        const mode: 'vi' | 'zh' | 'zh-vi' =
-          curMode === 'vi' ? 'vi' : curMode === 'cn' ? 'zh' : 'zh-vi';
-
-        // Decide what text to speak at this step
-        const cnText = (p.cn || '').trim();
-        const viText = (p.vi || '').trim();
-
-        let langToSpeak: 'zh' | 'vi' = phase;
-        let textToSpeak = '';
-        let nextParaIdx = paraIdx;
-        let nextPhase: 'zh' | 'vi' = 'zh';
-
-        if (mode === 'vi') {
-          langToSpeak = 'vi';
-          textToSpeak = viText;
-          nextParaIdx = paraIdx + 1;
-          nextPhase = 'vi';
-        } else if (mode === 'zh') {
-          langToSpeak = 'zh';
-          textToSpeak = cnText;
-          nextParaIdx = paraIdx + 1;
-          nextPhase = 'zh';
-        } else {
-          // zh-vi alternating
-          if (phase === 'zh') {
-            if (cnText) {
-              langToSpeak = 'zh';
-              textToSpeak = cnText;
-              nextParaIdx = viText ? paraIdx : paraIdx + 1;
-              nextPhase = viText ? 'vi' : 'zh';
-            } else {
-              langToSpeak = 'vi';
-              textToSpeak = viText;
-              nextParaIdx = paraIdx + 1;
-              nextPhase = 'zh';
-            }
-          } else {
-            langToSpeak = 'vi';
-            textToSpeak = viText;
-            nextParaIdx = paraIdx + 1;
-            nextPhase = 'zh';
-          }
-        }
-
-        if (!textToSpeak) {
-          speakStep(nextParaIdx, nextPhase);
+        const step = resolveStep(paraIdx, phase);
+        if (!step || !step.text) {
+          const fallbackNextIdx = step ? step.nextParaIdx : paraIdx + 1;
+          const fallbackNextPhase = step ? step.nextPhase : 'zh';
+          speakStep(fallbackNextIdx, fallbackNextPhase);
           return;
         }
+
+        const { lang: langToSpeak, text: textToSpeak, nextParaIdx, nextPhase } = step;
 
         setTtsActiveIdx(paraIdx);
         setTtsActiveLang(langToSpeak);
@@ -366,26 +482,39 @@ export default function ChapterReaderClient({
           el.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
 
+        const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+        const currentVoices = synth ? synth.getVoices() : [];
+        const chosenVoice = synth
+          ? pickBestVoice(currentVoices.length ? currentVoices : voices, langToSpeak)
+          : null;
+
+        // If browser lacks a native voice for this language (e.g. Cốc Cốc lacks vi-VN,
+        // Linux Electron/Antigravity lacks both zh-CN & vi-VN), use /api/tts HTML5 <audio> directly!
+        if (!synth || !chosenVoice) {
+          playViaServerAudio(langToSpeak, textToSpeak, nextParaIdx, nextPhase);
+          return;
+        }
+
+        ttsUsingAudioRef.current = false;
+        prefetchNextAudio(nextParaIdx, nextPhase);
+
         const utter = new SpeechSynthesisUtterance(textToSpeak);
         utter.lang = langToSpeak === 'zh' ? 'zh-CN' : 'vi-VN';
+        utter.voice = chosenVoice;
         utter.rate =
           langToSpeak === 'zh' ? settingsRef.current.zhRate : settingsRef.current.viRate;
 
-        const currentVoices = synth.getVoices();
-        const chosenVoice = pickBestVoice(
-          currentVoices.length ? currentVoices : voices,
-          langToSpeak
-        );
-        if (chosenVoice) utter.voice = chosenVoice;
-
         utter.onend = () => {
           if (ttsRunIdRef.current !== runId) return;
+          ttsErrorCountRef.current = 0;
           speakStep(nextParaIdx, nextPhase);
         };
+
         utter.onerror = (ev) => {
           if (ttsRunIdRef.current !== runId) return;
           if (ev.error === 'interrupted' || ev.error === 'canceled') return;
-          speakStep(nextParaIdx, nextPhase);
+          // Native voice failed mid-flight -> seamlessly fall back to Server Audio for THIS sentence!
+          playViaServerAudio(langToSpeak, textToSpeak, nextParaIdx, nextPhase);
         };
 
         synth.speak(utter);
@@ -395,7 +524,7 @@ export default function ChapterReaderClient({
       const initialPhase: 'zh' | 'vi' = curMode === 'vi' ? 'vi' : 'zh';
       speakStep(Math.max(0, startIdx), initialPhase);
     },
-    [chapter.paragraphs, nextChapter, novelSlug, router, voices]
+    [chapter.paragraphs, cleanupAudioElement, nextChapter, novelSlug, router, voices]
   );
 
   // Auto-continue TTS if user came from auto-advance on previous chapter
@@ -413,18 +542,24 @@ export default function ChapterReaderClient({
   }, [hydrated, chapter.id, speakFromParagraph]);
 
   const toggleTtsPlayPause = useCallback(() => {
-    if (!ttsSupported) return;
-    const synth = window.speechSynthesis;
     if (ttsPlaying && !ttsPaused) {
-      synth.pause();
+      if (ttsUsingAudioRef.current && ttsAudioRef.current) {
+        ttsAudioRef.current.pause();
+      } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.pause();
+      }
       setTtsPaused(true);
     } else if (ttsPlaying && ttsPaused) {
-      synth.resume();
+      if (ttsUsingAudioRef.current && ttsAudioRef.current) {
+        void ttsAudioRef.current.play().catch(() => {});
+      } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.resume();
+      }
       setTtsPaused(false);
     } else {
       speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : 0);
     }
-  }, [ttsSupported, ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph]);
+  }, [ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph]);
 
   // 6. Keyboard shortcuts (ArrowLeft / ArrowRight / 1 / 2 / 3 / Escape)
   useEffect(() => {
@@ -501,17 +636,29 @@ export default function ChapterReaderClient({
 
   const speakWordZh = useCallback(
     (word: string) => {
-      if (!ttsSupported || !word) return;
-      const synth = window.speechSynthesis;
-      synth.cancel();
-      const utter = new SpeechSynthesisUtterance(word);
-      utter.lang = 'zh-CN';
-      utter.rate = Math.min(1.0, settingsRef.current.zhRate);
-      const v = pickBestVoice(synth.getVoices().length ? synth.getVoices() : voices, 'zh');
-      if (v) utter.voice = v;
-      synth.speak(utter);
+      if (!word || typeof window === 'undefined') return;
+      const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+      const curVoices = synth ? synth.getVoices() : [];
+      const v = synth ? pickBestVoice(curVoices.length ? curVoices : voices, 'zh') : null;
+      if (synth && v) {
+        synth.cancel();
+        const utter = new SpeechSynthesisUtterance(word);
+        utter.lang = 'zh-CN';
+        utter.voice = v;
+        utter.rate = Math.min(1.0, settingsRef.current.zhRate);
+        utter.onerror = () => {
+          const a = new Audio(`/api/tts?lang=zh&text=${encodeURIComponent(word)}`);
+          a.playbackRate = Math.min(1.0, settingsRef.current.zhRate);
+          void a.play().catch(() => {});
+        };
+        synth.speak(utter);
+      } else {
+        const a = new Audio(`/api/tts?lang=zh&text=${encodeURIComponent(word)}`);
+        a.playbackRate = Math.min(1.0, settingsRef.current.zhRate);
+        void a.play().catch(() => {});
+      }
     },
-    [ttsSupported, voices]
+    [voices]
   );
 
   const toggleRevealVi = (idx: number) => {
@@ -1019,10 +1166,12 @@ export default function ChapterReaderClient({
                 ⏭
               </button>
               <span className="tts-status">
-                {!ttsSupported
-                  ? 'Trình duyệt không hỗ trợ TTS'
+                {ttsErrorMsg
+                  ? ttsErrorMsg
                   : ttsActiveIdx >= 0
-                  ? `Đoạn ${ttsActiveIdx + 1}/${chapter.paragraphs.length}`
+                  ? `Đoạn ${ttsActiveIdx + 1}/${chapter.paragraphs.length}${
+                      ttsActiveLang ? ` (${ttsActiveLang === 'zh' ? 'Trung' : 'Việt'})` : ''
+                    }`
                   : 'Sẵn sàng'}
               </span>
             </div>
