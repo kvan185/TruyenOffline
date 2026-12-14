@@ -1,0 +1,293 @@
+{
+  "id": 226,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 14,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 27,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 46,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第226章 动摇者",
+      "vi": "Chương 226: Kẻ dao động"
+    },
+    {
+      "id": 1,
+      "cn": "略显急促的脚步声打破了大圣堂中的宁静，正在向一旁的助祭分派事务的瓦伦丁主教听到声音抬起头来，看到迎面向自己走来的是凡娜的身影。",
+      "vi": "Tiếng bước chân hơi gấp gáp phá vỡ sự tĩnh lặng trong Đại Thánh Đường. Valentine, đang phân công công việc cho một phó tế bên cạnh, ngẩng đầu lên khi nghe thấy âm thanh, và nhận ra bóng dáng đang tiến về phía mình là Fanna."
+    },
+    {
+      "id": 2,
+      "cn": "主教挥手让身旁的助祭和侍从暂时退下，目光落在凡娜身上：“我还以为你会在家中多休息两天。”",
+      "vi": "Vị giám mục vẫy tay cho phó tế và thị tùng lui ra, ánh mắt dừng lại trên người Fanna: \"Tôi tưởng cô sẽ nghỉ ngơi thêm vài ngày ở nhà.\""
+    },
+    {
+      "id": 3,
+      "cn": "“很遗憾，看样子我并没有这个余裕，”凡娜摇了摇头，表情略有些严肃，“发生什么事情了？我看到许多神官行色匆匆，还听说有一队苦修士被送进了观星井内……跟今天的日出有关吗？”",
+      "vi": "\"Rất tiếc, dường như tôi không có đủ thời gian rảnh rỗi,\" Fanna lắc đầu, vẻ mặt hơi nghiêm túc, \"Đã xảy ra chuyện gì? Tôi thấy nhiều tư tế đi lại vội vã, và còn nghe nói một đội khổ tu sĩ đã được đưa vào Giếng Quan Sát... Có liên quan đến bình minh hôm nay không?\""
+    },
+    {
+      "id": 4,
+      "cn": "“是的，”瓦伦丁点了点头，神色肃然，“今天的日出比平常晚了十五分钟——而且不是因局部异常天象导致的黎明推迟，我收到从其他城邦和海上联络节点传来的灵能传讯，全世界所有地方都观察到了这异常情况。”",
+      "vi": "\"Đúng vậy,\" Valentine gật đầu, thần thái trang nghiêm, \"Bình minh hôm nay muộn hơn thường lệ mười lăm phút — và không phải do dị tượng thiên văn cục bộ gây ra sự trì hoãn của rạng đông. Tôi đã nhận được thông điệp linh năng từ các thành bang khác và các điểm liên lạc trên biển, mọi nơi trên thế giới đều quan sát thấy hiện tượng bất thường này.\""
+    },
+    {
+      "id": 5,
+      "cn": "“……这个世界被‘世界之创’多照耀了十五分钟……”凡娜眉头一点点皱了起来，“现在有受损报告吗？”",
+      "vi": "\"……Thế giới này đã được 'Sáng Tạo Thế Giới' chiếu rọi thêm mười lăm phút……\" Fanna nhíu mày dần, \"Bây giờ có báo cáo thiệt hại không?\""
+    },
+    {
+      "id": 6,
+      "cn": "“没有，仅仅一次黎明的推迟还不至于引发什么问题，十五分钟的夜幕尚在城邦庇护的冗余范围内，”老主教摇了摇头，“真正令人不安的是全世界都观察到同一现象，这说明问题并不出在地表与海面。”",
+      "vi": "\"Chưa có. Chỉ một lần trì hoãn bình minh như vậy chưa đủ để gây ra vấn đề gì, mười lăm phút màn đêm vẫn nằm trong phạm vi dự phòng của sự che chở bởi thành bang,\" vị giám mục già lắc đầu, \"Điều thực sự đáng lo ngại là cả thế giới đều quan sát thấy cùng một hiện tượng, điều này cho thấy vấn đề không nằm ở bề mặt đất và mặt biển.\""
+    },
+    {
+      "id": 7,
+      "cn": "“……是异象001本身的运行发生了改变，”凡娜当然知道老主教在担心什么，“无名王者陵墓那边没有通告？”",
+      "vi": "\"……Là bản thân Dị Tượng 001 đã thay đổi hoạt động,\" Fanna đương nhiên biết vị giám mục già đang lo lắng điều gì, \"Bên Lăng Mộ của Vị Vua Vô Danh không có thông báo nào sao?\""
+    },
+    {
+      "id": 8,
+      "cn": "瓦伦丁轻轻摇了摇头。",
+      "vi": "Valentine khẽ lắc đầu."
+    },
+    {
+      "id": 9,
+      "cn": "“没有任何动静，所以这可能只是一次微小的……‘变故’，并不涉及异象001的本质改变，但……恐怕大部分人都不会就此放下心来，我们起码要看到今天的太阳正常落下，看到第二天的太阳正常升起，才敢稍微松一口气。”",
+      "vi": "\"Không có bất kỳ động tĩnh nào, vì vậy đây có thể chỉ là một…… 'biến cố' nhỏ, không liên quan đến sự thay đổi bản chất của Dị Tượng 001. Nhưng…… e rằng phần lớn mọi người sẽ không yên tâm vì điều này. Chúng ta ít nhất phải thấy mặt trời hôm nay lặn bình thường, thấy mặt trời ngày mai mọc bình thường, mới dám thở phào nhẹ nhõm.\""
+    },
+    {
+      "id": 10,
+      "cn": "凡娜沉吟不语，过了片刻才问道：“城里的普通人没有受影响吗？”",
+      "vi": "Fanna trầm ngâm không nói, sau một lúc mới hỏi: \"Người dân thường trong thành phố có bị ảnh hưởng không?\""
+    },
+    {
+      "id": 11,
+      "cn": "“暂时还没有太大波动——一部分人没有注意到这十五分钟的延迟，另一部分有所察觉的市民应该也没意识到这件事的严重性。我已经向政务厅发信，让他们那边评估一下后续是否需要发布安抚、引导性质的公告出来。现在这件事还没那么大影响，官方过于积极的解释反而可能导致民众不安——尤其是我们刚刚经历了那么大一场灾害。”",
+      "vi": "\"Tạm thời chưa có biến động lớn — một phần người dân không nhận ra sự chậm trễ mười lăm phút này, phần khác có thể đã nhận ra nhưng chưa ý thức được mức độ nghiêm trọng của sự việc. Tôi đã gửi thư đến Phòng Chính Vụ, yêu cầu họ đánh giá xem có cần phát hành thông cáo trấn an, định hướng hay không. Hiện tại sự việc chưa có tác động lớn, giải thích quá tích cực từ phía chính quyền ngược lại có thể gây bất an cho dân chúng — đặc biệt là chúng ta vừa trải qua một thảm họa lớn như vậy.\""
+    },
+    {
+      "id": 12,
+      "cn": "凡娜默默听着老主教的分析，并没有插什么话，作为一名把大部分精力都放在战斗任务上的审判官，她知道自己对这方面的事务并不专业，只是时不时露出若有所思的神色，显示她的心情并不像表面看起来那么平静。",
+      "vi": "Fanna lặng lẽ lắng nghe phân tích của vị giám mục già, không xen lời gì. Là một thẩm phán dành phần lớn năng lượng cho các nhiệm vụ chiến đấu, cô biết mình không chuyên môn về những vấn đề này, chỉ thỉnh thoảng lộ vẻ suy tư, cho thấy tâm trạng của cô không bình tĩnh như vẻ bề ngoài."
+    },
+    {
+      "id": 13,
+      "cn": "瓦伦丁看着神色间隐有忧虑的凡娜：“你在想什么？”",
+      "vi": "Valentine nhìn Fanna với vẻ lo âu ẩn hiện trong ánh mắt: \"Cô đang nghĩ gì?\""
+    },
+    {
+      "id": 14,
+      "cn": "“只是有些感慨，”凡娜轻声叹息，摇了摇头，“每当出现一次超凡灾害，就会愈发意识到我们如今生存的这个世界是多么脆弱……城邦，教廷，远洋舰船，我们引以为傲的一切，似乎都建立在一层轻薄脆弱的冰面上，随便哪条裂缝没有被及时发现，我们就会消失在这个世界上……”",
+      "vi": "\"Chỉ là có chút cảm khái,\" Fanna khẽ thở dài, lắc đầu, \"Mỗi khi một thảm họa siêu nhiên xảy ra, tôi càng ý thức rõ hơn thế giới mà chúng ta đang sống hiện tại mong manh đến nhường nào…… Thành bang, Giáo廷, những con tàu viễn dương, tất cả những gì chúng ta tự hào, dường như đều được xây dựng trên một lớp băng mỏng manh, chỉ cần một vết nứt nào đó không được phát hiện kịp thời, chúng ta sẽ biến mất khỏi thế giới này……\""
+    },
+    {
+      "id": 15,
+      "cn": "“这正是我们永远保持警惕与坚韧的意义所在，”瓦伦丁沉声说道，并注视着年轻审判官的眼睛，“凡娜，你平常很少像这样感慨些什么……发生什么事情了？”",
+      "vi": "“Đó chính là ý nghĩa của việc chúng ta luôn duy trì sự cảnh giác và kiên cường,” Valentine trầm giọng nói, ánh mắt nhìn thẳng vào đôi mắt của vị thẩm phán trẻ tuổi, “Fanna, bình thường cô hiếm khi lại cảm thán như vậy… Chuyện gì đã xảy ra?”"
+    },
+    {
+      "id": 16,
+      "cn": "凡娜沉默下来，过了几秒钟后，她才仿佛下定了什么决心，对瓦伦丁主教说道：“有两件事，第一件……我昨天再次见到了那位‘邓肯船长’。”",
+      "vi": "Fanna im lặng, vài giây sau, cô dường như đã hạ quyết tâm, nói với Giám mục Valentine: “Có hai chuyện, chuyện thứ nhất… hôm qua tôi lại gặp ‘Thuyền trưởng Duncan’.”"
+    },
+    {
+      "id": 17,
+      "cn": "瓦伦丁先是眼神凝重下来，但在片刻之后，他却又一声轻叹：“其实也算预料之内。”",
+      "vi": "Valentine trước tiên ánh mắt trở nên ngưng trọng, nhưng chỉ một lát sau, ông lại khẽ thở dài: “Thực ra cũng nằm trong dự liệu.”"
+    },
+    {
+      "id": 18,
+      "cn": "他顿了顿，接着说道：“我们至今对那位幽灵船长在你身上留下的烙印还没有任何办法，甚至现在连整个普兰德城邦都有可能已经与那位船长建立了联系，他来找你……是迟早的事。他都跟你说什么了？”",
+      "vi": "Ông dừng lại một nhịp, rồi tiếp lời: “Cho đến nay, chúng ta vẫn chưa có cách nào xử lý vết ấn mà vị thuyền trưởng ma ám ấy để lại trên người cô, thậm chí bây giờ có thể cả thành bang Pland đều đã thiết lập liên lạc với vị thuyền trưởng đó. Việc ông ấy tìm đến cô… chỉ là vấn đề thời gian. Ông ấy đã nói gì với cô?”"
+    },
+    {
+      "id": 19,
+      "cn": "“……大部分是闲聊。”凡娜语气略有些古怪地说道。",
+      "vi": "“…Phần lớn là chuyện trò phiếm.” Fanna nói với giọng hơi kỳ quặc."
+    },
+    {
+      "id": 20,
+      "cn": "“……闲聊？”这次瓦伦丁终于有些意外地挑了一下眉，“你是说，失乡号的船长，从亚空间归还的阴影，逆转历史污染并带走太阳碎片的‘邓肯’，专门找到你，就跟你闲聊？”",
+      "vi": "“…Chuyện trò phiếm?” Lần này Valentine cuối cùng cũng tỏ ra bất ngờ, khẽ nhướng mày, “Ý cô là, thuyền trưởng của Tàu Mất Tích, bóng tối được trả về từ Á Không Gian, kẻ đảo ngược ô nhiễm lịch sử và mang đi Mảnh Mặt Trời ‘Duncan’, đã đích thân tìm đến cô, chỉ để nói chuyện phiếm?”"
+    },
+    {
+      "id": 21,
+      "cn": "“我就知道您会是这个反应——我也不敢相信，说真的，他如果告诉我他有一个征服世界的计划我都相信，但……”凡娜叹了口气，随后在接下来的十几分钟内，她将自己昨夜与邓肯的交谈一五一十地告诉了眼前的老人。",
+      "vi": "“Tôi biết ngài sẽ phản ứng như vậy — tôi cũng không tin nổi, thật đấy, nếu ông ấy bảo tôi rằng ông ấy có kế hoạch chinh phục thế giới, tôi còn tin, nhưng…” Fanna thở dài, rồi trong mười mấy phút tiếp theo, cô kể lại từng chi tiết cuộc trò chuyện đêm qua với Duncan cho người đàn ông lớn tuổi trước mặt."
+    },
+    {
+      "id": 22,
+      "cn": "瓦伦丁揉着额头听完了凡娜的转述，这位面临末日危局都不曾动摇过的老主教，这时候脸上却带着难以掩饰的困扰与疲惫。",
+      "vi": "Valentine xoa trán, nghe xong lời thuật lại của Fanna. Vị giám mục già từng không hề dao động trước nguy cơ tận thế, lúc này lại mang trên gương mặt vẻ phiền muộn và mệt mỏi khó che giấu."
+    },
+    {
+      "id": 23,
+      "cn": "但在短暂的困扰之色过后，他还是抬起头来，语气有些复杂地说道：“凡娜，其实我从昨夜开始就在思考一个问题。”",
+      "vi": "Nhưng sau khoảnh khắc bối rối ngắn ngủi, ông vẫn ngẩng đầu lên, giọng nói có chút phức tạp: “Fanna, thực ra từ đêm qua tôi đã bắt đầu suy nghĩ về một vấn đề.”"
+    },
+    {
+      "id": 24,
+      "cn": "“什么问题？”",
+      "vi": "“Vấn đề gì?”"
+    },
+    {
+      "id": 25,
+      "cn": "“……你是和邓肯船长有过两次直接交流的，在你看来，那个‘幽灵船长’……像是一个来自亚空间的入侵者吗？”",
+      "vi": "“…Cô là người đã có hai lần giao tiếp trực tiếp với Thuyền trưởng Duncan. Trong mắt cô, vị ‘thuyền trưởng ma ám’ đó… có giống một kẻ xâm nhập từ Á Không Gian không?”"
+    },
+    {
+      "id": 26,
+      "cn": "“您……这是什么意思？”凡娜脸色略微变化，谨慎地问道，“失乡号坠入亚空间并返航是一件有明确……”",
+      "vi": "“Ngài… ý ngài là gì?” Sắc mặt Fanna hơi biến đổi, cẩn thận hỏi, “Việc Tàu Mất Tích rơi vào Á Không Gian và quay về là một sự kiện có bằng chứng rõ ràng…”"
+    },
+    {
+      "id": 27,
+      "cn": "“我并不是怀疑这一点，我当然知道失乡号从亚空间返航的记录，只是你仔细回忆回忆，完全受到亚空间影响的人应该是怎样的状态，以及……真正的亚空间入侵者，有没有可能理智地与人交谈，而且在这个过程中不造成不受控的污染？”",
+      "vi": "“Tôi không hề nghi ngờ điều đó, tôi当然 biết hồ sơ về việc Tàu Mất Tích quay về từ Á Không Gian. Chỉ là cô hãy nhớ lại kỹ xem, một người hoàn toàn chịu ảnh hưởng của Á Không Gian nên ở trong trạng thái như thế nào, và… một kẻ xâm nhập thực sự từ Á Không Gian, liệu có thể trò chuyện lý trí với con người, mà trong quá trình đó không gây ra ô nhiễm mất kiểm soát không?”"
+    },
+    {
+      "id": 28,
+      "cn": "这一次，凡娜迟疑起来，她无法像刚才那样不假思索地给出回应，犹豫了好几秒钟才开口：“从所有的案例和对亚空间的基础认知判断……这不可能。”",
+      "vi": "Lần này, Fanna do dự. Cô không thể trả lời một cách không suy nghĩ như lúc nãy, phải chần chừ vài giây mới lên tiếng: “Dựa trên tất cả các trường hợp và nhận thức cơ bản về Á Không Gian… điều đó là bất khả thi.”"
+    },
+    {
+      "id": 29,
+      "cn": "“在对遭受过‘深层’污染的人进行精神检定时，有这样一条最简单有效的判断标准——能理智说话的，就是有救的，起码是还没有完全转化的，”瓦伦丁主教点了点头，“亚空间的污染非常致命，也正因此，历史上从未出现过能维持清醒的亚空间污染者或入侵者，疯狂是他们抹不掉的特征，而我们……或许也可以把这个简单的判断标准用在失乡号和它的船长身上。”",
+      "vi": "“Khi tiến hành kiểm tra tinh thần đối với những người bị ô nhiễm ‘sâu’, có một tiêu chí đánh giá đơn giản và hiệu quả nhất — ai có thể nói chuyện lý trí, thì vẫn còn cứu được, ít nhất là chưa hoàn toàn biến đổi,” Giám mục Valentine gật đầu, “Ô nhiễm của Á Không Gian cực kỳ chết chóc, và chính vì vậy, trong lịch sử chưa bao giờ xuất hiện một kẻ bị ô nhiễm hay xâm nhập từ Á Không Gian mà vẫn giữ được tỉnh táo. Sự điên loạn là đặc điểm không thể xóa nhòa của chúng, và chúng ta… có lẽ cũng có thể áp dụng tiêu chí đơn giản này cho Tàu Mất Tích và thuyền trưởng của nó.”"
+    },
+    {
+      "id": 30,
+      "cn": "“……您的意思是，那个‘邓肯船长’极有可能是保留着人性的？”",
+      "vi": "“……Ý ngài là, ‘Thuyền trưởng Duncan’ kia rất có khả năng vẫn đang giữ lại nhân tính?”"
+    },
+    {
+      "id": 31,
+      "cn": "“或者是取回了人性，”瓦伦丁主教纠正着这个细微的差别，“在早期的记录中，有明确的失乡号无差别袭击以及邓肯船长陷入疯狂的目击报告，那时候的他显然符合亚空间入侵者的标准。”",
+      "vi": "“Hoặc là đã lấy lại được nhân tính,” Giám mục Valentine đính chính về sự khác biệt tinh vi ấy, “Trong các ghi chép ban đầu, có những báo cáo chứng kiến rõ ràng về việc tàu Mất Tích tấn công không phân biệt đối tượng và Thuyền trưởng Duncan rơi vào điên loạn. Lúc đó, ông ta rõ ràng đáp ứng tiêu chuẩn của kẻ xâm nhập từ Á Không Gian.”"
+    },
+    {
+      "id": 32,
+      "cn": "凡娜思索着，越思索脸上的表情越是难以置信：“这可能吗？在彻底被亚空间污染转化之后……竟还能取回人性，这……”",
+      "vi": "Fanna suy tư, càng nghĩ, biểu cảm trên gương mặt cô càng trở nên khó tin: “Điều này có thể sao? Sau khi bị ô nhiễm và chuyển hóa hoàn toàn bởi Á Không Gian… lại vẫn có thể lấy lại được nhân tính, điều này…”"
+    },
+    {
+      "id": 33,
+      "cn": "“如果这不可能，你如何解释那个与你‘闲聊’的邓肯船长？”瓦伦丁主教轻声打断了凡娜，随后他顿了顿，提醒道，“别忘了那个‘第零条定律’。”",
+      "vi": "“Nếu điều đó là bất khả thi, cô giải thích thế nào về Thuyền trưởng Duncan đã ‘tán gẫu’ với cô?” Giám mục Valentine nhẹ nhàng ngắt lời Fanna, rồi ông dừng lại một nhịp, nhắc nhở: “Đừng quên ‘Định luật số không’.”"
+    },
+    {
+      "id": 34,
+      "cn": "凡娜一怔，紧接着反应过来：“永远存在不符合认知或超出定义的异常与异象……”",
+      "vi": "Fanna sững sờ, rồi lập tức phản ứng: “Luôn tồn tại những dị thường và dị tượng không phù hợp với nhận thức hoặc vượt quá định nghĩa…”"
+    },
+    {
+      "id": 35,
+      "cn": "大圣堂中一时间安静下来，这份静默持续了不知多久，瓦伦丁才突然说道：“但我们仍不能据此就把失乡号和它的船长当成无害的，你明白吗？",
+      "vi": "Đại Thánh Đường bỗng chốc chìm vào tĩnh lặng. Sự im lặng ấy kéo dài không biết bao lâu, rồi Valentine mới đột ngột lên tiếng: “Nhưng chúng ta vẫn không thể vì thế mà coi tàu Mất Tích và thuyền trưởng của nó là vô hại, cô hiểu chứ?”"
+    },
+    {
+      "id": 36,
+      "cn": "“它终究是从亚空间返航，那位船长即便取回了人性，也很难说他此刻是在以一种怎样的视角来看待我们这些……‘凡人’。",
+      "vi": "“Nó rốt cuộc là đã quay trở về từ Á Không Gian. Vị thuyền trưởng ấy, dù đã lấy lại được nhân tính, cũng khó mà nói được rằng lúc này ông ta đang nhìn chúng ta — những ‘phàm nhân’ — bằng góc nhìn như thế nào.”"
+    },
+    {
+      "id": 37,
+      "cn": "“而且我们也不能自己贸然下判断，要把目前所掌握的情报都上报给教皇冕下，看她是如何看待这件事。”",
+      "vi": "“Hơn nữa, chúng ta cũng không thể tự tiện đưa ra phán đoán. Phải báo cáo toàn bộ tình báo hiện có lên Đức Giáo Hoàng, xem ngài ấy đánh giá sự việc này ra sao.”"
+    },
+    {
+      "id": 38,
+      "cn": "凡娜表情一整，立刻严肃地点了点头：“当然，这一点我还是很清楚的。”",
+      "vi": "Fanna chỉnh lại biểu cảm, lập tức nghiêm túc gật đầu: “Tất nhiên, điểm này tôi vẫn rất rõ ràng.”"
+    },
+    {
+      "id": 39,
+      "cn": "接着她顿了顿，脸上表情有些怪异：“在这神圣的圣堂中谈论这种事情，还真是……让人心有压力。如果放在以往，我恐怕都要自己给自己下个‘异端’的定义了。”",
+      "vi": "Rồi cô dừng lại một nhịp, nét mặt có chút kỳ quái: “Nói chuyện như thế này trong Thánh Đường thiêng liêng, quả thực… khiến người ta thấy áp lực. Nếu là trước đây, có lẽ tôi đã tự định nghĩa mình là ‘dị giáo’ rồi.”"
+    },
+    {
+      "id": 40,
+      "cn": "瓦伦丁只是不置可否地叹了口气，随后又问道：“你刚才说有两件事，除了见到那个幽灵船长之外，第二件事是什么？”",
+      "vi": "Valentine chỉ thở dài một tiếng không rõ ý, rồi lại hỏi: “Cô vừa nói có hai chuyện, ngoài việc gặp vị thuyền trưởng ma quái kia, chuyện thứ hai là gì?”"
+    },
+    {
+      "id": 41,
+      "cn": "这一次，凡娜沉默了更长的时间，她仿佛很是纠结了一番，才终于在风暴女神葛莫娜的圣像注视下鼓起了莫大的勇气，对老主教郑重其事地说道：“我……应该忏悔。”",
+      "vi": "Lần này, Fanna im lặng lâu hơn. Cô dường như đã giằng co rất lâu, cuối cùng, dưới ánh mắt của bức tượng Thánh Nữ Gomona, cô mới dám lấy hết can đảm, trang trọng nói với vị lão giám mục: “Tôi… nên xưng tội.”"
+    },
+    {
+      "id": 42,
+      "cn": "“忏悔？”瓦伦丁惊讶地看着她，“你为什么要忏悔？”",
+      "vi": "“Xưng tội?” Valentine ngạc nhiên nhìn cô, “Tại sao cô lại muốn xưng tội?”"
+    },
+    {
+      "id": 43,
+      "cn": "“我动摇了——尽管我仍然虔诚，但我无法回避自己的动摇之举，”凡娜深深吸了口气，干脆地坦白道，“在那场大火之后，我对自己的信仰产生了疑问。”",
+      "vi": "“Tôi đã dao động — dù tôi vẫn sùng kính, nhưng tôi không thể né tránh sự dao động của chính mình,” Fanna hít một hơi thật sâu, thẳng thắn thú nhận: “Sau trận hỏa hoạn đó, tôi đã bắt đầu nghi ngờ đức tin của mình.”"
+    },
+    {
+      "id": 44,
+      "cn": "她把自己对女神的疑惑以及对自身信仰的动摇说了出来，除了隐去叔父告诉自己的那个秘密之外，她没有丝毫隐瞒。",
+      "vi": "Cô nói ra những nghi hoặc về nữ thần và sự lung lay trong đức tin của bản thân, ngoại trừ bí mật mà chú cô kể cho nghe, cô không hề che giấu điều gì."
+    },
+    {
+      "id": 45,
+      "cn": "老主教很长时间没有说话。",
+      "vi": "Vị lão chủ giáo im lặng hồi lâu."
+    },
+    {
+      "id": 46,
+      "cn": "凡娜有些忐忑地看着老人的脸，然而她发现自己这一次竟无法判断瓦伦丁的态度。",
+      "vi": "Fanna lo lắng nhìn gương mặt người già, nhưng cô nhận ra lần này mình竟 không thể phán đoán được thái độ của Valentine."
+    },
+    {
+      "id": 47,
+      "cn": "这位老主教似乎是在沉思，又有些欲言又止，却没有任何责备。",
+      "vi": "Vị lão chủ giáo dường như đang trầm tư, lại có chút muốn nói mà thôi, nhưng không hề trách mắng."
+    },
+    {
+      "id": 48,
+      "cn": "过了不知多久，凡娜才听到对方的声音传入自己耳中。",
+      "vi": "Qua một khoảng thời gian không rõ, Fanna mới nghe thấy giọng nói của đối phương vang lên trong tai mình."
+    },
+    {
+      "id": 49,
+      "cn": "“凡娜，你来找我忏悔……那我又该找谁忏悔呢？”",
+      "vi": "“Fanna, con đến tìm ta xưng tội… vậy ta phải tìm ai để xưng tội chứ?”"
+    },
+    {
+      "id": 50,
+      "cn": "一丝惊讶之色终于浮现在凡娜眼中。",
+      "vi": "Một tia kinh ngạc cuối cùng cũng hiện lên trong mắt Fanna."
+    },
+    {
+      "id": 51,
+      "cn": "“现在，大圣堂中有两个信仰动摇者了，”老主教转过身，静静地注视着风暴女神的圣像，嗓音带着一种异样的平静，“凡娜，你能感觉到吗？”",
+      "vi": "“Giờ đây, trong Đại Thánh Đường đã có hai kẻ lung lay đức tin,” lão chủ giáo quay người, lặng lẽ nhìn bức tượng Thánh Nữ của Nữ thần Bão Tố, giọng nói mang một sự bình tĩnh kỳ lạ, “Fanna, con cảm nhận được không?”"
+    },
+    {
+      "id": 52,
+      "cn": "“什么？”",
+      "vi": "“Cái gì?”"
+    },
+    {
+      "id": 53,
+      "cn": "“……女神仍旧在祝福着我们。”",
+      "vi": "“…Nữ thần vẫn đang ban phước cho chúng ta.”"
+    }
+  ]
+}

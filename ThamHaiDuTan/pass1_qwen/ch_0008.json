@@ -1,0 +1,278 @@
+{
+  "id": 8,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 12,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 36,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'cái này'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第8章 太阳",
+      "vi": "Chương 8: Mặt Trời"
+    },
+    {
+      "id": 1,
+      "cn": "一具人偶，一具精致到栩栩如生，让邓肯乍看之下都差点没分辨出来的人偶——她静静地躺在那华丽的木箱中，仿佛一位沉睡在灵柩中的女士，正等待着有人来将其唤醒。",
+      "vi": "Một con búp bê, tinh xảo đến mức sống động, khiến Duncan suýt chút nữa đã không nhận ra khi nhìn thoáng qua — nó nằm yên trong chiếc hộp gỗ lộng lẫy, tựa như một quý bà đang say giấc trong quan tài, chờ đợi ai đó đến đánh thức."
+    },
+    {
+      "id": 2,
+      "cn": "邓肯真的觉得对方下一秒就会醒来。",
+      "vi": "Duncan thực sự cảm thấy đối phương sẽ tỉnh dậy ngay khoảnh khắc tiếp theo."
+    },
+    {
+      "id": 3,
+      "cn": "但这只是错觉，那人偶只是静静地躺在箱子中，对周围环境全无反应。",
+      "vi": "Nhưng đó chỉ là ảo giác, con búp bê vẫn nằm yên trong hộp, hoàn toàn không phản ứng với môi trường xung quanh."
+    },
+    {
+      "id": 4,
+      "cn": "邓肯警惕而谨慎地观察着这诡异的……“事物”：一具人偶本身是没什么奇怪的，但对方那过于接近真人的外表以及那灵柩般的木箱却让他本能地感觉到了一种危险，再联想到这箱子莫名其妙出现在失乡号上的过程，便怪不得他心生警惕了。",
+      "vi": "Duncan quan sát thứ... \"vật thể\" kỳ quái này với sự cảnh giác và thận trọng: bản thân một con búp bê chẳng có gì lạ, nhưng vẻ ngoài quá giống người thật cùng chiếc hộp gỗ tựa quan tài khiến anh bản năng cảm nhận được mối nguy hiểm, cộng thêm việc chiếc hộp này xuất hiện trên Tàu Mất Tích một cách vô lý, nên không trách được anh sinh lòng đề phòng."
+    },
+    {
+      "id": 5,
+      "cn": "观察许久之后，邓肯终于确定箱子里这个华丽的的哥特人偶不会突然跳起来给自己一波惊喜，这才稍微松了口气，随后他皱着眉询问起山羊头：“你认为这是什么情况？”",
+      "vi": "Sau khi quan sát hồi lâu, Duncan cuối cùng cũng xác định con búp bê Gothic lộng lẫy trong hộp sẽ không đột ngột bật dậy gây bất ngờ, anh mới hơi thở phào nhẹ nhõm, rồi nhíu mày hỏi Đầu Dê: \"Anh nghĩ đây là tình huống gì?\""
+    },
+    {
+      "id": 6,
+      "cn": "“这应该是之前那艘船所护送的重要货物，”山羊头立刻回答道，尽管它之前表示并不认识那突然出现在甲板上的诡异木箱，但它关于海上之事的经验显然比邓肯这个假船长丰富，“木箱外表有指向神明的符号，箱子周围有用于固定锁链的销钉，这或许说明它曾处于某种封印状态——在无垠海上运送封印之物是一件风险极高的事情，那艘船看样子有些来头。”",
+      "vi": "\"Đây có lẽ là hàng hóa quan trọng mà con tàu trước đó hộ tống,\" Đầu Dê lập tức trả lời, dù trước đó nó tuyên bố không nhận ra chiếc hộp gỗ kỳ quái bỗng nhiên xuất hiện trên boong, nhưng kinh nghiệm về các sự kiện trên biển của nó rõ ràng phong phú hơn Duncan, một vị thuyền trưởng giả, \"Bề mặt hộp có ký hiệu chỉ về thần linh, xung quanh hộp có chốt để cố định dây xích, điều này có thể cho thấy nó từng ở trong trạng thái phong ấn — việc vận chuyển vật bị phong ấn trên Biển Vô Tận là một hành động cực kỳ rủi ro, con tàu đó dường như có lai lịch không tầm thường.\""
+    },
+    {
+      "id": 7,
+      "cn": "“封印？”邓肯的眼皮下意识一跳，紧接着便看向了那已经被自己完全打开的箱子盖，在来到失乡号上的时候这盖子就坏了，所以才能被自己轻易推动，尽管他不懂什么封印之类的事情，但他相信这东西的封印绝对已经失效，“所以这东西是危险物？”",
+      "vi": "\"Phong ấn?\" Miệng Duncan vô thức giật giật, rồi anh nhìn về phía nắp hộp đã được mở hoàn toàn, khi lên Tàu Mất Tích, nắp này đã hỏng, nên anh mới có thể đẩy nó dễ dàng, dù anh không hiểu gì về phong ấn, nhưng anh tin chắc phong ấn của thứ này đã hoàn toàn vô hiệu, \"Vậy thứ này là vật nguy hiểm?\""
+    },
+    {
+      "id": 8,
+      "cn": "“对那些脆弱的普通人而言很危险，但我并不认为这对您会有什么威胁——这种可以被人用特殊技巧就封印起来的‘异常’，无法抵抗邓肯船长的威能。”",
+      "vi": "\"Rất nguy hiểm đối với những người bình thường yếu ớt, nhưng tôi không nghĩ nó sẽ gây ra mối đe dọa nào cho ngài — loại 'dị thường' có thể bị phong ấn bằng kỹ thuật đặc biệt này, không thể chống lại uy năng của Thuyền trưởng Duncan.\""
+    },
+    {
+      "id": 9,
+      "cn": "邓肯沉默不言，表情严肃，心中却思绪起伏。",
+      "vi": "Duncan im lặng, vẻ mặt nghiêm túc, nhưng trong lòng sóng gió dậy lên."
+    },
+    {
+      "id": 10,
+      "cn": "山羊头的恭维听上去挺让人受用——如果他真的是什么“邓肯船长”说不定他还真信了，但他不是，所以他现在心里慌的一比。",
+      "vi": "Lời tâng bốc của Đầu Dê nghe khá dễ chịu — nếu anh thực sự là \"Thuyền trưởng Duncan\", có lẽ anh đã tin, nhưng anh không phải, nên giờ đây trong lòng anh hoảng loạn tột độ."
+    },
+    {
+      "id": 11,
+      "cn": "因为山羊头的话已经明确了这个躺在棺材里的人偶就是个“危险品”！只不过是威胁不到那个真正的船长罢了！",
+      "vi": "Vì lời của Đầu Dê đã xác nhận con búp bê nằm trong quan tài này là một \"vật nguy hiểm\"! Chỉ là nó không đe dọa được vị thuyền trưởng thực sự mà thôi!"
+    },
+    {
+      "id": 12,
+      "cn": "尽管他现在已经顶着邓肯船长的名头，甚至好像还占据了对方的躯体，掌握了一些力量，但“周铭”相当有自知之明——他并不认为这就能让自己变得和那个“真正的邓肯船长”一样。",
+      "vi": "Dù giờ đây anh đang mang danh Thuyền trưởng Duncan, thậm chí dường như còn chiếm giữ thân xác của đối phương, nắm giữ một phần sức mạnh, nhưng \"Chu Minh\" khá có自知 chi minh — anh không tin điều đó có thể khiến mình trở nên giống với \"Thuyền trưởng Duncan thực sự\"."
+    },
+    {
+      "id": 13,
+      "cn": "他对这个世界，对这艘船，甚至对自己如今这副躯体的了解都还太少。",
+      "vi": "Anh hiểu quá ít về thế giới này, về con tàu này, thậm chí cả về thân xác hiện tại của mình."
+    },
+    {
+      "id": 14,
+      "cn": "此外，他还敏锐地注意到山羊头刚才的话里出现了一个新的古怪词汇——“异常”。",
+      "vi": "Ngoài ra, anh còn nhạy bén nhận ra một từ ngữ kỳ lạ mới xuất hiện trong lời của Đầu Dê vừa rồi — \"dị thường\"."
+    },
+    {
+      "id": 15,
+      "cn": "不合常规便是异常，这听上去好像是个很普通的单词，但山羊头话里格外的强调却让他隐隐意识到这个单词在这里似乎有着特殊的含义。",
+      "vi": "Bất hợp quy tắc tức là dị thường. Nghe thì có vẻ như một từ ngữ bình thường, nhưng cách nhấn mạnh đặc biệt trong lời của Đầu Dê khiến anh thoáng nhận ra rằng từ này ở đây dường như mang một ý nghĩa riêng biệt."
+    },
+    {
+      "id": 16,
+      "cn": "或许，在这个世界的“异常”一词所指的不仅是“超出寻常”这一层含义，它还特指某一类事物？比如……一个躺在棺材里的人偶。",
+      "vi": "Có lẽ, trong thế giới này, từ \"dị thường\" không chỉ đơn thuần mang nghĩa \"vượt ra ngoài tầm thường\", mà còn chỉ riêng một loại sự vật nào đó? Chẳng hạn như... một con búp bê nằm trong quan tài."
+    },
+    {
+      "id": 17,
+      "cn": "可惜的是，他没有合适的理由在这里询问这种应该是“常识”的事情。",
+      "vi": "Tiếc thay, anh không có lý do thích hợp để hỏi về những điều lẽ ra phải là \"kiến thức phổ thông\" như thế này."
+    },
+    {
+      "id": 18,
+      "cn": "心中感慨了一下还是需要谨慎搜集情报、积累知识之后，邓肯皱着眉头最后看了那人偶一眼，仿佛下定了某种决心：“我该把它扔回海里。”",
+      "vi": "Trong lòng thầm cảm khái rằng vẫn cần phải thận trọng thu thập tình báo và tích lũy tri thức, Duncan nhíu mày, lần cuối cùng nhìn con búp bê, dường như đã hạ quyết tâm: \"Tôi nên ném nó trở lại biển.\""
+    },
+    {
+      "id": 19,
+      "cn": "说这话的时候他心中有一丝犹豫，尤其是在看着那人偶的时候，这种犹豫的情绪便尤为明显。",
+      "vi": "Khi nói ra lời ấy, trong lòng anh thoáng chút do dự, đặc biệt là khi nhìn chằm chằm vào con búp bê, cảm xúc do dự ấy càng trở nên rõ rệt."
+    },
+    {
+      "id": 20,
+      "cn": "这当然不是因为“这人偶很漂亮”这样简单的理由，而是因为……“她”真的太像一个沉睡在灵柩中的活人了，在想到要将其扔回海中的时候，邓肯甚至觉得自己是在把一个活生生的人给扔下船去。",
+      "vi": "Điều này dĩ nhiên không phải vì lý do đơn giản như \"con búp bê này rất đẹp\", mà là vì... \"nó\" quá giống một người sống đang say giấc trong linh cữu. Khi nghĩ đến việc ném nó trở lại biển, Duncan thậm chí còn cảm thấy mình đang đẩy một con người sống xuống tàu."
+    },
+    {
+      "id": 21,
+      "cn": "可这种犹豫的情绪最终反而坚定了他的决心。",
+      "vi": "Nhưng chính cảm xúc do dự ấy cuối cùng lại càng củng cố quyết tâm của anh."
+    },
+    {
+      "id": 22,
+      "cn": "因为他早已知道，这个世界是存在许多诡异离奇之物的——尽管目前为止他在这个世界所接触到的也不过只有一艘失乡号，但哪怕仅仅是在这艘船上，他就已经见到了会说话的山羊头、会自行扬帆的桅杆、永不熄灭的船灯，以及那片怪异危险的大海，令人心有余悸的灵界和无尽海雾……",
+      "vi": "Bởi lẽ anh đã sớm biết rằng thế giới này tồn tại vô số thứ quỷ dị, kỳ quái — mặc dù cho đến nay, thứ duy nhất anh tiếp xúc được ở thế giới này chỉ là Tàu Mất Tích, nhưng ngay cả chỉ trên con tàu này, anh cũng đã chứng kiến Đầu Dê biết nói, cột buồm tự căng buồm, đèn tàu không bao giờ tắt, cùng với vùng biển kỳ quái và nguy hiểm, Linh Giới khiến người ta rùng mình và biển sương mù vô tận..."
+    },
+    {
+      "id": 23,
+      "cn": "而就在刚才，他还撞上了一艘在这诡异大海上运送封印物的机械船，那艘船所“押运”的东西又离奇地上了失乡号的甲板。",
+      "vi": "Và ngay vừa rồi, anh còn va phải một con tàu cơ khí chuyên vận chuyển các vật phẩm bị phong ấn trên vùng biển quỷ dị này, thứ mà con tàu đó \"hộ tống\" lại kỳ lạ xuất hiện trên boong Tàu Mất Tích."
+    },
+    {
+      "id": 24,
+      "cn": "作为一个理智且谨慎的人，他不能因为这人偶看着漂亮就把这种极有可能蕴含诡异危险力量的东西留在身边。",
+      "vi": "Là một người lý trí và thận trọng, anh không thể vì con búp bê trông đẹp mà giữ lại bên mình một thứ rất có khả năng ẩn chứa sức mạnh quỷ dị và nguy hiểm."
+    },
+    {
+      "id": 25,
+      "cn": "遗憾归遗憾，邓肯最终还是坚定地把那“棺材”的盖子又盖了起来，因为不放心，他又从船舱里找到钉子和锤子，认认真真地给那棺材又上了一圈铁钉。",
+      "vi": "Dù tiếc nuối, Duncan cuối cùng vẫn kiên quyết đóng nắp cái \"quan tài\" đó lại. Vì không yên tâm, anh lại tìm trong cabin được búa và đinh, cẩn thận đóng thêm một vòng đinh sắt quanh quan tài."
+    },
+    {
+      "id": 26,
+      "cn": "最后，他把这装着人偶的“灵柩”推到了甲板边缘。",
+      "vi": "Cuối cùng, anh đẩy cái \"linh cữu\" chứa con búp bê đó đến mép boong."
+    },
+    {
+      "id": 27,
+      "cn": "山羊头的声音传入耳中：“您可以随意处置您的战利品，但我仍将恭谨且卑微地提出建议，您没必要如此谨慎，失乡号已经许久不曾增加过战利品了……”",
+      "vi": "Giọng nói của Đầu Dê vang lên trong tai: \"Ngài có thể tùy ý xử lý chiến lợi phẩm của mình, nhưng tôi vẫn khiêm tốn và cung kính đề nghị rằng ngài không cần phải thận trọng đến vậy, Tàu Mất Tích đã lâu rồi không tăng thêm chiến lợi phẩm...\""
+    },
+    {
+      "id": 28,
+      "cn": "“闭嘴。”邓肯简单地掐断了山羊头的balabala。",
+      "vi": "\"Im đi.\" Duncan cắt ngang lời lải nhải của Đầu Dê một cách ngắn gọn."
+    },
+    {
+      "id": 29,
+      "cn": "山羊头沉默下来，邓肯则用力在那“灵柩”上踢了一脚，将其直接踹入海中。",
+      "vi": "Đầu Dê im lặng, Duncan thì dùng hết sức đá một cú vào cái \"linh cữu\", hất nó thẳng xuống biển."
+    },
+    {
+      "id": 30,
+      "cn": "沉重的木箱在甲板边缘笔直下坠，径直落入了已经恢复成正常颜色的大海中，发出沉闷的响声之后又从水中浮上来，渐渐漂向了失乡号的船尾方向。",
+      "vi": "Chiếc hòm gỗ nặng nề rơi thẳng đứng từ mép boong, chìm xuống mặt biển đã trở lại màu sắc bình thường, phát ra tiếng ùm sùm rồi lại nổi lên, từ từ trôi về phía đuôi tàu Mất Tích."
+    },
+    {
+      "id": 31,
+      "cn": "邓肯注视着那箱子随波飘远，直到其完全被船尾遮挡之后才稍稍松了口气，随后他又抬头看向远处，看到海面上的雾霭已经完全消散，蔚蓝的大海正在失乡号周围缓缓起伏。",
+      "vi": "Duncan dõi theo chiếc hòm trôi xa theo con sóng, cho đến khi nó hoàn toàn bị khuất sau đuôi tàu mới khẽ thở phào nhẹ nhõm. Sau đó, anh ngẩng đầu nhìn về phía xa, thấy màn sương trên mặt biển đã tan biến hoàn toàn, biển xanh thẳm đang gợn sóng nhẹ nhàng quanh tàu Mất Tích."
+    },
+    {
+      "id": 32,
+      "cn": "这艘船已经完全脱离了“灵界”，重新回到了现实维度。",
+      "vi": "Con tàu đã hoàn toàn thoát khỏi \"Linh Giới\", quay trở lại chiều không gian thực tại."
+    },
+    {
+      "id": 33,
+      "cn": "在附近的海面上，完全看不到之前那艘与失乡号短暂交汇的机械船的踪影。",
+      "vi": "Trên mặt biển lân cận, không còn thấy bóng dáng của con tàu cơ khí từng giao cắt ngắn ngủi với tàu Mất Tích."
+    },
+    {
+      "id": 34,
+      "cn": "邓肯眉头微皱，简单估算了一下两艘船交汇之后所经过的时间以及两艘船各自的航速。",
+      "vi": "Duncan nhíu mày, nhanh chóng ước lượng khoảng thời gian trôi qua kể từ khi hai con tàu gặp nhau cùng tốc độ di chuyển của từng chiếc."
+    },
+    {
+      "id": 35,
+      "cn": "根据目前海面上的情况，那艘船不应该这么快就消失在目视距离中。",
+      "vi": "Dựa vào tình hình mặt biển hiện tại, con tàu kia không thể biến mất khỏi tầm nhìn nhanh đến vậy."
+    },
+    {
+      "id": 36,
+      "cn": "“……这也是因为这片诡异的大海么？还是跟所谓的‘灵界航行’有关？”",
+      "vi": "\"……Cái này cũng là do vùng biển kỳ quái này sao? Hay là liên quan đến cái gọi là 'hàng hải Linh Giới'?\""
+    },
+    {
+      "id": 37,
+      "cn": "邓肯心中泛起了嘀咕，但很快，他的注意力便被别的事情所吸引住——",
+      "vi": "Duncan thầm nghi hoặc, nhưng rất nhanh, sự chú ý của anh đã bị cuốn đi bởi một điều khác—"
+    },
+    {
+      "id": 38,
+      "cn": "他看到海面上空那从未散开过的阴云深处突然泛起了一线金光。",
+      "vi": "Anh nhìn thấy trong lòng đám mây u ám chưa bao giờ tan rã trên cao bỗng lóe lên một vệt ánh vàng."
+    },
+    {
+      "id": 39,
+      "cn": "亮金色的阳光渐渐充盈，仿佛厚重帷幔般的云层仿佛被无形之手拂去般渐渐消散，阴沉了不知多久的海面正在渐渐被阳光照亮——邓肯站在失乡号的船头，睁大眼睛注视着那阴云消散的风景，在这个瞬间，他竟突然感受到了一种莫名的触动。",
+      "vi": "Ánh nắng vàng rực dần tràn ngập, những đám mây dày đặc như tấm rèm nhung bị bàn tay vô hình gạt đi, từ từ tan biến, mặt biển u ám bấy lâu nay đang dần được ánh nắng soi rọi—Duncan đứng ở mũi tàu Mất Tích, mở to mắt nhìn cảnh mây tan, trong khoảnh khắc ấy, anh bỗng cảm nhận được một xúc động khó gọi thành tên."
+    },
+    {
+      "id": 40,
+      "cn": "自从多日前知晓了“这一侧”的存在，自从第一次探索这艘怪船，那不散的阴云便始终笼罩着整片海洋，以至于他几乎要认为这个世界压根就没有阳光，要认为这个世界本就永远阴云密布。",
+      "vi": "Kể từ nhiều ngày trước khi biết đến sự tồn tại của \"phía bên này\", kể từ lần đầu khám phá con tàu kỳ quái này, đám mây u ám luôn bao phủ khắp đại dương, đến mức anh gần như tin rằng thế giới này vốn không có nắng, rằng nơi đây mãi mãi chỉ có mây đen."
+    },
+    {
+      "id": 41,
+      "cn": "他已经与阳光阔别了太久，哪怕是在“门”对面，在周铭的那间单身公寓，窗外浓厚的雾霭也早已遮挡了太阳。",
+      "vi": "Anh đã xa cách ánh nắng quá lâu, ngay cả ở phía bên kia \"cánh cửa\", trong căn hộ độc thân của Chu Minh, màn sương dày đặc bên ngoài cửa sổ cũng đã che khuất mặt trời từ lâu."
+    },
+    {
+      "id": 42,
+      "cn": "但现在，无垠海放晴了。",
+      "vi": "Nhưng giờ đây, Biển Vô Tận đã quang đãng."
+    },
+    {
+      "id": 43,
+      "cn": "在阔别阳光许久之后，他终于在“这一侧”的世界有了重见天日的感觉。",
+      "vi": "Sau bao ngày tháng xa cách ánh nắng, cuối cùng anh cũng có cảm giác được nhìn thấy trời quang mây tạnh ở thế giới \"phía bên này\"."
+    },
+    {
+      "id": 44,
+      "cn": "邓肯下意识地深吸了口气，向着阳光照耀的方向张开了双手，而那厚重的云层也仿佛呼应般迅速消散、褪去，在天光最耀眼的瞬间，那一颗被无数扭曲的金色光流所笼罩的巨大球体映入了邓肯眼中。",
+      "vi": "Duncan vô thức hít một hơi thật sâu, dang rộng hai tay về phía ánh nắng, và những đám mây dày đặc cũng như thể hưởng ứng, nhanh chóng tan biến, nhạt dần. Trong khoảnh khắc ánh sáng trời rực rỡ nhất, một quả cầu khổng lồ được bao phủ bởi vô số dòng ánh sáng vàng uốn lượn đã hiện ra trong mắt Duncan."
+    },
+    {
+      "id": 45,
+      "cn": "邓肯所有的表情凝固在张开双手迎接阳光的一刻。",
+      "vi": "Mọi biểu cảm trên gương mặt Duncan đông cứng lại, tay dang rộng đón lấy ánh sáng."
+    },
+    {
+      "id": 46,
+      "cn": "他瞪着眼睛，直视着天空，阳光很刺眼，但远不像他所熟悉的那样刺眼，他能清晰地看到那个悬挂在天空的事物，看到它那仿佛有着无数密密麻麻纹路的球体外壳，看到它周围四溢出来的辉煌光流，以及在光流交织的背景下，以中央球体为中心呈同心圆状分布的、正在缓缓运转的两道圆环结构。",
+      "vi": "Anh trừng mắt nhìn thẳng lên bầu trời. Ánh sáng chói lòa, nhưng không hề gay gắt như những gì anh từng quen thuộc. Anh nhìn rõ vật thể treo lơ lửng trên cao, lớp vỏ cầu hình phủ đầy những đường vân li ti, dày đặc; dòng ánh sáng huy hoàng tràn ra xung quanh; và trên nền ánh sáng đan xen ấy, hai vòng tròn đồng tâm đang chậm rãi xoay quanh quả cầu trung tâm."
+    },
+    {
+      "id": 47,
+      "cn": "邓肯眯起了眼睛，他依稀分辨出，那两道圆环仿佛是由无数细密复杂的符文连接而成，就仿佛有某种无上的伟力在苍穹间铭刻下永恒的束缚，将“太阳”禁锢在了天空。",
+      "vi": "Duncan nheo mắt. Anh lờ mờ nhận ra hai vòng tròn ấy dường như được kết nối bởi vô số phù văn phức tạp, tựa như một sức mạnh tối thượng đang khắc lên vòm trời những xiềng xích vĩnh cửu, giam cầm \"mặt trời\" trong không trung."
+    },
+    {
+      "id": 48,
+      "cn": "邓肯没能拥抱到他期盼许久的阳光。",
+      "vi": "Duncan không thể ôm trọn tia nắng mà anh đã khao khát bấy lâu."
+    },
+    {
+      "id": 49,
+      "cn": "这个世界根本没有阳光。",
+      "vi": "Thế giới này căn bản không có nắng."
+    },
+    {
+      "id": 50,
+      "cn": "“那是什么？”他轻声说道，嗓音低沉得有些冰冷。",
+      "vi": "\"Đó là gì?\" Anh khẽ lên tiếng, giọng trầm và lạnh lẽo."
+    },
+    {
+      "id": 51,
+      "cn": "“那当然是太阳，船长。”山羊头的声音一如既往的冷静。",
+      "vi": "\"Đó đương nhiên là mặt trời, Thuyền trưởng,\" giọng Đầu Dê vẫn điềm tĩnh như thường lệ."
+    }
+  ]
+}

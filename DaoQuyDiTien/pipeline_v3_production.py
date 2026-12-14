@@ -20,6 +20,7 @@ Upgrades over v2:
 
 import argparse
 import concurrent.futures
+import html
 import json
 import os
 import re
@@ -59,6 +60,7 @@ GROQ_KEYS_FILE = _find_groq_keys_file()
 
 MODEL_TRANS = "qwen/qwen3.8-27b"
 MODEL_EDIT = "qwen/qwen3.8-27b"
+MODEL_FALLBACK = "openai/gpt-oss-120b"
 CHUNK_LINES = 28
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 LINE_TAG_RE = re.compile(r"^\s*\[(\d+)\]\s*(.*)$")
@@ -198,6 +200,7 @@ MASTER_GLOSSARY = {
     "生长天道": "Sinh Trưởng Thiên Đạo",
     "腊月十八": "Lạp Nguyệt Thập Bát",
     "鬼戏": "tuồng quỷ",
+    "灵孽": "Linh Nghiệp",
 }
 
 # Strict glossary check in Auto-QC
@@ -205,6 +208,8 @@ QC_ENFORCED_TERMS = {
     "李火旺": ["Lý Hỏa Vượng"],
     "丹阳子": ["Đan Dương Tử"],
     "白灵淼": ["Bạch Linh Miểu"],
+    "白灵森": ["Bạch Linh Miểu"],
+    "白灵渺": ["Bạch Linh Miểu"],
     "杨娜": ["Dương Na"],
     "孙晓琴": ["Tôn Hiểu Cầm"],
     "玄阳": ["Huyền Dương"],
@@ -218,6 +223,7 @@ QC_ENFORCED_TERMS = {
     "易东来": ["Dịch Đông Lai"],
     "杨小孩": ["Dương Tiểu Hài"],
     "高志坚": ["Cao Chí Kiên"],
+    "高智坚": ["Cao Chí Kiên"],
     "春小满": ["Xuân Tiểu Mãn"],
     "赵霜点": ["Triệu Sương Điểm"],
     "彭龙腾": ["Bành Long Đằng"],
@@ -232,6 +238,7 @@ QC_ENFORCED_TERMS = {
     "白玉京": ["Bạch Ngọc Kinh"],
     "黑太岁": ["Hắc Thái Tuế"],
     "大千录": ["Đại Thiên Lục"],
+    "灵孽": ["Linh Nghiệp"],
     "游老爷": ["Du lão gia", "Du Lão Gia"],
     "胡老爷": ["Hồ lão gia", "Hồ Lão Gia"],
     "吕家班": ["gánh hát Lữ gia", "Lữ Gia Ban", "gánh hát nhà họ Lữ"],
@@ -260,8 +267,8 @@ CONVERTISM_PATTERNS = [
 
 # Compound words containing 'anh' or 'cậu' that are NOT pronoun drift
 SAFE_COMPOUNDS_RE = re.compile(
-    r"\b(?:thạch anh|tinh anh|anh hùng|anh minh|anh dũng|anh tuấn|anh kiệt|anh linh|anh tài|"
-    r"anh em|anh trai|anh cả|anh hai|anh ba|đàn anh|huynh đệ|"
+    r"\b(?:thạch anh|tinh anh|nguyên anh|anh đào|anh tử|anh hùng|anh minh|anh dũng|anh tuấn|anh kiệt|anh linh|anh tài|"
+    r"anh chị em|anh em|anh trai|anh cả|anh hai|anh ba|đàn anh|huynh đệ|"
     r"cậu bé|cậu nhỏ|cậu nhóc|cậu chủ|ông cậu|bác cậu|chú cậu)\b",
     re.I,
 )
@@ -356,7 +363,7 @@ def make_trans_system_prompt(glossary_str, scene):
         "3. VĂN PHONG & DẤU CÂU:\n"
         "   - Giữ dấu ba chấm '…' đúng theo gốc '……', KHÔNG biến thành dấu '.' ngắt cụt câu.\n"
         "   - TUYỆT ĐỐI 0 chữ Hán sót lại, 0 rác convert ('đem', 'mười phần', 'nham động', 'thổ tào', 'hít một ngụm khí lạnh', 'da đầu tê dại', 'cái này + danh từ').\n"
-        f"4. TỪ ĐIỂN BẮT BUỘC CỦA CHƯƠNG NÀY: {glossary_str}.\n"
+        f"4. TỪ ĐIỂN BẮT BUỘC CỦA CHƯƠNG NÀY: {glossary_str}. BẮT BUỘC giữ nguyên tên nhân vật khi câu gốc nhắc tới (đặc biệt '李火旺' phải dịch rõ là 'Lý Hỏa Vượng', KHÔNG thay bằng 'hắn'/'y' hay lược bỏ).\n"
         "5. Nếu dòng [0] là tiêu đề chương (ví dụ '第一章师傅'), dịch gọn dạng 'Chương 1: Sư phụ' (số Ả Rập).\n"
         "6. CHỈ trả về các dòng [0]..[N], không lời chào, không giải thích."
     )
@@ -367,7 +374,7 @@ def make_edit_system_prompt(glossary_str, scene):
         "Bạn là Tổng Biên Tập văn học tiếng Việt cấp cao hiệu đính bản dịch tiểu thuyết 'Đạo Quỷ Dị Tiên' để đăng web và đọc TTS.\n"
         "Dựa vào cặp [Gốc Trung] + [Bản nháp Việt] và gợi ý [CẦN SỬA], hãy CHUỐT LẠI cho mượt mà, tự nhiên, sửa dứt điểm 100% các lỗi:\n"
         f"1. {scene_pronoun_guidance(scene)}\n"
-        f"2. Đúng 100% từ điển tên riêng: {glossary_str}.\n"
+        f"2. Đúng 100% từ điển tên riêng: {glossary_str}. Nếu [Gốc Trung] có tên nhân vật (nhất là '李火旺'), bản Việt BẮT BUỘC phải giữ tên 'Lý Hỏa Vượng', không thay bằng 'hắn'/'y'.\n"
         "3. Khử sạch rác convert, từ hiện đại lạc vào cổ đại, giữ dấu ba chấm '…' tự nhiên, 0 chữ Hán sót lại.\n"
         "4. BẮT BUỘC giữ ĐÚNG nhãn [0]..[N] và đủ số dòng, CHỈ trả về các dòng [0]..[N], không giải thích."
     )
@@ -448,18 +455,20 @@ def parse_numbered_output(text, expected_n):
 
 
 def call_groq(system_prompt, user_content, expected_n, key_pool: KeyPool, model=MODEL_TRANS, temp=0.20):
-    payload = json.dumps(
-        {
-            "model": model,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_content},
-            ],
-            "temperature": temp,
-            "max_tokens": 5500,
-            "reasoning_effort": "none",
-        }
-    ).encode("utf-8")
+    if expected_n <= 0:
+        return []
+    body_obj = {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_content},
+        ],
+        "temperature": temp,
+        "max_tokens": 5500,
+    }
+    if "qwen" in model.lower():
+        body_obj["reasoning_effort"] = "none"
+    payload = json.dumps(body_obj).encode("utf-8")
 
     quality_fails = 0
     rate_waits = 0
@@ -523,12 +532,14 @@ def call_groq(system_prompt, user_content, expected_n, key_pool: KeyPool, model=
 
 
 def extract_dialogues(s: str):
-    return re.findall(r"“([^”]*)”|\"([^\"]*)\"", s)
+    return re.findall(r"“([^”]*)”|\"([^\"]*)\"|«([^»]*)»|「([^」]*)」", s)
 
 
 def strip_dialogue_quotes(s: str) -> str:
     s = re.sub(r"“[^”]*”", " ", s)
     s = re.sub(r'"[^"]*"', " ", s)
+    s = re.sub(r"«[^»]*»", " ", s)
+    s = re.sub(r"「[^」]*」", " ", s)
     return s
 
 
@@ -578,11 +589,11 @@ def run_qc_chapter_v3(ch_idx, cn_lines, vi_lines, scene=None):
         if i > 0 and (scene == "MODERN" or (scene == "MIXED" and MODERN_MARKERS.search(cn))):
             # Skip if this specific line explicitly quotes an ancient hallucination speech
             if not re.search(r"道|师傅|师兄|师姐|炼丹", cn):
-                for d1, d2 in extract_dialogues(vi):
-                    dlg = d1 or d2
+                for d_groups in extract_dialogues(vi):
+                    dlg = next((g for g in d_groups if g), "")
                     if re.search(r"\b(?:ta|ngươi)\b", dlg, re.I):
-                        # Ignore 'người ta', 'chúng ta', 'cô ta', 'anh ta', 'hắn ta', 'ông ta', 'bà ta', 'y tá'
-                        cleaned_dlg = re.sub(r"\b(?:người|chúng|cô|anh|hắn|ông|bà|lão|nó|bọn)\s+ta\b", " ", dlg, flags=re.I)
+                        # Ignore 'người ta', 'chúng ta', 'cô ta', 'anh ta', 'hắn ta', 'ông ta', 'bà ta', 'nhà ta'
+                        cleaned_dlg = re.sub(r"\b(?:người|chúng|cô|anh|hắn|ông|bà|lão|nó|bọn|nhà)\s+ta\b", " ", dlg, flags=re.I)
                         if re.search(r"\b(?:ta|ngươi)\b", cleaned_dlg, re.I):
                             issues.append({"line": i, "type": "MODERN_TA_LEAK", "detail": f"modern dialogue uses ta/ngươi: {dlg[:70]}"})
                             break
@@ -592,8 +603,8 @@ def run_qc_chapter_v3(ch_idx, cn_lines, vi_lines, scene=None):
             if re.search(r"\b(?:tiểu đạo gia|ngài|đạo gia)\b", vi, re.I):
                 respectful_mode = True
             if respectful_mode and re.search(r"吕状元|老汉|吕班主", cn):
-                for d1, d2 in extract_dialogues(vi):
-                    dlg = d1 or d2
+                for d_groups in extract_dialogues(vi):
+                    dlg = next((g for g in d_groups if g), "")
                     dlg_no_plural = re.sub(r"\bcác\s+ngươi\b", " ", dlg, flags=re.I)
                     if re.search(r"\bngươi\b", dlg_no_plural, re.I):
                         issues.append({"line": i, "type": "ROLE_PRONOUN_FLIP", "detail": f"respectful speaker flipped to 'ngươi': {dlg[:70]}"})
@@ -608,6 +619,23 @@ def run_qc_chapter_v3(ch_idx, cn_lines, vi_lines, scene=None):
         if ("……" in cn or "..." in cn) and ("…" not in vi and "..." not in vi):
             if re.search(r"\.\s+[A-ZÀ-Ỹ]", vi):
                 issues.append({"line": i, "type": "BROKEN_ELLIPSIS", "detail": vi[:70]})
+
+        # 9. HTML entity leaks (e.g. &#34;, &quot;)
+        if re.search(r"&#\d+;|&quot;|&amp;|&lt;|&gt;", vi):
+            issues.append({"line": i, "type": "HTML_ENTITY", "detail": vi[:70]})
+
+        # 10. Vietnamese orthography errors (ng + i/e/ê or g + e/ê without h; whitelist loanword 'gen')
+        ortho_m = re.search(r"\b(?:ng[ieêéèẻẽẹêếềểễệíìỉĩị]|g[eêéèẻẽẹêếềểễệ])\w*", vi, re.I)
+        if ortho_m and ortho_m.group(0).lower() != "gen":
+            issues.append({"line": i, "type": "VIET_ORTHOGRAPHY", "detail": f"invalid spelling: {ortho_m.group(0)}"})
+
+        # 11. LLM artifact / prompt tag leaks
+        if re.search(r"^\s*\[\d+\]|</?think>|```|\[CẦN SỬA", vi):
+            issues.append({"line": i, "type": "LLM_ARTIFACT", "detail": vi[:70]})
+
+        # 12. J2 Prime chapter-split guard (no body line may start with 'Chương N')
+        if i > 0 and re.match(r"^Chương \d+", vi):
+            issues.append({"line": i, "type": "J2_CHAPTER_LINE", "detail": vi[:70]})
 
     return issues
 
@@ -649,6 +677,38 @@ def extract_tbooks_fallback(ch_idx, epub_ch_num):
         return ex.blocks
 
 
+def _clean_vi_line(v_line: str) -> str:
+    """Deterministic cleanup for common convertisms, HTML entities, quotes, and orthography typos."""
+    v_line = html.unescape(v_line)
+    v_line = v_line.replace("«", "“").replace("»", "”").replace("「", "“").replace("」", "”")
+    v_line = v_line.replace("Ngiệp", "Nghiệp").replace("ngiệp", "nghiệp")
+    v_line = re.sub(r"\bda đầu tê dại\b", "da đầu tê rần", v_line, flags=re.I)
+    v_line = re.sub(r"\bmười phần thì tám chín\b", "tám chín phần", v_line, flags=re.I)
+    v_line = re.sub(r"\bmười phần thì chín\b", "chín phần mười", v_line, flags=re.I)
+    v_line = re.sub(r"\bchín phần mười phần\b", "chín phần mười", v_line, flags=re.I)
+    return v_line
+
+
+def _call_chunk_with_split(sys_prompt, items, format_fn, key_pool: KeyPool, model=MODEL_TRANS, temp=0.20):
+    """Call Groq on a chunk; recursively split on failure and fall back to MODEL_FALLBACK for single items."""
+    if not items:
+        return []
+    user_msg = format_fn(items)
+    res = call_groq(sys_prompt, user_msg, len(items), key_pool, model=model, temp=temp)
+    if res is not None:
+        return res
+    if len(items) > 1:
+        mid = len(items) // 2
+        r1 = _call_chunk_with_split(sys_prompt, items[:mid], format_fn, key_pool, model=model, temp=temp)
+        r2 = _call_chunk_with_split(sys_prompt, items[mid:], format_fn, key_pool, model=model, temp=temp)
+        if r1 is None or r2 is None:
+            return None
+        return r1 + r2
+    if model != MODEL_FALLBACK:
+        return call_groq(sys_prompt, user_msg, 1, key_pool, model=MODEL_FALLBACK, temp=temp)
+    return None
+
+
 def run_pass1_chapter(ch_idx, key_pool: KeyPool, force_redo=False):
     out_p = os.path.join(PASS1_DIR, f"ch_{ch_idx:04d}.json")
     if os.path.exists(out_p) and not force_redo:
@@ -682,7 +742,7 @@ def run_pass1_chapter(ch_idx, key_pool: KeyPool, force_redo=False):
             )
         return ("ok", ch_idx)
 
-    cn_lines = [l.strip() for l in open(os.path.join(RAW_DIR, f"ch_{ch_idx:04d}.txt"), encoding="utf-8") if l.strip()]
+    cn_lines = [html.unescape(l.strip()) for l in open(os.path.join(RAW_DIR, f"ch_{ch_idx:04d}.txt"), encoding="utf-8") if l.strip()]
     scene = classify_scene(cn_lines)
     glossary_str = build_chapter_glossary(cn_lines)
 
@@ -697,15 +757,16 @@ def run_pass1_chapter(ch_idx, key_pool: KeyPool, force_redo=False):
             i += 1
         chunk_scene = scene if scene != "MIXED" else classify_scene(chunk)
         sys_prompt = make_trans_system_prompt(glossary_str, chunk_scene)
-        numbered = "\n".join(f"[{k}] {l}" for k, l in enumerate(chunk))
-        res = call_groq(sys_prompt, numbered, len(chunk), key_pool, model=MODEL_TRANS, temp=0.20)
+        res = _call_chunk_with_split(
+            sys_prompt,
+            chunk,
+            lambda its: "\n".join(f"[{k}] {l}" for k, l in enumerate(its)),
+            key_pool,
+            model=MODEL_TRANS,
+            temp=0.20,
+        )
         if res is None:
-            mid = max(1, len(chunk) // 2)
-            r1 = call_groq(sys_prompt, "\n".join(f"[{k}] {l}" for k, l in enumerate(chunk[:mid])), mid, key_pool)
-            r2 = call_groq(sys_prompt, "\n".join(f"[{k}] {l}" for k, l in enumerate(chunk[mid:])), len(chunk) - mid, key_pool)
-            if r1 is None or r2 is None:
-                return ("fail", ch_idx)
-            res = r1 + r2
+            return ("fail", ch_idx)
         vi_lines.extend(res)
 
     if len(vi_lines) != len(cn_lines):
@@ -769,12 +830,18 @@ def run_pass2_chapter(ch_idx, key_pool: KeyPool, force_redo=False):
         polished_chunks += 1
         chunk_scene = scene if scene != "MIXED" else classify_scene([cn_lines[x] for x in chunk_idx])
         sys_prompt = make_edit_system_prompt(glossary_str, chunk_scene)
-        prompt_parts = []
-        for local_k, orig_i in enumerate(chunk_idx):
-            note = f"  [CẦN SỬA: {'; '.join(line_notes[orig_i])}]" if orig_i in line_notes else ""
-            prompt_parts.append(f"[{local_k}] CN: {cn_lines[orig_i]}\n    VI: {vi_lines[orig_i]}{note}")
-        user_msg = "\n".join(prompt_parts)
-        res = call_groq(sys_prompt, user_msg, len(chunk_idx), key_pool, model=MODEL_EDIT, temp=0.18)
+        res = _call_chunk_with_split(
+            sys_prompt,
+            chunk_idx,
+            lambda idxs: "\n".join(
+                f"[{local_k}] CN: {cn_lines[orig_i]}\n    VI: {vi_lines[orig_i]}"
+                + (f"  [CẦN SỬA: {'; '.join(line_notes[orig_i])}]" if orig_i in line_notes else "")
+                for local_k, orig_i in enumerate(idxs)
+            ),
+            key_pool,
+            model=MODEL_EDIT,
+            temp=0.18,
+        )
         if res is not None:
             for orig_i, new_v in zip(chunk_idx, res):
                 edited_vi[orig_i] = new_v
@@ -790,11 +857,44 @@ def run_pass2_chapter(ch_idx, key_pool: KeyPool, force_redo=False):
     merged_vi = []
     for idx in range(len(cn_lines)):
         if len(p2_by_line.get(idx, [])) > len(p1_by_line.get(idx, [])):
-            merged_vi.append(vi_lines[idx])
+            v_line = vi_lines[idx]
         else:
-            merged_vi.append(edited_vi[idx])
+            v_line = edited_vi[idx]
+        v_line = _clean_vi_line(v_line)
+        merged_vi.append(v_line)
 
     final_issues = run_qc_chapter_v3(ch_idx, cn_lines, merged_vi, scene=scene)
+    # Focused retry on any lines that STILL failed QC after first Pass-2 attempt
+    rem_by_line = {}
+    for iss in final_issues:
+        if iss["line"] >= 0:
+            rem_by_line.setdefault(iss["line"], []).append(f"{iss['type']}:{iss['detail']}")
+    if rem_by_line:
+        rem_idx = sorted(rem_by_line.keys())
+        retry_scene = scene if scene != "MIXED" else classify_scene([cn_lines[x] for x in rem_idx])
+        retry_sys = make_edit_system_prompt(glossary_str, retry_scene)
+        cand_vi = list(merged_vi)
+        for b_start in range(0, len(rem_idx), 15):
+            batch_idx = rem_idx[b_start : b_start + 15]
+            res_retry = _call_chunk_with_split(
+                retry_sys,
+                batch_idx,
+                lambda idxs: "\n".join(
+                    f"[{local_k}] CN: {cn_lines[orig_i]}\n    VI: {merged_vi[orig_i]}  "
+                    f"[BẮT BUỘC SỬA DỨT ĐIỂM: {'; '.join(rem_by_line[orig_i])}]"
+                    for local_k, orig_i in enumerate(idxs)
+                ),
+                key_pool,
+                model=MODEL_EDIT,
+                temp=0.10,
+            )
+            if res_retry is not None:
+                for orig_i, new_v in zip(batch_idx, res_retry):
+                    cand_vi[orig_i] = _clean_vi_line(new_v)
+        cand_issues = run_qc_chapter_v3(ch_idx, cn_lines, cand_vi, scene=scene)
+        if len(cand_issues) < len(final_issues):
+            merged_vi = cand_vi
+            final_issues = cand_issues
     with open(final_p, "w", encoding="utf-8") as f:
         json.dump(
             {

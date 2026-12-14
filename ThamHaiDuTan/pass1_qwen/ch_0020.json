@@ -1,0 +1,243 @@
+{
+  "id": 20,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 11,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 20,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 21,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 28,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'một cái'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第20章 献祭",
+      "vi": "Chương 20: Hiến tế"
+    },
+    {
+      "id": 1,
+      "cn": "这处下水道系统的规模极其庞大，在邓肯眼中甚至已经完全超过了“城市排污”这个单一功能的必要，而下水道中随处可见的、带有符文的瓦斯灯以及足以充当避难掩体的强化结构更能让他对这片地下设施的定位产生诸多猜想。",
+      "vi": "Hệ thống cống ngầm này có quy mô cực kỳ đồ sộ, trong mắt Duncan, nó thậm chí đã vượt xa nhu cầu đơn thuần của chức năng \"thoát nước đô thị\". Những ngọn đèn ga khắc phù văn rải rác khắp nơi cùng các cấu trúc gia cố đủ khả năng làm hầm trú ẩn càng khiến anh nảy sinh vô số suy đoán về bản chất của khu vực ngầm này."
+    },
+    {
+      "id": 2,
+      "cn": "但不管这里在设计之初承载了建造者的什么想法，有一个事实显而易见：在这庞大设施的深处，在地上世界的目光之外，这阴暗寒冷的地方已经成为了某种邪恶力量滋长的苗圃。",
+      "vi": "Nhưng bất kể ý đồ ban đầu của người xây dựng là gì, có một sự thật hiển nhiên: ở sâu bên trong cơ sở đồ sộ này, ngoài tầm mắt của thế giới mặt đất, nơi âm u lạnh lẽo này đã trở thành ươm mầm cho một thế lực tà ác."
+    },
+    {
+      "id": 3,
+      "cn": "一个名义上在崇拜太阳，却只让人感到寒意的邪教集团。",
+      "vi": "Một giáo phái danh nghĩa là thờ phụng mặt trời, nhưng chỉ mang lại cảm giác rét buốt."
+    },
+    {
+      "id": 4,
+      "cn": "下水道几条走廊的交汇处是一处宽广的地下空间，坚固的水泥支柱撑起了砖石堆砌的穹顶，金属铸造的管道结构在那穹顶附近纵横连接，宛若蛛网一般，明亮的瓦斯灯照亮了整个空间，也照亮了聚集在这处“交汇地”的人群——",
+      "vi": "Nơi giao nhau của vài hành lang trong hệ thống cống là một không gian ngầm rộng lớn. Những trụ bê tông kiên cố nâng đỡ vòm trần xây bằng gạch đá, các đường ống kim loại đúc kết nối chằng chịt gần vòm trần, tựa như mạng nhện. Những ngọn đèn ga sáng rực soi rọi toàn bộ không gian, cũng như soi sáng đám đông tụ tập tại \"nơi giao hội\" này—"
+    },
+    {
+      "id": 5,
+      "cn": "一眼看去至少有数百个身穿黑袍的人就聚集在这污浊潮湿的地方，他们中间则是一处凸出地面的高台，高台上站着一个同样身披黑袍的高大人影，那显然是这群黑袍人中地位最高之人。",
+      "vi": "Chỉ cần nhìn thoáng qua cũng thấy hàng trăm người mặc áo choàng đen tụ tập nơi ẩm ướt, ô uế này. Ở giữa họ là một bục cao nhô lên khỏi mặt đất, trên bục đứng một bóng người cao lớn cũng khoác áo choàng đen, rõ ràng là kẻ có địa vị cao nhất trong đám người này."
+    },
+    {
+      "id": 6,
+      "cn": "这个站在高台上的人没有戴着和其他人一样的兜帽，而是佩戴着一张金黄色的面具，那面具样式古怪，宛若一个向四周放射出无尽光焰的圆盘，其表面同时又铭刻着大量支离破碎的裂纹。",
+      "vi": "Người đứng trên bục không đội mũ trùm đầu như những người khác, mà đeo một chiếc mặt nạ vàng kim. Kiểu dáng mặt nạ kỳ quái, tựa như một đĩa tròn tỏa ra vô tận ánh lửa về bốn phía, bề mặt đồng thời khắc đầy những vết nứt nẻ rời rạc."
+    },
+    {
+      "id": 7,
+      "cn": "在这佩戴面具的人身后，高台上还有一个奇特的图腾——那是一根高高的木桩，木桩顶部固定着一个熊熊燃烧的火球，那火球的核心仿佛是某种金属，其表面开着许多小孔，火焰便是从那些小孔中喷涌出来。",
+      "vi": "Phía sau người đeo mặt nạ, trên bục còn có một totem kỳ dị—đó là một cọc gỗ cao, đầu cọc cố định một quả cầu lửa đang cháy rực. Lõi của quả cầu lửa dường như là một loại kim loại, bề mặt có nhiều lỗ nhỏ, ngọn lửa phun trào ra từ những lỗ đó."
+    },
+    {
+      "id": 8,
+      "cn": "当邓肯被“押送”到这里的时候，所看到的就是这样一幕画面。",
+      "vi": "Khi Duncan bị \"áp giải\" đến đây, anh nhìn thấy chính là khung cảnh như vậy."
+    },
+    {
+      "id": 9,
+      "cn": "聚集在集会场中的黑袍人们也注意到了他。",
+      "vi": "Những người mặc áo choàng đen tụ tập trong hội trường cũng chú ý đến anh."
+    },
+    {
+      "id": 10,
+      "cn": "“我们赶来集会场的路上抓到了一个逃跑的祭品！”之前负责押送的黑袍人之一走上前去，对那高台上的“领导者”恭敬地说道，语气中不无邀功之意，“这个祭品在黑暗中待了太长时间，思维已经有些混乱，愿您施展威能，让吾主的荣光降临在这个可悲的躯体上！”",
+      "vi": "\"Chúng tôi bắt được một tế vật đang bỏ chạy trên đường đến hội trường!\" Một trong những người áo choàng đen trước đó phụ trách áp giải bước lên, cung kính nói với \"lãnh đạo\" trên bục, giọng nói không giấu được ý muốn lập công, \"Tế vật này đã ở trong bóng tối quá lâu, tư duy đã có chút hỗn loạn. Xin ngài thi triển uy năng, để vinh quang của Chủ thượng giáng xuống thân xác đáng thương này!\""
+    },
+    {
+      "id": 11,
+      "cn": "那高台上佩戴黄金面具的邪教首领转过身紧紧盯着面无表情的邓肯，语气中带着一丝意外和冰冷：“逃跑的祭品？”",
+      "vi": "Thủ lĩnh giáo phái đeo mặt nạ vàng kim trên bục quay người, chăm chú nhìn Duncan đang面无 biểu cảm, giọng nói mang theo chút bất ngờ và lạnh lẽo: \"Tế vật bỏ chạy?\""
+    },
+    {
+      "id": 12,
+      "cn": "邓肯却没有做出任何反应，他只是在好奇地观察着这个地方，包括那名邪教首领脸上的金色面具，以及对方身后那燃烧火球的图腾。",
+      "vi": "Duncan không hề phản ứng, anh chỉ tò mò quan sát nơi này, bao gồm chiếc mặt nạ vàng trên mặt thủ lĩnh giáo phái, và totem quả cầu lửa phía sau lưng đối phương."
+    },
+    {
+      "id": 13,
+      "cn": "或许，这些象征物对于这个世界的普通人而言是诡异离奇的东西，但他几乎一眼就看了出来，这些东西……是在模仿太阳。",
+      "vi": "Có lẽ, những biểu tượng này đối với người bình thường ở thế giới này là những thứ kỳ quái, nhưng anh gần như nhìn ra ngay lập tức, những thứ này... đang bắt chước mặt trời."
+    },
+    {
+      "id": 14,
+      "cn": "不是模仿如今天上那个被大量焰流和两重符文圆环束缚住的“光球”，而是模仿邓肯所熟悉的、散发出万丈光芒的、熊熊燃烧的太阳。",
+      "vi": "Không phải bắt chước \"quả cầu sáng\" trên bầu trời ngày nay bị ràng buộc bởi nhiều dòng lửa và hai vòng tròn phù văn, mà là bắt chước mặt trời mà Duncan quen thuộc, tỏa ra muôn dặm ánh sáng, cháy rực rỡ."
+    },
+    {
+      "id": 15,
+      "cn": "这些人真的在崇拜太阳，崇拜一个似乎在很古老的年代便“陨落”的太阳，而且是当做某种神明在崇拜。",
+      "vi": "Những kẻ này thực sự đang sùng bái mặt trời, sùng bái một vầng thái dương dường như đã “rơi rụng” từ thuở hồng hoang, và tôn thờ nó như một vị thần linh."
+    },
+    {
+      "id": 16,
+      "cn": "邓肯抬起头，表情坦然地注视着正在高台上俯瞰自己的黑袍神官，但或许是面部肌肉坏死的缘故，他这坦然的模样在对方眼中倒更像是某种失去灵智的麻木。",
+      "vi": "Duncan ngẩng đầu lên, ánh mắt bình thản nhìn thẳng vào vị thần quan áo đen đang từ trên cao nhìn xuống mình, nhưng có lẽ do cơ mặt đã hoại tử, vẻ điềm tĩnh ấy trong mắt đối phương lại trông giống như sự tê liệt mất hết linh trí."
+    },
+    {
+      "id": 17,
+      "cn": "佩戴黄金面具的神官与邓肯对视了不到两秒钟，便转过头吩咐着一个站在高台旁边的人：“去检查关押祭品的地方，速看速回。”",
+      "vi": "Vị thần quan đeo mặt nạ vàng đối mắt với Duncan chưa đầy hai giây, rồi quay đầu ra lệnh cho một người đứng bên cạnh bục cao: “Đi kiểm tra nơi giam giữ tế phẩm, mau đi mau về.”"
+    },
+    {
+      "id": 18,
+      "cn": "吩咐完之后他又对那些将祭品“押送”回来的黑袍人点了点头，语气中带着一丝称赞：“你们做得很好，即便对于主而言是细微的功劳，这也将在阳光重新普照万物之后化作你们永恒的荣光。”",
+      "vi": "Sau khi ra lệnh, ông ta gật đầu với những kẻ áo đen vừa “áp giải” tế phẩm trở về, giọng nói mang theo chút tán thưởng: “Các ngươi đã làm rất tốt, dù chỉ là công lao nhỏ bé đối với Chủ, điều đó cũng sẽ hóa thành vinh quang vĩnh cửu của các ngươi sau khi ánh nắng lại phủ khắp vạn vật.”"
+    },
+    {
+      "id": 19,
+      "cn": "仅仅是一句不咸不淡例行公事的夸奖，几名黑袍人却仿佛收到了莫大的鼓舞，一个个激动起来，一边赞美着“真正的太阳神”一边将邓肯推到了高台前，而那佩戴面具的神官则直到此刻才对邓肯开口：“走上歧路的可怜者啊……你可在无光的岩石与泥土间感受到了深寒？”",
+      "vi": "Chỉ là một lời khen nhạt nhẽo, mang tính thủ tục, nhưng mấy tên áo đen như được khích lệ vô cùng, ai nấy đều kích động, vừa ca ngợi “thái dương thần chân chính” vừa đẩy Duncan đến trước bục cao. Vị thần quan đeo mặt nạ chỉ đến lúc này mới lên tiếng với Duncan: “Hỡi kẻ đáng thương lạc lối… ngươi có cảm nhận được cái lạnh sâu thẳm giữa những tảng đá và bùn đất không ánh sáng không?”"
+    },
+    {
+      "id": 20,
+      "cn": "邓肯压根听不懂这个神棍在说什么，只能沉默以待，而那神官也显然根本不在意眼前的“祭品”能有什么反应，他的言语不是说给邓肯听的，而更像是说给周围的信众，以及说给他所坚信的那位“太阳神”：",
+      "vi": "Duncan hoàn toàn không hiểu tên thần棍 này đang nói gì, chỉ đành im lặng chờ đợi. Vị thần quan cũng hiển nhiên chẳng quan tâm “tế phẩm” trước mặt có phản ứng ra sao, lời nói của ông ta không phải dành cho Duncan, mà giống như đang nói với những tín đồ xung quanh, và với vị “thái dương thần” mà ông ta tin tưởng tuyệt đối:"
+    },
+    {
+      "id": 21,
+      "cn": "“寒冷与黑暗是虚假太阳留给这世间的苦难，在虚假太阳的统治下，幽邃黑暗的海洋肆虐世间，仅有支离破碎的小块陆地让生灵苟延残喘，可即便是在这些支离破碎的陆地上，世人也难以摆脱苦难，地下盘踞着旧日的阴影，无光的地穴中蠕动着它们那择人而噬的爪牙，地上充斥着仇恨与争端，人类纯净的灵魂被邪神呼出的气息沾染……",
+      "vi": "“Lạnh lẽo và bóng tối là nỗi khổ nạn mà mặt trời giả tạo để lại cho thế gian. Dưới sự thống trị của mặt trời giả tạo, đại dương u ám và đen tối hoành hành khắp nơi, chỉ còn những mảnh đất nhỏ bé, rời rạc cho sinh linh苟延残喘. Nhưng ngay cả trên những mảnh đất rời rạc ấy, con người vẫn khó thoát khỏi khổ nạn. Dưới lòng đất, bóng tối của thời xưa vẫn ẩn nấp, trong những hang động không ánh sáng, những móng vuốt săn mồi của chúng đang rúc rích bò ra, trên mặt đất tràn ngập hận thù và tranh chấp, linh hồn thuần khiết của con người bị nhiễm độc bởi hơi thở của tà thần…"
+    },
+    {
+      "id": 22,
+      "cn": "“我们如何忍受这长久的苦难？我们如何忍受那虚假太阳带来的、扭曲荒诞的世界？",
+      "vi": "“Chúng ta làm sao chịu đựng nổi nỗi khổ nạn dai dẳng này? Chúng ta làm sao chịu đựng nổi thế giới méo mó, phi lý do mặt trời giả tạo mang lại?"
+    },
+    {
+      "id": 23,
+      "cn": "“我们无法忍受，我们惟愿吾主回归，惟愿真实太阳神再次降临大地，自血与火中熊熊燃烧，将秩序与繁荣重新带回人间！”",
+      "vi": "“Chúng ta không thể chịu đựng, chúng ta chỉ mong Chủ trở về, chỉ mong thái dương thần chân chính giáng lâm đại địa một lần nữa, cháy rực từ trong máu và lửa, mang trật tự và phồn vinh trở lại nhân gian!”"
+    },
+    {
+      "id": 24,
+      "cn": "在这面具神官极具鼓动性的语调煽动下，邓肯明显能感觉到集会场中的气氛发生了变化，那些身披黑袍的信众一个接一个地激动起来，他们先是附和着，紧接着这附和便变成了热切的呼喊：“惟愿真实太阳神再次降临大地！自血与火中熊熊燃烧！”“惟愿真实太阳神再次降临大地！自血与火中熊熊燃烧！”",
+      "vi": "Dưới giọng điệu đầy sức kích động của vị thần quan đeo mặt nạ, Duncan rõ ràng cảm nhận được bầu không khí trong hội trường thay đổi. Những tín đồ khoác áo đen, người này đến người khác, đều trở nên kích động. Họ ban đầu chỉ là hô ứng, rồi tiếng hô ứng ấy nhanh chóng biến thành những tiếng kêu gào tha thiết: “Mong thái dương thần chân chính giáng lâm đại địa! Cháy rực từ trong máu và lửa!” “Mong thái dương thần chân chính giáng lâm đại địa! Cháy rực từ trong máu và lửa!”"
+    },
+    {
+      "id": 25,
+      "cn": "“惟愿真实太阳神再次降临大地，”高台上的神官高声说道，随后伸手一指邓肯，“而今天，吾主将进一步从沉睡中醒来——迷途者的鲜血将抚慰太阳崩裂之后的伤痕！",
+      "vi": "“Mong thái dương thần chân chính giáng lâm đại địa,” vị thần quan trên bục cao cất tiếng lớn, rồi đưa tay chỉ vào Duncan, “Và hôm nay, Chủ sẽ thức tỉnh thêm từ giấc ngủ dài — máu của kẻ lạc lối sẽ xoa dịu những vết thương sau khi thái dương nứt vỡ!"
+    },
+    {
+      "id": 26,
+      "cn": "“将祭品带上来！”",
+      "vi": "“Đưa tế phẩm lên đây!”"
+    },
+    {
+      "id": 27,
+      "cn": "几个黑袍人从旁边一拥而上，但邓肯比他们还快——他都不用人推，自己就翻身爬上了祭台。",
+      "vi": "Mấy tên áo đen từ bên cạnh xông lên, nhưng Duncan nhanh hơn chúng — anh thậm chí không cần ai đẩy, tự mình lật người trèo lên bục tế."
+    },
+    {
+      "id": 28,
+      "cn": "这副身体虽然不怎么好使，但爬个台子还是可以的。",
+      "vi": "Cơ thể này tuy không được lanh lẹ cho lắm, nhưng trèo lên một cái bục thì vẫn ổn."
+    },
+    {
+      "id": 29,
+      "cn": "爬上去之后他就来到了那面具神官的眼前，而后者这时候还维持着刚才下令时候那威严又神秘的姿态——变化发生的非常突然，完全超出过往经验的展开方式让这个邪教头子一下子没反应过来，他隔着金色面具与邓肯面面相觑，祭台周围也一下子诡异地安静下来。",
+      "vi": "Sau khi trèo lên, anh đã đứng ngay trước mặt vị thần quan đeo mặt nạ, người lúc này vẫn giữ nguyên tư thế uy nghiêm và bí ẩn khi vừa ra lệnh — sự thay đổi xảy ra quá đột ngột, hoàn toàn vượt ra ngoài những trải nghiệm trong quá khứ, khiến tên đầu sỏ tà giáo này nhất thời không kịp phản ứng. Qua lớp mặt nạ vàng, hai người nhìn chằm chằm vào nhau, không gian xung quanh bục tế bỗng chốc chìm vào một sự im lặng kỳ quái."
+    },
+    {
+      "id": 30,
+      "cn": "邓肯却仿佛完全没有注意到周围气氛的变化，他只是感觉自己又收集到了有关这个世界的更多情报，并十分期待在这个临时躯体“报废”之前还能不能看到点更多的稀罕场面。",
+      "vi": "Duncan dường như hoàn toàn không để tâm đến sự thay đổi của bầu không khí xung quanh, anh chỉ cảm thấy mình lại thu thập được thêm nhiều tình báo về thế giới này, và vô cùng mong chờ xem liệu còn có thể chứng kiến thêm những cảnh tượng kỳ lạ nào trước khi thân xác tạm thời này bị “hỏng hóc”."
+    },
+    {
+      "id": 31,
+      "cn": "“那什么，”带着某种探究的期待感，邓肯搓了搓手，很认真地打听着，“然后呢？下一步是怎么搞？”",
+      "vi": "“Thế thì, ” mang theo chút kỳ vọng dò hỏi, Duncan xoa xoa hai bàn tay, hỏi một cách rất nghiêm túc, “Rồi sao nữa? Bước tiếp theo là làm thế nào?”"
+    },
+    {
+      "id": 32,
+      "cn": "面具神官：“……”",
+      "vi": "Thần quan đeo mặt nạ: “……”"
+    },
+    {
+      "id": 33,
+      "cn": "“没听清么？”邓肯皱了皱眉——但因为脸上肌肉不太好使，没皱起来，“我说，下一步该做什么了？”",
+      "vi": "“Không nghe rõ sao?” Duncan nhíu mày — nhưng vì cơ mặt không mấy linh hoạt, nên không nhíu được, “Tôi hỏi, bước tiếp theo phải làm gì?”"
+    },
+    {
+      "id": 34,
+      "cn": "这时候那神官才终于反应过来，虽然隔着一个面具，但他的眼神中明显出现了一瞬间的混乱，不过很快他便压着低沉的嗓音开口：“黑暗中的阴影确实影响到了你的心智，不过放心吧，至高至圣的太阳会终结你的苦难……把祭品带到图腾前！”",
+      "vi": "Lúc này, vị thần quan ấy mới rốt cuộc phản ứng lại, dù có lớp mặt nạ che chắn, nhưng ánh mắt anh ta rõ ràng thoáng hiện lên một khoảnh khắc hỗn loạn, tuy nhiên rất nhanh sau đó, anh ta đã kìm giọng nói trầm thấp mà mở lời: “Bóng tối trong bóng tối quả thực đã ảnh hưởng đến tâm trí của ngươi, nhưng hãy yên tâm, Mặt Trời Tối Cao Tối Thánh sẽ chấm dứt nỗi khổ đau của ngươi… Đưa lễ vật đến trước totem!”"
+    },
+    {
+      "id": 35,
+      "cn": "两名黑袍人立刻从旁边走上台，拉着邓肯的胳膊走向那个顶着火球的图腾柱，这一步邓肯不太了解，自然也就没办法“提前配合”，但他还是保持着不反抗的状态，老老实实地在两个黑袍人的“钳制”下站到了那个熊熊燃烧的火球下面。",
+      "vi": "Hai tên mặc áo choàng đen lập tức bước lên bục từ bên cạnh, kéo cánh tay Duncan tiến về phía cột totem đang đội trên đầu một quả cầu lửa. Bước này Duncan không hiểu rõ, tự nhiên cũng không thể “phối hợp từ trước”, nhưng anh vẫn giữ nguyên trạng thái không phản kháng, ngoan ngoãn đứng dưới quả cầu lửa đang cháy rực rỡ trong sự “kiềm chế” của hai tên áo choàng đen."
+    },
+    {
+      "id": 36,
+      "cn": "尽管邓肯身体上没有任何反抗举动，两个抓住他胳膊的黑袍人仍然用了极大的力气来钳制住“祭品”的胳膊，仿佛生怕这个祭品在最后关头剧烈反抗挣脱开来，他们的力气大的异常，邓肯甚至能感觉到这具临时躯体的骨骼都在一点点爆裂开来，这让他相当诧异地看了那两个黑袍人一眼。",
+      "vi": "Mặc dù Duncan không có bất kỳ động tác phản kháng nào trên cơ thể, hai tên áo choàng đen đang nắm chặt cánh tay anh vẫn dùng sức lực cực lớn để kiềm chế cánh tay của “lễ vật”, dường như sợ rằng lễ vật này sẽ đột ngột phản kháng và thoát ra vào phút chót. Sức lực của họ lớn đến mức dị thường, Duncan thậm chí có thể cảm nhận được xương cốt của thân xác tạm thời này đang vỡ vụn từng chút một, điều này khiến anh khá ngạc nhiên khi liếc nhìn hai tên áo choàng đen."
+    },
+    {
+      "id": 37,
+      "cn": "而紧接着，那名佩戴面具的神官又走了过来。",
+      "vi": "Và ngay sau đó, vị thần quan đeo mặt nạ lại bước đến."
+    },
+    {
+      "id": 38,
+      "cn": "邓肯的注意力立刻被吸引过去，他看到那神官从怀里掏出了一柄造型奇特的匕首，那匕首弯曲怪异如同干枯扭曲的指节，刀刃漆黑仿若黑曜石打造一般，其表面又倒映着图腾上的火光，看上去诡异非凡。",
+      "vi": "Sự chú ý của Duncan lập tức bị thu hút, anh thấy vị thần quan ấy lấy ra từ trong ngực một con dao găm có hình dáng kỳ dị, lưỡi dao cong queo giống như những đốt ngón tay khô héo và vặn vẹo, lưỡi dao đen kịt tựa như được làm từ đá obsidian, bề mặt phản chiếu ánh lửa từ totem, trông vô cùng quỷ dị."
+    },
+    {
+      "id": 39,
+      "cn": "邓肯默默做好了切断“灵魂投射”的准备，他知道，这具临时躯体能收集的情报应该也就到这了。",
+      "vi": "Duncan âm thầm chuẩn bị cắt đứt “chiếu xạ linh hồn”, anh biết, thông tin mà thân xác tạm thời này có thể thu thập được có lẽ cũng chỉ đến đây thôi."
+    },
+    {
+      "id": 40,
+      "cn": "邪教神官的祝祷声在高台上响起：",
+      "vi": "Tiếng cầu nguyện của thần quan tà giáo vang lên trên bục cao:"
+    },
+    {
+      "id": 41,
+      "cn": "“至高至圣的太阳神啊！请您收下这高台上的献祭！我向您献上这祭品的心脏，愿您自血与火中归还！”",
+      "vi": "“Thần Mặt Trời Tối Cao Tối Thánh! Xin ngài hãy chấp nhận lễ vật trên bục cao này! Tôi dâng lên ngài trái tim của lễ vật này, nguyện ngài sẽ trả lại từ máu và lửa!”"
+    },
+    {
+      "id": 42,
+      "cn": "邓肯立刻把切断灵魂投射的举动停了下来，跟看傻子一样看着眼前的邪教神官。",
+      "vi": "Duncan lập tức dừng lại hành động cắt đứt chiếu xạ linh hồn, nhìn vị thần quan tà giáo trước mắt với ánh mắt như nhìn kẻ ngốc."
+    }
+  ]
+}

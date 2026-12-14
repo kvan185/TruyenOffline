@@ -1,0 +1,273 @@
+{
+  "id": 36,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 24,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'cái này'"
+    },
+    {
+      "id": 36,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第36章 昼夜交替之时",
+      "vi": "Chương 36: Giờ khắc ngày đêm giao thoa"
+    },
+    {
+      "id": 1,
+      "cn": "要将那么巨大的一条鱼料理成午餐可不是一件容易的事情。",
+      "vi": "Chế biến một con cá khổng lồ như vậy thành bữa trưa không phải là chuyện dễ dàng."
+    },
+    {
+      "id": 2,
+      "cn": "这不仅是件技术活，甚至是件体力活。",
+      "vi": "Đây không chỉ là kỹ thuật, mà còn là một công việc đòi hỏi sức lực."
+    },
+    {
+      "id": 3,
+      "cn": "好在钓鱼佬的使命感以及对改善伙食的热情双重动力驱动着邓肯，让他能够以十足的动力去对付今天钓上来的大鱼。",
+      "vi": "May mắn thay, cảm giác trách nhiệm của người câu cá cùng với niềm đam mê cải thiện bữa ăn đã thúc đẩy Duncan, giúp anh có đủ động lực để xử lý con cá lớn vừa câu được hôm nay."
+    },
+    {
+      "id": 4,
+      "cn": "他在厨房里忙活了很长时间，总算顺利地拆掉了那丑陋怪鱼脑袋上的骨刺，又磕磕绊绊地把它肥硕的鱼身分割成了好几块，怪鱼的鱼头实在没什么肉，被他暂时扔在了一边，鱼腹和鱼背倒是有一些肉质很好的部分，很适合变成失乡号上的食材。",
+      "vi": "Anh bận rộn trong bếp rất lâu, cuối cùng cũng gỡ được những gai xương trên đầu con cá quái dị xấu xí, rồi lóng ngóng cắt phần thân béo múp của nó thành nhiều khúc. Đầu cá quái thực sự không có nhiều thịt, nên anh tạm thời vứt sang một bên; còn phần bụng và lưng lại có những miếng thịt rất ngon, rất phù hợp để trở thành nguyên liệu trên Tàu Mất Tích."
+    },
+    {
+      "id": 5,
+      "cn": "堂堂船长亲自在厨房里忙活似乎有点古怪，但邓肯相当乐在其中——只是不知道如果那些对失乡号畏若天灾的普通人如果见到这一幕会是个什么反应，他们会惊愕于令人闻风丧胆的幽灵船长竟也有如此平易且生活化的一面，还是首先赞叹邓肯出色的钓鱼功底？",
+      "vi": "Một vị thuyền trưởng chính cống đích thân vào bếp trông có vẻ hơi kỳ quặc, nhưng Duncan lại rất tận hưởng điều đó — chỉ là không biết nếu những người bình thường sợ Tàu Mất Tích như sợ thiên tai nhìn thấy cảnh này, họ sẽ phản ứng thế nào. Họ sẽ kinh ngạc trước việc vị thuyền trưởng ma quỷ đáng sợ đến mức ai nghe cũng run rẩy lại có một mặt đời thường và bình dị đến vậy, hay trước tiên sẽ thán phục kỹ năng câu cá xuất sắc của Duncan?"
+    },
+    {
+      "id": 6,
+      "cn": "在将怪鱼的肉分割成几块的过程中，邓肯突然想到了这个问题，心情很好的他不由得笑了起来，心中寻思着或许将来真有那么一天，他会友好地邀请一些人来船上做客——失乡号不会永远是灾难的代名词，他自己也不打算真的当个冷血无情的幽灵船长，在对这个世界的了解更进一步之后，他自然是要和当代的文明社会接轨的。",
+      "vi": "Trong lúc chia phần thịt cá quái thành mấy khúc, Duncan bỗng nghĩ đến vấn đề này. Tâm trạng đang rất tốt, anh không kìm được mà cười, thầm nghĩ rằng có lẽ trong tương lai, sẽ có một ngày anh thân thiện mời một số người lên thuyền làm khách — Tàu Mất Tích sẽ không mãi mãi là biểu tượng của thảm họa, bản thân anh cũng không định thực sự trở thành một vị thuyền trưởng ma quỷ lạnh lùng vô tình. Sau khi hiểu rõ hơn về thế giới này, anh tự nhiên phải hòa nhập với xã hội văn minh đương đại."
+    },
+    {
+      "id": 7,
+      "cn": "到那时候，就请上船的客人们吃鱼好了。",
+      "vi": "Đến lúc đó, mời khách lên thuyền ăn cá cũng được."
+    },
+    {
+      "id": 8,
+      "cn": "完成简单的分割之后，邓肯把大部分鱼肉都暂时放进了铺着海盐的木桶里面，又将沉重的木桶推进了厨房深处的仓库，剩下的小一些的鱼他准备稍后再做处理，到时候要把它们腌渍并晾晒在甲板上，如果一切顺利的话，它们会在海风中变成咸鱼干。",
+      "vi": "Sau khi chia cắt đơn giản, Duncan cho phần lớn thịt cá vào thùng gỗ lót muối biển, rồi đẩy chiếc thùng nặng nề vào kho sâu trong bếp. Phần cá nhỏ hơn, anh dự định xử lý sau, khi đó sẽ ướp và phơi trên boong. Nếu mọi thứ suôn sẻ, chúng sẽ trở thành cá khô trong gió biển."
+    },
+    {
+      "id": 9,
+      "cn": "可惜船上没找到烈酒，否则对鱼的处理还能多一些手段。",
+      "vi": "Tiếc là trên thuyền không tìm thấy rượu mạnh, nếu không, cách xử lý cá còn có thể đa dạng hơn."
+    },
+    {
+      "id": 10,
+      "cn": "每天都有新鲜的鱼吃当然是件好事，但邓肯知道钓鱼这种事情一向随缘，他今天收获颇丰，未来可不一定总能如此——总得考虑要如何将多余的食材处理保存才行。",
+      "vi": "Mỗi ngày đều có cá tươi ăn当然是 điều tốt, nhưng Duncan biết việc câu cá luôn tùy duyên. Hôm nay anh thu hoạch khá nhiều, nhưng tương lai chưa chắc đã luôn như vậy — phải tính toán xem làm thế nào để xử lý và bảo quản nguyên liệu dư thừa."
+    },
+    {
+      "id": 11,
+      "cn": "毕竟，虽然失乡号上库存的肉干和奶酪没有腐败迹象，他却无法确定这是失乡号本身的特殊还是那些“肉干”和“奶酪”有异常之处，好不容易钓上来的鱼放烂了可不是好事。",
+      "vi": "Rốt cuộc, mặc dù thịt khô và phô mai trong kho của Tàu Mất Tích không có dấu hiệu hư hỏng, anh không thể xác định đây là đặc điểm riêng của Tàu Mất Tích hay những \"thịt khô\" và \"phô mai\" đó có dị thường. Để cá vừa câu được lên men thối rữa thì không phải chuyện tốt."
+    },
+    {
+      "id": 12,
+      "cn": "咸鱼干起码比一个世纪前的咸肉好点，哪怕是换换口呢。",
+      "vi": "Cá khô ít nhất cũng tốt hơn thịt muối từ một thế kỷ trước, dù chỉ là để đổi vị."
+    },
+    {
+      "id": 13,
+      "cn": "邓肯留下了最鲜嫩，看上去肉质最好的部分，并把它们和肉干一起扔进锅里炖煮——肉干在这个过程中充当着调味品的角色。",
+      "vi": "Duncan giữ lại phần thịt tươi ngon nhất, trông có vẻ chất lượng thịt tốt nhất, và cho chúng cùng với thịt khô vào nồi hầm — thịt khô đóng vai trò gia vị trong quá trình này."
+    },
+    {
+      "id": 14,
+      "cn": "这是暴殄天物的做法，任何一个真正的厨师在看到邓肯的操作之后血压都会瞬间顶破天灵盖，这些鲜嫩的鱼肉最合适的做法应该是制成鱼脍，其次也是适度的煎烤——邓肯自己也知道这点，但他这么做是为了保险起见。",
+      "vi": "Đây là cách làm lãng phí, bất kỳ đầu bếp thực sự nào nhìn thấy thao tác của Duncan cũng sẽ bị huyết áp tăng vọt đến đỉnh đầu. Cách chế biến phù hợp nhất cho những miếng thịt cá tươi ngon này là làm gỏi cá, hoặc ít nhất là áp chảo vừa phải — bản thân Duncan cũng biết điều này, nhưng anh làm vậy là để chắc chắn."
+    },
+    {
+      "id": 15,
+      "cn": "从海里钓上来的不认识的玩意儿，他可不敢随随便便就生着吃进肚里，虽然理论上海鱼不会携带对人体有害的寄生虫，而且他这个“幽灵船长”应该也不怕普通的毒物，但万一呢？",
+      "vi": "Những thứ lạ lẫm vớt lên từ biển sâu, hắn tuyệt đối không dám tùy tiện ăn sống, dù lý thuyết cho rằng cá biển không mang ký sinh trùng gây hại cho con người, và với tư cách là một \"Thuyền trưởng Hư Ảnh\", hắn lẽ ra cũng chẳng sợ độc tố thông thường, nhưng mà... vạn nhất thì sao?"
+    },
+    {
+      "id": 16,
+      "cn": "相比之下，炖煮是最能有效处理陌生食材的加工方案。",
+      "vi": "So với việc ăn sống, hầm nhừ là phương pháp chế biến an toàn và hiệu quả nhất cho những nguyên liệu xa lạ."
+    },
+    {
+      "id": 17,
+      "cn": "他要先这么试试，如果确认这鱼真的能吃，再考虑别的做法。",
+      "vi": "Hắn định thử trước cách này, nếu xác nhận loại cá này thực sự ăn được, rồi mới tính đến các phương án khác."
+    },
+    {
+      "id": 18,
+      "cn": "在时间几乎快到半下午的时候，他这迟来的“午餐”才终于完工。",
+      "vi": "Mãi đến khi thời gian gần chạm ngưỡng nửa chiều, bữa \"trưa\" muộn màng của hắn mới hoàn tất."
+    },
+    {
+      "id": 19,
+      "cn": "一碗鱼汤盛上来，鲜美的味道令邓肯食欲大开，但在此之前，他还是谨慎地首先叉了一块鱼肉，吹凉之后放在鸽子艾伊面前。",
+      "vi": "Một bát canh cá được bưng lên, hương vị thanh đạm khiến Duncan mở miệng thèm thuồng, nhưng trước khi động đũa, hắn vẫn cẩn trọng dùng nĩa gắp một miếng thịt cá, thổi nguội rồi đặt trước mặt chú chim bồ câu Ai."
+    },
+    {
+      "id": 20,
+      "cn": "鸽子当然是不吃肉的——但“艾伊”很难说是一只正常的鸽子。",
+      "vi": "Chim bồ câu dĩ nhiên không ăn thịt — nhưng \"Ai\" khó mà được coi là một chú chim bình thường."
+    },
+    {
+      "id": 21,
+      "cn": "邓肯需要满足一下自己的好奇心，在失乡号上，他有太多事情需要试试看。",
+      "vi": "Duncan cần thỏa mãn chút tò mò của mình, trên Tàu Mất Tích, có quá nhiều thứ cần thử nghiệm."
+    },
+    {
+      "id": 22,
+      "cn": "至于这只“异常鸽子”吃下鱼肉之后万一真的中毒了怎么办……邓肯其实也有准备。",
+      "vi": "Còn nếu chú \"bồ câu dị thường\" này thực sự trúng độc sau khi ăn thịt cá thì sao... Duncan thực ra cũng đã có phương án dự phòng."
+    },
+    {
+      "id": 23,
+      "cn": "首先，他已经尽可能地处理过了食材，让鸽子试一试也只是走个过场，其次，如果艾伊情况真的不对，他也能第一时间用绿火将它整个拉入灵体状态——他之前已经试过，在灵体状态下的艾伊与黄铜罗盘传回的反馈一样，就相当于一件受到灵体之火操控的“物品”，他甚至可以将灵体艾伊分解重组并传送到自己身边的指定位置，这种情况下，寻常的毒素肯定是不会生效了。",
+      "vi": "Trước hết, hắn đã sơ chế nguyên liệu kỹ lưỡng nhất có thể, việc cho chim thử ăn cũng chỉ mang tính hình thức; thứ hai, nếu tình trạng của Ai thực sự bất thường, hắn có thể lập tức dùng Lửa Xanh kéo toàn bộ cơ thể nó vào trạng thái linh thể — hắn đã thử qua trước đó, Ai ở trạng thái linh thể phản hồi giống hệt với La Bàn Đồng Thau, tương đương với một \"vật phẩm\" bị thao túng bởi ngọn lửa linh hồn, thậm chí hắn còn có thể phân rã, tái cấu trúc và truyền tống linh thể của Ai đến vị trí chỉ định bên cạnh mình, trong trường hợp đó, độc tố thông thường chắc chắn sẽ vô hiệu."
+    },
+    {
+      "id": 24,
+      "cn": "艾伊歪着脑袋看着邓肯的操作，在确认那块鱼肉是给自己的之后，它首先用嘴壳子啄了啄旁边的桌面，两只眼睛飘忽地看着邓肯以及天花板：“你这瓜保熟么？”",
+      "vi": "Ai nghiêng đầu quan sát động tác của Duncan, sau khi xác nhận miếng thịt cá kia là dành cho mình, nó trước tiên dùng mỏ gõ gõ lên mặt bàn, đôi mắt liếc xéo nhìn Duncan rồi lại nhìn lên trần nhà: \"Cái này đảm bảo chín không?\""
+    },
+    {
+      "id": 25,
+      "cn": "邓肯：“你就说你吃不吃吧。”",
+      "vi": "Duncan: \"Cứ nói ăn hay không ăn đi.\""
+    },
+    {
+      "id": 26,
+      "cn": "艾伊扬了扬翅膀，学着邓肯的语气：“你就说你吃不吃吧！”",
+      "vi": "Ai vung cánh, bắt chước giọng điệu của Duncan: \"Cứ nói ăn hay không ăn đi!\""
+    },
+    {
+      "id": 27,
+      "cn": "然后它才低下头，飞快地啄着已经凉掉的鱼肉，以令人惊讶的速度，它几下就消灭掉了那不管怎么看都不像是给鸽子吃的食物！",
+      "vi": "Rồi nó mới cúi đầu, nhanh chóng mổ những miếng thịt cá đã nguội, với tốc độ khiến người ta kinh ngạc, chỉ vài nhát mỏ là nó đã tiêu diệt sạch mớ thức ăn mà nhìn vào thì chẳng giống thứ dành cho chim bồ câu chút nào!"
+    },
+    {
+      "id": 28,
+      "cn": "吃完之后，艾伊使劲伸了伸脖子，紧接着便趾高气扬地在桌子上走动起来，它好像变得非常愉快，绕了一圈之后回到邓肯面前大声逼逼：“真香！真香！”",
+      "vi": "Ăn xong, Ai vươn dài cổ, rồi ngạo nghễ đi lại trên bàn, nó dường như trở nên vô cùng sảng khoái, sau khi đi một vòng, nó quay lại trước mặt Duncan và gáy to: \"Thật thơm! Thật thơm!\""
+    },
+    {
+      "id": 29,
+      "cn": "邓肯目瞪口呆地看着这鸽子，脑海中不知怎么就突然冒出一句感慨——这货现在集“鸽子、真香、复读机”于一体了！",
+      "vi": "Duncan ngẩn ngơ nhìn chú chim bồ câu, trong đầu bỗng chốc nảy ra một câu cảm thán — con này giờ đã hội tụ đủ \"bồ câu, thật thơm, máy lặp\" trong một!"
+    },
+    {
+      "id": 30,
+      "cn": "三大要素齐备，简直是人类（地球）之光，按照形式自由九宫格划拉划拉，怕不是这货也能算个地球人……",
+      "vi": "Ba yếu tố cốt lõi đều hội tụ, quả thực là ánh sáng của nhân loại (trái đất). Nếu cứ theo quy tắc tự do chín ô mà suy diễn, e rằng tên này cũng có thể được tính là người trái đất…"
+    },
+    {
+      "id": 31,
+      "cn": "又过了一会，邓肯确认这鸽子没有任何异常反应，这才彻底放下心来。",
+      "vi": "Một lúc sau, Duncan xác nhận chú chim bồ câu không có bất kỳ phản ứng dị thường nào, lúc này mới hoàn toàn yên tâm."
+    },
+    {
+      "id": 32,
+      "cn": "失乡号的船长和他的宠物就这么躲在厨房里大啖食粮。",
+      "vi": "Thuyền trưởng của Tàu Mất Tích cùng thú cưng của mình cứ thế nấp trong bếp mà ăn uống no nê."
+    },
+    {
+      "id": 33,
+      "cn": "鱼果然很香，就像邓肯在梦里所见的一样。",
+      "vi": "Cá quả thực rất thơm, đúng như những gì Duncan đã thấy trong giấc mơ."
+    },
+    {
+      "id": 34,
+      "cn": "※※※",
+      "vi": "※※※"
+    },
+    {
+      "id": 35,
+      "cn": "夕阳正在渐渐接近城市边缘的高墙，普兰德城邦那些高耸的烟囱、管道与塔楼正一点点沐浴在淡金色的光辉中。",
+      "vi": "Mặt trời lặn đang dần tiến đến bức tường thành cao ngất ở rìa thành phố, những ống khói, đường ống và tháp canh sừng sững của thành bang Pland lần lượt được tắm trong ánh sáng vàng nhạt."
+    },
+    {
+      "id": 36,
+      "cn": "城市中心区域，风暴大教堂所在的高地上传来了大钟鸣响的洪亮声响，又伴随着蒸汽冲出泄压阀的尖锐呼啸，一大片白雾从教堂侧翼的塔楼顶端喷涌而出，仿佛云霞般笼罩了高地上方的天空，折射着来自海面的金色阳光。",
+      "vi": "Từ vùng đất cao nơi tọa lạc của Nhà thờ Lớn Bão Tố ở trung tâm thành phố, tiếng chuông lớn vang lên hùng hồn, xen lẫn tiếng rít sắc nhọn khi hơi nước xộc ra từ van xả áp. Một đám sương mù trắng xóa phun trào từ đỉnh tháp bên hông nhà thờ, bao phủ bầu trời phía trên vùng đất cao như mây霞, phản chiếu ánh nắng vàng óng từ mặt biển."
+    },
+    {
+      "id": 37,
+      "cn": "这是代表昼夜交替的信号——是太阳的力量即将快速消退、世界之创即将占据天空主导位置的提醒。",
+      "vi": "Đây là tín hiệu báo hiệu sự giao thoa giữa ngày và đêm — lời nhắc nhở rằng sức mạnh của mặt trời sắp nhanh chóng suy kiệt, và Sáng Thế Giới sắp chiếm vị trí chủ đạo trên bầu trời."
+    },
+    {
+      "id": 38,
+      "cn": "尘世的秩序将在这之后由稳固走向动摇，来自世界“深层”的影响则会随着夜幕降临迅速加强，这个过程将一直持续到第二天太阳升起的时刻。",
+      "vi": "Trật tự thế tục sẽ chuyển từ vững chắc sang lung lay sau thời điểm này, trong khi ảnh hưởng từ \"tầng sâu\" của thế giới sẽ nhanh chóng gia tăng cùng màn đêm buông xuống, quá trình này sẽ kéo dài cho đến khi mặt trời mọc vào ngày hôm sau."
+    },
+    {
+      "id": 39,
+      "cn": "在夜幕中，谨慎的人会选择留在家中，不得不出门的人也要尽可能选择待在灯光明亮的地方——由圣职者们赐福过的瓦斯灯可以最大限度地驱散夜幕中的恶意。",
+      "vi": "Trong màn đêm, những người cẩn trọng sẽ chọn ở lại nhà, còn những ai buộc phải ra ngoài cũng nên cố gắng ở nơi có ánh đèn sáng — những ngọn đèn ga đã được các giáo sĩ ban phước có thể xua tan tối đa sự ác ý trong bóng tối."
+    },
+    {
+      "id": 40,
+      "cn": "但不管怎么说，这里也至少是繁荣且稳定的大城邦，在神圣的风暴大教堂庇护下，哪怕是世界最深层的影响也会被压制在安全的临界点下，城市中偶尔出现的异常现象只是无伤大雅的小问题，寻常市民都知道该怎么保障家门内的安全，更有夜晚巡逻的教会守卫者们接管治安官的工作，在入夜之后确保城市的秩序。",
+      "vi": "Nhưng dù sao đi nữa, đây vẫn là một thành bang phồn thịnh và ổn định, dưới sự che chở của Nhà thờ Lớn Bão Tố thiêng liêng, ngay cả ảnh hưởng từ tầng sâu nhất của thế giới cũng bị kìm hãm dưới ngưỡng an toàn. Những hiện tượng dị thường thỉnh thoảng xuất hiện trong thành phố chỉ là những vấn đề nhỏ nhặt không đáng kể, người dân bình thường đều biết cách bảo vệ an toàn cho gia đình mình, hơn nữa, vào ban đêm, các Người Thủ Vệ của giáo hội sẽ tiếp quản công việc của cảnh sát, đảm bảo trật tự thành phố sau khi trời tối."
+    },
+    {
+      "id": 41,
+      "cn": "但就像再明亮的路灯下也总有照不到的阴影——哪怕是在教会的守卫者眼皮子底下，也总有向往黑暗与颠覆的愚蠢者存在，他们畏惧又憎恶着世间现有的秩序，并在狂热中期待着某个连他们自己都不曾见过的“美好时代”。",
+      "vi": "Nhưng giống như dưới ánh đèn đường sáng nhất cũng luôn có bóng tối không chiếu tới — ngay cả dưới mắt của các Người Thủ Vệ giáo hội, vẫn luôn tồn tại những kẻ ngu ngốc khao khát bóng tối và sự lật đổ. Họ vừa sợ hãi vừa căm ghét trật tự hiện tại của thế gian, và trong sự cuồng nhiệt, họ mong đợi một \"thời đại tươi đẹp\" mà ngay cả bản thân họ cũng chưa từng được thấy."
+    },
+    {
+      "id": 42,
+      "cn": "幸运的是，在秩序力量占据主导位置的城邦里面，这些颠覆者在大部分时间都只能蜷缩在阴影里。",
+      "vi": "May mắn thay, trong những thành bang nơi sức mạnh trật tự chiếm vị trí chủ đạo, những kẻ lật đổ này phần lớn thời gian chỉ có thể co ro trong bóng tối."
+    },
+    {
+      "id": 43,
+      "cn": "城邦边缘，一处废弃的下水道入口深处，几个身穿黑袍的身影正蜷缩在房间角落。",
+      "vi": "Ở rìa thành bang, sâu trong một lối vào cống rãnh bỏ hoang, vài bóng đen mặc áo choàng đen đang co ro trong góc phòng."
+    },
+    {
+      "id": 44,
+      "cn": "这里曾经是给下水道的维护管理人员暂时休息的房间，但如今已经随着城市规划的变动而被人遗忘，无人打理的角落就变成了邪教徒仓皇逃窜之后的避风港——一盏不怎么明亮的油灯被挂在墙上，灯光摇晃中，照亮了几张阴郁、恐惧又夹杂着愤恨的脸庞。",
+      "vi": "Nơi đây từng là phòng nghỉ tạm thời cho nhân viên bảo trì cống rãnh, nhưng giờ đây đã bị lãng quên do thay đổi trong quy hoạch thành phố. Góc khuất không ai chăm sóc đã trở thành nơi trú ẩn cho những kẻ tà giáo chạy trốn trong hoảng loạn — một ngọn đèn dầu không mấy sáng sủa được treo trên tường, ánh đèn lay lắt, chiếu sáng vài khuôn mặt u ám, sợ hãi xen lẫn phẫn nộ."
+    },
+    {
+      "id": 45,
+      "cn": "一个三十岁上下的黑袍人正躺在破布堆成的地铺上，紧咬牙关，面色苍白，气息微弱而混乱，其他人则坐在他附近，有人低声咒骂着：“那些该死的教会鬣狗……”",
+      "vi": "Một người mặc áo choàng đen, chừng ba mươi tuổi, đang nằm trên chiếc giường tạm bợ chất đầy vải vụn. Anh ta nghiến chặt hàm răng, sắc mặt tái nhợt, hơi thở yếu ớt và hỗn loạn. Những người khác ngồi quanh đó, có kẻ lẩm bẩm chửi rủa: \"Bọn cá sấu giáo hội khốn kiếp...\""
+    },
+    {
+      "id": 46,
+      "cn": "“我们失去了大量的同胞，使者也死在仪式中……”另一人声音嘶哑地说道，“神圣的仪式怎么会突然失去控制……”",
+      "vi": "\"Chúng ta đã mất đi rất nhiều đồng đạo, vị sứ giả cũng chết trong nghi lễ...\" Một người khác nói với giọng khàn đặc, \"Nghi lễ thần thánh sao lại đột ngột mất kiểm soát...\""
+    },
+    {
+      "id": 47,
+      "cn": "“那个祭品……显然是因为那个祭品，他明显是异端的爪牙……”",
+      "vi": "\"Món tế phẩm kia... Rõ ràng là do nó, hắn ta hiển nhiên là tay sai của dị giáo...\""
+    },
+    {
+      "id": 48,
+      "cn": "“你们听，”一个黑袍人突然做出侧耳聆听的动作，又抬手指了指上方，“是暮钟和汽笛的声音。”",
+      "vi": "\"Các người nghe này,\" một người mặc áo choàng đen bỗng đưa tay lên tai, rồi chỉ lên phía trên, \"Là tiếng chuông hoàng hôn và còi hơi.\""
+    },
+    {
+      "id": 49,
+      "cn": "“……就要入夜了，”最先开口咒骂的那名黑袍人嗓音低沉，并不安地看了正躺在地铺上，明显状态极糟的“同胞”一眼，“该死……希望他能熬过今夜……”",
+      "vi": "\"...Sắp tối rồi,\" người áo choàng đen vừa chửi rủa trước đó nói với giọng trầm, lo lắng liếc nhìn \"đồng đạo\" đang nằm trên giường, rõ ràng tình trạng rất tệ, \"Khốn kiếp... Hy vọng hắn có thể vượt qua đêm nay...\""
+    }
+  ]
+}

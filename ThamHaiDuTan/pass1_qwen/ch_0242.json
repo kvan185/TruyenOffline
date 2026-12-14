@@ -1,0 +1,403 @@
+{
+  "id": 242,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 32,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 68,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第242章 “周铭”",
+      "vi": "Chương 242: \"Chu Minh\""
+    },
+    {
+      "id": 1,
+      "cn": "自己现在在门的“对面”了。",
+      "vi": "Giờ đây, hắn đã ở phía \"bên kia\" cánh cửa."
+    },
+    {
+      "id": 2,
+      "cn": "在确认了这个事实之后，邓肯便不由自主地靠近了那道门缝，仔细观察着对面的情景。",
+      "vi": "Sau khi xác nhận sự thật đó, Duncan không kìm được mà tiến lại gần khe cửa, chăm chú quan sát khung cảnh đối diện."
+    },
+    {
+      "id": 3,
+      "cn": "这让他忍不住想起了自己之前探索完舱底之后的经历，想起自己当时第一时间返回单身公寓，去确认门缝对面的情况——似曾相识的心态，似曾相识的一幕。",
+      "vi": "Điều này khiến anh bất giác nhớ lại trải nghiệm sau khi khám phá xong đáy khoang tàu, nhớ lại khoảnh khắc đầu tiên anh quay về căn hộ đơn thân để kiểm tra tình hình phía bên kia khe cửa — một tâm trạng quen thuộc, một cảnh tượng quen thuộc."
+    },
+    {
+      "id": 4,
+      "cn": "但就像上次一样，门对面并没有另外一个“邓肯”拿着剑朝这边捅一下子。",
+      "vi": "Nhưng giống như lần trước, phía bên kia cánh cửa không hề có một \"Duncan\" khác cầm kiếm đâm sang phía này."
+    },
+    {
+      "id": 5,
+      "cn": "邓肯微微皱起眉头。",
+      "vi": "Duncan khẽ nhíu mày."
+    },
+    {
+      "id": 6,
+      "cn": "他如今已经到了门的这一侧，也亲眼见证了这一侧的情况，他甚至搜索了整艘船，而在搜索过程中，并未发现什么不对劲的东西。",
+      "vi": "Giờ đây anh đã ở phía này của cánh cửa, cũng đã tận mắt chứng kiến tình hình ở phía này, thậm chí còn lục soát toàn bộ con tàu, nhưng trong quá trình đó, anh không phát hiện ra điều gì bất thường."
+    },
+    {
+      "id": 7,
+      "cn": "那……当初自己在现实维度的船底门缝中所见到的那个尝试伪装自己的家伙……到底是个什么玩意儿？",
+      "vi": "Vậy thì... kẻ đang cố gắng ngụy trang mà anh nhìn thấy qua khe cửa ở đáy tàu trong chiều kích thực tại lúc đó... rốt cuộc là thứ gì?"
+    },
+    {
+      "id": 8,
+      "cn": "邓肯微微皱起眉头，转身环视着空旷昏暗的船舱，似乎是想要在这里找到那个当初伪装成“周铭”的东西——他记得当时自己给了对面一剑，但如果这边真的是亚空间，那简简单单的一剑应该还不足以干掉对方，这里起码应该留下些痕迹。",
+      "vi": "Duncan khẽ nhíu mày, quay người nhìn quanh khoang tàu trống trải và u ám, dường như muốn tìm ra thứ đã ngụy trang thành \"Chu Minh\" lúc đó — anh nhớ mình đã chém một kiếm vào đối phương, nhưng nếu phía này thực sự là Á Không Gian, thì một kiếm đơn giản như vậy chắc chắn chưa đủ để tiêu diệt đối phương, ở đây ít nhất phải để lại một số dấu vết."
+    },
+    {
+      "id": 9,
+      "cn": "然而没有，什么痕迹都没有。",
+      "vi": "Tuy nhiên, không có gì, không hề có dấu vết nào."
+    },
+    {
+      "id": 10,
+      "cn": "在仔细搜索了一圈之后，邓肯终于开始怀疑自己当时的判断。",
+      "vi": "Sau khi cẩn thận lục soát một vòng, Duncan cuối cùng bắt đầu nghi ngờ phán đoán của mình lúc đó."
+    },
+    {
+      "id": 11,
+      "cn": "自己在门缝中看到的那些东西……说不定只是亚空间呈现出来的假象，是只有当时的自己才能看到的幻影，这也符合“亚空间会呈现出心智的倒影”这一特性。",
+      "vi": "Những thứ anh nhìn thấy qua khe cửa lúc đó... có lẽ chỉ là ảo ảnh do Á Không Gian tạo ra, là ảo giác chỉ có anh lúc đó mới nhìn thấy, điều này cũng phù hợp với đặc tính \"Á Không Gian sẽ phản chiếu tâm trí\"."
+    },
+    {
+      "id": 12,
+      "cn": "只不过……无法解释为什么那个幻影丝毫没有对自己的心智产生影响，甚至还被轻而易举地解决掉了。",
+      "vi": "Chỉ là... không thể giải thích được tại sao ảo ảnh đó lại không hề ảnh hưởng đến tâm trí của anh, thậm chí còn bị giải quyết một cách dễ dàng."
+    },
+    {
+      "id": 13,
+      "cn": "邓肯轻轻摇了摇头，把这些困惑暂且放下，只是心中不免有些感叹——亚空间啊，还真是个谜团重重的地方。",
+      "vi": "Duncan khẽ lắc đầu, tạm gác lại những băn khoăn đó, chỉ trong lòng không khỏi cảm thán — Á Không Gian, quả thực là một nơi đầy bí ẩn."
+    },
+    {
+      "id": 14,
+      "cn": "随后他的目光又回到了那扇门上。",
+      "vi": "Sau đó, ánh mắt anh lại quay về phía cánh cửa."
+    },
+    {
+      "id": 15,
+      "cn": "在这边，门是向门框内微微开启的，而在现实维度的失乡号舱底，那扇门则是向外开着一条缝，二者相互对应。",
+      "vi": "Ở phía này, cánh cửa hé mở nhẹ vào trong khung, còn ở chiều không gian thực tại, dưới đáy khoang của Tàu Mất Tích, cánh cửa ấy lại mở ra một khe hẹp hướng ra ngoài, hai bên tương ứng với nhau."
+    },
+    {
+      "id": 16,
+      "cn": "对面就是现实世界，是他熟悉的那艘“失乡号”。",
+      "vi": "Đối diện chính là thế giới thực, là con tàu \"Mất Tích\" quen thuộc của anh."
+    },
+    {
+      "id": 17,
+      "cn": "自己似乎已经找到了这艘船上连通亚空间和现实维度的出入口，理论上，从这里推门出去应该就可以返回现实世界了。",
+      "vi": "Có vẻ như anh đã tìm được lối ra vào kết nối giữa Á Không Gian và chiều không gian thực tại trên con tàu này. Về mặt lý thuyết, chỉ cần đẩy cửa bước ra từ đây là có thể quay về thế giới thực."
+    },
+    {
+      "id": 18,
+      "cn": "邓肯将手放在了门把上，脸上露出一丝微笑。",
+      "vi": "Duncan đặt tay lên tay nắm cửa, khóe môi khẽ nhếch lên một nụ cười."
+    },
+    {
+      "id": 19,
+      "cn": "然后轻轻一拉，将门关好。",
+      "vi": "Rồi anh nhẹ nhàng kéo, khép cánh cửa lại."
+    },
+    {
+      "id": 20,
+      "cn": "出乎意料的轻松——他还记得当初自己跟爱丽丝在现实维度见到这扇门的时候也曾尝试把门关上，却发现整扇门仿佛跟空间浇铸在一起般稳固，不管用多大的力气都无法推动分毫，然而在门的这一侧，关闭它竟然只需要轻轻一拉。",
+      "vi": "Dễ dàng đến bất ngờ — anh vẫn nhớ lần trước, khi cùng Alice ở chiều không gian thực tại nhìn thấy cánh cửa này, họ cũng từng thử đóng nó lại, nhưng cánh cửa dường như được đúc liền với không gian, vững chãi đến mức dù dùng bao nhiêu sức cũng không thể lay chuyển được mảy may. Vậy mà ở phía bên này, việc đóng cửa lại chỉ cần một cái kéo nhẹ."
+    },
+    {
+      "id": 21,
+      "cn": "咔擦一声轻响，大门严丝合缝，邓肯默默注视着已经紧闭的房门，又过了几秒钟，他的神色才紧绷了一下，接着又渐渐放松，而心脏则仿佛反应慢了半拍一般，此刻才突然开始怦怦直跳。",
+      "vi": "Một tiếng \"cạch\" khẽ vang lên, cánh cửa khép kín khít. Duncan lặng lẽ nhìn chằm chằm vào cánh cửa đã đóng sầm, vài giây trôi qua, thần sắc anh mới căng thẳng lên một chút, rồi dần dần thư giãn, trong khi trái tim như phản ứng chậm nửa nhịp, lúc này mới bắt đầu đập thình thịch."
+    },
+    {
+      "id": 22,
+      "cn": "在关门的那两秒钟内，他放空了自己的头脑，什么都没有去想，没有考虑返回现实世界，没有考虑被困此处，没有考虑一切后果，他只给了自己一个“这扇门危险”的强烈暗示，随后便毫不犹豫地完成了执行——而直到门彻底关闭，他才让被自己强行压制下来的情绪波动释放出来，并深深地呼了口气。",
+      "vi": "Trong hai giây khi đóng cửa, anh đã để tâm trí trống rỗng, không nghĩ gì cả. Không nghĩ đến việc quay về thế giới thực, không nghĩ đến việc bị mắc kẹt ở đây, không nghĩ đến bất kỳ hậu quả nào. Anh chỉ tự nhủ với mình một mệnh lệnh mạnh mẽ: \"Cánh cửa này nguy hiểm\", rồi lập tức thực hiện hành động mà không do dự. Chỉ khi cánh cửa đóng hẳn, anh mới để cho những cảm xúc bị kìm nén mạnh mẽ ấy trỗi dậy, và thở ra một hơi thật sâu."
+    },
+    {
+      "id": 23,
+      "cn": "这里或许真的是连通现实世界的一个“出口”，但决不能真的把这扇门推开！",
+      "vi": "Nơi này có lẽ thực sự là một \"lối ra\" kết nối với thế giới thực, nhưng tuyệt đối không được đẩy cánh cửa này ra!"
+    },
+    {
+      "id": 24,
+      "cn": "虽然没有明确的证据，但一个强烈的直觉在提醒着邓肯，提醒他返回现实的方法绝不是简简单单地从这里推门出去——这是一个引诱，一个陷阱，他在现实维度的失乡号舱底已经经历了一次引诱，现在这是第二次，比第一次更加隐秘，更加防不胜防。",
+      "vi": "Dù không có bằng chứng rõ ràng, nhưng một trực giác mãnh liệt đang cảnh báo Duncan, rằng cách quay về thế giới thực không đơn giản chỉ là đẩy cửa bước ra từ đây — đây là một cái bẫy, một sự dụ dỗ. Anh đã trải qua một lần bị dụ dỗ ở dưới đáy khoang Tàu Mất Tích trong chiều không gian thực tại, và bây giờ là lần thứ hai, tinh vi hơn, khó phòng bị hơn."
+    },
+    {
+      "id": 25,
+      "cn": "邓肯眼神深沉地注视着那扇门，接着用手中正燃烧着灵体烈焰的佩剑划过它的门板，幽绿的火焰腾空燃烧，几乎瞬间便吞噬了整扇门，然而一阵熊熊燃烧之后，门仍旧静静地伫立在那里，仿佛丝毫不受影响。",
+      "vi": "Duncan nhìn chằm chằm vào cánh cửa với ánh mắt thâm trầm, rồi dùng thanh kiếm đang cháy rực ngọn lửa linh thể trong tay lướt qua mặt cửa. Ngọn lửa xanh biếc bốc lên cao, gần như ngay lập tức nuốt chửng cả cánh cửa, nhưng sau một hồi cháy rực, cánh cửa vẫn đứng yên đó, dường như không hề bị ảnh hưởng."
+    },
+    {
+      "id": 26,
+      "cn": "邓肯渐渐皱起眉头。",
+      "vi": "Duncan dần nhíu mày."
+    },
+    {
+      "id": 27,
+      "cn": "面对一个明显属于超凡领域的事物，灵体火焰第一次失效了，然而却并非是因为这扇门有多么坚固——恰恰相反，他从火焰的反馈中没有感受到丝毫抗拒的力量。",
+      "vi": "Đối mặt với một sự vật rõ ràng thuộc về lĩnh vực siêu nhiên, ngọn lửa linh thể lần đầu tiên trở nên vô hiệu. Tuy nhiên, điều đó không phải vì cánh cửa quá kiên cố — ngược lại, anh không cảm nhận được chút sức kháng cự nào từ phản hồi của ngọn lửa."
+    },
+    {
+      "id": 28,
+      "cn": "他甚至没有感受到这扇门的存在。",
+      "vi": "Anh thậm chí không cảm nhận được sự tồn tại của cánh cửa này."
+    },
+    {
+      "id": 29,
+      "cn": "就和这艘船一样，在他的感知中，这门是不存在的！",
+      "vi": "Giống như con tàu này, trong nhận thức của anh, cánh cửa này không hề tồn tại!"
+    },
+    {
+      "id": 30,
+      "cn": "然而这扇门不可能不存在——哪怕这艘船真的“不存在”，这扇门也一定存在，因为它甚至能对自己施加“引诱自己开门”这样复杂的影响，具备超凡力量，这东西就绝对存在于此！",
+      "vi": "Thế nhưng cánh cửa này không thể nào không tồn tại — ngay cả khi con tàu thực sự “không có thật”, cánh cửa này nhất định phải hiện hữu, bởi nó thậm chí còn có thể tự áp đặt lên chính mình một ảnh hưởng phức tạp như “dụ mình mở cửa”, sở hữu sức mạnh siêu phàm, thứ này tuyệt đối đang hiện diện tại đây!"
+    },
+    {
+      "id": 31,
+      "cn": "巨大的困惑充斥了头脑，邓肯却很难整理出个思绪，他又在这扇门附近以及整个船舱中四处检查了一遍，也没有找到能解答自己疑惑的线索，随着时间渐渐流逝，他只能暂且放弃。",
+      "vi": "Sự bối rối khổng lồ tràn ngập đầu óc, Duncan lại khó lòng sắp xếp lại được mạch nghĩ, anh ta kiểm tra lại một lần nữa xung quanh cánh cửa này và khắp khoang tàu, cũng không tìm thấy manh mối nào giải đáp được nghi vấn của mình, theo thời gian dần trôi, anh ta đành tạm thời bỏ qua."
+    },
+    {
+      "id": 32,
+      "cn": "不能把所有时间都浪费在这个诡异的地方——既然舱底这个“出口”存在巨大的隐患，那就应该找找别的出路。",
+      "vi": "Không thể lãng phí tất cả thời gian ở nơi kỳ quái này —既然 đáy khoang này là một “lối ra” tiềm ẩn mối nguy hiểm lớn, thì nên tìm một lối thoát khác."
+    },
+    {
+      "id": 33,
+      "cn": "思索间，邓肯突然想起一件事情。",
+      "vi": "Đang suy nghĩ, Duncan chợt nhớ ra một chuyện."
+    },
+    {
+      "id": 34,
+      "cn": "他立刻转身走向那道通往上层舱室的楼梯，飞快地穿过了黑暗空旷的货仓以及更上层的船员舱室，穿过那道连接着上层甲板和船舱的阴沉木门，来到了甲板上。",
+      "vi": "Anh ta lập tức quay người đi về phía cầu thang dẫn lên khoang trên, nhanh chóng xuyên qua kho hàng tối tăm trống trải và các khoang thuyền viên ở tầng trên, đi qua cánh cửa gỗ u ám nối liền boong trên và khoang tàu, ra đến boong."
+    },
+    {
+      "id": 35,
+      "cn": "残破陈旧的失乡号仍然在仿若宇宙空间的混沌黑暗中飘**着，周围时不时出现的光影乱流偶尔会映照出一些巨大可怕的碎块阴影，从或远或近的地方缓缓飘过，那些碎块有的像是破碎的陆地，有的是巨大扭曲的生物，有的则干脆完全看不出原貌，只是一堆已经失去了色彩和形态的单纯“堆积物”，望之倍感可怖。",
+      "vi": "Con Tàu Mất Tích cũ nát, mục nát vẫn đang trôi dạt trong bóng tối hỗn mang tựa như không gian vũ trụ, những dòng ánh sáng hỗn loạn thỉnh thoảng xuất hiện xung quanh đôi khi chiếu rọi lên những bóng đổ khổng lồ đáng sợ, từ xa hoặc gần, từ từ trôi qua, những mảnh vỡ đó có cái giống như đất liền vỡ vụn, có cái là sinh vật khổng lồ biến dạng, có cái thì hoàn toàn không nhận ra hình dạng gốc, chỉ là một đống “chất đống” đã mất đi màu sắc và hình dạng, nhìn vào càng thêm kinh hãi."
+    },
+    {
+      "id": 36,
+      "cn": "但邓肯的注意力并没有在这些巨大漂浮物上，他直接穿过了空旷的甲板，回到了船长室门前。",
+      "vi": "Nhưng sự chú ý của Duncan không nằm ở những vật thể trôi nổi khổng lồ đó, anh ta trực tiếp xuyên qua boong trống trải, quay lại trước cửa phòng thuyền trưởng."
+    },
+    {
+      "id": 37,
+      "cn": "船长室的大门静静伫立在这里，保持着自己离开时的模样。",
+      "vi": "Cánh cửa lớn của phòng thuyền trưởng lặng lẽ đứng đó, giữ nguyên vẻ ngoài như lúc anh ta rời đi."
+    },
+    {
+      "id": 38,
+      "cn": "邓肯的视线上移，在那扇门的门框上，昏暗中依稀能看到几个熟悉的单词——",
+      "vi": "Ánh mắt Duncan di chuyển lên, trên khung cửa đó, trong bóng tối mờ ảo, có thể nhìn thấy vài từ quen thuộc —"
+    },
+    {
+      "id": 39,
+      "cn": "〖The door of Banished〗",
+      "vi": "〖The door of Banished〗"
+    },
+    {
+      "id": 40,
+      "cn": "果然如他所料，这扇门上的特殊标识还在！",
+      "vi": "Quả nhiên như anh ta dự đoán, ký hiệu đặc biệt trên cánh cửa này vẫn còn!"
+    },
+    {
+      "id": 41,
+      "cn": "邓肯定了定神，将手按在门把上。",
+      "vi": "Duncan trấn tĩnh lại, đặt tay lên tay nắm cửa."
+    },
+    {
+      "id": 42,
+      "cn": "如果说这艘船上有什么东西对他而言是最意义非凡的，那当首推这扇门。",
+      "vi": "Nếu nói trên con tàu này có thứ gì mang ý nghĩa đặc biệt nhất đối với anh ta, thì chính là cánh cửa này."
+    },
+    {
+      "id": 43,
+      "cn": "这扇门连通着他熟悉的一切，也为他带来了在这个世界上最初的，也是最大的谜团。",
+      "vi": "Cánh cửa này kết nối với mọi thứ anh ta quen thuộc, và cũng mang đến cho anh ta bí ẩn đầu tiên, cũng là lớn nhất, trên thế giới này."
+    },
+    {
+      "id": 44,
+      "cn": "邓肯手中微微用力，将门向里推动，伴随着轻微的门轴旋转声，“失乡者之门”如他所熟悉的那样被轻松推开了，而在大门对面，是他同样熟悉的浓雾。",
+      "vi": "Duncan hơi dùng lực, đẩy cánh cửa vào trong, kèm theo tiếng xoay nhẹ của bản lề, “Cánh cửa của Người Bị Lưu Đày” được mở ra dễ dàng như anh ta quen thuộc, và đối diện cánh cửa lớn, là làn sương mù dày đặc mà anh ta cũng rất quen thuộc."
+    },
+    {
+      "id": 45,
+      "cn": "略作犹豫之后，邓肯向前迈出一步。",
+      "vi": "Sau một thoáng do dự, Duncan bước tới một bước."
+    },
+    {
+      "id": 46,
+      "cn": "穿透浓雾的感觉扑面而来，随后是短暂的失重和混乱眩晕感，但很快这种感觉便尽数褪去，周铭慢慢睁开了眼睛。",
+      "vi": "Cảm giác xuyên qua màn sương dày đặc ập đến, tiếp theo là khoảnh khắc mất trọng lực ngắn ngủi và cơn chóng mặt hỗn loạn, nhưng rất nhanh, cảm giác ấy đã tan biến hết thảy, Chu Minh từ từ mở mắt."
+    },
+    {
+      "id": 47,
+      "cn": "他没有返回自己那间住了很久的单身公寓。",
+      "vi": "Anh không quay về căn hộ độc thân mà mình đã ở rất lâu."
+    },
+    {
+      "id": 48,
+      "cn": "他站在一片黑暗中。",
+      "vi": "Anh đang đứng trong một vùng bóng tối."
+    },
+    {
+      "id": 49,
+      "cn": "周铭低下头，看到的确实是自己作为“地球人类”的那副躯体，他又转过身，看到自己来时的那扇门正静静地立在那里，凭空伫立在黑暗中，保持着敞开的模样。",
+      "vi": "Chu Minh cúi đầu, nhìn thấy đúng là thân xác của mình với tư cách là \"con người Trái Đất\", anh quay người lại, thấy cánh cửa mà mình vừa đi qua vẫn đang đứng yên lặng ở đó, lơ lửng giữa bóng tối, giữ nguyên tư thế mở toang."
+    },
+    {
+      "id": 50,
+      "cn": "环视四周，则只能看到无尽黑暗，那是极致纯粹的黑，就仿佛万物已经寂灭，仿佛宇宙**然无存一般的漆黑。",
+      "vi": "Nhìn quanh bốn phía, chỉ thấy bóng tối vô tận, đó là thứ đen tối thuần khiết đến cực điểm, cứ như thể vạn vật đã diệt vong, như thể vũ trụ hoàn toàn không còn tồn tại."
+    },
+    {
+      "id": 51,
+      "cn": "周铭立刻总结下了一条新的经验：在“陈旧残破的失乡号”上，推开失乡者之门后并未能返回熟悉的单身公寓，而是进入了一个诡异的、一片漆黑的空间。",
+      "vi": "Chu Minh lập tức đúc kết ra một kinh nghiệm mới: trên \"Tàu Mất Tích cũ nát\", sau khi đẩy cửa Người Mất Tích, anh không thể quay về căn hộ độc thân quen thuộc, mà bước vào một không gian quỷ dị, tối đen như mực."
+    },
+    {
+      "id": 52,
+      "cn": "这种极致的漆黑空间是足以令普通人感到巨大压抑甚至恐惧的，周铭也知道这一点，然而不知为何，他站在这里却没有丝毫的抵触，反而……产生了一种莫名其妙的放松与舒缓。",
+      "vi": "Không gian tối đen đến cực điểm này đủ để khiến người bình thường cảm thấy áp lực lớn đến mức sợ hãi, Chu Minh cũng biết điều đó, nhưng không hiểu vì sao, khi đứng ở đây, anh không hề có chút phản kháng nào, ngược lại... sinh ra một cảm giác thư thái và nhẹ nhõm khó hiểu."
+    },
+    {
+      "id": 53,
+      "cn": "他不知道这种诡异的放松感是怎么回事，但理智上，他知道自己的状态不太对劲，这种理智和感官上的冲突让他倍加谨慎起来，并尝试着向前迈出一步。",
+      "vi": "Anh không rõ cảm giác thư thái quỷ dị này là do đâu, nhưng về mặt lý trí, anh biết trạng thái của mình không ổn, sự xung đột giữa lý trí và giác quan khiến anh trở nên thận trọng hơn, và thử bước thêm một bước về phía trước."
+    },
+    {
+      "id": 54,
+      "cn": "尽管这里一片漆黑，仿佛什么都没有，他脚下却是有地面的——一步踩出去的时候，还会有脚踏实地的感受。",
+      "vi": "Mặc dù nơi đây tối đen như mực, dường như chẳng có gì, nhưng dưới chân anh vẫn có mặt đất — khi bước ra một bước, vẫn có cảm giác chân chạm đất vững chãi."
+    },
+    {
+      "id": 55,
+      "cn": "周铭低下头，看着自己落脚的地方，而就在这时，他突然看到自己脚下仿佛**漾开了些许波纹，这个一片漆黑的地方竟出现了除黑暗之外的色彩——那波纹中浮现出来的，是文字。",
+      "vi": "Chu Minh cúi đầu nhìn nơi mình đặt chân, và ngay lúc đó, anh chợt thấy dưới chân mình dường như gợn lên vài gợn sóng, nơi tối đen này bỗng xuất hiện sắc màu ngoài bóng tối — trong những gợn sóng ấy, hiện ra những chữ."
+    },
+    {
+      "id": 56,
+      "cn": "他熟悉的中文。",
+      "vi": "Tiếng Trung mà anh quen thuộc."
+    },
+    {
+      "id": 57,
+      "cn": "［他的年龄？",
+      "vi": "[Tuổi của anh?"
+    },
+    {
+      "id": 58,
+      "cn": "三十五岁左右。］",
+      "vi": "Khoảng ba mươi lăm tuổi.]"
+    },
+    {
+      "id": 59,
+      "cn": "就是这样两行文字，看上去是一问一答。",
+      "vi": "Chỉ là hai dòng chữ như vậy, trông như một câu hỏi và một câu trả lời."
+    },
+    {
+      "id": 60,
+      "cn": "周铭眼神微微变化，紧接着又试探着向前走了一步，果然，在他落脚的瞬间，又有新的波纹在黑暗中浮现出来，仍然是中文，仍然是一问一答的句子：",
+      "vi": "Ánh mắt Chu Minh khẽ biến, lập tức lại dè dặt bước thêm một bước. Quả nhiên, khoảnh khắc bàn chân chạm đất, những gợn sóng mới lại hiện ra trong bóng tối, vẫn là chữ Hán, vẫn là những câu hỏi đáp:"
+    },
+    {
+      "id": 61,
+      "cn": "［他的职业？",
+      "vi": "［Nghề nghiệp của anh ấy?"
+    },
+    {
+      "id": 62,
+      "cn": "一名中学教师，教语文，平时爱看书。］",
+      "vi": "Giáo viên trung học, dạy ngữ văn, thường ngày thích đọc sách.］"
+    },
+    {
+      "id": 63,
+      "cn": "周铭感觉自己的心脏怦怦直跳，他下意识地换了个方向，在黑暗中再次踏出一步。",
+      "vi": "Chu Minh cảm thấy tim mình đập thình thịch, theo bản năng anh đổi hướng, trong bóng tối lại giẫm thêm một bước."
+    },
+    {
+      "id": 64,
+      "cn": "［他的身高？",
+      "vi": "［Chiều cao của anh ấy?"
+    },
+    {
+      "id": 65,
+      "cn": "一米八左右——不是很强壮，但身体很健康。］",
+      "vi": "Khoảng một mét tám — không quá vạm vỡ, nhưng thể chất rất khỏe mạnh.］"
+    },
+    {
+      "id": 66,
+      "cn": "周铭停了下来，静静地看着脚下的涟漪渐渐扩散，灰白色的中文字迹在涟漪中变得愈发清晰，又随着涟漪扩散而重归暗淡、消散。",
+      "vi": "Chu Minh dừng lại, lặng lẽ nhìn những gợn sóng dưới chân lan tỏa dần, nét chữ Hán màu xám trắng trong gợn sóng trở nên rõ nét hơn, rồi lại theo sự lan tỏa mà mờ nhạt, tan biến."
+    },
+    {
+      "id": 67,
+      "cn": "过了不知多久，他才深深吸了口气，缓慢而坚定地朝前又迈出一步。",
+      "vi": "Không biết bao lâu sau, anh mới hít một hơi thật sâu, chậm rãi và kiên định bước thêm một bước về phía trước."
+    },
+    {
+      "id": 68,
+      "cn": "文字在他的脚步中**漾浮现：",
+      "vi": "Chữ viết **lên trong từng bước chân của anh:"
+    },
+    {
+      "id": 69,
+      "cn": "［他长什么模样？",
+      "vi": "［Anh ấy trông như thế nào?"
+    },
+    {
+      "id": 70,
+      "cn": "长这样。］",
+      "vi": "Trông như vậy.］"
+    },
+    {
+      "id": 71,
+      "cn": "黑暗中，突兀地出现了亮光，亮光中似乎有什么东西瞬间凝聚成型，周铭猛然看到对面出现了一个身影，一个和自己一模一样的身影！",
+      "vi": "Trong bóng tối, ánh sáng bất ngờ xuất hiện, trong ánh sáng dường như có thứ gì đó ngưng tụ thành hình trong chớp mắt, Chu Minh chợt thấy đối diện xuất hiện một bóng người, một bóng người y hệt mình!"
+    },
+    {
+      "id": 72,
+      "cn": "他的心跳几乎都漏了半拍，下意识地后退了半步，而就是这个后退的动作，让他意识到了对面那其实是一面镜子。",
+      "vi": "Tim anh gần như lỡ nhịp, theo bản năng lùi lại nửa bước, và chính động tác lùi lại đó khiến anh nhận ra đối diện thực chất là một tấm gương."
+    },
+    {
+      "id": 73,
+      "cn": "那个身影是自己在镜子中的倒影。",
+      "vi": "Bóng người kia là hình phản chiếu của anh trong gương."
+    },
+    {
+      "id": 74,
+      "cn": "紧接着，他低下头，看向因自己后退半步而引出的新的涟漪，看到那涟漪中浮现出的字迹——",
+      "vi": "Ngay sau đó, anh cúi đầu, nhìn xuống những gợn sóng mới được tạo ra do việc lùi lại nửa bước, thấy những nét chữ hiện lên trong gợn sóng đó —"
+    },
+    {
+      "id": 75,
+      "cn": "［他叫什么名字？",
+      "vi": "［Hắn tên là gì?"
+    },
+    {
+      "id": 76,
+      "cn": "周铭。］",
+      "vi": "Chu Minh.］"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "range": "1..30",
-  "chapters_compiled": 30,
-  "total_pairs": 1608,
-  "total_qc_before": 17,
-  "total_qc_after": 3,
+  "range": "1..1039",
+  "chapters_compiled": 1039,
+  "total_pairs": 56550,
+  "total_qc_before": 890,
+  "total_qc_after": 47,
   "remaining_issues": [
     {
       "ch": 6,
@@ -35,6 +35,418 @@
           "line": 10,
           "type": "MODERN_TA_LEAK",
           "detail": "modern dialogue uses ta/ngươi: Hôm nay là mùng một, tháng này ta không ăn thứ Hắc Thái Tuế ghê tởm đó"
+        }
+      ]
+    },
+    {
+      "ch": 31,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 31,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Hê, có gì đâu, ta nói cho ngươi biết, tiểu đạo gia này đạo hạnh thâm h"
+        }
+      ]
+    },
+    {
+      "ch": 37,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 35,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Nhà ngươi ở đâu? Đi nhà ngươi trước đi."
+        }
+      ]
+    },
+    {
+      "ch": 98,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 38,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Không có gì, ngươi mang canh gà qua đây đi, ta có chút đói rồi."
+        }
+      ]
+    },
+    {
+      "ch": 255,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 35,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Ngươi!"
+        }
+      ]
+    },
+    {
+      "ch": 262,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 39,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Yêu Oa! Ngươi đang làm gì! Mau buông kiếm xuống!"
+        }
+      ]
+    },
+    {
+      "ch": 270,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 21,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Hốt hoảng cái gì, liên quan gì đến ngươi! Im lặng đi."
+        }
+      ]
+    },
+    {
+      "ch": 328,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 61,
+          "type": "PARA_LENGTH",
+          "detail": "ratio=1.48 (CN=56, VI=83)"
+        }
+      ]
+    },
+    {
+      "ch": 348,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 19,
+          "type": "PARA_LENGTH",
+          "detail": "ratio=1.56 (CN=55, VI=86)"
+        }
+      ]
+    },
+    {
+      "ch": 365,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 12,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Hỏa Vượng! Ngươi có sao không? Cố lên!"
+        }
+      ]
+    },
+    {
+      "ch": 369,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 39,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Lão phu có hỏi ngươi chuyện đó đâu? Ngươi khoe khoang cái gì, ngươi là"
+        }
+      ]
+    },
+    {
+      "ch": 451,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 12,
+          "type": "PARA_LENGTH",
+          "detail": "ratio=1.74 (CN=174, VI=303)"
+        }
+      ]
+    },
+    {
+      "ch": 523,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 29,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Đúng vậy! Không sai được! Bạch Linh Miểu chính là lúc đó rời bỏ ta, kh"
+        }
+      ]
+    },
+    {
+      "ch": 584,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 24,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Ngươi dám đánh ta?"
+        },
+        {
+          "line": 26,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Ngươi dám đánh ta!?"
+        }
+      ]
+    },
+    {
+      "ch": 599,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 14,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Không được đi! Người mà tiểu đạo gia còn không đối phó nổi, ngươi đi l"
+        },
+        {
+          "line": 15,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Ngươi hiểu cái quái gì! Ta là đồ đệ của hắn! Sư phụ gặp nạn, nếu ta ra"
+        },
+        {
+          "line": 20,
+          "type": "ROLE_PRONOUN_FLIP",
+          "detail": "respectful speaker flipped to 'ngươi': Nếu ngươi dám bước qua cánh cửa này, ngươi không còn là người nhà họ L"
+        }
+      ]
+    },
+    {
+      "ch": 616,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 13,
+          "type": "CONVERTISM",
+          "detail": "convert: mười phần"
+        }
+      ]
+    },
+    {
+      "ch": 723,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 23,
+          "type": "PRONOUN_DRIFT",
+          "detail": "narr has anh/cậu:  Lý Hỏa Vượng ho nhẹ một tiếng, cắt ngang cuộc trò chuyện của hai ngườ"
+        }
+      ]
+    },
+    {
+      "ch": 725,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 37,
+          "type": "PRONOUN_DRIFT",
+          "detail": "narr has anh/cậu: “Cậu có số điện thoại của họ không? Gọi cho họ hỏi xem. “Lúc này lòng "
+        }
+      ]
+    },
+    {
+      "ch": 769,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 59,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Hỏa Vượng! Ngươi có sao không? Cố lên!"
+        }
+      ]
+    },
+    {
+      "ch": 874,
+      "scene": "ANCIENT",
+      "issues": [
+        {
+          "line": 7,
+          "type": "GLOSSARY",
+          "detail": "李火旺 -> expected Lý Hỏa Vượng"
+        }
+      ]
+    },
+    {
+      "ch": 893,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 21,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Điên, ngươi lên tivi rồi, nhìn bộ dạng một mắt kia, khá là lên hình đấ"
+        },
+        {
+          "line": 37,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Vậy tốt, sắp động thủ rồi, nên tiết lộ chút tin tức về con voi bên kia"
+        }
+      ]
+    },
+    {
+      "ch": 894,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 26,
+          "type": "CONVERTISM",
+          "detail": "convert: mười phần"
+        },
+        {
+          "line": 59,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Tại sao ngươi ở đây? Trận đại chiến giữa các Tư Mệnh, ngươi thật sự ng"
+        }
+      ]
+    },
+    {
+      "ch": 939,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 46,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Ngươi nghe thấy không? Tôi sẽ giết ngươi! Ngay cả khi phải đánh đổi mạ"
+        }
+      ]
+    },
+    {
+      "ch": 942,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 27,
+          "type": "PRONOUN_DRIFT",
+          "detail": "narr has anh/cậu: “Lý Hỏa Vượng, cậu làm vậy không được"
+        }
+      ]
+    },
+    {
+      "ch": 961,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 51,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Đừng nói nhảm với tôi! Tam Thanh! Nếu ngươi giỏi thế, thì có bản lĩnh "
+        }
+      ]
+    },
+    {
+      "ch": 980,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 40,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Dù kẻ thù của chúng ta tồn tại dưới hình thức nào, mọi người cùng cố g"
+        },
+        {
+          "line": 41,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Dựa vào các ngươi? Hề hề... dựa vào các ngươi? Dựa vào đám người điên "
+        }
+      ]
+    },
+    {
+      "ch": 993,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 14,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Đừng nghĩ nữa, vào ăn cơm đi. Đừng quan tâm sau này chúng ta sẽ gặp rắ"
+        }
+      ]
+    },
+    {
+      "ch": 995,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 8,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Tam Thanh, ngươi chờ ta, ngươi chờ cho ta!!"
+        },
+        {
+          "line": 32,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Tam Thanh! Đi dẫn đường cho bọn chúng!! Nếu ngươi không muốn Bạch Ngọc"
+        }
+      ]
+    },
+    {
+      "ch": 1010,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 54,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Thanh Vượng Lai, ngươi đợi ta!"
+        }
+      ]
+    },
+    {
+      "ch": 1018,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 41,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Ngươi đã nghĩ xong lời trăng trối chưa?"
+        },
+        {
+          "line": 42,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Hê hê hê... Ngươi định làm gì tiếp theo?"
+        },
+        {
+          "line": 46,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Lý Hỏa Vượng, ngươi thật sự nhất định phải nội hồng vào lúc này sao? Đ"
+        },
+        {
+          "line": 51,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Nhưng ngươi đã nghĩ sai rồi, ngay cả khi bị trọng thương, ta cũng khôn"
+        }
+      ]
+    },
+    {
+      "ch": 1020,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 14,
+          "type": "GLOSSARY",
+          "detail": "清旺来 -> expected Thanh Vượng Lai"
+        }
+      ]
+    },
+    {
+      "ch": 1023,
+      "scene": "MODERN",
+      "issues": [
+        {
+          "line": 4,
+          "type": "PRONOUN_DRIFT",
+          "detail": "narr has anh/cậu: “Lý Hỏa Vượng? Cuối cùng anh cũng tỉnh rồi? Tốt quá!"
+        },
+        {
+          "line": 17,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Nếu anh đã vứt bỏ sức mạnh mà mình nắm giữ, thì anh sẽ không bao giờ c"
+        }
+      ]
+    },
+    {
+      "ch": 1037,
+      "scene": "MIXED",
+      "issues": [
+        {
+          "line": 35,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Cậu nhóc này có hàng rào tâm lý rất cao, hơn nữa cậu ta đã được bác sĩ"
+        },
+        {
+          "line": 40,
+          "type": "MODERN_TA_LEAK",
+          "detail": "modern dialogue uses ta/ngươi: Chúng ta tìm một người làm bác sĩ điều trị, bề ngoài giả vờ giúp cậu t"
         }
       ]
     }

@@ -1,0 +1,268 @@
+{
+  "id": 66,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 3,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'một cái'"
+    },
+    {
+      "id": 5,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'một cái'"
+    },
+    {
+      "id": 9,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 39,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'một cái'"
+    },
+    {
+      "id": 44,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第66章 失乡号上美好的早晨",
+      "vi": "Chương 66: Buổi sáng tươi đẹp trên Tàu Mất Tích"
+    },
+    {
+      "id": 1,
+      "cn": "“爱丽丝！管好你的脑袋！”",
+      "vi": "“Alice! Giữ cái đầu của cô lại cho đàng hoàng!”"
+    },
+    {
+      "id": 2,
+      "cn": "失乡号上美好的早晨，从船长在甲板上中气十足的一声吼开始。",
+      "vi": "Một buổi sáng tươi đẹp trên Tàu Mất Tích bắt đầu bằng tiếng quát đầy uy lực của thuyền trưởng vang vọng trên boong."
+    },
+    {
+      "id": 3,
+      "cn": "邓肯站在船长室外，抬手指着附近一根横梁上悬挂的人偶头颅，眼角抽了半天，才终于看到一个穿着深紫色哥特长裙的人偶躯体慌慌张张地从旁边站起，把挂在半空的脑袋摘下来。",
+      "vi": "Duncan đứng ngoài cửa phòng thuyền trưởng, giơ tay chỉ về phía một cái đầu búp bê treo lủng lẳng trên xà ngang gần đó. Mí mắt anh giật giật hồi lâu, cuối cùng cũng nhìn thấy thân hình búp bê mặc chiếc váy gothic màu tím sẫm vội vàng đứng dậy từ bên cạnh, tháo cái đầu đang lơ lửng giữa không trung xuống."
+    },
+    {
+      "id": 4,
+      "cn": "随着空气中传来清脆的“啵儿”一声，人偶小姐把脑袋装了回去，然后小跑着凑了过来：“嘿嘿……”",
+      "vi": "Khi một tiếng “bụp” giòn tan vang lên trong không khí, cô búp bê lắp lại đầu vào chỗ cũ, rồi chạy nhỏ tới gần: “Hi hi…”"
+    },
+    {
+      "id": 5,
+      "cn": "“嘿嘿什么嘿嘿，大早上的你把头挂我门口干什么？”邓肯瞪着眼睛看着这个隔三岔五就整活的诅咒人偶，说真的大早上推门看到个脑袋在门口随风飘**这谁不得吓一跳？也幸亏他在这艘船上待久了，神经比从前强韧，否则怕不是要背过气去，“别跟我说你在瞭望——放哨有鸽子呢！”",
+      "vi": "“Hi hi cái gì, sáng sớm ra cô treo đầu trước cửa phòng tôi làm gì?” Duncan trừng mắt nhìn con búp bê bị nguyền rủa hay bày trò quái dị này. Nói thật, sáng sớm mở cửa ra mà thấy một cái đầu đang đung đưa theo gió trước cửa, ai mà không giật mình? Cũng may anh đã ở trên con tàu này đủ lâu, thần kinh vững vàng hơn trước, nếu không chắc đã ngất lịm rồi. “Đừng nói với tôi là cô đang canh gác — có chim bồ câu để làm nhiệm vụ đó rồi!”"
+    },
+    {
+      "id": 6,
+      "cn": "“我早上洗了个头……”爱丽丝缩着脖子，小心翼翼地答道，“头发总也弄不干，就想着挂高一点吹吹风……”",
+      "vi": "“Con rửa đầu sáng nay…” Alice co rụt cổ, đáp nhỏ nhẹ, “tóc cứ mãi không khô, nên con nghĩ treo cao lên một chút cho thoáng gió…”"
+    },
+    {
+      "id": 7,
+      "cn": "邓肯：“……”",
+      "vi": "Duncan: “……”"
+    },
+    {
+      "id": 8,
+      "cn": "爱丽丝小心地看了邓肯一眼：“船长……您生气了？”",
+      "vi": "Alice liếc nhìn Duncan một cách thận trọng: “Thuyền trưởng… ngài đang tức giận sao?”"
+    },
+    {
+      "id": 9,
+      "cn": "“你……合理。”邓肯憋了半天，最终只能从支气管里憋出这么句话来，他一边克制着脸上肌肉的抖动一边不得不承认，至少从爱丽丝这个“异常099”的生活方式来看，把脑袋挂高一点吹吹风那是真没毛病——船上的绞盘还把午睡当习惯呢，擦甲板的水桶每天下午都要滚到船尾晒太阳，在这艘船上生活，要的就是心宽。",
+      "vi": "“Cô… có lý.” Duncan nín thở hồi lâu, cuối cùng cũng chỉ挤出 được câu này từ trong phế quản. Anh vừa kìm nén những cơn co giật của cơ mặt, vừa phải thừa nhận rằng, ít nhất xét theo lối sống của “Dị Thường 099” Alice, việc treo đầu cao lên để hong gió quả thực không có gì sai — cần cẩu trên tàu còn có thói quen ngủ trưa, thùng nước lau boong mỗi chiều đều lăn ra đuôi tàu tắm nắng. Sống trên con tàu này, điều cần nhất chính là lòng dạ rộng mở."
+    },
+    {
+      "id": 10,
+      "cn": "从这方面看，爱丽丝这个适应了船上生活的人偶现在倒是真的跟这艘船“打成一片”了……",
+      "vi": "Xét về khía cạnh này, Alice, con búp bê đã thích nghi với cuộc sống trên tàu, giờ đây thực sự đã “hòa làm một” với con tàu này…"
+    },
+    {
+      "id": 11,
+      "cn": "“船长您没生气就好！”爱丽丝则立刻笑了起来，她似乎不但适应了这这艘船上的生活，也适应或者说了解了船长的脾气，她仍然敬畏这个强大的幽灵船长，却不再像一开始那样只有单纯的惧怕，她如今显得放开了很多，甚至敢和船长讨价还价，“那以后我还可以把头挂……”",
+      "vi": "“Thuyền trưởng không tức giận là tốt rồi!” Alice lập tức nở nụ cười. Cô dường như không chỉ thích nghi với cuộc sống trên tàu, mà còn hiểu rõ tính nết của thuyền trưởng. Cô vẫn kính sợ vị thuyền trưởng ma quỷ quyền năng này, nhưng không còn chỉ đơn thuần là sợ hãi như lúc đầu. Giờ đây cô tỏ ra thoải mái hơn nhiều, thậm chí dám mặc cả với thuyền trưởng: “Vậy sau này con vẫn có thể treo đầu…”"
+    },
+    {
+      "id": 12,
+      "cn": "“不可以——除了船长室门口哪都行，自己找地方，”邓肯撇了人偶一眼，“我不希望自己一推门就看到船员的脑袋挂在门口，或者无头的身体在门前乱晃。”",
+      "vi": "“Không được — trừ trước cửa phòng thuyền trưởng, còn lại thì ở đâu cũng được, tự tìm chỗ đi,” Duncan liếc nhìn con búp bê, “Tôi không muốn mỗi lần mở cửa là thấy đầu của thủy thủ treo trước cửa, hoặc thân hình không đầu đang lảo đảo trước ngưỡng cửa.”"
+    },
+    {
+      "id": 13,
+      "cn": "爱丽丝只能老老实实低下头：“哦，好吧。”",
+      "vi": "Alice đành ngoan ngoãn cúi đầu: “Ồ, được thôi.”"
+    },
+    {
+      "id": 14,
+      "cn": "邓肯仍然看着她，表情若有所思。",
+      "vi": "Duncan vẫn nhìn cô, vẻ mặt trầm ngâm."
+    },
+    {
+      "id": 15,
+      "cn": "“船长？”爱丽丝被对方这眼神看的有点发毛，“你怎么一直盯着我……”",
+      "vi": "“Thuyền trưởng?” Alice hơi rùng mình trước ánh mắt kia, “Sao ngài cứ chằm chằm nhìn tôi thế…”"
+    },
+    {
+      "id": 16,
+      "cn": "“我只是突然想到个问题，”邓肯一边思索一边说道，“你会掉头发对吧，洗头的时候也掉么？那……你会长头发么？”",
+      "vi": "“Tôi bỗng nảy ra một câu hỏi,” Duncan vừa suy tư vừa lên tiếng, “Cô rụng tóc đúng không? Khi gội đầu cũng rụng à? Vậy thì… tóc cô có mọc lại không?”"
+    },
+    {
+      "id": 17,
+      "cn": "爱丽丝顿时愣住了，表情仿佛突然卡死状态下的鸽子艾伊。",
+      "vi": "Alice sững sờ, nét mặt tựa như con chim bồ câu Ai bị đơ máy."
+    },
+    {
+      "id": 18,
+      "cn": "又过了很长时间，她的眼睛才突然一轮，满脸惊愕地看着邓肯：“我……我……我完全没想过这个问题！船长您……”",
+      "vi": "Phải rất lâu sau, đôi mắt cô mới chớp một cái, gương mặt đầy kinh ngạc nhìn Duncan: “Tôi… tôi… tôi hoàn toàn chưa bao giờ nghĩ đến chuyện này! Thuyền trưởng ngài…”"
+    },
+    {
+      "id": 19,
+      "cn": "她后半句话简直带上了哭腔，最后几个字硬是没敢说出口，她其实想问“船长您是魔鬼吗”，但就怕这话说出来之后被山羊头先生骂，理由是低估船长威能且过度美化海上第一天灾的形象……",
+      "vi": "Nửa câu sau gần như mang theo giọng khóc, mấy chữ cuối cùng cô cắn răng không dám thốt ra. Thực ra cô muốn hỏi “Thuyền trưởng ngài là quỷ sao”, nhưng sợ nói ra sẽ bị ông Đầu Dê mắng, với lý do là coi thường uy năng của thuyền trưởng và tô vẽ quá mức hình tượng của Thiên Tai Biển Cả thứ nhất…"
+    },
+    {
+      "id": 20,
+      "cn": "邓肯并不在意爱丽丝最后把什么话咽了回去，他的思维早已发散开来：“你看，你虽然会走会跳会说话，但你的身体仍然像个真正的人偶一样，不需要吃饭不需要喝水，关节掉了都可以硬按回去，那我是不是可以这么理解，你的头发是不可再生资源，洗多了就秃了……梳头梳多了也是？”",
+      "vi": "Duncan không bận tâm Alice đã nuốt ngược lại lời gì, suy nghĩ của ông đã lan tỏa: “Ngươi thấy đấy, dù ngươi biết đi, biết nhảy, biết nói, nhưng thân thể ngươi vẫn giống một con búp bê thật sự, không cần ăn, không cần uống, khớp rơi ra cũng có thể ép lại vào chỗ cũ. Vậy thì tôi có thể hiểu rằng tóc ngươi là tài nguyên không tái tạo được, gội nhiều sẽ hói… chải nhiều cũng vậy sao?”"
+    },
+    {
+      "id": 21,
+      "cn": "爱丽丝都快哭出来了：“船长您为什么会想到这么可怕的事情……”",
+      "vi": "Alice suýt khóc: “Sao thuyền trưởng lại nghĩ ra chuyện kinh khủng thế…”"
+    },
+    {
+      "id": 22,
+      "cn": "邓肯：“其实之前你煮了那碗鱼头汤之后我就一直想问了。”",
+      "vi": "Duncan: “Thực ra từ khi cô nấu bát canh đầu cá đó, tôi đã muốn hỏi rồi.”"
+    },
+    {
+      "id": 23,
+      "cn": "爱丽丝尽管悲伤，听到这话之后还是愣了一下：“可我煮的只是鱼汤啊……”",
+      "vi": "Dù buồn bã, nghe vậy Alice vẫn sững người: “Nhưng tôi chỉ nấu canh cá thôi mà…”"
+    },
+    {
+      "id": 24,
+      "cn": "邓肯理直气壮：“废话，里面有鱼有头有汤，为什么不是鱼头汤？”",
+      "vi": "Duncan thẳng thừng: “Đồ vớ vẩn, trong đó có cá, có đầu, có nước, sao không phải là canh đầu cá?”"
+    },
+    {
+      "id": 25,
+      "cn": "爱丽丝：“……船长您合理。”",
+      "vi": "Alice: “… Thuyền trưởng ngài hợp lý.”"
+    },
+    {
+      "id": 26,
+      "cn": "失乡号上美好的早晨，从大家都互认合理开始。",
+      "vi": "Buổi sáng tươi đẹp trên tàu Mất Tích bắt đầu từ việc mọi người đều công nhận sự hợp lý của nhau."
+    },
+    {
+      "id": 27,
+      "cn": "人偶小姐精神恍惚地离开了，她似乎突然有了关乎人生未来的大事需要去思考，邓肯的心情则愉快起来，他吹了一下海风，然后吃了一顿简单的早餐——内容有昨天爱丽丝亲手烤制的鱼片，切碎的奶酪，以及来自普兰德城邦的烈酒，算不上多美味，但却是目前失乡号上的伙食顶配。",
+      "vi": "Cô búp bê rời đi trong trạng thái thần hồn phiêu bạt, dường như bỗng có một đại sự liên quan đến tương lai cần suy ngẫm. Tâm trạng Duncan thì trở nên vui vẻ, ông hít một hơi gió biển, rồi dùng bữa sáng đơn giản — gồm những lát cá do Alice nướng tay hôm qua, phô mai cắt nhỏ, và rượu mạnh từ thành bang Pland. Không quá ngon, nhưng đó là khẩu phần cao cấp nhất trên tàu Mất Tích lúc này."
+    },
+    {
+      "id": 28,
+      "cn": "在船长室的海图室内，山羊头好奇地看着心情愉快的邓肯：“船长，爱丽丝小姐是怎么了？我注意到她心不在焉地回了船舱，返回自己房间的时候还两次撞在门上……她似乎心事重重？”",
+      "vi": "Trong phòng hải đồ thuộc khoang thuyền trưởng, ông Đầu Dê tò mò nhìn Duncan đang vui vẻ: “Thuyền trưởng, cô Alice làm sao vậy? Tôi thấy cô ấy hồn nhiên quay về khoang, còn va vào cửa hai lần khi về phòng… Dường như cô ấy đang nặng lòng?”"
+    },
+    {
+      "id": 29,
+      "cn": "“她在面临一项重大的人生挑战，我想接下来很长一段时间里你都不用担心她跟船上奇奇怪怪的东西打架了，”邓肯晃了晃手中酒杯，脸上带着恶作剧得逞的笑容，“不过我确实是很好奇一件事……”",
+      "vi": "“Cô ấy đang đối mặt với một thử thách lớn trong cuộc đời. Tôi nghĩ trong một thời gian dài tới, ông không cần lo cô ấy đánh nhau với những thứ kỳ quái trên tàu nữa,” Duncan lắc nhẹ ly rượu trong tay, nụ cười đắc ý hiện rõ trên mặt, “Nhưng tôi thực sự tò mò về một điều…”"
+    },
+    {
+      "id": 30,
+      "cn": "“啊？您好奇什么？”",
+      "vi": "“Hả? Ngài tò mò chuyện gì?”"
+    },
+    {
+      "id": 31,
+      "cn": "“诅咒人偶的头发掉光了真的会变成秃头人偶么？”邓肯很认真地跟山羊头讨论起来，“这种超凡事物，是不是应该有某种超凡的力量来确保……嗯，确保某种状态？可惜我还没来得及跟爱丽丝讨论到这一步，她就跑了。”",
+      "vi": "“Tóc của búp bê bị nguyền rủa rụng hết, liệu nó có thực sự biến thành búp bê trọc đầu không?” Duncan nghiêm túc thảo luận với Đầu Dê, “Những sự vật siêu phàm này, lẽ ra phải có một loại sức mạnh siêu phàm nào đó để đảm bảo… ừm, đảm bảo một trạng thái nhất định? Tiếc là tôi chưa kịp bàn bạc với Alice đến mức đó, cô ấy đã bỏ chạy mất rồi.”"
+    },
+    {
+      "id": 32,
+      "cn": "山羊头：“……”",
+      "vi": "Đầu Dê: “……”"
+    },
+    {
+      "id": 33,
+      "cn": "邓肯好奇地看了这个平日里总是很聒噪的家伙一眼：“你怎么不说话了？”",
+      "vi": "Duncan tò mò liếc nhìn kẻ thường ngày luôn ồn ào kia: “Sao cậu im lặng thế?”"
+    },
+    {
+      "id": 34,
+      "cn": "山羊头憋了半天，终于憋出一句：“您真不愧是无垠海上最恐怖的天灾……这种问题打死我也问不出来。”",
+      "vi": "Đầu Dê nín thở hồi lâu, cuối cùng cũng gượng gạo thốt lên: “Ngài quả là thiên tai đáng sợ nhất trên Biển Vô Tận… Câu hỏi kiểu này, dù có giết tôi đi nữa tôi cũng không bao giờ nghĩ ra được.”"
+    },
+    {
+      "id": 35,
+      "cn": "邓肯耸了耸肩，从航海桌后站起身来。",
+      "vi": "Duncan nhún vai, đứng dậy từ sau bàn điều khiển."
+    },
+    {
+      "id": 36,
+      "cn": "“我要再离开一趟，”他对山羊头说道，同时打了个响指，一簇绿色的火焰随之凭空爆燃，亡灵鸟形态的鸽子艾伊从火焰中降临，落在他肩膀上，“还是跟平时一样，你负责掌舵。”",
+      "vi": "“Tôi sẽ rời đi một chuyến nữa,” cậu nói với Đầu Dê, đồng thời gõ nhẹ ngón tay, một chùm lửa xanh lục bùng cháy giữa hư không, Ai ở dạng chim bồ câu tử thần từ trong ngọn lửa hiện ra, đáp lên vai cậu, “Vẫn như mọi khi, cậu chịu trách nhiệm lái tàu.”"
+    },
+    {
+      "id": 37,
+      "cn": "“遵命，船长，您忠诚的以下省略不会让您失望！”山羊头立刻语调上扬地答应着，紧接着又好奇地问了一句，“船长，您最近似乎……很热衷于灵界行走？是陆地上有什么东西让您感兴趣了么？”",
+      "vi": "“Tuân lệnh, thuyền trưởng, thuộc hạ trung thành này xin hứa sẽ không để ngài thất vọng!” Đầu Dê lập tức nâng giọng đáp lời, rồi lại tò mò hỏi thêm, “Thuyền trưởng, dạo này ngài dường như… rất say mê du hành Linh Giới? Có thứ gì trên đất liền khiến ngài hứng thú sao?”"
+    },
+    {
+      "id": 38,
+      "cn": "邓肯没有立刻回答，而是略作思索后才开口：“我最近突然发现，在历经一个世纪的发展之后，这个世界变得更有趣了一点。”",
+      "vi": "Duncan không trả lời ngay, mà sau một thoáng suy tư mới lên tiếng: “Gần đây tôi chợt nhận ra, sau một thế kỷ phát triển, thế giới này đã trở nên thú vị hơn một chút.”"
+    },
+    {
+      "id": 39,
+      "cn": "这是他权衡之后给出的回应：这句话没有透露任何指向性明确的信息，也没有暴露出自己在知识上的匮乏，同时又合理地埋下了一个引子，可以让自己之后频繁关注陆地世界的举动更加正常，在必要的情况下，也能作为失乡号重返文明世界的“合理动机”。",
+      "vi": "Đây là câu trả lời mà cậu đưa ra sau khi cân nhắc kỹ lưỡng: Câu nói này không tiết lộ bất kỳ thông tin nào có tính định hướng rõ ràng, cũng không phơi bày sự thiếu hụt tri thức của bản thân, đồng thời hợp lý gieo một cái cớ, khiến cho việc cậu thường xuyên chú ý đến thế giới đất liền sau này trở nên bình thường hơn, và trong trường hợp cần thiết, cũng có thể làm “động cơ hợp lý” để Tàu Mất Tích quay trở lại thế giới văn minh."
+    },
+    {
+      "id": 40,
+      "cn": "而且这个回答应该并没有太过违背“邓肯船长”的形象。",
+      "vi": "Hơn nữa, câu trả lời này cũng không quá đi ngược lại hình tượng “Thuyền trưởng Duncan”."
+    },
+    {
+      "id": 41,
+      "cn": "无垠海上最大的天灾，也可以是个乐子人——因为乐子人兼容万物。",
+      "vi": "Thiên tai lớn nhất trên Biển Vô Tận, cũng có thể là một kẻ thích đùa — bởi vì kẻ thích đùa tương thích với vạn vật."
+    },
+    {
+      "id": 42,
+      "cn": "山羊头果然没什么异常反应，就好像邓肯船长做的一切决定在它看来都是理所当然：“哦，您说得对，毕竟过了这么多年，那些羸弱的城邦总该弄出点让您感兴趣的东西了，您想以此解解闷也很正常……这样的话，失乡号是否应该做做准备？您是打算入侵哪一个？普兰德？伦萨？还是更北方的寒霜？”",
+      "vi": "Quả nhiên Đầu Dê không có phản ứng gì bất thường, cứ như thể mọi quyết định của Thuyền trưởng Duncan trong mắt nó đều là lẽ đương nhiên: “Ồ, ngài nói đúng, rốt cuộc cũng đã qua nhiều năm như vậy, những thành bang yếu ớt kia cũng nên tạo ra được thứ gì đó khiến ngài hứng thú, ngài muốn dùng điều đó để giải khuây cũng là chuyện bình thường… Nếu vậy, Tàu Mất Tích có nên chuẩn bị gì không? Ngài định xâm lược nơi nào? Pland? Lunsa? Hay là Frost ở phương bắc xa hơn?”"
+    },
+    {
+      "id": 43,
+      "cn": "邓肯听着山羊头前半段话还在心里暗暗点头，心说这个头号狗腿子确实懂得揣摩上意捧哏搭台，结果听到后半截顿时血都开始凉了——这货的配合直接变成拱火，他不得不赶紧打断：“我什么时候说过要入侵城邦了？有趣的事情刚刚出现，将之破坏岂不可惜？”",
+      "vi": "Duncan nghe nửa đầu câu của Đầu Dê còn gật gù trong lòng, thầm nghĩ tên tay sai số một này quả thực biết nịnh bợ và làm nền, nhưng vừa nghe đến nửa sau thì máu trong người bắt đầu lạnh ngắt — sự phối hợp của tên này đã biến thành việc đổ dầu vào lửa, cậu buộc phải vội vàng ngắt lời: “Tôi bao giờ nói sẽ xâm lược thành bang? Những điều thú vị vừa mới xuất hiện, phá hủy chúng chẳng phải đáng tiếc sao?”"
+    },
+    {
+      "id": 44,
+      "cn": "“啊……是，您说的是，我的建议太过莽撞了，”山羊头立刻改口，“其实我是以为您打算将来开着船过去晃一圈……当然既然您并无此想法，那这个建议理应作废。其实这也很好，毕竟大城邦还是有些实力的，贸然靠近是有点风险……”",
+      "vi": "“À… vâng, ngài nói đúng, đề xuất của tôi quá cẩu thả,” Đầu Dê lập tức đổi giọng, “Thực ra tôi tưởng ngài định lái tàu qua đó dạo một vòng… Tất nhiên, nếu ngài không có ý định đó, thì đề xuất này đương nhiên bị hủy bỏ. Thực ra như vậy cũng tốt,毕竟 các thành bang lớn vẫn còn chút thực lực, tiếp cận liều lĩnh có chút rủi ro…”"
+    },
+    {
+      "id": 45,
+      "cn": "“以后不要随便提入侵城邦的事情，”邓肯看了山羊头一眼，不放心地又加了一层保险，“我们和世界脱轨了一百年，现在我要重新掌握文明社会的变化，这可能涉及很多长远的改变——在我有明确命令之前，不要做多余的打算。”",
+      "vi": "“Từ nay đừng tùy tiện nhắc đến chuyện xâm nhập thành bang,” Duncan liếc nhìn Đầu Dê, bất an nên lại thêm một lớp bảo hiểm, “Chúng ta đã lạc khỏi quỹ đạo thế giới suốt một trăm năm. Giờ tôi cần nắm bắt lại những biến động của xã hội văn minh, điều này có thể liên quan đến nhiều thay đổi mang tính dài hạn — trước khi tôi có mệnh lệnh rõ ràng, đừng có những toan tính thừa thãi.”"
+    },
+    {
+      "id": 46,
+      "cn": "“谨遵您的命令，船长。”",
+      "vi": "“Tuân lệnh của ngài, Thuyền trưởng.”"
+    }
+  ]
+}

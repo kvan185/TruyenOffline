@@ -1,0 +1,313 @@
+{
+  "id": 69,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 19,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 33,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第69章 城邦生活",
+      "vi": "Chương 69: Cuộc sống tại thành bang"
+    },
+    {
+      "id": 1,
+      "cn": "在检查过所有的测试物品之后，邓肯对艾伊的运输能力以及失乡号上物品的性质有了更进一步的了解。",
+      "vi": "Sau khi kiểm tra toàn bộ các vật phẩm thử nghiệm, Duncan có hiểu biết sâu hơn về khả năng vận chuyển của Ai cũng như bản chất của những thứ trên Tàu Mất Tích."
+    },
+    {
+      "id": 2,
+      "cn": "艾伊一次性可以运输数种不同的物品，且这些物品包括了有机物、无机物、超凡事物以及普通事物，物品的种类并不会影响其运输过程的稳定性，同时运输过程也不会对物品本身的性质造成影响；",
+      "vi": "Ai có thể vận chuyển đồng thời nhiều loại vật phẩm khác nhau, bao gồm cả hữu cơ, vô cơ, siêu nhiên và thông thường; loại vật phẩm không ảnh hưởng đến tính ổn định của quá trình vận chuyển, và quá trình này cũng không làm thay đổi bản chất của chính vật phẩm;"
+    },
+    {
+      "id": 3,
+      "cn": "失乡号上一些明显具备“活动能力”的事物本身是更庞大的控制意识下的“子单位”，诸如炮弹就是弹药系统的子单位，而这些子单位在离开失乡号之后便会失去活动性质，成为平平无奇之物；",
+      "vi": "Một số sự vật trên Tàu Mất Tích rõ ràng có \"khả năng hoạt động\" thực chất là các \"đơn vị con\" dưới sự kiểm soát của một ý thức khổng lồ hơn, chẳng hạn như đạn pháo là đơn vị con của hệ thống đạn dược, và những đơn vị con này sẽ mất đi tính chất hoạt động sau khi rời khỏi Tàu Mất Tích, trở thành những thứ tầm thường;"
+    },
+    {
+      "id": 4,
+      "cn": "艾伊的运输过程似乎并不怎么耗费其“精力”，不管是一开始携带的仪式匕首，还是现在一次性携带一堆东西，这只鸟回来之后都仍然活蹦乱跳的，当然这有可能是目前为止让它运输的“货物”总量还太少，远未达到其能力瓶颈；",
+      "vi": "Quá trình vận chuyển của Ai dường như không tiêu tốn quá nhiều \"sức lực\", dù là con dao nghi lễ ban đầu hay việc mang theo một đống đồ cùng lúc, chú chim vẫn nhảy nhót khỏe khoắn sau khi quay về, tất nhiên điều này có thể là do tổng lượng \"hàng hóa\" mà nó vận chuyển cho đến nay vẫn còn quá ít, chưa chạm đến giới hạn năng lực;"
+    },
+    {
+      "id": 5,
+      "cn": "目前只测试了物品种类不同的情况，尚不知艾伊的运输能力对“重量”或“体积”是否有限制，这还需要更多测试。",
+      "vi": "Hiện tại mới chỉ thử nghiệm các trường hợp khác nhau về loại vật phẩm, vẫn chưa rõ khả năng vận chuyển của Ai có bị giới hạn bởi \"trọng lượng\" hay \"thể tích\" hay không, điều này cần thêm nhiều thử nghiệm."
+    },
+    {
+      "id": 6,
+      "cn": "邓肯一条一条地总结着目前已知的情报，等确认都思考到位之后才舒了口气，慢慢靠在椅子上。",
+      "vi": "Duncan tóm tắt từng điểm một những thông tin đã biết, chỉ khi xác nhận đã suy nghĩ thấu đáo mọi khía cạnh, anh mới thở phào nhẹ nhõm, từ từ tựa lưng vào ghế."
+    },
+    {
+      "id": 7,
+      "cn": "他知道，自己目前所做的这些测试仍然很不完善，还有很多可能存在的变量没考虑周密，哪怕是从“测试物种类”来看，他所选取的样本也太少，还不足以积累出有效数据。",
+      "vi": "Anh biết rằng những thử nghiệm hiện tại vẫn còn rất thiếu sót, còn nhiều biến số tiềm ẩn chưa được xem xét kỹ lưỡng, ngay cả xét về \"loại vật phẩm thử nghiệm\", mẫu vật anh chọn cũng quá ít, chưa đủ để tích lũy dữ liệu hiệu quả."
+    },
+    {
+      "id": 8,
+      "cn": "在未来，他至少还要选择更多的物品种类，同时用不同的物品重量、物品体积来测试艾伊的运输上限以及多次运输的稳定性，只有足够多的对照样本，得到的测试数据才足够可靠可信。",
+      "vi": "Trong tương lai, anh ít nhất phải chọn thêm nhiều loại vật phẩm hơn, đồng thời dùng các vật phẩm có trọng lượng và thể tích khác nhau để kiểm tra giới hạn vận chuyển của Ai cũng như tính ổn định khi vận chuyển nhiều lần, chỉ có đủ nhiều mẫu đối chứng, dữ liệu thử nghiệm mới đủ độ tin cậy."
+    },
+    {
+      "id": 9,
+      "cn": "他在这方面十分谨慎，而这种谨慎并不是没理由的——因为他有一个很大胆的计划……或者说想法。",
+      "vi": "Anh rất thận trọng trong vấn đề này, và sự thận trọng đó không phải không có lý do—vì anh có một kế hoạch rất táo bạo... hay nói đúng hơn là một ý tưởng."
+    },
+    {
+      "id": 10,
+      "cn": "既然艾伊可以把物品完好无损地在陆地和失乡号之间传送，且不限制物品的种类，那……它能送人么？",
+      "vi": "Nếu Ai có thể truyền tống vật phẩm nguyên vẹn giữa đất liền và Tàu Mất Tích, mà không giới hạn loại vật phẩm, vậy... nó có thể đưa người không?"
+    },
+    {
+      "id": 11,
+      "cn": "如果它能送人，那它能送不太算人的人么？比如……爱丽丝？",
+      "vi": "Nếu nó có thể đưa người, vậy nó có thể đưa những kẻ không hẳn là người không? Ví dụ như... Alice?"
+    },
+    {
+      "id": 12,
+      "cn": "邓肯知道，一个人的能力是有限的，仅凭自己借助灵界行走的能力充当失乡号和陆地城邦之间的纽带，迟早会遇上人手不足、顾及不周的问题，这时候如果有帮手，情况就会好很多。",
+      "vi": "Duncan biết rằng năng lực của một người là có hạn, chỉ dựa vào khả năng đi lại qua Linh Giới của bản thân để làm cầu nối giữa Tàu Mất Tích và thành bang trên đất liền, sớm muộn cũng sẽ gặp vấn đề thiếu nhân lực, không thể chu toàn mọi việc, lúc đó nếu có người hỗ trợ, tình hình sẽ tốt hơn nhiều."
+    },
+    {
+      "id": 13,
+      "cn": "鸽子艾伊所表现出来的传送能力给了他一个很好的思路。",
+      "vi": "Khả năng truyền tống mà chim bồ câu Ai thể hiện đã mang đến cho anh một hướng đi rất hay."
+    },
+    {
+      "id": 14,
+      "cn": "当然，爱丽丝并不是一个很好的帮手人选，这个空有上位编号的“异常099”虽然安静待着的时候优雅神秘的一比，但只要活动起来立刻就会暴露出又菜又废的本质，可目前邓肯也实在没有别的人选。",
+      "vi": "Tất nhiên, Alice không phải là ứng viên hỗ trợ lý tưởng, \"Dị Thường 099\" chỉ mang danh hiệu bậc cao này tuy trông thanh lịch và bí ẩn khi ngồi yên, nhưng hễ động đậy là lập tức lộ ra bản chất yếu kém và vô dụng, nhưng hiện tại Duncan thực sự không có lựa chọn nào khác."
+    },
+    {
+      "id": 15,
+      "cn": "想到自己手底下唯一可用的船员是个做饭都能把自己炖了的废柴，邓肯就不由得叹了口气。",
+      "vi": "Nghĩ đến việc thủy thủ duy nhất có thể dùng được dưới trướng mình lại là một kẻ vô dụng đến mức nấu ăn còn có thể tự luộc chín bản thân, Duncan không khỏi thở dài."
+    },
+    {
+      "id": 16,
+      "cn": "失乡号这举世皆敌的定位实在让他头大，他估摸着自己从人类世界是不可能找到盟友了，非要找恐怕也只能吸引来一群中二恶棍，就那种每天一睁眼就期待世界末日，每周一三五去割瓦斯管道，二四六去搞恶魔献祭，礼拜天去跟教会守卫者们打游击的坏逼……",
+      "vi": "Định vị \"kẻ thù của cả thế giới\" của Tàu Mất Tích thực sự khiến anh đau đầu. Anh đoán rằng mình không thể tìm được đồng minh nào từ thế giới loài người, mà nếu cố tìm, e rằng chỉ thu hút được một đám kẻ ác độc mang nặng bệnh trung nhị. Kiểu người mà mỗi sáng mở mắt ra là mong chờ ngày tận thế, thứ hai, tư, sáu đi cắt đường ống khí đốt, thứ ba, năm, bảy đi thực hiện nghi thức hiến tế quỷ dữ, và chủ nhật thì đánh du kích với các Người Thủ Vệ của Giáo hội..."
+    },
+    {
+      "id": 17,
+      "cn": "那路货色倒是可以跟山羊头很快沆瀣一气，他们闲着没事可以在一起合计入侵哪个城邦，却绝非邓肯想要的助力。",
+      "vi": "Mấy hạng người đó ắt sẽ nhanh chóng câu kết với Đầu Dê. Khi rảnh rỗi, chúng có thể cùng nhau bàn tính việc xâm chiếm thành bang nào, nhưng tuyệt đối không phải là sự trợ giúp mà Duncan mong muốn."
+    },
+    {
+      "id": 18,
+      "cn": "“……唉，爱丽丝起码老实听话，”邓肯叹息着站了起来，嘀咕着自言自语，“好好培养的话能成长起来的……大概。”",
+      "vi": "\"... Thôi, ít ra Alice cũng thật thà và nghe lời,\" Duncan thở dài đứng dậy, lẩm bẩm một mình, \"nếu được bồi dưỡng tốt, có lẽ nó sẽ trưởng thành... chắc vậy.\""
+    },
+    {
+      "id": 19,
+      "cn": "哪怕当不成帮手，就当让那个人偶在人类世界见见世面也好，毕竟她被关在一口棺材里那么多年，都不知道外面的世界什么样子。",
+      "vi": "Dù không thể trở thành trợ thủ, thì cũng coi như để con búp bê đó được mở mang tầm mắt ở thế giới loài người,毕竟 nó đã bị nhốt trong một chiếc quan tài suốt bao nhiêu năm, chẳng biết thế giới bên ngoài trông như thế nào."
+    },
+    {
+      "id": 20,
+      "cn": "整理完了思路，邓肯开始收拾自己带过来的这一大堆东西——他暂时还不会返回失乡号，这些东西有很多无法随身携带，自然是要放在店里。",
+      "vi": "Sau khi sắp xếp lại đầu óc, Duncan bắt đầu dọn dẹp đống đồ đạc lớn mà anh mang theo — anh tạm thời chưa quay lại Tàu Mất Tích, và nhiều món trong số này không thể mang theo người, nên đương nhiên phải để lại ở cửa hàng."
+    },
+    {
+      "id": 21,
+      "cn": "古董店二楼能藏东西的地方不多，而且妮娜随时会上来帮忙收拾房间，一些明显看起来不像日常用品的东西放在房间会格外可疑（比如一个世纪前的炮弹），不过在短暂考虑之后，邓肯就给这些东西找好了合理的去处。",
+      "vi": "Tầng hai của tiệm đồ cổ không có nhiều chỗ để giấu đồ, hơn nữa Nina bất cứ lúc nào cũng có thể lên tầng để giúp dọn dẹp phòng. Những thứ trông rõ ràng không phải đồ dùng hàng ngày nếu để trong phòng sẽ vô cùng nghi ngờ (chẳng hạn như một quả đạn pháo từ một thế kỷ trước). Tuy nhiên, sau khi cân nhắc ngắn gọn, Duncan đã tìm được nơi cất giấu hợp lý cho những món đồ này."
+    },
+    {
+      "id": 22,
+      "cn": "太阳护符贴身藏好就行，那根咸鱼可以直接放进厨房，显得合情合理，一个世纪前的炮弹和一个世纪前的水手匕首那就更简单了——",
+      "vi": "Bùa hộ mệnh mặt trời chỉ cần giấu sát người là được, còn con cá khô có thể đặt thẳng vào bếp, trông hoàn toàn hợp lý. Quả đạn pháo từ một thế kỷ trước và con dao găm thủy thủ cùng thời kỳ thì càng đơn giản hơn —"
+    },
+    {
+      "id": 23,
+      "cn": "邓肯直接把那两样东西带到一楼的店面，放在柜台旁边不起眼的角落里了——反正这是古董店，类似画风的乱七八糟的东西要多少有多少，匕首和炮弹扔在哪都不如扔在一楼那堆破烂假货里隐蔽……",
+      "vi": "Duncan mang thẳng hai món đó xuống tầng một, đặt vào góc khuất cạnh quầy hàng — dù sao đây là tiệm đồ cổ, những thứ lộn xộn kiểu cách tương tự có bao nhiêu cũng không đủ, nên vứt dao găm và đạn pháo ở đâu cũng không bằng vứt vào đống đồ giả cũ kỹ ở tầng một để che giấu..."
+    },
+    {
+      "id": 24,
+      "cn": "至于最后一样，从失乡号厨房中拿来的奶酪，邓肯也给它找到了好去处。",
+      "vi": "Còn món cuối cùng, khối phô mai lấy từ bếp của Tàu Mất Tích, Duncan cũng đã tìm được nơi đặt thích hợp."
+    },
+    {
+      "id": 25,
+      "cn": "垃圾桶里。",
+      "vi": "Trong thùng rác."
+    },
+    {
+      "id": 26,
+      "cn": "处理完这一切之后，邓肯拍了拍手上并不存在的尘土，对自己的安排十分满意。",
+      "vi": "Xử lý xong mọi thứ, Duncan vỗ nhẹ vào tay, nơi chẳng hề có bụi bặm, tỏ ra rất hài lòng với cách sắp xếp của mình."
+    },
+    {
+      "id": 27,
+      "cn": "随后他看了一眼外面的天色。",
+      "vi": "Sau đó, anh liếc nhìn bầu trời bên ngoài."
+    },
+    {
+      "id": 28,
+      "cn": "那轮被双重符文禁锢封锁的“太阳”正高高悬在天际，此刻刚到中午。",
+      "vi": "Vầng \"mặt trời\" bị phong ấn bằng lớp bùa chú kép đang treo lơ lửng cao trên chân trời, lúc này vừa đúng trưa."
+    },
+    {
+      "id": 29,
+      "cn": "妮娜会在今天晚些时候返回家里，在这之前他打算出去走动走动，以进一步了解这座城市。",
+      "vi": "Nina sẽ trở về nhà vào cuối ngày hôm nay. Trước đó, anh định ra ngoài dạo một vòng để tìm hiểu thêm về thành phố này."
+    },
+    {
+      "id": 30,
+      "cn": "反正看样子这古董店今天也没什么生意。",
+      "vi": "Dường như hôm nay tiệm đồ cổ chẳng có mấy khách."
+    },
+    {
+      "id": 31,
+      "cn": "天气有些凉，邓肯换上了一件深褐色的外套，并在出门前打理了一下自己有些杂乱颓废的头发，尽量让自己这副曾经被酒精、药物以及疾病折腾的颓废虚弱的躯体看起来精神一些，随后离开了古董店。",
+      "vi": "Thời tiết se lạnh, Duncan khoác lên mình chiếc áo khoác màu nâu sẫm, rồi trước khi ra cửa, anh vuốt lại mái tóc rối bù, tiêu điều, cố gắng khiến thân xác từng bị rượu, ma túy và bệnh tật hành hạ đến suy kiệt trông có chút sinh khí hơn, sau đó rời khỏi tiệm."
+    },
+    {
+      "id": 32,
+      "cn": "他刚一出门，一阵扑啦啦拍动翅膀的声音便从二楼传来，鸽子艾伊自顾自地从房间里飞了出来落在他肩膀上，一边晃着脑袋一边得意洋洋地逼逼：“到二仙桥，走成华大道……”",
+      "vi": "Vừa bước ra cửa, một tiếng vỗ cánh phành phạch vang lên từ tầng hai, con chim bồ câu Ai tự tiện bay ra khỏi phòng, đáp lên vai anh, vừa lắc đầu vừa huênh hoang lải nhải: “Đến Nhị Tiên Kiều, đi theo Đại lộ Thành Hoa…”"
+    },
+    {
+      "id": 33,
+      "cn": "邓肯顿时斜了这货一眼，他原本是打算让这鸽子在二楼看家的，毕竟出门的时候身上顶个鸽子总显得过于扎眼又诡异，反正自己和艾伊之间有灵火相连，真遇上情况自己随时可以用灵体火焰把它召唤到自己身旁，也不怕耽误事情。",
+      "vi": "Duncan liền liếc xéo con vật này. Ban đầu anh định để nó ở tầng hai trông nhà,毕竟 mang theo con bồ câu trên người khi ra ngoài trông quá nổi bật và kỳ quái. Dù sao giữa anh và Ai có linh hỏa kết nối, nếu gặp chuyện gì, anh có thể dùng linh thể chi hỏa triệu hồi nó đến bên cạnh bất cứ lúc nào, không sợ ảnh hưởng đến việc."
+    },
+    {
+      "id": 34,
+      "cn": "只是没想到出门的时候忘了交代，这鸟就自顾自地“上车”了。",
+      "vi": "Chỉ là không ngờ khi ra cửa lại quên dặn dò, con chim này liền tự tiện “lên xe”."
+    },
+    {
+      "id": 35,
+      "cn": "看着这鸟子精得意洋洋的模样，邓肯最后还是无奈地笑着叹了口气：“……算了，你爱跟着就跟着吧。”",
+      "vi": "Nhìn bộ dạng đắc ý của con vật tinh quái này, cuối cùng Duncan cũng bất lực cười khổ, thở dài: “… Thôi, muốn đi theo thì đi.”"
+    },
+    {
+      "id": 36,
+      "cn": "他就这样顶着鸽子，来到了古董店对面的主干道上，又沿着主干道走了没多远，便听到一阵清脆的铃铛声夹杂在蒸汽机关的运转声中由远而近地传来，抬头看去，一辆褐色为底有着蓝色条纹涂装的双层巴士车正沿着主干道驶来，并渐渐停在不远处的车站旁。",
+      "vi": "Anh cứ thế đội con chim trên vai, đi đến con đường chính đối diện tiệm đồ cổ, rồi dọc theo đường chính đi được một đoạn ngắn, thì nghe thấy tiếng chuông leng keng trong trẻo xen lẫn tiếng máy hơi nước vận hành, từ xa mà gần. Ngẩng đầu lên, một chiếc xe buýt hai tầng màu nâu có sọc xanh đang chạy dọc theo đường chính, và dần dần dừng lại bên trạm xe buýt không xa."
+    },
+    {
+      "id": 37,
+      "cn": "那是在普兰德城邦很常见的公共交通工具，由蒸汽机关驱动，六比索的票价，可以抵达下城区一大半的地方，而根据车厢后面贴着的线路图，它的线路末尾还有两站会途径上城区的边缘，一个叫做十字街区的地方。",
+      "vi": "Đó là phương tiện công cộng rất phổ biến ở thành bang Pland, chạy bằng động cơ hơi nước, vé sáu pi-sô, có thể đến được hơn một nửa khu vực thành phố dưới, và theo sơ đồ tuyến đường dán ở phía sau xe, tuyến đường này còn có hai trạm cuối cùng đi qua rìa thành phố trên, một nơi gọi là Khu phố Thập Tự."
+    },
+    {
+      "id": 38,
+      "cn": "邓肯脑海中对“十字街区”有印象，他知道那条街区以及周边区域被视作普兰德城邦的“交界地”，那里有较为繁华的商业和较为体面的住所，许多下城区的居民将十字街区视作自己生活层次跃升的目标与梦想，而很多无力承担上城区高昂消费又想过体面日子的中层市民也都住在那里——那里还有电影院、博物馆和几家上档次的餐厅。",
+      "vi": "Trong đầu Duncan có ấn tượng về “Khu phố Thập Tự”. Anh biết khu phố đó và vùng lân cận được coi là “vùng biên giới” của thành bang Pland, nơi có thương mại sầm uất và nhà ở khá sang trọng. Nhiều cư dân thành phố dưới coi Khu phố Thập Tự là mục tiêu và giấc mơ để nâng cao tầng lớp sống của mình, trong khi nhiều công dân trung lưu không đủ khả năng chi trả mức sống đắt đỏ của thành phố trên nhưng vẫn muốn sống tử tế cũng cư trú ở đó — nơi đây còn có rạp chiếu phim, bảo tàng và vài nhà hàng cao cấp."
+    },
+    {
+      "id": 39,
+      "cn": "妮娜的学校就在十字街区附近，她提到过的那座博物馆也在十字街区旁。",
+      "vi": "Trường học của Nina nằm gần Khu phố Thập Tự, và bảo tàng mà cô ấy từng nhắc đến cũng nằm cạnh khu phố này."
+    },
+    {
+      "id": 40,
+      "cn": "邓肯想了想，快步走向车站，在巴士车起步之前上了车。",
+      "vi": "Duncan suy nghĩ một lát, rồi nhanh chân bước về phía trạm xe, lên xe trước khi xe khởi hành."
+    },
+    {
+      "id": 41,
+      "cn": "车上没什么人，一层有半数以上的座位是空的，司机的驾驶台旁边站着一个穿深蓝制服的售票员，这个留着披肩发、简单化着妆的年轻女人在看到有人上车之后先是下意识地伸手摸向票夹，但紧接着便注意到了邓肯肩膀上的鸽子。",
+      "vi": "Trên xe không có nhiều người, tầng một có hơn một nửa ghế trống. Bên cạnh bệ lái của tài xế đứng một nhân viên bán vé mặc đồng phục xanh đậm. Người phụ nữ trẻ với mái tóc ngang vai, trang điểm đơn giản, khi thấy có người lên xe, đầu tiên là vô thức đưa tay về phía ví vé, nhưng ngay sau đó cô ấy đã chú ý đến con chim bồ câu trên vai Duncan."
+    },
+    {
+      "id": 42,
+      "cn": "“抱歉，不能带宠物上车，是规定，”年轻女人说道，抬手指了指邓肯肩膀上的鸽子，“包括鸽子。”",
+      "vi": "“Xin lỗi, không được mang thú cưng lên xe, đó là quy định,” người phụ nữ trẻ nói, giơ tay chỉ vào con chim bồ câu trên vai Duncan, “kể cả chim bồ câu.”"
+    },
+    {
+      "id": 43,
+      "cn": "邓肯看了看艾伊，艾伊无辜地拍拍翅膀，歪着脑袋看着他。",
+      "vi": "Duncan nhìn Ai, Ai vô tội vỗ vỗ cánh, nghiêng đầu nhìn anh."
+    },
+    {
+      "id": 44,
+      "cn": "“去车顶上扒着。”",
+      "vi": "“Leo lên nóc xe bám vào.”"
+    },
+    {
+      "id": 45,
+      "cn": "“咕咕，咕咕。”",
+      "vi": "“Cúc cúc, cúc cúc.”"
+    },
+    {
+      "id": 46,
+      "cn": "艾伊拍打着翅膀飞出了车外，一边飞一边“咕咕咕”地骂街。",
+      "vi": "Ai vỗ cánh bay ra khỏi xe, vừa bay vừa “cúc cúc cúc” chửi bới."
+    },
+    {
+      "id": 47,
+      "cn": "年轻的售票员小姐一愣一愣地看着眼前这个跟鸽子交流的男人，以及那仿佛真能听懂人话的鸽子，半晌没说出话来。",
+      "vi": "Cô bán vé trẻ tuổi ngẩn ngơ nhìn người đàn ông đang giao tiếp với chim bồ câu trước mắt, cùng con chim dường như thực sự hiểu được lời người, một lúc lâu không thốt nên lời."
+    },
+    {
+      "id": 48,
+      "cn": "“现在行了么？”邓肯不得不出声提醒似乎有些发呆的售票员，又抬手指指车顶方向，“鸟落在车顶上你们应该没法管吧？”",
+      "vi": "“Giờ ổn chưa?” Duncan buộc phải lên tiếng nhắc nhở cô bán vé dường như đang mơ màng, rồi giơ tay chỉ về phía trần xe, “Chim đậu trên nóc xe thì các cô không thể xử lý được chứ?”"
+    },
+    {
+      "id": 49,
+      "cn": "售票员这才反应过来：“啊……是的……票价六比索，通票。”",
+      "vi": "Cô bán vé lúc này mới tỉnh lại: “À… vâng… vé sáu pi-sô, vé thông hành.”"
+    },
+    {
+      "id": 50,
+      "cn": "邓肯伸手摸口袋，摸出两枚硬币换来了一张蓝色的车票，随后找了个靠窗的位置，安安静静地坐下来，准备享受他在这个世界的第一次乘车之旅。",
+      "vi": "Duncan đưa tay vào túi, móc ra hai đồng xu đổi lấy một tấm vé màu xanh, sau đó chọn một chỗ ngồi gần cửa sổ, lặng lẽ ngồi xuống, chuẩn bị tận hưởng chuyến đi xe đầu tiên của mình ở thế giới này."
+    },
+    {
+      "id": 51,
+      "cn": "蒸汽机关启动了，伴随着轻微的震动和机械摩擦声，车头的铃铛也随之清脆响起，然后巴士车微微一震，车窗外的景色便向后退去。",
+      "vi": "Máy hơi nước khởi động, kèm theo những rung lắc nhẹ và tiếng ma sát cơ khí, chuông đầu xe cũng reo lên trong trẻo, rồi xe buýt rung lên một cái, cảnh vật bên ngoài cửa sổ bắt đầu lùi lại phía sau."
+    },
+    {
+      "id": 52,
+      "cn": "邓肯舒舒服服地靠在椅背上，感受着这机械工程造物在运转间的震颤与加速。",
+      "vi": "Duncan thoải mái tựa lưng vào ghế, cảm nhận sự rung động và gia tốc của công trình cơ khí này khi vận hành."
+    },
+    {
+      "id": 53,
+      "cn": "蒸汽机关是个好东西，文明社会是个好东西，科技进步是个好东西。",
+      "vi": "Máy hơi nước là thứ tốt, xã hội văn minh là thứ tốt, tiến bộ khoa học kỹ thuật là thứ tốt."
+    },
+    {
+      "id": 54,
+      "cn": "有机会他一定要给失乡号也整一套——哪怕仅仅是一套能烧热水的锅炉呢，以后船上也能洗热水澡了。",
+      "vi": "Có cơ hội nhất định phải trang bị cho Tàu Mất Tích một bộ như vậy — dù chỉ là một nồi hơi có thể đun nước nóng, sau này trên tàu cũng có thể tắm nước nóng."
+    },
+    {
+      "id": 55,
+      "cn": "他的思路刚刚扩散开，便感到车子突然一震，窗外的景色慢慢停了下来。",
+      "vi": "Tư duy của anh vừa lan tỏa ra, thì cảm thấy xe đột ngột rung lên, cảnh vật bên ngoài cửa sổ từ từ dừng lại."
+    },
+    {
+      "id": 56,
+      "cn": "那位年轻的售票员小姐推开了车头附近的窗户，探头对外面嚷嚷着：“上车吗？有座儿！都是大座儿！”",
+      "vi": "Cô bán vé trẻ tuổi đẩy mở cửa sổ gần đầu xe, thò đầu ra ngoài hét lớn: “Lên xe không? Còn chỗ trống! Toàn chỗ rộng rãi!”"
+    },
+    {
+      "id": 57,
+      "cn": "邓肯怔了怔，哑然失笑。",
+      "vi": "Duncan sững người, bật cười ngẩn ngơ."
+    },
+    {
+      "id": 58,
+      "cn": "就在这一刻，他突然觉得这座对自己而言仍然陌生的城邦一下子生活气息浓郁起来。",
+      "vi": "Ngay khoảnh khắc đó, anh đột nhiên cảm thấy thành bang vẫn còn xa lạ với mình bỗng trở nên tràn đầy hơi thở cuộc sống."
+    }
+  ]
+}

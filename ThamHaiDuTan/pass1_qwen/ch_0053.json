@@ -1,0 +1,248 @@
+{
+  "id": 53,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 9,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 28,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 29,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 40,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'cái này'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第53章 “子嗣”",
+      "vi": "Chương 53: “Hậu Duệ”"
+    },
+    {
+      "id": 1,
+      "cn": "在自己“离开”失乡号期间，爱丽丝在船上的活跃稍微有点超出了邓肯的……预想。",
+      "vi": "Trong khoảng thời gian mình “rời khỏi” Tàu Mất Tích, mức độ hoạt động của Alice trên tàu có phần vượt quá... dự đoán của Duncan."
+    },
+    {
+      "id": 2,
+      "cn": "他一直觉得这位哥特人偶是个优雅得体的大小姐画风——虽然她掉头，冲浪，垃圾话，但她正常情况下确实是优雅又安静的，在船上做什么都很谨慎，身处陌生环境时老实又本分，没事做的时候甚至会像个普通的人偶一样安安静静地在自己的箱子里躺着，突出一个人畜无害的画风。",
+      "vi": "Anh luôn nghĩ cô búp bê Gothic này mang phong thái tiểu thư thanh lịch, đoan trang — dù cô có quay đầu, lướt sóng hay buông lời cay độc, nhưng bình thường cô quả thực rất thanh nhã và tĩnh lặng, làm gì trên tàu cũng cẩn trọng, ở môi trường xa lạ thì ngoan ngoãn và biết phận, khi rảnh rỗi thậm chí còn nằm im trong hộp của mình như một con búp bê bình thường, toát lên vẻ vô hại đến mức không thể tin được."
+    },
+    {
+      "id": 3,
+      "cn": "但现在看来，好像只有自己在附近的时候她才会这么安静？",
+      "vi": "Nhưng giờ xem ra, có lẽ chỉ khi mình ở gần, cô ấy mới yên tĩnh đến vậy?"
+    },
+    {
+      "id": 4,
+      "cn": "房间里突然低沉下来的气氛让爱丽丝感觉有点紧张，她小心翼翼地看了面无表情的邓肯一眼：“船长你没生气吧？我可以解释的……”",
+      "vi": "Bầu không khí trong phòng bỗng chốc trầm xuống khiến Alice cảm thấy hơi căng thẳng, cô liếc nhìn Duncan đang mặt không biểu cảm một cách dè dặt: “Thuyền trưởng không giận chứ? Em có thể giải thích...”"
+    },
+    {
+      "id": 5,
+      "cn": "“我知道，你在帮忙，只是未遂，”邓肯看了人偶小姐一眼，语气有点无奈，“不过既然你也知道这艘船上很多东西是‘活’的，那下次想做什么的时候能不能向我或者我的大副确认一下？”",
+      "vi": "“Tôi biết, cô đang cố gắng giúp đỡ, chỉ là thất bại mà thôi,” Duncan nhìn cô búp bê, giọng hơi bất lực, “Nhưng nếu cô cũng biết rằng nhiều thứ trên con tàu này là ‘sống’, thì lần sau khi muốn làm gì, có thể xác nhận với tôi hoặc Đại phó của tôi không?”"
+    },
+    {
+      "id": 6,
+      "cn": "爱丽丝立刻连连点头，大声答应：“好的船长，没问题船长！”",
+      "vi": "Alice lập tức gật đầu lia lịa, lớn tiếng đáp: “Vâng thuyền trưởng, không vấn đề thuyền trưởng!”"
+    },
+    {
+      "id": 7,
+      "cn": "随后她又立刻扭头转向山羊头，小声嘀嘀咕咕：“有帮忙未遂这个说法么？”",
+      "vi": "Sau đó cô lại lập tức quay sang Đầu Dê, lẩm bẩm nhỏ: “Có cái gọi là ‘giúp đỡ thất bại’ sao?”"
+    },
+    {
+      "id": 8,
+      "cn": "山羊头罕见的言简意赅：“现在有了。”",
+      "vi": "Đầu Dê hiếm khi nói ngắn gọn đến vậy: “Giờ thì có rồi.”"
+    },
+    {
+      "id": 9,
+      "cn": "“好了，如果你真的想帮忙，就去检查一下晾在甲板上的鱼干吧，或者去厨房整理一下存放食材的仓库，腾出一些地方来，将来我们可能会有机会补充失乡号上的食物，”邓肯叹了口气，看着爱丽丝说道，“别跟甲板下面的火炮以及弹药库打交道——它们可不像山羊头一样有完整的智慧，那些危险的东西只会对外部刺激做本能反应，万一弹药库认为自己遭到了破坏或入侵，那我可就只能用扫帚和簸箕把你救出来了。”",
+      "vi": "“Được rồi, nếu cô thực sự muốn giúp, hãy đi kiểm tra những con cá khô đang phơi trên boong, hoặc vào bếp dọn dẹp kho chứa nguyên liệu, dọn ra một chút chỗ trống, sau này chúng ta có thể sẽ có cơ hội bổ sung thực phẩm cho Tàu Mất Tích,” Duncan thở dài, nhìn Alice nói, “Đừng đụng vào các khẩu pháo và kho đạn dưới boong — chúng không có trí tuệ hoàn chỉnh như Đầu Dê, những thứ nguy hiểm đó chỉ phản ứng bản năng với kích thích bên ngoài,万一 kho đạn cho rằng mình bị phá hoại hoặc xâm phạm, thì tôi chỉ có thể dùng chổi và thau để cứu cô ra thôi.”"
+    },
+    {
+      "id": 10,
+      "cn": "爱丽丝一听这个顿时缩了缩脖子，连连答应着转身离开了船长室。",
+      "vi": "Nghe vậy, Alice lập tức rụt cổ, liên tục gật đầu rồi quay người rời khỏi phòng thuyền trưởng."
+    },
+    {
+      "id": 11,
+      "cn": "不过看着这个人偶离开的模样，邓肯脸上还是忍不住露出一丝笑容。",
+      "vi": "Tuy nhiên, nhìn dáng vẻ của cô búp bê khi rời đi, Duncan vẫn không kìm được mà nở một nụ cười."
+    },
+    {
+      "id": 12,
+      "cn": "这果然是个很有趣的家伙——小小的混乱无足挂齿，这死气沉沉的幽灵船倒确实是因为她的上下折腾而热闹起来了。",
+      "vi": "Quả thực là một kẻ rất thú vị — chút hỗn loạn nhỏ nhặt chẳng đáng kể, con tàu ma u ám này quả thực đã trở nên sôi động hơn nhờ sự bận rộn của cô."
+    },
+    {
+      "id": 13,
+      "cn": "“看样子您的心情很好，船长，”山羊头的声音从旁边传来，“啊，您手上拿着东西……那是什么？是您这次灵界行走的收获么？就像上次那柄小刀？”",
+      "vi": "“Có vẻ tâm trạng thuyền trưởng rất tốt,” giọng của Đầu Dê vang lên từ bên cạnh, “À, trên tay thuyền trưởng đang cầm thứ gì... đó là gì? Là chiến lợi phẩm từ chuyến đi Linh Giới lần này sao? Giống như con dao nhỏ lần trước?”"
+    },
+    {
+      "id": 14,
+      "cn": "邓肯看了一眼手上拿着的太阳徽记——他把烈酒留在了房间里，徽记则顺手拿在手上，准备无聊的时候研究研究。",
+      "vi": "Duncan nhìn vào biểu tượng mặt trời trên tay — anh đã để lại rượu mạnh trong phòng, còn biểu tượng thì tiện tay cầm theo, định nghiên cứu khi rảnh rỗi."
+    },
+    {
+      "id": 15,
+      "cn": "“是战利品，”他点点头，“跟上次的仪式小刀一样。”",
+      "vi": "“Là chiến lợi phẩm,” hắn gật đầu, “giống như con dao nghi thức lần trước vậy.”"
+    },
+    {
+      "id": 16,
+      "cn": "“哦！不愧是伟大的邓肯船长！您总能满载而归，而且还是这样一看就具备奇妙力量的非凡之物……等等，这难道是一枚太阳护符？”",
+      "vi": "“Ồ! Quả nhiên là thuyền trưởng Duncan vĩ đại! Ngài luôn trở về với khoang hàng đầy ắp, và còn là những thứ phi thường mà chỉ cần nhìn qua đã thấy mang sức mạnh kỳ diệu... Khoan đã, chẳng lẽ đây là một bùa hộ mệnh mặt trời?”"
+    },
+    {
+      "id": 17,
+      "cn": "“你认识这东西？”邓肯扬了扬眉毛，“没错，太阳护符，几个胆大包天的邪教徒把这东西塞给我——倒是盛情难却。”",
+      "vi": "“Ngươi nhận ra thứ này?” Duncan nhướng mày, “Đúng vậy, bùa hộ mệnh mặt trời. Một vài tên tà giáo liều mạng đã nhét thứ này vào tay ta — thật là khó từ chối lòng tốt của chúng.”"
+    },
+    {
+      "id": 18,
+      "cn": "“我……倒是知道一点……”山羊头似乎是在仔细观察那枚徽记，声音略显迟疑，“追随远古真实太阳的狂人们将此物视作圣物，他们认为用金属铸造成真实太阳的模样并以人血淬火便可以将太阳的力量灌注在符印中，通过这种方法可以批量制造出具备弱小威能的超凡之物……这种护符是太阳追随者中具备一定地位之人的身份象征，也是他们用于确认同胞、辨别信徒和异端的工具……”",
+      "vi": "“Ta... biết đôi chút...” Đầu Dê dường như đang quan sát kỹ lưỡng huy hiệu đó, giọng nói hơi do dự, “Những kẻ cuồng tín theo đuổi Mặt Trời Chân Thực cổ xưa coi thứ này là thánh vật. Chúng tin rằng nếu đúc bằng kim loại theo hình dạng Mặt Trời Chân Thực và tôi luyện bằng máu người, sức mạnh của mặt trời sẽ được truyền vào phù ấn. Bằng cách này, có thể sản xuất hàng loạt những vật phẩm siêu phàm mang uy năng yếu ớt... Loại bùa hộ mệnh này là biểu tượng thân phận của những người có địa vị nhất định trong hàng ngũ người theo mặt trời, đồng thời cũng là công cụ để chúng xác nhận đồng bào, phân biệt tín đồ và dị giáo...”"
+    },
+    {
+      "id": 19,
+      "cn": "“辨别信徒和异端么……确实有这个功能，”邓肯了然，“虽然我个人感觉这个功能没什么用。”",
+      "vi": "“Phân biệt tín đồ và dị giáo sao... Quả thực có công năng đó,” Duncan hiểu ra, “Mặc dù cá nhân ta cảm thấy công năng này chẳng có ích gì.”"
+    },
+    {
+      "id": 20,
+      "cn": "“那些胆大妄为的邪教徒后来怎么样了？”山羊头在说这话的时候似乎犹豫了一下，“他们多是偏执愚昧的狂徒，连最低劣的海盗都不愿意跟这种追逐上古之物的狂徒打交道，如果他们胆敢冒犯……”",
+      "vi": "“Rồi những tên tà giáo liều lĩnh đó sau này ra sao?” Đầu Dê dường như hơi ngập ngừng khi nói điều này, “Chúng phần lớn là những kẻ cuồng tín ngu muội, ngay cả bọn hải tặc thấp kém nhất cũng không muốn dây dưa với lũ điên rồ truy tìm cổ vật này. Nếu chúng dám khiêu khích...”"
+    },
+    {
+      "id": 21,
+      "cn": "“他们已经不在这个世界上了，”邓肯一边观察着山羊头的语气变化一边控制着自己的表情说道，“看样子你对这些自称‘太阳信徒’的人也不怎么喜欢？”",
+      "vi": "“Chúng đã không còn ở thế giới này nữa,” Duncan vừa quan sát sự thay đổi giọng điệu của Đầu Dê vừa kiểm soát biểu cảm trên mặt mình, “Có vẻ ngươi cũng không mấy ưa những kẻ tự xưng là ‘tín đồ mặt trời’?”"
+    },
+    {
+      "id": 22,
+      "cn": "在和山羊头打了这么长时间交道之后，邓肯其实已经大致摸清了这个诡异“大副”的门道，他基本可以确定，只要自己这个“邓肯船长”好好执掌着这艘船，这个山羊头就不会有什么失控异动，在这个基础上，他和对方交谈的时候胆子也在一点点变大。",
+      "vi": "Sau thời gian dài giao tiếp với Đầu Dê, Duncan thực ra đã nắm được phần lớn quy luật của con “thuyền phó” kỳ quái này. Hắn gần như có thể khẳng định, chỉ cần “thuyền trưởng Duncan” này nắm vững con tàu, Đầu Dê sẽ không có bất kỳ biến động mất kiểm soát nào. Trên cơ sở đó, sự tự tin khi trò chuyện với đối phương của hắn cũng dần tăng lên."
+    },
+    {
+      "id": 23,
+      "cn": "现在，他已经可以谨慎地主动向对方询问一些情报了。",
+      "vi": "Giờ đây, hắn đã có thể cẩn thận chủ động hỏi thăm một số tình báo từ đối phương."
+    },
+    {
+      "id": 24,
+      "cn": "“谁会喜欢那些追随远古真实太阳的狂人呢？他们所向往的那些‘光明’与‘秩序’早已不为这个世界所容，”山羊头果然如常回答着邓肯的问题，“哪怕是失乡号，也沐浴在这个时代的阳光下，哪怕是在幽邃深海中徘徊的恶灵，也不会喜欢深海时代之前的‘太阳’——大概只有那帮邪教徒会认为真实太阳复活是件好事吧……”",
+      "vi": "“Ai mà thích lũ cuồng tín theo đuổi Mặt Trời Chân Thực cổ xưa chứ? Những ‘ánh sáng’ và ‘trật tự’ mà chúng ngưỡng mộ từ lâu đã không còn được thế giới này dung nạp,” Đầu Dê quả nhiên trả lời câu hỏi của Duncan như thường lệ, “Ngay cả Tàu Mất Tích cũng đang tắm mình dưới ánh nắng của thời đại này. Ngay cả những ác linh lang thang trong biển sâu u tối cũng không thích ‘mặt trời’ từ trước Thời Đại Biển Sâu — có lẽ chỉ có bọn tà giáo đó mới coi sự hồi sinh của Mặt Trời Chân Thực là điều tốt lành...”"
+    },
+    {
+      "id": 25,
+      "cn": "说到这山羊头顿了顿，又带着一丝感慨说道：“但话又说回来，那帮邪教徒中九成九的人其实也只不过是一帮被洗脑的蠢货罢了，他们本来也不知道自己追随、崇拜的到底是个什么东西，他们把所谓的‘太阳子嗣’当做先知和救世主，又把那些子嗣所描述的古代世界当做天国去向往，但在我看来，太阳子嗣压根就没把那些狂热的教徒当成子民看待……他们和深海中的子嗣根本没什么不同。”",
+      "vi": "Nói đến đây, Đầu Dê dừng lại một chút, rồi mang theo chút cảm khái nói thêm: “Nhưng mà, nói đi cũng phải nói lại, chín phần mười trong số bọn tà giáo đó thực chất chỉ là một đám đồ ngốc bị tẩy não. Chúng vốn cũng không biết rõ mình đang theo đuổi và tôn thờ thứ gì. Chúng coi những ‘hậu duệ mặt trời’ được gọi là tiên tri và đấng cứu thế, rồi ngưỡng vọng thế giới cổ đại mà những hậu duệ đó mô tả như thiên đường. Nhưng theo ta, hậu duệ mặt trời căn bản chẳng coi những tín đồ cuồng nhiệt đó là dân chúng... Chúng chẳng khác gì những hậu duệ trong biển sâu.”"
+    },
+    {
+      "id": 26,
+      "cn": "太阳子嗣？这是什么意思？而且听上去还有什么深海子嗣？这又是什么玩意儿？！",
+      "vi": "Hậu duệ mặt trời? Ý nghĩa là gì? Hơn nữa, nghe còn có cả hậu duệ biển sâu? Đó lại là thứ gì vậy?!"
+    },
+    {
+      "id": 27,
+      "cn": "邓肯心中一动，一个全新的陌生名词蹦在自己脸上，带来了新的困惑，他不动声色地摆弄着手中的太阳徽记，仿佛随口问道：“太阳子嗣？我倒是没遇上他们。”",
+      "vi": "Duncan trong lòng chấn động, một thuật ngữ hoàn toàn xa lạ vừa nhảy ra trước mặt, mang đến sự bối rối mới. Hắn bình thản nghịch ngợm huy hiệu mặt trời trong tay, như thể hỏi vu vơ: “Hậu duệ mặt trời? Ta chưa từng gặp chúng.”"
+    },
+    {
+      "id": 28,
+      "cn": "“很正常，太阳子嗣可不敢随随便便在文明世界露面，哪怕他们伪装成人类模样，教廷的鬣狗们也分分钟就能从他们的影子里嗅出异端的臭味儿来——说到底，毕竟也是‘子嗣’的一种，作为远古之物的残渣，就该老老实实地待在历史的阴沟里面……唉，所有种类的‘子嗣’里，也就他们能这么搞事情了。”",
+      "vi": "“Chuyện bình thường, hậu duệ mặt trời không dám tùy tiện xuất hiện ở thế giới văn minh. Ngay cả khi chúng ngụy trang thành hình người, những con linh cẩu của Giáo廷 cũng có thể ngửi ra mùi dị giáo từ bóng của chúng trong chớp mắt — nói cho cùng, chúng cũng là một loại ‘hậu duệ’. Là tàn dư của cổ vật, chúng nên ngoan ngoãn ở trong những cống rãnh của lịch sử... Thở dài, trong tất cả các loại ‘hậu duệ’, chỉ có chúng mới dám gây chuyện như vậy.”"
+    },
+    {
+      "id": 29,
+      "cn": "邓肯突然发现了山羊头这时不时就叨逼叨的毛病其实很有好处——虽然它一天一万句话里有九千句都是废话，但只要运气赶上了，它也是可以蹦出有用的情报的！",
+      "vi": "Duncan đột nhiên phát hiện ra thói quen lải nhải của Đầu Dê thực ra rất có lợi — mặc dù trong mười nghìn câu nói mỗi ngày, chín nghìn câu là废话, nhưng nếu may mắn, nó cũng có thể bật ra những thông tin hữu ích!"
+    },
+    {
+      "id": 30,
+      "cn": "碍于还没有完全掌握这个山羊头的底细，邓肯的“打听”也只能旁敲侧击，不敢问的太过露骨，但即便是在这样旁敲侧击的询问中，他也迅速掌握了许多之前在普兰德城邦没能掌握的线索——",
+      "vi": "Do chưa nắm rõ hoàn toàn lai lịch của Đầu Dê, những câu hỏi dò la của Duncan cũng chỉ dám vòng vo, không dám hỏi quá thẳng thắn. Nhưng ngay trong những câu hỏi đầy ẩn ý ấy, anh cũng nhanh chóng nắm bắt được nhiều manh mối mà trước đây tại thành bang Pland không thể nào có được—"
+    },
+    {
+      "id": 31,
+      "cn": "子嗣，这似乎是个相当重要的情报，这个世界存在一些被称作“子嗣”的……生物，而且他们无一例外都不为文明世界所容，而山羊头将他们称作是“远古之物的残渣”；",
+      "vi": "Con cái, đây dường như là một thông tin vô cùng quan trọng. Thế giới này tồn tại một loại sinh vật được gọi là “Con cái”, và tất cả chúng đều không được thế giới văn minh dung nạp. Đầu Dê gọi chúng là “tàn dư của những thứ cổ xưa”;"
+    },
+    {
+      "id": 32,
+      "cn": "那些崇拜“真实太阳神”的教徒虽然数量庞大，但似乎其中绝大部分都只是无足轻重的小卒，都是愚昧盲目又被洗脑的“狂徒”，在他们的“教会”结构中，还有地位比他们更高的、真正的统治阶层……就是被称作“太阳子嗣”的家伙；",
+      "vi": "Những tín đồ sùng bái “Thái Dương Thần Chân Thực” tuy đông đảo, nhưng phần lớn trong số họ chỉ là những quân lính nhỏ bé vô danh, những kẻ ngu muội, mù quáng và bị tẩy não. Trong cấu trúc “giáo hội” của chúng, còn tồn tại một tầng lớp thống trị thực sự có địa vị cao hơn chúng—đó chính là những kẻ được gọi là “Con cái của Mặt Trời”;"
+    },
+    {
+      "id": 33,
+      "cn": "那些太阳子嗣并不经常在文明世界露面，他们似乎另有不为世人所知的隐居之所，并通过遥控的方式影响着世间的太阳神教派，暗中收集祭品、能量；",
+      "vi": "Những Con cái của Mặt Trời này hiếm khi xuất hiện trước công chúng. Chúng dường như có những nơi ẩn náu bí mật mà thế nhân không hay biết, và thông qua việc điều khiển từ xa, chúng thao túng các giáo phái thờ phụng Mặt Trời trên thế gian, âm thầm thu thập tế phẩm và năng lượng;"
+    },
+    {
+      "id": 34,
+      "cn": "最后，也是对目前的邓肯而言最应该关注的一点：",
+      "vi": "Cuối cùng, và cũng là điểm mà Duncan hiện tại cần quan tâm nhất:"
+    },
+    {
+      "id": 35,
+      "cn": "山羊头对那些邪教徒以及站在邪教徒背后的“太阳子嗣”充满鄙夷。",
+      "vi": "Đầu Dê tràn đầy sự khinh miệt đối với những tín đồ tà giáo và những “Con cái của Mặt Trời” đứng sau lưng chúng."
+    },
+    {
+      "id": 36,
+      "cn": "这说明失乡号，或者说“真正的邓肯船长”，和这些被称作“子嗣”的家伙不是一个阵营……甚至应该算作是敌对阵营的。",
+      "vi": "Điều này cho thấy Tàu Mất Tích, hay nói đúng hơn là “Thuyền trưởng Duncan thực sự”, không cùng phe với những kẻ được gọi là “Con cái” này... thậm chí còn có thể coi là phe đối địch."
+    },
+    {
+      "id": 37,
+      "cn": "看样子将自己在这次灵界行走过程中和“太阳邪教徒”打交道的事情告诉山羊头是个正确的决定——否则的话，这些有用的情报还不知道要什么时候才能被自己知晓。",
+      "vi": "Xem ra việc kể cho Đầu Dê nghe về chuyện giao dịch với “tà giáo Mặt Trời” trong chuyến đi Linh Giới vừa rồi là một quyết định đúng đắn—nếu không, những thông tin hữu ích này còn chưa biết khi nào mới được biết đến."
+    },
+    {
+      "id": 38,
+      "cn": "这种过于隐秘的知识可不会写在妮娜的课本中。",
+      "vi": "Những kiến thức bí mật đến mức này sẽ không bao giờ được ghi trong giáo trình của Nina."
+    },
+    {
+      "id": 39,
+      "cn": "邓肯离开了船长室，他拿着那枚太阳护符，若有所思地走在失乡号的甲板上。",
+      "vi": "Duncan rời khỏi phòng thuyền trưởng, tay cầm chiếc bùa hộ mệnh hình mặt trời, bước đi đầy suy tư trên boong Tàu Mất Tích."
+    },
+    {
+      "id": 40,
+      "cn": "子嗣有很多种，而根据山羊头透露的情报——子嗣都是远古之物的残渣，再加上太阳信徒追随的是大湮灭之前的“远古真实太阳”的事实，他有合理的理由怀疑，这些所谓的子嗣极有可能就是大湮灭的产物，其诞生或可追溯到大湮灭发生之前的“秩序纪元”。",
+      "vi": "Có rất nhiều loại Con cái, và dựa vào thông tin mà Đầu Dê tiết lộ—Con cái đều là tàn dư của những thứ cổ xưa, cộng thêm sự thật rằng tín đồ Mặt Trời theo đuổi “Mặt Trời Chân Thực cổ xưa” từ trước thời kỳ Đại Hủy Diệt, anh có lý do chính đáng để nghi ngờ rằng những kẻ được gọi là Con cái này rất có thể là sản phẩm của Đại Hủy Diệt, và nguồn gốc ra đời của chúng có thể truy ngược về “Kỷ Nguyên Trật Tự” trước khi thảm họa xảy ra."
+    },
+    {
+      "id": 41,
+      "cn": "海平面上有“太阳的子嗣”，深海中也有“深海的子嗣”。",
+      "vi": "Trên mặt biển có “Con cái của Mặt Trời”, dưới biển sâu cũng có “Con cái của Biển Sâu”."
+    },
+    {
+      "id": 42,
+      "cn": "邓肯不知不觉走到了船舷旁，他探头看了一眼外面深邃蔚蓝的大海，心中略感好奇。",
+      "vi": "Duncan không biết từ lúc nào đã đi đến bên lan can, anh cúi đầu nhìn xuống vùng biển xanh thẳm bên ngoài, trong lòng dấy lên chút tò mò."
+    },
+    {
+      "id": 43,
+      "cn": "海里……原来不是只有鱼啊？",
+      "vi": "Trong biển... hóa ra không chỉ có cá sao?"
+    }
+  ]
+}
