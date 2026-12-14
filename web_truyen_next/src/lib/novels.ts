@@ -73,6 +73,15 @@ const NOVEL_EXTRA_META: Record<string, ExtraNovelMeta> = {
     accentColor: '#9a3412',
     cover: '/covers/dao-quy-di-tien.jpg',
   },
+  'tham-hai-du-tan': {
+    description:
+      'Chu Minh tỉnh dậy giữa màn sương mù trắng xóa vô tận, hóa thân thành Duncan — thuyền trưởng con tàu ma Tàu Mất Tích (Lost Home) trên vùng biển vô biên đầy dị tượng và thần linh cổ xưa. Bản dịch song ngữ Trung–Việt khớp 1-đối-1 từng đoạn.',
+    genres: ['Khoa Huyễn', 'Cthulhu', 'Hàng Hải', 'Huyền Huyễn'],
+    status: 'Đang cập nhật (Pass 2)',
+    totalExpected: 851,
+    accentColor: '#0f4c5c',
+    cover: '/covers/tham-hai-du-tan.jpg',
+  },
 };
 
 export function toSlug(input: string): string {
@@ -106,7 +115,7 @@ const chapterCache =
 globalForNovels.__chapterCache = chapterCache;
 
 const MAX_CHAPTER_CACHE = 400;
-const INDEX_TTL_MS = process.env.NODE_ENV === 'production' ? 30_000 : 2_000;
+const INDEX_TTL_MS = 30_000;
 
 function readJsonFile<T>(filePath: string): T | null {
   try {
@@ -152,12 +161,22 @@ function discoverNovelDirectories(): Map<string, string> {
           : path.join(base, entry.name, 'web_export');
 
       const manifestPath = path.join(exportDir, 'manifest.json');
-      if (!fs.existsSync(manifestPath)) continue;
+      let stat: fs.Stats;
+      try {
+        stat = fs.statSync(manifestPath);
+      } catch {
+        continue;
+      }
 
-      const manifest = readJsonFile<NovelManifestRaw>(manifestPath);
-      if (!manifest || !manifest.novel || !Array.isArray(manifest.chapters)) continue;
-
-      const slug = manifest.slug ? toSlug(manifest.slug) : toSlug(manifest.novel);
+      const cachedDetail = manifestCache.get(manifestPath);
+      let slug = '';
+      if (cachedDetail && cachedDetail.mtimeMs === stat.mtimeMs) {
+        slug = cachedDetail.data.slug;
+      } else {
+        const manifest = readJsonFile<NovelManifestRaw>(manifestPath);
+        if (!manifest || !manifest.novel || !Array.isArray(manifest.chapters)) continue;
+        slug = manifest.slug ? toSlug(manifest.slug) : toSlug(manifest.novel);
+      }
       if (!slug) continue;
 
       // Priority: first discovered wins (data/novels overrides parent if synced)
@@ -291,13 +310,29 @@ export function getChapterData(slug: string, chapterId: number): ChapterData | n
   const data = readJsonFile<ChapterData>(targetPath);
   if (!data || !Array.isArray(data.paragraphs)) return null;
 
+  let paragraphs = data.paragraphs.filter(
+    (p) => (p.cn && p.cn.trim().length > 0) || (p.vi && p.vi.trim().length > 0)
+  );
+  if (paragraphs.length > 0) {
+    const first = paragraphs[0];
+    const tCn = (data.title_cn || '').trim();
+    const tVi = (data.title_vi || '').trim();
+    if (
+      (tCn && first.cn.trim() === tCn) ||
+      (tVi && first.vi.trim() === tVi)
+    ) {
+      paragraphs = paragraphs.slice(1);
+    }
+  }
+  const normalizedData: ChapterData = { ...data, paragraphs };
+
   if (chapterCache.size >= MAX_CHAPTER_CACHE) {
     const oldestKey = chapterCache.keys().next().value;
     if (oldestKey) chapterCache.delete(oldestKey);
   }
 
-  chapterCache.set(targetPath, { mtimeMs: stat.mtimeMs, data });
-  return data;
+  chapterCache.set(targetPath, { mtimeMs: stat.mtimeMs, data: normalizedData });
+  return normalizedData;
 }
 
 export function getAdjacentChapters(

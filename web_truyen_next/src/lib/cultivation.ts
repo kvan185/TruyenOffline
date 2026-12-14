@@ -1,210 +1,406 @@
+export type AptitudeTier = 'dinh' | 'binh' | 'at' | 'giap';
+
+export interface AptitudeConfig {
+  tier: AptitudeTier;
+  label: string;
+  dropRatePct: number;
+  multiplier: number; // Đinh = 1.0x mặc định, cao hơn cần ít chương hơn
+  expPerChapter: number; // 100 = 1 chương chuẩn Đinh Đẳng
+}
+
+export const BASE_CHAPTER_EXP = 100;
+export const BOTTLENECK_CHAPTERS = 100;
+export const BOTTLENECK_EXP = BOTTLENECK_CHAPTERS * BASE_CHAPTER_EXP;
+
+export const APTITUDE_MAP: Record<AptitudeTier, AptitudeConfig> = {
+  dinh: { tier: 'dinh', label: 'Đinh Đẳng', dropRatePct: 70, multiplier: 1.0, expPerChapter: 100 },
+  binh: { tier: 'binh', label: 'Bính Đẳng', dropRatePct: 20, multiplier: 1.25, expPerChapter: 125 },
+  at: { tier: 'at', label: 'Ất Đẳng', dropRatePct: 8, multiplier: 1.67, expPerChapter: 167 },
+  giap: { tier: 'giap', label: 'Giáp Đẳng', dropRatePct: 2, multiplier: 2.5, expPerChapter: 250 },
+};
+
+export interface TinDaoStageDef {
+  name: string;
+  chapters: number;
+}
+
+export interface TinDaoRankDef {
+  rank: number; // 1..9
+  rankName: string;
+  essenceName: string;
+  color: string;
+  chaptersRequired: number;
+  stages: TinDaoStageDef[];
+  unlockPercent: number;
+  skipBottleneckPaidVnd: number;
+}
+
+export const TIN_DAO_RANKS: TinDaoRankDef[] = [
+  {
+    rank: 1,
+    rankName: 'Nhất chuyển',
+    essenceName: 'Thanh đồng chân nguyên',
+    color: '#0f766e',
+    chaptersRequired: 80,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 10 },
+      { name: 'Trung kỳ', chapters: 20 },
+      { name: 'Hậu kỳ', chapters: 50 },
+    ],
+    unlockPercent: 5,
+    skipBottleneckPaidVnd: 29_000,
+  },
+  {
+    rank: 2,
+    rankName: 'Nhị chuyển',
+    essenceName: 'Xích thiết chân nguyên',
+    color: '#b91c1c',
+    chaptersRequired: 450,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 100 },
+      { name: 'Trung kỳ', chapters: 150 },
+      { name: 'Hậu kỳ', chapters: 200 },
+    ],
+    unlockPercent: 10,
+    skipBottleneckPaidVnd: 79_000,
+  },
+  {
+    rank: 3,
+    rankName: 'Tam chuyển',
+    essenceName: 'Bạch ngân chân nguyên',
+    color: '#475569',
+    chaptersRequired: 1200,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 300 },
+      { name: 'Trung kỳ', chapters: 400 },
+      { name: 'Hậu kỳ', chapters: 500 },
+    ],
+    unlockPercent: 20,
+    skipBottleneckPaidVnd: 199_000,
+  },
+  {
+    rank: 4,
+    rankName: 'Tứ chuyển',
+    essenceName: 'Hoàng kim chân nguyên',
+    color: '#b45309',
+    chaptersRequired: 2700,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 700 },
+      { name: 'Trung kỳ', chapters: 900 },
+      { name: 'Hậu kỳ', chapters: 1100 },
+    ],
+    unlockPercent: 35,
+    skipBottleneckPaidVnd: 500_000,
+  },
+  {
+    rank: 5,
+    rankName: 'Ngũ chuyển',
+    essenceName: 'Tử tinh chân nguyên',
+    color: '#7e22ce',
+    chaptersRequired: 5500,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 1500 },
+      { name: 'Trung kỳ', chapters: 1800 },
+      { name: 'Hậu kỳ', chapters: 2200 },
+    ],
+    unlockPercent: 50,
+    skipBottleneckPaidVnd: 1_000_000,
+  },
+  {
+    rank: 6,
+    rankName: 'Lục chuyển · Cổ Tiên',
+    essenceName: 'Thanh đề tiên nguyên',
+    color: '#0369a1',
+    chaptersRequired: 10500,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 3000 },
+      { name: 'Trung kỳ', chapters: 3500 },
+      { name: 'Hậu kỳ', chapters: 4000 },
+    ],
+    unlockPercent: 65,
+    skipBottleneckPaidVnd: 2_000_000,
+  },
+  {
+    rank: 7,
+    rankName: 'Thất chuyển · Cổ Tiên',
+    essenceName: 'Hồng táo tiên nguyên',
+    color: '#0284c7',
+    chaptersRequired: 18000,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 5000 },
+      { name: 'Trung kỳ', chapters: 6000 },
+      { name: 'Hậu kỳ', chapters: 7000 },
+    ],
+    unlockPercent: 80,
+    skipBottleneckPaidVnd: 5_000_000,
+  },
+  {
+    rank: 8,
+    rankName: 'Bát chuyển · Cổ Tiên',
+    essenceName: 'Bạch lệ tiên nguyên',
+    color: '#be123c',
+    chaptersRequired: 30500,
+    stages: [
+      { name: 'Sơ kỳ', chapters: 8500 },
+      { name: 'Trung kỳ', chapters: 10000 },
+      { name: 'Hậu kỳ', chapters: 12000 },
+    ],
+    unlockPercent: 90,
+    skipBottleneckPaidVnd: 10_000_000,
+  },
+  {
+    rank: 9,
+    rankName: 'Cửu chuyển · Cổ Tôn',
+    essenceName: 'Hoàng hạnh tiên nguyên',
+    color: '#9a3412',
+    chaptersRequired: 0,
+    stages: [{ name: 'Viên mãn', chapters: 0 }],
+    unlockPercent: 100,
+    skipBottleneckPaidVnd: Infinity,
+  },
+];
+
+export interface CultivationOptions {
+  aptitude?: AptitudeTier;
+}
+
+export interface UnlockChoices {
+  paidOptionLabel: string;
+  freeOptionLabel: string;
+}
+
 export interface CultivationInfo {
-  rank: number; // 1..9 (Nhất chuyển .. Cửu chuyển)
-  rankName: string; // e.g. "Nhất chuyển"
-  stageName: string; // e.g. "Sơ giai", "Trung giai", "Cao giai", "Đỉnh phong"
-  fullTitle: string; // e.g. "Nhất chuyển Đỉnh phong"
-  essenceName: string; // Thanh đồng, Xích thiết, Bạch ngân, Hoàng kim, Tử tinh...
+  rank: number;
+  rankName: string;
+  stageName: string;
+  fullTitle: string;
+  essenceName: string;
   color: string;
   exp: number;
+  chaptersEquivalent: number;
+  aptitude: AptitudeTier;
+  aptitudeLabel: string;
+  aptitudeMultiplier: number;
+  gainPerChapterLabel: string;
+  unlockPercent: number;
   totalPaid: number;
   nextStageExp: number | null;
   progressPct: number;
-  blockedByPaywall: boolean; // True ONLY when the Chân nguyên bar is 100% full and needs top-up
+  isAtBottleneck: boolean;
+  bottleneckProgressPct: number;
+  blockedByPaywall: boolean;
   nextBreakthroughRank: number | null;
   nextBreakthroughLabel: string;
   nextUnlockHint: string;
+  breakthroughChoices: UnlockChoices | null;
 }
 
-const RANK_NAMES = [
-  '',
-  'Nhất chuyển',
-  'Nhị chuyển',
-  'Tam chuyển',
-  'Tứ chuyển',
-  'Ngũ chuyển',
-  'Lục chuyển · Cổ Tiên',
-  'Thất chuyển · Cổ Tiên',
-  'Bát chuyển · Cổ Tiên',
-  'Cửu chuyển · Cổ Tôn',
-];
+export function getAptitudeConfig(tier?: AptitudeTier): AptitudeConfig {
+  if (tier && APTITUDE_MAP[tier]) return APTITUDE_MAP[tier];
+  return APTITUDE_MAP.dinh;
+}
 
-const ESSENCE_NAMES = [
-  '',
-  'Thanh đồng chân nguyên',
-  'Xích thiết chân nguyên',
-  'Bạch ngân chân nguyên',
-  'Hoàng kim chân nguyên',
-  'Tử tinh chân nguyên',
-  'Thanh đề tiên nguyên',
-  'Hồng táo tiên nguyên',
-  'Bạch lệ tiên nguyên',
-  'Hoàng hạnh tiên nguyên',
-];
+export function rollAptitude(randomValue = Math.random()): AptitudeTier {
+  const r = randomValue * 100;
+  if (r < 2) return 'giap';
+  if (r < 10) return 'at';
+  if (r < 30) return 'binh';
+  return 'dinh';
+}
 
-const RANK_COLORS = [
-  '#64748b',
-  '#0f766e', // 1: Thanh đồng
-  '#b91c1c', // 2: Xích thiết
-  '#475569', // 3: Bạch ngân
-  '#b45309', // 4: Hoàng kim
-  '#7e22ce', // 5: Tử tinh
-  '#0369a1', // 6+: Tiên nguyên
-  '#0369a1',
-  '#be123c',
-  '#9a3412',
-];
+export function calculateChapterExpGain(aptitude: AptitudeTier = 'dinh'): number {
+  return getAptitudeConfig(aptitude).expPerChapter;
+}
 
-/**
- * Compute Cổ Chân Nhân realm from cultivation EXP, VIP status, and total paid (VND).
- * - Free users progress from Nhất chuyển Sơ giai -> Đỉnh phong.
- * - Breakthrough prompt (Nhị chuyển / Tam chuyển / Tứ chuyển) ONLY appears when the Chân nguyên bar is 100% full.
- */
 export function getCultivationInfo(
   rawExp: number,
   isVip: boolean,
-  rawTotalPaid: number
+  rawTotalPaid: number,
+  options: CultivationOptions = {}
 ): CultivationInfo {
   const exp = Math.max(0, Math.floor(rawExp || 0));
   const totalPaid = Math.max(0, Math.floor(rawTotalPaid || 0));
-  const hasPaid = isVip || totalPaid >= 29000;
+  const apt = getAptitudeConfig(options.aptitude);
 
-  let maxUnlockedRank = 1;
-  if (hasPaid) maxUnlockedRank = 2;
-  if (totalPaid >= 79000) maxUnlockedRank = 3;
-  if (totalPaid >= 199000) maxUnlockedRank = 4;
-  if (totalPaid >= 500000) maxUnlockedRank = 5;
-  if (totalPaid >= 1000000) maxUnlockedRank = 6;
-
-  let rank = 1;
-  if (hasPaid && exp >= 150) rank = 2;
-  if (hasPaid && maxUnlockedRank >= 2 && totalPaid >= 29000) rank = 2;
-  if (maxUnlockedRank >= 3 && exp >= 390) rank = 3;
-  if (maxUnlockedRank >= 3 && totalPaid >= 79000 && rank < 3) rank = 3;
-  if (maxUnlockedRank >= 4 && totalPaid >= 199000) rank = 4;
-  if (maxUnlockedRank >= 5 && exp >= 1500) rank = 5;
-  if (maxUnlockedRank >= 6 && exp >= 3500) rank = 6;
-
-  let stageName = 'Sơ giai';
-  let nextStageExp: number | null = null;
+  let remainingExp = exp;
+  let currentRankDef = TIN_DAO_RANKS[0];
+  let stageName = '';
   let progressPct = 0;
-  let blockedByPaywall = false;
+  let nextStageExp: number | null = null;
+  let isAtBottleneck = false;
+  let bottleneckProgressPct = 0;
+  let gainPerChapterLabel = `+1/${TIN_DAO_RANKS[0].chaptersRequired}`;
+  let nextUnlockHint = '';
+  let breakthroughChoices: UnlockChoices | null = null;
   let nextBreakthroughRank: number | null = null;
   let nextBreakthroughLabel = '';
-  let nextUnlockHint = '';
 
-  if (rank === 1) {
-    if (exp < 30) {
-      stageName = 'Sơ giai';
-      nextStageExp = 30;
-      progressPct = Math.round((exp / 30) * 100);
-      nextUnlockHint = `Cần thêm ${30 - exp} Tu vi để lên Nhất chuyển Trung giai.`;
-    } else if (exp < 80) {
-      stageName = 'Trung giai';
-      nextStageExp = 80;
-      progressPct = Math.round(((exp - 30) / 50) * 100);
-      nextUnlockHint = `Cần thêm ${80 - exp} Tu vi để lên Nhất chuyển Cao giai.`;
-    } else if (exp < 150) {
-      stageName = 'Cao giai';
-      nextStageExp = 150;
-      progressPct = Math.round(((exp - 80) / 70) * 100);
-      nextUnlockHint = `Cần thêm ${150 - exp} Tu vi để đạt Nhất chuyển Đỉnh phong.`;
-    } else {
-      stageName = 'Đỉnh phong';
-      nextStageExp = 150;
+  for (let i = 0; i < TIN_DAO_RANKS.length; i++) {
+    const rankDef = TIN_DAO_RANKS[i];
+    currentRankDef = rankDef;
+
+    if (rankDef.rank === 9) {
       progressPct = 100;
-      if (!hasPaid) {
-        blockedByPaywall = true;
-        nextBreakthroughRank = 2;
-        nextBreakthroughLabel = 'Nạp tiền lên Nhị chuyển →';
-        nextUnlockHint = 'Cây chân nguyên đã đầy — Nạp tiền để đột phá Nhị chuyển!';
-      } else {
-        nextUnlockHint = 'Đủ điều kiện đột phá Nhị chuyển.';
-      }
-    }
-  } else if (rank === 2) {
-    const base = 150;
-    const rel = Math.max(0, exp - base);
-    if (rel < 60) {
-      stageName = 'Sơ giai';
-      nextStageExp = base + 60;
-      progressPct = Math.round((rel / 60) * 100);
-      nextUnlockHint = `Cần thêm ${60 - rel} Tu vi để lên Nhị chuyển Trung giai.`;
-    } else if (rel < 140) {
-      stageName = 'Trung giai';
-      nextStageExp = base + 140;
-      progressPct = Math.round(((rel - 60) / 80) * 100);
-      nextUnlockHint = `Cần thêm ${140 - rel} Tu vi để lên Nhị chuyển Cao giai.`;
-    } else if (rel < 240) {
-      stageName = 'Cao giai';
-      nextStageExp = base + 240;
-      progressPct = Math.round(((rel - 140) / 100) * 100);
-      nextUnlockHint = `Cần thêm ${240 - rel} Tu vi để đạt Nhị chuyển Đỉnh phong.`;
-    } else {
-      stageName = 'Đỉnh phong';
       nextStageExp = null;
-      progressPct = 100;
-      if (maxUnlockedRank < 3) {
-        blockedByPaywall = true;
-        nextBreakthroughRank = 3;
-        nextBreakthroughLabel = 'Nạp tiền lên Tam chuyển →';
-        nextUnlockHint = 'Cây chân nguyên đã đầy — Nạp tiền để đột phá Tam chuyển!';
-      } else {
-        nextUnlockHint = 'Đang chuyển hóa sang Bạch ngân chân nguyên (Tam chuyển).';
-      }
+      gainPerChapterLabel = 'Viên mãn';
+      nextUnlockHint = 'Cửu chuyển · Cổ Tôn — Đọc 100% toàn bộ mọi truyện.';
+      break;
     }
-  } else if (rank === 3) {
-    const base = 390;
-    const rel = Math.max(0, exp - base);
-    if (rel < 120) {
-      stageName = 'Sơ giai';
-      nextStageExp = base + 120;
-      progressPct = Math.round((rel / 120) * 100);
-      nextUnlockHint = `Cần thêm ${120 - rel} Tu vi để lên Tam chuyển Trung giai.`;
-    } else if (rel < 260) {
-      stageName = 'Trung giai';
-      nextStageExp = base + 260;
-      progressPct = Math.round(((rel - 120) / 140) * 100);
-      nextUnlockHint = `Cần thêm ${260 - rel} Tu vi để lên Tam chuyển Cao giai.`;
-    } else if (rel < 450) {
-      stageName = 'Cao giai';
-      nextStageExp = base + 450;
-      progressPct = Math.round(((rel - 260) / 190) * 100);
-      nextUnlockHint = `Cần thêm ${450 - rel} Tu vi để đạt Tam chuyển Đỉnh phong.`;
-    } else {
+
+    const rankExpNeeded = rankDef.chaptersRequired * BASE_CHAPTER_EXP;
+    if (remainingExp < rankExpNeeded) {
+      let stageAcc = 0;
+      let activeStage = rankDef.stages[0] || { name: 'Sơ kỳ', chapters: rankDef.chaptersRequired };
+      for (const st of rankDef.stages) {
+        const stExp = st.chapters * BASE_CHAPTER_EXP;
+        if (remainingExp < stageAcc + stExp) {
+          activeStage = st;
+          break;
+        }
+        stageAcc += stExp;
+      }
+      const stageRelExp = remainingExp - stageAcc;
+      const stageTotalExp = Math.max(BASE_CHAPTER_EXP, activeStage.chapters * BASE_CHAPTER_EXP);
+      stageName = activeStage.name;
+      progressPct = Math.min(99, Math.round((stageRelExp / stageTotalExp) * 100));
+      const expLeft = stageTotalExp - stageRelExp;
+      const chapsLeft = Math.ceil(expLeft / apt.expPerChapter);
+      nextStageExp = exp + expLeft;
+      gainPerChapterLabel = `+1/${activeStage.chapters}`;
+      nextUnlockHint = `${rankDef.rankName} ${stageName} (${gainPerChapterLabel}/chương) • Đọc thêm ~${chapsLeft} chương để đột phá • Mở khóa ${rankDef.unlockPercent}% truyện.`;
+      break;
+    }
+
+    remainingExp -= rankExpNeeded;
+
+    const nextRank = TIN_DAO_RANKS[i + 1];
+    const canSkipWithPaid =
+      totalPaid >= rankDef.skipBottleneckPaidVnd || (rankDef.rank === 1 && isVip);
+
+    if (canSkipWithPaid) {
+      continue;
+    }
+
+    if (remainingExp < BOTTLENECK_EXP) {
       stageName = 'Đỉnh phong';
-      nextStageExp = null;
+      isAtBottleneck = true;
       progressPct = 100;
-      if (maxUnlockedRank < 4) {
-        blockedByPaywall = true;
-        nextBreakthroughRank = 4;
-        nextBreakthroughLabel = 'Nạp tiền lên Tứ chuyển →';
-        nextUnlockHint = 'Cây chân nguyên đã đầy — Nạp tiền để đột phá Tứ chuyển!';
-      } else {
-        nextUnlockHint = 'Đang chuyển hóa sang Hoàng kim chân nguyên (Tứ chuyển).';
-      }
+      bottleneckProgressPct = Math.round((remainingExp / BOTTLENECK_EXP) * 100);
+      const expLeft = BOTTLENECK_EXP - remainingExp;
+      const chapsLeft = Math.ceil(expLeft / apt.expPerChapter);
+      nextStageExp = exp + expLeft;
+      gainPerChapterLabel = `+1/${BOTTLENECK_CHAPTERS} (Bình cảnh)`;
+      nextBreakthroughRank = nextRank.rank;
+      nextBreakthroughLabel = `Nạp tiền lên ${nextRank.rankName} →`;
+      nextUnlockHint = `Bình cảnh ${rankDef.rankName}: đọc chay thêm ${chapsLeft} chương hoặc nạp tiền để lên ${nextRank.rankName} (mở ${nextRank.unlockPercent}%).`;
+      breakthroughChoices = {
+        paidOptionLabel: `Nạp tiền (${rankDef.skipBottleneckPaidVnd.toLocaleString('vi-VN')}đ) lên ${nextRank.rankName} ngay`,
+        freeOptionLabel: `Đọc chay thêm ${chapsLeft} chương để đột phá lên ${nextRank.rankName}`,
+      };
+      break;
     }
-  } else {
-    stageName =
-      exp >= 2500 ? 'Đỉnh phong' : exp >= 1500 ? 'Cao giai' : exp >= 800 ? 'Trung giai' : 'Sơ giai';
-    progressPct = Math.min(100, Math.round((exp / 2500) * 100));
-    nextUnlockHint = 'Đạo hữu đã đạt cảnh giới cao cấp trong Cổ Giới!';
+
+    remainingExp -= BOTTLENECK_EXP;
   }
 
-  const rankName = RANK_NAMES[rank] || `Chuyển ${rank}`;
   return {
-    rank,
-    rankName,
+    rank: currentRankDef.rank,
+    rankName: currentRankDef.rankName,
     stageName,
-    fullTitle: `${rankName} ${stageName}`,
-    essenceName: ESSENCE_NAMES[rank] || 'Chân nguyên',
-    color: RANK_COLORS[rank] || '#0f766e',
+    fullTitle: stageName ? `${currentRankDef.rankName} · ${stageName}` : currentRankDef.rankName,
+    essenceName: currentRankDef.essenceName,
+    color: currentRankDef.color,
     exp,
+    chaptersEquivalent: Math.floor(exp / BASE_CHAPTER_EXP),
+    aptitude: apt.tier,
+    aptitudeLabel: apt.label,
+    aptitudeMultiplier: apt.multiplier,
+    gainPerChapterLabel,
+    unlockPercent: currentRankDef.unlockPercent,
     totalPaid,
     nextStageExp,
     progressPct: Math.max(0, Math.min(100, progressPct)),
-    blockedByPaywall,
+    isAtBottleneck,
+    bottleneckProgressPct,
+    blockedByPaywall: isAtBottleneck,
     nextBreakthroughRank,
     nextBreakthroughLabel,
     nextUnlockHint,
+    breakthroughChoices,
+  };
+}
+
+export interface ChapterAccessResult {
+  allowed: boolean;
+  maxAllowedChapter: number;
+  unlockPercent: number;
+  choices: UnlockChoices | null;
+}
+
+export function computeChapterLimitForPercent(
+  totalChapters: number,
+  unlockPercent: number
+): number {
+  const safeTotal = Math.max(1, totalChapters);
+  if (unlockPercent >= 100) return safeTotal;
+  const rawAllowed = (safeTotal * unlockPercent) / 100;
+  return rawAllowed >= 10
+    ? Math.floor(rawAllowed / 10) * 10
+    : Math.max(1, Math.floor(rawAllowed));
+}
+
+export function computeNovelRankLimits(totalChapters: number): Record<number, number> {
+  const limits: Record<number, number> = {};
+  for (const r of TIN_DAO_RANKS) {
+    limits[r.rank] = computeChapterLimitForPercent(totalChapters, r.unlockPercent);
+  }
+  return limits;
+}
+
+export function evaluateChapterAccess(
+  chapterIndex: number,
+  totalChapters: number,
+  cultivation: CultivationInfo,
+  rankLimits?: Record<number, number>
+): ChapterAccessResult {
+  const safeTotal = Math.max(1, totalChapters);
+  const safeIndex = Math.max(1, chapterIndex);
+
+  if (cultivation.rank >= 9 || cultivation.unlockPercent >= 100) {
+    return {
+      allowed: true,
+      maxAllowedChapter: safeTotal,
+      unlockPercent: 100,
+      choices: null,
+    };
+  }
+
+  const savedLimit = rankLimits?.[cultivation.rank];
+  const maxAllowedChapter =
+    typeof savedLimit === 'number' && savedLimit > 0
+      ? Math.min(safeTotal, savedLimit)
+      : computeChapterLimitForPercent(safeTotal, cultivation.unlockPercent);
+
+  if (safeIndex <= maxAllowedChapter) {
+    return {
+      allowed: true,
+      maxAllowedChapter,
+      unlockPercent: cultivation.unlockPercent,
+      choices: null,
+    };
+  }
+
+  return {
+    allowed: false,
+    maxAllowedChapter,
+    unlockPercent: cultivation.unlockPercent,
+    choices:
+      cultivation.isAtBottleneck && cultivation.breakthroughChoices
+        ? cultivation.breakthroughChoices
+        : {
+            paidOptionLabel: 'Nạp tiền để đột phá lên chuyển cao hơn, mở khóa thêm % truyện dài',
+            freeOptionLabel:
+              'Cày tu vi bằng cách đọc thêm chương ở các truyện khác để đột phá chuyển mới',
+          },
   };
 }

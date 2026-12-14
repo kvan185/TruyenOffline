@@ -29,7 +29,7 @@ export default function SiteFooter() {
         <div className="footer-note-col">
           <span className="footer-col-title">Trải nghiệm đọc</span>
           <p>
-            Hỗ trợ 3 chế độ (Full Việt • Full Trung • Đan xen), tra từ Hán–Việt nhanh và đọc TTS song ngữ
+            Hỗ trợ 3 chế độ (Full Việt • Full Trung • Song Ngữ), tra từ Hán–Việt nhanh và đọc TTS song ngữ
             trên cả máy tính lẫn điện thoại.
           </p>
         </div>

@@ -20,7 +20,10 @@ export async function GET(request: NextRequest) {
     { success: true, ...result },
     {
       headers: {
-        'Cache-Control': 'public, max-age=86400, stale-while-revalidate=604800',
+        'Cache-Control':
+          process.env.NODE_ENV === 'production'
+            ? 'public, max-age=86400, stale-while-revalidate=604800'
+            : 'no-store',
       },
     }
   );

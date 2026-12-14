@@ -25,7 +25,11 @@ export function getCachedUser(): ReaderUser | null {
   }
 }
 
+let inflightMe: Promise<ReaderUser | null> | null = null;
+let lastMeFetchedAt = 0;
+
 function setCachedUser(user: ReaderUser | null) {
+  lastMeFetchedAt = Date.now();
   if (typeof window === 'undefined') return;
   try {
     if (user) {
@@ -61,24 +65,33 @@ export function setRememberedIdentifier(identifier: string, remember: boolean): 
   }
 }
 
-export async function fetchCurrentUser(): Promise<ReaderUser | null> {
-  try {
-    const res = await fetch('/api/auth/me', { cache: 'no-store' });
-    if (!res.ok) return getCachedUser();
-    const data = (await res.json()) as {
-      ok?: boolean;
-      user?: ReaderUser | null;
-      progress?: Record<string, ReadingProgressItem>;
-    };
-    const user = data.user || null;
-    setCachedUser(user);
-    if (user && data.progress) {
-      mergeServerProgress(data.progress);
-    }
-    return user;
-  } catch {
+export async function fetchCurrentUser(force = false): Promise<ReaderUser | null> {
+  if (!force && Date.now() - lastMeFetchedAt < 60_000) {
     return getCachedUser();
   }
+  if (inflightMe) return inflightMe;
+  inflightMe = (async () => {
+    try {
+      const res = await fetch('/api/auth/me', { cache: 'no-store' });
+      if (!res.ok) return getCachedUser();
+      const data = (await res.json()) as {
+        ok?: boolean;
+        user?: ReaderUser | null;
+        progress?: Record<string, ReadingProgressItem>;
+      };
+      const user = data.user || null;
+      setCachedUser(user);
+      if (user && data.progress) {
+        mergeServerProgress(data.progress);
+      }
+      return user;
+    } catch {
+      return getCachedUser();
+    } finally {
+      inflightMe = null;
+    }
+  })();
+  return inflightMe;
 }
 
 export async function registerAccount(

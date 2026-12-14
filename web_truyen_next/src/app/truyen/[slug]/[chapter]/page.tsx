@@ -1,29 +1,28 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { cookies, headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import {
   getAdjacentChapters,
-  getAllNovels,
   getChapterData,
   getNovelBySlug,
   parseChapterParam,
 } from '@/lib/novels';
+import {
+  checkChapterRateLimit,
+  getClientIpFromHeaders,
+  isScraperUserAgent,
+} from '@/lib/antiScrape';
+import {
+  SESSION_COOKIE_NAME,
+  findUserById,
+  getOrSyncNovelRankLimits,
+  verifySessionToken,
+} from '@/lib/authStore';
+import { evaluateChapterAccess, getCultivationInfo } from '@/lib/cultivation';
 import ChapterReaderClient from '@/components/ChapterReaderClient';
 
-export const revalidate = 3600;
-
-export function generateStaticParams() {
-  const params: { slug: string; chapter: string }[] = [];
-  for (const novel of getAllNovels()) {
-    const detail = getNovelBySlug(novel.slug);
-    if (!detail) continue;
-    // Pre-generate static HTML for chapters (first 200 at build time; remaining rendered via ISR on demand)
-    for (const ch of detail.chapters.slice(0, 200)) {
-      params.push({ slug: novel.slug, chapter: String(ch.id) });
-    }
-  }
-  return params;
-}
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({
   params,
@@ -50,6 +49,28 @@ export default async function ChapterPage({
   params: Promise<{ slug: string; chapter: string }>;
 }) {
   const { slug, chapter: rawChapter } = await params;
+  const reqHeaders = await headers();
+  const ua = reqHeaders.get('user-agent');
+  if (isScraperUserAgent(ua, true)) {
+    return (
+      <main className="shell" style={{ padding: '48px 16px', textAlign: 'center' }}>
+        <h1>Truy cập bị giới hạn</h1>
+        <p>Hệ thống phát hiện trình duyệt tự động hoặc công cụ cào dữ liệu.</p>
+      </main>
+    );
+  }
+
+  const ip = getClientIpFromHeaders(reqHeaders);
+  const rate = checkChapterRateLimit(ip, 45, 300);
+  if (!rate.allowed) {
+    return (
+      <main className="shell" style={{ padding: '48px 16px', textAlign: 'center' }}>
+        <h1>Đọc quá nhanh</h1>
+        <p>Đạo hữu thao tác quá nhanh, vui lòng nghỉ ngơi một lát rồi tải lại trang.</p>
+      </main>
+    );
+  }
+
   const novel = getNovelBySlug(slug);
   const chapId = parseChapterParam(rawChapter);
 
@@ -58,7 +79,30 @@ export default async function ChapterPage({
   const chapter = getChapterData(slug, chapId);
   if (!chapter) notFound();
 
+  const cookieStore = await cookies();
+  const token = cookieStore.get(SESSION_COOKIE_NAME)?.value;
+  const userId = verifySessionToken(token);
+  const user = userId ? await findUserById(userId) : null;
+
+  const cultivation = getCultivationInfo(
+    user?.cultivationExp || 0,
+    Boolean(user?.isVip),
+    user?.totalPaid || 0,
+    { aptitude: user?.aptitude }
+  );
+
+  const rankLimits = await getOrSyncNovelRankLimits(novel.slug, novel.chapterCount);
+  const idx = novel.chapters.findIndex((c) => c.id === chapId);
+  const chapterIndex = idx >= 0 ? idx + 1 : chapId;
+  const access = evaluateChapterAccess(
+    chapterIndex,
+    novel.chapterCount,
+    cultivation,
+    rankLimits
+  );
+
   const { prev, next } = getAdjacentChapters(novel.chapters, chapId);
+  const safeChapter = access.allowed ? chapter : { ...chapter, paragraphs: [] };
 
   return (
     <ChapterReaderClient
@@ -66,11 +110,12 @@ export default async function ChapterPage({
       novelTitle={novel.novel}
       novelOriginal={novel.original}
       novelAuthor={novel.author}
-      chapter={chapter}
+      chapter={safeChapter}
       prevChapter={prev}
       nextChapter={next}
       totalChapters={novel.chapterCount}
-      chapterList={novel.chapters}
+      lockedAccess={access.allowed ? null : access}
+      lockedRealmTitle={cultivation.fullTitle}
     />
   );
 }

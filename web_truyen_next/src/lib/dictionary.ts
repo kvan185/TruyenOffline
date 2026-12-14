@@ -130,9 +130,17 @@ function loadDictionary(): LoadedDictionary {
   }
 
   const loaded: LoadedDictionary = { words, chars, maxWordLen };
+  // Fix known upstream Sino-Vietnamese typos in raw char tables
+  if (chars.get('年') === 'nên') {
+    chars.set('年', 'niên');
+  }
   globalForDict.__hanVietDict = loaded;
   return loaded;
 }
+
+const CHAR_HANVIET_OVERRIDES: Record<string, string> = {
+  '年': 'niên',
+};
 
 function buildCharBreakdown(segment: string, dict: LoadedDictionary): CharBreakdown[] {
   return Array.from(segment)
@@ -141,7 +149,7 @@ function buildCharBreakdown(segment: string, dict: LoadedDictionary): CharBreakd
       const singleWord = dict.words.get(ch);
       return {
         char: ch,
-        hanviet: singleWord?.hanviet || dict.chars.get(ch) || '—',
+        hanviet: CHAR_HANVIET_OVERRIDES[ch] || singleWord?.hanviet || dict.chars.get(ch) || '—',
         pinyin: singleWord?.pinyin || undefined,
         meaning: singleWord?.meaning || undefined,
       };

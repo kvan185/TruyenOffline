@@ -161,7 +161,7 @@ export default function SiteHeader({ novels }: SiteHeaderProps) {
               aria-haspopup="menu"
               onClick={() => setNovelMenuOpen((v) => !v)}
             >
-              Đổi truyện <span className="caret-sm">▾</span>
+              Chọn truyện <span className="caret-sm">▾</span>
             </button>
 
             {novelMenuOpen && (

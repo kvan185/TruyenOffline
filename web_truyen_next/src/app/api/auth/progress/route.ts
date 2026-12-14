@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import {
   SESSION_COOKIE_NAME,
+  recordChapterReadAndGrantExp,
   upsertUserProgress,
   verifySessionToken,
 } from '@/lib/authStore';
@@ -26,16 +27,24 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ ok: false, error: 'Thiếu dữ liệu tiến độ.' }, { status: 400 });
     }
 
+    const chapterId = Number(body.chapterId);
     await upsertUserProgress(userId, {
       slug: body.slug,
       novelTitle: body.novelTitle,
       originalTitle: body.originalTitle,
-      chapterId: Number(body.chapterId),
+      chapterId,
       chapterTitle: body.chapterTitle,
       scrollPct: Number(body.scrollPct) || 0,
     });
 
-    return NextResponse.json({ ok: true });
+    const expRes = await recordChapterReadAndGrantExp(userId, body.slug, chapterId);
+
+    return NextResponse.json({
+      ok: true,
+      expGranted: expRes.granted,
+      expAdded: expRes.expAdded,
+      cultivationExp: expRes.cultivationExp,
+    });
   } catch {
     return NextResponse.json({ ok: false, error: 'Yêu cầu không hợp lệ.' }, { status: 400 });
   }

@@ -24,7 +24,7 @@ export default function HomePage() {
           <span className="hero-pill">
             <strong>{totalChapters.toLocaleString()}</strong> chương
           </span>
-          <span className="hero-pill">Full Việt • Full Trung • Đan xen</span>
+          <span className="hero-pill">Full Việt • Full Trung • Song Ngữ</span>
         </div>
       </section>
 

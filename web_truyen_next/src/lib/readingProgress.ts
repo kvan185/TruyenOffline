@@ -158,3 +158,107 @@ export function saveNovelProgress(item: Omit<ReadingProgressItem, 'updatedAt'>):
     // ignore storage quota errors
   }
 }
+
+export interface SyncPayload {
+  v: 1;
+  exportedAt: number;
+  label?: string;
+  settings: ReaderSettings;
+  progress: Record<string, ReadingProgressItem>;
+}
+
+function encodeBase64Utf8(text: string): string {
+  const bytes = new TextEncoder().encode(text);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 1) {
+    bin += String.fromCharCode(bytes[i]);
+  }
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function decodeBase64Utf8(b64Url: string): string {
+  const b64 = b64Url.replace(/-/g, '+').replace(/_/g, '/');
+  const pad = b64.length % 4 === 0 ? '' : '='.repeat(4 - (b64.length % 4));
+  const bin = atob(b64 + pad);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i += 1) {
+    bytes[i] = bin.charCodeAt(i);
+  }
+  return new TextDecoder().decode(bytes);
+}
+
+/**
+ * Export all reader settings and reading progress as a portable TO1- sync code.
+ */
+export function exportSyncPayload(label?: string): SyncPayload {
+  return {
+    v: 1,
+    exportedAt: Date.now(),
+    ...(label ? { label } : {}),
+    settings: loadReaderSettings(),
+    progress: loadAllProgress(),
+  };
+}
+
+export function exportSyncCode(label?: string): string {
+  const payload = exportSyncPayload(label);
+  return `TO1-${encodeBase64Utf8(JSON.stringify(payload))}`;
+}
+
+/**
+ * Import a TO1- sync code or raw JSON backup into localStorage.
+ */
+export function importSyncCode(
+  rawInput: string,
+  strategy: 'merge' | 'overwrite' = 'merge'
+): { ok: true; novelsCount: number; label?: string } | { ok: false; error: string } {
+  if (typeof window === 'undefined') {
+    return { ok: false, error: 'Chỉ hỗ trợ trên trình duyệt.' };
+  }
+  const trimmed = rawInput.trim();
+  if (!trimmed) {
+    return { ok: false, error: 'Vui lòng dán mã đồng bộ hoặc chọn file JSON.' };
+  }
+
+  try {
+    const jsonStr = trimmed.startsWith('TO1-')
+      ? decodeBase64Utf8(trimmed.slice(4))
+      : trimmed;
+    const parsed = JSON.parse(jsonStr) as Partial<SyncPayload>;
+
+    if (!parsed || parsed.v !== 1 || !parsed.settings || typeof parsed.progress !== 'object') {
+      return { ok: false, error: 'Mã hoặc file không đúng định dạng cấu hình TruyenOffline.' };
+    }
+
+    const mergedSettings: ReaderSettings = {
+      ...DEFAULT_READER_SETTINGS,
+      ...parsed.settings,
+    };
+    saveReaderSettings(mergedSettings);
+
+    const incoming = parsed.progress || {};
+    let finalProgress: Record<string, ReadingProgressItem>;
+    if (strategy === 'overwrite') {
+      finalProgress = incoming;
+    } else {
+      const current = loadAllProgress();
+      finalProgress = { ...current };
+      for (const [slug, item] of Object.entries(incoming)) {
+        if (!finalProgress[slug] || (item.updatedAt || 0) > (finalProgress[slug].updatedAt || 0)) {
+          finalProgress[slug] = item;
+        }
+      }
+    }
+
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(finalProgress));
+    window.dispatchEvent(new Event('reader-progress-changed'));
+
+    return {
+      ok: true,
+      novelsCount: Object.keys(incoming).length,
+      label: parsed.label,
+    };
+  } catch {
+    return { ok: false, error: 'Không giải mã được. Hãy kiểm tra lại mã TO1-... vừa dán.' };
+  }
+}

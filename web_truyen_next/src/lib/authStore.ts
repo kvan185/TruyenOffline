@@ -2,6 +2,11 @@ import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { getDb } from './db';
+import {
+  AptitudeTier,
+  calculateChapterExpGain,
+  computeNovelRankLimits,
+} from './cultivation';
 
 export interface ServerReadingProgress {
   slug: string;
@@ -20,6 +25,7 @@ export interface PublicUser {
   isVip: boolean;
   vipUntil: number | null;
   cultivationExp: number;
+  aptitude: AptitudeTier;
   totalPaid: number;
   createdAt: number;
 }
@@ -69,6 +75,12 @@ function verifyPassword(password: string, salt: string, expectedHex: string): bo
   return crypto.timingSafeEqual(derived, expected);
 }
 
+function normalizeAptitude(val: unknown): AptitudeTier {
+  const s = String(val || 'dinh');
+  if (s === 'binh' || s === 'at' || s === 'giap') return s;
+  return 'dinh';
+}
+
 function mapUserRow(row: Record<string, unknown>): PublicUser {
   const rawVip = Number(row.is_vip || 0) === 1;
   const vipUntil = row.vip_until != null ? Number(row.vip_until) : null;
@@ -80,6 +92,7 @@ function mapUserRow(row: Record<string, unknown>): PublicUser {
     isVip,
     vipUntil,
     cultivationExp: Number(row.cultivation_exp || 0),
+    aptitude: normalizeAptitude(row.aptitude),
     totalPaid: Number(row.total_paid || 0),
     createdAt: Number(row.created_at),
   };
@@ -197,8 +210,8 @@ export async function createUserAccount(
   const createdAt = Date.now();
 
   await db.execute({
-    sql: `INSERT INTO users (id, username, email, password_salt, password_hash, is_vip, vip_until, cultivation_exp, total_paid, created_at)
-          VALUES (?, ?, ?, ?, ?, 0, NULL, 0, 0, ?)`,
+    sql: `INSERT INTO users (id, username, email, password_salt, password_hash, is_vip, vip_until, cultivation_exp, aptitude, total_paid, created_at)
+          VALUES (?, ?, ?, ?, ?, 0, NULL, 0, 'dinh', 0, ?)`,
     args: [id, username, email, salt, hash, createdAt],
   });
 
@@ -211,6 +224,7 @@ export async function createUserAccount(
       isVip: false,
       vipUntil: null,
       cultivationExp: 0,
+      aptitude: 'dinh',
       totalPaid: 0,
       createdAt,
     },
@@ -228,7 +242,7 @@ export async function authenticateUser(
 
   const db = await getDb();
   const res = await db.execute({
-    sql: `SELECT id, username, email, password_salt, password_hash, is_vip, vip_until, cultivation_exp, total_paid, created_at
+    sql: `SELECT id, username, email, password_salt, password_hash, is_vip, vip_until, cultivation_exp, aptitude, total_paid, created_at
           FROM users
           WHERE LOWER(email) = ? OR LOWER(username) = ?
           LIMIT 1`,
@@ -255,11 +269,95 @@ export async function authenticateUser(
 export async function findUserById(userId: string): Promise<PublicUser | null> {
   const db = await getDb();
   const res = await db.execute({
-    sql: `SELECT id, username, email, is_vip, vip_until, cultivation_exp, total_paid, created_at FROM users WHERE id = ? LIMIT 1`,
+    sql: `SELECT id, username, email, is_vip, vip_until, cultivation_exp, aptitude, total_paid, created_at FROM users WHERE id = ? LIMIT 1`,
     args: [userId],
   });
   if (res.rows.length === 0) return null;
   return mapUserRow(res.rows[0] as unknown as Record<string, unknown>);
+}
+
+/**
+ * Lưu và trả về bảng giới hạn chương (1..9 Chuyển) cho một bộ truyện trong DB.
+ * Nếu số chương của truyện thay đổi, tự động cập nhật lại bảng giới hạn.
+ */
+export async function getOrSyncNovelRankLimits(
+  slug: string,
+  totalChapters: number
+): Promise<Record<number, number>> {
+  const safeTotal = Math.max(1, totalChapters);
+  const db = await getDb();
+  const existing = await db.execute({
+    sql: `SELECT total_chapters, rank_limits_json FROM novel_rank_limits WHERE slug = ? LIMIT 1`,
+    args: [slug],
+  });
+
+  if (existing.rows.length > 0) {
+    const row = existing.rows[0] as unknown as {
+      total_chapters: number;
+      rank_limits_json: string;
+    };
+    if (Number(row.total_chapters) === safeTotal) {
+      try {
+        const parsed = JSON.parse(row.rank_limits_json) as Record<number, number>;
+        const expected = computeNovelRankLimits(safeTotal);
+        if (parsed[1] === expected[1] && parsed[9] === expected[9]) {
+          return parsed;
+        }
+      } catch {
+        // fallback recompute below
+      }
+    }
+  }
+
+  const limits = computeNovelRankLimits(safeTotal);
+  const now = Date.now();
+  await db.execute({
+    sql: `INSERT INTO novel_rank_limits (slug, total_chapters, rank_limits_json, updated_at)
+          VALUES (?, ?, ?, ?)
+          ON CONFLICT(slug) DO UPDATE SET
+            total_chapters = excluded.total_chapters,
+            rank_limits_json = excluded.rank_limits_json,
+            updated_at = excluded.updated_at`,
+    args: [slug, safeTotal, JSON.stringify(limits), now],
+  });
+  return limits;
+}
+
+/**
+ * Ghi nhận 1 chương đã đọc (tối đa 1 lần / chương) và cộng tu vi theo tư chất của user.
+ */
+export async function recordChapterReadAndGrantExp(
+  userId: string,
+  slug: string,
+  chapterId: number
+): Promise<{ granted: boolean; expAdded: number; cultivationExp: number }> {
+  const db = await getDb();
+  const insertRes = await db.execute({
+    sql: `INSERT OR IGNORE INTO user_read_chapters (user_id, slug, chapter_id, read_at)
+          VALUES (?, ?, ?, ?)`,
+    args: [userId, slug, chapterId, Date.now()],
+  });
+
+  const user = await findUserById(userId);
+  if (!user) {
+    return { granted: false, expAdded: 0, cultivationExp: 0 };
+  }
+
+  if ((insertRes.rowsAffected || 0) === 0) {
+    return { granted: false, expAdded: 0, cultivationExp: user.cultivationExp };
+  }
+
+  const expGain = calculateChapterExpGain(user.aptitude);
+  await db.execute({
+    sql: `UPDATE users SET cultivation_exp = COALESCE(cultivation_exp, 0) + ? WHERE id = ?`,
+    args: [expGain, userId],
+  });
+
+  return {
+    granted: true,
+    expAdded: expGain,
+    cultivationExp: user.cultivationExp + expGain,
+  };
 }
 
 export async function addUserCultivationExp(userId: string, delta: number): Promise<void> {

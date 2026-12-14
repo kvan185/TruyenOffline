@@ -11,6 +11,7 @@ import {
   loadReaderSettings,
   saveReaderSettings,
 } from '@/lib/readingProgress';
+import SyncQrCard from '@/components/SyncQrCard';
 import {
   ReaderUser,
   fetchCurrentUser,
@@ -115,8 +116,8 @@ export default function ProfilePage() {
                 </div>
               </div>
               <div className="tuvi-exp-stat">
-                <strong>{realm.exp.toLocaleString()}</strong>
-                <span>Tu vi</span>
+                <strong>{realm.gainPerChapterLabel}</strong>
+                <span>Mỗi chương • Mở {realm.unlockPercent}%</span>
               </div>
             </div>
 
@@ -202,7 +203,7 @@ export default function ProfilePage() {
                 ? 'Full Việt'
                 : settings.mode === 'cn'
                 ? 'Full Trung'
-                : 'Đan xen Trung – Việt'}
+                : 'Song Ngữ Trung – Việt'}
             </strong>
           </div>
           <div className="profile-pref-row">
@@ -214,6 +215,16 @@ export default function ProfilePage() {
           </div>
         </div>
       </section>
+
+      <SyncQrCard
+        username={user?.username}
+        settings={settings}
+        novelsCount={recent.length}
+        onSynced={() => {
+          setSettings(loadReaderSettings());
+          setRecent(getRecentProgressList());
+        }}
+      />
     </main>
   );
 }
