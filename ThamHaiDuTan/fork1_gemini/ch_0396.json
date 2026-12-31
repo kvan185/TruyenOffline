@@ -1,0 +1,33 @@
+{
+  "id": 396,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu thoại (既然...)",
+      "suggestion": "Chúng ta sẽ xem lại hành lang nơi con quạ gặp nạn lúc trước — vì hiện nay suy đoán rằng có một 'Frost trong gương', mà lúc đó con quạ rất có khả năng từng đi nhầm vào đó, có lẽ chúng ta có thể tìm được manh mối mới từ hành lang đó."
+    },
+    "22": {
+      "issue": "Cụm '真不让人省心' dịch thành 'Thật không để tâm được' chưa thoát ý, đúng nghĩa phải là 'Thật khiến người ta bớt lo/đau đầu' hoặc 'Thật phiền phức'.",
+      "suggestion": "Thật chẳng khiến người ta bớt lo chút nào…"
+    },
+    "24": {
+      "issue": "Cụm '那个什么都没有的方向' dịch là 'khoảng không vô nghĩa' hơi xa bản gốc, ý là 'hướng chẳng có gì cả'.",
+      "suggestion": "nhìn vào hướng chẳng có gì ở đó cả"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Từ 'bgm' là tiếng Anh lọt vào văn bản dịch, nên dịch thoát là 'nhạc nền'.",
+      "suggestion": "kèm theo đó là một khúc nhạc nền phong cách đàn ống"
+    },
+    "41": {
+      "issue": "“憋了两秒钟” dịch thành “nín thở hai giây” chưa sát nghĩa, “憋” ở đây là nghẹn lời, nén giận hoặc nín nhịn.",
+      "suggestion": "Duncan nghẹn lời hai giây"
+    },
+    "50": {
+      "issue": "“镜像寒霜” chưa dịch đúng tên riêng thành thành bang Frost hoặc Frost phản chiếu theo từ điển.",
+      "suggestion": "Ngay khoảnh khắc vừa rồi, thành bang Frost phản chiếu và thực tại nơi đây đã giao thoa..."
+    }
+  }
+}

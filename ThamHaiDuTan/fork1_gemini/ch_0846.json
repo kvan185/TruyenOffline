@@ -1,0 +1,37 @@
+{
+  "id": 846,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Dịch sai nghĩa câu 'Đêm hôm ấy cũng không bao giờ yên bình' và 'những giáo đồ tà giáo u ám'. Câu gốc nói về quá khứ (những đêm trước kia) và tà giáo徒 (tín徒 tà giáo).",
+      "suggestion": "\"Đúng vậy, có vẻ như đó vẫn là chuyện mới xảy ra,\" Fanna khẽ gật đầu, \"Những đêm khi ấy cũng luôn không yên bình, sẽ có đủ thứ trồi lên từ bóng tối, quấy nhiễu cuộc sống của người thường. Lúc đó tôi tràn đầy tự tin, cảm thấy mình có thể đối đầu với mọi mối đe dọa đối với thành bang — bất kể chúng là những kẻ cuồng tín u ám, hay những thứ do bọn chúng triệu hồi ra.\""
+    },
+    "7": {
+      "issue": "Dịch sai '进餐' thành 'tiến bữa' và xưng hô 'Mẹ Superior Trenee' nghe nửa Tây nửa ta, trong bản dịch thường dùng từ 'Sơ' hoặc 'Mẹ bề trên'.",
+      "suggestion": "\"Sơ Trenee lại bắt đầu dùng bữa rồi,\" Valentine chậm rãi nói, \"Mỗi ngày vào giờ này, bà ấy sẽ tự nuốt chửng bản thân. Hai mươi tư giờ sau, bà ấy sẽ tái sinh từ lòng đất. Trong vườn còn có mười hai nữ tu và mười hai linh mục. Họ lang thang quanh Sơ Trenee, và vào những thời điểm nhất định sẽ bước vào hành lang nhỏ bên cạnh khu vườn — chính là nơi cô từng đi dạo mỗi ngày.\""
+    },
+    "9": {
+      "issue": "Lặp lại vấn đề xưng hô 'Mẹ Superior Trenee' từ câu 7.",
+      "suggestion": "\"Tôi đã ra lệnh phong tỏa khu vườn, nhưng thực ra không phong tỏa cũng không sao,\" Valentine nói, \"Sơ Trenee không bao giờ rời khỏi khu vườn, kể cả khi 'sống'. Còn những nữ tu và linh mục đó, họ không nguy hiểm — khắp thành phố đâu đâu cũng có những bóng tối nguy hiểm hơn họ.\""
+    },
+    "15": {
+      "issue": "Từ '随口说' dịch thành 'đáp cộc lốc' là mang sắc thái tiêu cực không có trong bản gốc.",
+      "suggestion": "\"Được,\" Fanna đáp, nhưng ngay sau đó dường như nhớ ra điều gì, hỏi với vẻ không yên tâm: \"Có điều gì cần lưu ý không?\""
+    },
+    "16": {
+      "issue": "Lỗi đánh máy 'địa碎碎念' trong bản Trung thành 'đủ' hoặc 'bàn trang điểm của cô', tiếng Việt bị lỗi dấu 'địa'.",
+      "suggestion": "\"Đừng để ý đến tiếng lẩm bẩm từ chiếc bàn trang điểm của cô, đó không phải là giọng nói có lý trí. Cũng đừng nhìn vào cửa sổ quá lâu, nó rất dễ mọc ra mắt. Ngoài ra thì không có gì nữa.\""
+    },
+    "32": {
+      "issue": "Dùng từ 'rúc rích' (cười rúc rích/âm thanh nhỏ) cho hành động '蠕动' (rút rỉ/bò trườn/quằn quại) của tàu là sai nghĩa.",
+      "suggestion": "chậm rãi bò trườn dưới đáy vực sâu"
+    },
+    "51": {
+      "issue": "Dịch sai cụm '气态或者岩石的' (hành tinh khí hoặc hành tinh đá). 'Khí quyển' là danh từ chỉ tầng khí, không phải chỉ loại hành tinh khí.",
+      "suggestion": "Hành tinh dạng khí hay dạng đá đều được…"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 110,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 5,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'cột khói sói' là dịch thô từ '狼烟' (lang yên - khói sói, hiệu lệnh thời cổ đại).",
+      "suggestion": "hóa thành một cột khói thẳng tắp xông lên tận mây xanh"
+    },
+    "3": {
+      "issue": "Cụm 'tuyệt đối không có ảnh hưởng' hoặc 'chẳng hề hấn gì' kết hợp với 'sỉ hảo hồ vô ảnh hưởng' (丝毫毫无影响) gây lặp từ và thừa thãi.",
+      "suggestion": "nhưng chẳng hề hấn gì, bởi chúng lại hóa thành ma khí, hòa nhập trở lại ngọn núi."
+    },
+    "5": {
+      "issue": "Từ 'di truyền' (传承) trong văn cảnh tu tiên, võ hiệp thường dịch là 'truyền thừa'. Cụm 'cũng là một quá trình, tuyệt đối không thể...' bị lặp từ 'quá trình'.",
+      "suggestion": "cho ý chí của Ma Chủ, mới có hy vọng tiêu diệt ý chí, hủy diệt Ma Mộ, từ đó thoát khỏi khốn cảnh... Dù có lùi ra khỏi núi kịp thời, việc mài giũa phối hợp với bảo binh cũng cần thời gian, tuyệt đối không thể hoàn thành trong chốc lát."
+    },
+    "10": {
+      "issue": "Cụm 'kim bi huy hoàng' là lỗi gõ hoặc Hán Việt sốngượng (金碧辉煌 - kim bích huy hoàng).",
+      "suggestion": "lộ ra một tòa cung điện kim bích huy hoàng."
+    },
+    "11": {
+      "issue": "Cụm 'khôi vĩ hùng vĩ' bị lặp nghĩa từ khôi vĩ và hùng vĩ.",
+      "suggestion": "Hắn cao lớn khôi vĩ, khoác hắc sắc đế bào..."
+    },
+    "13": {
+      "issue": "Từ 'di truyền' không phù hợp với văn cảnh truyền thụ võ công/ý chí.",
+      "suggestion": "Chỉ là truyền thừa, lại chẳng chết, ta nên có thể kiềm chế được nội tâm. Hay là giải quyết chuyện Ma Mộ trước đã. Mạnh Kỳ nghĩ thầm, rồi chắp tay nói: \"Hậu bối nguyện ý.\""
+    },
+    "14": {
+      "issue": "Câu 'Đồ nhi có thể dạy' dịch từ '孺子可教' (nhũ tử khả giáo) - nhũ tử chỉ trẻ nhỏ/đứa trẻ, không phải đồ nhi.",
+      "suggestion": "\"Đứa trẻ dễ dạy.\""
+    },
+    "16": {
+      "issue": "Cụm 'Thái Cốc Hồn Mông' sai âm Hán Việt của 太初鸿蒙 (Thái sơ hồng mông).",
+      "suggestion": "Hỗn độn sơ khai, Thái sơ hồng mông, âm dương phân hóa..."
+    },
+    "41": {
+      "issue": "Còn sót chữ 'kênh' chưa dịch.",
+      "suggestion": "Tiếp đó, khóe miệng hắn giật giật, kênh hình như có chút sai lệch..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '事事'.",
+      "suggestion": "...mà cha mẹ cũng hết lòng coi trọng hắn..."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '丛' trong 'hoa丛'.",
+      "suggestion": "Hắn lưu luyến trong bụi hoa, tứ xứ lưu tình..."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Lỗi chính tả 'thế tục là khí'.",
+      "suggestion": "Đao quang nhuốm đầy khí tức thế tục..."
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '十来步' chưa dịch ở vế 'Đi được十来 bước'.",
+      "suggestion": "Đi được mười mấy bước"
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "67": {
+      "issue": "Lỗi cấu trúc Hán Việt 'rộng áo tay' và lặp từ 'ma hắc' (vốn là ma ngân/vết mực ma hoặc vết ma).",
+      "suggestion": "Hắn mặc áo rộng tay, nhàn nhã tùy ý... có một đạo ma ngân..."
+    },
+    "73": {
+      "issue": "Dùng từ Hán Việt 'cang thương' nghe không thuận tai trong văn cảnh này.",
+      "suggestion": "Ma Chủ toàn thân mang khí tức tang thương..."
+    },
+    "74": {
+      "issue": "Dùng từ Hán Việt 'cang thương'.",
+      "suggestion": "Hắn khẽ thở dài, giọng tang thương bình thản:"
+    }
+  }
+}

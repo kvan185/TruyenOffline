@@ -1,0 +1,53 @@
+{
+  "id": 665,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Lặp từ nhìn chằm chằm",
+      "suggestion": "Đại phó ở mép bàn quay đầu lại, chằm chằm nhìn cái đầu dê..."
+    },
+    "8": {
+      "issue": "Lạm dụng Hán Việt 'chính đáng'",
+      "suggestion": "giọng điệu của Đầu Dê vô cùng đương nhiên,... hoặc tự tin"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '干脆'",
+      "suggestion": "Cuối cùng, ông dứt khoát đặt thẳng cái “Sọ Khung Mơ”..."
+    },
+    "14": {
+      "issue": "Lỗi đánh máy 'vặn cổ'",
+      "suggestion": "Đầu Dê vội vàng vừa vặn cổ vừa kêu lên... -> vừa vặn cổ hoặc xoay cổ"
+    },
+    "23": {
+      "issue": "Dịch cụm từ '死气沉沉的' thành 'chết tiệt' là sai nghĩa (phải là 'u ám, chết chóc, thiếu sức sống').",
+      "suggestion": "vừa thiếu sức sống"
+    },
+    "31": {
+      "issue": "Xưng hô không đồng nhất: Đoạn này Duncan tự xưng 'Tôi' trong khi các đoạn khác dùng 'ta'.",
+      "suggestion": "Ta sẽ về phòng..."
+    },
+    "33": {
+      "issue": "Dịch sai và thừa từ '梦境之颅' thành 'sọ Não Mơ Mộng' thay vì 'Sọ Giấc Mơ' đã dùng ở các câu trước.",
+      "suggestion": "Sọ Giấc Mơ"
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi: Đầu Dê đang xưng 'ta' ở các câu trước bỗng chuyển sang xưng 'tôi'.",
+      "suggestion": "...ta thử trò chuyện... ta khuyên nhủ vài câu..."
+    },
+    "38": {
+      "issue": "Lỗi gõ phím '空****的' (không gian trống trải) bị để nguyên dấu sao, và cụm 'mỗi người một góc' không phù hợp với đồ vật.",
+      "suggestion": "Trong phòng thuyền trưởng trống trải, chỉ còn lại hai cái đầu dê chạm khắc bằng gỗ trên bàn lặng yên ở đó."
+    },
+    "39": {
+      "issue": "Dịch sai tên '梦境之颅' thành 'sọ Não Mơ Mộng' thay vì 'Sọ Giấc Mơ'.",
+      "suggestion": "Sọ Giấc Mơ"
+    },
+    "43": {
+      "issue": "Thiếu từ do lỗi OCR trong bản gốc (从**起身)",
+      "suggestion": "Sửa thành: Anh vội vàng rời giường/ngồi dậy từ..."
+    }
+  }
+}

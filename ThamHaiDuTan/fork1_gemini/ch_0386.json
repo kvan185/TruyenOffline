@@ -1,0 +1,25 @@
+{
+  "id": 386,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lỗi sót tiếng Trung '二三十年' chưa dịch thành 'hai mươi, ba mươi năm' hoặc 'hai ba mươi năm'.",
+      "suggestion": "Lawrence quay đầu, nhìn vị Đại phó đã đồng hành cùng mình qua bao sóng gió hai, ba mươi năm: '...Cậu cũng nhận ra nó, đúng không?'"
+    },
+    "8": {
+      "issue": "Dùng từ 'xem thì' nghe cụt và lậm văn phong convert.",
+      "suggestion": "Tôi luôn nghĩ đó là do vùng biển kỳ quái này khuếch đại ảo giác trong đầu tôi, nhưng bây giờ xem ra tình hình không đơn giản như vậy."
+    },
+    "46": {
+      "issue": "Câu dịch 'người quấn đầy băng bó trên người' nghe cứng và lủng củng.",
+      "suggestion": "Agatha với những dải băng quấn quanh người ngẩng đầu lên..."
+    },
+    "47": {
+      "issue": "Từ 'từ tính an ủi' dịch thoát nghĩa nhưng chưa thực sự tự nhiên trong tiếng Việt văn học.",
+      "suggestion": "mang theo chất giọng trầm ấm, vững chãi khiến người ta an tâm, vẫn như mọi khi."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 93,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 7,
+  "flagged_count": 12,
+  "flagged": {
+    "0": {
+      "issue": "Thiếu sót dấu ngoặc kép hoặc ký tự lạ lọt vào văn bản (chữ Hán ‘嘿嘿’ chưa được dịch)",
+      "suggestion": "Thay ‘嘿嘿’ thành tiếng cười 'hắc hắc' hoặc 'hê hê' cho phù hợp với văn phong kiếm hiệp."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán ‘嘿嘿’ trong câu thoại",
+      "suggestion": "Sửa thành: “...ta không có nhiều cảm giác thuộc về Thiếu Lâm, hắc hắc, dùng hết ân tình của các ngươi...”"
+    },
+    "7": {
+      "issue": "Câu dịch 'thở dài' đứng độc lập cuối câu có cấu trúc hơi lỏng lẻo, lụt lội.",
+      "suggestion": "Sửa thành: 'Chỉ là có chút áy náy với sự quan tâm của sư phụ, thở dài một tiếng.' hoặc tích hợp mượt hơn."
+    },
+    "20": {
+      "issue": "Dư thừa chữ Hán và lậm cấu trúc",
+      "suggestion": "Mạnh Kỳ简述 lại một lượt -> Mạnh Kỳ sơ lược lại một lượt"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Dịch sai nghĩa từ 'tài hoa'",
+      "suggestion": "vài phần tài hoa phóng khoáng -> vài phần sảng khoái phóng khoáng"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán chưa dịch",
+      "suggestion": "đột ngột phát难 chém ra -> đột ngột phát khó khăn/ra tay chém ra (hoặc: đột ngột trở mặt chém ra)"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán chưa dịch",
+      "suggestion": "cách của Mạnh Kỳ chỉ có năm mươi phần trăm cơ hội,毕竟 -> cách của Mạnh Kỳ chỉ nắm chắc năm mươi phần trăm, dẫu sao"
+    },
+    "41": {
+      "issue": "Dịch sai cụm '九窍齐开' thành 'Cửu Hào Tề Khai', lọt chữ Hán không được Việt hóa.",
+      "suggestion": "cao thủ Cửu Khiếu Tề Khai"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '远遁' trong câu.",
+      "suggestion": "xa chạy cao bay"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Dịch sai '摸清楚了' thành 'bí kíp về mấy phương diện này'",
+      "suggestion": "những chi tiết về mấy phương diện này của hắn đã bị nắm rõ"
+    }
+  }
+}

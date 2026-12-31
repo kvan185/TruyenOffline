@@ -1,0 +1,37 @@
+{
+  "id": 705,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "11": {
+      "issue": "Thiếu nghĩa phần '游**在船只周围的薄雾'",
+      "suggestion": "Cần dịch bổ sung phần lọt chữ / mã hóa trong bản gốc (游荡在船只周围的薄雾)"
+    },
+    "14": {
+      "issue": "Lỗi lọt ký tự mã hóa '空****'",
+      "suggestion": "Sửa lại thành 'trống rỗng' hoặc 'trống hoác' cho khớp ngữ cảnh tiếng Trung (空荡荡)"
+    },
+    "24": {
+      "issue": "Chữ '十几分钟' bị dịch thành 'Vài phút', thiếu nghĩa chữ '十几' (mười mấy).",
+      "suggestion": "Mười mấy phút sau"
+    },
+    "27": {
+      "issue": "Thiếu cụm '飘飖' (phiêu diêu/bay bổng) trong bản dịch.",
+      "suggestion": "...nhìn mặt biển xa xôi nơi sương mù đang phiêu diêu..."
+    },
+    "40": {
+      "issue": "Câu tiếng Việt dùng 'Gần như cùng lúc nàng ngẩng đầu' lậm cấu trúc Hán, chưa tự nhiên.",
+      "suggestion": "Gần như cùng lúc với khoảnh khắc nàng ngẩng đầu lên"
+    },
+    "42": {
+      "issue": "Từ '飘**' trong bản gốc bị lỗi font (飘渺), bản dịch 'bay lơ lửng' chưa thoát nghĩa.",
+      "suggestion": "Qua màn sương mù mờ ảo"
+    },
+    "44": {
+      "issue": "Dùng đại từ 'ngươi' ở đây chưa hẳn phù hợp với giọng văn tường thuật chung, có thể dùng 'ta' hoặc 'con người'.",
+      "suggestion": "Rốt cuộc, trong màn sương dày đặc của vùng biên giới này, ta không phải lúc nào cũng có thể chắc chắn..."
+    }
+  }
+}

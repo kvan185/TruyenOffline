@@ -1,0 +1,29 @@
+{
+  "id": 640,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "17": {
+      "issue": "Tên nhân vật 'Lucrèce' bị dịch sai thành tiếng Pháp thay vì giữ nguyên 'Lucrecia' như các đoạn khác.",
+      "suggestion": "Lucrecia"
+    },
+    "33": {
+      "issue": "Tên nhân vật '露克蕾西娅' ở các câu trước dịch là 'Lucrèce', nhưng câu này lại đổi thành 'Lucía', gây không nhất quán tên.",
+      "suggestion": "Lucrèce"
+    },
+    "36": {
+      "issue": "Tên nhân vật '露克蕾西娅' bị đổi thành 'Lucía'.",
+      "suggestion": "Lucrèce"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Tên nhân vật '露克蕾西娅' ở dòng 41 dịch là Lucía, nhưng ở dòng 48 lại dịch là Lucrèce, dẫn đến không nhất quán trong cùng một chương.",
+      "suggestion": "Đổi Lucía thành Lucrèce ở dòng 41 để thống nhất tên nhân vật."
+    },
+    "56": {
+      "issue": "Lỗi font hiển thị '**漾开' và '**漾' do mã nguồn gốc bị lỗi ký tự.",
+      "suggestion": "Sửa thành 'loang lổ' hoặc 'gợn sóng' cho phù hợp ngữ cảnh bọt biển và vệt sóng."
+    }
+  }
+}

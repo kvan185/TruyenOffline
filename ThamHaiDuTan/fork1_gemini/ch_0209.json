@@ -1,0 +1,29 @@
+{
+  "id": 209,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ 'lư hương' chưa chuẩn xác với bối cảnh lò đốt mỡ cá voi và gỗ Hải Tức trong kiến trúc thế giới steampunk/gi Giáo hội, nên dùng 'chậu lửa' hoặc 'vạc lửa'.",
+      "suggestion": "Trên tháp chuông ở phần sau của Đại Thánh Đường, một chiếc chậu lửa đặc biệt đã được thắp lên. Mỡ cá voi tinh luyện trộn lẫn với những mảnh gỗ Hải Tức đang cháy rực trong chậu..."
+    },
+    "4": {
+      "issue": "Từ 'lư hương' lặp lại lỗi như câu 3.",
+      "suggestion": "Cùng lúc chậu lửa tại Đại Thánh Đường Trung Tâm được thắp lên, những ngọn lửa tương tự cũng xuất hiện trên bầu trời các nhà thờ khắp nơi trong thành bang. Ngay cả tại những nhà thờ cộng đồng hẻo lánh nhất, cũng có một tháp chuông cao vút đối diện từ xa với Đại Thánh Đường Trung Tâm, và trên đỉnh tháp ấy chính là nơi đặt chậu lửa."
+    },
+    "63": {
+      "issue": "Dùng từ 'hồi hộp' chưa chuẩn xác với ngữ cảnh '心悸' (tim đập loạn nhịp/bất an do hoảng sợ).",
+      "suggestion": "Thay 'hồi hộp kỳ lạ' bằng 'cảm giác tim đập loạn nhịp kỳ lạ' hoặc 'cơn hoảng loạn kỳ lạ'."
+    },
+    "66": {
+      "issue": "Dùng từ 'hồi hộp' chưa chuẩn xác với ngữ cảnh '心悸感'.",
+      "suggestion": "Thay 'cảm giác hồi hộp ấy' bằng 'cơn bất an ấy' hoặc 'cảm giác tim đập thình thịch ấy'."
+    },
+    "67": {
+      "issue": "Cụm 'nóng lên nhẹ nhàng' nghe cứng và lậm văn phong Trung.",
+      "suggestion": "Thay bằng 'hơi ấm lên' hoặc 'nóng bừng lên'."
+    }
+  }
+}

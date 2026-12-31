@@ -1,0 +1,25 @@
+{
+  "id": 247,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "1": {
+      "issue": "Chữ 'bà lão' ở đây không chính xác vì CN viết là '精灵店长听到动静' (cửa hàng trưởng tinh linh) và sau đó '精灵老妇人' (mặc dù là già nhưng dùng từ bà lão nghe lủng củng với bối cảnh cửa hàng), và 'đang cúi đầu' nhưng CN là '专心调整' (chuyên tâm chỉnh sửa). Hơn nữa, nhân vật này là tinh linh trường thọ, xưng hô 'bà lão' chưa chuẩn sắc thái.",
+      "suggestion": "Người quản lý tiệm là một nữ tinh linh lớn tuổi, đang chuyên tâm chỉnh sửa bộ khung xương búp bê phía sau quầy, nghe động liền ngẩng lên..."
+    },
+    "30": {
+      "issue": "Dịch sai tên tổ chức '海雾舰队' (Hải Vụ hạm đội -> Hạm đội Sương Biển, khớp với '海雾号' là tàu Sương Biển ở câu 27).",
+      "suggestion": "Hạm đội Sương Biển đã bắt đầu thay đổi rồi..."
+    },
+    "32": {
+      "issue": "Đại từ xưng hô không nhất quán (chuyển từ 'bà - ngươi' sang 'bà - cậu' đột ngột).",
+      "suggestion": "Ồ, là một người trung niên trông có vẻ cùng tuổi với ngươi... có lẽ còn thấp hơn một chút..."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '难道是重建失乡舰队？！' chưa được dịch.",
+      "suggestion": "Hay là muốn tái lập Hạm đội Mất Quê Hương?!"
+    }
+  }
+}

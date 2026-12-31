@@ -1,0 +1,41 @@
+{
+  "id": 244,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ 'Anh' không phù hợp với ngữ cảnh xưng hô giữa 'Duncan' và 'Đầu Dê' (thuyền trưởng - vật thể bị nguyền rủa/thủ hạ). Xuyên suốt truyện Duncan thường xưng 'ta' hoặc 'tôi' với đồ vật/cấp dưới, Đầu Dê gọi Duncan là 'ngài'.",
+      "suggestion": "Hắn cứ thế vui vẻ nhìn Đầu Dê, nhìn cái gã bình thường hay lải nhải đến mức khiến não người ta sôi lên sùng sục ấy giờ lại rơi vào cảnh lúng túng không nói nên lời, nhìn nó rung rinh liên tục như bật chế độ rung, vẻ mặt ngoài thì còn giữ được bình tĩnh, nhưng trong lòng hắn đã vui đến mức sắp phát điên."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Đại từ nhảy ngôi: CN dùng '我/您' (tao/ông), nhưng VI dịch thành 'ngươi' (ngôi 2 bề trên/khinh miệt), không phù hợp với thái độ của Duncan với Đầu Dê.",
+      "suggestion": "\"Anh nhìn tôi có giống người mất trí không? Tôi hoàn toàn bình thường.\""
+    },
+    "36": {
+      "issue": "Thiếu chữ 'họa' trong từ 'thảm họa di động' (移动天灾).",
+      "suggestion": "\"...Ngài quả thực xứng đáng với danh hiệu thảm họa di động trên Biển Vô Tận...\""
+    },
+    "40": {
+      "issue": "Dùng từ 'đổ nát' chưa thuận miệng và chưa sát nghĩa '残骸' (tàn tích) cho khung cảnh thế giới/vật thể.",
+      "suggestion": "Đổi 'Đổ nát' thành 'Tàn tích'."
+    },
+    "41": {
+      "issue": "Dùng từ 'đổ nát' chưa sát nghĩa '残骸' (tàn tích).",
+      "suggestion": "Đổi 'Đổ nát' thành 'Tàn tích'."
+    },
+    "42": {
+      "issue": "Dùng từ 'đổ nát' chưa sát nghĩa '残骸' (tàn tích).",
+      "suggestion": "Đổi 'Đổ nát' thành 'Tàn tích'."
+    },
+    "44": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('anh' trong khi các câu khác đều dùng 'ngài' khi Duncan nói chuyện với Đầu Dê hoặc ngược lại).",
+      "suggestion": "Đổi 'Ý anh là' thành 'Ý ngài là'."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 331,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Lỗi trật tự từ: 'nhìn vị lão nhân bình thản' nghe cứng nhắc, nên đổi thành 'bình thản nhìn vị lão nhân'.",
+      "suggestion": "“Ông cần một mình một lát chứ?” Duncan bình thản nhìn vị lão nhân, “Tôi có thể đợi ông bên ngoài.”"
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi: 'anh không nói gì' (đối với Morris lớn tuổi)",
+      "suggestion": "ông không nói gì"
+    },
+    "38": {
+      "issue": "Lỗi chính tả dấu thanh tên riêng 'Galonì'",
+      "suggestion": "Galoni"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 217,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn lọt chữ Trung Quốc '毕竟'",
+      "suggestion": "rốt cuộc"
+    },
+    "19": {
+      "issue": "Dịch cụm '高阶牧师' thành 'cao cấp tư tế' nghe cứng và Hán Việt",
+      "suggestion": "các linh mục bậc cao / các tư tế cấp cao"
+    },
+    "23": {
+      "issue": "Lỗi chính tả tên riêng Fanna bị dịch thành Fanka.",
+      "suggestion": "Fanna"
+    },
+    "26": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ngươi/ta' sang 'em/Ngài' không đồng nhất với đoạn trước.",
+      "suggestion": "\"Sao có thể so sánh được?\" Valentine nghiêm mặt, \"Ta đã phục hồi từ ô nhiễm lịch sử, còn ngươi thì thực sự đã giết sạch cả thành bang hai lần xuyên qua bên trong và bên ngoài bức màn! Ta có thể nhìn thấy sự suy yếu của ngươi lúc này.\""
+    },
+    "33": {
+      "issue": "Đại từ xưng hô chuyển đột ngột sang 'Ngươi' ('Ngươi còn nhớ con tàu...').",
+      "suggestion": "“Có lẽ, ông ta nhắm đến ‘Mảnh Mặt Trời’,” Fanna nghĩ rất nhiều, nhưng cô không nói hết suy nghĩ của mình, “Em còn nhớ con tàu ‘Tàu Sồi Trắng’ không? Con tàu đó đã đối đầu trực diện với Tàu Mất Tích, cuối cùng rút lui nguyên vẹn, chỉ có Dị Thường 099 bị cướp đi—có lẽ, mục đích của vị ‘Thuyền trưởng Duncan’ đơn giản hơn nhiều so với những gì mọi người tưởng tượng.”"
+    },
+    "34": {
+      "issue": "Đại từ xưng hô không nhất quán (ngươi).",
+      "suggestion": "“Cướp Mảnh Mặt Trời và cướp một dị thường không phải là cùng một khái niệm,” Valentine lắc đầu, “Nhưng em nói đúng, đây thực sự là giải thích duy nhất có thể nghĩ đến lúc này. Nếu Đức Giáo Hoàng cần một câu trả lời, thì đây cũng là câu trả lời duy nhất chúng ta có thể đưa ra… Phần còn lại, chỉ có thể báo cáo trung thực mọi thứ đã xảy ra ở đây, xem các thần quan của Đại Thánh Đường Bão Tố sẽ thảo luận ra kết luận như thế nào.”"
+    },
+    "36": {
+      "issue": "Đại từ xưng hô không nhất quán (ngươi).",
+      "suggestion": "“Tâm trạng của em vẫn chưa bình yên,” quen biết nhiều năm, Valentine đương nhiên nhận ra trạng thái bất thường của Fanna, “Fanna, chúng ta đã thảo luận về chuyện của thành bang và giáo hội, giờ còn điều gì đang lay động ý chí của em?”"
+    },
+    "37": {
+      "issue": "Đại từ xưng hô (Tôi thay vì Em).",
+      "suggestion": "“Em… không sao.”"
+    },
+    "38": {
+      "issue": "Đại từ xưng hô không nhất quán (ngươi/tôi).",
+      "suggestion": "“Chúng ta đã quen biết nhau nhiều năm,” Valentine lại lắc đầu, “Mặc dù về chức vụ, em và tôi ngang hàng, nhưng trong quá trình tiếp xúc, em luôn coi tôi là người lớn đáng tin cậy—tôi có thể nhìn ra, từ lúc trở về, trạng thái của em đã có chút bất thường, rốt cuộc đã xảy ra chuyện gì?”"
+    },
+    "41": {
+      "issue": "Câu dịch thừa từ \"trong lần\" ở vế đầu, lặp cấu trúc và lủng củng.",
+      "suggestion": "Trong vụ hỏa hoạn mười một năm trước, khi các Kẻ Truyền Đạo Tận Thế dùng “ngọn lửa” để mở ra ô nhiễm lịch sử, chú của cô… thực ra đã không cứu được cô ra."
+    },
+    "46": {
+      "issue": "Câu dịch \"sống rồi chết đi\" lủng củng và chưa thoát ý của \"生而复死\" (sinh ra rồi lại chết đi / chết một lần nữa).",
+      "suggestion": "【“Ngươi chết đi sống lại, rồi cũng sẽ sinh ra rồi chết đi…”】"
+    },
+    "51": {
+      "issue": "Cụm \"dùng sức mạnh của gió biển để chữa lành\" dịch thoát ý từ \"用海风润泽的力量\" nhưng bỏ sót từ \"润泽\" (nhuần thấm/ẩm mượt).",
+      "suggestion": "Ngay cả Nữ thần Bão Tố vẫn đang ban phước cho nàng, dùng sức mạnh nhuần thấm của gió biển để chữa lành mọi vết thương do trận chiến trước đó trên cơ thể nàng."
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": 105,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 14,
+  "flagged_count": 25,
+  "flagged": {
+    "0": {
+      "issue": "Chương 21: Phân đầu truy kích",
+      "suggestion": "Chương 21: Tách ra truy đuổi"
+    },
+    "5": {
+      "issue": "Cổ Không Sơn là người lão luyện, nghe tiếng đàn mà biết ý người, lập tức thầm tự trách mình quá cẩu thả.",
+      "suggestion": "Cổ Không Sơn là kẻ từng trải, nghe tiếng gió thét đã hiểu dụng ý, lập tức thầm tự trách mình quá lỗ mãng."
+    },
+    "6": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "chiếc hộp trong lòng",
+      "suggestion": "chiếc hộp trong ngực"
+    },
+    "12": {
+      "issue": "đao quai cổ phác, không hoa mỹ, tựa như chỉ được làm từ gỗ thường. Nhưng trên một mặt của đao thân, những hoa văn màu xanh nhạt lấp lánh ánh sáng đoạt hồn, hội tụ thành một con ngũ trảo chân long uy nghi, dưới móng vuốt của nó, mây cuộn mây tan.",
+      "suggestion": "chuôi đao cổ mộc mạc, tựa như chỉ làm bằng gỗ bình thường; còn trên một mặt thân đao, các hoa văn xanh nhạt lấp lánh ánh sáng đoạt hồn, hội tụ thành một con ngũ trảo chân long uy nghi, bên dưới móng vuốt của nó là mây cuộn mây bay."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; đen kịt奔腾",
+      "suggestion": "cuồn cuộn đen kịt"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; có kẻ làm ô uế những “ngôi sao rụng”, có kẻ để ma khí tràn ngập thân thể, không sợ đau đớn, không sợ thương tích, thịt máu không ngừng蠕 động phục hồi.",
+      "suggestion": "có kẻ làm ô uế từng viên “Diêu Lạc Tinh Thần”, có kẻ ma khí quán thể, không sợ đau đớn, không sợ thương tích, da thịt máu huyết không ngừng nhung nhúc khôi phục."
+    },
+    "20": {
+      "issue": "Thiếu nghĩa chữ '皆' trong '眉须皆张' (lông mày và râu ria đều dựng ngược).",
+      "suggestion": "Trong lều, một lão giả tóc bạc phơ có lông mày và râu ria đều dựng ngược..."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Còn sót thẻ chữ Hán '摘星楼' trong bản dịch tiếng Việt.",
+      "suggestion": "Bên cạnh tên nam tử gầy gò, Tô Nguyên Anh mở to đôi mắt dọc màu xanh thẫm, thần thái yêu dị đến cực điểm. Hắn bịt miệng, ho nhẹ, dưới chân nằm hai nữ đệ tử Trích Tinh Lâu bị bắt giữ..."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '旋即' vào bản dịch.",
+      "suggestion": "Trên mặt Vân Đình Phong lướt qua một vệt đỏ ửng, tức khắc biến mất..."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '盖世' vào bản dịch.",
+      "suggestion": "Hồ Bất Vi lộ ra một nụ cười nhạt: 'Ba vị võ công cái thế, lần này may nhờ các vị giúp đỡ.'"
+    },
+    "32": {
+      "issue": "Lỗi mã HTML lọt vào nội dung dịch (ahref, target, v.v.).",
+      "suggestion": "\"Để không bị bọn họ truy sát...\""
+    },
+    "33": {
+      "issue": "Nhiễm mã HTML và lỗi đoạn văn bị cắt xén.",
+      "suggestion": "\"...chúng ta phải giả vờ chia làm hai ngả, phân tán lực lượng của bọn chúng. Chỉ cần mang Trích Tinh Thủ đi, rồi quay lại, lúc đó mới có thể hành sự.\""
+    },
+    "34": {
+      "issue": "Từ 'hà tiện' dùng không hợp ngữ cảnh cổ trang/tiên hiệp khi nói về phần thưởng.",
+      "suggestion": "...đều tuyệt đối không keo kiệt."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '掌门' chưa dịch.",
+      "suggestion": "chưởng môn Vạn Kiếm phái"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '楼主' chưa dịch.",
+      "suggestion": "Lâu chủ"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '掌门' chưa dịch.",
+      "suggestion": "Chưởng môn Vạn Kiếm phái"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'Lỗ楼主' (Lỗ Lâu chủ), nhưng ở các câu khác dịch là 'Trích Tinh Lâu' và 'Cổ trang chủ'. Nếu tên người này là Lỗ, nên nhất quán; nếu là 'Lâu chủ Trích Tinh Lâu' thì cần xem lại bản gốc.",
+      "suggestion": "Lâu chủ"
+    },
+    "46": {
+      "issue": "Cụm từ '风沙已经渐渐平息' dịch là 'phong sa đã dần dần bình tĩnh' nghe cứng và lậm cấu trúc Hán, 'bình tĩnh' dùng cho người/tâm trạng không hợp với bão cát.",
+      "suggestion": "bão cát đã dần lắng xuống"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Dấu câu tiếng Việt sai ('nếu để ở这里。未必不会生出事端' bị ngắt quãng bằng dấu chấm).",
+      "suggestion": "nếu để ở đây, chưa chắc đã không sinh ra sự đoan"
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ '甩掉' chưa dịch ở cuối câu.",
+      "suggestion": "rất dễ bị bỏ lại phía sau."
+    },
+    "58": {
+      "issue": "Dấu câu tiếng Việt sai ('sau đó. khi' bị ngắt quãng bằng dấu chấm).",
+      "suggestion": "trao đổi ánh mắt liền lập tức đáp ứng."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

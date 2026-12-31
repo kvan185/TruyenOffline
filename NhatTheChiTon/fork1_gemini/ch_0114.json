@@ -1,0 +1,93 @@
+{
+  "id": 114,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 6,
+  "flagged_count": 21,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '火候' trong câu tiếng Việt.",
+      "suggestion": "khinh công còn chưa tới hỏa hầu"
+    },
+    "5": {
+      "issue": "Dịch từ '呻吟' (rên rỉ/than thở) thành 'thở dài' là chưa chính xác, và cụm 'nhà chùa này, tình cảm sao mà chịu nổi' nghe lủng củng, lậm cấu trúc.",
+      "suggestion": "Mạnh Kỳ che mặt, \"rên rỉ\" một tiếng, đừng phát cẩu lương nữa, để một vị hòa thượng cô gia quả nhân như ta tình cảm sao cho thấu..."
+    },
+    "11": {
+      "issue": "Câu văn bị ngắt đoạn sai ngữ pháp (dấu chấm thay vì dấu phẩy) ở đoạn đầu, và đoạn cuối 'có thể phòng ngự mọi thứ' chưa mượt.",
+      "suggestion": "Còn đối với yêu vật, tà ma, âm linh và các kẻ thù khác, những thần công đỉnh cấp như..."
+    },
+    "15": {
+      "issue": "Cụm 'bắt đầu ra sức mưu kế' dịch thoát ý chưa chuẩn cho '开始出谋划策' (bắt đầu hiến kế / bàn bạc).",
+      "suggestion": "Mọi người bắt đầu bàn bạc hiến kế."
+    },
+    "20": {
+      "issue": "Cụm 'Băng Tàm Tục' ở câu sau mâu thuẫn với 'bốt tằm băng/giày tằm băng', nhưng do nguyên tác là '冰蚕靴' (băng tàm ngoa/giày), từ 'Tục' là lỗi chính tả.",
+      "suggestion": "Đổi 'Băng Tàm Tục' thành 'giày Băng Tàm'."
+    },
+    "21": {
+      "issue": "Cụm 'Băng Tàm Tục' là lỗi chính tả/tên trang bị.; Cụm 'nhẹ công pháp thân pháp' lủng củng, dịch từ '轻功身法'.",
+      "suggestion": "mà còn tăng cường một mức độ nhất định cho khinh công thân pháp"
+    },
+    "30": {
+      "issue": "Câu 'Mọi thứ cẩn thận' nghe hơi văn nói tiếng Trung dịch thô.",
+      "suggestion": "“Cẩn thận mọi chuyện.” hoặc “Bảo trọng nhé.”"
+    },
+    "33": {
+      "issue": "Áo tu sĩ màu trắng dùng từ 'tăng bào' sẽ chuẩn kiếm hiệp hơn 'áo cà sa màu trắng'.",
+      "suggestion": "thay tăng bào màu trắng"
+    },
+    "34": {
+      "issue": "Cụm 'quang xanh' hơi cục cằn.",
+      "suggestion": "Một luồng thanh quang"
+    },
+    "38": {
+      "issue": "Cụm 'hắn không chỉ muốn ngưng luyện khiếu huyệt... vẫn là...'",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Dùng từ 'thảo lều' nghe không thuận tai và có vẻ thuần Việt thô, trong võ hiệp nên dùng 'gian nhà cỏ' hoặc 'lều cỏ'.",
+      "suggestion": "Trong ánh sáng biến ảo, hắn thấy mình đang đứng trước một gian lều cỏ."
+    },
+    "45": {
+      "issue": "Từ 'thảo lều' lặp lại.",
+      "suggestion": "“Hiềm Ẩn cư...” Mạnh Kỳ đọc to tấm biển treo trên lều cỏ, chỉ cần dùng ngón chân nghĩ cũng đoán được đây là một trong những nơi ở của Đoạn Hướng Phi."
+    },
+    "48": {
+      "issue": "Từ 'thảo lều' lặp lại.",
+      "suggestion": "Chỉ một lát sau, từ trong lều cỏ bước ra một nam tử trẻ tuổi, băng qua sân, hướng về phía cổng."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '念珠', đồng thời cụm 'mang几分' lọt tiếng Trung.",
+      "suggestion": "Mạnh Kỳ tay trái nắm chuỗi niệm châu, nhẹ nhàng bóp động, gương mặt mỉm cười, bạch bào bay phất phơ, không chút vội vàng chờ nam tử trẻ tuổi lại gần, mang theo mấy phần khí chất của một cao thủ xuất gia."
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Cụm 'mang几分' lọt tiếng Trung.",
+      "suggestion": "Nam tử trẻ tuổi tuấn tú xuất chúng, lời nói cử chỉ mang vài phần thanh nhã, nhưng mí mắt hắn sưng húp, quầng thâm rõ ràng, sắc mặt vàng vọt, dường như thường xuyên chìm đắm trong rượu sắc."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '念珠'.",
+      "suggestion": "“Chẳng lẽ Hiềm Ẩn tiên sinh không có ở đây?” Mạnh Kỳ xoay chuỗi niệm châu, cười nhìn Đoạn Minh Thành."
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Dùng từ 'thảo lều' lặp lại.",
+      "suggestion": "Mạnh Kỳ hoàn toàn không căng thẳng, khí độ tự tại theo Đoạn Minh Thành băng qua sân, bước vào chính môn của lều cỏ, liếc mắt liền thấy Đoạn Hướng Phi tay cầm đũa, gắp một hạt đậu tằm."
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Cụm 'áo cà sa trắng tinh' lậm văn phong hiện đại/không thuần võ hiệp, áo tăng lữ màu trắng thường gọi là tăng bào.",
+      "suggestion": "Đổi thành tăng bào trắng tinh."
+    },
+    "65": {
+      "issue": "Cụm 'hít một hơi nhẹ' chưa thuần Việt, lậm cấu trúc Hán.",
+      "suggestion": "Đổi thành khẽ hít sâu một hơi."
+    }
+  }
+}

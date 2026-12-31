@@ -1,0 +1,53 @@
+{
+  "id": 741,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 7,
+  "flagged_count": 11,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị tách rời hoặc lỗi định dạng (Tarlan艾尔)",
+      "suggestion": "Tarlan El"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị tách rời hoặc lỗi định dạng (Tarlan艾尔)",
+      "suggestion": "Tarlan El"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị tách rời hoặc lỗi định dạng (Tarlan艾尔)",
+      "suggestion": "Tarlan El"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị tách rời hoặc lỗi định dạng (Tarlan艾尔)",
+      "suggestion": "Tarlan El"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '当然' trong câu thoại",
+      "suggestion": "hắn đương nhiên hiểu ngụ ý của người bạn này"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị tách rời hoặc lỗi định dạng (Tarlan艾尔)",
+      "suggestion": "Tarlan El"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị tách rời hoặc lỗi định dạng (Tarlan艾尔)",
+      "suggestion": "Tarlan El"
+    },
+    "21": {
+      "issue": "Dùng từ 'nhật ký' không sát nghĩa với '记录' (ghi chép/bản ghi) trong ngữ cảnh tài liệu quan sát.",
+      "suggestion": "Ở cuối trang tài liệu, nét bút hơi run rẩy ghi lại một dòng ghi chép của nhân viên quan sát—"
+    },
+    "27": {
+      "issue": "Xưng hô 'Đại nhân?' nhảy ngôi so với câu gốc và đoạn trước (gọi bằng chức vụ).",
+      "suggestion": "Chấp Chính Quan Dante lập tức ngẩng đầu: \"Ngài Chấp Chính Quan? Chuyện gì xảy ra?\" hoặc \"Thưa ngài Chấp Chính Quan? Chuyện gì xảy ra?\""
+    },
+    "31": {
+      "issue": "Xưng hô 'Đại nhân' không khớp với chức vụ Đại Giám mục Valentine đang trao đổi.",
+      "suggestion": "...Ngài không đáp lại lời triệu tập của 'Chuông Tốc' sao?"
+    },
+    "36": {
+      "issue": "Lỗi gõ chữ '回**' bị sót ký tự từ bản gốc tiếng Trung.",
+      "suggestion": "Tiếng chuông ấy như gió bên tai và sóng biển từ xa, vang vọng ở nơi xa xôi, nhưng không còn giáo sĩ nào đáp lại lời gọi của nó nữa..."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 777,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "27": {
+      "issue": "Dịch cụm từ lóng 'TM' (TMD/Tả Mẫu) thành 'thằng khốn' làm giảm sắc thái chửi thề cay cú đặc trưng.",
+      "suggestion": "...Anh đúng là một thằng chó đẻ không thể mê nổi."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '坦然'.",
+      "suggestion": "Anh quay người lại, thản nhiên đối diện với đôi mắt dưới lớp băng gạc."
+    }
+  }
+}

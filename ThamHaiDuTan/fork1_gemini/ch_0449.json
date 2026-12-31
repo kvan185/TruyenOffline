@@ -1,0 +1,45 @@
+{
+  "id": 449,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "7": {
+      "issue": "Dịch sai từ '沸金矿井' (mỏ vàng sôi) thành 'mỏ vàng sôi', đúng ra phải là mỏ Phí Kim hoặc giữ nguyên theo bối cảnh mỏ kim loại quý.",
+      "suggestion": "hố mỏ Phí Kim"
+    },
+    "20": {
+      "issue": "Câu dịch 'ngoài ba người họ, cộng thêm Agatha và chính anh, ở đây không còn ai khác' hơi lủng củng và thuần Việt chưa mượt.",
+      "suggestion": "ngoài ba người họ ra, cộng thêm Agatha và bản thân anh, nơi này không còn ai khác."
+    },
+    "22": {
+      "issue": "Dùng từ 'thần cổ' đảo trật tự, bản gốc là 古神 (Cổ Thần). Lỗi chính tả trong bản dịch.",
+      "suggestion": "do Cổ Thần để lại"
+    },
+    "31": {
+      "issue": "Dùng từ 'thần cổ xâm nhập' bị ngược nghĩa và sai so với bản gốc Cổ Thần.",
+      "suggestion": "từng bị Cổ Thần xâm蚀 (xâm chiếm/ô nhiễm)"
+    },
+    "34": {
+      "issue": "Cụm 'nữ anh hùng xinh đẹp' (美少女壮士) mang sắc thái hài hước meme, dịch 'nữ anh hùng' làm mất chất trào phúng nhẹ nhàng.",
+      "suggestion": "nữ chiến thần xinh đẹp"
+    },
+    "39": {
+      "issue": "Cụm 'biểu cảm của anh lập tức trở nên khó hiểu' (微妙起来) dịch là khó hiểu chưa chuẩn bằng tinh tế/vi diệu/vi diệu khó tả.",
+      "suggestion": "biểu cảm của anh lập tức trở nên vi diệu"
+    },
+    "41": {
+      "issue": "Chữ 'thành ý' không sát nghĩa bằng 'thái độ nghiêm túc' từ chữ '认真'.",
+      "suggestion": "Duncan không nghe ra chút thái độ nghiêm túc nào trong giọng nói của đối phương, đành thở dài bất lực: “Cuối cùng đã giải quyết thế nào? Ý tôi là tờ ‘danh sách hàng hóa’ của Lawrence.”"
+    },
+    "54": {
+      "issue": "Dùng từ 'hồi hộp' chưa chính xác với '心悸感' (cảm giác tim đập nhanh/hồi hộp do sợ hãi hoặc bất thường).",
+      "suggestion": "Agatha dường như cuối cùng cũng đã hạ quyết tâm, cô phá vỡ sự im lặng, nhưng ngay khi vừa định hỏi một số vấn đề liên quan đến Alice, một cảm giác tim đập thình lịch bất chợt xuất hiện khiến cô đột ngột dừng lại."
+    },
+    "61": {
+      "issue": "Lỗi chính tả 'của' thành 'nhưng vẫn' làm sai nghĩa chữ '但能明显感觉到' (nhưng có thể cảm nhận rõ đường nét của phụ nữ).",
+      "suggestion": "Một bàn tay hơi to bản nhưng vẫn cảm nhận rõ đường nét nữ tính từ bên cạnh đưa sang — Fanna vươn tay đỡ Agatha, rồi ngẩng đầu nhìn khoảng tối khổng lồ ở tận cuối hẻm."
+    }
+  }
+}

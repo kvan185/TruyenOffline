@@ -1,0 +1,141 @@
+{
+  "id": 173,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 2,
+  "flagged_count": 33,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'ngàn búa vạn đục' dịch sát âm và thô, cấu trúc 'cắt ảnh' chưa thuần Việt.",
+      "suggestion": "dường như lặp lại động tác tôi luyện ngàn vạn lần, từng khoảnh khắc động thái, ngoại trừ khoảng cách khác nhau, đều giống hệt nhau"
+    },
+    "3": {
+      "issue": "Cụm 'động tĩnh giữa' và 'với võ công có thành' lậm cấu trúc Hán Việt, câu văn cứng.",
+      "suggestion": "Đây là kẻ địch mạnh nhất mà hắn đối mặt từ khi bước vào con đường võ đạo! An Quốc Tà, Do Hoàn Đa so với ông ta, thân thể, nội khí và kỹ xảo có lẽ không kém là bao, nhưng cảnh giới lại cách xa một trời một vực, hoàn toàn không có cảm giác mỗi cử động đều hợp với pháp lý, động tĩnh hài hòa như vậy."
+    },
+    "4": {
+      "issue": "Lỗi dịch nguyên văn 'giấy cửa sổ' (thường dịch là màng giấy cửa sổ hoặc một lớp giấy mỏng) và 'cảnh giới ở đây'.",
+      "suggestion": "vị lão giả này cách việc mở mi tâm huyền quan chỉ còn một lớp màng giấy, hơn nữa sau khi mở, lập tức có thể nội ngoại thiên địa giao hội, nói cách khác với cảnh giới hiện tại, ông có thể trực tiếp vượt qua ải Bán Bộ Ngoại Cảnh."
+    },
+    "6": {
+      "issue": "Lối liệt kê 'theo thứ tự... mà toàn lực bộc phát' nghe rất cứng nhắc, văn phong bị Hán hóa.",
+      "suggestion": "nếu không cảm nhận được sát ý của lão giả này, hắn đã tung ra toàn lực theo thứ tự Lạc Hồng Trần, Diêm La Thiếp, Xá Thân Quyết, Đoạn Thanh Tịnh, mưu cầu cơ hội bảo mệnh thoát thân."
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Từ 'đao柄' bị lọt chữ Hán 'đao' vào giữa từ Việt.",
+      "suggestion": "tay phải nắm kiếm, tay trái khẽ vung bên cạnh chuỗi đao, ra hiệu cho Nguyễn Ngọc Thư..."
+    },
+    "10": {
+      "issue": "Cụm 'vẫn vô biểu cảm' lọt tiếng Trung/Hán Việt, 'cái chương trình gì' dùng từ hiện đại không hợp bối cảnh cổ phong.",
+      "suggestion": "Nguyễn Ngọc Thư vẫn mặt không đổi sắc, không kinh không sợ, cũng chẳng biết đang định giở trò gì."
+    },
+    "12": {
+      "issue": "Thiếu dấu phẩy ngăn cách vế câu, 'triều khởi triều lạc' để nguyên Hán Việt nghe khô cứng.",
+      "suggestion": "Mạnh Kỳ dồn toàn bộ tâm trí vào một kiếm này, trong đầu những câu chữ về Tổng Quyết Thức, Phá Kiếm Thức lúc dâng lúc trào, liên tục phân giải tổ hợp."
+    },
+    "14": {
+      "issue": "Thứ tự từ 'một mũi đâm bình bình thường thường' lủng củng.",
+      "suggestion": "Mạnh Kỳ không lùi mà tiến, trường kiếm đâm ra một nhát bình dị, nhằm vào phía bên trái bảy tấc của kiếm đối phương."
+    },
+    "15": {
+      "issue": "Cụm 'một cái đã giam cầm' là lối dịch máy móc từ '一下将'.",
+      "suggestion": "xoáy nước chợt sinh, lập tức giam chặt trường kiếm của Mạnh Kỳ!"
+    },
+    "16": {
+      "issue": "Cụm 'duy nhất sơ hở' sai ngữ pháp tiếng Việt.",
+      "suggestion": "Là bẫy ư? Sơ hở thật sự, sơ hở duy nhất lại chính là bẫy!"
+    },
+    "17": {
+      "issue": "Từ 'đỗi' trong 'cổ tay một đỗi' dùng sai hoặc không thông dụng ở ngữ cảnh này.",
+      "suggestion": "Mạnh Kỳ nén lại kinh ngạc, cổ tay khẽ rung, trường kiếm thuận theo dòng xoáy chuyển động, tăng gấp đôi tốc độ đâm xuyên qua, thọc thẳng vào ngực lão giả."
+    },
+    "18": {
+      "issue": "Từ 'kiếm chủy' không thuần Việt, 'đường bên cạnh mũi đâm' khó hiểu.",
+      "suggestion": "Nhưng đúng lúc này, mũi kiếm của lão giả lại chắn ngang đường đâm của Mạnh Kỳ, né qua trường kiếm, tựa như hắn tự chủ động đưa cổ tay đâm vào vậy!"
+    },
+    "20": {
+      "issue": "Cụm 'trường kiếm một nhát vung lên' nghe lủng củng, lậm cấu trúc '长剑一挑'.",
+      "suggestion": "Mạnh Kỳ thân hình hơi cúi, cưỡng ép biến chiêu, trường kiếm hất lên lướt qua mũi kiếm, rồi chéo chỉ vào cổ họng lão giả."
+    },
+    "24": {
+      "issue": "Dư chữ 'trường kiếm một triển' (lọt chữ Hán chưa dịch) và cụm 'sơ hở nối tiếp bẫy' chưa mượt.",
+      "suggestion": "Lão giả thừa thế không tha, trường kiếm triển khai, vô số biến hóa sinh ra tựa như kết thành một tấm mạng nhện, tầng tầng lớp lớp, sơ hở lồng trong bẫy, bẫy lồng trong sơ hở, khiến người ta hoa mắt chóng mặt."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '狼狈' trong câu dịch.",
+      "suggestion": "...nhưng Độc Cô Cửu Kiếm của hắn cũng không chật vật đến thế, dường như bị người ta dắt mũi..."
+    },
+    "30": {
+      "issue": "Từ 'phôi pha' dùng không chuẩn nghĩa với '浮躁' (nóng nảy, nôn nóng, xao động).",
+      "suggestion": "Nước chảy róc rách, tiếng đàn lọt tai, sự nôn nóng trong lòng Mạnh Kỳ bỗng chốc tan biến..."
+    },
+    "31": {
+      "issue": "Lỗi chính tả gõ phím 'mã, thách' và thô cứng ở 'vô cùng biến hóa'.",
+      "suggestion": "Trong mắt hắn, muôn vàn biến hóa của kiếm chiêu biến mất, không còn quẩn quanh trong lòng, thứ hắn thấy, thứ hắn nhìn, là những động tác đơn giản nhất như phách, đâm, hất, gạt, quét,挑... từng chấm từng nét, lấp đầy tầm mắt."
+    },
+    "33": {
+      "issue": "Cụm 'trường kiếm một cái ngang trước ngực' dịch sát máy móc từ '长剑一下横在胸口'.",
+      "suggestion": "Mạnh Kỳ tâm có sở ngộ, tâm thần bị dẫn dắt, trường kiếm bỗng hoành ngang trước ngực."
+    },
+    "35": {
+      "issue": "Cụm 'Trong lòng Mạnh Kỳ một hỉ' lậm cấu trúc Hán ngữ.",
+      "suggestion": "Trong lòng Mạnh Kỳ mừng thầm, đang định phản kích..."
+    },
+    "40": {
+      "issue": "Dịch 'Eo' không chuẩn nghĩa của '恐怕' (có lẽ/ e rằng/ e là). Cụm 'Mông Kim Cương' lệch âm với tên nhân vật trong từ điển (Mang 金刚 -> Mãng Kim Cương).",
+      "suggestion": "E rằng vẫn chỉ có thể vận dụng Kim Chung Tráo... và Mãng Kim Cương."
+    },
+    "42": {
+      "issue": "Cụm 'vậy là bại trận' dịch thêm thắt và cứng nhắc so với nguyên văn '便落败'.",
+      "suggestion": "Mạnh Kỳ dễ thở hơn chút ít, hóa ra nếu bản thân không lĩnh hội được chút ít đạo lý kiếm đạo, e rằng ngay cả việc rút kiếm phòng thủ cũng không làm nổi là đã bại trận."
+    },
+    "43": {
+      "issue": "Cụm 'Kiếm đạo chi đạo' lặp từ; 'trút bỏ' chưa thoát nghĩa chữ '卸宰' (chia cắt, lóc thịt/chặt bỏ); 'chạy vạy' không hợp cảnh chiến đấu.",
+      "suggestion": "“Đạo của kiếm pháp, không ngoài hai loại... phân giải, tước bỏ, áp chế kiếm chiêu đối phương dễ như trở bàn tay, loại sau diễn hóa vạn pháp, cùng tận biến hóa, tầng tầng tính toán, khiến người ta mệt mỏi ứng phó, khó thoát khó phá.”"
+    },
+    "48": {
+      "issue": "Cụm 'cho con đường sai lầm trong kiếm pháp của bản thân' dịch lủng củng và tối nghĩa.",
+      "suggestion": "Điều này không chỉ có ích cho việc tiêu hóa hấp thu Độc Cô Cửu Kiếm, giúp ích cho những chỗ rẽ sai lầm trong kiếm pháp của bản thân, mà còn mang lại cho hắn một góc nhìn khác về “Thiên Đao”."
+    },
+    "49": {
+      "issue": "Lỗi chính tả 'Tiên phú' thay vì 'Thiên phú'.",
+      "suggestion": "“Thiên phú của ngươi rất tốt..."
+    },
+    "52": {
+      "issue": "Thiếu động từ 'động' ở vị trí 'Trong lòng Mạnh Kỳ động'.",
+      "suggestion": "Trong lòng Mạnh Kỳ khẽ động, thốt lên..."
+    },
+    "55": {
+      "issue": "Cụm 'thiếu gì mà dùng hắn' dịch sai ý của '少不得用他' (không thể thiếu hắn / chắc chắn sẽ trọng dụng hắn).",
+      "suggestion": "“Nói với Lục Quan, ai lên làm hoàng đế cũng đều phải trừ bỏ Tây Lỗ, chắc chắn sẽ phải trọng dụng hắn, cứ kiên nhẫn chờ đợi là được, đừng vội vã nương nhờ.”"
+    },
+    "56": {
+      "issue": "Cụm 'Mạnh Kỳ thở dài một hơi' không sát bằng 'thở phào một hơi' (长吐了一口气).",
+      "suggestion": "Phào, Mạnh Kỳ thở phào một hơi, may mà Kiếm Hoàng không có địch ý..."
+    },
+    "58": {
+      "issue": "Dịch 'nàng vừa rồi lẽ ra đã có thể tự mình đào tẩu' làm sai nghĩa gốc '她刚才竟然没有选择自己逃走' (nàng vậy mà vừa rồi không chọn cách tự mình bỏ chạy).",
+      "suggestion": "Mạnh Kỳ liếc nhìn nàng, trong lòng hơi cảm động, nàng vừa rồi vậy mà không chọn cách tự mình bỏ chạy: “Đúng, đây cũng là ý của ta..."
+    },
+    "60": {
+      "issue": "Cụm từ 'thẩm thời độ thế' giữ nguyên âm Hán Việt nghe rất cứng và lậm văn phong Trung Quốc.",
+      "suggestion": "Tuy nhiên, lựa chọn của hắn không phải vì bất mãn, mà là xét theo thời thế, mục tiêu của hắn là Lục Quan bái tướng, chứ không phải vị hoàng tử cụ thể nào kế vị!"
+    },
+    "62": {
+      "issue": "'vân quặc ba quy' là phiên âm thô của 云谲波诡, chưa được thuần Việt hóa.",
+      "suggestion": "“Chúng ta đều không có kinh nghiệm triều đường phức tạp biến ảo, phải hỏi Lục Quan.” Nguyễn Ngọc Thư vẫn giọng thanh lãnh nói."
+    },
+    "64": {
+      "issue": "Cụm 'đảng viên hoàng gia' mang màu sắc chính trị hiện đại không phù hợp với văn phong võ hiệp.",
+      "suggestion": "Trong dịch quán, nghe Mạnh Kỳ thuật lại hiện trạng kinh sư và lời nhắn của Kiếm Hoàng, Lục Quan cười khổ: “Lục mỗ trên người chỉ có quân tâm Thiết Sơn quân hư vô phiêu miểu, lấy gì can dự tranh đoạt hoàng vị? Ta sẽ sớm yết kiến Hữu Tướng, làm phe hoàng phái kiên định, ai kế đại thống liền ủng hộ người đó.”"
+    },
+    "65": {
+      "issue": "'đầu tư vào chức quan nhàn tản' dịch từ '投置闲散' chưa thoát nghĩa, nghe lủng củng.",
+      "suggestion": "Hắn trầm ngâm một lúc rồi nói: “Thực ra, cũng không phải ai lên ngôi hoàng đế cũng cần dùng đến ta. Nếu vị hoàng tử nào đã bí mật đạt được thỏa thuận nghị hòa với Tây Lỗ, cục diện dịu bớt, ta e rằng lại phải lui về nhàn tản. Nhưng như vậy cũng tốt, bách tính tránh được họa đao binh, chỉ hy vọng đừng nhượng bộ quá nhiều.”"
+    },
+    "66": {
+      "issue": "Tên sông '裴河' được dịch là 'Tề Hà' (sai chữ裴 - Bùi thành Tề), ngoài ra chữ '陈兵' nên dịch là 'đóng quân' hoặc 'trấn thủ' thay vì 'bày binh'.",
+      "suggestion": "Mạnh Kỳ khẽ nhíu mày, đúng vậy, nếu là tình huống bình thường, tranh đoạt hoàng vị cũng chỉ là chuyện của mấy vị hoàng tử và thế lực phía sau. Nhưng bây giờ, Tây Lỗ đóng quân ở thượng lưu Bùi Hà, bất cứ lúc nào cũng có thể nam hạ, lựa chọn của họ cũng ảnh hưởng đến sự biến động của ngai vàng."
+    }
+  }
+}

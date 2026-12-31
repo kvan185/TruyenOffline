@@ -60,15 +60,20 @@ export default async function ChapterPage({
     );
   }
 
-  const ip = getClientIpFromHeaders(reqHeaders);
-  const rate = checkChapterRateLimit(ip, 45, 300);
-  if (!rate.allowed) {
-    return (
-      <main className="shell" style={{ padding: '48px 16px', textAlign: 'center' }}>
-        <h1>Đọc quá nhanh</h1>
-        <p>Đạo hữu thao tác quá nhanh, vui lòng nghỉ ngơi một lát rồi tải lại trang.</p>
-      </main>
-    );
+  const isPrefetch =
+    reqHeaders.get('next-router-prefetch') === '1' ||
+    reqHeaders.get('purpose') === 'prefetch';
+  if (!isPrefetch) {
+    const ip = getClientIpFromHeaders(reqHeaders);
+    const rate = checkChapterRateLimit(ip, 45, 300);
+    if (!rate.allowed) {
+      return (
+        <main className="shell" style={{ padding: '48px 16px', textAlign: 'center' }}>
+          <h1>Đọc quá nhanh</h1>
+          <p>Đạo hữu thao tác quá nhanh, vui lòng nghỉ ngơi một lát rồi tải lại trang.</p>
+        </main>
+      );
+    }
   }
 
   const novel = getNovelBySlug(slug);
@@ -82,7 +87,10 @@ export default async function ChapterPage({
   const cookieStore = await cookies();
   const token = cookieStore.get(SESSION_COOKIE_NAME)?.value;
   const userId = verifySessionToken(token);
-  const user = userId ? await findUserById(userId) : null;
+  const [user, rankLimits] = await Promise.all([
+    userId ? findUserById(userId) : Promise.resolve(null),
+    getOrSyncNovelRankLimits(novel.slug, novel.chapterCount),
+  ]);
 
   const cultivation = getCultivationInfo(
     user?.cultivationExp || 0,
@@ -90,8 +98,6 @@ export default async function ChapterPage({
     user?.totalPaid || 0,
     { aptitude: user?.aptitude }
   );
-
-  const rankLimits = await getOrSyncNovelRankLimits(novel.slug, novel.chapterCount);
   const idx = novel.chapters.findIndex((c) => c.id === chapId);
   const chapterIndex = idx >= 0 ? idx + 1 : chapId;
   const access = evaluateChapterAccess(
@@ -110,6 +116,7 @@ export default async function ChapterPage({
       novelTitle={novel.novel}
       novelOriginal={novel.original}
       novelAuthor={novel.author}
+      novelCover={novel.cover}
       chapter={safeChapter}
       prevChapter={prev}
       nextChapter={next}

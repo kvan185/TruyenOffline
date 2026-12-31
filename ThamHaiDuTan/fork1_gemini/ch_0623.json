@@ -1,0 +1,45 @@
+{
+  "id": 623,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 6,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh 'Talan' trong tên nhân viên",
+      "suggestion": "Thành 'Talan' kết hợp với '艾尔' nên dịch đồng nhất, hoặc sửa thành 'Talan · El' hoặc 'Talan-El'."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh 'Talan'",
+      "suggestion": "Đồng nhất cách viết tên nhân vật."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh 'Talan'",
+      "suggestion": "Đồng nhất cách viết tên nhân vật."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh 'Talan'",
+      "suggestion": "Đồng nhất cách viết tên nhân vật."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Đổi đại từ xưng hô từ 'anh' sang 'ông ta' không nhất quán với các đoạn trước.",
+      "suggestion": "Thành 'anh' cho đồng bộ với toàn cảnh."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Tên riêng Tarlan艾尔 bị lẫn tiếng Việt và chữ Trung.",
+      "suggestion": "Tarlan-Er hoặc Tarlan"
+    },
+    "38": {
+      "issue": "Dùng từ 'khí thể' là từ Hán Việt cứng nhắc.",
+      "suggestion": "khí nóng áp suất cao"
+    },
+    "50": {
+      "issue": "Dịch thừa từ '唯一' (duy nhất) không có trong nguyên tác CN, làm lệch nghĩa.",
+      "suggestion": "Cô nghe thấy tiếng thì thầm lan tỏa trong gió..."
+    },
+    "64": {
+      "issue": "Câu 'thế giới thực, đại sự — cha nên quay về ngay' cấu trúc hơi lủng củng, lậm văn phong Trung Quốc.",
+      "suggestion": "“Cha, ở thế giới thực đã xảy ra chuyện lớn rồi... Cha hãy mau quay về đi.”"
+    }
+  }
+}

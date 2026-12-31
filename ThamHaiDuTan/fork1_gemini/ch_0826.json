@@ -1,0 +1,21 @@
+{
+  "id": 826,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "39": {
+      "issue": "Dịch sai từ '镜面' (mặt gương) thành 'gương mặt'.",
+      "suggestion": "tất cả đều là 'mặt gương' muôn hình muôn vẻ chứ?"
+    },
+    "41": {
+      "issue": "Cụm 'Chúc mừng chuyến hành trình này' chưa sát nghĩa với '敬这次旅途' (Nâng ly vì/chúc cho chuyến hành trình này).",
+      "suggestion": "Nâng ly cho chuyến hành trình này."
+    },
+    "51": {
+      "issue": "Thứ tự trạng ngữ 'nhìn rất nghiêm túc từng người' chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "nhìn chăm chú và đầy nghiêm túc vào từng người ngồi đối diện ở phía bên kia bàn dài,"
+    }
+  }
+}

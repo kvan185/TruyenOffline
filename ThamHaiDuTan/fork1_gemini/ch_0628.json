@@ -1,0 +1,37 @@
+{
+  "id": 628,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'hải trình' (danh từ) làm động từ ('đang hải trình') nghe cứng và Hán Việt.",
+      "suggestion": "đang lướt sóng ra khơi"
+    },
+    "16": {
+      "issue": "Dịch '龙骨木料' thành 'xuyên sống con tàu' là thừa chữ và dịch sai lệch ngữ cảnh (龍骨 là sống chính của tàu, không phải xương sống con người).",
+      "suggestion": "nguyên liệu sống chính của tàu"
+    },
+    "18": {
+      "issue": "Dịch '龙骨样本' là 'mẫu xương sống' (không chuẩn với thuật ngữ đóng tàu đã dùng ở các đoạn trên là 'sống chính').",
+      "suggestion": "mẫu sống chính"
+    },
+    "19": {
+      "issue": "Dịch '龙骨' thành 'xương sống' không chuẩn xác với thuật ngữ chuyên ngành đóng tàu.",
+      "suggestion": "sống chính"
+    },
+    "25": {
+      "issue": "Đại từ nhảy ngôi: 'ngài' không khớp với không gian ngữ cảnh thân mật hoặc tự xưng của Duncan.",
+      "suggestion": "Đổi 'ngài' thành 'tôi' hoặc 'anh' cho nhất quán."
+    },
+    "40": {
+      "issue": "Từ 'gáo nước' dịch từ '水桶' (thùng nước) là sai nghĩa.",
+      "suggestion": "Đổi 'gáo nước' thành 'thùng nước'."
+    },
+    "46": {
+      "issue": "Cụm 'Nơi thánh địa này' lặp từ và nghe cứng nhắc, không tự nhiên trong tiếng Việt.",
+      "suggestion": "Đổi thành 'Thánh địa này' hoặc 'Nơi thánh thiêng này'."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 782,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Câu VI dịch từ '低垂着' thành 'khép lại' là sai nghĩa gốc (vẫn là cúi xuống/hạ thấp xuống cùng với mắt), và cấu trúc câu dài bị lủng củng.",
+      "suggestion": "Phần thân thể nhợt nhạt ấy khẽ cúi xuống, những con mắt không phải của con người, nhưng dường như chứa đựng ánh sáng của nhân tính và trí tuệ ấy, cũng theo đó mà hạ thấp xuống."
+    },
+    "26": {
+      "issue": "Lỗi chính tả tiếng Việt: 'chúng sinh' ở trên nhưng dòng này lại gõ nhầm thành '终生' (chúng sinh).",
+      "suggestion": "“Treo lơ lửng trên đầu chúng sinh…” Duncan lập tức hiểu ra, “Ngươi đang nói đến Sáng Thế Giới ư?!”"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi bất hợp lý: Đoạn trước dùng 'anh' (các câu 22, 28, 29, 32), đến đây bỗng đổi thành 'chàng' ở cả hai vế.",
+      "suggestion": "Anh nhất thời khựng lại, giọng nói dịu dàng của Gomona thay anh thốt lên câu trả lời: “Để ngày tận thế ‘hoàn thành’.”"
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi: Ở câu 32 dùng 'anh', sang câu này lại đổi thành 'chàng'. Cần giữ nhất quán một đại từ xưng hô cho nhân vật Duncan trong lời kể.",
+      "suggestion": "Duncan không nói gì, anh chỉ nhíu chặt mày, vẻ mặt căng thẳng hơn bất kỳ lúc nào trước đây."
+    },
+    "39": {
+      "issue": "Đại từ nhảy ngôi: Tiếp tục dùng 'chàng'.",
+      "suggestion": "Rồi, anh chợt nghĩ đến một điều — những “tác phẩm” xuất hiện trong phòng của anh!"
+    },
+    "44": {
+      "issue": "Cụm 'sao mai tan rã' dịch từ '逸散的星光' chưa chính xác ngữ nghĩa (逸散 là tản mác, bay tản ra; 星光 là ánh sao, không phải sao mai).",
+      "suggestion": "những ánh sao tản mác lan tỏa ở rìa tầm nhìn"
+    },
+    "45": {
+      "issue": "Câu 'Tàu Lĩnh Hàng 2 tin rằng nó có thể mãi mãi không bao giờ biến được' lặp từ phủ định (mãi mãi không bao giờ) và chưa mượt.",
+      "suggestion": "Tàu Lĩnh Hàng 2 cho rằng nó có thể mãi mãi không thể biến giả thuyết đó thành lý thuyết và 'phương tiện' khả dụng"
+    }
+  }
+}

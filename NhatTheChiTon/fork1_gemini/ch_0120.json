@@ -1,0 +1,73 @@
+{
+  "id": 120,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 6,
+  "flagged_count": 16,
+  "flagged": {
+    "5": {
+      "issue": "Cụm từ 'treo đơn tại trường Hoa Tự' là dịch máy sai tên chùa và từ 'hangdan' (掛單 - tá túc trong chùa). 长华寺 là Trường Hoa Tự hoặc Thường Hoa Tự tùy ngữ cảnh, nhưng ở đây cần dịch thoát ý là tá túc/trụ trọ tại chùa.",
+      "suggestion": "dù tá túc tại Thường Hoa Tự mấy chục ngày"
+    },
+    "10": {
+      "issue": "Cụm từ 'tự động tự giác chuyển hóa thành \"cao tăng trạng thái\"' lậm cấu trúc tiếng Trung và văn phong hiện đại.",
+      "suggestion": "tự giác nhập vào trạng thái cao tăng"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Từ '老奸巨猾' để nguyên chữ Hán chưa dịch.",
+      "suggestion": "lão gian cự trá"
+    },
+    "16": {
+      "issue": "Cụm từ 'ngắn hạn còn khá áp dụng' nghe cứng và lạ tai.",
+      "suggestion": "tạm thời dùng khá tốt"
+    },
+    "21": {
+      "issue": "Dịch nguyên văn thành ngữ Hán 'thạch tha sơn' nghe rất cứng và lậm cấu trúc Hán ngữ.",
+      "suggestion": "có thể làm ngọc đá khác núi để tu luyện kiếm pháp / có thể dùng làm đá từ núi khác để mài giũa kiếm pháp"
+    },
+    "25": {
+      "issue": "Cụm từ 'quà hay thì không hay, không hay thì cũng chẳng phải' dịch chưa thoát ý và hơi lủng củng.",
+      "suggestion": "Nếu đi cùng họ, tặng quà cao cấp thì không ổn, mà tầm thường cũng chẳng xong."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Lỗi chính tả '铺面一股寒气', từ đúng phải là '扑面'. Tiếng Việt dịch 'bao trùm' chưa sát nghĩa 'phả vào mặt'.",
+      "suggestion": "tựa như đúc bằng hàn băng, một luồng hàn khí phả thẳng vào mặt."
+    },
+    "45": {
+      "issue": "Cụm 'sắc khí' là từ Hán Việt dịch thô từ 锐气 (nhuệ khí).",
+      "suggestion": "Đoạn Hướng Phi sững sờ, thở dài một tiếng: “Tháng năm không tha ai, lão phu so với Cái Viễn, rốt cuộc vẫn thiếu một chút nhuệ khí. Hai năm nay hắn không xuất hiện trong giang hồ, xem ra là chuyên tâm khai mở tinh thần bí tàng.”"
+    },
+    "46": {
+      "issue": "Cụm 'xuân sắc' không phù hợp ngữ cảnh tuổi tác nam giới.",
+      "suggestion": "Cái Viễn nhỏ hơn hắn hơn mười tuổi, đang ở độ tuổi tráng niên, sung sức nhất."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Còn sót 4 chữ Trung Quốc '劣迹斑斑' trong ngoặc đơn.",
+      "suggestion": "Với tư cách là Tái Thế Thiên Ma, Cái Viễn tay đầy máu tanh, tội ác chồng chất, Mạnh Kỳ không cần nể nang."
+    },
+    "55": {
+      "issue": "Lỗi nhảy ngôi đại từ nhân xưng từ 'hắn' sang 'ta' không đồng nhất với văn bản gốc (Toàn văn dùng ngôi thứ ba nội tâm: An Quốc Tà... hắn... hắn...).",
+      "suggestion": "Đối mặt với An Quốc Tà, chỉ có thể tốc chiến tốc thắng, một khi hắn lấy lại hơi thở, định thần lại, dù bị trọng thương thì hắn vẫn chạy thoát, đến lúc đó kẻ gặp nguy hiểm chính là mình!"
+    },
+    "59": {
+      "issue": "Lỗi chính tả '弃可错过' bị dịch thành '弃可' (chắc là gõ nhầm chữ 岂). Bản dịch dùng 'sao có thể' là đúng ý nhưng câu trước có chữ '广悳场' bị lệch phông chữ Hán (悳 là chữ cổ của 德).",
+      "suggestion": "Sự kiện võ lâm trọng đại như thế sao có thể bỏ lỡ? Vì vậy, hễ ai kịp đến, từ giang hồ hảo hán, đại hiệp cho đến ma đầu, đều tụ tập tại Trường Hoa Tự, chiếm kín mít mái nhà, ngọn cây và xung quanh quảng trường Quảng Đức."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

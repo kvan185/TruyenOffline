@@ -1,0 +1,41 @@
+{
+  "id": 248,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Tên riêng 'Bảo tàng Nhân hình Mộng Du' không khớp với bản gốc '蔷薇人形馆' (Quán Nhân hình Tường Vi).",
+      "suggestion": "Chủ nhân của Quán Nhân hình Tường Vi đã lục lọi trong kho hàng rất lâu..."
+    },
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '打仗' vào câu tiếng Việt.",
+      "suggestion": "...Còn anh trai lại chạy đi đánh trận với người ta..."
+    },
+    "9": {
+      "issue": "Lọt tiếng Anh 'first sight' vào câu tiếng Việt.",
+      "suggestion": "'Yêu từ cái nhìn đầu tiên là chuyện tốt, nhưng tôi nghĩ việc vượt qua biên giới thành bang...'"
+    },
+    "15": {
+      "issue": "Đại từ nhân xưng chuyển đổi bất nhất từ 'chàng' (ở các câu trước) sang 'hắn'.",
+      "suggestion": "Đối phương rõ ràng là nhắm thẳng vào chàng."
+    },
+    "16": {
+      "issue": "Đại từ nhân xưng chuyển đổi bất nhất từ 'chàng' sang 'hắn'.",
+      "suggestion": "...rồi lại bỏ chạy ngay khi chàng lộ diện — chuỗi hành động ấy..."
+    },
+    "17": {
+      "issue": "Đại từ nhân xưng chuyển đổi bất nhất từ 'chàng' sang 'hắn'.",
+      "suggestion": "...Tirian khẽ nhíu mày, dường như lờ mờ nghĩ ra điều gì, chàng ngẩng đầu lên..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '坦然'",
+      "suggestion": "thản nhiên"
+    },
+    "50": {
+      "issue": "Đại từ nhảy ngôi từ hắn sang anh (Tirian được gọi là hắn ở các đoạn trước)",
+      "suggestion": "Hắn vừa lẩm bẩm vài từ, bỗng cảm nhận khí tức xung quanh thay đổi, một luồng cảnh báo dâng lên tức thì. Hắn giật mình quay đầu nhìn về phía phát ra khí tức..."
+    }
+  }
+}

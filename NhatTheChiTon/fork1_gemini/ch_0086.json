@@ -1,0 +1,53 @@
+{
+  "id": 86,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '嘿嘿' trong câu dịch.",
+      "suggestion": "Thay '嘿嘿' bằng 'hắc hắc'."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Tên địa danh ‘葬神沙漠’ (Táng Thần Sa Mạc) bị dịch sai thành ‘Mai Thần Sa Mạc’, chữ 葬 (táng) bị nhầm thành 梅 (mai).",
+      "suggestion": "Táng Thần Sa Mạc"
+    },
+    "31": {
+      "issue": "Tên võ công ‘冤魂十八拍’ bị dịch sai thành ‘Oan Hồn Thập Bát Bại’, chữ 拍 (phách/vỗ/đánh) bị nhầm thành 败 (bại).; Địa danh ‘死亡瀚海’ bị dịch ngược thứ tự thành ‘Hãn Hải tử thần’, và ‘葬神沙漠’ lại tiếp tục bị dịch sai thành ‘Mai Thần Sa Mạc’.",
+      "suggestion": "Tử Vong Hãn Hải, Táng Thần Sa Mạc"
+    },
+    "36": {
+      "issue": "Địa danh ‘葬神山’ (Táng Thần Sơn) tiếp tục bị dịch sai thành ‘Mai Thần Sơn’ do nhầm chữ 葬 thành 梅.",
+      "suggestion": "Táng Thần Sơn"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '竖耳' chưa được dịch.",
+      "suggestion": "dựng tai lắng nghe"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '屈指' chưa được dịch.",
+      "suggestion": "cong ngón tay gõ nhẹ lên mặt bàn"
+    },
+    "60": {
+      "issue": "Chữ '抢' có nghĩa là cướp/giật, dịch là 'đụng đến' chưa sát nghĩa gốc.",
+      "suggestion": "Tốt nhất đừng cướp mấy tên hòa thượng kiểu này."
+    },
+    "62": {
+      "issue": "Câu '放亮招子' là tiếng lóng giang hồ (mở to mắt ra, chùi sạch mắt ra mà nhìn), dịch 'mở mắt ra cho rộng' hơi văn phong hiện đại.",
+      "suggestion": "Hai ngươi mở to mắt chó ra mà nhìn cho rõ"
+    }
+  }
+}

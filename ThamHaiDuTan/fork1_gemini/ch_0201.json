@@ -1,0 +1,41 @@
+{
+  "id": 201,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'dưỡng ẩm' (giữ ẩm da) cho gió biển là không phù hợp ngữ cảnh.",
+      "suggestion": "cảm nhận hơi thở của gió biển"
+    },
+    "12": {
+      "issue": "Từ 'khiếm nhã' lệch nghĩa với '亵渎' (báng bổ/xúc phạm thần linh).",
+      "suggestion": "báng bổ"
+    },
+    "13": {
+      "issue": "Vế cuối 'hải tặc gầm rú bỗng nhiên bùng nổ' bị đứt mạch nghĩa và dịch sai từ sóng biển (浪).",
+      "suggestion": "tiếng sóng biển gầm thét đột nhiên bùng nổ!"
+    },
+    "20": {
+      "issue": "Dùng từ 'tính năng sống' không tự nhiên trong văn cảnh sinh học/tiểu thuyết.",
+      "suggestion": "sức sống"
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'của' thành 'cục/chút' hoặc sai dấu hỏi ngã ('làm ông loạng choạng suýt ngã' ổn nhưng '吹的一个踉跄' dịch thoát ý hơn là 'kém chao đảo').",
+      "suggestion": "khiến ông lảo đảo suýt ngã"
+    },
+    "40": {
+      "issue": "Cụm '老人' dịch là 'Người già' nghe khô khan và mang tính khái quát, trong văn cảnh tiểu thuyết thường dịch là 'ông lão' để hợp cảm xúc.",
+      "suggestion": "Ông lão vô thức bước nhanh hơn."
+    },
+    "44": {
+      "issue": "Thiếu từ 'chỉ' trong cấu trúc bị động/khẳng định tiếng Trung '只会被...吞噬' (chỉ bị... nuốt chửng).",
+      "suggestion": "“Phía trước không có sự cứu rỗi... Thành bang Pland chỉ bị nuốt chửng bởi một thảm họa khác!”"
+    },
+    "49": {
+      "issue": "Từ '水洒落在地板上' (nước văng/rơi vãi trên sàn) dịch thành 'nước trên người nhỏ lã chã xuống sàn' làm lệch nghĩa gốc (洒落: văng vãi, tạt ra).",
+      "suggestion": "Morris loạng choạng bước thêm vài bước, nước trên người văng vãi xuống sàn, không gian trong nhà ấm áp và sáng sủa khiến anh thoáng chốc chưa kịp thích nghi."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 544,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 6,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '塔兰·艾尔' chưa được dịch thành Talan Air (hoặc giữ theo tên tiếng Việt nếu có, nhưng ở đây bị kẹt tên Trung lai tiếng Anh).",
+      "suggestion": "Talan Air"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung '容器' trong câu dịch.",
+      "suggestion": "cái bình lớn / vật chứa khổng lồ"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '塔兰·艾尔'.",
+      "suggestion": "Talan Air"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '塔兰·艾尔' (xuất hiện 2 lần trong câu).",
+      "suggestion": "Talan Air"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '蠕' trong 'Nhật luân蠕 biến'.",
+      "suggestion": "Nhật luân nhung biến"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '蠕' trong 'Nhật luân蠕 biến'.",
+      "suggestion": "Nhật luân nhung biến"
+    },
+    "40": {
+      "issue": "Cụm 'mở lá thư một cách thoáng qua' nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "mở lá thư lướt qua / mở thư đọc lướt qua"
+    },
+    "43": {
+      "issue": "Lỗi lậm cấu trúc Hán và lủng củng ('vị thầy lão', 'người giống như một người đưa ra câu đố, và nặng lòng đầy oán hận').",
+      "suggestion": "Rõ ràng, vị lão niên cả đời dạy dỗ biết bao học trò, luôn tuân thủ nguyên tắc 'truyền đạt kiến thức phải ngắn gọn, súc tích và dễ hiểu', nay lại tỏ ra cực kỳ bất mãn và vô cùng oán hận với tên tín đồ tà giáo mang dáng vẻ của một kẻ gieo rắc câu đố được nhắc đến trong thư."
+    },
+    "45": {
+      "issue": "Thiếu sót dấu ngoặc kép hoặc chưa đồng bộ tên gọi dị tượng/sự kiện.",
+      "suggestion": "Đêm Trường lần thứ tư... Con Tàu Hứa Nguyện... Mặt trời trở nên 'ôn hòa' hơn cùng với hoàng hôn đang đến gần, và... 'hốc trống' đang dần mở rộng xuất hiện cùng với một 'biến số' nào đó..."
+    },
+    "46": {
+      "issue": "Dùng từ 'mê tín dị đoan' không sát nghĩa với thế giới quan dị giáo trong truyện.",
+      "suggestion": "những lời lẽ thần kinh kỳ quái / những lời lảm nhảm kỳ quái"
+    },
+    "51": {
+      "issue": "Lỗi lọt tiếng Anh ('Bò Crawl').",
+      "suggestion": "Vua Bò Trườn"
+    },
+    "56": {
+      "issue": "Dùng từ 'mọc lên' cho thiên thể/mặt trời nhân tạo thời cổ đại không hợp ngữ cảnh văn học.",
+      "suggestion": "Con 'mắt' được đưa lên bầu trời từ thời Cổ Quốc Crete ấy..."
+    }
+  }
+}

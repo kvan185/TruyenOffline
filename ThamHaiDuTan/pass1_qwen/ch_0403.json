@@ -1,0 +1,348 @@
+{
+  "id": 403,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 6,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    },
+    {
+      "id": 23,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 24,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第403章 枯竭的真相",
+      "vi": "Chương 403: Sự thật về sự cạn kiệt"
+    },
+    {
+      "id": 1,
+      "cn": "带领着一小队全副武装的守卫者，阿加莎离开了教会部队建立的推进据点，他们穿过几道由简易工事和射击位临时构筑的栅栏，又穿过一道被瓦斯灯照亮的路口，最终抵达了一条分支走廊的最深处。",
+      "vi": "Dẫn theo một đội nhỏ Người Thủ Vệ trang bị vũ khí đầy đủ, Agatha rời khỏi cứ điểm tiền tiêu do quân đội Giáo hội thiết lập. Họ vượt qua vài hàng rào tạm bợ dựng bằng công sự đơn giản và các vị trí bắn, đi qua một ngã tư được chiếu sáng bằng đèn ga, rồi tiến đến tận cùng một hành lang nhánh."
+    },
+    {
+      "id": 2,
+      "cn": "墙壁上镶嵌的瓦斯灯发出轻微的嘶嘶声，古老的管道系统供气不稳，令那灯光显得有些摇曳、昏暗，而在不甚明亮的灯光下，可以看到有一道漆黑而厚重的合金大门正静静伫立在走廊末端。",
+      "vi": "Những chiếc đèn ga gắn trên tường phát ra tiếng xì xì nhẹ, hệ thống đường ống cổ xưa cung cấp khí không ổn định, khiến ánh sáng trở nên chập chờn, u ám. Trong ánh đèn mờ nhạt ấy, có thể thấy một cánh cửa hợp kim đen kịt, dày nặng đang lặng lẽ sừng sững ở cuối hành lang."
+    },
+    {
+      "id": 3,
+      "cn": "手杖与鞋跟叩击地面的响声在走廊中空洞回响，阿加莎来到了那扇大门前——或许是因为时间过去太久，这扇门的密封其实已经出了问题，两扇闸门之间可以看到一条狭窄的缝隙，而原本封在门闩上的铅块则似乎是受过不明冲击，中间可见明显的拉伸、撕裂迹象。",
+      "vi": "Tiếng gõ của gậy và gót giày vang vọng trống rỗng trong hành lang, Agatha đã đến trước cánh cửa lớn — có lẽ vì thời gian trôi qua quá lâu, hệ thống niêm phong của cánh cửa này thực chất đã gặp vấn đề, giữa hai tấm cổng có thể nhìn thấy một khe hở hẹp, còn khối chì vốn được niêm phong trên then cửa dường như đã chịu một cú va chạm không rõ nguồn gốc, phần giữa có dấu hiệu giãn dài và xé rách rõ rệt."
+    },
+    {
+      "id": 4,
+      "cn": "大门一侧的铭牌上，可看到寒霜市政厅留下的钢印。",
+      "vi": "Trên tấm biển đồng gắn ở một bên cánh cửa lớn, có thể thấy dấu ấn thép do Thị chính Sương Giá đóng lại."
+    },
+    {
+      "id": 5,
+      "cn": "这就是探索部队在这地下深处的发现，是她与执政官温斯顿提到的、位于第二水路中心区域的古怪大门。",
+      "vi": "Đây chính là phát hiện của đội thám hiểm tại tầng sâu dưới lòng đất, cánh cửa kỳ quái nằm ở khu vực trung tâm của Tuyến đường Thủy thứ hai mà bà từng đề cập cùng Chấp Chính Quan Winston."
+    },
+    {
+      "id": 6,
+      "cn": "市政厅封锁了这个地方，执政官本人却对这扇门的存在一无所知——与这扇门有关的资料已经遗失，它或许可以追溯到女王时代刚刚结束的那个混乱年代，动**的局势让这扇门以及门背后的秘密都消失在了众人的记忆里。",
+      "vi": "Ủy ban thành phố đã phong tỏa nơi này, bản thân Chấp Chính Quan lại hoàn toàn không hay biết về sự tồn tại của cánh cửa—những tư liệu liên quan đến nó đã thất lạc, có lẽ nó có từ những năm tháng hỗn loạn ngay sau khi thời đại Nữ Hoàng kết thúc, tình thế động ** đã khiến cánh cửa cùng bí mật phía sau nó chìm vào quên lãng trong ký ức của mọi người."
+    },
+    {
+      "id": 7,
+      "cn": "这后面会是那些湮灭教徒藏身的巢穴吗？抑或者寒霜女王蕾·诺拉留给世人的谜团？",
+      "vi": "Liệu phía sau kia có phải là hang ổ ẩn náu của những tín đồ Diệt Vong? Hay là một bí ẩn mà Nữ Hoàng Sương Giá Lenora để lại cho thế gian?"
+    },
+    {
+      "id": 8,
+      "cn": "阿加莎伸出手，轻轻触碰着粗糙厚重的合金门板，指尖传来的触觉不知为何显得有些迟钝麻木，只有那股冰凉格外清晰。",
+      "vi": "Agatha đưa tay ra, nhẹ nhàng chạm vào tấm cửa hợp kim thô ráp, dày cộp. Cảm giác truyền qua đầu ngón tay vì lý do nào đó trở nên tê dại, chỉ có cái lạnh buốt là rõ mồn một."
+    },
+    {
+      "id": 9,
+      "cn": "“要打开这扇门吗？”一名黑衣守卫上前半步问道，“执政官那边的许可已经下来了……”",
+      "vi": "“Có nên mở cánh cửa này không?” Một Người Thủ Vệ mặc đồ đen bước lên nửa bước hỏi, “Lệnh của Chấp Chính Quan đã được ban hành rồi…”"
+    },
+    {
+      "id": 10,
+      "cn": "“温斯顿先生确实下达了许可，但这种在黑暗中尘封多年的大门不能贸然打开，”阿加莎轻轻摇了摇头，“它背后可能封印着危险的东西——我先去对面查看一下情况。”",
+      "vi": "“Ông Winston quả thực đã cấp phép, nhưng những cánh cửa bị phong ấn trong bóng tối suốt nhiều năm như thế này không thể mở một cách liều lĩnh,” Agatha khẽ lắc đầu, “Phía sau nó có thể đang giam giữ thứ gì đó nguy hiểm — tôi sẽ sang bên kia kiểm tra tình hình trước.”"
+    },
+    {
+      "id": 11,
+      "cn": "附近的守卫者们立刻明白了长官的意图，向后退开。",
+      "vi": "Những Người Thủ Vệ gần đó lập tức hiểu ý chỉ huy, lui về phía sau."
+    },
+    {
+      "id": 12,
+      "cn": "阿加莎则抬起头，看向两扇门板中间的那道裂隙，接着向前伸出手去。",
+      "vi": "Agatha ngẩng đầu, nhìn vào khe nứt hẹp giữa hai cánh cửa, rồi đưa tay về phía trước."
+    },
+    {
+      "id": 13,
+      "cn": "什么都没发生，她疑惑地皱了皱眉。",
+      "vi": "Không có gì xảy ra, cô nhíu mày đầy nghi hoặc."
+    },
+    {
+      "id": 14,
+      "cn": "一名黑衣守卫好奇地看过来：“出什么问题了吗？”",
+      "vi": "Một Người Thủ Vệ mặc đồ đen tò mò nhìn sang: \"Có vấn đề gì sao?\""
+    },
+    {
+      "id": 15,
+      "cn": "“……不，没有问题。”阿加莎摇了摇头，接着再度集中起注意力。",
+      "vi": "“……Không, không có vấn đề.” Agatha lắc đầu, rồi lại tập trung cao độ."
+    },
+    {
+      "id": 16,
+      "cn": "一股风终于在空地上卷起，她的身影在风中化作了灰白的雾团，这灰风在大门前盘旋了两下，随后钻入那道狭窄的缝隙。",
+      "vi": "Một luồng gió cuối cùng cũng cuộn lên trên khoảng đất trống, bóng dáng của cô tan biến trong gió thành một khối sương mù xám trắng. Luồng gió xám ấy xoáy quanh cánh cửa hai vòng, rồi chui vào khe hẹp."
+    },
+    {
+      "id": 17,
+      "cn": "“原地警戒，等守门人回来。”",
+      "vi": "“Cảnh giới tại chỗ, đợi Người Thủ Vệ quay về.”"
+    },
+    {
+      "id": 18,
+      "cn": "黑衣守卫的队长确认阿加莎穿过大门，松了口气，开始吩咐队员们在走廊中设置警戒位。",
+      "vi": "Đội trưởng của nhóm lính canh áo đen xác nhận Agatha đã qua cửa, thở phào nhẹ nhõm, bắt đầu ra lệnh cho các thành viên thiết lập vị trí cảnh giới trong hành lang."
+    },
+    {
+      "id": 19,
+      "cn": "而在另一边，那股灰白的旋风穿过大门缝隙之后进入了一片昏暗的空间，风盘旋了片刻，阿加莎的身影便从中凝聚出来。",
+      "vi": "Ở phía bên kia, cơn lốc xám trắng sau khi xuyên qua khe cửa đã tiến vào một không gian u ám. Gió xoáy một lúc, bóng dáng Agatha dần ngưng tụ lại từ trong đó."
+    },
+    {
+      "id": 20,
+      "cn": "守门人回过头，看了一眼自己来时的大门，又低头确认了一下自己身上的情况，下意识地皱了皱眉。",
+      "vi": "Người Thủ Vệ quay đầu, liếc nhìn cánh cửa mà mình vừa đi qua, rồi cúi xuống kiểm tra tình trạng trên người, vô thức nhíu mày."
+    },
+    {
+      "id": 21,
+      "cn": "为什么……平日里已经用习惯的神术今天使用起来却感觉有些生涩？甚至身体自己的响应速度都显得慢了几分？",
+      "vi": "Tại sao… Thần thuật vốn đã dùng quen thuộc bao ngày nay hôm nay lại cảm thấy có chút cứng nhắc? Thậm chí tốc độ phản ứng của cơ thể cũng chậm đi vài phần?"
+    },
+    {
+      "id": 22,
+      "cn": "片刻困惑之后，阿加莎摇了摇头，暂时将注意力放回到眼前的正事上。",
+      "vi": "Sau khoảnh khắc bối rối, Agatha lắc đầu, tạm thời quay lại tập trung vào việc trước mắt."
+    },
+    {
+      "id": 23,
+      "cn": "她看向四周，腰间的提灯散发出昏黄的光亮，驱散了这里萦绕的黑暗，四面八方的阴影中似乎潜藏着许多蠢蠢欲动的事物，但当她凝神看去的时候，那些黑暗中又都安静下来。",
+      "vi": "Cô nhìn quanh, ánh đèn lồng vàng vọt từ thắt lưng xua tan bóng tối bao trùm, trong những bóng râm tứ phía dường như ẩn náu vô số thứ đang蠢蠢欲 động, nhưng khi cô nín thở quan sát, chúng lại chìm vào tĩnh lặng."
+    },
+    {
+      "id": 24,
+      "cn": "一条潮湿阴暗的通道，四处还可以看到**的泥土和泛着金属光泽的石块，在提灯不甚明亮的光芒中，更可以看到用于支撑通道的横梁、支柱，以及散落在附近石堆旁的一些杂物。",
+      "vi": "Một hành lang ẩm ướt, tối tăm, nơi đâu cũng thấy những vệt bùn đất ** và những phiến đá lấp lánh ánh kim loại; dưới ánh đèn lồng mờ nhạt, có thể nhìn rõ hơn các xà ngang, cột chống đỡ hành lang, cùng vài ba thứ đồ lặt vặt nằm rải rác bên những đống đá gần đó."
+    },
+    {
+      "id": 25,
+      "cn": "阿加莎皱着眉，她判断出这里的景象不像是第二水路的一部分——正常的下水道走廊不是这个结构，这大门背后的空间……看上去更像是一条荒废已久的矿道。",
+      "vi": "Agatha nhíu mày. Cô nhận ra cảnh tượng nơi đây không giống một phần của tuyến đường thủy thứ hai — các hành lang cống ngầm bình thường không có cấu trúc như thế này. Không gian phía sau cánh cổng lớn... trông giống hệt một đường hầm khai thác đã bị bỏ hoang từ lâu."
+    },
+    {
+      "id": 26,
+      "cn": "矿道？",
+      "vi": "Hầm mỏ?"
+    },
+    {
+      "id": 27,
+      "cn": "阿加莎抬起头，若有所思地看着上方那潮湿黑暗的岩石顶棚，而她的目光却仿佛穿透了那厚厚的岩石和泥土，一直向上，直抵那些层层叠叠的通道、竖井、机械与坡道。",
+      "vi": "Agatha ngẩng đầu, ánh mắt trầm ngâm hướng lên phía vòm đá ẩm ướt, tối tăm. Tầm nhìn của nàng dường như xuyên thủng lớp đất đá dày đặc, vươn thẳng lên trên, chạm đến những tầng lớp đường hầm, giếng đứng, máy móc và dốc dẫn chồng chéo lên nhau."
+    },
+    {
+      "id": 28,
+      "cn": "沸金矿井。",
+      "vi": "Mỏ Kim Nấu."
+    },
+    {
+      "id": 29,
+      "cn": "这处第二水路位于城邦中心，其地下支路从沸金矿井周边交错穿行，相当一部分下水道甚至本就是女王时代矿井排水体系的一部分，而这些通道里距离矿道最近的地方……确实可能只隔着一扇门。",
+      "vi": "Con đường thủy thứ hai này nằm ở trung tâm thành bang, các nhánh ngầm của nó chằng chịt quanh khu vực Mỏ Kim Nấu. Phần lớn hệ thống cống rãnh vốn là một phần của mạng lưới thoát nước mỏ từ thời Nữ Hoàng, và khoảng cách từ những lối đi này đến hầm mỏ... thực sự có thể chỉ cách nhau một cánh cửa."
+    },
+    {
+      "id": 30,
+      "cn": "她沿着矿道慢慢向前走去，同时心中不断泛起越来越多的疑惑。",
+      "vi": "Cô chậm rãi tiến sâu vào lòng mỏ, trong lòng dấy lên ngày một nhiều những nghi hoặc."
+    },
+    {
+      "id": 31,
+      "cn": "这里只是一条矿道而已，甚至看上去还没有被黑暗彻底吞噬、扭曲，因为沸金本就是一种具备圣性的金属，岩石和泥土中蕴含的微量沸金足以像灯火和蒸汽一样抵御侵蚀——这样一条矿道，为什么会被那么一扇大门郑重其事地封锁起来？",
+      "vi": "Đây chỉ là một đường hầm khai thác, thậm chí trông còn chưa bị bóng tối nuốt chửng và biến dạng hoàn toàn, bởi Kim Nung vốn là một kim loại mang tính thần thánh, lượng vi mô của nó ẩn chứa trong đá và đất đủ sức chống lại sự xói mòn như ánh đèn và hơi nước vậy—một đường hầm như thế này, tại sao lại bị một cánh cổng lớn ngăn chặn một cách trang trọng đến vậy?"
+    },
+    {
+      "id": 32,
+      "cn": "它被封锁在地底，甚至连这一代的执政官都不知道它的存在——如果真是当初女王时代结束之后的第一代市政厅下达了封锁命令，那这里到底有什么特殊之处，要让他们如此紧张？",
+      "vi": "Nó bị phong tỏa dưới lòng đất, đến mức ngay cả Chấp Chính Quan đương nhiệm cũng không hề hay biết về sự tồn tại của nó—nếu lệnh phong tỏa thực sự do Hội đồng Thành phố thế hệ đầu tiên ban hành sau khi kỷ nguyên của Nữ Hoàng kết thúc, thì nơi đây rốt cuộc có điều gì đặc biệt đến mức khiến họ phải lo lắng đến nhường ấy?"
+    },
+    {
+      "id": 33,
+      "cn": "而且这条矿道明显已经被废弃了……为什么会这样？它明明没有被污染，这里没有怪物，没有幻象，也没有……",
+      "vi": "Hơn nữa, con đường hầm này rõ ràng đã bị bỏ hoang từ lâu... Tại sao lại như vậy? Nó rõ ràng không bị ô nhiễm, ở đây không có quái vật, không có ảo ảnh, cũng không có..."
+    },
+    {
+      "id": 34,
+      "cn": "沸金。",
+      "vi": "Kim Nung."
+    },
+    {
+      "id": 35,
+      "cn": "阿加莎突然停了下来，目光扫过矿道两侧坡道下方的掘进层，她终于渐渐意识到了自己始终感觉到的那股违和感的来源。",
+      "vi": "Agatha bỗng khựng lại, ánh mắt lướt qua các tầng khai thác nằm dưới dốc hai bên đường hầm, cô cuối cùng cũng dần nhận ra nguồn gốc của cảm giác bất an luôn ám ảnh mình."
+    },
+    {
+      "id": 36,
+      "cn": "这里没有沸金。",
+      "vi": "Nơi đây không có Kim Nung."
+    },
+    {
+      "id": 37,
+      "cn": "※※※",
+      "vi": "※※※"
+    },
+    {
+      "id": 38,
+      "cn": "市政厅，曾经的女王宫最上层，圆顶办公室内，身材发福、穿着蓝色外套的执政官温斯顿慢慢摆弄着手中的精巧机械。",
+      "vi": "Trong căn phòng làm việc mái vòm ở tầng cao nhất của Cung điện Nữ hoàng cũ, nay đã trở thành Tòa thị chính, Chấp chính quan Winston, thân hình béo ục ịch, khoác chiếc áo khoác màu xanh, chậm rãi nghịch ngợm với cỗ máy tinh xảo trong tay."
+    },
+    {
+      "id": 39,
+      "cn": "黄铜制造的机械模型在他手中传来轻微的咔咔响声，齿轮与连杆转动着，每一次啮合、旋转，都带着一种精确而冰冷的美感。",
+      "vi": "Mô hình cơ khí bằng đồng thau phát ra tiếng lách cách nhẹ nhàng dưới ngón tay ông, những bánh răng và thanh nối xoay chuyển, mỗi lần ăn khớp, mỗi vòng quay đều mang một vẻ đẹp chính xác và lạnh lùng."
+    },
+    {
+      "id": 40,
+      "cn": "智慧的造物，工程学的结晶，文明的成果——旋转的齿轮，便是凡人文明的勋章与绶带。",
+      "vi": "Tác phẩm của trí tuệ, tinh hoa của kỹ thuật, thành quả của văn minh — những bánh răng xoay chuyển chính là huân chương và dải băng của nền văn minh phàm nhân."
+    },
+    {
+      "id": 41,
+      "cn": "温斯顿将机械模型放到身前，毫不在意地用衣服外的装饰绶带擦拭着模型底座附近的一块油污，擦干净之后轻轻点了点头，脸上带着欣赏艺术品般的满意赞叹。",
+      "vi": "Winston đặt mô hình cơ khí trước mặt, bất cần thận dùng dải băng trang trí bên ngoài áo để lau sạch một vết dầu mỡ gần đế mô hình, sau khi lau xong, ông khẽ gật đầu, trên gương mặt hiện lên vẻ thỏa mãn tán thưởng như đang ngắm nhìn một tác phẩm nghệ thuật."
+    },
+    {
+      "id": 42,
+      "cn": "“沸金是寒霜的血液，矿山机械是泵送鲜血的心脏……”",
+      "vi": "“Boiling Gold là máu của Frost, máy móc khai khoáng là trái tim bơm dòng máu ấy...”"
+    },
+    {
+      "id": 43,
+      "cn": "仿佛自言自语，又仿佛是说给眼前精巧的小机器，温斯顿一边用手指拨弄着那些细小的黄铜齿轮，一边轻声咕哝着。",
+      "vi": "Như đang tự lẩm bẩm, lại như đang nói với cỗ máy nhỏ tinh xảo trước mắt, Winston vừa dùng ngón tay xoay những bánh răng đồng thau nhỏ li ti, vừa lẩm bẩm khe khẽ."
+    },
+    {
+      "id": 44,
+      "cn": "“五十年……真如梦幻泡影一般……”",
+      "vi": "“Năm mươi năm... thật như mộng ảo bọt nước...”"
+    },
+    {
+      "id": 45,
+      "cn": "他慢慢起身，踱步走向窗台。",
+      "vi": "Hắn từ từ đứng dậy, bước chậm rãi đến bên bệ cửa sổ."
+    },
+    {
+      "id": 46,
+      "cn": "宽阔的玻璃窗外，是弥漫全城的浓雾，雾气升腾缭绕中，所有的建筑物与道路都模糊了轮廓与边界，仿佛要融化在这座城邦中一般，就连空地对面那座巍峨高大的教堂，也变成了雾气中一团朦胧不清的影子，而那些林立的高塔与尖顶，则仿若在雾气中窒息、垂死的巨人。",
+      "vi": "Ngoài khung cửa kính rộng mở, sương mù đặc quánh bao trùm cả thành phố. Trong màn sương cuồn cuộn, mọi tòa nhà và con đường đều mờ nhòa đường nét, ranh giới, tựa như đang tan chảy vào lòng thành bang. Ngay cả nhà thờ sừng sững đối diện quảng trường cũng chỉ còn là một bóng hình mơ hồ trong sương, còn những ngọn tháp và mái chóp nhọn hoắt thì giống như những gã khổng lồ đang nghẹt thở, hấp hối giữa màn sương."
+    },
+    {
+      "id": 47,
+      "cn": "温斯顿表情平静地注视着窗外的雾，他能听到广场对面传来的警铃声，也能听到市政厅卫队和治安官部队在广场上集结、调度的声音。",
+      "vi": "Winston bình thản nhìn ra màn sương bên ngoài. Anh nghe thấy tiếng còi báo động vọng đến từ phía đối diện quảng trường, cùng với âm thanh của đội vệ binh thị chính và lực lượng cảnh sát đang tập kết, điều động trên quảng trường."
+    },
+    {
+      "id": 48,
+      "cn": "这么大这么诡异的雾，当然会引起市政厅的警觉，哪怕不用自己这个执政官下令，城邦的守卫力量也会按照预定程序先行动起来——然而在浓雾中维持秩序，或许只是接下来最轻松的一环。",
+      "vi": "Màn sương dày đặc và quái dị đến vậy, tất nhiên sẽ khiến Hội đồng Thành phố cảnh giác. Ngay cả khi không cần đến lệnh của một Chấp Chính Quan như hắn, lực lượng phòng thủ của thành bang cũng sẽ kích hoạt các thủ tục dự phòng theo quy định — nhưng trong biển sương mù đặc quánh, việc duy trì trật tự có lẽ chỉ là khâu dễ dàng nhất trong chuỗi sự kiện sắp tới."
+    },
+    {
+      "id": 49,
+      "cn": "温斯顿在窗前站了一会，转身来到不远处。",
+      "vi": "Winston đứng lặng trước cửa sổ một lúc, rồi quay người bước đến gần đó."
+    },
+    {
+      "id": 50,
+      "cn": "一张小小的圆桌放在窗台附近，有丝丝缕缕的雾气渗过窗缝，漂浮在圆桌周围，而在如烟般的雾中，他看到那桌上放着两样东西。",
+      "vi": "Một chiếc bàn tròn nhỏ được đặt sát bệ cửa sổ. Những sợi sương mỏng manh len lỏi qua khe hở, lơ lửng quanh mặt bàn. Trong làn sương tựa khói, hắn nhìn thấy hai vật đặt trên đó."
+    },
+    {
+      "id": 51,
+      "cn": "一样，是一摞已经泛黄、脆化的文件，另一样，是一柄做工精美的左轮。",
+      "vi": "Một là chồng hồ sơ đã ngả vàng, giòn rụm theo thời gian; kia là một khẩu súng lục xoay được chế tác tinh xảo."
+    },
+    {
+      "id": 52,
+      "cn": "文件是用古典格式书写、制作的，上等的纸张边缘可见精美复杂的印花花边，带着女王时代那独有的典雅氛围。",
+      "vi": "Tờ giấy được viết và trình bày theo thể thức cổ điển, viền trang giấy thượng hạng in hoa văn tinh xảo phức tạp, toát lên vẻ thanh nhã đặc trưng của thời đại Nữ Hoàng."
+    },
+    {
+      "id": 53,
+      "cn": "《沸金矿井枯竭预警》《对异常矿道的调查报告》《对出井样本的检查结果分析》……",
+      "vi": "《Cảnh báo mỏ vàng sôi cạn kiệt》, 《Báo cáo điều tra đường hầm khai thác dị thường》, 《Phân tích kết quả kiểm tra mẫu vật lấy từ mỏ》…"
+    },
+    {
+      "id": 54,
+      "cn": "大部分文件的已阅签署日期在1840至1845年间。",
+      "vi": "Ngày ký xác nhận đã đọc trên phần lớn các tài liệu nằm trong khoảng từ năm 1840 đến 1845."
+    },
+    {
+      "id": 55,
+      "cn": "批阅人落款是蕾·诺拉。",
+      "vi": "Chữ ký phê duyệt là của Lenora."
+    },
+    {
+      "id": 56,
+      "cn": "左轮手枪则是执政官温斯顿的个人收藏，十二年前的经典款式，即便放在如今也仍坚固可靠，保养得当的手柄与枪机油润闪亮，看上去似乎还可以再服役十二年——或者更久。",
+      "vi": "Súng lục là vật sưu tầm cá nhân của Chấp Chính Quan Winston, mẫu mã kinh điển từ mười hai năm trước, dù đặt trong bối cảnh hiện tại vẫn vững chắc đáng tin cậy, tay cầm và thân súng được bảo dưỡng kỹ lưỡng, bóng loáng dầu mỡ, trông như thể còn có thể phục vụ thêm mười hai năm nữa — hoặc lâu hơn."
+    },
+    {
+      "id": 57,
+      "cn": "温斯顿的目光从那些文件上扫过，最后落在左轮手枪上。",
+      "vi": "Ánh mắt Winston lướt qua những tài liệu ấy, cuối cùng dừng lại trên khẩu súng lục."
+    },
+    {
+      "id": 58,
+      "cn": "他伸手拿起了这沉甸甸的钢铁，感受着它冰冷的触感，他打开检查了一下枪支的弹巢，又将弹巢啪一下推回原位。",
+      "vi": "Anh đưa tay cầm lấy khối thép nặng trịch, cảm nhận sự lạnh lẽo của nó, mở ra kiểm tra buồng đạn, rồi đẩy buồng đạn trở lại vị trí cũ với một tiếng tách."
+    },
+    {
+      "id": 59,
+      "cn": "右手慢慢抬起，曾被主人精心保养的枪管抵在太阳穴上。",
+      "vi": "Tay phải từ từ nâng lên, nòng súng từng được chủ nhân chăm chút kỹ lưỡng áp vào thái dương."
+    },
+    {
+      "id": 60,
+      "cn": "几秒钟后，枪被放了下来。",
+      "vi": "Vài giây sau, khẩu súng được hạ xuống."
+    },
+    {
+      "id": 61,
+      "cn": "“这个姿势不错，之后就用这个姿势吧。”温斯顿轻声说道，随后检查了一下枪机的保险，将左轮手枪妥帖地放到了腰间的枪套中。",
+      "vi": "“Tư thế này ổn đấy, sau này cứ giữ nguyên như vậy.” Winston khẽ nói, rồi kiểm tra cò an toàn, cẩn thận cất khẩu lục luân vào bao súng ở thắt lưng."
+    },
+    {
+      "id": 62,
+      "cn": "急促的脚步声从走廊上传来。",
+      "vi": "Tiếng bước chân dồn dập vang lên từ hành lang."
+    },
+    {
+      "id": 63,
+      "cn": "“执政官阁下，城中的浓雾越来越严重了……”",
+      "vi": "“Thưa Chấp Chính Quan, sương mù trong thành ngày càng dày đặc...”"
+    },
+    {
+      "id": 64,
+      "cn": "“我知道，我就来。”",
+      "vi": "“Tôi biết, tôi sẽ đến ngay.”"
+    }
+  ]
+}

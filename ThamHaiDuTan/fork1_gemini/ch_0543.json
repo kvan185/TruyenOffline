@@ -1,0 +1,49 @@
+{
+  "id": 543,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "5": {
+      "issue": "Cụm từ \"bị nợ nần\" dịch từ 拖拉 (lì lợm, chần chừ, dây dưa) là sai nghĩa hoàn toàn.",
+      "suggestion": "khi nào cô làm xong đống bài tập dây dưa/chần chừ đó"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng nước ngoài '艾尔' kết hợp với tên riêng",
+      "suggestion": "Talan·艾尔 -> Talan El (hoặc giữ nguyên Talan Aier tùy từ điển, nhưng ở đây bị kẹp tiếng Trung)"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng nước ngoài '艾尔' kết hợp với tên riêng",
+      "suggestion": "Talan·艾尔 -> Talan El"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng nước ngoài '艾尔' kết hợp với tên riêng",
+      "suggestion": "Talan·艾尔 -> Talan El"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào (Talan đáng lẽ phải dịch là Talan).",
+      "suggestion": "Đại sư Talan là một học giả dày dạn kinh nghiệm..."
+    },
+    "53": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "54": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "59": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "60": {
+      "issue": "Cụm từ 'vòng tròn phù hiệu' chưa lột tả chính xác '符文圆环' (vòng tròn phù văn).",
+      "suggestion": "Duncan không nói thêm lời nào, mà từ từ cúi đầu, tiếp tục chăm chú quan sát bức vẽ trên tờ giấy nháp — quả cầu bị khóa chặt bởi vòng tròn phù văn kép, bị bóng tối u ám bao trùm, nhưng trên bề mặt lại chằng chịt những tia máu và hoa văn dữ tợn, tựa như đang trợn tròn mắt..."
+    }
+  }
+}

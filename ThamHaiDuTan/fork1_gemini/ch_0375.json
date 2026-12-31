@@ -1,0 +1,21 @@
+{
+  "id": 375,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "16": {
+      "issue": "Dịch từ 大海盗 là 'tên hải tặc khổng lồ' không chính xác vì 大 ở đây chỉ mức độ nổi tiếng/quy mô chứ không phải thể hình (đoạn sau có tả cao lớn là do ngữ cảnh bổ sung, nhưng kết hợp 'khổng lồ' với tên riêng hoặc định kiến xấu là thừa). Hơn nữa Tirian là đồng minh cũ, dùng 'tên hải tặc' nghe miệt thị.",
+      "suggestion": "đại hải tặc"
+    },
+    "18": {
+      "issue": "Tương tự câu 16, dùng 'tên hải tặc' không phù hợp với thân phận và cách nhìn nhận của nhân vật đối với Tirian.",
+      "suggestion": "vị đại hải tặc này"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '啧' vào văn bản tiếng Việt",
+      "suggestion": "vài giây sau mới khẽ chậc một tiếng."
+    }
+  }
+}

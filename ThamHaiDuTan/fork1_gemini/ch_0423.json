@@ -1,0 +1,45 @@
+{
+  "id": 423,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ngài' sang 'ngươi' hoặc ngược lại trong mạch truyện (đoạn trước xưng ngài, câu này đổi thành ngài nhưng nhân vật Winston bề trên hoặc ngang hàng, cần đồng bộ). Kiểm tra lại các câu 8, 11, 15, 16 để giữ sự nhất quán đại từ (thường dùng ngài - tôi/ta).",
+      "suggestion": "“Ý thức của ngài đã không còn bình thường nữa, Chấp Chính Quan Winston—ngài đã bị nơi này ảnh hưởng.”"
+    },
+    "11": {
+      "issue": "Đại từ 'ngươi' đột ngột xuất hiện giữa cuộc hội thoại trang trọng giữa các quan chức.",
+      "suggestion": "Winston cười: “…Ngài nghĩ, vụ sạt lở vách đá biển năm xưa là chuyện gì?”"
+    },
+    "15": {
+      "issue": "Đại từ 'Ngươi' không phù hợp với văn phong đối thoại.",
+      "suggestion": "Agatha im lặng, một lúc sau, ánh mắt nàng trở nên phức tạp: “Ngài đến đây, là muốn tái hiện nghi thức hiến tế năm xưa…”"
+    },
+    "16": {
+      "issue": "Xưng hô 'ta' đột ngột trong khi các đoạn khác dịch là 'tôi'.",
+      "suggestion": "“‘Nó’ đang trồi lên. Kiến thức được lưu giữ trong chìa khóa cho tôi biết, để kìm hãm quá trình này, tôi phải chạm vào tư duy của ‘Nó’. Năm mươi năm trước, sức mạnh của ‘Nó’ vẫn còn chìm trong giấc ngủ nơi biển sâu, nên Nữ Hoàng chỉ có thể hiến tế chính mình cho vực thẳm. Nhưng giờ đây, sức mạnh ấy đã đâm rễ sâu vào thành bang, nên đây chính là vị trí lý tưởng nhất để tiếp xúc — đây là phương pháp Nữ Hoàng để lại trong chìa khóa. Mỗi Chấp Chính Quan, sau khi nhận lấy chìa khóa, đều bị trói buộc bởi trách nhiệm này, rồi dành cả đời để chuẩn bị cho nó. Tôi cũng đã chuẩn bị mọi thứ, nhưng có một điều duy nhất tôi không lường trước được…”"
+    },
+    "30": {
+      "issue": "Lỗi lậm cấu trúc Hán Việt: 'Hữu hạn năng lực không có nghĩa là vô dụng' nghe cứng nhắc, không tự nhiên trong tiếng Việt.",
+      "suggestion": "Lực bất tòng tâm không có nghĩa là buông xuôi vô ích."
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi: Từ đầu truyện đến giờ Agatha luôn xưng nàng, sang câu này dịch thành 'Cô' là đổi ngôi đột ngột.",
+      "suggestion": "Nàng chào từ biệt Winston..."
+    },
+    "45": {
+      "issue": "Dùng từ 'niềm tin tuyệt đối' cho '执念' là chệch nghĩa (執念 là chấp niệm, ý niệm cố chấp).",
+      "suggestion": "Trong đầu, những ý nghĩ không thuộc về mình đang khẽ chuyển động. Mạnh mẽ nhất trong số những ý nghĩ ấy là một chấp niệm — hướng đi của chấp niệm ấy chính là phía ngoài rặng gai, nơi có chiếc \"xúc tu\" hư ảo và to lớn vô cùng kia."
+    },
+    "49": {
+      "issue": "Trật tự trạng ngữ 'tựa yên lặng' lậm cấu trúc, nghe cứng.",
+      "suggestion": "Agatha quay đầu lại, thấy một chiếc đèn lồng nhỏ lóe sáng trong bóng tối, soi rõ một khúc “thân cây” khô héo, một người đàn ông trung niên mặc áo khoác xanh đậm đang lặng lẽ tựa vào gốc cây."
+    }
+  }
+}

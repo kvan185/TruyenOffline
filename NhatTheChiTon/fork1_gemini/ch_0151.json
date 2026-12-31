@@ -1,0 +1,89 @@
+{
+  "id": 151,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 4,
+  "flagged_count": 20,
+  "flagged": {
+    "1": {
+      "issue": "Tên nhân vật Ô琴心 bị dịch nhầm thành 'Ô Tầm Tâm' và lão Hứa không khớp bản gốc '谢老头' (lão Tạ).",
+      "suggestion": "Sửa 'Ô Tầm Tâm' thành 'Ô Cầm Tâm', và 'lão Hứa' thành 'lão Tạ'."
+    },
+    "4": {
+      "issue": "Tên nhân vật Ô琴心 bị dịch nhầm thành 'Ô Tầm Tâm'.",
+      "suggestion": "Sửa 'Ô Tầm Tâm' thành 'Ô Cầm Tâm'."
+    },
+    "9": {
+      "issue": "Tên nhân vật 莽金刚 bị dịch thành 'Mông Kim Cang' (lệch âm so với Mãng Kim Cang).",
+      "suggestion": "Sửa 'Mông Kim Cang' thành 'Mãng Kim Cang'."
+    },
+    "11": {
+      "issue": "Cụm '巨原' bị dịch sai hoặc bỏ sót nghĩa, 'câu chữ 'cục diện/thế gia' bị lệch.",
+      "suggestion": "Sửa 'thế gia cự tộc Thượng Quan thị ở Bắc Chu' cho sát nghĩa bản gốc."
+    },
+    "12": {
+      "issue": "Cụm '不过花轿轿子人抬人' bị dịch khó hiểu thành 'hoa có hoa, người có người' và tên Ô琴心 bị dịch nhầm thành 'Ô Tầm Tâm'.",
+      "suggestion": "Sửa 'Ô Tầm Tâm' thành 'Ô Cầm Tâm' và dịch lại vế câu cho mượt."
+    },
+    "13": {
+      "issue": "Tên nhân vật Ô琴心 bị dịch nhầm thành 'Ô Tầm Tâm'.",
+      "suggestion": "Sửa 'Ô Tầm Tâm' thành 'Ô Cầm Tâm'."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Dịch sai nghĩa từ '尔' (ngươi/cô/cậu) thành 'Lời'.",
+      "suggestion": "Cô biết quý phái..."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '几分'.",
+      "suggestion": "sinh ra mấy phần thân cận"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Để sót từ Hán Việt '掌门' chưa dịch.",
+      "suggestion": "...và chưởng môn Tần Sơn Kiếm Phái Ninh Kỉ Đạo..."
+    },
+    "37": {
+      "issue": "Lỗi chính tả '考老' (khảo lão -> trưởng lão).",
+      "suggestion": "...vài vị Thất Khiếu trưởng lão của Tam Sơn Tứ Thủy..."
+    },
+    "38": {
+      "issue": "Lỗi chính tả '欲欲跃试' (dục dục dược thí -> rục rịch muốn thử / chực chờ thử sức).",
+      "suggestion": "Mạnh Kỳ nghe thấy hơi rục rịch muốn thử"
+    },
+    "40": {
+      "issue": "Câu dịch thừa vế 'lên tiếng' không có trong nguyên tác, làm giảm nhịp điệu.",
+      "suggestion": "“Thần ma võ học... Lũng Nam Trương thị bàng chi và Chân Nhất môn vậy mà không động tâm sao?” Mạnh Kỳ hơi nghi hoặc."
+    },
+    "41": {
+      "issue": "Nhân vật Hoàng Vĩ bị dịch sai tên từ '黄允' (Hoàng Vãn hoặc Hoàng Doãn, không phải Vĩ) và lỗi dịch 'bản đồ khuyết thiếu' (bản đồ từ đâu ra khi nguyên tác chỉ nói '残缺难辨' - tàn khuyết khó biện).",
+      "suggestion": "“Động tâm thì có, nhưng rốt cuộc là残缺 khó phân biệt, chẳng có mấy tác dụng... Chẳng hạn Hoàng Doãn, nghe đồn có trưởng lão của Trương thị bàng chi đích thân chỉ điểm.” Thượng Quan Hàn đối với Hoàng Doãn mang theo chút ghen tị."
+    },
+    "42": {
+      "issue": "Cụm 'đại phúc' chưa sát nghĩa '天大的好处' (đại hảo xứ / lợi ích to lớn).",
+      "suggestion": "Đó mới là lợi ích to lớn."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '掌门' vào câu tiếng Việt.",
+      "suggestion": "Còn Ô Tầm Tâm là con gái chưởng môn phái Đoạn Lưu Kiếm, cũng chẳng thiếu người nịnh bợ."
+    },
+    "47": {
+      "issue": "Tên hiệu '逍遥剑' (Tiêu Dao Kiếm) bị dịch nhầm thành 'Tùy Hỷ Kiếm'.",
+      "suggestion": "“Hắn là ‘Tiêu Dao Kiếm’ Mạnh Kỳ, đến từ Tây Lương.” Thượng Quan Hàn tùy tiện giới thiệu."
+    },
+    "49": {
+      "issue": "Thiếu đoạn dịch cuối câu '这是出生入死后的本能反应。'",
+      "suggestion": "Mạnh Kỳ cũng chẳng buồn để ý đến họ, cứ ăn uống no nê, vui vẻ. Còn về thực lực của mấy vị võ lâm nhân sĩ này qua lời giới thiệu, hắn chỉ nhớ đại khái: có kẻ Khai Tứ Khiếu, Nhị Khiếu, có người Súc Khí đại thành. Đây là phản xạ bản năng sau khi trải qua sinh tử."
+    },
+    "50": {
+      "issue": "Lỗi dịch '年刚五十' (tuổi vừa tròn năm mươi) thành 'Năm mới vừa tròn năm mươi'.",
+      "suggestion": "Mới tròn năm mươi tuổi, nhưng trông như lão nhân hoa giáp, tóc gần như đã bạc trắng."
+    },
+    "51": {
+      "issue": "Lỗi đánh máy cú pháp 'vậy sao?川孟奇' lọt chữ Hán hoặc ký tự lạ.",
+      "suggestion": "“Ồ, hắn mặt mày đầy lo âu, không đến nỗi chứ?” Mạnh Kỳ liếc mắt, trong lòng chợt động."
+    }
+  }
+}

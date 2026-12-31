@@ -1,0 +1,438 @@
+{
+  "id": 191,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 33,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 66,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 68,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 70,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第四十二章 飘然而“去”",
+      "vi": "Chương 42: Phiêu nhiên nhi “khứ”"
+    },
+    {
+      "id": 1,
+      "cn": "撞破屋顶，孟奇脚踩瓦片，向着侧院狂奔，后面如意僧等几位高手同样跃了出来，紧追不舍。",
+      "vi": "Đâm thủng mái nhà, Mạnh Kỳ chân đạp ngói, điên cuồng chạy về phía viện bên, phía sau Như Ý Tăng cùng vài cao thủ khác cũng nhảy ra, truy đuổi không buông."
+    },
+    {
+      "id": 2,
+      "cn": "“抓刺客！”其余高手大声喊道，试图让分布在太垩子府各处的侍卫围追堵截，务必将短发妖僧剁成肉酱。",
+      "vi": "“Bắt kẻ ám sát!” Những cao thủ còn lại lớn tiếng hô hào, cố gắng khiến các vệ binh phân bố khắp nơi trong phủ Thái Ngải tử bao vây truy bắt, nhất định phải băm tên yêu tăng tóc ngắn thành thịt băm."
+    },
+    {
+      "id": 3,
+      "cn": "孟奇“捕风捉影”展开，快得如同一溜轻烟，时不时脚踩神行百变的步伐，躲开后面急射而来的暗器与冷箭。",
+      "vi": "Mạnh Kỳ triển khai “Bổ phong tróc ảnh”, nhanh như một luồng khói nhẹ, thỉnh thoảng chân bước theo bộ pháp Thần Hành Bách Biến, né tránh những ám khí và mũi tên lạnh bắn tới từ phía sau."
+    },
+    {
+      "id": 4,
+      "cn": "一边跑，他一边踢出瓦片，射向围来的侍卫，同时运转雷言，厉声暴喝：",
+      "vi": "Vừa chạy, hắn vừa đá ngói bay ra, bắn về phía vệ binh đang bao vây, đồng thời vận chuyển Lôi Ngôn, quát lớn:"
+    },
+    {
+      "id": 5,
+      "cn": "“太垩子弑君杀父，罪不容诛，今已授首某之剑下！”",
+      "vi": "“Thái Ngải tử sát quân hại phụ, tội không thể tha, nay đã bị trảm dưới lưỡi kiếm của ta!”"
+    },
+    {
+      "id": 6,
+      "cn": "“太垩子已授首剑下！”",
+      "vi": "“Thái Ngải tử đã bị trảm dưới lưỡi kiếm!”"
+    },
+    {
+      "id": 7,
+      "cn": "声音如同轰隆隆的雷鸣，滚滚荡开，震得侍卫们头晕目眩，震得他们内心惶恐，太垩子竟然被杀了？那自己等人还冒什么险，拼什么命？",
+      "vi": "Thanh âm như sấm rền, cuồn cuộn lan ra, chấn động khiến vệ binh choáng váng, khiến lòng họ hoảng hốt, Thái Ngải tử thật sự đã bị giết sao? Vậy bọn ta còn liều mạng làm gì, tranh giành cái gì?"
+    },
+    {
+      "id": 8,
+      "cn": "就连大部分高手都忍不住一愣，对啊，太垩子已亡，我们还卖个什么命？趁早谋点钱财，投奔别的皇子吧！",
+      "vi": "Ngay cả phần lớn cao thủ cũng không khỏi sững sờ, đúng vậy, Thái Ngải tử đã chết, bọn ta còn bán mạng cho ai? Tốt hơn là sớm kiếm chút tiền bạc, đầu quân cho hoàng tử khác đi!"
+    },
+    {
+      "id": 9,
+      "cn": "他们这种招揽来的武林人士，太垩子若在，自然忠心耿耿，太垩子既亡，皇位成为梦幻泡影，许诺的前程无法实现，哪还有效忠之理？",
+      "vi": "Bọn họ là những võ lâm nhân sĩ được chiêu mộ, nếu Thái Ngải tử còn sống, tự nhiên trung thành, nhưng Thái Ngải tử đã chết, ngôi vị hoàng đế trở thành ảo mộng, tiền đồ hứa hẹn không thể thực hiện, còn lý do gì để trung thành?"
+    },
+    {
+      "id": 10,
+      "cn": "尤其如今是皇位竞争的关键时刻，容不得他们再有侥幸之心了。",
+      "vi": "Đặc biệt bây giờ là thời điểm then chốt tranh giành ngôi vị, không cho phép họ còn có tâm lý may rủi nữa."
+    },
+    {
+      "id": 11,
+      "cn": "于是，侍卫之外的高手们大部分成鸟兽散了，顺手带走了值钱事物，太垩子府乱成一团，给了孟奇曲折绕行的逃跑创造了绝佳环境。",
+      "vi": "Vì vậy, ngoài vệ binh ra, phần lớn cao thủ đều tan tác như chim thú, tiện tay mang theo đồ có giá trị, phủ Thái Ngải tử hỗn loạn, tạo ra môi trường tuyệt vời cho Mạnh Kỳ vòng vèo chạy trốn."
+    },
+    {
+      "id": 12,
+      "cn": "若左相吕令还在，肯定会喝止他们，推出太垩子嫡子，正牌皇长孙，从而稳定人心，保持局面，反正如今大势在手，不管是太垩子登位，还是皇长孙登位，没有明显区别，可惜孟奇最后吐出鲜血是蓄意而为，专门针对他这武功低微的奸相。",
+      "vi": "Nếu Tả tướng Lữ Lệnh còn ở đó, chắc chắn sẽ quát ngăn bọn họ, đưa ra con trai đích của Thái Ngải tử, chính thống hoàng trưởng tôn, từ đó ổn định lòng người, giữ vững cục diện, dù sao bây giờ thế lớn đã ở trong tay, bất kể là Thái Ngải tử đăng vị hay hoàng trưởng tôn đăng vị, không có khác biệt rõ ràng, đáng tiếc Mạnh Kỳ cuối cùng phun ra máu là cố ý, nhắm vào tên gian tướng võ công thấp kém này."
+    },
+    {
+      "id": 13,
+      "cn": "—大儒都武功非凡，但宰相不一定是大儒，尤其有奸相之名的更加不可能，吕令精于揣摩人心，能谋善断，大局清晰，并且也能放得下身段溜须拍马，关键时刻还心狠手辣，自然能得到皇帝重用，正所谓术业有专攻是也，但亦因为如此，面对蛮不讲理的雷刀狂僧，他完全无法发挥自身的长处，连话都没来得及说一句就满脸桃花开了。",
+      "vi": "— Đại nho đều võ công phi phàm, nhưng tể tướng chưa chắc là đại nho, đặc biệt là kẻ mang danh gian tướng càng không thể, Lữ Lệnh tinh thông suy đoán lòng người, giỏi mưu lược, quyết đoán, nhìn rõ đại cục, và cũng có thể hạ mình nịnh bợ, vào lúc then chốt còn tàn nhẫn, tự nhiên được hoàng đế trọng dụng, đúng là “thuật nghiệp hữu chuyên công”, nhưng cũng vì vậy, trước mặt Lôi Đao Cuồng Tăng hung hăng, hắn hoàn toàn không thể phát huy điểm mạnh, chưa kịp nói lời nào đã mặt mày tím bầm."
+    },
+    {
+      "id": 14,
+      "cn": "太垩子府混乱四起，孟奇绕着剑皇拦截国师的战场闪过，狂奔向府外，他身后还追着的高手只剩下如意僧、国师一脉和寥寥几位忠心之辈。",
+      "vi": "Phủ Thái Ngải tử hỗn loạn, Mạnh Kỳ lách qua chiến trường Kiếm Hoàng chặn Quốc Sư, điên cuồng chạy ra ngoài phủ, phía sau hắn chỉ còn Như Ý Tăng, một mạch Quốc Sư và vài người trung thành."
+    },
+    {
+      "id": 15,
+      "cn": "星光灿烂，彩虹森严，两位大宗师正全力交手，战斗边缘，剑气纵横，掌风凌厉，孟奇刀剑齐施，皆用破气式核心精髓，努力地隔开它们，脚步没有丝毫放缓。",
+      "vi": "Sao trời lấp lánh, cầu vồng nghiêm ngặt, hai vị đại tông sư đang giao thủ hết sức, ở rìa chiến đấu, kiếm khí ngang dọc, chưởng phong sắc bén, Mạnh Kỳ đao kiếm cùng thi triển, đều dùng cốt lõi tinh túy của Phá Khí Thức, cố gắng ngăn chặn chúng, bước chân không hề chậm lại."
+    },
+    {
+      "id": 16,
+      "cn": "这样的局面下，追来的高手由于要分心抵御，渐渐也分出了层次，如意僧一马当先，几名国师弟子和一位忠心高手随后，其他人等皆是掉队，想要绕路堵截。",
+      "vi": "Trong tình huống như vậy, cao thủ đuổi theo do phải phân tâm chống đỡ, dần dần phân ra tầng lớp, Như Ý Tăng đi đầu, vài đệ tử Quốc Sư và một cao thủ trung thành theo sau, những người khác đều tụt lại, muốn vòng đường chặn bắt."
+    },
+    {
+      "id": 17,
+      "cn": "太垩子府外围院墙出现于孟奇视线里，前方突地冒出一波侍卫，扬刀挥剑，迎了上来。",
+      "vi": "Bức tường bao quanh phủ Thái Ngải tử xuất hiện trong tầm mắt Mạnh Kỳ, phía trước đột ngột xuất hiện một nhóm vệ binh, vung đao múa kiếm, đón đầu."
+    },
+    {
+      "id": 18,
+      "cn": "这里本就是防守很严密的地方，防止外敌侵入。",
+      "vi": "Nơi này vốn là nơi phòng thủ rất chặt chẽ, ngăn chặn ngoại địch xâm nhập."
+    },
+    {
+      "id": 19,
+      "cn": "孟奇深吸口气，不顿反进，欺入侍卫之中，长剑挥出，剑尖抖动，剑光乍亮。",
+      "vi": "Mạnh Kỳ hít sâu một hơi, không dừng mà tiến, áp sát vào giữa vệ binh, trường kiếm vung ra, mũi kiếm rung lên, kiếm quang chợt sáng."
+    },
+    {
+      "id": 20,
+      "cn": "啊啊啊啊！",
+      "vi": "A a a a!"
+    },
+    {
+      "id": 21,
+      "cn": "一声声惨叫之中，兵器叮叮当当落地，有的捂手，有的捂眼，孟奇身上被刀风剑风割出一道道伤口，却都由于他皮糙肉厚，未能深入，仅是皮肉之伤。",
+      "vi": "Trong tiếng kêu thảm thiết liên hồi, binh khí lách cách rơi xuống đất, kẻ thì ôm tay, người thì bịt mắt. Trên người Mạnh Kỳ bị đao phong, kiếm phong xé ra từng vết thương, nhưng nhờ da dày thịt béo nên không thể xuyên sâu, chỉ là thương tích ngoài da."
+    },
+    {
+      "id": 22,
+      "cn": "脚步不停，孟奇跃上墙头，正待飞出，如意僧已是赶到，大手印似沉凝似缓慢地击向孟奇太阳穴。",
+      "vi": "Bước chân không dừng, Mạnh Kỳ nhảy lên tường, đang định bay đi thì Như Ý Tăng đã đuổi kịp, đại thủ ấn đánh về phía thái dương Mạnh Kỳ, vừa trầm ngưng vừa chậm rãi."
+    },
+    {
+      "id": 23,
+      "cn": "杀伐之声入耳，锐利劲风直刺如意僧咽喉，快若奔雷。",
+      "vi": "Tiếng sát phạt lọt vào tai, kình phong sắc bén đâm thẳng vào yết hầu Như Ý Tăng, nhanh như sấm rền."
+    },
+    {
+      "id": 24,
+      "cn": "如意僧正打算用护体罡气硬抗，铮铮之声连响，又是两道劲风激垩射而来，竟然是打向同一个位置。",
+      "vi": "Như Ý Tăng định dùng hộ thể cương khí để chống đỡ, bỗng tiếng leng keng liên tục vang lên, hai luồng kình phong khác bắn tới, lại nhắm vào cùng một vị trí."
+    },
+    {
+      "id": 25,
+      "cn": "他侧身躲避，掌势为之一缓，被孟奇回刀一格，电光四溢，略微麻痹。",
+      "vi": "Hắn nghiêng người né tránh, thế chưởng vì thế mà chậm lại, bị Mạnh Kỳ quay đao gạt một cái, điện quang bốn phía, hơi tê liệt."
+    },
+    {
+      "id": 26,
+      "cn": "孟奇再吐一口鲜血，借掌劲飞起，落到了小巷子入口，闪进里面，消失不见。",
+      "vi": "Mạnh Kỳ lại phun ra một ngụm huyết tươi, mượn thế chưởng bay lên, đáp xuống lối vào hẻm nhỏ, lách vào bên trong, biến mất không thấy đâu."
+    },
+    {
+      "id": 27,
+      "cn": "如意僧放缓脚步，没有再追，一则距离拉开了，对方轻功又以快速见长，二则夜色深沉，追溯踪迹不便，三则敌人暗中不知还有多少帮手，贸然追赶只会落入陷阱。",
+      "vi": "Như Ý Tăng chậm lại, không đuổi theo nữa. Một là khoảng cách đã giãn ra, đối phương lại giỏi khinh công, hai là đêm đã khuya, truy tung tích bất tiện, ba là không biết đối phương còn bao nhiêu thủ hạ trong bóng tối, nếu truy đuổi bừa bãi chỉ tổ rơi vào bẫy."
+    },
+    {
+      "id": 28,
+      "cn": "“想不到‘惊神剑’小孟最擅长的竟然是护体硬功和狮子吼……他是个破戒和尚……”如意僧叹了口气。",
+      "vi": "“Không ngờ ‘Kinh Thần Kiếm’ tiểu Mạnh lại giỏi nhất là hộ thể cứng công và Sư Tử Hống... Hắn là một tên phá giới tăng...” Như Ý Tăng thở dài."
+    },
+    {
+      "id": 29,
+      "cn": "在几条小巷子之中东奔西窜，绕了一圈，孟奇到了与阮玉书约定会合的地点。",
+      "vi": "Chạy vạy qua lại trong mấy con hẻm, vòng một vòng, Mạnh Kỳ đến nơi hẹn gặp Nguyễn Ngọc Thư."
+    },
+    {
+      "id": 30,
+      "cn": "微弱星光洒在她的身上，白裙像是蒙上了一层光辉，正安静地低头绑着琴弦，如诗如画。",
+      "vi": "Ánh sao mờ nhạt rọi lên người nàng, chiếc váy trắng như phủ một lớp hào quang, nàng đang cúi đầu buộc dây đàn, tĩnh lặng như thơ như họa."
+    },
+    {
+      "id": 31,
+      "cn": "孟奇吐出一口淤血，感觉舒畅了很多，掏出剩下那粒冤魂补身丹服下，化开药力，距离主线任务完成还得等待一定时间，不能大意失荆州，由于拖着不治疗伤势被人所趁。",
+      "vi": "Mạnh Kỳ phun ra một ngụm ứ huyết, thấy thoải mái hơn nhiều, lấy ra viên Uyên Hồn Bổ Thân Đan cuối cùng uống xuống, hóa giải dược lực. Khoảng cách đến khi hoàn thành nhiệm vụ chính vẫn cần chờ thêm một thời gian, không thể đại ý mất Kinh Châu, để bị người ta lợi dụng vì vết thương không được chữa trị."
+    },
+    {
+      "id": 32,
+      "cn": "“走吧，去与老罗会合。”孟奇改变了对罗胜衣的称呼。",
+      "vi": "“Đi thôi, đi gặp Lão La.” Mạnh Kỳ đã đổi cách xưng hô với La Thắng Y."
+    },
+    {
+      "id": 33,
+      "cn": "阮玉书轻轻点头，抱着古琴，走在孟奇身侧，神情清冷，却眼神飘忽，总是趁孟奇不备，看向他的头顶。",
+      "vi": "Nguyễn Ngọc Thư khẽ gật đầu, ôm古琴, đi bên cạnh Mạnh Kỳ, thần thái thanh lãnh, nhưng ánh mắt lại lơ đãng, luôn nhân lúc Mạnh Kỳ không để ý mà nhìn lên đỉnh đầu hắn."
+    },
+    {
+      "id": 34,
+      "cn": "我知道我假发掉了！孟奇无奈地道：“你要看就直接看吧。”",
+      "vi": "Ta biết tóc giả của ta rơi rồi! Mạnh Kỳ bất lực nói: “Muốn xem thì cứ xem thẳng thừng đi.”"
+    },
+    {
+      "id": 35,
+      "cn": "阮玉书重重颔首，光明正大就盯着孟奇看，末了道：“我就觉得不该长那么快，这才像莽金刚…...”",
+      "vi": "Nguyễn Ngọc Thư gật đầu mạnh mẽ, công khai nhìn chằm chằm vào Mạnh Kỳ, cuối cùng nói: “Ta cứ thấy nó không nên mọc nhanh như vậy, mới giống Mông Kim Cương...”"
+    },
+    {
+      "id": 36,
+      "cn": "“我已经还俗了。”孟奇已经无力反驳了。",
+      "vi": "“Ta đã hoàn tục rồi.” Mạnh Kỳ đã không còn sức phản bác."
+    },
+    {
+      "id": 37,
+      "cn": "“嗯，可以吃肉了。”阮玉书表情非常正经。",
+      "vi": "“Ừ, có thể ăn thịt rồi.” Nguyễn Ngọc Thư biểu tình rất nghiêm túc."
+    },
+    {
+      "id": 38,
+      "cn": "谈话重点不对啊......孟奇炼化药力，滋润身体，恢复著伤势。",
+      "vi": "Trọng tâm cuộc trò chuyện không đúng chỗ... Mạnh Kỳ luyện hóa dược lực, nuôi dưỡng thân thể, hồi phục thương thế."
+    },
+    {
+      "id": 39,
+      "cn": "阮玉书望着前方，忽地飘来一句：“你的声音，我在外面都能听到。”",
+      "vi": "Nguyễn Ngọc Thư nhìn về phía trước, bỗng buông một câu: “Giọng nói của ngươi, ta ở ngoài cũng nghe thấy.”"
+    },
+    {
+      "id": 40,
+      "cn": "孟奇决定专心疗伤。",
+      "vi": "Mạnh Kỳ quyết định chuyên tâm dưỡng thương."
+    },
+    {
+      "id": 41,
+      "cn": "两人并未直接回四皇子府，而是到了附近一处巷子，在约定地点等待着罗胜衣。",
+      "vi": "Hai người không trực tiếp quay về phủ Tứ Hoàng tử, mà đến một con hẻm gần đó, chờ đợi La Thắng Y tại địa điểm đã hẹn."
+    },
+    {
+      "id": 42,
+      "cn": "这种时候最容易出现狡兔死走狗烹的惨剧，尤其自身还表现得身受重伤虚弱无力的话，故而孟奇打算的是伤势在丹药辅助下稳定并恢复大半后再返回。",
+      "vi": "Vào lúc này, bi kịch \"thỏ chết, chó bị nấu\" dễ xảy ra nhất, nhất là khi bản thân lại tỏ ra trọng thương, suy nhược vô lực, do đó Mạnh Kỳ dự định đợi thương thế ổn định dưới sự trợ giúp của đan dược và hồi phục phần lớn rồi mới quay về."
+    },
+    {
+      "id": 43,
+      "cn": "过了片刻，孟奇伤势稳定，除了衣衫破破烂烂，看不出异状，这时，沉重的脚步声传来，罗胜衣跌跌撞撞入内。",
+      "vi": "Qua một lát, thương thế của Mạnh Kỳ đã ổn định, ngoài bộ quần áo rách bươm ra, không thấy dị trạng gì. Lúc này, tiếng bước chân nặng nề vang lên, La Thắng Y loạng choạng bước vào."
+    },
+    {
+      "id": 44,
+      "cn": "他右胸一道贯通剑伤，纵使已经点穴止血，也有少许鲜血止不住地溢出，将胸前衣衫染得暗红一片。",
+      "vi": "Trên ngực phải hắn có một vết thương xuyên thấu do kiếm, dù đã điểm huyệt cầm máu, nhưng vẫn có chút huyết tươi không ngừng rỉ ra, nhuộm đỏ sẫm một mảng áo trước ngực."
+    },
+    {
+      "id": 45,
+      "cn": "“老罗，没事吧？”孟奇问道。",
+      "vi": "\"Lão La, không sao chứ?\" Mạnh Kỳ hỏi."
+    },
+    {
+      "id": 46,
+      "cn": "老罗......罗胜衣嘴角抽搐了一下，然后笑道：“拼了受洗月真人一剑，总算把三皇子干掉了。”",
+      "vi": "Lão La... La Thắng Y khóe miệng giật giật, rồi cười nói: \"Đánh đổi bằng một kiếm của Tẩy Nguyệt Chân nhân, rốt cuộc cũng hạ được Tam Hoàng tử.\""
+    },
+    {
+      "id": 47,
+      "cn": "说到这里，他神色略微沉凝：“不过曹战被三皇子其他手下乱刀砍死，救之不及。”",
+      "vi": "Nói đến đây, thần sắc hắn hơi trầm xuống: \"Nhưng Cao Chiến đã bị thuộc hạ khác của Tam Hoàng tử chém chết bằng loạn đao, không kịp cứu.\""
+    },
+    {
+      "id": 48,
+      "cn": "在别人心目中，他们两人是一伙的，他动手杀三皇子，曹战自然也会被围攻。",
+      "vi": "Trong mắt người khác, hai người họ là một phe, hắn ra tay giết Tam Hoàng tử, Cao Chiến tự nhiên cũng bị bao vây."
+    },
+    {
+      "id": 49,
+      "cn": "死了一个新人，我怎么没有提示？也对，我带的新人只有阮玉书，其他两个是老罗的......孟奇与曹战不熟，对他之死只是略微唏嘘，之间看他混得风生水起，还以为他会收获丰厚的回归，结果......",
+      "vi": "Mất một người mới, sao ta không có nhắc nhở? Cũng đúng, người mới ta dẫn chỉ có Nguyễn Ngọc Thư, hai người còn lại là của Lão La... Mạnh Kỳ không thân với Cao Chiến, trước cái chết của hắn chỉ hơi cảm thán, trước đây thấy hắn làm ăn phát đạt, tưởng hắn sẽ thu hoạch bộn bề khi trở về, kết quả..."
+    },
+    {
+      "id": 50,
+      "cn": "“葛怀恩呢？”孟奇问起另外一名新人，顺手帮罗胜衣包扎伤口。",
+      "vi": "\"Cát Hoài Ân đâu?\" Mạnh Kỳ hỏi về người mới còn lại, thuận tay giúp La Thắng Y băng bó vết thương."
+    },
+    {
+      "id": 51,
+      "cn": "罗胜衣服下疗伤丹药，苦笑道：“运气不错，被我派出去做别的事情，逃过一劫，应该能顺利回归。",
+      "vi": "La Thắng Y uống đan dược dưỡng thương, cười khổ: \"May mắn, ta phái hắn đi làm việc khác, thoát được kiếp nạn, chắc sẽ thuận lợi trở về.\""
+    },
+    {
+      "id": 52,
+      "cn": "他之前不知老皇帝已死，还得预防他从昏迷中苏醒，没有皇子登基，所以派葛怀恩去找路子“应聘”皇城侍卫了，若魔后没有办法潜入皇宫，他就得动用这条线。",
+      "vi": "Trước đó hắn không biết Lão Hoàng đế đã chết, còn phải đề phòng hắn tỉnh dậy từ hôn mê, chưa có Hoàng tử đăng cơ, nên phái Cát Hoài Ân đi tìm đường \"xưng ứng\" làm vệ binh Hoàng thành, nếu Ma Hậu không có cách nào xâm nhập hoàng cung, hắn phải dùng đến con đường này."
+    },
+    {
+      "id": 53,
+      "cn": "——他原本预计皇帝如果苏醒，肯定尘埃落地，犯了忌讳的皇子都会被打垩压惨重，谁能继承皇位一目了然，而且他不再需要右相夜宿禁中保护，也不会总是居于太极殿内不外出’刺杀机会大增，反正他们不像别人，不用考虑后路，到时候皇帝若死，自然会被六道轮回之主拉回。",
+      "vi": "— Ban đầu hắn dự đoán nếu Hoàng đế tỉnh lại, chắc chắn mọi chuyện đã định, các Hoàng tử phạm kỵ đều bị trấn áp nặng nề, ai kế thừa hoàng vị rõ ràng, hơn nữa hắn không cần phải có Hữu Tướng túc trực trong cấm cung để bảo vệ, cũng không luôn ở trong Thái Cực Điện không ra ngoài, cơ hội ám sát tăng lên, dù sao bọn họ không giống người khác, không cần lo đường lui, đến lúc Hoàng đế chết, tự nhiên sẽ bị Lục Đạo Luân Hồi Chi Chủ kéo về."
+    },
+    {
+      "id": 54,
+      "cn": "“还好你没碰上魔后。”孟奇见皇城方向的暴雨开始消散，明白魔后和右相因为外面的变化罢手了。",
+      "vi": "\"May mà ngươi không gặp Ma Hậu.\" Mạnh Kỳ thấy cơn mưa bão phía Hoàng thành bắt đầu tan, hiểu rằng Ma Hậu và Hữu Tướng đã ngừng tay vì biến động bên ngoài."
+    },
+    {
+      "id": 55,
+      "cn": "等到罗胜衣伤势稳定住，三人才施施然回到四皇子府。",
+      "vi": "Đợi đến khi thương thế của La Thắng Y ổn định, ba người mới ung dung quay về phủ Tứ Hoàng tử."
+    },
+    {
+      "id": 56,
+      "cn": "四皇子已经回来，正负手踱步，踌躇滿志，显然事情进展顺利。",
+      "vi": "Tứ Hoàng tử đã trở về, đang khoanh tay đi lại, ngạo nghễ đầy tham vọng, rõ ràng mọi chuyện tiến triển thuận lợi."
+    },
+    {
+      "id": 57,
+      "cn": "看着孟奇三人，他微笑颔首：“孤王已收到消息，大哥和三哥都已伏诛，你们做得好，如此大功，不能不赏，你们要什么爵位，什么官职，什么封地？”",
+      "vi": "Nhìn Mạnh Kỳ và ba người, hắn mỉm cười gật đầu: \"Độc gia đã nhận được tin, Đại ca và Tam ca đều đã bị xử tử, các ngươi làm tốt lắm, công lao to lớn như vậy, không thể không thưởng, các ngươi muốn tước vị gì, quan chức gì, phong địa gì?\""
+    },
+    {
+      "id": 58,
+      "cn": "他有了皇帝的自觉。",
+      "vi": "Hắn đã có ý thức của một Hoàng đế."
+    },
+    {
+      "id": 59,
+      "cn": "“我等乃闲云野鹤，不喜浮财，不耐俗事，王爷若赏，就遵之前的诺言，将书房之剑尽数赠予我等吧。”孟奇眼神“清澈”，不被荣华富贵迷惑地看着四皇子。",
+      "vi": "\"Chúng ta là nhàn vân dã hạc, không thích phù tài, không chịu nổi tục sự, Vương gia nếu thưởng, hãy tuân theo lời hứa trước, tặng hết kiếm trong thư phòng cho chúng ta đi.\" Mạnh Kỳ ánh mắt \"trong trẻo\", không bị vinh hoa phú quý mê hoặc mà nhìn Tứ Hoàng tử."
+    },
+    {
+      "id": 60,
+      "cn": "怎么不提秘籍赏赐？这货好像没有搜集秘籍的爱好，等他找人搜集来，天都亮了！",
+      "vi": "Sao không nhắc đến việc ban thưởng bí kíp? Tên này dường như chẳng có thú vui sưu tầm bí kíp, đợi hắn sai người đi tìm, trời cũng đã sáng rồi!"
+    },
+    {
+      "id": 61,
+      "cn": "四皇子怔了怔，没想到他们能抗拒荣华富贵，世间真有如此重义轻财之人！",
+      "vi": "Tứ hoàng tử sững sờ, không ngờ bọn họ lại có thể khước từ vinh hoa phú quý, thế gian quả thật có người trọng nghĩa khinh tài đến nhường này!"
+    },
+    {
+      "id": 62,
+      "cn": "他叹了口气：“你们自去选吧，除了家师所赠腾湘剑和铁木剑，其余尽归你们。”",
+      "vi": "Hắn thở dài: \"Các ngươi tự chọn đi, ngoài Thanh Tương kiếm và Thiết Mộc kiếm do gia sư ban tặng, phần còn lại đều thuộc về các ngươi.\""
+    },
+    {
+      "id": 63,
+      "cn": "“王爷，陆帅呢？”终归和陆观相处了好多时日，孟奇开口问了一句。",
+      "vi": "\"Hoàng thượng, Lục tướng quân đâu?\" Dẫu sao cũng đã cùng Lục Quán qua lại nhiều ngày, Mạnh Kỳ lên tiếng hỏi một câu."
+    },
+    {
+      "id": 64,
+      "cn": "四皇子露出微笑：“陆帅坐镇京师大营，执行宵禁。”",
+      "vi": "Tứ hoàng tử mỉm cười: \"Lục tướng quân trấn thủ Kinh sư đại doanh, thi hành lệnh giới nghiêm.\""
+    },
+    {
+      "id": 65,
+      "cn": "三人在内侍引领下，入了书房，等内侍取走了剑皇昔年佩剑，关上了房门，孟奇呵呵笑道：“此乃大家共同努力的结果，之前也多赖两位相助，你们先选吧。”",
+      "vi": "Ba người dưới sự dẫn đường của nội thị, bước vào thư phòng. Đợi nội thị mang đi thanh kiếm mà Kiếm Hoàng từng đeo năm xưa, đóng sầm cánh cửa, Mạnh Kỳ cười ha hả: \"Đây là kết quả của nỗ lực chung, trước đó cũng nhờ hai vị giúp đỡ, các ngươi chọn trước đi.\""
+    },
+    {
+      "id": 66,
+      "cn": "墙上挂着的宝剑近三十口，还剩九口是利器，有赤月剑、韶华剑、成仁取义剑、白首相知剑等。",
+      "vi": "Trên tường treo gần ba mươi thanh bảo kiếm, còn lại chín thanh là lợi khí, có Xích Nguyệt kiếm,韶华 kiếm, Thành Nhân Thụ Nghĩa kiếm, Bạch Thủ Tương Tri kiếm..."
+    },
+    {
+      "id": 67,
+      "cn": "“好大一笔善功，小孟你真舌绽莲花也。”罗胜衣赞了一句，同时改变了称呼，因为他发现孟奇很抗拒和尚法号。",
+      "vi": "\"Hảo đại nhất bút thiện công, tiểu Mạnh ngươi thật sự là lưỡi thốt ra sen nở.\" La Thắng Y khen một câu, đồng thời đổi cách xưng hô, vì hắn phát hiện Mạnh Kỳ rất phản cảm với pháp hiệu của tăng lữ."
+    },
+    {
+      "id": 68,
+      "cn": "他没有推辞，拿走了韶华剑和另外一口利器长剑。",
+      "vi": "Hắn không khách sáo, lấy đi韶华 kiếm và một thanh trường kiếm lợi khí khác."
+    },
+    {
+      "id": 69,
+      "cn": "阮玉书清冷点头，取下了赤月剑和另一口利器。",
+      "vi": "Nguyễn Ngọc Thư gật đầu thanh lãnh, lấy xuống Xích Nguyệt kiếm và một thanh lợi khí khác."
+    },
+    {
+      "id": 70,
+      "cn": "他们都懂进退和分寸，给孟奇留了包括成仁取义剑和白首相知剑在内的五口利器。",
+      "vi": "Họ đều hiểu进退 và phân tấc, để lại cho Mạnh Kỳ năm thanh lợi khí, trong đó có Thành Nhân Thụ Nghĩa kiếm và Bạch Thủ Tương Tri kiếm."
+    },
+    {
+      "id": 71,
+      "cn": "其余十八口百炼宝剑，三人各自挑了六口。",
+      "vi": "Mười tám thanh bách luyện bảo kiếm còn lại, ba người mỗi người chọn sáu thanh."
+    },
+    {
+      "id": 72,
+      "cn": "其后，他们疗伤的疗伤，吃点心的吃点心，一直到了黑夜尽头，天色明亮，耳畔才响起六道轮回之主的声音：",
+      "vi": "Sau đó, người nào trị thương thì trị thương, người nào ăn điểm tâm thì ăn điểm tâm, cho đến khi đêm khuya tàn lụi, trời sáng tỏ, bên tai mới vang lên giọng nói của Lục Đạo Luân Hồi Chi Chủ:"
+    },
+    {
+      "id": 73,
+      "cn": "“主线任务二完成，每人奖励四百善功。”",
+      "vi": "\"Nhiệm vụ chính hai hoàn thành, mỗi người thưởng bốn trăm thiện công.\""
+    },
+    {
+      "id": 74,
+      "cn": "“支线任务一，各有一名新人存活，真定和罗胜衣分别奖励两百善功。”",
+      "vi": "\"Nhiệm vụ phụ một, mỗi người có một tân nhân sống sót, Chân Định và La Thắng Y mỗi người thưởng hai trăm thiện công.\""
+    },
+    {
+      "id": 75,
+      "cn": "“回归。”",
+      "vi": "\"Quy hồi.\""
+    },
+    {
+      "id": 76,
+      "cn": "登上宝座的四皇子等到内侍汇报，说三名侠客天亮之后不知所踪，才真正相信他们不曾着眼看荣华，后来，他望着空空荡荡的书房墙壁，发现其他事物分毫未少，忍不住叹息了一声：",
+      "vi": "Tứ hoàng tử ngồi trên bảo tọa, đợi nội thị tấu báo rằng ba vị hiệp khách sau khi trời sáng đã mất tích, mới thực sự tin rằng bọn họ không để mắt đến vinh hoa. Sau đó, hắn nhìn bức tường thư phòng trống rỗng, phát hiện mọi thứ khác không thiếu một chút nào, không kìm được thở dài một tiếng:"
+    },
+    {
+      "id": 77,
+      "cn": "“真侠客风采也！”",
+      "vi": "\"Thật là phong thái của chân hiệp khách!\""
+    },
+    {
+      "id": 78,
+      "cn": "一道道光柱垂下，治疗著众人，孟奇金钟罩迅速恢复。",
+      "vi": "Từng cột sáng buông xuống, chữa trị cho mọi người, Kim Chung Tráo của Mạnh Kỳ nhanh chóng hồi phục."
+    },
+    {
+      "id": 79,
+      "cn": "他算了算光柱数量，发现大家都没事，心中顿时安定。",
+      "vi": "Hắn đếm số lượng cột sáng, phát hiện mọi người đều bình an, trong lòng lập tức yên ổn."
+    },
+    {
+      "id": 80,
+      "cn": "就在这时，六道轮回之主冷漠宏大的声音再次响起：",
+      "vi": "Đúng lúc ấy, giọng nói lạnh lẽo, hùng vĩ của Lục Đạo Luân Hồi Chi Chủ lại vang lên:"
+    },
+    {
+      "id": 81,
+      "cn": "“脱离青涩，轮回深入，下一次任务为死亡任务，将在一年之后开启，请做好准备。”（",
+      "vi": "“Vượt qua non nớt, luân hồi thâm nhập, nhiệm vụ tiếp theo là nhiệm vụ tử vong, sẽ mở ra sau một năm, hãy chuẩn bị sẵn sàng.”"
+    }
+  ]
+}

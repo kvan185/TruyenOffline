@@ -1,0 +1,29 @@
+{
+  "id": 472,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "21": {
+      "issue": "Dùng 'bóng tối' không đúng sắc thái văn cảnh vốn chỉ cái bóng hắt xuống đất.",
+      "suggestion": "Con người không thể mãi mãi sống như cái bóng của người khác — theo đúng nghĩa đen của cái bóng"
+    },
+    "22": {
+      "issue": "Dùng 'bóng tối' không đúng sắc thái.",
+      "suggestion": "Nhưng tôi thực sự là cái bóng của cô ấy."
+    },
+    "23": {
+      "issue": "Dùng 'bóng tối' không đúng sắc thái.",
+      "suggestion": "“Tôi nhấn mạnh lại lần nữa, ‘con người’, không thể mãi mãi sống như cái bóng của người khác,”"
+    },
+    "28": {
+      "issue": "Dịch 异常099的‘化身’ thành 'thể hiện' là sai nghĩa gốc từ.",
+      "suggestion": "Tạm thời thu hồi phần lớn sự chú ý khỏi “hóa thân” của thành bang Frost,"
+    },
+    "34": {
+      "issue": "Dịch sai cụm 实心脑子 (đầu óc đơn giản, ngốc nghếch/ruột đặc) thành 'bộ não thật sự'.",
+      "suggestion": "— mặc dù phần lớn sự tín nhiệm cực đoan ấy bắt nguồn từ cái đầu đơn giản của cô,"
+    }
+  }
+}

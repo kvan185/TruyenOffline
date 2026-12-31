@@ -1,0 +1,37 @@
+{
+  "id": 686,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tiếng Trung (lọt chữ)",
+      "suggestion": "Toàn thân hắn ướt sũng, vô cùng chật vật..."
+    },
+    "9": {
+      "issue": "Tên riêng Ted Rill trong từ điển tiếng Việt thường được dịch là Ted Lill hoặc giữ nguyên, tuy nhiên kiểm tra ngữ cảnh, Ted Rill tạm chấp nhận được nhưng từ 'vẫn chìm trong' có thể mượt hơn",
+      "suggestion": "Ted Rill vẫn đắm chìm trong..."
+    },
+    "23": {
+      "issue": "Từ 'rè rĩ' là lỗi chính tả, đúng phải là 'rè rỉ' hoặc 'rền rĩ'.",
+      "suggestion": "lọt vào tai Lawrence chỉ là một chuỗi tiếng ồn rền rĩ mà con người không thể hiểu, thậm chí không thể phát ra"
+    },
+    "25": {
+      "issue": "Bản dịch bị thiếu sót một đoạn ngắn từ tiếng Trung '飘**大半辈子' (có thể do lỗi OCR hoặc ký tự bị mất, nhưng vế trước là '在无垠海上飘大半辈子' - lênh đênh trên Biển Vô Tận nửa đời người). Tuy nhiên cụm 'giác quan cảnh giác bùng lên' nghe chưa tự nhiên bằng 'sự cảnh giác chợt dâng trào' hoặc 'bản năng cảnh giác trỗi dậy'.",
+      "suggestion": "Ngay khoảnh khắc nghe thấy chuỗi tiếng ồn ấy, bản năng cảnh giác chợt dâng trào, kinh nghiệm nửa đời người lênh đênh trên Biển Vô Tận khiến vị thuyền trưởng già lùi lại hai bước"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Từ 'lách cách' dùng không phù hợp khi tả động tác nhảy nhót vì bị bỏng.",
+      "suggestion": "như bị bỏng nên nhảy cẫng lên né sang một bên"
+    },
+    "38": {
+      "issue": "Cụm từ 'tiên tinh' là sự pha trộn ngược ngạo, tiếng Trung dùng '精灵' (tinh linh).",
+      "suggestion": "nhìn “tinh linh” đối diện"
+    }
+  }
+}

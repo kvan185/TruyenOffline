@@ -1,0 +1,45 @@
+{
+  "id": 81,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '铮' trong câu.",
+      "suggestion": "Trương Viễn Sơn vỗ vào hông, trường kiếm 'keng' một tiếng rút khỏi vỏ..."
+    },
+    "23": {
+      "issue": "Thiên Ma Tể Thể Đại Pháp sai tên chính tả Hán Việt của 天魔解体大法",
+      "suggestion": "Thiên Ma Giải Thể Đại Pháp"
+    },
+    "26": {
+      "issue": "Dịch Cân Đốn Cốt thiên không khớp với 易筋锻骨篇 (Đốn và Đợt/Đồng khác nhau, 锻 là Đoán/Đoạn/Đèn, thường dịch là Đột Cốt hoặc Đản Cốt)",
+      "suggestion": "Dịch Cân Đột Cốt thiên"
+    },
+    "28": {
+      "issue": "Dịch Cân Đốn Cốt thiên không khớp với 易筋锻骨",
+      "suggestion": "Dịch Cân Đột Cốt"
+    },
+    "31": {
+      "issue": "Dịch Cân Đốn Cốt thiên không khớp với 易筋锻骨篇",
+      "suggestion": "Dịch Cân Đột Cốt thiên"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '姚家兄弟比起来，资质就显得不算什么了，所以他一直在...' sót chưa dịch tên họ 姚家",
+      "suggestion": "anh em nhà Diêu"
+    },
+    "38": {
+      "issue": "Phong Thần Thác sai tên kỹ năng 风神腿 (Thác = 托/错, Thủi/Thối = 腿)",
+      "suggestion": "Phong Thần Thối"
+    },
+    "40": {
+      "issue": "Dịch sai tên công pháp '易筋锻骨篇' thành 'Dịch Cân Đốn Cốt Biên' (Đốn cốt là sai nghĩa của từ Đoạn cốt/Hối cốt trong nguyên tác võ hiệp Kim Dung).",
+      "suggestion": "Dịch lại là “Dịch Cân Đoạn Cốt Thiên” hoặc “Dịch Cân Hối Cốt Thiên” tùy theo bản dịch chung."
+    },
+    "45": {
+      "issue": "Đoạn gốc nói về trường kiếm (长剑 - trường kiếm), nhưng bản dịch lại dịch nhầm thành 'trường đao' (长剑能够压制妖物的长剑 -> một thanh trường đao...).",
+      "suggestion": "Sửa lại thành 'trường kiếm': 'đổi một trường kiếm cấp lợi khí, một thanh trường kiếm có thể áp chế yêu vật'."
+    }
+  }
+}

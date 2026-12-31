@@ -1,0 +1,85 @@
+{
+  "id": 36,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 4,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Câu gốc '鲜血喷溅' dịch là 'huyết nhục văng tung tóe' là thừa chữ 'nhục' (thịt).",
+      "suggestion": "Năm mươi tên Thiết Lang Binh tay đều cầm trường đao cao gần bằng người, theo đà phi mã, đao quang quét xuống, thân người tựa như giấy mỏng, lập tức đứt làm đôi, máu tươi văng tung tóe."
+    },
+    "4": {
+      "issue": "Từ '唤醒了他们' dịch là 'đánh thức chúng' nhưng chủ ngữ trước đó là 'bọn giang hồ nghĩa sĩ' (dùng từ 'họ'), đổi sang 'chúng' nghe miệt thị không phù hợp.",
+      "suggestion": "Cảnh tượng tàn sát khiến bọn giang hồ nghĩa sĩ kinh hãi tột độ, đồng thời cũng đánh thức họ, tất cả đều chạy trốn về phía chân núi gập ghềnh, cố gắng dựa vào địa hình để thoát thân."
+    },
+    "10": {
+      "issue": "Lỗi dịch tên chiêu thức 地趟刀. Địa Tứang Đao là sai âm Hán Việt, phải là Địa Thử Đao hoặc Địa Thảng Đao (ở đây dùng Địa Thảng Đao chuẩn võ hiệp hơn).",
+      "suggestion": "Một cúi mình, một lăn, Mạnh Kỳ như thi triển Địa Thảng Đao né được trường đao, lăn ra trước đầu ngựa, giới đao xòe ra, nhắm thẳng vào móng ngựa."
+    },
+    "11": {
+      "issue": "Lỗi dịch từ 俊马 (tuấn mã viết sai thành 骏马 trong bản gốc, nhưng nghĩa là tuấn mã) và 独劈华山 (Độc Phích Hoa Sơn - một chiêu thức kiếm pháp/đao pháp kinh điển, không dịch nghĩa là 'độc phích').",
+      "suggestion": "Tuấn mã hí vang, hất tên Thiết Lang Binh trên lưng ngã xuống, Mạnh Kỳ hợp thân xông lên, dùng chiêu Độc Phích Hoa Sơn."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '之又少' trong bản dịch tiếng Việt.",
+      "suggestion": "Thay 'ít之又 ít' thành 'lơ thơ vài người' hoặc 'cực kỳ ít'."
+    },
+    "42": {
+      "issue": "Dịch '佛珠' thành 'phật tử' là sai nghĩa (phật tử là đệ tử Phật, đây là chuỗi hạt Phật châu).",
+      "suggestion": "Đúng lúc Đa Nhĩ Xát quay người bước đi, bỗng một bóng người từ trên trời rơi xuống, bàn tay khô héo nắm một chuỗi Phật châu, đánh thẳng về phía Đa Nhĩ Xát."
+    },
+    "44": {
+      "issue": "Dịch '佛珠' thành 'phật tử' tiếp tục lặp lại lỗi sai nghĩa.",
+      "suggestion": "Trên chuỗi Phật châu, từng lớp kim quang lan tỏa, âm thanh thiền ý vang lên trong đáy lòng."
+    },
+    "47": {
+      "issue": "Cụm '独脚铜人' dịch là 'con người đồng một chân' nghe rất quái và cứng nhắc, đây là binh khí (đồng nhân một chân).",
+      "suggestion": "Đa Nhĩ Xát hừ lạnh một tiếng, tay phải nâng binh khí đồng nhân một chân, mang theo cơn lốc xoáy vung ra."
+    },
+    "49": {
+      "issue": "Lặp lại lỗi dịch '独脚铜人' thành 'con người đồng'.",
+      "suggestion": "Một tia chớp xé toạc bầu trời, soi sáng một góc, để Mạnh Kỳ nhìn thấy bàn tay khô héo ấy đang đập trúng đồng nhân."
+    },
+    "60": {
+      "issue": "Cụm từ 'lướt trận' dịch từ '掠阵' (lược trận) là Hán Việt khó hiểu, nên dùng 'trấn thủ' hoặc 'áp trận'.",
+      "suggestion": "Trương Viễn Sơn thấy Giang Chỉ Vi gia nhập trận chiến, liên thủ cùng Tâm Tịch đối kháng Đa Nhĩ Xát, do dự một lát rồi tiến lại gần. Tuy đang đứng ngoài áp trận, nhưng hắn vẫn đang chờ đợi thời cơ xuất thủ."
+    },
+    "62": {
+      "issue": "Cụm 'đồng nhân độc giác' chưa thuận, đúng ra là 'độc cước đồng nhân' (người bằng đồng một chân); 'vô lý' ở đây dịch sai nghĩa của '蛮不理智/蛮不讲理' (vô lý/càn quấy).",
+      "suggestion": "Ting ting ting ting, kiếm quang của Giang Chỉ Vi hóa thành bạch hồng, chiêu thức tinh diệu, phong mang lộ rõ. Nhưng Đa Nhĩ Xát lấy chất phác thắng khéo léo, dùng tượng đồng một chân khổng lồ phong tỏa hoàn toàn kiếm lộ của Giang Chỉ Vi. Hơn nữa, mỗi khi trường kiếm chạm vào đồng nhân, thân hình Giang Chỉ Vi đều không kìm được mà rung lên, hiển nhiên công lực kém xa không chỉ một bậc. Nếu không phải Tâm Tịch chặn lại phần lớn công kích của Đa Nhĩ Xát, nàng đã sớm bị áp đảo bởi những đòn tấn công cuồng bạo, mưa gió của gã người đồng càn quấy kia."
+    },
+    "67": {
+      "issue": "Lỗi lặp từ và cấu trúc Hán Việt 'như vàng ròng đúc thành'.",
+      "suggestion": "Bàn tay phải của Tâm Tịch hoàn toàn biến thành màu vàng kim, tựa như đúc bằng vàng ròng, nhẹ nhàng vỗ một chưởng, xuyên thủng độc cước đồng nhân."
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '一跳' (một nhịp/giật mình) thành 'dọa一跳'.; Dịch sai '将来' (tương lai/sau này) thành 'ngày mai'.",
+      "suggestion": "Ngoại Cảnh quả nhiên đã vượt qua tầng bậc của võ công thường, gần như tiên nhân rồi... Mạnh Kỳ bị tình cảnh này giật mình, rồi nghĩ đến tương lai mình cũng sẽ đạt đến cảnh giới ấy, trong lòng lại nóng bỏng."
+    },
+    "73": {
+      "issue": "Cụm 'như rồng bốn phía lan tỏa' cấu trúc bị ngược và cứng.",
+      "suggestion": "Rồi, từng luồng kình phong bùng nổ tản ra như rồng lượn, Tâm Tịch phun ra máu tươi, bàn tay cháy đen, bay ngược ra sau, còn Đa Nhĩ Xát thì mặt mày tái nhợt, lùi liên tiếp hai bước."
+    },
+    "74": {
+      "issue": "Cụm 'thanh minh ngoài trời' dịch sai từ '天外青冥' (Thiên ngoại thanh minh: bầu trời xanh thẳm ngoài chínTầng mây).",
+      "suggestion": "Lúc này, một đạo kiếm quang chợt sáng lên, tựa như bầu trời xanh thẳm ngoài chín tầng mây, đến không bóng, đi không dấu, mỹ diệu đến khó tả."
+    },
+    "76": {
+      "issue": "Cụm 'trục cơ trời đất' dịch thô từ '天地枢机' (thiên địa xu cơ: khớp nối/cơ vận hành của trời đất).",
+      "suggestion": "Đây là kiếm chiêu cấp Pháp Thân, liên quan đến quy luật của trời đất. Dù Giang Chỉ Vi chỉ mới nắm được chút bề ngoài, căn bản không phát huy được một phần vạn, nhưng vẫn mang đến cảm giác biến hóa cơ vận trời đất kinh tâm động phách."
+    },
+    "77": {
+      "issue": "Cấu trúc 'ngộ là đạo, trảm là lý' lậm Hán Việt.",
+      "suggestion": "Chiêu thức ở tầng bậc này, thân pháp bộ pháp đều vô dụng, ngộ chính là đạo, chém chính là lý!"
+    },
+    "84": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "85": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '凛然' trong câu.",
+      "suggestion": "sát khí lẫm liệt"
+    }
+  }
+}

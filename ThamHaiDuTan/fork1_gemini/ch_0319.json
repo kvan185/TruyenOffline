@@ -1,0 +1,33 @@
+{
+  "id": 319,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "20": {
+      "issue": "Cụm từ 'ở cuối cuộc gặp' dịch thoát ý và thêm thắt so với gốc '在最后给出的那些建议' (những gợi ý/lời khuyên đưa ra vào phút chót/lúc cuối).",
+      "suggestion": "Đổi thành 'những lời khuyên mà Giáo sư Maelson đã đưa ra vào phút cuối' hoặc 'lúc chia tay'."
+    },
+    "33": {
+      "issue": "Đại từ 'Ngươi' không phù hợp với giọng văn độc thoại nội tâm của nhân vật quân sự tự nhắc nhở bản thân.",
+      "suggestion": "Đổi thành 'Bạn' hoặc 'Anh'."
+    },
+    "36": {
+      "issue": "Đại từ 'ngươi' trong văn bản tự kiểm tra tâm lý.",
+      "suggestion": "Đổi thành 'Bạn' hoặc 'Anh'."
+    },
+    "38": {
+      "issue": "Từ 'Phó thủ' (副手) dịch là trợ lý/cấp phó thì tự nhiên hơn trong bối cảnh quân sự.",
+      "suggestion": "Đổi thành 'Cấp phó lần này là Benjamin Yotun...' hoặc 'Phó tướng...'."
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'vừa lật trang vừa thực hiện những xác nhận... một 'vừa... một...' hoặc 'vừa... vừa...' nhưng ở đây viết '一边翻动书页一遍' mà VI dịch là 'vừa... vừa... nhưng đột nhiên' (chỗ 'một' là lỗi gõ phím).",
+      "suggestion": "Belazov vừa lật giở trang sách vừa thực hiện các bước xác nhận ký ức..."
+    },
+    "61": {
+      "issue": "Chữ 'cầu tàu' chưa chuẩn xác cho vị trí điều khiển tàu, phải là 'buồng lái' hoặc 'đài chỉ huy'.",
+      "suggestion": "Ánh mắt Belazov lướt qua từng gương mặt, rồi hắn vẫy tay, nhanh chóng lao về phía đài chỉ huy."
+    }
+  }
+}

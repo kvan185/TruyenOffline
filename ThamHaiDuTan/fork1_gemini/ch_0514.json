@@ -1,0 +1,21 @@
+{
+  "id": 514,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi chính tả 'bất tường'",
+      "suggestion": "bất tường -> bất祥"
+    },
+    "44": {
+      "issue": "Lỗi chính tả '回**'",
+      "suggestion": "Kiểm tra lại bản gốc chữ Hán '回荡' (vang dội/cộng hưởng) để dịch chính xác."
+    },
+    "50": {
+      "issue": "Dịch nhầm '轻风港' thành 'Cảng Gió Nhẹ'",
+      "suggestion": "Đổi thành 'Cảng Thanh Phong'."
+    }
+  }
+}

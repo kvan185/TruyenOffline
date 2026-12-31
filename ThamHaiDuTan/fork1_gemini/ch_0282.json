@@ -1,0 +1,29 @@
+{
+  "id": 282,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '蠢动' chưa dịch.",
+      "suggestion": "Những bóng ma mù quáng, rồ dại kia..."
+    },
+    "32": {
+      "issue": "Chỗ này [32] VI dịch 'Chó Săn Thẳm Sâu', nhưng ở [23], [24], [25] lại dịch 'chó săn u ám' và 'thẳm sâu' không đồng nhất với các thuật ngữ đã định hình trong truyện.",
+      "suggestion": "Đổi 'Chó Săn Thẳm Sâu' thành 'U Túy Liễn Khuyển' hoặc 'chó săn u tuyền/u邃猎犬' cho đồng nhất."
+    },
+    "34": {
+      "issue": "Cụm từ 'Thẳm Sâu' trong [34] (từ 幽邃深度) chưa đồng nhất với 'chiều sâu u ám' ở câu [25].",
+      "suggestion": "Thống nhất dịch 幽邃深度 thành U Túy Thâm Độ hoặc chiều sâu u tuyền."
+    },
+    "40": {
+      "issue": "Từ 'Nói vậy mà' dịch chưa chuẩn xác từ '话说你竟然', khiến sắc thái câu bị ngược hoặc gượng gạo.",
+      "suggestion": "Tiếp đó, Duncan lại nhìn A Cẩu: “Mà nói mới hay, sao ngươi lại ngay cả việc mình là ‘chó săn tri thức’ cũng không biết vậy?”"
+    },
+    "44": {
+      "issue": "Lọt tiếng Anh 'TM' trong bản dịch, cần chuyển thành từ viết tắt thô tục tương đương trong tiếng Việt.",
+      "suggestion": "“Đừng hỏi tôi, tôi chẳng biết gì cả… Mẹ kiếp chỗ này đáng sợ quá…”"
+    }
+  }
+}

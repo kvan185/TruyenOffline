@@ -1,0 +1,333 @@
+{
+  "id": 88,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 4,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 10,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    },
+    {
+      "id": 20,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 33,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 34,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 40,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第四章 恶战",
+      "vi": "Chương 4: Ác Chiến"
+    },
+    {
+      "id": 1,
+      "cn": "以小山峰顶为核心，砂砾如龙，遮天蔽日，一圈圈地卷向天空，仿佛最可怕的沙暴来临。",
+      "vi": "Lấy đỉnh núi nhỏ làm tâm điểm, cát đá cuội cuộn trào như rồng, che kín trời đất, từng vòng xoáy cuốn lên không trung, tựa như cơn bão cát kinh hoàng nhất đang ập đến."
+    },
+    {
+      "id": 2,
+      "cn": "而在盘绕旋转的狂砂飓风之中，隐约有一道道黑影，他们扭曲不定，无形无质，阴气森重，叫声凄厉，不断地扑向峰顶。",
+      "vi": "Trong cơn cuồng phong cát đá xoáy tròn ấy, lờ mờ hiện ra từng bóng đen, chúng vặn vẹo bất định, vô hình vô chất, âm khí nặng nề, tiếng kêu thê lương, không ngừng lao về phía đỉnh núi."
+    },
+    {
+      "id": 3,
+      "cn": "这正是哭老人用狂沙神功催动的“冤魂十八拍”之“恶鬼索命”！",
+      "vi": "Đây chính là \"Ác Quỷ Xó Mệnh\" trong \"Oan Hồn Thập Bát Bại\" do Lão Nhân Khóc vận dụng bằng thần công Cuồng Sa!"
+    },
+    {
+      "id": 4,
+      "cn": "山脚之下，茵茵绿洲在飞“砂”走石中迅速枯萎，满地凄黄，似乎水分都被抽干了，牛羊牧民全部僵立原地，皮肤肌肉一寸寸脱水，隐约有黑色影子从他们体内飞出，投向峰顶的“恶鬼”们。",
+      "vi": "Dưới chân núi, vùng xanh tươi mơn mởn nhanh chóng héo úa giữa mưa cát đá bay,满地 vàng úa thê lương, dường như nước đã bị hút cạn, trâu bò và người chăn đều đứng đờ đẫn tại chỗ, da thịt khô héo từng tấc, lờ mờ thấy bóng đen bay ra từ trong cơ thể họ, hướng về phía những \"ác quỷ\" trên đỉnh núi."
+    },
+    {
+      "id": 5,
+      "cn": "这种可怕的场景并没有止于小山及附近绿洲，而是向着方圆百里蔓延，要抽空一切生灵的魂魄，要枯萎整个大地。",
+      "vi": "Cảnh tượng kinh hoàng này không chỉ dừng lại ở ngọn núi nhỏ và vùng xanh tươi lân cận, mà còn lan rộng ra phạm vi trăm dặm, nhằm hút cạn hồn phách của mọi sinh linh, làm khô héo cả mặt đất."
+    },
+    {
+      "id": 6,
+      "cn": "流沙集外，风砂笼罩之中，还算正常的泥土干枯开裂，从小山方向一直延伸到集内，又延伸到后面的地域。",
+      "vi": "Bên ngoài Lưu Sa Tập, trong màn phong sa bao phủ, đất đai vốn còn bình thường đã khô nứt, kéo dài từ hướng ngọn núi nhỏ vào trong tập, rồi tiếp tục lan sang vùng đất phía sau."
+    },
+    {
+      "id": 7,
+      "cn": "集上，一个个行人相继呆住，动作迟缓，皮肤干瘪，体内有黑影挣扎著往外钻出。",
+      "vi": "Trong tập, từng người đi đường lần lượt đứng sững, cử động chậm chạp, da khô nhăn nheo, bóng đen trong cơ thể đang giãy giụa tìm đường chui ra."
+    },
+    {
+      "id": 8,
+      "cn": "风砂打在“瀚海第一家”外面，发出啪啪啪的密集响声，让这看似破旧的客栈摇摇晃晃，发出吱吱嘎嘎的声音，似乎很快就会脱去水分，化成粉末，坍塌于地。",
+      "vi": "Phong sa đập vào bên ngoài \"Hán Hải Thứ Nhất Gia\", phát ra tiếng đanh đanh liên hồi, khiến quán trọ trông cũ kỹ này rung lắc, kêu răng rắc, dường như sắp mất hết nước, hóa thành bột, sụp đổ xuống đất."
+    },
+    {
+      "id": 9,
+      "cn": "而客栈之内，那一桌桌客人就像外面的牧民一样，纷纷变得呆滞，即将失魂落魄。",
+      "vi": "Còn bên trong quán trọ, từng bàn khách cũng giống như người chăn bên ngoài, lần lượt trở nên đờ đẫn, sắp mất hồn lạc phách."
+    },
+    {
+      "id": 10,
+      "cn": "瞿九娘一下站起，柳眉倒竖，高声喝道：“老不死，小心天谴，生儿子没**！老娘的客栈招你惹你了！”",
+      "vi": "Khâu Cửu Nương đứng bật dậy, liễu mi dựng ngược, lớn tiếng quát: \"Lão bất tử, cẩn thận trời phạt, sinh con không có **! Quán trọ của lão nương có đắc tội gì ngươi!\""
+    },
+    {
+      "id": 11,
+      "cn": "随着她冷冽的喝骂，客栈内仿佛有寒风刮过，用餐住宿的客人们齐齐打了个冷战，清醒了过来，面面相觑，满是后怕，同时，客栈的外墙木板等也没有了脱水的迹象，只是依然在风吹砂打之下摇摇晃晃，吱吱嘎嘎。",
+      "vi": "Theo tiếng quát mắng lạnh lẽo của nàng, trong quán trọ dường như có cơn gió lạnh thổi qua, những vị khách đang dùng bữa và nghỉ ngơi đồng loạt rùng mình, tỉnh táo lại, nhìn nhau đầy sợ hãi, đồng thời, vách gỗ bên ngoài quán trọ cũng không còn dấu hiệu khô héo, chỉ còn rung lắc và kêu răng rắc dưới gió thổi cát đập."
+    },
+    {
+      "id": 12,
+      "cn": "“宗师级的交手太可怕了……”眼睛如蓝宝石的沙客喃喃自语，这里距离交手之处足有几十里，自己等人都还差点被吸去了魂魄，若非有神秘的瞿九娘在，怕是逃不过这一劫。",
+      "vi": "\"Giao thủ cấp Tông Sư thật đáng sợ...\" Vị khách sa mạc mắt như ngọc bích lẩm bẩm, nơi này cách chỗ giao thủ đến mấy chục dặm, bọn họ suýt chút nữa đã bị hút mất hồn phách, nếu không có Khâu Cửu Nương bí ẩn ở đây, e rằng không thoát khỏi kiếp nạn này."
+    },
+    {
+      "id": 13,
+      "cn": "腰挎弯刀的沙客首领后怕地道：“正常宗师交手都会收敛波及的范围，这样便于威力集中，但哭老人例外，吸取的魂魄越多，他的冤魂十八拍越厉害！撞上这种事情，真他娘的倒霉！”",
+      "vi": "Thủ lĩnh sa khách đeo dao cong bên hông, đầy sợ hãi nói: \"Giao thủ bình thường của Tông Sư đều thu hẹp phạm vi ảnh hưởng, để tập trung uy lực, nhưng Lão Nhân Khóc là ngoại lệ, hút càng nhiều hồn phách, Oan Hồn Thập Bát Bại của hắn càng mạnh! Gặp phải chuyện này, thật là xui xẻo chết đi được!\""
+    },
+    {
+      "id": 14,
+      "cn": "他们是瀚海戈壁的马匪，臣服于“瀚海邪刀”则罗居，对冤魂十八拍有一定的了解。",
+      "vi": "Họ là đạo tặc sa mạc ở Hán Hải Gobi, thần phục \"Hán Hải Tà Dao\" Tắc La Cư, có hiểu biết nhất định về Oan Hồn Thập Bát Bại."
+    },
+    {
+      "id": 15,
+      "cn": "“老大，我们是不是得信信佛，化解一下身上的罪孽，免得老是遇上这种倒霉事情？”",
+      "vi": "\"Đại ca, chúng ta có nên tin Phật, giải trừ tội nghiệp trên người, để khỏi luôn gặp phải những chuyện xui xẻo thế này không?\""
+    },
+    {
+      "id": 16,
+      "cn": "“信你娘的佛！”",
+      "vi": "\"Tin cái mẹ nó Phật!\""
+    },
+    {
+      "id": 17,
+      "cn": "……",
+      "vi": "……"
+    },
+    {
+      "id": 18,
+      "cn": "才走到流沙集正中的孟奇，皮肤暗金流转，锁住身魂，状似罗汉，可暗金光泽却愈来愈黯淡，仿佛大风里的烛火，随时会熄灭。",
+      "vi": "Mạnh Kỳ vừa bước đến giữa Lưu Sa Tập, da thịt ánh vàng sẫm lưu chuyển, khóa chặt thân hồn, dáng vẻ tựa La Hán, nhưng ánh vàng sẫm ấy ngày càng mờ nhạt, tựa ngọn nến trong gió lớn, bất cứ lúc nào cũng có thể tắt."
+    },
+    {
+      "id": 19,
+      "cn": "他咬牙坚持，竭力定神，今日方知外景巅峰之威，竟恐怖如天灾！",
+      "vi": "Hắn nghiến răng chịu đựng, cố hết sức định thần, hôm nay mới biết uy lực của Ngoại Cảnh đỉnh phong, thật kinh khủng như thiên tai!"
+    },
+    {
+      "id": 20,
+      "cn": "小山峰顶，玄悲拨著暗金念珠，低声诵经，一道道琉璃光芒从他手中散发，将大半个峰顶衬托得宛如佛门净土。",
+      "vi": "Đỉnh núi nhỏ, Huyền Bi khẽ xâu chuỗi chuỗi念 châu màu ám kim, thấp giọng tụng kinh. Từng đạo quang mang lưu ly tỏa ra từ tay ông, soi rọi nửa đỉnh núi tựa như tịnh thổ Phật môn."
+    },
+    {
+      "id": 21,
+      "cn": "随着哭老人一掌拍下，那一道道冤魂涌来，宛如滔滔黑流，不时在琉璃光芒之上惨叫着烟消云散，不时将琉璃光芒撕咬得支离破碎。",
+      "vi": "Theo một chưởng vỗ xuống của Khóc Lão Nhân, những đạo oan hồn cuồn cuộn ập tới, tựa như dòng đen cuồn cuộn, lúc thì thảm thiết kêu gào rồi tan biến trên quang mang lưu ly, lúc thì cắn xé khiến quang mang lưu ly tan tành."
+    },
+    {
+      "id": 22,
+      "cn": "玄悲不喜不怒，不慌不忙，只是看着哭老人，声音仿佛回荡在他的心底：",
+      "vi": "Huyền Bi không hỉ nộ, không hoảng hốt, chỉ lặng lẽ nhìn Khóc Lão Nhân, giọng nói dường như vang vọng trong đáy lòng đối phương:"
+    },
+    {
+      "id": 23,
+      "cn": "“你知道我为什么放弃完整的神功传承，选择差了重要经文的‘摩柯伏魔拳’吗？”",
+      "vi": "“Ngươi có biết vì sao ta từ bỏ di truyền thần công hoàn chỉnh, mà chọn ‘Ma Ha Phục Ma Quyền’ thiếu sót kinh văn quan trọng không?”"
+    },
+    {
+      "id": 24,
+      "cn": "哭老人目光一凝，右掌一抬，左掌一推，风砂突然如龙坠下，而那一道道冤魂愈发无形无质，似乎行走于阴阳之间，让人根本无从抵挡。",
+      "vi": "Ánh mắt Khóc Lão Nhân ngưng tụ, hữu chưởng nâng lên, tả chưởng đẩy ra, phong sa bỗng nhiên như rồng rơi xuống, còn những đạo oan hồn càng thêm vô hình vô chất, dường như đi lại giữa âm dương, khiến người ta hoàn toàn không thể chống đỡ."
+    },
+    {
+      "id": 25,
+      "cn": "玄悲说完之后，拨动的佛珠上一颗珠子由暗金变得漆黑，接着，他一拳打出。",
+      "vi": "Sau khi nói xong, một hạt trên chuỗi Phật châu mà Huyền Bi đang xâu chuyển từ ám kim sang đen kịt, tiếp đó, ông tung ra một quyền."
+    },
+    {
+      "id": 26,
+      "cn": "这一拳仿佛充塞满了天地，拳头变得透明纯净，宛如琉璃，不沾尘埃。",
+      "vi": "Quyền này dường như chứa đầy thiên địa, nắm đấm trở nên trong suốt thuần khiết, tựa như lưu ly, không dính bụi trần."
+    },
+    {
+      "id": 27,
+      "cn": "他身周金黄光芒笼罩，一朵朵虚幻金莲在峰顶绽放，背后呈现出朦胧虚空。",
+      "vi": "Xung quanh thân ông bao phủ ánh sáng vàng kim, từng đóa kim liên hư ảo nở rộ trên đỉnh núi, phía sau hiện ra hư không mờ mịt."
+    },
+    {
+      "id": 28,
+      "cn": "虚空里，一个个形状狰狞的恶鬼、冤魂表情安详地围着一个金色莲台，莲台之上端坐着一位菩萨，满脸慈悲，怜悯世人，掌中握有不断流转的生死气息，宛如黑白变化的轮宝，蕴含着诸天大秘，生死奥义。",
+      "vi": "Trong hư không, từng con ác quỷ, oan hồn với hình thù hung tợn, thần thái an nhiên vây quanh một đài sen vàng, trên đài sen ngồi một vị Bồ Tát, gương mặt từ bi, thương xót thế nhân, trong tay nắm giữ sinh tử khí tức không ngừng lưu chuyển, tựa như luân bảo đen trắng biến hóa, hàm chứa đại bí chư thiên, sinh tử áo nghĩa."
+    },
+    {
+      "id": 29,
+      "cn": "这菩萨容颜模糊变化，最终随着玄悲的拳意达至巅峰，露出了与他一模一样的外貌，只不过一忧郁沉重，一怜悯庄严！",
+      "vi": "Dung nhan vị Bồ Tát mơ hồ biến hóa, cuối cùng theo quyền ý của Huyền Bi đạt đến đỉnh điểm, lộ ra ngoại mạo giống hệt ông, chỉ khác một người u sầu trầm trọng, một người từ bi trang nghiêm!"
+    },
+    {
+      "id": 30,
+      "cn": "菩萨嘴巴张开，虚空里顿时有云雷音回荡：",
+      "vi": "Miệng Bồ Tát mở ra, trong hư không lập tức vang lên âm thanh vân lôi:"
+    },
+    {
+      "id": 31,
+      "cn": "“今日之后，百千亿劫里，应有世界，所有地狱，及三恶道，诸罪苦众生，我誓愿救拔，离地狱恶趣，畜生饿鬼。及此罪报等人，尽成佛竟，我然后方成正觉。”",
+      "vi": "“Từ ngày hôm nay, trong trăm nghìn ức kiếp, ở những thế giới có địa ngục, tam ác đạo, chúng sinh tội khổ, ta thệ nguyện cứu vớt, thoát khỏi địa ngục ác thú, súc sinh ngạ quỷ. Cùng những người chịu tội báo này, đều thành Phật rồi, ta mới chính thành giác.”"
+    },
+    {
+      "id": 32,
+      "cn": "“地狱未空，誓不成佛；众生度尽，方证菩提。”",
+      "vi": "“Địa ngục chưa trống, thệ không thành Phật; chúng sinh độ hết, phương chứng Bồ Đề.”"
+    },
+    {
+      "id": 33,
+      "cn": "禅音阵阵，佛光大放，涌来的恶鬼冤魂褪去了狰狞怨毒，脸现安详，消失于空。",
+      "vi": "Thiền âm阵阵, Phật quang đại phóng, ác quỷ oan hồn ập tới褪去 hung tợn oán độc, gương mặt hiện an nhiên, biến mất trong hư không."
+    },
+    {
+      "id": 34,
+      "cn": "风砂停滞，山脚亦有经声佛号，一丛丛枯萎的干草渐渐泛起绿色，暗流叮咚，干尸般的牧民牛羊皮肤缓缓饱满，飞出的黑色魂魄重归于体，生之气息盎然。",
+      "vi": "Phong sa ngưng đọng, chân núi cũng có kinh thanh Phật hiệu, từng cụm cỏ khô héo dần dần泛起 màu xanh, ám lưu叮咚, da thịt bò cừu mục dân như khô héo dần dần đầy đặn, hắc sắc hồn phách bay ra trở lại thân thể, sinh khí tràn đầy."
+    },
+    {
+      "id": 35,
+      "cn": "干裂的大地再次安稳如旧，流沙集上失魂路人纷纷脱离了“地狱”，又茫然又后怕。",
+      "vi": "Đại địa khô nứt lại ổn định như cũ, lưu sa tập hợp, những người qua đường mất hồn lần lượt thoát khỏi “địa ngục”, vừa mơ hồ vừa sợ hãi."
+    },
+    {
+      "id": 36,
+      "cn": "客栈之内，骂骂咧咧的瞿九娘脸现一抹讶异，低声自语道：“真有人将‘摩柯伏魔拳’练到了这种程度？”",
+      "vi": "Trong khách điếm, Khâu Cửu Nương đang chửi rủa, gương mặt hiện một tia kinh ngạc, thấp giọng tự ngữ: “Thật có người luyện ‘Ma Ha Phục Ma Quyền’ đến mức này sao?”"
+    },
+    {
+      "id": 37,
+      "cn": "生之气息与琉璃佛光下，风雨飘摇的孟奇终于摆脱了“冤魂十八拍”的影响，皮肤上流转的暗金不再黯淡，重新变得纯净。",
+      "vi": "Dưới sinh khí và lưu ly Phật quang, Mạnh Kỳ đang bấp bênh giữa sinh tử cuối cùng thoát khỏi ảnh hưởng của “Oan Hồn Thập Bát Bại”, ám kim lưu chuyển trên da không còn u ám, trở nên thuần khiết."
+    },
+    {
+      "id": 38,
+      "cn": "看着眼前在死生之间走了一圈的场景事物，孟奇忍不住愕然想道：“这怕已经是神仙手段了！”",
+      "vi": "Nhìn cảnh vật trước mắt vừa đi một vòng giữa sinh tử, Mạnh Kỳ không kìm được kinh ngạc nghĩ: “Đây e rằng đã là thần tiên thủ đoạn rồi!”"
+    },
+    {
+      "id": 39,
+      "cn": "摩柯伏魔拳，穷究生死轮转！",
+      "vi": "Ma Ha Phục Ma Quyền, cùng cứu sinh tử luân chuyển!"
+    },
+    {
+      "id": 40,
+      "cn": "哭老人一招被破，仰头长啸，声音钻入云霄，刺破身魂，就像地狱深处镇压的鬼王临世。",
+      "vi": "Khóc Lão Nhân một chiêu bị phá, ngẩng đầu dài啸, thanh âm xuyên thấu vân霄, chích phá thân hồn, tựa như quỷ vương bị trấn áp nơi chín tầng địa ngục giáng thế."
+    },
+    {
+      "id": 41,
+      "cn": "他身周黑气升腾，似乎地狱大开，阴魂失控。",
+      "vi": "Xung quanh thân hắn hắc khí bốc lên cuồn cuộn, tựa hồ địa ngục đại khai, âm hồn mất kiểm soát."
+    },
+    {
+      "id": 42,
+      "cn": "然后，他一掌翻天，从头拍落，“冤魂十八拍”之“鬼门关开”！",
+      "vi": "Rồi, hắn một chưởng lật trời, từ trên đầu giáng xuống, chính là \"Oan Hồn Thập Bát Bại\" chi \"Quỷ Môn Quan Khai\"!"
+    },
+    {
+      "id": 43,
+      "cn": "玄悲与背后菩萨依然一忧郁一慈悲，拳似握印，再次打出，摩柯伏魔拳之“度尽众生”！",
+      "vi": "Huyền Bi cùng phật tượng Bồ Tát phía sau vẫn một bên u uất, một bên từ bi, quyền tựa như ấn, lần nữa đánh ra, Ma Ha Phục Ma Quyền chi \"Độ Tận Chúng Sinh\"!"
+    },
+    {
+      "id": 44,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 45,
+      "cn": "孟奇回首望去，只见小山周围茫茫砂砾包裹，黑气佛光竞艳，不断交错，似乎一时难分胜负。",
+      "vi": "Mạnh Kỳ hồi đầu nhìn lại, chỉ thấy xung quanh tiểu sơn bị sa thạch mênh mông bao bọc, hắc khí cùng phật quang tranh sặc, không ngừng giao thoa, tựa hồ nhất thời khó phân thắng bại."
+    },
+    {
+      "id": 46,
+      "cn": "他知道以自己的实力，不说去帮助师父，怕是靠近山峰都办不到，反而成为累赘，但小师弟在客栈之内，孤身一人，做事呆愣，没有经验，稍微处理不好，就会招致杀身之祸，所以，他暂时放弃了“逃出少林”的打算，准备返回客栈，与小师弟汇合。",
+      "vi": "Hắn biết với thực lực của mình, đừng nói là đi giúp sư phụ, e rằng ngay cả tiếp cận sơn phong cũng không làm được, ngược lại còn thành gánh nặng. Nhưng tiểu sư đệ đang ở trong khách điếm, cô thân một mình, hành sự ngơ ngác, thiếu kinh nghiệm, nếu xử lý không khéo, sẽ rước lấy sát thân chi họa. Cho nên, hắn tạm thời bỏ qua ý định \"thoát khỏi Thiếu Lâm\", chuẩn bị quay về khách điếm, hội hợp với tiểu sư đệ."
+    },
+    {
+      "id": 47,
+      "cn": "正常情况下，自己逃走没有半点内疚，可此时情况特殊，自己好歹与小师弟交情深厚，岂能不救援一把？",
+      "vi": "Bình thường, mình bỏ chạy không có chút áy náy nào, nhưng lúc này tình huống đặc biệt, mình dù sao cũng có tình thâm với tiểu sư đệ, sao có thể không cứu giúp một tay?"
+    },
+    {
+      "id": 48,
+      "cn": "而且，孟奇内心不愿承认却很清楚的一点是，若还有别的敌人，若哭老人又占据上风，类似脱去水分，抽魂夺魄的噩梦场景再现，那客栈之内就是最安全的地方，那里毕竟有位疑似外景的瞿九娘。",
+      "vi": "Hơn nữa, một điểm mà Mạnh Kỳ trong lòng không muốn thừa nhận nhưng lại rất rõ ràng là, nếu còn kẻ địch khác, nếu Khóc Lão Nhân lại chiếm thượng phong, cảnh mộng kinh tởm như tước đoạt nước, rút hồn đoạt phách tái diễn, thì trong khách điếm chính là nơi an toàn nhất, ở đó rốt cuộc có một vị nghi là Ngoại Cảnh - Khúc Cửu Nương."
+    },
+    {
+      "id": 49,
+      "cn": "孟奇不得不承认，寻求庇佑与救助小师弟一样，各占自己返回客栈的原因一半。",
+      "vi": "Mạnh Kỳ không thể không thừa nhận, việc tìm kiếm che chở và cứu giúp tiểu sư đệ, mỗi việc chiếm một nửa lý do khiến hắn quay về khách điếm."
+    },
+    {
+      "id": 50,
+      "cn": "他刚刚转身，目光突然凝固，瞳孔急剧收缩，因为风砂飞扬的街道之上，自己对面正站着一位形貌诡异的男子。",
+      "vi": "Hắn vừa quay người, ánh mắt đột nhiên đông cứng, đồng tử co rút kịch liệt, bởi trên con đường gió sa bay mù mịt, đối diện hắn đang đứng một nam tử hình mạo quỷ dị."
+    },
+    {
+      "id": 51,
+      "cn": "他穿着沙客似的黑色罩袍，白发苍苍，但面容年轻，仿佛二三十岁的年轻男子，两者对比，分外让人心生恐惧。",
+      "vi": "Hắn mặc hắc sắc áo choàng kiểu Sa Khách, bạch phát sương sương, nhưng dung mạo trẻ trung, tựa như nam tử hai ba mươi tuổi, hai thứ đối chiếu, khiến người ta sinh lòng kinh sợ."
+    },
+    {
+      "id": 52,
+      "cn": "“安国邪……”孟奇低声叫出了他的名字，没有转头就跑。",
+      "vi": "\"An Quốc Tà...\" Mạnh Kỳ thấp giọng gọi tên hắn, không quay đầu bỏ chạy."
+    },
+    {
+      "id": 53,
+      "cn": "这种情况下背身逃跑纯粹是露出真正空当，将背心要害拱手送人。",
+      "vi": "Trong tình huống này, quay lưng bỏ chạy thuần túy là lộ ra khoảng trống thực sự, dâng tặng tử huyệt ở lưng cho đối phương."
+    },
+    {
+      "id": 54,
+      "cn": "安国邪，“白头秃鹫”，哭老人之徒孙，九窍齐开的高手，人榜第三十六位，比自己强了不知道多少！",
+      "vi": "An Quốc Tà, \"Bạch Đầu Thác Cưu\", đồ đệ của đồ đệ Khóc Lão Nhân, cao thủ Cửu Hạo Tề Khai, đứng thứ ba mươi sáu trên Nhân Bảng, mạnh hơn mình không biết bao nhiêu!"
+    },
+    {
+      "id": 55,
+      "cn": "安国邪脸型消瘦，棱角凸出，却别有几分异域美感，他嘴角带着一抹邪邪的笑意，戏谑道：“我的运气倒是不错，直接撞上一个，这下不怕被老祖责罚了。”",
+      "vi": "An Quốc Tà khuôn mặt gầy gò, góc cạnh nhô ra, lại có vài phần mỹ cảm dị vực, khóe miệng hắn mang theo một nụ cười tà tà, trêu chọc nói: \"Vận khí của ta đúng là không tệ, trực tiếp va phải một người, lần này không sợ bị tổ tổ trách phạt nữa.\""
+    },
+    {
+      "id": 56,
+      "cn": "一个还未开窍的对手，他根本没有放在眼里，很有几分猫戏老鼠的感觉。",
+      "vi": "Một đối thủ chưa Khai Khiếu, hắn căn bản không để vào mắt, mang theo vài phần cảm giác mèo chơi chuột."
+    },
+    {
+      "id": 57,
+      "cn": "说话间，他如秃鹫般前扑，双掌一推，掌风炽热，让孟奇几似陷在沙漠深处，呼吸苦难，皮肤发干，身体脱水，力量匮乏。",
+      "vi": "Nói chuyện, hắn như thác cưu lao tới, song chưởng đẩy ra, chưởng phong thiêu đốt, khiến Mạnh Kỳ gần như chìm sâu trong sa mạc, hô hấp khó khăn, da thịt khô nứt, thân thể mất nước, lực lượng cạn kiệt."
+    },
+    {
+      "id": 58,
+      "cn": "他虽未能习得“冤魂十八拍”，但狂沙神功却已登堂入室！",
+      "vi": "Hắn tuy chưa học được \"Oan Hồn Thập Bát Bại\", nhưng Cuồng Sa Thần Công đã đăng đường nhập thất!"
+    }
+  ]
+}

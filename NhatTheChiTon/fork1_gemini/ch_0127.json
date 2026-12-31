@@ -1,0 +1,117 @@
+{
+  "id": 127,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 6,
+  "flagged_count": 27,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'do sát sát An Quốc Tà' lặp từ và tối nghĩa, do chữ 杀掉 (giết chết).",
+      "suggestion": "lại do việc giết chết An Quốc Tà mang đến sự biến đổi tinh thần"
+    },
+    "4": {
+      "issue": "Dịch sai từ 厢房 (sương phòng - phòng bên cạnh/phòng ngủ) thành 'tòng phòng'.",
+      "suggestion": "bước về phía một gian sương phòng"
+    },
+    "7": {
+      "issue": "Lỗi đánh máy 'đại档子' thành 'đại档子' hoặc nhầm lẫn với đại đương gia ở đoạn sau; chữ 大当家 bị gõ nhầm thành 大档子 (Đại Đãng Tử).",
+      "suggestion": "đại đương gia"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm chữ Trung Quốc chưa dịch: '分外警惕'.; Câu văn lủng củng, lặp từ 'hắn' và hiểu sai ý nguyên tác (người ra lệnh không hy vọng tên tử gián sống về, chứ không phải bản thân tên tử gián hy vọng).",
+      "suggestion": "Hắc diện hán tử là “tử gián”, chủ nhân vốn cũng chẳng mong hắn có thể sống mà trở về, cho nên khi nghe thấy giọng nói của đối phương, hắn vô cùng cảnh giác, may mà không có gì lạ."
+    },
+    "9": {
+      "issue": "Dịch cứng cấu trúc Hán '后怕地道' (hậu phạ - nghĩ lại mà sợ).; Lỗi gõ nhầm 'đại档子' thay vì '大当家' (Đại đương gia).",
+      "suggestion": "đại đương gia"
+    },
+    "10": {
+      "issue": "Thiếu lời thoại hoặc dấu ngoặc kép đầu câu của nhân vật.; Lỗi gõ nhầm 'đại档子'.",
+      "suggestion": "Đại đương gia"
+    },
+    "12": {
+      "issue": "Dịch sai động từ '负手' (phụ thủ - chắp tay sau lưng) thành 'phủi tay'.",
+      "suggestion": "Hắn chắp tay sau lưng hỏi"
+    },
+    "14": {
+      "issue": "Lỗi ngắt câu sai do dấu chấm bị lạm dụng giữa chừng.",
+      "suggestion": "Chỉ là làm thêm chuẩn bị mà thôi, đối với kẻ ngu muội, tin tức tung ra bên ngoài đủ để dẫn bọn họ đến Xa Liệt Hạp"
+    },
+    "16": {
+      "issue": "Thiếu từ trong cụm '赶裂峡' (赶往裂峡 - vội vã đến Liệt Hạp).; Dịch từ '授首' (thụ thủ - chịu chết/đền tội) thành 'trảm thủ' (chém đầu).",
+      "suggestion": "có lẽ kịp xem tiểu trọc lừa cùng đồng bọn đền tội"
+    },
+    "17": {
+      "issue": "Câu văn ngắt quãng vô lý do lạm dụng dấu chấm (tiểu trọc lừa. Là rõ ràng).",
+      "suggestion": "chỉ cần bắt được tiểu trọc lừa là rõ ràng hết thảy."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '当家' trong từ Nhị当家.",
+      "suggestion": "Nhị đương gia"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '当家' trong từ Nhị当家.",
+      "suggestion": "Nhị đương gia"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '当家' trong từ Nhị当家.",
+      "suggestion": "Nhị đương gia"
+    },
+    "32": {
+      "issue": "Dịch sai tên nhân vật '笑面狐俞林' (Tiếu Diện Hồ Du Lâm) thành 'Hạo Diện Hồ Doãn Lâm'.",
+      "suggestion": "\"Ngươi hẳn là Tiếu Diện Hồ Du Lâm phải không?\""
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Dịch sai tên nhân vật '俞林' (Du Lâm) thành 'Doãn Lâm'.",
+      "suggestion": "Du Lâm gượng cười"
+    },
+    "37": {
+      "issue": "Cụm từ '满嘴谎话' dịch là 'toàn miệng nói dối' nghe cứng và ngượng cấu trúc.",
+      "suggestion": "\"Ngươi mở miệng ra là toàn nói dối..."
+    },
+    "38": {
+      "issue": "Dịch sai tên nhân vật '俞林' (Du Lâm) thành 'Doãn Lâm'.",
+      "suggestion": "Du Lâm thấy Mạnh Kỳ..."
+    },
+    "44": {
+      "issue": "Cụm 'Xa xe liệt' bị đảo lộn cấu trúc phiên âm/dịch nghĩa từ '车裂峡' (Xa Liệt hạp).",
+      "suggestion": "Xa Liệt Hạp"
+    },
+    "46": {
+      "issue": "Cụm 'Xa xe liệt' bị đảo lộn cấu trúc phiên âm/dịch nghĩa từ '车裂峡' (Xa Liệt hạp).",
+      "suggestion": "Xa Liệt Hạp"
+    },
+    "47": {
+      "issue": "Từ '大档子' trong ngữ cảnh mã tặc/đạo tặc thường chỉ đại đương gia hoặc thủ lĩnh lớn, dịch 'đại bản doanh/doanh trại lớn' hoặc 'đại đương gia' tùy đoạn, ở đây hỏi 'đại đương gia' mới hợp logic.",
+      "suggestion": "đại đương gia"
+    },
+    "55": {
+      "issue": "Cụm '惯于搏杀，悍不畏死' dịch thành 'Thói quen đánh lộn, hãn bất uý tử' lọt chữ Hán 'hãn bất uý tử' và văn phong hơi thô.",
+      "suggestion": "quen đường chém giết, liều mạng không sợ chết"
+    },
+    "63": {
+      "issue": "Cụm từ 'trong một hẻm núi ẩn náu' hơi cứng nhắc theo cấu trúc Trung Quốc.",
+      "suggestion": "Trong một sơn cốc kín đáo"
+    },
+    "70": {
+      "issue": "Lỗi chính tả 'Phong Thần Thác', tên chiêu thức/công pháp cần đúng.",
+      "suggestion": "Phong Thần Cước"
+    },
+    "72": {
+      "issue": "Dùng từ 'ngang trên ngực, nóng bỏng phát ra hơi nóng' lặp ý và chưa mượt.",
+      "suggestion": "vết đao hoắm sâu trên ngực, nóng rát bỏng."
+    },
+    "77": {
+      "issue": "Lỗi chính tả 'lưu huyết', thuần Việt nên dùng 'chảy máu'.",
+      "suggestion": "chảy ít máu"
+    }
+  }
+}

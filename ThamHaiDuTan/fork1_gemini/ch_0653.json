@@ -1,0 +1,25 @@
+{
+  "id": 653,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ nhảy ngôi/tên gọi không nhất quán: Bản dịch trước dùng '露克蕾西娅' là 'Lucía', nhưng ở đoạn [15] và [19] lại dùng 'Lucrecia'. Cần thống nhất một tên duy nhất.",
+      "suggestion": "Đổi 'Lucía' thành 'Lucrecia' cho khớp với các câu khác."
+    },
+    "31": {
+      "issue": "Lỗi dịch thuật: 集会大厅译 là đại sảnh là thiếu nghĩa, nên là đại sảnh tụ hội hoặc đại sảnh giáo phái.",
+      "suggestion": "hội trường"
+    },
+    "43": {
+      "issue": "Đại từ 'Người' trong tiếng Việt viết hoa nhưng cấu trúc 'những kẻ theo đuổi' chưa mượt bằng 'kẻ sùng bái' hoặc 'tín đồ'.",
+      "suggestion": "Cũng có thể là do tín đồ của 'Ngài' làm, thậm chí là chính 'Ngài'."
+    },
+    "51": {
+      "issue": "Tên nhân vật 'Dumont' ở câu [43] bị dịch thành 'Duman' ở câu [51].",
+      "suggestion": "Cùng lúc đó, hắn lại nghe thấy giọng nói của Dumont vọng vào tai—"
+    }
+  }
+}

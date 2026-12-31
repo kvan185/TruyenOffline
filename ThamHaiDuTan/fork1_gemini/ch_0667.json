@@ -1,0 +1,45 @@
+{
+  "id": 667,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai từ '死死' (chăm chú/chằm chằm) thành 'chết chóc', làm sai nghĩa của cụm '死死盯着'.",
+      "suggestion": "Duncan trân trân nhìn chằm chằm vào con mắt ấy"
+    },
+    "14": {
+      "issue": "Dịch cụm '死气沉沉' thành 'chết tiệt' là sai nghĩa và sai sắc thái văn bản (gốc là tử khí trầm trầm/chết chóc ảm đạm).",
+      "suggestion": "bước qua những tấm sàn xám xịt, loang lổ và rách nát"
+    },
+    "21": {
+      "issue": "Lặp từ 'bóng ảo ảnh' ở cụm 'con tàu ma bóng ảo ảnh'",
+      "suggestion": "con tàu ma ảo ảnh"
+    },
+    "24": {
+      "issue": "Lặp từ 'bóng' ở cụm 'con tàu ma bóng'",
+      "suggestion": "con tàu ma"
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi từ 'Duncan' sang 'hắn'",
+      "suggestion": "Duncan thấy bóng mình phản chiếu..."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi giữa các câu (Duncan ở câu [41] là hắn, sang câu [45] lại thành anh).",
+      "suggestion": "Đổi 'anh' thành 'hắn' cho nhất quán với các đoạn trước."
+    },
+    "51": {
+      "issue": "Đại từ nhảy ngôi (Duncan đang là 'hắn' ở đoạn đầu, chuyển thành 'anh' ở các câu sau).",
+      "suggestion": "Thống nhất dùng 'hắn' cho nhân vật Duncan."
+    },
+    "52": {
+      "issue": "Đại từ nhảy ngôi.",
+      "suggestion": "Thống nhất dùng 'hắn'."
+    },
+    "54": {
+      "issue": "Cụm 'Sách Khi Nhục' có thể dịch chưa sát nghĩa 《亵渎之书》 (Sách Báng Bổ / Sách Phạm Thượng).",
+      "suggestion": "Đổi thành 'Sách Báng Bổ'."
+    }
+  }
+}

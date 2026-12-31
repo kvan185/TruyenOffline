@@ -1,0 +1,41 @@
+{
+  "id": 174,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Gốc '阮家' bị lọt chữ Hán '阮' vào bản dịch tiếng Việt.",
+      "suggestion": "Gia tộc họ Nguyễn lấy âm vận nhập đạo..."
+    },
+    "17": {
+      "issue": "Cụm 'ngang đao đỡ đỡ' bị lặp từ 'đỡ' và dùng cấu trúc hơi cứng.",
+      "suggestion": "...vội vàng hoành đao đỡ lấy..."
+    },
+    "18": {
+      "issue": "Đoạn 'Mạnh Kỳ đâm ra một chưởng bằng Băng Khuyết Kiếm' mâu thuẫn giữa 'đâm' (kiếm) và 'chưởng', đồng thời 'trúng ngay yết hầu kẻ địch, không để lại sống sót' dịch chưa mượt.",
+      "suggestion": "Mạnh Kỳ đâm ra một kiếm bằng Băng Khuyết Kiếm, trúng phăng yết hầu kẻ địch, không lưu lại người sống..."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '化繁 vi giản' trong câu.",
+      "suggestion": "hóa phàn vi giản"
+    },
+    "25": {
+      "issue": "Lỗi chính tả 'thể垩内'.",
+      "suggestion": "trong cơ thể"
+    },
+    "32": {
+      "issue": "Lỗi dùng từ 'như招雷击' (lọt chữ Hán) và sai thành ngữ 'như sét đánh'.",
+      "suggestion": "như bị sét đánh"
+    },
+    "48": {
+      "issue": "Câu gốc '左掌握剑，负手而立' (tay trái cầm kiếm, tay kia chắp sau lưng / một tay cầm kiếm, tay kia負手) nhưng bản dịch dịch 'tay trái nắm kiếm, chắp tay sau lưng' là mâu thuẫn về mặt giải phẫu cơ thể.",
+      "suggestion": "Khí chất của người ấy lạnh lẽo, bạch y như tuyết, tay trái cầm kiếm, một tay sau lưng, tĩnh lặng nhìn bóng trăng lạnh lẽo in trên mặt nước dưới cầu, tựa hồ đã hòa làm một với cầu đá, trăng sáng và dòng nước, không thể tách rời, dung hợp đến mức bài xích vạn vật bên ngoài."
+    },
+    "51": {
+      "issue": "Lỗi chính tả tiếng Việt: 'xuất thược' phải là 'xuất khiếu' hoặc 'tuốt vỏ'.",
+      "suggestion": "Trường kiếm tuốt vỏ, Mạnh Kỳ lạnh lùng nhìn Quỷ Vương, Như Ý Tăng và những người khác:"
+    }
+  }
+}

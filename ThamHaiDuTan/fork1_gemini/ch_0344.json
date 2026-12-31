@@ -1,0 +1,25 @@
+{
+  "id": 344,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '穿梭' trong bản dịch.",
+      "suggestion": "Họ đi lại, bận rộn qua lại, mặc đồng phục Hải quân Frost..."
+    },
+    "24": {
+      "issue": "Lọt tiếng Anh 'even' vào câu tiếng Việt.",
+      "suggestion": "Nếu vẫn không chặn được con tàu đó trên đường cảnh báo gần bờ, hãy cho đội tàu xuất kích—thậm chí nếu cuối cùng phải dùng đến cách đâm, cũng phải chặn con tàu đó ở bên ngoài Frost!"
+    },
+    "30": {
+      "issue": "Dịch sai từ '雨水' (nước mưa) thành 'mưa axit'.",
+      "suggestion": "tựa như màng mưa đan xen giội xối xuống vùng biển nơi Tàu Hải Yến đang hiện diện."
+    },
+    "47": {
+      "issue": "Cụm 'đến một điểm tới hạn hiệu quả' dịch từ '到某个临界点上，它就要自我崩解了' bị lủng củng, '有效地' bổ nghĩa cho '推' chứ không phải '临界点'.",
+      "suggestion": "nhưng đang thúc đẩy nó tiến đến một điểm tới hạn, nó sắp tự sụp đổ rồi."
+    }
+  }
+}

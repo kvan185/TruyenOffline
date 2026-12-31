@@ -1,0 +1,33 @@
+{
+  "id": 203,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "20": {
+      "issue": "Cụm 'giọng nói nhanh như gió' lậm văn phong dịch thuật, không tự nhiên trong tiếng Việt.",
+      "suggestion": "giọng dồn dập"
+    },
+    "21": {
+      "issue": "Cụm 'giọng nói nhỏ bé' chưa sát nghĩa với '轻声低语' (thì thầm/lời thì thầm nhẹ nhàng).",
+      "suggestion": "giọng thì thầm"
+    },
+    "25": {
+      "issue": "Dùng từ 'tất cả những thứ đó' để chỉ con người là chưa phù hợp.",
+      "suggestion": "tất cả những con người đó"
+    },
+    "28": {
+      "issue": "Thiếu giới từ 'trong' hoặc 'khi' trước 'cảm nhận đường hô hấp', làm câu bị cụt ý.",
+      "suggestion": "cảm nhận được đường hô hấp"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '那股' trong cụm 'nằm với 那股 lực lượng'.",
+      "suggestion": "đối đầu với nguồn lực lượng bóp méo lịch sử đó."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

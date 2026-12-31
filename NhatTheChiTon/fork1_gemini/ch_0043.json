@@ -1,0 +1,53 @@
+{
+  "id": 43,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 4,
+  "flagged_count": 11,
+  "flagged": {
+    "6": {
+      "issue": "Cụm 'vết thương co rút, phổi dạ mát lạnh' dùng từ chưa mượt, 'phổi dạ' nghe thô, 'vết thương co rút' chưa sát nghĩa cơ nhục/vết thương khép lại.",
+      "suggestion": "Vết thương khép lại, lục phủ ngũ tạng mát lạnh"
+    },
+    "15": {
+      "issue": "'tương đối tốt' dịch từ '良好' (lương hảo) trong văn cảnh đánh giá nhiệm vụ võ hiệp nghe hiện đại và lỏng lẻo.",
+      "suggestion": "khá tốt"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '饶' trong câu.",
+      "suggestion": "Trương Viễn Sơn, Tề Chính Ngôn cũng tiến lại gần, tràn đầy hứng thú quan sát Mạnh Kỳ..."
+    },
+    "27": {
+      "issue": "Dùng từ 'miệng bình' chưa chuẩn với văn cảnh ống quẻ ('签筒').",
+      "suggestion": "...nhưng bí kíp Đoạt Mệnh Thập Tam Kiếm cuối cùng vẫn biến mất ở miệng ống với tốc độ rùa bò, xoay đến ba bình sứ xanh trắng."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '中' trong cụm 'trung quy中矩'.",
+      "suggestion": "...kết quả này coi như trung quy trung củ, tuy không bằng Đoạt Mệnh Thập Tam Kiếm..."
+    },
+    "30": {
+      "issue": "Dịch sát nghĩa đen thành ngữ Hán '退而求其次' thành 'thối mà cầu thứ' nghe rất cứng và tối nghĩa.",
+      "suggestion": "Cho nên, trước khi ngưng luyện lại đan điền, Mạnh Kỳ đành lùi một bước, chọn dùng đan dược để hỗ trợ bản thân sớm bước vào Súc Khí đại thành."
+    },
+    "33": {
+      "issue": "Cụm 'mỗi năm năm ngày một viên' lủng củng, không tự nhiên.",
+      "suggestion": "...quyết định từ nay năm ngày một viên, sớm đạt đại thành."
+    },
+    "37": {
+      "issue": "Tên sát thủ '掌上乾坤' dịch thành 'Trượng Thượng Càn Khôn' là dịch sai chữ '掌' (chưởng/lòng bàn tay).",
+      "suggestion": "...tham gia giết 'Chưởng Thượng Càn Khôn' được năm mươi Thiện Công..."
+    },
+    "39": {
+      "issue": "Tên sát thủ '掌上乾坤' dịch thành 'Trượng Thượng Càn Khôn' là dịch sai chữ '掌' (chưởng/lòng bàn tay).",
+      "suggestion": "...tham gia giết 'Chưởng Thượng Càn Khôn' hai mươi Thiện Công..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '收起' trong bản dịch tiếng Việt.",
+      "suggestion": "thu lại"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

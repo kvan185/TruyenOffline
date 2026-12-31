@@ -1,0 +1,57 @@
+{
+  "id": 166,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 3,
+  "flagged_count": 12,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '与共' trong câu.",
+      "suggestion": "sinh tử có nhau"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Dính chữ Trung Quốc 'ác贯 mãn盈'",
+      "suggestion": "kẻ ác quán mãn doanh"
+    },
+    "28": {
+      "issue": "Cụm từ 'có số ít' và 'phương thế giới' lủng củng, thuần Hán",
+      "suggestion": "một trong số ít cao thủ hàng đầu ở thế giới này."
+    },
+    "34": {
+      "issue": "Dịch chưa thoát ý đoạn '这便去取他项上头颅' và '敏于行而讷于言'",
+      "suggestion": "“Lục Nguyên soái được thiên hạ kính ngưỡng, xin hãy cho bọn ta biết Cao Thông ở đâu, ta sẽ đi lấy đầu hắn ngay.” Mạnh Kỳ ra vẻ “nói ít làm nhiều” đáp."
+    },
+    "37": {
+      "issue": "Lỗi gõ phím 'một lưu cao thủ'",
+      "suggestion": "nhất lưu cao thủ"
+    },
+    "38": {
+      "issue": "Cụm từ 'sẽ lộ ra đáy bài' là từ lóng tiếng Trung (底牌)",
+      "suggestion": "điều đó sẽ làm lộ底底, đến lúc..."
+    },
+    "40": {
+      "issue": "Cụm 'tự giới thiệu danh tính' lậm văn phong hiện đại/hành chính, bản gốc '各自通报过姓名' dịch mượt hơn là 'đọc tên tuổi cho nhau nghe' hoặc 'tự báo tên tuổi'.",
+      "suggestion": "Mạnh Kỳ và Nguyễn Ngọc Thư mỗi người tự báo tên tuổi, rời khỏi căn phòng, bước ra đường phố."
+    },
+    "47": {
+      "issue": "Cụm 'cảnh giới Khai Khiếu tứ khiếu' hơi lặp từ và cứng nhắc, bản gốc '开窍到四窍' nghĩa là 'đã đả thông bốn khiếu'.",
+      "suggestion": "Nhìn từ bước chân lên lầu và khả năng kiểm soát, đều đạt đến trình độ Khai Khiếu bốn khiếu."
+    },
+    "54": {
+      "issue": "Cụm 'tiếng tỳ bà' không chính xác với từ gốc '丝竹之声' (tiếng tơ trúc / nhạc cụ dây và ống trúc).",
+      "suggestion": "Vào phòng, Mạnh Kỳ tiện tay gọi tám món, rồi ngồi xuống, lắng nghe động tĩnh bên cạnh, bên trong có tiếng tơ trúc, nhưng không có lời lẽ dâm đãng."
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "81": {
+      "issue": "Dùng thành ngữ 'như gió lốc cuốn mây' chưa chuẩn vị thuần Việt, 'hơn nửa đĩa' trong bản gốc chỉ là 'tiểu bán' (gần một nửa/nhỏ hơn một nửa).",
+      "suggestion": "Nàng động tác ưu nhã, dáng ăn thanh tú, nhưng tốc độ lại cực kỳ kinh khủng, Mạnh Kỳ mới ăn được bảy tám miếng, nàng đã càn quét như gió cuốn mây tan, ăn sạch gần nửa."
+    },
+    "83": {
+      "issue": "Lậm cấu trúc Hán 'nhất hướng không quá khách khí'.",
+      "suggestion": "Nguyễn Ngọc Thư mặt hơi đỏ lên, ngẩng đầu nói: “Ngươi mời ta mà, ta... ta vốn là người không hay khách khí.”"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 517,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "“防情”次是“随口说出来”，证“揕起”不太自然。",
+      "suggestion": "Lucrèce cất lời nói với những học giả ấy, rồi vung nhẹ bản thảo đồ trong tay."
+    },
+    "33": {
+      "issue": "“他们”这里用“人”可能欧去。注意后文“她”（原文是中性的他们还是她？应该是他们的英文they/chinese 她）。这里改成“bà”或“cô”看上去更好。",
+      "suggestion": "“Yên tâm, Lucrèce tuy tính cách kỳ quặc, độc lập, nhưng cô đã có nhiều giao dịch với Học viện Chân Lý và Hiệp hội Khảo sát, có thể coi là một… người bạn,”"
+    },
+    "45": {
+      "issue": "Động từ 'ngẩng' đi với 'tay' là không chính xác trong tiếng Việt.",
+      "suggestion": "nhấc tay chỉ lên phía trên hoặc đưa tay chỉ lên phía trên"
+    }
+  }
+}

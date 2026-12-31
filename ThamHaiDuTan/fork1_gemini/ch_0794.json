@@ -1,0 +1,25 @@
+{
+  "id": 794,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "7": {
+      "issue": "Cụm từ 'Fanna là dân thể thao' có vẻ là một lỗi đùa cợt hoặc nhầm lẫn ngữ nghĩa so với bản gốc (thường liên quan đến việc hiểu biết kém hoặc không tập trung, chứ không phải nghĩa đen là dân thể thao), gây lệch văn phong.",
+      "suggestion": "...tất nhiên điều này cũng có phần liên quan đến việc Fanna vốn không giỏi mấy chuyện này..."
+    },
+    "41": {
+      "issue": "Cụm 'liếc nhìn đối phương một cách nhạt nhẽo' nghe rất cứng và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Duncan nhạt nhẽo liếc nhìn đối phương,"
+    },
+    "46": {
+      "issue": "Đại từ xưng hô 'tôi - anh' bị lệch so với bối cảnh bề trên - bề dưới hoặc các câu trước đó, và câu lặp từ 'anh' nhiều lần.",
+      "suggestion": "“Tôi rất cảm động, và sẽ giúp anh chuyển lời những nội dung ‘tự thú’ đó đến Lawrence...”"
+    },
+    "48": {
+      "issue": "Bản dịch dịch nhầm '司炉' (thợ đốt lò/thợ máy) thành 'Thuyền trưởng'.",
+      "suggestion": "...Nhưng những thứ anh nợ Đại phó, Nhị phó, thợ đốt lò và những người khác của tàu Sồi Trắng..."
+    }
+  }
+}

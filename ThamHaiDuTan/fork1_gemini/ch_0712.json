@@ -1,0 +1,37 @@
+{
+  "id": 712,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Dính từ convert: 'da đầu tê dại'; Dùng từ 'ngoại giáo' không chuẩn xác bằng 'tà giáo' hoặc 'dị giáo' đối với các giáo phái tôn thờ thần linh tà ác trong bối cảnh này.",
+      "suggestion": "Những kẻ tà giáo đó... đều đã chết rồi sao?"
+    },
+    "10": {
+      "issue": "Cụm từ 'bộ đội lục chiến' mang đậm màu sắc quân đội hiện đại/Việt Nam, trong bối cảnh giả tưởng phương Tây nên dùng 'lính thủy đánh bộ' hoặc 'lính bộ chiến'.",
+      "suggestion": "cảm giác căng thẳng cũng đang âm ỉ lan truyền giữa các lính thủy đánh bộ —"
+    },
+    "13": {
+      "issue": "Cụm 'vô tư, thốt lên như thể đang nói chuyện phiếm' dịch thoát ý nhưng hơi lủng củng so với sắc thái 'như không để ý' trong tiếng Trung.",
+      "suggestion": "Alice thản nhiên đáp như thể không bận tâm đến điều đó,"
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ anh (Duncan) sang cậu.",
+      "suggestion": "Ngay dưới mí mắt anh, thân hình đen kịt ấy lại khẽ động đậy một chút — nó dường như đang cố gắng ngẩng đầu lên trong sự cứng nhắc và chậm chạp, đồng thời từ từ đưa tay về phía trước."
+    },
+    "41": {
+      "issue": "Đại từ nhảy ngôi: bản gốc dùng từ chung, các câu sau dịch 'cô' nhưng đoạn này đổi thành 'lên người cô' chưa đồng nhất mạch xưng hô với các câu sau (đoạn sau dùng nàng).",
+      "suggestion": "Vô số sợi xích hư ảo lan ra từ bốn phương tám hướng của toàn bộ Thánh Địa Đảo, lặng lẽ kết nối lên người nàng và A Cẩu."
+    },
+    "45": {
+      "issue": "Lỗi dịch sót cấu trúc và lặp từ: 'xé toạc ý thức' không khớp với chữ '钻进了雪莉的意识中' (chui vào ý thức).",
+      "suggestion": "Vô số mảnh vỡ tựa cơn bão chui vào ý thức của Shirley, trong những vệt sáng tối chập chờn, lộn xộn, những “ấn tượng” kỳ quái lướt qua ký ức nàng — mặt trời tắt lịm..."
+    },
+    "58": {
+      "issue": "Câu 'Hòn đảo này là sống!' nghe chưa tự nhiên và văn phong chưa mượt bằng bản gốc.",
+      "suggestion": "“Hòn đảo này còn sống!” Shirley cuối cùng cũng tỉnh táo lại, đột ngột mở to mắt..."
+    }
+  }
+}

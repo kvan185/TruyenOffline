@@ -1,0 +1,41 @@
+{
+  "id": 583,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "6": {
+      "issue": "Dịch chưa sát nghĩa '通人性' (hiểu tiếng người / có tính linh / khôn như người). 'Tính người' thường mang nghĩa xấu (human nature / lack of humanity) trong tiếng Việt.",
+      "suggestion": "Xin lỗi thuyền trưởng, tôi vừa rồi không nên nói ngài hiểu tiếng người..."
+    },
+    "8": {
+      "issue": "Dịch sai nghĩa cụm '就目前来看' (xét theo tình hình hiện tại / hiện tại thì). 'Xét cho cùng' là 毕竟.",
+      "suggestion": "Tôi luôn chú ý đến chuyện này trong hôm nay, nhưng hiện tại thì tên ngoại đạo đó dường như không có mặt trong Cảng Gió Nhẹ."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Thiếu chữ trong từ 'chuỗi niệm di động'",
+      "suggestion": "chuỗi niệm châu di động"
+    },
+    "39": {
+      "issue": "Dùng từ 'phập' cho âm thanh tát/vỗ tai là không chính xác",
+      "suggestion": "sau tiếng vỗ giòn tan"
+    },
+    "43": {
+      "issue": "Từ 'thuần thục' ở câu 42 dùng chưa sát nghĩa với '很熟练' (rất quen thuộc, rành mạch trong việc phối hợp với nhau), sang câu này Morris đáp lại 'kiêu hãnh' cho '矜持' là chưa chính xác (矜持 có nghĩa là giữ kẽ, điềm đạm, kín đáo).",
+      "suggestion": "Đổi 'kiêu hãnh' thành 'điềm đạm' hoặc 'kín đáo'."
+    },
+    "49": {
+      "issue": "Cụm 'tình báo hơn' nghe lủng củng và mang màu sắc hiện đại, trong ngữ cảnh này nên dùng 'thông tin' hoặc 'tin tức'.",
+      "suggestion": "Đổi 'thêm nhiều tình báo hơn' thành 'thêm nhiều thông tin'."
+    },
+    "50": {
+      "issue": "Cụm 'những kẻ theo đuổi mình' chưa hay bằng 'những người đi theo mình' hoặc 'các tín đồ/thuộc hạ'.",
+      "suggestion": "Đổi 'những kẻ theo đuổi mình' thành 'những người đi theo ông'."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 225,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "6": {
+      "issue": "Từ 'chiếm hữu' dịch từ '掌控' (khống chế/nắm giữ/kiểm soát) chưa chính xác về mặt ngữ cảnh, ở đây ý chỉ quyền kiểm soát/chủ quyền chứ không phải chiếm hữu (possess/occupy).",
+      "suggestion": "kiểm soát"
+    },
+    "7": {
+      "issue": "Dùng từ 'chiếm hữu' tương tự câu 6.",
+      "suggestion": "kiểm soát"
+    },
+    "8": {
+      "issue": "Dùng từ 'muốn chiếm hữu' không hợp nghĩa gốc '想要掌控' (muốn kiểm soát/nắm giữ).",
+      "suggestion": "muốn kiểm soát"
+    },
+    "9": {
+      "issue": "Dùng từ 'chiếm hữu' tương tự các câu trên.",
+      "suggestion": "kiểm soát"
+    },
+    "25": {
+      "issue": "Từ 'bị ô uế' (được dịch từ 污染) mang nghĩa bị làm bẩn, nghe chưa mượt trong ngữ cảnh này, có thể dùng 'bị vấy bẩn' hoặc 'nhiễm bẩn'.",
+      "suggestion": "Đồng thời, kéo theo bất kỳ thứ gì bị anh cuốn vào, bị anh thống trị, bị anh vấy bẩn, cùng rơi xuống vực sâu."
+    },
+    "46": {
+      "issue": "Cụm 'những vạch kim đang nhích từng nấc trên mặt đồng hồ' dịch thoát nghĩa so với '一格格前进的指针' (kim đồng hồ nhích từng vạch), và 'đỉnh đồng hồ' chưa mượt bằng 'phía trên mặt đồng hồ'.",
+      "suggestion": "những kim đồng hồ đang nhích từng vạch, cùng chiếc đĩa cơ khí khắc họa vạch chia độ mặt trời mọc ở phía trên đồng hồ."
+    },
+    "47": {
+      "issue": "Cụm 'Dị Tượng 001 cấp siêu' lậm cấu trúc Trung Hoa, nên đảo thứ tự thành 'dị tượng siêu cấp 001' hoặc 'dị tượng cấp siêu 001'.",
+      "suggestion": "“Mặt trời” của thế giới này, dị tượng cấp siêu 001, mỗi ngày đều mọc và lặn vào những khoảnh khắc chính xác đến kinh ngạc."
+    },
+    "58": {
+      "issue": "Dịch '蠕变日轮' thành 'Mặt Trời Sâu' là sai nghĩa gốc (蠕变 nghĩa là bò trườn / creeping).",
+      "suggestion": "Liên quan đến “Nhật Luân Bò Trườn” mà giáo đồ mặt trời triệu hồi?"
+    },
+    "62": {
+      "issue": "Dịch '卧槽' thành 'Đáng chết' làm mất đi sắc thái biểu cảm thông tục, bất ngờ và mạnh mẽ đặc trưng của tiếng lóng Trung Quốc.",
+      "suggestion": "...Vãi chưởng."
+    }
+  }
+}

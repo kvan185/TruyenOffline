@@ -1,0 +1,29 @@
+{
+  "id": 448,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Viên thư ký trẻ tuổi ngồi đối diện đang viết vẽ trên giấy, vài nét bút sột soạt rồi ngẩng lên, gương mặt nở nụ cười thân thiện nhưng không giấu được vẻ căng thẳng: “Được rồi, tôi ghi lại rồi. Ngài đừng để ý, chỉ là thủ tục hành chính thông thường mà thôi, bỗng dưng đến đây một chuyến, cũng phải để lại chút hồ sơ. Frost cảm ơn sự giúp đỡ của các ngài — cần thêm một viên đường không?”"
+    },
+    "29": {
+      "issue": "Cụm '惨绝人寰的微笑' dịch là 'nụ cười thảm hại đến tận cùng' chưa sát nghĩa, '惨绝人寰' là thảm khốc/thê thảm đến cực điểm, ở đây mang nghĩa nụ cười dữ tợn/đáng sợ làm người ta rợn tóc gáy.",
+      "suggestion": "trên mặt hiện lên một nụ cười vô cùng thê lương:"
+    },
+    "43": {
+      "issue": "Dịch cụm '含人量极低的办公室' thành 'văn phòng ít người' làm mất đi sắc thái châm biếm/kinh dị rất đặc trưng của nguyên tác.",
+      "suggestion": "căn phòng có mật độ con người cực kỳ thấp"
+    },
+    "44": {
+      "issue": "Dịch sai nghĩa cụm '胃口看上去也非常好' (ý chỉ đám người Dunian ăn rất khỏe) thành 'miệng ăn cũng rất ngon', và dịch '善后' thành 'công tác hậu cần' thay vì 'hậu sự / xử lý hậu quả'.",
+      "suggestion": "trông sức ăn cũng rất tốt... sau này sẽ xử lý thỏa đáng"
+    },
+    "70": {
+      "issue": "Dùng 'tu sĩ mù' chưa chuẩn cho nữ giới (Agatha là Blind Nun, tức ni cô/nữ tu sĩ mù).",
+      "suggestion": "Thay 'tu sĩ mù' thành 'nữ tu mù'."
+    }
+  }
+}

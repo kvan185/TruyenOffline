@@ -1,0 +1,33 @@
+{
+  "id": 164,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Nghe lén",
+      "suggestion": "Nghe lỏm"
+    },
+    "8": {
+      "issue": "Hiếu thuận của cha con",
+      "suggestion": "Tình cha con thắm thiết"
+    },
+    "15": {
+      "issue": "Không hề do dự",
+      "suggestion": "Không suy nghĩ nhiều"
+    },
+    "18": {
+      "issue": "Đá bóng",
+      "suggestion": "Lướt nước / Ném đá tảng"
+    },
+    "50": {
+      "issue": "Dùng từ tiếng Anh 'alchemy' lọt vào giữa câu tiếng Việt.",
+      "suggestion": "sinh mệnh thuật luyện kim"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tiếng Trung/lọt tiếng Trung '一缕' và lỗi chính tả 'nhèe'.",
+      "suggestion": "từ đường nối hở phía sau lớp vỏ nữ tỳ, một làn khói xanh nhạt nhẹ nhàng bốc lên..."
+    }
+  }
+}

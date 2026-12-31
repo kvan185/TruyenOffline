@@ -1,0 +1,33 @@
+{
+  "id": 737,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Tên nhân vật 루크레시아 (Lucía/Lucrecia) không nhất quán trong bản dịch (chỗ là Lucía, chỗ là Lucrecia ở câu 19).",
+      "suggestion": "Đổi 'Lucía' thành 'Lucrecia' để đồng bộ với câu 19."
+    },
+    "17": {
+      "issue": "Lọt từ tiếng Anh 'Uncle' vào đoạn tiếng Việt.",
+      "suggestion": "Đổi 'Uncle Duncan' thành 'Chú Duncan'."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm từ 'ánh mắt liếc qua' chưa thật sự tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "ánh mắt liếc sang"
+    },
+    "45": {
+      "issue": "Từ 'đáp ứng' dùng chưa chuẩn xác trong ngữ cảnh trả lời câu hỏi.",
+      "suggestion": "giải đáp"
+    },
+    "48": {
+      "issue": "Cụm từ 'căn căn hộ độc thân' bị lặp từ 'căn'.",
+      "suggestion": "căn “căn hộ độc thân”"
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "id": 346,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 20,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 45,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 47,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 49,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 50,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 52,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 54,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第346章 封锁",
+      "vi": "Chương 346: Phong tỏa"
+    },
+    {
+      "id": 1,
+      "cn": "站在门口的姑娘看起来顶多只有十一二岁，个子矮矮的，身上穿着暖和的白色厚外套，毛线帽子上微微蒸腾着热气——她仿佛是一路跑过来的，在看到莫里斯的时候还喘着气，但很快脸上便绽放出明快的笑容。",
+      "vi": "Cô bé đứng ở cửa trông có vẻ chỉ mới mười một, mười hai tuổi, dáng người thấp bé, khoác trên mình chiếc áo khoác trắng dày ấm áp, chiếc mũ len trên đầu hơi bốc lên làn hơi nóng — dường như cô bé đã chạy bộ cả quãng đường đến đây, khi nhìn thấy Morris vẫn còn thở hổn hển, nhưng rất nhanh trên gương mặt đã nở nụ cười rạng rỡ."
+    },
+    {
+      "id": 2,
+      "cn": "“是莫里斯爷爷吧？妈妈让我把这个送来，”她伸出手，将一把钥匙递过去，“是地下室的钥匙，妈妈说她离开的时候忘记给你们了。”",
+      "vi": "“Là ông Morris phải không ạ? Mẹ bảo con mang thứ này đến,” cô bé đưa tay, đưa cho anh một chiếc chìa khóa, “Là chìa khóa tầng hầm, mẹ nói khi rời đi bà đã quên đưa cho các ông.”"
+    },
+    {
+      "id": 3,
+      "cn": "“啊，谢谢你，小姑娘，”莫里斯反应过来，一边伸手接过钥匙一边点了点头，“进来暖和暖和吧？”",
+      "vi": "“À, cảm ơn em, cô bé,” Morris chợt tỉnh, vừa đưa tay nhận chìa khóa vừa gật đầu, “Vào trong sưởi ấm một chút đi?”"
+    },
+    {
+      "id": 4,
+      "cn": "小姑娘刚要说话，邓肯的声音便突然从莫里斯身后响了起来，带着些许惊讶：“安妮？”",
+      "vi": "Cô bé vừa định lên tiếng, giọng nói của Duncan bỗng vang lên từ phía sau Morris, mang theo chút ngạc nhiên: “Annie?”"
+    },
+    {
+      "id": 5,
+      "cn": "目光越过老学者的肩膀，邓肯有些诧异地看着站在门口的女孩。",
+      "vi": "Ánh mắt vượt qua vai vị học giả già, Duncan nhìn chằm chằm cô gái đứng ở cửa với vẻ kinh ngạc."
+    },
+    {
+      "id": 6,
+      "cn": "那正是此前在墓园门口见过的安妮·巴贝利——黑曜石号船长克里斯托·巴贝利的女儿。",
+      "vi": "Đó chính là Annie Babery mà trước đây đã gặp ở cổng nghĩa trang — con gái của Christo Babery, thuyền trưởng tàu Hắc Diệu Thạch."
+    },
+    {
+      "id": 7,
+      "cn": "邓肯已然明白过来发生了什么——不知是该用巧合形容，还是该感叹城邦的“狭小”，兜兜转转了一圈，他竟再次遇到了那位黑曜石船长的女儿，莫里斯和凡娜用一天时间找好的临时住处……竟然正好就是安妮家的房子。",
+      "vi": "Duncan đã hiểu chuyện gì xảy ra — không biết nên gọi đó là trùng hợp hay phải thán phục sự “hẹp hòi” của thành bang, sau bao vòng quanh, anh lại gặp con gái của vị thuyền trưởng Hắc Diệu Thạch, nơi ở tạm mà Morris và Fanna tìm được trong một ngày... lại chính là nhà của Annie."
+    },
+    {
+      "id": 8,
+      "cn": "安妮也看到了突然出现在眼前的魁梧身影，瞬间瞪大了眼睛。",
+      "vi": "Annie cũng nhìn thấy bóng dáng vạm vỡ bất ngờ xuất hiện trước mắt, lập tức mở to mắt."
+    },
+    {
+      "id": 9,
+      "cn": "意料之外的情况让这姑娘显得有点手足无措，愣愣地看了好几秒钟，她才后知后觉地反应过来，笨拙地打招呼：“啊，是墓园门口的叔叔……你……你好？”",
+      "vi": "Tình huống ngoài dự kiến khiến cô bé có vẻ lúng túng, ngẩn ngơ nhìn vài giây, rồi mới chậm rãi nhận ra, vụng về chào hỏi: “À, là chú ở cổng nghĩa trang... chú... chào chú?”"
+    },
+    {
+      "id": 10,
+      "cn": "她最后的问候明显有些迟疑，显然是回忆起了在墓园门口的经历，回忆起了之前邓肯离去时那火焰腾空的奇景——当时邓肯没想太多，但那一幕无疑在小姑娘脑海中留下了深刻的印象。",
+      "vi": "Lời chào cuối cùng của cô bé rõ ràng có chút do dự, hiển nhiên là nhớ lại trải nghiệm ở cổng nghĩa trang, nhớ lại cảnh tượng kỳ dị khi Duncan rời đi mà ngọn lửa bốc lên trời — lúc đó Duncan không nghĩ nhiều, nhưng cảnh tượng đó chắc chắn đã để lại ấn tượng sâu sắc trong tâm trí cô bé."
+    },
+    {
+      "id": 11,
+      "cn": "即便年龄尚小，安妮也知道，那是超凡之力——这方面的知识早已写在每个城邦的教材中，被推广到所有公民的通识教育里，对超凡力量的粗浅认知和防护技巧是让这个世界的普通人安然生存的基础。",
+      "vi": "Mặc dù tuổi còn nhỏ, Annie cũng biết, đó là sức mạnh siêu phàm — kiến thức về điều này đã được ghi trong sách giáo khoa của mọi thành bang, được phổ biến trong giáo dục phổ thông cho tất cả công dân, nhận thức sơ lược về sức mạnh siêu phàm và kỹ thuật phòng vệ là nền tảng để người bình thường trong thế giới này sống sót an toàn."
+    },
+    {
+      "id": 12,
+      "cn": "但那到底是什么样的力量，安妮却分辨不出来——她的课本中没有讲过，墓园的看守爷爷没有向她解释，回到家里和母亲说了，母亲也没有告诉她什么。",
+      "vi": "Nhưng đó rốt cuộc là loại sức mạnh gì, Annie không thể phân biệt được — sách giáo khoa của cô bé không đề cập, ông già canh nghĩa trang không giải thích cho cô, về nhà kể với mẹ, mẹ cũng không nói gì."
+    },
+    {
+      "id": 13,
+      "cn": "这好像是小孩子还不该接触的秘密。",
+      "vi": "Có vẻ như đó là bí mật mà trẻ con chưa nên biết."
+    },
+    {
+      "id": 14,
+      "cn": "安妮有点发愣地看着站在对面的邓肯，看守爷爷之前的提醒还在耳边，这让她本能地有点不安起来，但那个魁梧的身影却突然向旁边让开了，他的声音听上去有些吓人，却又带着一丝温和：“进来休息一下吧，外面又开始飘雪花了。”",
+      "vi": "Annie hơi sững sờ nhìn Duncan đứng đối diện, lời nhắc nhở trước đó của ông già canh nghĩa trang vẫn văng vẳng bên tai, khiến cô bé bản năng cảm thấy bất an, nhưng bóng dáng vạm vỡ đó bỗng nhường sang một bên, giọng nói của anh nghe có vẻ đáng sợ, nhưng lại mang theo chút dịu dàng: “Vào trong nghỉ ngơi một chút đi, bên ngoài lại bắt đầu rơi tuyết rồi.”"
+    },
+    {
+      "id": 15,
+      "cn": "安妮这才后知后觉地回头看了一眼，看到纷纷扬扬的雪花又一次从天空落下，有几片顺着风钻进了她的脖子，凉飕飕的。",
+      "vi": "Chỉ đến lúc này, Annie mới chợt tỉnh, quay đầu lại nhìn. Tuyết trắng vẫn đang rơi lả tả từ trên trời xuống, vài bông theo gió luồn vào cổ áo cô, lạnh buốt."
+    },
+    {
+      "id": 16,
+      "cn": "她鬼使神差地进了屋，稀里糊涂地东张西望着。",
+      "vi": "Cô bước vào nhà một cách mơ hồ, mắt nhìn lung tung khắp nơi."
+    },
+    {
+      "id": 17,
+      "cn": "那位有着漂亮金发、气质看上去很高贵的姐姐也站在客厅里，就在餐桌旁边，向这边投来了好奇的视线。",
+      "vi": "Người chị gái có mái tóc vàng óng ả, khí chất cao quý ấy cũng đang đứng trong phòng khách, ngay cạnh bàn ăn, đưa ánh mắt tò mò về phía này."
+    },
+    {
+      "id": 18,
+      "cn": "她摘下了面纱，看上去非常漂亮——几乎是安妮见过的最漂亮的人了。",
+      "vi": "Cô ấy tháo khăn voan ra, trông vô cùng xinh đẹp — gần như là người đẹp nhất mà Annie từng gặp."
+    },
+    {
+      "id": 19,
+      "cn": "“妈妈说，不能随便打扰租客，”安妮在玄关的地垫上蹭着小靴子上的泥土和雪水，嘴里却还在犹犹豫豫地说着，“她说莫里斯爷爷是个大学者，随便捣乱是很不礼貌的……”",
+      "vi": "“Mẹ dặn không được làm phiền khách thuê,” Annie cọ đôi giày bốt nhỏ của mình lên thảm ở lối vào, miệng vẫn lúng búng: “Mẹ nói ông Morris là một học giả lớn, làm phiền bừa bãi là rất bất lịch sự...”"
+    },
+    {
+      "id": 20,
+      "cn": "“你没有打扰，我们正好想了解一下新居所的情况，”莫里斯这时候也猜到了大致的情况，立刻说着，“而且现在外面又下雪了，你从小路跑回去不安全，在这里休息一下吧，之后凡娜会送你回去的。”",
+      "vi": "“Con không làm phiền đâu, chúng tôi cũng đang muốn tìm hiểu về nơi ở mới,” Morris lúc này cũng đã đoán ra tình hình, lập tức lên tiếng: “Hơn nữa, ngoài kia lại đang下雪, con chạy về qua lối nhỏ như vậy không an toàn. Cứ nghỉ ngơi ở đây một lát, lát nữa Fanna sẽ đưa con về.”"
+    },
+    {
+      "id": 21,
+      "cn": "安妮抬头看了一眼仿佛小巨人般的凡娜，下意识地点了点头。",
+      "vi": "Annie ngước nhìn Fanna, người trông như một nữ khổng lồ nhỏ, rồi gật đầu theo bản năng."
+    },
+    {
+      "id": 22,
+      "cn": "接着她便看向邓肯，迟疑了几秒钟才开口：“原来……原来您也需要住在房子里啊？”",
+      "vi": "Tiếp đó, cô quay sang nhìn Duncan, do dự vài giây mới lên tiếng: “Ra là... ra là ngài cũng cần ở trong nhà sao?”"
+    },
+    {
+      "id": 23,
+      "cn": "“我当然会住在房子里，”邓肯笑了起来，一边带着安妮走向客厅的沙发一边随口说道，“你一个人在外面跑来跑去的，你母亲不会担心吗？”",
+      "vi": "“Tất nhiên ta sẽ ở trong nhà,” Duncan mỉm cười, vừa dẫn Annie đến sofa trong phòng khách vừa nói như chuyện thường: “Con chạy nhảy một mình ngoài kia, mẹ con không lo sao?”"
+    },
+    {
+      "id": 24,
+      "cn": "在他看来，安妮实在是疯跑的有点过头，不但大早上一个人跑到墓园里，还在这糟糕的天气下穿过街区之间的小路，一个人给不知底细的新租客送钥匙，这可太不让人放心了。",
+      "vi": "Trong mắt ông, hành động của Annie quả thật quá mức điên rồ. Không chỉ một mình chạy đến nghĩa trang từ sáng sớm, mà còn băng qua những con đường nhỏ giữa các khu phố trong thời tiết tồi tệ này, một mình mang chìa khóa cho người thuê mới mà chẳng biết rõ lai lịch. Điều đó khiến người ta không yên tâm chút nào."
+    },
+    {
+      "id": 25,
+      "cn": "“还好啊，这一带大家都认识我，妈妈说这两条街上有一半的人都是爸爸的朋友，”安妮却一点都不在意，她坐到沙发上，两手撑在大腿下面，前后摇晃着身子，“而且妈妈平常也很忙，她要替人算账和填写表格，有时间还要去小教堂里帮忙，我跑来跑去习惯了。”",
+      "vi": "“Có sao đâu, mọi người trong khu này đều biết con. Mẹ nói một nửa số người trên hai con phố này là bạn của bố,” Annie hoàn toàn không bận tâm. Cô ngồi xuống sofa, hai tay chống dưới đùi, lắc lư người trước sau: “Hơn nữa, mẹ con thường rất bận. Mẹ phải giúp người ta tính sổ sách và điền biểu mẫu, rảnh rỗi lại phải đi giúp việc ở nhà thờ nhỏ. Con quen chạy nhảy rồi.”"
+    },
+    {
+      "id": 26,
+      "cn": "邓肯想了想，问道：“那……你回家的时候把我告诉你的事情告诉你妈妈了吗？”",
+      "vi": "Duncan suy nghĩ một lúc, hỏi: “Vậy... khi về nhà, con có kể cho mẹ nghe những gì ta nói không?”"
+    },
+    {
+      "id": 27,
+      "cn": "“告诉她了，”安妮点点头，紧接着脸上表情又有些古怪，“她一开始说我在胡说，后来我又告诉了她墓园的看守爷爷说的话，她就一个人回房间了……出来的时候好像哭过……但又笑着告诉我说晚上要做炸鱼排和腊肠炖菜吃，因为今天是个值得庆祝的日子。”",
+      "vi": "“Kể rồi,” Annie gật đầu, nhưng ngay sau đó biểu cảm trên mặt cô trở nên hơi kỳ lạ: “Ban đầu mẹ bảo con nói nhảm. Sau đó con kể lại lời ông quản gia nghĩa trang nói, mẹ liền một mình về phòng... Khi ra, trông mẹ như vừa khóc... nhưng lại cười và bảo tối nay sẽ làm cá rán và món hầm xúc xích, vì hôm nay là một ngày đáng để ăn mừng.”"
+    },
+    {
+      "id": 28,
+      "cn": "她停下了摇晃身体的动作，看起来有点困惑，她抬头看向邓肯，好奇又迟疑地说着：“我感觉……不太懂。”",
+      "vi": "Cô ngừng lắc lư người, trông có vẻ bối rối. Ngước nhìn Duncan, cô nói với vẻ tò mò lẫn do dự: “Con cảm thấy... không hiểu nổi.”"
+    },
+    {
+      "id": 29,
+      "cn": "“没关系，迟早会懂的，”邓肯笑了起来，“有些事情，对现在的你而言太复杂了。”",
+      "vi": "“Không sao, sớm muộn con cũng sẽ hiểu,” Duncan cười: “Có những chuyện, đối với con lúc này, còn quá phức tạp.”"
+    },
+    {
+      "id": 30,
+      "cn": "“叔叔你说话和看守爷爷一样，他也经常这么说，”安妮嘀咕着，随后便摇了摇头，似乎很认真地思索了一番，才又抬起头，“叔叔，你……是不是不想被人打扰啊？”",
+      "vi": "“Chú nói chuyện giống hệt ông già canh gác, ông ấy cũng thường xuyên nói như vậy,” Anne lẩm bẩm, rồi lắc đầu, dường như đã suy nghĩ rất nghiêm túc một hồi, mới lại ngẩng lên, “Chú, chú… có phải không muốn bị người khác làm phiền không?”"
+    },
+    {
+      "id": 31,
+      "cn": "邓肯很好奇：“为什么这么说？”",
+      "vi": "Duncan tò hỏi: “Sao em lại nói vậy?”"
+    },
+    {
+      "id": 32,
+      "cn": "“因为你穿成这样——而且离开的时候突然就消失掉了，妈妈说，这是大教堂的隐秘人员或者结社隐士们的……做派，好像是这个词，做派。”",
+      "vi": "“Vì chú ăn mặc như thế này — mà khi rời đi lại đột ngột biến mất, mẹ em nói, đó là phong thái của nhân viên bí mật của nhà thờ lớn hoặc những ẩn sĩ thuộc các hội kín… hình như là từ đó, phong thái.”"
+    },
+    {
+      "id": 33,
+      "cn": "邓肯一时间不知该如何回答这姑娘的话，但后者显然也没等他的答案，安妮自顾自地在那思考了一下，便突然又说道：“我不会和别人随便乱说的，看守爷爷也提醒我了，让我就当没见过您，除了妈妈之外，跟谁也不要说。”",
+      "vi": "Duncan nhất thời không biết nên trả lời cô gái thế nào, nhưng rõ ràng cô cũng chẳng đợi câu trả lời của anh. Anne tự suy nghĩ một lát, rồi bỗng nhiên lại nói: “Em sẽ không tùy tiện nói với ai đâu, ông già canh gác cũng nhắc em rồi, bảo em cứ như chưa từng gặp chú, ngoài mẹ ra, đừng nói với bất kỳ ai.”"
+    },
+    {
+      "id": 34,
+      "cn": "邓肯哑然失笑，但他还没来得及开口，安妮又接着说道：“那我能跟看守爷爷说吗？告诉他……您就住在我家的房子里？”",
+      "vi": "Duncan bật cười khan, nhưng anh chưa kịp mở miệng, Anne lại tiếp lời: “Vậy em có thể nói với ông già canh gác không? Kể cho ông ấy… rằng chú đang ở trong nhà em?”"
+    },
+    {
+      "id": 35,
+      "cn": "来到沙发旁边听热闹的莫里斯和凡娜听到这姑娘的话之后忍不住面面相觑，爱丽丝则第一时间把目光投向了邓肯。",
+      "vi": "Morris và Fanna, vốn đang ngồi bên ghế sofa nghe lén, nghe câu nói của cô gái liền không kìm được mà nhìn nhau, còn Alice thì ngay lập tức đưa ánh mắt về phía Duncan."
+    },
+    {
+      "id": 36,
+      "cn": "他们都觉得这件事好像有哪不妥。",
+      "vi": "Họ đều cảm thấy chuyện này dường như có điều gì đó không ổn."
+    },
+    {
+      "id": 37,
+      "cn": "然而邓肯只是沉默了几秒钟，便带着笑意轻轻点了点头：“可以，我不介意。”",
+      "vi": "Tuy nhiên, Duncan chỉ im lặng vài giây, rồi mỉm cười khẽ gật đầu: “Được, chú không phiền.”"
+    },
+    {
+      "id": 38,
+      "cn": "※※※",
+      "vi": "※※※"
+    },
+    {
+      "id": 39,
+      "cn": "同一时间，东部港口附近，对“海燕号”残骸的样本收集工作已经开始。",
+      "vi": "Cùng lúc đó, gần cảng phía Đông, công tác thu thập mẫu vật từ xác tàu Hải Yến đã bắt đầu."
+    },
+    {
+      "id": 40,
+      "cn": "数艘轻型快船从码头出发，小心翼翼地靠近了那片仍然漂浮着污浊“泥浆”和少量火焰的海面，每一艘快船上都安排了随船牧师和圣物，以及用于紧急情况的硝化甘油炸药。",
+      "vi": "Một vài chiếc thuyền nhanh cỡ nhỏ rời bến, cẩn thận tiến lại gần vùng biển vẫn còn nổi đầy “bùn” đục ngầu và một ít ngọn lửa, trên mỗi chiếc thuyền đều có bố trí một vị mục sư cùng thánh vật, và thuốc nổ nitroglycerin dùng cho trường hợp khẩn cấp."
+    },
+    {
+      "id": 41,
+      "cn": "而在岸上，港口驻军也准备好了对接工作。",
+      "vi": "Còn trên bờ, quân đồn trú tại cảng cũng đã sẵn sàng cho công tác tiếp nhận."
+    },
+    {
+      "id": 42,
+      "cn": "一座空置仓库被选定为临时的中转设施，从上级教堂赶来的牧师和守卫者们已经完成了对整个区域的净化和反制布置，守门人阿加莎则在离开之前留下了一队精锐亲信，以防在收集残骸样品的时候出现意外事故。",
+      "vi": "Một kho hàng trống được chọn làm cơ sở trung chuyển tạm thời, các vị mục sư và Người Thủ Vệ từ nhà thờ cấp trên đã hoàn tất việc thanh tẩy và bố trí phòng chống cho toàn khu vực, trong khi Agatha, trước khi rời đi, đã để lại một đội cận vệ tinh nhuệ nhằm đề phòng sự cố bất ngờ khi thu thập mẫu xác tàu."
+    },
+    {
+      "id": 43,
+      "cn": "李斯特站在码头上，眺望着海面上的情况，他的几名亲信部下则在旁边，关注着打捞工作的进度。",
+      "vi": "Lister đứng trên bến cảng, phóng tầm mắt ra biển, vài thuộc hạ thân tín của ông đứng bên cạnh, theo dõi tiến độ công tác trục vớt."
+    },
+    {
+      "id": 44,
+      "cn": "“把那些东西捞到岸上真的不会出问题吗？”一名亲信的语气中带着不安，“当然，我不是质疑守门人的判断，但那些东西……几个小时前还在以惊人的速度朝寒霜本岛冲来，它们现在真的‘死’了么？”",
+      "vi": "“Lấy những thứ đó lên bờ thật sự sẽ không có vấn đề sao?” Một thuộc hạ lên tiếng với giọng bất an, “Tất nhiên, tôi không nghi ngờ phán đoán của Người Thủ Vệ, nhưng những thứ đó… chỉ vài giờ trước còn đang lao về phía đảo Frost với tốc độ kinh hoàng, giờ chúng thực sự đã ‘chết’ rồi sao?”"
+    },
+    {
+      "id": 45,
+      "cn": "“阿加莎女士在灵界深度进行了反复确认，这些东西已经不具备活性了，”李斯特表情平静地说道，“它们确实是可以被‘杀死’的，从阿加莎女士的态度和处置方案判断，我觉得大教堂那边甚至可能已经接触过类似的东西了。”",
+      "vi": "“Quý bà Agatha đã tiến hành xác nhận lặp đi lặp lại ở chiều sâu Linh Giới, những thứ này đã không còn tính năng sống,” Li斯特 nói với vẻ mặt bình thản, “Chúng quả thực có thể bị ‘giết chết’. Dựa vào thái độ và phương án xử lý của quý bà Agatha, tôi cho rằng phía Nhà thờ Lớn thậm chí có thể đã tiếp xúc với những thứ tương tự.”"
+    },
+    {
+      "id": 46,
+      "cn": "“类似的东西？已经出现在城邦里？”一名下级军官面露惊讶，“这……完全没有听到这方面的消息……”",
+      "vi": "“Những thứ tương tự? Đã xuất hiện trong thành bang?” Một sĩ quan cấp dưới lộ vẻ kinh ngạc, “Điều này… hoàn toàn không nghe thấy tin tức nào về vấn đề này…”"
+    },
+    {
+      "id": 47,
+      "cn": "“你没听到，那就说明这件事不宜公开，起码还没到公开的时候，大教堂和市政厅有自己的判断，”李斯特摇了摇头，“不管怎样，阿加莎女士是值得信赖的，她不会拿城邦的安危冒险，我们要做的就是听从专业人士的判断——神官可比士兵懂得该怎么跟这种诡异的玩意儿打交道。”",
+      "vi": "“Ngươi không nghe thấy, điều đó có nghĩa là chuyện này không nên công khai, ít nhất là chưa đến lúc công khai. Nhà thờ Lớn và Thị chính đường có phán đoán của riêng mình,” Li斯特 lắc đầu, “Dù sao đi nữa, quý bà Agatha là người đáng tin cậy, bà ấy sẽ không đánh cược vào an nguy của thành bang. Điều chúng ta cần làm là tuân theo phán đoán của chuyên gia — các Thần quan hiểu rõ hơn binh sĩ cách đối phó với loại quái vật kỳ quái này.”"
+    },
+    {
+      "id": 48,
+      "cn": "亲信不再说话了，但就在这时，又有一阵急促的脚步声突然传来，一名士兵脚步匆匆地来到了码头上。",
+      "vi": "Người thân tín không nói thêm gì nữa, nhưng ngay lúc đó, một loạt bước chân gấp gáp bất ngờ vang lên, một tên lính vội vã chạy đến bến tàu."
+    },
+    {
+      "id": 49,
+      "cn": "“长官！”这士兵小跑着来到李斯特面前，行礼致敬之后将一份刚刚通过高压气流管道送来的文件递到这位防务指挥官手上，“来自市政厅的命令。”",
+      "vi": "“Thượng quan!” Tên lính chạy nhanh đến trước mặt Li斯特, sau khi chào hỏi, đưa cho vị chỉ huy phòng thủ này một tài liệu vừa được chuyển đến qua đường ống khí áp cao, “Lệnh từ Thị chính đường.”"
+    },
+    {
+      "id": 50,
+      "cn": "“看样子是封锁匕首岛的正式命令到了。”李斯特一边说着一边接过文件，但当看到文件上的内容之后，他的表情却突然一变。",
+      "vi": "“Có vẻ như lệnh phong tỏa chính thức đối với Đảo Đao đã đến.” Li斯特 vừa nói vừa nhận lấy tài liệu, nhưng khi nhìn thấy nội dung trong đó, biểu cảm của ông đột ngột thay đổi."
+    },
+    {
+      "id": 51,
+      "cn": "一名亲信注意到了：“长官？有情况？”",
+      "vi": "Một người thân tín nhận ra: “Thượng quan? Có tình huống?”"
+    },
+    {
+      "id": 52,
+      "cn": "“……确实是航道封锁的命令，但不是封锁匕首岛，”李斯特表情凝重，语气格外严肃起来，“严格讲，不只是封锁匕首岛——命令要求封锁所有进出寒霜的航道，所有守军进入备战状态。”",
+      "vi": "“…Quả thực là lệnh phong tỏa tuyến đường thủy, nhưng không phải phong tỏa Đảo Đao,” Li斯特 vẻ mặt nặng nề, giọng nói trở nên đặc biệt nghiêm túc, “Nói chính xác, không chỉ là phong tỏa Đảo Đao — lệnh yêu cầu phong tỏa tất cả các tuyến đường thủy ra vào Frost, tất cả quân phòng thủ vào trạng thái sẵn sàng chiến đấu.”"
+    },
+    {
+      "id": 53,
+      "cn": "“封锁……整个寒霜本岛？！”",
+      "vi": "“Phong tỏa… toàn bộ đảo Frost?!”"
+    },
+    {
+      "id": 54,
+      "cn": "“海雾舰队出现在附近海域，”李斯特轻轻吸了口气，脸色甚至比此刻的天色还要阴沉难看，“整个海雾舰队。”",
+      "vi": "“Đội Hạm Hải Vụ xuất hiện ở vùng biển lân cận,” Li斯特 hít một hơi nhẹ, sắc mặt còn u ám hơn cả bầu trời lúc này, “Toàn bộ Đội Hạm Hải Vụ.”"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 330,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai nghĩa từ '遗留' (di lưu, để lại) thành 'Di Cốt'.",
+      "suggestion": "Di Tích"
+    },
+    "6": {
+      "issue": "Dịch thừa từ 'cô' trong cụm 'thầy cô đã quay lại', khiến lệch nghĩa gốc (老师已经回来了 - thầy đã trở về).",
+      "suggestion": "thầy đã quay lại"
+    },
+    "15": {
+      "issue": "Lỗi chính tả tên nhân vật 'Galroni' thành 'Galoni' không nhất quán với các đoạn khác.",
+      "suggestion": "Galoni"
+    },
+    "45": {
+      "issue": "Thêm từ 'kinh hoàng' không có trong bản gốc, làm quá đà sắc thái câu.",
+      "suggestion": "Chỉ trong khoảnh khắc, Duncan đã liên tưởng đến cảnh tượng mà hắn từng chứng kiến dưới đáy khoang Tàu Hắc Diệu Thạch."
+    },
+    "48": {
+      "issue": "Dùng từ 'cố hữu' (nghĩa là vốn có, truyền thống) dịch cho '老友' (bạn già/bạn cũ) là sai nghĩa tiếng Việt.",
+      "suggestion": "Thành thật mà nói, ngay từ đầu hắn đã không tin rằng “người bạn cũ” của mình thực sự đã trở lại cõi người."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凑' (cấu trúc câu chưa Việt hóa hoàn toàn).",
+      "suggestion": "Duncan lập tức lại gần. Trên tờ giấy bẩn thỉu, một vài từ ngữ đã không còn rõ ràng đập vào mắt hắn—"
+    }
+  }
+}

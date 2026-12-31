@@ -1,0 +1,41 @@
+{
+  "id": 412,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi dịch thuật: '伸手在空气中一抓，从无处不在的雾气中凝结出了一柄新的巨剑' bị dịch thành 'đưa tay ra, vung một cái trong không khí, ngưng tụ từ màn sương bao trùm khắp nơi thành một thanh đại kiếm mới', động tác '抓' (tóm/nắm) không phải là 'vung'.",
+      "suggestion": "Fanna lập tức đưa tay tóm lấy không khí, ngưng tụ từ màn sương bao trùm khắp nơi thành một thanh đại kiếm mới, rồi bước đi trước Morris."
+    },
+    "8": {
+      "issue": "Lỗi chính tả/ngữ pháp: 'thì đèn biến thành' hoặc 'còn ánh đèn', ở đây chữ 'thì' bị gõ nhầm thành '则'.",
+      "suggestion": "Sương đang chảy, các đường nét kiến trúc trong sương cũng như thể đang trôi nổi theo. Những đường nét mờ ảo ấy dường như đã sống lại, những ngọn tháp cao trong sương biến thành những người khổng lồ bằng máu thịt, mái nhà mọc ra những xúc tu và cuống mắt khổng lồ, ngay cả những cột đèn đường hai bên cũng bắt đầu rung lắc, những cột đèn đen kịt uốn cong xuống như những thực vật mềm mại, còn ánh đèn biến thành từng đốm mắt vàng đục ngầu."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi: CN dùng '他' (ông - chỉ Morris đã có tuổi), VI dùng 'anh' (lệch độ tuổi và không thống nhất với các đoạn khác gọi Morris là 'ông/lão nhân').",
+      "suggestion": "Thay 'anh' thành 'ông'."
+    },
+    "33": {
+      "issue": "Đại từ xưng hô nhảy ngôi/không thống nhất: VI dùng 'tôi' trong khi đoạn trên/dưới đối thoại nhân vật này dùng xưng hô khác hoặc văn phong mang tính khách quan/ngôi thứ ba hơn.",
+      "suggestion": "Xem lại xưng hô của tên tà giáo cho phù hợp ngữ cảnh."
+    },
+    "45": {
+      "issue": "Cụm từ 'giao phái' ở đây chưa chuẩn xác bằng 'giáo đồ' hoặc 'tên tà giáo' (như các câu trước đã dùng).",
+      "suggestion": "Một bóng hình khác của Morris hiện ra ngay sau lưng tên giáo đồ, nòng súng lục áp thẳng vào gáy hắn."
+    },
+    "47": {
+      "issue": "Dùng từ 'bốp' cho tiếng súng nổ là không hợp lý và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Sau tiếng súng, cái xác với lỗ thủng lớn trên đầu đổ gục, con ác quỷ u minh cộng sinh cũng gầm rú tan biến nhanh chóng."
+    },
+    "54": {
+      "issue": "Đại từ xưng hô 'anh' không phù hợp với ngữ cảnh vai vế giữa Fanna và Morris (Morris là học giả già lớn tuổi, Fanna thường gọi bằng 'ngài' hoặc 'ông').",
+      "suggestion": "\"Tôi còn tưởng là cô biến mất,\""
+    },
+    "60": {
+      "issue": "Câu 'đã tiến hành một cuộc trao đổi học thuật' bị cứng nhắc, lậm cấu trúc văn phong Trung Quốc.",
+      "suggestion": "Gặp phải một kẻ có học vấn cao,” Morris gật đầu, “sau một hồi trao đổi học thuật, may mắn là tôi có cách giải quyết vấn đề tốt hơn."
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": 204,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 22,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'phù tráp' không chuẩn xác trong bối cảnh tiên hiệp/võ hiệp, gốc Hán là 符篆 (phù triện/bùa chú).; Cụm từ 'Tử Thương Kiếm' khí dịch thoát ý nhưng chưa mượt, nên giữ đúng danh pháp.",
+      "suggestion": "sửa thành kiếm khí của 'Tử Thương Kiếm'"
+    },
+    "5": {
+      "issue": "Cụm 'cho bảo binh bản thân' lậm cấu trúc Hán, chưa chuẩn ngữ pháp tiếng Việt.",
+      "suggestion": "sửa thành cho bản thân bảo binh"
+    },
+    "6": {
+      "issue": "Cụm từ 'tách khí kiếm ra' chưa thuần Việt và ngược thứ tự từ.",
+      "suggestion": "sửa thành tách kiếm khí ra"
+    },
+    "8": {
+      "issue": "Dùng từ 'thủy thuật' không hợp với văn phong võ hiệp/Cổ phong (đây là mượn nước trốn đi, thủy độn).; Từ 'đại phố' là từ Hán Việt, dịch thoát nghĩa là con phố lớn.",
+      "suggestion": "sửa thành đại lộ hoặc phố lớn"
+    },
+    "12": {
+      "issue": "Dấu câu bị tách rời tùy tiện ('Được rồi. Hơn nữa...', 'Trận chiến này. Mạnh Kỳ...').",
+      "suggestion": "Kiểm tra lại toàn bộ dấu chấm giữa câu thành dấu phẩy."
+    },
+    "23": {
+      "issue": "Dùng từ 'bảng đệ' (chú bác họ) là sai ngữ cảnh, '表弟' ở đây nghĩa là biểu đệ (em họ con nhà dì/cô/cậu).",
+      "suggestion": "Đổi 'bảng đệ' thành 'biểu đệ'."
+    },
+    "26": {
+      "issue": "Cụm 'tan chảy băng sương' nghe rất cứng và văn phong hiện đại, không hợp tiên hiệp.",
+      "suggestion": "Đổi thành 'hóa giải hàn khí' hoặc 'luyện hóa băng sương'."
+    },
+    "28": {
+      "issue": "Lặp lại lỗi dịch 'bảng đệ' cho từ 表弟.",
+      "suggestion": "Đổi 'bảng đệ' thành 'biểu đệ'."
+    },
+    "33": {
+      "issue": "Tên nhân vật '乌琴心' bị dịch nhầm thành 'Ô Tầm Tâm'.",
+      "suggestion": "Đổi 'Ô Tầm Tâm' thành 'Ô Cầm Tâm'."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Lặp lại lỗi dịch tên nhân vật 'Ô Tầm Tâm'.",
+      "suggestion": "Đổi 'Ô Tầm Tâm' thành 'Ô Cầm Tâm'."
+    },
+    "40": {
+      "issue": "Dịch sai '知事捕头' (Tri sự bộ đầu) thành 'Tri sự Bộc đầu', 'Bộc đầu' là cái khăn đội đầu không có nghĩa.",
+      "suggestion": "Phụ thân của Hoàng Nhạc, Hoàng Tri Thanh, là Tri sự Bộ đầu của Lục Phiến Môn tại huyện thành..."
+    },
+    "41": {
+      "issue": "Lạm dụng từ tiếng Anh 'top', không phù hợp với văn phong võ hiệp cổ trang.",
+      "suggestion": "Nếu Mạnh thiếu hiệp giết bốn cường giả Cửu Khiếu rồi ung dung rời đi, hắn có thể lọt vào top mười lăm -> Nếu Mạnh thiếu hiệp giết bốn cường giả Cửu Khiếu rồi ung dung rời đi, hắn có thể lọt vào mười lăm hạng đầu..."
+    },
+    "42": {
+      "issue": "Lạm dụng từ tiếng Anh 'top', đồng thời dịch sai tên '乌琴心' thành Ô Tầm Tâm (các câu khác dịch là Ô琴心 / Ô Cầm Tâm).",
+      "suggestion": "“Giết bốn cường giả Cửu Khiếu mới chỉ top mười lăm?” Ô Cầm Tâm kinh ngạc hỏi. -> “Giết bốn cường giả Cửu Khiếu mới chỉ đứng hạng mười lăm?” Ô Cầm Tâm kinh ngạc hỏi."
+    },
+    "43": {
+      "issue": "Lạm dụng từ tiếng Anh 'top'.",
+      "suggestion": "...Mà top mười Nhân Bảng... -> ...Mà mười hạng đầu Nhân Bảng..."
+    },
+    "45": {
+      "issue": "Dịch sai '睁大了眼睛' (trừng to mắt/mở to mắt) thành 'nheo mắt'.",
+      "suggestion": "Đường Minh Nguyệt, Ô Cầm Tâm và Thượng Quan Hàn cùng mở to mắt, nín thở chờ đợi."
+    },
+    "48": {
+      "issue": "Dịch cứng nhắc '倒吸凉气' thành 'Tiếng hít thở lạnh lẽo vang lên liên hồi'.",
+      "suggestion": "Tiếng hít khí lạnh liên tiếp vang lên."
+    },
+    "50": {
+      "issue": "Dịch '表弟' (biểu đệ - em họ) thành 'Đệ đệ' (em trai ruột).",
+      "suggestion": "“Biểu đệ, thương thế nặng lắm sao?”"
+    },
+    "56": {
+      "issue": "Dịch nhầm đại từ nhân xưng '你' trong ngữ cảnh Tề Chính Ngôn đang bị truy sát thành 'ngươi' làm đoạn cuối câu tối nghĩa.",
+      "suggestion": "...đảm bảo ngươi không phản kháng? -> ...đảm bảo hắn không phản pháo?"
+    },
+    "63": {
+      "issue": "Cụm 'chuẩn bị vội vã' trùng lặp sắc thái, 'chuẩn bị赶去' nên dịch là 'tính chạy đến' hoặc 'chuẩn bị đi'",
+      "suggestion": "Sáng sớm hôm sau, hai người vừa kết thúc tu luyện, Tề Chính Ngôn chuẩn bị đi trang viên thì tên tiểu nhị vội vã chạy vào báo tin:"
+    },
+    "64": {
+      "issue": "'quyết định chủ gia' dịch thô cứng và tối nghĩa, nguyên văn là quyết định ai làm gia chủ",
+      "suggestion": "“Tề chủ sự, lớn chuyện rồi! Đường lão gia đã hôn mê bất tỉnh, Vương Tải của Vương thị đích thân đến Đường gia làm khách, hôm nay sẽ quyết định ai làm gia chủ!”"
+    },
+    "65": {
+      "issue": "'trưởng phòng' là lỗi dịch máy từ 长房 (trưởng phòng/chi trưởng), 'thiên phú hoành dật' lậm cấu trúc Hán",
+      "suggestion": "Vương Tải? Mạnh Kỳ và Tề Chính Ngôn liếc nhìn nhau, trong lòng hơi gợn sóng, người này là thứ tử chi trưởng Vương gia, thiên phú võ đạo cực cao, hiện mới hai mươi tuổi, đã mở tám khiếu, xếp thứ hai mươi ba trên Nhân Bảng, biệt hiệu “Thủ Chính Kiếm”."
+    }
+  }
+}

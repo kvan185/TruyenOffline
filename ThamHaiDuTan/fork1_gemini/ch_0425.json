@@ -1,0 +1,17 @@
+{
+  "id": 425,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "6": {
+      "issue": "Dịch từ \"砰砰两枪\" (bằng, bằng hai tiếng súng) thành \"bắn thẳng vào con quái vật hai phát ầm ầm\" nghe hơi văn nói thô và lệch âm tượng thanh.",
+      "suggestion": "bắn liền hai phát pằng pằng về phía con quái vật."
+    },
+    "38": {
+      "issue": "Đại từ chỉ định nhân vật bị lẫn lộn, 'anh' (Lawrence) bị bắn trúng nhưng vế sau lại là 'thân hình cao lớn ấy' (người lính), gây khó hiểu.",
+      "suggestion": "ngay sau đó, người lính cao lớn ấy bị một viên đạn lạc từ quái vật bắn trúng, thân hình ấy đổ ầm xuống cống ngầm."
+    }
+  }
+}

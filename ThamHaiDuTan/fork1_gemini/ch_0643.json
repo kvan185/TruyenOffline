@@ -1,0 +1,45 @@
+{
+  "id": 643,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung '勉 cưỡng'",
+      "suggestion": "gượng cười"
+    },
+    "22": {
+      "issue": "Dùng từ 'nhìn ra bên ngoài boong' chưa tự nhiên, nhân vật đang đứng trên boong nhìn cảnh vật xung quanh tàu.",
+      "suggestion": "Tôi tưởng mọi thứ đã kết thúc……” Nàng kinh ngạc nhìn ra ngoài mạn tàu, nơi thế giới đang vỡ vụn..."
+    },
+    "35": {
+      "issue": "Đại từ chỉ phái: CN dùng '她' (vì chỉ Xilantis - Cây Thế Giới, được nhân hóa như nữ giới), VI dịch 'Nó' làm mất cảm giác nhân hóa, không khớp với câu 36 ('Nó đã chết... nhưng nó lại không thể thực sự chết' nhưng đoạn sau lại nhắc đến Xilantis). Cần dùng 'Nàng' hoặc 'Cô ấy' cho nhất quán.",
+      "suggestion": "Nàng lặng lẽ trôi dạt trong bóng tối sâu thẳm nơi muôn vật đã diệt vong, trôi trong dòng thời gian và năm tháng đã ngừng chảy sau Ngày Phán Xét."
+    },
+    "36": {
+      "issue": "Thiếu đồng bộ đại từ chỉ phái cho Cây Thế Giới (Xilantis).",
+      "suggestion": "Nàng đã chết, đã chết hoàn toàn ngay trong khoảnh khắc thế giới va chạm... Cây Thế Giới do thần tạo ra dĩ nhiên cũng không ngoại lệ — Xilantis chỉ là một ảo ảnh..."
+    },
+    "37": {
+      "issue": "Thiếu đồng bộ đại từ.",
+      "suggestion": "Nhưng nàng lại không thể thực sự chết."
+    },
+    "41": {
+      "issue": "Cụm 'Tarejin Lửa Lửa Vĩnh Cửu' bị lặp từ 'Lửa'. Cụm 'về mặt kỹ thuật' là văn phong máy móc (lạm dụng từ technical của bản dịch Anh/Trung).",
+      "suggestion": "Đổi thành 'Tarejin Ngọn Lửa Vĩnh Cửu' và 'xét về bản chất' hoặc 'nghiêm ngặt mà nói'."
+    },
+    "44": {
+      "issue": "Cụm 'về mặt kỹ thuật, thực chất cũng chỉ là' cứng nhắc và lạm dụng từ.",
+      "suggestion": "Sửa thành 'nói cho cùng thì cũng chỉ là'."
+    },
+    "46": {
+      "issue": "Tên riêng Xilantith không thống nhất với câu [43] (Xilantis).",
+      "suggestion": "Thống nhất sửa thành Xilantis."
+    },
+    "47": {
+      "issue": "Tên riêng Xilantith không thống nhất với câu [43] (Xilantis).",
+      "suggestion": "Thống nhất sửa thành Xilantis."
+    }
+  }
+}

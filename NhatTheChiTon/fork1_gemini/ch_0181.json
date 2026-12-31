@@ -1,0 +1,69 @@
+{
+  "id": 181,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 3,
+  "flagged_count": 15,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi đánh máy 'bóng rỗi sợ hãi' thành 'bóng rỗi'.",
+      "suggestion": "bóng tối sợ hãi"
+    },
+    "7": {
+      "issue": "Tên nhân vật 'Nhạc Vấn' bị lệch so với bản gốc '聂问' (Nhiếp Vấn), từ '太悳子' dịch sai thành 'thái đức tử' (chữ 悳 là dị thể của 德 - Đức, nên là Thái Tử hoặc Thái Đức).",
+      "suggestion": "'Cửu Chỉ Thần Bộc' Nhiếp Vấn từng đến, cũng là thay thế thái tử tư nhân hỏi thăm điều kiện..."
+    },
+    "12": {
+      "issue": "Dịch sai '枢密副使' (Sơ Mật Phó Sứ) thành 'Tể sự phó sứ'.",
+      "suggestion": "hắn là Sơ mật phó sứ của Cơ mật viện"
+    },
+    "13": {
+      "issue": "Tên riêng '王德让' dịch thành 'Vương Đức Lượng' (Nhượng phải là Nhượng, không phải Lượng).",
+      "suggestion": "hắn giống như hữu tướng Vương Đức Nhượng"
+    },
+    "16": {
+      "issue": "Dịch sai '货郎' (tiểu thương/người bán hàng rong) thành 'hàng lang'.",
+      "suggestion": "liền giả dạng thành tiểu thương vào Vân Nhạn Quán."
+    },
+    "28": {
+      "issue": "Cụm 'truy hồi tín nhiệm' là dịch máy thô, chưa thuần Việt.",
+      "suggestion": "khôi phục tín nhiệm"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy '镇悳压' lọt vào bản dịch thành 'Trấn Đức' và còn sót chữ Hán '组成' trong câu.",
+      "suggestion": "lại có Hữu Tướng trấn áp... bên cạnh có thân quân do các cao thủ nhất lưu hợp thành"
+    },
+    "38": {
+      "issue": "Dịch sai tên bí kíp '摄阴秘诀' (Nhiếp Âm Bí Quyết) thành 'Thập Âm Bí Quyết'.",
+      "suggestion": "Nhiếp Âm Bí Quyết"
+    },
+    "39": {
+      "issue": "Cấu trúc 'chìm thi thể... xuống sông' lạm dụng từ Hán Việt và sai ngữ pháp tiếng Việt.",
+      "suggestion": "Sau khi ném thi thể Lục Hóa Sinh xuống sông Lạc"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '泄' trong '泄了战意'.",
+      "suggestion": "nếu mạo muội hỏi nguyên do, sẽ tiết lộ chiến ý -> nếu mạo muội hỏi nguyên do, sẽ làm tiêu tan chiến ý / tiết khí chiến ý."
+    },
+    "56": {
+      "issue": "Dùng từ 'yếu lĩnh' thay cho 'tư liệu/điểm cốt lõi' của Thiên Đao, và từ '紧要' ở đây mang nghĩa là điểm then chốt / yếu quyết.",
+      "suggestion": "hơn nữa còn hòa vào chút yếu quyết Thiên Đao mà hắn lĩnh hội trong thời gian gần đây"
+    },
+    "60": {
+      "issue": "Bản dịch thêm chữ 'tám khổ' không có trong nguyên tác '生老病死、爱别离、怨恨会'.",
+      "suggestion": "Ánh đao tựa như mặt trời phản chiếu dưới mặt nước, lấp lánh không dứt, dao động bất định, phô bày trọn vẹn tinh túy của đao đạo, mang theo sinh lão bệnh tử, ái biệt ly, oán hận hội, chém thẳng đến trước mặt Ma Hậu!"
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Từ 'tiểu nhân辈 xuất' giữ nguyên cấu trúc Hán Việt hơi cứng, 'tiểu nhân lớp lớp xuất hiện' hoặc 'tiểu nhân xuất hiện lớp lớp' thuần Việt hơn.",
+      "suggestion": "Đôi mắt Ma Hậu lộ ra chút mơ hồ, dường như quay về thuở trẻ, Ma Tôn thất lạc, Ma Môn tan rã, bản thân khó lòng ngăn cản, cho đến khi 'Thiên La Công' đại thành, lại bị chuyện vặt vãnh ràng buộc, tiểu nhân xuất hiện lớp lớp, mãi chẳng thể toại nguyện."
+    },
+    "66": {
+      "issue": "Dùng từ 'tơ lụa' cho '丝罗' chưa chuẩn xác bằng 'lưới tơ' hoặc 'tơ nhện', '击碎著' bị lẫn chữ Hán giản thể '著'.",
+      "suggestion": "Từng con rắn điện nhảy ra, đánh nát lưới tơ âm khí, khó khăn chém phá cương khí hộ thể của Ma Hậu, chỉ còn cách da thịt nàng vài lớp giấy!"
+    },
+    "69": {
+      "issue": "Từ '一戳' (một dúm/một lọn) bị dịch thành 'Một tước', sai nghĩa.",
+      "suggestion": "Một lọn tóc đen rơi xuống, vết cắt cháy đen."
+    }
+  }
+}

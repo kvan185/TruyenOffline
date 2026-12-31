@@ -1,0 +1,65 @@
+{
+  "id": 24,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 8,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "3": {
+      "issue": "Dùng từ '等于' nguyên văn tiếng Trung",
+      "suggestion": "Thay '等于' thành 'vào'"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '难耐' và lỗi font tiếng Việt '**'",
+      "suggestion": "Sửa thành 'đau đớn khó chịu, không thể không co rúm người ngã xuống đất, phát ra những tiếng rên rỉ đau đớn.'"
+    },
+    "13": {
+      "issue": "Dùng từ 'sơ lược/lý mạch' chưa mượt và sót chữ Hán '梳理著'",
+      "suggestion": "Sửa thành 'giúp hắn điều hòa khí huyết vùng bụng dưới'"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '凌厉'",
+      "suggestion": "Sửa thành 'lăng lệ' hoặc 'dữ dội'"
+    },
+    "26": {
+      "issue": "Dịch '承让' thành 'Cảm tạ' là chưa chính xác, trong ngữ cảnh tỉ thí võ nghệ phải là 'Nhường cho' hoặc 'Thỉnh nhường'.",
+      "suggestion": "“Nhường rồi.”"
+    },
+    "30": {
+      "issue": "Xưng hô 'đệ tử Chân Định' lặp từ và không phù hợp vai vế đồng môn trong chùa (gọi nhau là sư đệ/sư huynh).",
+      "suggestion": "“Chân Định sư đệ, ngươi lợi hại quá!”"
+    },
+    "31": {
+      "issue": "Cụm 'đệ tử Chân Định' dùng sai xưng hô đồng môn.",
+      "suggestion": "“Chân Định sư đệ xem ra có gia học thâm hậu..."
+    },
+    "35": {
+      "issue": "Cụm 'đệ tử Chân Định' lặp lại lỗi gọi sai vai vế giữa các tăng nhân cùng thế hệ.",
+      "suggestion": "Chân Vĩnh và các võ tăng chợt hiểu ra, hóa ra “Chân Định” sư đệ đã khai mở đan điền..."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '出奇'",
+      "suggestion": "Ta cũng chỉ nhờ đánh bất ngờ mới có thể thắng..."
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm từ Trung Quốc '出奇制胜'",
+      "suggestion": "...lại thắng nhờ bất ngờ một lần nữa..."
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

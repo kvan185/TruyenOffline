@@ -1,0 +1,33 @@
+{
+  "id": 486,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'tôi' sang 'ta' không đồng nhất với phần trước và sau của nhân vật.",
+      "suggestion": "Nhưng kể từ đó, vị lão nhân ấy bắt đầu thường xuyên xuất hiện trong tầm mắt của ta."
+    },
+    "16": {
+      "issue": "Xưng hô 'cậu' chưa phù hợp với vị thế của Duncan (thuyền trưởng bề trên) đối với Nữ Hoàng Sương Giá.",
+      "suggestion": "“Ngài lại kết bạn với một Kẻ Truyền Đạo Tận Thế, và hắn ta còn…”"
+    },
+    "18": {
+      "issue": "Xưng hô 'cậu' chưa phù hợp.",
+      "suggestion": "“...còn người mà ngài quen biết thì ngược lại……”"
+    },
+    "25": {
+      "issue": "一时间没有开口译为“không nói nên lời” là sai nghĩa so với “chất chốc không lên tiếng/nhất thời không nói”, vì không phải không thể nói mà là im lặng.",
+      "suggestion": "Duncan ngẩng đầu lên, nhất thời không nói gì, chỉ lặng lẽ nhìn sâu vào đôi mắt đối phương."
+    },
+    "28": {
+      "issue": "第一次 dịch thành “Lần đầu tiên” là sai nghĩa, ở đây là “Ngay lập tức/Thoáng chốc” hoặc ý chỉ phản ứng bất ngờ.",
+      "suggestion": "Thoáng chốc, Lenora mở to mắt."
+    },
+    "39": {
+      "issue": "Đại từ xưng hô nhảy ngôi. Vế trước dùng “cô/Lenora”, sang câu này lại gọi “cậu” với Nữ Hoàng Sương Giá là sai ngôi.",
+      "suggestion": "“……Việc cuối cùng, cô có dự định gì cho tương lai của mình không?”"
+    }
+  }
+}

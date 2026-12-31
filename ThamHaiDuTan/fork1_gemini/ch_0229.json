@@ -1,0 +1,37 @@
+{
+  "id": 229,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi dịch thuật: 舰桥 được dịch là 'cầu tàu' (thực tế là đài chỉ huy/cầu tàu chỉ bộ phận trên tàu, nhưng trong ngữ cảnh này '舰桥' của tàu chiến là đài chỉ huy hoặc lầu lái, 'cầu tàu' 栈桥 mới là chỗ neo đậu lên xuống).",
+      "suggestion": "Đại phó Aidan đứng trên đài chỉ huy của Tàu Sương Biển..."
+    },
+    "21": {
+      "issue": "Dịch cụm '光头大副的眉头一点点皱了起来' thành 'Mái đầu trọc của đại phó nhíu lại' là chưa chính xác (mái đầu không thể nhíu lại được, phải là lông mày của đại phó trọc đầu).",
+      "suggestion": "Đại phó đầu trọc khẽ nhíu mày."
+    },
+    "26": {
+      "issue": "Dịch '向它注入过鲜血' thành 'đã được tiêm máu' chưa tự nhiên trong ngữ cảnh dùng máu tươi cho dị thường, dùng 'tiêm' nghe giống y học.",
+      "suggestion": "một khi đã được nhỏ máu vào"
+    },
+    "28": {
+      "issue": "Dịch từ '献血引诱' (dụ dỗ hiến máu/dâng máu) thành 'hiến máu' nghe hơi mang tính tình nguyện cao thượng, trong khi đây là dị thường ép buộc/hút máu.",
+      "suggestion": "sự dụ dỗ dâng máu"
+    },
+    "32": {
+      "issue": "Dịch '好几双眼睛' (vài đôi mắt) thành 'hàng chục ánh mắt' là sai số lượng.",
+      "suggestion": "mấy đôi mắt đều dán chặt..."
+    },
+    "49": {
+      "issue": "Dịch thừa chữ 'Tìm' trong tên 'La Bàn Máu Tìm', không đồng nhất với các câu trước.",
+      "suggestion": "La Bàn Máu"
+    },
+    "60": {
+      "issue": "Đại từ nhảy ngôi hoặc nhầm lẫn: Con vẹt tên là Polly đang nói chuyện với Đại phó, nhưng bản dịch lại gọi thẳng tên con vẹt là 'Polly, có thể truyền tin', giống như con vẹt tự gọi mình hoặc lậm đại từ trong bản gốc.",
+      "suggestion": "“Polly, có thể truyền tin.” -> “Polly, ngươi có thể truyền tin.” hoặc đổi xưng hô cho hợp ngữ cảnh."
+    }
+  }
+}

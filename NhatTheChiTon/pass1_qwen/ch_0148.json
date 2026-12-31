@@ -1,0 +1,438 @@
+{
+  "id": 148,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 20,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 26,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 46,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 49,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 71,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十四章 截杀",
+      "vi": "Chương 64: Trục sát"
+    },
+    {
+      "id": 1,
+      "cn": "“无错？”作为戒律院首座，无净还是第一次遇到丝毫不知悔改的犯事弟子，顿时震怒，严厉反问。",
+      "vi": "“Không sai sao?” Là thủ tọa Giới Luật Viện, Vô Tịnh lần đầu tiên gặp phải đệ tử phạm tội mà chẳng mảy may hối cải, tức khắc thịnh nộ, nghiêm giọng chất vấn."
+    },
+    {
+      "id": 2,
+      "cn": "“阿弥陀该，罪过罪过。”空见捏动着佛珠的手停顿了一下。",
+      "vi": "“A Di Đà Phật, tội lỗi, tội lỗi.” Bàn tay đang xâu chuỗi Phật châu của Không Kiến khựng lại một nhịp."
+    },
+    {
+      "id": 3,
+      "cn": "玄悲震惊愕然地看着孟奇，嘴巴翕动，却不知道该说什么，此话一出，再无挽救机会！",
+      "vi": "Huyền Bi kinh hãi ngẩn ngơ nhìn Mạnh Kỳ, môi mấp máy mà chẳng biết nói gì, lời vừa thốt ra, cơ hội cứu vãn đã không còn!"
+    },
+    {
+      "id": 4,
+      "cn": "他是真的如此想，还是为了不让自己失去入舍利塔上层修炼的机会？",
+      "vi": "Hắn thật sự nghĩ như vậy, hay chỉ là để không mất đi cơ hội vào tầng trên Xá Lợi Tháp tu luyện?"
+    },
+    {
+      "id": 5,
+      "cn": "痴儿，唉，痴儿！",
+      "vi": "Ngốc nhi, than ôi, ngốc nhi!"
+    },
+    {
+      "id": 6,
+      "cn": "玄悲的神色有点失望，亦有点感动和欣慰。",
+      "vi": "Sắc mặt Huyền Bi thoáng chút thất vọng, nhưng cũng xen lẫn cảm động và an ủi."
+    },
+    {
+      "id": 7,
+      "cn": "孟奇梗著脖子，毫无惧色地道：“首座莫非不知除恶务尽的道理？所谓冤冤相报何时了，只有斩草除根，才不会杀来杀去，增加更多罪业。”",
+      "vi": "Mạnh Kỳ cứng cổ, không chút sợ hãi, nói: “Thủ tọa há chẳng biết đạo lý trừ ác phải tận gốc? Người ta nói oán oán tương báo hà thời liễu, chỉ có chặt cỏ tận rễ, mới không đến nỗi giết đi giết lại, thêm nhiều tội nghiệp.”"
+    },
+    {
+      "id": 8,
+      "cn": "“若任由恶人逍遥，只是教化，难免有更多良善之人遭罪，这不是更添罪孽？杀生为护身，斩业非斩人！”",
+      "vi": "“Nếu để kẻ ác ngang nhiên, chỉ biết giáo hóa, khó tránh khỏi thêm nhiều người lương thiện chịu khổ, chẳng phải càng thêm tội nghiệt sao? Sát sinh để hộ thân, trảm nghiệp chứ chẳng phải trảm nhân!”"
+    },
+    {
+      "id": 9,
+      "cn": "“少林乃禅宗，佛不外求，本性自足，佛祖乃觉者，乃导师，不该是供奉于佛堂之上的泥雕木偶，而你们，忘了禅宗本意，敬香礼佛，以身侍佛，将佛祖看成神灵，顶礼膜拜，失了本心！”",
+      "vi": "“Thái Sơn là Thiền Tông, Phật không cầu ở ngoài, bản tính tự túc. Phật tổ là giác giả, là đạo sư, chẳng phải là tượng đất gỗ đặt trên bàn thờ để cúng bái. Các vị đã quên mất ý nghĩa gốc của Thiền Tông, đốt hương lễ Phật, lấy thân hầu Phật, coi Phật tổ như thần linh, cúi đầu lạy tạ, đã mất đi bản tâm!”"
+    },
+    {
+      "id": 10,
+      "cn": "“禅宗之道，乃求心中佛之路，人人有佛性，只要不被四大假合蒙蔽，自身既佛，为何你们还要行善止杀，攒功积德，外求菩萨之道？”",
+      "vi": "“Đạo của Thiền Tông là tìm Phật trong tâm, người người đều có Phật tính, chỉ cần không bị tứ đại giả hợp che mờ, bản thân chính là Phật, vì sao các vị lại phải làm thiện, ngăn sát, tích công đức, cầu đạo Bồ Tát ở bên ngoài?”"
+    },
+    {
+      "id": 11,
+      "cn": "“虚伪！外道！”",
+      "vi": "“Giả dối! Ngoại đạo!”"
+    },
+    {
+      "id": 12,
+      "cn": "他是怎么能触怒无净就怎么喷，也不管有没有道理，符不符合自身想法。",
+      "vi": "Hắn kích nộ Vô Tịnh thế nào thì chửi thế ấy, chẳng quản lý lẽ đúng sai, có phù hợp với suy nghĩ của mình hay không."
+    },
+    {
+      "id": 13,
+      "cn": "“孽障·哪来的歪理邪说！”无净厉声喝道。",
+      "vi": "“Nghiệt chướng! Lời lẽ tà đạo ấy từ đâu mà ra!” Vô Tịnh quát lớn."
+    },
+    {
+      "id": 14,
+      "cn": "对于孟奇的话语，常年研修佛经的他并非没有道理反驳，只不过作为戒律堂首座，高了两代的长辈，与一名不知悔改的弟子辩经实在有失体面！",
+      "vi": "Đối với lời của Mạnh Kỳ, người thường xuyên nghiên cứu Phật kinh như hắn không phải không có lý lẽ phản bác, chỉ là với tư cách thủ tọa Giới Luật Đường, bậc trưởng bối hơn hai đời, tranh luận kinh điển với một đệ tử không biết hối cải thật sự có phần mất thể diện!"
+    },
+    {
+      "id": 15,
+      "cn": "他转头看向玄悲：“你还有什么话说？”",
+      "vi": "Hắn quay đầu nhìn Huyền Bi: “Ngươi còn có gì muốn nói không?”"
+    },
+    {
+      "id": 16,
+      "cn": "玄悲深深地看了孟奇一眼，双手合十：“阿弥陀佛，弟子教徒无方，无话可说，还请师叔允许弟子亲手废除真定武功，送他到附近城池避开。”",
+      "vi": "Huyền Bi nhìn Mạnh Kỳ một cái thật sâu, hai tay chắp lại: “A Di Đà Phật, đồ đệ giáo huấn không có phương pháp, chẳng có lời nào để nói, xin sư thúc cho phép đồ đệ tự tay phế bỏ võ công Chân Định, đưa hắn đến thành trì gần đó để tránh nạn.”"
+    },
+    {
+      "id": 17,
+      "cn": "孟奇低下头颅·心中怅然，让师父失望了······",
+      "vi": "Mạnh Kỳ cúi đầu, trong lòng ngậm ngùi, đã làm sư phụ thất vọng rồi..."
+    },
+    {
+      "id": 18,
+      "cn": "真慧一直颇为忏悔地跪在旁边，对于自身受到的处罚毫无怨言，可此时，看着师父走到师兄面前，右掌轻轻按于他的丹田，金色净光绽放·他终于动容，脸色凄然惶恐，哭喊道：“师兄！”",
+      "vi": "Chân Tuệ vẫn luôn quỳ bên cạnh với vẻ hối lỗi, đối với hình phạt mình nhận không hề oán trách, nhưng lúc này, nhìn sư phụ bước đến trước mặt sư huynh, chưởng phải nhẹ nhàng ấn vào đan điền, kim sắc tịnh quang tỏa ra, hắn rốt cuộc cũng động lòng, sắc mặt bi thương hoảng hốt, khóc thét: “Sư huynh!”"
+    },
+    {
+      "id": 19,
+      "cn": "他终究还只是一个孩子。",
+      "vi": "Hắn rốt cuộc vẫn chỉ là một đứa trẻ."
+    },
+    {
+      "id": 20,
+      "cn": "丹田并不疼痛，仿佛浸入了温水，与安国邪动手时的感受完全两样，但孟奇能清晰地感到一身功力在急速消失。",
+      "vi": "Đan điền chẳng hề đau đớn, tựa như ngâm mình trong dòng nước ấm, hoàn toàn khác biệt với cảm giác khi đối đầu với Ám Quốc Tà, nhưng Mạnh Kỳ vẫn cảm nhận rõ ràng toàn thân công lực đang急速 tiêu tan."
+    },
+    {
+      "id": 21,
+      "cn": "听到真慧的哭喊，他转过头，挤出一抹笑容·柔声道：“小师弟，不要难过，好好学武，日后再见时，可不要被师兄甩得太远，呵呵，那时说不得你都是一代高僧了。”",
+      "vi": "Nghe tiếng khóc thét của Chân Tuệ, hắn quay đầu lại, gượng gạo nở một nụ cười, giọng dịu dàng: \"Tiểu sư đệ, đừng buồn, hãy chăm chỉ luyện võ, ngày sau gặp lại, chớ để sư huynh bỏ xa quá nhiều, hì hì, đến lúc đó, biết đâu ngươi đã trở thành một vị cao tăng đời rồi.\""
+    },
+    {
+      "id": 22,
+      "cn": "真慧并非傻子·知道已经无可返回，双眼饱含泪水：“师兄，你也要好好的！”",
+      "vi": "Chân Tuệ không phải kẻ ngốc, biết rằng mọi chuyện đã không thể quay đầu, đôi mắt tràn đầy lệ: \"Sư huynh, huynh cũng phải giữ gìn sức khỏe!\""
+    },
+    {
+      "id": 23,
+      "cn": "“我会成为一代大侠的。”孟奇努力用自己的笑容缓解突如其来的悲伤。",
+      "vi": "\"Ta sẽ trở thành một vị đại hiệp đời.\" Mạnh Kỳ cố gắng dùng nụ cười của mình để xua tan nỗi buồn bất chợt ập đến."
+    },
+    {
+      "id": 24,
+      "cn": "然后，孟奇在玄悲教导下，发了元神誓言：今日起，不将少林武功外传——若不发元神誓言·那就是直接关到舍利塔底层，几十年不见天日。",
+      "vi": "Sau đó, dưới sự chỉ bảo của Huyền Bi, Mạnh Kỳ đã phát thề bằng nguyên thần: Kể từ ngày hôm nay, không truyền bá võ công Thiếu Lâm ra bên ngoài — nếu không phát thề bằng nguyên thần, thì sẽ bị giam thẳng xuống tầng dưới cùng của Xá Lợi Tháp, mấy chục năm không thấy ánh mặt trời."
+    },
+    {
+      "id": 25,
+      "cn": "玄悲拉着孟奇起身，对空见道：“师叔祖，弟子送真定去武凉，避开哭老人一脉的追杀。”",
+      "vi": "Huyền Bi kéo Mạnh Kỳ đứng dậy, nói với Không Kiến: \"Sư thúc tổ, đệ tử đưa Chân Định đến Vũ Lương, để tránh sự truy sát của một mạch Khóc Lão Nhân.\""
+    },
+    {
+      "id": 26,
+      "cn": "空见停止转动念珠，叹了口气：“真定，佛法非恶人之法，亦非善人之法，只要你日后能明悟自身，放下杀心·依然能立地成佛，少林之门为你敞开。”",
+      "vi": "Không Kiến ngừng xoay chuỗi念珠, thở dài: \"Chân Định, Phật pháp không phải pháp của kẻ ác, cũng không phải pháp của người thiện, chỉ cần ngày sau ngươi có thể minh ngộ bản thân, buông bỏ sát tâm, vẫn có thể lập địa thành Phật, cửa Thiếu Lâm luôn rộng mở cho ngươi.\""
+    },
+    {
+      "id": 27,
+      "cn": "作恶多端之人都能大彻大悟后出家为僧·少林自然不会拒绝弃徒的向佛之心，当然，作为武道通神的门派，有的是办法检验忏悔的真假。",
+      "vi": "Những kẻ làm ác nhiều lần đều có thể đại triệt đại ngộ rồi xuất gia làm tăng, Thiếu Lâm tự nhiên sẽ không từ chối lòng hướng Phật của kẻ bỏ môn, tất nhiên, với tư cách là một môn phái thông thần trong võ đạo, họ có đủ cách để kiểm chứng sự hối lỗi có thật hay không."
+    },
+    {
+      "id": 28,
+      "cn": "孟奇点了点头，没有说话，任由玄悲拉着，步步生莲，消失在窗边。",
+      "vi": "Mạnh Kỳ gật đầu, không nói lời nào, để mặc Huyền Bi kéo đi, từng bước sinh sen, biến mất bên cửa sổ."
+    },
+    {
+      "id": 29,
+      "cn": "真慧紧紧咬着嘴唇，眼巴巴地看着外面的天空，似乎还在期待师兄突然回来。",
+      "vi": "Chân Tuệ cắn chặt môi, mắt đăm đăm nhìn lên bầu trời bên ngoài, dường như vẫn đang mong chờ sư huynh đột ngột quay lại."
+    },
+    {
+      "id": 30,
+      "cn": "武凉城，南北水陆交汇之地。",
+      "vi": "Vũ Lương Thành, nơi giao thoa giữa đường thủy và đường bộ phía nam bắc."
+    },
+    {
+      "id": 31,
+      "cn": "朵朵金莲消失，孟奇发现自身处在了码头，周围纤夫苦力挥汗如雨，不少旅人乘船南下。",
+      "vi": "Từng đóa kim sen biến mất, Mạnh Kỳ phát hiện mình đang ở bến tàu, xung quanh là những phu kéo thuyền đổ mồ hôi như mưa, không ít lữ nhân đang lên thuyền đi về phía nam."
+    },
+    {
+      "id": 32,
+      "cn": "玄悲静静立于孟奇身前，好一会儿才叹了口气道：“去神都吧，苏家再怎么著也得容下你。”",
+      "vi": "Huyền Bi lặng lẽ đứng trước mặt Mạnh Kỳ, một lúc lâu sau mới thở dài nói: \"Đi đến Thần Đô đi, gia tộc họ Tô dù có thế nào cũng phải dung nạp ngươi.\""
+    },
+    {
+      "id": 33,
+      "cn": "“苏家？”孟奇略微愕然地问道，莫非自己这具身体的俗家姓名为苏？",
+      "vi": "\"Gia tộc họ Tô?\" Mạnh Kỳ hơi ngạc nhiên hỏi, chẳng lẽ tên tục của thân xác này là họ Tô?"
+    },
+    {
+      "id": 34,
+      "cn": "玄悲没有多说，因为入寺时，孟奇的年纪也有十来岁了，哪会记不得自家爵位，他再次深深地看了孟奇一眼，语重心长地道：“今日一别，为师再无法照拂你，你好自为之吧。”",
+      "vi": "Huyền Bi không nói nhiều, bởi khi vào chùa, Mạnh Kỳ cũng đã mười tuổi, sao có thể quên được tước vị của gia đình mình, hắn lại nhìn Mạnh Kỳ một cái thật sâu, giọng đầy tâm huyết: \"Hôm nay chia lìa, sư phụ không thể che chở cho ngươi nữa, ngươi hãy tự lo liệu cho mình đi.\""
+    },
+    {
+      "id": 35,
+      "cn": "“是，师父。”孟奇强忍住涌起的悲伤，第一次那么诚恳地行弟子之礼。",
+      "vi": "\"Vâng, sư phụ.\" Mạnh Kỳ cố nén nỗi buồn dâng trào, lần đầu tiên thành kính hành lễ đệ tử."
+    },
+    {
+      "id": 36,
+      "cn": "玄悲轻吸口气，想要再说点什么，可终于未曾出口，长叹一声，扭头离开。",
+      "vi": "Huyền Bi hít một hơi nhẹ, muốn nói thêm điều gì đó, nhưng cuối cùng cũng không thốt ra, thở dài một tiếng, quay đầu rời đi."
+    },
+    {
+      "id": 37,
+      "cn": "他脚下生出一朵朵金莲，托着他消失于半空，来往行人纤夫皆视若不见。",
+      "vi": "Dưới chân hắn mọc lên từng đóa kim sen, nâng đỡ hắn biến mất giữa không trung, những người qua đường và phu kéo thuyền đều như không thấy gì."
+    },
+    {
+      "id": 38,
+      "cn": "望着师父消失的方向，孟奇静静呆了一会儿，然后吐了口气，转身走向客船。",
+      "vi": "Nhìn theo hướng sư phụ biến mất, Mạnh Kỳ lặng lẽ đứng một lúc, rồi thở ra một hơi, quay người bước về phía khách thuyền."
+    },
+    {
+      "id": 39,
+      "cn": "没有了武功的感觉，他曾经经历过，倒是不算特别难以忍受，毕竟金钟罩修炼带来的肉体增强，开眼窍耳窍后视力听力的增强，都是依托于肉身，纵使武功被废，也顶多有所削弱，不会消失。",
+      "vi": "Cảm giác mất đi võ công, hắn từng trải qua, nên không đến mức khó chịu đựng, bởi lẽ sự tăng cường thể chất do luyện tập Kim Chung Tráo, cùng với việc mở mắt khiếu và nhĩ khiếu mang lại thị lực và thính lực tốt hơn, đều dựa vào nhục thân, dù võ công bị phế, cũng chỉ là suy yếu, chứ không biến mất."
+    },
+    {
+      "id": 40,
+      "cn": "而学过的招式和贯通的刀法等，亦不会因为丹田被毁而忘记，仅仅是一些变化难以完成。",
+      "vi": "Còn những chiêu thức đã học và đao pháp đã thông suốt, cũng chẳng vì đan điền bị hủy mà quên mất, chỉ là một số biến hóa khó lòng thi triển trọn vẹn."
+    },
+    {
+      "id": 41,
+      "cn": "所以，哪怕遇到窥探钱财的江湖宵小，有四把利器在身的孟奇也不会惧怕。",
+      "vi": "Cho nên, dẫu có gặp phải hạng tiểu nhân giang hồ chuyên dòm ngó tài sản, Mạnh Kỳ trong tay có bốn thứ binh khí lợi hại, cũng chẳng hề e sợ."
+    },
+    {
+      "id": 42,
+      "cn": "至于神都苏家，孟奇并不打算回，自己对它没有任何记忆任何感情，何必跑去招惹一身麻烦？只需要日后打听清楚相关事宜，免受牵连。",
+      "vi": "Còn về nhà họ Tô ở Thần Đô, Mạnh Kỳ chẳng có ý định quay lại, bản thân hắn chẳng có chút ký ức hay tình cảm nào với nơi ấy, cớ sao phải tự tìm phiền toái? Chỉ cần ngày sau dò la rõ ràng các chuyện liên quan, để khỏi bị vạ lây."
+    },
+    {
+      "id": 43,
+      "cn": "不过自己用的是“本名”，又是半途被逐，恰逢长身体变容貌的“发育期”，过个一年半载，连少林僧人都认不得自己了，何况莫名其妙－的苏家？",
+      "vi": "Hơn nữa, hắn dùng “bản danh”, lại bị trục xuất giữa chừng, đúng lúc đang trong giai đoạn “phát dục” thay đổi dung mạo, qua một năm rưỡi hai năm, ngay cả tăng nhân Thiếu Lâm cũng chẳng nhận ra hắn, huống hồ là nhà họ Tô vô cớ kia?"
+    },
+    {
+      "id": 44,
+      "cn": "他已经打定主意乘船往东南而去，先过洗剑阁，看芷微下山游历否，若是没有，就暂时托庇于她，等待恢复武功，要是她已经外出云游，就继续南下，到真武派找张师兄——浣花剑派位于桓州，山多水恶",
+      "vi": "Hắn đã quyết định lên thuyền đi về phía đông nam, trước tiên qua Tẩy Kiếm Các, xem xem Chi Vi có xuống núi du lịch hay không, nếu không, thì tạm nương nhờ nơi ấy, chờ ngày khôi phục võ công, còn nếu nàng đã ra ngoài vân du, thì tiếp tục đi về phía nam, đến Chân Võ Phái tìm Trương sư huynh — Hoán Hoa Kiếm Phái tọa lạc ở Hoàn Châu, núi nhiều nước dữ,"
+    },
+    {
+      "id": 45,
+      "cn": "瘴气处处，穿行艰难，而自己现在又没有了武功。",
+      "vi": "khí độc mịt mù khắp nơi, đi lại vô cùng gian nan, mà giờ đây hắn lại đã mất võ công."
+    },
+    {
+      "id": 46,
+      "cn": "不多时，身怀重金的孟奇找到了一条前往华洲的楼船——洗剑阁和真武派分别位于华洲北方和南面。",
+      "vi": "Không bao lâu, Mạnh Kỳ mang theo nhiều vàng bạc tìm được một chiếc lâu thuyền đi往 Hoa Châu — Tẩy Kiếm Các và Chân Võ Phái lần lượt nằm ở phía bắc và phía nam Hoa Châu."
+    },
+    {
+      "id": 47,
+      "cn": "他换了一身书生打扮，头戴纶巾，身着儒袍，腰悬冰阙长剑而红日镇邪刀、嗜血剑和斩马刀用布包好，连包裹一起背在身后，行走于路上时，引来不少欣赏的目光，好一位翩翩佳公子。",
+      "vi": "Hắn đổi sang bộ dạng thư sinh, đầu đội lôn cân, thân khoác nho bào, lưng đeo trường kiếm Băng Khuyết, còn Hồng Nhật Trấn Tà đao, Thi Huyết kiếm và Trảm Mã đao được gói bằng vải, cùng với bao tải mang sau lưng, khi đi trên đường, thu hút không ít ánh mắt ngưỡng mộ, quả là một vị công tử phi phi."
+    },
+    {
+      "id": 48,
+      "cn": "正常情况下，孟奇自然会得意满足地享受这些目光，可现在，他不敢有丝毫耽搁和分心谁知道哭老人一脉在这里有没有奸细，必须尽快赶到洗剑阁附近。",
+      "vi": "Bình thường, Mạnh Kỳ hẳn sẽ tự mãn và thỏa mãn tận hưởng những ánh nhìn ấy, nhưng giờ đây, hắn không dám có chút trì hoãn hay phân tâm, ai biết được một mạch Khóc Lão Nhân ở đây có gian tế hay không, nhất định phải nhanh chóng đến gần Tẩy Kiếm Các."
+    },
+    {
+      "id": 49,
+      "cn": "楼船开动，孟奇立于甲板之上，凭栏眺望，水波滚滚，不见尽处，让人心旷神怡。",
+      "vi": "Lâu thuyền khởi hành, Mạnh Kỳ đứng trên boong, tựa lan can phóng tầm mắt, sóng nước cuồn cuộn, chẳng thấy bờ bến, khiến lòng người khoáng đạt, tâm旷神怡."
+    },
+    {
+      "id": 50,
+      "cn": "而他回忆著少林种种想到了师父和小师弟，想到太过嫉恶如仇的无净，想到哭老人、则罗居，一时百感交集，有悲伤，有怅然有失落，也有怨恨，有愤怒，恨不得将那群宵小尽数斩于刀下。",
+      "vi": "Trong lòng hắn hồi tưởng lại bao chuyện chốn Thiếu Lâm, nghĩ đến sư phụ và tiểu sư đệ, nghĩ đến Vô Tịnh quá đỗi ghét ác như thù, nghĩ đến lão nhân khóc lóc, nghĩ đến Tắc La Cư, nhất thời trăm mối tơ vò, có bi thương, có ngậm ngùi, có hụt hẫng, cũng có oán hận, có phẫn nộ, chỉ muốn chém sạch lũ tiểu nhân kia dưới đao."
+    },
+    {
+      "id": 51,
+      "cn": "“日后我成就外景时，必将重踏西域，真正地荡平邪岭！”孟奇握拳低语道。",
+      "vi": "“Ngày sau khi ta thành tựu Ngoại Cảnh, nhất định sẽ tái lâm Tây Vực, đích thân quét sạch Tà Lĩnh!” Mạnh Kỳ nắm chặt quyền, hạ giọng thì thầm."
+    },
+    {
+      "id": 52,
+      "cn": "江风劲吹，孟奇衣衫猎猎作响，还未发育完全的身体显得有些单薄，加上真情外露，更显忧郁让别人不好上前搭话。",
+      "vi": "Gió sông thổi mạnh, y phục Mạnh Kỳ phấp phới, thân thể chưa phát triển hoàn toàn trông có phần gầy gò, cộng thêm lộ rõ tâm tình, càng thêm ưu uất, khiến người khác khó lòng lên tiếng chào hỏi."
+    },
+    {
+      "id": 53,
+      "cn": "半日后，楼船抵达了下一处码头停船等货，孟奇等人纷纷上岸，在边上茶铺随意吃些食物。",
+      "vi": "Nửa ngày sau, lâu thuyền cập bến, dừng chờ hàng hóa, Mạnh Kỳ cùng mọi người lần lượt lên bờ, vào quán trà bên đường ăn uống qua loa."
+    },
+    {
+      "id": 54,
+      "cn": "孟奇端著茶杯，没有浪费时间的回忆自身所学，不管是刀法剑法都尽数在心里流淌。",
+      "vi": "Mạnh Kỳ nâng chén trà, không lãng phí thời gian mà hồi tưởng lại những gì mình đã học, bất luận đao pháp hay kiếm pháp đều lưu chuyển trong tâm."
+    },
+    {
+      "id": 55,
+      "cn": "哒哒哒，突然，他听到了策马急奔的声音，抬头看去，只见四匹骏马拖着烟尘，迅速接近。",
+      "vi": "Tách tách tách, bỗng nhiên, hắn nghe thấy tiếng vó ngựa phi nước đại, ngẩng đầu lên, chỉ thấy bốn con tuấn mã cuốn theo bụi mù, nhanh chóng tiến lại gần."
+    },
+    {
+      "id": 56,
+      "cn": "马背之上四人皆形容彪悍，手提马刀。",
+      "vi": "Trên lưng ngựa, bốn người đều có vẻ ngoài hung hãn, tay cầm mã đao."
+    },
+    {
+      "id": 57,
+      "cn": "“马匪？”孟奇心中一惊，又怒又恨，抽出冰阙剑，快速起身，就要奔向码头通往城池的道路。",
+      "vi": "“Mã tặc?” Mạnh Kỳ trong lòng giật mình, vừa giận vừa hận, rút ra Băng Khuyết Kiếm, nhanh chóng đứng dậy, định lao về phía con đường từ bến tàu dẫn vào thành."
+    },
+    {
+      "id": 58,
+      "cn": "他们竟然追来了？",
+      "vi": "Chúng đuổi theo đến nơi rồi sao?"
+    },
+    {
+      "id": 59,
+      "cn": "孟奇现在的速度哪里比得上马匹，很快被四名马匪赶上，围在了茶铺附近。",
+      "vi": "Tốc độ của Mạnh Kỳ lúc này làm sao sánh kịp với ngựa, rất nhanh đã bị bốn tên mã tặc đuổi kịp, bao vây quanh quán trà."
+    },
+    {
+      "id": 60,
+      "cn": "由于桌椅太多，马匪们下了马，从四个方向提刀靠近。",
+      "vi": "Do bàn ghế quá nhiều, bọn cướp ngựa buộc phải xuống yên, từ bốn phía cầm đao áp sát."
+    },
+    {
+      "id": 61,
+      "cn": "不远处的林子外，尤还多坐于马背之上，远远看着手下行事，微笑对旁边的大汉道：“多谢邬帮主通知，日后我们的货物就交给你了。”",
+      "vi": "Bên ngoài khu rừng cách đó không xa, Doãn Hoàn Đa vẫn ngồi trên lưng ngựa, xa xa quan sát thuộc hạ hành sự, mỉm cười nói với tên đại hán bên cạnh: \"Đa tạ Ư Hồ chủ thông báo, về sau hàng hóa của chúng ta sẽ giao cho ngươi.\""
+    },
+    {
+      "id": 62,
+      "cn": "若论其他事情，他自觉远远不如少林高僧，可要说害人，那自己就强过他们太多！",
+      "vi": "Nếu bàn về những chuyện khác, hắn tự nhận mình kém xa các cao tăng Thiếu Lâm, nhưng nếu nói đến việc hại người, thì hắn vượt trội họ gấp bội!"
+    },
+    {
+      "id": 63,
+      "cn": "从开始，他就知道自己的心思瞒不过玄悲等人，所以很早发动了积累的人脉，让西州一些帮派注意孟奇的行踪，用白头鸟通知。",
+      "vi": "Từ đầu, hắn đã biết tâm tư của mình không thể giấu được Huyền Bi và những người khác, nên rất sớm đã vận dụng nhân mạch tích lũy, khiến một số bang phái ở Tây Châu chú ý đến hành tung của Mạnh Kỳ, dùng bạch đầu điểu để báo tin."
+    },
+    {
+      "id": 64,
+      "cn": "果不其然，一个水帮在码头发现了孟奇，于是他和几名手下各自累死了两匹马，终于追赶了上来。",
+      "vi": "Quả nhiên, một thủy bang đã phát hiện ra Mạnh Kỳ tại bến cảng, thế là hắn cùng vài tên thuộc hạ mỗi người đều chạy chết hai con ngựa, cuối cùng cũng đuổi kịp."
+    },
+    {
+      "id": 65,
+      "cn": "邬帮主呵呵笑道：“尤还大当家太客气了，一个武功被废的小秃驴还值得你亲自动手？”",
+      "vi": "Ư Hồ chủ cười hề hề: \"Doãn Hoàn Đại đương gia quá khách sáo rồi, một tên tiểu trọc đầu võ công bị phế còn đáng để ngươi đích thân ra tay sao?\""
+    },
+    {
+      "id": 66,
+      "cn": "“若非小秃驴自己犯了错，我还真拿他没有办法，可现在，嘿，我倒要看看他还有什么手段。”尤还多冷笑一声，“今日我便要杀他祭刀！”",
+      "vi": "\"Nếu không phải tên tiểu trọc đầu tự phạm sai lầm, ta thật sự không có cách nào đối phó với hắn, nhưng giờ thì, hừ, ta muốn xem hắn còn có thủ đoạn gì nữa.\" Doãn Hoàn Đa cười lạnh một tiếng, \"Hôm nay ta nhất định phải giết hắn để tế đao!\""
+    },
+    {
+      "id": 67,
+      "cn": "他没有自己贸然动手，担心孟奇武功并未被废，可以召唤天雷，所以先让手下上前。",
+      "vi": "Hắn không mạo muội ra tay, lo sợ võ công của Mạnh Kỳ chưa bị phế, có thể triệu hoán thiên lôi, nên để thuộc hạ lên trước."
+    },
+    {
+      "id": 68,
+      "cn": "四名马匪将茶铺堵住，其中一人高喝道：“千里寻仇，无关人等自行退出！”",
+      "vi": "Bốn tên cướp ngựa chặn kín quán trà, một tên lớn tiếng quát: \"Xuyên ngàn dặm tìm thù, người không liên quan tự rút lui!\""
+    },
+    {
+      "id": 69,
+      "cn": "在中原，马匪们不敢做得太过火。",
+      "vi": "Ở Trung Nguyên, bọn cướp ngựa không dám làm quá đáng."
+    },
+    {
+      "id": 70,
+      "cn": "另外一人狞笑道：“小秃驴，以为有少林庇佑，就敢杀上邪岭，现在傻了吧？这种戒律森严的门派最好搞了！”",
+      "vi": "Một tên khác cười nham hiểm: \"Tiểu trọc đầu, tưởng có Thiếu Lâm che chở thì dám giết lên Tà Lĩnh, giờ thì ngốc rồi chứ? Loại môn phái giới luật nghiêm ngặt này dễ đối phó nhất!\""
+    },
+    {
+      "id": 71,
+      "cn": "“小秃驴，你长得眉清目秀，老子最好这一口了，若跪下求饶，老子说不定就心软了。”一名秃头马匪桀桀怪笑，似乎孟奇已经是死物。",
+      "vi": "\"Tiểu trọc đầu, ngươi mày thanh mắt秀, lão tử thích nhất kiểu này, nếu quỳ xuống cầu xin tha mạng, lão tử có lẽ sẽ mềm lòng.\" Một tên cướp đầu trọc cười gằn, dường như Mạnh Kỳ đã là đồ chết."
+    },
+    {
+      "id": 72,
+      "cn": "看着周围客人吓得东奔西跑，四名马匪也冲了过来，孟奇怒极反笑，下意识运转起内力，可却没有感觉到丝毫动静，顿时发现自身的无力。",
+      "vi": "Nhìn khách khứa xung quanh sợ hãi chạy tán loạn, bốn tên cướp ngựa cũng xông tới, Mạnh Kỳ giận cực mà cười, vô thức vận chuyển nội lực, nhưng không cảm thấy chút động tĩnh nào, lập tức nhận ra sự bất lực của bản thân."
+    },
+    {
+      "id": 73,
+      "cn": "但就是这样的状况下，没有了内力的他对四名马匪的招数反而感受更深，看得更明确更透彻。",
+      "vi": "Nhưng ngay trong tình trạng như vậy, không có nội lực, hắn lại cảm nhận sâu sắc hơn về chiêu thức của bốn tên cướp ngựa, nhìn rõ ràng và thấu đáo hơn."
+    },
+    {
+      "id": 74,
+      "cn": "时间仿佛变得缓慢，周围的一切似乎消失，积攒的经验、看过的秘籍、曾经的故事在他脑海里一一闪过，忽然有所明悟！",
+      "vi": "Thời gian dường như chậm lại, mọi thứ xung quanh như biến mất, kinh nghiệm tích lũy, bí kíp từng đọc, những câu chuyện xưa cũ lần lượt lướt qua trong đầu, chợt có sự minh ngộ!"
+    },
+    {
+      "id": 75,
+      "cn": "“去死吧！”四名马匪冲到了孟奇面前，高声喝道。",
+      "vi": "\"Chết đi!\" Bốn tên cướp ngựa xông đến trước mặt Mạnh Kỳ, lớn tiếng quát."
+    },
+    {
+      "id": 76,
+      "cn": "孟奇脸色沉静，长剑点出，后发先至，鬼魅般在四名马匪眼前一划，将他们的眼睛当做暗器！",
+      "vi": "Sắc mặt Mạnh Kỳ trầm tĩnh, trường kiếm điểm ra, hậu phát tiên chí, quỷ mị lướt qua trước mắt bốn tên cướp ngựa, dùng mắt chúng làm ám khí!"
+    },
+    {
+      "id": 77,
+      "cn": "四名马匪的惨叫几乎同时响起，他们扔掉了马刀，捂著双眼痛苦翻滚，一丝丝血液从指缝里流出。",
+      "vi": "Tiếng kêu thảm của bốn tên cướp ngựa gần như đồng loạt vang lên, chúng vứt bỏ mã đao, ôm lấy đôi mắt đau đớn lăn lộn, từng giọt máu rỉ ra từ kẽ ngón tay."
+    },
+    {
+      "id": 78,
+      "cn": "孟奇昂然看着他们，看着远处的尤还多，长剑一指，朗声道：",
+      "vi": "Mạnh Kỳ ngẩng cao đầu nhìn chúng, nhìn xa xa Doãn Hoàn Đa, trường kiếm chỉ về phía trước, lớn tiếng nói:"
+    },
+    {
+      "id": 79,
+      "cn": "“纵使虎落平阳，又岂是尔等野狗能欺？”",
+      "vi": "\"Dẫu hổ rơi bằng dương, há để cho lũ dã cẩu các ngươi khinh miệt sao?\""
+    },
+    {
+      "id": 80,
+      "cn": "PS：求",
+      "vi": "PS: Xin"
+    }
+  ]
+}

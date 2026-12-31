@@ -1,0 +1,25 @@
+{
+  "id": 761,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "11": {
+      "issue": "Cụm 'nén thở dài' không khớp với sắc thái '憋了半天' (nhịn/nén chịu một lúc lâu/ấm ức ngập ngừng mất hồi lâu) trong ngữ cảnh này.",
+      "suggestion": "nén nhịn một lúc lâu rồi cuối cùng cũng gật đầu"
+    },
+    "24": {
+      "issue": "Dịch nhầm từ '视野' (tầm nhìn/tầm quan sát) thành 'thị trường' (market).",
+      "suggestion": "trong “tầm nhìn” của anh"
+    },
+    "40": {
+      "issue": "Cụm 'phiến đá hình thoi' dịch chưa chính xác từ '层叠的方尖碑' (tháp obelisk xếp chồng lên nhau).",
+      "suggestion": "Nữ thần Bão Tố đang say ngủ ở trung tâm của quần đảo cổ xưa ấy… Những ‘đảo’ kia thực chất đều là thi thể của Leviathan, chúng bao quanh mặt biển, cùng nhau tôn vinh Ngài… Trên hòn đảo lớn nhất sừng sững một ngôi đền, hình dáng tựa như những cột đá obelisk chồng chất, được xây từ vô số khối đá khổng lồ màu xanh đen hoặc đen tuyền, trên bề mặt đá còn khắc những ký hiệu bí ẩn, vặn vẹo, dường như là chữ viết, nhưng ta không thể nhận ra…"
+    },
+    "43": {
+      "issue": "Lỗi ngữ pháp 'quá trình cái chết ấy'.",
+      "suggestion": "Ngài nói Ngài đã không thể kiểm soát được bản thân — Ngài nói Ngài đã chết, nhưng vẫn đang cố gắng trì hoãn cái chết đó, và giờ đây, Ngài cần chúng ta hoàn thành một nhiệm vụ."
+    }
+  }
+}

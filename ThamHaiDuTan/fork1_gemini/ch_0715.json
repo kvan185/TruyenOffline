@@ -1,0 +1,21 @@
+{
+  "id": 715,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "11": {
+      "issue": "Dịch cụm từ '随口答道' thành 'đáp cộc lốc' làm sai lệch sắc thái nhẹ nhàng, tùy ý của từ gốc.",
+      "suggestion": "đáp bâng quơ"
+    },
+    "23": {
+      "issue": "Câu dịch 'Nhưng dòng suy nghĩ của anh không tiếp tục được' bị cứng cấu trúc, chưa tự nhiên.",
+      "suggestion": "Nhưng dòng suy nghĩ của anh chợt khựng lại."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '秘境' chưa được dịch.",
+      "suggestion": "lại là một nhà thám hiểm bí cảnh chuyên nghiệp"
+    }
+  }
+}

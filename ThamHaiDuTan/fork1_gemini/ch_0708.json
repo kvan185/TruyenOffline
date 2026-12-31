@@ -1,0 +1,49 @@
+{
+  "id": 708,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 5,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'dai dẳng' không chuẩn xác cho độ dai vật lý của da, và lặp từ 'đặc'.",
+      "suggestion": "Thay 'dai dẳng' thành 'dẻo dai' hoặc 'dai', và sửa 'đặc biệt đặc và chắc' thành 'đặc biệt đặc chắc'."
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'dai dẳng' (v vốn chỉ tính chất trì trệ, kéo dài của sự việc) cho lớp da.",
+      "suggestion": "Đổi 'dai dẳng đó' thành 'lớp da dai chắc đó'."
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Dịch cụm '幽邃深海的气息' thành 'Thâm Hải U Sâu' chưa chuẩn xác với thuật ngữ '幽邃' (U Thúy) đã dùng ở các câu trước.",
+      "suggestion": "khí tức của U Thúy Thâm Hải"
+    },
+    "46": {
+      "issue": "Lỗi tên nhân vật: Bản gốc là 波列金妮 (Polegini), bản dịch đổi thành Boryenina.",
+      "suggestion": "Polegini"
+    },
+    "47": {
+      "issue": "Lỗi tên nhân vật: Bản gốc là 波列金妮 (Polegini), bản dịch đổi thành Boryenina.",
+      "suggestion": "Polegini"
+    },
+    "52": {
+      "issue": "Lỗi tên nhân vật: Bản gốc là 波列金妮 (Polegini), bản dịch đổi thành Boryenina.",
+      "suggestion": "Polegini"
+    },
+    "54": {
+      "issue": "Lỗi tên nhân vật: Bản gốc là 波列金妮 (Polegini), bản dịch đổi thành Boryenina.",
+      "suggestion": "Polegini"
+    }
+  }
+}

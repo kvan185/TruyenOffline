@@ -1,0 +1,41 @@
+{
+  "id": 476,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề chương dịch sai nghĩa từ '下潜' (Hạ ti潜 - lặn xuống, đi xuống nước) thành 'Hạ Thâm'.",
+      "suggestion": "Lặn Xuống"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu dịch",
+      "suggestion": "Và cô hẳn đã biết rõ rủi ro của việc này. Vì cô đã có quyết tâm, tôi sẽ không khuyên thêm."
+    },
+    "41": {
+      "issue": "Cụm 'nên không bị ảnh hưởng' lậm cấu trúc tiếng Trung '应该不受影响'.",
+      "suggestion": "có lẽ không bị ảnh hưởng"
+    },
+    "42": {
+      "issue": "Cụm 'cấu trúc chìm' chưa sát nghĩa với '压舱结构' (cấu trúc dằn/dằn tàu).",
+      "suggestion": "hệ thống dằn"
+    },
+    "44": {
+      "issue": "Cụm 'chẳng cần thiết gì' hơi gượng gạo.",
+      "suggestion": "không cần thiết cho lắm"
+    },
+    "51": {
+      "issue": "Từ 'con hẻm' không phù hợp để chỉ đường hầm/lối dẫn nước trong công trình ngầm.",
+      "suggestion": "đường hầm"
+    },
+    "52": {
+      "issue": "Từ 'con hẻm' không phù hợp trong ngữ cảnh này.",
+      "suggestion": "đường hầm"
+    },
+    "63": {
+      "issue": "Cấu trúc câu dài và rườm rà, lủng củng ở phần trạng ngữ chỉ nguyên nhân/điều kiện.",
+      "suggestion": "Là Frost, Duncan bình thản đáp. Xuyên qua cửa sổ mạn tàu, dưới ánh dương lụi tàn cùng chùm đèn pha công suất lớn của tàu lặn, ánh mắt anh dừng lại trên một “vách đá” rộng lớn, thô ráp và loang lổ đang lặng lẽ sừng sững giữa làn nước — đó là ‘nền móng’ của thành bang."
+    }
+  }
+}

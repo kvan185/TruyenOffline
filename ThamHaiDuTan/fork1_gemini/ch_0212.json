@@ -1,0 +1,57 @@
+{
+  "id": 212,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Từ 'khiếm nhã' dịch chữ '亵渎' (báng bổ/chứơng tai gai mắt) là sai sắc thái ý nghĩa trong ngữ cảnh kinh dị/thần linh.",
+      "suggestion": "Rìa của vầng nhật nguyệt báng bổ ấy..."
+    },
+    "6": {
+      "issue": "Dùng 'tầm mắt ngoại vi' nghe cứng và lậm cấu trúc, tiếng Việt hay dùng 'tầm nhìn ngoại biên' hoặc ' khóe mắt'.; Dịch '大钟楼' thành 'Đại Chuông Lâu' là sai cấu trúc từ ghép Hán-Việt.",
+      "suggestion": "Đến tháp Đại Chuông / Tháp chuông lớn."
+    },
+    "7": {
+      "issue": "Lặp lại lỗi dịch từ '亵渎' thành 'khiếm nhã'.",
+      "suggestion": "...nhỏ xuống từ vầng 'mặt trời' báng bổ tối tăm ấy..."
+    },
+    "13": {
+      "issue": "Thiếu vế liên kết ở cụm 'khi sự thật rằng toàn bộ thành bang đã bị thiêu rụi'.",
+      "suggestion": "...trước thực tế là toàn bộ thành bang đã bị thiêu rụi..."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '大火' chưa dịch.",
+      "suggestion": "...nơi đã bị trận đại hỏa thiêu rụi vào năm 1889."
+    },
+    "31": {
+      "issue": "Dịch chưa chuẩn từ 焦炭 (tiêu thán/than cốc/than cháy dở) thành 'Mảnh than hồng' (nghe như than đang đỏ rực trong khi đoạn trước tả là than đen cháy dở).",
+      "suggestion": "Đổi thành 'Khối than đen' hoặc giữ nguyên 'Khối than tro' như câu 28, 29 cho nhất quán."
+    },
+    "36": {
+      "issue": "Cụm từ 'nhận ra đôi mắt từ nãy' nghe chưa thuận tai và thiếu chính xác so với bản gốc (nhận ra đôi mắt vừa rồi).",
+      "suggestion": "Đổi thành 'Fanna nhận ra ánh mắt vừa rồi...'."
+    },
+    "37": {
+      "issue": "Từ '硬生生' mang sắc thái gượng ép dừng lại, dịch là 'cứng đờ' chưa sát nghĩa.",
+      "suggestion": "Đổi thành 'Fanna cố kìm lại bước chân...' hoặc 'Fanna khựng lại sống sượng...'."
+    },
+    "44": {
+      "issue": "Dịch từ '亵渎日轮' (nhật luân亵渎/mặt trời báng bổ) thành 'vầng nhật thực khiếm nhã' là sai nghĩa hoàn toàn và dùng từ không phù hợp.",
+      "suggestion": "vầng mặt trời báng bổ kia"
+    },
+    "45": {
+      "issue": "Dịch '心悸' (tim đập loạn/hồi hộp đánh trống ngực) thành 'cơn hồi hộp' là nhẹ nghĩa.",
+      "suggestion": "Một cảm giác hồi hộp, đánh trống ngực kỳ dị bỗng dâng lên trong lòng."
+    },
+    "50": {
+      "issue": "Đại từ xưng hô chuyển từ 'con' (ở các đoạn trên khi đối thoại) sang 'ngươi' (ngươi là người có phúc) chưa đồng nhất.",
+      "suggestion": "Nhưng con là người có phúc..."
+    },
+    "51": {
+      "issue": "Thiếu từ tính từ chỉ phương hướng hoặc liên kết trong cụm 'trong cô bùng lên không phải do thúc đẩy của...'.",
+      "suggestion": "sát ý trong cô bùng lên không phải do sự thúc đẩy của..."
+    }
+  }
+}

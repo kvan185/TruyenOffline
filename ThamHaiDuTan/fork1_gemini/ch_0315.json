@@ -1,0 +1,33 @@
+{
+  "id": 315,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Dịch 甬道 thành 'con hẻm' là sai không gian, ở đây là lối đi/hành lang trong công trình ngầm.",
+      "suggestion": "Những cuộn giấy cổ xưa bị cấm tiếp xúc nhưng không thể hủy bỏ... phía sau những cánh cửa đóng kín ấy đều dẫn đến những đường hầm sâu hun hút — nơi cuối đường hầm có thể là phòng phong ấn dị thường, kho chứa mẫu vật nguy hiểm, hoặc những nhà nghiên cứu đang rơi vào cơn điên loạn tạm thời, cùng những cuộn giấy cổ xưa bị cấm tiếp xúc nhưng không thể hủy bỏ."
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Lọt tiếng Anh 'wriggle'",
+      "suggestion": "Tiếng chi thể mềm mại của một loài động vật thân mềm đang ngọ nguậy truyền ra từ bên trong chiếc áo khoác xanh."
+    },
+    "33": {
+      "issue": "Lỗi chính tả tiếng Việt: \"la开\" dịch thành \"lê开\" thay vì kéo ra.",
+      "suggestion": "vội vàng lao đến cửa, kéo phăng cánh cửa mở toang."
+    },
+    "41": {
+      "issue": "Lỗi chính tả 'được một câu' thành 'một câu', hoặc thiếu từ trong cụm '吓了一条' (giật mình thót tim).",
+      "suggestion": "Tirian giật mình thót tim vì chuỗi âm thanh ấy, câu đầu tiên hiện lên trong đầu hắn là —"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '英武' chưa dịch.",
+      "suggestion": "Mái tóc trắng dài buông xõa ngang vai, vết sẹo trên mắt trái, một nữ nhân cao lớn, anh dũng và xinh đẹp."
+    }
+  }
+}

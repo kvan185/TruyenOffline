@@ -1,0 +1,81 @@
+{
+  "id": 76,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 6,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "Tên riêng '崔栩' bị dịch sai thành 'Tồi Hứa' (lặp lại ở các câu 63, 67).",
+      "suggestion": "Thôi Hứa"
+    },
+    "1": {
+      "issue": "Còn sót chữ Hán; Từ '纶巾' (khăn luân) bị để nguyên chữ Hán '纶' trong cụm 'khăn 纶'.",
+      "suggestion": "Đổi thành 'khăn luân' hoặc 'khăn tang'. "
+    },
+    "5": {
+      "issue": "Cụm 'nhi tử' giữ nguyên sắc thái Hán Việt hơi cứng trong văn đối thoại đời thường.",
+      "suggestion": "Có thể đổi thành 'con trai' cho tự nhiên."
+    },
+    "12": {
+      "issue": "Đại từ xưng hô 'Cẩu Lão Quỷ' ở đây đột ngột chuyển sang gọi tên có chữ Cẩu (chó), trong khi đoạn trước và sau gọi là '崔老鬼' (Thôi Lão Quỷ).",
+      "suggestion": "Đổi thành 'Thôi Lão Quỷ'."
+    },
+    "16": {
+      "issue": "Câu '當為錦绣良配' dịch là 'hẳn sẽ là một đôi trai tài gái sắc' nghe không chuẩn nghĩa hoàn cảnh nam nhân với nam nhân (Minh Thành là nam), '良配' ở đây chỉ phối ngẫu/bạn đời tốt.",
+      "suggestion": "Đổi thành 'nếu ngươi không phải cung chủ Tuyết Thần Cung, làm thông gia hẳn cũng rất tốt' hoặc thoát ý phù hợp ngữ cảnh."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Từ 'xa遁' bị lọt chữ Hán '遁'.",
+      "suggestion": "Đổi thành 'độn tẩu' hoặc 'trốn xa'."
+    },
+    "20": {
+      "issue": "Tên riêng Tồi Hủ (崔栩) nếu dịch theo âm Hán Việt thuần túy, nhưng trong văn phong võ hiệp thường được chuyển tự mượt mà hơn. Tuy nhiên, quy tắc cấm sửa tên riêng nên giữ nguyên, nhưng câu cuối 'Tồi Hủ liếc nhìn Mạnh Kỳ một cái' có chữ 'cái' hơi văn nói hiện đại.",
+      "suggestion": "Tồi Hủ liếc nhìn Mạnh Kỳ."
+    },
+    "21": {
+      "issue": "cụm từ 'làm bộ vẻ mặt đại ngộ' lậm cấu trúc Hán (恍然大悟: hửng ngộ/chợt hiểu ra).",
+      "suggestion": "Đoạn Hướng Phi chợt bừng tỉnh: “Thì ra là vậy..."
+    },
+    "27": {
+      "issue": "'ta mất' không chuẩn nghĩa của '我亡' (ta vong / ta chết).",
+      "suggestion": "Dù sao cũng là ngươi chết ta vong, thành thật một chút thì có sao."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '霹雳堂' chưa được dịch (Bích Lịch Đường).",
+      "suggestion": "...định chôn ba trăm viên Thiên Lôi Tử của Bích Lịch Đường ở đây..."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Việt lẫn tiếng Trung 'Đang身处 trong' và từ 'tách ra' không chính xác cho '脱离' (thoát ly/rời khỏi).",
+      "suggestion": "“Đang ở trong vòng chiến, không thể hồi quy, sau khi thoát khỏi, trong vòng nửa canh giờ có thể tùy ý chọn hồi quy.”"
+    },
+    "42": {
+      "issue": "Cụm 'càng thêm lực' lậm cấu trúc Hán, nghe cứng và thiếu tự nhiên trong tiếng Việt.",
+      "suggestion": "càng thêm phần dùng sức"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Dùng tình sâu đậm là văn phong hiện đại/Trung Quốc, kiếm hiệp nên dùng từ thuần Hán Việt hoặc thuần Việt mượt mà hơn.",
+      "suggestion": "ngươi thật là kẻ si tình"
+    },
+    "52": {
+      "issue": "Cụm 'tự tiếu cười' dịch thô từ '自嘲地笑了笑' (cười tự giễu/cười tự chế).",
+      "suggestion": "cười tự giễu"
+    },
+    "66": {
+      "issue": "Câu 'Trường thiên cửu cửu hữu thời tận' dịch âm Hán Việt gượng gạo, nguyên văn ý chỉ 'Trời đất dẫu dài rộng cũng có lúc tận cùng'.",
+      "suggestion": "Trời đất dẫu dài rộng cũng có lúc tận cùng"
+    },
+    "71": {
+      "issue": "Lỗi chính tả '任在', đúng ra phải là 'vẫn còn'.",
+      "suggestion": "vẫn còn"
+    },
+    "73": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '多' trong câu.",
+      "suggestion": "thêm một ống đen"
+    }
+  }
+}

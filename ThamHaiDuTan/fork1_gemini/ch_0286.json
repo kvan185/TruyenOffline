@@ -1,0 +1,53 @@
+{
+  "id": 286,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Trung '虔诚' vào giữa câu tiếng Việt.",
+      "suggestion": "Cô là một tín đồ sùng đạo, chắc hẳn sẽ có nhu cầu về mặt này."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Trung '困惑' vào giữa câu, đồng thời đại từ xưng hô bị nhảy từ 'cô' sang 'bạn'.",
+      "suggestion": "…nỗi bất an và sự bối rối trong lòng cô sẽ bị Biển Vô Tận khuếch đại..."
+    },
+    "24": {
+      "issue": "Dịch nhầm '鱼汤' (canh cá) thành 'bát cá súp'.",
+      "suggestion": "bát súp cá nóng hổi"
+    },
+    "30": {
+      "issue": "Đại từ nhân xưng 'anh' không phù hợp với Fanna (nữ).",
+      "suggestion": "của cô"
+    },
+    "32": {
+      "issue": "Thêm từ 'ngậy' không có trong bản gốc.",
+      "suggestion": "Thơm phết."
+    },
+    "40": {
+      "issue": "Dùng từ 'dữ dội' lặp lại 2 lần rất sát nhau ('cháy dữ dội', 'bùng lên dữ dội').",
+      "suggestion": "Trong tầm mắt của nàng, ngọn lửa cuối cùng cũng bắt đầu rung lên, biên độ rung lắc ngày càng lớn, rồi trong một khoảnh khắc, nó bỗng bùng cháy dữ dội, ngọn lửa vọt cao lên gấp nhiều lần, và một vầng sáng xanh biếc trào dâng giữa ánh lửa."
+    },
+    "42": {
+      "issue": "Cụm 'trở lại bình yên' nghe chưa tự nhiên đối với ngọn lửa/ánh sáng.",
+      "suggestion": "Ngọn lửa đã tĩnh lặng trở lại, tỏa ra ánh xanh mờ ảo, cháy sáng và lặng lẽ trong bóng tối."
+    },
+    "45": {
+      "issue": "Từ 'tắt ngấm' không khớp với nghĩa 'tẻ nhạt/phai nhạt đi' của từ '褪去' (rút đi/mờ dần).",
+      "suggestion": "Trong bóng tối, vô số ngọn nến lập tức phai mờ, cảnh vật trong thánh đường cũng theo đó trở về nguyên trạng."
+    },
+    "47": {
+      "issue": "Dùng 'mềm mại' chính xác hơn 'được tính đàn hồi' trong ngữ cảnh đá hóa sinh vật.",
+      "suggestion": "Bề mặt bức tượng khẽ lung linh ánh sáng, lớp vỏ đá điêu khắc cứng cáp bỗng trở nên co giãn như sinh vật sống, từ dưới lớp voan dày, một luồng khí sắc trắng bệch, hư ảo dần thoát ra."
+    },
+    "52": {
+      "issue": "Từ 'xói mòn' ít hợp văn cảnh tinh thần bằng 'gặm nhấm' hoặc 'đồng hóa'.",
+      "suggestion": "Nhưng nếu tinh thần của cô ấy thực sự gặp vấn đề… chẳng hạn, xuất hiện dấu hiệu bị Á Không Gian gặm nhấm, thì…"
+    },
+    "64": {
+      "issue": "Cụm '第八个三号潜水器' bị dịch thành 'Chiếc tàu lặn số ba thứ八' (lọt tiếng Trung).",
+      "suggestion": "'Tàu lặn số ba - số tám' hoặc 'Tàu lặn số ba (bản số 8)'"
+    }
+  }
+}

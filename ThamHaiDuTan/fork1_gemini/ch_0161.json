@@ -1,0 +1,41 @@
+{
+  "id": 161,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "19": {
+      "issue": "Đại từ xưng hô nhảy ngôi. Duncan lớn tuổi hơn và đang dùng ngôi 'tôi' với bà lão, nhưng câu này VI dịch thành 'Cậu nói...'",
+      "suggestion": "Cô/Bà nói họ vẫn còn sống?!"
+    },
+    "23": {
+      "issue": "Đại từ nhảy ngôi ('tôi' chuyển thành 'cậu')",
+      "suggestion": "‘Cậu’ kể thêm cho tôi nghe một chút về hai anh em họ đi? -> ‘Anh’ kể thêm cho tôi nghe một chút về hai anh em họ đi?"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi và dịch sai tên riêng",
+      "suggestion": "Chỉ là, hiểu biết của cô về Tirian... -> Chỉ là, hiểu biết của bà về Tirian... (Đồng thời đổi Lucrèce thành Lucrecia cho đồng nhất với các câu khác)"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung trong câu",
+      "suggestion": "Duncan cảm thấy tim mình đập thình thịch. Anh当然知道... -> Duncan cảm thấy tim mình đập thình thịch. Anh đương nhiên biết..."
+    },
+    "37": {
+      "issue": "Dịch sai tên riêng",
+      "suggestion": "Vậy... hai anh em Tirian và Lucrèce bây giờ còn liên lạc với nhau không? -> Vậy... hai anh em Tirian và Lucrecia bây giờ còn liên lạc với nhau không?"
+    },
+    "40": {
+      "issue": "Dịch '咂了咂嘴' thành 'nheo môi' là sai nghĩa. 咂嘴 nghĩa là chép miệng (thể hiện sự suy ngẫm, tiếc nuối hoặc thèm thuồng).",
+      "suggestion": "Duncan chép miệng, nhận ra sự quan tâm..."
+    },
+    "42": {
+      "issue": "Lọt từ tiếng Anh 'fidgeting' vào câu tiếng Việt.",
+      "suggestion": "Vừa nói, bà chủ vừa đi đến một cánh cửa thấp ở góc cầu thang, mở cửa ra lục lọi một hồi trong kho chứa đồ bên trong, không biết mất bao lâu mới tìm ra..."
+    },
+    "44": {
+      "issue": "Dùng đại từ 'cô ấy' (để chỉ búp bê) nhưng đoạn cuối lại dùng 'cái còn lại', xưng hô chưa nhất quán cho đồ vật/búp bê có nhân cách hóa.",
+      "suggestion": "\"Một con búp bê,\" bà lão nở nụ cười hiền hậu, cẩn thận mở nắp hộp, \"Nó tên là Nilo — còn nhớ tôi vừa nói không? Nhiều năm trước, Lucrèce và anh trai cô ấy từng mua một con búp bê ở quán tôi, nhưng thực ra đó là một trong hai chị em, con bé mang đi là người chị, tên là 'Luni', còn lại ở đây là 'Nilo'."
+    }
+  }
+}

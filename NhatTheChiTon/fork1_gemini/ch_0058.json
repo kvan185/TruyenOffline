@@ -1,0 +1,33 @@
+{
+  "id": 58,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Dùng từ 'hiền thê hiền phu' không chuẩn xác theo ngữ cảnh (đang nói chuyện với hai vợ chồng người ta, 'hiền伉俪' nghĩa là quý phu thê / vợ chồng anh chị).",
+      "suggestion": "xin anh chị giải thích về Tuyết Thần Cung và 'Thập Nhị Thú'."
+    },
+    "14": {
+      "issue": "Cụm 'lấy chi phối làm hiệu' lậm cấu trúc Hán, không rõ nghĩa.",
+      "suggestion": "lấy tên mười hai con giáp làm hiệu"
+    },
+    "24": {
+      "issue": "Dùng thành ngữ tiếng Việt chưa tự nhiên: 'hủy hoại cây khô kéo củi'.",
+      "suggestion": "như chẻ tre"
+    },
+    "27": {
+      "issue": "Lỗi tên riêng và Hán Việt: 'Côi Hủ' là dịch sai từ '崔栩' (Thôi Hủ), 'Hiềm Ẩn' sai từ '闲隐' (Nhàn Ẩn), 'Xa Uyển Tú' dịch nhầm họ Xa (车).",
+      "suggestion": "Thôi Hủ, ‘Nhàn Ẩn Tiên Sinh’ Đoạn Hướng Phi, ‘Lạc Tuyết Đao’ Xa Uyển Tú"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung chưa dịch: '前往 Thiên Định Thành'.; Dịch sai tên '崔栩' thành 'Côi Hủ'.",
+      "suggestion": "Thôi Hủ"
+    },
+    "34": {
+      "issue": "Lặp từ 'tham lam' trong cùng một câu: 'quá tham lam, bí bảo như thế này nào phải thứ mà chúng ta có thể tham lam'.",
+      "suggestion": "quá đỗi tham lam, bí bảo như thế này nào phải thứ mà chúng ta có thể nhòm ngó?"
+    }
+  }
+}

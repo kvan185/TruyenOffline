@@ -1,0 +1,61 @@
+{
+  "id": 153,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 4,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Lặp cụm từ 'phái Tần Sơn kiếm phái' và lỗi dịch thoát ý.",
+      "suggestion": "Đổi thành 'phái Tần Sơn cử ba đệ tử' hoặc 'Tần Sơn kiếm phái cử ba đệ tử'."
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' chưa được dịch.",
+      "suggestion": "Đổi '旋即 khôi phục' thành 'lập tức khôi phục' hoặc 'nhanh chóng lấy lại tự nhiên'."
+    },
+    "4": {
+      "issue": "Dịch '天外奇石' là 'kỳ thạch ngoài trời' nghe rất thô và cứng.",
+      "suggestion": "Nên dùng 'kỳ thạch ngoài trời' -> 'kỳ thạch ngoài vực sâu' hoặc giữ nguyên 'ngoài trời' nhưng câu văn có thể mượt hơn, tuy nhiên tạm chấp nhận được, đổi 'Hắn trường kiếm một vòng' thành cấu trúc thuần Việt hơn."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Lỗi gõ phìa chữ '长垩老' lọt ký tự lạ, và lặp từ 'phái Tần Sơn kiếm phái'.",
+      "suggestion": "Sửa thành 'ngoài chưởng môn và các trưởng lão, thì chỉ có mấy đệ tử cốt lõi như phái Tần Sơn của bọn họ...' hoặc 'như Tần Sơn kiếm phái nhà mình...'."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Lọt ký tự đặc biệt '－' ở từ 'mục tạ/kỳ quái' và 'tỉnh từ ác mộng'.",
+      "suggestion": "Sửa 'mục tiêu kỳ lạ' hoặc 'mặc kệ kiếm pháp kỳ quái của đối phương', 'tỉnh mộng' hoặc 'tỉnh lại sau cơn ác mộng'."
+    },
+    "18": {
+      "issue": "Cấu trúc 'Hắn trường kiếm một vòng' bị lậm văn phong Trung Quốc.",
+      "suggestion": "Sửa thành 'Hắn lật trường kiếm vẽ thành một vòng...'"
+    },
+    "19": {
+      "issue": "Lỗi gõ sai chính tả 'quang vòng' và dịch từ Hán Việt 'mỹ luân mỹ hoán' giữ nguyên cấu trúc cứng.",
+      "suggestion": "Sửa 'quang vòng' thành 'vầng sáng' hoặc 'vòng sáng', 'mỹ luân mỹ hoán' thành 'đẹp đẽ lộng lẫy' hoặc 'vô cùng hoa lệ'."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Dùng từ 'Đạo hữu' không phù hợp với bối cảnh võ hiệp truyền thống, đây là môn phái giang hồ chứ không phải tu tiên.",
+      "suggestion": "Đào sư đệ"
+    },
+    "44": {
+      "issue": "Dùng từ 'Đạo hữu' chưa chuẩn xác với ngữ cảnh phái võ lâm.",
+      "suggestion": "Đào sư đệ"
+    },
+    "62": {
+      "issue": "Câu 'Bạn hữu chẳng phải người họ Vương Giang Đông sao?' nghe hơi cứng và lậm cấu trúc Hán.",
+      "suggestion": "Đạo hữu chẳng phải là người họ Vương ở Giang Đông đấy chứ?"
+    }
+  }
+}

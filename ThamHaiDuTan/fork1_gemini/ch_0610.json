@@ -1,0 +1,53 @@
+{
+  "id": 610,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Lỗi chính tả: 'Giáo phái Hủy Tiệt' phải là 'Giáo phái Hủy Diệt'.",
+      "suggestion": "Giáo phái Hủy Diệt"
+    },
+    "12": {
+      "issue": "Lỗi chính tả: 'Đầu Dề' phải sửa thành 'Đầu Dê'.",
+      "suggestion": "Đầu Dê"
+    },
+    "20": {
+      "issue": "Cụm 'khu rừng biển' dịch từ '林海' (biển rừng) chưa mượt, nghĩa gốc là đại dương xanh thẳm tràn ngập cây cối/rừng rậm trên hải đồ.",
+      "suggestion": "trên không trung của biển rừng"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'anh' sang 'hắn' (Duncan).",
+      "suggestion": "Duncan bật cười. Anh dĩ nhiên không thể..."
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn' (Duncan).",
+      "suggestion": "Duncan suy nghĩ một lát, từ bỏ ý định đến buồng lái “lái tàu” ngay lúc này, mà ngồi xuống chiếc ghế tựa cao phía sau bàn hải đồ."
+    },
+    "33": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn' (Duncan).",
+      "suggestion": "Anh nhìn Đầu Dê đang im lặng quan sát mình..."
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn' (Duncan).",
+      "suggestion": "Nghe phần đầu lời của Đầu Dê, Duncan chợt hiểu ra, nhưng câu cuối cùng lại khiến anh sững sờ: “Tại sao?”"
+    },
+    "43": {
+      "issue": "Câu dịch bị cứng và lạm dụng cấu trúc sát nguyên văn ('thời gian không xác định', 'mới cuối cùng lên tiếng')",
+      "suggestion": "Một lúc lâu sau, nó mới cất lời —"
+    },
+    "48": {
+      "issue": "Cụm 'về phía phát ra tiếng' bị cụt và gượng gạo",
+      "suggestion": "Fanna lập tức nhìn về hướng phát ra giọng nói."
+    },
+    "50": {
+      "issue": "Lặp từ 'đống' (đống tro tàn, đống tro...) và cấu trúc 'ở đó chỉ còn lại' Hán Việt",
+      "suggestion": "Đống 'lửa trại' đã cháy không biết bao lâu giờ đã tắt lịm, dưới chân người khổng lồ chỉ còn lại tro tàn, vẫn tỏa ra chút hơi ấm cùng vài đốm lửa li ti."
+    }
+  }
+}

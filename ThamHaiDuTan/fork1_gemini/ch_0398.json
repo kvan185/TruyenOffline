@@ -1,0 +1,25 @@
+{
+  "id": 398,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "8": {
+      "issue": "Cụm 'tuyến người' nghe chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "Hành lang cũ, nơi từng xảy ra sự cố với Quạ."
+    },
+    "17": {
+      "issue": "Lỗi viết hoa 'lão quỷ' không thống nhất với các đoạn trên ('Lão Quỷ').",
+      "suggestion": "Giờ đây, con hành lang này đã được dọn dẹp sạch sẽ, hẳn là do Nemo và Lão Quỷ đã làm."
+    },
+    "30": {
+      "issue": "Dùng từ 'một tay... một tay' không khớp với nguyên tác ('一边... 一边...': một mặt... một mặt... hoặc vừa... vừa...).",
+      "suggestion": "Agatha từ từ tiến về phía trước, vừa dùng bói toán tạm thời và linh cảm để xác định hướng đi, vừa cảnh giác quan sát mọi động tĩnh xung quanh."
+    },
+    "36": {
+      "issue": "Dịch '流淌着污水的沟渠' thành 'rãnh nước chảy xiết' là sai nghĩa (流淌 chỉ dòng chảy nhẹ, lững lờ hoặc rỉ ra).",
+      "suggestion": "Còn ở hai bên mặt đất hành lang là những rãnh nước thải đang rỉ chảy, thứ nước đen kịt gây buồn nôn từ các lỗ thông có lưới trên tường rỉ xuống, hòa vào các rãnh nước, phát ra tiếng róc rách."
+    }
+  }
+}

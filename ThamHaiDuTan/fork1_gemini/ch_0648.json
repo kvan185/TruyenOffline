@@ -1,0 +1,29 @@
+{
+  "id": 648,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "18": {
+      "issue": "Đại từ xưng hô không nhất quán (ngài - tôi)",
+      "suggestion": "\"Thế sao?\" Duncan trầm ngâm nói, \"Ý anh là, giờ đây anh vừa là Sasroka, vừa không hoàn toàn là hắn. Nghe có vẻ giống một cá thể hoàn toàn mới được tái tổ hợp từ những mảnh vỡ của cổ thần… Nhưng nếu anh cảm thấy như vậy là tốt, thì cũng chẳng sao.\""
+    },
+    "23": {
+      "issue": "Thiếu từ dịch cho từ 回**着 trong bản gốc (do lỗi mã hóa hiển thị thành dấu sao, nhưng nguyên tác là 回荡着 - vang vọng/vần vũ)",
+      "suggestion": "Trong quá trình một phần ký ức được khôi phục và tái tổ hợp, câu nói này luôn vang vọng trong ý thức của tôi..."
+    },
+    "27": {
+      "issue": "Lỗi lặp từ 'Lửa Lửa' trong cụm 'Lửa Lửa Vĩnh Cửu'",
+      "suggestion": "Một mâu thuẫn tương tự khác là ‘Ngọn Lửa Vĩnh Cửu’ Tarejin, đối tượng được thờ phụng bởi những Người Truyền Lửa."
+    },
+    "29": {
+      "issue": "Lỗi lặp từ 'Lửa Lửa' tương tự câu 27",
+      "suggestion": "…vậy thì ‘Tarejin’ mà những Người Truyền Lửa trên Biển Vô Tận đang thờ phụng hiện tại là ai? ‘Ngọn Lửa Vĩnh Cửu’, một trong Tứ Thần, rốt cuộc là ai?"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Bản dịch dịch nhầm ‘第三次长夜’ (Đêm Dài thứ ba) thành ‘Đêm Dài thứ hai’.",
+      "suggestion": "Đó là Đấng Sáng Tạo của Đêm Dài thứ ba."
+    }
+  }
+}

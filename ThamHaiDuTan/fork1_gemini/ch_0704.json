@@ -1,0 +1,45 @@
+{
+  "id": 704,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "4": {
+      "issue": "Dịch chưa chính xác nghĩa của từ '抠手指头' (cào/bấu/vọc ngón tay) thành 'gãi ngón tay'.",
+      "suggestion": "cô cũng hay bấu ngón tay phải không?"
+    },
+    "10": {
+      "issue": "Lỗi đánh máy trong cụm 'dùng tay mà lại là抓着抱着自己的脑袋' (một tay giữ đầu mình).",
+      "suggestion": "một tay ôm chặt lấy đầu mình"
+    },
+    "15": {
+      "issue": "Dịch thừa thãi và chưa sát cụm '一边嬉皮笑脸地往前凑一边念叨' (vừa cười cợt vừa sán lại gần vừa lẩm bẩm).",
+      "suggestion": "vừa cười cợt sán lại gần vừa lẩm bẩm"
+    },
+    "18": {
+      "issue": "Dịch cụm '两个接头霸王' thành 'hai con búp bê đầu to' là sai nghĩa (接头霸王 là chỉ hai con búp bê vừa đổi đầu cho nhau trong bối cảnh này).",
+      "suggestion": "hai con búp bê mới đổi đầu"
+    },
+    "25": {
+      "issue": "Tên nhân vật không thống nhất (Lucresse và Lucrecia)",
+      "suggestion": "Đổi Lucresse thành Lucrecia cho thống nhất với các câu sau."
+    },
+    "29": {
+      "issue": "Tên nhân vật không thống nhất (Lucresse)",
+      "suggestion": "Đổi Lucresse thành Lucrecia."
+    },
+    "43": {
+      "issue": "“quen thuộc và thân thuộc” lặp từ nghĩa",
+      "suggestion": "“một cảm giác... quen thuộc đã lâu không gặp.”"
+    },
+    "45": {
+      "issue": "Tên nhân vật “Lucrèce” không nhất quán (các câu khác dịch là Lucrecia)",
+      "suggestion": "Lucrecia"
+    },
+    "50": {
+      "issue": "Tên nhân vật “Lucrèce” không nhất quán",
+      "suggestion": "Lucrecia"
+    }
+  }
+}

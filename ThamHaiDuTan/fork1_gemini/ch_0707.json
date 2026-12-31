@@ -1,0 +1,45 @@
+{
+  "id": 707,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "10": {
+      "issue": "圣徒译为Thánh Tử là sai nghĩa gốc (圣徒 là Thánh đồ/Thánh nhân), trong thế giới quan này Thánh đồ chỉ các vị thánh.",
+      "suggestion": "thậm chí là Thánh đồ hay Giáo hoàng đích thân đến cũng không ngoại lệ."
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi: Sandra là nam giới (anh, ông, vị chỉ huy) nhưng bản dịch dùng 'nàng'.",
+      "suggestion": "Một ý nghĩ táo bạo bất chợt lóe lên trong đầu Sandra, khiến anh chìm vào suy tư."
+    },
+    "20": {
+      "issue": "Câu 'bắt đầu rung bần bật' (bần bật thường dùng cho người run do lạnh/sợ) chưa thực sự mượt khi dịch từ '开始抖动的轮廓阴影' (bóng mờ bắt đầu rung chuyển/dao động).",
+      "suggestion": "bắt đầu dao động nhẹ"
+    },
+    "23": {
+      "issue": "Tên 'Đèn Ngọn Lửa' dịch ngược thứ tự và chưa mượt so với ngữ cảnh '火焰灯塔' (Ngọn hải đăng ngọn lửa).",
+      "suggestion": "ngọn hải đăng \"ngọn lửa\""
+    },
+    "26": {
+      "issue": "Lỗi lặp từ 'lòng bàn tay' trong một câu (Khi lòng bàn tay mở ra... đã hiện lên trên lòng bàn tay).",
+      "suggestion": "Khi bàn tay mở ra lần nữa, mấy con mắt mờ ảo không biết từ khi nào đã hiện lên trên lòng bàn tay cô đã biến mất."
+    },
+    "27": {
+      "issue": "Từ 'phi thực' nghe cụt và Hán Việt nặng nề ở cuối câu thoại.",
+      "suggestion": "không còn chân thật nữa..."
+    },
+    "28": {
+      "issue": "Dùng từ 'trí tuệ' cho '心智' ở đây không chính xác bằng 'tâm trí' hoặc 'tâm lý'.",
+      "suggestion": "Hiện tại, tâm trí của mọi người đều chưa bị ảnh hưởng"
+    },
+    "31": {
+      "issue": "Nhân vật '波列金妮' (Polegini) bị dịch nhầm thành 'Polina'.",
+      "suggestion": "Polegini"
+    },
+    "43": {
+      "issue": "Câu gốc có cấu trúc lặp và hơi rườm rà nhưng bản dịch chưa xử lý mượt, cụm 'tại sao lại định cư tại đây' không sát nghĩa bằng 'làm thế nào định cư'.",
+      "suggestion": "...đám tín đồ Diệt Vong đó rốt cuộc đã phát hiện ra cái gọi là ‘thánh địa’ ở đây bằng cách nào, rồi định cư lại nơi này, tôi chẳng thấy gì cả..."
+    }
+  }
+}

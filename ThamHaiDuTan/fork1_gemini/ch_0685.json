@@ -1,0 +1,33 @@
+{
+  "id": 685,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'anh' sang 'hắn' xuyên suốt từ câu 15 đến câu 19.",
+      "suggestion": "Đổi 'Hắn' thành 'anh' để thống nhất ngôi xưng với các đoạn trước (Ted Lyle)."
+    },
+    "17": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Đổi 'hắn' thành 'anh'."
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Đổi 'Hắn' thành 'Anh'."
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Đổi 'hắn' thành 'anh'."
+    },
+    "37": {
+      "issue": "Lỗi chính tả tên riêng: Ted Ryle thay vì Ted Ril",
+      "suggestion": "Ted Ryle"
+    },
+    "41": {
+      "issue": "Tên nhân vật không thống nhất trong bản dịch (Ted Rill ở câu 41, nhưng các câu sau lại đổi thành Ted Ryle).",
+      "suggestion": "Thống nhất lại tên nhân vật là Ted Rill."
+    }
+  }
+}

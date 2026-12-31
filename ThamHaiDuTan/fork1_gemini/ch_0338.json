@@ -1,0 +1,65 @@
+{
+  "id": 338,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "20": {
+      "issue": "Dịch '说如 chuyện thường' không tự nhiên trong tiếng Việt.",
+      "suggestion": "Duncan thản nhiên nói"
+    },
+    "26": {
+      "issue": "Dịch '做一点小小的贡献' thành 'Làm một đóng góp nhỏ bé' hơi cứng, thiếu mượt.",
+      "suggestion": "Đóng góp một chút sức lực nhỏ bé cho an ninh thành bang"
+    },
+    "27": {
+      "issue": "Dịch '我胆子很大的' thành 'Con gan con to lắm' nghe hơi tục và không hợp ngữ cảnh giao tiếp của trẻ em với người lạ.",
+      "suggestion": "Cháu gan lắm ạ"
+    },
+    "28": {
+      "issue": "Dịch '她的胆子也很大' tương tự câu trên.",
+      "suggestion": "con bé đó cũng gan lắm"
+    },
+    "31": {
+      "issue": "Dùng từ 'lão quản ngục' không phù hợp với bối cảnh nghĩa trang/người giữ cổng ('守门人', '老看守').",
+      "suggestion": "Lão gác cổng"
+    },
+    "35": {
+      "issue": "Dùng 'lão quản ngục' không chuẩn xác theo nguyên tác ('老看守').",
+      "suggestion": "lão gác cổng"
+    },
+    "36": {
+      "issue": "Dịch '随意问了一句' thành 'hỏi một câu tùy tiện' nghe không mượt.",
+      "suggestion": "hắn chỉ tiện miệng hỏi một câu"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '显得有些 căng thẳng' chưa được dịch sang tiếng Việt.",
+      "suggestion": "Anne có vẻ hơi căng thẳng"
+    },
+    "43": {
+      "issue": "Lỗi chính tả 'Lửa Lửa' trong tên phố",
+      "suggestion": "phố Lò Sưởi"
+    },
+    "45": {
+      "issue": "Đại từ xưng hô chuyển từ 'con' sang 'cô'",
+      "suggestion": "Ông ấy nhờ tôi chăm sóc con và mẹ con."
+    },
+    "47": {
+      "issue": "Dịch nhầm '老看守' (lão quản ngục / ông gác mộ) thành 'Người gác mộ già bên cạnh'",
+      "suggestion": "Lão quản ngục bên cạnh cũng vậy."
+    },
+    "54": {
+      "issue": "Dịch sai nghĩa '一点还未融化的雪花掉落下来' (một bông tuyết chưa tan rơi xuống)",
+      "suggestion": "trên chiếc mũ len dày cộp, một ít hoa tuyết chưa kịp tan liền rơi xuống, hòa lẫn vào lớp tuyết đọng."
+    },
+    "58": {
+      "issue": "Dịch nhầm '墓园看守' (người gác ngục / quản ngục) thành 'người gác mộ'",
+      "suggestion": "Nhưng người quản ngục bên cạnh cô bé bỗng sực tỉnh."
+    },
+    "59": {
+      "issue": "Dịch nhầm '老人' (lão quản ngục) thành 'Người già'",
+      "suggestion": "Lão đột ngột đặt tay lên vai Annie..."
+    }
+  }
+}

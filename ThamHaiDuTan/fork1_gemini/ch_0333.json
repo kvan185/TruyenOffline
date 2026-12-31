@@ -1,0 +1,29 @@
+{
+  "id": 333,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "12": {
+      "issue": "Dùng từ 'dị giáo thần quan' chưa mượt và thứ tự tính từ lộn xộn.",
+      "suggestion": "Thân hình dị dạng và biến dị của tên thần quan dị giáo run rẩy dữ dội..."
+    },
+    "23": {
+      "issue": "Cụm 'và nhanh chóng' dịch thừa và sai nghĩa từ '迅猛' (dữ dội/mãnh liệt) bổ nghĩa cho cơn đau.",
+      "suggestion": "co rúm lại trong cơn đau đớn dữ dội."
+    },
+    "25": {
+      "issue": "Lỗi lặp từ và diễn đạt 'dù để sống sót cũng sẽ không khai nửa chữ' (chữ 'sống sót' dịch sai từ '活口' - nhân chứng sống).",
+      "suggestion": "Ta biết loại người như các ngươi, dù có giữ lại nhân chứng sống đi nữa cũng tuyệt đối không khai nửa chữ"
+    },
+    "37": {
+      "issue": "Dịch sai từ '拽' (kéo) thành 'giật mình'.",
+      "suggestion": "Hắn đột nhiên cảm thấy như có thứ gì đó kéo mình một cái"
+    },
+    "50": {
+      "issue": "Nghĩa của '后知后觉' bị dịch sai thành 'chợt bừng tỉnh', làm lệch sắc thái 'sau đó một lúc mới nhận ra' của nguyên tác.",
+      "suggestion": "Nhưng rồi một lúc sau cô mới muộn màng nhận ra — tên giáo đồ vừa rồi dường như muốn giết mình."
+    }
+  }
+}

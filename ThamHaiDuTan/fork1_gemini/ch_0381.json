@@ -1,0 +1,41 @@
+{
+  "id": 381,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "10": {
+      "issue": "Cụm 'Tiếng cò súng mở khóa' diễn đạt không tự nhiên bằng tiếng Việt.",
+      "suggestion": "Tiếng mở chốt an toàn của súng"
+    },
+    "11": {
+      "issue": "Cụm 'tư thế nửa quỳ' nhưng bản gốc là '半蹲姿态' (tư thế nửa ngồi xổm/bán khuỵu).",
+      "suggestion": "ở tư thế nửa ngồi xổm"
+    },
+    "28": {
+      "issue": "Dùng từ 'đảo Dao' làm mất tên riêng gốc hoặc dịch sai từ 匕首岛 (Đảo Chủy Thủ / Đảo Dao Găm).",
+      "suggestion": "cuốn phăng cả hòn đảo Chủy Thủ"
+    },
+    "30": {
+      "issue": "Dùng ngoặc kép cong ( “ ” ) thay vì ngoặc kép thẳng theo chuẩn bản dịch.",
+      "suggestion": "\"Lùi khỏi tòa nhà ngay!\"... \"Có thuốc nổ!\""
+    },
+    "33": {
+      "issue": "Dùng ngoặc kép cong ( “ ” ) thay vì ngoặc kép thẳng.",
+      "suggestion": "\"Dừng lại!\"... \"Dừng lại!\""
+    },
+    "39": {
+      "issue": "Dùng ngoặc kép cong ( “ ” ) thay vì ngoặc kép thẳng.",
+      "suggestion": "\"Đó là dư âm,\"... \"Vừa rồi có lẽ chỉ là...\""
+    },
+    "45": {
+      "issue": "Dịch cụm '从建筑物的破坏痕迹来看……它显然是被一场由内而外的大爆炸完全摧毁' thành 'từ những vết nứt nẻ, đổ nát còn sót lại... rõ ràng nó đã bị hủy diệt hoàn toàn' là bị thừa ý và lệch sắc thái so với nguyên văn (chỉ dấu vết tàn phá/hủy hoại nói chung).",
+      "suggestion": "và từ những dấu vết tàn phá trên tòa nhà... rõ ràng nó đã bị hủy diệt hoàn toàn bởi một vụ nổ lớn từ trong ra ngoài."
+    },
+    "48": {
+      "issue": "Câu 'Chúng ta nên tò mò về thảm kịch khủng khiếp nào đã xảy ra ở đây' nghe lậm văn phong dịch thuật (tiếng Anh/Trung).",
+      "suggestion": "Lẽ ra chúng ta phải tò mò xem chuyện khủng khiếp gì đã xảy ra ở đây, khiến một cơ sở như thế này..."
+    }
+  }
+}

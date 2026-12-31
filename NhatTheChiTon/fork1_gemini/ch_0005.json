@@ -1,0 +1,81 @@
+{
+  "id": 5,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 7,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch bị lộn xộn trật tự từ và lạm dụng từ Hán Việt ở vế đầu ('Tư luan phiền não tan biến').",
+      "suggestion": "Phiền não tan biến, tâm tĩnh thần định, không vội vàng lo âu, Mạnh Kỳ dần cảm nhận được chân khí hóa sinh..."
+    },
+    "9": {
+      "issue": "Từ 'chiếm bá' là từ Hán Việt gượng gạo, không thuần thục trong ngữ cảnh tiếng Việt.",
+      "suggestion": "đủ để 'xưng bá' Giảng Kinh Đường rồi!"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '等' chưa dịch thành tiếng Việt trong cụm '真慧等人'.",
+      "suggestion": "Mạnh Kỳ và Chân Tuệ cùng những người khác được sắp xếp đi quét dọn khắp nơi trong chùa..."
+    },
+    "20": {
+      "issue": "Dịch thiếu từ '得到' và '第三式' của vế sau, câu văn bị lủng củng và sai vị trí từ.",
+      "suggestion": "Thấy ánh mắt mở to đầy kinh ngạc của bọn họ, Huyền Tâm gật đầu hài lòng, nói: \"Huyết Đao Đầu Đà vốn là kẻ tu hành lạc lối, nhưng lại có được kỳ ngộ ngàn năm có một, đoạt được chiêu thứ năm của Như Lai Thần Chưởng, từ đó ngộ ra hai môn căn bản đại pháp, khai sáng một mạch Kim Cang Tự. Vì thế, bọn họ luôn tham lam chiêu thứ ba của Như Lai Thần Chưởng mà Thiếu Lâm chúng ta bí truyền...\""
+    },
+    "23": {
+      "issue": "Đại từ xưng hô bị lệch ngôi. Nguyên tác Huyền Tâm nói với tiểu bối là '师侄' (sư điệp/sư điểu - thường dịch là sư điệt), bản dịch lại dịch thành 'Sư thúc này, ngươi...' khiến Huyền Tâm tự nhận mình là sư thúc mà lại gọi người khác là sư thúc.",
+      "suggestion": "Lời chưa dứt, thần sắc hắn trầm xuống: \"Sư điệt này, ngươi đến Tạp Dịch Viện của ta làm gì?\""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '满面笑容' vào bản dịch.",
+      "suggestion": "Được Chân Vĩnh tâng bốc một câu, Huyền Tâm dường như lại bay bổng, mặt mày hớn hở nói: \"Không sao, không sao, ngồi xuống nghe giảng là được...\""
+    },
+    "30": {
+      "issue": "Dịch sai lệch độ tuổi so với nguyên tác ('十四五岁' là mười bốn mười lăm tuổi, bản dịch ghi mười lăm mười sáu).",
+      "suggestion": "\"Không có.\" Mạnh Kỳ lắc đầu, cảm thấy tiểu sa di Chân Vĩnh này ăn nói cũng chín chắn hơn tuổi, mới mười bốn mười lăm tuổi mà nói năng như một thư sinh trưởng thành."
+    },
+    "36": {
+      "issue": "Cụm từ 'mày mày mắt mắt' là lỗi dịch thô từ '眉飞色舞' (mày bay sắc múa / hớn hở rạng rỡ).",
+      "suggestion": "Lời kể của hắn khiến các tạp dịch tăng hớn hở rạng rỡ, tâm tư bay bổng, nhưng nghe một lúc, mọi người lại có chút uất ức..."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '耿耿' chưa dịch.",
+      "suggestion": "Hắn vẫn còn canh cánh trong lòng về sự kinh hãi vừa rồi."
+    },
+    "44": {
+      "issue": "Thiếu Lâm Tự dùng hòa thượng/tăng nhân, không dùng 'cà sa' làm thường phục hàng ngày (vẫn mặc tăng bào/tiểu hòa thượng).",
+      "suggestion": "Huyền Khổ mặt vuông tai lớn, vẫn khoác trên mình bộ tăng bào màu vàng, nhưng tay phải giờ thêm một chuỗi Phật châu màu nâu đỏ."
+    },
+    "45": {
+      "issue": "Dùng 'Tỳ kheo' không phù hợp với tăng chúng cấp thấp trong Tàng kinh các/Giới luật viện lúc mới gia nhập, và chữ Hán lọt vào bản dịch.",
+      "suggestion": "Thứ này giống hệt với thứ Mạnh Kỳ đã thấy trên tay các tăng nhân Giới Luật Viện vào ban ngày, chỉ là một bên màu vàng sẫm, một bên màu nâu đỏ."
+    },
+    "46": {
+      "issue": "Lại dùng 'Tỳ kheo' chưa chuẩn cấp bậc tu hành trong bối cảnh tiểu sa di mới xuất gia.",
+      "suggestion": "“Huyền Tâm sư huynh, ta đã không còn ở Tạp Vật Viện, hiện tại là chấp sự tăng của Giới Luật Viện.” Huyền Khổ nghiêm túc nói."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '足足' chưa dịch.",
+      "suggestion": "Thở ra hít vào chân khí, điền vào huyệt khiếu, ròng rã một tiếng rưỡi sau, Mạnh Kỳ mới mở mắt lần nữa..."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị lẫn chữ Hán '真慧'.",
+      "suggestion": "Do vừa hoàn thành công phu “Định trung tu thân”, Mạnh Kỳ lúc này thần thái sảng khoái, tạm thời không thể ngủ, nghiêng đầu nhìn sang, vừa hay thấy Chân Tuệ đang nhìn về phía mình, dường như cũng vừa kết thúc tu luyện."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "67": {
+      "issue": "Dịch sai thuật ngữ '百日筑基' thành 'Bách nhật kiến cơ'. Trong tu luyện võ hiệp, '筑基' là Trúc Cơ, không phải Kiến Cơ.",
+      "suggestion": "Còn “Bách nhật trúc cơ” thì do thời gian không đủ, chỉ hoàn thành được một nửa."
+    },
+    "74": {
+      "issue": "Thiếu dấu phẩy giữa các bộ võ học cho đúng ngữ pháp tiếng Việt, và '摩柯' trong Phật giáo/võ hiệp Kim Dung thường dịch là Ma Ha.",
+      "suggestion": "“Không biết Như Lai Thần Chưởng, Dịch Cân Kinh, Ma Ha Phục Ma Quyền, Đại Mộng Chân Kinh có nằm trong Tàng Kinh Các không…” Mạnh Kỳ thần du thiên ngoại, thầm nghĩ."
+    }
+  }
+}

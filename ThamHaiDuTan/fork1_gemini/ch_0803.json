@@ -1,0 +1,41 @@
+{
+  "id": 803,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '显得' trong câu 'gương mặt bà显得有些模糊'",
+      "suggestion": "gương mặt bà có vẻ hơi mơ hồ"
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi từ 'bà' sang 'cô' (阿加莎 là nhân vật lớn tuổi/người máy quản gia, xưng hô trước đó là bà)",
+      "suggestion": "Nói đến đây, bà dừng lại một nhịp"
+    },
+    "20": {
+      "issue": "Thiếu sót cụm từ khi dịch: '沿著世界盡頭的' (dọc theo tận cùng thế giới) trong tiếng Trung có dấu ngoặc kép là '巡礼', dịch thiếu.",
+      "suggestion": "cuộc ‘hành hương’ dọc theo tận cùng thế giới này"
+    },
+    "23": {
+      "issue": "Câu dịch 'Frost' thiếu dấu ngoặc kép như bản gốc.",
+      "suggestion": "có còn nhớ ‘Frost’"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc 'Duncan坦然 đón nhận...' do lỗi copy-paste.",
+      "suggestion": "Duncan坦然 đón nhận ánh mắt... -> Duncan thản nhiên đón nhận ánh mắt..."
+    },
+    "46": {
+      "issue": "Đại từ nhảy ngôi giữa các câu (hắn -> anh). Ở câu 41, 42, 43 dùng 'hắn', câu 46 đổi thành 'anh'.",
+      "suggestion": "Duncan sững người, bản năng tìm kiếm nguồn âm thanh, nhưng chỉ một giây sau, hắn nhận ra xung quanh mình chẳng có lấy một ô cửa sổ — tiếng gõ kính vẫn tiếp diễn không ngừng, nhưng dường như nó đang vang lên trực tiếp trong đầu hắn."
+    },
+    "48": {
+      "issue": "Đại từ nhảy ngôi ('anh').",
+      "suggestion": "Âm thanh ấy phát ra từ chính \"nhận thức\" của hắn!"
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi ('anh'). Tên riêng Cửa Người Mất Tích lệch với quy chuẩn Tàu Mất Tích (失乡).",
+      "suggestion": "Hắn ngẩng phắt đầu lên, nhìn thấy phía trước không xa là cánh \"Cửa Mất Tích\" đang lặng lẽ sừng sững..."
+    }
+  }
+}

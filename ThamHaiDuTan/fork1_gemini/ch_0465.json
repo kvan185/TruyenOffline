@@ -1,0 +1,37 @@
+{
+  "id": 465,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 5,
+  "flagged_count": 7,
+  "flagged": {
+    "18": {
+      "issue": "Dịch sai thành ngữ 'lực bất tòng tâm' trong ngữ cảnh pháp lý/bảo hiểm (不可抗力 = bất khả kháng).",
+      "suggestion": "Trường hợp này không bồi thường, thuộc phạm trù ‘bất khả kháng’."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt cụm tiếng Trung '享有权利' chưa được dịch thành tiếng Việt.",
+      "suggestion": "Thay '享有 quyền lưu thông không giới hạn' thành 'hưởng quyền lưu thông không giới hạn'."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt 'Thánh徒' (kết hợp nửa Hán nửa Việt) cho từ '圣徒'.",
+      "suggestion": "Thánh đồ"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt 'Thánh徒' (kết hợp nửa Hán nửa Việt) cho từ '圣徒'.",
+      "suggestion": "Thánh đồ"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Từ 'ký phát thông hành' ở cuối câu chưa trọn nghĩa hoặc hơi cứng.",
+      "suggestion": "cấp giấy thông hành"
+    }
+  }
+}

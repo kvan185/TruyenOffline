@@ -1,0 +1,21 @@
+{
+  "id": 594,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 37,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "1": {
+      "issue": "Dính từ convert: 'da đầu tê dại'; Lọt từ tiếng Anh 'wriggling' vào văn bản tiếng Việt.",
+      "suggestion": "quằn quại"
+    },
+    "10": {
+      "issue": "Lọt từ tiếng Anh 'wriggling' vào văn bản tiếng Việt.",
+      "suggestion": "quằn quại"
+    },
+    "30": {
+      "issue": "Còn sót dấu '**'; Thiếu sót từ gốc trong bản dịch tiếng Việt có ký hiệu thô '**' chưa được xử lý",
+      "suggestion": "Con quái vật rú lên, co giật, trong ngọn lửa linh thể, nó co rúm dữ dội, cuộn tròn thành một khối vật chất đen kịt, dị dạng."
+    }
+  }
+}

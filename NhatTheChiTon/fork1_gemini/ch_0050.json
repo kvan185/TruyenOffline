@@ -1,0 +1,61 @@
+{
+  "id": 50,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "16": {
+      "issue": "Từ '跳脱浮躁' dịch là 'nhảy nhót, phàm tục' chưa sát nghĩa, '跳脱' là tinh nghịch, hoạt bát hoặc bốc đồng, '浮躁' là nóng vội, phù táo.",
+      "suggestion": "không giống như vẻ ngoài tinh nghịch, nóng vội."
+    },
+    "17": {
+      "issue": "Cụm '苦中作乐' dịch 'khổ trong vui' nghe ngược cấu trúc tiếng Việt, nên dịch là 'tìm vui trong khổ đau' hoặc 'khổ trung tác lạc'.",
+      "suggestion": "Có lúc ta chỉ tìm vui trong khổ đau để thư giãn tâm tình, thực ra trong lòng đều hiểu rõ..."
+    },
+    "19": {
+      "issue": "Tên nhân vật bị gõ nhầm thành 'Mạnh 秋 (Thu)' thay vì Mạnh Kỳ.",
+      "suggestion": "Cảm giác mát mẻ ập đến, đầu óc Mạnh Kỳ bỗng trở nên tỉnh táo, lập tức cảm thấy mình lại sống lại!"
+    },
+    "21": {
+      "issue": "Dịch sai cụm từ '一年半载' (một năm nửa năm / một năm rưỡi) thành 'một năm sáu tháng'.",
+      "suggestion": "Nếu có một năm rưỡi"
+    },
+    "24": {
+      "issue": "Lỗi trật tự từ 'nước vại' (lậm cấu trúc Trung Việt), đúng ra phải là 'vại nước'.",
+      "suggestion": "đi thẳng đến vại nước"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '竟有几分禅意' trong câu dịch.",
+      "suggestion": "thực sự có vài phần thiền ý."
+    },
+    "28": {
+      "issue": "Lỗi chính tả chữ '恐怖' (e rằng/sợ rằng) bị dịch sai hoặc để nhầm thành 'khủng bố' (e rằng).",
+      "suggestion": "e rằng ngay cả tiểu viện riêng cũng không có."
+    },
+    "32": {
+      "issue": "Lỗi chính tả từ '相得映彰', đúng trong tiếng Trung phải là '相得益彰' (tương đắc ích chương).",
+      "suggestion": "Điều này bổ trợ hoàn hảo cho “Thần Hành Bách Biến” của Mạnh Kỳ"
+    },
+    "47": {
+      "issue": "Từ '关心地' trong tiếng Trung diễn tả sự quan tâm, hỏi han chứ không phải lo lắng.",
+      "suggestion": "Đổi 'lo lắng hỏi' thành 'ân cần hỏi'."
+    },
+    "61": {
+      "issue": "Dịch '第三关心法' thành 'công pháp thứ ba' chưa sát nghĩa 'tâm pháp quan thứ ba' (hoặc cửa ải thứ ba).",
+      "suggestion": "tâm pháp của quan thứ ba"
+    },
+    "64": {
+      "issue": "Dịch '报复心最重' là 'lòng thù hận nặng nhất' chưa chính xác bằng 'tính thù dai nhất' hoặc 'tâm địa thù hận nặng nhất'.",
+      "suggestion": "chẳng biết con rùa chết tiệt này có tính thù dai nhất sao"
+    },
+    "69": {
+      "issue": "Thiếu động từ trong cụm '压根儿没有孟奇在修炼的自觉'.",
+      "suggestion": "hoàn toàn không màng đến việc Mạnh Kỳ đang tu luyện"
+    },
+    "71": {
+      "issue": "Lạm dụng từ Hán Việt 'lợi ích'.",
+      "suggestion": "chi bằng thả ta ra, ta sẽ cho ngươi những thứ tốt đẹp..."
+    }
+  }
+}

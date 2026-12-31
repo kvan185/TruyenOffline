@@ -1,0 +1,21 @@
+{
+  "id": 197,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "10": {
+      "issue": "Đại từ nhảy ngôi ('cô' và 'tôi' bị lẫn lộn giữa hai nhân vật do dịch nhầm chủ ngữ phản kháng).",
+      "suggestion": "nhưng những động tác né tránh và phản kháng của cô trước sự nhiệt tình thái quá của Nina lại tỏ ra hoàn toàn vô lực."
+    },
+    "15": {
+      "issue": "Dịch chưa chuẩn tên thế lực hoặc không đồng bộ (Quỷ U Sâu vs 幽邃恶魔 dịch ở các câu khác là quỷ u minh).",
+      "suggestion": "những kẻ cộng sinh với quỷ u minh đều là những kẻ điên cuồng của Giáo phái Hủy Diệt."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lọt cụm chữ Hán '眉眼' trong câu dịch.",
+      "suggestion": "Dù vậy, e rằng vẫn có thể nhìn ra những điểm đáng ngờ trên gương mặt cô gái tóc vàng này qua từng đường nét chân mày và ánh mắt"
+    }
+  }
+}

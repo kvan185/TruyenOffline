@@ -1,0 +1,77 @@
+{
+  "id": 88,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 6,
+  "flagged_count": 17,
+  "flagged": {
+    "3": {
+      "issue": "Dịch sai từ '索命' (thòi mệnh/đòi mạng) thành 'Xó Mệnh', và dịch sai '拍' (vỗ/phách trong thế võ) thành 'Bại'.",
+      "suggestion": "Đây chính là 'Ác Quỷ Đòi Mạng' trong 'Oan Hồn Thập Bát Phách' do Lão Nhân Khóc vận dụng bằng thần công Cuồng Sa!"
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '满地 vàng úa thê lương' (满地凄黄).",
+      "suggestion": "Dưới chân núi, vùng xanh tươi mơn mởn nhanh chóng héo úa giữa mưa cát đá bay, mặt đất vàng úa thê lương, dường như nước đã bị hút cạn..."
+    },
+    "8": {
+      "issue": "Dịch '啪啪啪' (phạch phạch / bộp bộp) thành 'đanh đanh' nghe không tự nhiên.",
+      "suggestion": "Phong sa đập vào bên ngoài 'Hán Hải Thứ Nhất Gia', phát ra tiếng bộp bộp liên hồi..."
+    },
+    "10": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Dịch '戈壁' (gọi chung là sa mạc Gobi hoặc sa mạc গোبی) nhưng để nguyên 'Gobi' kết hợp với từ Hán Việt nghe cấn, nên dịch thoát là 'sa mạc Gobi' hoặc 'hoang mạc Gobi'.",
+      "suggestion": "Họ là mã tặc ở hoang mạc Gobi, thần phục 'Hán Hải Tà Dao' Tắc La Cư..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung '念 châu' và dịch lặp từ 'xâu chuỗi chuỗi'.",
+      "suggestion": "Đỉnh núi nhỏ, Huyền Bi khẽ lần tràng hạt ám kim, thấp giọng tụng kinh..."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '叮咚' và 'hắc sắc', cấu trúc vế câu chưa mượt.",
+      "suggestion": "Phong sa ngưng đọng, chân núi cũng văng vẳng tiếng kinh Phật. Từng cụm cỏ khô héo dần đơm màu xanh, tiếng suối ngầm róc rách, da thịt bò cừu của mục dân căng đầy trở lại, những phách hồn đen ngòm bay về nhập thể, sinh khí dạt dào."
+    },
+    "35": {
+      "issue": "Dịch chưa thoát ý '流沙集上' (Lưu Sa Tập).",
+      "suggestion": "Đại địa khô nứt trở lại vững chãi như xưa, người qua đường thất thần ở Lưu Sa Tập lần lượt thoát khỏi “địa ngục”, vừa ngẩn ngơ vừa sợ hãi."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'vân霄' và dịch cứng 'chích phá thân hồn'.",
+      "suggestion": "Khóc Lão Nhân một chiêu bị phá, ngẩng đầu dài啸, thanh âm xuyên mây thủng trời, chấn phá thân hồn, tựa như quỷ vương bị trấn áp nơi sâu thẳm địa ngục giáng thế."
+    },
+    "42": {
+      "issue": "Từ 'Thập Bát Bại' trong tên võ công chưa chuẩn nghĩa chữ '拍' (Phách là đánh/vỗ).",
+      "suggestion": "Rồi, hắn một chưởng lật trời, từ trên đầu giáng xuống, chính là \"Oan Hồn Thập Bát Phách\" chi \"Quỷ Môn Quan Khai\"!"
+    },
+    "45": {
+      "issue": "Cụm từ 'tranh sặc' là dịch thô từ chữ '竞艳' (đua sắc/cạnh diễm).",
+      "suggestion": "Mạnh Kỳ quay đầu nhìn lại, chỉ thấy xung quanh tiểu sơn bị sa thạch mênh mông bao bọc, hắc khí cùng phật quang đua sắc, liên tục giao thoa, tựa hồ nhất thời khó phân thắng bại."
+    },
+    "51": {
+      "issue": "Cụm 'hắc sắc áo choàng kiểu Sa Khách, bạch phát sương sương' chưa mượt mà, văn phong võ hiệp.",
+      "suggestion": "Hắn mặc áo choàng đen kiểu người xứ cát, tóc trắng phau nhưng dung mạo trẻ trung, tựa như nam tử hai ba mươi tuổi, hai bên đối lập càng khiến người ta sinh lòng kinh sợ."
+    },
+    "54": {
+      "issue": "Lỗi dịch từ '九窍齐开' và 'đồ đệ của đồ đệ' (Đồ tôn là cháu đời đệ tử/cháu sư môn).",
+      "suggestion": "An Quốc Tà, \"Bạch Đầu Thác Cưu\", đồ tôn của Khóc Lão Nhân, cao thủ Cửu Khiếu Tề Khai, đứng thứ ba mươi sáu trên Nhân Bảng, mạnh hơn mình không biết bao nhiêu!"
+    },
+    "55": {
+      "issue": "Từ 'tổ tổ' lặp vô lý trong 'bị tổ tổ trách phạt'.",
+      "suggestion": "An Quốc Tà khuôn mặt gầy gò, góc cạnh nhô ra, lại có vài phần mỹ cảm dị vực, khóe miệng hắn mang theo một nụ cười tà khí, trêu chọc nói: \"Vận khí của ta đúng là không tệ, trực tiếp đụng phải một tên, lần này không sợ bị lão tổ trách phạt nữa.\""
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'khóa' thành 'khổ' trong 'hô hấp khổ nạn'.",
+      "suggestion": "Nói đoạn, hắn lao tới như chim ưng, song chưởng đẩy ra, chưởng phong thiêu đốt, khiến Mạnh Kỳ gần như chìm sâu trong sa mạc, hô hấp khó khăn, da thịt khô khốc, thân thể mất nước, lực lượng cạn kiệt."
+    },
+    "58": {
+      "issue": "Tên chiêu thức chưa đồng bộ với câu 42.",
+      "suggestion": "Hắn tuy chưa học được \"Oan Hồn Thập Bát Phách\", nhưng Cuồng Sa Thần Công đã sớm đăng đường nhập thất!"
+    }
+  }
+}

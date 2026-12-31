@@ -1,0 +1,65 @@
+{
+  "id": 39,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 6,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Dịch chưa mượt tên gọi 'Trưởng Thượng Càn Khôn'",
+      "suggestion": "Đổi thành 'Chưởng Thượng Càn Khôn'"
+    },
+    "7": {
+      "issue": "Dùng từ 'bạch dương' không chính xác cho ngọc trắng (羊脂白玉)",
+      "suggestion": "Đổi thành 'bạch dương chi' hoặc 'dương chi bạch ngọc'"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '摆'",
+      "suggestion": "Đổi thành 'bày'"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Xưng hô 'Sư huynh Tề' ngược thứ tự thông thường trong văn hiệp",
+      "suggestion": "Đổi thành 'Tề sư huynh'"
+    },
+    "20": {
+      "issue": "Cụm 'rồi chi tiết giảistract' hoặc 'chi tiết giải thích' chưa tự nhiên bằng 'rồi tỉ mỉ giải thích' hoặc 'rồi cặn kẽ giải thích'.",
+      "suggestion": "rồi cặn kẽ giải thích về Tử Mẫu Ly Hồn Tiêu."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm '既然' chưa dịch trong 'nhưng既然 Trương Viễn Sơn nhắc đến'.",
+      "suggestion": "nhưng đã được Trương Viễn Sơn nhắc đến, hắn cũng chẳng khách sáo, đổ ra một viên đan dược, nuốt xuống."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '连城' trong câu.",
+      "suggestion": "nhưng thứ này vẫn vô giá, đại loại là sau khi trở về, đổi ngân châm tương ứng từ Lục Đạo Luân Hồi Chi Chủ để bổ sung là được."
+    },
+    "43": {
+      "issue": "Thiếu cụm từ 'nhìn áo ngực bên trái' trong bản dịch, từ 'lộ ra' bị thêm thắt so với gốc 'có một dấu tay rõ ràng'.",
+      "suggestion": "“Hiểu ra mình không thể trốn thoát rồi sao?” Ngực trái áo của Đa Nhĩ Xát rách nát, có một dấu tay rõ ràng, tựa như đúc bằng vàng ròng."
+    },
+    "54": {
+      "issue": "Từ 'phản phách' dùng chưa mượt, Hán Việt thuần túy trong văn cảnh này nên dùng 'phản phệ'.",
+      "suggestion": "Tề Chính Ngôn chủ yếu là bị phản phệ, vẫn giữ được thể lực cơ bản, mặt ửng hồng ngắt quãng điều tức rồi hỏi thẳng: “Trốn đi đâu?”"
+    },
+    "57": {
+      "issue": "Cụm 'sẽ sớm bị thất thủ' lậm cấu trúc Hán (沦陷).",
+      "suggestion": "Nếu Tâm Tịch Đại sư chết, Thiếu Lâm sẽ nhanh chóng thất thủ, nhiệm vụ chính tuyến của chúng ta cũng sẽ hoàn thành, chỉ cần tránh được Đa Nhĩ Xát một lát là có thể trở về Luân Hồi Không Gian rồi."
+    },
+    "60": {
+      "issue": "Từ 'đỡ... lên lưng' chưa thuần phong cách võ hiệp bằng 'cõng'.",
+      "suggestion": "quay người cõng Trương Viễn Sơn lên, cùng Mạnh Kỳ đang cõng Giang Chỉ Vi sóng vai chạy vào trong rừng."
+    }
+  }
+}

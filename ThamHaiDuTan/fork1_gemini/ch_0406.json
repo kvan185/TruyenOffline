@@ -1,0 +1,53 @@
+{
+  "id": 406,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 4,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Đại từ nhảy ngôi và dịch chưa mượt từ 老看守 (lão gác cổng/lão thủ vệ)",
+      "suggestion": "Trong nghĩa trang, lão gác cổng lại ngẩng đầu, liếc nhìn căn chòi canh bên cạnh."
+    },
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ xưng hô 'con' chuyển thành 'tôi'",
+      "suggestion": "\"Đúng vậy, biến mất, chỉ trong một cái chớp mắt,\" Annie vẫn còn hoảng hốt, nhưng vẫn cố gắng giải thích, \"Rồi cháu tự đi tìm nơi trú ẩn, bảo tàng đã bị phong tỏa, trên đường không thấy người lớn nào, tất cả các cánh cửa đều khóa, cháu gõ cửa hết sức nhưng không ai mở, rồi cháu nhớ đến lời thầy giáo từng nói, nếu gặp nguy hiểm hãy tìm đến vị mục sư, Người Thủ Vệ hoặc viên cảnh sát gần nhất, nghĩa trang ở gần đây, cháu nghe ông kể, ông là một cựu binh Người Thủ Vệ...\""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch từ '躁动者'",
+      "suggestion": "dùng cành gỗ mun hay dây thừng đã hun khói để quất vào kẻ cuồng động"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch từ '躁动者'",
+      "suggestion": "một kẻ cuồng động vừa trườn ra khỏi quan tài"
+    },
+    "33": {
+      "issue": "Dùng lẫn lộn tên nhân vật (Án Ni và Annie) trong cùng một chương",
+      "suggestion": "Annie"
+    },
+    "34": {
+      "issue": "Dùng lẫn lộn tên nhân vật (Án Ni và Annie) trong cùng một chương",
+      "suggestion": "Annie"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc (躁动者) chưa dịch.",
+      "suggestion": "Vài kẻ cuồng loạn bắt đầu di chuyển về phía chòi canh..."
+    },
+    "47": {
+      "issue": "Dùng từ 'cách cửa sổ' không khớp với chữ '门口' (cửa ra vào).",
+      "suggestion": "...cách cửa ra vào vài mét..."
+    },
+    "50": {
+      "issue": "Cụm 'cơ chế súng bị rỗng' dịch cứng, nghe không tự nhiên.",
+      "suggestion": "...chỉ có tiếng kim hỏa đánh khô khốc."
+    },
+    "60": {
+      "issue": "Dùng 'Người Thủ Vệ' thay vì 'Người canh gác', và 'ông lão' trùng lặp 'người đàn ông'",
+      "suggestion": "“Ông ơi, dùng cái này đi,” Annie giơ tay, có chút khó nhọc đưa khẩu súng trường cho Người Thủ Vệ trước mặt, “Dùng được không ạ?”"
+    }
+  }
+}

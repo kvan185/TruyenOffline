@@ -1,0 +1,303 @@
+{
+  "id": 87,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 36,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 40,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 50,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'da đầu tê dại'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第三章 “天灾”",
+      "vi": "Chương 3: Thiên Tai"
+    },
+    {
+      "id": 1,
+      "cn": "“流沙集”北侧，有一座不高的小山，正对瀚海这面，日晒风吹，渐渐裸露出岩石，布满了砂砾，有的地方甚至呈现黑褐色，光滑坚硬，给人吊诡可怖之感。",
+      "vi": "Phía bắc “Lưu Sa Tập” có một ngọn núi nhỏ không cao, mặt hướng về phía Hãn Hải, bị nắng gió bào mòn, dần lộ ra đá tảng, phủ đầy cát sỏi, có chỗ thậm chí hiện màu đen nâu, trơn nhẵn cứng cáp, mang đến cảm giác quỷ dị đáng sợ."
+    },
+    {
+      "id": 2,
+      "cn": "而在小山另外一面，暗河流淌，树木横生，洋溢着春的气息，山脚有一片茵茵绿洲，乃附近牧民放养畜生之地，时值傍晚，他们正驱赶着牛羊归家。",
+      "vi": "Còn mặt kia của ngọn núi, dòng suối ngầm chảy xiết, cây cối mọc ngang dọc, tràn ngập khí xuân, chân núi có một vùng xanh mướt, là nơi người chăn gia súc quanh vùng thả thú, lúc này đã chạng vạng, họ đang xua trâu bò về nhà."
+    },
+    {
+      "id": 3,
+      "cn": "孟奇与真慧随着师父缓步行于山道之上，往著不算高的峰顶而去，走着走着，他收敛住别的心思，关切地问道：“师父，既然您让我们小心哭老人和他的徒子徒孙，能否仔细给我们讲讲他们的特征，至少这样不会当面不识，平白暴露身份。”",
+      "vi": "Mạnh Kỳ cùng Chân Tuệ theo chân sư phụ chậm rãi bước trên đường núi, hướng về đỉnh núi không quá cao, đi được một đoạn, hắn thu lại những tạp niệm khác, quan tâm hỏi: “Sư phụ, nếu ngài bảo chúng đệ tử cẩn thận với Khóc Lão Nhân và đồ đệ của hắn, vậy có thể kể chi tiết cho chúng đệ tử nghe đặc điểm của bọn họ không? Ít nhất như vậy sẽ không nhận không ra mặt, vô cớ lộ thân phận.”"
+    },
+    {
+      "id": 4,
+      "cn": "玄悲轻轻点头：“为师正要给你们讲，哭老人乃黑削老者，皱纹深重，喜欢包黑色头巾，穿白色罩袍，最大的特点是他的眼睛，生有重瞳，形状奇怪，无论是笑是怒，都像在哭，他好欲重权，喜怒无常，出手狠辣，你们最好能远远避之。”",
+      "vi": "Huyền Bi nhẹ gật đầu: “Vừa rồi ta định kể cho các ngươi nghe, Khóc Lão Nhân là lão già đen nhẻm, nếp nhăn sâu hoắm, thích quấn khăn đen, mặc áo choàng trắng, đặc điểm lớn nhất là đôi mắt của hắn, sinh ra đồng tử kép, hình dạng kỳ quái, bất luận là cười hay giận, đều giống như đang khóc, hắn tham quyền cố vị, thất thường, ra tay tàn độc, các ngươi tốt nhất nên tránh xa hắn.”"
+    },
+    {
+      "id": 5,
+      "cn": "真慧一脸在听江湖典故的样子，分外兴致勃勃，孟奇也非常地专注，可不想到时候一头撞在师父的大仇人手上，以自己目前的实力而言，对方不动不移不出手，光是境界威压，就能杀掉自己。",
+      "vi": "Chân Tuệ lộ vẻ đang nghe chuyện giang hồ, vô cùng hứng thú, Mạnh Kỳ cũng rất tập trung, không muốn đến lúc va phải đại thù của sư phụ, với thực lực hiện tại của mình, đối phương không cần động thủ, chỉ uy áp cảnh giới cũng đủ giết mình."
+    },
+    {
+      "id": 6,
+      "cn": "“哭老人有三大得意弟子，都是踏入了外景的高手，其中实力最强的‘天荒上人’已经毙命于为师手上。”玄悲提到“天荒上人”时，还是有一瞬间的情绪波动。",
+      "vi": "“Khóc Lão Nhân có ba đồ đệ đắc ý, đều là cao thủ bước vào Ngoại Cảnh, trong đó người mạnh nhất là ‘Thiên Hoang Thượng Nhân’ đã bỏ mạng dưới tay ta.” Khi nhắc đến “Thiên Hoang Thượng Nhân”, Huyền Bi vẫn có một khoảnh khắc dao động cảm xúc."
+    },
+    {
+      "id": 7,
+      "cn": "孟奇讶异道：“师父，哭老人只有三个外景弟子？”",
+      "vi": "Mạnh Kỳ ngạc nhiên hỏi: “Sư phụ, Khóc Lão Nhân chỉ có ba đồ đệ Ngoại Cảnh sao?”"
+    },
+    {
+      "id": 8,
+      "cn": "会不会太少了？他的势力不过如此嘛！",
+      "vi": "Liệu có phải ít quá không? Thế lực của hắn chỉ có vậy thôi sao!"
+    },
+    {
+      "id": 9,
+      "cn": "“少？”玄悲摇了摇头，“我少林乃天下武道大宗，最强的门派之一，又有着上千年的积累，外景亦不过数十人，哭老人能有三个外景弟子，很了不起了，另外，他和一些凶人邪魔也有交情，时常联手。”",
+      "vi": "“Ít?” Huyền Bi lắc đầu, “Thiếu Lâm ta là đại tông võ đạo thiên hạ, một trong những môn phái mạnh nhất, lại có tích lũy hơn nghìn năm, Ngoại Cảnh cũng chỉ vài chục người, Khóc Lão Nhân có ba đồ đệ Ngoại Cảnh, đã là rất phi phàm, hơn nữa, hắn còn có giao tình với một số hung nhân tà ma, thường xuyên liên thủ.”"
+    },
+    {
+      "id": 10,
+      "cn": "因为少林有不少修枯禅面壁的高僧，所以外景的具体数目一直不被外人清楚，玄悲也不好对尚未开窍的孟奇说得分明，只是以数十人一言蔽之。",
+      "vi": "Vì Thiếu Lâm có không ít cao tăng tu枯 Thiền (Khô Thiền) diện bích, nên số lượng cụ thể của Ngoại Cảnh luôn không bị người ngoài rõ ràng, Huyền Bi cũng không tiện nói rõ với Mạnh Kỳ chưa Khai Khiếu, chỉ dùng vài chục người để khái quát."
+    },
+    {
+      "id": 11,
+      "cn": "孟奇干笑一声，又因为见识浅薄丢脸了：“师父，弟子的意思是，哭老人只有三个弟子，且都是外景？”",
+      "vi": "Mạnh Kỳ cười gượng, lại vì kiến thức nông cạn mà mất mặt: “Sư phụ, ý của đệ tử là, Khóc Lão Nhân chỉ có ba đồ đệ, và đều là Ngoại Cảnh?”"
+    },
+    {
+      "id": 12,
+      "cn": "他强行将意思掰了回来。",
+      "vi": "Hắn cố tình bẻ lại ý nghĩa."
+    },
+    {
+      "id": 13,
+      "cn": "玄悲没有揭穿：“哭老人护短却残忍，凡是让他不满意的弟子，都死在了他的手上，能够活下来的，都是其中的佼佼者，数量自然稀少。”",
+      "vi": "Huyền Bi không vạch trần: “Khóc Lão Nhân che chở đồ đệ nhưng tàn nhẫn, bất kỳ đồ đệ nào khiến hắn không hài lòng, đều chết dưới tay hắn, những người sống sót, đều là kẻ kiệt xuất, số lượng tự nhiên hiếm hoi.”"
+    },
+    {
+      "id": 14,
+      "cn": "“原来如此。”孟奇听着觉得有些庆幸，还好自己是穿越在少林，若当时附身的是哭老人哪位弟子，怕是早就受尽折磨，魂飞魄散了。",
+      "vi": "“Thì ra là vậy.” Mạnh Kỳ nghe xong thấy may mắn, may mà mình xuyên không vào Thiếu Lâm, nếu lúc đó nhập vào thân xác đồ đệ nào của Khóc Lão Nhân, e rằng đã sớm chịu đủ khổ sở, hồn phi phách tán."
+    },
+    {
+      "id": 15,
+      "cn": "“师父，哭老人好可怕……”傻乎乎的真慧吓了一跳，他一直以为师父对弟子好，师兄对师弟好是天经地义之事，反过来，弟子对师父好，师弟对师兄好，也是一样。",
+      "vi": "“Sư phụ, Khóc Lão Nhân thật đáng sợ…” Chân Tuệ ngốc nghếch giật mình, hắn luôn nghĩ sư phụ đối xử tốt với đồ đệ, sư huynh đối xử tốt với sư đệ là chuyện đương nhiên, ngược lại, đồ đệ đối xử tốt với sư phụ, sư đệ đối xử tốt với sư huynh, cũng vậy."
+    },
+    {
+      "id": 16,
+      "cn": "哼，你以前还理直气壮，现在三观刷新了吧？孟奇暗诽了一句。",
+      "vi": "Hừ, trước đây ngươi còn ngang ngược, giờ quan niệm đã đổi mới rồi chứ? Mạnh Kỳ thầm mắng một câu."
+    },
+    {
+      "id": 17,
+      "cn": "玄悲宽慰道：“哭老人乃邪道凶顽，与我正道大派自然不同。”",
+      "vi": "Huyền Bi an ủi: “Khóc Lão Nhân là tà đạo hung ngoan, tự nhiên khác với chính đạo đại phái của ta.”"
+    },
+    {
+      "id": 18,
+      "cn": "然后他继续说道：“哭老人剩下的两个弟子，一个是‘哈勒’的王子延师车，一个是纵横瀚海的马匪则罗居，都是一流高手……”",
+      "vi": "Rồi hắn tiếp tục nói: “Hai đồ đệ còn lại của Khóc Lão Nhân, một là Vương Tử Diên Sư Xa của ‘Ha Lê’, một là mã tặc Tắc La Cư hoành hành Hãn Hải, đều là cao thủ nhất lưu…”"
+    },
+    {
+      "id": 19,
+      "cn": "他详细地介绍著延师车、则罗居的外貌和武功特征，以便自己徒弟分辨，比如延师车双眸金黄，眉心开红眼，隐有神灵气息，四十多岁还像个年轻男子，容颜俊美，宛如神像，比如则罗居善使马刀，胡须满面，左眼因为做了一件哭老人不满意的事情而被挖掉，绰号“瀚海邪刀”。",
+      "vi": "Hắn giới thiệu chi tiết ngoại hình và đặc điểm võ công của Diên Sư Xa, Tắc La Cư, để đồ đệ của mình nhận ra, ví dụ Diên Sư Xa đôi mắt vàng kim, giữa mày mở mắt đỏ, ẩn có khí tức thần linh, hơn bốn mươi tuổi vẫn như nam tử trẻ tuổi, dung nhan tuấn mỹ, tựa như thần tượng, ví dụ Tắc La Cư thiện dùng mã đao, râu ria đầy mặt, mắt trái vì làm một việc khiến Khóc Lão Nhân không hài lòng mà bị moi ra, biệt hiệu “Hãn Hải Tà Đao”."
+    },
+    {
+      "id": 20,
+      "cn": "所谓一流高手，是大晋皇室弄天地人榜时顺便给的一个称呼标准，因为融合了不少约定俗成的东西，所以不少人使用。",
+      "vi": "Sở dĩ có danh xưng “nhất lưu cao thủ”, là do hoàng thất Đại Tấn khi lập ra Thiên Địa Nhân Bảng đã tiện tay quy định tiêu chuẩn, vì dung hợp không ít quy ước thông tục, nên nhiều người vẫn dùng."
+    },
+    {
+      "id": 21,
+      "cn": "外景之后，需要跨过三道天梯，故而每三重天会有一次质变，一旦突破，实力远远强于之前，正是境界压人，其中外景七八九重天统称为“宗师”，与段向非、崔栩他们这种“宗师”完全是天渊之别，外景四、五、六重天的强者被称为“绝顶高手”，一、二、三重天则是“一流高手”。",
+      "vi": "Sau Ngoại Cảnh, cần vượt qua ba đạo thiên thê, do đó mỗi ba trọng thiên sẽ có một lần chất biến, một khi đột phá, thực lực sẽ mạnh hơn trước rất nhiều, chính là cảnh giới áp người. Trong đó, Ngoại Cảnh thất, bát, cửu trọng thiên được gọi chung là “Tông Sư”, hoàn toàn cách biệt như trời vực so với những “Tông Sư” như Đoạn Hướng Phi, Thôi Hủ; cường giả Ngoại Cảnh tứ, ngũ, lục trọng thiên được gọi là “Tuyệt Đỉnh Cao Thủ”, còn nhất, nhị, tam trọng thiên thì là “Nhất Lưu Cao Thủ”."
+    },
+    {
+      "id": 22,
+      "cn": "而外景巅峰之上，还有一层境界，是为半步法身，同样属于质变，被称为“大宗师”，而半步外景算是“二流高手”。",
+      "vi": "Trên đỉnh Ngoại Cảnh còn có một tầng cảnh giới, gọi là Bán Bộ Pháp Thân, cũng thuộc chất biến, được xưng là “Đại Tông Sư”, còn Bán Bộ Ngoại Cảnh thì được xem là “Nhị Lưu Cao Thủ”."
+    },
+    {
+      "id": 23,
+      "cn": "九窍齐开是“三流”，六窍、七窍、八窍是“四流”，两窍、四窍是“普通”。",
+      "vi": "Cửu khiếu tề khai là “Tam Lưu”, lục khiếu, thất khiếu, bát khiếu là “Tứ Lưu”, nhị khiếu, tứ khiếu là “Phổ Thông”."
+    },
+    {
+      "id": 24,
+      "cn": "开窍以下，视蓄气多寡，武功高低，称为“九流或不入流”，当初孟奇兑换铁布衫时，江芷微才会开玩笑说他算是个不入流的高手了。",
+      "vi": "Dưới Khai Khiếu, tùy theo lượng Súc Khí nhiều ít, võ công cao thấp, được gọi là “Cửu Lưu hoặc Bất Nhập Lưu”, lúc trước Mạnh Kỳ đổi Thiết Bố Sam, Giang Chỉ Vi mới trêu rằng hắn cũng coi như là một cao thủ bất nhập lưu."
+    },
+    {
+      "id": 25,
+      "cn": "一边听，孟奇一边用心记下了延师车和则罗居的特征，以便提前规避。",
+      "vi": "Một bên nghe, Mạnh Kỳ một bên dùng tâm ghi nhớ đặc điểm của Diên Sư Xa và Tắc La Cư, để tiện tránh né trước."
+    },
+    {
+      "id": 26,
+      "cn": "说完延师车和则罗居后，玄悲并没有停止：“哭老人的徒孙也一样被他杀得只剩十来个，其中实力最强的是两个九窍齐开的凶人，一个是赫连山七十二匪的首领‘立地阎罗’尤还多，一个是独行大盗‘白头秃鹫’安国邪……”",
+      "vi": "Nói xong Diên Sư Xa và Tắc La Cư, Huyền Bi không dừng lại: “Đồ tôn của Khóc Lão Nhân cũng bị hắn giết đến chỉ còn lại hơn mười người, trong đó thực lực mạnh nhất là hai tên hung nhân Cửu Khiếu Tề Khai, một là thủ lĩnh của bảy mươi hai tên tặc Hách Liên Sơn, ‘Lập Địa Diêm La’ Do Hoàn Đa, một là độc hành đại đạo tặc ‘Bạch Đầu Tù Cưu’ An Quốc Tà……”"
+    },
+    {
+      "id": 27,
+      "cn": "他将哭老人剩下的十七八个开窍徒孙都大概介绍了一遍，着重是外貌特征，比如“立地阎罗”外表憨厚，貌似老农，眉角有拇指大小的黑痣，“白头秃鹫”安国邪少年白头，如今不过三十来岁，就已经白发苍苍，他行事残忍，尤爱折磨别人……",
+      "vi": "Hắn đại khái giới thiệu qua mười bảy, mười tám đồ tôn Khai Khiếu còn lại của Khóc Lão Nhân, trọng điểm là đặc điểm ngoại hình, ví dụ “Lập Địa Diêm La” bề ngoài chất phác, giống lão nông, ở góc mày có nốt ruồi đen to bằng ngón cái, “Bạch Đầu Tù Cưu” An Quốc Tà từ nhỏ đã bạc đầu, nay mới hơn ba mươi tuổi mà đã tóc trắng như sương, hắn hành sự tàn nhẫn, đặc biệt thích hành hạ người khác……"
+    },
+    {
+      "id": 28,
+      "cn": "玄悲时间把握的非常精准，说完刚好走到峰顶，这里有不少直直的枯树。",
+      "vi": "Huyền Bi nắm bắt thời gian rất chính xác, nói xong vừa đúng lúc đi đến đỉnh núi, ở đây có không ít cây khô cằn mọc thẳng."
+    },
+    {
+      "id": 29,
+      "cn": "他满怀愁绪地叹了口气，停在一株扭曲如龙的树木前，低声道：“为师两个幼子就埋在这里，若是他们不死，也该有你们这般大了。”",
+      "vi": "Hắn thở dài đầy ưu tư, dừng lại trước một thân cây vặn vẹo như rồng, thấp giọng nói: “Hai con trai nhỏ của ta chôn ở đây, nếu chúng không chết, giờ cũng đã lớn bằng các ngươi rồi.”"
+    },
+    {
+      "id": 30,
+      "cn": "气氛顿时变得悲伤压抑，孟奇和真慧都不好说什么，只能默默陪着师父难过。",
+      "vi": "Không khí lập tức trở nên bi thương, áp bức, Mạnh Kỳ và Chân Tuệ đều không biết nói gì, chỉ có thể lặng lẽ ở bên an ủi sư phụ."
+    },
+    {
+      "id": 31,
+      "cn": "不知过了多久，玄悲突然开口，自嘲道：“为师今日精神恍惚，却是忘了买点香烛上来，也忘了将手抄的般若经带过来烧于此处，真定，真慧，你们回客栈拿般若经，并顺便买些香烛。”",
+      "vi": "Không biết qua bao lâu, Huyền Bi bỗng lên tiếng, tự trào: “Hôm nay ta tinh thần mơ hồ, lại quên mua hương nến mang lên, cũng quên mang theo bản Bát Nhã Kinh chép tay để đốt ở đây. Chân Định, Chân Tuệ, các ngươi về khách điếm lấy Bát Nhã Kinh, tiện đường mua thêm chút hương nến.”"
+    },
+    {
+      "id": 32,
+      "cn": "“是，师父。”孟奇虽然觉得师父不是太注重这些形式的人，但这里埋葬的毕竟是他的两名幼子，特殊一点没什么，所以压下疑惑，当即答应下来。",
+      "vi": "“Vâng, sư phụ.” Mạnh Kỳ tuy thấy sư phụ không phải người quá coi trọng hình thức, nhưng ở đây chôn cất hai con trai nhỏ của ông, có chút đặc biệt cũng không sao, nên nén lại nghi hoặc, lập tức đáp ứng."
+    },
+    {
+      "id": 33,
+      "cn": "下了山，回到流沙集，孟奇的心思一下活跃起来，这不是逃跑的大好机会吗？",
+      "vi": "Xuống núi, trở về Lưu Sa Tập, tâm tư của Mạnh Kỳ lập tức trở nên sôi động, đây chẳng phải cơ hội tuyệt vời để đào tẩu sao?"
+    },
+    {
+      "id": 34,
+      "cn": "师父远在山上，又因为扫墓心神不守，只要支开小师弟，自己就能天高任鸟飞了！",
+      "vi": "Sư phụ ở tít trên núi, lại vì quét mộ mà tâm thần không ổn định, chỉ cần đuổi tiểu sư đệ đi, mình sẽ tự do như chim trời!"
+    },
+    {
+      "id": 35,
+      "cn": "“小师弟，咱们分头行事吧，你回客栈拿般若经，我去买香烛。”孟奇想到做到。",
+      "vi": "“Tiểu sư đệ, chúng ta chia nhau ra làm việc đi, ngươi về khách điếm lấy Bát Nhã Kinh, ta đi mua hương nến.” Mạnh Kỳ nghĩ là làm."
+    },
+    {
+      "id": 36,
+      "cn": "虽然他觉得趁这个机会逃跑有点对不起师父，但机会难得，不能放过！",
+      "vi": "Tuy hắn thấy lợi dụng cơ hội này để bỏ trốn có chút对不起 sư phụ, nhưng cơ hội hiếm có, không thể bỏ qua!"
+    },
+    {
+      "id": 37,
+      "cn": "真慧不疑有他，笑着答应，跑进了客栈，孟奇看着他的背影，叹了口气，快步往另外一边的集外走去。",
+      "vi": "Chân Tuệ không hề nghi ngờ, cười đáp, chạy vào khách điếm, Mạnh Kỳ nhìn theo bóng lưng hắn, thở dài, nhanh chân đi về phía bên kia, ra ngoài tập."
+    },
+    {
+      "id": 38,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 39,
+      "cn": "山顶，风冷。",
+      "vi": "Đỉnh núi, gió lạnh."
+    },
+    {
+      "id": 40,
+      "cn": "玄悲看着眼前的枯树，手中不知什么时候多了一串佛珠。",
+      "vi": "Huyền Bi nhìn cây khô trước mắt, trong tay không biết từ lúc nào đã多出 một chuỗi Phật châu."
+    },
+    {
+      "id": 41,
+      "cn": "这是一串暗金佛珠，其中夹杂着三颗纯黑色的珠子。",
+      "vi": "Đó là chuỗi Phật châu màu ám kim, xen lẫn ba hạt châu thuần đen."
+    },
+    {
+      "id": 42,
+      "cn": "“想不到你会特意来这里阻杀我。”他淡淡说道。",
+      "vi": "“Không ngờ ngươi lại cố ý đến đây chặn sát ta.” Hắn thản nhiên nói."
+    },
+    {
+      "id": 43,
+      "cn": "“老夫一直有仇必报，刚伤愈就知道了你要去金刚寺，所以在这里等你，你肯定会来。”树后，一个黑瘦老者驼背而立，似乎一直站在这里。",
+      "vi": "“Lão phu nhất nhất có thù tất báo, vừa khỏi thương liền biết ngươi muốn đi Kim Cang Tự, nên ở đây chờ ngươi, ngươi chắc chắn sẽ đến.” Sau gốc cây, một lão giả hắc tấu còng lưng đứng đó, dường như đã đứng ở đây từ lâu."
+    },
+    {
+      "id": 44,
+      "cn": "他头包黑巾，身罩白袍，每只眼睛内都有两个瞳孔，眼角下吊，状似哭泣。",
+      "vi": "Hắn đầu quấn khăn đen, thân khoác bạch bào, mỗi con mắt đều có hai đồng tử, đuôi mắt cụp xuống, tựa như đang khóc."
+    },
+    {
+      "id": 45,
+      "cn": "玄悲不怒不喜地道：“哭老人，你猜得很准。”",
+      "vi": "Huyền Bi không giận không vui, nói: “Khóc Lão Nhân, ngươi đoán rất chuẩn.”"
+    },
+    {
+      "id": 46,
+      "cn": "“你以为支开你的两个徒弟，他们就能活下来吗？老夫虽懒得管他们，却有几个徒孙在下面等著。”哭老人咳嗽了两声，仿佛弱不禁风的老者。",
+      "vi": "“Ngươi nghĩ rằng đuổi hai đồ đệ của ngươi đi, chúng có thể sống sót sao? Lão phu tuy lười quản chúng, nhưng có mấy đồ tôn đang chờ ở dưới.” Khóc Lão Nhân ho hai tiếng, tựa như lão giả yếu ớt không chống nổi gió."
+    },
+    {
+      "id": 47,
+      "cn": "他的徒弟要帮他主持“哈勒”和瀚海的事宜，脱不开身，所以只带了几名徒孙来。",
+      "vi": "Đồ đệ của hắn phải giúp hắn chủ trì việc của “Ha Lạc” và Hãn Hải, không thể rời khỏi, nên chỉ dẫn theo mấy đồ tôn."
+    },
+    {
+      "id": 48,
+      "cn": "玄悲依然是死人脸：“若不支开他们，我们战斗余波之下，他们尸骨无存，而在下面，他们还有一线生机。”",
+      "vi": "Huyền Bi vẫn giữ vẻ mặt chết tiệt: “Nếu không đuổi chúng đi, dưới dư ba chiến đấu của chúng ta, chúng sẽ không còn một mảnh xương, còn ở dưới, chúng vẫn còn một tia sinh cơ.”"
+    },
+    {
+      "id": 49,
+      "cn": "他境界差了哭老人一筹，自身战斗倒是不惧，但无力护住弟子不受余波侵扰。",
+      "vi": "Cảnh giới của hắn kém Khóc Lão Nhân một bậc, bản thân chiến đấu thì không sợ, nhưng không đủ sức bảo vệ đồ đệ khỏi dư ba xâm phạm."
+    },
+    {
+      "id": 50,
+      "cn": "“你是指九娘？哼，谅她也不敢！”哭老人浑不在意，抬起右手，周围顿时有一道道黑色阴魂浮现，凄厉哭喊，让人头皮发麻，心神摇动，实力稍差一点的，会立刻被夺去魂魄。",
+      "vi": "“Ngươi chỉ Cửu Nương sao? Hừ, dù là nàng cũng không dám!” Khóc Lão Nhân hoàn toàn không để ý, giơ tay phải lên, xung quanh lập tức hiện ra từng đạo âm hồn đen kịt, khóc lóc thảm thiết, khiến người ta da đầu tê dại, thần trí dao động, thực lực kém hơn một chút sẽ lập tức bị đoạt hồn phách."
+    },
+    {
+      "id": 51,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 52,
+      "cn": "孟奇正要走向集外，忽然发现另外一边的瀚海有无数风沙卷起，方圆百里，尽是飞沙走石，纷纷涌向小山峰顶。",
+      "vi": "Mạnh Kỳ đang định bước ra khỏi tập, bỗng phát hiện bên kia Hãn Hải vô số phong sa cuộn lên, trăm dặm quanh co, toàn là phi sa tẩu thạch, đều ập lên đỉnh tiểu sơn phong."
+    },
+    {
+      "id": 53,
+      "cn": "而山脚的绿洲瞬间枯萎，牛羊牧民一个个脱水僵立，仿佛干尸。",
+      "vi": "Mà ô lục ở chân núi trong khoảnh khắc khô héo, cừu dương mục dân từng người một mất nước đứng đờ đẫn, tựa như khô thi."
+    },
+    {
+      "id": 54,
+      "cn": "远在集中的孟奇还看见大地一寸寸干裂，宛如天灾！",
+      "vi": "Mạnh Kỳ ở xa trong tập còn thấy đại địa nứt nẻ từng tấc, tựa như thiên tai!"
+    }
+  ]
+}

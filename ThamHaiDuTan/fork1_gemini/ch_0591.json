@@ -1,0 +1,25 @@
+{
+  "id": 591,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (毕竟)",
+      "suggestion": "Thay '毕竟' bằng 'xem ra' hoặc 'dù sao'."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (无奈)",
+      "suggestion": "Thay '无奈' bằng 'đành'."
+    },
+    "26": {
+      "issue": "Dùng từ 'Chúng họ' không tự nhiên trong tiếng Việt.",
+      "suggestion": "Họ"
+    },
+    "62": {
+      "issue": "Cụm 'liếc nhìn sâu' lậm cấu trúc Trung, diễn đạt tiếng Việt không tự nhiên.",
+      "suggestion": "Duncan cuối cùng liếc sâu về phía cái Đầu Dê -> Duncan cuối cùng nhìn sâu về phía cái Đầu Dê"
+    }
+  }
+}

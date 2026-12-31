@@ -1,0 +1,29 @@
+{
+  "id": 524,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '面无' trong bản dịch",
+      "suggestion": "Lucrèce không biểu cảm, trong đầu lại nhớ lại..."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Từ ‘tượng đài’ (tượng đài lịch sử/kỷ niệm) không khớp với bối cảnh biến thành bức tượng đá/tượng điêu khắc bất động trong giấc mơ.",
+      "suggestion": "hóa thành một ‘tượng điêu khắc’ đông cứng trong giấc mơ."
+    },
+    "40": {
+      "issue": "Từ 'Vé màn' là lỗi chính tả gõ nhầm từ 'Vết màn' hoặc 'Bức màn'.",
+      "suggestion": "“Bức màn tái sinh rồi!” Heidi thốt lên kinh hãi."
+    },
+    "55": {
+      "issue": "Câu 'Tim Lucrèce chợt đập thình thịch' thêm thắt từ ngữ không có trong nguyên văn (chợt đập thình thịch). CN chỉ nói chấn động/chấn động trong lòng.",
+      "suggestion": "Lòng Lucrèce chợt chấn động mạnh."
+    }
+  }
+}

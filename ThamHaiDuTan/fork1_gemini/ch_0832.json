@@ -1,0 +1,25 @@
+{
+  "id": 832,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi chính tả: 'làm giao' thay vì 'bàn giao ca trực', 'làm giao' là sai chính tả tiếng Việt.",
+      "suggestion": "thậm chí thực hiện việc bàn giao ca trực một cách tỉ mỉ"
+    },
+    "36": {
+      "issue": "Tên nhân vật 'Lucrèce' bị đổi khác với các dòng trước ('Lucrecia').",
+      "suggestion": "Lucrecia"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '毕竟是' chưa được dịch.",
+      "suggestion": "đây dù sao cũng là vùng biên giới"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

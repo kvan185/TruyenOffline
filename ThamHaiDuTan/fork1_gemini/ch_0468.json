@@ -1,0 +1,57 @@
+{
+  "id": 468,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 10,
+  "flagged_count": 12,
+  "flagged": {
+    "11": {
+      "issue": "Cụm 'sống nuốt' chưa tự nhiên trong ngữ cảnh này.",
+      "suggestion": "nuốt sống"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên nhân vật ở câu hỏi thứ hai: '海琳娜才开口问道' bị dịch thành 'Hải琳娜 mới cất tiếng hỏi' nhưng ở đầu câu và các đoạn khác đều dùng 'Helena'.",
+      "suggestion": "Chỉ sau khi các Thánh đồ khác đều rời đi, Helena mới cất tiếng hỏi"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên nhân vật '海琳娜' thành 'Hải琳娜'.",
+      "suggestion": "bắt đầu kể cho Helena nghe"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên nhân vật '海琳娜' thành 'Hải琳娜'.",
+      "suggestion": "Biểu cảm của Helena trở nên nghiêm túc"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'kỵ kỵ' bị lặp âm, chưa thuần Việt.",
+      "suggestion": "quy tắc hay điều cấm kỵ"
+    },
+    "47": {
+      "issue": "Dùng từ 'kỵ kỵ' bị lặp âm.",
+      "suggestion": "điều cấm kỵ"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

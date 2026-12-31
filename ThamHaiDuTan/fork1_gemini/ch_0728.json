@@ -1,0 +1,29 @@
+{
+  "id": 728,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "17": {
+      "issue": "Bản thân thứ hai dịch thoát nghĩa từ 另一个身份 (thân phận/thân thế khác)",
+      "suggestion": "Thân phận khác của Alice, có lẽ được gọi là ‘LH-03’."
+    },
+    "26": {
+      "issue": "Thiếu nghĩa từ '飘飘****地' (piaopiao... de: bay lượn phấp phới)",
+      "suggestion": "Anh nhìn thấy vô số những sợi dây mảnh như tóc mọc lên từ đáy Thâm Hải U Thúy, bay phấp phới và kết nối với bầu trời sao cổ xưa ngưng đọng phía trên"
+    },
+    "31": {
+      "issue": "Dịch chưa sát '幽邃深海' (U Thúy Thánh Chủ/Thâm Hải U Thúy đã chuẩn hóa trong từ điển, ở đây nên giữ thống nhất là Thâm Hải U Thúy hoặc U Thúy Hải thay vì 'vùng biển sâu u tối')",
+      "suggestion": "Duncan chớp mắt. Trong nền vô số đường kẻ bao trùm khắp Thâm Hải U Thúy, anh thoáng thấy Alice đột ngột quay đầu lại."
+    },
+    "35": {
+      "issue": "Từ 'tan đi' dùng chưa tự nhiên trong ngữ cảnh này",
+      "suggestion": "Duncan đưa tay lên, thu hồi ngọn lửa kết nối giữa anh và Alice."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

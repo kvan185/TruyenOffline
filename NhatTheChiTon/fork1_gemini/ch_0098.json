@@ -1,0 +1,77 @@
+{
+  "id": 98,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 4,
+  "flagged_count": 17,
+  "flagged": {
+    "6": {
+      "issue": "Thiếu chủ ngữ ở đầu câu thoại do dịch sát cụm '男生女相'",
+      "suggestion": "Tô Nguyên Anh có tướng đàn ông mặt phụ nữ, sắc mặt tái nhợt, cười nửa miệng nói."
+    },
+    "9": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Thiếu chủ ngữ ở đầu câu ('才嘟嘴道' - bản gốc có thể khuyết danh từ, nhưng bản dịch tiếng Việt để trống chủ ngữ đọc bị cụt, cần xem lại nhân vật ' 小紫' hay ai đang nói)",
+      "suggestion": "Tiểu Tử chờ Tô Nguyên Anh đi khuất một lúc, mới bĩu môi nói..."
+    },
+    "15": {
+      "issue": "Cụm 'vẻ dâm đãng lộ liễu' dịch chưa mượt so với '媚骨外露' (lộ cốt nịnh nọt/lẳng lơ)",
+      "suggestion": "Nàng vô cùng chán ghét hai thiếu nữ mang vẻ lẳng lơ lộ liễu kia, nên đâm ra ghét lây cả Tô Nguyên Anh."
+    },
+    "16": {
+      "issue": "Thiếu từ sau chữ '摸了摸' (摸了摸的头发)",
+      "suggestion": "Vân Đình Phong khóe miệng mỉm cười, không vì sự kiêu ngạo của Tô Nguyên Anh mà tức giận, đưa tay xoa tóc nàng và nói..."
+    },
+    "22": {
+      "issue": "Lọt tiếng Việt và cấu trúc cứng nhắc: 'làm tổn thương da thịt của người' lạm dụng từ 'người' do dịch sát chữ '人家'.",
+      "suggestion": "“Vân ca, đến lúc đó cứ giao tên tiểu trọc lốc kia cho ta xử lý đi, hừ, dám rách y phục của ta, làm tổn thương da thịt ta.”"
+    },
+    "23": {
+      "issue": "Thiếu từ sau chữ '摸著' (vuốt ve), bản dịch 'vuốt ve mái tóc dài của nàng' ổn nhưng câu có đoạn 'không tích tiểu lưu, vô dĩ thành giang hải' giữ nguyên Hán Việt đọc hơi cứng.",
+      "suggestion": "Vân Đình Phong lại nở nụ cười, vuốt ve mái tóc dài của nàng: “Đừng chơi đùa quá tay làm hỏng người ta, không gom góp dòng nhỏ, sao thành được sông biển chứ.”"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt nguyên cụm chữ Hán 'như thể không鼻子有眼', chưa được dịch sang tiếng Việt.",
+      "suggestion": "Việc Hạ Sơ Lâm bị sát hại chưa gây ra sự hoảng loạn lớn tại Phong Vân Trang, nhưng đêm đó, bầy độc trùng ồ ạt tấn công, lập tức thắp lên nỗi sợ hãi trong lòng mọi người, dân chúng hoang mang, lời đồn lan truyền, mô tả chi tiết như thật, như thể không ít yêu nhân Ma Giáo đang ẩn náu trong Phong Vân Trang, chờ cơ hội phá hoại."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Trung '掌门' chưa dịch.",
+      "suggestion": "Cuối cùng, ba đại môn phái này chỉ có chưởng môn đến, tổ chức vội vàng một đại hội kết minh, rồi thay đổi chủ ý ban đầu, quyết định tiến quân song song..."
+    },
+    "35": {
+      "issue": "Dùng từ 'ám sát' không phù hợp ngữ cảnh 'bị偷袭' (bị đánh lén/tập kích) trong hành tẩu giang hồ.",
+      "suggestion": "Mạnh Kỳ luôn cảnh giác bị đánh lén, bất đắc dĩ đáp: “Trong gió cát như thế này, có lẽ kẻ địch lướt qua bên cạnh, chúng ta cũng không phát hiện ra.”"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Từ '传承' dịch là 'di truyền' nghe mang tính sinh học, không hợp ngữ cảnh tu tiên võ hiệp.",
+      "suggestion": "Tương truyền, hễ có bậc đại cơ duyên, đại khí vận xuất thế, cánh cửa Ma Phần sẽ hoàn toàn mở toang, ban cho kẻ ấy tàn cốt cùng truyền thừa của Ma Chủ, để hắn một lần nữa mang ma khí bước chân vào nhân thế, kiếm chỉ cửu trùng thiên."
+    },
+    "48": {
+      "issue": "Tên nhân vật '罗友' (La Hữu) ở dòng 41 và 43 nhưng ở đây bị dịch nhầm thành 'Tô Hữu'.",
+      "suggestion": "“Thì ra là vậy.” La Hữu không hỏi thêm, chuyển sang cười nói: “Nếu có cơ hội, ta muốn thỉnh giáo tiểu sư phụ, xem là Thông U lợi hại hay thiên phú quan trọng hơn.”"
+    },
+    "54": {
+      "issue": "Tên nhân vật '罗友' (La Hữu) tiếp tục bị dịch nhầm thành 'Tô Hữu'.",
+      "suggestion": "Nàng và La Hữu lần đầu gặp biến cố lớn như vậy, phản ứng không kịp, chỉ biết trơ mắt nhìn bóng đen lao đến trước mặt, sắc mặt tái nhợt."
+    },
+    "61": {
+      "issue": "Thiếu từ 'chằm chằm' trong bản gốc, câu dịch hơi trống nghĩa so với '回过神来' (hoàn hồn lại).",
+      "suggestion": "La Hữu lúc này mới hoàn hồn, không dám tin nhìn Mạnh Kỳ."
+    },
+    "62": {
+      "issue": "Cụm 'nụ cười nửa miệng' không thuần Việt và diễn đạt ý '似笑非笑' (cười như không cười) chưa chuẩn.",
+      "suggestion": "“À, do hắn cố tình tạo dáng đẹp thôi.” Mạnh Kỳ cười như không cười đáp."
+    },
+    "64": {
+      "issue": "Dư thừa đuôi 'rs' ở cuối dòng tiếng Trung trong dữ liệu gốc.",
+      "suggestion": "“Tô huynh, trông cậy vào ngươi hết rồi.” Hắn mang theo kỳ vọng lớn nói với Tô Nguyên Anh."
+    }
+  }
+}

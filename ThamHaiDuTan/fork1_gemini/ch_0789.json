@@ -1,0 +1,41 @@
+{
+  "id": 789,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 7,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung/lỗi dịch thuật chưa dịch: 'Mặt Trời蠕变'",
+      "suggestion": "Mặt Trời Bò Trườn"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung/lỗi dịch thuật chưa dịch: 'Mặt Trời蠕变'",
+      "suggestion": "Mặt Trời Bò Trườn"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung/lỗi dịch thuật chưa dịch: 'Mặt Trời蠕变'",
+      "suggestion": "Mặt Trời Bò Trườn"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Lặp từ '缄默' (im lặng) và 'trong im lặng'.",
+      "suggestion": "Duncan không đáp, chỉ trầm ngâm suy tư."
+    }
+  }
+}

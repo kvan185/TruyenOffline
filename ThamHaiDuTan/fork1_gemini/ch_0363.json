@@ -1,0 +1,33 @@
+{
+  "id": 363,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "12": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('cô Người Thủ Vệ' không tự nhiên, 阿加莎 là 守门人 - người giữ cửa/gác cổng chứ không phải 守卫者 - người thủ vệ).",
+      "suggestion": "Hy vọng cô sẽ có kết quả, thưa Người Gác Cổng,"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tiếng Trung 'Li斯特' thay vì 'Listert'.",
+      "suggestion": "Listert nhìn theo hướng Agatha biến mất,"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (bị lỗi convert chưa dịch)",
+      "suggestion": "Suốt chặng đường này, mọi người trên tàu đã bức bối/khó chịu lắm rồi."
+    },
+    "39": {
+      "issue": "Lọt tiếng Anh 'we'",
+      "suggestion": "Thu buồm góc, căng buồm chính, thả dây neo, bám chặt mạn thuyền — chúng ta đã ở giữa đại dương..."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' (ở các câu 41, 42, 44) sang 'anh'.",
+      "suggestion": "Ông gần như có thể ngửi thấy mùi hương trên người Martha — thứ mùi quen thuộc ấy, thoang thoảng vị chanh, hương thơm mà bà yêu thích nhất."
+    },
+    "48": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'.",
+      "suggestion": "Anh nắm nó trong tay, nhưng đôi chân như bị đóng đinh vào boong tàu. Ông nhìn người phụ nữ trong ký ức đưa tay về phía mình, giống hệt như trong vô số giấc mơ, bàn tay mang theo hơi ấm quen thuộc, khẽ chạm vào chóp tóc ông. Rồi ông lại thấy bà mỉm cười, dường như sắp kể cho ông nghe nỗi nhớ nhung sau bao năm xa cách…"
+    }
+  }
+}

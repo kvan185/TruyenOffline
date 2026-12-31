@@ -1,0 +1,41 @@
+{
+  "id": 359,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "“màn hình chức sắc” (nhà chức sắc) là lỗi dịch thḑ (thực thể TQ “神职者” là người trong giông gió, ở đây là linh mục/thần quan chứ không phải quan chứ cao cấp)",
+      "suggestion": "nhà chức sắc"
+    },
+    "19": {
+      "issue": "Trớng lớn từ “với tuổi t¬ác của ngài” là dịch thô từ tiếng Trung.",
+      "suggestion": "tuổi tác của ngài bây giờ không còn thích hợp vào phòng quan tinh nữaa"
+    },
+    "21": {
+      "issue": "Cụm 'tầng giữa giữa cõi u thâm' bị lặp từ 'giữa' và dịch chưa mượt.",
+      "suggestion": "tầng trung gian giữa cõi u thâm và Linh Giới"
+    },
+    "23": {
+      "issue": "Cụm 'giao lưu ánh mắt' nghe hiện đại và không phù hợp văn cảnh tiểu thuyết kỳ huyễn.",
+      "suggestion": "sau vài giây nhìn nhau"
+    },
+    "28": {
+      "issue": "Cụm 'chính là nơi đặt phòng quan sát sao' cấu trúc câu bị lủng củng, thiếu chủ ngữ hoặc động từ chính cho vế sau.",
+      "suggestion": "sau khi đi qua vài khoang nối và vài cánh cửa là vị trí của phòng quan sát sao."
+    },
+    "31": {
+      "issue": "Dịch '导航员' là 'Thuyền trưởng điều hướng' gây mâu thuẫn chức vụ vì ngay sau đó gọi là 'chàng trai trẻ' và đoạn trước nhắc tới thuyền trưởng Lawrence.",
+      "suggestion": "Hoa tiêu của Tàu Sồi Trắng"
+    },
+    "32": {
+      "issue": "Dịch '幽邃' là 'vực thẳm' trong khi các đoạn khác dịch là 'u thâm', cần thống nhất.; Từ 'người điều hướng' không thuận tai bằng 'hoa tiêu'.",
+      "suggestion": "hoa tiêu trẻ"
+    },
+    "33": {
+      "issue": "Từ 'người điều hướng' lặp lại.",
+      "suggestion": "chàng hoa tiêu trẻ tuổi"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 300,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'ba-ri-ốt' (Barium - Ba) là nguyên tố hóa học, không phải món ăn hay thịt xông khói. Tác giả viết '培根' là thịt xông khói (bacon).",
+      "suggestion": "thịt xông khói"
+    },
+    "23": {
+      "issue": "Quan tòa trẻ tuổi dùng từ chưa chuẩn, Fanna là thẩm判官 (thẩm phán).",
+      "suggestion": "Vị thẩm phán trẻ tuổi cúi đầu, dùng một con dao nhỏ tiếp tục tạc một mảnh gỗ."
+    },
+    "29": {
+      "issue": "一眼就是大半天 dịch thành 'chỉ cần nhìn qua là biết phải mất cả nửa ngày' là sai nghĩa gốc (đọc một mạch là qua nửa ngày).",
+      "suggestion": "Morris đã nhờ Ai mang từ Pland về một đống lớn sách dân tộc học và lịch sử, đọc một mạch là hết nửa ngày."
+    },
+    "37": {
+      "issue": "将海息木护符投入海中 dịch thành 'Đưa bùa hộ mệnh gỗ Hải Hơi xuống biển' chưa tự nhiên và thiếu nghĩa 'ném/thả vào'.",
+      "suggestion": "Ném bùa hộ mệnh gỗ Hải Hơi xuống biển, tương đương với việc hoàn thành một nghi thức tôn kính nữ thần."
+    }
+  }
+}

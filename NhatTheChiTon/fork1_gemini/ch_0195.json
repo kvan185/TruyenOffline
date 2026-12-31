@@ -1,0 +1,65 @@
+{
+  "id": 195,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 3,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Câu 'thầm chửi rủa bản thân trong lòng' hơi lủng củng, lặp ý 'thầm' và 'trong lòng'.",
+      "suggestion": "Quả nhiên là phong cách của bà bán hàng rong... / Quả nhiên là phong cách của mấy bà tổ trưởng hội phụ nữ..."
+    },
+    "10": {
+      "issue": "Dấu chấm giữa câu làm ngắt đoạn sai ngữ pháp: '...việc cạo đầu khóc lóc trước đó. Xấu hổ đến mức...'",
+      "suggestion": "Phù Chân Chân nhớ lại chuyện cạo đầu khóc lóc trước đó, xấu hổ đến mức không dám ngẩng đầu..."
+    },
+    "12": {
+      "issue": "鱼龟 dịch thành 'cá rùa' nghe ngang và không thuần Việt, có thể là ba ba/đồi mồi hoặc tên riêng.",
+      "suggestion": "Không đổi tên món ăn nếu có trong nguyên tác nhưng có thể trau chuốt: 'đến Tuyên Vũ mà không ăn cá ngư và cá Giang Tâm...'"
+    },
+    "16": {
+      "issue": "Tên người '姚小鬼' dịch ngược thành 'Tiểu Quỷ Diêu' (Họ Diêu tên Tiểu Quỷ).",
+      "suggestion": "Bản thân Diêu Tiểu Quỷ có lẽ không có vấn đề gì."
+    },
+    "26": {
+      "issue": "Dịch 泛起不解 thành 'dấy lên sự bất an' là sai nghĩa (phải là dấy lên sự khó hiểu/nghi hoặc).",
+      "suggestion": "Mạnh Kỳ được Trương Viễn Sơn nhắc nhở như vậy, mới bắt đầu thấy khó hiểu, đúng vậy..."
+    },
+    "30": {
+      "issue": "Lỗi dịch tên riêng/danh hiệu: 少林戒律僧 bị dịch thành 'Tà Luật Tăng của Thiếu Lâm'.",
+      "suggestion": "...đến lúc đó kéo theo Giới Luật Tăng của Thiếu Lâm thì phiền phức..."
+    },
+    "31": {
+      "issue": "Dịch từ 便溺 (đại tiểu tiện/nhà vệ sinh hoặc nhu cầu sinh hoạt) thành 'tiện nghi' là sai nghĩa và tối nghĩa trong ngữ cảnh này.",
+      "suggestion": "...ba bữa cơm và nước nôi sinh hoạt đều do tì nữ trên lầu thuyền mang đến và mang đi."
+    },
+    "32": {
+      "issue": "Dịch 鼻窍 (tị khiếu/huyệt khiếu ở mũi) thành 'tì khiếu' là sai chính tả và bộ phận.",
+      "suggestion": "Dù là khai thông tị khiếu hay Kim Chung Tráo quan thứ sáu sắp viên mãn..."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lót tiếng Trung 争取 chưa dịch.; Cụm 'đỉnh phong chân khí' lậm cấu trúc Hán Việt, nên đảo lại.",
+      "suggestion": "...chân khí đạt đỉnh phong..."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh '投入 vào đó'.",
+      "suggestion": "...toàn tâm toàn ý hòa mình vào đó."
+    },
+    "39": {
+      "issue": "Dịch sai chữ 沟 (kết nối/thông nhau) thành 'ngoại giao' (外交), câu thành lủng củng.; Dịch 'trộn lẫn tinh thần với chân khí' nghe thô, văn võ hiệp hay dùng 'dung hợp'.",
+      "suggestion": "...có thể dung hợp tinh thần và chân khí, tạo ra ảo giác..."
+    },
+    "41": {
+      "issue": "Cụm từ \"đại dạn thử nghiệm\" là lỗi đánh máy/gõ phím sai nghĩa từ \"大胆尝试\" (bạo đảm thử nghiệm - mạnh dạn thử nghiệm).",
+      "suggestion": "sau khi mạnh dạn thử nghiệm"
+    },
+    "49": {
+      "issue": "Lỗi nhầm lẫn họ và tên nhân vật: \"Tề Thanh Vũ của họ Tề\" sai lệch so với bản gốc \"崔清羽崔先生\" (Thôi Thanh Vũ - họ Thôi).",
+      "suggestion": "đại gia chủ Thôi Thanh Vũ của họ Thôi tại Bình Tân"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán \"怠慢\" chưa được dịch.",
+      "suggestion": "sợ bị chủ thuyền mắng vì thất lễ với khách."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 651,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "4": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('anh ta hỏi')",
+      "suggestion": "Bỏ từ 'anh ta' vì Đầu Dê là vật thể (cái đầu gậy), câu đã rõ nghĩa người hỏi."
+    },
+    "15": {
+      "issue": "Đại từ xưng hô chưa sát với quan hệ chú cháu ('anh - em')",
+      "suggestion": "Đổi thành 'chú - con' cho đúng vai vế."
+    },
+    "16": {
+      "issue": "Dịch sai sắc thái '心中却突然一动' (trong lòng bỗng động tâm/nảy ra ý gì đó) thành 'chùng xuống'",
+      "suggestion": "Đổi thành 'trong lòng bỗng chốc động tâm' hoặc 'trong đầu bỗng nảy lên một suy nghĩ'."
+    },
+    "17": {
+      "issue": "Đại từ xưng hô chưa sát ('anh')",
+      "suggestion": "Đổi thành 'chú'."
+    },
+    "18": {
+      "issue": "Đại từ xưng hô chưa sát ('em')",
+      "suggestion": "Đổi thành 'con'."
+    },
+    "19": {
+      "issue": "Đại từ xưng hô chưa sát ('em')",
+      "suggestion": "Đổi thành 'con'."
+    },
+    "25": {
+      "issue": "Dịch nhầm '别晃' (đừng lắc/quơ tay) thành 'đừng lắc đầu'.",
+      "suggestion": "Em đừng lắc nữa."
+    },
+    "26": {
+      "issue": "Lỗi chính tả 'xảy cả' (thiếu chữ ra).",
+      "suggestion": "Nhưng chẳng có gì xảy ra cả."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凑' (tò mò凑 lại gần).; Thiếu dấu ngoặc kép kết thúc câu thoại.",
+      "suggestion": "hồi lâu mới thốt lên: “Nó mọc lại rồi sao?”"
+    },
+    "31": {
+      "issue": "Nhân vật Duncan là chú (hoặc bác/bố nuôi) xưng hô với cháu gái Nina, dịch xưng hô 'Cậu' là sai ngôi.",
+      "suggestion": "anh đưa lại quả 'hằng tinh' mini cho Nina: '...Cháu cắn thêm một miếng đi.'"
+    },
+    "37": {
+      "issue": "Duncan xưng hô với Nina, dùng 'Tôi đoán' là sai vai vế và không tự nhiên trong tiếng Việt.",
+      "suggestion": "'Ta đoán ngay cả học giả kiệt xuất nhất thế giới cũng không thể trả lời được câu hỏi của cháu,'"
+    },
+    "44": {
+      "issue": "Đại từ nhảy ngôi: CN dùng xưng hô chú - cháu (邓肯叔叔 - 妮娜), VI dịch 'Cậu' và xưng 'Anh'.",
+      "suggestion": "Đổi 'Cậu' thành 'Chú' cho đúng vai vế."
+    },
+    "48": {
+      "issue": "Dịch từ '恒星' thành 'sao' bị cụt nghĩa so với toàn mạch truyện.",
+      "suggestion": "Đổi 'sao' thành 'hằng tinh'."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 438,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi chính tả: 'động lớn' thiếu chữ 'tiếng'.",
+      "suggestion": "tiếng rung lắc và tiếng động lớn"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch tên và tước hiệu: 'bóng ma Á Không Gian' Duncan, thuyền trưởng chưa chuẩn sát theo từ điển (邓肯船长 là Thuyền trưởng Duncan, 亚空间阴影 là bóng tối Á Không Gian hoặc bóng tối Á Không Gian).",
+      "suggestion": "Đổi thành: 'bóng tối Á Không Gian' thuyền trưởng Duncan"
+    },
+    "42": {
+      "issue": "Từ 'cô lập' chưa chính xác ngữ cảnh '闭塞' (bế tắc, khép kín, thông tin kém).",
+      "suggestion": "Chúng tôi chỉ ở nơi hẻo lánh, chứ chưa đến mức bế tắc,"
+    }
+  }
+}

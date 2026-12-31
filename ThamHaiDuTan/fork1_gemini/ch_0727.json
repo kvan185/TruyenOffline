@@ -1,0 +1,33 @@
+{
+  "id": 727,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Dịch cụm từ '主意主义者/实用主义者' thành 'chủ nghĩa thực dụng' thay vì danh từ chỉ người.",
+      "suggestion": "Tôi là... từ đó là gì nhỉ, à, tôi là một kẻ 'thực dụng' — trước tiên đảm bảo..."
+    },
+    "14": {
+      "issue": "Lỗi gõ tiếng Trung '飘**' lọt vào bản dịch.",
+      "suggestion": "Trôi dạt lộn xộn trong bóng tối ấy"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '乘着'.",
+      "suggestion": "chúng nhẹ bẫng như khói, nương theo những cơn gió vô hình..."
+    },
+    "36": {
+      "issue": "Cụm từ co lại nhẹ nhàng chưa tự nhiên trong văn phong tiểu thuyết.",
+      "suggestion": "co rút lại một chút"
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi: các câu trước dùng 'anh', câu này chuyển thành 'hắn' làm lệch sắc thái văn.",
+      "suggestion": "Anh đột ngột dừng lại."
+    }
+  }
+}

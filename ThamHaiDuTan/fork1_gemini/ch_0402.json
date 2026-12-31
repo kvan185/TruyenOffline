@@ -1,0 +1,49 @@
+{
+  "id": 402,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "11": {
+      "issue": "Đại từ nhảy ngôi ('cô ta' không phù hợp với văn phong nhân vật học sinh đáng yêu, và trước đó dùng 'cô')",
+      "suggestion": "“Bài tập của tôi!” Giọng cô thậm chí còn mang theo nỗi phẫn uất bi thương, “Phiếu bài tập! Sách tham khảo! Cả bài tập của Shirley nữa! Tất cả đều bị mấy con chó kia xé vụn!”"
+    },
+    "20": {
+      "issue": "Dịch nhầm '恒星光辉' (ánh sáng của hằng sao/ngôi sao) thành 'sao chổi'.",
+      "suggestion": "Dưới ánh hào quang của ngôi sao ở khoảng cách cực gần..."
+    },
+    "25": {
+      "issue": "Dùng từ 'Đóng mắt' không tự nhiên trong tiếng Việt.",
+      "suggestion": "Nhắm mắt lại, Shirley."
+    },
+    "30": {
+      "issue": "Đại từ xưng hô giữa A Cẩu và Shirley bị lệch ngôi (Mày - ta).",
+      "suggestion": "“Cậu sẽ gặp ác mộng đấy, tớ hiểu cậu,”"
+    },
+    "31": {
+      "issue": "Đại từ xưng hô 'Mày' không phù hợp với ngữ cảnh hội thoại thông thường giữa các nhân vật.",
+      "suggestion": "“Cậu ê răng à?”"
+    },
+    "33": {
+      "issue": "Thêm từ 'Hắc Cẩu' không có trong bản gốc Trung (幽邃猎犬 = chó săn U Sâu).",
+      "suggestion": "...những ký ức còn sót lại của con chó săn U Sâu này cho thấy..."
+    },
+    "41": {
+      "issue": "Cụm 'tan rã ra xung quanh' nghe chưa tự nhiên và Hán Việt lộ rõ.",
+      "suggestion": "Trong lòng màn sương dày đặc và tầng mây u ám, vệt sáng rực rỡ khẽ run rẩy vài nhịp, rồi lan tỏa ra xung quanh tựa như bóng phản chiếu trên mặt nước."
+    },
+    "47": {
+      "issue": "Dữ liệu 'cầu nguyện im lặng' hơi cứng, lạm dụng cấu trúc.",
+      "suggestion": "...các tu sĩ Tĩnh Lặng mặc áo choàng đen dài đang lặng lẽ cầu nguyện trong công sự tại ngã tư..."
+    },
+    "50": {
+      "issue": "Từ 'rúc rích' không hợp nghĩa với âm thanh bò lết của quái vật khổng lồ; 'đầu cơ thể' lủng củng.",
+      "suggestion": "Từ một ngã rẽ xa xa vọng lại tiếng xì xào quỷ dị, xen lẫn âm thanh bò trườn, trườn bò của loại chi thể khổng lồ nào đó. Hai cỗ máy bộ hành hơi nước đang canh gác tại cứ điểm ngã rẽ lập tức phản ứng, bốn quả lựu đạn chiếu sáng cường độ cao được phóng ra từ phần đầu của cỗ máy hình nhện..."
+    },
+    "51": {
+      "issue": "Lỗi gõ phím 'hào hào'.",
+      "suggestion": "Mười hai tu sĩ Tĩnh Mịch khoác áo choàng đen đứng dậy từ sau chiến hào, đồng thời giơ cao cuốn Kinh Thánh..."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 150,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 6,
+  "flagged_count": 13,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'Long T须 Mì' do lỗi mã hóa nguồn.",
+      "suggestion": "Sửa thành 'Long Tu Mì'."
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'Long T须 Mì' do lỗi mã hóa nguồn.",
+      "suggestion": "Sửa thành 'Long Tu Mì'."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'Long T须 Mì' do lỗi mã hóa nguồn.",
+      "suggestion": "Sửa thành 'Long Tu Mì'."
+    },
+    "26": {
+      "issue": "Dùng từ 'bắt phách' không chuẩn xác để dịch '捕快' (bổ khoái).",
+      "suggestion": "Đổi thành 'bổ khoái'."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Dùng từ 'top mười' trong văn phong võ hiệp kiếm hiệp cổ trang là không phù hợp.",
+      "suggestion": "đứng vào top mười / lọt vào mười vị trí dẫn đầu"
+    },
+    "42": {
+      "issue": "Dùng từ 'top mười' trong văn phong võ hiệp kiếm hiệp cổ trang là không phù hợp.",
+      "suggestion": "lọt vào mười hạng đầu"
+    },
+    "44": {
+      "issue": "Dùng từ 'top mười' trong văn phong võ hiệp kiếm hiệp cổ trang là không phù hợp.",
+      "suggestion": "mười vị trí dẫn đầu của Nhân Bảng"
+    },
+    "50": {
+      "issue": "Dùng từ 'top mười' trong văn phong võ hiệp kiếm hiệp cổ trang là không phù hợp.",
+      "suggestion": "mười vị trí dẫn đầu"
+    },
+    "51": {
+      "issue": "Dùng từ 'top mười' trong văn phong võ hiệp kiếm hiệp cổ trang là không phù hợp.",
+      "suggestion": "mười vị trí dẫn đầu"
+    },
+    "58": {
+      "issue": "Dịch nhầm tên nhân vật 真定 (Chân Định) thành một bộ phận câu (ở Chân Định này), khiến câu văn lủng củng và sai nghĩa gốc.",
+      "suggestion": "Chân Định, tên kẻ bỏ trốn khỏi Thiếu Lâm này thật đáng sợ!"
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '萍 thủy tương phùng'.",
+      "suggestion": "Bèo nước tương phùng"
+    }
+  }
+}

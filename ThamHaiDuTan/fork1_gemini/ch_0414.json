@@ -1,0 +1,45 @@
+{
+  "id": 414,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "20": {
+      "issue": "Cụm 'vừa đang đọc' lủng củng và thừa từ.",
+      "suggestion": "Tôi đang đọc một cuốn sách báng bổ..."
+    },
+    "22": {
+      "issue": "Từ 'thì mang theo' dùng sai chính tả 'mang theo者' thành 'mang theo者', lọt từ tiếng Trung.",
+      "suggestion": "hắn mang theo một cuốn sách đen không tên..."
+    },
+    "33": {
+      "issue": "Dùng từ 'Tổ của' nghe không tự nhiên với đại bản doanh tà giáo.",
+      "suggestion": "“Sào huyệt của những tín đồ Diệt Vong không ở thế giới thực — Sương Giá Gương Ảnh mới là đại bản doanh của chúng,”"
+    },
+    "36": {
+      "issue": "Dịch '赝品' lúc trước là 'hàng giả', đoạn này đổi thành 'Giả Ngụy' không đồng bộ.",
+      "suggestion": "tiêu diệt mọi hàng giả mà các ngươi nhìn thấy..."
+    },
+    "40": {
+      "issue": "Dùng từ 'Giả Ngụy' chưa mượt và thiếu quán tính ngữ pháp trong tiếng Việt khi đi với 'chuyện về'.",
+      "suggestion": "Duncan đã biết rõ chuyện về món đồ giả đó từ trước, thậm chí còn rõ hơn cả Fanna."
+    },
+    "43": {
+      "issue": "Dùng từ 'Giả Ngụy' lặp lại và cứng nhắc.",
+      "suggestion": "Phía Fanna rõ ràng sững sờ vài giây, giọng sau đó mang theo sự kinh ngạc: “Cung cấp hỗ trợ? Hỗ trợ cái đồ ‘giả mạo’ đó sao?”"
+    },
+    "44": {
+      "issue": "Dùng từ 'Giả Ngụy' chưa tự nhiên trong văn cảnh hội thoại.",
+      "suggestion": "“Đừng quên, không phải tất cả đồ giả đều bị tín đồ Diệt Vong kiểm soát, những kẻ xuất sắc nhất trong số chúng có ý chí riêng,”"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán ' Ông凝视着 ' trong bản dịch.",
+      "suggestion": "Ông ngẫm ngợi nhìn ngọn lửa, một lát sau mới cất giọng nhẹ nhàng: “Agatha, cô nghĩ ‘nàng’ thực sự sẽ như cô mong đợi sao?”"
+    },
+    "57": {
+      "issue": "Cụm từ 'tính nhân bản' không phù hợp bằng 'nhân tính' trong ngữ cảnh triết lý/khoa học viễn tưởng này, và 'thân xác hàng giả' lủng củng.",
+      "suggestion": "“Từng có một con người tên là Brown Scott đã chứng minh cho tôi thấy nhân tính của hắn, và nhân tính ấy vẫn còn hiệu lực trên kẻ ‘giả mạo’ — thế nên lần này, tôi không ngại tin tưởng thêm lần nữa.”"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 669,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Dùng sai cụm từ 'trái tim với trái tim' (lậm cấu trúc Anh/Trung heart-to-heart), ở đây tiếng Việt tự nhiên phải là 'tâm tình' hoặc 'tâm sự'.",
+      "suggestion": "trong lúc anh 'tâm sự' với cái đầu kia của mình"
+    },
+    "9": {
+      "issue": "Lỗi chính tả tên riêng Đầu Dê bị gõ sai thành Đầu Dey.",
+      "suggestion": "Cái đầu của Đầu Dê lắc lư, bắt đầu rung lên."
+    },
+    "10": {
+      "issue": "Lỗi chính tả tên riêng Đầu Dê bị gõ sai thành Đầu Dey, và '梦境之颅' (Mộng Cảnh Chi S颅) dịch thành 'Sọ Khứu' là không chuẩn nghĩa (phải là Sọ Mộng Cảnh hoặc Đầu Lâu Mộng Cảnh).",
+      "suggestion": "đồng thời ánh mắt rơi vào cái 'Đầu Dê' đen kịt còn lại, 'Lý do Đầu Lâu Mộng Cảnh không đáp lại anh là vì bản thể của nó nằm trong Á Không Gian.'"
+    },
+    "11": {
+      "issue": "Lỗi chính tả tên riêng Đầu Dê bị gõ sai thành Đầu Dey.",
+      "suggestion": "Đầu Dê cuối cùng cũng tỉnh táo lại."
+    },
+    "13": {
+      "issue": "Dịch nhầm đại từ nhân xưng '我们彼此有默契就行' (chúng ta có sự ngầm hiểu với nhau là được) thành 'chúng tôi' khiến người đọc thấy lạ.",
+      "suggestion": "chúng ta có sự ngầm hiểu với nhau là được"
+    },
+    "14": {
+      "issue": "Lỗi chính tả tên riêng Đầu Dê bị gõ sai thành Đầu Dey.",
+      "suggestion": "Đầu Dê lập tức ngậm miệng lại."
+    },
+    "18": {
+      "issue": "Dịch sai từ '梦境之颅' thành 'Sọ Đầu Khổng Lồ' (hoàn toàn sai nghĩa chữ Mộng Cảnh / Đầu Lâu Mộng Cảnh).",
+      "suggestion": "Đầu Lâu Mộng Cảnh vẫn nằm yên trên bàn"
+    },
+    "61": {
+      "issue": "Câu '您平常会思考这些吗？' dịch là 'Người thường có suy nghĩ về những điều này không?' bị lệch ngôi xưng và nghĩa (thực tế Alice đang hỏi trực tiếp Duncan 'Bình thường ngài có suy nghĩ về những chuyện này không?').",
+      "suggestion": "Bình thường ngài có suy nghĩ về những chuyện này không?"
+    }
+  }
+}

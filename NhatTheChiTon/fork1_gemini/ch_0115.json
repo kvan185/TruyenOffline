@@ -1,0 +1,69 @@
+{
+  "id": 115,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 7,
+  "flagged_count": 15,
+  "flagged": {
+    "5": {
+      "issue": "Dịch cụm từ '后续之事' thành 'hậu sự của chuyện cũ' gây hiểu lầm thành tang ma.",
+      "suggestion": "hỏi về diễn biến tiếp theo sau đó."
+    },
+    "6": {
+      "issue": "Dịch nhầm tên riêng '洛青' (Lạc Thanh) thành 'Lặc Thanh', và chữ '确凿' để nguyên chữ Hán.",
+      "suggestion": "đã nói với Lạc Thanh và những người khác rằng... đều xác thực không nghi ngờ"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Từ '确凿' bị giữ lại chữ Hán chưa dịch.",
+      "suggestion": "đều xác thực không nghi ngờ rằng"
+    },
+    "12": {
+      "issue": "Dịch sai '尤同光' (Vưu Đồng Quang) thành 'Dư Đồng Quang', và '崔锦绣' (Thôi Cẩm Tú) thành 'Thôi Thêu Mây'.",
+      "suggestion": "Gia tài của Vưu Đồng Quang đã được phân phát... cho phép Thôi Cẩm Tú kế thừa chức Thành chủ."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '念珠' trong câu.",
+      "suggestion": "Mạnh Kỳ tay trái xoay chuỗi hạt, giữ vững..."
+    },
+    "24": {
+      "issue": "Cụm từ 'muốn tìm một vị tông sư để giao lưu, thử thách đôi chút' chưa phản ánh đúng sắc thái võ hiệp so với bản gốc '想寻宗师切磋一二' (muốn tìm tông sư cắt chém/so chiêu một hai).",
+      "suggestion": "muốn tìm tông sư để cắt chém so tài một hai"
+    },
+    "30": {
+      "issue": "Đoạn dịch đổi ngôi xưng ('bần tăng muốn thỉnh giáo') trong khi câu thoại gốc của Mạnh Kỳ ở đây không dùng xưng hô, kết hợp với vế trước chưa mượt.",
+      "suggestion": "Lão Đoạn, ta có vài vấn đề về Huyễn Hình Đại Pháp muốn thỉnh giáo ông."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'mà nếu không phải tốn thời gian琢磨 thì khó mà thông suốt' bị lọt chữ Hán '琢磨' và cấu trúc Việt hóa hơi lủng củng.",
+      "suggestion": "vốn cần phải tốn nhiều thời gian suy ngẫm mới giải quyết được"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Bản dịch viết 'ba bốn chưởng' nhưng bản gốc là '两三掌' (hai ba chưởng).",
+      "suggestion": "hai ba chưởng"
+    },
+    "64": {
+      "issue": "Cụm '合编的借口' dịch thành 'hợp biên để lấy lòng' là thêm thắt ý nghĩa không có trong bản gốc.",
+      "suggestion": "cùng hắn biên soạn ra để làm cái cớ"
+    },
+    "68": {
+      "issue": "Thừa dấu ngoặc đơn ở cuối câu trong bản dịch tiếng Việt.",
+      "suggestion": "Đoạn Minh Thành trợn tròn đôi mắt, ngẩn ngơ nhìn một đao ấy."
+    }
+  }
+}

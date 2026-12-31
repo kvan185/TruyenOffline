@@ -1,0 +1,49 @@
+{
+  "id": 231,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'lách cách' diễn tả âm thanh cơ khí hoặc lốc cốc, không phù hợp với tiếng vỗ cánh của chim.",
+      "suggestion": "vỗ cánh phành phạch"
+    },
+    "5": {
+      "issue": "Dịch '朋友' thành 'bạn bè' trong ngữ cảnh này nghe lủng củng, vì đang chỉ một cá thể.",
+      "suggestion": "‘bạn’"
+    },
+    "10": {
+      "issue": "Cụm 'có dung lượng' là dịch nghĩa đen thô thiển từ chữ '容' (dung nạp), sai thành ngữ gốc của câu 'Hải nạp bách xuyên, hữu dung nợ đại'.",
+      "suggestion": "Biển rộng sông dài, có dung chứa mới lớn"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Đại từ xưng hô chưa phù hợp. Con vẹt '珀利' được gọi là 'cô', trong khi chưa rõ giới tính và văn cảnh tiếng Trung dùng '你', tiếng Việt nên dùng 'Ngươi' hoặc 'Mày' thay vì 'Cô'.",
+      "suggestion": "“Ngươi đến từ đâu? Vì sao lại ở đây?” Anh đột nhiên hỏi."
+    },
+    "29": {
+      "issue": "Đại từ xưng hô 'cô' chưa phù hợp cho con vẹt.",
+      "suggestion": "“Dừng lại — Ai, im miệng. Polly, ngươi muốn truyền tin gì, truyền cho ai?”"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung '蠕变' chưa được dịch (Nhật Nguyệt 蠕 biến).",
+      "suggestion": "ngăn chặn sự giáng lâm của vầng nhật nguyệt nhúc nhích"
+    },
+    "50": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'hắn' sang 'ông' (Tirian khoảng chừng trung niên nhưng trong bản dịch trước đó và các câu khác đa số dùng 'hắn').",
+      "suggestion": "nhớ đến câu nói lạnh lùng, xa cách mà hắn nghe thấy"
+    },
+    "53": {
+      "issue": "Lại bị lỗi nhảy đại từ từ 'hắn' sang 'ông'.",
+      "suggestion": "cùng với khí chất mà hắn cảm nhận được từ bóng dáng ấy"
+    },
+    "60": {
+      "issue": "Đại từ xưng hô chưa thống nhất: '审判官小姐' dịch là 'Thẩm phán' nhưng vế sau 'ông ấy' lại hỏi cô (quý vị/cô). Cần đồng bộ.",
+      "suggestion": "Thưa tiểu thư thẩm phán..."
+    }
+  }
+}

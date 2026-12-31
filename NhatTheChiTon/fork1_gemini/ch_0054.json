@@ -1,0 +1,49 @@
+{
+  "id": 54,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Dịch cụm '老怀安慰' thành 'an ủi như người già được thỏa mãn' là chưa chuẩn nghĩa và có phần kì quặc trong ngữ cảnh sư đồ phật môn.",
+      "suggestion": "Hắn trầm ngâm một lúc, mỉm cười mang theo vẻ vui mừng mãn nguyện: “Ngươi quả thực có duyên với môn đao pháp này..."
+    },
+    "20": {
+      "issue": "Chân Thường sư đệ là sai, gốc là 真常师侄 (Chân Thường sư điểu/cháu)",
+      "suggestion": "Chỉ cần Huyền Khổ sư huynh và Chân Thường sư điệt không biết ngươi mới luyện thành tầng ba hôm qua là được"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 颇为",
+      "suggestion": "Trước mặt tiểu sư đệ thân thiết, Mạnh Kỳ không cần giả bộ, đắc ý nói, mau kinh hãi thất sắc, mau chấn động vô danh, mau không thể tin nổi!"
+    },
+    "29": {
+      "issue": "Dịch cứng nguyên âm 'hậu lai giả vi vi'",
+      "suggestion": "Sư huynh ta cũng có thể coi là tiền vô cổ nhân, hậu lai khó kịp."
+    },
+    "40": {
+      "issue": "Có cụm từ tiếng Trung lọt vào bản dịch (抽风般的)",
+      "suggestion": "Chân Tuệ bên cạnh từ lâu đã quen với những cử chỉ kỳ quặc, thỉnh thoảng lại bất thường của sư huynh..."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán (几分)",
+      "suggestion": "Sau mười tháng, hắn cũng cao lên một đoạn lớn, không còn dáng vẻ trẻ con nữa, đã có vài phần dáng vẻ thiếu niên..."
+    },
+    "62": {
+      "issue": "Dịch sai từ '方便' (đi vệ sinh/tiểu tiện) thành 'tiện tay', khiến câu văn khó hiểu.",
+      "suggestion": "Ta sợ sư huynh Chân Vĩnh đang đi vệ sinh..."
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '十来步' chưa được dịch thành tiếng Việt.",
+      "suggestion": "Đi được mười mấy bước, đôi mắt Mạnh Kỳ sáng lên..."
+    },
+    "71": {
+      "issue": "Cụm từ '灰色僧袍' là áo tăng bào màu xám, dịch thành 'áo cà sa màu xám' chưa chuẩn xác vì cà sa (kashaya) là y phục khoác bên ngoài của Tăng ni khi làm lễ hoặc ra ngoài, không phải tăng bào thường ngày.",
+      "suggestion": "một bóng người mặc tăng bào màu xám lén lút mò vào."
+    }
+  }
+}

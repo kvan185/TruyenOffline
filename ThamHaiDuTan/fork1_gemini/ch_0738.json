@@ -1,0 +1,57 @@
+{
+  "id": 738,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '昏暗' vào bản dịch tiếng Việt.",
+      "suggestion": "Thay 'môi trường昏暗' thành 'môi trường mờ ảo' hoặc 'môi trường tối tăm'."
+    },
+    "30": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn' không đồng nhất với các câu xung quanh.",
+      "suggestion": "Chỉ trong chớp mắt, anh đã chạm phải một lớp rào cản vô hình — trong bóng tối, thứ gì đó cứng và lạnh lẽo chắn ngang trước mặt. Anh cảm thấy cánh tay mình va vào lớp rào cản ấy, rồi lại dùng sức đẩy thêm, nhưng nó vẫn bất động."
+    },
+    "31": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Căn phòng đã biến mất, nhưng lớp vỏ của 'kén' vẫn còn đó, anh vẫn không thể rời khỏi nơi này — vùng bóng tối dường như vô tận kia, thực chất chỉ là một phần của lớp vỏ cứng rắn ấy."
+    },
+    "32": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn', dịch cứng 'gõ cửa'.",
+      "suggestion": "Chu Minh dừng bước trước lớp vỏ vô hình. Sau vài lần gõ vô ích, anh buông xuôi, quay người nhìn về phía mình vừa tới."
+    },
+    "34": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "\"Ai có thể giải thích cho tôi không?\" Sau một khoảng im lặng không rõ bao lâu, Chu Minh đột ngột lên tiếng. Anh hỏi vào trong bóng tối, dù biết rằng kiểu \"tự nói chuyện với chính mình\" này có vẻ ngớ ngẩn, nhưng anh vẫn đặc biệt nghiêm túc: \"Đây là một dạng 'câu trả lời' sao?\""
+    },
+    "36": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Một lúc sau, anh lại mở miệng: \"Đây là lời giải thích cho từ khóa 'điểm kỳ dị nghịch đảo' sao? Hay đây chỉ là một dạng 'thuyết minh' mang ý nghĩa mơ hồ, nhằm giúp tôi hiểu được bản chất của mình hoặc những gì mình có thể làm?\""
+    },
+    "38": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "\"Có ai có thể cho tôi biết chi tiết không — các người gửi đến một lát cắt vũ trụ dài 0,002 giây dọc theo dòng thời gian rốt cuộc là muốn làm gì? Tôi phải tìm ở đâu cuốn 'sách hướng dẫn sử dụng' của mình đây?\""
+    },
+    "39": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "\"Các người không có dịch vụ hậu mãi sao? Đã phát triển đến nền văn minh ở tận cùng thời gian, mà lại không để lại chút 'hướng dẫn sử dụng' nào à? Này? Này —\""
+    },
+    "42": {
+      "issue": "Dịch '故乡宇宙' thành 'quê hương vũ trụ' nghe ngược và cứng, nên dịch là 'vũ trụ quê hương'.",
+      "suggestion": "Trong khoảng hư vô dài đằng đẵng sau khi vũ trụ quê hương bị Đại Hủy Diệt xé toạc..."
+    },
+    "61": {
+      "issue": "Cụm 'suy nghĩ trong đầu' bị lặp nghĩa (tautology), 'trong đầu' là thừa.",
+      "suggestion": "Chu Minh không khỏi suy nghĩ, nhưng chỉ vài giây sau, tay anh bỗng thấy trống rỗng — sợi dây mảnh đã biến mất."
+    },
+    "62": {
+      "issue": "Dịch '光影' thành 'vệt sáng bóng loáng' chưa chính xác và làm lệch sắc thái từ gốc (ánh sáng và bóng tối/hiệu ứng ánh sáng).",
+      "suggestion": "Chưa kịp phản ứng, một tiếng ù trầm thấp vang lên từ bốn phía, ngay sau đó, mọi ánh sáng và màu sắc đột ngột quay trở lại trước mắt anh — tựa như các đơn vị của một hệ thống vừa khởi động lại sau thời gian ngắn tắt máy, kèm theo hiệu ứng ánh sáng hoa cả mắt, tường phòng, cửa sổ, trần nhà, sàn nhà, mọi đồ đạc đều ầm ầm hiện ra!"
+    },
+    "66": {
+      "issue": "Bị lỗi font/mất nét ở từ '回**着' trong bản gốc, bản dịch dùng 'vọng lại' nhưng nguyên tác là '回荡着' (vang vọng).",
+      "suggestion": "Gần như cùng lúc anh ngẩng đầu, một âm thanh vang lên, văng vẳng trong căn hộ đơn độc tĩnh lặng —"
+    }
+  }
+}

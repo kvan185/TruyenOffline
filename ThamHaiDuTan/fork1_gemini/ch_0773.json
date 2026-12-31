@@ -1,0 +1,29 @@
+{
+  "id": 773,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Dùng từ 'tùy tiện' không mượt và hơi lệch văn cảnh",
+      "suggestion": "rồi tiện tay đặt nó lên bàn"
+    },
+    "17": {
+      "issue": "Dùng từ 'hầm dưới' chưa đồng nhất với 'khoang dưới cùng' ở các câu trước; Đại từ xưng hô chuyển từ 'ta' sang 'tôi' không nhất quán với văn phong chung của nhân vật",
+      "suggestion": "Chỉ là ta rất tò mò, ngoài việc cung cấp sự an ủi khi tuần tra khoang dưới, chiếc đèn này còn công dụng gì khác không?"
+    },
+    "25": {
+      "issue": "Lỗi dịch tên riêng: Thế Giới (世界) ở đây không phải tên riêng mà chỉ thế giới bình thường, cụ thể là 'Sáng Thế của thế giới' hoặc 'vết nứt thế giới/Sáng Thế của thế giới'",
+      "suggestion": "khác biệt với ánh mặt trời và vết nứt thế giới"
+    },
+    "33": {
+      "issue": "Lỗi dịch từ vựng: 灯火 dịch là 'đèn đuốc' nghe thô và không tự nhiên trong văn cảnh ngọn hải đăng",
+      "suggestion": "ngọn 'hỏa cự' hoặc ngọn lửa"
+    },
+    "50": {
+      "issue": "“舵手” dịch thành “Thuyền trưởng” lìm lẫn với “舵长” (舵长) ở dòng 51.",
+      "suggestion": "“...Thủy thủ, hãy thực hiện bổn phận của ngươi.”"
+    }
+  }
+}

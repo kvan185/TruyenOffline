@@ -1,0 +1,85 @@
+{
+  "id": 35,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 11,
+  "flagged_count": 19,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Tên riêng '心寂' bị dịch là 'Tâm寂' (lẫn chữ Hán và chữ Việt)",
+      "suggestion": "Tâm Tịch"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Cụm '化整为零，分头躲避' dịch là 'hóa chỉnh vi linh, phân đầu ẩn nấp' lậm cấu trúc Hán Việt chưa thoát nghĩa",
+      "suggestion": "phân tán lực lượng, chia ngả trốn tránh"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '环视' chưa dịch",
+      "suggestion": "đảo mắt"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '刚才' chưa dịch",
+      "suggestion": "lúc nãy"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Dịch sai nghĩa thành ngữ/cụm từ chỉ khoảng cách xa (vạn dặm). Bản gốc dùng '遥远的距离' (khoảng cách xa xôi).",
+      "suggestion": "dù cách một khoảng xa, vẫn khiến mọi người dưới chân núi nghe rõ mồn một."
+    },
+    "47": {
+      "issue": "Lỗi chính tả 'quên ân đổi nghĩa', và cụm 'các ngươi lại coi sinh tử của chúng ta như cỏ rác' dịch thoát ly quá xa chữ '视我们生死于无睹' (làm ngơ/phớt lờ sinh tử của chúng ta).",
+      "suggestion": "“Quên ơn phụ nghĩa, quên ơn phụ nghĩa! Chúng ta liều mạng đến giúp, các ngươi lại phớt lờ sinh tử của chúng ta!”"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '屈指' trong câu dịch.",
+      "suggestion": "Trương Viễn Sơn rút trường kiếm, búng tay một cái, tiếng vang như rồng rống..."
+    },
+    "59": {
+      "issue": "Lỗi diễn đạt 'cửu khiếu cũng có cơ hội bị thương' (cửu khiếu bị thương). Bản gốc là '九窍亦有机会伤到' (cửu khiếu cũng có cơ hội bị thương tổn/đả thương).",
+      "suggestion": "...cửu khiếu cũng có cơ hội đả thương, nhưng loại cường nhân đã sơ bộ chạm tới huyền cơ thiên địa này..."
+    },
+    "61": {
+      "issue": "Cụm từ 'song thủ tác chiến' là thuật ngữ game hiện đại, không phù hợp với văn phong võ hiệp.",
+      "suggestion": "sánh vai chiến đấu"
+    },
+    "68": {
+      "issue": "Thiếu họ 'Ngụy' của nhân vật (魏无忌 -> Vô Kỵ), đồng thời bản dịch 'Vị thí...' chưa hoàn chỉnh so với gốc '魏施...'.",
+      "suggestion": "“Ngụy thí…” Đức Quang nhìn thấy Ngụy Vô Kỵ với khuôn mặt dữ tợn"
+    },
+    "73": {
+      "issue": "Cụm 'nhiệm vụ chính hai' lậm cấu trúc convert, nên dịch tự nhiên hơn theo quy chuẩn tiên hiệp.",
+      "suggestion": "nhiệm vụ chính tuyến thứ hai"
+    },
+    "75": {
+      "issue": "Cụm 'nghĩa nặng non sông, nghĩa khí trời xanh' dịch thoát ý quá đà, làm mất đi khí chất thành ngữ võ hiệp gốc (义薄云天侠肝义胆).",
+      "suggestion": "nghĩa thấu trời xanh, gan ruột hiệp khách"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 428,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Thiếu nghĩa tựa đề chương, 纵火焚神 nghĩa là phóng hỏa thiêu thần.",
+      "suggestion": "Chương 428: Phóng hỏa thiêu thần"
+    },
+    "19": {
+      "issue": "Dịch sai từ 恐惧/可怖 (đáng sợ, ghê rợn) thành 'rỗng ruột'.",
+      "suggestion": "Agatha cảm thấy, lúc này trông nàng hẳn giống như một con búp bê đáng sợ đầy vết nứt rạn, dù có quấn thêm bao nhiêu băng gạc cũng khó mà che giấu được vẻ ngoài kinh hoàng ấy."
+    },
+    "20": {
+      "issue": "Cụm từ 'sự chạm chạm' lặp từ nghe rất cứng và ngượng gạo.",
+      "suggestion": "Đồng thời, \"cánh tay\" của cổ thần cũng không hề đáp lại cái chạm của nàng."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '自嘲' chưa được dịch sang tiếng Việt.",
+      "suggestion": "...cô tựa vào bóng tối, lẩm bẩm một mình, nhưng rồi nhanh chóng tự giễu cười, lắc đầu..."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (妄想) vào bản dịch tiếng Việt.",
+      "suggestion": "những tín đồ điên cuồng ấy ảo tưởng dùng người canh giữ..."
+    },
+    "49": {
+      "issue": "Dịch thừa từ ('荆棘丛' là bụi gai, dịch thành 'Bụi rậm gai góc' bị lặp nghĩa).",
+      "suggestion": "Bụi gai kia cũng bị thiêu rụi..."
+    }
+  }
+}

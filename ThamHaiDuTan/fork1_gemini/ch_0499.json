@@ -1,0 +1,17 @@
+{
+  "id": 499,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "9": {
+      "issue": "Đại từ nhảy ngôi giữa xưng hô (chị/tôi) sang câu hỏi.",
+      "suggestion": "\"Chị đến đây chỉ để trêu chọc tôi sao?\" hoặc đổi thành xưng hô cho tự nhiên hơn trong ngữ cảnh anh em."
+    },
+    "30": {
+      "issue": "Lỗi dịch ngược nghĩa câu '我不露面，他状态很好，我真露面了，他反而可能紧张起来': Nếu không xuất hiện thì anh ấy ổn, ngược lại lộ mặt sẽ khiến anh ấy căng thẳng.",
+      "suggestion": "“Anh không lộ mặt thì trạng thái của nó rất tốt, nếu anh mà lộ mặt thật, ngược lại nó có khi lại căng thẳng lên,”"
+    }
+  }
+}

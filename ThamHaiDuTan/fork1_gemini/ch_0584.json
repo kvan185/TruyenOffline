@@ -1,0 +1,25 @@
+{
+  "id": 584,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Dịch chưa thống nhất tên riêng '知识守卫' (Người Thủ Vệ). Ở câu 10 dịch là 'Người Bảo Vệ tri thức', trong khi từ điển cố định '守卫者' là 'Người Thủ Vệ'.",
+      "suggestion": "Những “Người Thủ Vệ” của Học viện Chân Lý đã bắt đầu công tác bàn giao khi ngày và đêm luân chuyển..."
+    },
+    "24": {
+      "issue": "Cụm từ 'Và từ/từ thực tế' bị lạm dụng cấu trúc sát nghĩa đen.",
+      "suggestion": "Họ không hề xa lạ với ngọn lửa của thuyền trưởng, thực tế thì họ cũng đã nhiều lần tiếp xúc..."
+    },
+    "41": {
+      "issue": "Cụm 'đứng sừng sững' dịch từ '虚幻伫立' (hứng đứng hư ảo) không chính xác về mặt hình ảnh đối với một linh thể. 'Sừng sững' gợi hình ảnh to lớn, vững chãi, không hợp với linh thể hư ảo.",
+      "suggestion": "Đổi 'đứng sừng sững' thành 'đứng hư ảo' hoặc 'lững lờ đứng'."
+    }
+  }
+}

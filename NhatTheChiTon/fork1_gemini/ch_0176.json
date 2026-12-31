@@ -1,0 +1,45 @@
+{
+  "id": 176,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 4,
+  "flagged_count": 9,
+  "flagged": {
+    "9": {
+      "issue": "Từ 'hậu hãn' không đúng nghĩa với '后怕' (cảm giác sợ hãi sau khi sự việc đã qua).",
+      "suggestion": "sợ hãi lingering / cảm giác sợ hãi muộn màng"
+    },
+    "16": {
+      "issue": "Dịch đảo ngược '莽金刚' thành 'Mông Cương Kim'. '莽金刚' nghĩa là Mãng Kim Cương (Kim Cương hoang dã/mãng phu).",
+      "suggestion": "Mãng Kim Cương"
+    },
+    "17": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '仕女'",
+      "suggestion": "Từ con hẻm phía trước bước ra một thiếu nữ ôm đàn, mặc trang phục cung nữ màu trắng phất phơ..."
+    },
+    "23": {
+      "issue": "Dịch sai tên bài thơ '易水寒' (Dịch thủy hàn), '风萧兮兮' là sai chính tả tiếng Trung gốc (đáng ra là 风萧萧兮)",
+      "suggestion": "Nghĩ mà xem, giữa khúc “Phong tiêu tiêu hề Dịch thủy hàn”, mình chắp tay sau lưng xuất hiện, cảm giác đó thật là hào khí!"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '顶着'",
+      "suggestion": "Đến lúc đó, đội trên đầu nhạc nền và “thơ hiệu” như vậy mà cận chiến với kẻ địch..."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lỗi lậm cấu trúc Hán '分道扬镰' (đáng ra là 分道扬镳 - phân đạo dương tiêu), và sót chữ Hán '惨遭'",
+      "suggestion": "“Sau khi đến thượng nguồn sông Bùi Hà, mấy bộ tộc chúng ta cuối cùng quyết định mỗi người một ngả, tự mình quay về phía tây, kết quả nhiều vị thủ lĩnh thảm tao độc thủ, gây ra hỗn loạn..."
+    },
+    "42": {
+      "issue": "Cụm từ ‘xuất hiện trước quân doanh’ dịch từ ‘现身军前’ chưa chính xác về không gian chiến trận cổ đại, nên dịch là ‘trước ba quân’ hoặc ‘trước trận tiền’.",
+      "suggestion": "chỉ cần hắn xuất hiện trước trận tiền"
+    },
+    "52": {
+      "issue": "Cụm từ ‘thần kinh mặt của mình sẽ bị rối loạn’ nghe mang màu sắc y học hiện đại, văn phong võ hiệp nên dùng từ thuần Hán Việt hoặc uyển chuyển hơn như ‘liệt cơ mặt’ hoặc ‘cứng đờ mặt’.",
+      "suggestion": "mặt của mình sắp bị cứng đờ rồi"
+    }
+  }
+}

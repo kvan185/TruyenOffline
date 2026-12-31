@@ -1,0 +1,65 @@
+{
+  "id": 44,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 3,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Thành ngữ dịch sai: 'quan thạch sơn chi thạch' là chép lộn xộn từ 'tha sơn chi thạch', và cần dịch nghĩa thành 'lấy đá núi khác'.",
+      "suggestion": "lấy đá núi khác mài ngọc mình"
+    },
+    "7": {
+      "issue": "Cụm 'ý của Mạnh Kỳ chỉ vào đâu' nghe rất văn nói hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "Giang Chỉ Vi hiểu Mạnh Kỳ đang ám chỉ điều gì"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '旋即' chưa được dịch.",
+      "suggestion": "rồi thoáng chốc giãn ra"
+    },
+    "13": {
+      "issue": "Từ 'hân hân' dịch từ '氤氲' (ân uyên/mịt mờ) là không chính xác.",
+      "suggestion": "bị khí mờ ảo bao bọc"
+    },
+    "20": {
+      "issue": "Câu 'tráng lệ kiếm ý trong lòng' lậm cấu trúc Hán và từ ngữ chưa thuần Việt.; Cụm 'đại phàm người hiểu rõ' cấu trúc chưa mượt.",
+      "suggestion": "phàm là ai hiểu rõ"
+    },
+    "25": {
+      "issue": "Cụm 'nhất quán tín ngưỡng đạo chuyên tâm' nghe rất cứng và Hán Việt.",
+      "suggestion": "luôn tin theo con đường chuyên tâm"
+    },
+    "27": {
+      "issue": "Thiếu từ sau chữ 'động'.",
+      "suggestion": "Mạnh Kỳ trong lòng khẽ động"
+    },
+    "31": {
+      "issue": "Dịch '截天七剑' là 'Cắt Thiên Thất Kiếm' nghe thô, thông thường nên dịch thoát ý hoặc giữ nguyên âm Hán Việt (Tiệt Thiên Thất Kiếm) cho phong cách tiên hiệp.",
+      "suggestion": "“Tiệt Thiên Thất Kiếm”"
+    },
+    "35": {
+      "issue": "Cụm 'mò ra vấn đề' dùng từ 'mò ra' chưa phù hợp văn cảnh tu tiên trang trọng.",
+      "suggestion": "tìm ra vấn đề"
+    },
+    "37": {
+      "issue": "Dịch '真武七截经' thành 'Chân Võ Thất Cắt Kinh' là dịch nghĩa sai lầm (截 ở đây là chặt/cắt trong Tịch Tà/Thất Tiệt, nhưng tên bộ kinh chuẩn phong cách võ hiệp phải là Chân Võ Thất Tiệt Kinh hoặc giữ nguyên).; Cụm 'dài về Thái Cực thủ thế' là lỗi lậm convert (擅长 dịch thành dài về).",
+      "suggestion": "tuy giỏi về thế thủ của Thái Cực"
+    },
+    "39": {
+      "issue": "Từ 'Ngọc Thập' là lỗi dịch sai chữ 小册 (tiểu sách - sách nhỏ/sổ nhỏ).; Dịch sai tên bộ kinh 'Chân Võ Thất Cắt Kinh'.",
+      "suggestion": "Chân Võ Thất Tiệt Kinh"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '歧途' chưa được dịch.",
+      "suggestion": "Hóa ra mấy năm qua, ta ngày càng đi lạc đường, mà lại là loại đường rẽ rất khó phát hiện, hai trăm Thiện Công quả là đáng giá!"
+    },
+    "45": {
+      "issue": "Dùng từ 'linh lợi' không hợp cho kiếm pháp (thường dùng 'lợi hại' hoặc 'sắc bén').",
+      "suggestion": "“Trương sư huynh tu luyện Chân Võ Thất Tiết Kinh, giỏi về thái cực thủ thế, Giang cô nương kiếm ý bức người, kiếm pháp lăng lệ, hai người bổ sung cho nhau..."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm từ Hán Việt '七十二' chưa dịch.",
+      "suggestion": "...phần thưởng của Bồ Đề Viện chắc chắn là để ngươi chọn Súc Khí thiên trong bảy mươi hai tuyệt kỹ loại không phải chiêu thức..."
+    }
+  }
+}

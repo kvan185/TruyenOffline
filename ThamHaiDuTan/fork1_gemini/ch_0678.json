@@ -1,0 +1,41 @@
+{
+  "id": 678,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 4,
+  "flagged_count": 8,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Lọt chữ Hán '坦然' trong câu dịch",
+      "suggestion": "Cô chỉ bình thản đón nhận ánh nhìn của Duncan"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Dịch '生命形式' thành 'hình thức sinh tồn' là chưa chuẩn, từ chính xác là 'hình thức sống' hoặc 'dạng sống'.",
+      "suggestion": "Ít nhất là với dạng sống hiện tại của phàm nhân..."
+    },
+    "24": {
+      "issue": "Dịch '从亚空间幸存' (sống sót khỏi á không gian) thành 'sống sót từ Á Không Gian' nghe trúc trắc.",
+      "suggestion": "Không ai có thể sống sót khi đi ra từ Á Không Gian..."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '坦然' chưa được dịch.",
+      "suggestion": "Duncan lắc đầu, thái độ của anh khá thản nhiên..."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch từ 'khiêu渎' (亵渎)",
+      "suggestion": "những tạo vật báng bổ/亵渎"
+    },
+    "43": {
+      "issue": "Dịch lặp và cứng cụm '长久隐藏在永恒帷幕中'",
+      "suggestion": "một 'thuộc địa Màn Trướng' ẩn náu lâu dài sau lớp Màn Trướng Vĩnh Cửu"
+    }
+  }
+}

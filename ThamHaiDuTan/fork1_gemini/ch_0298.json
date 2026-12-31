@@ -1,0 +1,37 @@
+{
+  "id": 298,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 4,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '幽邃' trong 'quỷ幽邃'.",
+      "suggestion": "quỷ u uất hoặc quỷ sâu thẳm"
+    },
+    "17": {
+      "issue": "Còn sót dấu '**'; Lỗi định dạng markdown ** ở cuối câu.",
+      "suggestion": "mấy hũ bùn?"
+    },
+    "27": {
+      "issue": "Thiếu từ dịch cho '它没有发生躁动现象'",
+      "suggestion": "\"Điều duy nhất có thể xác định lúc này là, thi thể được đưa đến nghĩa trang số 4 chắc chắn là 'thật', nó không xảy ra hiện tượng bạo động, cũng không tan rã...\""
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lặp từ 'Thâm U Thâm U' và dịch nhầm '告死鸟恶魔' (Ác ma Cố Tước/Chim báo tử) thành 'Ác Quỷ Báo Tử'",
+      "suggestion": "\"...đã kéo chủ nhân của mình trốn vào Thâm U... con ác ma Cố Tước của cô ta đã phát điên... rơi xuống Thâm U mà không có sự bảo hộ.\""
+    },
+    "46": {
+      "issue": "Thiếu vắng chủ ngữ 'còn cô bé' khiến câu sau ('giám sát...') dễ hiểu nhầm là Nina tự giám sát chính mình hoặc lủng củng.",
+      "suggestion": "Duncan vừa bước vào đã thấy Morris đang chấm bài tập cho Nina, còn Nina thì ngồi ở bàn bên cạnh, giám sát Shirley, A Cẩu và Alice luyện viết từ."
+    },
+    "62": {
+      "issue": "Lọt tiếng Anh 'PTSD'",
+      "suggestion": "“chỉ là cô ấy hơi bị rối loạn căng thẳng sau sang chấn.”"
+    }
+  }
+}

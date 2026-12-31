@@ -1,0 +1,29 @@
+{
+  "id": 369,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Đại từ 'anh' ở 'anh thực sự để tâm đến chuyện này' không phù hợp vì nhân vật 莫里斯 (Morris) là một ông lão lớn tuổi.",
+      "suggestion": "Đổi 'anh' thành 'ông'."
+    },
+    "10": {
+      "issue": "Đại từ 'anh' ở 'dù giờ anh đã quen' chưa chính xác với nhân vật Morris (lão giáo sư/học giả).",
+      "suggestion": "Đổi 'anh' thành 'lão' hoặc 'ông'."
+    },
+    "21": {
+      "issue": "Lỗi lặp từ 'rưng rưng nước mắt'",
+      "suggestion": "mắt rưng rưng,"
+    },
+    "28": {
+      "issue": "Dịch chưa thoát ý, 'cũng quấn băng bó...' nghe hơi cứng và tối nghĩa",
+      "suggestion": "Cũng quấn đầy băng gạc..."
+    },
+    "49": {
+      "issue": "Câu 'bước chân lên' nghe cứng và chưa thuần Việt trong ngữ cảnh bước vào phòng.",
+      "suggestion": "bước vào trong."
+    }
+  }
+}

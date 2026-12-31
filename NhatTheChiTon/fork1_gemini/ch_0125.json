@@ -1,0 +1,61 @@
+{
+  "id": 125,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "0": {
+      "issue": "Lọt chữ Hán '汉子' trong câu dịch tiếng Việt.",
+      "suggestion": "Khi người đàn ông trung niên tiến gần khu rừng, Mạnh Kỳ sáng bừng mắt, nhìn thấy một gã hán tử mặt đen đội mũ nỉ, lợi dụng cây cối và đá tảng để che giấu thân hình, lặng lẽ bám theo phía sau."
+    },
+    "2": {
+      "issue": "Dịch nhầm '长华寺内' (trong Chân Thường Tự/Trường Hoa Tự) và cụm '对面的规矩' (quy củ của đối phương/chùa đối diện). Chữ '段向非' đã bị đổi thành 'Đoạn Hưởng Phi' (đúng là Đoạn Hướng Phi). Cụm '差强人意' tiếng Hán nghĩa là tạm được, không quá tệ, nhưng tiếng Việt dịch là 'dở tệ' là ngược nghĩa.",
+      "suggestion": "Mạnh Kỳ ở trong chùa phải giữ quy củ, trước mặt Đoạn Hướng Phi và những người khác lại phải duy trì hình tượng cao tăng, đã tròn hai tháng không được ăn thịt đàng hoàng... hương vị quả thật chỉ tạm chấp nhận được."
+    },
+    "3": {
+      "issue": "Cụm '干粮' dịch là 'khô lương' nghe Hán Việt cứng nhắc. Từ 'lũm' hoặc 'lương khô' thuần Việt hơn.",
+      "suggestion": "Mà sau khi trở về, cùng Cố Trường Thanh vội vã đi qua Hãn Hải, chỉ dựa vào lương khô để no bụng..."
+    },
+    "11": {
+      "issue": "Cụm '好大的胆子' dịch là 'Dám lớn thật' là sai ngữ pháp/nghĩa tiếng Việt.",
+      "suggestion": "Gan lớn thật, bị Tắc La Cư phát lệnh truy sát bằng tà đao mà còn dám quay về Lưu Sa Tập."
+    },
+    "12": {
+      "issue": "Câu '乔装打扮非专业水准的情况下' dịch thoát ý nhưng hơi lủng củng. '外景境' nên dịch là 'cảnh giới Ngoại Cảnh' hoặc 'cảnh giới ngoại cảnh'.",
+      "suggestion": "Mạnh Kỳ không hy vọng với trình độ cải trang không chuyên nghiệp của mình mà có thể qua mắt Khúc Cửu Nương từng đối mặt với hắn, dù sao nàng cũng là cao thủ cảnh giới Ngoại Cảnh..."
+    },
+    "14": {
+      "issue": "Từ '逃出' bị dịch nhầm thành 'chạy trốn/thò tay' thành 'Vẫn phải lấy ra'. '骂过骂' nghĩa là thầm mắng, lẩm bẩm mắng.",
+      "suggestion": "Đi cướp luôn đi thì hơn! Mạnh Kỳ thầm mắng trong bụng. Cuối cùng vẫn phải lấy ra một viên ngọc đỏ như máu, một viên ngọc xanh biếc trong suốt: 'Ba câu hỏi.'"
+    },
+    "18": {
+      "issue": "Dùng sai chữ Hán/ký tự đặc biệt '著' (trong 争取著).",
+      "suggestion": "\"Còn một câu hỏi chưa hỏi.\" Mạnh Kỳ cố gắng tranh thủ quyền lợi của mình."
+    },
+    "19": {
+      "issue": "Từ '不耐烦' dịch là 'bất nhẫn' là sai nghĩa (bất nhẫn là nhẫn tâm, không nỡ). Phải là thiếu kiên nhẫn / không kiên nhẫn.",
+      "suggestion": "Khúc Cửu Nương ánh mắt mơ màng, nghịch ngợm viên ngọc trong tay, thiếu kiên nhẫn nói: 'Hỏi nhanh lên.'"
+    },
+    "31": {
+      "issue": "Lỗi chính tả dấu tiếng Việt (寬慰著 ->寬慰著/an ủi)",
+      "suggestion": "Thay thế ký tự lỗi font chữ cuối câu nếu có, hoặc kiểm tra lại bản dịch: an ủi Cố Trường Thanh."
+    },
+    "33": {
+      "issue": "Cụm 'miệng nhanh hơn não' hơi mang văn phong hiện đại/meme so với văn cảnh võ hiệp cổ trang.",
+      "suggestion": "thực ra là do hắn nhất thời lỡ lời!"
+    },
+    "40": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

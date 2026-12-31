@@ -1,0 +1,61 @@
+{
+  "id": 29,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "20": {
+      "issue": "Đoạn 'Đời ta là do Giang cô nương phát tâm cứu vớt' dịch sai nghĩa chữ '发善心捡回来的' (do Giang cô nương tốt bụng nhặt về/cứu về), và vế sau 'cô nương cũng nên phát chút thiện tâm đi' lầm lẫn về chủ ngữ (thực ra là Mạnh Kỳ tự nhủ bản thân mình cũng nên phát thiện tâm).",
+      "suggestion": "“Nếu cái mạng này của ta là do Giang cô nương nổi lòng từ bi nhặt về cứu sống, thì trong lúc không nguy hiểm, ta cũng nên nổi lòng từ bi một phen vậy.”"
+    },
+    "23": {
+      "issue": "Cụm 'không chịu chịu khổ' bị lặp từ 'chịu'.",
+      "suggestion": "Nếu nàng vẫn cứ khóc lóc thảm thiết, không chịu khổ nổi, được nuông chiều từ nhỏ..."
+    },
+    "25": {
+      "issue": "Dịch '侧前方齐正言死板著的脸庞' thành 'gương mặt cứng đờ của Tề Chính Ngôn ở phía trước bên cạnh' nghe cứng và lậm cấu trúc.",
+      "suggestion": "Quay đầu lại, Mạnh Kỳ nhìn thấy gương mặt cứng ngắc của Tề Chính Ngôn ở phía trước bên chéo, trong lòng chợt động."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '拉近' trong câu dịch.",
+      "suggestion": "Ừm, phải tạo quan hệ, kéo lại gần khoảng cách chút."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '扬起' chưa dịch",
+      "suggestion": "cuốn lên không ít bụi bặm"
+    },
+    "43": {
+      "issue": "Dùng từ 'hàng lang' (hành lang) cho '货郎' (anh bán hàng rong), dịch sai nghĩa. Đồng thời 'hàng lang gánh hàng' nghe lủng củng",
+      "suggestion": "một bàn là tiểu thương gánh hàng rong"
+    },
+    "45": {
+      "issue": "Dùng từ 'hàng lang' cho '货郎' (anh bán hàng rong)",
+      "suggestion": "tên tiểu thương gánh hàng rong"
+    },
+    "47": {
+      "issue": "Dùng từ 'hàng lang' cho '货郎' (anh bán hàng rong)",
+      "suggestion": "tên tiểu thương gánh hàng rong"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '骏马' chưa dịch",
+      "suggestion": "tuấn mã"
+    },
+    "57": {
+      "issue": "Bản gốc ghi '妖僧' (yêu tăng) nhưng bản dịch dịch thành 'yêu đạo'",
+      "suggestion": "yêu tăng"
+    },
+    "61": {
+      "issue": "Câu gốc '堆满笑意' (nở nụ cười đầy mặt) bị dịch thành 'mặt đầy nếp nhăn cười híp mắt' làm lệch nghĩa và thêm thắt chi tiết.",
+      "suggestion": "Lão đầu tóc bạc phơ, lưng còng, nở nụ cười đầy mặt đáp lễ: “Lão phu xưa nay vốn tin Phật, đại sư cứ tự nhiên hỏi.”"
+    },
+    "67": {
+      "issue": "Cụm 'tưạ tảng/trực tiếp' ở đây dịch từ '居然直接动手' là chưa mượt, 'Hắn dám ra tay trực tiếp như vậy?' có vẻ hơi văn xuôi hiện đại.",
+      "suggestion": "Hắn vậy mà lại ra tay ngay? Chẳng lẽ thính lực của hắn vượt xa người thường?"
+    },
+    "70": {
+      "issue": "Từ '唉' gốc là tiếng thở dài (Ai / Ô hay), bản dịch ghi là 'Hừ' làm đổi thái độ thành hằn học.",
+      "suggestion": "Êm dịu một tiếng, lão già kéo nhị khẽ thở dài..."
+    }
+  }
+}

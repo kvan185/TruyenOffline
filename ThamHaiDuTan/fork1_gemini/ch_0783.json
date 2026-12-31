@@ -1,0 +1,29 @@
+{
+  "id": 783,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: 具备",
+      "suggestion": "Một ‘bản thiết kế’ hoàn toàn không bị ô nhiễm, đồng thời có ‘tính tự nhất quán’ và ‘tính hoàn chỉnh’!"
+    },
+    "31": {
+      "issue": "Đại từ nhân xưng 'Ngài' chưa đồng nhất với văn cảnh và sắc thái mỉa mai nhẹ/nhỏ bé của nguyên tác.",
+      "suggestion": "Họ chỉ là những vị “thần” nhỏ bé — một máy chủ chính trên con tàu, một người ghi chép lịch sử trên hành tinh, một nữ hoàng thú biển chỉ có thể che chở cho một vùng biển, hay một thần linh nguyên thủy cai quản cái chết và nghi lễ hiến tế; nhận thức và ký ức của họ về thế giới cũ còn chưa đủ để phác họa nên các vì sao."
+    },
+    "44": {
+      "issue": "Câu 'chỉ khi anh đến nơi này, nó mới có thể trao nó cho anh' lặp từ 'nó' và 'anh' gây cồng kềnh, cấu trúc Hán Việt.",
+      "suggestion": "Tàu Lĩnh Hàng 2 nói rằng chỉ khi anh đến đây mới có thể giao vật này cho anh"
+    },
+    "49": {
+      "issue": "Từ '长长舒了口气' dịch là 'thở dài' là chưa chính xác nghĩa gốc (phải là thở phào nhẹ nhõm / thở ra một hơi thật dài).",
+      "suggestion": "Duncan thở phào một hơi dài, cất chiếc chìa khóa sát người: “...Tất nhiên, nó rất hữu dụng.”"
+    },
+    "50": {
+      "issue": "Từ '幻象' ở đây dịch là 'Ả ảnh' nghe không tự nhiên trong ngữ cảnh bóng ma/ảo ảnh của nhân vật.",
+      "suggestion": "Ảo ảnh của Gomona khẽ gật đầu: “Vậy thì, đó là tất cả.”"
+    }
+  }
+}

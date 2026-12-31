@@ -1,0 +1,29 @@
+{
+  "id": 397,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "14": {
+      "issue": "Lọt tiếng Anh 'fidget with'",
+      "suggestion": "đang xoay vần / đang nghịch ngợm"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Lỗi chính tả/gõ nhầm trong tiếng Việt: 'Nữ Hoàng Sương Giá trị thành bang'",
+      "suggestion": "Nữ Hoàng Sương Giá trị thành bang -> Nữ Hoàng Sương Giá thống trị thành bang"
+    },
+    "40": {
+      "issue": "Cụm từ 'lại không dùng' dịch từ '倒是没有用' chưa thoát ý (chữ 'đảo thị' ở đây mang sắc thái ngạc nhiên, kiểu 'hôm nay ngạc nhiên là không dùng'). Câu cuối 'đi bộ bình thường ra vào qua cửa ư' hơi lủng củng.",
+      "suggestion": "…Hôm nay ngạc nhiên là quý bà Agatha không dùng ‘Xám Gió’ để đi đường… Thì ra bà ấy cũng biết đi ra đi vào bình thường bằng cửa chính cơ à?"
+    }
+  }
+}

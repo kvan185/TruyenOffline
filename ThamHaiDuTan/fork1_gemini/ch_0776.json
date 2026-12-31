@@ -1,0 +1,25 @@
+{
+  "id": 776,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "24": {
+      "issue": "Dùng từ 'đội hạm trung gian' không tự nhiên bằng 'hạm đội trung gian' hoặc 'hạm đội điều đình'.",
+      "suggestion": "Đội hạm trung gian -> Hạm đội điều đình"
+    },
+    "34": {
+      "issue": "Cụm 'thở ra một hơi dài' dịch từ '呼了口气' (thở ra một hơi) làm tăng thêm độ dài không cần thiết so với gốc.",
+      "suggestion": "thở ra một hơi dài -> thở ra một hơi"
+    },
+    "42": {
+      "issue": "Lỗi chính tả từ 'buộc mẻ' hoặc sai từ 'bawah men' (部下门 dịch thành 'từng người lính dưới quyền' nhưng '部下们' là các thuộc hạ).",
+      "suggestion": "khống chế các thuộc hạ của mình"
+    },
+    "43": {
+      "issue": "Cụm 'Trong tầm nhìn ngoại vi' hơi cứng và mang phong cách dịch máy.",
+      "suggestion": "Từ khóe mắt, anh lại thấy..."
+    }
+  }
+}

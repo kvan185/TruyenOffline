@@ -1,0 +1,21 @@
+{
+  "id": 555,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "25": {
+      "issue": "Từ 'nhảy cóc ý thức' chưa thực sự tự nhiên trong văn phong tiếng Việt kỳ ảo/SCP.",
+      "suggestion": "chuyển dịch thành 'nhảy vọt tâm trí' hoặc 'chuyển dịch tâm trí'"
+    },
+    "26": {
+      "issue": "Cụm 'con người lại là yếu tố ít nhất' lủng củng và Hán Việt.",
+      "suggestion": "thay bằng 'con người lại là ít nhất' hoặc 'số lượng con người lại là ít nhất'"
+    },
+    "27": {
+      "issue": "Cụm 'xuất hiện bất ngờ trên thị trường' (集市) có thể chưa sát nghĩa nếu bối cảnh là chợ búa hoặc khu phố chợ.",
+      "suggestion": "kiểm tra lại từ '集市', có thể dịch là 'khu chợ' thay vì 'thị trường'"
+    }
+  }
+}

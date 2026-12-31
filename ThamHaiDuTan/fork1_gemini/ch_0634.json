@@ -1,0 +1,37 @@
+{
+  "id": 634,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "30": {
+      "issue": "Đại từ và tên nhân vật không đồng nhất so với các câu trước (Rabbi/Rabbit đổi loạn xạ, xưng hô ngô nghê)",
+      "suggestion": "Sửa lại cho khớp với bản dịch trước: \"Thế thì... Rabi bây giờ phải làm sao?\" và \"Rabi hiểu rồi!!!\""
+    },
+    "31": {
+      "issue": "Tên nhân vật bị đổi cách viết chính tả (Lucrécia -> Lucrèce cho đồng bộ)",
+      "suggestion": "Đổi Lucrécia thành Lucrèce."
+    },
+    "32": {
+      "issue": "Lọt tiếng Anh 'Rabbit' và tên không đồng bộ",
+      "suggestion": "Sửa thành: \"Rabi hiểu rồi!!!\""
+    },
+    "33": {
+      "issue": "Tên nhân vật bị đổi cách viết chính tả",
+      "suggestion": "Đổi Lucrécia thành Lucrèce."
+    },
+    "35": {
+      "issue": "Tên nhân vật bị đổi cách viết chính tả",
+      "suggestion": "Đổi Lucrécia thành Lucrèce."
+    },
+    "37": {
+      "issue": "Tên nhân vật bị đổi cách viết chính tả",
+      "suggestion": "Đổi Lucrécia thành Lucrèce."
+    },
+    "47": {
+      "issue": "Cụm 'lũ giáo phái' chưa chính xác nghĩa gốc '邪教徒' (tên tà giáo đồ / lũ tín đồ tà giáo).",
+      "suggestion": "Tôi biết tại sao lũ tín đồ tà giáo kia không đến nữa rồi — Chạy đi!!"
+    }
+  }
+}

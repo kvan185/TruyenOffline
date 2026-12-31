@@ -1,0 +1,37 @@
+{
+  "id": 374,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "12": {
+      "issue": "Đại từ nhảy ngôi ('cậu/anh' chuyển sang 'cha'), trong bản dịch tiếng Việt đang xưng hô 'cha - con' hoặc 'cha - ngươi' tùy đoạn nhưng ở câu [12] 'cậu ăn chưa' và [13] 'Cậu nên ăn trưa' dùng 'cậu' chưa chuẩn với quan hệ cha con.",
+      "suggestion": "Chỉnh lại xưng hô cho nhất quán (ví dụ: 'con ăn chưa?', 'Con nên ăn trưa...')."
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi: Tirian đang tự xưng 'tôi' ở câu [14], [15], [16] nhưng sang câu [19] lại đột ngột xưng 'Ta' ('... Ta không tin...', '... mối quan hệ của ta...').",
+      "suggestion": "Đổi 'Ta' thành 'tôi' cho khớp với các câu trước của Tirian."
+    },
+    "20": {
+      "issue": "Cụm từ 'tất cả những mối quan hệ phát hiện ra động tĩnh' dịch từ '所有察觉到动静的线人的认知' là sai nghĩa. 线人 ở đây là chỉ 'chỉ điểm viên', 'nguồn tin', 'cộng tác viên' chứ không phải 'mối quan hệ'.",
+      "suggestion": "tất cả nhận thức của những chỉ điểm viên phát hiện ra động tĩnh"
+    },
+    "33": {
+      "issue": "Lỗi chính tả/dùng từ: 'lau đi lau lại mắt' nhưng câu gốc là '拿下眼睛擦了又擦' (tháo kính ra lau đi lau lại) vì vế sau có nhắc đến 'đeo kính gọng vàng'.",
+      "suggestion": "tháo kính ra lau đi lau lại"
+    },
+    "36": {
+      "issue": "Cụm 'và một bữa ăn của một đứa trẻ' (一顿一个小朋友) là câu thành ngữ mạng Trung Quốc có nghĩa 'một đứa trẻ ăn một trận đòn' hoặc ý chỉ đại ma đầu ăn thịt trẻ con, dịch sát nghĩa đen thành 'một bữa một đứa trẻ' nghe rất tối nghĩa và lạc điệu trong văn cảnh kỳ ảo.",
+      "suggestion": "những đứa trẻ bị bắt đi mỗi ngày một đứa"
+    },
+    "42": {
+      "issue": "Câu 'Ý nghĩa là gì?' chưa tự nhiên trong ngữ cảnh hỏi tín hiệu đèn.",
+      "suggestion": "“Nó có ý nghĩa gì?” hoặc “Là có ý gì?”"
+    },
+    "46": {
+      "issue": "Lỗi chính tả '眨眼的' bị dịch thành 'chú ý hơn cả', từ gốc là 'chói mắt/lóa mắt' nhưng bị lặp từ chói mắt ở vế trước, tuy nhiên 'tôn quý của những kẻ bất tử' nghe rất cứng và tối nghĩa.",
+      "suggestion": "nhưng điều còn chói mắt hơn cả bộ trang phục ấy, chính là sự uy nghiêm của những kẻ bất tử."
+    }
+  }
+}

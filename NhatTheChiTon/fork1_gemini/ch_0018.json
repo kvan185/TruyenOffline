@@ -1,0 +1,81 @@
+{
+  "id": 18,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 4,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề 'Quy Hồi' thuần Hán Việt, nghe cứng và không tự nhiên trong văn cảnh kiếm hiệp.",
+      "suggestion": "Trở Về"
+    },
+    "2": {
+      "issue": "Cụm 'cơ nhục da thịt' lậm cấu trúc Hán (肌肉皮肤), thứ tự từ trong tiếng Việt ngược lại.",
+      "suggestion": "da thịt cơ bắp"
+    },
+    "4": {
+      "issue": "Dùng ký tự chữ Phồn thể '著' trong 'thông suốt một phần huyệt đạo, không ngừng phát triển lớn mạnh, đồng thời tôi luyện những huyệt đạo ấy...'",
+      "suggestion": "thông suốt một phần huyệt đạo, không ngừng phát triển lớn mạnh, đồng thời tôi luyện những huyệt đạo ấy"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Dịch '童叟无欺' thành 'đồng lão vô欺' vừa giữ nguyên chữ Hán vừa sai thành ngữ gốc (童叟无欺 là đồng ấu lão ấu vô khi / đồng sở vô khi, dịch chuẩn là không lừa gạt người già trẻ nhỏ).",
+      "suggestion": "trẻ già không gạt"
+    },
+    "16": {
+      "issue": "Cụm 'cười nửa miệng' không chuẩn xác bằng 'cười như không cười' hoặc 'cười nụ cười không phải nụ cười'.",
+      "suggestion": "cười như không cười"
+    },
+    "22": {
+      "issue": "Dịch cụm '童叟无欺' thành 'không lừa người già trẻ' nghe rất thô và văn phong hiện đại, không phù hợp với văn phong võ hiệp.",
+      "suggestion": "Thiết Bố Sam này quả thực trước sau như một, không phân biệt già trẻ"
+    },
+    "28": {
+      "issue": "Câu dịch 'nàng cũng gọi Mạnh Kỳ là tiểu tăng theo Giang Chỉ Vi' bị lủng củng, lặp từ.",
+      "suggestion": "Không biết từ lúc nào, nàng cũng hùa theo Giang Chỉ Vi gọi Mạnh Kỳ là tiểu tăng."
+    },
+    "30": {
+      "issue": "Từ 'giấy tờ' không phù hợp trong ngữ cảnh cổ trang/võ hiệp khi nói về chất giấy của bí kíp.",
+      "suggestion": "bề ngoài cũng xám xịt, nhưng chất giấy hãy còn rất mới."
+    },
+    "32": {
+      "issue": "Tên các bộ kiếm pháp bị dính liền nhau do thiếu dấu phẩy trong bản gốc hoặc bản dịch làm đứt quãng mạch đọc.",
+      "suggestion": "chỉ dừng lại một chút trên các bộ kiếm pháp như Tiệt Thiên Thập Tam Kiếm, Thái Thượng Kiếm Kinh, Vô Sinh Thập Tam Kiếm, Tiên Thụ Trường Sinh Kiếm, Chỉ Nga Kiếm Pháp, Khảm Hư Kiếm Pháp, Độc Cô Cửu Kiếm..."
+    },
+    "35": {
+      "issue": "Dịch sai con số trong tên kiếm pháp: '一百零八剑' là 108 kiếm (Bách Lát Bát Kiếm), bản dịch ghi 'Bách Bát Thập Bát Kiếm' là 188 kiếm.",
+      "suggestion": "đổi lấy “Hôn Thiên Hắc Địa” trong “Thiên Tàn Địa Khuyết Bách Lát Kiếm”"
+    },
+    "53": {
+      "issue": "Dùng từ 'ngọc phách' chưa chính xác với '玉册' (ngọc sách/thẻ ngọc).",
+      "suggestion": "Đổi 'ngọc phách' thành 'thẻ ngọc' hoặc 'ngọc sách'."
+    },
+    "54": {
+      "issue": "Cụm 'bí truyền kiếm pháp' lậm cấu trúc Hán, tiếng Việt tự nhiên hơn là 'kiếm pháp bí truyền'.",
+      "suggestion": "Đổi 'bí truyền kiếm pháp' thành 'kiếm pháp bí truyền'."
+    },
+    "56": {
+      "issue": "Dịch '这逼格太高了' thành 'Bậc vị này quá cao rồi' không bắt được nét nghĩa tiếng lóng 'bức cách' (độ ngầu/sang chảnh/ra dáng cao thủ).",
+      "suggestion": "Đổi thành 'Kiểu cách này cao quá vậy!' hoặc 'Độ ngầu này cao thật!'"
+    },
+    "57": {
+      "issue": "Lỗi chính tả tên phái: 'Hăng Sơn Phái' phải là 'Hành Sơn Phái', 'Tiếu Ngạo Giang Hồ' cần viết hoa đúng tên tác phẩm.",
+      "suggestion": "Đổi 'Hăng Sơn Phái' thành 'Hành Sơn Phái' và 'Tiếu Ngạo Giang Hồ' thành 'Tiếu ngạo giang hồ'."
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'nhãn quang như炬' trong câu thoại tiếng Việt.",
+      "suggestion": "Thích Hạ cười吟吟, chắp tay thi lễ: “Sư huynh Trương nhãn quang như đuốc, chút tâm tư của muội muội này khó lòng giấu được huynh. Ta để mắt đến phương thức chế tạo và sử dụng ‘Đường Hoa’.”"
+    },
+    "65": {
+      "issue": "Còn sót dấu '**'; Lọt ký tự đặc biệt '**' tại vị trí CN che giấu từ ngữ.",
+      "suggestion": "“Ừ, ta ban đầu nghĩ võ công của mình chưa đủ, muốn tìm vài loại ám khí lợi hại và bảo giáp để phòng thân.” Mạnh Kỳ đành phải giải thích như vậy."
+    },
+    "77": {
+      "issue": "Lỗi chính tả '戴带'.",
+      "suggestion": "“Ồ, Tiểu Ngọc Phật…” Vui mừng phát hiện mọi thứ đã đổi vẫn còn nguyên vẹn, Mạnh Kỳ bỗng nhận ra chiếc Tiểu Ngọc Phật mang theo người đã nứt thành hai mảnh, không còn cảm giác thông suốt, ấm áp và an nhiên như trước nữa."
+    }
+  }
+}

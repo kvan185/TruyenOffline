@@ -1,0 +1,69 @@
+{
+  "id": 180,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Thành ngữ '浑水摸鱼' dịch là 'hùn nước vẩn bắt cá' nghe rất kỳ quái và sai chính tả/nghĩa.",
+      "suggestion": "Hồng thủy mạc ngư, hoặc đục nước béo cò / nhân cơ hội kiếm chác."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm chữ Hán trong câu thoại: 'đã带着 thủ hạ rời đi'.",
+      "suggestion": "đã dẫn thủ hạ rời đi / đã mang theo thủ hạ rời đi"
+    },
+    "22": {
+      "issue": "Thiếu vế dịch của cụm từ '腹诽了' (oán thầm, bất mãn trong lòng nhưng không nói ra).",
+      "suggestion": "Mạnh Kỳ đành bất lực oán thầm trong lòng."
+    },
+    "23": {
+      "issue": "Lặp từ 'giết người' (giết người phóng hỏa, cướp của giết người).",
+      "suggestion": "Mây đen che trăng, đêm tối mịt mùng, chính là cơ hội tốt để giết người phóng hỏa, cướp bóc nhà cửa."
+    },
+    "24": {
+      "issue": "Dùng từ 'y phục hành đêm' nghe hơi cứng, võ hiệp thường dùng 'dạ hành y'.",
+      "suggestion": "Mạnh Kỳ và Nguyễn Ngọc Thư mỗi người thay một bộ dạ hành y, ẩn nấp trên tán cây, bên cạnh là La Thắng Y."
+    },
+    "27": {
+      "issue": "Cụm 'bá vương ngạnh thượng cung' (ép buộc) dịch thành 'dùng sức mạnh áp đảo' làm mất đi sắc thái biểu đạt nguyên gốc.",
+      "suggestion": "Việc cấp bách, chỉ có tối nay, không thể chờ thời cơ tốt, mà những người có mặt đều không ai giỏi dùng độc, đành phải liều mạng xông lên vậy!"
+    },
+    "28": {
+      "issue": "Dùng từ 'dặn dò' nhưng lại để chữ 's' trong 'dặn dò[s]'.",
+      "suggestion": "“Ngươi ở ngoài tiếp ứng, khi cần thiết dùng tiếng đàn để dọa hoặc đánh lạc hướng kẻ địch.” Mạnh Kỳ dặn dò Nguyễn Ngọc Thư."
+    },
+    "33": {
+      "issue": "Dùng chữ 's' ở cuối từ 'đánh giá[s]'.",
+      "suggestion": "Khinh công của hắn không tính là giỏi, nhưng cũng có chỗ đặc biệt... Mạnh Kỳ vô thức đánh giá công lực của La Thắng Y."
+    },
+    "35": {
+      "issue": "Câu văn dịch thoát ý nhưng 'thị giác, thính giác và khứu giác căn bản không thể phát hiện ra' nghe hơi văn phong hiện đại/khoa học.",
+      "suggestion": "Mạnh Kỳ giữa mày căng tức, thần thức tỏa ra, vừa cảm nhận bốn phương, vừa bao trùm toàn thân, trong bóng tối tựa như quỷ mị vô hình, thân ảnh nhạt nhòa, bằng mắt thường, tai nghe hay khứu giác đều căn bản không phát hiện ra được."
+    },
+    "40": {
+      "issue": "Cụm từ 'lập tức mở ra' dịch từ '旋即已开' là chưa chính xác trong văn cảnh tuần tra (quét mắt qua rồi thu về/lướt qua)",
+      "suggestion": "rồi nhanh chóng lướt qua"
+    },
+    "44": {
+      "issue": "Từ 'bò sát' dùng cho người nghe không tự nhiên, lậm cấu trúc Hán",
+      "suggestion": "Thân hình gần như bò rạp"
+    },
+    "54": {
+      "issue": "Cụm 'thành hoàng thành kính' là lỗi dịch máy hoặc gõ nhầm Hán Việt",
+      "suggestion": "Hắn nơm nớp lo sợ nói"
+    },
+    "63": {
+      "issue": "Hắn trái chưởng một ấn: Lậm cấu trúc Hán (tả chưởng nhất án).",
+      "suggestion": "Hắn tung một chưởng ấn xuống"
+    },
+    "69": {
+      "issue": "Lưỡi đao đập vỡ tan: Sai nghĩa '刀背' (sống đao/lưng đao, không phải lưỡi đao).",
+      "suggestion": "Sống đao đập vỡ tan"
+    },
+    "73": {
+      "issue": "có kẻ địch từ trong ra ngoài: Thiếu nghĩa chữ '往' (từ trong hướng ra ngoài).",
+      "suggestion": "có kẻ địch từ trong đánh ra ngoài"
+    }
+  }
+}

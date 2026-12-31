@@ -1,0 +1,53 @@
+{
+  "id": 403,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 3,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi dịch '铭牌' (bảng tên/biển tên) thành 'biển đồng'",
+      "suggestion": "Trên tấm biển gắn ở một bên cánh cửa lớn, có thể thấy dấu ấn thép do Thị chính Sương Giá đóng lại."
+    },
+    "6": {
+      "issue": "Còn sót dấu '**'; Lỗi gõ nhầm chính tả/ký tự đặc biệt 'động **'",
+      "suggestion": "tình thế hỗn loạn đã khiến cửa cùng bí mật phía sau nó chìm vào quên lãng trong ký ức mọi người."
+    },
+    "17": {
+      "issue": "Dịch nhầm '守门人' (người gác cửa/môn đồ) thành 'Người Thủ Vệ' ( vốn là 守卫者 ở các câu trên)",
+      "suggestion": "“Cảnh giới tại chỗ, đợi người gác cửa quay về.”"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Dịch sai từ '毫不在意' (hờ hững, không để ý) thành 'bất cần thận' (lỗi chính tả và lệch nghĩa).",
+      "suggestion": "Winston đặt mô hình cơ khí trước mặt, thản nhiên dùng dải băng trang trí bên ngoài áo để lau sạch một vết dầu mỡ gần đế mô hình..."
+    },
+    "42": {
+      "issue": "Để sót tên riêng 'Boiling Gold' bằng tiếng Anh thay vì dịch nghĩa là Vàng Sôi theo đúng ngữ cảnh.",
+      "suggestion": "“Vàng Sôi là máu của Frost, máy móc khai khoáng là trái tim bơm dòng máu ấy...”"
+    },
+    "47": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'Winston' (ông) sang 'Anh' không nhất quán với các câu trước và sau (câu 41 dùng ông, câu 45 dùng hắn).",
+      "suggestion": "Winston bình thản nhìn ra màn sương bên ngoài. Ông nghe thấy tiếng còi báo động..."
+    },
+    "54": {
+      "issue": "Lỗi ngữ pháp tiếng Việt '文件的已阅签署日期' bị thừa chữ 'của'.",
+      "suggestion": "Ngày ký xác nhận đã đọc trên phần lớn tài liệu nằm trong khoảng từ năm 1840 đến 1845."
+    },
+    "58": {
+      "issue": "Đại từ nhảy ngôi từ 'Winston' (ông/hắn) sang 'Anh'.",
+      "suggestion": "Ông đưa tay cầm lấy khối thép nặng trịch, cảm nhận sự lạnh lẽo của nó, mở ra kiểm tra ổ đạn, rồi đẩy ổ đạn trở lại vị trí cũ."
+    },
+    "61": {
+      "issue": "Cụm 'kiểm tra cò an toàn' dịch chưa chuẩn kỹ thuật súng. 枪机的保险 là chốt an toàn/khóa an toàn của búa đập hoặc bộ phận cò, không gọi là 'cò an toàn'.",
+      "suggestion": "kiểm tra khóa an toàn của súng"
+    }
+  }
+}

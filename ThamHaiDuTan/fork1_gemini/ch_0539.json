@@ -1,0 +1,25 @@
+{
+  "id": 539,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "6": {
+      "issue": "Lạm dụng từ Hán Việt 'dài thọ'",
+      "suggestion": "sống lâu"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Dùng từ ‘người精灵’ pha trộn giữa tiếng Việt và tiếng Trung (精灵).",
+      "suggestion": "Thay ‘những người精灵’ thành ‘những yêu tinh’ hoặc ‘tiên tộc’ tùy theo thiết lập thế giới, hoặc ‘những elf’."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Cụm ‘anh tiện tay với lấy một mảnh’ đã ổn, nhưng ‘随手伸手’ lặp động từ tay/với, bản dịch bị lặp ‘anh tiện tay... với lấy’ (tiện tay vốn đã hàm ý với lấy/làm gì đó).",
+      "suggestion": "Sửa thành: ‘anh tiện tay bắt lấy một mảnh’ hoặc ‘anh với tay lấy một mảnh’."
+    }
+  }
+}

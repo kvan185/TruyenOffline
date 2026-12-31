@@ -1,0 +1,17 @@
+{
+  "id": 506,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '窥 thính'",
+      "suggestion": "Xin lỗi, tôi không có ý định nghe lén người khác cử hành nghi thức"
+    },
+    "42": {
+      "issue": "Cụm 'làm bộ làm tịch' dịch sai nghĩa từ '做着鬼脸' (làm mặt quỷ, làm trò hề trẻ con).",
+      "suggestion": "hoặc làm mặt quỷ, hoặc cười sảng khoái."
+    }
+  }
+}

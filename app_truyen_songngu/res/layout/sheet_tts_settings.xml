@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tts_sheet_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/tv_tts_sheet_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🔊 Cài đặt Giọng đọc &amp; Hẹn giờ"
+            android:textSize="14.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_tts_sheet_close"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:gravity="center"
+            android:text="✕"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+    </LinearLayout>
+
+    <!-- Engine Switch: Offline Native TTS (J2 Prime) vs Online AI Neural -->
+    <TextView
+        android:id="@+id/lbl_tts_engine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nguồn giọng đọc"
+        android:textSize="11.5sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/btn_tts_eng_offline"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Offline Máy (0MB)"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/btn_tts_eng_ai"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="8dp"
+            android:gravity="center"
+            android:text="AI Neural (Web)"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+    </LinearLayout>
+
+    <!-- Vietnamese Speed -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/lbl_vi_rate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tốc độ Tiếng Việt"
+            android:textSize="12.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_vi_rate_minus"
+            android:layout_width="36dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="−"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/tv_vi_rate_val"
+            android:layout_width="46dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="1.2x"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_vi_rate_plus"
+            android:layout_width="36dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="+"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+    </LinearLayout>
+
+    <!-- Chinese Speed -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/lbl_zh_rate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tốc độ Tiếng Trung"
+            android:textSize="12.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_zh_rate_minus"
+            android:layout_width="36dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="−"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/tv_zh_rate_val"
+            android:layout_width="46dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="0.9x"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_zh_rate_plus"
+            android:layout_width="36dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:text="+"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+    </LinearLayout>
+
+    <!-- Sleep Timer -->
+    <TextView
+        android:id="@+id/lbl_sleep_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hẹn giờ tắt tự động (tiết kiệm pin)"
+        android:textSize="11.5sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/btn_timer_off"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Tắt"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/btn_timer_15"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="5dp"
+            android:gravity="center"
+            android:text="15p"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/btn_timer_30"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="5dp"
+            android:gravity="center"
+            android:text="30p"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/btn_timer_60"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="5dp"
+            android:gravity="center"
+            android:text="60p"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+    </LinearLayout>
+
+    <CheckBox
+        android:id="@+id/cb_tts_auto_next"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tự động đọc sang chương tiếp theo"
+        android:textSize="12sp" />
+
+    <CheckBox
+        android:id="@+id/cb_tts_bt_only"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chỉ phát khi kết nối tai nghe Bluetooth"
+        android:textSize="12sp" />
+
+</LinearLayout>

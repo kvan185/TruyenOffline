@@ -1,0 +1,41 @@
+{
+  "id": 249,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "7": {
+      "issue": "Cụm từ \"độ ẩm khô\" nghe trái ngược và không tự nhiên trong tiếng Việt.",
+      "suggestion": "độ ẩm của không khí"
+    },
+    "17": {
+      "issue": "Lỗi ngữ pháp: \"tên hải tặc lớn tuổi đầu tiên nảy sinh là sự hoài nghi\" (Đại hải tặc không phải lúc nào cũng già, và cảm giác nảy sinh không thể là một người).",
+      "suggestion": "hải tặc lớn đầu tiên nảy sinh sự hoài nghi"
+    },
+    "29": {
+      "issue": "Dịch sai nghĩa cụm '正一脸人畜无害的爱丽丝' (Alice đang mang vẻ mặt vô hại/ngây thơ vô số tội). Bản dịch viết 'nhìn chằm chằm Alice bên cạnh với vẻ mặt vô hại' lại thành ra Tirian có vẻ mặt vô hại.",
+      "suggestion": "Tirian lập tức kinh hãi liếc nhìn Alice đang mang vẻ mặt vô hại bên cạnh..."
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi bất nhất trong lời thoại của Duncan. Trước đó ở câu 26, 32 Duncan dùng 'ta', tự xưng 'ta' với Tirian, nhưng ở câu 34 lại đổi thành 'tôi' ('bên cạnh tôi', 'tôi tưởng ngươi').",
+      "suggestion": "\"Alice là một con rối thân thiện, không đáng sợ như thế gian vẫn nghĩ — ít nhất là khi ở bên cạnh ta,\" Duncan thản nhiên đáp, \"Còn ngươi, ta còn tưởng ngươi sẽ nhắc đến Nữ Hoàng Sương Giá trước, vì theo như ta biết, thời gian ngươi phụng sự vị nữ hoàng ấy còn dài hơn cả quãng thời gian trong Hạm Đội Mất Tích.\""
+    },
+    "35": {
+      "issue": "Dùng từ 'moi' trong 'muốn moi từ tôi' có sắc thái hơi thô và tiêu cực so với nguyên văn '了解' (hiểu thêm, tìm hiểu).",
+      "suggestion": "\"Ngài muốn tìm hiểu từ tôi những tin tức liên quan đến bệ hạ Lenora?\""
+    },
+    "37": {
+      "issue": "Đại từ nhảy ngôi: Tirian ở các câu trước xưng hô 'ngươi - ta' hoặc 'anh - ngài' rất nhất quán, nhưng câu này bỗng đổi thành 'Tôi vẫn chưa dám...' (trong khi các câu trước Tirian đều xưng con/anh).",
+      "suggestion": "\"... Ta vẫn chưa dám hoàn toàn tin vào 'tính người' của ngài.\""
+    },
+    "42": {
+      "issue": "Lỗi dịch cụm từ '在此之前被套出大量的情报' (bị moi ra lượng lớn tin tức trước khi kịp nhận ra điều bất thường, chứ không phải 'trước đó').",
+      "suggestion": "hắn cũng nhất định sẽ bị moi ra một lượng lớn tin tức trước khi kịp nhận ra!"
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi từ 'ngươi/ta' sang 'ngài/tôi' (cha con nhà Duncan xưng hô là ta - ngươi/con trong các chương trước).",
+      "suggestion": "vị quân chủ mà ngươi từng trung thành — dù ta không thân thiết với bà ấy, nhưng từ lần 'gặp gỡ thoáng qua' trước đây, Lenora hẳn là một người đáng kính trọng."
+    }
+  }
+}

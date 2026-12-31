@@ -1,0 +1,33 @@
+{
+  "id": 590,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'hay chích chòe' dịch từ '聒噪起来便飞快地叨叨个不停' (ồn ào lải nhải không ngừng) là sai nghĩa hoàn toàn.",
+      "suggestion": "hoàn toàn khác với con Đầu Dê lúc náo động cứ lải nhải không ngừng ngày thường"
+    },
+    "8": {
+      "issue": "Lỗi chính tả 'vận' thành 'vẫn': 'vấn không có gì thay đổi'.",
+      "suggestion": "xác nhận \"biển rừng\" này không có gì thay đổi so với lần trước"
+    },
+    "9": {
+      "issue": "Tên riêng '席兰蒂斯' đã bị dịch sai thành 'Sasroka' (lẽ ra phải là Silantis/Xilan-tít theo quy ước âm Hán Việt hoặc từ điển nếu có, nhưng đề bài cấm sửa tên trong từ điển. Đợi chút, tra lại đề bài: 邓肯=Duncan, 凡娜=Fanna, 阿加莎=Agatha, 萨斯洛卡=Sasroka, 山羊头=Đầu Dê, 失乡号=Tàu Mất Tích. Ở câu 9, bản gốc Trung là '席兰蒂斯' chứ không phải '萨斯洛卡'. '席兰蒂斯' là Silantis chứ không phải Sasroka. Do dịch giả VI nhầm lẫn tên riêng này với Sasroka ở câu khác).",
+      "suggestion": "Silantis thế nào rồi?"
+    },
+    "44": {
+      "issue": "Lặp từ 'suy đoán' và 'phỏng đoán' trong cùng một câu.",
+      "suggestion": "Sau khi nghĩ đến điểm này, Fanna không giấu giếm suy đoán của mình, mà trực tiếp nói ra."
+    },
+    "49": {
+      "issue": "Cụm 'đã không còn nhận ra được đường nét' lậm cấu trúc, tiếng Việt nghe chưa tự nhiên.",
+      "suggestion": "chúng đã không còn giữ được đường nét từng thuộc về các công trình"
+    },
+    "54": {
+      "issue": "Từ 'Đúng ra' dịch chữ 到底 ở đây chưa mượt, nên dùng 'Rốt cuộc'.",
+      "suggestion": "\"Rốt cuộc đã xảy ra chuyện gì, khiến thành phố biến thành bộ dạng này?\""
+    }
+  }
+}

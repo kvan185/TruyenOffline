@@ -1,0 +1,77 @@
+{
+  "id": 607,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 3,
+  "flagged_count": 17,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi (Thánh Tử đổi thành Thánh Nhân).",
+      "suggestion": "Đổi Thánh Nhân thành Thánh Tử để thống nhất với các đoạn khác."
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi (ta - ngươi đột ngột chuyển sang xưng hô ở đoạn này).",
+      "suggestion": "Xem lại xưng hô cho khớp với văn phong chung (tôi - ngươi hoặc ta - ngươi)."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '挫折' chưa được dịch.; Đại từ nhảy ngôi (Thánh Tử bị đổi thành Thánh Nhân).",
+      "suggestion": "Đổi Thánh Nhân thành Thánh Tử."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Thiếu khoảng trắng giữa từ 'Hậu' và 'Duệ' trong cụm 'HậuDuệ Mặt Trời'.",
+      "suggestion": "Hậu Duệ Mặt Trời"
+    },
+    "25": {
+      "issue": "Thiếu từ 'tim' hoặc 'trái tim' trong cụm 'cảm thấy trái đập thình thịch'.; Lỗi chính tả từ 'nhòm' (thành thở phào nhẹ nhòm).",
+      "suggestion": "thở phào nhẹ nhõm"
+    },
+    "27": {
+      "issue": "Lỗi chính tả từ 'phạm trũ'.; Thiếu khoảng trắng trong cụm 'HậuDuệ Mặt Trời'.",
+      "suggestion": "Hậu Duệ Mặt Trời"
+    },
+    "28": {
+      "issue": "Thiếu khoảng trắng trong cụm 'HậuDuệ Mặt Trời'.",
+      "suggestion": "Hậu Duệ Mặt Trời"
+    },
+    "32": {
+      "issue": "Đại từ/danh xưng không nhất quán: '圣徒' ở các câu trước dịch là 'Thánh Nhân', nhưng ở câu này và các câu sau lại bị đổi thành 'Thánh Đệ'.",
+      "suggestion": "Thánh Nhân"
+    },
+    "34": {
+      "issue": "Dùng sai danh xưng 'Thánh Đệ' (như lỗi ở câu 32).",
+      "suggestion": "Thánh Nhân"
+    },
+    "35": {
+      "issue": "Dùng sai danh xưng 'Thánh Đệ' (như lỗi ở câu 32).",
+      "suggestion": "Thánh Nhân"
+    },
+    "36": {
+      "issue": "Dùng sai danh xưng 'Thánh Đệ' (như lỗi ở câu 32).",
+      "suggestion": "Thánh Nhân"
+    },
+    "42": {
+      "issue": "Dịch '圣徒' là 'Thánh Đệ' là chưa sát nghĩa, '圣徒' trong văn cảnh giáo hội/tôn giáo thường là 'Thánh đồ'.",
+      "suggestion": "Thay 'Thánh Đệ' thành 'Thánh đồ'."
+    },
+    "43": {
+      "issue": "Tên riêng '杜蒙' được dịch là 'Dumeon', trong tiếng Việt nên viết là 'Dumont' hoặc 'Đỗ Mông' tùy hệ thống, nhưng 'Dumeon' có vẻ đánh vần chưa chuẩn âm Hán Việt (Đỗ Mông). Tuy nhiên xét theo ngữ âm, Dumont/Dumont phổ biến hơn.",
+      "suggestion": "Kiểm tra lại cách phiên âm 'Dumeon', có thể sửa thành 'Dumont'."
+    },
+    "46": {
+      "issue": "Bản dịch gốc đổi '梦境之颅' thành 'Đầu Dê Mơ Mộng' ở các câu sau, nhưng câu 46 lại dịch là 'Đầu Dê Mơ Mộng' trong khi nguyên văn là '梦境之颅' (Sọ Mộng - như câu 42 đã dịch). Nên thống nhất một danh từ.",
+      "suggestion": "Sửa 'Đầu Dê Mơ Mộng' thành 'Sọ Mộng' cho đồng bộ với các câu 42, 48, 52."
+    },
+    "53": {
+      "issue": "Tên riêng '山羊头' trong từ điển đã khóa là 'Đầu Dê'. Tuy nhiên trong câu này cấu trúc tiếng Trung là '一个... 山羊头' (một... cái đầu dê). Bản dịch 'Đó là một Đầu Dê màu đen' viết hoa 'Đầu Dê' như danh từ riêng là chưa tự nhiên vì đây là danh từ chung chỉ vật thể.",
+      "suggestion": "Sửa thành 'Đó là một chiếc đầu dê màu đen...'."
+    }
+  }
+}

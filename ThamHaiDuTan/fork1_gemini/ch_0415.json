@@ -1,0 +1,37 @@
+{
+  "id": 415,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 7,
+  "flagged": {
+    "7": {
+      "issue": "Lọt từ tiếng Anh \"wriggling\" vào bản dịch tiếng Việt",
+      "suggestion": "bò trườn, quằn quại"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung trong bản dịch (昏暗).",
+      "suggestion": "Sử dụng từ tiếng Việt cho '昏暗' (mập mờ/mờ ảo/tối lờ mờ)."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung trong bản dịch (昏暗).",
+      "suggestion": "Thay thế bằng từ tiếng Việt phù hợp."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung trong bản dịch (凑).",
+      "suggestion": "Dịch từ '凑' thành 'lại gần' hoặc 'tiến lại'."
+    },
+    "43": {
+      "issue": "Cụm 'nội dung bên trong—là' dịch thô, tiếng Việt không dùng cấu trúc này cho vật chất.",
+      "suggestion": "có thể nhìn thấy bên trong — đó là những khối quặng đã được đập nhỏ."
+    },
+    "46": {
+      "issue": "Dùng sai đại từ xưng hô, đoạn trước gọi Agatha là 'bà' nhưng đoạn sau lọt từ 'ông' hoặc không thống nhất, kiểm tra lại ngôi xưng.",
+      "suggestion": "Kiểm tra lại toàn bộ đại từ xưng hô cho Agatha và các nhân vật."
+    },
+    "50": {
+      "issue": "Dịch cụm '出矿率' (tỷ lệ thu hồi quặng/hàm lượng kim loại) thành 'tỷ lệ khai thác' là chưa chính xác về thuật ngữ mỏ.",
+      "suggestion": "nhưng về hàm lượng quặng thì tôi khó mà phán đoán…"
+    }
+  }
+}

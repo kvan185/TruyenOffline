@@ -1,0 +1,65 @@
+{
+  "id": 672,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 3,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Sót chữ Trung Quốc '条理'",
+      "suggestion": "Lucrecia báo cáo từng việc một cho Duncan,条理 rõ ràng, sắp xếp hợp lý -> Lucrecia báo cáo từng việc một cho Duncan, trật tự rõ ràng, sắp xếp hợp lý"
+    },
+    "15": {
+      "issue": "Nhảy tên nhân vật (Lucrecia -> Lucía)",
+      "suggestion": "Lucía nhíu mày -> Lucrecia nhíu mày"
+    },
+    "16": {
+      "issue": "Nhảy tên nhân vật (Lucrecia -> Lucía)",
+      "suggestion": "trong khi Lucía vội vàng ra lệnh -> trong khi Lucrecia vội vàng ra lệnh"
+    },
+    "17": {
+      "issue": "Nhảy tên nhân vật (Lucrecia -> Lucía)",
+      "suggestion": "chưa đợi Lucía nói xong -> chưa đợi Lucrecia nói xong"
+    },
+    "18": {
+      "issue": "Nhảy tên nhân vật (Lucrecia -> Lucía)",
+      "suggestion": "Lucía: “…Hả?” -> Lucrecia: “…Hả?”"
+    },
+    "19": {
+      "issue": "Đại từ xưng hô không nhất quán với đoạn trước ('bà' -> 'cô' hoặc 'nàng')",
+      "suggestion": "Trong lúc bà đang sững sờ -> Trong lúc cô đang sững sờ"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '艾尔' kết hợp với tên riêng thành 'Tarin艾尔'.",
+      "suggestion": "Tarin El"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '艾尔' kết hợp với tên riêng thành 'Tarin艾尔'.",
+      "suggestion": "Tarin El"
+    },
+    "24": {
+      "issue": "Tên riêng 'Tarin艾尔' bị lọt tiếng Trung.",
+      "suggestion": "Tarin"
+    },
+    "33": {
+      "issue": "Tên riêng 'Ted Ryle' không đồng nhất với các câu trước (Ted Lyle).",
+      "suggestion": "Ted Lyle"
+    },
+    "36": {
+      "issue": "Tên riêng 'Ted Ryle' không đồng nhất với các câu trước (Ted Lyle).",
+      "suggestion": "Ted Lyle"
+    },
+    "39": {
+      "issue": "Tên riêng 'Ted Ryle' không đồng nhất với các câu trước (Ted Lyle).",
+      "suggestion": "Ted Lyle"
+    },
+    "46": {
+      "issue": "Dịch cụm '竟然觉得一点都不意外' thành 'bất ngờ thấy chẳng hề ngạc nhiên' là mâu thuẫn nghĩa (竟然: lại/vậy mà; bất ngờ thấy chẳng hề là sai logic).",
+      "suggestion": "Duncan bình thản nhìn những cái tên ấy, hóa ra lại thấy chẳng hề ngạc nhiên chút nào."
+    },
+    "50": {
+      "issue": "Lỗi dịch cụm '更没想到...就在明天' (càng không ngờ... lại là ngày mai), dịch 'chỉ là ngày mai' làm mất sắc thái ngạc nhiên về thời gian cận kề.",
+      "suggestion": "...và càng không ngờ... lại chính là ngày mai."
+    }
+  }
+}

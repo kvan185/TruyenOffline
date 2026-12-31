@@ -1,0 +1,53 @@
+{
+  "id": 159,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi dịch cụm từ ‘豪情天纵’ và ‘素未平生’",
+      "suggestion": "Sửa ‘hào khí thiên tống’ thành ‘hào khí ngất trời’ (hoặc ‘ngang dọc trời cao’); sửa ‘chưa từng gặp mặt’ thành ‘vô thân vô cố’ hoặc ‘không quen không biết’ cho chuẩn nghĩa."
+    },
+    "10": {
+      "issue": "Lỗi chính tả do gõ nhầm chữ ‘长垩老’ thành ‘Trường Ngại lão’",
+      "suggestion": "Sửa ‘Trường Ngại lão’ thành ‘Trường lão’ hoặc ‘trưởng bối’ tùy ngữ cảnh."
+    },
+    "14": {
+      "issue": "Tên riêng Hoàng Vãn (黄允) bị dịch sai âm",
+      "suggestion": "Sửa ‘Hoàng Vãn’ thành ‘Hoàng Duẫn’."
+    },
+    "18": {
+      "issue": "Tên riêng Hoàng Vãn (黄允) bị dịch sai âm",
+      "suggestion": "Sửa ‘Hoàng Vãn’ thành ‘Hoàng Duẫn’."
+    },
+    "19": {
+      "issue": "Tên riêng Hoàng Vãn (黄允) bị dịch sai âm",
+      "suggestion": "Sửa ‘Hoàng Vãn’ thành ‘Hoàng Duẫn’."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Từ 'di truyền' ở đây dịch từ '传承' (truyền thừa) không chuẩn văn phong võ hiệp, nên dùng 'truyền thừa'.",
+      "suggestion": "Chẳng lẽ chỉ có người mang trên mình ấn ký của Thần Sấm mới có thể nhận được truyền thừa?"
+    },
+    "43": {
+      "issue": "Từ 'di truyền' dịch từ '传承' không chuẩn, phải là 'truyền thừa'.",
+      "suggestion": "“Phế tích Cửu Trọng Thiên cần người mang ấn ký và truyền thừa của Thần Sấm?” Mạnh Kỳ thẳng thắn vạch trần."
+    },
+    "52": {
+      "issue": "Từ 'di truyền' dịch từ '传承' không chuẩn, phải là 'truyền thừa'.",
+      "suggestion": "Cố Tiểu Tang thở dài thườn thượt: “Thực ra truyền thừa chân chính của Thần Sấm, từ thời trung cổ đã bị người khác đoạt được..."
+    },
+    "61": {
+      "issue": "Cấu trúc 'ánh mắt ngưng tụ' là văn phong lậm convert, chưa thuần Việt.",
+      "suggestion": "Mạnh Kỳ nheo mắt, tên này đang xúi giục mình sao?"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": 103,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 6,
+  "flagged_count": 17,
+  "flagged": {
+    "0": {
+      "issue": "Thiếu nghĩa, chữ 'Binh khí' không sát bằng 'Binh' trong bối cảnh phong ấn.",
+      "suggestion": "Chương 19: Binh khí của Tứ Đại Phong Ấn -> Chương 19: Binh phong ấn tứ đại / Tứ đại phong ấn chi binh"
+    },
+    "1": {
+      "issue": "Còn sót chữ Hán; Dịch nhầm '怒意' (ý giận/giận dữ) thành 'sát ý'.",
+      "suggestion": "đôi mắt chứa đầy sát ý -> đôi mắt chứa đầy ý giận / nộ khí"
+    },
+    "2": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phím lọt chữ 'T袖' (Hồng T袖 -> Hồng Tụ).",
+      "suggestion": "trách nhiệm của Hồng T袖 và Ảnh Sát -> trách nhiệm của Hồng Tụ và Ảnh Sát"
+    },
+    "3": {
+      "issue": "Cụm '皮笑肉不笑' dịch cứng, 'cười trên mặt mà không cười trong lòng' nghe rất lợm.",
+      "suggestion": "cười trên mặt mà không cười trong lòng -> cười mà không vui / cười nhạt"
+    },
+    "8": {
+      "issue": "Cấu trúc '颇多神异' (có rất nhiều điểm thần dị) dịch ngược thành 'thần dị nhiều' nghe rất lủng củng.",
+      "suggestion": "thần dị nhiều -> vô cùng thần dị / có rất nhiều điểm thần dị"
+    },
+    "12": {
+      "issue": "Từ '小女子' dịch là 'tiểu nữ nhân' nghe hạ thấp và không hợp văn phong cổ đại bằng 'tiểu nữ tử'.",
+      "suggestion": "tiểu nữ nhân thấy quá nhiều -> tiểu nữ tử thấy quá nhiều"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Câu ‘hút máu’ thừa nghĩa, bản gốc là ‘吸食’ (hút ăn/hút tinh khí).",
+      "suggestion": "Đổi ‘hút máu’ thành ‘hút tinh khí’ hoặc ‘hút nuốt’."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Cụm ‘quyết tâm được’ cấu trúc gượng gạo, ‘chuyên biệt giảng giải’ lậm văn phong Trung.",
+      "suggestion": "Sửa thành ‘nhẫn tâm’, và ‘từng chuyên biệt giảng giải’ thành ‘từng đặc biệt nhắc đến’."
+    },
+    "39": {
+      "issue": "‘Mạnh Kỳ hít thở’ không sát nghĩa với ‘孟奇啧啧有声’ (Mạnh Kỳ chậc chậc có tiếng / chép miệng tán thán).",
+      "suggestion": "Sửa thành ‘Mạnh Kỳ chép miệng tán thán’."
+    },
+    "42": {
+      "issue": "Dịch nhầm tên võ công '风神腿' (Phong Thần Cước) thành 'Phong Thần Thác'. Cụm '花架子' dịch 'hoa hòe hoa sói' nghe hiện đại và lệch văn phong võ hiệp, nên dịch là 'vẽ vời trưng trổ' hoặc 'hữu danh vô thực'.",
+      "suggestion": "Nếu bản thân hắn nắm được, Phong Thần Cước sẽ không còn là thứ hữu danh vô thực..."
+    },
+    "44": {
+      "issue": "Câu tiếng Việt bị đứt đoạn cuối câu: 'mất đi lý trí và, tàn nhẫn thích sát'.",
+      "suggestion": "Hơn nữa, họ sẽ dần dần mất đi lý trí, trở nên tàn nhẫn thích giết chóc, cuối cùng hoàn toàn biến thành khôi lỗi của ma khí."
+    },
+    "46": {
+      "issue": "Câu 'Bọn họ tổng không thể có Ma Khí chứ?' lậm cấu trúc tiếng Trung ('总不可能...').",
+      "suggestion": "Chẳng lẽ bọn họ lại có ma khí chắc?"
+    },
+    "50": {
+      "issue": "Thiếu tên binh khí đầu tiên trong danh sách gốc '刀，太华剑...' (Phá Thiên Đao / Thiên Đao hoặc giữ nguyên là Đao tùy bản dịch trước, nhưng ở đây dịch thiếu hẳn từ '刀' thành dấu phẩy lửng hoặc bỏ sót).",
+      "suggestion": "\"Đao, Thái Hoa Kiếm, Trích Tinh Thủ, Hiểu Nguyệt Chích...\" (Kiểm tra lại xem bản dịch thiếu chữ 'Đao' đứng đầu hay không, hoặc bổ sung cho khớp)."
+    }
+  }
+}

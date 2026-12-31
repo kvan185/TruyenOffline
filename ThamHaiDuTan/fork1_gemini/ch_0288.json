@@ -1,0 +1,21 @@
+{
+  "id": 288,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "27": {
+      "issue": "‘thượng cấp thần quan’ là cấu trúc Hán Việt ngược lạm dụng, nên dịch là ‘thần quan cấp cao’.",
+      "suggestion": "một thần quan cấp cao theo đuổi Nữ thần Bão Tố lại trở thành thủy thủ của ngài"
+    },
+    "30": {
+      "issue": "‘thốt lên’ không sát nghĩa với ‘随口说道’ (nói bâng quơ, nói tiện miệng).",
+      "suggestion": "“Vậy thì đừng nói nhảm,” Duncan tiện miệng nói"
+    },
+    "59": {
+      "issue": "Cụm 'biển sao chong chóng' dịch sai chữ '眼花缭乱' (hoa mắt/chóng mặt do nhìn vật lóa mắt).",
+      "suggestion": "Đổi 'biển sao chong chóng' thành 'biển sao lóa mắt' hoặc 'vùng sao hoa cả mắt'."
+    }
+  }
+}

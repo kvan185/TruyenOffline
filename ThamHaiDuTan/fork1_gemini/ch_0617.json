@@ -1,0 +1,29 @@
+{
+  "id": 617,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '竟'",
+      "suggestion": "trông có vẻ lúng túng"
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi: 'ông Morris' (nam giả định trước) chuyển thành 'anh'",
+      "suggestion": "trong lòng ông"
+    },
+    "20": {
+      "issue": "Câu tiếng Việt bị gãy khúc và lủng củng ở phần cuối '...mọi thứ của nó… một cổ thụ' do cố bám theo cấu trúc đảo ngược của tiếng Trung.",
+      "suggestion": "Sau đó anh nhận ra, đó là một cái cây—một cội cổ thụ to lớn mà phần thân gần như bị xé thành từng mảnh, những mảnh tàn tích với tư thế xoắn vặn, chồng chéo phủ khắp mặt đất, khiến người ta khó có thể hình dung ra dáng vẻ nguyên thủy của nó."
+    },
+    "21": {
+      "issue": "Dùng từ 'xương sọ' không phù hợp với ngữ cảnh mô tả cành cây khô ('骸骨' ở đây là hài cốt/bộ xương nói chung).",
+      "suggestion": "Tán cây từng đủ sức che khuất cả một vùng đồng bằng nay đã sụp đổ, thân cây cũng đã gãy vụn, sắc xanh tươi tốt đã sớm phai nhạt khỏi nó, như thể bị ngọn lửa thiêu rụi sạch, chỉ còn lại những cành nhánh vặn vẹo giống như bộ hài cốt dữ tợn, gồ ghề và quái dị chỉ về phía bầu trời."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '这边' vào câu thoại tiếng Việt.",
+      "suggestion": "“Nina, nhìn bên này.”"
+    }
+  }
+}

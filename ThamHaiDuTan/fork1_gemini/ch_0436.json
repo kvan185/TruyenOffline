@@ -1,0 +1,33 @@
+{
+  "id": 436,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "毕竟 lực lượng cảnh sát vẫn còn... -> rốt cuộc thì lực lượng cảnh sát vẫn còn..."
+    },
+    "11": {
+      "issue": "Dùng từ tiếng Anh 'Uncle' trong văn cảnh tiếng Việt không phù hợp",
+      "suggestion": "Chú Duncan!"
+    },
+    "18": {
+      "issue": "Dịch chưa thoát ý và chưa chuẩn tên gọi trong bối cảnh",
+      "suggestion": "‘Sách Khi Nhục’ -> ‘Sách Báng Bổ’ hoặc ‘Kinh Súc Thánh’ (tùy thuộc từ điển nhưng 'Sách Khi Nhục' nghe cứng và tối nghĩa)"
+    },
+    "32": {
+      "issue": "Cụm 'nghẹn ngào' không phù hợp với ngữ cảnh Duncan đang bất lực, cạn lời trước câu trả lời ngớ ngẩn.",
+      "suggestion": "Anh khựng lại hồi lâu, cuối cùng cũng thốt lên:"
+    },
+    "35": {
+      "issue": "Dùng 'lấy từ đâu' chưa tự nhiên bằng 'mua/kiếm ở đâu'.",
+      "suggestion": "“Mấy loại sách tranh này kiếm ở đâu thế?”"
+    },
+    "49": {
+      "issue": "Dùng từ 'lão nhân' mang nặng cấu trúc Hán Việt, nên dịch là 'ông lão' cho tự nhiên.",
+      "suggestion": "Cô nhìn thấy một bóng người già nua mờ nhạt, xung quanh ông là những dòng ánh sáng màu sắc..."
+    }
+  }
+}

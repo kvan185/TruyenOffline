@@ -1,0 +1,69 @@
+{
+  "id": 664,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '掂掂' chưa được dịch",
+      "suggestion": "cầm lên cân nhắc trong lòng bàn tay -> cầm lên ước chừng trọng lượng"
+    },
+    "16": {
+      "issue": "Không nhất quán tên riêng: Bản dịch dùng 'Lucrecia' thay vì 'Lucrèce' đã dùng ở các câu trước.",
+      "suggestion": "Lucrèce"
+    },
+    "17": {
+      "issue": "Đại từ xưng hô không khớp với quan hệ cha con đã xác lập trong bản dịch trước đó (hoặc giữ nguyên nhất quán).",
+      "suggestion": "Cha"
+    },
+    "19": {
+      "issue": "Nhân vật xưng hô/gọi cha con nhưng trước đó dùng tên Lucrecia, cần đảm bảo tính nhất quán.",
+      "suggestion": "của cha -> của ngài (hoặc giữ thống nhất cách gọi)"
+    },
+    "22": {
+      "issue": "Lỗi chính tả từ '谐门'",
+      "suggestion": "Duncan suy nghĩ một lát, cảm thấy tốt nhất là đừng tiếp tục thảo luận về chủ đề ngày càng trở nên quái đản này — anh lại tập trung sự chú ý vào “Sọ Giấc Mơ” trước mắt."
+    },
+    "28": {
+      "issue": "Dịch chưa thoát ý từ '巢穴' (sào huyệt)",
+      "suggestion": "Chúng ta có thể nhân lúc này chuyển những người sống sót trong nhà tù đến thành bang, rồi nếu có cơ hội, liên lạc với Giáo hội Tứ Thần, có lẽ họ cũng sẽ quan tâm đến một sào huyệt tà giáo ẩn giấu trong sương mù biên giới..."
+    },
+    "31": {
+      "issue": "Nhảy ngôi xưng hô (bà -> cô)",
+      "suggestion": "Anh hiểu rằng, với tư cách là một \"phù thủy\" đã lang thang trên Biển Vô Tận suốt một thế kỷ, những trải nghiệm của Lucrecia đã vượt xa giới hạn của phàm nhân. Những thành bang gặp thảm họa, các đoàn thám hiểm rơi vào cảnh khốn cùng, những con tàu bị tà khí ám ảnh, cùng những nạn nhân bị bắt cóc và hiến tế cho tà giáo—tất cả đối với cô đều chỉ là những \"kinh nghiệm\" đã được xử lý từ lâu."
+    },
+    "33": {
+      "issue": "Nhảy ngôi xưng hô và xưng hô chưa chuẩn quan hệ cha con",
+      "suggestion": "\"Vậy cha và Alice sẽ quay về Tàu Mất Tích trước,\" Duncan gật đầu với Lucrecia, rồi vỗ nhẹ vào lan can bên cạnh. \"Con tàu này sẽ tự động quay về cảng mẹ, con không cần bận tâm. Sau khi giải quyết xong chuyện ở đây, con hãy để lại cái 'đài phát tín hiệu nhân tạo' đó trên tàu...\""
+    },
+    "34": {
+      "issue": "Xưng hô chưa chuẩn quan hệ cha con",
+      "suggestion": "Lucrecia cúi đầu: \"Con hiểu.\""
+    },
+    "42": {
+      "issue": "Tên nhân vật 'Lucrécia' chưa thống nhất với các đoạn sau dùng 'Lucrèce' (hoặc ngược lại).",
+      "suggestion": "Thống nhất dùng Lucrécia hoặc Lucrèce cho cả văn bản."
+    },
+    "45": {
+      "issue": "Tên nhân vật 'Lucrèce' chưa thống nhất.",
+      "suggestion": "Thống nhất dùng Lucrécia."
+    },
+    "51": {
+      "issue": "Tên nhân vật 'Lucrèce' chưa thống nhất.",
+      "suggestion": "Thống nhất dùng Lucrécia."
+    },
+    "57": {
+      "issue": "'梦境之颅' dịch là 'Sọ Khứu Giác' là sai nghĩa (梦境: mộng cảnh/giấc mơ).",
+      "suggestion": "Sọ Mộng Giảnh hoặc Hộp Sọ Giấc Mơ"
+    },
+    "61": {
+      "issue": "Thiếu từ 'chạm' hoặc 'đến' trong cụm 'vừa chạm tay vào' từ bản gốc '刚一...'",
+      "suggestion": "Anh quay người bước về phía boong đuôi, vừa ra khỏi cửa phòng thuyền trưởng, ánh mắt của Đầu Dê đã lập tức hướng tới."
+    },
+    "62": {
+      "issue": "Cụm 'không có hình thức này nọ' dịch thoát nghĩa chưa mượt và chưa sát chữ '没个正型' (không nghiêm túc, lấc cấc/bỡn cợt).",
+      "suggestion": "Lần đầu tiên, vị “thuyền phó” thường ngày hay lải nhải, thiếu nghiêm túc ấy lại không thốt ra những lời mở đầu kiểu vè vế khiến người ta chóng mặt."
+    }
+  }
+}

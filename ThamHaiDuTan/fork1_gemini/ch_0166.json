@@ -1,0 +1,21 @@
+{
+  "id": 166,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi lặp từ 'được'",
+      "suggestion": "Trong khoảng thời gian này, những tình báo đã biết được Duncan ghi chép lại từng dòng trên giấy..."
+    },
+    "36": {
+      "issue": "Dịch sai từ '司库' (thủ quỹ, quan quản lý kho quỹ) thành 'Thám Hiếp'",
+      "suggestion": "ngay cả những thủ quỹ đã qua huấn luyện đặc biệt"
+    },
+    "40": {
+      "issue": "Câu dịch dùng 'Chúc ngủ ngon' là sai nghĩa với '夜安' (Yên dạ / Chúc buổi tối an lành). Trong bối cảnh gặp gỡ ban đêm, '夜安' tương đương 'Buổi tối an lành' hoặc 'An lành đêm nay', không phải 'Chúc ngủ ngon' (晚安).",
+      "suggestion": "Buổi tối an lành, Fanna, lần đầu gặp mặt..."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 352,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "22": {
+      "issue": "Dùng từ 'đến riêng cho mình' gượng gạo, không phù hợp văn cảnh",
+      "suggestion": "Là những “khách” tìm đến mình"
+    },
+    "24": {
+      "issue": "Lỗi nhảy ngôi đại từ (từ 'ông' chuyển sang 'họ')",
+      "suggestion": "giúp ích cho việc phán đoán một người có từng bị can thiệp nhận thức hoặc chỉnh sửa ký ức hay không, “Đây là tên của ông?”"
+    },
+    "36": {
+      "issue": "Dịch chưa mượt ngữ cảnh hạm đội",
+      "suggestion": "thành phố này không chào đón những kẻ liên quan đến Hạm đội Sương Mù"
+    }
+  }
+}

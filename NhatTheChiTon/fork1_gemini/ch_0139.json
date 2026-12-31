@@ -1,0 +1,73 @@
+{
+  "id": 139,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 8,
+  "flagged_count": 16,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi đánh máy 'họ' lặp chữ và 'rồi': 'mà còn', đồng thời từ Hán Việt '兴垩奋' bị lọt chữ lạ vào bản dịch.",
+      "suggestion": "Sửa thành: còn Văn Bá chỉ một bước đã vượt lên trước nàng, chưởng phải vỗ ra, hắc phong cuồn cuộn, từng khuôn mặt oan hồn hiện ra, chúng không hề có chút đau khổ hay kháng cự, ngược lại hưng phấn, kích động và vui mừng lao về phía Mạnh Kỳ cùng những người khác."
+    },
+    "14": {
+      "issue": "Lỗi dùng dấu câu tiếng Trung (著) trong bản dịch tiếng Việt.",
+      "suggestion": "Sửa thành: Mà Hồng Năng không biến mất như ảo ảnh, vẫn luôn thấp giọng tụng niệm kinh văn, dù là thị giác, thính giác hay xúc giác, hắn đều là người sống sờ sờ!"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '妖族' chưa được dịch vào văn bản tiếng Việt.",
+      "suggestion": "Sửa thành: ...vốn muốn giúp yêu tộc, nhưng đến việc đứng dậy cũng quên mất."
+    },
+    "18": {
+      "issue": "Lỗi dùng dấu câu tiếng Trung (著) và để nguyên cụm Hán Việt '咫尺天涯' thành 'Thích xích thiên nha' (đọc sai âm Hán Việt của chữ 咫 - chỉ, và dịch nghĩa chưa chuẩn cho thuật ngữ Phật giáo/võ hiệp này).",
+      "suggestion": "Sửa thành: “Ngươi, ngươi, ngươi!” Hồ ly nhỏ dường như nhớ ra điều gì, lắp bắp chỉ vào Hồng Năng, “Chỉ Xích Thiên Nhai, Chỉ Xích Thiên Nhai, ngươi đây là Chỉ Xích Thiên Nhai!”"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '莫非' và tiếp tục lỗi dịch sai/giữ nguyên âm Hán Việt 'Thích xích thiên nha'.",
+      "suggestion": "Sửa thành: Chỉ Xích Thiên Nhai? Mạnh Kỳ kinh ngạc nhìn Hồng Năng, hắn chẳng lẽ là truyền nhân của Lan Kha Tự bí ẩn? Chỉ Xích Thiên Nhai, Thiên Nhai Chỉ Xích?"
+    },
+    "20": {
+      "issue": "Dịch Hán Việt cứng nhắc 'tấc thước thiên nha', cần dịch thoát ý theo phong cách võ hiệp.",
+      "suggestion": "A Di Đà Phật, nếu như vô duyên, dù ở ngay trước mắt cũng như cách biệt chân trời, thí chủ xin hãy buông bỏ sát niệm trong lòng."
+    },
+    "21": {
+      "issue": "Dịch thô cụm từ 'tấc thước thiên nha' và 'đỉnh phong', lọt tiếng Trung chưa việt hóa.",
+      "suggestion": "“Hừ, đừng tưởng ta không biết ngươi đang khoe khoang huyền bí gì? Cận tại trước mắt mà hóa thành chân trời cũng chẳng phải bí mật gì ghê gớm!” Tiểu hồ ly bĩu môi, tức tối nói, nhưng nàng cũng không ra tay nữa, bởi một khi triển khai thần thông này, nàng sẽ không thể tổn thương Hồng Năng cùng những người được hắn che chở, trừ phi có đại yêu cấp Ngoại Cảnh đỉnh cao hoặc Pháp Thân cưỡng chế can thiệp vào vận hành thiên địa."
+    },
+    "23": {
+      "issue": "Cụm từ 'Miệng nói tay làm!' sai nghĩa hoàn toàn với '口是心非的家伙' (Đồ ngoài mặt nói một đằng trong lòng nghĩ một nẻo / Kẻ nói một đằng làm một nẻo).",
+      "suggestion": "“Kẻ nói một đằng làm một nẻo! Đừng tưởng ta chỉ nói bừa, hừ, nếu ngươi muốn đối phó ta, ta cũng có thể nhân cơ hội đó giết ngươi sao?”"
+    },
+    "24": {
+      "issue": "'đao quai' là từ dùng sai, chuôi đao mới chính xác.",
+      "suggestion": "Mạnh Kỳ nắm chặt chuôi đao, trầm ngâm nghĩ ngợi, điều này lại hoàn toàn trái ngược với Đoạn Thanh Tịnh, Lạc Hồng Trần."
+    },
+    "31": {
+      "issue": "Dịch sai từ '泡影' (phao ảnh thành bọt nước) và ' hòa nhã tịnh thổ'.",
+      "suggestion": "“Nhất thiết hữu vi pháp, như mộng huyễn bọt nước, như sương cũng như điện, nên quán chiếu như thế...” Tiếng tụng kinh của Hồng Năng tựa như biến cả ngôi miếu nhỏ thành một cõi tịnh thổ trang nghiêm, an lành."
+    },
+    "33": {
+      "issue": "Dính từ convert: 'da đầu tê dại'; Lọt chữ Trung Quốc chưa dịch: '紧随其后'.",
+      "suggestion": "Nói xong, nàng tức tối bước ra khỏi miếu môn, Văn Bá theo sát phía sau, nhưng khi rời đi, quay đầu nhìn Mạnh Kỳ một cái thật sâu, khiến Mạnh Kỳ da đầu tê dại."
+    },
+    "35": {
+      "issue": "'bình thêm' là từ gượng ép, không mượt.",
+      "suggestion": "“A Di Đà Phật, bần tăng nhất thời tâm thiện, khiến sư đệ phải gánh thêm vài phần phiền muộn."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Dịch sót cụm từ Hán Việt trong ngoặc kép '世外桃源' thành 'Thái Hòa Viên Nguyên', nghĩa gốc là 'Thế ngoại đào nguyên' (nơi bồng lai tiên cảnh / chốn đào nguyên ngoài thế tục).",
+      "suggestion": "Thế ngoại đào nguyên"
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Để lại tiếng Hán trong ngoặc (tấc thước thiên nha) làm gián đoạn trải nghiệm đọc văn học.",
+      "suggestion": "Có Chi Tích Thiên Nhai ở đây, ngược lại chẳng cần sợ yêu quái."
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '念珠' chưa được dịch hoặc phiên âm.",
+      "suggestion": "“Được.” Hồng Năng khẽ xoay chuỗi hạt niệm châu, từ từ đứng dậy."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 163,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Cụm 'cùng kiệt' Hán Việt nghe cứng, không tự nhiên trong ngữ cảnh miêu tả mệt mỏi.",
+      "suggestion": "Chương 163: Giao tiếp khiến thể xác và tinh thần kiệt quệ"
+    },
+    "6": {
+      "issue": "Cụm 'vui sướng tột độ' chưa thể hiện hết sắc thái 'vui đến mức phát điên/vui không ngậm được miệng' của từ '高兴的一比'.",
+      "suggestion": "kẻ bị hành hạ lại vui đến mức phát điên, thậm chí còn tràn đầy lòng biết ơn."
+    },
+    "19": {
+      "issue": "Dùng 'nói giọng nhạt nhẽo' không phù hợp với ngữ cảnh Duncan đang bình thản thực hiện lời hứa.",
+      "suggestion": "Duncan điềm đạm nói"
+    },
+    "40": {
+      "issue": "Câu dịch phía sau hơi lủng củng và Hán Việt nặng: 'từ nhân vật này, anh phải “biết rõ ràng về chuyện hai con mình một cách đương nhiên”'.",
+      "suggestion": "và dựa theo thiết lập nhân vật này, anh buộc phải “xem chuyện mình có một đôi con là điều hiển nhiên”."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '蹦' vào bản dịch.",
+      "suggestion": "bỗng chốc thốt ra một câu"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '淡淡' chưa được dịch.",
+      "suggestion": "anh điềm nhiên nói"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 568,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'sự chết chóc' chưa hợp nghĩa gốc '死寂' (sự tĩnh mịch/tịch mịch đến chết chóc hoặc tĩnh lặng chết chóc).",
+      "suggestion": "tiếng bước chân của hai người vang vọng giữa không gian chết chóc ấy"
+    },
+    "4": {
+      "issue": "Dùng 'cô ta' không phù hợp với sắc thái ngây thơ, đáng yêu của nhân vật Alice trong bản gốc.",
+      "suggestion": "liên tưởng ấy khiến cô sợ đến rợn người"
+    },
+    "5": {
+      "issue": "Dùng 'Cô ta' để chỉ Alice.",
+      "suggestion": "\"Sợ quá đi mất...\" Cô lẩm bẩm sau lưng thuyền trưởng"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '显得' trong câu dịch.",
+      "suggestion": "cũng显得 mơ màng -> cũng có vẻ mơ màng"
+    },
+    "35": {
+      "issue": "Lọt tiếng Anh 'wriggling' trong câu dịch tiếng Việt.",
+      "suggestion": "vừa wriggling vừa uốn lượn -> vừa uốn éo vừa vươn dài"
+    },
+    "48": {
+      "issue": "Dịch '世界之创' thành 'Sáng Thế Giới' là sai nghĩa. 创 ở đây là vết thương/vực thẳm/vết nứt, nghĩa gốc là Vết Thương Thế Giới hoặc Sáng Tổn Thế Giới (tùy bối cảnh, nhưng chắc chắn không phải Sáng Thế - Tạo thế giới).",
+      "suggestion": "Đổi 'Sáng Thế Giới' thành 'Vết Thương Thế Giới' hoặc 'Thương Tích Thế Giới'."
+    },
+    "52": {
+      "issue": "Từ '掉san' (giảm chỉ số Sanity trong game/tiểu thuyết mạng) khi dịch thoát là 'mất trí' thì chấp nhận được, nhưng cụm 'nhìn thấy cảnh này một cái' hơi lủng củng.",
+      "suggestion": "Chỉnh lại: '...chỉ cần đổi một người có thần trí bình thường đến nhìn thoáng qua e là cũng phải phát điên.'"
+    }
+  }
+}

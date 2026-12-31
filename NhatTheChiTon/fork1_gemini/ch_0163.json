@@ -1,0 +1,65 @@
+{
+  "id": 163,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '歉意' trong câu dịch.",
+      "suggestion": "Quả thực là tại hạ có lỗi, Mạnh Kỳ mang vẻ áy náy gật đầu với mọi người trong quán rượu, thu lại bàn tay trái đang gõ lên mặt bàn."
+    },
+    "13": {
+      "issue": "Cụm 'sợ đến mức say hết' nghe rất lủng củng và vô nghĩa.",
+      "suggestion": "Hắn sợ đến mức tan cả hơi rượu, trong mắt đầy kinh hoàng và sợ hãi..."
+    },
+    "22": {
+      "issue": "张远山嗯了一声 dịch là Trương Viễn Sơn khẽ gật đầu là chưa sát nghĩa của từ ‘嗯’ (ừ/ậm ừ phát ra tiếng).",
+      "suggestion": "Trương Viễn Sơn ‘hừm’ một tiếng"
+    },
+    "25": {
+      "issue": "‘个头较矮’ dịch là ‘thấp hơn người thường’ là thêm thắt từ ngữ không có trong bản gốc.",
+      "suggestion": "thân hình khá thấp"
+    },
+    "27": {
+      "issue": "Tên nhân vật ‘姚星痕’ bị dịch nhầm thành ‘Diêu Tinh Hân’.",
+      "suggestion": "Diêu Tinh Ngân"
+    },
+    "28": {
+      "issue": "‘不是说他年满十七了吗？’ dịch thành ‘Nghe nói hắn đã mười bảy tuổi rồi sao?’ làm giảm nghĩa chắc chắn của câu hỏi gốc.",
+      "suggestion": "Không phải nói hắn đã tròn mười bảy tuổi rồi sao?"
+    },
+    "32": {
+      "issue": "‘武道大宗境界相当’ dịch lủng củng và dùng từ Hán Việt chưa mượt.; ‘用衡量一下’ lọt chữ ‘用’ khiến câu tiếng Việt bị thừa từ, gượng gạo.",
+      "suggestion": "để đo lường xem"
+    },
+    "54": {
+      "issue": "Cụm 'lấy lui làm gần' chưa chuẩn nghĩa võ hiệp, nguyên tác là 以退为进 (lấy lui làm tiến).; Cụm 'mà kiếm cuối cùng' lủng củng và thiếu mượt.",
+      "suggestion": "mà kiếm cuối cùng ấy, từ thời cơ, góc độ, tốc độ tay cho đến biến hóa đều thiếu một thứ cũng không xong"
+    },
+    "60": {
+      "issue": "Cụm 'tử trận' trong ngữ cảnh tự tạo giả cái chết để trốn tránh hôn ước và trách nhiệm là không chính xác.",
+      "suggestion": "bất ngờ ‘mất tích’ hoặc ‘ngoài ý muốn bỏ mạng’."
+    },
+    "63": {
+      "issue": "Từ 'tiểu thư' trong ngữ cảnh tiên hiệp/võ hiệp cổ đại không phù hợp bằng 'cô nương' hoặc giữ nguyên 'sư tỷ'.",
+      "suggestion": "Tống sư tỷ sẽ không còn vết nhơ bị hủy hôn hay hôn phu bỏ trốn..."
+    },
+    "73": {
+      "issue": "Lỗi chính tả '述诸', từ đúng là '诉诸'.",
+      "suggestion": "quyết định dùng đến võ lực."
+    },
+    "80": {
+      "issue": "Cụm 'giúp chúng ta ra mưu' nghe hơi văn nói hiện đại và cứng.",
+      "suggestion": "giúp chúng ta hiến kế"
+    },
+    "83": {
+      "issue": "Cấu trúc 'tâm tình sảng khoái' còn ảnh hưởng văn phong convert Trung.",
+      "suggestion": "tâm trạng sảng khoái"
+    },
+    "84": {
+      "issue": "'Tiểu quỷ đang tuổi xuân thì' không phù hợp ngữ cảnh nam sinh trêu chọc nhau, 'thần tiên xơ xác' hoặc 'động tâm xuân' dùng cho nam giới trẻ tuổi bị trêu.",
+      "suggestion": "Tiểu tử biết tơ tưởng gái gót"
+    }
+  }
+}

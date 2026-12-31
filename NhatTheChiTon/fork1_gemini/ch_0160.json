@@ -1,0 +1,65 @@
+{
+  "id": 160,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 3,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'Bá Vương Tuyệt Dao' bị sai chính tả ở chữ Dao, gốc Hán là 绝刀 (Tuyệt Đao).; Cụm 'di truyền' dùng chưa chuẩn ngữ cảnh võ hiệp tiên hiệp (truyền thừa thích hợp hơn).; Vế 'với di truyền vốn có' lặp từ và chưa mượt.",
+      "suggestion": "với truyền thừa vốn có của các nàng."
+    },
+    "2": {
+      "issue": "Còn sót chữ Hán; Dư thừa chữ Hán '前者' và '后者' chưa được dịch sang tiếng Việt.; Chữ 姹 nữ dịch thành 'Xạ Nữ' là sai nghĩa (Xạ là bắn, Chạ/Sắc mới đúng, có thể dùng Sắc Nữ hoặc giữ Hán Việt Xạ Nữ nếu trong từ điển, nhưng 'Sắc Nữ Thiên Thư' chuẩn hơn).",
+      "suggestion": "'Tố Nữ Kinh' và 'Sắc Nữ Thiên Thư'"
+    },
+    "3": {
+      "issue": "Lại lặp lại lỗi 'Bá Vương Tuyệt Dao'.",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "4": {
+      "issue": "Từ 'khô héo' nghe cụt lủn và thuần tả thực.",
+      "suggestion": "hút cạn sinh khí thành thây khô"
+    },
+    "8": {
+      "issue": "Dược tráp lô đỉnh (药渣炉鼎) dịch thoát ý chưa hay, dược tráp là cái hộp thuốc, dược tra (药渣) mới là bã thuốc.; Lại lặp lại lỗi 'Bá Vương Tuyệt Dao'.",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "9": {
+      "issue": "Lại lặp lại lỗi 'Bá Vương Tuyệt Dao'.; Chữ 'đại' bị gõ nhầm thành 'đái' hoặc sai chính tả 'đại luôn' (Bá Vương tuyệt đại?).",
+      "suggestion": "Bá Vương Tuyệt Đao luôn chìm trong tĩnh lặng mà?"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lại lặp lại lỗi 'Bá Vương Tuyệt Dao'.",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "16": {
+      "issue": "Cụm 'Phong độ phi phi' là lỗi gõ phím/lapsus từ tiếng Trung (风度翩翩).",
+      "suggestion": "Phong độ翩翩 (hoặc Phong độ翩翩, tao nhã phiêu dật)"
+    },
+    "17": {
+      "issue": "Lại lặp lại lỗi 'Bá Vương Tuyệt Dao'.",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '鼎沸' trong bản dịch tiếng Việt.",
+      "suggestion": "tiếng ồn ào sôi sục"
+    },
+    "24": {
+      "issue": "Từ 'con giòi' (maggot) dùng sai nghĩa hoàn toàn khi dịch '馋虫' (sâu tham ăn / con giun thèm ăn).",
+      "suggestion": "Con sâu thèm ăn trong bụng"
+    },
+    "30": {
+      "issue": "Từ 'minh môn' là lỗi gõ sai chính tả của ' danh môn'.",
+      "suggestion": " danh môn chính phái"
+    },
+    "50": {
+      "issue": "Dịch thừa 'hai người' ở cụm 'nói rõ thân phận của Mạnh Kỳ và hai người' gây lủng củng.",
+      "suggestion": "Người gác cổng thì thầm vài câu với gia nhân Trương thị, nói rõ thân phận của Mạnh Kỳ, gia nhân gật đầu, cung kính hành lễ, mời hai người theo sau."
+    },
+    "54": {
+      "issue": "Tên dịch sai âm Hán Việt: 影华庵 phải là Ảnh Hoa Am, không phải Nghinh Hoa Am.",
+      "suggestion": "\"Chân Chân cô nương, cô nương là nhân tiện xuất ngoại du lịch, rồi trực tiếp nam hạ sao?\" Ảnh Hoa Am có cường giả Ngoại Cảnh..."
+    }
+  }
+}

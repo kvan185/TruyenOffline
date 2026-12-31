@@ -1,0 +1,61 @@
+{
+  "id": 850,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 109,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi chính tả/từ vựng: 'Trong感觉很有意思' lọt tiếng Trung.",
+      "suggestion": "\"Đang cảm thấy rất thú vị — hóa ra mặt sau của Sáng Thế Giới lại là như thế này.\""
+    },
+    "20": {
+      "issue": "Cụm 'chừa lại' nghe chưa mượt, mang tính văn nói địa phương, nên dùng từ trang trọng hơn cho văn cảnh.",
+      "suggestion": "trên Tàu Mất Tích, một cánh cửa sẽ luôn được để dành cho ‘ngôi nhà trôi dạt’ của cô..."
+    },
+    "22": {
+      "issue": "Dịch ‘Cửa Người Mất Tích’ không chính xác và không đồng bộ với tên riêng ‘失乡号’ (Tàu Mất Tích). Cần dịch là Cửa Kẻ Mất Tích hoặc giữ nguyên logic từ gốc 失乡者.",
+      "suggestion": "bước vào cánh “Cửa Kẻ Mất Tích” vẫn đang lặng lẽ đứng đó trong hư vô."
+    },
+    "24": {
+      "issue": "‘ánh nắng’ ở đây không phù hợp vì bối cảnh ngoài vũ trụ/hư vô với hiện thể thiên văn, nên dùng ‘ánh mặt trời’ hoặc ‘ánh dương’.",
+      "suggestion": "liếc nhìn về phía “ánh dương” ở xa, rồi hạ ánh mắt xuống..."
+    },
+    "31": {
+      "issue": "Từ ‘Lúc về’ (回头) ở đầu câu dịch chưa chính xác nghĩa trong ngữ cảnh này (回头 ở đây mang nghĩa 'lát nữa', 'sau này').",
+      "suggestion": "“Sau này, trên Tàu Mất Tích ở thế giới mới cũng nhớ dành cho tôi một chỗ nhé,”"
+    },
+    "33": {
+      "issue": "Thiếu sót dấu câu ngắt quãng giữa đoạn đầu và đoạn sau trong tiếng Việt.",
+      "suggestion": "Đầu Dê khẽ thở ra một hơi. Sau một khoảnh khắc im lặng, nó nheo mắt, cuối cùng cũng lại hỏi ra câu hỏi ban đầu, và cũng là câu hỏi cuối cùng —"
+    },
+    "90": {
+      "issue": "Lọt tiếng Trung 'Ta' trong bản dịch tiếng Việt.",
+      "suggestion": "Nó bắt đầu suy nghĩ, và tính toán."
+    },
+    "92": {
+      "issue": "Lọt tiếng Trung 'Ta' trong bản dịch tiếng Việt.",
+      "suggestion": "Nó vẫn đang suy nghĩ, vẫn đang tính toán."
+    },
+    "93": {
+      "issue": "Lọt tiếng Trung 'Ta' trong bản dịch tiếng Việt.",
+      "suggestion": "Trong “thời gian” dài vô tận nhưng lại ngắn ngủi đến vô hạn, Nó thực hiện gán giá trị ban đầu cho mọi thứ."
+    },
+    "94": {
+      "issue": "Lọt tiếng Trung 'Ta' trong bản dịch tiếng Việt. Câu chữ hơi cứng cấu trúc Hán.",
+      "suggestion": "Trên thang đo thông tin vừa có thể tính toán vừa không thể tính toán, Nó bắt đầu sắp xếp vị trí thích hợp cho những thứ đáng được hứa hẹn."
+    },
+    "95": {
+      "issue": "Lọt tiếng Trung 'Ta' trong bản dịch tiếng Việt.",
+      "suggestion": "Nó vẫn đang suy nghĩ, vẫn đang tính toán."
+    },
+    "96": {
+      "issue": "Lọt tiếng Trung 'Ta' trong bản dịch tiếng Việt.",
+      "suggestion": "Nó bắt đầu quyết định điểm mốc vận hành của vạn vật, trong cỗ máy toán học chưa khởi động này, trước điểm mốc là “thiết kế”, sau điểm mốc là “tương lai khả dĩ”."
+    },
+    "102": {
+      "issue": "Từ 'tiêm nhiễm' mang sắc thái tiêu cực, không phù hợp với ngữ cảnh nạp/tiêm mô hình AI hoặc hệ thống.",
+      "suggestion": "Đến thế giới mới — mô hình đã được nạp］"
+    }
+  }
+}

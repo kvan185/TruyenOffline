@@ -1,0 +1,29 @@
+{
+  "id": 654,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (chưa dịch từ 'cuộn挟')",
+      "suggestion": "trong gió cuộn xiết nỗi kinh hoàng và sợ hãi"
+    },
+    "30": {
+      "issue": "Dịch sai tên gọi/từ vựng do nhầm lẫn ('圣船' là con tàu thánh, dịch thành 'Thánh Tuyền' là sai nghĩa)",
+      "suggestion": "thay đổi hướng đi của con thuyền “Thánh thuyền” này"
+    },
+    "40": {
+      "issue": "Dùng 'Thượng Thần quan' nghe cứng và Hán Việt, nên dịch thuần Việt hoặc viết hoa chuẩn danh xưng tôn giáo.",
+      "suggestion": "Một tư tế cấp cao nhanh chóng rời khỏi đại sảnh..."
+    },
+    "42": {
+      "issue": "Cụm 'tựa như cơn say rượu còn sót lại trong lòng' ở câu 45 bị nhầm sang câu này, ở câu 42 bản dịch dùng từ 'rũ bỏ' cho '摆脱' là ổn nhưng 'số mệnh' nên đổi thành 'vận mệnh'.",
+      "suggestion": "Màn sương mù trong vận mệnh tạm thời tan đi..."
+    },
+    "45": {
+      "issue": "Cụm 'như cơn say rượu còn sót lại' dịch chưa thoát ý của '宿醉般的心悸' (cảm giác hồi hộp/đánh trống ngực như sau cơn say rượu).",
+      "suggestion": "...chỉ cảm nhận được một nỗi hồi hộp tựa như dư chấn của cơn say rượu vẫn còn vương vấn trong lòng..."
+    }
+  }
+}

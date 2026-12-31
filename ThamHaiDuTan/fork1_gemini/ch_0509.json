@@ -1,0 +1,33 @@
+{
+  "id": 509,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung ‘Phương舟’ vào câu dịch.",
+      "suggestion": "Leviathan ở đáy tàu Nhà Thờ chứ?"
+    },
+    "28": {
+      "issue": "Từ ‘tình báo’ lặp lại quá gần nhau trong một câu (tình báo còn quá ít... kiểm tra xem tình báo của...)",
+      "suggestion": "Giờ đây thông tin còn quá ít, chúng ta cũng cần tìm cách xác nhận xem bên dưới thành bang rốt cuộc là thế nào, kiểm tra xem tin tức từ Tàu Mất Tích có chính xác hay không..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Cụm ‘xanh幽幽’ lọt tiếng Trung chữ Hán vào từ tiếng Việt.",
+      "suggestion": "trong khi ngọn lửa xanh u ám bao trùm con tàu..."
+    },
+    "43": {
+      "issue": "上浮到现实世界‘换换气’ dịch là Lên mặt nước thực tại chưa tự nhiên và chính xác trong ngữ cảnh không gian.",
+      "suggestion": "Trồi lên thế giới hiện thực để 'đổi gió' xem sao"
+    },
+    "45": {
+      "issue": "失乡号本身也需要休息休息 结构生硬",
+      "suggestion": "hơn nữa bản thân tàu Mất Tích cũng cần được nghỉ ngơi"
+    },
+    "47": {
+      "issue": "这艘船上的活物们 dịch '活物' (sinh vật sống) cho các vật vô tri như xô, dây thừng là không chính xác.",
+      "suggestion": "mấy thứ có linh tính trên con tàu này"
+    }
+  }
+}

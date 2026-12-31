@@ -1,0 +1,33 @@
+{
+  "id": 219,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "5": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "Chú Duncan"
+    },
+    "7": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "chú Duncan"
+    },
+    "16": {
+      "issue": "Lọt tiếng Anh 'Roughly'",
+      "suggestion": "Đại khái"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung chưa dịch (大惊小怪, 纵观历史 văn minh nhân loại).",
+      "suggestion": "Đây là Biển Vô Tận, nơi vốn dĩ tồn tại vô số điều kỳ quái. So với những nỗi kinh hoàng thực sự không thể gọi tên, việc quái vật thẳm sâu biến thành cá xấu xí khi lên bờ có gì đáng kinh ngạc? Mặc dù cụm từ “Hậu duệ Thâm Hải” nghe có vẻ đáng sợ, nhưng nếu mở rộng tư duy, Hậu duệ Thâm Hải chẳng phải cũng chỉ là một loại yêu quái biển sao? Nhìn lại lịch sử văn minh nhân loại, bao nhiêu thứ từng bị coi là quái vật kinh hoàng, cuối cùng chẳng đều lên bàn ăn cả sao?"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm tiếng Trung '大不了' chưa dịch.",
+      "suggestion": "Chỉ bốn chữ “đã từng ăn rồi” cũng đủ xóa tan mọi nghi hoặc và dằn vặt trong lòng Duncan. Hắn quyết định không nghĩ ngợi thêm nữa, coi như đã vén bức màn bí mật đằng sau hương vị tươi ngon của nguyên liệu — nếu thực sự lo lắng, lớn lắm thì về sau bảo Alice nấu lâu hơn một chút."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (好不容易)",
+      "suggestion": "Rốt cuộc, bình thường khi hắn ăn, bên cạnh chỉ có Đầu Dê hoặc Alice, cả con tàu không gom nổi hai người ăn cơm bình thường, mãi mới có Ai, thực đơn lại chỉ toàn khoai tây chiên…"
+    }
+  }
+}

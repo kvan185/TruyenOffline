@@ -1,0 +1,338 @@
+{
+  "id": 802,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 13,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 58,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第802章 在船上唯一的厨师掌舵之后",
+      "vi": "Chương 802: Khi người đầu bếp duy nhất trên tàu cầm lái"
+    },
+    {
+      "id": 1,
+      "cn": "躁动不安的海风吹过如镜面般平静的大海，卷动着船上的旗帜猎猎飞舞，由诸多大型战舰组成的护航编队在夜幕中航行着，而在护航编队内侧，一个庞大的虚影正渐渐从空气中浮现。",
+      "vi": "Gió biển bất an thổi qua mặt biển phẳng lặng như gương, cuốn những lá cờ trên tàu phấp phới bay, đội hình hộ tống gồm nhiều chiến hạm lớn đang di chuyển trong màn đêm, và bên trong đội hình đó, một bóng ma khổng lồ đang dần hiện ra từ không khí."
+    },
+    {
+      "id": 2,
+      "cn": "如小型城邦般的方舟基座上，带有高耸尖顶的宏伟教堂庄严伫立，多重尖顶之间的灯光照耀着附近的海面，林立的塔楼与连廊拱卫着教堂主体，仿若站在方舟边缘的巨人守卫——这是深海教会的巡礼方舟，在南方海域滞留了多日之后，它终于返回了无垠海中部。",
+      "vi": "Trên nền tảng của con tàu Noah rộng lớn như một tiểu quốc, nhà thờ vĩ đại với những đỉnh nhọn cao vút đứng sừng sững uy nghiêm, ánh đèn giữa các đỉnh nhọn chiếu rọi mặt biển lân cận, những tháp canh và hành lang vòm bảo vệ thân nhà thờ, tựa như những người khổng lồ canh giữ ở mép tàu—đây là con tàu hành hương của Giáo hội Biển Sâu, sau nhiều ngày lưu lại vùng biển phía nam, nó cuối cùng cũng trở về vùng trung tâm Biển Vô Tận."
+    },
+    {
+      "id": 3,
+      "cn": "海琳娜站在风暴大教堂塔楼顶部的露台上，在夜色中眺望着远方一片平静的大海，一位中年神甫则安静地站在一旁，微微低着头。",
+      "vi": "Helena đứng trên ban công ở đỉnh tháp của Đại Thánh Đường Bão Tố, nhìn ra mặt biển phẳng lặng xa xăm trong đêm tối, một linh mục trung niên đứng yên lặng bên cạnh, hơi cúi đầu."
+    },
+    {
+      "id": 4,
+      "cn": "“女神的情况似乎正在恶化，”海琳娜突然说道，“无垠海范围内，已经没有人能听到祂清晰的声音了。”",
+      "vi": "\"Tình trạng của Nữ thần dường như đang xấu đi,\" Helena đột nhiên nói, \"trong phạm vi Biển Vô Tận, đã không còn ai có thể nghe rõ tiếng nói của Ngài nữa.\""
+    },
+    {
+      "id": 5,
+      "cn": "“死亡教会那边也传来了类似的消息，”中年神甫点头说道，“而且据说在很多陷入黑暗较长时间的城邦里都出现了死者躁动事件——不止是死亡教会庇护的城邦，其他城邦也是一样。”",
+      "vi": "\"Phía Giáo hội Tử Vong cũng truyền tin tương tự,\" linh mục trung niên gật đầu nói, \"và nghe nói ở nhiều thành bang chìm trong bóng tối lâu ngày đều xảy ra sự kiện người chết bất an—không chỉ ở các thành bang được Giáo hội Tử Vong bảo trợ, mà các thành bang khác cũng vậy.\""
+    },
+    {
+      "id": 6,
+      "cn": "海琳娜静静地听着，良久发出一声轻叹，在胸口勾勒着风暴女神的徽记——某种有着神秘含义，但《风暴原典》中并无对应解释和记载的起伏纹路：“……死亡与风暴的秩序正在从整个世界消退。”",
+      "vi": "Helena lặng lẽ lắng nghe, sau một lúc lâu mới thở dài nhẹ, vẽ lên ngực biểu tượng của Nữ thần Bão Tố—một kiểu hoa văn gợn sóng có ý nghĩa bí ẩn, nhưng không có giải thích hay ghi chép tương ứng trong \"Nguyên điển Bão Tố\": \"...Trật tự của cái chết và bão tố đang phai nhạt khỏi toàn thế giới.\""
+    },
+    {
+      "id": 7,
+      "cn": "中年神甫没有说话，只是安静地侍立着。",
+      "vi": "Linh mục trung niên không nói gì, chỉ lặng lẽ đứng hầu hạ."
+    },
+    {
+      "id": 8,
+      "cn": "海琳娜回头看了他一眼：“动摇的人多吗？”",
+      "vi": "Helena quay lại nhìn anh ta: \"Có nhiều người dao động không?\""
+    },
+    {
+      "id": 9,
+      "cn": "“……最近前往忏悔室和传道所接受指引的人变多了，但总体上，方舟以及方舟舰队的情况都还好，圣职者们仍有着坚定的信念，从一开始，我们就知道世界会有衰退的时候，并为此做着准备——女神的衰弱是我们迟早要面临的考验。”",
+      "vi": "\"...Gần đây, số người đến phòng xưng tội và sở truyền đạo để nhận sự dẫn dắt đã tăng lên, nhưng nhìn chung, tình hình của con tàu và hạm đội đều ổn, các chức sắc vẫn có niềm tin vững chắc, ngay từ đầu, chúng ta đã biết thế giới sẽ có lúc suy thoái và chuẩn bị cho điều đó—sự suy yếu của Nữ thần là thử thách mà chúng ta sớm muộn cũng phải đối mặt.\""
+    },
+    {
+      "id": 10,
+      "cn": "中年神甫说到这里停顿了一下，又有些犹豫地补充道：“但在一些较为偏远的城邦……不安的气氛正在蔓延。主管神官们或许仍能保持信念，但他们难以招架越来越多产生动摇的信徒和神职者们。”",
+      "vi": "Linh mục trung niên dừng lại một chút, rồi có chút do dự bổ sung: \"Nhưng ở một số thành bang xa xôi... bầu không khí bất an đang lan rộng. Các thượng tế có thể vẫn giữ được niềm tin, nhưng họ khó lòng đối phó với ngày càng nhiều tín đồ và chức sắc đang dao động.\""
+    },
+    {
+      "id": 11,
+      "cn": "“……维持秩序，配合城邦当局的管理和应急举措，纵使祈祷无效了，蒸汽与油脂的力量仍旧是存在的，而且我们还有不会背叛的火焰和钢铁，”海琳娜慢慢说着，“要向信徒们证明，不管女神那边出了什么状况，深海教会仍旧会坚定地履行职责——最重要的，要把大家的注意力从‘祈祷’上转移到别的地方。”",
+      "vi": "\"...Duy trì trật tự, phối hợp với quản lý và các biện pháp khẩn cấp của chính quyền thành bang, dù lời cầu nguyện không còn hiệu quả, sức mạnh của hơi nước và dầu mỡ vẫn tồn tại, và chúng ta còn có ngọn lửa và thép không bao giờ phản bội,\" Helena từ từ nói, \"phải chứng minh cho tín đồ thấy, bất kể chuyện gì xảy ra với Nữ thần, Giáo hội Biển Sâu vẫn sẽ kiên định thực hiện nhiệm vụ—quan trọng nhất, phải chuyển sự chú ý của mọi người từ 'cầu nguyện' sang nơi khác.\""
+    },
+    {
+      "id": 12,
+      "cn": "中年神甫深深低下头：“是。”",
+      "vi": "Linh mục trung niên cúi đầu sâu: \"Vâng.\""
+    },
+    {
+      "id": 13,
+      "cn": "海琳娜“嗯”了一声，目光却仍旧望着远方的大海，轻声自言自语般开口：“这些日子，我总觉得大海的样子有些奇怪……但回过神来的时候，又仿佛那都是错觉。”",
+      "vi": "Helena \"ừm\" một tiếng, ánh mắt vẫn hướng về mặt biển xa, khẽ nói như tự nhủ: \"Những ngày qua, tôi总觉得 mặt biển có gì đó kỳ lạ... nhưng khi tỉnh lại, lại như thể đó chỉ là ảo giác.\""
+    },
+    {
+      "id": 14,
+      "cn": "中年神甫抬起头，脸上带着困惑：“大海……有什么不对的吗？”",
+      "vi": "Linh mục trung niên ngẩng đầu, vẻ mặt bối rối: \"Mặt biển... có gì sai sao?\""
+    },
+    {
+      "id": 15,
+      "cn": "海琳娜皱了皱眉，安静了几秒钟后却摆摆手：“不，没什么，只是些不着边际的想法。先退下吧，我有别的事情要做。”",
+      "vi": "Helena nhíu mày, im lặng vài giây rồi vẫy tay: \"Không, không có gì, chỉ là những suy nghĩ vẩn vơ. Hãy lui đi, tôi có việc khác phải làm.\""
+    },
+    {
+      "id": 16,
+      "cn": "神甫领命离去了，海琳娜在露台上又吹了一会海风，随后转身返回教堂塔楼——她穿过一条螺旋向下的楼梯和一条短短的连廊，进入大教堂主建筑深处，回到了自己平常最常待着的私人祈祷室中。",
+      "vi": "Linh mục vâng lệnh rời đi, Helena đứng trên ban công thổi gió biển một lúc, rồi quay lại tháp nhà thờ—cô đi qua cầu thang xoắn ốc xuống và một hành lang ngắn, vào sâu trong tòa nhà chính của đại thánh đường, trở về phòng cầu nguyện riêng mà cô thường ở nhất."
+    },
+    {
+      "id": 17,
+      "cn": "祈祷室里灯光明亮，壁龛中的油灯与祭坛前的烛台正在静静燃烧，女神圣像前的火盆里则跳跃着不熄的火焰，虚幻的焰体就像近乎透明的鬼魂般带着一丝不真切的质感。",
+      "vi": "Trong phòng cầu nguyện, ánh đèn sáng rực, đèn dầu trong hốc tường và chân nến trước bàn thờ đang cháy lặng lẽ, trong chậu lửa trước tượng thánh Nữ thần thì ngọn lửa không bao giờ tắt nhảy múa, thân thể ngọn lửa hư ảo như một hồn ma gần như trong suốt, mang một chất liệu không thực."
+    },
+    {
+      "id": 18,
+      "cn": "海琳娜来到火盆前，向那近乎透明的火焰中撒入香料与精油，在袅袅烟雾升腾的时刻，层层叠叠的呓语和呢喃骤然出现在脑海中。",
+      "vi": "Helena đến trước chậu lửa, rắc hương liệu và tinh dầu vào ngọn lửa gần như trong suốt, trong khoảnh khắc khói bay lên lượn lờ, những lời lẩm bẩm và thì thầm chồng chất đột ngột xuất hiện trong đầu."
+    },
+    {
+      "id": 19,
+      "cn": "她在那些仿佛能污染灵魂的“噪声”中恍惚了一下，但随即恢复清醒，接着便对那火焰开口：“弗雷姆，我想跟你谈谈。”",
+      "vi": "Cô thoáng ngơ ngác trong những \"tiếng ồn\" dường như có thể ô nhiễm linh hồn đó, nhưng ngay sau đó tỉnh táo lại, rồi mở lời với ngọn lửa: \"Frem, tôi muốn nói chuyện với ngươi.\""
+    },
+    {
+      "id": 20,
+      "cn": "火焰噼啪跳跃了几下，传火者教皇弗雷姆的声音随之传来：“是关于‘档案馆’的事？”",
+      "vi": "Lửa bập bùng nhảy múa, giọng nói của Giáo hoàng Frelm thuộc Giáo hội Truyền Lửa vang lên: \"Là về chuyện 'Thư viện' sao?\""
+    },
+    {
+      "id": 21,
+      "cn": "海琳娜嗯了一声：“我知道你有一个档案馆计划，你们的方舟正在向北方航行……目的地是那片永冻海域，是吗？”",
+      "vi": "Helena khẽ gật đầu: \"Tôi biết anh có một kế hoạch xây dựng thư viện, con tàu Noah của các anh đang hướng về phía bắc... điểm đến là vùng biển vĩnh cửu đóng băng, đúng không?\""
+    },
+    {
+      "id": 22,
+      "cn": "“那片永久冻结的冰原是最有可能在世界终结之后仍旧作为‘碎片’被保留下来的地方，”弗雷姆的声音在火焰中显得有些失真，“这些年来，传火者们一直在无垠海上测量我们这个世界的‘焦点’，以寻找历史与时间流中最稳固的部分，而这个焦点最终指向北方。”",
+      "vi": "\"Vùng băng nguyên vĩnh cửu đóng băng ấy là nơi có khả năng cao nhất vẫn được bảo tồn dưới dạng 'mảnh vụn' sau khi thế giới kết thúc,\" giọng Frelm trong ngọn lửa nghe có chút méo mó, \"Suốt những năm qua, những người Truyền Lửa đã không ngừng đo đạc 'điểm hội tụ' của thế giới này trên Biển Vô Tận, nhằm tìm kiếm phần vững chắc nhất trong dòng chảy lịch sử và thời gian, và điểm hội tụ ấy cuối cùng đã chỉ về phía bắc.\""
+    },
+    {
+      "id": 23,
+      "cn": "海琳娜犹豫了一下：“位置已经确定了吗？”",
+      "vi": "Helena do dự một chút: \"Vị trí đã được xác định chính xác chưa?\""
+    },
+    {
+      "id": 24,
+      "cn": "“不，只能确定是在北方，”弗雷姆的声音平静，“但我们已经没有太多时间继续做精确的测量，进入历史夹缝测量世界的神官生还率越来越低了，我不能继续让他们冒险……现在只能先让方舟向北方航行，我来亲自确定那个焦点最终的位置。”",
+      "vi": "\"Chưa, chỉ có thể xác định là ở phía bắc,\" giọng Frelm bình thản, \"Nhưng chúng ta không còn nhiều thời gian để tiếp tục đo đạc chính xác nữa. Tỷ lệ sống sót của các tư tế tiến vào khe hở lịch sử để đo đạc thế giới ngày càng thấp, tôi không thể để họ mạo hiểm thêm nữa... Bây giờ chỉ có thể để con tàu Noah hướng về phía bắc trước, tôi sẽ đích thân xác định vị trí cuối cùng của điểm hội tụ đó.\""
+    },
+    {
+      "id": 25,
+      "cn": "海琳娜轻轻点头，她思考着，过了片刻才打破安静：“我会派一支舰队去找你，它们会在传火者方舟进入冷冽海前与你们汇合——那些船上带着深海教会这么多年来收集到的最宝贵、最重要的文献资料。”",
+      "vi": "Helena khẽ gật đầu, cô suy nghĩ một lúc rồi mới phá vỡ sự im lặng: \"Tôi sẽ phái một hạm đội đi tìm anh, chúng sẽ hội quân với các anh trước khi con tàu Noah của Giáo hội Truyền Lửa tiến vào vùng biển lạnh giá—trên những con tàu ấy mang theo những tài liệu quý giá và quan trọng nhất mà Giáo hội Biển Sâu đã thu thập được trong nhiều năm qua.\""
+    },
+    {
+      "id": 26,
+      "cn": "火盆中的火焰噼啪跳跃着，弗雷姆的声音过了很久才传来：“好，我给它们都留了位置。”",
+      "vi": "Ngọn lửa trong chậu bập bùng nhảy múa, giọng nói của Frelm chỉ vang lên sau một hồi lâu: \"Được, tôi đã dành sẵn chỗ cho tất cả.\""
+    },
+    {
+      "id": 27,
+      "cn": "海琳娜深深吸了口气，长长呼出：“谢谢。”",
+      "vi": "Helena hít một hơi thật sâu, rồi thở dài: \"Cảm ơn anh.\""
+    },
+    {
+      "id": 28,
+      "cn": "“这是传火者的职责。”火盆中的声音慢慢说道。",
+      "vi": "\"Đó là bổn phận của những người Truyền Lửa.\" Giọng nói từ trong chậu lửa chậm rãi đáp."
+    },
+    {
+      "id": 29,
+      "cn": "※※※",
+      "vi": "※※※"
+    },
+    {
+      "id": 30,
+      "cn": "在一片均匀灰白色形成的通道背景中，失乡号与璀璨星辰号正仿佛航行在无尽虚无中一般漂浮着，四面八方那毫无标识性的灰白质感让人根本无法判断两艘船究竟是不是在向前移动，盯着外面时间久了，邓肯甚至会产生一种船已停下，失乡号已经被永久困在一片凝滞时空中的怪异联想。",
+      "vi": "Trên nền một hành lang được tạo thành từ màu xám trắng đồng nhất, Tàu Mất Tích và Tàu Sao Sáng đang trôi dạt như thể đang lênh đênh trong hư vô vô tận, chất liệu xám trắng không có bất kỳ đặc điểm nhận dạng nào ở bốn phía khiến người ta hoàn toàn không thể phán đoán hai con tàu có đang di chuyển về phía trước hay không, nhìn ra ngoài quá lâu, Duncan thậm chí còn nảy sinh một liên tưởng kỳ quái rằng con tàu đã dừng lại, Tàu Mất Tích đã bị mắc kẹt vĩnh viễn trong một không-thời gian ngưng đọng."
+    },
+    {
+      "id": 31,
+      "cn": "但他清楚地知道，这艘船还在航行，航行在边境之外扭曲混乱的时空结构中，新希望号支离破碎的虚影若隐若现地漂浮在失乡号和璀璨星辰号上空，那虚影偶尔的闪烁，就是“跃迁”还在进行的证据。",
+      "vi": "Nhưng anh biết rõ, con tàu vẫn đang di chuyển, đang lữ hành trong cấu trúc không-thời gian méo mó và hỗn loạn bên ngoài biên giới, bóng ma tan rã của Tàu Tân Hy Vọng lờ mờ hiện ra phía trên Tàu Mất Tích và Tàu Sao Sáng, những lần nhấp nháy thỉnh thoảng của bóng ma ấy chính là bằng chứng cho thấy \"nhảy vọt\" vẫn đang diễn ra."
+    },
+    {
+      "id": 32,
+      "cn": "爱丽丝站在船尾的驾驶台上，双眼没有焦点地望着前方，她仍旧紧紧地握着舵轮，只是表情不像平日里那样灵动，而是如一个真正的木偶般带着一种诡异的空洞与冰冷。",
+      "vi": "Alice đứng trên đài lái ở đuôi tàu, đôi mắt không có tiêu điểm nhìn về phía trước, cô vẫn nắm chặt bánh lái, chỉ là biểu cảm không còn linh động như ngày thường, mà giống như một con rối thật sự, mang theo một sự trống rỗng và lạnh lẽo kỳ dị."
+    },
+    {
+      "id": 33,
+      "cn": "她的意识已不在这副躯壳中，而是融入了失乡号和新希望号，维持着跃迁通道的稳定。",
+      "vi": "Ý thức của cô đã không còn trong thân xác này, mà đã hòa nhập vào Tàu Mất Tích và Tàu Tân Hy Vọng, duy trì sự ổn định của kênh nhảy vọt."
+    },
+    {
+      "id": 34,
+      "cn": "邓肯去驾驶台确认了一下爱丽丝的状态，随后返回了船员们聚集的船舱——在餐厅里，雪莉正愁眉苦脸地坐在桌旁，用汤勺搅拌着碗里那颜色和质感都有点微妙的浓汤。",
+      "vi": "Duncan lên đài lái kiểm tra tình trạng của Alice, sau đó quay lại khoang thuyền nơi các thủy thủ tập trung—trong phòng ăn, Shirley đang ngồi bên bàn với vẻ mặt lo âu, dùng thìa khuấy bát súp đặc có màu sắc và kết cấu hơi kỳ lạ."
+    },
+    {
+      "id": 35,
+      "cn": "搅拌到不知第几圈之后，她终于面露难色地抬起头，看着坐在对面的莫里斯：“要不下次还是我负责做饭吧？”",
+      "vi": "Sau khi khuấy không biết là vòng thứ mấy, cô cuối cùng cũng lộ vẻ khó xử, ngẩng đầu nhìn Morris ngồi đối diện: \"Hay là lần sau để tôi nấu ăn đi?\""
+    },
+    {
+      "id": 36,
+      "cn": "“不用，你在这艘船上年龄最小，轮谁也轮不到你，”莫里斯摆了摆手，紧接着眼神便略微好奇，“我做的不好吃？”",
+      "vi": "\"Không cần, em là người nhỏ tuổi nhất trên con tàu này, đến lượt ai cũng không đến lượt em,\" Morris vẫy tay, ngay sau đó ánh mắt hơi tò mò, \"Tôi nấu không ngon sao?\""
+    },
+    {
+      "id": 37,
+      "cn": "雪莉顿时一缩脖子，表情不自然地扯扯嘴角：“其实也还……还好。”",
+      "vi": "Shirley lập tức co rụt cổ, biểu cảm không tự nhiên, méo miệng: \"Thực ra cũng... cũng được.\""
+    },
+    {
+      "id": 38,
+      "cn": "莫里斯见状皱了皱眉，又尝了尝自己刚煮好的汤，眼神有点放空。",
+      "vi": "Morris thấy vậy nhíu mày, lại nếm thử bát súp vừa nấu xong, ánh mắt hơi đờ đẫn."
+    },
+    {
+      "id": 39,
+      "cn": "“……我记得海蒂教我做蔬菜蘑菇汤的时候就是这么弄的啊……”老学者眼神茫然地嘀咕道，“哪个步骤出问题了？”",
+      "vi": "\"...Tôi nhớ khi Heidi dạy tôi nấu súp rau nấm là làm như vậy mà...\" Vị học giả già lẩm bẩm trong vẻ ngơ ngác, \"Bước nào đã sai rồi?\""
+    },
+    {
+      "id": 40,
+      "cn": "“您的步骤不好说，但我敢确定海蒂做的蔬菜蘑菇汤绝对不是这样的，”坐在桌子另一边的凡娜面露难色地看着眼前的汤碗，“算了，下次我做饭吧，虽然味道可能也没那么好，但至少……嗯，没这么怪。”",
+      "vi": "“Nói về kỹ năng nấu nướng thì tôi không dám nhận xét, nhưng tôi dám chắc rằng món súp rau nấm mà Heidi nấu tuyệt đối không giống thế này,” Fanna ngồi đối diện, nhìn bát súp trước mắt với vẻ mặt đầy khó xử, “Thôi được, lần sau để tôi nấu. Dù hương vị có thể cũng không quá xuất sắc, nhưng ít nhất… ừm, không kỳ quái đến thế.”"
+    },
+    {
+      "id": 41,
+      "cn": "“我有点想念爱丽丝做的烤饼和鱼汤了，”妮娜嘀嘀咕咕道，“起码把头捞出去之后汤本身的味道是正常的……”",
+      "vi": "“Tôi hơi nhớ những chiếc bánh nướng và súp cá mà Alice làm,” Nina lẩm bẩm, “Ít nhất thì sau khi vớt cái đầu ra, bản thân vị của súp vẫn còn bình thường…”"
+    },
+    {
+      "id": 42,
+      "cn": "邓肯就在此时走进了餐厅，他听到了船员们包含怨念的念叨，脸上表情便不免有些微妙：“平常爱丽丝做饭的时候你们也没这么高评价，现在她去掌舵了你们倒是反应过来了。”",
+      "vi": "Đúng lúc đó, Duncan bước vào phòng ăn. Nghe thấy những lời than vãn đầy oán trách của thủy thủ đoàn, biểu cảm trên gương mặt anh không khỏi trở nên phức tạp: “Bình thường khi Alice nấu ăn, các người cũng không đánh giá cao đến vậy. Giờ cô ấy đi cầm lái, các người mới chợt nhận ra.”"
+    },
+    {
+      "id": 43,
+      "cn": "凡娜等人见到船长出现赶紧起身致意，妮娜则一边起来打招呼一边吐了吐舌头：“下次我做饭吧，我觉得现在这里手艺最好的可能就是我了——好歹当初在普兰德家里的时候都是我负责做饭的。”",
+      "vi": "Thấy thuyền trưởng xuất hiện, Fanna và những người khác vội đứng dậy chào hỏi. Nina vừa đứng dậy chào vừa lè lưỡi: “Lần sau để tôi nấu nhé. Tôi nghĩ người có tay nghề tốt nhất ở đây lúc này có lẽ là tôi — dù sao thì trước đây ở nhà Pland, việc nấu nướng đều do tôi đảm nhận.”"
+    },
+    {
+      "id": 44,
+      "cn": "邓肯笑了起来，在自己的位置上落座，然后跟其他人一起看着面前的饭菜面露难色。",
+      "vi": "Duncan bật cười, ngồi xuống chỗ của mình, rồi cùng mọi người nhìn bữa ăn trước mặt với vẻ mặt đầy khó xử."
+    },
+    {
+      "id": 45,
+      "cn": "期待的视线从四面八方传来。",
+      "vi": "Những ánh mắt kỳ vọng từ khắp mọi phía đổ dồn về phía anh."
+    },
+    {
+      "id": 46,
+      "cn": "片刻之后，他叹了口气，在其他人期待的注视中打了个响指。",
+      "vi": "Một lát sau, anh thở dài, trong ánh nhìn đầy mong đợi của mọi người, anh khẽ gõ ngón tay."
+    },
+    {
+      "id": 47,
+      "cn": "一道虚幻的火焰在餐桌对面升腾，并凝聚成一面漆黑的镜子，在火焰流淌的镜面中，露克蕾西娅的身影渐渐清晰起来。",
+      "vi": "Một ngọn lửa ảo ảnh bốc lên ở phía đối diện bàn ăn, ngưng tụ thành một tấm gương đen kịt. Trong mặt gương nơi dòng lửa chảy xiết, hình bóng của Lucrezia dần trở nên rõ nét."
+    },
+    {
+      "id": 48,
+      "cn": "女巫小姐正坐在她自己的船上，在璀璨星辰号的餐厅里——面前摆着丰盛的饭菜。",
+      "vi": "Cô phù thủy đang ngồi trên con tàu của mình, trong phòng ăn của Tàu Sao Sáng — trước mặt bày biện những món ăn thịnh soạn."
+    },
+    {
+      "id": 49,
+      "cn": "“中午好，爸爸，”露克蕾西娅对着这边露出微笑，“还有诸位，中午好。”",
+      "vi": "“Chào buổi trưa, ba,” Lucrezia mỉm cười nhìn về phía này, “Và chào buổi trưa, các vị.”"
+    },
+    {
+      "id": 50,
+      "cn": "邓肯想了想，伸着头看了一眼露克蕾西娅面前的杯盘：“正准备吃午饭？”",
+      "vi": "Duncan suy nghĩ một chút, nghiêng đầu nhìn những chiếc cốc và đĩa trước mặt Lucrezia: “Đang chuẩn bị ăn trưa à?”"
+    },
+    {
+      "id": 51,
+      "cn": "“是的，”露克蕾西娅笑着点点头，“露妮今天做了烤苹果派，煎肉排，奶油玉米浓汤以及蔬菜饼——这份沙拉则是妮露做的，虽然她只有露妮的三分之一高，但已经开始学着帮我做些事情了。”",
+      "vi": "“Vâng,” Lucrezia cười gật đầu, “Hôm nay Luni đã làm bánh táo nướng, thịt nướng, súp kem ngô và bánh rau — còn phần salad này là do Nili làm. Mặc dù cô bé chỉ cao bằng một phần ba Luni, nhưng đã bắt đầu học cách giúp đỡ tôi làm một số việc.”"
+    },
+    {
+      "id": 52,
+      "cn": "一个小小的脑袋从画面边缘冒了出来，最近已经成为璀璨星辰号正式船员的小人偶妮露扒着桌子探出头，跟镜子这边打着招呼。",
+      "vi": "Một cái đầu nhỏ bé ló ra từ mép khung hình. Nili, con búp bê nhỏ đã chính thức trở thành thủy thủ của Tàu Sao Sáng, bám vào mép bàn thò đầu ra, vẫy tay chào bên này tấm gương."
+    },
+    {
+      "id": 53,
+      "cn": "雪莉则在旁边伸着脖子看了半天，犹犹豫豫：“好吃吗？”",
+      "vi": "Shirley thì ở bên cạnh, vươn cổ nhìn hồi lâu, rồi ngập ngừng hỏi: “Ngon không?”"
+    },
+    {
+      "id": 54,
+      "cn": "“味道很好，”露克蕾西娅似笑非笑地看着雪莉，“露妮的手艺是得到过名厨认可的。”",
+      "vi": "“Hương vị rất tuyệt,” Lucrezia nhìn Shirley với nụ cười nửa miệng, “Tay nghề của Luni đã được các đầu bếp danh tiếng công nhận.”"
+    },
+    {
+      "id": 55,
+      "cn": "雪莉舔了舔嘴唇：“那……”",
+      "vi": "Shirley liếm môi: “Vậy thì…”"
+    },
+    {
+      "id": 56,
+      "cn": "露克蕾西娅继续微笑着：“嗯？”",
+      "vi": "Lucrezia tiếp tục mỉm cười: “Hửm?”"
+    },
+    {
+      "id": 57,
+      "cn": "邓肯终于忍不住叹了口气，两手一摊看着镜子里的“女巫小姐”：“这边船上又没人做饭了——爱丽丝在掌舵。”",
+      "vi": "Duncan cuối cùng cũng không kìm được, thở dài, hai tay dang ra nhìn “cô phù thủy” trong gương: “Trên tàu này giờ không có ai nấu ăn cả — Alice đang cầm lái.”"
+    },
+    {
+      "id": 58,
+      "cn": "露克蕾西娅终于噗嗤一声笑出声来，然后赶紧矜持而淑女地调整好坐姿，无奈地笑着叹了口气：“来吧，本来就准备了很多……我就知道会这样。”",
+      "vi": "Lucrezia cuối cùng cũng bật cười thành tiếng, rồi vội vàng chỉnh lại tư thế ngồi cho đúng mực và quý phái, cười无奈 thở dài: “Được rồi, tôi đã chuẩn bị sẵn rất nhiều… Tôi biết sẽ xảy ra chuyện này.”"
+    },
+    {
+      "id": 59,
+      "cn": "女巫小姐话音刚落，邓肯这边就听到一片椅子挪动的声音，他抬头一看，周围的船员们就差不多都已经站起来了，紧接着便是一道道视线落在自己这边。",
+      "vi": "Lời cô phù thủy vừa dứt, bên phía Duncan đã nghe thấy tiếng ghế di chuyển ầm ĩ. Anh ngẩng đầu lên, thấy các thủy thủ xung quanh hầu như đã đứng dậy, và ngay sau đó là những ánh mắt đổ dồn về phía anh."
+    },
+    {
+      "id": 60,
+      "cn": "他哭笑不得地摊开手：“看我干什么——去吧，艾伊会把你们送到璀璨星辰号上的。”",
+      "vi": "Anh ta vừa cười vừa lắc đầu, dang hai tay ra: \"Nhìn tôi làm gì — đi đi, Ai sẽ đưa các em lên Tàu Sao Sáng.\""
+    },
+    {
+      "id": 61,
+      "cn": "“您不一起去吗？”妮娜有些好奇地问道。",
+      "vi": "\"Anh không đi cùng sao?\" Nina tò mò hỏi."
+    },
+    {
+      "id": 62,
+      "cn": "“我得留在这里，”邓肯摆了摆手，“爱丽丝还在掌舵，我离开船不放心——去吧去吧，过会那边菜都凉了，回来的时候给我带点就行。”",
+      "vi": "\"Tôi phải ở lại đây,\" Duncan vẫy tay, \"Alice vẫn đang cầm lái, tôi rời tàu thì không yên tâm — đi đi, lát nữa đồ ăn bên đó nguội hết, lúc về nhớ mang chút gì đó cho tôi là được.\""
+    },
+    {
+      "id": 63,
+      "cn": "雪莉和妮娜顿时欢呼了一声，而露克蕾西娅的声音则紧接着从镜面中传来：“你们自己带餐具啊！我这边没准备那么多……雪莉你把那个盆放下！”",
+      "vi": "Shirley và Nina lập tức reo lên, rồi giọng Lucrèce vang lên ngay sau đó từ trong gương: \"Các em tự mang đồ ăn theo đi! Bên này tôi không chuẩn bị đủ cho nhiều người thế... Shirley, đặt cái chậu kia xuống đi!\""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 644,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề 'An Ngủ' là Hán Việt gượng ép, không thuận tai trong tiếng Việt.",
+      "suggestion": "Giấc Ngủ Ngàn Thu"
+    },
+    "14": {
+      "issue": "'ủ dột' diễn đạt sai ý 'đang ấp ủ/mang thai/ngưng tụ' của linh hồn (酝酿).",
+      "suggestion": "đang ấp ủ"
+    },
+    "20": {
+      "issue": "Ngắt câu chưa sát ngữ pháp tiếng Việt (dấu chấm phẩy giữa hai vế câu mệnh lệnh liên tiếp).",
+      "suggestion": "“Giải phóng những tinh linh đi, cùng với những thứ cô đã nuốt chửng, hãy để Cảng Gió Nhẹ trở về thế giới thực,” anh trầm giọng nói, “Trước khi mọi thứ quá muộn, vẫn còn cơ hội cứu vãn.”"
+    },
+    "23": {
+      "issue": "Lỗi lậm cấu trúc Trung Quốc và dịch cứng cụm từ '发生了一次剧烈的震颤' và '突兀地发生了“倒流”'.",
+      "suggestion": "Thế nhưng, ngay khi màn sương mù chuẩn bị tích tụ cho cú va chạm tiếp theo, những điểm sáng hỗn loạn bỗng rung chuyển dữ dội. Ngay sau đó, nhiều luồng sáng vốn đã hòa vào màn sương đột ngột đổi hướng chảy ngược, bắt đầu tách khỏi sức hút của Xilantis. Những đốm sáng li ti rơi xuống từ vùng trời trên Cây Thế Giới như những cánh hoa rơi, tựa như những vì sao bao quanh thân cây khổng lồ."
+    },
+    "37": {
+      "issue": "Lặp từ 'mờ ảo, hư ảo' (朦胧虚幻).",
+      "suggestion": "Trên boong tàu Mất Tích, một ông lão với thân hình mờ ảo từ từ bước lên."
+    },
+    "40": {
+      "issue": "Cụm từ \"xác thối rữa\" dịch từ \"尸骸\" (thi hài/xác) làm nặng nghĩa so với văn bản gốc vốn mang tính ma mị, hư ảo.",
+      "suggestion": "Giờ đây, nó đã chết từ lâu, nhưng thi hài trong cái chết lại dần mất kiểm soát và sinh sôi."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc 'cổ卷' (cổ quyển) vào câu dịch.",
+      "suggestion": "Bổ sung hoặc sửa thành 'trong cổ thư' hoặc 'trong sách cổ'."
+    },
+    "63": {
+      "issue": "Đại từ nhảy ngôi bất nhất ('chúng ta' và 'tôi'). Tiếng Trung dùng '我们' (chúng tôi/chúng ta) xuyên suốt đoạn đối thoại với người bề trên.",
+      "suggestion": "Đổi 'Tôi không biết' thành 'Chúng tôi không biết'."
+    },
+    "66": {
+      "issue": "Dùng từ 'nâng đầu lên' (lậm cấu trúc Trung '抬起头') nghe không tự nhiên trong ngữ cảnh này.",
+      "suggestion": "Đổi thành 'Duncan ngẩng đầu lên'."
+    },
+    "69": {
+      "issue": "Dùng từ 'nâng đầu lên' giống câu 66.",
+      "suggestion": "Đổi thành 'Ngài ngẩng đầu lên' hoặc 'Nó ngẩng đầu lên'."
+    }
+  }
+}

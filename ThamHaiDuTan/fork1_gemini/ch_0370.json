@@ -1,0 +1,45 @@
+{
+  "id": 370,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 5,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch bị đảo lộn cấu trúc và dùng từ chưa tự nhiên so với tiếng Việt.",
+      "suggestion": "Mang theo sự căng thẳng lẫn tò mò, Agatha lén lút quan sát nơi này."
+    },
+    "6": {
+      "issue": "Dùng từ 'tùy tiện' không phù hợp ngữ cảnh hỏi thăm lịch sự.",
+      "suggestion": "Duncan bước đến bên cạnh Agatha, tiện miệng hỏi."
+    },
+    "12": {
+      "issue": "Lỗi chính tả 'viết rất' thay vì 'viết gần'.",
+      "suggestion": "...tôi tưởng mình đã viết rất rõ trong bức thư tố cáo kia."
+    },
+    "16": {
+      "issue": "Dùng từ 'người gác cổng' không thống nhất với cụm '守门人' đã dịch là 'người giữ cổng' ở các câu trước.",
+      "suggestion": "...cô gái giữ cổng này sẽ tin thật đấy."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟'",
+      "suggestion": "Nghi ngờ đến đầu tôi à? Đừng căng thẳng, điều đó rất hợp lý, rốt cuộc thì thời điểm tôi xuất hiện lại quá đỗi trùng hợp..."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟'",
+      "suggestion": "Kênh tin tức đó dĩ nhiên là Tirian — xét cho cùng Đảo Đao đã biến mất ngay trước mắt Hạm đội Sương Mù..."
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '明确表示'",
+      "suggestion": "một thực thể tương tự thần linh thân thiện đã tuyên bố rõ ràng, phải tìm xuống dưới."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '大惊小怪'",
+      "suggestion": "không có gì đáng ngạc nhiên cả."
+    }
+  }
+}

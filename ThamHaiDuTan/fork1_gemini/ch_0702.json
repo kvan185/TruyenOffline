@@ -1,0 +1,29 @@
+{
+  "id": 702,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "11": {
+      "issue": "Lặp từ 'ám ảnh' (ám ảnh đến mức ám ảnh tâm lý)",
+      "suggestion": "Duncan nhìn Shirley, người dường như đã bị “mỹ thực tinh linh” của Cảng Gió Nhẹ đày đọa đến mức có bóng ma tâm lý..."
+    },
+    "31": {
+      "issue": "Đại từ xưng hô 'cô' chưa phù hợp với văn phong nhân vật (爱丽丝 và 露妮 là bạn bè thân thiết, xưng hô 'cậu - tớ' hoặc 'mày - tao' sẽ tự nhiên hơn).",
+      "suggestion": "Ồ, cậu cũng làm được rồi!"
+    },
+    "48": {
+      "issue": "Tên nhân vật 'Lucrèce' bị đổi thành tên khác thay vì 'Lucrecia' như các đoạn trước.",
+      "suggestion": "Lucrecia"
+    },
+    "50": {
+      "issue": "Tên nhân vật 'Lucrèce' bị đổi thành tên khác thay vì 'Lucrecia' như các đoạn trước.",
+      "suggestion": "Lucrecia"
+    },
+    "52": {
+      "issue": "Tên nhân vật 'Lucrèce' bị đổi thành tên khác thay vì 'Lucrecia' như các đoạn trước.",
+      "suggestion": "Lucrecia"
+    }
+  }
+}

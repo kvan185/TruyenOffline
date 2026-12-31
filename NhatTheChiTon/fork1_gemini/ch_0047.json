@@ -1,0 +1,61 @@
+{
+  "id": 47,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm 'Huyền悲师侄' (Huyền Bi sư điểu/cháu) thành 'Huyền Bi sư đệ'. Huyền Bi là vãn bối so với các vị trưởng lão 'Vô' bối.",
+      "suggestion": "Huyền Bi sư điểu"
+    },
+    "5": {
+      "issue": "Dịch nhầm '玄悲师侄' thành 'Huyền Bi sư đệ'.",
+      "suggestion": "Huyền Bi sư điểu"
+    },
+    "20": {
+      "issue": "Câu dịch hơi rườm rà, cứng nhắc theo cấu trúc Trung văn.",
+      "suggestion": "Ý ngoài lời là, nếu đồ đệ của ngươi phạm đại tội, thì cái danh sư phụ cưỡng ép thu đồ như ngươi cũng sẽ vì thế mà chịu phạt."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "",
+      "suggestion": "Nếu không có phần thưởng của Bồ Đề Viện chống lưng, Mạnh Kỳ có lẽ sẽ chọn công pháp chủ tu cộng thêm thức thứ nhất của A Nan Phá Giới Đao Pháp, cùng lắm là bảo Giang Chỉ Vi và những người bạn khác thu thập chút độc châm bình thường, rồi tự mình mày mò nạp đạn."
+    },
+    "29": {
+      "issue": "Dùng từ 'Sáng sớm' không phù hợp với chuỗi danh từ thời gian/sinh hoạt.",
+      "suggestion": "Công phu sáng, gánh nước, điểm tâm, học chữ, cơm trưa, luyện võ, cơm tối, tọa thiền, nghe chuyện, ngủ. Sư huynh, ta đã làm những việc đó, à, còn có chửi Giới Luật Viện nữa."
+    },
+    "34": {
+      "issue": "Vế cuối cụt lủn và thiếu vị ngữ ('寥落' là thưa thớt, rụng rơi).",
+      "suggestion": "...một vị hình dung như cây khô, mặt đầy nếp nhăn, lông mày râu tóc đều đã thưa thớt."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Tên Chân Tuệ bị lẫn chữ Hán giữa câu dịch Việt.",
+      "suggestion": "“Sư tổ, sư thúc, Chân Định và Chân Tuệ đã đến.” Sa di hành lễ rồi lui ra ngoài."
+    },
+    "39": {
+      "issue": "Từ 'Hừ' không khớp với sắc thái cảm thán '唉' (thở dài) của Mạnh Kỳ; cụm 'trầm lặng như đám đông' dịch thoát ý chữ '泯然众人' chưa mượt.",
+      "suggestion": "Haiz, tên nhóc này thoạt nhìn ngốc nghếch, vậy mà cứ hay được cao tăng coi trọng... Mạnh Kỳ hơi có chút hâm mộ và đố kỵ, nhưng cảm xúc này rất nhanh đã bình ổn trở lại..."
+    },
+    "49": {
+      "issue": "Dịch nhầm xưng hô '玄悲师侄' (sư điệt Huyền Bi) thành 'sư đệ Huyền Bi'.",
+      "suggestion": "Từ khi vào Thiếu Lâm, sư điệt Huyền Bi hiếm khi nở nổ cười."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '恨不得' chưa dịch trong câu.",
+      "suggestion": "Không cần phải miễn cưỡng! Mạnh Kỳ hận không thể chọc mù mắt mình."
+    },
+    "60": {
+      "issue": "Cụm từ 'thiền tâm thông minh' dịch từ '禅心通明' là sai nghĩa; '通明' ở đây là thông suốt, sáng suốt, tỏ tường chứ không phải thông minh (trí tuệ). Cụm 'triển vọng cho... một tương lai tươi sáng' lậm cấu trúc Hán ngữ và lặp nghĩa từ triển vọng.; Tên võ công '摩柯伏魔拳' trong bản dịch là 'Ma Ha Phục Ma Quyền', nhưng chữ 摩柯 thường dịch chuẩn là 'Ma Ha' (hoặc tuỳ từ điển, tuy nhiên ở đây chữ 柯 thường do lầm từ 诃, tra chuẩn tên tuyệt kỹ Thiếu Lâm là Ma Ha Phục Ma Côn/Quyền, tuy nhiên giữ nguyên âm Hán Việt là Ma Ha Phục Ma Quyền).",
+      "suggestion": "Giữ nguyên"
+    },
+    "63": {
+      "issue": "Đại từ nhảy ngôi và lậm văn phong hiện đại: 'ta' và 'sư phụ' đặt trong bối cảnh võ hiệp cổ trang nội tâm nhân vật đôi khi dùng 'ta' - 'lão hòa thượng' hoặc 'ông ấy' mượt hơn, nhưng 'ông thất vọng' nghe hơi hiện đại; ngoài ra 'mình' hoặc 'ta' cần nhất quán. 'với loại căn cốt thanh kỳ như ta' hơi cứng.",
+      "suggestion": "Ừm, với loại căn cốt thanh kỳ như ta đây, sư phụ chỉ cần nhìn qua là biết ta phù hợp với những võ công tao nhã phiêu dật như Vô Tướng Kiếp Chỉ, Niệm Hoa Chỉ, ôi, nhưng ta đành phải khiến ngài thất vọng rồi, ta lại một lòng một dạ với Kim Chung Tráo hoặc Kim Cương Bất Hoại Thần Công... Mạnh Kỳ khổ trung tìm vui, tự an ủi thầm nghĩ."
+    }
+  }
+}

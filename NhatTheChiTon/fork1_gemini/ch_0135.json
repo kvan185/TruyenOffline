@@ -1,0 +1,97 @@
+{
+  "id": 135,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 3,
+  "flagged_count": 22,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'đã Khai Khiếu bốn huyệt' cần đồng nhất với hệ thống Khai Khiếu, bản dịch dùng 'Khởi khiếu bốn khiếu' hoặc giữ nguyên 'Khai Khiếu bốn khiếu' (ở đây bản dịch dùng 'Khai Khiếu bốn huyệt', tuy nhiên từ 'huyệt' chưa chuẩn bằng 'khiếu' theo từ điển).",
+      "suggestion": "đối phó tạm ổn nhưng nên dùng: tối đa chỉ Khai Khiếu bốn khiếu."
+    },
+    "16": {
+      "issue": "Lậm cấu trúc Hán 'chọn vòng đường'.",
+      "suggestion": "chọn đường vòng"
+    },
+    "20": {
+      "issue": "Tên riêng '都末' bị dịch là 'đều mạt'.",
+      "suggestion": "Đổi thành Đô Mạt."
+    },
+    "25": {
+      "issue": "Lỗi ngữ pháp 'lớn trời' và 'chưa bao giờ khiêu chiến những thủ lĩnh có thực lực vượt xa mình' lậm cấu trúc.",
+      "suggestion": "Sửa thành 'gan bằng trời' và 'chưa từng khiêu chiến những thủ lĩnh có thực lực vượt xa mình'."
+    },
+    "27": {
+      "issue": "Tên riêng '都末' bị dịch thành 'đều mạt'.",
+      "suggestion": "Đổi thành Đô Mạt."
+    },
+    "28": {
+      "issue": "Từ 'xác định' chưa mượt khi dịch từ '笃定'.",
+      "suggestion": "Sửa thành 'kiên định' hoặc 'chắc nịch'."
+    },
+    "30": {
+      "issue": "Tên riêng '都末' viết thường và dịch sai.",
+      "suggestion": "Sửa thành Đô Mạt."
+    },
+    "34": {
+      "issue": "Tên riêng '都末' viết thường.",
+      "suggestion": "Sửa thành Đô Mạt."
+    },
+    "35": {
+      "issue": "Tên riêng '都末' viết thường.",
+      "suggestion": "Sửa thành Đô Mạt."
+    },
+    "37": {
+      "issue": "Tên riêng '都末' viết thường.",
+      "suggestion": "Sửa thành Đô Mạt."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '莫非'.",
+      "suggestion": "Dịch nốt thành 'chẳng lẽ'."
+    },
+    "41": {
+      "issue": "Lỗi đánh máy 'Hắn tự phụ là có'",
+      "suggestion": "Hắn tự phụ thì cứ tự phụ"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '小伎俩'",
+      "suggestion": "tiểu thủ đoạn"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '结实' và lỗi font ' thanh ngọc'",
+      "suggestion": "Đôi tay của Nguyên Mạnh Chi chắc nịch và rộng lớn... bích ngọc"
+    },
+    "45": {
+      "issue": "Lỗi font '－', cấu trúc Hán 'đè khiến hắn không thở nổi'",
+      "suggestion": "đao nào cũng tinh diệu; đè nén khiến hắn không thở nổi"
+    },
+    "52": {
+      "issue": "Dùng sai từ 'mặt nạ đen' (nguyên tác 黑色眼罩 là bịt mắt/băng che mắt)",
+      "suggestion": "đeo băng che mắt màu đen"
+    },
+    "59": {
+      "issue": "Dịch sai '城主府' (thành chủ phủ/phủ thành chủ) thành 'phủ thị chủ'",
+      "suggestion": "phủ thành chủ"
+    },
+    "63": {
+      "issue": "Cụm từ 'kinh tâm đản chiến' là Hán Việt thô, chưa thuần Việt.",
+      "suggestion": "Thay 'kinh tâm đản chiến' bằng 'khiếp vía kinh hồn' hoặc 'hồn phi phách tán'."
+    },
+    "67": {
+      "issue": "Cụm 'tiếng xèo xèo quấn quýt, chém sạch tất cả!' dịch chưa thoát ý và hơi lủng củng so với '兹兹缠绕，尽数斩下'.",
+      "suggestion": "Sửa thành 'tiếng điện xèo xèo quấn lấy, theo đà chém xuống không sót thứ gì!'."
+    },
+    "68": {
+      "issue": "Dùng từ Hán Việt 'song thủ' ở văn cảnh này có phần cứng nhắc.",
+      "suggestion": "Đổi 'song thủ' thành 'hai tay'."
+    },
+    "69": {
+      "issue": "Từ tượng thanh 'Oanh long!' giữ nguyên gốc Hán, trong khi các câu trước dùng 'Ầm!' rất tốt.",
+      "suggestion": "Đổi 'Oanh long!' thành 'Ầm!' để thống nhất phong cách."
+    },
+    "70": {
+      "issue": "Cụm 'chấn tâm đả thần' là cấu trúc Hán Việt thô cứng.",
+      "suggestion": "Sửa thành 'chấn động tâm thần'."
+    }
+  }
+}

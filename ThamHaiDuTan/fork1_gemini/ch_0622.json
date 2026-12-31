@@ -1,0 +1,61 @@
+{
+  "id": 622,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 10,
+  "flagged_count": 13,
+  "flagged": {
+    "10": {
+      "issue": "Giữ nguyên tên tiếng Anh 'BloodRaven' thay vì dịch nghĩa hoặc tùy tiện đổi tên vật phẩm đã thống nhất.",
+      "suggestion": "Rốt cuộc cậu đã chuẩn bị bao nhiêu Hợp chất Quạ Máu cho ngài Ted Riel?"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung/lỗi font tên riêng 'Talan艾尔'.",
+      "suggestion": "“Là do chủ nhiệm lớp tốt nghiệp đấy,” Talan El xua tay, “Ban đầu là mượn rượu giải sầu, sau đó là mượn độc tố thần kinh giải sầu, bây giờ sau khi tan lớp thì trong cốc nước của ổng có chứa thứ gì tôi còn chẳng dám tưởng tượng... Dù thế nào đi nữa, chắc chắn không phải ‘liều lượng’ của hợp chất Blood Raven có vấn đề.”"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Dịch cụm '就凭你发明了这么个' chưa tự nhiên, 'Chỉ cần dựa vào việc' nghe cứng và Hán Việt.",
+      "suggestion": "Chỉ bằng việc anh phát minh ra cái ‘Pháp Sốc Tim’ kiểu này..."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Việt và chữ Trung chưa dịch (Talan艾尔).",
+      "suggestion": "Talan-Aier và các Tiên Linh Thủ Vệ xung quanh..."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Lỗi tên riêng bị sót ký tự Trung Quốc (Talan艾尔).",
+      "suggestion": "Talan-Aier từ từ đứng dậy..."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lỗi tên riêng chứa chữ Trung Quốc (Talan艾尔).",
+      "suggestion": "Talan-Aier cố gắng hết sức..."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('Anh' trong khi đoạn trên nhân vật này được miêu tả với tư cách tộc trưởng/tộc nhân lớn tuổi, và các câu trước dịch là 'ông').",
+      "suggestion": "Ông phát hiện ra rằng..."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lỗi tên riêng (Talan艾尔).",
+      "suggestion": "Talan-Aier giật mình tỉnh giấc..."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn chữ Hán và tiếng Việt trong tên riêng (Talan艾尔)",
+      "suggestion": "Talan El"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn chữ Hán và tiếng Việt trong tên riêng (Talan艾尔)",
+      "suggestion": "Talan El"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 433,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 12,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '循' tiếng Trung chưa dịch, và dịch sai 'thiêu rụi' (thực tế là bị điểm lửa/thắp sáng).",
+      "suggestion": "anh liền theo tiếng kêu nhìn ra ngoài cửa sổ — anh thấy cả bờ biển đang bốc cháy, thậm chí cả mặt biển cũng đã bừng cháy"
+    },
+    "14": {
+      "issue": "Cụm 'một gai góc được tạo thành từ bùn đất' lủng củng, diễn đạt không tự nhiên.",
+      "suggestion": "một nhánh gai kết bằng bùn nhão mang theo ác ý"
+    },
+    "15": {
+      "issue": "Lỗi nhảy ngôi từ 'vị cao cấp trợ tế' thành 'đạo sĩ cao cấp'.",
+      "suggestion": "Thế nhưng, ngay khoảnh khắc vị cao cấp trợ tế sắp bị cành gai xuyên thủng"
+    },
+    "16": {
+      "issue": "Lỗi nhảy ngôi tương tự câu trên.",
+      "suggestion": "Vị cao cấp trợ tế ngẩng đầu lên đầy kinh ngạc..."
+    },
+    "19": {
+      "issue": "Lỗi nhảy ngôi tương tự.",
+      "suggestion": "Vị cao cấp trợ tế sững sờ nhìn bóng người xuất hiện trước mắt..."
+    },
+    "21": {
+      "issue": "Dịch 高阶助祭 thành 'Đạo sĩ cao cấp' là sai bối cảnh tôn giáo/giáo hội trong truyện.",
+      "suggestion": "Đổi thành 'Trợ tế bậc cao' hoặc giữ nguyên 'Cao cấp trợ tế' cho đồng nhất với các chương sau."
+    },
+    "24": {
+      "issue": "Cụm 'tự nhiên và khí quyển' dịch thoát ý nhưng 'khí quyển' nghe hơi hiện đại/khoa học so với văn phong kỳ ảo.",
+      "suggestion": "Có thể đổi 'khí quyển' thành 'bầu không khí' hoặc 'trời đất'."
+    },
+    "26": {
+      "issue": "Từ 'Vị cao cấp trợ tế' đảo trật tự từ và lặp từ so với câu 21.",
+      "suggestion": "Đổi thành 'Trợ tế bậc cao'."
+    },
+    "37": {
+      "issue": "Từ 'dị giáo' dịch từ 亵渎之物 (vật亵渎/báng bổ) chưa chính xác bằng 'báng bổ' hoặc 'sai quấy'.",
+      "suggestion": "Đổi 'thứ dị giáo kia' thành 'những thứ báng bổ kia'."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Bản dịch viết 'mãi mới châm được lửa' nhưng ngay sau đó lại 'anh mới đặt tẩu xuống', mâu thuẫn với bản gốc '半天打不着火' (mãi không châm được lửa).",
+      "suggestion": "nhưng tay run bần bật, mãi mà không châm nổi lửa. Mãi lâu sau, anh mới đặt chiếc tẩu xuống..."
+    },
+    "64": {
+      "issue": "Lỗi đánh máy/chính tả thừa chữ 'hải': '冷冽海大海盗' -> 'hải tặc lạnh lùng bậc nhất đại dương/vùng biển'.",
+      "suggestion": "Thế nhưng, tên đại hải tặc lạnh lùng ấy run rẩy mãi mà vẫn không châm được lửa."
+    }
+  }
+}

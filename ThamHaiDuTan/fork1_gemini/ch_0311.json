@@ -1,0 +1,49 @@
+{
+  "id": 311,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "2": {
+      "issue": "Dịch '撑了个台子' thành 'dựng một sòng bài' là sai nghĩa gốc (từ này chỉ dựng đài, sân khấu, bục biểu diễn).",
+      "suggestion": "dựng một sân khấu"
+    },
+    "5": {
+      "issue": "Cụm 'lảo đảo sang bên cạnh' dịch chưa sát nghĩa của '往旁边挪了挪身子' (chỉ nhích người/dịch người sang bên cạnh), thêm nữa '冷冽海' cần dịch chuẩn thành 'Biển Lạnh Lẽo' hoặc 'Biển Vô Tận' (nhưng tên riêng đã khóa, ở đây 冷冽海 là Biển Lạnh Lẽo).",
+      "suggestion": "dịch chuyển người sang bên cạnh"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'ông' ('ông thu lại vẻ kinh ngạc'), trong khi các câu trước và sau đều xưng hô cha con / anh.",
+      "suggestion": "anh thu lại vẻ kinh ngạc"
+    },
+    "17": {
+      "issue": "Danh xưng xưng hô bất nhất trong đoạn đối thoại ('Cha đến thăm khuya' nhưng trước đó xưng ngài/con). Cần giữ thống nhất hệ thống xưng hô (Ngài/Cha - con).",
+      "suggestion": "Con không tin ngài đến thăm khuya..."
+    },
+    "19": {
+      "issue": "Đại từ xưng hô 'Cha nói về...' đột ngột chuyển thành cha, trong khi ở câu 7, 8, 10, 17 đang dùng hệ thống 'Ngài - tôi' hoặc 'Ngài - con'. Nên kiểm tra lại sự nhất quán ngôi xưng.",
+      "suggestion": "Ngài nói về Tàu Hắc Diệu Thạch?"
+    },
+    "21": {
+      "issue": "“lường lẫng” không phải từ tiếng Việt chuẩn, dỌh từ “盘軫” (bán cụ/chiếm cứ)",
+      "suggestion": "trấn cứ / hoạnh hành"
+    },
+    "23": {
+      "issue": "Cụm “nửa người nửa vật” chưa mƲợt cho người, “một 'thuyền trưởng' như người mà không phải người”",
+      "suggestion": "một ‘thuyền trưởng’ hình người nhưng chẳng phải người"
+    },
+    "31": {
+      "issue": "Đại từ xưng hô nhảy từ 'anh/cha' sang 'ngươi/ta' không đồng nhất với các đoạn trước.",
+      "suggestion": "Ngươi đang ở một vị trí đủ cao chứ?"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '蠢蠢欲动' chưa được dịch ở cuối câu.",
+      "suggestion": "Thay '蠢蠢欲动 dưới lòng Frost' thành 'rục rịch hành động dưới lòng Frost'."
+    }
+  }
+}

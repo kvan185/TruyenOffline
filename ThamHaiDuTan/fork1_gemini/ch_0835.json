@@ -1,0 +1,37 @@
+{
+  "id": 835,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 5,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Đại từ 'chúng' không phù hợp khi Fanna và Lucrecia là nhân vật nữ dùng 'họ' hoặc 'hai người'.",
+      "suggestion": "Thế giới này đã mang một diện mạo mà họ hoàn toàn không còn nhận ra."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Dùng 'ngài' có thể gây nhầm ngôi xưng trong ngữ cảnh này, 海琳娜 (Hải琳娜) là nữ giáo hoàng lớn tuổi.",
+      "suggestion": "...khi mọi thứ sẵn sàng... bà có thể 'nhắm mắt lại' rồi."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '坦然' chưa được dịch.",
+      "suggestion": "Nữ tư tế đeo mặt nạ thản nhiên đón nhận ánh nhìn của Freym."
+    }
+  }
+}

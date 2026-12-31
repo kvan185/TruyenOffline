@@ -1,0 +1,17 @@
+{
+  "id": 541,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凝滞' trong câu 'thần thái凝滞 trong thời gian dài'",
+      "suggestion": "thần thái ngưng trệ trong một thời gian dài"
+    },
+    "37": {
+      "issue": "Lỗi dịch thuật: 巡礼方舟 dịch thành Thuyền Đương Lễ là sai nghĩa.",
+      "suggestion": "Lớn hơn cả Con tàu hành hương của Giáo hội Tứ Thần?"
+    }
+  }
+}

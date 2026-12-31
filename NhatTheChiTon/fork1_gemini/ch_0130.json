@@ -1,0 +1,57 @@
+{
+  "id": 130,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 3,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '六七百' và dịch sai thô thiển 'địa chỉ, phòng chỉ' (地契、房契 là khế ước đất đai, nhà cửa)",
+      "suggestion": "sáu bảy trăm Thiện Công... hơn nữa còn có khế đất, khế nhà, bảo thạch..."
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "7": {
+      "issue": "Dịch sót cụm từ tiếng Trung '或者用过就无若是绝招' do lỗi tách câu, dẫn đến tối nghĩa",
+      "suggestion": "hoặc dùng xong là hết. Nếu tuyệt chiêu có thể tùy tiện thi triển..."
+    },
+    "9": {
+      "issue": "Thiếu dấu câu sau từ 'nghiêm trọng', lủng củng đoạn 'Dùng nhiều lần...'",
+      "suggestion": "mỗi lần dùng đều bị phản kích nghiêm trọng hơn. Dùng nhiều lần tất sẽ khiến căn cơ không vững..."
+    },
+    "32": {
+      "issue": "Lỗi chính tả 'vào账篷者', đúng phải là 'vào lều' hoặc 'vào lều vải' (hoặc 'vào trong trướng').",
+      "suggestion": "có kẻ dẫn một tiểu tăng áo xám vào trong lều."
+    },
+    "40": {
+      "issue": "Dùng từ 'năm đóa kiếm hoa' chưa thuần Việt và nghe cứng.",
+      "suggestion": "Cố Trường Thanh hiểu ý hắn, tay cầm trường kiếm khẽ vung, liên tiếp đâm ra năm đóa hoa kiếm."
+    },
+    "44": {
+      "issue": "Lỗi dịch sai tên riêng '赵家快剑' (Triệu Gia Khoái Kiếm) thành 'Trạch Gia Khốc Kiếm'.",
+      "suggestion": "Cho nên, mấy ngày nay Mạnh Kỳ chủ yếu khổ luyện tả thủ kiếm, lật giở các kiếm pháp như \"Triệu Gia Khoái Kiếm\", nghiên cứu \"Độc Cô Cửu Kiếm\", thỉnh thoảng tìm Cố Trường Thanh \"thác đấu\"."
+    },
+    "49": {
+      "issue": "Cách dịch 'không ba mươi thì cũng năm mươi' bị ngược trật tự và trúc trắc.",
+      "suggestion": "Chính vì nhiều đội mã tặc đã âm thầm bám theo Nguyên Mạnh Chi bọn họ, Mạnh Kỳ và Cố Trường Thanh mới hoàn toàn không sợ lộ thân phận mà dòm ngó hồ nhỏ — những kẻ từng làm hành động tương tự ở đây, ít thì ba mươi, nhiều cũng phải năm mươi."
+    },
+    "51": {
+      "issue": "Dùng từ 'dã hứng' là từ Hán Việt chưa mượt, 'thích sát' cũng lậm cấu trúc.",
+      "suggestion": "\"Nhìn gì mà nhìn? Tiểu tử!\" Tên mã tặc bị quấy rầy hứng thú hung hăng quay đầu nhìn Mạnh Kỳ, hắn cũng là kẻ đã khai khiếu, vốn tàn nhẫn hiếu sát, trong đám mã tặc xung quanh khá có chút tiếng tăm."
+    },
+    "54": {
+      "issue": "Lỗi dịch sai '快剑' (khoái kiếm - kiếm nhanh) thành 'khốc kiếm'.",
+      "suggestion": "Tên mã tặc kia hoàn toàn không ngờ tên bạch diện thư sinh trước mặt không chút báo hiệu mà ra tay sát nhân, nhất thời phản ứng không kịp, mà Mạnh Kỳ dùng lại là khoái kiếm, đợi hắn tỉnh ngộ, trường kiếm đã kề cổ."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Dùng cụm 'tâm ngoan thủ lạt' giữ nguyên văn Hán Việt trong văn phong kiếm hiệp hiện đại nghe thô và cứng.",
+      "suggestion": "Loại kẻ này quả thật tàn độc thủ đoạn, hoàn toàn bất chấp quy củ, khiến người ta vừa hận vừa sợ!"
+    }
+  }
+}

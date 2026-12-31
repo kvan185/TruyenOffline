@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reader_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5EFE0">
+
+    <!-- MAIN READING AREA -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- 3dp Web-Style Reading Progress Track -->
+        <FrameLayout
+            android:id="@+id/progress_track"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="#22808080">
+
+            <View
+                android:id="@+id/progress_fill"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:background="#9A3412" />
+        </FrameLayout>
+
+        <!-- Compact Unified Reader Top Bar (Mirrors web .reader-bar — auto-hides on scroll/tap) -->
+        <LinearLayout
+            android:id="@+id/reader_top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingLeft="4dp"
+                android:paddingRight="8dp">
+
+                <ImageView
+                    android:id="@+id/btn_reader_back"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:padding="7dp"
+                    android:src="@drawable/ic_back"
+                    android:clickable="true" />
+
+                <TextView
+                    android:id="@+id/btn_bar_prev"
+                    android:layout_width="30dp"
+                    android:layout_height="32dp"
+                    android:gravity="center"
+                    android:text="←"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:clickable="true" />
+
+                <!-- Center Chapter Picker Trigger -->
+                <LinearLayout
+                    android:id="@+id/btn_chap_picker"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:layout_weight="1"
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginRight="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="6dp"
+                    android:clickable="true">
+
+                    <TextView
+                        android:id="@+id/tv_bar_chap_num"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ch.1"
+                        android:textSize="11.5sp"
+                        android:textStyle="bold"
+                        android:singleLine="true" />
+
+                    <TextView
+                        android:id="@+id/tv_bar_chap_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="5dp"
+                        android:textSize="12sp"
+                        android:singleLine="true"
+                        android:ellipsize="end" />
+
+                    <TextView
+                        android:id="@+id/tv_bar_caret"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="▾"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btn_bar_next"
+                    android:layout_width="30dp"
+                    android:layout_height="32dp"
+                    android:gravity="center"
+                    android:text="→"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:clickable="true" />
+
+                <!-- Quick Mode Cycle Pill (Việt / Trung / Song Ngữ) -->
+                <TextView
+                    android:id="@+id/btn_bar_mode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="5dp"
+                    android:gravity="center"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:text="Song Ngữ"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:clickable="true" />
+
+                <!-- TTS Dock Button -->
+                <ImageView
+                    android:id="@+id/btn_bar_tts"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="4dp"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_headphones"
+                    android:clickable="true" />
+
+                <!-- Aa Settings Button -->
+                <TextView
+                    android:id="@+id/btn_bar_aa"
+                    android:layout_width="34dp"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="4dp"
+                    android:gravity="center"
+                    android:text="Aa"
+                    android:textSize="12.5sp"
+                    android:textStyle="bold"
+                    android:clickable="true" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/reader_bar_divider"
+                android:layout_width="match_parent"
+                android:layout_height="1dp" />
+        </LinearLayout>
+
+        <!-- DUAL ENGINE VIEWPORT -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <!-- ENGINE 1: Virtualized Scroll Mode (Web-Style 60fps ListView, <15MB RAM!) -->
+            <ListView
+                android:id="@+id/lv_reader_paragraphs"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@android:color/transparent"
+                android:dividerHeight="0dp"
+                android:paddingLeft="14dp"
+                android:paddingRight="14dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="92dp"
+                android:clipToPadding="false"
+                android:cacheColorHint="#00000000"
+                android:scrollingCache="false"
+                android:overScrollMode="never" />
+
+            <!-- ENGINE 2: J2 Prime E-Reader Page-Turn Mode (Zero Scroll GPU Overdraw!) -->
+            <RelativeLayout
+                android:id="@+id/page_mode_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tv_page_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="24dp"
+                    android:layout_alignParentTop="true"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="14dp"
+                    android:gravity="center_vertical"
+                    android:textSize="11sp"
+                    android:alpha="0.65"
+                    android:singleLine="true"
+                    android:ellipsize="end" />
+
+                <vn.truyen.songngu.JustifiedTextView
+                    android:id="@+id/tv_page_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@id/tv_page_header"
+                    android:layout_above="@+id/tv_page_footer"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="14dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:gravity="top|start"
+                    android:lineSpacingMultiplier="1.38" />
+
+                <TextView
+                    android:id="@+id/tv_page_footer"
+                    android:layout_width="match_parent"
+                    android:layout_height="24dp"
+                    android:layout_alignParentBottom="true"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="14dp"
+                    android:gravity="center"
+                    android:textSize="11sp"
+                    android:alpha="0.7"
+                    android:singleLine="true" />
+
+                <!-- 1/4 Left - 1/2 Center - 1/4 Right Pure Tap Zones -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_above="@id/tv_page_footer"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <View
+                        android:id="@+id/zone_page_prev"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:clickable="true" />
+
+                    <View
+                        android:id="@+id/zone_page_center"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:clickable="true" />
+
+                    <View
+                        android:id="@+id/zone_page_next"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:clickable="true" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Loading / Locked / Error Overlay -->
+            <LinearLayout
+                android:id="@+id/reader_state_box"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:visibility="gone">
+
+                <ProgressBar
+                    android:id="@+id/pb_reader_loading"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp" />
+
+                <TextView
+                    android:id="@+id/tv_reader_state_msg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:textSize="13.5sp"
+                    android:lineSpacingMultiplier="1.4" />
+
+                <TextView
+                    android:id="@+id/btn_reader_retry"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginTop="14dp"
+                    android:paddingLeft="20dp"
+                    android:paddingRight="20dp"
+                    android:gravity="center"
+                    android:text="Thử tải lại"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Floating Dictionary Card (Mirrors web .dict-card) -->
+            <LinearLayout
+                android:id="@+id/dict_card_box"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="66dp"
+                android:orientation="vertical"
+                android:padding="13dp"
+                android:visibility="gone"
+                android:clickable="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tv_dict_word"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="19sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_dict_trad"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="6dp"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/btn_dict_speak"
+                        android:layout_width="32dp"
+                        android:layout_height="28dp"
+                        android:layout_marginLeft="8dp"
+                        android:gravity="center"
+                        android:text="🔊"
+                        android:textSize="13sp"
+                        android:clickable="true" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:id="@+id/btn_dict_close"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:gravity="center"
+                        android:text="✕"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:clickable="true" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_dict_phonetics"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="12.5sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_dict_meaning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="12.5sp"
+                    android:lineSpacingMultiplier="1.35" />
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:id="@+id/ll_dict_chars"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal" />
+                </HorizontalScrollView>
+            </LinearLayout>
+
+            <!-- Floating Compact Bilingual TTS Dock (Mirrors web .tts-dock) -->
+            <LinearLayout
+                android:id="@+id/tts_dock_box"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:clickable="true">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="3dp"
+                    android:background="#22808080">
+
+                    <View
+                        android:id="@+id/tts_dock_progress_fill"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:background="#9A3412" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp">
+
+                    <TextView
+                        android:id="@+id/btn_tts_prev"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:gravity="center"
+                        android:text="⏮"
+                        android:textSize="13sp"
+                        android:clickable="true" />
+
+                    <TextView
+                        android:id="@+id/btn_tts_play_pause"
+                        android:layout_width="wrap_content"
+                        android:minWidth="80dp"
+                        android:layout_height="34dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:paddingLeft="12dp"
+                        android:paddingRight="12dp"
+                        android:gravity="center"
+                        android:text="▶ Phát"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold"
+                        android:clickable="true" />
+
+                    <TextView
+                        android:id="@+id/btn_tts_next"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:gravity="center"
+                        android:text="⏭"
+                        android:textSize="13sp"
+                        android:clickable="true" />
+
+                    <TextView
+                        android:id="@+id/tv_tts_lang_badge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="22dp"
+                        android:layout_marginLeft="6dp"
+                        android:gravity="center"
+                        android:paddingLeft="6dp"
+                        android:paddingRight="6dp"
+                        android:text="Việt"
+                        android:textSize="10.5sp"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_tts_status"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="6dp"
+                        android:text="Sẵn sàng"
+                        android:textSize="11.5sp"
+                        android:singleLine="true"
+                        android:ellipsize="end" />
+
+                    <TextView
+                        android:id="@+id/btn_tts_gear"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:gravity="center"
+                        android:text="⚙"
+                        android:textSize="15sp"
+                        android:clickable="true" />
+
+                    <TextView
+                        android:id="@+id/btn_tts_close"
+                        android:layout_width="30dp"
+                        android:layout_height="34dp"
+                        android:layout_marginLeft="2dp"
+                        android:gravity="center"
+                        android:text="✕"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:clickable="true" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- J2 Prime Ultra-Battery-Saver Blackout Listening Mode Overlay -->
+    <LinearLayout
+        android:id="@+id/blackout_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:clickable="true"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_blackout_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="🌑 Màn hình đen tiết kiệm pin\nĐang nghe TTS nền..."
+            android:textColor="#4B5563"
+            android:textSize="13sp"
+            android:lineSpacingMultiplier="1.5" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Chạm 2 lần để bật lại màn hình"
+            android:textColor="#374151"
+            android:textSize="11.5sp" />
+    </LinearLayout>
+
+</FrameLayout>

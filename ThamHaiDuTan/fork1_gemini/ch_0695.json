@@ -1,0 +1,65 @@
+{
+  "id": 695,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 6,
+  "flagged_count": 14,
+  "flagged": {
+    "9": {
+      "issue": "Dịch ‘集会场’ thành ‘Sân Khán’ là sai nghĩa và cứng nhắc.",
+      "suggestion": "Đổi ‘Sân Khán’ thành ‘Hội trường’ hoặc ‘Nơi tụ họp’ cho đồng nhất với các chương trước."
+    },
+    "10": {
+      "issue": "Dùng lại từ ‘Sân Khán’ ở đây.",
+      "suggestion": "Đổi thành ‘hội trường’."
+    },
+    "13": {
+      "issue": "Dùng lại từ ‘sân khán’ ở cuối câu.",
+      "suggestion": "Đổi thành ‘hội trường này’."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Dùng ‘hội trường’ ở cuối câu, nhưng các câu trước dịch ‘集会场’ là sân khán, gây bất nhất.",
+      "suggestion": "Thống nhất dịch ‘集会场’ là ‘hội trường’ xuyên suốt."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Cụm ‘太阳熄灭’ (Thái dương tức diệt / Mặt Trời tắt) bị dịch thành ‘Mặt Trời Tắt Ngọn’ nghe lủng củng và sai cấu trúc.",
+      "suggestion": "Đổi ‘Mặt Trời Tắt Ngọn’ thành ‘Mặt Trời vụt tắt’ hoặc ‘Mặt Trời tắt’."
+    },
+    "22": {
+      "issue": "Lỗi dịch thuật: '‘陵墓’的本体还未出现' bị dịch thành '‘Lăng Mộ’ thực thể vẫn chưa xuất hiện'",
+      "suggestion": "Bản thể của 'Lăng Mộ' vẫn chưa xuất hiện"
+    },
+    "26": {
+      "issue": "Còn sót dấu '**'; Lỗi lọt ký tự đặc biệt ***",
+      "suggestion": "Sự xuất hiện của bốn Giáo hoàng đã gây ra một thoáng náo động tại hiện trường, nhưng rất nhanh sự náo động đó đã lắng xuống"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Lỗi dịch thuật: '转过身，开始跟凡娜一起耐心地等待着' bị dịch thành 'quay lưng lại, bắt đầu kiên nhẫn chờ đợi cùng Fanna'",
+      "suggestion": "quay người lại, bắt đầu cùng Fanna kiên nhẫn chờ đợi"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Cụm 'cơn sóng ngầm lan rộng' không khớp với nghĩa 'hóa thành một cơn sôi trào lan tỏa' (轰然扩散的沸腾) từ hành động ồn ào của đám đông.",
+      "suggestion": "Biểu cảm của Banster và Freym có chút đơ ra..."
+    },
+    "55": {
+      "issue": "Dịch '这也行' thành 'Cái gì cũng được sao' chưa chuẩn sắc thái cảm thán bất ngờ kiểu 'Thế cũng được á?!' hoặc 'Cách này cũng hiệu quả á?!'.",
+      "suggestion": "Helena há hốc miệng: '……Thế cũng được á?!'"
+    }
+  }
+}

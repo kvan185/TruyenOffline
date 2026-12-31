@@ -1,0 +1,21 @@
+{
+  "id": 814,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi gõ sai chính tả từ 'Lanh Trọn'.",
+      "suggestion": "Lửa Sống Trọn Đời"
+    },
+    "23": {
+      "issue": "Lỗi đánh máy dấu hoa thị (**) trong VI thành回**在",
+      "suggestion": "Thay 回**在 thành vang vọng trong"
+    },
+    "25": {
+      "issue": "Dịch ‘世界的一体两面性’ thành ‘tính nhị nguyên’ (dualism/bị nhầm sang khái niệm triết học khác) chưa sát nghĩa gốc 'tính hai mặt của thế giới'.",
+      "suggestion": "tính hai mặt của thế giới"
+    }
+  }
+}

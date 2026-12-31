@@ -1,0 +1,109 @@
+{
+  "id": 209,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 96,
+  "auto_qc_count": 7,
+  "flagged_count": 25,
+  "flagged": {
+    "1": {
+      "issue": "Thương thủy dịch chưa thoát nghĩa, mang âm hưởng convert.",
+      "suggestion": "Dựng mình dựa vào lan can mà ngắm, nước sông Thương cuồn cuộn, quanh co chảy ra ngoài thành, nơi ấy gọi là Quan Lam."
+    },
+    "2": {
+      "issue": "Cụm 'nhìn dòng sông nhấp nhô trên mặt nước' chưa mượt, nguyên tác là nhìn dòng sông có mặt nước nhấp nhô.",
+      "suggestion": "Mạnh Kỳ đứng trong Quan Lam Đường, ngắm nhìn khúc sông nước dập dờn, nhìn ánh đèn rực rỡ dưới màn đêm..."
+    },
+    "10": {
+      "issue": "Lỗi đánh máy 'chín khiếu tích niên' (tích niên chín khiếu/lão luyện lâu năm), và lỗi 'Kế cận trước đó' hoặc 'Cấp bách trước đó' dịch từ 急切之前, cùng với cụm 'Giá hạ thất bại đích chủng tử' dịch sai thành 'vẫn hạ/giá hạ'.; Đoạn cuối câu 10: 'Gieo hạt giống thất bại' (Giá hạ thất bại đích chủng tử - gieo xuống mầm mống thất bại).",
+      "suggestion": "nếu không trước đó tạo ra sơ hở trong tâm cảnh, chôn xuống mầm mống thất bại, một mình bản thân nếu chỉ dựa vào đao pháp Khai Khiếu..."
+    },
+    "11": {
+      "issue": "Tên riêng bị lỗi convert: 'Nhẫn gia gia' (应爷爷 - Ứng gia gia).",
+      "suggestion": "“Nhị ca, Ứng gia gia sắp xếp xong vệ binh cho gia gia rồi sẽ qua ngay.”"
+    },
+    "12": {
+      "issue": "Lỗi dịch tên phòng: 东暖阁 dịch là 'Đông Nấm Các' là sai nghĩa (Đông Noãn Các - phòng sưởi phía đông).",
+      "suggestion": "“Tốt.” Mạnh Kỳ nhận lấy bạch bào, bước vào Đông Noãn Các của Quan Lam Đường. Cởi bỏ kình trang, thay bộ đồ vào."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch: '酷 liệt' (khốc liệt).",
+      "suggestion": "Khác với phong thái tao nhã, lạnh lùng khi là kiếm khách, cũng khác với sự thoát tục, thanh thản khi là cao tăng, mà là sự cương mãnh, khốc liệt của đao giả."
+    },
+    "16": {
+      "issue": "Lại lỗi 'Đông Nấm Các'.",
+      "suggestion": "Hắn ho nhẹ một tiếng, thu lại tâm trạng đắc ý, khôi phục trạng thái tâm như giếng cổ, bước ra khỏi Đông Noãn Các."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '洋洋洒洒'",
+      "suggestion": "Bỏ chữ Hán, dịch hoàn toàn sang tiếng Việt: 'phơi phới hơn trăm chữ' hoặc 'dạt dào hơn trăm chữ'."
+    },
+    "25": {
+      "issue": "Dùng từ 'ung dung tự tại' chưa sát nghĩa với '酐畅淋漓' (sảng khoái tràn trề, phóng khoáng trôi chảy) khi nhận xét về thư pháp.",
+      "suggestion": "Sửa thành 'phóng khoáng trôi chảy' hoặc 'mạch lạc sảng khoái'."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Dịch '亲兄长' thành 'Đệ huynh' là sai, vì đây là anh em ruột (anh cả/em trai). Hơn nữa Đường Minh Nguyệt là em gọi Mạnh Kỳ là nhị ca.",
+      "suggestion": "Sửa thành 'Huynh trưởng' hoặc 'Huynh đệ'."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt '火候'",
+      "suggestion": "Dịch thoát ý thành 'chưa đủ độ' hoặc 'còn non tay'."
+    },
+    "40": {
+      "issue": "Từ 'hồn nhiên' trong tiếng Việt thường mang sắc thái ngây thơ, vô tư, không phù hợp để dịch từ '浑然无我' (hồn nhiên vô ngã - trạng thái quên mình, hòa làm một với tự nhiên).",
+      "suggestion": "hoàn toàn vô ngã"
+    },
+    "48": {
+      "issue": "Cụm 'cả người lẫn đao đều khiến người ta sinh lòng kính sợ' dùng từ 'kính sợ' chưa chuẩn bằng 'sợ hãi/e sợ' vì đoạn trước đang nói Mạnh Kỳ làm người khác thấy đáng sợ và sinh lòng kính畏 (kính sợ/e sợ).",
+      "suggestion": "cả người lẫn đao đều khiến người ta sinh lòng e sợ"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lỗi 'không tin Đường' do convert nhầm chữ 不信唐 (không mang họ Đường / vốn không phải người họ Đường).; Lỗi 'nhập赘' lọt chữ Hán.",
+      "suggestion": "ở rể"
+    },
+    "54": {
+      "issue": "Cụm 'khuê vũ tiêu tử' là dịch sai nghĩa của '标准纨绔子弟' (công tử bột tiêu chuẩn / ăn chơi trác táng tiêu chuẩn).",
+      "suggestion": "công tử bột tiêu chuẩn"
+    },
+    "62": {
+      "issue": "Dùng từ Hán Việt 'hình đồng' nghe cứng và không thuần văn phong võ hiệp.",
+      "suggestion": "Hắn tựa như gia chủ, hệt như phán quan..."
+    },
+    "66": {
+      "issue": "Từ 'chuyển lời' dịch từ '话锋一转' (chuyển ngoặt lời nói/đổi giọng) là chưa chính xác nghĩa.",
+      "suggestion": "Đúng lúc Đường Thù cùng những người khác đang mừng thầm, Mạnh Kỳ đổi giọng..."
+    },
+    "68": {
+      "issue": "Cụm từ 'trực đoạn thủ' lạm dụng cấu trúc Hán Việt, nghe cứng nhắc.",
+      "suggestion": "...không biết hắn sẽ đưa ra hình phạt gì, là trực tiếp chém tay, hay để người của Hoán Hoa Kiếm Phái xử trí?"
+    },
+    "74": {
+      "issue": "Cụm 'đã tích tụ lâu ngày' dịch chưa mượt cho '蓄势已久' (tụ thế từ lâu / dồn tụ khí thế đã lâu).",
+      "suggestion": "Lời vừa dứt, trường đao đã dồn tụ khí thế từ lâu bỗng nhiên chém ra..."
+    },
+    "76": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "85": {
+      "issue": "Cụm 'tập đoàn' hoặc 'khí đoàn' dịch thô, '江浪' là sóng sông chứ không phải tên riêng 'sóng Giang'.",
+      "suggestion": "Thế như sóng sông cuộn trào, liên miên bất tuyệt ập về phía Đường Thù."
+    },
+    "86": {
+      "issue": "Cụm 'đào tẩu cho xong' hơi văn nói hiện đại, lệch phong cách võ hiệp.",
+      "suggestion": "đành phải vỗ chưởng trái ra, chấp nhận cụt tay để tháo thân."
+    },
+    "91": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "93": {
+      "issue": "Cụm 'Cửu Khiếu cao thủ' lậm cấu trúc Hán ngược thứ tự từ loại.",
+      "suggestion": "đây là cao thủ Cửu Khiếu đó, cao thủ Cửu Khiếu!"
+    }
+  }
+}

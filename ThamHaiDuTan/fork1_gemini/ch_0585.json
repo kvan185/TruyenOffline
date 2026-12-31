@@ -1,0 +1,37 @@
+{
+  "id": 585,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Bản dịch dùng 'búp bê cơ khí' nhưng trong văn bản gốc tiếng Trung đoạn sau (ở câu [6]) mới xuất hiện từ '发条人偶' (búp bê dây cót). Ở câu [1], '人偶露妮' nên dịch là 'con rối Nina' hoặc giữ nguyên 'búp bê Lúni' để đồng bộ với các chương trước.",
+      "suggestion": "Cuối cùng, con rối Lúni cũng bị Alice kéo đến, chấp nhận ấn ký ngọn lửa do thuyền trưởng ban tặng."
+    },
+    "20": {
+      "issue": "Từ 'lừa đảo' không sát nghĩa bằng 'lừa gạt' hoặc 'phỉnh phờ' trong ngữ cảnh tự nhiên của văn học.",
+      "suggestion": "trộm trái cây, đào gốc cây, lừa gạt gia nhân"
+    },
+    "24": {
+      "issue": "Lỗi dịch sai số: '九点' là chín giờ, VI dịch thành 'Mười giờ'.",
+      "suggestion": "Chín giờ."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '眉头 nhíu lại dần' chưa dịch nghĩa tiếng Việt.",
+      "suggestion": "lông mày nhíu lại dần."
+    },
+    "46": {
+      "issue": "Tên riêng Lucilia sai so với từ điển khóa (露克蕾西娅=Lục Kh레 Tây Á / Lục Kh레 Tây Á).",
+      "suggestion": "Đổi Lucilia thành Lục Kh레 Tây Á hoặc giữ đúng tên trong bản dịch trước đó."
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '用力 (lực)' trong văn bản dịch tiếng Việt.",
+      "suggestion": "Dùng tay bóp chặt giữa hai lông mày."
+    },
+    "60": {
+      "issue": "Cụm 'ngày tháng ban mai' dịch từ 白天 (ban ngày) là chưa chính xác về nghĩa, làm lệch sắc thái thời gian.",
+      "suggestion": "Những cảnh tượng trải qua ban ngày và phản chiếu vào cõi ngủ kia đâu?"
+    }
+  }
+}

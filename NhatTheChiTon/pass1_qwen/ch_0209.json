@@ -1,0 +1,523 @@
+{
+  "id": 209,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 14,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 23,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 26,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 35,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 50,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 76,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'da đầu tê dại'"
+    },
+    {
+      "id": 91,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'đem'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十章 破浪一斩",
+      "vi": "Chương 60: Phá Lãng Nhất Trảm"
+    },
+    {
+      "id": 1,
+      "cn": "凭拦而望，商水翻覆，曲折出城，是为观澜。",
+      "vi": "Dựng mình dựa vào lan can mà ngắm, thương thủy cuồn cuộn, quanh co chảy ra ngoài thành, nơi ấy gọi là Quan Lam."
+    },
+    {
+      "id": 2,
+      "cn": "孟奇站在观澜堂内，看着水面起伏的河流，看着夜色之下的灯火，只觉天高旷远又红尘锦绣，万家烟华尽入江流，出世入世在这一刻结合得浑然一体。",
+      "vi": "Mạnh Kỳ đứng trong Quan Lam Đường, nhìn dòng sông nhấp nhô trên mặt nước, ngắm ánh đèn lồng dưới màn đêm, chỉ thấy trời cao rộng thênh thang mà hồng trần lại gấm vóc, khói lửa vạn nhà đều tan vào dòng sông, xuất thế và nhập thế trong khoảnh khắc này hòa quyện thành một thể."
+    },
+    {
+      "id": 3,
+      "cn": "“唐家老祖宗不愧是外景强者，挑的修炼之地真有讲究……”孟奇心情不错地眺望栏外，打量堂内。",
+      "vi": "“Tổ tông nhà Đường quả nhiên là cường giả Ngoại Cảnh, chọn nơi tu luyện thật có tâm huyết...” Mạnh Kỳ tâm tình không tệ, phóng tầm mắt ra ngoài lan can, đưa mắt quan sát trong đại sảnh."
+    },
+    {
+      "id": 4,
+      "cn": "他刚才是故意在唐明月面前用非常冷酷高深的话语说要杀唐恕，因为若不提前打招呼，暴起发难，会让唐明月心生疑惑，怀疑自己的目的，进而怀疑自己的身份，不配合自己的行动，而在借势用势，翻手为云覆手雨后第一时间告知唐明月，只会让她觉得自己有深远谋划，做事不依章法，难以测度，不愧是历经艰辛刀法有成的回头浪子。",
+      "vi": "Vừa rồi hắn cố ý dùng lời lẽ cực kỳ lạnh lùng, thâm sâu trước mặt Đường Minh Nguyệt để tuyên bố sẽ giết Đường Thù, bởi lẽ nếu không báo trước mà bất ngờ ra tay, sẽ khiến Đường Minh Nguyệt sinh nghi, hoài nghi mục đích của mình, từ đó nghi ngờ thân phận, không hợp tác với hành động của hắn. Còn việc mượn thế, dùng thế, lật tay thành mây, úp tay thành mưa rồi lập tức báo cho Đường Minh Nguyệt biết, chỉ khiến nàng cảm thấy mình có mưu kế thâm trầm, làm việc không theo khuôn phép, khó lường, quả là kẻ lãng tử từng trải gian nan, đao pháp đã thành mà quay đầu."
+    },
+    {
+      "id": 5,
+      "cn": "当然，这种故作高深，故作冷酷，气势压人的感觉很爽，哈哈哈哈！",
+      "vi": "Tất nhiên, kiểu giả vờ thâm sâu, giả vờ lạnh lùng, dùng khí thế áp đảo đối phương cảm giác thật đã, ha ha ha ha!"
+    },
+    {
+      "id": 6,
+      "cn": "孟奇内心大笑，颇为得瑟，至于杀唐恕的目的只有一个，那就是有仇报仇，有怨抱怨，仇不过夜！",
+      "vi": "Mạnh Kỳ cười lớn trong lòng, đắc ý vô cùng, còn mục đích giết Đường Thù chỉ có một, đó là có thù thì trả thù, có oán thì báo oán, thù không qua đêm!"
+    },
+    {
+      "id": 7,
+      "cn": "咱就是这么小气记仇的人！",
+      "vi": "Ta chính là kẻ nhỏ nhen, hay ghi nhớ thù hận như vậy!"
+    },
+    {
+      "id": 8,
+      "cn": "当然，在杀唐恕之前，得将他知道的事情问出来。",
+      "vi": "Tất nhiên, trước khi giết Đường Thù, phải hỏi ra những chuyện hắn biết."
+    },
+    {
+      "id": 9,
+      "cn": "所以，换白衣，装高深，扮冷酷，除了满足自己的喜好，更为重要的是之前的大实话，营造气势，从心理上压制唐恕，如此他才会坦白，如此在杀他之时才不至于使用压箱底手段，暴露身份。",
+      "vi": "Cho nên, thay áo trắng, giả vờ thâm sâu, diễn lạnh lùng, ngoài việc thỏa mãn sở thích của bản thân, điều quan trọng hơn là những lời thật thà trước đó, tạo dựng khí thế, áp chế Đường Thù về mặt tâm lý, như vậy hắn mới khai thật, như vậy khi giết hắn sẽ không dùng đến thủ đoạn giấu nghề, lộ thân phận."
+    },
+    {
+      "id": 10,
+      "cn": "唐恕好歹是积年九窍，内功深厚，真气能够外放，护体攻敌皆是不凡，纵使不还手，普通的开窍高手急切之前也打不破他的护身罡气。而面对性命之危，他绝对会爆发潜力，若不事先制造出他的心灵破绽。值下失败的种子，自己光靠开窍刀法。不用剑不用外景招式，很难杀掉他。",
+      "vi": "Đường Thù dù sao cũng là người chín khiếu tích niên, nội công thâm hậu, chân khí có thể ngoại phóng, cả hộ thể lẫn công địch đều phi phàm, dù không phản công, cao thủ Khai Khiếu bình thường trong lúc cấp bách cũng khó phá vỡ hộ thân cương khí của hắn. Mà khi đối mặt với nguy hiểm tính mạng, hắn chắc chắn sẽ bùng nổ tiềm năng, nếu không trước đó tạo ra điểm yếu tâm lý, gieo hạt giống thất bại, mình chỉ dựa vào đao pháp Khai Khiếu, không dùng kiếm, không dùng chiêu thức Ngoại Cảnh, rất khó giết được hắn."
+    },
+    {
+      "id": 11,
+      "cn": "正当孟奇思忖之际，唐明月莲步轻移，走了进来，手中捧著一套白袍，眼中对哥哥的崇拜溢于言表：“二哥，忍爷爷安排好爷爷的护卫后就会过来。”",
+      "vi": "Đúng lúc Mạnh Kỳ đang suy nghĩ, Đường Minh Nguyệt bước nhẹ nhàng đi vào, tay ôm một bộ bạch bào, ánh mắt tràn đầy sự sùng bái đối với huynh trưởng: “Nhị ca, sau khi Nhẫn gia gia sắp xếp xong vệ binh cho gia gia sẽ qua đây.”"
+    },
+    {
+      "id": 12,
+      "cn": "“好。”孟奇接过白袍，踏入观澜堂东暖阁。除去劲装，将它换上。",
+      "vi": "“Tốt.” Mạnh Kỳ nhận lấy bạch bào, bước vào Đông Nấm Các của Quan Lam Đường. Cởi bỏ kình trang, thay vào bộ áo trắng."
+    },
+    {
+      "id": 13,
+      "cn": "一面用特殊铜料制作的镜子耸立于孟奇面前，几有人高，一眼看去，非常清晰，不知经过了什么工艺。",
+      "vi": "Một tấm gương được chế tạo bằng đồng đặc biệt sừng sững trước mặt Mạnh Kỳ, cao gần bằng người, nhìn một cái là thấy cực kỳ rõ ràng, không biết đã qua công đoạn xử lý gì."
+    },
+    {
+      "id": 14,
+      "cn": "看见镜中之人素衣白袍，冷酷雄伟，配上腰间长刀，棱角分明的线条，产生了一种奇异的魅力。不同于剑客时的潇洒冷峻，也不同于高僧时的出尘恬然，而是刀者的阳刚酷烈。",
+      "vi": "Nhìn người trong gương, áo trắng thuần khiết, lạnh lùng uy nghiêm, kết hợp với trường đao bên hông, những đường nét góc cạnh tạo nên một sức hút kỳ dị. Khác với phong thái tao nhã, lạnh lùng khi là kiếm khách, cũng khác với sự thoát tục, thanh nhiên khi là cao tăng, mà là dương cương,酷 liệt của đao giả."
+    },
+    {
+      "id": 15,
+      "cn": "“不错。不错……”对这幅造型，孟奇非常满意，若自己能初步感应天地，那还会与周围环境互相应和，给人完美无瑕的感官。",
+      "vi": "“Không tệ. Không tệ...” Đối với hình tượng này, Mạnh Kỳ rất hài lòng, nếu mình có thể sơ bộ cảm ứng thiên địa, thì còn tương ứng với môi trường xung quanh, mang lại cảm giác hoàn mỹ vô tỳ."
+    },
+    {
+      "id": 16,
+      "cn": "他轻咳一声，收敛住得瑟心情，恢复古井无波的状态，踏出了东暖阁。",
+      "vi": "Hắn ho nhẹ một tiếng, thu lại tâm trạng đắc ý, khôi phục trạng thái cổ giếng vô ba, bước ra khỏi Đông Nấm Các."
+    },
+    {
+      "id": 17,
+      "cn": "“二哥……”唐明月眼前一亮，定了定神。关切地道：“二哥，你在外面到底受了什么苦？”",
+      "vi": "“Nhị ca...” Đường Minh Nguyệt mắt sáng lên, định thần lại, lo lắng nói: “Nhị ca, huynh ở bên ngoài rốt cuộc đã chịu khổ sở gì?”"
+    },
+    {
+      "id": 18,
+      "cn": "“此事说来话长。”我还没编好……",
+      "vi": "“Chuyện này nói ra dài dòng.” Ta còn chưa bịa xong..."
+    },
+    {
+      "id": 19,
+      "cn": "“等我喉咙尽复再讲。”到时候就找不到我了……",
+      "vi": "“Đợi ta hồi phục hết cổ họng rồi sẽ kể.” Đến lúc đó thì đừng có tìm ta nữa..."
+    },
+    {
+      "id": 20,
+      "cn": "孟奇沙哑着声音回答。与此同时打量著观澜堂内布置，想要找个什么事情“打发”时间。免得和唐明月说多了露陷。",
+      "vi": "Mạnh Kỳ cất giọng khàn đặc đáp lời. Đồng thời, hắn đưa mắt quan sát bố cục bên trong Quan Lãn Đường, tìm cách “giết” thời gian, kẻo nói nhiều với Đường Minh Nguyệt lại lộ sơ hở."
+    },
+    {
+      "id": 21,
+      "cn": "“好。”唐明月知道二哥喉咙被刺客所杀，说话有些艰难，刚才在祠堂内厉声喝问，也是拼了命，如今自然要好好调养一下。",
+      "vi": "“Được.” Đường Minh Nguyệt biết yết hầu của nhị ca bị sát thủ đâm, nên nói năng khó khăn. Vừa nãy trong từ đường, hắn đã phải gắng sức quát hỏi, giờ đây tất nhiên cần tĩnh dưỡng."
+    },
+    {
+      "id": 22,
+      "cn": "观澜堂布置清雅，除了放置香炉、古董的阁子，就是几排书架和书桌、椅子，孟奇正待做鉴赏古董状，忽地眼前一亮，看到观澜堂横匾之下有一副字。",
+      "vi": "Quan Lãn Đường bày trí thanh nhã, ngoài mấy giá gỗ đặt hương lô, cổ vật, chỉ có vài dãy kệ sách cùng bàn ghế. Mạnh Kỳ vừa định giả vờ thưởng thức cổ vật, chợt mắt sáng lên, thấy dưới hoành phi treo một bức thư pháp."
+    },
+    {
+      "id": 23,
+      "cn": "这幅字笔走龙蛇，洋洋洒洒上百，悬挂在那里，映照着水光，略有浮动之感。",
+      "vi": "Bức thư pháp ấy bút lực như rồng bay phượng múa,洋洋洒洒 hơn trăm chữ, treo lơ lửng, phản chiếu ánh nước, mang lại cảm giác nhẹ nhàng lay động."
+    },
+    {
+      "id": 24,
+      "cn": "“观澜帖……”孟奇读出了名字，缓步走了过去，立在帖下，双手负后，微扬头颅细读。",
+      "vi": "“Quan Lãn Thiếp…” Mạnh Kỳ đọc to tên tác phẩm, chậm rãi bước tới, đứng dưới bức thiếp, hai tay chắp sau lưng, hơi ngẩng đầu lên, chăm chú thưởng lãm."
+    },
+    {
+      "id": 25,
+      "cn": "帖上之字谈不上太出众，言辞也无文采飞扬之感，但一气呵成，酐畅淋漓，自有气派扑面。",
+      "vi": "Chữ trên thiếp không quá xuất chúng, lời văn cũng chẳng thấy hoa mỹ, nhưng viết một mạch, ung dung tự tại, toát lên khí phách áp đảo."
+    },
+    {
+      "id": 26,
+      "cn": "“凭栏击水……”仔细看时，孟奇目光突然凝固，只觉帖上一个个墨字仿佛化成了一道道波浪，让人窒息地“涌来”，铺天盖地，成连绵不断之势。",
+      "vi": "“Bằng lan kích thủy…” Khi nhìn kỹ, ánh mắt Mạnh Kỳ bỗng凝 lại, chỉ thấy từng nét mực trên thiếp dường như hóa thành những con sóng, cuồn cuộn “tràn tới” khiến người ta nghẹt thở, phủ kín trời đất, tạo thành thế liên miên bất tận."
+    },
+    {
+      "id": 27,
+      "cn": "大浪滔天，汹涌波澜，及至最后几字，孟奇眼前忽有一道刀光亮起，锋利冲霄，快得难以想象，一刀之下，波浪裂开，大江裂开，竟以一己之力击破了自然之势！",
+      "vi": "Sóng lớn cuồn cuộn, sóng gió dữ dội, đến mấy chữ cuối, trước mắt Mạnh Kỳ bỗng lóe lên một đạo đao quang, sắc bén xé trời, nhanh đến khó tin. Một đao chém xuống, sóng nước vỡ tung, đại giang nứt toác, tựa như dùng sức mạnh một mình phá vỡ thế tự nhiên!"
+    },
+    {
+      "id": 28,
+      "cn": "惊心动魄的刀光幻觉之后，孟奇发现自己看到了《观澜帖》最后，鲜红印鉴如新，上书“破尘”。",
+      "vi": "Sau ảo giác đao quang kinh tâm động phách, Mạnh Kỳ nhận ra mình đã đọc đến cuối “Quan Lãn Thiếp”, con dấu đỏ tươi như mới, khắc hai chữ “Phá Trần”."
+    },
+    {
+      "id": 29,
+      "cn": "这便是唐家老祖宗的名字，“裂江刀”唐破尘。",
+      "vi": "Đó chính là danh hiệu của tổ tiên họ Đường, “Liệt Giang Đao” Đường Phá Trần."
+    },
+    {
+      "id": 30,
+      "cn": "孟奇闭上眼睛，回味《观澜贴》蕴含的刀意，心中油然浮现四个字：",
+      "vi": "Mạnh Kỳ nhắm mắt, hồi tưởng đao ý ẩn chứa trong “Quan Lãn Thiếp”, trong lòng bỗng hiện lên bốn chữ:"
+    },
+    {
+      "id": 31,
+      "cn": "“裂江刀法。”",
+      "vi": "“Liệt Giang Đao Pháp.”"
+    },
+    {
+      "id": 32,
+      "cn": "《观澜帖》不是真意传承，也不是武功秘籍，乃唐家老祖宗刀法圆满时，气梗胸中，挥毫泼墨，尽泻心中刀意之作，将裂江刀法“势”与“快”两大刀道精义展现得淋漓尽致。",
+      "vi": "“Quan Lãn Thiếp” không phải là truyền thừa chân ý, cũng chẳng phải võ công bí kíp, mà là tác phẩm do tổ tiên họ Đường, khi đao pháp viên mãn, khí tức ứ đọng trong ngực, vung bút trút hết đao ý trong lòng, thể hiện triệt để hai tinh yếu “thế” và “nhanh” của đao đạo trong Liệt Giang Đao Pháp."
+    },
+    {
+      "id": 33,
+      "cn": "波浪连绵，其势不绝，未有至快，方能断江！",
+      "vi": "Sóng nước liên miên, thế không dứt, chưa đạt đến cực nhanh, thì không thể cắt đứt dòng sông!"
+    },
+    {
+      "id": 34,
+      "cn": "“老祖宗曾言，谁若能将《观澜贴》临摹得七八成像，那他的裂江刀法足以傲视一方，能仗之突破外景了，二哥，你想尝试？”亲兄长归来，翻手之间改变局势，唐明月心情甚好，忍不住打趣了一句。",
+      "vi": "“Tổ tiên từng nói, ai mà sao chép được bảy tám phần giống ‘Quan Lãn Thiếp’, thì Liệt Giang Đao Pháp của người ấy đủ để ngạo thị một phương, có thể nhờ đó đột phá Ngoại Cảnh. Nhị ca, ngươi muốn thử không?” Đệ huynh trở về, chỉ một cái lật tay đã thay đổi cục diện, Đường Minh Nguyệt tâm tình rất tốt, không kìm được trêu chọc một câu."
+    },
+    {
+      "id": 35,
+      "cn": "有时间修炼裂江刀法，我还不如多琢磨紫雷七击、神宵九灭……孟奇腹诽了一句，柔和著表情对唐明月道：“我刀法大成来自别的际遇，裂江刀法还差了火候。”",
+      "vi": "Có thời gian tu luyện Liệt Giang Đao Pháp, ta thà nghiên cứu Tử Lôi Thất Kích, Thần Tiêu Cửu Diệt còn hơn… Mạnh Kỳ thầm nghĩ, nhưng vẫn giữ vẻ mặt ôn hòa, nói với Đường Minh Nguyệt: “Đao pháp của ta thành tựu từ duyên cớ khác, Liệt Giang Đao Pháp vẫn còn thiếu火候.”"
+    },
+    {
+      "id": 36,
+      "cn": "唐明月看过孟奇斩向叶三的那一刀，知道他的刀法走得刚猛霸道的精义，与自家裂江刀法有所不同，闻言并不奇怪，捂嘴笑道：“一理通，百理明，二哥你已刀法有成，若再多看《观澜帖》，说不得裂江刀法就自然而然入门了。”",
+      "vi": "Đường Minh Nguyệt từng thấy Mạnh Kỳ chém một đao về phía Diệp Tam, biết đao pháp của hắn đi theo tinh yếu cương mãnh bá đạo, khác với Liệt Giang Đao Pháp của gia tộc, nên nghe vậy cũng không ngạc nhiên, che miệng cười nói: “Thông một lý, sáng trăm lý. Nhị ca đã có thành tựu trong đao pháp, nếu xem thêm ‘Quan Lãn Thiếp’, biết đâu Liệt Giang Đao Pháp sẽ tự nhiên nhập môn.”"
+    },
+    {
+      "id": 37,
+      "cn": "“有理。”孟奇正乐意如此，免得寒暄过往。",
+      "vi": "“Có lý.” Mạnh Kỳ rất vui với điều này, đỡ phải hàn huyên qua lại."
+    },
+    {
+      "id": 38,
+      "cn": "而且《观澜帖》所衍刀意包含的刀道精义与《天刀纲要》里面的部分阐述相近，孟奇之前一直参悟修炼，收获不多，如今有珠玉在前，岂有不品鉴“临摹”之意？",
+      "vi": "Hơn nữa, đao ý mà “Quan Lãn Thiếp” dẫn xuất chứa đựng tinh yếu đao đạo tương đồng với một số luận giải trong “Thiên Đao Cương Yếu”. Trước đây Mạnh Kỳ luôn tham ngộ tu luyện nhưng thu hoạch không nhiều, giờ có ngọc trước mắt, sao lại không có ý định thưởng thức và “sao chép”?"
+    },
+    {
+      "id": 39,
+      "cn": "很快。他沉浸入波浪连绵，刀光裂江的意境之中，不断地揣摩吸收。试图以《天刀纲要》的相关阐述为根，以学过的阿难破戒刀法变化、寒风刀法、五虎断门刀法等为干。将《观澜帖》所蕴之势，所藏之快，化入自己的刀法里。",
+      "vi": "Rất nhanh. Hắn chìm đắm trong cảnh giới sóng nước liên miên, đao quang cắt sông, không ngừng suy ngẫm và hấp thụ. Cố gắng lấy những luận giải liên quan trong “Thiên Đao Cương Yếu” làm gốc, lấy những biến hóa của A Nan Phá Giới Đao Pháp, Hàn Phong Đao Pháp, Ngũ Hổ Đoạn Môn Đao Pháp mà hắn đã học làm thân cây, để hóa nhập thế và tốc độ ẩn chứa trong “Quan Lãn Thiếp” vào đao pháp của mình."
+    },
+    {
+      "id": 40,
+      "cn": "这种状态下，孟奇忘记了外界之事，浑然无我。",
+      "vi": "Trong trạng thái ấy, Mạnh Kỳ quên sạch mọi chuyện bên ngoài, hồn nhiên vô ngã."
+    },
+    {
+      "id": 41,
+      "cn": "唐忍、唐二爷、唐七爷各自入内时，皆目光一凝，只觉负手仰头、专心看帖的孟奇有着说不出的感觉，仿佛他脱离了世间。与周围环境融合，又似乎随时会出刀，斩破自然，复归红尘。",
+      "vi": "Khi Đường Nhẫn, Đường Nhị gia và Đường Thất gia lần lượt bước vào, ánh mắt ai nấy đều ngưng trệ, chỉ thấy Mạnh Kỳ đang chắp tay sau lưng, ngẩng đầu chăm chú ngắm bức thiếp, toát lên một cảm giác khó tả, tựa hồ hắn đã thoát khỏi thế gian. Hắn hòa mình vào cảnh vật xung quanh, lại như sắp rút đao bất cứ lúc nào, chém tan thiên nhiên, rồi trở về hồng trần."
+    },
+    {
+      "id": 42,
+      "cn": "他白袍冷酷，腰背挺直，形同枪杆，不算强壮，却给人雄伟之感。",
+      "vi": "Hắn khoác bạch bào lạnh lùng, lưng thẳng tắp, dáng người tựa như cây thương, tuy không quá cường tráng nhưng lại mang đến cảm giác uy hùng."
+    },
+    {
+      "id": 43,
+      "cn": "这也是唐恕踏进观澜堂时的第一眼感觉，其余长老守在门外，等待结果。",
+      "vi": "Đây cũng là cảm giác đầu tiên khi Đường Thù bước vào Quan Lan Đường, các trưởng lão còn lại đứng canh bên ngoài, chờ đợi kết quả."
+    },
+    {
+      "id": 44,
+      "cn": "“二少爷……”被这种气势所夺。唐恕眼力只剩下孟奇，忘了唐七爷才是如今的代家主。",
+      "vi": "“Nhị thiếu gia...” Bị khí thế ấy áp chế, ánh mắt Đường Thù chỉ còn nhìn thấy Mạnh Kỳ, quên mất rằng Đường Thất gia mới là người thay mặt chủ gia lúc này."
+    },
+    {
+      "id": 45,
+      "cn": "孟奇回过神来，再次闭上眼睛。审视着刚才的收获，没有转身，声音沉哑地道：",
+      "vi": "Mạnh Kỳ hồi thần, lại nhắm mắt, thẩm thị những thu hoạch vừa rồi, không quay đầu, giọng trầm khàn nói:"
+    },
+    {
+      "id": 46,
+      "cn": "“为何要刺杀浣花剑派主事和他的亲眷？事前二叔可曾知晓？”",
+      "vi": "“Vì sao phải ám sát chủ sự của Hoán Hoa Kiếm Phái cùng thân quyến của hắn? Trước đó Nhị thúc có hay biết không?”"
+    },
+    {
+      "id": 47,
+      "cn": "唐恕看了唐二爷，只见他轻轻摇头，于是肯定地道：“二爷不知情。”",
+      "vi": "Đường Thù nhìn sang Đường Nhị gia, thấy hắn khẽ lắc đầu, bèn khẳng định: “Nhị gia không hay biết.”"
+    },
+    {
+      "id": 48,
+      "cn": "唐二爷松了口气，他不明白唐小二在外到底遇到了什么事情，经受了多少磨难，为何会变得如此可怕，不仅刀法霸道刚烈。而且做事也如他的刀法，雷霆万钧。不给人喘息和反应的机会，一连串让人摸不着头脑的举动后。已是悄然掌控了家中大部分局势，其人其刀，都让暗生畏惧！",
+      "vi": "Đường Nhị gia thở phào nhẹ nhõm, hắn không hiểu Đường Nhị thiếu gia bên ngoài rốt cuộc đã gặp chuyện gì, chịu bao nhiêu gian nan, vì sao lại trở nên đáng sợ đến vậy, không chỉ đao pháp bá đạo cương liệt, mà cách làm việc cũng như đao pháp của hắn, lôi đình vạn quân, không cho đối phương cơ hội thở hay phản ứng. Sau một loạt hành động khiến người ta không hiểu nổi, hắn đã âm thầm nắm giữ phần lớn cục diện trong nhà, cả người lẫn đao đều khiến người ta sinh lòng kính sợ!"
+    },
+    {
+      "id": 49,
+      "cn": "唐恕继续说道：“昔年五爷对我有大恩，引我入唐家，他让我刺杀，我就刺杀。”",
+      "vi": "Đường Thù tiếp lời: “Năm xưa Ngũ gia có đại ân với ta, dẫn ta vào Đường gia, hắn bảo ta ám sát, ta liền ám sát.”"
+    },
+    {
+      "id": 50,
+      "cn": "唐恕原本不信唐，是桓州有名的高手，后来惹了祸端，被唐五爷所救，托庇于唐家门下，后来入赘家中，靠着唐家的支撑，终于在四十五岁后九窍齐开，内天地大成。",
+      "vi": "Đường Thù vốn không tin Đường, là cao thủ có tiếng ở Hoàn Châu, sau đó gây ra tai vạ, được Đường Ngũ gia cứu giúp, nương náu dưới cửa nhà Đường, về sau nhập赘 vào nhà, nhờ sự chống lưng của Đường gia, cuối cùng sau tuổi bốn mươi lăm, cửu khiếu đồng khai, nội thiên địa đại thành."
+    },
+    {
+      "id": 51,
+      "cn": "“五叔为何要刺杀浣花剑派主事，没想过后果吗？”孟奇依然对着《观澜帖》，背对众人，晚风吹过，白袍轻飘。",
+      "vi": "“Ngũ thúc vì sao muốn ám sát chủ sự Hoán Hoa Kiếm Phái, không nghĩ đến hậu quả sao?” Mạnh Kỳ vẫn đối diện với *Quan Lan Thiếp*, lưng quay về phía mọi người, gió chiều thổi qua, bạch bào nhẹ bay."
+    },
+    {
+      "id": 52,
+      "cn": "唐恕老实回答：“五爷原本没想这么做，但秘密见过叶三少后，说为了在王家争取地位，必须做出头鸟，反正只是对付浣花剑派主事的亲眷，有收买的林主事在，不会激起太大波澜，到时候将已经逃走‘失踪’的我丢出去顶罪，就能善了，谁知后来连林主事也死了。”",
+      "vi": "Đường Thù thành thật đáp: “Ngũ gia vốn không định làm vậy, nhưng sau khi bí mật gặp Diệp Tam thiếu gia, hắn nói rằng để tranh đoạt địa vị trong Vương gia, nhất định phải làm con chim đầu đàn, dù sao cũng chỉ là đối phó với thân quyến của chủ sự Hoán Hoa Kiếm Phái, có Lâm chủ sự bị mua chuộc ở đó, sẽ không gây ra sóng gió lớn, đến lúc đó chỉ cần đẩy ta, kẻ đã bỏ trốn ‘mất tích’, ra chịu tội, mọi chuyện sẽ êm xuôi, ai ngờ sau đó ngay cả Lâm chủ sự cũng chết.”"
+    },
+    {
+      "id": 53,
+      "cn": "唐明月抿著嘴，静静听着，不太相信这种大事会出现叶三公子的身影。",
+      "vi": "Đường Minh Nguyệt mím môi, lặng lẽ lắng nghe, không mấy tin rằng trong chuyện lớn như vậy lại có bóng dáng của Diệp Tam công tử."
+    },
+    {
+      "id": 54,
+      "cn": "“五叔见叶三时，还有旁人吗？”孟奇情绪不见起伏地道，内心却颇为讶异，他一直以为叶三是标准纨绔子弟，做点狠毒小事没问题，这种大事肯定没能力掺合，可如今听来，他似乎在里面扮演了重要角色，这还是被自己一刀就吓跪的叶三吗？",
+      "vi": "“Khi Ngũ thúc gặp Diệp Tam, có người khác không?” Mạnh Kỳ hỏi, giọng không chút gợn sóng, nhưng trong lòng lại khá kinh ngạc, hắn luôn nghĩ Diệp Tam là một tên khuê vũ tiêu tử, làm mấy chuyện nhỏ hung độc thì được, nhưng chuyện lớn như thế chắc chắn không có năng lực xen vào, vậy mà nghe qua, hắn dường như đã đóng vai trò quan trọng, đây có phải là tên Diệp Tam mà chỉ một đao của mình là quỳ xuống sợ hãi không?"
+    },
+    {
+      "id": 55,
+      "cn": "唐恕摇了摇头，看着孟奇背影，感觉他就是家主，感觉他信心在握：",
+      "vi": "Đường Thù lắc đầu, nhìn bóng lưng Mạnh Kỳ, cảm thấy hắn chính là chủ gia, cảm thấy hắn nắm chắc trong tay:"
+    },
+    {
+      "id": 56,
+      "cn": "“五爷是秘密见他，我也不知有无他人。”",
+      "vi": "“Ngũ gia bí mật gặp hắn, ta cũng không biết có người khác hay không.”"
+    },
+    {
+      "id": 57,
+      "cn": "孟奇又旁敲侧击地问了几句，见唐恕能交代的都交代了，于是背负双手，睁开眼睛，看着《观澜帖》的波浪起伏，严厉地道：",
+      "vi": "Mạnh Kỳ lại hỏi thăm vài câu, thấy Đường Thù đã khai báo hết những gì có thể, bèn chắp tay sau lưng, mở mắt, nhìn sóng nước gợn lên trên *Quan Lan Thiếp*, nghiêm khắc nói:"
+    },
+    {
+      "id": 58,
+      "cn": "“不得家主允许，擅自行事，此罪一也。”",
+      "vi": "“Không được chủ gia cho phép, tự tiện hành sự, đây là tội một.”"
+    },
+    {
+      "id": 59,
+      "cn": "“不顾局势，只讲私情，将家族拖入危险境地，此罪二也。”",
+      "vi": "“Không coi trọng cục diện, chỉ biết tư tình, kéo gia tộc vào cảnh nguy hiểm, đây là tội hai.”"
+    },
+    {
+      "id": 60,
+      "cn": "“做事之后，没有承担罪责，将怒火引向家族，罔顾多年栽培之恩，此罪三也。”",
+      "vi": "“Sau khi sự việc xảy ra, không chịu nhận lấy tội lỗi, lại dẫn cơn thịnh nộ về phía gia tộc, bỏ mặc ân tình nuôi dưỡng bao năm, đây là tội thứ ba.”"
+    },
+    {
+      "id": 61,
+      "cn": "“唐恕，你可知罪？”",
+      "vi": "“Đường Thù, ngươi có biết tội không?”"
+    },
+    {
+      "id": 62,
+      "cn": "他宛如家主，形同判官，可唐七爷等人经过一连串的事情，气势早已被夺，居然觉得理所当然。",
+      "vi": "Hắn tựa như gia chủ, hình đồng phán quan, nhưng Đường Thất gia cùng những người khác sau chuỗi sự kiện liên miên, khí thế sớm bị đoạt mất, bất giác lại thấy điều đó là lẽ đương nhiên."
+    },
+    {
+      "id": 63,
+      "cn": "唐恕面无表情地道：“知罪。”",
+      "vi": "Đường Thù mặt không biểu cảm, đáp: “Biết tội.”"
+    },
+    {
+      "id": 64,
+      "cn": "“恕伯已经知罪，又是九窍高手，不如只是重罚，留下有用之身报效家族？”唐二爷提议道。",
+      "vi": "“Thù bá đã nhận tội, lại là cao thủ Cửu Khiếu, chi bằng chỉ phạt nặng, giữ lại thân thể hữu dụng để báo đáp gia tộc?” Đường Nhị gia đề nghị."
+    },
+    {
+      "id": 65,
+      "cn": "孟奇再次品读《观澜帖》，心中波浪滚滚，刀意破江，理也没理唐二爷，冷漠地道：“很好，既已知罪，不及家人。”",
+      "vi": "Mạnh Kỳ lại lần nữa thưởng thức “Quan Lan Thiếp”, trong lòng sóng cuộn, đao ý phá giang, chẳng buồn để ý đến Đường Nhị gia, lạnh lùng nói: “Rất tốt, đã biết tội, thì không nể tình thân.”"
+    },
+    {
+      "id": 66,
+      "cn": "就在唐恕等人庆幸时，孟奇话锋一转：“五叔有句话没说错，须得有人顶罪，缓和浣花剑派的怒火。”",
+      "vi": "Đúng lúc Đường Thù cùng những người khác đang mừng thầm, Mạnh Kỳ chuyển lời: “Ngũ thúc có câu nói không sai, phải có người nhận tội, để xoa dịu cơn thịnh nộ của Hoán Hoa Kiếm Phái.”"
+    },
+    {
+      "id": 67,
+      "cn": "“我等家族在大世家大门派之间，只能如此艰难求存，决不能任意妄为。”",
+      "vi": "“Gia tộc ta giữa các đại thế gia, đại môn phái, chỉ có thể cầu sinh gian nan như vậy, tuyệt không thể tùy tiện hành sự.”"
+    },
+    {
+      "id": 68,
+      "cn": "唐恕等人惊疑不定，不知道他会做出什么处罚，是直接断手，还是让浣花剑派的人处置？",
+      "vi": "Đường Thù cùng những người khác kinh nghi bất định, không biết hắn sẽ ra hình phạt gì, là trực đoạn thủ, hay để người của Hoán Hoa Kiếm Phái xử trí?"
+    },
+    {
+      "id": 69,
+      "cn": "孟奇背负的双手松开，右手按在了刀柄之下，冷酷地道：",
+      "vi": "Mạnh Kỳ buông đôi tay đang chắp sau lưng, tay phải đặt dưới chuôi đao, lạnh lùng nói:"
+    },
+    {
+      "id": 70,
+      "cn": "“所以，你必须死。”",
+      "vi": "“Cho nên, ngươi phải chết.”"
+    },
+    {
+      "id": 71,
+      "cn": "声音不大，却如惊雷，炸响在每个人心头。",
+      "vi": "Giọng nói không lớn, nhưng như sấm sét, nổ vang trong lòng mỗi người."
+    },
+    {
+      "id": 72,
+      "cn": "孟奇终于转身，拔出了邪劫：",
+      "vi": "Mạnh Kỳ rốt cuộc quay người, rút ra Tà Kiếp:"
+    },
+    {
+      "id": 73,
+      "cn": "“你死，你家人才能活，整个家族才能活！”",
+      "vi": "“Ngươi chết, gia nhân của ngươi mới sống, cả gia tộc mới sống!”"
+    },
+    {
+      "id": 74,
+      "cn": "话音刚落，蓄势已久的长刀猛然斩出，刀光闪烁，变化诡异，似乎每一个变化都在违背常理，在牵扯内心，看到它就像听到了难以忍耐的噪音，记起了无法释怀的往事。",
+      "vi": "Lời vừa dứt, trường đao đã tích tụ lâu ngày bỗng nhiên chém ra, đao quang lấp lóe, biến hóa quỷ dị, dường như mỗi biến hóa đều đi ngược lẽ thường, xé toạc tâm can, nhìn thấy nó tựa như nghe thấy tiếng ồn khó chịu đựng, nhớ lại những chuyện cũ không thể buông bỏ."
+    },
+    {
+      "id": 75,
+      "cn": "终究意难平！",
+      "vi": "Rốt cuộc ý vẫn chưa bình!"
+    },
+    {
+      "id": 76,
+      "cn": "这样的刀法让人无法描述，让人头皮发麻，乃孟奇以“天刀纲要”衍化的断清净刀道精义。",
+      "vi": "Đao pháp như thế khiến người ta không thể mô tả, khiến da đầu tê dại, chính là tinh yếu của Đoạn Thanh Tịnh Đao Đạo mà Mạnh Kỳ diễn hóa từ “Thiên Đao Cương Yếu”."
+    },
+    {
+      "id": 77,
+      "cn": "直到此时，唐恕才看清楚了“唐景”的容貌，五官神似唐老爷子，鼻梁挺直，嘴唇很薄，棱角分明，白袍如雪，冷酷霸道，气势逼人，让自己不自觉就矮了一头。",
+      "vi": "Mãi đến lúc này, Đường Thù mới nhìn rõ dung mạo của “Đường Cảnh”, ngũ quan thần tự lão gia chủ Đường gia, sống mũi thẳng tắp, môi mỏng, góc cạnh rõ ràng, bạch bào như tuyết, lạnh lùng bá đạo, khí thế bức người, khiến hắn bất giác thấp mình hơn một bậc."
+    },
+    {
+      "id": 78,
+      "cn": "刚才负手而立，冷峻自若的表现，一切尽在掌握的自信，一句句问责的强势，宛如孟奇精心绘制的画卷，在唐恕心中陡然浮现，使他生不起战胜之心。",
+      "vi": "Khoảnh khắc nãy chắp tay đứng đó, lạnh lùng tự tại, sự tự tin nắm giữ tất cả, từng câu truy trách mạnh mẽ, tựa như bức tranh mà Mạnh Kỳ cẩn thận vẽ nên, bỗng nhiên hiện lên trong lòng Đường Thù, khiến hắn không nảy sinh được ý chí chiến thắng."
+    },
+    {
+      "id": 79,
+      "cn": "“你死，你家人才能活，整个家族才能活！”",
+      "vi": "“Ngươi chết, gia nhân của ngươi mới sống, cả gia tộc mới sống!”"
+    },
+    {
+      "id": 80,
+      "cn": "最后一句厉喝，配合诡异变化，让人内心难受的刀法，更是让唐恕犹豫，家人亲眷，自身性命，在秤上打转。",
+      "vi": "Câu quát cuối cùng, phối hợp với những biến hóa quỷ dị, cùng với đao pháp khiến lòng người bất an, càng khiến Đường Thù do dự. Thân quyến gia đình, tính mạng bản thân, cứ xoay vần trên cán cân."
+    },
+    {
+      "id": 81,
+      "cn": "高手相斗，招式变化极快，稍有不慎便是败亡，岂容唐恕犹豫。",
+      "vi": "Cao thủ giao đấu, chiêu thức biến hóa cực nhanh, sơ sẩy chút thôi là bại vong, nào có chỗ cho Đường Thù do dự."
+    },
+    {
+      "id": 82,
+      "cn": "这一犹豫，他已失去了先机，邪劫已然斩到了他的面前！",
+      "vi": "Chỉ một thoáng do dự ấy, hắn đã mất đi tiên cơ, Tà Kiếp đã chém đến trước mặt!"
+    },
+    {
+      "id": 83,
+      "cn": "唐二爷、唐七爷这个时候才反应过来，出手救援。",
+      "vi": "Đường Nhị gia, Đường Thất gia lúc này mới phản ứng kịp, ra tay cứu viện."
+    },
+    {
+      "id": 84,
+      "cn": "“不！”唐恕怒吼一声，求生之意占据了上风，双掌一竖，阴寒灼热的掌劲外吐，形成气团，夹向邪劫。",
+      "vi": "“Không!” Đường Thù gầm lên một tiếng, ý chí cầu sinh chiếm thượng phong, song chưởng dựng thẳng, chưởng kình âm hàn thiêu đốt phun ra, tạo thành khí đoàn, kẹp lấy Tà Kiếp."
+    },
+    {
+      "id": 85,
+      "cn": "可就在这时，邪劫一挑，刀光变化，势如滚滚而来的江浪，连绵不绝地扑向唐恕。",
+      "vi": "Nhưng ngay lúc ấy, Tà Kiếp một cái hất, đao quang biến hóa, thế như sóng Giang cuộn trào, liên miên bất tuyệt ập về phía Đường Thù."
+    },
+    {
+      "id": 86,
+      "cn": "唐恕目光一凝，知道自己仓促出手，判断刀路出了少许误差，落入对方陷阱，只好左掌拍出，拼却断手，逃之夭夭。",
+      "vi": "Đường Thù ánh mắt ngưng tụ, biết mình ra tay vội vàng, phán đoán đao lộ có chút sai lệch, rơi vào bẫy đối phương, đành phải chưởng trái đánh ra, chấp nhận đứt tay, đào tẩu cho xong."
+    },
+    {
+      "id": 87,
+      "cn": "咦！看到孟奇这一刀，唐忍脸现惊讶。",
+      "vi": "Hả! Nhìn thấy một đao này của Mạnh Kỳ, Đường Nhẫn lộ vẻ kinh ngạc."
+    },
+    {
+      "id": 88,
+      "cn": "突然，一道明艳刀光亮起，劈开了重重波浪，断绝了所有生机。",
+      "vi": "Bỗng nhiên, một đạo đao quang minh diễm xé toạc lớp lớp sóng nước, cắt đứt mọi sinh cơ."
+    },
+    {
+      "id": 89,
+      "cn": "铮，长刀归鞘，孟奇刚才还在《观澜帖》前，如今已是站到了唐恕身后，背对着他。",
+      "vi": "Keng, trường đao thu vào vỏ, Mạnh Kỳ vừa còn đứng trước \"Quan Lam Thiếp\", giờ đã đứng sau lưng Đường Thù, quay lưng về phía hắn."
+    },
+    {
+      "id": 90,
+      "cn": "唐二爷和唐七爷方才扑到近前，就见唐恕眉心一道血痕往下，蔓延到喉咙，双眼尽是不甘，噗通一声，栽倒在地。",
+      "vi": "Đường Nhị gia và Đường Thất gia vừa lao đến gần, liền thấy một vệt máu từ giữa trán Đường Thù chảy xuống, lan đến cổ họng, đôi mắt tràn đầy bất cam, \"phịch\" một tiếng, ngã gục xuống đất."
+    },
+    {
+      "id": 91,
+      "cn": "“将他尸体送去浣花米铺。”",
+      "vi": "\"Đem thi thể hắn gửi đến tiệm gạo Hoán Hoa.\""
+    },
+    {
+      "id": 92,
+      "cn": "孟奇头也不回，推开大门，走出观澜堂，平淡无波地说道。",
+      "vi": "Mạnh Kỳ không quay đầu, đẩy cánh cửa lớn, bước ra khỏi Quan Lam Đường, giọng nói phẳng lặng như mặt nước."
+    },
+    {
+      "id": 93,
+      "cn": "外面几位长老难掩震惊愕然，他们刚察觉动手，竟然就已胜负分明，这可是九窍高手啊，九窍高手！",
+      "vi": "Vài vị trưởng lão bên ngoài khó giấu nổi vẻ kinh ngạc, họ vừa mới cảm giác có người ra tay, mà thắng bại đã phân minh, đây là cao thủ Cửu Khiếu đó, Cửu Khiếu cao thủ!"
+    },
+    {
+      "id": 94,
+      "cn": "孟奇对结果却是笃定，刚才一战，唐恕连三成实力都没发挥出来，游移不定，犯了交手大忌，衍化的断清净精义过后，不管自己用什么刀法都能杀他，所以尝试了刚领悟的两种刀道精要！",
+      "vi": "Mạnh Kỳ lại rất chắc chắn vào kết quả, trận chiến vừa rồi, Đường Thù thậm chí còn chưa phát huy được ba phần thực lực, do dự không quyết, phạm phải đại kỵ khi giao thủ, sau khi diễn hóa tinh nghĩa của Đoạn Thanh Tịnh, bất kể mình dùng đao pháp gì cũng có thể giết hắn, nên đã thử nghiệm hai loại đao đạo tinh yếu vừa lĩnh ngộ."
+    },
+    {
+      "id": 95,
+      "cn": "他白衣胜雪，手按刀柄，缓步行于夜色走廊之中。(",
+      "vi": "Hắn bạch y thắng tuyết, tay đặt lên chuôi đao, chậm rãi bước trên hành lang trong đêm tối."
+    }
+  ]
+}

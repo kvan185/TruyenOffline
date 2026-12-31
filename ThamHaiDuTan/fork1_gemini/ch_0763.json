@@ -1,0 +1,25 @@
+{
+  "id": 763,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi chính tả 'ngoài ra ra thì là'",
+      "suggestion": "ngoài ra thì là"
+    },
+    "21": {
+      "issue": "Đại từ 'ngài' không phù hợp với ngữ cảnh thủy thủ gọi một thuyền trưởng nữ quyền quý (露克蕾西娅 là nữ, thường gọi là 'cô', 'ngài' nghe giống nam hoặc quá trang trọng trong thoại bình dân).",
+      "suggestion": "Khoan đã, cô..."
+    },
+    "29": {
+      "issue": "Dịch '随口说道' thành 'đáp cộc lốc' làm sai sắc thái (隨口 = tiện miệng nói, nói bâng quơ, không có ý cộc lốc).",
+      "suggestion": "Duncan tiện miệng nói,"
+    },
+    "49": {
+      "issue": "Vui vẻ trở lên là cấu trúc cứng nhắc, chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "vui vẻ trở lại"
+    }
+  }
+}

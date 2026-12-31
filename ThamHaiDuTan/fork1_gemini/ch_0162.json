@@ -1,0 +1,41 @@
+{
+  "id": 162,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Lỗi xưng hô nhảy ngôi. CN dùng '您' (ngài), VI dịch 'ông' nhưng ở cuối câu lại thành 'thuê linh mục' (trong khi bản gốc là tìm mục sư trừ tà). Ngoài ra 'báo giá' bị dịch thành 'báo một điểm giá'.",
+      "suggestion": "Được rồi, đúng là vì lý do đó, Nilo đã rất lâu không bán được, càng để càng cũ, nên đành cất vào kho luôn — nếu ngài thực sự muốn thì lấy đi với giá chiết khấu bảy mươi lăm sol, ít nhất cũng cho tôi thu hồi được chi phí tìm mục sư trừ tà lúc trước…"
+    },
+    "28": {
+      "issue": "Lỗi dịch từ '报告一点价格' (báo giá thêm/cao hơn một chút), bản dịch 'báo một điểm giá' nghe ngượng gạo và tối nghĩa.",
+      "suggestion": "có lẽ đang hối hận vì sao lúc nãy không nói cao giá thêm một chút"
+    },
+    "32": {
+      "issue": "Câu gốc '给有钱人的奢侈品买两件配饰' nghĩa là mua phụ kiện cho món đồ xa xỉ của người giàu. Bản dịch 'mua hai món phụ kiện cho hàng xa xỉ' bị lủng củng.",
+      "suggestion": "nó chỉ đủ để mua hai món “phụ kiện” cho đồ xa xỉ của người giàu."
+    },
+    "36": {
+      "issue": "Nhầm lẫn tên nhân vật ở đoạn cuối câu: Bản gốc hỏi '为什么只买走了露妮，却没有带走作为妹妹的‘妮露’' (tại sao chỉ mua Luni mà không mang theo 'Niru' là em gái [của Luni]). Bản dịch lại dịch thành 'em gái của cô ấy' gây khó hiểu về quan hệ.",
+      "suggestion": "“À đúng rồi, năm đó Lucrèce tại sao chỉ mua Luni, mà lại không mang theo 'Niru' vốn là em gái của con bé?”"
+    },
+    "41": {
+      "issue": "Tên nhân vật '露克蕾西娅' ở câu 41 dịch là Lucrèce, nhưng ở câu 50 lại dịch là Lucrezia, không nhất quán.",
+      "suggestion": "Thống nhất dịch là Lucrezia ở cả hai câu."
+    },
+    "43": {
+      "issue": "Cụm '画风清奇' dịch là 'gu thẩm mỹ kỳ quặc' chưa sát nghĩa gốc (phong cách tranh vẽ/hành xử kỳ lạ, dị biệt).",
+      "suggestion": "Rốt cuộc là bà lão trước mắt này có phong cách kỳ quặc, hay là tất cả tinh linh trong thế giới này đều có vấn đề gì đó?"
+    },
+    "54": {
+      "issue": "Câu hỏi '艾伊又去‘运货’了吗？' dịch là 'Ai lại đi...' biến chữ 'lại' thành nghi vấn từ thay vì phó từ chỉ sự lặp lại.",
+      "suggestion": "Ai lại đi ‘vận chuyển hàng hóa’ nữa rồi à?"
+    }
+  }
+}

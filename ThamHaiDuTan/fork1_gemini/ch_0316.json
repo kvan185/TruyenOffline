@@ -1,0 +1,33 @@
+{
+  "id": 316,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (ông, 释然)",
+      "suggestion": "Không biết có phải ảo giác hay không, ông luôn cảm thấy trạng thái mà Tirian thể hiện vào khoảnh khắc này rất kỳ diệu..."
+    },
+    "39": {
+      "issue": "Cụm 'xung đột về mặt lý niệm' mang văn phong Trung Quốc (Hán Việt nặng), chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "nên đổi thành 'xung đột quan điểm' hoặc 'bất đồng quan điểm với Alice'."
+    },
+    "41": {
+      "issue": "Từ 'xinh xắn/vô tư' phù hợp nghĩa '心宽' (vô tâm vô phế, phóng khoáng) hơn là 'rộng lượng'.",
+      "suggestion": "Không cần, Alice vô tư lắm."
+    },
+    "43": {
+      "issue": "Dùng 'vô tư' hợp ngữ cảnh hơn 'rộng lượng'.",
+      "suggestion": "Không sao, tôi cũng vô tư thôi."
+    },
+    "63": {
+      "issue": "Đoạn dịch dùng lẫn lộn 'dị thường' và 'dị tượng' cho cùng một từ gốc 异常 (yìcháng) trong câu, gây lệch sắc thái.",
+      "suggestion": "Tất nhiên, Tirian coi Đầu Dê là một loại “dị thường” cực kỳ nguy hiểm, và việc bắt nó im lặng rõ ràng chính là yêu cầu phong ấn đối với dị thường này…"
+    }
+  }
+}

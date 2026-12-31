@@ -1,0 +1,105 @@
+{
+  "id": 70,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 8,
+  "flagged_count": 24,
+  "flagged": {
+    "0": {
+      "issue": "Dịch chưa sát nghĩa '人的名树的影' (Tên tuổi của người ta to lớn như bóng cây rợp mát / Danh tiếng uy hiếp người). 'Danh nhân bóng cây' là dịch máy sai nghĩa.",
+      "suggestion": "Trăm nghe không bằng một thấy"
+    },
+    "4": {
+      "issue": "Cụm 'danh bất hư truyền' ở đây dịch ngược nghĩa so với gốc '非浪得虚名' (không phải mang tiếng hão/không phải hư danh).",
+      "suggestion": "cũng chẳng phải hư danh"
+    },
+    "6": {
+      "issue": "Câu 'Đánh người già, con trai chạy đến?' lậm cấu trúc và chưa mượt giọng văn kiếm hiệp.",
+      "suggestion": "Đánh xong cha lại đến lượt con?"
+    },
+    "9": {
+      "issue": "Cụm 'phi thường dị sở' là từ Hán Việt gượng ép, không tự nhiên.",
+      "suggestion": "thật sự quá mức hoang đường!"
+    },
+    "10": {
+      "issue": "Lỗi 'hoàn lão hoàn đồng' (chữ Hán là 返老还童, tiếng Việt chuẩn là phản lão hoàn đồng).",
+      "suggestion": "phản lão hoàn đồng"
+    },
+    "18": {
+      "issue": "Cụm 'từ 'đăng đăng' giòn tan' cho tiếng kim loại va chạm chưa chuẩn, và 'hoành ngang dọc dọc' lủng củng.",
+      "suggestion": "năm tiếng đinh tai giòn giã, rồi thấy Mộc Hằng Thiên với sắc mặt khó coi vô cùng bước ra"
+    },
+    "20": {
+      "issue": "Từ 'chấp niệm' trong tiếng Việt hiện đại thường chỉ sự vướng mắc tình cảm/chấp trước tâm lý sâu sắc, dùng ở đây chưa thật sát nghĩa 'quá câu nệ/chấp nhất' vào ngoại vật.",
+      "suggestion": "A Di Đà Phật, đao pháp vốn là vật ngoài thân, Mu tiểu thí chủ chớ nên quá chấp nhất."
+    },
+    "37": {
+      "issue": "Lỗi chính tả '年级' (tuổi tác) dịch thành 'người' hoặc để nguyên là tuổi nhỏ, nhưng tiếng Việt dùng 'tuổi tác' hoặc 'nhỏ tuổi', không dùng 'tuổi trẻ' cho tiểu hòa thượng hoặc bị nhầm thành 'niên kỷ'. '得到高僧' bị dịch sai thành '得到' (đạt được) thay vì '得道' (đắc đạo).",
+      "suggestion": "Pháp sư quả là cao tăng đắc đạo. Dù nói với một tiểu hòa thượng tuổi đời còn trẻ như vậy có phần kỳ quặc..."
+    },
+    "40": {
+      "issue": "Dùng từ 'viễn tưởng' không phù hợp văn cảnh cổ đại/tiên hiệp, và cụm 'cơ duyên' lặp lại ngay sau từ đầu câu.",
+      "suggestion": "Nhạc Thi Thi, Nhiếp Dao hai vị tiểu thư đều ánh mắt lấp lánh, dường như đang thầm mơ tưởng bản thân cũng có thể gặp được một lần kỳ ngộ."
+    },
+    "41": {
+      "issue": "Cụm 'thần sắc giữa vẫn' bị lủng củng, thiếu từ.",
+      "suggestion": "Ninh Đạo Cổ, Kỷ Tân biểu hiện không rõ ràng, nhưng qua thần sắc vẫn có thể nhìn ra ý tứ tương tự."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '几位' chưa được dịch.",
+      "suggestion": "Bần tăng thích thanh tĩnh, về sau nếu lại có chuyện thách đấu, phiền mấy vị thí chủ cứ nói bần tăng không có ở nhà..."
+    },
+    "43": {
+      "issue": "Cụm 'Chân Định Pháp Sư cao thủ như vậy' bị ngược cấu trúc và lủng củng.",
+      "suggestion": "Có thể giúp đỡ một vị cao thủ như Chân Định Pháp Sư, là vinh hạnh cực lớn."
+    },
+    "47": {
+      "issue": "Dịch nhầm '尤府' (Du phủ) thành 'Hầu phủ', và lọt tiếng Anh 'Hoành Thụ Street'.",
+      "suggestion": "Mạnh Kỳ tiếp tục giám sát Du phủ, nhân tiện xem hoạt động ban đêm ở ngoại vi Thành chủ phủ, ngày hôm sau giờ Ngọ, sau khi cải trang lại một lần nữa đến phố Hòe Thụ."
+    },
+    "48": {
+      "issue": "Dịch '秋蝉堂' thành 'Thu San Đường' (lệch âm Thu Thiền Đường).",
+      "suggestion": "Ngoài cửa Thu Thiền Đường treo một tấm biển gỗ..."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Dịch nhầm '尤弘博' (Du Hoằng Bác) thành 'Hầu gia' ở cuối câu (hoặc dịch nhầm '尤弘博' và '尤家' thành Hầu gia/Hầu phủ ở các câu 47, 55, 58).",
+      "suggestion": "...không lạ gì phải đối phó Du gia."
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Dịch nhầm '尤弘博' (Du Hoằng Bác) thành 'Hầu Hồng Bác'.",
+      "suggestion": "Trong ba ngày, nhất định sẽ đưa Du Hoằng Bác đến trước mặt Pháp Sư..."
+    },
+    "59": {
+      "issue": "Thành ngữ '打草惊蛇' dịch là 'động cỏ kinh rắn' chưa mượt mà.",
+      "suggestion": "...đối phó hắn dễ làm rứt dây động rừng."
+    },
+    "60": {
+      "issue": "Từ 'khóa định' là từ mượn thuần Trung văn, chưa thuần Việt.",
+      "suggestion": "Dẫu có giám sát từng cử chỉ động tĩnh của quán chủ, cũng khó mà thu được kết quả gì — nếu có thể dễ dàng lần ra Thập Nhị Tướng Thần đến vậy, tổ chức này đã sớm bị tiêu diệt từ lâu."
+    },
+    "61": {
+      "issue": "Cụm 'mây đen thấp thoáng' dịch chưa chính xác nghĩa của '乌云低垂' (mây đen sà xuống thấp).",
+      "suggestion": "Ngước nhìn bầu trời, chỉ thấy mây đen sà xuống thấp, không khí ngột ngạt, cơn mưa lớn sắp ập đến."
+    }
+  }
+}

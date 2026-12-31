@@ -1,0 +1,37 @@
+{
+  "id": 641,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "6": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "\"Chú Duncan!\""
+    },
+    "12": {
+      "issue": "Lọt tiếng Anh 'Uncle'",
+      "suggestion": "\"Chú, chú nhìn lên kìa —\""
+    },
+    "16": {
+      "issue": "Dịch thừa tiếng Anh 'Crawl' cạnh chữ Bò",
+      "suggestion": "Lớp rào cản này là sức mạnh của ‘Mặt Trời Bò’"
+    },
+    "19": {
+      "issue": "Đại từ xưng hô nhảy ngôi (dùng 'Cô' cho Nina)",
+      "suggestion": "Cháu bị Shirley làm hư rồi — con gái đừng lúc nào cũng nghĩ đến chuyện đập phá, đừng luôn tìm cách thô bạo như vậy."
+    },
+    "44": {
+      "issue": "Dùng từ 'ô nhiễm' làm động từ (vặn vẹo, ô nhiễm) chưa thuận tai trong tiếng Việt văn học.",
+      "suggestion": "chúng chỉ cần được đặt ở đó, sẽ làm vặn vẹo và ô nhiễm mọi thứ xung quanh."
+    },
+    "45": {
+      "issue": "Cụm 'Nguyên Hình Khi Nhục' dịch chữ '亵渎原型' hơi gượng gạo.",
+      "suggestion": "Nguyên Hình Báng Bổ"
+    },
+    "56": {
+      "issue": "Từ 'dày cộp' thường dùng cho sách vở, không hợp tả bàn tay.",
+      "suggestion": "Một bàn tay rộng lớn che khuất tầm mắt cô."
+    }
+  }
+}

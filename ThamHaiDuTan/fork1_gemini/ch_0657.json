@@ -1,0 +1,37 @@
+{
+  "id": 657,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "15": {
+      "issue": "Dịch sót/sai nghĩa cụm '一闪闪紧闭的房门' (những cánh cửa phòng đóng kín)",
+      "suggestion": "bỏ từ 'lấp lánh ánh kim' vì chữ '闪闪' ở đây lặp lại cấu trúc '一间间/一扇扇' (từng cánh một)."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm 'vực thẳm sâu thẳm' bị lặp từ (sâu thẳm/vực thẳm).",
+      "suggestion": "Tránh lặp từ, có thể dịch là 'trong vực thẳm u tối'."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Dùng 'quỷ幽邃' bị lẫn chữ Trung Quốc hoặc lộn trật tự.",
+      "suggestion": "Sửa thành 'quỷ U Thúy' hoặc 'ác ma U Thúy'."
+    },
+    "55": {
+      "issue": "Cụm 'giáo đồ tà giáo' bị lặp nghĩa từ giáo (giáo đồ + tà giáo).",
+      "suggestion": "Sửa thành 'Một tín徒 tà giáo' hoặc 'Một kẻ cuồng tín'."
+    },
+    "60": {
+      "issue": "Thiếu lượng từ trước danh từ 'đầu búp bê'.",
+      "suggestion": "Đó là một cái đầu búp bê thô kệch."
+    },
+    "61": {
+      "issue": "Dịch '幽邃恶魔' thành 'yêu thú U Thúy' không chuẩn, '幽邃' trong bối cảnh này thường giữ nguyên hoặc dịch là U Thúy.",
+      "suggestion": "Tiếng thét kinh hãi vang lên tức thì, tiếp nối là âm thanh kiếm đao rút khỏi vỏ, súng lên đạn dồn dập, cùng vô số ác ma U Thúy được triệu hồi. Trong khoảnh khắc kinh hoàng và hỗn loạn, những tín đồ tà giáo trong đại sảnh vội vã chuẩn bị ứng chiến — trong khi tiếng bước chân từ hành lang vang lên, ngày càng tiến gần đến cánh cửa lớn."
+    }
+  }
+}

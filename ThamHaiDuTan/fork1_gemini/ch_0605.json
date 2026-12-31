@@ -1,0 +1,33 @@
+{
+  "id": 605,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Câu dịch hơi lủng củng và dùng từ 'trang trí và bày biện khác nhau' chưa tự nhiên.",
+      "suggestion": "những người xây dựng ở đây chỉ có thể thông qua các loại trang trí và bài trí để thể hiện sự tôn kính đối với U Thúy Thánh Chủ."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Dịch cụm '幽邃猎犬' thành 'Hắc Cẩu U Thúy' đảo ngược trật tự định ngữ và làm mất chuẩn tên gọi.",
+      "suggestion": "Sửa lại thành 'Chó săn U Thúy'."
+    },
+    "40": {
+      "issue": "Dịch 幽邃猎犬 thành 'Hắc Cẩu U Thúy' chưa chuẩn xác theo cấu trúc tên gọi và không mượt.",
+      "suggestion": "Đổi 'Hắc Cẩu U Thúy' thành 'Săn Khuyển U Thúy'."
+    },
+    "41": {
+      "issue": "Dịch 幽邃猎犬 thành 'Hắc Cẩu U Thúy'.",
+      "suggestion": "Đổi 'Hắc Cẩu U Thúy' thành 'Săn Khuyển U Thúy'."
+    },
+    "43": {
+      "issue": "Lỗi chính tả viết hoa sai quy tắc: 'Đột nhiên'.",
+      "suggestion": "Đổi 'Đột nhiên' thành 'đột nhiên'."
+    }
+  }
+}

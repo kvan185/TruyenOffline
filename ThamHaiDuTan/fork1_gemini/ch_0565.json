@@ -1,0 +1,29 @@
+{
+  "id": 565,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi chính tả dịch tên sách",
+      "suggestion": "Đổi *Sách Khi Nhục* thành *Sách Báng Bổ* cho phù hợp văn cảnh."
+    },
+    "14": {
+      "issue": "Thiếu từ 'có'",
+      "suggestion": "Đổi thành: đây không phải lần đầu anh nghe có 'người' gọi mình bằng cái tên đó."
+    },
+    "19": {
+      "issue": "Cụm từ 'mạng lưới liên lạc của đám thần linh này không ổn' diễn đạt hơi lủng củng so với '网还不好' (mạng internet/kết nối kém/chập chờn)",
+      "suggestion": "Đổi thành: mạng lưới của đám thần linh này lại kém, việc liên lạc hoàn toàn tùy duyên..."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (突兀)",
+      "suggestion": "Anh dạo bước dọc theo lối mòn bên rìa khu vườn, quay lại trước cột đá đột ngột ấy, lặng lẽ nhìn chằm chằm vào con búp bê tóc bạc đang say giấc trong bụi gai."
+    },
+    "60": {
+      "issue": "Chữ 'lặng lẽ' trong VI mâu thuẫn với '匆匆地' (vội vã) bên CN.",
+      "suggestion": "Thấy vậy, Duncan yên tâm, vội vã bước theo người quản gia..."
+    }
+  }
+}

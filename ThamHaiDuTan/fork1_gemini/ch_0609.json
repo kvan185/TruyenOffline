@@ -1,0 +1,29 @@
+{
+  "id": 609,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Dính từ convert: 'đem'; Dịch sai từ '血食' (thức ăn bằng máu / vật hiến tế sinh mạng) thành 'thực nhân' (kẻ ăn thịt người).",
+      "suggestion": "Đem hai con ‘vật hiến tế’ kia xuống dưới"
+    },
+    "21": {
+      "issue": "Dùng từ 'đồng bào' nghe không hợp ngữ cảnh (lực lượng tà giáo không phải quốc gia/dân tộc của nhân vật).",
+      "suggestion": "được đồng bên cạnh đỡ lấy và đưa đi..."
+    },
+    "28": {
+      "issue": "Cụm 'con bản sao của Tàu Mất Tích' lủng củng và thừa chữ 'con'.",
+      "suggestion": "bản sao của Tàu Mất Tích"
+    },
+    "32": {
+      "issue": "Thêm cụm 'thật khó tin' không có trong bản gốc tiếng Trung.",
+      "suggestion": "“... Cách bọn tà giáo sử dụng ‘Sọ Mộng’ lại là đổ máu tinh linh lên cái đầu dê kia,” gương mặt anh mang vẻ phức tạp khó tả, “vậy mà chúng lại thành công...”"
+    },
+    "48": {
+      "issue": "Đại từ nhảy ngôi / Dịch sai tên riêng: Lucrecia bị đổi thành Lucía.",
+      "suggestion": "“Liệu lũ theo đuổi Mặt Trời Đen kia có đang nắm giữ một ‘Đầu Dê’ không?” Lucrecia bất giác nghĩ đến khả năng này."
+    }
+  }
+}

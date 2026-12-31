@@ -1,0 +1,53 @@
+{
+  "id": 720,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 4,
+  "flagged_count": 11,
+  "flagged": {
+    "14": {
+      "issue": "Lọt ký tự hỏng '震**回响'",
+      "suggestion": "Một giọng nói vang vọng trong ý thức của hắn, khiến hắn ngẩng đầu lên..."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'Thánh徒' (vừa Hán Việt vừa lọt tiếng Việt/Hán tự chưa dịch trọn)",
+      "suggestion": "vị thánh đồ"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'Thánh徒'",
+      "suggestion": "vị thánh đồ"
+    },
+    "24": {
+      "issue": "Lỗi font/ký tự bị mất ở từ '**漾' (chắc chắn là '荡漾')",
+      "suggestion": "gợn sóng"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Lỗi font/ký tự '**漾'",
+      "suggestion": "gợn sóng"
+    },
+    "28": {
+      "issue": "Lỗi font/ký tự '**漾'",
+      "suggestion": "gợn sóng"
+    },
+    "31": {
+      "issue": "Dịch 'thánh nhân' nhưng các câu trước dùng 'Thánh徒', hơn nữa bản gốc là 圣徒 (thánh đồ)",
+      "suggestion": "vị thánh đồ"
+    },
+    "36": {
+      "issue": "Dịch nhầm '深海' (Đại Hải Trình/Giáo hội Thâm Hải) thành 'Hải Tặc'",
+      "suggestion": "người của Thâm Hải và Giáo hội Tử Vong"
+    },
+    "50": {
+      "issue": "Từ 'đạt' ở cuối câu chưa tự nhiên trong ngữ cảnh xác minh hệ thống/máy móc.",
+      "suggestion": "Xác minh danh tính, ￥#@￥&%&…… thông qua;"
+    }
+  }
+}

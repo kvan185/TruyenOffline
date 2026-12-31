@@ -1,0 +1,33 @@
+{
+  "id": 427,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "9": {
+      "issue": "Chữ 'sủi bọt' chưa sát nghĩa với '缓慢翻涌' (chậm rãi cuộn trào/sủi cuộn), và 'gây buồn nôn' bị lặp lại ở câu 2 và câu 9.",
+      "suggestion": "Bên trong hố đầy ắp một chất nhầy đen kịt như bùn, thứ bùn ấy chậm rãi cuộn trào, phát ra từng đợt âm thanh lúc nhúc gây lợm giọng."
+    },
+    "10": {
+      "issue": "Cụm 'trong những lời cầu nguyện ồn ào như tiếng ồn ấy' bị lặp từ 'ồn'.",
+      "suggestion": "Và vũng bùn ấy, giữa những tiếng lầm rầm tựa tạp âm ấy, càng lúc càng đầy đặn và sục sôi hơn."
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi từ 'cô' (ở các đoạn trên và dưới) sang 'Ngài' (lệnh hồ). Nhân vật đang đối thoại mỉa mai, dùng 'cô' sẽ nhất quán hơn.",
+      "suggestion": "“Được rồi, thời gian đã điểm. Cô cũng đã thích nghi với môi trường nơi này. Bây giờ, hãy tiến lên một bước, giờ khắc hiến tế đã đến.”"
+    },
+    "28": {
+      "issue": "Dịch 炮灰喽啰 thành 'lính đánh thuê' là sai nghĩa, từ này chỉ pháo hôi, tiểu tốt, lính té riu.",
+      "suggestion": "Đến lúc này, cô cuối cùng cũng hiểu được cảm giác bất an mà mình đã cảm nhận được suốt chặng đường, hiểu được tại sao những kẻ tà giáo kia lại phí công phái ra nhiều tên tiểu tốt pháo hôi đến vậy để tiến hành “chiến thuật tiêu hao” với mình."
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'cô' sang 'nàng' (tác giả dùng 她, bản dịch trước đó thống nhất là 'cô').",
+      "suggestion": "Chỉ một sát na sau, mũi nhọn sắc lẹm ấy đã đâm xuyên qua trái tim cô mà không hề chần chừ."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

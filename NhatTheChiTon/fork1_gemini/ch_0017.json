@@ -1,0 +1,81 @@
+{
+  "id": 17,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 4,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Dùng 'Nhẹ công' thay cho 'Khinh công' là lậm convert, nghe rất cứng.",
+      "suggestion": "Khinh công"
+    },
+    "7": {
+      "issue": "Dùng 'Nhẹ công' thay cho 'Khinh công' là lậm convert.",
+      "suggestion": "Khinh công"
+    },
+    "10": {
+      "issue": "Tên đan dược 天聪丸 bị dịch sai âm thành 'Thiên Thôn Hoàn', phải là 'Thiên Thông Hoàn'.",
+      "suggestion": "Thiên Thông Hoàn"
+    },
+    "11": {
+      "issue": "Các lỗi: 1. Dịch sai âm Thiên Thôn Hoàn. 2. 'đoán đoán' lặp từ cứng nhắc. 3. 'thời không chờ đợi' là văn Trung Quốc chưa thuần Việt.",
+      "suggestion": "Thiên Thông Hoàn; phỏng đoán; thời gian không chờ đợi / thời gian gấp gáp"
+    },
+    "12": {
+      "issue": "'ba năm năm năm' bị lặp số từ bản gốc (三五年).",
+      "suggestion": "ba năm, năm năm"
+    },
+    "15": {
+      "issue": "Dịch sai âm 天聪丸 thành 'Thiên Thôn Hoàn'.",
+      "suggestion": "Thiên Thông Hoàn"
+    },
+    "25": {
+      "issue": "Dịch cụm từ '比我提升对我们帮助更大' thành 'lợi ích mang lại cho chúng ta còn lớn hơn là ta tăng cường' nghe lủng củng và hơi văn phong hiện đại.",
+      "suggestion": "ngươi được tăng cường sẽ giúp ích cho chúng ta nhiều hơn là ta tăng cường"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Còn giữ lại chữ '皮毛' chưa dịch nghĩa thoát ý.",
+      "suggestion": "Ta chỉ mới lĩnh hội được chút da lông"
+    },
+    "29": {
+      "issue": "Dịch '天经地厚' hoặc '得天独厚' thành 'thiên phú hơn người' chưa chuẩn, vì đây nói về xuất thân và điều kiện ưu đãi của đệ tử đại phái chứ không phải thiên phú cá nhân.",
+      "suggestion": "Truyền nhân đại phái quả nhiên chiếm trọn ưu thế!"
+    },
+    "33": {
+      "issue": "Câu '千两银子之富友救济一两' dịch là 'bạn giàu có nghìn lạng bạc cứu giúp một lạng' bị lọt cấu trúc Hán Việt hơi cứng, và từ '富友' là người bạn giàu có.",
+      "suggestion": "giống như người gặp nạn, được một người bạn giàu có có nghìn lạng bạc cứu giúp một lạng, khác với việc được một người bạn nghèo có một lạng bạc cứu giúp năm tiền"
+    },
+    "37": {
+      "issue": "Lỗi gõ sai chính tả '大极守势' (Thái Cực thủ thế) bị dịch thành 'đại cực thủ thế'.",
+      "suggestion": "ta giỏi về thế thủ của Thái Cực"
+    },
+    "41": {
+      "issue": "Dịch cụm '一九百不十八剑' thành 'Nhất Bách Bất Thập Bát Kiếm' là sai vì nguyên tác chữ Hán là 一百零八 (nhất bách linh bát / một trăm lẻ tám), do OCR nhận diện nhầm chữ 零 (linh) thành 不 (bất).",
+      "suggestion": "Thiên Tàn Địa Khuyết Một Trăm Lẻ Tám Kiếm"
+    },
+    "46": {
+      "issue": "Câu '就当我识人不清' dịch thành 'Thì coi như ta nhìn người không ra' mang âm hưởng khẩu ngữ Trung Quốc, chưa thuần Việt.",
+      "suggestion": "Thì coi như ta nhìn nhầm người."
+    },
+    "51": {
+      "issue": "Cụm 'trừ chỉ đổi quan đầu của Kim Chung Tráo' lọt chữ 'trừ' hoặc sót ý so với bản gốc '而不是只兑换金钟罩第一关' (mà là đổi Kim Chung Tráo đệ nhất quan).",
+      "suggestion": "thay vì chỉ đổi quan đầu tiên của Kim Chung Tráo."
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'cười吟 ngâm' bị kẹt giữa Hán Việt và tiếng Việt, 'nhớ lại' chưa chính xác với việc tự mình viết ra từ ký ức.",
+      "suggestion": "Đổi thành: Thích Hạ cười tủm tỉm nói... ta tự mình viết lại một bộ đao pháp..."
+    },
+    "65": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "68": {
+      "issue": "'hân hãn mơ màng' dịch sai từ '氤氲朦胧' (đây là trạng thái mờ ảo, mịt mờ của sương khói/tiên khí).",
+      "suggestion": "Đổi thành: mờ ảo mịt mờ, tiên khí dạt dào."
+    }
+  }
+}

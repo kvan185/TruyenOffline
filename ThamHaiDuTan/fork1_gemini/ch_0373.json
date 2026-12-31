@@ -1,0 +1,41 @@
+{
+  "id": 373,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "18": {
+      "issue": "Đại từ xưng hô chưa chuẩn xác theo ngữ cảnh (trên tàu của ông ấy nhưng lại dịch thành 'tàu của mình').",
+      "suggestion": "đừng đợi đến khi tôi xuất hiện trên con tàu của ông rồi mới hối hận"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'",
+      "suggestion": "Thay 'anh' thành 'ông' vì Lawrence là thuyền trưởng già."
+    },
+    "32": {
+      "issue": "Dùng từ 'lắc' không phù hợp văn cảnh hải tẩu/hàng hải tiếng Việt",
+      "suggestion": "Thay 'lắc' thành 'cắt đuôi' hoặc 'bỏ lại phía sau'."
+    },
+    "33": {
+      "issue": "Đại từ xưng hô không nhất quán (trước xưng ông/tôi, ở đây chuyển sang ta/ngươi)",
+      "suggestion": "Thay 'ta' thành 'tôi'."
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'",
+      "suggestion": "Thay 'anh' thành 'ông'."
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'",
+      "suggestion": "Thay 'anh' thành 'ông'."
+    },
+    "47": {
+      "issue": "Dịch chưa chuẩn hướng của cụm từ chỉ phương vị trong hàng hải.",
+      "suggestion": "Đổi 'phía trước bên mạn trái' thành 'mạn trước bên mạn' hoặc giữ nguyên 'mạn trước tàu'."
+    },
+    "49": {
+      "issue": "Trật tự từ cụm trạng từ bổ nghĩa cho động từ chưa tự nhiên.",
+      "suggestion": "Đổi 'nuốt nước bọt căng thẳng' thành 'căng thẳng nuốt nước bọt'."
+    }
+  }
+}

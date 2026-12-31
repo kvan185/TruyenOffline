@@ -1,0 +1,17 @@
+{
+  "id": 285,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "8": {
+      "issue": "Lọt tiếng Anh 'fidget' trong bản dịch tiếng Việt.",
+      "suggestion": "vọc vạch một chút trước mặt cô"
+    },
+    "13": {
+      "issue": "Cụm 'Tôi đã nói sớm rồi mà cầm nó không ổn!' dịch chưa tự nhiên, thoát nghĩa.",
+      "suggestion": "Tôi đã bảo từ trước là đưa cho cô ấy cầm thì không đáng tin mà!"
+    }
+  }
+}

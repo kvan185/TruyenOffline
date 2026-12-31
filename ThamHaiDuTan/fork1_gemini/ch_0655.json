@@ -1,0 +1,29 @@
+{
+  "id": 655,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi ngữ pháp: cụm từ 'truyền qua từ trên giấy' nghe gượng gạo, không tự nhiên trong tiếng Việt.",
+      "suggestion": "Bút chì lướt nhẹ nhàng trên trang giấy trắng, ánh mắt dịu dàng của nữ chủ nhân từ trên giấy nhìn anh đầy mỉm cười."
+    },
+    "25": {
+      "issue": "Cụm 'anh gồng hết sức cánh tay' lủng củng và thiếu giới từ.",
+      "suggestion": "anh gồng hết sức hai tay / dồn sức vào cánh tay"
+    },
+    "42": {
+      "issue": "Lỗi dịch cụm từ: 'từng ‘đồng bào’ từng bước vào giấc mơ của Kẻ Vô Danh ra khỏi phòng' bị lủng củng và sai cấu trúc, do dịch thô từ '每一个曾经进入无名者之梦的“同胞”'.",
+      "suggestion": "đưa từng “đồng bào” từng có ký ức bước vào giấc mơ của Kẻ Vô Danh rời khỏi phòng."
+    },
+    "44": {
+      "issue": "Còn sót dấu '**'; Bị thiếu từ ở cuối câu ('一张**'), nguyên tác có thể là 躺在一张躺椅上 / 软床上, bản dịch để trống ký tự gây cụt nghĩa.",
+      "suggestion": "ông vẫn có thể thoải mái nằm trên một chiếc giường..."
+    },
+    "56": {
+      "issue": "Dùng từ 'giáo dân hủy diệt' nghe chưa chuẩn tên thế lực, các câu trước dịch là 'tín đồ Diệt Vong'.",
+      "suggestion": "tên tín đồ Diệt Vong"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 580,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Dùng đại từ 'ngài' không phù hợp ngữ cảnh khi Lucrecia kể về cha cô ấy cho Sara Mel nghe (ngôi thứ ba).",
+      "suggestion": "Đổi 'ngài đề cập' thành 'cô đề cập' hoặc 'họ đề cập'."
+    },
+    "20": {
+      "issue": "Từ 'mơ màng' chưa sát nghĩa với '走神了' (thất thần, lơ đễnh).",
+      "suggestion": "À, xin lỗi, tôi hơi lơ đễnh, thưa bà Lucrecia, bà có muốn ở lại dùng chút gì không…"
+    },
+    "30": {
+      "issue": "Xưng hô 'Anh' không phù hợp với Đầu Dê (vật vô tri/sinh vật kỳ lạ không có giới tính nam, thường xưng ngươi/tôi hoặc mày/tao tùy ngữ cảnh, nhưng ở đây dùng 'ngươi' hoặc giữ sắc thái trung tính hơn).",
+      "suggestion": "Ngươi tiếp tục cầm lái,"
+    },
+    "46": {
+      "issue": "Từ 'điểm tiêu' (tiêu cự thấu kính) dùng sai nghĩa trong ngữ cảnh '焦点' (tâm điểm/trọng tâm).",
+      "suggestion": "Được hội tụ về phòng thuyền trưởng, tập trung vào một “tâm điểm” nổi bật."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 26,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 5,
+  "flagged_count": 18,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'nghiêm谨' trong câu.",
+      "suggestion": "nghiêm cẩn"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Dịch sai từ '承让' (thuật ngữ võ hiệp nghĩa là 'nhường nhường', 'quá khen', 'tạ ơn nhường nhịn'). Dịch thành 'Xin lỗi' là sai nghĩa.",
+      "suggestion": "Nhường nhường."
+    },
+    "28": {
+      "issue": "Dịch sai tên công pháp '少林心法' thành 'Thái Sơn Tâm Pháp'.",
+      "suggestion": "Thiếu Lâm Tâm Pháp"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '满面' trong câu dịch.",
+      "suggestion": "cười rạng rỡ gật đầu"
+    },
+    "42": {
+      "issue": "Dùng từ '戒律僧' dịch thành 'Giới Luật Sư' nghe hơi hướng Phật giáo hiện đại/Nhật Bản, trong võ hiệp thường dùng 'Giới luật tăng'.",
+      "suggestion": "Sư huynh ta là Giới luật tăng của Giới Luật Viện đấy."
+    },
+    "43": {
+      "issue": "Dịch '找家长' thành 'tìm cha mẹ' chưa thoát ý (ý là gọi người lớn/bậc trưởng bối ra gỡ rối hoặc làm chỗ dựa, ở đây là tìm người trong viện ra mặt). Cười 'nửa miệng nửa không' lủng củng.",
+      "suggestion": "Ồ, biết gọi người chống lưng rồi sao? Mạnh Kỳ cười như không cười nói."
+    },
+    "45": {
+      "issue": "Lặp lại lỗi dịch '戒律僧' thành 'Giới Luật Sư'. '行得正做得直' dịch 'hành chính làm thẳng' là sai nghĩa (hành chính không liên quan gì, đây là hành sự đoan chính, ngẩng cao đầu).",
+      "suggestion": "Mạnh Kỳ có áp lực sinh tử và nguồn tài nguyên dồi dào từ Luân Hồi Thế Giới, nên chẳng mấy bận tâm đến Giới luật tăng, cười hề hề: “Sư huynh ta pháp hiệu Chân Vĩnh, ăn ngay nói thẳng. Nếu vi phạm giới luật, tự nguyện chịu phạt. Sư đệ, ngươi còn chưa đi, muốn tiếp tục luyện tập một chút sao?”"
+    },
+    "46": {
+      "issue": "Lặp lại lỗi dịch '戒律僧' thành 'Giới Luật Sư'.",
+      "suggestion": "Chân Lượng nghe xong, sợ đến mức lăn lộn chạy trốn. Hắn “chiếm cứ” Diễn Võ Đại Điện hơn một năm, chưa bao giờ thấy loại người nào không sợ Giới luật tăng chút nào!"
+    },
+    "52": {
+      "issue": "'武僧' dịch là 'Võ Sư' không chuẩn bằng 'Võ tăng' trong bối cảnh Thiếu Lâm Tự.",
+      "suggestion": "Chân Đức cùng các võ tăng từ đầu đã chờ đợi chuyện này, nhưng khi thực sự xảy ra, vẫn cảm thấy không thể tin nổi. Đầu óc của Chân Định bị chó cắn rồi sao? Lại dám liên tục thách thức Chân Diệu sư huynh!"
+    },
+    "56": {
+      "issue": "'扳著张脸' (mặt nặng mày nhẹ, sầm mặt lại) bị dịch nhầm thành 'bĩu môi'.",
+      "suggestion": "Chân Diệu sầm mặt lại, gật đầu, đưa thế, chờ Mạnh Kỳ ra tay."
+    },
+    "57": {
+      "issue": "'仅仅能少挨那么几拳' bị dịch thành 'vừa đủ đỡ được vài quyền' là ngược nghĩa (chỉ bớt ăn mấy đấm so với hôm trước, chứ không phải 'vừa đủ đỡ').",
+      "suggestion": "Lần đối luyện này rất giống hôm trước, tuy Mạnh Kỳ nắm vững La Hán Quyền hơn, nhưng khoảng cách với Chân Diệu vẫn rất lớn, chỉ có thể đỡ đòn bớt đi được vài cú đấm, dần dần, hắn lại rơi vào cảnh ngộ như hôm trước, bị Chân Diệu thong thả ép đến đường cùng."
+    },
+    "59": {
+      "issue": "Dùng 'Võ Sư' thay cho 'võ tăng'. 'sự bài xích tiềm thức' cấu trúc Hán Việt nặng nề.",
+      "suggestion": "Các võ tăng khác cũng phụ họa, đối với đồng môn có hành vi vượt khuôn phép, họ luôn có sự bài xích vô thức..."
+    },
+    "62": {
+      "issue": "Câu 'chiêu thức không bị老' dịch thoát ý nhưng '招式没有使老' chuẩn xác hơn là chiêu thức chưa dùng cũ/chưa già lực.",
+      "suggestion": "Chân Diệu còn lưu dư lực, chiêu thức chưa dùng hết sức, thuận thế lách người né tránh..."
+    },
+    "64": {
+      "issue": "Lỗi đánh máy từ Hán Việt '出发' (chủ xuất/vượt quá) bị dịch nhầm thành 'hướng và vị trí'",
+      "suggestion": "Không phải vì Mạnh Kỳ quá nhanh, mà là trong khoảnh khắc hạ thấp người rồi xoay mình, hướng đi và vị trí hắn chọn hoàn toàn vượt quá dự liệu của Chân Diệu..."
+    },
+    "76": {
+      "issue": "Đại từ xưng hô 'Đệ tử ta' không khớp ngữ cảnh ngang hàng (sư đệ nói chuyện với nhau)",
+      "suggestion": "Mạnh Kỳ hơi đắc ý, mặt dày nói: “Sư đệ ta đây có chút thiên phú luyện võ.”"
+    },
+    "83": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

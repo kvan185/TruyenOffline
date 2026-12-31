@@ -1,0 +1,25 @@
+{
+  "id": 825,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "26": {
+      "issue": "Dịch cụm '在不断传来的机械轰鸣和冰层破碎巨响中' thành 'trong tiếng gầm rú của máy móc và tiếng sấm sét của lớp băng vỡ vụn' làm lệch nghĩa gốc (巨响 là tiếng động lớn/tiếng vang lớn, không phải sấm sét).",
+      "suggestion": "trong tiếng gầm rú của máy móc và tiếng động lớn khi lớp băng vỡ vụn"
+    },
+    "29": {
+      "issue": "Lỗi xưng hô/tên riêng: 'Tarejin của ngọn lửa vĩnh cửu' (永燃薪火塔瑞金) ở đây là tước hiệu/danh hiệu hoặc cách gọi gộp, nhưng 塔瑞金 (Tarejin) đã được khóa cố định. Cần giữ nguyên trật tự tên để không nhầm lẫn nhân vật.",
+      "suggestion": "điểm tập trung mà 塔瑞金 (Tarejin) của ngọn lửa vĩnh cửu đã tiết lộ cho ông..."
+    },
+    "43": {
+      "issue": "Từ 'trôi dạt' chưa sát nghĩa với '航行' (hành trình/chạy tàu).",
+      "suggestion": "Tàu Mất Tích và Tàu Sao Sáng đang chạy trong một nền màu xám trắng đồng nhất."
+    },
+    "54": {
+      "issue": "Dịch sai từ '跃迁' (dịch chuyển lượng tử / nhảy cóc không gian) thành 'Cao tốc'.",
+      "suggestion": "“Dịch chuyển... kết thúc.”"
+    }
+  }
+}

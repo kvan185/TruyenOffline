@@ -1,0 +1,33 @@
+{
+  "id": 71,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ 'áo cà sa' chưa chuẩn xác với ngữ cảnh tu sĩ cấp thấp mặc áo xám.",
+      "suggestion": "Mạnh Kỳ đã thay lại áo tăng bào màu xám"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '委屈' trong bản dịch.",
+      "suggestion": "xin bốn vị thí chủ hãy chịu ủy khuất làm tùy tùng cho bần tăng."
+    },
+    "14": {
+      "issue": "Dịch sai từ '眉心祖窍' (mi tâm tổ khiếu) thành 'Tuyền Khảo giữa mày'.",
+      "suggestion": "ngưng luyện Mi Tâm Tổ Khiếu... công pháp tu luyện Mi Tâm Tổ Khiếu"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch (恨不得)",
+      "suggestion": "hận không thể"
+    },
+    "60": {
+      "issue": "Từ 'e ấp' dùng sai ngữ cảnh để miêu tả vóc dáng (thân hình 婀娜 - a nọ/uyển chuyển, uốn lượn). 'Y phục hành tẩu ban đêm' lậm cấu trúc Hán Việt, nên dịch là 'dạ hành y'.",
+      "suggestion": "Hắn kinh hãi nhìn bóng đen, phát hiện đó là một nữ tử thân hình uyển chuyển, khoác dạ hành y, đeo một chiếc mặt nạ thỏ trắng dễ thương."
+    }
+  }
+}

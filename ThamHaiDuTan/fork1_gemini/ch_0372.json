@@ -1,0 +1,53 @@
+{
+  "id": 372,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Dùng từ 'người' chưa tự nhiên khi xưng hô với chức vụ.",
+      "suggestion": "Thưa đại nhân, có nên quay thẳng về Đại Thánh Đường không?"
+    },
+    "15": {
+      "issue": "Dùng từ 'Người Thủ Vệ' thay vì giữ đúng xưng hô 'Thủ Môn Nhân' hoặc dịch thoát ý cho tự nhiên.",
+      "suggestion": "\"Thủ Môn Nhân, chúng ta quay về Đại Thánh Đường chứ?\""
+    },
+    "21": {
+      "issue": "Câu dịch hơi lủng củng, 'trông hỗn độn chưa rõ' lậm cấu trúc Hán ngữ và chưa mượt.",
+      "suggestion": "Bầu trời phủ đầy mây dày, ánh sáng u ám trôi dạt vô lực giữa các tầng mây, mập mờ không rõ, xa xa là biển nước mênh mông cùng làn sương mỏng lững lờ trên mặt nước."
+    },
+    "27": {
+      "issue": "Biểu đạt 'Điện báo' cụt lủn và Hán hóa.",
+      "suggestion": "Điện báo vô tuyến có nhận được tín hiệu từ thành bang hoặc cảng gần đó không?"
+    },
+    "30": {
+      "issue": "Câu dịch thừa thãi vế sau ('chúng ta liên tục nhận được cùng một tin nhắn này, lặp đi lặp lại') so với bản gốc.",
+      "suggestion": "“Thông báo chào mừng,” Đại phó chậm rãi lên tiếng, “‘Cảng mở cửa, chào mừng đến Frost’, cứ lặp đi lặp lại thông điệp này.”"
+    },
+    "33": {
+      "issue": "Dùng từ 'giỏi giang' cho thủy thủ đoàn chưa thật sự hợp ngữ cảnh lính biển từng trải.",
+      "suggestion": "“Đều là những tay cừ khôi — chúng ta không phải chưa từng trải qua những ‘chuyện quái dị’ trên Biển Vô Tận..."
+    },
+    "38": {
+      "issue": "Lối dùng 'một bên... một bên...' lậm cấu trúc dịch từ tiếng Trung (一边...一边...).",
+      "suggestion": "“Đúng, hướng đi,” Lawrence lại nhắm nghiền mắt rồi mở ra, vừa suy nghĩ xem mình rốt cuộc đã quên mất điều gì, vừa lẩm bẩm như nói với chính mình: “Cậu có thấy... chúng ta dường như đã quên mất điều gì không? Hướng đi hiện tại... có cần phải hiệu chuẩn lại không?”"
+    },
+    "39": {
+      "issue": "Dùng 'ngươi' không nhất quán với cách xưng hô 'anh - ngài' ở các câu trên.",
+      "suggestion": "“Cậu có thấy... chúng ta dường như đã quên mất điều gì không?"
+    },
+    "40": {
+      "issue": "Câu VI dịch cụm '观星室' thành 'phòng quan sát sao' ở lần đầu và 'Phòng quan sát sao' ở lần sau, nhưng cấu trúc câu lặp dấu phẩy lủng củng ('phòng quan sát sao,'), đại từ 'anh ta' chưa nhất quán với đoạn sau dùng 'ông'.",
+      "suggestion": "“Khoan đã, không đúng, không phải phòng đài thiên văn...”"
+    },
+    "46": {
+      "issue": "Đại từ 'ông' xuất hiện đột ngột trong khi các câu trước dùng 'anh ta' (Lawrence).",
+      "suggestion": "Sau một lát, anh ta cầm thiết bị rời khỏi phòng, ra boong tàu..."
+    },
+    "56": {
+      "issue": "Cụm 'nâng đầu lên' nghe Hán Việt và cứng nghĩa.",
+      "suggestion": "Đại phó từ từ ngẩng đầu lên, nhìn mặt biển mênh mông ngoài mạn tàu..."
+    }
+  }
+}

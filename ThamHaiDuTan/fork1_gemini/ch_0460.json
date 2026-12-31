@@ -1,0 +1,49 @@
+{
+  "id": 460,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "12": {
+      "issue": "Chuyển đổi đại từ xưng hô không nhất quán (từ 'cô' ở các đoạn trước sang 'bà' ở các đoạn sau, dù nhân vật Agatha là một nữ tư tế trẻ/trung niên)",
+      "suggestion": "Thống nhất dùng 'cô' cho Agatha ở các câu [16], [17], [18], [19]."
+    },
+    "16": {
+      "issue": "Đại từ 'Tôi' không khớp với ngôi xưng 'Ta' đã dùng xuyên suốt ở các đoạn trên.",
+      "suggestion": "\"Ta hiểu rồi. Chuẩn bị xe, ta sẽ xuất phát ngay lập tức.\""
+    },
+    "19": {
+      "issue": "Dịch '赝品怪物' thành 'quái vật giả mạo' nghe thô; '亵渎圣物' dịch là 'thánh vật khiếm nhã' chưa chính xác nghĩa báng bổ/mạo phạm.",
+      "suggestion": "Sửa thành 'quái vật ngụy tạo' và 'thánh vật báng bổ'."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi ('bà' ở câu trước, sang đây đổi thành 'quý bà' nhưng câu đối thoại lại xưng hô 'bà').",
+      "suggestion": "Thưa phu nhân"
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi (Agatha là nữ tu lớn tuổi, bản dịch dùng 'bà' ở câu trước nhưng sang câu này lại dùng 'Cô').",
+      "suggestion": "Bà gật đầu. Bà đã chắc chắn rằng..."
+    },
+    "33": {
+      "issue": "Đại từ nhảy ngôi.",
+      "suggestion": "Bước vào kho hàng, bà gặp..."
+    },
+    "40": {
+      "issue": "“你很惊讶，所有人都很惊讶”中阿加莎是女性（从后文“女士”及“她”看出），翻译用了“Bà”, nhưng Tirian xưng hô với Agatha ở các chương trước thường là ngang hàng hoặc tôn trọng, dùng \"bà\" có vẻ hơi già nếu Agatha chưa lớn tuổi, nhưng tạm chấp nhận được. Tuy nhiên, \"这座设施\" lặp lại hai lần \"cơ sở này\".",
+      "suggestion": "Bà ngạc nhiên, tất cả mọi người đều ngạc nhiên — nơi này không tồn tại trong bất kỳ hồ sơ chính thức nào..."
+    },
+    "44": {
+      "issue": "“寒霜保卫战”译为“Chiến tranh Bảo vệ Frost”, từ Frost đã được khóa trong từ điển nhưng \"Chiến tranh Bảo卫\" pha trộn Việt - Hán chưa mượt.",
+      "suggestion": "trong cuộc chiến bảo vệ thành bang Frost trước đó"
+    },
+    "49": {
+      "issue": "“状若椭球型巨蛋的庞大机器” -> \"cỗ máy khổng lồ hình quả trứng khổng lồ\" bị lặp từ \"khổng lồ\".",
+      "suggestion": "cỗ máy khổng lồ có hình dáng như một quả trứng bầu dục"
+    },
+    "52": {
+      "issue": "“女士”被误译为“thưa ngài”. Agatha là nữ.",
+      "suggestion": "“Là tàu lặn sâu, thưa phu nhân,” hoặc “thưa cô,” tùy độ tuổi."
+    }
+  }
+}

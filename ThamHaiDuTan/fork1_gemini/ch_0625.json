@@ -1,0 +1,17 @@
+{
+  "id": 625,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "11": {
+      "issue": "Tên nhân vật Lucrèce bị cụt, bản gốc là 露克蕾西娅 (Lucrezia / 露克蕾丝 / 露克蕾西娅). Trong các chương trước đã dịch là Lucretia hoặc Lucricia, không nên đổi thành Lucrèce.",
+      "suggestion": "Lucretia"
+    },
+    "15": {
+      "issue": "Cụm 'khung xương con tàu' dịch chưa sát nghĩa gốc '龙骨' (long cốt / xương sống / sống tàu) đã được nhắc đến xuyên suốt từ đầu.",
+      "suggestion": "xương sống con tàu"
+    }
+  }
+}

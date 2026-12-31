@@ -1,0 +1,17 @@
+{
+  "id": 503,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "36": {
+      "issue": "Còn sót dấu '**'; Lỗi định dạng markdown **đung đưa** bị lọt dấu hoa thị trong văn bản dịch.",
+      "suggestion": "Nina vui mừng, cô trèo lên một thùng gỗ lớn cạnh Duncan, ngồi lên đó đung đưa, đôi chân đung đưa qua lại trên mép thùng: “Tốt quá… có đồ ăn ngon, lại có cơ khí đỉnh cao nhất, tôi bắt đầu mong chờ rồi…”"
+    },
+    "48": {
+      "issue": "Đại từ nhảy ngôi và không khớp với ngữ cảnh ('anh không thấy anh ấy' trong khi Tirian là nam và người nói là Duncan, đối tượng được nhắc là Tirian đang nói chuyện với Nina).",
+      "suggestion": "“Tirian vẫn là một đại hải tặc khiến người ta nghe tên đã sợ mất mật — em không thấy hắn vẫn rất lịch sự khi ở trước mặt em sao?”"
+    }
+  }
+}

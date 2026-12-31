@@ -1,0 +1,25 @@
+{
+  "id": 220,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (幽邃) trong bản dịch",
+      "suggestion": "Shirley và A Cẩu, một ác quỷ U Sâu bị kiểm soát và một pháp sư triệu hồi cộng sinh với ác quỷ. Họ vừa có sức chiến đấu, vừa nắm giữ tri thức về lĩnh vực U Sâu, thậm chí một phần liên quan đến Á Không Gian."
+    },
+    "19": {
+      "issue": "Dùng từ 'u tối' chưa chuẩn xác cho tên gọi chủng loài/thế lực",
+      "suggestion": "con chó săn U Sâu liều mạng liếc nhìn Duncan..."
+    },
+    "33": {
+      "issue": "源自恒星的火焰 dịch thành 'ngọn lửa đến từ sao chổi' là sai nghĩa (恒星 là hằng tinh/ngôi sao, sao chổi là彗星).",
+      "suggestion": "đổi 'sao chổi' thành 'hằng tinh' hoặc 'ngôi sao'"
+    },
+    "43": {
+      "issue": "Từ '啵儿' mô phỏng tiếng hôn chụt (hoặc tiếng búng tay/tiếng kêu nhẹ), dịch là 'Bốp' tạo cảm giác như tiếng đánh nhau, không khớp ngữ cảnh rớt đầu.",
+      "suggestion": "Đổi 'Bốp' thành 'Chụt' hoặc 'Bóc'."
+    }
+  }
+}

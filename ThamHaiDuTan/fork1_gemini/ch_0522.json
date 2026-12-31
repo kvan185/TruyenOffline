@@ -1,0 +1,21 @@
+{
+  "id": 522,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "9": {
+      "issue": "Thiếu vế câu trong VI so với CN (Rabi nói thêm một câu ngắn)",
+      "suggestion": "\"Ngài còn cần chúng tôi làm gì nữa không?\" Búp bê thỏ Rabi nhảy nhót từ bên cạnh bước tới, ngẩng đầu lên, giọng nói nhỏ nhẹ: \"Rabi có thể cùng đi vào giấc mơ với chủ nhân!\""
+    },
+    "15": {
+      "issue": "Dịch chưa thoát ý, \"随手打了个响指\" là búng tay, không phải gõ",
+      "suggestion": "...đối diện Talan El, rồi tiện tay búng một cái."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

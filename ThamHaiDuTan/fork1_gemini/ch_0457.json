@@ -1,0 +1,53 @@
+{
+  "id": 457,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Dùng từ 'u uất' cho sắc thái của câu '幽幽地' trong ngữ cảnh này chưa chính xác (u uất mang nghĩa buồn rầu nặng nề, trong khi '幽幽地' ở đây diễn tả giọng điệu trầm tĩnh, vẩn vơ hoặc từ tốn).",
+      "suggestion": "lên tiếng với giọng trầm ngâm"
+    },
+    "8": {
+      "issue": "Dùng từ 'u uất' không phù hợp với ngữ cảnh Duncan trêu chọc.",
+      "suggestion": "Duncan thong thả nói"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Thứ tự từ 'quỷ幽邃' bị lẫn tiếng Trung/lộn xộn từ.",
+      "suggestion": "quỷ U Thúy"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch '血流成河'.",
+      "suggestion": "Moko e rằng các học giả của Moko sẽ đánh nhau đến chảy máu thành sông ở trung tâm thành bang"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tên riêng 'Đầu Dêu'.",
+      "suggestion": "Đầu Dê"
+    },
+    "40": {
+      "issue": "VI bị lặp lại nguyên câu trong ngoặc kép.",
+      "suggestion": "Hai hệ điều hành không tương thích, việc trao đổi dữ liệu sẽ gây lỗi chết người."
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' (ở các câu trước) sang 'hắn' không đồng nhất.",
+      "suggestion": "Anh tuyệt đối không ngờ rằng điều đầu tiên cô gái này nghĩ đến lại là chuyện này!"
+    },
+    "50": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Nhưng lần này anh chưa kịp lên tiếng, Morris bên cạnh đã phản ứng trước: \"Chuyện này không đơn giản như vậy đâu.\""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 810,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi dịch sai hướng nhìn: 始终没有落在后者身上 - 始终没有落在后者身上 dịch thành 'luôn hướng về phía sau cô' là sai nghĩa với gốc (vẫn luôn không đặt lên người phía sau / không nhìn người đối diện).",
+      "suggestion": "nhưng ánh mắt vẫn luôn không đặt lên người kia — đôi mắt hơi trũng đó dường như đang nhìn vào một nơi xa xôi hơn."
+    },
+    "21": {
+      "issue": "Lọt từ tiếng Anh 'writhing' vào giữa câu tiếng Việt.",
+      "suggestion": "Cát vàng quanh người gợn sóng, oằn oại quằn quại, như thể có thứ gì đó bị đánh thức..."
+    },
+    "35": {
+      "issue": "Tên riêng 'Withelam' không khớp với chuẩn đã khóa trong từ điển ('维瑟兰' = Witherlan).",
+      "suggestion": "\"Ngươi nghe tin chưa? Mười ba hòn đảo của Witherlan đã biến mất... Tin tức từ phương Bắc vài ngày trước... Con tàu đáng sợ kia đã mở ra một vết nứt dẫn đến Á Không Gian...\""
+    },
+    "37": {
+      "issue": "Tên riêng 'Abnormal' không khớp với chuẩn đã khóa trong từ điển ('提瑞安·艾布诺马尔' = Tirian Abnomer hoặc giữ nguyên theo Pinyin/Quy ước bản dịch, ở đây tra từ điển thấy khóa '提瑞安'=Tirian, họ Abnomer. Riêng họ của Tirian trong từ điển là gì? Đề bài ghi '提瑞安=Tirian', không bắt lỗi Tirian nhưng 'Abnormal' là dịch nghĩa tiếng Anh từ '艾布诺马尔' - sai quy tắc âm Hán Việt).",
+      "suggestion": "Khuôn mặt của Tirian Abnomer xuất hiện trên tờ truyền đơn."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tiếng Việt: 'Thành邦 Cổ'",
+      "suggestion": "Thành bang cổ"
+    }
+  }
+}

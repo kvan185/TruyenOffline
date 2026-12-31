@@ -1,0 +1,69 @@
+{
+  "id": 146,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 4,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'không bận/không chứa kỵ mã' hoặc 'không biết cưỡi ngựa' bị dịch lủng củng thành 'dắt người không biết', nhưng từ Hán '不含骑马的' nghĩa là những người không biết cưỡi ngựa.",
+      "suggestion": "Người biết cưỡi ngựa đèo theo người không biết"
+    },
+    "3": {
+      "issue": "Từ '回山' nghĩa là về lại sơn trại/núi, nhưng bản dịch dùng 'về sơn trang' là thừa chữ trang.",
+      "suggestion": "nghe tin sẽ quay về núi"
+    },
+    "9": {
+      "issue": "Thiếu sót dấu ngoặc kép và chữ '心' (nghĩ về) bị bỏ sót, câu văn bị cụt.",
+      "suggestion": "“Nhìn hắn dựng lầu son… nhìn hắn lầu sụp đổ…” Nghĩ đến thế sự vô thường..."
+    },
+    "13": {
+      "issue": "Lỗi chính tả '目光一直', chữ 直 ở đây ý chỉ ngây người/trân trân nhìn, dịch là 'ánh mắt sáng lên' là sai nghĩa.",
+      "suggestion": "bỗng ngẩn người ra"
+    },
+    "20": {
+      "issue": "Thiếu chủ ngữ ở vế đầu do dịch sót chữ '我们' (chúng ta/chúng tôi).",
+      "suggestion": "“Sư phụ, chúng ta quả thực bị mắc kẹt trong Thiên Hải Nguyên một ngày..."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Dịch sót/để sót chữ Hán '方丈' thành 'phương丈', và dịch sai '不无关系' (không phải là không liên quan / có liên quan) thành 'không hề liên quan gì'.",
+      "suggestion": "“Một ngày trong Thiên Hải Nguyên, bên ngoài đã gần một tháng, thảo nào.” Huyền Bi trầm ngâm nói, “Lan Kha Tự từ xưa đến nay luôn đầy bí ẩn, dù là vi sư cũng không rõ ngọn nguồn của họ. Các ngươi có thể gặp được Hồng Năng, cũng coi như có duyên. Ban đầu, phương trượng có thể chứng đắc Pháp Thân, ít nhiều cũng có liên quan đến việc vào Lan Kha Tự quan sát kinh điển.”"
+    },
+    "26": {
+      "issue": "Dùng từ 'Hậu bối' chưa chuẩn sắc thái tiểu thuyết võ hiệp bằng 'Vãn bối', 'đã từng bái kiến' sai nghĩa vì nhân vật đang bái kiến ngay lúc này (đã từng = quá khứ).",
+      "suggestion": "“Vãn bối bái kiến thần tăng.” Đối mặt với Huyền Bi ở đỉnh Ngoại Cảnh, Cố Trường Thanh hơi có chút kích động..."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Dịch '方丈' thành 'phương丈', và dịch '一网打尽' (một lưới bắt sạch / quét sạch) thành 'tóm gọn'.",
+      "suggestion": "...nếu không phải nằm ở Tây Vực, bần tăng đã muốn thỉnh cầu phương trượng, quét sạch Khóc Lão Nhân, trấn áp ở hậu sơn.”"
+    },
+    "29": {
+      "issue": "Lỗi chính tả 'bí hiển nhiên không nhỏ' (thiếu chữ 'mật'), 'Cửu Hào' nên là 'Cửu Khiếu' (九窍).",
+      "suggestion": "...nhưng đồ nhi của hắn có thể liên tiếp giết hai cao thủ Cửu Khiếu, lần cuối còn gọi được thiên lôi, bí mật hiển nhiên không nhỏ, có thể giết lên Tà Lĩnh cũng là điều hợp lý."
+    },
+    "31": {
+      "issue": "Lỗi đánh máy thừa chữ '六' trước tên Huyền Bi.",
+      "suggestion": "“Nói đi.” Huyền Bi biết có thể là bí mật..."
+    },
+    "33": {
+      "issue": "Nhầm lẫn tên nhân vật '玄怒' (Huyền Nộ) bị dịch nhầm thành Huyền Bi ở câu trước, và câu thoại bị lỗi dấu câu (! thay vì ,).",
+      "suggestion": "“Sư phụ biết rồi.” Huyền Bi không hề ngạc nhiên, không có kỳ ngộ mới là quỷ! Hắn ôn hòa bổ sung: “Nếu không liên quan đến yêu ma quỷ quái..."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Sót từ tiếng Trung '坦然道' bị bỏ lỏng nguyên văn.",
+      "suggestion": "Điều này không liên quan đến bí mật của Lục Đạo Luân Hồi Chi Chủ, Mạnh Kỳ thản nhiên nói: “Đệ tử đã gặp Cố Tiểu Tang của La Giáo..."
+    },
+    "47": {
+      "issue": "Thiếu động từ 'luyện hóa' hoặc 'rèn luyện' ở vế 'luyện nhục thân'.",
+      "suggestion": "nó đã rèn luyện nhục thân của đệ tử"
+    },
+    "50": {
+      "issue": "Cụm từ 'độc ám khí' nghe hơi cứng và thiếu mượt.",
+      "suggestion": "lợi dụng ám khí độc dược mà Cố Tiểu Tang để lại trước đó"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '既然' trong câu thoại của Huyền Bi.",
+      "suggestion": "Ừm, từ khi ngươi đã khai thông tứ khiếu"
+    }
+  }
+}

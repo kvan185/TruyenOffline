@@ -1,0 +1,29 @@
+{
+  "id": 440,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi ngữ pháp: 'Lý lẽ mà phòng thủ của thành bang sẽ đạt mức thấp nhất' diễn đạt bị lủng củng, sai nghĩa so với nguyên tác '按理说' (theo lý mà nói).",
+      "suggestion": "Theo lý mà nói thì phòng thủ của thành bang sẽ chạm mức thấp nhất vào đêm nay."
+    },
+    "26": {
+      "issue": "Lọt tiếng Anh 'Frost' chưa dịch thành 'Hải quân Cương Sương / Hải quân寒霜' (hoặc theo quy ước thống nhất, ở đây dịch là 'Hải quân Frost' nhưng câu 31 dịch là 'quân nhân Frost', tuy nhiên tên gọi chính thức của nước này thường là Cương Sương hoặc giữ nguyên Frost, nhưng vế sau 'hư hại nặng' bị dịch thành 'bị thương nặng' cho tàu thuyền)",
+      "suggestion": "Hải quân Cương Sương... có rất nhiều tàu bị hư hại nặng cần sửa chữa gấp"
+    },
+    "30": {
+      "issue": "Tên công ty '海雾风险投资公司' bị dịch sai âm Hán Việt ('Hải Vựng' thay vì 'Hải Vụ')",
+      "suggestion": "[Công ty TNHH Đầu tư Rủi ro Hải Vụ đóng tại Frost]"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Anh '冲动' chưa dịch",
+      "suggestion": "Ngay cả những quân nhân Frost đã từng trải qua bao phong ba bão táp cũng chưa từng chứng kiến cảnh tượng này — bất kỳ ai đi ngang qua bến cảng lúc này cũng sẽ phải dán mắt vào những dòng chữ thô ráp kia hồi lâu, và phải kìm nén cơn bốc đồng muốn tát mình mấy cái cho tỉnh táo."
+    },
+    "60": {
+      "issue": "Cụm 'qua chiến tuyến' dịch sai nghĩa từ 火线晋升 (tấn phong/thăng cấp ngay trên chiến tuyến/mặt trận).",
+      "suggestion": "……Thăng chức ngay tại chiến tuyến ư… Cũng được, đằng nào cũng phải có người thay thế."
+    }
+  }
+}

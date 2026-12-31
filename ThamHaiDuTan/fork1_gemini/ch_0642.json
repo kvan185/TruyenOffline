@@ -1,0 +1,37 @@
+{
+  "id": 642,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "0": {
+      "issue": "Tên chương dịch sai tên riêng 落日 (Lạc Nhật)",
+      "suggestion": "Chương 642: Bắn hạ Lạc Nhật"
+    },
+    "24": {
+      "issue": "Từ 'vật dẫn xuất' dùng chưa tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Rốt cuộc cũng chỉ là sản phẩm phái sinh của Cổ Thần, cũng chẳng mạnh đến thế."
+    },
+    "33": {
+      "issue": "Dùng từ 'vương nhật' ở đây không chính xác bằng 'nhật quan' đã dùng ở câu 22, vì CN đều dùng 词 '日冕'.",
+      "suggestion": "sửa chữa, tái tạo lớp “nhật quan” trên bề mặt của nó."
+    },
+    "34": {
+      "issue": "Từ 'khiếm nhã' dịch cho chữ '亵渎' (báng bổ, thần thánh hóa) là sai nghĩa nghiêm trọng.",
+      "suggestion": "nàng không hề kỳ vọng có thể nhận được toàn bộ câu trả lời từ miệng thứ vật phẩm báng bổ ấy"
+    },
+    "37": {
+      "issue": "Còn sót từ Hán Việt 'nguyên lai' trong câu.",
+      "suggestion": "“Vậy ra… hóa ra Thuyền Trưởng là một dạng tồn tại khác…”"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '蠕动' chưa được dịch.",
+      "suggestion": "bề mặt của nó phồng rộp, uốn éo và co giật, bắt đầu phát ra một tiếng rung trầm thấp"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc 'cuộn挟'",
+      "suggestion": "cuộn xiết"
+    }
+  }
+}

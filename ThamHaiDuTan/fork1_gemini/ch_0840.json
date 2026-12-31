@@ -1,0 +1,37 @@
+{
+  "id": 840,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "8": {
+      "issue": "Từ 'thăng ăng' là lỗi gõ hoặc dịch sai từ '熵化' (entropy hóa / sự tăng entropy).",
+      "suggestion": "Sự gia tăng entropy"
+    },
+    "22": {
+      "issue": "Cụm từ 'không thể chịu nổi' làm lệch sắc thái hài hước nhẹ nhàng của bản gốc (邪门得不轻: quái gở ra trò / khá là quái gở).",
+      "suggestion": "vậy thì phải gọi là quái gở ra trò."
+    },
+    "28": {
+      "issue": "Tiếng 'bốp' lặp lại và không khớp với âm thanh vật cứng (vỏ sọ rỗng) va chạm. Bản gốc là 咚 (đông / đục).",
+      "suggestion": "phát ra tiếng “đông” một cái"
+    },
+    "36": {
+      "issue": "Từ 'rộng rãi' không phù hợp trong ngữ cảnh 'tâm lý rộng rãi' tiếng Việt khi dịch ý '心真宽' (vô tư / đầu óc thoáng / tâm lớn).",
+      "suggestion": "...cô thoáng tính thật đấy."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '饶' trong câu.",
+      "suggestion": "Lenora dường như chẳng hề để tâm, cô chỉ đầy hứng thú nhìn cảnh tượng trước mắt..."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '赴约' trong câu.",
+      "suggestion": "...còn một cuộc hẹn… cũng nên đến hẹn thôi."
+    },
+    "48": {
+      "issue": "Dịch cụm từ 'Đi hẹn' chưa tự nhiên trong ngữ cảnh.",
+      "suggestion": "“Đi gặp người ta à? Tiếp theo chúng ta còn đi đâu nữa?”"
+    }
+  }
+}

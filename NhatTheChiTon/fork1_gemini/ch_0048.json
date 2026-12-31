@@ -1,0 +1,61 @@
+{
+  "id": 48,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "7": {
+      "issue": "Tên nhân vật '齐师兄' (Tề sư huynh) bị dịch nhầm thành 'Thiêm'.",
+      "suggestion": "Tề sư huynh"
+    },
+    "10": {
+      "issue": "Cụm từ 'dạt dờ giang hồ' nghe không hợp ngữ cảnh võ hiệp, 'phàm tạp nhảy nhót' dịch chưa chuẩn '浮躁跳脱' (nóng nảy, hiếu động/tăng động).",
+      "suggestion": "hành tẩu giang hồ, nóng nảy hiếu động"
+    },
+    "11": {
+      "issue": "Cụm 'sự phàm tạp bay bổng' dịch '浮躁飞扬' chưa tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "sự nóng nảy, kiêu ngạo"
+    },
+    "13": {
+      "issue": "Tên nhân vật '齐师兄' bị dịch nhầm thành 'Thiêm'.",
+      "suggestion": "Tề sư huynh"
+    },
+    "16": {
+      "issue": "Còn sót dấu '**'; Ký tự '**' lọt vào bản dịch (nguyên tác có thể là 饥渴 - khát khao/thèm thuồng).",
+      "suggestion": "đã thèm thuồng khó chịu!"
+    },
+    "26": {
+      "issue": "Lỗi dịch nghĩa câu ‘几十年来如一日’",
+      "suggestion": "Đổi thành: ‘chuẩn bị tinh thần cho việc kiên trì suốt mấy chục năm như một’ thay vì ‘tu luyện như một ngày qua đi hàng chục năm’"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Dịch từ ‘不耐’ thành ‘bất nhẫn’ là không chính xác trong văn cảnh này",
+      "suggestion": "Đổi thành: ‘không hề tỏ ra mất kiên nhẫn’"
+    },
+    "40": {
+      "issue": "Dùng từ 'tại sư' chưa tự nhiên trong văn phong tiếng Việt (lậm convert).",
+      "suggestion": "Nếu bổ sung đầy đủ, vi sư nghi ngờ..."
+    },
+    "45": {
+      "issue": "Cụm từ 'cận cảnh Ngoại Cảnh đỉnh phong' nghe gượng và sai nghĩa chữ '接近' (tiệm cận/gần đạt đến).",
+      "suggestion": "...không giấu được sư phụ đã gần đạt đỉnh phong Ngoại Cảnh..."
+    },
+    "49": {
+      "issue": "Dùng 'tại sư' tương tự câu 40.",
+      "suggestion": "...có thể đến hỏi vi sư. Vi sư tuy không giỏi về mặt này..."
+    },
+    "50": {
+      "issue": "Cụm từ 'cận cảnh giới thông một lý trăm lý sáng' lủng củng và dùng từ chưa chuẩn.",
+      "suggestion": "...ngoài những cao nhân Pháp Thân gần đạt đến cảnh giới thông một lý thấu trăm lý..."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Cấu trúc 'nén lại冲动 muốn truy vấn' bị sót chữ Hán.",
+      "suggestion": "Mạnh Kỳ nén lại thôi thúc muốn truy vấn..."
+    },
+    "59": {
+      "issue": "Dùng 'tại sư' tương tự câu 40 và 49.",
+      "suggestion": "...ngày mai vi sư sẽ dẫn ngươi đến một nơi đặc biệt..."
+    }
+  }
+}

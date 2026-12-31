@@ -1,0 +1,53 @@
+{
+  "id": 41,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Nghĩa của cụm từ '外景级刀法的真意传承' bị lật ngược. Ở đây là sự thừa kế chân ý của một môn đao pháp cấp Ngoại Cảnh, chứ không phải một môn đao pháp cấp ngoại cảnh của... cái gì đó.",
+      "suggestion": "Được thừa kế chân ý của một môn đao pháp cấp Ngoại Cảnh"
+    },
+    "17": {
+      "issue": "Từ '同认' bị dịch thành 'đồng tình' là sai nghĩa trong ngữ cảnh này, phải là sự đồng tình/tán đồng về mặt tư tưởng/quan điểm (认同).",
+      "suggestion": "rõ ràng lại thêm vài phần công nhận/tán đồng đối với Mạnh Kỳ."
+    },
+    "21": {
+      "issue": "Cách xưng hô 'Sư huynh Tề' lậm cấu trúc từ tiếng Trung, không tự nhiên trong văn phong kiếm hiệp tiếng Việt.",
+      "suggestion": "“Tề sư huynh, sau khi bị thương, huynh quả thật trở nên lải nhải hơn.”"
+    },
+    "25": {
+      "issue": "Dùng từ 'tàn tích' chưa chuẩn xác cho '残痕' (vết tích còn lại / tàn tích để lại của ngoại cảnh), gây hiểu lầm thành di tích đổ nát.",
+      "suggestion": "Dọc theo những vết tích mà Mạnh Kỳ và những người khác không kịp xóa sạch, Đa Nhĩ Xá chậm rãi bước tới, rất nhanh đã đến gần tảng đá khổng lồ màu đỏ."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '竟' trong câu.",
+      "suggestion": "Lúc ấy sấm chớp rền vang, gió nổi mây cuộn, bản thân hắn cùng Mạnh Kỳ đều hoảng loạn tìm chỗ ẩn nấp, trước đây lại chẳng có kinh nghiệm tương tự, nhất thời lại quên mất việc xóa sạch dấu vết."
+    },
+    "44": {
+      "issue": "Dùng từ 'một tay... một tay' không khớp với hành động thực tế là lao tới vặn cơ quan rồi quan sát.",
+      "suggestion": "Nhân lúc lối vào chưa mở hẳn, Mạnh Kỳ lao tới, cố vặn cơ quan bên trong để đóng lại lối vào, dựa thế tự thủ, đồng thời quan sát kỹ lưỡng Đa Nhĩ Xá, suy tính nếu không ngăn được hắn thì phải ứng phó thế nào."
+    },
+    "60": {
+      "issue": "Tiếng kêu 'Kẽc' không tự nhiên và sai chính tả âm thanh gốc '喀嚓' (cót két / rắc). Từ 'trầm trọng' lậm cấu trúc Hán (trầm trọng dùng cho tình thế/tâm trạng, âm thanh phải là 'trầm đục').",
+      "suggestion": "Rắc, thân cổ thụ khổng lồ bị chặt đứt làm đôi, ngả về phía sau, phát ra tiếng động trầm đục."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "73": {
+      "issue": "Câu dịch 'Năng lực của ngươi ư?' làm sai lệch ý khinh thường trực diện của '凭你？' (Dựa vào ngươi mà cũng đòi... / Ngươi thì tính là gì?).",
+      "suggestion": "“Dựa vào ngươi?” Đa Nhĩ Xát hừ lạnh một tiếng, tấn công càng thêm hung mãnh."
+    },
+    "74": {
+      "issue": "Cụm 'hai ta cũng chưa chắc' dịch sai '两个我都未必是你对手' (hai người như ta cũng chưa chắc là đối thủ của ngươi).",
+      "suggestion": "“Nếu ngươi còn nguyên vẹn, thì hai người như ta cũng chưa chắc là đối thủ của ngươi. Nhưng bây giờ thì, mắt trái mù lòa, đầu óc bị kiếm khí xâm nhiễu, lại chịu thêm Đại Lực Kim Cương Chưởng và Niệm Hoa Chỉ liều mạng của hòa thượng Tâm Tịch, ngươi còn lại bao nhiêu thực lực? Ba phần, hai phần, hay một phần?” Cố Tiểu Tang cười nhẹ, bay ngược lên từ mặt đất, né tránh một đòn chí mạng của Đa Nhĩ Xát."
+    },
+    "77": {
+      "issue": "'Anh hùng hào kiệt' chưa lột tả hết chất bá khí, tàn độc của '枭雄' (kiêu hùng).",
+      "suggestion": "Quả không hổ là kiêu hùng của man tộc!"
+    }
+  }
+}

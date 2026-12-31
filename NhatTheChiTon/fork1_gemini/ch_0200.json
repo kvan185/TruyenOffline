@@ -1,0 +1,81 @@
+{
+  "id": 200,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 4,
+  "flagged_count": 18,
+  "flagged": {
+    "6": {
+      "issue": "Đại từ nhân xưng lẫn lộn, đoạn này 'khiến hắn đứt đường võ đạo' và 'nếu lần luân hồi tới... hắn đã định tìm' đang lẫn giữa Tề Chính Ngôn và đệ đệ của hắn.",
+      "suggestion": "khiến đệ ấy đứt đường võ đạo. Nếu lần luân hồi tới không phải là nhiệm vụ tử vong, hắn đã định tìm xem có dược liệu nào chữa lành được thương thế của đệ ấy chưa."
+    },
+    "12": {
+      "issue": "Dịch nhầm từ '表哥' (biểu ca) thành 'Bác'.",
+      "suggestion": "Biểu ca, ngươi không có ý thức của đệ tử đại phái chút nào cả."
+    },
+    "15": {
+      "issue": "Dấu chấm bị đặt nhầm thành dấu phẩy trước cụm từ 'Nhưng ngược lại'.",
+      "suggestion": "...đệ đệ ngươi không phải đệ tử Hoán Hoa Kiếm Phái. Nhưng ngược lại, họ có dám đến tận nơi ra tay..."
+    },
+    "22": {
+      "issue": "Dùng từ 'Bác' xưng hô giữa Mạnh Kỳ và Tề Chính Ngôn không phù hợp vì hai người là đồng môn, trong bản gốc Mạnh Kỳ giả làm biểu đệ (em họ).",
+      "suggestion": "Biểu đệ"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Sót chữ Hán '区区' trong câu.",
+      "suggestion": "Vài chén Quế Hoa Nương cỏn con"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt cụm tiếng Trung '到时候' ở đầu câu.",
+      "suggestion": "Đến lúc đó"
+    },
+    "40": {
+      "issue": "Dịch nhầm quan hệ họ hàng: 表弟 (biểu đệ - em họ) bị dịch thành 'biểu ca' (anh họ).",
+      "suggestion": "em họ"
+    },
+    "48": {
+      "issue": "Dịch nhầm quan hệ họ hàng: 表弟 (biểu đệ - em họ) bị dịch thành 'biểu ca' (anh họ).",
+      "suggestion": "em họ"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Dịch nhầm quan hệ họ hàng: 表弟 (biểu đệ - em họ) bị dịch thành 'biểu ca' (anh họ).",
+      "suggestion": "em họ"
+    },
+    "51": {
+      "issue": "Dịch nhầm quan hệ họ hàng: 表弟 (biểu đệ - em họ) bị dịch thành 'biểu ca' (anh họ).",
+      "suggestion": "em họ"
+    },
+    "52": {
+      "issue": "Dịch nhầm quan hệ họ hàng: 表弟 (biểu đệ - em họ) bị dịch thành 'biểu ca' (anh họ).",
+      "suggestion": "em họ"
+    },
+    "54": {
+      "issue": "Lỗi dịch máy thô: '捕头亲至' (bổ đầu đích thân tới) bị dịch thành 'bắt đầu đích thân đến'.; Dịch nhầm quan hệ họ hàng: 表弟 (biểu đệ - em họ) bị dịch thành 'biểu ca' (anh họ).",
+      "suggestion": "em họ"
+    },
+    "61": {
+      "issue": "Cụm 'một địa chủ sự' cấu trúc Hán việt lủng củng, 'địa chủ sự' là chức vụ địa phương của Lục Phiến Môn/Hoán Hoa Kiếm Phái.",
+      "suggestion": "Khí thế của hắn bức người, Diệp Tam công tử cùng cao thủ bên cạnh liên tục lùi lại mấy bước, lúc này mới nhớ ra thân phận đối phương, một vị chủ sự tại đây của Hoán Hoa Kiếm Phái!"
+    },
+    "63": {
+      "issue": "Dịch '居于叶府深处' thành 'ẩn cư sâu trong Diệp phủ' chưa chính xác nghĩa gốc (cư ngụ/ở sâu trong Diệp phủ, vì Lý Tụy là người bị sát hại chứ không phải đi ẩn cư).",
+      "suggestion": "Diệp Tam công tử vốn định đáp lời, nhưng khi nhìn thấy nụ cười không chút ý cười trên môi Mạnh Kỳ, trong lòng chợt lạnh toát, nhớ đến Lý Tụy vốn ở sâu trong Diệp phủ mà lại bị sát hại thảm khốc, hắn khó khăn nuốt khan một ngụm nước bọt, hừ lạnh một tiếng, quay đầu bỏ đi, bước chân cực nhanh, tựa hồ muốn thoát khỏi con ác quỷ nào đang bám theo."
+    },
+    "64": {
+      "issue": "Xưng hô 'Đệ đệ' nghe lặp và chưa tự nhiên bằng 'Biểu đệ' hoặc giữ nguyên 'Biểu đệ'. Tề Chính Ngôn gọi Mạnh Kỳ là biểu đệ.",
+      "suggestion": "“Biểu đệ, ta thì không sợ, nhưng sau này đệ ra ngoài phải cẩn thận Diệp gia trả thù, bọn họ dẫu sao cũng có trấn tộc bảo binh.” Tề Chính Ngôn dặn dò một câu, sợ Mạnh Kỳ quá mức tự phụ."
+    },
+    "68": {
+      "issue": "Từ 'vệ hộ' dùng không tự thuận bằng 'hộ vệ' hoặc 'thị vệ'.",
+      "suggestion": "Vạn gia công tử ra ngoài kinh thương, tự nhiên có mang theo hộ vệ, chỉ là lúc đó hắn thấy có cao thủ Đường Nhị công tử ở bên, không cần bảo vệ, lại thấy không tiện bàn việc nên mới không gọi bọn họ. Sau khi hắn bị sát hại, hộ vệ mới chạy đến thu liễm thi thể."
+    }
+  }
+}

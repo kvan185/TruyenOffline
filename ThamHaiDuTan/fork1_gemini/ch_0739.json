@@ -1,0 +1,53 @@
+{
+  "id": 739,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 4,
+  "flagged_count": 11,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi thiếu từ: 'quê hương của anh đã tro tàn', tiếng Trung là 灰飞烟灭 (hóa thành tro bụi và mây khói).",
+      "suggestion": "quê hương của anh đã hóa thành tro bụi"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: 'tiêu亡', chữ tiêu bị lẫn tiếng Trung.",
+      "suggestion": "Sau khi thế giới diệt vong"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '执着' chưa được dịch nghĩa.",
+      "suggestion": "lại thể hiện rõ sự kiên nhẫn và chấp nhất của người gõ cửa"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '蠕动' chưa được dịch nghĩa.",
+      "suggestion": "chỉ có màn sương đen không ngừng xoáy, phình xẹp và bò trườn, vẫn như thường lệ."
+    },
+    "19": {
+      "issue": "Dùng từ 'ầm ầm' cho tiếng gõ cửa đơn lẻ (cốc cốc cốc) là chưa phù hợp với ngữ cảnh.",
+      "suggestion": "Là tiếng gõ cửa cốc cốc cốc — tiếng gõ lại vang lên bên tai anh."
+    },
+    "21": {
+      "issue": "Từ 'thọc' mang sắc thái thô, chưa tự nhiên trong văn phong tiểu thuyết.",
+      "suggestion": "Anh lại đưa tay thọc vào màn sương dày đặc -> Anh lại đưa tay vào màn sương dày đặc"
+    },
+    "24": {
+      "issue": "Dùng từ 'lều' không phù hợp với không gian 'căn phòng/nhà nhỏ' của bản gốc 小屋.",
+      "suggestion": "mở ra căn “lều” này -> mở ra căn “nhà nhỏ” này"
+    },
+    "31": {
+      "issue": "Dùng 'túi đồ lộn xộn' chưa chính xác với nghĩa 'đồ lặt vặt' ở câu 26-29.",
+      "suggestion": "sau khi túi đồ lộn xộn xuyên qua -> sau khi túi đồ xuyên qua"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '总觉得' chưa được dịch.",
+      "suggestion": "Thay 'Tôi总觉得 chuyện này' thành 'Ta luôn cảm thấy chuyện này'."
+    },
+    "61": {
+      "issue": "Dịch sai nghĩa gốc '时间的尽头' (tận cùng của thời gian) thành 'Cận Cảnh Thời Gian'.",
+      "suggestion": "tận cùng của thời gian"
+    },
+    "62": {
+      "issue": "Dịch sai nghĩa '时间的尽头' thành 'Cận Cảnh Thời Gian' theo câu 61.",
+      "suggestion": "tận cùng của thời gian"
+    }
+  }
+}

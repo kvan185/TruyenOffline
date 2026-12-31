@@ -1,0 +1,29 @@
+{
+  "id": 242,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "35": {
+      "issue": "Lỗi lặp từ và dịch cứng cụm từ",
+      "suggestion": "Đoạn 'cũ nát, mục nát' bị lặp, cụm 'chất đống' dịch từ 堆积物 chưa mượt, có thể sửa thành: 'Con Tàu Mất Tích cũ nát vẫn đang trôi dạt trong bóng tối hỗn mang tựa như không gian vũ trụ... chỉ là một đống hỗn độn đã mất đi màu sắc và hình dạng'"
+    },
+    "51": {
+      "issue": "Dịch sai tên '失乡者之门' thành 'cửa Người Mất Tích' (phải là Cánh cửa Người Bị Lưu Đày giống câu 44).",
+      "suggestion": "trên 'Tàu Mất Tích cũ nát', sau khi đẩy cửa Cánh cửa Người Bị Lưu Đày, anh không thể quay về căn hộ độc thân quen thuộc"
+    },
+    "68": {
+      "issue": "Còn sót dấu '**'; Bản dịch tiếng Việt bị khuyết từ (漾浮现 -> bồng bềnh/hiện lên) và lỗi định dạng dấu sao (**lên).",
+      "suggestion": "Chữ viết bồng bềnh hiện lên theo từng bước chân của anh:"
+    },
+    "75": {
+      "issue": "CN dùng từ '他' (tha/anh ấy), VI dịch thành 'Hắn' là lệch sắc thái thân chủ/trung tính sang miệt thị.",
+      "suggestion": "［Anh ấy tên là gì?"
+    }
+  }
+}

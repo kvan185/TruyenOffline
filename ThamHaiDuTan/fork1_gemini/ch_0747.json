@@ -1,0 +1,33 @@
+{
+  "id": 747,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "16": {
+      "issue": "Lỗi đánh máy hiển thị ký tự lạ 'trống rỗng — ngoại trừ thỉnh thoảng có thể thấy bóng dáng những Người Thủ Vệ tuần tra qua ngã tư, trên đường phố đã không th...' bị lỗi font ở chữ 'không****'",
+      "suggestion": "trống rỗng"
+    },
+    "36": {
+      "issue": "Đại từ nhảy ngôi (\"Anh nói đúng\") trong khi Lawrence đang đối thoại với Martha (nữ).",
+      "suggestion": "\"Cô nói đúng, Martha,\""
+    },
+    "40": {
+      "issue": "Lỗi dịch cụm '入夜之后的返航船只留出了二十四小时的窗口时间' (dành ra khung thời gian 24 giờ cho các tàu quay về sau khi trời tối - sai nghĩa gốc là tàu quay về sau khi màn đêm buông xuống).",
+      "suggestion": "Duncan đứng trên boong mũi tàu, nghe Morris thuật lại tình hình từ Cảng Gió Nhẹ, khẽ gật đầu: “Lawrence hiện đang ở thành bang Phaerun. Anh ấy nói bên đó đã chừa ra một khoảng thời gian cửa sổ là hai mươi tư giờ cho các tàu thuyền quay về sau khi trời tối, và sau khi khoảng thời gian ấy kết thúc, những người quay về vẫn phải dừng lại ở bến tạm gần thành bang để chịu kiểm tra cùng cách ly.”"
+    },
+    "41": {
+      "issue": "Thiếu từ dịch của '应对方案' trong vế đầu và dịch '第一次夜幕' thành 'màn đêm đầu tiên' chưa mượt bằng 'đêm đầu tiên'.",
+      "suggestion": "“Mỗi thành bang đều đang căn cứ vào tình hình và kinh nghiệm của bản thân để xây dựng các phương án ứng phó khác nhau, nhưng không ai biết phương án nào là hiệu quả nhất,” Fanna đứng bên cạnh nói, “Nhưng dù thế nào đi nữa, vấn đề mọi người vượt qua đêm đầu tiên hẳn là không lớn — cho dù chỉ dựa vào vật tư dự trữ, đại đa số thành bang cũng có thể bình an đón bình minh. Điều thực sự đáng lo… là quãng thời gian sau này.”"
+    },
+    "44": {
+      "issue": "Lỗi thiếu từ '其他地方' (nơi khác) trong câu '世界上其他地方也出现了零星的目击报告'.",
+      "suggestion": "“Đúng như ngài dự đoán — những nơi khác trên thế giới cũng xuất hiện các báo cáo mục kích rải rác,” Fanna gật đầu, “Tôi đã xác nhận việc này với điện hạ Helena, bà ấy nhắc đến việc từ vài ngày trước, trong phạm vi ảnh hưởng của Giáo hội Biển Sâu đã có ít nhất năm vụ ‘mục kích ảo ảnh như thể đến từ một không gian thời gian khác đột ngột xuất hiện’. Sau khi so sánh và xác nhận, ba trong số đó rất có thể chính là Nhóm Khảo Sát Chung Kết đang chấp hành nhiệm vụ quan sát ở tận cùng thời gian.”"
+    },
+    "46": {
+      "issue": "Cụm '眼角的余光中' dịch thành 'Trong tầm mắt liếc của anh' nghe hơi cứng và thô.",
+      "suggestion": "Trong khóe mắt anh, vệt hoàng hôn cuối cùng cuối cùng cũng dần tan biến trên mặt biển."
+    }
+  }
+}

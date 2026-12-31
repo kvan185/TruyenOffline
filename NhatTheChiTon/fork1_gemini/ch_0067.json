@@ -1,0 +1,105 @@
+{
+  "id": 67,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 5,
+  "flagged_count": 24,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót dấu '**'; Có ký tự lạ '**' lọt vào bản dịch.",
+      "suggestion": "Thay bằng từ thích hợp như 'độc dược' hoặc 'phục độc'."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '顺着' vào giữa câu tiếng Việt.",
+      "suggestion": "Sửa thành 'thuận theo ánh mắt của hắn'."
+    },
+    "20": {
+      "issue": "Cụm 'dần có chút nắm bắt' thuần Việt chưa tự nhiên, câu Hán '心中渐渐有底' nghĩa là trong lòng dần nắm chắc, yên tâm hơn.",
+      "suggestion": "Thi thoảng nghe thấy tiếng thở bị cố tình nén nhỏ, trong lòng hắn dần nắm chắc tình hình."
+    },
+    "21": {
+      "issue": "Lậm cấu trúc Hán 'Dựa vào nguyên tắc căn phòng phụ nào gần sân của Ngô Thành nhất'.",
+      "suggestion": "Căn cứ vào việc căn phòng phụ nào gần viện của Ngô Thành nhất, Mạnh Kỳ chẳng tốn mấy sức đã nghe thấy tiếng Ngô Thành:"
+    },
+    "23": {
+      "issue": "Dịch thừa từ 'Hừ' (trong bản gốc không có, chỉ có '唉' là tiếng thở dài 'haiz/than ôi'). Cụm 'wind blowing and cranes crying' phiên âm Hán-Việt 'phong thanh hạc lệ' để nguyên văn đôi khi khó hiểu với độc giả truyện tranh/truyện chữ dịch nghĩa, nhưng nếu giữ thì nên mượt hơn.",
+      "suggestion": "Một giọng nói mang vẻ già nua vang lên: “Kính trời sợ thần là nền tảng lập phái của Tuyết Thần Cung, điều này không có gì sai, chỉ là phải phân biệt kẻ lừa đảo. Thoa, cũng vì lần này tổn thất nặng nề, chim sợ cành cong, ngay cả Tôn giả cũng mất tích, khó tránh khỏi lòng người hoang mang.”"
+    },
+    "26": {
+      "issue": "Từ '消' trong ngữ cảnh này (tiêu...) thường là chưa biến mất/chưa tiêu tan (tức là chưa chết hoặc chưa mất tích hẳn). Dịch 'vẫn chưa tiêu...' nghe cụt lủn và không thoát nghĩa.",
+      "suggestion": "“Hàn sứ, Tôn giả vẫn chưa tiêu tan...” Ngô Thành nói đến một nửa bỗng nhiên ngậm miệng."
+    },
+    "27": {
+      "issue": "Từ 'nghiêm trọng mở miệng' là văn phong cứng nhắc sát nghĩa chữ Hán.",
+      "suggestion": "Rồi Hàn sứ với vẻ mặt ngưng trọng lên tiếng: “Bằng hữu trên mái nhà, xuống đây đi.”"
+    },
+    "28": {
+      "issue": "Cụm 'đề phòng có mưu' hơi cộc và chưa chuẩn xác ý '为防有诈' (đề phòng có bẫy/quỷ kế).",
+      "suggestion": "Hắn phát hiện ra ta rồi? Mạnh Kỳ giật mình trong lòng, nhưng đề phòng có bẫy, hắn chưa hành động ngay."
+    },
+    "29": {
+      "issue": "Xưng hô '小老儿' dịch là 'Lão phu' chưa sát, vì tiểu lão nhi là cách tự xưng khiêm nhường, già cả nhưng có phần xuề xòa hoặc bề dưới.",
+      "suggestion": "Hàn sứ lại lên tiếng: “Bằng hữu trên mái nhà, ngươi đã nghe chúng ta xuất thân từ Tuyết Thần Cung, thì hẳn không lạ gì ‘Huyễn Hình Đại Pháp’. Tiểu lão nhi tài hèn, tu luyện chưa thành, nhưng cảm ứng lại khác người thường.”"
+    },
+    "30": {
+      "issue": "Cụm 'nghệ cao người bạo' là dịch thô từ '艺高人胆大' (võ nghệ cao cường nên gan lớn/liều lĩnh).",
+      "suggestion": "Nghe vậy, Mạnh Kỳ biết mình đã bại lộ, nhưng võ nghệ cao cường gan dạ hơn người, hắn cười dài một tiếng, tung mình từ trên mái nhà xuống, ung dung gõ cửa bước vào."
+    },
+    "33": {
+      "issue": "Từ '短褐' (đản hạt) là chỉ loại áo ngắn thô sơ của người nghèo, dịch 'áo chùng ngắn' là mâu thuẫn vì áo chùng thường dài.",
+      "suggestion": "Hắn mặc áo ngắn thô, tựa như kẻ lao động nghèo khổ ở bến cảng."
+    },
+    "34": {
+      "issue": "Câu văn hơi lủng củng khi kết hợp 'như thăm hỏi bạn bè' và 'điểm huyệt ngủ'.",
+      "suggestion": "“‘Huyễn Hình Đại Pháp’ quả nhiên phi thường.” Mạnh Kỳ thản nhiên đóng cửa phòng như đến thăm bạn cũ, rồi điểm huyệt ngủ hai tên tùy tùng của Hàn sứ."
+    },
+    "35": {
+      "issue": "Cụm 'không gần gũi quỷ thần' dịch sai nghĩa của '近于鬼神' (gần với quỷ thần / ảo diệu khó lường như quỷ thần).",
+      "suggestion": "Hàn sứ không chống cự, cười nói: “Huyễn Hình Đại Pháp quả thật thần diệu, nhưng cũng không đến mức thần bí như lời đồn. Không biết Thân Hầu tiên sinh đến đây có việc gì?”"
+    },
+    "36": {
+      "issue": "Cụm 'tiết lộ những bí mật không quá quan trọng' chưa thật mượt so với văn phong võ hiệp.",
+      "suggestion": "Đêm qua Thân Hầu ra tay, dễ dàng chém chết Kim An Thành, hắn tự biết thực lực không bằng, bèn quyết định khai ra một số bí mật không quá quan trọng để đổi lấy cơ hội tẩu thoát."
+    },
+    "38": {
+      "issue": "Cụm 'bậc Tôn giả' và 'toàn bộ Huyễn Hình Đại Pháp' có thể gọt giũa lại cho thuận tai hơn.",
+      "suggestion": "Hàn sứ nghi hoặc nói: “Chẳng lẽ Thân Hầu tiên sinh muốn ép hỏi Huyễn Hình Đại Pháp? Vậy thì tìm nhầm người rồi, nếu không phải bậc Tôn giả thì không thể được truyền thụ trọn vẹn Huyễn Hình Đại Pháp, tiểu lão nhi chỉ biết chút ít mà thôi.”"
+    },
+    "39": {
+      "issue": "Cụm 'giọng nói mang theo nụ cười, vẻ ngoài thong thả hỏi' lủng củng.",
+      "suggestion": "“Hiệu quả của Huyễn Hình Đại Pháp, ngươi hẳn hiểu rõ hơn chứ?” Mạnh Kỳ mỉm cười, thong thả hỏi."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Giữ lại chữ Hán '眉心'",
+      "suggestion": "Môn công pháp này chuyên luyện mi tâm tổ khiếu"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Giữ lại chữ Hán '眉心'",
+      "suggestion": "Mi tâm tổ khiếu?"
+    },
+    "43": {
+      "issue": "Cấu trúc 'khiến người ta phòng bị không kịp không' lủng củng, thuần Việt hơn là phòng không thắng phòng hoặc phòng chống không kịp",
+      "suggestion": "khiến người ta không thể phòng bị?"
+    },
+    "45": {
+      "issue": "Dư chữ 'đế' trong tên nhân vật Ngạ Tha (饿他 dịch thành Ngạ Tha là đúng, nhưng bản dịch gõ nhầm thành 'đế')",
+      "suggestion": "ép lùi được Ngạ Tha."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Giữ lại chữ Hán '眉心'",
+      "suggestion": "Nếu có pháp môn khác tu luyện mi tâm tổ khiếu"
+    },
+    "60": {
+      "issue": "Tổ Kháo ở giữa mày dịch chưa chính xác nghĩa và thứ tự từ (眉心祖窍: mi tâm tổ khiếu).",
+      "suggestion": "Tổ khiếu ở mi tâm"
+    },
+    "61": {
+      "issue": "'thuộc lòng viết ra' nghe cứng nhắc, 默写 có thể dịch mượt hơn là 'mặc tả' hoặc 'viết ra từ trí nhớ'.",
+      "suggestion": "viết lại từ trí nhớ"
+    },
+    "64": {
+      "issue": "'không cần mình chất vấn' lậm cấu trúc Hán (无需自己发问).",
+      "suggestion": "không cần bản thân phải hỏi"
+    }
+  }
+}

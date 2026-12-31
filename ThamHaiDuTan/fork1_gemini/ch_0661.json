@@ -1,0 +1,45 @@
+{
+  "id": 661,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Dịch chưa chính xác từ '短暂停留' (lưu lại ngắn ngủi/tạm dừng)",
+      "suggestion": "có vẻ là nơi người canh gác tạm thời dừng chân."
+    },
+    "6": {
+      "issue": "Thiếu cụm từ gốc sau dấu sao đôi '这引起了一些**——'",
+      "suggestion": "Điều này đã gây ra một chút hỗn loạn —"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'điểm báo hiệu' chưa thuần thục bằng 'tín hiệu/hải đăng'",
+      "suggestion": "nhờ vào 'tín hiệu nhân tạo' do Lucía tạo ra. Để tương thích với tín hiệu, anh phải duy trì hình thái linh thể này."
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi bất thường ('父亲' dịch là cha nhưng trước đó xưng hô ở VI không đồng nhất, ngoài ra '后者' lặp tên/đại từ)",
+      "suggestion": "Duncan không lên tiếng. Anh quay lưng về phía Lucía, nên cô cũng không biết cha mình mang biểu cảm gì sau khi nghe những lời đó — chỉ có ngọn lửa xanh lục u ám từ từ lan rộng trong sâu thẳm khoang tàu, bắt đầu kêu lách tách."
+    },
+    "32": {
+      "issue": "Tên nhân vật không thống nhất (Lucía thay vì Lucrecia đã dùng ở các câu khác)",
+      "suggestion": "Lucrecia"
+    },
+    "34": {
+      "issue": "Tên nhân vật không thống nhất (Lucía thay vì Lucrecia)",
+      "suggestion": "Lucrecia"
+    },
+    "38": {
+      "issue": "Tên nhân vật không thống nhất (Lucía thay vì Lucrecia)",
+      "suggestion": "Lucrecia"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '毕竟' trong câu dịch tiếng Việt.",
+      "suggestion": "Thay '毕竟 ranh giới dài đến vậy' thành 'xốt xét cho cùng ranh giới dài đến vậy' hoặc 'dù sao ranh giới cũng dài đến vậy'."
+    },
+    "48": {
+      "issue": "Dịch sai tên riêng '永恒帷幕' thành 'Vô Thường Màn Sương' thay vì 'Màn Trướng Vĩnh Cửu' như các đoạn trước.",
+      "suggestion": "Sửa thành 'Màn Trướng Vĩnh Cửu'."
+    }
+  }
+}

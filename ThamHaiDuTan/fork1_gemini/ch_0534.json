@@ -1,0 +1,29 @@
+{
+  "id": 534,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Dịch cụm từ '心理学密室' thành 'phòng thí nghiệm tâm lý' là sai nghĩa.",
+      "suggestion": "Đổi thành 'phòng kín tâm lý' hoặc 'mật thất tâm lý'."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Lỗi ngắt quãng cấu trúc ngữ pháp 'toàn thân cơ bắp run rẩy nhẹ'",
+      "suggestion": "Cơ bắp toàn thân ông ta hơi run rẩy"
+    },
+    "27": {
+      "issue": "Dùng từ 'rã ra, tan tành' chưa sát nghĩa với '崩解、散落' (băng giải, tán lạc - rã ra và phân tán)",
+      "suggestion": "rồi dần dần tan rã, tản mác."
+    },
+    "35": {
+      "issue": "Dùng cụm từ 'Những giáo đồ tà giáo' bị lặp từ nghĩa",
+      "suggestion": "Những tín đồ tà giáo trong hội trường"
+    }
+  }
+}

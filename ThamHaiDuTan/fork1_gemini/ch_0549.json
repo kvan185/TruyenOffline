@@ -1,0 +1,25 @@
+{
+  "id": 549,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "5": {
+      "issue": "Dịch sai tên '巡礼方舟' thành 'Thuyền Phương Đương' (lỗi gõ phì/nhầm chữ Hán 舟/当). Cần dịch là 'Thuyền Hành Hương' hoặc 'Phương舟 Hành Hương'.",
+      "suggestion": "Phương Trúc Hành Hương"
+    },
+    "10": {
+      "issue": "Dịch sai tên '巡礼方舟' thành 'Thuyền Phương Đương'.",
+      "suggestion": "các thủ lĩnh của Phương Trúc Hành Hương"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '不太好' vào cuối câu.",
+      "suggestion": "không được tốt cho lắm"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót một từ tiếng Trung '左右' chưa được dịch trong câu thoại.",
+      "suggestion": "Nhưng tôi biết bà không phải người dễ bị cảm xúc chi phối—vì vậy..."
+    }
+  }
+}

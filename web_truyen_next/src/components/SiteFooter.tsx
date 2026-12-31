@@ -20,6 +20,7 @@ export default function SiteFooter() {
           <span className="footer-col-title">Khám phá</span>
           <div className="footer-links">
             <Link href="/">Trang chủ</Link>
+            <Link href="/offline">Kho đọc Offline</Link>
             <Link href="/tim-kiem">Tìm kiếm truyện</Link>
             <Link href="/ung-ho">Ủng hộ / VIP</Link>
             <Link href="/dang-nhap">Đăng nhập</Link>

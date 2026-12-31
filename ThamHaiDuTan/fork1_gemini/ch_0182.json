@@ -1,0 +1,41 @@
+{
+  "id": 182,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi dịch tên thần: vị trí thần Rahm -> vị thần Rahm",
+      "suggestion": "vị thần Rahm"
+    },
+    "16": {
+      "issue": "Dịch chưa thoát ý và sai nghĩa chữ 眷属 (quyến thuộc/họ hàng/thần dân/gia nhân), 蹭 (ké/ăn ké): thuộc hạ -> người nhà/gia đình (Nina làm cơm)",
+      "suggestion": "Được thần minh mời cơm, có người nhà nấu cho ăn."
+    },
+    "20": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ông' sang 'ông ta' (ông ta vẫn còn chút tự tri)",
+      "suggestion": "Thực ra ông muốn rời đi, đúng không? Duncan không đợi ông già nói hết đã chủ động gật đầu, lúc này ông vẫn còn chút tự tri..."
+    },
+    "29": {
+      "issue": "Dịch nhầm '太阳异端' (dị giáo thần Mặt Trời) thành 'dị thường'",
+      "suggestion": "Nina cô ấy... có phải liên quan đến thứ mà những kẻ dị giáo thần Mặt Trời thờ phụng..."
+    },
+    "30": {
+      "issue": "Đại từ 'Hắn' không phù hợp với ngữ cảnh tôn trọng/người lớn tuổi giữa Duncan và Morris",
+      "suggestion": "Ông không hỏi thêm, bởi Duncan khẽ lắc đầu."
+    },
+    "43": {
+      "issue": "Cụm 'linh mục thần mặt trời cấp cao hơn một chút' dịch chưa mượt cấu trúc '稍微高级一点的太阳神官'.",
+      "suggestion": "hoặc thậm chí là một tư tế thần mặt trời cao cấp hơn một chút"
+    },
+    "44": {
+      "issue": "Cụm 'hai viên cảnh sát an ninh' dịch thô chữ 治安官.",
+      "suggestion": "chỉ cần hai cảnh sát là hốt gọn cả ổ"
+    },
+    "48": {
+      "issue": "Dùng từ 'rốt cuộc' ở đầu câu chưa khớp sắc thái '毕竟' (xem như, dẫu sao thì).",
+      "suggestion": "Dẫu sao, ngay cả Fanna..."
+    }
+  }
+}

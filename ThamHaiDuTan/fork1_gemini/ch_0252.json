@@ -1,0 +1,33 @@
+{
+  "id": 252,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "25": {
+      "issue": "Dùng từ 'lính' nghe cụt lủn và không phù hợp văn cảnh trang trọng của hồi ức hải quân.",
+      "suggestion": "Lần này, các binh sĩ đã có chút kinh nghiệm."
+    },
+    "28": {
+      "issue": "Dùng từ 'lính' và trật tự từ 'vũng bùn sẫm màu đỏ đáng ngờ' chưa tự nhiên.",
+      "suggestion": "—các binh sĩ tại hiện trường tiến lại kiểm tra, chỉ thấy trong buồng lái có một vũng bùn đỏ sẫm đáng ngờ..."
+    },
+    "32": {
+      "issue": "Dịch thiếu chữ '号' (số/chiếc thứ), gọi là 'Chiếc lặn thứ bảy' nghe lạ và cụt.",
+      "suggestion": "“Tàu lặn số bảy, cũng là chiếc cuối cùng mà tôi biết, bên trong trống rỗng.”"
+    },
+    "34": {
+      "issue": "Lặp lỗi dịch 'Chiếc lặn số 4' thay vì 'Tàu lặn số 4' (hoặc số bốn) cho đồng bộ với các đoạn trước.",
+      "suggestion": "Nhưng may mắn là ‘Tàu lặn số bốn’ cuối cùng cũng hoàn thành—vốn dĩ nó là phiên bản kế nhiệm của tàu số ba..."
+    },
+    "36": {
+      "issue": "Lại xuất hiện từ 'chiếc lặn số 4'.",
+      "suggestion": "—chiếc tàu lặn số bốn do thành bang Frost chế tạo đã được thả xuống biển."
+    },
+    "37": {
+      "issue": "Lại xuất hiện cụm 'chiếc lặn mới'.",
+      "suggestion": "Có lẽ do hiệu suất của tàu lặn mới tốt hơn..."
+    }
+  }
+}

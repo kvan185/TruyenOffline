@@ -1,0 +1,463 @@
+{
+  "id": 227,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 0,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 21,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 25,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 32,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 34,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 36,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 52,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 55,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 56,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 68,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第七十八章 焕然一新的孟奇",
+      "vi": "Chương 78: Mạnh Kỳ diện mạo一新"
+    },
+    {
+      "id": 1,
+      "cn": "周郡六扇门内，青绶捕头孔昱负手听着中年男子的禀报，微微皱眉道：“确定是雷刀狂僧吗？”",
+      "vi": "Trong Lục Phiến Môn tại Chu Quận, Thanh Thấu Bộc Đầu Khổng Dật chắp tay sau lưng, lắng nghe tên trung niên bẩm báo, khẽ nhíu mày hỏi: \"Chắc chắn là Lôi Đao Cuồng Tăng sao?\""
+    },
+    {
+      "id": 2,
+      "cn": "“回青绶捕头，不确定。”中年男子没资格看六扇门秘档，凭人榜公布出去的那种模糊画像，哪能确定眉眼长开了的孟奇真假，“不过他说明日要刀会邺都英杰，想来不会在身份上作假。”",
+      "vi": "\"Hồi Thanh Thấu Bộc Đầu, chưa thể khẳng định.\" Tên trung niên không có tư cách xem bí án của Lục Phiến Môn, dựa vào bức chân dung mờ nhạt công bố trên Nhân Bảng, làm sao xác định được Mạnh Kỳ với đôi mày mắt đã mở ra là thật hay giả, \"Nhưng hắn nói ngày mai sẽ đao hội Anh Kiệt ở Nghiệp Đô, e rằng sẽ không giả mạo thân phận.\""
+    },
+    {
+      "id": 3,
+      "cn": "既然面对的是邺都英杰，出手后，金钟罩、阿难破戒刀法等就无法隐瞒，能证实他的身份。",
+      "vi": "Đã đối mặt với Anh Kiệt Nghiệp Đô, sau khi ra tay, Kim Chung Tráo, A Nan Phá Giới Đao pháp cùng các tuyệt kỹ khác sẽ không thể che giấu, từ đó có thể chứng thực thân phận của hắn."
+    },
+    {
+      "id": 4,
+      "cn": "孔昱轻轻颔首，自言自语道：“妖女……哪个妖女……他究竟招惹了什么祸事……为何要刀会邺都英杰……”",
+      "vi": "Khổng Dật khẽ gật đầu, tự lẩm bẩm: \"Yêu nữ... yêu nữ nào... rốt cuộc hắn đã gây ra tai ương gì... vì sao lại muốn đao hội Anh Kiệt Nghiệp Đô...\""
+    },
+    {
+      "id": 5,
+      "cn": "他并不奇怪指点何暮的是雷刀狂僧，人榜之上的评价可是“左剑右刀，剑法精妙”，如今个月过去，闭门苦修多时，剑法又有精进很正常。",
+      "vi": "Hắn không lấy làm lạ khi người chỉ điểm cho Hà Mộ lại là Lôi Đao Cuồng Tăng, bởi đánh giá trên Nhân Bảng vốn là \"trái kiếm phải đao, kiếm pháp tinh diệu\", nay đã qua một tháng, hắn bế quan khổ tu, kiếm pháp tiến bộ thêm là chuyện bình thường."
+    },
+    {
+      "id": 6,
+      "cn": "中年男子瞧了瞧孔昱，大胆提议：“青绶捕头，要不要今晚派人监视雷刀狂僧，或者直接找他详谈……”",
+      "vi": "Tên trung niên liếc nhìn Khổng Dật, bạo dạn đề nghị: \"Thanh Thấu Bộc Đầu, có nên phái người giám sát Lôi Đao Cuồng Tăng đêm nay, hoặc trực tiếp tìm hắn đàm đạo chi tiết không...\""
+    },
+    {
+      "id": 7,
+      "cn": "“不急，雷刀狂僧最后一句话的意思就是让我们不要急着上门找他或监视，免得打草惊蛇，我们先静观其变。”孔昱摆了摆手，沉吟了一下继续道，“有资格被雷刀狂僧称为妖女的绝对不多，此事可能很严重，我须得向银章捕头报备一下。”",
+      "vi": "\"Chưa vội, ý của câu cuối cùng Lôi Đao Cuồng Tăng nói là để chúng ta đừng vội vàng tìm đến hay giám sát, kẻo đánh cỏ kinh rắn, trước tiên hãy tĩnh quan kỳ biến.\" Khổng Dật vẫy tay, trầm ngâm một lúc rồi tiếp lời, \"Người có tư cách được Lôi Đao Cuồng Tăng gọi là yêu nữ tuyệt đối không nhiều, chuyện này có thể rất nghiêm trọng, ta cần phải báo cáo với Ngân Chương Bộc Đầu.\""
+    },
+    {
+      "id": 8,
+      "cn": "邺都有三县，每一县都有九窍的知事捕头，郡城六扇门则有一名银章捕头，两名青绶捕头，前者为外景一流高手，后者要么是半步外景，要么是战力强横的资深九窍，另有十八人的精英虎豹捕头，战力至少八窍，负责整个周郡的安宁，而孔昱便是刚突破的半步外景，从外郡调来邺都做青绶捕头。",
+      "vi": "Nghiệp Đô có ba huyện, mỗi huyện đều có một Tri Sự Bộc Đầu Khai Khiếu, còn Lục Phiến Môn tại quận thành thì có một Ngân Chương Bộc Đầu, hai Thanh Thấu Bộc Đầu. Người trước là cao thủ Ngoại Cảnh nhất lưu, người sau hoặc là Bán Bộ Ngoại Cảnh, hoặc là lão luyện Cửu Khiếu có chiến lực cường hãn. Ngoài ra còn có mười tám Hổ Báo Bộc Đầu tinh nhuệ, chiến lực ít nhất Bát Khiếu, phụ trách an ninh toàn bộ Chu Quận. Khổng Dật chính là người vừa đột phá Bán Bộ Ngoại Cảnh, được điều từ ngoại quận đến Nghiệp Đô làm Thanh Thấu Bộc Đầu."
+    },
+    {
+      "id": 9,
+      "cn": "正常而言，开窍期的武林争斗是无需麻烦银章捕头的。但孔昱初来乍到，此事又透著诡异，关系人榜高手，他稳妥为上。没有擅专。",
+      "vi": "Bình thường mà nói, tranh đấu võ lâm ở giai đoạn Khai Khiếu không cần phiền đến Ngân Chương Bộc Đầu. Nhưng Khổng Dật mới đến, chuyện này lại lộ vẻ quỷ dị, liên quan đến cao thủ Nhân Bảng, hắn cẩn thận là trên hết, không dám tùy tiện quyết đoán."
+    },
+    {
+      "id": 10,
+      "cn": "中年男子小心翼翼地提议：“孔捕头，是否告知三县知事捕头？”",
+      "vi": "Tên trung niên cẩn thận đề nghị: \"Khổng Bộc Đầu, có nên thông báo cho Tri Sự Bộc Đầu của ba huyện không?\""
+    },
+    {
+      "id": 11,
+      "cn": "他悄然改变了称呼，力图拉近自身与孔昱的关系，攀附上大树。",
+      "vi": "Hắn âm thầm thay đổi cách xưng hô, cố gắng rút ngắn khoảng cách với Khổng Dật, tìm cách bám vào cây lớn."
+    },
+    {
+      "id": 12,
+      "cn": "孔昱想了想：“先不告知他们，你去找许捕头过来。”",
+      "vi": "Khổng Dật suy nghĩ một lát: \"Trước tiên chưa thông báo cho họ, ngươi đi tìm Hứa Bộc Đầu đến đây.\""
+    },
+    {
+      "id": 13,
+      "cn": "许捕头许万青，九窍齐开的虎豹捕头，孔昱带到邺都的心腹。",
+      "vi": "Hứa Bộc Đầu tên là Hứa Vạn Thanh, Hổ Báo Bộc Đầu Cửu Khiếu khai thông, là tâm phúc mà Khổng Dật mang theo đến Nghiệp Đô."
+    },
+    {
+      "id": 14,
+      "cn": "孟奇调息养心，睡得很是踏实，仿佛全无忧心，天刚蒙蒙亮。他自然醒转，于院中练了一通拳脚，接着煮了小米粥，配了几根腌菜，呼噜噜吃完。然后他挂上邪劫和子午，宛如饭后散步，慢慢踱到院门。",
+      "vi": "Mạnh Kỳ điều tức dưỡng tâm, ngủ rất say, dường như chẳng có chút ưu phiền nào. Trời vừa hửng sáng, hắn tự nhiên tỉnh dậy, tập một trận quyền cước trong sân, sau đó nấu cháo kê, kèm vài cọng dưa muối, hít hà ăn hết sạch. Rồi hắn đeo Xà Kiếp và Tử Ngọ lên người, tựa như đi dạo sau bữa ăn, chậm rãi bước ra cổng."
+    },
+    {
+      "id": 15,
+      "cn": "门口不知什么时候已经停了一乘马车，依然是白色毛毡覆盖，依然是僵尸面孔般的车夫驾驭。",
+      "vi": "Trước cổng không biết từ lúc nào đã dừng một cỗ xe ngựa, vẫn phủ bằng lông cừu trắng, vẫn do tên xe phu với gương mặt như xác chết sống lái."
+    },
+    {
+      "id": 16,
+      "cn": "吱呀一声，车厢门打开，俏美清纯的“丫环”顾小桑提着一件大氅。跳下车门，表情恭顺地迎了过来，嘴角含笑：“主人，想不到你还有烹饪美食之能，不过日后不劳你亲自动手，全交给小紫吧。”",
+      "vi": "Cánh cửa xe kêu cọt kẹt mở ra, \"nô tỳ\" Cố Tiểu Tang xinh đẹp thuần khiết cầm một chiếc áo choàng lớn, nhảy xuống xe, vẻ mặt cung kính đón lên, khóe miệng mỉm cười: \"Chủ nhân, không ngờ ngài còn có tài nấu nướng, nhưng từ nay về sau không cần ngài tự tay làm nữa, cứ giao hết cho Tiểu Tử.\""
+    },
+    {
+      "id": 17,
+      "cn": "她习惯成自然般将大氅披在孟奇身上。言语亲近，显然是得宠丫环。",
+      "vi": "Nàng như đã thành thói quen, khoác chiếc áo choàng lên người Mạnh Kỳ. Lời lẽ thân mật, rõ ràng là nô tỳ đắc sủng."
+    },
+    {
+      "id": 18,
+      "cn": "你做的东西我敢吃吗……孟奇不置可否地上了马车，大喇喇坐下。",
+      "vi": "Đồ ngươi nấu ta dám ăn sao... Mạnh Kỳ không đáp, ung dung bước lên xe, ngồi xuống thoải mái."
+    },
+    {
+      "id": 19,
+      "cn": "顾小桑拿着包裹，笑嘻嘻地靠了过来，暗香扑鼻。弄得孟奇好不自在。",
+      "vi": "Cố Tiểu Tang cầm gói đồ, cười tươi dựa sát lại gần, hương thơm thoang thoảng xộc vào mũi, khiến Mạnh Kỳ cảm thấy vô cùng bất an."
+    },
+    {
+      "id": 20,
+      "cn": "“你干什么？做丫环的要知道分寸！”孟奇拿捏著主人的口气。",
+      "vi": "“Ngươi làm gì? Làm tỳ nữ mà phải biết giữ chừng mực!” Mạnh Kỳ giả giọng chủ nhân, uy nghiêm ra lệnh."
+    },
+    {
+      "id": 21,
+      "cn": "顾小桑一愣，没想到孟奇这么入戏，旋即笑道：“主人，你在邑城声名显赫，以本尊出马，当然得修饰一下外表，就像玉带桥见面时那样。”",
+      "vi": "Cố Tiểu Tang sững người, không ngờ Mạnh Kỳ nhập vai đến mức ấy,旋即 cười nói: “Chủ nhân, ngài danh chấn Y Thành, thân phận tôn quý, tất nhiên phải chỉnh đốn dung mạo, giống như lúc gặp mặt ở Ngọc Đái Kiều vậy.”"
+    },
+    {
+      "id": 22,
+      "cn": "孟奇去买利器长剑时用玄功微调了面容，又使了购买自六道轮回之主的易容包，加上半年过去，眉眼长开，若非极其熟悉之人，绝对认不住当时的他是君子剑孟奇。",
+      "vi": "Khi mua trường kiếm, Mạnh Kỳ đã dùng Huyền Công tinh chỉnh dung nhan, lại thêm bộ trang phục biến hình mua từ Lục Đạo Luân Hồi Chi Chủ, cộng thêm nửa năm qua, mày mắt đã mở ra, trừ phi là người quen thuộc đến mức cực kỳ, tuyệt đối không nhận ra đó là Quân Tử Kiếm Mạnh Kỳ ngày trước."
+    },
+    {
+      "id": 23,
+      "cn": "闻言，孟奇没再多说，轻轻颔首，任由顾小桑拿出包裹内的各种装扮事物，在自己脸上涂涂抹抹，并悄然控制肌肉微调。",
+      "vi": "Nghe vậy, Mạnh Kỳ không nói thêm, khẽ gật đầu, để mặc Cố Tiểu Tang lấy ra các vật dụng trang điểm trong bọc, bôi trát lên mặt mình, đồng thời âm thầm điều khiển cơ thịt để tinh chỉnh."
+    },
+    {
+      "id": 24,
+      "cn": "过了半响，顾小桑拍了拍手，天真烂漫般欢喜道：“好了，主人你看。”",
+      "vi": "Qua một hồi, Cố Tiểu Tang vỗ tay, vui mừng như trẻ thơ: “Xong rồi, chủ nhân xem đi.”"
+    },
+    {
+      "id": 25,
+      "cn": "她拿出一面清晰铜镜，竖到孟奇眼前，只见里面依稀还是孟奇自身的样子，看不出装扮的痕迹，但肤色略显古铜，棱角更加分明，多了几分阳刚之气，显得英武不凡，与君子剑判若两人。",
+      "vi": "Nàng lấy ra một tấm đồng gương sáng bóng, dựng trước mặt Mạnh Kỳ. Trong gương vẫn là hình dáng quen thuộc của Mạnh Kỳ, không thấy vết tích trang điểm, nhưng da dẻ hơi ngả màu đồng cổ, đường nét góc cạnh hơn, thêm vài phần dương cương, trông英武 phi phàm, khác hẳn Quân Tử Kiếm."
+    },
+    {
+      "id": 26,
+      "cn": "“我手艺好吧？我手艺好吧？”顾小桑歪著头，期待着赞美。",
+      "vi": "“Ta khéo tay lắm phải không? Ta khéo tay lắm phải không?” Cố Tiểu Tang nghiêng đầu, chờ đợi lời khen."
+    },
+    {
+      "id": 27,
+      "cn": "若非我的玄功，哪有如此好的效果？孟奇嗯了一声，拿足主人的姿态，对她不理不睬。",
+      "vi": "Nếu không có Huyền Công của ta, làm sao có hiệu quả tốt đến vậy? Mạnh Kỳ “ừ” một tiếng, giữ đúng tư thái chủ nhân, đối với nàng thì bất chấp."
+    },
+    {
+      "id": 28,
+      "cn": "听到孟奇嗯了一声，顾小桑喜笑颜开，似乎得到了最期待的赞美，“踌躇滿志”地道：“还差点，嗯，主人你这身衣服书生气太重，不适合雷刀狂僧，该换一换。”",
+      "vi": "Nghe Mạnh Kỳ “ừ” một tiếng, Cố Tiểu Tang vui mừng rạng rỡ, dường như đã nhận được lời khen mong đợi nhất, “trường thành mãn chí” nói: “Còn thiếu chút nữa, ừm, bộ quần áo này của chủ nhân mang nặng khí chất thư sinh, không hợp với Lôi Đao Cuồng Tăng, nên đổi lại.”"
+    },
+    {
+      "id": 29,
+      "cn": "“我从不承认自己的外号是雷刀狂僧……”孟奇严肃地看着顾小桑。",
+      "vi": "“Ta chưa bao giờ thừa nhận biệt danh của mình là Lôi Đao Cuồng Tăng…” Mạnh Kỳ nghiêm túc nhìn Cố Tiểu Tang."
+    },
+    {
+      "id": 30,
+      "cn": "顾小桑也不在意，从包裹拿出一套黑色劲装，就在车厢里侍候着孟奇更衣。",
+      "vi": "Cố Tiểu Tang cũng không để ý, từ trong bọc lấy ra một bộ kình trang màu đen, ngay trong xe ngựa hầu hạ Mạnh Kỳ thay đồ."
+    },
+    {
+      "id": 31,
+      "cn": "因为只是外衣，孟奇也没抗拒，任由顾小桑忙碌。",
+      "vi": "Vì chỉ là áo ngoài, Mạnh Kỳ cũng không phản kháng, để mặc Cố Tiểu Tang bận rộn."
+    },
+    {
+      "id": 32,
+      "cn": "“英武阳刚，顶天立地好男儿。”顾小桑扣上黑色劲装最后一粒扣子，左手支著脸颊，歪头看着孟奇，目光流转，美目溢彩，突然，她再次拍手，“还差一点。”",
+      "vi": "“英武 dương cương, nam nhi đứng thẳng giữa trời đất.” Cố Tiểu Tang cài nút cuối cùng của bộ kình trang đen, tay trái chống cằm, nghiêng đầu nhìn Mạnh Kỳ, ánh mắt lưu chuyển, đôi mắt đẹp lấp lánh, đột nhiên, nàng lại vỗ tay: “Còn thiếu một chút.”"
+    },
+    {
+      "id": 33,
+      "cn": "她找出了一根黑色英雄巾，绑在了孟奇额头，退后两步，到了对面座位，笑吟吟欣赏著自己的杰作。",
+      "vi": "Nàng tìm ra một chiếc khăn anh hùng màu đen, buộc lên trán Mạnh Kỳ, lùi lại hai bước, đến ghế đối diện, cười tươi thưởng thức tác phẩm của mình."
+    },
+    {
+      "id": 34,
+      "cn": "孟奇瞄了一眼铜镜，发现黑色劲装、黑色英雄巾的自己当真英俊阳刚，透著几分冷峻，内心不由感叹了一句：“还是姑娘家对衣服搭配更擅长啊，我之前的青衿襕衫，宽袍大袖，好看是好看，总感觉少了点什么。”",
+      "vi": "Mạnh Kỳ liếc nhìn đồng gương, phát hiện mình trong bộ kình trang đen và khăn anh hùng đen quả thật英武 dương cương, toát lên vài phần lạnh lùng, trong lòng không khỏi cảm thán: “Còn là con gái giỏi phối đồ hơn, bộ thanh khâm lan sam trước đây của ta, áo rộng tay dài, đẹp thì đẹp, nhưng总觉得 thiếu chút gì đó.”"
+    },
+    {
+      "id": 35,
+      "cn": "顾小桑欣赏半响，满意点头，变戏法般找出了一口长刀，刀鞘漆黑，古朴无华。",
+      "vi": "Cố Tiểu Tang thưởng thức một hồi, hài lòng gật đầu, như biến ảo thuật lấy ra một thanh trường đao, vỏ đao đen thui, cổ phác không hoa mỹ."
+    },
+    {
+      "id": 36,
+      "cn": "“主人，你当前之刀在邑城用过，不便示人，还是换这口吧，嘿嘿，一刀斩杀铁手人魔，真是好威风好霸气！”顾小桑将长刀递给了孟奇。",
+      "vi": "“Chủ nhân, thanh đao hiện tại của ngài đã dùng ở Y Thành, không tiện lộ diện, hãy đổi thanh này đi,嘿嘿, một đao chém chết Thiết Thủ Nhân Ma, thật là oai phong bá khí!” Cố Tiểu Tang đưa trường đao cho Mạnh Kỳ."
+    },
+    {
+      "id": 37,
+      "cn": "她那时候就在旁观……孟奇脸皮抽动了一下，看见“唐景”用“断清净”斩杀铁手人魔，顾小桑哪会猜不到那是自己的“马甲”。",
+      "vi": "Lúc đó nàng đã ở đó quan sát… Mặt Mạnh Kỳ giật giật, thấy “Đường Cảnh” dùng “Đoạn Thanh Tịnh” chém chết Thiết Thủ Nhân Ma, Cố Tiểu Tang sao có thể đoán không ra đó là “áo choàng” của mình."
+    },
+    {
+      "id": 38,
+      "cn": "他抽出长刀，铮铮之声低而不绝，仿佛有人在耳边私语，带起思绪纷纷。",
+      "vi": "Hắn rút trường đao, tiếng kim loại rền vang thấp mà không dứt, như có người thì thầm bên tai, kéo theo muôn vàn suy nghĩ."
+    },
+    {
+      "id": 39,
+      "cn": "细看这口长刀。刀身光彩照人，状如明珠打造，上有篆文写着：“轻语”。",
+      "vi": "Nhìn kỹ thanh trường đao này. Thân đao rực rỡ, như được làm từ minh châu, trên đó có chữ triện viết: “Khinh Ngữ”."
+    },
+    {
+      "id": 40,
+      "cn": "“此刀名为‘轻语’，似内心呢喃。与主人你的阿难破戒刀刀法前两式相得益彰。”顾小桑介绍道，顺手取下“邪劫”，“这口宝刀，小婢先帮主人你收著。”",
+      "vi": "“Thanh đao này tên là ‘Khinh Ngữ’, tựa như tiếng thì thầm trong tâm. Phối hợp với hai thức đầu tiên của A Nan Phá Giới Đao pháp mà chủ nhân luyện tập, thật là tương đắc.” Cố Tiểu Tang giới thiệu, tiện tay tháo lấy “Tà Kiếp”, “Thanh bảo đao này, tiểu tỳ xin phép được giúp chủ nhân cất giữ.”"
+    },
+    {
+      "id": 41,
+      "cn": "一刀换一刀。",
+      "vi": "Một đao đổi một đao."
+    },
+    {
+      "id": 42,
+      "cn": "孟奇在邑城是以自身领悟衍化阿难破戒刀法、紫雷刀法等的精义，并没有原样照搬招式，防止有人认出，而这一次，他打算光明正大施展自身刀法的招式，以精义催发，所以不担心被人看出是唐二公子。",
+      "vi": "Mạnh Kỳ ở Ấp Thành vốn dựa vào sự lĩnh ngộ của bản thân để diễn hóa tinh yếu của A Nan Phá Giới Đao pháp, Tử Lôi Đao pháp, chứ không hề y nguyên chiêu thức, nhằm phòng ngừa bị người nhận ra. Lần này, hắn định thi triển chiêu thức đao pháp của mình một cách quang minh chính đại, dùng tinh yếu để thúc phát, nên không lo bị người nhìn ra là Đường nhị công tử."
+    },
+    {
+      "id": 43,
+      "cn": "而且这半年来。孟奇掌握了“狂雷震九霄”的招式变化，领悟更深，完全可以与唐景不同地展示刀法刚猛一面。",
+      "vi": "Hơn nữa, trong nửa năm qua, Mạnh Kỳ đã nắm bắt được biến hóa chiêu thức của “Cuồng Lôi Chấn Cửu Tiêu”, lĩnh ngộ sâu sắc hơn, hoàn toàn có thể thể hiện mặt cương mãnh của đao pháp khác biệt với Đường Cảnh."
+    },
+    {
+      "id": 44,
+      "cn": "当然，若在单秀眉面前施展紫雷刀法的招式，那是不打自招。",
+      "vi": "Tất nhiên, nếu thi triển chiêu thức Tử Lôi Đao pháp trước mặt Đơn Tú Mi, thì chẳng khác nào tự nhận tội."
+    },
+    {
+      "id": 45,
+      "cn": "孟奇沉吟了一下。没阻止顾小桑取走邪劫，将“轻语”挂在了腰间。",
+      "vi": "Mạnh Kỳ trầm ngâm một lát. Không ngăn cản Cố Tiểu Tang lấy đi Tà Kiếp, treo “Khinh Ngữ” lên thắt lưng."
+    },
+    {
+      "id": 46,
+      "cn": "顾小桑突地皱起精致眉毛：“不行，若是书生，配刀带剑没什么，可主人你现在的打扮，如此显得很奇怪……”",
+      "vi": "Cố Tiểu Tang bỗng nhíu đôi mày thanh tú: “Không được, nếu là thư sinh, mang đao đeo kiếm cũng chẳng sao, nhưng chủ nhân hiện tại ăn mặc như vậy, trông thật kỳ quái……”"
+    },
+    {
+      "id": 47,
+      "cn": "她翻找著包裹，再次靠近孟奇。将轻语和子午交叉绑在了孟奇背后。",
+      "vi": "Nàng lục lọi trong bọc, lại tiến gần đến Mạnh Kỳ, buộc chéo Khinh Ngữ và Tử Ngọ lên lưng Mạnh Kỳ."
+    },
+    {
+      "id": 48,
+      "cn": "长刀右上至左下，刀柄便于右手握住，子午左上至右下，剑穗垂于左肩。",
+      "vi": "Thanh trường đao từ phải trên sang trái dưới, chuôi đao thuận tiện cho tay phải nắm, thanh Tử Ngọ từ trái trên sang phải dưới, tua kiếm buông xuống vai trái."
+    },
+    {
+      "id": 49,
+      "cn": "“就是这样，就该这样……”顾小桑美目发亮。",
+      "vi": "“Như vậy là được, phải như vậy mới đúng……” Cố Tiểu Tang đôi mắt đẹp sáng ngời."
+    },
+    {
+      "id": 50,
+      "cn": "孟奇再看铜镜，只觉一股英武孤高之气扑面而来。",
+      "vi": "Mạnh Kỳ nhìn lại đồng kính, chỉ thấy một luồng khí anh vũ cô cao ập đến."
+    },
+    {
+      "id": 51,
+      "cn": "咱还是很出众嘛……他略微得瑟地想道。",
+      "vi": "Ta vẫn rất xuất chúng mà…… Hắn hơi đắc ý nghĩ thầm."
+    },
+    {
+      "id": 52,
+      "cn": "顾小桑美目流转。笑吟吟道：“主人，你不是喜欢人前显圣吗？这次刀试邺都，气势得拿足，姿态得摆够，高手就得有高手的样子！”",
+      "vi": "Cố Tiểu Tang đôi mắt đẹp流转, cười tươi rói nói: “Chủ nhân, ngươi chẳng phải thích hiển thánh trước người sao? Lần này đao thí ở Nghiệp Đô, khí thế phải đầy đủ, tư thái phải đủ, cao thủ phải có dáng vẻ của cao thủ!”"
+    },
+    {
+      "id": 53,
+      "cn": "也算苦中作乐……孟奇吐了口气。",
+      "vi": "Cũng coi như khổ trong có vui…… Mạnh Kỳ thở ra một hơi."
+    },
+    {
+      "id": 54,
+      "cn": "万花楼。玉桥街最好的酒楼兼客栈。",
+      "vi": "Vạn Hoa Lâu. Lâu quán kiêm khách sạn tốt nhất trên phố Ngọc Kiều."
+    },
+    {
+      "id": 55,
+      "cn": "大堂之中，不少江湖人士、商贾小官用餐，议论著当前邺都最引人瞩目的武馆大比。",
+      "vi": "Trong đại đường, không ít giang hồ nhân sĩ, thương贾 tiểu quan đang dùng bữa, bàn luận về đại tỷ võ quán đang thu hút sự chú ý nhất tại Nghiệp Đô hiện nay."
+    },
+    {
+      "id": 56,
+      "cn": "靠近门边的一桌客人忽地心中一动，回头看向门口，只见一名头戴英雄巾、身着黑色劲装的年轻男子缓步迈入，他背负刀剑，英武阳刚，行走之间，顾盼自豪，而他的身后跟着一名娇俏的青裙丫环，脸含微笑，眼里只有主人，视满堂好汉于无物。",
+      "vi": "Một bàn khách ngồi gần cửa bỗng trong lòng động, quay đầu nhìn về phía cửa, chỉ thấy một nam tử trẻ tuổi đầu đội anh hùng khăn,身穿 bộ đồ đen gọn gàng, chậm rãi bước vào, hắn lưng mang đao kiếm, anh vũ dương cương, lúc đi lại, nhìn quanh đầy tự hào, phía sau hắn là một nha hoàn váy xanh xinh xắn, mặt mang nụ cười, trong mắt chỉ có chủ nhân, coi toàn sảnh hảo hán như không có gì."
+    },
+    {
+      "id": 57,
+      "cn": "一股难以描述的孤高刚硬气势随着这名男子的入内而清晰，门口客人不自觉禁声，谁也没敢说话。",
+      "vi": "Một luồng khí thế cô cao cương cứng khó tả theo bước chân nam tử này vào trong mà trở nên rõ ràng, khách ở cửa không tự giác im lặng, không ai dám lên tiếng."
+    },
+    {
+      "id": 58,
+      "cn": "安静蔓延，一桌桌客人转过了头，大厅鸦雀无声。",
+      "vi": "Sự im lặng lan rộng, từng bàn khách quay đầu lại, đại sảnh yên lặng như tờ."
+    },
+    {
+      "id": 59,
+      "cn": "“客官，是住店，还是用餐？”小二愣了一下，迎了上来。",
+      "vi": "“Khách quan, là ở trọ hay dùng bữa?” Tiểu nhị sững người, bước lên đón."
+    },
+    {
+      "id": 60,
+      "cn": "顾小桑语气轻快地道：“可有院子？若有，我们住一个月。”",
+      "vi": "Cố Tiểu Tang giọng điệu nhẹ nhàng, nói: “Có viện không? Nếu có, chúng ta ở lại một tháng.”"
+    },
+    {
+      "id": 61,
+      "cn": "她手中把玩着一个金元宝。",
+      "vi": "Trong tay nàng đang nghịch một thỏi kim nguyên bảo."
+    },
+    {
+      "id": 62,
+      "cn": "小二忙道：“有的，有的。”",
+      "vi": "Tiểu nhị vội vàng đáp: “Có ạ, có ạ.”"
+    },
+    {
+      "id": 63,
+      "cn": "孟奇看了他一眼，从怀里取出一封信：“劳驾将此信送到赤阳武馆，交给馆主金前辈。”",
+      "vi": "Mạnh Kỳ liếc nhìn hắn một cái, từ trong ngực lấy ra một bức thư: “Mời ngươi đưa bức thư này đến Xích Dương Võ Quán, giao cho tiền bối Kim, quán chủ.”"
+    },
+    {
+      "id": 64,
+      "cn": "他语言客气，不因对方是小二而自重身份，但那种气势丝毫不减，让人感觉谁在他的眼里都一样，不管是小二，还是强者。",
+      "vi": "Lời lẽ của hắn khách sáo, không vì đối phương là tiểu nhị mà tự cao thân phận, nhưng khí thế lại không hề giảm, khiến người ta cảm thấy trong mắt hắn ai cũng như ai, bất kể là tiểu nhị hay cường giả."
+    },
+    {
+      "id": 65,
+      "cn": "众人暗自惊讶，这是哪来的高手？为何要找赤阳武馆之人？",
+      "vi": "Mọi người thầm kinh ngạc, đây là cao thủ nào đến? Vì sao lại tìm người của Xích Dương Võ Quán?"
+    },
+    {
+      "id": 66,
+      "cn": "赤阳武馆内，大比正如火如荼进行。",
+      "vi": "Bên trong Xích Dương Võ Quán, đại tỷ đang diễn ra sôi nổi."
+    },
+    {
+      "id": 67,
+      "cn": "武馆馆主金进贤陪在王策、单秀眉、孔昱等人身边，交流着各自对一场场比试的看法，点评著自身重视的少年。",
+      "vi": "Quán chủ Xích Dương Võ Quán, Kim Tiến Hiền, đứng bên cạnh Vương Sách, Đơn Tú Mi, Khổng Dực và những người khác, trao đổi quan điểm về từng trận đấu, bình luận về những thiếu niên mà hắn coi trọng."
+    },
+    {
+      "id": 68,
+      "cn": "他是资深九窍，邺都名宿，经常在周郡人杰榜上点评开窍，与王氏有着千丝万缕的关系，所以赤阳武馆能做到邺都八大，等同于王氏外门。",
+      "vi": "Hắn là lão bối Cửu Khiếu thâm niên, danh宿 tại Nghiệp Đô, thường xuyên bình luận về việc Khai Khiếu trên Nhân Bảng của Chu Quận, có quan hệ chằng chịt với Vương thị, cho nên Xích Dương Võ Quán có thể lọt vào Bát Đại của Nghiệp Đô, tương đương với ngoại môn của Vương thị."
+    },
+    {
+      "id": 69,
+      "cn": "“馆主，有人送信给你。”一名武师走了过来。",
+      "vi": "“Quán chủ, có người đưa thư cho ngài.” Một võ sư bước tới."
+    },
+    {
+      "id": 70,
+      "cn": "金进贤微微皱眉：“谁的信？”",
+      "vi": "Kim Tiến Hiền khẽ nhíu mày: “Thư của ai?”"
+    },
+    {
+      "id": 71,
+      "cn": "“不知。”武师摇头回答。",
+      "vi": "“Không rõ.” Võ sư lắc đầu đáp."
+    },
+    {
+      "id": 72,
+      "cn": "金进贤自重身份道：“你拆开看看。”",
+      "vi": "Kim Tiến Hiền tự trọng thân phận, nói: “Ngươi mở ra xem thử.”"
+    },
+    {
+      "id": 73,
+      "cn": "武师检视了一下书信，见没有问题，拆封展信，快速浏览。",
+      "vi": "Võ sư kiểm tra thư tín một lượt, thấy không có vấn đề gì, bèn bóc phong, trải thư ra, lướt mắt đọc nhanh."
+    },
+    {
+      "id": 74,
+      "cn": "突然，他脸色大变，双手略微颤抖地将信递给金进贤：“馆主，你看，你看……”",
+      "vi": "Đột nhiên, sắc mặt hắn biến đổi, hai tay hơi run rẩy đưa thư cho Kim Tiến Hiền: “Đoản chủ, ngài xem, ngài xem…”"
+    },
+    {
+      "id": 75,
+      "cn": "金进贤表情变得凝重，周围王策、孔昱等人的注意力也被吸引了过来。",
+      "vi": "Biểu tình của Kim Tiến Hiền trở nên ngưng trọng, sự chú ý của Vương Sách, Khổng Dực và những người xung quanh cũng bị cuốn theo."
+    },
+    {
+      "id": 76,
+      "cn": "接过信，金进贤大概一瞧，目光顿时凝固。",
+      "vi": "Nhận lấy thư, Kim Tiến Hiền liếc qua đại khái, ánh mắt lập tức đông cứng."
+    },
+    {
+      "id": 77,
+      "cn": "信上只有寥寥几行字，龙飞凤舞：",
+      "vi": "Trên thư chỉ có vài dòng chữ, rồng bay phượng múa:"
+    },
+    {
+      "id": 78,
+      "cn": "“闻金前辈之赤阳剑法雄浑捭阖，有剑如日，吐气似芒，名享邺都，晚辈不胜向往。”",
+      "vi": "“Nghe nói Xích Dương Kiếm Pháp của Kim tiền bối hùng hồn, khai hợp, có kiếm như nhật, thốc khí tựa mang, danh chấn Nghiệp Đô, hậu bối không kìm được lòng ngưỡng mộ.”"
+    },
+    {
+      "id": 79,
+      "cn": "“明日月圆，万花楼内，晚辈负刀带剑，恭候前辈。”",
+      "vi": "“Ngày mai trăng tròn, trong Vạn Hoa Lâu, hậu bối mang đao, đeo kiếm, cung hầu tiền bối.”"
+    },
+    {
+      "id": 80,
+      "cn": "“昨日处清净，人皆言‘雷刀狂僧’，今朝入红尘，去雷去僧，只做‘刀狂’，苏孟拜上。”",
+      "vi": "“Hôm qua ở chốn thanh tịnh, người đời đều gọi là ‘Lôi Đao Cuồng Tăng’. Hôm nay bước vào hồng trần, bỏ Lôi bỏ Tăng, chỉ còn là ‘Đao Cuồng’. Tô Mạnh bái thượng.”"
+    }
+  ]
+}

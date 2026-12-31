@@ -1,0 +1,25 @@
+{
+  "id": 444,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "17": {
+      "issue": "Đại từ nhảy ngôi từ 'em' sang 'cậu' không đồng nhất với các câu trước.",
+      "suggestion": "Đây là nội dung ở trang hai bài tập về nhà trước đó. Nghĩa là cả hai trang em đều chưa làm xong."
+    },
+    "23": {
+      "issue": "Cụm 'hốc mắt rỗng trong veo' hơi mâu thuẫn và ngô nghê khi miêu tả đầu lâu khô của A Cẩu.",
+      "suggestion": "hốc mắt trống rỗng"
+    },
+    "33": {
+      "issue": "Dịch '镜像寒霜' thành 'Sương Giá Phản Chiếu' chưa mượt bằng 'Sương Giá Gương' hoặc 'Sương Giá Ảo Ảnh', từ 'nhạt nhẽo' khi miêu tả ánh mắt nhìn cũng chưa chuẩn văn phong.",
+      "suggestion": "nhìn cô một cái hờ hững"
+    },
+    "45": {
+      "issue": "Dịch từ ‘本体’ thành ‘thể chính’ chưa tự nhiên trong ngữ cảnh này, nên dùng ‘thể gốc’ hoặc giữ nguyên ‘bản thể’ như các đoạn trước.",
+      "suggestion": "chúng ta chỉ tiêu diệt được những ‘sản phẩm’ xuất hiện trên mặt biển, mà không còn đủ sức mạnh để tiêu diệt ‘bản thể’ có thể vẫn đang ẩn nấp trong lòng đại dương sâu thẳm."
+    }
+  }
+}

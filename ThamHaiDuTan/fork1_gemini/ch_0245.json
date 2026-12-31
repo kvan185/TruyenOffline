@@ -1,0 +1,29 @@
+{
+  "id": 245,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '笔' trong cụm 'một笔 giao dịch'",
+      "suggestion": "Một giao dịch"
+    },
+    "28": {
+      "issue": "Dùng từ 'lại' (Duncan lại không lên tiếng) không phù hợp ngữ cảnh, câu gốc thể hiện việc Duncan im lặng, không nói gì thêm.",
+      "suggestion": "Duncan không lên tiếng nữa."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '凝滞' trong câu tiếng Việt.",
+      "suggestion": "Nhưng đột nhiên, ánh mắt của Duncan khựng lại."
+    },
+    "42": {
+      "issue": "Thiếu từ 'cửa' ở cụm 'Trong cửa nhìn ra ngoài cửa sổ'",
+      "suggestion": "Trong cửa hàng nhìn ra ngoài cửa sổ không được sao"
+    },
+    "44": {
+      "issue": "Dịch chưa sát nghĩa '别唯恐天下不乱了', 'lắng lo thế giới sẽ đổ vỡ' không chuẩn bằng 'thế giới chưa đủ loạn hay sao'",
+      "suggestion": "Đừng có chê thiên hạ chưa đủ loạn nữa, thế giới hòa bình chẳng phải tốt hơn sao."
+    }
+  }
+}

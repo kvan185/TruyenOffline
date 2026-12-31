@@ -1,0 +1,133 @@
+{
+  "id": 144,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 14,
+  "flagged_count": 31,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'nhu mì' chưa chuẩn xác cho '保守' (bảo thủ/truyền thống) trong bối cảnh muốn tìm nhiều kiểu phụ nữ (thanh thuần, yêu kiều, lạnh lùng, kín đáo/truyền thống).",
+      "suggestion": "Thay 'nhu mì' thành 'kín đáo' hoặc 'truyền thống'."
+    },
+    "5": {
+      "issue": "Lỗi chính tả 'cơ hùm' hoặc gõ nhầm chữ 'h/t' thành '机含' (cơ hội).",
+      "suggestion": "Sửa 'không còn cơ hội né tránh' thay vì 'không còn cơ hùm/cơ khiếu'."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '顺着' chưa được dịch.",
+      "suggestion": "Sửa thành 'máu tươi chảy dọc theo thân đao'."
+    },
+    "15": {
+      "issue": "Từ '送贴' (Tống thiếp/Tống thiệp) trong ngữ cảnh kiếm pháp là thế kiếm đưa thiếp mời/gửi thiếp, dịch là 'đưa tiễn' chưa sát nghĩa chiêu thức.",
+      "suggestion": "Có thể dịch là 'thế đưa thiếp' hoặc giữ nguyên sắc thái chiêu thức."
+    },
+    "16": {
+      "issue": "Lẫn lộn từ Hán Việt và tiếng Việt trong cụm 'chuông trống đồng vang'.",
+      "suggestion": "Sửa thành 'chuông trống tề minh' hoặc 'chuông trống cùng vang'."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '明净' chưa dịch hoàn toàn.",
+      "suggestion": "Sửa thành 'thuần khiết mà minh bạch' hoặc 'thuần tịnh mà trong sáng'."
+    },
+    "20": {
+      "issue": "Dịch chưa thoát ý đoạn '罗辉罗当家', lạm dụng lặp tên và danh xưng 'La Gia Gia' không thuần Việt.",
+      "suggestion": "Phía sau, mấy tên cao thủ Khai Khiếu cùng đám mã tặc bình thường còn sót lại đuổi sát gót, chỉ thấy trước mặt thỏ bật ưng chao, đao quang kiếm ảnh, trận chiến đã nhanh chóng kết thúc. Thế nhưng, cỗ chiến xa hung mãnh kia vẫn tiếp tục tiến lên, vô pháp ngăn cản; mà đệ nhất cao thủ dưới trướng thủ lĩnh Cửu Khiếu, Bát Khiếu – đại đương gia La Huy – lại ngửa mặt ngã xuống, mặt mày kinh hãi, không còn hơi thở!"
+    },
+    "22": {
+      "issue": "Lỗi lặp danh xưng và cấu trúc 'toàn mặt kinh hoàng', 'chết ở cuối câu'.",
+      "suggestion": "Đại đương gia La Huy từng có kỳ ngộ, được truyền thừa chân ý của một chiêu đao pháp Ngoại Cảnh, ngộ ra và nắm giữ chiêu thức 'Băng Tuyết Xích Cốt' này. Dù là thủ lĩnh Bát Khiếu đối mặt với hắn cũng không dám chắc thắng, vậy mà hôm nay, trước mặt một tên man di trông rất trẻ tuổi, hắn chỉ chống đỡ được mấy nhịp thở đã ngã xuống mạng vong!"
+    },
+    "32": {
+      "issue": "Cụm từ 'sọ đầu hắn' nghe cứng và không tự nhiên trong văn phong kiếm hiệp.",
+      "suggestion": "Đột nhiên, một bóng người từ ngoài sân 'bay' vào, đại bàng giương cánh, đôi móng giáng xuống, trùm kín toàn thân Mạnh Kỳ, dường như muốn xé toạc đỉnh đầu hắn."
+    },
+    "37": {
+      "issue": "Từ 'mặt善' dịch thành 'mặt mũi hiền lành' chưa chuẩn xác trong ngữ cảnh nhận dạng kẻ thù đang đằng đằng sát khí.",
+      "suggestion": "Tên tiểu tử này trông quen mặt mà thù hận ngút trời, hung thần phía sau rõ ràng đang vận dụng Kim Chung Tráo hoặc Kim Cương Bất Hoại Thần Công, mình nào còn không đoán ra thân phận của chúng?"
+    },
+    "40": {
+      "issue": "Từ 'trái chân' sai cấu trúc tiếng Việt, nguyên văn '左脚前跨' là chân trái bước lên trước.",
+      "suggestion": "chân trái bước tới"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'T窍' trong 'Thất T窍'.",
+      "suggestion": "Thất Khiếu"
+    },
+    "43": {
+      "issue": "Từ 'lợi chấu' dùng từ Hán Việt không mượt, '爪' ở đây là trảo (móng vuốt).",
+      "suggestion": "móng vuốt"
+    },
+    "44": {
+      "issue": "Cụm 'không đỡ đỡ' bị lặp từ.",
+      "suggestion": "không hề đỡ"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'T窍' trong 'Thất T窍'.",
+      "suggestion": "Thất Khiếu"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'T窍' trong 'Thất T窍'; 'tâm mi' nên dịch là mày tâm hoặc ấn đường.",
+      "suggestion": "Thất Khiếu, ấn đường"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'T窍' trong 'Thất T窍'.",
+      "suggestion": "Thất Khiếu"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'T窍' trong 'Thất T窍'.",
+      "suggestion": "Thất Khiếu"
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'T窍' trong 'Thất T窍'.",
+      "suggestion": "Thất Khiếu"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Cụm 'chết oan uổng' chưa sát nghĩa '横死' (chết thảm/chết bất đắc kỳ tử do ngoại lực).",
+      "suggestion": "chết thảm"
+    },
+    "61": {
+      "issue": "Dính từ convert: 'đem'; Thiếu sót nghĩa của từ 'trong lòng muốn tìm...': bản gốc '想要找个地方' chỉ là muốn tìm một nơi, chữ 'trong lòng' (心里) không có trong bản gốc, đồng thời 'đem hắn đi' dịch từ '带着他离开' chưa mượt.",
+      "suggestion": "“Mang theo hắn rời đi?” Cố Trường Thanh ngẩng đầu nhìn Mạnh Kỳ, muốn tìm một nơi thật tốt để tra tấn Khang Chi, tất nhiên, tiền đề là không ảnh hưởng đến việc thoát thân."
+    },
+    "62": {
+      "issue": "Thêm từ 'trầm giọng' không có trong bản gốc.",
+      "suggestion": "Sắc mặt Mạnh Kỳ không đổi, đáp: “Không thể trốn.”"
+    },
+    "63": {
+      "issue": "Dùng từ 'chạy' chưa sát khí thế võ hiệp bằng 'trốn' hoặc 'chạy trốn'.",
+      "suggestion": "Một khi trốn là lộ sơ hở!"
+    },
+    "73": {
+      "issue": "Lỗi gõ phím 'Hồng đầu ư' do dính chữ Hán '窍' hoặc lỗi hiển thị.",
+      "suggestion": "“Hồng đầu lĩnh!”"
+    },
+    "74": {
+      "issue": "Lỗi tương tự câu 73.",
+      "suggestion": "“Hồng đầu lĩnh cũng chết rồi…”"
+    },
+    "75": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phím 'Thất T窍' bị lẫn chữ Hán.",
+      "suggestion": "Chỉ hai cao thủ Thất Khiếu duy nhất trong doanh trại đều đã bị giết..."
+    },
+    "77": {
+      "issue": "Từ 'phịch một tiếng' lặp lại âm thanh ở câu 68 và 72, trong khi bản gốc dùng '哗啦一下' (ào một tiếng/soạt một cái).",
+      "suggestion": "Sau khi liên tục ném ra hai xác chết, Mạnh Kỳ soạt một tiếng xé toạc vạt áo trái, cởi trần..."
+    },
+    "79": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch '狰狞'.",
+      "suggestion": "Thấy có người từ trong sân bước ra, đám đạo tặc không kìm được lùi lại một bước, rồi nhìn thấy một thiếu niên để trần ngực trái và bả vai, vết thương trên ngực hắn dữ tợn đáng sợ, máu tươi nhuộm đỏ một mảng..."
+    },
+    "85": {
+      "issue": "Dùng từ 'năng lực' chưa chuẩn văn phong võ hiệp khi dịch 外景之能 (tài năng/thần thông/uy năng cấp Ngoại Cảnh), lặp từ 'hơn nữa' trong câu.",
+      "suggestion": "Hai tên đầu mục Thất Huyệt đều không đủ sức chống cự, trong chớp mắt đã bị giết chết. Bản thân bọn chúng thì tính là gì? Hơn nữa, Khang Chi quân sư dường như cũng đã bỏ mạng, lại thêm đối phương có uy năng của cấp Ngoại Cảnh!"
+    },
+    "89": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt chữ Hán '狼狈' cuối câu.",
+      "suggestion": "Cố Trường Thanh đứng bên cửa, thần sắc ngơ ngác nhìn cảnh tượng này, Mạnh Kỳ lại có thể một mình đuổi cho gần trăm người chật vật tháo chạy!"
+    }
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "id": 150,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 4,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 11,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 16,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 17,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 39,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 62,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第一章 仗剑江湖闲散意",
+      "vi": "Chương 1: Trượng Kiếm Giang Hồ Nhàn Tản Ý"
+    },
+    {
+      "id": 1,
+      "cn": "袅袅升起的热气，鲜香滚烫的汤水，细如发丝的面条，漂浮着的几片绿色，带来视觉嗅觉与味觉的全方位享受。",
+      "vi": "Hơi nóng nghi ngút bốc lên, nước súp nóng hổi thơm lừng, sợi mì mảnh như tơ tóc, vài lá rau xanh lơ lửng, mang đến sự tận hưởng toàn diện cho thị giác, khứu giác và vị giác."
+    },
+    {
+      "id": 2,
+      "cn": "孟奇毫无形象地蹲在面摊前，捧著一碗汤面，吃得热火朝天，不断地发出哧溜哧溜的声音。",
+      "vi": "Mạnh Kỳ chẳng giữ chút hình tượng nào, ngồi xổm trước sạp mì, ôm bát súp mì ăn ngon lành, liên tục phát ra tiếng hít mì xèo xèo."
+    },
+    {
+      "id": 3,
+      "cn": "咕噜咕噜，他喝完面汤，意犹未尽地舔了舔嘴唇，转头对面摊主人道：“再来一碗！”",
+      "vi": "Ồ ồ, hắn uống cạn nước súp, liếm môi còn lưu luyến, quay đầu nói với chủ sạp mì: “Thêm một bát nữa!”"
+    },
+    {
+      "id": 4,
+      "cn": "果然，江湖传言非虚，秦山城最好的美食便是龙须面，而最美味的龙须面当属秦山六扇门外的谢老头面摊，今日一试，真真名不虚传，鲜、香、劲、弹、细，无一不足！",
+      "vi": "Quả nhiên, lời đồn giang hồ không sai, mỹ thực tốt nhất ở Tần Sơn Thành chính là Long T须 Mì, mà Long T须 Mì ngon nhất phải kể đến sạp mì của lão họ Tạ bên ngoài Lục Phiến Môn Tần Sơn, hôm nay nếm thử, quả thật danh bất hư truyền, tươi, thơm, dai, giòn, mảnh, không thiếu thứ gì!"
+    },
+    {
+      "id": 5,
+      "cn": "“好咧！”谢老头热情地回答，麻利地调著汤底，顺口问道，“小哥，可是来等最新的天地人榜名单？你看起来不像啊？”",
+      "vi": "“Được rồi!” Lão họ Tạ nhiệt tình đáp lời, thoăn thoắt điều chỉnh nước dùng, thuận miệng hỏi: “Thiếu gia, có phải đến chờ danh sách Thiên Địa Nhân Bảng mới nhất không? Xem ra không giống nhỉ?”"
+    },
+    {
+      "id": 6,
+      "cn": "春末夏初，刚麻麻亮的清晨依然有点冷，孟奇习惯性地呵了口气，笼著双手笑道：“怎么不像了？”",
+      "vi": "Cuối xuân đầu hạ, buổi sớm mai vừa hửng sáng vẫn còn hơi lạnh, Mạnh Kỳ theo thói quen hà hơi, khoanh tay cười nói: “Sao lại không giống?”"
+    },
+    {
+      "id": 7,
+      "cn": "他半点也不介意对方只是巷口买面的老头，随和自然地反问著，不像占满了面摊位置的那些江湖豪客，只顾吹自己的牛，瞧不起谢老头。",
+      "vi": "Hắn không hề để ý đối phương chỉ là ông lão bán mì ở đầu hẻm, tùy hòa tự nhiên hỏi ngược lại, không giống như đám hào khách giang hồ chiếm đầy chỗ ngồi ở sạp mì, chỉ biết khoe khoang, coi thường lão họ Tạ."
+    },
+    {
+      "id": 8,
+      "cn": "在六扇门外做生意，来往大多数肯定是江湖之人，谢老头难得遇到孟奇这么斯文有礼的少年，笑呵呵地道：“小哥你腰悬长剑，背上包裹极大，似乎藏有别的兵器，正常而言，肯定是行走江湖的年轻侠士，可他们都自重身份，若没有位置，宁愿等著，也不会直接蹲下来吃·只有地痞流氓、码头苦力才不会介意。”",
+      "vi": "Làm ăn bên ngoài Lục Phiến Môn, người qua lại phần lớn là giang hồ, lão họ Tạ hiếm khi gặp thiếu niên văn nhã lịch sự như Mạnh Kỳ, cười hề hề nói: “Thiếu gia lưng đeo trường kiếm, trên lưng ba lô rất lớn, dường như giấu thêm binh khí khác, bình thường mà nói, chắc chắn là hiệp sĩ trẻ tuổi đi lại giang hồ, nhưng bọn họ đều tự trọng thân phận, nếu không có chỗ ngồi, thà đợi cũng không chịu ngồi xổm ăn, chỉ có bọn lưu manh, phu vác ở bến tàu mới không để ý.”"
+    },
+    {
+      "id": 9,
+      "cn": "“不过，看小哥你长得这么俊俏，怕是哪家哪府出来的公子吧？”",
+      "vi": "“Nhưng, xem thiếu gia đẹp trai thế này, e là công tử nhà nào đó ra ngoài chứ?”"
+    },
+    {
+      "id": 10,
+      "cn": "孟奇哈哈一笑：“猜对了，我就是地痞流氓。”",
+      "vi": "Mạnh Kỳ cười ha hả: “Đoán đúng rồi, ta chính là lưu manh.”"
+    },
+    {
+      "id": 11,
+      "cn": "反正这里没人认识自己，要形象有什么用？比得过如此好吃的龙须面吗？",
+      "vi": "Dẫu sao ở đây không ai biết mình, giữ hình tượng làm gì? So được với Long T须 Mì ngon thế này sao?"
+    },
+    {
+      "id": 12,
+      "cn": "当然，若是有人认出自己，那风度飘飘的少侠形象还是要保持的。",
+      "vi": "Tất nhiên, nếu có người nhận ra mình, hình tượng thiếu hiệp phong thái phiêu dật vẫn phải giữ."
+    },
+    {
+      "id": 13,
+      "cn": "他俊秀文气，腰悬冰阙剑，著青衫，戴纱帽·假发柔顺，若非蹲在面摊前吃得稀里哗啦，肯定会被当做世家公子哥。",
+      "vi": "Hắn tuấn tú văn nhã, lưng đeo Băng Khuyết Kiếm, mặc áo xanh, đội mũ sa, tóc giả mềm mại, nếu không ngồi xổm trước sạp mì ăn ầm ĩ, chắc chắn sẽ bị coi là công tử thế gia."
+    },
+    {
+      "id": 14,
+      "cn": "自与江芷微告别后，孟奇乘船南下，穿西州，过陇州，抵达了这陇州南部、桓州东北、华洲西南交界的秦山城·打算先顺流往东，去华洲南部、宁州北面的真武派转转，蹭张远山几天吃喝，交流感情，然后转道而回，入桓州，到周郡，寻被派到了周郡附近小城做主事的齐正言——张远山树大招风·又有家族压在上面，哪有和没什么管束的齐正言吃香喝辣自在？",
+      "vi": "Từ khi từ biệt Giang Chỉ Vi, Mạnh Kỳ đi thuyền xuống nam, xuyên qua Tây Châu, qua Long Châu, đến Tần Sơn Thành ở nơi giao nhau giữa phía nam Long Châu, phía đông bắc Hoàn Châu, phía tây nam Hoa Châu. Dự định trước tiên thuận dòng về đông, đến Chân Võ Phái ở phía nam Hoa Châu, phía bắc Ninh Châu chơi một vòng, ăn uống nhờ Trương Viễn Sơn vài ngày, giao lưu tình cảm, rồi đổi đường trở về, vào Hoàn Châu, đến Chu Quận, tìm Tề Chính Ngôn được phái đến thành nhỏ gần Chu Quận làm chủ sự — Trương Viễn Sơn cây lớn gió to, lại có gia tộc đè lên, nào có bằng Tề Chính Ngôn ít bị ràng buộc mà ăn ngon uống sướng tự tại?"
+    },
+    {
+      "id": 15,
+      "cn": "这一带乃桓州地貌的延续，山势险峻，水流湍急，资源藏于深山，行商很是艰难，因此民风彪悍·武风却不盛，而秦山与附近周山、齐水等并称“三山四水”。",
+      "vi": "Vùng này là sự tiếp nối địa mạo Hoàn Châu, núi non hiểm trở, dòng nước cuồn cuộn, tài nguyên ẩn trong núi sâu, thương nhân đi lại rất khó khăn, vì vậy phong tục dân gian hung hãn, nhưng võ phong không thịnh, mà Tần Sơn cùng Chu Sơn, Tề Thủy gần đó được gọi chung là “Tam Sơn Tứ Thủy”."
+    },
+    {
+      "id": 16,
+      "cn": "谢老头听见孟奇的回答，笑着摇了摇头，显然没有当真，挑起龙须面，装入碗中·末了还给孟奇加了一颗卤蛋。",
+      "vi": "Lão họ Tạ nghe câu trả lời của Mạnh Kỳ, cười lắc đầu, rõ ràng không tin, gắp Long T须 Mì, cho vào bát, cuối cùng còn thêm cho Mạnh Kỳ một quả trứng ngâm."
+    },
+    {
+      "id": 17,
+      "cn": "“谢啦。”孟奇也不客气，接过龙须面，重新蹲在面摊前，狼吞虎咽起来，眼角余光看着“六扇门”的大门。",
+      "vi": "“Cảm ơn.” Mạnh Kỳ cũng không khách sáo, nhận Long T须 Mì, lại ngồi xổm trước sạp mì, ăn ngấu nghiến, mắt liếc nhìn cánh cổng “Lục Phiến Môn”."
+    },
+    {
+      "id": 18,
+      "cn": "因为武道昌盛，大晋和北周的捕快职能早早便从衙门分化出来，成为与衙门并立的六扇门，办公做事的地方往往是城中一南一北。",
+      "vi": "Vì võ đạo hưng thịnh, chức năng bắt giữ của Đại Tấn và Bắc Chu sớm được tách khỏi nha môn, trở thành Lục Phiến Môn song song với nha môn, nơi làm việc thường là một nam một bắc trong thành."
+    },
+    {
+      "id": 19,
+      "cn": "而孟奇是听说神都六扇门总部新排的天地人榜今日将在秦山城张贴，才早早来等待，看自家有否排上·绰号如何。",
+      "vi": "Mà Mạnh Kỳ nghe nói Thiên Địa Nhân Bảng mới do tổng bộ Lục Phiến Môn Thần Đô sắp xếp sẽ được dán ở Tần Sơn Thành hôm nay, nên đến sớm chờ xem nhà mình có được xếp vào không, biệt hiệu ra sao."
+    },
+    {
+      "id": 20,
+      "cn": "因为大晋皇室、世家与门派势力相差仿佛，对各州各郡的掌控能力很强·有完善的联系网络，包括飞禽和快马，而不少外景高手的武功特殊，内天地与外天地交汇后于远程交流、传影记形上有擅长，加上道路不同的奇人异士，所以六扇门总部号称“天地人榜消息，三日之内，郡城必达，七日之内，县城必有。”",
+      "vi": "Bởi vì thế lực hoàng thất, thế gia và các môn phái Đại Tấn cân bằng nhau, khả năng kiểm soát các châu, quận rất mạnh, lại có mạng lưới liên lạc hoàn chỉnh, bao gồm cả chim ưng và mã tốc, hơn nữa không ít cao thủ Ngoại Cảnh sở hữu võ công đặc dị, sau khi nội thiên địa giao hòa với ngoại thiên địa, họ có sở trường trong việc giao lưu từ xa, truyền ảnh ghi hình, cộng thêm những kỳ nhân dị sĩ lưu lạc khắp nơi, nên tổng bộ Lục Phiến Môn tự xưng: “Tin tức Thiên, Địa, Nhân Bảng, ba ngày nhất định đến được quận thành, bảy ngày nhất định có mặt tại huyện thành.”"
+    },
+    {
+      "id": 21,
+      "cn": "哧溜哧溜，孟奇蹲在地上，边吃边看着对面大门，像是街头巷尾无所事事的懒汉。",
+      "vi": "Chụt chụt, Mạnh Kỳ ngồi xổm trên đất, vừa ăn vừa nhìn cánh cổng lớn đối diện, trông chẳng khác nào một kẻ lười biếng vô sự ở đầu đường xó chợ."
+    },
+    {
+      "id": 22,
+      "cn": "“小哥，天地人榜还没出来？”哒哒哒，两匹棕黄色的马停在了孟奇面前，其中一位马主人是声音幼嫩的少女，娇小玲珑，容颜讨喜。",
+      "vi": "“Tiểu ca, Thiên Địa Nhân Bảng vẫn chưa công bố sao?” Cộc cộc cộc, hai con ngựa màu nâu vàng dừng lại trước mặt Mạnh Kỳ, trong đó một người cưỡi ngựa là thiếu nữ có giọng nói non nớt, dáng vẻ nhỏ nhắn xinh xắn, dung mạo dễ thương."
+    },
+    {
+      "id": 23,
+      "cn": "另外一匹马上坐着的是背负长剑的年轻男子，他头发扎起，系著英雄巾，一身黑色劲装穿得一丝不茍，眉毛如剑，脸庞棱角分明。",
+      "vi": "Ngồi trên con ngựa còn lại là một nam tử trẻ tuổi, lưng đeo trường kiếm, tóc buộc gọn, đầu quấn anh hùng khâm, toàn thân mặc bộ võ phục màu đen chỉnh tề, lông mày sắc như kiếm, gương mặt góc cạnh rõ ràng."
+    },
+    {
+      "id": 24,
+      "cn": "他们两人问话的态度完全是将孟奇当做了看热闹的江湖闲人。",
+      "vi": "Thái độ hỏi han của hai người hoàn toàn coi Mạnh Kỳ như một kẻ giang hồ nhàn rỗi đang đứng xem náo nhiệt."
+    },
+    {
+      "id": 25,
+      "cn": "孟奇咕噜喝了口汤，看着两人，摇了摇头：“反正我没看到出来。”",
+      "vi": "Mạnh Kỳ ực một ngụm canh, nhìn hai người rồi lắc đầu: “Dù sao ta cũng chưa thấy công bố.”"
+    },
+    {
+      "id": 26,
+      "cn": "话音刚落，就见六扇门左侧两扇打开，戴黑帽、穿红服、腰跨长刀的捕快拿着黄色纸张走了出来。",
+      "vi": "Lời vừa dứt, hai cánh cửa bên trái Lục Phiến Môn mở ra, một tên bắt phách đội mũ đen, mặc áo đỏ, hông đeo trường đao, tay cầm tờ giấy vàng bước ra."
+    },
+    {
+      "id": 27,
+      "cn": "轰的一下，面摊上的江湖好汉们沸腾了，给银子的给银子，冲过去的冲过去，似乎想早点知道天地人榜，早点回去多份谈资。",
+      "vi": "Ồ một tiếng, những hảo hán giang hồ tại quán mì sôi sục, người thì ném bạc, người thì xông tới, dường như muốn biết sớm tin tức Thiên Địa Nhân Bảng để sớm trở về có thêm đề tài bàn tán."
+    },
+    {
+      "id": 28,
+      "cn": "“跑这么快有什么用？真正能上榜的谁会亲自来看？”系著英雄巾的年轻男子鄙夷地看着这些普通江湖人士。",
+      "vi": "“Chạy nhanh có ích gì? Kẻ thực sự có thể lên bảng ai lại đích thân đến xem?” Nam tử quấn anh hùng khâm khinh miệt nhìn đám giang hồ bình thường này."
+    },
+    {
+      "id": 29,
+      "cn": "娇小少女笑呵呵地道：“大家都好奇嘛，我也很好奇这次会有什么变动，或许有哪位宗师或少侠强势崛起呢？”",
+      "vi": "Thiếu nữ nhỏ nhắn cười hì hì nói: “Mọi người đều tò mò mà, ta cũng rất tò mò lần này sẽ có biến động gì, biết đâu có vị tông sư hay thiếu hiệp nào trỗi dậy mạnh mẽ nhỉ?”"
+    },
+    {
+      "id": 30,
+      "cn": "“嗯，那我们也过去。”年轻男子和颜悦色地对少女说道。",
+      "vi": "“Ừ, vậy chúng ta cũng qua xem.” Nam tử trẻ tuổi ôn hòa nói với thiếu nữ."
+    },
+    {
+      "id": 31,
+      "cn": "两人跳下马，将它们系于马桩，微用轻功，越过了大部分人，抢在了前面。",
+      "vi": "Hai người nhảy xuống ngựa, buộc chúng vào cọc, vận dụng chút khinh công, vượt qua đại đa số mọi người, chen lên phía trước."
+    },
+    {
+      "id": 32,
+      "cn": "“小哥，你跑得挺快嘛。”少女这才发现孟奇端著汤面，边吃边走，居然排在前列。",
+      "vi": "“Tiểu ca, ngươi chạy nhanh ghê.” Thiếu nữ lúc này mới phát hiện Mạnh Kỳ cầm tô mì súp, vừa ăn vừa đi, vậy mà đã xếp ở hàng đầu."
+    },
+    {
+      "id": 33,
+      "cn": "哧溜哧溜，孟奇停下筷子，似笑非笑地道：“江湖人送外号，飞毛腿。”",
+      "vi": "Chụt chụt, Mạnh Kỳ dừng đũa, cười nửa miệng nói: “Giang hồ tặng biệt hiệu, Phi Mao Thối.”"
+    },
+    {
+      "id": 34,
+      "cn": "飞毛腿······少女皱起眉头，这外号好奇怪。",
+      "vi": "Phi Mao Thối... Thiếu nữ nhíu mày, biệt hiệu này nghe kỳ lạ quá."
+    },
+    {
+      "id": 35,
+      "cn": "年轻男子哼了一声：“街头闲人能有什么外号？”",
+      "vi": "Nam tử trẻ tuổi hừ một tiếng: “Kẻ nhàn rỗi đầu đường xó chợ mà có biệt hiệu gì?”"
+    },
+    {
+      "id": 36,
+      "cn": "孟奇也不解释，笑呵呵地走到照壁前，仔细地看了起来，天榜常年没有变化，而地榜，师父排进了前六十。",
+      "vi": "Mạnh Kỳ cũng không giải thích, cười hì hì bước đến trước bức tường soi, chăm chú nhìn. Thiên Bảng thường năm không có biến động, còn Địa Bảng, sư phụ đã lọt vào top sáu mươi."
+    },
+    {
+      "id": 37,
+      "cn": "看完地榜，他转到了人榜照壁前·娇小玲珑的少女、头戴英雄巾的年轻男子以及之前大部分江湖好汉都聚集在这里，对他们来说，天榜的神仙，地榜的高人，都距离自己太远太远，稍微看一看，了解一下就行了，重点还是人榜，这是他们不少人奋斗的目标！",
+      "vi": "Xem xong Địa Bảng, hắn quay sang trước bức tường soi Nhân Bảng. Thiếu nữ nhỏ nhắn, nam tử trẻ tuổi quấn anh hùng khâm cùng đại đa số hảo hán giang hồ trước đó đều tụ tập ở đây. Đối với họ, thần tiên trên Thiên Bảng, cao nhân trên Địa Bảng đều quá xa vời, chỉ cần liếc qua, hiểu biết chút là đủ, trọng tâm vẫn là Nhân Bảng, đây là mục tiêu phấn đấu của không ít người trong số họ!"
+    },
+    {
+      "id": 38,
+      "cn": "“‘无形剑，何九，‘算尽苍生，王思远·‘狼王，铁升，‘大罗妖女，顾小桑，‘刀气长河，严冲，‘佛心掌，玄真，‘欢喜头陀，行一，‘无妄地仙，曹娥，‘震惊百里，蒋横川·‘绝剑仙子，江芷微，哇，洗剑阁江芷微才下山没多久就排进前十了！”随着有人念出外号加名字，一声声惊叹在照壁前响起。",
+      "vi": "“Vô Hình Kiếm, Hà Cửu; Toán Tận Thương Sinh, Vương Tư Viễn; Lang Vương, Thiết Thăng; Đại La Yêu Nữ, Cố Tiểu Tang; Đao Khí Trường Hà, Nghiêm Sùng; Phật Tâm Chưởng, Huyền Chân; Hỷ Lạc Đầu Đà, Hành Nhất; Vô Vọng Địa Tiên, Tào Nga; Kinh Kinh Bách Lý, Giang Hoành Xuyên; Tuyệt Kiếm Tiên Tử, Giang Chỉ Vi. Ôi, Giang Chỉ Vi của Tẩy Kiếm Các vừa xuống núi chưa lâu đã lọt vào top mười!” Theo tiếng đọc ra biệt hiệu kèm tên, những tiếng kinh ngạc vang lên trước bức tường soi."
+    },
+    {
+      "id": 39,
+      "cn": "虽然江芷微之名早就随着下山游历的洗剑阁弟子，随着当初观看新秀比斗的各派长辈传扬江湖，早早登上人榜，但谁都没想到，才下山一个多月·她就直接进入前十，端得骇人！",
+      "vi": "Tuy danh tiếng Giang Chỉ Vi đã sớm lan truyền khắp giang hồ cùng với các đệ tử Tẩy Kiếm Các xuống núi du lịch, cùng với các trưởng lão các phái từng xem thi đấu tân秀, sớm lên Nhân Bảng, nhưng ai cũng không ngờ, mới xuống núi hơn một tháng, nàng đã trực tiếp tiến vào top mười, quả thực kinh người!"
+    },
+    {
+      "id": 40,
+      "cn": "再一看战绩，所有人都无话可说，“照日邪剑”乃成名多年的左道高手，虽然始终迈不过半步外景的槛，可也九窍齐开，经验丰富·居然被江芷微正面战斗，一对一搏杀，她的实力可见一斑，而之后的战绩更加证明了这一点。",
+      "vi": "Nhìn lại thành tích, mọi người đều không còn lời nào để nói. “Chiếu Nhật Tà Kiếm” vốn là cao thủ tà đạo lừng danh nhiều năm, tuy luôn không thể vượt qua ngưỡng Bán Bộ Ngoại Cảnh, nhưng đã Khai Khiếu chín khiếu, kinh nghiệm phong phú, vậy mà lại bị Giang Chỉ Vi đối đầu trực diện, đơn độc giao phong, thực lực của nàng có thể thấy rõ mồn một, mà thành tích sau đó càng chứng minh điều này."
+    },
+    {
+      "id": 41,
+      "cn": "“我还是第一次看到仅开六窍之人就进入前十的。”娇小少女双目放光地惊叹道。",
+      "vi": "“Ta lần đầu tiên thấy người chỉ mới mở sáu khiếu đã lọt vào top mười.” Cô gái nhỏ nhắn đôi mắt sáng rực, kinh ngạc thốt lên."
+    },
+    {
+      "id": 42,
+      "cn": "年轻男子笑道：“‘天外神剑，苏无名苏前辈六窍的时候好像也进了前十，真是师徒相传。”",
+      "vi": "Chàng trai trẻ cười nói: “‘Thiên Ngoại Thần Kiếm’ Tô Vô Danh, khi còn ở cảnh giới sáu khiếu dường như cũng từng lọt vào top mười, quả là sư đồ tương truyền.”"
+    },
+    {
+      "id": 43,
+      "cn": "人榜有两个惯例，年满三十五或踏入半步外景·自动下榜，所以前九都是八九窍的高手，江芷微的六窍实在醒目——打破生死玄关，踏上天地之桥，乃开窍往外景突破最艰难的一步，相对而言，只要基础无错，内外天地交汇会简单不少，因此半步外景不入人榜。",
+      "vi": "Nhân Bảng có hai quy ước: đủ ba mươi lăm tuổi hoặc bước vào Bán Bộ Ngoại Cảnh sẽ tự động rớt khỏi bảng, cho nên chín vị đứng đầu đều là cao thủ tám, chín khiếu. Sáu khiếu của Giang Chỉ Vi thực sự nổi bật — phá vỡ sinh tử huyền quan, đặt chân lên cầu nối thiên địa, là bước khó khăn nhất trong việc từ Khai Khiếu đột phá sang Ngoại Cảnh. Tương đối mà nói, chỉ cần nền tảng không sai, sự giao hội giữa nội ngoại thiên địa sẽ đơn giản hơn nhiều, do đó Bán Bộ Ngoại Cảnh không được ghi vào Nhân Bảng."
+    },
+    {
+      "id": 44,
+      "cn": "当然，所有人毫无疑问地相信·人榜前十的年轻才俊都有搏杀半步外景的实力。",
+      "vi": "Tất nhiên, mọi người đều không chút nghi ngờ tin rằng những tài tử trẻ tuổi trong top mười Nhân Bảng đều có thực lực đủ để giao phong với Bán Bộ Ngoại Cảnh."
+    },
+    {
+      "id": 45,
+      "cn": "“江女侠一定是专心于剑的冷酷剑客，就像苏无名苏前辈一样。”娇小玲珑的少女仿佛亲眼见过江芷微般说道。",
+      "vi": "“Giang nữ hiệp nhất định là kiếm khách lạnh lùng chuyên tâm vào kiếm đạo, giống như Tô Vô Danh tiền bối vậy.” Cô gái nhỏ nhắn dường như đã từng tận mắt nhìn thấy Giang Chỉ Vi, nói như vậy."
+    },
+    {
+      "id": 46,
+      "cn": "“额……”孟奇很想代江芷微对她说一句·对不起，让你失望了，我一点也不冷酷。",
+      "vi": "“À…” Mạnh Kỳ rất muốn thay Giang Chỉ Vi nói với nàng: xin lỗi, đã làm nàng thất vọng, ta không hề lạnh lùng chút nào."
+    },
+    {
+      "id": 47,
+      "cn": "“怎么？你不相信？”少女耳朵很灵，不太乐意地问道。",
+      "vi": "“Sao vậy? Ngươi không tin?” Cô gái tai thính, hơi bất mãn hỏi."
+    },
+    {
+      "id": 48,
+      "cn": "年轻男子也帮忙说道：“只有专心于剑的剑客，才可能在六窍就拥有如此可怕的剑法，虽然都说江女侠是绝色之姿，但冷美人也是美人。”",
+      "vi": "Chàng trai trẻ cũng lên tiếng giúp: “Chỉ có kiếm khách chuyên tâm vào kiếm đạo mới có thể sở hữu kiếm pháp đáng sợ như vậy ở cảnh giới sáu khiếu. Tuy ai cũng nói Giang nữ hiệp có dung mạo tuyệt sắc, nhưng mỹ nhân lạnh lùng cũng là mỹ nhân.”"
+    },
+    {
+      "id": 49,
+      "cn": "“好吧。”孟奇无可无不可。",
+      "vi": "“Được thôi.” Mạnh Kỳ bất đắc dĩ chấp nhận."
+    },
+    {
+      "id": 50,
+      "cn": "少女争论赢了，很是得意，指着人榜叹道：“可惜啊，前十只有三位出自大宗门、大世家之外，实在让人沮丧，所以我最佩服严少侠和蒋少侠。”",
+      "vi": "Cô gái thắng cuộc tranh luận, rất đắc ý, chỉ vào Nhân Bảng thở dài: “Tiếc thay, top mười chỉ có ba người xuất thân từ ngoài các tông môn lớn, thế gia lớn, thật đáng thất vọng. Cho nên ta kính phục Nghiêm thiếu hiệp và Tưởng thiếu hiệp nhất.”"
+    },
+    {
+      "id": 51,
+      "cn": "“刀气长河”严冲和“震惊百里”蒋横川一个出自小门派，一个乃江湖散修，能进入前十，确实不易，还有一个不是大宗门或大世家出身的是“狼王”铁升，他乃北面草原的年轻高手。",
+      "vi": "“Đao Khí Trường Hà” Nghiêm Xung và “Kinh Kinh Bách Lý” Tưởng Hoành Xuyên, một người xuất thân từ tiểu phái, một người là giang hồ tản tu, có thể lọt vào top mười quả thực không dễ dàng. Người còn lại không phải xuất thân từ tông môn lớn hay thế gia lớn là “Lang Vương” Thiết Thăng, hắn là cao thủ trẻ tuổi trên thảo nguyên phía Bắc."
+    },
+    {
+      "id": 52,
+      "cn": "“是啊，他们两人乃我等之楷模。",
+      "vi": "“Đúng vậy, hai người họ là tấm gương cho chúng ta noi theo.”"
+    },
+    {
+      "id": 53,
+      "cn": "”周围不少江湖好汉纷纷点头，末了有人道，“少林结束玄字辈，开始真字辈，已有七八年了，为何真字辈还无人上榜？”",
+      "vi": "Không ít hảo hán giang hồ xung quanh gật đầu đồng tình, cuối cùng có người nói: “Thiếu Lâm kết thúc Huyền tự bối, bắt đầu Chân tự bối đã bảy tám năm, sao Chân tự bối vẫn chưa có ai lên bảng?”"
+    },
+    {
+      "id": 54,
+      "cn": "少林规矩，所有弟子先得入武僧院观心性，之后才能成为嫡传，故而有统一的辈分，不能逾越，比如尚未开始真字辈时，玄字辈年长的高僧若看中了哪位弟子，就只能代师收徒。",
+      "vi": "Quy củ của Thiếu Lâm, tất cả đệ tử trước tiên phải vào Võ Tăng Viện quan sát tâm tính, sau đó mới có thể trở thành đích truyền, do đó có hệ thống thế hệ thống nhất, không thể vượt qua. Ví dụ, khi chưa bắt đầu Chân tự bối, nếu cao tăng lớn tuổi của Huyền tự bối nhìn trúng đệ tử nào, chỉ có thể thay sư phụ thu đồ, để giữ đúng thế hệ."
+    },
+    {
+      "id": 55,
+      "cn": "当初玄悲就是这样，无字辈早就结束，玄字辈都快末尾了，因此被方丈代徒收徒，保持辈分。",
+      "vi": "Khi đó Huyền Bi cũng vậy, Vô tự bối đã kết thúc từ lâu, Huyền tự bối cũng sắp đến cuối, nên được phương trượng thay sư phụ thu đồ, để duy trì thế hệ."
+    },
+    {
+      "id": 56,
+      "cn": "“七八年不算久，真字辈最年长的也才二十岁左右，少林神功又都以基础扎实，前景光明，进展缓慢著称，咦，有位真字辈的少林弃徒，居然排到了第三十三位！”有人惊讶出声。",
+      "vi": "“Bảy tám năm không tính là lâu, người lớn tuổi nhất của Chân tự bối cũng mới chừng hai mươi tuổi. Thần công của Thiếu Lâm lại nổi tiếng là nền tảng vững chắc, tiền cảnh quang minh, nhưng tiến triển chậm. Ồ, có một kẻ bỏ trốn khỏi Thiếu Lâm thuộc Chân tự bối, vậy mà xếp thứ ba mươi ba!” Có người kinh ngạc lên tiếng."
+    },
+    {
+      "id": 57,
+      "cn": "还在仔细看着前面介绍的孟奇，闻言赶紧望了过去，这一看，他整张脸都黑了，嘴里喃喃自语：“雷刀狂僧，莽金刚，雷刀狂僧，莽金刚……”",
+      "vi": "Mạnh Kỳ đang chăm chú đọc phần giới thiệu phía trước, nghe vậy vội vàng nhìn sang. Nhìn xong, cả mặt hắn đều tối sầm, lẩm bẩm: “Lôi Đao Cuồng Tăng, Mông Kim Cang, Lôi Đao Cuồng Tăng, Mông Kim Cang…”"
+    },
+    {
+      "id": 58,
+      "cn": "“能杀掉两位九窍高手，正面击退一位，真定这个少林弃徒真可怕！”戴英雄巾的年轻男子惊叹道，“而且他还能召唤天雷！这种天资出色的弟子，怎么会成为弃徒？”",
+      "vi": "“Có thể giết được hai cao thủ chín khiếu, trực diện đánh lui một người, tên kẻ bỏ trốn khỏi Thiếu Lâm ở Chân Định này thật đáng sợ!” Chàng trai trẻ đội anh hùng khân kinh ngạc nói: “Hơn nữa hắn còn có thể triệu hoán thiên lôi! Đệ tử có thiên tư xuất sắc như vậy, sao lại trở thành kẻ bỏ trốn?”"
+    },
+    {
+      "id": 59,
+      "cn": "“不知道，不过从外号看，这个真定和尚肯定皮肤黝黑，肌肉鼓起，身高八尺，腰围也是八尺！”娇小玲珑的少女一副肯定的模样。",
+      "vi": "“Không biết, nhưng nhìn từ biệt hiệu, vị hòa thượng Chân Định này chắc chắn da đen nhẻm, cơ bắp cuồn cuộn, cao tám thước, vòng eo cũng tám thước!” Cô gái nhỏ nhắn nói với vẻ khẳng định."
+    },
+    {
+      "id": 60,
+      "cn": "八尺你X啊！孟奇内心爆著粗口，很想改变行程，去神都六扇门总部，找那拟榜单之人谈心。",
+      "vi": "Tám thước, ngươi X cái quái gì! Mạnh Kỳ trong lòng chửi rủa ầm ĩ, rất muốn thay đổi kế hoạch, đến tổng bộ Lục Phiến Môn tại Thần Đô, tìm kẻ lập danh sách ấy mà tâm sự."
+    },
+    {
+      "id": 61,
+      "cn": "“小哥，发什么呆？”少女一口气看完所有人榜才俊的介绍，异常满足地招呼了一声，“今日增贤门门主五十大寿，办流水席招待江湖同道，不如去凑个热闹？听说有望进入人榜的‘飞云剑，黄允将亲自代表‘秦山剑派，上门挑战，履行三年之约，争夺天外奇石的暂管之权。”",
+      "vi": "“Tiểu ca, đang mơ màng gì vậy?” Thiếu nữ một hơi đọc xong giới thiệu của tất cả hào kiệt trên Nhân Bảng, thỏa mãn gọi một tiếng, “Hôm nay môn chủ Tăng Hiền Môn tròn năm mươi tuổi, bày tiệc lưu thủy chiêu đãi giang hồ đạo hữu, không bằng đi hóng chuyện một chút? Nghe nói ‘Phi Vân Kiếm’ Hoàng Dận, người có triển vọng bước vào Nhân Bảng, sẽ đích thân đại diện Tần Sơn Kiếm Phái, lên cửa thách đấu, thực hiện ước hẹn ba năm, tranh đoạt quyền tạm quản ngoại thiên kỳ thạch.”"
+    },
+    {
+      "id": 62,
+      "cn": "刚才她“辩”赢了孟奇，也算萍水相逢，有了点交情，当然，前提是孟奇卖相很好。",
+      "vi": "Vừa rồi nàng “biện” thắng Mạnh Kỳ, cũng coi như萍 thủy tương phùng, có chút giao tình, tất nhiên, tiền đề là Mạnh Kỳ có ngoại hình rất tốt."
+    },
+    {
+      "id": 63,
+      "cn": "有望进入人榜，挑战，天外奇石，流水席······这些名词钻入了孟奇耳朵，让他心中一动，微笑道：“在下正有此意。”",
+      "vi": "Có triển vọng vào Nhân Bảng, thách đấu, ngoại thiên kỳ thạch, tiệc lưu thủy... những từ ngữ ấy chui vào tai Mạnh Kỳ, khiến hắn trong lòng động đậy, mỉm cười nói: “Tại hạ vừa hay có ý này.”"
+    },
+    {
+      "id": 64,
+      "cn": "他是个喜欢凑热闹的人，而且多看比试，多见识各种武功招数，有助于自己的独孤九剑进步。",
+      "vi": "Hắn là người thích hóng chuyện, hơn nữa xem nhiều so tài, chứng kiến nhiều chiêu thức võ công, có ích cho sự tiến bộ của Độc Cô Cửu Kiếm của mình."
+    },
+    {
+      "id": 65,
+      "cn": "还有，那两个外号实在太伤人，只有美食才能抚平我内心的痛苦！（",
+      "vi": "Còn nữa, hai cái biệt danh kia thật sự quá tổn thương, chỉ có mỹ thực mới có thể xoa dịu nỗi đau trong lòng ta!"
+    }
+  ]
+}

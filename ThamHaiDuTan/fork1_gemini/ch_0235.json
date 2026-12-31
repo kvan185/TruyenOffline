@@ -1,0 +1,33 @@
+{
+  "id": 235,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Cụm 'tính sống còn' chưa hoàn toàn sát nghĩa với '至关重要' (vô cùng quan trọng/cực kỳ quan trọng).",
+      "suggestion": "Đây là cuộc gặp gỡ vô cùng quan trọng."
+    },
+    "21": {
+      "issue": "Cụm từ 'đậy cái nồi đó lên đầu' diễn đạt chưa tự nhiên và có phần thô cứng trong ngữ cảnh tiếng Việt.",
+      "suggestion": "Rồi trút hết tội lỗi lên đầu Á Không Gian."
+    },
+    "22": {
+      "issue": "Câu 'thiếu gì một cái nồi của anh…' lạm dụng hình ảnh 'cái nồi' từ bản gốc gây khó hiểu trong tiếng Việt.",
+      "suggestion": "Dù sao thì mọi thứ quái dị trên thế giới này đều dính líu đến Á Không Gian. Nơi đó đúng là cái nồi vạn năng, thêm một cái chắc cũng chẳng sao…"
+    },
+    "34": {
+      "issue": "Đại từ 'cô' chưa phù hợp với quan hệ cha con giữa Lucrecia và Duncan trong ngữ cảnh này.",
+      "suggestion": "...Năm đó con không mang nó đi, và nó cũng chưa bao giờ bị bán."
+    },
+    "66": {
+      "issue": "Từ 'đờ đẫn' (thường dùng cho trạng thái ngẩn ngơ, mệt mỏi hoặc mất nhận thức) chưa chính xác bằng 'ngưng trệ', 'đông cứng' hoặc 'chăm chú' khi diễn tả ánh mắt '凝滞' (ngưng trệ/đông lại do tập trung hoặc kinh ngạc).",
+      "suggestion": "Nhưng đột nhiên, ánh mắt anh ta ngưng trệ lại."
+    }
+  }
+}

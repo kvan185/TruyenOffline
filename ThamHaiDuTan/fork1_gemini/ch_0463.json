@@ -1,0 +1,33 @@
+{
+  "id": 463,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'mỗi người anh em' thừa nghĩa và sai ngữ cảnh vì Lawrence chỉ có một mình, CN dùng '各自掌控的这两艘船' (hai con tàu do hai người/bên quản lý riêng).",
+      "suggestion": "Vợ anh, Martha — hiện tại cô ấy đang ở trạng thái nào? Và hai con tàu mà hai người đang kiểm soát, rốt cuộc đã thiết lập liên lạc với nhau bằng cách nào?"
+    },
+    "26": {
+      "issue": "Lọt chữ Hán '棕马甲' dịch sót áo ghi-lê nâu hoặc áo vest nâu, ngoài ra '棕马甲' là áo gi-lê (gile), không phải áo vest.",
+      "suggestion": "Một quý bà mặc áo sơ mi trắng, áo gi-lê màu nâu và quần dài bước ra từ vệt bóng tối co giãn ấy."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '坦然迎着他的注视'",
+      "suggestion": "và cái “hỗn hợp” khổng lồ, hỗn mang kia cũng thản nhiên đón nhận ánh mắt của hắn"
+    },
+    "31": {
+      "issue": "Lỗi chính tả tên nhân vật: 'Marttha'",
+      "suggestion": "cuối cùng, tôi cho rằng ‘Martha’ là ‘đại diện’ duy nhất có thể quản lý tất cả những thứ này"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '匯聚'",
+      "suggestion": "Những dòng suối nhỏ sẽ hội tụ lại, như bụi mịn kết thành cụm"
+    },
+    "52": {
+      "issue": "Lỗi đánh dấu sao thừa ở từ '缓缓**开'",
+      "suggestion": "缓缓荡开"
+    }
+  }
+}

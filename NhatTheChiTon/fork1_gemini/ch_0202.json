@@ -1,0 +1,97 @@
+{
+  "id": 202,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 3,
+  "flagged_count": 22,
+  "flagged": {
+    "9": {
+      "issue": "Dịch nhầm đại từ xưng hô '表哥' (biểu ca) thành 'bác phụ'.",
+      "suggestion": "Biểu ca, ta đi cùng ngươi..."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '浩然之气' và dịch thoát ý sai lệch 'đánh đập' cho từ '打击' (đả kích/trấn áp).",
+      "suggestion": "mà họ Vương tại Chu Quận đứng sau lưng bọn họ tu luyện Hạo Nhiên Chi Khí, tất nhiên cũng sẽ không để mặc gia tộc phụ thuộc của mình bị vu khống và đả áp."
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Câu bị ngắt quãng vô lý do lỗi đánh máy/dịch thuật giữa hai câu văn gốc, sót cụm '邪魔九道中'.",
+      "suggestion": "Thời kỳ đỉnh thịnh của Diệt Thiên Môn, đã nhiều lần thông qua những vụ ám sát trong tình thế tương tự để làm rối ren cục diện, khơi mào tranh đấu, đục nước béo cò. La Giáo, Tố Nữ Đạo cũng rất giỏi về mặt này. Trong Tà Ma Cửu Đạo, ba phái này chủ yếu hoạt động tại Đại Tấn..."
+    },
+    "14": {
+      "issue": "Xưng hô '师侄' (sư điệt) bị dịch nhầm thành 'sư đệ'.",
+      "suggestion": "“Tề sư điệt, vị này là biểu đệ của ngươi sao?”"
+    },
+    "17": {
+      "issue": "Dùng từ 'hiền đệ' không đúng với vai vế 'hiền điểu/hiền điệt' (贤侄) khi bề trên gọi người nhỏ tuổi hơn.",
+      "suggestion": "“Mạnh hiền điệt thân thủ quả là không tầm thường.”"
+    },
+    "25": {
+      "issue": "Cụm từ 'giết chết một mình một kiếm' chưa mượt và có cấu trúc hơi cứng.",
+      "suggestion": "vậy mà lại bị tiểu tử mới tới này dùng một kiếm đơn độc chém chết ngay tại phủ họ Diệp"
+    },
+    "26": {
+      "issue": "Cụm từ 'đang đứng chờ ở đó' lặp từ 'đứng chờ' và từ 'đó'.",
+      "suggestion": "đang đợi sẵn ở đó."
+    },
+    "27": {
+      "issue": "Từ 'Béo trắng' dùng làm danh xưng/biệt hiệu nghe lỏng lẻo, chưa sát văn phong võ hiệp.",
+      "suggestion": "Tên béo phóng đại bước lên đón."
+    },
+    "29": {
+      "issue": "Lỗi gõ sai chính tả 'Cửu Khảo' (phải là Cửu Khiếu theo hệ thống cảnh giới võ đạo).",
+      "suggestion": "Cửu Khiếu"
+    },
+    "31": {
+      "issue": "Lỗi gõ sai chính tả 'Bát Khảo'.",
+      "suggestion": "Bát Khiếu"
+    },
+    "32": {
+      "issue": "Dịch nhầm '唐家长老唐恕' thành 'Đường lão gia Đường Thù', làm sai quan hệ gia tộc.",
+      "suggestion": "Trưởng lão Đường gia Đường Thù"
+    },
+    "33": {
+      "issue": "Dịch nhầm '五大长老之一' (một trong năm đại trưởng lão) thành 'năm vị lão gia', và sai 'Cửu Khảo'.",
+      "suggestion": "một trong năm đại trưởng lão của Đường gia... đã trở thành Cửu Khiếu"
+    },
+    "34": {
+      "issue": "Lỗi dịch tên riêng địa danh/thế gia: '周郡王氏' (Vương thị Châu Quận) bị dịch ngược thành 'Vương thị ở Châu Quận', và 'Cửu Khảo'.",
+      "suggestion": "khách khanh Cửu Khiếu... đại thế gia như Vương thị Châu Quận"
+    },
+    "35": {
+      "issue": "Lỗi gõ sai chính tả 'Cửu Khảo'.",
+      "suggestion": "Cửu Khiếu"
+    },
+    "45": {
+      "issue": "Tên riêng Ô Tầm Tâm và Thượng Hàn Hàn bị dịch sai lệch so với bản gốc 乌琴心 và 上官寒 (phải là Ô Cầm Tâm và Thượng Quan Hàn).",
+      "suggestion": "Họ chính là Ô Cầm Tâm và Thượng Quan Hàn của Tam Sơn Tứ Thủy..."
+    },
+    "50": {
+      "issue": "Cụm 'Không có tướng sĩ nào chống nổi một chiêu' dịch sai chữ '将' (đại tướng/chủ tướng hoặc đối thủ nói chung trong ngữ cảnh giao chiến, không phải quân đội).",
+      "suggestion": "Không kẻ nào đỡ nổi một chiêu..."
+    },
+    "52": {
+      "issue": "Tên nhân vật Thượng Quan Hàn bị dịch thành Thượng Hàn Hàn.",
+      "suggestion": "Thượng Quan Hàn có vẻ hơi bối rối..."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Lỗi lọt tiếng Trung/Hán Việt không cần thiết ('minh mâu bạch xỉ').; Dịch sai '金钗' (trâm vàng) thành 'kim tuyến'.",
+      "suggestion": "...tóc búi hờ, cài một chiếc trâm vàng..."
+    },
+    "61": {
+      "issue": "Cụm từ 'khiến người ta thần hướng, mơ ước' lạm dụng cấu trúc Hán Việt và hơi lủng củng.",
+      "suggestion": "cũng là một tráng cử khiến người ta hướng về, mơ ước!"
+    },
+    "72": {
+      "issue": "Lỗi chính tả 'chướng nhiệt' phải là 'trường nhiệt' hoặc 'chước nhiệt' (tương ứng với 灼热 - nóng bỏng/cháy bỏng).",
+      "suggestion": "Chưởng kình tay trái âm hàn, tay phải nóng rực, hai luồng chưởng kình xoắn vào nhau..."
+    },
+    "73": {
+      "issue": "Câu 'Chưởng phong của hắn bốn phía tràn lan' thuần cấu trúc Hán ngữ, nghe cứng.",
+      "suggestion": "Chưởng phong của hắn lan tràn tứ phía, bao trùm khu vực."
+    }
+  }
+}

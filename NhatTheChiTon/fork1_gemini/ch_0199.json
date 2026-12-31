@@ -1,0 +1,77 @@
+{
+  "id": 199,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 5,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Dùng sai từ \"mượn cớ\" cho hành động điểm huyệt/khống chế.",
+      "suggestion": "Mạnh Kỳ mượn cơ hội giải huyệt câm của hắn..."
+    },
+    "22": {
+      "issue": "Cụm 'chưởng kình ngoại thổ' giữ nguyên dạng Hán Việt khá cứng và khó hiểu trong văn cảnh.",
+      "suggestion": "đành phải xuất chưởng kình, đánh vào mũi kiếm."
+    },
+    "24": {
+      "issue": "Cụm 'Dưới tình trạng hư không không chịu lực' lậm cấu trúc Hán và lủng củng.; Cụm 'nội lực cảm giác vô cùng quen thuộc' dùng từ 'cảm giác' chưa tự nhiên.",
+      "suggestion": "cảm thấy luồng nội lực này vô cùng quen thuộc!"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lỗi trật tự từ 'đồng chậu' (từ gốc 铜盆 - thau đồng/chậu đồng).",
+      "suggestion": "bưng thau đồng"
+    },
+    "28": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Từ 'tọa công' ít dùng trong văn phong kiếm hiệp bằng 'đả tọa'.; Cụm 'nắm lấy kiếm cán' bị ngược cấu trúc Hán (剑柄).",
+      "suggestion": "nắm lấy chuôi kiếm"
+    },
+    "32": {
+      "issue": "Cụm 'hình đồng tự sát' là lỗi gõ hoặc lậm Hán Việt.",
+      "suggestion": "khác nào tự sát"
+    },
+    "35": {
+      "issue": "Cụm 'đầu hướng xuống, chân ở trên' nghe không thuận tai bằng thành ngữ thuần Việt.",
+      "suggestion": "đầu cắm xuống đất, chân chổng lên trời"
+    },
+    "39": {
+      "issue": "Cụm 'thanh kiếm đeo' chưa chuẩn xác cho '佩剑' (bội kiếm/kiếm tùy thân).",
+      "suggestion": "thanh bội kiếm của Lý Tụy"
+    },
+    "44": {
+      "issue": "Thiếu nghĩa chữ '白色' (màu trắng) trong '鲜血混杂白色缓缓摊开' (máu tươi lẫn chất dịch màu trắng từ từ lan rộng).",
+      "suggestion": "và xác Lý Tụy ngã gục trong phòng, máu tươi lẫn thứ dịch màu trắng từ từ lan rộng."
+    },
+    "50": {
+      "issue": "Câu 'Hắn ta mà là cao thủ Thất Khiếu...' không thuận miệng và chưa lột tả đúng ngữ khí '他可是...' (Hắn ta dẫu sao/đường đường là...).",
+      "suggestion": "Hắn ta đường đường là cao thủ Thất Khiếu đã sơ thành nội thiên địa, kiếm pháp xuất chúng cơ mà!"
+    },
+    "59": {
+      "issue": "Lỗi chính tả '青山佩剑者' bị dịch thành 'quanh Diệp phủ' (bỏ sót từ Thanh Sơn/áo xanh) và lỗi '青山' thành 'Thanh Sơn'.",
+      "suggestion": "vẫn đang kiểm tra những kẻ mặc áo xanh đeo kiếm ở khu vực lân cận."
+    },
+    "60": {
+      "issue": "Dịch sai '掌柜' (chưởng quỹ/chủ quán) thành 'quản gia' và '伙计' (tiểu nhị/phục vụ) thành 'tên hầu'.",
+      "suggestion": "Đổi 'quản gia và tên hầu' thành 'chưởng quỹ và tiểu nhị'."
+    },
+    "61": {
+      "issue": "Dịch sai '掌柜和伙计' thành 'Quản gia và tên hầu'.",
+      "suggestion": "Đổi 'Quản gia và tên hầu' thành 'Chưởng quỹ và tiểu nhị'."
+    },
+    "67": {
+      "issue": "Từ '凝固' (ngưng đọng, ngưng trệ) dịch thành 'đờ đẫn' chưa sát nghĩa trạng thái ánh mắt khi nhìn thấy vật bất ngờ.",
+      "suggestion": "Đổi 'đờ đẫn' thành 'ngưng tụ' hoặc 'ngưng trệ'."
+    }
+  }
+}

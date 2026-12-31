@@ -1,0 +1,21 @@
+{
+  "id": 159,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi ngữ pháp: 'nhận thức của mình' lậm cấu trúc, thiếu từ nối hoặc sai đại từ so với ngữ cảnh.",
+      "suggestion": "Nhưng giờ anh đã biết, nhận thức của bản thân về \"Tiên Linh\" trong thế giới này thực sự quá hời hợt."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Lọt tiếng Anh 'gesticulate'",
+      "suggestion": "vừa ra hiệu"
+    }
+  }
+}

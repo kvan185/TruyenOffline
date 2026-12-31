@@ -1,0 +1,53 @@
+{
+  "id": 798,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Câu dịch bị sót từ và cấu trúc lủng củng ở cuối câu.",
+      "suggestion": "Chương 798: Tàu Lĩnh Hàng 2 đầy cứng nhắc"
+    },
+    "5": {
+      "issue": "Dùng từ 'lặp lại' chưa sát nghĩa với '迭代' (thường dùng 'lặp phiên bản' hoặc 'cập nhật phiên bản' trong ngữ cảnh công nghệ).",
+      "suggestion": "\"Còn tôi, có lẽ là trường hợp đặc biệt nhất trong số tất cả — như anh đã thấy, tôi chỉ là một cỗ máy do phàm nhân chế tạo, chỉ là Đại Hủy Diệt đã ban cho tôi đặc tính sinh tử và suy thoái, nên để chống lại nó, phương pháp của tôi là 'cập nhật phiên bản'.\""
+    },
+    "6": {
+      "issue": "Dùng từ 'Lặp lại' chưa chuẩn nghĩa ngữ cảnh công nghệ của '迭代'.",
+      "suggestion": "Duncan nghe xong những lời này, trên mặt lộ vẻ kinh ngạc: \"Cập nhật phiên bản?\""
+    },
+    "7": {
+      "issue": "Dịch '副服务器表面' thành 'trên bề mặt các máy chủ phụ' nhưng ở đoạn sau lại dịch 'trên thân tàu', cần thống nhất thuật ngữ.",
+      "suggestion": "\"Hiện tại tôi là phiên bản v16.08.102-beTa,\" Tàu Lĩnh Hàng 2 nói một cách bình tĩnh và nghiêm túc. Sau đó, có lẽ nhận ra biểu cảm vi tế trên mặt Duncan, nó lại kiên nhẫn giải thích: \"Con số đầu tiên là thế hệ, con số ở giữa là phiên bản lớn, con số cuối là bản cập nhật nhỏ. Gắn nhãn beTa là vì tôi vừa mới cập nhật trình điều khiển đèn gần đây, nhưng nó vẫn chưa ổn định — chính là hiệu ứng ánh đèn nhấp nháy liên tục trên bề mặt các máy chủ phụ, giờ đây chúng có thể nhấp nháy theo 4096 tổ hợp tùy chỉnh.\""
+    },
+    "17": {
+      "issue": "Dùng từ 'lặp lại' chưa sát nghĩa với '迭代'.",
+      "suggestion": "\"Vậy là, ngài đã dựa vào việc 'cập nhật phiên bản' để làm chậm quá trình 'phân rã' của chính mình... Nhưng tôi không hiểu rõ lắm, việc 'cập nhật' mà ngài nói đến... rốt cuộc có nghĩa là gì?\""
+    },
+    "21": {
+      "issue": "Lọt tiếng Anh 'bloom'",
+      "suggestion": "Những cụm tinh thể đen khổng lồ đang đứng sừng sững trên mặt biển phẳng lặng dần dần nở rộ..."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt cụm từ tiếng Trung/Hán Việt chưa thuần: '早已'",
+      "suggestion": "để lộ ra cấu trúc bên trong không còn nhận ra hình dạng"
+    },
+    "32": {
+      "issue": "Từ 'an ủi' chưa sát nghĩa với '欣慰' (hài lòng, vui lòng)",
+      "suggestion": "Morris nghe vậy, lộ vẻ hài lòng:"
+    },
+    "40": {
+      "issue": "Cụm 'lắc đầu mạnh' nghe chưa thuận tai trong văn cảnh tiếng Việt.",
+      "suggestion": "Duncan mạnh mẽ lắc đầu"
+    },
+    "45": {
+      "issue": "Cụm 'Con đầu chó' dịch cứng nhắc và nghe kì lạ.",
+      "suggestion": "Cái đầu chó này"
+    },
+    "48": {
+      "issue": "Dùng từ 'thế lực' cho '力量' ở đây chưa sát nghĩa, '力量' chỉ năng lượng hoặc lực lượng.",
+      "suggestion": "thế lực -> sức mạnh"
+    }
+  }
+}

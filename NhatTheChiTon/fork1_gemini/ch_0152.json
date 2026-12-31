@@ -1,0 +1,117 @@
+{
+  "id": 152,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 6,
+  "flagged_count": 27,
+  "flagged": {
+    "4": {
+      "issue": "Câu dịch 'tóc bạc cũng thêm không ít' chưa thoát nghĩa chữ '早生华发' (sớm sinh hoa phát / sớm sinh tóc bạc), cấu trúc hơi cứng.",
+      "suggestion": "Không trách Hoa môn chủ lại lo lắng đến thế, đến mức tóc bạc đi trông thấy."
+    },
+    "6": {
+      "issue": "Cụm 'sớm sinh hoa phát' dịch nguyên văn chữ Hán, nghe không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "sớm sinh tóc bạc?"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Câu 'hắn có hơn nửa không nhận ra, nhưng không ngăn cản việc phát hiện' lạm dụng cấu trúc chữ Hán, lủng củng.",
+      "suggestion": "Dù không nhận ra phần lớn các đệ tử vây quanh Hoa Thiên Ca, nhưng điều đó không ảnh hưởng việc hắn nhận ra sự vắng mặt của Hoa Luân."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Dịch 'Là phụ庸...' lỗi chính tả lọt chữ tiếng Trung '附庸' (phụ thuộc/tùy tùng).",
+      "suggestion": "Là chư hầu/phụ thuộc của Chân Nhất Môn, mà Chân Nhất Môn lại..."
+    },
+    "12": {
+      "issue": "'mang song côn trên lưng' chưa thuận tai bằng 'mang đôi song giản/song song trên lưng' hoặc 'đeo song giản sau lưng'.",
+      "suggestion": "một nam tử đeo song giản sau lưng"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt cụm '出手大方' chưa được dịch sang tiếng Việt.",
+      "suggestion": "Tăng Hiền Môn chiếm đất đai gần đó, lại có mỏ và dược điền trong thâm sơn, ra tay hào phóng, đầu bếp mời về rất ngon..."
+    },
+    "17": {
+      "issue": "Lỗi đánh máy 'chứa gà nội' hoặc 'gà trong' thành '鸡内' -> '鸡肉' (thịt gà).",
+      "suggestion": "Mạnh Kỳ ngậm thịt gà trong miệng..."
+    },
+    "19": {
+      "issue": "Lỗi đánh máy 'Mạnh ca gia' thay vì 'Mạnh ca ca'.",
+      "suggestion": "Mạnh ca ca ăn uống quá đỗi nhập tâm rồi..."
+    },
+    "20": {
+      "issue": "Từ 'không thắng cảm mai' (不胜感枚) trong bản gốc là lỗi đánh máy của tác giả Trung Quốc (đáng lẽ là 不胜感激 - bất thắng cảm kích), dịch là 'cảm kích vô cùng' đã thoát nghĩa gốc nhưng đúng ngữ cảnh, tuy nhiên đoạn sau có chỗ lọt chữ Hán chưa dịch.",
+      "suggestion": "Không đổi"
+    },
+    "21": {
+      "issue": "Dùng từ 'phiền toái' không phù hợp với văn phong cổ trang, nên dùng 'mạo muội' hoặc 'quấy rầy'.",
+      "suggestion": "Sau một hồi khách sáo, ông thở dài: “Các vị cũng biết, Tần Sơn Kiếm Phái hẹn ngày hôm nay đến thực hiện lời ước ba năm, có chỗ quấy rầy, xin các vị chớ trách cứ.”"
+    },
+    "25": {
+      "issue": "Dịch '齐水鱼' thành 'cá thủy' là thiếu tên riêng của loài cá hoặc địa danh (Tề Thủy ngư).",
+      "suggestion": "Mạnh Kỳ gắp một miếng cá Tề Thủy, vị tươi mặn tràn ngập khoang miệng, ánh mắt cũng hướng sang phía đó."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '恨不得' chưa dịch.",
+      "suggestion": "Thượng Quan Hàn nắm chặt đôi đũa tre, gân xanh nổi lên, ánh mắt hoàn toàn bị kỳ thạch ngoài trời cuốn hút, chỉ hận không thể cướp lấy ngay để nghiên cứu kỹ lưỡng."
+    },
+    "31": {
+      "issue": "Nhân vật '华天翼' (Hoa Thiên Dực) không khớp với '华天歌' (Hoa Thiên Ca) ở các đoạn trước.",
+      "suggestion": "Hoa Thiên Ca đưa kỳ thạch ngoài trời ra cho mọi người xem, để chứng minh mình không tư giấu, khiến đại sảnh im lặng, tất cả đều nín thở tập trung nhìn."
+    },
+    "33": {
+      "issue": "Lỗi chính tả 'thanh瘫' (thanh đàm/thanh tân) dịch thành 'thanh tú' là chấp nhận được, nhưng từ 'phiêu diêu' nghe hơi hiện đại đối với khí chất nhân vật võ hiệp.",
+      "suggestion": "Mạnh Kỳ quay đầu theo mọi người, thấy bên cửa thêm chừng mười người, đi đầu là một lão giả tóc bạc phơ, dung mạo thanh tú, mặc áo xanh, cầm trường kiếm, khí chất siêu nhiên."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '几分' chưa dịch thành tiếng Việt.",
+      "suggestion": "Mạnh Kỳ khẽ gật đầu, ánh mắt lướt qua vỏ kiếm gỗ của Ninh Cơ Đạo, rồi nhìn sang hai nam tử trẻ tuổi bên cạnh, một người đội mũ cao, đai rộng, áo thụng tay rộng, mày kiếm mắt sao, đôi tay như ngọc, thần thái ẩn chứa ngạo khí, người còn lại ngoài hai mươi, dung mạo bình thường, nổ cười ôn hòa, mang mấy phần phong thái phóng khoáng, tay cầm trường kiếm vỏ da cá mập."
+    },
+    "37": {
+      "issue": "Đại từ bị lệch tên: bản Trung gọi là 黄少伙 (Hoàng Thiếu Hoắc), bản dịch đoạn này lại đổi thành 'Hoàng Vân'.",
+      "suggestion": "“Người còn lại là ai?” Mạnh Kỳ cảm thấy khí thế của người kia không kém Hoàng Thiếu Hoắc."
+    },
+    "39": {
+      "issue": "Lại bị lệch tên Hoàng Thiếu Hoắc thành Hoàng Vân, và sót dấu ngoặc kép chỗ 'Tần Sơn Tam Kiếm'.",
+      "suggestion": "Ô Tầm Tâm cũng lắc đầu, ý bảo mình cũng không nhận ra, cô chỉ vào hai kiếm khách trẻ tuổi phía sau Hoàng Thiếu Hoắc: “‘Kinh Hồng Kiếm’ Lạc Thu Sinh, ‘Phụ Cốt Nhu Kiếm’ Đào Khang, họ cùng Hoàng thiếu hiệp được gọi là ‘Tần Sơn Tam Kiếm’, nhưng danh tiếng phần lớn do Hoàng thiếu hiệp gây dựng, đều ở cảnh giới tứ khiếu.”"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Cụm 'đến xem một mắt' là lối dịch sát nghĩa thô từ tiếng Trung '来看一眼', nghe không thuận tai trong tiếng Việt.",
+      "suggestion": "đến xem thử"
+    },
+    "53": {
+      "issue": "Cụm 'trầm ngâm một lúc rồi' không sát hoàn toàn với bản gốc '沉吟了一笑' (vừa trầm ngâm vừa mỉm cười).",
+      "suggestion": "trầm ngâm cười nhẹ"
+    },
+    "59": {
+      "issue": "Dịch nhầm tên Hoàng Vĩ (黄允) thành 'Hoa Thiếu Hiệp'.",
+      "suggestion": "Hoàng thiếu hiệp"
+    },
+    "64": {
+      "issue": "Lỗi chính tả 'tên họ Hồ' và gõ sai chữ '苇子' thành '苇子' trong bản dịch, nhưng cụ thể là chữ 苇子 (vĩ tử) bị dịch sót/sai thành 'tên họ Hồ' hoặc lỗi gốc tiếng Trung là 弟子 (đệ tử) bị gõ nhầm thành 苇子. Cần sửa 'tên họ Hồ' cho đúng ngữ cảnh đệ tử họ Hồ.",
+      "suggestion": "đệ tử họ Hồ"
+    },
+    "66": {
+      "issue": "Lỗi chính tả 'ba sơ hở...': bản gốc là '三个破统' (có thể là lỗi gõ của tác giả gốc chữ 统 thay vì 统/洞), nhưng từ 'phát hiện' hoặc 'sơ hở' ở cuối lặp lại từ 'sơ hở' ba lần.",
+      "suggestion": "Năm sơ hở, sáu sơ hở, ba điểm yếu..."
+    },
+    "72": {
+      "issue": "Tiếng Trung '系让' (Xì ràng) là tiếng lóng/phiên âm kiểu 'Xin lỗi' hoặc lỗi OCR, bản dịch dịch là 'Xin lỗi' là chấp nhận được nhưng cần kiểm tra lại, hoặc giữ nguyên sắc thái ngọng nghịu nếu có. Tuy nhiên cụm 'hổ thẹn cúi đầu, chắp tay nói' ổn, có thể bỏ qua nếu chỉ dịch nghĩa.",
+      "suggestion": ""
+    },
+    "73": {
+      "issue": "Nhảy tên nhân vật: 黄允 (Hoàng Dận) ở câu 61 bị dịch thành 'Hoàng Vĩ' ở câu 73.",
+      "suggestion": "Hoàng Dận"
+    },
+    "76": {
+      "issue": "Lỗi chính tả chữ '悠用' trong tiếng Trung dịch thành '悠地' (thong thả/ung dung), bản Việt gõ nhầm thành '悠用' -> 'ung dung'.",
+      "suggestion": "thong thả"
+    }
+  }
+}

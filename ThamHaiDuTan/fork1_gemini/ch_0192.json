@@ -1,0 +1,17 @@
+{
+  "id": 192,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "8": {
+      "issue": "Dùng từ 'con quái vật này' cho山羊头 là chưa chính xác về bản chất nhân vật (vật thể có linh hồn/đầu gỗ)",
+      "suggestion": "Con vật này / Tên này"
+    },
+    "11": {
+      "issue": "Dùng từ 'con quái vật này' cho山羊头",
+      "suggestion": "nó / gã này"
+    }
+  }
+}

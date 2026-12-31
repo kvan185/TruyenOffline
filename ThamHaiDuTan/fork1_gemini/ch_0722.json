@@ -1,0 +1,33 @@
+{
+  "id": 722,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "5": {
+      "issue": "Câu dịch quá dài, lủng củng và dùng từ 'trước tiên phát ra' chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "Con Hắc Hổn Săn Mồi đang lục lọi đống xương để tìm mảnh xương hữu dụng lập tức phát ra tiếng gầm gừ đầy thù địch nhắm vào những con Chim Báo Tử trên trời."
+    },
+    "30": {
+      "issue": "Đại từ nhân xưng không đồng nhất: 'nhắm vào hắn' (trong khi ngữ cảnh dùng 'nó' cho A Cẩu ở các câu khác).",
+      "suggestion": "nhắm vào nó"
+    },
+    "33": {
+      "issue": "Đại từ nhân xưng: 'đồng loại của hắn' -> A Cẩu là chó/quái vật, nên dùng 'nó'.",
+      "suggestion": "đồng loại của nó"
+    },
+    "34": {
+      "issue": "Đại từ nhân xưng: 'Hắn nhìn chằm chằm' và 'giọng hơi xa lạ' -> nên dùng 'nó' và 'lạ lẫm'.",
+      "suggestion": "Nó nhìn chằm chằm vào \"đồng loại\" đang xé xác mình, vài giây sau mới lên tiếng với giọng hơi lạ lẫm:"
+    },
+    "45": {
+      "issue": "Cụm từ 'tránh họa cầu phúc' dịch ngược nghĩa so với gốc '趋利避害' (tránh hại tìm lợi).",
+      "suggestion": "am hiểu hơn về việc trục lợi tránh hại"
+    },
+    "60": {
+      "issue": "Từ 'mê muội, ngu muội' lặp từ ngữ nghĩa và 'mê muội' chưa sát nghĩa với '浑噩寡智' (hôn nốt quả trí - u mê, kém trí tuệ).",
+      "suggestion": "u mê, kém trí"
+    }
+  }
+}

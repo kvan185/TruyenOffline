@@ -1,0 +1,53 @@
+{
+  "id": 38,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt 'nghiêm谨'",
+      "suggestion": "nghiêm cẩn"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Trung Quốc '凌厉'",
+      "suggestion": "lăng lệ"
+    },
+    "15": {
+      "issue": "Cụm 'cố tình đoạn trị thương' dịch chưa chuẩn xác và tự nhiên",
+      "suggestion": "cưỡng ép cắt đứt quá trình trị thương"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc \"缓缓\"",
+      "suggestion": "Thay \"缓缓 lưu chuyển\" bằng \"từ từ lưu chuyển\" hoặc \"chậm rãi lưu chuyển\"."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc \"几分\"",
+      "suggestion": "Thay \"được几分 thiền ý\" bằng \"được mấy phần thiền ý\"."
+    },
+    "40": {
+      "issue": "Dịch cụm '左掌之中' thành 'Trong lòng chưởng trái' nghe rất lủng củng và Hán Việt nặng nề.",
+      "suggestion": "Trong lòng bàn tay trái,"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Dính nguyên cụm chữ Hán '鲤鱼 đánh thẳng' vào câu dịch.",
+      "suggestion": "Mạnh Kỳ lộn mèo đứng phắt dậy,"
+    },
+    "48": {
+      "issue": "Lỗi chính tả '대 gי극' hoặc lậm từ trong tiếng Trung: '大极' nhầm thành '太极' (Thái Cực).",
+      "suggestion": "Trương Viễn Sơn giỏi về thế thủ Thái Cực,"
+    },
+    "60": {
+      "issue": "Dịch cụm từ '实乃汤某生平仅见' thành 'thực sự là thứ mà Tang mỗ cả đời chưa từng thấy' nghe giống dùng cho vật vô tri, không hợp khi nói về người (dung mạo của cô gái).",
+      "suggestion": "thực sự là điều mà Tang mỗ từ trước tới nay chưa từng thấy"
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung '豁' trong câu dịch.",
+      "suggestion": "thì thà liều mạng tất cả!"
+    },
+    "73": {
+      "issue": "Cụm 'đó là ám khí của Đường Môn từng để lại ấn tượng sâu sắc cho hắn trước đây' cấu trúc câu chưa được mượt mà, lậm văn phong dịch.",
+      "suggestion": "đó là loại ám khí của Đường Môn từng để lại cho hắn ấn tượng sâu sắc trước đây."
+    }
+  }
+}

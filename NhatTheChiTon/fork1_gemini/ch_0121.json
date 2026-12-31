@@ -1,0 +1,49 @@
+{
+  "id": 121,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Dính nguyên văn chữ Hán '体会过神 diệu'",
+      "suggestion": "Bọn họ từng tự mình lĩnh hội sự thần diệu của 'Lạc Hồng Trần' chỉ thẳng vào tâm can"
+    },
+    "5": {
+      "issue": "Dùng từ 'lão ấu' (người già và trẻ con) không đúng cho nhân vật Đoạn Hướng Phi",
+      "suggestion": "lão phu chắc chắn sẽ bỏ mạng dưới đao"
+    },
+    "23": {
+      "issue": "Cụm 'thế gian' ở cuối câu bị thừa so với nguyên tác ('最怕雷鸣的小女孩' - cô bé sợ sấm nhất).",
+      "suggestion": "Đoạn Hướng Phi toàn thân giật mình, lùi lại một bước, hai chân mềm nhũn, mồ hôi lạnh toát trên trán, Lạc Thanh toàn thân run rẩy, nắm chặt trường kiếm, Xe Uyển Tú mặt mày tái nhợt, tay trái siết chặt tay phu quân, tựa như quay về thuở nhỏ, trở lại thành cô bé sợ sấm nhất."
+    },
+    "29": {
+      "issue": "Dịch 'Thập trượng hồng trần' thành 'Mười trượng hồng trần' hoặc giữ nguyên văn phong võ hiệp.",
+      "suggestion": "Mười trượng hồng trần diễn hóa trong lòng họ, khiến họ không thể thoát ra, kẻ mặt đỏ, người tai đỏ, kẻ kích động, người cuồng cười, đủ loại thất thố, không thể kể xiết."
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'đo' thành 'đến' hoặc 'ra sau': 'ngửa mặt ngã xuống đất' (đo là sai chính tả).",
+      "suggestion": "Rắc, hắn ngửa mặt ngã xuống đất, khí tức toàn vô, hai mắt trợn trừng, đọng lại vẻ kinh hãi, dường như vẫn chưa hiểu đã xảy ra chuyện gì."
+    },
+    "38": {
+      "issue": "Cụm 'chỉ得孟奇自身' dịch là 'chỉ còn lại một mình Mạnh Kỳ' là chưa thoát nghĩa 'chỉ có một mình Mạnh Kỳ'.",
+      "suggestion": "Lần này không có người ngoài, toàn bộ Quảng trường Luân Hồi chỉ có một mình Mạnh Kỳ, tĩnh lặng và cô tịch, khiến hắn có cảm giác độc lập giữa thế gian."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '破烂' trong câu dịch.",
+      "suggestion": "Giống như lão thu gom đồng nát"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Trung '旋即' và lỗi chính tả 'vạn kiến' thành 'vạn kiến' (vạn kiến là đúng chính tả nhưng chữ Hán là 蚂蚁 - kiến, ở đây dịch thiếu sót hoặc để nguyên tiếng Trung).",
+      "suggestion": "nhưng rất nhanh đã bình phục."
+    },
+    "61": {
+      "issue": "Dịch '戒律堂首座' thành 'Đệ Nhất Trưởng lão của Giới Luật Đường' là lậm từ ngữ phái môn phái phương Tây/kiếm hiệp thông thường. Trong võ hiệp, '首座' thường dịch là 'Thủ tọa'.",
+      "suggestion": "Lần trước Mạnh Kỳ bị thương do Bát Nhã Chưởng đánh, lúc trở về cũng đã ngụy trang, nhờ vậy mới không bị Thủ tọa Giới Luật Đường phát hiện."
+    }
+  }
+}

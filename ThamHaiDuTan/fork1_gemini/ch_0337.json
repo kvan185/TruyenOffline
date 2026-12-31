@@ -1,0 +1,73 @@
+{
+  "id": 337,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 16,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ nhảy ngôi giữa ông và tôi khi hội thoại.",
+      "suggestion": "\"Hôm nay một nửa số người sẽ rút đi, chỉ giữ lại hai đội nhỏ giúp ông canh nghĩa địa.\""
+    },
+    "10": {
+      "issue": "Đại từ nhảy ngôi và gạch ngang chưa chuẩn.",
+      "suggestion": "\"Đây không phải là lãng phí nhân lực — ông cũng không cần lo lắng về việc tôi thiếu người.\""
+    },
+    "11": {
+      "issue": "Nhầm lẫn đại từ xưng hô (ông/tôi).",
+      "suggestion": "\"Tôi chưa rảnh đến mức phải lo chuyện đó cho cô,\" người gác mộ già lẩm bẩm..."
+    },
+    "13": {
+      "issue": "Nhầm lẫn đại từ xưng hô.",
+      "suggestion": "\"Tôi chỉ hỏi thôi, nói hay không tùy cô.\" Người gác mộ già nhún vai."
+    },
+    "14": {
+      "issue": "Lỗi dịch thuật tên đường (壁炉大街 -> Phố Lò Sưởi) và lặp từ \"Họ\".",
+      "suggestion": "… Có chút sự cố ở phố Lò Sưởi. Có những siêu phàm giả cấp cao giao chiến, động tĩnh không nhỏ, các Người Thủ Vệ tuần tra vội chạy tới nhưng đã hụt... chết rất thảm, hơn nữa..."
+    },
+    "15": {
+      "issue": "Nhất quán danh xưng (quản ngục -> gác mộ) và tên đường.",
+      "suggestion": "Lông mày của người gác mộ khẽ giật một cái, giọng điệu nghiêm nghị hơn: “Phố Lò Sưởi?”"
+    },
+    "16": {
+      "issue": "Nhất quán danh xưng.",
+      "suggestion": "Người gác mộ không nói gì..."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán (昭示) chưa dịch.",
+      "suggestion": "...hành động của cô đã cho thấy mức độ nghiêm trọng của tình hình."
+    },
+    "19": {
+      "issue": "Tên đường chưa đồng bộ.",
+      "suggestion": "Sự việc xảy ra ở phố Lò Sưởi e rằng không hề nhẹ nhàng..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Dịch '老人看着手里的东西' thành 'Người già nhìn vào thứ trong tay' chưa mượt, 'Người già' nghe như danh từ chỉ chung, trong ngữ cảnh này nên là 'Ông lão' hoặc 'Người trông coi lớn tuổi'.",
+      "suggestion": "Ông lão nhìn vật trong tay."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' (41, 42, 44) sang 'anh' ở 'anh nhận lấy món quà'.",
+      "suggestion": "“Cảm ơn,” ông nhận lấy món quà từ Annie, có lẽ vì đã quá lâu không cười, khóe miệng ông hơi cứng nhắc, “Cái này rất hữu ích với tôi.”"
+    },
+    "46": {
+      "issue": "Đại từ nhảy ngôi 'anh' ở câu 45 khiến câu này tiếp tục dùng 'anh' bị sai ngôi so với các câu trước.",
+      "suggestion": "Ngay sau đó, biểu cảm trên gương mặt ông lại trở nên lạnh lùng và cứng rắn."
+    },
+    "49": {
+      "issue": "Dịch nhầm xưng hô 'nói với mẹ cô' (trong khi CN là 告诉你妈妈 - bảo với mẹ cháu, vì đây là nói với đứa trẻ An妮) và gọi Annie là 'cô' ở đoạn sau.",
+      "suggestion": "“……Gần đây trong thành phố không an toàn,” người gác cổng già nghiêm túc nói, ông nghĩ đến chuyện Agatha vừa kể, nghĩ đến sự kiện siêu nhiên xảy ra ở phố Lửa Đêm qua, “Về nhà nói với mẹ cháu, thời gian gần đây hạn chế ra ngoài, nếu phát hiện điều gì bất thường, hãy tìm đến nhà thờ hoặc viên cảnh sát gần nhất để cầu cứu — Annie, đây là chuyện rất nghiêm túc, cháu nhớ chưa?”"
+    },
+    "54": {
+      "issue": "Lỗi lặp từ 'mạng che mặt' trong cụm 'mặt che mạng che mặt'.",
+      "suggestion": "Bên cạnh bóng người vạm vỡ ấy còn có một người khác, đó là một quý bà nhỏ nhắn mặc chiếc váy dài màu tím thẫm sang trọng, tóc vàng như thác đổ, đội mũ mềm, mặt che mạng sa, không thể nhìn rõ dung mạo, nhưng toát lên một khí chất thanh nhã mà bí ẩn."
+    },
+    "55": {
+      "issue": "Cụm 'rìa thị trường' là từ Hán Việt/thuật ngữ y học khô khan, nên dịch là 'vùng ngoài tầm nhìn' hoặc 'khóe mắt'.",
+      "suggestion": "Nhưng hầu như toàn bộ sự chú ý của người gác cổng già đều đặt vào bóng người cao lớn vạm vỡ ấy — ông chằm chằm nhìn về hướng đó, đôi mắt như bị một sức mạnh vô hình ghim chặt, khó có thể chuyển động, những tiếng ồn nhẹ bắt đầu ù ù trong đầu, vùng ngoài tầm nhìn cũng bắt đầu xuất hiện những rung lắc và lệch lạc nhỏ, rõ ràng là dấu hiệu tinh thần đang bị ô nhiễm và can thiệp ở mức độ nhẹ."
+    }
+  }
+}

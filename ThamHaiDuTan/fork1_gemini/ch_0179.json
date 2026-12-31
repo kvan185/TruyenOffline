@@ -1,0 +1,33 @@
+{
+  "id": 179,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Đại từ nhảy ngôi giữa 'anh' và 'ngài' khi Duncan nói với Morris (các đoạn khác gọi Morris là ông/ngài, Duncan xưng tôi/anh, nhưng ở đây dịch 'ngài là người đặc biệt được ban phước' là chưa chuẩn vì Duncan đang tự nói về mình hoặc nói lơi, cần kiểm tra ngữ cảnh gốc hoặc thống nhất cách xưng hô).",
+      "suggestion": "Ồ, vậy là ông đặc biệt được ban phước"
+    },
+    "23": {
+      "issue": "Dịch nhầm đại từ xưng hô ở vế 'trong số con người còn có những cá thể có thị lực tốt như ngài'. Trong đoạn này Duncan (Đặng Khăn) đang tự nói về bản thân hoặc nhìn nhận người đối diện, nhưng dùng từ 'ngài' đối với chính đối phương bị lẫn lộn vị thế.",
+      "suggestion": "trong số con người lại có những kẻ có đôi mắt tinh tường như ngươi"
+    },
+    "31": {
+      "issue": "Dùng 'Anh' cho '老先生/莫里斯' (lão nhân/Morris) là nhảy ngôi, trước đó gọi là 'lão nhân', 'ông'.",
+      "suggestion": "Lão lại thở dài, nhìn sang Duncan đối diện."
+    },
+    "35": {
+      "issue": "Dùng 'Anh' cho 莫里斯 (Morris), người vừa được gọi là '老先生/ông' ở các câu trước.",
+      "suggestion": "Morris bất an nhìn người đàn ông trung niên phía bên kia quầy. Ông thấy đối phương..."
+    },
+    "38": {
+      "issue": "Dùng 'Anh' cho 莫里斯 (Morris).",
+      "suggestion": "Ông cuối cùng cũng khẽ thở phào nhẹ nhõm..."
+    },
+    "43": {
+      "issue": "Lỗi chính tả: từ 'giải thích到' lọt chữ Hán '到'.",
+      "suggestion": "giải thích"
+    }
+  }
+}

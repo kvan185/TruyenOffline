@@ -1,0 +1,13 @@
+{
+  "id": 518,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "25": {
+      "issue": "Dùng từ 'kẻ' cho '存在' (thực thể/sự tồn tại) ở văn cảnh này nghe mang sắc thái miệt thị, không phù hợp với 'tín nhiệm nhất'.",
+      "suggestion": "Thay 'kẻ' thành 'người' hoặc 'thực thể'."
+    }
+  }
+}

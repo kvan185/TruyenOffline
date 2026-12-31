@@ -1,0 +1,81 @@
+{
+  "id": 212,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 5,
+  "flagged_count": 18,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Dịch thô cụm từ '交相辉映' bằng cách ghép Hán Việt 'giao tương huy ánh'.",
+      "suggestion": "Dường như hòa quyện chiếu rọi lẫn nhau với một đao này của Đường Nhẫn."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '忽明忽暗' trong bản dịch tiếng Việt.",
+      "suggestion": "nắm đấm trái mang ngọn lửa đen lúc ẩn lúc hiện"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '满地' trong bản dịch tiếng Việt.",
+      "suggestion": "đã khiến đầy mặt đất mảnh vụn bay lên"
+    },
+    "32": {
+      "issue": "Dùng sai tên bảo binh (Cang Lam thay vì Thương Lan đã dùng ở câu 20 và 25), đồng thời dịch chưa mượt.",
+      "suggestion": "Đường Nhẫn không còn sức quản nam nhân cao lớn kia, Thương Lan vung lên, đao quang đen kịt..."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh 'Purple' kết hợp với chữ Hán '殇'.",
+      "suggestion": "Thương Lan đối Tử Thương!"
+    },
+    "41": {
+      "issue": "Dùng từ 'bố cục' lậm phong cách hiện đại/game, không hợp văn phong võ hiệp.",
+      "suggestion": "May mà giờ đây đã phá hỏng sự sắp đặt của bọn chúng!"
+    },
+    "42": {
+      "issue": "Cụm 'từng tia hắc khí cuồn cuộn bốc lên' mâu thuẫn (từng tia là mảnh nhỏ, cuồn cuộn là lớn); 'nhanh chóng căng phồng' lặp nghĩa với 'phình to'.",
+      "suggestion": "Trên người Như Ý từng sợi hắc khí bốc lên, bụng phình to, nhanh chóng trướng lớn, tựa như mang thai mười tháng."
+    },
+    "46": {
+      "issue": "Cụm 'trong lòng vững chắc' dịch thô từ '心中笃定'.",
+      "suggestion": "Nam tử cao lớn thầm chắc mẩm, trước mắt dường như hiện lên cảnh nhị công tử Đường gia gãy vụn cột sống, xương sườn rạn nứt, nội tạng trào ra, máu tươi bắn tung tóe."
+    },
+    "48": {
+      "issue": "Câu 'hóa thành từng con bướm bay lượn' sai nghĩa gốc (chỗ rách xé ra như cánh bướm bay, không phải bướm thật); '莽汉子' dịch 'nam tử thô lỗ' chưa đúng sắc thái hào sảng/thô hào.",
+      "suggestion": "Dưới chưởng lực, y phục sau lưng Mạnh Kỳ lập tức rách nát tơi tả, hóa thành từng mảnh vải bay lượn như bướm lượn, da thịt lộ ra mang sắc ám kim..."
+    },
+    "51": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng: 'thuận thế nhảy lùi về sau. Không muốn cứng chống.'",
+      "suggestion": "An thị chỉ thấy chưởng phong của Mạnh Kỳ cương mãnh vô song, ngón tay tê dại, thuận thế nhảy lùi lại, không muốn cứng ngắc chống đỡ."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '收束' chưa dịch; 'phá quan' ở đây là công pháp bị phá/phản phệ chứ không phải qua ải.",
+      "suggestion": "Ngưng tụ thu gọn, nếu không phải hắn không biết trước, mình căn bản không mượn được lực, chỉ đành dựa vào Kim Chung Tráo và Bất Tử Ấn Pháp để chống cứng, e là công pháp sẽ bị phá."
+    },
+    "55": {
+      "issue": "Lỗi chính tả '临空' phải là lơ lửng trên không.",
+      "suggestion": "Thân hình hắn như huyễn ma, nhảy vọt tại chỗ, xoay người kỳ dị, đối diện với nam tử cao lớn, lơ lửng chém ra một đao."
+    },
+    "57": {
+      "issue": "Dấu chấm sai ngữ pháp giữa câu.",
+      "suggestion": "Đây là lần đầu tiên Mạnh Kỳ toàn lực chém ra một đao, sau khi mượn đao pháp \"Thiên Đao Cương Yếu\" để lĩnh hội tinh yếu \"Đoạn Thanh Tịnh\"."
+    },
+    "59": {
+      "issue": "Dấu chấm sai ngữ pháp.",
+      "suggestion": "Tâm như gương sáng, tâm ý hợp nhất, thắng bại đã quên, tục sự đã quên."
+    },
+    "62": {
+      "issue": "Thiếu chữ 'do' hoặc 'bởi' ở cụm 'đang bị phần lớn các tăng nhân xem là', hoặc câu tiếng Việt hơi lủng củng đoạn 'phần lớn đều bị các tăng nhân xem là'.",
+      "suggestion": "Cho nên A Nan Phá Giới Đao pháp từ xưa đến nay phần lớn đều bị các tăng nhân xem là võ học đi ngược lại thiền ý Phật môn, bởi vậy qua bao đời chỉ có lèo tèo vài vị cao tăng học được."
+    },
+    "65": {
+      "issue": "Lỗi nhảy ngôi đại từ 'cho mình xem' trong khi trước đó dùng 'động một chút là bị đánh mắng' (ngôi thứ ba hoặc bị động).",
+      "suggestion": "Từ nhỏ được sư phụ nuôi nấng, động một chút là đánh mắng, thỉnh thoảng còn tra tấn đến chết để cho hắn xem, ngày ngày đều nhồi nhét những lời lẽ về thiên đạo bất công, chúng sinh sa đọa, cầu một sự thanh tịnh."
+    },
+    "78": {
+      "issue": "Thành ngữ '一分钱一分货' dịch thành 'một đồng một hàng' nghe rất cứng và không thuần Việt, nên dùng 'tiền nào của nấy'.",
+      "suggestion": "Nam tử cao lớn này tuy lợi hại, hơn Đường Thù và kiếm khách không ít, nhưng vẫn không bằng An Quốc Xà ngày ấy, hơn nữa hắn không phải Cửu Khiếu, không có hộ thể cương khí phóng ra, Mạnh Kỳ so với lúc đó thì đã mở sáu khiếu, Kim Chung Tráo quan thứ sáu viên mãn, huyền công cũng bắt đầu tu luyện Khai Khiếu thiên, đao pháp càng đổi mới hoàn toàn, 'Đoạn thanh tịnh' mạnh hơn nhiều, và trường đao đã được thay bằng Xà Kiếp đắt gấp mấy lần, tiền nào của nấy!"
+    }
+  }
+}

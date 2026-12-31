@@ -1,0 +1,49 @@
+{
+  "id": 95,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Dịch sai tên binh khí '鸳鸯刀' (Uyên Ương Đao) thành 'Ngưu Lang Dao', đồng thời lọt chữ '姐弟' (tỷ đệ) chưa dịch.",
+      "suggestion": "La Thắng Y giơ tay chỉ về phía tỷ đệ Hạ Đan Đan: “Hạ Đan Đan, đã khai thông tứ khiếu, thiện dùng Uyên Ương Đao; Hạ Sơ Lâm, vừa mới khai thông nhãn khiếu, khinh công xuất chúng, giỏi về ẩn nấp và giao tiếp. Còn các ngươi thì sao?”"
+    },
+    "24": {
+      "issue": "Cụm từ 'cứng công' là dịch thô từ '硬功' (ngoạnh công/ngoại công cương mãnh), nghe rất thô và không đúng khẩu ngữ kiếm hiệp.",
+      "suggestion": "Đổi thành 'ngoại công cương mãnh' hoặc 'ngoại công'."
+    },
+    "25": {
+      "issue": "Cụm từ 'rốt cuộc nàng cũng' dịch từ '毕竟她也' chưa mượt, '毕竟' ở đây mang nghĩa 'dù sao thì nàng cũng...'.",
+      "suggestion": "Đổi thành 'dù sao thì nàng cũng sở trường đao pháp' hoặc 'xét cho cùng nàng cũng sở trường đao pháp'."
+    },
+    "31": {
+      "issue": "Cụm từ 'đã thân thiết với' dịch từ '很快与...打成一遍' (Hán Việt: đánh thành một phiến), nguyên văn là hòa nhập làm một.",
+      "suggestion": "Đổi thành 'rất nhanh đã hòa nhập với năm sáu người ở bàn đó'."
+    },
+    "41": {
+      "issue": "Dịch 截教 thành 'Cắt Giáo' là sai, đây là tên một môn phái nổi tiếng trong phong thần (Triệt Giáo).",
+      "suggestion": "Triệt Giáo"
+    },
+    "45": {
+      "issue": "Cụm 'công khó của võ đạo và thân thể hữu dụng' lậm cấu trúc Hán, chưa mượt mà trong tiếng Việt.",
+      "suggestion": "không phụ sự gian nan của võ đạo và kiếp người ngắn ngủi"
+    },
+    "55": {
+      "issue": "Từ 'bộc dịch' dùng trong ngữ cảnh này hơi văn cổ Trung Quốc, tiếng Việt thường gọi là gia đinh hoặc đầy tớ.",
+      "suggestion": "gia đinh"
+    },
+    "59": {
+      "issue": "Xưng hô 'tôi' trong văn hiệp tiên hiệp chưa phù hợp bối cảnh cổ trang, nên dùng 'tiểu nhân'.",
+      "suggestion": "tiểu nhân"
+    },
+    "73": {
+      "issue": "Dùng sai ký tự phồn thể '著' (chào/đón/đặt) trong văn bản dịch tiếng Việt.",
+      "suggestion": "Đổi 'Hạ Đan Đan sắc mặt biến đổi, mặt mày tối sầm, xông ra ngoài...' thành 'Hạ Đan Đan biến sắc, mặt sầm lại lao vút ra ngoài...'"
+    },
+    "76": {
+      "issue": "Còn sót chữ Hán; Dùng lọt chữ Hán '安詳' chưa được Việt hóa hoàn toàn.",
+      "suggestion": "Đổi 'thần thái an詳 hỉ lạc' thành 'thần thái an lành, vui vẻ'."
+    }
+  }
+}

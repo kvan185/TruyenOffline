@@ -1,0 +1,41 @@
+{
+  "id": 383,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi dịch xưng hô: Thuyền trưởng chạy vội đến (gọi nhầm người)",
+      "suggestion": "Thủy thủ trưởng chạy vội đến"
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt chữ Trung Quốc (四个水手)",
+      "suggestion": "bốn thủy thủ thừa ra"
+    },
+    "22": {
+      "issue": "水手长 dịch thành Thuyền trưởng là sai vai vế (thuyền trưởng là 劳伦斯/Lawrence, thủy thủ trưởng là cấp dưới).",
+      "suggestion": "Thủy thủ trưởng la lên: “Mạn tàu trúng đạn… mau dập lửa!”"
+    },
+    "24": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Lỗi gõ tiếng Việt: 'phong vật phong ấn' thừa chữ.",
+      "suggestion": "Việc mở phong ấn vật trên tàu để giải quyết khủng hoảng trong trường hợp đặc biệt đã có tiền lệ — sau này nếu Giáo hội muốn truy cứu, tôi sẽ tự đi giải thích với họ."
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi: xưng hô là 'Đại phó' nhưng dịch là 'ông ta' không nhất quán với các đoạn khác.",
+      "suggestion": "Đại phó dường như còn muốn nói thêm, nhưng trước ánh mắt nghiêm nghị của lão thuyền trưởng, anh đành nuốt ngược mọi lời, cuối cùng chỉ gật đầu mạnh mẽ: “Vâng, thuyền trưởng!”"
+    },
+    "42": {
+      "issue": "Cụm 'đã thoát phong' trong dịch nghĩa '脱困的异常077会无条件生效自己的能力' bị cụt nghĩa và sai cấu trúc, bản gốc ý nói 'dị thường 077 khi thoát khốn/được giải thoát'.",
+      "suggestion": "Tuy nhiên, theo tài liệu mà Lawrence nắm giữ, bản thân dị thường 077 thực ra không khó đối phó—mặc dù trước khi hoàn tất dịch chuyển, dị thường 077 thoát khốn sẽ vô điều kiện phát huy năng lực của mình, nhưng ngay khi dịch chuyển kết thúc, nó rất dễ bị phong ấn lại..."
+    },
+    "53": {
+      "issue": "Dùng từ 'giọng nói phức tạp' chưa tự nhiên bằng 'với vẻ mặt/tâm trạng phức tạp'.",
+      "suggestion": "“Con tàu này tạm thời giao cho ngươi cầm lái,” Lawrence nghiến răng, với vẻ mặt phức tạp nói, “đưa chúng ta rời khỏi đây.”"
+    }
+  }
+}

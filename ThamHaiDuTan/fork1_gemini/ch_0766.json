@@ -1,0 +1,45 @@
+{
+  "id": 766,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "21": {
+      "issue": "Dùng từ 'Thuyền lái' không tự nhiên trong tiếng Việt cho vị trí舵手, thường gọi là 'Thủ thủ' hoặc 'Người giữ lái'.",
+      "suggestion": "bổ nhiệm anh làm người giữ lái trong suốt thời gian hành trình qua vùng biên giới"
+    },
+    "24": {
+      "issue": "Cụm 'suy nghĩ lâu dài' dịch từ 久久思考/思考很久 nghe cứng và không thuần Việt.",
+      "suggestion": "Nhưng sau một hồi suy ngẫm, anh rốt cuộc cũng hạ quyết tâm"
+    },
+    "26": {
+      "issue": "Dùng 'xèo xèo' cho tiếng rít của dây thừng là không chính xác về âm thanh.",
+      "suggestion": "Những sợi dây thừng gần đài lái kêu cót két"
+    },
+    "31": {
+      "issue": "Cụm 'bằng ánh mắt liếc' lậm cấu trúc Hán, không tự nhiên.",
+      "suggestion": "rồi liếc mắt nhìn thấy con búp bê đang ngồi xổm ở gần đó."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Dùng 'Lễ nhậm chức' cho舵手的入职仪式 chưa sát nghĩa bằng 'Lễ nhận việc' hoặc 'Lễ gia nhập'.",
+      "suggestion": "“Lễ nhận việc của người giữ lái? Đó là gì vậy?”"
+    },
+    "38": {
+      "issue": "Cụm 'trong lòng anh chợt động' lậm cấu trúc Hán (心中又突然一动).",
+      "suggestion": "Và đúng lúc đó, trong đầu anh chợt động, ngay sau đó..."
+    },
+    "55": {
+      "issue": "Lỗi chính tả từ 'bui' thiếu dấu hỏi.",
+      "suggestion": "Những cánh buồm phủ bụi sẽ lại được giương lên,"
+    },
+    "61": {
+      "issue": "Dịch sai từ 水手 (thủy thủ) thành thuyền trưởng.",
+      "suggestion": "Thuyền viên trở mình, đôi mắt khô héo, biến dạng từ từ khép lại."
+    }
+  }
+}

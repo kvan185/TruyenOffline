@@ -1,0 +1,73 @@
+{
+  "id": 21,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Cụm '挑完水，用过早膳之后' dịch thoát ý nhưng 'Đổ nước xong' sai nghĩa với '挑完水' (gánh nước xong).; Cụm '不经意间' hoặc cấu trúc '迫不及待地' bị dịch lặp và hơi lủng củng.",
+      "suggestion": "Mạnh Kỳ không kịp chờ đợi, xách chổi đi về phía Thiền Tâm Viện,"
+    },
+    "4": {
+      "issue": "Cụm '薄雪' dịch là 'lớp tuyết mỏng lại chất đống' lủng củng, không tự nhiên.",
+      "suggestion": "giả vờ làm bộ làm tịch quét lớp tuyết mỏng mới tích tụ từ đêm qua."
+    },
+    "8": {
+      "issue": "Từ '簸箕' nghĩa là cái hót rác, dịch thành 'thau rác' chưa chuẩn.",
+      "suggestion": "lập tức xách chổi, hót rác cùng các thứ đi về phía phòng khách đó."
+    },
+    "11": {
+      "issue": "Cụm '埋下头，挥舞起扫帚，清扫着地面的茶水污迹和残渣' dùng từ chưa mượt.",
+      "suggestion": "cúi gằm mặt, múa chổi quét dọn vết trà nước và cặn bã trên sàn nhà."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Có lỗi sót tên riêng chưa dịch ở '戚姐姐' (Thích tỷ / tỷ tỷ Thích Hạ) và lỗi Hán Việt '不打不相识' dịch thành 'bất tương tương thức' (sai từ vựng, không có nghĩa tiếng Việt).",
+      "suggestion": "Trương sư huynh, ta và Thích tỷ tỷ hôm qua không đánh không quen biết, coi như có chút giao tình, ai ngờ nàng ấy hôm nay lại gặp phải tai ương này, ta thực sự lòngạ khó bình, ngươi và nàng giao tình không cạn, có nhớ ra manh mối gì không? Ta nhất định dùng thanh kiếm trong tay này đòi lại công đạo cho Thích tỷ tỷ!"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Cụm từ '扼腕' bị để nguyên tiếng Trung không dịch.",
+      "suggestion": "thở dài tiếc nuối"
+    },
+    "24": {
+      "issue": "Tên nhân vật '降龙罗汉' dịch sai âm Hán Việt thành Hạ Long La Hán.",
+      "suggestion": "Hàng Long La Hán"
+    },
+    "41": {
+      "issue": "Dịch sai đại từ xưng hô trong lời thoại. '真定师弟' nghĩa là 'sư đệ Chân Định' (gọi Mạnh Kỳ), bản dịch dịch thành 'Đệ tử Chân Định' là sai vai vế.",
+      "suggestion": "Đổi thành: “Sư đệ Chân Định..."
+    },
+    "44": {
+      "issue": "Xưng hô nội tâm 'tại hạ' không hợp với văn phong hiện đại/xuyên không của nhân vật khi độc thoại nội tâm.",
+      "suggestion": "Đổi thành: “Ồ, là vị cô nương đó! Lúc ta quét dọn Thiền Tâm Viện, đã được nàng giúp đỡ một lần.”"
+    },
+    "46": {
+      "issue": "Lỗi xưng hô tương tự câu 41 ('真定师弟' bị dịch thành 'Đệ tử Chân Định').",
+      "suggestion": "Đổi thành: “Sư đệ Chân Định..."
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Dịch sai từ '还俗' (hoàn tục - tức là rời bỏ cửa Phật để trở về đời thường). Bản dịch dịch là 'xuất gia' là trái ngược hoàn toàn ý nghĩa.",
+      "suggestion": "Đổi thành: Sau này hoàn tục..."
+    },
+    "60": {
+      "issue": "Cụm từ 'một cách xa xôi' dịch từ 微不可及 chưa chuẩn, ở đây ý chỉ cái gật đầu nhẹ nhàng, khó nhận ra.",
+      "suggestion": "khẽ gật đầu một cái thật nhẹ với Mạnh Kỳ."
+    },
+    "66": {
+      "issue": "Lọt chữ Hán 'chích chưởng phong vân' chưa được dịch nghĩa.",
+      "suggestion": "khuấy động phong vân / làm mưa làm gió trong giang hồ."
+    },
+    "68": {
+      "issue": "Dùng từ 'giơ ra' nghe cứng và không tự nhiên trong ngữ cảnh bước chân.",
+      "suggestion": "bước ra"
+    },
+    "77": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '精干凌厉'.",
+      "suggestion": "tinh tế và sắc bén / gọn gàng sắc sảo"
+    }
+  }
+}

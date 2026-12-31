@@ -1,0 +1,45 @@
+{
+  "id": 87,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 4,
+  "flagged_count": 9,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '枯 Thiền (Khô Thiền)'",
+      "suggestion": "Vì Thiếu Lâm có không ít cao tăng tu Khô Thiền diện bích..."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '对不起'",
+      "suggestion": "có chút có lỗi với sư phụ"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '多出'.",
+      "suggestion": "nhiều thêm"
+    },
+    "43": {
+      "issue": "Lỗi dịch từ ' nhất nhất có thù tất báo ' (thừa chữ nhất) và 'hắc tấu' (dịch sai hắc sấu - đen gầy).",
+      "suggestion": "“Lão phu xưa nay có thù tất báo, vừa khỏi thương liền biết ngươi muốn đi Kim Cang Tự, nên ở đây chờ ngươi, ngươi chắc chắn sẽ đến.” Sau gốc cây, một lão giả gầy đen còng lưng đứng đó, dường như đã đứng ở đây từ lâu."
+    },
+    "48": {
+      "issue": "Cụm 'vẻ mặt chết tiệt' dịch chưa chuẩn '死人脸' (mặt thây ma / mặt cứng đờ như người chết).",
+      "suggestion": "Huyền Bi vẫn giữ nguyên vẻ mặt cứng đờ: “Nếu không bảo chúng rời đi, dưới dư ba trận chiến của chúng ta, chúng sẽ thi cốt vô tồn, còn ở dưới, chúng vẫn còn một tia sinh cơ.”"
+    },
+    "50": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Từ 'tập' (集) dùng để chỉ tập trấn/thôn chứa chợ nhưng để trơ trọi nghe rất lậm và cụt.",
+      "suggestion": "Mạnh Kỳ đang định bước ra khỏi chợ..."
+    },
+    "53": {
+      "issue": "Đảo trật tự từ 'ô lục' (绿洲 - ốc đảo) và 'cừu dương mục dân' (bầy cừu, mục dân).",
+      "suggestion": "Mà ốc đảo dưới chân núi trong khoảnh khắc khô héo, trâu dê và mục dân từng người một mất nước đứng đờ đẫn, tựa như thô thi."
+    },
+    "54": {
+      "issue": "Từ 'tập trung' (trong tập) chưa chuẩn nghĩa.",
+      "suggestion": "Mạnh Kỳ ở mãi trong trấn còn thấy đại địa nứt nẻ từng tấc, tựa như thiên tai!"
+    }
+  }
+}

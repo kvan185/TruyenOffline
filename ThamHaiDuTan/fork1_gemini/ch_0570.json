@@ -1,0 +1,21 @@
+{
+  "id": 570,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'họ' sang 'mình' (bản dịch dùng cả hai không nhất quán cho '她和阿狗' / '自己')",
+      "suggestion": "Thay 'truy sát họ' thành 'truy sát mình' hoặc sửa vế sau cho đồng bộ."
+    },
+    "33": {
+      "issue": "Dịch sai từ '呼' (tiếng thở phì phò/hộc hệ) thành 'hức' (tiếng nấc khóc)",
+      "suggestion": "hộc"
+    },
+    "39": {
+      "issue": "Dịch sai thành ngữ '泾渭分明' (Rạch ròi như sông Kinh và sông Vị) thành 'rõ ràng như mực nước và nước ngọt'",
+      "suggestion": "Một \"ranh giới\" rạch ròi"
+    }
+  }
+}

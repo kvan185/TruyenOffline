@@ -1,0 +1,21 @@
+{
+  "id": 636,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'xung phong' và 'cơn bão lớn' dịch chưa mượt văn cảnh hải chiến, 'đỉnh đồi biển lùi' là dịch lỗi từ '排山倒海般地' (như lở núi lấp biển / cuồn cuộn như vũ bão).",
+      "suggestion": "chúng ầm ầm vượt qua các khe hở giữa những ngọn sóng, lao về phía con tàu ma đang bốc cháy trong cuồng phong giông bão."
+    },
+    "18": {
+      "issue": "Cụm 'giấc mơ của thần cổ' lậm cấu trúc Hán Việt, nên dịch chuẩn theo cụm từ thường dùng trong truyện là 'giấc mơ của Cổ Thần' hoặc 'ác mộng Cổ Thần'.",
+      "suggestion": "Mặc dù vẫn chìm sâu trong “ác mộng của Cổ Thần” đầy nguy hiểm và kinh hoàng này..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

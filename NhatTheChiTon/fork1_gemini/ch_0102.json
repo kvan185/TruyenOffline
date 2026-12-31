@@ -1,0 +1,45 @@
+{
+  "id": 102,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'sắt luân' là dịch âm/thô từ 铁轮 (Thiết luân - bánh xe sắt). Dùng 'sắt luân' nghe rất kỳ lạ trong văn phong võ hiệp.",
+      "suggestion": "Thân hình Địa Tôn to lớn như gấu, nhưng mỗi bước tiến lui lại ảo diệu như bóng ma, khi thì hòa lẫn vào gió cát, khi thì vung thiết luân ngang dọc, chém gió cuốn cát..."
+    },
+    "11": {
+      "issue": "Cụm 'Diêm La cửu u' bị lậm cấu trúc Hán. Tiếng Việt thông thường và trong tiểu thuyết tiên hiệp nên dùng 'Cửu U Diêm La'.",
+      "suggestion": "Kiếm quang mang tử khí xuyên thấu linh hồn khẽ run lên, rung lắc dữ dội, nhưng vẫn kiên định như cũ, xuyên thủng quang xanh, chỉ thẳng vào mi tâm Tô Nguyên Anh, tựa như lời mời từ Cửu U Diêm La."
+    },
+    "14": {
+      "issue": "Thành ngữ '跗骨之俎' (Phụ cốt之俎 - sai chữ 蛆) nghĩa là giòi bám trong xương. Dịch là 'ký sinh bám xương' chưa thoát ý và hơi văn phong hiện đại.",
+      "suggestion": "Thân pháp Tô Nguyên Anh không ngừng biến hóa, thân hình gần như vặn vẹo, nhưng kiếm quang ấy giống như ác quỷ đoạt hồn, như giòi trong xương, căn bản không thể thoát khỏi!"
+    },
+    "20": {
+      "issue": "Sai nghĩa từ \"眉心\" (mi tâm/giữa mày) và \"心\" (tim). Câu gốc là kiếm đâm giữa mày, dịch thành \"kiếm xuyên tâm\" là sai.",
+      "suggestion": "Nguyên nhân tử vong: Kiếm đâm giữa mày."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Dịch nhầm '镖' (phiêu/tiêu - phi tiêu) thành 'mũi tên'.",
+      "suggestion": "Còn về phi tiêu “Kiến chi tuyệt mệnh” kia"
+    },
+    "44": {
+      "issue": "Lỗi lậm cấu trúc Hán '一时半会' dịch là 'nhất thời nhất khắc', nghe cứng và không tự nhiên bằng 'trong chốc lát' hoặc 'trong thời gian ngắn'.",
+      "suggestion": "...e là đang lâm vào chiến đấu khổ cực, chốc lát không thể đến được..."
+    },
+    "46": {
+      "issue": "Dịch nhầm '风神腿' (Phong thần thối - tên võ công) thành 'Phong Thần Thác'.",
+      "suggestion": "...thi triển Phong Thần Thối, phóng mình vào trong gió cát..."
+    },
+    "52": {
+      "issue": "Câu '骂你是小秃驴' dịch thoát ý nhưng 'tiểu trọc lốc' nghe kỳ lạ, nên dịch là 'tiểu trọc đầu' hoặc 'gã trọc'.",
+      "suggestion": "Mắng ngươi là tiểu trọc đầu, nói muốn đùa cợt ngươi đến chết..."
+    }
+  }
+}

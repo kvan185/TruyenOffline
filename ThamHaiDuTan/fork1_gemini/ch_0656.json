@@ -1,0 +1,33 @@
+{
+  "id": 656,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Dịch '唯一动静就是来自远处机械舱和管道装置的轻微噪声' thành 'tiếng ồn ào khe khẽ' là mâu thuẫn (tiếng ồn ào không thể khe khẽ, bản gốc chỉ là tiếng động/tiếng ồn nhẹ).",
+      "suggestion": "tiếng động khe khẽ từ khoang máy"
+    },
+    "15": {
+      "issue": "Tên nhân vật 'Lucresia' ở đây bị đổi thành 'Lucrèce' không nhất quán với các chương trước và các câu trên.",
+      "suggestion": "Lucresia"
+    },
+    "18": {
+      "issue": "Dùng 'tín đồ Diệt Vong' không thống nhất với từ '湮灭教徒' (Tàn Diệt giáo đồ) đã dùng xuyên suốt ở các câu khác (ví dụ câu 9, 10).",
+      "suggestion": "tín đồ Tàn Diệt"
+    },
+    "23": {
+      "issue": "Dùng từ 'náo nhiệt' cho tiếng thì thầm ồn ào mang tính tiêu cực/khó chịu là không phù hợp ngữ cảnh.",
+      "suggestion": "Richard chỉ thấy những tiếng thì thầm từ xung quanh thật hỗn tạp và ồn ào."
+    },
+    "42": {
+      "issue": "Richard vội vàng quỳ xuống chưa chính xác với hành động '趴了下来' (nằm sấp/rạp người xuống) trong bản gốc.",
+      "suggestion": "Richard vội vàng nằm rạp xuống"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Bản dịch bị sót từ tiếng Trung '执念' chưa được dịch nghĩa, giữ nguyên chữ Hán.",
+      "suggestion": "...cứ như thể niềm chấp niệm khi còn sống của họ vẫn đang cuộn trào..."
+    }
+  }
+}

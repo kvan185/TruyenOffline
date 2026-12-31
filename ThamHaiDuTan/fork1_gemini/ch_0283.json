@@ -1,0 +1,49 @@
+{
+  "id": 283,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "5": {
+      "issue": "Câu gốc dùng '注视着正步入房间的审判官', bản dịch dùng 'nhìn chằm chằm', từ 'chằm chằm' mang sắc thái săm soi hoặc vô lễ, không phù hợp với thái độ của Đại chủ giáo và Giáo hoàng đối với Thẩm phán.",
+      "suggestion": "nhìn theo vị Thẩm phán đang bước vào phòng."
+    },
+    "28": {
+      "issue": "入职流程 dịch là 'quy trình nhập ngũ' chưa chuẩn sát với văn cảnh gia nhập tổ chức tôn giáo/thế lực biển.",
+      "suggestion": "quy trình gia nhập"
+    },
+    "33": {
+      "issue": "Lỗi chính tả 'Tầu·Mất·Tích' (tầu -> tàu).",
+      "suggestion": "Tàu·Mất·Tích"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Tên nhân vật Helena ở đây bị dịch âm Hán Việt là 'Hải琳娜' thay vì giữ nguyên 'Helena' như các câu trước.",
+      "suggestion": "Helena"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Tên nhân vật Helena ở đây bị dịch âm Hán Việt là 'Hải琳娜' thay vì giữ nguyên 'Helena' như các câu trước.",
+      "suggestion": "Helena"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Đại từ xưng hô sai giới tính/nhảy ngôi (Hải琳娜 là nữ, gọi瓦伦丁 là 'cô' nhưng sau đó dịch 'vị Giáo chủ... này' hoặc cấu trúc câu có thể gây lẫn lộn; quan trọng nhất là瓦伦丁在CN版中是老主教，但VI版40 dùng 'Cô là người nhạy bén' trong khi 49 lại xưng hô 'cô ấy', cần kiểm tra tính nhất quán. Tuy nhiên lỗi rõ nhất ở 40 là gọi 'Cô' với một nam/nữ主教 nhưng CN không phân biệt, tuy nhiên ở đoạn 45-48 dịch tên 'Hải琳娜' thành 'Helena' bị lệch với các câu trước dùng 'Hải琳娜').",
+      "suggestion": "Thống nhất tên nhân vật Hải琳娜/Helena xuyên suốt các câu."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Đột ngột đổi tên nhân vật từ 'Hải琳娜' (câu 43) sang 'Helena' (câu 45, 46, 48, 50).",
+      "suggestion": "Đổi 'Helena' thành 'Hải琳娜' cho đồng bộ với các câu trước."
+    },
+    "49": {
+      "issue": "Từ '莽撞' dịch thành 'cẩu thả' là sai nghĩa (莽撞 = lỗ mãng, hấp tấp, liều lĩnh, không phải cẩu thả/sơ suất).",
+      "suggestion": "Cô ấy vốn là người hơi hấp tấp/liều lĩnh..."
+    },
+    "51": {
+      "issue": "Hải琳娜 là Giáo hoàng (được gọi là Giáo hoàng ở câu 44 'giáo hoàng yểm lượng'), là bề trên của các giám mục/chủ giáo, nhưng câu 51 dùng 'Cô quay người đi' nghe quá trẻ trung, thiếu trang trọng so với vai vế.",
+      "suggestion": "Bà quay người đi, lặng lẽ nhìn bức tượng thánh..."
+    }
+  }
+}

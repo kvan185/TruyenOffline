@@ -1,0 +1,37 @@
+{
+  "id": 698,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi chính tả 'một phet' (một phết/thoáng qua)",
+      "suggestion": "Bóng người với mái tóc đen ngắn, khoác áo choàng trắng lướt qua bên cạnh, khoảnh khắc giao nhau thoáng qua tựa như ảo giác do Duncan tự tạo ra —"
+    },
+    "10": {
+      "issue": "Dịch cụm từ '微不可察' thành 'vô cùng nhỏ bé' chưa sát nghĩa, nên dùng 'khó mà nhận thấy' hoặc 'hầu như không thể nhận ra'.",
+      "suggestion": "Bước chân của người giữ lăng khựng lại một thoáng khó mà nhận thấy."
+    },
+    "18": {
+      "issue": "Đại từ nhân xưng chưa thống nhất: đoạn trên dùng 'Người Thủ Vệ' (ở câu [5]), đoạn này lại dịch thành 'Người Giữ Mộ'.",
+      "suggestion": "Không biết từ lúc nào, dưới sự dẫn dắt của “Người Thủ Vệ”, anh đã đi qua con hành lang dường như không có điểm kết thúc ấy."
+    },
+    "28": {
+      "issue": "Cụm 'Nhóm Khảo Sát Chung Kết' dịch chưa mượt tên tổ chức và có lỗi chính tả không gian thời gian",
+      "suggestion": "Đội Khảo Sát Cuối Cùng / ranh giới trong chiều không gian-thời gian"
+    },
+    "32": {
+      "issue": "Dịch nhầm '终焉勘测小组' (Nhóm Khảo Sát Chung Kết/Tận Thế) thành 'Khảo Sát Chấm Tắt'",
+      "suggestion": "Nhóm Khảo Sát Cuối Cùng"
+    },
+    "46": {
+      "issue": "Cụm từ 'mới kìm được mà lên tiếng' dịch sai nghĩa chữ '忍不住' (không kìm được mà lên tiếng / nhịn không được phải lên tiếng).",
+      "suggestion": "mới kìm không được mà lên tiếng"
+    },
+    "48": {
+      "issue": "Câu 'Đúng ra trên ngai là ai?' dịch sai chữ '到底' trong ngữ cảnh này (rốt cuộc/chính xác là ai).",
+      "suggestion": "Rốt cuộc trên ngai là ai?"
+    }
+  }
+}

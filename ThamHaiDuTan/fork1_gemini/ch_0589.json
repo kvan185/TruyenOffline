@@ -1,0 +1,17 @@
+{
+  "id": 589,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi lọt tiếng Trung 'chi' trong cụm 'linh thể chi đang chảy xiết'",
+      "suggestion": "để cảm giác của mình lan tỏa cùng từng sợi ngọn lửa linh thể đang chảy xiết,"
+    },
+    "54": {
+      "issue": "Lỗi dịch cú pháp Trung-Việt cứng nhắc ở câu hỏi '...我是不是不该这样擅作主张？'",
+      "suggestion": "...Tôi tự ý quyết định như vậy có phải là không nên không?"
+    }
+  }
+}

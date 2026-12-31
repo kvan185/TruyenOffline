@@ -1,0 +1,29 @@
+{
+  "id": 771,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'vầng sao quang tĩnh tại' chưa mượt và có phần lủng củng so với nguyên tác '星光实体' (thực thể tinh quang/thực thể ánh sao).",
+      "suggestion": "vầng tinh quang tĩnh tại ấy mới đột ngột phập phồng co giãn trở lại."
+    },
+    "11": {
+      "issue": "Lọt chữ 'Ta' chưa được dịch trong câu gốc '张开了Ta的肢体'.",
+      "suggestion": "Khối sao quang nhân hình ấy xòe rộng các chi,"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'Ngài/cậu' sang 'Ta' (Ta的思考)",
+      "suggestion": "Ta의思考 -> suy nghĩ của ngài / suy nghĩ của hắn"
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi đối với nhân vật Chu Minh",
+      "suggestion": "trong tâm trí Ta -> trong tâm trí đối phương / trong tâm trí ngài"
+    },
+    "33": {
+      "issue": "Từ 'thì giờ' dùng chưa tự nhiên trong văn cảnh hội thoại lịch sự",
+      "suggestion": "thì giờ hãy kể -> bây giờ hãy kể"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 368,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "8": {
+      "issue": "Sắp xếp sơ sài là dịch máy thô, chưa tự nhiên.",
+      "suggestion": "Sau khi bố trí sơ qua một số công việc dọn dẹp hậu cần hiện trường"
+    },
+    "15": {
+      "issue": "Đại từ 'cô' không phù hợp với Agatha (đã được gọi là 'bà' ở các câu trên như câu [2], [8], [9]).",
+      "suggestion": "Bà không dùng “Xám Phong” để di chuyển, dù bình thường bà rất thích làm vậy — nhưng hôm nay tâm trí bà rối bời..."
+    },
+    "17": {
+      "issue": "走到出口 (đi đến lối ra) nhưng dịch là 'đi lên lối ra' là sai hướng vì đang ở trên lầu đi xuống.",
+      "suggestion": "Trong trạng thái trầm ngâm ấy, cô men theo cầu thang cũ kỹ đi xuống lối ra, rồi bước ra khoảng đất trống trước tòa nhà chung cư."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '总觉得'",
+      "suggestion": "nhưng lại luôn cảm thấy đường nét mày mắt..."
+    },
+    "41": {
+      "issue": "Cụm '迅件' (thư nhanh/tín kiện khẩn) bị dịch thành 'thư nhanh', chưa đạt sắc thái hành chính/bảo mật. Từ 'Mộ trường' cũng có thể dùng 'Nghĩa trang'.",
+      "suggestion": "Đổi 'thư nhanh' thành 'tín kiện khẩn' hoặc 'công văn khẩn'."
+    },
+    "43": {
+      "issue": "Cụm '守门人' ở đây là chức danh (Người canh cổng/Thủ Vệ), đoạn này dịch thoát nhưng có thể giữ thống nhất với các dòng khác.",
+      "suggestion": "Đảm bảo tính nhất quán cho danh xưng thủ vệ/canh cổng."
+    },
+    "47": {
+      "issue": "Cụm '每件事的优先级都要放在最前……唉' dịch 'Thôi rồi' ở cuối câu chưa chính xác sắc thái thở dài bất lực của chữ '唉' (haizz/thôi vậy/biết sao giờ).",
+      "suggestion": "Đổi 'Thôi rồi' thành 'Haizz' hoặc 'Biết sao đây'."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót từ tiếng Trung nguyên bản '憋坏了' chưa được dịch sang tiếng Việt.",
+      "suggestion": "Dịch bổ sung 'bị bức bối/cuồng chân cuồng tay'."
+    },
+    "55": {
+      "issue": "Cụm '慈祥的老父亲' dịch 'ông bố già từ bi' nghe hơi cứng và không tự nhiên trong văn phong hiện đại.",
+      "suggestion": "Đổi thành 'một người cha già hiền từ'."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 345,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi OCR trong bản gốc tiếng Trung khiến từ gốc bị biến thành '然无存' (thiếu chữ 荡), dịch thoát ý nhưng cụm 'cháy rụi giữa các mảnh vỡ' (cháy rụi giữa các mảnh vỡ) chưa mượt bằng 'cháy âm ỉ giữa những mảnh vỡ đó'.",
+      "suggestion": "Cấu trúc thân tàu nguyên bản đã tan thành mây khói... còn những ngọn lửa chưa tắt hẳn thì cháy âm ỉ giữa những mảnh vỡ đó."
+    },
+    "3": {
+      "issue": "Dịch '黑色的海水' thành 'trong nước biển' là chưa sát nghĩa chính xác (vết đen trên mặt nước biển).",
+      "suggestion": "— một vệt màu đen bất tường vẽ nên trên mặt nước biển dài hơn mười hải lý"
+    },
+    "18": {
+      "issue": "Dư chữ 'Đích' (的) ở tên riêng do lỗi OCR tiếng Trung (匕首岛所在的方向).",
+      "suggestion": "tiếp theo là hướng của Đảo Đao — liệu mình đã đoán đúng?"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu thoại của Morris",
+      "suggestion": "Thay 'nhưng既然 thuyền trưởng都' thành 'nhưng, chừng nào thuyền trưởng còn...' hoặc 'nhưng vì thuyền trưởng đã...'"
+    },
+    "26": {
+      "issue": "Dùng từ 'thừa thãi' không tự nhiên trong ngữ cảnh này (chinesism của 绰绰有余)",
+      "suggestion": "Thay 'thì thừa thãi' thành 'thì quá đủ rồi'"
+    },
+    "30": {
+      "issue": "Lối viết 'dưới bước chân' hơi cứng",
+      "suggestion": "Thay 'Sàn nhà hơi lỏng lẻo dưới bước chân' thành 'Sàn nhà bước lên hơi lỏng lẻo'"
+    },
+    "41": {
+      "issue": "Câu tiếng Việt lặp từ 'cũng như' ở vế sau ('...cũng như sử dụng Ai làm cầu nối để truyền tải...'), đọc bị lủng củng.",
+      "suggestion": "Sau thời gian dài hòa hợp và thích nghi, mối liên hệ giữa anh và Ai giờ đã chặt chẽ và rõ ràng hơn rất nhiều so với ban đầu. Khi tập trung đủ, anh thậm chí có thể chia sẻ tầm nhìn cùng một số giác quan khác của Ai, đồng thời mượn cô làm cầu nối để truyền tải một phần sức mạnh mà không cần xuất động bản thể."
+    }
+  }
+}

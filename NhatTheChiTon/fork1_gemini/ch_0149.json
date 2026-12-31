@@ -1,0 +1,85 @@
+{
+  "id": 149,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 3,
+  "flagged_count": 19,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '骏马' trong văn bản tiếng Việt.",
+      "suggestion": "Thay bằng 'tuấn mã'."
+    },
+    "12": {
+      "issue": "Thiếu dấu câu sau vế đầu, dẫn đến câu bị gãy nghĩa và lậm cấu trúc Hán: 'vẻ ngoài nông dân thật thà chất phác chỉ là vỏ bọc. Nếu không có...'",
+      "suggestion": "Bổ sung dấu câu hoặc trau chuốt lại: 'Bình thường vẻ mặt cau có, thật thà chất phác như nông dân của hắn chỉ là vỏ bọc...'"
+    },
+    "15": {
+      "issue": "Lỗi chính tả từ '如些'.",
+      "suggestion": "Sửa thành 'Trong'."
+    },
+    "40": {
+      "issue": "Dịch sai tên riêng '葬神沙漠' (Táng Thần Sa Mạc) thành 'Mai Thần Sa Mạc'.",
+      "suggestion": "Táng Thần Sa Mạc"
+    },
+    "42": {
+      "issue": "Dịch '戒刀' (giới đao - đao của hòa thượng) thành 'kiếm trọc đầu', và dùng 'lưỡi kiếm' cho đao.",
+      "suggestion": "lưỡi giới đao màu đỏ sẫm"
+    },
+    "43": {
+      "issue": "Thiếu từ tính từ cho đao chiêu Ngoại Cảnh.",
+      "suggestion": "Đao chiêu Ngoại Cảnh sao?"
+    },
+    "45": {
+      "issue": "Dịch nhầm '戒刀' (giới đao) thành 'kiếm'.",
+      "suggestion": "nghiêng sang bên theo hướng giới đao chém, đồng thời tay phải vội vàng nắm chặt lưỡi đao"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '狠狠' chưa dịch.",
+      "suggestion": "tinh thần hóa thành mũi nhọn, hung hăng đánh ra."
+    },
+    "55": {
+      "issue": "Dịch '红日键邪刀' (Hồng Nhật Kiếm Tà Đao - hoặc Hán Việt chuẩn là Hồng Nhật Kiện Tà Đao, tùy bản gốc) nhưng đoạn trước gọi là '戒刀', cần đồng nhất. Chữ '键' ở đây là lỗi gõ phin của bản gốc (lẽ ra là 键/kiện hoặc 剑/kiếm), nhưng VI dịch 'kiếm' trong khi đây là đao.",
+      "suggestion": "Sau khi Du Hoàn Đa nắm lấy Hồng Nhật Tà Đao..."
+    },
+    "58": {
+      "issue": "Dịch '草木皆兵' thành 'cỏ cây đều binh' là lối dịch thô, tối nghĩa.",
+      "suggestion": "không nhân lúc Du Hoàn Đa đang sợ hãi chim sợ cành cong mà giết hắn..."
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Dịch '远遁而去' sót chữ '遁', và '洗练' dịch thành 'rửa luyện' rất ngô nghê.",
+      "suggestion": "sắp nhảy xuống nước để trốn đi xa, đột nhiên, một đạo kiếm quang minh tịnh tinh luyện từ một chiếc thuyền khách ập tới..."
+    },
+    "63": {
+      "issue": "Tên riêng '安国邪' bị dịch thành 'Ám Quốc Xà' là sai, cần dịch chuẩn là An Quốc Tà.",
+      "suggestion": "nghĩ rằng nếu ngươi không thành công, e là sẽ bị An Quốc Tà bắt đi Ha Lạc"
+    },
+    "66": {
+      "issue": "Cụm từ '执法僧' dịch là 'Pháp Chấp Tăng' nghe cứng và ngược trật tự Hán Việt, nên dùng 'Chấp Pháp Tăng'. Cuối câu có từ 'lộn xộn' không phù hợp với văn cảnh 'xông pha giang hồ'.",
+      "suggestion": "e rằng toàn bộ đều bị Chấp Pháp Tăng phát hiện. Hay là đến chỗ Trương sư huynh hay Tề sư huynh, an tâm ở lại một năm rưỡi, cho thân thể cao lớn hơn, dung mạo tuấn tú hơn, rồi hãy ra ngoài xông pha giang hồ."
+    },
+    "67": {
+      "issue": "Chữ 'mao' bị lọt tiếng Anh, và '定价' là giám định/xác nhận chứ không phải định giá tiền.",
+      "suggestion": "sau đó lấy ra tấm da thú màu đen, mời Giang Chỉ Vi giám định"
+    },
+    "70": {
+      "issue": "Câu thơ '沧海一声笑' dịch sai '沧海' (thương hải/biển xanh) thành 'thái dương'.",
+      "suggestion": "Biển xanh một tiếng cười, sóng vỗ hai bờ triều..."
+    },
+    "77": {
+      "issue": "Lỗi chính tả 'bộc tốc', đúng phải là 'bổ khoái'.",
+      "suggestion": "Không lâu sau, các bổ khoái của Lục Phiến Môn đi ra"
+    },
+    "79": {
+      "issue": "Tên '康大海' bị dịch thành 'Khương Đại Hải' là sai âm, phải là Khang Đại Hải. Từ '美阎罗' dịch thành 'Mỹ Ngạ La' là sai, phải là Mỹ Diêm La (hoặc Giêm La). '立地阎罗' cũng bị dịch thành 'Lập Địa Ngạ La' thay vì Lập Địa Diêm La.",
+      "suggestion": "Tẩy Kiếm Các Giang Chỉ Vi, 'Tuyệt Kiếm Tiên Tử', 'Mỹ Diêm La', giao chiến 'Chiếu Nhật Tà Kiếm' Khang Đại Hải... một kiếm chém 'Lập Địa Diêm La' Do Hoàn Đa, Nhân Bảng xếp hạng thứ mười..."
+    },
+    "86": {
+      "issue": "Từ '搏杀' dịch là 'Đọ kiếm' là chưa sát nghĩa và hẹp nghĩa, vì nhân vật dùng cả đao lẫn kiếm.",
+      "suggestion": "Chém giết hoặc giao chiến"
+    },
+    "89": {
+      "issue": "'弃徒' dịch là 'Tảo đồ bị đuổi khỏi Thiếu Lâm' bị lặp từ (tảo đồ nghĩa là đồ đệ bị quét/đuổi) và dịch thoát ý quá mức.",
+      "suggestion": "Đệ tử bị trục xuất khỏi Thiếu Lâm"
+    }
+  }
+}

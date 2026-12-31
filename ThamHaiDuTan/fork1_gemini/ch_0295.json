@@ -1,0 +1,37 @@
+{
+  "id": 295,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 3,
+  "flagged_count": 7,
+  "flagged": {
+    "19": {
+      "issue": "Lỗi chính tả '乐一下掉半斤煤灰' (chữ '乐' vô nghĩa trong ngữ cảnh này, bản gốc là '动一下').",
+      "suggestion": "Toàn thân bốc khói đen, da thịt rạn nứt từng mảng, chỉ cần động đậy một chút là rơi rụng nửa cân tro than..."
+    },
+    "23": {
+      "issue": "Lỗi lặp từ và thô cú pháp trong 'cũng cuối cùng hoàn toàn hủy hoại'",
+      "suggestion": "cũng đã hoàn toàn hủy hoại"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '焦炭'",
+      "suggestion": "thấy một đống than tiêu cự kỳ quái rải rác bên đường / thấy một đống than cháy kỳ quái"
+    },
+    "31": {
+      "issue": "Nhảy ngôi đại từ: Đoạn CN nói về老看守 (ông ta), nhưng VI lại dịch thành 'anh' (giống Duncan)",
+      "suggestion": "ông ta thậm chí không dám chắc rằng lần tới khi giơ súng..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Lỗi lặp từ và diễn đạt lủng củng trong 'kẻ 'người chết' vừa trườn ra khỏi quan tài'",
+      "suggestion": "Chính bản thân hắn, kẻ 'đã chết' vừa trườn ra khỏi quan tài"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 237,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "23": {
+      "issue": "Thủy thủ sống chết không rõ sai nghĩa với 活死人水手 (thủy thủ thây ma / xác sống).",
+      "suggestion": "một tàu đầy thủy thủ xác sống"
+    },
+    "25": {
+      "issue": "Tên riêng Lucrecia bị đổi chính tả thành Lucrèce ở câu 25 và Lucrecia ở câu 32, 36, 38.",
+      "suggestion": "Thống nhất giữ nguyên là Lucrèce cho đúng mạch."
+    },
+    "30": {
+      "issue": "Nhân vật nữ gọi Tirian (anh trai) nhưng VI dịch thành 'anh, anh mất ngủ rồi' bị lẫn lộn đại từ xưng hô.",
+      "suggestion": "“Anh, em mất ngủ rồi.”"
+    },
+    "37": {
+      "issue": "Dùng sai tên人偶 露妮 (Luni/Niru) không nhất quán trong cùng một câu thoại.",
+      "suggestion": "“Em nghĩ điều đó có thể ngăn cha em thiết lập liên lạc với em lần nữa thông qua ‘Luni’ không?”"
+    },
+    "44": {
+      "issue": "Dịch nhầm tên nhân vật '妮露' (Niru/Nilu) thành 'Niru' rồi đoạn sau lại thành 'Nira'. Tên 妮露 (Niru) lặp lại ở câu 47.",
+      "suggestion": "Thống nhất dịch tên '妮露' là Niru."
+    },
+    "46": {
+      "issue": "CN dùng '人偶商店' (cửa hàng búp bê), VI dịch thành 'hiệu sách' là sai nghĩa.",
+      "suggestion": "Sửa 'hiệu sách' thành 'cửa hiệu búp bê'."
+    },
+    "47": {
+      "issue": "CN dùng '人偶商店' và '妮露', VI dịch thành 'hiệu sách búp bê' và 'Nira' (lệch với câu 44 là Niru).",
+      "suggestion": "Sửa thành: 'Nếu cha thực sự đã „mua“ Niru từ cửa hiệu búp bê đó...'"
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi: Tirian xưng 'tôi' nhưng lại đáp lời Lucrèce (em gái) bằng 'anh cũng biết tôi...' nghe mất tự nhiên, bản gốc dùng đại từ chung không xưng hô.",
+      "suggestion": "Sửa thành: '...em cũng biết anh sẽ không bỏ qua manh mối này.'"
+    },
+    "50": {
+      "issue": "CN dùng '那间店' (cửa hàng đó), VI dịch 'hiệu sách' sai nghĩa.",
+      "suggestion": "Sửa 'hiệu sách' thành 'cửa hàng'."
+    },
+    "54": {
+      "issue": "Cụm '航海桌前' dịch là 'bàn điều khiển' chưa chính xác với bối cảnh tàu phong cách cổ (bàn hải đồ/bàn hàng hải).",
+      "suggestion": "Sửa 'bàn điều khiển' thành 'bàn hàng hải'."
+    }
+  }
+}

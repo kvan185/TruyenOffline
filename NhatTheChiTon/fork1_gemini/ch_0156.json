@@ -1,0 +1,77 @@
+{
+  "id": 156,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 17,
+  "flagged": {
+    "1": {
+      "issue": "Dùng 'Phong Thần Thác' trong khi bản gốc là '风神腿' (Phong thần thối - chiêu thức võ công nổi tiếng).",
+      "suggestion": "Phong Thần Thối"
+    },
+    "2": {
+      "issue": "Dùng 'Bộc Phong Tróc Ảnh' (có thể là lỗi gõ pinyin từ 捕风捉影 - Bộ phong tróc ảnh).",
+      "suggestion": "Bộ Phong Tróc Ảnh"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '庆幸' trong bản dịch.",
+      "suggestion": "thầm庆幸 -> thầm may mắn / thầm thấy may"
+    },
+    "10": {
+      "issue": "Dịch nhầm '锁棍' (tỏa côn) thành 'Sở Côn'.; Dư chữ 'đạo' ở cụm 'truyền âm nhập mật đạo nói'.",
+      "suggestion": "dùng truyền âm nhập mật nói"
+    },
+    "13": {
+      "issue": "Dịch nhầm '锁棍' thành 'Sở Côn'.",
+      "suggestion": "Khóa Côn"
+    },
+    "15": {
+      "issue": "Dịch nhầm '锁棍' thành 'Sở Côn'.",
+      "suggestion": "Khóa Côn"
+    },
+    "16": {
+      "issue": "Dịch nhầm '锁棍' thành 'Sở Côn'.",
+      "suggestion": "Khóa Côn"
+    },
+    "18": {
+      "issue": "Câu '谬赞了' dịch là 'Lời khen quá đáng' nghe như chê trách, không hợp ngữ cảnh khiêm tốn.",
+      "suggestion": "Quá khen rồi"
+    },
+    "19": {
+      "issue": "Dùng 'ôm ngang ngực, ôm chặt trường剑' lặp từ 'ôm' và sót chữ Hán '剑'.",
+      "suggestion": "hai tay khoanh trước ngực, ôm trường kiếm"
+    },
+    "20": {
+      "issue": "Thiếu chữ khi dịch 'trở thành đồ chúng'",
+      "suggestion": "trở thành đồ chúng La Giáo"
+    },
+    "30": {
+      "issue": "Lỗi chính tả 'nghi răng'",
+      "suggestion": "ghiến răng"
+    },
+    "39": {
+      "issue": "Lỗi dịch tên '置空使' và Hán Việt 'xuất thần như hóa'",
+      "suggestion": "Trí Không sứ... xuất thần nhập hóa"
+    },
+    "42": {
+      "issue": "Lặp từ 'sơ hở' (để hở sơ hở)",
+      "suggestion": "thích để lộ sơ hở bên trái để dụ địch."
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'ng nghiêng ngã'",
+      "suggestion": "ngửa mặt ngã nghiêng"
+    },
+    "53": {
+      "issue": "Dịch sai thành ngữ 'tứ lượng bát thiên cân' (tứ lượng bát bách cân)",
+      "suggestion": "chịu kình lực xảo diệu tứ lượng bạt thiên cân"
+    },
+    "55": {
+      "issue": "Dịch sai tên võ công 'Phong Thần Thác'",
+      "suggestion": "Phong Thần Cước"
+    },
+    "58": {
+      "issue": "Lỗi gõ chữ '悳' và dùng từ 'đờn kiếm'",
+      "suggestion": "Mạnh công tử búng kiếm cất giọng, hào khí ngút trời:"
+    }
+  }
+}

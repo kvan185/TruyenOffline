@@ -1,0 +1,81 @@
+{
+  "id": 183,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch 'Trời mưa thu rả rịch, cảnh tượng sấm sét chớp giật ngày càng hiếm thấy' chưa thoát ý gốc, vế sau lủng củng.",
+      "suggestion": "Mưa thu rả rịch, thời tiết có sấm chớp ngày càng ít dần."
+    },
+    "2": {
+      "issue": "Cụm 'khó nghe tiếng sấm' thuần Việt hơn nên dùng là 'ít khi nghe tiếng sấm' hoặc 'hiếm khi nghe tiếng sấm'.",
+      "suggestion": "Mấy ngày nay, thời tiết âm u mưa dầm thỉnh thoảng xuất hiện, nhưng đều là mưa phùn lất phất, hiếm khi nghe tiếng sấm."
+    },
+    "4": {
+      "issue": "Từ 'nên có' dịch từ '应该有' trong ngữ cảnh này nghe hơi cứng, không tự nhiên.",
+      "suggestion": "Đêm mai chắc là có."
+    },
+    "9": {
+      "issue": "Cụm 'nhục thân cảnh giới cách Bán Bộ Ngoại Cảnh chỉ còn một lớp giấy mỏng' lậm cấu trúc Hán Việt ở vế đầu.",
+      "suggestion": "Tâm linh cảnh giới của Ma Hậu và Hữu Tướng đã cận kề Ngoại Cảnh, cảnh giới nhục thân cách Bán Bộ Ngoại Cảnh cũng chỉ còn một lớp giấy mỏng..."
+    },
+    "14": {
+      "issue": "Cụm 'Tư mật tịch của triều đình' và 'thực lệ đại tông sư' sai ngữ pháp Việt và lậm Hán.",
+      "suggestion": "Tư tịch bí mật của triều đình ghi chép chuyện giang hồ, có không ít ví dụ thực tế về đại tông sư giao chiến..."
+    },
+    "17": {
+      "issue": "Câu dịch 'Thế giới mà triều đình và võ lâm ảnh hưởng lẫn nhau đến mức này...' bị lủng củng và thừa chữ 'của Thế giới'.",
+      "suggestion": "Ở một thế giới mà triều đình và võ lâm ảnh hưởng lẫn nhau đến mức độ này, triều đình không ghi chép chuyện giang hồ mới là lạ!"
+    },
+    "18": {
+      "issue": "Dùng từ 'Lão diện' giữ nguyên từ Hán không phù hợp văn phong tiếng Việt.",
+      "suggestion": "Mặt già của Mạnh Kỳ hơi đỏ, có chút bối rối..."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả và từ Hán Việt thô: 'trấn mưa bão... mưa to xối xả' chưa chuẩn văn phong võ hiệp, cụm 'thiên nhân giao cảm' lặp lại cấu trúc chưa mượt.",
+      "suggestion": "Tất nhiên, nếu Ma Hậu và Hữu Tướng cùng những người khác toàn lực xuất thủ, sinh ra thiên nhân giao cảm, thiên lôi chưa chắc đã đánh chết bọn họ, nhưng ít nhất đó không phải là đòn công kích mà họ có thể chống đỡ."
+    },
+    "25": {
+      "issue": "Lỗi convert tên và cụm từ tiếng Trung: '裴河中垩央之战' bị dịch thành 'Tào Hà Trung ngai vàng chi chiến' (sai hoàn toàn tên nhân vật và địa danh/sự kiện).",
+      "suggestion": "“Kiếm Hoàng cùng Hữu Tướng Bùi Hà Trung ương chi chiến”"
+    },
+    "26": {
+      "issue": "Lỗi chính tả: 'đầu bão' và 'bão mưa侵盆' (nguyên tác 倾盆 - khuynh bồn).",
+      "suggestion": "Những trận chiến này, không ngoại lệ nào đều xuất hiện hiện tượng thiên nhân giao cảm. Trong hơn mười lần giao thủ, có bảy tám phần là chớp giật mưa to gió lớn, có hai ba phần là mây đen che trời, cầu vồng ngang trời, sương mù tan trên núi tuyết……"
+    },
+    "30": {
+      "issue": "Lỗi convert hỏng tên riêng và từ Hán Việt: '裴河中垩央' bị dịch thành 'Tào Hà Trung ngai vàng', 'thần kỳ đao pháp' lặp cấu trúc.",
+      "suggestion": "“Có thể ba lần năm lần thoát khỏi tay Ma Hậu gần như toàn lực xuất thủ, thực lực của Tà Quân hẳn phải mạnh hơn những gì thể hiện lúc chúng ta giao thủ……” Mạnh Kỳ cảm thấy trong trận Bùi Hà Trung ương, Tà Quân là vì đối mặt với đao pháp thần kỳ chưa từng thấy, nên nhất thời thận trọng, trực tiếp rút lui, thực lực chưa từng thật sự lộ ra."
+    },
+    "31": {
+      "issue": "Lỗi dịch âm Hán Việt cứng nhắc 'du dương thần tưởng' và giữ nguyên tên tiếng Trung không thoát ý.",
+      "suggestion": "Gấp sách lại, Mạnh Kỳ ngẩn ngơ hướng về, không biết khi nào mới có thể thấy trong những cuốn bí sử này những trận chiến như “Kinh Thần Kiếm và Tà Quân hoàng thành chi chiến”, “Kinh Thần Kiếm bái Ý Lư và Kiếm Hoàng chi chiến”, “Kinh Thần Kiếm và Ma Hậu vụ mãn lan giang chi chiến”……"
+    },
+    "32": {
+      "issue": "Lỗi dịch thô 'hậu sợ' (nguyên tác 后怕 - hoàn hồn/sợ hãi sau đó).",
+      "suggestion": "Mạnh Kỳ hoàn hồn xoa xoa thái dương, bỗng nhớ ra điều gì, nghi ngờ nhìn Nguyễn Ngọc Thư: “Sao ngươi lại đặc biệt nhấn mạnh mây đen tụ tập, chớp giật đùng đùng, mưa trút nước?”"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '奔腾' chưa dịch.",
+      "suggestion": "“Đợi một chút.” Mạnh Kỳ đè xuống vạn tên thảo nê mã đang bôn đằng trong lòng, nói."
+    },
+    "40": {
+      "issue": "Cụm 'tán cây đường' nghe cứng và lạ tai trong tiếng Việt.",
+      "suggestion": "tán cây bên đường"
+    },
+    "41": {
+      "issue": "Từ 'trượng' không tương ứng với 'bách mỉ' (trăm mét).",
+      "suggestion": "mét"
+    },
+    "43": {
+      "issue": "Từ 'trượng' không tương ứng với 'bách mỉ' (trăm mét).",
+      "suggestion": "mét"
+    },
+    "48": {
+      "issue": "Cụm 'Kim Chung Tráo thứ sáu' thiếu từ 'tầng'.",
+      "suggestion": "Kim Chung Tráo đệ lục quan"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 733,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 3,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề Chương 733 dịch sai nghĩa chữ 分支 (phân nhánh/nhánh rẽ thành nhánh phụ) thành 'Nhánh Đường'.",
+      "suggestion": "Chương 733: Sau Nhánh Rẽ"
+    },
+    "1": {
+      "issue": "Còn sót chữ Hán; Còn sót ký tự tiếng Trung '竟' chưa dịch trong cụm '竟直接被这震荡碾成了糜粉'.",
+      "suggestion": "mấy con ác quỷ nhỏ bé tụ tập quanh cô lại bị nghiền thành bột mịn."
+    },
+    "2": {
+      "issue": "Cụm '陆战队员' dịch là 'chiến binh bộ đội' nghe cứng và không thuần Việt, nên dùng 'lính thủy đánh bộ' hoặc 'thủy quân lục chiến' tùy bối cảnh, hoặc 'lính chiến'.",
+      "suggestion": "mấy lính thủy đánh bộ cầm kiếm thép phù chú xông lên"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Từ '狰狞' bị lọt lại chưa dịch ('狰狞“骨球”').",
+      "suggestion": "trông như một \"quả bóng xương\" hung tợn đường kính ba mét"
+    },
+    "15": {
+      "issue": "Từ 'búp bê' ở đây dùng chưa chuẩn vì nguyên tác là '玩具兵' (lính đồ chơi), đoạn trước dịch đúng, đoạn này lại đổi thành búp bê.",
+      "suggestion": "đang dùng gậy chỉ huy để điều khiển lính đồ chơi, xe chiến đấu giấy gấp và binh sĩ giấy gấp dàn trận"
+    },
+    "21": {
+      "issue": "Đại từ nhân xưng 'Ta' trong bản dịch tiếng Việt dùng chữ hoa không phù hợp với văn cảnh ngôi thứ ba của bản gốc.",
+      "suggestion": "Nó"
+    },
+    "25": {
+      "issue": "Lỗi cấu trúc 'Morris giọng nói trầm trọng' (dịch thô từ tiếng Trung).",
+      "suggestion": "Morris dùng giọng điệu trầm trọng"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '苟延残喘' chưa được dịch ở cuối câu.",
+      "suggestion": "Hãy sửa lại thành: '...rồi tiếp tục kéo dài hơi tàn.' hoặc '...rồi tiếp tục sống lất lất qua ngày.'"
+    }
+  }
+}

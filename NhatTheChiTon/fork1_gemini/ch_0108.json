@@ -1,0 +1,65 @@
+{
+  "id": 108,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 4,
+  "flagged_count": 14,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '也难怪'",
+      "suggestion": "cũng khó trách lúc trước Giang Chỉ Vi và Trương Viễn Sơn đã phán đoán sai."
+    },
+    "8": {
+      "issue": "Thiếu động từ trong cụm 'giọng nói dịu dàng, từ từ dẫn dắt hỏi'",
+      "suggestion": "Vì vậy, Mạnh Kỳ dùng giọng điệu dịu dàng, từ từ dẫn dắt hỏi, đồng thời từng bước tiến lại gần Tiểu Tử."
+    },
+    "11": {
+      "issue": "Dịch nhầm đại từ: '不过顾小桑前面半句话' -> Tiểu Tử mới là người nói câu trước, đoạn này dịch là Cố Tiểu Tang là sai logic",
+      "suggestion": "Tuy nhiên, nửa câu trước của Tiểu Tử khiến mặt già của Mạnh Kỳ hơi đỏ, mình quả thực là muốn âm thầm chế ngự nàng."
+    },
+    "16": {
+      "issue": "Ngắt câu sai bằng dấu chấm giữa câu",
+      "suggestion": "Hắn vẫn còn kinh hãi với Cố Tiểu Tang, vẫn nắm chặt Hồng Nhật Trấn Tà Dao, đồng thời giữ khoảng cách an toàn."
+    },
+    "17": {
+      "issue": "Dùng dấu chấm sai ngữ pháp giữa câu",
+      "suggestion": "Lúc này, mục đích của hắn là dỗ dành Tiểu Tử kể bí mật của Cố Tiểu Tang cho mình."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Lạm dụng cấu trúc Hán Việt 'lão diện một đỏ'.",
+      "suggestion": "Mặt già đỏ bừng"
+    },
+    "30": {
+      "issue": "Cụm từ 'tốn không nhỏ giá' lậm cấu trúc tiếng Trung, đọc cứng nhắc.",
+      "suggestion": "tốn kém không ít giá trị / trả cái giá không nhỏ"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Dịch sai tên '仙界废墟' (Tiên giới phế tích). Bản dịch dịch thành 'Tà Giới phế tích' là sai nghĩa gốc.",
+      "suggestion": "phế tích Tiên giới"
+    },
+    "45": {
+      "issue": "Lỗi chính tả từ 'tàn khủ'",
+      "suggestion": "tàn khu"
+    },
+    "48": {
+      "issue": "Lỗi chính tả từ 'tàn khủ'",
+      "suggestion": "tàn khu"
+    },
+    "50": {
+      "issue": "Lỗi chính tả từ 'tàn khủ'",
+      "suggestion": "tàn khu"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Bị sót một đoạn tiếng Trung chưa dịch ở đầu câu; Cụm 'sát giết' lặp nghĩa và Hán Việt",
+      "suggestion": "tiêu diệt"
+    }
+  }
+}

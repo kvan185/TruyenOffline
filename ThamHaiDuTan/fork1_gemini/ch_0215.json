@@ -1,0 +1,33 @@
+{
+  "id": 215,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi chính tả: biểu cảm trở nên có chút khác thường.",
+      "suggestion": "biểu cảm trở nên có chút khác thường. -> biểu cảm liền trở nên có chút khác thường. (hoặc sửa chữ 'để' nếu gõ nhầm từ biểu đễ)"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: ông thề宁 không biết",
+      "suggestion": "ông thề宁 không biết -> ông thà rằng không biết"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '蠕变' trong tên riêng/thuật ngữ.",
+      "suggestion": "Duncan có thể cảm nhận được nguồn năng lượng kinh hoàng ẩn chứa bên trong, dù chỉ là một phần nhỏ, thứ nóng bỏng hủy diệt và sức mạnh đáng sợ mang nguồn gốc từ sao vẫn đủ khiến anh nghẹt thở, cảm giác này thậm chí còn vượt xa khoảnh khắc anh từng dùng mặt nạ vàng để nhìn thấu \"Mặt Trời Bò Trườn\" trước đó, và khiến anh càng tin chắc rằng dòng lửa này thực sự đến từ \"Mặt Trời\"."
+    },
+    "32": {
+      "issue": "Dùng từ 'nhật hoa' không nhất quán với từ '日珥' (đã dịch là 'vệt lửa' hoặc 'hỏa diễm/nhật nhĩ' ở các câu trước).",
+      "suggestion": "Duncan hít một hơi nhẹ, tập trung lại tinh thần, rồi dè dặt đưa tay phải về phía vệt \"đường viền mặt trời\" kia."
+    },
+    "49": {
+      "issue": "Cụm 'quay lại ánh mắt' lậm cấu trúc Hán (转回视线).",
+      "suggestion": "quay lại nhìn / chuyển hướng nhìn"
+    },
+    "65": {
+      "issue": "Đại từ 'cô' chưa phù hợp với quan hệ chú cháu/người thân (Duncan và Nina)",
+      "suggestion": "Cháu đã nhận ra rồi sao?"
+    }
+  }
+}

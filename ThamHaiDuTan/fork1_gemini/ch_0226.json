@@ -1,0 +1,21 @@
+{
+  "id": 226,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 3,
+  "flagged_count": 3,
+  "flagged": {
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '廷' trong 'Giáo廷'",
+      "suggestion": "Giáo hội"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt cụm tiếng Trung chưa dịch: '当然 biết'",
+      "suggestion": "tôi đương nhiên biết"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '竟'.",
+      "suggestion": "nhưng cô nhận ra lần này mình chẳng thể phán đoán được thái độ của Valentine."
+    }
+  }
+}

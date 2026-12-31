@@ -1,0 +1,65 @@
+{
+  "id": 851,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 11,
+  "flagged_count": 14,
+  "flagged": {
+    "14": {
+      "issue": "Talan艾尔 lọt tiếng Trung",
+      "suggestion": "Đổi thành Talan El"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Dịch chưa mượt đoạn '英年早逝' (chết non) kết hợp với tuổi thọ tinh linh (hai nghìn tuổi) nghe chưa tự nhiên",
+      "suggestion": "Sửa lại: 'chưa thọ đã chết' hoặc 'chưa già đã quy tiên'"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Talan艾尔 lọt tiếng Trung",
+      "suggestion": "Đổi thành Talan El"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong ngoặc",
+      "suggestion": "Thay '精灵 (tiên linh)' thành 'tiên linh'."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Tên riêng dính liền với từ gốc tiếng Việt",
+      "suggestion": "Thay 'Taran艾尔' thành 'Taran El'."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Tên riêng dính liền với từ gốc tiếng Việt",
+      "suggestion": "Thay 'Taran艾尔' thành 'Taran El'."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Tên riêng dính liền với từ gốc tiếng Việt",
+      "suggestion": "Thay 'Taran艾尔' thành 'Taran El'."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '棘' trong 'Hơi棘 tay'",
+      "suggestion": "Hơi gai góc / Hơi rắc rối"
+    },
+    "46": {
+      "issue": "Dùng từ 'bà' cho Shirley là không phù hợp với thiết lập nhân vật trẻ tuổi",
+      "suggestion": "cô ấy"
+    }
+  }
+}

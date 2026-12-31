@@ -1,0 +1,149 @@
+{
+  "id": 191,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 4,
+  "flagged_count": 35,
+  "flagged": {
+    "2": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử' do lỗi mã hóa từ bản gốc.",
+      "suggestion": "Thái Tử"
+    },
+    "5": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "6": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "7": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "8": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "9": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "11": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "12": {
+      "issue": "Lỗi gõ chữ 'đồ có giá trị' chưa mượt, và tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "14": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "15": {
+      "issue": "Dịch '彩虹森严' (Thải hồng sâm nghiêm/Ánh sáng rực rỡ nghiêm ngặt) thành 'cầu vồng nghiêm ngặt' chưa chuẩn cảnh giới võ hiệp.",
+      "suggestion": "Ánh sáng rực rỡ nghiêm ngặt"
+    },
+    "17": {
+      "issue": "Tên riêng '太子' bị tách chữ thành 'Thái Ngải tử'.",
+      "suggestion": "Thái Tử"
+    },
+    "24": {
+      "issue": "Từ '激垩射' trong bản gốc bị lỗi font chữ (chữ '垩'), bản dịch thoát nghĩa nhưng dùng 'bắn tới' lặp ý với vế sau, có thể trau chuốt lại.",
+      "suggestion": "bỗng tiếng leng keng liên tục vang lên, hai luồng kình phong xé gió bắn tới, lại nhắm thẳng vào cùng một vị trí."
+    },
+    "28": {
+      "issue": "Cụm 'hộ thể cứng công' nghe rất thô và lậm văn phong convert.",
+      "suggestion": "Không ngờ ‘Kinh Thần Kiếm’ tiểu Mạnh lại giỏi nhất là công phu hộ thể cứng và Sư Tử Hống... Hắn là một tên phá giới tăng..."
+    },
+    "29": {
+      "issue": "Cụm 'Chạy vạy qua lại' không phù hợp với ngữ cảnh phi thân trốn chạy trong hẻm ngõ.",
+      "suggestion": "Lướt qua mấy con hẻm nhỏ, vòng một vòng, Mạnh Kỳ đã đến nơi hẹn gặp Nguyễn Ngọc Thư."
+    },
+    "31": {
+      "issue": "Câu văn dài và lủng củng ở đoạn cuối 'không thể đại ý mất Kinh Châu, do kéo dài không chữa trị vết thương mà bị người ta lợi dụng'.",
+      "suggestion": "Khoảng cách đến khi hoàn thành nhiệm vụ chính tuyến vẫn còn một khoảng thời gian, không thể chủ quan để lật thuyền trong mương, tránh việc trì hoãn không chữa trị vết thương rồi bị kẻ khác thừa cơ lợi dụng."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '古琴' chưa được dịch.",
+      "suggestion": "Nguyễn Ngọc Thư khẽ gật đầu, ôm cổ cầm, đi bên cạnh Mạnh Kỳ..."
+    },
+    "38": {
+      "issue": "Trộn lẫn giữa từ Hán Việt hiện đại ('hồi phục thương thế') và tiếng Việt, dấu ba chấm bị lỗi font.",
+      "suggestion": "Trọng tâm cuộc trò chuyện lệch đi đâu rồi... Mạnh Kỳ luyện hóa dược lực,滋润thân thể, dưỡng thương."
+    },
+    "46": {
+      "issue": "Khỏe miệng giật giật (dịch thô cấu trúc Hán)",
+      "suggestion": "Khóe miệng La Thắng Y giật giật"
+    },
+    "49": {
+      "issue": "Giữa câu có lỗi đánh máy \"giữa\" thành \"chuyện/giữa\" và lủng củng \"trước cái chết của hắn chỉ hơi cảm thán, trước đây thấy hắn...\"",
+      "suggestion": "Mạnh Kỳ không thân với Cao Chiến, đối với cái chết của hắn chỉ hơi cảm thán, trước đó thấy hắn làm ăn phát đạt..."
+    },
+    "52": {
+      "issue": "Từ \"xưng ứng\" không có nghĩa trong tiếng Việt, nguyên tác là 应聘 (ứng tuyển)",
+      "suggestion": "đi tìm đường \"ứng tuyển\" làm vệ binh Hoàng thành"
+    },
+    "53": {
+      "issue": "Lỗi đánh máy \"đã định, các Hoàng tử phạm kỵ đều bị trấn áp nặng nề, ai kế thừa hoàng vị rõ ràng, hơn nữa hắn...\" và cấu trúc câu dài Hán Việt hơi rườm rà",
+      "suggestion": "Ban đầu hắn dự đoán nếu Hoàng đế tỉnh lại, chắc chắn mọi chuyện đã an sắp, các Hoàng tử phạm kỵ húy đều bị trấn áp thảm trọng..."
+    },
+    "55": {
+      "issue": "Nguyên tác nói 2 người (Mạnh Kỳ và La Thắng Y) nhưng dịch thành \"ba người\" (có thể do đếm nhầm Cát Hoài Ân vốn chưa về hội)",
+      "suggestion": "hai người mới ung dung quay về phủ Tứ Hoàng tử."
+    },
+    "56": {
+      "issue": "\"Ngạo nghễ đầy tham vọng\" chưa sát ý \"chườm chờm mãn chí\" (đắc ý, hưng phấn, thỏa mãn)",
+      "suggestion": "đang chắp tay đi dạo, đắc ý thỏa mãn..."
+    },
+    "57": {
+      "issue": "\"Độc gia\" là lỗi dịch xưng hô (孤王 - Cô vương), các chương trước thường dịch là \"Bổn vương\" hoặc \"Ta\"",
+      "suggestion": "\"Bổn vương đã nhận được tin..."
+    },
+    "63": {
+      "issue": "Dịch nhầm '王爷' (Vương gia) thành 'Hoàng thượng' (皇帝).",
+      "suggestion": "\"Vương gia, Lục tướng quân đâu?\""
+    },
+    "65": {
+      "issue": "Cụm 'đóng sầm cánh cửa' diễn đạt hơi thô và chưa sát nghĩa '关上了房门' (đóng cửa phòng lại).",
+      "suggestion": "...đóng cửa phòng lại, Mạnh Kỳ cười ha hả..."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '韶华剑'.",
+      "suggestion": "...có Xích Nguyệt kiếm, Thiều Hoa kiếm, Thành Nhân Thụ Nghĩa kiếm, Bạch Thủ Tương Tri kiếm..."
+    },
+    "67": {
+      "issue": "Câu 'lưỡi thốt ra sen nở' lậm cấu trúc Hán, không tự nhiên trong tiếng Việt.",
+      "suggestion": "\"...tiểu Mạnh, ngươi thật đúng là khéo ăn khéo nói.\" hoặc giữ ý hoa mỹ hơn: \"...ngươi thật là miệng nở hoa sen.\""
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '韶华剑'.",
+      "suggestion": "Hắn không khách sáo, lấy đi Thiều Hoa kiếm và một thanh trường kiếm lợi khí khác."
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán; Lọt từ Hán Việt chưa dịch '进退' và '分寸'.",
+      "suggestion": "Họ đều hiểu tiến lùi và mực thước, để lại cho Mạnh Kỳ..."
+    },
+    "73": {
+      "issue": "'Nhiệm vụ chính hai' nghe lợn cợn, nên dùng 'Nhiệm vụ chính tuyến 2' hoặc 'Nhiệm vụ chính thứ hai'.",
+      "suggestion": "\"Hoàn thành nhiệm vụ chính tuyến 2, mỗi người thưởng bốn trăm thiện công.\""
+    },
+    "74": {
+      "issue": "'Nhiệm vụ phụ một, mỗi người có một tân nhân sống sót' cấu trúc hơi lủng củng.",
+      "suggestion": "\"Nhiệm vụ phụ 1, mỗi người có một người mới sống sót, Chân Định và La Thắng Y mỗi người thưởng hai trăm thiện công.\""
+    },
+    "75": {
+      "issue": "'Quy hồi' là từ Hán Việt văn phong Trung Quốc, tiếng Việt thường dùng 'Trở về'.",
+      "suggestion": "\"Trở về.\""
+    },
+    "78": {
+      "issue": "Dùng từ 'chữa trị著' có chứa chữ Hán (chính tả lỗi ký tự).",
+      "suggestion": "Từng cột sáng buông xuống, chữa trị cho mọi người..."
+    },
+    "81": {
+      "issue": "Câu 'Vượt qua non nớt, luân hồi thâm nhập' dịch sát nghĩa đen từ tiếng Trung, đọc rất cứng và lậm cấu trúc Hán Việt, thiếu tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "“Đã qua giai đoạn bỡ ngỡ, tiến sâu vào luân hồi, nhiệm vụ tiếp theo sẽ là nhiệm vụ tử vong, mở ra sau một năm nữa, xin hãy chuẩn bị thật tốt.”"
+    }
+  }
+}

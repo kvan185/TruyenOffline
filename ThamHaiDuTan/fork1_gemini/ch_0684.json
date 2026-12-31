@@ -1,0 +1,53 @@
+{
+  "id": 684,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Dịch nhầm '巡礼方舟' thành 'Thuyền Chủng Giáo' thay vì 'Thuyền Hành Hương' hoặc 'Tàu Hành Hương' theo đúng quán tính từ vựng.",
+      "suggestion": "Tàu Hành Hương"
+    },
+    "8": {
+      "issue": "Lỗi 'chết chóc' (dịch máy từ 死死盯着 - nhìn chằm chằm/chăm chú).",
+      "suggestion": "chăm chú nhìn chằm chằm"
+    },
+    "9": {
+      "issue": "Dịch nhầm '巡礼方舟' thành 'Thuyền Chủng Giáo'.",
+      "suggestion": "Tàu Hành Hương"
+    },
+    "10": {
+      "issue": "Dịch nhầm '巡礼方舟' thành 'Thuyền Chủng Giáo'.",
+      "suggestion": "Tàu Hành Hương"
+    },
+    "12": {
+      "issue": "Dịch nhầm '巡礼方舟' thành 'Thuyền Chủng Giáo'.",
+      "suggestion": "Tàu Hành Hương"
+    },
+    "17": {
+      "issue": "Dịch nhầm '巡礼方舟' và 'Thuyền Ark hành hương' không đồng nhất thuật ngữ.",
+      "suggestion": "Tàu Hành Hương"
+    },
+    "19": {
+      "issue": "Dịch thoát ý quá đà chữ '谐门' thành 'Cổng Hài Môn' trong khi nguyên tác là '邪门' (tà môn/quái đản).",
+      "suggestion": "quái đản"
+    },
+    "25": {
+      "issue": "Tên nhân vật không thống nhất trong cùng chương (Ted Ryle ở câu 25 và 30/32/35, nhưng câu 25 dịch là Ted·里尔, các câu sau lại giữ nguyên Ted Riel).",
+      "suggestion": "Thống nhất dùng Ted Ryle hoặc Ted Riel cho toàn bộ."
+    },
+    "27": {
+      "issue": "Dùng từ 'nhân viên' không phù hợp với ngữ cảnh dân cư/người dân trong thành bang.",
+      "suggestion": "Sửa 'nhân viên' thành 'người dân' hoặc 'cư dân'."
+    },
+    "33": {
+      "issue": "Dịch '记录仪' thành 'thiết bị ghi hình' chưa chính xác vì nó dùng bút vẽ lên giấy ('钢针在滑轨上飞快地左右移行... 纸带上的黑色线条抖动着'), đây là máy ghi biểu đồ/máy ghi nhận.",
+      "suggestion": "Sửa 'thiết bị ghi hình' thành 'máy ghi tín hiệu' hoặc 'máy ghi dữ liệu'."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 559,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '人情' trong câu dịch",
+      "suggestion": "thậm chí khi đối mặt với 'bằng chứng' đầu tiên, còn phải thể hiện sự 'nghiêm khắc' đến mức vô tình."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "森金人 dịch là \"người rừng vàng\" chưa chuẩn xác theo âm hoặc nét nghĩa gốc (Zengin/Senkin).",
+      "suggestion": "Nên dịch là \"người Senkin\" hoặc \"người Sâm Kim\" cho đồng bộ tên chủng tộc."
+    },
+    "51": {
+      "issue": "游侠 dịch là \"du hành giả\" chưa sát nghĩa gốc (quanh quẩn vùng hoang dã, ranger).",
+      "suggestion": "Nên dịch là \"kiểm lâm\" hoặc \"du hiệp\"."
+    }
+  }
+}

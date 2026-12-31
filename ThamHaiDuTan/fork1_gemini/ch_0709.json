@@ -1,0 +1,41 @@
+{
+  "id": 709,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Dùng 'tầng boong' cho '船舱' là chưa chính xác, '船舱' nghĩa là khoang tàu / gian tàu.",
+      "suggestion": "gần như cả khoang tàu đều nghe thấy"
+    },
+    "15": {
+      "issue": "Tên riêng Lucrezia bị viết lệch dấu trong tiếng Việt thành 'Lucrécia' so với các chương thông thường.",
+      "suggestion": "Lucrezia"
+    },
+    "23": {
+      "issue": "Cụm 'của Tàu Mất Tích đang hướng tới' lậm cấu trúc Hán, câu bị gãy khúc.",
+      "suggestion": "Ngay khoảnh khắc cảm nhận được sự thay đổi trên bản đồ, anh liền ngẩng đầu lên, nhìn về hướng mũi Tàu Mất Tích đang chĩa tới."
+    },
+    "27": {
+      "issue": "Dịch thừa từ '联合舰队' thành 'liên hạm' thay vì 'hạm đội liên hợp'.",
+      "suggestion": "Đúng vậy, đất liền đã xuất hiện, và vùng đất liền xuất hiện theo hướng này, không còn nghi ngờ gì nữa, chính là mục tiêu của hạm đội liên hợp lần này — hang ổ được những tín đồ Giáo hội Tử Vong gọi là “Thánh Địa”."
+    },
+    "43": {
+      "issue": "Tên riêng Lucrèce chưa được đồng nhất với các đoạn khác hoặc từ điển (nhân vật này thường dịch là Lucrecia).",
+      "suggestion": "Đúng như Lucrecia báo cáo, trên đảo không có bất kỳ dấu hiệu hoạt động nào."
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Còn sót một chữ Hán-Việt chưa dịch: 'quái鸟'.",
+      "suggestion": "một con quái điểu khổng lồ bao trùm bởi ngọn lửa lướt qua không trung ngay phía trên cảng"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 'đấu trứ' (到处都是).",
+      "suggestion": "nơi đây đầy những cấu trúc đá mọc thành cụm"
+    },
+    "61": {
+      "issue": "Lặp từ 'mù mịt sương mù', cụm 'chằng chịt đầy hung tợn' chưa mượt mà so với gốc '狰狞林立'.",
+      "suggestion": "Gần như trong một cái chớp mắt, nó đã vượt qua mặt biển bao phủ bởi sương mù, lao đến trước vách đá dựng đứng nơi rìa đảo, nơi vô số tảng đá khổng lồ nhấp nhô đầy hung tợn."
+    }
+  }
+}

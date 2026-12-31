@@ -1,0 +1,25 @@
+{
+  "id": 320,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "24": {
+      "issue": "Dùng từ 'Khí thể' mang màu sắc Hán Việt nặng nề, không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Khí thoát ra từ đường ống hơi nước..."
+    },
+    "33": {
+      "issue": "Dùng từ 'vung vẩy' không phù hợp với hành động thao tác cần gạt (操纵杆) của thợ máy trong không gian hẹp.",
+      "suggestion": "vừa điều chỉnh những cần gạt vừa mấp máy đôi môi."
+    },
+    "42": {
+      "issue": "Dịch sai từ 'leng keng' (tiếng kim loại va chạm) cho tiếng mở khóa két sắt '轻响' (tiếng động nhẹ)",
+      "suggestion": "Cùng với tiếng động nhẹ khi chốt mở, cánh cửa két sắt hé mở."
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh' (ở các câu 41, 47, 49, 52 dùng 'hắn' nhưng câu này đổi thành 'anh')",
+      "suggestion": "Lẽ nào con tàu thực sự không có vấn đề gì, mà kẻ có vấn đề chỉ là bản thân hắn? Là hắn đã bị nhiễm độc nhẹ, dẫn đến sai lệch trong nhận thức và trí nhớ, thậm chí suốt chặng đường đều bị ảo giác thính giác và thị giác… Nếu đúng là như vậy, thì giờ đây hắn đang định chôn vùi cả một con tàu người sống để làm vật tế thần cho sự nhạy cảm thái quá của hệ thần kinh mình!"
+    }
+  }
+}

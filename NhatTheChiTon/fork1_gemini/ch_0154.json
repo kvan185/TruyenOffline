@@ -1,0 +1,61 @@
+{
+  "id": 154,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "1": {
+      "issue": "Tên nhân vật Trương Tri Hoàn dịch sai âm Hán Việt của 张知返 (Trương Tri Phản).",
+      "suggestion": "Trương Tri Phản"
+    },
+    "20": {
+      "issue": "Cụm 'cẩu thả' mang sắc thái văn phong hiện đại/đời thường không hợp với bối cảnh võ hiệp cổ trang.",
+      "suggestion": "Là Trương mỗ thất thố rồi."
+    },
+    "23": {
+      "issue": "Dịch nhầm tên riêng '逍遥剑' (Tiêu Dao Kiếm) thành 'Tùy Diêu Kiếm'.",
+      "suggestion": "Biệt hiệu “Tiêu Dao Kiếm” này quá gượng gạo..."
+    },
+    "25": {
+      "issue": "Cụm 'trong chốc lát nữa' dịch sai nghĩa từ '有望' (có hy vọng/có tiềm năng) và làm lủng củng câu.",
+      "suggestion": "...với “Phi Vân Kiếm” Hoàng Dận, kẻ có hy vọng bước vào Nhân Bảng."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '竟然' chưa được dịch.",
+      "suggestion": "Hắn toàn thân khoác áo đen, hai chân đạp mạnh, bay thẳng lên trời..."
+    },
+    "28": {
+      "issue": "Thiếu sót cụm từ đầu câu '这番变化发生于电光石火之间' (Sự biến hóa này diễn ra trong chớp mắt) bị dính liền sai cấu trúc, và cụm 'vung lên' không sát nghĩa bằng 'vồ/chộp lấy' (一抓).",
+      "suggestion": "Biến hóa này xảy ra trong chớp mắt. Sự chú ý của Hoa Thiên Ca bị phân tán, dù ở ngay trước mắt cũng không ngăn được, chỉ kịp dùng tay phải chộp tới, xé toạc một mảng vải đen."
+    },
+    "33": {
+      "issue": "Cụm 'bình bộ thanh vân' tuy Hán Việt nhưng trong văn cảnh này dịch thoát ý sẽ mượt mà, thuần Việt hơn.",
+      "suggestion": "...nếu hai bên lưỡng bại câu thương, bị mình lén lút cuỗm mất Ngoại Thiên Kỳ Thạch, chẳng phải một bước lên mây sao?"
+    },
+    "41": {
+      "issue": "Dịch cụm '顺江东下' (thuận giang đông hạ) thành 'thuận dòng Giang Đông mà đi' nghe lủng củng và không tự nhiên trong tiếng Việt.",
+      "suggestion": "thuận sông xuôi về phía đông"
+    },
+    "50": {
+      "issue": "Cụm '落霞神剑门' (Lạc Hà Thần Kiếm Môn) bị dịch sai thành 'Lạc Hạc Thần Kiếm Môn'.",
+      "suggestion": "Lạc Hà Thần Kiếm Môn"
+    },
+    "53": {
+      "issue": "Dịch '没有大意地直接乘船' thành 'không cẩu thả mà trực tiếp lên thuyền' là sai nghĩa và cứng nhắc. Từ '大意' ở đây là chủ quan, lơ là.",
+      "suggestion": "không chủ quan đi thuyền thẳng luôn"
+    },
+    "56": {
+      "issue": "Dịch '没有大意地四处查看' thành 'không cẩu thả mà quan sát tứ phía' không phù hợp văn cảnh.",
+      "suggestion": "cẩn thận quan sát xung quanh"
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'Chín tâm lắng nghe' (lẽ ra là Tĩnh tâm hoặc Dõng tai).",
+      "suggestion": "Tĩnh tâm lắng nghe"
+    },
+    "63": {
+      "issue": "Cụm 'có âm mưu với La Giáo' dịch chưa sát nghĩa gốc '与罗教有勾结' (cấu kết với La Giáo).",
+      "suggestion": "Tại hạ là Hoa Luân, tình cờ phát hiện Tần Sơn Kiếm Phái cấu kết với La Giáo, bị truy sát đến đây..."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 180,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 7,
+  "flagged_count": 7,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong thuật ngữ 'Nhật Luân蠕 Biến'",
+      "suggestion": "Nhật Luân Nhúc Nhích hoặc Nhật Luân Bò Trườn"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong thuật ngữ 'Nhật Luân蠕 Biến'",
+      "suggestion": "Nhật Luân Nhúc Nhích hoặc Nhật Luân Bò Trườn"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong thuật ngữ 'Nhật Luân蠕变 (Nhật Luân蠕变)'",
+      "suggestion": "Nhật Luân Nhúc Nhích"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟他已经从这位学者身上白嫖了那么多知识，总占便宜心里也过意不去'",
+      "suggestion": "Bổ sung phần dịch tiếng Việt cho đoạn bị sót: 'bởi vì ông ta đã 'ăn không' quá nhiều kiến thức từ vị học giả này, cứ chiếm tiện mãi trong lòng cũng không yên'"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 169,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung chưa dịch (也不要 sống) vào giữa câu.",
+      "suggestion": "đừng để cháy cũng đừng để sống"
+    },
+    "12": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'chú' (ở vế trước và vế sau) sang 'anh'.",
+      "suggestion": "Chú sững lại... chú cười lắc đầu"
+    },
+    "16": {
+      "issue": "Dịch nhầm đại từ xưng hô ở vế sau ('cô ấy' thành 'cô ấy' đối với Nina, nhưng Duncan nói với妮娜 nên phải là 'em').",
+      "suggestion": "Hơn nữa hôm nay em còn phải đi học, lấy đâu ra thời gian đi chơi với nó."
+    },
+    "34": {
+      "issue": "Dùng từ 'thuộc' không phù hợp với ngữ cảnh học kỹ năng thể chất như đạp xe.",
+      "suggestion": "với cái đầu thông minh của em, chắc vài ngày là biết."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Lọt tiếng Anh 'fiddle'",
+      "suggestion": "loay hoay"
+    }
+  }
+}

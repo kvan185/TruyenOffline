@@ -1,0 +1,69 @@
+{
+  "id": 92,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 3,
+  "flagged_count": 15,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán 'xa遁'",
+      "suggestion": "hoặc là lập tức trốn đi xa ngay bây giờ."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '亲手'",
+      "suggestion": "ta sẽ tự tay hủy diệt nó"
+    },
+    "23": {
+      "issue": "Dùng từ 'bất cần' không đúng ngữ cảnh (CN: 不屑 - khinh thường, coi thường)",
+      "suggestion": "nên khinh thường quay đầu đi, không đáp lại yêu cầu của đối phương."
+    },
+    "31": {
+      "issue": "Dịch sát nghĩa chữ Hán '踌躇滿志' thành 'đầy tham vọng' nghe không hợp văn phong kiếm hiệp",
+      "suggestion": "họ khí phách hăng hái, đầy ý chí tiến thủ"
+    },
+    "32": {
+      "issue": "Dùng từ 'gắn' chưa mượt bằng 'khảm' hoặc 'cẩn'",
+      "suggestion": "trên mu tay khảm một bông tuyết bằng băng tinh"
+    },
+    "33": {
+      "issue": "Lậm cấu trúc 'đã đạt được tư cách xuống núi du lịch'",
+      "suggestion": "đệ tử Tuyết Sơn Phái đạt tư cách xuống núi lịch lãm!"
+    },
+    "41": {
+      "issue": "Dịch cụm '哭老人的传承亦是不凡' thành 'di truyền của lão khocs' là sai nghĩa và lủng củng. '传承' ở đây là truyền thừa (võ học/công pháp), '哭老人' là Khóc Lão Nhân (tên người/danh hiệu).",
+      "suggestion": "chân truyền của Khóc Lão Nhân cũng vô cùng phi phàm"
+    },
+    "45": {
+      "issue": "Cụm 'mời đủ lượng người có thực lực' lậm văn phong hiện đại/cứng nhắc.",
+      "suggestion": "mời trợ thủ có đủ trọng lượng đến cứu viện"
+    },
+    "49": {
+      "issue": "Câu 'Hắn đang cầu giáo chúng ta' sai ý. Từ '求救' ở câu trước là cầu cứu, '求教' ở đây là cầu xin chỉ giáo/cầu cứu.",
+      "suggestion": "Hắn đang cầu cứu chúng ta"
+    },
+    "52": {
+      "issue": "Từ 'khoe khoang' dịch từ '逞强' (cậy mạnh, thể hiện bản lĩnh) chưa chính xác trong ngữ cảnh này.",
+      "suggestion": "đừng cậy mạnh"
+    },
+    "53": {
+      "issue": "Dùng 'Ta hiểu' cho '我省的' hơi gượng, '省得' hoặc '省的' trong văn cảnh này nghĩa là ta biết rồi/ta rõ mà.",
+      "suggestion": "Ta rõ mà, ta sẽ không lỗ mãng đâu"
+    },
+    "60": {
+      "issue": "Câu 'An Quốc Xạ mang vẻ mặt đầy uy hiếp, như thể đang nói: “Ngươi tốt nhất đừng đồng ý.”' dịch lệch nghĩa chữ '安国邪一脸你最好不要答应的表情' (An Quốc Xạ ra vẻ ngươi tốt nhất nên đồng ý, nếu không sẽ thảm).",
+      "suggestion": "An Quốc Xạ mang vẻ mặt như thể ngươi tốt nhất nên đồng ý."
+    },
+    "64": {
+      "issue": "Dùng từ 'dương vật' quá hiện đại và thô thiển đối với văn phong tiên hiệp/võ hiệp, nên dùng từ thuần phong mỹ tục hơn như 'hạ thân' hoặc 'chỗ hiểm'.",
+      "suggestion": "“Lần tới sẽ là tay trái, rồi chân trái, chân phải, hạ thân…”"
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' chưa dịch.",
+      "suggestion": "Trong trạng thái mơ hồ, trước mắt Mạnh Kỳ tối sầm, ngay sau đó nghe thấy một giọng nữ kinh ngạc:"
+    },
+    "69": {
+      "issue": "Cụm 'từ tài khoản của ta' mang phong cách hiện đại/ngân hàng, không phù hợp văn phong võ hiệp.",
+      "suggestion": "“Xin trị thương, Thiện Công trừ từ chỗ ta, ta dùng đan dược trên người đổi lấy Thiện Công.”"
+    }
+  }
+}

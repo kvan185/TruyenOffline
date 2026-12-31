@@ -1,0 +1,49 @@
+{
+  "id": 275,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 3,
+  "flagged_count": 10,
+  "flagged": {
+    "9": {
+      "issue": "Thiếu nghĩa từ '追随' (đi theo, tôn sùng) và cụm từ '不管是因为...还是单纯为了...' dịch thoát ý nhưng 'người dân Pland đều không muốn bỏ lỡ' lặp từ 'Đại Thánh Đường Bão Tố' ngay trước đó.",
+      "suggestion": "Đối với bất kỳ tín đồ nào tôn sùng nữ thần bão tố Gomona..."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Dịch sai từ '女神' (Nữ thần) thành 'Thần nữ'.",
+      "suggestion": "Nữ thần sẽ tha thứ"
+    },
+    "17": {
+      "issue": "Cụm '治安官们' ở đây là cảnh sát tuần tra hoặc trị an của thành bang, dịch 'Cảnh sát viên' nghe hơi hiện đại và cứng.",
+      "suggestion": "các Người Thủ Vệ và lực lượng trị an đã vây quanh..."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch: '云霞般的帷幕——一座几乎和整个港口区一样庞大的工程学造物就这么突兀地在海面上浮现了出来，仿佛直接穿越了维度，出现在凡娜的视野中！' trongVI còn sót chữ '霞' (tự biến thành 'mây霞').",
+      "suggestion": "Thay 'mây霞' bằng 'mây rực rỡ' hoặc 'tựa như mây rực rỡ'."
+    },
+    "27": {
+      "issue": "Lọt chữ Hán chưa dịch: '浩**' (浩荡).",
+      "suggestion": "Đổi 'khí thế hùng vĩ, uy nghiêm ấy' thành 'khí thế to lớn, hùng vĩ ấy'."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Cụm 'hạm thuyền phương舟' lộn xộn trật tự từ và Hán Việt.",
+      "suggestion": "Đổi 'con hạm thuyền phương舟 khổng lồ này' thành 'con tàu phương舟 khổng lồ này'."
+    },
+    "41": {
+      "issue": "Cụm 'sự tự tin ngông cuồng' dịch chưa sát nghĩa chữ '胡搅蛮缠' (vô lý gây rối, quấy rầy dây dưa không dứt).",
+      "suggestion": "đổi thành sự tự tin cố chấp vô lý hoặc sự tự tin quấy rầy vô lý."
+    },
+    "42": {
+      "issue": "Từ 'khối vật khổng lồ' nghe hơi cứng và tối nghĩa.",
+      "suggestion": "đổi thành vật khổng lồ."
+    },
+    "45": {
+      "issue": "Cụm '浩浩****' (hạo hạo đãng đãng - mênh mông cuồn cuộn) bị lỗi font thành dấu sao.",
+      "suggestion": "sửa thành cuồn cuộn mênh mông."
+    },
+    "52": {
+      "issue": "Từ '飘**' bị lỗi font (gốc là 飘荡 - phiêu đãng).",
+      "suggestion": "sửa thành trôi bồng bềnh hoặc phiêu đãng."
+    }
+  }
+}

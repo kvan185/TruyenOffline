@@ -1,0 +1,373 @@
+{
+  "id": 61,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 12,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 13,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 16,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 26,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    },
+    {
+      "id": 35,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 39,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 45,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 60,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十一章 知彼",
+      "vi": "Chương 61: Tri bỉ"
+    },
+    {
+      "id": 1,
+      "cn": "踱出天香楼后，金安成看着左右彩灯高照的胜景，听着附近猜拳行令的喧嚣，一种难以言喻的满足浮上心头。",
+      "vi": "Bước ra khỏi Thiên Hương Lâu, Kim An Thành nhìn cảnh sắc hai bên đường đèn lồng rực rỡ, nghe tiếng ồn ào của trò chơi bài và lệnh rượu, một cảm giác mãn nguyện khó tả dâng lên trong lòng."
+    },
+    {
+      "id": 2,
+      "cn": "这是属于自己的地盘，这是自己前半生的成功！",
+      "vi": "Đây là lãnh địa của ta, đây là thành công của nửa đời người!"
+    },
+    {
+      "id": 3,
+      "cn": "而这一切，都是自己一手一脚打拼出来的！",
+      "vi": "Mà tất cả những điều này, đều là do ta một tay gây dựng nên!"
+    },
+    {
+      "id": 4,
+      "cn": "他埋下头，看着自身那双白嫩富态的手，嘴角的笑意愈发明显，别看这双手如同真正的商贾人家，可在天定城内，在附近三个行省中，却有着“阎罗追命手”的绰号，捏碎过不知多少人的喉咙。",
+      "vi": "Hắn cúi đầu, nhìn đôi tay trắng nõn, đầy đặn của mình, nụ cười nơi khóe miệng càng thêm rõ nét. Đừng thấy đôi tay này giống như của thương nhân thực thụ, nhưng trong thành Chân Định, trong ba hành tỉnh lân cận, lại có biệt hiệu \"Diêm La Truy Mệnh Thủ\", từng bóp nát cổ họng của biết bao nhiêu người."
+    },
+    {
+      "id": 5,
+      "cn": "正当他沉浸在对往事的回忆中时，眼前突然出现了一个脸嫩的和尚，双手合十，一脸正经地道：",
+      "vi": "Đúng lúc hắn đang chìm đắm trong hồi ức về quá khứ, trước mắt bỗng xuất hiện một tiểu tăng mặt còn non nớt, hai tay chắp lại, vẻ mặt nghiêm túc nói:"
+    },
+    {
+      "id": 6,
+      "cn": "“阿弥陀佛，这位施主，贫僧观你印堂发黑。”",
+      "vi": "\"A Di Đà Phật, vị thí chủ này, bần tăng thấy ấn đường của ngài tối sầm.\""
+    },
+    {
+      "id": 7,
+      "cn": "短暂的错愕之后，金安成内心涌起无穷的怒火，什么时候和尚也兼职算命了？上一个消遣自己的人，目前正躺在城外乱葬岗！",
+      "vi": "Sau khoảnh khắc kinh ngạc, trong lòng Kim An Thành dâng lên cơn thịnh nộ vô tận. Từ bao giờ tăng lữ cũng kiêm nghề bói toán rồi? Kẻ cuối cùng dám trêu chọc ta, hiện đang nằm trong bãi tha ma ngoài thành!"
+    },
+    {
+      "id": 8,
+      "cn": "“小师父，你倒是说说我印堂哪里发黑了。”金安成皮笑肉不笑地说道，同时抬起手，制止了身边护卫的上前，他要亲手给这小和尚留下毕生难忘的记忆。",
+      "vi": "\"Tiểu sư phụ, ngài hãy nói xem ấn đường của ta chỗ nào tối sầm.\" Kim An Thành cười trên môi, dao trong lòng, đồng thời giơ tay ngăn các vệ binh bên cạnh tiến lên. Hắn muốn đích thân để lại cho tiểu tăng này một ký ức khó quên suốt đời."
+    },
+    {
+      "id": 9,
+      "cn": "话音未落，他目光却是一凝，因为看到小和尚走过来的地方还站着四个人，其中两人非是自己能够得罪的。",
+      "vi": "Lời chưa dứt, ánh mắt hắn chợt ngưng lại, vì thấy từ nơi tiểu tăng đi qua còn đứng bốn người, trong đó có hai người không phải hạng mà hắn có thể đắc tội."
+    },
+    {
+      "id": 10,
+      "cn": "这和尚到底什么身份？",
+      "vi": "Tên tăng lữ này rốt cuộc là thân phận gì?"
+    },
+    {
+      "id": 11,
+      "cn": "孟奇似笑非笑地道：“贫僧只是好意提醒施主一下，至于为何会如此，天机不可泄露。”",
+      "vi": "Mạnh Kỳ cười nửa miệng nói: \"Bần tăng chỉ muốn tốt nhắc nhở thí chủ một tiếng, còn vì sao lại như vậy, thiên cơ bất khả lộ.\""
+    },
+    {
+      "id": 12,
+      "cn": "你他娘到底是和尚还是道士啊！金安成内心乱骂，脸上却堆起了笑容：“大小姐驾临此处，蓬荜生辉啊。”",
+      "vi": "Mày là tăng hay là đạo sĩ vậy! Kim An Thành chửi rủa trong lòng, nhưng trên mặt lại nở nụ cười: \"Đại tiểu thư giáng lâm nơi này, khiến蓬荜生辉 (nhà tranh vách đất sáng rực) lắm.\""
+    },
+    {
+      "id": 13,
+      "cn": "“金楼主，小女子只是路过。”崔锦绣一边说一边笑，自从明白什么叫画风不对后，她就是这个样子。",
+      "vi": "\"Kim楼主, tiểu nữ chỉ là đi ngang qua.\" Thôi Thâm Tú vừa nói vừa cười, từ khi hiểu được thế nào là \"phong cách không đúng\", nàng luôn giữ vẻ mặt như vậy."
+    },
+    {
+      "id": 14,
+      "cn": "孟奇也不再看金安成，转身走回了崔锦绣等人身边。",
+      "vi": "Mạnh Kỳ cũng không nhìn Kim An Thành nữa, quay người đi về phía Thôi Thâm Tú và những người khác."
+    },
+    {
+      "id": 15,
+      "cn": "这金安成是天香楼楼主，天定城最繁华街道的幕后老大，同时也是段向非之子段明诚失踪前最后接触的几人之一——段明诚失踪前在天香楼宴请天定城城主之子崔锦华与天定城总捕头费正青，然而离开天香楼后，再未返回自身在天定城购置的院子。",
+      "vi": "Kim An Thành này là chủ nhân Thiên Hương Lâu, ông trùm đứng sau con phố sầm uất nhất thành Chân Định, đồng thời cũng là một trong số ít người mà Đoạn Minh Thành, con trai của Đoạn Hướng Phi, tiếp xúc trước khi biến mất — trước khi biến mất, Đoạn Minh Thành đã mời con trai chủ thành Chân Định là Thôi Cẩm Hoa và tổng bắt đầu thành là Phí Chính Thanh dùng tiệc tại Thiên Hương Lâu, nhưng sau khi rời khỏi Thiên Hương Lâu, hắn không bao giờ trở về khu vườn mà mình mua trong thành Chân Định."
+    },
+    {
+      "id": 16,
+      "cn": "关于金安成的情报，“闲隐先生”段向非提供的非常详细，故而孟奇一眼就认了出来，心念转动，借机上前吓唬。",
+      "vi": "Về tin tức của Kim An Thành, \"Hiền Ẩn tiên sinh\" Đoạn Hướng Phi cung cấp rất chi tiết, do đó Mạnh Kỳ nhận ra ngay lập tức, trong lòng suy tính, nhân cơ hội tiến lên dọa唬."
+    },
+    {
+      "id": 17,
+      "cn": "金安成陪着笑，恭送崔锦绣、孟奇等人转入旁边的街道，然后脸色一沉，寒声道：“你们查一查刚才那个和尚的来历，看看他与大小姐究竟是什么关系。”",
+      "vi": "Kim An Thành cười gượng, cung tiễn Thôi Thâm Tú, Mạnh Kỳ và những người khác rẽ vào con phố bên cạnh, rồi sắc mặt trầm xuống, lạnh lùng nói: \"Các ngươi tra xem tiểu tăng vừa rồi là ai, xem hắn có quan hệ gì với đại tiểu thư.\""
+    },
+    {
+      "id": 18,
+      "cn": "若只是普通关系，那就休怪我心狠手辣！",
+      "vi": "Nếu chỉ là quan hệ bình thường, thì đừng trách ta tàn nhẫn!"
+    },
+    {
+      "id": 19,
+      "cn": "“阎罗追魂手”的外号可不仅仅表示手上功夫，还说明我睚眦必报！",
+      "vi": "Biệt hiệu \"Diêm La Truy Hồn Thủ\" không chỉ biểu thị công phu trên tay, mà còn cho thấy ta là người trả thù không tha!"
+    },
+    {
+      "id": 20,
+      "cn": "对于这一点，金安成不仅不觉得羞愧，反而颇为自豪。",
+      "vi": "Đối với điều này, Kim An Thành không những không thấy xấu hổ, ngược lại còn vô cùng tự hào."
+    },
+    {
+      "id": 21,
+      "cn": "“是，楼主。”跟着他的护卫里闪出来两人，蹑手蹑脚地往崔锦绣等人离开的方向走去，非是他们敢于跟踪崔大小姐，而是知道对方的目的地肯定是城主府，打算提前去那里等著，看一看那和尚是住在城主府里，还是居于外面客栈，若是后者，显然双方交情浅薄。",
+      "vi": "“Vâng, chủ thượng.” Trong đám hộ vệ theo sau, hai người ló ra, rón rén đi về phía Tẩy Cẩm Tú cùng mọi người vừa rời đi. Không phải bọn họ dám theo dõi Tẩy tiểu thư, mà là biết đích đến của đối phương chắc chắn là Thành chủ phủ, định đến đó chờ trước, xem vị hòa thượng ấy ở trong phủ hay tại khách điếm bên ngoài. Nếu là trường hợp sau, rõ ràng tình giao giữa hai bên còn nông cạn."
+    },
+    {
+      "id": 22,
+      "cn": "吩咐下去后，金安成收敛住心思，往自家宅院走去，走着走着，那句“印堂发黑”的话开始回荡在他的脑海，让他有点惴惴不安。",
+      "vi": "Sau khi hạ lệnh, Kim An Thành thu liễm tâm thần, bước về phía tư gia. Đi được một đoạn, câu “ấn đường phát hắc” bắt đầu vang vọng trong đầu, khiến hắn có chút bất an."
+    },
+    {
+      "id": 23,
+      "cn": "“难道最近会有什么灾祸？”",
+      "vi": "“Chẳng lẽ gần đây sẽ có tai họa gì sao?”"
+    },
+    {
+      "id": 24,
+      "cn": "“不要多想，一个和尚懂什么算命？一看就是江湖骗子！”",
+      "vi": "“Đừng nghĩ nhiều, một hòa thượng hiểu gì về bói toán? Nhìn là biết gian thương giang hồ!”"
+    },
+    {
+      "id": 25,
+      "cn": "“小心使得万年船，要不去城外仙安观求个护身符……”",
+      "vi": "“Cẩn thận thì vạn năm thuyền không chìm, hay là ra ngoài thành đến Tiên An Quán cầu một lá bùa hộ thân...”"
+    },
+    {
+      "id": 26,
+      "cn": "他这种**高手，历经过不知多少厮杀，看到过不知多少比自己武功更强头脑更聪明的前辈横死，而自身能够活下来，或多或少有些运气的成分，因此怪力乱神之事，他们都比较相信，求个心安。",
+      "vi": "Hắn là cao thủ ** như vậy, đã trải qua không biết bao nhiêu trận huyết chiến, chứng kiến không biết bao nhiêu bậc tiền bối võ công cao hơn, trí tuệ hơn mình lại chết thảm. Bản thân có thể sống sót, ít nhiều cũng có thành phần may mắn, cho nên những chuyện quái lực loạn thần, bọn họ đều khá tin tưởng, cầu một tấm lòng yên ổn."
+    },
+    {
+      "id": 27,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 28,
+      "cn": "“阿弥陀佛，四位施主，缘来缘散，贫僧目的已达，先行告辞。”走了一阵，孟奇双手合十道。",
+      "vi": "“A Di Đà Phật, bốn vị thí chủ, duyên đến duyên đi, bần tăng đã đạt mục đích, xin cáo từ trước.” Đi được một đoạn, Mạnh Kỳ chắp tay nói."
+    },
+    {
+      "id": 29,
+      "cn": "崔锦绣有点失望地道：“我还打算请法师去府里暂住，详细问问仙人之事。”",
+      "vi": "Tẩy Cẩm Tú hơi thất vọng: “Ta còn định mời pháp sư đến phủ ở tạm, hỏi kỹ chuyện tiên nhân.”"
+    },
+    {
+      "id": 30,
+      "cn": "何伯咳嗽了一声，目光看着地面：“三更半夜，除非是熟人，实在不适合带客人进门。”",
+      "vi": "Hà bá ho nhẹ một tiếng, ánh mắt nhìn xuống đất: “Ba giờ sáng, trừ phi là người quen, thật sự không thích hợp dẫn khách vào cửa.”"
+    },
+    {
+      "id": 31,
+      "cn": "他这是提醒崔锦绣府里的规矩。",
+      "vi": "Hắn đang nhắc nhở Tẩy Cẩm Tú về quy củ trong phủ."
+    },
+    {
+      "id": 32,
+      "cn": "因为初次相逢，若自己表现的太热情，反而容易被怀疑，所以孟奇丝毫不顾崔锦绣的挽留，宣了声佛号后，轻笑道：“若是有缘，自当再会，到时还请崔施主赏贫僧一顿斋饭。”",
+      "vi": "Vì mới gặp nhau, nếu mình tỏ ra quá nhiệt tình, ngược lại dễ bị nghi ngờ, nên Mạnh Kỳ hoàn toàn không để tâm đến sự nán lại của Tẩy Cẩm Tú, niệm một câu Phật hiệu rồi mỉm cười nhẹ: “Nếu có duyên, tự nhiên sẽ gặp lại, đến lúc đó xin Tẩy thí chủ ban cho bần tăng một bữa chay.”"
+    },
+    {
+      "id": 33,
+      "cn": "到时候，自己应该是在调查崔锦华与段明诚失踪之事的关联了。",
+      "vi": "Đến lúc đó, mình hẳn đang điều tra mối liên hệ giữa vụ mất tích của Tẩy Cẩm Hoa và Đoạn Minh Thành rồi."
+    },
+    {
+      "id": 34,
+      "cn": "说完，也不待崔锦绣回答，他转身就走，拐入了附近街道。",
+      "vi": "Nói xong, cũng không đợi Tẩy Cẩm Tú đáp lời, hắn quay người bước đi, rẽ vào con phố gần đó."
+    },
+    {
+      "id": 35,
+      "cn": "望着孟奇背影，崔锦绣叹了口气：“真定法师年纪虽小，却颇有几分高僧的风范，换做他人，听说能进城主府做客，肯定激动忘形。”",
+      "vi": "Nhìn theo bóng lưng Mạnh Kỳ, Tẩy Cẩm Tú thở dài: “Chân Định pháp sư tuy tuổi còn trẻ, nhưng lại có几分 phong thái cao tăng. Nếu là người khác, nghe nói được vào Thành chủ phủ làm khách, chắc chắn sẽ kích động đến mất hình dạng.”"
+    },
+    {
+      "id": 36,
+      "cn": "“锦绣妹妹，虽说出家人不打诳语，但怪力乱神之事却经常在佛经里出现，你莫要将他讲的仙人故事当真。”李心瑜有些担忧地问道，真定法师身上谜团重重，让人放心不下。",
+      "vi": "“Cẩm Tú muội muội, tuy xuất gia không nói dối, nhưng chuyện quái lực loạn thần thường xuyên xuất hiện trong Phật kinh, muội chớ có tin thật những câu chuyện tiên nhân mà hắn kể.” Lý Tâm Du có chút lo lắng hỏi, trên người Chân Định pháp sư đầy bí ẩn, khiến người ta không yên tâm."
+    },
+    {
+      "id": 37,
+      "cn": "崔锦绣嗔道：“我是那么好骗的吗？除非亲眼看到呼风唤雨等神仙之事，我才会真正相信。”",
+      "vi": "Tẩy Cẩm Tú mắng: “Ta dễ bị lừa đến vậy sao? Trừ phi tận mắt thấy những chuyện thần thông như hô phong hoán vũ, ta mới thực sự tin.”"
+    },
+    {
+      "id": 38,
+      "cn": "“这样就好，这样就好。”李心瑜松了口气，接着笑嘻嘻地道：“锦绣妹妹，说来你也到出阁的年纪了，崔伯伯给你相好人家没？”",
+      "vi": "“Vậy là tốt, vậy là tốt.” Lý Tâm Du thở phào, rồi cười tươi nói: “Cẩm Tú muội muội, nói ra thì muội cũng đến tuổi xuất giá rồi, Tẩy bá bá đã chọn cho muội nhà nào chưa?”"
+    },
+    {
+      "id": 39,
+      "cn": "“才不要呢！我的夫婿必须打得过我，还要谈吐斯文幽默……”崔锦绣一口气说了下去，却看到李心瑜促狭的神情，顿时又羞又恼，闹个大红脸，“总之我得自己挑！”",
+      "vi": "“Mới không chứ! Phu quân của ta phải đánh thắng ta, còn phải ăn nói văn nhã, hài hước...” Tẩy Cẩm Tú一口气 nói hết, nhưng thấy vẻ mặt trêu chọc của Lý Tâm Du, lập tức vừa xấu hổ vừa giận, mặt đỏ bừng, “Tóm lại ta phải tự mình chọn!”"
+    },
+    {
+      "id": 40,
+      "cn": "“你家就你一个女孩子，崔伯伯当你是掌上明珠，肯定会答应的。”因着崔锦绣的身份，李心瑜也不好继续开玩笑，顺着她的话附和她。",
+      "vi": "“Nhà ngươi chỉ có một cô nương, Thôi bá bá coi ngươi như minh châu trong tay, chắc chắn sẽ đồng ý.” Do thân phận của Thôi Thêu, Lý Tâm Du cũng không tiện đùa cợt thêm, bèn thuận theo lời nàng mà phụ họa."
+    },
+    {
+      "id": 41,
+      "cn": "崔锦绣突然怔住，抿了抿嘴唇道：“其实，之前爹爹已经打算给我定亲。”",
+      "vi": "Thôi Thêu chợt sững người, mím môi nói: “Thực ra, trước đó phụ thân đã định cho ta đính hôn.”"
+    },
+    {
+      "id": 42,
+      "cn": "“哦，不知是谁家好儿郎如此幸运？”女孩子之间的话题，张宗宪和何伯都插不上嘴，只能沉默著前行，听着李心瑜询问。",
+      "vi": "“Ồ, không biết là chàng trai nhà nào may mắn đến vậy?” Chuyện giữa các cô nương, Trương Tông Hiến và Hà Bá đều không tiện xen vào, chỉ đành im lặng bước đi, lắng nghe Lý Tâm Du hỏi han."
+    },
+    {
+      "id": 43,
+      "cn": "崔锦绣幽幽地道：“是段家哥哥。”",
+      "vi": "Thôi Thêu giọng trầm ngâm: “Là Đoạn gia ca ca.”"
+    },
+    {
+      "id": 44,
+      "cn": "“‘闲隐先生’之子？”李心瑜惊讶确认，然后皱眉道，“据说段大少爷沉迷于美酒赌博，喜欢呼朋饮伴，很是挥霍无度，武功却相当的普通。”",
+      "vi": "“Con trai của ‘Hiền Ẩn tiên sinh’?” Lý Tâm Du kinh ngạc xác nhận, rồi nhíu mày nói: “Nghe đồn Đoạn đại thiếu gia mê rượu chè cờ bạc, thích tụ tập bằng hữu, tiêu xài hoang phí, võ công lại tầm thường.”"
+    },
+    {
+      "id": 45,
+      "cn": "崔锦绣摇了摇头，神情复杂地道：“我曾经见过段家哥哥出手，他的武功非是传闻那么差，恐怕与我哥哥旗鼓相当，而且，而且，我总觉得他做那些纨绔之事有什么深意……”",
+      "vi": "Thôi Thêu lắc đầu, thần thái phức tạp: “Ta từng thấy Đoạn gia ca ca ra tay, võ công của chàng chẳng hề kém cỏi như lời đồn, e rằng ngang tài ngang sức với ca ca ta. Hơn nữa, hơn nữa, ta总觉得 chàng làm những chuyện phong lưu kia ẩn chứa thâm ý gì đó...”"
+    },
+    {
+      "id": 46,
+      "cn": "李心瑜看了崔锦绣一眼，悄悄撇了撇嘴，恐怕是你一缕情思寄托在了段明诚身上，才会这么觉得。",
+      "vi": "Lý Tâm Du liếc nhìn Thôi Thêu, khẽ nhếch môi, e rằng là một mối tình si của ngươi đã gửi gắm nơi Đoạn Minh Thành, nên mới có cảm giác như vậy."
+    },
+    {
+      "id": 47,
+      "cn": "这个话题，张宗宪倒是颇感兴趣，感叹道：“流言蜚语总是夸张失实，想不到段大少爷的武功如此可怕。”",
+      "vi": "Về chủ đề này, Trương Tông Hiến lại tỏ ra khá hứng thú, cảm thán: “Lời đồn thổi thường phóng đại sai sự thật, không ngờ võ công của Đoạn đại thiếu gia lại đáng sợ đến vậy.”"
+    },
+    {
+      "id": 48,
+      "cn": "崔锦华被誉为年轻一代最有希望打开人体秘藏，成为宗师的高手，段明诚能在崔锦绣口中与他旗鼓相当，实力确实不凡。",
+      "vi": "Thôi Cẩm Hoa được ca ngợi là cao thủ có triển vọng nhất trong thế hệ trẻ, có khả năng khai mở bí tạng nhân thể, trở thành tông sư. Đoạn Minh Thành được Thôi Thêu đánh giá ngang tài ngang sức với chàng, thực lực quả thực phi phàm."
+    },
+    {
+      "id": 49,
+      "cn": "这方面，他相信崔锦绣的判断，一是她家学渊源，眼光极高，二是她不可能刻意贬低自家哥哥。",
+      "vi": "Về phương diện này, hắn tin vào phán đoán của Thôi Thêu, một là gia học thâm hậu, nhãn quang cực cao, hai là nàng không thể cố ý hạ thấp ca ca của mình."
+    },
+    {
+      "id": 50,
+      "cn": "“如此说来，段大少爷仪表堂堂，武功又高，倒是良配，锦绣妹妹，还有什么不满意的？”李心瑜笑呵呵地说道。",
+      "vi": "“Như vậy, Đoạn đại thiếu gia uy nghi tuấn lãng, võ công lại cao cường, quả là lương phối. Thêu muội, còn điều gì không hài lòng sao?” Lý Tâm Du cười hì hì nói."
+    },
+    {
+      "id": 51,
+      "cn": "崔锦绣低头看着脚尖，左手捏著红裙衣角，语气飘渺地道：“段家哥哥失踪了，一点线索也没有，为此段伯伯和爹爹闹翻了。”",
+      "vi": "Thôi Thêu cúi đầu nhìn mũi giày, tay trái nắm vạt váy đỏ, giọng nói mơ hồ: “Đoạn gia ca ca đã thất lạc, không một manh mối. Vì chuyện này, Đoạn bá bá và phụ thân đã đại náo một trận.”"
+    },
+    {
+      "id": 52,
+      "cn": "“什么，段大少爷失踪了？”李心瑜和张宗宪大惊失色，那可是七大宗师中“闲隐先生”的儿子，而且还是在天定城内！",
+      "vi": "“Cái gì, Đoạn đại thiếu gia thất lạc rồi?” Lý Tâm Du và Trương Tông Hiến kinh hãi biến sắc, đó là con trai của “Hiền Ẩn tiên sinh” trong Thất Đại Tông Sư, mà lại ngay trong thành Thiên Định!"
+    },
+    {
+      "id": 53,
+      "cn": "他们得到藏宝图后，一路隐匿行藏，自然不知当前大事。",
+      "vi": "Sau khi có được tàng bảo đồ, họ một đường ẩn nấp tung tích, tự nhiên không hay biết chuyện lớn đang xảy ra."
+    },
+    {
+      "id": 54,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 55,
+      "cn": "一座大屋的房顶，孟奇盘腿而坐，笑眯眯地看着跟丢了人的护卫返回金安成的宅院禀报。",
+      "vi": "Trên mái nhà một tòa đại trạch, Mạnh Kỳ khoanh chân ngồi, cười híp mắt nhìn tên hộ vệ đã mất dấu người theo dõi quay về trang viên của Kim An Thành để bẩm báo."
+    },
+    {
+      "id": 56,
+      "cn": "“就怕你不派人跟踪我，否则天定城如此大，我得好几天才能摸得清你住哪里……”孟奇心情不错地想着，段向非给的资料里，对金安成的评价就是八个字“能屈能伸，睚眦必报”。",
+      "vi": "“Chỉ sợ ngươi không phái người theo dõi ta, nếu không thành Thiên Định rộng lớn như vậy, ta phải mất mấy ngày mới dò được ngươi ở đâu...” Mạnh Kỳ tâm tình tốt lành nghĩ bụng, trong tư liệu mà Đoạn Tương Phi đưa, đánh giá về Kim An Thành chỉ vỏn vẹn tám chữ: “Biết co biết duỗi, oán thù tất báo”."
+    },
+    {
+      "id": 57,
+      "cn": "可旋即孟奇就有点苦恼，因为没有夜行衣，做打探拷问之事时容易泄露身份，尤其自己还得装“申猴”，看能不能引出其他相神——他不知道联络手法，也不知该去哪里联络，要想完成支线任务，只能用笨办法了。",
+      "vi": "Nhưng ngay sau đó, Mạnh Kỳ lại có chút phiền não, vì không có dạ hành y, khi làm việc dò la tra hỏi dễ lộ thân phận, nhất là mình còn phải giả làm “Thân Hầu”, xem có thể dẫn dụ các Tương Thần khác hay không — hắn không biết phương thức liên lạc, cũng chẳng biết nên đi đâu để liên lạc, muốn hoàn thành nhiệm vụ phụ, đành phải dùng cách thô sơ."
+    },
+    {
+      "id": 58,
+      "cn": "“得去哪里借一套啊……”孟奇寻思著办法，突然，他眼前一亮，因为对面屋顶有个穿着夜行衣的家伙正躲躲闪闪地往远处潜去。",
+      "vi": "“Phải đi đâu mượn một bộ đây...” Mạnh Kỳ đang loay hoay tìm cách, chợt mắt sáng lên, vì trên mái nhà đối diện có một tên mặc dạ hành y đang lén lút lách qua lách lại, lẻn về phía xa."
+    },
+    {
+      "id": 59,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 60,
+      "cn": "黑衣人小心翼翼地往著目标院落潜去，内心颇为火热，若这次栽赃嫁祸杀人灭口成功，那镖物丢失之事就再也没人会怀疑到自己身上了。",
+      "vi": "黑衣人 cẩn thận lén lút tiến về phía viện mục tiêu, trong lòng nóng bỏng. Nếu lần này kế vu khống, sát nhân diệt khẩu thành công, thì chuyện thất lạc hàng bảo sẽ chẳng còn ai nghi ngờ đến hắn nữa."
+    },
+    {
+      "id": 61,
+      "cn": "“你安心去死吧，你的孤儿**，我会替你好好照顾的……”面巾之下，他嘴角微微翘起，就要落向院中。",
+      "vi": "“Ngươi cứ an tâm mà chết đi, đứa trẻ mồ côi của ngươi, ta sẽ thay ngươi chăm sóc thật tốt…” Dưới lớp mặt nịt, khóe môi hắn khẽ nhếch lên, chuẩn bị lao xuống sân."
+    },
+    {
+      "id": 62,
+      "cn": "忽然，一阵剧痛从脑后传来，他惊愕交加，努力转头，却无能无力，眼前一黑，彻底晕了过去。",
+      "vi": "Đột nhiên, một cơn đau dữ dội ập đến từ phía sau gáy, hắn kinh ngạc lẫn hoảng hốt, cố gắng quay đầu lại nhưng bất lực, trước mắt tối sầm, ngất lịm hẳn."
+    },
+    {
+      "id": 63,
+      "cn": "“大半夜的给我送夜行衣，你也蛮拼的嘛，人间自有真情在……”街道角落里，孟奇一边整理著夜行衣，一边随口调侃著身前昏迷的家伙。",
+      "vi": "“Giữa đêm khuya mang đồ đi đêm đến cho ta, ngươi cũng khá cố gắng đấy, nhân gian quả thật có tình người…” Ở góc phố, Mạnh Kỳ vừa chỉnh lại bộ y phục đi đêm, vừa buông lời trêu chọc kẻ đang bất tỉnh trước mặt."
+    },
+    {
+      "id": 64,
+      "cn": "由于不知道这家伙到底是做什么的，他并未下狠手，只是刀背打晕了事。",
+      "vi": "Vì không rõ kẻ này rốt cuộc làm nghề gì, hắn không ra tay quá nặng, chỉ dùng sống dao đánh cho ngất đi là xong."
+    }
+  ]
+}

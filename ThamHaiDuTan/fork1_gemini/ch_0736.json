@@ -1,0 +1,41 @@
+{
+  "id": 736,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi đánh máy trong bản dịch: chữ '狰狞' bị kẹt giữa tiếng Việt.",
+      "suggestion": "Xóa ký tự Trung Quốc '狰狞' và dịch hoàn toàn sang tiếng Việt (ví dụ: gồ ghề, dữ tợn)."
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Cụm 'Đội bộ binh' không phù hợp với văn cảnh '陆战队员' (Lục chiến đội viên / lính thủy đánh bộ) tác chiến ở hải đảo/tàu thuyền.",
+      "suggestion": "Đổi thành 'Lính thủy đánh bộ' hoặc 'Lực lượng lục chiến'."
+    },
+    "8": {
+      "issue": "Dịch '附近的海面上' thành 'Trên mặt biển gần đây' là sai nghĩa (gần đây là thời gian, trong khi bản gốc chỉ không gian gần đó).",
+      "suggestion": "Sửa thành 'Trên mặt biển gần đó'."
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi: 'mời anh đến' trong khi các câu trước đều dùng 'ông' cho Duncan.",
+      "suggestion": "Đổi 'anh' thành 'ông'."
+    },
+    "30": {
+      "issue": "Câu tiếng Việt lặp từ '向着' dịch nghĩa thừa ('hướng về phía... hướng thẳng vào')",
+      "suggestion": "Ba chiếc xuồng cao tốc rời bến, phóng vút về phía cửa vịnh nhỏ, lao thẳng vào màn sương dày đặc nơi những tia chớp liên tục xé toạc bầu trời và tiếng sấm rền vang vọng."
+    },
+    "40": {
+      "issue": "Dùng từ 'rung rinh' cho âm thanh trầm thấp của chấn động là không chính xác.",
+      "suggestion": "Và trước khi đường viền ấy hoàn toàn tan biến, Duncan mơ hồ nghe thấy một âm thanh—đó là tiếng rung chấn trầm thấp, truyền đến theo làn gió nhẹ."
+    },
+    "50": {
+      "issue": "Cụm 'thế giới tận cùng' hơi ngược trật tự từ tiếng Việt.",
+      "suggestion": "... Ít nhất là trước ngày tận thế."
+    }
+  }
+}

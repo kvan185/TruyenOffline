@@ -1,0 +1,29 @@
+{
+  "id": 362,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'hắn' (trong văn bản tiếng Trung xuyên suốt dùng '他').",
+      "suggestion": "Len lỏi vào tai ông."
+    },
+    "33": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'hắn'.",
+      "suggestion": "Hắn đột ngột hạ ống nhòm -> Ông đột ngột hạ ống nhòm"
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi.",
+      "suggestion": "Khuấy động tâm trí hắn -> Khuấy động tâm trí ông, Hắn thấy -> Ông thấy"
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi.",
+      "suggestion": "Sức tưởng tượng của hắn -> Sức tưởng tượng của ông"
+    },
+    "40": {
+      "issue": "Bản gốc '大半个世纪' (hơn nửa thế kỷ, khoảng hơn 50-60 năm trở lên) bị dịch thành 'gần nửa thế kỷ' (chưa đến 50 năm), làm sai lệch ý nghĩa.",
+      "suggestion": "Đổi 'gần nửa thế kỷ' thành 'hơn nửa thế kỷ'."
+    }
+  }
+}

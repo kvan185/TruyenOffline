@@ -1,0 +1,85 @@
+{
+  "id": 155,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 6,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '几分'.",
+      "suggestion": "vài phần"
+    },
+    "3": {
+      "issue": "Dùng từ 'đồng bài' ngược thứ tự Hán-Việt so với bối cảnh kiếm hiệp.",
+      "suggestion": "tấm đồng lệnh"
+    },
+    "5": {
+      "issue": "Dịch đảo ngược trật tự '云纹紫铜' thành 'Tím đồng vân văn' nghe ngang và lậm cấu trúc.",
+      "suggestion": "Tử đồng vân văn"
+    },
+    "11": {
+      "issue": "Thiếu dấu phẩy/ngắt câu khiến câu văn tiếng Việt bị cụt và trúc trắc.",
+      "suggestion": "Hoa Luân nhíu mày. Lời tự giới thiệu như vậy..."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót từ '文弱秀气' chưa dịch.",
+      "suggestion": "văn nhược tú khí"
+    },
+    "13": {
+      "issue": "Dịch sai từ '华幺子' (tiểu tử nhà họ Hoa / con út nhà họ Hoa) thành 'Hoa tiểu tử'.",
+      "suggestion": "công tử nhà họ Hoa"
+    },
+    "14": {
+      "issue": "Dịch '旁支' thành 'nhánh phụ' nghe hơi hiện đại, kiếm hiệp hay dùng 'chi hệ' hoặc 'chi thứ'.",
+      "suggestion": "chi thứ"
+    },
+    "15": {
+      "issue": "Dịch sai tên '置空使' (Trí Không Sứ) thành 'Thừa Không Sứ' hoặc 'Đặt Không Sứ' (ở đây dịch là Trí Không Sứ nhưng đoạn sau lại lặp lại lỗi tiếng Trung).",
+      "suggestion": "Trí Không Sứ"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt '敛息' và '赶往' chưa dịch trọn vẹn.",
+      "suggestion": "thu liễm khí tức... vội vã lên đường"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'độc辣' lọt tiếng Hán hoặc gõ sai chính tả (độc ác / ngoan độc).",
+      "suggestion": "quỷ mị và ngoan độc"
+    },
+    "31": {
+      "issue": "Từ 'sẽ có giết nhộp chứ không tha' hoặc 'sẽ có giết nhầm chứ không tha' dịch chưa trọn nghĩa câu '宁可杀错，不可放过'.",
+      "suggestion": "thà giết nhầm còn hơn bỏ sót"
+    },
+    "32": {
+      "issue": "Cụm từ 'nếu tông môn của hạ xuống e ngại' lủng củng và sai nghĩa gốc '若是在下宗门顾忌'.",
+      "suggestion": "nếu tông môn của tại hạ e ngại"
+    },
+    "35": {
+      "issue": "Dịch '天外奇石' thành 'kỳ thạch ngoài trời' nghe thô, trong võ hiệp nên dịch là thiên ngoại kỳ thạch.",
+      "suggestion": "thiên ngoại kỳ thạch"
+    },
+    "38": {
+      "issue": "Lỗi chính tả từ '希翼' (hy vọng / mong mỏi), bản dịch dùng 'hy xẻng' hoặc 'hy iwg' không chuẩn, nên sửa thành 'hy vọng'.",
+      "suggestion": "hắn ôm một chút hy vọng nhìn Mạnh Kỳ"
+    },
+    "40": {
+      "issue": "Lỗi chính tả tên nhân vật: Hống Kỳ.",
+      "suggestion": "Mạnh Kỳ"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: xa遁.",
+      "suggestion": "độn xa"
+    },
+    "46": {
+      "issue": "Dịch chưa thoát ý đoạn '不是太看好地道'.",
+      "suggestion": "Hoa Luân có vẻ không tán thành, nói:"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: xa遁.",
+      "suggestion": "độn xa"
+    },
+    "49": {
+      "issue": "Dịch cứng cấu trúc '应该是那里'.",
+      "suggestion": "Chắc là nơi đó rồi."
+    }
+  }
+}

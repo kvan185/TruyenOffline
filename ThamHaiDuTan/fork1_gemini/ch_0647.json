@@ -1,0 +1,53 @@
+{
+  "id": 647,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Lỗi chính tả do mã nguồn thô (飘**着)",
+      "suggestion": "bị đẩy lệch đi một chút trong không trung, rồi lại chao đảo quay về vị trí ban đầu."
+    },
+    "15": {
+      "issue": "Dùng từ 'sự chạm chạm' chưa tự nhiên trong văn phong tiếng Việt",
+      "suggestion": "cũng chẳng phản hồi lại cái chạm của Chu Minh bằng bất kỳ hình thức nào."
+    },
+    "18": {
+      "issue": "Lỗi dùng từ 'về đây' trong câu 'từ nay về đây'",
+      "suggestion": "“Nhưng dù sao đi nữa, từ nay nơi này chính là nhà mới của cậu.” Anh thì thầm."
+    },
+    "35": {
+      "issue": "Tên riêng Xilantisi bị viết sai thành Xilantisi thay vì Xilantis như các câu trước.",
+      "suggestion": "Xilantis"
+    },
+    "36": {
+      "issue": "Dịch nhầm '席兰蒂斯' (Xilantis - vốn là một cái cây/thực thể) thành 'con búp bê'.",
+      "suggestion": "Xilantis"
+    },
+    "37": {
+      "issue": "Tên riêng Xilantisi bị viết sai chính tả so với từ điển.",
+      "suggestion": "Xilantis"
+    },
+    "39": {
+      "issue": "Tên riêng Xilantisi bị viết sai chính tả so với từ điển.",
+      "suggestion": "Xilantis"
+    },
+    "40": {
+      "issue": "Cụm 'thở dài' (呼了口气) chưa chuẩn, 呼了口气 là thở phào một hơi hoặc trút ra một hơi.",
+      "suggestion": "Chu Minh nhíu mày, thở ra một hơi, bước về phía cửa ra vào—nhưng ngay khi vừa đến trước cánh cửa, anh lại đột ngột dừng bước, không chút báo trước mà quay đầu lại."
+    },
+    "43": {
+      "issue": "Cụm 'mặt nặng mày nhẹ' (板着脸) diễn đạt thái độ không vui, cáu kỉnh, trong khi ngữ cảnh này Chu Minh đang nghiêm mặt/bần thần tỏ thái độ.",
+      "suggestion": "Anh xị mặt bước đến, mắt không chớp nhìn chằm chằm vào \"cây non\" đang lơ lửng giữa không trung."
+    },
+    "46": {
+      "issue": "Câu 'sau đó quay lưng đi đứng yên trước mặt nàng. Mấy chục giây sau' bị lủng củng, vì vừa quay lưng đi thì làm sao đứng trước mặt nàng.",
+      "suggestion": "Chu Minh lại chằm chằm nhìn cái gọi là \"Cây Thế Giới\" này thêm một lúc, rồi đưa tay nâng nàng lên, đặt vào ngăn kệ, sau đó đứng quay lưng lại về phía nàng một lúc. Mấy chục giây sau, khi quay lại nhìn — Xilantis đang lơ lửng trên không trung phía trên bàn làm việc."
+    }
+  }
+}

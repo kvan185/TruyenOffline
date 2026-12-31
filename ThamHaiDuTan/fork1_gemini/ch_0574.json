@@ -1,0 +1,21 @@
+{
+  "id": 574,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Duncan... ồ, ta cứ có cảm giác hơi quen thuộc..."
+    },
+    "35": {
+      "issue": "Cụm 'một cảm giác giác quan nhanh chóng tách rời' lặp từ 'giác quan', câu dài và lủng củng.",
+      "suggestion": "một cảm giác trống rỗng khi mọi thứ nhanh chóng rời xa"
+    },
+    "55": {
+      "issue": "Lỗi dịch từ '眼角的余光中' (khóe mắt/tầm mắt liếc) thành 'trong góc nhìn', nghe giống thuật ngữ máy quay.",
+      "suggestion": "Duncan nhanh chóng nói, và trong khóe mắt, anh đã thấy bóng dáng thưa thớt của người dân xuất hiện trên đường — đó là cư dân bản địa ra ngoài sinh hoạt sau khi trời sáng."
+    }
+  }
+}

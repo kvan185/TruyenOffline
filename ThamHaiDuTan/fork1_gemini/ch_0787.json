@@ -1,0 +1,29 @@
+{
+  "id": 787,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "23": {
+      "issue": "Dùng từ 'nơi cuối cùng' dịch cho '大厅的尽头' (tận cùng đại sảnh / cuối đại sảnh) gây khó hiểu về nghĩa.; Dịch '方尖碑' thành 'kim tự tháp' là sai nghĩa (方尖碑 là cột obelisk / tháp bút đá).",
+      "suggestion": "Nhiều bóng đen hình cột đá obelisk đứng sừng sững trong “sương mù” ấy..."
+    },
+    "36": {
+      "issue": "Lỗi gõ phì (回**), nguyên tác là 回荡 (vang vọng).",
+      "suggestion": "Giọng nói đột ngột của cô vang vọng như tiếng dội trong đại sảnh bị bao phủ bởi sương đen."
+    },
+    "39": {
+      "issue": "Lỗi gõ phì (回**), nguyên tác là 回荡 (vang vọng).",
+      "suggestion": "Giọng nói đơn điệu, trống rỗng phát ra từ miệng cô, vang vọng khắp bốn phía —"
+    },
+    "43": {
+      "issue": "Dùng từ 'treo máy' mang màu sắc hiện đại/internet không phù hợp với văn cảnh giả tưởng.",
+      "suggestion": "trạng thái đơ cứng"
+    },
+    "46": {
+      "issue": "Dịch thừa cụm 'một tay' thứ hai làm sai nghĩa nguyên gốc (CN chỉ nói vừa ấn vai vừa lặp lại).",
+      "suggestion": "vừa ấn chặt vai con búp bê vừa lặp lại"
+    }
+  }
+}

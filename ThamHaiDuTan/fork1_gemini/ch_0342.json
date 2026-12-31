@@ -1,0 +1,33 @@
+{
+  "id": 342,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Lỗi dịch từ '沸金产业' (ngành công nghiệp kim loại sôi sục - nghe ngang và sai nghĩa gốc, '沸金' là từ khóa chỉ loại kim loại đặc biệt trong truyện, nên dịch là 'kim loại phí' hoặc giữ nguyên 'kim loại xí').",
+      "suggestion": "Sau cuộc Đại Phản Loạn, thành bang Frost chỉ dựa vào ngành công nghiệp kim loại phí để khôi phục khoảng bảy tám phần mười sức sống cũ..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung/Trung hóa cấu trúc '扑克脸带着一丝不快' (mặt bài poker mang theo chút bất mãn - không tự nhiên trong tiếng Việt).",
+      "suggestion": "Viên thư ký trong ô cửa lập tức dừng tay, ngẩng đầu lên, gương mặt vô cảm lộ vẻ bất mãn:"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng nước ngoài và cấu trúc gượng gạo 'Gương mặt扑克 (poker) ấy'",
+      "suggestion": "Gương mặt vô cảm như những lá bài Tây ấy lập tức biến đổi."
+    },
+    "30": {
+      "issue": "Đại từ xưng hô chuyển đổi chưa mượt (CN dùng 你/我, VI dùng ngươi/ta nghe quá cổ trang so với bối cảnh)",
+      "suggestion": "“Anh đã biết tôi đi con tàu nào rồi,” hắn thở dài..."
+    },
+    "41": {
+      "issue": "Cấu trúc 'cô thực sự là lần đầu tiên thấy' lậm văn phong Trung Quốc.",
+      "suggestion": "Từ nhỏ đến lớn, đây thực sự là lần đầu tiên cô nhìn thấy biểu cảm lo lắng như vậy trên gương mặt vị học giả vốn luôn coi trọng “nghiêm túc trong học thuật, tuân thủ quy tắc”, dường như… khá thú vị."
+    }
+  }
+}

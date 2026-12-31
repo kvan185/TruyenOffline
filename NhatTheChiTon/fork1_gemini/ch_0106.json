@@ -1,0 +1,57 @@
+{
+  "id": 106,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 7,
+  "flagged_count": 12,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Cụm 'vết ma hắc' nghe ngược và cứng nhắc.",
+      "suggestion": "vết ma ngân đen tối"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Câu 'hận trời quá công' dịch sai nghĩa gốc '恨天太公' (hận trời bất công hoặc hận trời cao).",
+      "suggestion": "hận trời cao"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '戒' trong cụm 'vung戒 đao lên'.",
+      "suggestion": "giới đao"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Dịch sót và lẫn tiếng Trung trong 'thần髓 của chưởng thần'",
+      "suggestion": "tinh túy của ma trảo"
+    },
+    "23": {
+      "issue": "Thiếu động từ 'bị thu hút' sau 'Bọn người'",
+      "suggestion": "Bọn người bị bức tượng Ma Chủ này thu hút lập tức tỉnh ngộ..."
+    },
+    "33": {
+      "issue": "Dịch sai '光阴刀' (Quang Âm Đao thành Quang Âm Dao) và '天帝玉册' (Thiên Đế Ngọc Tắc thành Thiên Đế Ngọc Sách hoặc giữ nguyên Hán Việt chuẩn)",
+      "suggestion": "thu được Quang Âm Đao và một phần Thiên Đế Ngọc Sách."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '陨落'",
+      "suggestion": "Thiên Đế vẫn lạc"
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'Pháp身份'",
+      "suggestion": "Pháp Thân"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '陨落'",
+      "suggestion": "Thiên Đế vẫn lạc"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Dịch '陈姓长老' thành 'trưởng họ Trần' là chưa chính xác, đây là trưởng lão mang họ Trần.",
+      "suggestion": "trưởng lão họ Trần"
+    }
+  }
+}

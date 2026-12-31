@@ -1,0 +1,37 @@
+{
+  "id": 389,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '条理' vào câu tiếng Việt.",
+      "suggestion": "\"Với tư cách là một 'dị thường', suy nghĩ của ngươi khá có logic,\""
+    },
+    "30": {
+      "issue": "“mụ” xác khô là sai giới tính/nam nữ (trước đó dùng “nó”, “hắn”, “ang ta” tuỳ ngữ cảnh, vì trong tiếng Trung là 他 - tha)",
+      "suggestion": "Lâu-ren-xơ nhìn chân mày. Hắn biết xác khô trước mết hẳn không lừa dối mình..."
+    },
+    "43": {
+      "issue": "Dùng từ 'mụ xác khô' nhưng câu 43 gốc và trước đó dùng đại từ '他' (anh ta/hắn) hoặc chỉ chung, đổi sang 'mụ' là sai giới tính/đại từ.",
+      "suggestion": "Xác khô thở dài đầy tính người, bước tới nắm lấy tay nắm cửa, cũng chẳng thấy hắn dùng sức thế nào, đã đẩy tung cánh cửa lớn."
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'chèo lái' phải là 'chèo' hoặc 'chèo' -> 'chèo lái' thường dùng 'chèo chống', với bánh lái phải là 'chắp lái' hoặc 'điều khiển'.",
+      "suggestion": "Trên bệ lái ở vị trí tiền phương nhất, bánh lái không người điều khiển đang khẽ đung đưa sang hai bên, tựa như đang tinh chỉnh hướng đi."
+    },
+    "51": {
+      "issue": "Dịch '唉' thành 'Hừ' làm đổi hẳn sắc thái cảm xúc từ thở dài tiếc nuối sang hậm hực.",
+      "suggestion": "Lawrence đứng lặng một lúc, không rõ là thất vọng hay nhẹ nhõm, anh thở dài: “Ai, quả nhiên anh không ở đây.”"
+    },
+    "60": {
+      "issue": "Cụm 'tự nhiên tiếp cận' chưa sát nghĩa với '与……相处' (chung sống/ở bên).",
+      "suggestion": "anh không thể tự nhiên ở bên Martha như mỗi khi chìm vào ảo giác."
+    },
+    "61": {
+      "issue": "Dùng 'bừng tỉnh một sự thật' chưa mượt bằng nhận ra một điều.",
+      "suggestion": "Chính sự khựng lại trong chớp mắt ấy đã khiến anh chợt nhận ra một điều."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 553,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Cụm 'luyên thuyên trò chuyện chắp vá' dịch từ '有一搭没一搭地闲聊着' chưa chính xác và lủng củng. '有一搭没一搭' nghĩa là trò chuyện lúc có lúc không, bâng quơ, tản mạn.",
+      "suggestion": "Hai cha con sau bao năm xa cách cứ tản mạn trò chuyện, bàn về những chuyện xảy ra trong thời gian gần đây..."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Dư ký tự tiếng Trung '竖起' trong câu tiếng Việt",
+      "suggestion": "Nina khựng lại, tai lắng nghe động tĩnh từ căn phòng bên cạnh."
+    },
+    "44": {
+      "issue": "Dùng từ 'từ ngữ trợ từ' nghe lủng củng, không tự nhiên",
+      "suggestion": "đều là “trợ từ ngữ khí”"
+    },
+    "45": {
+      "issue": "Dịch 'kìm nén tương đối' chưa thoát nghĩa của từ 收敛 (thu liễm, kiềm chế, biết điều hơn)",
+      "suggestion": "Cậu ấy đã biết điều/kiềm chế hơn nhiều rồi."
+    },
+    "52": {
+      "issue": "Dùng từ 'nhiễm độc' chưa chuẩn bằng 'ô nhiễm' trong ngữ cảnh dị thường/tâm linh",
+      "suggestion": "bị ô nhiễm"
+    },
+    "58": {
+      "issue": "Dùng từ 'nhiễm độc' chưa chuẩn",
+      "suggestion": "bị ô nhiễm tinh thần"
+    },
+    "61": {
+      "issue": "Dịch cụm '液面起伏间' thành 'giữa những gợn sóng lăn tăn của mặt chất lỏng' chưa sát nghĩa thực tế của thủy ngân và hơi dài dòng.",
+      "suggestion": "Nhân viên đăng ký nhíu mày, đưa thiết bị lại gần mắt hơn một chút, chăm chú quan sát sự biến đổi tinh tế trong từng nhịp dao động của mặt chất lỏng."
+    }
+  }
+}

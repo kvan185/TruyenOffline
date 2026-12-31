@@ -1,0 +1,49 @@
+{
+  "id": 633,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Tên riêng Sylantus ở câu này bị viết sai chính tả thành Xilantis.",
+      "suggestion": "Sylantus"
+    },
+    "18": {
+      "issue": "Xưng hô đột ngột chuyển từ 'ông' sang 'anh' (anh/tôi), đồng thời tên riêng Sylantus bị viết sai thành Xilantis.",
+      "suggestion": "giấc mơ của Sylantus"
+    },
+    "19": {
+      "issue": "Tên riêng Sylantus bị viết sai chính tả thành Xilantis ở cả hai chỗ trong câu.",
+      "suggestion": "với Sylantus... giao tiếp với Sylantus"
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi/tên gọi không nhất quán: 'Lucrèce' trong khi các câu trước dùng 'Lucrecia'.",
+      "suggestion": "Lucrecia"
+    },
+    "38": {
+      "issue": "Tên nhân vật bị đổi thành 'Lucrèce' không nhất quán với các câu trước.",
+      "suggestion": "Lucrecia"
+    },
+    "41": {
+      "issue": "Cụm từ 'Sự mơ hồ' chưa phản ánh đúng sắc thái '茫然' (ngẩn ngơ, ngơ ngác, thẫn thờ) trong ngữ cảnh nhân vật đang đối mặt với sự thay đổi của cảnh vật.",
+      "suggestion": "Sự ngơ ngác và nỗi sợ hãi hiện lên..."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung 'Tarlan艾尔' (lỗi font/nhầm lẫn tên nhân vật Talan El).",
+      "suggestion": "Cô bước tới, đặt tay lên vai Talan El."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung 'Tarlan艾尔' thay vì Talan El.",
+      "suggestion": "“Ngài Talan El, chúng ta chưa bao giờ thực sự tỉnh giấc — cả thành phố vẫn đang chìm trong giấc ngủ."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung 'Tarlan艾尔' thay vì Talan El.",
+      "suggestion": "Cô dùng chút sức, đẩy Talan El — người đã bất động như tượng đá từ lúc nào — về phía trước."
+    }
+  }
+}

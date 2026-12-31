@@ -1,0 +1,69 @@
+{
+  "id": 432,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 7,
+  "flagged_count": 15,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phím lọt chữ 'Li斯特' thay vì 'Lister'",
+      "suggestion": "Lister"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phím lọt chữ 'Li斯特' thay vì 'Lister'",
+      "suggestion": "Lister"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Tên nhân vật 'Lister' bị viết sai chính tả so với các câu trước ('Li斯特').",
+      "suggestion": "Li斯特"
+    },
+    "33": {
+      "issue": "Dịch sai cụm thô tục 'TM' (tức 他妈的) thành 'mụ mạt kiếp', gây khó hiểu và sai nghĩa gốc.",
+      "suggestion": "Đều tránh ra hết! Tránh ra! Thời gian quý giá! Cái từ gọi là gì ấy nhỉ... cửa sổ, ối, cái cửa sổ thời gian chỉ có mẹ nó từng này thôi!"
+    },
+    "34": {
+      "issue": "Tên nhân vật 'Lister' bị viết sai chính tả ('Li斯特').",
+      "suggestion": "Li斯特"
+    },
+    "37": {
+      "issue": "Tên nhân vật 'Lister' bị viết sai chính tả ('Li斯特').",
+      "suggestion": "Li斯特"
+    },
+    "39": {
+      "issue": "Tên nhân vật 'Lister' bị viết sai chính tả ('Li斯特').",
+      "suggestion": "Li斯特"
+    },
+    "63": {
+      "issue": "Thiếu nghĩa một phần tên riêng: '镜像寒霜' dịch thành 'Nữ Hoàng Sương Giá' là nhầm lẫn với '寒霜女王', ở đây '寒霜' là chỉ thành phố hoặc vùng biển Sương Giá (phản ảnh thế giới gương của Frost).",
+      "suggestion": "Vùng biển Sương Giá quái dị và đáng sợ ở phương xa"
+    },
+    "68": {
+      "issue": "Lỗi trật tự từ: 'lẩm bẩm khẽ' nghe cứng và lậm cấu trúc, tiếng Việt tự nhiên là 'khẽ lẩm bẩm'.",
+      "suggestion": "Tirian khẽ lẩm bẩm, từ từ giơ tay lên..."
+    },
+    "74": {
+      "issue": "Lỗi chính tả tiếng Việt: 'xa xôi như đến từ một thế giới khác, và trong sự tĩnh lặng kỳ quái, ngắn ngủi ấy...' từ 'xa xôi như đến từ' thiếu dấu phẩy hoặc cần ngắt nhịp; ngoài ra 'cất tiếng khẽ' nên đổi thành 'khẽ cất tiếng'.",
+      "suggestion": "Gió lốc và tiếng đại bác trên biển dường như đột ngột nhỏ lại, mọi thứ xa xôi tựa như đến từ một thế giới khác, và trong sự tĩnh lặng kỳ quái nhưng ngắn ngủi ấy, Aidan nghe thấy thuyền trưởng của mình khẽ cất tiếng."
+    }
+  }
+}

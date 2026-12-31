@@ -1,0 +1,81 @@
+{
+  "id": 100,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 5,
+  "flagged_count": 18,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'Quanh qua một tảng đá quái dị' nghe rất cứng và gượng gạo, chưa thuần việt.",
+      "suggestion": "Đi vòng qua một tảng đá kỳ lạ,"
+    },
+    "4": {
+      "issue": "Từ 'biến hình' không hợp nghĩa trong bối cảnh tiên hiệp/Võ hiệp (thường chỉ biến thân thành người khác hoặc yêu thú), chữ Hán là '遁形' nghĩa là độn hình/ẩn mình.",
+      "suggestion": "ẩn nấp, độn hình và ám sát."
+    },
+    "8": {
+      "issue": "Cụm 'trong lòng hắn động' là lối dịch sát nghĩa đen từ tiếng Trung, đọc không tự nhiên.",
+      "suggestion": "Đột nhiên, trong lòng hắn khẽ động,"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy 'vạn籁 đều tĩnh', chữ '籁' bị lẫn chữ Trung Quốc.",
+      "suggestion": "vạn vật đều tĩnh lặng,"
+    },
+    "10": {
+      "issue": "Cụm 'biến mất trong vành đai... biến mất trong bóng tối, không biết ẩn náu ở đâu, không biết sẽ tấn công từ hướng nào' lặp từ 'biến mất' và cấu trúc 'không biết'.",
+      "suggestion": "đối phương đã biến mất vào bóng tối, chẳng rõ ẩn nấp nơi đâu hay sẽ tập kích từ hướng nào."
+    },
+    "11": {
+      "issue": "Câu văn dài, nhiều vế ngắt bằng dấu phẩy hơi lủng củng đoạn 'nếu giao chiến trực diện thì không khó để hắn chém giết'.",
+      "suggestion": "dù thực lực đối phương không bằng mình, có thể dễ dàng chém giết nếu giao chiến trực diện, nhưng chắc chắn cũng là cao thủ đã khai tứ khiếu..."
+    },
+    "22": {
+      "issue": "Dịch thừa từ 'dị chủng năng lượng' thành 'sức mạnh dị chủng năng lượng'",
+      "suggestion": "Tu luyện \"Hồn Thiên Bảo Giám\" cần mượn năng lượng dị chủng của thiên địa..."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lẫn chữ Hán '通幽' vào từ 'Thông幽 sứ giả'",
+      "suggestion": "Sự xuất hiện của hai vị Thông U sứ giả Ma Giáo quỷ bí đến nhường nào, bất ngờ đến nhường nào!"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lẫn chữ Hán '通幽' vào từ 'dị năng Thông幽'",
+      "suggestion": "Gương mặt chết chóc ấy hóa ra là nhân vật cấp Tôn Giả nắm giữ hai môn dị năng Thông U?"
+    },
+    "33": {
+      "issue": "Từ 'Cúc cúc' mô phỏng tiếng cười lạy kém tự nhiên trong văn phong võ hiệp, và 'tuyệt mỹ không gian' là dịch thoát ý lỗi",
+      "suggestion": "Khúc khích, tiếng cười kiều mị bỗng vang lên bên tai nàng, nàng kinh ngạc quay đầu nhìn, chỉ thấy một thiếu nữ bạch y phiêu dật, tuyệt mỹ không gì sánh bằng, từ trong phong sa khoan thai bước tới..."
+    },
+    "43": {
+      "issue": "Dịch cụm từ '莫非，是魔教教主亲至，就像庄庄主古空山那样' thành 'Chứ không phải, là Ma Giáo Giáo Chủ đích thân tới, giống như Trang Trang Chủ Cổ Không Sơn vậy' bị lậm cấu trúc và sai ngữ nghĩa ('莫非' là chẳng lẽ/phải chăng, '庄庄主' là Trang trang chủ / Trang chủ họ Trang).",
+      "suggestion": "Chẳng lẽ, là Ma Giáo Giáo Chủ đích thân tới, giống như Trang trang chủ Cổ Không Sơn vậy,"
+    },
+    "45": {
+      "issue": "Dịch từ '眉心祖窍' (Mi tâm tổ khiếu) thành 'Tụ Khiếu' là sai hoàn toàn (Tụ Khiếu không phải là từ chỉ vị trí mi tâm, và bản dịch ở các chương trước thường dùng Tổ Khiếu hoặc huyệt vị mi tâm).",
+      "suggestion": "tổ khiếu ở mi tâm khẽ mở"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '所谓的' chưa dịch.",
+      "suggestion": "đại khái biết đây chính là cái gọi là Thông U dị năng"
+    },
+    "51": {
+      "issue": "Lỗi lặp từ và sai nghĩa cụm '消散，残忍狠毒': '消散' ở đây có thể là do OCR nhầm từ, nhưng nguyên nghĩa đoạn này là tàn nhẫn hung tàn, cụm 'giết một người hắn chính là cứu được nhiều người hơn, thắng xây tháp bảy tầng' câu văn bị cứng.",
+      "suggestion": "tàn nhẫn hung ác, trên tay mang nhiều oan hồn, giết một người chính là cứu nhiều người, cứu một mạng người hơn xây bảy tòa tháp."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Lỗi dịch sai tên nhân vật: '陈曦' trong bản gốc đoạn này là Trần Hi, nhưng xét theo mạch truyện và các câu trước là Trần Tiêu (陈潇). Cần kiểm tra lại hoặc thống nhất theo từ điển.",
+      "suggestion": "Trần Tiêu và La Hữu"
+    },
+    "58": {
+      "issue": "Lỗi chính tả tên võ công: '风神腿' là Phong Thần Cước (cước pháp), không phải Phong Thần Thác.",
+      "suggestion": "thi triển Phong Thần Cước"
+    },
+    "64": {
+      "issue": "Thiếu chủ ngữ ở vế đầu ('Hoàn toàn không ngờ đến...'), trong bản gốc tiếng Trung chủ ngữ là ẩn (thiếu nữ), nhưng tiếng Việt viết trực tiếp thế này khiến câu bị lửng lơ.",
+      "suggestion": "Hoàn toàn không ngờ cách chiến đấu của tiểu trọc lốc lại đơn giản thô bạo, dũng mãnh đến thế, thiếu nữ nhất thời ngẩn ngơ, nhưng rất nhanh đã định thần lại, lòng bàn tay khẽ lật, đánh ra Đường Hoa đang giấu sẵn!"
+    }
+  }
+}

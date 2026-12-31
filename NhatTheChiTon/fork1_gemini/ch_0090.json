@@ -1,0 +1,65 @@
+{
+  "id": 90,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 5,
+  "flagged_count": 14,
+  "flagged": {
+    "7": {
+      "issue": "Lọt tiếng Anh 'vulture' trong bản dịch tiếng Việt.",
+      "suggestion": "con kền kền"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Từ 'thú vật sa mạc' nghe hơi văn nói và thô.",
+      "suggestion": "dã thú sa mạc"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '骚膻' trong bản dịch tiếng Việt.",
+      "suggestion": "mùi hôi nồng của linh dương"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Câu dịch 'khiến An Quốc Xá cảm nhận được, tràn ngập đôi mắt anh' bị lủng củng, gãy khúc.",
+      "suggestion": "khiến An Quốc Xá cảm nhận được sát khí tràn ngập trong đôi mắt."
+    },
+    "31": {
+      "issue": "Đoạn cuối câu 'hắn ta kịp thời ứng phó' bị thiếu chủ ngữ hoặc liên từ kết nối.",
+      "suggestion": "...khoảnh khắc ra tay liền bị cảm ứng, đủ để đối phương kịp thời ứng phó."
+    },
+    "33": {
+      "issue": "Cụm 'nhất khứ vô hồi' giữ nguyên Hán Việt trong ngữ cảnh này hơi văn cứng.",
+      "suggestion": "tiến không lùi"
+    },
+    "43": {
+      "issue": "Cụm 'sa mạc vàng' dịch từ '黄沙' (cát vàng) chưa chính xác, sa mạc là danh từ chỉ địa hình, ở đây là ma vật đúc bằng cát vàng.",
+      "suggestion": "tựa như yêu vật được đúc bằng cát vàng"
+    },
+    "48": {
+      "issue": "Từ 'bách luyện tinh thép' cấu trúc Hán Việt ngược thứ tự tự nhiên trong tiếng Việt.",
+      "suggestion": "Thanh giới đao được đúc bằng thép tinh luyện trăm lần này"
+    },
+    "53": {
+      "issue": "Cấu trúc 'tu sĩ kỳ Súc Khí' mang đậm văn phong tiên hiệp Trung Quốc, trong võ hiệp thuần túy nên dùng 'đệ tử Súc Khí kỳ' hoặc 'giai đoạn Súc Khí'.",
+      "suggestion": "Đây tuyệt đối không phải người ở Súc Khí kỳ có thể làm được!"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '憋屈' trong câu tiếng Việt.",
+      "suggestion": "một cường giả xếp thứ ba mươi sáu trên Nhân Bảng lại chết một cách uất ức như vậy"
+    },
+    "64": {
+      "issue": "Dùng từ 'hiệu ứng' mang phong cách hiện đại/game, chưa hợp văn phong võ hiệp.",
+      "suggestion": "Sau khi tác dụng của “Xá Thân Quyết” tan biến,.../"
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '狰狞' trong câu dịch.",
+      "suggestion": "vết thương ở ngực bụng dữ tợn kinh khủng, chưa hoàn toàn khép miệng."
+    }
+  }
+}

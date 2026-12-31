@@ -1,0 +1,41 @@
+{
+  "id": 376,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tiêu đề chương '盘踞' (chiếm cứ / cứ ngự / bám rễ) thành 'Tụ Tụ'.",
+      "suggestion": "Chương 376: Chiếm Cứ"
+    },
+    "15": {
+      "issue": "Dịch sai '牧师' (mục sư) thành 'thư ký'.",
+      "suggestion": "“Mục sư thường trú?” Agatha dường như chợt nhớ ra điều gì, quay đầu lại, “Lúc nãy anh nói ở đây có mấy vị mục sư thường trú?”"
+    },
+    "17": {
+      "issue": "Dịch sai '牧师' (mục sư) thành 'thư ký'.",
+      "suggestion": "“Ở đây chỉ có thể có hai vị mục sư — số lượng mục sư thường trú tại các cơ sở đô thị các cấp đều có quy định nghiêm ngặt, vị thứ ba lấy từ đâu ra?”"
+    },
+    "19": {
+      "issue": "Dịch sai '牧师' (mục sư) thành 'thư ký'.",
+      "suggestion": "Nghe đây, tiếp theo anh phải giữ bình tĩnh — đi dẫn tất cả các mục sư thường trú đến đây, cứ bảo rằng Người Thủ Vệ cần tìm hiểu thêm tình hình, đừng để lộ cảm xúc khác, hiểu chưa?"
+    },
+    "21": {
+      "issue": "Dịch sai từ '驻场牧师' (mục sư thường trú) thành 'thư ký thường trú'.",
+      "suggestion": "Đổi 'thư ký thường trú' thành 'mục sư thường trú'."
+    },
+    "45": {
+      "issue": "Cụm 'tín đồ tà giáo của dị đoan' lủng củng và thừa nghĩa.",
+      "suggestion": "Khả năng niệm danh thần minh chứng tỏ họ không phải là những “hàng giả” được nặn từ bùn lầy, càng không phải là tín đồ dị giáo; nếu không, sự xung đột gay gắt trong tín ngưỡng đã đủ sức xé toạc lý trí của họ."
+    },
+    "50": {
+      "issue": "Từ 'khiếm nhã' dịch cho chữ '亵渎' (bất kính/báng bổ) là không chính xác trong ngữ cảnh thần linh/tôn giáo.",
+      "suggestion": "Hình bóng vị mục sư đầu tiên hiện lên trong tầm mắt cô — một lão nhân gầy gò, khoác áo choàng vải lanh, những sợi xích đen kịt như mực kéo dài từ dưới sườn ông, con chó săn u ám ở đầu sợi xích đang ngẩng đầu về phía này, năng lượng ô uế mang tính báng bổ trong miệng nó đang nhanh chóng tụ tập, thành hình!"
+    },
+    "65": {
+      "issue": "头发稀疏 dịch thành 'tóc bạc phơ' là chưa chính xác về nghĩa gốc (thưa tóc/hói).",
+      "suggestion": "Chỉ có tên quản lý thưa tóc chạy điên cuồng đến bên một đường ống gần đó, phát ra tiếng hét thất thanh đầy sợ hãi."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 785,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Dịch chưa thống nhất danh hiệu nhân vật ('Thiếu tướng Thép' ở câu 2 nhưng 'Thống soái Thép' ở câu 12 và 16)",
+      "suggestion": "Thống nhất dịch là 'Thiếu tướng Thép' hoặc 'Thống soái Thép' cho toàn bộ các chương."
+    },
+    "12": {
+      "issue": "Dịch chưa thống nhất danh hiệu nhân vật ('Thiếu tướng Thép' ở câu 2 nhưng 'Thống soái Thép' ở câu 12 và 16)",
+      "suggestion": "Thống nhất dịch là 'Thiếu tướng Thép' hoặc 'Thống soái Thép' cho toàn bộ các chương."
+    },
+    "16": {
+      "issue": "Dịch chưa thống nhất danh hiệu nhân vật ('Thiếu tướng Thép' ở câu 2 nhưng 'Thống soái Thép' ở câu 12 và 16)",
+      "suggestion": "Thống nhất dịch là 'Thiếu tướng Thép' hoặc 'Thống soái Thép' cho toàn bộ các chương."
+    },
+    "22": {
+      "issue": "Dịch xưng hô chưa phù hợp ngữ cảnh gia đình (mẹ và con), dùng 'Tôi' nghe như người ngoài.",
+      "suggestion": "Mẹ mà không biết hắn sao?"
+    },
+    "41": {
+      "issue": "Đại từ 'Chị' chưa phù hợp với quan hệ vai vế bề trên-bề dưới hoặc người lớn tuổi hơn trong ngữ cảnh này.",
+      "suggestion": "'Ngài' hoặc 'Cô' tùy theo cách xưng hô chung."
+    }
+  }
+}

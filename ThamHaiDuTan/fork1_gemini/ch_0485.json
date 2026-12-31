@@ -1,0 +1,21 @@
+{
+  "id": 485,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('tôi' và 'chúng tôi') trong lời thoại của nhân vật Lenora.",
+      "suggestion": "\"Ta biết ngài muốn nói gì — trí tuệ con người yếu ớt, ngay cả khi đối mặt với chân lý, nhận thức và tư duy hữu hạn của chúng ta cũng không thể hiểu một cách trọn vẹn và chính xác những gì mình nhìn thấy, nên ta không dám chắc những gì ta nói là 'sự thật' một trăm phần trăm...\""
+    },
+    "24": {
+      "issue": "Tên hình cụ '爱丽丝断头台' ở đây trong tiếng Trung đặt theo tên người (Alice Guillotine), dịch lùi thành 'Guillotine Alice' có thể chấp nhận nhưng đoạn sau (câu 39) lại dịch là 'Guillotine Alice', cần đồng bộ trật tự từ cho mượt mà.",
+      "suggestion": "‘爱丽丝断头台’"
+    },
+    "29": {
+      "issue": "Câu văn gốc khá dài và lủng củng ở vế '一个残缺的错误复制体古神造成了这片失控海域', dịch nghĩa 'Một vị thần cổ đại là bản sao chép sai lệch và khiếm khuyết...' nghe hơi tối nghĩa trong tiếng Việt.",
+      "suggestion": "Một thể sao chép lỗi và tàn khuyết của cổ thần đã tạo ra vùng biển mất kiểm soát này"
+    }
+  }
+}

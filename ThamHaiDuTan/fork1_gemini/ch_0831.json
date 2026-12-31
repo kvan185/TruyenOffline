@@ -1,0 +1,21 @@
+{
+  "id": 831,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "12": {
+      "issue": "Thiếu chữ do lỗi ký tự đặc biệt (回**在)",
+      "suggestion": "Tiếng gọi khàn đặc, đơn điệu lặp đi lặp lại như một bóng ma vang vọng trong khe hở không-thời gian."
+    },
+    "23": {
+      "issue": "Thiếu dấu ngoặc kép đóng cho tên riêng Ngọn Hải Đăng.",
+      "suggestion": "“Không rõ, nhưng có thể khẳng định tín hiệu thực sự phát ra từ ‘Ngọn Hải Đăng’,” Lucrèce nhíu mày nói..."
+    },
+    "55": {
+      "issue": "Cụm 'lên bờ, đặt chân lên' thừa nghĩa và lệch cảnh trí so với nguyên tác '登上了这座显得异样死寂的灯塔' (lên ngọn hải đăng).",
+      "suggestion": "Sau khi chuẩn bị qua loa, Lucrèce cùng Fanna ngồi thuyền giấy, lặng lẽ đặt chân lên ngọn hải đăng đang chìm trong sự tĩnh lặng chết chóc đến kỳ lạ."
+    }
+  }
+}

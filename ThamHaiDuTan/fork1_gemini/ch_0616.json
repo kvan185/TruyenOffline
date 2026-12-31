@@ -1,0 +1,65 @@
+{
+  "id": 616,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 7,
+  "flagged_count": 14,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '总觉得'",
+      "suggestion": "tôi cứ có cảm giác"
+    },
+    "16": {
+      "issue": "Lỗi dịch tên riêng (希琳 đã được khóa là Shirley, ở đây dịch thành Hí Lâm)",
+      "suggestion": "Shirley"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Đại từ/tên riêng không đồng bộ (Mô里斯 -> Morris, Ni Na -> Nina)",
+      "suggestion": "Morris và Nina"
+    },
+    "19": {
+      "issue": "Đại từ/tên riêng không đồng bộ (Ni Na -> Nina, Hí Lâm -> Shirley)",
+      "suggestion": "Nina lập tức bước nhanh vài bước để bắt kịp Shirley"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc ‘环视’ chưa được dịch.",
+      "suggestion": "Mặt khác, mang theo một sự phấn khích kỳ lạ, đảo mắt nhìn quanh khu rừng rậm đang dần bị sương mù nuốt chửng..."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Dịch sót tên riêng ‘雪莉’ thành ‘Xue Li’, cần dùng đúng tên đã khóa trong từ điển là ‘Shirley’.",
+      "suggestion": "mặc dù Shirley và cô Lucrèce gặp phải..."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: Nina总觉得",
+      "suggestion": "Nina luôn cảm thấy"
+    },
+    "58": {
+      "issue": "Dịch sai nghĩa từ '镜面' (mặt gương) thành 'gương mặt'",
+      "suggestion": "giống như một mặt gương bị méo mó"
+    },
+    "63": {
+      "issue": "Dịch chưa sát và cứng nghĩa '微光两侧的世界': 'bên trong và bên ngoài ánh sáng'",
+      "suggestion": "như thể ngăn cách hai thế giới ở hai bên vi quang"
+    },
+    "64": {
+      "issue": "Dùng từ 'đờ đẫn' cho trạng thái ngẩn ngơ ngắm cảnh là không tự nhiên",
+      "suggestion": "Nina ngẩn ngơ ngẩng đầu lên, bất giác thốt lên lời tán thưởng."
+    },
+    "65": {
+      "issue": "Dùng từ 'xua' là không phù hợp ngữ cảnh bảo người khác lùi lại",
+      "suggestion": "Morris bước tới, bảo Nina lùi lại một chút, rồi cẩn thận đưa tay ra, chạm nhẹ vào lớp ánh sáng trông có vẻ như không có độ dày."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 612,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "6": {
+      "issue": "Câu dịch 'chưa bao giờ nghe đến mức kỳ quái như vậy' sai nghĩa và cứng nhắc so với nguyên tác '前所未有的诡异' (chưa từng có sự quái dị nào như thế / vô cùng quái dị).",
+      "suggestion": "Fanna cảm thấy câu nói này vô cùng quái dị, nhưng không biết nên phản ứng thế nào."
+    },
+    "26": {
+      "issue": "Cụm từ 'cái 'sờ chạm' nghe rất gượng gạo và không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Và cái sự ‘chạm’ cuối cùng của nó..."
+    },
+    "48": {
+      "issue": "Đại từ nhảy ngôi: CN dùng góc nhìn khách quan nhưng VI dịch ‘Em còn tưởng…’ làm đổi ngôi xưng của Fanna.",
+      "suggestion": "Cô còn tưởng…"
+    }
+  }
+}

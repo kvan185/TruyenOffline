@@ -1,0 +1,33 @@
+{
+  "id": 325,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 4,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '执拗'",
+      "suggestion": "...phát ra âm thanh đơn điệu, bướng bỉnh: \"...Rời đi.\""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Thiếu bản dịch tiếng Việt",
+      "suggestion": "Sức phản kháng yếu ớt kia đã biến mất hoàn toàn."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'buông垂' sót tiếng Trung, và 'tinh linh' không đồng nhất với 'Tiên tinh' ở các câu khác.",
+      "suggestion": "những dây leo buông rủ giữa các ngôi nhà và những cây cối mọc trong những mảnh đất hẹp cũng trở nên xanh mướt dưới ánh sáng ấy."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Dùng từ '穿梭' sót tiếng Trung.",
+      "suggestion": "...cùng vô số thuyền nhỏ nhanh nhẹn không ngừng穿梭 (chỉnh lại thành: không ngừng qua lại / di chuyển) giữa căn cứ phao và khối hình học phát sáng, bận rộn không ngơi."
+    },
+    "33": {
+      "issue": "Dùng từ 'tinh linh' lệch với thuật ngữ 'Tiên tinh' đã dùng ở các câu trước (25, 26, 29).",
+      "suggestion": "Lúc này, một 'chiến hạm ma thuật' với phong cách hoàn toàn khác biệt so với tàu bè địa phương đang neo đậu bên cạnh căn cứ phao do người Tiên tinh xây dựng."
+    },
+    "46": {
+      "issue": "Tên nhân vật '露克蕾西娅' (Lucrécia/Lucía) bị dịch không nhất quán trong cùng chương ('Lucrécia' ở câu 43, 44 góc nhìn khác nhưng cùng phân đoạn, và 'Lucía' ở câu 46, 48, 52, 54).; Cụm '天外来物' dịch thành 'vật thể ngoài hành tinh' nghe mang âm hưởng khoa học viễn tưởng hiện đại, không hợp bối cảnh kỳ ảo/hải tặc.",
+      "suggestion": "Sửa thành 'vật thể ngoài trời sao' hoặc 'vật thể từ ngoài trời'."
+    }
+  }
+}

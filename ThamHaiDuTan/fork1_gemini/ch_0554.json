@@ -1,0 +1,33 @@
+{
+  "id": 554,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Duncan nghe xong sững người, cảm thấy trong câu nói..."
+    },
+    "20": {
+      "issue": "Đại từ nhảy ngôi: CN dùng '她才大大方方地走了出来' (cô ấy mới sảng khoái/tự nhiên bước ra), VI dịch là 'cô mới rụt rè bước ra' là trái ngược hẳn ý gốc (大大方方: đường hoàng, tự nhiên, bạo dạn).",
+      "suggestion": "Chỉ khi nghe thấy đối phương gọi tên mình, cô mới tự nhiên bước ra, lịch sự chào hỏi: \"Xin chào, tôi là Nina.\""
+    },
+    "24": {
+      "issue": "Lỗi văn phong/cấu trúc: 'rắc rối nhỏ... đã khá vô hại' nghe cứng, 'rầm rộ' chưa chuẩn nghĩa cho 动静.",
+      "suggestion": "So với cái động tĩnh mà Lawrence từng gây ra, chút phiền phức nhỏ của Shirley và Nina đã coi như vô hại rồi."
+    },
+    "29": {
+      "issue": "Đại từ nhảy ngôi không phù hợp với văn cảnh bề trên/hỏi trống không: CN '大叔你谁' (ông chú là ai?), VI dịch 'Anh là ai vậy' làm lệch vai vế.",
+      "suggestion": "Trời ơi, sao ở đây lại có người... Ông chú là ai vậy?"
+    },
+    "43": {
+      "issue": "Lọt tiếng Anh 'cool'",
+      "suggestion": "ngầu hơn chút"
+    }
+  }
+}

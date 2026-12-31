@@ -1,0 +1,21 @@
+{
+  "id": 416,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi lặp từ 'trung đội'",
+      "suggestion": "Đội trung队 tinh nhuệ nhất -> Đội tinh nhuệ nhất"
+    },
+    "35": {
+      "issue": "Tên nhân vật 'Blayde' bị lệch chính tả so với các câu trên ('Blad').",
+      "suggestion": "Trung sĩ Blad"
+    },
+    "51": {
+      "issue": "Đại từ 'chàng' không phù hợp với văn phong chung (Lawrence là nhân vật nam trưởng thành, trong các chương trước dùng 'ông' hoặc giữ tên).",
+      "suggestion": "ông ấy"
+    }
+  }
+}

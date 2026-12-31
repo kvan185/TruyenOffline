@@ -1,0 +1,37 @@
+{
+  "id": 417,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Lọt tiếng Anh 'fidget'",
+      "suggestion": "lo lắng nhìn ngó"
+    },
+    "21": {
+      "issue": "Cụm 'siết chặt, nắm đấm' lủng củng, thiếu tự nhiên.",
+      "suggestion": "Hắn từ từ siết chặt nắm đấm rồi buông ra..."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '栈桥' và từ '阴冷' chưa dịch.",
+      "suggestion": "Bến cảng và cầu cảng của Frost hiện ra trước mặt, còn cảm giác ẩm ướt, lạnh lẽo như thấm đẫm nước biển..."
+    },
+    "37": {
+      "issue": "Cụm 'mang theo chất lượng đứt quãng' là dịch máy thô (quality/质感).",
+      "suggestion": "...mang âm hưởng đứt quãng, méo mó."
+    },
+    "42": {
+      "issue": "Dùng từ 'chất liệu' dịch từ '质感' nghe không tự nhiên trong văn cảnh miêu tả hình ảnh ma quỷ.",
+      "suggestion": "phản chiếu hiệu ứng hư ảo như bóng ma."
+    },
+    "50": {
+      "issue": "Cụm 'lên sương' không thuận tai bằng 'dâng sương' hoặc 'nổi sương'.",
+      "suggestion": "“Sương đang nổi lên trên phố!”"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 838,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "8": {
+      "issue": "Dùng từ 'bên giường' chưa tự nhiên trong ngữ cảnh nhân vật đứng dậy.",
+      "suggestion": "từ mép giường"
+    },
+    "20": {
+      "issue": "Dư từ 'tôi' trong 'nhưng bây giờ, tôi lại tò mò hơn'",
+      "suggestion": "Nhưng bây giờ, tôi lại tò mò hơn về một điều khác…"
+    },
+    "41": {
+      "issue": "Cụm từ 'bằng cách mở khác nhau' lậm cấu trúc Hán văn, nghe cứng và chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "bằng nhiều cách mở khác nhau"
+    },
+    "50": {
+      "issue": "Cụm 'trong thời gian này sẽ ở lại đây với tư cách là khách' chưa mượt mà khi dịch thoát ý từ bản gốc.",
+      "suggestion": "sẽ tạm thời làm khách ở đây trong khoảng thời gian này"
+    },
+    "52": {
+      "issue": "Cụm 'mang vẻ đầy sương gió' dịch hơi sát nghĩa đen, chưa trôi chảy.",
+      "suggestion": "mang giọng điệu từng trải và đầy sương gió"
+    },
+    "53": {
+      "issue": "Đoạn độc thoại dài của sơn dương đầu bị thiếu dấu phẩy ở phần cuối khiến câu dài lê thê, mất nhịp thở.",
+      "suggestion": "...nhưng cái đầu này thì không, mà tôi nói với cô nghe, tôi luôn cảm thấy cái đầu này thực ra có phản hồi; có lúc tôi nói với nó rất nhiều điều, đôi khi nó còn hơi động đậy một chút, nhưng Thuyền trưởng toàn bảo đó là tôi ảo giác..."
+    }
+  }
+}

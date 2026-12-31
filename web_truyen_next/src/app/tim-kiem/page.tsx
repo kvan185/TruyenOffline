@@ -54,6 +54,7 @@ export default async function SearchPage({
                       <Link
                         key={ch.id}
                         href={`/truyen/${novel.slug}/${ch.id}`}
+                        prefetch={false}
                         className="search-chap-pill"
                       >
                         {ch.title_vi}

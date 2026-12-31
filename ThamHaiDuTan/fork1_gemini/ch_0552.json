@@ -1,0 +1,25 @@
+{
+  "id": 552,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 4,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Thiếu nghĩa chữ 躁动 (bồn chồn, cuồng nộ/náo động)",
+      "suggestion": "Những thứ đầy ác ý bắt đầu nhốn nháo cuồng nộ — những hình thể phình xẹp bất định di chuyển điên cuồng xung quanh, dùng tiếng gầm rú kinh khủng của chúng làm rung chuyển cả thế giới."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Câu gốc '生机正在迅速流逝' (sức sống đang nhanh chóng trôi đi), bản dịch dùng 'sinh khí đang tuôn trào ra ngoài' là ngược nghĩa hoàn toàn.",
+      "suggestion": "tựa như sinh khí đang nhanh chóng cạn kiệt."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Câu dịch bị sót một đoạn tiếng Trung chưa được chuyển ngữ (anh ta总觉得有)",
+      "suggestion": "Chỉ có vị Người Thủ Vệ tri thức trung niên trông có vẻ lớn tuổi nhất luôn cảm thấy có chút bất an mơ hồ trong lòng, anh ta luôn cảm thấy có điều gì đó ẩn nấp ngay trước mắt mình..."
+    }
+  }
+}

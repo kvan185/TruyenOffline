@@ -1,0 +1,41 @@
+{
+  "id": 772,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "9": {
+      "issue": "Lọt tiếng Anh 'gesticulate' chưa được dịch.",
+      "suggestion": "cử động tay"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' (các câu trước) sang 'cô ấy'.",
+      "suggestion": "Đây chính là thứ nàng đang tìm kiếm trong hành trình, đây chính là thứ nàng khao khát được nắm giữ ngay lúc này."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô'.",
+      "suggestion": "Nàng muốn chứng kiến thêm nhiều phong cảnh hơn, muốn thấu hiểu tất cả những gì mình đang nhìn thấy."
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô'.",
+      "suggestion": "“Ta nên rời đi.” Nàng đột ngột đứng dậy nói."
+    },
+    "34": {
+      "issue": "Dịch '星光的双眼' thành 'đôi mắt lấp lánh sao chổi' là thêm thắt từ không có trong bản gốc.",
+      "suggestion": "“Tôi muốn quay lại đó nhìn thêm một lần nữa,” Lenora quay đầu, đôi mắt tràn ngập ánh sao đăm đăm nhìn Chu Minh — những ánh sao ấy dường như đã vĩnh viễn in bóng trong đôi mắt nàng — “Tôi đã hiểu thêm nhiều điều, và tôi có một cảm giác… lần này, tôi dường như có thể nhìn thấy thứ gì đó trong mảnh ‘hư vô’ kia, một thứ gì đó… mà trước đây tôi không thể nhận thức, nhưng thực sự tồn tại.”"
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'cận cùng' thay vì 'tận cùng' cho chữ '尽头'.",
+      "suggestion": "“Đúng vậy,” Lenora không chút do dự gật đầu, mang theo một sự kiên định và lòng tin vững chắc mà người ngoài khó lòng thấu hiểu, “Ta từng nhìn thấy chúng, từng nghe thấy chúng, chỉ là điều đó giống như gió thoảng qua đá, không để lại bất kỳ dấu vết nào trong tâm trí ta — giống như ngón tay không thể phân biệt màu sắc, đôi mắt không thể phán đoán nóng lạnh, lý trí của ta không đủ để hiểu những thứ nằm ngoài ‘tận cùng’ ấy, nhưng giờ đây… ta tin rằng mọi thứ đã thay đổi, ta có thể nhìn thấy chúng, dù chỉ là một chút.”"
+    },
+    "39": {
+      "issue": "Đại từ xưng hô nhảy từ 'Ngươi - ta' sang 'anh - ngươi', và lỗi chính tả 'cận cùng'.",
+      "suggestion": "“Ngươi đang đưa ra một quyết định rất mạo hiểm,” hắn đột ngột lên tiếng, “Ngươi suýt bị ‘tận cùng’ kia nuốt chửng, mà giờ lại muốn quay về.”"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '收起'",
+      "suggestion": "...Lenora từ từ thu lại nụ cười..."
+    }
+  }
+}

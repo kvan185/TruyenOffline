@@ -1,0 +1,61 @@
+{
+  "id": 8,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi Hán Việt: 'Hạ Long La Hán Kim Thân' sai nghĩa và sai chữ Hán so với bản gốc '降龙罗汉金身' (Giáng Long La Hán Kim Thân).",
+      "suggestion": "Giáng Long La Hán Kim Thân"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: 'tên 汉子 nhút nhát'",
+      "suggestion": "tên hán tử nhút nhát"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: 'tên 汉子 nhếch nhác'",
+      "suggestion": "tên hán tử nhếch nhác"
+    },
+    "19": {
+      "issue": "Dịch chưa mượt cấu trúc: 'sòng bài Thiên số một'",
+      "suggestion": "sòng bạc Thiên Tự Nhất Hào"
+    },
+    "50": {
+      "issue": "Dùng từ 'lập tự' và 'Trong trường' chưa mượt mà, đậm chất convert.",
+      "suggestion": "Trong các đại tông võ đạo thiên hạ, có hai phái lấy những chiêu thức khuyết thiếu của nó làm gốc rễ lập phái! Chỉ thẳng vào Như Lai Kim Thân đại biểu cho vô thượng đại đạo!"
+    },
+    "52": {
+      "issue": "Dịch tên chiêu thức '截天七剑' thành 'Cắt Thiên Thất Kiếm' nghe thô và cứng.",
+      "suggestion": "Tiếp đó, Giang Chỉ Vi với giọng nói ẩn chứa sự kích động đọc lên dòng thứ hai: “Tiệt Thiên Thất Kiếm, thiếu thức thứ ba, thứ sáu, giá đổi: bảy mươi lăm vạn Thiện Công.”"
+    },
+    "53": {
+      "issue": "Tiếp tục lỗi dịch nghĩa tên thức kiếm '截天七剑'.",
+      "suggestion": "Trương Viễn Sơn vô thức nắm chặt hai tay, hai môn căn bản thần công của Chân Võ Phái đều được diễn hóa từ thức thứ bảy của Tiệt Thiên Thất Kiếm là “Đạo diệt đạo sinh”."
+    },
+    "56": {
+      "issue": "Dịch 'Cắt Thiên Thất Kiếm'.",
+      "suggestion": "“Chỉ thiếu thức thứ ba, thứ sáu……” Giang Chỉ Vi mấp máy đôi môi, gương mặt minh diễm tuyệt luân tỏa ra ánh sáng chói lọi, dường như việc theo đuổi Tiệt Thiên Thất Kiếm chính là giấc mơ lớn nhất của nàng."
+    },
+    "57": {
+      "issue": "Dịch 'Cắt Thiên Thất Kiếm' và cấu trúc câu Hán Việt hơi gượng.",
+      "suggestion": "Khai phái tổ sư của Tẩy Kiếm Các cũng là nhờ kỳ ngộ mới có được thức thứ nhất của Tiệt Thiên Thất Kiếm là “Trảm Đạo Kiến Ngã”, từ đó sáng tạo ra Thái Thượng Kiếm Kinh - môn kiếm đạo tuyệt học chỉ thẳng đến cảnh giới pháp thân đạo thể, có thể ngưng tụ “Thái Thượng Đạo Thể”. Trước khi tọa hóa, vì không thể một lần chiêm ngưỡng sáu thức còn lại của Tiệt Thiên Thất Kiếm, ông đã liên tục nói ba tiếng “vô cùng tiếc nuối”."
+    },
+    "64": {
+      "issue": "Thiên Đế Ngọc Tắc thiếu tập trung là dịch sai từ '中册' (trung sách/quyển giữa).; Cụm 'tất cả đều được ghi chép đầy đủ bản gốc!' chưa chuẩn nghĩa của '全本' (toàn bản/bản đầy đủ).",
+      "suggestion": "...thì tất cả đều là bản đầy đủ!"
+    },
+    "65": {
+      "issue": "Dịch '全本' thành 'bản gốc' chưa chính xác, nên dùng toàn bản hoặc bản đầy đủ.",
+      "suggestion": "“Hóa ra là bản đầy đủ...”"
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "69": {
+      "issue": "Thiếu sót nghiêm trọng về số liệu: '易筋经的十五万' (mười lăm vạn của Dịch Cân Kinh) bị dịch thành 'một trăm năm mươi vạn'.",
+      "suggestion": "...giá đổi thấp nhất cũng là mười lăm vạn của Dịch Cân Kinh..."
+    }
+  }
+}

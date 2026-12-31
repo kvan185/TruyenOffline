@@ -1,0 +1,73 @@
+{
+  "id": 140,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "7": {
+      "issue": "Xưng hô 'sư huynh Hồng Năng' lậm cấu trúc Hán (Hồng Năng sư huynh)",
+      "suggestion": "Hồng Năng sư huynh"
+    },
+    "8": {
+      "issue": "Xưng hô 'sư huynh Hồng Năng' lậm cấu trúc Hán (Hồng Năng sư huynh)",
+      "suggestion": "Hồng Năng sư huynh"
+    },
+    "16": {
+      "issue": "Lỗi chính tả '兴垩奋'",
+      "suggestion": "hứng phấn"
+    },
+    "17": {
+      "issue": "Lỗi chính tả '少垩妇'",
+      "suggestion": "thiếu phụ"
+    },
+    "18": {
+      "issue": "Lỗi chính tả '少垩妇'",
+      "suggestion": "thiếu phụ"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'không lễ không nghe' không chuẩn ngữ pháp Hán Việt và Nho giáo",
+      "suggestion": "phi lễ vật thị, phi lễ vật thính"
+    },
+    "25": {
+      "issue": "Cụm từ 'cho người ta cảm giác đại trí như ngu' bị dịch cứng cấu trúc Trung Quốc ('给人垩大智如愚的感觉' có lỗi gõ phím chữ垩), và đoạn đầu 'mở to đôi mắt, thành thật và tò mò' chưa mượt.",
+      "suggestion": "trông có vẻ ngơ ngác nhưng lại mang vẻ đại trí nhược ngu. Còn Cố Trường Thanh..."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '冲动' chưa dịch.",
+      "suggestion": "khiến người ta nảy sinh sự xúc động điên cuồng muốn xé tan y phục"
+    },
+    "31": {
+      "issue": "Từ 'Ồ ọ' mô phỏng tiếng nuốt nước bọt nghe không tự nhiên bằng 'Ực'.",
+      "suggestion": "Ực, Mạnh Kỳ nuốt một ngụm nước bọt..."
+    },
+    "35": {
+      "issue": "Câu 'chủ心中有怨' dịch thành 'chủ nhân trong lòng có oán' bị tối nghĩa và sai ngữ pháp tiếng Việt.",
+      "suggestion": "“A Di Đà Phật, chúng sinh trong lòng có oán, khó được bình yên.”"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Dịch cụm '竹杖芒鞋轻胜马' thành 'trúc trượng mang hài nhẹ hơn cả ngựa' làm mất đi chất thơ và ý nghĩa văn hóa từ bài thơ của Tô Thức.",
+      "suggestion": "“A Di Đà Phật, thí chủ vì sao phải chấp niệm vào nhân quả đã qua?” Hồng Năng thở dài, cất bước đi về phía trước, dáng vẻ tựa như gậy trúc giày cỏ nhẹ nhàng hơn ngựa phi."
+    },
+    "47": {
+      "issue": "Nhầm lẫn tên riêng '则罗' (Tắc La) thành 'thì La'.; Từ 'Dạ' được thêm vào một cách vô cớ ở đầu câu thoại.",
+      "suggestion": "Một văn sĩ chừng ba mươi tuổi, tay phe phẩy quạt gấp, dáng vẻ như sĩ tử Trung Nguyên, cười ha hả: “Đại đương gia U Hoàn, ngươi là sư điểu của Tắc La lão đại..."
+    },
+    "52": {
+      "issue": "Tiếp tục nhầm lẫn tên riêng '则罗' (Tắc La) thành 'thì La'.",
+      "suggestion": "“Không có vấn đề, Khang Chi ngươi là quân sư số một của Tắc La sư thúc, mọi việc đều nhờ ngươi.”"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Dùng từ 'Gobi' giữ nguyên tiếng Anh trong văn phong tiên hiệp",
+      "suggestion": "戈壁 dịch là Gô-bi hoặc đại mạc/sa mạc"
+    }
+  }
+}

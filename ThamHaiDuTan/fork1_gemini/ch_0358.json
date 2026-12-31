@@ -1,0 +1,49 @@
+{
+  "id": 358,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ 'lão quỷ già' bị thừa chữ và lặp nghĩa (lão đã là già).",
+      "suggestion": "Lão quỷ"
+    },
+    "5": {
+      "issue": "Dịch thô cấu trúc Hán '被搞出了一个复制品' (bị làm ra một bản sao).",
+      "suggestion": "lại xuất hiện một bản sao của người đó"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '蠕动' chưa dịch.",
+      "suggestion": "trườn bò"
+    },
+    "21": {
+      "issue": "Dùng từ 'kèm theo đó là' có vẻ hơi văn phong báo chí, không hợp với văn học.",
+      "suggestion": "cùng với sự góp mặt của ông lão Morris"
+    },
+    "24": {
+      "issue": "Thiếu nghĩa chữ 猎物 (con mồi), câu dịch 'như thú săn ngửi thấy con mồi' bị thiếu mất từ 'săn'.",
+      "suggestion": "như loài thú săn mồi ngửi thấy con mồi"
+    },
+    "25": {
+      "issue": "Lỗi diễn đạt 'ra một lớp của khói/mồ hôi', tiếng Việt thường dùng 'toát mồ hôi lạnh'.",
+      "suggestion": "đã toát mồ hôi lạnh"
+    },
+    "39": {
+      "issue": "Dùng 'hàng giả' cho 赝品 không hay bằng 'bản sao' đã dùng ở câu 24.",
+      "suggestion": "‘bản sao’"
+    },
+    "40": {
+      "issue": "Cụm 'đổ nát sụp đổ' bị lặp nghĩa (đổ nát và sụp đổ gần như đồng nghĩa).",
+      "suggestion": "đống đổ nát"
+    },
+    "42": {
+      "issue": "Dùng từ 'qua loa' cho 随口 (nói tùy tiện, tiện miệng) chưa thật chính xác trong ngữ cảnh này.",
+      "suggestion": "Duncan tiện miệng nói"
+    },
+    "49": {
+      "issue": "Cụm 'Biển Vô Tận mênh mông vô tận' bị lặp từ (mênh mông - vô tận).",
+      "suggestion": "Trên Biển Vô Tận mênh mông"
+    }
+  }
+}

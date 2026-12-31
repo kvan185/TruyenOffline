@@ -1,0 +1,37 @@
+{
+  "id": 232,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lậm cấu trúc Hán '但既然它已经发生了，那只能暂且承认这个事实'",
+      "suggestion": "Nhưng đã vậy rồi, thì đành phải tạm thừa nhận sự thật này thôi"
+    },
+    "15": {
+      "issue": "Lỗi dùng dấu ngoặc kép toàn giác Trung Quốc (“ ”)",
+      "suggestion": "Đổi thành dấu ngoặc kép chuẩn tiếng Việt"
+    },
+    "22": {
+      "issue": "Câu dịch tiếng Việt dài và lậm cấu trúc Trung Quốc (trăn trở ngày đêm, không ngủ ngon, không ăn ngon)",
+      "suggestion": "“Tôi biết điều này nghe có vẻ hơi sáo rỗng, giống như những lời điên rồ của các nhà tiên tri tận thế xuất hiện mỗi năm, nhưng đây thực sự là điều mà nhà thám hiểm vĩ đại nhất thế giới cách đây một trăm năm đã trăn trở mất ăn mất ngủ ngày đêm.”"
+    },
+    "29": {
+      "issue": "Lỗi chính tả/dịch sai: 'Vé Vĩnh Hằng' (lọt từ lạ không khớp bản gốc '永恒帷幕' - Màn Trướng Vĩnh Cửu hoặc Màn Vĩnh Hằng)",
+      "suggestion": "“Không, hắn muốn đi tìm dị thường 000 — hắn tin rằng dị thường 000 có thể chấm dứt sự méo mó của thế giới, khóa chặt bộ đếm ngược đó, vì vậy hắn đã xuyên qua ‘Màn Vĩnh Hằng’ ở tận cùng thế giới.”"
+    },
+    "34": {
+      "issue": "Dùng từ chưa tự nhiên: 'dừng lại bộ đếm ngược'",
+      "suggestion": "“Vậy, để tìm cách chặn đứng ‘đếm ngược’ này, hắn đã rơi vào Á Không Gian?”"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (凑)",
+      "suggestion": "Cả Valentine lẫn Fanna đều tò mò xích lại gần."
+    },
+    "46": {
+      "issue": "Dịch sót tiếng Anh",
+      "suggestion": "“Đại khái là hình thù như vậy — một người trong số đó mang một chiếc bùa hộ mệnh kiểu này. Chiếc bùa ấy có vẻ rất quan trọng, hắn không cho phép tôi chạm vào, chỉ nói rằng đó là sự chỉ dẫn và bảo hộ trên con đường cầu đạo của họ.”"
+    }
+  }
+}

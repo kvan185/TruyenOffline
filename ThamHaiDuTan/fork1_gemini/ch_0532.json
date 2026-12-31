@@ -1,0 +1,29 @@
+{
+  "id": 532,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "16": {
+      "issue": "Lỗi hiển thị dấu sao ** trong bản dịch",
+      "suggestion": "Thay thế ** bằng 'đầu giường' cho đúng nghĩa và mượt mà."
+    },
+    "19": {
+      "issue": "Lỗi hiển thị dấu sao ** trong bản dịch",
+      "suggestion": "Thay thế 病** bằng 'trên giường bệnh' hoặc 'trên giường'."
+    },
+    "24": {
+      "issue": "Dùng từ 'cô' xưng hô chưa chuẩn với bối cảnh thiếu nữ elf (芙洛蒂) nói chuyện với người lớn tuổi hơn (海蒂 là bác sĩ). Ở câu 31 Flotty gọi 海蒂 là '医生姐姐' (chị bác sĩ), nên ở câu 24 dịch 'cô' nghe chưa khớp vai vế, và đoạn sau lạm dụng 'cô'.",
+      "suggestion": "Trong đầu Heidi lập tức nảy sinh một suy đoán. Cô cảm ơn bà lão vì quả táo, rồi ngồi xuống chiếc ghế cạnh giường bệnh, nhìn chằm chằm vào cô gái tinh linh tên Flotty với vẻ nghiêm túc: “Em tên là Flotty đúng không? Em còn nhớ mình đã rơi vào giấc ngủ như thế nào không?”"
+    },
+    "34": {
+      "issue": "Câu tiếng Việt 'Người nào mà còn tỉnh táo thì lại dám nhìn lung tung khi mặt trời tắt?' chưa thuận tai và lủng củng ở vế 'thì lại dám'.",
+      "suggestion": "“Đương nhiên rồi, ai dám chứ,” Flotty thè lưỡi, “Kẻ thần trí bình thường nào lại dám nhìn lung tung lúc mặt trời tắt chứ?”"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

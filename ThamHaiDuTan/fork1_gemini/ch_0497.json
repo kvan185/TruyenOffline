@@ -1,0 +1,21 @@
+{
+  "id": 497,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung ‘Anh’ thay vì ‘anh’",
+      "suggestion": "Anh tổng thấy câu này..."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Dùng từ 'quật ngã' cho 冲击 (xung kích/tác động/ảnh hưởng lớn đến) là quá mạnh và lệch nghĩa gốc.",
+      "suggestion": "Một cơn bão đủ sức tác động đến toàn thế giới đang dần thành hình..."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 213,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Dịch nhầm '方舟' (Phương Chu/Con tàu) thành 'Phương Nam'.",
+      "suggestion": "Chương 213: Con Thuyền Ước Hẹn"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '大火' chưa dịch.",
+      "suggestion": "đột nhiên nhận ra rằng trận đại hỏa do những Kẻ Truyền Đạo Tận Thế..."
+    },
+    "28": {
+      "issue": "Từ 'khiếm nhã' (亵渎) chưa chính xác trong ngữ cảnh tôn giáo/huyền bí, nên dịch là 'báng bổ' hoặc 'mạo phạm'.",
+      "suggestion": "tuy nhiên vầng thái dương báng bổ đó..."
+    },
+    "34": {
+      "issue": "Từ 'khiếm nhã' (亵渎) chưa chính xác trong ngữ cảnh này, nên dịch là 'báng bổ'.",
+      "suggestion": "...từ trong lòng Mặt Trời Đen đầy báng bổ và kinh hoàng..."
+    },
+    "42": {
+      "issue": "CN dùng '跳劈' (nhảy chém/nhảy bổ chém), VI dịch thành 'tung một cú đấm' là sai nghĩa.",
+      "suggestion": "nhảy bổ xuống chém"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch '跳劈' thành 'cú đấm nhảy' (2 chỗ trong câu).; Cụm 'dường như hơi bất an' sai chủ ngữ, CN là ngọn lửa (xem lại '似乎略有点躁动不安的弧形火焰').",
+      "suggestion": "vỗ về dải lửa hình cung đang có chút xao động bất an bên cạnh"
+    }
+  }
+}

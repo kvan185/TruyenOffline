@@ -1,0 +1,45 @@
+{
+  "id": 189,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Dịch sai từ '捡来的' (nhặt được) thành 'chặt chém' gây sai lệch nghĩa hoàn toàn.",
+      "suggestion": "và cái 'tính người' ấy còn là thứ 'nhặt được' —"
+    },
+    "24": {
+      "issue": "Dịch nhầm từ '断头台' (Đầu Đài/máy chém) thành 'Đầu Dê', trong khi từ điển đã khóa '山羊头' là Đầu Dê, còn '断头台' là máy chém hoặc năng lực trảm thủ.",
+      "suggestion": "Xem cái khả năng ‘máy chém’ không kiểm soát được của ngươi còn ở đó không"
+    },
+    "25": {
+      "issue": "Dịch '理直气壮' thành 'đầy chính nghĩa' là sai sắc thái (thái độ đường hoàng, tự tin, lý lẽ vững vàng dù có khi vô lý). Đồng thời xưng hô giữa Duncan và Alice trong bản dịch là 'Thuyền trưởng / con', nhưng câu này Alice lại tự xưng 'tôi' ở câu 26, cần thống nhất.",
+      "suggestion": "Alice gật đầu đầy tự tin"
+    },
+    "31": {
+      "issue": "Đại từ xưng hô 'Mày' lệch tông với các chương trước và tổng thể quan hệ giữa Duncan - Alice.",
+      "suggestion": "……Em rốt cuộc là phe nào?"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '终于' trong đoạn hội thoại.",
+      "suggestion": "một trong số những Kẻ Truyền Đạo Tận Thế cũng lên tiếng."
+    },
+    "37": {
+      "issue": "Dịch '断头台' thành 'cái búa xử tử' không chính xác với nghĩa máy chém/trảm thủ.",
+      "suggestion": "Nghĩa là chu kỳ kiểm định và kích hoạt của máy chém đã qua ít nhất một vòng rồi"
+    },
+    "39": {
+      "issue": "Dịch '断头台' thành 'búa xử tử'.",
+      "suggestion": "Hiện tại có thể xác định là năng lực máy chém của cô chưa được kích hoạt"
+    },
+    "44": {
+      "issue": "Đại từ 'Các người' (你们) chưa chuẩn văn cảnh vì Alice chỉ có một mình (hoặc kèm Đầu Dê, nhưng đang đối thoại trực tiếp với Alice).",
+      "suggestion": "Cô cứ trôi dạt trên biển một thời gian — Tôi sẽ cho con tàu lớn chờ đợi ở gần đó, sẽ không bỏ rơi cô đâu."
+    },
+    "46": {
+      "issue": "Từ 'đáng thương' cho chữ 丢人人偶 (búp bê mất mặt/vô dụng) chưa sát nghĩa lắm.",
+      "suggestion": "Duncan không đợi con búp bê mất mặt kia nói hết đã ngắt lời"
+    }
+  }
+}

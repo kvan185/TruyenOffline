@@ -1,0 +1,21 @@
+{
+  "id": 420,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "16": {
+      "issue": "守门人 dịch là 'Người Giữ Cổng' không đồng nhất với 守卫者 dịch là 'Người Thủ Vệ' trước đó, hoặc cần thống nhất danh xưng tùy theo thiết lập (nếu 守门人 là một danh hiệu khác). Tuy nhiên trong ngữ cảnh này 守门人 và 守卫者 có thể đang chỉ cùng một vai trò, hoặc cần xem xét lại 'Người Giữ Cổng' vs 'Người Thủ Vệ'.",
+      "suggestion": "Người Thủ Vệ"
+    },
+    "47": {
+      "issue": "Cụm từ 'hướng phát thanh' là sai nghĩa với '声音传来的方向' (hướng phát ra âm thanh).",
+      "suggestion": "hướng phát ra âm thanh"
+    },
+    "54": {
+      "issue": "Dịch thiếu chữ '金' trong '沸金矿井' (mỏ quặng Vàng Sôi).",
+      "suggestion": "mỏ quặng Vàng Sôi"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 548,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '怠慢' trong câu dịch",
+      "suggestion": "không rõ là do “đã đắc tội/lơ là thuộc hạ của Thuyền trưởng Duncan” hay đơn giản là..."
+    },
+    "31": {
+      "issue": "Dùng từ 'nam tỳ' không chính xác trong tiếng Việt cho nam giới phục vụ, và đoạn trước ghi là '侍者衣服的男仆' (nam bộc).",
+      "suggestion": "Đổi 'nam tỳ' thành 'nam bộc' hoặc 'giai bộc'."
+    },
+    "36": {
+      "issue": "Lỗi ngữ pháp 'chẳng phải là phép lịch sự chu toàn' trong ngữ cảnh này, câu gốc là '可不是周全的礼仪' (không phải là phép lịch sự chu toàn).",
+      "suggestion": "Đổi thành 'đâu phải là phép lịch sự chu toàn' hoặc 'đó không phải là phép lịch sự chu toàn'."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '艾尔' trong tên riêng 'Talan艾尔'",
+      "suggestion": "Talan"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '总觉得'",
+      "suggestion": "nhưng không hiểu vì sao, ông luôn cảm thấy"
+    }
+  }
+}

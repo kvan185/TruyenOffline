@@ -1,0 +1,97 @@
+{
+  "id": 178,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 6,
+  "flagged_count": 22,
+  "flagged": {
+    "2": {
+      "issue": "Thành cung dịch là 'thành cung' nghe ngược, đúng ra phải là 'hoàng cung' hoặc 'cung thành'.",
+      "suggestion": "hoàng cung"
+    },
+    "5": {
+      "issue": "Bản dịch tự thêm cụm 'liên quan đến quốc gia đại sự, tại hạ muốn...' làm lệch văn phong gốc và đổi ngôi xưng (gốc không có 'tại hạ').",
+      "suggestion": "Chuyện đàm phán hòa bình có trá khí trọng đại, ta muốn..."
+    },
+    "7": {
+      "issue": "Tên 'Vương Đức Lượng' không khớp với Hán tự '王德让' (Vương Đức Nhượng).; Dùng từ 'lão tử' và 'tướng bại trận' trong văn cổ trang kiếm hiệp bị lệch phong cách, thô tục không hợp cảnh giới.",
+      "suggestion": "bổn vương/ta hảo tâm hảo ý lôi kéo ngươi..."
+    },
+    "8": {
+      "issue": "Từ 'Tà La' không đúng với Hán tự '西虏' (Tây Lỗ - chỉ tộc người Hồ phương Tây).",
+      "suggestion": "Tây Lỗ"
+    },
+    "9": {
+      "issue": "Cụm 'lệnh vô biểu tình' (脸无表情) dịch thành 'vô cảm' nghe hiện đại.",
+      "suggestion": "vẻ mặt vô cảm / mặt không biểu tình"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '一斑' chưa được dịch ở cuối câu.",
+      "suggestion": "thấy được toàn cảnh qua một đốm nhỏ."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '玉树临风' chưa dịch.",
+      "suggestion": "phong độ ngời ngời"
+    },
+    "20": {
+      "issue": "Dịch sai cụm từ '称孤道寡' (xưng cô đạo quả / xưng vương xưng bá). Chữ 'huệ' không phải Hán Việt của '寡'.",
+      "suggestion": "Tuy nhiên, hắn không xưng cô đạo quả, ngược lại tỏ ra bình dị gần gũi, khiến người ta phải tâm phục khẩu phục."
+    },
+    "21": {
+      "issue": "Dịch '小孟' thành 'Mạnh tiểu tử' nghe giống tiểu thuyết võ hiệp bình dân, không hợp sắc thái bản gốc.",
+      "suggestion": "Thất hoàng tử cười hề hề: “Quả không hổ danh ‘Kinh Thần Kiếm’ tiểu Mạnh, kiếm pháp chỉ công không thủ, lời lẽ cũng vậy, khiến ta khó bề chống đỡ.”"
+    },
+    "32": {
+      "issue": "Lỗi dịch nghĩa thành ngữ '攘外必先安内' (nhượng ngoại tất tiên an nội / lo việc ngoài trước hết phải ổn định việc trong). '攘' bị dịch nhầm thành 'xông'.",
+      "suggestion": "“Lo việc ngoài trước hết phải ổn định việc trong, họ tự nhiên không muốn chiến tranh với Tây lỗ ngay lúc này, chắc chắn muốn đàm phán.”"
+    },
+    "33": {
+      "issue": "Lỗi dịch nghĩa '攘外' tương tự câu 32, và '发难' dịch thành 'phát nan' là lạm dụng từ Hán Việt khó hiểu.",
+      "suggestion": "“Lo việc ngoài cũng có thể ổn định việc trong, chiếm đại thế, mượn thế gây khó dễ.” Mạnh Kỳ đáp một câu không rõ ý."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '恨不得' chưa được dịch ở vế '恨不得连根拔起'.",
+      "suggestion": "Thất hoàng tử lắc đầu: “Người trị vì thiên hạ là bách quan, bách quan đều xuất thân từ Nho gia, coi ma môn là tà ma ngoại đạo, hận không thể nhổ tận gốc. Ta nếu tìm kiếm sự hỗ trợ từ ma môn, lập tức sẽ đứt hy vọng, không còn khả năng đăng cơ.”"
+    },
+    "37": {
+      "issue": "Dịch '种田' (trồng trọt/làm ruộng - tiếng lóng mạng chỉ việc phát triển cơ sở ngầm, tích lũy lực lượng) thành 'trồng trọt' là hiểu sai ngữ cảnh.",
+      "suggestion": "Trước tiên phát triển lực lượng, sau đó bồi dưỡng một hệ thống văn quan của riêng mình, thay thế Nho gia hiện tại... Mạnh Kỳ suy nghĩ lan man, thầm chê bai."
+    },
+    "47": {
+      "issue": "Cụm 'treo lủng lẳng' làm giảm đi vẻ trang nghiêm, uy nghi của thư phòng vương phủ.",
+      "suggestion": "treo đầy"
+    },
+    "48": {
+      "issue": "Từ '坚不可催' dịch thành 'cứng cáp không gì phá nổi' chưa chuẩn xác văn phong võ hiệp, nên dùng 'kiên cố không gì phá nổi' hoặc 'kiên bất khả tồi'.",
+      "suggestion": "kiên cố không gì phá nổi"
+    },
+    "49": {
+      "issue": "Tên nhân vật/dị hiệu '癫狂醉剑' dịch là 'Điên Cuồng Chưy Kiếm' bị sai chính tả chữ 'chưy', đúng ra phải là 'Điên Cuồng Túy Kiếm'.",
+      "suggestion": "Điên Cuồng Túy Kiếm"
+    },
+    "50": {
+      "issue": "Câu dịch bị thiếu từ ở vế 'chia sẻ sở thích của mình', và cụm 'hứng khởi cao trào' nghe hiện đại.",
+      "suggestion": "nóng lòng chia sẻ sở thích của mình với Mạnh Kỳ, vô cùng hào hứng."
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung '恨不得' chưa được dịch ở giữa câu.",
+      "suggestion": "đôi mắt sáng rực, hận không thể thu hết về mình, đây là bao nhiêu Thiện Công chứ!"
+    },
+    "52": {
+      "issue": "Từ '忘剑前' dịch thành 'trước khi quên kiếm' là sai nghĩa kiếm đạo (quên đi chiêu thức/quên kiếm).",
+      "suggestion": "trước khi đạt cảnh giới quên kiếm"
+    },
+    "54": {
+      "issue": "Cụm 'sinh lòng ác' chưa sát nghĩa với '恶趣味' (sở thích hơi quái đản, thích trêu chọc ác ý).",
+      "suggestion": "chợt nổi máu恶趣味 / chợt nảy sinh ác thú"
+    },
+    "67": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "78": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

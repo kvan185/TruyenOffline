@@ -1,0 +1,41 @@
+{
+  "id": 419,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ 'ngày càng' không tự nhiên bằng 'càng lúc càng' trong văn phong kể chuyện này.",
+      "suggestion": "Ông bước càng lúc càng nhanh"
+    },
+    "13": {
+      "issue": "Còn sót dấu '**'; Có lỗi hiển thị ký tự mã hóa (dấu hoa thị bị lỗi **).",
+      "suggestion": "trong làn sương mờ ảo đó"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'hắn' không đồng nhất với các câu trước.",
+      "suggestion": "trong ký ức rối bời, hỗn độn của ông. Ông không chút do dự bước tới"
+    },
+    "41": {
+      "issue": "Dịch '正品' thành 'hàng chính phẩm' nghe hơi hướng thương mại, không phù hợp với ngữ cảnh nhận diện thực thể siêu nhiên/bản sao.",
+      "suggestion": "Đây là 'hàng thật'."
+    },
+    "43": {
+      "issue": "Cụm 'dưới mỏ dưới tác dụng' bị lặp từ và lủng củng.",
+      "suggestion": "trước mắt đội quân giáo hội đang khám phá dưới mỏ dưới tác dụng của sương mù dày đặc -> trước mắt đội quân giáo hội đang thám hiểm mỏ dưới ảnh hưởng của lớp sương mù dày đặc"
+    },
+    "51": {
+      "issue": "Đại từ nhảy ngôi: Ở các câu 42, 43, 47 dịch Agatha là 'nàng', đến câu 51 lại chuyển thành 'bà'.",
+      "suggestion": "đang dâng lên trong lòng bà -> đang dâng lên trong lòng nàng"
+    },
+    "53": {
+      "issue": "Đại từ nhảy ngôi: Chuyển từ 'nàng' (câu 51) sang 'cô'.",
+      "suggestion": "trong lòng cô -> trong lòng nàng"
+    }
+  }
+}

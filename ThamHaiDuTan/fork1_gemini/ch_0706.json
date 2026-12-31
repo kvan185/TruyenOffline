@@ -1,0 +1,33 @@
+{
+  "id": 706,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 40,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "7": {
+      "issue": "Lỗi dùng từ: 'thối rữa' không phù hợp với ngữ cảnh thiết bị máy móc bị tàn phá/hư hỏng.",
+      "suggestion": "ăn mòn"
+    },
+    "25": {
+      "issue": "Dùng từ 'chất liệu' chưa chuẩn ngữ cảnh mô tả vật lý của sương mù.",
+      "suggestion": "độ chất"
+    },
+    "26": {
+      "issue": "Lỗi lặp cụm từ và dịch lủng củng 'trong những vị khách không mời mà đến'.",
+      "suggestion": "như thể đang thận trọng quan sát những vị khách không mời mà đến vừa đột nhập vào vùng biển này."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '就好像'.",
+      "suggestion": "Xóa cụm '就好像'."
+    },
+    "33": {
+      "issue": "Dịch 'Màn Che' không đồng nhất với các câu khác dùng 'Màn Trướng'.",
+      "suggestion": "Màn Trướng"
+    }
+  }
+}

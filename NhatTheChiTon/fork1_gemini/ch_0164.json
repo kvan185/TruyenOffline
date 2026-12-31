@@ -1,0 +1,69 @@
+{
+  "id": 164,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Bỏ sót chữ Hán '姚' chưa dịch thành 'Diêu'.",
+      "suggestion": "Luôn tưởng rằng đệ tử Diêu sư đệ là kẻ chuyên tâm tu luyện võ đạo..."
+    },
+    "8": {
+      "issue": "Dịch nhầm Phong Thần Tước/Cước thành Phong Thần Chưởng.",
+      "suggestion": "nhưng dù Phong Thần Cước đã phát huy toàn lực"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '干练' chưa được dịch.",
+      "suggestion": "Trương Viễn Sơn vốn luôn trầm ổn, làm việc tháo vát/nhanh nhẹn"
+    },
+    "13": {
+      "issue": "Từ '啧啧' (tắc tắc - tặc lưỡi) lại dịch thành 'huýt sáo'.",
+      "suggestion": "Mạnh Kỳ tặc lưỡi hai tiếng"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Dính lỗi gõ phím '魁 vĩ'",
+      "suggestion": "vạm vỡ"
+    },
+    "21": {
+      "issue": "Dính lỗi gõ phím '中垩央'",
+      "suggestion": "trung tâm"
+    },
+    "33": {
+      "issue": "Dùng từ 'di truyền' không phù hợp cho truyền thừa công pháp võ hiệp",
+      "suggestion": "truyền thừa"
+    },
+    "38": {
+      "issue": "Dùng từ 'di truyền' không phù hợp cho võ công",
+      "suggestion": "truyền thừa"
+    },
+    "43": {
+      "issue": "Dùng từ Hán Việt lỏng lẻo ở cụm 'phi bảo binh bất năng trảm đoạn', 'tước thiết như nê', 'cứng công của kỳ Khai Khiếu'",
+      "suggestion": "“Tà Kiếp, lợi khí, giá trị sáu trăm bảy mươi thiện công, được đúc từ kim thạch Lôi Trì, thân đao cứng cáp, nếu không phải bảo binh thì không thể chém đứt, đao phong sắc bén, chém sắt như bùn, có thể tổn thương phần lớn ngoại gia ngạnh công thời kỳ Khai Khiếu, khi sử dụng sẽ bắn ra tia điện, thân mang tính chí chính chí dương chí cương của lôi đình, âm tà bị xua tan, nhục thân tê liệt.”"
+    },
+    "48": {
+      "issue": "Giữ nguyên thành ngữ tiếng Hán không dịch",
+      "suggestion": "“Đao tốt!” Mạnh Kỳ tâm tình sảng khoái, mài sắc dụng cụ trước khi làm việc mới tốt, có “Tà Kiếp” trong tay, thực lực của hắn ít nhất tăng thêm ba phần."
+    },
+    "49": {
+      "issue": "Thiếu dấu phẩy và cụm 'đổi phổ' (兑换谱) dịch chưa mượt",
+      "suggestion": "Trường đao còn trong vỏ, Mạnh Kỳ tiếp tục lật xem danh mục đổi chác, chẳng hề suy nghĩ đắn đo vì sớm đã nhắm trước những phương diện cần nâng cao."
+    },
+    "50": {
+      "issue": "Cấu trúc Hán Việt lủng củng, 'gặp cường địch bất túc', 'truyền nhập'",
+      "suggestion": "Đối với hắn, một thức ngoại cảnh cấp kiếm chiêu quả thực có thể bù đắp điểm yếu kiếm pháp trước cường địch, dù không cần liều mạng thì vẫn phải dùng đao; nhưng ngoại cảnh cấp kiếm chiêu nếu không trực tiếp chọn chân ý truyền thừa hoặc quán đỉnh, thì không thể như hai thức đầu của A Nan Phá Giới Đao Pháp, trực tiếp ngộ ra đao ý và sơ bộ nắm giữ, mà chỉ có thể theo từng bước tập luyện, đẩy đến tiểu thành, tuần tự tiến bước lĩnh hội ý cảnh, lại thêm việc thiếu nó thì hắn vẫn còn bài tẩy và chiêu thức bảo mệnh, nên không phải thứ cấp thiết lúc này."
+    },
+    "51": {
+      "issue": "Dùng từ 'truyền nhập' (灌输) không chuẩn, nên dịch là quán đỉnh hoặc rót thẳng ý chí",
+      "suggestion": "—— Chọn chân ý truyền thừa so với đổi bí tịch cũng chẳng đắt hơn bao nhiêu, nhưng có ngộ ra được gì hay không hoàn toàn tùy thuộc cá nhân, có lẽ đã tiêu tốn thiện công mà vẫn không thể liễu ngộ chân ý, hóa thành lãng phí vô ích; còn nếu quán đỉnh trực tiếp thì giá đắt gấp hai ba lần, thiện công còn lại của Mạnh Kỳ căn bản không đủ, lại thêm việc không do bản thân tự ngộ và tu luyện ra thì vốn chẳng đủ vững chắc, yên tâm."
+    },
+    "56": {
+      "issue": "Lỗi dịch nghĩa: '身份' (thân pháp) dịch nhầm thành 'thân phận'",
+      "suggestion": "Sau khi cất kỹ súc khí thiên của «Bát Cửu Huyền Công», hắn hơi cân nhắc, quyết định tạm thời không đổi Thần Hành Bách Biến, vì phong cách chiến đấu của mình đã định hình, thân pháp di chuyển lắt léo biến hóa chưa phải là thứ cấp thiết."
+    },
+    "59": {
+      "issue": "Dùng từ game 'kỹ năng khống chế' lọt vào văn tiên hiệp",
+      "suggestion": "“Hơn nữa, với phong cách chiến đấu của ta, rất cần một môn thủ đoạn khống chế đối phương……”"
+    }
+  }
+}

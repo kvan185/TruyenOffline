@@ -1,0 +1,49 @@
+{
+  "id": 588,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '毕竟我已经很久很久不曾见到过陌生人了'",
+      "suggestion": "Rốt cuộc đã quên dịch đoạn này sang tiếng Việt."
+    },
+    "29": {
+      "issue": "Nhảy tên nhân vật (Fanna thành Fannen)",
+      "suggestion": "Fanna"
+    },
+    "30": {
+      "issue": "Lỗi tên riêng thần minh và dịch sai tên giáo hội (Gomone, chính thần giáo hội)",
+      "suggestion": "Gomona, Giáo hội Biển Sâu"
+    },
+    "32": {
+      "issue": "Nhảy tên nhân vật và thiếu dấu ngoặc kép đóng câu",
+      "suggestion": "Fanna"
+    },
+    "33": {
+      "issue": "Nhảy tên nhân vật",
+      "suggestion": "Fanna"
+    },
+    "35": {
+      "issue": "Nhảy tên nhân vật",
+      "suggestion": "Fanna"
+    },
+    "36": {
+      "issue": "Nhảy tên nhân vật và thiếu dấu ngoặc kép đóng câu",
+      "suggestion": "Fanna"
+    },
+    "37": {
+      "issue": "Nhảy tên nhân vật",
+      "suggestion": "Fanna"
+    },
+    "39": {
+      "issue": "Nhảy tên nhân vật",
+      "suggestion": "Fanna"
+    },
+    "48": {
+      "issue": "Câu gốc '一时间没有开口' nghĩa là 'trong chốc lát không lên tiếng', dịch 'không nói nên lời' bị quá tải cảm xúc.",
+      "suggestion": "Fanna nhất thời không đáp, dường như đang chờ đợi điều gì đó."
+    }
+  }
+}

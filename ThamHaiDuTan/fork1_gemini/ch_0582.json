@@ -1,0 +1,29 @@
+{
+  "id": 582,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dịch '发条人偶' thành 'búp bê đồng hồ' là sai bản chất cơ khí (发条 = dây cót).",
+      "suggestion": "Búp bê cót / Búp bê dây cót"
+    },
+    "19": {
+      "issue": "Dùng tên tiếng Anh 'Rabbit' không đồng nhất với phong cách dịch tên riêng âm Hán Việt đã khóa.",
+      "suggestion": "Labi"
+    },
+    "25": {
+      "issue": "Lỗi chính tả 'Chào buổi ngày'.",
+      "suggestion": "Chào buổi ngày -> Chào ngày mới"
+    },
+    "46": {
+      "issue": "Cụm 'thuyền trưởng rất… có tính người…' dịch từ '船长他通人性' không tự nhiên trong ngữ cảnh tiếng Việt (通人性 thường chỉ động vật hoặc vật thể có linh tính).",
+      "suggestion": "Có thuyền trưởng đây mà, con tàu đó không xảy ra vấn đề gì đâu, ngài ấy rất hiểu lòng người..."
+    }
+  }
+}

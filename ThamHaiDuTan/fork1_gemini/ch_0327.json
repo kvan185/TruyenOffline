@@ -1,0 +1,37 @@
+{
+  "id": 327,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "15": {
+      "issue": "Dịch nhầm '提瑞安先生' (Ngài Tirian) thành 'Doanh nhân Tirian'",
+      "suggestion": "Ngài Tirian giúp chuẩn bị,"
+    },
+    "16": {
+      "issue": "Dịch sai từ '线人' (tình báo/người cung cấp tin tức/chỉ điểm) thành 'Đường dây'",
+      "suggestion": "“Người chỉ điểm, là các thành viên sống ở ngoại vi của Hạm đội Hải Vong,”"
+    },
+    "17": {
+      "issue": "Dịch từ '线人' thành 'đường dây' theo câu trước",
+      "suggestion": "“Ồ đúng, người chỉ điểm,”"
+    },
+    "21": {
+      "issue": "Lỗi lặp từ 'định định cư'.",
+      "suggestion": "“Che tạm là được, tôi đâu có định định cư ở Frost với bộ dạng này,” -> “Che tạm là được, tôi đâu có định định cư ở Frost với bộ dạng này,” (hoặc 'định cư')"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '英 khí'.",
+      "suggestion": "trông vẫn英 khí như thường -> trông vẫn ra dáng anh khí như thường"
+    },
+    "32": {
+      "issue": "Dùng từ 'khiêm tốn' không phù hợp với ngữ cảnh '低调' (kín đáo/tránh gây chú ý).",
+      "suggestion": "nhưng muốn khiêm tốn thì vẫn là điều bất khả -> nhưng muốn giữ kín đáo thì vẫn là điều khó khả thi"
+    },
+    "41": {
+      "issue": "Đại từ nhân xưng 'cô' không khớp với Duncan (nam, vai vế bề trên được gọi là 'ngài' ở các câu sau). CN dùng '您' (ngài).",
+      "suggestion": "Những viên chức an ninh và Người Thủ Vệ thiếu kinh nghiệm có lẽ sẽ chặn ngài lại tra hỏi ngay lập tức."
+    }
+  }
+}

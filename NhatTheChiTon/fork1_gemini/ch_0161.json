@@ -1,0 +1,69 @@
+{
+  "id": 161,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 2,
+  "flagged_count": 15,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Cụm 'hồng xuyến thêm hương' dịch sai từ '红袖添香' (hồng tụ thiêm hương: tay áo đỏ thêm hương, chỉ cảnh thê tử hoặc mỹ nhân châm đèn đọc sách/pha trà bên cạnh chồng).",
+      "suggestion": "hồng tụ thiêm hương"
+    },
+    "22": {
+      "issue": "Cụm 'phải làm hôn' không rõ nghĩa, thiếu chữ 'minh' từ chữ '冥婚' (minh hôn: đám cưới ma).",
+      "suggestion": "phải làm minh hôn rồi"
+    },
+    "23": {
+      "issue": "Từ '主持' trong ngữ cảnh tu sĩ phật giáo ở đây là 'trụ trì', không phải 'chủ trì'. Tương tự cho các câu sau.",
+      "suggestion": "trụ trì sư thái"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '十来位'.",
+      "suggestion": "mười mấy vị"
+    },
+    "26": {
+      "issue": "Dùng 'chủ trì' thay vì 'trụ trì'.",
+      "suggestion": "Trụ trì sư thái"
+    },
+    "28": {
+      "issue": "Dùng 'chủ trì' thay vì 'trụ trì'.",
+      "suggestion": "Trụ trì sư thái"
+    },
+    "30": {
+      "issue": "Dùng 'chủ trì' thay vì 'trụ trì'.",
+      "suggestion": "trụ trì sư thái"
+    },
+    "31": {
+      "issue": "Dùng 'chủ trì' thay vì 'trụ trì'.",
+      "suggestion": "Trụ trì sư thái"
+    },
+    "33": {
+      "issue": "Dùng 'chủ trì' thay vì 'trụ trì'.",
+      "suggestion": "Trụ trì sư thái"
+    },
+    "37": {
+      "issue": "Dùng 'chủ trì' thay vì 'trụ trì'.",
+      "suggestion": "Trụ trì sư thái"
+    },
+    "46": {
+      "issue": "Đại từ \"他\" bị dịch thành \"hắn\" trong khi câu trước Mạnh Kỳ đang nói chuyện trực tiếp với Phù Chân Chân, đổi thành \"nàng\" cho đúng ngữ cảnh.",
+      "suggestion": "Mạnh Kỳ nhìn nàng, mỉm cười:..."
+    },
+    "61": {
+      "issue": "Cụm 'tiểu Mạnh Kỳ quả thật là nhảy nhót hài hước' lậm QT, từ '跳脱' dịch là 'nhảy nhót' không hợp ngữ cảnh.",
+      "suggestion": "tiểu Mạnh Kỳ quả nhiên lanh lợi thú vị"
+    },
+    "63": {
+      "issue": "'Cảm ơn ngươi đã khai thông' lậm cấu trúc Hán ngữ (开解)",
+      "suggestion": "Cảm ơn ngươi đã khuyên bảo/an ủi"
+    },
+    "69": {
+      "issue": "'kiếm khách áo trắng bay bay' nghe cứng và lậm QT; 'bà cô tổ dân phố' là từ hiện đại, lệch phong cách võ hiệp tiên hiệp",
+      "suggestion": "bà cô tổ hòa giải / bà cô khu phố"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 822,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Lặp từ 'vỡ vụn' (quái dị, vỡ vụn mà không ai hay biết) trong khi bản gốc là 破碎 (phỡ tơi/vỡ nát).",
+      "suggestion": "Giống như mảnh vụn quái dị, tan vỡ mà không ai hay biết"
+    },
+    "21": {
+      "issue": "Lỗi nhảy đại từ nhân xưng: CN dùng '他的目光' (ánh mắt của ông/Duncan), nhưng VI lại dịch thành 'ánh mắt cậu' (Tirian), khiến người đọc hiểu lầm thành Tirian tự nhìn hướng mình đang nhìn.",
+      "suggestion": "Đổi 'ánh mắt cậu' thành 'ánh mắt ông'."
+    },
+    "22": {
+      "issue": "Xưng hô không nhất quán: Dòng [20] xưng 'Cha' - 'cơn', nhưng sang dòng [22] lại xưng 'Cha' - 'ta', lệch ngôi xưng giữa cha và con.",
+      "suggestion": "Đổi 'ta' thành 'con' cho khớp với vai vế."
+    },
+    "27": {
+      "issue": "Cụm 'các bang thành phố' nghe lủng củng, không tự nhiên trong tiếng Việt khi chỉ các thành phố-quốc gia hoặc đô thị lớn.",
+      "suggestion": "Đổi thành 'các thành bang'."
+    },
+    "38": {
+      "issue": "Dịch sai biệt danh: '钢铁中将' là 'Thiết Cương Trung Tướng' hoặc 'Trung tướng Sắt', nhưng VI lại dịch thành 'Thái tử thép' là sai nghĩa chức vụ quân sự.",
+      "suggestion": "Đổi 'Thái tử thép' thành 'Trung tướng Thép'."
+    },
+    "41": {
+      "issue": "Cụm từ 灵感的高低 dịch thành 'mức độ cảm hứng' là sai nghĩa gốc trong văn cảnh linh dị/huyền bí (灵感 ở đây chỉ độ nhạy cảm tâm linh/linh cảm).",
+      "suggestion": "Độ nhạy linh cảm"
+    },
+    "49": {
+      "issue": "Đại từ nhân xưng dịch không nhất quán: CN không dùng đại từ ngôi thứ nhất, VI dùng 'ta sẽ đến' là nhảy ngôi đột ngột so với ngữ cảnh tường thuật.",
+      "suggestion": "chỉ cần đi qua được nơi này, sẽ đến nơi có cánh 'Cổng Lớn'."
+    },
+    "54": {
+      "issue": "Cụm từ 向着一个共同的方向 dịch lợn cợn 'hướng về một phương cùng chung'.",
+      "suggestion": "cùng hướng về một mục tiêu"
+    }
+  }
+}

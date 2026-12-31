@@ -1,0 +1,33 @@
+{
+  "id": 228,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ nhảy ngôi trong câu nói của Tirian: xưng hô 'ngài' nhưng đoạn sau lại dịch 'ngài đã đích thân ra đón' đối với Fanna vốn là nữ và người dịch ở các câu khác dùng 'cô/nàng' (Fanna là nữ thẩm phán trẻ tuổi).",
+      "suggestion": "\"Xin chào — Thưa Thẩm phán các hạ,\"..."
+    },
+    "27": {
+      "issue": "Dùng từ 'Rốt cuộc' không phù hợp ngữ cảnh '毕竟一般情况下' (dù sao thì/xem như...)",
+      "suggestion": "Dù sao thì, trong trường hợp thông thường, chính quyền thành bang đều sẽ từ chối cho hải tặc cập bến, hoặc đơn giản là chuẩn bị sẵn một sợi thòng lọng cho chúng."
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'ngài' sang 'ngươi' (ngươi... khi ngươi vừa cập bến)",
+      "suggestion": "Và nói thật, ngay cả ở vùng biển phía Bắc, liệu có thành bang nào lại sẵn sàng treo một sợi dây thòng lọng quanh cổ ngài khi ngài vừa cập bến không?"
+    },
+    "33": {
+      "issue": "Dịch '淡淡说道' thành 'giọng nói nhạt nhẽo' nghe rất kỳ cục và mất tự nhiên trong văn phong tiếng Việt",
+      "suggestion": "Vị đại hải tặc hơi khựng lại, thản nhiên nói: “Ngoại trừ Frost, tôi có thể ung dung đặt chân lên bất kỳ thành bang nào ở phương Bắc.”"
+    },
+    "41": {
+      "issue": "Dịch sai từ '老大的动静' (động tĩnh của đại đại/lão đại) và 'Lâu rồi tôi thấy ngài có vẻ… căng thẳng' làm sai ý chữ '刚才我感觉您有点……绷着' (vừa rồi tôi cảm thấy ngài hơi... căng cứng).",
+      "suggestion": "“Thuyền trưởng,” một thuộc hạ để ý thấy động tĩnh của lão đại nhà mình, không kìm được tò mò nhìn sang, “Ngài không sao chứ? Vừa nãy tôi cảm thấy ngài hơi… căng cứng, lúc ngài giao thiệp với những thuyền trưởng hay quan chức thành bang lừng danh khác cũng chưa từng căng thẳng thế này.”"
+    },
+    "42": {
+      "issue": "Dịch sót tên riêng '死亡圣堂' thành tiếng Anh 'Death Sanctuary' (Thánh Đường Tử Vong).",
+      "suggestion": "“Không rõ tại sao, khi nói chuyện với vị thẩm phán trẻ tuổi đó, tôi luôn cảm thấy một thứ… áp lực khó tả,” trước mặt những thuộc hạ thân tín nhất, Tirian không giấu giếm cảm nhận vừa rồi của mình, “Cảm giác này hoàn toàn khác biệt so với những lần giao thiệp với quan chức các thành bang trước đây, thậm chí ngay cả khi lướt qua Thánh Đường Tử Vong đang tuần tra ngày trước, tôi cũng chưa từng cảm nhận được thứ áp lực kỳ quái này.”"
+    }
+  }
+}

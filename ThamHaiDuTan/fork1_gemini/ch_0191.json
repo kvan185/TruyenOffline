@@ -1,0 +1,33 @@
+{
+  "id": 191,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '蠕变' vào bản dịch.",
+      "suggestion": "So với đó, những tín đồ Mặt Trời, dù cũng tàn bạo và tăm tối, nhưng phần lớn chỉ là đám đông ô hợp, lại trở nên bình thường và gần gũi hơn nhiều — mặc dù họ cũng mang đặc tính quỷ dị là \"chịu ảnh hưởng của Nhật luân nhúc nhích (hoặc bò trườn) mà liên tục chuyển hóa từ người bình thường\", nhưng ít ra cũng chưa tà môn đến mức này."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (lậm convert): 毕竟自己跟那些亚空间信徒也是初次接触",
+      "suggestion": "\"Tôi ổn.\" Duncan thở nhẹ, thu lại những ý nghĩ lộn xộn, hắn cảm thấy bây giờ là quá sớm để suy đoán điên rồ, dẫu sao hắn mới chỉ tiếp xúc lần đầu với những tín đồ Á Không Gian đó, vội vàng đưa ra phỏng đoán phi lý nhất cũng chẳng ích gì."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Cụm từ 'Hồi sau' dịch từ '回头' bị cứng và không tự nhiên trong ngữ cảnh này, nên dùng 'Lát nữa' hoặc 'Sau đây'.",
+      "suggestion": "Lát nữa tôi sẽ dành thời gian bổ sung cho cô những kiến thức thông thường..."
+    },
+    "48": {
+      "issue": "Bản dịch 'bước về phía boong tàu' chưa chính xác với '走向船舱方向' (hướng về phía khoang cabin/gian phòng trên tàu).",
+      "suggestion": "Alice gật đầu, quay người bước về phía khoang tàu — với tâm trạng rất tốt, bước chân nhẹ nhàng mà đoan trang."
+    },
+    "53": {
+      "issue": "Lỗi lặp từ 'Gọi gọi của Cthulhu'.",
+      "suggestion": "① Kiểm tra lý trí. Thuật ngữ này bắt nguồn từ trò chơi trên bàn *Tiếng gọi của Cthulhu*, là phép kiểm tra tinh thần..."
+    }
+  }
+}

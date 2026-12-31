@@ -1,0 +1,65 @@
+{
+  "id": 79,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Từ 'đạo tiêu' là âm Hán Việt gượng ép của 导标 (đạo tiêu / dấu hiệu dẫn đường).",
+      "suggestion": "dấu hiệu"
+    },
+    "13": {
+      "issue": "Cụm 'đại phương' là từ Hán Việt chưa được Việt hóa hoàn toàn.; Lặp từ 'màu ngà' trong cùng một câu (ngựa quen đường cũ/dịch lặp).",
+      "suggestion": "chỉ là chiếc váy dài màu vàng nhạt đã được đổi thành màu ngà"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Còn sót một đoạn tiếng Trung chưa được dịch: '毕竟身处轮回任务里'.",
+      "suggestion": "rốt cuộc ở trong nhiệm vụ luân hồi,"
+    },
+    "19": {
+      "issue": "Cụm 'mũi cao thẳng' dịch chưa mượt cấu trúc 挺翘的鼻子 (cái mũi hếch lên thanh tú/đẹp đắn).",
+      "suggestion": "cái mũi xinh xắn"
+    },
+    "21": {
+      "issue": "Dịch thừa cụm 'vò đầu bứt tóc, giả vờ lau' làm lệch nghĩa so với gốc chỉ là 'lau mồ hôi không tồn tại'.",
+      "suggestion": "“Thì gọi là Chỉ Vi vậy.” Hắn lau những giọt mồ hôi lạnh không hề tồn tại."
+    },
+    "24": {
+      "issue": "Cụm 'tương đương ách oản' bị dịch thoát ý thành 'vô cùng tiếc nuối' chưa thật sát vị trí ngữ khí.",
+      "suggestion": "“Ta cũng định như vậy, nhưng bận quá không đi được.” Mạnh Kỳ ra chiều tiếc nuối nói, may mà cuối cùng cũng đổi được “Huyễn Hình Đại Pháp”, “Nhiều bí kíp như vậy, e rằng một người không thể thu thập hết được chứ?”"
+    },
+    "25": {
+      "issue": "Cụm '上不得台面' dịch là 'không đáng để mang ra khoe' chưa chuẩn nghĩa thông dụng của thành ngữ này (không lên được mặt bàn / không đáng lên bàn tiệc / không có tầm vóc lớn).",
+      "suggestion": "“Đúng vậy, ta đã nhờ rất nhiều người giúp, nhưng đều là những bí kíp tầm thường, không lên nổi mặt bàn.”"
+    },
+    "28": {
+      "issue": "Từ 'Tụ Khiếu' ở đây không chính xác với ngữ cảnh '祖窍' (Tổ Khiếu) trong võ hiệp.",
+      "suggestion": "“Nên là Hạ Đan Điền, Trung Đan Điền và Thượng Đan Điền, hai cái trước ta không rõ, nhưng cái sau là tu luyện mi tâm tổ khiếu, có thể mở ra tinh thần bí tạng..."
+    },
+    "29": {
+      "issue": "Dùng 'Tụ Khiếu' thay cho 'mi tâm tổ khiếu' là không đúng.",
+      "suggestion": "Giang Chỉ Vi lập tức bật cười: “Ta hiểu rồi. Sau khi chín khiếu thiên sinh khai mở, muốn cho thiên địa nội ngoại giao hội, phải thông qua Sinh Tử Huyền Quan, bước lên ‘Thiên Địa Chi Kiều’. Bước này chính là tu luyện mi tâm tổ khiếu, nếu có thành tựu..."
+    },
+    "33": {
+      "issue": "Câu '难怪不解' bị dịch thành 'lạ gì không hiểu' nghe chưa xuôi tai văn phong tiếng Việt.",
+      "suggestion": "“Ngươi chưa từng xem qua công pháp thời kỳ Khai Khiếu, thảo nào không hiểu.”"
+    },
+    "35": {
+      "issue": "Dùng 'Tụ Khiếu' thay cho 'mi tâm tổ khiếu'.",
+      "suggestion": "Đợi Giang Chỉ Vi nói xong, Mạnh Kỳ suy nghĩ một lúc rồi nói: “Chỉ Vi, thế giới ta trải qua lần này có pháp môn độc đáo, có thể ngưng luyện Hạ Đan Điền, Trung Đan Điền, khai mở mi tâm tổ khiếu mà không cần khai khiếu.”"
+    },
+    "37": {
+      "issue": "Đoạn '出过道尊佛祖' dịch là 'từng xuất hiện quá tôn phật tổ' bị lỗi chính tả ('quá tôn phật tổ' thay vì 'Đạo Tôn Phật Tổ').",
+      "suggestion": "Thế giới của nàng và Mạnh Kỳ từng xuất hiện Đạo Tôn Phật Tổ, có vô số tiên thần, nhân vật thiên tài ngang dọc, kinh tài tuyệt diễm cũng không đếm xuể..."
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '眉心' chưa được dịch trong câu.",
+      "suggestion": "Giang Chỉ Vi tự trào cười nhạt: “Quả nhiên là vậy. Đối với chúng ta, mục đích duy nhất của việc tu luyện mi tâm tổ khiếu chính là khai mở sinh tử huyền quan..."
+    },
+    "61": {
+      "issue": "Dùng trùng lặp 'khi sau này' gây cộm, cứng nhắc.",
+      "suggestion": "Nàng hơi dừng lại, nói: “Công pháp này có thể kiêm tu, không chỉ mang lại vô số thần dị, mà sau này khi khai mở sinh tử huyền quan cũng sẽ nhẹ nhàng hơn nhiều.”"
+    }
+  }
+}

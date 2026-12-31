@@ -1,0 +1,41 @@
+{
+  "id": 740,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi gõ phì/sai chính tả hiển thị markdown (回**)",
+      "suggestion": "vang vọng"
+    },
+    "12": {
+      "issue": "Lỗi gõ phì/sai chính tả hiển thị markdown (回**)",
+      "suggestion": "vang vọng"
+    },
+    "13": {
+      "issue": "Lỗi gõ phì/sai chính tả hiển thị markdown (回**)",
+      "suggestion": "vang vọng"
+    },
+    "40": {
+      "issue": "Lỗi chính tả/dịch nghĩa: '实体核心' nên dịch là 'lõi thực thể' thay vì 'lõi vật chất'.",
+      "suggestion": "Ở trung tâm của nó hẳn phải có một lõi thực thể… Khi tình hình bên anh ổn định, hãy cử người tìm ra lõi thực thể đó và báo cho tôi biết nó đang ở trạng thái nào."
+    },
+    "49": {
+      "issue": "Lỗi dịch nghĩa: '轻风港' đã được khóa trong từ điển là cảng Light Wind (hoặc Cảng Khinh Phong tùy quy ước), nhưng 'rỗng rỗng' lặp từ không hay.",
+      "suggestion": "Từ Pland đến Frost, từ cảng Light Wind đến vùng biển biên giới, hạm đội này, trước mắt mọi người, mặt trời một lần nữa chìm vào bóng tối — kèm theo một tiếng ù trầm thấp kỳ dị, quả cầu ở trung tâm Dị Tượng 001 biến thành một hốc đen dữ tợn và quái dị, chỉ còn lại vòng tròn kép ký tự phát ra ánh sáng vàng kim lơ lửng trên đường chân trời, miễn cưỡng soi sáng bầu trời mờ mịt."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '什么的'.",
+      "suggestion": "“Cũng không đến nỗi tệ như vậy chứ?” Nina giật mình vì lời lẩm bẩm của Shirley, rồi cô suy nghĩ một lúc, lại mở miệng với vẻ không chắc chắn, “Nếu thật sự như vậy… tôi có nên cân nhắc việc treo trên trời thường xuyên không, để chiếu sáng cho thành bang hay gì đó… Nhưng một mình tôi cũng không chiếu sáng được bao nhiêu, hơn nữa cuối tuần có còn được nghỉ không?”"
+    },
+    "64": {
+      "issue": "Cụm từ \"Sợ chết đi\" chưa tự nhiên trong văn phong tiếng Việt khi dịch từ \"吓我一跳\".",
+      "suggestion": "Hết hồn / Giật cả mình, tôi còn tưởng sẽ lại tối liên tục hàng chục tiếng như trước..."
+    },
+    "67": {
+      "issue": "Cụm \"một cảm giác an ủi lan tỏa\" lạm dụng cấu trúc Hán Việt, nghe cứng nhắc.",
+      "suggestion": "một cảm giác nhẹ nhõm xoa dịu những dây thần kinh vừa căng thẳng."
+    }
+  }
+}

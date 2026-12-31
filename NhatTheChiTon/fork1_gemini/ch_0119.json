@@ -1,0 +1,97 @@
+{
+  "id": 119,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 3,
+  "flagged_count": 22,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '苟延' và từ tiếng Trung trong ngoặc '·', dịch chưa hoàn chỉnh.; Dùng dấu chấm giữa câu '·' và để nguyên tiếng Trung '·娓娓道来', '几分'.",
+      "suggestion": ", từ tốn kể lại, mang mấy phần cao tăng giảng kinh, miệng nở hoa sen."
+    },
+    "9": {
+      "issue": "Sai chính tả 'chỉ言词组' (chỉ ngôn từ组 -> chỉ ngôn xá từ / dăm ba câu chữ).",
+      "suggestion": "vài câu di ngôn"
+    },
+    "11": {
+      "issue": "Dùng nhầm dấu chấm giữa câu '·'.",
+      "suggestion": ", nếu không phải thế,"
+    },
+    "14": {
+      "issue": "Cụm 'từ hai đến ba giáp (60-90 năm)' lủng củng, ba giáp là 180 năm, hai giáp là 120 năm.",
+      "suggestion": "đại khái khoảng hai, ba giáp, tức là trăm năm hơn"
+    },
+    "18": {
+      "issue": "Lỗi Hán Việt 'dùng nhục thân làm nơi cư ngụ, đi theo con đường âm linh' (寄居之说 - ký cư chi thuyết/suy đoán).",
+      "suggestion": "coi nhục thân như chốn trọ, đành bước lên con đường âm linh."
+    },
+    "19": {
+      "issue": "Dùng sai dấu giữa câu '·', '膻中' dịch là Xung Trung chưa chuẩn, đây là huyệt Chiên Trung (Đản Trung).",
+      "suggestion": "Chưa đợi Đoạn Hướng Phi và những người khác lên tiếng, Mạnh Kỳ tiếp tục nói: \"Nhân thể có đại bí, chẳng chỉ Đان Điền, Chiên Trung, Tổ Khiếu ba đại bí tàng, chẳng chỉ mười hai chính kinh, kỳ kinh bát mạch, chẳng chỉ cơ bắp, xương cốt, máu huyết.\""
+    },
+    "21": {
+      "issue": "Tên nhân vật 车婉秀 bị dịch sai âm Hán Việt thành Xe Vãn Tú.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "25": {
+      "issue": "Tên nhân vật 车婉秀 bị dịch sai âm Hán Việt thành Xe Vãn Tú, và 'hắn' chưa chuẩn vì Lạc Thanh là nữ hoặc chưa rõ.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '拨动' trong câu dịch.",
+      "suggestion": "xoay"
+    },
+    "30": {
+      "issue": "Tên nhân vật 车婉秀 bị dịch sai âm Hán Việt thành Xe Vãn Tú.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '念珠' trong câu dịch.",
+      "suggestion": "chuỗi hạt"
+    },
+    "32": {
+      "issue": "Tên nhân vật 车婉秀 bị dịch sai âm Hán Việt thành Xe Vãn Tú.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "36": {
+      "issue": "Dùng từ 'trì hoãn' không tự nhiên trong ngữ cảnh từ chối hoặc thoái thác tỷ thí.",
+      "suggestion": "từ chối"
+    },
+    "38": {
+      "issue": "Tên nhân vật 车婉秀 bị dịch sai âm Hán Việt thành Xe Vãn Tú.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "39": {
+      "issue": "Tên nhân vật 车婉秀 bị dịch sai âm Hán Việt thành Xe Vãn Tú.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "40": {
+      "issue": "Dùng lặp từ 'đoạt mệnh' và 'đoạt mạng' ngay trong một câu, và dịch '送帖' (Tống Thiếp) thành 'Tống Phiếu' là sai mặt chữ (帖 và 票).",
+      "suggestion": "Đây là kiếm pháp đoạt mạng, đây là kiếm pháp liều mạng, đây là kiếm pháp đỉnh cao nhất! ... tư thế 'Tống Thiếp'"
+    },
+    "42": {
+      "issue": "Dịch nhầm '送贴' (Tống Thiếp) thành 'Tống Phiếu'.",
+      "suggestion": "Kiếm gỗ vung lên, thành tư thế Tống Thiếp, Mạnh Kỳ gạt bỏ mọi tạp niệm..."
+    },
+    "44": {
+      "issue": "Dịch nhầm '阎罗帖' (Diêm罗帖/Diêm La Thiếp) thành 'Diêm La Phiếu'.",
+      "suggestion": "Đây chính là điểm then chốt của 'Diêm La Thiếp' mà Giang Chỉ Vi từng giảng..."
+    },
+    "50": {
+      "issue": "Bỏ sót chữ '霄' trong '冲霄' (xung tiêu), và dịch '耳窍' là 'lỗ tai' nghe kém trang trọng.",
+      "suggestion": "Ý chí đoạt mạng xông lên tận mây xanh, nhĩ tiếu vốn đã lỏng lẻo của Mạnh Kỳ bỗng nhiên mở ra..."
+    },
+    "53": {
+      "issue": "Dịch sai '眉心' (mi tâm - giữa trán) thành 'tâm mạch' (tim/ngực).",
+      "suggestion": "...vừa đủ phá vỡ phòng tuyến, đâm trúng mi tâm hắn."
+    },
+    "58": {
+      "issue": "Dịch '耳窍' thành 'lỗ tai' mang tính văn nói thông thường, không hợp văn phong tiên hiệp.",
+      "suggestion": "Không ngờ khi thi triển 'Diêm La Thiếp' lại tự khai nhĩ khiếu, đây quả là đại hỷ!"
+    },
+    "59": {
+      "issue": "Dịch nhầm '阎罗帖' thành 'Diêm La Phiếu'.",
+      "suggestion": "Hơn nữa, 'Diêm La Thiếp' của mình cũng coi như nhập môn rồi..."
+    }
+  }
+}

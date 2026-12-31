@@ -1,0 +1,41 @@
+{
+  "id": 566,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'tinh tế' không phù hợp khi đi với 'phức tạp' trong ngữ cảnh tâm lý đời thường (tương đương với phức tạp và vi tế/nhiều cảm xúc đan xen).",
+      "suggestion": "Duncan bước tới với tâm trạng phức tạp và khó tả, tiến về phía 'vật thể xâm nhập' đó."
+    },
+    "8": {
+      "issue": "Còn sót dấu '**'; Dấu *** xuất hiện do lỗi mã hóa từ bản gốc.",
+      "suggestion": "Khóe miệng co giật"
+    },
+    "19": {
+      "issue": "Bản dịch thiếu từ 'lưỡi' cho chữ 喉舌 (hầu thiệt: cổ họng và lưỡi).",
+      "suggestion": "Ẩn chứa vô số đôi mắt, cùng vô số cổ họng và lưỡi."
+    },
+    "21": {
+      "issue": "Cụm '过了不知多久，他才突然转头' dịch là 'Mất một lúc lâu không rõ, anh mới đột ngột' nghe trúc trắc và lủng củng.",
+      "suggestion": "Không rõ đã qua bao lâu, anh mới đột ngột quay đầu nói với “người quản gia”: “Ở đây từng xảy ra hiện tượng ‘vật thể lạ xâm nhập’ chưa?”"
+    },
+    "23": {
+      "issue": "Từ '封闭的' dịch là 'nơi kín đáo' chưa chuẩn xác bằng 'đóng cửa/khép kín'. '公馆' đã được khóa là 'Công Quán' nhưng '封闭' nên dịch thoát nghĩa hơn.",
+      "suggestion": "“Thỉnh thoảng,” người quản gia vội vàng đáp, “Công Quán vốn khép kín, nhưng không hiểu vì sao, luôn có thứ từ ‘bên ngoài’ kết nối đến đây. Chúng… thường gây ra rắc rối lớn.”"
+    },
+    "34": {
+      "issue": "Từ '打断' ở đây dịch là 'ngắt quãng' chưa tự nhiên bằng 'ngắt lời' hoặc 'gián đoạn'.",
+      "suggestion": "Duncan không gián đoạn quá trình này, anh chỉ chăm chăm nhìn cảnh tượng ấy, không bỏ sót bất kỳ chi tiết nào."
+    },
+    "46": {
+      "issue": "Lọt tiếng Anh 'slime' vào bản dịch tiếng Việt, trong khi nguyên văn dùng từ Trung Quốc mô tả chung.",
+      "suggestion": "Duncan thậm chí cảm thấy mình nhìn thấy sự bối rối trên thân thể một cục bùn mềm giống như chất nhầy ấy."
+    },
+    "61": {
+      "issue": "Từ 'vô đầu' là từ Hán Việt lai tạo không tự nhiên bằng 'không đầu'.",
+      "suggestion": "Giọng nói của quản gia không đầu vọng lên từ phía sau, cắt đứt dòng suy nghĩ hỗn loạn của Duncan."
+    }
+  }
+}

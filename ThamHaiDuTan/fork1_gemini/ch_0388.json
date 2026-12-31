@@ -1,0 +1,21 @@
+{
+  "id": 388,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi chính tả: 'dòng nhật ký mới' thay vì 'dòng nhật ký mới' đúng, nhưng từ '纪录' ở CN dịch là 'ghi chép' thì VI dùng 'lưu giữ' hoặc 'ghi chú' sẽ mượt hơn từ 'ký'. Ở đây '这条新的纪录' là 'dòng ghi chép mới' thay vì 'dòng nhật ký mới' vì đoạn trước đã nói về việc viết vào nhật ký.",
+      "suggestion": "Sau khi ghi lại dòng ghi chép mới..."
+    },
+    "25": {
+      "issue": "Dịch '藏品' thành 'tác phẩm' là sai nghĩa gốc (藏品 là vật sưu tầm, bộ sưu tập).",
+      "suggestion": "đặt vật sưu tầm mới này lên giá kệ"
+    },
+    "45": {
+      "issue": "Dùng từ 'gào lên' không phù hợp với văn cảnh 'gọi ra/khẽ thốt lên' trong tiếng Trung (干瘪的喉咙里挤出几个单词).",
+      "suggestion": "khẽ thốt lên"
+    }
+  }
+}

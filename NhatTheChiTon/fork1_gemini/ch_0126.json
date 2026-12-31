@@ -1,0 +1,57 @@
+{
+  "id": 126,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'tên da đen' chưa phù hợp với sắc thái kiếm hiệp và ngữ cảnh nhân vật ở sa mạc (chỉ là người da ngăm đen/làng da rám nắng)",
+      "suggestion": "Tên nam tử mặt đen đội mũ len"
+    },
+    "2": {
+      "issue": "'ngước mắt nhìn xa' chưa sát nghĩa '极目看去' (nhìn chăm chú/đưa mắt nhìn ra xa)",
+      "suggestion": "hắn phóng tầm mắt nhìn ra xa"
+    },
+    "22": {
+      "issue": "Lỗi dịch tên riêng/địa danh: 'Kim Sa Oa Lục nơi Gia Bảo của ta' bị đảo lộn cấu trúc và sai từ (金裟绿洲 = Kim Sa lục châu, 顾家堡 = Cố Gia Bảo).",
+      "suggestion": "Chẳng hạn như Kim Sa lục châu nơi Cố Gia Bảo của ta"
+    },
+    "23": {
+      "issue": "Lỗi chính tả Hán-Việt: 'Đại A Tà La Thân' phải là 'Đại A Tu La Thân' theo đúng bản gốc (大阿修罗身).",
+      "suggestion": "Đại A Tu La Thân"
+    },
+    "28": {
+      "issue": "Lỗi ký tự lạ lọt vào văn bản: 'trợng nghĩa, ta e rằng... e rằng...谈什幺正义？' lọt chữ Trung Quốc '什幺'.",
+      "suggestion": "thì nói gì đến chính nghĩa?"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung chưa dịch: 'sự gian猾 của mã tặc' lọt chữ Hán '猾'.",
+      "suggestion": "sự gian trá của mã tặc"
+    },
+    "44": {
+      "issue": "Cụm từ 'vừa buồn cười vừa dở khóc dở cười' bị trùng nghĩa và lặp từ.",
+      "suggestion": "khiến Cố Trường Thanh nghe xong dở khóc dở cười."
+    },
+    "47": {
+      "issue": "Tên nhân vật '俞林' được dịch là 'Doãn Lâm' không khớp với âm Hán Việt chuẩn là 'Du Lâm'.",
+      "suggestion": "quân sư giỏi mưu lược là ‘Tiếu Diện Hồ’ Du Lâm."
+    },
+    "55": {
+      "issue": "Cụm từ 'dùng sức chân phải' cấu trúc hơi gượng gạo.",
+      "suggestion": "Mạnh Kỳ dùng chân phải phát lực, đá vào đầu tên hán tử mặt đen, khiến hắn lại ngất lịm đi."
+    },
+    "62": {
+      "issue": "Từ 'tăng sư' không thuần Việt và ít dùng trong văn phong võ hiệp, nên dùng 'hòa thượng' hoặc 'thầy tu'.",
+      "suggestion": "Chẳng phải vì ngươi là hòa thượng sao?"
+    },
+    "65": {
+      "issue": "Cụm từ 'đi bộ sải ngang dọc' dịch thoát ý từ '大摇大摆' (ngang nhiên, nghênh ngang) chưa chuẩn, gây khó hiểu.",
+      "suggestion": "Làm gì có ai theo dõi mà lại nghênh ngang thế này"
+    },
+    "68": {
+      "issue": "Cụm từ 'đi bộ sải ngang dọc' lặp lại lỗi dịch thô ở câu 65.",
+      "suggestion": "Nhìn Mạnh Kỳ nghênh ngang đi phía sau gã đàn ông mặt đen"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 269,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Thiếu nghĩa từ '非常非常小心地控制着' (kiểm soát một cách cực kỳ cực kỳ cẩn thận)",
+      "suggestion": "Cô kiểm soát một cách vô cùng, vô cùng cẩn thận, tựa như..."
+    },
+    "35": {
+      "issue": "“Cậu ấy đi sấy tóc đi” sai đại từ và ngữ cảnh (Duncan bảo Nina dẫn Alice đi), dỌh “cậu ấy” là sai.",
+      "suggestion": "Cậu dẫn cô ấy đi sấy tóc đi"
+    },
+    "62": {
+      "issue": "Đại từ xưng hô không thống nhất (dùng 'tớ' ở câu 60-61 nhưng chuyển sang 'ta' ở câu 62).",
+      "suggestion": "Chuyển 'ta' thành 'tớ' để khớp với các câu xung quanh."
+    },
+    "63": {
+      "issue": "Đại từ xưng hô không thống nhất (dùng 'ta' và 'cậu').",
+      "suggestion": "Đổi 'ta' thành 'tớ'."
+    },
+    "64": {
+      "issue": "Đại từ xưng hô không thống nhất (dùng 'ta').",
+      "suggestion": "Đổi 'ta' thành 'tớ'."
+    }
+  }
+}

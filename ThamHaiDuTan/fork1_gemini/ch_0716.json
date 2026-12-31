@@ -1,0 +1,33 @@
+{
+  "id": 716,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'xanh幽幽' bị lộn xộn trật tự từ Việt - Trung.",
+      "suggestion": "xanh u u"
+    },
+    "11": {
+      "issue": "Dùng từ 'con hốc' không phù hợp với ngữ cảnh mô tả một đường hầm/lối đi ngầm (甬道).",
+      "suggestion": "con đường ngầm"
+    },
+    "15": {
+      "issue": "Cụm từ '灵光一黑' (linh quang tối sầm) dịch là 'ánh sáng linh quang của cô tối sầm lại' nghe rất gượng gạo và khó hiểu trong tiếng Việt.",
+      "suggestion": "bỗng nảy ra một ý nghĩ kỳ quặc"
+    },
+    "41": {
+      "issue": "Dịch sai tên chủng tộc gốc (幽邃猎犬 = U Thúy Liệp Khuyển/Chó săn U Thúy).",
+      "suggestion": "...Đây là Chó săn U Thúy sao?"
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Sót tiếng Trung chưa dịch (忽 sáng忽 tối).",
+      "suggestion": "Ánh sáng trước mắt rung chuyển, đèn trong đại sảnh lúc sáng lúc tối, chớp mắt..."
+    },
+    "61": {
+      "issue": "Dùng từ 'ngoại tuyến' lậm cấu trúc Hán Việt/kỹ thuật máy tính, không tự nhiên trong văn cảnh văn học/khoa học viễn tưởng tiếng Việt.",
+      "suggestion": "mất kết nối"
+    }
+  }
+}

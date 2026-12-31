@@ -1,0 +1,29 @@
+{
+  "id": 336,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Dịch sai từ gốc Hán Việt '灵柩' (linh cữu - quan tài) và '人偶' (nhân ngẫu - búp bê) thành 'Linh Cốc' và 'Nhân Cốc'.",
+      "suggestion": "\"Đúng vậy, tên ban đầu của cô ấy là Quan Tài Búp Bê,\" Fanna lập tức gật đầu..."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán và dịch sai các danh từ gốc '灵柩' (quan tài) và '人偶' (búp bê) thành 'Linh Cốc' và 'Nhân Cốc'.",
+      "suggestion": "\"Có lẽ... quan tài và búp bê ngay từ đầu đã đại diện cho những sức mạnh khác nhau...\""
+    },
+    "17": {
+      "issue": "Dịch sai '灵柩和人偶' thành 'Linh Cốc và Nhân Cốc'.",
+      "suggestion": "“Quan tài và búp bê sở hữu những sức mạnh khác nhau...”"
+    },
+    "29": {
+      "issue": "Cụm từ 'con gái nhân rối' lặp từ và sai nghĩa so với nguyên tác '人偶小姐' (tiểu thư nhân ngẫu / cô tiểu thư búp bê).",
+      "suggestion": "Cô tiểu thư búp bê cuối cùng cũng cười..."
+    },
+    "49": {
+      "issue": "Cụm 'dùng để tan băng và tuyết' nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "dùng để làm tan băng tuyết tại các nút giao thông và trạm động lực"
+    }
+  }
+}

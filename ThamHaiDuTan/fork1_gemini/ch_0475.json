@@ -1,0 +1,37 @@
+{
+  "id": 475,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 4,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Trung và tiếng Việt trong tên riêng 'Talan艾尔'",
+      "suggestion": "Talan El"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Trung và tiếng Việt trong tên riêng 'Talan艾尔'",
+      "suggestion": "Talan El"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung chưa dịch: '毕竟'",
+      "suggestion": "dẫu sao"
+    },
+    "31": {
+      "issue": "Tên nhân vật 'Lucrezia' không đồng nhất với các đoạn trước (đoạn 21 dùng Lucrèce)",
+      "suggestion": "Lucrèce"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 'Anh' đứng trước từ tổng kết trong câu tiếng Việt",
+      "suggestion": "Không biết có phải do ảo giác không... Ông cứ có cảm giác hôm nay cha mình trông có vẻ nặng trĩu tâm sự, và vẻ vội vã này cũng khác hẳn mọi khi."
+    },
+    "43": {
+      "issue": "Lặp cụm từ 'tiến về phía trước' dịch thừa nghĩa",
+      "suggestion": "Thân hình vạm vỡ khoác chiếc áo choàng đen bước đi hối hả, rảo bước nhanh về phía trước, Tirian cũng bước thật nhanh ở phía sau, cố hết sức để theo kịp."
+    },
+    "53": {
+      "issue": "Đại từ chỉ ngôi bị nhầm lẫn, đoạn này nói về Duncan (ông), không phải Tirian (anh)",
+      "suggestion": "Bởi một cảm giác cấp bách muốn khám phá thế giới này lại một lần nữa dâng trào, không ngừng thúc giục ông."
+    }
+  }
+}

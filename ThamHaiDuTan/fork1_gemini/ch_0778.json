@@ -1,0 +1,21 @@
+{
+  "id": 778,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Cụm từ \"Những kẻ con cái\" lủng củng và thừa thãi.",
+      "suggestion": "\"Những người con của Ngài bao quanh Ngài mà chết, an nghỉ nơi tận cùng thế giới……\""
+    },
+    "24": {
+      "issue": "Dùng từ \"thợ gò hàn\" nghe không tự nhiên bằng \"thợ cơ khí\" hoặc \"thợ sửa máy\" trong ngữ cảnh robot/đồng hồ.",
+      "suggestion": "……Thân xác thịt xương hỏng thì ít ra còn có Fanna giúp chữa trị, còn bộ vỏ đồng này của anh hỏng thì e là phải tìm thợ máy — trên tàu không có thợ máy."
+    },
+    "34": {
+      "issue": "Giống câu 20, \"Những kẻ con cái\" lủng củng.",
+      "suggestion": "\"Những người con của Ngài bao quanh Ngài mà chết… Ở đây, những Leviathan đã chết hóa thành quần đảo này..."
+    }
+  }
+}

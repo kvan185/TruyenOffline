@@ -1,0 +1,53 @@
+{
+  "id": 536,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "20": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa tiếng Trung và chữ cái Latinh (Talan艾尔)",
+      "suggestion": "Talan-Er"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa tiếng Trung và chữ cái Latinh (Talan艾尔)",
+      "suggestion": "Talan-Er"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa tiếng Trung và chữ cái Latinh (Talan艾尔)",
+      "suggestion": "Talan-Er"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa tiếng Trung và chữ cái Latinh (Talan艾尔)",
+      "suggestion": "Talan-Er"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa tiếng Trung và chữ cái Latinh (Talan艾尔)",
+      "suggestion": "Talan-Er"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa tiếng Trung và chữ cái Latinh (Talan艾尔)",
+      "suggestion": "Talan-Er"
+    },
+    "40": {
+      "issue": "Dịch '我行我素' thành 'bướng bỉnh và bất cần' chưa sát nghĩa gốc (tự hành ngã tố: giữ vững phong cách riêng, mặc kệ lời đời, độc lập)",
+      "suggestion": "tỏ ra vô cùng tự do tự tại…"
+    },
+    "51": {
+      "issue": "Tên nhân vật Lucrezia bị dịch sai thành 'Lucrèce' (tiếng Pháp)",
+      "suggestion": "Lucrezia"
+    },
+    "53": {
+      "issue": "Đại từ nhân xưng 'ông' chưa phù hợp với ngữ cảnh cha con thân thiết",
+      "suggestion": "nằm yên trong lòng bàn tay anh."
+    },
+    "54": {
+      "issue": "Tên nhân vật Lucrezia bị dịch sai thành 'Lucrèce'",
+      "suggestion": "Lucrezia"
+    },
+    "56": {
+      "issue": "Đại từ nhân xưng 'Ông' chưa đồng bộ với xưng hô 'Ba - con' ở câu 49",
+      "suggestion": "…Ba đưa đến chậm quá, nó đã lỗi thời rồi, lỗi thời cả một thế kỷ rồi…"
+    }
+  }
+}

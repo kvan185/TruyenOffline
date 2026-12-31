@@ -1,0 +1,45 @@
+{
+  "id": 193,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 6,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Thiếu sót định dạng chữ Hán chưa được dịch: '雷痕'",
+      "suggestion": "Đối với việc Mạnh Kỳ chủ động đề cập đến lôi ngân ấn ký, Trương Viễn Sơn..."
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Giữ nguyên chữ Hán '鸳鸯剑' trong câu dịch",
+      "suggestion": "...vì vậy nàng liếc mắt là đã để ý đến một cặp uyên ương kiếm dài ngắn..."
+    },
+    "6": {
+      "issue": "Giữ nguyên chữ Hán '鸳鸯剑' và '鸳鸯剑'",
+      "suggestion": "\"Uyên Ương kiếm\", một thanh lợi khí bảo kiếm không tồi..."
+    },
+    "9": {
+      "issue": "Giữ nguyên chữ Hán '鸳鸯剑'",
+      "suggestion": "...lấy đi \"Uyên Ương kiếm\". Trường kiếm dùng cho bản thân..."
+    },
+    "17": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Dịch lạm dụng từ Hán Việt 'thành nhân thụ nghĩa', và cụm 'gọi là một cỗ uy thế' cấu trúc chưa mượt.",
+      "suggestion": "Thành Nhân Thụ Nghĩa Kiếm, là một lợi khí tương đối không tệ, nếu người dùng kiếm có khí tiết xả thân vì nghĩa, thanh kiếm này sẽ toát ra một cỗ uy thế, áp chế kẻ địch, khiến đối phương tự ti, run rẩy, do một vị đại nho nào đó rèn nên, giá trị ba trăm sáu mươi thiện công, nếu đổi cho Lục Đạo Luân Hồi Chi Chủ, thì có thể nhận được một trăm sáu mươi thiện công."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '坦然' chưa dịch.",
+      "suggestion": "Nhớ lại sự điềm nhiên của Giang Chỉ Vi, Mạnh Kỳ và Phù Chân Chân lúc nãy, Cát Hoài Ân gật đầu cười khổ: “Tại hạ còn chưa muốn chết, nên phải nhanh chóng khai Nhĩ Khiếu, bây giờ ta còn năm trăm tám mươi thiện công, nhất định phải đổi một viên Thiên Thông Hoàn và hai bình Hư Hình Ích Hoa Đan, phần thiện công còn lại, bản thân ta có sư thừa, lần này lại được bí tịch đại nội, tạm thời không thiếu võ học bình thường, tuyệt chiêu thì không đổi nổi, không biết nên chọn gì…”"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Soi đoạn 'Thiện Công好不容易 tích cóp được', thấy lọt cụm chữ Hán nguyên bản chưa dịch.",
+      "suggestion": "Đổi thành: 'Thiện Công vất vả lắm mới tích cóp được...'"
+    },
+    "51": {
+      "issue": "Câu VI bị lặp cấu trúc 'có... có...', đoạn sau 'chạy trốn có huyễn ma thân pháp trong Bất Tử Ấn Pháp' bị ngắt câu chưa mượt.",
+      "suggestion": "Sửa lại: '...chạy trốn có Huyễn Ma thân pháp được ghi trong “Bất Tử Ấn Pháp” (đây là bản hoàn chỉnh của “Bất Tử Ấn Pháp”, bao gồm Bất Tử Thất Huyễn), nhưng Mạnh Kỳ không muốn tham lam...'"
+    }
+  }
+}

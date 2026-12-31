@@ -1,0 +1,41 @@
+{
+  "id": 233,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Dịch sai từ '世界之创' (Sáng Thế Giới -> Vết Nứt Thế Giới / Vực Sâu Thế Giới tùy theo thuật ngữ, nhưng 'Sáng Thế Giới' nghĩa là Thế giới được tạo ra, hoàn toàn sai nghĩa với 世界之创 - Vết Nứt Thế Giới).",
+      "suggestion": "trên bầu trời vẫn còn lờ mờ hiện lên bóng ma của Vết Nứt Thế Giới"
+    },
+    "20": {
+      "issue": "Cụm từ 'cúi thấp tầm nhìn' nghe cứng và Hán Việt, không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "bất giác cúi mi xuống / bất giác dời tầm mắt xuống."
+    },
+    "24": {
+      "issue": "Đại từ xưng hô 'ngươi - tôi' chưa phù hợp với cách xưng hô trang trọng giữa một thuyền trưởng và một vị thẩm phán (ngài - ta/tôi).",
+      "suggestion": "“Trông ngài có vẻ căng thẳng, Thuyền trưởng Tirian,” cô hỏi thẳng thắn, “Ta khiến ngài lo lắng sao?”"
+    },
+    "35": {
+      "issue": "Cụm 'mối liên hệ ngàn mối' lặp từ và là lối dịch sát nghĩa đen từ '千丝万缕的联系'.",
+      "suggestion": "lại như có mối liên hệ chằng chịt / lại như có muôn vàn liên kết với cái “đếm ngược”..."
+    },
+    "40": {
+      "issue": "Cụm 'đại hải tặc' (大海盗) dịch thành 'hải tặc lớn' nghe chưa tự nhiên và mất đi khí chất phong hồ.",
+      "suggestion": "đại hải tặc"
+    },
+    "42": {
+      "issue": "Dùng 'cảm giác hồi hộp' cho từ '心悸' (tim đập nhanh vì hoảng sợ/lo lắng) là sai sắc thái nghĩa trong ngữ cảnh này.",
+      "suggestion": "một cảm giác tim đập chân tay bủn rủn/hoảng hốt muộn màng"
+    },
+    "46": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Lặp từ 'mở khóa' trong 'dùng chìa khóa mở khóa'.",
+      "suggestion": "Tirian dùng chìa khóa mở hộp"
+    }
+  }
+}

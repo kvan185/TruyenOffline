@@ -1,0 +1,37 @@
+{
+  "id": 676,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi chính tả 'thí nghiệm**'",
+      "suggestion": "thí nghiệm bàn"
+    },
+    "17": {
+      "issue": "Nhất quán tên riêng: đoạn 7 dịch Hípa, nhưng đoạn 17 dịch Hype",
+      "suggestion": "Hípa"
+    },
+    "30": {
+      "issue": "Tên riêng '海帕·斯特朗姆' ở đoạn này bị dịch thành 'Hyper Strang' thay vì 'Hype Strong' như các đoạn trước, gây bất nhất.",
+      "suggestion": "Đổi 'Hyper Strang' thành 'Hype Strong'."
+    },
+    "32": {
+      "issue": "Tên riêng '海帕·斯特朗姆' ở đoạn này lại bị dịch thành 'Hyper Strang'.",
+      "suggestion": "Đổi 'Hyper Strang' thành 'Hype Strong'."
+    },
+    "37": {
+      "issue": "Cụm '传火者教皇' (Giáo hoàng Người Truyền Lửa) bị dịch sót thành 'Giáo hội Người Truyền Lửa', khiến câu văn 'vị Giáo hội Người Truyền Lửa mặc áo choàng...' sai ngữ pháp.",
+      "suggestion": "Đổi 'Giáo hội Người Truyền Lửa' thành 'Giáo hoàng Người Truyền Lửa'."
+    },
+    "42": {
+      "issue": "Dùng từ 'Thánh Tử' chưa chuẩn đối với bối cảnh giáo hội chung hoặc nếu so với nguyên tác và các dòng khác trong truyện (thường Fanna và Morris là Thánh giả/Thánh đồ)",
+      "suggestion": "Ngay cả khi mang thân phận Thánh đồ"
+    },
+    "47": {
+      "issue": "Tên riêng '弗雷姆' ở câu 41 dịch là 'Freym', đến câu 47 lại đổi thành 'Freim', cần thống nhất cách viết.",
+      "suggestion": "Freym"
+    }
+  }
+}

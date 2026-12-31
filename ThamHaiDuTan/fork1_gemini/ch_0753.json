@@ -1,0 +1,57 @@
+{
+  "id": 753,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai từ '这座' (这座在余烬中被打造出来的小小庇护所). '这座' nghĩa là 'ngôi/cái này', dịch thành 'Tầm nhìn' là sai nghĩa hoàn toàn.",
+      "suggestion": "Nơi trú ẩn nhỏ bé được đúc kết từ đống tro tàn này..."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Lỗi chính tả 'trồng lên nhau' thành 'trọng lên nhau' hoặc lỗi cấu trúc 'chồng lên nhau' -> kiểm tra 'chồng lên nhau'. Ở đây dùng 'trọng' là sai chính tả.",
+      "suggestion": "...chồng lên nhau."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán lọt vào tiếng Việt: '苟延残喘'.",
+      "suggestion": "...chỉ kéo dài hơi tàn..."
+    },
+    "21": {
+      "issue": "Dùng từ 'trại ẩn náu' nghe không phù hợp với không gian văn học kỳ ảo và quy mô lớn của từ '庇护所' (thường dịch là Nơi Tị Nạn hoặc Thánh Địa).",
+      "suggestion": "Nơi tị nạn khác?"
+    },
+    "24": {
+      "issue": "Dùng từ 'Trại ẩn náu' không phù hợp với ngữ cảnh.",
+      "suggestion": "“Nơi tị nạn là một hệ thống khép kín chật hẹp..."
+    },
+    "25": {
+      "issue": "Lặp lại lỗi dùng từ 'trại ẩn náu'.",
+      "suggestion": "Thay bằng 'nơi tị nạn'."
+    },
+    "27": {
+      "issue": "Lỗi dùng từ 'trại ẩn náu'.",
+      "suggestion": "Thay bằng 'nơi tị nạn'."
+    },
+    "28": {
+      "issue": "Lỗi lọt tiếng Anh ('wriggle') trong câu dịch tiếng Việt.",
+      "suggestion": "Cổ họng bà như có thứ gì đó đang sinh sôi, uốn éo..."
+    },
+    "43": {
+      "issue": "Đại từ nhảy ngôi từ 'Duncan' sang 'chàng' rồi lại 'anh' ở các câu sau.",
+      "suggestion": "Thống nhất dùng 'anh' cho Duncan xuyên suốt."
+    },
+    "44": {
+      "issue": "Đại từ nhảy ngôi 'chàng'.",
+      "suggestion": "Thay 'chàng' thành 'anh'."
+    },
+    "47": {
+      "issue": "Dùng từ 'Nhà Vua Người Lớn Trắng' chưa chuẩn nghĩa và kỳ cục cho tên thế lực/nhân vật (苍白巨人之王).",
+      "suggestion": "Đổi thành 'Vua Người Khổng Lồ Tái Nhợt' hoặc 'Vua của Người Khổng Lồ Sắc Trắng'."
+    }
+  }
+}

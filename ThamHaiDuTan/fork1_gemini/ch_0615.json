@@ -1,0 +1,41 @@
+{
+  "id": 615,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "18": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Dùng từ 'người tinh linh' có cấu trúc hơi cứng, có thể dùng 'tinh linh' hoặc 'người elf' tùy phong cách, nhưng 'người tinh linh' lậm cấu trúc Hán ngữ.",
+      "suggestion": "‘Đại Ma Thần’ trong truyền thuyết cổ xưa của loài tinh linh"
+    },
+    "25": {
+      "issue": "Dịch cụm '仿佛历经了无数岁月敲打消磨，却仍旧坚韧可靠的骨质' chưa mượt, từ 'xương thô ráp, phong trần' sang 'chịu đựng vô số năm tháng bào mòn' hơi gượng.",
+      "suggestion": "dùng tay chạm vào lớp xương thô ráp, nhuốm màu phong sương, tựa hồ đã trải qua vô số năm tháng bào mòn mà vẫn kiên cường, vững chãi."
+    },
+    "28": {
+      "issue": "Câu tiếng Việt dài và lặp cấu trúc 'sau khi... sau khi...', làm giảm nhịp văn.",
+      "suggestion": "sau khi nhìn thấy ‘xương sống’ chế từ cột sống cổ thần trước mắt, sau khi thấu hiểu một cách trực quan, rõ ràng hơn về cấu trúc đáng kinh ngạc dưới đáy một con tàu khổng lồ, Duncan cuối cùng cũng nghĩ đến vấn đề này —"
+    },
+    "33": {
+      "issue": "Cấu trúc câu hơi lủng củng do dịch sát chữ Hán.",
+      "suggestion": "Cấu trúc xây dựng trên cột sống cổ thần này vô cùng đồ sộ, phức tạp và khiến người ta kính sợ."
+    },
+    "35": {
+      "issue": "Lỗi chính tả dấu hỏi ngã: 'Đầu Dë' thay vì 'Đầu Dê'.",
+      "suggestion": "khi Đầu Dê nhìn thấy nó"
+    },
+    "38": {
+      "issue": "Đại từ nhân xưng chuyển đổi bất thường từ 'ông' (ở câu 27, 28) sang 'anh' (ở câu 38). Cần thống nhất xưng hô là 'ông' vì Duncan mang thân phận người lớn tuổi/thuyền trưởng.",
+      "suggestion": "Duncan không phải là chuyên gia trong lĩnh vực đóng tàu, nhưng sau khi sống ở thế giới này đủ lâu, ông cũng đã hiểu được nhiều kiến thức thông thường liên quan đến tàu bè. Ông biết những chiến hạm buồm từ một trăm năm trước được chế tạo như thế nào, ông biết rằng chỉ có một khối gỗ nguyên khối..."
+    },
+    "45": {
+      "issue": "Dịch chưa nhất quán từ vựng: 龙骨 ở câu 42 dịch là 'sống lưng', sang câu 45 lại dịch là 'sống tàu'.",
+      "suggestion": "Trấn tĩnh lại phần dịch ở câu 45 thành 'sống lưng của con thuyền này' để thống nhất với các câu trước."
+    }
+  }
+}

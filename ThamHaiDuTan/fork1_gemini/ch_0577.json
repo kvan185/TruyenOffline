@@ -1,0 +1,29 @@
+{
+  "id": 577,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Dịch nhầm '藤蔓' (dây leo) thành 'thân rễ'.",
+      "suggestion": "Đổi 'thân rễ' thành 'dây leo'."
+    },
+    "22": {
+      "issue": "Lỗi lặp từ 'căn' trong cụm 'dẫn đến căn “căn hộ độc thân” ấy'",
+      "suggestion": "dẫn đến “căn hộ độc thân” ấy"
+    },
+    "26": {
+      "issue": "Lỗi lặp từ 'muốn nói chuyện'",
+      "suggestion": "“Tôi có chuyện muốn trao đổi với ngươi.”"
+    },
+    "27": {
+      "issue": "Câu văn hơi lủng củng do chứa cụm từ 'Cái điêu khắc gỗ đen'",
+      "suggestion": "Khối điêu khắc gỗ đen quỷ dị này..."
+    },
+    "57": {
+      "issue": "Câu gốc '这是什么意思？' nghĩa là 'Cái này có ý gì?', bản dịch 'Ý nghĩa của điều này là gì?' hơi văn phong hóa và cứng nhắc so với ngữ cảnh đối thoại trực tiếp.",
+      "suggestion": "Đây là có ý gì?"
+    }
+  }
+}

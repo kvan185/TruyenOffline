@@ -1,0 +1,25 @@
+{
+  "id": 461,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'đống thép sắt' nghe lủng củng và thừa ý (thép và sắt lặp nhẹ).",
+      "suggestion": "đống sắt thép"
+    },
+    "18": {
+      "issue": "Dịch '海雾舰队' thành 'Hạm đội Sương Biển' là chưa chuẩn xác so với thuật ngữ chung, tuy nhiên cần kiểm tra lại từ điển. Nếu không phải tên riêng khóa thì '海雾' thường là Sương Mù.",
+      "suggestion": "Hạm đội Sương Mù"
+    },
+    "30": {
+      "issue": "Dịch cụm '探险家协会' thành 'Hiệp hội Khảo sát' là chưa chuẩn xác, phải là 'Hiệp hội Nhà thám hiểm'.",
+      "suggestion": "Chuyện này nếu đồn ra ngoài, đám người Hiệp hội Nhà thám hiểm chắc chắn sẽ nghĩ tôi đã mất trí."
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi ('Anh nói với...') trong khi Lawrence là nam và đang nói chuyện với Martha (nữ).",
+      "suggestion": "Lawrence thở dài: “Cô nói với một kẻ sắp bị đưa lên giá treo cổ rằng sợi dây thừng dành cho hắn là đẹp nhất trong tất cả — thậm chí còn có thể thắt cho hắn một cái nơ bướm. Cô nghĩ điều đó có tác dụng an ủi gì không?”"
+    }
+  }
+}

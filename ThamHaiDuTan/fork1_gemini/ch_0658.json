@@ -1,0 +1,41 @@
+{
+  "id": 658,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 3,
+  "flagged_count": 8,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả và gượng gạo: 'khối脑袋' bị lọt tiếng Trung, 'trái tâm' sai từ thuần Việt.",
+      "suggestion": "trong khi khối đại não đáng sợ được mang trên lưng... tiếng đập của trái tim."
+    },
+    "13": {
+      "issue": "Lỗi dịch tên giáo phái: 'Giáo phái Đột Vong' không nhất quán với 'Giáo phái Diệt Vong' ở câu [8] (CN: 湮灭教徒).",
+      "suggestion": "các linh mục của Giáo phái Diệt Vong khi hấp hối vang lên..."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Dùng từ 'chịu nạn' chưa sát nghĩa với '殉道' (tuẫn đạo/hy sinh vì đạo).",
+      "suggestion": "Đến lúc tuẫn đạo rồi!!"
+    },
+    "33": {
+      "issue": "Đại từ nhảy ngôi ('anh' thay vì 'hắn/lão'). Duncan là nhân vật lớn tuổi/nam tính, xưng hô trong nội tâm ở bản dịch dùng 'anh' không phù hợp văn cảnh hắc ám/huyền bí.",
+      "suggestion": "Rốt cuộc, kẻ tuẫn đạo hắn từng thấy, tín đồ giáo phái cuồng nhiệt hắn cũng từng thấy, nhưng loại tuẫn đạo được nửa chừng mà đột ngột bỏ ngang thì đây là lần đầu tiên hắn chứng kiến..."
+    },
+    "43": {
+      "issue": "Cụm 'đồng sắt' lậm cấu trúc Hán (铜铁), tiếng Việt thường gọi là 'sắt thép' hoặc 'phế liệu kim loại'.",
+      "suggestion": "biến thành một đống phế liệu sắt thép không thể sửa chữa."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Dính nguyên cụm chữ Hán '既然 kết cục đã định', chưa dịch từ '既然'.",
+      "suggestion": "既然 kết cục đã định -> Đã vậy kết cục đã định"
+    },
+    "55": {
+      "issue": "Từ 'tang thương' sai nghĩa và không phù hợp văn cảnh của 哀悼 (mourn/thương tiếc/để tang).",
+      "suggestion": "\"Thánh đồ\" không hề thương tiếc cho những đồng bào đã chết."
+    }
+  }
+}

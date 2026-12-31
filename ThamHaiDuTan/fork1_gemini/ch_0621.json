@@ -1,0 +1,69 @@
+{
+  "id": 621,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 7,
+  "flagged_count": 15,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '艾尔' trong tên riêng 'Talan艾尔'",
+      "suggestion": "Talan El"
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi (Talan El là nam lớn tuổi, dùng 'anh ta' không phù hợp bằng 'ông ta' hoặc 'vị học giả')",
+      "suggestion": "ông ta"
+    },
+    "18": {
+      "issue": "Dịch chưa chuẩn chức danh '真理守秘人' (người giữ bí mật của Chân Lý), và xưng hô lộn xộn ('ngài Bảo Mật Nhân')",
+      "suggestion": "...Ngài Thủ Hộ Chân Lý đã đồng ý với phương án như thế này của ông sao?"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '艾尔' trong tên riêng 'Talan艾尔'",
+      "suggestion": "Talan El"
+    },
+    "21": {
+      "issue": "Tên riêng bị lẫn chữ Latin 'Talan' thay vì dịch hoặc giữ nguyên theo quy ước, và cấu trúc câu đảo ngữ lủng củng đoạn 'ở thành bang tinh linh gần biên giới này là Cảng Gió Nhẹ'.",
+      "suggestion": "Đổi thành: '...ở thành bang tinh linh gần biên giới - Cảng Gió Nhẹ - này, vẫn là đám tinh linh...'"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tên Latin 'Talan' trong tên riêng 'Talan艾尔'.",
+      "suggestion": "Sửa thành Talan El (hoặc giữ nguyên dạng Trung nếu quy ước, nhưng ở đây cần thuần Việt hóa phần tên đệm)."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt tên Latin 'Talan'.",
+      "suggestion": "Sửa thành Talan."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tên Latin 'Talan'.",
+      "suggestion": "Sửa thành Talan."
+    },
+    "30": {
+      "issue": "Dịch cụm '失乡追随者' thành 'Kẻ Theo Dõi Quê Hương Mất' nghe rất cứng và gượng gạo, sai văn phong tiếng Việt.",
+      "suggestion": "Sửa thành: '“Kẻ theo đuổi Vùng đất mất tích”' hoặc '“Tín đồ Lưu vong”'."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt tên Latin 'Talan'.",
+      "suggestion": "Sửa thành Talan."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Cụm 'lật lọng' (lừa dối bội tín) chưa sát nghĩa gốc '撕破脸' (xé rách mặt/trở mặt thành thù), và 'kìm nén không nổi' chưa hợp ngữ cảnh '按捺不住' (nóng lòng/sốt ruột).",
+      "suggestion": "Không nên như vậy, các Thánh Tử đang giám sát từng cử chỉ của đám Kẻ Theo Dõi Mặt Trời, họ không nên đột ngột làm những việc quá mức... Hơn nữa, ngay cả khi cuối cùng họ thực sự muốn trở mặt, cũng không đến mức phải sốt ruột ngay lúc này. ‘Thời Khắc Cuối Của’ vẫn chưa đến."
+    },
+    "45": {
+      "issue": "Dịch '追随者' thành 'kẻ theo đuôi' mang sắc thái miệt thị, không phù hợp bằng 'kẻ theo phái' hoặc 'tín đồ' (vì các câu khác dịch là tín đồ/kẻ theo phái).",
+      "suggestion": "“Chẳng lẽ lại là tín đồ của ‘Hắn’?”"
+    },
+    "50": {
+      "issue": "Cụm 'lần đầu tiên' không có trong bản gốc (首次), gốc chỉ nói 'dường như cũng cảm nhận được một tia sợ hãi'.",
+      "suggestion": "Ngay cả những kẻ thờ phụng Hư Vô, khi đối mặt với sức mạnh không thể lý giải, dường như cuối cùng cũng cảm nhận được một tia sợ hãi."
+    },
+    "52": {
+      "issue": "Thành ngữ '惊弓之鸟' dịch thoát thành 'như chim bị bắn' nghe thô và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Hai người giật mình quay phắt đầu lại như chim sợ cành cong khi nghe thấy tiếng động, nhưng rồi bất giác thở phào nhẹ nhõm khi nhìn thấy bóng người xuất hiện trước mắt."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 118,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 4,
+  "flagged_count": 20,
+  "flagged": {
+    "4": {
+      "issue": "Cụm 'dầu thơm' dịch chưa thoát ý ngữ cảnh võ hiệp/phật giáo, nên dùng 'dầu đèn' hoặc giữ nguyên 'hương dầu'.",
+      "suggestion": "đồng thời cúng dường chút tiền nhang đèn cho quý tự."
+    },
+    "8": {
+      "issue": "Lỗi chính tả 'phố sơ mờ mịt' -> 'phỏm sơ', 'phố sơ mờ mịt' sai chính tả chữ 'phốc sơ'.",
+      "suggestion": "Đại sư Viên Mông lại có năng lực tiên tri đến vậy sao? Mạnh Kỳ một lần nữa bị chấn động, và càng cảm thấy chuyện Tiểu Ngọc Phật phốc sơ mê ly, tuyệt đối ẩn chứa đại bí."
+    },
+    "12": {
+      "issue": "Cụm 'thiền âm kinh tiếng' nghe lủng củng, thuần Hán Việt ngược.",
+      "suggestion": "Khi ngài viên tịch, kim liên kim đăng hiện ra, thiền âm kinh kệ văng vẳng, bát bảo từ trời giáng xuống."
+    },
+    "22": {
+      "issue": "Dùng từ 'treo đơn' lậm convert Hán Việt nguyên gốc từ 挂单 (quải đơn: khách tăng đến chùa xin ở trọ).",
+      "suggestion": "bần tăng có thể tá túc ở đây một thời gian được không?"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Cụm từ 'nhất khí tác khí' dịch thô từ 一鼓作气 (nhất cổ tác khí), tiếng Việt không dùng dạng này.",
+      "suggestion": "khó có cảm giác một hơi liền mạch để xông mở Nhĩ Khiếu."
+    },
+    "29": {
+      "issue": "Dịch '易筋锻骨篇' thành 'Y Kinh Đốn Cốt thiên' là sai tên công pháp kinh điển và lỗi chính tả (Dịch cân đốn cốt -> Dịch Cân Đoạn Cốt).; Từ 'nghiên cứu một trận' lặp từ lốm đốm với vế trước 'đang định nghiên cứu'.",
+      "suggestion": "tìm người so tài một trận"
+    },
+    "35": {
+      "issue": "Dùng 'ngồi khư thiền' nghe kỳ cục, 坐枯禅 là tọa khô thiền (ngồi thiền khổ hạnh/khô thiền).",
+      "suggestion": "Bi Khổ hòa thượng bế quan khổ tu không đến được"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Cụm 'tâm thái hắn bình hòa, vân đạm phong khinh' mang văn phong hiện đại/trung trung, chưa thuần kiếm hiệp.",
+      "suggestion": "tâm cảnh hắn bình hòa, thản nhiên tự nhủ"
+    },
+    "46": {
+      "issue": "Lỗi dịch nghĩa và chính tả: 'mỹnhiên vỗ tay' sai nghĩa hoàn toàn với '眉心鼓掌' (mi tâm phồng lên/đập nhịp, chỉ trạng thái vận chuyển tinh thần).; Cụm 'tuy nhiên bản thân Lạc Thanh thì không thể tìm thấy' lủng củng, thuần Việt cấu trúc văn xuôi.",
+      "suggestion": "nhưng bản thân Lạc Thanh thì không sao tìm ra."
+    },
+    "49": {
+      "issue": "Nhầm lẫn tên nhân vật (Đoạn Hưởng Phi thay vì Đoạn Hưởng Phi chuẩn, nhưng ở đây nguyên tác là 段向非 -> Đoạn Hướng Phi).",
+      "suggestion": "Đoạn Hướng Phi"
+    },
+    "50": {
+      "issue": "Tương tự dòng 49, sai tên 段向非 thành Đoạn Hưởng Phi.",
+      "suggestion": "Đoạn Hướng Phi"
+    },
+    "51": {
+      "issue": "Cụm 'muốn dài kêu một tiếng' sai ngữ pháp tiếng Việt.",
+      "suggestion": "muốn dài giọng hú lên"
+    },
+    "53": {
+      "issue": "Lỗi gõ sai tên 车婉秀 thành Xe Vãn Tú.",
+      "suggestion": "Xa Vãn Tú"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Cụm 'Tùy ý tôn tiện' dịch thô từ '悉听尊便' (nghe theo tôn ý / tùy ngươi định đoạt).",
+      "suggestion": "Tùy ý ngươi."
+    },
+    "59": {
+      "issue": "Cụm 'thời gian trôi qua rất nhanh' Hán Việt và hơi thô.",
+      "suggestion": "Thời gian thấm thoắt trôi qua"
+    },
+    "64": {
+      "issue": "Dùng từ 'ban cho' nghe cao ngạo như bề trên ban ơn cho hạ thần, không hợp ngữ cảnh ngang hàng hoặc trao đổi thù lao võ lâm.",
+      "suggestion": "cũng nên cho chút thù lao"
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '猾' tiếng Trung vào từ 'gian猾'.",
+      "suggestion": "lão luyện gian xảo"
+    }
+  }
+}

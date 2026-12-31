@@ -1,0 +1,25 @@
+{
+  "id": 487,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "4": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Lỗi dùng từ 'dẫm' (thường dùng cho chân đạp lên vật dưới sàn), ngữ cảnh này bước qua cổng không phù hợp.",
+      "suggestion": "Duncan lần cuối cùng nhìn sâu vào Nữ Hoàng Sương Giá, không nói thêm lời nào, mà bước lên một bước, bước vào cánh cổng lửa đang xoay chuyển."
+    },
+    "33": {
+      "issue": "Lỗi dịch 'Tọa dinh thự', từ 'Tọa' (座) ở đây là lượng từ tiếng Trung bị lọt vào tiếng Việt.",
+      "suggestion": "Căn dinh thự đang rung chuyển, sức mạnh duy trì giấc mơ này đang suy kiệt."
+    },
+    "40": {
+      "issue": "Cụm 'tỉnh thể xác' (本体) dịch là 'thể xác' chưa chính xác trong văn cảnh khoa huyễn/thực thể AI, nên dịch là 'bản thể'.",
+      "suggestion": "Ngươi có tên không? Dù là của ngươi, hay của ‘bản thể’ kia… Thôi, chẳng sao, ta chỉ chợt tò mò."
+    }
+  }
+}

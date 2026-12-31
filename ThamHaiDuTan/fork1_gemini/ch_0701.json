@@ -1,0 +1,29 @@
+{
+  "id": 701,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "10": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'đóng trại' dịch từ 驻扎 (trú sát/đóng quân) là không chính xác trong bối cảnh tu sĩ khổ hạnh túc trực tại chỗ.",
+      "suggestion": "Ngoài một đội tu sĩ khổ hạnh luân phiên giám sát tình hình túc trực ở rìa hội trường, sẽ không ai đến gần..."
+    },
+    "41": {
+      "issue": "Cụm '廊桥与拱门' dịch thành 'cầu thang và cổng vòm' chưa chính xác; '廊桥' là cầu hành lang (cầu có mái che).",
+      "suggestion": "Thay 'cầu thang' thành 'cầu hành lang'."
+    },
+    "42": {
+      "issue": "Cụm '嗓音磁性中仿佛带有' bị dịch thô cứng là 'mang từ trường tính', nghe không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Sửa thành 'giọng nói trầm ấm (hoặc có độ trầm quyến rũ) như mang theo...'"
+    }
+  }
+}

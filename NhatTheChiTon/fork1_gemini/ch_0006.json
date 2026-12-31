@@ -1,0 +1,49 @@
+{
+  "id": 6,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Dịch cụm '人有三急' thành 'người ta có ba điều cấp bách' là dịch sát nghĩa đen, nghe rất cứng và không thuần Việt trong ngữ cảnh đi vệ sinh.",
+      "suggestion": "Đổi thành: 'ta có chút việc gấp cần giải quyết' hoặc 'tam bách gia thân'."
+    },
+    "22": {
+      "issue": "Từ 'lạch cạch' không phù hợp để miêu tả tiếng bước chân chạy bán sống bán chết ('蹬蹬瞪').",
+      "suggestion": "Đổi thành: 'thình thịch' hoặc 'cộc cộc'."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '颇为 nghi hoặc' chưa dịch ở cuối câu.",
+      "suggestion": "“Tiểu sư đệ, đệ đang nhìn gì vậy?” Mạnh Kỳ vô cùng khó hiểu."
+    },
+    "58": {
+      "issue": "Dịch sai thuật ngữ '百日筑基' (bách nhật trúc cơ). '筑基' bị dịch nhầm thành 'chú cơ'.",
+      "suggestion": "Người thường bước này cần tốn một khoảng thời gian nhất định, nhưng thân thể của Mạnh Kỳ vốn đã hoàn thành “bách nhật trúc cơ”, lúc này khí mãn tự dật, kinh mạch không chút trở ngại, đều là sơ thông."
+    },
+    "60": {
+      "issue": "Dịch '练一趟罗汉拳' thành 'luyện một chiêu thức La Hán Quyền' là sai, '一趟' là một bài quyền/một lượt quyền chứ không phải một chiêu.",
+      "suggestion": "Hắn cố nén cơn bốc đồng muốn nhảy xuống giường luyện một bài La Hán Quyền..."
+    },
+    "62": {
+      "issue": "Bản dịch đảo lộn trật tự và thêm thắt từ ngữ ('não nuột'), làm mất đi nhịp điệu gọn gàng của câu gốc.",
+      "suggestion": "“Hạ…” Mạnh Kỳ đem ngàn vạn sự xao động và phiền muộn hóa thành một tiếng thở dài."
+    },
+    "67": {
+      "issue": "Dịch '天下六擘' thành 'Lục Bối thiên hạ' là sai nghĩa và lậm Hán Việt, 'hành tung/thế lực lớn' hoặc 'sáu thế lực lớn'.",
+      "suggestion": "...còn Thanh Thần Fhái, Đại Giang Bang thì nằm trong hàng ngũ sáu thế lực lớn của thiên hạ."
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '难免' trong câu tiếng Việt.",
+      "suggestion": "...trong lòng vẫn namė khó tránh khỏi chút so đo."
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Lọt cụm từ tiếng Trung '辈出' chưa được dịch.",
+      "suggestion": "...Tuy nhiên, Thiếu Lâm ta cũng nhân tài lớp lớp, đời này Chân Thường, Chân Bản, Chân Diệu cũng chẳng kém bọn họ là bao."
+    }
+  }
+}

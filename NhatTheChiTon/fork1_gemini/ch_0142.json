@@ -1,0 +1,49 @@
+{
+  "id": 142,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 5,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán (恨不得)",
+      "suggestion": "Xóa bỏ các cụm chữ Hán lọt vào trong bản dịch."
+    },
+    "7": {
+      "issue": "Dịch nhầm địa danh '播密' (Bá Mật) thành 'nơi bí mật nào đó'",
+      "suggestion": "sư phụ và những người khác có lẽ vẫn ở Bá Mật hoặc những nơi khác, chưa trở về Thiếu Lâm"
+    },
+    "10": {
+      "issue": "Cụm '则是小伙子做错了' dịch thành 'cậu trai trẻ nhà Cố làm sai rồi' hơi tối nghĩa, chữ '则' trong nguyên văn là chỉ Cố Trường Thanh",
+      "suggestion": "Là do tiểu tử họ Cố kia làm sai rồi. Nếu hắn cùng với Tuyết Sơn Phái..."
+    },
+    "15": {
+      "issue": "Cụm '放弃少数·顾全大部分' dịch 'toàn bộ đa số' là sai ý bảo vệ/lo cho đại cục",
+      "suggestion": "cũng đành phải bỏ một góc nhỏ để bảo vệ đại cục"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '恨不得' trong bản dịch tiếng Việt.",
+      "suggestion": "Muốn! Ta hận không thể ngay bây giờ liền giết chết ác thư sinh... hận không thể để tộc trưởng quỳ trước mặt ta!"
+    },
+    "50": {
+      "issue": "Câu dịch 'thắng lợi so với việc Tắc La Cư...' bị lủng củng và sai nghĩa chữ '胜过' (vẫn tốt hơn/hơn là).",
+      "suggestion": "...tuy đông người thế mạnh, nhưng cũng không phải không có cơ hội, tốt hơn ít nhất là so với việc Tắc La Cư hoặc các thủ lĩnh khác quay về."
+    },
+    "51": {
+      "issue": "Lỗi chính tả, gõ dư chữ trong từ '镇悳压' (bị lọt chữ 悳 thành 'trấn Đức áp').",
+      "suggestion": "...trấn áp ở hậu sơn, niệm kinh cảm hóa."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '狰狞' trong bản dịch tiếng Việt.",
+      "suggestion": "Cố Trường Thanh biểu tình vặn vẹo đến mức dữ tợn nói."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

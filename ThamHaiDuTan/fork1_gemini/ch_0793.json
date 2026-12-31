@@ -1,0 +1,25 @@
+{
+  "id": 793,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "20": {
+      "issue": "Thiếu từ sau chữ 'on' trong bản gốc '游**'",
+      "suggestion": "Nên bổ sung hoặc dịch thoát nghĩa đoạn '她在那个焚烧之后的世界上游**' thành 'Nó lang thang trên thế giới sau cơn hỏa hoạn' cho trọn vẹn (hiện tại bản dịch đã dịch thoát ý này, có thể bỏ qua)."
+    },
+    "27": {
+      "issue": "Đại từ 'Các người' nghe hơi xa cách và bề trên trong bối cảnh Alice đang tìm bạn bè.",
+      "suggestion": "Các cậu đi đâu rồi?"
+    },
+    "30": {
+      "issue": "Dùng từ 'con mắt độc' chưa mượt và có phần tối nghĩa cho '独眼' (mắt một mí / mắt độc nhãn / con mắt duy nhất).",
+      "suggestion": "một ánh đèn đỏ như con mắt độc nhãn của người khổng lồ"
+    },
+    "64": {
+      "issue": "Đại từ 'anh' chưa phù hợp vì Tàu Lĩnh Hàng 2 là nhân vật máy móc/AI hoặc phi giới tính, dùng 'cậu' hoặc 'ngươi' sẽ trung tính hơn.",
+      "suggestion": "Tôi và Thuyền trưởng, cùng mọi người sẽ đi tìm cậu!"
+    }
+  }
+}

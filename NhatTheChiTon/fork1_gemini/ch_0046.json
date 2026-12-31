@@ -1,0 +1,69 @@
+{
+  "id": 46,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 6,
+  "flagged_count": 15,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ ‘thâm căn cố đế’ không hợp cảnh, câu Hán Việt lủng củng.",
+      "suggestion": "Tự nhiên không có nền tảng thâm hậu như người ta, cho nên, ta phải sớm thay đổi một môn thần công chỉ thẳng vào Pháp Thân."
+    },
+    "4": {
+      "issue": "‘ở giai đoạn Khai Khiếu đều quá thấp kém’ lủng củng, ‘san bằng con đường’ chưa tự nhiên.",
+      "suggestion": "Ý nói, Trường Hà Kiếm Pháp và Lạc Hạ Thu Thủy Kiếm đều có tầng thứ quá thấp — Trường Hà Kiếm Pháp là công pháp Hoán Hoa Kiếm Phái dành cho đệ tử bình thường tu luyện từ Súc Khí đến Khai Khiếu, còn Lạc Hạ Thu Thủy Kiếm là kiếm pháp khá tốt ngay trong giai đoạn Khai Khiếu, có thể đặt nền móng thông suốt đến Ngoại Cảnh."
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; ‘đầu nhọn’, ‘phấn khởi trực truy’, ‘tiểu số’ đậm chất convert.",
+      "suggestion": "Trong các đại tông môn, e rằng chỉ có những đệ tử thiên tài sớm bộc lộ tài năng, được kỳ vọng cao, mới có hy vọng quan sát chân ý truyền thừa của căn bản đại pháp trước khi Khai Khiếu. Các đệ tử còn lại chỉ có thể chờ đến tương lai nỗ lực đuổi theo, thể hiện giá trị tương xứng mới được chuyển tu căn bản đại pháp. Nhưng lúc đó, căn cơ của họ đã định hình, sau khi chuyển tu thường căn bản bất ổn, tiến bộ gian nan, chỉ cực kỳ ít người có thể vượt qua điểm này để đột phá tiếp."
+    },
+    "7": {
+      "issue": "‘ngoại thiên địa’ giữ nguyên âm Hán Việt không mượt bằng từ Hán Việt thuần túy trong ngữ cảnh võ hiệp.",
+      "suggestion": "Tề Chính Ngôn mím môi, đường nét góc cạnh hơn, dường như có chút bất an và kích động: “Ta để mắt đến một môn thần công, nó chia làm mười tầng, hai tầng Súc Khí, ba tầng Khai Khiếu, ba tầng Ngoại Cảnh, hai tầng Pháp Thân, có thể đổi riêng từng phần. Hơn nữa, nó khác với thần công các phái khác, lại đi ngược quy tắc thông thường, ngay từ giai đoạn Súc Khí đã nhấn mạnh thiên nhân cảm ứng, nhấn mạnh mối liên hệ giữa bản thân với thiên địa bên ngoài, sau này đột phá đến Ngoại Cảnh sẽ dễ dàng hơn nhiều.”"
+    },
+    "11": {
+      "issue": "‘nó chia khá chi tiết’ hơi văn phong hiện đại.",
+      "suggestion": "Khốn kiếp, nếu không phải “lạc vào lối rẽ”, tạm thời phải tiếp tục hoành luyện, ta cũng muốn đổi nó! Vì so với các tuyệt học cấp Pháp Thân khác, nó phân chia tỉ mỉ hơn, dễ dàng đổi từng tầng một."
+    },
+    "12": {
+      "issue": "‘Nương Nữ đại thần’ sai tên nhân vật truyền thuyết.",
+      "suggestion": "“Hồn Thiên Bảo Giám” là tuyệt thế võ học trong Thiên Tử Truyền Kỳ, do Nữ Oa đại thần sáng tạo, luyện đến cực hạn có thể thôn phệ vạn vật, hủy thiên diệt địa."
+    },
+    "13": {
+      "issue": "‘Thổ Cầm Luân’ sai tên tầng của Hồn Thiên Bảo Giám (土昆仑 = Thổ Côn Lôn).",
+      "suggestion": "“Ngươi cũng chú ý đến ‘Hồn Thiên Bảo Giám’?” Tề Chính Ngôn hỏi bừa một câu: “Tầng thứ nhất ‘Bạch Vân Yên’ và tầng thứ hai ‘Mai Hạ Đãng’ đều thuộc Súc Khí kỳ, lần lượt cần bốn mươi và tám mươi Thiện Công, không tính là đắt, tầng thứ ba ‘Thổ Côn Lôn’ thuộc Khai Khiếu kỳ cũng chỉ hai trăm Thiện Công.”"
+    },
+    "14": {
+      "issue": "‘Thiên Thôn Hoàn’ lỗi dịch nghĩa (天聪丸 = Thiên Thông Hoàn).",
+      "suggestion": "“Ta trước tiên phải đổi Thiên Thông Hoàn và một bình Linh Chi Bổ Khí Hoàn, cho nên Thiện Công tạm thời chỉ đủ đổi ‘Bạch Vân Yên’ và ‘Mai Hạ Đãng’. Đợi ta học xong Lạc Hạ Thu Thủy Kiếm, lần sau vào có thể đổi nó cho Lục Đạo Luân Hồi Chi Chủ, cộng thêm Thiện Công dư lại, đủ để đổi ‘Thổ Côn Lôn’.”"
+    },
+    "17": {
+      "issue": "Còn sót dấu '**'; Lọt dấu sao ‘**’ trong bản dịch.",
+      "suggestion": "Tề Chính Ngôn khẽ gật đầu: “Ừ, vốn dĩ khi thực lực nhỏ yếu, nên đổi chút độc dược hoặc ám khí để phòng thân, nhưng đã có Chân Định sư đệ mang theo Bạo Vũ Lê Hoa Châm, ta cũng có thể yên tâm đổi tầng thứ ba của ‘Hồn Thiên Bảo Giám’ rồi.”"
+    },
+    "19": {
+      "issue": "‘hơi u ám nói’ không hợp nghĩa ‘略有点黯淡地道’ (vẻ mặt hơi ảm đạm/buồn bã).",
+      "suggestion": "Tề Chính Ngôn đáp với vẻ mặt hơi ảm đạm: “Nếu không phải hết cách, ta sao lại chọn mạo hiểm? Nhưng ta chỉ là một đệ tử bình thường, ngược lại dễ bề qua mặt. Đợi đến khi Khai Khiếu, ta có thể xin ra ngoài du lịch hoặc trấn thủ sản nghiệp ngoài phái, đến lúc đó mặc sức vùng vẫy, tha hồ tung hoành, tu luyện ‘Hồn Thiên Bảo Giám’ thế nào cũng không sợ nữa. Nếu gặp đồng môn, chỉ cần không thường xuyên cắt qua lại tỷ thí, họ cũng không nhìn ra gốc rễ nội công của ta.”"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Lạc H霞 Quyết bị lẫn ký tự Trung Quốc",
+      "suggestion": "Lạc X霞 Quyết"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Từ 'di truyền' dùng sai ngữ cảnh cho công pháp võ hiệp",
+      "suggestion": "Thạch tinh chứa đựng chân ý truyền thừa?"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '叨陪' trong câu.",
+      "suggestion": "Giang Chỉ Vi mỉm cười dịu dàng đáp: “Ta vẫn chưa chính thức hạ sơn hành tẩu giang hồ, nhưng nhờ vào trận luận võ trước đó cùng bước tiến Khai Khiếu tứ khiếu, nên đành khiêm nhường đứng ở mạt tọa.”"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '大宗门' trong câu.",
+      "suggestion": "Giang Chỉ Vi cười nhẹ: “Đây là bảng do các đại tông môn liên hợp lập ra cho tà ma tả đạo, chỉ liệt kê một trăm người đầu. Ha ha, thực ra là để nhắc nhở đệ tử, nếu không có thực lực Ngoại Cảnh, gặp người trong bảng thì lập tức đi đường vòng.”"
+    }
+  }
+}

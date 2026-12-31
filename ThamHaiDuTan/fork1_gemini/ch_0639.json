@@ -1,0 +1,37 @@
+{
+  "id": 639,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi lọt tiếng Trung (奔腾)",
+      "suggestion": "bôn tẩu / cuộn trào"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Dịch cụm từ '太阳子嗣' thành 'con đẻ của mặt trời' nghe chưa thuần Việt và không trang trọng trong văn cảnh sử dụng.",
+      "suggestion": "Hậu Duệ Mặt Trời"
+    },
+    "28": {
+      "issue": "Dùng 'con đẻ của thần cổ xưa' không mượt và lặp lỗi từ bản 21; '古神子嗣' nghĩa chuẩn là 'hậu duệ cổ thần'.",
+      "suggestion": "một phàm nhân xung phong vào hậu duệ cổ thần"
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'từ tận cùng đại địa용来的' (dư chữ '용'). Bản dịch VI thiếu nghĩa chữ '용' (ập tới/cuồn cuộn tới).",
+      "suggestion": "Thế nhưng, cơn bão cát cuồn cuộn kéo đến từ tận chân trời đã dần khép lại quanh nàng..."
+    },
+    "49": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Từ '流淌' (chảy, tuôn chảy) bị dịch thành 'chảy róc rách' không phù hợp với ngữ cảnh chất lỏng đặc từ vết thương của thể thực thể khổng lồ.",
+      "suggestion": "Đổi 'chảy róc rách' thành 'chảy ra' hoặc 'tuôn ra'."
+    }
+  }
+}

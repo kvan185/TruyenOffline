@@ -1,0 +1,73 @@
+{
+  "id": 60,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "Lỗi dịch tựa đề: '画风不对' nghĩa là phong cách lệch lạc/không đúng lối, 'Vẽ phong cách không đúng' nghe ngô nghê.",
+      "suggestion": "Chương 60: Cái gọi là lệch lạc phong cách"
+    },
+    "3": {
+      "issue": "Lọt tiếng Trung '挥洒自如' chưa dịch ở câu 6, hoặc câu 6 lọt cụm nguyên bản: '挥洒自如'.",
+      "suggestion": "đao pháp của Mạnh Kỳ vô cùng phóng khoáng"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt từ Hán Việt chưa dịch: '造诣' trong câu 15.",
+      "suggestion": "tạo nghệ"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Cụm 'trút sao cầm nguyệt' dịch chưa thoát ý võ hiệp so với nguyên tác '摘星拿月' (trích tinh nả nguyệt / hái sao bắt trăng).",
+      "suggestion": "hái sao bắt trăng"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch: 'mang几分 màu sắc thần dị'.",
+      "suggestion": "Chuyện xa xưa luôn mang vài phần màu sắc thần dị,"
+    },
+    "38": {
+      "issue": "Lỗi chính tả ký tự tiếng Trung/Đài Loan: 'đả kích著'.",
+      "suggestion": "đả kích"
+    },
+    "44": {
+      "issue": "Dịch chưa thoát ý cụm '人多口杂', 'hãy về phủ rồi hãy bàn chuyện này' chưa mượt mà bằng 'nơi đông người phức tạp, chuyện này cứ về phủ rồi hẵng hay'.",
+      "suggestion": "“Tiểu thư, nơi đông người phức tạp, chuyện này cứ về phủ rồi hẵng hay.” Hà Bá nhắc nhở, ánh mắt cảnh giác nhìn về phía Mạnh Kỳ."
+    },
+    "47": {
+      "issue": "Cụm '惊喜交加' bị dịch lặp nghĩa 'vừa kinh hỉ vừa kinh ngạc'.",
+      "suggestion": "“Cái gì?” Thôi Cẩm Tú mở to đôi mắt tròn xoe, vừa ngạc nhiên vừa mừng rỡ nhìn Mạnh Kỳ."
+    },
+    "52": {
+      "issue": "Cụm '灯红酒绿的长街' dịch là 'con đường dài đèn đỏ rượu xanh' nghe rất lậm văn phong convert/Trung Quốc, nên thuần Việt hóa thành 'phố dài đèn đuốc sáng trưng' hoặc 'phố phường phồn hoa'.",
+      "suggestion": "Mạnh Kỳ nhìn về phía con phố dài đèn đuốc sáng trưng phía trước, nói: “Vị ấy chưa phi thăng, tính không được là chân tiên, nhưng khi ngài ra tay toàn lực, gió cuồng gào thét, mây đen tụ lại, sấm chớp rền vang, mưa rơi lả tả, mỗi quyền ngài đánh ra, tự có cuồng phong quấn quýt, điện xà giáng từ trời, uy lực vô địch, quả thực kinh khủng.”"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán chưa dịch: '赤地百里'.",
+      "suggestion": "Có chứ, nhìn ngài bị giết… Mạnh Kỳ lẩm bẩm trong bụng: “Chưa từng, nhưng bần tăng còn nghe qua những truyền thuyết khác về tiên nhân, nói rằng hai vị tiên nhân đại chiến, đất đai khô cằn trăm dặm, đại giang đóng băng…”"
+    },
+    "56": {
+      "issue": "Đại từ nhân xưng lẫn lộn, vế đầu dùng 'hắn/họ', vế sau lại dùng 'ngài' (hắn có mục đích gì?).",
+      "suggestion": "Bên cạnh, Trương Tông Hiến, Lý Tâm Du đều khôi phục biểu cảm, cơ bản coi Mạnh Kỳ là hòa thượng kể chuyện để phụ họa cho Thôi Cẩm Tú, y có mục đích gì? Muốn kết giao với Thôi thành chủ?"
+    },
+    "57": {
+      "issue": "Cụm '亲身经历' dịch là 'trải nghiệm thân cận' không chính xác, phải là 'trải nghiệm tận mắt/tự mình trải qua'.",
+      "suggestion": "Lẩm bẩm một lúc, Thôi Cẩm Tú tỉnh lại, hỏi Mạnh Kỳ về chi tiết những gì ngài thấy và nghe, vì đó là do Mạnh Kỳ tận mắt trải qua, nên mỗi chi tiết đều chân thực đến mức khiến Trương Tông Hiến và Lý Tâm Du sinh nghi, chuyện bịa đặt mà bịa giống thật quá mức vậy sao?"
+    },
+    "61": {
+      "issue": "Câu gốc '随口说着江芷微等人平时所言的常识' dịch là 'nói ra những kiến thức thường ngày mà Giang Chỉ Vi cùng mọi người vẫn hay bàn luận' có chữ 'bàn luận' hơi nặng so với '所言' (những điều hay nói/thường nói).",
+      "suggestion": "Mạnh Kỳ cũng thuận miệng nhắc lại những điều thường ngày Giang Chỉ Vi và mọi người vẫn hay nói."
+    },
+    "65": {
+      "issue": "Từ '著' trong tiếng Trung ở đây mang nghĩa tiếp tục/tiến hành (bản thảo thiếu nét thành 着), bản dịch dùng 'tiếp tục câu chuyện' là ổn nhưng có thể mượt hơn.",
+      "suggestion": "Thôi Tiến Tú liền tiếp lời chủ đề tiên nhân mà nàng hứng thú: “Chân Định pháp sư, vị tiên nhân kia đi về hướng nào?”"
+    },
+    "74": {
+      "issue": "Dịch '写意水墨画' thành 'thủy mặc viết ý' là dịch sát từng chữ Hán, văn phong võ hiệp/tiên hiệp tiếng Việt thường gọi là tranh thủy mặc tả ý.",
+      "suggestion": "Nghĩa là ngươi tùy tiện vẽ bậy lên một bức tranh thủy mặc tả ý, nhìn vào sẽ thấy phong cách không hợp, ờ…"
+    }
+  }
+}

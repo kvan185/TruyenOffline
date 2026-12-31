@@ -1,0 +1,378 @@
+{
+  "id": 92,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 16,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 67,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第八章 真正的机会",
+      "vi": "Chương 8: Cơ hội thực sự"
+    },
+    {
+      "id": 1,
+      "cn": "一丝丝真气汇聚，行而往上，冲击著堵塞的窍穴，虚弱生病的孟奇强行支撑住精神，保持着冷静，按照冲穴法门，凝气成刺，狠狠刺向那团盘踞著自己窍穴的外来内力。",
+      "vi": "Từng luồng chân khí hội tụ, vận hành lên trên, xung kích vào các huyệt đạo bị tắc nghẽn. Mạnh Kỳ, dù thân thể suy nhược bệnh tật, vẫn cố gắng duy trì tinh thần, giữ vững sự bình tĩnh, theo pháp môn xung huyệt, ngưng khí thành mũi nhọn, hung hãn đâm vào khối ngoại lực đang chiếm cứ huyệt đạo của hắn."
+    },
+    {
+      "id": 2,
+      "cn": "噗，无形的声音响在孟奇心底，那团本就松动消解了很多的外来内力一刺之下溃不成军，穴道解开！",
+      "vi": "\"Phụt\", một tiếng vô hình vang lên trong lòng Mạnh Kỳ, khối ngoại lực vốn đã lỏng lẻo và tiêu tan phần lớn kia, chỉ một mũi đâm đã tan rã, huyệt đạo được giải khai!"
+    },
+    {
+      "id": 3,
+      "cn": "孟奇一鼓作气，真气鼓荡，急行冲穴，很快将剩余几处窍穴全部冲开。",
+      "vi": "Mạnh Kỳ lấy hết can đảm, chân khí cuồn cuộn, khẩn cấp xung huyệt, rất nhanh đã mở thông toàn bộ những huyệt đạo còn lại."
+    },
+    {
+      "id": 4,
+      "cn": "真气运转不再晦涩，虽然实力恢复不足一成，连金钟罩自行运转都办不到，但孟奇好歹恢复了行动的自由，也有一定的出手能力了。",
+      "vi": "Chân khí vận chuyển không còn trì trệ, tuy thực lực khôi phục chưa đến một phần mười, ngay cả Kim Chung Tráo tự vận hành cũng không làm nổi, nhưng Mạnh Kỳ ít nhất đã lấy lại tự do hành động, cũng có chút năng lực ra tay."
+    },
+    {
+      "id": 5,
+      "cn": "双手轻轻用力，绳子无声崩开，孟奇小心翼翼地除去最后阻碍，看向安国邪。",
+      "vi": "Hai tay khẽ dùng lực, dây thừng vô thanh đứt phựt, Mạnh Kỳ cẩn thận gỡ bỏ chướng ngại cuối cùng, nhìn về phía An Quốc Tà."
+    },
+    {
+      "id": 6,
+      "cn": "他依然盘腿而坐，双目紧闭，调息养伤，心无旁骛，衣衫换了一件，可脖子下方的伤口还是显露了出来，仿佛一条狰狞的蜈蚣，在缓慢地蠕动复原。",
+      "vi": "Đối phương vẫn ngồi kiết già, hai mắt nhắm nghiền, điều tức dưỡng thương, tâm vô tạp niệm, y phục đã thay bộ khác, nhưng vết thương dưới cổ vẫn lộ ra, tựa như một con rết hung tợn, đang chậm chạp cử động để hồi phục."
+    },
+    {
+      "id": 7,
+      "cn": "孟奇眯了眯眼睛，想着自己是使用风神腿逃走，还是趁这个机会要安国邪的命，一劳永逸！",
+      "vi": "Mạnh Kỳ nheo mắt, suy nghĩ xem nên dùng Phong Thần Thác để tẩu thoát, hay nhân cơ hội này đoạt mạng An Quốc Tà, một lần giải quyết dứt điểm!"
+    },
+    {
+      "id": 8,
+      "cn": "他知道安国邪重伤归重伤，可恢复也有大半天了，服下的疗伤丹药更是不少，此时伤势应该已经稳定，能发挥出五六成的实力，与自己舍身诀后的状况有着天壤之别。",
+      "vi": "Hắn biết An Quốc Tà tuy trọng thương, nhưng đã hồi phục hơn nửa ngày, đan dược trị thương uống vào cũng không ít, lúc này thương thế hẳn đã ổn định, có thể phát huy năm sáu phần thực lực, khác biệt trời vực so với tình trạng của hắn sau khi thi triển Xá Thân Quyết."
+    },
+    {
+      "id": 9,
+      "cn": "衡量了自己现在的实力，以及戒刀折断的现状后，孟奇自忖就算拼尽全力，罗汉拳打中要害，估计也杀不了安国邪，顶多让他伤上加伤，重伤复发，毕竟伤势稳定后，他的护体罡气肯定已经自然运转。",
+      "vi": "Cân nhắc thực lực hiện tại, cùng với việc giới đao đã gãy, Mạnh Kỳ tự nhủ rằng dù có liều mạng, La Hán Quyền đánh trúng yếu huyệt, e rằng cũng không giết được An Quốc Tà, nhiều nhất chỉ khiến hắn thương thêm, trọng thương tái phát, bởi lẽ sau khi thương thế ổn định, hộ thể cương khí của đối phương chắc chắn đã tự nhiên vận chuyển."
+    },
+    {
+      "id": 10,
+      "cn": "所以，要么再等待一下，等待自己实力恢复到三四成，要么现在就远遁。",
+      "vi": "Cho nên, hoặc là chờ thêm một lúc, đợi thực lực khôi phục ba bốn phần, hoặc là lập tức xa遁 ngay bây giờ."
+    },
+    {
+      "id": 11,
+      "cn": "而孟奇自身敢于拼命归敢于拼命，却不是鲁莽没有理智的愣头青，思考清楚后就决定选择后者，毕竟此地不宜久留。",
+      "vi": "Mạnh Kỳ tuy dám liều mạng, nhưng không phải kẻ ngông cuồng thiếu lý trí, sau khi suy nghĩ kỹ lưỡng liền quyết định chọn phương án sau, bởi lẽ nơi này không nên lưu lại lâu."
+    },
+    {
+      "id": 12,
+      "cn": "如果这个时候暴雨梨花针在就好了，孟奇看着“姿势太好，让自己有点忍不住”的安国邪，惋惜地想道，接着缓缓起身，踏着神行百变的步法，悄无声息地往后，一旦拉开距离，就毫无顾忌地施展风神腿狂奔，不再怕惊动安国邪。",
+      "vi": "Nếu lúc này có Bạo Vũ Lý Hoa Châm thì tốt biết bao, Mạnh Kỳ nhìn An Quốc Tà đang ở \"tư thế quá tốt, khiến mình có chút không kìm được\", tiếc nuối nghĩ thầm, rồi từ từ đứng dậy, bước theo bộ pháp Thần Hành Bách Biến, vô thanh vô tức lùi về phía sau, một khi đã kéo giãn khoảng cách, sẽ không còn kiêng kỵ gì mà thi triển Phong Thần Thác phi thân, không còn sợ đánh động An Quốc Tà."
+    },
+    {
+      "id": 13,
+      "cn": "突然，他眼前一花，身体一麻，愕然看见安国邪出现于自己身边。",
+      "vi": "Bỗng nhiên, trước mắt hắn hoa lên, thân thể tê dại, kinh ngạc nhìn thấy An Quốc Tà xuất hiện ngay bên cạnh mình."
+    },
+    {
+      "id": 14,
+      "cn": "“我还以为你会趁机偷袭我的，你上次暗杀我的时候，不是那么不怕死，那么一往无回吗？”安国邪似笑非笑地说道。",
+      "vi": "\"Ta còn tưởng ngươi sẽ nhân cơ hội ám sát ta, lần trước khi ngươi ám sát ta, chẳng phải ngươi không sợ chết, không quay đầu lại sao?\" An Quốc Tà cười nửa miệng nói."
+    },
+    {
+      "id": 15,
+      "cn": "孟奇惊讶失声：“你早就发现了？”",
+      "vi": "Mạnh Kỳ kinh ngạc thất thanh: \"Ngươi đã phát hiện từ lâu rồi sao?\""
+    },
+    {
+      "id": 16,
+      "cn": "“老实说，怎么折磨你，我都没有顾忌，可你知道我为什么只是封住你穴道，没用其他手段吗？”安国邪笑容浮起，在冷月照耀下显得颇为狰狞，“因为我喜欢看到别人的希望在我手上变成绝望，所以，我要给你希望，给你逃走的希望，然后在你充满希望的时候，亲手毁掉它，你现在的表情让我很满意，不枉我假装疗伤等待这么久。”",
+      "vi": "\"Thật ra, làm sao hành hạ ngươi, ta đều không kiêng dè, nhưng ngươi có biết tại sao ta chỉ phong huyệt đạo, mà không dùng thủ đoạn khác không?\" An Quốc Tà nụ cười hiện lên, dưới ánh trăng lạnh trông khá hung tợn, \"Bởi vì ta thích nhìn thấy hy vọng của người khác biến thành tuyệt vọng trong tay ta, cho nên, ta muốn cho ngươi hy vọng, cho ngươi hy vọng tẩu thoát, rồi khi ngươi tràn đầy hy vọng, ta sẽ亲手 hủy diệt nó, biểu cảm của ngươi lúc này khiến ta rất hài lòng, không uổng công ta giả vờ trị thương chờ đợi lâu như vậy.\""
+    },
+    {
+      "id": 17,
+      "cn": "心理变*态！孟奇忍不住暗骂一声，上次这么骂的人是顾小桑。",
+      "vi": "Tâm lý biến thái! Mạnh Kỳ không nhịn được thầm chửi một câu, lần trước người bị hắn chửi như vậy là Cố Tiểu Tang."
+    },
+    {
+      "id": 18,
+      "cn": "安国邪笑容满面地摇了摇头：“不，绝望还不够，小秃驴，私自偷跑是要受到惩罚的。”",
+      "vi": "An Quốc Tà cười tươi lắc đầu: \"Không, tuyệt vọng vẫn chưa đủ, tiểu trọc lốc, tự ý bỏ trốn là phải chịu trừng phạt.\""
+    },
+    {
+      "id": 19,
+      "cn": "他一边说，一边伸出右手，按在孟奇丹田之上，劲力吐出！",
+      "vi": "Hắn vừa nói, vừa đưa tay phải ra, đặt lên đan điền của Mạnh Kỳ, kình lực phun ra!"
+    },
+    {
+      "id": 20,
+      "cn": "剧痛冲脑，孟奇被金钟罩和铁布衫改造过的肌肉皮肤全部鼓起，对抗外力，但巨大实力差距之下，它们迅速瘪下，丹田仿佛被钢刀刮了一遍，寸寸碎裂。",
+      "vi": "Cơn đau kịch liệt xé toạc đầu óc, cơ nhục và da thịt của Mạnh Kỳ vốn đã được Kim Chung Tráo cùng Thiết Bố Sam cải tạo, giờ đây phồng rộp lên để chống lại ngoại lực, nhưng trước khoảng cách thực lực quá lớn, chúng nhanh chóng xẹp xuống, đan điền tựa như bị dao thép cạo qua, vỡ vụn từng tấc."
+    },
+    {
+      "id": 21,
+      "cn": "“好了，废掉你的武功算是惩罚。”安国邪神色之中洋溢着一种病态的愉悦和满足，“小秃驴，不要绝望啊，再接再厉，哈哈！”",
+      "vi": "“Được rồi, phế đi võ công của ngươi cũng coi như là hình phạt.” Trong thần sắc An Quốc Tỏa tràn ngập một niềm vui và sự thỏa mãn bệnh hoạn, “Tiểu trọc lốc, đừng tuyệt vọng, cố gắng thêm chút nữa, ha ha!”"
+    },
+    {
+      "id": 22,
+      "cn": "“你现在告诉我那门功法，就不会有这种折磨了，我会将你丢在这里，让你自生自灭，怎么样，心动了吧？”",
+      "vi": "“Ngươi chỉ cần nói cho ta bộ công pháp kia, sẽ không phải chịu đựng sự giày vò này. Ta sẽ bỏ ngươi lại đây, để ngươi tự sinh tự diệt, thế nào, động lòng rồi chứ?”"
+    },
+    {
+      "id": 23,
+      "cn": "丹田剧痛，浑身脱力之下，孟奇却没有安国邪想象的那么绝望，毕竟生死关头都走过来了，这个时候他依然保持着难得的冷静，知道就算可以交出幻形大法，安国邪也绝对不可能放过自己，于是不屑地转过头，对安国邪的要求不予回答。",
+      "vi": "Đan điền đau nhức, toàn thân kiệt sức, nhưng Mạnh Kỳ không tuyệt vọng như An Quốc Tỏa tưởng tượng. Rốt cuộc, hắn đã từng đi qua cửa ải sinh tử, lúc này vẫn giữ được sự tĩnh lặng hiếm có, biết rằng dù có giao ra Huyễn Hình Đại Pháp, An Quốc Tỏa tuyệt đối không buông tha cho mình, nên bất cần quay đầu đi, không đáp lại yêu cầu của đối phương."
+    },
+    {
+      "id": 24,
+      "cn": "安国邪嘿了一声，不再多说，重新封好孟奇穴道，坐下调息。",
+      "vi": "An Quốc Tỏa hừ một tiếng, không nói thêm, lại bịt kín huyệt đạo của Mạnh Kỳ, ngồi xuống điều tức."
+    },
+    {
+      "id": 25,
+      "cn": "“丹田被毁，他对我的戒心会降到极点，逃跑还有机会！”孟奇并没有太过纠结于武功被废的事情，在安国邪真正疗伤后，倒头就睡，努力恢复精神和体力，“没有武功的普通人”一样有办法逃走。",
+      "vi": "“Đan điền bị hủy, sự cảnh giác của hắn đối với ta sẽ giảm xuống cực điểm, chạy trốn vẫn còn cơ hội!” Mạnh Kỳ không quá bận tâm đến chuyện võ công bị phế, sau khi An Quốc Tỏa bắt đầu trị thương, liền ngả đầu xuống ngủ, nỗ lực khôi phục tinh thần và thể lực. Một “người thường” không có võ công cũng có cách để tẩu thoát."
+    },
+    {
+      "id": 26,
+      "cn": "之后几日，安国邪提着孟奇在瀚海边缘绕行，对他这种九窍齐开的高手来说，戈壁深处的妖兽、妖怪也相当危险，正常情况下，或许能闯一闯，目前身受重伤，还是绕行比较妥当。",
+      "vi": "Mấy ngày sau đó, An Quốc Tỏa kéo Mạnh Kỳ đi vòng quanh rìa Hãn Hải. Đối với một cao thủ Cửu Khiếu Tề Khai như hắn, yêu thú và yêu quái ở sâu trong sa mạc cũng vô cùng nguy hiểm, bình thường có thể liều mạng xông qua, nhưng hiện tại thân mang trọng thương, đi vòng vẫn là thượng sách."
+    },
+    {
+      "id": 27,
+      "cn": "而孟奇保持着非常合作的态度，耐心地寻觅和等待着机会。",
+      "vi": "Còn Mạnh Kỳ giữ thái độ hợp tác rất tốt, kiên nhẫn tìm kiếm và chờ đợi cơ hội."
+    },
+    {
+      "id": 28,
+      "cn": "这日，安国邪带着孟奇抵达了瀚海之中一处绿洲，这里原本是颇为繁华热闹的所在，但随着风砂侵袭，绿洲范围越来越小，环境越来越恶劣，绝大部分人不得不离开家园，另寻别的绿洲。",
+      "vi": "Hôm ấy, An Quốc Tỏa đưa Mạnh Kỳ đến một ốc đảo giữa Hãn Hải. Nơi đây vốn khá phồn hoa náo nhiệt, nhưng theo thời gian, gió cát xâm lấn, phạm vi ốc đảo ngày càng thu hẹp, môi trường ngày càng khắc nghiệt, phần lớn người dân buộc phải rời bỏ quê hương, tìm kiếm ốc đảo khác."
+    },
+    {
+      "id": 29,
+      "cn": "所以，一眼看去，这里的绿色之上始终蒙着一层灰败，树木掩映间隔中的建筑物大部分老旧破烂，只有中央处的客栈和附近房屋还算修葺得整齐干净，而在浅了许多的湖泊另外一边，有着废弃的神庙、宫殿。",
+      "vi": "Vì vậy, nhìn thoáng qua, trên nền xanh mướt luôn phủ một lớp bụi tro tàn tạ, những tòa nhà ẩn hiện giữa rặng cây phần lớn cũ nát, chỉ có quán trọ ở trung tâm và vài ngôi nhà lân cận còn được sửa sang tươm tất sạch sẽ, còn bên kia hồ nước cạn hơn nhiều là những ngôi miếu và cung điện đã bị bỏ hoang."
+    },
+    {
+      "id": 30,
+      "cn": "由于不少商队会经过此处，客栈里的生意还算不错，十几张桌子差不多都已经坐满，部分是客商、沙客打扮，部分是江湖侠客样子。",
+      "vi": "Do nhiều đoàn thương đội thường xuyên qua lại, việc kinh doanh trong quán trọ vẫn khá ổn, hơn mười chiếc bàn gần như đã kín chỗ, một phần là thương khách, sa khách, một phần mang dáng dấp giang hồ hiệp khách."
+    },
+    {
+      "id": 31,
+      "cn": "其中一桌，坐着四位一看就是侠少侠女的年轻人，他们意气飞扬，踌躇滿志，似乎整个江湖正等待着他们征服，分外引人瞩目。",
+      "vi": "Trong đó, một bàn có bốn người trẻ tuổi, nhìn là biết là hiệp thiếu hiệp nữ, họ khí phách ngạo nghễ, đầy tham vọng, dường như cả giang hồ đang chờ đợi họ chinh phục, vô cùng thu hút ánh nhìn."
+    },
+    {
+      "id": 32,
+      "cn": "踏进客栈时，孟奇第一眼看到的就是他们，不是因为他们劲装打扮显眼，而是其中一个男子，手背上镶嵌著一朵冰晶的雪花，腰间长剑比正常尺寸短了七寸，狭窄怪异。",
+      "vi": "Khi bước vào quán trọ, điều đầu tiên Mạnh Kỳ nhìn thấy chính là họ, không phải vì trang phục gọn gàng nổi bật, mà là một nam tử trong số đó, trên mu tay gắn một bông tuyết bằng băng tinh, thanh trường kiếm ở thắt lưng ngắn hơn kích thước thường bảy tấc, hình dáng hẹp và kỳ dị."
+    },
+    {
+      "id": 33,
+      "cn": "这一切只说明一件事情，他是雪山派获得下山游历资格的弟子！",
+      "vi": "Tất cả những điều này chỉ nói lên một điều: Hắn là đệ tử của Tuyết Sơn Phái đã đạt được tư cách xuống núi du lịch!"
+    },
+    {
+      "id": 34,
+      "cn": "只有雪山派，才用的是这种形制的长剑，也只有他们，才会在下山游历的弟子手背上镶嵌冰晶雪花，作为门派标志。",
+      "vi": "Chỉ có Tuyết Sơn Phái mới sử dụng loại trường kiếm có hình thức này, và cũng chỉ có họ mới gắn bông tuyết băng tinh lên mu tay của đệ tử xuống núi du lịch, như một biểu tượng của môn phái."
+    },
+    {
+      "id": 35,
+      "cn": "而作为持剑六派之一，作为与金刚寺等争雄西域的武道大宗，雪山派下山云游的弟子至少开了两窍。",
+      "vi": "Và với tư cách là một trong Lục Phái Trì Kiếm, là một võ đạo đại tông tranh hùng với Kim Cang Tự và các thế lực khác tại Tây Vực, đệ tử xuống núi vân du của Tuyết Sơn Phái ít nhất cũng đã Khai Khiếu hai khiếu."
+    },
+    {
+      "id": 36,
+      "cn": "这是一个机会，孟奇默默对自己说道。",
+      "vi": "Đây là một cơ hội, Mạnh Kỳ thầm nói với bản thân."
+    },
+    {
+      "id": 37,
+      "cn": "安国邪外形特异，甫入客栈就引来一道道目光，那位雪山派弟子也不例外，可他旋即皱起了眉头，似乎认出了安国邪的身份，然后，他若无其事地与同伴交流起来。",
+      "vi": "An Quốc Tỏa ngoại hình dị thường, vừa bước vào quán trọ đã thu hút vô số ánh mắt, vị đệ tử Tuyết Sơn Phái cũng không ngoại lệ, nhưng hắn lập tức nhíu mày, dường như nhận ra thân phận của An Quốc Tỏa, rồi như không có chuyện gì xảy ra, bắt đầu trò chuyện với đồng bạn."
+    },
+    {
+      "id": 38,
+      "cn": "与少林不同，雪山派就在西域，安国邪能不招惹他们，自然不会招惹，拽著孟奇到了角落，点菜休息。",
+      "vi": "Khác với Thiếu Lâm, Tuyết Sơn Phái chính là ở Tây Vực, An Quốc Tỏa có thể không gây sự với họ, tự nhiên sẽ không gây sự, kéo Mạnh Kỳ đến góc phòng, gọi đồ ăn và nghỉ ngơi."
+    },
+    {
+      "id": 39,
+      "cn": "孟奇仔细看了看雪山派弟子那桌，发现除他之外，还有两男一女，女的娇小玲珑，五官秀气，谈不上多漂亮，却分外让人觉得亲近，一个男的著黑色劲装，个头很高，五官普通，正笑容满面地与雪山派弟子说话，另外一个男的，穿着打扮、外形相貌都像文弱书生，可鼓起的太阳穴说明他实力并不低，孟奇怀疑他们都已经开窍了。",
+      "vi": "Mạnh Kỳ cẩn thận quan sát bàn của đệ tử Tuyết Sơn Phái, phát hiện ngoài hắn ra, còn có hai nam một nữ. Người nữ nhỏ nhắn xinh xắn, ngũ quan thanh tú, không đến mức quá đẹp, nhưng lại khiến người ta cảm thấy thân thiện, một người nam mặc bộ đồ đen gọn gàng, thân hình cao lớn, ngũ quan bình thường, đang cười tươi rói nói chuyện với đệ tử Tuyết Sơn Phái, còn người nam kia, ăn mặc và ngoại hình đều giống một thư sinh văn nhược, nhưng thái dương phồng lên cho thấy thực lực không hề thấp, Mạnh Kỳ nghi ngờ họ đều đã Khai Khiếu."
+    },
+    {
+      "id": 40,
+      "cn": "而那雪山派弟子，身着白衣，长相平凡，鼻梁很高，气质带着几分清冷。",
+      "vi": "Còn tên đệ tử Tuyết Sơn Phái kia, khoác trên mình bạch y, dung mạo bình thường, sống mũi cao, khí chất mang vài phần thanh lãnh."
+    },
+    {
+      "id": 41,
+      "cn": "“雪山派并无恶名在外，不知道会不会伸下援手……”孟奇暗自想道，但他并没有鲁莽求救，毕竟不是每个大派弟子都像江芷微和自己，能了悟真意，搏命手段强横，哪怕那位雪山派弟子已经开了四窍，其他人若只是初步开窍，联手也未必是受伤的安国邪对手——哭老人的传承亦是不凡，不比大派普通嫡传差多少，安国邪又是九窍齐开的高手，境界高很多。",
+      "vi": "“Tuyết Sơn Phái không có ác danh ngoài kia, không biết có chịu ra tay tương trợ hay không...” Mạnh Kỳ thầm nghĩ, nhưng hắn không hề mạo muội cầu cứu, bởi lẽ không phải đệ tử đại phái nào cũng giống như Giang Chỉ Vi và bản thân hắn, có thể liễu ngộ chân ý, sở hữu thủ đoạn đoạt mệnh cường hoành. Cho dù vị đệ tử Tuyết Sơn Phái kia đã khai được tứ khiếu, nhưng những người khác nếu chỉ mới sơ khai khiếu, liên thủ cũng chưa chắc đã là đối thủ của An Quốc Xế đang bị thương — di truyền của lão khóc cũng phi phàm, không kém gì đệ tử chính truyền bình thường của đại phái, mà An Quốc Xế lại là cao thủ cửu khiếu tề khai, cảnh giới cao hơn rất nhiều."
+    },
+    {
+      "id": 42,
+      "cn": "他默默吃着食物，趁安国邪不注意，偷偷咬破食指，在自己这面的桌腿上悄悄写下“救命”两字。",
+      "vi": "Hắn lặng lẽ dùng bữa, thừa lúc An Quốc Xế không để ý, lén cắn vỡ ngón trỏ, dùng máu viết hai chữ “cứu mạng” lên chân bàn phía bên mình."
+    },
+    {
+      "id": 43,
+      "cn": "等到用过晚饭，安国邪背身往客栈楼上走去时，孟奇抓住机会，侧头看着那几位年轻侠客，嘴巴张开，比出“救命”的口形，并往自己坐过的方桌挥手。",
+      "vi": "Chờ đến khi dùng xong bữa tối, An Quốc Xế quay lưng đi lên lầu khách quán, Mạnh Kỳ nắm lấy cơ hội, nghiêng đầu nhìn mấy vị thiếu niên hiệp khách, há miệng ra, làm khẩu hình “cứu mạng”, đồng thời vẫy tay về phía chiếc bàn vuông mà hắn từng ngồi."
+    },
+    {
+      "id": 44,
+      "cn": "连续三遍，他转过头，跟着安国邪往上。",
+      "vi": "Liên tục ba lần, hắn quay đầu lại, theo An Quốc Xế đi lên."
+    },
+    {
+      "id": 45,
+      "cn": "他不求对方能看懂自己的口形，只是引起他们注意，从而发现桌脚上写的“救命”二字，然后在认得安国邪身份的情况下，邀请足够分量的帮手来救援。",
+      "vi": "Hắn không cầu đối phương có thể hiểu được khẩu hình của mình, chỉ muốn thu hút sự chú ý, từ đó phát hiện hai chữ “cứu mạng” viết trên chân bàn, rồi trong trường hợp nhận ra thân phận An Quốc Xế, mời đủ lượng người có thực lực đến cứu viện."
+    },
+    {
+      "id": 46,
+      "cn": "走了几步，安国邪突然顿住，笑着对孟奇道：“唉，还是住破庙习惯。”",
+      "vi": "Đi được vài bước, An Quốc Xế bỗng nhiên dừng lại, cười nói với Mạnh Kỳ: “Ài, vẫn là ở miếu nát quen hơn.”"
+    },
+    {
+      "id": 47,
+      "cn": "说完，他拉着孟奇走出客栈，穿过树林，绕过湖泊，走进了一座破败的神庙。",
+      "vi": "Nói xong, hắn kéo Mạnh Kỳ đi ra khỏi khách quán, xuyên qua rừng cây, vòng qua hồ nước, tiến vào một ngôi miếu thần hoang phế."
+    },
+    {
+      "id": 48,
+      "cn": "看着安国邪离开，雪山派弟子等人果不其然皱起了眉头，去孟奇坐过的方桌查看了一下。",
+      "vi": "Nhìn An Quốc Xế rời đi, đệ tử Tuyết Sơn Phái và những người khác quả nhiên nhíu mày, đi đến chiếc bàn vuông mà Mạnh Kỳ từng ngồi để kiểm tra."
+    },
+    {
+      "id": 49,
+      "cn": "“他是向我们求教。”文弱书生低声说道，随手擦去了血字，“傅兄，要援手吗？”",
+      "vi": "“Hắn đang cầu giáo chúng ta.” Văn nhược thư sinh khẽ nói, tiện tay lau đi những chữ viết bằng máu, “Phu huynh, có cần ra tay không?”"
+    },
+    {
+      "id": 50,
+      "cn": "被称为傅兄的雪山派弟子皱眉道：“那是‘白头秃鹫’，我们力有未逮，而且那和尚身份不明，说不得是邪魔外道自相残杀呢？”",
+      "vi": "Đệ tử Tuyết Sơn Phái được gọi là Phu huynh nhíu mày nói: “Đó là ‘Bạch Đầu Túc Cưu’, chúng ta lực có hạn, hơn nữa tên tăng nhân kia thân phận bất minh, biết đâu là tà ma ngoại đạo tự tương tàn sát?”"
+    },
+    {
+      "id": 51,
+      "cn": "他不太乐意以身犯险。",
+      "vi": "Hắn không mấy vui vẻ khi phải mạo hiểm thân mình."
+    },
+    {
+      "id": 52,
+      "cn": "听见是白头秃鹫，少女和黑衣劲装男子都摇头对文弱书生道：“顾公子，莫要逞强，虽然行侠仗义是我们的目标，但也不能做明知必死的事情，到了下一处绿洲，我们联络几位前辈再来救援可好？”",
+      "vi": "Nghe là Bạch Đầu Túc Cưu, thiếu nữ và nam tử mặc hắc y kình trang đều lắc đầu, nói với văn nhược thư sinh: “Cố công tử, đừng có khoe khoang, tuy rằng hành hiệp trượng nghĩa là mục tiêu của chúng ta, nhưng cũng không thể làm những việc biết rõ là sẽ chết. Đến ốc đảo tiếp theo, chúng ta liên lạc vài vị tiền bối rồi lại đến cứu viện được không?”"
+    },
+    {
+      "id": 53,
+      "cn": "“我省的，我不会鲁莽的，但须得弄清楚那和尚的身份，才好邀请前辈出手。”顾公子沉吟了一下道，“今晚我去打探一下，争取有所收获。”",
+      "vi": "“Ta hiểu, ta sẽ không mạo muội, nhưng phải làm rõ thân phận tên tăng nhân kia, mới có thể mời tiền bối ra tay.” Cố công tử trầm ngâm một lúc rồi nói, “Tối nay ta sẽ đi dò la, cố gắng thu được chút manh mối.”"
+    },
+    {
+      "id": 54,
+      "cn": "“好吧，你得小心。”雪山派弟子板着脸道。",
+      "vi": "“Được rồi, ngươi phải cẩn thận.” Đệ tử Tuyết Sơn Phái nghiêm mặt nói."
+    },
+    {
+      "id": 55,
+      "cn": "…………",
+      "vi": "…………"
+    },
+    {
+      "id": 56,
+      "cn": "破庙内，孟奇刚刚坐下，安国邪就走了过来，呵呵笑道：“你觉得他们会来救你吗？”",
+      "vi": "Trong miếu nát, Mạnh Kỳ vừa ngồi xuống, An Quốc Xế đã bước tới, ha hả cười nói: “Ngươi nghĩ họ sẽ đến cứu ngươi sao?”"
+    },
+    {
+      "id": 57,
+      "cn": "又被他发现了？孟奇略微惊讶，但立刻收敛住了神色，不言不语。",
+      "vi": "Lại bị hắn phát hiện? Mạnh Kỳ hơi kinh ngạc, nhưng lập tức thu liễm thần sắc, không nói lời nào."
+    },
+    {
+      "id": 58,
+      "cn": "“就是这种表情。”安国邪愉悦地说道，接着蹲了下来，拿起孟奇的右手，仔细打量，“刚才就是这只手写的血字吧？”",
+      "vi": "“Chính là biểu cảm này.” An Quốc Xế vui vẻ nói, rồi quỳ xuống, cầm lấy tay phải của Mạnh Kỳ, cẩn thận quan sát, “Vừa rồi chính là bàn tay này viết chữ máu phải không?”"
+    },
+    {
+      "id": 59,
+      "cn": "“你要做什么？”孟奇发现他表情里透出疯狂的意味。",
+      "vi": "“Ngươi muốn làm gì?” Mạnh Kỳ phát hiện trong biểu cảm của hắn toát ra ý vị điên cuồng."
+    },
+    {
+      "id": 60,
+      "cn": "“我想做什么？只要你交出功法，我什么都不做，还会放了你，若不然，我会一寸寸捏断你的右手。”安国邪一脸你最好不要答应的表情。",
+      "vi": "“Ta muốn làm gì? Chỉ cần ngươi giao ra công pháp, ta sẽ không làm gì cả, còn thả ngươi đi. Nếu không, ta sẽ bóp gãy từng tấc xương tay phải của ngươi.” An Quốc Xạ mang vẻ mặt đầy uy hiếp, như thể đang nói: “Ngươi tốt nhất đừng đồng ý.”"
+    },
+    {
+      "id": 61,
+      "cn": "孟奇咬着牙，冷笑道：“请自便。”",
+      "vi": "Mạnh Kỳ nghiến răng, cười lạnh: “Xin mời.”"
+    },
+    {
+      "id": 62,
+      "cn": "安国邪哈哈大笑，双手用力，一寸寸地捏碎著孟奇右手的骨头。",
+      "vi": "An Quốc Xạ cười ha hả, hai tay dùng lực, từng tấc từng tấc bóp nát xương tay phải của Mạnh Kỳ."
+    },
+    {
+      "id": 63,
+      "cn": "这种痛苦直钻心头，孟奇差点就晕了过去，之后更是折磨，仿佛受了一遍十大酷刑。",
+      "vi": "Nỗi đau thấu tận tâm can, Mạnh Kỳ suýt nữa đã ngất lịm, sau đó càng thêm thống khổ, tựa như vừa trải qua mười đại cực hình."
+    },
+    {
+      "id": 64,
+      "cn": "“下次就是左手了，然后左腿，右腿，子孙根……”安国邪满意地收回手，再次谨慎地封住孟奇穴道，然后自行打坐休息去了。",
+      "vi": "“Lần tới sẽ là tay trái, rồi chân trái, chân phải, dương vật…” An Quốc Xạ hài lòng thu tay về, cẩn thận phong huyệt đạo của Mạnh Kỳ một lần nữa, rồi tự mình ngồi thiền nghỉ ngơi."
+    },
+    {
+      "id": 65,
+      "cn": "孟奇躺在香桌前，右手毫无知觉了，只有一阵阵疼痛让他半昏半醒。",
+      "vi": "Mạnh Kỳ nằm trước bàn hương, tay phải hoàn toàn mất cảm giác, chỉ có từng cơn đau nhức khiến hắn nửa mê nửa tỉnh."
+    },
+    {
+      "id": 66,
+      "cn": "还有机会，他竭力告诉自己。",
+      "vi": "Vẫn còn cơ hội, hắn gắng sức tự nhủ."
+    },
+    {
+      "id": 67,
+      "cn": "昏昏沉沉之中，孟奇眼前一黑，旋即听到了一道惊讶的女声：",
+      "vi": "Trong trạng thái mơ hồ, trước mắt Mạnh Kỳ tối sầm,旋即 nghe thấy một giọng nữ kinh ngạc:"
+    },
+    {
+      "id": 68,
+      "cn": "“小和尚，你怎么弄成了这幅鬼样子？”",
+      "vi": "“Tiểu tăng, sao ngươi lại thành bộ dạng quỷ quái thế này?”"
+    },
+    {
+      "id": 69,
+      "cn": "“申请治疗，善功从我这里扣，我拿身上丹药换取善功。”",
+      "vi": "“Xin chữa trị, Thiện Công trừ từ tài khoản của ta, ta dùng đan dược trên người đổi lấy Thiện Công.”"
+    },
+    {
+      "id": 70,
+      "cn": "孟奇嘴角挤出一丝微笑，机会来了！",
+      "vi": "Khóe miệng Mạnh Kỳ gượng nở một nụ cười, cơ hội đã đến!"
+    }
+  ]
+}

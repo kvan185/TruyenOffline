@@ -1,0 +1,57 @@
+{
+  "id": 143,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 5,
+  "flagged_count": 12,
+  "flagged": {
+    "11": {
+      "issue": "Thiếu dấu phẩy phân tách mệnh đề dẫn nhập và hành động của nhân vật",
+      "suggestion": "Tên đầu mục cũng là người hung hãn, đối mặt với nhát chém đã không kịp né tránh ấy, hắn..."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Cụm 'từ trong tim bốc lên, ác ý sinh ra nơi can đảm' thuần chất văn bản dịch sát nghĩa đen, đọc cứng nhắc và lậm cấu trúc Hán ngữ.",
+      "suggestion": "giận từ tâm sinh, ác từ gan nảy"
+    },
+    "43": {
+      "issue": "Cụm 'kiên nhẫn đầy đủ mà chờ' nghe gượng gạo, không thuần Việt.",
+      "suggestion": "vô cùng kiên nhẫn chờ đợi"
+    },
+    "48": {
+      "issue": "Cụm 'trong trường hợp có chuẩn bị' văn phong hơi giống văn bản hành chính, chưa hợp ngữ cảnh tiên hiệp.",
+      "suggestion": "khi đã có sự phòng bị"
+    },
+    "52": {
+      "issue": "Từ 'sắc bén' đặt sau 'hàn quang' nghe rất lạ và lạc điệu đối với văn phong võ hiệp.",
+      "suggestion": "lấp lánh hàn quang cùng sắc bén sát khí"
+    },
+    "58": {
+      "issue": "Lỗi dịch tên võ công: 'Phong Thần Thác' là sai, bản dịch chuẩn là Phong Thần Cước.",
+      "suggestion": "Phong Thần Cước"
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '窍' trong từ 'Thất T窍 cao thủ'.",
+      "suggestion": "Cao thủ Thất Khiếu"
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '窍' trong từ 'cao thủ Thất T窍'.",
+      "suggestion": "Cao thủ Thất Khiếu"
+    },
+    "63": {
+      "issue": "Dịch tên chiêu thức '锦绣红尘' thành 'Thêu Hoa Hồng Trần' chưa sát nghĩa, '锦绣' là cẩm tú, gấm vóc hoa lệ.",
+      "suggestion": "Cẩm Tú Hồng Trần giáng thế!"
+    }
+  }
+}

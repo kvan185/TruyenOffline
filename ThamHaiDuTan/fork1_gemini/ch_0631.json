@@ -1,0 +1,73 @@
+{
+  "id": 631,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "16": {
+      "issue": "Dịch sót/nhầm lẫn từ '方舟' thành 'Nô-ê' (thuyền Noah).",
+      "suggestion": "Tôi hiểu sự cảnh giác của cậu, nhưng vào lúc này thì khả năng đó không cao... kế hoạch ban đầu của tôi vẫn là gặp gỡ những người trên con tàu hành hương kia"
+    },
+    "17": {
+      "issue": "Dịch sót/nhầm lẫn '巡礼方舟' thành 'tàu Nô-ê'.",
+      "suggestion": "Vừa nói, anh ta vừa từ từ điều khiển Tàu Mất Tích tiến về phía con tàu hành hương khổng lồ ở không xa, đồng thời càng thêm thận trọng quan sát động tĩnh của tàu hành hương cùng các chiến hạm xung quanh..."
+    },
+    "19": {
+      "issue": "Dịch sót/nhầm lẫn '方舟' thành 'tàu Nô-ê'.",
+      "suggestion": "Hơn nữa, Duncan tin rằng những người trên con tàu hành hương kia cũng đang lo lắng điều tương tự — họ đã gửi lời mời đến Tàu Mất Tích, nhưng họ có sợ hãi không?"
+    },
+    "25": {
+      "issue": "Từ 'những kẻ theo đuổi mình' chưa mượt khi dịch từ 追随者 trong ngữ cảnh tín đồ/người đi theo một nhân vật tôn kính.",
+      "suggestion": "những người đi theo ông"
+    },
+    "30": {
+      "issue": "Cụm 'Thuyền Phương Trượng Tuần Lễ' lủng củng và dùng từ Hán Việt thô.",
+      "suggestion": "Tàu tuần lễ"
+    },
+    "31": {
+      "issue": "Cụm 'Thuyền Phương Trượng Tuần Lễ' lủng củng.",
+      "suggestion": "tàu tuần lễ"
+    },
+    "32": {
+      "issue": "Cụm 'Thuyền Phương Trượng của Học viện' lủng củng.",
+      "suggestion": "tàu của học viện"
+    },
+    "45": {
+      "issue": "Dùng từ 'hắn' không đồng nhất với xưng hô 'anh' ở các câu trước, và nguyên tác dùng '他' không phân biệt.",
+      "suggestion": "Thay 'hắn' thành 'anh' cho nhất quán ngôi kể."
+    },
+    "46": {
+      "issue": "Dịch '方舟舰' thành 'tàu Argo' là sai lệch so với nguyên tác và các câu khác (đang dịch là 'phương trượng hạm' hoặc 'tàu方舟').",
+      "suggestion": "Thay 'tàu Argo' thành 'tàu phương trượng' hoặc 'phương trượng hạm'."
+    },
+    "47": {
+      "issue": "Dịch '方舟舰' thành 'tàu Argo'.",
+      "suggestion": "Thay 'tàu Argo' thành 'tàu phương trượng'."
+    },
+    "48": {
+      "issue": "Dùng lẫn lộn 'anh' và 'hắn' cho Duncan.",
+      "suggestion": "Thay 'hắn' thành 'anh'."
+    },
+    "49": {
+      "issue": "Dùng lẫn lộn 'anh' và 'hắn' cho Duncan.",
+      "suggestion": "Thay 'hắn' thành 'anh'."
+    },
+    "50": {
+      "issue": "Dịch '方舟舰' thành 'tàu Argo'.",
+      "suggestion": "Thay 'tàu Argo' thành 'tàu phương trượng'."
+    },
+    "54": {
+      "issue": "Dùng 'hắn' cho Duncan.",
+      "suggestion": "Thay 'hắn' thành 'anh'."
+    },
+    "55": {
+      "issue": "Dịch '方舟舰' thành 'tàu Argo'.",
+      "suggestion": "Thay 'tàu Argo' thành 'tàu phương trượng'."
+    },
+    "58": {
+      "issue": "Dùng 'hắn' cho Duncan.",
+      "suggestion": "Thay 'hắn' thành 'anh'."
+    }
+  }
+}

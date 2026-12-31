@@ -1,0 +1,37 @@
+{
+  "id": 848,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Thứ tự trạng ngữ 'cười无奈' ngược cấu trúc tự nhiên.",
+      "suggestion": "cười một cách bất đắc dĩ"
+    },
+    "10": {
+      "issue": "Cụm 'giữa biển ồn ào' dịch chưa chuẩn xác nghĩa từ '欢呼声' (tiếng hò reo/hoan hô).",
+      "suggestion": "giữa tiếng hò reo của cả con tàu"
+    },
+    "18": {
+      "issue": "Lọt ký tự lỗi hiển thị (飘飘****).",
+      "suggestion": "lơ lửng bay lên"
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi từ Duncan thành Chu Minh.",
+      "suggestion": "Duncan siết chặt bánh lái trong tay"
+    },
+    "31": {
+      "issue": "Lỗi lặp từ và diễn đạt câu hỏi 'Có sẽ có một vệt sáng chói lòa không?' nghe lủng củng.",
+      "suggestion": "Sẽ có một vệt sáng chói lòa phải không?"
+    },
+    "34": {
+      "issue": "Dùng 'bên cạnh' lặp lại ý nghĩa gần gũi trong ngữ cảnh, có thể mượt hơn.",
+      "suggestion": "Nina gần đó"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '余光' trong câu dịch.",
+      "suggestion": "Trong tia nhìn cuối cùng ở khóe mắt..."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 690,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "世界之创 dịch thành Sáng Thế Giới là sai nghĩa, nên dịch là Vết Nứt Thế Giới hoặc Vết Thương Thế Giới.",
+      "suggestion": "vết nứt của thế giới"
+    },
+    "6": {
+      "issue": "Dùng từ 'ít nhất' chưa chính xác với '起码多了一倍' (ít nhất gấp đôi/nhiều hơn gấp đôi).",
+      "suggestion": "Hôm nay bên ngoài nhiều hơn ít nhất gấp đôi số lượng Người Thủ Vệ"
+    },
+    "13": {
+      "issue": "Tên nhân vật 露克蕾西娅 (Lucille/Lucretia) trong các chương trước thường dịch là Lucretia, đổi thành Lucrèce tạo sự bất nhất.",
+      "suggestion": "Lucretia"
+    },
+    "17": {
+      "issue": "Cụm 'một nụ cười vô hại với cả người lẫn thú' bịa thêm từ 'với cả người lẫn thú' không có trong bản gốc (人畜无害 = vô hại với người và vật / vô hại / ngây thơ vô hại).",
+      "suggestion": "nở một nụ cười vô hại."
+    },
+    "18": {
+      "issue": "Lỗi chính tả: '报障' bị dịch thành 'báo lỗi' nhưng chính tả tiếng Việt là 'bảo chướng' hoặc tiếng Trung là 'báo chướng/sự cố', tuy nhiên từ 'báo lỗi' có thể chấp nhận được nhưng '报障' thường là sự cố/trục trặc. Dù sao 'báo lỗi' tạm ổn, nhưng nếu tra chuẩn thì là sự cố.",
+      "suggestion": "tín hiệu trục trặc"
+    },
+    "26": {
+      "issue": "Đại từ 'cô' không phù hợp với Ai (con chim bồ câu đực/giống đực hoặc vật nuôi chung chung), trong khi câu 27 dịch đúng là 'hầm cô luôn' nhưng Ai là chim.",
+      "suggestion": "Đổi 'cô' thành 'mày' hoặc 'nó' cho nhất quán với văn cảnh vật nuôi."
+    },
+    "27": {
+      "issue": "Dùng từ 'cô' cho Ai (con chim).",
+      "suggestion": "Đổi 'cô' thành 'mày'."
+    },
+    "45": {
+      "issue": "Tên nhân vật 'Ted Lyle' ở câu [41] bị đổi thành 'Ted Rile' ở câu [45], [47], [51], [54], gây không nhất quán.",
+      "suggestion": "Ted Lyle"
+    },
+    "46": {
+      "issue": "Đại từ xưng hô nhảy ngôi bất nhất ('tôi' ở [42], [44]; 'ngươi' ở [46]).",
+      "suggestion": "Tôi biết cái quái gì, dù sao thì ‘con người’ trong điều kiện nhất định cũng có thể biến thành dị thường, anh nghĩ tôi là người thì cứ nghĩ vậy đi."
+    }
+  }
+}

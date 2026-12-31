@@ -1,0 +1,41 @@
+{
+  "id": 626,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Chữ '呼叫' ở đây mang nghĩa liên lạc, gọi (để truyền tin), dịch là 'Gọi tên' chưa chính xác ngữ cảnh liên lạc.",
+      "suggestion": "Chương 626: Gọi liên lạc"
+    },
+    "8": {
+      "issue": "Cụm 'bóng cây rợp bóng' bị lặp từ (bóng), nguyên tác '树影婆娑' là bóng cây lay động múa lượn.",
+      "suggestion": "Morris ngẩng đầu nhìn ra ngoài con phố với những bóng cây lay động trong gió"
+    },
+    "30": {
+      "issue": "Dịch thừa 'nhìn chằm chằm vào thân hình mảnh khảnh của' trong khi bản gốc chỉ là 'nhìn thiếu nữ精灵 đang nằm trên giường bệnh'.",
+      "suggestion": "Duncan khẽ nhíu mày, cùng Heidi đứng trong phòng bệnh, nhìn thiếu nữ người tiên đang nằm trên giường bệnh."
+    },
+    "33": {
+      "issue": "Dịch nhầm đại từ chỉ ngôi '后者' (người sau/nữ bệnh nhân) thành 'cô ta', không phù hợp với văn phong trang trọng của tiểu thuyết.",
+      "suggestion": "Toàn bộ cơ thể thiếu nữ toát lên một chất liệu mơ hồ, hư ảo, tựa như một ảo ảnh có thể tan biến bất cứ lúc nào, chỉ vừa đủ giữ lại hình dáng con người để “lưu lại” trên chiếc giường này."
+    },
+    "35": {
+      "issue": "Đoạn đầu câu dịch '他' (hắn/nó - chỉ bệnh nhân nói chung) thành 'Cô ấy', nhưng ở giữa và cuối câu lại chuyển thành 'họ'/'những người tiên này', dẫn đến nhảy ngôi và không nhất quán giới tính.",
+      "suggestion": "“Bọn họ đang biến mất, rời khỏi chiều kích thực tại của chúng ta theo một cách khó hiểu — đây không còn là tình huống mà ‘thầy thuốc tâm thần’ có thể xử lý được. Tôi đã sử dụng một số biện pháp thuộc lĩnh vực siêu phàm, nhưng cũng chỉ có thể miễn cưỡng giữ lại ý thức của họ ở ‘phía này’, nhằm làm chậm tiến trình ‘biến mất’ đó,” Heidi tiếp tục nói sau lưng Duncan, “Trên một bệnh nhân có triệu chứng nhẹ hơn, tôi đã thử đọc suy nghĩ, nhưng phát hiện ra tâm trí của họ đang bị một thứ gì đó... khổng lồ hơn dần dần ‘hút đi’, giống như có một xoáy nước, đang ‘kéo’ những người tiên này từ tinh thần đến thể xác ra khỏi thế giới thực tại.”"
+    },
+    "40": {
+      "issue": "Câu dịch bị cứng và lậm cấu trúc Hán ngữ (phân chia một phần chú ý)",
+      "suggestion": "Duncan liền phân tán một phần sự chú ý, quan sát tình hình ở đằng xa —"
+    },
+    "43": {
+      "issue": "Dịch thiếu từ (còn thiếu chữ 'chính') và tên nhân vật Lucetta sai chính tả theo từ điển",
+      "suggestion": "Tình hình bên trong Cảng Gió Nhẹ vẫn là một mảng hỗn loạn, khu rừng rậm rạp đối với cư dân chính trong thành bang giống như một địa ngục xanh vô tận..."
+    },
+    "62": {
+      "issue": "Dịch sai từ '沉睡' (trầm thụy/ngủ say) thành 'thức ngủ'",
+      "suggestion": "chìm vào trạng thái “ngủ say”"
+    }
+  }
+}

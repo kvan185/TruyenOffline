@@ -4,6 +4,8 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import type { ChapterMeta } from '@/lib/novels';
 import { getNovelProgress } from '@/lib/readingProgress';
+import { getCachedChapterIds } from '@/lib/offlineVault';
+import { runWhenIdle } from '@/lib/idle';
 
 interface ChapterTocProps {
   slug: string;
@@ -17,13 +19,32 @@ export default function ChapterToc({ slug, chapters }: ChapterTocProps) {
   const [reverse, setReverse] = useState(false);
   const [pageIdx, setPageIdx] = useState(0);
   const [lastReadId, setLastReadId] = useState<number | null>(null);
+  const [cachedIds, setCachedIds] = useState<Set<number>>(() => new Set());
 
   useEffect(() => {
     const progress = getNovelProgress(slug);
     if (progress) {
       setLastReadId(progress.chapterId);
+      const pos = chapters.findIndex((c) => c.id === progress.chapterId);
+      if (pos >= 0) {
+        setPageIdx(Math.floor(pos / PAGE_SIZE));
+      }
     }
-  }, [slug]);
+
+    let cancelled = false;
+    const syncCached = () => {
+      void getCachedChapterIds(slug).then((ids) => {
+        if (!cancelled) setCachedIds(ids);
+      });
+    };
+    const cancelIdle = runWhenIdle(syncCached, 500);
+    window.addEventListener('offline-vault-changed', syncCached);
+    return () => {
+      cancelled = true;
+      cancelIdle();
+      window.removeEventListener('offline-vault-changed', syncCached);
+    };
+  }, [slug, chapters]);
 
   const ordered = useMemo(() => {
     return reverse ? [...chapters].reverse() : chapters;
@@ -82,7 +103,7 @@ export default function ChapterToc({ slug, chapters }: ChapterTocProps) {
               setPageIdx(0);
             }}
           >
-            {reverse ? 'Mới → Cũ' : 'Cũ → Mới'}
+            {reverse ? '↓ Mới → Cũ' : '↑ Cũ → Mới'}
           </button>
         </div>
       </div>
@@ -114,6 +135,7 @@ export default function ChapterToc({ slug, chapters }: ChapterTocProps) {
         <div className="toc-grid">
           {visible.map((ch) => {
             const isLastRead = lastReadId === ch.id;
+            const isCached = cachedIds.has(ch.id);
             return (
               <Link
                 key={ch.id}
@@ -125,9 +147,13 @@ export default function ChapterToc({ slug, chapters }: ChapterTocProps) {
                   <span className="toc-title-vi">{ch.title_vi}</span>
                   {ch.title_cn && <span className="toc-title-cn">{ch.title_cn}</span>}
                 </div>
-                {isLastRead && (
+                {(isLastRead || isCached) && (
                   <div className="toc-item-tags">
-                    <span className="tag-reading">Đang đọc</span>
+                    {isLastRead ? (
+                      <span className="tag-reading">Đang đọc</span>
+                    ) : (
+                      <span className="tag-offline">✓ Off</span>
+                    )}
                   </div>
                 )}
               </Link>

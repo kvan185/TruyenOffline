@@ -1,0 +1,97 @@
+{
+  "id": 112,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 3,
+  "flagged_count": 22,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '魔焰' và dịch lộn '魔坟' thành 'Ma Tuyền'.",
+      "suggestion": "Đỉnh Thánh Hỏa Sơn, ma mộ đang bốc cháy ma diễm từng tấc nứt toác, ma khí trong cơ thể vô số đệ tử Ma Giáo tuôn ra từng luồng, tan biến giữa hư không."
+    },
+    "3": {
+      "issue": "Dịch lộn '魔坟' thành 'Ma Tuyền' và cấu trúc dịch lủng củng.",
+      "suggestion": "Ma mộ hoàn toàn sụp đổ, bốn đại bảo binh bay ngược ra, hướng về phía chủ nhân của mình."
+    },
+    "10": {
+      "issue": "Lậm cấu trúc Hán '怎一个...能够形容！'",
+      "suggestion": "Thật là đầu voi đuôi chuột không sao tả nổi!"
+    },
+    "11": {
+      "issue": "Cụm 'vô số lần kinh nghiệm' nghe không thuận tai.",
+      "suggestion": "Sự phát triển kỳ quái của nhiệm vụ lần này thực sự hiếm thấy trong những lần trải nghiệm trước đây của hắn!"
+    },
+    "12": {
+      "issue": "Cấu trúc 'trước mắt tối sầm' bị lạm dụng từ tiếng Trung.",
+      "suggestion": "Tuy nhiên, dù hắn có bất mãn đến đâu, cũng chỉ đành tối sầm trước mắt, biến mất ngay bên cạnh Thiên Tôn."
+    },
+    "13": {
+      "issue": "Dịch từ '炮制' (trừng trị/bày biện) thành 'chế biến' nghe như nấu ăn.",
+      "suggestion": "Tương tự, Tô Nguyên Anh nghiến răng nghiến lợi thì thầm: “Ngọc Long Tử, nếu để ta tìm được ngươi, ta sẽ cho ngươi biết tay!”"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '石门' chưa dịch.",
+      "suggestion": "lược bỏ những dục vọng kỳ quái nảy sinh khi chịu ảnh hưởng của ảo giác thạch môn"
+    },
+    "29": {
+      "issue": "Cấu trúc 'bị tà ma thươngitic' và 'bước ra khỏi đạo' chưa tự nhiên, lậm convert.",
+      "suggestion": "La Thắng Y bị tà ma đả thương, điều trị khá lâu, lúc này mới bước ra nói:"
+    },
+    "30": {
+      "issue": "Cụm 'bột thân toái cốt' dịch cứng, 'không khí phong trần' chưa hợp cảnh giới võ hiệp.",
+      "suggestion": "chịu đựng sự giày vò thân thể tan xương nát thịt, may mà chịu đựng được. Trên đỉnh núi, đâu đâu cũng là dấu vết huyền diệu mang tang thương khí tức..."
+    },
+    "33": {
+      "issue": "Dịch '魔皇爪' thành 'Ma Hoàng chưởng' là sai tên vũ khí (trảo thành chưởng).",
+      "suggestion": "xét từ việc Ma Hoàng Trảo sau đó lại出世 vài lần"
+    },
+    "40": {
+      "issue": "Dịch chưa mượt và lậm cấu trúc Hán: Ánh sáng bóng tối biến ảo",
+      "suggestion": "Ánh sáng và bóng tối biến ảo"
+    },
+    "43": {
+      "issue": "Lỗi ngữ pháp: sớm muộn chính là bạn tốt nhất; Dịch thô: mọi thứ đều tiến bộ",
+      "suggestion": "cùng nhau tiến阶"
+    },
+    "46": {
+      "issue": "Dịch sai nghĩa: phù tráp (hộp đựng bùa)",
+      "suggestion": "đạo bùa"
+    },
+    "47": {
+      "issue": "Dịch sai nghĩa và lỗi chính tả: phù tráp, không đại lực",
+      "suggestion": "đạo bùa, là phương tiện trốn chạy thượng thừa"
+    },
+    "49": {
+      "issue": "Dịch sai nghĩa: phù tráp",
+      "suggestion": "bùa chú"
+    },
+    "50": {
+      "issue": "Dịch cứng nhắc: thần bí lôi văn",
+      "suggestion": "vết lôi hằn thần bí"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung: trong tay hắn多出 một đạo thanh ngọc phù",
+      "suggestion": "trong tay hắn xuất hiện một tấm ngọc phù màu xanh biếc"
+    },
+    "54": {
+      "issue": "Dịch sai nghĩa: phù tráp",
+      "suggestion": "tấm ngọc phù"
+    },
+    "58": {
+      "issue": "Lỗi chính tả ký tự tiếng Trung:安慰著孟奇",
+      "suggestion": "an ủi Mạnh Kỳ"
+    },
+    "59": {
+      "issue": "Dịch thô Hán Việt: xúc loại bàng通",
+      "suggestion": "lấy loại suy ra loài, thông suốt vạn vật"
+    },
+    "60": {
+      "issue": "Cụm 'thừa ra một tháng thời gian' cấu trúc chưa tự nhiên.",
+      "suggestion": "có thêm một tháng thời gian"
+    },
+    "63": {
+      "issue": "Dùng 'ngọc phác' không chuẩn bằng 'ngọc sách' cho vật phẩm trong không gian luân hồi.",
+      "suggestion": "lật giở ngọc sách"
+    }
+  }
+}

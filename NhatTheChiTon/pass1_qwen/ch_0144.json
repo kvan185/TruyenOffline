@@ -1,0 +1,533 @@
+{
+  "id": 144,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 17,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 42,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 46,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 48,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 53,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 54,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 55,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 56,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 59,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 61,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'đem'"
+    },
+    {
+      "id": 75,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 79,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 89,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十章 凶神",
+      "vi": "Chương 60: Hung Thần"
+    },
+    {
+      "id": 1,
+      "cn": "炊烟袅袅，便是红尘真意，但对欲壑难填之人来说，这远远不够，守着一个妻子太寡淡，想要清纯的，妖媚的，冷艳的，保守的；家产万贯不够，要富可敌国；威霸一县很土，得一言决人生死；横行一方弱小，必须天上地下难觅敌手……",
+      "vi": "Khói bếp bay lượn, đó chính là chân ý của hồng trần, nhưng đối với kẻ dục vọng khó lấp đầy, điều đó vẫn là quá đỗi tầm thường. Giữ một người vợ thì quá nhạt nhẽo, muốn có kẻ thanh thuần, kẻ yêu kiều, kẻ lãnh diễm, kẻ nhu mì; gia sản vạn quan không đủ, phải giàu có sánh ngang quốc gia; uy bá một huyện thì thô tục, phải một lời quyết định sinh tử; hoành hành một phương thì yếu kém, phải trên trời dưới đất không tìm được đối thủ..."
+    },
+    {
+      "id": 2,
+      "cn": "灰白头发的老者看着这道沾满红尘气息的刀光，仿佛看到了则罗居跪在他的面前，向他摇尾乞怜，奉他为主。",
+      "vi": "Lão giả tóc bạc phơ nhìn vệt đao quang dính đầy khí tức hồng trần kia, tựa hồ nhìn thấy Tắc La Cú quỳ lạy trước mặt hắn, run rẩy cầu xin, tôn hắn làm chủ."
+    },
+    {
+      "id": 3,
+      "cn": "他本是瀚海某只马匪队伍的首领，由于得过奇遇，也算闯下了字号，可惜被则罗居看中，强行收服，所以，他总是充满渴望，渴望打败则罗居，成为邪岭的主人，成为瀚海最强大的几名马匪之一。",
+      "vi": "Hắn vốn là thủ lĩnh của một toán mã tặc nào đó ở Hãn Hải, nhờ gặp kỳ ngộ nên cũng gây dựng được chút danh tiếng, đáng tiếc bị Tắc La Cú để mắt, cưỡng chế thu phục. Vì vậy, trong lòng hắn luôn tràn đầy khao khát, khao khát đánh bại Tắc La Cú, trở thành chủ nhân của Tà Lĩnh, trở thành một trong những mã tặc mạnh nhất Hãn Hải."
+    },
+    {
+      "id": 4,
+      "cn": "胸口一痛，他回过神来，戒刀已经划破了皮肤，正在深入。",
+      "vi": "Ngực đau nhói, hắn tỉnh lại, giới đao đã cắt rách da thịt, đang xuyên sâu vào trong."
+    },
+    {
+      "id": 5,
+      "cn": "作为一名历经不知多少次战斗的资深马匪，他明白以自己的实力，已经没有避开的机含，唯有以招换招，才能获得一线生机。",
+      "vi": "Là một lão mã tặc đã trải qua không biết bao nhiêu trận chiến, hắn hiểu rõ với thực lực của mình, đã không còn cơ hội né tránh, chỉ có thể lấy chiêu đối chiêu, mới mong có được một tia sinh cơ."
+    },
+    {
+      "id": 6,
+      "cn": "他胸腹后收，斩马刀斜劈，一副同归于尽的样子！",
+      "vi": "Hắn co người lại, trảm mã đao chém xiên, lộ rõ bộ dạng quyết tâm đồng quy ư tận!"
+    },
+    {
+      "id": 7,
+      "cn": "这一刀，带着刺骨的寒意袭来，孟奇纵使有金钟罩护体，也忍不住打了个寒颤，浑身血液肌肉仿佛都被冻僵了，手下动作顿时一缓。",
+      "vi": "Một đao này mang theo hàn ý thấu xương ập tới, Mạnh Kỳ dù có Kim Chung Tráo hộ thể, cũng không kìm được mà rùng mình, toàn thân huyết dịch cơ nhục tựa hồ đều bị đông cứng, động tác dưới tay lập tức chậm lại."
+    },
+    {
+      "id": 8,
+      "cn": "他的刀法也是得了真意传承的？",
+      "vi": "Đao pháp của hắn cũng là được thừa kế chân ý sao?"
+    },
+    {
+      "id": 9,
+      "cn": "刀未至，意先发，冻彻肉身！",
+      "vi": "Đao chưa tới, ý đã phát, đóng băng thấu suốt nhục thân!"
+    },
+    {
+      "id": 10,
+      "cn": "斩马刀落在孟奇右胸，破开了金钟罩暗金光芒，划出好深一个口子，几乎能看到里面的骨骼，肌肉蠕动，夹住刀身，鲜血顺刀而淌。",
+      "vi": "Trảm mã đao rơi xuống ngực phải của Mạnh Kỳ, phá vỡ ánh sáng ám kim của Kim Chung Tráo, cắt ra một vết thương sâu hoắm, gần như nhìn thấy xương cốt bên trong, cơ nhục co giật, kẹp chặt thân đao, máu tươi顺着 đao mà chảy."
+    },
+    {
+      "id": 11,
+      "cn": "若非有金钟罩的减伤和防御，这一刀就能要了孟奇的命！",
+      "vi": "Nếu không có công năng giảm thương và phòng ngự của Kim Chung Tráo, một đao này đã đoạt mạng Mạnh Kỳ!"
+    },
+    {
+      "id": 12,
+      "cn": "灰白头发的老者也不好过，虽然由于孟奇动作僵硬迟缓了一下，避开了致命之伤，可胸腹完全被剖开，肠子都快“流”出了体外，伤势比孟奇严重很多，毕竟他后出刀且没有金钟罩这类以防御著称的神功。",
+      "vi": "Lão giả tóc bạc phơ cũng không dễ chịu, tuy nhờ Mạnh Kỳ động tác cứng đờ chậm lại một chút mà tránh được vết thương chí mạng, nhưng ngực bụng hoàn toàn bị xẻ toạc, ruột gan sắp “rơi” ra ngoài, thương thế nặng hơn Mạnh Kỳ rất nhiều, rốt cuộc hắn ra đao sau lại không có thần công nổi tiếng về phòng ngự như Kim Chung Tráo."
+    },
+    {
+      "id": 13,
+      "cn": "这不是孟奇第一次面对有真意传承的对手，顾小桑的“无生指”更加可怕，但马匪之中一名头目突然冒出了悟刀意的招式却完全出乎了他的意料，这种东西是能随随便便碰到的吗？",
+      "vi": "Đây không phải lần đầu Mạnh Kỳ đối mặt với đối thủ có chân ý thừa kế, “Vô Sinh Chỉ” của Cố Tiểu Tang còn đáng sợ hơn, nhưng một tên đầu mục trong đám mã tặc bỗng nhiên bộc lộ chiêu thức ngộ đao ý lại hoàn toàn nằm ngoài dự liệu của hắn, thứ này có thể dễ dàng gặp phải sao?"
+    },
+    {
+      "id": 14,
+      "cn": "意外归意外，孟奇此时是只能进，不能退，只能速战速决，不能被缠住，所以，拼刀之后，他没有半点犹豫和畏惧，完全没管身上的刀伤，侧步一滑，让开斩马刀正面，眉心发胀，精神成刺，狠狠击向对方。",
+      "vi": "Bất ngờ thì bất ngờ, nhưng lúc này Mạnh Kỳ chỉ có thể tiến, không thể lùi, chỉ có thể tốc chiến tốc quyết, không thể bị dây dưa, vì vậy, sau khi so đao, hắn không chút do dự hay sợ hãi, hoàn toàn không để ý đến vết thương trên người, nghiêng bước trượt sang, tránh khỏi mặt trước của trảm mã đao, giữa hai mày căng phồng, tinh thần hóa thành mũi nhọn, hung hăng đánh vào đối phương."
+    },
+    {
+      "id": 15,
+      "cn": "然后，他左手拔出冰阙剑，微微上扬，摆出送贴的姿势。",
+      "vi": "Rồi, hắn dùng tay trái rút ra Băng Khuyết Kiếm, hơi nâng lên, tạo thế đưa tiễn."
+    },
+    {
+      "id": 16,
+      "cn": "灰白头发的老者斩马刀回收，先图防御，稳定伤势，等待后援，可突然之间，他只觉耳边“钟鼓齐鸣”，本就因为失血过多而略微发晕的脑袋顿时一眩。",
+      "vi": "Lão giả tóc bạc phơ thu trảm mã đao về, trước tiên tìm cách phòng ngự, ổn định thương thế, chờ đợi viện binh, nhưng đột nhiên, hắn chỉ thấy bên tai “chuông trống đồng vang”, đầu vốn đã hơi choáng váng do mất máu quá nhiều lập tức quay cuồng."
+    },
+    {
+      "id": 17,
+      "cn": "这时，他迷迷糊糊地看见一道剑光亮起，纯粹而明净，充满了浓郁的死气和杀意，仿佛阎罗的召唤。",
+      "vi": "Lúc này, hắn mơ hồ nhìn thấy một đạo kiếm quang sáng lên, thuần khiết mà minh净, tràn ngập tử khí và sát ý nồng đậm, tựa hồ là lời triệu gọi của Diêm La."
+    },
+    {
+      "id": 18,
+      "cn": "斩马刀上格，已是慢了一息，孟奇长剑一收，看也没看，直接越过了他，冲向康支。",
+      "vi": "Trảm mã đao gạt lên, đã chậm một hơi thở, Mạnh Kỳ thu trường kiếm, cũng chẳng buồn nhìn lại, trực tiếp vượt qua hắn, xông về phía Khang Chi."
+    },
+    {
+      "id": 19,
+      "cn": "他眉心流出一丝鲜血，眼睛里带着不可置信的神采，缓缓倒下。",
+      "vi": "Từ giữa hai mày hắn chảy ra một dòng máu tươi, trong mắt mang theo thần thái không thể tin nổi, từ từ ngã xuống."
+    },
+    {
+      "id": 20,
+      "cn": "后面掩杀而来的几名开窍好手和残存的普通马匪，只见前面兔起鹘落，刀亮剑闪，迅速就结束了战斗，不过，仿佛战车的蛮子是继续往前，无可阻挡，而九窍、八窍首领之下的第一高手罗辉罗当家却仰面倒下，满脸惊恐，再无生息！",
+      "vi": "Phía sau, mấy tên cao thủ Khai Khiếu cùng đám mã tặc bình thường còn sót lại đuổi sát gót, chỉ thấy trước mặt thỏ nhảy ưng lặn, đao sáng kiếm loé, trận chiến kết thúc nhanh chóng. Tuy nhiên, tựa như cỗ chiến xa hung mãnh vẫn tiếp tục tiến về phía trước, vô pháp ngăn cản, mà đệ nhất cao thủ dưới trướng thủ lĩnh Cửu Khiếu, Bát Khiếu – La Huy La Gia Gia – lại ngửa mặt ngã xuống, toàn mặt kinh hoàng, không còn hơi thở!"
+    },
+    {
+      "id": 21,
+      "cn": "这怎么可能？",
+      "vi": "Sao có thể như vậy?"
+    },
+    {
+      "id": 22,
+      "cn": "罗辉罗当家曾经有过奇遇，获得了一招外景刀法的真意传承，悟出并掌握了这式“冰雪刺骨”，纵使八窍的首领面对他，也不敢说能稳胜，可今天，在一名看似很年轻的蛮子面前，他仅仅支撑了几息的时间就倒地身亡！",
+      "vi": "La Huy La Gia Gia từng có kỳ ngộ, được truyền thừa chân ý của một chiêu đao pháp Ngoại Cảnh, ngộ ra và nắm vững chiêu thức “Băng Tuyết Xích Cốt”, dù là thủ lĩnh Bát Khiếu đối mặt với hắn cũng không dám chắc thắng, vậy mà hôm nay, trước mặt một tên man di trông rất trẻ tuổi, hắn chỉ chống đỡ được mấy hơi thở đã ngã xuống chết!"
+    },
+    {
+      "id": 23,
+      "cn": "这名蛮子真可怕！",
+      "vi": "Tên man di này thật đáng sợ!"
+    },
+    {
+      "id": 24,
+      "cn": "下意识间，他们脚步放慢，似乎在等待别的同伴最先冲上去。",
+      "vi": "Trong khoảnh khắc, bước chân của chúng chậm lại, dường như đang chờ đợi đồng bạn khác xông lên trước."
+    },
+    {
+      "id": 25,
+      "cn": "康支同样没想到罗辉两招之间就毙命当场，其余准备根本来不及发动，内心一阵惊惧。",
+      "vi": "Khang Chi cũng không ngờ La Huy lại tử vong chỉ trong hai chiêu, những chuẩn bị khác căn bản không kịp phát động, trong lòng dâng lên một trận kinh sợ."
+    },
+    {
+      "id": 26,
+      "cn": "他不敢与这凶神真面抗衡，赶紧转身，打算逃出院子，逃入马匪大队之中。",
+      "vi": "Hắn không dám đối kháng với hung thần này, vội vàng quay người, định chạy ra khỏi sân, trốn vào đội mã tặc chính."
+    },
+    {
+      "id": 27,
+      "cn": "孟奇双腿发力，施展出“捕风捉影”，短短一息就拉近了距离。",
+      "vi": "Mạnh Kỳ hai chân phát lực, thi triển “Bổ Phong Tróc Ảnh”, chỉ trong một hơi thở đã rút ngắn khoảng cách."
+    },
+    {
+      "id": 28,
+      "cn": "康支吓得魂不附体，拼了命地飞奔，试图摆脱背后凶神。",
+      "vi": "Khang Chi sợ đến hồn bay phách lạc, liều mạng phi thân, cố gắng thoát khỏi hung thần phía sau."
+    },
+    {
+      "id": 29,
+      "cn": "而这时，顾长青绕了过来，挡在他的前方，断了他的逃路。",
+      "vi": "Đúng lúc này, Cố Trường Thanh vòng ra, chặn đứng phía trước hắn, cắt đứt đường rút lui."
+    },
+    {
+      "id": 30,
+      "cn": "康支向来自傲于智谋，怯于搏命，此时哪有拼死战斗之心，面对顾长青燃烧仇恨火焰的双眼，只是身法变化，试图从旁边过去。",
+      "vi": "Khang Chi vốn tự hào về trí mưu, sợ hãi việc liều mạng, lúc này nào còn tâm trí chiến đấu đến cùng, đối diện đôi mắt rực lửa thù hận của Cố Trường Thanh, chỉ thay đổi thân pháp, cố gắng luồn lách sang bên."
+    },
+    {
+      "id": 31,
+      "cn": "前有狼后有虎，他内心焦急如焚。",
+      "vi": "Trước có sói sau có hổ, trong lòng hắn nóng như lửa đốt."
+    },
+    {
+      "id": 32,
+      "cn": "突然，一道人影从院外“飞”了进来，大鹏展翅，双爪下落，笼罩孟奇全身，似乎要抓破他的头盖骨。",
+      "vi": "Đột nhiên, một bóng người từ ngoài sân “bay” vào, đại bàng xòe cánh, đôi móng giáng xuống, bao trùm toàn thân Mạnh Kỳ, dường như muốn xé nát sọ đầu hắn."
+    },
+    {
+      "id": 33,
+      "cn": "“弘头儿赶回来了！”见是另外一名七窍高手发现不对，半路折回，院子中的马匪们顿时又加快了步伐，争先恐后，抢着分一杯羹。",
+      "vi": "“Hồng Đầu Nhi về rồi!” Thấy là một cao thủ Thất Khiếu khác phát hiện bất thường, quay lại giữa đường, đám mã tặc trong sân lập tức lại tăng tốc, tranh nhau xông lên, giành phần chia chác."
+    },
+    {
+      "id": 34,
+      "cn": "有罗辉在，他们都知道用出这种外景级刀招消耗极大，只余普通战力，所以见有七窍高手顶上，自然克服了心中畏惧，多了立功的迫切。",
+      "vi": "Có La Huy ở đó, chúng đều biết dùng loại chiêu đao cấp Ngoại Cảnh này tiêu hao cực lớn, chỉ còn lại chiến lực bình thường, nên thấy có cao thủ Thất Khiếu tiếp ứng, tự nhiên khắc phục được nỗi sợ trong lòng, thêm phần cấp bách muốn lập công."
+    },
+    {
+      "id": 35,
+      "cn": "康支也长舒了一口气，总算得救了！",
+      "vi": "Khang Chi cũng thở phào nhẹ nhõm, rốt cuộc được cứu rồi!"
+    },
+    {
+      "id": 36,
+      "cn": "他抖擞精神，含着狞笑，铁骨折扇一摇，扑向顾长青。",
+      "vi": "Hắn chấn chỉnh tinh thần, mang theo nụ cười dữ tợn, vung cây quạt sắt gãy, xông về phía Cố Trường Thanh."
+    },
+    {
+      "id": 37,
+      "cn": "这小子面善且仇恨冲天，后面凶神明显又用得金钟罩或金刚不坏神功，自己哪还猜不出他们的身份？",
+      "vi": "Tên tiểu tử này mặt mũi hiền lành mà thù hận ngút trời, hung thần phía sau rõ ràng đang vận dụng Kim Chung Tráo hoặc Kim Cương Bất Hoại Thần Công, mình nào còn không đoán ra thân phận của chúng?"
+    },
+    {
+      "id": 38,
+      "cn": "原本以为一月不见动静，他们已经潜回了中原，而消息是刚刚传开，这才没有过多提防，谁知道他们就在贪汗！",
+      "vi": "Vốn tưởng một tháng không thấy động tĩnh, chúng đã lén lút quay về Trung Nguyên, mà tin tức vừa mới lan ra, nên mới không đề phòng quá mức, ai ngờ chúng lại ở tại Tham Hãn!"
+    },
+    {
+      "id": 39,
+      "cn": "哼，这小子出门游历时不过眼窍，现在顶天四窍，自己就算杀不掉，也不至于落败，而这里是邪岭，后续好手源源不断！",
+      "vi": "Hừ, tên tiểu tử này khi ra ngoài du lịch mới chỉ mở được Nhãn Khiếu, bây giờ cao lắm cũng chỉ Tứ Khiếu, mình dù không giết được, cũng chẳng đến nỗi bại trận, mà đây là Tà Lĩnh, cao thủ tiếp nối liên tục không ngừng!"
+    },
+    {
+      "id": 40,
+      "cn": "面对康支的进攻，顾长青不仅脸色未变，反而诱著一种得偿所愿的解脱，左脚前跨，剑尖抖动，笼罩康支上身五处要害。",
+      "vi": "Đối mặt với công kích của Khang Chi, Cố Trường Thanh không những sắc mặt không đổi, ngược lại còn lộ ra vẻ giải thoát như đạt được sở nguyện, trái chân bước tới, mũi kiếm rung lên, bao phủ năm chỗ yếu hại trên thân Khang Chi."
+    },
+    {
+      "id": 41,
+      "cn": "此乃顾家剑法极厉害的一招，“剑指五峰”，等同搏命！",
+      "vi": "Đây là một chiêu cực kỳ lợi hại trong kiếm pháp Cố gia, “Kiếm Chỉ Ngũ Phong”, tương đương với việc liều mạng!"
+    },
+    {
+      "id": 42,
+      "cn": "面对老鹰般凌空下击的七窍高手，孟奇心中不起一丝波澜，精神再次凝结成刺，击向对方。",
+      "vi": "Đối mặt với cao thủ Thất T窍 như đại bàng từ trên không lao xuống, Mạnh Kỳ trong lòng không gợn sóng, tinh thần lại ngưng kết thành mũi nhọn, đánh vào đối phương."
+    },
+    {
+      "id": 43,
+      "cn": "然后他左手之剑斜指，送出阎罗之帖，迎著两只“利爪”就冲天而起！",
+      "vi": "Rồi hắn dùng kiếm trái chỉ xiên, gửi ra Diêm La Chi Thiếp, đón lấy hai “lợi chấu” mà xông thẳng lên trời!"
+    },
+    {
+      "id": 44,
+      "cn": "他不管不顾，对鹰爪功完全没有格挡，有攻无守，有进无退！",
+      "vi": "Hắn bất chấp tất cả, hoàn toàn không đỡ đỡ công kích của Ưng Chấu Công, chỉ có công không có thủ, chỉ có tiến không có lùi!"
+    },
+    {
+      "id": 45,
+      "cn": "那道森严可怕的剑光再次出现于追赶马匪的眼里，它透著一种难以言说的搏命气息，剑出无回，也无需回！",
+      "vi": "Đạo kiếm quang uy nghiêm đáng sợ ấy lại hiện ra trong mắt những tên mã tặc đang truy đuổi, nó toát ra một thứ khí tức liều mạng khó mà diễn tả, kiếm ra không hồi, cũng chẳng cần hồi!"
+    },
+    {
+      "id": 46,
+      "cn": "而修炼鹰击功的七窍高手身形忽地晃了晃，若是平地，这无关紧要，可他正凌空下击！",
+      "vi": "Mà cao thủ Thất T窍 tu luyện Ưng Kích Công thân hình bỗng chốc chao đảo, nếu là trên đất bằng thì chuyện này chẳng đáng kể, nhưng hắn đang từ trên không lao xuống!"
+    },
+    {
+      "id": 47,
+      "cn": "剑光明净，夺走了所有的视线。",
+      "vi": "Kiếm quang trong sáng, cướp đi mọi tầm nhìn."
+    },
+    {
+      "id": 48,
+      "cn": "光散，人落，一立一倒，立的是孟奇，倒的是那名七窍高手，他左手回收，横在额前，可在手掌边缘，一道深深的伤痕贯穿了眉心，鲜血流到手掌之上，向着左脸倾斜，化成缕缕血痕。",
+      "vi": "Ánh sáng tan, người rơi, một đứng một ngã, đứng là Mạnh Kỳ, ngã là tên cao thủ Thất T窍 kia, hắn thu tay trái về, ngang trước trán, nhưng ở mép lòng bàn tay, một vết thương sâu xuyên qua tâm mi, máu tươi chảy xuống lòng bàn tay, nghiêng về phía mặt trái, hóa thành từng vệt máu."
+    },
+    {
+      "id": 49,
+      "cn": "只差了少许，只差了少许他就挡住了这一剑！",
+      "vi": "Chỉ thiếu một chút, chỉ thiếu một chút là hắn đã đỡ được kiếm này!"
+    },
+    {
+      "id": 50,
+      "cn": "若是被挡住这一剑，面对他的鹰爪，孟奇将毫无防御之能，肯定会被抓破金钟罩，抓开罩门太阳穴，不死也重伤，而要是他不分心防御，说不得还能同归于尽。",
+      "vi": "Nếu đỡ được kiếm này, đối mặt với Ưng Chấu của hắn, Mạnh Kỳ sẽ hoàn toàn không có khả năng phòng ngự, chắc chắn sẽ bị xé toạc Kim Chung Tráo, xé mở chỗ yếu thái dương, không chết cũng trọng thương, mà nếu hắn không phân tâm phòng ngự, biết đâu còn có thể cùng nhau chết."
+    },
+    {
+      "id": 51,
+      "cn": "这一剑，狭路相逢勇者胜！",
+      "vi": "Kiếm này, đường hẹp gặp nhau, người dũng cảm sẽ thắng!"
+    },
+    {
+      "id": 52,
+      "cn": "孟奇抽出冰阙剑后，只看了一眼剑上鲜血和丝丝寒气，就越过尸体，直奔康支，前后不过一两息的时间。",
+      "vi": "Sau khi rút Băng Khuyết Kiếm, Mạnh Kỳ chỉ liếc nhìn máu tươi và hơi lạnh trên lưỡi kiếm, rồi vượt qua xác chết, thẳng đến chỗ Khang Chi, trước sau chỉ mất một hai hơi thở."
+    },
+    {
+      "id": 53,
+      "cn": "又是一名七窍高手被杀！",
+      "vi": "Lại một cao thủ Thất T窍 bị giết!"
+    },
+    {
+      "id": 54,
+      "cn": "营地内已经没有七窍高手了！",
+      "vi": "Trong doanh trại đã không còn cao thủ Thất T窍 nào!"
+    },
+    {
+      "id": 55,
+      "cn": "后面追杀而来的马匪们快疯了，前方的凶神杀七窍高手简直如宰鸡狗，自己等人上去有什么用？谁先上谁死！",
+      "vi": "Những tên mã tặc đuổi theo phía sau gần như phát điên, hung thần phía trước giết cao thủ Thất T窍 như giết gà chó, bọn mình lên thì có ích gì? Ai lên trước thì người đó chết!"
+    },
+    {
+      "id": 56,
+      "cn": "纵使他们再悍不畏死，也有人类正常的害怕和畏惧心理，短短时间内，两名七窍高手几乎毫无还手之力被杀，彻底击垮了他们的心理防线。",
+      "vi": "Dù chúng có hung hãn không sợ chết đến đâu, cũng có tâm lý sợ hãi và e dè bình thường của con người, trong thời gian ngắn ngủi, hai cao thủ Thất T窍 gần như không có khả năng phản công mà bị giết, hoàn toàn đánh sập tuyến phòng thủ tâm lý của chúng."
+    },
+    {
+      "id": 57,
+      "cn": "他们一哄而散，冲出了院子，奔向各自居所，打算收拾细软，逃离凶神！",
+      "vi": "Chúng tán loạn, xông ra khỏi sân, chạy về chỗ ở của mình, định thu dọn đồ đạc, bỏ trốn khỏi hung thần!"
+    },
+    {
+      "id": 58,
+      "cn": "康支腿都快吓软了，顿时被顾长青不要命的进攻弄得手忙脚乱，他想逃，却被孟奇赶上，戒刀施展出不含刀意仅有变化的“断清净”，后发先至，赶在他身形改变前，一刀将他劈翻在地。",
+      "vi": "Chân Khang Chi gần như mềm nhũn vì sợ, lập tức bị cuộc tấn công liều mạng của Cố Trường Thanh làm cho lúng túng, hắn muốn chạy, nhưng bị Mạnh Kỳ đuổi kịp, giới đao thi triển “Đoạn Thanh Tịnh” không chứa đao ý, chỉ có biến hóa, hậu phát tiên chí, trước khi thân hình hắn thay đổi, một đao chém hắn ngã xuống đất."
+    },
+    {
+      "id": 59,
+      "cn": "他本有一些保命手段，虽说杀不了孟奇和顾长青，却有逃脱的可能，但由于被两名七窍高手横死吓破了胆，顾不得用出，只想着逃。",
+      "vi": "Hắn vốn có một số thủ đoạn bảo mệnh, tuy không giết được Mạnh Kỳ và Cố Trường Thanh, nhưng có khả năng thoát thân, nhưng do bị hai cao thủ Thất T窍 chết oan uổng làm cho kinh hồn bạt vía, không dám dùng ra, chỉ nghĩ đến việc chạy trốn."
+    },
+    {
+      "id": 60,
+      "cn": "顾长青猛扑过去，没有杀人，而是直接制住了重伤康支的穴道。",
+      "vi": "Cố Trường Thanh hung hãn lao tới, không ra tay đoạt mạng, mà trực tiếp phong bế huyệt đạo của Khang Chi đang trọng thương."
+    },
+    {
+      "id": 61,
+      "cn": "“带着他离开？”顾长青抬头看着孟奇，想要找个地方好好折磨康支，当然，前提是不影响逃脱。",
+      "vi": "“Đem hắn đi?” Cố Trường Thanh ngẩng đầu nhìn Mạnh Kỳ, trong lòng muốn tìm nơi yên tĩnh để tra tấn Khang Chi, tất nhiên, tiền đề là không ảnh hưởng đến việc thoát thân."
+    },
+    {
+      "id": 62,
+      "cn": "孟奇脸色不变地道：“不能逃。”",
+      "vi": "Sắc mặt Mạnh Kỳ không đổi, trầm giọng: “Không thể chạy.”"
+    },
+    {
+      "id": 63,
+      "cn": "一逃就露怯！",
+      "vi": "Một khi chạy, liền lộ ra vẻ yếu thế!"
+    },
+    {
+      "id": 64,
+      "cn": "纵然阎罗帖不像断清净和落红尘那样极其消耗体力，可也不是寻常招式可比，连用落红尘和两次阎罗帖后，孟奇的体力接近极限，除非使用舍身诀，否则跑不过马匪中的好手。",
+      "vi": "Tuy Diêm La Thiếp không tiêu hao thể lực cực độ như Đoạn Thanh Tịnh hay Lạc Hồng Trần, nhưng cũng chẳng phải chiêu thức tầm thường có thể so sánh. Sau khi liên tục thi triển Lạc Hồng Trần và hai lần Diêm La Thiếp, thể lực của Mạnh Kỳ đã chạm đến giới hạn, trừ phi sử dụng Xá Thân Quyết, bằng không không thể chạy nhanh hơn những cao thủ trong đám đạo tặc."
+    },
+    {
+      "id": 65,
+      "cn": "此时，其他察觉到这边不对的马匪聚了过来，足有近百号人，里面不乏开窍的好手。",
+      "vi": "Lúc này, những tên đạo tặc khác cảm thấy bất thường cũng tụ tập lại, đủ gần trăm người, trong đó không thiếu cao thủ đã Khai Khiếu."
+    },
+    {
+      "id": 66,
+      "cn": "“杀进去，救军师！”有人高呼道。",
+      "vi": "“Xông vào, cứu quân sư!” Có người hô lớn."
+    },
+    {
+      "id": 67,
+      "cn": "他们虽然惊疑不定，可胆气尚存，于是准备分兵，试图从不同地方冲进去救康支。",
+      "vi": "Chúng tuy kinh nghi bất định, nhưng dũng khí vẫn còn, bèn định phân binh, cố gắng xông vào từ nhiều hướng khác nhau để cứu Khang Chi."
+    },
+    {
+      "id": 68,
+      "cn": "啪，一具尸体被扔了出来，落在了他们面前的地上。",
+      "vi": "Phịch, một xác chết bị ném ra, rơi xuống đất ngay trước mặt chúng."
+    },
+    {
+      "id": 69,
+      "cn": "“是罗当家！”",
+      "vi": "“Là La đương gia!”"
+    },
+    {
+      "id": 70,
+      "cn": "“罗当家怎么死了？”",
+      "vi": "“Sao La đương gia lại chết?”"
+    },
+    {
+      "id": 71,
+      "cn": "惊呼声不断，所有马匪前进的步伐当即变缓，眼前的院子仿佛变成了虎穴。",
+      "vi": "Tiếng kinh hô không ngớt, bước chân tiến lên của tất cả đạo tặc lập tức chững lại, cái sân trước mắt tựa như hang hổ."
+    },
+    {
+      "id": 72,
+      "cn": "啪，又是一具尸体被扔了出来，再次落于他们眼前。",
+      "vi": "Phịch, lại một xác chết bị ném ra, lần này cũng rơi ngay trước mắt chúng."
+    },
+    {
+      "id": 73,
+      "cn": "“弘头儿！”",
+      "vi": "“Hồng đầu ư!”"
+    },
+    {
+      "id": 74,
+      "cn": "“弘头儿也死了……”",
+      "vi": "“Hồng đầu ư cũng chết rồi…”"
+    },
+    {
+      "id": 75,
+      "cn": "低低自语声不断响起，马匪们几乎全部停止了前行，营地内仅有的两名七窍高手都被杀了，短短时间内就被杀了，敌人该有多么可怕？",
+      "vi": "Những tiếng thì thầm run rẩy vang lên không ngớt, đạo tặc gần như toàn bộ đều dừng bước. Chỉ hai cao thủ Thất T窍 duy nhất trong doanh trại đều đã bị giết, trong thời gian ngắn ngủi như vậy, kẻ địch đáng sợ đến nhường nào?"
+    },
+    {
+      "id": 76,
+      "cn": "这不是虎穴，这是龙潭！",
+      "vi": "Đây không phải hang hổ, mà là long đàm!"
+    },
+    {
+      "id": 77,
+      "cn": "孟奇连续扔出去两具尸体后，哗啦一下撕开左襟，光着膀子，露出泛著暗金的胸口和依然流着鲜血的伤痕。",
+      "vi": "Sau khi liên tục ném ra hai xác chết, Mạnh Kỳ phịch một tiếng xé toạc vạt áo trái, trần truồng nửa thân trên, lộ ra lồng ngực tỏa ánh vàng sẫm và những vết thương vẫn còn rỉ máu."
+    },
+    {
+      "id": 78,
+      "cn": "他提起康支，走出院门，面对近百名马匪，啪一声将他丢在身前。",
+      "vi": "Hắn xách Khang Chi, bước ra khỏi cổng sân, đối diện gần trăm tên đạo tặc, phịch một tiếng ném hắn xuống đất trước mặt."
+    },
+    {
+      "id": 79,
+      "cn": "见院内有人出来，马匪们忍不住倒退一步，接着看到是一个左胸和左膀裸露的年轻人，他胸前伤口狰狞，鲜血染红一片，可配上他俊秀不显半点恐惧的脸庞，反而透出一种让人颤栗的可怕，像是来自地狱的修罗！",
+      "vi": "Thấy có người từ trong sân bước ra, đạo tặc không kìm được lùi lại một bước, rồi nhìn thấy một thiếu niên trần trụi ngực trái và cánh tay trái, vết thương trên ngực hắn狰狞 dữ tợn, máu tươi nhuộm đỏ một mảng, nhưng kết hợp với gương mặt tuấn tú không lộ chút sợ hãi, ngược lại toát lên một vẻ kinh hoàng khiến người ta rùng mình, tựa như một vị La Sát từ địa ngục giáng trần!"
+    },
+    {
+      "id": 80,
+      "cn": "孟奇扬起戒刀，森严冰冷地道：",
+      "vi": "Mạnh Kỳ vung cao giới đao, giọng nói lạnh lẽo, uy nghiêm như băng giá:"
+    },
+    {
+      "id": 81,
+      "cn": "“某今日誓要踏平邪岭，这三人便是你们的榜样！”",
+      "vi": "“Hôm nay ta thề sẽ san phẳng Tà Lĩnh, ba kẻ này chính là tấm gương cho các ngươi!”"
+    },
+    {
+      "id": 82,
+      "cn": "说完，他直冲最前方一名蓄气期马匪而去，手起刀落，鲜血冲天！",
+      "vi": "Nói đoạn, hắn lao thẳng về phía tên đạo tặc Súc Khí đứng đầu, tay vung đao chém xuống, máu tươi bắn tung tóe lên trời!"
+    },
+    {
+      "id": 83,
+      "cn": "“是他，雷刀恶僧！”",
+      "vi": "“Là hắn, Lôi Đao Ác Tăng!”"
+    },
+    {
+      "id": 84,
+      "cn": "前排马匪先是一愣，继而转身，亡命奔逃。",
+      "vi": "Hàng đạo tặc phía trước sững sờ một thoáng, rồi lập tức quay đầu, liều mạng bỏ chạy."
+    },
+    {
+      "id": 85,
+      "cn": "两名七窍头目都无力抵抗，瞬间被杀，自己等人能有什么用？而且康支军师好像也死了，而且对方还有外景之“能”！",
+      "vi": "Hai tên đầu mục Thất Huyệt đều không đủ sức chống cự, trong chớp mắt đã bị giết chết. Bản thân bọn họ có ích gì chứ? Hơn nữa, dường như Khang Chi quân sư cũng đã chết, mà đối phương còn có “năng lực” của cảnh Ngoại Cảnh!"
+    },
+    {
+      "id": 86,
+      "cn": "后排马匪见前排溃散，自然也不愿送命，纷纷抢着逃跑。",
+      "vi": "Thấy hàng trước tan rã, đám đạo tặc phía sau đương nhiên cũng chẳng muốn bỏ mạng, liền tranh nhau bỏ chạy."
+    },
+    {
+      "id": 87,
+      "cn": "轰得一下，近百名马匪崩溃了般四散而逃。",
+      "vi": "Ầm một tiếng, gần trăm tên đạo tặc như vỡ trận, tán loạn tháo chạy tứ phương."
+    },
+    {
+      "id": 88,
+      "cn": "孟奇挥着戒刀，控制着速度，就像驱赶羊群一样追着他们。",
+      "vi": "Mạnh Kỳ vung giới đao, khống chế tốc độ, đuổi theo chúng như đang xua đàn cừu."
+    },
+    {
+      "id": 89,
+      "cn": "顾长青立于门边，表情茫然地看着这一幕，孟奇竟然一个人追得近百号人狼狈逃窜！",
+      "vi": "Cố Trường Thanh đứng bên cửa, thần sắc ngơ ngác nhìn cảnh tượng này, Mạnh Kỳ một mình đuổi khiến gần trăm người phải tháo chạy狼狈 như vậy!"
+    },
+    {
+      "id": 90,
+      "cn": "PS：求",
+      "vi": "PS: Xin"
+    }
+  ]
+}

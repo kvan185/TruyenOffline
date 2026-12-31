@@ -1,0 +1,61 @@
+{
+  "id": 129,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '俊杰' chưa dịch.",
+      "suggestion": "“Không tệ, kẻ biết thời thế mới là tuấn kiệt, Đại Đãng Tử đơn độc nơi đất khách, một thân một mình kéo lên một toán mã tặc, nhìn thế nào cũng là tuấn kiệt cả.” Mạnh Kỳ thu hồi ánh mắt, mỉm cười nhìn Thẩm Tê."
+    },
+    "4": {
+      "issue": "Dịch sai '翻天犼' (Phấn Thiên Hống - tên một loài quái vật/thú dữ trong thần thoại) thành 'Phiên Thiên Ngưu' (Trâu lật trời), và dịch sai cấu trúc chỉ đường '通往‘播密’的要道‘车犁’' (yếu đạo 'Xa Lê' dẫn tới 'Bá Mật').",
+      "suggestion": "Thẩm Tê hít một hơi nhẹ, nói: “Hôm qua có bạch đầu điểu truyền tin, ‘Phấn Thiên Hống’ Nguyên Mạnh Chi tại yếu đạo ‘Xa Lê’ thông tới ‘Bá Mật’ đã bắt được sư đệ của ngươi, chuẩn bị đưa tới ‘Tà Lĩnh’ làm mồi.”"
+    },
+    "5": {
+      "issue": "Dịch sai '翻天犼' thành 'Phiên Thiên Ngưu', và '邪刀追杀令' (lệnh truy sát Tà Đao) thành 'lệnh truy sát Tà Dao'.",
+      "suggestion": "“Phấn Thiên Hống” là mã tặc đầu sỏ có tiếng quy phục Tắc La Cư, dưới trướng vài trăm người, đều là hạng cường hãn, bản thân cũng là cao thủ khai cửu khiếu, hoành hành một vùng Xa Lê, sánh ngang quốc vương, còn Chân Tuệ tuy không ngu, nhưng kinh nghiệm giang hồ nông cạn, lại không biết lệnh truy sát Tà Đao, bị hắn bắt giữ cũng là chuyện thường tình."
+    },
+    "8": {
+      "issue": "Dịch xưng hô không phù hợp ngữ cảnh giữa nhân vật (Thẩm Tê đang bị bắt, không gọi孟奇 là 'các hạ').",
+      "suggestion": "Cố Trường Thanh thở phào, cố quên đi cảm giác buồn nôn, suy nghĩ: “Nơi này cách Tà Lĩnh gần hơn nhiều so với Xa Lê, có lẽ chúng ta có thể chặn giữa đường, nhưng sợ rằng hành động đưa mồi của Nguyên Mạnh Chi chính là bẫy, dụ chúng ta ra tay bắt người.”"
+    },
+    "11": {
+      "issue": "Dịch nhầm đại từ '你们' (các ngươi/hai người) thành 'các hạ'.",
+      "suggestion": "“Nếu không vội vã, từ Xa Lê đến Tà Lĩnh khoảng mười bốn mười lăm ngày, rốt cuộc trong Hãn Hải nhiều hiểm nguy, trong đó có ba tuyến đường, mỗi tuyến có hai ba nơi bắt buộc phải qua, các ngươi chỉ cần dò la rõ tuyến đường, đều kịp thời chặn giữa đường.” Thẩm Tê chỉ muốn mau chóng khai xong, chết sớm siêu sinh sớm."
+    },
+    "13": {
+      "issue": "Câu tiếng Việt 'không dám cũng có thể' làm mất nghĩa so sánh/phủ định logic của bản gốc '不敢也可能' (không dám, cũng không thể).",
+      "suggestion": "Tà Lĩnh là sào huyệt của Tắc La Cư, Mạnh Kỳ và Cố Trường Thanh không dám cũng không thể xông thẳng vào, nếu muốn chặn người, ốc đảo trước Tà Lĩnh là cơ hội ra tay cuối cùng, nhưng nếu Nguyên Mạnh Chi cưỡng ép đi nhanh, với thực lực cao thủ cửu khiếu của hắn, dẫn Chân Tuệ không vào ốc đảo, xuyên qua hoang mạc nơi đó, cũng không phải không thể."
+    },
+    "14": {
+      "issue": "Dịch nhầm đại từ '你们' (các ngươi) thành 'các hạ'.",
+      "suggestion": "“Nguyên Mạnh Chi người này luôn tự phụ, mà thời gian lại gấp, hắn chắc chắn sẽ chọn cách rầm rộ đưa người, dụ các ngươi ra tay bắt giữ.” Thẩm Tê bỗng lộ ra nụ cười kỳ quái."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '痛快' trong ngoặc.",
+      "suggestion": "Ngoài việc cầu một sự sảng khoái!"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '沉吟' trong bản dịch.",
+      "suggestion": "Trầm ngâm một lát, hắn nói: “Vậy được rồi..."
+    },
+    "49": {
+      "issue": "Dịch sai từ '地契' (văn bản quyền sử dụng đất/sổ đỏ) và '房契' (văn bản quyền sở hữu nhà/sổ hồng) thành 'địa chỉ' và 'phòng chỉ'.",
+      "suggestion": "Ba tờ khế đất Giang Đông, hai tờ khế nhà Thần Đô..."
+    },
+    "53": {
+      "issue": "Dịch '房契地契' thành 'phòng chỉ, địa chỉ' tiếp tục sai do ảnh hưởng lỗi ở câu 49.",
+      "suggestion": "Mạnh Kỳ thu khế nhà, khế đất vào người..."
+    },
+    "56": {
+      "issue": "Dịch sai tên sách và chiêu thức: 《赵家快剑》 là Triệu gia khoái kiếm nhưng dịch thành 'Trạch Gia Thám Kiếm'; ‘阳光三叠浪’ là Dương Quang tam điệp lãng nhưng dịch nhầm thành 'Dương Quang Tam Điệp Lang' (Ba con sóng).",
+      "suggestion": "“Hoành Khu Kiếm Pháp”... “Lưỡng Nghi Ba Lang Kiếm”... “Triệu Gia Khoái Kiếm”... “Dương Quang Tam Điệp Lãng”... “Tịnh Minh Tâm Pháp”..."
+    },
+    "58": {
+      "issue": "Câu '从灭杀劫匪开始' (bắt đầu từ việc tiêu diệt cướp bóc/ma tặc) dịch thành 'bắt đầu từ việc tiêu diệt cướp bóc' nghe cụt lủn và tối nghĩa.",
+      "suggestion": "“Thảo nào các đại hiệp đều bắt đầu con đường hành hiệp từ việc diệt trừ mã tặc, cổ nhân không lừa ta!”"
+    }
+  }
+}

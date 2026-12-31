@@ -1,0 +1,33 @@
+{
+  "id": 608,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "5": {
+      "issue": "Dịch sai nghĩa từ '梦境之颅' (Sọ Mộng Cảnh thành Sọ Khứu Mộng)",
+      "suggestion": "Sọ Mộng Cảnh"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Dùng sai đại từ xưng hô, trong bản dịch tiếng Việt Duncan và Đầu Dê xưng hô ngài - tôi, nhưng 'Đại phó' là từ chỉ chức vụ mà Duncan gọi thân mật, ở đây dịch 'Đại phó' là chưa chuẩn xác với ngữ cảnh nhân vật gọi ngôi.",
+      "suggestion": "……Vâng, sống lại, nhưng vẫn không giống với 'Đại phó' mà tôi quen biết, đó là một Đầu Dê khác——mà trong tay những tín đồ Diệt Vong, còn có một Đầu Dê nữa,"
+    },
+    "25": {
+      "issue": "Thiếu nghĩa và sai cụm từ so với bản gốc '大副' (Đại phó), bản dịch VI dịch thành 'Thuyền phó' không đồng nhất với các đoạn khác.",
+      "suggestion": "Tôi nhớ ngài từng nói, ‘Đại phó’ là người ngài đưa ra từ Á Không Gian. Nếu đúng là Á Không Gian… thì có lẽ mọi thứ đều có thể xảy ra, biết đâu ‘Đầu Dê’ lại là một bộ lạc ở nơi đó…"
+    },
+    "32": {
+      "issue": "Dịch chưa thoát nghĩa cụm '巡礼方舟', từ 'Thuyền Ark Hành Hương' nghe lủng củng và thừa từ 'Thuyền'.",
+      "suggestion": "Nhưng các kinh điển của Giáo hội Tử Vong ghi chép lại hàng tấn những mô tả kinh hoàng về Tàu Mất Tích,” Agatha dang tay ra, “Nghe nói ngài từng xóa sạch chiến hạm vừa mới hoàn thành của Đức Giáo hoàng Banster chỉ trong một khoảnh khắc — thậm chí ngay trước mặt Phương Th舟 Hũ Hành Hương, trước mặt cả một hạm đội..."
+    },
+    "42": {
+      "issue": "Cụm từ 'xé toạc bầu không khí nặng nề' không có trong bản gốc (打破了这份安静).",
+      "suggestion": "Phòng thuyền trưởng chìm vào tĩnh lặng. Agatha cũng không biết phải trả lời câu hỏi của thuyền trưởng ra sao. Phải mất một lúc lâu, giọng nói của Lucrecia mới bất ngờ vang lên từ chiếc gương ở phía đối diện, phá vỡ sự yên tĩnh:"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 182,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 4,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '拨动' vào trong câu.",
+      "suggestion": "làm lay động"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '清旷' vào trong câu.; Cụm từ 'sau khi trải qua tà kiếp' chưa mượt và lậm cấu trúc.",
+      "suggestion": "sau khi chống lại tà kiếp"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Cụm từ 'cứng cáp chống đỡ' không phù hợp khi diễn tả việc đối thủ đỡ đòn trong giao tranh võ hiệp.",
+      "suggestion": "đỡ lấy bằng thực lực"
+    },
+    "14": {
+      "issue": "Tên nhân vật '尤还多' được dịch là 'Doãn Hoàn Đa' (có thể là Vưu Hoàn Đa), nhưng lỗi chính tả ở cụm 'dùng một chưởng ngoài thanh trường kiếm để đánh chết hắn' rất tối nghĩa.",
+      "suggestion": "dùng một chưởng đánh chết hắn từ xa mà không cần dùng kiếm"
+    },
+    "15": {
+      "issue": "Lọt chữ Hán '激垩射' (thực chất là 激射) thành '激垩射', đồng thời cụm 'tấm kiếm ra, nhưng do...' bị lủng củng.",
+      "suggestion": "từ xa bắn vút tới... muốn đâm trường kiếm ra, nhưng vì kình phong đặc quánh như thật, rất khó xuyên qua."
+    },
+    "20": {
+      "issue": "Dịch '停止了这个尝试' thành 'ngưng lại thử nghiệm' hơi cụt và cứng.",
+      "suggestion": "dừng thử nghiệm lại"
+    },
+    "25": {
+      "issue": "Dịch '行走' thành 'đi bộ' rất lùng bùng, không hợp ngữ cảnh kiếm hiệp (di chuyển/lướt qua/vận chuyển).",
+      "suggestion": "'lướt đi' hoặc 'tiến bước'"
+    },
+    "27": {
+      "issue": "Từ '激垩射' bị lỗi đánh máy chữ '垩' trong bản gốc (thực tế là '激射'), bản dịch bỏ sót luôn chữ này thành 'bắn tới', tuy nhiên '锐利劲风' dịch là 'cương phong sắc bén' ổn nhưng có thể mượt hơn.",
+      "suggestion": "một luồng kình phong sắc bén xé gió bắn tới"
+    },
+    "36": {
+      "issue": "'沧桑' dịch là 'thương cảm' chưa chuẩn xác bằng 'tang thương' hoặc 'dâu bể'.",
+      "suggestion": "vài phần tang thương và mệt mỏi"
+    },
+    "39": {
+      "issue": "'丝罗分布' dịch là 'tơ lụa phân bố' nghe hơi lủng củng và Hán Việt lộ liễu, '丝罗' ở đây là chỉ những sợi tơ âm nhu vừa nhắc đến ở các đoạn trên.",
+      "suggestion": "sự phân bố của các sợi tơ"
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Còn sót một đoạn tiếng Trung chưa dịch ở đầu câu.",
+      "suggestion": "“Ta nổi hứng đi bắt Lục Hóa Sinh, kết quả Ma Hậu lại đứng ngoài quan sát suốt quá trình, ngươi nghĩ có trùng hợp đến vậy không?” Mạnh Kỳ mỉm cười."
+    }
+  }
+}

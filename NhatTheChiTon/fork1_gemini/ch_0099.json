@@ -1,0 +1,81 @@
+{
+  "id": 99,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 3,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "Thiếu chủ ngữ ở vế 'ngoài hắn ra'",
+      "suggestion": "Đứng trên đỉnh ngọn núi nhỏ hẻo lánh này, ngoài [Tô Nguyên Anh] ra..."
+    },
+    "3": {
+      "issue": "Lỗi sót từ khi dịch: 'cho cùng Ảnh Sát'",
+      "suggestion": "vẫy tay ra hiệu cho Ảnh Sát cùng lui về phía sau"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Anh '身处'",
+      "suggestion": "bất kỳ ai ở trong cát bão đều sẽ mất phương hướng"
+    },
+    "14": {
+      "issue": "Xưng hô nhầm 'Sư huynh' với tên người '苏兄' (Tô huynh)",
+      "suggestion": "[Tô huynh] thần uy, quả nhiên phi phàm"
+    },
+    "25": {
+      "issue": "Thiếu sót từ '更为的' dẫn đến dịch thoát ý thành 'mạnh hơn' chưa chuẩn xác.",
+      "suggestion": "Có hắn và Tô Nguyên Anh càng thêm cường đại phối hợp..."
+    },
+    "29": {
+      "issue": "Dư dấu phẩy và thiếu tên nhân vật trước '小秃驴' (tiểu trọc lư).",
+      "suggestion": "Vân Đình Phong quay sang hai thuộc hạ của mình: “Tiểu trọc lư kia giao cho ngươi..."
+    },
+    "32": {
+      "issue": "Cụm từ '爱美的她' dịch thành 'người yêu đẹp như nàng' là sai nghĩa (phải là 'vốn ưa làm đẹp như nàng').",
+      "suggestion": "...tựa như một con rết hung tợn, khiến một kẻ vốn ưa làm đẹp như nàng sao có thể chịu nổi!"
+    },
+    "35": {
+      "issue": "Dịch '敌对阵营的轮回者' thành 'vòng luân hồi của địch' là sai thuật ngữ (phải là 'luân hồi giả/thành viên luân hồi không gian của trận营 đối địch').",
+      "suggestion": "...chưa nói đến việc mai phục bao vây sát hại luân hồi giả của trận营 đối địch..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm từ 'nam nhân nữ tướng' là dịch nghĩa Hán Việt chưa chuẩn, dễ gây hiểu lầm thành nữ tướng quân. Trong văn cảnh này '男生女相' là nam nhi mang tướng mạo nữ nhân.",
+      "suggestion": "Nơi trường kiếm của nàng chỉ đến, một tên nam nhân mang tướng mạo nữ nhân, dung mạo yêu dị..."
+    },
+    "49": {
+      "issue": "Cụm từ 'để Tô Nguyên Anh lấy lại bình tĩnh' chưa chính xác với văn cảnh '缓了过来' (hồi phục sức lực/hoàn hồn sau khi bị dồn ép).",
+      "suggestion": "...để Tô Nguyên Anh kịp thời hồi phục."
+    },
+    "51": {
+      "issue": "'Cây dương hồ' bị dịch ngược từ 胡杨木 (hồ dương mộc - cây dương hoang mạc).",
+      "suggestion": "...ẩn nấp trên một cây dương hoang mạc."
+    },
+    "55": {
+      "issue": "Cụm 'có cương mang nhu, có nhu mang cương' lạm dụng cấu trúc Hán, dùng từ 'mang' không thuần Việt.",
+      "suggestion": "...có cương có nhu, có trong cương có nhu, có trong nhu có cương..."
+    },
+    "59": {
+      "issue": "Đoạn CN viết '好拳法！' (Quyền pháp hay!) nhưng VI dịch thành 'Kiếm pháp hay!'.",
+      "suggestion": "“Quyền pháp hay!”"
+    },
+    "62": {
+      "issue": "Lậm cấu trúc Hán ngữ ('phải chưởng nhất phiên, cổ phác vô kỳ')",
+      "suggestion": "Lật bàn tay phải, vỗ tới một chưởng mộc mạc không có gì lạ"
+    },
+    "63": {
+      "issue": "Lậm cấu trúc Hán ('nhất trầm', 'quyền đầu')",
+      "suggestion": "Hai chân Vân Đình Phong chùng xuống... nắm chặt lấy quyền đầu/nắm đấm của Long Thắng Y"
+    },
+    "65": {
+      "issue": "Dùng từ Hán Việt thô ('trái quyền', 'trái chưởng', 'niết ấn chùy khiêu')",
+      "suggestion": "tung quyền trái... đón lấy bằng chưởng trái... bóp ấn đấm gõ"
+    }
+  }
+}

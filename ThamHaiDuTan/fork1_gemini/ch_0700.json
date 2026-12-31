@@ -1,0 +1,37 @@
+{
+  "id": 700,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Câu 'Vật dụng tận dụng,' là dịch thô từ '物尽其用,' không tự nhiên trong tiếng Việt.",
+      "suggestion": "\"Cái gì dùng được thì dùng,\""
+    },
+    "22": {
+      "issue": "Thiếu vắng chủ ngữ và lặp từ 'lên/ra', câu văn dây dưa chưa mượt.",
+      "suggestion": "Mỗi chữ buông ra, giọng người canh gác lăng mộ càng thêm khàn đặc và trầm thấp; mỗi bước chân cất lên, dáng đi của ông càng thêm nặng nề—dấu vết thời gian dần hiện rõ trên thân xác, mùi hôi thối của sự mục rữa và cái chết lan tỏa..."
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi từ 'Ông' (câu 27, 28, 29) sang 'Anh'.",
+      "suggestion": "Nghe những lời vang lên bên cạnh, Duncan chỉ im lặng. Ông quay người..."
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi (ngài/ông) không đồng nhất với các câu trước.",
+      "suggestion": "Đúng lúc đó, Fanna cũng nhận ra vẻ nghiêm trọng và trang nghiêm ẩn sâu trong ánh mắt Duncan, khiến cô không kìm được mà lên tiếng: “Nếu là ông… hẳn vẫn còn giữ được ký ức bên trong Dị Tượng 004 phải không, ông đã nhìn thấy gì trong lăng tẩm?”"
+    },
+    "37": {
+      "issue": "Đại từ nhảy ngôi từ 'Ông' sang 'Anh'.",
+      "suggestion": "Ông ngẩng đầu, ánh mắt lướt qua những bóng hình linh hồn đang chờ lệnh trên hội trường, rồi dừng lại trên bốn vị Giáo hoàng, trong đó có Helena."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凑'",
+      "suggestion": "Alice lập tức tò mò tiến lại gần: “A! Ông Đầu Dê! Ông sao vậy?”"
+    }
+  }
+}

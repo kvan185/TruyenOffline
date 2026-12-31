@@ -1,0 +1,49 @@
+{
+  "id": 78,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán 'Trang罢' chưa được dịch",
+      "suggestion": "Trang điểm xong thấp giọng hỏi phu quân..."
+    },
+    "28": {
+      "issue": "Câu 'mau lên mà tiếp tục' nghe hơi hiện đại và văn nói đời thường.",
+      "suggestion": "mau tiếp tục đi."
+    },
+    "36": {
+      "issue": "Cụm 'dù ngươi trọng thương cũng khó tránh khỏi bị người khác tham lam' dịch chưa mượt, 'tham lam' dùng làm động từ bị động nghe lủng củng.",
+      "suggestion": "bởi vì như thế, ngươi đang trọng thương cũng sẽ khó tránh khỏi bị kẻ khác nhòm ngó"
+    },
+    "37": {
+      "issue": "Cụm 'bị bắt cóc thảm khốc' nghe lủng củng, Hán Việt chuyển ngữ chưa thoát ý.",
+      "suggestion": "mới thảm thiết bị bắt cóc"
+    },
+    "39": {
+      "issue": "Câu 'Họ chẳng phải là Tướng Thần sao? Lời của Tướng Thần ai tin?' chưa sát sắc thái văn học võ hiệp.",
+      "suggestion": "Bọn chúng chẳng phải là Tướng Thần sao? Lời của Tướng Thần thì ai mà tin?"
+    },
+    "42": {
+      "issue": "Từ 'định giá' không phù hợp trong ngữ cảnh Lục Đạo Luân Hồi Chi Chủ giám định vật phẩm.",
+      "suggestion": "giám định"
+    },
+    "43": {
+      "issue": "Câu dịch lọt câu cửa miệng quảng cáo hiện đại 'vật bất ly thân khi ở nhà hay đi xa', không hợp văn phong võ hiệp.",
+      "suggestion": "Lục Đạo Luân Hồi Chi Chủ đúng là món đồ thiết thực khi ở nhà lẫn du hành!"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt '避难' chưa được dịch.",
+      "suggestion": "tiêu tai tránh nạn"
+    },
+    "58": {
+      "issue": "Dùng từ 'hẻm' cho '甬道' (Dung đạo/đường hầm/lối đi) là không chính xác trong bối cảnh kiến trúc kín.",
+      "suggestion": "hành lang"
+    },
+    "69": {
+      "issue": "Lậm cấu trúc Hán 'La Thanh đồng tử co lại'",
+      "suggestion": "Đồng tử La Thanh co rụt lại"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 175,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "18": {
+      "issue": "Từ '姿势' ở đây dịch là 'thái độ' hoặc 'tư thế' đều chưa thoát ý văn phong võ hiệp, trong cảnh này nên dùng 'thế kiếm' hoặc 'kiếm thế'.",
+      "suggestion": "đối với kiếm thế của Tiểu Mạnh cảm nhận không sâu"
+    },
+    "21": {
+      "issue": "Dùng từ lặp và Hán Việt nặng 'bề trên hạ hạ' là lỗi đánh máy/chính tả.",
+      "suggestion": "Câu nói này quả thực cuồng ngạo, mấy người có mặt tại đây ai chẳng phải cao thủ danh chấn thiên hạ, thái độ bề trên coi thường, lạnh nhạt ấy thật sự khiến người ta khó chịu."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung 'Liệt Dao' chưa dịch.",
+      "suggestion": "Tuy nhiên, Liệt Đao không vì thế mà nổi giận, khi khí cơ giao phong, những lời tương tự hắn cũng từng thốt ra."
+    },
+    "26": {
+      "issue": "Lọt tên tiếng Trung 'Liệt Dao' chưa dịch.",
+      "suggestion": "Tâm linh có quá nhiều lỗ hổng, không xứng để ta dùng kiếm... Tâm linh có quá nhiều lỗ hổng, không xứng để ta dùng kiếm... Trong lòng Liệt Đao bỗng dâng lên một cơn lửa giận vô danh, xông thẳng lên đỉnh đầu, đôi mắt trợn trừng, nghiến răng ken két!"
+    },
+    "28": {
+      "issue": "Dịch sai thành ngữ '土鸡瓦狗' (gà đất chó sành, chỉ đồ vô dụng).",
+      "suggestion": "...dường như hắn chỉ là gà đất chó sành, ngay cả thanh kiếm danh tiếng cũng chẳng thèm dùng, tùy tiện lấy một món binh khí là có thể đánh bại hắn!"
+    },
+    "31": {
+      "issue": "Lọt tên tiếng Trung 'Liệt Dao' chưa dịch.",
+      "suggestion": "Nhị vị quan khách Như Ý Tăng và Quỷ Vương càng kinh hãi, nếu đổi lại là bọn họ, đánh bại Liệt Đao đang mất niềm tin, tâm linh đầy lỗ hổng cũng chẳng phải chuyện khó, nhưng từ bỏ võ công lợi hại và thuần thục nhất của mình, dùng phương thức khác để đối phó với Liệt Đao, thì gần như không có cơ hội chiến thắng, đao pháp của “Kinh Thần Kiếm” Tiểu Mạnh dù có xuất chúng đến đâu, liệu có sánh được với kiếm pháp mang khí chất Kiếm Hoàng của hắn?"
+    },
+    "33": {
+      "issue": "Lọt tên tiếng Trung 'Liệt Dao' chưa dịch.",
+      "suggestion": "Cảnh Thiếu đã đi đến phía sau Mạnh Kỳ, nghe vậy không dám tin vào tai mình, Liệt Đao cũng là cao thủ bậc nhất thiên hạ, “Kinh Thần Kiếm” Tiểu Mạnh vì sao lại tự phụ, khinh thường đến vậy? Chẳng lẽ hắn có thực lực tuyệt đối, tin tưởng tuyệt đối?"
+    },
+    "41": {
+      "issue": "Lặp từ 'tinh yếu' trong cụm 'tinh yếu của một loại đao đạo, ám hợp với một trong những tinh yếu của “Thiên Đao Tinh Yếu”'.",
+      "suggestion": "đắc được tinh nghĩa của một loại đao đạo, ám hợp với một trong những phần tinh yếu của “Thiên Đao Tinh Yếu”."
+    },
+    "52": {
+      "issue": "Dịch sai '九窍' thành 'Cửu Khảo'. '九窍' trong võ hiệp là Cửu Khiếu.",
+      "suggestion": "bởi sau khi đạt đến Cửu Khiếu, chân khí tự nhiên phóng ra..."
+    },
+    "55": {
+      "issue": "Lỗi gõ phím 'cổ tuyệt cao thủ'.",
+      "suggestion": "mất đi phong thái của “tuyệt thế cao thủ”"
+    },
+    "56": {
+      "issue": "Lỗi lọt ký tự đặc biệt '＃' và lặp từ 'hắn'.",
+      "suggestion": "Lúc này, trong lòng Như Ý Tăng và Quỷ Vương đã nổi sóng to gió lớn, đao pháp của hắn huyền diệu và khủng bố đến nhường này..."
+    },
+    "60": {
+      "issue": "'lang cô khóc trăng' lậm cấu trúc Hán (孤狼泣月: sói cô độc khóc trăng), 'đăm chiêu' chưa sát nghĩa với '彷徨' (bàng hoàng, hoang mang, luẩn quẩn).",
+      "suggestion": "tựa như sói hoang gào trăng, bi phẫn bàng hoàng."
+    },
+    "63": {
+      "issue": "'còn xứng đáng' làm sai lệch nghĩa của '还算' (vẫn coi như/tạm được).",
+      "suggestion": "“Các ngươi coi như xứng đáng để ta dùng kiếm.”"
+    },
+    "66": {
+      "issue": "'nghĩa mỏng như mây trời' là dịch sai chữ '义薄云天' (nghĩa nặng tình thâm/nghĩa cao thấu trời).",
+      "suggestion": "“Tiểu Mạnh thí chủ nghĩa cả thấu trời, thương xót vạn dân..."
+    },
+    "68": {
+      "issue": "Dịch sai tên họ từ '琅琊阮家' (Nguyễn gia Lang Gia) thành 'Nhậm Lang Gia'.",
+      "suggestion": "“Không hổ là Nguyễn gia Lang Gia, năng lực mô phỏng giọng nói người khác cũng mạnh như vậy.”"
+    }
+  }
+}

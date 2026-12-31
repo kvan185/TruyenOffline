@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aa_sheet_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:id="@+id/aa_sheet_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <!-- Title Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/tv_aa_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Aa • Tùy chỉnh đọc &amp; J2 Prime"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btn_aa_close"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:text="✕"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+        </LinearLayout>
+
+        <!-- 1. Chế độ hiển thị (Full Việt / Full Trung / Song Ngữ) -->
+        <TextView
+            android:id="@+id/lbl_aa_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chế độ song ngữ"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:id="@+id/btn_mode_vi"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Full Việt"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_mode_cn"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="6dp"
+                android:gravity="center"
+                android:text="Full Trung"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_mode_bi"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="6dp"
+                android:gravity="center"
+                android:text="Song Ngữ"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/cb_hide_vi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ẩn nghĩa tiếng Việt khi luyện đọc (bấm đoạn để xem)"
+            android:textSize="12sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- 2. Kiểu đọc: Cuộn Web vs Lật Trang J2 -->
+        <TextView
+            android:id="@+id/lbl_aa_engine"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kiểu đọc"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/btn_eng_scroll"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Cuộn dọc (Web)"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_eng_page"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="8dp"
+                android:gravity="center"
+                android:text="Lật trang (J2)"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+        </LinearLayout>
+
+        <!-- 3. 4 Màu nền chuẩn Web -->
+        <TextView
+            android:id="@+id/lbl_aa_theme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Màu nền bảo vệ mắt"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/btn_th_ivory"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Giấy Ngà"
+                android:textSize="11.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_th_eink"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="5dp"
+                android:gravity="center"
+                android:text="E-Ink"
+                android:textSize="11.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_th_light"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="5dp"
+                android:gravity="center"
+                android:text="Sáng"
+                android:textSize="11.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_th_dark"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="5dp"
+                android:gravity="center"
+                android:text="OLED"
+                android:textSize="11.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+        </LinearLayout>
+
+        <!-- 4. Cỡ chữ & Phông chữ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/btn_aa_font_minus"
+                android:layout_width="42dp"
+                android:layout_height="34dp"
+                android:gravity="center"
+                android:text="A−"
+                android:textSize="12.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/tv_aa_font_val"
+                android:layout_width="44dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="18sp"
+                android:textSize="12.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btn_aa_font_plus"
+                android:layout_width="42dp"
+                android:layout_height="34dp"
+                android:gravity="center"
+                android:text="A+"
+                android:textSize="12.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="1dp" />
+
+            <TextView
+                android:id="@+id/btn_font_serif"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Có chân"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/btn_font_sans"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="5dp"
+                android:gravity="center"
+                android:text="Không chân"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+        </LinearLayout>
+
+        <!-- 5. Độ sáng màn hình -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/lbl_aa_bright"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="☀"
+                android:textSize="14sp" />
+
+            <SeekBar
+                android:id="@+id/sb_aa_brightness"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="100" />
+
+            <TextView
+                android:id="@+id/btn_aa_bright_auto"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:gravity="center"
+                android:text="Auto"
+                android:textSize="11.5sp"
+                android:textStyle="bold"
+                android:clickable="true" />
+        </LinearLayout>
+
+        <!-- 6. Tiện ích cày J2 Prime -->
+        <CheckBox
+            android:id="@+id/cb_aa_vol_turn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bấm phím Âm lượng (+ / −) để lật trang"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/btn_aa_blackout"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:gravity="center"
+            android:text="🌑 Màn đen tiết kiệm pin (nghe TTS nền)"
+            android:textSize="12.5sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+
+    </LinearLayout>
+</ScrollView>

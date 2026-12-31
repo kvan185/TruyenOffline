@@ -1,0 +1,21 @@
+{
+  "id": 216,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "7": {
+      "issue": "Đại từ xưng hô bị nhảy từ 'chú' sang 'anh' ('anh ấy là người bình thường').",
+      "suggestion": "“Tôi có một người chú, ông ấy là người bình thường, từng là một người tốt, thật thà, cần cù, nhưng sau đó ông ấy lại trở nên... không còn tốt nữa. Ông ấy bị bệnh..."
+    },
+    "23": {
+      "issue": "叔叔我啊 xưng hô không khớp, ngữ cảnh Duncan đang là chú của Nina nhưng 'anh trai em đây' làm sai lệch quan hệ",
+      "suggestion": "Chú đây mà, cũng là một người có rất nhiều câu chuyện..."
+    },
+    "57": {
+      "issue": "Lọt tiếng Anh 'Crisis'",
+      "suggestion": "Khủng hoảng"
+    }
+  }
+}

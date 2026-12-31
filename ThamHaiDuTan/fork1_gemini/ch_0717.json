@@ -1,0 +1,17 @@
+{
+  "id": 717,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "33": {
+      "issue": "Đại từ xưng hô \"Ta - ngươi\" không phù hợp với quan hệ thân thiết (chủ tớ/bạn đồng hành như người thân) giữa Shirley và A Cẩu trong bối cảnh này.",
+      "suggestion": "Tôi kéo ngươi ra! / Tao kéo mày ra! hoặc Cô kéo mi ra!"
+    },
+    "56": {
+      "issue": "Lỗi dịch từ ”刚才” (vừa nãy/lúc nãy) thành ”Lát nữa”, sai nghĩa thời gian.",
+      "suggestion": "“Ơ! Vừa nãy cô ấy còn đi cạnh tôi mà!”"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": 148,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 5,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Chữ 'Trục' trong 'Trục sát' dịch sai nghĩa từ '截' (Tiệt/Chặn đánh). Thiếu Lâm tự không dùng từ 'trục sát'.",
+      "suggestion": "Chương 64: Tiệt sát"
+    },
+    "2": {
+      "issue": "Lỗi chính tả 'A Di Đà 'gì'', gõ nhầm chữ.",
+      "suggestion": "“A Di Đà Phật, tội lỗi, tội lỗi.”"
+    },
+    "6": {
+      "issue": "Từ 'an ủi' không hợp ngữ cảnh nội tâm sư phụ nhìn đệ tử.",
+      "suggestion": "Sắc mặt Huyền Bi thoáng chút thất vọng, nhưng cũng xen lẫn cảm động và yên lòng."
+    },
+    "9": {
+      "issue": "Lỗi dịch tên môn phái Thiếu Lâm thành 'Thái Sơn'.",
+      "suggestion": "“Thiếu Lâm chính là Thiền Tông..."
+    },
+    "14": {
+      "issue": "Lỗi dịch '戒律堂' thành 'Giới Luật Đường' trong khi trước đó đã dịch chuẩn là 'Giới Luật Viện'.",
+      "suggestion": "...với tư cách thủ tọa Giới Luật Viện..."
+    },
+    "18": {
+      "issue": "Từ 'động lòng' không chuẩn bằng 'động dung' khi tả sắc mặt hoảng sợ trước cảnh huynh trưởng bị phế võ công.",
+      "suggestion": "...hắn rốt cuộc cũng động dung, sắc mặt bi thương hoảng hốt..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Dùng từ 'phát dục' không phù hợp với văn phong kiếm hiệp tiếng Việt khi diễn tả tuổi ăn tuổi lớn.",
+      "suggestion": "đang trong độ tuổi lớn phổng phao"
+    },
+    "44": {
+      "issue": "Từ 'du lịch' mang sắc thái hiện đại, không hợp bối cảnh cổ trang/võ hiệp.",
+      "suggestion": "du ngoạn"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Lỗi dịch âm 'lôn cân' (thay vì khăn vấn đầu/lệnh thêu) và từ 'phi phi' (phải là翩翩 - phiêu phiêu hoặc tuấn nhã). Thiếu vế '...vừa gói chung với bọc hành lý vừa đeo sau lưng'.",
+      "suggestion": "đầu đội khăn vấn, thân khoác nho bào, lưng đeo trường kiếm Băng Khuyết, còn Hồng Nhật Trấn Tà đao, Thi Huyết kiếm và Trảm Mã đao đều được gói kỹ trong vải, cùng với bọc hành lý đeo cả sau lưng"
+    },
+    "48": {
+      "issue": "Dịch nhầm 'lão nhân khóc lóc' (phải là Khóc Lão Nhân, nhưng ở đây câu gốc nói 'ai biết được một mạch Khóc Lão Nhân...'). Cấu trúc câu sau lủng củng.",
+      "suggestion": "ai biết được nhất mạch của Khóc Lão Nhân có gian tế ở đây hay không, phải mau chóng đến gần Tẩy Kiếm Các mới được."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Dịch 'lão nhân khóc lóc' thay vì giữ tên hoặc dịch nghĩa phù hợp (Khóc Lão Nhân).",
+      "suggestion": "nghĩ đến Khóc Lão Nhân, nghĩ đến Tắc La Cư"
+    },
+    "52": {
+      "issue": "Cụm 'càng thêm ưu uất, khiến người khác khó lòng lên tiếng chào hỏi' dịch chưa sát nghĩa 'khiến người ta không dám đến gần bắt chuyện'.",
+      "suggestion": "càng thêm vẻ ưu sầu, khiến người ta nhìn vào không dám đến gần bắt chuyện."
+    },
+    "54": {
+      "issue": "Lỗi dùng từ 'thời gian của việc hồi tưởng' hoặc 'thời gian hồi tưởng'.",
+      "suggestion": "không lãng phí thời gian, tiếp tục hồi tưởng lại những gì mình đã học"
+    },
+    "61": {
+      "issue": "Tên riêng '邬帮主' dịch thành 'Ư Hồ chủ' là sai, '邬' là Úc hoặc Ô, kết hợp với '帮主' phải là Úc bang chủ hoặc Ô bang chủ.",
+      "suggestion": "Đa tạ Úc bang chủ thông báo, về sau hàng hóa của chúng ta sẽ giao cho ngươi."
+    },
+    "65": {
+      "issue": "Tên riêng '邬帮主' dịch thành 'Ư Hồ chủ' là sai.",
+      "suggestion": "Úc bang chủ cười hề hề: \"Doãn đại đương gia quá khách sáo rồi, một tên tiểu trọc đầu võ công bị phế còn đáng để ngươi đích thân ra tay sao?\""
+    },
+    "68": {
+      "issue": "Cụm '千里寻仇' dịch là 'Xuyên ngàn dặm tìm thù' nghe cứng và lậm cấu trúc Hán.",
+      "suggestion": "Tìm thù ngàn dặm, người không liên quan tự lui ra!"
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Cụm '死物' ở đây chỉ người đã chết/xác chết, dịch là 'đồ chết' không tự nhiên bằng 'người chết'.",
+      "suggestion": "Một tên cướp đầu trọc cười gằn, dường như Mạnh Kỳ đã là kẻ chết."
+    },
+    "79": {
+      "issue": "Thành ngữ '虎落平阳' dịch là 'hổ rơi bằng dương' là sai sót do convert/nhầm lẫn chữ 平阳 (Bình Dương -> đất bằng).",
+      "suggestion": "Dẫu hổ về đất bằng, há để cho lũ chó hoang các ngươi khinh miệt?"
+    }
+  }
+}

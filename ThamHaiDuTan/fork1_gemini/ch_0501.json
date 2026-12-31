@@ -1,0 +1,57 @@
+{
+  "id": 501,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'di hận' lậm Hán Việt, và 'phẫn hận' nghe không tự nhiên trong văn cảnh này.",
+      "suggestion": "Mọi sự tiếc nuối cuối cùng sẽ biến thành oán hận."
+    },
+    "7": {
+      "issue": "Dịch '文明本身只是一艘精巧而脆弱的舢板' thành 'văn minh bản thân chỉ là một chiếc xuồng nhỏ' bị cứng và lậm cấu trúc.; Dùng từ 'xuồng' không hợp sắc thái văn cảnh biển sâu, kỳ vĩ của tiểu thuyết.",
+      "suggestion": "thuyền nan"
+    },
+    "8": {
+      "issue": "Lại dùng từ 'xuồng' ở đây.",
+      "suggestion": "thuyền"
+    },
+    "9": {
+      "issue": "Dịch '象征着神职者的帽子' thành 'chiếc mũ tượng trưng cho giới chức sắc' không hợp, Agatha là tu sĩ/nữ tu của Giáo hội Tử Vong.",
+      "suggestion": "chiếc mũ tượng trưng cho thân phận giáo sĩ"
+    },
+    "15": {
+      "issue": "Đại từ xưng hô 'tôi - bạn' chưa chuẩn, Duncan là bề trên/thuyền trưởng, Agatha là người được ông dìu dắt (xưng ngài - cô hoặc ta - ngươi/cô).",
+      "suggestion": "Không cần, ta thấy ngươi cứ giữ tên Agatha là tốt nhất."
+    },
+    "17": {
+      "issue": "Xưng hô 'bạn' không phù hợp với quan hệ bề trên - bề dưới hoặc cách nói chuyện của Duncan trong bản dịch chung.",
+      "suggestion": "Vì ta gọi quen rồi, đổi tên bất tiện... dù sao ta cũng phân biệt được các ngươi..."
+    },
+    "19": {
+      "issue": "Xưng hô 'bạn' chưa chuẩn.",
+      "suggestion": "Ừ, ngươi nghĩ được thế thì rất tốt."
+    },
+    "25": {
+      "issue": "Dịch thừa cụm từ 'của tôi' ở cuối câu khiến câu bị lủng củng, không tự nhiên.",
+      "suggestion": "Nhà thờ lớn có trả lương cho ‘người gác mới’ này không?"
+    },
+    "28": {
+      "issue": "Dùng từ 'mạnh mẽ khuyên' mang âm hưởng từ tiếng Anh (strongly recommend), trong văn phong tiếng Việt nên dùng 'rất khuyên', 'kiên quyết khuyên' hoặc 'khuyên chân thành'.",
+      "suggestion": "tôi rất khuyên ngài nên đến nhà thờ lớn..."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt cụm tiếng Trung '顺便' chưa được dịch.",
+      "suggestion": "tiện thể xem các giáo hội phản ứng thế nào..."
+    },
+    "58": {
+      "issue": "Tên riêng Lucrécia viết sai chuẩn tiếng Việt so với ngữ cảnh dịch chung (thường dùng Lục Lê Tây hoặc giữ nguyên dạng Hán Việt lặp lại, ở đây các chương trước có thể dùng Lucrécia nhưng cần đồng bộ). Tuy nhiên đối chiếu từ điển: 露克蕾西娅 (Lucretia). Bản dịch viết 'Lucrécia' mang âm hưởng Bồ Đào Nha/Tây Ban Nha không khớp với nguyên tác phát âm. Sửa thành Lucretia hoặc Lục Lê Tây.",
+      "suggestion": "Đổi Lucrécia thành Lucretia"
+    },
+    "64": {
+      "issue": "Lặp từ 'chằm chằm nhìn chằm chằm' trong bản dịch tiếng Việt.",
+      "suggestion": "chỉ đăm đăm nhìn vào tờ giấy"
+    }
+  }
+}

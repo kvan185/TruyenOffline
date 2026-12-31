@@ -1,0 +1,33 @@
+{
+  "id": 687,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Tên nhân vật Lucrèce bị lệch so với bản gốc/chuẩn (Lucretia)",
+      "suggestion": "Đổi Lucrèce thành Lucretia hoặc giữ nguyên thống nhất các chương khác."
+    },
+    "15": {
+      "issue": "Đại từ xưng hô nhảy ngôi (ông/anh)",
+      "suggestion": "Thống nhất xưng hô cho Ted Ryle và dị thường 077."
+    },
+    "24": {
+      "issue": "Câu VI dịch lủng củng và cụt lủn do dùng đại từ 'cái đó'",
+      "suggestion": "Yên tĩnh hơn bây giờ nhiều."
+    },
+    "34": {
+      "issue": "Dịch xưng hô chưa sát: 'ngài Bí Ẩn' không khớp với chức danh Thủ Mật Nhân trong hệ thống thuật ngữ",
+      "suggestion": "Cảm thấy thế nào, thưa Thủ Mật Nhân các hạ?"
+    },
+    "36": {
+      "issue": "Dịch xưng hô chưa chuẩn xác theo mạch truyện",
+      "suggestion": "Đúng vậy, mười mấy phút, thưa Thủ Mật Nhân các hạ,"
+    },
+    "47": {
+      "issue": "Tên riêng '泰德·里尔' ở dòng [40] dịch là 'Ted Ryle', nhưng sang dòng [47] lại dịch thành 'Ted Reed', bị lệch âm.",
+      "suggestion": "Ted Ryle"
+    }
+  }
+}

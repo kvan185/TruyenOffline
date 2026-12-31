@@ -1,0 +1,45 @@
+{
+  "id": 62,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ 'khai thác' không phù hợp với ngữ cảnh nhânρωt tự mình trình bày với quan.",
+      "suggestion": "Tôi đã tường trình chi tiết với Tổng phủ đầu Phí"
+    },
+    "21": {
+      "issue": "Dịch thừa từ 'tên' và 'đến cực điểm' (chữ Hán không có)",
+      "suggestion": "cộng thêm bộ dạng cười cợt của đầu khỉ, khiến người ta cảm thấy ngột ngạt."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Lỗi lậm cấu trúc Hán '一边...一边...', từ 'xoa người' dịch sai chữ 揉身 (lách người/nhào người)",
+      "suggestion": "vừa giận dữ tột cùng nhưng vẫn giữ được lý trí, một mặt nhào người tiến lên, hai tay chộp tới cổ họng và tay phải của Mạnh Kỳ, mặt khác há miệng định hô to..."
+    },
+    "43": {
+      "issue": "Tấm 'văn tự' dịch sai từ '金字招牌' (Kim tự chiêu bài)",
+      "suggestion": "Đổi 'văn tự' thành 'tấm biển vàng' hoặc 'bảng hiệu uy tín'."
+    },
+    "45": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Thiếu thành chủ và 'Tổng phủ头' không khớp, bản gốc là 总捕头 (Tổng bộ đầu)",
+      "suggestion": "Đổi 'Tổng phủ đầu' thành 'Tổng bộ đầu'."
+    },
+    "49": {
+      "issue": "Phí 'tổng phủ头' lặp lại lỗi trên",
+      "suggestion": "Đổi 'Phí tổng phủ头' thành 'Phí tổng bộ đầu'."
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '俊杰' chưa dịch.",
+      "suggestion": "Đúng vậy, Kim lâu chủ, thức thời mới là trang tuấn kiệt, đáng tiếc là ta không thể giết sạch cả nhà ngươi."
+    }
+  }
+}

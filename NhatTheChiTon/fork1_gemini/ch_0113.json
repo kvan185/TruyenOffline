@@ -1,0 +1,93 @@
+{
+  "id": 113,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 6,
+  "flagged_count": 21,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Câu dịch lủng củng và Hán Việt nặng nề: 'môn phái nhà tìm luyện khí tông sư' và 'xa xa không chỉ dừng ở'.",
+      "suggestion": "Nếu mang những vật liệu này về tông môn tìm luyện khí tông sư để thăng cấp, không chỉ có khả năng thất bại, mà còn phải tốn điểm cống hiến, lại thêm mắc nợ ân tình, tính ra vượt xa ba trăm thiện công."
+    },
+    "7": {
+      "issue": "Lọt nguyên văn tiếng Trung: 'nhất quán đồng thụ vô phi' không có nghĩa trong tiếng Việt.",
+      "suggestion": "Lục Đạo Luân Hồi Chi Chủ trước giờ vẫn luôn trước sau như một, không bao giờ lừa gạt."
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'xuất loại bạt tụy' giữ nguyên âm Hán Việt nghe cứng nhắc trong văn cảnh giao tiếp.",
+      "suggestion": "Nói cách khác, thanh Bạch Hồng Quán Nhật Kiếm này trong số lợi khí được xem là xuất chúng, ít nhất giá trị trên chín trăm thiện công..."
+    },
+    "16": {
+      "issue": "Đoạn dịch bị lẫn tiếng Anh hoàn toàn: 'Borrowing the power of the demonic qi stone gate...'.",
+      "suggestion": "Nhờ vào cửa đá ma khí, các huyệt đạo liên quan đến nhĩ khiếu của ta đều đã đả thông, chỉ còn bước ngưng luyện. Nếu đổi một bình Hư Hình Ích Hoa Đan, mười nửa tháng là có thể hoàn thiện..."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '石门' chưa được dịch.",
+      "suggestion": "Hắn đã đẩy việc các huyệt đạo liên quan đến nhĩ khiếu và Kim Chung Tráo tầng thứ năm gần như viên mãn đều lên đầu cửa đá và sự xâm nhiễm của ma khí."
+    },
+    "20": {
+      "issue": "Cụm 'đều熟悉时间' dịch thành 'đều cần có thời gian để thuần thục' chưa sát nghĩa, '熟悉' là quen thuộc, nắm rõ.",
+      "suggestion": "đều cần thời gian làm quen."
+    },
+    "26": {
+      "issue": "Lỗi chính tả '悲酸清风', tuy bản gốc là '悲酥清风'.",
+      "suggestion": "Bi Tê Thanh Phong"
+    },
+    "30": {
+      "issue": "Dịch '狂沙神功' thành 'Công Thần Công cuồng sa' bị lộn xộn trật tự và sai nghĩa.",
+      "suggestion": "Cuồng Sa Thần Công"
+    },
+    "31": {
+      "issue": "Cụm 'tính tình nhảy nhót, phàm tục' không hợp văn cảnh '跳脱浮躁' (hoạt bát, nôn nóng).; Cụm 'có điều có lý' (条理分明) bị lủng củng.",
+      "suggestion": "rạch ròi, có điều lý"
+    },
+    "40": {
+      "issue": "Dịch tên vật phẩm 天视地听丸 thành 'Thiên Thị Địa Nghe Hoàn' bị lẫn tiếng Trung và tiếng Việt.",
+      "suggestion": "Thiên Thị Địa Thính Hoàn"
+    },
+    "43": {
+      "issue": "Dịch tên thủ pháp 见之绝命镖 thành 'Kiến Chi Tuyệt Mệnh Biao' bị lẫn tiếng Trung và tiếng Việt.",
+      "suggestion": "Kiến Chi Tuyệt Mệnh Tiêu"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '隔着' trong câu dịch.",
+      "suggestion": "dù cách một lớp bình vẫn ngửi thấy chút hương thơm thanh khiết"
+    },
+    "48": {
+      "issue": "Dịch 天视地听丸 thành 'Thiên Thị Địa Nghe Hoàn' bị lẫn tiếng Trung và tiếng Việt.",
+      "suggestion": "Thiên Thị Địa Thính Hoàn"
+    },
+    "49": {
+      "issue": "Dịch '土昆仑' thành 'Thổ Cốc Luân' sai âm Hán Việt (昆仑 là Côn Lôn).",
+      "suggestion": "Thổ Côn Lôn"
+    },
+    "50": {
+      "issue": "Tên công pháp 《易筋锻骨篇》 bị dịch sai âm thành 'Dị Kinh Đốn Cốt Biên'.",
+      "suggestion": "Dịch Cân Đoạn Cốt Thiên"
+    },
+    "51": {
+      "issue": "Tên công pháp 《易筋锻骨篇》 bị dịch sai âm thành 'Dị Kinh Đốn Cốt Biên'.",
+      "suggestion": "Dịch Cân Đoạn Cốt Thiên"
+    },
+    "53": {
+      "issue": "Dịch 天视地听丸 thành 'Thiên Thị Địa Nghe Hoàn' bị lẫn tiếng Trung và tiếng Việt.",
+      "suggestion": "Thiên Thị Địa Thính Hoàn"
+    },
+    "55": {
+      "issue": "Dịch 天视地听丸 thành 'Thiên Thị Địa Nghe Hoàn' bị lẫn tiếng Trung và tiếng Việt.",
+      "suggestion": "Thiên Thị Địa Thính Hoàn"
+    }
+  }
+}

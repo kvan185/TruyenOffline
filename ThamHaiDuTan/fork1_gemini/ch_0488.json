@@ -1,0 +1,29 @@
+{
+  "id": 488,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ 'Frost' thay vì '寒霜' đã khóa",
+      "suggestion": "chìm xuống 'Hòn đảo nổi Sương Giá' đen ngòm dưới đáy biển."
+    },
+    "25": {
+      "issue": "Dùng từ 'cháy rần rần' nghe có vẻ hơi văn nói hiện đại, không hợp với văn phong chung của tác phẩm.",
+      "suggestion": "Dọc theo những xác tàu khổng lồ, hoặc cũng có thể là một chuỗi các vụ nổ đang liên tục xé toạc bóng tối."
+    },
+    "44": {
+      "issue": "Dịch sót cụm '单身公寓' (căn hộ độc thân/căn hộ studio)",
+      "suggestion": "trở về phòng thuyền trưởng của mình từ căn “căn hộ độc thân” bị sương mù dày đặc phong tỏa trên tàu."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '毕竟 con tàu lớn như vậy vẫn hoàn来 trông cậy vào vị thuyền trưởng英明 dẫn dắt...'",
+      "suggestion": "“Ngài rời đi quá xa,” Đầu Dê dường như thở phào nhẹ nhõm, giọng lập tức trở lại bình thường, “Tôi cảm nhận được một tia ý chí của ngài từng đến một nơi rất xa, xa đến mức ngay cả tàu Mất Tích cũng khó lòng nắm bắt. Xin ngài đừng giận, tôi cũng chỉ lo lắng cho sự an toàn của ngài thôi, dù sao con tàu lớn thế này vẫn hoàn toàn trông cậy vào sự anh minh của thuyền trưởng để dẫn dắt...”"
+    },
+    "56": {
+      "issue": "Dùng từ 'ngang nhiên' không phù hợp với sắc thái '理直气壮' (đường đường chính chính / tỏ vẻ rất đúng lý hợp tình / tỉnh bơ) trong ngữ cảnh búp bê Alice ngốc nghếch thú nhận không nhớ giấc mơ.",
+      "suggestion": "“Không nhớ rõ nội dung cụ thể!” Alice nói với vẻ tỉnh bơ,"
+    }
+  }
+}

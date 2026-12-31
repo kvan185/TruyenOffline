@@ -1,0 +1,25 @@
+{
+  "id": 815,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "12": {
+      "issue": "Dùng từ 'cảnh sát' cho thế giới giả tưởng mang màu sắc hơi hướng cổ điển/Steampunk có các lực lượng như 治安官/守卫者 chưa thực sự đồng bộ.",
+      "suggestion": "Hệ thống giới nghiêm theo khung giờ mới được thực thi suôn sẻ. Sau những căng thẳng và hỗn loạn ban đầu, các nhà máy và thị trường giờ đây đã hoạt động trở lại một cách có trật tự. Người dân giảm bớt việc ra khỏi nhà, nhưng trong khoảng thời gian được phép, mỗi người vẫn cố gắng duy trì cuộc sống thường nhật. Đã có vài lần những con chuột trong cống rãnh phát động các hoạt động phá hoại thành phố, nhưng chúng lập tức bị Người Thủ Vệ và lực lượng trị an phối hợp trấn áp."
+    },
+    "19": {
+      "issue": "Dùng từ 'cảnh sát' chưa đồng bộ với bối cảnh, và cụm '沉沦中那' dịch thừa chữ 'trong'.",
+      "suggestion": "Chỉ là... những người khác sẽ nghĩ gì? Các Chấp Chính Quan của các thành bang khác, những người quản lý Giáo hội, những Người Thủ Vệ và lực lượng trị an, cùng những người bình thường sống trong thành phố... Họ có đang nuôi ảo giác về sự bình yên đó không, và đã vô tình chìm đắm trong sự tĩnh lặng hư ảo ấy chưa?"
+    },
+    "42": {
+      "issue": "Lỗi chính tả 'quấn tạc' (nguyên tác 缠满绷带 - quấn đầy băng gạc).; Dịch chưa chính xác cụm '停尸台' (bệ để xác/bàn quàn quan tài), dùng 'bệ giải phẫu' không phù hợp với ngữ cảnh nghĩa trang.",
+      "suggestion": "Thay 'bệ giải phẫu' thành 'bàn để thi thể'."
+    },
+    "43": {
+      "issue": "Dịch chưa chính xác cụm '停尸平台' (bệ để thi thể).",
+      "suggestion": "Thay 'bệ giải phẫu' thành 'bệ để thi thể'."
+    }
+  }
+}

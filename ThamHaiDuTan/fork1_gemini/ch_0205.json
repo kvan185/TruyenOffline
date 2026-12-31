@@ -1,0 +1,41 @@
+{
+  "id": 205,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "14": {
+      "issue": "Đại từ nhảy ngôi: 'Cô nói vị Thẩm phán đó sao?' trong khi Shirley và Morris đang đối thoại trực tiếp, dịch từ '你说那个审判官' (Anh/ông nói vị thẩm phán kia á?).",
+      "suggestion": "'Cậu nói vị thẩm phán đó sao?' hoặc 'Ông nói vị thẩm phán kia á?'"
+    },
+    "25": {
+      "issue": "Cụm 'tập đoàn' hoặc 'thân hình ... đang dựa vào cửa, ngồi bệt xuống đất. Cô dùng toàn bộ sức lực để chống giữ cánh cửa' tiếng Trung dùng chữ '身躯' (thân khu/thân xác) nhưng câu dịch lặp từ 'thân hình' rồi chuyển sang 'Cô' hơi gượng.",
+      "suggestion": "Cánh cửa đã khép lại, và một thân xác đầy thương tích đang dựa vào cửa, ngồi bệt xuống đất; cô dùng chính thân mình để chặn chặt lấy cánh cửa ấy, tay nắm chặt một thanh trường kiếm, xung quanh vương vãi vết chém và máu tươi."
+    },
+    "26": {
+      "issue": "Cụm 'vẫn còn lờ mờ nhận ra' chưa thoát nghĩa của '依稀可辨' (lờ mờ có thể phân biệt/nhận dạng).",
+      "suggestion": "Giữa những vết kiếm chằng chịt, con số '1885' do nữ tu khắc bằng chút sức lực cuối cùng vẫn có thể lờ mờ nhận ra."
+    },
+    "29": {
+      "issue": "Lỗi chính tả 'hỏi và' -> 'tò mò lẫn bối rối' (ở đây bản dịch gõ nhầm 'hỏi và' thành 'và' hoặc thừa chữ).",
+      "suggestion": "Duncan đứng lặng lẽ bên cạnh nữ tu một lúc, rồi từ từ đưa tay ra. Đúng lúc đó, thân hình nữ tu bỗng cựa quậy, cô chậm rãi ngẩng đầu, đôi mắt yếu ớt gắng sức mở ra, tò mò và bối rối nhìn chằm chằm vị khách không mời mà đến."
+    },
+    "37": {
+      "issue": "Cụm 'cùng với lời nói của Duncan dứt khoát' không sát nghĩa bằng 'vừa dứt lời' hoặc 'khi giọng Duncan vừa dứt'. Chữ 'tách biệt' chưa hay bằng 'tẩy trừ/tước bỏ'.",
+      "suggestion": "Ngọn lửa xanh biếc bốc lên cao, cùng với tiếng nói của Duncan vừa dứt, bỗng chốc càn quét mọi thứ trong tầm mắt anh: nữ tu cùng thanh trường kiếm của cô, và cả những vệt máu xung quanh, tất cả đều hóa thành tro bụi trong ngọn lửa. Dưới sự điều khiển có ý thức của anh, mọi sức mạnh siêu phàm tại chốn này đều bị tước bỏ hoàn toàn trong trận thiêu rụi ấy."
+    },
+    "42": {
+      "issue": "Dùng từ 'đồng cộng hưởng' nghe lủng củng và Hán Việt nặng nề.",
+      "suggestion": "đồng loạt cộng hưởng"
+    },
+    "45": {
+      "issue": "Từ 'hóa hoạt' giữ nguyên gốc Trung Quốc, tiếng Việt thường dùng 'hoạt hóa'.",
+      "suggestion": "hoạt hóa"
+    },
+    "60": {
+      "issue": "Cụm 'cảm giác vô danh' chưa tự nhiên trong tiếng Việt khi dịch từ '莫名的感觉'.",
+      "suggestion": "Nhưng đột nhiên, một cảm giác khó tả lại trỗi dậy từ tận đáy lòng."
+    }
+  }
+}

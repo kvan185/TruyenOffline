@@ -1,0 +1,388 @@
+{
+  "id": 80,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 5,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 15,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 18,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 33,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'da đầu tê dại'"
+    },
+    {
+      "id": 46,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第七十九章 符真真",
+      "vi": "Chương 79: Phù Chân Chân"
+    },
+    {
+      "id": 1,
+      "cn": "孟奇还没来得及回答，广场之上又多了一道乳白光柱，星芒纷飞，圣洁庄严。",
+      "vi": "Mạnh Kỳ còn chưa kịp đáp lời, trên quảng trường lại thêm một đạo trụ sáng màu sữa, tinh mang bay lượn, thanh khiết uy nghiêm."
+    },
+    {
+      "id": 2,
+      "cn": "“谁？”",
+      "vi": "“Ai?”"
+    },
+    {
+      "id": 3,
+      "cn": "“怎么会多一个人？”",
+      "vi": "“Sao lại thêm một người?”"
+    },
+    {
+      "id": 4,
+      "cn": "江芷微和孟奇都疑惑起来，明明是单人任务，为什么会多出一个人来。",
+      "vi": "Giang Chỉ Vi và Mạnh Kỳ đều sinh nghi, rõ ràng là nhiệm vụ đơn nhân, sao lại xuất hiện thêm một người."
+    },
+    {
+      "id": 5,
+      "cn": "最后出现的光柱最先消散，周身缠绕着赤红霞光的齐正言宛如神魔，一边收敛“玫霞荡”，一边简单说道：“我的单人任务里掺杂了一个引领新人的任务，可惜最后亡于妖物之手了。”",
+      "vi": "Trụ sáng xuất hiện cuối cùng lại là thứ tan biến đầu tiên, Tề Chính Ngôn周身 quấn quanh huy quang đỏ thẫm, tựa như thần ma, vừa thu liễm “Mai Hà Đãng”, vừa đơn giản nói: “Nhiệm vụ đơn nhân của ta bị lẫn lộn thêm một nhiệm vụ dẫn dắt tân nhân, đáng tiếc cuối cùng đã vong mạng dưới tay yêu vật.”"
+    },
+    {
+      "id": 6,
+      "cn": "“这么说是张师兄带的新人了？”孟奇闻弦歌知雅意。",
+      "vi": "“Vậy là tân nhân do Trương sư huynh dẫn dắt sao?” Mạnh Kỳ nghe dây ca hát mà biết ý nhã."
+    },
+    {
+      "id": 7,
+      "cn": "“正如真定师弟所言。”此时，包裹张远山的光柱也消失了，他穿着真武道袍，依然腰背挺拔，英俊阳刚。",
+      "vi": "“Đúng như Chân Định sư đệ đã nói.” Lúc này, trụ sáng bao quanh Trương Viễn Sơn cũng biến mất, hắn mặc đạo bào Chân Võ, vẫn lưng thẳng vai ngang, tuấn tú dương cương."
+    },
+    {
+      "id": 8,
+      "cn": "而另外一边，却是一位十七八岁的少女，鹅蛋脸，新月眉，个头中等，翠绿衣衫，看起来温婉而甜美。",
+      "vi": "Còn bên kia, lại là một thiếu nữ mười bảy mười tám tuổi, mặt hình trứng, mày như trăng non, vóc dáng trung bình, y phục xanh lục, trông dịu dàng mà ngọt ngào."
+    },
+    {
+      "id": 9,
+      "cn": "张远山微笑介绍道：“符真真，北周‘影华庵’俗家弟子。”",
+      "vi": "Trương Viễn Sơn mỉm cười giới thiệu: “Phù Chân Chân, tục gia đệ tử của ‘Ảnh Hoa Am’ Bắc Chu.”"
+    },
+    {
+      "id": 10,
+      "cn": "影华庵？孟奇连武道大宗都还有几个未曾知晓，哪里听过什么影华庵，不过从名字看，应该是尼姑庵。",
+      "vi": "Ảnh Hoa Am? Mạnh Kỳ ngay cả Võ Đạo Đại Tông cũng còn vài nơi chưa từng nghe qua, huống hồ là cái gọi là Ảnh Hoa Am, nhưng nhìn từ tên gọi thì hẳn là một ngôi ni viện."
+    },
+    {
+      "id": 11,
+      "cn": "“真真，这位师弟是少林真定，她是洗剑阁江芷微，浣花剑派齐正言。”张远山也将三人一一介绍给符真真。",
+      "vi": "“Chân Chân, vị sư đệ này là Chân Định của Thiếu Lâm, nàng ấy là Giang Chỉ Vi của Tẩy Kiếm Các, Tề Chính Ngôn của Hoán Hoa Kiếm Phái.” Trương Viễn Sơn cũng lần lượt giới thiệu ba người cho Phù Chân Chân."
+    },
+    {
+      "id": 12,
+      "cn": "符真真笑容很甜地道：“**姐好，齐师兄好，真定师弟好，你们都出身武道大宗，让我有点自惭形秽。”",
+      "vi": "Phù Chân Chân cười rất ngọt nói: “Chỉ Vi tỷ tỷ tốt, Tề sư huynh tốt, Chân Định sư đệ tốt, các vị đều xuất thân từ Võ Đạo Đại Tông, khiến ta có chút tự ti.”"
+    },
+    {
+      "id": 13,
+      "cn": "别人倒没觉得什么，历过人事的孟奇却一脸揶揄地看着张远山：“老张，不对，张师兄，真真~”",
+      "vi": "Người khác không thấy gì lạ, nhưng Mạnh Kỳ đã trải qua phong trần lại nhìn Trương Viễn Sơn với vẻ trêu chọc: “Lão Trương, không đúng, Trương sư huynh, Chân Chân~”"
+    },
+    {
+      "id": 14,
+      "cn": "“真真”二字他拖得很长。",
+      "vi": "Hai chữ “Chân Chân” hắn kéo dài ra."
+    },
+    {
+      "id": 15,
+      "cn": "才认识没多久，就直呼人家姑娘闺名，没问题才怪了！孟奇内心笑得很八卦。",
+      "vi": "Mới quen biết được bao lâu, đã gọi thẳng tên riêng của người ta, không có vấn đề mới là lạ! Mạnh Kỳ trong lòng cười rất八卦."
+    },
+    {
+      "id": 16,
+      "cn": "“哦。”江芷微、齐正言这才恍然，目光不断地在张远山和符真真之间来回打量。",
+      "vi": "“Ồ.” Giang Chỉ Vi, Tề Chính Ngôn lúc này mới chợt hiểu, ánh mắt không ngừng đảo qua lại giữa Trương Viễn Sơn và Phù Chân Chân."
+    },
+    {
+      "id": 17,
+      "cn": "符真真一张脸顿时羞得通红，直直看着自己的脚尖，张远山咳嗽了两声，眼神略显飘忽：“江湖儿女，不拘小节……”",
+      "vi": "Khuôn mặt Phù Chân Chân lập tức đỏ bừng, cứ nhìn chằm chằm vào mũi giày của mình, Trương Viễn Sơn ho hai tiếng, ánh mắt hơi lảng tránh: “Hương giang nhi nữ, không câu nệ tiểu tiết……”"
+    },
+    {
+      "id": 18,
+      "cn": "说到这里，他似乎觉得不太妥当，男人就该有男人的担当，于是正色道：“江师妹，齐师弟，真定师弟，日后烦请多多关照真真。”",
+      "vi": "Nói đến đây, hắn dường như thấy không ổn, nam nhân phải có trách nhiệm của nam nhân, bèn nghiêm mặt nói: “Giang sư muội, Tề sư đệ, Chân Định sư đệ, ngày sau phiền các vị多多 chiếu cố Chân Chân.”"
+    },
+    {
+      "id": 19,
+      "cn": "这么一说，符真真愈发羞怯，螓首怎么也抬不起来。",
+      "vi": "Nghe vậy, Phù Chân Chân càng thêm e thẹn, đầu nhỏ mãi không ngẩng lên được."
+    },
+    {
+      "id": 20,
+      "cn": "“张师兄，我们懂的，儿女情长乃天经地义之事嘛。”孟奇笑得很贼，同时腹诽道，原来轮回任务还能解决终身大事，六道轮回之主是不是该改名“大型相亲节目主持人”了？",
+      "vi": "“Trương sư huynh, chúng ta hiểu mà, tình cảm nam nữ vốn là lẽ đương nhiên.” Mạnh Kỳ cười đầy vẻ tinh quái, trong lòng thầm nghĩ, hóa ra nhiệm vụ luân hồi còn có thể giải quyết chuyện trăm năm, Lục Đạo Luân Hồi Chi Chủ chẳng lẽ nên đổi tên thành “MC chương trình mai mối quy mô lớn” sao?"
+    },
+    {
+      "id": 21,
+      "cn": "张远山情窦初开，首逢此事，被孟奇调侃得浑身不自在：“咳咳，真定师弟，你怎么笑得像个花和尚？”",
+      "vi": "Trương Viễn Sơn vừa mới chớm nở tình cảm, lần đầu đối mặt với chuyện này, bị Mạnh Kỳ trêu chọc đến mức toàn thân khó chịu: “Hừm, Chân Định sư đệ, sao ngươi cười giống như một tên hoa tăng vậy?”"
+    },
+    {
+      "id": 22,
+      "cn": "他差点脱口而出“淫僧”。",
+      "vi": "Hắn suýt chút nữa đã thốt ra hai chữ “dâm tăng”."
+    },
+    {
+      "id": 23,
+      "cn": "“是吗？”孟奇摸了摸自己的脸，“难道不是和蔼可亲，善解姻缘签的高僧？”",
+      "vi": "“Thật sao?” Mạnh Kỳ vuốt mặt mình, “Chẳng lẽ không phải là một vị cao tăng từ hòa, thiện giải duyên phận sao?”"
+    },
+    {
+      "id": 24,
+      "cn": "江芷微顿时噗嗤一笑，小和尚该正经的时候很正经，但该闲暇的时候亦搞怪风趣，让弥漫在整个队伍里的任务压力、生死压抑缓解不少。",
+      "vi": "Giang Chỉ Vi lập tức bật cười, tiểu hòa thượng lúc cần nghiêm túc thì rất nghiêm túc, nhưng lúc rảnh rỗi lại hài hước, khiến áp lực nhiệm vụ và cảm giác sinh tử đè nặng trong cả đội được giảm đi phần nào."
+    },
+    {
+      "id": 25,
+      "cn": "张远山决定不再与孟奇纠缠，顾左右而言他道：“你们这次收获了多少善功？咱们合计一下需要兑换什么吧。”",
+      "vi": "Trương Viễn Sơn quyết định không dây dưa với Mạnh Kỳ nữa, nhìn sang hai bên rồi nói sang chuyện khác: “Lần này các ngươi thu được bao nhiêu Thiện Công? Chúng ta tính toán xem cần đổi thứ gì đi.”"
+    },
+    {
+      "id": 26,
+      "cn": "他没等孟奇带歪话题，自问自答道：“加支线任务、引领新人任务，我总共收获了三百六十善功。”",
+      "vi": "Hắn không đợi Mạnh Kỳ kéo lệch chủ đề, tự hỏi tự đáp: “Cộng thêm nhiệm vụ phụ và nhiệm vụ dẫn dắt tân nhân, ta tổng cộng thu được ba trăm sáu mươi Thiện Công.”"
+    },
+    {
+      "id": 27,
+      "cn": "“我三百二十……”符真真盯着脚尖，很小声地说道。",
+      "vi": "“Ta ba trăm hai mươi…” Phù Chân Chân nhìn xuống mũi giày, nói rất nhỏ."
+    },
+    {
+      "id": 28,
+      "cn": "江芷微笑了笑，善解人意地不为难张远山和符真真：“我这次完成了两个支线任务，总计获得五百五十善功，还搜罗了不少秘籍，一共应该能超过六百。”",
+      "vi": "Giang Chỉ Vi mỉm cười, thấu hiểu nên không gây khó dễ cho Trương Viễn Sơn và Phù Chân Chân: “Ta lần này hoàn thành hai nhiệm vụ phụ, tổng cộng nhận được năm trăm năm mươi Thiện Công, ngoài ra còn thu thập được không ít bí kíp, tổng cộng chắc chắn sẽ vượt quá sáu trăm.”"
+    },
+    {
+      "id": 29,
+      "cn": "“真多啊。”孟奇还以为自己会是本次单人任务收获善功最多的人，想不到江芷微更多，“我也完成了两个支线任务，总计四百八十善功，不过上次还欠三十。”",
+      "vi": "“Nhiều quá.” Mạnh Kỳ vẫn tưởng mình là người thu được nhiều Thiện Công nhất trong nhiệm vụ đơn lẻ lần này, không ngờ Giang Chỉ Vi còn nhiều hơn, “Ta cũng hoàn thành hai nhiệm vụ phụ, tổng cộng bốn trăm tám mươi Thiện Công, nhưng lần trước còn nợ ba mươi.”"
+    },
+    {
+      "id": 30,
+      "cn": "齐正言言简意赅地道：“三百八十善功，之前兑换‘土昆仑’晶石还剩三十，总得为四百一十。”",
+      "vi": "Tề Chính Ngôn nói ngắn gọn: “Ba trăm tám mươi Thiện Công, trước đó đổi ‘Thổ Cốc Luân’ tinh thạch còn dư ba mươi, tổng cộng là bốn trăm mười.”"
+    },
+    {
+      "id": 31,
+      "cn": "“齐师兄，你兑换的‘浑天宝鉴’晶石能帮助你修炼吗？”听到晶石，孟奇顿时好奇心泛起。",
+      "vi": "“Tề sư huynh, tinh thạch ‘Hồn Thiên Bảo Giám’ mà ngươi đổi có giúp ngươi tu luyện không?” Nghe đến tinh thạch, Mạnh Kỳ lập tức nảy sinh tò mò."
+    },
+    {
+      "id": 32,
+      "cn": "齐正言摇了摇头：“接受里面的神功传承后，晶石就自行粉碎了，按照六道轮回之主的提示，若想获得既传承神功又辅助修炼的晶石，只能在任务世界里得到机会。”",
+      "vi": "Tề Chính Ngôn lắc đầu: “Sau khi tiếp nhận thần công truyền thừa bên trong, tinh thạch tự động tan vỡ. Theo chỉ dẫn của Lục Đạo Luân Hồi Chi Chủ, nếu muốn có được tinh thạch vừa truyền thừa thần công vừa hỗ trợ tu luyện, chỉ có thể tìm cơ hội trong thế giới nhiệm vụ.”"
+    },
+    {
+      "id": 33,
+      "cn": "“能提供‘浑天宝鉴’晶石的任务，这难度……”孟奇光想一想，就觉得头皮发麻。",
+      "vi": "“Nhiệm vụ có thể cung cấp tinh thạch ‘Hồn Thiên Bảo Giám’, độ khó này…” Mạnh Kỳ chỉ cần nghĩ đến thôi đã thấy da đầu tê dại."
+    },
+    {
+      "id": 34,
+      "cn": "突然，六道轮回之主宏大冰冷的声音响起：“任务评价，江芷微、真定‘中等’，无摇签机会，各奖励三十善功，其余‘普通’。”",
+      "vi": "Đột nhiên, giọng nói hùng vĩ và lạnh lẽo của Lục Đạo Luân Hồi Chi Chủ vang lên: “Đánh giá nhiệm vụ, Giang Chỉ Vi, Chân Định đạt ‘Trung đẳng’, không có cơ hội lắc quẻ, mỗi người thưởng ba mươi Thiện Công, những người còn lại đạt ‘Phổ thông’.”"
+    },
+    {
+      "id": 35,
+      "cn": "可惜当时没空去寻宝，否则应该能有摇签机会……孟奇暗暗叹息了一声。",
+      "vi": "Tiếc là lúc đó không có thời gian đi tìm bảo vật, nếu không lẽ ra đã có cơ hội lắc quẻ… Mạnh Kỳ thầm thở dài một tiếng."
+    },
+    {
+      "id": 36,
+      "cn": "这样一来，孟奇就有五百一十善功了，还掉三十，还剩四百八十，江芷微五百九十善功，张远山三百八十善功，齐正言和符真真不变。",
+      "vi": "Như vậy, Mạnh Kỳ có năm trăm mười Thiện Công, trừ đi ba mươi, còn lại bốn trăm tám mươi, Giang Chỉ Vi năm trăm chín mươi Thiện Công, Trương Viễn Sơn ba trăm tám mươi Thiện Công, Tề Chính Ngôn và Phù Chân Chân không thay đổi."
+    },
+    {
+      "id": 37,
+      "cn": "“我们商量一下需要兑换的事物吧。”张远山这次不再是为了转移话题。",
+      "vi": "“Chúng ta bàn bạc xem cần đổi những thứ gì đi.” Lần này Trương Viễn Sơn không phải để chuyển hướng chủ đề."
+    },
+    {
+      "id": 38,
+      "cn": "江芷微笑道：“先等一等。”",
+      "vi": "Giang Chỉ Vi mỉm cười nói: “Đợi một chút đã.”"
+    },
+    {
+      "id": 39,
+      "cn": "“啊？”众人都疑惑地看着她。",
+      "vi": "“Hả?” Mọi người đều nhìn cô với vẻ nghi hoặc."
+    },
+    {
+      "id": 40,
+      "cn": "江芷微看向孟奇：“能说吗？”",
+      "vi": "Giang Chỉ Vi nhìn Mạnh Kỳ: “Nói được không?”"
+    },
+    {
+      "id": 41,
+      "cn": "事关孟奇，她没有自作主张。",
+      "vi": "Chuyện liên quan đến Mạnh Kỳ, nàng không dám tự ý quyết định."
+    },
+    {
+      "id": 42,
+      "cn": "她这么一问，孟奇立刻明白了她的意思，坦然笑道：“我这次得到了一门奇怪的功法，可以刺激眉心祖窍……”",
+      "vi": "Nghe nàng hỏi vậy, Mạnh Kỳ lập tức hiểu ý, mỉm cười thản nhiên: “Ta lần này được một môn công pháp kỳ quái, có thể kích thích tổ khiếu ở giữa hai mày...”"
+    },
+    {
+      "id": 43,
+      "cn": "他将幻形大法的事情大概讲了讲——孟奇想的很清楚，若队友变强，相对来说，自己面对的危险就越低，只要不牵涉核心功法和保命手段，分享有助于当前处境，但是，小玉佛之事实在太过奇诡，上次询问时，他们也不知道，孟奇决定按下不表，等线索更多后再考虑。",
+      "vi": "Hắn đại khái kể lại chuyện về Huyễn Hình Đại Pháp — Mạnh Kỳ suy nghĩ rất rõ ràng, nếu đồng đội trở nên mạnh hơn, tương đối mà nói, nguy hiểm hắn phải đối mặt sẽ thấp hơn, chỉ cần không liên quan đến công pháp cốt lõi và thủ đoạn bảo mệnh, việc chia sẻ sẽ có lợi cho tình thế hiện tại. Nhưng chuyện về Tiểu Ngọc Phật quả thực quá kỳ quái, lần trước hỏi thăm, bọn họ cũng không biết, Mạnh Kỳ quyết định tạm gác lại, đợi có thêm manh mối rồi tính."
+    },
+    {
+      "id": 44,
+      "cn": "“能在战斗中干扰敌人五官，造成幻觉，这对半步外景前的交手帮助甚大，真定师弟，我们可否用善功换取这门功法？你换给六道轮回之主不如换给我们。”张远山果然品出了“幻形大法”的价值，与符真真眼神交流后，代表两人说道。",
+      "vi": "“Có thể quấy nhiễu ngũ quan của địch trong chiến đấu, tạo ra ảo giác, điều này giúp ích rất lớn cho giao thủ trước Bán Bộ Ngoại Cảnh. Chân Định sư đệ, chúng ta có thể dùng Thiện Công để đổi môn công pháp này không? Ngươi đổi cho Lục Đạo Luân Hồi Chi Chủ chẳng bằng đổi cho chúng ta.” Trương Viễn Sơn quả nhiên nếm ra giá trị của “Huyễn Hình Đại Pháp”, sau khi trao đổi ánh mắt với Phù Chân Chân, đại diện cho hai người lên tiếng."
+    },
+    {
+      "id": 45,
+      "cn": "“我也乐意。”齐正言同样是类似的想法，他的“浑天宝鉴”虽然在蓄气期就强调内外感应，“白云烟”也有遮蔽视线、扰乱敌人的效果，但属于另外的路子，通过吸纳和修炼对应天地能量来实现，暂时没有刺激眉心祖窍带来的种种神异。",
+      "vi": "“Ta cũng sẵn lòng.” Tề Chính Ngôn cũng có suy nghĩ tương tự, “Hồn Thiên Bảo Giám” của hắn tuy nhấn mạnh cảm ứng nội ngoại ngay từ kỳ Súc Khí, “Bạch Vân Yên” cũng có hiệu quả che khuất tầm nhìn, quấy nhiễu kẻ địch, nhưng thuộc con đường khác, thông qua hấp thu và tu luyện năng lượng tương ứng của thiên địa để thực hiện, tạm thời chưa có được những thần dị do kích thích tổ khiếu giữa mày mang lại."
+    },
+    {
+      "id": 46,
+      "cn": "孟奇微笑道：“我选择说出来，就存了换给你们的心思，不过我觉得不能直接送给大家，老实说，我不是这么抠门的人，但有些事情，开始就得立好规矩，普通的秘籍倒是无妨，若哪位辛辛苦苦得来神功秘籍，又是急需善功之时，想到还得免费与大家分享，摊薄善功，那心里难免有怨气，或者干脆隐瞒，这不利于我们这个小队的成长、发展和合作。”",
+      "vi": "Mạnh Kỳ mỉm cười nói: “Ta chọn nói ra, là đã có ý định đổi cho các ngươi, nhưng ta nghĩ không thể tặng thẳng cho mọi người. Thẳng thắn mà nói, ta không phải người keo kiệt, nhưng có những chuyện, ngay từ đầu phải lập rõ quy củ. Bí tịch bình thường thì không sao, nhưng nếu ai đó khổ công mới được thần công bí tịch, lại đang lúc cấp thiết cần Thiện Công, mà nghĩ đến việc phải chia sẻ miễn phí với mọi người, làm loãng Thiện Công, trong lòng khó tránh khỏi oán khí, hoặc干脆 giấu đi, điều này không có lợi cho sự phát triển, trưởng thành và hợp tác của tiểu đội chúng ta.”"
+    },
+    {
+      "id": 47,
+      "cn": "江芷微惊讶又隐含少许感激地看着孟奇，她还准备这番话由最先提议的自己说的，想不到他直接开口了，如此一来，就算张远山、齐正言、符真真心有不满，也只会对准他，而非自己。",
+      "vi": "Giang Chỉ Vi nhìn Mạnh Kỳ với vẻ kinh ngạc xen lẫn chút biết ơn, nàng còn định để người đề xuất đầu tiên là mình nói ra lời này, không ngờ hắn trực tiếp mở miệng. Như vậy, dù Trương Viễn Sơn, Tề Chính Ngôn, Phù Chân Chân có bất mãn, cũng chỉ nhắm vào hắn, chứ không phải nàng."
+    },
+    {
+      "id": 48,
+      "cn": "“真定师弟所言极是，我正是这个想法。”张远山笑得没有一丝阴霾，初来乍到的符真真更是不觉得有任何问题，毕竟大家还是陌生人，这样的态度才正常。",
+      "vi": "“Chân Định sư đệ nói rất phải, ta cũng đang nghĩ như vậy.” Trương Viễn Sơn cười không chút u ám, Phù Chân Chân mới đến càng không thấy có vấn đề gì, rốt cuộc mọi người vẫn còn là người xa lạ, thái độ như vậy mới là bình thường."
+    },
+    {
+      "id": 49,
+      "cn": "齐正言也微微点头，对这个提议并无异议，因为正常人都会想到自己将来得到神功秘籍时怎么办，只有小人才会一开始就存了现在免费看他人，将来自身隐瞒的心思。",
+      "vi": "Tề Chính Ngôn cũng khẽ gật đầu, không có ý kiến gì với đề nghị này, bởi người bình thường ai cũng sẽ nghĩ đến việc khi mình sau này được thần công bí tịch thì phải làm sao, chỉ có tiểu nhân mới ngay từ đầu đã có ý định xem miễn phí của người khác bây giờ, rồi giấu giếm bản thân sau này."
+    },
+    {
+      "id": 50,
+      "cn": "孟奇很满意这样的氛围，笑了笑道：“‘幻形大法’换给六道轮回之主可以得到两百善功，给你们看之后，估计只能获得十到十五个善功了，你们每人给我五十善功即可。”",
+      "vi": "Mạnh Kỳ rất hài lòng với bầu không khí này, cười nói: “‘Huyễn Hình Đại Pháp’ đổi cho Lục Đạo Luân Hồi Chi Chủ có thể được hai trăm Thiện Công, cho các ngươi xem xong, e rằng chỉ còn đổi được mười đến mười lăm Thiện Công. Mỗi người cho ta năm mươi Thiện Công là được.”"
+    },
+    {
+      "id": 51,
+      "cn": "张远山等人没有多说什么，将善功交易给孟奇后，各自得到了孟奇复刻的“幻形大法”。",
+      "vi": "Trương Viễn Sơn và những người khác không nói thêm gì, sau khi giao dịch Thiện Công cho Mạnh Kỳ, mỗi người đều nhận được bản sao “Huyễn Hình Đại Pháp” do Mạnh Kỳ sao chép."
+    },
+    {
+      "id": 52,
+      "cn": "“幻形大法，开窍期功法，已分享四次，只能兑换十个善功。”孟奇最后废物利用地丢给了“六道轮回之主”，总的有六百九十善功了，江芷微也将大包普通秘籍换给了六道轮回之主，得到八十善功，总计六百二十善功。",
+      "vi": "“Huyễn Hình Đại Pháp, công pháp kỳ Khai Khiếu, đã chia sẻ bốn lần, chỉ có thể đổi mười Thiện Công.” Mạnh Kỳ cuối cùng tận dụng lại cho “Lục Đạo Luân Hồi Chi Chủ”, tổng cộng có sáu trăm chín mươi Thiện Công. Giang Chỉ Vi cũng đổi gói lớn bí tịch bình thường cho Lục Đạo Luân Hồi Chi Chủ, được tám mươi Thiện Công, tổng cộng sáu trăm hai mươi Thiện Công."
+    },
+    {
+      "id": 53,
+      "cn": "其余，张远山剩下三百三十善功，齐正言三百六十，符真真二百七十。",
+      "vi": "Phần còn lại, Trương Viễn Sơn còn ba trăm ba mươi Thiện Công, Tề Chính Ngôn ba trăm sáu mươi, Phù Chân Chân hai trăm bảy mươi."
+    },
+    {
+      "id": 54,
+      "cn": "“我们讨论兑换什么吧。”一下有了这么多善功的孟奇踌躇滿志。",
+      "vi": "“Chúng ta bàn xem đổi gì đi.” Mạnh Kỳ vừa có nhiều Thiện Công như vậy, lòng đầy tham vọng."
+    },
+    {
+      "id": 55,
+      "cn": "江芷微看了看符真真：“先真真吧，我们都还不清楚她擅长什么，想要兑换什么。”",
+      "vi": "Giang Chỉ Vi nhìn Phù Chân Chân: “Trước là Chân Chân đi, chúng ta đều chưa rõ nàng giỏi gì, muốn đổi thứ gì.”"
+    },
+    {
+      "id": 56,
+      "cn": "“我蓄气大成，眼窍相关窍穴还差一个凝练完成，故而得兑换天聪丸一枚。”符真真此时收起了羞赧，声音温柔地说道。",
+      "vi": "“Ta Súc Khí đại thành, khiếu huyệt liên quan đến mắt còn thiếu một cái ngưng luyện hoàn thành, nên phải đổi một viên Thiên Thung Hoàn.” Phù Chân Chân lúc này đã thu lại vẻ e lệ, giọng nói dịu dàng nói."
+    },
+    {
+      "id": 57,
+      "cn": "张远山则补充道：“真真喜欢琢磨药物，影华庵亦有救人经这门疗伤效果极佳的神功，可惜真真乃俗家弟子，无法得授，我看了一下，这门神功分成三部分，兑换第一部分就需要九百善功，只能以后再考虑了，你们知道类似的绝学吗？”",
+      "vi": "Trương Viễn Sơn thì bổ sung: “Chân Chân thích nghiên cứu dược vật, Ảnh Hoa Am cũng có môn thần công Cứu Nhân Kinh có hiệu quả trị thương cực tốt, tiếc rằng Chân Chân là tục gia đệ tử, không thể được truyền thụ. Ta xem qua, môn thần công này chia thành ba phần, đổi phần đầu tiên cần chín trăm Thiện Công, chỉ có thể tính sau. Các ngươi có biết tuyệt học tương tự không?”"
+    },
+    {
+      "id": 58,
+      "cn": "他想了想自己知道的，要么流于普通，要么太过阴毒，要么价格极高。",
+      "vi": "Hắn nghĩ lại những gì mình biết, hoặc là tầm thường, hoặc là quá âm độc, hoặc là giá cao ngất ngưởng."
+    },
+    {
+      "id": 59,
+      "cn": "江芷微、齐正言思索之中，孟奇若有所思地道：“以救人为主，附带毒药的话，我倒是知道一本秘籍，善功应该不会太高。”",
+      "vi": "Giang Chỉ Vi, Tề Chính Ngôn đang suy nghĩ, Mạnh Kỳ trầm ngâm nói: “Lấy cứu người làm chính, kèm theo độc dược, ta biết một cuốn bí tịch, Thiện Công chắc sẽ không cao lắm.”"
+    },
+    {
+      "id": 60,
+      "cn": "“什么？”张远山知道孟奇在“兑换谱”上下过“苦功”，比自己等人了解更多——兑换谱上的事物浩如烟海，除了最顶尖的稀少，容易记住外，其余哪能看得过来。",
+      "vi": "“Cái gì?” Trương Viễn Sơn biết Mạnh Kỳ từng bỏ không ít công sức nghiên cứu “Đổi Thưởng Phổ”, hiểu biết về nó còn hơn cả bọn hắn. Những thứ ghi trong phổ nhiều như cát sông, trừ những thứ đỉnh cấp hiếm có dễ nhớ, còn lại ai mà xem hết nổi."
+    },
+    {
+      "id": 61,
+      "cn": "“药王神篇。”孟奇没有隐瞒，以后队伍多一个善于疗伤的人真是大好事。",
+      "vi": "“Dược Vương Thần Biên.” Mạnh Kỳ không giấu giếm, sau này trong đội có thêm một người giỏi chữa thương quả là đại phúc."
+    },
+    {
+      "id": 62,
+      "cn": "药王神篇出自飞狐外传，九成是治疗之用，剩余一成则有好几种奇毒。",
+      "vi": "Dược Vương Thần Biên xuất xứ từ *Phi Hồ Ngoại Truyện*, chín phần dùng để trị liệu, một phần còn lại bao gồm mấy loại kỳ độc."
+    },
+    {
+      "id": 63,
+      "cn": "张远山赶紧在玉册上寻找起来，然后双眼一亮，抚掌笑道：“真真，你看如何？”",
+      "vi": "Trương Viễn Sơn vội vàng tìm trong ngọc tước, rồi đôi mắt sáng lên, vỗ tay cười: “Chân Chân, cô thấy thế nào?”"
+    },
+    {
+      "id": 64,
+      "cn": "药王神篇价值一百五十善功，在符真真能力范围内，当然，即使不在，张远山也肯定会帮忙补足。",
+      "vi": "Dược Vương Thần Biên giá trị một trăm năm mươi Thiện Công, nằm trong khả năng của Phù Chân Chân. Tất nhiên, dù không đủ, Trương Viễn Sơn cũng chắc chắn sẽ giúp bù phần thiếu."
+    },
+    {
+      "id": 65,
+      "cn": "符真真仔细看了看六道轮回之主的描述，喜上眉梢：“真好，能总结出医理、毒理，也就不局限于此了。”",
+      "vi": "Phù Chân Chân cẩn thận đọc mô tả của Lục Đạo Luân Hồi Chi Chủ, vui mừng hiện trên mặt: “Tốt quá, có thể tổng kết y lý, độc lý, vậy thì không bị giới hạn trong phạm vi này nữa.”"
+    },
+    {
+      "id": 66,
+      "cn": "药王神篇所载药物相对主世界各种奇花异草、天才地宝而言，实在普通，但里面总结出来的医理、毒理却能广而用之。",
+      "vi": "Các loại dược vật ghi trong Dược Vương Thần Biên so với các loại kỳ hoa dị thảo, thiên tài địa bảo ở Chủ Thế Giới thì thật sự bình thường, nhưng y lý, độc lý được tổng kết bên trong lại có thể ứng dụng rộng rãi."
+    },
+    {
+      "id": 67,
+      "cn": "于是符真真兑换了天聪丸一枚，药王神篇一本，灵芝补气丸一瓶，刚好将善功用尽。",
+      "vi": "Thế là Phù Chân Chân đổi một viên Thiên Thung Hoàn, một cuốn Dược Vương Thần Biên, một bình Linh Chi Bổ Khí Hoàn, vừa vặn dùng hết Thiện Công."
+    },
+    {
+      "id": 68,
+      "cn": "“小和尚，你呢？”江芷微自家要求简单，也不着急，转而问起孟奇。",
+      "vi": "“Tiểu hòa thượng, còn ngươi?” Giang Chỉ Vi yêu cầu của bản thân đơn giản, cũng không vội, bèn quay sang hỏi Mạnh Kỳ."
+    },
+    {
+      "id": 69,
+      "cn": "孟奇沉吟了下道：“就我目前而言，一门类似天魔解体大法的保命法门好，还是能改善自身资质的辅助功法好？”",
+      "vi": "Mạnh Kỳ trầm ngâm một lúc rồi nói: “Với tình trạng hiện tại của ta, một bảo mệnh pháp môn tương tự Thiên Ma Giải Thể Đại Pháp tốt hơn, hay là một phụ trợ công pháp có thể cải thiện tư chất bản thân tốt hơn?”"
+    },
+    {
+      "id": 70,
+      "cn": "——求三江票~",
+      "vi": "—— Xin ba sông phiếu~"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 435,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "7": {
+      "issue": "Cụm 'Cô hụt hơi, chân trượt ngã' dịch sai từ '她扑了个空' (Cô ấy vồ hụt / Chộp vào không khí).",
+      "suggestion": "Cô chộp vào khoảng không, chân khựng lại, rồi cảm thấy..."
+    },
+    "19": {
+      "issue": "Dịch cụm '看守爷爷跟守门人走了' chưa mượt và lặp từ gác/cửa (xem xét lại ngữ cảnh thân mật của nhân vật).",
+      "suggestion": "“Con biết,” cô thì thầm, “Ông nội trông cửa đã đi theo Người Canh Gác rồi…”"
+    },
+    "41": {
+      "issue": "Danh xưng 'Người Giữ Cổng' không nhất quán với các câu sau (Người Giữ Cửa)",
+      "suggestion": "Đổi 'Người Giữ Cổng' thành 'Người Giữ Cửa' để thống nhất với từ điển và các câu 46, 47, 48"
+    },
+    "42": {
+      "issue": "Dùng 'Giáo chủ' chưa chuẩn bằng 'Đại chủ giáo' hoặc 'Chủ giáo'",
+      "suggestion": "Đổi 'Giáo chủ Ivan' thành 'Chủ giáo Ivan'"
+    },
+    "46": {
+      "issue": "Đại từ xưng hô chưa linh hoạt, lặp từ 'Người Giữ Cửa' và 'Người Thủ Vệ'",
+      "suggestion": "Xem lại cách xưng hô của Agatha cho tự nhiên hơn trong ngữ cảnh tiếng Việt"
+    },
+    "61": {
+      "issue": "Câu dịch 'như chợt lóe lên một tia sáng ý thức mơ hồ' quá dài dòng và nặng nề so với bản gốc '好像隐约反应过来' (hình như lờ mờ phản ứng lại/hiểu ra).",
+      "suggestion": "Nhưng chỉ vài giây sau, cô bé như lờ mờ nhận ra: “Là giống như ngài, hay như ông trông nom vậy sao?”"
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Sót chữ '三年' (ba năm) chưa được dịch.",
+      "suggestion": "Một lát sau, Agatha khẽ gật đầu: “...Nếu ba năm sau con vẫn còn nghĩ như vậy, ta đồng ý.”"
+    },
+    "73": {
+      "issue": "'Cái xác' là từ dùng cho tử thi, không phù hợp khi nhân vật còn sống tự nói về thể xác/cơ thể mình ('这具躯壳').",
+      "suggestion": "“Không sao,” Agatha lắc đầu, khẽ lên tiếng, “Đã xảy ra một số chuyện, lớp vỏ này chỉ bị hư hại mà thôi.”"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 618,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 6,
+  "flagged_count": 9,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ xưng hô nhảy ngôi (ngươi - các ngươi) trong lời thoại đối nội bộ đội nhóm cùng phe",
+      "suggestion": "Nếu các anh nhìn thấy hoặc nghe thấy thứ gì chưa từng xuất hiện trong rừng trước đây, nhất định phải báo cho người khác biết."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (hắn觉得自己 vừa rồi dường như...)",
+      "suggestion": "hắn cảm thấy vừa rồi dường như..."
+    },
+    "35": {
+      "issue": "Sai cấu trúc từ (dao mảnh xương -> dao xương nhỏ hoặc dao bằng mảnh xương)",
+      "suggestion": "chạm vào con dao bằng mảnh xương của mình."
+    },
+    "40": {
+      "issue": "Tên nhân vật không nhất quán trong cùng một đoạn và các đoạn sau (Duman / Dumont)",
+      "suggestion": "Thống nhất dùng 'Dumont' cho nhân vật 杜蒙"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung vào bản dịch",
+      "suggestion": "Thay '理查德' bằng 'Richard'"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung vào bản dịch",
+      "suggestion": "Thay '理查德' bằng 'Richard'"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung vào bản dịch",
+      "suggestion": "Thay '理查德' bằng 'Richard'"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung vào bản dịch",
+      "suggestion": "Thay '理查德' bằng 'Richard'"
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung vào bản dịch",
+      "suggestion": "Thay '理查德' bằng 'Richard'"
+    }
+  }
+}

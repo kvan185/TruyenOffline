@@ -1,0 +1,29 @@
+{
+  "id": 563,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi tên nhân vật: 露克蕾西娅 (Lucretia) bị dịch thành Lucrèce (tiếng Pháp), trong các chương khác thường dịch là Lucretia hoặc Lucricia, không nên dùng Lucrèce để đồng bộ.",
+      "suggestion": "Cô Lucretia có thể sửa mà"
+    },
+    "36": {
+      "issue": "Lỗi thuật ngữ chính: Bản thể linh cữu quan tài (灵柩)",
+      "suggestion": "Linh cữu bản thể / quan tài bản thể"
+    },
+    "38": {
+      "issue": "Dịch cụm từ '幽邃海域' thành 'vùng biển sâu u ám' làm mất tính chất riêng tư của địa danh",
+      "suggestion": "vùng biển U Thúy"
+    },
+    "64": {
+      "issue": "Cụm 'ánh mắt liếc của anh' nghe rất cứng và lậm cấu trúc Hán.",
+      "suggestion": "Đột nhiên, khóe mắt anh thoáng thấy thứ gì đó—"
+    },
+    "65": {
+      "issue": "Cụm 'lết qua lạch' có vẻ sai chính tả hoặc dùng từ chưa chuẩn xác cho hành động trườn/bò (蠕行).",
+      "suggestion": "Một bóng tối, tựa như một xúc tu trơn nhớp và quái dị, đang trườn lách trong bóng đen ở rìa khu vườn!"
+    }
+  }
+}

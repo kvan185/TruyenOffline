@@ -1,0 +1,41 @@
+{
+  "id": 596,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Dùng đại từ 'Chúng họ' sai ngữ pháp tiếng Việt",
+      "suggestion": "Họ"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '总觉得'",
+      "suggestion": "tôi cứ cảm thấy"
+    },
+    "20": {
+      "issue": "Dịch nhầm tên con thỏ '拉比' thành 'thỏ', trong khi ở câu 38 bản dịch đã giữ là 'Rabbi'.",
+      "suggestion": "Lần đầu chạm mặt con Rabbi đó..."
+    },
+    "40": {
+      "issue": "Cụm từ 'đúng với “đúng đắn” trong thế giới thực' dịch lặp từ và chưa mượt so với bản gốc '“正确”的位置' (vị trí 'đúng đắn').",
+      "suggestion": "Giường chiếu, bàn ghế và những vật dụng cơ bản khác đều đầy đủ, vị trí đặt cũng khá khớp với vị trí “chính xác” trong thế giới thực..."
+    },
+    "48": {
+      "issue": "Lỗi gõ dấu tiếng Việt trong tên riêng 'Đầu Dē'.",
+      "suggestion": "Trong căn phòng “Đầu Dê không thể nhận thức” này..."
+    },
+    "49": {
+      "issue": "Lỗi chính tả tên riêng ở cuối câu: 'Xilantisis'.",
+      "suggestion": "...tránh gây nên sự “kháng cự” từ Xilantisi?"
+    },
+    "50": {
+      "issue": "Dùng từ 'nâng đầu lên' nghe Hán Việt và không tự nhiên bằng 'ngẩng đầu lên'.",
+      "suggestion": "Trong lúc trầm ngâm, Duncan ngẩng đầu lên, nhìn về phía cửa phòng."
+    },
+    "53": {
+      "issue": "Lỗi gõ dấu tiếng Việt trong tên riêng 'Đầu Dē'.",
+      "suggestion": "Con “Đầu Dê” ngơ ngác vẫn đang..."
+    }
+  }
+}

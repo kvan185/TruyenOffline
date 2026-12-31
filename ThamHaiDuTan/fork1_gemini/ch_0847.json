@@ -1,0 +1,53 @@
+{
+  "id": 847,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Dịch chưa thoát nghĩa cụm '世界之创': 'sự sáng tạo của thế giới' (sai nghĩa, '创' ở đây là vết thương/vực thẳm/vết nứt thế giới).",
+      "suggestion": "Phía sau vết nứt thế giới, ngọn hải đăng cuối cùng..."
+    },
+    "2": {
+      "issue": "Dịch '世界之创正在发生某种变化' thành 'sự sáng tạo của thế giới đang trải qua một biến đổi nào đó' là sai.",
+      "suggestion": "có người tin rằng vết nứt thế giới đang xảy ra một biến đổi nào đó."
+    },
+    "4": {
+      "issue": "Cụm '号子声' dịch là 'tiếng hò reo' chưa chính xác trong bối cảnh kéo neo, hò kéo thuyền của thủy thủ.",
+      "suggestion": "...đều vọng lại tiếng hát chèo thuyền và tiếng hò lao động trầm thấp, mơ hồ;"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '沉沦' chưa được dịch.",
+      "suggestion": "...nhưng trong màn đêm mà vạn vật đang chìm đắm, phải có một niềm hy vọng lan tỏa và sinh sôi."
+    },
+    "25": {
+      "issue": "Câu 'còn khiến tín đồ của Mặt Trời không dám thốt ra' chưa sát nghĩa gốc '这种疯话都连太阳信徒都不敢说出口' (ngay cả tín đồ của Mặt Trời cũng không dám thốt ra những lời điên rồ ấy).",
+      "suggestion": "Ngay cả một năm trước, những tín đồ của Mặt Trời cũng không dám thốt ra những lời điên rồ như vậy."
+    },
+    "40": {
+      "issue": "Dịch chưa chuẩn nghĩa gốc '馊了' (thiu/lên men/bốc mùi chua) và '烂肉' (thịt rữa nát). Bản dịch dùng 'thịt thối, mùi tanh nồng nặc' làm sai lệch cảm giác vệ sinh và sắc thái châm chọc.",
+      "suggestion": "về nhà tắm rửa sạch sẽ đi, cả người cháu thối hoắc lên rồi, mớ thịt rữa trên người cháu đều bốc mùi chua rồi kìa."
+    },
+    "43": {
+      "issue": "Dịch nhầm '守夜人部队' (đội ngũ Kẻ Thức Canh / Đội Thức Canh) thành 'Thám Hiểm'.",
+      "suggestion": "cô ấy đang chỉ huy lực lượng Kẻ Thức Canh."
+    },
+    "44": {
+      "issue": "Dịch nhầm '船队' (đội tàu / đoàn thuyền) thành 'đoàn tàu' (tàu hỏa).; Lặp lỗi dịch '船队' thành 'đoàn tàu'.",
+      "suggestion": "...có lẽ đó là đoàn thuyền cuối cùng."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Dịch nhầm '守夜人部队' thành 'Thám Hiểm'.",
+      "suggestion": "...thỉnh thoảng có đội Kẻ Thức Canh đi ngang qua..."
+    },
+    "53": {
+      "issue": "Dịch máy thô '眼角的余光' thành 'ánh mắt dư thừa'.",
+      "suggestion": "Duncan liếc bằng khóe mắt..."
+    }
+  }
+}

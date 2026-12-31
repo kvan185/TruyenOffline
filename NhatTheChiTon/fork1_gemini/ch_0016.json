@@ -1,0 +1,85 @@
+{
+  "id": 16,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 3,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch bị lủng củng, lậm cấu trúc Trung Quốc ở đoạn 'hắn vẫn còn không tin nổi mà lẩm bẩm thấp giọng'",
+      "suggestion": "hắn vẫn không sao tin nổi, thấp giọng lẩm bẩm:"
+    },
+    "3": {
+      "issue": "Thiếu dấu phẩy ngăn cách các vế liệt kê chiêu thức",
+      "suggestion": "Một kiếm này, thiên ngoại kinh hồng, thần long thám trảo, không thấy bóng dáng, chỉ cảm nhận được uy áp!"
+    },
+    "7": {
+      "issue": "Cụm 'trước khi đó giết sạch' dịch chưa thoát ý",
+      "suggestion": "trước khi độc tính phát tác nặng hơn, chúng ta tiêu diệt hết những 'độc thú' này là sẽ bình an vô sự!"
+    },
+    "8": {
+      "issue": "'thiết quạt' là dịch thô từ sắt phiến/thiết phiến",
+      "suggestion": "thiết phiến đâm thẳng vào lưng một kẻ mặc áo đen"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Dư thừa đoạn giải thích trong ngoặc đơn 'giơ tay không thấy năm ngón'",
+      "suggestion": "Trước mắt Mạnh Kỳ tối sầm, chỉ thấy伸手不见五指, trong tai yên tĩnh đến mức kỳ quái."
+    },
+    "15": {
+      "issue": "'ánh sáng sữa trắng rưới lên người' nghe rất kỳ quái và lủng củng",
+      "suggestion": "Một đạo bạch quang sữa rưới xuống người Mạnh Kỳ"
+    },
+    "16": {
+      "issue": "'vài cái chớp mắt' nhưng bản gốc là '四五下之间' (mấy nhịp/động tác)",
+      "suggestion": "Chỉ qua mấy nhịp đã hoàn toàn lành lặn."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Dịch thừa cụm '(lục địa tiên nhân)' và dấu ngoặc kép thiếu tự nhiên",
+      "suggestion": "“Có lẽ chỉ có cao nhân cấp Pháp Thân bậc lục địa thần仙 ra tay hoặc tiên đan tương ứng mới có kỳ hiệu như vậy.”"
+    },
+    "21": {
+      "issue": "Dùng từ 'phá sản' không phù hợp với văn phong võ hiệp tiên hiệp để dịch chữ '破败'.",
+      "suggestion": "suy vong hoặc lụi bại"
+    },
+    "22": {
+      "issue": "Dịch '蓄气锻体' thành 'Súc Khí Đốn Thể' là sai nghĩa chữ 锻 (đèn/rèn luyện).",
+      "suggestion": "Súc Khí Đoản Thể hoặc Súc Khí Rèn Thể"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung 'báo銷' vào văn bản tiếng Việt.",
+      "suggestion": "thanh toán hoặc báo tiêu"
+    },
+    "29": {
+      "issue": "Dịch '搜魂' thành 'lục hồn' là không chính xác.",
+      "suggestion": "sưu hồn hoặc tra xét linh hồn"
+    },
+    "33": {
+      "issue": "Dùng từ 'ngọc pho' nghe không thuận tai, Hán Việt của 玉册 là ngọc sách.",
+      "suggestion": "sách ngọc hoặc ngọc sách"
+    },
+    "34": {
+      "issue": "Dịch '兑换谱' thành 'Đổi Thác Phổ' là sai nghĩa và cứng nhắc.",
+      "suggestion": "Đổi Hối Phổ hoặc Danh Mục Đổi Thưởng"
+    },
+    "42": {
+      "issue": "Dịch cụm từ '将他学武的胃口吊得很高' thành 'khiến khẩu vị học võ của hắn bị nâng lên rất cao' nghe rất cứng và lạ tai trong văn phong võ hiệp.",
+      "suggestion": "Trước đây, cuộc sống ở Tạp Dịch Viện đã khiến lòng khao khát học võ của hắn bị nâng lên rất cao, hoàn toàn không cam tâm cả đời chỉ là một tên tạp dịch tăng tầm thường."
+    },
+    "43": {
+      "issue": "Cụm 'không kịp ngắm nghía' dịch từ '目不暇接' chưa chính xác nghĩa gốc (nhìn không xuể, hoa mắt vì cảnh đẹp/đồ vật quá nhiều).",
+      "suggestion": "“Nên đổi lấy thứ gì đây?” Thần công võ học mà Mạnh Kỳ biết quá nhiều, trong đầu rối bời, hắn hoa cả mắt nhìn danh mục trên bảng võ học."
+    },
+    "55": {
+      "issue": "Cụm 'cưỡi mã bảo' đảo trật tự từ Hán Việt chưa mượt, 'thân bị nguyệt quang' dịch thô.",
+      "suggestion": "Ừ, nhất định phải bạch y thắng tuyết, trường kiếm như quang, cưỡi bảo mã, thân khoác ánh trăng, đạp nước như đi trên đất bằng, một kiếm chế ngự cường địch, muốn tiêu sái bao nhiêu có bấy nhiêu! Muốn anh tuấn bao nhiêu có bấy nhiêu!"
+    },
+    "57": {
+      "issue": "Lỗi đánh máy 'một bản chính kinh' (bản chính).",
+      "suggestion": "“Chưa.” Mạnh Kỳ lập tức ngồi thẳng, ra điều nghiêm trang nhìn Giang Chỉ Vi, “Giang cô nương, còn cô thì sao?”"
+    },
+    "59": {
+      "issue": "Lỗi chính tả 'không bận tâm' hoặc 'không mượn' thay vì 'không tốn/không bận'; cụm 'làm nàng vui' chưa chuẩn nghĩa 'giao tốt/kết giao' với người ta.",
+      "suggestion": "À, nàng đến tìm ta mượn tiền, không đúng, mượn Thiện Công sao? Nội tâm Mạnh Kỳ lập tức giằng co dữ dội, cho mượn hay không đây? Nếu cho mượn, mình còn lại sáu mươi Thiện Công, việc đổi lấy sẽ bị hạn chế, nếu không cho, mình và Giang Chỉ Vi cũng xem như cùng nhau trải qua hoạn nạn, tình nghĩa không nông, lại được nàng chiếu cố nhiều, lương tâm thật sự không qua khỏi, mà nếu kết giao tốt với nàng, nhiệm vụ tiếp theo cũng có thêm chút bảo đảm, còn nếu đắc tội nàng, nhiệm vụ sau nàng chỉ cần động tay động chân một chút, mình sẽ chết không chỗ chôn."
+    }
+  }
+}

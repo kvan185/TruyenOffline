@@ -1,0 +1,37 @@
+{
+  "id": 494,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '显得格外'",
+      "suggestion": "Không khí trong lành ùa vào mặt — ngay cả với hai \"xác chết\" không cần hô hấp, làn gió lạnh mát trên mặt biển này cũng trở nên vô cùng dễ chịu."
+    },
+    "6": {
+      "issue": "Dùng từ 'vị người canh cổng' nghe cứng nhắc, lậm cấu trúc Hán",
+      "suggestion": "Duncan hơi nghiêng đầu, nhìn người giữ cửa: \"Cảm giác thế nào khi quay lại dưới ánh mặt trời?\""
+    },
+    "11": {
+      "issue": "Cụm 'tàu hơi nước nhanh' chưa mượt",
+      "suggestion": "Bóng dáng một chiếc tàu hơi nước tốc độ cao xuất hiện trên mặt biển, đang lao vút về phía cột khói tín hiệu..."
+    },
+    "12": {
+      "issue": "Dùng từ 'người canh cổng nữ' và 'tin nhắn nhanh' không tự nhiên",
+      "suggestion": "Tàu lặn đã trở về an toàn, cha và nữ \"người giữ cửa\" đều bình an vô sự đang trên đường quay lại — khi tin khẩn này được truyền qua đường ống áp suất đến bàn làm việc..."
+    },
+    "18": {
+      "issue": "Lỗi lặp từ 'ba ngày'",
+      "suggestion": "\"Đúng vậy, lúc đó chân ngươi suýt bị chuột rút, sau khi chỉ huy tàu Sương Biển đánh nhau với cha thì ba ngày không ngủ được..."
+    },
+    "22": {
+      "issue": "风向标 (vane/chỉ hướng gió) bị dịch thành diều chỉ hướng, và đoạn sau con diều giấy (风筝) là dịch sai từ 风车 (cái chong chóng).",
+      "suggestion": "Sửa 'con diều chỉ hướng' thành 'cái phong hướng kế' hoặc 'bảng chỉ hướng gió', và 'con diều giấy' thành 'cái chong chóng'."
+    },
+    "53": {
+      "issue": "Lỗi lặp từ và lủng củng trong câu dịch 'sao lại cuối cùng lại chui vào đây được'",
+      "suggestion": "sao cuối cùng lại chui vào đây thế này?"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 479,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Từ 'cẩu thả' không sát nghĩa với '莽撞' (mãng trang / liều lĩnh, bồng bột).",
+      "suggestion": "hoặc thậm chí chỉ vì liều lĩnh"
+    },
+    "22": {
+      "issue": "Cụm 'ngoài kẽ hở là tro tàn' dịch chưa sát nghĩa chữ '尸骨无存' (xác không toàn thây / không còn mảnh xương tàn).",
+      "suggestion": "ngoài kẽ hở là cảnh chết không toàn thây"
+    },
+    "28": {
+      "issue": "Dùng từ 'sơ đồ' ở đây chưa chuẩn bằng 'bản vẽ' (图纸) vì trước đó đã nhắc đến kỹ sư đọc bản vẽ.",
+      "suggestion": "dựa vào bản vẽ"
+    },
+    "54": {
+      "issue": "Dùng từ 'vi diệu' không phù hợp với văn cảnh kinh dị/linh dị, và 'có灵的微光' nên dịch là 'linh quang' hoặc 'ánh sáng linh tính'.",
+      "suggestion": "Agatha lập tức \"nhìn\" thấy nó — bóng dáng hình người ấy bỗng chốc hiện ra trong tầm mắt của cô, tỏa ra thứ linh quang mờ ảo, giống hệt như cách cô nhìn thấy những người khác trên mặt đất."
+    },
+    "58": {
+      "issue": "Lỗi chính tả 'từ rừng xúc tu', bản dịch gõ thành 'từ trong lịch', '触须从林' (rừng xúc tu).",
+      "suggestion": "Trong lòng Biển Vô Tận sâu gần một nghìn mét, ngay dưới thành bang Frost, một con người bỗng nhiên trôi nổi ngoài cửa sổ tàu lặn — cú sốc mà cảnh tượng này mang lại gần như không kém gì khu rừng xúc tu và con mắt trắng bệch khổng lồ giữa những chiếc xúc tu ở đáy thành bang lúc trước!"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 451,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 4,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (幽幽)",
+      "suggestion": "ngọn lửa xanh u uẩn lan tỏa hoặc ngọn lửa xanh mờ ảo lan tỏa"
+    },
+    "20": {
+      "issue": "Cụm 'ngẩng đầu ra hồn' dịch sai nghĩa chữ 发呆 (ngẩn ngơ/đờ đẫn), dùng từ 'ra hồn' không hợp ngữ cảnh.",
+      "suggestion": "tiếp tục ngẩng đầu ngẩn ngơ: “Ồ…”"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Sót một đoạn tiếng Trung chưa dịch ở đầu câu thứ hai (借着灯光...).",
+      "suggestion": "tiến sát lại gần cột trụ, nương theo ánh đèn quan sát kỹ lưỡng bề mặt của nó"
+    },
+    "26": {
+      "issue": "Còn sót dấu '**'; Ký tự '**' lọt vào giữa câu, thiếu từ dịch cho chữ 抽 (co giật/giật giật khóe miệng).",
+      "suggestion": "Fanna mới giật giật khóe miệng phá vỡ sự tĩnh lặng"
+    },
+    "45": {
+      "issue": "Từ 'trầm ngâm/ngẩn ngơ' sát nghĩa với 恍惚 hơn là 'chần chừ'.",
+      "suggestion": "Agatha ngẩn ngơ một thoáng, rồi mới tỉnh táo lại..."
+    },
+    "48": {
+      "issue": "Dịch cụm '语速飞快' thành 'nhanh như gió' chưa thật sự tự nhiên trong văn phong tiểu thuyết, có thể dùng 'dồn dập' hoặc 'nhanh chóng'.",
+      "suggestion": "Agatha nói một cách dồn dập, dường như sợ rằng chỉ cần sang giây sau là sẽ quên mất những mảnh ký ức vừa đột ngột tràn vào đầu óc..."
+    }
+  }
+}

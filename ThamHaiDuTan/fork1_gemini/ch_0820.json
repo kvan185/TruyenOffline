@@ -1,0 +1,45 @@
+{
+  "id": 820,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "bởi vì nói nghiêm túc"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi (Tôi/Tôi - Thuyền trưởng/Bà ấy)",
+      "suggestion": "\"Tôi chắc chắn,\" Thủy Thủ cười nhe răng, \"Thuyền trưởng đã nói, bảo ta đến thành bang đưa thư, còn giao cả hải trình cho ta — ngài ấy sẽ không để ta đi cùng, đó không phải là ngài ấy.\""
+    },
+    "34": {
+      "issue": "Từ vựng: 'đại胯' dịch là 'hông' chưa chính xác hẳn bằng 'khớp háng' hoặc 'xương hông'",
+      "suggestion": "hông kêu răng rắc -> khớp háng kêu răng rắc"
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi (tôi/tôi -> ta)",
+      "suggestion": "\"Chậc… Trước khi khởi hành, ta nên nhờ người lắp một bộ khớp kim loại,\" Thủy Thủ lẩm bẩm..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Từ 'vi diệu' dùng sai sắc thái cho ngọn lửa nhỏ, không thể nhận thấy.",
+      "suggestion": "Những ngọn lửa xanh biếc không tài nào nhận thấy được lóe lên trong bóng dáng cô..."
+    },
+    "45": {
+      "issue": "Cụm 'lẩm bẩm khẽ' chưa tự nhiên bằng 'khẽ lẩm bẩm'.",
+      "suggestion": "Agatha nhìn cây gậy trong tay, khẽ lẩm bẩm, rồi bước đi bên cạnh thủy thủ, dùng đầu gậy chậm rãi vạch lên mặt đất."
+    },
+    "46": {
+      "issue": "Cụm 'xám xịt đen trắng' đảo ngược thứ tự và chưa mượt bằng 'đen, trắng, xám'.",
+      "suggestion": "Ngọn lửa trắng bệch bùng lên trong vệt gậy, bốc cao, trên nền đất được cấu thành từ sắc đen, trắng, xám, một đường viền hình tam giác dần dần hiện hình."
+    },
+    "47": {
+      "issue": "Dùng 'bịt chặt miệng' hơi quá thô so với ngữ cảnh chỉ là ngậm miệng lại.",
+      "suggestion": "Thủy thủ nằm ở tâm tam giác, sự căng thẳng khiến anh ta cuối cùng cũng ngậm miệng lại, chờ đợi khoảnh khắc tiếp theo."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 205,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "7": {
+      "issue": "Dùng từ 'khuê vũ' (thường chỉ nữ giới hoặc vẻ đẹp trang nhã) không phù hợp để dịch từ '淫逸' (dâm dật, chơi bời phóng túng) của nam giới.",
+      "suggestion": "vừa hoang đâm vừa dâm dật"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Từ 'xa遁' bị dịch sót chữ Hán thành 'xa遁'.",
+      "suggestion": "trốn xa"
+    },
+    "24": {
+      "issue": "Dùng từ 'xông sát' cho từ '刺杀' (thích sát/ám sát) là không chính xác nghĩa.",
+      "suggestion": "Do Đường Ngũ gia “ám sát” chủ sự Hoán Hoa Kiếm Phái mà bỏ mạng"
+    },
+    "27": {
+      "issue": "Từ 'huyện thành' không phù hợp bằng 'ấp thành' hoặc 'thành trì' do nguyên tác dùng '邑城' (Ấp Thành - tên riêng địa danh).",
+      "suggestion": "Ác danh của Diệp Tam đã vang xa khắp Ấp Thành, ngay cả nhà thường dân..."
+    },
+    "28": {
+      "issue": "Cụm 'Thế đạo hơn người' dịch thoát ý từ '形势比人强' nhưng chưa chuẩn văn phong võ hiệp, nên dùng 'Tình thế ép người' hoặc 'Người mạnh thế mạnh'.",
+      "suggestion": "“Tình thế ép người, nếu không liên hôn..."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '低声咒骂道' trong câu thoại.",
+      "suggestion": "Thị vệ bên cạnh thấp giọng chửi rủa..."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán ' nhập赘' chưa dịch.",
+      "suggestion": "...mới trở thành gia chủ, chiêu rể ở rể."
+    },
+    "34": {
+      "issue": "Dịch '神憎鬼厌' thành 'thần tặc quỷ oán' là sai nghĩa và sai thành ngữ (thần ghét quỷ厌/người vật đều ghét).",
+      "suggestion": "...lại phải gả cho tên Diệp Tam quỷ chê thần ghét..."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '几分' trong câu.",
+      "suggestion": "...lúc này mới thấy hắn có vài phần giống Đường lão gia."
+    },
+    "46": {
+      "issue": "Từ 'giơ ra' không phù hợp với bước chân. Tiếng Hán '迈出' là bước ra, bước đi.",
+      "suggestion": "bỗng phát hiện mỗi bước chân hắn bước ra đều có khoảng cách hoàn toàn giống nhau, tựa như đang đo đạc!"
+    },
+    "49": {
+      "issue": "Cụm 'mặc rộng áo dài tay' bị lộn xộn cấu trúc, '长房唯一子弟' dịch thành 'trưởng phòng' là sai nghĩa (phải là phòng cả/đại phòng).",
+      "suggestion": "Người đứng đầu bên trái là một lão nhân hơn năm mươi tuổi, mặc áo rộng tay dài, đầu đội lương quan. Dưới ông là một nam nhân gần bốn mươi tuổi, phong thái nhã nhặn, tay phe phẩy quạt gấp, khóe miệng mỉm cười. Tiếp theo lần lượt là vài vị trưởng lão, khách khanh thủ lĩnh và vài cao thủ trẻ tuổi cùng thế hệ với Đường Nhị công tử. Đường Minh Nguyệt vì là tử đệ duy nhất của đại phòng, nên cũng ngồi ở gần cửa."
+    },
+    "51": {
+      "issue": "'冲喜' là xung hỉ, dùng từ 'xua xui' không hợp văn cảnh cổ phong võ hiệp.",
+      "suggestion": "“Minh Nguyệt, nhà họ Diệp thành tâm như vậy, ngày mai ngươi hãy đính hôn với Hiếu Kiệt, cũng coi như là xung hỉ cho lão gia.” Đường Nhị thúc uy nghiêm nói."
+    },
+    "52": {
+      "issue": "'长房' dịch thành 'trưởng phòng' là sai.",
+      "suggestion": "Đường Minh Nguyệt mặt mày tái nhợt, liếc xéo Diệp Tam đang nheo mắt nháy với mình, cố gượng nói: “Nhị thúc, ta là đích nữ của đại phòng, chuyện hôn nhân phải có gia chủ đồng ý. Ngươi tuy tạm thời thay thế vị trí gia chủ, nhưng vẫn chưa phải là gia chủ thực sự.”"
+    },
+    "55": {
+      "issue": "'长房嫡子' dịch thành 'đích tử của trưởng phòng' là sai.",
+      "suggestion": "Đường Minh Nguyệt hít sâu một hơi, nói: “Nhị ca ta là đích tử của đại phòng, là gia chủ theo quy định của lễ pháp. Nếu hắn chưa qua đời, Nhị thúc và Thất thúc lấy tư cách gì mà quyết định chuyện hôn nhân của ta?”"
+    },
+    "61": {
+      "issue": "Lọt chữ Hán 'xuất thược' (chính xác phải là xuất vỏ/xuất khiếu) và cụm Hán Việt giữ nguyên 'vô kiên bất tồi' làm câu văn cứng nhắc.",
+      "suggestion": "Theo thế trường đao ra khỏi vỏ, hắn tựa như thu địa thành tấc, hiện thân trong đại sảnh, đao quang bạo tăng, cương mãnh bá đạo, sắc bén vô song!"
+    },
+    "62": {
+      "issue": "Dịch '轻咦' thành 'hừ' là sai sắc thái (nhẹ nhàng ngạc nhiên/khẽ ồ lên), không phù hợp với ngữ cảnh bất ngờ.",
+      "suggestion": "Vương Tái ngồi ở vị trí thượng thủ bên phải khẽ kêu lên một tiếng, tay phải theo bản năng nắm chặt chuôi kiếm."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 196,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 3,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "Khán giả đường phố Mạnh Kỳ nghe hơi hiện đại và lệch nghĩa từ '路人' (lộ nhân / người qua đường).",
+      "suggestion": "Chương 47: Mạnh Kỳ qua đường vây xem"
+    },
+    "9": {
+      "issue": "Cụm 'chém loạn như thịt' dịch sát từ '乱刀剁肉' nghe không thuận tai và mất chất võ hiệp.",
+      "suggestion": "dựa vào đông người thế mạnh, chém cho nát bét, bằng không căn bản không chèn vào được"
+    },
+    "16": {
+      "issue": "Câu 'mới vừa khai mũi khiếu' nghe lủng củng, '鼻窍' trong hệ thống tu luyện có thể giữ là tị khiếu hoặc mũi khiếu nhưng vế trước chưa mượt.",
+      "suggestion": "năm xưa bốn khiếu, giờ bất quá mới mở tị khiếu"
+    },
+    "20": {
+      "issue": "Dùng từ 'Huyện Thành' giữ nguyên dạng Hán Việt trong khi câu trước '邑城' đã được dịch và thống nhất là 'Ấp Thành' ở các câu sau (như câu 21).",
+      "suggestion": "Ấp Thành không lớn, tuy dựa lưng vào Nghiệp Đô..."
+    },
+    "23": {
+      "issue": "Cụm 'đánh giá/lo liệu sinh kế gia tộc' chính xác hơn, bản dịch dùng '打量' (đánh giá, ngắm nghía) thành 'chuyên tâm lo liệu' là lệch nghĩa chữ Hán.",
+      "suggestion": "giờ chỉ chuyên tâm để ý đến việc buôn bán của gia tộc."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót thẻ HTML/văn bản tiếng Trung '摆' trong cụm '摆 thế phòng thủ'.",
+      "suggestion": "rút trường kiếm, thủ thế phòng thủ, nói:"
+    },
+    "35": {
+      "issue": "Tên nhân vật 單秀眉 bị dịch nghĩa nhầm thành 'Đan Tú Mày' thay vì phiên âm tên riêng.",
+      "suggestion": "Đan Tú Mi, hôm nay ngươi khó thoát kiếp nạn..."
+    },
+    "36": {
+      "issue": "Dùng dấu chấm giữa câu làm đứt đoạn cấu trúc: '...khiến đối phương tâm thần bất định. Từ đó tăng thêm...' -> '..., từ đó tăng thêm...'",
+      "suggestion": "khiến đối phương tâm thần bất định, từ đó tăng thêm phần thắng."
+    },
+    "38": {
+      "issue": "Tên nhân vật 單秀眉 lặp lại lỗi dịch nghĩa.",
+      "suggestion": "\"Đan Tú Mi?\" Các thủy thủ xung quanh lại tỏ ra chưa từng nghe qua."
+    },
+    "41": {
+      "issue": "Thiếu vế dịch '其他船东护卫来帮忙' (vệ binh của chủ các thuyền khác đến giúp).",
+      "suggestion": "Sau khi biết thân phận của Đơn Tú Mi, đám thủy thủ dường như cũng có chút thương hoa tiếc ngọc, đều quay đầu nhìn về phía thuyền sau, nơi vệ binh của các chủ thuyền khác đang tới hỗ trợ."
+    },
+    "43": {
+      "issue": "Câu nguồn bị ngắt cụt ('能不动手。孟奇自然不想动手') dẫn đến dịch câu tiếng Việt bị gượng gạo ở vế đầu.",
+      "suggestion": "Muốn cứu thì cứ cứu đi... Miễn là không phải động thủ. Mạnh Kỳ đương nhiên không muốn nhúng tay, lập tức chuyển sang vai trò khán giả đứng ngoài xem."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '一探' trong câu dịch.",
+      "suggestion": "Hỉ Hỷ Nhân Ma ra tay, tay phải vươn ra, chụp lấy trường kiếm của Đơn Tú Mi, thân thể uốn cong thành một đường cong đầy gợi cảm."
+    },
+    "58": {
+      "issue": "Dùng từ 'giết' trong thành ngữ 'nhân nhân đắc nhi tru之' chưa thuần phong mỹ tục võ hiệp.",
+      "suggestion": "Tà ma ngoại đạo, người người đều có thể giết... sửa thành: Tà ma ngoại đạo, người người đều có thể tru diệt."
+    },
+    "60": {
+      "issue": "Câu gốc '纵使公子不行，还有老仆嘛' dịch là 'Dẫu công tử kia không đủ sức' làm đổi ngôi từ góc nhìn nhân vật (Mạnh Kỳ đang nghĩ thầm về công tử nhà đó).",
+      "suggestion": "Dẫu công tử kia không được, còn có lão bộc mà."
+    },
+    "63": {
+      "issue": "Từ 'Đầu tiên cần lưu ý' chưa thoát ý của '首当其冲' (gánh chịu mũi nhọn đầu tiên).",
+      "suggestion": "...mà trong số mười bốn thế gia, Chu Quận Vương thị chính là kẻ gánh chịu mũi nhọn đầu tiên."
+    },
+    "65": {
+      "issue": "Cụm 'đã chấn động đám đông đang xem' chưa mượt và lặp từ.",
+      "suggestion": "Cảm thấy mình đã làm chấn động đám đông vây quanh..."
+    },
+    "73": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '顺着'.",
+      "suggestion": "Tên sát thủ ám sát bước chân không dừng, theo lỗ thủng lớn do Đường công tử tông ra..."
+    },
+    "78": {
+      "issue": "Từ 'chấn thối' là dạng gộp Hán Việt nửa vời.",
+      "suggestion": "Thiết Thủ Nhân Ma từ lâu đã đánh lui Đơn Tú Mi..."
+    }
+  }
+}

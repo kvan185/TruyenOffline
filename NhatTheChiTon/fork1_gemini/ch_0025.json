@@ -1,0 +1,69 @@
+{
+  "id": 25,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 7,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Cụm '雪雪而下' trong ngữ cảnh nội công vận chuyển thường tả dòng khí ấm áp chảy rào rào hoặc cuồn cuộn, dịch 'tuyết rơi xuống' là sai hoàn toàn nghĩa (do nhầm chữ tuyết).",
+      "suggestion": "chảy ào ào / tuôn chảy rào rào"
+    },
+    "3": {
+      "issue": "Tên riêng 玄痴 đã dịch nhầm thành 'Huyền Khổ' (trùng với vị tăng nhân khác đã khóa tên).",
+      "suggestion": "Huyền Si"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '至于' trong câu dịch tiếng Việt.",
+      "suggestion": "Còn như"
+    },
+    "7": {
+      "issue": "Cụm '热热的老鼠' (con chuột nóng hổi) là do bản convert dịch lỗi từ '热流' (dòng khí ấm/nóng).",
+      "suggestion": "dòng khí ấm áp kia"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Từ '掂掂' bị để nguyên văn Hán Việt hoặc dịch nửa vời thành '掂掂 trọng lượng'.",
+      "suggestion": "cân nhắc / ước lượng"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '潇洒' trong câu.",
+      "suggestion": "tiêu sái"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '成一 đoàn' chưa dịch.",
+      "suggestion": "Đánh thành một cục."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '洋洋' chưa dịch hoặc thoát ý.",
+      "suggestion": "Đắc ý vung quyền khoe khoang..."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót từ '呵呵' chưa dịch.",
+      "suggestion": "He he..."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '武断' chưa dịch.",
+      "suggestion": "Mạnh Kỳ tự kiểm điểm lại sự vội vã kết luận của mình..."
+    },
+    "55": {
+      "issue": "Cụm 'thế lực trầm kha' dùng sai nghĩa (trầm kha là bệnh nặng lâu ngày, ở đây ý là quyền cước mạnh mẽ, nặng nề).",
+      "suggestion": "ra chiêu thế đại lực trầm."
+    },
+    "56": {
+      "issue": "Từ 'áo cà sa' chưa chính xác với '僧袍' (tăng bào/áo tăng). Áo cà sa là y phục khoác bên ngoài khi làm lễ hoặc vào đại điện.",
+      "suggestion": "vừa thong thả vỗ vỗ tăng bào"
+    },
+    "62": {
+      "issue": "Dịch từ tượng thanh '呼啦一下' thành 'Phù la một tiếng' nghe lậm convert, không thuần Việt.",
+      "suggestion": "Thay bằng 'Vèo một tiếng' hoặc 'Ầm một tiếng'."
+    },
+    "65": {
+      "issue": "Cụm 'thân pháp hoành luyện' chưa chuẩn, 'hoành luyện' (横练) là ngoại công ngạnh công (thân thể cứng rắn), không phải thân pháp (bước di chuyển).",
+      "suggestion": "Công phu hoành luyện hoặc ngoại công hoành luyện."
+    },
+    "66": {
+      "issue": "Dịch nhầm '少林心法' (Thiếu Lâm Tâm Pháp) thành 'Thái Sơn Tâm Pháp'.",
+      "suggestion": "Thiếu Lâm Tâm Pháp."
+    }
+  }
+}

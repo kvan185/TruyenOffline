@@ -1,0 +1,73 @@
+{
+  "id": 220,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 1,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "3": {
+      "issue": "Dịch sai pinyin tên chiêu thức. 沧海 (cāng hǎi) là Thương Hải, không phải Thái Cang. 碧海青空 (bích hải qīng kōng) dịch thành Xích Bích Thanh Không là sai chữ Bích.",
+      "suggestion": "Đổi 'Thái Cang Thiên Bôn' thành 'Thương Hải Thiên Phàm', 'Cô Bôn Viễn Ảnh' thành 'Cô Phàm Viễn Ảnh', và 'Xích Bích Thanh Không' thành 'Bích Hải Thanh Không'."
+    },
+    "5": {
+      "issue": "Dịch sai từ 武馆大比 (Võ quán đại bỉ - cuộc thi lớn của võ quán) thành 'Võ Quán Đại Tỷ'. Lỗi này lặp lại ở câu [9].",
+      "suggestion": "Sửa 'Võ Quán Đại Tỷ' thành 'Đại tỷ võ quán' hoặc 'Đại hội võ quán'."
+    },
+    "12": {
+      "issue": "Dịch Hán Việt cứng nhắc câu thơ '采菊东篱下，悠然见南山': Thác cúc hạ đông ly, du nhiên kiến Nam Sơn, vốn là thơ Đào Tiềm rất quen thuộc trong văn học Việt Nam.",
+      "suggestion": "Dùng bản dịch thơ quen thuộc: 'Hái cúc dưới giậu đông, thảnh thơi nhìn Nam Sơn'."
+    },
+    "14": {
+      "issue": "Lỗi dịch tên chiêu thức lặp lại từ câu 3.",
+      "suggestion": "Sửa 'Thái Cang Thiên Bôn' thành 'Thương Hải Thiên Phàm'."
+    },
+    "16": {
+      "issue": "Lỗi dịch tên chiêu thức lặp lại từ câu 3.",
+      "suggestion": "Sửa 'Thái Cang Thiên Bôn' thành 'Thương Hải Thiên Phàm'."
+    },
+    "17": {
+      "issue": "Dịch sai tên địa danh/biển trong chiêu thức do nhầm lẫn ở câu 3.",
+      "suggestion": "Sửa 'Thái Cang' thành 'Thương Hải'."
+    },
+    "19": {
+      "issue": "Lỗi dịch tên chiêu thức lặp lại từ câu 3.",
+      "suggestion": "Sửa 'Thái Cang Thiên Bôn' thành 'Thương Hải Thiên Phàm'."
+    },
+    "40": {
+      "issue": "Dịch '小腹' thành 'thượng vị' là sai vị trí giải phẫu và y lý/Võ hiệp (小腹 là bụng dưới, hạ bộ).",
+      "suggestion": "bụng dưới"
+    },
+    "42": {
+      "issue": "Dịch '小腹' thành 'thượng vị' là sai.; Dịch '荡' thành 'dao động' nghe rất cứng và hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "lướt / chao lượn"
+    },
+    "49": {
+      "issue": "Nhân vật Hà Mộ tự xưng với sư phụ là 'tại hạ' là sai vai vế (phải là con/đệ tử... tùy ngữ cảnh, nhưng 'tại hạ' dùng cho người ngoài/giang hồ khách sáo). Bản gốc là '是我自己偶然想到的' (là do ta/con tự cờ tình cờ nghĩ ra).",
+      "suggestion": "là do con tự tình cờ nghĩ ra"
+    },
+    "50": {
+      "issue": "Nhân vật đối thoại là Hà quán chủ, sao bản dịch lại đổi chủ ngữ thành 'Hà Mộ' ('Hà Mộ không thiên vị, dặn dò một câu...'). Nguyên tác: '何馆主不偏不倚地叮嘱了一句'.; Dịch '沧海千帆' (Thương Hải Thiên Phàm) thành 'Thái Dương Thiên Thuyền' là sai lệch hoàn toàn tên chiêu thức.",
+      "suggestion": "Thương Hải Thiên Phàm"
+    },
+    "53": {
+      "issue": "Dịch sai tên chiêu thức '沧海千帆' thành 'Thái Dương Thiên Thuyền'.",
+      "suggestion": "Thương Hải Thiên Phàm"
+    },
+    "55": {
+      "issue": "Dịch sai tên chiêu thức '沧海千帆' thành 'Thái Dương Thiên Thuyền'.",
+      "suggestion": "Thương Hải Thiên Phàm"
+    },
+    "56": {
+      "issue": "Dịch sai '孤帆远影' (Cô Phàm Viễn Ảnh) thành 'Cô Thuyền Viễn Ảnh'.; Dịch sai '碧海青空' (Bích Hải Thanh Không) thành 'Xích Bích Thanh Không'.",
+      "suggestion": "Bích Hải Thanh Không"
+    },
+    "59": {
+      "issue": "Cụm '喘不过气来地道' dịch thành 'thở không ra hơi, nói' bị lủng củng, thuần Việt hơn nên dùng cấu trúc bổ ngữ trạng thái.",
+      "suggestion": "thở không ra hơi, cất lời"
+    }
+  }
+}

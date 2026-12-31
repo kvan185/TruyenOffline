@@ -1,0 +1,33 @@
+{
+  "id": 439,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 4,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 'Duncan收起' trong bản dịch tiếng Việt.",
+      "suggestion": "Duncan thu lại nụ cười"
+    },
+    "21": {
+      "issue": "Lỗi dịch nghĩa: 昼夜交替的钟鸣 dịch là 'tiếng chuông báo hiệu giao thừa ngày đêm' là sai, cần dịch là tiếng chuông giao ca ngày đêm hoặc tiếng chuông báo hiệu thay đổi ngày đêm.",
+      "suggestion": "tiếng chuông báo hiệu thay đổi ngày đêm"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: 'chân phố tuyết rơi, hơi nghiêng đầu: “Vẫn đang下雪.”' lọt chữ 下雪 chưa dịch.",
+      "suggestion": "Đang có tuyết rơi hoặc Vẫn đang có tuyết rơi"
+    },
+    "33": {
+      "issue": "Dịch chưa mượt: 'tôi cũng không theo ông ấy lâu' (theo ngữ cảnh thuyền trưởng không phải giáo chủ tà giáo mà là đồng minh/người phối hợp, dùng từ 'đi theo' nghe giống tín đồ, nên dùng 'đồng hành cùng ông ấy' hoặc 'phục vụ ông ấy').",
+      "suggestion": "Thực ra tôi cũng không đồng hành cùng ông ấy lâu"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '下雪' trong câu tiếng Việt.",
+      "suggestion": "Năm mươi năm trước, khi cuộc khởi nghĩa lớn nổ ra, dường như trời cũng đang đổ tuyết."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '显得有些' chưa được dịch.",
+      "suggestion": "“Tôi cũng không biết, nhưng trong đầu bỗng nhiên nảy ra câu hỏi này,” Agatha tỏ ra có chút ngượng ngùng, “Cảm giác như là lúc nào đó đã nghe qua những lời đồn đại về chuyện này... Xin lỗi, nếu câu hỏi này khiến cô khó chịu, tôi...”"
+    }
+  }
+}

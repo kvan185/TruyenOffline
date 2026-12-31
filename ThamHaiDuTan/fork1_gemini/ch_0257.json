@@ -1,0 +1,69 @@
+{
+  "id": 257,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi dịch từ: '不，没有了——而且' bị dịch thành 'Không, không rồi — mà', nghe rất kỳ cục.",
+      "suggestion": "Không, không còn nữa — hơn nữa chuông báo động..."
+    },
+    "12": {
+      "issue": "Đại từ nhảy ngôi: Lucrecia là em gái, nhưng Tirian xưng 'Em không dám chắc', trong khi trước đó (câu 7) dịch 'người anh trai' và đoạn trên Lucrecia gọi Tirian là '兄长' (huynh trưởng). Tirian phải xưng 'anh'.",
+      "suggestion": "Anh không dám chắc, nhưng có chút… thân mật."
+    },
+    "22": {
+      "issue": "Cụm 'neo giữ nhân tính' dịch thiếu mượt, câu gốc '稳定人性的锚点' nghĩa là 'điểm mỏ neo ổn định nhân tính'.",
+      "suggestion": "ngọn lửa nhảy múa đã trở thành điểm mỏ neo ổn định nhân tính"
+    },
+    "31": {
+      "issue": "Câu '迟到的不是时候' dịch 'đến muộn đúng lúc không nên đến muộn' lủng củng và chưa sát ý mỉa mai nhẹ.",
+      "suggestion": "Đến muộn không đúng lúc chút nào."
+    },
+    "33": {
+      "issue": "Từ 'vững chãi' không hợp để miêu tả bóng dáng nữ tính '凝实而优雅' (ngưng tụ, rõ ràng mà tao nhã).",
+      "suggestion": "bóng dáng rõ ràng và tao nhã ấy"
+    },
+    "37": {
+      "issue": "Dịch '圣徒们' thành 'Thánh Tử Đạo' là sai nghĩa tôn giáo trong ngữ cảnh này, đây chỉ là các 'thánh đồ' (những người thánh thiện/đại diện giáo hội).",
+      "suggestion": "trước mắt các thánh đồ."
+    },
+    "39": {
+      "issue": "Lại lặp lại lỗi dịch '圣徒们' thành 'Thánh Tử Đạo'.",
+      "suggestion": "Những thánh đồ vốn đang thì thầm trao đổi nhanh chóng im bặt"
+    },
+    "48": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人' (dòng 40, 44, 46 dịch là 'người Gác Mộ', từ dòng 48 đổi thành 'Người Giữ Mộ').",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "50": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人'.",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "52": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人'.",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "53": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人'.",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "55": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人'.",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "57": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人'.",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "58": {
+      "issue": "Chưa đồng bộ cách gọi '守墓人'.",
+      "suggestion": "Đổi 'Người Giữ Mộ' thành 'người Gác Mộ'."
+    },
+    "61": {
+      "issue": "Cụm 'Tổng cảm giác' là từ lậm cấu trúc tiếng Trung (总感觉), nghe không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Không hiểu sao... vị người gác mộ này dường như đã lịch sự hơn nhiều?"
+    }
+  }
+}

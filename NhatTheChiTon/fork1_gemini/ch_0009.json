@@ -1,0 +1,89 @@
+{
+  "id": 9,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 3,
+  "flagged_count": 20,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt '九五' không dịch nghĩa, lọt chữ Hán vào bản tiếng Việt.",
+      "suggestion": "ngai vàng cửu ngũ chí tôn"
+    },
+    "11": {
+      "issue": "Dịch sót/không thoát nghĩa cụm '截天七剑拆开的每一式'.",
+      "suggestion": "từng thức bị tách rời của Tiệt Thiên Thất Kiếm"
+    },
+    "12": {
+      "issue": "Lỗi gõ sai chính tả '筑基期基础' thành 'Chí Cơ kỳ cơ sở'.",
+      "suggestion": "Trúc Cơ kỳ cơ sở"
+    },
+    "15": {
+      "issue": "Dịch sai '绝世神兵谱' (Tuyệt Thế Thần Binh Phổ) thành 'Cực Thế Thần Binh Phổ'.",
+      "suggestion": "Tuyệt Thế Thần Binh Phổ"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '催人老' vào trong câu tiếng Việt.",
+      "suggestion": "đao đao giục người già!"
+    },
+    "19": {
+      "issue": "Dịch sai '绝世神兵' thành 'thần binh cực thế'.",
+      "suggestion": "tuyệt thế thần binh"
+    },
+    "28": {
+      "issue": "Lỗi dịch số: 三十万善功 (tam thập vạn) là 300.000, dịch thành 'ba trăm vạn' (3.000.000) là sai.",
+      "suggestion": "ba mươi vạn thiện công"
+    },
+    "34": {
+      "issue": "Lỗi dịch số: 三十万善功 (tam thập vạn) là 300.000, dịch thành 'ba trăm vạn' (3.000.000) là sai.",
+      "suggestion": "Tích đủ ba mươi vạn thiện công"
+    },
+    "38": {
+      "issue": "Dùng từ 'con hẻm đá' không phù hợp với không gian kín (đường hầm/mê cung đá trong động phủ/di tích), CN là '甬道内' (trong đường hầm/đạo uyển).",
+      "suggestion": "trong một đường hầm bốn bề đều là vách đá"
+    },
+    "40": {
+      "issue": "Cụm từ 'toàn bộ diệt sát' nghe cứng nhắc, lậm cấu trúc Hán.",
+      "suggestion": "tiêu diệt toàn bộ!"
+    },
+    "45": {
+      "issue": "Động từ 'khoanh tay' không khớp với hành động '摊了摊手' (buông tay, xòe hai tay ra).",
+      "suggestion": "Mạnh Kỳ buông tay, im lặng..."
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'xuất thược'.",
+      "suggestion": "xuất vỏ"
+    },
+    "47": {
+      "issue": "Câu dịch 'vẻ mặt trầm ngâm nói' chưa mượt; 'lục địa tiên nhân nhất流' dịch sát âm.",
+      "suggestion": "vẻ mặt ngưng trọng nói: 'Ta cho rằng chúng ta tốt nhất nên đi hoàn thành nhiệm vụ. Cao thủ có thể dùng cách này để tùy ý thay đổi vị trí của chúng ta, ít nhất cũng là bậc lục địa thần tiên cấp bậc Pháp Thân..."
+    },
+    "50": {
+      "issue": "Từ 'phân thủy chủy' và 'quang xanh' chưa chuẩn văn phong võ hiệp.",
+      "suggestion": "cây phân thủy thích lưu chuyển thanh quang"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lỗi sót từ dịch 'mang几分' (mang mấy phần).",
+      "suggestion": "mang theo mấy phần hương vị thiếu nữ Giang Nam."
+    },
+    "53": {
+      "issue": "Lỗi dịch tên chiêu thức 'Xương Tử Quyền' (僵尸拳 - Cương Thi Quyền) và cấu trúc lủng củng.",
+      "suggestion": "không thể nào liên tưởng nổi con người vạm vỡ thô lỗ nhưng nhát như chuột này với chưởng môn “Phi Thiên Dạ Xoa” Ngôn Vô Ngã của phái “Cương Thi Quyền” từng gây ra thảm họa “xích địa bách lý” mà Huyền Tâm đã nhắc tới..."
+    },
+    "58": {
+      "issue": "Dịch sai tên kiếm pháp '截天七剑' (Tiệt Thiên Thất Kiếm) và cụm từ 'tạo ra nội bộ'.",
+      "suggestion": "đây là đạo lý mà Tẩy Kiếm Các và Chân Võ Phái ngộ ra từ 'Tiệt Thiên Thất Kiếm' có phần khác nhau, thuộc về tranh chấp về lý niệm, lúc này không cần thiết phải gây nội chiến."
+    },
+    "60": {
+      "issue": "Cụm từ 'tiểu thư Giang' mang phong cách hiện đại/kiếm hiệp thông thường, chưa chuẩn văn phong cổ trang võ hiệp, lại thêm chữ 'thêm' ở cuối câu chưa mượt.",
+      "suggestion": "Đổi thành: 'Tất nhiên rồi, xin Giang cô nương chiếu cố nhiều hơn.'"
+    },
+    "61": {
+      "issue": "Câu dịch lậm cấu trúc Hán (đối với điểm này), đại từ xưng hô 'bản thân' chưa phù hợp ngữ cảnh tu hành/võ hiệp.",
+      "suggestion": "Đổi thành: 'Vào lúc này, một kẻ có võ công thấp kém như hắn chỉ có thể bám sát theo mấy người mạnh nhất mà hành sự, điểm này thì Mạnh Kỳ rất tỉnh táo.'"
+    },
+    "68": {
+      "issue": "Câu tiếng Trung khuyết thiếu chủ ngữ/từ vựng (玩游戏和的经验), bản dịch tiếng Việt bị cụt lủn phần 'kinh nghiệm chơi game…'.",
+      "suggestion": "Đổi thành: 'Tất nhiên, đó là kinh nghiệm chơi game… Mạnh Kỳ thầm lẩm bẩm trong lòng...'"
+    }
+  }
+}

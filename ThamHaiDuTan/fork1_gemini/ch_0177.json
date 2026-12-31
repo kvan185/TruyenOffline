@@ -1,0 +1,49 @@
+{
+  "id": 177,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "23": {
+      "issue": "Cụm 'từ cửa sổ và cửa ra vào của các cửa hàng lúc bình thường' dịch chữ '时而正常' chưa thoát ý (lúc bình thường, lúc lại...).",
+      "suggestion": "cửa sổ và cửa ra vào của các cửa hàng lúc thì bình thường, lúc lại biến thành những hố đen rỗng không"
+    },
+    "30": {
+      "issue": "Dịch nhầm '老人' (lão nhân/lão học giả) thành 'người đàn ông trung niên'.",
+      "suggestion": "nhìn chằm chằm vào ông lão với trạng thái rõ ràng đang bất thường."
+    },
+    "31": {
+      "issue": "Dịch nhầm '老人' thành 'người đàn ông'.",
+      "suggestion": "nhưng khi chạy được một nửa đường, cô nhận ra biểu cảm trên gương mặt ông lão có gì đó không ổn."
+    },
+    "34": {
+      "issue": "Xưng hô 'Thầy' nhưng bản dịch dùng 'người đàn ông'.",
+      "suggestion": "Nina lắc đầu, vừa bước lên đỡ lấy cánh tay thầy giáo vừa nói, 'Thầy sức khỏe luôn rất tốt, sao có thể đột nhiên sa sút trí tuệ được!'"
+    },
+    "37": {
+      "issue": "Lỗi chính tả: 'chàm' viết nhầm thành '馋' (chàm -> dìu/đỡ).",
+      "suggestion": "Duncan dìu Morris ngồi xuống chiếc ghế cạnh quầy hàng. Lúc này, ông lão dường như đã khôi phục lại một chút khả năng suy nghĩ."
+    },
+    "42": {
+      "issue": "Dịch sai từ “星光巨人” (người khổng lồ ánh sao) thành “sao biển”.",
+      "suggestion": "người khổng lồ ánh sao"
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ “ông/ông” sang “anh” (Morris là người già).",
+      "suggestion": "ông"
+    },
+    "46": {
+      "issue": "Đại từ nhảy ngôi từ “ông” sang “anh”.",
+      "suggestion": "ông"
+    },
+    "47": {
+      "issue": "Đại từ nhảy ngôi từ “ông” sang “anh”.",
+      "suggestion": "ông"
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi từ “ông” sang “anh”.",
+      "suggestion": "ông"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 350,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '毕竟' trong câu dịch.",
+      "suggestion": "Giờ đây đã sáu năm trôi qua..."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (chưa dịch chữ '总觉得')",
+      "suggestion": "Fanna há miệng, trong lòng luôn cảm thấy có điều gì đó không ổn..."
+    },
+    "26": {
+      "issue": "Dùng từ 'nữ quan tòa' không tự nhiên bằng 'thẩm phán' hoặc 'nữ thẩm phán'",
+      "suggestion": "Duncan mỉm cười, đưa ánh mắt trở lại màn đêm bên ngoài cửa sổ. Anh không để tâm đến biểu cảm thoáng hiện lên trên gương mặt cô nữ thẩm phán..."
+    },
+    "29": {
+      "issue": "Dịch 'Lầu mũi thép' (楼鼻/舰首) chưa mượt hoặc sai nghĩa chữ 舰首 (mũi tàu)",
+      "suggestion": "Mũi tàu bằng thép vững chãi của con Tàu Sương Biển sừng sững trong bóng tối..."
+    }
+  }
+}

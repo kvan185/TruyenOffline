@@ -1,0 +1,41 @@
+{
+  "id": 224,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm 'nheo mắt' cho từ '满脸警惕地盯着' (cảnh giác nhìn chằm chằm)",
+      "suggestion": "Fanna cảnh giác nhìn chằm chằm vào gương hồi lâu"
+    },
+    "13": {
+      "issue": "Dùng từ kỹ thuật 'chiếu xạ' cho hiện tượng siêu nhiên/huyễn ảnh",
+      "suggestion": "buộc hắn phải tiến hành một lần phóng chiếu trực tiếp trong thế giới hiện thực"
+    },
+    "17": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'nàng' sang 'cô' (cô gặp phải)",
+      "suggestion": "vấn đề nàng gặp phải thực sự liên quan đến Á Không Gian."
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'hắn/ông' sang 'anh/cô'",
+      "suggestion": "Trước khi rời đi, hắn lại tăng cường thêm dấu ấn mình để lại trên người nàng, sức mạnh này lẽ ra có thể giúp nàng chống lại sự xói mòn có thể ập đến khi cần thiết, nhưng vấn đề mấu chốt là, tại sao trên người một vị Thánh cao cấp như Fanna lại đột ngột xuất hiện một bóng dáng của Á Không Gian?"
+    },
+    "25": {
+      "issue": "Đại từ 'chúng' không phù hợp khi chỉ Nina và Shirley (con người), nghe như chỉ vật hoặc động vật.",
+      "suggestion": "Mặc dù đã trở về thành bang từ Tàu Mất Tích, hai cô bé dường như vẫn còn rất phấn khích, đặc biệt là Nina."
+    },
+    "43": {
+      "issue": "Trạng thái tuần tra không phù hợp bối cảnh hải tặc/hàng hải, nên dịch là trạng thái tuần航 (hành trình tuần tra).",
+      "suggestion": "con tàu chuyển sang \"trạng thái tuần tra\" do Đầu Dê tiếp quản."
+    },
+    "44": {
+      "issue": "Dùng từ 'dị giáo' chưa chuẩn bằng 'tà giáo' (邪教徒).",
+      "suggestion": "Chúng ta chỉ giải quyết xong mớ rắc rối do một nhóm tà giáo gây ra thôi,"
+    },
+    "65": {
+      "issue": "Cụm 'ở phía trước' dịch từ '不远处的' (ở cách đó không xa) chưa chuẩn xác, làm thay đổi khoảng cách.",
+      "suggestion": "cẩn thận đặt nó lên giá sách ở cách đó không xa."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 348,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi dịch cụm từ '它缠绕着凡人难以想象的力量' (Nó mang theo/chứa đựng sức mạnh mà phàm nhân khó có thể tưởng tượng), dùng từ 'quấn quanh' không phù hợp văn cảnh.",
+      "suggestion": "Nó mang trên mình sức mạnh mà phàm nhân khó có thể tưởng tượng"
+    },
+    "22": {
+      "issue": "Cụm 'xử quyết đầu cấp' dịch sai nghĩa từ '斩首' (chém đầu/trảm quyết) và '现场' (hiện trường).",
+      "suggestion": "sự kiện sụp đổ vách đá biển tại hiện trường vụ chém đầu sau đó"
+    },
+    "32": {
+      "issue": "Từ '停尸台' (bàn để thi thể/bàn quàn xác) bị dịch nhầm thành 'bàn giải phẫu'.",
+      "suggestion": "Cô ấy nằm lên bàn quàn xác"
+    }
+  }
+}

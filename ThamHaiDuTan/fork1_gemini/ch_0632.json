@@ -1,0 +1,49 @@
+{
+  "id": 632,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "15": {
+      "issue": "Lỗi chính tả tên riêng nhân vật 'Luun' thành 'Duncan'",
+      "suggestion": "Rune"
+    },
+    "17": {
+      "issue": "Lỗi chính tả tên riêng nhân vật 'Luun' thành 'Duncan'",
+      "suggestion": "Rune"
+    },
+    "19": {
+      "issue": "Lỗi chính tả tên riêng nhân vật 'Luun' thành 'Duncan'",
+      "suggestion": "Rune"
+    },
+    "31": {
+      "issue": "Tên nhân vật 'Luun' ở câu 22-30 bị đổi thành 'Rune' ở câu 31.",
+      "suggestion": "Luun"
+    },
+    "34": {
+      "issue": "Tên nhân vật 'Luun' bị đổi thành 'Rune'.",
+      "suggestion": "Luun"
+    },
+    "35": {
+      "issue": "Tên nhân vật 'Luun' bị đổi thành 'Rune'.",
+      "suggestion": "Luun"
+    },
+    "37": {
+      "issue": "Tên nhân vật 'Luun' bị đổi thành 'Rune'.",
+      "suggestion": "Luun"
+    },
+    "41": {
+      "issue": "Dùng từ 'cưỡng bức' ở đây chưa tự nhiên bằng 'gượng ép' hoặc 'dùng biện pháp mạnh'.",
+      "suggestion": "Dường như Rune đã dùng ý chí mạnh mẽ đến mức khó tin của phàm nhân để gượng ép xua đuổi phần thuộc về Xylantys trong đầu, sau đó ông ngồi xuống bên bàn hải đồ, nhanh chóng lên tiếng —"
+    },
+    "45": {
+      "issue": "Tên riêng Xylantys bị viết sai chính tả thành Xilantis so với câu 41, 42.",
+      "suggestion": "Lần này, Rune im lặng lâu hơn, như thể đang cố tìm một từ ngữ phù hợp để diễn tả cảm xúc mãnh liệt mà ông \"chạm\" được từ Xylantys. Sau vài lần hé miệng, ông cuối cùng cũng lên tiếng: \"Một thứ... quái vật mơ hồ, nửa thực nửa hư...\""
+    },
+    "51": {
+      "issue": "Tiếng động '哗啦' (lách cách, loảng xoảng của đồ vật rơi/nước chảy) dịch thành 'Rầm' là quá to, không hợp với ấm trà nhỏ.",
+      "suggestion": "\"Loảng xoảng\" một tiếng, có thứ gì đó rơi xuống đất từ phía ấm trà nhỏ."
+    }
+  }
+}

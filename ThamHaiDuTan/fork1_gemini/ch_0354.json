@@ -1,0 +1,45 @@
+{
+  "id": 354,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi dịch cụm từ: 海雾暗探 (thám tử sương mù) không chính xác trong bối cảnh tổ chức tình báo/điệp viên.",
+      "suggestion": "Nên dịch là 'điệp viên sương mù' hoặc 'mật vụ sương mù'."
+    },
+    "16": {
+      "issue": "Dịch sai từ '线人' (người liên lạc/cộng tác viên) thành 'nhân tình'.",
+      "suggestion": "Sửa thành 'vị người liên lạc kia' hoặc 'vị cộng tác viên kia'."
+    },
+    "20": {
+      "issue": "Từ 'lờ mắt' sai nghĩa với '白眼一翻' (trợn trắng mắt).",
+      "suggestion": "Nemo suy nghĩ một lúc, rồi trợn trắng mắt, ngửa mặt ra sau và gục ngã."
+    },
+    "21": {
+      "issue": "Dùng từ 'nhân tình' không đúng ngữ cảnh (线人 ở đây là chỉ chỉ điểm viên/người cung cấp thông tin/cộng tác viên bí mật).",
+      "suggestion": "Không đợi vị cộng tác viên này ngã xuống..."
+    },
+    "22": {
+      "issue": "Dùng từ 'nhân tình' không đúng ngữ cảnh.",
+      "suggestion": "Vị cộng tác viên gần như bắn thẳng ra ngoài."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch '—毕竟多个...'",
+      "suggestion": "Chúng tôi hiếm khi tụ tập — chủ yếu là vì an toàn — dù sao thì rất nhiều thành viên của chúng tôi..."
+    },
+    "31": {
+      "issue": "Cụm 'giao kèo với' không chính xác bằng 'đối phó/quần nhau với' (周旋).",
+      "suggestion": "Phần lớn những tín đồ tà giáo đối phó với các Người Thủ Vệ đều không chuyên nghiệp đến vậy."
+    },
+    "38": {
+      "issue": "Cụm 'Người tuyến này' dịch thô từ 线人 (線人).",
+      "suggestion": "Cộng tác viên này bước đi phía trước..."
+    },
+    "45": {
+      "issue": "Viết thường 'quỷ' trong tên riêng 'Lão Quỷ' đã được cố định ở các đoạn trước.",
+      "suggestion": "Lão Quỷ"
+    }
+  }
+}

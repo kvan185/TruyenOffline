@@ -1,0 +1,33 @@
+{
+  "id": 289,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '总觉得' trong câu dịch.",
+      "suggestion": "Nhưng không hiểu vì sao, anh lại cảm thấy thân xác mới này nặng nề đến lạ..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '别说' trong câu dịch.",
+      "suggestion": "...đến mức yếu ớt vô cùng. Đừng nói là đẩy bật nắp quan tài đã đóng đinh kín, ngay cả việc cử động xung quanh thôi cũng đã vô cùng khó khăn."
+    },
+    "34": {
+      "issue": "Lỗi chính tả: '金融机构' (tổ chức tài chính) bị dịch nhầm thành 'finhance机构' hay do convert nhầm ra 'financial/金融机构' thành 'finhance', nhưng thực tế bản gốc là '金属碰撞' (va chạm kim loại) mà convert lộn thành '金融机构' (tài chính). Trong tiếng Trung gốc [34]: 还有一声金属磕碰的轻响 -> VI dịch là 'tài chính机构磕碰', sót từ '金融机构' chưa sửa.",
+      "suggestion": "Đổi 'một tiếng va chạm cơ quan tài chính nhẹ nhàng' thành 'một tiếng va chạm kim loại nhẹ'"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '总觉得' chưa được dịch ở đầu câu.",
+      "suggestion": "Thêm từ 'luôn cảm thấy' vào trước 'hắn总觉得'."
+    },
+    "40": {
+      "issue": "Dịch nhầm '误诊难度' (độ khó chẩn đoán sai) thành 'khả năng chẩn đoán sai' và đảo ngược logic.",
+      "suggestion": "Độ khó chẩn đoán sai của ngươi... cực kỳ cao."
+    },
+    "43": {
+      "issue": "'老看守人' dịch thành 'Lão canh giữ' nghe trúc trắc, thiếu tự nhiên.",
+      "suggestion": "Lão gác mộ"
+    }
+  }
+}

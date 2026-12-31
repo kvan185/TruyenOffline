@@ -1,0 +1,89 @@
+{
+  "id": 4,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 2,
+  "flagged_count": 20,
+  "flagged": {
+    "7": {
+      "issue": "Dùng từ \"gáo nước\" không phù hợp với ngữ cảnh gánh nước bằng \"木桶\" (thùng gỗ).",
+      "suggestion": "Đổi \"gáo nước\" thành \"thùng gỗ\" hoặc \"thùng nước\"."
+    },
+    "13": {
+      "issue": "Dùng từ \"gáo nước\" không khớp với \"木桶\" (thùng gỗ) và hành động \"满满的两桶\" (hai thùng đầy).",
+      "suggestion": "Đổi \"gáo nước\" thành \"thùng nước\"."
+    },
+    "15": {
+      "issue": "Dùng từ \"kéo hai gáo nước lên\" chưa chính xác với việc gánh/xách thùng nước.",
+      "suggestion": "Đổi thành \"nhấc hai thùng nước lên\"."
+    },
+    "17": {
+      "issue": "Dùng từ \"gáo nước\" không đúng với \"木桶\" (thùng nước).",
+      "suggestion": "Đổi \"gáo nước\" thành \"thùng nước\"."
+    },
+    "19": {
+      "issue": "Dùng \"hai gáo nước đầy\" là sai, nguyên tác là \"两桶水\" (hai thùng nước).",
+      "suggestion": "Đổi \"hai gáo nước đầy\" thành \"hai thùng nước đầy\"."
+    },
+    "20": {
+      "issue": "Bản dịch dùng 'đại ca mặt ngựa' hơi mang văn phong hiện đại/giang hồ bựa, chưa hợp với từ '马脸大叔' trong bối cảnh cổ đại/thiếu lâm.",
+      "suggestion": "Đổi thành: ‘trung niên mặt ngựa’ hoặc ‘người trung niên mặt ngựa’."
+    },
+    "31": {
+      "issue": "Cụm 'đang mẫu mực nhịp thở' dịch sai từ '示范著呼吸的节奏' (làm mẫu tiết tấu hô hấp).",
+      "suggestion": "Sửa thành: đang làm mẫu tiết tấu hô hấp."
+    },
+    "34": {
+      "issue": "Từ '晨曦' nghĩa là ánh ban mai/ánh nắng ban mai, dịch trong ngoặc kép là 'Sáng sớm' nghe lủng củng và cụt nghĩa.",
+      "suggestion": "Sửa thành: hít thở 'ánh ban mai' hoặc 'khí ban mai'."
+    },
+    "36": {
+      "issue": "Lỗi chính tả '急冲冲' nên dịch là 'vội vã/hấp tấp', 'giấp gấp' hoặc 'hộc tốc', từ 'hấp tấp' hợp hơn.",
+      "suggestion": "Sửa thành: vội vã rời khỏi."
+    },
+    "43": {
+      "issue": "Dịch nhầm quan hệ xưng hô: 玄心 là sư thúc (shishu), nhưng bản dịch lại gọi Mạnh Kỳ là 'ngươi', trong khi Huyền Tâm xưng 'ta' và gọi 'tiểu tử' / 'ngươi'. Tuy nhiên câu 'đừng để đám tiểu tử ở Võ Tăng Viện có cớ để đắc ý. Tối về, sư thúc sẽ thưởng cho ngươi' nếu xưng 'ta' và 'ngươi' thì Huyền Tâm tự xưng 'sư thúc' nghe lấn cấn. Thường bậc trưởng bối xưng 'ta/ta đây' hoặc 'ta' gọi 'con/ngươi', nhưng 'sư thúc sẽ thưởng cho ngươi' dùng ngôi thứ ba lẫn ngôi thứ nhất.",
+      "suggestion": "Đừng để đám tiểu tử ở Võ Tăng Viện có mặt mũi gì, tối về sư thúc sẽ có thưởng cho ngươi."
+    },
+    "59": {
+      "issue": "Xưng hô sai vai vế: Huyền 心 gọi 孟奇 là 真定师侄 (sư điệt Chân Định), nhưng bản dịch lại gọi là 'sư đệ Chân Định'.",
+      "suggestion": "Ồ, hiền điệt Chân Định, ngươi cũng từng nghe câu đối trước cửa Thủy Nguyệt Am này sao?"
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '玄心收起' và từ 'Hừ' (啧 dịch là chậc/tắc lưỡi chứ không phải hừ).",
+      "suggestion": "Huyền Tâm thu lại vẻ cảm khái, cười ha hả: “Căn bản lập phái của Thủy Nguyệt Am chính là Tâm Kinh của Quán Tự Tại Bồ Tát. Nếu thành chính quả, có thể đắc ‘Kim Thân Đại Từ Đại Bi Quán Tự Tại Bồ Tát’, thuộc hàng Kim Thân Đại Bồ Tát, Đại A La Hán, cao xa hơn Kim Thân Bồ Tát và La Hán thường, chỉ kém Kim Thân Như Lai, Pháp Thân A Di Đà và Kim Thân Bồ Đề. Chậc, nhưng qua bao đời, Thủy Nguyệt Am chỉ có vị Am chủ khai phái chứng đắc mà thôi.”"
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '收起嬉皮笑脸'.; Cụm 'các người' lặp lại nhiều lần nghe cứng và mang văn phong Trung.",
+      "suggestion": "Lúc này, mọi người bước vào “Giảng Kinh Viện”, Huyền Tâm thu lại vẻ mặt cợt nhả, không nói thêm, nghiêm túc dẫn Mạnh Kỳ cùng nhóm người bước vào một tòa điện phụ."
+    },
+    "70": {
+      "issue": "Dùng 'các người' không tự nhiên trong tiếng Việt văn học.",
+      "suggestion": "Mạnh Kỳ và Chân Tuệ không dám lên tiếng, mỗi người tự tìm chỗ quỳ ngồi xuống. Lại đợi thêm nửa khắc, từng tốp tiểu Sa Di lần lượt đến, trong đó có Chân Đức cùng những “bạn đồng hành” cùng nhập tự."
+    },
+    "71": {
+      "issue": "Dùng 'các người' lặp lại.",
+      "suggestion": "Họ ngạc nhiên nhìn nhóm người Mạnh Kỳ một cái, rõ ràng không ngờ Sa Di tạp dịch cũng được đến Giảng Kinh Viện học tập."
+    },
+    "75": {
+      "issue": "Dùng 'các người'.",
+      "suggestion": "Nghi hoặc này cũng khiến Chân Đức và những người khác mở to mắt, Tạp Dịch Viện và Võ Tăng Viện có gì khác nhau?"
+    },
+    "76": {
+      "issue": "Dùng 'các người'.",
+      "suggestion": "“Dù là tĩnh công của Đạo Môn, hay lưu pháp thế tục, bước đầu tiên của con đường tu tập Võ Đạo đều đại đồng tiểu dị, gọi là Khí Mạch Sơ Thông, Cường Thần Kiện Thể.” Huyền Ân không để ý đến sự nghi ngờ của Chân Đức và những người khác, tự mình giảng giải."
+    },
+    "78": {
+      "issue": "Câu văn bị lủng củng, 'nghĩa là bình thường, trong trăm ngày...' do dịch sát cấu trúc Hán.",
+      "suggestion": "“Bước này trong Đạo Môn gọi là ‘Bách Nhật Trúc Cơ’, ý chỉ đặt nền móng cho tu hành Võ Đạo. Gọi là ‘Bách Nhật’, tức theo thông thường, trong vòng trăm ngày, các kinh mạch như Nhâm Đốc khí đầy tự mở. Phật Môn ta gọi là ‘Định Trung Tu Thân’, vì chỉ khi tâm tĩnh nhập định, không tán không loạn, chân khí mới có thể tự nhiên hóa sinh, lấp đầy khiếu huyệt, khai thông khí mạch; còn thế tục gọi là ‘Khai Mạch’.”"
+    },
+    "81": {
+      "issue": "Dịch ‘金津’ thành ‘Kim Cân’ là sai chính tả chữ Hán-Việt (Jin-jin trong Đạo giáo/Phật giáo chỉ tân dịch dưới lưỡi là Kim Tân, không phải Kim Cân).",
+      "suggestion": "Đổi ‘Kim Cân’ thành ‘Kim Tân’."
+    },
+    "83": {
+      "issue": "Nhân vật Huyền Ân chưa được khóa trong từ điển, nhưng tên gọi 'Huyền Ân' đúng ngữ cảnh. Tuy nhiên, câu 'Đợi khi ‘Định trung tu thân’ hoàn thành' hơi cứng nhắc cấu trúc.",
+      "suggestion": "‘Đợi khi việc ‘Tu thân trong định’ hoàn thành..."
+    }
+  }
+}

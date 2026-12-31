@@ -1,0 +1,25 @@
+{
+  "id": 302,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Dịch '卧槽' thành 'Đáng chết' chưa đạt độ biểu cảm và sai sắc thái tiếng lóng.",
+      "suggestion": "Vãi."
+    },
+    "46": {
+      "issue": "Dịch '砰砰' thành 'bốp bốp' không phù hợp với âm thanh gõ lên vách kim loại.",
+      "suggestion": "Bức vách kim loại phát ra những tiếng bộp bộp rỗng tuếch dưới cú gõ."
+    }
+  }
+}

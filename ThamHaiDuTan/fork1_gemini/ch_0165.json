@@ -1,0 +1,65 @@
+{
+  "id": 165,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy 'đưa tay摸索'",
+      "suggestion": "bản năng đưa tay mò mẫm tìm chìa khóa đồng hồ"
+    },
+    "15": {
+      "issue": "Lỗi gõ nhầm tên nhân vật thành Lúnni",
+      "suggestion": "Lunie từ từ xoay con ngươi"
+    },
+    "18": {
+      "issue": "Lỗi gõ nhầm tên nhân vật thành Lúnni",
+      "suggestion": "búp bê cơ khí “Lunie”"
+    },
+    "19": {
+      "issue": "Lỗi gõ nhầm tên nhân vật thành Lúnni và dấu sắc thừa ở Lucrécia",
+      "suggestion": "Lucrecia nhận ra ánh mắt của Lunie"
+    },
+    "20": {
+      "issue": "Đại từ xưng hô không nhất quán (Ta - ngươi trong [20] nhưng chuyển thành tôi - ông/ngài ở các câu sau cho cùng một nhân vật)",
+      "suggestion": "Thống nhất đại từ xưng hô cho Lucrécia (ví dụ: Ta - ngươi)"
+    },
+    "22": {
+      "issue": "Dùng 'hủy bỏ thân xác' nghe cứng và chưa thuần Việt",
+      "suggestion": "hủy hoy/vứt bỏ thân xác nguyên bản của ngươi"
+    },
+    "30": {
+      "issue": "Tên nhân vật 'Lucrèce' bị biến đổi chính tả so với câu [22] ('Lucrécia') và đại từ xưng hô lộn xộn",
+      "suggestion": "Lucrécia"
+    },
+    "34": {
+      "issue": "Tên nhân vật 'Lunie' bị lệch chính tả so với các câu trước ('Lúnni')",
+      "suggestion": "Lúnni"
+    },
+    "35": {
+      "issue": "Cụm 'búp bê đồng hồ lên dây cót' lủng củng và thừa từ",
+      "suggestion": "búp bê lên dây cót"
+    },
+    "40": {
+      "issue": "Tên人偶妮露在第45句被译为Niru, cần đồng nhất",
+      "suggestion": "Nirou"
+    },
+    "44": {
+      "issue": "Tên人偶妮露在第45句被译为Niru, cần đồng nhất",
+      "suggestion": "Nirou"
+    },
+    "45": {
+      "issue": "Tên妮露被.sai thành Niru",
+      "suggestion": "Nirou"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '大火'",
+      "suggestion": "hỏa hoạn"
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '大火'",
+      "suggestion": "ngọn lửa"
+    }
+  }
+}

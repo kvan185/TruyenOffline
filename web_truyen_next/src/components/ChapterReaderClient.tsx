@@ -7,23 +7,43 @@ import { useRouter } from 'next/navigation';
 import type { ChapterData, ChapterMeta } from '@/lib/novels';
 import type { ChapterAccessResult } from '@/lib/cultivation';
 import { runWhenIdle } from '@/lib/idle';
-
-// Code-split comments into a separate lazy chunk so chapter text loads with 0 KB comments JS
-const ChapterComments = dynamic(() => import('./ChapterComments'), {
-  ssr: false,
-  loading: () => null,
-});
+import ParagraphRow, { CJK_RE } from './ParagraphRow';
 import {
   DEFAULT_READER_SETTINGS,
+  ReaderEngine,
   ReaderFont,
   ReaderSettings,
   ReaderTheme,
   ReadingMode,
-  applyThemeToDocument,
+  applyDisplayPrefsToDocument,
+  getNovelProgress,
   loadReaderSettings,
   saveNovelProgress,
   saveReaderSettings,
 } from '@/lib/readingProgress';
+import {
+  getCachedChapterIds,
+  getChapterFromVault,
+  getDictFromVault,
+  getTocFromVault,
+  saveChapterToVault,
+  saveDictToVault,
+  saveNovelMetaToVault,
+  saveTocToVault,
+} from '@/lib/offlineVault';
+
+// Code-split heavy optional widgets so initial chapter text loads with minimal JS
+const ChapterComments = dynamic(() => import('./ChapterComments'), {
+  ssr: false,
+  loading: () => null,
+});
+
+const PageTurnReader = dynamic(() => import('./PageTurnReader'), {
+  ssr: false,
+  loading: () => (
+    <div className="ereader-loading-box">Đang căn trang E-Reader...</div>
+  ),
+});
 
 interface DictWordEntry {
   word: string;
@@ -48,13 +68,17 @@ interface DictLookupResponse {
   matchLength: number;
   entry: DictWordEntry | null;
   chars: DictCharBreakdown[];
+  fromCache?: boolean;
 }
+
+type SleepTimerOption = 'off' | 15 | 30 | 60 | 'chapter';
 
 interface ChapterReaderClientProps {
   novelSlug: string;
   novelTitle: string;
   novelOriginal: string;
   novelAuthor: string;
+  novelCover?: string;
   chapter: ChapterData;
   prevChapter: ChapterMeta | null;
   nextChapter: ChapterMeta | null;
@@ -62,10 +86,13 @@ interface ChapterReaderClientProps {
   chapterList?: ChapterMeta[];
   lockedAccess?: ChapterAccessResult | null;
   lockedRealmTitle?: string;
+  offlineReaderMode?: boolean;
+  onExitOfflineReader?: () => void;
 }
 
-const CJK_RE = /[\u3400-\u9FFF\uF900-\uFAFF]/;
 const TTS_CONTINUE_KEY = 'to_tts_auto_continue';
+const MAX_DICT_MEM_CACHE = 200;
+const MAX_TOC_MEM_CACHE = 10;
 
 export const VI_SERVER_VOICES = [
   { id: 'vi-hoaimy', label: 'Hoài My (AI Nữ ấm)' },
@@ -86,72 +113,23 @@ export const ZH_SERVER_VOICES = [
   { id: 'google-zh', label: 'Google (Phổ thông tốc độ cao)' },
 ] as const;
 
-// Client-side dictionary & TOC caches so repeated lookups and chapter transitions are 0ms
+// Bounded LRU client caches to prevent unbounded RAM growth on weak devices
 const clientDictCache = new Map<string, DictLookupResponse>();
 const tocClientCache = new Map<string, ChapterMeta[]>();
 
-function getClickedCodePointIndex(
-  container: HTMLElement,
-  text: string,
-  clientX: number,
-  clientY: number
-): number | null {
-  const doc = document as Document & {
-    caretPositionFromPoint?: (x: number, y: number) => { offsetNode: Node; offset: number } | null;
-    caretRangeFromPoint?: (x: number, y: number) => Range | null;
-  };
-  let targetNode: Node | null = null;
-  let nodeOffset = 0;
-
-  if (typeof doc.caretPositionFromPoint === 'function') {
-    const pos = doc.caretPositionFromPoint(clientX, clientY);
-    if (pos) {
-      targetNode = pos.offsetNode;
-      nodeOffset = pos.offset;
-    }
-  } else if (typeof doc.caretRangeFromPoint === 'function') {
-    const range = doc.caretRangeFromPoint(clientX, clientY);
-    if (range) {
-      targetNode = range.startContainer;
-      nodeOffset = range.startOffset;
-    }
+function setBoundedMap<K, V>(map: Map<K, V>, key: K, val: V, maxSize: number) {
+  if (map.has(key)) map.delete(key);
+  map.set(key, val);
+  if (map.size > maxSize) {
+    const oldest = map.keys().next().value;
+    if (oldest !== undefined) map.delete(oldest);
   }
-
-  if (!targetNode || !container.contains(targetNode)) return null;
-
-  const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
-  let utf16Before = 0;
-  let found = false;
-  while (walker.nextNode()) {
-    const cur = walker.currentNode;
-    if (cur === targetNode) {
-      utf16Before += nodeOffset;
-      found = true;
-      break;
-    }
-    utf16Before += (cur.nodeValue || '').length;
-  }
-  if (!found) return null;
-
-  const chars = Array.from(text);
-  let accUtf16 = 0;
-  let cpIdx = 0;
-  for (let i = 0; i < chars.length; i += 1) {
-    const nextAcc = accUtf16 + chars[i].length;
-    if (utf16Before < nextAcc) {
-      cpIdx = i;
-      break;
-    }
-    accUtf16 = nextAcc;
-    cpIdx = i;
-  }
-
-  if (CJK_RE.test(chars[cpIdx] || '')) return cpIdx;
-  if (cpIdx > 0 && CJK_RE.test(chars[cpIdx - 1] || '')) return cpIdx - 1;
-  return null;
 }
 
-function pickBestVoice(voices: SpeechSynthesisVoice[], langPrefix: 'zh' | 'vi'): SpeechSynthesisVoice | null {
+function pickBestVoice(
+  voices: SpeechSynthesisVoice[],
+  langPrefix: 'zh' | 'vi'
+): SpeechSynthesisVoice | null {
   if (!voices.length) return null;
   const exact = voices.find((v) =>
     langPrefix === 'zh'
@@ -186,20 +164,42 @@ function resolveServerVoiceParam(lang: 'zh' | 'vi', selectedId: string): string 
   return selectedId;
 }
 
+interface WakeLockSentinelLike {
+  release: () => Promise<void>;
+}
+
 export default function ChapterReaderClient({
   novelSlug,
   novelTitle,
   novelOriginal,
   novelAuthor,
-  chapter,
-  prevChapter,
-  nextChapter,
+  novelCover,
+  chapter: initialChapter,
+  prevChapter: initialPrevChapter,
+  nextChapter: initialNextChapter,
   totalChapters,
   chapterList,
   lockedAccess,
   lockedRealmTitle,
+  offlineReaderMode = false,
+  onExitOfflineReader,
 }: ChapterReaderClientProps) {
   const router = useRouter();
+
+  // Active chapter state supports BOTH SSR route transitions AND <5ms IndexedDB offline swaps!
+  const [chapter, setChapter] = useState<ChapterData>(initialChapter);
+  const [prevChapter, setPrevChapter] = useState<ChapterMeta | null>(initialPrevChapter);
+  const [nextChapter, setNextChapter] = useState<ChapterMeta | null>(initialNextChapter);
+  const [offlineBanner, setOfflineBanner] = useState<string | null>(null);
+  const [cachedChapIds, setCachedChapIds] = useState<Set<number>>(() => new Set());
+
+  useEffect(() => {
+    setChapter(initialChapter);
+    setPrevChapter(initialPrevChapter);
+    setNextChapter(initialNextChapter);
+    setOfflineBanner(null);
+  }, [initialChapter, initialPrevChapter, initialNextChapter]);
+
   const [settings, setSettings] = useState<ReaderSettings>(DEFAULT_READER_SETTINGS);
   const [hydrated, setHydrated] = useState(false);
   const [showSettingsDrawer, setShowSettingsDrawer] = useState(false);
@@ -207,52 +207,95 @@ export default function ChapterReaderClient({
   const [showTtsSettings, setShowTtsSettings] = useState(false);
   const [chapMenuOpen, setChapMenuOpen] = useState(false);
   const [chapFilter, setChapFilter] = useState('');
+  const [chapWindowBefore, setChapWindowBefore] = useState(40);
+  const [chapWindowAfter, setChapWindowAfter] = useState(60);
   const [tocItems, setTocItems] = useState<ChapterMeta[]>(
     () => chapterList || tocClientCache.get(novelSlug) || []
   );
+
+  // Page-Turn & Blackout Listening states
+  const [pageChromeVisible, setPageChromeVisible] = useState(true);
+  const [blackoutMode, setBlackoutMode] = useState(false);
+  const lastBlackoutTapRef = useRef(0);
+  const wakeLockRef = useRef<WakeLockSentinelLike | null>(null);
+
+  // Sleep timer state
+  const [sleepOption, setSleepOption] = useState<SleepTimerOption>('off');
+  const [sleepRemainingMin, setSleepRemainingMin] = useState<number>(0);
+  const sleepDeadlineRef = useRef<number>(0);
+  const sleepOptionRef = useRef<SleepTimerOption>('off');
+  sleepOptionRef.current = sleepOption;
+
+  // Reading position refs (for zero-rerender tracking)
+  const currentParaRef = useRef<number>(0);
+  const currentPageRef = useRef<number>(0);
+  const [initialRestorePos, setInitialRestorePos] = useState<{
+    paraIdx: number;
+    pageIdx?: number;
+  }>({ paraIdx: 0 });
+  const restoredForChapterRef = useRef<string>('');
+
   const chapPickerRef = useRef<HTMLDivElement | null>(null);
   const activeChapItemRef = useRef<HTMLButtonElement | null>(null);
   const progressFillRef = useRef<HTMLDivElement | null>(null);
   const [showScrollTop, setShowScrollTop] = useState(false);
 
+  // Load TOC (Memory -> IndexedDB -> Network API)
   useEffect(() => {
     if (chapterList && chapterList.length > 0) {
-      tocClientCache.set(novelSlug, chapterList);
+      setBoundedMap(tocClientCache, novelSlug, chapterList, MAX_TOC_MEM_CACHE);
       setTocItems(chapterList);
+      void saveTocToVault(novelSlug, chapterList);
       return;
     }
     const cached = tocClientCache.get(novelSlug);
-    if (cached) {
+    if (cached && cached.length > 0) {
       setTocItems(cached);
       return;
     }
     let cancelled = false;
-    const loadToc = () => {
-      fetch(`/api/novels/${novelSlug}/toc`)
-        .then((r) => (r.ok ? r.json() : null))
-        .then((data) => {
-          if (!cancelled && data && Array.isArray(data.chapters)) {
-            tocClientCache.set(novelSlug, data.chapters);
-            setTocItems(data.chapters);
-          }
-        })
-        .catch(() => {});
+    const loadToc = async () => {
+      const idbToc = await getTocFromVault(novelSlug);
+      if (!cancelled && idbToc && idbToc.length > 0) {
+        setBoundedMap(tocClientCache, novelSlug, idbToc, MAX_TOC_MEM_CACHE);
+        setTocItems(idbToc);
+      }
+      if (offlineReaderMode || settingsRef.current.offlineOnly || !navigator.onLine) {
+        return;
+      }
+      try {
+        const r = await fetch(`/api/novels/${novelSlug}/toc`);
+        if (!r.ok) return;
+        const data = (await r.json()) as { chapters?: ChapterMeta[] };
+        if (!cancelled && data && Array.isArray(data.chapters)) {
+          setBoundedMap(tocClientCache, novelSlug, data.chapters, MAX_TOC_MEM_CACHE);
+          setTocItems(data.chapters);
+          void saveTocToVault(novelSlug, data.chapters);
+        }
+      } catch {
+        // ignore
+      }
     };
     if (chapMenuOpen) {
-      loadToc();
+      void loadToc();
       return () => {
         cancelled = true;
       };
     }
-    const cancelIdle = runWhenIdle(loadToc, 600);
+    const cancelIdle = runWhenIdle(() => void loadToc(), 700);
     return () => {
       cancelled = true;
       cancelIdle();
     };
-  }, [novelSlug, chapterList, chapMenuOpen]);
+  }, [novelSlug, chapterList, chapMenuOpen, offlineReaderMode]);
 
+  // Refresh cached chapter IDs when picker opens
   useEffect(() => {
     if (!chapMenuOpen) return;
+    let cancelled = false;
+    void getCachedChapterIds(novelSlug).then((ids) => {
+      if (!cancelled) setCachedChapIds(ids);
+    });
     const handleClickOutside = (e: MouseEvent) => {
       if (chapPickerRef.current && !chapPickerRef.current.contains(e.target as Node)) {
         setChapMenuOpen(false);
@@ -267,10 +310,11 @@ export default function ChapterReaderClient({
       activeChapItemRef.current?.scrollIntoView({ block: 'center' });
     });
     return () => {
+      cancelled = true;
       document.removeEventListener('mousedown', handleClickOutside);
       document.removeEventListener('keydown', handleEsc);
     };
-  }, [chapMenuOpen]);
+  }, [chapMenuOpen, novelSlug]);
 
   // Per-paragraph peek state when hideViInBilingual is active
   const [revealedVi, setRevealedVi] = useState<Record<number, boolean>>({});
@@ -291,7 +335,7 @@ export default function ChapterReaderClient({
   const [ttsActiveLang, setTtsActiveLang] = useState<'zh' | 'vi' | null>(null);
   const [ttsErrorMsg, setTtsErrorMsg] = useState<string | null>(null);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
-  const ttsSupported = true; // Universal support via /api/tts HTML5 <audio> fallback
+  const ttsSupported = true;
 
   // Lazy mount comments chunk only when reader scrolls near bottom of chapter
   const [mountComments, setMountComments] = useState(false);
@@ -306,6 +350,9 @@ export default function ChapterReaderClient({
   const ttsErrorCountRef = useRef(0);
   const settingsRef = useRef<ReaderSettings>(settings);
   settingsRef.current = settings;
+
+  const isLocked = Boolean(lockedAccess && !lockedAccess.allowed);
+  const isPageMode = settings.engine === 'page' && !isLocked;
 
   const nativeViVoices = useMemo(() => {
     const seen = new Set<string>();
@@ -334,34 +381,183 @@ export default function ChapterReaderClient({
     [chapter.paragraphs]
   );
 
-  // 1. Load saved settings & prefetch next/prev chapters silently when main thread is idle
+  const tocWindow = useMemo(() => {
+    const q = chapFilter.trim().toLowerCase();
+    if (q) {
+      const matched = tocItems.filter(
+        (ch) => String(ch.id).includes(q) || ch.title_vi.toLowerCase().includes(q)
+      );
+      return {
+        items: matched.slice(0, 120),
+        hasMoreBefore: false,
+        hasMoreAfter: matched.length > 120,
+        totalMatched: matched.length,
+        isFiltered: true,
+      };
+    }
+    const activeIdx = tocItems.findIndex((ch) => ch.id === chapter.id);
+    const center = activeIdx >= 0 ? activeIdx : 0;
+    const start = Math.max(0, center - chapWindowBefore);
+    const end = Math.min(tocItems.length, center + chapWindowAfter);
+    return {
+      items: tocItems.slice(start, end),
+      hasMoreBefore: start > 0,
+      hasMoreAfter: end < tocItems.length,
+      totalMatched: tocItems.length,
+      isFiltered: false,
+    };
+  }, [tocItems, chapFilter, chapter.id, chapWindowBefore, chapWindowAfter]);
+
+  // 1. Load saved settings & subscribe to external changes
   useEffect(() => {
     const loaded = loadReaderSettings();
     setSettings(loaded);
-    applyThemeToDocument(loaded.theme);
+    applyDisplayPrefsToDocument(loaded);
     setHydrated(true);
 
-    const cancelPrefetch = runWhenIdle(() => {
-      if (nextChapter) {
-        router.prefetch(`/truyen/${novelSlug}/${nextChapter.id}`);
-      }
-      if (prevChapter) {
-        router.prefetch(`/truyen/${novelSlug}/${prevChapter.id}`);
-      }
-    }, 2000);
-
     const onExternalSettings = () => {
-      setSettings(loadReaderSettings());
+      const next = loadReaderSettings();
+      setSettings(next);
     };
     window.addEventListener('reader-settings-changed', onExternalSettings);
     return () => {
-      cancelPrefetch();
       window.removeEventListener('reader-settings-changed', onExternalSettings);
     };
-  }, [novelSlug, nextChapter, prevChapter, router]);
+  }, []);
 
-  // 1b. Only download & mount comments bundle when reader reaches near bottom of chapter
+  // Sync data-page-mode & chrome visibility on <html> when Page-Turn Engine is active
   useEffect(() => {
+    const root = document.documentElement;
+    if (isPageMode) {
+      root.setAttribute('data-page-mode', 'true');
+      if (!pageChromeVisible) {
+        root.setAttribute('data-chrome-stage', '2');
+      } else {
+        root.removeAttribute('data-chrome-stage');
+      }
+    } else {
+      root.removeAttribute('data-page-mode');
+    }
+    return () => {
+      root.removeAttribute('data-page-mode');
+      root.removeAttribute('data-chrome-stage');
+    };
+  }, [isPageMode, pageChromeVisible]);
+
+  // Reset per-chapter transient UI states + trim DOM ref array to prevent RAM bloat
+  useEffect(() => {
+    paraRefs.current.length = chapter.paragraphs.length;
+    setSelectedSpan(null);
+    setDictResult(null);
+    setDictLoading(false);
+    setRevealedVi({});
+    setChapMenuOpen(false);
+    setChapFilter('');
+    setChapWindowBefore(40);
+    setChapWindowAfter(60);
+
+    // Check saved reading position for this exact chapter
+    const key = `${novelSlug}:${chapter.id}`;
+    if (restoredForChapterRef.current !== key) {
+      restoredForChapterRef.current = key;
+      const saved = getNovelProgress(novelSlug);
+      if (saved && saved.chapterId === chapter.id) {
+        const pIdx = Math.max(
+          0,
+          Math.min(chapter.paragraphs.length - 1, saved.paragraphIndex || 0)
+        );
+        currentParaRef.current = pIdx;
+        currentPageRef.current = saved.pageIndex || 0;
+        setInitialRestorePos({ paraIdx: pIdx, pageIdx: saved.pageIndex });
+
+        // Restore scroll position cleanly in Scroll Mode if user was partway through
+        if (settingsRef.current.engine !== 'page' && (pIdx > 2 || (saved.scrollPct || 0) > 8)) {
+          requestAnimationFrame(() => {
+            const targetEl = paraRefs.current[pIdx];
+            if (targetEl) {
+              targetEl.scrollIntoView({ behavior: 'auto', block: 'start' });
+            }
+          });
+        }
+      } else {
+        currentParaRef.current = 0;
+        currentPageRef.current = 0;
+        setInitialRestorePos({ paraIdx: 0, pageIdx: 0 });
+      }
+    }
+  }, [novelSlug, chapter.id, chapter.paragraphs.length]);
+
+  // 1a. Automatically cache current chapter & silently prefetch next chapter into IndexedDB when idle!
+  useEffect(() => {
+    if (isLocked || chapter.paragraphs.length === 0) return;
+
+    const cancelSave = runWhenIdle(() => {
+      void saveNovelMetaToVault({
+        slug: novelSlug,
+        novel: novelTitle,
+        original: novelOriginal,
+        author: novelAuthor,
+        chapterCount: totalChapters,
+        cover: novelCover,
+      });
+      void saveChapterToVault(novelSlug, chapter);
+    }, 1200);
+
+    let prefetchAbort: AbortController | null = null;
+    const cancelPrefetch = runWhenIdle(() => {
+      if (
+        !nextChapter ||
+        offlineReaderMode ||
+        settingsRef.current.offlineOnly ||
+        !settingsRef.current.autoPrefetchNext ||
+        !navigator.onLine
+      ) {
+        return;
+      }
+      void (async () => {
+        const existing = await getChapterFromVault(novelSlug, nextChapter.id);
+        if (existing) return;
+        prefetchAbort = new AbortController();
+        try {
+          const res = await fetch(
+            `/api/chapter?slug=${encodeURIComponent(novelSlug)}&id=${nextChapter.id}`,
+            { signal: prefetchAbort.signal }
+          );
+          if (!res.ok) return;
+          const data = (await res.json()) as { success?: boolean; chapter?: ChapterData };
+          if (data.success && data.chapter && data.chapter.paragraphs.length > 0) {
+            await saveChapterToVault(novelSlug, data.chapter);
+          }
+        } catch {
+          // ignore silent prefetch failure
+        }
+      })();
+    }, 2600);
+
+    return () => {
+      cancelSave();
+      cancelPrefetch();
+      prefetchAbort?.abort();
+    };
+  }, [
+    isLocked,
+    novelSlug,
+    novelTitle,
+    novelOriginal,
+    novelAuthor,
+    novelCover,
+    totalChapters,
+    chapter,
+    nextChapter,
+    offlineReaderMode,
+  ]);
+
+  // 1b. Lazy mount comments only in Scroll Mode & when online
+  useEffect(() => {
+    if (isPageMode || offlineReaderMode) {
+      setMountComments(false);
+      return;
+    }
     setMountComments(false);
     const el = commentsSentinelRef.current;
     if (!el || typeof IntersectionObserver === 'undefined') return;
@@ -376,9 +572,9 @@ export default function ChapterReaderClient({
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [novelSlug, chapter.id]);
+  }, [novelSlug, chapter.id, isPageMode, offlineReaderMode]);
 
-  // 2. Detect Web Speech API voices (optional acceleration when native voice exists)
+  // 2. Detect Web Speech API voices
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
       return;
@@ -405,7 +601,42 @@ export default function ChapterReaderClient({
     }
   }, [settings.zhRate, settings.viRate, ttsActiveLang]);
 
-  // 3. Save reading progress in background & track chapter-body scroll percentage
+  // Smart chapter navigation (Offline IndexedDB <5ms swap vs Online Next.js SSR)
+  const navigateToChapter = useCallback(
+    async (targetId: number) => {
+      setOfflineBanner(null);
+      const shouldUseVault =
+        offlineReaderMode ||
+        settingsRef.current.offlineOnly ||
+        (typeof navigator !== 'undefined' && !navigator.onLine);
+
+      if (shouldUseVault) {
+        const cached = await getChapterFromVault(novelSlug, targetId);
+        if (!cached) {
+          setOfflineBanner(
+            `Chương ${targetId} chưa có trong Kho Offline. Hãy bật mạng hoặc vào Mục lục tải thêm gói chương.`
+          );
+          return;
+        }
+
+        const list = tocItems.length > 0 ? tocItems : (await getTocFromVault(novelSlug)) || [];
+        const idx = list.findIndex((c) => c.id === targetId);
+        setChapter(cached);
+        setPrevChapter(idx > 0 ? list[idx - 1] : null);
+        setNextChapter(idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null);
+        if (!offlineReaderMode && typeof window !== 'undefined') {
+          window.history.replaceState(null, '', `/truyen/${novelSlug}/${targetId}`);
+        }
+        window.scrollTo({ top: 0 });
+        return;
+      }
+
+      router.push(`/truyen/${novelSlug}/${targetId}`);
+    },
+    [novelSlug, offlineReaderMode, router, tocItems]
+  );
+
+  // 3. Save reading progress in background & track scroll percentage (Scroll Mode)
   useEffect(() => {
     const cancelInitialSave = runWhenIdle(() => {
       saveNovelProgress({
@@ -415,8 +646,14 @@ export default function ChapterReaderClient({
         chapterId: chapter.id,
         chapterTitle: chapter.title_vi,
         scrollPct: 0,
+        paragraphIndex: currentParaRef.current,
+        pageIndex: currentPageRef.current,
       });
     }, 1500);
+
+    if (isPageMode) {
+      return () => cancelInitialSave();
+    }
 
     let timer: ReturnType<typeof setTimeout> | null = null;
     const calcChapterPct = () => {
@@ -432,6 +669,17 @@ export default function ChapterReaderClient({
       return Math.min(100, Math.max(0, ((window.scrollY - startY) / (endY - startY)) * 100));
     };
 
+    const detectTopParagraph = (): number => {
+      const nodes = paraRefs.current;
+      for (let i = 0; i < nodes.length; i += 1) {
+        const el = nodes[i];
+        if (!el) continue;
+        const top = el.getBoundingClientRect().top;
+        if (top >= 40) return i;
+      }
+      return Math.max(0, nodes.length - 1);
+    };
+
     const onScroll = () => {
       const pct = calcChapterPct();
       if (progressFillRef.current) {
@@ -441,6 +689,8 @@ export default function ChapterReaderClient({
       setShowScrollTop((prev) => (prev !== shouldShow ? shouldShow : prev));
       if (timer) clearTimeout(timer);
       timer = setTimeout(() => {
+        const pIdx = detectTopParagraph();
+        currentParaRef.current = pIdx;
         saveNovelProgress({
           slug: novelSlug,
           novelTitle,
@@ -448,8 +698,10 @@ export default function ChapterReaderClient({
           chapterId: chapter.id,
           chapterTitle: chapter.title_vi,
           scrollPct: pct,
+          paragraphIndex: pIdx,
+          pageIndex: 0,
         });
-      }, 600);
+      }, 650);
     };
 
     const initialPct = calcChapterPct();
@@ -465,7 +717,29 @@ export default function ChapterReaderClient({
       window.removeEventListener('resize', onScroll);
       if (timer) clearTimeout(timer);
     };
-  }, [novelSlug, novelTitle, novelOriginal, chapter.id, chapter.title_vi]);
+  }, [novelSlug, novelTitle, novelOriginal, chapter.id, chapter.title_vi, isPageMode]);
+
+  const handlePageTurnProgress = useCallback(
+    (pageIndex: number, totalPages: number, firstParaIdx: number) => {
+      currentPageRef.current = pageIndex;
+      currentParaRef.current = firstParaIdx;
+      const pct = totalPages > 0 ? Math.round(((pageIndex + 1) / totalPages) * 100) : 100;
+      if (progressFillRef.current) {
+        progressFillRef.current.style.width = `${pct}%`;
+      }
+      saveNovelProgress({
+        slug: novelSlug,
+        novelTitle,
+        originalTitle: novelOriginal,
+        chapterId: chapter.id,
+        chapterTitle: chapter.title_vi,
+        scrollPct: pct,
+        paragraphIndex: firstParaIdx,
+        pageIndex,
+      });
+    },
+    [novelSlug, novelTitle, novelOriginal, chapter.id, chapter.title_vi]
+  );
 
   const updateSettings = useCallback((patch: Partial<ReaderSettings>) => {
     setSettings((prev) => {
@@ -475,7 +749,50 @@ export default function ChapterReaderClient({
     });
   }, []);
 
-  // 4. Stop TTS helper (stops both Web Speech API and HTML5 Audio fallback)
+  // Screen Wake Lock helper (strict battery hygiene: acquired ONLY when active, released immediately on pause/exit!)
+  const releaseWakeLock = useCallback(() => {
+    const wl = wakeLockRef.current;
+    wakeLockRef.current = null;
+    if (wl) {
+      void wl.release().catch(() => {});
+    }
+  }, []);
+
+  const acquireWakeLock = useCallback(() => {
+    if (typeof navigator === 'undefined') return;
+    const nav = navigator as Navigator & {
+      wakeLock?: { request: (type: 'screen') => Promise<WakeLockSentinelLike> };
+    };
+    if (!nav.wakeLock || wakeLockRef.current) return;
+    nav.wakeLock
+      .request('screen')
+      .then((sentinel) => {
+        wakeLockRef.current = sentinel;
+      })
+      .catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    if (blackoutMode || (ttsPlaying && !ttsPaused)) {
+      acquireWakeLock();
+    } else {
+      releaseWakeLock();
+    }
+    const onVis = () => {
+      if (document.visibilityState === 'hidden') {
+        releaseWakeLock();
+      } else if (blackoutMode || (ttsPlaying && !ttsPaused)) {
+        acquireWakeLock();
+      }
+    };
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      document.removeEventListener('visibilitychange', onVis);
+      releaseWakeLock();
+    };
+  }, [blackoutMode, ttsPlaying, ttsPaused, acquireWakeLock, releaseWakeLock]);
+
+  // 4. Stop TTS helper
   const cleanupAudioElement = useCallback(() => {
     const preview = previewAudioRef.current;
     if (preview) {
@@ -498,6 +815,16 @@ export default function ChapterReaderClient({
     ttsUsingAudioRef.current = false;
   }, []);
 
+  const pauseTtsOnly = useCallback(() => {
+    if (ttsUsingAudioRef.current && ttsAudioRef.current) {
+      ttsAudioRef.current.pause();
+    } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      window.speechSynthesis.pause();
+    }
+    setTtsPaused(true);
+    releaseWakeLock();
+  }, [releaseWakeLock]);
+
   const stopTts = useCallback(() => {
     ttsRunIdRef.current += 1;
     cleanupAudioElement();
@@ -509,7 +836,38 @@ export default function ChapterReaderClient({
     setTtsActiveIdx(-1);
     setTtsActiveLang(null);
     setTtsErrorMsg(null);
-  }, [cleanupAudioElement]);
+    setSleepOption('off');
+    setSleepRemainingMin(0);
+    sleepDeadlineRef.current = 0;
+    releaseWakeLock();
+  }, [cleanupAudioElement, releaseWakeLock]);
+
+  // Sleep Timer countdown (low-power 15s tick)
+  useEffect(() => {
+    if (typeof sleepOption !== 'number') {
+      sleepDeadlineRef.current = 0;
+      setSleepRemainingMin(0);
+      return;
+    }
+    sleepDeadlineRef.current = Date.now() + sleepOption * 60_000;
+    setSleepRemainingMin(sleepOption);
+
+    const tick = window.setInterval(() => {
+      const remMs = sleepDeadlineRef.current - Date.now();
+      if (remMs <= 0) {
+        window.clearInterval(tick);
+        sleepDeadlineRef.current = 0;
+        setSleepOption('off');
+        setSleepRemainingMin(0);
+        pauseTtsOnly();
+        setTtsErrorMsg('⏰ Hết giờ hẹn — đã tạm dừng phát.');
+      } else {
+        setSleepRemainingMin(Math.ceil(remMs / 60_000));
+      }
+    }, 15_000);
+
+    return () => window.clearInterval(tick);
+  }, [sleepOption, pauseTtsOnly]);
 
   // Cleanup TTS on chapter change or unmount
   useEffect(() => {
@@ -519,10 +877,11 @@ export default function ChapterReaderClient({
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
+      releaseWakeLock();
     };
-  }, [chapter.id, cleanupAudioElement]);
+  }, [chapter.id, cleanupAudioElement, releaseWakeLock]);
 
-  // 5. Core Multi-Voice TTS speech queue engine (AI Neural / Google Server MP3 + optional Native OS Voice)
+  // 5. Core Multi-Voice TTS speech queue engine
   const speakFromParagraph = useCallback(
     (startIdx: number, startPhaseOverride?: 'zh' | 'vi') => {
       if (typeof window === 'undefined') return;
@@ -538,8 +897,12 @@ export default function ChapterReaderClient({
       setTtsPlaying(true);
       setTtsPaused(false);
 
-      const getVoiceSetting = (lang: 'zh' | 'vi') =>
-        lang === 'zh' ? settingsRef.current.zhVoice : settingsRef.current.viVoice;
+      const getVoiceSetting = (lang: 'zh' | 'vi') => {
+        if (offlineReaderMode || settingsRef.current.offlineOnly || !navigator.onLine) {
+          return 'native:auto';
+        }
+        return lang === 'zh' ? settingsRef.current.zhVoice : settingsRef.current.viVoice;
+      };
 
       const buildTtsUrl = (lang: 'zh' | 'vi', text: string) => {
         const voiceParam = resolveServerVoiceParam(lang, getVoiceSetting(lang));
@@ -586,8 +949,8 @@ export default function ChapterReaderClient({
         return { lang: 'vi', text: viText, nextParaIdx: paraIdx + 1, nextPhase: 'zh' };
       };
 
-      // Silently warm up HTTP cache for the upcoming utterance so transitions have ~0ms gap
       const prefetchNextAudio = (nIdx: number, nPhase: 'zh' | 'vi') => {
+        if (offlineReaderMode || settingsRef.current.offlineOnly || !navigator.onLine) return;
         const nextInfo = resolveStep(nIdx, nPhase);
         if (!nextInfo || !nextInfo.text) return;
         const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
@@ -642,10 +1005,9 @@ export default function ChapterReaderClient({
           ttsUsingAudioRef.current = false;
           ttsErrorCountRef.current += 1;
           if (ttsErrorCountRef.current >= 3) {
-            // Circuit breaker: NEVER spiral into runaway paragraph/chapter skipping!
             setTtsPlaying(false);
             setTtsPaused(false);
-            setTtsErrorMsg('Không thể tải âm thanh TTS — vui lòng kiểm tra kết nối.');
+            setTtsErrorMsg('Không thể tải âm thanh AI — hãy chuyển sang Giọng thiết bị (Offline).');
             return;
           }
           setTimeout(() => {
@@ -664,7 +1026,7 @@ export default function ChapterReaderClient({
             if (errName === 'NotAllowedError') {
               setTtsPlaying(false);
               setTtsPaused(false);
-              setTtsErrorMsg(' Bấm nút "Phát" để cho phép trình duyệt phát âm thanh.');
+              setTtsErrorMsg('Bấm nút "Phát" để cho phép trình duyệt phát âm thanh.');
               return;
             }
             audio?.onerror?.(new Event('error'));
@@ -680,13 +1042,18 @@ export default function ChapterReaderClient({
           setTtsPaused(false);
           setTtsActiveIdx(-1);
           setTtsActiveLang(null);
+          if (sleepOptionRef.current === 'chapter') {
+            setSleepOption('off');
+            setTtsErrorMsg('⏰ Hết chương — đã tự động dừng theo hẹn giờ.');
+            return;
+          }
           if (settingsRef.current.autoNextChapter && nextChapter) {
             try {
               sessionStorage.setItem(TTS_CONTINUE_KEY, '1');
             } catch {
               // ignore
             }
-            router.push(`/truyen/${novelSlug}/${nextChapter.id}`);
+            void navigateToChapter(nextChapter.id);
           }
           return;
         }
@@ -703,10 +1070,30 @@ export default function ChapterReaderClient({
 
         setTtsActiveIdx(paraIdx);
         setTtsActiveLang(langToSpeak);
+        currentParaRef.current = paraIdx;
 
-        const el = paraRefs.current[paraIdx];
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        // Periodically save TTS paragraph progress every 5 paragraphs (battery/flash friendly)
+        if (paraIdx % 5 === 0) {
+          saveNovelProgress({
+            slug: novelSlug,
+            novelTitle,
+            originalTitle: novelOriginal,
+            chapterId: chapter.id,
+            chapterTitle: chapter.title_vi,
+            scrollPct: Math.round(((paraIdx + 1) / Math.max(1, chapter.paragraphs.length)) * 100),
+            paragraphIndex: paraIdx,
+            pageIndex: currentPageRef.current,
+          });
+        }
+
+        if (settingsRef.current.engine !== 'page') {
+          const el = paraRefs.current[paraIdx];
+          if (el) {
+            el.scrollIntoView({
+              behavior: settingsRef.current.liteMode ? 'auto' : 'smooth',
+              block: 'center',
+            });
+          }
         }
 
         const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
@@ -719,8 +1106,27 @@ export default function ChapterReaderClient({
             )
           : null;
 
-        // Use Server AI Neural / Google MP3 unless the user explicitly selected an available device voice ("native:...")
         if (!synth || !chosenNativeVoice) {
+          if (offlineReaderMode || settingsRef.current.offlineOnly || !navigator.onLine) {
+            // Try fallback browser utterance even without matched voice list on older Android WebView
+            if (synth) {
+              const utter = new SpeechSynthesisUtterance(textToSpeak);
+              utter.lang = langToSpeak === 'zh' ? 'zh-CN' : 'vi-VN';
+              utter.rate =
+                langToSpeak === 'zh' ? settingsRef.current.zhRate : settingsRef.current.viRate;
+              utter.onend = () => {
+                if (ttsRunIdRef.current === runId) speakStep(nextParaIdx, nextPhase);
+              };
+              utter.onerror = () => {
+                if (ttsRunIdRef.current === runId) {
+                  setTtsPlaying(false);
+                  setTtsErrorMsg('Thiết bị chưa cài gói giọng đọc Offline cho ngôn ngữ này.');
+                }
+              };
+              synth.speak(utter);
+              return;
+            }
+          }
           playViaServerAudio(langToSpeak, textToSpeak, nextParaIdx, nextPhase);
           return;
         }
@@ -743,8 +1149,11 @@ export default function ChapterReaderClient({
         utter.onerror = (ev) => {
           if (ttsRunIdRef.current !== runId) return;
           if (ev.error === 'interrupted' || ev.error === 'canceled') return;
-          // Native voice failed mid-flight -> seamlessly fall back to Server Audio for THIS sentence!
-          playViaServerAudio(langToSpeak, textToSpeak, nextParaIdx, nextPhase);
+          if (!offlineReaderMode && !settingsRef.current.offlineOnly && navigator.onLine) {
+            playViaServerAudio(langToSpeak, textToSpeak, nextParaIdx, nextPhase);
+          } else {
+            speakStep(nextParaIdx, nextPhase);
+          }
         };
 
         synth.speak(utter);
@@ -759,7 +1168,19 @@ export default function ChapterReaderClient({
           : startPhaseOverride || 'zh';
       speakStep(Math.max(0, startIdx), initialPhase);
     },
-    [chapter.paragraphs, cleanupAudioElement, nextChapter, novelSlug, router, voices]
+    [
+      chapter.id,
+      chapter.paragraphs,
+      chapter.title_vi,
+      cleanupAudioElement,
+      navigateToChapter,
+      nextChapter,
+      novelOriginal,
+      novelSlug,
+      novelTitle,
+      offlineReaderMode,
+      voices,
+    ]
   );
 
   // Switch voice and immediately apply to active speech if currently reading that language
@@ -775,7 +1196,6 @@ export default function ChapterReaderClient({
     [updateSettings, ttsPlaying, ttsPaused, ttsActiveLang, ttsActiveIdx, speakFromParagraph]
   );
 
-  // Short voice sample audition inside Aa Settings Drawer
   const previewVoice = useCallback(
     (lang: 'zh' | 'vi') => {
       if (typeof window === 'undefined') return;
@@ -823,7 +1243,7 @@ export default function ChapterReaderClient({
     [ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph, voices]
   );
 
-  // Auto-continue TTS if user came from auto-advance on previous chapter
+  // Auto-continue TTS on chapter transition
   useEffect(() => {
     if (!hydrated) return;
     try {
@@ -839,12 +1259,7 @@ export default function ChapterReaderClient({
 
   const toggleTtsPlayPause = useCallback(() => {
     if (ttsPlaying && !ttsPaused) {
-      if (ttsUsingAudioRef.current && ttsAudioRef.current) {
-        ttsAudioRef.current.pause();
-      } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.pause();
-      }
-      setTtsPaused(true);
+      pauseTtsOnly();
     } else if (ttsPlaying && ttsPaused) {
       if (ttsUsingAudioRef.current && ttsAudioRef.current) {
         void ttsAudioRef.current.play().catch(() => {});
@@ -853,20 +1268,82 @@ export default function ChapterReaderClient({
       }
       setTtsPaused(false);
     } else {
-      speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : 0);
+      speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : currentParaRef.current);
     }
-  }, [ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph]);
+  }, [ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph, pauseTtsOnly]);
 
-  // 6. Keyboard shortcuts (ArrowLeft / ArrowRight / 1 / 2 / 3 / Escape)
+  // Bluetooth TWS / Lock-Screen MediaSession API (matching Android MediaSession!)
+  useEffect(() => {
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) return;
+    const ms = navigator.mediaSession;
+    if (!ttsPlaying && !showTtsDock) {
+      ms.playbackState = 'none';
+      return;
+    }
+
+    try {
+      if (typeof MediaMetadata !== 'undefined') {
+        ms.metadata = new MediaMetadata({
+          title: chapter.title_vi,
+          artist: novelTitle,
+          album: 'Truyện Song Ngữ',
+          artwork: novelCover
+            ? [{ src: novelCover, sizes: '256x256', type: 'image/jpeg' }]
+            : [{ src: '/icon.svg', sizes: '192x192', type: 'image/svg+xml' }],
+        });
+      }
+      ms.playbackState = ttsPlaying && !ttsPaused ? 'playing' : 'paused';
+      ms.setActionHandler('play', () => toggleTtsPlayPause());
+      ms.setActionHandler('pause', () => pauseTtsOnly());
+      ms.setActionHandler('previoustrack', () =>
+        speakFromParagraph(Math.max(0, (ttsActiveIdx < 0 ? 0 : ttsActiveIdx) - 1))
+      );
+      ms.setActionHandler('nexttrack', () =>
+        speakFromParagraph(
+          Math.min(chapter.paragraphs.length - 1, (ttsActiveIdx < 0 ? 0 : ttsActiveIdx) + 1)
+        )
+      );
+      ms.setActionHandler('stop', () => stopTts());
+    } catch {
+      // ignore unsupported action handlers on older browsers
+    }
+
+    return () => {
+      try {
+        ms.setActionHandler('play', null);
+        ms.setActionHandler('pause', null);
+        ms.setActionHandler('previoustrack', null);
+        ms.setActionHandler('nexttrack', null);
+        ms.setActionHandler('stop', null);
+      } catch {
+        // ignore
+      }
+    };
+  }, [
+    ttsPlaying,
+    ttsPaused,
+    showTtsDock,
+    ttsActiveIdx,
+    chapter.title_vi,
+    chapter.paragraphs.length,
+    novelTitle,
+    novelCover,
+    toggleTtsPlayPause,
+    pauseTtsOnly,
+    speakFromParagraph,
+    stopTts,
+  ]);
+
+  // 6. Keyboard shortcuts (Scroll Mode chapter arrows + 1/2/3/Escape)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
 
-      if (e.key === 'ArrowLeft' && prevChapter) {
-        router.push(`/truyen/${novelSlug}/${prevChapter.id}`);
-      } else if (e.key === 'ArrowRight' && nextChapter) {
-        router.push(`/truyen/${novelSlug}/${nextChapter.id}`);
+      if (!isPageMode && e.key === 'ArrowLeft' && prevChapter) {
+        void navigateToChapter(prevChapter.id);
+      } else if (!isPageMode && e.key === 'ArrowRight' && nextChapter) {
+        void navigateToChapter(nextChapter.id);
       } else if (e.key === '1') {
         updateSettings({ mode: 'vi' });
       } else if (e.key === '2') {
@@ -874,6 +1351,7 @@ export default function ChapterReaderClient({
       } else if (e.key === '3') {
         updateSettings({ mode: 'bilingual' });
       } else if (e.key === 'Escape') {
+        setBlackoutMode(false);
         setDictResult(null);
         setSelectedSpan(null);
         setShowSettingsDrawer(false);
@@ -881,41 +1359,70 @@ export default function ChapterReaderClient({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [novelSlug, prevChapter, nextChapter, router, updateSettings]);
+  }, [isPageMode, prevChapter, nextChapter, navigateToChapter, updateSettings]);
 
-  // 7. Dictionary lookup handler for Study mode
+  // 7. Dictionary lookup handler (Memory LRU -> IndexedDB Offline Cache -> /api/dict!)
   const handleCharClick = useCallback(async (paraIdx: number, cnText: string, charIndex: number) => {
     const chars = Array.from(cnText);
     const ch = chars[charIndex];
     if (!ch || !CJK_RE.test(ch)) return;
 
-    // Extract small local window around clicked character (16 chars max) to keep query tiny & cacheable
     const winStart = Math.max(0, charIndex - 5);
     const winEnd = Math.min(chars.length, charIndex + 8);
     const snippet = chars.slice(winStart, winEnd).join('');
     const relIdx = charIndex - winStart;
     const cacheKey = `${snippet}@${relIdx}`;
 
-    const cached = clientDictCache.get(cacheKey);
-    if (cached) {
+    const memCached = clientDictCache.get(cacheKey);
+    if (memCached) {
       setSelectedSpan({
         paraIdx,
-        start: winStart + cached.matchStart,
-        length: cached.matchLength,
+        start: winStart + memCached.matchStart,
+        length: memCached.matchLength,
       });
-      setDictResult(cached);
+      setDictResult({ ...memCached, fromCache: true });
       return;
     }
 
     setDictLoading(true);
     setSelectedSpan({ paraIdx, start: charIndex, length: 1 });
+
+    // Check IndexedDB offline dictionary cache first (instant & works 100% offline!)
+    const idbCached = await getDictFromVault<DictLookupResponse>(cacheKey);
+    if (idbCached) {
+      setBoundedMap(clientDictCache, cacheKey, idbCached, MAX_DICT_MEM_CACHE);
+      setSelectedSpan({
+        paraIdx,
+        start: winStart + idbCached.matchStart,
+        length: idbCached.matchLength,
+      });
+      setDictResult({ ...idbCached, fromCache: true });
+      setDictLoading(false);
+      return;
+    }
+
+    if (offlineReaderMode || settingsRef.current.offlineOnly || !navigator.onLine) {
+      setDictResult({
+        success: false,
+        query: ch,
+        matchedWord: ch,
+        matchStart: relIdx,
+        matchLength: 1,
+        entry: null,
+        chars: [],
+      });
+      setDictLoading(false);
+      return;
+    }
+
     try {
       const res = await fetch(
         `/api/dict?text=${encodeURIComponent(snippet)}&index=${relIdx}`
       );
       if (res.ok) {
         const data = (await res.json()) as DictLookupResponse;
-        clientDictCache.set(cacheKey, data);
+        setBoundedMap(clientDictCache, cacheKey, data, MAX_DICT_MEM_CACHE);
+        void saveDictToVault(cacheKey, data);
         setSelectedSpan({
           paraIdx,
           start: winStart + data.matchStart,
@@ -928,7 +1435,7 @@ export default function ChapterReaderClient({
     } finally {
       setDictLoading(false);
     }
-  }, []);
+  }, [offlineReaderMode]);
 
   const speakWordZh = useCallback(
     (word: string) => {
@@ -941,19 +1448,26 @@ export default function ChapterReaderClient({
 
       const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
       const curVoices = synth ? synth.getVoices() : [];
+      const useOffline = offlineReaderMode || settingsRef.current.offlineOnly || !navigator.onLine;
       const v = synth
-        ? resolveSelectedNativeVoice(curVoices.length ? curVoices : voices, 'zh', zhVoice)
+        ? resolveSelectedNativeVoice(
+            curVoices.length ? curVoices : voices,
+            'zh',
+            useOffline ? 'native:auto' : zhVoice
+          )
         : null;
-      if (synth && v) {
+      if (synth && (v || useOffline)) {
         synth.cancel();
         const utter = new SpeechSynthesisUtterance(word);
-        utter.lang = v.lang || 'zh-CN';
-        utter.voice = v;
+        utter.lang = v?.lang || 'zh-CN';
+        if (v) utter.voice = v;
         utter.rate = Math.min(1.0, settingsRef.current.zhRate);
         utter.onerror = () => {
-          const a = new Audio(fallbackUrl);
-          a.playbackRate = Math.min(1.0, settingsRef.current.zhRate);
-          void a.play().catch(() => {});
+          if (!useOffline) {
+            const a = new Audio(fallbackUrl);
+            a.playbackRate = Math.min(1.0, settingsRef.current.zhRate);
+            void a.play().catch(() => {});
+          }
         };
         synth.speak(utter);
       } else {
@@ -962,46 +1476,103 @@ export default function ChapterReaderClient({
         void a.play().catch(() => {});
       }
     },
-    [voices]
+    [voices, offlineReaderMode]
   );
 
-  const toggleRevealVi = (idx: number) => {
+  const toggleRevealVi = useCallback((idx: number) => {
     setRevealedVi((prev) => ({ ...prev, [idx]: !prev[idx] }));
-  };
+  }, []);
+
+  const registerParaRef = useCallback((idx: number, el: HTMLDivElement | null) => {
+    paraRefs.current[idx] = el;
+  }, []);
+
+  const handleTogglePageChrome = useCallback(() => {
+    if (dictResult || dictLoading) {
+      setDictResult(null);
+      setSelectedSpan(null);
+      return;
+    }
+    setPageChromeVisible((v) => !v);
+  }, [dictResult, dictLoading]);
 
   const effectiveMode: ReadingMode = !hasChinese && settings.mode !== 'vi' ? 'vi' : settings.mode;
+  const isUsingDeviceVoice =
+    settings.viVoice.startsWith('native:') && settings.zhVoice.startsWith('native:');
+
+  const sleepBadgeText =
+    sleepOption === 'chapter'
+      ? '⏰ Hết ch.'
+      : typeof sleepOption === 'number' && sleepRemainingMin > 0
+      ? `⏰ ${sleepRemainingMin}p`
+      : '';
 
   return (
-    <div className={`reader-page ${showTtsDock ? 'has-tts-dock' : ''}`}>
-      {/* Top thin progress indicator (updated directly via DOM ref for 0 scroll re-renders) */}
+    <div
+      className={`reader-page ${showTtsDock ? 'has-tts-dock' : ''} ${
+        isPageMode ? 'is-page-mode' : ''
+      }`}
+    >
+      {/* Night Dimmer Eye-Comfort Overlay (0 GPU cost, pointer-events: none) */}
+      {settings.dimmerLevel > 0 && !blackoutMode && (
+        <div
+          className="night-dimmer-overlay"
+          aria-hidden="true"
+          style={{ opacity: settings.dimmerLevel / 100 }}
+        />
+      )}
+
+      {/* Top thin progress indicator */}
       <div className="read-progress-track" aria-hidden="true">
         <div ref={progressFillRef} className="read-progress-fill" style={{ width: '0%' }} />
       </div>
 
-      {/* Compact Sticky Unified Reader Bar (Left: Novel • Center: Chapter Nav • Right: Mode + TTS + Aa) */}
+      {/* Compact Sticky Unified Reader Bar */}
       <div className="reader-bar" translate="no">
         <div className="shell reader-bar-inner">
           <div className="reader-bar-left">
-            <Link
-              href={`/truyen/${novelSlug}`}
-              className="bar-novel-crumb"
-              title={`Về trang truyện ${novelTitle}`}
-            >
-              ← {novelTitle}
-            </Link>
+            {offlineReaderMode && onExitOfflineReader ? (
+              <button
+                type="button"
+                className="bar-novel-crumb bar-novel-crumb-btn"
+                onClick={onExitOfflineReader}
+              >
+                ← Kho Offline • {novelTitle}
+              </button>
+            ) : (
+              <Link
+                href={`/truyen/${novelSlug}`}
+                className="bar-novel-crumb"
+                title={`Về trang truyện ${novelTitle}`}
+              >
+                ← {novelTitle}
+              </Link>
+            )}
           </div>
 
           <div className="reader-bar-center">
             {prevChapter ? (
-              <Link
-                href={`/truyen/${novelSlug}/${prevChapter.id}`}
-                prefetch={true}
-                className="bar-step-btn"
-                title={`Chương trước: ${prevChapter.title_vi}`}
-                aria-label="Chương trước"
-              >
-                ←
-              </Link>
+              offlineReaderMode || settings.offlineOnly ? (
+                <button
+                  type="button"
+                  className="bar-step-btn"
+                  onClick={() => void navigateToChapter(prevChapter.id)}
+                  title={`Chương trước: ${prevChapter.title_vi}`}
+                  aria-label="Chương trước"
+                >
+                  ←
+                </button>
+              ) : (
+                <Link
+                  href={`/truyen/${novelSlug}/${prevChapter.id}`}
+                  prefetch={true}
+                  className="bar-step-btn"
+                  title={`Chương trước: ${prevChapter.title_vi}`}
+                  aria-label="Chương trước"
+                >
+                  ←
+                </Link>
+              )
             ) : (
               <span className="bar-step-btn disabled" aria-disabled="true">
                 ←
@@ -1042,17 +1613,20 @@ export default function ChapterReaderClient({
                         Đang tải mục lục...
                       </div>
                     ) : (
-                      tocItems
-                        .filter((ch) => {
-                          const q = chapFilter.trim().toLowerCase();
-                          if (!q) return true;
-                          return (
-                            String(ch.id).includes(q) ||
-                            ch.title_vi.toLowerCase().includes(q)
-                          );
-                        })
-                        .map((ch) => {
+                      <>
+                        {tocWindow.hasMoreBefore && (
+                          <button
+                            type="button"
+                            className="chap-picker-item"
+                            style={{ justifyContent: 'center', fontWeight: 600 }}
+                            onClick={() => setChapWindowBefore((n) => n + 100)}
+                          >
+                            ↑ Tải thêm chương trước
+                          </button>
+                        )}
+                        {tocWindow.items.map((ch) => {
                           const isActive = ch.id === chapter.id;
+                          const isOff = cachedChapIds.has(ch.id);
                           const shortTitle = ch.title_vi.replace(/^Chương\s*\d+\s*[:：-]?\s*/i, '');
                           return (
                             <button
@@ -1066,16 +1640,38 @@ export default function ChapterReaderClient({
                                 setChapMenuOpen(false);
                                 setChapFilter('');
                                 if (!isActive) {
-                                  router.push(`/truyen/${novelSlug}/${ch.id}`);
+                                  void navigateToChapter(ch.id);
                                 }
                               }}
                             >
                               <span className="chap-num-badge">Ch.{ch.id}</span>
-                              <span className="chap-item-title">{shortTitle || `Chương ${ch.id}`}</span>
-                              {isActive && <span className="chap-active-check" aria-hidden="true">✓</span>}
+                              <span className="chap-item-title">
+                                {shortTitle || `Chương ${ch.id}`}
+                              </span>
+                              {isActive ? (
+                                <span className="chap-active-check" aria-hidden="true">✓</span>
+                              ) : isOff ? (
+                                <span className="tag-offline" title="Đã lưu Offline">Off</span>
+                              ) : null}
                             </button>
                           );
-                        })
+                        })}
+                        {tocWindow.hasMoreAfter && !tocWindow.isFiltered && (
+                          <button
+                            type="button"
+                            className="chap-picker-item"
+                            style={{ justifyContent: 'center', fontWeight: 600 }}
+                            onClick={() => setChapWindowAfter((n) => n + 100)}
+                          >
+                            ↓ Tải thêm chương sau
+                          </button>
+                        )}
+                        {tocWindow.isFiltered && tocWindow.hasMoreAfter && (
+                          <div className="muted-tag" style={{ padding: '8px 12px', textAlign: 'center' }}>
+                            Hiển thị 120 / {tocWindow.totalMatched} kết quả — nhập cụ thể hơn để thu hẹp.
+                          </div>
+                        )}
+                      </>
                     )}
                   </div>
                 </div>
@@ -1083,15 +1679,27 @@ export default function ChapterReaderClient({
             </div>
 
             {nextChapter ? (
-              <Link
-                href={`/truyen/${novelSlug}/${nextChapter.id}`}
-                prefetch={true}
-                className="bar-step-btn bar-step-primary"
-                title={`Chương sau: ${nextChapter.title_vi}`}
-                aria-label="Chương sau"
-              >
-                →
-              </Link>
+              offlineReaderMode || settings.offlineOnly ? (
+                <button
+                  type="button"
+                  className="bar-step-btn bar-step-primary"
+                  onClick={() => void navigateToChapter(nextChapter.id)}
+                  title={`Chương sau: ${nextChapter.title_vi}`}
+                  aria-label="Chương sau"
+                >
+                  →
+                </button>
+              ) : (
+                <Link
+                  href={`/truyen/${novelSlug}/${nextChapter.id}`}
+                  prefetch={true}
+                  className="bar-step-btn bar-step-primary"
+                  title={`Chương sau: ${nextChapter.title_vi}`}
+                  aria-label="Chương sau"
+                >
+                  →
+                </Link>
+              )
             ) : (
               <span className="bar-step-btn disabled" aria-disabled="true">
                 →
@@ -1099,7 +1707,6 @@ export default function ChapterReaderClient({
             )}
           </div>
 
-          {/* Right: 3 Instant Reading Modes (Full Việt • Full Trung • Song Ngữ) + TTS + Aa */}
           <div className="reader-bar-right">
             <select
               aria-label="Chế độ đọc"
@@ -1125,7 +1732,7 @@ export default function ChapterReaderClient({
                 } else {
                   setShowTtsDock(true);
                   if (!ttsPlaying && ttsSupported) {
-                    speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : 0);
+                    speakFromParagraph(ttsActiveIdx >= 0 ? ttsActiveIdx : currentParaRef.current);
                   }
                 }
               }}
@@ -1137,17 +1744,41 @@ export default function ChapterReaderClient({
               type="button"
               className={`bar-icon-btn ${showSettingsDrawer ? 'active' : ''}`}
               onClick={() => setShowSettingsDrawer((v) => !v)}
-              title="Cài đặt chữ & giao diện"
+              title="Cài đặt chữ, Lật trang & Tiết kiệm pin"
             >
               Aa
             </button>
           </div>
         </div>
 
-        {/* Collapsible Typography & Display Settings Panel */}
+        {/* Collapsible Typography, Engine & Weak-Device Power Settings Panel */}
         {showSettingsDrawer && (
           <div className="settings-panel">
             <div className="shell settings-panel-inner">
+              <div className="setting-group">
+                <span className="setting-label">Động cơ</span>
+                <div className="setting-pills">
+                  {(
+                    [
+                      ['scroll', 'Cuộn dọc'],
+                      ['page', 'Lật trang (E-Reader)'],
+                    ] as [ReaderEngine, string][]
+                  ).map(([id, label]) => (
+                    <button
+                      key={id}
+                      type="button"
+                      className={`pill-btn ${settings.engine === id ? 'active' : ''}`}
+                      onClick={() => {
+                        setPageChromeVisible(true);
+                        updateSettings({ engine: id });
+                      }}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
               <div className="setting-group">
                 <span className="setting-label">Màu nền</span>
                 <div className="setting-pills">
@@ -1188,7 +1819,7 @@ export default function ChapterReaderClient({
                     className="pill-btn"
                     onClick={() => updateSettings({ fontSize: 19 })}
                   >
-                    Mặc định
+                    19px
                   </button>
                   <button
                     type="button"
@@ -1198,6 +1829,41 @@ export default function ChapterReaderClient({
                     }
                   >
                     A+
+                  </button>
+                </div>
+              </div>
+
+              <div className="setting-group">
+                <span className="setting-label">Giãn dòng ({settings.lineHeight.toFixed(1)})</span>
+                <div className="setting-pills">
+                  <button
+                    type="button"
+                    className="pill-btn"
+                    onClick={() =>
+                      updateSettings({
+                        lineHeight: Math.max(1.4, Math.round((settings.lineHeight - 0.1) * 10) / 10),
+                      })
+                    }
+                  >
+                    −
+                  </button>
+                  <button
+                    type="button"
+                    className="pill-btn"
+                    onClick={() => updateSettings({ lineHeight: 1.9 })}
+                  >
+                    Chuẩn
+                  </button>
+                  <button
+                    type="button"
+                    className="pill-btn"
+                    onClick={() =>
+                      updateSettings({
+                        lineHeight: Math.min(2.2, Math.round((settings.lineHeight + 0.1) * 10) / 10),
+                      })
+                    }
+                  >
+                    +
                   </button>
                 </div>
               </div>
@@ -1224,6 +1890,33 @@ export default function ChapterReaderClient({
               </div>
 
               <div className="setting-group">
+                <span className="setting-label">
+                  Dịu mắt đêm ({settings.dimmerLevel}%)
+                </span>
+                <div className="setting-pills" style={{ alignItems: 'center' }}>
+                  <input
+                    type="range"
+                    min="0"
+                    max="65"
+                    step="5"
+                    aria-label="Mức giảm sáng màn hình ban đêm"
+                    className="dimmer-range"
+                    value={settings.dimmerLevel}
+                    onChange={(e) => updateSettings({ dimmerLevel: parseInt(e.target.value, 10) })}
+                  />
+                  {settings.dimmerLevel > 0 && (
+                    <button
+                      type="button"
+                      className="pill-btn"
+                      onClick={() => updateSettings({ dimmerLevel: 0 })}
+                    >
+                      Tắt
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              <div className="setting-group">
                 <span className="setting-label">Giọng Việt</span>
                 <div className="setting-pills">
                   <select
@@ -1239,18 +1932,17 @@ export default function ChapterReaderClient({
                         </option>
                       ))}
                     </optgroup>
-                    {nativeViVoices.length > 0 && (
-                      <optgroup label="Giọng trên thiết bị">
-                        {nativeViVoices.map((v) => {
-                          const id = `native:${v.voiceURI || v.name}`;
-                          return (
-                            <option key={id} value={id}>
-                              {v.name}
-                            </option>
-                          );
-                        })}
-                      </optgroup>
-                    )}
+                    <optgroup label="Offline thiết bị (0 MB data)">
+                      <option value="native:auto">Tự động trên máy (Offline)</option>
+                      {nativeViVoices.map((v) => {
+                        const id = `native:${v.voiceURI || v.name}`;
+                        return (
+                          <option key={id} value={id}>
+                            {v.name}
+                          </option>
+                        );
+                      })}
+                    </optgroup>
                   </select>
                   <button
                     type="button"
@@ -1280,18 +1972,17 @@ export default function ChapterReaderClient({
                           </option>
                         ))}
                       </optgroup>
-                      {nativeZhVoices.length > 0 && (
-                        <optgroup label="Giọng trên thiết bị">
-                          {nativeZhVoices.map((v) => {
-                            const id = `native:${v.voiceURI || v.name}`;
-                            return (
-                              <option key={id} value={id}>
-                                {v.name}
-                              </option>
-                            );
-                          })}
-                        </optgroup>
-                      )}
+                      <optgroup label="Offline thiết bị (0 MB data)">
+                        <option value="native:auto">Tự động trên máy (Offline)</option>
+                        {nativeZhVoices.map((v) => {
+                          const id = `native:${v.voiceURI || v.name}`;
+                          return (
+                            <option key={id} value={id}>
+                              {v.name}
+                            </option>
+                          );
+                        })}
+                      </optgroup>
                     </select>
                     <button
                       type="button"
@@ -1305,9 +1996,35 @@ export default function ChapterReaderClient({
                 </div>
               )}
 
-              {hasChinese && effectiveMode === 'bilingual' && (
-                <div className="setting-group">
-                  <span className="setting-label">Luyện đọc</span>
+              <div className="setting-group setting-group-full">
+                <label className="toggle-check">
+                  <input
+                    type="checkbox"
+                    checked={settings.liteMode}
+                    onChange={(e) => updateSettings({ liteMode: e.target.checked })}
+                  />
+                  <span>Máy yếu / Tiết kiệm pin (Lite)</span>
+                </label>
+
+                <label className="toggle-check">
+                  <input
+                    type="checkbox"
+                    checked={settings.trueBlackOled}
+                    onChange={(e) => updateSettings({ trueBlackOled: e.target.checked })}
+                  />
+                  <span>OLED Đen #000000</span>
+                </label>
+
+                <label className="toggle-check">
+                  <input
+                    type="checkbox"
+                    checked={settings.autoPrefetchNext}
+                    onChange={(e) => updateSettings({ autoPrefetchNext: e.target.checked })}
+                  />
+                  <span>Tự lưu ngầm chương sau</span>
+                </label>
+
+                {hasChinese && effectiveMode === 'bilingual' && (
                   <label className="toggle-check">
                     <input
                       type="checkbox"
@@ -1317,221 +2034,235 @@ export default function ChapterReaderClient({
                         updateSettings({ hideViInBilingual: e.target.checked });
                       }}
                     />
-                    <span>Ẩn dòng tiếng Việt (bấm từng đoạn để xem nghĩa)</span>
+                    <span>Ẩn nghĩa tiếng Việt</span>
                   </label>
-                </div>
-              )}
+                )}
+
+                <button
+                  type="button"
+                  className="pill-btn"
+                  onClick={() => {
+                    setShowSettingsDrawer(false);
+                    setBlackoutMode(true);
+                  }}
+                >
+                  🌑 Màn hình đen nghe tiết kiệm pin
+                </button>
+              </div>
             </div>
           </div>
         )}
       </div>
 
-      {/* Main Article Container */}
-      <main className="reader-shell">
-        <article className="chapter-article">
-          <header className="chapter-head">
-            {effectiveMode === 'cn' && hasChinese ? (
-              <h1 className="chapter-title-vi chapter-title-cn-only" translate="no">
-                {chapter.title_cn || chapter.title_vi}
-              </h1>
-            ) : (
-              <>
-                <h1 className="chapter-title-vi">{chapter.title_vi}</h1>
-                {chapter.title_cn && effectiveMode === 'bilingual' && (
-                  <div className="chapter-title-cn" translate="no">
-                    {chapter.title_cn}
-                  </div>
-                )}
-              </>
-            )}
-
-            {effectiveMode === 'bilingual' && hasChinese && settings.hideViInBilingual && (
-              <div className="study-hint">
-                🙈 Đang ẩn bản dịch tiếng Việt để luyện đọc — bấm vào từng đoạn để xem nhanh nghĩa.
-              </div>
-            )}
-          </header>
-
-          {/* Chapter Body */}
-          {lockedAccess && !lockedAccess.allowed ? (
-            <div
-              className="chapter-locked-box"
-              style={{
-                padding: '28px 22px',
-                margin: '16px 0 28px',
-                borderRadius: '14px',
-                border: '1px solid rgba(180, 83, 9, 0.3)',
-                background: 'rgba(180, 83, 9, 0.06)',
-                textAlign: 'center',
-              }}
+      {offlineBanner && (
+        <div className="shell" style={{ marginTop: '10px' }}>
+          <div className="sync-msg err" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px' }}>
+            <span>{offlineBanner}</span>
+            <button
+              type="button"
+              className="pill-btn"
+              onClick={() => setOfflineBanner(null)}
             >
-              <div style={{ fontSize: '14px', fontWeight: 700, color: '#b45309', marginBottom: '8px' }}>
-                Cảnh giới hiện tại: {lockedRealmTitle || 'Nhất chuyển'} ({lockedAccess.unlockPercent}% truyện dài)
-              </div>
-              <h2 style={{ fontSize: '20px', margin: '0 0 10px' }}>
-                Chương này vượt quá giới hạn mở khóa ({lockedAccess.maxAllowedChapter}/{totalChapters} chương)
-              </h2>
-              <p style={{ opacity: 0.85, margin: '0 0 20px', fontSize: '15px' }}>
-                Để tiếp tục đọc các chương tiếp theo của bộ truyện này, đạo hữu có thể chọn 1 trong 2 cách:
-              </p>
+              Đóng
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Dual Reading Engine: Page-Turn E-Reader OR Classic Virtualized Scroll */}
+      {isPageMode ? (
+        <PageTurnReader
+          novelTitle={novelTitle}
+          chapterId={chapter.id}
+          titleVi={chapter.title_vi}
+          titleCn={chapter.title_cn}
+          paragraphs={chapter.paragraphs}
+          hasChinese={hasChinese}
+          effectiveMode={effectiveMode}
+          fontFamily={settings.fontFamily}
+          fontSize={settings.fontSize}
+          lineHeight={settings.lineHeight}
+          hideViInBilingual={settings.hideViInBilingual}
+          revealedVi={revealedVi}
+          selectedSpan={selectedSpan}
+          ttsActiveIdx={ttsActiveIdx}
+          ttsActiveLang={ttsActiveLang}
+          chromeVisible={pageChromeVisible}
+          initialParagraphIndex={initialRestorePos.paraIdx}
+          initialPageIndex={initialRestorePos.pageIdx}
+          onTurnPrevChapter={() => {
+            if (prevChapter) void navigateToChapter(prevChapter.id);
+          }}
+          onTurnNextChapter={() => {
+            if (nextChapter) void navigateToChapter(nextChapter.id);
+          }}
+          onToggleChrome={handleTogglePageChrome}
+          onPageChange={handlePageTurnProgress}
+          onCharClick={(pIdx, cn, ci) => void handleCharClick(pIdx, cn, ci)}
+          onToggleRevealVi={toggleRevealVi}
+          onSpeakFrom={(pIdx) => speakFromParagraph(pIdx)}
+        />
+      ) : (
+        <main className="reader-shell">
+          <article className="chapter-article">
+            <header className="chapter-head">
+              {effectiveMode === 'cn' && hasChinese ? (
+                <h1 className="chapter-title-vi chapter-title-cn-only" translate="no">
+                  {chapter.title_cn || chapter.title_vi}
+                </h1>
+              ) : (
+                <>
+                  <h1 className="chapter-title-vi">{chapter.title_vi}</h1>
+                  {chapter.title_cn && effectiveMode === 'bilingual' && (
+                    <div className="chapter-title-cn" translate="no">
+                      {chapter.title_cn}
+                    </div>
+                  )}
+                </>
+              )}
+
+              {effectiveMode === 'bilingual' && hasChinese && settings.hideViInBilingual && (
+                <div className="study-hint">
+                  🙈 Đang ẩn bản dịch tiếng Việt để luyện đọc — bấm vào từng đoạn để xem nhanh nghĩa.
+                </div>
+              )}
+            </header>
+
+            {isLocked ? (
               <div
+                className="chapter-locked-box"
                 style={{
-                  display: 'flex',
-                  flexWrap: 'wrap',
-                  gap: '12px',
-                  justifyContent: 'center',
+                  padding: '28px 22px',
+                  margin: '16px 0 28px',
+                  borderRadius: '14px',
+                  border: '1px solid rgba(180, 83, 9, 0.3)',
+                  background: 'rgba(180, 83, 9, 0.06)',
+                  textAlign: 'center',
                 }}
               >
-                <Link href="/ung-ho" className="btn-primary" style={{ padding: '10px 18px', borderRadius: '10px', textDecoration: 'none' }}>
-                  {lockedAccess.choices?.paidOptionLabel || 'Nạp tiền đột phá cảnh giới ngay'}
-                </Link>
-                <Link href="/" className="btn-soft" style={{ padding: '10px 18px', borderRadius: '10px', textDecoration: 'none' }}>
-                  {lockedAccess.choices?.freeOptionLabel || 'Đọc thêm chương ở truyện khác để cày tu vi'}
-                </Link>
-              </div>
-            </div>
-          ) : (
-          <div
-            ref={chapterBodyRef}
-            className={`chapter-body font-${settings.fontFamily}`}
-            style={{
-              fontSize: `${settings.fontSize}px`,
-              lineHeight: settings.lineHeight,
-            }}
-          >
-            {chapter.paragraphs.map((p, idx) => {
-              const hasCn = Boolean(p.cn && p.cn.trim().length > 0);
-              const isSpeaking = ttsActiveIdx === idx;
-              const isViHidden =
-                effectiveMode !== 'vi' &&
-                hasCn &&
-                settings.hideViInBilingual &&
-                !revealedVi[idx];
-
-              return (
-                <div
-                  key={idx}
-                  ref={(el) => {
-                    paraRefs.current[idx] = el;
-                  }}
-                  className={`para-block mode-${effectiveMode} ${
-                    isSpeaking ? `is-speaking lang-${ttsActiveLang || 'vi'}` : ''
-                  }`}
-                >
-                  {/* Subtle per-paragraph TTS jump button */}
-                  <button
-                    type="button"
-                    className="para-speak-btn"
-                    onClick={() => speakFromParagraph(idx)}
-                    title="Đọc TTS từ đoạn này"
-                    aria-label={`Đọc từ đoạn ${idx + 1}`}
-                  >
-                    ▶
-                  </button>
-
-                  {/* Chinese line (single text node for instant mode switching; caret-based Hanzi lookup on click) */}
-                  {hasCn && (effectiveMode === 'cn' || effectiveMode === 'bilingual') && (
-                    <p
-                      translate="no"
-                      className={`para-cn ${effectiveMode === 'cn' ? 'para-cn-full' : ''}`}
-                      onClick={(e) => {
-                        const ci = getClickedCodePointIndex(
-                          e.currentTarget,
-                          p.cn,
-                          e.clientX,
-                          e.clientY
-                        );
-                        if (ci !== null) {
-                          void handleCharClick(idx, p.cn, ci);
-                        }
-                      }}
-                    >
-                      {selectedSpan?.paraIdx === idx
-                        ? (() => {
-                            const chars = Array.from(p.cn);
-                            const before = chars.slice(0, selectedSpan.start).join('');
-                            const mid = chars
-                              .slice(selectedSpan.start, selectedSpan.start + selectedSpan.length)
-                              .join('');
-                            const after = chars
-                              .slice(selectedSpan.start + selectedSpan.length)
-                              .join('');
-                            return (
-                              <>
-                                {before}
-                                <span className="hanzi-char selected">{mid}</span>
-                                {after}
-                              </>
-                            );
-                          })()
-                        : p.cn}
-                    </p>
-                  )}
-
-                  {/* Vietnamese line (shown in Full Việt & Đan xen, or fallback if cn is empty) */}
-                  {p.vi && (effectiveMode !== 'cn' || !hasCn) && (
-                    <p
-                      className={`para-vi ${isViHidden ? 'is-blurred' : ''}`}
-                      onClick={
-                        settings.hideViInBilingual && effectiveMode === 'bilingual' && hasCn
-                          ? () => toggleRevealVi(idx)
-                          : undefined
-                      }
-                      title={
-                        isViHidden ? 'Bấm để hiện nghĩa tiếng Việt' : undefined
-                      }
-                    >
-                      {p.vi}
-                    </p>
-                  )}
+                <div style={{ fontSize: '14px', fontWeight: 700, color: '#b45309', marginBottom: '8px' }}>
+                  Cảnh giới hiện tại: {lockedRealmTitle || 'Nhất chuyển'} ({lockedAccess?.unlockPercent}% truyện dài)
                 </div>
-              );
-            })}
-          </div>
-          )}
+                <h2 style={{ fontSize: '20px', margin: '0 0 10px' }}>
+                  Chương này vượt quá giới hạn mở khóa ({lockedAccess?.maxAllowedChapter}/{totalChapters} chương)
+                </h2>
+                <p style={{ opacity: 0.85, margin: '0 0 20px', fontSize: '15px' }}>
+                  Để tiếp tục đọc các chương tiếp theo của bộ truyện này, đạo hữu có thể chọn 1 trong 2 cách:
+                </p>
+                <div
+                  style={{
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    gap: '12px',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <Link href="/ung-ho" className="btn-primary" style={{ padding: '10px 18px', borderRadius: '10px', textDecoration: 'none' }}>
+                    {lockedAccess?.choices?.paidOptionLabel || 'Nạp tiền đột phá cảnh giới ngay'}
+                  </Link>
+                  <Link href="/" className="btn-soft" style={{ padding: '10px 18px', borderRadius: '10px', textDecoration: 'none' }}>
+                    {lockedAccess?.choices?.freeOptionLabel || 'Đọc thêm chương ở truyện khác để cày tu vi'}
+                  </Link>
+                </div>
+              </div>
+            ) : (
+              <div
+                ref={chapterBodyRef}
+                className={`chapter-body font-${settings.fontFamily}`}
+                style={{
+                  fontSize: `${settings.fontSize}px`,
+                  lineHeight: settings.lineHeight,
+                }}
+              >
+                {chapter.paragraphs.map((p, idx) => {
+                  const isSel = selectedSpan?.paraIdx === idx;
+                  return (
+                    <ParagraphRow
+                      key={idx}
+                      idx={idx}
+                      paragraph={p}
+                      effectiveMode={effectiveMode}
+                      isSpeaking={ttsActiveIdx === idx}
+                      ttsActiveLang={ttsActiveLang}
+                      hideViInBilingual={settings.hideViInBilingual}
+                      isRevealed={Boolean(revealedVi[idx])}
+                      selectedStart={isSel ? selectedSpan.start : -1}
+                      selectedLength={isSel ? selectedSpan.length : 0}
+                      registerRef={registerParaRef}
+                      onSpeakFrom={speakFromParagraph}
+                      onCharClick={handleCharClick}
+                      onToggleRevealVi={toggleRevealVi}
+                    />
+                  );
+                })}
+              </div>
+            )}
 
-          <div className="chapter-end-mark">— Hết chương {chapter.id} —</div>
-        </article>
+            <div className="chapter-end-mark">— Hết chương {chapter.id} —</div>
+          </article>
 
-        {/* Bottom Navigation below the article card */}
-        <nav className="chapter-nav chapter-nav-below" aria-label="Chuyển chương cuối trang">
-          {prevChapter ? (
-            <Link
-              href={`/truyen/${novelSlug}/${prevChapter.id}`}
-              prefetch={true}
-              className="nav-chap-btn"
-            >
-              ← {prevChapter.title_vi}
-            </Link>
-          ) : (
-            <span className="nav-chap-btn disabled">← Đầu truyện</span>
-          )}
+          {/* Bottom Navigation below the article card */}
+          <nav className="chapter-nav chapter-nav-below" aria-label="Chuyển chương cuối trang">
+            {prevChapter ? (
+              offlineReaderMode || settings.offlineOnly ? (
+                <button
+                  type="button"
+                  className="nav-chap-btn"
+                  onClick={() => void navigateToChapter(prevChapter.id)}
+                >
+                  ← {prevChapter.title_vi}
+                </button>
+              ) : (
+                <Link
+                  href={`/truyen/${novelSlug}/${prevChapter.id}`}
+                  prefetch={true}
+                  className="nav-chap-btn"
+                >
+                  ← {prevChapter.title_vi}
+                </Link>
+              )
+            ) : (
+              <span className="nav-chap-btn disabled">← Đầu truyện</span>
+            )}
 
-          {nextChapter ? (
-            <Link
-              href={`/truyen/${novelSlug}/${nextChapter.id}`}
-              prefetch={true}
-              className="nav-chap-btn nav-chap-primary"
-            >
-              {nextChapter.title_vi} →
-            </Link>
-          ) : (
-            <Link href={`/truyen/${novelSlug}`} className="nav-chap-btn nav-chap-primary">
-              Về mục lục ({totalChapters} chương)
-            </Link>
-          )}
-        </nav>
+            {nextChapter ? (
+              offlineReaderMode || settings.offlineOnly ? (
+                <button
+                  type="button"
+                  className="nav-chap-btn nav-chap-primary"
+                  onClick={() => void navigateToChapter(nextChapter.id)}
+                >
+                  {nextChapter.title_vi} →
+                </button>
+              ) : (
+                <Link
+                  href={`/truyen/${novelSlug}/${nextChapter.id}`}
+                  prefetch={true}
+                  className="nav-chap-btn nav-chap-primary"
+                >
+                  {nextChapter.title_vi} →
+                </Link>
+              )
+            ) : (
+              <Link href={`/truyen/${novelSlug}`} className="nav-chap-btn nav-chap-primary">
+                Về mục lục ({totalChapters} chương)
+              </Link>
+            )}
+          </nav>
 
-        <div ref={commentsSentinelRef} style={{ minHeight: '1px' }} />
-        {mountComments && <ChapterComments slug={novelSlug} chapterId={chapter.id} />}
-      </main>
+          <div ref={commentsSentinelRef} style={{ minHeight: '1px' }} />
+          {mountComments && <ChapterComments slug={novelSlug} chapterId={chapter.id} />}
+        </main>
+      )}
 
-      {/* Floating Circular Scroll-to-Top Button */}
-      {showScrollTop && (
+      {/* Floating Circular Scroll-to-Top Button (Scroll Mode only) */}
+      {!isPageMode && showScrollTop && (
         <button
           type="button"
           className="scroll-top-circle"
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          onClick={() =>
+            window.scrollTo({ top: 0, behavior: settings.liteMode ? 'auto' : 'smooth' })
+          }
           title="Lên đầu trang"
           aria-label="Lên đầu trang"
         >
@@ -1539,7 +2270,7 @@ export default function ChapterReaderClient({
         </button>
       )}
 
-      {/* Dictionary Popup Card (Study mode) */}
+      {/* Dictionary Popup Card */}
       {(dictResult || dictLoading) && (
         <aside className="dict-card" role="dialog" aria-label="Tra từ Hán–Việt">
           <div className="dict-card-head">
@@ -1549,6 +2280,11 @@ export default function ChapterReaderClient({
               </span>
               {dictResult?.entry?.traditional && (
                 <span className="dict-trad">({dictResult.entry.traditional})</span>
+              )}
+              {dictResult?.fromCache && (
+                <span className="tag-offline" title="Đã lưu sẵn trong bộ nhớ đệm Offline">
+                  Cache
+                </span>
               )}
               {dictResult?.matchedWord && ttsSupported && (
                 <button
@@ -1595,17 +2331,25 @@ export default function ChapterReaderClient({
                 </p>
               ) : (
                 <p className="dict-meaning muted">
-                  Chưa có nghĩa ghép trong từ điển — xem âm Hán–Việt từng chữ bên dưới.
+                  {dictResult.chars.length > 0
+                    ? 'Chưa có nghĩa ghép trong từ điển — xem âm Hán–Việt từng chữ bên dưới.'
+                    : 'Chưa có trong cache offline — kết nối mạng để tra & tự động lưu offline từ này.'}
                 </p>
               )}
 
               {dictResult.chars.length > 0 && (
                 <div className="dict-char-list">
                   {dictResult.chars.map((c, i) => (
-                    <span key={`${c.char}-${i}`} className="dict-char-chip">
+                    <button
+                      key={`${c.char}-${i}`}
+                      type="button"
+                      className="dict-char-chip"
+                      onClick={() => speakWordZh(c.char)}
+                      title={`Nghe phát âm chữ ${c.char}`}
+                    >
                       <strong>{c.char}</strong>
                       <span>{c.hanviet}</span>
-                    </span>
+                    </button>
                   ))}
                 </div>
               )}
@@ -1614,13 +2358,13 @@ export default function ChapterReaderClient({
         </aside>
       )}
 
-      {/* Floating Compact Single-Row Bilingual TTS Player + Collapsible Voice/Speed Popover */}
+      {/* Floating Compact Single-Row Bilingual TTS Player + Voice/Speed/Timer Popover */}
       {showTtsDock && (
         <section className="tts-dock" aria-label="Trình nghe đọc song ngữ TTS">
           {showTtsSettings && (
-            <div className="tts-popover" role="dialog" aria-label="Cài đặt giọng đọc và tốc độ">
+            <div className="tts-popover" role="dialog" aria-label="Cài đặt giọng đọc và hẹn giờ">
               <div className="tts-popover-head">
-                <strong>Cài đặt giọng đọc TTS</strong>
+                <strong>Cài đặt nghe &amp; Hẹn giờ</strong>
                 <button
                   type="button"
                   className="tts-close-btn"
@@ -1630,6 +2374,34 @@ export default function ChapterReaderClient({
                   ✕
                 </button>
               </div>
+
+              {/* 1-tap Offline Device Voice vs AI Neural toggle */}
+              <div className="tts-pop-row">
+                <span className="tts-pop-label">Nguồn giọng</span>
+                <div className="setting-pills">
+                  <button
+                    type="button"
+                    className={`pill-btn ${isUsingDeviceVoice ? 'active' : ''}`}
+                    onClick={() => {
+                      handleVoiceChange('vi', 'native:auto');
+                      handleVoiceChange('zh', 'native:auto');
+                    }}
+                  >
+                    Offline máy (0 MB)
+                  </button>
+                  <button
+                    type="button"
+                    className={`pill-btn ${!isUsingDeviceVoice ? 'active' : ''}`}
+                    onClick={() => {
+                      handleVoiceChange('vi', 'vi-hoaimy');
+                      handleVoiceChange('zh', 'zh-yunxi');
+                    }}
+                  >
+                    AI Neural
+                  </button>
+                </div>
+              </div>
+
               {hasChinese && effectiveMode !== 'vi' && (
                 <div className="tts-pop-row">
                   <span className="tts-pop-label">Giọng Trung</span>
@@ -1646,18 +2418,17 @@ export default function ChapterReaderClient({
                         </option>
                       ))}
                     </optgroup>
-                    {nativeZhVoices.length > 0 && (
-                      <optgroup label="Giọng trên thiết bị">
-                        {nativeZhVoices.map((v) => {
-                          const id = `native:${v.voiceURI || v.name}`;
-                          return (
-                            <option key={id} value={id}>
-                              {v.name}
-                            </option>
-                          );
-                        })}
-                      </optgroup>
-                    )}
+                    <optgroup label="Offline thiết bị">
+                      <option value="native:auto">Tự động trên máy</option>
+                      {nativeZhVoices.map((v) => {
+                        const id = `native:${v.voiceURI || v.name}`;
+                        return (
+                          <option key={id} value={id}>
+                            {v.name}
+                          </option>
+                        );
+                      })}
+                    </optgroup>
                   </select>
                   <label className="tts-rate">
                     <span>{settings.zhRate.toFixed(1)}x</span>
@@ -1689,18 +2460,17 @@ export default function ChapterReaderClient({
                         </option>
                       ))}
                     </optgroup>
-                    {nativeViVoices.length > 0 && (
-                      <optgroup label="Giọng trên thiết bị">
-                        {nativeViVoices.map((v) => {
-                          const id = `native:${v.voiceURI || v.name}`;
-                          return (
-                            <option key={id} value={id}>
-                              {v.name}
-                            </option>
-                          );
-                        })}
-                      </optgroup>
-                    )}
+                    <optgroup label="Offline thiết bị">
+                      <option value="native:auto">Tự động trên máy</option>
+                      {nativeViVoices.map((v) => {
+                        const id = `native:${v.voiceURI || v.name}`;
+                        return (
+                          <option key={id} value={id}>
+                            {v.name}
+                          </option>
+                        );
+                      })}
+                    </optgroup>
                   </select>
                   <label className="tts-rate">
                     <span>{settings.viRate.toFixed(1)}x</span>
@@ -1715,6 +2485,31 @@ export default function ChapterReaderClient({
                   </label>
                 </div>
               )}
+
+              {/* Sleep Timer (matching BilingualTtsService!) */}
+              <div className="tts-pop-row">
+                <span className="tts-pop-label">Hẹn giờ tắt</span>
+                <div className="setting-pills">
+                  {(
+                    [
+                      ['off', 'Tắt'],
+                      [15, '15p'],
+                      [30, '30p'],
+                      [60, '60p'],
+                      ['chapter', 'Hết ch.'],
+                    ] as [SleepTimerOption, string][]
+                  ).map(([val, lbl]) => (
+                    <button
+                      key={String(val)}
+                      type="button"
+                      className={`pill-btn ${sleepOption === val ? 'active' : ''}`}
+                      onClick={() => setSleepOption(val)}
+                    >
+                      {lbl}
+                    </button>
+                  ))}
+                </div>
+              </div>
 
               <label className="tts-auto-next">
                 <input
@@ -1759,7 +2554,7 @@ export default function ChapterReaderClient({
                 onClick={toggleTtsPlayPause}
                 disabled={!ttsSupported}
               >
-                {ttsPlaying && !ttsPaused ? '⏸ Tạm dừng' : '▶ Phát'}
+                {ttsPlaying && !ttsPaused ? '⏸ Dừng' : '▶ Phát'}
               </button>
               <button
                 type="button"
@@ -1789,19 +2584,33 @@ export default function ChapterReaderClient({
                 {ttsErrorMsg
                   ? ttsErrorMsg
                   : ttsActiveIdx >= 0
-                  ? `Đoạn ${ttsActiveIdx + 1} / ${chapter.paragraphs.length}`
-                  : 'Sẵn sàng'}
+                  ? `Đoạn ${ttsActiveIdx + 1}/${chapter.paragraphs.length}${
+                      sleepBadgeText ? ` • ${sleepBadgeText}` : ''
+                    }`
+                  : `Sẵn sàng${sleepBadgeText ? ` • ${sleepBadgeText}` : ''}`}
               </span>
             </div>
 
             <div className="tts-options">
               <button
                 type="button"
+                className="tts-btn"
+                onClick={() => {
+                  setShowTtsSettings(false);
+                  setBlackoutMode(true);
+                }}
+                title="Màn hình đen tiết kiệm pin khi nghe"
+                aria-label="Bật màn hình đen tiết kiệm pin"
+              >
+                🌑
+              </button>
+              <button
+                type="button"
                 className={`tts-btn ${showTtsSettings ? 'active' : ''}`}
                 onClick={() => setShowTtsSettings((v) => !v)}
-                title="Chỉnh giọng đọc & tốc độ"
+                title="Chỉnh giọng đọc, tốc độ & hẹn giờ"
               >
-                ⚙ <span className="hide-xs">Giọng &amp; Tốc độ</span>
+                ⚙ <span className="hide-xs">Cài đặt</span>
               </button>
               <button
                 type="button"
@@ -1818,6 +2627,77 @@ export default function ChapterReaderClient({
             </div>
           </div>
         </section>
+      )}
+
+      {/* Fullscreen Pure #000000 Blackout Listening Overlay (OLED Battery Saver!) */}
+      {blackoutMode && (
+        <div
+          className="blackout-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Màn hình đen tiết kiệm pin"
+          onClick={() => {
+            const now = Date.now();
+            if (now - lastBlackoutTapRef.current < 450) {
+              setBlackoutMode(false);
+            } else {
+              lastBlackoutTapRef.current = now;
+            }
+          }}
+        >
+          <div className="blackout-inner">
+            <div className="blackout-title">🌑 Màn hình đen tiết kiệm pin</div>
+            <div className="blackout-meta">
+              {novelTitle} • Chương {chapter.id}
+            </div>
+            <div className="blackout-sub">
+              {ttsActiveIdx >= 0
+                ? `Đoạn ${ttsActiveIdx + 1}/${chapter.paragraphs.length} (${
+                    ttsActiveLang === 'zh' ? 'Trung' : 'Việt'
+                  })`
+                : 'Đang chờ phát'}
+              {sleepBadgeText ? ` • ${sleepBadgeText}` : ''}
+            </div>
+
+            <div
+              className="blackout-controls"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <button
+                type="button"
+                className="blackout-btn"
+                onClick={() =>
+                  speakFromParagraph(Math.max(0, (ttsActiveIdx < 0 ? 0 : ttsActiveIdx) - 1))
+                }
+              >
+                ⏮
+              </button>
+              <button
+                type="button"
+                className="blackout-btn blackout-btn-main"
+                onClick={toggleTtsPlayPause}
+              >
+                {ttsPlaying && !ttsPaused ? '⏸ Tạm dừng' : '▶ Tiếp tục'}
+              </button>
+              <button
+                type="button"
+                className="blackout-btn"
+                onClick={() =>
+                  speakFromParagraph(
+                    Math.min(
+                      chapter.paragraphs.length - 1,
+                      (ttsActiveIdx < 0 ? 0 : ttsActiveIdx) + 1
+                    )
+                  )
+                }
+              >
+                ⏭
+              </button>
+            </div>
+
+            <div className="blackout-unlock-hint">Chạm đúp vào nền đen để mở khóa màn hình</div>
+          </div>
+        </div>
       )}
     </div>
   );

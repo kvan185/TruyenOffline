@@ -1,0 +1,89 @@
+{
+  "id": 68,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 5,
+  "flagged_count": 20,
+  "flagged": {
+    "0": {
+      "issue": "Dịch tiêu đề '沸沸扬扬' thành 'Phàm tục xôn xao' là sai nghĩa (Phàm tục không khớp với 沸沸扬扬 - vốn có nghĩa là om sòm, xôn ao, bàn tán xôn xao).",
+      "suggestion": "Xôn xao bàn tán"
+    },
+    "2": {
+      "issue": "Cụm 'chẳng phải lúc tốt để lý giải manh mối và lời lẽ' nghe cứng và Hán Việt.",
+      "suggestion": "Lúc này không phải thời điểm thích hợp để xâu chuỗi manh mối và lời khai,"
+    },
+    "10": {
+      "issue": "Cụm 'phủ nhà Do' nghe lủng củng.",
+      "suggestion": "phủ đệ của Do Đồng Quang"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '借此'.",
+      "suggestion": "muốn mượn cơ hội này kích phát tiềm năng bản thân"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '商贾'.",
+      "suggestion": "công việc buôn bán"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '商贾' và '事物' (sự vật dùng sai, phải là sự vụ/công việc).",
+      "suggestion": "có thiên phú buôn bán, vì vậy đã giao phó toàn bộ công việc tiêu cục cho hắn"
+    },
+    "22": {
+      "issue": "Dịch '镖物' thành 'lô hàng bảo tiêu' nghe ngang và lậm văn phong hiện đại/thương mại.",
+      "suggestion": "Đổi thành 'tiêu vật' hoặc 'tiêu cục vật phẩm'."
+    },
+    "24": {
+      "issue": "Dịch '镖物' thành 'bảo vật' là sai nghĩa gốc (tiêu vật/tiêu cục vật phẩm bị cướp chứ không phải báu vật gia truyền), và 'Họ Hữu khí phách thật lớn' câu văn bị cứng.",
+      "suggestion": "Sửa 'bảo vật' thành 'tiêu vật' (hoặc 'lô tiêu vật'), và 'Tam gia nhà họ Hữu khí phách thật lớn' thành 'Tam gia nhà họ Hữu oai phong thật đấy'."
+    },
+    "32": {
+      "issue": "'Lấy lại đây' nghe không hợp ngữ cảnh sai phái gia đinh/hộ vệ trong văn cổ phong.",
+      "suggestion": "Sửa thành 'Mang lại đây' hoặc 'Lấy đem lên'."
+    },
+    "35": {
+      "issue": "'quỷ cưa thần công' là lỗi dịch máy hoặc gõ nhầm từ '鬼斧神工' (quỷ phủ thần công).",
+      "suggestion": "Sửa thành 'quỷ phủ thần công'."
+    },
+    "42": {
+      "issue": "Dịch nhầm tên họ nhân vật: '崔叔叔' (Thúc thúc Thôi) thành 'Thúc thúc Tào'.",
+      "suggestion": "Thúc thúc Thôi"
+    },
+    "46": {
+      "issue": "Lỗi dịch tên riêng: '绝膳楼' dịch thành 'Tuyệt Thiển Lâu' (sai âm chữ Thiện/Thi膳). '练武锻体' dịch là 'luyện võ dưỡng thể' chưa sát chữ 'đông thể/rèn luyện thể phách'.",
+      "suggestion": "Tuyệt Thiện Lâu"
+    },
+    "48": {
+      "issue": "Lỗi dịch tên riêng: '崔栩' (Thôi Hủ) bị dịch nhầm thành 'Tào Hủ'.",
+      "suggestion": "Thôi Hủ"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Lỗi dịch tên riêng: '曹蛮子' (Tào Man Tử) nhưng đoạn trước nhân vật họ Thôi, cần kiểm tra lại, tuy nhiên '曹' là Tào, đúng với đoạn Tào Hủ ở câu 42 và 59. Tuy nhiên câu 42 bản dịch dùng 'Tào' nhưng tiếng Trung là '崔' (Thôi), nên thống nhất theo từ gốc.",
+      "suggestion": "Thôi Man Tử"
+    },
+    "55": {
+      "issue": "Cụm '锋锐之意' dịch là 'ý chí phong nhuệ' nghe cứng và Hán Việt, nên dịch là 'sắc bén' hoặc 'sắc phong'.",
+      "suggestion": "sự sắc bén"
+    },
+    "59": {
+      "issue": "Lỗi dịch tên và lặp từ: '崔栩' dịch thành 'Tào Hủ', và '崔大小姐主持城中一切事物' dịch thành 'tiểu thư Tào đại tiểu thư' bị lặp từ 'tiểu thư'.",
+      "suggestion": "Thôi thành chủ đã bắt đầu bế quan, đại tiểu thư họ Thôi chủ trì mọi việc trong thành"
+    },
+    "60": {
+      "issue": "Tên riêng 'Chuì Cẩm Hoa' bị gõ sai dấu thành 'Chuì' (thừa dấu huyền).",
+      "suggestion": "Thiếu chủ thành Trì Cẩm Hoa thật sự không có mặt trong thành Thiên Định sao? Mạnh Kỳ quan tâm nhất chính là điểm này, bởi tình báo mà hắn nắm trong tay lúc này thật giả lẫn lộn, buộc phải tìm cách “hỏi thăm” một bên liên quan khác, tức là Trì Cẩm Hoa."
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '嘿嘿' trong đoạn dịch.",
+      "suggestion": "“Nghe nói nếu không phải thành chủ sắp có trận quyết đấu, Hoạt Tài Thần còn định mang bạch ngọc phật tượng đến thành chủ phủ, hắc hắc, lúc đó Thân Hầu chỉ có thể tự nhận thất bại.”"
+    },
+    "74": {
+      "issue": "Dùng từ 'cho phép hắn' nghe văn phong hiện đại, không hợp khẩu vị tiên hiệp.",
+      "suggestion": "Bạch Y Kiếm Thần và Trì thành chủ sắp quyết chiến, những người trong Thập Nhị Tướng Thần ở gần nếu có thời gian, chắc chắn sẽ đến xem trận chiến để mở mang kiến thức, lúc này, nếu hắn để lại thư, tạo ra động tĩnh lớn, những người Thập Nhị Tướng Thần đến tự nhiên sẽ truy tìm Thân Hầu, tạo cơ hội cho hắn hoàn thành nhiệm vụ phụ."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 394,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "11": {
+      "issue": "Câu văn bị lủng củng, dùng cụm từ 'Sau một thời gian không rõ chừng nào' nghe thô và không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Không biết đã qua bao lâu, ông mới khẽ thở dài..."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu dịch",
+      "suggestion": "Tên thuộc cấp顺着 ánh mắt của cấp trên nhìn theo -> Thuộc cấp nheo mắt nhìn theo hướng của cấp trên"
+    },
+    "44": {
+      "issue": "Lỗi dịch thuật: '短距离呼叫' bị dịch thành 'Gọi cấp ngắn' là sai nghĩa (đúng ra phải là 'Cuộc gọi cự ly ngắn' hoặc 'Liên lạc tầm ngắn').",
+      "suggestion": "Liên lạc tầm ngắn cũng không có hồi âm!"
+    }
+  }
+}

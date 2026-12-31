@@ -1,0 +1,53 @@
+{
+  "id": 279,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 5,
+  "flagged_count": 11,
+  "flagged": {
+    "16": {
+      "issue": "Tên nhân vật Helena bị dịch lệch thành Helene ở cuối câu.",
+      "suggestion": "Helena"
+    },
+    "17": {
+      "issue": "Tên nhân vật Helena bị dịch lệch thành Helene, đồng thời đại từ nhân xưng chuyển từ 'bà' sang 'cô' không nhất quán với các đoạn trên.",
+      "suggestion": "Helena... bà vẫn lặng lẽ nhìn ra ngoài cửa sổ"
+    },
+    "18": {
+      "issue": "Thành ngữ '算盘打得太响' (tính toán kỹ lưỡng/mưu tính quá rõ) dịch thô là 'kế hoạch đánh quá rõ' nghe lủng củng.",
+      "suggestion": "Tính toán của cô khéo quá đấy, tính đến cả tôi rồi cơ mà."
+    },
+    "19": {
+      "issue": "Dịch sai nghĩa câu hỏi gốc '算盘是什么' (Bàn tính là gì? - do Duncan dùng câu ví von thành ngữ mà Helena không hiểu 'bàn tính' là gì).",
+      "suggestion": "Bàn tính là gì?"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi (Hải琳娜 -> Helene), các câu trước đều dùng Helene.",
+      "suggestion": "Helene im lặng vài giây, rồi từ từ quay người lại, ánh mắt nhìn chằm chằm vào tấm gương đang bốc lên những ngọn lửa xanh lục."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi",
+      "suggestion": "Helene ngước mắt lên, nhìn vào bóng dáng của Duncan trong gương."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi",
+      "suggestion": "Tấm gương trong tầm mắt dường như biến thành một xoáy nước. Người khổng lồ ánh sao trong gương đã hoàn toàn mất đi hình hài. Tất cả những gì Helene nhìn thấy chỉ còn là ánh sao vô tận..."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi",
+      "suggestion": "Ánh sao nhớp nhúa trong gương tràn ra ngoài. Một dải bóng ánh sáng chảy dài trong không khí, phập phồng, từ từ đung đưa trước mặt Helene..."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Cụm từ 'trông có vẻ công việc là chính' nghe vụng về, không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "khiến mọi việc trông có vẻ hoàn toàn là công việc chính thức."
+    },
+    "47": {
+      "issue": "Dùng 'Helena' thay vì 'Hải琳娜' (tên riêng đã khóa trong từ điển).",
+      "suggestion": "“Tôi hiểu,” Hải琳娜 chậm rãi gật đầu. “Vậy là, thỏa thuận thành công.”"
+    }
+  }
+}

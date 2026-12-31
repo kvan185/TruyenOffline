@@ -1,0 +1,29 @@
+{
+  "id": 297,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi dùng từ 'sức lực rất lớn' không tự nhiên trong ngữ cảnh viết chữ.",
+      "suggestion": "được viết với lực tay rất mạnh"
+    },
+    "16": {
+      "issue": "Cụm 'bức thư gia' hơi lủng củng và Hán Việt.",
+      "suggestion": "bức thư nhà"
+    },
+    "29": {
+      "issue": "Đại từ nhảy ngôi: 'ông ấy giống như đang vật lộn...' nhưng câu trước dịch 'bản thân gánh chịu, có thể cũng đang bảo vệ chúng ta theo', cần thống nhất xưng hô với nhân vật '守墓人' (Người Giữ Mộ) trong đoạn.",
+      "suggestion": "Người Giữ Mộ chắc chắn đã tiếp xúc với thứ gì đó vượt xa trí tưởng tượng vào đêm qua, lão giống như đang vật lộn trở về từ bờ vực điên loạn…"
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi và sai nghĩa nguyên tác: 'lão già như tôi' nhưng nhân vật nói là '老看守' (lão thủ lăng/người gác cổng), trong khi câu thoại là do lão nói nhưng dịch xưng 'tôi' không khớp ngữ cảnh ngôi thứ ba.",
+      "suggestion": "Có nghĩa là vị khách đêm qua chẳng làm gì cả. Ngài chỉ hiện diện trong nghĩa trang này một khoảnh khắc, cũng đủ để khiến tâm trí một lão già như ta suýt sụp đổ."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 473,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc 'Khiển' trong từ Khiển渎",
+      "suggestion": "Chương 473: Khinh Mờ Nguyên Hình và Sự Rơi Xuống"
+    },
+    "30": {
+      "issue": "Từ 'Chính xác' chưa sát nghĩa với '精密' (tinh vi, tỉ mỉ) trong ngữ cảnh miêu tả thiết bị, máy móc.",
+      "suggestion": "Tinh vi, tiên tiến, phức tạp, xét về ngoại hình, nó dường như vượt xa trình độ công nghệ của thế giới này."
+    },
+    "37": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh' (lúc đầu dùng 'hắn' ở các câu trên).",
+      "suggestion": "Duncan khẽ nhíu mày, lật đi lật lại chiếc thiết bị nhỏ trong tay, đồng thời suy ngẫm về mối liên hệ giữa nó với chiếc chìa khóa đồng thau đang nằm trong tay mình ở thế giới thực. Đúng lúc đó, một tiếng gầm rú trầm thấp, kỳ quái bỗng vang lên từ nơi cực kỳ cao và xa, cắt ngang dòng suy nghĩ của hắn."
+    },
+    "39": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Chỉ một giây sau, hắn thấy trong màn sương hỗn mang vô tận bao trùm không gian bỗng xuất hiện một vệt sáng chói lòa."
+    },
+    "41": {
+      "issue": "Dịch '并在坠落的过程中化作流星，烧尽在天空中……' thành 'và trong quá trình rơi, chúng hóa thành những sao băng, thiêu rụi trên bầu trời...' khiến 'thiêu rụi' thành ngoại động từ vô chủ ngữ hợp lý.",
+      "suggestion": "và trong quá trình rơi, chúng hóa thành những sao băng, cháy rụi trên bầu trời..."
+    },
+    "43": {
+      "issue": "Dịch '巨舰方舟' thành 'khinh hạm phương thuyền' chưa chuẩn, vì 巨舰 là đại hạm/chiến舰 lớn, kết hợp với Phương Thuyền trước đó nên giữ nguyên phương thuyền hoặc tàu lớn.",
+      "suggestion": "con “chiến thuyền phương thuyền” gồm ba khối thoi đã tan rã."
+    },
+    "47": {
+      "issue": "Thiếu nghĩa của từ '只不过' (chẳng qua chỉ là).",
+      "suggestion": "Bởi lẽ màn sương mù này... chẳng qua chỉ ghi lại một sự kiện đã xảy ra từ quá khứ xa xôi."
+    },
+    "59": {
+      "issue": "Dịch '前因后果' thành 'tiền nhân hậu quả' là sai nghĩa (tiền nhân hậu quả là nói về người đi trước và người đi sau, còn 前因后果 là nguyên nhân kết quả / đầu đuôi sự việc).",
+      "suggestion": "Anh không biết cảnh tượng mình vừa chứng kiến có đầu đuôi ra sao"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 177,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 6,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '酷烈' không được dịch ở cụm 'sát khí酷 liệt'.",
+      "suggestion": "Trường Tôn Cảnh sững người một thoáng, rồi hân hoan rút trường đao ra khỏi vỏ, vung lên chém vào thân cây cổ thụ trong sân. Đao thế cương mãnh, tràn ngập sát khí tàn khốc lạnh lẽo, chỉ cần nhìn qua cũng biết đó là đao pháp được đúc kết từ những trận huyết chiến sinh tử."
+    },
+    "8": {
+      "issue": "Dùng 'Đại hiệp Mạnh Kỳ' ngược trật tự thông thường trong võ hiệp (phải là Mạnh đại hiệp).",
+      "suggestion": "Trường Tôn Cảnh diễn luyện xong đao pháp của mình, thu đao vào vỏ, bề ngoài tưởng chừng bình tĩnh, nhưng không kìm được liếc mắt nhìn Mạnh Kỳ: 'Xin Mạnh đại hiệp chỉ điểm.'"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Tương tự lỗi trên, xưng hô 'Đại hiệp Mạnh Kỳ' không thuận tai.",
+      "suggestion": "Trường Tôn Cảnh nhìn mà đôi mắt sáng rực, trầm tư suy ngẫm, mãi sau mới chắp tay nói: 'Đa tạ Mạnh đại hiệp chỉ điểm, hóa ra Huyết Sát Đao Pháp của ta có thể lợi hại đến vậy!'"
+    },
+    "12": {
+      "issue": "Cụm từ '极尽想象刀法不会刻板守旧' dịch lủng củng, tối nghĩa.",
+      "suggestion": "'Tài năng đao pháp của ngươi không tệ, chỉ là thiếu nền tảng. Tuy cũng bớt được ràng buộc, đao pháp phóng khoáng không cứng nhắc bảo thủ, nhưng căn cơ hư phù và chi tiết sơ hở là điều không thể tránh khỏi.'"
+    },
+    "15": {
+      "issue": "Động tác '削' dịch là 'xé' không chuẩn trong văn cảnh đao kiếm (thường là gọt, xiên hoặc vạt).",
+      "suggestion": "'Và bất kể chiêu thức nào, đều được cấu thành từ những động tác cơ bản nhất như chém, gọt, vạt, vung. Chúng trải qua ngàn lần rèn luyện, có những cấm kỵ nào, ưu thế nào, trong đao phổ nhập môn đều rõ ràng như ban ngày.'"
+    },
+    "16": {
+      "issue": "Thiếu dấu câu và ngắt quãng khiến câu văn tiếng Việt bị dính liền ý (nhiều sơ hở trong mắt cao thủ).",
+      "suggestion": "'Ngươi thiếu đi sự quy củ của giai đoạn nhập môn, không biết cấm kỵ, lặp lại con đường mà tiền nhân đã phủ nhận rồi lại rèn luyện, nên chiêu thức sáng tạo ra hiển nhiên có nhiều sơ hở. Trong mắt cao thủ, đao pháp như vậy lỗ hổng khắp nơi, dễ dàng bị phá giải.'"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '零碎' trong bản dịch.",
+      "suggestion": "đúc kết lại những suy tư vụn vặt của hắn suốt nhiều năm"
+    },
+    "26": {
+      "issue": "Dịch chưa chuẩn nghĩa chữ 上挑 (hất lên / vút lên từ dưới thấp lên cao).",
+      "suggestion": "“Hất lên.”"
+    },
+    "27": {
+      "issue": "Từ 'kiếm thiêu' hoặc 'đâm' không khớp hoàn toàn với '剑挑' (vừa gạt vừa hất kiếm lên).",
+      "suggestion": "đối phương hất kiếm lên, trước cao sau thấp..."
+    },
+    "35": {
+      "issue": "Lỗi gõ phì từ '垩' lọt vào văn bản tiếng Trung.",
+      "suggestion": "mệt hơn cả khi thực sự đại chiến một trận."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'bạch痴' (lọt tiếng Trung chữ 'chí'); Câu 'Khác nhau người có câu trả lời khác' chưa mượt, và từ '答垩案' có chữ thừa",
+      "suggestion": "Người khác nhau có câu trả lời khác nhau"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Dịch nhầm 'Cửu Hào' trong khi bản Trung là '九窍' (Cửu Khiếu)",
+      "suggestion": "một bước từ Cửu Khiếu bước vào Ngoại Cảnh"
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

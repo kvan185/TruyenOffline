@@ -1,0 +1,53 @@
+{
+  "id": 796,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai từ '瓦斯灯' (đèn khí/đèn gas) thành 'đèn ga vô hình đâu đó'",
+      "suggestion": "chỉ còn những ngọn đèn ga ở khắp nơi xếp hàng dọc hai bên đường"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tên nhân vật bị lọt chữ tiếng Trung 'Tarlan艾尔'",
+      "suggestion": "Taran El"
+    },
+    "16": {
+      "issue": "Lỗi chính tả/không nhất quán tên nhân vật 'Taid·Lier' (trong các câu khác dịch là Ted Riel)",
+      "suggestion": "Ted Riel"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tên nhân vật 'Tarlan艾尔'",
+      "suggestion": "Taran El"
+    },
+    "18": {
+      "issue": "Lỗi chính tả tên nhân vật 'Taid·Lier'",
+      "suggestion": "Ted Riel"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Thiếu tướng Thép không chính xác so với nguyên văn 钢铁中将 (Trung tướng Thép).",
+      "suggestion": "Nhưng chỉ một giây sau, vị “Trung tướng Thép” ấy dường như đã hiểu ra điều gì..."
+    },
+    "62": {
+      "issue": "亵渎原型 dịch là 'nguyên mẫu khiếm nhã' chưa chính xác nghĩa và sắc thái (亵渎 =亵渎/báng bổ, 原型 = nguyên mẫu).",
+      "suggestion": "“Đừng nhắc đến từ ‘sóng’ với bất kỳ ai khác. Kể từ giờ, nó đã trở thành ‘nguyên mẫu báng bổ’ rồi.”"
+    }
+  }
+}

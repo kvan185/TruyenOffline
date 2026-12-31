@@ -1,0 +1,73 @@
+{
+  "id": 101,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "Dịch tiêu đề '击杀' thành 'Giết Sát' nghe lặp từ và cứng nhắc, không thuần Việt.",
+      "suggestion": "Chương 17: Tiêu Diệt"
+    },
+    "2": {
+      "issue": "'Sắt hoa' là dịch thô từ '铁花' (Tiết hoa/Đường hoa loại ám khí). Câu trước dịch là 'Đường Hoa', câu sau lại dịch 'Sắt hoa' bị loạn nghĩa.",
+      "suggestion": "Đường hoa nở rộ... sau khi Đường hoa nở rộ"
+    },
+    "8": {
+      "issue": "Lỗi ngữ pháp 'lên của tâm' và dư chữ 'của': 'lên sọc tâm' hoặc 'lên tâm đầu', tiếng Việt dùng 'ập đến tâm can' hoặc 'tràn ngập tâm trí'.",
+      "suggestion": "nỗi đau khi học độc, sai khiến độc trùng ập thẳng vào tâm trí, từng vết thương trên người, từng chút suy yếu của cơ thể"
+    },
+    "19": {
+      "issue": "Lọt từ tiếng Anh 'Crispy' vào giữa câu truyện võ hiệp cổ trang.",
+      "suggestion": "Giòn tan."
+    },
+    "20": {
+      "issue": "Câu \"chết mà không nhắm được\" mang nghĩa đen thô, tiếng Việt thường dùng \"chết không nhắm mắt\".",
+      "suggestion": "Đôi mắt to của Đường trợn trừng, chết không nhắm mắt."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Cụm \"vừa khéo\" hợp văn phong hơn \"vừa pháp\".",
+      "suggestion": "Vừa nãy Chân Định Pháp Sư trông giống như một con bạch tượng, xông xáo ngang ngược, không thể cản phá!"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Thiếu sót dịch từ \"事务\" (vật phẩm, đồ đạc).",
+      "suggestion": "Kẻ dùng độc khu trục sâu bọ thật đáng sợ...” Mạnh Kỳ thở phào nhẹ nhõm, tìm một cành cây khều qua lật lại trong đống y phục còn sót lại của Đường, xem còn thứ gì dùng được không."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Từ \"đất遁\" lọt chữ Hán chưa dịch hoàn chỉnh.",
+      "suggestion": "Công kích dày đặc như vậy, hai tên sứ giả Ma Giáo căn bản không tránh kịp, đặc biệt là tên giỏi thổ độn kia lại càng không có cách nào, hai chưởng đánh tan được một phần nhưng vẫn bị phần còn lại bắn trúng, thân thể lập tức thủng lỗ chỗ như tổ ong, máu tươi phun xối xả."
+    },
+    "39": {
+      "issue": "Lỗi chính tả \"khàng\" thành \"khéo/vừa khít\".",
+      "suggestion": "Nhưng đúng lúc này, một thanh trường kiếm xích kim hoa văn kỳ dị tỏa ra khí tức uy nghiêm trầm trọng, như khói như nước đánh tới, vừa khéo chặn ngay trước mặt tên sứ giả này."
+    },
+    "60": {
+      "issue": "Cụm 'trong khoảnh khắc hô hấp' lậm cấu trúc Hán (呼吸间).",
+      "suggestion": "Chỉ trong chớp mắt, hắn đã hoàn toàn mất đi tri giác."
+    },
+    "61": {
+      "issue": "Còn sót tên riêng phiên âm pinyin 'Ying Sha'.",
+      "suggestion": "Ảnh Sát"
+    },
+    "62": {
+      "issue": "Còn sót tên riêng phiên âm pinyin 'Ying Sha'.",
+      "suggestion": "Ảnh Sát"
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '与共'.",
+      "suggestion": "Nàng tự nhủ nếu theo cùng, trong tình cảnh tầm nhìn hạn hẹp như thế, sở trường độc dược của mình khó lòng phát huy, chỉ tổ làm gánh nặng cho Trương Viễn Sơn, nên đành nén lại ý niệm sinh tử có nhau."
+    },
+    "72": {
+      "issue": "Còn sót tên riêng phiên âm pinyin 'Ying Sha'.",
+      "suggestion": "Ảnh Sát"
+    },
+    "73": {
+      "issue": "Lọt ký tự lạ 'rs' ở cuối câu.",
+      "suggestion": "Tình báo sai lầm hại chết người!"
+    }
+  }
+}

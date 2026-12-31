@@ -1,0 +1,69 @@
+{
+  "id": 66,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 7,
+  "flagged_count": 15,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '潇洒' trong câu dịch.; Từ 'phi phi' bị lặp hoặc sai chính tả.",
+      "suggestion": "phong thái翩翩 (phiêu phiêu) hoặc phong độ翩翩"
+    },
+    "3": {
+      "issue": "Dịch sai chức vụ '总捕头' (Tổng bộ đầu).",
+      "suggestion": "Tổng bộ đầu Phí Chính Thanh"
+    },
+    "5": {
+      "issue": "Đại từ nhân xưng không phù hợp khi dịch '少城主' (Thiếu thành chủ là nam giới trẻ tuổi mà gọi là 'ông ấy').",
+      "suggestion": "sao lại có Đại tiểu thư Tào mà không có Thiếu thành chủ Tào Cẩm Hoa, chẳng lẽ hắn có việc phải ra ngoài?"
+    },
+    "9": {
+      "issue": "Dịch sai chức vụ '总捕头' (Tổng bộ đầu).",
+      "suggestion": "Tổng bộ đầu Thiên Định Thành"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '收起' chưa được dịch.",
+      "suggestion": "Phí Chính Thanh thu lại nụ cười"
+    },
+    "16": {
+      "issue": "Dịch sai chức vụ '总捕头' (Tổng bộ đầu).",
+      "suggestion": "\"Tổng bộ đầu Phí cứ việc hỏi.\""
+    },
+    "17": {
+      "issue": "Lỗi chính tả '靠罪'.",
+      "suggestion": "tạ tội"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Tên nhân vật trong bản dịch gốc tiếng Trung là 崔栩 (Thôi Hủ), nhưng bản dịch tiếng Việt lại dùng 'Tề Hủ'.",
+      "suggestion": "Đổi Tề Hủ thành Thôi Hủ."
+    },
+    "41": {
+      "issue": "Lỗi lặp tên Tề Hủ và nhầm họ Thôi thành Tề.",
+      "suggestion": "Sửa thành Thôi Hủ."
+    },
+    "43": {
+      "issue": "Lỗi nhầm họ Thôi thành Tề ('Tề Kim Tú') và xưng hô 'tại hạ' không phù hợp với ni cô/tiểu thư (phải là 'tiểu nữ' hoặc 'tôi').",
+      "suggestion": "Đổi thành: Đại tiểu thư họ Thôi, Thôi Cẩm Tú... 'Pháp Sư, hóa ra khi giao thủ với ta, ngài chưa bao giờ dùng hết toàn lực...'"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '假扮' chưa dịch.",
+      "suggestion": "Sửa thành: '...nghi ngờ Thân Hầu đêm qua là Pháp Sư giả dạng...'"
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

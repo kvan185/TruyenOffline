@@ -1,0 +1,37 @@
+{
+  "id": 526,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'Khi số lượng kẻ xâm lăng vượt quá dự kiến xuất hiện liên tiếp' cấu trúc Hán Việt nặng nề và lủng củng.",
+      "suggestion": "Khi những kẻ xâm lăng xuất hiện liên tiếp với số lượng vượt dự kiến,"
+    },
+    "2": {
+      "issue": "Dùng 'tên giáo phái' cho một con người là chưa chuẩn xác, nguyên tác chỉ '那个邪教徒' (tên giáo徒 đó / tên tín đồ tà giáo đó).",
+      "suggestion": "— tên tín đồ tà giáo đó chỉ là một con người ký kết giao kèo với quỷ dữ U Thúy,"
+    },
+    "17": {
+      "issue": "Lỗi gõ phì chữ cuối '回**般' thành 'vọng trực tiếp trong đầu, đồng thời truyền...'",
+      "suggestion": "dường như vang dội trực tiếp trong đầu, đồng thời truyền vào tâm trí của cả Heidi và Lucrèce:"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Sót tiếng Trung: 'Lucrèce面无 biểu cảm' lọt cụm '面无 biểu cảm' (miền mẫn biểu tình/vô cảm).",
+      "suggestion": "Lucrèce không chút biểu cảm nhìn hóa thân nhân cách ấy..."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót một từ tiếng Trung '遥遥' chưa được dịch.",
+      "suggestion": "Bỏ từ '遥遥' hoặc dịch thành 'từ xa'."
+    },
+    "45": {
+      "issue": "Dịch sai cấu trúc '沾染了些许血污' (dính một chút máu nhơ), dẫn đến sai nghĩa và lỗi ngữ pháp tiếng Việt.",
+      "suggestion": "trên mặt Lucrèce lấm lem chút máu tươi"
+    },
+    "60": {
+      "issue": "Bản dịch thêm thắt 'ngón tay' và 'nhìn chằm chằm', trong khi bản gốc chỉ là '捏住' (cầm/bóp/giữ lấy) và '看着' (nhìn).",
+      "suggestion": "\"Ả ảnh của cha\" trước mắt giơ tay lên, giữ chặt lấy lưỡi hái, vẻ mặt đầy kinh ngạc nhìn chính mình."
+    }
+  }
+}

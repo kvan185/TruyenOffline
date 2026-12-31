@@ -1,0 +1,21 @@
+{
+  "id": 689,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "11": {
+      "issue": "Lọt tiếng Anh 'gesticulate' trong câu tiếng Việt.",
+      "suggestion": "Alice khua tay múa chân giải thích..."
+    },
+    "17": {
+      "issue": "Lọt tiếng Anh 'Uncle' trong câu thoại.",
+      "suggestion": "Chú Duncan..."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '毕竟'.",
+      "suggestion": "Việc cô ấy có thể ‘nhìn thấy’ thì không cần bàn nữa, xét cho cùng những ‘sợi dây’ đó cũng chỉ có mình cô ấy nhìn thấy..."
+    }
+  }
+}

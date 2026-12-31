@@ -1,0 +1,29 @@
+{
+  "id": 260,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "7": {
+      "issue": "Đại từ xưng hô chưa đồng 3 ngôi: CN dùng '你' (ngươi/cô/em tùy ngữ cảnh), nhưng VI dùng 'ngài' (Hải Lâm Na là nữ nhân vật ngang hàng hoặc nhỏ hơn các giáo hoàng, dịch 'ngài' nghe quá cung kính và dễ lệch vai vế so với phong thái lúc sau).",
+      "suggestion": "Hy vọng cô sẽ có thu hoạch ở Pland..."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '昏暗' trong câu dịch tiếng Việt.",
+      "suggestion": "Một nhà thờ đồ sộ đang băng qua vùng biển u ám, mờ mịt mênh mông vô tận..."
+    },
+    "22": {
+      "issue": "Dùng từ 'ngoại giáo' chưa mượt trong bối cảnh tín ngưỡng thế giới giả tưởng.",
+      "suggestion": "Nữ thần Bão Tố không hề bận tâm việc tín đồ mượn sự giúp đỡ từ các tín ngưỡng khác để xây dựng thánh điện của mình, cả Tứ Thần đều không bận tâm về những điều này."
+    },
+    "29": {
+      "issue": "Cụm 'bùa Hộ Mệnh Hải Hấp Mộc' viết hoa thừa và lặp từ không cần thiết, trước đó dùng 'bùa hộ mệnh hình sóng biển'.",
+      "suggestion": "Chiếc bùa hải hấp mộc đã lăn lộn trên mặt nước một lúc lâu, rồi lặng lẽ chìm xuống Biển Vô Tận."
+    },
+    "30": {
+      "issue": "Cấu trúc 'Quán đồ cổ của Pland' chưa tự nhiên bằng 'Tiệm đồ cổ Pland'.",
+      "suggestion": "Tiệm đồ cổ Pland."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 673,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 7,
+  "flagged_count": 11,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '绝 kỹ' chưa được dịch.",
+      "suggestion": "“Các con tàu phương trượng thánh đường của các người quả thực ai cũng có tuyệt kỹ riêng.”"
+    },
+    "18": {
+      "issue": "Dịch nhầm '海岸线' (đường bờ biển) thành 'đường chân trời'.",
+      "suggestion": "Duncan lắc đầu với vẻ mặt đầy ẩn ý, sau khi thầm cảm khái liền chuyển ánh nhìn, rơi vào vùng đường bờ biển đằng xa."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Cụm 'bệ phương舟' giữ nguyên tiếng Trung, nên dịch thoát là 'bệ phương thuyền' hoặc 'đế phương thuyền'.",
+      "suggestion": "Trên bệ phương thuyền khổng lồ trải dài..."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Từ 'thân chủ' (chỉ khách hàng/đương sự trong pháp lý) không phù hợp để dịch '主体' (thể chính/bản thể) của xúc tu.",
+      "suggestion": "...vươn ra từ 'bản thể' của mình..."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Dịch nhầm tên riêng/danh xưng '方舟' thành 'Nô-ê' (tiếng Trung '方舟' ở đây chỉ các con tàu phương tiện đặc thù trong bối cảnh tiểu thuyết, không phải thuyền Noah)",
+      "suggestion": "Các con tàu phương tiện đều giao lưu với nhau à?"
+    },
+    "46": {
+      "issue": "Dịch nhầm '方舟' thành 'Nô-ê'",
+      "suggestion": "Các con tàu phương tiện? Giao lưu à?"
+    },
+    "53": {
+      "issue": "Dịch nhầm '方舟' thành 'Nô-ê'",
+      "suggestion": "Họ đang ở trên các con tàu của mình, thông qua hồi âm linh năng..."
+    }
+  }
+}

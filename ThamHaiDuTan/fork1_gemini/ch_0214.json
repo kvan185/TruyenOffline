@@ -1,0 +1,29 @@
+{
+  "id": 214,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "10": {
+      "issue": "Đại từ xưng hô chuyển từ 'cô/ngươi' (Fanna) không nhất quán, câu văn dịch hơi thô.",
+      "suggestion": "Nhưng điều đó có thể giúp cô nhanh chóng tỉnh táo, thoát khỏi mớ bòng bong trong đầu để quay lại công việc"
+    },
+    "24": {
+      "issue": "Dịch nhầm '远去的幽灵船的剪影' (bóng cắt/bóng dáng của con tàu ma vừa đi xa) thành 'con tàu xa lạ vừa rời đi'.",
+      "suggestion": "Đồng thời, cũng có người bàn tán về cái bóng dáng của con tàu ma vừa rời đi."
+    },
+    "27": {
+      "issue": "Dịch thừa chữ 'đấy chứ' làm lệch sắc thái quả quyết của câu gốc.",
+      "suggestion": "Các người đừng có không tin, đó chắc chắn là Tàu Mất Tích!"
+    },
+    "40": {
+      "issue": "Đại từ không đồng nhất: đoạn đầu dùng 'anh' (tuổi anh), nhưng các câu sau và các đoạn khác dịch Morris là 'ông'.",
+      "suggestion": "tuổi ông"
+    },
+    "47": {
+      "issue": "Viết hoa không đều và chưa mượt tên gọi Chó Săn Thâm U.",
+      "suggestion": "con chó săn u tối"
+    }
+  }
+}

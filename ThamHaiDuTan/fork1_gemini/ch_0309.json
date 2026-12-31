@@ -1,0 +1,17 @@
+{
+  "id": 309,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "10": {
+      "issue": "Lỗi đại từ nhảy ngôi: 'Nó ngẩng đầu, trao nhau ánh mắt với Shirley' (đúng ra A Cẩu và Shirley là hai chủ thể khác nhau, không thể dùng 'trao nhau ánh mắt' cho một mình nó).",
+      "suggestion": "Nó ngẩng đầu, nhìn lướt qua Shirley"
+    },
+    "56": {
+      "issue": "Câu 'bị những kẻ sống chết chiếm đóng' chưa chính xác nghĩa gốc '活死人' (thây ma / xác sống).",
+      "suggestion": "Trời lạnh thế này, lại chạy đến hòn đảo hải tặc bị thây ma chiếm đóng để nhảy múa, mà còn là nửa đêm về sáng — anh nói thật đi, rốt cuộc các anh đã đưa ra mức giá quái quỷ gì thế?"
+    }
+  }
+}

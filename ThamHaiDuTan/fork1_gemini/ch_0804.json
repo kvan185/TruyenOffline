@@ -1,0 +1,25 @@
+{
+  "id": 804,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "10": {
+      "issue": "Lọt tiếng Trung chưa dịch ở cuối câu.",
+      "suggestion": "Và điều kỳ quái hơn là, tại nơi cơ thể cô bị đứt gãy không có máu chảy ra, chỉ có một lớp \"màng sáng\" mờ ảo bao phủ những vết cắt cụt, và không biết có phải ảo giác không... Chu Minh cảm thấy lớp \"màng sáng\" đó thậm chí còn đang mở rộng và lan ra chậm rãi..."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt nguyên một câu tiếng Trung ở cuối đoạn: \"现在看来大概是拿得太久了。\"",
+      "suggestion": "...vì vậy tôi đã nắm chặt nó suốt đường đi... xem ra có lẽ là cầm quá lâu rồi."
+    },
+    "28": {
+      "issue": "Lỗi từ vựng: Mái tóc không thể nhíu lại được (lông mày mới nhíu).",
+      "suggestion": "Lông mày của Chu Minh nhíu lại từng chút một."
+    },
+    "46": {
+      "issue": "Cụm từ 'sự thật' chưa sát nghĩa với '真实' (chân thực/tồn tại thực sự) trong ngữ cảnh bản chất thông tin.",
+      "suggestion": "Nếu vạn vật đều là thông tin, thì trên thế giới này không tồn tại thứ gọi là ‘chân thực’ nằm ngoài thông tin..."
+    }
+  }
+}

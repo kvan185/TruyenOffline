@@ -1,0 +1,29 @@
+{
+  "id": 360,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi chính tả: từ 'hỗn mang cuồn cuộn' trong bản dịch gốc bị lặp nhưng ở câu 2 'các nhà tiên tri' dịch cho '占卜师' chưa chuẩn bằng 'các nhà chiêm tinh' hoặc 'thầy bói/nhà chiêm tinh học'. Tuy nhiên lỗi nhảy ngôi nhân xưng 'ông' (câu 15, 16, 19) trong khi trước đó dùng 'anh' (câu 4, 5, 7, 8, 9, 10) là sai đại từ.",
+      "suggestion": "Thống nhất gọi Lawrence là 'anh' hoặc 'lão thuyền trưởng' xuyên suốt."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán Việt chưa dịch: '呈放射状分布的破碎陆地' dịch là 'phân bố theo hình放射'.",
+      "suggestion": "Sửa thành 'phân bố theo hình tia' hoặc 'tỏa ra như tia'."
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'anh' sang 'ông' (Đồng thời, ông tập trung tinh thần...).",
+      "suggestion": "Đổi 'ông' thành 'anh' để nhất quán với các đoạn trước."
+    },
+    "43": {
+      "issue": "Dùng từ 'bất thường' không đồng nhất với câu 41 đã dịch là 'dị thường' (exception tương ứng với dị thường).",
+      "suggestion": "Ngoài việc mây khá dày, cũng chẳng có gì dị thường."
+    },
+    "47": {
+      "issue": "Dịch '小故障' thành 'cố tật' là sai nghĩa (cố tật là thói quen xấu/tật xấu lâu ngày, còn 小故障 là sự cố nhỏ/trục trặc nhỏ).",
+      "suggestion": "Lawrence chớp mắt, chợt thấy mình có lẽ đã căng thẳng quá mức—sự cố nhỏ của Linh Giới Kính cộng thêm lớp sương mù dày đặc bao trùm biển khơi trước đó đã khuếch đại nỗi lo âu, thực ra mọi thứ ở đây rõ ràng vẫn bình thường."
+    }
+  }
+}

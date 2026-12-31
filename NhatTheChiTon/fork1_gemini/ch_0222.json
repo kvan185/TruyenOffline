@@ -1,0 +1,109 @@
+{
+  "id": 222,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 6,
+  "flagged_count": 25,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Dính tiếng Trung '反正来的时候用玄功...' và dịch sai '地契房契' thành 'địa chỉ, phòng chỉ'.",
+      "suggestion": "nếu không được thì lấy khế đất khế nhà, dù sao lúc đến đã dùng Huyền Công hơi vặn vẹo cơ mặt..."
+    },
+    "8": {
+      "issue": "Cụm 'không thể cưỡi' chưa đúng nghĩa (ở đây chỉ việc cầm, dùng kiếm), và câu văn bị ngắt quãng dấu chấm.",
+      "suggestion": "không phải cao thủ kiếm pháp thì không thể ngự dùng. Giá mười hai nghìn lượng... Mạnh Kỳ xem chừng nửa canh giờ, tìm được một thanh trường kiếm có thân kiếm cổ xưa, ẩn hiện đen trắng xen kẽ."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Dịch nhầm '相公' (tướng công/chồng) thành 'Công công' (chỉ thái giám) và sót cụm '几分'.",
+      "suggestion": "“Tướng công, thiếp đeo cây trâm này có đẹp không?” Thiếu nữ cười doanh doanh cắm cây trâm bạc lên mái tóc búi hờ hững. Áo choàng viền lông trắng phồng, khiến nàng tăng thêm vài phần tinh nghịch đáng yêu, trên cầu người qua kẻ lại như nêm, dưới cầu đèn đuốc lững lờ, đẹp tựa chiêm bao."
+    },
+    "22": {
+      "issue": "Lọt chữ Hán/cấu trúc Hán chưa thuần Việt: 'tổng bất khả năng chuyên trình tìm mình đàm tình thuyết ái'",
+      "suggestion": "nàng không thể nào chuyên tới tìm mình chuyện trò yêu đương chứ!"
+    },
+    "23": {
+      "issue": "Dịch sai từ '相公' (tướng công thành xương công)",
+      "suggestion": "Tướng công"
+    },
+    "24": {
+      "issue": "Lạm dụng từ Hán Việt: 'hoãn bộ hướng về phía Mạnh Kỳ'",
+      "suggestion": "Nàng thong thả bước về phía Mạnh Kỳ"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán nguyên bản '大喝'",
+      "suggestion": "thét lớn"
+    },
+    "27": {
+      "issue": "Dịch sai từ '相公' (tướng công thành xương công)",
+      "suggestion": "tướng công"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch: 'khổ恼之余'",
+      "suggestion": "những lúc khổ sở"
+    },
+    "31": {
+      "issue": "Lạm dụng từ Hán Việt: 'phàm phàm trắc mục'",
+      "suggestion": "nhìn qua với ánh mắt tò mò"
+    },
+    "32": {
+      "issue": "Dịch sai/thừa chữ: 'đao bích'",
+      "suggestion": "chuôi kiếm chuôi đao"
+    },
+    "33": {
+      "issue": "Dịch sai tên nhân vật 雷神 (Lôi Thần) thành Thần Thấn",
+      "suggestion": "Lôi Thần"
+    },
+    "37": {
+      "issue": "Dịch sai tên nhân vật 雷神 (Lôi Thần) thành Thần Thấn, và 'lộ đỉnh' thành lò luyện",
+      "suggestion": "Lôi Thần... lò đỉnh"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Lạm dụng cấu trúc Hán: 'giường thượng công phu'",
+      "suggestion": "mấy trò trên giường"
+    },
+    "41": {
+      "issue": "Dịch '呵呵' thành 'Hừ' không chuẩn, '呵呵' mang sắc thái cười nhẹ, cười khan hoặc cười trừ nhiều hơn là hừ giận.",
+      "suggestion": "Ha ha"
+    },
+    "42": {
+      "issue": "Đại từ nhân xưng lộn xộn: CN viết về góc nhìn nội tâm của Mạnh Kỳ (tự xưng 'mình' hoặc 'hắn' tùy ngôi, nhưng câu gốc dùng '自己' chỉ Mạnh Kỳ). Ở đây VI dịch 'Tên này rốt cuộc muốn dụ dỗ mình làm gì?' làm người đọc tưởng Cố Tiểu Tang tự hỏi, trong khi Mạnh Kỳ đang nghĩ về Cố Tiểu Tang.",
+      "suggestion": "Tên nhóc/Hắn rốt cuộc muốn dụ dỗ mình làm gì? -> Hắn rốt cuộc muốn dụ dỗ bản thân làm gì? hoặc Tên này rốt cuộc muốn dụ dỗ ta làm gì?"
+    },
+    "46": {
+      "issue": "Câu gốc '圣女只能偷偷找夫君啊……' Cố Tiểu Tang đang tự xưng là Thánh Nữ (ngôi thứ ba hoặc tự xưng thân phận), VI dịch 'Thánh Nữ' nhưng đoạn sau lọt vào mạch hội thoại hơi lỏng.",
+      "suggestion": "Giữ nguyên hoặc mượt hơn: \"Thánh nữ đành lén lút đi tìm phu quân thôi...\""
+    },
+    "48": {
+      "issue": "Đơn Tú Mày là dịch thô tên '单秀眉' (Thụy/Mi có nghĩa là lông mày, nhưng tên người Trung Quốc không dịch nghĩa chữ Mi thành Mày).",
+      "suggestion": "Đơn Tú My"
+    },
+    "49": {
+      "issue": "Đơn Tú Mày lặp lại lỗi dịch nghĩa tên nhân vật.",
+      "suggestion": "Đơn Tú My"
+    },
+    "52": {
+      "issue": "'cười nửa miệng, giọng điệu vừa cười vừa không cười' bị lặp nghĩa cười và thừa thãi.",
+      "suggestion": "Cố Tiểu Tang cười như không cười nói: “Phu quân định đồng ý rồi sao?”"
+    },
+    "53": {
+      "issue": "'bị nước bọt của chính mình sặc vào' nghe rất văn nói hiện đại, cứng và không thuần phong mỹ tục kiếm hiệp.",
+      "suggestion": "suýt bị nước bọt của chính mình làm cho sặc."
+    },
+    "54": {
+      "issue": "Lỗi lặp từ 'truyền nhân': 'định nhắm vào người kế thừa Thần Sấm truyền nhân để ra tay'.",
+      "suggestion": "định nhắm vào người thừa kế của Lôi Thần để ra tay"
+    },
+    "55": {
+      "issue": "'con tiện nữ kia' nghe hơi thô và hiện đại so với văn phong cổ trang.",
+      "suggestion": "con tiện nhân kia"
+    }
+  }
+}

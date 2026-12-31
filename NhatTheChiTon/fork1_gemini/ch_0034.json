@@ -1,0 +1,65 @@
+{
+  "id": 34,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 5,
+  "flagged_count": 14,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung chưa dịch '赶到'.",
+      "suggestion": "đợi đến khi các vị trụ trì, trưởng lão Thiếu Lâm đến nơi"
+    },
+    "12": {
+      "issue": "Cụm 'diệu đồng công đồng xảo' cấu trúc Hán Việt ngược và lủng củng.",
+      "suggestion": "có diệu dụng tương đồng"
+    },
+    "19": {
+      "issue": "Dùng từ 'cảnh địa' chưa thuần Việt và hơi cứng.",
+      "suggestion": "đã rơi vào đường cùng"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '田田万顷' chưa dịch.",
+      "suggestion": "Điền sản vạn khoảnh"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Thiếu từ trong cụm 'mang mấy phần hào khí'.",
+      "suggestion": "Lời của Tâm Tịch mang mấy phần hào khí."
+    },
+    "29": {
+      "issue": "'bị ta thương' nghe không thuận tai trong văn cảnh võ hiệp.",
+      "suggestion": "Nay đại sư đã bị ta đả thương"
+    },
+    "32": {
+      "issue": "Câu dịch bị lủng củng, sai logic so với ý gốc 'mơ tưởng Giang Chỉ Vi và Trương Viễn Sơn muốn giết mình nhưng sẽ bị tăng nhân Thiếu Lâm ngăn cản, chứ không phải chỉ phế võ công'.",
+      "suggestion": "hắn vẫn mơ tưởng Giang Chỉ Vi và Trương Viễn Sơn muốn giết mình nhưng sẽ bị tăng nhân Thiếu Lâm ngăn cản, chỉ phế võ công thôi chứ"
+    },
+    "40": {
+      "issue": "Dịch nhầm tên nhân vật Quan Hoành Nhiên thành Quan Hoành Nhiên (đáng lẽ giữ nguyên hoặc Quan Ho浩然).",
+      "suggestion": "khi ta trảm sát Quan Hạo Nhiên"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung '这群' trong câu dịch.",
+      "suggestion": "Các ngươi là lũ gian tế"
+    },
+    "43": {
+      "issue": "Lỗi dịch từ '首座长老' (thủ tọa trưởng lão). 'Tọa trưởng' không đúng nghĩa.",
+      "suggestion": "Các vị thủ tọa, trưởng lão"
+    },
+    "47": {
+      "issue": "Thiếu sót dấu câu hoặc dịch chưa mượt '受创'.",
+      "suggestion": "Phương trượng bị tập kích bị thương"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '无奈回答' ở cuối câu.",
+      "suggestion": "Mạnh Kỳ bất đắc dĩ đáp."
+    },
+    "55": {
+      "issue": "Cụm từ 'rời đi bí mật' lậm cấu trúc Hán.",
+      "suggestion": "lén lút rời đi"
+    },
+    "59": {
+      "issue": "Từ 'nghiêm trọng' dùng chưa chính xác trong ngữ cảnh này (phải là vẻ mặt nghiêm trọng/nói với vẻ nghiêm nghị).",
+      "suggestion": "Trương Viễn Sơn vẻ mặt ngưng trọng nói"
+    }
+  }
+}

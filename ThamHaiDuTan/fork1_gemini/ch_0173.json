@@ -1,0 +1,45 @@
+{
+  "id": 173,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhảy ngôi: Fanna được xưng là 'nàng' ở các câu trước, bỗng chuyển thành 'cô' ở đây.",
+      "suggestion": "Thay 'cô' thành 'nàng'."
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi: Fanna được xưng là 'nàng' ở các câu trước, bỗng chuyển thành 'cô' ở đây.",
+      "suggestion": "Thay 'cô' thành 'nàng'."
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi: Fanna được xưng là 'nàng' ở các câu trước, bỗng chuyển thành 'cô' ở đây.",
+      "suggestion": "Thay 'Cô' thành 'Nàng'."
+    },
+    "25": {
+      "issue": "Dùng từ 'thư viện' cho 档案馆 (đề tiêm quán/phòng lưu trữ) chưa chuẩn bằng 'phòng lưu trữ' hoặc 'cục lưu trữ' trong bối cảnh nhà thờ/thẩm phán đoàn.",
+      "suggestion": "phòng lưu trữ"
+    },
+    "32": {
+      "issue": "Dùng từ 'thư viện' cho 大教堂的档案馆 chưa chính xác.",
+      "suggestion": "phòng lưu trữ của Đại Thánh Đường"
+    },
+    "35": {
+      "issue": "Dùng từ 'thư viện' cho 档案馆.",
+      "suggestion": "phòng lưu trữ"
+    },
+    "37": {
+      "issue": "Dùng từ 'thư viện' cho 档案馆.",
+      "suggestion": "phòng lưu trữ"
+    },
+    "39": {
+      "issue": "Dùng từ 'thư viện' cho 档案馆.",
+      "suggestion": "phòng lưu trữ"
+    },
+    "44": {
+      "issue": "Lỗi chính tả 'Nồng thở'",
+      "suggestion": "Hơi thở"
+    }
+  }
+}

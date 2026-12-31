@@ -1,0 +1,105 @@
+{
+  "id": 158,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 5,
+  "flagged_count": 24,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'liễu絮' chưa thuần Việt hoặc để lẫn chữ Hán.",
+      "suggestion": "tựa như tơ liễu"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '天外奇石' chưa dịch.",
+      "suggestion": "thiên ngoại kỳ thạch"
+    },
+    "4": {
+      "issue": "Cụm từ 'di hận' mang nặng văn phong Hán Việt cứng nhắc.",
+      "suggestion": "vô cùng tiếc nuối"
+    },
+    "5": {
+      "issue": "Đại từ nhân xưng 'bản thân ta cũng vậy' hơi lủng củng và lệch văn phong.",
+      "suggestion": "ta đây cũng chẳng kém!"
+    },
+    "6": {
+      "issue": "Cụm 'cô kiếm thiên hạ' Hán Việt sốngượng, 'tâu báo sư phụ' không hợp bối cảnh giang hồ võ hiệp.",
+      "suggestion": "một kiếm tung hoành thiên hạ, đã bẩm báo sư phụ"
+    },
+    "7": {
+      "issue": "Dùng từ 'di truyền Ma Chủ' không chính xác trong ngữ cảnh võ hiệp (phải là truyền thừa).",
+      "suggestion": "truyền thừa của Ma Chủ"
+    },
+    "11": {
+      "issue": "Cụm 'an kiếm' (按剑) dịch sai nghĩa (phải là đặt tay lên chuôi kiếm hoặc đè kiếm), 'hàn hãn' dùng từ Hán Việt thô.",
+      "suggestion": "Mạnh Kỳ xách kiếm thong thả mà đi... mồ hôi lạnh túa ra"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Cụm 'cướp công' và 'chiến chiến kinh kinh' dịch thô, sai sắc thái.",
+      "suggestion": "vừa sợ hãi không dám ra tay trước, lại cũng chẳng dám quay đầu bỏ chạy, trong lòng run lẩy bẩy"
+    },
+    "15": {
+      "issue": "Dùng từ 'di truyền' thay vì 'truyền thừa', 'cuối Nhân Bảng' nghe ngang.",
+      "suggestion": "truyền thừa chân ý cấp Pháp Thân... sát mép Nhân Bảng"
+    },
+    "17": {
+      "issue": "Câu hỏi tu từ 'Ai không che đậy kín mít...' dịch lủng củng, lậm văn phong Trung.",
+      "suggestion": "Có ai mà không giấu giếm thật kỹ, không để cho bất cứ kẻ nào biết chứ?"
+    },
+    "18": {
+      "issue": "Cụm 'nhẹ nhàng một đanh' sai ngữ pháp tiếng Việt.",
+      "suggestion": "búng nhẹ lên thân kiếm"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '悠' chưa dịch.",
+      "suggestion": "Nhưng dù là vậy, ý vị cũng rất kéo dài, uy lực không thể xem nhẹ."
+    },
+    "32": {
+      "issue": "Dịch nhầm '抢攻' (tấn công phủ đầu/ra tay trước) thành 'tranh công'.",
+      "suggestion": "Đối mặt với tình huống này, trong cuộc giao phong tinh thần và áp chế khí thế, đối phương rõ ràng rơi vào hạ phong, tâm linh xuất hiện sơ hở. Quyền này lại chủ động tấn công, mâu thuẫn với ý vị \"bất tranh\", đã để lộ ra một sơ hở vốn không nên có!"
+    },
+    "34": {
+      "issue": "Dịch nhầm '抢攻' (tấn công phủ đầu) thành 'tranh công'.",
+      "suggestion": "Điều này khiến Hoa Luân chấn động lo lắng, đối mặt với quyền pháp khủng khiếp như vậy, hắn ta lại còn muốn ra tay trước."
+    },
+    "40": {
+      "issue": "Cụm từ 'hay có thể tranh một phen sống chết' dịch quá nặng nề và thêm thắt so với gốc '或有一拼之力' (hoặc có sức đánh một trận / có lẽ đủ sức so tài một phen).",
+      "suggestion": "hoặc có lẽ đủ sức đánh một trận."
+    },
+    "45": {
+      "issue": "Từ 'phi tiêu thường không được sắc bén' dịch chưa mượt, '普通飞镖' là phi tiêu bình thường/thông thường.",
+      "suggestion": "ngoài chút bạc ra, chỉ có phi tiêu bình thường không phải lợi khí và một bình dường như là mê dược."
+    },
+    "50": {
+      "issue": "Cụm 'từ từ thu hồi, thì trên mu bàn tay trái đang đeo sau lưng' dịch lủng củng và dùng từ 'đeo' không hợp lý cho bộ phận cơ thể.",
+      "suggestion": "đang định thu hồi, thì ở mu bàn tay trái giấu phía sau lưng, những vết sấm tím ngắt tự nổi lên."
+    },
+    "53": {
+      "issue": "Câu 'tựa như thương mâu quất đánh như trường đao phách chém' bị lặp từ và cứng nhắc cấu trúc.",
+      "suggestion": "tựa như thương mâu quất xuống lại giống trường đao chém tới"
+    },
+    "60": {
+      "issue": "Cụm 'lâu lâu không nói lời nào' nghe lủng củng, thuần Việt hơn nên dùng 'lặng im hồi lâu'.",
+      "suggestion": "Người phụ nữ khoác lụa trắng ngồi ngay ngắn trong điện, khí chất cao nhã, phiêu phiêu tựa tiên, bị thanh trường đao kinh động, ngưng mục nhìn sang, lặng im hồi lâu."
+    },
+    "62": {
+      "issue": "Từ 'minh ngộ' là từ Hán Việt dịch thô, ngữ cảnh này nên dùng 'bừng tỉnh' hoặc 'chợt hiểu'.",
+      "suggestion": "“Đây là huyết mạch của Lôi Thần thời Thần Thoại…” Mạnh Kỳ chợt hiểu ra."
+    },
+    "63": {
+      "issue": "Cụm 'di truyền Lôi Thần' hoặc 'thừa kế Lôi Thần' chính xác hơn, và văn phong võ hiệp thường dùng 'chân ý' thay vì 'di truyền'. Nguyên văn là '雷神传承' (Lôi Thần truyền thừa).",
+      "suggestion": "Kỳ thạch ngoài trời trông như không hề thay đổi, nhưng Mạnh Kỳ biết bên trong chỉ còn sót lại chút dấu vết, phần cốt lõi chân ý bị khuyết thiếu mà Hoa Luân cùng bọn người không thể đoạt được, giờ đã thuộc về bản thân mang ấn ký Lôi Thần của hắn."
+    },
+    "65": {
+      "issue": "Cụm 'sự thật đã tiếp nhận một phần di truyền Lôi Thần' lậm cấu trúc Hán và dịch chưa mượt '传承'.",
+      "suggestion": "Tuy La Giáo nhân thủ đông đảo, Cố Tiểu Tang không phải việc gì cũng tự tay làm lấy, nhưng giờ tin tức đã truyền về, nàng rất có khả năng đích thân tới. Xét thấy Giang Chỉ Vi sáu khiếu đã có thể chém giết cửu khiếu, thì Cố Tiểu Tang có lẽ đã đạt bát khiếu hoặc cửu khiếu, giết Hoa Thiên Ca, Ninh Ki Đạo cùng bọn người chẳng phải chuyện khó. Trừ phi thông báo cho Chân Nhất Môn, mời Ngoại Cảnh tới giăng bẫy, nhưng với thân phận hiện tại của hắn, việc thu được một phần Lôi Thần truyền thừa, cùng thực trạng Chân Võ Phái giao hảo với Thiếu Lâm, lại không thích hợp làm chuyện này. Vì vậy…"
+    },
+    "66": {
+      "issue": "Cụm 'yếu sự' là từ Hán Việt ít dùng trong văn xuôi tiếng Việt, nên đổi thành 'việc quan trọng' hoặc 'chuyện gấp'.",
+      "suggestion": "Sắc mặt Mạnh Kỳ nghiêm lại, chắp tay vái Hoa Luân: “Tại hạ còn có việc quan trọng, xin cáo từ, không xem kỳ thạch nữa.”"
+    }
+  }
+}

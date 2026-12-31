@@ -1,0 +1,41 @@
+{
+  "id": 452,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ 'Chấp Pháp' cho Fanna là chưa chuẩn xác, nhân vật này là 审判官 (Thẩm Phán Quan / Thẩm phán).",
+      "suggestion": "Vị thẩm phán chuyên đối phó với dị đoan và tà ma này..."
+    },
+    "10": {
+      "issue": "Dùng 'ánh mắt liếc' nghe hơi văn nói lủng củng.",
+      "suggestion": "Nhưng đúng lúc đó, khóe mắt anh chợt bắt gặp thứ gì đó."
+    },
+    "15": {
+      "issue": "Đại từ xưng hô 'ngài' không khớp vì Fanna đang nói chuyện với Duncan (hoặc nhắc về người khác), nhưng ở đây là Fanna đang đối thoại/nhắc lại lời Duncan. Xem lại ngữ cảnh: 'ngài vừa nhắc đến' (chỉ Duncan), nhưng trong câu gốc CN là 你 (anh/ngài tùy quy ước, nhưng ở đây Duncan đang đứng ngay đó).",
+      "suggestion": "À, là chiếc chìa khóa mà anh vừa nhắc đến..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '凑' chưa dịch.",
+      "suggestion": "Alice tò mò thò đầu lại gần, bám lấy cánh tay Duncan..."
+    },
+    "38": {
+      "issue": "Lọt tiếng Anh 'fidget'",
+      "suggestion": "Duncan đang nghịch chiếc chìa khóa vừa được chuyển đến tay mình trên Tàu Mất Tích"
+    },
+    "44": {
+      "issue": "Dịch sai tên riêng/lọt tiếng Anh (Boiling Gold) đối với 沸金 (kim sôi).",
+      "suggestion": "Sửa 'mỏm Boiling Gold' thành 'mỏ kim sôi' hoặc 'mỏ Phí Kim'."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc (坦然) vào câu tiếng Việt.",
+      "suggestion": "Sửa 'bình thản và坦然 thừa nhận' thành 'bình thản và thản nhiên thừa nhận'."
+    },
+    "55": {
+      "issue": "Nhảy ngôi đại từ: xưng hô trong bản dịch là 'ngài' nhưng câu trước đó Duncan và Agatha nói chuyện dùng 'ngươi - ta' hoặc 'cô - tôi' (ở câu 44-48). Cần kiểm tra lại toàn mạch xưng hô cho khớp.",
+      "suggestion": "Xem xét lại đại từ xưng hô cho nhất quán."
+    }
+  }
+}

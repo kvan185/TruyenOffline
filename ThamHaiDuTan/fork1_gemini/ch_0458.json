@@ -1,0 +1,29 @@
+{
+  "id": 458,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhân xưng không đồng nhất với phần trước (anh/hắn). Đoạn trên dùng 'anh', đoạn này đổi thành 'hắn'.",
+      "suggestion": "Trong lúc suy tư, anh bất giác nhấc mí mắt lên, ánh mắt rơi vào A Cẩu."
+    },
+    "28": {
+      "issue": "Dùng từ 'làm nũng' không phù hợp với ngữ cảnh 雪莉 đang sợ hãi và kêu ca về việc bị bắt làm bài tập.",
+      "suggestion": "mếu máo"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch (揣 đoán).",
+      "suggestion": "đoán mò"
+    },
+    "45": {
+      "issue": "Cụm từ 'bị Thần Trí tuệ chính thức từ chối cửa vào' dịch hơi thô và lủng củng, sai cấu trúc tự nhiên.",
+      "suggestion": "bị Thần Trí Tuệ từ chối thẳng thừng"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 82,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Có chữ Trung Quốc lọt vào văn bản dịch ở cuối câu.",
+      "suggestion": "Đổi '多出' thành 'xuất hiện thêm' hoặc 'thêm'."
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Còn sót dấu '**'; Lọt dấu hoa thị (**) chưa được dịch ở cuối câu.",
+      "suggestion": "Thay thế dấu ** bằng 'tâm ma' hoặc từ ngữ phù hợp nghĩa."
+    },
+    "21": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Tên binh khí 'Trần Di Băng Đao' dịch chưa chuẩn xác từ '蝉翼冰刀' (Thiền Dực Băng Đao - Dao băng cánh ve).",
+      "suggestion": "Thiền Dực Băng Đao"
+    },
+    "37": {
+      "issue": "Cụm 'thiện năng chế ngự chúng' còn lậm cấu trúc Hán Việt, vế sau 'cần đối phó là' bị thiếu từ.",
+      "suggestion": "giỏi khắc chế chúng... cần đối phó vẫn là..."
+    },
+    "61": {
+      "issue": "Câu 'hắn hướng Lục Đạo Luân Hồi Chi Chủ đặt ra vấn đề này' bị lậm cấu trúc Hán ngữ (向...提出).",
+      "suggestion": "Vì vậy, hắn đặt vấn đề này với Lục Đạo Luân Hồi Chi Chủ, xem có thể xin trước một cơ hội vào lại không gian giữa chừng hay không."
+    },
+    "66": {
+      "issue": "Dịch sai tên bí kíp '易筋锻骨篇' thành 'Di Cốt Đoạn Cốt Biên' (đúng phải là Dịch Cân Đoạn Cốt Thiên/Phần).",
+      "suggestion": "Tiếp đó, hắn bảo Lục Đạo Luân Hồi Chi Chủ đưa Dịch Cân Đoạn Cốt Thiên, Thiên Thông Hoàn v.v. đến hốc cây bồ đề trong viện Huyền Bi."
+    },
+    "70": {
+      "issue": "Bản dịch thừa chữ 'xin,' lặp lại không tự nhiên.",
+      "suggestion": "PS: Cầu phiếu Tam Giang, cầu đề cử."
+    }
+  }
+}

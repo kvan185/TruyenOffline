@@ -1,0 +1,13 @@
+{
+  "id": 266,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "62": {
+      "issue": "Từ '藏品' gốc nghĩa là 'vật sưu tầm', dịch thành 'tác phẩm' làm lệch nghĩa gốc.",
+      "suggestion": "Anh nâng \"vật sưu tầm\" trước mặt lên, chăm chú nhìn vào phần đáy của thành bang Pland."
+    }
+  }
+}

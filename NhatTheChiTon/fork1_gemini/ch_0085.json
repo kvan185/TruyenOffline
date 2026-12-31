@@ -1,0 +1,113 @@
+{
+  "id": 85,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 1,
+  "flagged_count": 26,
+  "flagged": {
+    "2": {
+      "issue": "Cụm từ 'cao nguyên cát' lặp lại nhiều lần, dịch chưa thoát nghĩa của '沙漠、戈壁' (sa mạc, gô bích/hoang mạc). 戈壁 là gô bích hoặc sa mạc đá, không phải cao nguyên cát.",
+      "suggestion": "trong đó chỉ riêng những sa mạc và vùng gô bích trải dài vạn dặm đã có..."
+    },
+    "3": {
+      "issue": "Câu văn tiếng Việt lủng củng, dùng từ 'từng... từng...' lặp lại và cấu trúc Hán Việt 'cao thủ Ngoại Cảnh từng du lịch Tây Vực từng nói'.",
+      "suggestion": "Trước đây, từng có cao thủ Ngoại Cảnh du lịch Tây Vực nói rằng..."
+    },
+    "4": {
+      "issue": "Cụm 'Lục Phái Trì Kiếm' đảo ngược trật tự hoặc chưa chuẩn tên (持剑六派 -> Lục đại phái cầm kiếm hoặc Lục phái kiếm đạo).",
+      "suggestion": "“Tuyết Sơn Phái” trong sáu phái cầm kiếm..."
+    },
+    "7": {
+      "issue": "'mùa thu cao' là dịch thô từ '秋高之时' (tiết trời thu cao khí sảng / mùa thu trời cao mây tạnh).",
+      "suggestion": "Từ khi rời Thiếu Lâm vào độ thu sang..."
+    },
+    "9": {
+      "issue": "'trên tập' là dịch máy từ '集上' (trên chợ / trong trấn). 'Lưu Sa Tập' là tên trấn (集).",
+      "suggestion": "Người qua lại trong trấn rất ít..."
+    },
+    "11": {
+      "issue": "'鲜于中原百姓' dịch là 'khác xa với' là chưa sát, '鲜于' nghĩa là hiếm khi thấy ở / ít có ở.",
+      "suggestion": "Ít khi thấy ở dân chúng Trung Nguyên..."
+    },
+    "12": {
+      "issue": "'nhìn không kịp' nghe lủng củng.",
+      "suggestion": "Mạnh Kỳ nhìn hoa cả mắt..."
+    },
+    "18": {
+      "issue": "'Quầy hàng' không hợp bối cảnh quán trọ, '账薄' sai chính tả (sổ sách phải là 账本).",
+      "suggestion": "Mạnh Kỳ đi đầu nhìn thấy quầy tính tiền, nó nằm ngay bên cửa..."
+    },
+    "19": {
+      "issue": "'Quản gia' là người quản lý gia đình/điền trang, ở quán trọ phải gọi là 'chưởng quỹ'.",
+      "suggestion": "Chưởng quỹ là một người phụ nữ mặc váy đen..."
+    },
+    "21": {
+      "issue": "Dịch 掌柜的 là 'quản gia' là sai ngữ cảnh (quản gia là người quản lý phủ đệ, đây là quán trọ, phải gọi là chưởng quỹ hoặc bà chủ/tiểu thư tùy ngữ cảnh).",
+      "suggestion": "chưởng quỹ"
+    },
+    "33": {
+      "issue": "Từ '划拳' trong ngữ cảnh quán trọ giang hồ là trò chơi múc/đố tay (năm mươi mười, tam sao thất bản...), dịch là 'bài bạc' là không chính xác.",
+      "suggestion": "múa tay thi tài uống rượu"
+    },
+    "39": {
+      "issue": "Dịch 掌柜的 là 'quản gia' lặp lại lỗi ở câu 21.",
+      "suggestion": "chưởng quỹ"
+    },
+    "41": {
+      "issue": "Dịch '掌柜' là 'quản gia' chưa chuẩn xác bằng 'chưởng quỹ' hoặc 'chủ quán'.",
+      "suggestion": "Người phụ nữ mặc váy đen, có thể là chủ quán, cũng có thể là bà chủ..."
+    },
+    "47": {
+      "issue": "'青头小子' dịch 'thằng nhóc đầu xanh' là sai nghĩa (trong giang hồ chỉ thanh niên non nớt, chưa trải đời).",
+      "suggestion": "Đừng nói chuyện với ta, ta sắp khóc vì cười rồi, thằng nhóc vắt mũi chưa sạch nào vậy?"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Lậm cấu trúc Hán '为师没用' thành 'tại sư không dùng', tiếng Việt xưng hô phải là 'vi sư'.",
+      "suggestion": "...vi sư không dùng Thiên Nhãn Thông xem qua, nên không rõ lắm."
+    },
+    "57": {
+      "issue": "Tương tự câu trên, '为师得做' dịch thành 'Tại sư phải làm' là sai vai vế và cách xưng hô.",
+      "suggestion": "...vi sư phải làm khóa tối, các con cũng đừng lơ là."
+    },
+    "60": {
+      "issue": "Tổ Khố là dịch sai từ Tổ Quý/Tổ Khố, trong võ hiệp phải là Tổ Khỏa hoặc giữ nguyên Tổ Quý, nhưng chuẩn xác cho 祖窍 là Tổ Khiếu.",
+      "suggestion": "Mạnh Kỳ không luyện tập võ công khác, mà chỉ ý thủ Tổ Khiếu, chân khí thượng hành, từ từ kích thích huyệt đạo huyền quan này."
+    },
+    "61": {
+      "issue": "Nhãn Khố là dịch sai từ Nhãn Khiếu (眼窍).",
+      "suggestion": "Trong gần nửa năm qua, Mạnh Kỳ đã ngưng luyện xong ba huyệt đạo còn lại của Nhãn Khiếu, chỉ chờ mấy ngày nữa điều lý thân tâm, tìm cơ hội dùng “Thiên Thung Hoàn” để đột phá."
+    },
+    "62": {
+      "issue": "Dịch sai Dịch Kinh Đốn Cốt, nguyên tác là 易筋锻骨篇 (Dịch Cân Đoạn Cốt Thiên/Phần). Tương tự, Nhãn Khố ở đây cũng là dịch sai của Nhãn Khiếu.",
+      "suggestion": "“Bổ Phong Tróc Ảnh” của hắn đã nhập môn, “Dịch Cân Đoạn Cốt Thiên” cũng luyện xong mấy đoạn đầu, dù cảnh giới chưa đột phá, nhưng võ công như Kim Chung Tráo, La Hán Quyền cũng tăng thêm ba phần uy lực. Điều đáng mừng hơn là sau khi tu luyện “Dịch Cân Đoạn Cốt Thiên”, Mạnh Kỳ cảm thấy việc ngưng luyện huyệt đạo dễ dàng hơn nhiều, thậm chí cả Nhãn Khiếu hư vô, ẩn hiện kia, dường như cũng có thể nắm bắt được chút ít."
+    },
+    "63": {
+      "issue": "Lỗi dịch sai Dịch Kinh Đốn Cốt và Nhãn Khố.",
+      "suggestion": "Vì vậy, sau khi ngưng luyện huyệt đạo xong, Mạnh Kỳ không vội dùng “Thiên Thung Hoàn” để đột phá, mà kiên nhẫn tiếp tục tu luyện “Dịch Cân Đoạn Cốt Thiên”, cho đến gần đây khi Nhãn Khiếu ngày càng dễ nắm bắt, hắn mới bắt đầu chuẩn bị việc đột phá."
+    },
+    "65": {
+      "issue": "Dịch sai 易筋锻骨篇 thành Dịch Kinh Đốn Cốt.",
+      "suggestion": "Còn “Huyễn Hình Đại Pháp”, khi Mạnh Kỳ bắt đầu tu luyện, hoàn toàn không có phản ứng, một vòng xong, toàn thân vô cùng mệt mỏi, tinh thần trở nên uể oải. Nhưng theo thời gian, mỗi ngày kiên trì, cùng với sự cải thiện chậm chạp của “Dịch Cân Đoạn Cốt Thiên”, Mạnh Kỳ dần cảm thấy giữa hai mày căng tức, như có thứ gì đang ủ nung."
+    },
+    "66": {
+      "issue": "Tổ Khố là dịch sai.",
+      "suggestion": "Đây là điều tốt, nhưng cũng không hẳn là tốt, vì đó là ảo giác sinh ra sau khi Tổ Khiếu giữa hai mày bị kích thích. Nếu say mê vào đó, rất dễ đi hỏa nhập ma. Tuy nhiên, việc xuất hiện ảo giác này cũng có nghĩa là “Huyễn Hình Đại Pháp” của Mạnh Kỳ đã bắt đầu nhập môn."
+    },
+    "71": {
+      "issue": "Tổ Khố là dịch sai.",
+      "suggestion": "“Ha ha, ‘Huyễn Hình Đại Pháp’ tiểu thành.” Trong lòng Mạnh Kỳ vô cùng đắc ý. Đây là trình độ của Hàn Sứ, có thể dùng nguyên thần từ Tổ Khiếu giữa hai mày cảm ứng được vạn vật xung quanh, và nhẹ nhàng quấy nhiễu giác quan của người khác."
+    },
+    "73": {
+      "issue": "Từ 'nghi hoặc' (怀疑/疑惑 ở đây mang sắc thái hoang mang, thắc mắc, tự hỏi nhiều hơn là nghi ngờ kiểu trinh thám) nhưng dịch 'nghi hoặc đứng dậy' nghe hơi cứng.",
+      "suggestion": "“Tu luyện ở Chủ Thế Giới quả thực nhanh hơn thế giới của lão Đoạn và bọn họ nhiều lắm...” Mạnh Kỳ ngẩn ngơ đứng dậy, rồi nhìn quanh, chuẩn bị bắt đầu nỗ lực trốn thoát lần thứ một trăm lẻ ba."
+    },
+    "75": {
+      "issue": "Tổ Khố là dịch sai.",
+      "suggestion": "Hắn vận khởi “Huyễn Hình Đại Pháp”, giữa hai mày căng tức, tinh thần ngoại tán, bao trùm lấy bản thân, rồi cẩn thận rón rén bước về phía cửa."
+    }
+  }
+}

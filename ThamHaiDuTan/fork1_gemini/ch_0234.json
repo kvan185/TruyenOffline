@@ -1,0 +1,49 @@
+{
+  "id": 234,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "14": {
+      "issue": "Đại từ nhảy ngôi: 'anh gửi sang' khi đối thoại giữa Tirian (nam) và em gái Lucrezia.",
+      "suggestion": "Không cần, quà em gửi sang lần nào cũng quái dị, anh còn muốn ngủ thêm mấy giấc ngon lành."
+    },
+    "15": {
+      "issue": "Sai tên riêng dịch từ 露克蕾西娅 thành Lucía và lỗi xưng hô (em gái hỏi anh nhưng tự xưng là 'cho em').",
+      "suggestion": "Lucrezia cũng chẳng bận tâm, chỉ tiện miệng hỏi tiếp: \"Thế anh đã mua thấu kính Linh Giới cho tôi chưa?\""
+    },
+    "20": {
+      "issue": "Đại từ 'Anh' chưa khớp sắc thái '提瑞安一脸严肃' với vai trò thủ lĩnh hải tặc, đồng thời đối thoại anh em bản gốc không xưng hô anh - em.",
+      "suggestion": "“Tôi đang cố hết sức,” Tirian nghiêm mặt, “Chắc chắn có cách nào khác ngoài việc cướp bóc.”"
+    },
+    "24": {
+      "issue": "Dịch '大海盗' thành 'Tên hải tặc lớn tuổi' là sai nghĩa. Chữ '大' ở đây mang ý chỉ đại hải tặc (hải tặc có tiếng tăm/lớn).",
+      "suggestion": "Đại hải tặc lau mồ hôi trên trán, dường như muốn nói gì đó..."
+    },
+    "31": {
+      "issue": "Dịch nhầm tên con vẹt '珀利' (Polly) thành 'Percy', và đổi xưng hô anh em.",
+      "suggestion": "“Anh, Polly đói à?”"
+    },
+    "32": {
+      "issue": "Dịch nhầm tên con vẹt '珀利' (Polly) thành 'Percy'.",
+      "suggestion": "“……Không đúng, nó hẳn là muốn truyền đạt thông tin khác, nhưng tin tức đã bị ai đó sửa đổi,” Tirian lập tức phản ứng lại. Là chủ nhân của Polly, anh ta quá đỗi quen thuộc với con vẹt lớn này..."
+    },
+    "53": {
+      "issue": "Dịch 亏欠 thành nợ nần là sai sắc thái (nghĩa là nợ ân tình/mắc nợ tình cảm).",
+      "suggestion": "Là vì cảm thấy thiếu sót nhiều hơn?"
+    },
+    "55": {
+      "issue": "Lỗi chính tả: 速来 phải là 素来.",
+      "suggestion": "Vị “nữ phù thủy biển cả” vốn luôn xuất hiện với hình ảnh lạnh lùng và bí ẩn..."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "“Cứu với” chưa lốt tính cách thịnh nᾯ nhờ vả cầu viện trong ngữ cảnh này.",
+      "suggestion": "“Giúp người với...”"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 512,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Đại từ nhảy ngôi: 'cô Lucy' không khớp với việc塔兰·艾尔是男性（前面提到中年精灵，后面称大师）。露克蕾西娅是女性，塔兰·艾尔是男性，这里塔兰·艾尔在自称或说话，原文是第一人称，VI误用代词或主谓混淆。",
+      "suggestion": "\"Hô... hô... Thưa cô Lucrèce, cô nói đúng... hô... có lẽ tôi cần một chút vận động thể chất...\" -> Lưu ý phân biệt xưng hô: Lucy là nữ (Lucrèce), Talan El là nam."
+    },
+    "10": {
+      "issue": "Đại từ nhảy ngôi: 'cô' gán cho Talan El ('duy trì các chỉ số sinh tồn của cô'). Talan El là nam.",
+      "suggestion": "\"Tôi không nghĩ ông có chú ý đến dinh dưỡng — 'Bữa ăn duy trì sinh hiệu' chỉ có tác dụng duy trì các chỉ số sinh tồn của ông,\" Lucy nói..."
+    },
+    "36": {
+      "issue": "Đại từ \"người sau\" (后者) ở đây dễ gây lú lẫn trong tiếng Việt xem đang chỉ ai (Nina hay Duncan).",
+      "suggestion": "Trong đôi mắt Nina đã lờ mờ có ánh sáng vàng nhạt gợn sóng."
+    },
+    "52": {
+      "issue": "Cụm 'đang ủ men' nghe không tự nhiên khi dịch từ '酝酿' (đang ấp ủ/nung nấu) trong ngữ cảnh ánh sáng sao.",
+      "suggestion": "hào quang của ngôi sao đang nung nấu trong ngọn lửa ấy."
+    }
+  }
+}

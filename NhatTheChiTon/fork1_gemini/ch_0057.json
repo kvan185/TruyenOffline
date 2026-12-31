@@ -1,0 +1,101 @@
+{
+  "id": 57,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 8,
+  "flagged_count": 23,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm xưng hô '师侄' (sư điệt) thành 'sư đệ'. Chân Thường là đệ tử thế hệ Chân, các tăng nhân thế hệ Huyền gọi là sư điệt.",
+      "suggestion": "“Sư điệt Chân Thường?”"
+    },
+    "5": {
+      "issue": "Xưng hô '玄悲师侄' dịch là 'sư đệ Huyền Bi' là sai quan hệ vai vế trong phái Thiếu Lâm (Vô Đức bề trên gọi Huyền Bi là sư điệt).",
+      "suggestion": "“Sư điệt Huyền Bi, chuyện này liên quan cực kỳ sâu xa, phải lập tức tâu lên Phương trượng, ngươi ở lại đây canh chừng.”"
+    },
+    "8": {
+      "issue": "Lặp lại lỗi dịch '师侄' thành 'sư đệ'.",
+      "suggestion": "“Sư điệt Huyền Bi, trước khi điều tra rõ ràng, phải để hai đệ tử của ngươi tạm thời tách khỏi người khác, tự cư ở một viện.”"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung '委屈' trong ngoặc.",
+      "suggestion": "“A Di Đà Phật. Chân Định, Chân Tuệ, phải phiền các ngươi chịu uất ức một lát..."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung '凑' chưa dịch.",
+      "suggestion": "...hắn giả vờ rất thân thiết với Chân Diệu, tiến lại gần nói..."
+    },
+    "21": {
+      "issue": "Còn sót dấu '**'; Còn sót chữ Hán '自甘堕落' chưa dịch.",
+      "suggestion": "“Chân Thường sư huynh chỉ nói mình đã phạm phải tội lỗi, phá vỡ thanh quy, tự nguyện sa ngã, nhưng không nói cụ thể là tội lỗi gì.”"
+    },
+    "24": {
+      "issue": "Lỗi chính tả 'hợp lý trong ngữ cảnh': '清理之中' (thanh lý chi trung) trong võ hiệp thường là '情理之中' (tình lý trong đó/đương nhiên).",
+      "suggestion": "“Kim Cương Tự?” Mạnh Kỳ kinh ngạc lặp lại, hóa ra lại là Kim Cương Tự! Quả thực là ngoài dự liệu, nhưng lại nằm trong tình lý!"
+    },
+    "25": {
+      "issue": "Câu tiếng Việt bị đứt quãng đoạn cuối do lỗi OCR/nguồn gốc '他能拿什么真常？' (Hắn dùng thứ gì để nắm thóp Chân Thường?).",
+      "suggestion": "Tuy nhiên, việc Chân Vĩnh có thể trộm kinh dễ dàng đến vậy vẫn khiến người ta cảm thấy sự việc mờ mịt khó lường, hắn dùng thứ gì để uy hiếp Chân Thường?"
+    },
+    "31": {
+      "issue": "Dịch sai tên chưởng pháp: '般若掌' là Bát Nhã Chưởng, không phải Bồ Đề Chưởng (Bồ Đề là 菩提).",
+      "suggestion": "Hóa ra chưởng pháp bao hàm thiên địa, phong ấn mọi biến hóa kia chính là Bát Nhã Chưởng, quả nhiên danh bất hư truyền!"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '饶'",
+      "suggestion": "Mặt chữ '饶有兴致' bị sót chữ Hán, đổi thành 'thú vị' hoặc 'đầy hứng thú'."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '几'",
+      "suggestion": "Sót chữ Hán '几', sửa thành 'vài phần'."
+    },
+    "61": {
+      "issue": "Dịch cụm '强弩之末' thành 'kiệt sức như cung nỏ hết sức' bị lặp nghĩa và trúc trắc.",
+      "suggestion": "Trương Tông Hiến cùng thê tử cũng đã nỏ mạnh hết đà, chạy cũng không thoát, nhưng tên sa-môn xuất hiện khó hiểu này mới thực sự khiến người ta lo lắng!"
+    },
+    "62": {
+      "issue": "Dùng từ 'đao giới' (sai thứ tự Hán Việt và sai thuật ngữ vũ khí) và 'ý đồ ám sát'.",
+      "suggestion": "Hắn quyết đoán cực nhanh, chỉ trong chớp mắt đã sát đến trước mặt Mạnh Kỳ, giới đao chém xiên, hung hãn dị thường, mang theo cảm giác đánh lén."
+    },
+    "63": {
+      "issue": "Dùng 'đao giới' thay vì 'giới đao', và 'nặng nhẹ' có thể mượt hơn.",
+      "suggestion": "Mạnh Kỳ có ý muốn thử xem cao thủ thế giới này nông sâu thế nào, khẽ nghiêng đầu, nhìn giới đao rơi xuống vai."
+    },
+    "64": {
+      "issue": "Dùng từ 'hỉ sắc' nghe không thuần Việt trong ngữ cảnh văn xuôi.",
+      "suggestion": "Nam nhân đeo mặt nạ khỉ thấy Mạnh Kỳ vẫn ngồi đờ ra, dường như không kịp trở tay, trong lòng không khỏi mừng rỡ, vô cùng hài lòng với quyết định của mình, tay lại bồi thêm mấy phần lực, toàn tâm toàn ý, thề sẽ chém kẻ phá hoại này thành hai mảnh."
+    },
+    "66": {
+      "issue": "Dùng 'đao giới'.",
+      "suggestion": "Hắn cảm thấy mình chém trúng sắt thép, chém trúng cự thạch, căn bản không thể tiến thêm tấc nào, lực phản chấn truyền đến, suýt chút nữa khiến hắn không giữ nổi giới đao."
+    },
+    "69": {
+      "issue": "Lỗi dịch tên chiêu thức và nhân vật: 'Đồ tử công' và lộn xộn danh xưng của Huyền Bi.",
+      "suggestion": "Chuyện này chẳng phải quá đáng sợ sao? E rằng có thể sánh ngang với 'Đồng tử công' thuần dương bốn mươi năm của Thần tăng Huyền Bi phái Pháp Khổ! Hắn chính là một trong Thất Đại Tông Sư thiên hạ!"
+    },
+    "71": {
+      "issue": "Cụm 'từ bên dưới bên cạnh' dịch thừa và lủng củng.",
+      "suggestion": "Hắn hồn bay phách lạc, quay đầu bỏ chạy còn nhanh hơn lúc xông tới, nhưng lúc này, một đạo đao quang từ góc dưới đánh tới, góc độ quái dị, phong tỏa con đường trốn chạy đầu tiên của hắn."
+    },
+    "77": {
+      "issue": "Cụm 'một trong Thập Nhị Thú nhân tiện cơ hội' đọc bị ngọng và tối nghĩa.",
+      "suggestion": "Sau khi phóng ám khí, nam nhân được gọi là một trong Thập Nhị Thú nhân cơ hội vượt qua Mạnh Kỳ, chuẩn bị nhảy xuống đại giang, hắn căn bản chưa từng nghĩ ám khí này có thể phá được công phu hoành luyện đáng sợ như vậy, chỉ muốn làm phân tâm đối phương để tìm cơ hội thoát thân."
+    },
+    "78": {
+      "issue": "Dùng 'trong lòng một hỉ' rất lậm văn convert.",
+      "suggestion": "Sóng nước cuồn cuộn vỗ vào thành thuyền, nam nhân thầm mừng trong bụng, vừa định nhảy xuống, nhưng đúng lúc này, một thanh giới đao từ góc độ hắn không thể tưởng tượng nổi chém tới, trực tiếp rạch rách hạ bàn hắn."
+    },
+    "81": {
+      "issue": "Bản dịch tự thêm từ 'vào bao' không có trong nguyên tác '收回了戒刀'",
+      "suggestion": "Mạnh Kỳ quay lưng về phía hắn, thu giới đao lại, vẻ ngoài ung dung phong độ..."
+    }
+  }
+}

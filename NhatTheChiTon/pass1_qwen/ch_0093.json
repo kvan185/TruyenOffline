@@ -1,0 +1,328 @@
+{
+  "id": 93,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 6,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 26,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 30,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    },
+    {
+      "id": 35,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 38,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 42,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 43,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第九章 小伙伴们的主意",
+      "vi": "Chương 9: Chủ Ý Của Các Đồng Bạn"
+    },
+    {
+      "id": 1,
+      "cn": "乳白的光芒洒落，浸润着孟奇的身体，就像甘霖降临于久旱的地方，复苏著万物。",
+      "vi": "Ánh sáng trắng ngà rưới xuống, thấm đẫm thân thể Mạnh Kỳ, tựa như mưa ngọt giáng xuống vùng đất khô hạn lâu ngày, khiến vạn vật hồi sinh."
+    },
+    {
+      "id": 2,
+      "cn": "疼痛急速消失，丹田重新温润，孟奇精神恢复，赶紧对六道轮回之主道：“治疗用的善功从我身上扣除，我用金钟罩前四关和‘舍身诀’换。”",
+      "vi": "Đau đớn nhanh chóng tiêu tan, đan điền trở nên ấm áp, tinh thần Mạnh Kỳ phục hồi, vội vàng nói với Lục Đạo Luân Hồi Chi Chủ: “Thiện Công dùng để trị thương hãy trừ từ trên người ta, ta dùng bốn quan đầu của Kim Chung Tráo và ‘Xá Thân Quyết’ để đổi.”"
+    },
+    {
+      "id": 3,
+      "cn": "到了这种地步，孟奇也顾不得那么多了，反正六道轮回之主本身就有“金钟罩”和“舍身诀”，而江芷微身上的丹药，说不定是接下来轮回任务反败为胜的关键——能提前恢复一分实力，就是重要的筹码！",
+      "vi": "Đến nước này, Mạnh Kỳ cũng chẳng màng nhiều nữa, vốn dĩ Lục Đạo Luân Hồi Chi Chủ đã có sẵn “Kim Chung Tráo” và “Xá Thân Quyết”, mà đan dược trên người Giang Chỉ Vi, biết đâu lại là then chốt để xoay chuyển thế cờ trong nhiệm vụ luân hồi sắp tới — có thể khôi phục sớm một phần thực lực, chính là quân bài quan trọng!"
+    },
+    {
+      "id": 4,
+      "cn": "唉，不太重要的原则果然容易屈服于现实，还好没有触及自己的底线……孟奇暗暗唏嘘了一把，对师父有点内疚。",
+      "vi": "Hừ, những nguyên tắc không quá quan trọng quả nhiên dễ dàng khuất phục trước thực tại, may mà chưa chạm đến giới hạn của ta… Mạnh Kỳ thầm thở dài, trong lòng có chút áy náy với sư phụ."
+    },
+    {
+      "id": 5,
+      "cn": "“小和尚，不用见外，我准备了好几粒‘百草丹’。”江芷微劝阻道，百草丹是洗剑阁的疗伤灵药，胜过真武派的“草木生生丸”和少林“小还丹”，她实力日涨，即将下山游历，所以获得资格，去丹药阁领取了一瓶。",
+      "vi": "“Tiểu tăng, đừng khách sáo, ta đã chuẩn bị sẵn mấy viên ‘Bách Thảo Đan’.” Giang Chỉ Vi khuyên can, Bách Thảo Đan là linh dược trị thương của Tẩy Kiếm Các, hơn xa “Cảo Mộc Sinh Sinh Hoàn” của Chân Võ Phái và “Tiểu Hoàn Đan” của Thiếu Lâm, nàng thực lực ngày càng tăng, sắp xuống núi du lịch, nên được cấp phép, đến Đan Dược Các lĩnh một bình."
+    },
+    {
+      "id": 6,
+      "cn": "孟奇沉浮于乳白光芒之中，对江芷微等人摆了摆手：“能自己解决的时候，还是尽量自己解决吧，老实说，我对少林并没有太多归宿感，嘿嘿，这样用掉你们的人情太不值得了。”",
+      "vi": "Mạnh Kỳ chìm nổi trong ánh sáng trắng ngà, vẫy tay với Giang Chỉ Vi và mọi người: “Khi có thể tự giải quyết, thì vẫn nên tự giải quyết, thành thật mà nói, ta không có nhiều cảm giác thuộc về Thiếu Lâm,嘿嘿, dùng hết ân tình của các ngươi như vậy thật không đáng.”"
+    },
+    {
+      "id": 7,
+      "cn": "只是颇为对不起师父的关照，唉。",
+      "vi": "Chỉ là có chút áy náy với sự quan tâm của sư phụ, thở dài."
+    },
+    {
+      "id": 8,
+      "cn": "“怎么能叫用掉人情？大家乃生死之交，互相帮助是应有之义，真定师弟你不也分享了‘幻形大法’给我们，还指点我兑换？”张远山气度沉稳地说道。",
+      "vi": "“Sao lại gọi là dùng hết ân tình? Mọi người là bằng hữu sinh tử, giúp đỡ lẫn nhau là lẽ đương nhiên, Chân Định sư đệ chẳng phải cũng đã chia sẻ ‘Huyễn Hình Đại Pháp’ cho chúng ta, còn chỉ điểm cho ta cách đổi sao?” Trương Viễn Sơn nói với khí độ trầm ổn."
+    },
+    {
+      "id": 9,
+      "cn": "孟奇连忙道：“非也非也，正因为大家是生死之交，所以我才不想拿自己能够解决的问题麻烦你们，真到了需要你们帮忙的时候，我可不会客气，我脸皮一向很厚，哪怕非常危险，也会找你们相助。”",
+      "vi": "Mạnh Kỳ vội nói: “Không phải, không phải, chính vì mọi người là bằng hữu sinh tử, nên ta mới không muốn phiền các ngươi vì những vấn đề ta có thể tự giải quyết, thật sự đến lúc cần các ngươi giúp đỡ, ta tuyệt không khách sáo, mặt ta vốn dày, dù có nguy hiểm đến mấy, cũng sẽ tìm các ngươi giúp.”"
+    },
+    {
+      "id": 10,
+      "cn": "“比如，轮回任务之中，如果我再次受伤，芷微，你可不能吝啬百草丹啊。”",
+      "vi": "“Chẳng hạn, trong nhiệm vụ luân hồi, nếu ta lại bị thương, Chỉ Vi, ngươi không được keo kiệt Bách Thảo Đan đâu nhé.”"
+    },
+    {
+      "id": 11,
+      "cn": "他一边阐述自己的心态，一边隐晦地指出“百草丹”还有更重要的作用。",
+      "vi": "Hắn vừa bày tỏ tâm tư, vừa ẩn ý chỉ ra “Bách Thảo Đan” còn có tác dụng quan trọng hơn."
+    },
+    {
+      "id": 12,
+      "cn": "“好吧，小和尚，有你这番话，我就不坚持了。”江芷微笑了一声，收起“百草丹”瓶子。",
+      "vi": "“Được rồi, tiểu tăng, có lời ngươi nói vậy, ta không nài nỉ nữa.” Giang Chỉ Vi cười nhẹ, thu lại bình “Bách Thảo Đan”."
+    },
+    {
+      "id": 13,
+      "cn": "她和张远山、齐正言都知道孟奇出身杂役院，真正步入武道是从轮回世界开始，对少林没有归宿感很正常，所以也就不再阻止孟奇将两门功法换给六道轮回之主。",
+      "vi": "Nàng cùng Trương Viễn Sơn, Tề Chính Ngôn đều biết Mạnh Kỳ xuất thân từ Tạp Dịch Viện, thực sự bước vào võ đạo là từ thế giới luân hồi, việc không có cảm giác thuộc về Thiếu Lâm là bình thường, nên cũng không ngăn cản Mạnh Kỳ đổi hai bộ công pháp cho Lục Đạo Luân Hồi Chi Chủ nữa."
+    },
+    {
+      "id": 14,
+      "cn": "大家商量完毕，六道轮回之主的声音不出意外地响起：",
+      "vi": "Mọi người bàn bạc xong, tiếng nói của Lục Đạo Luân Hồi Chi Chủ vang lên như dự đoán:"
+    },
+    {
+      "id": 15,
+      "cn": "“疗伤耗费善功一百六十。”",
+      "vi": "“Trị thương tiêu hao một trăm sáu mươi Thiện Công.”"
+    },
+    {
+      "id": 16,
+      "cn": "“金钟罩前四关换取善功一百一十，舍身诀换取善功两百。”",
+      "vi": "“Đổi bốn quan đầu của Kim Chung Tráo lấy một trăm mười Thiện Công, Xá Thân Quyết lấy hai trăm Thiện Công.”"
+    },
+    {
+      "id": 17,
+      "cn": "“剩余善功一百五十。”",
+      "vi": "“Còn lại một trăm năm mươi Thiện Công.”"
+    },
+    {
+      "id": 18,
+      "cn": "乳白光芒点点消散，孟奇只觉右手如常，力量归来，差点感动得泪流满面。",
+      "vi": "Ánh sáng trắng ngà dần tan biến, Mạnh Kỳ chỉ thấy tay phải bình thường, sức mạnh trở lại, suýt nữa cảm động đến rơi nước mắt."
+    },
+    {
+      "id": 19,
+      "cn": "“咱又是一条好汉了！”",
+      "vi": "“Ta lại là một hảo hán rồi!”"
+    },
+    {
+      "id": 20,
+      "cn": "“安国邪，这次我会带着暴雨梨花针、红日镇邪刀回去的，你洗干净等著吧！”",
+      "vi": "“An Quốc Xà, lần này ta sẽ mang theo Bạo Vũ Lý Hoa Châm và Hồng Nhật Trấn Xà Đao trở về, ngươi rửa sạch thân xác mà chờ đi!”"
+    },
+    {
+      "id": 21,
+      "cn": "看到孟奇这幅陶醉激动的神情，江芷微忍俊不禁，噗嗤一笑：“小和尚，你好像过得蛮凄惨的啊，到底谁把你弄成刚才那鬼样子的？”",
+      "vi": "Thấy Mạnh Kỳ lộ vẻ say sưa kích động đến thế, Giang Chỉ Vi không nhịn được cười, bật lên một tiếng: “Tiểu hòa thượng, ngươi dường như sống khá bi thảm nhỉ, rốt cuộc là ai đã biến ngươi thành bộ dạng quỷ quái như lúc nãy?”"
+    },
+    {
+      "id": 22,
+      "cn": "孟奇回过神，压下丹田被毁，手臂被捏断的噩梦回忆，唏嘘道：“‘白头秃鹫’安国邪。”",
+      "vi": "Mạnh Kỳ hồi thần, đè nén lại ký ức ác mộng về đan điền bị hủy, cánh tay bị bóp gãy, thở dài thườn thượt: “‘Bạch Đầu Túc Cưu’ An Quốc Xà.”"
+    },
+    {
+      "id": 23,
+      "cn": "“你怎么跑到西域去了？”同为人榜有名的年轻高手，江芷微对安国邪还是颇为了解，一时有些愕然。",
+      "vi": "“Sao ngươi lại chạy đến Tây Vực?” Cùng là cao thủ trẻ tuổi danh tiếng trên Nhân Bảng, Giang Chỉ Vi cũng khá am hiểu về An Quốc Xà, nhất thời có chút kinh ngạc."
+    },
+    {
+      "id": 24,
+      "cn": "张远山也皱眉道：“安国邪应该不会只身入大晋的。”",
+      "vi": "Trương Viễn Sơn cũng nhíu mày nói: “An Quốc Xà hẳn sẽ không đơn độc tiến vào Đại Tấn.”"
+    },
+    {
+      "id": 25,
+      "cn": "少林虽然有派僧人去各宗门通报此事，但江芷微等人还不是宗门决策层，不特别打听的话，并不会了解。",
+      "vi": "Tuy Thiếu Lâm đã phái tăng nhân đi thông báo sự việc này cho các tông môn, nhưng Giang Chỉ Vi và những người khác không thuộc tầng lớp quyết sách của tông môn, nếu không đặc biệt dò hỏi thì sẽ không nắm rõ tình hình."
+    },
+    {
+      "id": 26,
+      "cn": "孟奇简略描述了一遍，听得江芷微、齐正言等人面色沉重。",
+      "vi": "Mạnh Kỳ简述 lại một lượt, khiến sắc mặt Giang Chỉ Vi, Tề Chính Ngôn và những người khác trở nên nặng nề."
+    },
+    {
+      "id": 27,
+      "cn": "“我觉得真常的自杀很有问题，他若是有勇气自杀，当时就会直接搏命杀掉小和尚你了，再不济，也会选择跳崖，说不得还有一线生机。”江芷微从勇气方面评价著真常的自杀。",
+      "vi": "“Ta cảm thấy việc Chân Thường tự sát rất có vấn đề, nếu hắn có dũng khí tự sát, lúc đó hẳn đã trực tiếp liều mạng giết tiểu hòa thượng ngươi rồi, hoặc ít nhất cũng sẽ chọn nhảy xuống vách đá, biết đâu còn một tia sinh cơ.” Giang Chỉ Vi đánh giá việc tự sát của Chân Thường từ góc độ dũng khí."
+    },
+    {
+      "id": 28,
+      "cn": "齐正言也点头道：“换做我，宁愿被抓，宁愿被废除武功，逐出少林，只要不死，就还有机会。”",
+      "vi": "Tề Chính Ngôn cũng gật đầu nói: “Nếu là ta, thà bị bắt, thà bị phế võ công, bị trục xuất khỏi Thiếu Lâm, chỉ cần không chết, vẫn còn cơ hội.”"
+    },
+    {
+      "id": 29,
+      "cn": "六道轮回之主，专治疑难杂症！",
+      "vi": "Lục Đạo Luân Hồi Chi Chủ, chuyên trị nan y!"
+    },
+    {
+      "id": 30,
+      "cn": "“也就是说，真常不太可能是轮回者。”孟奇一听齐正言如此讲，顿时明白了他隐含的意思，“那他为何会被**盗取秘籍？若不是自杀，又是谁动的手？”",
+      "vi": "“Ý ngươi là Chân Thường rất khó là người luân hồi.” Nghe Tề Chính Ngôn nói vậy, Mạnh Kỳ lập tức hiểu ý hàm ẩn của hắn, “Vậy tại sao hắn lại bị ** đánh cắp bí kíp? Nếu không phải tự sát, thì là ai ra tay?”"
+    },
+    {
+      "id": 31,
+      "cn": "张远山则思考着另外一件事情：“哭老人刚伤愈重现就能准确地拦截住玄悲大师，很诡异；他九年没有一点消息，玄悲大师刚抵达西域，就重出江湖，也很诡异。”",
+      "vi": "Trương Viễn Sơn lại đang suy nghĩ về một chuyện khác: “Khóc Lão Nhân vừa khỏi thương đã xuất hiện và chặn được Huyền Bi đại sư một cách chính xác, rất quỷ dị; hắn chín năm không có tin tức, Huyền Bi đại sư vừa đến Tây Vực thì hắn lại trọng xuất giang hồ, cũng rất quỷ dị.”"
+    },
+    {
+      "id": 32,
+      "cn": "哭老人远在西域，玄悲一路行来，虽不算快，但也不慢，除非早就关注他的动静或有人特意告知，否则怎么可能会知道玄悲将至，而最为重要的一点是，玄悲到了流沙集，他重出江湖的事情才有风声，之前没有半点消息，若是早就知道了，少林肯定不会派玄悲来。",
+      "vi": "Khóc Lão Nhân ở tận Tây Vực, Huyền Bi đi dọc đường, tuy không nhanh nhưng cũng không chậm, trừ phi đã sớm chú ý đến động tĩnh của hắn hoặc có người cố ý báo tin, bằng không làm sao biết được Huyền Bi sắp đến? Mà điểm quan trọng nhất là, chỉ khi Huyền Bi đến Lưu Sa Tập, tin tức hắn trọng xuất giang hồ mới có gió, trước đó không có nửa điểm tin tức, nếu đã biết từ trước, Thiếu Lâm chắc chắn sẽ không phái Huyền Bi đến."
+    },
+    {
+      "id": 33,
+      "cn": "“感觉幕后有只大黑手啊。”符真真见气氛压抑，特地感慨了一句，缓解这种氛围。",
+      "vi": "“Cảm giác như có một bàn tay đen lớn ở phía sau vậy.” Phù Chân Chân thấy không khí u ám, cố ý cảm thán một câu để giảm bớt bầu không khí này."
+    },
+    {
+      "id": 34,
+      "cn": "江芷微若有所思地点了点头，然后笑吟吟地看向孟奇，明艳娇美之中带着几分飒爽洒脱：“现在不是讨论这些的时候，最重要的事情是，小和尚你回归之后，怎么对付安国邪？”",
+      "vi": "Giang Chỉ Vi gật đầu đầy suy tư, rồi mỉm cười nhìn Mạnh Kỳ, trong vẻ kiều diễm xinh đẹp mang theo vài phần tài hoa phóng khoáng: “Bây giờ không phải lúc bàn những chuyện này, điều quan trọng nhất là, sau khi tiểu hòa thượng ngươi trở về, sẽ đối phó An Quốc Xà thế nào?”"
+    },
+    {
+      "id": 35,
+      "cn": "“他损了本源，伤势也还未痊愈，实力不足全盛时七成，而且，他根本料不到被废掉武功、捏断手臂的我能突然恢复正常，还多了一口利器级戒刀，多了一件恐怖的暗器，所以，有心算无心之下，我就算不用舍身诀，暴起发难斩出‘断清净’，再射出暴雨梨花针，也有不小把握将他斩杀当场。”",
+      "vi": "“Hắn tổn thương bản nguyên, thương thế cũng chưa lành, thực lực không đủ bảy phần so với thời kỳ đỉnh cao. Hơn nữa, hắn căn bản không ngờ được rằng ta bị phế võ công, bị bóp gãy tay lại có thể đột ngột hồi phục bình thường, còn thêm một khẩu lợi khí cấp giới đao, thêm một món ám khí đáng sợ. Vì vậy, dưới tình thế hữu tâm tính vô tâm, ta dù không dùng Xá Thân Quyết, đột ngột phát难 chém ra ‘Đoạn Thanh Tịnh’, rồi bắn Bạo Vũ Lý Hoa Châm, cũng có không ít nắm chắc sẽ chém hắn tại chỗ.”"
+    },
+    {
+      "id": 36,
+      "cn": "孟奇说着说着，忽然觉得好笑，忍不住腹诽了一句，安国邪若临死知道真相，恐怕会大声疾呼：抵制一切“外挂”。",
+      "vi": "Nói đến đây, Mạnh Kỳ bỗng thấy buồn cười, không nhịn được thầm nghĩ, nếu An Quốc Xà biết sự thật trước khi chết, e rằng sẽ la hét lớn tiếng: Chống lại mọi “ngoại quải”."
+    },
+    {
+      "id": 37,
+      "cn": "张远山老成持重地道：“不能小视九窍齐开的高手，实力的差距太大了，你或许能再次重创他，却未必能杀掉他，击败他。”",
+      "vi": "Trương Viễn Sơn già dặn trầm ổn nói: “Không thể coi thường cao thủ Cửu Khiếu Tề Khai, khoảng cách thực lực quá lớn, ngươi có thể lại gây thương tích nặng cho hắn, nhưng chưa chắc đã giết được hắn, đánh bại hắn.”"
+    },
+    {
+      "id": 38,
+      "cn": "“嗯，‘狂沙神功’对普通毒素有很强的抵御能力，暴雨梨花针未必会致命。”江芷微也觉得孟奇这样不过五五之数，毕竟“狂沙神功”并非什么籍籍无名的功法，兑换谱上价值八千！而安国邪能九窍齐开，说明他已登堂入室，不可小觑。",
+      "vi": "“Ừ, ‘Cuồng Sa Thần Công’ có khả năng kháng độc rất mạnh đối với độc tố thông thường, Bạo Vũ Lý Hoa Châm chưa chắc đã chí mạng.” Giang Chỉ Vi cũng cảm thấy cách của Mạnh Kỳ chỉ có năm mươi phần trăm cơ hội,毕竟 “Cuồng Sa Thần Công” không phải là công pháp vô danh, trên bảng đổi giá trị tám nghìn! Mà An Quốc Xà có thể Cửu Khiếu Tề Khai, chứng tỏ hắn đã đăng đường nhập thất, không thể xem thường."
+    },
+    {
+      "id": 39,
+      "cn": "她沉吟了一下，继续道：“轮回任务的时间一般都比较短，你不可能再开耳窍，除非结束后直接灌体，可这样需要的善功很多，未必凑得够，而且隐患也极大。”",
+      "vi": "Nàng trầm ngâm một lúc, tiếp tục nói: “Thời gian của nhiệm vụ luân hồi thường khá ngắn, ngươi không thể mở Nhĩ Khiếu nữa, trừ phi sau khi kết thúc trực tiếp quán thể, nhưng như vậy cần rất nhiều Thiện Công, chưa chắc đã đủ, mà ẩn họa cũng cực lớn.”"
+    },
+    {
+      "id": 40,
+      "cn": "“轮回任务的时候，你能保证不用暴雨梨花针保命？”齐正言也提出了自己的问题。",
+      "vi": "“Khi thực hiện nhiệm vụ Luân Hồi, ngươi có thể đảm bảo sẽ không dùng Bão Vũ Lý Hoa Châm để bảo mệnh không?” Tề Chính Ngôn cũng đưa ra câu hỏi của mình."
+    },
+    {
+      "id": 41,
+      "cn": "孟奇轻吸口气，确实啊，轮回任务是机遇，也是危险，说不定善功收获不多，还消耗了暴雨梨花针，而自己对安国邪这九窍齐开的高手也下意识有点轻视，因为交手两次，自己都达到了最初预定的目标。",
+      "vi": "Mạnh Kỳ hít một hơi thật sâu, quả thật là vậy, nhiệm vụ Luân Hồi vừa là cơ duyên, vừa là hiểm nguy, biết đâu thu hoạch Thiện Công không nhiều, lại tiêu hao Bão Vũ Lý Hoa Châm, mà bản thân hắn đối với cao thủ Cửu Hào Tề Khai như An Quốc Xá cũng vô thức có chút khinh thị, bởi vì hai lần giao thủ, hắn đều đạt được mục tiêu dự kiến ban đầu."
+    },
+    {
+      "id": 42,
+      "cn": "可仔细想一想，第一次是靠着安国邪不知道幻形大法，也料不到自己掌握了阿难破戒刀法，并且一刀命中后当即远遁，才顺利逃脱，第二次则是靠着环境与幻形大法隐匿了踪迹，形成了类似暗杀的局面，还有舍身诀提升“断清净”的威力，安国邪想不到自己已经开窍，才造成重创他的效果。",
+      "vi": "Nhưng suy nghĩ kỹ lại, lần thứ nhất là nhờ An Quốc Xá không biết Huyễn Hình Đại Pháp, cũng không ngờ tới hắn đã nắm giữ A Nan Phá Giới Đao Pháp, và sau khi một đao trúng đích liền lập tức xa遁, mới thuận lợi thoát thân; lần thứ hai thì nhờ vào địa hình và Huyễn Hình Đại Pháp để ẩn nấp tung tích, tạo thành cục diện tương tự ám sát, cộng thêm Xá Thân Quyết tăng cường uy lực của “Đoạn Thanh Tịnh”, An Quốc Xá không ngờ hắn đã Khai Khiếu, mới gây ra thương tổn nặng nề cho đối phương."
+    },
+    {
+      "id": 43,
+      "cn": "而现在，自己这几方面的底细已经被摸清楚了，安国邪不会再手忙脚乱，红日镇邪刀是重要筹码，却非决定性因素，暴雨梨花针又不一定能保存到回归，也不一定能对安国邪造成致命创伤，光靠出其不意，猝不及防，有点太单薄。",
+      "vi": "Còn bây giờ, những bí kíp về mấy phương diện này của hắn đã bị摸 rõ, An Quốc Xá sẽ không còn lúng túng nữa, Hồng Nhật Trấn Xá Đao là quân bài quan trọng, nhưng không phải yếu tố quyết định, Bão Vũ Lý Hoa Châm lại chưa chắc có thể giữ được đến khi quay về, cũng chưa chắc có thể gây ra thương tổn chí mạng cho An Quốc Xá, chỉ dựa vào yếu tố bất ngờ, đối phương không kịp phản ứng, thì có phần quá mỏng manh."
+    },
+    {
+      "id": 44,
+      "cn": "唉，变数太大，孟奇暗叹一声，看着江芷微等人道：“你们有什么好主意？”",
+      "vi": "Hừ, biến số quá lớn, Mạnh Kỳ thầm thở dài, nhìn Giang Chỉ Vi và những người khác nói: “Các ngươi có ý kiến hay nào không?”"
+    },
+    {
+      "id": 45,
+      "cn": "符真真和孟奇不太熟，怯生生地道：“我栽培出了七星海棠，回归时，你若还有暴雨梨花针，我就把它弄成毒液，涂抹于银针针头，要是暴雨梨花针没有了，我有几根它制成的小蜡烛，你屏住呼吸，含住解药，悄悄点燃便可，它无色无味，毒性猛烈，安国邪应该无法完全抵御，到时候，你再出刀制敌。”",
+      "vi": "Phù Chân Chân không thân thiết lắm với Mạnh Kỳ, e dè nói: “Ta đã ươm trồng được Thất Tinh Hải Đường, khi quay về, nếu ngươi còn Bão Vũ Lý Hoa Châm, ta sẽ chế nó thành độc dịch, bôi lên đầu kim bạc, nếu Bão Vũ Lý Hoa Châm không còn, ta có vài cây nến nhỏ làm từ nó, ngươi nín thở, ngậm giải dược, lặng lẽ đốt lên là được, nó không màu không mùi, độc tính mãnh liệt, An Quốc Xá hẳn không thể hoàn toàn chống đỡ, đến lúc đó, ngươi hãy xuất đao chế địch.”"
+    },
+    {
+      "id": 46,
+      "cn": "她在尼姑庵长大，还不习惯喊打喊杀。",
+      "vi": "Cô ấy lớn lên trong ni cô am, còn chưa quen với việc hô hào đánh giết."
+    },
+    {
+      "id": 47,
+      "cn": "好主意啊！孟奇眼睛一亮，同时暗暗赞叹，符真真在药物毒物上面真有天分。",
+      "vi": "Ý hay đấy! Mắt Mạnh Kỳ sáng lên, đồng thời thầm tán thán, Phù Chân Chân quả thực có thiên phú về dược vật và độc vật."
+    },
+    {
+      "id": 48,
+      "cn": "齐正言仿佛也受到了启发：“‘悲酥清风’一瓶配解药只要两百善功，以现在的主线任务报酬而言，应该容易兑换。它是奇毒，安国邪就算不失去全部内力，也会大受影响。”",
+      "vi": "Tề Chính Ngôn dường như cũng được gợi mở: “Một bình ‘Bi Tô Thanh Phong’ kèm giải dược chỉ cần hai trăm Thiện Công, so với phần thưởng của nhiệm vụ chính tuyến hiện tại, nên dễ dàng đổi được. Nó là kỳ độc, An Quốc Xá dù không mất toàn bộ nội lực, cũng sẽ bị ảnh hưởng lớn.”"
+    },
+    {
+      "id": 49,
+      "cn": "我去，小伙伴们都好狠！孟奇听得目瞪口呆，但也大受启发。",
+      "vi": "Chết tiệt, các bạn đồng hành đều độc ác quá! Mạnh Kỳ nghe mà kinh ngạc, nhưng cũng được gợi mở rất nhiều."
+    },
+    {
+      "id": 50,
+      "cn": "张远山忍不住笑着摇了摇头：“这是一方面的准备，另外一方面，真定师弟你还得重新兑换一式搏命招数，毕竟‘断清净’起不到出其不意的作用了，最好留作后手，当然，如果你觉得不保险，可以让六道轮回之主帮你开耳窍，这大概需要六百善功，若兑换时间修炼，一个月大概要两百善功。”",
+      "vi": "Trương Viễn Sơn không nhịn được cười lắc đầu: “Đây là một mặt chuẩn bị, mặt khác, Chân Định sư đệ, ngươi còn phải đổi lại một thức chiêu số đoạt mạng, rốt cuộc ‘Đoạn Thanh Tịnh’ không còn tác dụng bất ngờ nữa, tốt nhất nên giữ làm hậu thủ, đương nhiên, nếu ngươi cảm thấy không an toàn, có thể để Lục Đạo Luân Hồi Chi Chủ giúp ngươi khai Nhĩ Khiếu, điều này có lẽ cần sáu trăm Thiện Công, nếu đổi thời gian tu luyện, một tháng có lẽ cần hai trăm Thiện Công.”"
+    },
+    {
+      "id": 51,
+      "cn": "正常兑换“天视地听丸”，需要两百六十善功，直接帮忙开窍，是两倍以上，前提还是耳窍相关窍穴凝练完毕，当然，六道轮回之主也能包办。",
+      "vi": "Đổi bình thường “Thiên Thị Địa Thính Hoàn” cần hai trăm sáu mươi Thiện Công, trực tiếp giúp khai khiếu thì gấp đôi, tiền đề là các huyệt đạo liên quan đến Nhĩ Khiếu đã ngưng luyện xong, đương nhiên, Lục Đạo Luân Hồi Chi Chủ cũng có thể lo liệu hết."
+    },
+    {
+      "id": 52,
+      "cn": "“如果善功足够，全选是最好的，若不够，到时候就根据善功数量选择其中部分准备吧。”孟奇轻轻颔首，心情放松了许多，半是腹诽半是好笑地想道，可怜的安国邪。",
+      "vi": "“Nếu Thiện Công đủ, chọn tất cả là tốt nhất, nếu không đủ, đến lúc đó sẽ dựa vào số lượng Thiện Công để chọn một phần chuẩn bị.” Mạnh Kỳ khẽ gật đầu, tâm tình thư giãn hơn nhiều, nửa là thầm chê bai, nửa là buồn cười nghĩ, tội nghiệp An Quốc Xá."
+    },
+    {
+      "id": 53,
+      "cn": "“若说开窍期的搏命招式，我倒是有一招。”江芷微突然开口，笑意盈盈。",
+      "vi": "“Nếu nói đến chiêu số đoạt mạng ở kỳ Khai Khiếu, ta có một chiêu.” Giang Chỉ Vi đột nhiên lên tiếng, cười tươi rói."
+    },
+    {
+      "id": 54,
+      "cn": "外景境的招数，目前可遇而不可求，孟奇到时候要兑换搏命刀法，肯定是开窍期的——那种拆分成一式式兑换的，若没有总纲和大部分招数，也就只能发挥蓄气和开窍水准的威力。",
+      "vi": "Chiêu số ở cảnh Ngoại Cảnh, hiện tại có thể gặp mà không thể cầu, Mạnh Kỳ đến lúc đó muốn đổi đao pháp đoạt mạng, chắc chắn là của kỳ Khai Khiếu – loại tách ra từng thức để đổi, nếu không có tổng cương và phần lớn chiêu thức, thì cũng chỉ có thể phát huy uy lực ở mức Súc Khí và Khai Khiếu."
+    },
+    {
+      "id": 55,
+      "cn": "闻言，孟奇疑惑地看着她：“芷微，你不是只会剑法吗？”",
+      "vi": "Nghe vậy, Mạnh Kỳ nghi hoặc nhìn cô: “Chỉ Vi, ngươi chẳng phải chỉ biết kiếm pháp thôi sao?”"
+    },
+    {
+      "id": 56,
+      "cn": "PS：求求推荐~",
+      "vi": "PS: Xin mọi người bấm nút đề cử~"
+    }
+  ]
+}

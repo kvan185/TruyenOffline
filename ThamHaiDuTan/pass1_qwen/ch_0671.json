@@ -1,0 +1,338 @@
+{
+  "id": 671,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 4,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 27,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第671章 集会的消息",
+      "vi": "Chương 671: Tin tức về cuộc hội nghị"
+    },
+    {
+      "id": 1,
+      "cn": "莫里斯的推测指向了一个万物永寂的黑暗未来——它给人带来的寒意远胜过任何惊悚离奇的毁灭预言，远胜过狂人呓语中的末日天灾。",
+      "vi": "Những suy đoán của Morris chỉ về một tương lai tăm tối, nơi vạn vật chìm vào tĩnh lặng vĩnh cửu — thứ lạnh lẽo mà nó mang lại còn ghê rợn hơn bất kỳ lời tiên tri hủy diệt nào kỳ quái, còn đáng sợ hơn cả những thảm họa tận thế trong những lời lảm nhảm của kẻ điên."
+    },
+    {
+      "id": 2,
+      "cn": "那是一场黑暗而冰冷的寂灭，最后的火光将在文明的余烬中渐熄，文明的余晖在一次次致命的收缩中逐步窒息，就如一艘逐渐沉没的船，绝望的人不断从船上抛下负重以期延缓毁灭的命运，但直到最后，船上的每一块木板都将不可避免地落入那无尽的黑暗海渊。",
+      "vi": "Đó là một sự diệt vong đen tối và băng giá, ngọn lửa cuối cùng sẽ dần tắt lịm trong tàn tro của văn minh, ánh hoàng hôn của nền văn minh sẽ nghẹt thở từng chút một trong những lần co rút chí mạng, giống như một con tàu đang chìm dần, những con người tuyệt vọng không ngừng ném bỏ hàng hóa để mong trì hoãn số phận hủy diệt, nhưng cho đến cùng, mỗi tấm ván trên con tàu đều sẽ không thể tránh khỏi việc rơi xuống vực thẳm biển đen vô tận."
+    },
+    {
+      "id": 3,
+      "cn": "而更令人难以接受的是，根据已有情报判断，这一未来的可能性极高——甚至，它已经是所有可能性中最好的一个。",
+      "vi": "Và điều khó chấp nhận hơn là, dựa trên các tình báo hiện có, khả năng xảy ra của tương lai này cực kỳ cao — thậm chí, nó đã là kịch bản tốt nhất trong số tất cả các khả năng."
+    },
+    {
+      "id": 4,
+      "cn": "因为“文明”至少还有机会在第四次、第五次长夜之后苟延残喘一段时间，至少还能在那逐渐收缩、不断崩溃的庇护所中享受最后些许虚假的安宁。",
+      "vi": "Bởi vì \"văn minh\" ít nhất vẫn còn cơ hội苟延残喘 (gượng gạo duy trì) một thời gian sau Đêm Dài thứ tư, thứ năm, ít nhất vẫn có thể tận hưởng chút bình yên giả tạo cuối cùng trong những nơi trú ẩn đang dần co lại và sụp đổ không ngừng."
+    },
+    {
+      "id": 5,
+      "cn": "在更糟的情况下，可能根本不会有后续的那么多次长夜——第三次长夜已经是一次不可复制的“奇迹”与“幸运”，即将到来的黄昏就是万物真正终结的日子。",
+      "vi": "Trong trường hợp tồi tệ hơn, có lẽ sẽ không có thêm nhiều Đêm Dài tiếp theo — Đêm Dài thứ ba đã là một \"kỳ tích\" và \"may mắn\" không thể lặp lại, và hoàng hôn sắp tới chính là ngày kết thúc thực sự của vạn vật."
+    },
+    {
+      "id": 6,
+      "cn": "……或许，这反而才是一个好的结果？",
+      "vi": "... Có lẽ, điều này mới là một kết quả tốt?"
+    },
+    {
+      "id": 7,
+      "cn": "纷纷扰扰的思绪在脑海中起伏，邓肯终于摇了摇头，把这些乱七八糟的想法暂且抛诸脑后：“我们陷入悲观了，莫里斯。”",
+      "vi": "Những dòng suy nghĩ hỗn loạn dâng trào trong đầu, Duncan cuối cùng cũng lắc đầu, tạm thời gạt những ý nghĩ lộn xộn này sang một bên: \"Chúng ta đang sa vào bi quan rồi, Morris.\""
+    },
+    {
+      "id": 8,
+      "cn": "“确实，在还无法确定第四次长夜到底会在何时以何种形式到来的时候就做这些推测……有点为时过早，”莫里斯揉了揉眉心，终于从那有些悲观的情绪中挣脱出来，“我的导师正在组织一次横跨四大教会的‘集会’，这场集会将邀请您，至少到那时候，我们应该能交换到更多更有用的情报——四神的教皇们也需要我们所掌握的这些真相。”",
+      "vi": "\"Đúng vậy, khi chưa thể xác định Đêm Dài thứ tư sẽ đến vào lúc nào và dưới hình thức nào mà đã làm những suy đoán này... có phần quá sớm,\" Morris xoa xoa giữa hai lông mày, cuối cùng cũng thoát ra khỏi tâm trạng bi quan đó, \"Thầy của tôi đang tổ chức một 'hội nghị' xuyên suốt bốn Giáo hội, cuộc hội nghị này sẽ mời ngài, ít nhất đến lúc đó, chúng ta nên có thể trao đổi được nhiều tình báo hữu ích hơn — các Giáo hoàng của Tứ Thần cũng cần những sự thật mà chúng ta nắm giữ.\""
+    },
+    {
+      "id": 9,
+      "cn": "邓肯微微点了点头，他对这个消息并不意外，因为这正是之前自己与真理教皇卢恩达成的“协议”之一。",
+      "vi": "Duncan khẽ gật đầu, ông không ngạc nhiên trước tin tức này, vì đây chính là một trong những \"thỏa thuận\" mà trước đó ông đã đạt được với Giáo hoàng Chân lý Rune."
+    },
+    {
+      "id": 10,
+      "cn": "非要说的话……他倒是有些好奇那位精灵老人是怎样说服了其他三神的教皇接受这一“提议”——深海教皇海琳娜倒还好说，自己在普兰德是与她打过交道的，又有凡娜这位“秘密特使”建立起来的联系存在，那位女教皇多少算是一位中立偏友善的阵营领袖，但另外两位……",
+      "vi": "Nếu bắt buộc phải nói... ông thực sự hơi tò mò về cách vị lão nhân tinh linh ấy đã thuyết phục được các Giáo hoàng của ba vị thần còn lại chấp nhận \"đề xuất\" này — Giáo hoàng Thâm Hải Helena thì còn dễ nói, ông từng có giao dịch với bà ấy ở Pland, lại có Fannna với tư cách là \"đặc sứ bí mật\" để thiết lập mối liên hệ, vị nữ Giáo hoàng đó ít nhiều được coi là lãnh đạo của phe trung lập thiên về thân thiện, nhưng hai vị còn lại..."
+    },
+    {
+      "id": 11,
+      "cn": "传火者的首领弗雷姆可能会对凡娜手中那根“纪年柱”感兴趣，死亡教会的那位班斯特呢？",
+      "vi": "Thủ lĩnh của những Người Truyền Lửa, Freym, có thể sẽ quan tâm đến \"Cột Niên Đại\" trong tay Fannna, còn vị Banster của Giáo hội Tử Vong thì sao?"
+    },
+    {
+      "id": 12,
+      "cn": "脸上表情微妙地变化了几下，邓肯抬手敲了敲茶几上摆放的一面小镜子：“阿加莎。”",
+      "vi": "Biểu cảm trên mặt thay đổi vài lần một cách tinh tế, Duncan đưa tay gõ gõ lên một chiếc gương nhỏ đặt trên bàn trà: \"Agatha.\""
+    },
+    {
+      "id": 13,
+      "cn": "阿加莎的身影几乎立刻便浮现在镜子中：“我在。”",
+      "vi": "Bóng hình của Agatha gần như lập tức hiện ra trong gương: \"Tôi ở đây.\""
+    },
+    {
+      "id": 14,
+      "cn": "“……你跟班斯特熟吗？”",
+      "vi": "\"... Cô có thân với Banster không?\""
+    },
+    {
+      "id": 15,
+      "cn": "“在‘我’的记忆中，曾有接受教皇冕下指导并在‘墓地方舟’接受训练的经历，”阿加莎想了想，不太肯定地开口，“不过这远称不上有多熟悉，无垠海上有许许多多的圣徒，我并不像凡娜小姐那么‘特殊’。”",
+      "vi": "“Trong ký ức của ‘ta’, từng có trải nghiệm được Giáo hoàng chỉ dạy và huấn luyện trên ‘Thuyền Nô-ê Mộ Phần’, ” Agatha suy nghĩ một lúc, giọng nói không mấy chắc chắn, “nhưng điều đó chẳng thể gọi là quen thuộc đến mức nào. Trên Biển Vô Tận có vô số vị Thánh, ta chẳng hề ‘đặc biệt’ như cô Fanna.”"
+    },
+    {
+      "id": 16,
+      "cn": "邓肯摸了摸下巴，若有所思：“……那你应该也不是很清楚班斯特是否很介意当初那艘……”",
+      "vi": "Duncan xoa cằm, vẻ trầm ngâm: “…Vậy thì cô cũng không rõ lắm liệu Banster có quá để tâm đến con tàu hồi đó không…”"
+    },
+    {
+      "id": 17,
+      "cn": "“很介意。”",
+      "vi": "“Rất để tâm.”"
+    },
+    {
+      "id": 18,
+      "cn": "邓肯：“……”",
+      "vi": "Duncan: “…”"
+    },
+    {
+      "id": 19,
+      "cn": "他话还没来得及说完呢！",
+      "vi": "Hắn còn chưa kịp nói xong!"
+    },
+    {
+      "id": 20,
+      "cn": "“很介意，”阿加莎又重复了一遍，接着仿佛是生怕邓肯不信，她又认真解释了一句，“哪怕是我这样比较默默无闻的圣徒，也会隔三岔五听到他感叹当初那艘漂亮的护卫舰。”",
+      "vi": "“Rất để tâm,” Agatha lặp lại lần nữa, rồi dường như sợ Duncan không tin, cô nghiêm túc giải thích thêm một câu, “Ngay cả một vị Thánh vô danh như ta, thỉnh thoảng vẫn nghe ông ấy than thở về con hộ tống hạm tuyệt đẹp năm xưa.”"
+    },
+    {
+      "id": 21,
+      "cn": "邓肯继续：“……”",
+      "vi": "Duncan tiếp tục: “…”"
+    },
+    {
+      "id": 22,
+      "cn": "“当然，教皇冕下有时候也会表现的比较大度，”阿加莎一边回忆一边说道，“他通常会首先说‘其实我也不是那么在意’，然后感慨一番，最后以‘就是可惜了，我亲自设计的……当然我也不是那么在意’结尾。”",
+      "vi": "“Tất nhiên, Giáo hoàng đôi khi cũng tỏ ra rộng lượng,” Agatha vừa nhớ lại vừa nói, “Ông ấy thường mở đầu bằng ‘Thực ra ta cũng chẳng quá bận tâm’, rồi cảm thán một hồi, và kết thúc bằng ‘Chỉ tiếc là, do chính tay ta thiết kế… dù sao ta cũng chẳng quá bận tâm’.”"
+    },
+    {
+      "id": 23,
+      "cn": "邓肯表情差点没绷住：“……这不就是非常在意吗？！”",
+      "vi": "Biểu cảm của Duncan suýt chút nữa đã vỡ trận: “…Chẳng phải đó là cực kỳ bận tâm sao?!”"
+    },
+    {
+      "id": 24,
+      "cn": "“咳咳，”这时候莫里斯突然在一旁咳嗽两声，打断了邓肯和阿加莎之间越来越古怪的话题节奏，“我倒是觉得比起那艘著名的‘转瞬即逝号’护卫舰，维瑟兰十三岛将是集会时一件更加敏感的事情。”",
+      "vi": "“Khụ khụ,” Morris đột nhiên ho hai tiếng bên cạnh, cắt ngang nhịp điệu cuộc trò chuyện ngày càng kỳ quái giữa Duncan và Agatha, “Tôi lại nghĩ rằng so với con hộ tống hạm nổi tiếng ‘Tạm Bặt’ kia, Thập Tam Đảo Witherlan sẽ là chủ đề nhạy cảm hơn nhiều tại cuộc họp.”"
+    },
+    {
+      "id": 25,
+      "cn": "“事实上……维瑟兰十三岛或许反而不会那么敏感，”阿加莎却摇了摇头，“尽管那是一场更大的损失，但在死亡教会内部，有一部分神官是倾向于将其认定为一次‘亚空间灾害’的，他们认为引发那场灾害的是维度崩塌现象而非失乡号，后者只是与十三岛一同跌落了亚空间，这就相当于一场大火中有两个人一同被卷进了火场，我们不能认定那个从火场里爬出来的人就是纵火凶手。",
+      "vi": "“Thực tế… Thập Tam Đảo Witherlan có lẽ lại không nhạy cảm đến thế,” Agatha lắc đầu, “Mặc dù đó là tổn thất lớn hơn, nhưng bên trong Giáo hội Tử Vong, một bộ phận các Thần quan có xu hướng coi đó là một ‘thảm họa Á Không Gian’. Họ tin rằng nguyên nhân gây ra thảm họa là hiện tượng sụp đổ chiều không gian, chứ không phải Tàu Mất Tích. Con tàu chỉ đơn thuần rơi vào Á Không Gian cùng với Thập Tam Đảo, điều này giống như hai người cùng bị cuốn vào một đám cháy lớn, chúng ta không thể kết luận rằng kẻ bò ra khỏi đống tro tàn chính là kẻ phóng hỏa.”"
+    },
+    {
+      "id": 26,
+      "cn": "“这说法并非凭空产生——有许多关于‘边境崩塌现象’的学术研究支持这一解释。",
+      "vi": "“Lý luận này không phải bịa đặt — có nhiều nghiên cứu học thuật về ‘hiện tượng sụp đổ biên giới’ ủng hộ cách giải thích đó.”"
+    },
+    {
+      "id": 27,
+      "cn": "“当然，这种说法在教会内部有颇多争议，出于显而易见的原因，主教们并不喜欢这个‘为失乡号辩解’的解读，但既然现在教皇冕下已经接受了聚会邀请，我相信他已经准备好了以这种解释来为当年的事情定性……或至少用来稳住主教们的态度。",
+      "vi": "“Tất nhiên, quan điểm này gây nhiều tranh cãi trong Giáo hội. Vì những lý do hiển nhiên, các Giám mục không thích cách diễn giải ‘bào chữa cho Tàu Mất Tích’ này. Nhưng既然 Giáo hoàng đã chấp nhận lời mời tham dự, tôi tin ông ấy đã sẵn sàng dùng cách giải thích này để định tính cho sự việc năm xưa… hoặc ít nhất là để ổn định thái độ của các Giám mục.”"
+    },
+    {
+      "id": 28,
+      "cn": "“相较而言，倒是‘转瞬即逝号事件’真的是一次无可辩驳的……攻击行为，失乡号可是堂而皇之将那艘船从舰队眼前带走的。”",
+      "vi": "“So với đó, ‘Sự kiện Tạm Bặt’ thực sự là một hành vi tấn công không thể chối cãi. Tàu Mất Tích đã ngang nhiên mang con tàu đó đi ngay trước mắt hạm đội.”"
+    },
+    {
+      "id": 29,
+      "cn": "莫里斯顿时恍然：“原来如此……”",
+      "vi": "Morris chợt bừng tỉnh: “Ra là vậy…”"
+    },
+    {
+      "id": 30,
+      "cn": "邓肯则突然反应过来：“等会，那艘船真的叫‘转瞬即逝号’？这真不是当年那次事件之后的绰号？”",
+      "vi": "Duncan bỗng sực tỉnh: “Khoan đã, con tàu đó thực sự tên là ‘Tạm Bợ’? Đây không phải là biệt danh được đặt ra sau sự kiện năm đó sao?”"
+    },
+    {
+      "id": 31,
+      "cn": "阿加莎跟莫里斯都默默地点了点头。",
+      "vi": "Agatha và Morris đều lặng lẽ gật đầu."
+    },
+    {
+      "id": 32,
+      "cn": "邓肯表情古怪：“……你们怎么起这么个倒霉名字？”",
+      "vi": "Duncan lộ vẻ mặt kỳ quặc: “...Sao các người lại đặt cái tên xui xẻo đến thế chứ？”"
+    },
+    {
+      "id": 33,
+      "cn": "“……死亡教会对战舰的命名传统，事实上也是我们为很多事物命名的传统，比如‘枉死’号主力炮舰，‘猝然长逝’型长管火炮，”阿加莎一脸淡定，“我们将死亡与消逝视作尘世运行的必要一环，与之相关的词汇对我们而言并算不上忌讳——而且严格说起来，‘失乡号’这个名字其实也不怎么‘吉利’，不是吗？”",
+      "vi": "“...Đó là truyền thống đặt tên chiến hạm của Giáo hội Tử Vong, thực chất cũng là cách chúng tôi đặt tên cho nhiều thứ khác, chẳng hạn như chiến hạm pháo chính ‘Vong Uổng’, hay loại đại bác nòng dài kiểu ‘Tử Sỉ’, ” Agatha bình thản nói, “Chúng tôi coi cái chết và sự tiêu vong là một phần tất yếu của vận hành thế tục, những từ ngữ liên quan đến chúng không hề là điều kiêng kỵ đối với chúng tôi — mà nói cho đúng, cái tên ‘Tàu Mất Tích’ cũng chẳng ‘may mắn’ gì cho cam, đúng không?”"
+    },
+    {
+      "id": 34,
+      "cn": "邓肯想了想，觉得守门人小姐说得对。",
+      "vi": "Duncan suy nghĩ một lúc, thấy cô gái người gác cổng nói đúng."
+    },
+    {
+      "id": 35,
+      "cn": "而就在这时，爱丽丝突然抬起头来，打断了邓肯和阿加莎之间的交流：“船长，我画完啦！”",
+      "vi": "Đúng lúc đó, Alice bỗng ngẩng đầu lên, cắt ngang cuộc trò chuyện giữa Duncan và Agatha: “Thuyền trưởng, em vẽ xong rồi!”"
+    },
+    {
+      "id": 36,
+      "cn": "镜子里的阿加莎都被这突然传来的动静吓了一跳，邓肯则忍不住用有些古怪的表情看着这人偶——",
+      "vi": "Agatha trong gương cũng giật mình vì tiếng động bất ngờ đó, còn Duncan thì không kìm được mà nhìn con búp bê với vẻ mặt có chút kỳ lạ —"
+    },
+    {
+      "id": 37,
+      "cn": "爱丽丝从刚才开始就一直在埋头涂画，仿佛发生在身边的交谈和讨论完全是另一个世界的事情，现在她完成了自己的“创作”，也是毫无顾虑和思考地要把自己的作品展示给船长。",
+      "vi": "Alice từ nãy đến giờ vẫn cúi đầu miệt mài tô vẽ, dường như những cuộc trò chuyện và thảo luận xung quanh hoàn toàn thuộc về một thế giới khác. Giờ đây, khi hoàn thành “tác phẩm” của mình, cô cũng không chút do dự hay suy nghĩ mà muốn trưng bày nó cho thuyền trưởng."
+    },
+    {
+      "id": 38,
+      "cn": "邓肯突然间甚至有点羡慕这位人偶的好心态了。",
+      "vi": "Duncan bỗng chốc thậm chí còn có chút ghen tị với thái độ lạc quan của con búp bê này."
+    },
+    {
+      "id": 39,
+      "cn": "爱丽丝则开心地把那幅画推到了邓肯面前。",
+      "vi": "Alice vui vẻ đẩy bức tranh đến trước mặt Duncan."
+    },
+    {
+      "id": 40,
+      "cn": "那是一幅……拙劣的画作。",
+      "vi": "Đó là một bức... tranh vẽ vụng về."
+    },
+    {
+      "id": 41,
+      "cn": "不但一眼就能看出绘画者的生疏，甚至能看出绘画者连笔都用的不是太熟练——根本谈不上什么技巧，更不必讨论美观和构图。",
+      "vi": "Không chỉ nhìn là biết người vẽ còn rất non nớt, mà thậm chí còn thấy được người vẽ dùng bút cũng chưa thật sự thuần thục — chẳng cần bàn đến kỹ thuật, càng không cần nói đến thẩm mỹ và bố cục."
+    },
+    {
+      "id": 42,
+      "cn": "那上面画了一艘很大又很抽象的船，黑漆漆的铅笔印勾勒着船帆和水波纹的轮廓，一些张开双手的小人正站在船上，笔触显得乱七八糟，却勉强能分辨出失乡号上众人的特征——",
+      "vi": "Trên đó vẽ một con tàu rất lớn và trừu tượng, những nét chì đen kịt phác ra đường viền của cánh buồm và gợn sóng nước, một vài con người nhỏ bé dang rộng hai tay đang đứng trên tàu, nét vẽ lộn xộn, nhưng vẫn có thể phân biệt được đặc điểm của mọi người trên Tàu Mất Tích —"
+    },
+    {
+      "id": 43,
+      "cn": "凡娜很高，莫里斯叼着烟斗，雪莉与阿狗在一起，妮娜头上冒着火苗，阿加莎是个黑漆漆的影子，艾伊落在桅杆上，山羊头在船长室的窗口探着头……",
+      "vi": "Fanna rất cao, Morris ngậm điếu thuốc, Shirley ở cùng A Cẩu, Nina có ngọn lửa lóe lên trên đầu, Agatha là một bóng đen kịt, Ai đậu trên cột buồm, Đầu Dê thò đầu ra từ cửa sổ phòng thuyền trưởng..."
+    },
+    {
+      "id": 44,
+      "cn": "邓肯则戴着船长帽站在最高的地方，明显画的更加认真，但仍然歪歪扭扭。",
+      "vi": "Còn Duncan thì đội mũ thuyền trưởng đứng ở vị trí cao nhất, rõ ràng được vẽ cẩn thận hơn, nhưng vẫn còn nghiêng ngả."
+    },
+    {
+      "id": 45,
+      "cn": "而除了邓肯之外，船上的每一个“人”身上又飘飘****地延伸出了一些线条，弯弯曲曲地漂浮在空中。",
+      "vi": "Ngoài Duncan ra, trên người mỗi \"người\" trên tàu đều có những đường nét mờ ảo, uốn lượn lơ lửng trong không trung."
+    },
+    {
+      "id": 46,
+      "cn": "莫里斯好奇地凑过头来看了一眼，表情有些微妙：“额……作为第一次的‘画作’其实也……不算太差，不过一般而言，人身上是看不到线的……至少画上不用表现出来……”",
+      "vi": "Morris tò mò nghiêng đầu nhìn, biểu hiện có chút khó xử: \"Hừm... tính là 'bức vẽ' đầu tiên thì cũng... không tệ, nhưng thường thì người ta không nhìn thấy những đường này... ít nhất trong tranh không cần phải thể hiện ra...\""
+    },
+    {
+      "id": 47,
+      "cn": "老先生评价的很委婉，但爱丽丝显然有自己的想法：“可是真的有啊。”",
+      "vi": "Ông lão đánh giá rất vòng vo, nhưng Alice rõ ràng có suy nghĩ riêng: \"Nhưng mà nó thật sự tồn tại mà.\""
+    },
+    {
+      "id": 48,
+      "cn": "莫里斯好像有点哭笑不得，他抬头看向邓肯，后者却笑了起来。",
+      "vi": "Morris dường như vừa buồn cười vừa không biết nói sao, ông ngẩng đầu nhìn Duncan, người nọ lại bật cười."
+    },
+    {
+      "id": 49,
+      "cn": "“是有的，”邓肯笑着说道，他的目光落在爱丽丝的第一幅“大作”上，渐渐地，那目光中却露出了若有所思的表情，“……这就是她眼中的世界。”",
+      "vi": "\"Đúng là có,\" Duncan cười nói, ánh mắt ông rơi vào \"tác phẩm\" đầu tiên của Alice, dần dần, trong ánh mắt ấy lộ ra vẻ trầm ngâm, \"... đây chính là thế giới trong mắt cô ấy.\""
+    },
+    {
+      "id": 50,
+      "cn": "“是吧，”爱丽丝顿时得意起来，“我就没画错！”",
+      "vi": "\"Đúng không,\" Alice lập tức đắc ý, \"Tôi vẽ không sai mà!\""
+    },
+    {
+      "id": 51,
+      "cn": "“不过……”邓肯却发现了另一个问题，“这上面怎么没有你？”",
+      "vi": "\"Nhưng mà...\" Duncan lại phát hiện ra một vấn đề khác, \"Sao trên này không có cô?\""
+    },
+    {
+      "id": 52,
+      "cn": "爱丽丝闻言愣了一下，又低头看了看自己笔下的失乡号，回答道：“因为我正在画画啊。”",
+      "vi": "Nghe vậy, Alice sững người một chút, rồi cúi đầu nhìn lại con Tàu Mất Tích dưới ngòi bút của mình, đáp: \"Vì tôi đang vẽ mà.\""
+    },
+    {
+      "id": 53,
+      "cn": "邓肯反应了一下，才理解了这人偶的逻辑。",
+      "vi": "Duncan phải mất một lúc mới hiểu được logic của con búp bê này."
+    },
+    {
+      "id": 54,
+      "cn": "他哭笑不得，又感觉有些有趣。",
+      "vi": "Ông vừa buồn cười vừa thấy thú vị."
+    },
+    {
+      "id": 55,
+      "cn": "“画画的人也是可以把自己画在画面上的——我来帮你加上。”",
+      "vi": "\"Người vẽ cũng có thể tự vẽ mình vào trong tranh — để tôi giúp cô thêm vào.\""
+    },
+    {
+      "id": 56,
+      "cn": "一边说着，他一边拿起了爱丽丝放在一旁的铅笔，唰唰几下便把爱丽丝的简笔形象画在了失乡号上，画在自己身旁。",
+      "vi": "Vừa nói, ông vừa cầm lấy cây bút chì Alice đặt bên cạnh, vài nét phác nhanh đã vẽ hình dáng đơn giản của Alice lên con Tàu Mất Tích, ngay cạnh chỗ ông."
+    },
+    {
+      "id": 57,
+      "cn": "爱丽丝睁大眼睛看着，发出了高兴的惊呼：“哇！船长你画的比我好多了啊！”",
+      "vi": "Alice mở to mắt nhìn, thốt lên tiếng reo vui: \"Ôi! Thuyền trưởng vẽ giỏi hơn tôi nhiều!\""
+    },
+    {
+      "id": 58,
+      "cn": "邓肯闻言只是笑了笑，随手把铅笔放下，又认认真真地把那张画卷起，放在爱丽丝手中。",
+      "vi": "Nghe vậy, Duncan chỉ mỉm cười, tiện tay đặt bút chì xuống, rồi cẩn thận cuộn lại bức tranh, đặt vào tay Alice."
+    },
+    {
+      "id": 59,
+      "cn": "“收好它吧，这是你的第一幅‘作品’。”",
+      "vi": "\"Cất giữ nó đi, đây là 'tác phẩm' đầu tiên của cô.\""
+    },
+    {
+      "id": 60,
+      "cn": "爱丽丝看上去格外开心：“嗯！”",
+      "vi": "Alice trông có vẻ đặc biệt vui mừng: “Ừ!”"
+    },
+    {
+      "id": 61,
+      "cn": "邓肯则随后转过头，看向了客厅中一个空****的方向：“都处理完了？”",
+      "vi": "Duncan sau đó quay đầu lại, nhìn về phía một khoảng trống trong phòng khách: “Đã xử lý xong hết rồi?”"
+    },
+    {
+      "id": 62,
+      "cn": "几乎在他话音落下的同时，露克蕾西娅的身影便伴随着一阵起伏纷飞的彩色纸片突兀地浮现在了空气中。",
+      "vi": "Gần như ngay khi lời nói của anh vừa dứt, bóng dáng của Lucrèce đã đột ngột hiện ra trong không trung, kèm theo một đám giấy màu bay lượn hỗn loạn."
+    },
+    {
+      "id": 63,
+      "cn": "“放心吧老爸，都处理好了。”",
+      "vi": "“Đừng lo, bố ơi, con đã xử lý xong hết rồi.”"
+    }
+  ]
+}

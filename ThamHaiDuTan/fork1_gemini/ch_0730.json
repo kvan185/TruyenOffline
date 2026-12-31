@@ -1,0 +1,17 @@
+{
+  "id": 730,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "4": {
+      "issue": "Lọt thuật ngữ tiếng Anh 'sandbox'",
+      "suggestion": "hộp cát"
+    },
+    "31": {
+      "issue": "Dùng từ 'phương thuyền' không chuẩn xác cho 方舟 (ark/con tàu tị nạn, trong ngữ cảnh khoa học viễn tưởng này thường dịch là tàu phương thuyền hoặc thuyền phương, nhưng 'phương thuyền' lộn ngược thứ tự thành danh từ ghép Hán Việt lạ tai, nên dùng 'thuyền phương' hoặc 'tàu phương'); Dịch nhầm 'thế giới Noah' (trong bản dịch dùng Noah, nhưng thực chất 方舟 ở đây là 'phương thuyền' hoặc 'tàu phương' chứ không phải nhân vật Nô-ê Kinh Thánh)",
+      "suggestion": "thế giới Noah -> thế giới phương thuyền"
+    }
+  }
+}

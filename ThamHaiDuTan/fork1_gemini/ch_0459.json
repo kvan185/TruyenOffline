@@ -1,0 +1,29 @@
+{
+  "id": 459,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'Kinh Khi Nhục' cho 亵渎之书 và để nguyên '神祇' ở giữa câu tiếng Việt.",
+      "suggestion": "cuốn 'Sách Báng Bổ' lại đưa ra một giải thích mới mẻ hơn; 'Những Vị Vua Bị Lãng Quên' được nhắc đến trong sách dường như chính là các vị thần hiện tại..."
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Lỗi chính tả 'Le lưng'",
+      "suggestion": "Dựa lưng"
+    },
+    "27": {
+      "issue": "Lỗi cấu trúc câu đảo ngữ lủng củng 'Trong gương bàn trang điểm phản chiếu...'",
+      "suggestion": "Tấm gương trên bàn trang điểm phản chiếu hình bóng của bà."
+    },
+    "59": {
+      "issue": "Thứ tự từ 'Nữ Hoàng Sương Giá bản thân' lậm cấu trúc Trung văn.",
+      "suggestion": "chỉ có bản thân Nữ Hoàng Sương Giá mới nắm giữ toàn bộ bí mật của nó"
+    }
+  }
+}

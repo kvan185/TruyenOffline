@@ -1,0 +1,81 @@
+{
+  "id": 13,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai từ 'Cước Thủ' (chân/tay hoặc đóng vai trò phụ), tên chương '援手' nghĩa là 'Cứu viện' hoặc 'Ra tay cứu giúp'.",
+      "suggestion": "Chương 13: Ra Tay Cứu Giúp"
+    },
+    "8": {
+      "issue": "Cụm từ 'vội vã đến' lậm văn phong cầu kỳ không tự nhiên cho hành động di chuyển bình thường.",
+      "suggestion": "rồi mới đến vị trí trung tâm"
+    },
+    "9": {
+      "issue": "Lỗi đánh máy/sai nghĩa 'Kẻ bốn vị đại hiệp'.",
+      "suggestion": "Vì sao bốn vị đại hiệp như Trình Vĩnh"
+    },
+    "23": {
+      "issue": "Dịch nhầm từ 'cổ' (脖子) thành 'cổ tay' (手).",
+      "suggestion": "cổ cao trắng ngần dường như nhuốm một lớp đỏ mỏng."
+    },
+    "28": {
+      "issue": "Dịch chưa thoát ý và chưa chuẩn thuật ngữ bộc gánh (挑 và 背). '背' ở đây là cõng.",
+      "suggestion": "Thùng gỗ, nhưng gánh sao có thể so với cõng được."
+    },
+    "31": {
+      "issue": "Còn sót từ Hán Việt 'đại phương' (大大方方), chưa thuần Việt.",
+      "suggestion": "thoải mái để Mạnh Kỳ xem"
+    },
+    "33": {
+      "issue": "Cụm 'đủ để một trận rồi' nghe cụt lủn và không tự nhiên trong tiếng Việt.",
+      "suggestion": "đủ để liều một phen rồi."
+    },
+    "39": {
+      "issue": "Dùng từ 'huynh đệ Trình Vĩnh' nghe hơi văn nói hiện đại, bản gốc '程永程兄' là Trình Vĩnh Trình huynh.",
+      "suggestion": "Có từng thấy Trình Vĩnh Trình huynh không?"
+    },
+    "40": {
+      "issue": "Tên riêng '葛庄主' ở các câu 40, 43, 51, 52, 55 bị dịch láu sang tiếng Việt là 'Ge Trang chủ' thay vì dịch nghĩa hoặc phiên âm chuẩn (Cát trang chủ).",
+      "suggestion": "Đổi 'Ge Trang chủ' thành 'Cát trang chủ'."
+    },
+    "43": {
+      "issue": "Dùng 'Ge Trang chủ' tương tự lỗi trên.",
+      "suggestion": "Đổi 'Ge Trang chủ' thành 'Cát trang chủ'."
+    },
+    "51": {
+      "issue": "Dùng 'Ge Trang chủ' và cụm 'hậu lãng thôi tiền lãng' (giữ nguyên gốc Hán không thuần Việt trong bối cảnh thoại).",
+      "suggestion": "Đổi thành 'Cát trang chủ' và 'sóng sau đè sóng trước'."
+    },
+    "52": {
+      "issue": "Lặp lại lỗi 'Ge Trang chủ'.",
+      "suggestion": "Đổi 'Ge Trang chủ' thành 'Cát trang chủ'."
+    },
+    "55": {
+      "issue": "Lỗi 'Ge mỗ', 'Ge Trang chủ', 'Ge Sùng Sơn' do chưa dịch tên nhân vật 葛 (Cát).",
+      "suggestion": "Đổi thành 'Cát mỗ', 'Cát trang chủ', 'Cát Sùng Sơn'."
+    },
+    "57": {
+      "issue": "Lỗi 'với Trang chủ' do cụm '与堡主交手' thiếu danh xưng của Bảo chủ Ẩn Hoàng Bảo.",
+      "suggestion": "Đổi thành 'với Bảo chủ'."
+    },
+    "59": {
+      "issue": "Lỗi 'Ge Sùng Sơn'.",
+      "suggestion": "Đổi thành 'Cát Sùng Sơn'."
+    },
+    "63": {
+      "issue": "Dùng từ 'Huynh gia' lậm cấu trúc Hán (家兄), nghe không thuận tai trong tiếng Việt.",
+      "suggestion": "Huynh trưởng ta / Đại ca ta"
+    },
+    "67": {
+      "issue": "Cụm từ 'đều bị dễ dàng đánh फटाफट' / đánh phát lậm cấu trúc Hán (轻松打发 -轻松 đánh phát).",
+      "suggestion": "đều bị dễ dàng giải quyết"
+    },
+    "78": {
+      "issue": "Câu 'Thanh Cảnh lông mày nhíu chặt' dịch chưa đúng từ '怒张' (nộ trương - giận dữ dựng ngược/trợn ngược), với lại 'chỉ còn lại cái đầu' kết cấu câu hơi cụt lủn.",
+      "suggestion": "Thanh Cảnh lông mày dựng ngược, hai mắt trừng trừng nhìn mọi người, nhưng chỉ còn lại mỗi cái đầu!"
+    }
+  }
+}

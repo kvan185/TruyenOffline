@@ -1,0 +1,33 @@
+{
+  "id": 464,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "31": {
+      "issue": "Dùng từ 'khô xác' không tự nhiên bằng 'xác khô' (như câu 27 đã dịch đúng).",
+      "suggestion": "Tôi thích ở bên thuyền trưởng, sao phải sợ ông ấy?"
+    },
+    "32": {
+      "issue": "Dùng từ 'khô xác' không tự nhiên.",
+      "suggestion": "Xác khô lộ vẻ kinh hoàng..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '毕竟' chưa được dịch.",
+      "suggestion": "...nói thật, điều đó khiến thần kinh người ta căng thẳng — có người còn lo lắng rằng sau này chúng ta có còn lên bờ hoạt động bình thường được không, xét cho cùng thì không phải thành phố nào cũng..."
+    },
+    "44": {
+      "issue": "Đại từ nhảy ngôi: 'ông đã thấy' (ngôi thứ ba) trong khi bản gốc dùng '他一出来' và ngữ cảnh Duncan đang tự thốt 'Bên cạnh mình này...' (ngôi thứ nhất).",
+      "suggestion": "Vừa bước ra, anh đã thấy Dị Thường 077 và Dị Thường 099 ngồi xổm trên boong chọc bọ, lại thấy thuyền trưởng và đại phó của con tàu mới dưới quyền đang chơi lửa ở cửa — người biết thì đây là Hạm đội Mất Quê, người không biết thì tưởng con tàu này đang chạy về nhà trẻ... Bên cạnh mình này đều tụ tập một lũ người gì vậy?"
+    },
+    "47": {
+      "issue": "Đại từ nhảy ngôi: 'Khi anh đang nói' (trong khi trước đó toàn dùng 'ông' cho Duncan ở đoạn trên).",
+      "suggestion": "Khi hắn đang nói, Alice ở bên cạnh đã chạy tới, vừa la hét vừa nắm chặt cánh tay hắn lắc mạnh: “Thuyền trưởng! Cuối cùng anh cũng về rồi! Anh đã xong việc rồi sao?”"
+    },
+    "48": {
+      "issue": "Dịch chưa chuẩn nghĩa tính từ và đại từ: 'kẻo cậu lại làm trật khớp nào đó' (Alice là nữ, dùng 'cậu' chưa tự nhiên, và gốc là '别把自己哪个关节再给拽下来' - đừng để rụng mất khớp nào nữa).; Sai tên riêng đã khóa: 'Hạm đội Mất Tích' (Bản dịch chuẩn trong từ điển là 'Hạm đội Mất Quê').",
+      "suggestion": "“Xong rồi, xong rồi — đừng lắc nữa, cẩn thận lại rụng mất cái khớp nào bây giờ,” Duncan vừa nói vừa dùng tay giữ lấy cô búp bê đang quá mức phấn khích, sau đó ánh mắt chuyển sang Lawrence, khẽ gật đầu: “Đừng lo, tình trạng của Martha rất tốt. Tôi đã chính thức tiếp nhận cô ấy trở thành một thành viên của Hạm đội Mất Quê.”"
+    }
+  }
+}

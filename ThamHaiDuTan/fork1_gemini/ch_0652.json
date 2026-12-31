@@ -1,0 +1,29 @@
+{
+  "id": 652,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "1": {
+      "issue": "Thiếu từ sau dấu hai chấm: 'chất lỏng trong bình thủy tinh sủi bọt lục bục'",
+      "suggestion": "chất lỏng trong bình thủy tinh [bắt đầu] sủi bọt lục bục"
+    },
+    "35": {
+      "issue": "Động từ '摊了摊手' nghĩa là nhún vai, không phải khoanh tay.",
+      "suggestion": "Freym nhún vai: “Được, tôi không nói nữa.”"
+    },
+    "37": {
+      "issue": "Lỗi chính tả tên riêng Banst (thiếu chữ r so với các đoạn trước Banster).",
+      "suggestion": "Banster, cao gầy, khoác áo choàng đen, bị ba ánh mắt nhìn chằm chằm đến hơi khó chịu, không kìm được mà nhíu mày: “Các người nhìn tôi làm gì?”"
+    },
+    "39": {
+      "issue": "Lỗi chính tả tên riêng Banst (thiếu chữ r).",
+      "suggestion": "Banster mím chặt môi, trong đầu rõ ràng đang diễn ra cuộc đấu tranh gay gắt. Phải mất một lúc lâu, ông mới thở dài bất lực: “Tôi cần một chút thời gian, để các giám mục của tôi chấp nhận chuyện này.”"
+    },
+    "41": {
+      "issue": "‘一摊手’ dịch thành ‘khoanh tay’ là chưa chính xác, phải là ‘buông tay’ hoặc ‘xòe tay’ thể hiện động tác bất lực.",
+      "suggestion": "Nếu không thì sao?” Banst xòe tay, “Cảm xúc cá nhân lúc này phải nhường đường — miễn là ‘hắn’ lần này đừng lại lấy đi thứ gì từ tay tôi nữa."
+    }
+  }
+}

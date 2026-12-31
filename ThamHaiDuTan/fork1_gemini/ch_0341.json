@@ -1,0 +1,29 @@
+{
+  "id": 341,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhảy ngôi từ 'bà' sang 'cô'",
+      "suggestion": "Nhất quán xưng hô 'bà' cho Agatha như các câu trước: Agatha vừa nghe đến từ “Kẻ Trộm Lửa” thì một cơn choáng váng ập đến, bà lập tức nhận ra..."
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi từ 'bà' sang 'cô'",
+      "suggestion": "Dùng lại đại từ 'bà': Nhưng bà không hề bối rối — giao tiếp với Người Thủ Vệ của “Bên Kia”, thỉnh thoảng tiếp xúc với những kiến thức nguy hiểm vốn là chuyện thường ngày. Dù còn trẻ, bà đã có kinh nghiệm về điều này..."
+    },
+    "41": {
+      "issue": "Đại từ xung hô 'cậu' không phù hợp với giới tính nhân vật nữ (女士, 她的, 女学徒) và bối cảnh trang trọng.",
+      "suggestion": "Đổi 'cậu' thành 'cô'."
+    },
+    "42": {
+      "issue": "Đại từ xung hô 'cậu' không phù hợp với giới tính nhân vật nữ và bối cảnh.",
+      "suggestion": "Đổi 'cậu' thành 'cô'."
+    },
+    "43": {
+      "issue": "Đại từ xung hô 'cậu' không phù hợp với giới tính nhân vật nữ.",
+      "suggestion": "Đổi 'cậu' thành 'cô'."
+    }
+  }
+}

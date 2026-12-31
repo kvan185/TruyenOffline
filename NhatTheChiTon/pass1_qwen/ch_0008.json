@@ -1,0 +1,373 @@
+{
+  "id": 8,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 12,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 18,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 68,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第八章 奇诡的再聚",
+      "vi": "Chương 8: Cuộc tái ngộ kỳ quái"
+    },
+    {
+      "id": 1,
+      "cn": "孟奇猛地翻身坐起，大口喘着气，刚才他做了一个噩梦，梦到自己身份曝光，被证得了罗汉金身的方丈一掌拍死。",
+      "vi": "Mạnh Kỳ đột ngột lật người ngồi bật dậy, thở hổn hển. Vừa rồi hắn làm một cơn ác mộng, mơ thấy thân phận bị bại lộ, bị phương trượng đã chứng đắc La Hán Kim Thân một chưởng đánh chết."
+    },
+    {
+      "id": 2,
+      "cn": "虽然他从未见过方丈，但这个梦是如此清晰，让他苏醒过后，也浑身颤栗。",
+      "vi": "Tuy chưa từng gặp phương trượng, nhưng giấc mơ ấy rõ mồn một, khiến hắn tỉnh dậy vẫn còn run rẩy toàn thân."
+    },
+    {
+      "id": 3,
+      "cn": "“这是哪里……”忽然，一抹隐含戒备的清脆女声钻入了孟奇的耳朵。",
+      "vi": "“Đây là nơi nào…” Đột nhiên, một giọng nữ trong trẻo ẩn chứa vẻ cảnh giác lọt vào tai Mạnh Kỳ."
+    },
+    {
+      "id": 4,
+      "cn": "谁？禅房里怎么会有女人？孟奇大惊，左右一看，顿时愣在了当场，这哪里还是自家的禅房！",
+      "vi": "Ai? Trong thiền phòng sao lại có nữ nhân? Mạnh Kỳ kinh hãi, nhìn quanh, lập tức sững sờ tại chỗ. Nơi này đâu còn là thiền phòng của hắn nữa!"
+    },
+    {
+      "id": 5,
+      "cn": "这是一片类似汉白玉的石块铺成的广场，中央空空荡荡，周围则是一圈龙、凤、夔牛、貔貅等仙禽神兽的雕像，而在自己旁边，昨日所见的洗剑阁少女江芷微、真武派弟子张远山、玄天宗传人清景正脸含疑惑地四下打量。",
+      "vi": "Đây là một quảng trường lát bằng những phiến đá giống ngọc bích trắng, giữa trống rỗng, xung quanh là một vòng tượng tạc các tiên cầm thần thú như rồng, phượng, khôi ngưu, tỳ hưu. Bên cạnh hắn, thiếu nữ Tẩy Kiếm Các Giang Chỉ Vi, đệ tử Chân Võ Phái Trương Viễn Sơn, truyền nhân Huyền Thiên Tông Thanh Cảnh đang nghi hoặc nhìn quanh."
+    },
+    {
+      "id": 6,
+      "cn": "孟奇挣扎著站了起来，同样疑惑不解地看着这一切，不明白发生了什么事情，自己好端端地在禅房睡觉，怎么会来到这里，还遇到这些天资卓著的各派弟子，难道自己依然在做梦？",
+      "vi": "Mạnh Kỳ chật vật đứng dậy, cũng đầy nghi hoặc nhìn mọi thứ, không hiểu chuyện gì đã xảy ra. Hắn đang ngủ ngon lành trong thiền phòng, sao lại đến được đây, còn gặp những đệ tử thiên tư trác tuyệt của các phái? Hay là hắn vẫn đang mơ?"
+    },
+    {
+      "id": 7,
+      "cn": "突然，清景那张饱含怒气的脸庞出现在了孟奇眼前，他双眉飞扬，怒吼道：“你们少林想做什么？想成为各派公敌吗？”",
+      "vi": "Đột nhiên, gương mặt đầy phẫn nộ của Thanh Cảnh hiện ra trước mắt Mạnh Kỳ. Hắn lông mày dựng ngược, gầm lên: “Các ngươi Thiếu Lâm muốn làm gì? Muốn trở thành công địch của các phái sao?”"
+    },
+    {
+      "id": 8,
+      "cn": "孟奇完全不明白他在说什么，愈发茫然地看着他。",
+      "vi": "Mạnh Kỳ hoàn toàn không hiểu hắn đang nói gì, càng thêm ngơ ngác nhìn hắn."
+    },
+    {
+      "id": 9,
+      "cn": "“清景，先别急着下结论，再检查下雕像后面，再看看事情发展。”张远山保持着沉稳的态度。",
+      "vi": "“Thanh Cảnh, đừng vội kết luận. Kiểm tra phía sau tượng nữa, xem tình hình phát triển thế nào đã.” Trương Viễn Sơn giữ thái độ điềm tĩnh."
+    },
+    {
+      "id": 10,
+      "cn": "江芷微略微皱眉道：“小和尚只是杂役僧，此事就算与少林有关，他也不会清楚，何必为难他呢？而且，我不觉得我们有什么值得少林图谋的地方。”",
+      "vi": "Giang Chỉ Vi hơi nhíu mày: “Tiểu tăng này chỉ là tạp dịch tăng, chuyện này dù có liên quan đến Thiếu Lâm, hắn cũng không rõ, hà tất làm khó hắn? Hơn nữa, ta không thấy chúng ta có gì đáng để Thiếu Lâm mưu tính.”"
+    },
+    {
+      "id": 11,
+      "cn": "清景恼怒地挥了下右手：“这不是很明显吗？少林有空闻这位证得了‘降龙罗汉金身’的陆地神仙，谁能瞒得过他的天眼通、天耳通，悄无声息地将我们从少林寺内，从长辈身边带走？除了他自己动手，我实在想不到有别的可能！”",
+      "vi": "Thanh Cảnh bực bội vung tay phải: “Rõ ràng như vậy mà? Thiếu Lâm có Không Văn vị cao tăng chứng đắc ‘Hạ Long La Hán Kim Thân’, là tiên nhân trên đất liền, ai qua được Thiên Nhãn Thông, Thiên Nhĩ Thông của hắn? Lặng lẽ đưa chúng ta ra khỏi Thiếu Lâm Tự, tách khỏi bên cạnh trưởng bối? Ngoài việc hắn tự ra tay, ta thật sự không nghĩ ra khả năng nào khác!”"
+    },
+    {
+      "id": 12,
+      "cn": "“我，我没在少林……”这时，一尊雕像后面走出来一个畏畏缩缩的汉子，大概三十岁上下，身材健硕，留着粗犷的络腮胡子。",
+      "vi": "“Ta, ta không ở Thiếu Lâm…” Lúc này, từ sau một bức tượng bước ra một tên汉子 nhút nhát, chừng ba mươi tuổi, thân hình vạm vỡ, để bộ râu quai nón thô ráp."
+    },
+    {
+      "id": 13,
+      "cn": "“还有谁？各位朋友出来一见，在下真武张远山。”张远山先是一怔，接着朗声说道。",
+      "vi": "“Còn ai nữa? Các vị bằng hữu ra gặp mặt, tại hạ là Trương Viễn Sơn của Chân Võ.” Trương Viễn Sơn sững sờ một chút, rồi cất giọng vang rền."
+    },
+    {
+      "id": 14,
+      "cn": "“张师兄，原来你们也在这里。”不同的雕像后面又分别走出两人，一是头发用白手绢扎著的高挑少女，皮肤呈小麦色，另外一个则是普普通通的年轻男子，表情沉凝，严肃非常。",
+      "vi": "“Trương sư huynh, hóa ra các ngươi cũng ở đây.” Từ sau các bức tượng khác lại lần lượt bước ra hai người, một là thiếu nữ cao ráo buộc tóc bằng khăn tay trắng, da màu lúa mì, người kia là nam tử trẻ tuổi bình thường, biểu tình trầm ngưng, vô cùng nghiêm túc."
+    },
+    {
+      "id": 15,
+      "cn": "张远山沉默了一下，神情愈发郑重：“原来是大江帮的戚夏师妹，你也是入睡之后醒来就在此间？”",
+      "vi": "Trương Viễn Sơn im lặng một lát, thần sắc càng thêm trang trọng: “Hóa ra là sư muội Thích Hạ của Đại Giang Bang, ngươi cũng ngủ rồi tỉnh dậy ở đây sao?”"
+    },
+    {
+      "id": 16,
+      "cn": "江芷微踱步到孟奇身边，若有所思地说道：“她是大江帮副帮主戚元同前辈的幼女，这次也来了少林。”",
+      "vi": "Giang Chỉ Vi bước đến bên Mạnh Kỳ, trầm ngâm nói: “Nàng là tiểu nữ của tiền bối Phó Bang Chủ Đại Giang Bang, Thích Nguyên Đồng, lần này cũng đến Thiếu Lâm.”"
+    },
+    {
+      "id": 17,
+      "cn": "“我不认识……”孟奇只能诚实地回答，脑海里无数想法翻滚，开始猜测自己等人到底遭遇了什么。",
+      "vi": "“Ta không quen biết…” Mạnh Kỳ chỉ có thể thành thật đáp, trong đầu vô số ý nghĩ cuộn trào, bắt đầu suy đoán bọn họ rốt cuộc đã gặp phải chuyện gì."
+    },
+    {
+      "id": 18,
+      "cn": "“是，但我们醒来的位置是在石像之后，听到这边有人说话，一时不敢出来相见。”戚夏黛眉紧锁，指了指那个猥琐汉子，“清景小道长的猜测恐怕有误，这位是我大江帮的香主，江左言家无字辈的言无疆，他并未跟随我等前来少林，此时应该还在江东茂陵。”",
+      "vi": "“Đúng vậy, nhưng vị trí chúng ta tỉnh dậy là sau các bức tượng, nghe thấy bên này có người nói chuyện, nhất thời không dám ra gặp mặt.” Thích Hạ nhíu chặt mày, chỉ vào tên汉子 nhếch nhác: “Suy đoán của Thanh Cảnh tiểu đạo trưởng e là sai rồi. Vị này là Hương Chủ của Đại Giang Bang ta, Ngôn Vô Cương, thuộc thế hệ vô tự của gia tộc Ngôn ở Giang Tả. Hắn không theo chúng ta đến Thiếu Lâm, lúc này hẳn vẫn ở Mạo Lăng Giang Đông.”"
+    },
+    {
+      "id": 19,
+      "cn": "“对对对！三小姐，我，我刚在茂陵天字一号赌场大赢了一笔，找了几个当红粉头唱曲，可醒来之后，就在这个莫名其妙的地方了！”言无疆一脸的害怕和惶恐。",
+      "vi": "“Đúng đúng đúng! Tam tiểu thư, ta, ta vừa thắng lớn ở sòng bài Thiên số một ở Mạo Lăng, gọi mấy cô đào nổi tiếng hát khúc, nhưng tỉnh dậy thì ở cái nơi kỳ quái này rồi!” Ngôn Vô Cương mặt đầy sợ hãi và hoảng hốt."
+    },
+    {
+      "id": 20,
+      "cn": "江芷微低笑了一声，不知是给孟奇介绍，还是自言自语般道：“无字辈，和‘僵尸拳’掌门言无我算是堂兄弟了，辈分如此之高，却只在大江帮混了个香主，这看来不是没有原因……”",
+      "vi": "Giang Chỉ Vi khẽ cười một tiếng, không rõ là đang giới thiệu cho Mạnh Kỳ hay chỉ là tự lẩm bẩm: “Hậu tự ‘Vô Tự’, tính ra còn là huynh đệ cùng đường với Ngôn Vô Ngã, chưởng môn phái ‘Xương Tử Quyền’. Bậc hậu tự cao như vậy mà chỉ làm được một chức Hương Chủ trong Đại Giang Bang, xem ra không phải không có nguyên do…”"
+    },
+    {
+      "id": 21,
+      "cn": "清景皱了皱眉，两三步间走到了言无疆面前，喝问道：“你这烂赌**之徒，平日里肯定撒谎成性，如何证明你所言非虚？”",
+      "vi": "Thanh Cảnh nhíu mày, trong chớp mắt đã đi tới trước mặt Ngôn Vô Cương, quát lớn: “Kẻ cờ bạc vô liêm sỉ như ngươi, ngày thường chắc chắn là thói quen nói dối thành tính, lấy gì chứng minh lời ngươi nói không phải là hư cấu?”"
+    },
+    {
+      "id": 22,
+      "cn": "他依然坚持自己的看法。",
+      "vi": "Hắn vẫn kiên trì với quan điểm của mình."
+    },
+    {
+      "id": 23,
+      "cn": "言无疆的嘴唇翕动了几下：“你，你自可去茂陵天子一号赌场询问，看老子是不是刚赢了两千一百两银子！”",
+      "vi": "Môi Ngôn Vô Cương mấp máy mấy lần: “Ngươi, ngươi cứ đi hỏi ở sòng bài Thiên Tử Số Một tại Mạo Lăng, xem lão tử có vừa thắng hai nghìn một trăm lạng bạc hay không!”"
+    },
+    {
+      "id": 24,
+      "cn": "他仗着三小姐在场，渐渐平复了一点。",
+      "vi": "Hắn nhờ có Tam tiểu thư ở đây, tâm tình dần dần bình ổn lại đôi chút."
+    },
+    {
+      "id": 25,
+      "cn": "“这位是？”张远山皱了皱眉，转头问著那位不见笑容的普通男子。",
+      "vi": "“Vị này là?” Trương Viễn Sơn nhíu mày, quay đầu hỏi vị nam tử bình thường kia, người luôn giữ vẻ mặt không chút cười cợt."
+    },
+    {
+      "id": 26,
+      "cn": "江芷微突地跨前一步，两条好看的眉毛轻锁：“这位兄台，我好像见过你？嗯，就在浣花剑派的随行弟子里？”",
+      "vi": "Giang Chỉ Vi bỗng bước lên một bước, đôi lông mày thanh tú khẽ nhíu: “Hư huynh, ta dường như đã từng gặp ngươi? Ừm, chính là trong số đệ tử tùy tùng của Hoán Hoa Kiếm Phái?”"
+    },
+    {
+      "id": 27,
+      "cn": "这男子青衣小帽，二十岁出头，却没有这个年龄该有的意气风发和跃跃欲试，一张脸像是戴上了铁打的面具，没有沉重之外的其他表情，他轻轻点头：“能蒙江姑娘记住，齐某不胜荣幸，在下是浣花剑派普通弟子齐正言，这次随行来到少林。”",
+      "vi": "Nam tử ấy mặc áo xanh đội mũ, ngoài hai mươi tuổi, nhưng lại thiếu đi vẻ hào khí và sự hăm hở thường thấy ở tuổi đó. Khuôn mặt hắn như đeo một chiếc mặt nạ bằng sắt, ngoài vẻ trầm trọng ra thì không còn biểu cảm nào khác. Hắn khẽ gật đầu: “Được Giang cô nương nhớ đến, Tề mỗ vinh hạnh vô cùng. Tại hạ là Tề Chính Ngôn, đệ tử bình thường của Hoán Hoa Kiếm Phái, lần này theo đoàn đến Thiếu Lâm.”"
+    },
+    {
+      "id": 28,
+      "cn": "张远山右手拍了拍自家的左手，第一次流露出明显的不解，这次的事情实在太古怪了，既有四派未来栋梁，亦有普通弟子和武功低微的香主，甚至还有扫地打杂的杂役僧，实在让人难以看出挑选的标准。",
+      "vi": "Trương Viễn Sơn vỗ tay phải lên tay trái, lần đầu tiên lộ rõ vẻ không hiểu nổi. Chuyện lần này thật quá kỳ quái, trong đó có cả những trụ cột tương lai của bốn phái, lại có cả đệ tử bình thường và Hương Chủ võ công thấp kém, thậm chí còn có cả tạp dịch tăng quét dọn, thật sự khó mà nhìn ra tiêu chuẩn tuyển chọn."
+    },
+    {
+      "id": 29,
+      "cn": "江芷微抿了抿嘴唇，挺拔小巧的鼻子皱了皱，苦笑道：“我原本以为这次是针对来少林的各派弟子，谁知道还有言香主在……”",
+      "vi": "Giang Chỉ Vi mím môi, chiếc mũi nhỏ nhắn thanh tú khẽ cau lại, cười khổ: “Ta vốn tưởng lần này là nhắm vào đệ tử các phái đến Thiếu Lâm, ai ngờ còn có Ngôn Hương Chủ ở đây…”"
+    },
+    {
+      "id": 30,
+      "cn": "清景冷笑了一声：“不管在场之人有没有真正的共通之处，能从少林将我们悄无声息带走的有几个？哼，空闻神僧，天榜第三，就算证得了‘纯阳道体’的冲和前辈，也办不到此事！",
+      "vi": "Thanh Cảnh cười lạnh một tiếng: “Bất kể những người có mặt ở đây có điểm chung thực sự hay không, thì có mấy kẻ có thể lặng lẽ đưa chúng ta rời khỏi Thiếu Lâm? Hừ, Không Văn thần tăng, đứng thứ ba trên Thiên Bảng, ngay cả tiền bối Xung Hòa đã chứng được ‘Thuần Dương Đạo Thể’ cũng không làm được chuyện này!”"
+    },
+    {
+      "id": 31,
+      "cn": "他还是将矛头对准了少林，只不过想不通对方为什么要做这等稀奇古怪之事。",
+      "vi": "Hắn vẫn nhắm mũi tên vào Thiếu Lâm, chỉ là không hiểu nổi đối phương vì sao lại làm chuyện kỳ quái như vậy."
+    },
+    {
+      "id": 32,
+      "cn": "当！",
+      "vi": "Keng!"
+    },
+    {
+      "id": 33,
+      "cn": "一阵悠扬的钟声响起，引得众人皆往白玉广场的中央望去。",
+      "vi": "Một hồi chuông ngân vang, kéo ánh mắt của mọi người hướng về phía trung tâm quảng trường bạch ngọc."
+    },
+    {
+      "id": 34,
+      "cn": "“欢迎来到轮回世界！”",
+      "vi": "“Chào mừng đến với thế giới Luân Hồi!”"
+    },
+    {
+      "id": 35,
+      "cn": "“这里有无尽的危险，但你们也能从这里得到想要的一切！”",
+      "vi": "“Ở đây có vô vàn hiểm nguy, nhưng các ngươi cũng có thể từ đây đạt được mọi thứ mình mong muốn!”"
+    },
+    {
+      "id": 36,
+      "cn": "宏大冰冷的声音随着钟声飘来，听得孟奇皱起了眉头，这样的情况，自己似乎大概可能在哪里见过听过？",
+      "vi": "Giọng nói hùng vĩ và lạnh lẽo theo tiếng chuông bay đến, khiến Mạnh Kỳ nhíu mày. Tình huống này, mình dường như đã từng thấy, từng nghe ở đâu đó?"
+    },
+    {
+      "id": 37,
+      "cn": "“谁？出来！”清景脚下用力，快如奔马地向着中央扑去，可那里空空荡荡，什么也没有。",
+      "vi": "“Ai? Ra đây!” Thanh Cảnh dồn lực vào chân, lao về phía trung tâm nhanh như ngựa phi, nhưng nơi đó trống rỗng, chẳng có gì cả."
+    },
+    {
+      "id": 38,
+      "cn": "“你们可以称呼我‘六道轮回之主’。”这声音继续说道。",
+      "vi": "“Các ngươi có thể gọi ta là ‘Lục Đạo Luân Hồi Chi Chủ’.” Giọng nói tiếp tục vang lên."
+    },
+    {
+      "id": 39,
+      "cn": "孟奇下意识侧头看去，正好看到江芷微和张远山双眸发亮，璀璨闪耀，宛如黑暗里迸发的紫电，专注而认真地看着声音来处。",
+      "vi": "Mạnh Kỳ vô thức quay đầu nhìn, đúng lúc thấy Giang Chỉ Vi và Trương Viễn Sơn đôi mắt sáng rực, lấp lánh như tia tử điện bùng lên trong bóng tối, chăm chú và nghiêm túc nhìn về phía phát ra giọng nói."
+    },
+    {
+      "id": 40,
+      "cn": "接着，他们对视一眼，摇了摇头。",
+      "vi": "Tiếp đó, họ liếc nhìn nhau, rồi lắc đầu."
+    },
+    {
+      "id": 41,
+      "cn": "孟奇心一沉，他们也找不出声音的源头吗？",
+      "vi": "Mạnh Kỳ lòng nặng trĩu, bọn họ cũng không tìm ra được nguồn gốc của âm thanh sao?"
+    },
+    {
+      "id": 42,
+      "cn": "清景右手按住腰间刀柄，停在那里，大声说道：“你将我们抓来有何用意？”",
+      "vi": "Thanh Cảnh tay phải đặt lên chuôi đao bên hông, dừng bước, cất tiếng lớn: “Ngươi bắt chúng ta đến đây có ý đồ gì?”"
+    },
+    {
+      "id": 43,
+      "cn": "宏大冰冷的声音说道：“世事轮转，你们将经历一个又一个的世界，完成我发布的任务，累积善功，而善功可以兑换到你们想要的一切，无论是绝世武功、神兵仙器，还是延寿丹药、天材地宝，只要你们听说过的，这里都有，你们不知道的，这里也有！”",
+      "vi": "Giọng nói hùng vĩ, lạnh lẽo vang lên: “Vạn sự luân chuyển, các ngươi sẽ trải qua thế giới này đến thế giới khác, hoàn thành nhiệm vụ mà ta ban phát, tích lũy Thiện Công. Thiện Công có thể đổi lấy bất cứ thứ gì các ngươi mong muốn, bất kể là võ công tuyệt thế, thần binh tiên khí, hay là đan dược trường thọ, thiên tài địa bảo, chỉ cần các ngươi từng nghe qua, nơi đây đều có; những gì các ngươi chưa biết, nơi đây cũng có!”"
+    },
+    {
+      "id": 44,
+      "cn": "“而每完成一次任务，你们都将回到自身所在的世界，等待下一次轮回的开启。”",
+      "vi": "“Và mỗi khi hoàn thành một nhiệm vụ, các ngươi sẽ trở về thế giới của mình, chờ đợi lần luân hồi tiếp theo mở ra.”"
+    },
+    {
+      "id": 45,
+      "cn": "孟奇嘴巴半张，像是一只缺氧的鲤鱼，这，这不是无限流吗？我不是在仙侠武道世界吗？这画风不对啊！",
+      "vi": "Miệng Mạnh Kỳ há hốc, giống như con cá chép thiếu oxy, đây, đây chẳng phải là vô hạn lưu sao? Ta không phải đang ở trong thế giới tiên hiệp võ đạo sao? Phong cách này không đúng rồi!"
+    },
+    {
+      "id": 46,
+      "cn": "“得到想要的一切？”清景嗤笑了一声，对“神秘人”的说辞嗤之以鼻。",
+      "vi": "“Được mọi thứ mong muốn?” Thanh Cảnh cười khẩy, khinh miệt lời lẽ của “kẻ bí ẩn”."
+    },
+    {
+      "id": 47,
+      "cn": "他出身号称天帝道统的“玄天宗”，对神功秘诀、珍奇宝物称得上见多识广，根本不信这莫名其妙的“六道轮回之主”能搜集齐那些传说中的事物，毕竟有些就在自家宗门！",
+      "vi": "Hắn xuất thân từ “Huyền Thiên Tông” được mệnh danh là đạo thống của Thiên Đế, đối với thần công bí quyết, trân kỳ bảo vật có thể gọi là kiến thức rộng rãi, căn bản không tin cái “Lục Đạo Luân Hồi Chi Chủ” kỳ quái này có thể thu thập đủ những thứ trong truyền thuyết, rốt cuộc có một số thứ ngay trong tông môn nhà mình!"
+    },
+    {
+      "id": 48,
+      "cn": "“六道轮回之主”没有说话，高高的白玉穹顶上落下了一道光幕，最上面写着“绝世神功谱”，而它的下方第一行就清清楚楚地写着：",
+      "vi": "“Lục Đạo Luân Hồi Chi Chủ” không nói gì, từ vòm trời ngọc trắng cao vút rơi xuống một đạo quang mạc, phía trên cùng viết “Tuyệt Thế Thần Công Phổ”, mà ngay dòng đầu tiên bên dưới nó rõ ràng ghi:"
+    },
+    {
+      "id": 49,
+      "cn": "“如来神掌全本，兑换价格：一百万善功。”",
+      "vi": "“Như Lai Thần Chưởng toàn bản, giá đổi: một triệu Thiện Công.”"
+    },
+    {
+      "id": 50,
+      "cn": "“如来神掌……”在场之人，谁没听过这门绝世神功？纷纷倒吸了一口凉气，要知道，天下武道大宗里就有两派以其残缺的招式为立寺之本！直指代表着无上大道的如来金身！",
+      "vi": "“Như Lai Thần Chưởng……” Trong trường, ai mà chưa từng nghe qua môn tuyệt thế thần công này? Mọi người đều không khỏi hít một hơi lạnh, cần biết rằng, trong các đại tông võ đạo thiên hạ, có hai phái lấy những chiêu thức khuyết thiếu của nó làm căn bản lập tự! Chỉ thẳng vào Như Lai Kim Thân đại biểu cho vô thượng đại đạo!"
+    },
+    {
+      "id": 51,
+      "cn": "孟奇一颗心不知不觉就变得火热，暂时忘记了“画风不对”的问题。",
+      "vi": "Mạnh Kỳ, trái tim bất giác trở nên nóng bỏng, tạm thời quên đi vấn đề “phong cách không đúng”."
+    },
+    {
+      "id": 52,
+      "cn": "接着，江芷微声音隐含激动地念出了第二行：“截天七剑，缺第三、第六式，兑换价格：七十五万善功。”",
+      "vi": "Tiếp đó, Giang Chỉ Vi, giọng nói ẩn chứa kích động, đọc lên dòng thứ hai: “Cắt Thiên Thất Kiếm, thiếu thứ ba, thứ sáu, giá trao đổi: bảy mươi lăm vạn Thiện Công.”"
+    },
+    {
+      "id": 53,
+      "cn": "张远山的双拳悄然握紧，真武派的两门根本神功都是从截天七剑的第七式“道灭道生”衍化而来。",
+      "vi": "Trương Viễn Sơn, đôi quyền bất giác nắm chặt, hai môn căn bản thần công của Chân Võ Phái đều được diễn hóa từ thức thứ bảy của Cắt Thiên Thất Kiếm là “Đạo diệt đạo sinh”."
+    },
+    {
+      "id": 54,
+      "cn": "清景先是震了一下，接着嘲笑道：“缺第三、第六剑，不是什么都有吗……”",
+      "vi": "Thanh Cảnh trước tiên chấn động một cái, sau đó chế giễu: “Thiếu thứ ba, thứ sáu, chẳng phải là có tất cả sao……”"
+    },
+    {
+      "id": 55,
+      "cn": "说着说着，他的笑声渐渐变低，这种标明了缺什么的方式比直接将什么都写上更让人信服，似乎没缺的事物真有一样！",
+      "vi": "Nói rồi, tiếng cười của hắn dần dần nhỏ lại, cách ghi rõ thiếu thứ gì này còn đáng tin hơn so với việc ghi thẳng là có tất cả, dường như thứ không thiếu thực sự chỉ có một!"
+    },
+    {
+      "id": 56,
+      "cn": "“只缺第三、第六剑……”江芷微蠕动着嘴唇，一张明艳绝伦的脸庞绽放着耀眼的光彩，仿佛对截天七剑的追求是她最大的梦想。",
+      "vi": "“Chỉ thiếu thứ ba, thứ sáu……” Giang Chỉ Vi mấp máy đôi môi, gương mặt minh diễm tuyệt luân tỏa ra ánh sáng chói lọi, dường như việc theo đuổi Cắt Thiên Thất Kiếm là ước mơ lớn nhất của nàng."
+    },
+    {
+      "id": 57,
+      "cn": "洗剑阁创派祖师亦是奇遇得到截天七剑的第一式“斩道见我”，才创下了太上剑经这门直指道体法身境界的剑道绝学，能凝就“太上道体”，而他坐化之前，对未能一览截天七剑剩余六式，一连说了三声“甚憾”。",
+      "vi": "Khai phái tổ sư của Tẩy Kiếm Các cũng là do kỳ ngộ mà được thức thứ nhất của Cắt Thiên Thất Kiếm là “Trảm đạo kiến ngã”, mới sáng tạo ra Thái Thượng Kiếm Kinh, môn kiếm đạo tuyệt học chỉ thẳng vào đạo thể pháp thân cảnh giới, có thể ngưng tụ “Thái Thượng Đạo Thể”, mà trước khi tọa hóa, vì không thể một lần ngắm nhìn sáu thức còn lại của Cắt Thiên Thất Kiếm, liền liên tục nói ba tiếng “thậm hận”."
+    },
+    {
+      "id": 58,
+      "cn": "孟奇艰难地吞咽了口唾沫，目光下移，再次看到了一个熟悉的名字：“八九玄功全本，兑换价格，九十五万善功。”",
+      "vi": "Mạnh Kỳ khó khăn nuốt một ngụm nước bọt, ánh mắt di chuyển xuống, lại nhìn thấy một cái tên quen thuộc: “Bát Cửu Huyền Công toàn bản, giá trao đổi, chín mươi lăm vạn Thiện Công.”"
+    },
+    {
+      "id": 59,
+      "cn": "“‘八九玄功’，我怎么没听说过？”清景仿佛忘记了对“六道轮回之主”的嘲笑，疑惑地自语道。",
+      "vi": "“‘Bát Cửu Huyền Công’, sao ta chưa từng nghe qua?” Thanh Cảnh dường như đã quên đi việc chế giễu “Lục Đạo Luân Hồi Chi Chủ”, tự lẩm bẩm đầy nghi hoặc."
+    },
+    {
+      "id": 60,
+      "cn": "江芷微、张远山、戚夏等人都摇了摇头，示意自己同样没听说过。",
+      "vi": "Giang Chỉ Vi, Trương Viễn Sơn, Thích Hạ và những người khác đều lắc đầu, ngụ ý rằng bọn họ cũng chưa từng nghe qua."
+    },
+    {
+      "id": 61,
+      "cn": "而孟奇心里却在疯狂地呐喊著：",
+      "vi": "Còn Mạnh Kỳ thì trong lòng đang gào thét điên cuồng:"
+    },
+    {
+      "id": 62,
+      "cn": "“八九玄功？八九玄功！”",
+      "vi": "“Bát Cửu Huyền Công? Bát Cửu Huyền Công!”"
+    },
+    {
+      "id": 63,
+      "cn": "这一页后面的武功，有不少是江芷微等人听闻过的传说事物，如妖皇典人皇金书凤凰浴火诀等，也有着部分宗门的根本大法，如天帝玉册真武七截经太上剑经等。",
+      "vi": "Những võ công ở phía sau trang này, có không ít là những truyền thuyết mà Giang Chỉ Vi và những người khác từng nghe qua, như Yêu Hoàng Điển, Nhân Hoàng Kim Thư, Phượng Hoàng Dục Hỏa Quyết... cũng có một phần là căn bản đại pháp của các tông môn, như Thiên Đế Ngọc Tắc, Chân Võ Thất Tiết Kinh, Thái Thượng Kiếm Kinh..."
+    },
+    {
+      "id": 64,
+      "cn": "而且，除了天帝玉册缺了中册，人皇金书少了第三页外，其他都写的是全本！",
+      "vi": "Hơn nữa, ngoài việc Thiên Đế Ngọc Tắc thiếu tập trung, Nhân Hoàng Kim Thư thiếu trang thứ ba ra, thì tất cả đều được ghi chép đầy đủ bản gốc!"
+    },
+    {
+      "id": 65,
+      "cn": "“竟然是全本……”张远山眼睛微微眯起，江芷微亦将右手按在了剑柄之上。",
+      "vi": "“Thì ra là bản gốc...” Trương Viễn Sơn khẽ nheo mắt, Giang Chỉ Vi cũng đặt tay phải lên chuôi kiếm."
+    },
+    {
+      "id": 66,
+      "cn": "作为宗门的得意弟子，看到自家的根本神功被列于此间，任凭兑换，他们自然心绪难平。",
+      "vi": "Với tư cách là đệ tử đắc ý của tông môn, khi thấy thần công căn bản của nhà mình bị liệt kê ở đây, tùy ý đổi chác, bọn họ tự nhiên khó lòng bình tĩnh được."
+    },
+    {
+      "id": 67,
+      "cn": "正常情况下，对于觊觎自身宗门武功的人，各大门派一向是绝不放过，哪怕追到天涯海角，亦要除去。",
+      "vi": "Trong tình trạng bình thường, đối với những kẻ tham lam võ công của tông môn mình, các đại môn phái luôn tuyệt đối không tha, dù có truy đuổi đến tận cùng trời cuối đất, cũng nhất định phải trừ khử."
+    },
+    {
+      "id": 68,
+      "cn": "孟奇还不算合格的少林弟子，对此感受不深，而是震撼于最下方几门自己“熟悉”的武功，如天妖屠神策浑天宝鉴圣魔元胎等。",
+      "vi": "Mạnh Kỳ còn chưa đủ tư cách là đệ tử Thiếu Lâm, nên cảm nhận về điều này không sâu, mà chỉ chấn động trước mấy môn võ công mà hắn “quen thuộc” ở phía dưới, như Thiên Yêu屠 Thần Sách, Hồn Thiên Bảo Giám, Thánh Ma Nguyên Thai..."
+    },
+    {
+      "id": 69,
+      "cn": "这一页上的神功，兑换价格最低也是易筋经的十五万，最高则是如来神掌等几门绝世之学的一百万，让人看得热血沸腾。",
+      "vi": "Thần công trên trang này, giá đổi thấp nhất cũng là một trăm năm mươi vạn, cao nhất là một triệu cho mấy môn tuyệt học như Như Lai Thần Chưởng, khiến người ta xem mà máu nóng sôi sục."
+    }
+  ]
+}

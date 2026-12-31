@@ -1,0 +1,49 @@
+{
+  "id": 545,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "6": {
+      "issue": "Từ 'nhạt nhẽo' mang sắc thái tiêu cực trong tiếng Việt, không phù hợp để miêu tả giọng điệu thản nhiên của nhân vật.",
+      "suggestion": "giọng điềm然 / giọng bình thản"
+    },
+    "20": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan' trong bản dịch tiếng Việt",
+      "suggestion": "Cha của con chính là ‘chú Duncan’ của cháu"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả 'Đại học Thành邦'",
+      "suggestion": "Đại học Thành bang Cảng Gió Nhẹ"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Trung '饶'",
+      "suggestion": "vừa nghỉ ngơi vừa đầy hứng thú quan sát cảnh tượng ở không xa."
+    },
+    "40": {
+      "issue": "Dùng từ 'người búp bê' không tự nhiên trong tiếng Việt.",
+      "suggestion": "Có hai con búp bê đang đứng ở đó, trông có chút ngơ ngác."
+    },
+    "46": {
+      "issue": "Cụm 'ngẩng đầu nghiêng' không thuận miệng và ngược nghĩa so với '歪了歪头' (nghiêng đầu).",
+      "suggestion": "Luni nghiêng nghiêng đầu, một bộ phận trên cơ thể phát ra tiếng rì rầm nhẹ của bánh răng cọ xát."
+    },
+    "49": {
+      "issue": "Lọt từ tiếng Anh 'gesticulate' vào câu dịch tiếng Việt.",
+      "suggestion": "Alice vừa nói vừa khua tay múa chân,"
+    },
+    "50": {
+      "issue": "Đổi tên nhân vật từ '露妮' thành 'Ronnie', trong khi ở câu 43/44/46/55 lại dịch là 'Luni'. Cần nhất quán.",
+      "suggestion": "“Lời cậu khó hiểu quá,” Luni nói với giọng hơi cứng nhắc,"
+    },
+    "53": {
+      "issue": "Đổi tên nhân vật từ '露妮' thành 'Ronnie'.",
+      "suggestion": "“Thú vị, chúng ta có điểm chung,” một chuỗi tiếng bánh răng vận hành vui vẻ vang lên từ trong cơ thể Luni, cô dường như đang rất phấn khởi,"
+    },
+    "55": {
+      "issue": "Cụm 'hạ đầu' nghe cứng và Hán Việt.",
+      "suggestion": "Luni cúi đầu, quan sát cánh tay mình: “Đúng vậy, chúng ta có cấu trúc khớp tương tự.”"
+    }
+  }
+}

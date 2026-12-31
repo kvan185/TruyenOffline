@@ -1,0 +1,129 @@
+{
+  "id": 128,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 5,
+  "flagged_count": 30,
+  "flagged": {
+    "1": {
+      "issue": "Dịch nhầm '九窍齐开' (Cửu Khiếu Tề Khai) thành 'Cửu Hào Khai Khiếu'.",
+      "suggestion": "Cửu Khiếu Tề Khai"
+    },
+    "3": {
+      "issue": "Dịch '提剑' là 'vác kiếm' không phù hợp ngữ cảnh cầm kiếm.",
+      "suggestion": "xách kiếm"
+    },
+    "5": {
+      "issue": "Dịch sai '长剑一刺' thành 'trường kiếm một chùy', và '自僧' (tiếng Hán gõ nhầm của tác giả/cvt gốc, nghĩa là tiểu tăng/hắn) thành 'tiểu tăng'.",
+      "suggestion": "Cố Trường Thanh đâm một kiếm... trước chờ đối thủ bất bại"
+    },
+    "8": {
+      "issue": "Dịch sai '一挑' thành 'một chùy'.",
+      "suggestion": "hất lên / vót lên"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '一剑这一剑' và dịch sai '刀僧' (đao phong) thành '刀僧' (đao tăng).",
+      "suggestion": "Kiếm này trông có vẻ chậm chạp... đâm vào đao phong của Mạnh Kỳ"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '淋漓尽致'.",
+      "suggestion": "thể hiện một cách vô cùng sống động / phát huy đến mức tối đa"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Dịch cứng nhắc '防患于未然' thành 'phòng thủ tại vị nhiên' và lọt tiếng Trung '如意'.",
+      "suggestion": "...phòng vi tủa ti, vì vậy toan tính đánh cho Mạnh Kỳ trở tay không kịp đành phá sản..."
+    },
+    "12": {
+      "issue": "Lọt từ Hán Việt 'liên miên bất đoạn'.",
+      "suggestion": "liên miên không dứt"
+    },
+    "13": {
+      "issue": "Dịch nhầm '六窍' (Lục Khiếu) thành 'Lục Hào'.",
+      "suggestion": "Lục Khiếu"
+    },
+    "18": {
+      "issue": "Lỗi dịch '无法寸金' (vô pháp thốn tiến - không thể tiến lên dù chỉ một tấc).",
+      "suggestion": "không thể tiến lên dù chỉ một tấc"
+    },
+    "19": {
+      "issue": "Dịch '如影逐形' sai chính tả thành 'như bóng đuổi hình' (đúng là như hình với bóng / như bóng theo hình).",
+      "suggestion": "như hình với bóng"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả 'gió狂'",
+      "suggestion": "sóng dữ cuồn cuộn"
+    },
+    "24": {
+      "issue": "Lỗi đánh máy tên nhân vật 'Thẩm棕创'",
+      "suggestion": "Thẩm Tuệ trọng thương"
+    },
+    "25": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Lỗi dịch từ '罩门' thành 'chướng môn'",
+      "suggestion": "tráo môn"
+    },
+    "30": {
+      "issue": "Lỗi dịch thô 'kiếm thứ ba dài xông thẳng vào'",
+      "suggestion": "kiếm thứ ba đâm thẳng vào"
+    },
+    "31": {
+      "issue": "Lỗi đánh máy và dịch sai '沈桩剑' thành 'Kiếm của Thẩm Tuệ', dịch '罩门' thành 'chướng môn'; Cụm 'còn phải nói thêm' dịch chưa thoát ý",
+      "suggestion": "còn phải tính sau"
+    },
+    "37": {
+      "issue": "Lỗi đánh máy tên nhân vật '沈转道'",
+      "suggestion": "Thẩm Tuệ biết rõ"
+    },
+    "40": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai chính tả thành 'Lỗn Tuý' (lỗi đảo phụ âm đầu).",
+      "suggestion": "Thẩm Túy"
+    },
+    "43": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'.",
+      "suggestion": "Thẩm Túy"
+    },
+    "44": {
+      "issue": "Dùng từ 'huyệt đạo Đạm Trung' không chuẩn, bản gốc là '膻中' (Đản Trung / Chiên Trung).",
+      "suggestion": "huyệt Đản Trung"
+    },
+    "45": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'; cụm 'trái tay' cấu trúc Hán Việt chưa mượt.",
+      "suggestion": "Thẩm Túy / tay trái"
+    },
+    "46": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'.",
+      "suggestion": "Thẩm Túy"
+    },
+    "47": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'; xưng hô 'Đại Đương Tử' (大档子 - Đại Đãng Tử/Đại đương gia) bị dịch thành Đại Đương Tử hơi ngượng.",
+      "suggestion": "Thẩm Túy / Đại đương gia"
+    },
+    "48": {
+      "issue": "Thiếu sót dấu phẩy hoặc nhịp câu.",
+      "suggestion": "Có thể mô tả ngoại hình, tính cách và năng lực xử sự của Chân Tuệ chính xác đến vậy..."
+    },
+    "49": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'; câu 'có thể không chết không?' lậm cấu trúc Trung.",
+      "suggestion": "\"Thẩm Túy răng hở gió nói: \"Ta nói thì được tha không?\""
+    },
+    "51": {
+      "issue": "Cụm '嘴巴不言' dịch 'Miệng... không nói thêm lời nào' chưa tự nhiên bằng 'câm như hến' hoặc 'ngậm miệng không nói'.",
+      "suggestion": "Thẩm Túy ngậm miệng không nói."
+    },
+    "56": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'.",
+      "suggestion": "Thẩm Túy"
+    },
+    "58": {
+      "issue": "Từ '呕' dịch là 'Ôi' không phản ánh đúng tiếng nôn khan.",
+      "suggestion": "Ọe"
+    },
+    "59": {
+      "issue": "Tên nhân vật 沈醉 bị dịch sai thành 'Lỗn Tuý'; từ '这货' dịch 'Đồ này' hơi thô.",
+      "suggestion": "Thẩm Túy / Tên này"
+    }
+  }
+}

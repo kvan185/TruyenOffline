@@ -1,0 +1,49 @@
+{
+  "id": 172,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '琅琊' chưa được dịch vào câu tiếng Việt.",
+      "suggestion": "đệ tử chính tông của Lăng Gia Nguyễn thị (hoặc họ Nguyễn ở L琅琊 tùy từ điển, nhưng ở đây nguyên tác là Lang Gia)"
+    },
+    "5": {
+      "issue": "Dịch nhầm '莽金刚' (Mãng Kim Cương) thành 'Mông Kim Cương'.",
+      "suggestion": "Mãng Kim Cương"
+    },
+    "14": {
+      "issue": "Dịch '主线任务' thành 'Nghiệp vụ chính' nghe cứng và không thuần văn phong võ hiệp, nên dùng 'Nhiệm vụ chính tuyến'.",
+      "suggestion": "Nhiệm vụ chính tuyến hai mở"
+    },
+    "15": {
+      "issue": "Dịch '主线任务' thành 'Nghiệp vụ chính'.",
+      "suggestion": "Nhiệm vụ chính tuyến một"
+    },
+    "18": {
+      "issue": "Dịch '主线任务' thành 'Nghiệp vụ chính'.",
+      "suggestion": "Nhiệm vụ chính tuyến một"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '入微' trong ngoặc.",
+      "suggestion": "La Thắng Y chơi vơi chén rượu: “Không quá mạnh nhưng cũng chẳng yếu, ít nhất là Tẩy Nguyệt chân nhân ở cảnh giới Nhập Vi đang ủng hộ hắn..."
+    },
+    "33": {
+      "issue": "Cụm 'uy danh viễn bố' lậm cấu trúc Hán, không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "“Chuyện này chốc lát khó mà nói rõ, ngày mai ta sẽ dẫn các ngươi đi gặp Tam Hoàng tử. Giờ uy danh của ngươi đã lừng lẫy tứ phương, hắn chắc chắn sẽ rất coi trọng.”"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '胜算' trong câu.",
+      "suggestion": "Thay 'thắng算' thành 'phần thắng'."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Dịch sót tiếng Hán trong biệt hiệu '莽金刚' (Mãn Kim Cương).",
+      "suggestion": "Đổi 'Mông Càn Cương' thành 'Mãng Kim Cương'."
+    }
+  }
+}

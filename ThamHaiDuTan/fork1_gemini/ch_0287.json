@@ -1,0 +1,17 @@
+{
+  "id": 287,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "8": {
+      "issue": "Từ '洗礼' (lễ rửa tội/thanh tẩy) dịch thành 'tắm rửa' là sai nghĩa và không phù hợp ngữ cảnh tôn giáo.",
+      "suggestion": "đã được thanh tẩy"
+    },
+    "31": {
+      "issue": "Cụm 'người canh nâng nắn' dùng từ chưa chuẩn xác so với hành động '提了提' (nhấc lên/xách lên nhẹ).",
+      "suggestion": "\"Hy vọng lời cầu nguyện của cô có hiệu quả,\" người canh xách nhẹ khẩu súng săn hai nòng trong tay, \"dù tôi vẫn tin tưởng 'người bạn già' này hơn.\""
+    }
+  }
+}

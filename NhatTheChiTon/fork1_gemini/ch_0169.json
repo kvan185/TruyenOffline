@@ -1,0 +1,113 @@
+{
+  "id": 169,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 9,
+  "flagged_count": 26,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán 'múa爪' ở cuối câu.",
+      "suggestion": "tự như những ác quỷ đang nhe nanh múa vuốt."
+    },
+    "3": {
+      "issue": "Dịch chưa thoát ý '槽头' (một phần thịt heo hoặc bánh làm theo hình dạng tương tự, ở đây là bánh/món ăn mang theo đường đi) và để lọt chữ Hán '京垩城'.",
+      "suggestion": "Lục Trung Kỳ ăn miếng lương khô vừa nướng xong, nhìn ngọn lửa nhảy nhót mà xuất thần..."
+    },
+    "4": {
+      "issue": "Lọt chữ Hán '京垩城'.",
+      "suggestion": "Tuy nhiên, hắn không hề thấy an tâm. Càng đến gần Kinh Ngạch thành, lòng càng bất an..."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Dịch sai '鳗头' (màn thầu - bánh bao chay) thành 'bánh ngao', lọt chữ Hán '京垩城' (trong các đoạn sau) và '麋鹿兴于左而目不瞬' (chưa dịch nghĩa thành ngữ, để lọt chữ Hán '身处险境').",
+      "suggestion": "Lục Quan ngồi trước đống lửa, tay không rời sách, vừa ăn màn thầu vừa đọc binh thư, thái độ thản nhiên, hoàn toàn không có vẻ hoảng hốt của kẻ đang ở nơi hiểm cảnh, có thể bị kẻ địch tập kích bất cứ lúc nào, khiến Hổ Đạo Nhân không kìm được thầm khen: Lục soái quả thực là vị tướng tài 'hươu nai sượt qua bên trái mà mắt không chớp'!"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '京垩城'.",
+      "suggestion": "Qua đêm nay là ổn, đến ngoài Kinh Ngạch thành, giương cờ hiệu, liệu gian nhân cũng không dám ra tay giữa ban ngày. Dù sao Lục soái cũng là do Thánh thượng đích thân hạ chỉ triệu vào Kinh Ngạch thành..."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Để lọt chữ Hán '凌厉' chưa dịch.",
+      "suggestion": "Nội công của hắn thâm hậu, kiếm pháp đại khai đại hợp, cương mãnh sắc bén, tựa như tướng quân xung trận..."
+    },
+    "16": {
+      "issue": "Dịch sai nghĩa câu '似乎眼前的剑将军是四人，而非高手' (dường như trong mắt hắn Kiếm tướng quân chỉ là một người bình thường / bốn phương bình ổn gì đó, hoặc dịch sót chữ).",
+      "suggestion": "Tiểu Mạnh, kiếm khách thích luyện đao pháp, ngồi ngay ngắn, sắc mặt không gợn sóng, dường như Kiếm tướng quân trước mắt chẳng qua cũng chỉ thế thôi, chứ không phải cao thủ gì ghê gớm."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm 'cổ tay một nặng' lậm cấu trúc Hán ngữ, đọc không tự nhiên.",
+      "suggestion": "cổ tay bỗng nặng trĩu,"
+    },
+    "41": {
+      "issue": "Từ 'phản xạ' không phù hợp với văn phong võ hiệp khi nói về động tác kiếm.",
+      "suggestion": "trường kiếm Mạnh Kỳ bật nảy hướng lên,"
+    },
+    "44": {
+      "issue": "Từ 'rộng kiếm' là lỗi dịch máy thô (阔剑: khoát kiếm/đao rộng bản).",
+      "suggestion": "khoát kiếm nâng lên, từ dưới chém ngược lên,"
+    },
+    "46": {
+      "issue": "Dùng từ 'kiếm chủy' không thuần Việt và lặp ở nhiều câu; mặt khác 'bình trực' dịch thô.",
+      "suggestion": "Mạnh Kỳ bỗng nhảy vót lên, mũi kiếm rung lên, từ đâm thẳng chuyển thành xiên lên."
+    },
+    "47": {
+      "issue": "Dùng từ 'kiếm chủy' không phù hợp ngữ cảnh kiếm hiệp.",
+      "suggestion": "Với khoảng cách giữa hai người, mũi kiếm và yết hầu vẫn còn một khoảng hở, khó mà đâm trúng, nhưng khi vát chéo lên thì lại chạm sát cằm."
+    },
+    "48": {
+      "issue": "Lỗi dịch sót chữ 'của', và 'rộng kiếm' sai nghĩa.",
+      "suggestion": "Phụt một tiếng, Băng Khuyết Kiếm sắc bén không chút trở ngại đâm thẳng vào đầu từ dưới cằm, khiến đầu hắn ngửa phắt lên, khiến khoát kiếm lệch hướng."
+    },
+    "49": {
+      "issue": "Cụm 'đáp xuống một chỗ' chưa mượt, 'huyết tươi' nên đổi thành 'máu tươi', 'kiếm chủy' sai.",
+      "suggestion": "Mạnh Kỳ đáp xuống một góc, trường kiếm rủ xuống, máu tươi đọng lại trên mũi kiếm, từ từ nhỏ giọt."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '魁 vĩ' chưa dịch.",
+      "suggestion": "Bịch, thân hình vạm vỡ của Kiếm Tướng Quân ngửa mặt đổ gục, cuốn lên một tầng bụi mù."
+    },
+    "54": {
+      "issue": "Cụm 'nướng một cái chướng ngại vật/khoảnh đất' bị dịch sai thành 'nướng một cái槽头 (cán dao/máng heo?)'. Chữ '槽头' ở đây ý chỉ nguyên liệu nấu nướng hoặc pha trò, nhưng dịch là 'nướng một con mồi/thịt' sẽ hợp nghĩa hơn, hoặc thoát ý đi.",
+      "suggestion": "Lục Quan, Hổ Đạo Nhân và Lục Trung Kỳ nhìn Mạnh Kỳ với vẻ mặt bình thản, cứ như vừa rồi chỉ tiện tay nướng chút thịt, lại nhìn sang Kiếm Tướng Quân chết không nhắm mắt, trong lòng bất giác dâng lên nỗi sợ hãi đối với kiếm pháp của hắn."
+    },
+    "55": {
+      "issue": "Cụm 'nhẹ nặng' dịch thô.",
+      "suggestion": "nhưng thời cơ, góc độ và lực đạo của hắn lại chuẩn xác đến tột đỉnh,"
+    },
+    "56": {
+      "issue": "Lặp từ 'Thế gian lại có... Lại có...'.",
+      "suggestion": "Trên đời lại có kiếm pháp như thế! Lại có kiếm khách bực này!"
+    },
+    "58": {
+      "issue": "Cụm 'thiên sinh kiếm khách' lậm cấu trúc Hán.",
+      "suggestion": "Chẳng lẽ trên đời thực sự có kẻ sinh ra đã là kiếm khách hay sao?"
+    },
+    "59": {
+      "issue": "Cụm 'có kinh vô hiểm' là từ Hán Việt ít dùng trong ngữ cảnh này, và 'thở dài một hơi' (trường hợp này là thở phào nhẹ nhõm).",
+      "suggestion": "Có Tiểu Mạnh đi cùng, chuyến vào kinh lần này xem như hữu kinh vô hiểm! Lục Trung Kỳ thở phào nhẹ nhõm,"
+    },
+    "63": {
+      "issue": "Lỗi chính tả từ 'sử/tươi/tuỳ...', CN là '随' (tùy/mở ra)",
+      "suggestion": "Lục Trung Kỳ mở thư ra"
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '帅' trong Lục帅",
+      "suggestion": "Lục soái"
+    },
+    "66": {
+      "issue": "Dịch sai '四凶' (Tứ hung) thành 'Tứ hạng'",
+      "suggestion": "Trịnh Gia Tứ Hung"
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung '阮' trước cô nương",
+      "suggestion": "Nguyễn cô nương"
+    }
+  }
+}

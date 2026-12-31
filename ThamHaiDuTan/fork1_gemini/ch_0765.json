@@ -1,0 +1,29 @@
+{
+  "id": 765,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Đại từ xưng hô nhảy ngôi. Đoạn đầu dùng 'anh', sau đó đối thoại lại chuyển sang 'bà ấy' cho Lucía (露克蕾西娅 là nữ, nhưng văn phong tiếng Việt quen gọi là Lucrecia hoặc giữ nguyên tên, tuy nhiên ở đây CN dùng tên đầy đủ, VI dịch là Lucía nhưng đối thoại phía trên có chỗ xưng hô chưa đồng nhất hoặc lệch ngôi giữa Duncan và Thủy thủ). Cụ thể '露克蕾西娅' bị dịch thành 'Lucía' trong khi các chương khác có thể đã dịch khác, nhưng lỗi chính ở đây là đại từ 'anh' và 'bà ấy' chưa khớp mạch văn.",
+      "suggestion": "Tôi biết ngươi không thể nhớ lại những chuyện liên quan đến tuyến đường — Lucrecia đã nói với ta rồi..."
+    },
+    "19": {
+      "issue": "Dùng từ 'trẻ trâu' hoặc lạm dụng từ hiện đại 'đặc cảnh/đặc警' qua cụm '特警惕地' -> 'tệ cảnh giác'. '特' ở đây là phó từ 'đặc biệt', 'cảnh giác' là tính từ. Dịch 'đặc警' là sai nghĩa.",
+      "suggestion": "thủy thủ vội lắc đầu, rồi hết sức cảnh giác nhìn quanh..."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '那股力力量 bí ẩn'",
+      "suggestion": "thay bằng 'luồng sức mạnh vô hình đó' hoặc 'thế lực không rõ đó'"
+    }
+  }
+}

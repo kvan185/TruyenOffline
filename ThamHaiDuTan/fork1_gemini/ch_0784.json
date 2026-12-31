@@ -1,0 +1,29 @@
+{
+  "id": 784,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Đại từ 'các người' nghe có vẻ xa cách và không phù hợp với không khí thân mật của nhân vật.",
+      "suggestion": "chúng ta / cậu"
+    },
+    "41": {
+      "issue": "Thừa từ và diễn đạt chưa tự nhiên: 'sắc mặt tối sầm lại, vẻ mặt nặng nề' lặp ý với nhau và dịch dư từ '深色' (lẽ ra là 深色调 hoặc do lỗi OCR từ 深色/脸色, nhưng ở đây 'dark expression' đi với '凝重' thì chỉ cần sắc mặt nặng nề/nghiêm nghị là đủ).",
+      "suggestion": "Duncan đột ngột cắt đứt dòng suy nghĩ, sắc mặt trở nên nặng nề."
+    },
+    "42": {
+      "issue": "Dùng từ 'tin tức' chưa chuẩn xác bằng 'tình báo' đối với từ '情报'.",
+      "suggestion": "Giờ đây, hắn đã hiểu cách “hủy diệt” lớp rào chắn bên ngoài, cùng mọi thứ bên trong nó — có lẽ đây mới là “tình báo” mà Gomona thực sự muốn giao cho hắn."
+    },
+    "47": {
+      "issue": "Đại từ không đồng nhất: gốc '祂们' là số nhiều (các Ngài/họ), nhưng dịch là 'Đấng ấy' (số ít) và dùng 'của mình'.",
+      "suggestion": "“Nếu ta đoán không sai, bên phía ‘Tam Thần’ còn lại hẳn cũng có sự bố trí tương tự — Hẹn họ đều giam cầm ‘cái chết’ và ‘sự mục ruỗng’ của chính mình ở phía bên kia của chiếc đồng hồ cát, nhằm trì hoãn sự thối rữa của cả thế giới.”"
+    },
+    "49": {
+      "issue": "Đại từ '祂们' (số nhiều) ở gốc bị dịch thành 'Ngài' (số ít).",
+      "suggestion": "“……Đúng vậy, chúng ta đi tìm các Ngài.”"
+    }
+  }
+}

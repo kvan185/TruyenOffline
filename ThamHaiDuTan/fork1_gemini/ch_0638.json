@@ -1,0 +1,61 @@
+{
+  "id": 638,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (肆 ý)",
+      "suggestion": "phóng thích tùy ý ra khắp thế giới"
+    },
+    "18": {
+      "issue": "Nhất quán tên nhân vật (bên trên dùng Lucrèce, dòng này đổi thành Lucrezia)",
+      "suggestion": "Lucrèce"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (狗)",
+      "suggestion": "Một người một chó"
+    },
+    "21": {
+      "issue": "Từ 'thì' dùng gượng gạo và thừa trong cấu trúc dịch câu này.",
+      "suggestion": "Một đám giấy màu xoay tít đáp xuống nhẹ nhàng bên cạnh Shirley, Lucrezia ngưng tụ thành hình thể từ những mảnh giấy ấy."
+    },
+    "26": {
+      "issue": "Dùng 'Đáng sợ quá' không đúng sắc thái của từ '厉害' (lợi hại/giỏi quá/ghê thật) trong ngữ cảnh kinh ngạc thán phục.",
+      "suggestion": "\"Ghê thật...\" Cô bé kinh ngạc ngẩng đầu lên, nhìn Nina và Morris..."
+    },
+    "30": {
+      "issue": "Đại từ '她的' chỉ cây cối nhưng dịch là 'Thân cây của nó' thì hợp tiếng Việt hơn, đổi thành 'Của cô ấy' nghe như nhân vật nữ.",
+      "suggestion": "Thân cây mảnh mai và yếu ớt, những cành dài vươn thẳng lên bầu trời rồi lại buông thõng xuống ở rìa tán lá, đung đưa nhẹ nhàng trong gió."
+    },
+    "35": {
+      "issue": "Cụm 'thực sự' đặt ở cuối câu hơi lỏng lẻo so với cấu trúc '真正的寂静墙'.",
+      "suggestion": "“Bây giờ chúng ta đã đến Bức Tường Im Lặng rồi,” Nina quay đầu lại, nhìn vào mắt Shirley, “Bức Tường Im Lặng cuối cùng và đích thực.”"
+    },
+    "39": {
+      "issue": "Thiếu dấu phẩy ngắt nhịp khiến câu văn bị hụt hơi ở chỗ 'xa xôi'.",
+      "suggestion": "Nhưng mọi âm thanh đều xa xôi, dường như như thể phát ra từ một thế giới khác..."
+    },
+    "45": {
+      "issue": "Thiếu vắng một vế dịch trong câu dài, cụm '巨人最后消失的地方' dịch là 'chỗ cuối cùng mà các vị thần khổng lồ biến mất' thêm từ 'vị thần' không sát bản gốc.",
+      "suggestion": "Cô nhìn thấy thế giới treo ngược kia đang dần chạm tới mặt đất dưới chân mình — thứ tiếp xúc đầu tiên là “Cây Thế Giới” khổng lồ đến kinh hoàng, tán cây giờ đã chạm mặt đất, nơi từng là chốn cuối cùng người khổng lồ biến mất, và giờ đây, nơi ấy trở thành “điểm chạm” đầu tiên giữa hai thế giới; tiếp theo là những dãy núi xa xôi, nơi các ngọn núi trong khu rừng và dãy núi ở tận cùng sa mạc va chạm vào nhau, tại đó những tia chớp liên tục bùng nổ, tựa như một cơn bão đủ sức xé toạc thế giới đang cuồn cuộn dâng lên."
+    },
+    "51": {
+      "issue": "Câu tiếng Việt bị lủng củng, lậm cấu trúc '在...着...' của Trung Quốc ('dưới ánh biển lửa lan tràn trên bầu trời đảo ngược, thân gậy... được chiếu rọi').",
+      "suggestion": "Cây gậy khổng lồ vẫn lặng lẽ cắm trên đụn cát, biển lửa lan tràn trên bầu trời đảo ngược chiếu rọi lên phần thân và đầu gậy thô ráp tựa thân cây và đá tảng, ngọn lửa chảy trên bề mặt như đá của nó, trong ánh sáng và bóng tối chiếu rọi vô số ký tự mà người khổng lồ đã khắc lên đó."
+    },
+    "62": {
+      "issue": "Cụm 'thứ nhiệt lượng phi thường' dịch từ '不寻常的热量' (nhiệt lượng bất thường) chưa chuẩn nghĩa, nên dùng là 'luồng nhiệt bất thường' hoặc 'hơi nóng bất thường'.",
+      "suggestion": "Một luồng khí tức dị thường cùng tiếng sột soạt đầy bất an vọng đến từ xa, hơi nóng bất thường đang lan tỏa trong không khí, ngưng tụ trong vô hình."
+    },
+    "65": {
+      "issue": "Cụm 'xoay mặt thật của nó' có vẻ hơi văn nói, dùng 'bản ngã chân thực' hoặc 'diện mạo thật sự' sẽ phù hợp với văn phong huyền huyễn hơn.",
+      "suggestion": "Quả cầu lửa bắt đầu mang dáng dấp tựa mặt trời, rìa nó run rẩy, tách ra những dòng lửa phun trào, nó bắt đầu lơ lửng giữa hai thế giới như mặt trời, tùy ý phóng thích áp lực và sóng nhiệt đầy bất an — sau đó, nó dần hạ thấp độ cao trên sa mạc, và từ từ quay diện mạo thật sự về phía Fanna."
+    },
+    "68": {
+      "issue": "Cụm 'Vị thần tử này' Hán Việt nặng nề và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Đứa con của thần lên tiếng."
+    }
+  }
+}

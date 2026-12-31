@@ -1,0 +1,49 @@
+{
+  "id": 760,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 7,
+  "flagged_count": 10,
+  "flagged": {
+    "16": {
+      "issue": "Lọt từ lóng hiện đại '卧槽' không phù hợp với bối cảnh thế giới trong truyện",
+      "suggestion": "Ôi chao / Ôi trời ơi"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Cụm '加班费都不给' dịch là 'không có tiền làm thêm' chưa sát nghĩa và chưa đúng văn cảnh hài hước của '加班费' (tiền tăng ca / lương làm thêm giờ).",
+      "suggestion": "Cái quái gì thế, không trả tiền tăng ca, cái quái gì thế, không trả tiền tăng ca..."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Đại từ xưng hô chưa nhất quán (ngài - ta), trong khi phân đoạn khác Hải琳娜 dùng 'ta' hoặc 'bà' với đối tượng này, hoặc nhân vật xưng hô.",
+      "suggestion": "Đúng vậy, ta nhớ là như thế... ngài từng đích thân ban phước... -> ngươi từng đích thân ban phước..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

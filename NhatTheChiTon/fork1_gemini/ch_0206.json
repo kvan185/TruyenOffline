@@ -1,0 +1,65 @@
+{
+  "id": 206,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 4,
+  "flagged_count": 14,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Thiên Đao Tinh Yêu",
+      "suggestion": "Thiên Đao tinh yếu"
+    },
+    "36": {
+      "issue": "Bị sát thủ Bất Nhân Lâu thương tích",
+      "suggestion": "Bị sát thủ Bất Nhân Lâu đả thương"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 孟奇环视众人; Dùng đại từ tự xưng không nhất quán (tại hạ trong khi ngữ cảnh là đang giả danh Đường Nhị công tử)",
+      "suggestion": "Đổi 'tại hạ' thành 'ta' hoặc 'tôi'."
+    },
+    "47": {
+      "issue": "Dịch nhầm Đường Nhị thành Đường Nhị bị ám sát",
+      "suggestion": "Đổi 'Đường Nhị bị ám sát' thành 'Đường Nhị công tử bị ám sát' hoặc 'ta bị ám sát'."
+    },
+    "53": {
+      "issue": "Lỗi chính tả Lôi Hân",
+      "suggestion": "Đổi 'Lôi Hân' thành 'Lôi Ngân'."
+    },
+    "56": {
+      "issue": "Dịch cứng cấu trúc Lẽ nào... không phải cũng...",
+      "suggestion": "Đổi thành 'Tên đầu sỏ mã phỉ trên Tà Lĩnh lúc trước chẳng phải cũng nắm giữ một chiêu đao pháp Ngoại Cảnh đó sao? Kết quả vẫn phải bỏ mạng nhanh chóng!'"
+    },
+    "60": {
+      "issue": "Cụm 'bất khả thừa kế gia chủ chi vị' lậm cấu trúc Hán Việt cứng nhắc.",
+      "suggestion": "Hơn nữa, dù là đích trưởng tử, vẫn có bảy điều luật không thể thừa kế vị trí gia chủ."
+    },
+    "65": {
+      "issue": "Dùng từ 'thân phận' chưa chuẩn sát với '真容' (chân dung/dung mạo thật).",
+      "suggestion": "Mạnh Kỳ đưa tay lên tai, nhẹ nhàng xé ra, lộ ra “dung mạo thật” bên dưới."
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán; Câu văn dài dịch bị lủng củng, lậm văn phong Trung, 'độ dày sẽ quá rõ ràng, một cái nhìn là lộ tẩy' chưa mượt.",
+      "suggestion": "Vừa nãy mặt nạ bị Vương Tải nhìn thấu là do Mạnh Kỳ cố ý, mượn việc này để phô bày “dung mạo thật” dưới lớp mặt nạ. Như vậy sẽ tăng thêm độ tin cậy cho thân phận, mọi người sẽ vô thức cho rằng dưới lớp ngụy trang là dung mạo thật chứ không phải một tầng “ngụy trang” khác. Nếu không dùng cơ bắp biến hóa mà dùng hai lớp mặt nạ da người hoặc trang điểm, độ dày quá rõ ràng, liếc mắt là bị nhìn thấu ngay, cho nên chỉ có cao thủ tinh thông biến hóa hoặc giỏi về mặt này mới làm được như vậy."
+    },
+    "80": {
+      "issue": "Dịch sai cụm '在找高人鉴别血脉的间隔', '间隔' ở đây là khoảng cách/thời gian giữa các lần, hoặc ý chỉ tranh thủ khoảng thời gian đi tìm cao nhân.",
+      "suggestion": "Tranh thủ khoảng thời gian đi tìm cao nhân thẩm định huyết mạch, hắn liền liên kết thế lực trong và ngoài gia tộc, biến Chân Đường Nhị thành Giả Đường Nhị."
+    },
+    "81": {
+      "issue": "Từ '长房' dịch là 'trưởng phòng' nghe rất hiện đại và cứng, trong gia tộc phong kiến nên dùng 'trưởng phòng' hoặc 'đại phòng'.",
+      "suggestion": "Mạnh Kỳ trầm ngâm một lúc rồi nói: “Nhị thúc, tiểu điệt đã trở về, phiền thúc hãy giao lại quyền quản lý gia tộc cho đại phòng đi. Đúng rồi, Đường Thù đâu?”"
+    },
+    "82": {
+      "issue": "Lỗi gõ sai chính tả 'Cửu Hào' (lẽ ra là Cửu Khiếu theo hệ thống cảnh giới Khai Khiếu).",
+      "suggestion": "Hắn vừa rồi đã phát hiện ra bốn cao thủ Cửu Khiếu tham gia vây sát không có mặt, trong đó có Đường Thù, hiển nhiên là đã ẩn nấp để đề phòng Hoán Hoa Kiếm Phái, Lục Phiến Môn cùng bản thân hắn."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 201,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 7,
+  "flagged_count": 20,
+  "flagged": {
+    "0": {
+      "issue": "Lọt tiếng Trung 'chiêu架'",
+      "suggestion": "chẳng muốn đỡ đòn"
+    },
+    "4": {
+      "issue": "Lậm cấu trúc Hán 'bất quản bất cố'",
+      "suggestion": "mặc kệ không màng"
+    },
+    "10": {
+      "issue": "Dùng từ 'đàn' sai chính tả/tiếng Trung (弹)",
+      "suggestion": "bật"
+    },
+    "11": {
+      "issue": "Dịch thừa chữ gia trong '浣花家派'",
+      "suggestion": "Không biết Hoán Hoa Phái muốn ủng hộ ai?"
+    },
+    "12": {
+      "issue": "Dùng 'Đường nhị ca, Đường ngũ ca và Đường thất ca' không chuẩn vai vế gia tộc bằng 'Đường nhị gia, Đường ngũ gia và Đường thất gia'",
+      "suggestion": "Trong các nhánh khác, có năng lực tranh đoạt vị trí gia chủ chỉ có Đường nhị gia, Đường ngũ gia và Đường thất gia."
+    },
+    "13": {
+      "issue": "Lọt chữ Hán '大喝'",
+      "suggestion": "quát lớn"
+    },
+    "14": {
+      "issue": "Dùng 'Đệ đệ' không phù hợp với văn phong xưng hô của nhân vật; Lọt tiếng Trung 'đàn ra' (弹开)",
+      "suggestion": "bật ra"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Lọt tiếng Trung 'đao kiếm nhập thược' (刀剑还鞘)",
+      "suggestion": "thu đao vào vỏ"
+    },
+    "21": {
+      "issue": "Lọt chữ Hán '出头'",
+      "suggestion": "ngóc đầu ngày nào"
+    },
+    "22": {
+      "issue": "Dùng sai từ 'thanh sách' cho việc tỉ thí võ công",
+      "suggestion": "so tài"
+    },
+    "26": {
+      "issue": "Dịch nhầm '土昆仑' (Thổ Côn L侖) thành 'Thổ Cầm Luân'",
+      "suggestion": "Thổ Côn L仑"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Dùng từ 'Bảng ca' giữ nguyên âm Hán Việt nhưng trong văn cảnh này Tề Chính Ngôn là biểu huynh (anh họ) của Mạnh Kỳ.",
+      "suggestion": "Biểu huynh, ngươi định trả lời thế nào?"
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '表弟' trong bản dịch tiếng Việt.",
+      "suggestion": "Biểu đệ, vì sao ngươi..."
+    },
+    "65": {
+      "issue": "Dùng từ 'Bảng ca' không khớp với quan hệ biểu huynh đệ.",
+      "suggestion": "Ngươi là biểu huynh của ta mà."
+    }
+  }
+}

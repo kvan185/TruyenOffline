@@ -1,0 +1,53 @@
+{
+  "id": 602,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟' trong câu dịch.",
+      "suggestion": "Có thể hiểu được, vì ngươi đã bị thương trong hành động trước đó..."
+    },
+    "22": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Dịch sai tên ác ma: 告死鸟 (Cáo Tử Điểu/Chim báo tử) bị dịch nhầm thành Báo Tử (con báo).",
+      "suggestion": "Đổi Báo Tử thành Chim Báo Tử."
+    },
+    "27": {
+      "issue": "Dịch sai tên ác ma 告死鸟 thành Báo Tử.",
+      "suggestion": "Đổi Báo Tử thành Chim Báo Tử."
+    },
+    "30": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '蠕动'.",
+      "suggestion": "Đổi thành 'đang lúc nhúc' hoặc 'đang co giật'."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '五六岁'.",
+      "suggestion": "Đổi thành 'năm sáu tuổi'."
+    },
+    "39": {
+      "issue": "Dịch sai tên ác ma 告死鸟 thành Báo Tử.",
+      "suggestion": "Đổi Báo Tử thành Chim Báo Tử."
+    },
+    "46": {
+      "issue": "Nhân vật '露克蕾西娅' (Lucrecia) ở dòng 42, 43, 47 dịch là Lucrecia, nhưng sang dòng 46 lại bị dịch nhầm thành 'Lucilla'.",
+      "suggestion": "Đổi Lucilla thành Lucrecia cho đồng nhất."
+    },
+    "47": {
+      "issue": "Nhân vật '露克蕾西娅' tiếp tục bị dịch nhầm tên thành 'Lucilla'.",
+      "suggestion": "Đổi Lucilla thành Lucrecia."
+    }
+  }
+}

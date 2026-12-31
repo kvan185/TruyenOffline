@@ -1,0 +1,77 @@
+{
+  "id": 49,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 2,
+  "flagged_count": 17,
+  "flagged": {
+    "3": {
+      "issue": "Đại từ nhân xưng 'ta' đột ngột đổi thành 'tượng trưng' hoặc lệch tông so với ngôi kể ở các câu khác (đoạn gốc là nội tâm Mạnh Kỳ, nhưng VI dùng 'ta' không mượt bằng 'mình' hoặc giữ nguyên xưng hô tự nhiên).",
+      "suggestion": "Tuy đây không phải điều bản thân thực sự mong muốn, nhưng tình nghĩa của tiểu sư đệ vẫn rất đáng cảm tạ."
+    },
+    "9": {
+      "issue": "Câu VI 'ta còn tưởng mấy ngày mặt tường phạt này ăn không no là do hình phạt, hóa ra là do ngươi!' dịch thoát quá đà, làm lệch nghĩa '面壁' (diện bích - quay mặt vào tường chịu phạt) và cấu trúc.",
+      "suggestion": "Hả? Mạnh Kỳ nheo mắt lại, ta còn tự hỏi mấy ngày diện bích chịu phạt sao lại ăn không đủ no! Hóa ra là tại ngươi!"
+    },
+    "10": {
+      "issue": "Lỗi dùng từ 'Khi mặt tường' (dịch thô từ 面壁 - diện bích).",
+      "suggestion": "Khi diện bích, ba bữa cơm mỗi ngày đều được đưa đến phòng."
+    },
+    "13": {
+      "issue": "Lỗi cấu trúc câu tiếng Việt bị lộn xộn chủ ngữ vị ngữ ('vừa bước vào thiền phòng thì Chân Vĩnh nghe tiếng đẩy cửa liền tìm đến').",
+      "suggestion": "Trong lúc trò chuyện, hai người đã trở về Võ Tăng Viện, vừa bước vào thiền phòng thì liền bị Chân Vĩnh - người đang ngóng theo tiếng đẩy cửa - tìm đến."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Cụm 'biểu tượng ghen tị và đố kỵ' nghe rất văn phòng/cứng nhắc.",
+      "suggestion": "Chân Vĩnh thở dài, thu lại vẻ mặt ghen tị đố kỵ, xốc lại tinh thần, hào hứng nói:"
+    },
+    "24": {
+      "issue": "Cụm từ 'một cách tập trung' lạm dụng cấu trúc phó từ tiếng Việt, nghe thuần Việt nhưng hơi văn phong hiện đại/văn bản hành chính, trong ngữ cảnh kiếm hiệp nên dùng tính từ trực tiếp.",
+      "suggestion": "“Ừm.” Chân Tuệ chuyên tâm thu dọn quần áo."
+    },
+    "25": {
+      "issue": "Dùng 'Kỹ năng' không hợp ngữ cảnh võ hiệp tiên hiệp (từ này hợp với game hoặc hiện đại hơn).",
+      "suggestion": "Công pháp đó còn hơn một bậc, lại không xung đột."
+    },
+    "28": {
+      "issue": "Lỗi lậm cấu trúc Hán Việt: 'mấy ngày sư đệ mặt tường' nghe cụt và Hán lộ liễu.",
+      "suggestion": "Sư huynh Chân Vĩnh, mấy ngày nay sư đệ diện bích, có chuyện gì lớn xảy ra không?"
+    },
+    "31": {
+      "issue": "Từ 'đồ này' dịch từ '这货' ở đây không phù hợp với văn phong cổ trang võ hiệp (hơi mang sắc thái giang hồ hiện đại/tiếng lóng).",
+      "suggestion": "Lần đầu gặp hắn, Mạnh Kỳ chỉ có một suy nghĩ: tên này nên đi đóng vai Đường Tăng..."
+    },
+    "43": {
+      "issue": "Dùng từ 'Cừu sa' không chuẩn, '袈裟' trong văn cảnh phật giáo tiếng Việt phải dịch là 'Cà sa'.; Chỗ 'Xướng Kinh Đường' cần kiểm tra lại xem bản dịch chung dùng 'Tụng Kinh Đường' hay 'Xướng Kinh Đường', tuy nhiên '诵经堂' dịch là Tụng Kinh Đường chuẩn nghĩa hơn.",
+      "suggestion": "...ngươi không cần đến Tụng Kinh Đường nữa..."
+    },
+    "51": {
+      "issue": "Cụm 'dưới cảnh giới Ngoại Cảnh' lủng củng, vì Ngoại Cảnh là cấp độ tu luyện, nên dịch là 'chưa đạt Ngoại Cảnh' hoặc 'dưới Ngoại Cảnh'.",
+      "suggestion": "...mới có thể để các đệ tử dưới Ngoại Cảnh đi lại."
+    },
+    "54": {
+      "issue": "Dịch '侵染幻觉' thành 'ảo giác nhiễm độc' là sai nghĩa, từ '侵染' ở đây chỉ sự xâm nhiễm, ảnh hưởng.",
+      "suggestion": "Đệ tử lần đầu đến hậu sơn đều có ảo giác bị xâm nhiễm tương tự..."
+    },
+    "62": {
+      "issue": "Cụm từ 'Huyền Bi giọng nói bình thản' lậm cấu trúc Hán (玄悲语气波澜不惊地说道), trật tự từ chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "Huyền Bi bình thản nói, đẩy mở..."
+    },
+    "64": {
+      "issue": "Cụm từ 'đảm đương trách nhiệm giảng giải của sư phụ' nghe hơi cứng, văn phong võ hiệp thường dùng 'làm tròn bổn phận'.",
+      "suggestion": "“Đây là yêu khí.” Huyền Bi làm tròn bổn phận của một người sư phụ, cất tiếng giảng giải."
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "68": {
+      "issue": "Cụm 'Kim Chung Tráo thứ nhất quan' lậm cấu trúc Hán ngữ. Từ điển đã khóa '金钟罩' là Kim Chung Tráo, phần quan trọng nên dịch thoát ý.",
+      "suggestion": "“Đây là Hỏa Hạc, mang huyết thống chân hoàng thượng cổ, ngươi cứ ở đây mượn khí tức tán phát của nó để tu luyện Kim Chung Tráo đệ nhất quan đi.”"
+    },
+    "69": {
+      "issue": "Từ 'trần truồng nửa thân trên' nghe thô và không hợp văn cảnh tu hành nhà Phật. Nên dùng 'ở trần' hoặc 'cởi trần'.",
+      "suggestion": "Mạnh Kỳ nghiến răng, cởi áo tăng thắt gọn ở eo, ngồi xếp bằng trước hàng rào sắt màu vàng nhạt có khắc ký hiệu, cởi trần, cảm nhận nhiệt độ cao, vận chuyển tâm pháp Kim Chung Tráo đệ nhất quan."
+    }
+  }
+}

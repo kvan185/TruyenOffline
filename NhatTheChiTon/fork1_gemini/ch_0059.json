@@ -1,0 +1,85 @@
+{
+  "id": 59,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 3,
+  "flagged_count": 19,
+  "flagged": {
+    "0": {
+      "issue": "Dịch nhầm tên chương '报酬' (thù lao/tiền công) thành 'Báo Thù'.",
+      "suggestion": "Chương 59: Thù Lao"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Câu '我一生所学泰半在剑法之上' dịch 'Bốn năm học vấn' là sai nghĩa chữ '一生' (cả đời).",
+      "suggestion": "Cả đời ta học võ phần lớn đặt vào kiếm pháp"
+    },
+    "14": {
+      "issue": "Dịch '七大宗师' là 'bảy vị đại sư' chưa chuẩn tông phái/võ hiệp, nên dùng 'đại tông sư'.",
+      "suggestion": "Là một trong bảy vị đại tông sư thiên hạ"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Tên nhân vật 闲隐 (Nhàn Ẩn) bị dịch nhầm thành Hân Ẩn.",
+      "suggestion": "Đổi Hân Ẩn thành Nhàn Ẩn."
+    },
+    "23": {
+      "issue": "Tên kiếm pháp 白驹过隙剑法 dịch sai thành Bạch Kê Quá Hích Kiếm Pháp (Bạch Kê là gà trắng, Quá Hích là gì không rõ, nguyên nghĩa là Bạch Câu Quá Hích - ngựa trắng lướt qua khe cửa).; Cụm từ cổ hủ ta lậm văn phong Trung Quốc, nghe không mượt trong tiếng Việt.",
+      "suggestion": "Đổi thành 'lão phu'."
+    },
+    "24": {
+      "issue": "Cụm từ 'bác tài chúng trường' lậm cấu trúc Hán ngữ.",
+      "suggestion": "Đổi thành 'bác đại tinh thâm' hoặc 'gạn đục khơi trong, học hỏi điểm mạnh của nhiều người'."
+    },
+    "26": {
+      "issue": "Dùng 'cổ hủ ta' chưa tự nhiên.",
+      "suggestion": "Đổi thành 'lão phu'."
+    },
+    "28": {
+      "issue": "Tên 闲隐 (Nhàn Ẩn) dịch nhầm thành Hân Ẩn; từ 'kiệt giả a' lậm Hán Việt.",
+      "suggestion": "Đổi Hân Ẩn thành Nhàn Ẩn, 'kiệt giả a' thành 'nhân vật xuất sắc'."
+    },
+    "29": {
+      "issue": "Tên 崔老头子 (Thôi lão đầu tử) bị dịch nhầm thành 'lão đầu Tụy'; dùng 'cổ hủ ta' chưa mượt.",
+      "suggestion": "Đổi thành 'lão đầu họ Thôi' (hoặc 'lão già họ Thôi') và 'lão phu'."
+    },
+    "31": {
+      "issue": "Cụm 'phủ thủ nhi lập' giữ nguyên Hán Việt trong văn cảnh thuần Việt không hợp lắm.",
+      "suggestion": "Đổi thành 'hai tay chắp sau lưng đứng đó'."
+    },
+    "37": {
+      "issue": "Dùng 'cổ hủ ta' không tự nhiên.",
+      "suggestion": "Đổi thành 'lão phu'."
+    },
+    "39": {
+      "issue": "Dùng 'cổ hủ ta' không tự nhiên.",
+      "suggestion": "Đổi thành 'lão phu'."
+    },
+    "44": {
+      "issue": "Dùng từ 'định kim' (tiền đặt cọc) lậm Hán, chưa thuần Việt trong ngữ cảnh này.",
+      "suggestion": "tiền cọc"
+    },
+    "46": {
+      "issue": "Cụm 'đại thanh lý' giữ nguyên gốc Hán-Trung trong văn võ hiệp nghe hiện đại và lủng củng.",
+      "suggestion": "bán tháo hạ giá"
+    },
+    "51": {
+      "issue": "Dịch cụm '一苇渡江' thành 'một cỏ qua sông' là sai nghĩa thành ngữ võ hiệp (nhất vi độ giang: dùng một lá sậy vượt sông).",
+      "suggestion": "nhất vi độ giang"
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm chữ Hán '招惹' chưa dịch.; Dùng 'chuyên tâm đến đuổi theo' chưa mượt bằng 'chuyên程' (đặc biệt/cố ý đến).",
+      "suggestion": "cố ý đến đuổi theo"
+    },
+    "60": {
+      "issue": "Cụm 'tâm tư phu thê của tỷ tỷ Tâm Du' dịch sai nghĩa của 心瑜姐姐夫妇 (vợ chồng tỷ tỷ Tâm Du).; Xưng hô 'tại hạ ... ta' trong cùng một câu nói của Thôi Cẩm Tú chưa nhất quán, hơn nữa 'tại hạ' không phù hợp với thiếu nữ.",
+      "suggestion": "đổi thành 'ta' hoặc 'muội muội đây'"
+    }
+  }
+}

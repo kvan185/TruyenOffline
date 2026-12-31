@@ -1,0 +1,13 @@
+{
+  "id": 284,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "33": {
+      "issue": "Đại từ nhảy ngôi ngột ngạt (tôi/cô chuyển thành tôi/cậu ở đoạn cuối câu)",
+      "suggestion": "Được, vậy tôi sẽ chờ thư của cô"
+    }
+  }
+}

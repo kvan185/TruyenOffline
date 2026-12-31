@@ -1,0 +1,73 @@
+{
+  "id": 187,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 5,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "雷神印记 dịch thành Thần Thôn Ấn Ký là sai chữ 雷 (lôi -> thần/thôn).",
+      "suggestion": "Lôi Thần Ấn Ký"
+    },
+    "4": {
+      "issue": "完成未受 - Lỗi gõ sai chữ (完全未受), dịch thoát ý chưa chuẩn.",
+      "suggestion": "hoàn toàn không chịu ảnh hưởng"
+    },
+    "9": {
+      "issue": "应势而为，使人无法窥破真假 - '应势而为' dịch thành 'ứng thế mà vi' là lậm Hán Việt thô.",
+      "suggestion": "thuận thế mà làm"
+    },
+    "12": {
+      "issue": "中间 这一指·孟奇 - Lỗi dấu chấm giữa câu.",
+      "suggestion": "Đối mặt với ngón tay này, Mạnh Kỳ"
+    },
+    "14": {
+      "issue": "中间 气血翻滚·暗金绽放 - Lỗi dấu giữa câu.",
+      "suggestion": "khí huyết cuồn cuộn, ám kim tỏa sáng"
+    },
+    "16": {
+      "issue": "中间 剑光凝练·洞开 - Lỗi dấu giữa câu.",
+      "suggestion": "Kiếm quang ngưng luyện, xuyên thủng"
+    },
+    "19": {
+      "issue": "中间 忽然变化·由虚还实 - Lỗi dấu giữa câu.; 一波皆一波地涌出 - '皆' là sai chữ, nguyên tác là '一波接一波'.",
+      "suggestion": "từng đợt nối tiếp từng đợt"
+    },
+    "29": {
+      "issue": "Tên riêng '裴河中悳央' bị dịch sai thành 'Bồi Hà Trung Đức Dương' do lỗi font chữ (悳央 thành 中央 -> Trung Ương)",
+      "suggestion": "裴河中央 dịch đúng phải là Bồi Hà Trung Ương"
+    },
+    "47": {
+      "issue": "Thiếp Thân Quyết là dịch sai, nguyên tác là 舍身诀 (Xá Thân Quyết).",
+      "suggestion": "Xá Thân Quyết"
+    },
+    "50": {
+      "issue": "Câu dịch thừa chữ 'lên' làm câu văn lủng củng.",
+      "suggestion": "tự như một chấp niệm đang thúc đẩy hắn cất tiếng."
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '灌注'",
+      "suggestion": "cưỡng ép quán chú vào thân thể"
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '撑得'",
+      "suggestion": "chống đến mức"
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '龙潭虎穴'",
+      "suggestion": "đầm rồng hang hổ này"
+    },
+    "69": {
+      "issue": "Dịch thô cụm từ lóng '草泥马'",
+      "suggestion": "vạn con alpaca lướt qua trong lòng"
+    },
+    "74": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '毕竟'",
+      "suggestion": "dù sao thì"
+    }
+  }
+}

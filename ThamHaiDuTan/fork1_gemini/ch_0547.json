@@ -1,0 +1,29 @@
+{
+  "id": 547,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟'",
+      "suggestion": "Tôi cần một nơi nghỉ chân trong thành bang, rốt cuộc luôn ở trên biển sẽ khiến thần kinh căng thẳng, tôi cũng không ngoại lệ"
+    },
+    "13": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Dùng từ 'giao thừa' ở đây không phù hợp vì '昼夜交替' nghĩa là sự thay đổi giữa ngày và đêm, không phải đêm giao thừa.",
+      "suggestion": "ngay trong màn sương mù của khoảnh khắc giao thời giữa ngày và đêm"
+    },
+    "36": {
+      "issue": "Lỗi chính tả: 'cười của' thay vì 'cười của' hoặc sai dấu hỏi/ngã (cười của -> cười một cách / cười nhẹ nhàng... - chữ 'thế' thiếu dấu sắc trong 'thế nào').",
+      "suggestion": "dường như trong suốt một thế kỷ qua, cô chưa bao giờ cười nhẹ nhàng đến thế."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 824,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '若有若无' trong câu dịch.",
+      "suggestion": "Cuối cùng, mọi suy nghĩ và cảm khái của cô chỉ hóa thành một tiếng thở dài thoắt ẩn thoắt hiện."
+    },
+    "38": {
+      "issue": "Cụm 'từ gối ngồi' chưa tự nhiên trong văn cảnh đứng dậy khỏi đệm/bồ đoàn.",
+      "suggestion": "từ đệm ngồi"
+    },
+    "39": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    }
+  }
+}

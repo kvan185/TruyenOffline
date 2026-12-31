@@ -1,0 +1,37 @@
+{
+  "id": 713,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 5,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi đánh máy/chính tả: 'lúng búng' dùng sai sắc thái, nguyên tác là miêu tả đứt quãng, ngắt quãng.",
+      "suggestion": "ngắt quãng"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'truyền灌' trong câu dịch.",
+      "suggestion": "Con người, là một dạng của Quái vật U Thúy sau khi phân hóa cao độ, Quái vật U Thúy, là khuôn đúc nguyên thủy bị giam cầm trong Thâm Hải U Thúy do không thể được truyền nhân tính và trí tuệ."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt ngược trật tự 'quỷ幽邃' thay vì 'quỷ U Thúy' hoặc 'U Thúy ác ma'.",
+      "suggestion": "Khóe miệng Morris cũng giật giật: “…Con người là một dạng của U Thúy ác ma, ngay cả trong lý thuyết của Giáo phái Hủy Diệt, phát biểu này cũng quá cực đoan.”"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt ngược trật tự 'quỷ幽邃' thay vì 'U Thúy ác ma'.",
+      "suggestion": "“Không lạ gì những ‘vật thể hình người’ trôi nổi trên biển lại tỏa ra khí tức của U Thúy ác ma…” Amber bỗng nhiên trầm ngâm nói, “Trước đây tôi từng nghe tin đồn rằng ‘U Thúy Thánh Chủ đã tạo ra vạn vật trong Đêm Dài Thứ Ba’, nhưng chưa bao giờ nghĩ đến việc hiểu mối liên hệ giữa ‘con người’ và ‘U Thúy ác ma’ từ góc độ này… Nhưng nếu đúng là vậy, thì có thể giải thích được khả năng ‘triệu hồi’ của những tín đồ Hủy Diệt, cũng như mối quan hệ cộng sinh giữa họ và U Thúy ác ma…”"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 'quỷ幽邃'",
+      "suggestion": "quỷ U Thúy"
+    },
+    "49": {
+      "issue": "Dùng từ 'canari' không thuần Việt trong ngữ cảnh này",
+      "suggestion": "chim hoàng yến"
+    }
+  }
+}

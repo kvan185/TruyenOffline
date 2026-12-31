@@ -1,0 +1,17 @@
+{
+  "id": 764,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "39": {
+      "issue": "Đại từ nhảy ngôi từ 'các bạn' sang 'anh/chị/quý vị' (给你们 -> 给您)",
+      "suggestion": "Xem như là quà cưới cho hai người — đêm còn dài, hy vọng món quà này sẽ mang lại may mắn cho các bạn."
+    },
+    "50": {
+      "issue": "Cụm 'vạn家灯火' dịch là 'vạn nhà đèn' nghe rất cứng và lậm cấu trúc Hán ngữ.",
+      "suggestion": "Đổi thành 'muôn nhà lên đèn' hoặc 'ánh đèn muôn nhà'."
+    }
+  }
+}

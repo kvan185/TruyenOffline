@@ -1,0 +1,77 @@
+{
+  "id": 33,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 14,
+  "flagged_count": 17,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '既然'",
+      "suggestion": "Nhưng ngẫm lại lời Trương công tử..."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Không lo",
+      "suggestion": "không bận tâm"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "被红色袈裟的僧人",
+      "suggestion": "khoác cà sa màu đỏ"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Tên nhân vật Tâm寂 bị lẫn chữ Hán (Tâm寂 -> Tâm Tịch).",
+      "suggestion": "Tâm Tịch"
+    },
+    "41": {
+      "issue": "Cụm 'thâm ý' không sát nghĩa bằng 'thâm hậu/trình độ cao' (很深造诣).",
+      "suggestion": "rất có trình độ"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán 'liễu絮' chưa dịch.",
+      "suggestion": "tơ liễu"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '垂 mắt xuống' (垂下眼帘).",
+      "suggestion": "rủ mi xuống"
+    },
+    "47": {
+      "issue": "Còn sót dấu '**'; Có ký hiệu hồng trần ** bị lỗi hiển thị.",
+      "suggestion": "hồng trần"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '盖世' chưa dịch.",
+      "suggestion": "vô song"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Từ 'tin tâm' là từ Hán Việt cứng, nên dùng 'tự tin' hoặc 'độ tin cậy'.",
+      "suggestion": "độ tự tin"
+    },
+    "51": {
+      "issue": "Lỗi nhảy ngôi xưng hô từ 'ngài' sang 'bạn/ngươi' (ngài uy chấn... bạn/ngươi nếu ở đây dùng 'ngài... ngài').",
+      "suggestion": "Sư phụ, ngài uy chấn giang hồ mấy chục năm, là biểu tượng của Thiếu Lâm, ngài còn ở đây, dù sơn môn bị hủy, Thiếu Lâm vẫn bình an!"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'hỏi著' bị sót ký tự tiếng Trung.",
+      "suggestion": "hỏi từng người"
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Tâm寂 chưa được đổi thành Tâm Tịch.",
+      "suggestion": "Tâm Tịch"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

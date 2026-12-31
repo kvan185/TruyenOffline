@@ -1,0 +1,33 @@
+{
+  "id": 183,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Dịch chưa thoát ý đoạn '世界之创' (Thế Giới Chi Sáng), cụm này là danh từ riêng/thuật ngữ thế giới.",
+      "suggestion": "ngay cả Vết Nứt Thế Giới đêm nay cũng chẳng nhìn thấy nổi..."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Dùng 'Khu phố dưới' cho 下城区 (Hạ thành khu) nghe hơi văn nói hiện đại, trong bối cảnh giả tưởng thường dùng 'Khu hạ thành'.",
+      "suggestion": "Khu hạ thành"
+    },
+    "30": {
+      "issue": "Dịch sót/sai tên邓 (Đặng) thành 'Dụ' ở cuối câu.",
+      "suggestion": "vị Đặng..."
+    },
+    "39": {
+      "issue": "Đại từ nhảy ngôi từ 'ta' sang 'ta' nhưng gốc là 'tôi' hoặc góc nhìn ngôi thứ ba lộn xộn ('nuốt chửng sống ta... nuôi dưỡng ta thành người' - thực chất A Cẩu nuôi Shirley, nên ở đây phải là nuốt chửng sống cô ấy, nuôi cô ấy trưởng thành).",
+      "suggestion": "con “A Cẩu” từng suýt nuốt chửng sống cô, lại nuôi nấng cô trưởng thành"
+    },
+    "52": {
+      "issue": "Lọt tiếng Anh từ 'wriggle (bò rục rịch)' chưa được dịch hoàn chỉnh sang tiếng Việt.",
+      "suggestion": "bắt đầu bò rục rịch"
+    }
+  }
+}

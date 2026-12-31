@@ -1,0 +1,33 @@
+{
+  "id": 578,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'khí quyển' sai nghĩa trong ngữ cảnh (không khí/màu sắc u ám)",
+      "suggestion": "trên con tàu ma mang bầu không khí rùng rợn"
+    },
+    "28": {
+      "issue": "Đại từ nhảy ngôi và cấu trúc gượng gạo 'dưới ánh mắt của “Thuyền trưởng” là tôi'",
+      "suggestion": "nhưng dưới cái nhìn của “Thuyền trưởng” là tôi -> nhưng dưới ánh mắt của “Thuyền trưởng” như tôi / nhưng dưới ánh mắt của một “Thuyền trưởng” như tôi"
+    },
+    "30": {
+      "issue": "Dịch chưa chuẩn nghĩa '另一个你' (một ngươi khác/một ngươi nữa) thành 'người khác'",
+      "suggestion": "“Về ‘người khác’ trên con tàu đó -> “Về ‘một kẻ như ngươi khác’ / ‘bản sao khác’ trên con tàu đó"
+    },
+    "38": {
+      "issue": "Lặp từ 'trên' trong câu dài gây lủng củng",
+      "suggestion": "trên con Thuyền Mất Tích với bầu không khí quỷ dị đó, trên cánh cửa phòng thuyền trưởng có viết -> tại con Thuyền Mất Tích với bầu không khí quỷ dị đó, trên cánh cửa phòng thuyền trưởng có viết"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (亲口)",
+      "suggestion": "rồi tận miệng nói với tôi"
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (随手)",
+      "suggestion": "sau khi tiện tay đóng cửa"
+    }
+  }
+}

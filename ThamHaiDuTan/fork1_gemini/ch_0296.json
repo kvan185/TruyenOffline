@@ -1,0 +1,41 @@
+{
+  "id": 296,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Dùng cụm từ 'dù miệng thì thào' không phù hợp với ngữ cảnh '贫嘴' (nói đùa cợt, tếu táo).",
+      "suggestion": "nhưng vừa tếu táo vừa cẩn thận hơn."
+    },
+    "12": {
+      "issue": "Dịch nhầm tên tàu '灰鸦号' (Quạ Xám) thành 'Grey Crow'.",
+      "suggestion": "tàu Quạ Xám"
+    },
+    "20": {
+      "issue": "Câu dịch 'Qua một hồi lâu không rõ bao giờ' lủng củng và Hán Việt.",
+      "suggestion": "Không biết đã qua bao lâu, bà mới khẽ thở dài: “Được rồi, vậy cẩn thận đấy, về sớm chút — đừng có va vào mấy thứ linh tinh nữa.”"
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' (câu 29) sang 'anh'.",
+      "suggestion": "“Thuốc của ông, đừng quên.” Vợ ông lặp lại lần nữa."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Sai nghĩa từ '讨生活' (kiếm sống) và '把式/cất vó'.",
+      "suggestion": "Nói đến đây, bà thở phào, lắc đầu cảm thán: “Kiếm sống trên Biển Vô Tận quả thực chẳng phải chuyện dễ dàng gì.”"
+    },
+    "60": {
+      "issue": "Giữ nguyên 'Frost' trong khi từ điển yêu cầu '寒霜=Frost' (dịch nghĩa thành Cảng Lạnh hoặc giữ tùy ngữ cảnh, nhưng ở đây '寒霜' là tên riêng đã khóa).",
+      "suggestion": "Nhưng bức thư lại đến từ Hàn Sớm."
+    }
+  }
+}

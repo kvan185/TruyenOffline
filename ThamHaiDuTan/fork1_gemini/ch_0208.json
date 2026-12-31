@@ -1,0 +1,33 @@
+{
+  "id": 208,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Dùng từ 'mong đợi' không hợp nghĩa gốc (预想中的: trong dự tưởng/tưởng tượng trước).",
+      "suggestion": "Cú va chạm hủy diệt và sự tan rã như tưởng tượng đã không xảy ra."
+    },
+    "12": {
+      "issue": "Dịch '撑起脑袋' (nghĩa là ngẩng đầu lên, xốc lại tinh thần) thành '撑起脑袋' (chống đầu dậy) là sai nghĩa.",
+      "suggestion": "Vì vậy, anh xốc lại tinh thần, đối mặt với cơn bão trước mắt — người cha bị Á Không Gian cuốn đi, rồi quay lại thế gian của anh."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Dịch nhầm '水手长' (Thủy thủ trưởng/Đội trưởng thủy thủ) thành 'Thuyền trưởng phụ'",
+      "suggestion": "Thủy thủ trưởng"
+    },
+    "29": {
+      "issue": "Lỗi chính tả tiếng Việt: 'tắt' trong ngữ cảnh động cơ mất nguồn/hỏng hóc dùng 'chết máy' hoặc 'ngừng hoạt động' tự nhiên hơn, nhưng lỗi chính tả chính là 'tắt' chưa sai, tuy nhiên 'phải mất một thời gian để sửa chữa' ổn, thay 'động cơ vừa mới tắt' thành 'động cơ vừa chết máy'.",
+      "suggestion": ""
+    },
+    "49": {
+      "issue": "Dùng dấu ngoặc kép sai quy cách (ngắt giữa câu hội thoại khiến câu bị vỡ nghĩa và lủng củng).",
+      "suggestion": "… Được rồi, ngài nói sao cũng được,” Đầu Dê tỏ ra không có ý kiến phản đối, “nhưng ngài tốt nhất nên suy nghĩ xem phải ứng xử thế nào với đôi con của mình. Rốt cuộc ai cũng sống dai, sớm muộn gì ngài cũng phải gặp lại họ. Mối quan hệ gia đình tốt đẹp có ảnh hưởng cực kỳ quan trọng đến vận mệnh. Nhớ có lần trước, từng có một vị…"
+    }
+  }
+}

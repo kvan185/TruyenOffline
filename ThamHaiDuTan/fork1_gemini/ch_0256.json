@@ -1,0 +1,41 @@
+{
+  "id": 256,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi dịch câu '你周围那是什么？阳光吗？看起来有些怪异……', trong đó '你周围那是什么' bị dịch lợn cợn thành 'Thứ gì đó quanh cô là gì?'.",
+      "suggestion": "'Thế xung quanh cậu là gì thế? Ánh nắng à? Trông có vẻ kỳ lạ...'"
+    },
+    "15": {
+      "issue": "Đại từ không nhất quán: 'anh' (trong 'vẫn không khỏi lo lắng' khi gọi Tirian là anh, nhưng trước đó gọi bằng tên hoặc xưng hô khác, hơn nữa đoạn sau Lucrecia gọi Tirian là '哥哥' / anh trai, nên Tirian phải là anh, nhưng bản dịch dùng 'anh' cho Tirian ở đây thì đúng logic anh em, tuy nhiên cần check lại tên Lucrecia bị dịch thành 'Lucrèce' ở các câu 15, 16, 18). Tên nhân vật 露克蕾西娅 cần thống nhất là Lucrecia.",
+      "suggestion": "Đảm bảo dịch đúng tên Lucrecia ở các câu 15, 16, 18 thay vì Lucrèce."
+    },
+    "16": {
+      "issue": "Tên nhân vật 露克蕾西娅 bị dịch thành Lucrèce ở câu này, không đồng nhất với các câu khác.",
+      "suggestion": "Lucrecia"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Dùng từ 'uất ức' cho trạng thái '郁闷' (phiền muộn, buồn bực) là không chính xác.",
+      "suggestion": "uể oải / phiền muộn"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '毕竟' chưa được dịch.",
+      "suggestion": "xét cho cùng"
+    },
+    "36": {
+      "issue": "Đại từ xưng hô chuyển thành 'Anh biết đấy' nhưng trước đó hai anh em đang xưng hô 'tôi - cô'.",
+      "suggestion": "Em biết đấy"
+    },
+    "45": {
+      "issue": "Dịch sai từ '迅钟' (Xùn zhōng - Chuông Nhanh) thành 'Chuông báo động', không khớp với tên gọi ở câu 44.",
+      "suggestion": "“Chuông Nhanh…”"
+    }
+  }
+}

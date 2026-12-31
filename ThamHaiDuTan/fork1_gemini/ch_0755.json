@@ -1,0 +1,33 @@
+{
+  "id": 755,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "18": {
+      "issue": "Lỗi ngữ pháp 'Khuôn mặt ông chất như đá': thiếu từ hoặc dịch sai cấu trúc 宛若岩石质感的脸庞.",
+      "suggestion": "Khuôn mặt mang kết cấu như đá của ông"
+    },
+    "19": {
+      "issue": "Dịch '高速舰船' thành 'tàu tốc hành' không chính xác trong bối cảnh quân sự/hải quân, phải là tàu cao tốc.",
+      "suggestion": "đang điều động tàu cao tốc đi tìm kiếm"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '幽邃恶魔' chưa được dịch",
+      "suggestion": "Cảng Mesar đã xảy ra sự kiện tấn công của quỷ u uất..."
+    },
+    "29": {
+      "issue": "Lỗi thiếu từ trong ngoặc kép '**'",
+      "suggestion": "nhưng bây giờ nằm trên giường nghỉ ngơi rõ ràng là điều không thực tế."
+    },
+    "52": {
+      "issue": "Thiếu dấu phẩy ngăn cách trạng ngữ so sánh.",
+      "suggestion": "Những dòng nước ấy xa xôi và hư ảo, giống như ảo ảnh."
+    },
+    "58": {
+      "issue": "Dùng từ 'người già này' nghe hơi xa cách và chưa mượt trong văn phong tiểu thuyết.",
+      "suggestion": "Vị linh mục già nghiêng tai lắng nghe, dường như đang lắng nghe một tín hiệu nào đó vượt quá khả năng cảm nhận của con người; mọi người xung quanh đều im lặng, như thể sợ làm phiền đến nhiệm vụ của ông."
+    }
+  }
+}

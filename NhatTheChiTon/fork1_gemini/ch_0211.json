@@ -1,0 +1,93 @@
+{
+  "id": 211,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 7,
+  "flagged_count": 21,
+  "flagged": {
+    "6": {
+      "issue": "Thừa chữ 'giống' lặp lại trong cụm 'không nghi ngờ gì gì'",
+      "suggestion": "Đương nhiên, vị trí gia chủ không nghi ngờ gì là của ngươi."
+    },
+    "10": {
+      "issue": "Dấu chấm lửng bị cắt cụt sai ngữ pháp thành dấu chấm kết thúc câu.",
+      "suggestion": "Mạnh Kỳ dùng giọng điệu của một gia chủ coi trọng lợi ích để hỏi ngược lại, trong lòng nghi hoặc vạn phần, chỉ dựa vào sự dụ dỗ như vậy..."
+    },
+    "11": {
+      "issue": "Lỗi đánh máy 'hiện anh' thành '现他'",
+      "suggestion": "điều này khiến Mạnh Kỳ, người đang quan sát động tĩnh của hắn, không kìm được giật giật khóe miệng"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phím sót chữ tiếng Việt 'tâm như止水'",
+      "suggestion": "rồi tâm như nước lặng"
+    },
+    "13": {
+      "issue": "Dấu chấm bị đặt nhầm thành dấu câu giữa hai vế câu.",
+      "suggestion": "Đúng lúc An thị sắp trả lời, Mạnh Kỳ phá vỡ nhịp điệu, truy vấn:"
+    },
+    "18": {
+      "issue": "Dùng từ 'cái' cho vũ khí/đồ vật dạng binh khí là không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "mỗi năm chế tạo thêm bốn năm thanh cũng không có vấn đề."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Sót chữ Hán '沉香' chưa dịch.",
+      "suggestion": "Nếu '沉香' là tên người (Trầm Hương), cần dịch ra hoặc giữ đúng quy ước. Ở đây đề xuất dịch thành 'Trầm Hương'."
+    },
+    "24": {
+      "issue": "Câu tiếng Việt bị cụt ý 'Không khí dường như trở nên...'",
+      "suggestion": "Không khí dường như trở nên mờ ảo, ánh nến vàng vọt..."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '旋即' và cấu trúc Hán Việt lủng củng.",
+      "suggestion": "Đầu Mạnh Kỳ bỗng choáng váng, nguyên thần từ mi tâm phóng ra ngoài để chống lại sự xâm nhập, lập tức tỉnh táo lại."
+    },
+    "30": {
+      "issue": "Tên binh khí '邪劫' ở đoạn trước dịch là 'Tà Kiếp', đoạn này dịch nhầm thành 'Xà Kiếp'.",
+      "suggestion": "Mạnh Kỳ xách Tà Kiếp bước thẳng ra cửa."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '老二, 老五和老七' trong câu thoại.",
+      "suggestion": "“Ta đã nói rồi, sao lão nhị, lão ngũ và lão thất lại đột nhiên thu tỳ nữ vào phòng vào thời điểm mấu chốt này!”"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy 'tự kích,荡 diệt' (thiếu chữ hoặc lỗi font chữ Hán).",
+      "suggestion": "...lo đối phương thường xuyên tiếp xúc bảo binh, bảo binh tự động kích phát, quét sạch “ngoại ma”."
+    },
+    "40": {
+      "issue": "Cụm 'hải bổ văn thư' giữ nguyên âm Hán Việt nhưng chưa mượt, nên dịch thoát nghĩa là 'lệnh truy nã toàn quốc'.",
+      "suggestion": "Hơn nữa, chuyện này ảnh hưởng cực kỳ xấu, Lục Phiến Môn một khi phát hiện ra chắc chắn sẽ phát lệnh truy nã toàn quốc, thiên hạ cộng tru, gia tộc Diệp thậm chí sẽ vì thế mà sụp đổ, Diệp Tam vì sao dám làm chuyện không đếm xỉa đến hậu quả như vậy?"
+    },
+    "44": {
+      "issue": "Thiếu dịch tên chiêu thức hoặc bảo vật '幻形' (Huyễn Hình).",
+      "suggestion": "Hơn nữa, bí pháp tinh thần ở cảnh giới Khai Khiếu ít ỏi vô cùng, ngay cả Giang Chỉ Vi cũng phải dựa vào bảo vật Huyễn Hình!"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '碧水' trong '碧水元铜矿'.",
+      "suggestion": "“……Vương thị cũng không thể nào chịu tổn thất lớn đến mức này… Đường gia, Vạn gia nguyện ý quy thuận, bọn họ đương nhiên vui vẻ, phái Vương Tải đến trấn áp tình thế, nhưng nếu phải hy sinh dược viên và mỏ quặng Bích Thuỷ Nguyên Đồng, ai lại ngu xuẩn đến vậy?”"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '远遁' trong câu.",
+      "suggestion": "“Như vậy mà xem, mưu đồ của ‘Diệp Tam’ là mua bán một vốn bốn lời, làm xong hắn liền cao chạy xa bay, còn về lời hứa, dù sao cũng là thề nguyền mang danh nghĩa Vương thị, căn bản không thể tin được…”"
+    },
+    "48": {
+      "issue": "Lỗi chính tả 'nộ khí bổng đắc' hoặc thiếu từ trong bản dịch gốc của '怒气勃地'.",
+      "suggestion": "Lúc này, Mạnh Kỳ đang giả vờ tức giận đùng đùng bước ra ngoài, Đường Nhẫn bám sát theo sau."
+    },
+    "49": {
+      "issue": "'hai tên tỳ nữ' không phù hợp khi gọi các cô hầu gái.",
+      "suggestion": "Diệp Tam vẫn lải nhải xin lỗi từng câu một, An thị luôn giữ nguyên nụ cười, không giảm chút nào sự quyến rũ, hai tiểu nha hoàn tựa như búp bê tinh xảo, không hề có một chút dao động cảm xúc nào."
+    },
+    "52": {
+      "issue": "Cụm 'định đoạt công' sai nghĩa với '抢攻' (tiên hạ thủ vi cường / cướp công tiên phong / ra tay trước).",
+      "suggestion": "Từ đầu, hắn đã định ra tay trước chiếm thế thượng phong!"
+    },
+    "53": {
+      "issue": "Câu 'Bất ngờ khó, đánh tan bố trí của đối phương' lủng củng, lậm cấu trúc Trung.",
+      "suggestion": "Không đánh úp bất ngờ để làm rối loạn bố trí của đối phương, lẽ nào còn đợi bọn chúng chuẩn bị xong rồi vây sát hoặc ám sát sao?"
+    },
+    "54": {
+      "issue": "Dùng từ 'Dao' cho đao kiếm võ hiệp nghe không hợp tai bằng 'Đao'.",
+      "suggestion": "Đao nhanh như chớp, cương mãnh bạo liệt, tựa hồ vô kiên bất tồi!"
+    }
+  }
+}

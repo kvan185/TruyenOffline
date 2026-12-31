@@ -1,0 +1,61 @@
+{
+  "id": 141,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi gõ sai chính tả tên riêng 'Trích Thốn Thiên Ya' (lẫn lộn Anh - Việt), chữ 'thời nguyên nhân gian' ở câu sau dịch sai nghĩa của '世外桃源'.",
+      "suggestion": "Sửa thành '咫尺天涯' (để nguyên tiếng Hán hoặc dịch là 'Góc Trời Sát Vách')"
+    },
+    "3": {
+      "issue": "Cụm 'thoại nguyên nhân gian' dịch sai '世外桃源' (đào nguyên / chốn bồng lai tiên cảnh / thế ngoại đào nguyên).",
+      "suggestion": "Sửa thành 'chốn thế ngoại đào nguyên'."
+    },
+    "18": {
+      "issue": "Dùng từ 'bất nhẫn' là không đúng ngữ cảnh 'không hề thiếu kiên nhẫn / không chút nản lòng'.",
+      "suggestion": "Sửa thành 'không hề thiếu kiên nhẫn'."
+    },
+    "22": {
+      "issue": "Dịch chưa thoát nghĩa và lọt từ hiện đại 'hưởng lạc'. Chữ '自得其乐' ở đây mang nghĩa tự mình cảm thấy thú vị, vui vẻ với hành động của mình (chú chuột nhỏ đào hang rất vui vẻ).",
+      "suggestion": "“Ừ, con chuột nhỏ đào hang hăng hái lắm.” Chân Tuệ gật đầu lia lịa, vẻ mặt vô cùng đắc ý."
+    },
+    "27": {
+      "issue": "Thiếu từ chỉ định ở 'Kim Chung Tráo thứ năm' và dịch '胸口槽中罩门' thành 'huyệt đạo ở ngực' là chưa chính xác, trong Kim Chung Tráo đây là vị trí rãnh ngực/hiểm yếu trước ngực.",
+      "suggestion": "Quang hoa dần thu liễm, Mạnh Kỳ mở mắt, hiểu rõ Kim Chung Tráo quan thứ năm của mình đã viên mãn. Hơn nữa, do được thần lôi tinh khí luyện thể, đao ý chân thực của A Nan Phá Giới Đao lại âm hợp với yếu chỉ Phật môn, nên được phong thành nhất phẩm. Không chỉ rãnh ngực cùng các tráo môn biến mất, mà tráo môn ở sau lưng cũng ngưng tụ thành một, không còn là điểm yếu nữa."
+    },
+    "29": {
+      "issue": "Thiếu chữ 'quan' trong 'Kim Chung Tráo quan thứ năm' (第五关).",
+      "suggestion": "“Công phu một ngày bằng một tháng khổ tu.” Mạnh Kỳ cười ha hả, tuy quan thứ năm của hắn vốn đã gần viên mãn, nhưng cũng phải khổ tu khoảng một tháng, không ngờ sự gây khó dễ của Thiên Hải Nguyên lại giúp đỡ mình."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '妖族' trong câu tiếng Việt.",
+      "suggestion": "Hồng Năng mỉm cười nói: “Các vị thí chủ yêu tộc của Thiên Hải Nguyên đã từ bỏ, bần tăng đưa các vị đến Thâm Hãn Oa Lục là được.”"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Thiếu dấu ngoặc kép đóng câu thoại và lỗi gõ sai phiên âm tiếng Hán của '咫尺天涯' thành 'Thỷ Xích Thiên Nga' (phải là Chỉ Xích Thiên Nhai), đồng thời lọt chữ '妖族'.",
+      "suggestion": "“Ha ha, nhờ vào thần thông ‘Chỉ Xích Thiên Nhai’ của Hồng Năng sư huynh thần diệu vô cùng, khiến yêu tộc biết khó mà lui.” Mạnh Kỳ thành tâm cảm tạ."
+    },
+    "49": {
+      "issue": "Lỗi chính tả 'mép giật giật' (câu gốc 嘴台抽搐 - cơ miệng/khóe miệng co giật).",
+      "suggestion": "Khóe miệng Cố Trường Thanh giật giật một cái."
+    },
+    "56": {
+      "issue": "Dùng từ 'trọng phù' hoặc 'hiện lại' thay vì 'lại nở' cho sát nghĩa '重浮' (nổi lên lại).",
+      "suggestion": "Mạnh Kỳ lại một lần nữa nở nụ cười..."
+    },
+    "65": {
+      "issue": "Cụm 'buông xuống nỗi lo lắng' lậm văn phong Trung Quốc, tiếng Việt tự nhiên hơn là 'vứt bỏ' hoặc 'gạt bỏ' nỗi lo.",
+      "suggestion": "Nghe đến đây, Mạnh Kỳ lập tức gạt bỏ nỗi lo lắng mơ hồ..."
+    },
+    "66": {
+      "issue": "Dịch nhầm '邪岭' (Tà Lĩnh) thành 'Xạ Lĩnh'.",
+      "suggestion": "Không biết hai vị đệ tử Thiếu Lâm kia đi đâu rồi? Sau khi gây ra sóng gió lớn như vậy ở Hãn Hải, lại đột ngột biến mất, liệu có bị bọn cướp ngựa Tà Lĩnh bắt được, âm thầm giết chết không?"
+    },
+    "67": {
+      "issue": "Dịch nhầm '邪岭' (Tà Lĩnh) thành 'Xạ Lĩnh'.",
+      "suggestion": "“Không thể! Ngày hai vị thần tăng Thiếu Lâm đến, trên Hãn Hải, bất kỳ tên cướp ngựa nào từng tham gia vào sự việc này và có danh tiếng lẫy lừng đều đã trốn tránh, ngay cả mấy vị thủ lĩnh Cửu Khiếu, Bát Khiếu trên Tà Lĩnh cũng âm thầm xuống núi..."
+    }
+  }
+}

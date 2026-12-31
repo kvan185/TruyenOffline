@@ -1,0 +1,37 @@
+{
+  "id": 422,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "10": {
+      "issue": "Đại từ xưng hô nhảy từ ngôi thứ ba (ông/bà) sang 'ngươi' không phù hợp với sắc thái đối thoại lịch sự.",
+      "suggestion": "Ông có biết câu nói cuối cùng mà bà ấy nói với thủ lĩnh nghĩa quân là gì không?"
+    },
+    "13": {
+      "issue": "Đại từ xưng hô chuyển ngột ngạt sang 'ngươi'.",
+      "suggestion": "Bà có muốn thử không? Nhận lấy chìa khóa, nhìn một lần cảnh sắc mà Lenora từng nhìn thấy?"
+    },
+    "16": {
+      "issue": "Đại từ chỉ ngôi của nhân vật Agatha bị đổi đột ngột từ 'cô' sang 'nàng'.",
+      "suggestion": "...tràn ngập lý trí của Agatha. Trong dòng thác thông tin điên loạn ấy, từng khung cảnh bắt đầu lướt qua tâm trí cô—"
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô'",
+      "suggestion": "Đổi 'Cô' thành 'Nàng' để nhất quán xuyên suốt chương."
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô'",
+      "suggestion": "Đổi 'cô' thành 'nàng'."
+    },
+    "36": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô'",
+      "suggestion": "Đổi 'Cô' thành 'Nàng'."
+    },
+    "37": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô'",
+      "suggestion": "Đổi 'cô' thành 'nàng'."
+    }
+  }
+}

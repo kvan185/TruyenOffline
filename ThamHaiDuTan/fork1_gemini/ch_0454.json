@@ -1,0 +1,49 @@
+{
+  "id": 454,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "đã tò mò xúm lại gần"
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi từ Duncan sang Chu Minh (Zhou Ming). Cần giữ nguyên Duncan như các câu trước.",
+      "suggestion": "Duncan vô thức nhìn sang..."
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi từ Duncan sang Chu Minh.",
+      "suggestion": "Duncan bỗng sững sờ."
+    },
+    "40": {
+      "issue": "Câu dịch lậm văn phong máy móc, cứng nhắc (\"Phải mất một thời gian không xác định\").",
+      "suggestion": "Chẳng biết qua bao lâu, hắn mới chợt nhớ ra điều gì đó."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' (câu trước) sang 'anh' (câu này).",
+      "suggestion": "Sau đó, hắn lại phải gắng sức kìm nén những suy nghĩ đang chao đảo, đồng thời cố bình ổn nhịp tim đang đập thình thình."
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Trong đầu hắn lại không kìm được mà nảy sinh đủ thứ suy nghĩ, và gần như cùng lúc đó, trong bóng tối lại hiện ra những dòng chữ mới."
+    },
+    "52": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Chu Minh nhíu mày, vô thức tiến lại gần dòng chữ mới, rồi đưa tay ra thử chạm vào."
+    },
+    "53": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Ngón tay hắn xuyên qua những bóng mờ, trong bóng tối chỉ gợn lên vài gợn sóng nhẹ."
+    },
+    "54": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Và trong những gợn sóng rung lên, hắn lờ mờ nhìn thấy phía sau những dòng chữ ấy dường như còn ẩn chứa thêm những dòng chữ khác!"
+    },
+    "55": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'. Cụm 'xới tung' không sát nghĩa bằng 'vọc' hoặc 'khỏa'.",
+      "suggestion": "Hắn chỉ do dự một giây, rồi đưa tay ra, tiếp tục khỏa vọc những nét chữ như bóng phản chiếu dưới mặt nước, khiến gợn sóng lan rộng..."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 446,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 7,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '正面' trong câu dịch.",
+      "suggestion": "Không có khả năng tích cực và quang minh chính đại nào sao?"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '坦然' trong bản dịch",
+      "suggestion": "Duncan nói với vẻ mặt điềm nhiên"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt cụm từ Trung Quốc '收起' và '手腕' trong bản dịch",
+      "suggestion": "Duncan thu lại nụ cười đầy vẻ trêu chọc ở khóe miệng... Vậy còn ai vừa có thủ đoạn mạnh mẽ..."
+    },
+    "45": {
+      "issue": "Câu gốc '以上全部' (Tất cả những điều trên) khi dịch thành 'Tất cả những gì tôi vừa nói' bị dài dòng, lệch sắc thái cụt lủn và bất lực trong ngữ cảnh.",
+      "suggestion": "Tất cả những cái đó."
+    },
+    "47": {
+      "issue": "CN '他们让我当执政官' (Họ bảo tôi làm Chấp Chính Quan) bị dịch thành 'Họ muốn tôi làm Chấp Chính Quan' làm sai lệch ý nghĩa bị động/được ép nhận chức sang ý muốn chủ quan.",
+      "suggestion": "Họ đẩy tôi lên làm Chấp Chính Quan"
+    },
+    "55": {
+      "issue": "Lỗi chính tả tiếng Việt: 'biểu cảm nhanh chóng một整' bị dịch thành 'biểu cảm nhanh chóng nghiêm túc', từ '一整' ở đây là chỉnh đốn lại biểu cảm (收敛/整理表情).",
+      "suggestion": "vẻ mặt Tirian lập tức nghiêm lại"
+    },
+    "59": {
+      "issue": "Lỗi nhảy ngôi đại từ và logic nhân vật: Vế trước nói Duncan đang ở phía bên này nhìn qua gương thấy Tirian, vế sau lại tả 'từ phía bên kia gương truyền đến tiếng kêu... của Tirian' trong khi Tirian đang ở ngay trước mặt (hoặc qua hình chiếu). CN: 镜子对面传来了提瑞安隐隐约约的惊呼 (Từ phía đối diện của chiếc gương truyền đến tiếng kêu kinh hãi mơ hồ của Tirian). Nhân vật Tirian đang đứng nói chuyện với Duncan, không thể ở trong gương kêu lên được.",
+      "suggestion": "từ phía bên kia truyền đến tiếng kêu kinh hãi mơ hồ của Tirian —"
+    }
+  }
+}

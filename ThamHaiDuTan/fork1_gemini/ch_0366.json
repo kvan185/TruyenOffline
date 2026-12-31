@@ -1,0 +1,17 @@
+{
+  "id": 366,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "23": {
+      "issue": "Dịch sai nghĩa từ '动静/惊动' thành 'động viên'",
+      "suggestion": "Đổi 'cả Giáo hội cũng phải động viên' thành 'cả Giáo hội cũng bị động rồi' hoặc 'cả Giáo hội cũng náo động cả lên'."
+    },
+    "50": {
+      "issue": "Dùng đại từ 'bà' chưa phù hợp với ngữ cảnh lực lượng trị an/trật tự (đội trưởng nữ tóc ngắn gọn gàng, có thể còn trẻ hoặc ngang hàng)",
+      "suggestion": "cô ấy"
+    }
+  }
+}

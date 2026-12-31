@@ -1,0 +1,73 @@
+{
+  "id": 184,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 3,
+  "flagged_count": 16,
+  "flagged": {
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Cụm 'vết xe lăn' chưa chuẩn xác vì xe chở hàng trong cung thường là xe ngựa/xe kéo gỗ bánh lớn chứ không phải xe lăn.",
+      "suggestion": "Mạnh Kỳ khẽ nhíu mày: “Thêm một người, vết xe ép trên mặt đất cùng âm thanh phát ra đều có khác biệt.”"
+    },
+    "25": {
+      "issue": "Dịch sót cụm '丝线' thành 'tơ lụa' (thực ra là chỉ/dây tơ để khâu), và sót một đoạn '蔬菜瓜果等覆盖于上' (rau quả các loại phủ lên trên).",
+      "suggestion": "Hắn vận chuyển tâm pháp Kim Chung Tráo, hơi thở trở nên yếu ớt, rơi vào trạng thái bán quy tức, sau đó Ngư Đồng Ân dùng chỉ tơ khâu kín các vết cắt ở bụng heo, bò, dê lại, rồi phủ rau củ quả các loại lên trên, thoáng nhìn qua khó mà phân biệt được."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm Hán Việt chưa dịch: '고抬手' (cao thủ / cao tay giơ cao đánh khẽ).",
+      "suggestion": "Lúc này, Ngư Đồng Ân tiến lại gần, cười nhỏ: “Ta nghe kịch mà trễ nải, sợ Vương tổng quản quở trách, xin mấy vị giơ cao đánh khẽ, cho ta kịp giờ.”"
+    },
+    "33": {
+      "issue": "Thiếu từ sau 'danh' (danh gia/đào kép/nghệ sĩ nổi tiếng).",
+      "suggestion": "“Ngư công công vốn là kẻ mê kịch, không biết lại để mắt đến đào kép danh tiếng nào?” Đầu mục thị vệ nghe tiếng đàn biết ý, cười gian rồi lui ra."
+    },
+    "34": {
+      "issue": "Lậm cấu trúc Hán 'Hồi đầu hãy nói'.",
+      "suggestion": "Ngư Đồng Ân hùa theo cười: “Để nói sau đi.”"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Thiếu từ 'giờ' sau 'Nửa canh'.",
+      "suggestion": "Nửa canh giờ sau, bản tọa sẽ ra tay..."
+    },
+    "61": {
+      "issue": "Dịch nhầm '勤政殿' (Cần Chính Điện) thành 'Tần Chính Điện'.",
+      "suggestion": "Thái Cực Điện có vô số cao thủ canh giữ, nếu phía Cần Chính Điện không có động tĩnh..."
+    },
+    "63": {
+      "issue": "Dịch '半个时辰' thành 'nửa canh giờ' nhưng ở câu 60 lại dịch 'nửa canh sau', cần đồng bộ.",
+      "suggestion": "Có bản đồ tuyến đường tuần tra và bố trí phòng thủ, vấn đề lớn nhất chính là thủ vệ của Thái Cực Điện, nửa canh giờ sau hẳn có thể đến được gần cung điện của Hoàng đế."
+    },
+    "65": {
+      "issue": "Dịch '门洞' (lỗ cổng / vòm cổng) thành 'cửa sổ' là sai nghĩa.",
+      "suggestion": "...vượt qua hành lang, vượt qua vòm cổng."
+    },
+    "66": {
+      "issue": "Lỗi chữ Hán '大垩法' (đại 垩 pháp) và dịch nhầm '机会' (cơ hội / hầu như không) thành 'thời gian hoặc địa điểm'. Chữ '垩' trong bản gốc là lỗi OCR của chữ '垩' hoặc '恶' nhưng thực chất là '幻形大法' (Huyễn Hình Đại Pháp).",
+      "suggestion": "Không bao lâu, ba người cách Thái Cực Điện chỉ còn một tòa điện, nhưng thủ vệ ở đây ngày càng dày đặc, mấy đội thủ vệ tuần tra qua lại, hầu như không có khoảng trống tầm nhìn, mà các đình đài để ẩn nấp lại cách xa điện các, không thể dùng Huyễn Hình Đại Pháp để mạnh mẽ lướt qua."
+    },
+    "67": {
+      "issue": "Dịch '壁虎' (thạch sùng / tắc kè) thành 'bọ chồn' là sai nghĩa.",
+      "suggestion": "...như thạch sùng bám lên đỉnh đình..."
+    },
+    "68": {
+      "issue": "Lỗi OCR chữ Hán '大垩法' như câu 66, cần sửa thành Huyễn Hình Đại Pháp.",
+      "suggestion": "Nhờ hiệu ứng của Huyễn Hình Đại Pháp, âm thanh rất nhỏ..."
+    },
+    "73": {
+      "issue": "Lỗi OCR chữ Hán '大垩法' như câu 66, cần sửa thành Huyễn Hình Đại Pháp.",
+      "suggestion": "May nhờ có Huyễn Hình Đại Pháp... Mạnh Kỳ thầm cảm thấy may mắn..."
+    },
+    "75": {
+      "issue": "Dịch '每隔十几步' (cách mười mấy bước) thành 'cách vài chục bước' là không chính xác.",
+      "suggestion": "Bên ngoài Thái Cực Điện cứ cách mười mấy bước là có một tên vệ binh..."
+    }
+  }
+}

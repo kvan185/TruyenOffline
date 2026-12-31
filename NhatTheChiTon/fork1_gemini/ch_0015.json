@@ -1,0 +1,113 @@
+{
+  "id": 15,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 8,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "Sai đại từ nhân xưng: '他们似乎看不到？' (Bọn họ dường như không thấy sao?) nhưng bản dịch dịch là 'Hắn'.",
+      "suggestion": "Bọn họ dường như không nhìn thấy?"
+    },
+    "8": {
+      "issue": "Dùng sai từ 'hẻm' cho 甬道 (vong đạo/lối đi trong kiến trúc lớn).",
+      "suggestion": "Trong hành lang này"
+    },
+    "20": {
+      "issue": "Dùng từ 'nữ nhân' nghe không hợp ngữ cảnh trêu đùa bạn gái trước đây của nhân vật.",
+      "suggestion": "Nếu là trước đây, khi dỗ dành bạn gái..."
+    },
+    "23": {
+      "issue": "Chuyển xưng hô từ '江姑娘' (Giang cô nương) thành 'tại hạ' là thêm thắt ngoài nguyên tác.",
+      "suggestion": "Giang cô nương, ta tin ngươi!"
+    },
+    "25": {
+      "issue": "Dùng từ 'nhẹ công' là lạm dụng âm Hán Việt không mượt.",
+      "suggestion": "Ngươi chưa từng học khinh công..."
+    },
+    "29": {
+      "issue": "Dùng 'con hẻm' không phù hợp với '甬道' (vật kiến trúc trong cung điện/sơn trang).",
+      "suggestion": "bốn phía có tám con đường nhỏ thông nối..."
+    },
+    "32": {
+      "issue": "Cụm 'đến mức phồng rộp' sai nghĩa với '撑得鼓鼓涨涨' (căng phồng lên).",
+      "suggestion": "...kéo căng y phục phồng lên tròn trịa."
+    },
+    "40": {
+      "issue": "Dùng từ 'tấu' không phù hợp với ngữ cảnh võ hiệp phong kiến Trung Quốc (堡主 là bảo chủ).",
+      "suggestion": "Bảo chủ"
+    },
+    "46": {
+      "issue": "Dùng từ 'tấu' nhầm lẫn.",
+      "suggestion": "Bảo chủ"
+    },
+    "48": {
+      "issue": "Cấu trúc 'trong lòng động đậy' lậm văn phong convert, nghe cứng.",
+      "suggestion": "Mạnh Kỳ bỗng động lòng."
+    },
+    "50": {
+      "issue": "Dùng từ 'tấu' nhầm lẫn.",
+      "suggestion": "Cát bảo chủ"
+    },
+    "58": {
+      "issue": "Dùng từ 'tấu' nhầm lẫn.",
+      "suggestion": "Bảo chủ"
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '凌厉' chưa dịch hoặc chưa xóa.",
+      "suggestion": "Bên trong đại điện, Trương Viễn Sơn, Thích Hạ và Cát Sùng Sơn... (hoặc dịch thoát ý chữ 凌厉 là sắc bén/hung hăng)."
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Cụm từ 'kiếm chưởng điểm nhẹ' lậm cấu trúc và khó hiểu, vế trước CN là '长剑一点' (trường kiếm điểm nhẹ).",
+      "suggestion": "rồi mũi kiếm điểm nhẹ, vừa vặn đỡ được chưởng trái của chủ nhân."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "67": {
+      "issue": "Từ 'du hý' ở đây dịch từ '游走' là sai nghĩa (游走 có nghĩa là di chuyển, di động vòng quanh trong võ thuật).",
+      "suggestion": "Chủ nhân Ẩn Hoàng Bảo đột nhiên hừ lạnh một tiếng, thân hình di chuyển, không ngừng lướt đi liên tục tấn công."
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "72": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "76": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "79": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "82": {
+      "issue": "Cụm từ \"Cống hết sức\" lệch nghĩa và không phù hợp khẩu khí võ hiệp so với \"拼了\" (Liều mạng thôi / Đánh cược một phen!).",
+      "suggestion": "Liều thôi!"
+    },
+    "87": {
+      "issue": "Lỗi ngữ pháp \"trời đất giữa có biến hóa vi diệu\" thứ tự từ bị lộn ngược.",
+      "suggestion": "tựa như giữa trời đất có biến hóa vi diệu"
+    },
+    "89": {
+      "issue": "Đại từ sai sót hoặc lộn xộn (\"ôm Giang Chỉ 微\" trong khi bản gốc là \"背着江芷微\" - cõng).",
+      "suggestion": "cõng Giang Chỉ Vi lăn mấy vòng mới đứng vững lại được."
+    },
+    "92": {
+      "issue": "Cụm \"chín chiêu sát\" nghe cứng và lậm cấu trúc, kiếm pháp võ hiệp thường gọi là \"sát chiêu\".",
+      "suggestion": "Một trong chín đại sát chiêu của Thái Thượng Kiếm Kinh?"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 646,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Dịch thừa thãi và không chuẩn xác cụm '蒸汽机械码头' (bến cảng máy hơi nước). Cụm 'Con Thuyền Nô-ê' lặp lại 2 lần trong một câu dài gây rối.",
+      "suggestion": "neo đậu bên bến cảng máy hơi nước ở tận cùng đường bờ biển của phương舟 (方舟)."
+    },
+    "2": {
+      "issue": "Cụm 'vừa bước ra từ phòng thuyền trưởng' đặt ở cuối câu tiếng Việt tạo cảm giác như Duncan vừa bước ra, làm sai lệch chủ thể đang di chuyển so với bản gốc.",
+      "suggestion": "Duncan gặp Rune, người vừa từ phòng thuyền trưởng bước ra, ngay trên boong đuôi tàu."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '释然' chưa được dịch trong câu.",
+      "suggestion": "Sau một hồi nghẹn lời, ông bỗng thản nhiên mỉm cười: '...Chẳng có gì là không tốt cả, Ngài dường như rất thích như vậy.'"
+    },
+    "18": {
+      "issue": "Đại từ xưng hô chuyển từ 'ngài' sang 'anh' ('nhắc nhở anh') không đồng nhất với các câu trước đó.",
+      "suggestion": "...tôi cần nhắc nhở ngài — đây là thành bang thứ ba rồi."
+    },
+    "31": {
+      "issue": "Lỗi lặp từ 'Lửa Lửa Vĩnh Cửu' do dịch sát cụm '永燃薪火' nhưng bị gấp đôi.",
+      "suggestion": "Lửa Vĩnh Cửu"
+    },
+    "37": {
+      "issue": "Lỗi lặp từ 'Lửa Lửa Vĩnh Cửu' (永燃薪火) tương tự câu 31.",
+      "suggestion": "Lửa Vĩnh Cửu"
+    },
+    "41": {
+      "issue": "Dịch thừa chữ 'Lửa' trong '永燃薪火塔瑞金' (永燃薪火 = Lửa Vĩnh Cửu / Ngọn Lửa Vĩnh Cháy)",
+      "suggestion": "Tarejin, Ngọn Lửa Vĩnh Cháy"
+    },
+    "52": {
+      "issue": "'công việc hậu cần' chưa chính xác với ngữ cảnh xử lý hậu quả sau tai nạn/sự cố của thành bang",
+      "suggestion": "công việc hậu sự / xử lý hậu quả"
+    },
+    "54": {
+      "issue": "'cần “hậu cần”' lặp lại lỗi dịch từ '善后' (xử lý hậu quả/hậu sự)",
+      "suggestion": "cần “xử lý hậu quả”"
+    }
+  }
+}

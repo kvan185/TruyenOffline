@@ -1,0 +1,65 @@
+{
+  "id": 637,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "4": {
+      "issue": "Câu dịch tiếng Việt hơi dài và lủng củng ở vế 'dường như đang đè nặng lên... nhưng lại ngưng đọng'.",
+      "suggestion": "Duncan không đáp. Anh chỉ bước đến bên cửa sổ, gương mặt vô cùng nghiêm trọng, chăm chú nhìn cấu trúc bóng tối như đang đè ép lên đỉnh Xilantis nhưng lại ngưng đọng tại một khoảnh khắc nào đó. Vận mấy nhịp thở sau, ánh mắt anh cuối cùng cũng khẽ đổi, như thể đột nhiên thấu hiểu điều gì đó—"
+    },
+    "13": {
+      "issue": "Dùng sai tên nhân vật (Lucrèce thay vì Lucretia/Lư Khắc Lôi Tây Á).",
+      "suggestion": "Chỉ một lúc trước, khi hiện tượng \"xâm thực\" khủng khiếp bỗng nhiên bùng phát khắp khu rừng, đường rút lui đã bị chặn đứng, Lucretia đã lấy ra một tờ giấy trước mặt cô, gấp thành con thuyền và kéo cô nhảy lên—Shirley hoàn toàn không hiểu nguyên lý của thứ \"phù thuật\" kỳ quái này..."
+    },
+    "15": {
+      "issue": "Dùng sai tên nhân vật (Lucrèce) và đảo trật tự hội thoại tiếng Việt không tự nhiên.",
+      "suggestion": "“Từ trước tới giờ tôi có rơi xuống lần nào đâu,” Lucretia đã lấy thêm nhiều tờ giấy trắng, đôi tay thoăn thoắt gấp những hình thù kỳ quái, đầu không ngẩng lên mà nói, “Nếu cô quá lo lắng, cứ nhắm mắt lại, giả vờ như đang nằm trên sofa ở nhà ấy.”"
+    },
+    "16": {
+      "issue": "Đổi xưng hô 'cậu' thành 'cô' cho thống nhất với mạch truyện nữ - nữ ở các câu trước.",
+      "suggestion": "“Làm sao mà làm được chứ!” Shirley vô thức kêu lên, ngay sau đó lại giật mình thốt lên một tiếng vì chiếc thuyền nhỏ chao đảo trong gió, rồi cô ấy lại chú ý đến động tác trên tay Lucretia, “Cô đang gấp cái gì thế?!”"
+    },
+    "17": {
+      "issue": "Dùng sai tên nhân vật (Lucrèce).",
+      "suggestion": "“Lính, loại ‘binh sĩ phi hành có cánh’ được Ginny Hedwig miêu tả trong *Thành phố trên mây*,” Lucretia tiện miệng nói, “Chúng ta cần biết tình hình ở những nơi khác, nếu thực sự đụng độ kẻ thù thì cũng cần có sức chiến đấu để bảo vệ con thuyền này.”"
+    },
+    "18": {
+      "issue": "Dùng sai tên nhân vật (Lucrèce).",
+      "suggestion": "Nói đoạn, cô tiện tay ném con người giấy vừa gấp xong ra khoảng không bên ngoài chiếc thuyền — vài hình nhân giấy tinh xảo lập tức xòe cánh giữa không trung, kích thước nhanh chóng lớn lên bằng người thật. Chúng cúi mình hành lễ về phía Lucretia, rồi vút bay ra xa."
+    },
+    "26": {
+      "issue": "Cụm 'hố hổng' ở VI dịch từ '大坑' (đại khanh - cái hố lớn), dùng từ 'hổng' ở đây không chính xác nghĩa gốc và nghe gượng.",
+      "suggestion": "hố lớn"
+    },
+    "32": {
+      "issue": "Cụm 'trong tiếng sấm sét khi tán cây sụp đổ' dịch chữ '轰然倒塌' (ầm ầm sụp đổ), không phải sấm sét, gây lệch nghĩa.",
+      "suggestion": "trong tiếng ầm ầm sụp đổ của tán cây"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '四分五裂' trong câu VI.",
+      "suggestion": "từ bầu trời rách nát ấy từ từ đè xuống"
+    },
+    "61": {
+      "issue": "Từ 'chất vấn' mang sắc thái nặng nề, tra hỏi, trong khi gốc Trung là '提出疑问' (đặt câu hỏi/thắc mắc).",
+      "suggestion": "Nàng ngẩng đầu lên, nhưng trước khi kịp mở miệng hỏi, người khổng lồ đã khẽ lắc đầu:"
+    },
+    "63": {
+      "issue": "Câu cụt chủ ngữ do lược dịch từ tiếng Trung, đọc lên bị cứng.",
+      "suggestion": "Nó tỏa ra hơi ấm dịu dàng."
+    },
+    "65": {
+      "issue": "Cấu trúc 'hỏi phía sau lưng ông' chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "“Ngài định đi đâu?” Fanna đứng sau lưng ông kinh ngạc hỏi."
+    },
+    "76": {
+      "issue": "Cụm từ 'đang bốc cháy treo lơ lửng trên cao, áp đảo cả thế giới' diễn đạt rối rắm so với gốc '燃烧的席兰蒂斯高悬于这个世界' (Xilantis đang cháy rực treo lơ lửng trên thế giới này).",
+      "suggestion": "Xilantis đang bốc cháy treo lơ lửng trên thế giới này."
+    },
+    "77": {
+      "issue": "Dùng 'Thời khắc là' nghe cứng và không thuần Việt.",
+      "suggestion": "Bây giờ là giây cuối cùng của Đại Hủy Diệt."
+    }
+  }
+}

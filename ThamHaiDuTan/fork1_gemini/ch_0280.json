@@ -1,0 +1,33 @@
+{
+  "id": 280,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'Giả sử' không khớp với ngữ cảnh '既然' (Đã... thì/Vì... nên).",
+      "suggestion": "\"Vì thỏa thuận đã đạt được, thì chúng ta nên thảo luận về quy trình bàn giao nhân sự và đăng ký cụ thể,\""
+    },
+    "9": {
+      "issue": "Dịch nhầm '信使给你送去' thành 'gửi cho ngài' (đáng lẽ phải là 'gửi cho cô ấy/bà ấy' vì đang nói chuyện với Helen, hoặc đổi đại từ xưng hô cho phù hợp ngữ cảnh).",
+      "suggestion": "\"Đương nhiên có, lát nữa tôi sẽ phái sứ giả gửi cho bà,\""
+    },
+    "15": {
+      "issue": "Cụm 'chết chóc nhìn chằm chằm' là lỗi dịch máy (死死地 = chăm chú / đăm đăm / chằm chằm).",
+      "suggestion": "Nhưng bà vẫn chăm chú nhìn chằm chằm vào tấm gương đã trở lại bình thường..."
+    },
+    "17": {
+      "issue": "Đại từ 'cô' không nhất quán với các câu trước và sau (đều gọi Helena là 'bà' do đây là Nữ giáo hoàng).",
+      "suggestion": "Chỉ đến lúc này, bà mới cảm nhận được mồ hôi đã ướt đẫm y phục..."
+    },
+    "29": {
+      "issue": "Dịch cụm '见过她一面' thành 'gặp cô ấy một mặt' là lối dịch sát nghĩa đen, nghe gượng gạo trong tiếng Việt.",
+      "suggestion": "Các người đều đã gặp cô ấy, Shirley, cô và Nina thậm chí mới gặp cô ấy cách đây không lâu."
+    },
+    "48": {
+      "issue": "Câu VI lậm cấu trúc tiếng Trung khi dịch '为什么突然这么问'",
+      "suggestion": "Sao chú lại đột nhiên hỏi vậy?"
+    }
+  }
+}

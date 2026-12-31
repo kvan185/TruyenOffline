@@ -1,0 +1,21 @@
+{
+  "id": 305,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "21": {
+      "issue": "Cụm 'bay hơi' (evaporate) không phù hợp khi nói về vật chất rắn/kim loại bị biến đổi nhiệt độ cực lớn trong văn cảnh này, dịch thoát ý hơn là 'hóa hơi'.",
+      "suggestion": "Thế nhưng quả cầu lửa từ cú tát ấy gần như đã làm nóng chảy và hóa hơi toàn bộ không gian hình cầu có bán kính mười hai mét trước mặt cô."
+    },
+    "30": {
+      "issue": "Đại từ chuyển từ 'anh' (Duncan) sang 'hắn' không đồng nhất với các câu liền kề.",
+      "suggestion": "Vừa dứt lời, anh quay đầu lại, liếc nhìn những người khác vẫn còn đang kinh hãi."
+    },
+    "46": {
+      "issue": "Từ '堆积物' bị dịch thành 'xác tích' là không có nghĩa trong tiếng Việt.",
+      "suggestion": "đống vật tích tụ"
+    }
+  }
+}

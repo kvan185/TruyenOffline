@@ -2,6 +2,10 @@ import React from 'react';
 import Link from 'next/link';
 import { getAllNovels } from '@/lib/novels';
 import ContinueReadingBanner from '@/components/ContinueReadingBanner';
+import {
+  HeroOfflineStatPill,
+  NovelCardClientActions,
+} from '@/components/NovelCardClientMeta';
 
 export const revalidate = 3600;
 
@@ -14,7 +18,9 @@ export default function HomePage() {
       <section className="hero-strip">
         <div className="hero-strip-copy">
           <h1>Đọc &amp; Nghe Truyện Song Ngữ Trung – Việt</h1>
-          <p>Khớp 1-đối-1 từng đoạn • Bấm chữ Hán tra Pinyin &amp; Hán–Việt • Nghe TTS song ngữ</p>
+          <p>
+            Khớp 1-đối-1 từng đoạn • Lật trang E-Reader &amp; Cuộn dọc • Đọc Offline tối ưu pin
+          </p>
         </div>
 
         <div className="hero-strip-stats" aria-label="Thống kê kho truyện">
@@ -24,7 +30,7 @@ export default function HomePage() {
           <span className="hero-pill">
             <strong>{totalChapters.toLocaleString()}</strong> chương
           </span>
-          <span className="hero-pill">Full Việt • Full Trung • Song Ngữ</span>
+          <HeroOfflineStatPill />
         </div>
       </section>
 
@@ -33,6 +39,9 @@ export default function HomePage() {
       <section aria-label="Tủ truyện song ngữ">
         <div className="section-head">
           <h2>Tủ truyện song ngữ</h2>
+          <Link href="/offline" className="section-head-link">
+            ⬇ Kho Offline →
+          </Link>
         </div>
 
         {novels.length === 0 ? (
@@ -63,6 +72,10 @@ export default function HomePage() {
                           src={novel.cover}
                           alt={`Ảnh bìa ${novel.novel}`}
                           className="cover-img-fill"
+                          width={82}
+                          height={112}
+                          loading="lazy"
+                          decoding="async"
                         />
                         <div className="cover-img-caption">
                           <span className="novel-cover-badge">{novel.chapterCount} chương</span>
@@ -85,7 +98,7 @@ export default function HomePage() {
                       Tác giả: <strong>{novel.author}</strong>
                     </div>
                     <div className="genre-row">
-                      {novel.genres.map((g) => (
+                      {novel.genres.slice(0, 3).map((g) => (
                         <span key={g} className="genre-chip">
                           {g}
                         </span>
@@ -96,19 +109,12 @@ export default function HomePage() {
 
                 <p className="novel-desc">{novel.description}</p>
 
-                <div className="novel-card-actions">
-                  <Link
-                    href={`/truyen/${novel.slug}/${novel.firstChapterId}`}
-                    prefetch={true}
-                    className="btn-primary"
-                  >
-                    Đọc Chương {novel.firstChapterId} →
-                  </Link>
-                  <Link href={`/truyen/${novel.slug}`} className="btn-soft">
-                    Mục lục ({novel.chapterCount}
-                    {novel.totalExpected ? `/${novel.totalExpected}` : ''})
-                  </Link>
-                </div>
+                <NovelCardClientActions
+                  slug={novel.slug}
+                  firstChapterId={novel.firstChapterId}
+                  chapterCount={novel.chapterCount}
+                  totalExpected={novel.totalExpected}
+                />
               </article>
             ))}
           </div>
@@ -117,24 +123,24 @@ export default function HomePage() {
 
       <section className="features-grid" aria-label="Tính năng nổi bật">
         <div className="feature-tile">
-          <strong>🈳 Tra từ Hán–Việt ngay trên chữ</strong>
+          <strong>📖 2 Động cơ: Cuộn dọc &amp; Lật trang</strong>
           <p>
-            Bật chế độ Học Hán, bấm vào bất kỳ chữ Hán nào để hiện Pinyin, âm Hán–Việt, nghĩa ghép
-            và nghe phát âm.
+            Chuyển tức thì giữa Cuộn mượt và Lật trang E-Reader (chạm 1/4–1/2–1/4, vuốt ngang,
+            hiện pin &amp; giờ) như app đọc sách chuyên dụng.
           </p>
         </div>
         <div className="feature-tile">
-          <strong>🔊 Nghe đọc TTS Trung – Việt</strong>
+          <strong>🈳 Tra từ Hán–Việt &amp; Đọc Offline</strong>
           <p>
-            Hỗ trợ đọc Chỉ Việt, Chỉ Trung hoặc luân phiên Trung → Việt, chỉnh riêng tốc độ từng
-            giọng và tự cuộn theo câu.
+            Bấm trực tiếp chữ Hán xem Pinyin, Hán–Việt, nghĩa ghép (tự lưu cache offline). Tải
+            gói 20–100 chương vào Kho Offline đọc không cần mạng.
           </p>
         </div>
         <div className="feature-tile">
-          <strong>👁️ Tối ưu đọc lâu không mỏi mắt</strong>
+          <strong>🔋 Siêu nhẹ cho Máy yếu &amp; OLED Đêm</strong>
           <p>
-            4 giao diện Giấy Ngà, E-Ink, Sáng, Đêm OLED. Tự động lưu lịch sử và vị trí chương ngay
-            trên máy.
+            Nền đen tuyệt đối #000000, Chế độ Máy yếu (tắt đổ bóng/hiệu ứng), Màn đen nghe TTS
+            kèm hẹn giờ tắt &amp; nút tai nghe Bluetooth.
           </p>
         </div>
       </section>

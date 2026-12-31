@@ -1,0 +1,57 @@
+{
+  "id": 69,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 3,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'đặt cược' không ăn nhập với ngữ cảnh 'hắn chuyên nghề dò la tin tức, dạo gần đây mở sòng bạc hoặc tham gia đánh bạc'.",
+      "suggestion": "Hơn nữa, dạo gần đây hắn mở sòng bạc, bên cạnh..."
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '大安' chưa dịch.",
+      "suggestion": "Nghe vậy, Tào Man Tử trong lòng yên ổn trở lại..."
+    },
+    "19": {
+      "issue": "Cụm 'đứng sững tại chỗ, lòng còn dư sợ' lậm cấu trúc Hán (thừa chữ 'lòng' và dùng từ 'dư sợ' không thuận tai tiếng Việt).",
+      "suggestion": "Hắn đứng sững tại chỗ, vẫn còn thấy sợ hãi..."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Cụm 'đều là thanh niên tuổi trẻ sức dài vai rộng' dịch lạm nghĩa và chưa sát bản gốc '皆青春正茂的年轻人' (đều là những người trẻ tuổi xuân xanh mơn mởn).; Cụm 'dáng vẻ e ấp' không phù hợp với miêu tả thiếu nữ mặc '素白劲装' (trang phục gọn gàng/cương trang phóng khoáng) trong bối cảnh giang hồ.",
+      "suggestion": "dáng người uyển chuyển"
+    },
+    "29": {
+      "issue": "Cụm 'thượng hạ giang hồ' dịch chưa thoát ý và sai cấu trúc so với '大江南北，水路东西' (Đại giang nam bắc, thủy lộ đông tây).",
+      "suggestion": "khắp nam bắc đại giang, đông tây thủy lộ"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Lỗi đánh máy cú pháp trong câu 'có người叫敲响了房门'.",
+      "suggestion": "có người gõ cửa phòng"
+    },
+    "40": {
+      "issue": "Cụm 'đôi mày ẩn dưới lông mi' dịch sai từ '卧蚕眉' (ngọa tằm mi: lông mi/chân mày tằm nằm). Ở đây卧蚕 là tằm nằm dưới mắt, còn 眉 là chân mày.",
+      "suggestion": "đôi mày tằm ấn tượng"
+    },
+    "51": {
+      "issue": "Lọt tiếng Anh 'Street' vào câu tiếng Việt.",
+      "suggestion": "phố Hoài Thụ"
+    },
+    "62": {
+      "issue": "Dùng từ 'khất thực tăng' chưa chuẩn xác với ngữ cảnh '挂单僧人' (tăng ni đi lỡ đường xin tá túc tạm ở chùa).",
+      "suggestion": "Một vị tăng nhân tá túc bình thường."
+    },
+    "63": {
+      "issue": "Cụm 'lạ gì tuổi còn khá trẻ' diễn đạt kỳ cục, không tự nhiên.",
+      "suggestion": "Ồ, hèn chi tuổi còn khá trẻ."
+    },
+    "71": {
+      "issue": "Dùng nguyên cụm Hán Việt 'thanh xuất ư lam nhi thắng ư lam' nghe cứng và lậm văn phong Trung Quốc.",
+      "suggestion": "Truyền tụng đã vượt qua thế hệ đi trước"
+    }
+  }
+}

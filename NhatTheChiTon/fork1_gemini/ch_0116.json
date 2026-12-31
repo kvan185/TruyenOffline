@@ -1,0 +1,113 @@
+{
+  "id": 116,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 9,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "Câu văn còn lậm cấu trúc Hán Việt, cụ thể là cụm 'tái kiến' và 'hiệp mỹ phi thăng'",
+      "suggestion": "Ánh đao mông lung, diễn hóa vạn thiên, Đoạn Minh Thành tựa hồ nhìn thấy Tuyết Thần Cung được xây dựng lại, nhìn thấy uy lệnh võ lâm không ai dám không tuân, nhìn thấy phá vỡ giới hạn nhân thần, đăng lâm tuyệt đỉnh, dắt mỹ nhân phi thăng..."
+    },
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '恨不得' vào trong câu dịch",
+      "suggestion": "Ánh sáng thu lại, người tan, Đoạn Minh Thành hoảng hốt như mộng, bừng tỉnh dậy, chỉ thấy hụt hẫng vô cùng, hận không thể quay lại khoảnh khắc vừa rồi."
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt từ '沮喪' chưa dịch và cấu trúc Hán Việt thô",
+      "suggestion": "Giọng điệu đầy chán nản thất vọng của Đoạn Hướng Phi khiến Đoạn Minh Thành hoàn toàn tỉnh táo, nhìn vị Chân Định pháp sư trước mắt mặc áo cà sa trắng tinh không một hạt bụi, phiêu nhiên thế ngoại..."
+    },
+    "6": {
+      "issue": "Cụm 'tiêu cực tình cảm lâu dài không thể tiêu tán' dịch rất máy móc, lậm văn bản gốc",
+      "suggestion": "Mạnh Kỳ dùng sống đao chém trúng Đoạn Hướng Phi, lại thêm lúc cuối đã thu lực nên không gây ra tổn thương gì lớn, chỉ khiến Đoạn Hướng Phi ho khan vài tiếng. Đương nhiên, tâm linh hắn 'bị thương' lại không nhẹ, việc tái kiến Tuyết Thần Cung vốn là chấp niệm cầu mà không được mấy chục năm trong lòng hắn, nay bị 'Lạc Hồng Trần' dẫn động, tự nhiên khiến cõi lòng đau đớn thẹn thùng, khó mà tự chủ, cảm xúc tiêu cực lâu ngày không thể tiêu tan."
+    },
+    "7": {
+      "issue": "Lỗi dịch nghĩa từ '无暇' (vô hạ: không tì vết/trong sạch) thành 'vô tàm'",
+      "suggestion": "“A Di Đà Phật, nếu thí chủ trong lòng trong sáng không tì vết, đao của bần tăng tự khắc không có cơ hội lợi dụng, thí chủ thua là do chính mình.”"
+    },
+    "8": {
+      "issue": "Giữ nguyên cụm Hán Việt khó hiểu 'tự gia tri tự gia事' và 'Nhân thuyền tiền đi'",
+      "suggestion": "“Pháp sư không cần nói nhiều, lão hủ tự hiểu rõ tình hình của mình, chúng ta ngày mai xuất phát. Ngồi thuyền đi Trường Hoa Tự, được chứ?”"
+    },
+    "9": {
+      "issue": "Dịch nhầm 'dâm tâm' (thực tế gốc là 歹心 - lòng dạ hiểm độc/ý đồ xấu) và giữ nguyên từ Hán Việt 'vi nan', 'xui động'",
+      "suggestion": "“Không biết cần mấy ngày.” Mạnh Kỳ quan tâm nhất điểm này. Hắn bây giờ có chút lực kiệt, nhưng không sợ Đoạn Hướng Phi làm khó. Nếu hắn nổi lòng dạ hiểm độc, mình có Xá Thân Quyết thôi thúc đao pháp, có Bi Tô Thanh Phong, có Kiến Chi Tuyệt Mệnh Biao, giết hắn không thành vấn đề."
+    },
+    "10": {
+      "issue": "Từ 'đề đạt' dùng sai ngữ cảnh cho việc di chuyển đến nơi",
+      "suggestion": "Đoạn Hướng Phi không nghĩ ngợi đáp: “Nếu thuận gió, mười mấy ngày là có thể đến nơi.”"
+    },
+    "11": {
+      "issue": "Dịch ẩu 'thuận phong' thành 'thuận ế', và 'điểm huyệt phương diện' lậm cấu trúc Hán",
+      "suggestion": "Nếu thuận gió, ngày mai có thể đến... Mạnh Kỳ thầm nói một câu trò đùa nhạt nhẽo: “Như vậy rất tốt, lão Đoạn này, còn nhớ thỉnh cầu lần trước không? Phiền ngươi giúp ta thu thập vài cuốn bí tịch thông thường, tốt nhất là loại liên quan đến điểm huyệt.”"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Câu văn bị ngắt quãng vô duyên và giữ nguyên cấu trúc Hán Việt",
+      "suggestion": "Mạnh Kỳ gật đầu, đang định bảo Đoạn Hướng Phi sắp xếp phòng nghỉ để ngưng luyện khiếu huyệt, thì chợt nhớ ra một chuyện: “Lão Đoạn này, ngươi đều bảo ta nhất đao thông thần, phá vỡ hư không, phi thăng Phật môn tịnh thổ rồi, vậy ta lại hành tẩu giang hồ liệu có chút phiền phức không? Hay là cải trang giả dạng một chút, lấy một cái hóa danh đi?”"
+    },
+    "14": {
+      "issue": "Giữ nguyên chi chít từ Hán Việt không chuyển ngữ ('phụ cận chi nhân', 'đặc ý hạ giới')",
+      "suggestion": "“Không sao. Trường Hoa Tự và Thiên Định Thành một tây một đông, cách nhau gần tháng đường, người ở gần đó chắc đều không nhận ra pháp sư đâu. Hơn nữa.” Đoạn Minh Thành cười rất có phong phạm cao nhân, “Hơn nữa, cho dù có người nhận ra pháp sư, ta cũng sẽ nói là pháp sư thấy thế giới này phá vỡ giới hạn nhân thần quá gian nan, nên đặc biệt hạ giới để truyền đạo, phổ độ chúng sinh.”"
+    },
+    "15": {
+      "issue": "Cụm 'thiên phú viên thoại' và 'điểm mãn' lọt thuật ngữ không thuần Việt",
+      "suggestion": "“Lão Đoạn, thiên phú lấp liếm của ngươi còn mạnh hơn cả thiên phú võ công.” Mạnh Kỳ “thành khẩn” nói, tên này kỹ năng nói dối chắc chắn đã đạt max rồi, đúng là không hổ danh cáo già!"
+    },
+    "17": {
+      "issue": "Từ 'xấu hổ giận' nghe kỳ cục",
+      "suggestion": "“Đa tạ pháp sư khen ngợi.” Đoạn Hướng Phi không hề có chút ngại ngùng nào, tủm tỉm đáp lại."
+    },
+    "18": {
+      "issue": "Quá nhiều từ Hán Việt trơ trọi: 'Dị nhật', 'giang biên', 'điêu lan ngọc trát', 'cự đại lâu thuyền'",
+      "suggestion": "Hôm sau, Mạnh Kỳ bắt đầu ngưng luyện khiếu huyệt dưới sự dẫn dắt của Đoạn Hướng Phi và Đoạn Minh Thành ra tới bên sông, nơi đó đã có lầu thuyền hoa lệ, chạm trổ ngọc ngà đậu sẵn."
+    },
+    "19": {
+      "issue": "Cụm 'trù trà đảo thủy', 'vô vi bất chí' là tiếng Hán giữ nguyên",
+      "suggestion": "“Tối qua ta bảo Minh Thành thông báo thuộc hạ chuẩn bị đấy.” Đoạn Hướng Phi tùy tiện giải thích một câu, dẫn Mạnh Kỳ lên boong tàu, bước vào khoang thuyền. Bên trong có nha hoàn xinh đẹp pha trà rót nước, phục vụ vô cùng chu đáo."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc chưa dịch",
+      "suggestion": "Đổi thành: \"Lão朽 quen sống... sợ rằng lãng phí thời gian của Pháp sư\" hoặc giữ lại văn phong phù hợp"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Dịch chưa thoát nghĩa từ 'trù tính'",
+      "suggestion": "Đổi thành: \"nghiền ngẫm 'Diêm La Thiếp'\""
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Dịch sót chữ thư肆 (tiệm sách)",
+      "suggestion": "Đổi thành: \"đến tiệm sách mua một cuốn 'Dịch'\""
+    },
+    "33": {
+      "issue": "Dịch sai tên kiếm pháp đã bị biến âm, và 'thư肆' chưa dịch",
+      "suggestion": "Đổi thành: \"'Độc Cô Cửu Kiếm' nhập môn quả thực cũng liên quan đến một chút nội dung về 'Dịch'\""
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Ngắt câu sai ngữ pháp và lọt từ tiếng Trung 'thư肆'",
+      "suggestion": "Đổi thành: \"...sau khi đến tiệm sách mua 'Dịch Kinh', lại bước vào một tửu lâu tấp nập.\""
+    },
+    "39": {
+      "issue": "Dịch cứng nhắc câu khách sáo",
+      "suggestion": "Đổi thành: \"Làm phiền ngươi rồi.\""
+    },
+    "42": {
+      "issue": "Lỗi chính tả 'Tỗ Kháo'",
+      "suggestion": "Tổ Kháo"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả 'Tỗ Kháo huyền quan'",
+      "suggestion": "Tổ Kháo huyền quan"
+    },
+    "52": {
+      "issue": "Dịch từ '身段婀娜' (thân hình uyển chuyển/mềm mại) thành 'thân hình e ấp' là sai nghĩa.; Lỗi lặp từ 'làm cho Mạnh Kỳ quan tâm nhưng lại là Mạnh Kỳ' do câu gốc lộn xộn: '不过让人孟奇关注的却是'",
+      "suggestion": "nhưng thứ khiến Mạnh Kỳ chú ý là"
+    }
+  }
+}

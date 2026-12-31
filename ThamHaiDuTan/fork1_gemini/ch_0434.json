@@ -1,0 +1,29 @@
+{
+  "id": 434,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'khiếm nhã' dùng không hợp ngữ cảnh cho tạo vật chiến đấu/xâm lược (亵渎造物).",
+      "suggestion": "báng bổ"
+    },
+    "19": {
+      "issue": "Thiếu kính ngữ 'tiên sinh' cho tên riêng Duncan.",
+      "suggestion": "tiên sinh Duncan"
+    },
+    "45": {
+      "issue": "Đại từ xưng hô không nhất quán (Tôi - con). Trước đó Nina gọi Duncan là 'chú Duncan' và xưng 'con'.",
+      "suggestion": "……Con nghĩ sách vở cũng chỉ là những phỏng đoán của các học giả thôi..."
+    },
+    "48": {
+      "issue": "Đại từ xưng hô không nhất quán (tôi - con).",
+      "suggestion": "Vậy thì…… con có thể bay qua xem không? Bây giờ con có thể bay trên trời mà~"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả 'Giáo廷' (lọt tiếng Trung/lỗi gõ).",
+      "suggestion": "Giáo hội tin rằng..."
+    }
+  }
+}

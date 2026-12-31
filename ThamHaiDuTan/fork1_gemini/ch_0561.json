@@ -1,0 +1,41 @@
+{
+  "id": 561,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "11": {
+      "issue": "Dịch sai '以前十几年' (mười mấy năm trước) thành 'mấy chục năm qua'",
+      "suggestion": "Dù sao mười mấy năm qua, hai đứa mình cũng cứ thế mà sống qua ngày..."
+    },
+    "14": {
+      "issue": "Lỗi chính tả gõ dính chữ ''v vô tri'",
+      "suggestion": "'vô tri' chính là phước lành lớn nhất của họ..."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '降临' thành 'hạ臨'",
+      "suggestion": "Mặt Trời Đen khi Pland giáng lâm, bản thiết kế của Đấng Sáng Tạo mất kiểm soát trong sâu thẳm Frost..."
+    },
+    "20": {
+      "issue": "‘认知’是双向的 -> ‘Nhận thức’ là một chiều hai hướng (Dịch ngược nghĩa: 一向是双向的 hoặc 是一条双向街, ở đây '双向' là song hướng/hai chiều).",
+      "suggestion": "‘Nhận thức’ là mang tính hai chiều"
+    },
+    "25": {
+      "issue": "Cậu bé tí tị -> Sai đại từ, 雪莉 (Shirley) là con gái (câu 24 dịch 'cô bé nhỏ', câu 30 dịch 'nó').",
+      "suggestion": "Cậu bé tí tị -> Cô bé tí tị (hoặc điều chỉnh lại xưng hô cho khớp nữ giới)"
+    },
+    "26": {
+      "issue": "lo sợ cái ‘cái chết’ -> Lặp từ 'cái'.",
+      "suggestion": "lo sợ ‘cái chết’"
+    },
+    "30": {
+      "issue": "một ‘thứ quái’ -> Nghe hơi cứng, tiếng Trung là '怪东西' (quái vật nhỏ / thứ quái dị).",
+      "suggestion": "một ‘thứ quái dị’"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lát cậu có lên mang cơm lên và顺便 xem ông ấy không? -> Lọt tiếng Trung '顺便' và lặp từ 'lên'.",
+      "suggestion": "Lát cậu có lên phòng mang cơm tiện thể xem ông ấy không?"
+    }
+  }
+}

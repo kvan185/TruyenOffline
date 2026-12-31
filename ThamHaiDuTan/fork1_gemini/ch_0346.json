@@ -1,0 +1,61 @@
+{
+  "id": 346,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 7,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Đại từ sai ngôi: 'đưa cho anh' trong khi người đưa chìa khóa là cô bé gọi ông Morris là 'ông'; Từ 'các ông' số nhiều không phù hợp vì chỉ có một mình ông Morris ở đó nhận chìa khóa",
+      "suggestion": "ông"
+    },
+    "5": {
+      "issue": "Lậm cấu trúc Hán 'Ánh mắt vượt qua vai'",
+      "suggestion": "Nhìn qua vai vị học giả già"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '下雪'",
+      "suggestion": "tuyết rơi"
+    },
+    "31": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('em' thay vì 'con') và lỗi chính tả 'tỏi hỏi'",
+      "suggestion": "Duncan tò mò: “Sao con lại nói vậy?”"
+    },
+    "32": {
+      "issue": "Đại từ xưng hô không nhất quán (chuyển sang 'em')",
+      "suggestion": "“Vì chú ăn mặc như thế này — mà lúc rời đi lại đột ngột biến mất, mẹ con nói, đó là phong thái của nhân viên bí mật thuộc đại giáo đường hoặc các ẩn sĩ hội kín… hình như là từ đó, phong thái.”"
+    },
+    "33": {
+      "issue": "Đại từ xưng hô không nhất quán ('em')",
+      "suggestion": "“Con sẽ không tùy tiện nói với ai đâu, ông quản gia cũng nhắc con rồi, bảo con cứ coi như chưa từng gặp ngài, ngoài mẹ ra, đừng nói với bất kỳ ai.”"
+    },
+    "34": {
+      "issue": "Đại từ xưng hô không nhất quán ('em')",
+      "suggestion": "“Vậy con có thể nói với ông quản gia không? Kể cho ông ấy… rằng ngài đang ở trong nhà con?”"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung trong tên riêng (Li斯特).",
+      "suggestion": "Lister"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung trong tên riêng (Li斯特).",
+      "suggestion": "Lister"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung trong tên riêng (Li斯特).",
+      "suggestion": "Lister"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung trong tên riêng (Li斯特).",
+      "suggestion": "Lister"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung trong tên riêng (Li斯特).",
+      "suggestion": "Lister"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và chữ Trung trong tên riêng (Li斯特).",
+      "suggestion": "Lister"
+    }
+  }
+}

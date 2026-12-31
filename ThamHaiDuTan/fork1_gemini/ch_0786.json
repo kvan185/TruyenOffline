@@ -1,0 +1,21 @@
+{
+  "id": 786,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "1": {
+      "issue": "Thiếu từ 'ghế' trong bản gốc Trung (在**等着)",
+      "suggestion": "Đã có vài lần phối hợp, Alice thuần thục lộ ra ổ khóa phía sau lưng, ngoan ngoãn ngồi chờ thuyền trưởng vặn chìa khóa lên dây cót."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong thuật ngữ 'Hồng Dịch末日'",
+      "suggestion": "Đổi thành 'Mạt Nhật Hồng Di' hoặc 'Hồng dịch tận thế'"
+    },
+    "42": {
+      "issue": "Cụm 'chạy đi' chưa thuần Việt và chưa lột tả chính xác hành động điều khiển/lái đi một căn nhà/phòng.",
+      "suggestion": "Đổi 'chạy đi' thành 'lái đi' hoặc 'bứng đi'."
+    }
+  }
+}

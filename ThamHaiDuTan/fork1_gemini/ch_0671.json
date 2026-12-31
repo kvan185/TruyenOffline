@@ -1,0 +1,45 @@
+{
+  "id": 671,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch: 苟延残喘",
+      "suggestion": "Bởi vì \"văn minh\" ít nhất vẫn còn cơ hội gượng gạo duy trì một thời gian sau Đêm Dài thứ tư, thứ năm..."
+    },
+    "10": {
+      "issue": "Lỗi chính tả tên riêng: Fannna",
+      "suggestion": "lại có Fanna với tư cách là..."
+    },
+    "11": {
+      "issue": "Lỗi chính tả tên riêng: Fannna",
+      "suggestion": "...quan tâm đến \"Cột Niên Đại\" trong tay Fanna, còn vị..."
+    },
+    "15": {
+      "issue": "Dịch sai nghĩa/tên riêng: ‘Thuyền Nô-ê Mộ Phần’ (墓地方舟 dịch sai thành Thuyền Nô-ê).",
+      "suggestion": "…được Giáo hoàng chỉ dạy và huấn luyện trên ‘Phương舟 Mộ Địa’ / ‘Con tàu mộ địa’,…"
+    },
+    "24": {
+      "issue": "Dịch sai tên chiến hạm ‘转瞬即逝号’ thành ‘Tạm Bặt’, từ 'bặt' sai chính tả và lệch nghĩa gốc 'thoáng qua/chớp nhoáng'.",
+      "suggestion": "Đổi ‘Tạm Bặt’ thành ‘Thoáng Qua’ hoặc ‘Chớp Nhoáng’."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Nhất quán tên chiến hạm ‘转瞬即逝号’ đã sai ở câu 24.",
+      "suggestion": "Đổi ‘Tạm Bặt’ thành ‘Thoáng Qua’ hoặc ‘Chớp Nhoáng’."
+    },
+    "30": {
+      "issue": "Dịch nhầm tên chiến hạm từ '转瞬即逝' (thoáng qua/chớp nhoáng) thành 'Tạm Bợ'.",
+      "suggestion": "Đổi ‘Tạm Bợ’ thành ‘Thoáng Qua’ hoặc ‘Chớp Nhoáng’."
+    },
+    "33": {
+      "issue": "Dịch sai tên loại đại bác ‘猝然长逝’型长管火炮 thành ‘Tử Sỉ’, từ 'Tử Sỉ' không đúng nghĩa của '猝然长逝' (qua đời bất ngờ/chết đột ngột).",
+      "suggestion": "Đổi ‘Tử Sỉ’ thành ‘Đột Tử’ hoặc ‘Qua Đời Đột Ngột’."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 390,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Đại từ xưng hô bị lệch 'ngươi' (trong khi các đoạn khác dùng 'anh').",
+      "suggestion": "những gì anh gặp phải chỉ là một phần nhỏ trong số đó."
+    },
+    "20": {
+      "issue": "Đại từ xưng hô nhảy ngôi (ngươi - ta đổi sang ngươi - ta không phù hợp với văn phong chung của bản dịch, bản dịch xuyên suốt dùng Lawrence - Martha hoặc tôi - cô/ngươi, ở đây dùng ngươi - ta không mượt).",
+      "suggestion": "“Ngươi đã nhận ra rồi, Lawrence,” Martha nói khẽ, “Chỉ có một sức mạnh vĩ đại hơn mới có thể chống lại sức mạnh vĩ đại, ngay cả vùng biển này cũng không thể chạm đến chiến lợi phẩm của hạm đội Mất Tích — cả ta lẫn ngươi đều là ‘chiến lợi phẩm’ của ‘Ngài’.” -> “Anh đã nhận ra rồi, Lawrence,” Martha dịu dàng nói, “Chỉ có một sức mạnh vĩ đại mới có thể đối kháng với một sức mạnh vĩ đại khác, dù là vùng biển này cũng không thể nhúng tay vào chiến lợi phẩm của hạm đội Mất Tích — cả anh và em đều là ‘chiến lợi phẩm’ của ‘Ngài’.”"
+    },
+    "29": {
+      "issue": "Đại từ xưng hô chưa đồng nhất với mạch hội thoại thân mật giữa vợ chồng.",
+      "suggestion": "“Ngươi vẫn như trước, vào những khoảnh khắc quan trọng, luôn cần sự giúp đỡ của ta.” -> “Anh vẫn như xưa, vào lúc mấu chốt lúc nào cũng cần em giúp.”"
+    },
+    "31": {
+      "issue": "Dùng từ 'Cậu' không phù hợp với cách xưng hô vợ chồng lớn tuổi.",
+      "suggestion": "“Cậu cần phải kiên định với bản thân, và có cái đầu lạnh tỉnh táo…” -> “Anh cần phải kiên định với bản thân, giữ vững phán đoán tỉnh táo…”"
+    },
+    "33": {
+      "issue": "Dịch nhầm '水手先生' (Ngài thủy thủ / Anh thủy thủ) thành 'Thuyền trưởng'.",
+      "suggestion": "“Thuyền trưởng, cậu có thể ra ngoài một lát không?” -> “Anh thủy thủ ơi, phiền anh ra ngoài một lát được không?”"
+    },
+    "41": {
+      "issue": "Từ 'lè lưỡi' không khớp với nghĩa '龇牙咧嘴' (nhăn nhó, nhe răng trợn mắt vì đau).",
+      "suggestion": "Lawrence cũng nhăn nhó đau đớn bước ra."
+    },
+    "47": {
+      "issue": "Cụm 'Rốt cuộc, xét cho cùng' dịch dư thừa từ '毕竟' (xét cho cùng/rốt cuộc).",
+      "suggestion": "Dù sao thì nhìn vào lúc này, nếu bản thân không nghĩ thông suốt, Martha sẽ giúp hắn “thông”..."
+    }
+  }
+}

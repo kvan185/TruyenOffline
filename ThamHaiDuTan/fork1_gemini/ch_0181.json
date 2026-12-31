@@ -1,0 +1,37 @@
+{
+  "id": 181,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "9": {
+      "issue": "Lặp từ 'Lửa' trong 'Ngọn Lửa Lửa Vĩnh Cửu'",
+      "suggestion": "Ngọn Lửa Vĩnh Cửu"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Dịch nhầm từ '本体' (bản thể/thân thể chính) thành 'thân xác'.",
+      "suggestion": "vấn đề lớn nhất là ‘bản thể’ của tà thần không thể tiêu diệt"
+    },
+    "36": {
+      "issue": "Dịch chưa sát nghĩa '棘手' (gai góc, khó giải quyết) thành 'khó xử'.",
+      "suggestion": "ít nhất không nên khiến cho dị giáo Mặt Trời trở nên gai góc đến thế……"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '总' trong '总觉得'.",
+      "suggestion": "nhưng anh vẫn luôn cảm thấy thứ đó phần lớn có liên hệ với “Hậu Duệ Mặt Trời” trong truyền thuyết."
+    },
+    "41": {
+      "issue": "Dùng 'hắn' cho thần linh (黑太阳) chưa phù hợp văn phong tu từ tôn giáo/huyền bí.",
+      "suggestion": "Mặt Trời Đen không có khả năng làm vẫn đục lịch sử, hậu duệ của Ngài đương nhiên lại càng không."
+    },
+    "42": {
+      "issue": "Cấu trúc câu dịch bị lủng củng, lặp từ 'lịch sử' và 'thành bang' gây cảm giác dịch thô.",
+      "suggestion": "Thế nhưng, vào giai đoạn đầu của kỷ nguyên thành bang mới, tin tức truyền đến từ 'Wilhelm' — thành bang đã bị lịch sử lãng quên — lại nói rằng 'Mặt Trời Đen giáng thế từ trong lịch sử'. Giờ đây, thành bang Pland cũng xuất hiện dấu hiệu lịch sử bị vấy bẩn, vậy chuyện này rốt cuộc là thế nào?"
+    }
+  }
+}

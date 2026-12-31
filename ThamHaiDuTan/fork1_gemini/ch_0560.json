@@ -1,0 +1,21 @@
+{
+  "id": 560,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "4": {
+      "issue": "Dịch sai nghĩa câu '其实这未尝不是一种安葬', '未尝不是' là 'chẳng phải là không phải' tức là 'cũng có thể coi là / cũng là'. Bản dịch 'cũng chẳng phải là một hình thức an táng' làm đảo ngược ý nghĩa gốc.",
+      "suggestion": "Tuy nhiên, nhìn từ góc độ khác, thực ra đây cũng có thể coi là một hình thức an táng"
+    },
+    "40": {
+      "issue": "Đại từ 'Các ngươi' dùng cho Ted Lyle (người có vị thế và lịch sự với Duncan) nghe bị trịch thượng và lệch sắc thái thân thiện/lịch sự trong ngữ cảnh này.",
+      "suggestion": "“Ngài và những kẻ theo hầu…” hoặc “Ông và những kẻ theo hầu…”"
+    },
+    "56": {
+      "issue": "Lọt từ tiếng Anh 'Uncle Duncan' trong bản dịch tiếng Việt.",
+      "suggestion": "“Chú Duncan đang có nhiều điều trong lòng…”"
+    }
+  }
+}

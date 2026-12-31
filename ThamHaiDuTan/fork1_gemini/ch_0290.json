@@ -1,0 +1,29 @@
+{
+  "id": 290,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Dùng từ \"quản ngục\" không phù hợp với bối cảnh trông coi nhà quàn/nghĩa trang.",
+      "suggestion": "Lão canh gác"
+    },
+    "22": {
+      "issue": "Lỗi lọt tiếng Trung",
+      "suggestion": "Giữa đêm khuya, khách khứa đâu ra thế?"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch",
+      "suggestion": "Một trong những bóng người đó giơ tay lên, nhờ ánh đèn đường để phô bày một vật."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Dịch chưa chuẩn nghĩa từ '躁动' và '不死人'",
+      "suggestion": "Đổi 'bất an' thành 'vô cùng hiếu động/hỗn loạn', và 'kẻ bất tử' thành 'xác sống' hoặc 'người chết trôi dạt/bất tử' tùy ngữ cảnh nhưng 'kẻ bất tử' chưa thật mượt bằng 'thây ma' hoặc giữ nguyên 'người bất tử'."
+    }
+  }
+}

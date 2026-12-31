@@ -1,0 +1,21 @@
+{
+  "id": 450,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Thiếu từ 'lượng' trong cụm 'kim sôi', bản dịch gốc dùng 'kim loại sôi' ở các câu trước, dịch 'kim sôi' ở đây bị cụt nghĩa và thiếu nhất quán.",
+      "suggestion": "Sự xâm thực của U Thúy Thánh Chủ lại để lại kim loại sôi sao?"
+    }
+  }
+}

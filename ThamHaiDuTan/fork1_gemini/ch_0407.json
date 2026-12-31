@@ -1,0 +1,37 @@
+{
+  "id": 407,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Dịch sót cụm từ tiếng Trung '隔着浓雾' thành chữ Hán Việt 'dù隔着 màn sương dày' lọt vào trong câu.",
+      "suggestion": "Bắn súng rất chuẩn, những thứ dị dạng bước ra từ trong sương trong mắt ông lão chỉ như những con sâu bò lổm ngổm, dù cách một lớp sương mù dày đặc, ông vẫn có thể hạ gục từng con một bằng một phát súng."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '多' trong câu.",
+      "suggestion": "trong tay bỗng hóa thành một cây gậy đen tuyền"
+    },
+    "30": {
+      "issue": "Dùng 'quản ngục' không khớp với không gian gác cổng/nghĩa trang ở các đoạn trên ('老看守').",
+      "suggestion": "Lão gác cổng quay đầu"
+    },
+    "31": {
+      "issue": "Dùng 'quản ngục' không khớp.",
+      "suggestion": "Chúng ta là những người gác cổng của Bartok…"
+    },
+    "33": {
+      "issue": "Dùng 'quản ngục' không khớp.",
+      "suggestion": "Đáp lại chúng là tiếng súng của lão gác cổng"
+    },
+    "37": {
+      "issue": "Lặp từ 'nức nở' (啜泣 - nức nở, 嚎啕大哭 - khóc nức nở).",
+      "suggestion": "Cô bé bắt đầu sụt sùi, rồi cuối cùng, giữa tiếng súng nổ vang, cô oà khóc nức nở."
+    },
+    "38": {
+      "issue": "Dùng 'ông nội quản ngục' không chính xác với quan hệ và bối cảnh ('看守爷爷').",
+      "suggestion": "Mười hai tuổi, cô lại bị ông gác cổng lừa thêm một lần nữa."
+    }
+  }
+}

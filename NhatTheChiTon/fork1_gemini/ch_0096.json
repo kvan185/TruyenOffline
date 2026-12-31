@@ -1,0 +1,57 @@
+{
+  "id": 96,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 5,
+  "flagged_count": 12,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'trầm ổn bất kinh' giữ nguyên cấu trúc Hán Việt hơi cứng, 'thất thế' hoặc 'thất kinh' chưa mượt bằng 'điềm tĩnh không sợ hãi'.",
+      "suggestion": "vốn luôn điềm tĩnh không chút dao động"
+    },
+    "16": {
+      "issue": "Dịch '老成持重' thành 'trung niên' chưa chính xác bằng 'già dặn, cẩn trọng'.",
+      "suggestion": "Một người đàn ông già dặn, cẩn trọng"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '掌门' chưa dịch.",
+      "suggestion": "chưởng môn Vạn Kiếm Phái"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Dính chữ Hán '一脸' chưa dịch.",
+      "suggestion": "Mạnh Kỳ lộ vẻ thành thật."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '一挥' chưa dịch.",
+      "suggestion": "tay áo phất lên"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Dùng từ '魁vĩ' pha trộn tiếng Việt và tiếng Trung (chữ Hán).",
+      "suggestion": "Thân hình vạm vỡ, to lớn"
+    },
+    "44": {
+      "issue": "Dịch '几位同道' thành 'Vị đồng đạo' (số ít) là sai số nhiều so với nguyên tác 'Mấy vị đồng đạo'.",
+      "suggestion": "Mấy vị đồng đạo đến từ nơi nào?"
+    },
+    "54": {
+      "issue": "Dùng chữ '著' trong văn bản tiếng Việt.",
+      "suggestion": "chỉ vào Phù Chân Chân"
+    },
+    "57": {
+      "issue": "Dịch từ '晒' (rắc/vãi/quét) thành 'phơi' là sai nghĩa trong ngữ cảnh này (đang rắc bột quanh cửa và cửa sổ).",
+      "suggestion": "rắc quanh cửa, quét bên cửa sổ"
+    },
+    "61": {
+      "issue": "Cụm từ 'bỏ mặt' sai chính tả/nghĩa trong ngữ cảnh này, phải là 'mặt dày' hoặc 'bỏ thể diện'.",
+      "suggestion": "nếu là Cố Tiểu Tang ở ngoài, hắn đành phải mặt dày hét lớn “Cứu mạng” rồi."
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Còn giữ nguyên cụm Hán Việt '侃侃而谈，不时演示' chưa được dịch thoát nghĩa.",
+      "suggestion": "Giang Chỉ Vi cũng không khách sáo, tự mình ngồi xuống bên bàn, đàm đạo lưu loát, thỉnh thoảng lại diễn luyện."
+    },
+    "76": {
+      "issue": "Lỗi dịch thời gian '凌晨三十分' (0 giờ 30 phút rạng sáng hoặc nửa đêm về sáng), không phải 'ba giờ sáng'.",
+      "suggestion": "PS: Nửa đêm nay lúc mười hai giờ rưỡi, cuốn sách này sẽ lên kệ, mong mọi người ủng hộ nhiều, nhân tiện cầu phiếu đề cử~"
+    }
+  }
+}

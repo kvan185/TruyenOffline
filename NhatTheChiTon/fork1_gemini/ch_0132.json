@@ -1,0 +1,45 @@
+{
+  "id": 132,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "8": {
+      "issue": "Từ '占垩据' trong bản gốc tiếng Trung có chữ '垩' là lỗi đánh máy thừa, bản dịch tiếng Việt 'chiếm một vị trí' dịch thoát ý nhưng chưa sát nghĩa hoàn toàn từ gốc.",
+      "suggestion": "Giữ nguyên hoặc tinh chỉnh lại cho mượt: 'mưu cầu chiếm một chỗ đứng trong các thế lực ở Hãn Hải'."
+    },
+    "20": {
+      "issue": "Dùng từ 'thấp' bị lọt hoặc dịch sai ('低刺向' nghĩa là đâm thấp/đâm thấp xuống, hoặc '低' là đánh máy nhầm từ '地', câu dịch thiếu cụm '非常低')",
+      "suggestion": "đâm thấp xuống yết hầu Vương Hồng / đâm hiểm hóc vào yết hầu Vương Hồng"
+    },
+    "21": {
+      "issue": "Cụm 'đao头喋血' dịch là 'cảnh đao头 huyết huyết' lộn xộn tiếng Việt và lọt tiếng Anh",
+      "suggestion": "liếm máu trên mũi đao"
+    },
+    "22": {
+      "issue": "Cụm 'tươi máu' sai trật tự từ tiếng Việt",
+      "suggestion": "máu tươi rỉ ra"
+    },
+    "36": {
+      "issue": "Cụm 'tập hợp được một đội quân vài trăm người' lặp từ 'một' và chữ 'lên'",
+      "suggestion": "lập nên đội ngũ vài trăm người"
+    },
+    "39": {
+      "issue": "Cụm 'vài cao thủ Lục Thất Khiếu' dùng từ bị cụt nghĩa",
+      "suggestion": "vài cao thủ Lục khiếu và Thất khiếu"
+    },
+    "42": {
+      "issue": "Cụm từ '犁躲藏' (Lê đóa tàng) trong bản gốc có thể là lỗi đánh máy từ bản gốc, nhưng dịch nghĩa 'cày xới chỗ ẩn nấp' là sai nghĩa và ngượng gạo.",
+      "suggestion": "Xem xét lại ngữ cảnh hoặc điều chỉnh thành phương án trốn tránh/ẩn nấp phù hợp hơn."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '憋' chưa dịch trong cụm 'không thể憋 (nén) mình'.",
+      "suggestion": "Không thể uất ức/kìm nén bản thân."
+    },
+    "60": {
+      "issue": "Câu 'Muốn nói thì cứ nói đi' dịch chưa sát nghĩa '想要就说嘛' (Muốn thì cứ nói chứ lị/ Muốn thì cứ nói ra chứ).",
+      "suggestion": "Muốn thì cứ nói ra chứ."
+    }
+  }
+}

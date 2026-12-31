@@ -1,0 +1,21 @@
+{
+  "id": 742,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung '破碎' trong đoạn dịch tiếng Việt.",
+      "suggestion": "Fanna giật mình tỉnh dậy từ một chuỗi giấc mơ lộn xộn, vụn vỡ, kỳ quái và dị thường..."
+    },
+    "39": {
+      "issue": "Lỗi chính tả tên riêng: Fanda thay vì Fanna.",
+      "suggestion": "Sau khi nghe Fanna báo cáo..."
+    },
+    "43": {
+      "issue": "Dịch thừa chữ 'sao' trong cụm 'vành đai phù hiệu của mặt trời sao'.",
+      "suggestion": "...tách khỏi vành đai phù hiệu của mặt trời không?"
+    }
+  }
+}

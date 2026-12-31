@@ -1,0 +1,81 @@
+{
+  "id": 42,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 8,
+  "flagged_count": 18,
+  "flagged": {
+    "6": {
+      "issue": "Cụm từ \"tôn nghiêm trang nghiêm\" lặp từ, và \"hư không\" chưa lọt tai khi dịch từ \"清脆空灵\" (trong trẻo, u tịch/khoáng đạt).",
+      "suggestion": "Ngón tay lướt qua giữa mày Đỏa Nhi Tắc, Cố Tiểu Tang với dáng vẻ trang nghiêm lên tiếng, giọng nói như chuông ngân, trong trẻo vang vọng:"
+    },
+    "11": {
+      "issue": "\"nhỏ nước ra\" nghe thô và mang tính văn nói hiện đại.",
+      "suggestion": "Khuôn mặt trắng như ngọc bích của Cố Tiểu Tang càng thêm sáng bóng, tựa như có thể bóp ra nước."
+    },
+    "15": {
+      "issue": "Lỗi dùng từ \"với vẻ cảnh giác trên mặt\" lậm cấu trúc lỏng lẻo; \"chọn một người ra đi\" tối nghĩa.",
+      "suggestion": "Nàng nhìn Mạnh Kỳ và những người khác đang đầy vẻ cảnh giác, mỉm cười lay nhẹ cành cây: “Ha ha, nói ra cũng là duyên phận, nếu không phải vì xảy ra sai sót, ta sao lại dùng món đồ đó, để rồi bị coi như người mới ném cho các ngươi. Nên giết ai đây? Ta thật khó xử, hay là các ngươi chọn đại một người đi, ta giết xong rồi mỗi người đi một ngả, dù sao về rồi cũng chẳng gặp lại.”"
+    },
+    "16": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '干练' trong câu dịch.",
+      "suggestion": "Chỉ có điều, họ không bằng ngươi điềm tĩnh, tháo vát, được lòng trưởng bối."
+    },
+    "32": {
+      "issue": "Dịch sai nghĩa cụm '雪白的脸色给她添了几分楚楚动人' (Sắc mặt trắng bệch tăng thêm vài phần điềm đạm đáng yêu/xinh xắn đáng thương, không phải bi thương).",
+      "suggestion": "Giang Chỉ Vi mỉm cười đạm nhiên, bên cạnh vẻ rực rỡ, sắc mặt trắng bệch lại tăng thêm vài phần điềm đạm đáng yêu."
+    },
+    "38": {
+      "issue": "Còn sót dấu '**'; Thiếu nội dung trong dấu sao (có thể do lỗi mã hóa hoặc ký tự gốc).",
+      "suggestion": "Mẹ kiếp! / Chết tiệt! Mạnh Kỳ chỉ có duy nhất một ý nghĩ này."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '一片'",
+      "suggestion": "Thay '内里一片 thanh tịnh' thành 'nội tâm một mảnh thanh tịnh' hoặc 'nội tâm hoàn toàn thanh tịnh'."
+    },
+    "42": {
+      "issue": "Dùng từ 'an ninh' chưa hợp cảnh cổ phong, lạm dụng Hán Việt",
+      "suggestion": "Thay 'an ninh, hòa hợp' bằng 'an lành, hòa bình' hoặc 'an nhàn, yên bình'."
+    },
+    "43": {
+      "issue": "Cụm 'tiếng vỡ vụn ảo ảnh' lủng củng, thuần Hán cấu trúc",
+      "suggestion": "Thay thành 'tiếng vỡ vụn hư ảo vang lên'."
+    },
+    "48": {
+      "issue": "Dùng từ tượng thanh 'Zắc zắc zắc' không hợp văn phong võ hiệp",
+      "suggestion": "Thay bằng 'Kót két kót' hoặc 'Rột rột rột'."
+    },
+    "52": {
+      "issue": "Dịch '并无大碍' thành 'chẳng có gì là lớn lao' chưa thoát nghĩa chữ và có vẻ văn nói hiện đại",
+      "suggestion": "Thay bằng 'cũng không có trở ngại gì lớn' hoặc 'cũng chẳng sao cả'."
+    },
+    "56": {
+      "issue": "Dùng 'làm bộ làm tịch' mang sắc thái hiện đại/đời thường",
+      "suggestion": "Thay bằng 'cố giấu đầu hở đuôi', 'ngoài mạnh trong yếu' hoặc 'chỉ đang ra oai'."
+    },
+    "61": {
+      "issue": "Dịch '切磋' thành 'Thảo luận' là chưa sát nghĩa trong ngữ cảnh võ hiệp (phải là tỷ thí, so tài, giao thủ).",
+      "suggestion": "Tỷ thí!"
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Còn sót một từ tiếng Trung '扬起' chưa dịch.",
+      "suggestion": "Trước vách núi, Cố Tiểu Tang sững sờ nhìn lối vào đã khép kín, bỗng nhiên nở một nụ cười thông minh, tinh nghịch."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "73": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '虚怀' chưa dịch thành tiếng Việt.",
+      "suggestion": "“Mặc dù ai cũng hiểu dụng ý của họ, nhưng những kẻ lữ hành giang hồ, có người không tham danh, có người không tham tài, có người không tham quyền, không thích rượu, không thích cờ bạc, nhưng trừ những bậc cao nhân đắc đạo, lòng dạ thênh thang, ai mà không ham danh? Vì vậy, mọi người ngầm chấp nhận bảng xếp hạng, và trong bóng tối, không ít tranh chấp đã nảy sinh.”"
+    }
+  }
+}

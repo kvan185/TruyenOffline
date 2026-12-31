@@ -1,0 +1,29 @@
+{
+  "id": 347,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "16": {
+      "issue": "Tên nhân vật không đồng nhất trong cùng chương: đoạn [10] và [14] dịch là 'List', nhưng đoạn [16] lại dịch là 'Lister'.",
+      "suggestion": "List"
+    },
+    "43": {
+      "issue": "Câu văn dài, lủng củng và dùng từ 'cần quan tâm là' chưa mượt",
+      "suggestion": "“Việc của hạm đội Sương Biển nên để cho hải quân và đám người ở thị chính lo, còn ngươi cần quan tâm là sự cân bằng trong lĩnh vực siêu nhiên và sự an ninh bên trong thành bang” -> “Việc của hạm đội Sương Biển nên để hải quân và đám người ở tòa thị chính đau đầu, thứ ngươi cần quan tâm là sự cân bằng trong lĩnh vực siêu nhiên và sự an ninh bên trong thành bang”"
+    },
+    "44": {
+      "issue": "Cụm 'rồi nghiêm trang nét mặt' hơi cứng, cấu trúc Hán Việt",
+      "suggestion": "rồi nghiêm trang nét mặt -> rồi sắc mặt trở nên nghiêm nghị"
+    },
+    "45": {
+      "issue": "Lỗi chính tả tên phố 'Lửa Lửa'",
+      "suggestion": "Số 42 phố Lửa Lửa -> Số 42 phố Lò Sưởi (hoặc giữ nguyên tùy từ điển, nhưng 'Lửa Lửa' là lặp từ/lỗi gõ)"
+    },
+    "50": {
+      "issue": "Cụm 'đội đặc nhiệm do các Người Thủ Vệ tinh nhuệ cấu thành' lậm cấu trúc",
+      "suggestion": "đội đặc nhiệm do các Người Thủ Vệ tinh nhuệ cấu thành -> đội ngũ do các Người Thủ Vệ tinh nhuệ"
+    }
+  }
+}

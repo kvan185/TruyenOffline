@@ -1,0 +1,69 @@
+{
+  "id": 340,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi dịch từ: '死死' (chằm chằm, chăm chú) bị dịch thành 'chết chóc'.",
+      "suggestion": "Lão canh gác chăm chú nhìn những dòng chữ..."
+    },
+    "11": {
+      "issue": "Cụm từ 'nói được mơ' nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "Vẫn còn nói mớ được..."
+    },
+    "12": {
+      "issue": "Từ 'vĩ đại' không phù hợp để tả thể hình lực lưỡng, to lớn của người.",
+      "suggestion": "...gần như có thể dùng từ 'vạm vỡ' để miêu tả..."
+    },
+    "21": {
+      "issue": "Lỗi lặp từ 'nhiễm ô nhiễm'",
+      "suggestion": "bị nhiễm sức mạnh siêu nhiên"
+    },
+    "26": {
+      "issue": "Đại từ nhảy ngôi ('bà' và 'cô' lẫn lộn cho Agatha)",
+      "suggestion": "giống như Agatha. Liên tưởng đến vị quý bà đang say giấc ở tầng một, Agatha đã bắt đầu..."
+    },
+    "29": {
+      "issue": "Dùng từ 'vị Thủ Vệ' thay vì 'Người Thủ Vệ' đã được khóa trong từ điển",
+      "suggestion": "ánh nhìn của vị Người Thủ Vệ cũng trở nên nặng nề và nghiêm túc hơn."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi ('cô' thay vì 'bà')",
+      "suggestion": "Sau một khoảnh khắc trầm ngâm ngắn ngủi, Agatha hít một hơi thật sâu. Bà đặt trang ghi chép lúc lâm chung lên bàn làm việc một cách trang nghiêm, rồi một tay vung cây gậy tùy thân, đầu gậy bằng thiếc lướt chậm rãi trên sàn nhà."
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi ('cô' thay vì 'bà')",
+      "suggestion": "Chẳng mấy chốc, Agatha đã vẽ xong một vùng tam giác đủ rộng để một người trưởng thành đứng lọt. Bên trong hình tam giác, bà khắc lên phù hiệu của Thần Chết Bartok, rồi bước vào tâm điểm, một tay đặt cây gậy bên cạnh, tay kia đưa lên hốc mắt."
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi ('cô' thay vì 'bà')",
+      "suggestion": "Một con mắt sống động nhảy ra khỏi hốc, rơi xuống lòng bàn tay bà."
+    },
+    "39": {
+      "issue": "Đại từ nhảy ngôi ('cô' thay vì 'bà')",
+      "suggestion": "Trong khoảng không gian tĩnh lặng, trắng bệch và quỷ dị ấy, chỉ có Agatha ở giữa hình tam giác vẫn giữ nguyên hình hài và sắc màu của người sống. Bà nhắm chặt hai mắt, chỉ dùng tay trái nâng con mắt của mình, vừa quét nhìn tứ phía vừa cất giọng điềm tĩnh: \"Ta muốn trò chuyện với người chết ở đây.\""
+    },
+    "40": {
+      "issue": "Chưa mượt, lạm dụng cấu trúc dịch literal 'cho phép con mắt của mình'",
+      "suggestion": "Những tiếng thì thầm phiền nhiễu xung quanh bỗng chốc nhỏ dần, Agatha xoay tay trái, đưa con mắt nhìn về phía chiếc bàn làm việc cách đó không xa."
+    },
+    "41": {
+      "issue": "Câu văn hơi cứng do dịch sát từng từ.",
+      "suggestion": "Đó là nơi làm việc cuối cùng của học giả dân gian Brown Scott, người để lại 'bản ghi chép lúc lâm chung'. Về lý thuyết, nếu thực sự từng có một linh hồn trú ngụ ở đây, thì chút dư quang của nó hẳn vẫn còn lẩn quất quanh đây."
+    },
+    "43": {
+      "issue": "Ký tự **** bị lọt từ bản gốc tiếng Trung.",
+      "suggestion": "Thế nhưng bên cạnh chiếc bàn trống rỗng ấy, cô chẳng phát hiện ra gì."
+    },
+    "45": {
+      "issue": "Dịch chưa sát nghĩa của 眼球 (nhãn cầu/con ngươi).",
+      "suggestion": "Con ngươi trong lòng bàn tay Agatha chậm rãi chuyển động."
+    },
+    "50": {
+      "issue": "Từ 'quanh quẩn' thừa nghĩa và sai sắc thái so với 围 (xung quanh/vây quanh).",
+      "suggestion": "Tiếng thì thầm trầm đục xung quanh lại vang lên, thậm chí còn ồn ào và phiền muộn hơn lúc nãy."
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "id": 417,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 30,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第417章 雾中狂奔",
+      "vi": "Chương 417: Chạy Vội Trong Sương Mù"
+    },
+    {
+      "id": 1,
+      "cn": "随身携带的小镜子里，玛莎从一团黑雾中现身，她的声音闯入劳伦斯耳中：“看到远方的灯光了吗？”",
+      "vi": "Trong chiếc gương nhỏ cầm tay, Martha hiện ra từ một đám sương đen kịt, giọng nói của cô vang lên trong tai Lawrence: \"Ngươi thấy ánh đèn ở phía xa không?\""
+    },
+    {
+      "id": 2,
+      "cn": "“看到了，”劳伦斯点点头，同时抬头看着前方那不可思议的景象——一大片漆黑如墨的幻影漂浮在海面上，依稀像是城邦的轮廓，却看不到其中任何细节，而水面之下却倒映着灯火通明的港口码头，以及城邦边缘的各种建筑，白橡木号则在无人操控的情况下渐渐靠近着那片反相的光与影，无数影影绰绰的舰船虚影在远方的海面上漂浮着，仿佛正陷入激战，在这光与影、虚与实的错乱视野中，他甚至觉得连自己都虚幻起来，“真是难以想象的景象……原来从镜像一侧观察世界，竟是这副模样……”",
+      "vi": "\"Thấy rồi,\" Lawrence gật đầu, đồng thời ngẩng lên nhìn khung cảnh khó tin phía trước — một vùng bóng tối dày đặc như mực đang lơ lửng trên mặt biển, thoạt nhìn giống như đường nét của một thành bang, nhưng chẳng thể nhìn rõ bất kỳ chi tiết nào bên trong, trong khi dưới mặt nước lại phản chiếu bến cảng rực rỡ ánh đèn cùng các công trình kiến trúc ở rìa thành. Tàu Sồi Trắng, trong trạng thái không người điều khiển, đang từ từ tiến gần hơn đến vùng ánh sáng và bóng tối đảo ngược ấy, vô số bóng ma tàu thuyền mờ ảo trôi dạt trên biển xa, tựa như đang chìm trong một trận chiến khốc liệt. Trong tầm nhìn hỗn loạn giữa ánh sáng và bóng tối, hư và thực lẫn lộn, anh thậm chí cảm thấy cả bản thân mình cũng trở nên hư ảo, \"Thật là một cảnh tượng khó mà tưởng tượng nổi... Hóa ra khi quan sát thế giới từ phía bên kia của gương, nó lại mang bộ dạng này...\""
+    },
+    {
+      "id": 3,
+      "cn": "“光影在你的视野中是反相的，但在我眼中却是正常的风景——不过很快，这一切就会重新倒转，”玛莎脸上带着一丝微笑，“去做好准备吧，很快我就会靠岸，位置是在东港码头南部角落的一处废弃栈桥，我会尽可能让船靠近一处下水道检修口，带好你的镜子，我会一路指引你前往第二水路。”",
+      "vi": "\"Ánh sáng và bóng tối trong tầm nhìn của ngươi là đảo ngược, nhưng trong mắt ta, đó lại là phong cảnh bình thường — tuy nhiên, rất nhanh thôi, mọi thứ sẽ lại đảo ngược trở lại,\" trên mặt Martha thoáng hiện một nụ cười, \"Hãy chuẩn bị đi. Ta sẽ cập bến sớm thôi, vị trí là một cầu tàu bỏ hoang ở góc phía nam của bến cảng Đông. Ta sẽ cố gắng đưa tàu đến gần một miệng cống thoát nước nhất có thể. Mang theo gương của ngươi, ta sẽ dẫn đường cho ngươi đến Tuyến đường thủy số hai.\""
+    },
+    {
+      "id": 4,
+      "cn": "“然后……其他的赝品就会反应过来，对吧？”劳伦斯仍不免带着担忧，“如果实在打不过，你就带着白橡木和黑橡木号一起先撤退，以我们现在的速度，那些赝品肯定是拦不住的。”",
+      "vi": "\"Rồi... những bản sao kia sẽ phản ứng lại, đúng không?\" Lawrence vẫn không khỏi lo lắng, \"Nếu thực sự không đánh nổi, hãy đưa cả Tàu Sồi Trắng và Tàu Sồi Đen rút lui trước. Với tốc độ hiện tại của chúng ta, những bản sao đó chắc chắn không thể chặn nổi.\""
+    },
+    {
+      "id": 5,
+      "cn": "玛莎翻了个白眼：“当然，我又不傻——我的任务只是把你们送到这然后稍微拖延一下时间，可没打算依靠两艘双生幽灵船就干掉整个镜像寒霜的舰队，它们可是杀不干净的。”",
+      "vi": "Martha lườm một cái: \"Tất nhiên, ta đâu có ngu — Nhiệm vụ của ta chỉ là đưa các ngươi đến đây và trì hoãn thời gian một chút, chứ không có ý định dùng hai con tàu ma song sinh để tiêu diệt cả hạm đội của Frost trong gương. Chúng không thể bị giết sạch được đâu.\""
+    },
+    {
+      "id": 6,
+      "cn": "劳伦斯点了点头，转身看向自己身后。",
+      "vi": "Lawrence gật đầu, quay người nhìn về phía sau lưng mình."
+    },
+    {
+      "id": 7,
+      "cn": "异常077正蹲在甲板上，摆弄着一根不知道从哪找到的绳索，时不时还抬起头，观察一下白橡木号的烟囱和旗杆，看起来还挺困扰。",
+      "vi": "Dị thường 077 đang ngồi xổm trên boong, nghịch ngợm với một sợi dây thừng không rõ tìm ở đâu ra, thỉnh thoảng lại ngẩng đầu lên, quan sát ống khói và cột cờ của Tàu Sồi Trắng, trông có vẻ khá bối rối."
+    },
+    {
+      "id": 8,
+      "cn": "“你们这个时代的人已经不流行把犯了错误的水手挂在桅杆上了吗？”这干尸疑惑地嘀咕道。",
+      "vi": "\"Người thời đại của các ngươi không còn phổ biến việc treo những thủy thủ phạm lỗi lên cột buồm nữa sao?\" Xác khô này lẩm bẩm đầy nghi hoặc."
+    },
+    {
+      "id": 9,
+      "cn": "“还惦记你那绞索呢？”劳伦斯顿时扬起眉毛，语气不善地说道，“放下绳子，去找大副领一把弯刀和枪支弹药，我们准备上岸了。”",
+      "vi": "\"Vẫn còn nhớ đến sợi dây thòng lọng của ngươi à?\" Lawrence lập tức nhướng mày, giọng điệu không mấy thiện cảm, \"Đặt dây xuống, đi tìm Đại phó nhận một thanh đao cong và súng đạn. Chúng ta chuẩn bị lên bờ.\""
+    },
+    {
+      "id": 10,
+      "cn": "“以前往脖子上一套我就睡过去了啊，怎么不管用呢……”异常077仍然在那困惑地嘀咕着，随后才突然反应过来，“啊？上岸？！您这次还要带着我？”",
+      "vi": "\"Trước đây chỉ cần quàng lên cổ là ta ngủ thiếp đi ngay, sao giờ không có tác dụng nữa nhỉ...\" Dị thường 077 vẫn lẩm bẩm đầy困惑, rồi bỗng nhiên tỉnh ngộ, \"Hả? Lên bờ?! Lần này ngài cũng muốn mang ta theo sao?\""
+    },
+    {
+      "id": 11,
+      "cn": "“邪门的异常去对付邪门的城邦，这很合适，”劳伦斯一脸严肃，“我们要通过第二水路进入寒霜深处——别浪费时间了，去领你的武器。”",
+      "vi": "\"Dùng dị thường quỷ dị để đối phó với thành bang quỷ dị, điều đó rất hợp lý,\" Lawrence nghiêm mặt, \"Chúng ta sẽ đi qua Tuyến đường thủy số hai để tiến vào sâu bên trong Frost — Đừng lãng phí thời gian, đi nhận vũ khí của ngươi đi.\""
+    },
+    {
+      "id": 12,
+      "cn": "水手怔了一下，紧接着反应过来，立刻起身：“是，船长！”",
+      "vi": "Thủy thủ sững người một chút, rồi lập tức phản ứng lại, vội vàng đứng dậy: \"Dạ, Thuyền trưởng!\""
+    },
+    {
+      "id": 13,
+      "cn": "白橡木号渐渐靠近了那片虚实反相的黑暗，靠近了那倒映在海面中的灯火，一支精锐强悍的陆战队伍则已经集合在劳伦斯身后。",
+      "vi": "Tàu Sồi Trắng dần tiến gần hơn đến vùng bóng tối đảo ngược hư thực, tiến gần hơn đến những ánh đèn phản chiếu trên mặt biển. Một đội quân bộ binh tinh nhuệ và thiện chiến đã tập hợp phía sau Lawrence."
+    },
+    {
+      "id": 14,
+      "cn": "大副格斯却没有在队伍中，而是被劳伦斯安排留在船上。",
+      "vi": "Đại phó Gus không có mặt trong đội hình, mà được Lawrence sắp xếp ở lại trên tàu."
+    },
+    {
+      "id": 15,
+      "cn": "老船长一脸严肃地做着安排：“之后会有一场恶战，港口附近所有的赝品战舰都会反应过来并进攻白橡木和黑橡木号，你要留在船上指挥战斗——尽可能拖够久的时间，拖不住了就和玛莎一起撤退。”",
+      "vi": "Lão thuyền trưởng nghiêm nghị phân công: \"Sắp tới sẽ là một trận ác chiến. Tất cả chiến hạm giả mạo quanh cảng sẽ phản ứng và tấn công Tàu Sồi Trắng cùng Tàu Sồi Đen. Anh phải ở lại trên tàu chỉ huy chiến đấu — cố gắng kéo dài thời gian càng lâu càng tốt, nếu không trụ nổi thì rút lui cùng Martha.\""
+    },
+    {
+      "id": 16,
+      "cn": "“我明白，”格斯点了点头，但还是有些不放心地看了一眼正在劳伦斯身后摆弄自己新领到的武器的“水手”，“不过……他真的可靠吗？”",
+      "vi": "\"Tôi hiểu,\" Gus gật đầu, nhưng vẫn lo lắng liếc nhìn \"thủy thủ\" đang fidget với vũ khí mới nhận phía sau Lawrence, \"nhưng... hắn ấy thực sự đáng tin cậy sao?\""
+    },
+    {
+      "id": 17,
+      "cn": "劳伦斯回头看了一眼，异常077－水手也正好抬起头来，这干尸腰间挎着一把弯刀，却将手中的步枪和子弹袋扔到了一旁的木桶上，嘴里嘀嘀咕咕：“我带着弯刀就行了，这玩意儿我不会用。”",
+      "vi": "Lawrence quay đầu lại, dị thường 077 – Thủy thủ cũng vừa ngẩng mặt lên. Xương khô này đeo một thanh đao cong bên hông, nhưng lại ném khẩu súng trường và túi đạn xuống thùng gỗ bên cạnh, lẩm bẩm: \"Mang đao cong là đủ, thứ này tôi không biết dùng.\""
+    },
+    {
+      "id": 18,
+      "cn": "“你随意，如果你觉得一把弯刀就足够让你应付镜像城邦的第二水路的话，”劳伦斯随口说道，“不会用枪的人拿到枪确实只有反效果。”",
+      "vi": "\"Cứ tùy anh, nếu anh nghĩ một thanh đao cong là đủ để đối phó với tuyến đường thủy thứ hai của Thành phố Gương,\" Lawrence nói bâng quơ, \"người không biết dùng súng mà cầm súng thì chỉ có tác dụng ngược.\""
+    },
+    {
+      "id": 19,
+      "cn": "水手想了想，还是没有碰那支步枪，而是来到一旁存放武器的箱子前，又从里面拿了一把弯刀挂在腰带上。",
+      "vi": "Thủy thủ suy nghĩ một lúc, vẫn không chạm vào khẩu súng trường, mà đi đến chiếc rương chứa vũ khí bên cạnh, lại lấy thêm một thanh đao cong khác đeo vào thắt lưng."
+    },
+    {
+      "id": 20,
+      "cn": "劳伦斯没有说什么，只是低下头，看了一眼自己的手掌。",
+      "vi": "Lawrence không nói gì, chỉ cúi đầu nhìn bàn tay mình."
+    },
+    {
+      "id": 21,
+      "cn": "他慢慢用力，握拳，张开，他调整着自己的呼吸，生疏地在脑海中勾勒着一艘燃烧着幽灵烈焰、灵体之帆高扬的舰船的幻影，回忆着那股烈焰焚身，躯体在火焰中转化的感受。",
+      "vi": "Hắn từ từ siết chặt, nắm đấm, rồi mở ra, điều chỉnh hơi thở, vụng về phác họa trong đầu hình bóng một con tàu đang cháy trong ngọn lửa ma quái, cánh buồm linh thể tung bay, hồi tưởng cảm giác ngọn lửa thiêu đốt thân xác, thể xác chuyển hóa trong biển lửa."
+    },
+    {
+      "id": 22,
+      "cn": "良久，他才看到自己的掌纹中浮现出了一抹幽幽的绿色，细小的火苗缓缓在那纹路中流淌。",
+      "vi": "Một lúc lâu sau, hắn mới thấy một vệt xanh nhạt hiện lên trên lòng bàn tay, những ngọn lửa nhỏ li ti từ từ chảy dọc theo đường vân."
+    },
+    {
+      "id": 23,
+      "cn": "脚下的甲板传来轻微震动，白橡木号开始制动，船舷外那片朦胧的黑暗已近在咫尺，而在胸口的小镜子里则传来了玛莎的声音——",
+      "vi": "Sàn tàu rung lên nhẹ, Tàu Sồi Trắng bắt đầu hãm lại, vùng bóng tối mờ mịt ngoài mạn tàu đã ở ngay trước mắt, và trong chiếc gương nhỏ trước ngực, giọng nói của Martha vang lên —"
+    },
+    {
+      "id": 24,
+      "cn": "“注意，船很快靠岸，随后我会再次反相并解除双生投影，你们从左侧跳上码头，然后直行，我会指路。”",
+      "vi": "\"Chú ý, tàu sắp cập bến. Sau đó tôi sẽ đảo pha lần nữa và gỡ bỏ hình chiếu song sinh. Các người nhảy lên bến từ phía bên trái, rồi đi thẳng, tôi sẽ chỉ đường.\""
+    },
+    {
+      "id": 25,
+      "cn": "“我准备好了。”劳伦斯轻轻呼了口气，慢慢来到船舷旁。",
+      "vi": "\"Tôi đã sẵn sàng.\" Lawrence thở nhẹ, từ từ bước đến bên mạn tàu."
+    },
+    {
+      "id": 26,
+      "cn": "“我也准备好了！”异常077也紧跟在船长身后，嘶哑暗沉的嗓音中竟带着一丝兴奋与期待，“上岸！战斗！海盗来啦！”",
+      "vi": "\"Tôi cũng sẵn sàng!\" Dị thường 077 cũng bám sát sau thuyền trưởng, giọng khàn đặc lại mang chút kích động và mong đợi, \"Lên bờ! Chiến đấu! Hải tặc đến rồi!\""
+    },
+    {
+      "id": 27,
+      "cn": "“我们不是海盗，”劳伦斯回头看了这干尸一眼，“我们是荣誉的海员。”",
+      "vi": "\"Chúng ta không phải hải tặc,\" Lawrence quay lại nhìn bộ xương khô, \"chúng ta là những thủy thủ danh dự.\""
+    },
+    {
+      "id": 28,
+      "cn": "“靠岸，”玛莎的声音几乎同时从镜子中传来，“三，二，一……反相！”",
+      "vi": "\"Cập bến,\" giọng Martha gần như đồng thời vang lên từ gương, \"ba, hai, một... đảo pha!\""
+    },
+    {
+      "id": 29,
+      "cn": "瞬间，光影变化，虚实互换。",
+      "vi": "Trong khoảnh khắc, ánh sáng và bóng tối biến đổi, hư và thực hoán vị."
+    },
+    {
+      "id": 30,
+      "cn": "劳伦斯周围的一切都仿佛剧烈闪烁了一下，紧接着，是海中的倒影上升，眼前的黑暗逆转，就如瞬间穿过了一个不可见的镜面，他面前出现了寒霜的码头与栈桥，而始终萦绕在周围的、仿佛浸润在海水中的那种潮湿阴冷感也瞬间消散不见！",
+      "vi": "Mọi thứ xung quanh Lawrence như chập chờn dữ dội, rồi bóng phản chiếu dưới mặt nước dâng lên, bóng tối trước mắt đảo ngược, tựa như xuyên qua một tấm gương vô hình trong chớp mắt. Bến cảng và cầu栈 của Frost hiện ra trước mặt, còn cảm giác ẩm ướt,阴 lạnh như thấm đẫm nước biển bao trùm quanh anh cũng tan biến tức thì!"
+    },
+    {
+      "id": 31,
+      "cn": "下一秒，他又看到白橡木号旁边的海面上突兀地浮现出了一片黑影，黑橡木号的剪影从黑影中飞快浮现。",
+      "vi": "Giây tiếp theo, anh thấy một mảng bóng đen đột ngột hiện lên trên mặt biển cạnh Tàu Sồi Trắng, và bóng dáng Tàu Sồi Đen nhanh chóng trồi lên từ trong bóng tối ấy."
+    },
+    {
+      "id": 32,
+      "cn": "光影反相之后，黑橡木号同时解除了和白橡木号互为倒影的状态，转而以双生战舰的方式出现在海面上，准备与自己的姊妹舰协同作战。",
+      "vi": "Sau khi ánh sáng và bóng tối đảo ngược, Tàu Sồi Đen đồng thời thoát khỏi trạng thái là hình phản chiếu của Tàu Sồi Trắng, chuyển sang xuất hiện trên mặt biển như một chiến hạm song sinh, sẵn sàng phối hợp tác chiến với tàu chị em."
+    },
+    {
+      "id": 33,
+      "cn": "一瞬间，码头上出现了一道道灯柱，远方的街头巷尾警笛鸣响，混乱的风在港口呜咽呼啸，更有战舰仓促开炮的声音从远方响起，如同一片混乱的雷鸣。",
+      "vi": "Trong khoảnh khắc, những cột đèn bật sáng trên bến cảng, tiếng còi báo động từ các ngóc ngách xa xôi vang lên, gió hỗn loạn rít gào qua cảng, cùng với tiếng đại bác vội vã bắn từ xa vọng lại, tựa như một trận sấm sét hỗn mang."
+    },
+    {
+      "id": 34,
+      "cn": "反应来得这么快？！",
+      "vi": "Phản ứng nhanh đến vậy sao?!"
+    },
+    {
+      "id": 35,
+      "cn": "劳伦斯心中一惊，但反应丝毫不慢，他一脚将绳梯踢下，第一个冲了出去：“出发！”",
+      "vi": "Lawrence giật mình trong lòng, nhưng hành động không hề chậm trễ. Anh đá mạnh thang dây xuống, là người đầu tiên xông ra: \"Xuất phát!\""
+    },
+    {
+      "id": 36,
+      "cn": "由十几名精干水手组成的陆战队伍冲上了码头，沿着玛莎提示的路线冲向远方的路口，劳伦斯一马当先。",
+      "vi": "Đội bộ binh gồm hơn mười thủy thủ tinh nhuệ lao lên bến, chạy theo tuyến đường mà Martha chỉ dẫn hướng về ngã tư xa xa, Lawrence dẫn đầu."
+    },
+    {
+      "id": 37,
+      "cn": "寒风在耳旁呼啸，远方的警笛与枪炮声带着一种断续扭曲的质感，在混沌昏暗的天光下，劳伦斯一手紧握左轮，一手提着利剑，狂奔在这镜像扭曲的幽灵城邦，玛莎的声音则不断传来——",
+      "vi": "Gió lạnh rít bên tai, tiếng còi báo động và súng đạn từ xa mang theo chất lượng đứt quãng, méo mó. Dưới ánh trời hỗn mang u ám, Lawrence một tay siết chặt súng lục, một tay cầm kiếm dài, chạy điên cuồng trong thành phố ma quái bị biến dạng như gương. Giọng nói của Martha không ngừng truyền đến—"
+    },
+    {
+      "id": 38,
+      "cn": "“前面的路口，左转，绕开岗亭……直行，走右边的小巷，入口在尽头……”",
+      "vi": "\"Ngã tư phía trước, rẽ trái, tránh trạm gác... đi thẳng, vào con hẻm nhỏ bên phải, lối vào ở cuối đường...\""
+    },
+    {
+      "id": 39,
+      "cn": "身后，是水手们急促纷乱的脚步，手中，是值得信赖的武器，耳旁，是爱人配合无间的声音。",
+      "vi": "Phía sau là tiếng bước chân gấp gáp, hỗn loạn của thủy thủ; trong tay là vũ khí đáng tin cậy; bên tai là giọng nói phối hợp ăn ý của người yêu."
+    },
+    {
+      "id": 40,
+      "cn": "劳伦斯越跑越快，恍惚间，他仿佛感觉这几十年积累下来的苍老与疲惫都从这具躯体中远去了，他感觉自己的心脏如年轻人一般跳动着，血管中奔涌着和年富力强时一样的鲜血——那个肆意昂扬的岁月回到了他的脑海。",
+      "vi": "Lawrence chạy ngày càng nhanh. Trong khoảnh khắc mơ hồ, anh cảm thấy sự già nua và mệt mỏi tích tụ suốt mấy chục năm qua đang rời khỏi cơ thể này. Anh cảm thấy trái tim mình đập mạnh như người trẻ, máu trong mạch tuôn trào như thời còn tráng kiện—những năm tháng cuồng nhiệt, kiêu hãnh ấy đã quay lại trong đầu anh."
+    },
+    {
+      "id": 41,
+      "cn": "回来了，都回来了。",
+      "vi": "Đã trở lại, tất cả đều trở lại."
+    },
+    {
+      "id": 42,
+      "cn": "他向前迈步，摆动双臂，幽幽的绿色火焰如幻影般在他身后浮现，而在他身旁，身后，一个个水手身上亦开始浮现出绿色的火焰，一个个血肉之躯在火焰中映照出如幽灵般虚幻的质感。",
+      "vi": "Anh bước về phía trước, vung hai cánh tay. Ngọn lửa xanh thẫm như ảo ảnh hiện ra phía sau lưng anh. Bên cạnh, phía sau, từng thủy thủ cũng bắt đầu hiện ra ngọn lửa xanh, từng thân xác thịt máu trong lửa phản chiếu chất liệu hư ảo như ma quỷ."
+    },
+    {
+      "id": 43,
+      "cn": "异常077鬼哭狼嚎般的声音从旁响起：“船长！我怕！”",
+      "vi": "Tiếng gào thét như quỷ khóc sói gào của Dị thường 077 vang lên bên cạnh: \"Thuyền trưởng! Tôi sợ!\""
+    },
+    {
+      "id": 44,
+      "cn": "“怕就靠拢队伍！”劳伦斯咧开嘴角，声音中带着莫名的愉快，“这座城挡不住我们！”",
+      "vi": "\"Sợ thì bám sát đội hình!\" Lawrence nhe răng cười, giọng nói mang theo niềm vui khó hiểu, \"Thành phố này không ngăn nổi chúng ta!\""
+    },
+    {
+      "id": 45,
+      "cn": "异常077一边跟着劳伦斯往前狂奔一边继续鬼哭狼嚎：“我怕的就是你们！”",
+      "vi": "Dị thường 077 vừa chạy theo Lawrence vừa gào thét thảm thiết: “Tôi sợ nhất chính là các người!”"
+    },
+    {
+      "id": 46,
+      "cn": "“那你就努力适应吧——我不退休了，你也别想！”",
+      "vi": "“Vậy thì cố mà thích nghi đi — Tôi không nghỉ hưu, anh cũng đừng hòng!”"
+    },
+    {
+      "id": 47,
+      "cn": "劳伦斯愉快地大声说道，他丝毫不介意自己的声音会暴露队伍的行踪，不担心这大大咧咧在街头狂奔的行为会引来这城邦的“守卫”。",
+      "vi": "Lawrence lớn tiếng nói với vẻ sảng khoái, hắn chẳng hề bận tâm việc giọng nói của mình sẽ tiết lộ tung tích đội ngũ, cũng chẳng lo lắng việc chạy rầm rộ trên phố sẽ gọi đến “lính gác” của thành bang này."
+    },
+    {
+      "id": 48,
+      "cn": "因为从一开始，这就不可能是什么“潜入”——当不速之客踏入这座镜像之城的瞬间，这座活着的城市就已经反应过来了。",
+      "vi": "Bởi ngay từ đầu, đây vốn không phải là một cuộc “thâm nhập” — Khoảnh khắc kẻ không mời mà đến đặt chân vào thành phố gương này, tòa thành phố sống đã lập tức phản ứng."
+    },
+    {
+      "id": 49,
+      "cn": "街上慢慢弥漫起了雾气，诡异昏暗的雾气中，有什么影影绰绰的东西在从中浮现。",
+      "vi": "Sương mù dần lan khắp đường phố, trong làn sương u ám quỷ dị, những bóng hình mờ ảo đang dần hiện ra."
+    },
+    {
+      "id": 50,
+      "cn": "“街上起雾了！”他大声喊道，“玛莎，这正常吗？”",
+      "vi": "“Trên phố đang lên sương!” Hắn hét lớn, “Martha, chuyện này bình thường sao?”"
+    },
+    {
+      "id": 51,
+      "cn": "“雾是临界的标识，雾中的镜子最难辨虚实——继续向前，别在意这些从现实世界弥漫过来的雾，就在前面。”",
+      "vi": "“Sương là dấu hiệu của ranh giới, gương trong sương khó phân biệt thật giả nhất — Cứ tiến về phía trước, đừng để ý đến làn sương đang tràn từ thế giới thực này, nó ở ngay phía trước.”"
+    },
+    {
+      "id": 52,
+      "cn": "“好！”",
+      "vi": "“Vâng!”"
+    },
+    {
+      "id": 53,
+      "cn": "劳伦斯高声回应，带领着水手们冲向那片迷雾，而在雾中，一个又一个摇晃扭曲的身影站了起来，它们有着畸形的躯体，数量错误的眼睛，它们在雾中嘶吼呢喃，摇摇晃晃地走来。",
+      "vi": "Lawrence đáp lời lớn tiếng, dẫn dắt thủy thủ đoàn xông vào màn sương mù, và trong sương, từng bóng hình vặn vẹo, chao đảo đứng dậy, chúng có thân hình dị dạng, số lượng mắt sai lệch, chúng gào thét thì thầm trong sương, lảo đảo bước tới."
+    },
+    {
+      "id": 54,
+      "cn": "劳伦斯抬起了手中枪口，然而在他和水手们开枪之前，一连串密集的枪声却又从雾的另一端响起。",
+      "vi": "Lawrence giương nòng súng lên, nhưng trước khi hắn và thủy thủ kịp nổ súng, một loạt tiếng súng dồn dập lại vang lên từ phía bên kia màn sương."
+    },
+    {
+      "id": 55,
+      "cn": "一台如同蜘蛛般的蒸汽步行机突兀地出现在雾中，全副武装的城邦卫队士兵在步行机周围筑起了街垒，士兵手中的步枪和蒸汽步行机顶端安置的枪塔喷吐着烈焰，瞬间将雾中的怪物撕成碎片。",
+      "vi": "Một cỗ máy bộ hành hơi nước giống như con nhện bỗng nhiên xuất hiện trong sương, lính vệ binh thành bang trang bị đầy đủ dựng hàng rào chắn quanh cỗ máy, súng trường trong tay lính và tháp súng trên đỉnh máy bộ hành phun lửa, lập tức xé xác quái vật trong sương thành từng mảnh."
+    },
+    {
+      "id": 56,
+      "cn": "劳伦斯从这交战区域的边缘跑过，他错愕地看向那些突然出现的城邦卫队，然而下一秒，那些士兵与蒸汽步行机便又消失在浓雾中，原地只留下一堆凌乱的瓦砾。",
+      "vi": "Lawrence chạy qua rìa khu vực giao tranh, hắn sững sờ nhìn những lính vệ binh thành bang vừa xuất hiện, nhưng chỉ một giây sau, những tên lính và cỗ máy bộ hành lại biến mất trong sương mù dày đặc, chỉ để lại đống gạch vụn lộn xộn tại chỗ."
+    },
+    {
+      "id": 57,
+      "cn": "“到了，下水道入口——下面走到尽头有一部升降机，直达第二水路！”",
+      "vi": "“Đến nơi rồi, cửa vào cống ngầm — Đi xuống đến cuối đường có một thang máy, đi thẳng đến tuyến đường thủy thứ hai!”"
+    }
+  ]
+}

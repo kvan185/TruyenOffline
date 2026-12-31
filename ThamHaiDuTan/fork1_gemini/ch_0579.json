@@ -1,0 +1,17 @@
+{
+  "id": 579,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "38": {
+      "issue": "Lọt tiếng Anh 'gesticulate' trong câu tiếng Việt.",
+      "suggestion": "phần đầu thìa khua khoắn trước mặt con búp bê."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Giữ nguyên tiếng Anh '容器' thay vì dịch nghĩa, đoạn VI có cụm 'các 容器 chứa thực phẩm' lọt tiếng Trung.",
+      "suggestion": "Sau đó, cô lại bắt đầu kiểm tra các vật chứa thực phẩm khác..."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 230,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi dịch từ: cụm '留在船长' trong tiếng Trung (do lỗi gõ phin-yin của tác giả, thực tế phải là 留在船上) đã bị dịch sai thành 'trên tàu' nhưng làm méo nghĩa phần trước 'đều ở lại trên tàu' (lặp từ, thực tế ý là để lại ở trên tàu)",
+      "suggestion": "còn để thuyền phó và toàn bộ thủy thủ đoàn ở lại trông tàu."
+    },
+    "14": {
+      "issue": "Lỗi dịch sót cụm số '异常203' trong câu gốc (chữ 异常 ở đây là dị thường, 203 là mã lỗi hoặc chi tiết lỗi đánh máy của tác giả không cần dịch cứng, nhưng bản dịch bỏ sót hoàn toàn khiến câu văn cụt lủn)",
+      "suggestion": "cố tìm ra bất kỳ điểm bất thường nào để giải thích cho sự dị thường vừa rồi."
+    },
+    "24": {
+      "issue": "Dịch chưa chuẩn từ '触感' (xúc cảm/cảm giác xúc giác) thành 'chất xúc'.",
+      "suggestion": "Đổi 'chất xúc' thành 'xúc cảm' hoặc 'cảm giác'."
+    },
+    "29": {
+      "issue": "Dịch sai nghĩa cụm '前因后果' (ngọn nguồn/đầu đuôi sự việc) thành 'tiền nhân hậu quả'.",
+      "suggestion": "Đổi 'tiền nhân hậu quả' thành 'đầu đuôi sự việc'."
+    }
+  }
+}

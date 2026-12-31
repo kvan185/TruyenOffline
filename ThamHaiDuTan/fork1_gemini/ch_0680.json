@@ -1,0 +1,53 @@
+{
+  "id": 680,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 5,
+  "flagged_count": 11,
+  "flagged": {
+    "16": {
+      "issue": "Còn sót chữ Hán; Lỗi dính chữ giữa tên riêng và tiếng Việt",
+      "suggestion": "Talan El đột nhiên cảm thấy một tia bất an: “... Ngươi nhìn ta làm gì?”"
+    },
+    "17": {
+      "issue": "Lỗi hiển thị dấu sao do markdown",
+      "suggestion": "“Nếu lần này mặt trời lại xảy ra sự cố, ngươi phải nằm yên trên giường — hành động liều lĩnh của ngươi lần trước đã ảnh hưởng đến cả bài kiểm tra an toàn của Học viện.”"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lỗi dính chữ giữa tên riêng và tiếng Việt",
+      "suggestion": "“Đồ vớ vẩn! Đĩa đệm thắt lưng của ta sắp chèn lên xương chậu rồi, ta còn đi đâu được nữa!” Talan El lập tức trừng mắt, nếu không phải vì thắt lưng thực sự không cho phép, ông ta dường như muốn bay lên cắn người, “Ngươi nghĩ ta thích bay nhảy trên tường, leo trèo giữa giảng đường và tháp chuông sao?”"
+    },
+    "19": {
+      "issue": "Lỗi hiển thị dấu sao do markdown",
+      "suggestion": "Tuy nhiên, nghe vậy, Ted Riel lại lắc đầu: “... Kinh nghiệm cho ta biết, thoát vị đĩa đệm không thể hoàn toàn ngăn cản sự tò mò của ngươi — chỉ cần mục tiêu có đủ giá trị nghiên cứu, ngươi có thể bò dậy từ giường bệnh.”"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Cụm 'chúng nghe có vẻ rất kích động' sai nghĩa chữ '激动人心' (làm rung động lòng người / hào hứng), và 'thành phần chủ quan' chưa tự nhiên.",
+      "suggestion": "Nói thật, chúng nghe có vẻ rất hào hứng, nhưng chỉ cần bình tĩnh suy nghĩ lại, sẽ nhận ra trong đó có quá nhiều quyết định vội vàng, cùng những suy diễn chủ quan..."
+    },
+    "43": {
+      "issue": "Dùng từ 'năng lượng' cho '精力' ở ngữ cảnh này là lạm dụng từ gốc, tiếng Việt thường dùng 'tâm sức' hoặc 'thời gian và tâm sức'.",
+      "suggestion": "và cũng có thêm tâm sức để sàng lọc, xử lý tình báo liên quan đến biên giới..."
+    },
+    "44": {
+      "issue": "Câu hỏi phủ định 'cô không có chuyện gì muốn nói...' dễ gây hiểu lầm ngược ý với nguyên tác 'cô chẳng phải có chuyện muốn nói...'.",
+      "suggestion": "Chẳng phải cô có chuyện muốn nói với ngài Frem sao?"
+    },
+    "45": {
+      "issue": "Lỗi chính tả tên riêng: 'Fream' không khớp với từ khóa đã khóa trong từ điển là '弗雷姆=Frem'.",
+      "suggestion": "Giáo hoàng Truyền Hỏa Frem"
+    }
+  }
+}

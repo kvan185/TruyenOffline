@@ -1,0 +1,53 @@
+{
+  "id": 367,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "11": {
+      "issue": "Dùng từ 'Hàng Giả' viết hoa và trong ngoặc kép ở giữa câu văn xuôi tiếng Việt trông giống dịch máy thô, không tự nhiên.",
+      "suggestion": "bản sao"
+    },
+    "15": {
+      "issue": "Lỗi dịch tên đường: '壁炉大街' nghĩa là phố Lò Sưởi, dịch thành 'phố Lửa Lửa' là sai nghĩa và ngớ ngẩn.",
+      "suggestion": "số 42 phố Lò Sưởi"
+    },
+    "22": {
+      "issue": "Dịch nhầm '守门人' (Thủ Môn Nhân) thành 'Người Thủ Vệ'",
+      "suggestion": "như thể muốn lao vào vị Thủ Môn Nhân trước mặt."
+    },
+    "26": {
+      "issue": "Dùng từ 'hàng giả' chưa phù hợp bằng 'đồ giả' hoặc 'bản sao' (vì phía trên đã dùng bản sao)",
+      "suggestion": "nhận ra bản chất của ‘bản sao’ kia"
+    },
+    "39": {
+      "issue": "Dịch '地漏' (phễu thu sàn/lỗ thoát nước) thành 'rãnh thoát nước' chưa chính xác",
+      "suggestion": "Cô nhanh chóng tiến đến bên phễu thoát nước"
+    },
+    "44": {
+      "issue": "Lệch xưng hô/đại từ: '守门人' ở các câu khác dịch là Thủ Môn, ở đây dịch 'Người Giữ Cửa' và 'Ngài' chưa nhất quán với hệ thống từ xưng hô.",
+      "suggestion": "“Tuân lệnh! Thưa ngài Thủ Môn!”"
+    },
+    "49": {
+      "issue": "Lệch xưng hô: '守门人阁下' ở đây dịch 'Thưa ngài Thủ Môn!' trong khi câu 44 dịch 'Ngài Người Giữ Cửa'. Cần thống nhất 'Thủ Môn'.",
+      "suggestion": "\"Thưa ngài Thủ Môn! Chúng tôi tìm thấy thứ này!\""
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "54": {
+      "issue": "'正品' dịch là 'hàng chính chủ' nghe hiện đại và văn nói đời thường, không phù hợp văn cảnh nghiêm túc/trinh thám kỳ bí.",
+      "suggestion": "\"...Là hàng chuẩn từ thời đó, phần đế điêu khắc có dấu niêm phong chống giả đặc biệt,\""
+    },
+    "59": {
+      "issue": "'Thủ Môn' ở đây lặp lại, trong khi hệ thống tước hiệu đôi khi dùng 'Thủ Môn' hoặc 'Người Thủ Vệ'. Tuy nhiên 'trong vài năm đảm nhiệm vai trò Thủ Môn' lặp từ Thủ Môn gần câu 49.",
+      "suggestion": "trong vài năm đảm nhiệm chức vụ này, Agatha..."
+    },
+    "62": {
+      "issue": "Từ 'biến dị' dùng chưa tự nhiên trong văn cảnh kỳ ảo/trinh thám, lậm cấu trúc Hán.",
+      "suggestion": "Thay 'biến dị' bằng 'biến cố' hoặc 'sự biến'."
+    }
+  }
+}

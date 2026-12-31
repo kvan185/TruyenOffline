@@ -1,0 +1,89 @@
+{
+  "id": 14,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 9,
+  "flagged_count": 20,
+  "flagged": {
+    "1": {
+      "issue": "Dịch cụm '苍鹰搏兔' thành 'Xanh Ưng Bốc Thỏ' là dịch thô kiểu convert, tên thế võ hoặc chiêu thức nên dịch thuần nghĩa hoặc Hán Việt chuẩn.",
+      "suggestion": "lấy thế 'Thương ưng bốc thỏ' từ trên không giáng xuống."
+    },
+    "5": {
+      "issue": "Từ '兹' ở đầu câu là từ tượng thanh tiếng kêu hoặc tiếng rít, dịch là 'Kẽm' là sai hoàn toàn.",
+      "suggestion": "Xoẹt, một bàn tay đeo găng sắt đâm sâu vào vai trái của nàng."
+    },
+    "17": {
+      "issue": "Dùng từ 'ding' lọt tiếng Anh vào văn phong võ hiệp.",
+      "suggestion": "phát ra một tiếng keng giòn tan."
+    },
+    "19": {
+      "issue": "Lỗi gõ sai chính tả 'Bách nhật chú cơ' (phải là trúc cơ theo đúng nguyên tác và thuật ngữ tu tiên/võ hiệp).; Cụm 'thuật thuật di chuyển' bị lặp từ 'thuật' và Hán Việt hóa hơi cứng.",
+      "suggestion": "lại chưa từng học khinh công hay bộ pháp,"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng Hán Việt '葛崇山' thành '葛 Chong Sơn'.; Dịch '灰衣人' thành 'Hài Nhân' là sai nghĩa (hài nhân là người lùn/trẻ con, phải là người mặc áo xám).",
+      "suggestion": "kẻ áo xám"
+    },
+    "24": {
+      "issue": "Dịch '灰衣人' thành 'Hài Nhân'.",
+      "suggestion": "kẻ áo xám"
+    },
+    "27": {
+      "issue": "Dịch '灰衣人' thành 'Hài Nhân'.",
+      "suggestion": "kẻ áo xám"
+    },
+    "29": {
+      "issue": "Dịch sai '分水刺' (Phân Thủy Thích - vũ khí dạng song thích) thành 'Phân Thủy Thập'. Và '灰衣人' thành 'Hài Nhân'.",
+      "suggestion": "Phân Thủy Thích ... kẻ áo xám"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng '葛崇山' thành '葛 Chong Sơn'.",
+      "suggestion": "Cát Sùng Sơn"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng '葛崇山' thành '葛 Chong Sơn'.",
+      "suggestion": "Cát Sùng Sơn"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng '葛崇山' thành '葛 Chong Sơn' (xuất hiện 2 lần).",
+      "suggestion": "Cát Sùng Sơn"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng '葛崇山' thành '葛 Chong Sơn'.",
+      "suggestion": "Cát Sùng Sơn"
+    },
+    "35": {
+      "issue": "Giang Chỉ Vi là nữ nhưng xưng 'tại hạ' nghe không hợp ngữ cảnh võ hiệp truyền thống bằng 'tiểu nữ' hoặc 'muội muội' hoặc đơn giản là 'chúng ta'.",
+      "suggestion": "chúng ta đều là đồng môn hậu bối"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng '葛崇山' thành '葛 Chong Sơn'.",
+      "suggestion": "Cát Sùng Sơn"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng '葛崇山' thành '葛 Chong Sơn'. Cụm 'nhân tài thi giáo' dịch lủng củng.",
+      "suggestion": "Cát Sùng Sơn ... dạy học trò theo năng lực"
+    },
+    "41": {
+      "issue": "Dịch cụm 'thỏ chết hồ bi' giữ nguyên Hán Việt nhưng không mượt trong ngữ cảnh tiếng Việt văn học",
+      "suggestion": "lại dâng lên một nỗi cảm thương thỏ chết cáo buồn"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '朗朗' trong câu 'trời xanh朗朗 ắt sẽ có báo ứng'",
+      "suggestion": "trời đất sáng sủa ắt sẽ có báo ứng!"
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Cụm từ 'thoát khỏi khổ hải bị đoạt tâm hoàn khống chế' bị lậm cấu trúc Hán, đọc ngược ngạo và lủng củng.",
+      "suggestion": "giải cứu Đàm Văn Bác khỏi bể khổ bị Đoạt Tâm Hoàn khống chế"
+    },
+    "63": {
+      "issue": "Cụm từ 'thoát khỏi khổ hải bị đoạt tâm hoàn khống chế' bị lậm cấu trúc Hán, đọc ngược ngạo và lủng củng.",
+      "suggestion": "giải cứu Ma Lương Hán khỏi bể khổ bị Đoạt Tâm Hoàn khống chế"
+    }
+  }
+}

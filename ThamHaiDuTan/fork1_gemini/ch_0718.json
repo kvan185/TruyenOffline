@@ -1,0 +1,37 @@
+{
+  "id": 718,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 4,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "“hồi sinh” lọc nghĩa chưa chuẩn với “活化” (hoạt hóa/trở nên có sống), dùng “hoạt hóa” hoặc “có dấu hiệu sống lại” hợp hơn.",
+      "suggestion": "hoạt hóa"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh' (Duncan)",
+      "suggestion": "Đổi 'anh' thành 'hắn' cho nhất quán với các câu trước và sau."
+    },
+    "41": {
+      "issue": "Còn sót dấu '**'; Còn sót ký tự markdown hoặc dấu chưa xử lý (núc núc trong ** và thì thầm)",
+      "suggestion": "Cô lẩm bẩm nhỏ, giống hệt như hồi nhỏ khi không muốn ngủ, cuộn mình trong chăn và thì thầm với “họ” —"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (怪不得) vào câu tiếng Việt",
+      "suggestion": "\"……Ra là trái tim của ta đã bị A Cẩu cắn vỡ từ năm đó... thảo nào lại lạnh đến thế…\""
+    },
+    "59": {
+      "issue": "Câu dịch bị lỗi lặp chữ vô nghĩa ở phần cuối",
+      "suggestion": "Ánh nắng xuyên qua cửa sổ, rọi lên bệ cửa sổ gỗ đã bong tróc sơn, chiếc ấm trên lò sưởi đang phát ra tiếng xèo xèo vui tai, mẹ đang bận rộn trong bếp, hương bánh quy nướng bay vào phòng khách, hôm nay bố không phải đi làm, chú ấy đang ngồi xổm bên bàn ăn để sửa cái bàn lúc nào cũng kêu cót cọt ấy, từ ngoài đường vọng lại tiếng chuông lanh lảnh của người đưa thư đạp xe qua ngã tư, cùng tiếng bánh xe ngựa nghiến trên đường đá."
+    }
+  }
+}

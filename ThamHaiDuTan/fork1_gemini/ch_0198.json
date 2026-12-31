@@ -1,0 +1,41 @@
+{
+  "id": 198,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 3,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Lỗi chính tả tiếng Việt: lọt chữ Hán '仪 thái' trong câu dịch",
+      "suggestion": "đoan trang ngồi thẳng lưng trước quầy hàng, dáng vẻ đoan trang..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Tên riêng Bảo tàng Búp bê Mây không khớp với nguyên tác 蔷薇人形馆 (Quán búp bê hoa hồng).",
+      "suggestion": "Nghiêm chỉnh, trang trọng tựa như một con búp bê lộng lẫy được trưng bày trong tủ kính của Quán búp bê hoa hồng."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Dịch từ '咳咳' (Khụ khụ) thành 'Hừm' làm mất âm thanh ho thực tế.",
+      "suggestion": "Khụ khụ"
+    },
+    "48": {
+      "issue": "Câu '那好吧，先谢谢你' dịch thành 'Vậy thì thôi' là sai nghĩa hoàn toàn (phải là 'Vậy được rồi / Thôi được').",
+      "suggestion": "Vậy được rồi, cảm ơn trước nhé…"
+    },
+    "51": {
+      "issue": "Đại từ xưng hô nhảy ngôi đoạn cuối: '叔叔？我叔叔不可怕啊' (Chú? Chú tôi có đáng sợ đâu) bị dịch nhầm thành 'Chú? Chú tôi có đáng sợ đâu' khi đang đối thoại trực tiếp.",
+      "suggestion": "Chú? Chú đâu có đáng sợ."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

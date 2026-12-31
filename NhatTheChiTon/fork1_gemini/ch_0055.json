@@ -1,0 +1,85 @@
+{
+  "id": 55,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 8,
+  "flagged_count": 19,
+  "flagged": {
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '多出' trong câu tiếng Việt.",
+      "suggestion": "Dò tìm một lúc, hắn thu tay phải về, trong lòng bàn tay đã có thêm một gói giấy dầu."
+    },
+    "24": {
+      "issue": "Dùng từ 'hung hăng' cho con chuột là không phù hợp văn cảnh võ hiệp, chữ 莽撞 ở đây nghĩa là lỗ mãng, hấp tấp, xông xáo.",
+      "suggestion": "Đúng lúc này, một con chuột già lỗ mãng từ trong hang lao ra, khiến Chân Tuệ giật mình lùi lại."
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'với' bị gõ nhầm thành 'v往著' (lọt tiếng Trung), và từ 'đâm thẳng' chưa chuẩn bằng 'lao vào/đụng vào' (撞).",
+      "suggestion": "“Súc Khí đại thành, hắn quả thật đã giấu đi thực lực…” Thấy thân hình và động tác của Chân Vĩnh, Mạnh Kỳ thở dài, vai trái hạ xuống, không hề né tránh mà lao thẳng vào lưỡi đao của Chân Vĩnh."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '不闪不避' trong câu tiếng Việt.",
+      "suggestion": "Chân Vĩnh cố tình bày nghi trận, tung ra chiêu thức bất ngờ, đang nghĩ rằng kẻ địch ẩn nấp trong rừng chắc chắn không kịp né tránh, tốt nhất là một chiêu kết liễu, nhưng kinh ngạc thấy một bóng người không né không tránh, đâm thẳng vào lưỡi đao."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '几' trong 'mang几分 ý thoát tục'.",
+      "suggestion": "Chân Tuệ bước lên, mặt mang nụ cười, an tĩnh thanh tịnh, tay phải thành thế Niệm Hoa phất ra, mang theo vài phần ý thoát tục."
+    },
+    "39": {
+      "issue": "Cấu trúc 'hắn chân phải bật ra' hơi lợn cợn, thuần Hán.",
+      "suggestion": "Tiếp đó, chân phải hắn bật ra, đá về phía Chân Tuệ, giới đao nghiêng sang, ung dung chém xuống, chỉ thẳng vào Mạnh Kỳ."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Dịch sót chữ Hán '鬼魅' thành 'quỷ魅'.",
+      "suggestion": "hình như quỷ mị"
+    },
+    "42": {
+      "issue": "Cụm từ 'giao cùi' là lỗi gõ phím hoặc Hán Việt ngọng nghĩa từ '身心渐渐交瘁' (thân tâm dần dần mệt mỏi kiệt quệ).",
+      "suggestion": "thân tâm dần kiệt quệ"
+    },
+    "47": {
+      "issue": "Lỗi gõ phím chữ 'kìm môn' thay vì 'tráo môn' (chỗ hiểm trên cơ thể, tương ứng với Kim Chung Tráo).; Lỗi gõ phím 'cứng đanh' thành 'cứng đanh đỡ lấy'.",
+      "suggestion": "cứng rắn đỡ lấy"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm chữ Trung Quốc chưa dịch: '看在'.",
+      "suggestion": "xét vì tình nghĩa chúng ta"
+    },
+    "59": {
+      "issue": "Từ 'qua loa ta' nghe cứng và chưa thuần Việt trong ngữ cảnh này.",
+      "suggestion": "đắp đổi / qua mặt / ứng phó với ta"
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' trong bản dịch.",
+      "suggestion": "Sắc mặt Chân Vĩnh biến đổi, xoay chuyển liền thở dài một tiếng: hoặc Ngay sau đó thở dài một tiếng:"
+    },
+    "61": {
+      "issue": "Dùng từ 'cười khẩy' (thường mang ý khinh bỉ, mỉa mai) chưa chuẩn xác với ngữ cảnh '呵呵笑了一声' (cười ha hả/cười xòa một tiếng).",
+      "suggestion": "Mạnh Kỳ cười ha hả một tiếng."
+    },
+    "66": {
+      "issue": "Câu dịch thiếu chủ ngữ và cụm '信号事物' (vật phẩm làm tín hiệu) dịch thành 'tín hiệu gì' bị thoát nghĩa.",
+      "suggestion": "Khi tuần tra trong tự viện, vốn không được phát vật phẩm tín hiệu."
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán '著' trong '往著外面'.",
+      "suggestion": "Chân Tuệ gật đầu, chuẩn bị đi ra ngoài."
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm từ tiếng Trung '頗為 đắc ý' chưa dịch hoàn toàn.",
+      "suggestion": "Thấy Mạnh Kỳ và Chân Tuệ đều nhìn mình, hắn vô cùng đắc ý nói:"
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Giữ nguyên cụm Hán Việt 'hóa腐朽thành thần kỳ' lộ từ chưa thuần Việt.",
+      "suggestion": "tuyệt kỹ có thể biến mục nát thành thần kỳ!"
+    },
+    "84": {
+      "issue": "Vế 'vọng về mơ hồ' cấu trúc hơi ngược và cứng.",
+      "suggestion": "tiếng hô lớn của Chân Tuệ mơ hồ truyền đến"
+    },
+    "85": {
+      "issue": "Xưng hô 'Đệ tử Chân Định' không đúng khi Chân Vĩnh đang nói chuyện với đồng môn ngang hàng (đạo hiệu đều bắt đầu bằng chữ Chân), nên gọi là 'Chân Định sư đệ'.",
+      "suggestion": "Chân Định sư đệ, Dịch Cân Kinh tuy đã rơi xuống vực sâu..."
+    }
+  }
+}

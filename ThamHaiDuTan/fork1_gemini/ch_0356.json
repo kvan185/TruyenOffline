@@ -1,0 +1,33 @@
+{
+  "id": 356,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 4,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'Ông ta' không nhất quán khi gọi Duncan.",
+      "suggestion": "Anh có lý trí, có thể giao tiếp, cư xử lịch sự — bên cạnh còn theo kèm vài “trợ lý”..."
+    },
+    "19": {
+      "issue": "Dịch nhầm từ '老人' (ông lão) thành 'người đàn ông trung niên', và dịch nhầm '撬棍' (cây cạy) thành 'cần bẩy'.",
+      "suggestion": "Anh nhìn về phía ông lão đang đeo dây thừng và cầm cây cạy, “Ý ông là, Nữ Hoàng Sương Giá có khả năng dự đoán tương lai ở một mức độ nhất định?”"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '手腕'",
+      "suggestion": "Duncan liếc nhìn Morris bên cạnh, lúc này gương mặt ông cũng lộ vẻ trầm ngâm, rồi hạ giọng nói: “Lịch sử ghi chép về Nữ hoàng Frost không nhiều, bởi phần lớn tư liệu đều thất lạc hoặc bị che giấu, sửa đổi có chủ đích trong cuộc nổi loạn ấy. Nhưng theo những gì tôi biết, không có bất kỳ ghi nhận nào về việc ‘Nữ hoàng là linh năng giả bẩm sinh’ hay ‘Nữ hoàng có khả năng tiên tri’. Tư liệu chỉ đề cập bà ấy cực kỳ thông minh và sở hữu thủ đoạn chính trị linh hoạt.”"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '手腕'",
+      "suggestion": "Cô ta chẳng hề thông minh, và hoàn toàn không biết thủ đoạn chính trị là gì — thậm chí cô ta còn chưa học được cách viết đúng chính tả từ đó."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

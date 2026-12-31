@@ -1,0 +1,33 @@
+{
+  "id": 200,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung '余光'",
+      "suggestion": "lại liếc nhìn bằng khóe mắt vào chuỗi hạt đá trên cổ tay."
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'",
+      "suggestion": "Nhưng ông vẫn đưa ra quyết định táo bạo đó."
+    },
+    "17": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'; Dịch nhầm '古董店' (tiệm đồ cổ) thành 'hiệu sách cổ'",
+      "suggestion": "Giờ đây, ông phải đến tiệm đồ cổ ấy — ba con đường cùng lúc, ít nhất cũng có thể nâng cao cơ hội thành công."
+    },
+    "29": {
+      "issue": "Câu tiếng Việt \"hơi nóng chặn kín lối đi, cảm giác tồi tệ của anh cuối cùng cũng được xác nhận\" cấu trúc hơi rối so với nguyên văn \"热气封堵了去路之后...\" (sau khi hơi nóng chặn đường, cảm giác tồi tệ mới được ấn chứng).",
+      "suggestion": "Xong chuyện trước mắt, nhưng trên mặt Morris không hề có chút thư giãn. Khi một rãnh sâu bất ngờ xuất hiện trong tầm nhìn, và đường ống hơi nước bên đường bỗng nổ tung, để rồi hơi nóng chặn kín lối đi, cảm giác tồi tệ của anh cuối cùng cũng được xác nhận."
+    },
+    "42": {
+      "issue": "Dùng từ ‘người đồng bào’ hơi thừa chữ ‘người’ (đồng bào nghĩa là cùng giống nòi/quê hương).",
+      "suggestion": "tạm coi là một nửa đồng bào của chúng tôi…"
+    },
+    "48": {
+      "issue": "Câu VI dịch cụm ‘从身侧座椅遮挡的角度’ chưa mượt và hơi khó hiểu.",
+      "suggestion": "Morris rút tay phải từ góc khuất bên cạnh ghế ngồi ra, khẩu súng lục vẫn còn nghi ngút khói xanh."
+    }
+  }
+}

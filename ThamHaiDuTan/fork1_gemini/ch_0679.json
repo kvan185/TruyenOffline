@@ -1,0 +1,57 @@
+{
+  "id": 679,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 6,
+  "flagged_count": 12,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '铲'",
+      "suggestion": "Rủi ro và biến số luôn là một phần không thể thiếu khi tiêu diệt cái ác và sự ô uế"
+    },
+    "26": {
+      "issue": "Dịch chưa sát nghĩa '第五方舟' (Phương Th舟 thứ Năm / Tàu thứ Năm)",
+      "suggestion": "Đổi 'Hộ Pháo thứ Năm' thành 'Phương Thuyền thứ Năm' hoặc 'Con tàu thứ Năm'."
+    },
+    "30": {
+      "issue": "Tên nhân vật không thống nhất trong bản dịch ('Ted Lyle' ở câu 23 nhưng sang câu 30 lại đổi thành 'Ted Riel')",
+      "suggestion": "Thống nhất dùng 'Ted Lyle' cho tất cả các câu."
+    },
+    "32": {
+      "issue": "Thiếu từ tính thời gian trong cấu trúc '十五分钟吃光' (ăn hết... trong mười lăm phút)",
+      "suggestion": "Đổi thành 'ăn sạch ba chiếc bánh cuốn cay xé lưỡi vùng Vịnh chỉ trong vòng mười lăm phút ngay trước mặt anh!'"
+    },
+    "33": {
+      "issue": "Lọt tiếng Anh 'writhing' chưa được dịch sang tiếng Việt",
+      "suggestion": "Đổi 'Tarlan El writhing trên giường' thành 'Tarlan El oằn mình trên giường'."
+    },
+    "34": {
+      "issue": "Tên nhân vật không thống nhất ('Ted Lyle' ở câu 23 nhưng ở câu 34 lại là 'Ted Riel')",
+      "suggestion": "Thống nhất dùng 'Ted Lyle'."
+    },
+    "36": {
+      "issue": "Dịch '巡礼方舟' thành 'Thuyền hành hương' chưa tương xứng với văn phong trước đó (thường gọi là phương thuyền/tụ tập phương thuyền)",
+      "suggestion": "Đổi 'Thuyền hành hương' thành 'Phương thuyền hành hương'."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Dính tên nhân vật tiếng Trung (Talan艾尔) và lỗi ngắt quãng trong bản dịch (từ **...)",
+      "suggestion": "Talan El gắng gượng chống người ngồi dậy, vừa nhăn mặt đau đớn vừa nhìn học trò trẻ tuổi đang đứng giữa phòng với vẻ mặt căng thẳng: \"Joshua, bình tĩnh lại — chuyện gì xảy ra vậy?\""
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Dính tên nhân vật tiếng Trung (Talan艾尔)",
+      "suggestion": "Vừa nói, cậu vừa đưa cuộn giấy dài in biểu đồ sóng đang cầm trên tay cho Talan El."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 842,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi dịch thừa từ 'nheo mắt' và lặp nghĩa 'hai con mắt tròn xoe'.",
+      "suggestion": "Alice mở to hai mắt nhìn chằm chằm từ bên cạnh..."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm tiếng Trung '坦然迎着邓肯的目光' chưa được dịch ở giữa câu.",
+      "suggestion": "\"Như cậu đã nói,\" con mắt khổng lồ đáng sợ ấy thản nhiên đón lấy ánh nhìn của Duncan, Mặt Trời Đen không còn che giấu gì nữa..."
+    },
+    "46": {
+      "issue": "Cấu trúc 'bị chặn lại ở phía bênKkia rào chắn' lủng củng và thừa ý.",
+      "suggestion": "ngăn chặn những 'tác động' độc hại, ăn mòn đối với nơi trú ẩn ở phía bên kia rào chắn — ở 'mặt sau'..."
+    }
+  }
+}

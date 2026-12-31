@@ -1,0 +1,57 @@
+{
+  "id": 666,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 12,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi chính tả: 'chính trực' viết là 'tr직' do OCR nhầm từ 正直 (zhèngzhí - ngay thẳng)",
+      "suggestion": "vừa cẩn trọng quan sát động tĩnh của cái Đầu Dê đang trừng mắt nhìn mình"
+    },
+    "18": {
+      "issue": "Dịch sai nghĩa: '梦境之颅' đã được quy ước là 'Sọ Mơ Mộng', ở đây dịch nhầm thành 'Sọ Khứu'.",
+      "suggestion": "Cái Đầu Dê nghi là “Sọ Mơ Mộng” nói một cách điềm tĩnh."
+    },
+    "28": {
+      "issue": "Dịch chưa chuẩn '梦境之颅'.",
+      "suggestion": "Sọ Mộng Mơ"
+    },
+    "31": {
+      "issue": "Dịch chưa chuẩn '梦境之颅'.",
+      "suggestion": "Sọ Mộng Mơ"
+    },
+    "32": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "33": {
+      "issue": "Dịch chưa chuẩn '梦境之颅'.",
+      "suggestion": "Sọ Mộng Mơ"
+    },
+    "35": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'Đầu Dên'.",
+      "suggestion": "Đầu Dê"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '残缺'",
+      "suggestion": "tàn khuyết và phân mảnh"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Cụm từ 'người khổng lồ mắt đơn độc màu trắng' đọc chưa mượt và thuần Việt, nên dùng 'gã khổng lồ một mắt trắng bệch'",
+      "suggestion": "Là gã khổng lồ một mắt trắng bệch đang cõng vùng đất vỡ vụn trong Á Không Gian!"
+    },
+    "59": {
+      "issue": "Dùng từ 'di cốt' cho một sinh thể đang sống/di chuyển (có mặt, có mắt) là chưa chính xác",
+      "suggestion": "lần này, Tàu Mất Tích lại gần như áp sát gương mặt của tên khổng lồ ấy mà từ từ trôi qua."
+    }
+  }
+}

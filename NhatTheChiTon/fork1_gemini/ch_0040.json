@@ -1,0 +1,101 @@
+{
+  "id": 40,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 10,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch tên riêng '琉璃塔' thành 'Lôi Ly Tháp' (sai âm, thực tế phải là Lưu Ly Tháp); chữ '心寂' bị dịch dở thành 'Tâm寂'.",
+      "suggestion": "Dưới chân Lưu Ly Tháp, nụ cười của Tâm Sịch lặng lẽ an nhiên..."
+    },
+    "2": {
+      "issue": "Cụm '不可一世' dịch thành 'bất nhất thế' là sai nghĩa và cứng nhắc.",
+      "suggestion": "Thế thì sao? Giết ngươi dư dả!” Dô Nhĩ Xát lạnh lùng nói, rồi vồ tới hợp thân công kích, quyền mang cuồng phong, điện chiếu trường không, hung hãn ngạo mạn vô cùng!"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Từ '和谐/祥和' bị dịch thành 'hòa hợp' nghe lậm văn phong hiện đại.",
+      "suggestion": "Tâm Tịch cười càng thêm đạm nhiên, giọng nói hư linh mà tĩnh lặng:"
+    },
+    "4": {
+      "issue": "Kinh Phật chuẩn: '泡影' dịch là 'bồng ảnh' sai nghĩa (phải là bọt bóng).",
+      "suggestion": "“Nhất thiết hữu vi pháp, như mộng huyễn bọt ảnh, như lộ diệc như điện, ứng tác như thị quan.”"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Động từ '拈花' (niêm hoa) bị dịch sai thành 'niếm hoa'.",
+      "suggestion": "Giọng nói không lớn, vang vọng khắp bốn phía, Tâm Tịch giơ tay phải lên, làm tư thế niêm hoa."
+    },
+    "6": {
+      "issue": "Lại lỗi '琉璃塔' thành 'Lôi Ly Tháp'; từ '冉冉' dịch thành 'rần rần' không hợp nghĩa.",
+      "suggestion": "Phía sau lưng hắn, Lưu Ly Phật Tháp từ từ tỏa sáng, từng đạo Phật quang rưới xuống, từng tiếng thiền âm phiêu miểu:"
+    },
+    "7": {
+      "issue": "Kinh Phật chuẩn: '泡影' dịch là 'bồng ảnh' sai nghĩa.",
+      "suggestion": "“Nhất thiết hữu vi pháp, như mộng huyễn bọt ảnh, như lộ diệc như điện, ứng tác như thị quan.”"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '坦然' chưa được dịch; '拈花' dịch sai thành 'niếm hoa'.",
+      "suggestion": "Xác thịt Tâm Tịch hoàn toàn tan rã, nơi hắn đứng chỉ còn lại thân ảnh nhạt nhòa, tay phải đang niêm hoa nhẹ nhàng phẩy ra, cười thuần khiết thản nhiên, không dính lấy một hạt bụi trần."
+    },
+    "14": {
+      "issue": "Kinh Phật chuẩn: '泡影' dịch là 'bồng ảnh' sai nghĩa.",
+      "suggestion": "“Nhất thiết hữu vi pháp, như mộng huyễn bọt ảnh, như lộ diệc như điện, ứng tác như thị quan.”"
+    },
+    "18": {
+      "issue": "Từ '火折子' dịch là 'hỏa chủy' không chính xác (hỏa chủy là dao đá lửa). Hỏa折子 là ống bùi nhùi/hỏa折.",
+      "suggestion": "Tề Chính Ngôn lấy từ trong ngực ra đá lửa và ống bùi nhùi, xua tan bóng tối, soi sáng khu vực xung quanh."
+    },
+    "19": {
+      "issue": "Dùng từ 'hẻm' cho '甬道' (dinh thự/mật đạo) là không hợp ngữ cảnh võ hiệp, nên dùng 'đường hầm' hoặc '甬道'.",
+      "suggestion": "Đây là một con đường hầm rộng chừng hai người, đá trên đỉnh nhô cao lởm chởm, vách đá hai bên thô ráp gồ ghề, phủ đầy rêu xanh."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Còn sót một đoạn tiếng Trung chưa dịch: '既然')",
+      "suggestion": "Vì địa hình của Thiếu Lâm Tự ở hai thế giới giống nhau đến vậy..."
+    },
+    "24": {
+      "issue": "Dịch chưa thoát nghĩa từ '火折子' (hỏa chiết tử - ống quẹt lửa cổ)",
+      "suggestion": "ống quẹt lửa"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Xưng hô lộn xộn, Trương Viễn Sơn gọi Tề Chính Ngôn là 'sư đệ' nhưng bản dịch lại viết 'sư huynh sẽ để sư đệ...'",
+      "suggestion": "...khi gặp phải những bí mật hoặc bảo vật mà chỉ một người có thể biết, ngươi sẽ để sư đệ Chân Định giết ta, hay không giết?"
+    },
+    "44": {
+      "issue": "Dùng 'di truyền chân ý' hay 'truyền thừa chân ý' (传承)? Cụm 'phong phạm sắc lạnh' Hán Việt lậm.",
+      "suggestion": "Chữ “A Nan” viết bằng Phạn văn uốn lượn như rồng, sắc bén như dao rìu, ẩn chứa vài phần sắc bén, lại tiềm tàng một chút thiền ý an nhiên nhạt nhòa. Ánh mắt Mạnh Kỳ bị cuốn hút, tay phải vươn ra, cố gắng chạm nhẹ lên đó."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Dùng 'di truyền chân ý' (遗传 - di truyền sinh học) cho văn học tiên hiệp là sai nghĩa hoàn toàn. Phải dùng 'truyền thừa chân ý'.",
+      "suggestion": "“Nhận được truyền thừa chân ý ‘A Nan Phá Giới Đao Pháp’, ngộ được thức thứ nhất ‘Đoạn Thanh Tịnh’ của ‘A Nan Phá Giới Đao Pháp’.”"
+    },
+    "53": {
+      "issue": "Lặp lại lỗi 'di truyền chân ý'.",
+      "suggestion": "Miệng Mạnh Kỳ mất một lúc lâu mới khép lại, rốt cuộc cũng hiểu mình đã gặp phải điều gì. Theo lời Giang Chỉ Vi nói trước đó, pháp thân và một số thần công cùng chiêu thức cấp Ngoại Cảnh đỉnh đều không lập thành văn tự, mà là truyền thừa chân ý. Chỉ là vật chứa đựng chân ý, có thứ chỉ chịu đựng được một lần, có thứ có thể lưu truyền nhiều năm. Còn việc từ trong chân ý mà ngộ được nhiều hay ít, có thể ngộ hay không, chính là vấn đề của bản thân mỗi người. Và khi đã nắm vững hoàn toàn những thần công và chiêu thức này, bản thân lại có thể để lại truyền thừa chân ý."
+    },
+    "56": {
+      "issue": "Dùng 'di truyền bí kíp' là sai.",
+      "suggestion": "Do đó, Mạnh Kỳ biết môn đao pháp này trong Thiếu Lâm Tự thuộc loại truyền thừa bí kíp."
+    },
+    "59": {
+      "issue": "Lặp lại lỗi 'di truyền chân ý'.",
+      "suggestion": "Còn việc mình nhận được truyền thừa chân ý, tương đương với việc nhận được tổng cương, chỉ là một tổng cương cần phải từ từ nghiên cứu, từ từ lĩnh ngộ. Hơn nữa, so với tổng cương, truyền thừa chân ý còn có thể trực tiếp ngộ ra năm thức đao pháp."
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Cụm 'chút皮毛' lọt tiếng Trung vào câu dịch tiếng Việt.",
+      "suggestion": "Sửa thành 'chút lông da' hoặc 'chút da lông'."
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Cụm 'tê软' lọt chữ Hán (软) vào câu dịch.",
+      "suggestion": "Sửa thành 'tê mỏi' hoặc 'mềm nhũn'."
+    }
+  }
+}

@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import {
   DEFAULT_READER_SETTINGS,
@@ -11,7 +12,6 @@ import {
   loadReaderSettings,
   saveReaderSettings,
 } from '@/lib/readingProgress';
-import SyncQrCard from '@/components/SyncQrCard';
 import {
   ReaderUser,
   fetchCurrentUser,
@@ -19,6 +19,15 @@ import {
   logoutAccount,
 } from '@/lib/userSession';
 import { getCultivationInfo } from '@/lib/cultivation';
+
+const SyncQrCard = dynamic(() => import('@/components/SyncQrCard'), {
+  ssr: false,
+  loading: () => (
+    <section className="profile-section">
+      <div className="empty-box">Đang tải tiện ích đồng bộ mã QR...</div>
+    </section>
+  ),
+});
 
 const THEME_LABELS: Record<ReaderTheme, string> = {
   ivory: 'Giấy Ngà',
@@ -178,7 +187,10 @@ export default function ProfilePage() {
 
       <section className="profile-section">
         <div className="section-head">
-          <h2>Tùy chọn kiểu giấy &amp; đọc truyện</h2>
+          <h2>Tùy chọn kiểu giấy, Hiệu năng &amp; Đọc truyện</h2>
+          <Link href="/offline" className="section-head-link">
+            ⬇ Quản lý Kho Offline →
+          </Link>
         </div>
         <div className="profile-prefs-card">
           <div className="profile-pref-row">
@@ -197,6 +209,63 @@ export default function ProfilePage() {
             </div>
           </div>
           <div className="profile-pref-row">
+            <span>Động cơ đọc:</span>
+            <div className="setting-pills">
+              <button
+                type="button"
+                className={`pill-btn ${settings.engine === 'scroll' ? 'active' : ''}`}
+                onClick={() => {
+                  const next = { ...settings, engine: 'scroll' as const };
+                  setSettings(next);
+                  saveReaderSettings(next);
+                }}
+              >
+                Cuộn dọc (Web)
+              </button>
+              <button
+                type="button"
+                className={`pill-btn ${settings.engine === 'page' ? 'active' : ''}`}
+                onClick={() => {
+                  const next = { ...settings, engine: 'page' as const };
+                  setSettings(next);
+                  saveReaderSettings(next);
+                }}
+              >
+                Lật trang (E-Reader)
+              </button>
+            </div>
+          </div>
+          <div className="profile-pref-row">
+            <span>Chế độ Máy yếu / Tiết kiệm pin (Lite Mode):</span>
+            <label className="toggle-check">
+              <input
+                type="checkbox"
+                checked={settings.liteMode}
+                onChange={(e) => {
+                  const next = { ...settings, liteMode: e.target.checked };
+                  setSettings(next);
+                  saveReaderSettings(next);
+                }}
+              />
+              <span>{settings.liteMode ? 'Đang bật (tắt blur/shadow)' : 'Tắt'}</span>
+            </label>
+          </div>
+          <div className="profile-pref-row">
+            <span>OLED Đen tuyệt đối (#000000):</span>
+            <label className="toggle-check">
+              <input
+                type="checkbox"
+                checked={settings.trueBlackOled}
+                onChange={(e) => {
+                  const next = { ...settings, trueBlackOled: e.target.checked };
+                  setSettings(next);
+                  saveReaderSettings(next);
+                }}
+              />
+              <span>{settings.trueBlackOled ? 'Đang bật' : 'Tắt'}</span>
+            </label>
+          </div>
+          <div className="profile-pref-row">
             <span>Chế độ đọc mặc định:</span>
             <strong>
               {settings.mode === 'vi'
@@ -207,10 +276,10 @@ export default function ProfilePage() {
             </strong>
           </div>
           <div className="profile-pref-row">
-            <span>Cỡ chữ / Tốc độ TTS:</span>
+            <span>Cỡ chữ / Giãn dòng / Tốc độ TTS:</span>
             <strong>
-              {settings.fontSize}px • Trung {settings.zhRate.toFixed(1)}x / Việt{' '}
-              {settings.viRate.toFixed(1)}x
+              {settings.fontSize}px • Dòng {settings.lineHeight.toFixed(1)} • Trung{' '}
+              {settings.zhRate.toFixed(1)}x / Việt {settings.viRate.toFixed(1)}x
             </strong>
           </div>
         </div>

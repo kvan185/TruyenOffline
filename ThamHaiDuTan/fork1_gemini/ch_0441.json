@@ -1,0 +1,53 @@
+{
+  "id": 441,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 8,
+  "flagged_count": 11,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dịch nhầm '大海盗' (đại hải tặc) thành 'hải tặc khổng lồ', sai nghĩa về vóc dáng/thân phận.",
+      "suggestion": "đại hải tặc"
+    },
+    "22": {
+      "issue": "Dịch '憋了半天' thành 'Nín thở hồi lâu' là chưa chuẩn nghĩa ngữ cảnh này.",
+      "suggestion": "Nén nhịn hồi lâu, / Hậm hực hồi lâu,"
+    },
+    "24": {
+      "issue": "Dịch '互相相信的情谊' thành 'mối tình bạn dựa trên sự tin tưởng lẫn nhau' nghe lủng củng và Hán Việt.",
+      "suggestion": "tình hữu nghị tin tưởng lẫn nhau"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tên riêng: 'Li斯特' thay vì 'Lister' (như ở các câu trước).",
+      "suggestion": "Lister"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tên riêng: 'Li斯特' thay vì 'Lister'.",
+      "suggestion": "Lister"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tên riêng: 'Li斯特' thay vì 'Lister'.",
+      "suggestion": "Lister"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tên riêng: 'Li斯特' thay vì 'Lister'.",
+      "suggestion": "Lister"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tên riêng: 'Li斯特' thay vì 'Lister'.",
+      "suggestion": "Lister"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tên riêng: 'Li斯特' thay vì 'Lister'.",
+      "suggestion": "Lister"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh 'Li斯特', thiếu sót trong việc dịch tên riêng hoặc lỗi đánh máy (chữ 'Li' lọt vào tiếng Việt).",
+      "suggestion": "Lister thì quay sang nhìn thư ký mật, hỏi nhanh: “Có tin tức gì từ Tòa thị chính không?”"
+    }
+  }
+}

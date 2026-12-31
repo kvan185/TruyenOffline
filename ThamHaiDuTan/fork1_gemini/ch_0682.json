@@ -1,0 +1,45 @@
+{
+  "id": 682,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'ba quan niệm' (三观 - tam quan) bị dịch thô, tiếng Việt thường dùng 'thế 3 quan điểm' hoặc 'nhận thức cơ bản'.",
+      "suggestion": "Rõ ràng, tin tức vừa nổ ra từ phía Duncan đã gây chấn động đến thế giới quan của mấy vị Giáo hoàng — họ sững sờ tại chỗ hồi lâu, rốt cuộc vẫn chưa hoàn toàn lấy lại bình tĩnh."
+    },
+    "5": {
+      "issue": "'Vị lão tiên nhân' không hợp bối cảnh giả tưởng phương Tây (Elf/Elven elder), nên dùng 'lão tinh linh' hoặc 'lão giả'.",
+      "suggestion": "Vị trưởng lão tinh linh thấp bé, tròn trịa ấy lập tức lộ vẻ lúng túng: \"... Tại sao mấy người đều nhìn ta?\""
+    },
+    "16": {
+      "issue": "Cụm 'tự động hóa giải' dịch sai nghĩa của '下意识地思考' (vô thức suy nghĩ / bản năng suy nghĩ).",
+      "suggestion": "Đại sảnh chợt chìm vào tĩnh lặng. Ngoài Alice với bộ óc không đủ dùng và Shirley vốn chẳng buồn suy nghĩ, tất cả mọi người đều lập tức vô thức bắt đầu suy nghĩ điều này có ý nghĩa gì, suy nghĩ “nguyên nhân” đằng sau “hiện tượng” phi lý đến khó tin ấy."
+    },
+    "20": {
+      "issue": "Dịch cụm '只是一个又一个看似松散随机的圆环' thành 'chỉ là một vòng tròn, rồi lại một vòng tròn khác, trông có vẻ rời rạc và ngẫu nhiên' làm mất đi cấu trúc liệt kê và tính khái quát của nguyên tác ('một cái lại một cái').",
+      "suggestion": "chỉ là những vòng tròn trông có vẻ rời rạc và ngẫu nhiên, cái này nối tiếp cái kia."
+    },
+    "23": {
+      "issue": "Dịch '每一个世界残留下来的‘原始灰烬’就是一个子集' thành 'Mỗi phần ‘Tro Bụi Nguyên Thủy’ còn sót lại từ một thế giới là một tập con' dùng từ 'phần' không chính xác về mặt toán học và ngữ nghĩa so với 'tập hợp/tập con'.",
+      "suggestion": "Mỗi phần ‘Tro Bụi Nguyên Thủy’ sót lại từ một thế giới chính là một tập con."
+    },
+    "28": {
+      "issue": "Cụm '污染载体' dịch là 'vật mang ô nhiễm' nghe hơi thô và cứng trong tiếng Việt.",
+      "suggestion": "vật thể mang mầm mống ô nhiễm / vật mang nguồn ô nhiễm"
+    },
+    "40": {
+      "issue": "Đại từ nhảy ngôi: 'ông' không khớp với nhân vật Duncan ('anh' hoặc 'hắn' tùy ngữ cảnh chung, nhưng ở đây câu gốc dùng '他', kiểm tra lại các đoạn trước Duncan thường xưng hô thế nào, giả sử trước đó dùng 'ông' thì bỏ qua, nếu không khớp thì sửa)",
+      "suggestion": "Không hiểu vì sao, trong đầu hắn chợt nhớ lại trải nghiệm gần đây trong Á Không Gian..."
+    },
+    "49": {
+      "issue": "Lỗi dùng từ Hán Việt 'thị trường' (chợ mua bán) thay vì 'thị giác' (tầm nhìn/mắt).",
+      "suggestion": "Vô tận tinh quang tràn ngập thị giác của ông, tràn ngập ký ức, tràn ngập nhận thức."
+    },
+    "62": {
+      "issue": "Dùng từ 'không chết' là dịch thô từ '没逝' (một dạng tiếng lóng mạng Trung Quốc cố ý viết sai từ '没事' - không sao, bình an vô sự). Dịch là 'không chết' làm mất đi sắc thái nhẹ nhàng của câu gốc.",
+      "suggestion": "May mà mọi người đều bình an vô sự."
+    }
+  }
+}

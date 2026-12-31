@@ -1,0 +1,37 @@
+{
+  "id": 586,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Dịch '老主人' thành 'Chủ nhân lớn tuổi' nghe rất gượng gạo và không hợp văn phong tiểu thuyết, nên dịch là 'Lão chủ nhân'.",
+      "suggestion": "Lão chủ nhân"
+    },
+    "30": {
+      "issue": "Cụm 'các kẻ theo đuổi' nghe chưa tự nhiên và hơi hạ thấp nhân vật trong ngữ cảnh này.",
+      "suggestion": "những người đi theo anh"
+    },
+    "32": {
+      "issue": "Lỗi lặp từ 'bản đồ hải đồ'.",
+      "suggestion": "hải đồ"
+    },
+    "34": {
+      "issue": "Cụm 'những kẻ theo đuổi' lặp lại vấn đề từ ngữ chưa mượt.",
+      "suggestion": "những tín đồ / những người đi theo anh"
+    },
+    "37": {
+      "issue": "Từ 'bất tường' là từ Hán Việt mang tính văn bản cứng nhắc, trong văn cảnh này nên dùng từ thuần Việt.",
+      "suggestion": "điềm gở / không lành"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt 'Thánh徒' có chứa chữ Hán lọt vào tiếng Việt.",
+      "suggestion": "Thánh đồ"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt 'Thánh徒' có chứa chữ Hán lọt vào tiếng Việt.",
+      "suggestion": "Thánh đồ"
+    }
+  }
+}

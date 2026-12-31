@@ -1,0 +1,61 @@
+{
+  "id": 111,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "0": {
+      "issue": "Dịch '魔坟崩' thành 'Ma Phần Bùng Nổ' chưa sát nghĩa, '崩' ở đây là sụp đổ, phân rã (giống như bối cảnh Ma Phần sụp đổ ở các câu sau).",
+      "suggestion": "Ma Phần Sụp Đổ"
+    },
+    "2": {
+      "issue": "Cụm 'tầm thường ấy' không hợp sắc thái văn cảnh '无关紧要' (vô can kỉ yếu / không quan trọng / không đầu không cuối).",
+      "suggestion": "câu nói không đầu không cuối ấy"
+    },
+    "5": {
+      "issue": "Dùng từ 'di truyền' không phù hợp trong văn cảnh võ hiệp tiên hiệp (传承 ở đây là truyền thừa / công pháp / đạo thống).",
+      "suggestion": "truyền thừa"
+    },
+    "14": {
+      "issue": "'đạm bạc' dùng cho tính tình hoặc mâm cỗ, ở đây '淡淡的韵味' là thoang thoảng / phảng phất vị đạo.",
+      "suggestion": "mang theo vận vị phảng phất"
+    },
+    "15": {
+      "issue": "Lỗi chính tả '妙曼', từ đúng phải là 'oắt éo/uyển chuyển' hoặc 'mạn diệu' (mỹ diệu, uyển chuyển).",
+      "suggestion": "mạn diệu"
+    },
+    "21": {
+      "issue": "Thừa từ 'xác' trong cụm 'toàn thi xác'",
+      "suggestion": "Đại ân như vậy, ta để lại cho ngươi một bộ toàn thi."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '着' trong 'ôm着'",
+      "suggestion": "chỉ có ôm ấp một tâm niệm liều mạng, lấy công thay thủ"
+    },
+    "37": {
+      "issue": "Dùng từ Hán Việt lỏng lẻo 'cũng phi phàm tục chiêu thức'",
+      "suggestion": "nếu không phải 'Đoạn Thanh Tịnh' của mình cũng không phải chiêu thức phàm tục"
+    },
+    "44": {
+      "issue": "Dùng sai chính tả 'Thê Thans Quyết' thay vì 'Xá Thân Quyết' tương ứng với chữ 舍身决.",
+      "suggestion": "Xá Thân Quyết"
+    },
+    "47": {
+      "issue": "Dùng sai chính tả 'Thê Thân Quyết' (lỗi gõ nhầm chữ)",
+      "suggestion": "Xá Thân Quyết"
+    },
+    "65": {
+      "issue": "Dịch chưa sát nghĩa cụm '你得神雷精气，这样你就死得心安理得了'",
+      "suggestion": "Sửa thành: 'ngươi được Thần Lôi tinh khí, như vậy ngươi chết cũng có thể ngậm cười chín suối / chết cũng an lòng rồi.'"
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán trong ngoặc (错愕)",
+      "suggestion": "Xóa cụm '(sửng sốt)' hoặc dịch hẳn thành 'sửng sốt'."
+    },
+    "78": {
+      "issue": "Dữ thừa ký tự rác 'rs' cuối câu",
+      "suggestion": "Xóa bỏ ký tự 'rs'."
+    }
+  }
+}

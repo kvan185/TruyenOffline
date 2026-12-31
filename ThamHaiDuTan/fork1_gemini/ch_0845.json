@@ -1,0 +1,29 @@
+{
+  "id": 845,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "21": {
+      "issue": "Đại từ 'chúng' (chúng đồng thời ngẩng đầu) không phù hợp khi dịch '她们' chỉ hai cô gái (Nina và Shirley).",
+      "suggestion": "họ đồng thời ngẩng đầu"
+    },
+    "22": {
+      "issue": "Cụm 'Giờ giới nghiêm tạm thời mở lại' lậm cấu trúc Hán, đọc chưa tự nhiên.",
+      "suggestion": "Trong thời gian giới nghiêm mở cửa lại"
+    },
+    "29": {
+      "issue": "Dịch '下城区' thành 'khu phố dưới cùng' là chưa chuẩn, nên dùng 'Hạ thành khu' hoặc 'khu hạ thành' theo đúng quy ước.",
+      "suggestion": "nằm ở khu hạ thành cuối cùng cũng xuất hiện"
+    },
+    "30": {
+      "issue": "Từ '堆积物' dịch là 'đống đổ nát' chưa chính xác nghĩa gốc là vật chất tích tụ/chất đống; 'vật thể chồng chất'.",
+      "suggestion": "đủ loại bóng tối quái dị và vật thể chồng chất"
+    },
+    "47": {
+      "issue": "Đại từ 'các cô' chưa phù hợp với quan hệ chú cháu/người thân giữa Duncan và Nina/Shirley.",
+      "suggestion": "Sắp thôi, hai đứa sẽ lại nhìn thấy Tàu Mất Tích — khi đó, nó sẽ trở thành vệt sáng rực rỡ nhất trên bầu trời."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 263,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "23": {
+      "issue": "Tên tàu '海雾号' trong đoạn này dịch lúc thì 'Sương Biển' (ở các câu sau), ở đây lại dịch là 'Hải Vụ', cần thống nhất.",
+      "suggestion": "Đổi 'Sương Biển' thành 'Hải Vụ' hoặc ngược lại cho khớp toàn bộ."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '总觉得'",
+      "suggestion": "Fanna sững người, tổng thấy có gì đó..."
+    },
+    "28": {
+      "issue": "Lỗi lặp từ và chính tả 'xe hơi hơi đen'",
+      "suggestion": "bước lên chiếc xe hơi màu đen đã chờ đợi từ lâu bên cạnh."
+    },
+    "40": {
+      "issue": "Cụm 'cô nên có thể' lủng củng, thừa từ.",
+      "suggestion": "cô hẳn có thể nghỉ ngơi vài ngày."
+    },
+    "46": {
+      "issue": "Lỗi lặp từ 'lấp lánh' và 'lại' do dịch thừa chữ 泛光 lặp lại.",
+      "suggestion": "Cùng những gợn sóng lấp lánh trên mặt nước."
+    }
+  }
+}

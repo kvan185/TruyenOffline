@@ -1,0 +1,81 @@
+{
+  "id": 27,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 3,
+  "flagged_count": 18,
+  "flagged": {
+    "3": {
+      "issue": "Dịch sai tên nhân vật và nội dung: 白骨精、蜘蛛精 dịch thành Bạch Xà Tinh, Trư Bát Giới (trong khi bản gốc là Bạch Cốt Tinh, Nhện Tinh).",
+      "suggestion": "“Sư huynh, hậu sơn có Bạch Cốt Tinh, Nhện Tinh không?”"
+    },
+    "4": {
+      "issue": "Dịch sai tên nhân vật: 白骨精？蜘蛛精？ dịch thành Bạch Xà Tinh? Trư Bát Giới?.",
+      "suggestion": "“Bạch Cốt Tinh? Nhện Tinh?”"
+    },
+    "7": {
+      "issue": "Từ '呵呵' dịch thành 'hừ' là sai sắc thái (呵呵 là cười trừ/cười ha hả nhẹ, mang ý bất đắc dĩ hoặc cười xòa, 'hừ' lại thành tức giận).",
+      "suggestion": "..., ha ha, tóm lại ta chưa từng thấy."
+    },
+    "21": {
+      "issue": "Từ '扎扎声' tả tiếng động cơ khí/cơ quan mở (rít lên, kọt kẹt), dịch là 'sột soạt' chưa chính xác với cảnh mở vách đá.",
+      "suggestion": "tiếng cọt kẹt lại vang lên"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Từ '主 角' bị dịch thành 'chính chủ' là sai nghĩa (chính chủ dùng cho giấy tờ nhà đất, v.v., trong văn học phải là 'nhân vật chính').",
+      "suggestion": "không phải ai cũng là nhân vật chính..."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '傀儡' chưa dịch.; Từ '主 角' dịch là 'chính chủ' lặp lại lỗi trên.",
+      "suggestion": "rốt cuộc những thứ trước chỉ là đặc quyền dành cho “nhân vật chính”"
+    },
+    "34": {
+      "issue": "Nhân vật xưng hô lộn xộn, Chân Vĩnh gọi Chân Định là 'Đệ tử Chân Định, đệ tử bị đau bụng à?' (thực tế hai người là đồng môn sư huynh đệ đồng bối phận, gọi nhau là sư huynh đệ).",
+      "suggestion": "“Chân Định sư đệ, đệ đau bụng à?”"
+    },
+    "35": {
+      "issue": "Mạnh Kỳ tự xưng 'Sư huynh Chân Định' với Chân Vĩnh là sai vai vế (Mạnh Kỳ là Chân Định, nhỏ tuổi hơn và nhập môn sau Chân Vĩnh).",
+      "suggestion": "“Chân Vĩnh sư huynh,"
+    },
+    "48": {
+      "issue": "Thiếu Lâm Tự không có chức danh Huyền Si, trong đoạn [53] và [58] dịch là Huyền Si nhưng tên gốc Hán tự là 玄痴 (Huyền Chi).",
+      "suggestion": "Đổi 'Huyền Si' thành 'Huyền Chi'."
+    },
+    "50": {
+      "issue": "Lỗi lặp từ và thêm bớt nghĩa 'Chân Huyền Bi không nhúc nhích' (CN chỉ ghi là 玄悲脚不动身不晃).",
+      "suggestion": "Sửa thành: 'Huyền Bi chân không động, mình không lay...' hoặc 'Huyền Bi chân không nhích, mình chẳng chuyển...'"
+    },
+    "53": {
+      "issue": "Huyền Si (玄痴) nhầm lẫn tên nhân vật.",
+      "suggestion": "Đổi 'Huyền Si' thành 'Huyền Chi'."
+    },
+    "55": {
+      "issue": "Dùng đại từ 'hắn' cho vị trưởng bối (Huyền Bi) trong văn cảnh kiếm hiệp trang trọng là không phù hợp.",
+      "suggestion": "Thay 'bắt hắn... Hắn vốn đã' thành 'bắt ông ấy... Ông vốn đã'."
+    },
+    "56": {
+      "issue": "Dùng đại từ 'hắn' cho Huyền Bi, và 'Hắn cũng phi đồng phàm'.",
+      "suggestion": "Thay 'được Phương Trượng đại sư trọng dụng, thay môn đồ thu đồ, phá lệ cho hắn' thành 'được Phương Trượng đại sư coi trọng, thu nhận thay thầy, phá lệ để ông'. Thay 'Hắn cũng phi đồng phàm' thành 'Ông cũng phi phàm'."
+    },
+    "58": {
+      "issue": "Huyền Si (玄痴) nhầm lẫn tên nhân vật.",
+      "suggestion": "Đổi 'Huyền Si' thành 'Huyền Chi'."
+    },
+    "60": {
+      "issue": "Cụm 'cười trên môi mà trong lòng không cười' chưa tự nhiên, có thể dùng 'cười nhạt' hoặc 'cười như không cười'.",
+      "suggestion": "Huyền Không cười như không cười, nói:"
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '满心' trong câu dịch.",
+      "suggestion": "Hắn đầy hy vọng phần thưởng từ Bồ Đề Viện, liệu có phải một trong Thất Thập Nhị Tuyệt Kỹ không?"
+    },
+    "67": {
+      "issue": "Dịch sai nghĩa chữ '真量' (Chân Lượng - tên nhân vật) thành 'thật sự'.",
+      "suggestion": "Là vì sự bất kính trước đó, hay là do Chân Lượng có huynh trưởng ở Giới Luật Viện?"
+    }
+  }
+}

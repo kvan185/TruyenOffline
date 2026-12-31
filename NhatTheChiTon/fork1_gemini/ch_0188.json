@@ -1,0 +1,65 @@
+{
+  "id": 188,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 4,
+  "flagged_count": 14,
+  "flagged": {
+    "4": {
+      "issue": "Bát Ngải Cửu Huyền Công có ký tự lạ 'Ngải', và từ 'tám khiếu tam tạng' cần viết hoa hoặc thống nhất thuật ngữ.",
+      "suggestion": "Đổi 'Bát Ngải Cửu Huyền Công' thành 'Bát Cửu Huyền Công' và 'chín khiếu tam tạng' thành 'Cửu Khiếu Tam Tạng'."
+    },
+    "5": {
+      "issue": "Từ 'thể垩内的' lọt ký tự lạ '垩'.",
+      "suggestion": "Đổi 'thể垩内的' thành 'trong cơ thể' hoặc 'thể nội'."
+    },
+    "12": {
+      "issue": "Cụm từ 'hộ thể cứng công' nghe rất cứng và lậm QT.",
+      "suggestion": "Đổi thành 'ngoại công hộ thể' hoặc 'hộ thể ngạnh công'."
+    },
+    "16": {
+      "issue": "Từ 'họ垩咙' lọt ký tự lạ '垩'.",
+      "suggestion": "Đổi 'họ垩咙' thành 'hầu quản' hoặc 'cổ họng'."
+    },
+    "17": {
+      "issue": "Từ 'phù trận' chưa chuẩn trong bối cảnh tu tiên võ hiệp, và 'pháp垩门' lọt ký tự lạ.",
+      "suggestion": "Đổi 'phù trận bảo binh, hay pháp垩门' thành 'bùa chú bảo binh, hay pháp môn khác'."
+    },
+    "19": {
+      "issue": "Cấu trúc 'không trung mà khởi' lậm văn phong Trung Quốc.",
+      "suggestion": "Đổi thành 'tung mình bay lên'."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Thiếu sót nghĩa của từ '关节节攀升' (từng khớp/từng tầng liên tiếp tăng lên, ở đây là Kim Chung Tráo tầng sáu tăng dần lên đỉnh cao của tầng đó). Bản dịch dịch 'liên tục leo thang đến tầng thứ sáu, đang lao vút lên tầng viên mãn' là nhầm lẫn, vì Kim Chung Tráo vốn đã đạt tầng sáu từ trước (第六关), giờ là đang tiến sát tới sự viên mãn của tầng sáu.",
+      "suggestion": "Trong lúc phi thân, Mạnh Kỳ điên cuồng hấp thu tinh nguyên, lớp kim quang ẩn trên người càng lúc càng rực rỡ, Kim Chung Tráo tầng thứ sáu không ngừng tăng lên, đang lao vút về cảnh giới viên mãn."
+    },
+    "51": {
+      "issue": "'门洞内的守卫' dịch thành 'Vệ binh trong hang cửa' là không chuẩn xác trong bối cảnh cung điện/thành trì.",
+      "suggestion": "Vệ binh trong cửa vòm nhanh chóng bị quét sạch, La Thắng Y chấn vỡ khóa sắt, bật then cài, đẩy mở cánh cổng nặng nề."
+    },
+    "52": {
+      "issue": "Lỗi đại từ nhân xưng. Nguyễn Ngọc Thư là nữ (hoặc tiên tử), bản dịch dùng 'hắn' là sai.",
+      "suggestion": "Cổng vừa mở, Nguyễn Ngọc Thư ném một cỗ thi thể ra ngoài, vù vù vù, vô số mũi tên bay tới, bắn nát thây kẻ đó thành con nhím."
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '分身' trong câu dịch.",
+      "suggestion": "thay '分身' bằng 'phân thân' hoặc 'phân tâm'."
+    },
+    "73": {
+      "issue": "Dùng từ 'chói' sai chính tả và nghĩa trong ngữ cảnh bị năng lượng làm căng tức ('撑' nghĩa là căng phồng, chống đỡ).",
+      "suggestion": "thay 'chói' bằng 'chống' hoặc 'trương'."
+    }
+  }
+}

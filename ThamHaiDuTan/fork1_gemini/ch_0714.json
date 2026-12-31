@@ -1,0 +1,17 @@
+{
+  "id": 714,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "40": {
+      "issue": "Câu văn dịch quá sát cấu trúc tiếng Trung, dùng từ 'như bóng theo hình' và 'ẩn náu' nghe cứng và lậm văn phong dịch thuật.",
+      "suggestion": "'ô nhiễm bám như hình với bóng, và sẽ càng lan rộng nếu ta cứ trốn tránh, trong khi cách giải quyết triệt để thường nằm ngay tại nguồn cội.'"
+    },
+    "45": {
+      "issue": "Thêm thắt từ 'chằm chằm' và dịch '血色红光' thành 'ánh sáng đỏ tía' là sai màu sắc gốc (huyết sắc/đỏ như máu).",
+      "suggestion": "Shirley quay đầu lại, nhìn thấy A Cẩu đang lẳng lặng nhìn mình, trong đôi hốc mắt bộ xương trống rỗng, ánh sáng đỏ ngầu lúc ẩn lúc hiện."
+    }
+  }
+}

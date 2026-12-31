@@ -1,0 +1,37 @@
+{
+  "id": 307,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Lọt tiếng Anh 'Frost' chưa dịch toàn bộ tên riêng.",
+      "suggestion": "Thâm Hải Hàn Sương"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凑'",
+      "suggestion": "Đổi thành 'tiến lại gần'"
+    },
+    "31": {
+      "issue": "Dùng từ 'cường điệu' nghe không tự nhiên trong ngữ cảnh này",
+      "suggestion": "Đổi thành 'phóng đại' hoặc 'ghê gớm'"
+    },
+    "35": {
+      "issue": "Thiếu dịch cụm từ '噗通噗通' (thình thịch)",
+      "suggestion": "Bổ sung từ tượng thanh cho sinh động"
+    },
+    "45": {
+      "issue": "Dùng từ 'thưa bà' chưa phù hợp với ngữ cảnh xưng hô giữa nam và nữ trưởng bối/ngang hàng trong tiếng Việt hiện đại khi dịch từ '女士'.",
+      "suggestion": "Tôi đã biết rồi, thưa cô — tôi nhớ ra rồi."
+    },
+    "46": {
+      "issue": "Đại từ xưng hô 'Anh… nhớ ra rồi sao?' không khớp với việc dùng 'thưa bà' ở câu trên.",
+      "suggestion": "“Cô… nhớ ra rồi sao?”"
+    },
+    "47": {
+      "issue": "Xưng hô 'bà' và 'anh' lệch nhau trong cùng một hội thoại.",
+      "suggestion": "“Nếu cô đang nói đến cái chết của chính mình...”"
+    }
+  }
+}

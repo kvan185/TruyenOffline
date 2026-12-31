@@ -1,0 +1,17 @@
+{
+  "id": 395,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Cụm 'trước khi chưa thể xác định' lặp từ phủ định (trước khi... chưa), nghe lủng củng.",
+      "suggestion": "trước khi xác định rõ tình hình"
+    },
+    "28": {
+      "issue": "Cụm 'rốt cuộc là do chúng ta đánh chìm' dịch chữ 毕竟 (xét cho cùng/dẫu sao thì) thành 'rốt cuộc' nghe hơi cộc và thô.",
+      "suggestion": "Dẫu sao thì cũng do chúng ta đánh chìm mà"
+    }
+  }
+}

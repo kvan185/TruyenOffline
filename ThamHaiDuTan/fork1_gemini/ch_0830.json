@@ -1,0 +1,37 @@
+{
+  "id": 830,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Dùng 'thuyền trưởng' cho một thủy thủ bình thường (水手), gây mâu thuẫn với ngữ cảnh đây là thủy thủ dưới quyền.",
+      "suggestion": "Thủy thủ"
+    },
+    "18": {
+      "issue": "Dùng 'thuyền trưởng' ở vế sau khi dịch từ '船长', nhưng nhân vật này vừa được gọi là thủy thủ ở câu trước.",
+      "suggestion": "thủy thủ"
+    },
+    "21": {
+      "issue": "Lọt tiếng Anh từ ‘Causal’ vào bản dịch tiếng Việt",
+      "suggestion": "Nhân quả"
+    },
+    "23": {
+      "issue": "Thêm từ ‘chói tai’ không có trong nguyên tác",
+      "suggestion": "phát ra tiếng “keng” một tiếng."
+    },
+    "30": {
+      "issue": "Lặp từ ‘tàu’ (tàu Tàu Sao Sáng)",
+      "suggestion": "tàu Sao Sáng"
+    },
+    "40": {
+      "issue": "Lỗi lặp từ 'hào hào' trong tiếng Việt.",
+      "suggestion": "Thế nhưng, thứ chắn trước mũi Tàu Sao Sáng không phải là bất kỳ bức tường hay hào sâu nào, mà là một rào cản hiểm ác hơn gấp bội: thời gian."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

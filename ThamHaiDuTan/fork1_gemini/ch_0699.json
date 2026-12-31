@@ -1,0 +1,33 @@
+{
+  "id": 699,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ xưng hô không nhất quán (đổi từ 'người canh giữ lăng mộ' ở các câu trên thành 'Người Giữ Mộ').",
+      "suggestion": "Người canh giữ lăng mộ"
+    },
+    "19": {
+      "issue": "Đại từ xưng hô không nhất quán (đổi từ 'người canh giữ lăng mộ' thành 'Người Giữ Mộ').",
+      "suggestion": "người canh giữ lăng mộ"
+    },
+    "20": {
+      "issue": "Lỗi từ vựng: Mái tóc không thể nhíu chặt (皱起). Từ gốc là 'mày' (lông mày).",
+      "suggestion": "Đôi mày của Duncan đã nhíu chặt, dòng suy nghĩ cuộn trào trong lòng anh —"
+    },
+    "47": {
+      "issue": "Dịch nhầm '终焉勘测者' thành 'Kẻ Khảo Sát Tận Thế' trong khi từ khóa đã định dạng là 'Kẻ Truyền Đạo Tận Thế' (hoặc giữ hệ thống từ '勘测者' là Khảo Sát Giả/Thám Sát Giả, nhưng bản dịch đang có sự lẫn lộn tên gọi trong từ điển)",
+      "suggestion": "Đổi 'Kẻ Khảo Sát Tận Thế' thành 'Kẻ Khảo Sát Tận Thế' hoặc 'Kẻ Thám Sát Tận Thế' tùy văn cảnh, hoặc dùng đúng chuẩn tên gọi nếu có."
+    },
+    "51": {
+      "issue": "Cụm từ 'về mặt kỹ thuật' (严格来讲) mang sắc thái hiện đại, văn phong dịch hơi thô.",
+      "suggestion": "Đổi thành 'nói một cách nghiêm túc' hoặc 'xét cho cùng'."
+    },
+    "53": {
+      "issue": "Lỗi diễn đạt 'lúc nào đã trở nên thư thái' (不知何时已经放松下来 - không biết từ lúc nào đã thả lỏng).",
+      "suggestion": "Đổi 'lúc nào đã trở nên thư thái' thành 'từ lúc nào đã giãn ra' hoặc 'trở nên thư thái từ lúc nào'."
+    }
+  }
+}

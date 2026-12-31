@@ -1,0 +1,33 @@
+{
+  "id": 281,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Lỗi dịch từ: '假期作业' (bài tập kỳ nghỉ / bài tập về nhà dịp nghỉ) lại dịch thành 'bài tập nghỉ học'.",
+      "suggestion": "Vậy em có thể tiện đường mang cả bài tập về nhà và sách giáo khoa lên tàu không?"
+    },
+    "20": {
+      "issue": "Dịch cụm từ '把书“砰”一声放在山羊头面前' thiếu tự nhiên, từ 'bịch' không hợp ngữ cảnh đặt sách mạnh xuống.",
+      "suggestion": "đặt bịch mạnh xuống -> đập mạnh cuốn sách xuống"
+    },
+    "23": {
+      "issue": "Dịch cụm '幽邃领域的恶魔投影' thành 'bóng ma quỷ từ vùng đất u tối' làm mất danh từ riêng và sai nghĩa của '幽邃领域' (Vực Sâu / Vùng U Sâu).",
+      "suggestion": "bóng ma quỷ từ vùng đất u tối -> hình chiếu ác ma từ Vùng U Sâu"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Dịch '幽邃和灵界阴影' thành 'bóng tối hỗn loạn và Linh Giới trong cõi u minh' chưa chuẩn cấu trúc và nghĩa.",
+      "suggestion": "bóng tối hỗn loạn và Linh Giới trong cõi u minh -> bóng tối hỗn loạn từ Vực Sâu và Linh Giới"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

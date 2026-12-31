@@ -1,0 +1,37 @@
+{
+  "id": 484,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "11": {
+      "issue": "Đại từ nhân xưng lẫn lộn (câu đầu dùng 'Cô', câu sau dùng 'cô' nhưng trỏ về Lenora - vốn là Nữ Hoàng Sương Giá, trong khi bản gốc tiếng Trung không dùng đại từ, bản dịch đoạn trước dùng 'nàng').",
+      "suggestion": "Lenora không hề ngắt lời từ đầu đến cuối. Nàng im lặng lắng nghe, chỉ đến khi Duncan buông lời, nàng mới thở dài nhẹ nhõm, trên gương mặt hiện lên một nụ cười phức tạp..."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '释然' chưa dịch ra tiếng Việt.",
+      "suggestion": "Sau đó nàng hơi khựng lại, thở dài đầy nhẹ nhõm..."
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi: Duncan nói với Lenora nhưng lại dùng 'Thái độ của ngài dành cho tôi...', trong khi Duncan là nam (ngài) còn Lenora là nữ.",
+      "suggestion": "“Thái độ của cô dành cho tôi thật khác biệt so với những người khác,” Duncan khẽ cảm thán..."
+    },
+    "19": {
+      "issue": "Dịch sai cụm '听你的意思' (nghe ý cô / nghe qua lời cô). 'Nghe theo ý cô' là nghe lệnh/làm theo, hoàn toàn sai ngữ cảnh.",
+      "suggestion": "“Tiếp xúc?” Duncan lập tức chú ý đến từ ngữ ấy, “Ban đầu cô ‘tiếp xúc’ với Ngài như thế nào? Hơn nữa, nghe qua lời cô… bản sao này chủ động nói cho cô biết tình hình, thậm chí còn cầu cứu cô?”"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Đổi 'đứa trẻ两三岁的孩童' thành 'đứa trẻ hai, ba tuổi' hoặc 'đứa trẻ 2-3 tuổi'."
+    },
+    "41": {
+      "issue": "Cụm từ 'lẩm bẩm khẽ' hơi ngược trật tự tự nhiên trong tiếng Việt.",
+      "suggestion": "Duncan khẽ lẩm bẩm: “Bản thân sự tồn tại đã là một mối đe dọa……”"
+    },
+    "46": {
+      "issue": "Từ 'thành phần' dịch sát nghĩa đen tiếng Trung, dùng trong văn cảnh này nghe khô khan và không tự nhiên.",
+      "suggestion": "“‘Bản chất’ của Ngài vốn dĩ đã tồn tại trong thế giới thực tại..."
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": 124,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 8,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Từ '焦急' chưa được dịch, bị giữ nguyên chữ Hán.",
+      "suggestion": "trong lòng càng thêm sốt ruột"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Dấu chấm sai ngữ pháp giữa câu ('đến chiều tối. Đúng lúc...').",
+      "suggestion": "đến chiều tối, đúng lúc hắn đang"
+    },
+    "19": {
+      "issue": "Câu bị ngắt quãng vô lý bởi dấu chấm ('trong dòng dõi Khóc Lão Nhân, ngoài...').",
+      "suggestion": "là một trong hai người lợi hại nhất dưới trướng Khóc Lão Nhân ngoài Tắc La Cư và Diên Sư Xa"
+    },
+    "20": {
+      "issue": "Dùng từ 'quản gia' không phù hợp với thân phận '掌柜' (chưởng quỹ/chủ quán).",
+      "suggestion": "Tên đạo tặc không dám nói thêm lời nào, liếc nhìn sang tên chưởng quỹ."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '早就' trong câu tiếng Việt.",
+      "suggestion": "“Giết hay lắm, con khốn kiếp này ta sớm đã muốn giết từ lâu.”"
+    },
+    "33": {
+      "issue": "Dùng từ 'kẻ đối phương' lậm cấu trúc Hán Việt và không tự nhiên.",
+      "suggestion": "...kẻ địch hoặc là thực lực hoàn toàn áp chế hắn, hoặc là đến quá đột ngột khiến hắn không kịp phản ứng…"
+    },
+    "35": {
+      "issue": "Lọt chữ Hánảnhtrong từ '估摸著' (đã được chuyển thành chữ Trung Quốc).",
+      "suggestion": "“Đại ca, hẳn là tên tiểu hòa thượng đó. Với tuổi tác của hắn, ước chừng mới bước vào Khai Khiếu cảnh, chúng ta nên làm thế nào?”"
+    },
+    "36": {
+      "issue": "Thiếu động từ 'có' trong cụm 'nên không có ý định'.",
+      "suggestion": "...nên không có ý định đích thân truy sát."
+    },
+    "42": {
+      "issue": "Câu dịch 'khiến việc đến Lưu Sa Tập muộn hơn dự kiến một ngày' hơi văn dở, lủng củng.",
+      "suggestion": "Trên đường đi, hắn dẫn đường sai mấy lần, đến Lưu Sa Tập muộn hơn dự kiến một ngày."
+    },
+    "45": {
+      "issue": "Vế 'không phải do ta không am hiểu địa hình vị trí' dịch cứng từ tiếng Trung ('不是对地形位置了解不够'), chưa thoát ý.",
+      "suggestion": "Ta chỉ hơi thiếu kinh nghiệm thực tế, chứ không phải không am hiểu địa hình, ngươi xem, chẳng phải rốt cuộc cũng đến Lưu Sa Tập rồi sao?"
+    },
+    "51": {
+      "issue": "Vế 'không phải nơi hỏi thăm tin tức!' sai nghĩa bản gốc '不少打探消息的地方' (có không ít nơi để hỏi thăm tin tức!).",
+      "suggestion": "Đây là nơi ăn uống trọ ngụ, thiếu gì nơi để hỏi thăm tin tức!"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '欲滴' trong câu 'càng thêm kiều diễm欲滴'.",
+      "suggestion": "càng thêm kiều diễm rướm nước."
+    },
+    "54": {
+      "issue": "Dịch '恨铁不成钢' thành 'than thở đầy thất vọng' là sai thành ngữ, phải là tiếc rèn sắt không thành thép.",
+      "suggestion": "“Sớm lấy ra có phải hơn không, có tiền dễ nói chuyện!” Cừu Cửu Nương hậm hực nói."
+    },
+    "59": {
+      "issue": "Câu hỏi cuối câu dùng dấu hỏi nhưng cấu trúc là câu kể, và 'đến phòng' nghe chưa mượt.",
+      "suggestion": "Có khách thấp giọng cười cợt: “Từ bao giờ hỏi thăm tin tức lại phải vào trong phòng thế kia? Ta nhớ Cửu Nương đâu có cái quy củ này?”"
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '嘿嘿' trong đoạn dịch tiếng Việt.",
+      "suggestion": "Thay bằng 'hắc hắc' hoặc từ thuần Việt phù hợp."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt '端起' chưa được dịch trong câu.",
+      "suggestion": "Thay bằng 'bưng lên' cho thuần Việt."
+    }
+  }
+}

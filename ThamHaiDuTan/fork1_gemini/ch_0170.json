@@ -1,0 +1,25 @@
+{
+  "id": 170,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "15": {
+      "issue": "Câu dịch 'duy trì ở mức độ cân bằng đến mức bất thường, hợp lý đến mức kỳ quặc' bị thêm thắt và diễn giải quá xa bản gốc '异常合理' (hợp lý một cách bất thường).",
+      "suggestion": "hợp lý một cách bất thường."
+    },
+    "20": {
+      "issue": "Cụm từ 'tiêu thụ tài nguyên' để trong ngoặc kép nhưng cấu trúc dịch chưa mượt, mang tính văn bản hành chính máy móc.",
+      "suggestion": "chỉ lặng lẽ thực hiện việc ‘tiêu thụ tài nguyên’ một cách bình thường"
+    },
+    "33": {
+      "issue": "Dùng từ 'chị' chưa phù hợp với ngữ cảnh tu sĩ xưng hô trong không gian nhà thờ (thường gọi là 'xó / ma-cơ' hoặc 'chị em' tùy cấp bậc, nhưng trong Công giáo tiếng Việt dịch từ '姐妹' giữa các tu sĩ/tín hữu thường dùng từ 'anh chị em' hoặc 'cô/chị' tùy vai vế, tuy nhiên ở đây '姐妹' là chỉ tình chị em đồng đạo).",
+      "suggestion": "“Xin chào, thưa sơ, đã rất lâu không có ai đến nhà thờ này…”"
+    },
+    "63": {
+      "issue": "Thiếu từ nối trong cụm động từ 'kéo lê thân xác... chạy', làm câu văn tiếng Việt bị hụt hẫng.",
+      "suggestion": "Vị lão mục sư thốt lên kinh hãi, quay người kéo lê thân xác đã không còn linh hoạt chạy vội về phía vị trí của mình."
+    }
+  }
+}

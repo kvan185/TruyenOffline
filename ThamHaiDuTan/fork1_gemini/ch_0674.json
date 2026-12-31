@@ -1,0 +1,77 @@
+{
+  "id": 674,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 8,
+  "flagged_count": 17,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai cụm '方舟' thành 'Thuyền Phương'",
+      "suggestion": "Đổi 'Thuyền Phương Thứ Năm' thành 'Phương thuyền Thứ Năm' hoặc 'Con tàu thứ năm' cho đúng ngữ pháp và sát nghĩa"
+    },
+    "4": {
+      "issue": "Dịch sai cụm '方舟' thành 'Thuyền Phương' và đại từ '祂们' (thường dùng cho thần linh) thành 'Hắn'",
+      "suggestion": "Đổi 'Thuyền Phương Thứ Năm' thành 'Phương thuyền Thứ Năm'; đổi 'Hắn' thành 'Ngài'"
+    },
+    "8": {
+      "issue": "Dịch đại từ '祂们' thành 'Hắn'",
+      "suggestion": "Đổi 'Hắn' thành 'Ngài'"
+    },
+    "15": {
+      "issue": "Dịch sai nghĩa câu '趁时光还在……'",
+      "suggestion": "Đổi thành 'Khi thời gian vẫn còn...'"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Bỗng nhiên đổi tên nhân vật 'Helena' thành 'Hải琳娜' (chữ Trung Quốc chưa dịch) và lỗi cụm 'Thuyền Ark Thứ Năm' (lẫn tiếng Anh và thừa từ Thuyền)",
+      "suggestion": "Đổi lại thành 'Helena'; đổi 'Thuyền Ark Thứ Năm' thành 'Phương thuyền Thứ Năm'"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lẫn tên nhân vật 'Lu恩' (chữ Trung Quốc chưa dịch)",
+      "suggestion": "Đổi thành 'Rune'"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Bỗng nhiên đổi tên nhân vật 'Helena' thành 'Hải琳娜' (chữ Trung Quốc chưa dịch)",
+      "suggestion": "Đổi lại thành 'Helena'"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Dịch nhầm '方舟' (phương thuyền/tàu) thành 'Thuyền Nô' (Noah's Ark). Cần dùng từ 'Phương Châu' hoặc giữ nguyên 'Phương Châu' xuyên suốt.",
+      "suggestion": "“Đừng nhìn tôi, tôi cũng rất ngạc nhiên,” Duncan liếc nhìn Đầu Dê một cái, thản nhiên nói, “Nhưng tin tức đã được xác nhận, đây thậm chí còn là ‘ý chí của Tứ Thần’ — bốn con tàu hành hương đều bị loại trừ, địa điểm hội tụ cuối cùng lại được chọn ở ‘Phương Châu thứ năm’.”"
+    },
+    "31": {
+      "issue": "Dịch nhầm '方舟' thành 'Thuyền Nô'.",
+      "suggestion": "Hắn hơi khựng lại, biểu cảm có chút vi diệu: “Tàu Mất Tích chính là ‘Phương Châu thứ năm’.”"
+    },
+    "32": {
+      "issue": "Lẫn lộn '方舟' thành 'Thuyền Nô' và lọt tiếng Trung '总觉得'.",
+      "suggestion": "“……A ha, lũ Kẻ Truyền Đạo Tận Thế kia gọi Tàu Mất Tích là ‘Phương Châu Hứa Ước’, giờ thì lũ tín đồ thờ phụng Tứ Thần lại gán cho chúng ta cái danh hiệu ‘Phương Châu thứ năm’, uy danh lừng lẫy của Tàu Mất Tích giờ đây lại trở thành một nơi tốt lành…,” Đầu Dê lắc đầu, giọng điệu rõ ràng mang chút trào phúng, “Cứ tiếp tục thế này, e rằng họ sắp nói ngài là một người tốt rồi, có kiểu chửi người nào như vậy không…”"
+    },
+    "37": {
+      "issue": "Dịch nhầm '方舟' thành 'Thuyền Nô'.",
+      "suggestion": "“Ngài đừng nghĩ rằng tôi nói khó nghe, tôi chỉ cảm thấy chuyện này có chút kỳ quái,” Đầu Dê có lẽ cũng nhận ra biểu cảm vi diệu trên mặt thuyền trưởng, không nhịn được bổ sung thêm vài câu, “Lũ Kẻ Truyền Đạo Tận Thế điên điên khùng khùng coi Tàu Mất Tích là ‘Phương Châu Hứa Ước’ thì thôi, nhưng giờ những vị Tứ Thần có trạng thái rất đáng ngờ kia lại đột ngột truyền đạt ‘thần ý’, còn nói Tàu Mất Tích là ‘Phương Châu thứ năm’ ngoài bốn con tàu hành hương… Nghe thế nào cũng thấy không ổn.”"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lẫn lộn '方舟' thành 'Thuyền Nô' và lọt tiếng Trung '总觉得'.",
+      "suggestion": "“‘Phương Châu’, từ này trên Biển Vô Tận mang ý nghĩa đặc biệt, thế nhân công nhận chỉ có bốn con tàu, ngoài bốn chiến hạm nhà thờ, bất kỳ con tàu nào dám tự xưng là ‘Phương Châu’ đều là dị giáo, mà giờ Tàu Mất Tích đột nhiên được gán cái danh ‘Phương Châu thứ năm’, tôi cứ thấy họ đang đẩy Tàu Mất Tích vào tình thế nguy hiểm… Tất nhiên, dường như thời gian qua chúng ta cũng toàn giải quyết đủ loại tình thế khủng hoảng……”"
+    },
+    "42": {
+      "issue": "Dịch nhầm từ '第五方舟' (Đệ Ngũ Phương Châu - Phương Châu Thứ Năm) thành 'Thuyền Nô thứ năm'.",
+      "suggestion": "Đổi 'Thuyền Nô thứ năm' thành 'Phương Châu Thứ Năm'."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '赴' trong cụm 'đi赴 hẹn'.",
+      "suggestion": "Đổi 'đi赴 hẹn' thành 'đi dự hẹn' hoặc 'đến điểm hẹn'."
+    }
+  }
+}

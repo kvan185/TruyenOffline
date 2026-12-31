@@ -1,0 +1,37 @@
+{
+  "id": 453,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Thừa chữ Hán Việt 'Thần祇' thay vì dịch hoàn toàn hoặc giữ nguyên đúng chuẩn ngữ pháp.",
+      "suggestion": "Chỉ Hướng Thần Linh"
+    },
+    "7": {
+      "issue": "Thiếu dấu ngoặc kép đóng câu thoại của nhân vật.",
+      "suggestion": "Điều ngươi thực sự lo lắng không phải là Agatha, đúng không nào?\""
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Xưng hô 'con - ngài' không khớp với ngữ cảnh ngang hàng (Duncan xưng tôi/ta gọi Fanna là ngươi/cô).",
+      "suggestion": "\"Vâng, đức tin của tôi vẫn trước sau như một.\""
+    },
+    "29": {
+      "issue": "Dịch '口算题卡' thành 'thẻ bài tính toán miệng' nghe rất khó hiểu và không tự nhiên trong ngữ cảnh giáo dục tiếng Việt.",
+      "suggestion": "Shirley đã ngủ thiếp đi — ngay khi viết đến tờ phiếu bài tập tính nhẩm thứ tư."
+    },
+    "30": {
+      "issue": "Dịch '口算题卡' thành 'thẻ bài toán nhẩm' chưa chuẩn xác về mặt từ vựng giáo dục (đây là phiếu bài tập/tấm phiếu làm toán nhẩm).",
+      "suggestion": "Tiếng xích lắc lư khe khẽ vang lên trong khoang tàu. A Cẩu cẩn thận dùng một chân trước chống lên sợi xích đen bên cạnh, dựng thẳng nửa người trên, ngậm tấm chăn bằng miệng phủ lên người Shirley, rồi dùng chân kia cào nhẹ mấy tờ phiếu toán nhẩm trên bàn, phòng khi bị nước dãi của cô làm ướt."
+    },
+    "31": {
+      "issue": "Dịch '口算题卡' thành 'tấm thẻ ghi đầy phép cộng trừ' chưa sát nghĩa 'thẻ/phiếu bài tập tính nhẩm'.",
+      "suggestion": "Trong lúc dọn dẹp, ánh mắt A Cẩu lướt qua những tờ phiếu ghi đầy phép cộng trừ nhân chia đơn giản, động tác hơi khựng lại: “...Hóa ra phần lớn đều tính đúng?”"
+    }
+  }
+}

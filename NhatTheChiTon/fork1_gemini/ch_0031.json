@@ -1,0 +1,45 @@
+{
+  "id": 31,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 4,
+  "flagged_count": 9,
+  "flagged": {
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Cụm từ 'sau khi hơi chùn lòng' dịch từ '略微胆怯之后' chưa thoát ý văn phong võ hiệp, nghe hơi yếu ớt.",
+      "suggestion": "sau khi sự e sợ thoáng qua trong lòng"
+    },
+    "50": {
+      "issue": "Từ 'vật cứng' chưa chính xác với '实物' (thực vật/vật thật ở đây chỉ cơ thể người/thịt da đối phương).",
+      "suggestion": "chém trúng da thịt thật sự"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Từ 'Từ khi chiến đấu đến giờ' mang văn phong hiện đại, chưa hợp không khí cổ phong.",
+      "suggestion": "Từ đầu trận chiến đến nay"
+    },
+    "61": {
+      "issue": "Dịch '没有大 hại' thành 'Không có đại hại' là lậm cấu trúc Hán, không tự nhiên trong tiếng Việt.",
+      "suggestion": "Không đáng ngại / Không sao"
+    },
+    "63": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "86": {
+      "issue": "Cụm từ 'tay không buộc được gà' là dịch thô từ '手无缚鸡之力' (trói gà không chặt).",
+      "suggestion": "Đổi thành 'trói gà không chặt' cho chuẩn văn phong tiếng Việt."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 1,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 4,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Từ '猥琐狂' dịch là 'kẻ dâm dục' chưa sát nghĩa thuần phu hoang dã bằng 'kẻ biến thái' hoặc 'tên biến thái'.",
+      "suggestion": "kẻ biến thái"
+    },
+    "7": {
+      "issue": "Câu '应该没事了' dịch 'Nên là không sao rồi' lậm văn phong Trung Quốc hiện đại.",
+      "suggestion": "Chắc là không sao rồi."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót một chữ Hán chưa dịch '干脆'.",
+      "suggestion": "liền"
+    },
+    "18": {
+      "issue": "Cụm '我国古代' nếu đặt vào bối cảnh tiên hiệp võ hiệp xuyên không sẽ làm gãy không khí kiếm hiệp, vì 'nước ta' nghe rất hiện đại.",
+      "suggestion": "một nơi giống như thời cổ đại"
+    },
+    "22": {
+      "issue": "Từ 'hoạt náo' dùng không phù hợp trong ngữ cảnh tư duy đang diễn rầm rộ, chuyển động nhanh.",
+      "suggestion": "hoạt động"
+    },
+    "25": {
+      "issue": "Dịch '黄褐僧衣' thành 'áo cà sa màu vàng nâu' lạm dụng từ chuyên môn; đây chỉ là áo tăng y màu vàng đất/vàng sẫm.",
+      "suggestion": "tăng y màu vàng nâu"
+    },
+    "32": {
+      "issue": "Cụm 'bước chân gấp gáp' chưa chính xác nghĩa của '紧跟着' (bám sát theo sau).",
+      "suggestion": "rảo bước bám sát theo sau"
+    },
+    "37": {
+      "issue": "Còn sót dấu '**'; Có ký tự lọt '**' chưa được dịch hoặc xử lý.",
+      "suggestion": "nô tì / nam sủng"
+    },
+    "39": {
+      "issue": "Từ 'gia nhân' dịch sai nghĩa của '家人' (người nhà/gia đình) trong ngữ cảnh nhớ người thân.",
+      "suggestion": "người nhà"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '八九'",
+      "suggestion": "chỉ tám chín tuổi"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '出头'",
+      "suggestion": "mười mấy tuổi"
+    },
+    "60": {
+      "issue": "Từ 'Bái bẩm' hơi lai căng, văn võ hiệp thuần Việt thường dùng 'Cung kính bẩm' hoặc 'Bẩm'.",
+      "suggestion": "Bẩm đại sư"
+    },
+    "64": {
+      "issue": "Cụm từ 'trước khi có chính thức sư phụ' lậm cấu trúc Trung, từ 'chính thức' đặt trước 'sư phụ' nghe cứng.",
+      "suggestion": "trước khi có sư phụ chính thức"
+    },
+    "74": {
+      "issue": "Cụm từ 'dường như có thật sự có La Hán' lặp từ 'có' và lủng củng.",
+      "suggestion": "nơi này dường như thực sự có La Hán!"
+    }
+  }
+}

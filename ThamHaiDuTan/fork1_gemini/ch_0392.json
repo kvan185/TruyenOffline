@@ -1,0 +1,17 @@
+{
+  "id": 392,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "35": {
+      "issue": "Đại từ nhảy ngôi ngột ngạt (anh -> hắn)",
+      "suggestion": "Thay 'hắn' thành 'anh' cho đồng nhất với các câu trước và sau."
+    },
+    "53": {
+      "issue": "Lỗi dịch từ '瓦斯灯': đèn ga-lăng là sai, phải là đèn khí gas hoặc đèn ga.",
+      "suggestion": "Ánh trời u ám, mây mù hỗn độn, trong “thành bang Frost” không có ánh mặt trời chiếu rọi này, ranh giới giữa ngày và đêm đã biến mất, chỉ có thể dựa vào những thay đổi vi mô của ánh sáng xuyên qua lớp mây và ánh đèn ga thắp sáng trên đường phố để phán đoán, giờ này hẳn đã là màn đêm buông xuống."
+    }
+  }
+}

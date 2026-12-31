@@ -1,0 +1,33 @@
+{
+  "id": 293,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '狼狈'",
+      "suggestion": "thảm hại"
+    },
+    "30": {
+      "issue": "Dịch cụm '血肉崩溃' thành 'thịt nát xương tan' là quá nặng nề và không sát nghĩa gốc (chỉ sự sụp đổ/rã rời của tế bào thịt da như các đoạn trước).",
+      "suggestion": "Mặc dù nguyên nhân sụp đổ khác nhau, nhưng bộ xác ấy dường như cũng xuất hiện tình trạng thịt da sụp đổ vào khoảnh khắc cuối cùng."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót một từ tiếng Trung '人情' chưa được dịch ở đoạn 'thiếu人情'.",
+      "suggestion": "người canh gác ấy tuy mang lại cảm giác cố chấp và vô tình..."
+    },
+    "40": {
+      "issue": "Thiếu từ chỉ định hoặc lượng từ, 'Giáo phái' chưa rõ nghĩa so với '邪教徒' (tên cuồng tín/kẻ theo tà giáo).",
+      "suggestion": "Kẻ theo tà giáo chẳng phải hạng người lương thiện gì."
+    },
+    "53": {
+      "issue": "Đại từ không đồng nhất: 'ngươi' xen giữa xưng hô 'ta - các ngươi'.",
+      "suggestion": "Chúng ăn trộm đồ ăn của các ngươi, rồi đứng trên cành cây, ngạo nghễ cười nhạo to tiếng... Ta ghét nhất là bọn trộm, và những vị khách không mời mà đến tồi tệ. Quạ thì chiếm trọn cả hai điều đó."
+    },
+    "57": {
+      "issue": "Dịch nhầm '碾碎的草药' (thảo dược nghiền nát) thành 'viên thảo dược'.",
+      "suggestion": "Cuối cùng, lão cũng tìm được thứ mình cần trong đống chai lọ. Vừa vặn nắp, đổ một ít thảo dược đã nghiền nhỏ vào lò sưởi, ông vừa thản nhiên nói: “Bởi vì thông thường, đối phó với hai người dễ hơn bốn người.”"
+    }
+  }
+}

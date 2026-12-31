@@ -1,0 +1,25 @@
+{
+  "id": 558,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Cụm từ 'đã gần như nổi nóng' dịch chưa sát nghĩa từ '快燃起来的' (đang sắp bốc cháy/sốt sắng lo lắng)",
+      "suggestion": "đã sắp lo lắng đến phát hoả"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '指向'",
+      "suggestion": "Nếu những gì ngài nhìn thấy thực sự ám chỉ một ngày tận thế..."
+    },
+    "49": {
+      "issue": "森金人 dịch sai thành người rừng vàng, 森金 là tên riêng chủng tộc, cần giữ nguyên âm hoặc dịch thuần túy theo nguyên tác dạng Tuskin/Sen'jin tùy bối cảnh, nhưng ở đây là tên riêng dạng âm Hán Việt (Sâm Kim)",
+      "suggestion": "người Sen'jin"
+    }
+  }
+}

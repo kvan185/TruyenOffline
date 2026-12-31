@@ -1,0 +1,17 @@
+{
+  "id": 194,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhảy ngôi từ nữ sang nam (bản gốc Fanna là nữ, dịch là 'hắn' và 'bản thân hắn').",
+      "suggestion": "Bản thân cô cũng rơi vào trạng thái “quên lãng” tương tự. Mỗi người đều quên đi cùng một thứ, nên cô mới không nhận ra khoảng trống trong ký ức, cũng chẳng ai có thể nhắc nhở cô... Nhưng rốt cuộc cô đã quên đi điều gì, và bắt đầu quên từ khi nào?"
+    },
+    "20": {
+      "issue": "Đại từ xưng hô chưa phù hợp với ngữ cảnh bề trên/quan chức hỏi nhân viên (ngài -> ông/anh/tôi)",
+      "suggestion": "Ở đây chắc không chỉ có một mình ông làm quản lý, đúng không?"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 837,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi sót tên ghép Trung-Việt (周铭－邓肯)",
+      "suggestion": "Chu Minh - Duncan"
+    },
+    "20": {
+      "issue": "Dùng từ 'đống xác' không phù hợp với văn cảnh '残骸' (tàn tích/xác tàu) khi nói về một con tàu vẫn còn được nhắc đến như một thực thể không gian.",
+      "suggestion": "tàn tích của Tàu Tân Hy Vọng"
+    },
+    "29": {
+      "issue": "Cụm 'gặp vận may' dịch sai nghĩa của '撞大运' trong ngữ cảnh này (chữ 'chạm trán/va quẹt' chơi chữ với 'chuyền xui xẻo').",
+      "suggestion": "không phải để Nữ Hoàng xui xẻo đâm phải"
+    },
+    "32": {
+      "issue": "Cụm 'thần Tứ' dịch sai trật tự từ của '四神' (Tứ thần).",
+      "suggestion": "các nút giao Tứ Thần"
+    },
+    "40": {
+      "issue": "Cụm 'chết chóc đăm đăm' dịch từ '死死地' là sai nghĩa. '死死地' ở đây mang nghĩa chăm chú, chằm chằm, không rời mắt.",
+      "suggestion": "Duncan vẫn chằm chằm nhìn cánh cửa phòng thuyền trưởng trước mặt (Cửa Người Mất Tích)."
+    },
+    "63": {
+      "issue": "Từ 'lại' bị thiếu trong cụm 'lại đang suy nghĩ' (tương ứng với chữ 又 trong bản Trung).",
+      "suggestion": "\"……Đừng ồn, ta lại đang suy nghĩ.\""
+    }
+  }
+}

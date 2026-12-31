@@ -1,0 +1,45 @@
+{
+  "id": 482,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "10": {
+      "issue": "Dùng từ 'sạch sẽ' cho '整齐' (ngăn nắp, gọn gàng, có trật tự) là chưa chính xác trong ngữ cảnh miêu tả vật thể mang tính cơ khí.",
+      "suggestion": "gọn gàng"
+    },
+    "11": {
+      "issue": "Dùng 'co giật' cho '蠕动' (ngoằn ngoèo, uốn éo, co duỗi nhịp nhàng) bị lệch sắc thái sang bệnh lý/co giật sợ hãi.",
+      "suggestion": "co duỗi"
+    },
+    "15": {
+      "issue": "Dịch '支柱的外表' thành 'bề ngoài của trụ đá' là thêm chữ 'đá', trong khi đoạn trên chỉ gọi là 'trụ' hoặc 'cột trụ'.",
+      "suggestion": "bề ngoài của cột trụ"
+    },
+    "18": {
+      "issue": "Dịch '这根伫立在深海中的支柱' thành 'trụ đá sừng sững' lại tiếp tục thêm chữ 'đá' không có trong nguyên tác.",
+      "suggestion": "cột trụ sừng sững giữa biển sâu này"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '参差不齐' vào bản dịch.",
+      "suggestion": "Cột trụ quả thực đã dừng lại đột ngột tại đây, tựa như bị một hàm răng sắc nhọn cắn đứt, mép vết đứt gãy gồ ghề, nhấp nhô."
+    },
+    "33": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Gần như không chút do dự, anh lập tức bơi về phía đó."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '参差不齐' và đại từ nhảy ngôi 'hắn'.",
+      "suggestion": "Vượt qua những vách đá gãy gập ở mép cột trụ, lướt qua vùng vật chất tối đang dần lõm xuống trung tâm, giữa đại dương sâu thẳm tĩnh lặng xa rời thế giới văn minh, một tia chớp bất chợt trở thành mục tiêu duy nhất trong mắt Duncan. Anh bơi hết tốc lực qua quãng đường ấy, tiến đến gần tâm điểm của vết nứt trên cột trụ."
+    },
+    "37": {
+      "issue": "Lỗi gõ phím '空****'.",
+      "suggestion": "Duncan lơ lửng trong làn nước biển, nhíu mày quét mắt nhìn khắp vùng tối đen. Nơi trống rỗng này tựa như một dấu ba chấm ngưng tụ..."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh' xuyên suốt chương (Duncan thường được dịch là anh).",
+      "suggestion": "hướng về thứ “trụ cột” khổng lồ dưới chân anh"
+    }
+  }
+}

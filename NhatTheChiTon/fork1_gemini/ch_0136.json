@@ -1,0 +1,77 @@
+{
+  "id": 136,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 17,
+  "flagged": {
+    "7": {
+      "issue": "Dịch chưa chuẩn từ '元孟支' (Nguyên Mạnh Chi) thành 'cao thủ Ngoại Cảnh' ở vế sau, và đoạn 'sợ chọc giận Ngoại Cảnh, để hắn tiện tay giáng cho một đạo lôi thần' (lôi thần ở đây là uy lực sấm sét chứ không phải thần lôi giáng xuống).",
+      "suggestion": "Không dám bước thêm nửa bước, sợ chọc giận 'cường giả Ngoại Cảnh' tiện tay cho mình một đòn lôi đình."
+    },
+    "13": {
+      "issue": "Cụm 'Cửu Khố' là lỗi dịch sai từ '九窍' (Cửu Khiếu, theo từ điển bắt buộc giữ Khai Khiếu, ở đây là Cửu Khiếu Tề Khai).",
+      "suggestion": "Nguyên Mạnh lão đại, kẻ đã khai mở Cửu Khiếu, đang nằm lù lù ở đó!"
+    },
+    "16": {
+      "issue": "Thành ngữ '土鸡瓦狗' dịch là 'gà đất chó gạch' là sai, nghĩa chuẩn là chó sành gà đất / gà đất chó sành.",
+      "suggestion": "tựa như họ chỉ là đám gà đất chó sành, không đáng để mắt tới."
+    },
+    "19": {
+      "issue": "Dùng lại từ 'Cửu Khố' sai quy chuẩn từ điển võ hiệp của hệ thống (九窍 phải dịch là Cửu Khiếu).",
+      "suggestion": "dù là Bạch Bá Chinh, cao thủ Cửu Khiếu, hay Đô Mạt, thuộc hạ trung thành..."
+    },
+    "20": {
+      "issue": "Cụm 'hám hiểm bất tử' (đánh máy sai từ 'hám bất úy tử') dịch thành 'hàm hiểm bất tử' hoặc 'hám hiểm' là sai nghĩa gốc 'hạnh bất úy tử' (liều mạng không sợ chết).",
+      "suggestion": "Dưới uy thế thiên địa đáng sợ ấy, việc liều chết không sợ hãi rốt cuộc cũng chỉ là lời nói suông."
+    },
+    "21": {
+      "issue": "Lỗi dịch cụm 'lùi lũi mấy bước' (đúng ra là lùi vài bước), và câu 'chẳng phải phật tổ che chở đó sao' dịch chưa mượt sát nghĩa 'hắn không tới giết chúng ta đã là phật tổ che chở'.",
+      "suggestion": "Chúng Trung Nha Sa càng thêm thảm hại, kẻ thì lùi lại mấy bước, kẻ thì mềm nhũn ngồi bệt xuống đất, chẳng ai dám ngước mắt nhìn thẳng Mạnh Kỳ. Dẫu đã xác định rõ hắn chính là tiểu hòa thượng trong lệnh truy sát của Tà Đao, nhưng vấn đề là hắn không ra tay giết bọn họ đã là phật tổ che chở, ai còn dám bước lên vuốt râu rồng, chạm vào nghịch lân?"
+    },
+    "23": {
+      "issue": "Cụm 'đắc ý đao ý' bị dịch cứng thành 'đắc ý đao pháp', từ 'phù篆' dịch là 'phù chú' nhưng ở đây là bùa chú. Cấu trúc câu dài dịch chưa thực sự trôi chảy.",
+      "suggestion": "Bạch Bá Chinh từ cuộc giao thủ nãy giờ nhận ra thực lực của Mạnh Kỳ chỉ ở tứ khiếu, mang một chiêu đao pháp lĩnh ngộ đao ý thuộc cấp Ngoại Cảnh, có thể vượt cấp khiêu chiến dù chưa tới Ngoại Cảnh. Việc lôi điện đánh chết Nguyên Mạnh Chi hẳn là hiệu quả từ khí cụ hoặc bùa chú trên người hắn. Nhưng ai biết hắn có còn thứ tương tự hay không, hoặc món đồ đó còn dùng được nữa không? Vì Nguyên Mạnh Chi mà liều mạng thật sự không đáng, tốt nhất là báo cho Tắc La Cư, để vị cao thủ Ngoại Cảnh ấy tự mình xử lý."
+    },
+    "25": {
+      "issue": "Cụm 'trên lưng hắn chéo mang một đao một kiếm, eo cũng treo thêm một thanh' lủng củng, 'vòng vây của gần trăm kẻ địch' dịch từ 'ring/vòng quanh' (环顾) chưa chính xác bằng 'đám đông vây quanh'.",
+      "suggestion": "Trên lưng hắn chéo đao lẫn kiếm, bên hông cũng giắt một thanh, tay trái đặt trên đốc kiếm, khí độ ung dung, thong thả tự tại, giữa sự vây quanh của gần trăm tên địch, hắn sải bước phong lưu đi ra khỏi cửa, biến mất vào bóng đêm bên ngoài."
+    },
+    "36": {
+      "issue": "Dịch sót từ '狗日的' thành 'Con khốn kiếp' (thiếu tính thô tục địa phương của 'Con chó chết').",
+      "suggestion": "Mẹ kiếp Lục Đạo Luân Hồi Chi Chủ, chỉ nói Lôi Ngân có thể dẫn thiên lôi trợ giúp ba lần trong thời tiết mưa bão, hoàn toàn không hề nhắc tới việc nó tiêu hao tinh lực kinh khủng thế này!"
+    },
+    "37": {
+      "issue": "Cụm '本来还剩普通的战斗之能' dịch thành 'vẫn còn sức chiến đấu bình thường' chưa mượt.",
+      "suggestion": "Sau khi tung ra toàn lực một đao 'Đoạn Thanh Tịnh', hắn vốn vẫn còn chút khả năng chiến đấu thông thường, nhưng giờ đây, ngoài việc đi lại, thật sự không còn chút sức lực dư thừa nào nữa."
+    },
+    "40": {
+      "issue": "Cụm 'đồ gà đất chó gạch' dịch sát nghĩa đen từ '土鸡瓦狗' (thổ kê ngõa cẩu), trong võ hiệp tiếng Việt thường dùng 'đồ gà đất chó sành' hoặc 'đồ gà đất chó kiểng'.",
+      "suggestion": "Đồ gà đất chó sành"
+    },
+    "44": {
+      "issue": "Đoạn 'tay trái đặt lên kiếm' nhưng ở câu 41 và từ điển thì Mạnh Kỳ dùng đao (长刀), dịch là 'kiếm' là sai binh khí.",
+      "suggestion": "lại lần nữa tay trái đặt lên đao"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '歹' chưa được dịch ở cuối câu.",
+      "suggestion": "Không thể để lộ ra rằng sức lực chỉ còn chút xíu, bằng không khó bảo Tả Tửu Quỷ không sinh lòng ác ý."
+    },
+    "57": {
+      "issue": "Cụm 'lái thuyền' dùng chưa mượt, nên dùng 'gọi thuyền phu' hoặc 'người chèo thuyền'.",
+      "suggestion": "Đến bờ bên kia rồi hãy đưa cho người chèo thuyền."
+    },
+    "60": {
+      "issue": "Cụm 'thân trạng của mình' lậm cấu trúc Hán Việt, nghe cứng nhắc.",
+      "suggestion": "điều chỉnh trạng thái của bản thân."
+    },
+    "61": {
+      "issue": "Cụm 'đưa tay ra hiệu' dịch sai nghĩa từ '摆出送贴姿势' (đưa ra tư thế hạ thiệp/xuất thiệp chiêu thức kiếm pháp).",
+      "suggestion": "thủ thế rút kiếm"
+    },
+    "70": {
+      "issue": "Từ 'phù trạch' là lỗi chính tả gõ sai, chữ Hán là 符篆 (phù triện).",
+      "suggestion": "đạo phù triện"
+    }
+  }
+}

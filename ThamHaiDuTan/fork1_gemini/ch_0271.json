@@ -1,0 +1,25 @@
+{
+  "id": 271,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "45": {
+      "issue": "Từ 'bốp' ở đây không phù hợp với hành động tháo đầu khớp búp bê (âm thanh bóc/nhổ vật dính)",
+      "suggestion": "thay 'bốp' bằng 'bóc' hoặc 'phắt'"
+    },
+    "54": {
+      "issue": "Từ 'hài hước' chưa sát nghĩa với '谐门' (quái dị/dở khóc dở cười)",
+      "suggestion": "thay 'hài hước' bằng 'quái dị' hoặc 'dở khóc dở cười'"
+    },
+    "58": {
+      "issue": "Cụm 'Qua một lúc lâu không rõ' lủng củng, dịch sát cấu trúc Trung",
+      "suggestion": "sửa thành 'Không biết qua bao lâu'"
+    },
+    "75": {
+      "issue": "Đại từ nhảy ngôi: Duncan đang được xưng là 'anh' ở các câu trước, sang câu này chuyển thành 'hắn'.",
+      "suggestion": "Thay 'hắn' thành 'anh'."
+    }
+  }
+}

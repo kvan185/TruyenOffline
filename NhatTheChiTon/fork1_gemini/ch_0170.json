@@ -1,0 +1,97 @@
+{
+  "id": 170,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 6,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Miếu Sơn Thần trấn Dạ lộn trật tự, tên địa danh Dạ Trấn (Miếu Sơn Thần ở Dạ Trấn) bị dịch ngược.",
+      "suggestion": "Chương 21: Miếu Sơn Thần ở Dạ Trấn"
+    },
+    "2": {
+      "issue": "Cụm 'đầy mặt thịt ngang' đọc rất lủng củng và Hán Việt.",
+      "suggestion": "Mặt mày bặm trợn, thịt u thịt nượng"
+    },
+    "6": {
+      "issue": "Từ 'nhấn mạnh' dùng sai văn cảnh gốc '强调著' (nhấn mạnh/khẳng định), dùng 'khẳng định' hoặc 'bồi thêm' sẽ mượt hơn.",
+      "suggestion": "Người thứ hai từ bên phải bồi thêm."
+    },
+    "9": {
+      "issue": "Câu VI dịch gộp lộn xộn chủ ngữ: 'Bốn anh em nhà Trịnh đứng xa nhất bên phải' nhưng câu CN chỉ là '最右侧的郑家兄弟' (anh em họ Trịnh ở phía ngoài cùng bên phải).",
+      "suggestion": "“Hắn chết rồi.” Anh em họ Trịnh ở phía ngoài cùng bên phải nhìn thi thể Kiếm Tướng Quân nói."
+    },
+    "14": {
+      "issue": "Cụm 'lũ gà đất chó gạch' là sai thành ngữ, phải là 'chó gà gốm' hoặc 'đất nẻ gà gốm' (thổ kê ngoã cẩu).",
+      "suggestion": "tựa như bốn kẻ trước mắt chỉ là đám bù nhìn gốm."
+    },
+    "19": {
+      "issue": "Cụm 'Chúng ta là đủ rồi!' hơi cứng và lậm cấu trúc.",
+      "suggestion": "“Bọn ta là đủ rồi!”"
+    },
+    "20": {
+      "issue": "Lỗi chính tả từ 'thu thê thi thể'.",
+      "suggestion": "Thật đáng tiếc, chẳng còn ai thu thọ thi thể các ngươi nữa."
+    },
+    "22": {
+      "issue": "Lỗi chính tả từ 'thu thê thi thể'.",
+      "suggestion": "\"Không cần ai thu thọ thi thể cho chúng ta.\""
+    },
+    "24": {
+      "issue": "Lỗi chính tả từ 'thu thê thi thể'.",
+      "suggestion": "\"Người cần thu thọ thi thể là ngươi.\""
+    },
+    "41": {
+      "issue": "Lỗi dịch tên họ nhân vật: 郑家 (Trịnh gia) bị dịch thành Tả gia.",
+      "suggestion": "Trịnh gia tứ hung"
+    },
+    "42": {
+      "issue": "Lỗi dịch tên họ nhân vật: 郑家 (Trịnh gia) bị dịch thành Tả gia.",
+      "suggestion": "Trịnh gia tứ hung"
+    },
+    "43": {
+      "issue": "Lỗi dịch tên họ nhân vật: 郑家 (Trịnh gia) bị dịch thành Tả gia.",
+      "suggestion": "Trịnh gia tứ hung"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '指使' chưa được dịch.",
+      "suggestion": "chỉ sử ám sát -> sai khiến ám sát"
+    },
+    "49": {
+      "issue": "Lỗi dịch tên họ nhân vật: 郑家 (Trịnh gia) bị dịch thành Tả gia.",
+      "suggestion": "Trịnh gia tứ hung"
+    },
+    "51": {
+      "issue": "Lỗi dịch tên họ nhân vật: 郑家 (Trịnh gia) bị dịch thành Tả gia.",
+      "suggestion": "Trịnh gia tứ hung"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '一斑' chưa được dịch.",
+      "suggestion": "có thể thấy một đốm trong báo đốm / có thể thấy rõ phần nào"
+    },
+    "57": {
+      "issue": "Câu '凄风自然有苦雨' dịch thành 'Gió thê thiết tự nhiên có mưa khổ' nghe rất cứng và gượng ép.",
+      "suggestion": "Gió thê lương ắt kèm mưa buốt giá"
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "67": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "81": {
+      "issue": "miếu núi thần lậm cấu trúc Hán",
+      "suggestion": "miếu Sơn thần"
+    }
+  }
+}

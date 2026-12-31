@@ -1,0 +1,29 @@
+{
+  "id": 660,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 4,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi thuật ngữ cơ khí: 螺旋桨 là chân vịt/cánh quạt chân vịt, dịch thành 'bánh lái' là sai.",
+      "suggestion": "chân vịt"
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '亲手'.",
+      "suggestion": "tự tay"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '蠕动'.",
+      "suggestion": "ngoằn ngoèo"
+    },
+    "15": {
+      "issue": "Dùng từ 'lý giải' không phù hợp với ngữ cảnh gỡ rối dây.",
+      "suggestion": "gỡ ra được"
+    },
+    "23": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

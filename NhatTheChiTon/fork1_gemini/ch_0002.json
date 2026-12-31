@@ -1,0 +1,61 @@
+{
+  "id": 2,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'Lão' không khớp với vai vế sư sãi đồng辈 hoặc chưa rõ ngữ cảnh xưng hô trong chùa.",
+      "suggestion": "Hắn có nhìn ra điều gì bất thường không?"
+    },
+    "5": {
+      "issue": "Dùng từ 'Lão' không phù hợp với nhân vật Huyền Tàng ở đây.",
+      "suggestion": "Hắn không hề ám chỉ, mà nói thẳng ra."
+    },
+    "6": {
+      "issue": "Dùng từ 'lão' chưa chuẩn xác khi gọi Huyền Tàng.",
+      "suggestion": "Ừm, hắn tưởng ta nhìn là đang cầu xin..."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Bản gốc chữ Hán là 杂物院 (Tạp Vật Viện), nhưng trong từ điển cố định của truyện này là 杂役院 (Tạp Dịch Viện).",
+      "suggestion": "Theo ta đến Tạp Dịch Viện cạo đầu, nhận áo cà sa và kinh Phật."
+    },
+    "25": {
+      "issue": "Dùng từ 'sớm v.v.' ở cuối câu liệt kê nghe chưa tự nhiên và văn phong kiếm hiệp.",
+      "suggestion": "Đổi thành 'mười hai tiểu chú sớm, v.v.'"
+    },
+    "27": {
+      "issue": "Cụm 'mặt tường' là dịch sát từ '面壁' (diện bích), trong tiếng Việt thường gọi là diện bích hoặc úp mặt vào vách.",
+      "suggestion": "Đổi thành 'diện bích'"
+    },
+    "28": {
+      "issue": "Tên riêng '杂物院' bị dịch nhầm thành 'Tạp Vật Viện', trong khi bối cảnh trước đó và từ điển khóa là '杂役院' (Tạp Dịch Viện).",
+      "suggestion": "Đổi thành 'Tạp Dịch Viện'"
+    },
+    "36": {
+      "issue": "Thành ngữ '锯嘴葫芦' (bầu bí ngậm miệng/câm như hến) bị dịch là 'làm hột mít' là sai nghĩa và lệch phong cách.",
+      "suggestion": "Đổi thành 'câm như hến' hoặc 'lầm lì ít nói'"
+    },
+    "38": {
+      "issue": "Cụm 'không tiện làm hỏng con người' dịch thô từ '不便误人子弟' (không tiện lỡ dở con cái nhà người ta / lỡ làng đời người).",
+      "suggestion": "Đổi thành 'không tiện lỡ dở con em nhà người ta'"
+    },
+    "40": {
+      "issue": "Dùng từ 'tiểu tăng' chưa chuẩn xác vì Chân Ứng và Chân Quan trong bản gốc chỉ dùng '两个和尚' (hai hòa thượng/hai vị tăng nhân), không phải tiểu sa di nhỏ tuổi.",
+      "suggestion": "Tim Mạnh Kỳ đập thình thịch một nhịp, Huyền Tàng lần đầu tiên đích thân sắp xếp việc của hắn, chẳng lẽ hai vị tăng nhân Chân Ứng, Chân Quan thật sự có chỗ đặc biệt, có thể giúp được mình sao?"
+    },
+    "54": {
+      "issue": "Cụm 'thì càng thêm' nghe ngang và lậm văn phong Trung Quốc.",
+      "suggestion": "Còn Chân Ứng lại càng nhắm mắt lại, tiếp tục ngủ."
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Dịch sót vế ‘但既然什么侯爷并未收走’ thành ‘Nhưng既然 vị Hầu gia kia không lấy đi’, làm rơi mất chữ '什么' (vị Hầu gia nào đó/vị Hầu gia gì đó).",
+      "suggestion": "Nhưng ngẫm lại vị Hầu gia gì đó kia không thu đi..."
+    },
+    "63": {
+      "issue": "Lỗi nhảy ngôi: Nhân vật gốc là 真应 (Chân Ứng) nhưng VI lại dịch nhầm thành Chân Quan (真观).",
+      "suggestion": "Lúc này, Chân Ứng vốn luôn ngủ say bỗng lật người ngồi dậy..."
+    }
+  }
+}

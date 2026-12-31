@@ -1,0 +1,493 @@
+{
+  "id": 55,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 21,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 32,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 37,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 41,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 56,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 60,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 69,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 71,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第五十五章 撞破",
+      "vi": "Chương 55: Chạm Phá"
+    },
+    {
+      "id": 1,
+      "cn": "月明星稀，孤照悬崖，躲在暗处的孟奇一眼就认出了这道人影是谁。",
+      "vi": "Trăng sáng sao thưa, ánh trăng cô độc chiếu xuống vách đá, Mạnh Kỳ ẩn nấp trong bóng tối, chỉ một cái nhìn đã nhận ra bóng người kia là ai."
+    },
+    {
+      "id": 2,
+      "cn": "真永！",
+      "vi": "Chân Vĩnh!"
+    },
+    {
+      "id": 3,
+      "cn": "虽然这段时日来，孟奇的精力主要放在金钟罩和刀法、轻功的修炼上，与武僧院也隔着很多院落，交流不便，但恢复讲经院学习后，他每日还是能碰上真永，闲聊几句，了解寺内琐碎杂事，因此，即使这道人影侧对着孟奇，他依然确信对方就是真永！",
+      "vi": "Dẫu thời gian qua, tinh thần của Mạnh Kỳ chủ yếu dồn vào tu luyện Kim Chung Tráo, đao pháp và khinh công, lại cách xa Võ Tăng Viện bởi nhiều tòa viện, giao tiếp bất tiện, nhưng sau khi khôi phục việc học tại Giảng Kinh Viện, ngày nào hắn cũng có thể gặp Chân Vĩnh, trò chuyện vài câu, nắm bắt những chuyện vặt vãnh trong tự. Vì vậy, dù bóng người kia quay mặt về phía Mạnh Kỳ, hắn vẫn xác tín đối phương chính là Chân Vĩnh!"
+    },
+    {
+      "id": 4,
+      "cn": "他这么晚到悬崖来做什么？",
+      "vi": "Hắn đến vách đá này muộn thế này làm gì?"
+    },
+    {
+      "id": 5,
+      "cn": "莫非真有什么天大的秘密？",
+      "vi": "Hay là thật sự có bí mật lớn lao?"
+    },
+    {
+      "id": 6,
+      "cn": "孟奇略微烦躁地想着，自己身怀大秘，完全不愿意陷入别的事件当中，以免被人发现异常之处。",
+      "vi": "Mạnh Kỳ hơi bực bội suy nghĩ, bản thân ôm giữ đại bí, hoàn toàn không muốn dính líu đến sự việc khác, kẻo bị người phát hiện chỗ bất thường."
+    },
+    {
+      "id": 7,
+      "cn": "在少林寺里，他只想做个安静的小沙弥。",
+      "vi": "Trong Thiếu Lâm Tự, hắn chỉ muốn làm một tiểu sa di yên lặng."
+    },
+    {
+      "id": 8,
+      "cn": "正是抱着这种心态和自身还不算高手的自觉，上次真观之事，他才没有贸然探索密道，而是直接返回，发出了信号。",
+      "vi": "Chính vì mang tâm thái đó cùng sự tự giác bản thân chưa phải cao thủ, lần trước chuyện của Chân Quan, hắn mới không mạo hiểm khám phá mật đạo, mà trực tiếp quay về, phát ra tín hiệu."
+    },
+    {
+      "id": 9,
+      "cn": "灰色人影回过头，警戒地四下打量，迷离的月光照在他的脸上，清晰地昭示出孟奇的判断没错，他正是真永。",
+      "vi": "Bóng người xám ngoắt đầu, cảnh giác nhìn quanh, ánh trăng mơ hồ chiếu lên mặt hắn, rõ ràng cho thấy phán đoán của Mạnh Kỳ không sai, hắn chính là Chân Vĩnh."
+    },
+    {
+      "id": 10,
+      "cn": "孟奇屏住呼吸，控制着心跳，不愿惹来真永的注意，期盼他快点离开，然后自己就能神不知鬼不觉地重新开始巡逻了，等到明日真慧将之前的事情禀告师父，真永的秘密自然会被查出。",
+      "vi": "Mạnh Kỳ nín thở, kiểm soát nhịp tim, không muốn gây chú ý cho Chân Vĩnh, mong hắn mau rời đi, rồi mình có thể thần không biết quỷ không hay bắt đầu tuần tra lại, đợi đến ngày mai Chân Tuệ bẩm báo chuyện trước đó với sư phụ, bí mật của Chân Vĩnh tự nhiên sẽ bị tra ra."
+    },
+    {
+      "id": 11,
+      "cn": "这里偏僻隐蔽，几乎无人知晓，真永习惯性地检视了一番后，从怀里掏出了一本书册，侧脸带笑地翻看起来。",
+      "vi": "Nơi này hẻo lánh kín đáo, hầu như không ai hay biết, Chân Vĩnh theo thói quen kiểm tra một lượt, rồi từ trong ngực lấy ra một cuốn sách, nghiêng mặt mỉm cười lật giở xem."
+    },
+    {
+      "id": 12,
+      "cn": "清冷月华洒落，眼窍相关窍穴已经凝练六处的孟奇发现真永手中的书册，纸张泛白，不似书写秘籍所用的“木华纸”等珍贵纸张，倒像是诵经堂内供沙弥们临摹练字的劣纸。",
+      "vi": "Ánh trăng thanh lạnh rưới xuống, Mạnh Kỳ, người đã ngưng luyện được sáu chỗ huyệt đạo liên quan đến nhãn khiếu, phát hiện cuốn sách trong tay Chân Vĩnh, giấy màu trắng nhợt, không giống loại giấy quý như \"Mộc Hoa Chi\" dùng để viết bí kíp, mà giống loại giấy kém chất lượng trong Tụng Kinh Đường để các sa di tập viết."
+    },
+    {
+      "id": 13,
+      "cn": "“难道是用普通纸张抄写的书册？”孟奇下意识推测著。",
+      "vi": "\"Chẳng lẽ là cuốn sách được sao chép bằng giấy thường?\" Mạnh Kỳ bất giác suy đoán."
+    },
+    {
+      "id": 14,
+      "cn": "真永看得入神，口中喃喃有词，一时竟然没有了干“坏事”者迅速离开现场的自觉，这让孟奇暗暗着急。",
+      "vi": "Chân Vĩnh xem say sưa, miệng lẩm bẩm, nhất thời mất đi sự tự giác của kẻ làm \"điều xấu\" phải nhanh chóng rời khỏi hiện trường, khiến Mạnh Kỳ thầm sốt ruột."
+    },
+    {
+      "id": 15,
+      "cn": "他倒是不怕自身无法忍耐，而是身边的小师弟从未经历过这种状况，随着时间的推移，很可能焦躁不安，到时候非常容易碰到什么，发出声响。",
+      "vi": "Hắn không sợ bản thân không kìm được, mà là tiểu sư đệ bên cạnh chưa từng trải qua tình huống này, theo thời gian trôi qua, rất có thể sẽ bất an, lúc đó rất dễ va vào thứ gì đó, phát ra tiếng động."
+    },
+    {
+      "id": 16,
+      "cn": "孟奇微微侧头，望向真永，阴影晃动之下，他的脸庞显得晦暗，隐约带着几分好奇，正专心致志地看着真永。",
+      "vi": "Mạnh Kỳ hơi nghiêng đầu, nhìn về phía Chân Vĩnh, dưới bóng tối lay động, gương mặt hắn trông u ám, thoáng lộ vẻ tò mò, đang chăm chú nhìn Chân Vĩnh."
+    },
+    {
+      "id": 17,
+      "cn": "心意如一还是不错嘛……见状，孟奇默默赞扬了一句。",
+      "vi": "Tâm ý như một vẫn không tệ... Thấy vậy, Mạnh Kỳ thầm khen một câu."
+    },
+    {
+      "id": 18,
+      "cn": "过了一炷香的样子，真永调整了下僵硬的姿势，碰到了一块碎石，让它骨溜溜滚下悬崖，却没有响声传回。",
+      "vi": "Qua chừng một nén hương, Chân Vĩnh điều chỉnh tư thế cứng đờ, vô tình chạm vào một viên đá nhỏ, khiến nó lăn tròn xuống vách đá, nhưng không có tiếng động truyền lại."
+    },
+    {
+      "id": 19,
+      "cn": "被这动静惊醒，真永恋恋不舍地合上了手中书籍。",
+      "vi": "Bị tiếng động đánh thức, Chân Vĩnh luyến tiếc gập cuốn sách trong tay."
+    },
+    {
+      "id": 20,
+      "cn": "他不敢停留太久，将手伸到了崖外摸索。",
+      "vi": "Hắn không dám lưu lại quá lâu, đưa tay ra ngoài vách đá dò tìm."
+    },
+    {
+      "id": 21,
+      "cn": "摸索了一阵，他右手收回，多了一个油纸包。",
+      "vi": "Dò tìm một lúc, hắn thu tay phải về, trong lòng bàn tay đã多出 một gói giấy dầu."
+    },
+    {
+      "id": 22,
+      "cn": "“悬崖外侧看来有藏东西的缝隙，倒是隐蔽……”孟奇若有所思地点了点头。",
+      "vi": "“Bên ngoài vách đá dường như có khe hở để giấu đồ, thật là kín đáo…” Mạnh Kỳ trầm ngâm gật đầu."
+    },
+    {
+      "id": 23,
+      "cn": "真永打开油纸包，里面是好几本厚薄不同的书册，他将手中那本也放了进去，然后重新包裹严实。",
+      "vi": "Chân Vĩnh mở gói giấy dầu ra, bên trong là mấy cuốn sách dày mỏng khác nhau. Hắn đặt cuốn sách trong tay vào đó, rồi gói lại thật kín."
+    },
+    {
+      "id": 24,
+      "cn": "就在这时，一只莽撞的老鼠从洞里奔出，吓得真慧往后躲了躲。",
+      "vi": "Đúng lúc này, một con chuột già hung hăng từ trong hang lao ra, khiến Chân Tuệ giật mình lùi lại."
+    },
+    {
+      "id": 25,
+      "cn": "咔嚓，树枝断掉的声音在安静的夜里分外清晰！",
+      "vi": "Kẽo kẹt, tiếng cành cây gãy vụn vang lên rõ mồn một trong đêm tĩnh mịch!"
+    },
+    {
+      "id": 26,
+      "cn": "啪一声，真永手一抖，油纸包落地，惊愕恐慌地回望了过来。",
+      "vi": "Bốp một tiếng, Chân Vĩnh tay run lên, gói giấy dầu rơi xuống đất, hắn kinh hãi quay đầu nhìn lại."
+    },
+    {
+      "id": 27,
+      "cn": "与此同时，他左手下意识就摸向了崖外。",
+      "vi": "Đồng thời, tay trái hắn theo bản năng đưa ra ngoài vách đá."
+    },
+    {
+      "id": 28,
+      "cn": "“谁？”真永压低嗓音喝问，似乎还没有看到孟奇和真慧。",
+      "vi": "“Ai?” Chân Vĩnh hạ giọng quát hỏi, dường như vẫn chưa nhìn thấy Mạnh Kỳ và Chân Tuệ."
+    },
+    {
+      "id": 29,
+      "cn": "话音刚落，孟奇还未想出对策时，真永突地猛扑过来，左手拖着一口锋利的戒刀。",
+      "vi": "Lời vừa dứt, khi Mạnh Kỳ chưa kịp nghĩ ra đối sách, Chân Vĩnh bỗng lao tới, tay trái kéo theo một thanh giới đao sắc bén."
+    },
+    {
+      "id": 30,
+      "cn": "他的喝问竟是疑兵之计！",
+      "vi": "Câu quát hỏi của hắn hóa ra là nghi binh!"
+    },
+    {
+      "id": 31,
+      "cn": "“蓄气大成，他果然隐瞒了实力……”看到真永的身形动作后，孟奇叹了口气，左肩一沉，毫不避让地往著真永的刀口撞去。",
+      "vi": "“Súc Khí đại thành, hắn quả thật đã giấu đi thực lực…” Thấy thân hình và động tác của Chân Vĩnh, Mạnh Kỳ thở dài, vai trái hạ xuống, không hề né tránh mà đâm thẳng vào lưỡi đao của Chân Vĩnh."
+    },
+    {
+      "id": 32,
+      "cn": "真永故布疑阵，突发奇招，正想着林中藏着的敌人应该来不及躲避了，最好能一招杀掉，却愕然看到一道人影不闪不避，正正撞向刀锋。",
+      "vi": "Chân Vĩnh cố tình bày nghi trận, tung ra chiêu thức bất ngờ, đang nghĩ rằng kẻ địch ẩn nấp trong rừng chắc chắn không kịp né tránh, tốt nhất là một chiêu kết liễu, nhưng kinh ngạc thấy một bóng người không闪 không tránh, đâm thẳng vào lưỡi đao."
+    },
+    {
+      "id": 33,
+      "cn": "铮！戒刀如中金石，真永暗道一声不好，想也不想就匆忙后退。",
+      "vi": "Ching! Giới đao như chạm vào kim thạch, Chân Vĩnh thầm kêu không ổn, không kịp suy nghĩ liền vội vã lùi lại."
+    },
+    {
+      "id": 34,
+      "cn": "这时，一记刀光从他完全想不到的侧面斩来，角度刁钻，位置怪异，难以躲避。",
+      "vi": "Đúng lúc đó, một vệt đao quang từ phía bên hông mà hắn hoàn toàn không ngờ tới chém tới, góc độ hiểm hóc, vị trí quái dị, khó lòng tránh né."
+    },
+    {
+      "id": 35,
+      "cn": "真永咬紧牙关，戒刀一落，身随刀动，险之又险地避开了孟奇这一刀。",
+      "vi": "Chân Vĩnh nghiến chặt răng, giới đao hạ xuống, thân hình theo đao mà động, may mắn tránh được một đao này của Mạnh Kỳ."
+    },
+    {
+      "id": 36,
+      "cn": "咦……孟奇泛起了几分疑惑，真永仓促之间竟然躲过了自己这一招“血刀”，他所展刀法，精妙不凡，步伐玄奥，绝非庸品。",
+      "vi": "Hả… Mạnh Kỳ sinh ra vài phần nghi hoặc, Chân Vĩnh trong lúc vội vàng lại tránh được chiêu “Huyết Đao” của hắn, đao pháp triển khai tinh diệu phi phàm, bước chân huyền ảo, tuyệt không phải hạng tầm thường."
+    },
+    {
+      "id": 37,
+      "cn": "真慧跨步上前，脸含微笑，安宁静谧，右手成拈花状拂出，颇有几分出尘之意。",
+      "vi": "Chân Tuệ bước lên, mặt mang nụ cười, an tĩnh thanh tịnh, tay phải thành thế Niệm Hoa phất ra, mang几分 ý thoát tục."
+    },
+    {
+      "id": 38,
+      "cn": "真永预先知道还有一位敌人，对真慧的出手并不意外，脸色一肃，刀光一敛，正正挡住了真慧的“拈花指”。",
+      "vi": "Chân Vĩnh đã biết trước còn có một kẻ địch, nên không ngạc nhiên trước động tác của Chân Tuệ, sắc mặt nghiêm lại, đao quang thu lại, chặn thẳng “Niệm Hoa Chỉ” của Chân Tuệ."
+    },
+    {
+      "id": 39,
+      "cn": "接着，他右腿一弹，踢向真慧，戒刀一斜，悠然斩落，直指孟奇。",
+      "vi": "Tiếp đó, hắn chân phải bật ra, đá về phía Chân Tuệ, giới đao nghiêng sang, ung dung chém xuống, chỉ thẳng vào Mạnh Kỳ."
+    },
+    {
+      "id": 40,
+      "cn": "这一刀，精妙玄奥，竟给了孟奇三千烦恼丝应刀而落之感。",
+      "vi": "Một nhát đao ấy tinh diệu huyền ảo, khiến Mạnh Kỳ cảm giác ba nghìn phiền não tơ tóc của mình cũng ứng đao mà rơi rụng."
+    },
+    {
+      "id": 41,
+      "cn": "这绝对是一门恐怖的刀法！孟奇不敢怠慢，身法展开，形如鬼魅，每一刀都从不可思议的地方斩出。",
+      "vi": "Đây tuyệt đối là một môn đao pháp khủng bố! Mạnh Kỳ không dám khinh suất, thân pháp triển khai, hình như quỷ魅, mỗi nhát đao đều chém ra từ những nơi không thể tưởng tượng nổi."
+    },
+    {
+      "id": 42,
+      "cn": "真永练刀都是暗地里进行，少有机会施展，亦没有生死之间的锤炼，一时之间，被正常发挥实力的孟奇逼得手忙脚乱，每一刀之后，都有对方下一刀会从任何地方任何角度斩来的感觉，身心渐渐交瘁。",
+      "vi": "Chân Vĩnh luyện đao đều tiến hành trong bóng tối, ít có cơ hội thi triển, cũng không có sự rèn giũa giữa sinh tử, nhất thời bị Mạnh Kỳ phát huy thực lực bình thường ép đến tay chân lúng túng, sau mỗi nhát đao đều có cảm giác nhát đao tiếp theo của đối phương sẽ chém đến từ bất kỳ nơi nào, bất kỳ góc độ nào, thân tâm dần dần giao cùi."
+    },
+    {
+      "id": 43,
+      "cn": "另外一边的真慧，由于实战经验缺乏，躲避真永弹腿时，竟没能保持住平衡，踉踉跄跄往侧方退去，险险跌落悬崖。",
+      "vi": "Bên kia, Chân Tuệ do thiếu kinh nghiệm thực chiến, khi né tránh đản cước của Chân Vĩnh, lại không giữ được thăng bằng, loạng choạng lùi về phía bên cạnh, suýt nữa thì rơi xuống vực sâu."
+    },
+    {
+      "id": 44,
+      "cn": "“啊！”他轻叫了一声，因为发现自己将那油纸包扫到了悬崖之外，消失于了云雾之中。",
+      "vi": "“A!” Hắn khẽ kêu lên một tiếng, vì phát hiện mình đã quét cái gói giấy dầu ra ngoài vách đá, biến mất trong sương mù."
+    },
+    {
+      "id": 45,
+      "cn": "孟奇见悬崖狭窄，自身步伐难以淋漓尽致地发挥，亦不想耽搁太久，引来变化，于是一刀斩出后，趁真永手忙脚乱，竟然猛扑了过去，直接拿胸口抵住对方的戒刀。",
+      "vi": "Mạnh Kỳ thấy vách đá hẹp, bước chân của bản thân khó mà phát huy triệt để, cũng không muốn trì hoãn quá lâu, dẫn đến biến hóa, nên sau khi chém ra một nhát đao, nhân lúc Chân Vĩnh tay chân lúng túng, bỗng nhiên xông tới, dùng ngực áp thẳng vào giới đao của đối phương."
+    },
+    {
+      "id": 46,
+      "cn": "铮！戒刀斩中，划破了僧袍，再次发出金石脆响，留下了一道白白的划痕。",
+      "vi": "Chanh! Giới đao chém trúng, xé rách tăng bào, lại phát ra tiếng giòn tan như kim thạch, để lại một vết cào trắng xóa."
+    },
+    {
+      "id": 47,
+      "cn": "因为圆月高照，真永已经认出了对方是真定，知道他金钟罩恐怖，所以之前每一刀，都尽量劈向了要害和罩门，可是，他想不到真定的刀法如此怪异，也想不到他的打法如此强横和野蛮，竟趁自己来不及变招，用胸口硬挡了戒刀！",
+      "vi": "Vì trăng tròn treo cao, Chân Vĩnh đã nhận ra đối phương là Chân Định, biết Kim Chung Tráo của hắn khủng bố, nên trước đó mỗi nhát đao đều cố gắng chém vào huyệt đạo và kìm môn, nhưng hắn không ngờ đao pháp của Chân Định lại quái dị đến vậy, cũng không ngờ cách đánh của hắn lại cường hoành và dã man đến thế, nhân lúc mình không kịp biến chiêu, dùng ngực cứng đanh đỡ lấy giới đao!"
+    },
+    {
+      "id": 48,
+      "cn": "猝不及防之下，他已是没了变化方向的机会！",
+      "vi": "Trong lúc bất ngờ, hắn đã mất cơ hội thay đổi hướng!"
+    },
+    {
+      "id": 49,
+      "cn": "强行突破成功的孟奇，戒刀一伸，横在了他的脖子之上。",
+      "vi": "Mạnh Kỳ, người đã đột phá thành công, đưa giới đao ra, ngang qua cổ hắn."
+    },
+    {
+      "id": 50,
+      "cn": "当，真永丢掉戒刀，做出不再反抗的姿势。",
+      "vi": "Cạch, Chân Vĩnh buông giới đao, làm tư thế không còn kháng cự."
+    },
+    {
+      "id": 51,
+      "cn": "真慧重新上前，拈花指一拂，封闭了真永几处大穴。",
+      "vi": "Chân Tuệ tiến lên, Niệm Hoa Chỉ một phất, phong bế mấy đại huyệt của Chân Vĩnh."
+    },
+    {
+      "id": 52,
+      "cn": "孟奇没有大意，依然将戒刀架在他的脖子上，示意真慧抽出他里面的腰带，把他的双手反绑。",
+      "vi": "Mạnh Kỳ không đại ý, vẫn dùng giới đao áp vào cổ hắn, ra hiệu cho Chân Tuệ rút dây lưng bên trong, trói hai tay hắn ra sau lưng."
+    },
+    {
+      "id": 53,
+      "cn": "“真定师弟，真慧师弟，这下放心了吧？”真永脸色苍白，勉强笑道。",
+      "vi": "“Chân Định sư đệ, Chân Tuệ sư đệ, giờ thì yên tâm rồi chứ?” Chân Vĩnh mặt mày tái nhợt, miễn cưỡng cười nói."
+    },
+    {
+      "id": 54,
+      "cn": "孟奇不置可否地道：“师兄何苦作此鬼祟之事？”",
+      "vi": "Mạnh Kỳ không đáp, chỉ nói: “Sư huynh vì cớ gì phải làm những chuyện quỷ quyệt như vậy?”"
+    },
+    {
+      "id": 55,
+      "cn": "真永被点穴道之后，难以站立，于是盘腿坐下，眼珠子转了转，悲恸凄凉地道：“我比不得真慧师弟你有天赋，也不像真定师弟你能立下大功，要想学得绝技，只能走这条道路，我不想人生白白蹉跎在少林，永远青灯古佛，难以体会江湖的精彩。”",
+      "vi": "Chân Vĩnh bị điểm huyệt, khó mà đứng vững, bèn ngồi xếp bằng, mắt liếc qua liếc lại, bi thương thê lương nói: “Ta không bằng Chân Tuệ sư đệ có thiên phú, cũng không như Chân Định sư đệ có thể lập đại công, muốn học tuyệt kỹ, chỉ có thể đi con đường này, ta không muốn cuộc đời mình uổng phí ở Thiếu Lâm, mãi mãi xanh đèn cổ Phật, khó mà thể hội được sự tinh hoa của giang hồ.”"
+    },
+    {
+      "id": 56,
+      "cn": "“真定师弟，真慧师弟，看在咱们交好的份上，放过我吧，我从今日起，洗心革面，再也不做这种事情了，得来的秘籍都给你们翻看。”",
+      "vi": "“Chân Định sư đệ, Chân Tuệ sư đệ,看在 tình nghĩa chúng ta, tha cho ta đi, từ hôm nay ta sẽ rửa tâm cải mặt, không bao giờ làm chuyện này nữa, bí tịch lấy được đều cho các ngươi xem.”"
+    },
+    {
+      "id": 57,
+      "cn": "他双眼泛红，苦苦哀求。",
+      "vi": "Đôi mắt hắn đỏ hoe, khổ sở cầu xin."
+    },
+    {
+      "id": 58,
+      "cn": "“果然是秘籍。”孟奇似笑非笑地道，“真永师兄，我不知你一普通的武僧，靠什么能得到绝学秘籍。”",
+      "vi": "“Quả nhiên là bí tịch.” Mạnh Kỳ cười mà như không nói: “Chân Vĩnh sư huynh, ta không biết một võ tăng bình thường như ngươi, dựa vào đâu mà có thể có được tuyệt học bí tịch.”"
+    },
+    {
+      "id": 59,
+      "cn": "所以，别拿什么不愿蹉跎人生来敷衍我。",
+      "vi": "Cho nên, đừng dùng cái cớ không muốn uổng phí cuộc đời để qua loa ta."
+    },
+    {
+      "id": 60,
+      "cn": "真永脸色一变，旋即叹了口气：“因为守着藏经阁的空慧太师叔祖身有暗伤，每日午间特定时刻都会发作，我偶然得知后，趁着这机会去上面记录秘籍，不过只能去三四层，看不到‘内十八’绝学。”",
+      "vi": "Sắc mặt Chân Vĩnh biến đổi,旋即 thở dài một tiếng: “Bởi vì sư thúc tổ Không Huệ trấn giữ Tàng Kinh Các thân mang ám thương, mỗi ngày vào giờ Ngọ đều phát tác. Ta tình cờ biết được, nhân cơ hội đó lên trên ghi chép bí kíp, nhưng chỉ có thể lên đến tầng ba, bốn, không thấy được tuyệt học ‘Nội Thập Bát’.”"
+    },
+    {
+      "id": 61,
+      "cn": "“原来如此，难怪你当时交好我和真慧。”孟奇呵呵笑了一声。",
+      "vi": "“Nguyên lai là vậy, không trách ngươi lúc trước lại thân thiết với ta và Chân Tuệ.” Mạnh Kỳ cười khẩy một tiếng."
+    },
+    {
+      "id": 62,
+      "cn": "真永皱起眉头，没想到自己的解释反而得罪了真定和真慧。",
+      "vi": "Chân Vĩnh nhíu mày, không ngờ lời giải thích của mình lại đắc tội Chân Định và Chân Tuệ."
+    },
+    {
+      "id": 63,
+      "cn": "“而且，这种隐秘的消息，你从何处听闻？”正当真永心绪不宁时，孟奇突然厉声喝道。",
+      "vi": "“Hơn nữa, tin tức bí mật như vậy, ngươi nghe được từ đâu?” Đúng lúc Chân Vĩnh tâm tư bất an, Mạnh Kỳ đột nhiên quát lớn."
+    },
+    {
+      "id": 64,
+      "cn": "真永浑身打了个寒颤，闭上嘴巴，摇头不语。",
+      "vi": "Chân Vĩnh toàn thân run lên một cái, bịt miệng, lắc đầu không nói."
+    },
+    {
+      "id": 65,
+      "cn": "孟奇不愿深究，生怕陷入麻烦，于是对真慧道：“小师弟，你去附近院落大喊，找人过来‘帮忙’，记住，一定要嚷的所有人都知道，不能只告诉一个人。”",
+      "vi": "Mạnh Kỳ không muốn truy cứu sâu, sợ sa vào rắc rối, bèn nói với Chân Tuệ: “Tiểu sư đệ, ngươi đi đến viện gần đó hét lớn, gọi người đến ‘giúp đỡ’, nhớ kỹ, nhất định phải làm cho tất cả mọi người đều biết, không thể chỉ nói với một người.”"
+    },
+    {
+      "id": 66,
+      "cn": "巡视寺内时，并不配发信号事物。",
+      "vi": "Khi tuần tra trong tự, không được phát tín hiệu gì."
+    },
+    {
+      "id": 67,
+      "cn": "真慧点了点头，就要往著外面走去。",
+      "vi": "Chân Tuệ gật đầu, chuẩn bị đi ra ngoài."
+    },
+    {
+      "id": 68,
+      "cn": "真永见势不好，沉声道：“两位师弟，你们可知我刚才放入油纸包的是什么秘籍吗？”",
+      "vi": "Chân Vĩnh thấy thế không ổn, trầm giọng nói: “Hai vị sư đệ, các ngươi có biết thứ ta vừa bỏ vào gói giấy dầu là bí kíp gì không?”"
+    },
+    {
+      "id": 69,
+      "cn": "见孟奇和真慧都看向自己，他颇为得意地道：",
+      "vi": "Thấy Mạnh Kỳ và Chân Tuệ đều nhìn mình, hắn颇为 đắc ý nói:"
+    },
+    {
+      "id": 70,
+      "cn": "“易筋经！”",
+      "vi": "“Dịch Cân Kinh!”"
+    },
+    {
+      "id": 71,
+      "cn": "“什么？”孟奇惊讶失声，居然是少林镇寺之宝中的易筋经，能化腐朽为神奇的当世奇功！",
+      "vi": "“Cái gì?” Mạnh Kỳ kinh ngạc thốt lên, hóa ra là Dịch Cân Kinh, bảo vật trấn tự của Thiếu Lâm, tuyệt kỹ có thể hóa腐朽 thành thần kỳ!"
+    },
+    {
+      "id": 72,
+      "cn": "由于并非法身或外景级绝学，易筋经一向是秘籍传承，可保管肯定隐秘而周全，真永这普通武僧凭什么能抄录到！",
+      "vi": "Vì không phải tuyệt học cấp Pháp Thân hay Ngoại Cảnh, Dịch Cân Kinh luôn được truyền thừa bí mật, việc bảo quản chắc chắn kín kẽ và chu toàn, Chân Vĩnh chỉ là võ tăng bình thường, lấy tư cách gì mà sao chép được!"
+    },
+    {
+      "id": 73,
+      "cn": "背后肯定还有人！一个超过自己想象的人！",
+      "vi": "Phía sau chắc chắn còn có người! Một người vượt xa tưởng tượng của mình!"
+    },
+    {
+      "id": 74,
+      "cn": "“怎么样？忘记这件事情，我将易筋经与你们分享？”真永声音低沉，宛如擅长诱惑的妖精。",
+      "vi": "“Sao? Quên chuyện này, ta sẽ chia sẻ Dịch Cân Kinh với các ngươi?” Giọng Chân Vĩnh trầm thấp, tựa hồ yêu tinh giỏi dụ dỗ."
+    },
+    {
+      "id": 75,
+      "cn": "孟奇不愿意与这种想想就可怕的事情牵扯上，但又舍不得价值不比法身绝学差的易筋经，内心一时激烈挣扎，犹豫不下。",
+      "vi": "Mạnh Kỳ không muốn dính líu đến chuyện đáng sợ đến mức chỉ nghĩ thôi đã rùng mình, nhưng lại không nỡ bỏ qua Dịch Cân Kinh có giá trị không kém tuyệt học Pháp Thân, trong lòng đấu tranh kịch liệt, do dự không quyết."
+    },
+    {
+      "id": 76,
+      "cn": "“师兄，师兄，那油纸包被我碰到悬崖下去了……”真慧弱弱地道。",
+      "vi": "“Sư huynh, sư huynh, gói giấy dầu bị ta đụng rơi xuống vực sâu rồi…” Chân Tuệ nhỏ giọng nói."
+    },
+    {
+      "id": 77,
+      "cn": "孟奇噗了一声，同时清醒过来，自己竟然被贪欲蒙蔽了心灵！",
+      "vi": "Mạnh Kỳ “phụt” một tiếng, đồng thời tỉnh ngộ, mình lại bị tham dục che mờ tâm trí!"
+    },
+    {
+      "id": 78,
+      "cn": "若是选择易筋经，放走真永，他背后之人肯定会找机会灭口，而且自己还无从推测他背后是谁，从而预先提防。",
+      "vi": "Nếu chọn Dịch Cân Kinh, thả Chân Vĩnh đi, kẻ phía sau hắn chắc chắn sẽ tìm cơ hội diệt khẩu, mà mình còn không thể suy đoán được kẻ đó là ai, từ đó đề phòng trước."
+    },
+    {
+      "id": 79,
+      "cn": "可惜啊……望着云雾渺渺的万丈深渊，孟奇叹了口气，下面据说毒瘴恐怖，不知多少万年积累之下，只有寥寥生灵可以存活，都是一等一的毒物，恐怕得有外景的实力，方能一探。",
+      "vi": "Tiếc quá… Nhìn vực sâu vạn trượng mờ mịt mây mù, Mạnh Kỳ thở dài, dưới đó nghe nói độc chướng kinh khủng, sau bao nhiêu vạn năm tích tụ, chỉ có ít ỏi sinh linh có thể sống sót, đều là độc vật hạng nhất, e rằng phải có thực lực Ngoại Cảnh mới có thể dò xét."
+    },
+    {
+      "id": 80,
+      "cn": "“碰，碰下去了……”真永一下变得失魂落魄。",
+      "vi": "“Cạch, cạch, rơi xuống rồi…” Chân Vĩnh bỗng chốc thất thần, hồn phách như bay."
+    },
+    {
+      "id": 81,
+      "cn": "孟奇示意真慧赶紧去通知他人，免得出现自己无法应对的变化。",
+      "vi": "Mạnh Kỳ ra hiệu cho Chân Tuệ mau đi báo tin cho người khác, phòng khi xảy ra biến cố mà hắn không thể ứng phó."
+    },
+    {
+      "id": 82,
+      "cn": "连易筋经都出现了，这实在恐怖！",
+      "vi": "Ngay cả Dịch Cân Kinh cũng đã xuất hiện, chuyện này quả thực đáng sợ!"
+    },
+    {
+      "id": 83,
+      "cn": "真慧钻了出去，往著附近院落狂奔，孟奇看着真永，来回踱步，警惕地防范著偷袭。",
+      "vi": "Chân Tuệ lách mình chui ra, phóng như bay về phía các viện lân cận. Mạnh Kỳ nhìn Chân Vĩnh, đi đi lại lại, cảnh giác đề phòng bị ám toán."
+    },
+    {
+      "id": 84,
+      "cn": "过了一阵子，真慧的大喊声隐约传来，孟奇这才放下了心。",
+      "vi": "Qua một lát, tiếng hô lớn của Chân Tuệ vọng về mơ hồ, Mạnh Kỳ lúc này mới yên tâm."
+    },
+    {
+      "id": 85,
+      "cn": "又等了一阵，真永定了定神，做最后努力：“真定师弟，易筋经虽然落到了悬崖之下，但我刚才可是看了小半，记得开篇修炼的内容，你若放走我，我自会复述于你，将来，你也肯定还有一览易筋经的机会。”",
+      "vi": "Lại chờ thêm một hồi, Chân Vĩnh định thần, cố gắng lần cuối: “Đệ tử Chân Định, Dịch Cân Kinh tuy đã rơi xuống vực sâu, nhưng ta vừa rồi đã xem được một phần, nhớ rõ nội dung tu luyện ở đầu sách. Nếu ngươi thả ta đi, ta sẽ thuật lại cho ngươi. Về sau, ngươi chắc chắn vẫn sẽ có cơ hội đọc trọn Dịch Cân Kinh.”"
+    },
+    {
+      "id": 86,
+      "cn": "“而我，会立即离开，不会有人知道的，至于找谁拿易筋经，我离开时自会告诉你。”",
+      "vi": "“Còn ta, sẽ lập tức rời đi, không ai biết cả. Về việc tìm ai để lấy Dịch Cân Kinh, khi rời đi ta sẽ nói cho ngươi biết.”"
+    },
+    {
+      "id": 87,
+      "cn": "孟奇撇了撇嘴，正待说话，忽然有一道黑影从林中窜出，一掌拍在了真永背部！",
+      "vi": "Mạnh Kỳ bĩu môi, vừa định lên tiếng, bỗng một bóng đen từ trong rừng lao ra, một chưởng vỗ thẳng vào lưng Chân Vĩnh!"
+    },
+    {
+      "id": 88,
+      "cn": "由于有所松懈，孟奇竟然阻挡不及！",
+      "vi": "Do có chút sơ sẩy, Mạnh Kỳ chẳng kịp ngăn cản!"
+    }
+  ]
+}

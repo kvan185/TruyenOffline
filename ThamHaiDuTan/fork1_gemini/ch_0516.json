@@ -1,0 +1,41 @@
+{
+  "id": 516,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Dùng thừa từ 'bản đồ hải đồ' (hải đồ vốn là bản đồ hàng hải).",
+      "suggestion": "Theo tốc độ hiện tại, chúng ta sẽ đến vùng biển lân cận Cảng Gió Nhẹ sau một ngày — nhưng đó là dựa trên những gì 'hải đồ' chỉ ra."
+    },
+    "5": {
+      "issue": "Cụm 'đúng lộ trình đi biển về cơ bản' nghe lủng củng, thuần Việt hơn là 'về cơ bản vẫn duy trì đúng hải trình'.",
+      "suggestion": "...họ vẫn duy trì về cơ bản đúng hải trình."
+    },
+    "7": {
+      "issue": "Dùng thừa từ 'Bản đồ hải đồ'.",
+      "suggestion": "Hải đồ thay đổi vào lúc nào?"
+    },
+    "10": {
+      "issue": "Dùng lặp lại 'bản đồ hải đồ' trong cùng một câu, dịch thoát thành 'hải đồ' sẽ tự nhiên hơn.",
+      "suggestion": "...bao gồm cả động tĩnh của hải đồ. Trong thời gian mặt trời tắt lịm, hải đồ không hề có bất kỳ thay đổi nào..."
+    },
+    "28": {
+      "issue": "Lỗi chính tả 'nói so của' thay vì 'nói của'.",
+      "suggestion": "Đúng như ngài nói, khi cùng Tàu Mất Tích khởi hành..."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '总觉得' trong câu thoại.",
+      "suggestion": "Tôi luôn có cảm giác... ngay cả khi mặt trời thắp sáng trở lại..."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '收起' trước 'nụ cười'.",
+      "suggestion": "Hiểu rồi, Agatha thu lại nụ cười, nghiêm túc gật đầu..."
+    },
+    "44": {
+      "issue": "Dùng từ sai nghĩa: 'mười phân mét' vô lý.",
+      "suggestion": "chừng mười centimet"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 227,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '大主教' trong câu tiếng Việt.",
+      "suggestion": "Đại chủ giáo, đây là báo cáo ngài yêu cầu."
+    },
+    "40": {
+      "issue": "Tirian Abnormal dịch chưa đúng tên riêng đã khóa trong từ điển (提瑞安 -> Tirian, 艾布诺马尔 -> Abnomer/Abunomal)",
+      "suggestion": "Tirian Abnomer"
+    },
+    "42": {
+      "issue": "Thiếu danh hiệu '阁下' (Thẩm phán các hạ)",
+      "suggestion": "Thưa Thẩm phán các hạ?"
+    },
+    "50": {
+      "issue": "舰桥 dịch thành 'Cầu tàu chỉ huy' không chính xác, 舰桥 là đài chỉ huy (tháp chỉ huy trên tàu)",
+      "suggestion": "Đài chỉ huy cũng bị phá hủy một phần ba"
+    }
+  }
+}

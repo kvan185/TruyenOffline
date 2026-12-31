@@ -1,0 +1,49 @@
+{
+  "id": 349,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ngài' (chỉ Ivan) sang 'ngài' (chỉ người nghe nhầm với Agatha), nguyên tác là '你在档案馆里肯定也见过' (ngươi/cô chắc chắn cũng từng thấy trong kho lưu trữ).",
+      "suggestion": "Thay 'ngài' thành 'cô'."
+    },
+    "18": {
+      "issue": "Câu dịch 'đẩy kinh tế của Frost và dây thần kinh của mỗi người đến giới hạn tới cùng' bị lủng củng, lậm cấu trúc và dùng từ chưa mượt ở vế sau.",
+      "suggestion": "khiến nền kinh tế của Frost và thần kinh của tất cả mọi người căng như dây đàn đến cực hạn."
+    },
+    "22": {
+      "issue": "Dịch nhầm từ '教徒' (tín đồ) thành 'giáo phái'.",
+      "suggestion": "Vì vậy, chúng ta cần tìm cách xác định nơi những tín đồ này cử hành nghi thức."
+    },
+    "26": {
+      "issue": "Sai nghĩa '大半个世纪' (hơn nửa thế kỷ / hơn 50-60 năm) dịch thành 'gần nửa thế kỷ'.",
+      "suggestion": "Lời của vị lão chủ giáo chứa đựng trí tuệ của hơn nửa thế kỷ."
+    },
+    "31": {
+      "issue": "Dùng lẫn lộn danh xưng 'Chủ giáo' và 'Giám mục' trong cùng một chương (các câu trước dùng Chủ giáo Ivan).",
+      "suggestion": "Theo ánh mắt của nàng, tầm nhìn của Chủ giáo Ivan cũng rơi vào phần cuối cùng của bức thư tố giác."
+    },
+    "32": {
+      "issue": "Dùng lẫn lộn danh xưng 'Chủ giáo' và 'Giám mục'.",
+      "suggestion": "Toàn bộ nội dung bức thư đều dễ hiểu, nhưng riêng phần cuối cùng, dù là người canh giữ nghĩa trang ban đầu nhận thư, hay giờ đây là Agatha và Chủ giáo Ivan, đều khó lòng thấu hiểu thâm ý trong đó."
+    },
+    "33": {
+      "issue": "Dùng lẫn lộn danh xưng 'Chủ giáo' và 'Giám mục'.",
+      "suggestion": "Hai người đại diện cho ý chí tối cao của Giáo hội trong thành bang đã tụ lại, ba con mắt lộ ra dưới lớp băng gạc chăm chú nhìn chằm chằm vào phần cuối bức thư."
+    },
+    "35": {
+      "issue": "Dùng lẫn lộn danh xưng 'Chủ giáo' và 'Giám mục'.",
+      "suggestion": "“……Chuỗi số này rốt cuộc có ý nghĩa gì?” Chủ giáo Ivan do dự hỏi."
+    },
+    "41": {
+      "issue": "Dùng đại từ 'chàng' cho Duncan không phù hợp với sắc thái tự nhiên và bối cảnh (nên dùng tên hoặc 'hắn'/'ông ấy' tùy ngữ cảnh, nhưng ở đây dùng 'Duncan' hoặc 'anh ấy' chuẩn hơn).",
+      "suggestion": "Một lúc sau, anh đột ngột quay đầu, nhìn Fanna đang đứng bên cạnh ngẩn ngơ: “Cô nghĩ lúc này họ đã chuyển tiền chưa?”"
+    },
+    "43": {
+      "issue": "Dịch '替我去' thành 'thay tôi' nghe hơi văn nói tiếng Trung (thay = dài/thay thế), tiếng Việt trong ngữ cảnh này dùng 'giúp tôi' hoặc 'đi hộ tôi' tự nhiên hơn.",
+      "suggestion": "“Ngày mai cô giúp tôi đến ngân hàng một chuyến, xem họ có chuyển tiền không,” Duncan nói với vẻ mặt nghiêm túc, “Trong bức thư tố giác đó, tôi đã để lại một tài khoản ẩn danh, là tài khoản tôi dùng riêng để nhận tiền thưởng tố giác.”"
+    }
+  }
+}

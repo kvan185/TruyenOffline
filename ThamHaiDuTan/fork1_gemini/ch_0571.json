@@ -1,0 +1,41 @@
+{
+  "id": 571,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "5": {
+      "issue": "Đại từ nhân xưng chưa khớp ngữ cảnh (đối tượng là nam nhưng dịch thành cô).",
+      "suggestion": "Tôi là một nhà triệu hồi lão luyện, đừng để vẻ bề ngoài lừa dối tôi."
+    },
+    "16": {
+      "issue": "Cụm từ 'trong tầm vung của một cú chó' nghe gượng gạo và trúc trắc.",
+      "suggestion": "phải đảm bảo đối phương nằm trong tầm đập chó tới."
+    },
+    "17": {
+      "issue": "Dịch sai đại từ nhân xưng (Richard là nam nhưng hỏi 'cô' thay vì 'anh').",
+      "suggestion": "\"Tôi tên là Sarah, còn anh tên gì?\""
+    },
+    "25": {
+      "issue": "Thiếu nghĩa chữ '问题有点多' (lắm vấn đề / lắm điều).",
+      "suggestion": "Nhiều lắm cũng chỉ là một đồng bào thiếu kinh nghiệm, lại lắm điều mà thôi."
+    },
+    "27": {
+      "issue": "Dùng 'gợi ý' không hợp nghĩa với '旁敲侧击地提出一个又一个的问题' (vòng vo thăm dò/bóng gió đặt hết câu hỏi này đến câu hỏi khác).",
+      "suggestion": "Cô bắt đầu lợi dụng ấn tượng “trẻ tuổi, thiếu kinh nghiệm” của mình, thỉnh thoảng vòng vo thăm dò, đưa ra hết câu hỏi này đến câu hỏi khác."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Anh 'Đ'",
+      "suggestion": "“ĐM phế thoại, sắp lập công mà không phấn khích sao được!”"
+    },
+    "43": {
+      "issue": "Dịch cụm '难道说……' thành 'Hay là nói cách khác…' là sai nghĩa gốc (phải là 'Chẳng lẽ nào...' hoặc 'Lẽ nào...').",
+      "suggestion": "Chẳng lẽ… toàn bộ cư dân thành phố đều bị chuyển vào ‘giấc mơ’ này?"
+    },
+    "51": {
+      "issue": "Cụm '尽管目前看来' dịch là 'Mặc dù xét cho cùng' là lệch nghĩa gốc (phải là 'Mặc dù hiện tại xem ra / Mặc dù lúc này có vẻ').",
+      "suggestion": "Mặc dù hiện tại xem ra, sự kiện lần này vẫn liên quan đến “Giấc mơ của Kẻ Vô Danh”, nhưng rõ ràng… quy mô và sức mạnh của giấc mơ này đã phát triển đến mức khó tin."
+    }
+  }
+}

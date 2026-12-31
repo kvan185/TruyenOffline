@@ -1,0 +1,69 @@
+{
+  "id": 724,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 3,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai nghĩa cụm từ 'Hắc Cẩu U Thúy' (trong bản gốc chỉ là 幽邃猎犬 - chó săn U Thúy, không có từ 'Hắc' - đen)",
+      "suggestion": "con chó săn U Thúy khổng lồ"
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (chưa dịch) và dịch sai lệch 'ngất ngây' (恍惚 ở đây nghĩa là ngẩn ngơ, mơ hồ)",
+      "suggestion": "với những phần phụ chi xương kỳ dị, dáng vẻ có phần quen thuộc, cảm thấy đầu óc choáng váng mơ hồ."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '狰狞' chưa được dịch",
+      "suggestion": "Nó áp sát vào ngực Shirley, cách lớp xương cốt dữ tợn chằng chịt,"
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'cậu/tôi' sang 'Ngươi/Ta'",
+      "suggestion": "“Cậu… biết từ khi nào vậy?”"
+    },
+    "16": {
+      "issue": "Dịch chưa mượt và sai từ 恶魔 (Ác ma/Ác quỷ thành Ma Quỷ)",
+      "suggestion": "“Lúc biết ác quỷ U Thúy vốn không có trái tim.”"
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi 'ngươi/ta' không đồng nhất với phần trước",
+      "suggestion": "“Không sao — các cậu vẫn luôn ở bên tớ.”"
+    },
+    "19": {
+      "issue": "Lỗi lặp từ 'đồng thời... đồng thời' (同时... 同时)",
+      "suggestion": "A Cẩu chậm chạp gật đầu, trong lòng vừa cảm thấy một tia an ủi, nhưng đồng thời lại thấy đầu óc bỗng chốc mơ hồ."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc 毕竟 trong câu.",
+      "suggestion": "Về lý thuyết ta nghĩ là được, rốt cuộc từ trước đến nay chúng ta đều dựa vào cộng sinh để duy trì cân bằng cho nhau, chỉ là…"
+    },
+    "30": {
+      "issue": "Lọt từ tiếng Anh fiddle vào câu văn tiếng Việt.",
+      "suggestion": "...Trực tiếp nối lại dường như không được."
+    },
+    "32": {
+      "issue": "Đại từ xưng hô nhảy ngôi (dùng 'anh' cho nhân vật nữ Shirley).",
+      "suggestion": "...Tôi chỉ nhớ khi ở trong hang động đó, cậu đột ngột nói là khó chịu, rồi chìm xuống dưới đất..."
+    },
+    "33": {
+      "issue": "Đại từ xưng hô nhảy ngôi (dùng 'anh' cho nhân vật nữ Shirley).",
+      "suggestion": "...và cũng liên quan đến việc trước đó cậu đột ngột ‘nhìn thấy’ nhiều ‘sự thật’ trên quảng trường đó,..."
+    },
+    "34": {
+      "issue": "Đại từ xưng hô nhảy ngôi (dùng 'anh' cho nhân vật nữ Shirley).",
+      "suggestion": "...còn cậu vì được thuyền trưởng che chở, nên lúc đó trông như không bị ảnh hưởng bởi ô nhiễm..."
+    },
+    "36": {
+      "issue": "Đại từ xưng hô nhảy ngôi (dùng 'anh' cho nhân vật nữ Shirley).",
+      "suggestion": "Cậu đã cộng sinh với con quỷ U Thúy là tôi từ rất lâu, ngay cả trước khi cậu biết thuyền trưởng, vì vậy ‘ô nhiễm’ thực chất đã bén rễ trong bản chất của cậu từ trước..."
+    },
+    "37": {
+      "issue": "Đại từ xưng hô nhảy ngôi (dùng 'anh' cho nhân vật nữ Shirley).",
+      "suggestion": "...nói cách khác, khi bản chất của cậu thay đổi, thì cũng đồng nghĩa với việc phá vỡ điều kiện thành lập của hiệp ước..."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ cô/anh sang ngươi (ngươi/ta), trong khi các đoạn khác dùng cô/anh.",
+      "suggestion": "Đổi 'ngươi' thành 'cô' hoặc 'anh' cho thống nhất."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 168,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 6,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Anh 'scorpion' vào câu văn tiếng Việt.",
+      "suggestion": "như tránh rắn độc"
+    },
+    "5": {
+      "issue": "Dùng sai chữ Hán-Việt '著' (chữ Nôm hoặc chữ Trung Quốc lọt vào bản dịch).",
+      "suggestion": "dọn dẹp, kiểm tra thi thể"
+    },
+    "12": {
+      "issue": "Dịch sai cụm '有数的人物' (nhân vật có số lượng ít, đếm được, hữu hạn) thành 'nhân vật có số phận', và '接触得是' (tiếp xúc là) thành 'tiếp xúc được là'.",
+      "suggestion": "Đều là những nhân vật có số lượng đếm được, phần lớn giang hồ hào kiệt khó mà gặp được. Trong tình trạng bình thường, những gì họ tiếp xúc là các cao thủ thành danh và nhất lưu từ khắp nơi."
+    },
+    "19": {
+      "issue": "Dùng sai chữ Hán-Việt '著' trong 'đói bụng'.",
+      "suggestion": "bụng đói meo chờ trời sáng"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '远遁' cuối câu tiếng Việt.",
+      "suggestion": "Đến nửa đêm, hắn bỗng nghe có người lặng lẽ dậy, bước ra khỏi cửa, trèo qua tường viện, nhanh chóng trốn đi xa."
+    },
+    "36": {
+      "issue": "Dùng từ 'bày biện' không phù hợp với ngữ cảnh hái quả ăn.",
+      "suggestion": "Vì nửa ngày một đêm chưa ăn, vài tên gia sinh và hảo hán giang hồ có người không chịu nổi, bèn rủ nhau hái trái cây lót dạ, thứ tự nhiên này chắc không đến mức bị hạ độc chứ?"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '等人'.",
+      "suggestion": "Họ kiểm tra xong trái cây, tiện miệng nếm thử một quả rồi bưng về, định dâng lên cho Lục Quan và Mạnh Kỳ cùng những người khác."
+    },
+    "49": {
+      "issue": "CN chỉ nói '灰扑扑的老头' (lão đầu xám xịt/bụi bặm), bản dịch tự thêm 'tóc bạc phơ' không có trong nguyên tác.",
+      "suggestion": "lộ ra một lão đầu xám xịt"
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Câu 'Chơi độc mà tàn nhẫn đến mức biến chính mình thành một con người độc' lậm văn phong convert, nghe cứng vàượng gạo.",
+      "suggestion": "Bọn chơi độc vốn tàn độc, đến thân mình cũng luyện thành độc nhân."
+    },
+    "61": {
+      "issue": "Dịch '小孟兄弟' thành 'Tiểu đệ Mạnh Kỳ' là sai cấu trúc xưng hô (Tiểu Mạnh huynh đệ/hiền đệ Tiểu Mạnh).",
+      "suggestion": "Hiền đệ Tiểu Mạnh, kiếm pháp của ngươi..."
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '潇洒' trong bản dịch.",
+      "suggestion": "kiếm pháp của ta phiêu dật và tùy ý biết bao..."
+    },
+    "67": {
+      "issue": "Cụm 'người chết chóc' nghe trúc trắc.",
+      "suggestion": "...kẻ chạy, người chết."
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '面无表情' trong bản dịch.",
+      "suggestion": "...liếc nhìn Mạnh Kỳ và Nguyễn Ngọc Thư nét mặt vô cảm."
+    }
+  }
+}

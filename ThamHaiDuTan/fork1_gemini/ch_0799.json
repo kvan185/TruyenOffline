@@ -1,0 +1,45 @@
+{
+  "id": 799,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm tên loài vật: '幽邃猎犬' trong hệ thống thuật ngữ của truyện này là 'Săn Khuyển U Sâu', không phải 'Hắc Cẩu U Sâu'.",
+      "suggestion": "một con Săn Khuyển U Sâu vốn chẳng khác gì những ác quỷ U Sâu khác"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '忽明忽暗' chưa dịch vào câu tiếng Việt.",
+      "suggestion": "ngọn lửa xanh biếc lúc ẩn lúc hiện trong hốc xương rỗng không của A Cẩu"
+    },
+    "7": {
+      "issue": "Cụm 'chi tiết khớp nối' dịch cứng và không tự nhiên cho '节肢' (chi đốt / phần phụ dạng đốt của côn trùng/quái vật).",
+      "suggestion": "đôi cánh xương giống như chi đốt vươn ra từ phía sau lưng"
+    },
+    "10": {
+      "issue": "Dịch thiếu nghĩa và cụt từ '样本耦合' (Ghép đôi mẫu vật / Sự kết hợp mẫu vật).",
+      "suggestion": "\"Sự ghép đôi mẫu vật...\""
+    },
+    "14": {
+      "issue": "Dịch nhầm '幽邃猎犬' thành 'Hắc Cẩu U Sâu'.",
+      "suggestion": "\"Con đầu chó này... tình trạng của Săn Khuyển U Sâu, vẫn còn nằm trong phạm vi khả năng"
+    },
+    "20": {
+      "issue": "Dùng từ 'lao tù cốt cách' nghe hơi cứng và Hán Việt.",
+      "suggestion": "trong lồng ngực bằng xương ấy"
+    },
+    "34": {
+      "issue": "Đại từ 'ngươi' chưa phù hợp với ngữ cảnh máy móc nói chuyện với người máy/AI, có thể dùng 'ta' hoặc xưng hô linh hoạt hơn.",
+      "suggestion": "...Ngươi hãy cho ta mượn dùng chốc lát."
+    },
+    "49": {
+      "issue": "Lỗi lặp từ và cấu trúc Hán Việt chưa mượt trong cụm 'tự lặp đi lặp lại bản thân mình'.",
+      "suggestion": "Tôi cứ lặp lại chính mình qua từng thế hệ..."
+    },
+    "56": {
+      "issue": "Từ 'điều kỳ diệu' (kỳ tích/phép màu) chưa sát nghĩa với '不可思议' (không thể tưởng tượng nổi / khó tin) trong ngữ cảnh này.",
+      "suggestion": "...lại là điều khó tin đến thế đối với các anh..."
+    }
+  }
+}

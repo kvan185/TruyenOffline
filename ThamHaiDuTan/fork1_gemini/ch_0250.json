@@ -1,0 +1,25 @@
+{
+  "id": 250,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 39,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "3": {
+      "issue": "Đại từ 'Bà ấy' (ô-rờ/tā) dùng cho Alice không khớp với việc Alice thường được gọi là 'cô ấy' hoặc 'nó' trong văn phong tiếng Việt từ các chương trước (Alice là búp bê).",
+      "suggestion": "Cô ấy đã nói gì với ngài?"
+    },
+    "4": {
+      "issue": "Đại từ 'bà ấy' dùng cho Alice không phù hợp với nhân vật búp bê Alice.",
+      "suggestion": "\"Alice không hề biết chuyện của Nữ Hoàng Sương Giá, ký ức của cô ấy thuần khiết như tờ giấy trắng,\""
+    },
+    "5": {
+      "issue": "Dịch nhầm '陛下' (Bệ hạ) thành 'Hoàng hậu'. Lenora là Nữ Hoàng Sương Giá (女王/Bệ hạ).",
+      "suggestion": "\"Đúng vậy, họ đã gán cho bệ hạ Lenora tội danh như thế.\""
+    },
+    "20": {
+      "issue": "Lỗi chính tả 'U Somb' ở các câu sau (đáng lẽ phải là U Sâu như trong bản dịch các chương trước).",
+      "suggestion": "U Sâu"
+    }
+  }
+}

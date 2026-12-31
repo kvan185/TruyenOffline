@@ -1,0 +1,37 @@
+{
+  "id": 160,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "33": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'ông' không thống nhất với các đoạn trước.",
+      "suggestion": "Duncan quay đầu lại, nhìn thẳng vào đôi mắt của cô búp bê, sau một khoảnh khắc, trên môi anh hiện lên một nụ cười nhạt."
+    },
+    "34": {
+      "issue": "Đại từ xưng hô 'con' không phù hợp với mối quan hệ giữa Duncan và Alice.",
+      "suggestion": "“Đang mua đồ cho cô.”"
+    },
+    "37": {
+      "issue": "Dịch sai nghĩa từ '人形馆' (nhân hình quán/cửa hàng búp bê) thành 'thư viện'.",
+      "suggestion": "Thành bang Pland, bên trong “Tiệm búp bê Hoa Hồng”."
+    },
+    "38": {
+      "issue": "Nhất quán đại từ nhân xưng cho Duncan.",
+      "suggestion": "Duncan cảm thấy bà lão tinh linh hiền từ này có lẽ đã hiểu lầm về mình, nhưng anh không có ý định giải thích."
+    },
+    "39": {
+      "issue": "Nhất quán đại từ nhân xưng cho Duncan.",
+      "suggestion": "Chủ yếu là cũng không biết giải thích thế nào — phải nói với người ta như thế nào đây? Rằng trong nhà mình thực sự có một con búp bê sở hữu linh hồn, biết vui buồn, và gần đây nó đang đau đầu vì vấn đề tóc ngày càng thưa? Nếu nói ra, lạc quan nhất thì bà lão sẽ chạy ra nhà thờ tố giác..."
+    },
+    "40": {
+      "issue": "Dịch nhầm '蔷薇人形馆' (Quán Nhân hình Tường Vi) thành 'Thư viện Nhân hình Anh Đào' (hoa hồng bị dịch thành hoa anh đào).",
+      "suggestion": "Quán Nhân hình Tường Vi"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '三四' trong câu.; Dịch nhầm '蔷薇人形馆' (hoặc quán nhân hình) thành 'thư viện nhân hình'.",
+      "suggestion": "chủ nhân của quán nhân hình"
+    }
+  }
+}

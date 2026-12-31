@@ -1,0 +1,33 @@
+{
+  "id": 221,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai từ 'Ngọn nhà' thành 'Ngọn nhà', từ chính xác phải là 'Ngôi nhà'.",
+      "suggestion": "Ngôi nhà quen thuộc lặng lẽ đứng sừng sững ở cuối con phố tĩnh mịch..."
+    },
+    "9": {
+      "issue": "Lỗi lặp từ và diễn đạt rườm rà 'người, người theo lý lẽ lẽ ra đã phải...'",
+      "suggestion": "Người đang chờ cô trong nhà không phải là cha - người theo lẽ ra đã phải về nhà từ lâu - mà là mẹ cô..."
+    },
+    "11": {
+      "issue": "Lỗi gõ phím thừa ký tự 'trống****'.",
+      "suggestion": "...còn bên bàn ăn trong nhà thì mãi mãi là một chiếc ghế trống, cha nói chiếc ghế đó là dành cho mẹ..."
+    },
+    "43": {
+      "issue": "Đại từ xưng hô nhảy ngôi. Morris nói với con gái mà xưng 'Cha' ở vế trước ('Cha có chuyện gì chứ?'), nhưng vế sau lại dùng 'anh' ('Morris lập tức nói... ngay sau đó, anh chú ý').",
+      "suggestion": "Morris lập tức nói, dường như sợ Heidi kéo câu chuyện về hành trình gần đây của mình, ngay sau đó, ông chú ý đến bữa ăn thịnh soạn trên bàn."
+    },
+    "65": {
+      "issue": "Dùng 'bộ đồ ngủ' chưa chính xác với '居家的衣裙' (váy áo ở nhà/thường phục mặc ở nhà), vì nhân vật vẫn đang ở phòng khách ăn tối với chú chứ chưa đi ngủ.",
+      "suggestion": "Cô đã thay sang thường phục ở nhà, buộc tóc đuôi ngựa đơn giản."
+    },
+    "68": {
+      "issue": "Dịch '增加自己的负担' thành 'gánh thêm gánh nặng cho mình' bị lặp từ và chưa thoát nghĩa (ông chú không muốn tạo thêm gánh nặng cho cô, hoặc không muốn chuốc thêm lo lắng).",
+      "suggestion": "Chú không muốn tạo thêm gánh nặng cho cô, điều đó rất rõ ràng."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 424,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "7": {
+      "issue": "Lọt tiếng Anh 'wriggling'",
+      "suggestion": "những giọt chất lỏng đen sẫm đang trườn bò"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi từ 'cô' sang 'nàng'",
+      "suggestion": "ngay khi cô tưởng chừng cái lạnh sẽ nuốt chửng mình hoàn toàn"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Dùng từ '幽幽' (u u) lơ lửng nguyên văn tiếng Trung, chưa được thuần Việt hóa.",
+      "suggestion": "ánh xanh u u soi sáng gương mặt nàng"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' (ở các đoạn 20-28) sang 'cô'.",
+      "suggestion": "Nàng thu ngọn lửa trong lòng bàn tay, bước vào bóng tối. Cây gậy chiến đấu gần như gãy vụn ấy lần cuối cùng nâng đỡ bước chân nàng..."
+    },
+    "39": {
+      "issue": "Cụm '化不开' dịch là 'không thể xé toạc' chưa sát nghĩa đậm đặc, khó tan.",
+      "suggestion": "Trong khe là bóng tối đậm đặc không thể tan đi."
+    },
+    "41": {
+      "issue": "Cụm 'đẩy nó mở ra từ từ' nghe hơi văn xuôi dịch, cấu trúc chưa tự nhiên.",
+      "suggestion": "dồn hết sức từ từ đẩy cánh cửa mở ra."
+    },
+    "43": {
+      "issue": "Dịch '阴影' thành 'bóng râm' không chuẩn trong bối cảnh kinh dị/hắc ám này, nên dùng 'bóng tối' hoặc 'bóng rợp'.",
+      "suggestion": "một thứ 'bóng tối' vô tận bao phủ không gian vốn bình thường"
+    },
+    "44": {
+      "issue": "Cụm 'đang rúc rích, bò lổm ngổ' tả quái vật vô hình là chưa chính xác (蠕动 là bò trườn, lúc nhúc).",
+      "suggestion": "vô số thứ vô hình, lờ mờ trong bóng tối đang lúc nhúc bò trườn"
+    },
+    "46": {
+      "issue": "Lặp từ 'cuối cùng' trong cùng một câu.",
+      "suggestion": "“Ồ, tế phẩm cuối cùng cuối cùng cũng đã đến — thật tuyệt..."
+    },
+    "48": {
+      "issue": "Dùng từ 'chi tiết' cho 肢体 (chi thể/thân thể) là sai nghĩa.",
+      "suggestion": "một khúc chi thể quái dị và hung tợn bị đánh đứt lìa giữa không trung"
+    },
+    "55": {
+      "issue": "Cụm 'gây nôn nao' nhẹ nghĩa hơn so với 令人作呕 (khiến người ta buồn nôn/ghê tởm).",
+      "suggestion": "hóa thành bùn đen ghê tởm."
+    },
+    "62": {
+      "issue": "Cụm 'nửa người nửa thú' chưa sát nghĩa với '似人非人' (giống người mà không phải người), và '幽灵烈焰' nên dịch thống nhất là 'u linh liệt diễm' hoặc 'ngọn lửa u linh' theo hệ thống thuật ngữ.",
+      "suggestion": "Lawrence bước tới, giẫm mạnh một chân lên ngực con quái vật giả tạo đó. Ngọn lửa u linh trên người anh bùng lên dữ dội, lan ra xung quanh, gần như trong chớp mắt đã thiêu rụi con quái vật nửa người nửa ngợm thành tro tàn."
+    },
+    "64": {
+      "issue": "Từ 'khiếm nhã' dịch chưa chính xác nghĩa của '亵渎' (báng bổ /亵渎畸形之物: những vật dị dạng mang tính báng bổ).",
+      "suggestion": "Mọi thứ đập vào mắt đều là những vật dị dạng đầy báng bổ."
+    }
+  }
+}

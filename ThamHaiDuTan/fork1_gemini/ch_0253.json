@@ -1,0 +1,21 @@
+{
+  "id": 253,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 38,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '仓促' trong câu.",
+      "suggestion": "quá đỗi vội vã"
+    },
+    "11": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc: '潜渊计划在寒霜造成了一系列的危机' dịch thành 'Kế hoạch Thâm Uyên do Sương Giá gây ra' là sai quan hệ nhân quả (Kế hoạch Thâm Uyên gây ra khủng hoảng ở Sương Giá).",
+      "suggestion": "Kế hoạch Thâm Uyên đã gây ra một loạt khủng hoảng tại Sương Giá"
+    },
+    "33": {
+      "issue": "Đại từ xưng hô nhảy ngôi (anh - ngài)",
+      "suggestion": "Đổi 'Ý anh là' thành 'Ý ngươi là' vì Tirian đang nói chuyện với Duncan (dùng ngài/ngươi)."
+    }
+  }
+}

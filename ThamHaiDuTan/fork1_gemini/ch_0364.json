@@ -1,0 +1,33 @@
+{
+  "id": 364,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi cụm từ 'một con tàu người'",
+      "suggestion": "cả một tàu người"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi đột ngột ('anh' thay vì 'hắn')",
+      "suggestion": "hắn"
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi đột ngột ('anh' thay vì 'hắn')",
+      "suggestion": "hắn"
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi đột ngột ('Anh ta' thay vì 'Hắn')",
+      "suggestion": "Hắn"
+    },
+    "36": {
+      "issue": "Thiếu động từ 'bật/hú' trước 'còi hơi'.",
+      "suggestion": "\"Giữ chế độ tắt đèn, không được hú còi hơi,\""
+    }
+  }
+}

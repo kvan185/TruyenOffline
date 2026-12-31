@@ -1,0 +1,17 @@
+{
+  "id": 264,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "27": {
+      "issue": "Cụm từ 'cực kỳ bất ổn' chưa dịch sát nghĩa gốc '极不健康' (vô cùng không lành mạnh/không bình thường về mặt tâm lý xã hội).",
+      "suggestion": "thói quen giao tiếp cực kỳ không lành mạnh"
+    },
+    "33": {
+      "issue": "Dịch '有血有肉' thành 'có hồn có xác' làm mất đi thành ngữ quen thuộc 'có máu có thịt' (sống động, chân thực như người thật).",
+      "suggestion": "đã trở nên “có máu có thịt”"
+    }
+  }
+}

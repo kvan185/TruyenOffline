@@ -1,0 +1,121 @@
+{
+  "id": 190,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 5,
+  "flagged_count": 28,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán ' chỉ使 ' trong câu.",
+      "suggestion": "lại do Thái tử sai khiến, Tả Tướng hạ độc."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán ' chỉ使 ' trong câu.",
+      "suggestion": "Nhưng Thái tử phát giác, sai khiến Tả Tướng mưu hại hoàng thượng."
+    },
+    "12": {
+      "issue": "Giữ nguyên nguyên văn Hán Việt thô 'vãn cuồng lan tại ký đảo, phù đại tạ chi tương khuynh' nghe rất cứng và lậm cấu trúc.",
+      "suggestion": "xin vương gia hãy vãn hồi cục diện đã mất, chống lại tòa nhà sắp đổ, cứu vạn dân nơi nước lửa, tru di bọn gian tà phản loạn!"
+    },
+    "13": {
+      "issue": "Giữ nguyên nguyên văn Hán Việt thô 'vãn cuồng lan tại ký đảo, phù đại tạ chi tương khuynh' nghe rất cứng.",
+      "suggestion": "Xin vương gia hãy vãn hồi cục diện đã mất, chống lại tòa nhà sắp đổ, cứu vạn dân nơi nước lửa, tru di bọn gian tà phản loạn!"
+    },
+    "17": {
+      "issue": "Dịch thô cụm từ ' hiệu tử ' thành ' hiệu tử ' nghe không tự nhiên trong văn phong kiếm hiệp tiếng Việt.",
+      "suggestion": "Nguyện chết vì vương gia!"
+    },
+    "21": {
+      "issue": "Dịch '太子弑君之事' thành 'chuyện Thái tử sát quân' là sai nghĩa '君' (vua/hoàng đế), phải là 'Thái tử ám sát vua' hoặc 'Thái tử sát quân' nhưng trong ngữ cảnh hoàng đế băng hà thì 'giết vua' mới chính xác.",
+      "suggestion": "dùng chuyện Thái tử giết vua để lay động ông ấy"
+    },
+    "25": {
+      "issue": "Cụm '太子弑君' lặp lại lỗi dịch '君' thành 'quân'.",
+      "suggestion": "lại thêm lời đồn Thái tử giết vua"
+    },
+    "29": {
+      "issue": "Cụm '太子弑君' lặp lại lỗi.",
+      "suggestion": "tuyên truyền chuyện Thái tử giết vua"
+    },
+    "30": {
+      "issue": "Thiếu chữ 'nhiệt/cũng' ở vế '他也奈何了' (hắn cũng chẳng thể làm gì).",
+      "suggestion": "hắn cũng chẳng thể làm gì nổi"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lỗi lậm cấu trúc Hán và lộn xộn từ ngữ ở câu '孤王不兴名之兵' (Ta không thể xuất binh vô danh/không có danh nghĩa chính đáng).",
+      "suggestion": "“Được, ta không xuất binh khi chưa có danh nghĩa chính đáng.”"
+    },
+    "33": {
+      "issue": "Dịch sót và gượng gạo đoạn '他目前扮演的是右手使剑左手使刀的剑客，冷峻比地道' (hắn hiện tại đóng vai kiếm khách tay phải dùng kiếm tay trái dùng đao, lạnh lùng nói).",
+      "suggestion": "Mạnh Kỳ tay trái đặt lên chuôi trường kiếm – hiện tại hắn đang đóng vai một kiếm khách tay phải dùng kiếm, tay trái dùng đao – lạnh lùng cất lời:"
+    },
+    "61": {
+      "issue": "Từ 'động lòng' không phù hợp với ngữ cảnh cao thủ võ lâm giao tranh hoặc thấy chuyện bất ngờ, nên dùng 'động dung'.",
+      "suggestion": "Chứng kiến cảnh này, Kiếm Hoàng hơi động dung, khẽ nhướng mày."
+    },
+    "62": {
+      "issue": "Cụm 'hơn mười hai mươi' dịch thừa từ '十几二十名' (mười mấy hai mươi), tiếng Việt nên dịch gọn là 'mười mấy đến hai mươi'.",
+      "suggestion": "Liên tiếp năm mật hiệu khác nhau, vượt qua năm ải, dưới sự 'che chắn' của lính gác thật, Mạnh Kỳ thuận lợi tiến gần đến đại sảnh. Thái tử đang ở bên trong phát lệnh, Quốc sư và Tả tướng an tọa, Như Ý tăng hộ tống, xung quanh có mười mấy hai mươi cao thủ nhất lưu hoặc chuẩn nhất lưu."
+    },
+    "63": {
+      "issue": "Thiếu cụm '相安事' (bình an vô sự / không xảy ra chuyện gì), câu tiếng Việt bị đứt nghĩa ở đoạn sau 'ai có thể nhớ hết danh sách hộ vệ?' trong khi bản gốc là 'nhận thế nào được hết hộ vệ'.",
+      "suggestion": "Họ đều có thể nhìn thấu Huyễn hình, nhưng Mạnh Kỳ đi cùng lính gác thật lại bình an vô sự, chỉ khiến người ta nghĩ rằng hắn cũng là nhân vật quan trọng trong đám lính gác, làm sao nhận diện hết được hộ vệ?"
+    },
+    "64": {
+      "issue": "Câu tiếng Việt bị cụt đuôi ở cuối: 'để họ chuyển tiếp.'",
+      "suggestion": "Thái tử phòng bị ám sát rất nghiêm ngặt, những lính gác bình thường như Mạnh Kỳ khó lòng vào sảnh, chỉ có thể đứng trên bậc thềm báo tin tức thu được cho nội thị, để họ bẩm báo."
+    },
+    "66": {
+      "issue": "Đại từ nhảy ngôi và dịch chưa thoát ý đoạn '什么时候台阶上多了一名同伴？莫非是之前就等待在这里，或者刚刚赶到？'.",
+      "suggestion": "Lính gác kia nghe tiếng, kinh ngạc nhìn sang, từ lúc nào trên bậc thềm lại thêm một đồng bọn thế này? Chẳng lẽ hắn đã đợi ở đây từ trước, hay vừa mới đến?"
+    },
+    "71": {
+      "issue": "Cụm 'ám合法理' dịch là 'ám hợp đạo lý' chưa chuẩn văn phong tiên hiệp, nên dùng 'phù hợp pháp lý' hoặc 'hợp với pháp lý/đạo trời'.",
+      "suggestion": "Đúng lúc này, tiếng kêu thảm thiết vang lên không ngớt, dù cách rất xa, Mạnh Kỳ vẫn cảm nhận được một luồng khí thế sắc bén, phù hợp với thiên lý, kiếm khí lăng vân."
+    },
+    "76": {
+      "issue": "Lỗi ngữ pháp '黯淡光的天空' dịch thành 'bầu trời vốn u ám'.",
+      "suggestion": "Tiếng kình khí bỗng chốc biến mất, bầu trời vốn ánh sáng ảm đạm, từng vì sao sáng bừng lên, rực rỡ chói lọi, chiếu rọi Vương Hầu Phường thêm phần thanh lạnh mộng ảo."
+    },
+    "79": {
+      "issue": "Mạnh Kỳ dùng đao, gốc là '抽出刀剑' (rút đao) hoặc 'chút đao' (tùy ngữ cảnh mang đao hay kiếm, nhưng ở đây Mạnh Kỳ chuyên dùng đao).",
+      "suggestion": "Mạnh Kỳ hít sâu một hơi, đột ngột quay người, rút đao ra, chân đạp mạnh, như gió lao vào đại sảnh."
+    },
+    "82": {
+      "issue": "Dịch sai từ '事' trong '如意僧事' thành 'Tăng sự', và dịch lỗi '十几二十名' (mười mấy hai mươi) thành 'hơn mười hai mươi'.",
+      "suggestion": "chỉ có Như Ý Tăng, tay phải nắm chuỗi Phật châu..."
+    },
+    "83": {
+      "issue": "Thiếu chữ 'chẳng những' và dịch sai '脚步一滑' (bước chân trượt/lướt qua) thành 'trượt chân' (té ngã).",
+      "suggestion": "ánh mắt hắn ngưng lại, cao thủ trước mắt chẳng những không ngăn cản, mà cước bộ lướt đi, dùng ngực phải đâm vào lòng bàn tay của hắn, tựa như tự sát."
+    },
+    "84": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '旋即' chưa dịch, và dịch sai '将如意僧震得倒退' (chấn Như Ý Tăng lùi lại) thành 'chấn động Như Ý Tăng phải lùi lại'.",
+      "suggestion": "Ánh kim đen bùng lên, rồi nhanh chóng vụt tắt, gần như nứt vỡ, nhưng lại chấn Như Ý Tăng lùi lại mấy bước."
+    },
+    "86": {
+      "issue": "Còn sót chữ Hán; Thiếu từ 'lại' ở chữ 加 (tăng tốc độ/lại tăng), và dịch chưa mượt '阎罗送贴' (Diêm La tống thiếp).",
+      "suggestion": "Mượn lực lượng đại thủ ấn của Như Ý Tăng, thân pháp Mạnh Kỳ lại tăng tốc, lao về phía Thái tử sau lưng Như Ý Tăng, trường kiếm vung lên, Diêm La tống thiếp, lúc này các cao thủ xung quanh mới kìm được cơn hoa mắt, bao vây xông lên."
+    },
+    "89": {
+      "issue": "Thiếu chữ 'không' ở cụm '再声息' (tái vô thanh tức/không còn tiếng động hay hơi thở).",
+      "suggestion": "Kiếm quang tan biến, Thái tử lùi liền mấy bước, giữa mày điểm một chấm đỏ sẫm, ngồi bệt xuống ghế, đầu nghiêng sang một bên, không còn tiếng thở."
+    },
+    "91": {
+      "issue": "Thiếu động từ '赶到' (đến nơi/kịp đến).",
+      "suggestion": "Các cao thủ xung quanh kịp đến, đao kiếm và chưởng lực đồng loạt đánh lên người Mạnh Kỳ đang không kịp biến chiêu."
+    },
+    "94": {
+      "issue": "Dịch sai '射成了麻子' (phun thành mặt rỗ/tổ ong do máu/kình khí) thành 'biến hắn thành mặt đầy sẹo'.",
+      "suggestion": "Đồng thời, hắn phun một ngụm máu tươi, trực tiếp bắn rách mặt Tả Tướng thành chi chít lỗ chỗ."
+    },
+    "97": {
+      "issue": "Dịch thoát ý quá đà cụm '绝争一线' (tuyệt tranh nhất tuyến).",
+      "suggestion": "Nguyên nhân tử vong: Dưới sự bảo vệ tầng tầng lớp lớp vẫn bị đối phương chớp lấy một tia sinh cơ, một kiếm đâm thủng mi tâm."
+    },
+    "99": {
+      "issue": "Dịch nghĩa câu thành ngữ '咫尺之内，人尽敌国' chưa sát nghĩa võ hiệp.",
+      "suggestion": "Đánh giá: Trong tấc gang, địch thủ khắp nơi / Trong khoảng tấc gang, địch quốc khắp chốn."
+    }
+  }
+}

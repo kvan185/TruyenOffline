@@ -1,0 +1,29 @@
+{
+  "id": 749,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '施加'",
+      "suggestion": "Morris đang bận bịu ban phát các lời chúc phúc"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Câu dịch cứng nhắc, lạm dụng cấu trúc Hán Việt ở vế sau 'mà nhờ tránh được...'.",
+      "suggestion": "‘Tuổi thọ thiết kế’ ban đầu của Nơi Tị Nạn này là tám nghìn năm — nhờ né tránh hao mòn, giảm thiểu hỗn loạn và hạ tải cho ‘Mặt Trời’, nó đã vận hành quá hạn hai nghìn năm cho đến nay."
+    },
+    "45": {
+      "issue": "Dịch phóng tác quá đà ('hạt cát giữa sa mạc'), bản gốc chỉ nói là 'vi tế, nhỏ bé'.",
+      "suggestion": "Nhưng trước dòng thời gian vĩnh cửu không ngừng trôi, thành công của chúng ta chỉ là điều vô cùng nhỏ bé, và tất yếu sẽ bị xóa sạch hoàn toàn."
+    },
+    "47": {
+      "issue": "Cụm từ 'Người lão nhân áo trắng' nghe lợ cợ, không tự nhiên trong tiếng Việt.",
+      "suggestion": "Cụ già mặc áo trắng ngẩng đầu..."
+    }
+  }
+}

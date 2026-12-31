@@ -1,0 +1,29 @@
+{
+  "id": 519,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi lặp từ và trật tự từ: 'lan ra chậm rãi' -> 'chậm rãi lan ra', và 'cỗ xác tim vỡ' nghe rất Hán Việt cứng nhắc.",
+      "suggestion": "Cùng tiếng súng nổ đùng, bóng người mặc đồng phục xanh ngã quỵ xuống đất, máu tươi chậm rãi lan ra từ dưới thân thể hắn, lồng ngực vỡ nát co giật dữ dội vài nhịp rồi dần dần không còn động tĩnh."
+    },
+    "13": {
+      "issue": "Lọt từ tiếng Anh: 'writhing' chưa được dịch.",
+      "suggestion": "Sinh vật quỷ dữ nguy hiểm này đang phồng xẹp và oằn quại, bề mặt nó lan ra vô số cấu trúc giống như xúc tu, và không biết từ khi nào đã lan đến rất gần Heidi!"
+    },
+    "16": {
+      "issue": "Lọt từ tiếng Anh: 'writhing' chưa được dịch.",
+      "suggestion": "Sàn nhà thì như đất khô cháy, đầy rẫy những rãnh sâu đáng sợ và những vật thể dơ bẩn đang oằn quại, còn con sứa khói với vô số xúc tu dường như bị tổn thương nặng..."
+    },
+    "25": {
+      "issue": "Từ 'theo dõi' không sát nghĩa '循着' (lần theo, dò theo) trong ngữ cảnh này.",
+      "suggestion": "Heidi lập tức lần theo cảm giác ấy, giơ súng lên..."
+    },
+    "42": {
+      "issue": "Cụm 'Cò súng được bóp cò' lặp từ và thô cứng.",
+      "suggestion": "Đổi thành 'Cò súng được siết chặt' hoặc 'Ngón tay siết cò'."
+    }
+  }
+}

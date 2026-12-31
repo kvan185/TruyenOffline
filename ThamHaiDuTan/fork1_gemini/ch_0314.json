@@ -1,0 +1,33 @@
+{
+  "id": 314,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "16": {
+      "issue": "Dịch cụm '所谓的'密室'' thành \"Thất Phòng\" là sai nghĩa và ngô nghê, '密室' nghĩa là 'phòng kín'.",
+      "suggestion": "cái gọi là “phòng kín”"
+    },
+    "29": {
+      "issue": "Dịch sai từ '密室' (mật thất/phòng kín) thành 'Thất Phòng'.",
+      "suggestion": "từ khi được đưa vào 'căn phòng kín' này"
+    },
+    "30": {
+      "issue": "Lỗi dịch cụm từ '潜水钟' (Chuông Lặn) thành 'lặn chuông' và lặp lộn xộn.",
+      "suggestion": "Bên phía đối diện của chiếc Chuông Lặn, người ta có thể nhìn thấy một ô cửa sổ tròn..."
+    },
+    "32": {
+      "issue": "Lỗi dịch '潜水钟' thành 'lặn chuông'.",
+      "suggestion": "Bên trong chiếc Chuông Lặn có gì?"
+    },
+    "39": {
+      "issue": "Lỗi dịch '潜水器' (thiết bị lặn / tàu lặn) thành 'lặn chuông'.",
+      "suggestion": "nếu thực sự giống như ngài dự đoán, lại có một thiết bị lặn khác nổi lên thì sao?"
+    },
+    "43": {
+      "issue": "Thiếu từ 'chiếc' trước 'lặn chuông'",
+      "suggestion": "Giáo sư Maelson ngẩng đầu, nhìn về phía những bóng người đang tất bật quanh chiếc lặn chuông."
+    }
+  }
+}

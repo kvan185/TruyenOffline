@@ -1,0 +1,348 @@
+{
+  "id": 419,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 13,
+      "type": "MASKED_TEXT",
+      "issue": "Còn sót dấu '**'"
+    },
+    {
+      "id": 14,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第419章 此路不通？",
+      "vi": "Chương 419: Con đường này không thông?"
+    },
+    {
+      "id": 1,
+      "cn": "雾已经渐渐侵入了第二水路，那些朦胧混沌的雾气如薄纱般在下水道走廊的顶棚附近漂浮着，给人的感觉就仿佛那些深沉厚重的屋顶已经消失，而第二水路正在被“天空”逐渐吞没。",
+      "vi": "Sương mù đã dần xâm nhập vào tuyến đường thủy thứ hai, những làn sương mờ ảo, hỗn mang trôi bồng bềnh gần trần nhà của hành lang cống ngầm như tấm lụa mỏng, tạo cảm giác như những mái nhà dày đặc, nặng nề kia đã biến mất, và tuyến đường thủy thứ hai đang dần bị \"bầu trời\" nuốt chửng."
+    },
+    {
+      "id": 2,
+      "cn": "身材矮小、裹着陈旧外套的老人在这异样而寂静的下水道走廊中快步行走着——几十年的岁月销蚀了他的躯体，在过去的很多年里，他都无法像这样迅捷地行动，然而不知为何，就在今天，就在此刻，他再度感觉自己的身体轻盈了起来，仿佛青春重归这具躯壳，关节的酸痛和肌肉的羸弱都消失了。",
+      "vi": "Người đàn ông nhỏ thó, khoác chiếc áo khoác cũ kỹ, bước nhanh qua hành lang cống ngầm tĩnh lặng và kỳ dị này — hàng chục năm tháng đã bào mòn thân xác ông, trong nhiều năm qua, ông không thể di chuyển nhanh nhẹn như vậy, nhưng không hiểu vì sao, ngay hôm nay, ngay khoảnh khắc này, ông lại cảm thấy cơ thể mình trở nên nhẹ nhàng, như thể tuổi trẻ đã quay lại với thân xác này, sự đau nhức ở các khớp và sự suy yếu của cơ bắp đều biến mất."
+    },
+    {
+      "id": 3,
+      "cn": "他越走越快，手中拎着的大扳手也不再像一开始那样沉重，他飞快地穿过了那些记忆中的走廊与岔路，向着一个他已经记不清的，但却格外熟悉的方向执着飞奔着。",
+      "vi": "Ông bước ngày càng nhanh, chiếc cờ lê lớn cầm trên tay cũng không còn nặng nề như lúc ban đầu, ông lướt nhanh qua những hành lang và ngã rẽ trong ký ức, chạy một cách kiên quyết về một hướng mà ông đã không nhớ rõ, nhưng lại vô cùng quen thuộc."
+    },
+    {
+      "id": 4,
+      "cn": "他要追上大部队，因为集合的时间就快到了。",
+      "vi": "Ông phải bắt kịp đội hình chính, vì thời gian tập hợp sắp đến."
+    },
+    {
+      "id": 5,
+      "cn": "一片坍塌的碎石突然挡住了老鬼的去路。",
+      "vi": "Một đống đá vụn sụp đổ bỗng nhiên chắn ngang lối đi của lão quỷ."
+    },
+    {
+      "id": 6,
+      "cn": "“没路了……没路了？”老人停了下来，错愕地看着眼前那片坍塌的石块喃喃自语着，混沌的记忆在他头脑中胡乱重组，试图解释这片坍塌区的存在，他似乎回忆起来一些——",
+      "vi": "\"Không có đường... không có đường sao?\" Người đàn ông dừng lại, nhìn chằm chằm vào đống đá sụp đổ trước mắt với vẻ kinh ngạc, lẩm bẩm một mình, ký ức hỗn mang trong đầu ông cố gắng sắp xếp lại, cố gắng giải thích sự tồn tại của khu vực sụp đổ này, ông dường như nhớ ra một chút —"
+    },
+    {
+      "id": 7,
+      "cn": "哦，是炸药，是卫队撤退通过连接井之后引爆了埋设在走廊里的炸药，这样就能把那些攻入下水道的叛军挡住了……",
+      "vi": "À, là thuốc nổ, là Vệ binh đã kích nổ lượng thuốc nổ được chôn trong hành lang sau khi rút lui qua giếng kết nối, như vậy sẽ chặn được những quân nổi loạn tấn công vào cống ngầm..."
+    },
+    {
+      "id": 8,
+      "cn": "但不对，不全对，这片坍塌的地方好像不只是阻挡叛军的，在很多年前，当那个年轻士兵点燃炸药的时候……走廊坍塌下来，阻挡了另外一些东西……",
+      "vi": "Nhưng không đúng, không hoàn toàn đúng, khu vực sụp đổ này dường như không chỉ để chặn quân nổi loạn, vào nhiều năm trước, khi người lính trẻ kia châm ngòi thuốc nổ... hành lang sụp xuống, chặn lại một thứ gì đó khác..."
+    },
+    {
+      "id": 9,
+      "cn": "老鬼茫然地站在被堵死的走廊前，又弯下腰用手中的大扳手敲打着眼前的石块，嘴里含含糊糊地咕哝着。",
+      "vi": "Lão quỷ đứng sững sờ trước hành lang bị chặn, rồi cúi xuống dùng chiếc cờ lê lớn trong tay gõ vào những tảng đá trước mặt, miệng lẩm bẩm mơ hồ."
+    },
+    {
+      "id": 10,
+      "cn": "这条路应该是通的，必须是通的才行，要不自己就到不了集合的地方，但它塌下来了，该怎么办？扳手修不好坍塌的石头……",
+      "vi": "Con đường này phải thông, nó phải thông, nếu không mình sẽ không đến được nơi tập hợp, nhưng nó đã sụp xuống, phải làm sao? Cờ lê không thể sửa chữa được đá sụp..."
+    },
+    {
+      "id": 11,
+      "cn": "一片朦胧的雾气突然出现在视野中，正在敲打石块的老鬼茫然地抬起头，下意识地往后退了半步，他看到丝丝缕缕的雾气在从那些石堆缝隙间逸散出来，慢慢充盈了整条走廊，充斥着他的视野。",
+      "vi": "Một làn sương mù mờ ảo bỗng xuất hiện trong tầm mắt, lão quỷ đang gõ đá ngẩng đầu lên trong vẻ ngơ ngác, vô thức lùi lại nửa bước, ông nhìn thấy những sợi sương mỏng manh thoát ra từ các khe hở của đống đá, dần dần lấp đầy cả hành lang, tràn ngập tầm nhìn của ông."
+    },
+    {
+      "id": 12,
+      "cn": "他听到雾中传来了遥远的呢喃与嘶吼，随后好像还有一个沙哑的嗓音大喊了一句——“这合理吗？！”",
+      "vi": "Ông nghe thấy từ trong sương mù vọng lại những tiếng thì thầm và gầm gừ xa xôi, sau đó dường như còn có một giọng nói khàn khàn hét lên — \"Điều này hợp lý sao?!\""
+    },
+    {
+      "id": 13,
+      "cn": "但雾中没有出现任何人，在那雾气飘**间，老鬼只看到眼前坍塌堵路的碎石突然消失不见了。",
+      "vi": "Nhưng không có ai xuất hiện trong sương mù, trong khoảnh khắc làn sương bay ** đó, lão quỷ chỉ thấy đống đá vụn sụp đổ chặn đường trước mắt bỗng nhiên biến mất."
+    },
+    {
+      "id": 14,
+      "cn": "原本被堵死的走廊又变成了通途，对面墙壁上镶嵌着的瓦斯灯发出昏暗的光芒，混混沌沌的走廊深处，依稀可以看到仿佛已经干涸了几十年的黑色泥浆，在同样干涸的排水渠中静静沉睡着。",
+      "vi": "Hành lang vốn bị chặn giờ lại trở thành con đường thông suốt, những chiếc đèn ga gắn trên tường đối diện tỏa ra ánh sáng昏暗, sâu trong hành lang hỗn mang, có thể thấy rõ lớp bùn đen dường như đã khô cạn từ vài chục năm trước, đang ngủ yên trong kênh thoát nước cũng đã khô cạn."
+    },
+    {
+      "id": 15,
+      "cn": "“路通了……路通了就好……”",
+      "vi": "“Đường đã thông… đường thông là tốt rồi…”"
+    },
+    {
+      "id": 16,
+      "cn": "老鬼脑袋里恍惚了一下，似乎是想要思考为什么那些坍塌石块会突然消失掉，但很快，这点疑问便消失在他错乱纠缠的记忆中，他毫不犹豫地迈步向前，踏入那道被昏暗笼罩的走廊。",
+      "vi": "Đầu óc lão quỷ thoáng chao đảo, dường như muốn suy nghĩ tại sao những tảng đá sụp đổ kia lại đột ngột biến mất, nhưng rất nhanh, chút nghi vấn ấy đã tan biến trong ký ức rối bời, hỗn độn của hắn. Hắn không chút do dự bước tới, đặt chân vào hành lang bị bao phủ bởi bóng tối u ám."
+    },
+    {
+      "id": 17,
+      "cn": "※※※",
+      "vi": "※※※"
+    },
+    {
+      "id": 18,
+      "cn": "阿加莎突然抬起头，跟随在她身旁的守卫者和牧师、修女们也立刻停了下来，每个人都神经紧绷着，提防着雾中出现的任何动静。",
+      "vi": "Agatha đột ngột ngẩng đầu lên. Người Thủ Vệ đi cạnh nàng cùng các linh mục, nữ tu lập tức dừng bước. Mỗi người đều căng thẳng tột độ, đề phòng bất kỳ động tĩnh nào xuất hiện trong màn sương."
+    },
+    {
+      "id": 19,
+      "cn": "“你们有没有听到脚步声？”过了两三秒，阿加莎才突然打破沉默，“除我们之外的脚步声。”",
+      "vi": "“Các người có nghe thấy tiếng bước chân không?” Vài giây trôi qua, Agatha mới đột ngột phá vỡ sự im lặng. “Tiếng bước chân không phải của chúng ta.”"
+    },
+    {
+      "id": 20,
+      "cn": "“有，”随行修女轻轻点了点头，“就在刚才一瞬间，很轻微，但距离很近，就好像……”",
+      "vi": "“Có,” nữ tu đi cùng khẽ gật đầu. “Ngay khoảnh khắc vừa rồi, rất nhẹ, nhưng khoảng cách rất gần, cứ như thể…”"
+    },
+    {
+      "id": 21,
+      "cn": "“就好像跟我们重叠在一起那么近。”阿加莎表情严肃地说道，与此同时，她的视线则慢慢扫过旁边的矿道。",
+      "vi": "“Cứ như thể chồng lên chúng ta, gần đến mức đó.” Agatha nghiêm giọng nói. Đồng thời, ánh mắt nàng chậm rãi quét qua đường hầm đá bên cạnh."
+    },
+    {
+      "id": 22,
+      "cn": "这里已经是沸金矿井的深处，沿着那位“布莱德中士”所指出的方向，阿加莎和她带领的队伍从这个方向上的唯一一条通路抵达了这处矿道，而即便是在这么深的地方，雾仍然无处不在。",
+      "vi": "Nơi đây đã là sâu trong mỏ vàng sôi. Theo hướng mà “Trung sĩ Blayde” chỉ ra, Agatha và đội ngũ của nàng đã đi qua lối đi duy nhất theo hướng đó để đến đường hầm này. Và ngay cả ở nơi sâu thẳm như vậy, sương mù vẫn hiện diện khắp nơi."
+    },
+    {
+      "id": 23,
+      "cn": "照明系统还在正常工作，昏黄的灯光照亮了矿道中的支撑与脚下的轨道结构，而在那影影绰绰的光影交错间，似乎有些异样的景象。",
+      "vi": "Hệ thống chiếu sáng vẫn hoạt động bình thường. Ánh đèn vàng vọt soi rọi các cột chống đỡ và cấu trúc đường ray dưới chân. Trong khoảng không gian mờ ảo, ánh sáng và bóng tối đan xen, dường như có những cảnh tượng dị thường."
+    },
+    {
+      "id": 24,
+      "cn": "阿加莎看到两根一模一样的支撑柱出现在对面的侧壁上——那两根支撑柱从表面纹路到污迹的位置都宛若镜像。",
+      "vi": "Agatha nhìn thấy hai cột chống đỡ hệt nhau xuất hiện trên vách đá đối diện — từ vân bề mặt đến vị trí vết bẩn, chúng giống hệt như hình ảnh phản chiếu trong gương."
+    },
+    {
+      "id": 25,
+      "cn": "而在另一个方向，她更是看到有好几根纵横交错的顶梁堆积在一起，其交错之处竟好像融合在一起似的。",
+      "vi": "Và ở hướng khác, nàng còn thấy nhiều dầm ngang dọc chồng chéo lên nhau, tại những điểm giao nhau, chúng dường như đã hòa quyện vào làm một."
+    },
+    {
+      "id": 26,
+      "cn": "队伍中的随行牧师举起了提灯，来到其中一处呈现出异样的支撑结构前，紧张地观察了一番之后低声开口：“守门人……”",
+      "vi": "Linh mục đi cùng trong đội giơ cao đèn lồng, tiến đến gần một cấu trúc chống đỡ dị thường, sau khi quan sát căng thẳng, hắn hạ giọng nói: “Người Giữ Cửa…”"
+    },
+    {
+      "id": 27,
+      "cn": "“我看到了，”阿加莎打断了牧师的话，她的语气仍旧平静，“很明显，‘赝品’所处的空间正在和我们的现实世界重叠在一起。”",
+      "vi": "“Ta thấy rồi,” Agatha cắt lời linh mục, giọng nàng vẫn bình thản. “Rõ ràng là không gian nơi ‘Hàng Giả’ tồn tại đang chồng lên thế giới thực tại của chúng ta.”"
+    },
+    {
+      "id": 28,
+      "cn": "“赝品所处的空间？”一名守卫者下意识重复了一遍。",
+      "vi": "“Không gian của Hàng Giả?” Một Người Thủ Vệ vô thức lặp lại."
+    },
+    {
+      "id": 29,
+      "cn": "阿加莎突然沉默了一下，似乎是又感觉到了那恼人的恍惚，随后她抬手揉揉额头：“没错，所有的赝品应该都来自一个异常的时空，而现在种种证据表明，这个异常时空正在逐渐和我们的现实世界靠拢，或许……或许我们可以把它称作是一个‘镜像’……”",
+      "vi": "Agatha đột ngột im lặng một lúc, dường như lại cảm nhận được sự mơ hồ khó chịu ấy. Sau đó, nàng đưa tay xoa trán: “Đúng vậy, tất cả các Hàng Giả đều đến từ một không-thời gian dị thường. Và giờ đây, mọi bằng chứng đều cho thấy không-thời gian dị thường này đang dần tiến gần đến thế giới thực tại của chúng ta. Có lẽ… có lẽ chúng ta có thể gọi nó là một ‘Gương Ảnh’…”"
+    },
+    {
+      "id": 30,
+      "cn": "她的语气中带着些许迟疑，感觉某些知识就仿佛自然而然浮现在脑海中一样，她下意识地说着这些情报，突然又感觉到身体传来一丝异样——",
+      "vi": "Giọng nàng thoáng chút do dự, tựa hồ những kiến thức ấy tự nhiên hiện lên trong đầu, nàng vô thức thốt lên những tin tức tình báo ấy, bỗng nhiên lại cảm nhận được một tia dị thường từ cơ thể—"
+    },
+    {
+      "id": 31,
+      "cn": "冷，无边无际的寒冷，仿佛正置身于一道无比阴寒的走廊，而自己血管中的血液都早已失去热量。",
+      "vi": "Lạnh, cái lạnh vô biên vô tận, tựa như đang đứng trong một hành lang âm hàn đến cực điểm, mà dòng máu trong huyết quản của mình đã sớm mất đi nhiệt độ."
+    },
+    {
+      "id": 32,
+      "cn": "但下一秒，这种异样的感觉便消失了，那种置身于阴寒孤寂走廊的错觉也烟消云散，她恍惚了一下，看到自己忠诚的部下们仍旧围绕着自己，提灯与瓦斯灯的光芒迅速驱散着残留在自己意识中的寒意。",
+      "vi": "Nhưng chỉ một giây sau, cảm giác dị thường ấy liền biến mất, ảo giác về hành lang âm hàn cô độc cũng tan biến như khói, nàng thoáng ngơ ngẩn, nhìn thấy những thuộc hạ trung thành vẫn đang vây quanh mình, ánh sáng từ đèn lồng và đèn ga nhanh chóng xua tan cái lạnh còn sót lại trong ý thức."
+    },
+    {
+      "id": 33,
+      "cn": "“……是因为时间不够了么……还是因为太近了……”阿加莎下意识地自言自语着。",
+      "vi": "“...Là vì thời gian không đủ sao... hay là vì quá gần...” Agatha vô thức lẩm bẩm một mình."
+    },
+    {
+      "id": 34,
+      "cn": "附近的部下却没有听到她这嘀咕。",
+      "vi": "Những thuộc hạ ở gần đó không nghe thấy lời lẩm bẩm ấy của nàng."
+    },
+    {
+      "id": 35,
+      "cn": "一名守卫者战士正举起提灯四处查看，突然间似乎发现了什么：“这边倒着一个人！”",
+      "vi": "Một chiến binh Người Thủ Vệ đang giơ đèn lồng lên quan sát tứ phía, bỗng nhiên dường như phát hiện ra điều gì: “Ở đây có một người ngã xuống!”"
+    },
+    {
+      "id": 36,
+      "cn": "阿加莎迅速回过神来，脸上的表情一整，便快步来到那名战士所发现的地方。",
+      "vi": "Agatha nhanh chóng tỉnh táo lại, chỉnh đốn biểu cảm trên gương mặt, rồi bước nhanh đến nơi chiến binh kia phát hiện."
+    },
+    {
+      "id": 37,
+      "cn": "一名身穿城邦精锐卫队装备的战士倒在矿道中，看上去已经死去多时。",
+      "vi": "Một chiến binh mặc trang bị tinh nhuệ vệ đội thành bang nằm gục trong đường hầm, trông như đã chết từ lâu."
+    },
+    {
+      "id": 38,
+      "cn": "黑色的作战大衣，外面还套着金属胸甲以及蒸汽机关驱动的动力护臂，身后背着蒸汽背包，脸上则戴着厚实的呼吸面罩。",
+      "vi": "Áo khoác chiến đấu màu đen, bên ngoài còn khoác thêm giáp ngực kim loại cùng cánh tay bảo hộ động lực chạy bằng cơ quan hơi nước, trên lưng đeo ba lô hơi nước, trên mặt đeo mặt nạ hô hấp dày cộp."
+    },
+    {
+      "id": 39,
+      "cn": "阿加莎弯下腰，用手指擦去这战士胸口铭牌上的血迹，静静地盯着那名字看了几秒钟。",
+      "vi": "Agatha cúi người, dùng ngón tay lau đi vệt máu trên bảng tên ngực chiến binh, lặng lẽ nhìn chằm chằm vào cái tên đó vài giây."
+    },
+    {
+      "id": 40,
+      "cn": "“是布莱德中士。”她轻声打破沉默。",
+      "vi": "“Là trung sĩ Blayd.” Nàng khẽ nói, phá vỡ sự im lặng."
+    },
+    {
+      "id": 41,
+      "cn": "“血是红色的，尸体没有崩解融化的迹象，”随行牧师在旁边说道，“这是‘正品’。”",
+      "vi": "“Máu màu đỏ, thi thể không có dấu hiệu phân rã hay tan chảy,” vị mục sư đi cùng nói bên cạnh, “Đây là ‘hàng chính phẩm’.”"
+    },
+    {
+      "id": 42,
+      "cn": "阿加莎一时间没有出声。",
+      "vi": "Agatha một lúc không lên tiếng."
+    },
+    {
+      "id": 43,
+      "cn": "情况和她判断的一样，一位真正的布莱德中士倒在了这条矿道里，而他的复制品则在浓雾的作用下出现在下井探索的教会部队眼前——赝品是假的，情报是真的。",
+      "vi": "Tình hình đúng như phán đoán của nàng, một trung sĩ Blayd thật sự đã ngã gục trong đường hầm này, còn bản sao của ông ta thì xuất hiện trước mắt đội quân giáo hội đang khám phá dưới mỏ dưới tác dụng của sương mù dày đặc—bản sao là giả, tình báo là thật."
+    },
+    {
+      "id": 44,
+      "cn": "“这里也有尸体！”",
+      "vi": "“Ở đây cũng có thi thể!”"
+    },
+    {
+      "id": 45,
+      "cn": "很快，又有向前探索的守卫者战士高高举起提灯，在远处发出了呼叫。",
+      "vi": "Chẳng bao lâu sau, một chiến binh Người Thủ Vệ đi đầu lại giơ cao đèn lồng, cất tiếng gọi vọng về từ phía xa."
+    },
+    {
+      "id": 46,
+      "cn": "更多的尸体出现在接下来的矿道中。",
+      "vi": "Thêm nhiều thi thể xuất hiện trong những đoạn đường hầm tiếp theo."
+    },
+    {
+      "id": 47,
+      "cn": "阿加莎迅速带队前行，在矿道深处发现了越来越多的战死者——都是城邦的精锐卫队，温斯顿执政官的亲信战士们。",
+      "vi": "Agatha nhanh chóng dẫn đội tiến lên, phát hiện ngày càng nhiều xác chết trong lòng đường hầm sâu thẳm — tất cả đều là tinh nhuệ Vệ Đội của thành bang, những chiến binh thân tín của Chấp Chính Quan Winston."
+    },
+    {
+      "id": 48,
+      "cn": "死亡原因多种多样，有被利刃撕裂的创伤，也有被沉重力量打击造成的钝伤，甚至还有枪伤。",
+      "vi": "Nguyên nhân tử vong đa dạng, có vết thương xé toạc bởi lưỡi dao sắc, có chấn thương do lực đánh mạnh, thậm chí còn có vết đạn."
+    },
+    {
+      "id": 49,
+      "cn": "而在这些尸体附近，阿加莎和她的部下们也发现了干涸的黑色泥浆，那些泥浆如果拼凑为人，数量恐怕还远远超过战死的卫队士兵们。",
+      "vi": "Và gần những thi thể này, Agatha cùng thuộc hạ cũng phát hiện ra những vệt bùn đen đã khô cạn; nếu những đống bùn ấy được ghép lại thành hình người, số lượng e rằng còn vượt xa đội Vệ Đội đã hy sinh."
+    },
+    {
+      "id": 50,
+      "cn": "“……一场持续了很长时间的恶战，这支部队在矿道中遭遇了数量远超自身的敌人，而他们在交战中仍然持续推进了数百米远……大部分战士已经打光了子弹，最后他们是用刺刀和蒸汽拳套作战的。”",
+      "vi": "“... Một trận ác chiến kéo dài rất lâu. Đội quân này đã chạm trán kẻ địch với số lượng áp đảo trong đường hầm, nhưng họ vẫn tiếp tục tiến lên hàng trăm mét... Phần lớn chiến binh đã bắn hết đạn, cuối cùng họ chiến đấu bằng lưỡi lê và găng tay hơi nước.”"
+    },
+    {
+      "id": 51,
+      "cn": "阿加莎检查着最近的几具尸体，根据尸体残留的痕迹和现场情况做着判断，与此同时，她心中也在浮现出越来越强烈的不安。",
+      "vi": "Agatha kiểm tra vài thi thể gần nhất, đưa ra phán đoán dựa trên dấu vết còn sót lại và tình trạng hiện trường; đồng thời, một nỗi bất an ngày càng mãnh liệt đang dâng lên trong lòng bà."
+    },
+    {
+      "id": 52,
+      "cn": "倒下的战士很多，温斯顿执政官带领的队伍显然处境不妙，而这场战斗可能爆发于数小时前——这么长时间过去了，执政官还活着吗？",
+      "vi": "Rất nhiều chiến binh đã ngã xuống, đội quân do Chấp Chính Quan Winston dẫn dắt rõ ràng đang lâm vào thế bí, và trận chiến này có lẽ đã nổ ra từ vài giờ trước — sau ngần ấy thời gian, vị Chấp Chính Quan còn sống không?"
+    },
+    {
+      "id": 53,
+      "cn": "仿佛是为了回应她心中这份不安，一名在队伍前方开路的守卫者战士突然停了下来。",
+      "vi": "Như thể để đáp lại nỗi bất an trong lòng cô, một chiến binh Người Thủ Vệ đang mở đường phía trước bỗng dừng bước."
+    },
+    {
+      "id": 54,
+      "cn": "“守门人，前面没路了！”",
+      "vi": "“Người Giữ Cửa, phía trước không còn đường!”"
+    },
+    {
+      "id": 55,
+      "cn": "“前面没路了？”阿加莎一惊，立刻起身向前走去。",
+      "vi": "“Không còn đường?” Agatha giật mình, lập tức đứng dậy bước về phía trước."
+    },
+    {
+      "id": 56,
+      "cn": "正如那名守卫者说的那样。",
+      "vi": "Đúng như lời Người Thủ Vệ kia nói."
+    },
+    {
+      "id": 57,
+      "cn": "队伍抵达了矿道的尽头，前方却赫然只有一面平整坚固的墙壁，没路了。",
+      "vi": "Đội quân đã đến tận cùng đường hầm, nhưng phía trước chỉ là một bức tường phẳng lì, vững chắc, chặn đứng mọi lối đi."
+    },
+    {
+      "id": 58,
+      "cn": "但这显然不正常。",
+      "vi": "Nhưng điều này rõ ràng là bất thường."
+    },
+    {
+      "id": 59,
+      "cn": "阿加莎迅速回头看向自己来时的方向，看到那些战死的卫队士兵静静地倒在黑暗中，而在这些尸体里，没有执政官温斯顿的身影。",
+      "vi": "Agatha nhanh chóng quay đầu nhìn về hướng mình đã đi, thấy những binh sĩ Vệ Đội hy sinh nằm lặng lẽ trong bóng tối, và giữa những xác chết ấy, không có bóng dáng của Chấp Chính Quan Winston."
+    },
+    {
+      "id": 60,
+      "cn": "“或许执政官阁下在发现这条路不通之后就带着队伍去了别的方向……”随行牧师一边猜测一边说道。",
+      "vi": "“Có lẽ Ngài Chấp Chính Quan, sau khi nhận ra con đường này không thông, đã dẫn đội ngũ đi theo hướng khác…” Vị linh mục tháp tùng vừa suy đoán vừa lên tiếng."
+    },
+    {
+      "id": 61,
+      "cn": "“路只有一条，”阿加莎立刻摇了摇头，“而且以现场残留的痕迹，我不认为温斯顿执政官有机会带着残余的护卫在这里另寻他路。”",
+      "vi": "“Chỉ có một con đường,” Agatha lập tức lắc đầu, “và dựa vào những dấu vết còn sót lại tại hiện trường, tôi không tin rằng Ngài Chấp Chính Quan Winston có cơ hội dẫn theo tàn quân hộ vệ để tìm lối thoát khác ở đây.”"
+    },
+    {
+      "id": 62,
+      "cn": "牧师紧皱眉头：“但这里被堵住了……”",
+      "vi": "Linh mục nhíu chặt mày: “Nhưng nơi này đã bị chặn kín rồi…”"
+    },
+    {
+      "id": 63,
+      "cn": "阿加莎没有理会，而是转过身，慢慢走向那面平整坚固的墙壁。",
+      "vi": "Agatha phớt lờ, quay người lại, chậm rãi bước về phía bức tường phẳng lì và vững chắc kia."
+    },
+    {
+      "id": 64,
+      "cn": "略作犹豫之后，她伸出手，尝试着去触碰那堵墙。",
+      "vi": "Sau một chút do dự, cô đưa tay ra, thử chạm vào bức tường."
+    },
+    {
+      "id": 65,
+      "cn": "她的手指直接没入其中。",
+      "vi": "Ngón tay cô chìm thẳng vào trong đó."
+    }
+  ]
+}

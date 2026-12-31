@@ -1,0 +1,21 @@
+{
+  "id": 620,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('ta' thay vì 'em/tôi' đối với Nina)",
+      "suggestion": "Lần này em thực sự bắt đầu sợ rồi…"
+    },
+    "31": {
+      "issue": "Thiếu từ 'ở' trong cụm 'xuất hiện ở đây'",
+      "suggestion": "Ông ấy cũng xuất hiện ở đây..."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

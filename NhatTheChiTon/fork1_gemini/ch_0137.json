@@ -1,0 +1,65 @@
+{
+  "id": 137,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "7": {
+      "issue": "Cụm 'gia đệ nhất Hãn Hải' dịch ngược cấu trúc Trung Quốc (瀚海第一家).",
+      "suggestion": "Đệ nhất gia ở Hãn Hải"
+    },
+    "9": {
+      "issue": "Thiếu dấu câu ngắt giữa hai vế câu ('có khả năng tái chiến. Lúc này...').",
+      "suggestion": "có khả năng tái chiến. Lúc này gió lặng mưa tạnh..."
+    },
+    "12": {
+      "issue": "Câu tiếng Việt bị lủng củng và sai logic đoạn 'giá trị định giá ở nơi khác, người khác khó tránh khỏi lên xuống'.",
+      "suggestion": "Tất nhiên, chuyện này luôn có sự chênh lệch, giá cả do những nơi khác nhau người khác nhau giám định ra khó tránh khỏi có sự dao động."
+    },
+    "16": {
+      "issue": "Thiếu dấu câu ngắt sau chữ 'đừng vội' và dịch thoát ý chưa mượt đoạn 'tránh qua cơn gió đầu'.",
+      "suggestion": "Tiểu sư đệ, đừng vội. Sư phụ thực lực cao cường, hồng phúc tề thiên, biết đâu bây giờ đã đánh lui Khóc Lão Nhân rồi, chúng ta trước cứ đến Tham Hãn trốn vài ngày, tránh khỏi đầu sóng ngọn gió này..."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Dùng từ 'gió đầu' lặp lại chưa tự nhiên ở văn phong kiếm hiệp.",
+      "suggestion": "nếu không tránh qua đầu sóng ngọn gió mấy ngày nay thì vô cùng nguy hiểm"
+    },
+    "20": {
+      "issue": "Cụm 'hắn ánh mắt' lậm cấu trúc tiếng Trung, trật tự từ chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "Đổi thành: 'ánh mắt hắn sáng ngời nhìn Mạnh Kỳ'"
+    },
+    "24": {
+      "issue": "Từ 'chiêu lai' là âm Hán Việt gượng ép, trong văn cảnh này nghĩa là gọi tới / triệu hồi.",
+      "suggestion": "Đổi thành: 'do Tiểu Mạnh gọi tới' hoặc 'do Tiểu Mạnh triệu hồi ra'"
+    },
+    "32": {
+      "issue": "Cụm 'có nước hay không' dịch thô từ chữ '有水分' (có độ ẩm/có bơm nước/có pha tạp ảo), trong văn cảnh bảng xếp hạng võ hồ nghĩa là có độ ảo, không thực chất.",
+      "suggestion": "Đổi thành: 'người khác có thấy là có điểm ảo hay không' hoặc 'có cảm thấy thực lực có nước hay không'"
+    },
+    "37": {
+      "issue": "Cụm 'trước mặt Hỏa Hộc' dịch chưa thoát ý của chữ '面前' (ở đây hàm ý trước tượng/vật liên quan đến Hỏa Hộc trong tích cũ).",
+      "suggestion": "Đổi thành: 'kinh nghiệm tu luyện trước mặt hỏa hộc' hoặc 'trước kia từng tu luyện trước mặt hỏa hộc'"
+    },
+    "38": {
+      "issue": "Cụm 'phong hóa thạch' để nguyên cấu trúc Hán Việt đọc hơi cứng.",
+      "suggestion": "Đổi thành: 'tảng đá bị phong hóa'"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Lặp từ 'sa mạc và sa mạc Gobi', trong bản gốc '戈壁和沙漠' là Gobi (gọi mạc) và sa mạc.",
+      "suggestion": "đổi thành 'vùng hoang vu như Gobi và sa mạc ở Tây Vực'"
+    },
+    "61": {
+      "issue": "Đại từ xưng hô chưa nhất quán với văn phong tiên hiệp (dùng 'hắn' cho hòa thượng).",
+      "suggestion": "đổi 'hắn hơi dừng lại' thành 'hắn' hoặc bỏ hẳn, dùng 'hơi dừng lại'"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 214,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 3,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '沉香'",
+      "suggestion": "Trầm Hương"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '沉香'",
+      "suggestion": "Trầm Hương"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '沉香'",
+      "suggestion": "Trầm Hương"
+    },
+    "19": {
+      "issue": "Dịch sai '小二' (Tiểu Nhị / tên người hoặc cách gọi nhân vật thay cho Mạnh Kỳ)",
+      "suggestion": "Tiểu Nhị"
+    },
+    "20": {
+      "issue": "Dịch cụm 'động kinh kịch liệt' nghe rất buồn cười và hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "Đổi thành 'động tĩnh dữ dội' hoặc 'biến động kịch liệt'."
+    },
+    "21": {
+      "issue": "Từ 'văn nhã' lặp lại ngay sau 'cao nhã', và 'top' ở đoạn sau hơi hiện đại.",
+      "suggestion": "Sửa 'cao nhã văn nhã' thành 'tao nhã phong lưu' hoặc 'thanh tao văn nhã'."
+    },
+    "24": {
+      "issue": "Câu tiếng Việt bị lủng củng, cắt khúc gượng gạo: 'Là cao thủ Cửu Khiếu có triển vọng đạt đến Bán Bộ Ngoại Cảnh.'",
+      "suggestion": "Ghép lại cho mượt: '...chủ quản võ lâm một vùng, là cao thủ Cửu Khiếu có hy vọng bước vào hàng ngũ Bán Bộ Ngoại Cảnh.'"
+    },
+    "28": {
+      "issue": "Lỗi dịch từ: '协理捕头' bị dịch thành 'Tề Lý Bổ Đầu' là sai nghĩa (协理 là Hiệp Lý). '青绶捕头' dịch thành 'Thanh Thấu' là sai (Thanh Thụ hoặc Thanh Tự).",
+      "suggestion": "Sửa 'Tề Lý Bổ Đầu' thành 'Hiệp Lý Bổ Đầu', và 'Thanh Thấu Bổ Đầu' thành 'Thanh Thụ Bổ Đầu' (hoặc Thanh Thúy tùy hệ thống dịch tên)."
+    },
+    "35": {
+      "issue": "Từ 'trang trọng' dùng chưa chính xác trong ngữ cảnh sắc mặt trở nên nghiêm túc, căng thẳng.",
+      "suggestion": "Đổi thành 'nghiêm nghị' hoặc 'ngưng trọng'."
+    },
+    "40": {
+      "issue": "Dịch nhầm '欢喜人魔' thành 'Hỷ Hỷ Nhân Ma'.",
+      "suggestion": "Hoan Hỷ Nhân Ma"
+    },
+    "41": {
+      "issue": "Dịch '捕头' thành 'Bá Đầu' là sai (Bá Đầu là chỉ tù trưởng/cương thi... tùy truyện, ở đây Lục Phiến Môn dùng 'Bộ Th đầu' hoặc 'Bộ đầu').",
+      "suggestion": "Bộ đầu"
+    },
+    "42": {
+      "issue": "Lỗi chính tả 'Liều Nguyên Thương cùng Phiên Vân Dao' (đúng ra phải là thương và đao).",
+      "suggestion": "Liêu Nguyên Thương cùng Phiên Vân Đao"
+    },
+    "43": {
+      "issue": "Dịch '捕快' thành 'Bá Thám' và '逐个搜查' thành 'tuần tra từng ngóc ngách' chưa sát.",
+      "suggestion": "Bộ khoái / tra soát từng nhà"
+    },
+    "52": {
+      "issue": "Cụm '玩得团团转，让他有点恼羞成怒' dịch 'chơi đùa đến mức xoay chuyển không kịp, khiến hắn có phần nộ khí xung thiên' lạm dụng từ Hán Việt và dịch chưa mượt.",
+      "suggestion": "xoay như chong chóng, khiến hắn có phần thẹn quá hóa giận."
+    }
+  }
+}

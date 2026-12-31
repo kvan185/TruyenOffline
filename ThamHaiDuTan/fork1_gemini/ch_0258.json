@@ -1,0 +1,33 @@
+{
+  "id": 258,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '身处'",
+      "suggestion": "đang ở trong một dị tượng cổ xưa"
+    },
+    "17": {
+      "issue": "Dịch sai từ 甬道 (hành lang, đường hầm) thành 'con hẻm'",
+      "suggestion": "hành lang"
+    },
+    "20": {
+      "issue": "Dùng từ 'con hẻm dài' không phù hợp với không gian bên trong cung điện/lăng mộ (甬道 là đường hầm, hành lang).",
+      "suggestion": "Cô lắc đầu, cố gắng gạt mọi suy nghĩ hỗn tạp ra khỏi đầu, lo sợ đây là một dạng nhiễu loạn tinh thần nào đó của dị tượng cổ xưa này. Cô tập trung tinh thần vào việc mình cần làm, cuối cùng cũng đi qua hành lang dài và bước vào phòng mộ sâu nhất trong cung điện."
+    },
+    "27": {
+      "issue": "Dùng 'mùi hương quen thuộc' là sai nghĩa với 熟悉气息 (khí息 ở đây là khí chất, vầng hào quang, sự hiện diện, không phải mùi hương).",
+      "suggestion": "Một trong những ảo ảnh thánh đồ mang theo sự hiện diện quen thuộc của Valentine, anh ta đến trước mặt Fanna, giọng gấp gáp: “Nhanh xem trên tờ giấy da ghi lại những gì.”"
+    },
+    "45": {
+      "issue": "Dịch '教皇冕下' thành 'Thánh Điện hạ' là sai, '冕下' trong bối cảnh tôn giáo/giáo hoàng phải dịch là 'Bệ hạ'.",
+      "suggestion": "“Bệ hạ.”"
+    },
+    "54": {
+      "issue": "Bản gốc dùng '编号' (số hiệu), câu 40 cũng dịch là 'số hiệu', nhưng câu này lại đổi thành 'mã số' gây mất thống nhất thuật ngữ.",
+      "suggestion": "“Chỉ là… không có số hiệu, điều này có phần quá mức ‘không bình thường’ rồi.”"
+    }
+  }
+}

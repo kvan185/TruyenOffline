@@ -1,0 +1,41 @@
+{
+  "id": 357,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhân xưng 'Hắn' không đồng nhất với phong cách gọi 'anh ta' ở các câu trước.",
+      "suggestion": "Anh ta rốt cuộc đã đi đâu? Và làm thế nào mà được đưa về? Một xác người ướt sũng, khi được khiêng đi ắt hẳn phải để lại dấu vết chứ…"
+    },
+    "18": {
+      "issue": "Dùng đại từ 'nó' cho con người (乌鸦 - Corvus là con người, dù biệt danh là Quạ).",
+      "suggestion": "Có lẽ chúng ta nên đi sâu hơn theo tuyến đường tuần tra thường ngày của Corvus, trước khi anh ta lạc vào nơi đó, anh ta có thể đã để lại dấu vết..."
+    },
+    "24": {
+      "issue": "Thiếu từ dịch '乌鸦' (con quạ) ở cụm '塞在乌鸦胸口'",
+      "suggestion": "nhét vào ngực con quạ"
+    },
+    "26": {
+      "issue": "Dịch '不会不明不白的死去' thành 'chết trong im lặng' là sai nghĩa gốc (chết một cách mờ ám/không rõ nguyên nhân)",
+      "suggestion": "sẽ không chết một cách mờ ám đâu"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Dịch '使劲抽了下鼻子' (hít mạnh mũi do khóc/xúc động) thành 'hắt xì thật mạnh' là sai hoàn toàn nghĩa",
+      "suggestion": "sụt sịt mũi một cái thật mạnh"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Đại từ 'anh' chưa chuẩn khớp với hệ thống xưng hô của Duncan trong truyện.",
+      "suggestion": "Và giờ đây, bản sao của hắn đang nằm gục ngay trong khu vực này, nơi hắn thường xuyên tuần tra."
+    }
+  }
+}

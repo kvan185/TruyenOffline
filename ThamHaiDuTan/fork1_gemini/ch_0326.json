@@ -1,0 +1,85 @@
+{
+  "id": 326,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 3,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi chính tả và Hán Việt: 'cầu tinh thần' không sát nghĩa '秘术法球' (quả cầu pháp thuật/bí thuật).",
+      "suggestion": "dùng bí thuật quả cầu pháp thuật"
+    },
+    "3": {
+      "issue": "Dịch sai tên riêng '海雾号' thành 'Hải Vủ', đã bị khóa là 'Tàu Sương Biển'.",
+      "suggestion": "Tàu Sương Biển"
+    },
+    "5": {
+      "issue": "Dịch sai tên riêng '失乡号' thành 'Thất Hương', đã bị khóa là 'Tàu Mất Tích'.",
+      "suggestion": "Tàu Mất Tích"
+    },
+    "10": {
+      "issue": "Dịch sai tên '海雾' thành 'Hải Vủ', đúng là 'Sương Biển'.",
+      "suggestion": "hạm đội Sương Biển"
+    },
+    "12": {
+      "issue": "Dịch sai '海雾号' thành 'Hải Vủ'.",
+      "suggestion": "trên tàu Sương Biển"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Còn sót tiếng Trung chưa dịch: 哪怕",
+      "suggestion": "thì dù"
+    },
+    "16": {
+      "issue": "Nhảy ngôi xưng hô bất thường từ 'anh - em' sang 'ta - ngươi'.",
+      "suggestion": "Ta nói không lại em / anh thua em rồi"
+    },
+    "17": {
+      "issue": "Nhảy ngôi xưng hô bất thường thành 'ta - ngươi'.",
+      "suggestion": "Ban đầu em cũng lo một chút... đùa giỡn với em"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung chưa dịch: 蠢蠢欲动, và nhảy ngôi xưng hô.",
+      "suggestion": "có thứ gì đó dưới đáy biển sâu đang rục rịch chuyển động, thu hút sự chú ý của cha"
+    },
+    "19": {
+      "issue": "Nhảy ngôi xưng hô.",
+      "suggestion": "Vậy là, anh đã gặp mặt trực tiếp ông ấy rồi."
+    },
+    "21": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('cha ta' thay vì 'cha ngươi' hoặc 'cha chúng ta' tùy ngữ cảnh chị em nói chuyện về cha chung).",
+      "suggestion": "…Tình trạng của cha chúng ta bây giờ ra sao?"
+    },
+    "22": {
+      "issue": "Dịch từ '谐门' (tà môn/quái đản) thành 'hài hước kỳ quặc' là sai nghĩa.",
+      "suggestion": "…không bị ảnh hưởng bởi những chuyện quái đản kỳ lạ đã trải qua trên Tàu Mất Tích…"
+    },
+    "23": {
+      "issue": "Dịch sai nghĩa câu '你该不会已经不正常了吧？' (Cậu/Ngươi không lẽ đã không bình thường rồi chứ?).",
+      "suggestion": "“Ngươi không lẽ đã không còn bình thường nữa rồi chứ?”"
+    },
+    "31": {
+      "issue": "Tên nhân vật bị đổi thành 'Lucrèce' thay vì '露克蕾西娅' (Lucrecia) đã được khóa trong từ điển.",
+      "suggestion": "Lucrecia"
+    },
+    "32": {
+      "issue": "Tên nhân vật bị đổi thành 'Lucrèce' thay vì '露克蕾西娅' (Lucrecia) đã được khóa trong từ điển.",
+      "suggestion": "Lucrecia"
+    },
+    "35": {
+      "issue": "Tên nhân vật bị đổi thành 'Lucrèce' thay vì '露克蕾西娅' (Lucrecia) đã được khóa trong từ điển. Đồng thời xưng hô 'cậu' không đồng nhất với các câu trước.",
+      "suggestion": "Lucrecia"
+    },
+    "38": {
+      "issue": "Tên nhân vật bị đổi thành 'Lucrèce' thay vì '露克蕾西娅' (Lucrecia) đã được khóa trong từ điển.",
+      "suggestion": "Lucrecia"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 507,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán 'dị端' chưa dịch hoàn toàn.",
+      "suggestion": "dị đoan"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Dùng từ tiếng Anh 'alchemy' lọt vào văn bản tiếng Việt.",
+      "suggestion": "thiết bị luyện kim"
+    },
+    "33": {
+      "issue": "Dùng từ tiếng Anh 'alchemy' lọt vào văn bản tiếng Việt.",
+      "suggestion": "thiết bị luyện kim"
+    },
+    "40": {
+      "issue": "Câu 'Trong một khoảng thời gian dài...' dịch '在过去一段时间里' chưa chuẩn, nên là 'Trong một khoảng thời gian qua'.",
+      "suggestion": "Trong một khoảng thời gian qua, vị Giáo hoàng Truyền Lửa này..."
+    },
+    "48": {
+      "issue": "Cụm '生物组织' dịch là 'tổ chức sinh vật' là lỗi dịch máy thô (tổ chức = organization/tissue), phải là 'mô sinh học' hoặc 'mô sinh vật'.",
+      "suggestion": "Tôi muốn biết, những mô sinh vật khổng lồ bên dưới thành bang rốt cuộc là chuyện gì?"
+    },
+    "56": {
+      "issue": "Dùng 'quái vật' cho Leviathan là chưa chuẩn vì vốn tiếng Hán là '巨兽' (cự thú) và trong thế giới này Leviathan là sinh vật thần thoại cổ đại tôn nghiêm, không phải quái vật kiểu dị thú xấu xí.",
+      "suggestion": "Tôi tin rằng ngươi đã cố gắng hỏi cự thú Leviathan đang nâng đỡ Đại Thánh đường Bão tố..."
+    }
+  }
+}

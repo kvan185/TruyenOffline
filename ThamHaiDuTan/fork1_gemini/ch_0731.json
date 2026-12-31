@@ -1,0 +1,33 @@
+{
+  "id": 731,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch: 苟延残喘",
+      "suggestion": "Xóa hoặc dịch hoàn toàn sang tiếng Việt là 'hơi tàn trước gió' hoặc 'loi ngoi sống sót'."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc (亲耳)",
+      "suggestion": "Trong lòng đã có dự liệu là một chuyện, nhưng tận tai nghe thấy và tự mình xác nhận lại là chuyện khác."
+    },
+    "30": {
+      "issue": "Dịch chưa chuẩn, từ điển khóa '远古诸王' là Vua Viễn Cổ nhưng ở đây dịch thành Vua Cổ Đại, mặt khác vế cuối dịch sai nghĩa gốc",
+      "suggestion": "“……Chúng ta đến nay vẫn chưa thể lý giải nguyên nhân dẫn đến vụ va chạm ấy, điều duy nhất có thể khẳng định là chỉ có một số cực kỳ ít ỏi… ‘người sống sót’ sau thảm họa đó, và những kẻ may mắn hay bất hạnh ấy, chính là cái gọi là ‘Vua Viễn Cổ’."
+    },
+    "41": {
+      "issue": "Từ '启迪' trong văn bản gốc được dịch là 'khải thị', trong khi đoạn trước dịch là 'khải thị', nhưng ở câu này lại dịch là 'khải thị' là đúng nghĩa nhưng bị lặp. Tuy nhiên lỗi chính ở đây là 'khải thị' và 'khải thị' lặp lại từ '启示' ở câu trước. Có thể châm chước nhưng 'khải thị' ở câu 41 lặp lại nguyên văn từ '启示' ở câu 40.",
+      "suggestion": "Đổi 'khải thị' thành 'gợi ý' hoặc 'sáng tỏ' cho đỡ lặp với câu trước."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '忽明忽暗 (lúc sáng lúc tối)' trong bản dịch tiếng Việt.",
+      "suggestion": "Bỏ hẳn phần chữ Trung Quốc, chỉ giữ lại 'lúc sáng lúc tối'."
+    },
+    "43": {
+      "issue": "Cụm từ '火葬' ở đây dịch là 'đám tang hỏa thiêu' nghe hơi lủng củng và thừa chữ (hỏa thiêu vốn là hỏa táng/hỏa táng người chết).",
+      "suggestion": "Sửa thành 'lần hỏa táng chưa từng có tiền lệ' hoặc 'trận hỏa táng chưa từng có'."
+    }
+  }
+}

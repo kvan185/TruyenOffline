@@ -1,0 +1,37 @@
+{
+  "id": 754,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "17": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '回头' trong câu dịch",
+      "suggestion": "Sau đó Giáo hội Biển Sâu sẽ không tưởng rằng chúng ta đã mai phục năm trăm tay súng máy trong căn nhà này chứ?"
+    },
+    "31": {
+      "issue": "Tên riêng '露克蕾西娅' ở đoạn [31] bị dịch thành 'Lucrèce' thay vì 'Lucrezia' theo đúng chuẩn các câu trước.",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucrezia'."
+    },
+    "33": {
+      "issue": "Tên riêng '露克蕾西娅' ở đoạn [33] bị dịch thành 'Lucrèce'.",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucrezia'."
+    },
+    "35": {
+      "issue": "Dùng sai đại từ xưng hô, đoạn trước (ví dụ [32], [33]) Lucrezia gọi Duncan là '您' (Ngài) nhưng ở đây dịch 'anh'.",
+      "suggestion": "Đổi các đại từ xưng hô cho phù hợp với quan hệ cha con/ngài - tôi."
+    },
+    "41": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "Chú Duncan"
+    },
+    "45": {
+      "issue": "Đại từ xưng hô nhảy ngôi (Đưa cô đi cùng -> đổi thành em cho phù hợp ngữ cảnh cha con)",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Tên nhân vật không thống nhất cách viết (Lucrèce ở câu 41, Lucrecia ở câu 46)",
+      "suggestion": ""
+    }
+  }
+}

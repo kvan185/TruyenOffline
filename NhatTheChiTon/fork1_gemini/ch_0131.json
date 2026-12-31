@@ -1,0 +1,65 @@
+{
+  "id": 131,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai từ '入伙' (nhập hội/gia nhập nhóm) thành 'Nhập Hạng'.",
+      "suggestion": "Gia Nhập"
+    },
+    "3": {
+      "issue": "Cụm 'buông vài câu hoa mỹ cho có' dịch sai ý '搁点场面话' (nói vài câu xã giao/đe dọa mặt mũi theo giang hồ).",
+      "suggestion": "vừa định buông lời đe dọa"
+    },
+    "10": {
+      "issue": "Lỗi chính tả: '账篷' bị dịch nhầm thành '账篷', phải là cái lều.",
+      "suggestion": "lều"
+    },
+    "21": {
+      "issue": "Dịch nhầm '公沙月' (Công Sa Nguyệt) thành 'công sa Nguyệt', viết thường và sai quy tắc tên riêng.",
+      "suggestion": "Đổi thành Công Sa Nguyệt."
+    },
+    "26": {
+      "issue": "Dịch từ '忠大当家' thành 'trung đại gia' bị sót viết hoa tên nhân vật Trung Nha Sa.",
+      "suggestion": "Đổi thành Trung đại gia."
+    },
+    "38": {
+      "issue": "Còn sót chữ 'xi' trong từ 'luyện xi'.",
+      "suggestion": "Đổi thành luyện tập."
+    },
+    "39": {
+      "issue": "Dịch sai '赵家快剑' (Triệu Gia Khoái Kiếm) thành 'Trạch Gia Thám Kiếm'.",
+      "suggestion": "Đổi thành Triệu gia khoái kiếm."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '老大' chưa được dịch ở vế đầu.",
+      "suggestion": "Công Sa Nguyệt sợ đại đương gia bị thương, kích phát hung tính của thanh niên đối diện..."
+    },
+    "42": {
+      "issue": "Cụm từ 'hư không vô lý' dịch từ '莫名其妙的空处' chưa mượt, nghe kỳ cục.",
+      "suggestion": "...trường kiếm bỗng nhiên điểm vào một chỗ trống không khó hiểu."
+    },
+    "46": {
+      "issue": "Câu văn tiếng Việt bị lủng củng và thiếu dấu phẩy, lậm cấu trúc.",
+      "suggestion": "Bản thân hắn rốt cuộc nền tảng kiếm pháp nông cạn, chưa bàn đến ngộ tính, chỉ riêng điểm này đã không đủ tư cách để nhập môn Nhanh Cô Độc Cửu Kiếm, vì vậy chỉ có thể thỉnh thoảng dựa vào linh quang chợt hiện, cần thời gian dài để bù đắp."
+    },
+    "57": {
+      "issue": "欢喜庙 dịch là 'Hỷ Xá Miếu' chưa chuẩn bằng 'Hoan Hỷ Miếu' theo quy chuẩn tiên hiệp.",
+      "suggestion": "Ở Tây Vực, tín ngưỡng Phật môn không giống Trung Nguyên, bị Kim Cang Tự và Hoan Hỷ Miếu chia cắt."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '老大' chưa được dịch ở cuối câu.",
+      "suggestion": "...Nhân tài có thể giết địch cướp của, nhân tài có thể giúp đại đương gia đỡ đao!"
+    },
+    "69": {
+      "issue": "Tên riêng “落日海王弘” dịch lộn xộn thứ tự, Vương Hồng là người của Lật Nhật Hải Vương hoặc Hải Vương Lật Nhật.",
+      "suggestion": "chúng ta bị đội mã của Hải Vương Lật Nhật là Vương Hồng tập kích"
+    },
+    "71": {
+      "issue": "“邪刀追杀令” dịch là “lệnh truy sát Xà Dao” là sai tên hung khí (Đao Tà/Tà Đao). “说起来，怕是在鱼海就能与王弘重逢” dịch thoát ý thành “Nói đi cũng sẽ gặp lại” là lủng củng.",
+      "suggestion": "hãy đợi bắt được tiểu trọc đầu trên Tà Đao Truy Sát Lệnh... Nhắc tới mới nhớ, e rằng ở Ngư Hải là có thể tái ngộ Vương Hồng"
+    }
+  }
+}

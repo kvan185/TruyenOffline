@@ -1,0 +1,29 @@
+{
+  "id": 462,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Dịch sai tên riêng '海雾舰队' thành 'Hải Đội Sương Biển' trong khi từ điển đã khóa 'hạm đội Hải Vuv' hoặc nên dùng Hạm đội Sương Mù/Hải Vụ cho nhất quán với các chương trước.",
+      "suggestion": "Hạm đội Hải Vụ"
+    },
+    "22": {
+      "issue": "Lỗi chính tả 'lắp' (phải là 'lắp bắp' hoặc 'nắp').",
+      "suggestion": "Cậu bị lắp bắp à?"
+    },
+    "48": {
+      "issue": "Dịch ‘不太懂事’ thành ‘thiếu hiểu biết’ là chưa chuẩn nghĩa (nghĩa gốc là không hiểu chuyện, ngây ngô).",
+      "suggestion": "“Xin lỗi, Alice hơi ngây ngô, cô ấy không có ác ý, chỉ muốn chào hỏi thôi.”"
+    },
+    "55": {
+      "issue": "Cụm ‘棺材馅儿小姐’ dịch thành ‘cô gái nhân gian’ là sai nghĩa hoàn toàn (馅儿 là phần nhân bánh/nhân bên trong, ở đây hàm ý người trong quan tài).",
+      "suggestion": "Lawrence nghe mà ngơ ngác, ngẩng đầu nhìn “thủy thủ” đang cố gắng thể hiện bản thân, rồi lại nhìn sang vị quý bà xinh đẹp, thanh nhã nhưng giờ xem ra đầu óc cũng chẳng bình thường cho lắm — “cô tiểu thư nhân quan tài” — ánh mắt cuối cùng dừng lại trên người Thuyền trưởng Duncan."
+    }
+  }
+}

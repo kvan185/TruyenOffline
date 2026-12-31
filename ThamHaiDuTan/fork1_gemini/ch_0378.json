@@ -1,0 +1,45 @@
+{
+  "id": 378,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 6,
+  "flagged_count": 9,
+  "flagged": {
+    "0": {
+      "issue": "Dịch cụm từ '第378章 受困' thành 'Bị Bế Tắc' chưa tự nhiên, '受困' nghĩa là bị vây hãm, mắc kẹt hoặc bị困.",
+      "suggestion": "Chương 378: Bị Mắc Kẹt"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lỗi sót chữ từ tiếng Trung: '阿加莎面面无表情' bị dịch sót phần '面' thành 'Agatha面无 biểu混合' (bị lẫn tiếng Trung '面无' và tiếng Việt 'mặt không biểu cảm').; Lỗi dịch cú pháp '用所谓的‘原素’污染城邦' - 'dùng thứ 'nguyên tố' gọi là để ô nhiễm thành bang' bị lủng củng.",
+      "suggestion": "Dùng cái gọi là 'nguyên tố' để ô nhiễm thành bang?"
+    },
+    "10": {
+      "issue": "Còn sót dấu '**'; Còn sót dấu ** chưa được xử lý trong bản dịch.",
+      "suggestion": "nỗi đau khủng khiếp khiến tên tà giáo co giật khắp người, quằn quại,"
+    },
+    "11": {
+      "issue": "Còn sót dấu '**'; Còn sót dấu ** chưa được xử lý trong bản dịch.",
+      "suggestion": "khiến hắn giống như một mảnh vải rách lơ lửng trong lửa."
+    },
+    "15": {
+      "issue": "Dính từ convert: 'đem'; Lỗi sót tiếng Trung chưa dịch: '对方便咽下了最后一口气' bị giữ nguyên từ '咽下'.",
+      "suggestion": "Đối phương đã trút hơi thở cuối cùng, chỉ còn lại chút tàn xác nhanh chóng hóa thành tro bụi."
+    },
+    "18": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Cụm 'điều này chắc chắn không có nghi ngờ' lạm dụng cấu trúc tiếng Trung (这应该是没有疑问的), nghe cứng và không tự nhiên trong tiếng Việt.",
+      "suggestion": "điều này thì không có gì phải nghi ngờ."
+    },
+    "30": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('bà' ở câu 30, nhưng các câu khác dùng 'nàng'). Cần thống nhất xuyên suốt.",
+      "suggestion": "nàng mang theo"
+    },
+    "43": {
+      "issue": "Lặp từ 'đẹp' trong 'thời tiết đẹp, nắng đẹp'.",
+      "suggestion": "Bà nhớ rõ, khi đến trung tâm xử lý nước thải, bên ngoài vẫn là một ngày thời tiết đẹp—mặt trời treo cao trên bầu trời, thành trì không một gợn mây."
+    }
+  }
+}

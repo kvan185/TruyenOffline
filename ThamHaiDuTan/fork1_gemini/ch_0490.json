@@ -1,0 +1,29 @@
+{
+  "id": 490,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Lọt tiếng Anh (hazy)",
+      "suggestion": "những bóng mờ mịt ảo"
+    },
+    "25": {
+      "issue": "Dịch sót và sai cụm từ 'Ngạch thời gian? Tọa độ này', nguyên tác nói về vết đứt gãy thời gian.",
+      "suggestion": "Sự không liên tục của thời gian? Vết đứt gãy? Tòa dinh thự này đang nằm trong một vết đứt gãy thời gian nào đó?"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '怠慢 (lễ nghi thiếu sót)' vào bản dịch.",
+      "suggestion": "— xin lỗi vì sự tiếp đón thiếu chu đáo,"
+    },
+    "30": {
+      "issue": "Thiếu chữ 'vừa' trong câu hỏi.",
+      "suggestion": "“Ngươi vừa mới nói nữ chủ nhân đã rời đi cùng căn phòng sao?"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Dùng từ lóng/cứng 'bị弄得 (làm cho) một đầu sương mù'.",
+      "suggestion": "Duncan cảm thấy vô cùng khó hiểu,"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 171,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "22": {
+      "issue": "Dùng từ \"ô nhiễm lịch sử\" nghe chưa tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Các ngươi đã làm vấy bẩn lịch sử?!"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán \"蠕动\" chưa được dịch.",
+      "suggestion": "phát ra những âm thanh ghê tởm của da thịt đang co giật蠕动 / quằn quại"
+    },
+    "32": {
+      "issue": "Đại từ xưng hô \"lão cha già\" không đồng nhất với \"lão mục sư\" ở các câu trước.",
+      "suggestion": "Lão mục sư đã hạ thấp mũi kiếm"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "档案馆 dịch là thư viện chưa chính xác bằng khu lưu trữ/phòng lưu trữ (trong bối cảnh này)",
+      "suggestion": "Đổi 'thư viện' thành 'khu lưu trữ'."
+    }
+  }
+}

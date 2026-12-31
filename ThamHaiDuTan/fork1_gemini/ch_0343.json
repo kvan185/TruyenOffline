@@ -1,0 +1,33 @@
+{
+  "id": 343,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Thiếu sót tên nhân vật: 'List' thay vì 'List' (thiếu vần hoặc dịch sai tên 李斯特 - Lister).",
+      "suggestion": "Lister"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi (dùng 'Ông' cho nhân vật nữ Agatha)",
+      "suggestion": "Bà nắm được tin tình báo gì?"
+    },
+    "31": {
+      "issue": "Lọt tiếng Anh 'Hall' và dịch sót địa danh Thị chính",
+      "suggestion": "Thị chính厅 dịch là Tòa thị chính hoặc Đại giáo đường và Tòa thị chính"
+    },
+    "32": {
+      "issue": "Đại từ xưng hô chưa nhất quán với các đoạn trước (gọi Agatha là 'Cô')",
+      "suggestion": "Thưa bà Agatha"
+    },
+    "43": {
+      "issue": "Cụm từ \"con tàu hơi nước nhanh\" lậm cấu trúc Hán, nghe cứng nhắc và chưa chuẩn văn phong tiếng Việt.",
+      "suggestion": "Đứng trên đài quan sát ở bến Đông Cảng, đã có thể nhìn thấy bóng dáng của chiếc tàu tốc hành chạy bằng hơi nước đó — nó dần lớn lên trên đường chân trời, phía trên bốc lên làn khói hơi nước tựa mây mù."
+    },
+    "45": {
+      "issue": "Cụm \"giọng nói phức tạp\" là lối dịch sát nghĩa đen từ tiếng Trung (语气复杂), trong văn cảnh này diễn đạt tâm trạng phức tạp hoặc giọng điệu mang nhiều cảm xúc sẽ tự nhiên hơn.",
+      "suggestion": "Một sĩ quan cấp dưới hạ chiếc ống nhòm trong tay, giọng điệu đầy phức tạp lên tiếng."
+    }
+  }
+}

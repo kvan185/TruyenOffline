@@ -1,0 +1,17 @@
+{
+  "id": 829,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "15": {
+      "issue": "Giữ nguyên từ '喀拉拉' (Kala la) là từ tượng thanh tiếng Trung, dịch sang tiếng Việt nghe rất kỳ cục và lọt âm Hán/Anh.",
+      "suggestion": "Lập tức bị kéo căng 'rột roạt' hoặc 'kè kè' thay vì 'Kalara siết chặt'."
+    },
+    "31": {
+      "issue": "Lỗi dịch từ ‘余光’ (khóe mắt/tầm mắt phụ), ‘ánh mắt thừa’ là nghĩa sai và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Đúng lúc đó, khóe mắt cô bất chợt bắt gặp một thứ gì đó."
+    }
+  }
+}

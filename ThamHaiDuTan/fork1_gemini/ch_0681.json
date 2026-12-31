@@ -1,0 +1,45 @@
+{
+  "id": 681,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Bản dịch bị lẫn chữ Trung Quốc ở đầu câu.",
+      "suggestion": "“Đây là món quà mà Chủ nhân ban tặng cho cô, việc để nó nằm trong tay cô chính là ý chí của Người,”"
+    },
+    "17": {
+      "issue": "Bản dịch bị lẫn chữ Trung Quốc ở đầu câu.",
+      "suggestion": "“Cho đến ngày nay, bất kể chúng ta có muốn thừa nhận hay không, những gì được ghi chép trong cuốn *Sách Khi Nhục* của nhóm tà giáo kia đều không thể phủ nhận..."
+    },
+    "19": {
+      "issue": "Bản dịch bị lẫn chữ Trung Quốc ở đầu câu.",
+      "suggestion": "“……Tôi hiểu rồi,”"
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Dịch sót tên riêng ‘弗雷姆’ thành tiếng Việt hoặc giữ nguyên tiếng Trung.",
+      "suggestion": "Helena và Freym cùng những người khác lập tức im lặng."
+    },
+    "41": {
+      "issue": "Lặp từ 'thậm chí' trong câu văn tiếng Việt.",
+      "suggestion": "Vậy thì toàn bộ sự việc có thể được diễn giải như sau: Chư thần vẫn còn lý trí, nhưng ‘lý trí’ của các ngài đã lệch khỏi tâm trí phàm nhân, thậm chí lệch khỏi cả thế giới, do đó chúng ta khó lòng liên lạc được nữa, và thế giới này cũng bắt đầu bị các ngài làm ô nhiễm. Nhưng mặt khác, thuyền trưởng Duncan lại nhờ tính đặc thù của bản thân mà hoàn toàn miễn nhiễm với sự ‘lệch pha’ này…"
+    },
+    "43": {
+      "issue": "Dùng từ 'vùng biển sâu u tối' chưa đồng nhất với '幽邃圣主' (U Thúy Thánh Chủ) và lặp từ.",
+      "suggestion": "Tôi nhớ rằng… theo kết luận chung của giới học giả và giáo hội đương thời, ‘U Thúy Thánh Chủ’ ngự trị nơi U Thúy Thâm Hải là một cổ thần hoàn toàn điên loạn và mất kiểm soát?"
+    },
+    "44": {
+      "issue": "Dùng 'vùng biển sâu u tối' thay cho '幽邃深海' (U Thúy Thâm Hải).",
+      "suggestion": "Tất nhiên,” Rune lập tức đáp không chút do dự, “U Thúy Thánh Chủ hoàn toàn không có lý trí giống như Mặt Trời Đen, điểm này chúng ta có bằng chứng trực tiếp — dù con người không thể sống sót bước vào U Thúy Thâm Hải, nhưng thông qua những nghi thức phức tạp và nguy hiểm, chúng ta vẫn có thể ‘quan sát’ tình hình ở tầng sâu đó…"
+    },
+    "45": {
+      "issue": "Dùng 'khó chịu' cho '难顶' (khó đỡ/khó chống cự/quá sức) chưa sát nghĩa đời thường và văn phong bản gốc.",
+      "suggestion": "Tôi cũng từng trò chuyện với U Thúy Thánh Chủ,” Duncan nhún vai, “thành thật mà nói, tôi thấy tinh thần ngài ấy vẫn ổn — dù ngài bảo dạo này hơi quá sức."
+    }
+  }
+}

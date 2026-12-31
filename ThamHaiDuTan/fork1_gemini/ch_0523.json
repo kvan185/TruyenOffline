@@ -1,0 +1,53 @@
+{
+  "id": 523,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 11,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn giữa chữ Trung/Anh và tiếng Việt (Talan艾尔)",
+      "suggestion": "Talan El"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Cấu trúc 'bè ra' hoặc sót tiếng Trung (摆出 ->摆 ra); Tên riêng bị pha trộn; Tên riêng bị pha trộn (대 sư艾尔 -> đại sư El)",
+      "suggestion": "Nói thật đấy, đại sư El, đừng mơ tưởng đến cái “phương pháp đột tử” của ngài nữa."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn",
+      "suggestion": "Talan El"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '笑意' trong bản dịch tiếng Việt.",
+      "suggestion": "Đôi mắt cô vẫn tràn ngập nụ cười, nhưng sâu trong đáy mắt lại dần trở nên lạnh lẽo, soi xét như sương giá."
+    }
+  }
+}

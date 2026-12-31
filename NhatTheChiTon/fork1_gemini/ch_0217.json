@@ -1,0 +1,85 @@
+{
+  "id": 217,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 5,
+  "flagged_count": 19,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Lỗi gõ phím Cửu Hạo / Cửu Tiếu, lạm dụng phiên âm Hán Việt không chuẩn",
+      "suggestion": "thực lực Cửu Khiếu được bảo toàn nguyên vẹn"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '府邸'",
+      "suggestion": "phủ đìa"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Lỗi tách câu ngắt quãng vô lý và cụm từ khó hiểu 'cưỡi một chút'",
+      "suggestion": "Bao gồm cả Đường Nhẫn, vài vị trưởng lão thế gia tuy cũng thèm muốn Tử Thương, nhưng thỏ chết hồ bi, vật thương kỳ loại. Nghĩ đến gia tộc nhà mình cũng có thể gặp phải chuyện tương tự, rơi vào cảnh ngộ như vậy, họ khó tránh khỏi cảm giác thương cảm, nên đều gật đầu đồng ý với ý kiến của trưởng lão nhà họ Lăng. Dù sao kiếm chỉ có một thanh, chia cũng không đều, chi bằng kiếm một ít binh khí, tài vật trong kho báu nhà họ Diệp để làm thù lao ra tay."
+    },
+    "14": {
+      "issue": "Lỗi gõ phím Lục Hạo",
+      "suggestion": "trên Lục Khiếu"
+    },
+    "15": {
+      "issue": "Lỗi gõ phím chữ Hạo thiếu chữ Khiếu",
+      "suggestion": "đợi đến khi nhà họ Diệp có người trưởng thành đến cảnh giới mở khiếu thì sẽ trả lại cho họ."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Câu 'thiếu gì việc kiếm khách có tên trên Nhân Bảng phải ra tay' dịch thoát ý nhưng hơi lủng củng và mất đi văn phong kiếm hiệp so với nguyên tác 'thiếu gì vị Quân Tử Kiếm có thể vào Nhân Bảng ra tay'.",
+      "suggestion": "Nếu không, chuyện lớn như vậy, thiếu gì vị Quân Tử Kiếm có thể vào Nhân Bảng ra tay."
+    },
+    "26": {
+      "issue": "Lỗi đánh máy 'píng' lọt vào tiếng Việt trong cụm 'nếu như Hoán Hoa剑派乒托庇于自家的势力'.",
+      "suggestion": "Vốn dĩ nếu Hoán Hoa Kiếm Phái nương nhờ vào thế lực của nhà mình..."
+    },
+    "41": {
+      "issue": "Cụm 'đã có số' ở đây dùng từ chưa thuần Việt và không thoát nghĩa của '已然有数' (đã nắm chắc tình hình, đã hiểu rõ trong lòng).",
+      "suggestion": "đã hiểu rõ / đã nắm chắc tình hình"
+    },
+    "48": {
+      "issue": "Từ 'khuê tử' không chính xác khi dịch từ '纨绔' (công tử bột, kẻ ăn chơi trác táng).",
+      "suggestion": "công tử bột / kẻ ăn chơi trác táng"
+    },
+    "49": {
+      "issue": "Dùng từ 'tinh cải' (tinh采) là lỗi lọt tiếng Trung/hán việt chưa chuẩn xác, nên dùng 'đặc sắc' hoặc 'sinh động'.",
+      "suggestion": "đặc sắc đáng yêu / sinh động đáng yêu"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Cụm 'nhân bì mặt nạ' lộn xộn trật tự từ Hán Việt và Việt, nên dịch thuần là 'mặt nạ da người'.",
+      "suggestion": "mặt nạ da người"
+    },
+    "60": {
+      "issue": "Bản dịch thêm cụm từ 'giọng nói non nớt' không có trong nguyên tác.",
+      "suggestion": "“Nhị ca, có nên mang theo Thương Lan không?” Đường Minh Nguyệt rưng rưng nước mắt nói."
+    },
+    "65": {
+      "issue": "Dùng 'gật đầu mạnh mẽ' nghe hơi văn phong hiện đại/cứng.",
+      "suggestion": "Đường Minh Nguyệt nặng nề gật đầu: “Ngươi nhất định phải cẩn thận!”"
+    },
+    "71": {
+      "issue": "Cụm 'vừa xuyên qua xong nghĩ một chút' lủng củng, lậm văn phong convert.",
+      "suggestion": "Muội tử mang bản tính mềm mỏng, sức lớn, ham ăn vừa mới xuyên qua ngẫm nghĩ, vui vẻ gật đầu."
+    },
+    "73": {
+      "issue": "Dịch '手一拍' thành 'vỗ tay xuống' chưa chính xác nghĩa hành động đập bàn.",
+      "suggestion": "Muội tử vỗ một chưởng, góc bàn gãy lìa: Thật là đủ rồi, ngươi có bệnh phải chữa biết không!"
+    }
+  }
+}

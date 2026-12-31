@@ -1,0 +1,29 @@
+{
+  "id": 710,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'lính bộ binh' cho lính chiến đấu trên tàu (陆战队员) không chuẩn văn cảnh hải quân/thủy quân.",
+      "suggestion": "lính thủy đánh bộ"
+    },
+    "21": {
+      "issue": "Đại từ xưng hô nhảy ngôi (Ngươi - Tôi) không phù hợp với quan hệ cha con/thầy trò giữa Duncan và Lucrèce.",
+      "suggestion": "“Con quay về Tàu Sao Sáng, canh chừng ‘Thánh Tử’ đó, nó sẽ phát huy tác dụng lớn sau này. Ta sẽ lên đảo thăm dò tình hình trước, nếu tìm được ‘địa điểm’ phù hợp, sẽ sai Ai đón con.”"
+    },
+    "32": {
+      "issue": "Dùng từ 'nực cười' (谐门 - tà môn/quái dị) chưa sát nghĩa, dễ gây hiểu lầm là trò hề.",
+      "suggestion": "Anh cảm thấy chuyện này thật quái dị, nhưng cuối cùng vẫn bất lực thở dài..."
+    },
+    "41": {
+      "issue": "Cụm 'Phía sau đuôi xuồng' hơi thừa từ vì 'sau đuôi' và 'phía sau' lặp ý.",
+      "suggestion": "Phía sau xuồng đổ bộ"
+    },
+    "48": {
+      "issue": "Dùng 'tiếng động cơ cơ khí' nghe chưa tự nhiên và hơi Hán Việt.",
+      "suggestion": "Tiếng động cơ máy móc"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 442,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Lỗi dịch sót cụm từ trong tên hạm đội '海雾舰队' thành 'Hải V sương mù'.",
+      "suggestion": "Hạm đội Sương Biển"
+    },
+    "26": {
+      "issue": "Dư thừa từ 'V sương mù'",
+      "suggestion": "Hạm đội Hải Vụ chọn rời bỏ Frost..."
+    },
+    "27": {
+      "issue": "Dư thừa từ 'V sương mù'",
+      "suggestion": "...đối với Hạm đội Hải Vụ, che giấu..."
+    },
+    "30": {
+      "issue": "Dịch chưa chuẩn '机要秘书'",
+      "suggestion": "...ánh mắt ghim chặt vào đôi mắt của viên thư ký cơ yếu..."
+    },
+    "31": {
+      "issue": "Dịch chưa chuẩn '机要秘书'",
+      "suggestion": "Thế nhưng, viên thư ký cơ yếu chỉ khẽ hít một hơi..."
+    },
+    "33": {
+      "issue": "Dư thừa từ 'Vong'",
+      "suggestion": "...cùng các chỉ thị xuyên tạc, bôi nhọ Hạm đội Hải Vụ."
+    },
+    "39": {
+      "issue": "Dư thừa từ 'Vong'",
+      "suggestion": "...ông ta cũng đã xếp Hạm đội Hải Vụ vào một trong..."
+    },
+    "40": {
+      "issue": "Định tội chưa chính xác nghĩa của 定性 (định tính/kết luận bản chất sự việc)",
+      "suggestion": "kết luận được rồi"
+    },
+    "41": {
+      "issue": "Định tội chưa chính xác nghĩa của 定性",
+      "suggestion": "kết luận"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 768,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ tiếng Trung '通航'",
+      "suggestion": "thông hành"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm 'sự mơ hồ khi nhận thức được đặt lại' dịch chữ Hán '感知重置的恍惚' nghe rất cứng và máy móc.",
+      "suggestion": "Cảm giác mát lạnh cùng sự mơ hồ khi cảm nhận bị thiết lập lại lướt qua nhanh chóng như mọi khi."
+    },
+    "54": {
+      "issue": "'Trong tầm mắt liếc' là lối dịch thô từ '眼角的余光中'.",
+      "suggestion": "Trong khóe mắt, anh thấy có thứ gì đó trên cửa sổ."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 510,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '足足' trong câu dịch",
+      "suggestion": "Thay '足足 mười giây' bằng 'đến mười giây' hoặc 'trọn mười giây'."
+    },
+    "40": {
+      "issue": "Cụm 'xé toạc tâm trí anh' không có trong bản gốc (在塑料袋脱手的一瞬间，他产生了一种强烈的、想要把那袋子再拽回来的冲动)",
+      "suggestion": "Khoảnh khắc túi nhựa tuột khỏi tay, một thôi thúc mãnh liệt trào dâng trong anh, muốn giật lại thứ đó về"
+    },
+    "48": {
+      "issue": "Dùng từ 'trang giấy trắng' là không chính xác trong ngữ cảnh màn hình máy tính (页面)",
+      "suggestion": "Và trên trang web vốn trống rỗng ấy, nội dung thực sự đã được tải ra—"
+    },
+    "50": {
+      "issue": "Lỗi lặp từ 'nhìn chằm chằm'",
+      "suggestion": "Chu Minh trân trân nhìn bức ảnh đang dần hiện ra."
+    }
+  }
+}

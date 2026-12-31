@@ -1,0 +1,25 @@
+{
+  "id": 721,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "24": {
+      "issue": "Cụm 'nói nhanh như gió' không sát nghĩa với '飞快地说着' (nói rất nhanh, nói một cách dồn dập).",
+      "suggestion": "Alice nói một cách dồn dập"
+    },
+    "26": {
+      "issue": "Cụm 'quay tay' (反手 - lật tay / trở tay) dịch sai nghĩa.",
+      "suggestion": "Duncan trở tay nắm chặt lấy cánh tay Alice"
+    },
+    "33": {
+      "issue": "Thứ tự trạng ngữ 'đừng nghĩ lung tung trước đã' hơi gượng gạo.",
+      "suggestion": "Alice, tạm thời đừng nghĩ linh tinh nữa."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '狰狞' trong cụm 'gai ngược狰狞'",
+      "suggestion": "gai ngược dữ tợn"
+    }
+  }
+}

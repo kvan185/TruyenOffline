@@ -1,0 +1,57 @@
+{
+  "id": 138,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 6,
+  "flagged_count": 12,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'núc nở' để miêu tả nụ cười là không phù hợp nghĩa tiếng Việt, tiếng Trung là '阴冷的笑意' (nụ cười âm lãnh).",
+      "suggestion": "trên gương mặt gầy gò không chút thịt nở ra một nụ cười âm lãnh"
+    },
+    "8": {
+      "issue": "Thiếu dấu câu và bị dính chữ ở đoạn 'đến nay cũng mới khai được Tứ Khiếu, mà khi mình Súc Khí tiểu thành...'. Câu dịch bị lủng củng và sót ý.",
+      "suggestion": "đến nay cũng mới khai được Tứ Khiếu, mà lúc mình Súc Khí tiểu thành, Chân Quan còn chưa có pháp tu luyện"
+    },
+    "12": {
+      "issue": "Dịch sai nghĩa chữ '何不' (hà bất - sao không). Bản dịch thành 'hà tất buông bỏ' nghe ngược nghĩa.",
+      "suggestion": "thí chủ đã đọa lạc vào khổ hải Tu La, sao không buông bỏ chấp niệm, theo bần tăng xây dựng Phật tự nơi hoang vu này"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt cụm Hán tự '当头棒喝' chưa được dịch.; Dịch từ '屠刀' (đồ đao - dao đồ tể) thành 'đao kiếm' là chưa sát nghĩa Phật giáo.",
+      "suggestion": "Còn không mau buông bỏ đồ đao, thoát khỏi nhân quả, lập địa thành Phật!"
+    },
+    "41": {
+      "issue": "Dùng sai từ Hán Việt 'hồng xuyến', nguyên tác là '红袖' (hồng tụ).",
+      "suggestion": "hồng tụ thiêm hương dạ độc thư"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '欲滴' và lỗi gõ tiếng Việt 'nếu言诱人程度'.",
+      "suggestion": "đỏ chót như muốn nhỏ giọt... Nhưng nếu bàn về độ quyến rũ"
+    },
+    "50": {
+      "issue": "Lỗi đánh máy 'Trấn Ngạch' và chữ Hán lọt vào '镇垩压'.",
+      "suggestion": "Hắn chẳng phải bị trấn áp ở hậu sơn Thiếu Lâm sao?"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm tiếng Trung '凭什么'.",
+      "suggestion": "Dựa vào đâu mà đoán thẳng vào A Nan Phá Giới Đao pháp và Đạt Ma Kiếm pháp?"
+    },
+    "61": {
+      "issue": "Còn sót tiếng Hán 'Xuất gia chi nhân bất đánh cuồng ngữ' lậm cấu trúc.",
+      "suggestion": "Người xuất gia không nói dối."
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '厲' trong câu.",
+      "suggestion": "Sắc mặt thiếu nữ lập tức biến đổi, đứng phắt dậy, quát lớn:"
+    },
+    "63": {
+      "issue": "Lậm cấu trúc Hán Việt 'tập luyện A Nan Phá Giới Đao pháp chi nhân, yêu yêu đắc nhi tru chi'.",
+      "suggestion": "“Yêu Thánh di lệnh, kẻ nào học A Nan Phá Giới Đao pháp, yêu ma quỷ怪 đều phải tru di!”"
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'chiêu ai惹 ai rồi' trong câu.",
+      "suggestion": "Mẹ kiếp, ta trêu ai ghẹo ai chứ? Mạnh Kỳ đầy bụng oan ức."
+    }
+  }
+}

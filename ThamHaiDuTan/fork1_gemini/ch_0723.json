@@ -1,0 +1,45 @@
+{
+  "id": 723,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dịch cụm từ '幽邃恶魔' thành 'những con sâu thẳm' chưa nhất quán (các câu khác dịch là quỷ Thâm U), đồng thời thiếu danh từ 'quỷ/ác quỷ'.",
+      "suggestion": "Sự đấu đá nội bộ bình thường của lũ quỷ Thâm U có khốc liệt đến vậy không?"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Dịch sai từ '庆幸' (khánh hạnh/may mắn) thành 'an ủi'.",
+      "suggestion": "khái niệm 'may mắn' lần đầu tiên hiện lên."
+    },
+    "36": {
+      "issue": "Dùng từ 'chi tiết' không phù hợp để dịch '节肢' (chi, chân đốt của loài nhện/côn trùng).",
+      "suggestion": "Một chiếc chân đốt dài ngoằng, phủ đầy gai xương..."
+    },
+    "37": {
+      "issue": "Dùng từ 'chi tiết' dịch '节肢'.",
+      "suggestion": "Trên mười hai chiếc chân đốt đối xứng..."
+    },
+    "38": {
+      "issue": "Dùng từ 'chi tiết' dịch '节肢'.",
+      "suggestion": "Chủ nhân của những chiếc chân đốt ấy..."
+    },
+    "40": {
+      "issue": "Cụm 'chi tiết có gai ngược' dịch từ '生有倒刺的节肢' là chưa chuẩn, '节肢' là chi khớp / phần phụ cơ thể của sinh vật, không phải chi tiết máy.",
+      "suggestion": "Shirley dừng lại cẩn thận ở tận cùng vùng đất, cô dùng các chi có gai ngược để ghim vào khe đá..."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '凝滞' chưa được dịch ở cuối câu.",
+      "suggestion": "Cô ngồi trên một tảng đá lớn, ngẩng đầu lên, đờ đẫn nhìn chằm chằm vào bầu trời đầy sao cổ xưa, ngưng trệ và bất động."
+    },
+    "54": {
+      "issue": "Lặp cụm từ 'Hắc Cẩu U Sâu' quá gần nhau ('tất cả những con Hắc Cẩu U Sâu khác'), gây lủng củng. Bản gốc lặp '幽邃猎犬' nhưng tiếng Việt nên linh hoạt tránh lặp.",
+      "suggestion": "Shirley chậm rãi quay đầu lại, thấy một con Hắc Cẩu U Sâu cao lớn hơn tất cả những con khác, toàn thân là bộ xương vỡ vụn đang lơ lửng trong làn khói đen, bước ra từ bóng tối."
+    }
+  }
+}

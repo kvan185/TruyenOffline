@@ -1,0 +1,25 @@
+{
+  "id": 429,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "7": {
+      "issue": "Thiếu cụm từ tương ứng với ** (chỗ bị lỗi mã hóa hoặc thiếu sót dấu sao trong bản nguồn)",
+      "suggestion": "Trông cứ như thể lửa đã hóa thành máu chảy trong mạch máu nàng"
+    },
+    "21": {
+      "issue": "Câu VI lặp từ 'vậy thì' và 'ngọn lửa' khiến cấu trúc dài dòng và hơi lủng củng so với tiếng Trung.",
+      "suggestion": "Ông nhìn rất rõ, ngọn lửa đang cháy trên người cô gái trẻ đứng giữa biển lửa kia là thứ lửa xanh ma quái giống hệt của ông, rõ ràng là người của phe mình; mặt khác, màu lửa trên người cô ấy đậm hơn và cháy lớn hơn hẳn, thế thì chắc chắn không phải là 'người của phe mình' bình thường."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy dấu ngoặc kép trong tiếng Việt (' — đó là việc...').",
+      "suggestion": "\"Tôi biết cái quái gì!\" Dị Thường 077 đứng gần nhất, lúc này xác khô ấy đang la hét, giọng nói vừa狼狈 vừa sợ hãi (bỏ sót đoạn này hoặc dịch chưa mượt), anh ta nhảy nhót giữa biển lửa lan ra tứ phía, cố hết sức né tránh đạn bay, quả cầu lửa, gai xương và thậm chí là những mảnh xác văng tung tóe, hai lưỡi dao trong tay cũng đã mẻ, \"Tôi là thủy thủ! Tại sao bây giờ tôi lại phải liều mạng với lũ tà giáo trong cống ngầm chứ — đó là việc của lính thủy đánh bộ!\""
+    },
+    "34": {
+      "issue": "Cách sắp xếp trật tự từ 'đầy khó hiểu' ở cuối câu chưa thực sự bám sát ngữ cảnh tiếng Trung.",
+      "suggestion": "Agatha ngơ ngác lắng nghe những tiếng gọi giao tiếp đầy khó hiểu giữa đám thủy thủ và thuyền trưởng thô lỗ, hung hãn ấy, rồi nhìn cảnh tượng hỗn loạn tột độ trước mắt—"
+    }
+  }
+}

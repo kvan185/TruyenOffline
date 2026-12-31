@@ -1,0 +1,33 @@
+{
+  "id": 542,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Từ 'vi phạm' hoặc 'bất hòa' (违和感) trong ngữ cảnh này dịch là 'sự gượng gạo' hoặc 'cảm giác lạc lõng/bất thường' sẽ tự nhiên hơn là 'bất hòa'.",
+      "suggestion": "cứ như thể đó là vẻ \"thân thiện\" mà cha cố gắng giả vờ sau khi mất trí nhớ vì Á Không Gian, cảm giác gượng gạo ấy khiến cô luôn bất an trong lòng."
+    },
+    "9": {
+      "issue": "Tên riêng '塔兰·艾尔' trong từ điển không bị khóa nhưng cần dịch chuẩn theo các chương trước (Taran El). Hiện tại bản dịch đang gõ nhầm dấu thanh.",
+      "suggestion": "ngoài ra, nếu có tinh linh nào khác gặp phải chuyện giống Taran El, hãy báo cho tôi biết ngay lập tức."
+    },
+    "14": {
+      "issue": "Câu văn hơi lủng củng khi diễn tả hành động ôm chổi.",
+      "suggestion": "Alice, lúc này một tay ôm cây chổi lớn cùng mấy cây chổi khác đang hăng say lau boong, lập tức vui mừng chạy đến..."
+    },
+    "21": {
+      "issue": "Đại từ xưng hô nhảy ngôi. Alice là con gái (em), nhưng Duncan lại gọi Alice là 'anh' trong câu thoại 'tại sao anh lại cứ khăng khăng tự mình lau sàn'.",
+      "suggestion": "tại sao em lại cứ khăng khăng tự mình lau sàn"
+    },
+    "23": {
+      "issue": "Đại từ xưng hô nhảy ngôi. Duncan tự lẩm bẩm 'các anh vui là được' với Alice là không đúng.",
+      "suggestion": "Em vui... các em vui là được."
+    },
+    "71": {
+      "issue": "Cụm 'làm hai lần' diễn đạt chưa tự nhiên và chưa sát nghĩa '分两次' (tách làm hai phần/rơi thành hai mảnh do khớp nối lỏng).",
+      "suggestion": "Alice rơi xuống đất làm hai mảnh, ngay sau đó..."
+    }
+  }
+}

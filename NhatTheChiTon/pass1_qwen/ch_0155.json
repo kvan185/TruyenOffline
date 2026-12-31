@@ -1,0 +1,333 @@
+{
+  "id": 155,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 2,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 12,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 18,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 21,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 44,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 48,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六章 病急乱投医",
+      "vi": "Chương 6: Bệnh cấp loạn đầu y"
+    },
+    {
+      "id": 1,
+      "cn": "“罗教？”由于两次和顾小桑打交道的关系，孟奇对罗教这两个字颇为敏感。",
+      "vi": "“La Giáo?” Do từng hai lần giao dịch với Cố Tiểu Tang, Mạnh Kỳ đặc biệt nhạy cảm với hai chữ La Giáo."
+    },
+    {
+      "id": 2,
+      "cn": "与此同时，他暗暗打量华纶，发现他与华天歌确实有几分相像后才肯定了他的身份，要不然莫名其妙遇到一个人就说自己是华纶，凭什么相信啊？",
+      "vi": "Đồng thời, hắn âm thầm quan sát Hoa Luân, phát hiện hắn quả thực có几分 tương đồng với Hoa Thiên Ca, lúc này mới xác nhận thân phận của đối phương, nếu không, vô cớ gặp một người rồi tự xưng là Hoa Luân, lấy gì mà tin?"
+    },
+    {
+      "id": 3,
+      "cn": "华纶也是病急乱投医，需要找个人传递出消息，因此对孟奇完全没有了解的情况下，就拿出了一块暗紫色的铜牌，上面刻着特殊的云纹和“华纶”两个字。",
+      "vi": "Hoa Luân cũng là bệnh cấp loạn đầu y, cần tìm người truyền tin, cho nên trong tình trạng hoàn toàn không hiểu biết gì về Mạnh Kỳ, hắn liền lấy ra một tấm đồng bài màu tím sẫm, trên đó khắc hoa văn mây đặc biệt và hai chữ “Hoa Luân”."
+    },
+    {
+      "id": 4,
+      "cn": "他握在手中时，这块令牌泛起淡淡的紫光，温润柔和。",
+      "vi": "Khi hắn nắm trong tay, tấm lệnh bài này tỏa ra ánh tím nhạt, ôn nhuận dịu dàng."
+    },
+    {
+      "id": 5,
+      "cn": "“云纹紫铜，确实是真一门的令牌。”孟奇轻轻颔首，对华纶的身份再无疑惑。",
+      "vi": "“Tím đồng vân văn, quả thực là lệnh bài của Chân Nhất Môn.” Mạnh Kỳ khẽ gật đầu, không còn nghi ngờ gì về thân phận của Hoa Luân."
+    },
+    {
+      "id": 6,
+      "cn": "稍微大一点的门派或世家都有类似的“身份标志”，或许是令牌，或许是手背上的冰晶，或许是腰间悬挂的小剑，如此种种，不一而足。",
+      "vi": "Các môn phái hoặc thế gia lớn hơn một chút đều có “dấu hiệu thân phận” tương tự, có thể là lệnh bài, có thể là băng tinh trên mu bàn tay, cũng có thể là tiểu kiếm treo ở thắt lưng, vân vân, không thể đếm xuể."
+    },
+    {
+      "id": 7,
+      "cn": "它们制造方法特殊，有外景强者留下的烙印，外人难以仿制，而且炼制时，滴了本人鲜血于内，所以握在手中或全力运转内气时，会产生血脉感应，发出特有光芒，昭示身份。",
+      "vi": "Phương thức chế tạo của chúng đặc biệt, có ấn ký do cường giả Ngoại Cảnh để lại, người ngoài khó mà giả mạo, hơn nữa khi luyện chế đã nhỏ máu tươi của chính chủ vào trong, nên khi nắm trong tay hoặc toàn lực vận chuyển nội khí, sẽ sinh ra cảm ứng huyết mạch, phát ra ánh sáng đặc thù, minh chứng cho thân phận."
+    },
+    {
+      "id": 8,
+      "cn": "少林的“身份标志”是刻着自身法号的念珠，而且必须正式下山游历才能获得，孟奇和真慧此次外出是随行作证，有师父带着，并没有得到。",
+      "vi": "“Dấu hiệu thân phận” của Thiếu Lâm là chuỗi niệm châu khắc pháp hiệu của bản thân, và phải chính thức xuống núi du lịch mới có thể nhận được, Mạnh Kỳ và Chân Tuệ lần này ra ngoài là theo hầu chứng minh, có sư phụ dẫn đường, nên chưa nhận được."
+    },
+    {
+      "id": 9,
+      "cn": "华纶证实了自家身份后问道：“不知公子怎么称呼，出身哪门哪派？”",
+      "vi": "Sau khi Hoa Luân xác nhận thân phận gia tộc, hắn hỏi: “Không biết công tử tôn xưng là gì, xuất thân từ môn phái nào?”"
+    },
+    {
+      "id": 10,
+      "cn": "“在下孟奇，神都人士，客居西凉，江湖无名之辈，有幸得一位独孤前辈指点过剑法，目前正游历天下。”孟奇将白天说的话语整理重复了一遍。",
+      "vi": "“Tại hạ Mạnh Kỳ, người Thần Đô, khách cư Tây Lương, là kẻ vô danh trong giang hồ, may mắn được một vị tiền bối Độc Cô chỉ điểm kiếm pháp, hiện đang du lịch thiên hạ.” Mạnh Kỳ sắp xếp lại những lời đã nói ban ngày và lặp lại một lần nữa."
+    },
+    {
+      "id": 11,
+      "cn": "华纶皱了皱眉头这样的自我介绍完全看不出对方是好是歹，是正派还是邪道，怎么嘱托？",
+      "vi": "Hoa Luân nhíu mày, lời tự giới thiệu như vậy hoàn toàn không thể nhìn ra đối phương là tốt hay xấu, là chính phái hay tà đạo, làm sao mà ủy thác được?"
+    },
+    {
+      "id": 12,
+      "cn": "他勉强坐起，打量孟奇见他长相俊俏却不文弱秀气，反而气宇轩昂随意洒然顾盼之间隐藏豪情，于是咬了咬牙，下定了决心：“还请孟公子代在下去真一门求援。”",
+      "vi": "Hắn miễn cưỡng ngồi dậy, quan sát Mạnh Kỳ, thấy hắn dung mạo tuấn tú nhưng không văn nhược秀 khí, ngược lại khí vũ hiên ngang, tùy ý tao nhã, trong ánh mắt ẩn chứa hào tình, bèn cắn răng, hạ quyết tâm: “Xin Mạnh công tử thay tại hạ đến Chân Nhất Môn cầu viện.”"
+    },
+    {
+      "id": 13,
+      "cn": "“也不急在一时还请华幺子慢慢道来。”孟奇当然得把事情弄清楚才决定帮不帮忙。",
+      "vi": "“Cũng không gấp trong nhất thời, xin Hoa tiểu tử từ từ thuật lại.” Mạnh Kỳ đương nhiên phải làm rõ sự tình rồi mới quyết định có giúp hay không."
+    },
+    {
+      "id": 14,
+      "cn": "华纶清楚孟奇的顾虑，神色诚恳地道：“在下前日听闻陇南张氏旁支有人来为黄允助威，怕他们恃强凌弱，于是向家父交代了一声连夜赶路，欲回宗门求长老或大师兄出面坐镇，结果在附近山岭一处隐蔽地方，发现黄允及一位张氏子弟与人私会，似乎在交谈抢夺奇石之事。”",
+      "vi": "Hoa Luân hiểu rõ nỗi lo của Mạnh Kỳ, thần sắc thành khẩn nói: “Hai ngày trước tại hạ nghe tin có người từ nhánh phụ Trương thị ở Long Nam đến ủng hộ Hoàng Dận, sợ họ cậy mạnh hiếp yếu, bèn báo cho gia phụ một tiếng rồi đêm đó lên đường, định về tông môn cầu trưởng lão hoặc đại sư huynh ra mặt trấn giữ, kết quả ở một nơi ẩn náu trên núi gần đó, phát hiện Hoàng Dận và một đệ tử Trương thị đang bí mật gặp gỡ, dường như đang bàn bạc chuyện tranh đoạt kỳ thạch.”"
+    },
+    {
+      "id": 15,
+      "cn": "“在下非常震惊，于是细细旁听，发觉那人居然是罗教置空使。天外奇石似乎另有秘密，他们欲与陇南张氏旁支、秦山剑派一起将奇石霸占，商定了明里比试，实际创造机会由罗教抢夺的计策，这样一来，陇南张氏旁支和秦山剑派就能摆脱嫌疑，而追踪之时，他们会刻意放走罗教之人。”",
+      "vi": "“Tại hạ vô cùng kinh hãi, bèn cẩn thận lén nghe, phát hiện người đó chính là Trí Không Sứ của La Giáo. Kỳ thạch ngoài trời dường như còn có bí mật khác, họ muốn cùng nhánh phụ Trương thị Long Nam và Tần Sơn Kiếm Phái chiếm đoạt kỳ thạch, đã bàn bạc kế sách bề ngoài là so tài, thực tế là tạo cơ hội để La Giáo cướp đoạt, như vậy nhánh phụ Trương thị Long Nam và Tần Sơn Kiếm Phái sẽ thoát khỏi nghi ngờ, còn khi truy kích, họ sẽ cố tình để người của La Giáo chạy thoát.”"
+    },
+    {
+      "id": 16,
+      "cn": "罗教乃邪魔九道之一，始终被少林等正派打压，故而一直是秘密传教，具体的组织层次并不为外人知晓，哪怕少林也仅仅知道罗教最上层是法王和圣女，第二层是十二神使，最下面一层的头目是“置空使”，中间还有什么设置就不清楚了。",
+      "vi": "La Giáo là một trong Cửu Đạo Tà Ma, luôn bị các chính phái như Thiếu Lâm áp chế, cho nên luôn truyền giáo bí mật, cụ thể tổ chức tầng lớp không được người ngoài biết rõ, ngay cả Thiếu Lâm cũng chỉ biết tầng trên cùng của La Giáo là Pháp Vương và Thánh Nữ, tầng thứ hai là Thập Nhị Thần Sứ, đầu mục tầng dưới cùng là “Trí Không Sứ”, còn giữa có thiết lập gì thì không rõ."
+    },
+    {
+      "id": 17,
+      "cn": "“之后你被发现了？”孟奇看着华纶背后滴落的黑血。",
+      "vi": "“Sau đó ngươi bị phát hiện?” Mạnh Kỳ nhìn vệt máu đen nhỏ giọt từ sau lưng Hoa Luân."
+    },
+    {
+      "id": 18,
+      "cn": "华纶点了点头：“本门有敛息秘法，故而在下开始并未被发现，直到黄允、张氏子弟与罗教置空使离开后，在下打算继续赶往宗门时，才被去而复返的罗教置空使发现，仗着剑法不错，身怀绝技，挨了一记‘黑神掌”勉强逃脱。”",
+      "vi": "Hoa Luân gật đầu: “Bản môn có bí pháp敛 tức, nên ban đầu tại hạ không bị phát hiện, cho đến khi Hoàng Dận, đệ tử Trương thị và Trí Không Sứ La Giáo rời đi, tại hạ định tiếp tục赶往 tông môn, thì bị Trí Không Sứ La Giáo quay lại phát hiện, nhờ kiếm pháp không tệ, thân mang tuyệt kỹ, chịu một chưởng “Hắc Thần Chưởng” rồi miễn cưỡng thoát thân.”"
+    },
+    {
+      "id": 19,
+      "cn": "他将背部侧了过来，只见左侧中间有明显的黑色掌印。",
+      "vi": "Hắn quay lưng lại, chỉ thấy bên trái giữa có một vết chưởng đen rõ ràng."
+    },
+    {
+      "id": 20,
+      "cn": "那一块地方，锦袍尽数腐烂，露出泛著黑色的肿胀皮肤，稍微一碰，就有肌肤溃烂，滴出黑色脓血。",
+      "vi": "Vùng da thịt ấy, lớp áo gấm đã mục rữa hoàn toàn, lộ ra da dẻ sưng phồng đen kịt, chỉ cần chạm nhẹ là thịt nát da tan, rỉ ra mủ máu đen ngòm."
+    },
+    {
+      "id": 21,
+      "cn": "“果然是罗教。”孟奇微微点头，“黑神掌”算是罗教置空使这一层次的标志性武功，特征明显，诡秘歹毒，中招之后，肌肤溃烂，若不及时排除掌劲和内蕴之毒，会渐渐发展至五脏六腑，哀号而死，“华公子，你的伤势须得赶紧治疗。”",
+      "vi": "“Quả nhiên là La Giáo.” Mạnh Kỳ khẽ gật đầu, “Hắc Thần Chưởng” vốn là võ công đặc trưng của tầng bậc Trí Không Sử trong La Giáo, đặc điểm rõ ràng, quỷ mị và độc辣, sau khi trúng chiêu, da thịt sẽ hoại tử, nếu không kịp thời trừ đi chưởng kình và nội độc ẩn chứa bên trong, bệnh tình sẽ lan dần đến ngũ tạng lục phủ, khiến người ta kêu la thống khổ mà chết, “Hoa công tử, thương thế của ngươi cần phải chữa trị gấp.”"
+    },
+    {
+      "id": 22,
+      "cn": "这已经拖了整整两天，再有一日，就算到了真一门，也只能勉强保住性命了，武功肯定会有无法弥补的损失。",
+      "vi": "Chấn thương này đã kéo dài trọn vẹn hai ngày, nếu thêm một ngày nữa, dù có đến được Chân Nhất Môn thì cũng chỉ giữ được mạng sống trong tình trạng thoi thóp, võ công chắc chắn sẽ chịu tổn thất không thể bù đắp."
+    },
+    {
+      "id": 23,
+      "cn": "华纶知道自己的状况，否则刚才他就不会病急乱投医了：“还请孟公子相助。”",
+      "vi": "Hoa Luân biết rõ tình trạng của mình, nếu không thì vừa rồi hắn đã không đến mức bệnh cấp loạn đầu y: “Xin Mạnh công tử ra tay tương trợ.”"
+    },
+    {
+      "id": 24,
+      "cn": "孟奇右手握剑，左手按在他的背心，内力运转，灌输进去，助他排除掌劲和黑毒。",
+      "vi": "Mạnh Kỳ tay phải cầm kiếm, tay trái đặt lên lưng Hoa Luân, nội lực vận chuyển, truyền vào cơ thể đối phương, giúp hắn đào thải chưởng kình và hắc độc."
+    },
+    {
+      "id": 25,
+      "cn": "华纶只觉一股至正至阳的真气流入体内，顿时精神一震，借着它收拢自身内力，缓缓逼出黑神掌余劲和毒素。",
+      "vi": "Hoa Luân chỉ thấy một luồng chân khí chí chính chí dương chảy vào trong người, lập tức tinh thần chấn động, nương theo luồng khí ấy thu nhiếp nội lực của bản thân, từ từ ép ra dư kình của Hắc Thần Chưởng cùng độc tố."
+    },
+    {
+      "id": 26,
+      "cn": "“从真气看，这位孟公子当是正道人士。”他暗自点头。",
+      "vi": "“Nhìn từ tính chất chân khí, vị Mạnh công tử này hẳn là người của chính đạo.” Hắn thầm gật đầu."
+    },
+    {
+      "id": 27,
+      "cn": "正常情况，若非早就被同样的真气在体内游走过，或者这门神功的真气实在特殊，否则开窍期很难靠真气性质来判断属于哪门武功，比如孟奇的金钟罩，就只呈现至正至阳的特性，在外景前，并不会带上佛门庄严清净的意境，与很多内劲相差仿佛，只有运转起来，在身体上表现出金钟罩的种种特点，才会被人辨别。",
+      "vi": "Trong trường hợp bình thường, nếu không phải luồng chân khí tương tự đã từng lưu chuyển trong cơ thể từ trước, hoặc chân khí của môn thần công này thực sự đặc biệt, thì ở cảnh giới Khai Khiếu rất khó dựa vào tính chất chân khí để phán đoán thuộc môn võ công nào. Ví dụ như Kim Chung Tráo của Mạnh Kỳ, chỉ thể hiện đặc tính chí chính chí dương, trước khi đạt đến Ngoại Cảnh, sẽ không mang theo ý cảnh trang nghiêm thanh tịnh của Phật môn, mà khá giống với nhiều loại nội kình khác, chỉ khi vận chuyển lên, trên thân thể biểu hiện ra các đặc điểm của Kim Chung Tráo, thì mới bị người khác nhận ra."
+    },
+    {
+      "id": 28,
+      "cn": "一股股黑色脓血涌出，华纶背部的掌印渐渐消肿，皮肤露出苍白却正常的色泽。",
+      "vi": "Từng dòng mủ máu đen trào ra, vết chưởng trên lưng Hoa Luân dần xẹp xuống, da thịt lộ ra sắc trắng bệch nhưng đã trở lại bình thường."
+    },
+    {
+      "id": 29,
+      "cn": "噗，华纶吐出一口黑血，整个人一下精神了起来，拱手道：“多谢孟公子相助。”",
+      "vi": "Phụt, Hoa Luân phun ra một ngụm hắc huyết, cả người lập tức tỉnh táo hẳn, chắp tay nói: “Đa tạ Mạnh công tử đã ra tay tương trợ.”"
+    },
+    {
+      "id": 30,
+      "cn": "孟奇收回左手，微笑道：“罗教可否派人追杀你？”",
+      "vi": "Mạnh Kỳ thu tay trái lại, mỉm cười hỏi: “La Giáo có thể phái người truy sát ngươi không?”"
+    },
+    {
+      "id": 31,
+      "cn": "“有！不知什么时候，他们已经在三山四水发展了诸多教徒，不乏开窍好手，将我困在了此山，若非我幼年时发现这佛像有暗门，早就被抓住了。目前他们可能正封锁著下山的各条要道，寻觅我的踪迹。”华纶郑重提醒道，“孟公子你去真一门报信时，一定得沉着，不要紧张，否则他们会有杀错没放过。”",
+      "vi": "“Có! Không biết từ khi nào, bọn họ đã phát triển được nhiều giáo đồ ở Tam Sơn Tứ Thủy, trong đó không thiếu cao thủ Khai Khiếu, đã vây khốn ta trên ngọn núi này, nếu không vì thuở nhỏ ta phát hiện pho tượng Phật này có cửa bí mật, thì sớm đã bị bắt rồi. Hiện tại bọn họ có lẽ đang phong tỏa các tuyến đường xuống núi, tìm kiếm tung tích của ta.” Hoa Luân nghiêm túc nhắc nhở, “Khi Mạnh công tử đến Chân Nhất Môn báo tin, nhất định phải giữ bình tĩnh, đừng căng thẳng, nếu không bọn họ sẽ có giết nhầm chứ không tha.”"
+    },
+    {
+      "id": 32,
+      "cn": "“对了，若是在下宗门顾忌罗教，烦请孟公子你跟着他们去一趟真武派，我与真武张氏子弟有些交情，可以请他们出面游说，令牌便是信物。”",
+      "vi": "“À phải, nếu tông môn của hạ xuống e ngại La Giáo, phiền Mạnh công tử hãy cùng họ đến một chuyến Chân Võ Phái, ta có chút giao tình với tử đệ họ Trương của Chân Võ, có thể nhờ họ ra mặt vận động, lệnh bài chính là tín vật.”"
+    },
+    {
+      "id": 33,
+      "cn": "真巧……孟奇笑呵呵看着他：“为什么要去真一门？去真一门有用吗？”",
+      "vi": "Thật trùng hợp... Mạnh Kỳ cười hì hì nhìn hắn: “Vì sao phải đến Chân Nhất Môn? Đến Chân Nhất Môn có tác dụng gì sao?”"
+    },
+    {
+      "id": 34,
+      "cn": "“啊？”华纶很是不解。",
+      "vi": "“Hả?” Hoa Luân rất không hiểu."
+    },
+    {
+      "id": 35,
+      "cn": "“今日奇石已经丢失，若我是黄允他们，在你失踪两日的情况下，肯定会把此事栽赃给你，说你们父子舍不得天外奇石，于是你假装失踪，实际里应外合，抢走奇石，如此便能独吞。到时候，寿宴当天既不在真一门，又不在大厅内的你百口莫辩，毕竟奇石是在华门主看守下丢失的。”孟奇保持着淡然的笑意。",
+      "vi": "“Hôm nay kỳ thạch đã thất lạc, nếu ta là Hoàng Vãn bọn họ, trong tình huống ngươi mất tích hai ngày, chắc chắn sẽ gán tội này cho ngươi, nói rằng cha con các ngươi không nỡ rời kỳ thạch ngoài trời, nên ngươi giả vờ mất tích, thực chất là nội ứng ngoại hợp, cướp đi kỳ thạch, như vậy có thể độc chiếm. Đến lúc đó, vào ngày thọ yến, ngươi vừa không có mặt ở Chân Nhất Môn, lại cũng không có mặt trong đại sảnh, trăm miệng không thể biện bạch, bởi vì kỳ thạch là thất lạc dưới sự canh giữ của Hoa môn chủ.” Mạnh Kỳ giữ nguyên nụ cười đạm nhiên."
+    },
+    {
+      "id": 36,
+      "cn": "华纶仔细一想，脸色发白，嗫嚅著嘴唇道：“孟公子，你可以为我作证，我身上还有黑神掌的残留痕迹！”",
+      "vi": "Hoa Luân suy nghĩ kỹ, sắc mặt tái nhợt, môi mấp máy nói: “Mạnh công tử, ngươi có thể làm chứng cho ta, trên người ta còn có dấu vết dư lưu của Hắc Thần Chưởng!”"
+    },
+    {
+      "id": 37,
+      "cn": "“若是你们勾结罗教抢石，那黑神掌完全可以事后补上，苦肉之计耳。”孟奇笑眯眯道，“而我，也只是事后才遇到你，拿什么给你作证？”",
+      "vi": "“Nếu các ngươi cấu kết với La Giáo cướp đá, thì Hắc Thần Chưởng hoàn toàn có thể bổ sung sau đó, chỉ là kế khổ nhục thôi.” Mạnh Kỳ cười tươi rói, “Còn ta, cũng chỉ gặp ngươi sau sự việc, lấy gì mà làm chứng cho ngươi?”"
+    },
+    {
+      "id": 38,
+      "cn": "华纶脸色愈发苍白，仿佛看到了自己日后的名声，他抱着一丝希翼地望着孟奇：“孟公子，何以教我？”",
+      "vi": "Sắc mặt Hoa Luân càng thêm trắng bệch, dường như đã nhìn thấy danh tiếng của mình trong tương lai, hắn ôm chút hy vọng nhìn Mạnh Kỳ: “Mạnh công tử, xin chỉ điểm cho ta?”"
+    },
+    {
+      "id": 39,
+      "cn": "孟公子一派悠闲自在的态度，似乎成竹于胸！",
+      "vi": "Mạnh công tử giữ thái độ nhàn nhã tự tại, dường như đã có chủ ý trong lòng!"
+    },
+    {
+      "id": 40,
+      "cn": "“你认识真武张氏的张远山吗？”轰奇不答反问。",
+      "vi": "“Ngươi có biết Trương Viễn Sơn của họ Trương phái Chân Võ không?” Hống Kỳ không đáp, ngược lại hỏi."
+    },
+    {
+      "id": 41,
+      "cn": "华纶愣了一下，苦笑道：“张师兄是真武派这一代嫡传中的嫡传，我何德何能与他相识？不过我与张师兄两位堂弟有些交情。”",
+      "vi": "Hoa Luân sững người, cười khổ: “Trương sư huynh là đệ tử đích truyền trong số những người đích truyền nhất của thế hệ này phái Chân Võ, ta có đức hạnh gì mà được quen biết với hắn? Chỉ là ta có chút giao tình với hai vị đường đệ của Trương sư huynh.”"
+    },
+    {
+      "id": 42,
+      "cn": "“这样啊。”",
+      "vi": "“Vậy à.”"
+    },
+    {
+      "id": 43,
+      "cn": "”孟奇轻轻颔首，微笑道，“要想解决此事其实很简单，关键在于抢回奇石，奇石在手，坦然比试，谁能栽赃陷害你？”",
+      "vi": "Mạnh Kỳ khẽ gật đầu, mỉm cười nói: “Muốn giải quyết chuyện này thực ra rất đơn giản, mấu chốt nằm ở việc đoạt lại kỳ thạch. Kỳ thạch trong tay, bình tĩnh so tài, ai có thể vu khống hãm hại ngươi?”"
+    },
+    {
+      "id": 44,
+      "cn": "“抢回奇石？”华纶眼睛一亮，旋即黯淡，“此处距离在下宗门还有一日的路程，哪怕搬了救兵，罗教之人也早已带着奇石远遁了。”",
+      "vi": "“Đoạt lại kỳ thạch?” Hoa Luân mắt sáng lên, nhưng lập tức tối sầm lại: “Nơi này cách tông môn của tại hạ còn một ngày đường, dù có mời cứu binh, người của La Giáo cũng sớm mang kỳ thạch xa遁 rồi.”"
+    },
+    {
+      "id": 45,
+      "cn": "“我啊，我可以当帮手。”孟奇笑容灿烂地道。",
+      "vi": "“Ta đây, ta có thể làm trợ thủ.” Mạnh Kỳ cười rạng rỡ nói."
+    },
+    {
+      "id": 46,
+      "cn": "华纶不是太看好地道：“孟公子，你可要想清楚，此事异常危险。”",
+      "vi": "Hoa Luân không mấy lạc quan, nói: “Mạnh công tử, ngươi cần phải suy nghĩ kỹ, chuyện này cực kỳ nguy hiểm.”"
+    },
+    {
+      "id": 47,
+      "cn": "从孟奇的真气强度，华纶判断他的实力在四窍到六窍之间。",
+      "vi": "Từ cường độ chân khí của Mạnh Kỳ, Hoa Luân phán đoán thực lực của hắn nằm giữa tứ khiếu đến lục khiếu."
+    },
+    {
+      "id": 48,
+      "cn": "“我先带你下山，返回增贤门，找到华门主，然后全派出动，抢回奇石。”孟奇一派潇洒地说道，对方有九窍高手宁几道，自然得让华天歌一起，“华公子，你偷听那么久，应该猜得到罗教之人会在何处暂避搜捕，准备远遁吧？”",
+      "vi": "“Ta sẽ đưa ngươi xuống núi trước, quay về Tăng Hiền Môn, tìm Hoa môn chủ, sau đó toàn phái xuất động, đoạt lại kỳ thạch.” Mạnh Kỳ nói một cách hào sảng, đối phương có cao thủ cửu khiếu Ninh Kỉ Đạo, tự nhiên phải để Hoa Thiên Ca cùng đi, “Hoa công tử, ngươi lén nghe lâu như vậy, hẳn đoán được người của La Giáo sẽ ở đâu để tạm tránh truy bắt, chuẩn bị xa遁 chứ?”"
+    },
+    {
+      "id": 49,
+      "cn": "华纶想了想，重重点头：“应该是那里。孟公子，你为何如此尽心地帮我？若是我能办到的，一定答应你！”",
+      "vi": "Hoa Luân suy nghĩ một lúc, gật đầu mạnh mẽ: “Nên là nơi đó. Mạnh công tử, vì sao ngươi lại tận tâm giúp ta như vậy? Nếu là điều ta có thể làm, nhất định sẽ đáp ứng ngươi!”"
+    },
+    {
+      "id": 50,
+      "cn": "“我与罗教有些嫌隙，而我这个人一向睚眦必报。”孟奇背负双手，笑得露出两排白牙，“呵呵，开玩笑的，其实我一向侠肝义胆，义薄云天。”",
+      "vi": "“Ta có chút hiềm khích với La Giáo, mà ta là người luôn trả thù không tha.” Mạnh Kỳ chắp tay sau lưng, cười lộ hai hàm răng trắng, “Hê hê, đùa thôi, thực ra ta luôn nghĩa khí, nghĩa nặng tình sâu.”"
+    },
+    {
+      "id": 51,
+      "cn": "能让华纶逃脱，孟奇判断罗教并未有太强的高手在这里。",
+      "vi": "Có thể để Hoa Luân thoát được, Mạnh Kỳ phán đoán La Giáo không có cao thủ quá mạnh ở đây."
+    },
+    {
+      "id": 52,
+      "cn": "其实我更相信前面那个理由……华纶默默想着，沉吟了一下道：“孟公子，若能抢回奇石，我会说服家父，让你感悟奇石三日。”",
+      "vi": "Thực ra ta tin vào lý do trước hơn… Hoa Luân thầm nghĩ, trầm ngâm một lúc rồi nói: “Mạnh công tử, nếu có thể đoạt lại kỳ thạch, ta sẽ thuyết phục gia phụ, để ngươi cảm ngộ kỳ thạch ba ngày.”"
+    },
+    {
+      "id": 53,
+      "cn": "“好啊。”孟奇也不客气，免得华纶疑神疑鬼，“事不宜迟，我这就背华公子你下山回增贤门。”",
+      "vi": "“Tốt.” Mạnh Kỳ cũng không khách sáo, để tránh Hoa Luân nghi ngờ, “Việc không nên trì hoãn, ta sẽ cõng Hoa công tử xuống núi về Tăng Hiền Môn ngay.”"
+    },
+    {
+      "id": 54,
+      "cn": "华纶虽然排除了掌劲，但毕竟拖了两日，起码还得一两个时辰才能恢复行动之力，而即使孟奇不带华纶，单独行动，半夜突然返身下山，同样会遭到拦截，并且还会暴露华纶藏身的位置，既然这样，还不如带上。",
+      "vi": "Hoa Luân tuy đã loại bỏ chưởng kình, nhưng rốt cuộc đã trì hoãn hai ngày, ít nhất còn một hai canh giờ mới có thể khôi phục khả năng hành động, mà ngay cả khi Mạnh Kỳ không cõng Hoa Luân, hành động đơn độc, nửa đêm đột ngột quay đầu xuống núi, cũng sẽ bị chặn lại, và còn lộ vị trí ẩn náu của Hoa Luân, nếu đã như vậy, thà mang theo còn hơn."
+    },
+    {
+      "id": 55,
+      "cn": "华纶拱手道谢，末了又担忧又谨慎地提醒道：“孟公子，罗教搜罗的教徒肯定封锁了下山之道，里面不乏实力强横之辈，你若遇上，不要硬拼，不要纠缠，万事小心。”",
+      "vi": "Hoa Luân chắp tay cảm tạ, cuối cùng vừa lo lắng vừa thận trọng nhắc nhở: “Mạnh công tử, giáo đồ mà La Giáo huy động chắc chắn đã phong tỏa đường xuống núi, trong đó không thiếu kẻ thực lực cường hãn, nếu ngươi gặp phải, đừng cứng rắn, đừng dây dưa, vạn sự cẩn thận.”"
+    },
+    {
+      "id": 56,
+      "cn": "孟奇笑而不语，将冰阙剑横在胸前，弹了一下，鸣如龙吟，朗声道：",
+      "vi": "Mạnh Kỳ cười mà không nói, đặt Băng Khuyết kiếm ngang trước ngực, gảy một cái, tiếng kêu như rồng ngâm, lớn tiếng nói:"
+    },
+    {
+      "id": 57,
+      "cn": "“且待他们试剑。”",
+      "vi": "“Hãy để họ thử kiếm.”"
+    },
+    {
+      "id": 58,
+      "cn": "此情此景，他脑海里突地想起“十步杀一人，千里不留行”的诗句。",
+      "vi": "Trong tình cảnh này, trong đầu hắn chợt nhớ đến câu thơ “Thập bộ sát nhất nhân, thiên lý bất lưu hành”."
+    }
+  ]
+}

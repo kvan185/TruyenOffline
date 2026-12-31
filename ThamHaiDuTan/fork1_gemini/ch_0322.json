@@ -1,0 +1,33 @@
+{
+  "id": 322,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Dịch nhầm 'Thâm Hải U Thúy' trong khi các chương trước và từ điển khóa là '幽邃领域' hoặc 'Vùng Vực Thẳm', cần thống nhất.",
+      "suggestion": "thế giới thực tại chân chính (tức là Vùng Vực Thẳm)"
+    },
+    "21": {
+      "issue": "Dịch '湮灭异端的注意' thành 'chú ý của những dị giáo hủy diệt' làm sai nghĩa gốc. '湮灭异端的' ở đây bổ nghĩa cho '注意' (sự chú ý của phe/lực lượng tiêu diệt dị giáo, hoặc phong trào tiễu trừ dị giáo), chứ không phải dị giáo bị hủy diệt.",
+      "suggestion": "sự chú ý của lực lượng tiêu diệt dị giáo"
+    },
+    "31": {
+      "issue": "Cụm 'đinh giẫm' thêm vào từ gốc không có, bản gốc chỉ là 'tập trung giẫm lên lớp tuyết' (靴子踏在积雪上).",
+      "suggestion": "tiếng giày giẫm lên lớp tuyết dày vang lên dồn dập"
+    },
+    "34": {
+      "issue": "Đổi xưng hô 'anh ta' thành 'lão quản ngục' hoặc 'lão' vì đây là nhân vật '老看守' (lão quản ngục / lão người canh giữ), dùng 'anh ta' không hợp tuổi.",
+      "suggestion": "Lão dùng đuôi mắt liếc nhanh một cái vào khối gỗ đen kịt, rồi lập tức thu lại ngay sau đó."
+    },
+    "35": {
+      "issue": "Dùng 'anh ta' cho '老看守' (lão quản ngục).",
+      "suggestion": "đến mức một lão binh dày dạn trận mạc như lão lúc này cũng tỏ ra cực kỳ cẩn trọng."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '错愕' vào bản dịch tiếng Việt.",
+      "suggestion": "Agatha ngẩng đầu, với vẻ mặt ngỡ ngàng nhìn sang vị người canh giữ già."
+    }
+  }
+}

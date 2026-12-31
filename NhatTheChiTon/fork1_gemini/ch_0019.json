@@ -1,0 +1,41 @@
+{
+  "id": 19,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'thanh tú' cho lão tăng là không phù hợp ngữ cảnh dung mạo của nam giới lớn tuổi.",
+      "suggestion": "Dung mạo thanh gầy"
+    },
+    "9": {
+      "issue": "Lỗi chính tả Hán Việt: 'Hạ Long' phải là 'Hàng Long'.",
+      "suggestion": "Hàng Long La Hán Kim Thân"
+    },
+    "16": {
+      "issue": "Lỗi chính tả Hán Việt: 'Hạ Long' phải là 'Hàng Long'.",
+      "suggestion": "Hàng Long"
+    },
+    "26": {
+      "issue": "Dùng từ 'phương trượng' viết thường, chưa chuẩn xưng hô tôn giáo.",
+      "suggestion": "Đổi 'phương trượng' thành 'Phương trượng' cho trang trọng."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'Thiếu Lâm các hạ' nghe ngang phè và lậm cấu trúc.",
+      "suggestion": "Sửa thành 'Thiếu Lâm các người' hoặc 'Thiếu Lâm các ngươi'."
+    },
+    "36": {
+      "issue": "Dùng từ 'phương trượng' viết thường.",
+      "suggestion": "Đổi 'phương trượng' thành 'Phương trượng'."
+    },
+    "40": {
+      "issue": "Dùng từ 'đố kỵ' cho thần công, tiên binh là không hợp nghĩa, bản gốc '眼热' ở đây mang nghĩa thèm thuồng, hâm mộ, ao ước.",
+      "suggestion": "tuy hắn cũng khá thèm thuồng"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '干练' trong câu dịch.",
+      "suggestion": "về mặt trầm ổn và tháo vát"
+    }
+  }
+}

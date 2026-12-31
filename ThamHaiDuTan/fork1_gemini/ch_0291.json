@@ -1,0 +1,41 @@
+{
+  "id": 291,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "6": {
+      "issue": "Dùng từ 'bàn giải phẫu' chưa chuẩn xác với ngữ cảnh nghĩa trang/nhà quàn. Nguyên tác là 停尸台 (bàn để thi thể/bàn đặt xác).",
+      "suggestion": "bàn đặt thi thể"
+    },
+    "8": {
+      "issue": "Từ '随口说道' nghĩa là tiện miệng nói, nói bâng quơ, dịch là 'nói qua loa' nghe hơi tiêu cực/thô.",
+      "suggestion": "vừa tiện miệng nói"
+    },
+    "9": {
+      "issue": "Lại dùng 'bàn giải phẫu' cho 停尸台 trong ngữ cảnh nghĩa trang.",
+      "suggestion": "bàn đặt thi thể"
+    },
+    "12": {
+      "issue": "Thiếu mạo từ hoặc từ lót khiến câu hơi cụt: 'cũng có một thú vị riêng'.",
+      "suggestion": "cũng mang một nét thú vị riêng"
+    },
+    "21": {
+      "issue": "Cụm 'trước bàn giải phẫu' không sát nghĩa với '在停尸台前布置祭坛的举动' (hành động sắp đặt bàn thờ trước bàn để thi thể/bàn quàn). Vừa là bàn thờ vừa là nhà quàn, không phải bàn giải phẫu y học.",
+      "suggestion": "Người phụ nữ mặc đồ đen dừng tay việc sắp đặt bàn thờ trước bàn quàn."
+    },
+    "34": {
+      "issue": "Dùng từ 'anh ta' không nhất quán với dòng 24 ('ông ta') khi dịch cùng một nhân vật nam.",
+      "suggestion": "Người đàn ông im lặng lập tức bước lên, trong tiếng kẽo kẹt của tiếng cạy, chiếc quan tài vốn đã không mấy kiên cố nhanh chóng được mở toang, sau đó ông ta dùng gậy đẩy về phía trước, đẩy hẳn nắp quan tài đen kịt sang một bên."
+    },
+    "41": {
+      "issue": "Đại từ xung hô chưa nhất quán, CN dùng '你' (ngươi/mày) nhưng VI dịch 'Ngài' làm đổi sắc thái quyền uy của kẻ đối diện thành tôn kính.",
+      "suggestion": "“Ngươi nói gì?”"
+    },
+    "56": {
+      "issue": "Dịch nhầm '流星狗' (Lưu Tinh Cẩu) thành 'Chó Lôi Đình', làm sai lệch tên hoặc biệt hiệu đặc thù.",
+      "suggestion": "“Nhưng bây giờ xem ra, hiệu quả còn kém hơn cả Lưu Tinh Cẩu—ít nhất con đó có thể khiến ta giật mình.”"
+    }
+  }
+}

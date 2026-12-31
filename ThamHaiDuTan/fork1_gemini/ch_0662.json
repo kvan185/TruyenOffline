@@ -1,0 +1,21 @@
+{
+  "id": 662,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "5": {
+      "issue": "Dịch nhầm 'shallow' (浅) thành 'sâu'.",
+      "suggestion": "... Tôi thực sự từng tiến vào đám sương mù đó, nhưng chỉ hoạt động ở tầng rất 'nông'..."
+    },
+    "34": {
+      "issue": "đại từ nhảy ngôi (Lucrèce vs Lucrecia) và xưng hô (cha vs ngài)",
+      "suggestion": "Đổi Lucrèce thành Lucrecia cho đồng bộ, và kiểm tra lại xưng hô cha-con vì ở câu [25] dịch là 'ngài'."
+    },
+    "40": {
+      "issue": "Từ 'Lucrèce' chưa đồng nhất với nguyên tác '露克蕾西娅' (Luccretia/Lucretia) trong bản dịch chung.",
+      "suggestion": "Lucretia"
+    }
+  }
+}

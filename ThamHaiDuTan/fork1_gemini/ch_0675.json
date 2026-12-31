@@ -1,0 +1,49 @@
+{
+  "id": 675,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "7": {
+      "issue": "Đại từ nhảy ngôi giữa anh và tôi",
+      "suggestion": "Tôi nhảy ra được, nhưng sau đó cậu có thể bị thuyền trưởng đánh — Tôi thực sự nhảy ra nhé?"
+    },
+    "21": {
+      "issue": "Tên riêng Lucrèce bị đổi âm so với bản gốc 露克蕾西娅 (Lucretia/Lucricia)",
+      "suggestion": "Đổi Lucrèce thành Lucricia hoặc Lục Lệ Tây Á tùy theo từ điển, ở đây dùng Lucricia cho khớp các chương trước."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc chưa dịch: ‘đừng大惊小怪’",
+      "suggestion": "Đổi thành ‘đừng làm quá lên’ hoặc ‘đừng ngạc nhiên’."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả và gõ sai từ ‘Phương Tr舟’",
+      "suggestion": "Sửa ‘Phương Tr舟’ thành ‘Phương Tr舟’ hoặc ‘tàu phương舟’."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Lỗi cấu trúc tiếng Việt ‘nhìn về phía ánh mắt đến từ’",
+      "suggestion": "Sửa thành ‘nhìn theo hướng phát ra ánh mắt ấy’."
+    },
+    "31": {
+      "issue": "Dùng từ mâu thuẫn ‘nhỏ bé như một người khổng lồ’ cho từ 小巨人 (Tiểu cự nhân)",
+      "suggestion": "Sửa thành ‘Vị giáo hoàng người Senjin cao lớn như một người khổng lồ…’."
+    },
+    "41": {
+      "issue": "Dịch 魔偶仆从 thành 'người hầu ma thú' là sai nghĩa (魔偶 là ma ngẫu/con rối ma thuật, không phải ma thú/quái vật).",
+      "suggestion": "Đổi 'những người hầu ma thú' thành 'những người hầu ma ngẫu' hoặc 'những con rối hầu cận'."
+    },
+    "51": {
+      "issue": "Lỗi dịch tên hiệu: 风暴圣徒 dịch thành 'Thánh Tử Storm' (vừa pha tiếng Anh vừa sai giới tính vì Vanna là nữ, 圣徒 là Thánh đồ/Thánh đồ Bão Tố).",
+      "suggestion": "Đổi thành 'Vị Thánh đồ Bão Tố, Thẩm phán Thâm Hải này...'."
+    }
+  }
+}

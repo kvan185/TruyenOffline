@@ -1,0 +1,109 @@
+{
+  "id": 30,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 18,
+  "flagged_count": 25,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '狰狞' chưa được dịch ở cuối câu.",
+      "suggestion": "Thay '狰狞' bằng 'dữ tợn'."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ '家' trong cụm 'Phật家有 duyên'.",
+      "suggestion": "Sửa thành 'Phật gia có duyên'."
+    },
+    "23": {
+      "issue": "Dịch chưa thoát ý và thuần Việt thành ngữ 'trên đầu có bà nội, dưới chân có con nhỏ'.",
+      "suggestion": "Sửa thành 'trên có bà nội tám mươi, dưới có con thơ ba tuổi'."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Dịch '身法 hoành luyện' sai nghĩa gốc '横练功夫' (công phu hoành luyện/ngoại công ngạnh công).",
+      "suggestion": "Sửa thành 'công phu hoành luyện'."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Thiếu niên nhà giàu chưa phù hợp ngữ cảnh cổ đại/võ hiệp",
+      "suggestion": "Thiếu gia"
+    },
+    "65": {
+      "issue": "Thiếu niên nhà giàu chưa phù hợp ngữ cảnh cổ đại/võ hiệp",
+      "suggestion": "Thiếu gia"
+    },
+    "67": {
+      "issue": "Dịch cụm từ '童叟无欺银货两讫' quá thô và dài dòng, chưa mượt",
+      "suggestion": "không lừa gạt già trẻ, tiền hàng sòng phẳng"
+    },
+    "69": {
+      "issue": "Lỗi 'đẹp trai' (lẫn lộn từ ngữ hiện đại)",
+      "suggestion": "xinh xắn"
+    },
+    "73": {
+      "issue": "Còn sót chữ Hán; Dịch '化身修罗' thành La Hán là sai nghĩa (Tu La là ác thần/sát thần, đối lập với Phật/La Hán)",
+      "suggestion": "hóa thân Atula"
+    },
+    "76": {
+      "issue": "Lỗi đánh máy tên riêng 'Lộc Đạo Luân Hồi Chi Chủ'; Thiếu chữ ' thành' trong thành ngữ 'Lập địa thành Phật'",
+      "suggestion": "lập địa thành Phật"
+    },
+    "79": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "82": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

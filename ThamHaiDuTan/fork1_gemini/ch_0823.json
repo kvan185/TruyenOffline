@@ -1,0 +1,17 @@
+{
+  "id": 823,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Lỗi lặp từ \"sao sao\" trong câu thoại.",
+      "suggestion": "“Cậu không muốn đến thế giới mới xem sao? Nếu cậu đồng ý, có lẽ vẫn còn cách…”"
+    }
+  }
+}

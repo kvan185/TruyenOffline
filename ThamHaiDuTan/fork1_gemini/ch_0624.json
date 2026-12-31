@@ -1,0 +1,53 @@
+{
+  "id": 624,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'những 'tóc' đen kịt' dùng từ chưa tự nhiên, đọc nghe thô.",
+      "suggestion": "những 'sợi tóc' đen kịt"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung",
+      "suggestion": "Thay '七八岁' thành 'bảy, tám tuổi'."
+    },
+    "31": {
+      "issue": "Thừa mạo từ 'con tàu'",
+      "suggestion": "Sửa thành 'khi Tàu Mất Tích được chế tạo'."
+    },
+    "38": {
+      "issue": "Dịch chưa thoát ý",
+      "suggestion": "Sửa thành '...khi Tàu Mất Tích được đóng không?'"
+    },
+    "41": {
+      "issue": "Đại từ nhảy ngôi giữa con và cha ở nửa đầu, nhưng nửa sau lại xưng ngài với tôi",
+      "suggestion": "…Thực ra ta cũng không nhớ rõ lắm, ngươi không bao giờ giải thích quá nhiều kiến thức đóng tàu cao siêu cho một đứa trẻ chỉ mới vài tuổi, nhưng ta vẫn nhớ, ‘xương sống’ của con tàu đó là thứ ngươi ‘kéo’ về từ một vùng sương mù gần biên giới, sau một chuyến thám hiểm trên biển…"
+    },
+    "46": {
+      "issue": "Dùng sai tên riêng của tàu (Thuyền Mất Tích)",
+      "suggestion": "Con tàu ấy mất trọn bảy năm để hoàn thành — dù có đủ nhân lực và vật lực, sở hữu cơ sở đóng tàu lớn nhất và hiện đại nhất thế giới, dù vô số chuyên gia đóng tàu bị cuốn hút bởi kế hoạch phi thường của ngài và tụ tập về Pland, nó vẫn mất bảy năm mới được xây xong. Và chỉ sau khi hạ thủy thành công, hoàn thành chuyến hải trình đầu tiên, rồi trải qua thêm vài năm hoàn thiện và điều chỉnh liên tục, nó mới trở thành ‘Tàu Mất Tích’ khiến cả thế giới phải chú mục."
+    },
+    "47": {
+      "issue": "Đại từ không đồng nhất với ngữ cảnh cha con",
+      "suggestion": "“Nhận thức của ta về con tàu ấy cũng chỉ dần hình thành trong quá trình đó. Thậm chí, nguồn gốc của ‘xương sống’ ấy, ta cũng chỉ nghe được từ người khác khi công trình đã xây đến một nửa — trước đó, ngài hiếm khi nhắc đến bất kỳ điều gì liên quan đến nó với ta.”"
+    },
+    "49": {
+      "issue": "Dùng sai tên riêng của tàu (Thuyền Mất Tích)",
+      "suggestion": "Những chuyện này quả thực là lần đầu tiên anh biết — với tư cách là thuyền trưởng hiện tại của Tàu Mất Tích, cho đến tận bây giờ anh mới hay được câu chuyện về quá trình đóng con tàu này."
+    },
+    "53": {
+      "issue": "Dùng sai tên riêng của tàu (Thuyền Mất Tích)",
+      "suggestion": "Không biết bao lâu trôi qua, giọng nói của hắn mới vang lên lần nữa: “Ta nhớ có thợ thuyền tham gia vào quá trình xây dựng từng kể với ta rằng, cái xương sống ấy cực kỳ khó gia công. Nó không giống bất kỳ loại gỗ nào đã biết, độ bền bỉ đến mức khó tin. Hơn nữa, vì là một thứ ‘đồ quái’ được lấy từ gần ‘Biên Giới’, nó mang vài tính chất ‘phi tự nhiên’ đáng lo ngại, chẳng hạn như phát ra những âm thanh kỳ quái giữa đêm, hay những vết khắc trên bề mặt sẽ tự lành lại chậm chạp… Chính vì những đặc tính kỳ quái ấy, kế hoạch đóng Tàu Mất Tích suýt bị đình trệ ngay từ bước đầu tiên, bởi chẳng ai có thể biến khối gỗ thô sơ đó thành hình dạng của một xương sống…"
+    },
+    "57": {
+      "issue": "Dùng sai tên riêng của tàu (Thuyền Mất Tích)",
+      "suggestion": "“Đúng vậy. Sau khi lãng phí gần hai tháng đối mặt với khúc gỗ khổng lồ đó, một thợ thuyền Tiên Linh mới tình cờ phát hiện ra điều này — trong tay người Tiên Linh, cái xương sống cứng đến mức suýt khiến mọi người phát điên ấy lại dễ gia công như gỗ balsa. Vì thế, sau đó Xưởng đóng tàu Pland đã điều động tất cả thợ thuyền mang quốc tịch Tiên Linh sang dự án Tàu Mất Tích, thậm chí còn chiêu mộ thêm nhân sự từ các thành bang lân cận…”"
+    },
+    "59": {
+      "issue": "Dùng sai tên riêng của tàu (Thuyền Mất Tích)",
+      "suggestion": "“Để ta nghĩ xem…” Tirian nói, rồi hồi tưởng một lúc, giọng hắn trở nên không chắc chắn: “Còn một chuyện nữa, nhưng ta nhớ không rõ lắm… Đó là khi Tàu Mất Tích sắp hoàn thành, lúc đó ta đã được phép ở bên cạnh ngài để hỗ trợ một số công việc không quan trọng. Có lần ngài dẫn ta đến ụ khô, khi ấy ngài đã uống rượu, trông có vẻ rất phấn khích. Ngài chỉ vào Tàu Mất Tích và nói với ta…”"
+    }
+  }
+}

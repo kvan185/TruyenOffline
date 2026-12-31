@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/detail_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5EFE0">
+
+    <!-- Compact Top Bar -->
+    <LinearLayout
+        android:id="@+id/detail_topbar"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="6dp"
+        android:paddingRight="10dp">
+
+        <ImageView
+            android:id="@+id/btn_detail_back"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:padding="8dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="Quay lại"
+            android:clickable="true" />
+
+        <TextView
+            android:id="@+id/tv_detail_topbar_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="4dp"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/btn_detail_download_top"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:paddingLeft="11dp"
+            android:paddingRight="11dp"
+            android:text="⬇ Tải Offline"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:clickable="true" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/detail_topbar_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp" />
+
+    <!-- Single Virtualized ListView: Header = Hero + TOC Controls, Items = TOC Chapters (Zero Lag even at 2000+ chapters!) -->
+    <ListView
+        android:id="@+id/lv_toc"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="6dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="18dp"
+        android:clipToPadding="false"
+        android:cacheColorHint="#00000000"
+        android:scrollingCache="false"
+        android:fastScrollEnabled="true"
+        android:overScrollMode="never" />
+
+</LinearLayout>

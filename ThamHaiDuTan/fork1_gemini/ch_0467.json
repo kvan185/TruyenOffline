@@ -1,0 +1,29 @@
+{
+  "id": 467,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "30": {
+      "issue": "Cụm 'Nghe giọng ngài' chưa sát nghĩa với '听你的意思' (Ý của ngươi là... / Nghe ý ngươi thì...)",
+      "suggestion": "Nghe ý anh thì... / Nghe lời anh nói thì..."
+    },
+    "53": {
+      "issue": "Lỗi trật tự từ: 'mang' trực tiếp từ một thành bang phía nam?",
+      "suggestion": "trực tiếp «mang» từ một thành bang phía nam tới?"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '总觉得'",
+      "suggestion": "lần này cô cứ luôn cảm thấy ký ức..."
+    },
+    "66": {
+      "issue": "Lỗi chính tả tên riêng 'Hermina'",
+      "suggestion": "Helena"
+    }
+  }
+}

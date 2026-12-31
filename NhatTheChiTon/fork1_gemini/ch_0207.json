@@ -1,0 +1,65 @@
+{
+  "id": 207,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Dùng sai đại từ xưng hô (\"nhị ca\" thành \"nhí ca\" hoặc lộn xộn, thực tế Mạnh奇 là cháu gọi Đường Thất gia bằng thúc, nhưng ở đây Đường Thất gọi Mạnh Kỳ là 'x tiểu nhị' tức tiểu nhị, dịch là 'nhị ca' là sai vai vế).",
+      "suggestion": "\"Ta nói tiểu nhị này...\""
+    },
+    "5": {
+      "issue": "Dịch nhầm đại từ xưng hô: Mạnh Kỳ tự xưng với vai vế cháu lại dịch là \"tiểu thúc\".",
+      "suggestion": "\"Không sao, chất nhi không vội...\" hoặc \"Không sao, ta không vội...\""
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung \"成竹在胸\" chưa được dịch.",
+      "suggestion": "Thấy hắn thái độ quả quyết, ngực đã thành trúc..."
+    },
+    "9": {
+      "issue": "Nhân vật 唐恕 (Đường Thù) bị dịch nhầm thành \"Sư phụ\" xuyên suốt các câu 9, 10, 14.",
+      "suggestion": "\"Còn Thù gia thì sao?\""
+    },
+    "10": {
+      "issue": "Đường Thù bị dịch là Sư phụ.",
+      "suggestion": "\"Đường Thù bị lão ngũ mê hoặc...\""
+    },
+    "14": {
+      "issue": "Đường Thù bị dịch là sư phụ.",
+      "suggestion": "...nhưng các ngươi sẽ không ngăn ta đi thăm Đường Thù, tế bái tổ tông chứ?"
+    },
+    "16": {
+      "issue": "Đường Nhị gia gọi Mạnh Kỳ là \"Cảnh thúc ngươi\" là sai vai vế (Mạnh Kỳ tên giả là Đường Cảnh, Đường Nhị gia phải gọi là Cảnh chất hoặc Cảnh nhi).",
+      "suggestion": "\"Tất nhiên được, Cảnh chất ngươi có thể lãng tử hồi đầu...\""
+    },
+    "22": {
+      "issue": "Dịch cụm từ '快刀斩乱麻' (chặt đay rối bằng dao sắc / quyết đoán giải quyết việc rắc rối) thành 'dùng dao nhanh cắt đứt mớ bòng bong' nghe thô và lậm văn phong chuyển ngữ nghĩa đen.",
+      "suggestion": "Chuyện này quỷ dị, cần phải nhanh chóng quyết đoán."
+    },
+    "23": {
+      "issue": "Dịch '弄混' thành 'làm cho sự việc trở nên hỗn loạn' chưa đúng nghĩa lắm trong cảnh này (phải là làm đục nước béo cò, làm lẫn lộn/đánh tráo tình hình).",
+      "suggestion": "Tóm lại, càng sớm làm đục nước càng tốt."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ '显得' chưa được dịch ở vế '显得 ngột ngạt'.",
+      "suggestion": "Căn phòng rất lớn, cửa sổ đều bị bịt kín, u ám và tối tăm, không khí do không lưu thông nên càng thêm ngột ngạt, cộng thêm mùi thuốc, mùi hương trầm, lại càng khó ngửi."
+    },
+    "34": {
+      "issue": "Lỗi lặp từ và sai ngữ pháp tiếng Việt 'Ông là anh em cùng cha khác mẹ với lão gia họ Đường là Đường Kỵ'.",
+      "suggestion": "Ông là huynh đệ cùng cha khác mẹ với Đường gia chủ Đường Kỵ..."
+    },
+    "47": {
+      "issue": "Thiếu chủ ngữ ở vế sau 'Đối với Đường忍行了一礼', lạm dụng câu ngắn ngắt quãng.",
+      "suggestion": "Mạnh Kỳ chờ một hồi lâu, hít một hơi thật sâu rồi đứng dậy, cúi đầu hành lễ với Đường Nhẫn rồi bước ra ngoài cửa."
+    },
+    "56": {
+      "issue": "Cụm 'đích tử trưởng phòng' sai thuật ngữ gia tộc (長房=trưởng phòng), phải là đích tử đại phòng hoặc đích trưởng tử.",
+      "suggestion": "Mà mấy ngày gần đây, đích tử đại phòng Đường Cảnh rốt cuộc muốn nói chuyện gì?"
+    },
+    "57": {
+      "issue": "Dịch thô '装神弄鬼' thành 'Trang thần nịnh quỷ' nghe không thuần Việt.",
+      "suggestion": "Vờ thần giấu quỷ, rốt cuộc là chuyện gì?"
+    }
+  }
+}

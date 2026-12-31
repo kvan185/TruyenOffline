@@ -1,0 +1,37 @@
+{
+  "id": 477,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "8": {
+      "issue": "Nhân vật xưng hô đảo lộn. Duncan lớn tuổi/vai trên, Agatha gọi Duncan là 'Ngài' (陛下/您). Ở câu [8] Duncan hỏi Agatha, Agatha phải gọi Duncan là 'Ngài', nhưng bản dịch dịch là 'Anh' (hợp với xưng hô nam nữ hiện đại nhưng sai vai vế trong truyện).",
+      "suggestion": "\"Ngài có biết ta đang nghĩ gì không?\" hoặc \"Ngài có biết tôi đang nghĩ gì không?\" tùy theo cách xưng hô của Duncan."
+    },
+    "23": {
+      "issue": "Dùng từ 'tùy tiện' (thường mang nghĩa tiêu cực hoặc bất cẩn) cho hành động '随手' (tiện tay, thản nhiên).",
+      "suggestion": "Anh tiện tay tắt đèn chiếu sáng chính trong khoang..."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (chưa dịch) ở vế sau câu.",
+      "suggestion": "Duncan chỉ mỉm cười, không đáp lại gì, ánh mắt anh hướng về ngoài cửa sổ, mượn ánh sáng từ đèn pha chiếu ra, chăm chú quan sát vách đá đang dần dâng lên ấy."
+    },
+    "32": {
+      "issue": "Dịch cụm '峭壁' thành 'đá vách' nghe lủng củng và ngược cấu trúc.",
+      "suggestion": "...chạm vào “vách đá” phía trước, nhẹ nhàng gõ và cào."
+    },
+    "38": {
+      "issue": "Dịch '峭壁' thành 'đá vách' không đồng bộ với các câu khác.",
+      "suggestion": "...quay đầu nhìn qua cửa sổ, cánh tay cơ khí đang gõ vào “vách đá”..."
+    },
+    "47": {
+      "issue": "Cụm từ \"đường vách đá\" dịch chưa mượt, tiếng Trung chỉ là 峭壁 (vách đá/vách dựng đứng).",
+      "suggestion": "vách đá"
+    },
+    "49": {
+      "issue": "Cụm từ \"mỏ quặng nóng chảy\" chưa chính xác nghĩa của 沸金矿井 (quặng Phí Kim / mỏ Phí Kim).",
+      "suggestion": "mỏ Phí Kim"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 531,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 14,
+  "flagged_count": 16,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "7": {
+      "issue": "Thiếu từ tại vị trí đánh dấu ** (chữ 床 - giường)",
+      "suggestion": "Từ [CN]: '从**跳起来' mà VI dịch là 'nhảy khỏi giường' nhưng thiếu mất một từ, tuy nhiên do bản VI đã có chữ 'giường' nên có thể bỏ qua hoặc sửa cho trôi chảy hơn nếu thấy cần thiết."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "26": {
+      "issue": "Dịch sai từ '迅件' (tín kiện / thư tín tốc hành/thư nhanh trong thế giới game/truyện) thành 'tốc độ'.",
+      "suggestion": "trước khi thao tác 'thư tín' / 'thư nhanh'"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Tên riêng 'Talan艾尔' bị sót tiếng Trung lẫn vào chữ Việt.",
+      "suggestion": "Talan El"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Tên riêng '塔兰·艾尔' chưa được dịch hoặc giữ nguyên tiếng Trung/ký tự lạ xen vào tiếng Việt.",
+      "suggestion": "Tarán El"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Tên riêng '塔兰·艾尔' chưa được xử lý đúng định dạng tiếng Việt.",
+      "suggestion": "Tarán El"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Tên riêng '塔兰·艾尔' bị lẫn ký tự gốc.",
+      "suggestion": "Tarán El"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Tên riêng '塔兰·艾尔' bị lẫn ký tự gốc.",
+      "suggestion": "Tarán El"
+    }
+  }
+}

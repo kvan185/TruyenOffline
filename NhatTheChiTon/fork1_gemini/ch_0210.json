@@ -1,0 +1,61 @@
+{
+  "id": 210,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 5,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Câu '小二未必不能打破生死玄关' trong văn cảnh này '小二' (tiểu nhị) chỉ vãn bối hoặc người gọi đùa trong nhà, dịch là 'tiểu nhị ta' nghe giống phục vụ quán trọ.",
+      "suggestion": "tiểu nhị chưa chắc đã không thể phá vỡ sinh tử huyền关"
+    },
+    "31": {
+      "issue": "Cụm 'dịu dàng biểuคม' lậm cấu trúc Hán Việt và sai ngữ pháp tiếng Việt ('biểu cảm' là danh từ, không dùng làm động từ theo cách đó).",
+      "suggestion": "Mạnh Kỳ vội thu lại vẻ mặt, mỉm cười dịu dàng:"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch: '眼花缭乱'.",
+      "suggestion": "với những động tác khiến người hoa mắt chóng mặt"
+    },
+    "38": {
+      "issue": "Cụm 'tự tin nắm chắc' dịch thoát nhưng cụm gốc '自信在握' có thể dịch mượt hơn theo văn phong võ hiệp.",
+      "suggestion": "Mạnh Kỳ ra vẻ nắm chắc phần thắng."
+    },
+    "40": {
+      "issue": "“Chín muội” nhẩy ngôi xưng hô so với văn phong võ hiệp chung (thường dùng Cửu muội).",
+      "suggestion": "“Cửu muội”"
+    },
+    "44": {
+      "issue": "“Chín muội” chưa chuẩn văn phong cổ trang.",
+      "suggestion": "“Cửu muội”"
+    },
+    "46": {
+      "issue": "“buông thả âm sắc” dịch thô, lạm dụng cấu trúc Hán.",
+      "suggestion": "trác táng tửu sắc / buông thả tửu sắc"
+    },
+    "49": {
+      "issue": "Lỗi đánh máy từ Hán Việt “Thủ Thủ Nhân Ma”.",
+      "suggestion": "“Thiết Thủ Nhân Ma”"
+    },
+    "50": {
+      "issue": "“bảo vệ Nhị ca” sai đại từ nhân xưng vì nhân vật đang đóng giả nhị ca Đường Nhị, người bảo vệ phải gọi là tiểu nhị hoặc thiếu gia.",
+      "suggestion": "bảo vệ thiếu gia / bảo vệ nhị gia"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán “沉香” chưa dịch.",
+      "suggestion": "Trầm Hương"
+    }
+  }
+}

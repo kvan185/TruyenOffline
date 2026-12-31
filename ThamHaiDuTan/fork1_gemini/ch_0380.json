@@ -1,0 +1,25 @@
+{
+  "id": 380,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi gõ phì từ bản nguồn (动**)",
+      "suggestion": "động**"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả/lọt tiếng nước ngoài: từ '虔诚' chưa được dịch nghĩa sang tiếng Việt.",
+      "suggestion": "đức tin thành kính"
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi: bản Trung dùng '他' (ông/hắn), bản dịch chuyển từ 'ông' (ở câu 28, 29) sang 'anh' ở câu này.",
+      "suggestion": "Lawrence không lên tiếng, ông chăm chú quan sát..."
+    },
+    "45": {
+      "issue": "Lỗi lặp từ 'nứt nẻ'",
+      "suggestion": "Đã khô cạn, mép rạn nứt, nhưng vẫn còn thấy được dấu vết cuồn cuộn trong khoảnh khắc cuối cùng."
+    }
+  }
+}

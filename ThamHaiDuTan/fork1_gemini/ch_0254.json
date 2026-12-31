@@ -1,0 +1,29 @@
+{
+  "id": 254,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ ‘ông’ sang ‘ngươi’ ở câu thoại giữa Duncan và Tirian.",
+      "suggestion": "\"Ngươi có thể cướp bóc...\" -> \"Ngài có thể cướp bóc...\""
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi giữa ‘tôi’ và ‘ta’.",
+      "suggestion": "Thống nhất lại xưng hô 'tôi - ông' hoặc 'ta - ngươi' cho phù hợp với mạch truyện."
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi chuyển sang 'ta - chúng ta'.",
+      "suggestion": "Đồng bộ hóa đại từ xưng hô của Tirian."
+    },
+    "19": {
+      "issue": "Đại từ chuyển thành 'ngươi' trong lời thoại của Duncan.",
+      "suggestion": "\"Lính dưới trướng ngươi...\" -> \"Lính dưới trướng ngài...\""
+    },
+    "31": {
+      "issue": "Dịch sai '幽邃猎犬' thành 'Hắc Cẩu' (chó đen). Nguyên nghĩa là 'Sâu Thẳm Liệp Khuyển' hoặc 'Chó Săn U Uy' tùy ngữ cảnh hệ thống.",
+      "suggestion": "Đổi 'Hắc Cẩu' thành 'Chó săn U Sâm' hoặc giữ nguyên 'Chó săn U Sâu'."
+    }
+  }
+}

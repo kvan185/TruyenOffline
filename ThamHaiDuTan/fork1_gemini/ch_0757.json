@@ -1,0 +1,53 @@
+{
+  "id": 757,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán chưa dịch",
+      "suggestion": "Biển tượng trắng bệch giữa những đám mây đen kịt biến thành một miệng khổng lồ dường như đang không ngừng chuyển động, run rẩy."
+    },
+    "18": {
+      "issue": "Dịch chưa thoát ý và chưa sát văn cảnh",
+      "suggestion": "Lại bị thứ gì ‘nhập’ vào đấy à?"
+    },
+    "25": {
+      "issue": "Dùng từ 'người khổng lồ nhỏ' nghe mâu thuẫn và gượng gạo.",
+      "suggestion": "Vị giáo hoàng người Xà Kim cao lớn như một người khổng lồ nhỏ bỗng mở bừng mắt... -> Vị giáo hoàng người Xà Kim cao lớn tựa người khổng lồ bỗng mở bừng mắt..."
+    },
+    "31": {
+      "issue": "Đại từ 'chàng' đột ngột xuất hiện (từ 'bóng dáng chàng', 'đến bên vách đá ở cuối đại sảnh — hai hiệp sĩ... chặn đường chàng'), trong khi các đoạn khác dùng 'hắn' hoặc tên.",
+      "suggestion": "bóng dáng chàng bỗng hóa thành... -> bóng dáng hắn bỗng hóa thành..."
+    },
+    "35": {
+      "issue": "Dùng từ 'chàng' không thống nhất đại từ chỉ nhân vật.",
+      "suggestion": "Chàng đi thẳng qua... -> Hắn đi thẳng qua..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Từ 'tuyệt vọng' quá nặng nề so với bản gốc '沮丧' (chán nản, buồn rầu).",
+      "suggestion": "u buồn"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "49": {
+      "issue": "Dùng 'Rút lui đi' nghe không tự nhiên trong ngữ cảnh thần quan cáo退.",
+      "suggestion": "Cáo lui đi"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Latinh '斯特' chưa dịch.",
+      "suggestion": "Phía Banister..."
+    }
+  }
+}

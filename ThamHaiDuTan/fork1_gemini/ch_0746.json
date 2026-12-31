@@ -1,0 +1,25 @@
+{
+  "id": 746,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'dần dần xa dần' bị lặp từ và diễn đạt lủng củng.",
+      "suggestion": "Vệt sao băng ngược chiều kia cứ thế bay xa dần, cho đến khi hoàn toàn biến mất khỏi tầm mắt."
+    },
+    "8": {
+      "issue": "Cụm 'Thử thở dài nhẹ nhàng' (thực tế bản dịch là 'thở dài nhẹ nhàng') cấu trúc chưa thật tự nhiên.",
+      "suggestion": "Tirian khẽ thở hắt ra, trên mặt thoáng hiện một nụ cười..."
+    },
+    "9": {
+      "issue": "Cụm 'gió trắng bệch' nghe hơi cứng và chưa sát nghĩa '苍白之风' (gió tái nhợt / gió trắng nhạt).",
+      "suggestion": "...bóng dáng tan biến vào trong làn gió tái nhợt cuộn xoáy, bay theo gió mà đi."
+    },
+    "17": {
+      "issue": "Cụm 'máy đi bộ hơi nước' dịch thô từ '蒸汽步行机' (cơ giáp hơi nước / máy di chuyển bằng hơi nước).",
+      "suggestion": "...chỉ có vài cỗ máy đi bằng hơi nước đang di chuyển qua đầu phố..."
+    }
+  }
+}

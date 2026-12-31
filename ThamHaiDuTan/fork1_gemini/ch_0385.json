@@ -1,0 +1,29 @@
+{
+  "id": 385,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "18": {
+      "issue": "Lỗi dịch từ ngữ: '死死盯着' bị dịch thành 'chết chóc nhìn', sai nghĩa hoàn toàn.",
+      "suggestion": "đổi thành 'chết trân nhìn' hoặc 'chằm chằm nhìn' hoặc 'như dán mắt vào'."
+    },
+    "30": {
+      "issue": "Dùng 'tạ ơn Chúa' trong bối cảnh thế giới quan giả tưởng có vị thần riêng (Bão tố chủ tể)",
+      "suggestion": "Là tôi, tạ ơn thần linh, ngài cuối cùng cũng nhìn thấy tôi"
+    },
+    "40": {
+      "issue": "Cụm 'không có mồ hôi lạnh' dịch sát nghĩa đen từ tiếng Trung (没有冷汗), nghe cứng và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Nhưng trên trán anh không hề rịn mồ hôi lạnh —"
+    },
+    "42": {
+      "issue": "Từ 'quan tâm' chưa truyền tải hết sắc thái của '眷顾' (sự ưu ái, che chở, ban ơn) trong bối cảnh tôn giáo/huyền bí.",
+      "suggestion": "Sự ‘ân huệ’ từ Tàu Mất Tích sao…"
+    },
+    "43": {
+      "issue": "Cụm 'cửa sổ tàu gần đó' hơi lủng củng, '舷窗' ở đây là cửa sổ mạn tàu.",
+      "suggestion": "ánh mắt xuyên qua ô cửa mạn tàu cách đó không xa,"
+    }
+  }
+}

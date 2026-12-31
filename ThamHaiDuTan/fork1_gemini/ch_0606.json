@@ -1,0 +1,45 @@
+{
+  "id": 606,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Dịch nhầm '幽邃猎犬' thành 'Hắc Cẩu U Sâu' (lạc khỏi thuật ngữ chuẩn trong từ điển).",
+      "suggestion": "chó săn thẳm sâu"
+    },
+    "34": {
+      "issue": "Dịch nhầm '幽邃猎犬' thành 'Hắc Cẩu U Sâu'.",
+      "suggestion": "chó săn thẳm sâu"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '那股' chưa dịch.",
+      "suggestion": "cảm nhận được luồng sức nóng và xung động"
+    },
+    "40": {
+      "issue": "Từ 'nằm trên vai' chưa sát nghĩa với '趴在' (ghé/rạp người lên vai), và 'đục' nghe chưa tự nhiên bằng 'khoan' đối với từ '钻'.",
+      "suggestion": "Nhưng ngay lúc đó, một giọng nói nhẹ nhàng len lỏi vào tai hắn, cứ như thể chủ nhân của giọng nói đang rạp người trên vai hắn, ghé sát vào tai, “khoan” thẳng giọng nói vào đại não hắn: “A, hắn đang khuyên các ngươi đi chết… Rabbi thật sự cảm thấy thương thay cho các ngươi…”"
+    },
+    "41": {
+      "issue": "Dùng 'cổ họng' cho '脖子' (cổ) là thừa chữ họng.",
+      "suggestion": "Richard giật mình “tỉnh” lại, trong khoảnh khắc cực kỳ ngắn ngủi, hắn đột nhiên cảm thấy một luồng khí lạnh, cảm thấy dường như có thứ gì đó đang lan dọc theo lồng ngực, dọc theo cổ hướng lên đại não, hắn cảm thấy mình vừa nghe thấy một tiếng thì thầm đáng ngờ, tiếng thì thầm ấy bắt nguồn từ một thứ gì đó cực kỳ nguy hiểm…"
+    },
+    "45": {
+      "issue": "Dịch '圣徒' thành 'Thánh Tể' là sai nghĩa gốc (Thánh徒 là Thánh đồ/Thánh đồ/Thánh nhân tùy ngữ cảnh, nhưng ở đây là chỉ 'Thánh Đồ' trong bối cảnh tôn giáo của truyện).",
+      "suggestion": "Những gì vị Thánh Đồ giảng giải quả thực là sự thật, lời khích lệ của ngài cũng rất có lý, nhưng còn mối nguy hiểm trong hành động thì sao? Mọi người đều làm ngơ cả rồi à?"
+    },
+    "46": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' (ở các câu 40-44) sang 'anh' ở câu này.",
+      "suggestion": "Richard nhíu mày, luôn cảm thấy có điểm nào đó không đúng, cảm giác mơ hồ này... khiến hắn thấy mình như đang rơi vào một giấc mơ kỳ quái, rõ ràng lúc này bản thân rất tỉnh táo, nhưng trong tư duy lại cứ như chất đống một khối hỗn độn, tắc nghẽn, tựa như... trong đầu bị nhét đầy bông gòn."
+    },
+    "47": {
+      "issue": "Nhảy ngôi đại từ từ 'hắn' sang 'anh'.",
+      "suggestion": "Nhưng chẳng mấy chốc, hắn lại quên đi mối nghi hoặc ấy, những đổi thay mới trong đại sảnh đã thu hút sự chú ý của hắn."
+    }
+  }
+}

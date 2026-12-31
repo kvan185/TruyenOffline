@@ -1,0 +1,65 @@
+{
+  "id": 11,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'Hừ' đầu câu tiếng Việt lệch sắc thái so với chữ '呼' (phù/thở phào) trong bối cảnh nhân vật vừa thở dài và chuẩn bị nói.",
+      "suggestion": "Phù"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '亏' trong câu.",
+      "suggestion": "thiệt thòi lớn"
+    },
+    "18": {
+      "issue": "Trật tự từ 'nhỏ xuống chậm rãi' chưa mượt văn phong kiếm hiệp.",
+      "suggestion": "chậm rãi nhỏ xuống"
+    },
+    "20": {
+      "issue": "Dịch '甬道' thành 'huyệt đạo' là sai nghĩa (甬道 là đường hầm, hành lang trong mộ/cung điện).",
+      "suggestion": "Trong lúc nói chuyện, ba người đã nhẹ nhàng điểm chân lên mặt đất và vách tường, lướt nhanh trong hành lang, chẳng mấy chốc đã biến mất tại ngã ba, quả thật là cao siêu đến mức phi phàm."
+    },
+    "27": {
+      "issue": "Lỗi dịch '杀戮场景' thành 'cảnh sát sát' (từ sát sát nghe rất lủng củng và thừa thãi). Dùng từ 'hành lang' thay cho 'huyệt đạo'.",
+      "suggestion": "Hai vị cô nương chịu ảnh hưởng từ cái chết của Ngôn Vô Cương và cảnh tượng chém giết vừa rồi, tâm tình khá trầm lắng, suốt thời gian im lặng. Mạnh Kỳ thì đã khôi phục, nhưng cũng không dám tùy tiện mở miệng, đành phải dùng hết sức lực bám theo sau Giang Chỉ Vi, nhìn nàng một kiếm hất tung độc tiễn, nhìn nàng kiếm quang như thoi giết chết vô số hắc y nhân, còn bị nàng nắm cổ áo đưa qua một đoạn hành lang đầy bẫy."
+    },
+    "30": {
+      "issue": "Dịch '百日筑基' thành 'Bách nhật kiến cơ' là sai (筑基 là Trúc Cơ, không phải Kiến Cơ). '甬道' dịch thành 'huyệt đạo' là sai.",
+      "suggestion": "Sau khi \"Bách nhật trúc cơ\", đầu óc Mạnh Kỳ tỉnh táo, trí nhớ tốt, nhớ rõ sau cánh cửa đá vẽ móng rồng là một hành lang, trong hành lang nếu dẫm phải cơ quan sẽ phun ra độc khí cực độc, và cuối hành lang chính là mật thất giam giữ \"Trình Vĩnh đại hiệp\"."
+    },
+    "31": {
+      "issue": "Dịch '石砖' thành 'đá gạch' ngược thứ tự (gạch đá), '螓首低垂' dịch thô 'đầu nhỏ cúi xuống' (tần thủ: đầu đẹp, cổ trắng ngần).",
+      "suggestion": "Thích Hạ đẩy cửa đá, cúi đầu thấp xuống, cẩn thận quan sát bố cục của gạch đá."
+    },
+    "34": {
+      "issue": "Dịch '旁门左道' thành 'con đường phụ thuộc' là mất đi thành ngữ chỉ tà môn ngoại đạo / bàng môn tả đạo.",
+      "suggestion": "Thích Hạ vừa nhìn vừa cười: \"Chỉ Vi muội muội quá khen, võ công ta không bằng các ngươi, đành phải tranh cao thấp ở những bàng môn tả đạo này vậy.\""
+    },
+    "39": {
+      "issue": "Dịch '不厌其烦' thành 'không phiền phức mà' là diễn đạt cứng nhắc, chưa tự nhiên.",
+      "suggestion": "\"Giang thí chủ.\" Giang Chỉ Vi kiên nhẫn sửa lại, trên mặt cuối cùng cũng lộ ra một nụ cười."
+    },
+    "40": {
+      "issue": "Dùng từ 'con huyệt đạo' không phù hợp ngữ cảnh võ hiệp (甬道 là đường hầm/hành lang trong kiến trúc).; Cụm 'địa hình đồ' lậm cấu trúc Hán.",
+      "suggestion": "Nhìn vào bản đồ địa hình"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Cụm 'kẻo chừng nào đó' diễn đạt lủng củng, không mượt.",
+      "suggestion": "lỡ có mấy tên hắc y xuất hiện giết chết mình thì sao"
+    },
+    "62": {
+      "issue": "Câu '孟奇一本正经地道' bị dịch cứng cấu trúc Hán 'một bản chính kinh', không phải tiếng Việt tự nhiên.",
+      "suggestion": "Mạnh Kỳ ra chiều nghiêm túc nói:"
+    },
+    "73": {
+      "issue": "Câu '还未请教姑娘姓名' dịch là 'Chưa được hỏi tên cô nương' rất ngượng ngùng.",
+      "suggestion": "Xin hỏi đại danh của cô nương?"
+    },
+    "79": {
+      "issue": "Từ '小腹' ở đây chỉ phần bụng dưới của nữ nhân, dịch là 'hạ bộ' nghe rất thô và không chính xác trong ngữ cảnh võ hiệp.",
+      "suggestion": "đan tạ"
+    }
+  }
+}

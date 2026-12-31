@@ -1,0 +1,21 @@
+{
+  "id": 521,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi đánh máy/chính tả: \"mặc bịt mắt\" sai nghĩa so với bản gốc \"蒙着眼睛\" (bịt mắt).",
+      "suggestion": "bịt mắt"
+    },
+    "45": {
+      "issue": "Lỗi dịch '怎么现在才突然想起来问这个' thành 'Sao người ta lại đột nhiên...' khiến đại từ bị lệch và cứng nhắc.",
+      "suggestion": "Sao bây giờ cô ta mới nhớ ra để hỏi chuyện này chứ?!"
+    },
+    "49": {
+      "issue": "Dịch '精灵大学者' thành 'học giả tinh linh lớn tuổi' là không chính xác (大学者 nghĩa là học giả lớn/học giả lớn tài ba, không phải chỉ tuổi tác).",
+      "suggestion": "nào ngờ vị đại học giả tinh linh này vẫn chìm sâu trong giấc ngủ."
+    }
+  }
+}

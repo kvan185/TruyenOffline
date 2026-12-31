@@ -1,0 +1,25 @@
+{
+  "id": 480,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "39": {
+      "issue": "漂浮在水中的陆地 dịch là 'vùng đất nổi trên mặt nước' là sai nghĩa (mặt nước là surface, ở đây là trôi nổi lơ lửng trong lòng nước sâu).",
+      "suggestion": "vùng đất trôi nổi trong nước"
+    },
+    "44": {
+      "issue": "Dùng từ 'sâu' cho '深海浮岛' (hòn đảo nổi biển sâu) chưa chuẩn xác trong ngữ cảnh, có thể gây hiểu nhầm là độ sâu.",
+      "suggestion": "Vô số vật thể hình người lơ lửng quanh “hòn đảo nổi giữa biển sâu” ấy..."
+    },
+    "48": {
+      "issue": "Dịch '集群' là 'Tập đoàn' nghe mang màu sắc kinh tế hiện đại, không hợp với văn cảnh thế giới giả tưởng/giáo đoàn.",
+      "suggestion": "...đã ban tặng bản thiết kế cho Quần thể (hoặc Tập đoàn thể)..."
+    },
+    "56": {
+      "issue": "Dùng 'lời đồn' cho '关于' là chưa chính xác với nghĩa gốc (thuyết pháp/quan điểm/lời nói về...).",
+      "suggestion": "...Nếu lời tuyên truyền (hoặc thuyết pháp) của tín đồ Diệt Vong rằng..."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 73,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "4": {
+      "issue": "Từ '尤不得' trong tiếng Trung là lỗi đánh máy phổ biến của 由不得. Dịch là 'Dẫu khó tin đến mấy' đã thoát ý nhưng đoạn sau 'buộc họ phải tin' chưa mượt.",
+      "suggestion": "Dẫu khó tin đến mức nào, sự thật đã rành rành trước mắt, họ không tin cũng không được."
+    },
+    "9": {
+      "issue": "Cụm 'tôi xin mọi người lục thân trước' dịch thô, từ 'lục thân' (搜身) ở đây là sờ soạng tìm đồ trên người (lục soát người).",
+      "suggestion": "Ta đề nghị mọi người để ta kiểm tra người trước!"
+    },
+    "13": {
+      "issue": "Cụm 'thiên hoàng cự tinh' (天皇巨星) là từ lóng hiện đại tiếng Trung chỉ siêu sao lớn, dịch là 'ngôi sao hạng nhất' chưa đủ độ chất.",
+      "suggestion": "giống như đang chờ đợi một siêu sao lớn xuất hiện vậy."
+    },
+    "15": {
+      "issue": "Tên nhân vật '聂瑶' bị dịch nhầm thành 'Niệm Dao'.",
+      "suggestion": "Nhiếp Dao"
+    },
+    "20": {
+      "issue": "Tên nhân vật '聂瑶' ở bản Trung bị dịch nhầm thành 'Nhạc Dao' ở bản Việt.",
+      "suggestion": "Đổi 'Nhạc Dao' thành 'Nhiếp Dao'."
+    },
+    "41": {
+      "issue": "Cụm từ 'rằm tháng' bị thừa chữ tháng và lậm văn phong.",
+      "suggestion": "trốn được mùng một, không trốn được rằm."
+    },
+    "55": {
+      "issue": "Lỗi đảo trật tự từ Hán Việt: 'Chủ thành Thôi' (崔城主) phải dịch là 'Thành chủ Thôi'.",
+      "suggestion": "Thành chủ Thôi đêm đó đã ra tay với ta..."
+    },
+    "57": {
+      "issue": "Lỗi đảo trật tự từ Hán Việt: 'Chủ thành Thôi' (崔城主).",
+      "suggestion": "Thành chủ Thôi thấy khó mà rút lui..."
+    },
+    "59": {
+      "issue": "Dịch nguyên văn Hán Việt '心慈手软' (tâm từ thủ软 - lòng từ tay mềm) thành 'tâm từ thủ nhu' nghe rất khó hiểu trong tiếng Việt.",
+      "suggestion": "Chủ thành Thôi ngược lại rất nhân từ nương tay."
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "74": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "81": {
+      "issue": "Đại từ 'ông' chưa phù hợp với 'tiểu tăng' (Chân Định/Mạnh Kỳ còn trẻ).",
+      "suggestion": "hắn"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 413,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "11": {
+      "issue": "Dịch sai nghĩa chữ '最多' (tối đa là/nhiều nhất là) thành 'Đa số'",
+      "suggestion": "Tối đa chỉ là một trong những kẻ kiểm soát"
+    },
+    "16": {
+      "issue": "Dịch sai '明显异于人类的断层' (sự đứt gãy rõ ràng khác với con người) thành 'khác biệt hoàn toàn với con người'.",
+      "suggestion": "trong quá trình suy nghĩ có sự đứt gãy rõ ràng khác biệt với con người"
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi đột ngột ('Anh thấy không' khi đang nói chuyện với Fanna - nữ).",
+      "suggestion": "Cô xem này"
+    },
+    "20": {
+      "issue": "Dịch thừa/sai tên riêng: 'quỷ U Thúy Thánh Chủ' trong khi nguyên tác chỉ là '幽邃恶魔' (ác ma U Thúy). U Thúy Thánh Chủ là danh từ riêng đã khóa.",
+      "suggestion": "những tín đồ Đại Hủy Diệt tự biến đổi thành ác ma U Thúy."
+    },
+    "25": {
+      "issue": "Đại từ nhảy ngôi: đoạn đầu xưng 'chúng tôi' (đúng), đoạn sau Fanna là nữ giới nhưng VI lại dịch 'Anh chỉ cần...'.",
+      "suggestion": "Cậu chỉ cần cảnh giới bên cạnh..."
+    },
+    "27": {
+      "issue": "Lỗi chính tả: từ 'Tra' bị viết hoa chữ T.",
+      "suggestion": "kiểm tra lại trạng thái"
+    },
+    "41": {
+      "issue": "Lặp từ 'bản thiết kế' trong cụm 'bắt đầu thiết kế bản thiết kế đầu tiên'",
+      "suggestion": "các Vị Vương Bị Lãng Quên bắt đầu phác thảo bản đồ đầu tiên, cũng là bản đồ cuối cùng..."
+    },
+    "45": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Dịch nhầm '苍白巨人之王' (Vua Người Khổng Lồ Trắng) thành 'Vua Người Khổng Lồ Xám' (Xám là 灰)",
+      "suggestion": "Để tránh lặp lại vết xe đổ của Vua Giấc Mơ và Vua Người Khổng Lồ Trắng, Ngài chia nhỏ bản thiết kế..."
+    }
+  }
+}

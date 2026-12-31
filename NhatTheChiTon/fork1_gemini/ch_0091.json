@@ -1,0 +1,61 @@
+{
+  "id": 91,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 7,
+  "flagged_count": 13,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '狼狈'",
+      "suggestion": "Ngươi là kẻ địch khiến ta chật vật/thảm hại nhất trong năm năm qua"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '六七'",
+      "suggestion": "tuy thực lực còn giữ được sáu, bảy thành"
+    },
+    "18": {
+      "issue": "Dùng sai chữ Hán-Việt 'thử' thành '著'",
+      "suggestion": "Mạnh Kỳ thăm dò giới hạn..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt ký tự '嘿嘿' và chữ Trung '哈勒'",
+      "suggestion": "hay là đưa ngươi về Kháp Lặc để tra tấn tử tế. Đến lúc đó, hắc hắc, ngươi nhất định sẽ..."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Dịch thừa cụm 'chúng thuộc hạ' lặp ý và gượng gạo.",
+      "suggestion": "sau đó thì chúng tôi không rõ nữa."
+    },
+    "42": {
+      "issue": "Từ 'ngang ngược' không sát nghĩa với '强横' (cường hoành, mạnh mẽ bá đạo) trong ngữ cảnh thực lực võ công.",
+      "suggestion": "mạnh mẽ đến vậy?"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '掌柜' chưa dịch.",
+      "suggestion": "Tiểu nhân nghe chưởng quỹ kể..."
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lọt một đoạn chữ Hán '低声' chưa dịch.",
+      "suggestion": "An Quốc Xà thấp giọng chửi rủa:"
+    },
+    "65": {
+      "issue": "Cụm từ 'tổn thương nguyên bản' dịch từ 损了本源 chưa chuẩn nghĩa trong tiên hiệp, phải là 'tổn hại bản nguyên'.",
+      "suggestion": "Nhưng hắn rốt cuộc đã tổn hại bản nguyên, thương thế chỉ hồi phục được năm sáu phần..."
+    },
+    "67": {
+      "issue": "Lỗi chính tả tên công pháp 'Y Kinh Đốn Cốt thiên' phải là '易筋锻骨篇' (Dịch Cân Đoạn Cốt thiên/bản).",
+      "suggestion": "Tuy nhiên, điều khiến hắn kinh hỉ là, bản thân từng tu luyện Dịch Cân Đoạn Cốt thiên..."
+    },
+    "70": {
+      "issue": "Câu 'Khoảng cách từ khi huyệt đạo bị phong đã nửa ngày' lậm cấu trúc Hán, đọc rất gượng.",
+      "suggestion": "Từ lúc huyệt đạo bị phong đến nay đã nửa ngày, bản thân chúng đã lỏng lẻo đi không ít..."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 601,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 8,
+  "flagged_count": 12,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn chữ Latinh và tiếng Việt (Talan艾尔).",
+      "suggestion": "Talan-El hoặc Talan"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn chữ Latinh và tiếng Việt (Talan艾尔).",
+      "suggestion": "Talan-El hoặc Talan"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn chữ Latinh và tiếng Việt (Talan艾尔).",
+      "suggestion": "Talan-El hoặc Talan"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn chữ Latinh và tiếng Việt (Talan艾尔).",
+      "suggestion": "Talan-El hoặc Talan"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn chữ Latinh và tiếng Việt (Talan艾尔).",
+      "suggestion": "Talan-El hoặc Talan"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Tên riêng bị pha trộn chữ Latinh và tiếng Việt (Talan艾尔). Từ 'phập' không phù hợp với '砰然' (tiếng nổ/vỡ tan).",
+      "suggestion": "Talan-El / nổ tung"
+    },
+    "23": {
+      "issue": "Dùng từ 'bồng bềnh' chưa phù hợp với sắc thái văn bối cảnh dị thường/huyền bí của nguyên tác '上浮' (nổi lên/trồi lên từ dưới sâu).",
+      "suggestion": "Thành phố này đang dần rơi vào Giấc Mộng Của Kẻ Vô Danh, hoặc Giấc Mộng Của Kẻ Vô Danh đang từ từ ‘trồi lên’ từ thế giới thực tại"
+    },
+    "38": {
+      "issue": "Dịch sai nghĩa câu '那你看艳舞被老爸发现了' (Nguyên văn ám chỉ vụ Tirian từng xem vũ đạo gợi cảm và bị cha bắt gặp, dịch thành 'cảnh vũ khiêu gợi bị cha tôi phát hiện' nghe lủng củng và sai chủ ngữ).",
+      "suggestion": "“Vậy chuyện cậu xem múa thoát y bị cha phát hiện thì sao.”"
+    },
+    "42": {
+      "issue": "Dùng từ 'tinh thần' theo kiểu Hán Việt, nghe cứng và chưa tự nhiên.",
+      "suggestion": "Xem ra bên phía huynh trưởng hãy còn khá khỏe khoắn, điều này thật tốt."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'vệt sáng vi diệu' dịch từ 微光 (vi quang - ánh sáng mờ ảo) là sai nghĩa hoàn toàn (vi diệu mang sắc thái thần kỳ, siêu việt).",
+      "suggestion": "Từ sâu trong quả cầu, một vệt sáng mờ ảo khẽ lay động..."
+    },
+    "47": {
+      "issue": "Lặp lại lỗi dịch từ 微光 là 'ánh sáng vi diệu'.",
+      "suggestion": "“Hình như không phải thành bang,” ánh sáng mờ ảo trong quả cầu pha lê chậm rãi thay đổi độ sáng..."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '阴沉' chưa dịch ở cuối câu.",
+      "suggestion": "Người đàn ông gầy gò ngồi dậy từ trên giường, tâm trạng bực bội khiến gương mặt vốn đã u ám của hắn càng thêm âm trầm."
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": 107,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 5,
+  "flagged_count": 19,
+  "flagged": {
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Bản dịch dùng 'Ma Tuyền' trong khi bản gốc là '魔坟' (Ma Phôn / Mộ Ma). Tên riêng lăng mộ không nên đổi thành suối.",
+      "suggestion": "Đổi Ma Tuyền thành Ma Môn hoặc Mộ Ma cho sát nghĩa."
+    },
+    "21": {
+      "issue": "Dùng lại từ 'Ma Tuyền' thay vì 'Ma Phôn' hoặc 'Mộ Ma'.",
+      "suggestion": "Sửa Ma Tuyền thành Mộ Ma."
+    },
+    "22": {
+      "issue": "Lặp lại lỗi 'Ma Tuyền'. Cụm '没在山顶' dịch là 'đứng trên đỉnh núi' là chưa chính xác (không ở đỉnh núi).",
+      "suggestion": "Sửa thành: 'Mộ Ma... Mộ Ma đã khai mở hoàn toàn!' Một vị trưởng lão không ở trên đỉnh núi kinh hãi thốt lên..."
+    },
+    "23": {
+      "issue": "Lại xuất hiện từ 'Ma Tuyền'.",
+      "suggestion": "Sửa Ma Tuyền thành Mộ Ma."
+    },
+    "27": {
+      "issue": "Phong Vân Dao là lỗi chính tả gõ phím, nguyên tác là 风云刀 (Phong Vân Đao).",
+      "suggestion": "Sửa 'Phong Vân Dao' thành 'Phong Vân Đao'."
+    },
+    "28": {
+      "issue": "Lại lỗi chính tả 'Phong Vân Dao'.",
+      "suggestion": "Sửa 'Phong Vân Dao' thành 'Phong Vân Đao'."
+    },
+    "32": {
+      "issue": "Thiếu từ 'cảnh' trong 'nhìn cảnh tượng trước mắt' (nhìn một).",
+      "suggestion": "Sửa thành: 'Vân Đình Phong ngạc nhiên nhìn một màn này.'"
+    },
+    "34": {
+      "issue": "Từ '既会' bị dịch nhầm thành 'chúng sẽ', trong văn cảnh này '既会' nghĩa là 'liền sẽ'.",
+      "suggestion": "Sửa 'chúng sẽ' thành 'liền sẽ'."
+    },
+    "39": {
+      "issue": "Cụm '分润一二' dịch là 'chia chác' mang sắc thái hơi chợ búa, không hợp văn phong tiên hiệp.",
+      "suggestion": "Sửa thành: 'Cũng phải chia sẻ một phần lợi ích!'"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '摆' và dịch sai '戒刀' (giới đao - dao của hòa thượng) thành kiếm.",
+      "suggestion": "Mạnh Kỳ chợt bừng tỉnh, hoành giới đao ngang ngực, thủ thế phòng thủ."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '孟奇满心疑惑'",
+      "suggestion": "Mạnh Kỳ đầy nghi hoặc"
+    },
+    "65": {
+      "issue": "Dùng 'kiếm giới' không chính xác với '戒刀' (giới đao - dao của hòa thượng).",
+      "suggestion": "giới đao"
+    },
+    "67": {
+      "issue": "Dùng 'Kiếm chém' không chuẩn vì đang dùng giới đao, và '刀中肉身' dịch là 'Kiếm chém vào thân xác' là sai.",
+      "suggestion": "Đao chém vào thân xác"
+    },
+    "69": {
+      "issue": "Nhân vật dùng đao nhưng bản dịch lại viết 'triển khai kiếm pháp'.",
+      "suggestion": "triển khai đao pháp"
+    },
+    "72": {
+      "issue": "Lẫn lộn đao và kiếm ('thân pháp và kiếm pháp').",
+      "suggestion": "thân pháp và đao pháp"
+    },
+    "77": {
+      "issue": "Lọt tiếng Anh 'Không wonder'",
+      "suggestion": "Thảo nào"
+    }
+  }
+}

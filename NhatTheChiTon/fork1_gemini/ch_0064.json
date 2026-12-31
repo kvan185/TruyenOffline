@@ -1,0 +1,65 @@
+{
+  "id": 64,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 5,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch bị cứng cấu trúc Trung Hoa, vế 'giọng nói không gợn sóng, thản nhiên hỏi' chưa mượt.",
+      "suggestion": "“Vì sao lại nhắc đến Tiên Ẩn tiên sinh?” Giọng Mạnh Kỳ bình thản hỏi."
+    },
+    "12": {
+      "issue": "Cụm từ 'công toại một nửa' dịch sai nghĩa của '功亏一篑' (công quầy một cùi / thất bại trong gang tấc ở bước cuối).",
+      "suggestion": "Hắn không chỉ có tiền có thế, mà võ công còn xuất thần nhập hóa, nghe đồn từng khai mở được nhân thể bí tạng, nhưng vào phút chót lại bị người ta đánh lén đâm bị thương, đành bỏ dở trong gang tấc, từ đó võ công đình trệ, chìm đắm trong sắc đẹp và tiền tài."
+    },
+    "14": {
+      "issue": "Dùng từ 'top mười' không hợp phong cách võ hiệp, lậm tiếng Anh.",
+      "suggestion": "Nếu nói Phí Chính Thanh là nhân vật có quyền thế xếp trong mười người đứng đầu Thiên Định Thành..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Lậm cấu trúc Hán 'ta总觉得'",
+      "suggestion": "nhưng ta luôn cảm thấy có điều bất ổn"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Hán '戒'",
+      "suggestion": "Giới đao độc phách Hoa Sơn"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Hán '戒'",
+      "suggestion": "Giới đao chém xuống"
+    },
+    "37": {
+      "issue": "Thiếu từ 'trường kiếm'",
+      "suggestion": "Tiếng trường kiếm xuyên thủng gỗ mục vang lên"
+    },
+    "40": {
+      "issue": "Thiếu chủ ngữ trong câu mệnh lệnh tiếng Việt.",
+      "suggestion": "“Chỉ vào cái bóng đi!”"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '多出' vào câu tiếng Việt.",
+      "suggestion": "bèn cắn răng, trong tay trái bỗng xuất hiện một chiếc ống đen"
+    },
+    "44": {
+      "issue": "Dùng từ 'kiếm giới' không chính xác trong ngữ cảnh đao pháp (戒刀 là giới đao).",
+      "suggestion": "giới đao chém không tới ngươi"
+    },
+    "54": {
+      "issue": "Cụm từ 'nửa đứng nửa ngồi' lặp nghĩa với 'semi-sitting' và rườm rà; đồng thời 'bán tọa' trong võ hiệp thường dịch là nửa ngồi.; Dịch sai nghĩa từ '半筹' (bán trù - nửa bậc/nửa bậc cờ). 'Nửa bước' là dùng cho khoảng cách (半步), còn so tài cao thấp dùng 'nửa bậc'.",
+      "suggestion": "e rằng có thể hơn Ưu Đồng Quang nửa bậc"
+    },
+    "59": {
+      "issue": "Dịch '打开秘藏' thành 'kho bí mật' nghe rất hiện đại và văn phong kém kiếm hiệp.",
+      "suggestion": "tiệm cận việc đả thông bí tạng"
+    },
+    "60": {
+      "issue": "Dịch '费总捕头' thành 'Tổng quản Phí' là sai chức vụ (Tổng bộ đầu/Tổng bộ khoái).",
+      "suggestion": "Đổi thành Tổng bộ đầu Phí hoặc Tổng bộ khoái Phí."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '足足' trong câu tiếng Việt.",
+      "suggestion": "Đổi thành 'trọn một khắc sau'."
+    }
+  }
+}

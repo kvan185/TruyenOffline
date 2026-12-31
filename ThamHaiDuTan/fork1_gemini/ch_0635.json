@@ -1,0 +1,29 @@
+{
+  "id": 635,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Sót từ tiếng Trung chưa dịch (错愕)",
+      "suggestion": "Fanna sững người, kinh ngạc nhìn người khổng lồ..."
+    },
+    "20": {
+      "issue": "Dịch chưa thoát nghĩa từ 方舟 (thường chỉ con tàu lớn hoặc kiến trúc hình thuyền mang tính biểu tượng)",
+      "suggestion": "Hạm đội của Học viện Chân Lý đã được lệnh rút khỏi phạm vi dự ảnh của Xilantis, giờ đây con tàu phương thuyền và hạm đội hộ tống đang lảng vảng trên mặt biển bên ngoài ảo ảnh cây khổng lồ."
+    },
+    "31": {
+      "issue": "Lỗi gõ sai chính tả 'nguyên liệu sống gốc'",
+      "suggestion": "Anh cảm nhận được khối gỗ trong tay đang phát ra hơi ấm và rung động nhẹ nhàng. Mảnh “mẫu vật” được cắt từ nguyên liệu thô ban đầu của Tàu Mất Tích dường như đã cảm nhận được điều gì đó, trở nên ngày càng bất an."
+    },
+    "44": {
+      "issue": "Lỗi chính tả: 'Sống gốc' phải sửa thành 'Long cốt' hoặc 'Sống tàu'.",
+      "suggestion": "Sống tàu của tàu Mất Tích trước đây được làm từ cành cây của Xilantis."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: 'dị端' chưa được dịch chữ '端'.",
+      "suggestion": "Sasroka là ‘Kẻ Vô Mộng’ nguyên thủy — trong những học thuyết dị giáo nhất, lại ẩn chứa sự thật đơn giản nhất."
+    }
+  }
+}

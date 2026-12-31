@@ -1,0 +1,29 @@
+{
+  "id": 400,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Dịch ‘身份’ thành ‘tính cách’ là sai nghĩa trong ngữ cảnh nhận diện đối phương.",
+      "suggestion": "thân phận"
+    },
+    "6": {
+      "issue": "Dịch ‘追随者’ thành ‘kẻ theo đuổi’ chưa chuẩn bằng ‘người đi theo’ hoặc ‘ tín đồ/thuộc hạ’.",
+      "suggestion": "những người đi theo ta"
+    },
+    "18": {
+      "issue": "Dịch ‘匕首岛’ (Đảo Chủ Tước / Đảo Dao Găm) thành ‘Đảo Dao Bị’ là sai tên riêng hoặc lỗi dịch.",
+      "suggestion": "Đảo Chủ Tước"
+    },
+    "45": {
+      "issue": "Đại từ xưng hô chưa đồng nhất với bối cảnh (Duncan gọi Agatha là 'cô' ở câu 41 nhưng ở câu 45 lại dùng 'ngươi')",
+      "suggestion": "Đổi 'ngươi' thành 'cô'."
+    },
+    "47": {
+      "issue": "Đại từ xưng hô chưa đồng nhất (dùng lẫn lộn 'cô' và 'ngươi')",
+      "suggestion": "Thống nhất gọi Agatha là 'cô'."
+    }
+  }
+}

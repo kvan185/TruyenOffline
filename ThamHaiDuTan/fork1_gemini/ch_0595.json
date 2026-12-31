@@ -1,0 +1,45 @@
+{
+  "id": 595,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 5,
+  "flagged_count": 9,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong thuật ngữ 'quỷ幽邃'",
+      "suggestion": "hơi thở của ác mộng u sâu / ác ma u uất"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Lỗi lọt tiếng Trung (sân nhẹ nhàng?) / Dịch thô",
+      "suggestion": "Một thiếu nữ tinh linh mặc trang phục thợ săn gọn nhẹ, tay cầm một chiếc rìu chiến cán dài kỳ lạ, bước ra từ khu rừng rậm."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán (身处)",
+      "suggestion": "dù biết rõ bản thân đang ở trong một “giấc mơ” kỳ quái"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Thiếu từ 'không' trong 'có hại'",
+      "suggestion": "cẩn thận thêm chút cũng chẳng hại gì."
+    },
+    "42": {
+      "issue": "Lỗi dùng từ 'nhiễm ô'",
+      "suggestion": "suýt bị ô nhiễm bởi một mảnh vụn Mặt Trời"
+    },
+    "45": {
+      "issue": "Đại từ chỉ định 'chúng' không phù hợp khi nói về con người (các cô gái)",
+      "suggestion": "việc các cô ấy xảy ra những biến đổi không lường trước được"
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

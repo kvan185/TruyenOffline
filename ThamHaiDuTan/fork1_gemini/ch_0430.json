@@ -1,0 +1,33 @@
+{
+  "id": 430,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "35": {
+      "issue": "Dùng từ 'Thành trì phản chiếu' cho '镜像之城' chưa nhất quán với các câu trước.",
+      "suggestion": "Đổi thành 'Thành phố gương' để đồng bộ với 'thành phố gương' ở các câu 21, 24, 27."
+    },
+    "43": {
+      "issue": "Thiếu chữ '荡' (huân/vọng) trong 回荡, câu tiếng Việt bị cụt 'vẫn vang vọng trên...'.",
+      "suggestion": "Tiếng gầm rú của đại bác vẫn vang vọng trên biển cả mênh mông vô tận..."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '酝酿' chưa dịch.",
+      "suggestion": "tất cả hòa quyện vào nhau, tạo nên một bầu không khí tận thế."
+    },
+    "51": {
+      "issue": "Dịch nhầm tên tàu '海乌鸦' (Hải Nha - quạ biển) thành 'Hải Ưng Đen'.",
+      "suggestion": "còn tàu Quạ Biển vừa rút khỏi trận chiến..."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '组成' chưa dịch.",
+      "suggestion": "Ngay cả hạm đội Sương Biển còn trong tình trạng này, thì Hải quân Frost do con người cấu thành càng không cần phải nói."
+    },
+    "59": {
+      "issue": "Lệch chủ ngữ: '布鲁彻勋爵号' là tên tàu, vế sau '打过几次交道' nghĩa là hạm đội Sương Biển từng giao chiến với tàu đó (hoме chỉ huy tàu đó), dịch 'Tàu Sương Biển đã vài lần giao chiến với nó' hơi tối nghĩa vì 'nó' có thể bị hiểu nhầm là chỉ chiếc tàu.",
+      "suggestion": "Chiến hạm Lord Bruche — Tàu Sương Biển đã vài lần chạm trán với nó trong hai năm qua, chỉ huy của con tàu đó là một người Frost rất bảo thủ."
+    }
+  }
+}

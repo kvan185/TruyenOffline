@@ -1,0 +1,21 @@
+{
+  "id": 301,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟'",
+      "suggestion": "Đổi '毕竟' thành 'dù sao thì' hoặc 'xem như'."
+    },
+    "47": {
+      "issue": "Dịch cụm từ '木头，而更诡异之处则在于' thành 'gỗ chết tiệt' là thêm thắt sắc thái thô tục không có trong bản gốc.",
+      "suggestion": "đổi 'gỗ chết tiệt' thành 'gỗ mục'."
+    }
+  }
+}

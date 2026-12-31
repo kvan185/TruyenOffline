@@ -1,0 +1,85 @@
+{
+  "id": 165,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 3,
+  "flagged_count": 19,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Từ '总剧精要' trong tiếng Trung (thực tế gốc là 总纲精要) bị dịch nhầm thành 'Tổng Giám Tinh Yếu' hoặc sai chính tả.",
+      "suggestion": "Hiểu và thấu triệt Tổng Cương Tinh Yếu"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Từ 'di truyền' là từ ngữ sinh học hiện đại, không hợp văn phong kiếm hiệp tiên hiệp.",
+      "suggestion": "Mạnh Kỳ cảm thấy với việc bản thân mang Lôi Ngân và một phần truyền thừa của Lôi Thần, môn công pháp này có lẽ sẽ được gia cường thêm, biết đâu ngày sau còn có biến hóa."
+    },
+    "21": {
+      "issue": "Lỗi đánh máy '斟的了一下', dịch thoát ý nhưng 'đại phái' đôi khi dịch là đại tông phái sẽ mượt hơn, tuy nhiên dùng từ trong bài tạm ổn. Riêng 'đệ tử chính tông của đại phái' nghe hơi văn phong hiện đại lạm dụng chữ tông.",
+      "suggestion": "Cân nhắc một chút, Mạnh Kỳ không hề xa xỉ giữ lại quá nhiều Thiện Công. Rốt cuộc hắn không còn là đệ tử đại phái..."
+    },
+    "22": {
+      "issue": "“Thủ thông” là dịch sai nghĩa của “左手精通” (Tinh thông tay trái). Tả hữu tương phò dịch chưa thoát nghĩa 'tả hữu hỗ bác'.",
+      "suggestion": "Lần này, hắn chọn “Tinh thông tay trái” trị giá hai trăm Thiện Công, để chuẩn bị cho tương lai tả hữu hỗ bác, đao kiếm song tuyệt."
+    },
+    "23": {
+      "issue": "Lỗi chính tả bản dịch: '完今' trong CN bị lọt hoặc dính chữ, VI dịch '完今可以' thành lủng củng.",
+      "suggestion": "Chờ khi ngưng luyện xong, hắn còn một viên “Thiên Thị Địa Thính Hoàn” chưa dùng, hoàn toàn có thể thử mài giủa mở khiếu mũi..."
+    },
+    "24": {
+      "issue": "Lỗi dịch '一贫如洗' thành 'một bần như rửa' nghe rất kỳ quái và lạm dụng cấu trúc Hán Việt thô.",
+      "suggestion": "Nhìn số Thiện Công còn lại hai mươi một điểm, Mạnh Kỳ bỗng thấy đau lòng, sâu sắc cảm nhận được cảm giác từ đại phú đại quý đến cảnh tay trắng nghèo xơ xác, từ chín tầng mây rơi xuống bùn lầy."
+    },
+    "25": {
+      "issue": "Lọt chữ Hán 'mao' trong '黑色mao皮'.",
+      "suggestion": "Định thần lại, Mạnh Kỳ lặng lẽ lấy ra tấm da thú màu đen bí ẩn..."
+    },
+    "27": {
+      "issue": "Lỗi dịch '揭开真武大帝陨落之谜' ở đây dịch 'sự lạc mất' (trong khi các câu sau dịch 'tọa hóa', '陨落' là vẫn lạc/chết).",
+      "suggestion": "“Nhiệm vụ liên hoàn kích hoạt, giải mã bí ẩn về việc Chân Vũ Đại Đế vẫn lạc..."
+    },
+    "33": {
+      "issue": "Lỗi dịch '陨落' thành 'lạc mất' và '久久回不过神来' thành 'lâu lâu không thể hồi thần'.",
+      "suggestion": "Nhưng, từ nhiệm vụ liên hoàn mà Lục Đạo Luân Hồi Chi Chủ đưa ra, cái chết của Chân Vũ Đại Đế không hề đơn giản như mọi người nghĩ! Mạnh Kỳ chấn động cực độ, hồi lâu không thể định thần."
+    },
+    "34": {
+      "issue": "Lỗi đánh máy chữ Hán lọt '陨落之退', và cụm 'độc mộc nan đại' dịch giữ nguyên Hán Việt nghe cứng ngắc.",
+      "suggestion": "“Giải mã bí ẩn về cái chết của Chân Vũ Đại Đế... mấy bước cuối cùng phần lớn phải có thực lực Ngoại Cảnh mới hoàn thành được... nếu không dễ cây độc không thành rừng...” hoặc “nếu không một cây làm chẳng nên non...”"
+    },
+    "35": {
+      "issue": "Lỗi ngữ pháp cuối câu 'nghi hoặc càng thêm'.",
+      "suggestion": "...trong lòng càng thêm nghi hoặc."
+    },
+    "36": {
+      "issue": "Lỗi dùng từ 'am đường' (庵堂), 'thân tử' (thân thiết/chết).",
+      "suggestion": "Nếu nói họ gặp bất trắc, đã bỏ mình, vì vậy không tiến vào Luân Hồi, Mạnh Kỳ tuyệt đối không tin..."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '豪邁' trong bản Việt.",
+      "suggestion": "La Thắng Y đơn giản đứng ở đây, tựa như một ngọn núi, khí thế bức người, hào sảng tự phụ..."
+    },
+    "41": {
+      "issue": "Dùng từ 'đăng ký Nhân Bảng' không hợp cảnh giới võ hiệp, 'đăng thượng' ở đây là bước lên/lọt vào bảng.",
+      "suggestion": "Chân Định, không ngờ ngươi cũng đã lọt vào Nhân Bảng, quả thực khiến người ta kinh ngạc."
+    },
+    "45": {
+      "issue": "Cụm 'chừng mười lăm mười sáu tuổi' lặp từ 'thanh lãnh' ở vế sau ('thanh lãnh diễm lệ' và 'thanh lãnh thoát tục').",
+      "suggestion": "...kết hợp lại càng thêm lạnh lùng diễm lệ, không kém gì Giang Chỉ Vi và Cố Tiểu Tang, nàng khoác trên mình chiếc bạch y đơn giản, ôm cây thất huyền cầm cổ xưa, toát lên vẻ thoát tục."
+    },
+    "46": {
+      "issue": "Lỗi chính tả từ '表恃' trong bản gốc, tiếng Việt dịch 'Thần sắc' là đúng nhưng có thể mượt hơn.",
+      "suggestion": "Nàng sắc mặt hơi đổi, nhưng không lộ vẻ hoảng sợ..."
+    },
+    "48": {
+      "issue": "Dùng từ 'nghiêm trọng nhìn' nghe cứng và lậm cấu trúc Hán, nên dùng 'vẻ mặt ngưng trọng' hoặc 'nhìn chăm chú đầy cảnh giác'.",
+      "suggestion": "Một nam tử khác hơn ba mươi tuổi, mày mắt tinh anh, ban đầu hơi sững sờ, sắc mặt nhanh chóng trầm xuống, ánh mắt ngưng trọng nhìn hai người Mạnh Kỳ."
+    }
+  }
+}

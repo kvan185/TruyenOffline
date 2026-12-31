@@ -1,0 +1,49 @@
+{
+  "id": 175,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (顶着)",
+      "suggestion": "Chết tiệt, xui xẻo quá, vừa mới hết thời gian quan sát, lại phải đội cơn gió này đi bộ nửa tiếng đồng hồ mới về đến nhà..."
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung và giải thích thừa trong ngoặc",
+      "suggestion": "Nhưng vừa đi được hai bước, khóe mắt ông bắt gặp..."
+    },
+    "7": {
+      "issue": "Dịch cứng cấu trúc và cụm từ 'công việc là trên hết' không phù hợp ngữ cảnh",
+      "suggestion": "Gương mặt người canh gác trẻ tuổi của giáo hội có vẻ hơi khó xử, nhưng cuối cùng vẫn làm theo đúng nguyên tắc..."
+    },
+    "10": {
+      "issue": "Lỗi đánh dấu sao bị lọt (**) trong bản dịch",
+      "suggestion": "...nửa sau lại nằm ở bệnh viện dưỡng thương được..."
+    },
+    "12": {
+      "issue": "Lỗi đánh dấu sao bị lọt (**) trong bản dịch",
+      "suggestion": "...nhìn nghi ngờ vào chất lỏng bên trong..."
+    },
+    "17": {
+      "issue": "Dịch sai nghĩa từ '回去待着也挺好' (quay lại đó ở cũng khá tốt)",
+      "suggestion": "Thôi thì quay lại đó ở cũng tốt, có người để trò chuyện..."
+    },
+    "22": {
+      "issue": "Câu dịch bị rối cấu trúc 'mang theo chút tôn kính thầm kín' làm lệch nghĩa gốc 'trong ánh mắt... có sự kính trọng ẩn giấu'.",
+      "suggestion": "Trong ánh mắt của Người Thủ Vệ nhìn vị thuyền trưởng già phảng phất sự kính trọng."
+    },
+    "36": {
+      "issue": "Dùng từ 'hộ tống tâm trí' không chuẩn ngữ cảnh tu từ của tiểu설 huyền huyễn, '心智的加护' là sự gia cố/bảo vệ tâm trí.",
+      "suggestion": "Đến bước này, sự bảo hộ tâm trí và phước lành từ vị thần trí tuệ Rahm đã hoàn tất."
+    },
+    "42": {
+      "issue": "Thêm từ 'đến rợn người' không sát nghĩa bản gốc (ngoài đời chỉ là 'đặc biệt yên tĩnh').",
+      "suggestion": "Heidi không có nhà, ngôi biệt thự rộng lớn càng trở nên tĩnh mịch."
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'lènh'.",
+      "suggestion": "Cùng lúc đó, một con chim bồ câu trắng đang lướt nhanh qua những tòa nhà thấp lè tè, cũ kỹ của khu phố dưới."
+    }
+  }
+}

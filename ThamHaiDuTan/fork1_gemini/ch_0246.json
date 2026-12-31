@@ -1,0 +1,25 @@
+{
+  "id": 246,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '蠕' trong 'Nhật Luân蠕 Biến'",
+      "suggestion": "Nhật Luân Quanh Co / Nhật Luân Nguẩy"
+    },
+    "21": {
+      "issue": "Dùng từ 'Người búp bê' không tự nhiên bằng 'Con búp bê' hoặc 'Búp bê' trong ngữ cảnh này.",
+      "suggestion": "Nếu đây là một bức tranh sơn dầu, thì bức tranh ấy hẳn phải có một cái tên — Búp bê xinh đẹp đang lặng lẽ viết lách dưới ánh nắng chiều ấm áp."
+    },
+    "29": {
+      "issue": "Dịch '在脸上比划了一下' thành 'chỉ vào mặt mình' làm mất nghĩa mô tả động tác khua tay múa chân hoặc vẽ vời trên khuôn mặt.",
+      "suggestion": "Mỗi khi ông có việc dặn dò, ông đều có vẻ mặt như vậy, Alice khua tay múa mép trên mặt, dường như muốn mô phỏng lại thần thái của Duncan vừa rồi..."
+    },
+    "56": {
+      "issue": "Đại hải tặc lớn tiếng nói khẽ là mâu thuẫn từ ngữ (大海盗轻声说道).",
+      "suggestion": "“Chính là nó,” vị hải tặc lớn nhỏ tiếng nói khẽ -> “Chính là nó,” vị hải tặc khẽ nói"
+    }
+  }
+}

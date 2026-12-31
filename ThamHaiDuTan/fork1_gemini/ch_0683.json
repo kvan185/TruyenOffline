@@ -1,0 +1,45 @@
+{
+  "id": 683,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Hải琳娜 bị dịch thành Helena",
+      "suggestion": "Hải琳娜"
+    },
+    "23": {
+      "issue": "Tên riêng Ted Riel ở đây không khớp với Ted Lyle ở câu 34 (hoặc ngược lại). Cần thống nhất.",
+      "suggestion": "Ted Lyle"
+    },
+    "24": {
+      "issue": "Tên nhân vật 'Lucresia' bị dịch thành 'Lucresia' ở câu 24, nhưng ở câu 36 và 38 lại dịch là 'Lucrecia'. Cần thống nhất chính tả.",
+      "suggestion": "Lucrecia"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Tên riêng 'Cảng Gió Nhẹ' (đã dùng ở câu 23, 29) bị đổi thành 'cảng Thanh Phong' ở câu này.",
+      "suggestion": "Cảng Gió Nhẹ"
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi: CN là 卢恩 (Rune) nhưng VI dịch thành Duncan.",
+      "suggestion": "Đổi Duncan thành Rune."
+    },
+    "46": {
+      "issue": "Tên nhân vật không đồng nhất trong cùng chương (Lucrecia -> Lucrèce).",
+      "suggestion": "Đổi Lucrèce thành Lucrecia."
+    }
+  }
+}

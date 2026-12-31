@@ -1,0 +1,37 @@
+{
+  "id": 743,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (毕竟)",
+      "suggestion": "Tất nhiên chúng ta cũng phải thông cảm, dù sao chuyện này..."
+    },
+    "21": {
+      "issue": "Dùng từ 'tên' cho lính canh có vẻ mang sắc thái tiêu cực hoặc chợ búa không phù hợp với ngữ cảnh lực lượng trật tự.",
+      "suggestion": "Hai lính canh trẻ tuổi mặc đồ đen đang quét dọn..."
+    },
+    "29": {
+      "issue": "Câu dịch 'ít thứ gì sao' chưa mượt và chưa lột tả đúng ý mỉa mai của nguyên tác về việc nhân vật bị thủng phổi.",
+      "suggestion": "Thứ nhất, phổi anh giờ ít nhất có bảy lỗ thủng — bình thường anh bơm vào những cái lỗ đó ít thứ chắc."
+    },
+    "32": {
+      "issue": "Dùng từ 'bịt miệng lại' không chính xác với hành động khép miệng ngậm lại khi định nói.",
+      "suggestion": "...lập tức ngậm miệng lại và quay đầu."
+    },
+    "38": {
+      "issue": "Lỗi ngữ pháp 'Tôi sẽ bạn' hoặc 'Ta sẽ bạn', '我会...很好奇' trong tiếng Trung nghĩa là 'Ta rất tò mò về...'",
+      "suggestion": "Ta rất tò mò về ‘tình huống đặc biệt’ mà con nhắc tới..."
+    },
+    "41": {
+      "issue": "Cụm từ 'đúng như dự đoán' (正如预期/正如预料) không khớp với nghĩa gốc '不偏不倚' (chính xác, không lệch một ly).",
+      "suggestion": "đúng ngay tại, nằm không lệch một ly"
+    },
+    "43": {
+      "issue": "Dịch thiếu nhân vật 艾登 (Aidan) thành 'và Aidan', trong bản CN có 艾登.",
+      "suggestion": "Dưới sự dẫn đường của Tirian và Aidan..."
+    }
+  }
+}

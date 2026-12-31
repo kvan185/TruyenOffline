@@ -1,0 +1,93 @@
+{
+  "id": 109,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 4,
+  "flagged_count": 21,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'đôi mày xa xôi' dịch thô từ '远山眉' (viễn sơn mi - mày dài thanh tú như núi xa).",
+      "suggestion": "Tiểu Tử nhíu đôi mày thanh tú..."
+    },
+    "3": {
+      "issue": "Câu 'trên con đường võ đạo, cảnh sắc quả là khác biệt!' bị cụt nghĩa và cứng so với nguyên tác '看来风景' (có phong cảnh/đường đi hay để ngắm).",
+      "suggestion": "Mấy chục vạn năm... Tinh khí ý chí trường tồn... Mạnh Kỳ thực sự mở mang tầm mắt, xem ra phía trước con đường võ đạo còn có phong cảnh khác!"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Câu tiếng Trung bị lỗi lóc cóc '最的不是' và lặp từ '情绪', bản dịch dùng 'luyện qua' nghe lậm Hán Việt.",
+      "suggestion": "Trong Ma Phần, thứ đáng sợ nhất không phải tà ma, mà là ma khí xâm nhiễm khắp nơi. Kim Chung Tráo của hắn vận chuyển ngày càng tiêu hao tinh lực, dường như đang chịu sự tôi luyện của những cảm xúc tà ác, huyết tinh, sát lục, bi phẫn và tuyệt vọng."
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ '足' trong tiếng Trung.",
+      "suggestion": "Mạnh Kỳ dẫn Tiểu Tử đi trọn một canh giờ mới đến trước ngọn núi do thi thể Ma Chủ hóa thành."
+    },
+    "12": {
+      "issue": "Thiếu giới từ trước 'một chỉ chỉ' (từng con).",
+      "suggestion": "Sấm sét như rắn điện nhảy nhót khắp nơi, đánh tan hắc vụ, giáng xuống từng con tà ma..."
+    },
+    "18": {
+      "issue": "Cụm 'người luôn từ bi vì lòng' dịch sai ngữ pháp từ '慈悲为怀' (ôm ấp lòng từ bi).",
+      "suggestion": "Tránh cho Chân Định vốn mang lòng từ bi bị che mờ tâm trí, phạm phải tội phá giới."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Câu tiếng Việt bị ngắt đoạn thành hai câu sai ngữ pháp tại dấu chấm ('... Chúng đồng loạt...').",
+      "suggestion": "Giang Chỉ Vi quay đầu nhìn, thấy đó là bốn món bảo binh gồm đao, Thái Hoa kiếm,... chúng đồng loạt tỏa sáng rực rỡ..."
+    },
+    "42": {
+      "issue": "Dấu chấm đặt nhầm chỗ giữa câu điều kiện 'Nếu... Ma Phần,' và 'chính là bản thân các nàng...'; 'các người' nghe không phù hợp với văn phong khi nhắc đến đồng đội cùng nhóm như Chân Định, Tề Chính Ngôn.",
+      "suggestion": "Không biết tiểu hòa thượng và mọi người bây giờ ra sao rồi?"
+    },
+    "43": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng: 'bọt khí cuồn cuộn. Mùi tanh tưởi'",
+      "suggestion": "Một hồ máu đỏ thẫm, bọt khí cuồn cuộn cùng mùi tanh tưởi khó chịu, ngay cả tà ma gần đó cũng không dám lại gần."
+    },
+    "44": {
+      "issue": "Từ 'hóa' trong 'đỏ rực như hoa' dịch sai chữ 华 (huá - hoa quang/ánh sáng), đồng thời lỗi chính tả 'hồi phục著'.",
+      "suggestion": "Tề Chính Ngôn toàn thân rực ánh hồng quang, nửa chìm nửa nổi trong hồ, thở dốc hồi phục."
+    },
+    "45": {
+      "issue": "Cụm từ 'Vất hết bảo mệnh thủ đoạn' nghe rất thô và hiện đại.",
+      "suggestion": "Dùng hết các thủ đoạn bảo mệnh, hắn mới trốn được đến đây."
+    },
+    "47": {
+      "issue": "Lỗi ngắt câu bằng dấu chấm: 'ngoài ra ngoài mặt đất đen kịt. Không có gì cả.'; Dùng từ 'cỏ nước' chưa được tự nhiên bằng rong rêu hoặc thủy thảo.",
+      "suggestion": "Nơi đây không có đá, không có rong rêu, ngoại trừ mặt đất đen kịt ra thì chẳng có gì cả."
+    },
+    "49": {
+      "issue": "Dấu chấm thừa ở giữa câu: 'Điều khiến hắn ngạc nhiên là. Theo bước chân...'",
+      "suggestion": "Điều khiến hắn ngạc nhiên là theo bước chân hắn tiến lại, mấy đầu tà ma kia bỗng từ từ lùi lại, rồi quay đầu bỏ chạy."
+    },
+    "53": {
+      "issue": "Lỗi đánh máy/chính tả chữ 'hướng' thành 'húst' hoặc 'hướng' bị gõ sai dấu thành 'hút' ('hút về phía đỉnh núi').",
+      "suggestion": "Hắn lấy ra một bình thương dược của Hoán Hoa Kiếm Phái, vứt thẳng những viên thuốc bên trong, múc một ít nước hồ để dành, rồi lao vút về phía đỉnh núi."
+    },
+    "56": {
+      "issue": "Cụm 'Vừa thấy đỉnh núi' dịch thoát ý quá đà so với '眼看就要接近峰顶' (Mắt thấy sắp đến gần đỉnh núi).",
+      "suggestion": "Mắt thấy sắp đến gần đỉnh núi, Tiểu Tử bỗng dừng lại."
+    },
+    "57": {
+      "issue": "Cụm từ 'không dùng cách xưng hô không loại' (不类的大师称呼) dịch sai nghĩa chữ 不类 thành 'không loại'.",
+      "suggestion": "...không còn gọi là 'Đại sư' một cách xa lạ nữa."
+    },
+    "61": {
+      "issue": "Dùng từ 'tên ma tặc' chưa chuẩn cho '邪魔' (tà ma / ma vật), vì không phải đạo tặc.",
+      "suggestion": "Đừng lo, con ma vật kia tuy cường hãn..."
+    },
+    "62": {
+      "issue": "Cụm 'Bên vậy' sai ngữ pháp tiếng Việt, '眉心鼓胀' là mi tâm phồng lên chứ không phải giữa hai mày.",
+      "suggestion": "Nói rồi, mi tâm hắn phồng lên, thần thức phóng ra..."
+    },
+    "63": {
+      "issue": "Dùng 'tên ma tặc' cho '邪魔', 'sát ý tàn nhẫn' dịch từ '残忍之意' chưa mượt.",
+      "suggestion": "Quẹo qua một vách đá, Mạnh Kỳ nhìn thấy phía trước đứng một con ma vật, hình dáng tựa người, nhưng đôi mắt đỏ ngầu, tràn đầy vẻ tàn độc..."
+    },
+    "70": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    }
+  }
+}

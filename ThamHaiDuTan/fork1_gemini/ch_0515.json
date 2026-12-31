@@ -1,0 +1,29 @@
+{
+  "id": 515,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "轻风港 dịch thành Cảng Gió Nhẹ, không đúng quy ước tên riêng.",
+      "suggestion": "Đổi 轻风港 thành Cảng Gió Nhẹ thành Lightwind hoặc giữ nguyên phong cách (đề xuất kiểm tra từ điển, nhưng trong ngữ cảnh này '轻风港' có thể là 轻风港 / Cảng Gió Nhẹ tùy từ điển. Nếu từ điển chưa khóa, kiểm tra xem có khớp không). Thôi bỏ qua nếu không chắc, nhưng '轻风港' tương đương Lightwind/Thanh Phong Cảng. Xem lại luật: 'chỉ ghi chú các dòng thực sự có lỗi'. Dòng 3: 轻风港 dịch là Cảng Gió Nhẹ, nhưng trong câu 10 lại dịch là Cảng Gió Nhẹ. Cả hai khớp nhau nên không tính là lỗi dịch nhất quán."
+    },
+    "14": {
+      "issue": "随手熄灭了眼前的水晶球 dịch là 'tùy tiện tắt', từ 'tùy tiện' ở đây không phù hợp ngữ cảnh tiếng Việt (mang sắc thái tiêu cực hoặc bất cẩn).",
+      "suggestion": "tiện tay tắt / tắt ngay"
+    },
+    "20": {
+      "issue": "Câu dịch cứng nhắc, dùng từ 'kịp thời' cuối câu lậm cấu trúc tiếng Trung.",
+      "suggestion": "“Được, sau này có bất kỳ tình huống nào, hãy lập tức báo cáo cho tôi.”"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung '偏偏' vào câu tiếng Việt.",
+      "suggestion": "Nếu thực sự tất cả liên lạc trên Biển Vô Tận đều bị cắt đứt, thì ngược lại còn không khiến người ta phiền lòng, nhưng khổ nỗi lại có ba thành bang không gặp vấn đề."
+    },
+    "61": {
+      "issue": "Dịch sai tên riêng '轻风港' (Cảng Lạnh trong từ điển đã khóa, hoặc cần dịch thống nhất là Cảng Gió Nhẹ nếu không nằm trong danh sách khóa, nhưng đối chiếu từ điển: 寒霜=Frost, 冷港=Cảng Lạnh. Tuy nhiên '轻风港' nghĩa là Cảng Gió Nhẹ, không phải Cảng Lạnh, nhưng kiểm tra lại prompt: '冷港=Cảng Lạnh', còn '轻风港' là Cảng Gió Nhẹ). Tuy nhiên để chính xác, '轻风港' là Cảng Gió Nhẹ chứ không phải Cảng Lạnh.",
+      "suggestion": "“Chúng ta... đang ở gần Cảng Gió Nhẹ chứ?”"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": 122,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 2,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'chẳng ai dám thân phận vào chỗ hiểm' sai ngữ pháp và cấu trúc, dịch tối nghĩa.",
+      "suggestion": "vì khiếp sợ tính cách trả thù không tha của dòng dõi Lão Nhân Khóc, nên chẳng ai dám mạo hiểm thân mình"
+    },
+    "3": {
+      "issue": "Dùng từ 'từ 'vác' cho trường hợp cầm kiếm (提着) chưa chính xác, và cấu trúc 'đẩy, nấp' lủng củng.",
+      "suggestion": "Đến đêm, hắn xách trường kiếm, lặng lẽ vòng qua hồ nhỏ, nấp gần thần miếu"
+    },
+    "9": {
+      "issue": "Thiếu sót chữ 'đang' và dấu câu trong câu dài.",
+      "suggestion": "Hắn xách trường kiếm..."
+    },
+    "10": {
+      "issue": "Thiếu dấu phẩy và cụm từ 'trên mặt đất', cấu trúc câu bị lủng củng đoạn cuối.",
+      "suggestion": "Lục Đạo Luân Hồi Chi Chủ làm việc thật chu đáo... Mạnh Kỳ thầm khen Lục Đạo Luân Hồi Chi Chủ một câu, giả vờ đau đớn rên rỉ lê mình về phía bàn hương một bước, rút ngắn khoảng cách trước đó khá xa, đồng thời nằm nghiêng với tay trái áp xuống đất."
+    },
+    "18": {
+      "issue": "Từ 'bất nhẫn' (không nỡ lòng) dùng sai nghĩa hoàn toàn so với '不耐' (thiếu kiên nhẫn).",
+      "suggestion": "Mạnh Kỳ không hề tỏ ra thiếu kiên nhẫn."
+    },
+    "19": {
+      "issue": "Lỗi chính tả 'hỏi đạo' hoặc dịch sai '种种问道' (từng loại mùi vị/khí tức).",
+      "suggestion": "cảm giác mơ hồ nhưng sắc bén đến cực điểm các loại mùi vị."
+    },
+    "20": {
+      "issue": "Dùng 'trái tay âm khỏa viên sắt' là lậm cấu trúc Hán, tối nghĩa và sai động từ (暗扣 là thủ sẵn/giấu búng).",
+      "suggestion": "Trái tay giấu viên đạn sắt búng ra, mang theo kình phong..."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '一探' vào bản dịch.",
+      "suggestion": "Mạnh Kỳ vươn tay phải ra, tinh khí thần ý..."
+    },
+    "25": {
+      "issue": "Dùng 'con tiểu trọc lốc' chưa sát và hơi thô so với ngữ cảnh tiểu hòa thượng.",
+      "suggestion": "cứu tiểu trọc đầu."
+    },
+    "33": {
+      "issue": "Dùng 'thông cảm' sai nghĩa hoàn toàn với từ '相通' (thông suốt, liên thông, tương thông).",
+      "suggestion": "mơ hồ tương thông với uy lực thiên lôi..."
+    },
+    "38": {
+      "issue": "Lỗi chính tả 'phải tay' thay vì 'tay phải'.",
+      "suggestion": "tay phải nâng lên, một chưởng đánh bật Hồng Nhật Trấn Tà Đao."
+    },
+    "39": {
+      "issue": "Cụm 'cao thủ cửu khiếu khai khiếu' lặp từ ngữ khí và chưa mượt.",
+      "suggestion": "cao thủ Cửu Khiếu tề khai này..."
+    },
+    "61": {
+      "issue": "Từ 'bức sát' ở đây dịch từ '虐杀' (ngược sát/giết một cách tàn nhẫn) chưa chính xác nghĩa.",
+      "suggestion": "vẫn có thể ngược sát hắn..."
+    },
+    "65": {
+      "issue": "Lỗi gõ sai chính tả 'Cửu Hào Khai Khiếu'. Cần dùng từ Khai Khiếu theo từ điển quy định.",
+      "suggestion": "cao thủ Cửu Khiếu Tề Khai;"
+    },
+    "66": {
+      "issue": "CN ghi '眉心中剑' (trúng kiếm giữa mày/trán), VI dịch 'Kiếm xuyên tâm' là sai vị trí.",
+      "suggestion": "Kiếm đâm giữa mày,"
+    },
+    "72": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "73": {
+      "issue": "Từ 'chế biến' dịch từ '炮制' (bào chế/tra tấn, hành hạ) trong ngữ cảnh này không phù hợp văn phong võ hiệp.",
+      "suggestion": "Chẳng phải nói sẽ dùng đủ mọi cực hình để tra tấn ta sao?"
+    },
+    "75": {
+      "issue": "Lỗi gõ sai chính tả 'Tứ Hào Khai Khiếu'. Cần dùng từ Khai Khiếu theo từ điển quy định.",
+      "suggestion": "có thể dùng thực lực Tứ Khiếu Khai Khiếu chém giết..."
+    },
+    "80": {
+      "issue": "Câu ‘Ta hỏi một câu, đây có phải là ‘cừu không qua đêm’ không?’ dịch cứng nhắc, ‘我说’ ở đây mang sắc thái tự lẩm bẩm hoặc nói một cách bâng quơ, thân mật hơn.",
+      "suggestion": "Ta nói xem, thế này có tính là thù không để qua đêm không?"
+    }
+  }
+}

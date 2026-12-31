@@ -1,0 +1,37 @@
+{
+  "id": 456,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ 'hủy bỏ' không tự nhiên trong ngữ cảnh tiêu hủy vật phẩm",
+      "suggestion": "tiêu hủy"
+    },
+    "21": {
+      "issue": "Dịch nhầm đại từ quy chiếu '它们自己' (chúng tự biết) thành 'bản thân họ'",
+      "suggestion": "đôi khi ngay cả bản thân chúng cũng không biết bên trong sẽ trỗi dậy điều gì."
+    },
+    "25": {
+      "issue": "Dịch '媒介' thành 'trung gian' là chưa chuẩn xác trong ngữ cảnh siêu phàm/dị vật",
+      "suggestion": "bởi vì thứ anh cần không phải là tài liệu, mà là tìm ra 'phương tiện' (hoặc 'môi giới') phù hợp từ những vật phẩm dị giáo đó."
+    },
+    "26": {
+      "issue": "Dịch '姿态' (tư thái, hình thái/biểu hiện) thành 'thái độ' là lệch nghĩa",
+      "suggestion": "cùng một vật phẩm siêu phàm, 'hình thái' mà nó thể hiện trong mắt anh và trong mắt người bình thường có thể hoàn toàn khác biệt"
+    },
+    "33": {
+      "issue": "Tự ý dịch tên chủng tộc '幽邃猎犬' thành 'Hắc Hổ Hư Không' và '幽邃恶魔' thành 'quỷ Hắc Hổ', sai lệch hoàn toàn so với bản gốc",
+      "suggestion": "nhìn con Hắc Khuyển U Sâm đang bị Shirley kéo vào... Nó là một con Ác Ma U Sâm, mà cũng bị nhập xui được sao?"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '大惊小怪' chưa được dịch",
+      "suggestion": "Có gì mà phải làm ầm lên, trên tàu chẳng hay xảy ra chuyện này sao"
+    },
+    "36": {
+      "issue": "Lỗi gõ phím '晃**着' và dịch sai '幽邃' thành 'Hắc Hổ'",
+      "suggestion": "A Cẩu lập tức lắc cái đầu chó to đùng... giống như ‘ngôi sao’ giữa Linh Giới và U Sâm vậy"
+    }
+  }
+}

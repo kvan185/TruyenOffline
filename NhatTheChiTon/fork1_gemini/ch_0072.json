@@ -1,0 +1,45 @@
+{
+  "id": 72,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 4,
+  "flagged_count": 9,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '难忍'",
+      "suggestion": "đau đớn khó chịu"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '哑穴' và cấu trúc dịch thô '挟 kéo'.",
+      "suggestion": "trực tiếp phong bế huyệt câm của nàng và Doãn Hồng Bác, rồi kẹp lấy họ đi thẳng ra ngoài."
+    },
+    "35": {
+      "issue": "Dùng từ 'lạ gì' không chuẩn xác nghĩa của '难怪' (thảo nào / hèn chi).",
+      "suggestion": "Hèn chi mới bước vào tông sư đã dám thách thức Thôi Hủ!"
+    },
+    "36": {
+      "issue": "Còn sót từ Hán Việt '无 nại' cuối câu.",
+      "suggestion": "hết cách đối phó!"
+    },
+    "38": {
+      "issue": "Cụm 'xôn xao nhập nhĩ, chung cổ vỡ nát' lậm văn phong Hán Việt cứng nhắc, 'chung cổ' nên dịch thoáng nghĩa (chuông trống).",
+      "suggestion": "tiếng động ùa vào tai, chuông trống vỡ nát!"
+    },
+    "39": {
+      "issue": "Cụm 'vô che vô掩' sót chữ Hán '掩' và dịch thô.",
+      "suggestion": "Đao ý bùng phát, không chút che giấu, Mạnh Kỳ kỳ diệu thay lại nắm bắt được quỹ tích thanh kiếm Lạc Thanh đâm tới."
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "80": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '凝' trong câu dịch.",
+      "suggestion": "đông cứng lại phía sau lưng đám người."
+    },
+    "84": {
+      "issue": "Dịch '不胜感激' thành 'không biết nói gì hơn' chưa chuẩn xác và chưa đủ nghĩa thành kính/biết ơn sâu sắc.",
+      "suggestion": "Đa tạ hảo ý, vô cùng cảm kích, Thân Hầu bái thượng."
+    }
+  }
+}

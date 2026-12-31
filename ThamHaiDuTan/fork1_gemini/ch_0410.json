@@ -1,0 +1,37 @@
+{
+  "id": 410,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Dịch nhầm tên nhân vật '尼莫' (Nemo) thành '提莫' (Teemo).",
+      "suggestion": "Đổi '提莫' thành 'Nemo'."
+    },
+    "18": {
+      "issue": "Còn sót dấu '**'; Lọt ký hiệu markdown thô '**' vào giữa câu.",
+      "suggestion": "Xóa ký hiệu thừa, sửa thành 'đứng dậy khỏi giường'."
+    },
+    "21": {
+      "issue": "Dùng từ 'nhân viên bán hàng' cho quán rượu (酒馆店员和服务生) không phù hợp ngữ cảnh.",
+      "suggestion": "nhân viên phục vụ và bồi bàn"
+    },
+    "25": {
+      "issue": "Dùng từ 'nhân viên bán hàng' không phù hợp với quán rượu.",
+      "suggestion": "nhân viên"
+    },
+    "27": {
+      "issue": "Dùng từ 'nhân viên bán hàng' không phù hợp với quán rượu.",
+      "suggestion": "nhân viên"
+    },
+    "34": {
+      "issue": "Dùng 'cảnh sát' hơi hiện đại, trong thế giới giả tưởng có Người Thủ Vệ (守卫者) thì nên dùng 'trị an官' hoặc 'lực lượng trị an'.",
+      "suggestion": "lực lượng trị an"
+    },
+    "39": {
+      "issue": "Dịch '深陷紧张的眼睛' thành 'mắt căng thẳng, hốc hác' bị thêm thắt từ 'hốc hác' không có trong nguyên tác.",
+      "suggestion": "đôi mắt đong đầy vẻ căng thẳng"
+    }
+  }
+}

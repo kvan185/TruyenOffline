@@ -1,0 +1,21 @@
+{
+  "id": 270,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: 总觉得",
+      "suggestion": "Nhưng tôi luôn có cảm giác có chút bất an..."
+    },
+    "34": {
+      "issue": "Dịch sai từ '身份' (thân phận/thân thủ) thành 'tính cách'.",
+      "suggestion": "Thay 'tính cách' bằng 'thân phận'."
+    },
+    "37": {
+      "issue": "Bản dịch tiếng Việt bị thiếu một đoạn ngắn từ nguyên tác (在**躺了十一年 - nằm ở ... mười một năm).",
+      "suggestion": "Bổ sung vị trí vợ anh từng nằm vào câu văn cho trọn nghĩa."
+    }
+  }
+}

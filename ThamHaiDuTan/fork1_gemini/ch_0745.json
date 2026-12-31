@@ -1,0 +1,25 @@
+{
+  "id": 745,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "10": {
+      "issue": "Lỗi chính tả 'Thép Thép Trung Tướng'",
+      "suggestion": "Thành 'Trung Tướng Thép'"
+    },
+    "15": {
+      "issue": "Lỗi chính tả 'Thép Thép Trung Tướng'",
+      "suggestion": "Thành 'Trung Tướng Thép'"
+    },
+    "20": {
+      "issue": "Đồng thanh im lặng là từ dùng sai ngữ nghĩa (đồng thanh nghĩa là cùng cất tiếng nói, không thể đồng thanh im lặng).",
+      "suggestion": "Tirian và Agatha bất giác cùng lúc im lặng."
+    },
+    "40": {
+      "issue": "Hạm đội Thất Hương lạm dụng âm Hán Việt cho tên riêng",
+      "suggestion": "Hạm đội Mất Xứ"
+    }
+  }
+}

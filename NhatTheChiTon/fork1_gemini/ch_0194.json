@@ -1,0 +1,41 @@
+{
+  "id": 194,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Lặp cụm từ 'Tề Thiên Đại Thánh' do dịch thừa.",
+      "suggestion": "Đoạn cuối sửa thành: '...Tề Thiên Đại Thánh Tề Thiên Đại Thánh tu luyện có thể cũng là Bát Cửu Huyền Công.' thành '...Tề Thiên Đại Thánh Tôn Ngộ Không tu luyện có thể cũng là Bát Cửu Huyền Công.' hoặc lược bớt từ lặp."
+    },
+    "11": {
+      "issue": "Dùng từ 'hoặc' thay vì 'hoặc là' hoặc 'tốt hơn là' cho mượt văn.",
+      "suggestion": "Đoạn 'ngươi nếu tu luyện Bát Cửu Huyền Công, tốt nhất nên tìm kiếm...' sửa 'tốt nhất' thành 'hoặc là có thể'."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Thiếu đơn vị Thiện Công sau con số.",
+      "suggestion": "“Cửu Nhạc Cương Quyền” một nghìn không trăm hai mươi Thiện Công, phần còn lại vừa đủ đổi Nội Cảnh Thần Đan."
+    },
+    "44": {
+      "issue": "Dùng từ 'miệng rộng' nghe thô và lậm văn phong hiện đại/cụt lủn so với ngữ cảnh võ hiệp.",
+      "suggestion": "Hắn rất muốn hỏi có đổi pháp giả tử không? Nhưng nghĩ lại, đây là chuyện riêng tư của người khác, mình chỉ tình cờ gặp gỡ, tuyệt đối không thể nhiều lời."
+    },
+    "45": {
+      "issue": "Dịch '燃血焚灵大法' thành 'Nhiên Huyết Phẫn Linh Đại Pháp' bị sai chữ Phẫn (giận dữ) thành Phất/Phẫn, chuẩn nghĩa phải là Thi đốt linh hồn.",
+      "suggestion": "“Nhiệm vụ tử vong áp bách, đành phải đổi Nội Cảnh Thần Đan, tranh thủ lần sau đạt Thất Khiếu, nhưng ta sẽ ổn định nền tảng trước.” Trương Viễn Sơn lộ vẻ bất đắc dĩ, “Phần Thiện Công còn lại, ta muốn đổi ‘Nhiên Huyết Phần Linh Đại Pháp’."
+    },
+    "48": {
+      "issue": "Tên công pháp chưa nhất quán với câu 45.",
+      "suggestion": "Sau khi đổi “Nhiên Huyết Phần Linh Đại Pháp” một nghìn không trăm năm mươi Thiện Công và Nội Cảnh Thần Đan, còn lại ba mươi Thiện Công."
+    },
+    "61": {
+      "issue": "Cụm 'truyền âm vào mật đạo' dịch sai từ '传音入密' (truyền âm nhập mật).; Cụm 'là nhiệm vụ phối hợp' nghe hơi cứng, lậm cấu trúc.",
+      "suggestion": "lần này ta và Tề sư huynh thực hiện nhiệm vụ phối hợp."
+    }
+  }
+}

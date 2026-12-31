@@ -1,0 +1,29 @@
+{
+  "id": 184,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Dịch chưa sát nghĩa câu chửi thề gốc '神神叨叨嚷嚷个你X个锤子啊'",
+      "suggestion": "Lảm nhảm cái quần què gì thế!"
+    },
+    "14": {
+      "issue": "Dịch sai từ '亵渎' (báng bổ/xúc phạm) thành 'khiêu khích'",
+      "suggestion": "trở nên dị hình, trở nên vặn vẹo báng bổ"
+    },
+    "15": {
+      "issue": "Lỗi ngữ pháp tiếng Việt ở đầu câu",
+      "suggestion": "Đồ quái quỷ gì thế này!"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi (\"anh đánh nhau với họ\" trong khi Shirley là con gái, ở câu sau dịch đúng là \"tôi\").",
+      "suggestion": "Cậu đánh nhau với họ"
+    },
+    "40": {
+      "issue": "Dùng từ 'đánh đổ' cho đồ vật vô tri (đèn dầu) nghe chưa tự nhiên bằng 'làm đổ' hoặc 'hất đổ'.",
+      "suggestion": "Chiếc đèn dầu quý giá nhất trong nhà cũng bị làm đổ xuống đất, chụp đèn vỡ vụn khắp nơi."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 276,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 2,
+  "flagged_count": 12,
+  "flagged": {
+    "6": {
+      "issue": "Đại từ xưng hô lộn xộn ('Duncan chú?').",
+      "suggestion": "\"Chú Duncan?\""
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '悠扬' trong câu.",
+      "suggestion": "...hồi còi hơi thứ hai, vô cùng du dương và trang nghiêm."
+    },
+    "19": {
+      "issue": "Dịch sai chức vụ '主教' (Chủ giáo) thành 'Binh đoàn'.",
+      "suggestion": "\"Chủ giáo Valentine, Thẩm phán Fanna...\""
+    },
+    "20": {
+      "issue": "Cụm 'bảo tay' sai chính tả/từ vựng, trong bối cảnh giáp trụ phải là 'giáp tay' hoặc 'tấm chắn tay'.; Cụm 'xì xèo' không hợp ngữ cảnh âm thanh của hơi nước rò rỉ qua van áp suất.",
+      "suggestion": "tiếng xì xì của luồng khí"
+    },
+    "23": {
+      "issue": "Từ 'trên' thừa nghĩa trong 'lên tàu' (方舟 ở đây là cấu trúc công trình/thánh đường dạng phương舟/tàu khổng lồ, dịch 'lên phương thuyền' hoặc 'lên thuyền' tự nhiên hơn).",
+      "suggestion": "Đức Giáo Hoàng mời hai vị lên phương thuyền"
+    },
+    "25": {
+      "issue": "Câu dịch cứng, lậm cấu trúc Trung Quốc.",
+      "suggestion": "Trong nghi lễ có phần này sao?"
+    },
+    "47": {
+      "issue": "Dịch nhầm từ '圣徒' (Thánh đồ/Thánh giả) thành 'Thánh tử đạo'.",
+      "suggestion": "Thánh đồ Valentine, và Thánh đồ Fanna."
+    },
+    "48": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'nàng' (ở các câu trước) sang 'cô', và xưng hô 'chúng thần' không phù hợp với văn cảnh.",
+      "suggestion": "Bệ hạ, Fanna nhanh chóng thu lại những nghi hoặc trong lòng, chỉnh đốn thần thái rồi cùng Giám mục Valentine cúi đầu hành lễ. Sau khi hành lễ xong, nàng mới khẽ ngẩng mắt lên, cẩn trọng mở lời: “Ngài triệu kiến chúng tôi đến đây, là vì…”"
+    },
+    "51": {
+      "issue": "Dịch sai từ '火盆' (chậu lửa/lư đồng đốt than) thành 'lư' (thường chỉ lư hương cúng bái).",
+      "suggestion": "...dưới ánh lửa từ vài chiếc chậu lửa, nụ cười của bà dường như ẩn chứa vài ý tứ sâu xa..."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "66": {
+      "issue": "Hải琳娜在前面被译为'Hải琳娜',此处直接出现'Helena' lọt tiếng Anh.",
+      "suggestion": "Hải琳娜"
+    },
+    "67": {
+      "issue": "Cụm 'có mặt tại trường' là văn phong cứng nhắc, dịch thừa từ '现场'.",
+      "suggestion": "Hai vị Thánh đồ nhìn nhau ngơ ngác."
+    }
+  }
+}

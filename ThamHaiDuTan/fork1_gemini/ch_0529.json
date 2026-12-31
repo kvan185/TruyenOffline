@@ -1,0 +1,49 @@
+{
+  "id": 529,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 6,
+  "flagged_count": 10,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tiếng Việt ('Jừa rồi').",
+      "suggestion": "\"Vừa rồi?\""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán ('一脸茫然') chưa được dịch.",
+      "suggestion": "...chỉ có Fanna là ngơ ngác — cô vốn là người rèn luyện thể chất, không hiểu mấy thủ đoạn của đám chuyên gia tâm lý này."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Trung và tiếng Việt trong tên riêng (Taran艾尔)",
+      "suggestion": "Taran El"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Trung và tiếng Việt trong tên riêng (Taran艾尔)",
+      "suggestion": "Taran El"
+    },
+    "34": {
+      "issue": "Dịch cụm '随风而至的寒冷打断了他的思考' (cơn lạnh theo gió kéo đến đã ngắt quãng suy nghĩ của anh) thành 'xua tan' là sai nghĩa gốc (cơn gió ngắt quãng/gián đoạn tư duy chứ không phải làm tan biến sự suy nghĩ).",
+      "suggestion": "cơn lạnh theo gió thổi tới đã cắt đứt mạch suy nghĩ của anh."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Trung và tiếng Việt trong tên riêng (Taran艾尔)",
+      "suggestion": "Taran El"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn lẫn tiếng Trung và tiếng Việt trong tên riêng (Taran艾尔)",
+      "suggestion": "Taran El"
+    },
+    "39": {
+      "issue": "Nhân vật xưng hô 'đợi chúng tôi gặp nhau' là chưa chuẩn vì đây là cuộc trò chuyện riêng giữa Duncan và Lucrecia (chỉ hai người), dùng 'chúng tôi' ở đây làm lệch chủ thể.",
+      "suggestion": "đợi chúng ta gặp nhau ở thế giới thực rồi tính"
+    },
+    "43": {
+      "issue": "Lỗi dịch tên riêng/thuật ngữ: 太阳熄灭 bị dịch thành Mặt Trời Đen, nguyên nghĩa là mặt trời tắt.",
+      "suggestion": "Có lẽ là do ảnh hưởng của việc mặt trời tắt sau khi tắt..."
+    },
+    "60": {
+      "issue": "Bản tiếng Trung bị khuyết chữ ở cuối câu ('病房的' + thiếu danh từ như 床上/角落...), dẫn đến bản dịch tiếng Việt phải tự chế thêm chữ 'trên giường bệnh'.",
+      "suggestion": "Kiểm tra lại nguyên tác tiếng Trung xem có bị thiếu sót chữ không."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 277,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 8,
+  "flagged_count": 12,
+  "flagged": {
+    "12": {
+      "issue": "Đại từ nhảy ngôi: CN dùng '你' (cô), VI dịch là 'cô' nhưng các câu trước Valentine xưng anh gọi Fanna là cô, câu này đổi thành 'Cô lùi hai bước đó là thật sao?' (Fanna là nữ, Valentine là nam, ở đây V đang hỏi Fanna, nhưng xưng hô 'cô' cho cả hai hướng hoặc lẫn lộn).",
+      "suggestion": "\"Cậu lùi hai bước đó là thật à?\" / hoặc kiểm tra lại xưng hô nam nữ cho phù hợp."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: 'tổng觉得... bà ấy dường như ẩn chứa một ý đồ sâu xa.'",
+      "suggestion": "\"tôi vẫn cảm thấy... bà ấy dường như ẩn chứa một ý đồ sâu xa.\""
+    },
+    "15": {
+      "issue": "Dịch sai lệch nghĩa câu gốc: '风暴另有眷顾' (cơn bão lại có sự chiếu cố/ân sủng khác dành cho cô) -> 'cơn bão sẽ ban phước cho một nơi khác'.",
+      "suggestion": "\"cơn bão lại có sự ưu ái khác dành cho cô\""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '昏暗' trong câu dịch.",
+      "suggestion": "giữa ánh lửa mờ ảo"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '昏暗' trong câu dịch.",
+      "suggestion": "toàn bộ không gian mờ ảo"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi từ 'bà' (ở các câu 26, 27, 28, 29) sang 'Hải琳娜' (tên Hán Việt của Helena, trong khi các đoạn trước dùng Helena).",
+      "suggestion": "trước mắt Helena"
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi từ 'bà' sang 'cô'.",
+      "suggestion": "Cuối cùng, bà dừng bước trước một chiếc cột khổng lồ."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi từ 'bà' sang 'Hải琳娜'.",
+      "suggestion": "Helena đăm đăm nhìn chiếc trụ ấy hồi lâu..."
+    },
+    "36": {
+      "issue": "Đại từ nhảy ngôi từ 'bà' sang 'cô'.",
+      "suggestion": "...Helena khẽ thán phục..."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

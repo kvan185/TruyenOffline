@@ -3,7 +3,12 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { applyThemeToDocument, loadReaderSettings } from '@/lib/readingProgress';
+import {
+  ReaderTheme,
+  applyDisplayPrefsToDocument,
+  cycleReaderTheme,
+  loadReaderSettings,
+} from '@/lib/readingProgress';
 import { ReaderUser, fetchCurrentUser, getCachedUser } from '@/lib/userSession';
 import { runWhenIdle } from '@/lib/idle';
 
@@ -18,49 +23,82 @@ interface SiteHeaderProps {
   novels: HeaderNovelItem[];
 }
 
+const THEME_NAMES: Record<ReaderTheme, string> = {
+  ivory: 'Giấy Ngà',
+  eink: 'E-Ink',
+  light: 'Sáng',
+  dark: 'OLED Đêm',
+};
+
+const THEME_ICONS: Record<ReaderTheme, string> = {
+  ivory: '📜',
+  eink: '📄',
+  light: '☀',
+  dark: '🌙',
+};
+
 export default function SiteHeader({ novels }: SiteHeaderProps) {
   const router = useRouter();
   const pathname = usePathname();
   const dropdownRef = useRef<HTMLDivElement | null>(null);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const toastTimerRef = useRef<number | null>(null);
 
   const [query, setQuery] = useState('');
   const [user, setUser] = useState<ReaderUser | null>(null);
   const [novelMenuOpen, setNovelMenuOpen] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
+  const [theme, setTheme] = useState<ReaderTheme>('ivory');
+  const [isOnline, setIsOnline] = useState(true);
+  const [offlineOnly, setOfflineOnly] = useState(false);
+  const [themeToast, setThemeToast] = useState<string | null>(null);
 
   useEffect(() => {
-    const syncTheme = () => {
+    const syncPrefs = () => {
       const s = loadReaderSettings();
-      applyThemeToDocument(s.theme);
+      setTheme(s.theme);
+      setOfflineOnly(s.offlineOnly);
+      applyDisplayPrefsToDocument(s);
     };
     const syncAuth = () => {
       setUser(getCachedUser());
     };
+    const syncOnline = () => {
+      setIsOnline(typeof navigator !== 'undefined' ? navigator.onLine : true);
+    };
 
-    syncTheme();
+    syncPrefs();
     syncAuth();
+    syncOnline();
+
     // Verify session silently in the background after initial text paint
     const cancelIdleAuth = runWhenIdle(() => {
-      void fetchCurrentUser().then((u) => setUser(u));
+      if (!loadReaderSettings().offlineOnly && navigator.onLine) {
+        void fetchCurrentUser().then((u) => setUser(u));
+      }
     }, 1800);
 
-    window.addEventListener('reader-settings-changed', syncTheme);
+    window.addEventListener('reader-settings-changed', syncPrefs);
     window.addEventListener('reader-auth-changed', syncAuth);
+    window.addEventListener('online', syncOnline);
+    window.addEventListener('offline', syncOnline);
     return () => {
       cancelIdleAuth();
-      window.removeEventListener('reader-settings-changed', syncTheme);
+      window.removeEventListener('reader-settings-changed', syncPrefs);
       window.removeEventListener('reader-auth-changed', syncAuth);
+      window.removeEventListener('online', syncOnline);
+      window.removeEventListener('offline', syncOnline);
+      if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
     };
   }, []);
 
   useEffect(() => {
     setNovelMenuOpen(false);
+    setMobileSearchOpen(false);
     document.documentElement.removeAttribute('data-chrome-stage');
   }, [pathname]);
 
-  // Progressive 2-stage scroll hide:
-  // Stage 0: both Header + Reader Bar visible
-  // Stage 1: Header hides first, Reader Bar glides up to top edge
-  // Stage 2: Reader Bar also hides for 100% full-screen reading
+  // Progressive 2-stage scroll hide (paused cleanly in Page-Turn E-Reader mode via data-page-mode):
   useEffect(() => {
     let lastY = window.scrollY;
     let downAccum = 0;
@@ -80,6 +118,7 @@ export default function SiteHeader({ novels }: SiteHeaderProps) {
     };
 
     const onScroll = () => {
+      if (document.documentElement.getAttribute('data-page-mode') === 'true') return;
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(() => {
@@ -139,8 +178,20 @@ export default function SiteHeader({ novels }: SiteHeaderProps) {
     e.preventDefault();
     const trimmed = query.trim();
     if (!trimmed) return;
+    setMobileSearchOpen(false);
     router.push(`/tim-kiem?q=${encodeURIComponent(trimmed)}`);
   };
+
+  const handleCycleTheme = () => {
+    const next = cycleReaderTheme();
+    setTheme(next);
+    setThemeToast(`Giao diện: ${THEME_NAMES[next]}`);
+    if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = window.setTimeout(() => setThemeToast(null), 1400);
+  };
+
+  const netLabel = offlineOnly ? 'Offline' : isOnline ? '● Online' : 'Cache';
+  const netClass = offlineOnly ? 'is-off' : isOnline ? 'is-on' : 'is-cache';
 
   return (
     <header className="site-header">
@@ -186,18 +237,18 @@ export default function SiteHeader({ novels }: SiteHeaderProps) {
                   ))
                 )}
                 <Link
-                  href="/"
+                  href="/offline"
                   role="menuitem"
                   className="novel-dropdown-all"
                   onClick={() => setNovelMenuOpen(false)}
                 >
-                  Xem toàn bộ tủ truyện →
+                  ⬇ Mở Kho Đọc Offline →
                 </Link>
               </div>
             )}
           </div>
 
-          <form onSubmit={handleSearch} className="header-search" role="search">
+          <form onSubmit={handleSearch} className="header-search header-search-desktop" role="search">
             <input
               type="search"
               value={query}
@@ -212,6 +263,42 @@ export default function SiteHeader({ novels }: SiteHeaderProps) {
         </div>
 
         <div className="header-right-group">
+          <Link
+            href="/offline"
+            className={`header-net-pill ${netClass} ${pathname === '/offline' ? 'active' : ''}`}
+            title="Kho đọc Offline & Tối ưu Pin"
+          >
+            {netLabel}
+          </Link>
+
+          <button
+            type="button"
+            className="header-icon-btn show-mobile-only"
+            onClick={() => {
+              setMobileSearchOpen((v) => {
+                const next = !v;
+                if (next) {
+                  setTimeout(() => searchInputRef.current?.focus(), 60);
+                }
+                return next;
+              });
+            }}
+            aria-label="Tìm kiếm truyện"
+            title="Tìm kiếm"
+          >
+            🔍
+          </button>
+
+          <button
+            type="button"
+            className="header-icon-btn"
+            onClick={handleCycleTheme}
+            aria-label={`Đổi màu nền (hiện tại: ${THEME_NAMES[theme]})`}
+            title={`Đổi giao diện 1 chạm (${THEME_NAMES[theme]})`}
+          >
+            <span aria-hidden="true">{THEME_ICONS[theme]}</span>
+          </button>
+
           {user ? (
             <Link href="/profile" className="header-user-name" title={user.email}>
               {user.isVip ? '★ ' : ''}
@@ -227,6 +314,28 @@ export default function SiteHeader({ novels }: SiteHeaderProps) {
           )}
         </div>
       </div>
+
+      {mobileSearchOpen && (
+        <div className="shell header-mobile-search-drawer">
+          <form onSubmit={handleSearch} className="header-search header-search-mobile" role="search">
+            <input
+              ref={searchInputRef}
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Tìm tên truyện, tác giả, số chương..."
+              aria-label="Tìm kiếm truyện hoặc chương"
+            />
+            <button type="submit">Tìm</button>
+          </form>
+        </div>
+      )}
+
+      {themeToast && (
+        <div className="quick-toast" role="status" aria-live="polite">
+          {themeToast}
+        </div>
+      )}
     </header>
   );
 }

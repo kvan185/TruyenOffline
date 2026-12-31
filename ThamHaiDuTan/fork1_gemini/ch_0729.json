@@ -1,0 +1,41 @@
+{
+  "id": 729,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 3,
+  "flagged_count": 8,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '明明'",
+      "suggestion": "Chúng ta rõ ràng đã tiêu diệt hết tất cả những con quỷ xuất hiện từ Cửa Đen..."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '狰狞'",
+      "suggestion": "một hộp sọ khổng lồ lơ lửng, phủ đầy những gai xương dữ tợn đáng sợ —"
+    },
+    "20": {
+      "issue": "Cụm 'trực tiếp đập nát đầu con quỷ vào trong lồng ngực' nghe chưa tự nhiên và hơi kỳ về vật lý (đầu không thể đập nát 'vào' lồng ngực).",
+      "suggestion": "trực tiếp đánh lún cả đầu con quỷ vào trong lồng ngực!"
+    },
+    "23": {
+      "issue": "Cụm 'Lẽ ra cô vẫn tưởng' chưa sát nghĩa với chữ '之前还以为' (vốn dĩ trước đó còn tưởng rằng).",
+      "suggestion": "Vốn dĩ trước đó cô còn tưởng vị lão tiên sinh nho nhã, ôn hòa này là người bình thường nhất trên Tàu Mất Tích… Hóa ra trên thuyền của cha cô không có lấy một người bình thường sao?!"
+    },
+    "29": {
+      "issue": "Dùng từ 'nữ tỳ' và 'chúng mình' chưa phù hợp với giọng điệu bề trên quở trách cấp dưới/tu sĩ trong ngữ cảnh này.",
+      "suggestion": "Tập trung vào, sơ, chúng ta đang ở lãnh địa của quỷ."
+    },
+    "35": {
+      "issue": "Cụm 'vực thẳm u tối' dịch chưa sát nghĩa gốc '幽邃的那一侧' (phía u sâu / phía U Thúy).",
+      "suggestion": "Mọi dấu hiệu đều cho thấy hòn đảo “Thánh địa” này đang nhanh chóng lệch khỏi chiều không gian thực tại, và đang “chìm” về phía U Sâu, sự biến đổi này rõ ràng có liên quan đến hành động của thuyền trưởng."
+    },
+    "49": {
+      "issue": "Từ ‘跃迁’ trong bối cảnh khoa huyễn/cổ thần thường dịch là ‘Nhảy cóc’ hoặc ‘Bước nhảy không gian’, dịch ‘Viên chuyển’ sai nghĩa hoàn toàn.",
+      "suggestion": "【Bước nhảy đã kết thúc】"
+    }
+  }
+}

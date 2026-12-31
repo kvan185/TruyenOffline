@@ -1,0 +1,65 @@
+{
+  "id": 697,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '猛地' trong câu tiếng Việt",
+      "suggestion": "Duncan lặp lại nhẹ nhàng cụm từ ấy, rồi bỗng nhiên, dường như cảm nhận được điều gì, anh ngẩng phắt đầu nhìn vào bên trong cánh cửa lăng mộ."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '摆' trong câu tiếng Việt",
+      "suggestion": "Helena và những người khác lập tức căng thẳng thần kinh, Fanna thì vô thức hơi rướn người về phía trước, thủ thế sẵn sàng — sau khi Lăng Mộ của Vị Vua Vô Danh đã xuất hiện những dấu hiệu bất thường rõ rệt, “người canh mộ” bước ra từ lăng mộ này hiển nhiên không còn an toàn nữa."
+    },
+    "23": {
+      "issue": "Cụm từ 'Người canh mộ lăng mộ' lặp từ lăng mộ không tự nhiên.",
+      "suggestion": "Người canh lăng chậm rãi gật đầu."
+    },
+    "25": {
+      "issue": "Cụm từ 'người canh mộ lăng mộ' lặp từ lăng mộ.",
+      "suggestion": "người canh lăng lộ ra ngoài lớp băng gạc"
+    },
+    "26": {
+      "issue": "Cụm từ 'người canh mộ lăng mộ' lặp từ lăng mộ.",
+      "suggestion": "Người canh lăng im lặng"
+    },
+    "28": {
+      "issue": "Cụm từ 'người canh mộ lăng mộ' lặp từ lăng mộ.",
+      "suggestion": "người canh lăng lại mở miệng lần nữa"
+    },
+    "30": {
+      "issue": "Dùng từ 'vệ sĩ lăng mộ' không khớp với các câu trước gọi là 'người canh mộ' (守墓人).",
+      "suggestion": "Người canh mộ lần này không đáp lời."
+    },
+    "35": {
+      "issue": "Dùng từ 'Vệ sĩ lăng mộ' không đồng nhất.",
+      "suggestion": "Người canh mộ từ từ quay đầu"
+    },
+    "38": {
+      "issue": "Dùng từ 'Vệ sĩ lăng mộ' không đồng nhất.",
+      "suggestion": "Người canh mộ không có ý định trả lời"
+    },
+    "39": {
+      "issue": "Dùng 'tên vệ sĩ' mang sắc thái hơi thô, và đại từ 'hắn' cho邓肯 ở cuối câu chưa chuẩn ngôi (Duncan đang tự mình quay đầu nói với Fanna).",
+      "suggestion": "Duncan nhìn sâu vào người canh mộ ấy, bước lên trước, rồi trước khi bước vào đường hầm, anh hơi quay đầu lại, nhẹ nhàng gật đầu với Fanna đang đứng bất an tại chỗ..."
+    },
+    "41": {
+      "issue": "Dùng từ 'chết chóc' chưa chính xác với ngữ cảnh '死寂' (tịch mịch/sự tĩnh lặng chết chóc).",
+      "suggestion": "một thứ tĩnh lặng kỳ dị bao trùm từ bốn phía."
+    },
+    "48": {
+      "issue": "Cụm 'tầm mắt dư thừa' là dịch thô từ '余光' (khóe mắt/tầm nhìn dư quang).",
+      "suggestion": "nhưng ngay khi hắn chuẩn bị hỏi thêm điều gì, khóe mắt anh chợt bắt gặp thứ gì đó, cắt đứt dòng suy nghĩ—"
+    },
+    "49": {
+      "issue": "Cụm 'đội bóng mờ' là lỗi đánh máy hoặc dịch sai từ '朦胧身影' (bóng hình mơ hồ).",
+      "suggestion": "một tốp bóng người mờ ảo cũng khoác áo choàng trắng bỗng nhiên hiện ra, đang bước đi về phía xa."
+    },
+    "52": {
+      "issue": "Cụm 'sự gập ghềnh, sai lệch' không hợp ngữ cảnh '折叠错乱' (sự gấp nếp hỗn loạn/sai lệch).",
+      "suggestion": "sự uốn nếp và sai lệch của dòng thời gian đang cuộn ngược về nguồn cội..."
+    }
+  }
+}

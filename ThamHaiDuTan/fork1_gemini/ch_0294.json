@@ -1,0 +1,41 @@
+{
+  "id": 294,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi chính tả \"chứa\" từ \"bán\" (cơ khí) thay vì \"bản\" trong \"thép đúc\".",
+      "suggestion": "thép đúc bản"
+    },
+    "34": {
+      "issue": "Dùng 'quản gia' không khớp với '看守人' (người canh gác/trông coi) ở các câu trước.",
+      "suggestion": "Đổi 'lão quản gia' thành 'người canh gác già' hoặc 'lão gác cửa'."
+    },
+    "42": {
+      "issue": "Dùng lẫn lộn danh xưng 'quản gia' và 'lão看守' (lão gác cửa/lão canh gác)",
+      "suggestion": "Trên chiếc ghế đối diện, lão gác cửa với khí chất u ám lặng lẽ nhìn chằm chằm vào kẻ tà giáo đã hoàn toàn tắt thở, mặt không đổi sắc, lẩm bẩm."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (狼狈) vào câu dịch tiếng Việt; Dùng lẫn lộn danh xưng 'quản ngục' trong khi bản gốc là '看守' (người canh gác)",
+      "suggestion": "“Thật vô dụng… Chỉ hai kẻ dị đoan mà đã khiến ta nhếch nhác đến thế, rốt cuộc chẳng hỏi được gì,” lão gác cửa lẩm bẩm, bước qua xác người khổng lồ nằm trên sàn và xác thứ hai trên ghế, xách súng săn tiến về phía cánh cửa gỗ của căn chòi, “Bên ngoài còn hai mối phiền phức, hy vọng vẫn kịp.”"
+    },
+    "51": {
+      "issue": "Lặp từ 'chằm chằm'",
+      "suggestion": "Lão không lên tiếng, chỉ trân trân nhìn cánh cửa gỗ cũ kỹ, tối sẫm."
+    },
+    "52": {
+      "issue": "Dùng trạng từ 'có' chưa mượt",
+      "suggestion": "Tiếng gõ cửa kiên nhẫn vang lên."
+    },
+    "58": {
+      "issue": "Dùng lẫn lộn danh xưng 'quản ngục'",
+      "suggestion": "Lão gác cửa từ từ giơ súng săn lên, ngắm qua cánh cửa vào bóng dáng mờ ảo bên ngoài."
+    },
+    "61": {
+      "issue": "Từ 'vặn vẹo' dịch từ '扭曲' nghe chưa mượt trong văn cảnh miêu tả không gian/ánh sáng.",
+      "suggestion": "Một vầng sao rực rỡ mà kỳ dị ập thẳng vào mặt."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 334,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "17": {
+      "issue": "Đại từ nhảy ngôi và dịch sai nghĩa 侍从 (người hầu/tân bộc thay vì đệ tử).",
+      "suggestion": "“Người hầu mới” lên tiếng, giọng run rẩy. Anh ta đã không còn nhớ nổi..."
+    },
+    "22": {
+      "issue": "Dùng từ 'đệ tử' cho nhân vật làm đầy tớ/người hầu trong bối cảnh này là sai nghĩa.",
+      "suggestion": "Đổi 'Đệ tử mới' thành 'Người hầu mới' hoặc 'Tân bộc' cho đồng nhất với các câu sau (như câu 25 'đội đồng phục đệ tử' -> 'đồng phục người hầu')."
+    },
+    "24": {
+      "issue": "Dùng từ 'đệ tử mới' không phù hợp với ngữ cảnh quản gia và người hầu.",
+      "suggestion": "Đổi 'đệ tử mới' thành 'người hầu mới'."
+    },
+    "25": {
+      "issue": "Dùng từ 'đệ tử' không đúng ngữ cảnh người hầu.",
+      "suggestion": "Đổi 'bộ đồng phục đệ tử' thành 'bộ trang phục người hầu'."
+    },
+    "37": {
+      "issue": "Đại từ chỉ ngôi không nhất quán trong đoạn (đang dùng 'hắn' ở các câu trước, chuyển sang 'anh ta' ở câu này).",
+      "suggestion": "Đổi 'anh ta' thành 'hắn' để duy trì sự nhất quán về đại từ."
+    },
+    "56": {
+      "issue": "Lọt tiếng Anh (geticulate)",
+      "suggestion": "vừa nói vừa khoa tay múa chân"
+    }
+  }
+}

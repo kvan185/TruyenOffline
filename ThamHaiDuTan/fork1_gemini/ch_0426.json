@@ -1,0 +1,85 @@
+{
+  "id": 426,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 121,
+  "auto_qc_count": 1,
+  "flagged_count": 19,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi dùng từ: 'con hành lang' nên đổi thành 'căn hành lang' hoặc 'đoạn hành lang' vì đi với 'tối tăm đầy sương mù'.",
+      "suggestion": "giống như đoạn hành lang tối tăm đầy sương mù trước mắt"
+    },
+    "4": {
+      "issue": "Dịch chưa sát: '老人' là cụ ông / lão nhân, dịch là 'Người đàn ông già' nghe hơi lủng củng so với danh xưng 'lão quỷ' ở các câu sau.",
+      "suggestion": "Lão nhân lưng còng bước đi lảo đảo"
+    },
+    "11": {
+      "issue": "Dịch chưa mượt: 'chất lỏng đen ngòm' trong khi bản gốc là '黑色物质' (chất vật chất màu đen / vật chất đen).",
+      "suggestion": "cùng với khói và vật chất màu đen cuồn cuộn giữa những mảnh đá"
+    },
+    "32": {
+      "issue": "Đại từ xưng hô 'Ta' không nhất quán với các đoạn khác dùng 'Anh'",
+      "suggestion": "Tôi hiểu rồi!"
+    },
+    "33": {
+      "issue": "Đại từ xưng hô 'Ngươi' không phù hợp với ngữ cảnh hội thoại hiện đại giữa Lawrence và Martha",
+      "suggestion": "Cậu hiểu cái gì chứ?!"
+    },
+    "47": {
+      "issue": "Dùng không nhất quán tên riêng 'Vệ Binh Hoàng Hậu' (ở câu 50 cũng vậy), trong khi các câu trước đã dịch chuẩn là 'Vệ binh Nữ hoàng'.",
+      "suggestion": "Vệ binh Nữ hoàng"
+    },
+    "49": {
+      "issue": "Dùng từ 'bom' cho bối cảnh chiến đấu mang màu sắc kỳ huyễn/cổ điển có vẻ hiện đại hóa quá mức, nguyên tác là 爆破组 (tổ bộc phá / đội phá công sự).",
+      "suggestion": "Đội bộc phá! Tiến lên!"
+    },
+    "50": {
+      "issue": "Nhất quán lại tên riêng 'Vệ binh Nữ hoàng'.",
+      "suggestion": "Lawrence, đang nấp bên cạnh trận địa của Vệ binh Nữ hoàng..."
+    },
+    "56": {
+      "issue": "Dùng từ 'bom' không phù hợp ngữ cảnh bộc phá công sự cổ.",
+      "suggestion": "Nhóm bộc phá đang tiếp cận cánh cổng gai dọc theo rìa chiến trường đã bị phát hiện."
+    },
+    "57": {
+      "issue": "Dùng từ 'thiết bị phá bom'.",
+      "suggestion": "Một loạt đạn xé toạc hệ thống cống, vài người lính mang thiết bị bộc phá ngã gục trong rãnh nước chỉ trong chớp mắt."
+    },
+    "58": {
+      "issue": "Dùng từ 'nhóm phá bom'.",
+      "suggestion": "Nhưng gần như cùng lúc đó, một tổ bộc phá khác đã chui vào rãnh nước ẩn ở phía đối diện của đại sảnh..."
+    },
+    "59": {
+      "issue": "Dùng từ 'nhóm phá bom'.",
+      "suggestion": "Họ cũng bị phát hiện — tổ bộc phá thứ hai gục ngã ở khoảng cách chỉ hơn chục mét so với cánh cổng gai."
+    },
+    "83": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'vị thuyền trưởng già ấy' nhưng câu trước dùng 'Lawrence'",
+      "suggestion": "Thay 'Anh nhảy ra' bằng 'Lawrence nhảy ra' hoặc 'Lão nhảy ra'."
+    },
+    "86": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'vị thuyền trưởng' ở các câu trước, đoạn này lộn xộn 'anh'",
+      "suggestion": "Thống nhất đại từ xưng hô cho Lawrence (lão/ông/hắn tùy ngữ cảnh, gốc xưng hô trung tính)."
+    },
+    "90": {
+      "issue": "Đại từ nhảy ngôi đột ngột chuyển thành 'hắn' trong cụm 'người đến sau như hắn'",
+      "suggestion": "Thay 'hắn' thành 'ông' hoặc 'lão' cho nhất quán với vị thuyền trưởng già."
+    },
+    "91": {
+      "issue": "Dùng 'hắn' ở cuối câu 'xé xác hắn thành từng mảnh'",
+      "suggestion": "Đổi 'hắn' thành 'ông' hoặc 'lão'."
+    },
+    "92": {
+      "issue": "Dùng 'Lawrence' rồi chuyển sang 'hắn' ở đoạn sau hoặc trước không đồng bộ",
+      "suggestion": "Kiểm soát đại từ cho Lawrence."
+    },
+    "101": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung '竟' vào bản dịch tiếng Việt.",
+      "suggestion": "Chàng trai trẻ không đáp, chỉ không ngừng lặp đi lặp lại, lặp đi lặp lại. Và giữa những lời lẩm bẩm ấy, hắn từ từ bò dậy, toàn thân đẫm máu, nhưng vẫn kiên trì bò dậy!"
+    },
+    "120": {
+      "issue": "Cụm 'con hành lang' không tự nhiên trong tiếng Việt.",
+      "suggestion": "Tiếng nổ kinh thiên động địa rung chuyển cả đại sảnh cùng mọi hành lang nối liền với nó."
+    }
+  }
+}

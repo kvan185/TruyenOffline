@@ -1,0 +1,21 @@
+{
+  "id": 210,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "21": {
+      "issue": "Thiếu từ do lỗi đánh máy ở bản gốc (回**)",
+      "suggestion": "\"Giữ vững tháp chuông,\" giọng nói của Valentine đột ngột vang lên, dội lại trên bầu trời quảng trường nhà thờ, thậm chí vang vọng khắp cả thành bang..."
+    },
+    "22": {
+      "issue": "Cụm 'được hủy diệt thực质' lọt tiếng Anh (substantively/ thực chất)",
+      "suggestion": "...không được nghĩ đến \"sự thật\" rằng chín mươi phần trăm lãnh thổ thành bang đã thực sự bị hủy diệt, mà lập tức chạy đến trước mặt Valentine..."
+    },
+    "54": {
+      "issue": "Dịch chưa chuẩn xác cụm từ '伪史'覆盖'正史'",
+      "suggestion": "Nên dịch \"伪史\"覆盖'正史' là \"ngụy sử\" đè lên \"chính sử\" hoặc \"lịch sử giả\" che lấp \"lịch sử thật\", thay vì dùng từ \"giả sử\"."
+    }
+  }
+}

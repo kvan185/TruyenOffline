@@ -1,0 +1,29 @@
+{
+  "id": 528,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 4,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '顺便'",
+      "suggestion": "Thư giãn đi, tiện thể kiểm soát ánh mắt của mình..."
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '总觉得'",
+      "suggestion": "...âm cuối của cô đột nhiên do dự, cứ cảm thấy bất kể mình hỏi thế nào..."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Dính tiếng Trung 'cô luôn处于 trạng thái hỗn loạn'; Dư từ 'người' trong 'với người “người thân” lâu ngày không gặp này'",
+      "suggestion": "với “người thân” lâu ngày không gặp này"
+    },
+    "45": {
+      "issue": "Lỗi dịch từ vựng: '问询' nghĩa là hỏi thăm, thăm dò, nhưng trong ngữ cảnh này Duncan đang nhìn con gái với ánh mắt dò hỏi/quan tâm, dùng 'chất vấn' là quá nặng nề và sai sắc thái.",
+      "suggestion": "Đổi 'chất vấn' thành 'dò hỏi'."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

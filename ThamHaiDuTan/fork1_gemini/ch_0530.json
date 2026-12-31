@@ -1,0 +1,41 @@
+{
+  "id": 530,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '竟'",
+      "suggestion": "thoáng chốc, bóng dáng ấy trông có vẻ chất liệu bán trong suốt như ảo ảnh."
+    },
+    "17": {
+      "issue": "Lỗi chính tả 'Đêm Đầy Thứ Tư'",
+      "suggestion": "... Trước khi Đêm Dài Thứ Tư bắt đầu, mọi thứ sẽ thay đổi..."
+    },
+    "23": {
+      "issue": "Lỗi lặp từ và cụm từ 'trường võ thuật trực thuộc Học viện Chân Lý'",
+      "suggestion": "Nên dùng từ đồng nghĩa hoặc lược bớt để tránh lặp từ trong câu văn tiếng Việt."
+    },
+    "27": {
+      "issue": "Dùng từ 'xôn xao trong lòng' chưa thực sự tự nhiên để diễn tả tâm trạng suy tư, dao động trước thông tin mới của nhân vật.",
+      "suggestion": "Và không khỏi động tâm (hoặc: tâm tư dao động)."
+    },
+    "40": {
+      "issue": "Câu gốc '如果不是头脑中的记忆清晰且稳固' (Nếu không phải ký ức trong đầu rõ ràng và vững chãi) dùng cấu trúc giả định phủ định. Dịch 'Nếu ký ức... không rõ ràng... đến vậy' làm đảo nghĩa gốc (thành nếu mà không không...).",
+      "suggestion": "Nếu ký ức trong đầu không phải là rất rõ ràng và vững chãi, nếu cảm giác từ khẩu súng lục..."
+    },
+    "41": {
+      "issue": "Dịch từ '精致' hoặc '微妙' (ở đây là 微妙的变化) thành 'một cách tinh vi' là chưa sát nghĩa trong ngữ cảnh này (sự thay đổi vi tế/tinh tế).",
+      "suggestion": "cô đột nhiên cảm nhận được 'bầu không khí' trong phòng đã xảy ra những thay đổi vi tế."
+    },
+    "45": {
+      "issue": "航海桌 (bàn hàng hải/bàn hải đồ) bị dịch thành 'bàn điều khiển' mang âm hưởng hiện đại/sci-fi không hợp với bối cảnh tàu ma.",
+      "suggestion": "Trên Tàu Mất Tích, trong phòng thuyền trưởng, Duncan lặng lẽ ngồi trước bàn hải đồ..."
+    },
+    "51": {
+      "issue": "Bị lặp từ 'vấn đề tâm lý': 'bị đánh gục bởi những vấn đề tâm lý được gọi là 'vấn đề tâm lý'' do dịch thừa.",
+      "suggestion": "sẽ không bao giờ bị đánh gục bởi cái gọi là vấn đề tâm lý,"
+    }
+  }
+}

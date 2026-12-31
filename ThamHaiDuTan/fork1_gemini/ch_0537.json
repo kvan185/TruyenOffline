@@ -1,0 +1,41 @@
+{
+  "id": 537,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc (註定)",
+      "suggestion": "tiếc rằng tôi định mệnh không thể hoàn thành hành trình vĩ đại như vậy... -> tiếc rằng tôi vốn định sẵn không thể hoàn thành hành trình vĩ đại như vậy..."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Dùng lẫn lộn giữa tên riêng đã dịch (Lucrecia) và để nguyên (Talan艾尔).",
+      "suggestion": "Đổi 'Talan艾尔' thành 'Talan El'."
+    },
+    "31": {
+      "issue": "Đột ngột đổi cách dịch tên 'Lucrecia' thành 'Lucrèce' ở giữa câu.",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucrecia'."
+    },
+    "35": {
+      "issue": "Đột ngột đổi cách dịch tên 'Lucrecia' thành 'Lucrèce'.",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucrecia'."
+    },
+    "36": {
+      "issue": "Đột ngột đổi cách dịch tên 'Lucrecia' thành 'Lucrèce'.",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucrecia'."
+    },
+    "37": {
+      "issue": "Câu 'nơi đó ngay cả một cái xô nước còn đánh cô ấy tốt hơn' dịch sai nghĩa chữ 比她能打 (biết đánh nhau/khoẻ hơn cô ta), khiến câu văn tối nghĩa và lủng củng.",
+      "suggestion": "Đổi thành 'ở cái nơi đó ngay cả cái xô múc nước cũng đánh nhau giỏi hơn cô ta...' hoặc 'còn có sức chiến đấu hơn cô ta...'."
+    },
+    "38": {
+      "issue": "Đột ngột đổi cách dịch tên 'Lucrecia' thành 'Lucrèce'.",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucrecia'."
+    },
+    "47": {
+      "issue": "Thiếu từ do lỗi định dạng gốc (bị mất dấu ở chữ **力)",
+      "suggestion": "Đổi thành 'mang sức hút mãnh liệt' hoặc 'mang sức hút' cho trọn nghĩa."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 274,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'một hồi suy nghĩ lâu dài' hơi cứng và lạm dụng từ Hán-Việt.",
+      "suggestion": "và phải suy nghĩ đắn đo mãi, hắn mới khẽ thở phào nhẹ nhõm."
+    },
+    "8": {
+      "issue": "Cụm 'Khó có thể' dùng chưa tự nhiên trong tiếng Việt ngữ cảnh này.",
+      "suggestion": "Không thể nào, cô ấy là một bác sĩ tâm thần kỳ cựu..."
+    },
+    "21": {
+      "issue": "Cụm từ 'ông chưa bao giờ thấy' dịch từ '他还是头一次见到' (ông ấy/anh ta). Trong văn cảnh này Duncan đang xưng hô tự nhiên, nhưng vế sau 'tầm thường nhân' là từ Hán Việt cứng nhắc ('thường nhân' hoặc 'người bình thường').",
+      "suggestion": "Duncan nhìn cảnh tượng ấy mà kinh ngạc — hắn ta vốn là lần đầu tiên thấy có người điềm tĩnh nuốt trọn tách trà do Alice pha đến vậy, cô Fanna này quả thực xứng danh nữ anh hùng đẹp nhất Pland, vượt xa tầm thường."
+    },
+    "28": {
+      "issue": "Từ 'khoanh tay' không khớp với hành động '一摊手' (bung hai tay/xòe tay ra).",
+      "suggestion": "“Kinh doanh trung thực,” Duncan xòe tay,..."
+    },
+    "36": {
+      "issue": "Đại từ nhảy ngôi và lỗi dịch: 'chào đón anh quay lại' trong khi Fanna là nữ ('cô').",
+      "suggestion": "Duncan cảm thấy đối phương bỗng chốc có chút kỳ lạ, vô thức nhíu mày, nhưng cuối cùng vẫn không nói gì nhiều, chỉ lịch sự gật đầu: “Vậy được rồi, hẹn gặp lại lần sau.”"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

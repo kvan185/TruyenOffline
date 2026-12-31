@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getAllNovels, getNovelBySlug } from '@/lib/novels';
 import ChapterToc from '@/components/ChapterToc';
+import NovelDetailActions from '@/components/NovelDetailActions';
 
 export const revalidate = 3600;
 
@@ -58,6 +59,10 @@ export default async function NovelDetailPage({
                 src={novel.cover}
                 alt={`Ảnh bìa ${novel.novel}`}
                 className="cover-img-fill"
+                width={168}
+                height={252}
+                decoding="async"
+                fetchPriority="high"
               />
               <div className="cover-img-caption">
                 <span className="novel-cover-cn">{novel.original || novel.novel}</span>
@@ -99,22 +104,19 @@ export default async function NovelDetailPage({
 
           <p className="detail-desc">{novel.description}</p>
 
-          <div className="detail-actions">
-            <Link
-              href={`/truyen/${novel.slug}/${novel.firstChapterId}`}
-              prefetch={true}
-              className="btn-primary"
-            >
-              Đọc từ Chương {novel.firstChapterId} →
-            </Link>
-            <Link
-              href={`/truyen/${novel.slug}/${novel.lastChapterId}`}
-              prefetch={true}
-              className="btn-soft"
-            >
-              Chương mới nhất ({novel.lastChapterId})
-            </Link>
-          </div>
+          <NovelDetailActions
+            slug={novel.slug}
+            novelTitle={novel.novel}
+            novelOriginal={novel.original}
+            novelAuthor={novel.author}
+            chapterCount={novel.chapterCount}
+            totalExpected={novel.totalExpected}
+            accentColor={novel.accentColor}
+            cover={novel.cover}
+            firstChapterId={novel.firstChapterId}
+            lastChapterId={novel.lastChapterId}
+            chapters={novel.chapters}
+          />
         </div>
       </section>
 

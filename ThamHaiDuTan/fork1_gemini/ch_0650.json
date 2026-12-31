@@ -1,0 +1,21 @@
+{
+  "id": 650,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "7": {
+      "issue": "Cụm 'kêu cứu anh' nghe chưa tự nhiên trong văn cảnh.",
+      "suggestion": "không hề cố gắng cầu cứu anh."
+    },
+    "49": {
+      "issue": "Dịch chưa chuẩn từ \"亵渎原型\" (Bản mẫu Báng bổ) và \"亵渎之书\" ở câu 53, 57 (Sách Báng bổ). Dịch \"khiếm nhã\" là sai nghĩa gốc (亵渎: báng bổ, mạo phạm thần linh).",
+      "suggestion": "Đổi \"Nguyên mẫu khiếm nhã\" thành \"Nguyên mẫu Báng bổ\"."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

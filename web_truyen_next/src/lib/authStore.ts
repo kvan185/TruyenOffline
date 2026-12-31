@@ -276,8 +276,16 @@ export async function findUserById(userId: string): Promise<PublicUser | null> {
   return mapUserRow(res.rows[0] as unknown as Record<string, unknown>);
 }
 
+const globalForRankLimits = globalThis as unknown as {
+  __novelRankLimitsCache?: Map<string, Record<number, number>>;
+};
+const novelRankLimitsCache =
+  globalForRankLimits.__novelRankLimitsCache ?? new Map<string, Record<number, number>>();
+globalForRankLimits.__novelRankLimitsCache = novelRankLimitsCache;
+
 /**
  * Lưu và trả về bảng giới hạn chương (1..9 Chuyển) cho một bộ truyện trong DB.
+ * Có in-memory cache theo `${slug}:${totalChapters}` để chuyển chương 0ms không cần chọc DB lại.
  * Nếu số chương của truyện thay đổi, tự động cập nhật lại bảng giới hạn.
  */
 export async function getOrSyncNovelRankLimits(
@@ -285,6 +293,12 @@ export async function getOrSyncNovelRankLimits(
   totalChapters: number
 ): Promise<Record<number, number>> {
   const safeTotal = Math.max(1, totalChapters);
+  const cacheKey = `${slug}:${safeTotal}`;
+  const memCached = novelRankLimitsCache.get(cacheKey);
+  if (memCached) {
+    return memCached;
+  }
+
   const db = await getDb();
   const existing = await db.execute({
     sql: `SELECT total_chapters, rank_limits_json FROM novel_rank_limits WHERE slug = ? LIMIT 1`,
@@ -301,6 +315,7 @@ export async function getOrSyncNovelRankLimits(
         const parsed = JSON.parse(row.rank_limits_json) as Record<number, number>;
         const expected = computeNovelRankLimits(safeTotal);
         if (parsed[1] === expected[1] && parsed[9] === expected[9]) {
+          novelRankLimitsCache.set(cacheKey, parsed);
           return parsed;
         }
       } catch {
@@ -320,6 +335,7 @@ export async function getOrSyncNovelRankLimits(
             updated_at = excluded.updated_at`,
     args: [slug, safeTotal, JSON.stringify(limits), now],
   });
+  novelRankLimitsCache.set(cacheKey, limits);
   return limits;
 }
 

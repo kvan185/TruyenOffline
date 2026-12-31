@@ -1,0 +1,65 @@
+{
+  "id": 213,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 7,
+  "flagged_count": 14,
+  "flagged": {
+    "0": {
+      "issue": "Lỗi đánh máy tiếng Trung lọt vào bản dịch (旋即)",
+      "suggestion": "Xoay người / Lập tức"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Dùng từ 'thiện chiến' không đúng ngữ cảnh (thiện chiến là giỏi đánh trận, ở đây là không giỏi cận chiến/đối đầu trực diện); Lỗi đánh máy lọt chữ Hán (古拙)",
+      "suggestion": "cổ phác mộc mạc"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Dịch nhầm '风神腿' (Phong Thần Thối) thành 'Phong Thần Tái'",
+      "suggestion": "Phong Thần Thối"
+    },
+    "12": {
+      "issue": "Lỗi gõ phím lọt chữ Hán không dịch (刀柄)",
+      "suggestion": "chuôi đao"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Dùng từ 'huy hậu' Hán Việt khó hiểu",
+      "suggestion": "thâm hậu / tinh thuần"
+    },
+    "16": {
+      "issue": "Lỗi lặp từ ngữ pháp 'còn nhưng'",
+      "suggestion": "nhưng vẫn khựng lại một nhịp"
+    },
+    "20": {
+      "issue": "Thiếu sót chữ Hán lọt vào bản dịch",
+      "suggestion": "Thay [CN] và [VI] bằng văn bản hoàn chỉnh, câu 33 có cụm '眼看' chưa dịch."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '眼看' trong câu dịch",
+      "suggestion": "thay '眼看 sắp trảm sát' thành 'nhìn xem sắp trảm sát' hoặc 'sắp sửa trảm sát'"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '沉香' trong câu dịch",
+      "suggestion": "thay '沉香' thành 'Trầm Hương'"
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

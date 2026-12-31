@@ -1,0 +1,33 @@
+{
+  "id": 668,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "8": {
+      "issue": "Từ 'dừng đập mất một nhịp' chưa thực sự tự nhiên bằng 'ngừng đập lỡ một nhịp' hoặc 'hẫng đi một nhịp'.",
+      "suggestion": "Duncan thoáng mở to mắt, anh cảm thấy trái tim mình như ngừng đập lỡ một nhịp, và ngay sau đó, một cảnh tượng còn khiến anh bất ngờ hơn xuất hiện:"
+    },
+    "26": {
+      "issue": "Cụm 'cuối cùng của thời gian' nghe lủng củng và Hán Việt",
+      "suggestion": "Cho đến khi chúng ta phát hiện ra tận cùng của thời gian là hủy diệt..."
+    },
+    "40": {
+      "issue": "Tên riêng 失乡号 bị dịch sai thành Thuyền Mất Tịch thay vì Tàu Mất Tích.",
+      "suggestion": "Xung quanh trở nên tĩnh lặng, không còn tiếng ồn hay tiếng gầm, Á Không Gian dường như lại trở về với sự ngưng trệ vĩnh cửu, boong tàu Tàu Mất Tích tan hoang chìm trong tĩnh mịch tuyệt đối."
+    },
+    "41": {
+      "issue": "Lặp từ 'vỡ vụn' (những mảnh vụn vỡ vụn).",
+      "suggestion": "Tuy nhiên, những “mảnh vụn” ồ ạt tuôn ra trong khoảnh khắc gầm rú vừa rồi vẫn đang xoáy quanh trong ý thức của Chu Minh..."
+    },
+    "50": {
+      "issue": "Cụm 'lẩm bẩm khẽ' hơi ngược trật tự từ tự nhiên trong tiếng Việt.",
+      "suggestion": "Chu Minh khẽ lẩm bẩm, đồng thời cất bước, chậm rãi tiến đến trước cửa phòng thuyền trưởng..."
+    },
+    "60": {
+      "issue": "Cụm '“thuyền phó” anh' dịch chưa mượt, rườm rà và tối nghĩa so với ngữ cảnh.",
+      "suggestion": "Từ phía bên kia cánh cửa, tiếng nói vọng ra từ phòng thuyền trưởng, đó là giọng của “thuyền phó” mà anh rất quen thuộc."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 268,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 4,
+  "flagged_count": 5,
+  "flagged": {
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (急的不行)",
+      "suggestion": "gấp đến mức không chịu nổi"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '手足无措'",
+      "suggestion": "Alice nhìn Duncan với vẻ lúng túng,"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '大惊小怪'",
+      "suggestion": "Rõ mồn một nhất là giọng điệu kinh ngạc của Nina:"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Dịch cụm “这还不简单” thành “Chuyện này còn khó hơn sao” là sai nghĩa hoàn toàn so với gốc (chuyện này có gì khó đâu).",
+      "suggestion": "“Cái này có gì khó, cứ tìm đại một cái nồi to, rồi cho cô ấy cắm đầu úp xuống...”"
+    }
+  }
+}

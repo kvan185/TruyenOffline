@@ -1,0 +1,41 @@
+{
+  "id": 611,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'mọi thứ đã trống rỗng' không sát nghĩa bằng 'không còn thấy gì nữa' hoặc 'chẳng thấy gì nữa'.",
+      "suggestion": "Khi Fanna quay đầu lại nhìn, chẳng còn thấy gì nữa."
+    },
+    "42": {
+      "issue": "Sai nghĩa từ '瞪大' (trợn to) thành 'nheo lại', và '死死盯着' (nhìn chằm chằm không chớp mắt) thành 'ánh nhìn đăm đăm ghim chặt'.",
+      "suggestion": "Đôi mắt nàng mở to trân trân, trong cơn kinh hãi, nàng chết trân nhìn chằm chằm vào tâm điểm của cái “vực sâu” kia."
+    },
+    "45": {
+      "issue": "Nhảy đại từ nhân xưng từ 'nàng' (ở câu 42, 43, 44) sang 'cô'.",
+      "suggestion": "Nhưng nàng biết đây chỉ là ảo giác, ở khoảng cách xa xôi đến thế, dù trên ngọn tháp kia có thực sự tồn tại chi tiết ấy, nàng cũng chẳng thể nhìn rõ."
+    },
+    "46": {
+      "issue": "Lọt tiếng Anh nguyên văn chữ 'Ta' (chữ T viết hoa giữa câu tiếng Việt), và dùng 'nguyên thủy' chưa mượt bằng 'ban đầu'.",
+      "suggestion": "Huống hồ, nó đã biến dạng đến mức không còn nhận ra hình hài ban đầu."
+    },
+    "47": {
+      "issue": "Nhảy đại từ nhân xưng từ 'nàng' sang 'cô'.",
+      "suggestion": "Fanna khó lòng diễn tả tâm trạng của mình lúc này, nàng chỉ biết lòng mình đang bị chấn động dữ dội, những nghi vấn khổng lồ gần như nhấn chìm lý trí. Nàng đăm đăm nhìn ngọn “tháp” đen kịt kia, nhìn bia mộ cuối cùng do người cuối cùng của nền văn minh cổ đại đã bị hủy diệt để lại, rồi từ từ ngẩng đầu, chăm chú nhìn bầu trời phủ đầy vết nứt đỏ, nơi mặt trời đã biến mất."
+    },
+    "48": {
+      "issue": "Nhảy đại từ nhân xưng.",
+      "suggestion": "Không biết bao lâu trôi qua, có lẽ để xua đi cảm giác nặng nề trong lòng, nàng bỗng hỏi: “Mặt trời… mặt trời cũng biến mất vào thời điểm đó sao?”"
+    },
+    "50": {
+      "issue": "Nhảy đại từ nhân xưng.",
+      "suggestion": "Fanna giơ tay, chỉ lên bầu trời: \"Nó vốn dĩ không nên thế này, mặt trời soi rọi thế giới này đâu rồi?\""
+    },
+    "55": {
+      "issue": "Nhảy đại từ nhân xưng.",
+      "suggestion": "Fanna sững sờ nhìn hắn, nhìn thứ hắn đang cho mình xem, nhìn vật thể đang nằm yên trong lòng bàn tay người khổng lồ, nhỏ bé đến mức chỉ bằng nắm tay cô..."
+    }
+  }
+}

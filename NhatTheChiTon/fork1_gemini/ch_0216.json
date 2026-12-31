@@ -1,0 +1,121 @@
+{
+  "id": 216,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 9,
+  "flagged_count": 28,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '洪荒' chưa được dịch.",
+      "suggestion": "Thay 'thú dữ洪荒' thành 'thú dữ hồng hoang'."
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Câu bị ngắt quãng vô lý bởi dấu chấm trước '幽绿邪影'.; Từ '扑 tới' bị sót dấu tiếng Việt thành '扑'.",
+      "suggestion": "Đổi thành 'lao tới' hoặc 'vồ tới'."
+    },
+    "15": {
+      "issue": "Dấu chấm giữa câu '내练身体。血气旺盛' bị nhầm thành dấu câu tiếng Việt.",
+      "suggestion": "Đổi thành dấu phẩy: '...nội luyện thân thể, huyết khí vượng...'"
+    },
+    "18": {
+      "issue": "Dấu chấm ngắt câu lửng lơ 'tan rã. Hóa thành'.",
+      "suggestion": "Đổi thành dấu phẩy: '...bỗng chốc tan rã, hóa thành từng đóa lửa u ám...'"
+    },
+    "19": {
+      "issue": "Dấu chấm ngắt câu rời rạc 'nhảy ra. Chiếu thấu'.",
+      "suggestion": "Đổi thành dấu phẩy: '...ánh trăng nhô lên, chiếu thấu đống đổ nát.'"
+    },
+    "20": {
+      "issue": "Dùng từ 'lão gia trưởng' chưa thuần phong mỹ tục võ hiệp, trong bản gốc là '长老' (trưởng lão).",
+      "suggestion": "Trưởng lão họ Lăng"
+    },
+    "21": {
+      "issue": "Dùng từ 'lão gia trưởng' chưa đúng nghĩa gốc '长老' (trưởng lão).",
+      "suggestion": "trưởng lão họ Lăng"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Cụm 'đặc thù pháp môn' bị lậm cấu trúc Hán Việt.",
+      "suggestion": "pháp môn đặc biệt"
+    },
+    "24": {
+      "issue": "Dùng từ 'lão gia trưởng' chưa chính xác.",
+      "suggestion": "trưởng lão"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Lỗi chính tả tiếng Việt 'hút lấy luồng khí' (bản dịch gốc có chỗ gõ nhôm nhoàm chữ Hán/Việt hoặc lỗi ký tự 'hút lấy').",
+      "suggestion": "hút lấy lưu khí"
+    },
+    "37": {
+      "issue": "Dịch sai nghĩa câu '威武不能屈' (Uy vũ bất năng khuất - uy vũ không thể khuất phục). Dịch thành 'vinh hoa không thể khuất phục' là sai.",
+      "suggestion": "“Uy vũ bất năng khuất!”"
+    },
+    "38": {
+      "issue": "Cấu trúc 'đè khiến' lủng củng.",
+      "suggestion": "khiến Tà Thần run rẩy, đờ đẫn"
+    },
+    "40": {
+      "issue": "Thiếu nghĩa chữ '几门之一' (một trong mấy môn/phương pháp)",
+      "suggestion": "đây là một trong mấy phương pháp của Hạo Nhiên chi khí..."
+    },
+    "42": {
+      "issue": "Dịch nhầm '七窍' thành 'Thất Tấu'",
+      "suggestion": "khi ở cảnh giới Thất Khiếu"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Dịch cứng cấu trúc '似幽绿似浅黑' (tựa như u lục, tựa như thanh hắc)",
+      "suggestion": "từng luồng khí lưu khi thì xanh u ám, khi thì đen nhạt"
+    },
+    "47": {
+      "issue": "Lỗi chính tả 'Liều Nguyên Thương'",
+      "suggestion": "Liêu Nguyên Thương"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lỗi lậm Hán Việt 'Thương ảnh mãn thiên'",
+      "suggestion": "Bóng thương ngập trời"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lỗi trật tự từ và lậm Hán Việt 'tự nhiên cảm ứng'",
+      "suggestion": "cũng không có cảm ứng tự nhiên"
+    },
+    "51": {
+      "issue": "Lỗi lậm cấu trúc và văn phong 'từ 'Uy vũ bất năng khuất' rõ ràng không nhẹ'",
+      "suggestion": "phản phệ mà 'Uy vũ bất năng khuất' mang lại rõ ràng không nhẹ"
+    },
+    "53": {
+      "issue": "Lỗi văn phong 'kiếm tử sắc minh diễm lơ lửng bay ra'",
+      "suggestion": "một thanh tử kiếm sáng rực rỡ lơ lửng bay ra"
+    },
+    "56": {
+      "issue": "Lỗi lậm cấu trúc 'nuốt thịt máu khôi phục lại'",
+      "suggestion": "nuốt chửng máu thịt để khôi phục"
+    },
+    "61": {
+      "issue": "Chữ '小二' (Tiểu Nhị) bị dịch thành 'Nhị Lang', làm mất danh xưng gọi đùa/thân mật trong tiểu thuyết.",
+      "suggestion": "Tiểu Nhị!"
+    },
+    "64": {
+      "issue": "Chữ '邪劫' bị dịch sai thành 'Xà Tặc'. Đây là tên binh khí/đao của Mạnh Kỳ.",
+      "suggestion": "Mạnh Kỳ vung Tà Kiếp lên..."
+    },
+    "68": {
+      "issue": "Cụm từ 'yếu tố Hán Việt' kết hợp thô 'một cái đánh tan tành nó' nghe lậm cấu trúc.",
+      "suggestion": "đánh cho nó tan nát hoàn toàn"
+    }
+  }
+}

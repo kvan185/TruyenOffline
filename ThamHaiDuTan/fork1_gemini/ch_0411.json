@@ -1,0 +1,33 @@
+{
+  "id": 411,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "15": {
+      "issue": "Dịch '矿井' thành 'mỏ than' là sai vì nguyên văn chỉ là 'mỏ' (ở đây là mỏ kim sôi/沸金), không phải mỏ than.",
+      "suggestion": "Họ có liên quan gì đến mỏ khoáng?"
+    },
+    "16": {
+      "issue": "Dịch '矿井' thành 'mỏ than' là sai sót lặp lại.",
+      "suggestion": "...huống hồ sự cạn kiệt của mạch quặng có thể truy ngược về thời Nữ Hoàng..."
+    },
+    "17": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('Cậu' thay vì 'ngươi/anh' hoặc cách xưng hô phù hợp với mạch truyện, vì trước đó ở các câu 3, 4, 8 toàn dùng 'ngươi').",
+      "suggestion": "Ngươi vừa nói, Chấp Chính Quan Winston hoàn toàn không biết gì về cánh cửa sâu trong Tuyến đường thủy số hai?"
+    },
+    "27": {
+      "issue": "Câu 'cô thở dài một hơi' dùng từ 'thở dài' không phù hợp với ngữ cảnh 'qing qing hu le kou qi' (thở phào nhẹ nhõm / thở nhẹ ra một hơi).",
+      "suggestion": "cô khẽ thở ra một hơi"
+    },
+    "31": {
+      "issue": "Đại từ xưng hô nhảy ngôi: Ivan gọi Agatha là 'cậu' ở các câu trước, nhưng câu này lại dịch là 'Mong cô sẽ...'",
+      "suggestion": "Mong cậu sẽ tìm ra sự thật và bình an trở về."
+    },
+    "62": {
+      "issue": "Câu 'phía sau có người điều khiển' lậm cấu trúc Trung Hoa (背后有人控制), diễn đạt tiếng Việt chưa tự nhiên.",
+      "suggestion": "Có người đứng sau điều khiển một phần trong số chúng."
+    }
+  }
+}

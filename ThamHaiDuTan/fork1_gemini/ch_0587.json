@@ -1,0 +1,25 @@
+{
+  "id": 587,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi dùng từ 'lỏng chảy/chảy nhão' cho động vật/vật thể không phù hợp, '流淌' ở đây mang nghĩa tan chảy tràn lan.",
+      "suggestion": "Nữ phù thủy biển cả bỗng ngẩng đầu lên, nhìn thấy cả khu rừng xung quanh đã bắt đầu bốc cháy, những cây cổ thụ cao chọc trời trong ngọn lửa tựa như đang tan chảy mà đổ gục, mặt đất xa xa dường như bị một sức mạnh khổng lồ vô hình cuốn lên, bắt đầu phồng lên..."
+    },
+    "43": {
+      "issue": "Thiếu nghĩa chữ '一起走' (cùng nhau đi)",
+      "suggestion": "Đưa cô ấy đi cùng, chúng ta lên đường nào."
+    },
+    "46": {
+      "issue": "Dịch thoát ý quá đà chữ '环境恶劣的地方' thành 'địa ngục khốc liệt'",
+      "suggestion": "nơi có môi trường khắc nghiệt này"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '摆' vào câu tiếng Việt",
+      "suggestion": "vung đại kiếm sang bên, thủ thế sẵn sàng"
+    }
+  }
+}

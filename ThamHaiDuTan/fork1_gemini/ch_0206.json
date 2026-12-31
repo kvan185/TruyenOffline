@@ -1,0 +1,29 @@
+{
+  "id": 206,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '试过一次了' chưa dịch thành 'thử một lần rồi'",
+      "suggestion": "Nửa thế kỷ trước chúng ta đã thử một lần rồi, đạn pháo từ khoảng cách nhất định sẽ không bao giờ chạm được vào Tàu Mất Tích."
+    },
+    "36": {
+      "issue": "Dùng từ 'vòng vây' ở đây không phù hợp với ngữ cảnh tàu đi vòng/vòng tránh (迂回)",
+      "suggestion": "Tàu Mất Tích cũng không có thời gian để vòng tránh, một cuộc đối đầu trực diện dường như đã không thể tránh khỏi."
+    },
+    "44": {
+      "issue": "Cụm 'cứ như là một gia đình đầy bất hạnh' chưa lột tả đúng sắc thái mỉa mai/cười ra nước mắt của cụm gốc '家门不幸' (vận hạn/tai ương trong nhà).",
+      "suggestion": "Câu chuyện của Thuyền trưởng Duncan nghe thế nào cũng thấy giống như một vở kịch nhà tan cửa nát."
+    },
+    "48": {
+      "issue": "Dịch '全是活死人' thành 'toàn là những kẻ sống chết không rõ' chưa chính xác; '活死人' ở đây là xác sống / thây ma / người sống mà như đã chết.",
+      "suggestion": "...con tàu đó toàn là thây ma, ngay cả bản thân con tàu cũng nhiễm một chút đặc tính..."
+    },
+    "49": {
+      "issue": "Dịch '孩子抗揍' thành 'đứa trẻ chịu đòn' vừa cứng nhắc vừa sai văn cảnh châm biếm giữa cha và con (thực chất ý chỉ 'thằng con da dày thịt béo/đứa con chịu đòn giỏi').",
+      "suggestion": "...Nói tóm lại là thằng con trai da dày thịt béo, đúng không?"
+    }
+  }
+}

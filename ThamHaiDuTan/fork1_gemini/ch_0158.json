@@ -1,0 +1,29 @@
+{
+  "id": 158,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Bản dịch lặp từ 'khoai tây' hai lần trong một câu thoại ngắn.",
+      "suggestion": "“Cái này gọi là thổ đậu, hoặc gọi là khoai tây.”"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Cụm từ 'đi lại qua lại' bị lặp từ.",
+      "suggestion": "Đổi thành 'việc đi lại giữa các cư dân'."
+    },
+    "40": {
+      "issue": "Lỗi từ vựng: '素体' trong ngữ cảnh búp bê BJD (Ball-Jointed Doll) thường được dịch là 'thân xốp', 'thân trần' hoặc giữ nguyên 'body/thân búp bê', dịch là 'thân mộc' (thân gỗ) là sai nghĩa.",
+      "suggestion": "thân trần"
+    },
+    "44": {
+      "issue": "Lỗi từ vựng: '琳琅满目' (hoa mắt vì nhiều đồ đẹp) dịch thành 'phong phú, đa dạng' làm mất đi sắc thái ngợp mắt.",
+      "suggestion": "bày la liệt tinh xảo"
+    }
+  }
+}

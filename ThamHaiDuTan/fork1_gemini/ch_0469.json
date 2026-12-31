@@ -1,0 +1,73 @@
+{
+  "id": 469,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 7,
+  "flagged_count": 16,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Đại từ 'Hải琳娜' bị đổi thành tên tiếng Trung/lẫn lộn trong bản dịch khi ở các câu trước dùng 'Helena'.",
+      "suggestion": "Helena"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Đại từ 'bà' dùng cho Helena chưa đồng nhất với xưng hô 'cô' ở các đoạn trên.",
+      "suggestion": "cô"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'vi vút' không phù hợp với ánh sáng (ánh sáng yếu, nhấp nháy, lờ mờ).",
+      "suggestion": "giữa chúng có ánh sáng nhấp nháy, lúc ẩn lúc hiện."
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'Hải琳娜' sang 'Helena'.",
+      "suggestion": "Hải琳娜 khẽ gật đầu, rồi quay người lại..."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'Hải琳娜' sang 'Helena'.",
+      "suggestion": "...Hải琳娜 cuối cùng cũng kết thúc lời cầu nguyện và chậm rãi mở mắt."
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'Hải琳娜' sang 'Helena'.",
+      "suggestion": "Hải琳娜 thở phào nhẹ nhõm, rồi quay đầu nhìn..."
+    },
+    "36": {
+      "issue": "Dịch thừa chữ 'con tàu Nô-ê' trong khi bản gốc chỉ có '方舟' (phương thuyền/con tàu).",
+      "suggestion": "...con quái vật Leviathan gánh vác con tàu dường như lại đã chìm vào giấc ngủ."
+    },
+    "37": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'Hải琳娜' sang 'Helena'.",
+      "suggestion": "Hải琳娜 đã quen với điều này..."
+    },
+    "38": {
+      "issue": "Cụm từ 'vị Giáo hoàng nữ' ngược trật tự từ tự nhiên trong tiếng Việt.",
+      "suggestion": "...vị nữ Giáo hoàng này cầm bút..."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và tiếng Anh ('Thánh徒')",
+      "suggestion": "Thánh đồ"
+    },
+    "57": {
+      "issue": "Dịch nhầm '船舱' (khoang tàu) thành 'boong tàu'",
+      "suggestion": "rời khỏi khoang tàu"
+    },
+    "61": {
+      "issue": "Cụm 'tùy hứng' chưa sát nghĩa với '随口感叹着' (cảm thán một cách ngẫu nhiên/tiện miệng).",
+      "suggestion": "vừa lướt mắt qua giấy tờ vừa tiện miệng cảm thán:"
+    },
+    "62": {
+      "issue": "Thiếu khoảng trắng trước tên riêng Helena (nếu theo quy chuẩn Việt hóa tên, hoặc kiểm tra lại chính tả 'Helena' cho đồng bộ nếu có quy định khác).",
+      "suggestion": "là Đức Helena."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 645,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "22": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "\"Chú Duncan!\""
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'Hơi nữa'",
+      "suggestion": "\"Lát nữa khi cập bến, ta sẽ đi xác nhận tình hình trong thành\""
+    },
+    "33": {
+      "issue": "Dịch sai từ '方舟' (phương châu/con tàu) thành 'Phương Bào'",
+      "suggestion": "\"Thuyền phương châu của Học Viện đang tiến gần,\""
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '大火' trong câu dịch tiếng Việt.",
+      "suggestion": "Không có đám cháy, cũng không có những cái cây kỳ quái"
+    }
+  }
+}

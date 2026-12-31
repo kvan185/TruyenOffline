@@ -1,0 +1,25 @@
+{
+  "id": 56,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 3,
+  "flagged_count": 4,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Đại từ xung hô lộn xộn trong câu thoại. Bản dịch dịch 两师侄 thành 'Hai vị sư đệ', trong khi đối tượng là vãn bối/đệ tử (sư điệt).",
+      "suggestion": "Hai vị sư điệt"
+    }
+  }
+}

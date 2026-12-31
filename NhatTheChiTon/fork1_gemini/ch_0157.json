@@ -1,0 +1,73 @@
+{
+  "id": 157,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 3,
+  "flagged_count": 16,
+  "flagged": {
+    "4": {
+      "issue": "Từ 'đóng đinh đồng' dịch thừa từ '铜钉' (đinh đồng trang trí trên cửa) kết hợp với '大门' thành 'cổng lớn đóng đinh đồng' nghe rất lạ và cứng nhắc.",
+      "suggestion": "cánh cửa lớn khảm đinh đồng bên cạnh có một cửa nhỏ mở ra"
+    },
+    "6": {
+      "issue": "Dịch '秦山剑派' thành 'A Sơn Kiếm phái' là sai tên phái (Tần Sơn Kiếm Phái).",
+      "suggestion": "Tần Sơn Kiếm phái"
+    },
+    "21": {
+      "issue": "Dịch nhầm '九窍的父亲' (người cha đã mở Cửu Khiếu) thành 'cha của Cửu Kháo'.",
+      "suggestion": "tốt nhất vẫn nên có người cha đã mở Cửu Khiếu ở đó."
+    },
+    "23": {
+      "issue": "Tên phái không đồng nhất: bản gốc là '秦山剑派' nhưng VI lúc dịch là 'Tầm Sơn', lúc là 'Tầm Sơn Kiếm phái', tên đúng trong từ điển hoặc xuyên suốt phải là Tần Sơn.",
+      "suggestion": "Ngôi trang thuộc về Tần Sơn Kiếm phái ở chân núi Bắc Sơn."
+    },
+    "24": {
+      "issue": "Lại lỗi tên phái '秦山剑派' dịch thành 'Tầm Sơn Kiếm phái', và '风头过去' dịch thoát nghĩa thành 'gió bão qua đi' nghe hơi văn phong hiện đại/thời tiết.",
+      "suggestion": "ngôi trang của Tần Sơn Kiếm phái ở gần đó, đợi đến ngày hôm sau khi qua khỏi đầu sóng ngọn gió, lẫn vào đám hạ nhân vào thành mua sắm mà từ từ rời đi."
+    },
+    "25": {
+      "issue": "Lại gặp tên phái '秦山剑派' bị dịch sai thành 'Tầm Sơn Kiếm phái'.",
+      "suggestion": "muốn đến trang của Tần Sơn Kiếm phái đục nước béo cò"
+    },
+    "28": {
+      "issue": "'居高观望' dịch là 'chiếm thế thượng phong' không chuẩn văn cảnh võ hiệp (đang đứng trên cao nhìn xuống quan sát).",
+      "suggestion": "ngoài việc chúng ta đến bên ngoài trang, đứng cao quan sát, phòng ngừa kẻ địch tẩu thoát"
+    },
+    "31": {
+      "issue": "Lặp từ 'vật dụng phát tín hiệu' trong cụm '信号之物发射'.",
+      "suggestion": "phát hiện đó là vật phát tín hiệu do Hoa Luân giấu trước đó được phóng lên!"
+    },
+    "37": {
+      "issue": "'居高监视' dịch là 'chiếm thế thượng phong giám sát' không chính xác nghĩa gốc.",
+      "suggestion": "hắn và Hoa Luân cùng mọi người đã đến bên ngoài trang, đứng cao giám sát"
+    },
+    "46": {
+      "issue": "Cụm 'đi ra ngoài trang viên, chiếm địa thế cao giám sát' lậm cấu trúc Hán, chưa tự nhiên.",
+      "suggestion": "ra ngoài trang viên tìm chỗ cao giám sát"
+    },
+    "50": {
+      "issue": "Tên riêng Hoàng Vãn chưa chính xác theo ngữ cảnh (黄允 = Hoàng Vẫn hoặc Hoàng Duẫn tùy âm Hán Việt).",
+      "suggestion": "từ hướng Hoàng Vẫn và những người khác đang tìm kiếm"
+    },
+    "55": {
+      "issue": "Từ 'có khí chất' dịch thoát ý so với '多有感觉' (đầy cảm giác / ngầu/ phong cách).",
+      "suggestion": "vậy mới ngầu làm sao / vậy mới có phong thái chứ"
+    },
+    "57": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '竟' trong câu.",
+      "suggestion": "Mạnh Kỳ nhìn hắn, nhất thời nghẹn lời không biết nói gì."
+    },
+    "64": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt chưa dịch '迷离' và cấu trúc lủng củng 'một chiếc lâu thuyền sau đó một con thuyền nhỏ từ từ chui ra'.",
+      "suggestion": "Bỗng nhiên, ánh mắt hắn ngưng đọng, thấy từ sau một chiếc lâu thuyền, một chiếc thuyền nhỏ từ từ chui ra. Ánh trăng mờ ảo rưới lên thuyền, rưới lên mặt sông, nước gợn sóng lăn tăn, lấp lánh ánh sáng tựa như chốn mộng ảo."
+    },
+    "67": {
+      "issue": "Dịch sai đại từ '某' (Mỗ - cách xưng hô khiêm nhường hoặc ngang hàng) thành 'Bản tọa' (thường dùng cho cao thủ ma đạo hoặc bề trên), đồng thời dịch '小桑姑娘' (cô nương Tiểu Tang) thành 'tiểu thư Tiểu Tang' chưa chuẩn xác văn phong võ hiệp.",
+      "suggestion": "“Mỗ đã đợi từ lâu, không biết Tiểu Tang cô nương có khỏe không?”"
+    }
+  }
+}

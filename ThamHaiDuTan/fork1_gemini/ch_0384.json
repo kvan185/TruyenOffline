@@ -1,0 +1,33 @@
+{
+  "id": 384,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Dùng từ 'Đứng dậy!' chưa chính xác với cảnh nằm trên sàn.",
+      "suggestion": "Dậy đi!"
+    },
+    "22": {
+      "issue": "Lỗi lặp từ 'thân mình mình'.",
+      "suggestion": "nhìn thân thể mình dần bị thiêu rụi trong ngọn lửa."
+    },
+    "31": {
+      "issue": "Đại từ không đồng nhất ('hắn' thay vì 'anh'). Ở đoạn này Lawrence vẫn đang được xưng là 'anh'.",
+      "suggestion": "tựa như một giọng nói đầy uy nghiêm vô tận đang tuyên bố vận mệnh của anh —"
+    },
+    "33": {
+      "issue": "Dùng từ 'thuyền địch' (số ít hoặc chung chung) chưa chuẩn bằng nguyên tác 'những chiếc chiến thuyền địch' hoặc 'chiến thuyền địch'.",
+      "suggestion": "chĩa thẳng về phía 'chiến thuyền địch' đang lao đến với tốc độ chóng mặt ở phía xa."
+    },
+    "35": {
+      "issue": "Đại từ 'hắn' đột ngột đổi ngôi với Lawrence, trong khi các câu trước và sau đều dùng 'anh'.",
+      "suggestion": "thực ra anh vẫn chìm trong sự mơ hồ, hoàn toàn không hiểu chuyện gì đang xảy ra, nhưng ánh mắt của anh khiến Dị thường 077 lập tức im bặt."
+    },
+    "43": {
+      "issue": "Từ 'hóa thành ma quỷ' chưa chính xác với sắc thái vong linh/hồn ma của '幽灵' trong bối cảnh tiểu thuyết.",
+      "suggestion": "Đổi 'hóa thành ma quỷ' thành 'hóa thành thể vong linh' hoặc 'biến thành vong linh'."
+    }
+  }
+}

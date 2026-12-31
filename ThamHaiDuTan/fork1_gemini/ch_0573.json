@@ -1,0 +1,21 @@
+{
+  "id": 573,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi ngữ pháp tiếng Việt trong câu 'ngươi không đã nhớ mùi của hắn rồi sao'",
+      "suggestion": "ngươi chẳng phải đã nhớ mùi của hắn rồi sao"
+    },
+    "20": {
+      "issue": "Chữ 'ngọn cỏ' không có trong bản gốc (树梢的枝干)",
+      "suggestion": "Tránh lướt qua rừng rậm, nhưng khi lắng tai nghe kỹ, lại chỉ là ảo giác."
+    },
+    "45": {
+      "issue": "Khối tạc gỗ chưa tự nhiên trong văn cảnh.",
+      "suggestion": "khối 'gỗ chạm trổ' hoặc 'tượng gỗ'"
+    }
+  }
+}

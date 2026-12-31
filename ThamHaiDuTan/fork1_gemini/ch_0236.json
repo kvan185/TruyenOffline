@@ -1,0 +1,53 @@
+{
+  "id": 236,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'một cách vô lý' chưa lột tả chính xác từ '凭空' (từ không trung/từ hư không hiện ra).",
+      "suggestion": "Tất cả đều hiện ra trước mắt anh từ hư không!"
+    },
+    "13": {
+      "issue": "Cụm 'bấm nút lớn' dịch từ '大建' là chưa chính xác (大建 trong game chiến hạm/Azur Lane nghĩa là Đại kiến thiết/xây dựng lớn). Có thể dịch thoát ý hơn.",
+      "suggestion": "giống như một vị chỉ huy vừa gom tài nguyên dựng tàu rồi ngóng chờ xuất xưởng..."
+    },
+    "21": {
+      "issue": "Dịch sai cụm '爹打损伤' (bố đánh đòn/bố đánh gây thương tích) thành 'đầy bạo lực của cha mẹ', làm lệch nghĩa gốc.",
+      "suggestion": "cùng trải qua một tuổi trận đòn roi của người cha"
+    },
+    "24": {
+      "issue": "Đại từ xưng hô nhảy ngôi: CN dùng '你' (ông/ngươi tùy ngữ cảnh), VI chuyển sang 'anh' nhưng trước đó đã dùng 'ông' ở câu 22.",
+      "suggestion": "Sao lần này ông không nói gì?"
+    },
+    "30": {
+      "issue": "Cụm '随口说道' dịch thành 'thốt lên một cách tùy hứng' nghe nặng nề và cứng, không tự nhiên.",
+      "suggestion": "Duncan tiện miệng đáp."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '垂下' chưa được dịch ở cụm 'ánh mắt nó垂下 xuống'",
+      "suggestion": "nó hạ thấp tầm mắt"
+    },
+    "40": {
+      "issue": "Câu dịch 'Con tàu này và bí mật ẩn sau \"thuyền phó\" này còn rất nhiều' lặp từ 'này' và cấu trúc Hán Việt, đọc hơi cứng.",
+      "suggestion": "Ẩn sau \"thuyền phó\" kia là vô số bí mật, và đây là một trong số ít những bí ẩn..."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Cụm 'giật mình tỉnh táo' chưa sát nghĩa với '瞬间激灵一下子' (đột ngột rùng mình/chợt giật mình thon thót).",
+      "suggestion": "Morris chợt rùng mình thon thót, lập tức nhận ra chuyện gì đang xảy ra."
+    },
+    "66": {
+      "issue": "Dịch '灵体烈焰' thành 'ngọn lửa linh động' là sai nghĩa với 'linh thể hư ảo' ở câu 64, cần giữ thống nhất.",
+      "suggestion": "Từ ngọn lửa linh thể đang bập bùng và bóng dáng uy nghiêm ấy..."
+    },
+    "68": {
+      "issue": "Từ '杂物背景' dịch thoát ý thành 'bối cảnh lộn xộn' là không chính xác.",
+      "suggestion": "Duncan nhìn thấy Morris, cùng với khung cảnh phòng chứa đồ phía sau đối phương..."
+    }
+  }
+}

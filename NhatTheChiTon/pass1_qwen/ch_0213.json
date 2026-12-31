@@ -1,0 +1,378 @@
+{
+  "id": 213,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 3,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 5,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 13,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 25,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 33,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 39,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 64,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十四章 蛮不讲理的打法",
+      "vi": "Chương 64: Cách đánh ngang ngược"
+    },
+    {
+      "id": 1,
+      "cn": "“叶三”右掌再抬，掌心青雷流转，几道电光直接劈向唐忍。",
+      "vi": "\"Diệp Tam\" lại giơ chưởng phải, trong lòng bàn tay xanh sấm luân chuyển, mấy đạo điện quang trực tiếp chém về phía Đường Nhẫn."
+    },
+    {
+      "id": 2,
+      "cn": "唐忍之前见过他这手段，在他抬手之时，沧澜刀一划，兜了个弧形，将自身守得水泄不通。",
+      "vi": "Đường Nhẫn trước đây đã từng thấy thủ đoạn này của hắn, khi đối phương vừa giơ tay, Thương Lan đao liền vung lên một đường cung, bao bọc lấy bản thân, phòng thủ kín kẽ không kẽ hở."
+    },
+    {
+      "id": 3,
+      "cn": "噼里啪啦，电光被刀身牵引，火花乱跃，旋即被似水深沉的黑光吞没。",
+      "vi": "Rắc rắc, điện quang bị thân đao dẫn dắt, tia lửa bắn tung tóe,旋即 bị nuốt chửng bởi ánh sáng đen trầm mặc như nước."
+    },
+    {
+      "id": 4,
+      "cn": "唐忍防住了掌心雷，却险些被剑客陡然加快的紫殇刺中，若非剑客精神被制，行动呆板，一身剑法十停里发挥不出五停，他恐怕就要饮恨当场。",
+      "vi": "Đường Nhẫn đã đỡ được chưởng tâm lôi, nhưng suýt chút nữa bị Tử Thương của kiếm khách đâm trúng khi tốc độ đột ngột tăng vọt. Nếu không phải thần thức của kiếm khách bị chế ngự, hành động cứng nhắc, một thân kiếm pháp chỉ phát huy được năm phần mười, hắn e rằng đã phải bỏ mạng tại chỗ."
+    },
+    {
+      "id": 5,
+      "cn": "长刀竖劈，斩在紫殇剑脊，唐忍被叶三影响，身体沉重，渐渐无法发挥自身刀法的精妙，只好走并不擅长的刚猛古拙之道。",
+      "vi": "Trường đao vung xuống chém dọc, đánh vào sống kiếm Tử Thương. Đường Nhẫn bị Diệp Tam ảnh hưởng, thân thể nặng nề, dần dần không thể phát huy được sự tinh diệu trong đao pháp của mình, đành phải đi theo con đường cương mãnh cổ拙 mà hắn không hề thiện chiến."
+    },
+    {
+      "id": 6,
+      "cn": "在叶三和剑客联手之下，他迅速变得岌岌可危，虽然还能再催发一下沧澜刀，但剑客也具备驱使一次紫殇的能力，若互相抵消，旁边还剩叶三这个武功诡秘的敌人，筋疲力尽的自己肯定讨不了好。",
+      "vi": "Dưới sự liên thủ của Diệp Tam và kiếm khách, hắn nhanh chóng rơi vào tình thế nguy khốn. Mặc dù vẫn có thể kích phát Thương Lan đao thêm một lần nữa, nhưng kiếm khách cũng có khả năng thi triển Tử Thương một lần. Nếu hai bên triệt tiêu lẫn nhau, bên cạnh còn lại kẻ địch Diệp Tam với võ công quỷ bí, bản thân đã kiệt sức chắc chắn sẽ không chiếm được lợi thế."
+    },
+    {
+      "id": 7,
+      "cn": "若唐忍被杀或遭受重创，即使可以拼掉剑客，孟奇也将陷入绝大的危机，叶三不比别的高手，武功诡异，擅长远程，多借自然天地之力，让自己的不死印法借无可借，化死为生也难以完全，光靠金钟罩硬抗，撑不了多久，即使想逃，风神腿再快，还快得过雷霆，快得过月光？",
+      "vi": "Nếu Đường Nhẫn bị giết hoặc trọng thương, dù có thể đổi mạng với kiếm khách, Mạnh Kỳ cũng sẽ rơi vào khủng hoảng cực lớn. Diệp Tam không giống các cao thủ khác, võ công quỷ dị, thiện chiến tầm xa, thường mượn sức mạnh tự nhiên thiên địa, khiến Bất Tử Ấn Pháp của Mạnh Kỳ không có chỗ để mượn lực, hóa tử vi sinh cũng khó mà hoàn toàn. Chỉ dựa vào Kim Chung Tráo để chống đỡ, không thể trụ được lâu. Ngay cả khi muốn chạy, Phong Thần Tái dù nhanh đến đâu, liệu có nhanh hơn được sấm sét, nhanh hơn được ánh trăng?"
+    },
+    {
+      "id": 8,
+      "cn": "孟奇洞悉战局，邪劫由挑变劈，刚猛无俦，宛如晴天霹雳，狠狠斩向安氏。",
+      "vi": "Mạnh Kỳ thấu hiểu cục diện trận chiến, Tà Kiếp từ động tác chọc chuyển sang chém, cương mãnh vô song, tựa như sấm sét giữa trời quang, chém mạnh về phía An thị."
+    },
+    {
+      "id": 9,
+      "cn": "安氏以身法和暗杀见长，蓝雪神针中者利毙，面对孟奇仿佛雷霆天降的霸烈一刀，她身影妙曼，如临波戏水，悠闲避开，带着与生俱来般的诱惑姿态。转到孟奇身侧，夹着的蓝汪汪毒针阴狠刺下。",
+      "vi": "An thị nổi tiếng về thân pháp và ám sát, Lan Tuyết Thần Châm trúng phải thì chết tức khắc. Đối mặt với một đao bá liệt như sấm sét giáng trần của Mạnh Kỳ, bóng dáng nàng uyển chuyển, tựa như đang đùa giỡn trên mặt nước, thong dong tránh né, mang theo tư thế quyến rũ như trời sinh. Nàng vòng ra bên cạnh Mạnh Kỳ, mũi châm độc xanh biếc kẹp trong tay đâm xuống đầy âm hiểm."
+    },
+    {
+      "id": 10,
+      "cn": "月光照入，针影荡起一片残影。让人无法捉摸，无法把握。",
+      "vi": "Ánh trăng chiếu vào, bóng châm lay động tạo thành một mảng tàn ảnh, khiến người ta không thể nắm bắt, không thể lường trước."
+    },
+    {
+      "id": 11,
+      "cn": "孟奇头也不回。大步向前，如同战车，撞向“叶三”。",
+      "vi": "Mạnh Kỳ không thèm quay đầu lại, bước chân vững chãi tiến về phía trước, tựa như chiến xa, đâm thẳng vào \"Diệp Tam\"."
+    },
+    {
+      "id": 12,
+      "cn": "与此同时，邪劫回身一绕，刀光恰似江中月华，随着水波荡漾，变化不定，又仿佛来自安氏心底。念生念灭，变起变消。",
+      "vi": "Cùng lúc đó, Tà Kiếp quay người vòng một vòng, đao quang tựa như trăng trên sông, theo gợn sóng lăn tăn, biến hóa khôn lường, lại dường như phát xuất từ tận đáy lòng An thị. Niệm sinh niệm diệt, biến khởi biến tiêu."
+    },
+    {
+      "id": 13,
+      "cn": "两人皆是极尽招式之变化，但孟奇的邪劫似乎总能感应到安氏的改变，提前应和，刀锋、刀背、刀柄等翻转腾挪，分别挡下幽蓝毒针。",
+      "vi": "Cả hai đều tận dụng tối đa sự biến hóa trong chiêu thức, nhưng Tà Kiếp của Mạnh Kỳ dường như luôn cảm ứng được sự thay đổi của An thị, ứng phó trước, đao phong, đao bội, đao柄 xoay chuyển linh hoạt, lần lượt đỡ được những mũi châm độc xanh thẫm."
+    },
+    {
+      "id": 14,
+      "cn": "叮叮当当，短短时间内，孟奇的邪劫与安氏的蓝雪神针连续碰撞了十几次，发出悦耳的声音。",
+      "vi": "Ching ching ching, trong thời gian ngắn, Tà Kiếp của Mạnh Kỳ và Lan Tuyết Thần Châm của An thị va chạm liên tục hơn mười lần, phát ra âm thanh trong trẻo."
+    },
+    {
+      "id": 15,
+      "cn": "长刀对细针，孟奇又力量出众。精元浑厚，安氏虎口发麻，只得放弃进攻。身法展开，回气恢复。",
+      "vi": "Trường đao đối đầu với châm nhỏ, lại thêm Mạnh Kỳ lực lượng xuất chúng, tinh nguyên huy hậu, hổ khẩu của An thị tê dại, đành phải từ bỏ tấn công. Thân pháp triển khai, hồi khí phục hồi."
+    },
+    {
+      "id": 16,
+      "cn": "“杀！”孟奇暴喝一声。",
+      "vi": "\"Giết!\" Mạnh Kỳ quát lớn một tiếng."
+    },
+    {
+      "id": 17,
+      "cn": "安氏虽早有防备，还但是脚步一顿，加上她早就被孟奇用刚猛打法逼开，只能眼睁睁看着孟奇狂暴地冲向叶三，背后裸露的肌肤色成古铜，汗水流淌，鼓起的肌肉之上有两个深深的掌印。",
+      "vi": "An thị tuy đã phòng bị từ trước, nhưng vẫn khựng lại một nhịp, cộng thêm việc nàng đã bị Mạnh Kỳ dùng lối đánh cương mãnh đẩy ra từ trước, chỉ đành đứng nhìn Mạnh Kỳ hung hãn xông về phía Diệp Tam. Da thịt trần trụi sau lưng chuyển sang màu đồng cổ, mồ hôi chảy nhớp nháp, trên những cơ bắp căng phồng in hằn hai vết chưởng sâu hoắm."
+    },
+    {
+      "id": 18,
+      "cn": "深吸口气，安氏莲步轻踩。一溜烟追了过去。",
+      "vi": "Hít một hơi thật sâu, An thị bước chân sen nhẹ nhàng, đuổi theo như một làn khói."
+    },
+    {
+      "id": 19,
+      "cn": "孟奇打的主意就是欺负安氏不擅正面作战，以刚猛之势强行冲破她的纠缠。刀劈叶三，让他无力配合剑客围杀唐忍。",
+      "vi": "Chủ ý của Mạnh Kỳ chính là lợi dụng việc An thị không thiện chiến trong giao chiến chính diện, dùng thế cương mãnh để mạnh mẽ phá vỡ sự quấy rầy của nàng. Chém Diệp Tam, khiến hắn không còn sức lực để phối hợp với kiếm khách vây sát Đường Nhẫn."
+    },
+    {
+      "id": 20,
+      "cn": "只要支撑一两个呼吸。唐忍不难斩杀眼神呆滞的剑客，甚至让他没机会催发紫殇！",
+      "vi": "Chỉ cần trụ vững một hai hơi thở. Đường Nhẫn không khó gì để trảm sát tên kiếm khách thần sắc đờ đẫn, thậm chí khiến hắn không kịp kích phát Tử Thương!"
+    },
+    {
+      "id": 21,
+      "cn": "叶三眉心竖眼打开，幽绿妖异，阴灵和肉体受到保护，并未被雷言影响，见孟奇冲杀过来，左掌猛地下压。",
+      "vi": "Diêm Tam mở con mắt thứ ba giữa hai mày, ánh xanh biếc quỷ dị, âm linh và nhục thể được bảo hộ, không bị Lôi Ngôn ảnh hưởng. Thấy Mạnh Kỳ xung sát tới, hắn huy động chưởng trái mạnh mẽ đè xuống."
+    },
+    {
+      "id": 22,
+      "cn": "孟奇身体顿时一重，冲击之势为之放缓，只觉周围气流化成了重重枷锁，尽数加于己身。",
+      "vi": "Thân hình Mạnh Kỳ lập tức nặng trĩu, thế xung kích chậm lại, chỉ thấy luồng khí lưu xung quanh hóa thành từng lớp xiềng xích, tất cả đều trói buộc lên người mình."
+    },
+    {
+      "id": 23,
+      "cn": "不过他练的武功是金钟罩，是八九玄功，在力量之上甚至强于唐忍，此时肌肉一块块鼓结，猛然发力之下，身周突地发出一声声脆响，仿佛拔罐。",
+      "vi": "Nhưng võ công hắn tu luyện là Kim Chung Tráo, là Bát Cửu Huyền Công, về mặt lực lượng thậm chí còn mạnh hơn Đường Nhẫn. Lúc này cơ bắp từng khối căng phồng, dưới sức lực đột ngột, xung quanh thân hình phát ra từng tiếng giòn tan, tựa như đang hút giác."
+    },
+    {
+      "id": 24,
+      "cn": "他挣脱束缚，如鱼得水，邪劫化成一道威严青雷，电光闪烁地劈了过去，对背后的安氏不管不顾。",
+      "vi": "Hắn thoát khỏi trói buộc, như cá gặp nước, Tà Kiếp hóa thành một đạo thanh lôi uy nghiêm, chớp giật lóe lên chém sang, bất chấp An thị ở phía sau."
+    },
+    {
+      "id": 25,
+      "cn": "叶三本待再次进攻唐忍，没想到孟奇竟然狂暴地扯断了“枷锁”，只好侧身出拳，黑焰燃起。",
+      "vi": "Diêm Tam vốn định tấn công Đường Nhẫn lần nữa, không ngờ Mạnh Kỳ lại cuồng bạo扯 đứt \"xiềng xích\", đành phải nghiêng người ra quyền, hắc diễm bốc lên."
+    },
+    {
+      "id": 26,
+      "cn": "而且他的右臂鼓起，迅速胀大，有正常人两倍粗细，看似缓慢沉重，却不偏不倚，不早不慢地打中了孟奇的邪劫。",
+      "vi": "Hơn nữa cánh tay phải của hắn phồng lên, nhanh chóng to ra, gấp đôi độ dày so với người bình thường, thoạt nhìn chậm chạp nặng nề, nhưng lại không lệch không sai, không sớm không muộn mà đánh trúng Tà Kiếp của Mạnh Kỳ."
+    },
+    {
+      "id": 27,
+      "cn": "雷光跳跃，击碎黑焰，孟奇只觉大力涌来，叶三的力量竟然比自己全力而为还强！",
+      "vi": "Lôi quang nhảy múa, đánh tan hắc diễm, Mạnh Kỳ chỉ thấy một luồng đại lực ập tới, lực lượng của Diêm Tam lại còn mạnh hơn cả khi hắn toàn lực thi triển!"
+    },
+    {
+      "id": 28,
+      "cn": "不死印法运转，孟奇借力荡开，回身一刀，刚猛毕露，再次将安氏逼退。",
+      "vi": "Bất Tử Ấn Pháp vận chuyển, Mạnh Kỳ mượn lực đẩy ra, quay người chém một đao, cương mãnh lộ rõ, một lần nữa bức lui An thị."
+    },
+    {
+      "id": 29,
+      "cn": "“这是神的力量！”“叶三”面容肃穆，眉心绿光大作。",
+      "vi": "\"Đây là sức mạnh của thần!\" \"Diêm Tam\" thần sắc trang nghiêm, ánh xanh biếc giữa hai mày bùng phát dữ dội."
+    },
+    {
+      "id": 30,
+      "cn": "外面商水突地涌起狂涛，足有十丈，哗啦啦拍向小院。",
+      "vi": "Bên ngoài, Thương Thủy đột ngột dâng lên cuồng trào, cao đến mười trượng, ầm ầm vỗ vào tiểu viện."
+    },
+    {
+      "id": 31,
+      "cn": "水流来势汹汹，清澈之水迅速变得暗黑，腥气扑鼻，众人欲呕。",
+      "vi": "Dòng nước hung hãn, nước trong veo nhanh chóng trở nên đen ngòm, mùi tanh nồng xộc vào mũi, khiến mọi người buồn nôn."
+    },
+    {
+      "id": 32,
+      "cn": "孟奇不敢怠慢，邪劫绕身，一阵雷光暴起，将自身护得水泄不通。",
+      "vi": "Mạnh Kỳ không dám lơ là, Tà Kiếp quấn quanh thân, một trận lôi quang bạo khởi, bảo hộ bản thân kín kẽ không kẽ hở."
+    },
+    {
+      "id": 33,
+      "cn": "没有叶三的干扰，唐忍本已占据上风，眼看就要将剑客毙于刀下，却被黑浪涌来，打乱了步伐，只好沧澜竖劈，挡向波浪，刀光如白马过隙，快得仿佛梦幻，黑浪从中裂开，在唐忍两边经过。",
+      "vi": "Không có sự quấy nhiễu của Diêm Tam, Đường Nhẫn vốn đã chiếm thượng phong,眼看 sắp trảm sát kiếm khách dưới đao, nhưng bị hắc lãng ập tới, làm rối loạn bước chân, đành phải dùng Thương Lan thẳng chém, chặn đứng sóng nước, đao quang như bạch mã qua khe, nhanh đến mức tựa như mộng ảo, hắc lãng bị xé toạc, đi qua hai bên Đường Nhẫn."
+    },
+    {
+      "id": 34,
+      "cn": "孟奇这个时候最怕的便是剑客不顾自身，躲在波浪之中催发紫殇，那样唐忍就不得不用沧澜阻拦了，之后再无战力，留自己独立面对叶三和安氏两人。",
+      "vi": "Lúc này, điều Mạnh Kỳ sợ nhất là kiếm khách bất chấp bản thân, ẩn nấp trong sóng nước kích phát Tử Thương, như vậy Đường Nhẫn sẽ buộc phải dùng Thương Lan để ngăn cản, sau đó sẽ không còn chiến lực, để mình đơn độc đối mặt với Diêm Tam và An thị."
+    },
+    {
+      "id": 35,
+      "cn": "到了那时，纵使唐忍将沧澜刀丢给自己，不提得唐家血脉才能迅速掌握和驱使家族宝兵，自己这伪唐二必须沟通慑服一阵，光是自己用了“断清净”后消耗极大的精神就不够激发沧澜！",
+      "vi": "Đến lúc đó, dù Đường Nhẫn có ném Thương Lan đao cho mình, không kể đến việc phải có huyết mạch Đường gia mới có thể nhanh chóng nắm giữ và điều khiển bảo binh của gia tộc, mình là Đường Nhị giả này phải giao cảm và chế phục một lúc, chỉ riêng tinh thần đã tiêu hao cực lớn sau khi dùng \"Đoạn Thanh Tịnh\" là không đủ để kích phát Thương Lan!"
+    },
+    {
+      "id": 36,
+      "cn": "毕竟自己非是九窍，即使内力真气可以靠不死印法始终保持在巅峰状态，不怕挥霍，可精神却不行，只能靠舍身诀了——用宝兵比用雷痕消耗更大，因为它非借助天象，而是自行沟通天地，衍化自然之威，不拘泥环境。",
+      "vi": "Rốt cuộc mình không phải Cửu Khiếu, dù nội lực chân khí có thể nhờ Bất Tử Ấn Pháp luôn duy trì ở đỉnh phong, không sợ tiêu hao, nhưng tinh thần thì không được, chỉ có thể dựa vào Xá Thân Quyết — dùng bảo binh tiêu hao lớn hơn dùng Lôi Hân, vì nó không mượn thiên tượng, mà tự giao cảm thiên địa, diễn hóa tự nhiên chi uy, không bị ràng buộc bởi môi trường."
+    },
+    {
+      "id": 37,
+      "cn": "而且对面“叶三”和安氏不知是否提前沟通过紫殇，哪怕“叶三”复活消耗极大，有安氏在，也能用紫殇挡住自己的沧澜，于是，保存了大部分实力的“叶三”就可以面对精神疲倦难有作为的自己和唐忍了，结果用脚趾头都能想到。",
+      "vi": "Hơn nữa, đối phương \"Diêm Tam\" và An thị không biết có giao tiếp trước về Tử Thương hay không, dù \"Diêm Tam\" phục sinh tiêu hao cực lớn, nhưng có An thị ở đó, cũng có thể dùng Tử Thương chặn lại Thương Lan của mình, như vậy, \"Diêm Tam\" bảo toàn được phần lớn thực lực có thể đối mặt với mình và Đường Nhẫn đang tinh thần mệt mỏi khó có thể làm gì, kết quả dùng ngón chân cũng nghĩ ra được."
+    },
+    {
+      "id": 38,
+      "cn": "雷光缠绕，刀光如练，黑浪在孟奇身外烟消云散，越过他去。",
+      "vi": "Lôi quang quấn quýt, đao quang như lụa, hắc lãng bên ngoài thân Mạnh Kỳ tan biến như khói, vượt qua hắn mà đi."
+    },
+    {
+      "id": 39,
+      "cn": "正当他想着是趁黑浪过去的短暂混乱带着唐忍逃离，召集援兵。还是纠缠一阵，等待齐正言赶到时，心中忽然一动。因为感应之中，再无“叶三”、安氏、剑客和沉香踪迹了！",
+      "vi": "Đúng lúc hắn đang nghĩ là nên nhân lúc hỗn loạn ngắn ngủi khi hắc lãng đi qua, đưa Đường Nhẫn thoát ly, triệu tập viện binh, hay là quấy nhiễu một lúc, chờ Tề Chính Ngôn đến, thì trong lòng chợt động. Vì trong cảm ứng, không còn dấu vết của \"Diêm Tam\", An thị, kiếm khách và沉香 nữa!"
+    },
+    {
+      "id": 40,
+      "cn": "——孟奇将唐恕的尸体送去浣花米铺。除了是缓解唐家与浣花剑派的关系，还有告知齐正言，自己这边剑拔弩张，快到幕后之人现身的时候，让他密切关注，而自己与唐忍外出光明正大，他不至于忽略。",
+      "vi": "——Mạnh Kỳ đưa thi thể Đường Thù đến tiệm gạo Hoán Hoa. Ngoài việc xoa dịu quan hệ giữa Đường gia và Hoán Hoa Kiếm Phái, còn là để báo cho Tề Chính Ngôn biết rằng bên này tình hình đang căng thẳng đến cực điểm, sắp đến lúc kẻ chủ mưu lộ diện, yêu cầu hắn chú ý quan sát. Còn bản thân hắn cùng Đường Nhẫn ra ngoài một cách quang minh chính đại, đối phương sẽ không thể nào lơ là được."
+    },
+    {
+      "id": 41,
+      "cn": "水面波浪收敛，渐归平静。月光如初，依然洒落，千百年不变。",
+      "vi": "Sóng nước trên mặt hồ dần thu nhỏ, trở về tĩnh lặng. Ánh trăng vẫn như xưa, vẫn rọi xuống, ngàn năm vạn năm không đổi."
+    },
+    {
+      "id": 42,
+      "cn": "院子内，高大男子的尸体被拍烂腐蚀，成为血泥，除此之外，只剩孟奇和唐忍。",
+      "vi": "Trong sân, thi thể gã nam nhân cao lớn đã bị đánh nát, mục rữa, hóa thành đống bùn máu. Ngoài ra, chỉ còn lại Mạnh Kỳ và Đường Nhẫn."
+    },
+    {
+      "id": 43,
+      "cn": "逃了？他们逃了！",
+      "vi": "Chạy mất rồi? Chúng nó đã bỏ trốn!"
+    },
+    {
+      "id": 44,
+      "cn": "刚才威势赫赫的攻击后，“叶三”他们居然逃了！",
+      "vi": "Sau đợt tấn công uy phong lẫm liệt vừa rồi, \"Diệp Tam\" cùng bọn chúng vậy mà lại bỏ chạy!"
+    },
+    {
+      "id": 45,
+      "cn": "孟奇短暂错愕，旋即明悟，剑客是被精神控制强行驱使。这才直接与唐忍开战，否则叶家之人哪会如此鲁莽，铁了心和邪魔外道走到底？",
+      "vi": "Mạnh Kỳ thoáng sững sờ, nhưng lập tức hiểu ra, tên kiếm khách kia bị thần thức khống chế, buộc phải hành sự. Chỉ có như vậy hắn mới trực tiếp khai chiến với Đường Nhẫn, bằng không người nhà họ Diệp sao lại hành sự cẩu thả đến vậy, quyết tâm đi đến cùng với tà ma ngoại đạo?"
+    },
+    {
+      "id": 46,
+      "cn": "但精神控制有一个底线。那就是无论你怎么控制，都无法让对方做类似自杀的事情，除非他本身就有自杀倾向，求生的本能会使得元神爆发，挣脱控制！",
+      "vi": "Nhưng thần thức khống chế có một giới hạn. Đó là bất kể ngươi khống chế thế nào, cũng không thể bắt đối phương làm những việc tương tự tự sát, trừ phi bản thân hắn đã có khuynh hướng tự sát, bản năng sinh tồn sẽ khiến nguyên thần bùng phát, thoát khỏi sự khống chế!"
+    },
+    {
+      "id": 47,
+      "cn": "所以剑客若短时间内第二次催发紫殇，将会真气精力耗尽，在交手当中，于武者本能而言，形同自杀。",
+      "vi": "Cho nên, nếu kiếm khách trong thời gian ngắn lần thứ hai kích phát Tử Thương, chân khí và tinh lực sẽ cạn kiệt, trong lúc giao thủ, đối với bản năng của võ giả mà nói, chẳng khác nào tự sát."
+    },
+    {
+      "id": 48,
+      "cn": "也就是说。叶三无法直接让剑客这么做，只能等待他面临生死危机时。或在沧澜威力展露，气机牵引之下。自行激发，但安氏和叶三皆不擅正面作战，被孟奇蛮不讲理的霸道风格冲得七零八落，难以分心削弱唐忍，而唐忍外景刀法已然小成，很可能不给剑客催发紫殇的机会。",
+      "vi": "Nói cách khác. Diệp Tam không thể trực tiếp bắt kiếm khách làm chuyện đó, chỉ có thể chờ đợi khi hắn đối mặt với hiểm cảnh sinh tử. Hoặc dưới sự dẫn dắt khí cơ khi uy lực Thương Lan bộc phát. Tự mình kích phát, nhưng An thị và Diệp Tam đều không giỏi giao chiến chính diện, bị phong cách bá đạo, vô lý của Mạnh Kỳ đánh cho tan tác, khó lòng phân tâm để làm suy yếu Đường Nhẫn, mà đao pháp Ngoại Cảnh của Đường Nhẫn đã thành tựu sơ bộ, rất có thể sẽ không cho kiếm khách cơ hội kích phát Tử Thương."
+    },
+    {
+      "id": 49,
+      "cn": "加上刚才动静极大，交手再拖延下去，六扇门和各家高手都会赶到，到时候，众目睽睽之下，他们肯定会选择围杀邪魔。",
+      "vi": "Thêm vào đó, vừa rồi động tĩnh quá lớn, nếu giao thủ kéo dài thêm, Lục Phiến Môn và các cao thủ gia tộc đều sẽ ập đến, lúc đó, dưới ánh mắt của mọi người, bọn họ chắc chắn sẽ chọn cách vây sát tà ma."
+    },
+    {
+      "id": 50,
+      "cn": "所以，叶三以攻为守，抢得上风后当即逃走。",
+      "vi": "Vì vậy, Diệp Tam lấy công làm thủ, sau khi chiếm được thượng phong liền lập tức bỏ trốn."
+    },
+    {
+      "id": 51,
+      "cn": "“做事真够果决，一点也不拖泥带水……”纵使是敌人，孟奇也忍不住赞了一句。",
+      "vi": "\"Làm việc thật quả quyết, không chút dây dưa...\" Dù là kẻ thù, Mạnh Kỳ cũng không kìm được mà khen một câu."
+    },
+    {
+      "id": 52,
+      "cn": "他转头对唐忍道：“忍爷爷，我们速去六扇门，请求开启护城之阵，封锁邪魔逃走之路。”",
+      "vi": "Hắn quay đầu nói với Đường Nhẫn: \"Ông Nhẫn, chúng ta mau đến Lục Phiến Môn, xin mở trận hộ thành, phong tỏa đường rút lui của tà ma.\""
+    },
+    {
+      "id": 53,
+      "cn": "战到这个地步，他如何猜不到对面“叶三”的根底是养邪神！",
+      "vi": "Chiến đấu đến nước này, làm sao hắn không đoán được gốc rễ của \"Diệp Tam\" bên kia là kẻ nuôi dưỡng tà thần!"
+    },
+    {
+      "id": 54,
+      "cn": "而这种东西，六扇门和世家都是深恶痛绝，除之而后快。",
+      "vi": "Và loại thứ này, Lục Phiến Môn cùng các thế gia đều căm ghét tột cùng, trừ khử xong mới thấy nhẹ nhõm."
+    },
+    {
+      "id": 55,
+      "cn": "当然，邑城不大，护城之阵并不强，孟奇自己都能闯过，但如此一来，行踪就暴露了，将会陷入六扇门和世家围追堵截。",
+      "vi": "Tất nhiên, Ấp Thành không lớn, trận hộ thành cũng không mạnh, bản thân Mạnh Kỳ còn có thể phá qua, nhưng nếu làm vậy, tung tích sẽ bị lộ, sẽ rơi vào vòng vây truy bắt của Lục Phiến Môn và các thế gia."
+    },
+    {
+      "id": 56,
+      "cn": "“还得通知各家，斩杀叶三送的丫环！”唐忍咬牙切齿地道，刚才他用沧澜与紫殇对抗，无法分心孟奇的战斗，加上事情紧迫，暂时没有怀疑之心。",
+      "vi": "\"Còn phải thông báo cho các gia tộc, giết chết tỳ nữ mà Diệp Tam đã gửi đến!\" Đường Nhẫn nghiến răng nói, vừa rồi hắn dùng Thương Lan đối kháng với Tử Thương, không thể phân tâm vào trận chiến của Mạnh Kỳ, thêm vào đó tình hình cấp bách, tạm thời chưa sinh lòng nghi ngờ."
+    },
+    {
+      "id": 57,
+      "cn": "“好！”孟奇没有意见，这能防止叶三复活。",
+      "vi": "\"Được!\" Mạnh Kỳ không có ý kiến, điều này có thể ngăn cản Diệp Tam phục sinh."
+    },
+    {
+      "id": 58,
+      "cn": "根据江芷微的描述，孟奇知道在开窍期内，养邪神者借助炉鼎肉身复活须得保持在三里距离中，而且短时间内最多三次，否则阴灵磨灭，烟消云散。",
+      "vi": "Theo mô tả của Giang Chỉ Vi, Mạnh Kỳ biết rằng trong kỳ Khai Khiếu, kẻ nuôi dưỡng tà thần muốn mượn nhục thân lô đỉnh để phục sinh, phải duy trì trong phạm vi ba dặm, và trong thời gian ngắn tối đa ba lần, nếu không âm linh sẽ tiêu tan, biến mất không còn dấu vết."
+    },
+    {
+      "id": 59,
+      "cn": "“千面，走吧，不管唐二是真是假，养邪神之事一出，六扇门肯定将主要目标对准你，我们的计划难以实现了。”叶家附近，安氏凝重道。",
+      "vi": "\"Thiên Diện, đi thôi, bất kể Đường Nhị là thật hay giả, một khi chuyện nuôi dưỡng tà thần bị bại lộ, Lục Phiến Môn chắc chắn sẽ nhắm mục tiêu chính vào ngươi, kế hoạch của chúng ta khó mà thực hiện được.\" Gần nhà họ Diệp, An thị nói với vẻ mặt ngưng trọng."
+    },
+    {
+      "id": 60,
+      "cn": "经过交手，她大概肯定唐二是假的。",
+      "vi": "Qua vài chiêu giao thủ, nàng đã gần như chắc chắn rằng Đường Nhị là giả."
+    },
+    {
+      "id": 61,
+      "cn": "“叶三”脸色难看地道：“该死！我还等著周郡王氏和浣花剑派冲突，残破邑城，重创四家，借此血祭，让邪神突破瓶颈，跨入真正神灵领域……”",
+      "vi": "“Diệp Tam” sắc mặt khó coi, mắng: “Đáng chết! Ta còn đang chờ Vương thị ở Chu quận và Hoán Hoa Kiếm Phái xung đột, phá hủy thành trì, trọng thương bốn đại gia tộc, mượn đó mà huyết tế, giúp Ác Thần đột phá bình cảnh, bước vào lĩnh vực thần linh chân chính...”"
+    },
+    {
+      "id": 62,
+      "cn": "他策划此事，一是本派使命，挑动混乱，增加门派和世家的仇恨，二则也是为自身突破创造条件。",
+      "vi": "Hắn mưu tính chuyện này, một là vì sứ mệnh của bản phái, xúi giục hỗn loạn, tăng thêm hận thù giữa các môn phái và thế gia; hai là cũng để tạo điều kiện cho bản thân đột phá."
+    },
+    {
+      "id": 63,
+      "cn": "“冲突不起来了。”安氏叹了口气，“走吧，尽快出城。”",
+      "vi": "“Không thể xung đột nữa.” An thị thở dài, “Đi thôi, mau chóng rời khỏi thành.”"
+    },
+    {
+      "id": 64,
+      "cn": "叶三摇了摇头：“你先走，带着沉香，我自己返回叶家。”",
+      "vi": "Diệp Tam lắc đầu: “Ngươi đi trước, mang theo沉香, ta tự mình quay về Diệp gia.”"
+    },
+    {
+      "id": 65,
+      "cn": "“布置这么久，我不甘心就此离去，即使无法血祭四家，叶家我还是有把握的，只要邪神突破，我这具肉身不要也罢，换了面貌，谁还能找到我不成？”",
+      "vi": "“Bố trí bao lâu nay, ta không cam lòng rời đi như vậy. Dù không thể huyết tế bốn đại gia tộc, nhưng với Diệp gia, ta vẫn nắm chắc phần thắng. Chỉ cần Ác Thần đột phá, thân xác này có mất cũng chẳng sao, đổi diện mạo, ai còn tìm được ta?”"
+    },
+    {
+      "id": 66,
+      "cn": "“小心朝廷震怒，世家震怒，请出卜算和追踪高手。”安氏不太赞成，她倒不是有同伴之情，而是怕连累自己！(",
+      "vi": "“Cẩn thận triều đình nổi giận, thế gia phẫn nộ, mời cao thủ bói toán và truy tung.” An thị không mấy tán thành, nàng không phải vì tình đồng bạn, mà là sợ bị liên lụy!"
+    }
+  ]
+}

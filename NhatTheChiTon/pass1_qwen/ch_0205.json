@@ -1,0 +1,343 @@
+{
+  "id": 205,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 29,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 30,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 38,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第五十六章 破铜烂铁",
+      "vi": "Chương 56: Phá Đồng Lạn Thiết"
+    },
+    {
+      "id": 1,
+      "cn": "联姻？孟奇微微皱起眉头，这也太急了吧，不过想想若是要用唐明月联姻，必须得这么急，唐老爷子随时可能过世，作为长房孙女，按照礼法，她必须守孝三年，如今倒是能按上冲喜的名头。。２３。",
+      "vi": "Liên hôn? Mạnh Kỳ khẽ nhíu mày, chuyện này cũng gấp quá rồi, nhưng nghĩ lại, nếu muốn dùng Đường Minh Nguyệt để liên hôn, thì buộc phải gấp như vậy. Lão gia họ Đường bất cứ lúc nào cũng có thể qua đời, với tư cách là cháu gái trưởng phòng, theo lễ pháp, nàng phải giữ tang ba năm. Giờ đây, có lẽ chỉ còn cách mượn danh nghĩa xung hỷ mà thôi."
+    },
+    {
+      "id": 2,
+      "cn": "“唐家小姐自己是什么意愿？”孟奇想到昨日唐明月的恩义，开口询问道。",
+      "vi": "“Ý nguyện của tiểu thư nhà họ Đường ra sao?” Mạnh Kỳ nhớ đến ân nghĩa của Đường Minh Nguyệt hôm qua, lên tiếng hỏi."
+    },
+    {
+      "id": 3,
+      "cn": "他昨晚回来后一直藏在后院，除了齐正言没人知晓，以防唐叶凌万四个世家彻底撕破脸皮，宝兵和高手尽出，前来强杀，不过到了天明也不见动静，他就明白了世家们还是没有如此行事的勇气。",
+      "vi": "Đêm qua, sau khi trở về, hắn luôn ẩn náu ở hậu viện, ngoài Tề Chính Ngôn ra không ai hay biết, phòng khi Đường, Diệp, Lăng, Vạn bốn đại thế gia hoàn toàn xé toạc mặt nạ, tung hết bảo binh và cao thủ ra để cưỡng sát. Tuy nhiên, đến khi trời sáng vẫn không thấy động tĩnh gì, hắn liền hiểu ra rằng các thế gia vẫn chưa đủ can đảm để hành sự như vậy."
+    },
+    {
+      "id": 4,
+      "cn": "这里不是西域，是更繁华更稳定更有秩序的大晋，不仅有六扇门看着，世家和门派们也不愿意自身弟子外出后早不保夕。",
+      "vi": "Nơi đây không phải Tây Vực, mà là Đại Tấn phồn hoa, ổn định và có trật tự hơn, không chỉ có Lục Phiến Môn giám sát, mà các thế gia và môn phái cũng không muốn đệ tử của mình ra ngoài mà sớm muộn gì cũng mất mạng."
+    },
+    {
+      "id": 5,
+      "cn": "所以，即使四个世家谋划了花月楼围杀，也不敢持续太久，否则六扇门捕头肯定会前来阻拦，而若杀掉六扇门捕头，孟奇这种浪迹江湖的倒是不怕，普通世家有根基在，绝对逃不过事后的追索，说不得就家破人亡了。",
+      "vi": "Cho nên, dù bốn thế gia đã mưu tính bao vây sát hại tại Hoa Nguyệt Lâu, nhưng cũng không dám kéo dài quá lâu, nếu không, các đầu mục của Lục Phiến Môn chắc chắn sẽ đến ngăn cản. Còn nếu giết được đầu mục Lục Phiến Môn, thì những kẻ lang thang giang hồ như Mạnh Kỳ thì không sợ, nhưng các thế gia bình thường có căn cơ, tuyệt đối không thoát được sự truy cứu sau đó, nói không chừng sẽ gia phá nhân vong."
+    },
+    {
+      "id": 6,
+      "cn": "伙计看着昨晚据说大杀四方仅仅被宝兵逼退的孟奇，喉头蠕动了一下：“唐九小姐当然不愿意，叶三公子是什么为人，整个邑城谁人不知谁人不晓？据说她闹了一阵，但由于唐老爷子昏迷，长房又没有别的嫡亲长辈在，没能反抗成功。”",
+      "vi": "Tên tiểu nhị nhìn Mạnh Kỳ, kẻ mà đêm qua nghe đồn đã đại sát tứ phương, chỉ bị bảo binh bức lui, cổ họng nuốt nước bọt ực một cái: “Đường Cửu tiểu thư đương nhiên không đồng ý. Diệp Tam công tử là người thế nào, cả thành ấp ai mà chẳng biết? Nghe nói nàng đã làm ầm lên một trận, nhưng do lão gia họ Đường hôn mê, trưởng phòng lại không có bậc trưởng bối đích thân nào khác, nên không thể phản kháng thành công.”"
+    },
+    {
+      "id": 7,
+      "cn": "叶三公子比当初唐二公子更纨绔更淫逸，而且做事阴毒，心狠手辣，他房里打死丫环的事情也不是一次两次了，正常人家的女儿谁会想嫁给他？",
+      "vi": "Diệp Tam công tử còn hơn cả Đường Nhị công tử trước đây, vừa khuê vũ vừa dâm dật, hơn nữa làm việc âm độc, tâm địa tàn nhẫn. Chuyện hắn đánh chết tỳ nữ trong phòng cũng không phải một hai lần, con gái nhà tử tế ai lại muốn gả cho hắn?"
+    },
+    {
+      "id": 8,
+      "cn": "孟奇沉默下来，没再多说，一直到伙计出去，突地叹了口气。",
+      "vi": "Mạnh Kỳ im lặng, không nói thêm gì, cho đến khi tên tiểu nhị rời đi, hắn bỗng thở dài một tiếng."
+    },
+    {
+      "id": 9,
+      "cn": "“你想假冒唐二公子？”齐正言略皱眉头。",
+      "vi": "“Ngươi muốn giả mạo Đường Nhị công tử?” Tề Chính Ngôn hơi nhíu mày."
+    },
+    {
+      "id": 10,
+      "cn": "孟奇轻轻点头：“嗯，唐二公子虽然有祸事在身。但刺客得手之后肯定远遁，我又只冒充三日，搅混局面，破坏联姻，等他们再次派人前来，我早就取下面具，变回孟奇，他们还能知道是我扮得不成？”",
+      "vi": "Mạnh Kỳ khẽ gật đầu: “Ừ, Đường Nhị công tử tuy có họa sự, nhưng sau khi sát thủ ra tay thành công, chắc chắn sẽ xa遁. Ta chỉ giả mạo ba ngày, khuấy đảo cục diện, phá hoại liên hôn. Đợi khi họ lại phái người đến, ta đã sớm tháo mặt nạ, trở lại là Mạnh Kỳ, họ còn biết là ta giả không?”"
+    },
+    {
+      "id": 11,
+      "cn": "“唐九小姐于我有恩，唐叶凌万四个家族主事之人和我有仇，大丈夫处身世间。若不能有仇报仇，有恩报恩，心意何安？”",
+      "vi": "“Đường Cửu tiểu thư có ơn với ta, những người cầm đầu bốn gia tộc Đường, Diệp, Lăng, Vạn có cừu với ta. Đại trượng phu sống giữa thế gian, nếu không thể báo cừu trả ơn, thì lòng dạ sao yên?”"
+    },
+    {
+      "id": 12,
+      "cn": "昨日之后，自己安然逃离，唐叶凌万四个家族若不提高警惕，防备自己刺杀家族重要人物才是怪事。",
+      "vi": "Sau hôm qua, mình đã an toàn thoát thân, nếu bốn gia tộc Đường, Diệp, Lăng, Vạn không đề cao cảnh giác, phòng bị mình ám sát nhân vật quan trọng của gia tộc, thì mới là chuyện lạ."
+    },
+    {
+      "id": 13,
+      "cn": "虽然自己能潜伏隐藏，依靠“不死印法”来源于刺客一面的特殊，花费时日，一一暗杀。但如此一来，就未必能阻止得了定亲，等到定亲之后再杀掉叶三公子叶孝杰，加上当日花月楼唐明月的提醒。肯定会出现自己与唐明月暗通曲款，情投意合，所以阻止联姻的传闻。",
+      "vi": "Mặc dù mình có thể tiềm phục ẩn náu, nhờ vào đặc thù từ phương diện sát thủ của “Bất Tử Ấn Pháp”, tốn thời gian để lần lượt ám sát. Nhưng làm như vậy, chưa chắc đã ngăn được việc đính hôn. Đợi đến khi đính hôn xong rồi mới giết Diệp Tam công tử Diệp Hiếu Kiệt, cộng thêm lời nhắc nhở của Đường Minh Nguyệt tại Hoa Nguyệt Lâu ngày hôm đó, chắc chắn sẽ xuất hiện tin đồn rằng mình và Đường Minh Nguyệt đã âm thông khúc khoản, tình đầu ý hợp, nên mới ngăn cản liên hôn."
+    },
+    {
+      "id": 14,
+      "cn": "这种流言蜚语，自己是无妨。但唐明月乃世家嫡女，清誉很重要，若两人真的有感情。事后成为情侣，倒不失为一段江湖佳话，可自己压根儿对唐明月没感觉，也从未想过“以身相许”，如此行事，唐明月名声尽毁，对她这种世家小姐，无异于生不如死。",
+      "vi": "Loại lưu ngôn phi ngữ này, mình thì không sao. Nhưng Đường Minh Nguyệt là đích nữ của thế gia, thanh danh rất quan trọng. Nếu hai người thực sự có tình cảm, sau này thành đôi, thì cũng không mất đi là một giai thoại giang hồ. Nhưng mình căn bản không có cảm giác gì với Đường Minh Nguyệt, cũng chưa bao giờ nghĩ đến chuyện “dùng thân báo đáp”. Hành sự như vậy, thanh danh của Đường Minh Nguyệt sẽ tan tành, đối với một tiểu thư thế gia như nàng, khác nào sống không bằng chết."
+    },
+    {
+      "id": 15,
+      "cn": "而且，这里是大晋，不是西域，不可能任由自己肆无忌惮地暗杀，只要成功几次，且波及当初动手之外的人，六扇门高手和周郡王氏的高手肯定会前来缉拿，事情并非想象中那么轻松，否则没有半步外景镇压的世家，早就被左道人物灭门夺宝了。",
+      "vi": "Hơn nữa, nơi đây là Đại Tấn, không phải Tây Vực, không thể để mình tùy tiện ám sát. Chỉ cần thành công vài lần, và liên lụy đến những người không liên quan đến vụ việc ban đầu, cao thủ Lục Phiến Môn và cao thủ họ Vương ở Chu Quận chắc chắn sẽ đến bắt giữ. Chuyện không hề dễ dàng như tưởng tượng, nếu không, các thế gia không có Bán Bộ Ngoại Cảnh trấn áp, sớm đã bị những kẻ tà đạo diệt môn đoạt bảo rồi."
+    },
+    {
+      "id": 16,
+      "cn": "齐正言轻吸口气，没有阻止，只是指出疑难：“光靠面具，可未必瞒得过亲人？唐二公子的举止、喜好和习惯，我们都不知晓，而且他比你高一点。”",
+      "vi": "Tề Chính Ngôn hít một hơi nhẹ, không ngăn cản, chỉ chỉ ra khó khăn: “Chỉ dựa vào mặt nạ, chưa chắc đã qua mắt được người thân? Cử chỉ, sở thích và thói quen của Đường Nhị công tử, chúng ta đều không biết, hơn nữa hắn cao hơn ngươi một chút.”"
+    },
+    {
+      "id": 17,
+      "cn": "“唐二公子外出多年，历尽艰辛，武功有成，举止、喜好和习惯出现改变再正常不过，并且他当时喉咙受伤，我能以此为理由尽量少说话，免得露陷，至于身高嘛……”孟奇忽地笑了笑，身体发出一阵脆响，生生拔高了一寸，脸色肌肉轻微蠕动，乍眼看去似乎变成了另外一个人。",
+      "vi": "“Đường Nhị công tử ra ngoài nhiều năm, trải qua gian khổ, võ công có thành, cử chỉ, sở thích và thói quen thay đổi là chuyện bình thường. Hơn nữa, hắn từng bị thương ở cổ họng, ta có thể lấy lý do này để ít nói, tránh lộ liễu. Còn về chiều cao…” Mạnh Kỳ bỗng cười, thân thể phát ra một tiếng giòn, cao lên một tấc, da thịt trên mặt khẽ co giật, nhìn thoáng qua dường như đã biến thành một người khác."
+    },
+    {
+      "id": 18,
+      "cn": "齐正言嘴巴半张：“这？”",
+      "vi": "Tề Chính Ngôn há hốc miệng: “Cái này?”"
+    },
+    {
+      "id": 19,
+      "cn": "“这就是玄功的神妙，对身体的细致强大掌控。”孟奇嘿嘿笑道，“我还能按照面具，将自身容貌调整得与唐二公子有五六分相像。”",
+      "vi": "“Đây chính là thần diệu của huyền công, là sự kiểm soát tinh vi và mạnh mẽ đối với thân thể.” Mạnh Kỳ cười hề hề, “Ta còn có thể điều chỉnh dung mạo của mình theo mặt nạ, để có năm sáu phần giống Đường Nhị công tử.”"
+    },
+    {
+      "id": 20,
+      "cn": "等进了唐家，以唐二公子的身份做事会方便很多，迟早弥补自己冰阙的损失！",
+      "vi": "Đợi khi đã bước vào nhà Đường, lấy thân phận Đường Nhị công tử mà hành sự sẽ thuận lợi hơn nhiều, sớm muộn gì cũng bù đắp được tổn thất của Băng Khuyết!"
+    },
+    {
+      "id": 21,
+      "cn": "纵使唐家怀疑真假，自己也乐得扯皮，反正只要搅混水三日，又不是要长久冒充下去。",
+      "vi": "Cho dù nhà Đường nghi ngờ thật giả, bản thân hắn cũng sẵn lòng gây sự, miễn là khuấy đục nước ba ngày, chứ chẳng phải giả mạo lâu dài."
+    },
+    {
+      "id": 22,
+      "cn": "齐正言收敛讶异，沉声道：“你先随我出城，我将本门收集的唐家各人资料给你，之后万事小心。”",
+      "vi": "Tề Chính Ngôn thu lại vẻ kinh ngạc, trầm giọng nói: “Ngươi trước tiên theo ta ra khỏi thành, ta sẽ đưa cho ngươi tư liệu về các thành viên nhà Đường mà bản môn thu thập được, sau đó mọi việc phải cẩn thận.”"
+    },
+    {
+      "id": 23,
+      "cn": "唐家本族府邸位于商水出城处，院落深深，青苔蔓延，尽显百年世家的沧桑与底蕴。",
+      "vi": "Phủ đệ của tộc trưởng nhà Đường tọa lạc nơi thương thủy ra khỏi thành, viện lạc sâu hun hút, rêu phong lan tràn, toát lên vẻ phong trần và thâm trầm của một thế gia trăm năm."
+    },
+    {
+      "id": 24,
+      "cn": "由于是唐五爷“刺杀”浣花剑派主事而身亡，其余唐家之人不同意为他办丧事，因为这形同对浣花剑派宣战，故而只有他们这一房有哭声传出，唐府其余各处皆保持原样，但整个府邸似乎一片阴云惨淡，暗流汹涌。",
+      "vi": "Do Đường Ngũ gia “xông sát” chủ sự Hoán Hoa Kiếm Phái mà bỏ mạng, những người khác trong nhà Đường không đồng ý tổ chức tang lễ cho hắn, bởi điều đó tương đương với tuyên chiến với Hoán Hoa Kiếm Phái, cho nên chỉ có nhánh họ này mới có tiếng khóc than, các nơi khác trong Đường phủ đều giữ nguyên trạng thái, nhưng cả tòa phủ dường như phủ một lớp âm u ảm đạm, ngầm ẩn sóng ngầm cuồn cuộn."
+    },
+    {
+      "id": 25,
+      "cn": "门口几名侍卫不时偷瞧门内，偶尔对视一眼，皆唉声叹气。",
+      "vi": "Vài tên thị vệ ở cửa thỉnh thoảng lén nhìn vào trong, đôi khi liếc nhìn nhau, đều thở dài ngao ngán."
+    },
+    {
+      "id": 26,
+      "cn": "“二爷怎么想的？好好的把九小姐嫁给叶三那个混球！”一名侍卫咬牙切齿道。",
+      "vi": "“Nhị gia nghĩ thế nào? Tốt đẹp lại gả Cửu tiểu thư cho tên hỗn đản Diệp Tam kia!” Một tên thị vệ nghiến răng nói."
+    },
+    {
+      "id": 27,
+      "cn": "叶三恶名远播邑城，就连寻常人家也不愿意自身女儿嫁给他，何况世家大族！",
+      "vi": "Ác danh của Diệp Tam đã vang xa khắp huyện thành, ngay cả nhà thường dân cũng không muốn con gái mình gả cho hắn, huống hồ là thế gia đại tộc!"
+    },
+    {
+      "id": 28,
+      "cn": "另外一名侍卫叹了口气：“形势比人强，若不联姻，绑住叶家，紧靠王氏，根本无法在邑城立族了。”",
+      "vi": "Một tên thị vệ khác thở dài: “Thế đạo hơn người, nếu không liên hôn, trói buộc nhà Diệp, dựa dẫm vào nhà Vương, căn bản không thể lập tộc ở huyện thành được.”"
+    },
+    {
+      "id": 29,
+      "cn": "“呸！若非二爷、五爷、七爷他们脑子糊涂，放弃浣花剑派这个强援，何至于落到这个地步？哼，而且联姻凭什么得九小姐，七爷家十三小姐年纪幼小不提，二爷家六小姐早就到出阁年龄了！”旁边的侍卫低声咒骂道，“我看是二爷想趁机将九小姐踢出去，过去又不是没有女家主的事情！”",
+      "vi": "“Phì! Nếu không phải Nhị gia, Ngũ gia, Thất gia bọn họ đầu óc mê muội, từ bỏ cường viện Hoán Hoa Kiếm Phái, sao đến nỗi rơi vào cảnh này? Hừ, hơn nữa liên hôn cớ sao phải là Cửu tiểu thư, Thập Tam tiểu thư nhà Thất gia tuổi còn nhỏ không nói, Lục tiểu thư nhà Nhị gia đã đến tuổi xuất giá từ lâu rồi!” Thị vệ bên cạnh低声 chửi rủa, “Ta thấy là Nhị gia muốn nhân cơ hội đá Cửu tiểu thư ra ngoài, xưa nay đâu phải không có nữ gia chủ!”"
+    },
+    {
+      "id": 30,
+      "cn": "对于世家大族来说，女家主的情况非常少，一般只有两种可能，一是家主这一房只剩独女，且天赋横溢，比其他房男子尤甚，加上家主和长老力撑，这才成为家主，招婿入赘。二是这名女子外有足以镇压整个家族的强援。",
+      "vi": "Đối với thế gia đại tộc, trường hợp nữ gia chủ rất hiếm, thường chỉ có hai khả năng: một là nhánh gia chủ chỉ còn lại một cô con gái duy nhất, thiên phú vượt trội, hơn cả nam tử các nhánh khác, cộng thêm gia chủ và trưởng lão ủng hộ hết sức, mới trở thành gia chủ, chiêu rể nhập赘. Hai là nữ nhân này bên ngoài có cường viện đủ sức trấn áp cả gia tộc."
+    },
+    {
+      "id": 31,
+      "cn": "唐明月所有条件都不具备，除非唐老爷子突然苏醒，凭借多年威压和只忠心于他的长老客卿，强势做出这个决定，不过他若死去，唐明月这个家主之位也坐不稳，可唐二爷等人却急匆匆为她定亲，还是挑的最差选择，难免让人不解。",
+      "vi": "Đường Minh Nguyệt không có đủ điều kiện nào, trừ phi Đường lão gia đột ngột tỉnh lại, dựa vào uy áp nhiều năm và các trưởng lão, khách khanh chỉ trung thành với ông, mạnh mẽ đưa ra quyết định này, nhưng nếu ông qua đời, vị trí gia chủ của Đường Minh Nguyệt cũng không ngồi vững, vậy mà Đường Nhị gia bọn họ lại vội vàng định hôn cho nàng, còn chọn lựa tệ nhất, khó tránh khỏi khiến người ta không hiểu."
+    },
+    {
+      "id": 32,
+      "cn": "最先说话那名侍卫摇头道：“据说是叶家家主亲自为叶三求娶九小姐，说要让她管住叶三。嘿，若能管得住，他自己早干嘛去了？”",
+      "vi": "Tên thị vệ nói trước tiên lắc đầu: “Nghe nói gia chủ nhà Diệp đích thân cầu hôn Cửu tiểu thư cho Diệp Tam, nói là để nàng quản thúc Diệp Tam. Hê, nếu quản được, hắn đã làm gì từ lâu rồi?”"
+    },
+    {
+      "id": 33,
+      "cn": "叶三能如此跋扈，毫无疑问是家主嫡子。",
+      "vi": "Diệp Tam có thể bá đạo như vậy, không nghi ngờ gì là đích tử của gia chủ."
+    },
+    {
+      "id": 34,
+      "cn": "想到如花似玉，为人善良，从不摆架子的九小姐要嫁给神憎鬼厌的叶三，他们这些侍卫也颇为郁闷，互看一眼，再次唉声叹气。这种事情，他们根本没有发言权。",
+      "vi": "Nghĩ đến Cửu tiểu thư hoa nhường nguyệt thẹn, tính tình lương thiện, không bao giờ ra oai, lại phải gả cho tên Diệp Tam thần tặc quỷ oán, bọn thị vệ này cũng khá uất ức, nhìn nhau, lại thở dài. Chuyện này, bọn họ căn bản không có quyền phát ngôn."
+    },
+    {
+      "id": 35,
+      "cn": "突然，一个略微瘦削的男子缓步走了过来，他左手提着一把被黑色刀鞘包裹的长刀。气势冷冽，眼神凌厉。",
+      "vi": "Đột nhiên, một nam nhân hơi gầy bước chậm rãi đến, tay trái cầm một thanh trường đao được bao trong vỏ đao màu đen. Khí thế lạnh lẽo, ánh mắt sắc lẹm."
+    },
+    {
+      "id": 36,
+      "cn": "“来客止步。”一名侍卫赶紧迎了上去。",
+      "vi": "“Khách đến dừng bước.” Một tên thị vệ vội vàng đón lên."
+    },
+    {
+      "id": 37,
+      "cn": "这名男子正是孟奇，他已经戴上面具，此时看了看侍卫。又看了看门口挂着的“唐府”匾额，沙哑着声音道：“什么时候我变成客人了？”",
+      "vi": "Nam nhân này chính là Mạnh Kỳ, hắn đã đeo mặt nạ, lúc này nhìn thị vệ, lại nhìn tấm biển “Đường phủ” treo ở cửa, giọng khàn khàn nói: “Khi nào ta thành khách rồi?”"
+    },
+    {
+      "id": 38,
+      "cn": "“你……”这名侍卫讶异地看着孟奇，这才觉得他与唐老爷子有几分相像。",
+      "vi": "“Ngươi…” Tên thị vệ kinh ngạc nhìn Mạnh Kỳ, lúc này mới thấy hắn có几分 giống Đường lão gia."
+    },
+    {
+      "id": 39,
+      "cn": "一名在唐府多年的侍卫眼皮一跳。又惊又喜地道：“二少爷？”",
+      "vi": "Một tên thị vệ đã ở Đường phủ nhiều năm giật mí mắt, vừa kinh vừa hỉ nói: “Nhị thiếu gia?”"
+    },
+    {
+      "id": 40,
+      "cn": "孟奇轻轻颔首，故作世家傲慢地道：“难为你还记得我。”",
+      "vi": "Mạnh Kỳ khẽ gật đầu, giả bộ kiêu ngạo như bậc thế gia, cất giọng: “Khó cho ngươi vẫn còn nhớ đến ta.”"
+    },
+    {
+      "id": 41,
+      "cn": "鬼知道他是谁！",
+      "vi": "Quỷ mới biết hắn là ai!"
+    },
+    {
+      "id": 42,
+      "cn": "“您，您没死？真好！回来的正好！”这名侍卫仔细端详，从身高外貌等确定就是自家二少爷，脸现狂喜地道。",
+      "vi": "“Ngươi… ngươi không chết? Thật tốt quá! Về đúng lúc!” Tên thị vệ kia chăm chú quan sát, từ chiều cao đến dung mạo đều xác định chính là nhị thiếu gia nhà mình, mặt lộ vẻ cuồng hỉ, vội nói."
+    },
+    {
+      "id": 43,
+      "cn": "孟奇沙哑道：“出了什么事？”",
+      "vi": "Mạnh Kỳ giọng khàn đặc hỏi: “Xảy ra chuyện gì?”"
+    },
+    {
+      "id": 44,
+      "cn": "几名侍卫你一言我一语将事情大概讲述了一遍，孟奇耐著性子听完了这些早就打听到的消息，末了沉声道：“长兄如父，谁敢打九妹主意，先得问过我手中之刀！",
+      "vi": "Vài tên thị vệ mỗi người một câu, kể lại đại khái sự tình. Mạnh Kỳ nhẫn nại nghe hết những tin tức mà hắn sớm đã dò la được, cuối cùng trầm giọng: “Trường huynh như phụ, ai dám để mắt đến Cửu muội, trước hết phải hỏi qua thanh đao trong tay ta!”"
+    },
+    {
+      "id": 45,
+      "cn": "“带我去见二叔他们。”",
+      "vi": "“Đưa ta đi gặp Nhị thúc và các vị.”"
+    },
+    {
+      "id": 46,
+      "cn": "侍卫分出一人，引著孟奇入府，其余则好奇又期待地打量著二少爷，忽地发现他每一步迈出的距离完全一致，形同丈量！",
+      "vi": "Thị vệ phân một người dẫn Mạnh Kỳ vào phủ, những người còn lại vừa tò mò vừa kỳ vọng nhìn chằm chằm nhị thiếu gia, bỗng phát hiện mỗi bước chân hắn giơ ra đều có khoảng cách hoàn toàn giống nhau, tựa như đang đo đạc!"
+    },
+    {
+      "id": 47,
+      "cn": "“二少爷，二少爷的实力……”他们瞠目结舌，虽然是普通侍卫，但这点眼力还是有的！",
+      "vi": "“Nhị thiếu gia, thực lực của nhị thiếu gia…” Họ trợn mắt há mồm, tuy chỉ là thị vệ bình thường, nhưng chút nhãn lực này vẫn có!"
+    },
+    {
+      "id": 48,
+      "cn": "唐家大厅内，上首两张太师椅无人就坐，以示家主尚在，左右两侧各有一溜四方椅排到门边，椅子间隔是小方桌，供放茶用。",
+      "vi": "Trong đại sảnh họ Đường, hai chiếc thái sư ỷ ở vị trí thượng thủ không ai ngồi, để tỏ ý gia chủ vẫn còn tại vị. Hai bên trái phải mỗi bên có một hàng tứ phương ỷ xếp đến tận cửa, giữa các ghế là những chiếc bàn vuông nhỏ, dùng để đặt trà."
+    },
+    {
+      "id": 49,
+      "cn": "左手是主，右边为客，左手领头之人为五十多岁半百老头，宽袍大袖，头戴梁冠，他下首是位年近四十的儒雅男子，手摇折扇，嘴角含笑，依次下来有着几位长老、客卿首领和唐二公子这一辈的几位年轻高手，唐明月因为是长房唯一子弟，也坐在了门边。",
+      "vi": "Bên trái là chủ, bên phải là khách. Người đứng đầu bên trái là một lão nhân hơn năm mươi tuổi, mặc rộng áo dài tay, đầu đội lương quan. Dưới ông là một nam nhân gần bốn mươi tuổi, phong thái nhã nhặn, tay phe phẩy quạt gấp, khóe miệng mỉm cười. Tiếp theo lần lượt là vài vị trưởng lão, khách khanh thủ lĩnh và vài cao thủ trẻ tuổi cùng thế hệ với Đường Nhị công tử. Đường Minh Nguyệt vì là tử đệ duy nhất của trưởng phòng, nên cũng ngồi ở gần cửa."
+    },
+    {
+      "id": 50,
+      "cn": "右边最上首是个年纪不大的公子哥，国字脸，宽鼻阔嘴，行止端庄，腰配长剑，坐在那里，竟给人岳峙渊渟之感，他的下方依次是叶凌万家的家主和几位九窍长老，再之后则是叶三与另外两家的嫡子——凌大公子，万三公子。",
+      "vi": "Vị trí thượng thủ bên phải là một công tử tuổi không lớn, mặt chữ quốc, mũi rộng miệng to, hành xử đoan trang, lưng đeo trường kiếm. Ngồi ở đó, lại mang đến cho người ta cảm giác như núi cao vực sâu. Dưới hắn lần lượt là gia chủ của ba nhà Diệp, Lăng, Vạn và vài vị cửu khiếu trưởng lão. Tiếp theo là Diệp Tam cùng đích tử của hai nhà còn lại — Lăng Đại công tử và Vạn Tam công tử."
+    },
+    {
+      "id": 51,
+      "cn": "“明月，叶家如此心诚，明日你就与孝杰订婚吧，也算为老爷子冲喜。”唐二爷威严说道。",
+      "vi": "“Minh Nguyệt, nhà họ Diệp thành tâm như vậy, ngày mai ngươi hãy đính hôn với Hiếu Kiệt, cũng coi như là xua xui cho lão gia.” Đường Nhị thúc uy nghiêm nói."
+    },
+    {
+      "id": 52,
+      "cn": "唐明月脸色苍白，横了对自己挤眉弄眼的叶三一眼，强撑著道：“二叔，我乃长房嫡女，婚嫁之事须得家主同意，你虽暂代家主之位，还不是真正的家主。”",
+      "vi": "Đường Minh Nguyệt mặt mày tái nhợt, liếc xéo Diệp Tam đang nheo mắt nháy với mình, cố gượng nói: “Nhị thúc, ta là đích nữ của trưởng phòng, chuyện hôn nhân phải có gia chủ đồng ý. Ngươi tuy tạm thời thay thế vị trí gia chủ, nhưng vẫn chưa phải là gia chủ thực sự.”"
+    },
+    {
+      "id": 53,
+      "cn": "叶三笑嘻嘻地道：“明月，你这话就不对了，若老爷子过世，家主之位不是唐二叔，就是唐七叔，他们都同意你与我定亲，这与家主决定有何区别？”",
+      "vi": "Diệp Tam cười hì hì nói: “Minh Nguyệt, lời này của ngươi không đúng rồi. Nếu lão gia qua đời, vị trí gia chủ không phải là Đường Nhị thúc thì cũng là Đường Thất thúc. Cả hai đều đồng ý cho ngươi và ta đính hôn, điều này có gì khác biệt so với quyết định của gia chủ?”"
+    },
+    {
+      "id": 54,
+      "cn": "言之有理……其他人都轻轻颔首。",
+      "vi": "Có lý… Mọi người đều khẽ gật đầu."
+    },
+    {
+      "id": 55,
+      "cn": "唐明月深吸口气道：“我二兄乃长房嫡子，礼法规定的家主，若他未亡，二叔、七叔凭什么决定我的婚嫁？”",
+      "vi": "Đường Minh Nguyệt hít sâu một hơi, nói: “Nhị ca ta là đích tử của trưởng phòng, là gia chủ theo quy định của lễ pháp. Nếu hắn chưa qua đời, Nhị thúc và Thất thúc lấy tư cách gì mà quyết định chuyện hôn nhân của ta?”"
+    },
+    {
+      "id": 56,
+      "cn": "叶三摊开扇子摇了摇：“休提唐二生死未卜，家主之位不可能一直等着他，就算他完好归来，以他的破铜烂铁刀法，何以服众，何以成为家主？”",
+      "vi": "Diệp Tam mở quạt phe phẩy: “Đừng nhắc đến chuyện Đường Nhị sống chết chưa rõ. Vị trí gia chủ không thể mãi chờ đợi hắn. Ngay cả khi hắn bình an trở về, với bộ đao pháp đồng nát sắt vụn của hắn, lấy gì mà phục chúng, lấy gì mà làm gia chủ?”"
+    },
+    {
+      "id": 57,
+      "cn": "“是啊，当初唐二被三哥打得跪地求饶，若他成为家主，只会是唐家之耻！”凌大和万三笑着附和。",
+      "vi": "“Đúng vậy, lúc trước Đường Nhị bị Tam ca đánh đến quỳ xuống cầu xin tha mạng. Nếu hắn làm gia chủ, chỉ là nỗi nhục của họ Đường thôi!” Lăng Đại và Vạn Tam cười nói, phụ họa theo."
+    },
+    {
+      "id": 58,
+      "cn": "忽然，一道沙哑的声音响起：",
+      "vi": "Bỗng nhiên, một giọng nói khàn đặc vang lên:"
+    },
+    {
+      "id": 59,
+      "cn": "“叶三，那你接我一刀破铜烂铁试试。”",
+      "vi": "“Diệp Tam, vậy ngươi thử tiếp một đao đồng nát sắt vụn của ta xem.”"
+    },
+    {
+      "id": 60,
+      "cn": "孟奇邪劫拔出，动作如同精确丈量。",
+      "vi": "Mạnh Kỳ rút kiếm, động tác chuẩn xác tột cùng."
+    },
+    {
+      "id": 61,
+      "cn": "随着长刀出鞘之势，他宛如缩地成寸，出现于大厅内，刀光暴涨，刚猛霸道，竟似无坚不摧！",
+      "vi": "Theo thế trường đao xuất thược, hắn tựa như thu địa thành tấc, hiện thân trong đại sảnh, đao quang bạo tăng, cương mãnh bá đạo, tựa hồ vô kiên bất tồi!"
+    },
+    {
+      "id": 62,
+      "cn": "右侧上首的王载轻咦一声，右手下意识握住了剑柄。(",
+      "vi": "Vương Tái ngồi ở vị trí thượng thủ bên phải khẽ \"hừ\" một tiếng, tay phải theo bản năng nắm chặt chuôi kiếm."
+    }
+  ]
+}

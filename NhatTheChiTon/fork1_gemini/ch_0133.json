@@ -1,0 +1,73 @@
+{
+  "id": 133,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "Dịch nhầm '谢酒鬼' thành 'Tả Tửu Quỷ' (谢 đọc là Tạ).",
+      "suggestion": "Chương 49: Tạ Tửu Quỷ"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '恨不得' chưa được dịch.",
+      "suggestion": "Nữ mã tặc kia sững sờ, nhìn Mạnh Kỳ đang chăm chú nghiên cứu kiếm pháp, nhìn gương mặt tuấn tú môi đỏ răng trắng của hắn, trong lòng bỗng dâng lên vài phần nóng bỏng, hận không thể nuốt chửng hắn..."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '难堪' (khó coi/xấu hổ) vào bản dịch tiếng Việt, và dịch sai 'Bần tỳ' (nhân vật nữ mã tặc không phải ni cô/đạo cô, gốc là 属下 hoặc tự nhận mình thấp kém).",
+      "suggestion": "vẻ mặt vừa lúng túng vừa sợ hãi, lại cố tỏ ra bình tĩnh nói: “Ta võ công thấp kém, đa tạ Ngũ Gia chỉ điểm, lập tức trở về khổ luyện.”"
+    },
+    "27": {
+      "issue": "Dịch sót cụm từ tiếng Trung 'vi mao' (渺茫 - miểu mang/mờ mịt), để lại tiếng Trung nửa mùa.",
+      "suggestion": "hy vọng thực sự vô cùng mờ mịt."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '兴垩奋' (hưng phấn) do lỗi gõ phin hoặc lỗi OCR, cần dịch thoát ý.",
+      "suggestion": "Hắn hưng phấn đứng dậy"
+    },
+    "41": {
+      "issue": "Tên địa danh trong bản dịch không đồng nhất: CN ghi '西街' (Tây Nhai / Phố Tây), nhưng VI lại dịch thành 'Tây Tịch'. Các câu sau (52) cũng dịch là 'Tây Tịch'.",
+      "suggestion": "Đổi 'Tây Tịch' thành 'Phố Tây' hoặc 'Tây Nhai' cho thống nhất."
+    },
+    "42": {
+      "issue": "Dịch nhầm tên '谢酒鬼' (Tạ Tửu Quỉ) thành 'Tả Tửu Quỉ'.",
+      "suggestion": "Đổi 'Tả Tửu Quỉ' thành 'Tạ Tửu Quỉ'."
+    },
+    "44": {
+      "issue": "Dịch nhầm '谢酒鬼' thành 'Tả Tửu Quỉ'.",
+      "suggestion": "Đổi 'Tả Tửu Quỉ' thành 'Tạ Tửu Quỉ'."
+    },
+    "45": {
+      "issue": "Dịch nhầm '谢酒鬼' thành 'Tả Tửu Quỉ'.",
+      "suggestion": "Đổi 'Tả Tửu Quỉ' thành 'Tạ Tửu Quỉ'."
+    },
+    "47": {
+      "issue": "Dịch nhầm '谢酒鬼' thành 'Tả Tửu Quỉ'.",
+      "suggestion": "Đổi 'Tả Tửu Quỉ' thành 'Tạ Tửu Quỉ'."
+    },
+    "51": {
+      "issue": "Dịch nhầm '谢酒鬼' thành 'Tả Tửu Quỉ'.",
+      "suggestion": "Đổi 'Tả Tửu Quỉ' thành 'Tạ Tửu Quỉ'."
+    },
+    "52": {
+      "issue": "Lặp lại lỗi dịch '西街' thành 'Tây Tịch'.",
+      "suggestion": "Đổi 'Tây Tịch' thành 'Phố Tây'."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Cụm 'kiếm mi tinh mục' để nguyên văn Hán Việt trong câu văn miêu tả thuần Việt tạo cảm giác cứng nhắc, lậm cấu trúc Hán.",
+      "suggestion": "Đổi thành 'mày kiếm mắt sáng' hoặc 'lông mày như kiếm, mắt sáng như sao'."
+    },
+    "60": {
+      "issue": "Tên nhân vật '谢酒鬼' bị dịch nhầm thành 'Tả Tửu Quỷ', chữ 谢 trong họ người phải dịch là 'Tạ' (Tạ Tửu Quỷ).",
+      "suggestion": "Cố Trường Thanh lấy ra một túi nhỏ đá quý, đưa cho Tạ Tửu Quỷ: “Không chỉ hai nghìn đâu.”"
+    },
+    "62": {
+      "issue": "Tên '谢酒鬼' tiếp tục bị dịch nhầm thành 'Tả Tửu Quỷ'.",
+      "suggestion": "Tạ Tửu Quỷ mở túi ra xem, trên mặt cuối cùng cũng lộ ra một nụ cười, lần đầu tiên nhìn thẳng vào hai người Mạnh Kỳ: “Ồ, da dẻ mịn màng, từ Trung Nguyên đến sao? Hay là từ ốc đảo trên dãy tuyết phía Bắc?”"
+    }
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "id": 216,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 6,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 8,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 11,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 12,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 23,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 27,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 45,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 48,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 49,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十七章 邪神",
+      "vi": "Chương 67: Tà Thần"
+    },
+    {
+      "id": 1,
+      "cn": "火焰，本该灼热明亮，阳刚温暖，可此时却显得阴惨惨，绿油油，仿佛坟地里的鬼火，忽明忽暗。顶点小说",
+      "vi": "Lửa lẽ ra phải nóng bỏng, rực rỡ, dương cương ấm áp, nhưng lúc này lại hiện lên vẻ âm u, xanh lét, tựa như quỷ hỏa trong nghĩa địa, chập chờn sáng tối."
+    },
+    {
+      "id": 2,
+      "cn": "“小心！”面对这诡异场景，孟奇脱口而出，邪劫扬起，拖出一抹银白电光。",
+      "vi": "\"Cẩn thận!\" Đối mặt với cảnh tượng quỷ dị này, Mạnh Kỳ thốt lên, Tà Kiếp vung lên, kéo theo một vệt điện quang ngân bạch."
+    },
+    {
+      "id": 3,
+      "cn": "话语刚落，废墟里突地扑出来一道幽绿扭曲的身影，他不像实物，宛如水中的倒影，随着波浪而摇晃。",
+      "vi": "Lời vừa dứt, từ đống đổ nát bỗng chốc phóng ra một bóng hình u ám, vặn vẹo, nó không giống vật thực, tựa như bóng phản chiếu dưới nước, lay lắt theo sóng."
+    },
+    {
+      "id": 4,
+      "cn": "呜呜呜！",
+      "vi": "U u u!"
+    },
+    {
+      "id": 5,
+      "cn": "虚幻哭泣声带着浓郁畏惧，恐怖的威压让孟奇等人心头一颤。",
+      "vi": "Tiếng khóc ảo ảnh mang theo nỗi sợ hãi nồng đậm, uy áp kinh khủng khiến Mạnh Kỳ và những người khác rùng mình."
+    },
+    {
+      "id": 6,
+      "cn": "这种威严不是来自洪荒猛兽般的气息，亦非天地灾难前的渺小感觉，而是起于灵魂深处，仿佛这道幽绿身影是自己灵魂的主宰，生命的主宰，忍不住害怕，忍不住颤栗！",
+      "vi": "Uy nghiêm này không đến từ khí tức hung mãnh như thú dữ洪荒, cũng không phải cảm giác nhỏ bé trước thảm họa thiên địa, mà bắt nguồn từ sâu thẳm linh hồn, tựa như bóng hình u ám kia là chủ tể của linh hồn, chủ tể của sinh mệnh, không kìm được sợ hãi, không kìm được run rẩy!"
+    },
+    {
+      "id": 7,
+      "cn": "邪异幽影扑向的目标正是当日围杀孟奇的刀客，他乃九窍高手，纵使心神被慑，亦能迅速稳定，一刀劈出，刚猛凌厉，刀气纵横，杀伐大盛。",
+      "vi": "Mục tiêu mà bóng hình quỷ dị phóng tới chính là đao khách ngày hôm đó vây sát Mạnh Kỳ, hắn là cao thủ Cửu Khiếu, dù tâm thần bị nhiếp, cũng nhanh chóng ổn định, một đao chém ra, cương mãnh lợi hại, đao khí hoành ngang, sát khí đại thịnh."
+    },
+    {
+      "id": 8,
+      "cn": "“是邪神！躲开！”王载目光凝固，大喝出声，长剑如权杖般挥出，浩然之气勃发，充塞附近，至大至正，荡灭阴邪。",
+      "vi": "\"Là Tà Thần! Tránh ra!\" Vương Tải ánh mắt凝 lại, lớn tiếng quát, trường kiếm như quyền trượng vung ra, hạo nhiên chi khí bùng phát, tràn ngập xung quanh, chí đại chí chính, đả diệt âm tà."
+    },
+    {
+      "id": 9,
+      "cn": "他一剑挥出的时候，距离邪神还有七八丈远，可长剑未落，整个人已经随着剑势到了邪神一丈以内，宛如缩地成寸！",
+      "vi": "Khi hắn vung kiếm, khoảng cách với Tà Thần còn bảy tám trượng, nhưng trường kiếm chưa rơi, cả người đã theo thế kiếm đến trong vòng một trượng của Tà Thần, tựa như thu địa thành thốn!"
+    },
+    {
+      "id": 10,
+      "cn": "刀客听到王载呼喊时，刀气已然斩中了幽绿邪影，但它似乎只是幻影，略微涟漪之中，劲气直接透了过去，咔嚓一声斩断了一根燃烧的木梁。",
+      "vi": "Đao khách nghe tiếng quát của Vương Tải, đao khí đã chém trúng bóng hình u ám, nhưng nó dường như chỉ là ảo ảnh, trong gợn sóng nhẹ, kình khí xuyên thẳng qua, kêu răng rắc, chém đứt một thanh gỗ đang cháy."
+    },
+    {
+      "id": 11,
+      "cn": "邪影快如鬼魅，直接扑中了长刀，然而，它没有实质地穿透了，一下就与刀客的身体重叠。",
+      "vi": "Bóng hình quỷ dị nhanh như quỷ mị, trực tiếp扑 trúng trường đao, tuy nhiên, nó không xuyên thủng thực chất, mà lập tức chồng lên thân thể đao khách."
+    },
+    {
+      "id": 12,
+      "cn": "刀客的护体罡气毫无反应，血肉如初雪遇阳，诡秘融化，在王载“守正剑斩落”前。幽绿邪影穿过肉身，扑向了一位捕头，原地只有根根毛发飘落，全部苍白，不复黑色。",
+      "vi": "Hộ thể cương khí của đao khách không hề phản ứng, huyết nhục như sơ tuyết gặp dương, bí mật tan chảy, trước khi \"Thủ Chính Kiếm\" của Vương Tải giáng xuống. Bóng hình u ám xuyên qua nhục thân,扑 tới một vị phủ đầu, tại chỗ chỉ còn từng sợi lông tóc rơi xuống, tất cả đều trắng bệch, không còn màu đen."
+    },
+    {
+      "id": 13,
+      "cn": "这看得众人汗毛耸立，不寒而栗，邪神太恐怖了！",
+      "vi": "Cảnh tượng này khiến mọi người lông tóc dựng đứng, rùng mình, Tà Thần quá kinh khủng!"
+    },
+    {
+      "id": 14,
+      "cn": "刀剑无效，劲气无效，吞血噬肉，无可阻挡！",
+      "vi": "Đao kiếm vô hiệu, kình khí vô hiệu, nuốt huyết cắn thịt, vô khả ngăn cản!"
+    },
+    {
+      "id": 15,
+      "cn": "开窍期武者内练身体。血气旺盛，弱小阴邪难侵，加上种种调动自身阳气和调和之气的法门，遇到阴鬼邪物时不会毫无办法，可是，现在的非是普通阴邪，而是邪神，开窍常规手段看来完全无效！",
+      "vi": "Võ giả Khai Khiếu kỳ nội luyện thân thể. Huyết khí vượng, âm tà yếu khó xâm, cộng thêm các pháp môn điều động dương khí và hòa điều chi khí, khi gặp âm quỷ tà vật sẽ không hoàn toàn bất lực, nhưng, giờ đây không phải âm tà thường, mà là Tà Thần, thủ đoạn thông thường của Khai Khiếu dường như hoàn toàn vô hiệu!"
+    },
+    {
+      "id": 16,
+      "cn": "凌家持着“翻云刀”的长老受邪神威压和恐怖表现的影响，心神激荡。咬牙催发了宝兵。",
+      "vi": "Trưởng lão nhà họ Lăng cầm \"Phiên Vân Đao\" bị ảnh hưởng bởi uy áp và biểu hiện kinh khủng của Tà Thần, tâm thần kích động. Nắm chặt răng, kích phát bảo binh."
+    },
+    {
+      "id": 17,
+      "cn": "“等……”王载的阻止被宛如天地塌陷的轰隆巨响淹没了，月华倒转，冥冥寞寞，一道刀光夹着翻云覆雨之势斩向了邪神。",
+      "vi": "\"Đợi...\" Lời ngăn cản của Vương Tải bị tiếng ầm ầm tựa như thiên địa sụp đổ nhấn chìm, nguyệt hoa đảo chuyển, minh minh mạc mạc, một đạo đao quang mang theo thế phiên vân phúc vũ chém về phía Tà Thần."
+    },
+    {
+      "id": 18,
+      "cn": "邪神突地崩散。化成朵朵幽绿火焰，四面飞舞。",
+      "vi": "Tà Thần bỗng chốc tan rã. Hóa thành từng đóa lửa u ám, bay lượn bốn phía."
+    },
+    {
+      "id": 19,
+      "cn": "刀光吞没了邪神，一切重归黑暗，月光跃出。照透废墟。",
+      "vi": "Đao quang nuốt chửng Tà Thần, mọi thứ trở về bóng tối, ánh trăng nhảy ra. Chiếu thấu đống đổ nát."
+    },
+    {
+      "id": 20,
+      "cn": "凌家长老大口喘气，略微放松之际，瞳孔一下剧烈收缩。只看见一朵朵幽绿火焰在自己面前汇聚，重新化为幽影，虽然比刚才黯淡了不少，但邪气威压丝毫不减。",
+      "vi": "Lão gia trưởng họ Lăng thở dốc, trong khoảnh khắc hơi thở vừa kịp buông lỏng, đồng tử đột ngột co rút kịch liệt. Chỉ thấy từng đốm lửa xanh biếc tụ lại trước mặt, tái hợp thành bóng ma u ám. Tuy ánh sáng đã mờ nhạt hơn trước, nhưng sát khí cùng uy áp tà ác vẫn không hề suy giảm."
+    },
+    {
+      "id": 21,
+      "cn": "邪神一扑，血肉消融，白发飘落，“血祭”了一位凌家长老，若非翻云刀锋锐外露，恐怕持兵者难逃此劫。",
+      "vi": "Tà thần phóng mình lao tới, huyết nhục tan chảy, mái tóc bạc bay lả tả, \"huyết tế\" một vị lão gia trưởng họ Lăng. Nếu không phải đao phong của Phiên Vân Đao sắc bén lộ ra, người cầm binh khí e rằng khó thoát khỏi kiếp nạn này."
+    },
+    {
+      "id": 22,
+      "cn": "“邪神聚散如意，须得用浩然之气定住，才能被宝兵杀死！”王载的声音带着几分急切几分怜悯几分正气。",
+      "vi": "\"Tà thần tụ tán tùy ý, phải dùng hào nhiên chi khí trấn giữ, mới có thể bị bảo binh giết chết!\" Giọng nói của Vương Tải mang theo vài phần cấp bách, vài phần thương xót và vài phần chính khí."
+    },
+    {
+      "id": 23,
+      "cn": "虽然邪神反噬后，阴灵和炉鼎全亡，不再有复活之能，但邪神本身能散能聚，难以锁定杀死，必须有特殊法门定住，或趁它吞食活人的刹那，方能奏效，因此六扇门和世家门派将邪神视为必须除去的隐患。",
+      "vi": "Mặc dù sau khi Tà thần phản噬, âm linh và lô đỉnh đều tiêu vong, không còn khả năng phục sinh, nhưng bản thân Tà thần có thể tán cũng có thể tụ, khó mà khóa chặt để tiêu diệt. Bắt buộc phải có đặc thù pháp môn trấn giữ, hoặc nhân lúc nó nuốt sống người, mới có thể phát huy tác dụng. Vì lẽ đó, Lục Phiến Môn cùng các thế gia môn phái đều xem Tà thần là ẩn họa nhất định phải trừ khử."
+    },
+    {
+      "id": 24,
+      "cn": "邪神似乎知道王载的浩然之气能定住自己，身影虚幻游走，避开着王载，短短几个呼吸的时间，就有四五道惨叫发出，皆是三家长老客卿被它扑中。",
+      "vi": "Tà thần dường như biết hào nhiên chi khí của Vương Tải có thể trấn giữ nó, thân ảnh hư ảo du động, né tránh Vương Tải. Chỉ trong vài hơi thở, đã có bốn năm tiếng thét đau đớn vang lên, đều là do lão gia trưởng và khách khanh của ba nhà bị nó vồ trúng."
+    },
+    {
+      "id": 25,
+      "cn": "幽绿邪神一晃，宛如夜里影子般扑向了孟奇。",
+      "vi": "Tà thần xanh biếc lóe lên, tựa như bóng ma trong đêm tối, phóng thẳng về phía Mạnh Kỳ."
+    },
+    {
+      "id": 26,
+      "cn": "孟奇不死印法运转，精神外发，心意内守，心灵沉静，映照着四周，并运转阿难破戒刀法，以心感心。",
+      "vi": "Mạnh Kỳ vận chuyển Bất Tử Ấn Pháp, thần thức ngoại phát, tâm ý nội thủ, tâm linh tĩnh lặng, soi chiếu tứ phía, đồng thời vận dụng A Nan Phá Giới Đao Pháp, lấy tâm cảm tâm."
+    },
+    {
+      "id": 27,
+      "cn": "暴虐、杀戮、血腥……邪神就像诸多负面念头的聚集，扭曲伸缩，最不清净最堕红尘，让孟奇根本无法施展断清净和落红尘。",
+      "vi": "Bạo ngược, sát戮, huyết tinh... Tà thần tựa như nơi tụ hội của vô số niệm đầu tiêu cực, vặn vẹo co giãn, là thứ bất thanh tịnh nhất, sa đọa hồng trần nhất, khiến Mạnh Kỳ hoàn toàn không thể thi triển Đoạn Thanh Tịnh và Lạc Hồng Trần."
+    },
+    {
+      "id": 28,
+      "cn": "他念头一转，邪劫暴起，宛如晴空霹雳，当头斩下！",
+      "vi": "Hắn chuyển niệm, Tà kiếp bạo khởi, tựa như sấm sét giữa trời quang, chém thẳng xuống đầu!"
+    },
+    {
+      "id": 29,
+      "cn": "这一刀，孟奇全力而为，刀势几有雷霆天罚之威，至刚至猛，霸道暴烈，吸取著周围气流和生机，催发着邪劫的雷劲。",
+      "vi": "Một đao này, Mạnh Kỳ dốc toàn lực, đao thế mang vài phần uy nghiêm của lôi đình thiên phạt, chí cương chí mãnh, bá đạo bạo liệt, hút lấy luồng khí và sinh cơ xung quanh, thúc đẩy lôi kình của Tà kiếp."
+    },
+    {
+      "id": 30,
+      "cn": "刀光化成一道青雷，浩浩荡荡劈落，让目睹之人有种天地变小，从而雷光充塞的感觉。",
+      "vi": "Đao quang hóa thành một đạo thanh lôi, hung hãn giáng xuống, khiến những kẻ chứng kiến cảm thấy trời đất thu nhỏ lại, nhường chỗ cho sấm sét tràn ngập tứ phương."
+    },
+    {
+      "id": 31,
+      "cn": "邪神幽影原本模糊不清，此时突地裂开一道缝隙，长出一颗妖异威严的眼睛，绿光化箭，躲著雷霆，快过刀光，射向孟奇头部！",
+      "vi": "U ảnh của Tà Thần vốn mờ mịt, lúc này bỗng nứt ra một khe hở, mọc lên một con mắt quái dị uy nghiêm, lục quang hóa thành mũi tên, lách qua lôi đình, nhanh hơn đao quang, bắn thẳng vào đầu Mạnh Kỳ!"
+    },
+    {
+      "id": 32,
+      "cn": "孟奇对邪神的元神冲击早有预防，外放的精神收缩，死死守住眉心，右手稳如山岳，没有丝毫抖动。",
+      "vi": "Mạnh Kỳ đã sớm đề phòng xung kích nguyên thần của Tà Thần, thần thức ngoại phóng thu lại, cố thủ chặt chẽ nơi mi tâm, tay phải vững chãi như sơn nhạc, không hề run rẩy."
+    },
+    {
+      "id": 33,
+      "cn": "无声无息间，绿光所化之箭射中了孟奇，他只觉头脑眩晕，疼痛欲裂，嗡鸣不断，鼻孔里流出了两股鲜血，耳孔、眼角、嘴边皆有血痕！",
+      "vi": "Trong im lặng, mũi tên hóa từ lục quang đã bắn trúng Mạnh Kỳ, hắn chỉ thấy đầu óc choáng váng, đau nhức muốn nứt toác, tiếng ong ong không dứt, hai lỗ mũi chảy ra hai vệt máu tươi, lỗ tai, khóe mắt, mép miệng đều có vết máu!"
+    },
+    {
+      "id": 34,
+      "cn": "邪劫迟缓了一下，但旋即稳定，依然刚猛无俦地劈下。",
+      "vi": "Tà kiếp chậm lại một nhịp, nhưng lập tức ổn định, vẫn hung hãn vô song giáng xuống."
+    },
+    {
+      "id": 35,
+      "cn": "噼里啪啦，长刀穿过了邪神，但有电光闪烁，跳跃不定，让一股股阴气消散。",
+      "vi": "Rắc rắc, trường đao xuyên qua Tà Thần, nhưng có điện quang lóe lên, nhảy nhót bất định, khiến từng luồng âm khí tan biến."
+    },
+    {
+      "id": 36,
+      "cn": "邪神麻痹了一下，王载赶了上来，大喝一声：",
+      "vi": "Tà Thần tê liệt một thoáng, Vương Tải vội vã xông tới, quát lớn một tiếng:"
+    },
+    {
+      "id": 37,
+      "cn": "“威武不能屈！”",
+      "vi": "“Vinh hoa không thể khuất phục!”"
+    },
+    {
+      "id": 38,
+      "cn": "他整个人仿佛笼上了一层光辉，气息节节攀升，浩然之气充塞院子，压得邪神颤栗抖动，宛如呆滞。",
+      "vi": "Toàn thân hắn dường như được bao phủ bởi một tầng hào quang, khí tức liên tục leo thang, hào nhiên chi khí tràn ngập sân viện, đè khiến Tà Thần run rẩy, tựa như đờ đẫn."
+    },
+    {
+      "id": 39,
+      "cn": "孟奇倒退几步，稳定着受创的元神，恢复著眩晕，可眼睛却专注地看着王载，不放过见识浩然之气使用的机会。",
+      "vi": "Mạnh Kỳ lùi lại vài bước, ổn định nguyên thần bị thương, hồi phục cơn choáng váng, nhưng ánh mắt vẫn tập trung nhìn Vương Tải, không bỏ lỡ cơ hội chứng kiến hào nhiên chi khí được vận dụng."
+    },
+    {
+      "id": 40,
+      "cn": "威武不能屈，这是浩然之气几门之一……孟奇心中一凛。",
+      "vi": "Uy vũ bất năng khuất, đây là một trong những môn của Hạo Nhiên chi khí... Mạnh Kỳ trong lòng chợt giật mình."
+    },
+    {
+      "id": 41,
+      "cn": "这一招必须浩然之气登堂入室才能使用，吸纳天地之间无形的浩然之气，遇强愈强，威武不能屈！",
+      "vi": "Nhất thức này phải đợi Hạo Nhiên chi khí đạt đến mức đăng đường nhập thất mới có thể thi triển, hấp thu vô hình Hạo Nhiên chi khí giữa trời đất, gặp cường càng cường, uy vũ bất năng khuất!"
+    },
+    {
+      "id": 42,
+      "cn": "据说曾经有位王家子弟，在七窍时掌握了这招，结果遭遇半步外景的敌人，遇强越强，历经血战，生生杀掉了对方。",
+      "vi": "Tương truyền từng có một vị tử đệ Vương gia, khi ở cảnh Thất Tấu đã nắm được chiêu này, kết quả gặp phải kẻ địch ở Bán Bộ Ngoại Cảnh, gặp cường càng mạnh, trải qua huyết chiến, sống sót giết chết đối phương."
+    },
+    {
+      "id": 43,
+      "cn": "“威武不能屈”效果胜过孟奇的舍身诀，后遗症也轻不少，用孟奇的话来说，简直是作弊！爆种必备！",
+      "vi": "Hiệu quả của \"Uy vũ bất năng khuất\" vượt xa Xá Thân Quyết của Mạnh Kỳ, di chứng cũng nhẹ hơn không ít, dùng lời của Mạnh Kỳ thì đơn giản là gian lận! Bắt buộc phải có khi bùng nổ tiềm năng!"
+    },
+    {
+      "id": 44,
+      "cn": "当然，它也有缺点，那就是不能超过面对敌人的总和气息，不像舍身诀，以自身为标准。",
+      "vi": "Tất nhiên, nó cũng có nhược điểm, đó là không thể vượt quá tổng khí tức của kẻ địch đối mặt, không giống Xá Thân Quyết lấy bản thân làm chuẩn."
+    },
+    {
+      "id": 45,
+      "cn": "守正剑落下，以堂堂正正之势斩中了邪神。",
+      "vi": "Thủ Chính Kiếm rơi xuống, với thế堂堂 chính chính chém trúng Ác Thần."
+    },
+    {
+      "id": 46,
+      "cn": "邪神浑身颤动，一股股似幽绿似浅黑的气流不断往外喷出消散，僵立原地。",
+      "vi": "Toàn thân Ác Thần run rẩy, từng luồng khí lưu tựa như u lục, tựa như thanh hắc không ngừng phun ra rồi tan biến, đứng đơ tại chỗ."
+    },
+    {
+      "id": 47,
+      "cn": "王载抽剑急退，万家长老心领神会地提起燎原枪，刺了过去！",
+      "vi": "Vương Tải rút kiếm vội lui, các trưởng lão Vạn gia hiểu ý, nâng Liều Nguyên Thương lên, đâm tới!"
+    },
+    {
+      "id": 48,
+      "cn": "枪影漫天，枪尖却是千变万化之中的不变，赤红火焰汇聚，高度凝练，没有丝毫分散。",
+      "vi": "Thương ảnh mãn thiên, nhưng thương尖 lại là bất biến giữa vạn biến, hỏa diễm xích hồng hội tụ, ngưng luyện cao độ, không chút phân tán."
+    },
+    {
+      "id": 49,
+      "cn": "这一次，附近没有事物燃烧，也没有自然感应，那朵摇曳的火焰深沉内敛，随着枪尖，刺入了邪神体内。",
+      "vi": "Lần này, xung quanh không có vật gì bốc cháy, cũng không có tự nhiên cảm ứng, đóa hỏa diễm lay lắt ấy thâm trầm nội liễm, theo thương尖, đâm vào trong thân Ác Thần."
+    },
+    {
+      "id": 50,
+      "cn": "轰的一下，赤红火焰爆开，以阴邪之气为养分，迅速将邪神变成了一根火把。",
+      "vi": "Ầm một tiếng, hỏa diễm xích hồng bạo khai, lấy âm tà chi khí làm dưỡng chất, nhanh chóng biến Ác Thần thành một cây đuốc."
+    },
+    {
+      "id": 51,
+      "cn": "王载身周的浩然之气消失，额头冷汗如雨，刚才“威武不能屈”让他受到的反噬显然不轻，万家和凌家持兵长老更是筋疲力尽，走路都要喘几口气的感觉。",
+      "vi": "Hạo Nhiên chi khí quanh thân Vương Tải biến mất, mồ hôi lạnh trên trán rơi như mưa, phản kích mà hắn chịu từ \"Uy vũ bất năng khuất\" rõ ràng không nhẹ, các trưởng lão cầm binh khí của Vạn gia và Lăng gia càng thêm kiệt sức, đi đường còn phải thở gấp."
+    },
+    {
+      "id": 52,
+      "cn": "好在邪神已经被灭，众人皆是松了口气，还好没造成严重后果。",
+      "vi": "May mà Ác Thần đã bị diệt, mọi người đều thở phào nhẹ nhõm, may mắn không gây ra hậu quả nghiêm trọng."
+    },
+    {
+      "id": 53,
+      "cn": "哗啦，燃烧砖木掉落之声突发，一口紫色明艳之剑漂浮了出来，它的背后有一朵幽绿而黯淡的火焰，正缓缓抽长变大，化为人影！",
+      "vi": "Rào rào, tiếng gạch gỗ bốc cháy rơi xuống đột ngột, một thanh kiếm tử sắc minh diễm lơ lửng bay ra, phía sau nó có một đóa hỏa diễm u lục mà u ám, đang từ từ kéo dài lớn lên, hóa thành nhân ảnh!"
+    },
+    {
+      "id": 54,
+      "cn": "“还没死？”",
+      "vi": "\"Chưa chết sao?\""
+    },
+    {
+      "id": 55,
+      "cn": "“还差一点！”",
+      "vi": "\"Còn thiếu một chút!\""
+    },
+    {
+      "id": 56,
+      "cn": "众人又惊又惧，邪神太难杀了吧？若是被它吞食血肉恢复过来，在场之人，甚至全城生灵没有一个能存活！",
+      "vi": "Mọi người vừa kinh vừa sợ, Ác Thần khó giết quá nhỉ? Nếu bị nó nuốt thịt máu khôi phục lại, những người có mặt, thậm chí sinh linh toàn thành không ai sống sót!"
+    },
+    {
+      "id": 57,
+      "cn": "齐正言咬牙就要尝试浑天宝鉴，不过这不专门克制阴邪，不知效果如何，其他长老客卿都将目光投向了王载，希望他鼓起余勇，将邪神最后的残留干掉。",
+      "vi": "Tề Chính Ngôn nghiến răng định thử Hồn Thiên Bảo Giám, nhưng nó không chuyên khắc âm tà, không biết hiệu quả ra sao, các trưởng lão khách khanh khác đều hướng ánh mắt về phía Vương Tải, hy vọng hắn lấy lại dũng khí, giết sạch tàn dư cuối cùng của Ác Thần."
+    },
+    {
+      "id": 58,
+      "cn": "王载脸色发白，运气调息，抓紧时间恢复。",
+      "vi": "Vương Tải mặt mày tái nhợt, vận khí điều tức, tranh thủ thời gian khôi phục."
+    },
+    {
+      "id": 59,
+      "cn": "就在这时，一道人影冲了上去。",
+      "vi": "Đúng lúc này, một bóng người xông lên."
+    },
+    {
+      "id": 60,
+      "cn": "“唐二郎！”",
+      "vi": "“Đường Nhị Lang!”"
+    },
+    {
+      "id": 61,
+      "cn": "“小二！”",
+      "vi": "“Nhị Lang!”"
+    },
+    {
+      "id": 62,
+      "cn": "“唐景！”",
+      "vi": "“Đường Cảnh!”"
+    },
+    {
+      "id": 63,
+      "cn": "一声声惊呼表明了出手之人的身份，正是孟奇！",
+      "vi": "Từng tiếng kinh hô vang lên, tiết lộ thân phận người ra tay, chính là Mạnh Kỳ!"
+    },
+    {
+      "id": 64,
+      "cn": "孟奇邪劫扬起，雷光缠绕，诛邪灭秽，斩中了幽绿火焰。",
+      "vi": "Mạnh Kỳ vung lên Xà Tặc, lôi quang quấn quýt, trừ tà diệt uế, chém trúng ngọn lửa xanh biếc."
+    },
+    {
+      "id": 65,
+      "cn": "火焰摇曳，不断被电光击得消散，但始终坚挺不灭，顽强地想要扑向孟奇。",
+      "vi": "Ngọn lửa lay lắt, liên tục bị điện quang đánh cho tan rã, nhưng vẫn kiên cường không tắt, ngoan cường muốn lao về phía Mạnh Kỳ."
+    },
+    {
+      "id": 66,
+      "cn": "众人呼吸屏住，惴惴不安！",
+      "vi": "Mọi người nín thở, lo lắng bất an!"
+    },
+    {
+      "id": 67,
+      "cn": "阴气扑面，邪意近身，孟奇一咬牙，丹田内凝聚的那几丝紫雷劲迸发。",
+      "vi": "Âm khí phả vào mặt, tà ý cận thân, Mạnh Kỳ nghiến răng, mấy sợi tử lôi kình ngưng tụ trong đan điền bùng phát."
+    },
+    {
+      "id": 68,
+      "cn": "一道道紫色雷霆窜出，至刚至阳，尊贵威严，顺着邪神火焰游走，一下将它彻底击溃，连虚影也被打灭！",
+      "vi": "Từng đạo tử lôi xé ra, chí cương chí dương, tôn quý uy nghiêm, men theo tà thần hỏa di chuyển, một cái đánh tan tành nó, ngay cả hư ảnh cũng bị đánh diệt!"
+    },
+    {
+      "id": 69,
+      "cn": "孟奇还没练成紫雷刀法，只是单纯地使用紫雷劲，可想不到效果如此之好！",
+      "vi": "Mạnh Kỳ chưa luyện thành Tử Lôi Đao Pháp, chỉ đơn thuần sử dụng Tử Lôi Kình, nhưng không ngờ hiệu quả lại tốt đến vậy!"
+    },
+    {
+      "id": 70,
+      "cn": "紫色雷霆缠绕之中，一件幽绿色的事物凝聚掉落，孟奇左手一伸，悄然将它接住。",
+      "vi": "Trong vòng xoáy của tử lôi, một vật thể xanh biếc ngưng tụ rơi xuống, Mạnh Kỳ đưa tay trái ra, lặng lẽ bắt lấy."
+    },
+    {
+      "id": 71,
+      "cn": "这是一颗眼睛，一颗幽绿邪异的眼睛！",
+      "vi": "Đó là một con mắt, một con mắt xanh biếc tà dị!"
+    },
+    {
+      "id": 72,
+      "cn": "紫雷消散，这处院子内的阴气彻底瓦解，紫殇剑啪一声掉落在地。(",
+      "vi": "Tử lôi tan biến, âm khí trong sân viện này hoàn toàn tan rã, Tử Thương Kiếm kêu “cạch” một tiếng rơi xuống đất."
+    }
+  ]
+}

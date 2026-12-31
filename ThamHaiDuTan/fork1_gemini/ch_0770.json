@@ -1,0 +1,57 @@
+{
+  "id": 770,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 6,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch ở đầu câu tiếng Việt: '毕竟'",
+      "suggestion": "Xóa hoặc dịch thoát ý chữ 毕竟 thành 'dù sao thì'."
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '金星' vào giữa câu tiếng Việt.",
+      "suggestion": "Sửa thành 'đom đóm mắt' hoặc 'hoa mắt chóng mặt'."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '金星' vào câu tiếng Việt.",
+      "suggestion": "Sửa thành 'hoa mắt'."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán-Việt chưa thuần hóa: '蠕动'",
+      "suggestion": "Dịch thoát ý thành 'ngoằn ngoèo', 'quằn quại' hoặc 'co duỗi'."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '总觉得' vào đầu câu tiếng Việt.",
+      "suggestion": "Sửa thành 'chỉ cảm thấy'."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Dùng từ 'va chạm' không tự nhiên trong ngữ cảnh bị ai đó đâm/tông phải.",
+      "suggestion": "trước khi đụng phải cô"
+    },
+    "26": {
+      "issue": "Cụm 'bất hòa tinh tế' dịch thô, tối nghĩa.",
+      "suggestion": "sự bất ổn tinh tế"
+    },
+    "39": {
+      "issue": "Lỗi đánh máy chữ 'Ta' thành tiếng Việt thay vì 'Nó' hoặc 'Hắn' (phản ánh 'Ta有万般解读').",
+      "suggestion": "Nó có vạn cách diễn giải"
+    },
+    "42": {
+      "issue": "Dùng từ 'điều kiện ở đây cũng hạn hẹp' chưa tự nhiên bằng 'điều kiện ở đây cũng có hạn'.",
+      "suggestion": "Đừng để ý chỗ này đơn sơ. Sau ngày tận thế, điều kiện ở đây cũng có hạn, chắc chắn không thể so được với cung điện ngày xưa của cô..."
+    },
+    "46": {
+      "issue": "Lỗi dùng từ 'Hơi chút' nghe lủng củng.",
+      "suggestion": "Hơi choáng chút, nhưng không sao cả."
+    },
+    "48": {
+      "issue": "Lỗi dịch cú pháp 'hai lần đầu đập vào sàn nhà, và cú đập vào gáy sau cùng cũng rất nặng'.",
+      "suggestion": "rốt cuộc vị “Nữ Hoàng” này vừa rồi liên tục đập đầu xuống sàn hai lần, hơn nữa cú đập ở sau gáy cũng rất nặng..."
+    }
+  }
+}

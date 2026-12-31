@@ -1,0 +1,33 @@
+{
+  "id": 750,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ 'một nửa' cho '另一部分' là chưa chính xác vì vế trước là '这部分', vế sau là '另一部分' (phần kia/phần còn lại).",
+      "suggestion": "nhưng phần sự thật còn lại lại hoàn toàn vượt xa dự liệu của hắn —"
+    },
+    "20": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Lỗi dịch thô 'xem một mắt' (rập khuôn từ chữ Hán 看一眼).",
+      "suggestion": "Tôi chỉ muốn đưa ngài đến xem thử."
+    },
+    "32": {
+      "issue": "Lỗi dịch thô 'Xem một mắt'.",
+      "suggestion": "Xem thử?"
+    },
+    "41": {
+      "issue": "Lỗi ngữ pháp tiếng Việt 'vợ chồng cấu trúc': '仿佛要连那些飞扬起来的灰烬也要被冻结起来' -> '仿佛要连那些飞扬起来的灰烬也被冻结起来' hoặc '仿佛那些飞扬起来的灰烬也要被冻结起来'. Câu dịch thừa chữ 'được' và lặp 'đông băng/được'.",
+      "suggestion": "Một cơn lạnh buốt xương tủy tràn ngập trời đất, dường như ngay cả những tro bụi đang bay lơ lửng kia cũng muốn bị đóng băng."
+    },
+    "45": {
+      "issue": "Dùng từ 'tồn tại dưới tiền đề' lậm cấu trúc Hán (存续前提下).",
+      "suggestion": "“Đây là nhánh lịch sử duy nhất dưới điều kiện nơi trú ẩn được duy trì.”"
+    }
+  }
+}

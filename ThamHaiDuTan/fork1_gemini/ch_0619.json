@@ -1,0 +1,29 @@
+{
+  "id": 619,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "1": {
+      "issue": "Dịch cụm '浅浅切过粗糙的树皮' thành 'sắc lẹm rạch nhẹ' là thừa nghĩa 'sắc lẹm' (chữ 浅浅 có nghĩa là nông/nhẹ).",
+      "suggestion": "Lưỡi dao nhỏ tạc từ xương đen rạch nhẹ qua lớp vỏ cây thô ráp..."
+    },
+    "12": {
+      "issue": "Dịch '告死鸟' thành 'chim báo tử' không chuẩn, trong văn cảnh giả tưởng đen tối này nên dịch là 'chim báo tử thần' hoặc 'quạ báo tử'.",
+      "suggestion": "con chim báo tử thần trên vai Richard đã lao xuống..."
+    },
+    "15": {
+      "issue": "Lỗi khoảng trắng dính chữ trong tiếng Việt: 'trạng thái củaRichard không ổn!'",
+      "suggestion": "trạng thái của Richard không ổn!"
+    },
+    "16": {
+      "issue": "Lỗi khoảng trắng dính chữ trong tiếng Việt: 'Tuy nhiên,Richard lại gật đầu...'",
+      "suggestion": "Tuy nhiên, Richard lại gật đầu..."
+    },
+    "48": {
+      "issue": "Câu \"lao thẳng vào một đường thẳng\" lủng củng và Hán Việt.",
+      "suggestion": "\"lao thẳng một mạch vào trong\""
+    }
+  }
+}

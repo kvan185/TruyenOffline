@@ -1,0 +1,57 @@
+{
+  "id": 600,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 8,
+  "flagged_count": 12,
+  "flagged": {
+    "17": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch từ '精灵大学者' (Tinh linh đại học giả) thành 'học giả Elph' (lọt tiếng Anh chữ Elph không có trong bản gốc).",
+      "suggestion": "Đại học giả tinh linh"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Tên riêng Taran艾尔 bị lẫn tiếng Trung (艾尔)",
+      "suggestion": "Taran El"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Tên riêng Taran艾尔 bị lẫn tiếng Trung (艾尔)",
+      "suggestion": "Taran El"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Tên riêng Taran艾尔 bị lẫn tiếng Trung (艾尔)",
+      "suggestion": "Taran El"
+    },
+    "27": {
+      "issue": "Lỗi chính tả 'từ 9 giờ tối qua đến sáng sớm hôm nay'",
+      "suggestion": "từ 9 giờ tối qua đến sáng sớm hôm nay (hoặc 'đến tận')"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Tên riêng Taran艾尔 bị lẫn tiếng Trung (艾尔)",
+      "suggestion": "Taran El"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lỗi hiển thị dấu sao và tên riêng Taran艾尔",
+      "suggestion": "Taran El"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lỗi hiển thị dấu sao và tên riêng Taran艾尔",
+      "suggestion": "Taran El"
+    },
+    "36": {
+      "issue": "Lỗi hiển thị dấu sao ở từ 'giường'",
+      "suggestion": "chiếc giường"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Tên riêng Taran艾尔 bị lẫn tiếng Trung (艾尔)",
+      "suggestion": "Taran El"
+    },
+    "42": {
+      "issue": "Cụm 'toàn bộ người' hơi lủng củng và thô.",
+      "suggestion": "Vậy thì, khi màn đêm buông xuống, tất cả mọi người trong thành phố đã đi đâu?"
+    },
+    "43": {
+      "issue": "Từ 'pháp sư' dịch từ '女巫' chưa chính xác (nữ vu phải là 'phù thủy').",
+      "suggestion": "Lucrécia dĩ nhiên không biết câu trả lời, Talan El cũng không mong đợi nhận được đáp án từ vị phù thủy này, ông chỉ đang tự nói một mình, đang tự đặt ra cho bản thân một mục tiêu."
+    }
+  }
+}

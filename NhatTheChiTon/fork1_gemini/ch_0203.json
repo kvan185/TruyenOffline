@@ -1,0 +1,73 @@
+{
+  "id": 203,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 2,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Cửu Hào Kiếm Khách là lỗi dịch sai âm Hán Việt từ 九窍剑客 (Cửu Khiếu Kiếm Khách).",
+      "suggestion": "Cửu Khiếu Kiếm Khách"
+    },
+    "8": {
+      "issue": "Cửu Hào cao thủ và Cửu Hào Kiếm Khách đều dịch sai từ 九窍 (Cửu Khiếu).",
+      "suggestion": "Cửu Khiếu cao thủ... Cửu Khiếu Kiếm Khách"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '满天' chưa dịch.",
+      "suggestion": "Bỗng nhiên, đầy trời bóng giáo thu lại, trường thương hóa thành một cây, đâm thẳng vào ngực Mạnh Kỳ."
+    },
+    "27": {
+      "issue": "Cụm 'co lại đuôi giáo' lậm cấu trúc Hán, đọc cứng và khó hiểu.",
+      "suggestion": "Nam nhân tóc xõa rụt đuôi giáo về đâm vào mũi kiếm..."
+    },
+    "31": {
+      "issue": "Dịch 'như tay chỉ đâu đánh đó' cho thành ngữ 'như臂使指' (như sai khiến cánh tay) là không sát nghĩa võ hiệp, ý là vận hành tùy tâm như ý muốn.",
+      "suggestion": "Tâm thần hắn càng thêm bình tĩnh, tinh thần và chân khí vận chuyển càng thêm như ý suôn sẻ..."
+    },
+    "33": {
+      "issue": "Cụm 'lách lách trong vòng vây' sai chính tả/từ vựng, 'thỏ vọt ưng lặn' dịch thô, 'từ từ không kịp trở mình' hoặc 'trở tay không kịp' sẽ mượt hơn.",
+      "suggestion": "Trong “Huyền Nguyệt Gian” gần đó, Ô Cầm Tâm, Thượng Quan Hàn và những người khác trố mắt nhìn cảnh tượng này, chỉ trong hai ba tức ngắn ngủi, giao thủ chớp nhoáng khiến họ không kịp trở tay, chỉ cảm thấy “Quân Tử Kiếm” Mạnh thiếu gia thân hình như bóng ma, lướt đi trong bốn vị cao thủ Cửu Huyệt, tiến lùi công kích trái với lẽ thường, vậy mà lại dùng một sức của mình chặn đứng cả bốn vị cao thủ Cửu Huyệt, thậm chí đánh lùi một người, làm bị thương một người!"
+    },
+    "37": {
+      "issue": "Cụm 'dẫn dắt bốn vị cao thủ Cửu Huyệt theo mũi' là dịch thô thành ngữ 'dắt mũi'. Câu dài chưa được ngắt nghỉ tốt.",
+      "suggestion": "Tất nhiên, chuyện này còn phải cảm ơn Đường Minh Nguyệt. Nếu không có nàng nhắc nhở, mình đã chẳng chiếm được tiên cơ, dắt mũi bốn vị cao thủ Cửu Huyệt. Dù sao Bất Tử Ấn Pháp của mình mới chỉ tiểu thành, kém xa bản gốc; nếu bị bốn vị cao thủ đồng thời vây công, việc mượn lực sẽ vô cùng gian nan. Bên này vừa mượn xong chưa kịp đánh ra, lực mới đã đánh tới, chắc chắn sẽ luống cuống tay chân, trái hở phải đỡ, rơi vào cảnh hiểm nghèo."
+    },
+    "41": {
+      "issue": "Dịch 芙蓉汤 thành 'tô phở hoa' là sai nghĩa hoàn toàn (芙蓉汤 là canh phù dung/canh hoa dâm bụt, không phải phở).; Từ 'trái tay' (trái nghĩa với tay phải) dịch từ '左手' (tay trái) là sai.",
+      "suggestion": "cho đến thân thể Đường Ngũ gia tựa vào bàn và tay trái của Lâm Chủ sự chống trên mặt bàn."
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "49": {
+      "issue": "Cụm từ 'khí sắc sắc bén' lặp từ và cứng nhắc.",
+      "suggestion": "thân kiếm đầy những ấn ký, phong mang quấn quýt, tựa như thực chất"
+    },
+    "58": {
+      "issue": "Cụm từ 'tinh thần tri địch, hiệu quả của chân khí tra địch' lậm cấu trúc Hán Việt, đọc rất văn phòng và cứng.",
+      "suggestion": "nâng cao tinh thần dò địch, hiệu quả tra xét kẻ địch của chân khí."
+    },
+    "60": {
+      "issue": "Thiếu động từ 'chém' hoặc tương tự cho cụm '雪冻极光斩中紫红剑气时' (khi Tuyết Đông Cực Quang Chấn của Tề Chính Ngôn chém trúng kiếm khí tử hồng). Bản dịch 'vung Tuyết Đông Cực Quang Chấn chém vào...' làm cấu trúc lủng củng.",
+      "suggestion": "Nhưng khi Tuyết Đông Cực Quang Chấn của Tề Chính Ngôn chém trúng kiếm khí tử hồng..."
+    },
+    "63": {
+      "issue": "Dịch sai '傍晚之娥' thành 'nàng Oa lúc chiều tà'. '娥' ở đây chỉ côn trùng bay đêm / thiêu thân, kết hợp với '傍晚' là con thiêu thân lúc chiều tối.",
+      "suggestion": "vỡ vụn thành vô số mảnh nhỏ bay lượn khắp trời, tựa như đàn thiêu thân lúc chiều tà, đẹp tựa bức tranh."
+    },
+    "66": {
+      "issue": "Lỗi Hán Việt thô 'hóa tử vi sinh'. Trong Bất Tử Ấn Pháp, '化死为生' nghĩa là chuyển cái chết thành sự sống, cải tử hoàn sinh.",
+      "suggestion": "Bất Tử Ấn Pháp vận chuyển hết công suất, chuyển tử thành sinh!"
+    },
+    "68": {
+      "issue": "Lỗi chính tả tên riêng 'Ô Tầm Tâm', nguyên tác là 乌琴心 phải là Ô Cầm Tâm.",
+      "suggestion": "Lúc này, Ô Cầm Tâm, Đường Minh Nguyệt và những người khác đã lao đến bên ô cửa sổ gần nhất..."
+    },
+    "71": {
+      "issue": "Dịch '周郡王氏' thành 'họ Vương ở Châu Quận' là sai địa danh. Chu Quận (hoặc quận Chu) là tên thế gia, không phải Châu Quận.",
+      "suggestion": "Hoán Hoa Kiếm Phái và Vương thị Chu Quận hẳn là sắp xảy ra xung đột rồi."
+    }
+  }
+}

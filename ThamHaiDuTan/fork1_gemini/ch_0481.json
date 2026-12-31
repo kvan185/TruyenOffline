@@ -1,0 +1,33 @@
+{
+  "id": 481,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 4,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Đại từ 'cậu' dùng cho Agatha (nữ) chưa phù hợp với ngữ cảnh tôn kính/bề trên.",
+      "suggestion": "\"Cô nên học cách thích nghi,\""
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Sót chữ Hán '凝滞' chưa được dịch.",
+      "suggestion": "trì trệ mù quáng"
+    },
+    "38": {
+      "issue": "Dùng từ 'đứng dậy' không hợp lý vì nhân vật đang ở dưới biển sâu và di chuyển bằng cách 'bơi'.",
+      "suggestion": "vùng dậy"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

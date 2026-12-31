@@ -1,0 +1,25 @@
+{
+  "id": 318,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ xưng hô chưa phù hợp, Fanna gọi Tirian là 'thuyền trưởng' nhưng dịch là 'ông ấy' tạo khoảng cách lớn và lệch sắc thái.",
+      "suggestion": "thay 'ông ấy' thành 'anh ấy'"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Tên riêng '麦尔逊' ở câu 43 dịch là Merson, nhưng ở câu 46 và 51 lại dịch thành Mairson, gây bất nhất.",
+      "suggestion": "Thống nhất dịch là Merson."
+    },
+    "47": {
+      "issue": "Cụm '那潜水钟前' dịch thành 'chiếc lặn hình chuông' là chưa chuẩn trật tự từ và cụm từ tiếng Việt.",
+      "suggestion": "Sửa thành 'chiếc chuông lặn' hoặc 'cái chuông lặn'."
+    }
+  }
+}

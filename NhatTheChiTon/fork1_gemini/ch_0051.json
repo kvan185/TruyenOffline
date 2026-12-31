@@ -1,0 +1,69 @@
+{
+  "id": 51,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 3,
+  "flagged_count": 15,
+  "flagged": {
+    "6": {
+      "issue": "Cụm từ \"xâm phạm kép\" chưa tự nhiên bằng \"sự tra tấn kép\" hoặc \"sự tấn công kép\" trong văn cảnh chịu đựng giá lạnh và tiếng ồn.",
+      "suggestion": "Dưới sự tấn công kép của hàn khí và tiếng ồn"
+    },
+    "10": {
+      "issue": "Bản gốc ghi là 鲲鹏 (Côn Bằng), dịch thành \"Khổng Tước\" là sai loài chim.",
+      "suggestion": "Đương nhiên, với tư cách là một con Côn Bằng, ta phải học rộng tài cao..."
+    },
+    "13": {
+      "issue": "Lặp lại lỗi dịch sai 鲲鹏 (Côn Bằng) thành Khổng Tước.",
+      "suggestion": "...Ta là Côn Bằng, có dễ bị lừa như thế không?..."
+    },
+    "15": {
+      "issue": "Cụm \"thùng rác lời\" nghe thô và không đúng nghĩa \"废话篓子\" (cái sọt đựng toàn lời nhảm nhí / kẻ lắm điều).",
+      "suggestion": "Mạnh Kỳ vô cùng hối hận, lẽ ra không nên nói nhảm với cái kẻ lắm điều này..."
+    },
+    "17": {
+      "issue": "Còn sót dấu '**'; Lỗi hiển thị dấu sao ** trong từ \"**著\" (trần trụi/ở trần).",
+      "suggestion": "...Mạnh Kỳ nhìn phần thân trên trần trụi của mình..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '满地' trong câu dịch.",
+      "suggestion": "Thay '满地 là phân chim' bằng 'đầy đất là phân chim' hoặc 'khắp nơi là phân chim'."
+    },
+    "31": {
+      "issue": "Cụm từ 'Ngoài ngươi có vẻ nhẹ dạ' dịch sai nghĩa chữ '外表' (vẻ bề ngoài/ngoại hình) và câu văn lậm cấu trúc Hán.; Từ 'rốt cuộc' dùng ở đầu câu mang sắc thái bất mãn/càu nhàu không phù hợp với ngữ cảnh giải thích của sư phụ.",
+      "suggestion": "Sửa 'rốt cuộc' thành 'dù sao thì' hoặc 'xem như'."
+    },
+    "40": {
+      "issue": "Dùng từ 'tu đaba pháp' không thuần Việt bằng 'luyện đao pháp'.",
+      "suggestion": "Vì sao ngài lại đi luyện đao pháp?"
+    },
+    "48": {
+      "issue": "Chữ '著' lọt vào bản tiếng Việt.",
+      "suggestion": "bèn lấy Linh Chi Bổ Khí Hoàn ra, tiếp tục làm “công khóa” của mình."
+    },
+    "58": {
+      "issue": "Huyền Bi xưng hô với đệ tử là 'vi sư', dịch thành 'tại hạ' là sai vai vế và ngữ cảnh tu hành.",
+      "suggestion": "Chân Tuệ tu luyện Niệm Hoa Chỉ, tương hợp hơn vi sư dự liệu..."
+    },
+    "61": {
+      "issue": "Cụm 'phi thăng cửu tiêu' không sát nghĩa với '一飞冲天' (nhất phi trùng thiên - bay vút lên trời).",
+      "suggestion": "đổi thành 'bay vút lên trời'"
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '盖世' chưa được dịch.",
+      "suggestion": "đổi thành 'bảo điển cái thế' hoặc 'bảo điển vô địch thiên hạ'"
+    },
+    "70": {
+      "issue": "Lỗi chính tả 'sùng nhiệt' (từ đúng phải là 'sực nức/chí nhiệt/sôi sục', bản gốc là 炽热 - sí nhiệt).",
+      "suggestion": "đổi thành 'sí nhiệt' hoặc 'nóng bỏng'"
+    },
+    "74": {
+      "issue": "Lọt chữ Hán thể phồn thể '著' trong văn bản dịch tiếng Việt.",
+      "suggestion": "đổi thành 'đang \"tôi luyện\" \"chính mình\"'"
+    },
+    "77": {
+      "issue": "Lọt chữ Hán thể phồn thể '著' và lỗi chính tả 'tứ liệt' (bản gốc 肆虐 - tứ ngược).",
+      "suggestion": "đổi thành 'Đao ý hoành hành' hoặc 'Đao ý tung hoành'"
+    }
+  }
+}

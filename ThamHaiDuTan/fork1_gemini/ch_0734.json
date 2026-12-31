@@ -1,0 +1,21 @@
+{
+  "id": 734,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 3,
+  "flagged_count": 3,
+  "flagged": {
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '博学' trong câu dịch.",
+      "suggestion": "lẽ ra phải là một người uyên bác hơn, nhanh trí hơn, thông tuệ hơn"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '忽明忽暗' trong câu dịch.",
+      "suggestion": "một tia sáng le lói trong lồng ngực lúc ẩn lúc hiện"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '总觉得'",
+      "suggestion": "cô cứ có cảm giác..."
+    }
+  }
+}

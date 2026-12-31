@@ -1,0 +1,49 @@
+{
+  "id": 265,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "10": {
+      "issue": "Cụm từ 'dường như không gây thêm nhiều hại' nghe chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "dường như không gây thêm nhiều tác hại / dường như không có thêm nguy hại gì lớn"
+    },
+    "17": {
+      "issue": "Đại từ 'nàng' đột ngột xuất hiện (các đoạn trước dùng 'cô').",
+      "suggestion": "cô"
+    },
+    "18": {
+      "issue": "Đại từ 'nàng' xuất hiện (cần đồng bộ xưng hô).",
+      "suggestion": "cô"
+    },
+    "19": {
+      "issue": "Cụm 'thuần thục đến mức như hít thở' hơi dư thừa so với gốc '驾轻就熟' (cực kỳ quen thuộc/thao tác thuần thục).",
+      "suggestion": "thao tác quen thuộc"
+    },
+    "22": {
+      "issue": "Dùng từ 'thân xác' cho vật thể vô tri (thứ tôi tìm thấy... dù 'thân xác' của nó thực sự không lớn) nghe không tự nhiên.",
+      "suggestion": "thể xác / hình thể"
+    },
+    "23": {
+      "issue": "Dịch '无尽白昼' thành 'ngày trắng vô tận' chưa chuẩn xác văn phong tiếng Việt.",
+      "suggestion": "ban ngày vô tận / ánh ban ngày vĩnh cửu"
+    },
+    "30": {
+      "issue": "Thêm từ 'nặng nề treo lơ lửng' không có trong nguyên tác (以及锁链尽头的石球).",
+      "suggestion": "Cố quay người, thất thần nhìn sợi xích kéo dài ra từ đuôi tàu cùng quả cầu đá ở tận đầu dây xích."
+    },
+    "31": {
+      "issue": "Đại từ xưng hô 'ta... hắn' đột ngột đổi sang chỉ cha ruột, trong khi các đoạn khác dùng 'tôi... ông ấy'.",
+      "suggestion": "Giờ đây, tôi cũng đã nhặt về một ‘viên đá lớn’... Nếu ông ấy biết được, không biết sẽ nghĩ gì."
+    },
+    "32": {
+      "issue": "Không nhất quán cách dịch tên nhân vật trong cùng chương (Luni / Lunni).",
+      "suggestion": "Lunni"
+    },
+    "33": {
+      "issue": "Không nhất quán cách viết tên nhân vật trong cùng chương (Lucrecia / Lucrèce).",
+      "suggestion": "Lucrèce"
+    }
+  }
+}

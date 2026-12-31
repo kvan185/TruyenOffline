@@ -1,0 +1,73 @@
+{
+  "id": 53,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 6,
+  "flagged_count": 16,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '崔' trong bản dịch",
+      "suggestion": "Do tò mò xem con yêu vật phản tẩu của nhà họ Thôi trông như thế nào"
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '旋即' trong bản dịch",
+      "suggestion": "...nhưng ngay sau đó buông bỏ tâm tư ấy."
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '崔' trong bản dịch",
+      "suggestion": "...Huyền Khổ, Chân Thường và nam tử trung niên nhà họ Thôi đều không còn chú ý đến..."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Lỗi lậm cấu trúc Hán 'thân quanh ngọn lửa cuồn cuộn'",
+      "suggestion": "...xung quanh thân ngọn lửa cuồn cuộn..."
+    },
+    "14": {
+      "issue": "Từ 'sùng nhiệt' dùng sai nghĩa, không phù hợp ngữ cảnh nhiệt độ cao",
+      "suggestion": "...ý niệm băng hàn và nóng bỏng lại gia tăng rất nhiều..."
+    },
+    "16": {
+      "issue": "Từ 'sùng nhiệt' dùng sai nghĩa",
+      "suggestion": "...cũng bị yêu khí cùng ý niệm băng hàn, nóng bỏng ảnh hưởng..."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Câu VI dịch thiếu đoạn đầu '年轻男子还处在后怕之中'",
+      "suggestion": "Người đàn ông trẻ tuổi vẫn còn bàng hoàng sợ hãi, không nói thêm lời nào, bám sát theo sau."
+    },
+    "25": {
+      "issue": "Từ 'trích xuất lệnh' Hán Việt nghe cứng, nên dịch thoát nghĩa hơn trong bối cảnh võ hiệp.",
+      "suggestion": "Ra khỏi phòng giam, khi Huyền Khổ và Chân Thường đang làm thủ tục hủy thẻ ra vào với sư tăng canh tháp..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tên nhân vật 'Thôi翼翼' chưa dịch phần chữ Hán '翼翼'.",
+      "suggestion": "Do Hỏa Hạc, Hàn Quy và Thùy Dực Tử đều đã rời xa hắn..."
+    },
+    "42": {
+      "issue": "Dịch 巡逻看守僧人 thành 'các vị sư huynh tuần tra canh gác' là thừa từ 'huynh' không có trong nguyên tác.",
+      "suggestion": "những tăng nhân tuần tra canh gác"
+    },
+    "48": {
+      "issue": "Dịch 黄衣僧人 thành 'sư huynh áo vàng' không chính xác, nguyên tác chỉ nói tăng nhân mặc y phục vàng.",
+      "suggestion": "hai vị tăng nhân áo vàng"
+    },
+    "54": {
+      "issue": "Dịch 看守僧人 thành 'sư huynh canh gác' là lạm dụng từ xưng hô.",
+      "suggestion": "tăng nhân canh gác"
+    },
+    "60": {
+      "issue": "Câu 'Muốn nhanh thì chẳng đạt' dịch lậm cấu trúc Hán Việt từ thành ngữ 'Dục tốc bất đạt'.",
+      "suggestion": "Dục tốc bất đạt, là tại vi sư đã gây cho con quá nhiều áp lực, chớ nên nản lòng."
+    },
+    "61": {
+      "issue": "Đại từ xưng hô 'đệ tử' chưa khớp với '我' và cách xưng hô của Mạnh Kỳ với Huyền Bi trong bối cảnh chùa Thiếu Lâm (thường xưng 'con' hoặc 'đệ tử', nhưng ở đây '师父，我' nên dịch là 'Sư phụ, con' để giữ giọng văn tự nhiên).",
+      "suggestion": "Sư phụ, con đã luyện thành tầng thứ tư Kim Chung Tráo."
+    }
+  }
+}

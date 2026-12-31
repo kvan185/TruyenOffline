@@ -1,0 +1,363 @@
+{
+  "id": 157,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 57,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'mười phần'"
+    },
+    {
+      "id": 62,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 64,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第八章 气势",
+      "vi": "Chương 8: Khí Thế"
+    },
+    {
+      "id": 1,
+      "cn": "月光清冷，一层银纱披在没有树木遮挡的增贤门建筑群上",
+      "vi": "Ánh trăng thanh lãnh, một lớp lụa bạc phủ lên quần thể kiến trúc của Tăng Hiền Môn vốn không có cây cối che chắn."
+    },
+    {
+      "id": 2,
+      "cn": "华纶恢复了不少行动能力，从孟奇背后跳下，走到大门前，拿着铜环，梆梆梆地敲了起来。",
+      "vi": "Hoa Luân đã khôi phục không ít khả năng hành động, nhảy xuống từ sau lưng Mạnh Kỳ, bước đến trước cửa lớn, cầm vòng đồng gõ nhịp nhàng: \"Bàng, bàng, bàng\"."
+    },
+    {
+      "id": 3,
+      "cn": "见识过孟奇神鬼莫测的剑法后，他对今晚抢夺回奇石信心倍增，迫不及待地想要开始行动。",
+      "vi": "Sau khi chứng kiến kiếm pháp thần quỷ bất khả tư nghị của Mạnh Kỳ, hắn càng thêm tin tưởng vào việc đoạt lại kỳ thạch đêm nay, nóng lòng muốn bắt đầu hành động."
+    },
+    {
+      "id": 4,
+      "cn": "吱呀一声，铜钉大门旁的小门打开，一个增贤门弟子探出头来打量，惊喜交加地道：“少门主，您回来了？”",
+      "vi": "Cạch một tiếng, cánh cửa nhỏ bên cạnh cổng lớn đóng đinh đồng mở ra, một đệ tử Tăng Hiền Môn thò đầu ra quan sát, vừa kinh ngạc vừa vui mừng nói: \"Thiếu môn chủ, ngài đã trở về?\""
+    },
+    {
+      "id": 5,
+      "cn": "华纶不想惊动太多人，引起黄允等的提前防备，将手压了压，示意对方安静：“我爹呢？其他长垩老呢？”",
+      "vi": "Hoa Luân không muốn gây xôn xao, khiến Hoàng Vãn và những kẻ khác phòng bị trước, bèn đưa tay ra hiệu im lặng: \"Cha ta đâu? Các vị trưởng lão khác đâu?\""
+    },
+    {
+      "id": 6,
+      "cn": "这位增贤门弟子收敛声音道：“回禀少门主，奇石被人抢走，门主带着多位长垩老追到了北山，正与秦山剑派和各位好汉一起封锁要道，逐步寻找，门中只有三位长垩老留守。”",
+      "vi": "Đệ tử Tăng Hiền Môn hạ giọng bẩm báo: \"Bẩm thiếu môn chủ, kỳ thạch đã bị người khác cướp đi, môn chủ dẫn theo nhiều vị trưởng lão truy kích đến Bắc Sơn, đang cùng với A Sơn Kiếm phái và các vị hảo hán phong tỏa các đường huyết mạch, lần lượt tìm kiếm, trong môn chỉ còn ba vị trưởng lão thủ hộ.\""
+    },
+    {
+      "id": 7,
+      "cn": "不管如何，作为一个门派，肯定得有长垩老留守，否则容易遭受宵小之辈的觊觎。",
+      "vi": "Dù thế nào đi nữa, một môn phái cũng phải có trưởng lão ở lại, nếu không dễ bị bọn tiểu nhân dòm ngó."
+    },
+    {
+      "id": 8,
+      "cn": "还在封锁......孟奇笑着摇了摇头，天外奇石被抢是在午时，现在都已深夜，三山四水又是山峰纵横，瘴气密布的地方，白天追不到，晚上就基本是尽人事听天命了，而到了明日，找到的希望更加渺茫，除非对方已经身受重伤，跋山涉水艰难。",
+      "vi": "Vẫn đang phong tỏa... Mạnh Kỳ cười lắc đầu, việc kỳ thạch bị cướp xảy ra vào giờ Ngọ, giờ đã là đêm khuya, Tam Sơn Tứ Thủy lại là nơi núi non trùng điệp, sương mù dày đặc, ban ngày không đuổi kịp, ban đêm thì chỉ có thể làm hết sức người rồi phó mặc cho trời, đến ngày mai, hy vọng tìm thấy càng thêm mờ mịt, trừ phi đối phương đã trọng thương, phải lê gót qua đèo vượt suối."
+    },
+    {
+      "id": 9,
+      "cn": "华纶轻吸口气：“哪几位长垩老在？”",
+      "vi": "Hoa Luân hít một hơi nhẹ: \"Ba vị trưởng lão nào ở lại?\""
+    },
+    {
+      "id": 10,
+      "cn": "在破庙时，他和孟奇也合计过会出现的状况，自家父亲不在就是最有可能遭遇的事情，因此并不惊慌。",
+      "vi": "Khi ở miếu hoang, hắn và Mạnh Kỳ cũng đã bàn bạc về những tình huống có thể xảy ra, việc cha mình không có mặt là điều dễ gặp nhất, nên không hề hoảng loạn."
+    },
+    {
+      "id": 11,
+      "cn": "“李长垩老，白堂主，方长垩老在。”增贤门弟子见少门主一直问这方面的事情，隐约觉得事情有点不对。",
+      "vi": "\"Lý trưởng lão, Bạch đường chủ, Phương trưởng lão ở lại.\" Đệ tử Tăng Hiền Môn thấy thiếu môn chủ cứ hỏi về chuyện này, trong lòng mơ hồ cảm thấy có điều không ổn."
+    },
+    {
+      "id": 12,
+      "cn": "华纶点了点头：“带我去见白堂主。”",
+      "vi": "Hoa Luân gật đầu: \"Đưa ta đi gặp Bạch đường chủ.\""
+    },
+    {
+      "id": 13,
+      "cn": "增贤门与所有门派一样，内部有着派系之分，哪怕华天歌和华纶父子有真一门撑腰，实力强悍，大权在握，亦有不太服气他们或不愿意真一门嫡传接掌本派的长垩老存在，多年交往下来，他们其实也与真一门有着千丝万缕的关系，故而华天歌没有强硬地排除异己。",
+      "vi": "Tăng Hiền Môn cũng giống như mọi môn phái khác, bên trong có sự phân chia phe phái, dù cha con Hoa Thiên Ca và Hoa Luân có Chân Nhất Môn chống lưng, thực lực cường hãn, nắm đại quyền trong tay, vẫn có những trưởng lão không phục hoặc không muốn để đệ tử đích truyền của Chân Nhất Môn tiếp quản bản phái, qua nhiều năm giao hảo, thực ra họ cũng có quan hệ chằng chịt với Chân Nhất Môn, nên Hoa Thiên Ca không cứng rắn loại trừ dị kỷ."
+    },
+    {
+      "id": 14,
+      "cn": "留在门内的三位长垩老里，白堂主正是华天歌一系，最值得信赖，境界也有八窍，乃演武堂的堂主，而李长垩老和方长垩老，一个是中立派，一个属于不乐意华纶将来接掌增贤门之人。",
+      "vi": "Trong ba vị trưởng lão ở lại, Bạch đường chủ chính là người thuộc phe Hoa Thiên Ca, đáng tin cậy nhất, cảnh giới cũng đạt Bát Khiếu, là đường chủ của Diễn Võ Đường, còn Lý trưởng lão và Phương trưởng lão, một người thuộc phe trung lập, một người thuộc phe không hài lòng việc Hoa Luân sau này sẽ tiếp quản Tăng Hiền Môn."
+    },
+    {
+      "id": 15,
+      "cn": "开门弟子的脸色变得非常凝重，不敢多问，带着华纶和孟奇悄悄穿过两重庭院，到了白堂主的院子前。",
+      "vi": "Sắc mặt của đệ tử mở cửa trở nên vô cùng ngưng trọng, không dám hỏi thêm, dẫn Hoa Luân và Mạnh Kỳ lặng lẽ đi qua hai lớp sân, đến trước viện của Bạch đường chủ."
+    },
+    {
+      "id": 16,
+      "cn": "“贤侄，你可回来了！”没过多久，闻讯出来的白堂主喜形于色地说道。",
+      "vi": "\"Hiền điệt, ngươi đã trở về!\" Không lâu sau, Bạch đường chủ nghe tin ra đón, lộ rõ vẻ vui mừng trên mặt."
+    },
+    {
+      "id": 17,
+      "cn": "他年纪比华天歌大，可头上乌发残留，身体硬朗，反而显得年轻。",
+      "vi": "Tuổi tác của ông lớn hơn Hoa Thiên Ca, nhưng mái tóc đen vẫn còn sót lại, thân thể cường tráng, ngược lại trông trẻ trung hơn."
+    },
+    {
+      "id": 18,
+      "cn": "华纶拱手算行过礼，直截了当地道：“白伯父，我知道天外奇石藏在哪里！”",
+      "vi": "Hoa Luân chắp tay coi như đã hành lễ, nói thẳng vào vấn đề: \"Bạch thúc, ta biết kỳ thạch từ ngoài trời được giấu ở đâu!\""
+    },
+    {
+      "id": 19,
+      "cn": "“什么？”白堂主表情愕然，完全没想到华纶见面的第一句话是这个，他当时根本不在附近啊！",
+      "vi": "\"Cái gì?\" Bạch đường chủ lộ vẻ kinh ngạc, hoàn toàn không ngờ câu đầu tiên Hoa Luân nói khi gặp mặt lại là điều này, lúc đó ông căn bản không ở gần đó!"
+    },
+    {
+      "id": 20,
+      "cn": "华纶言简意赅地将自己的经历和打算讲了一遍，末了指著孟奇道：“多亏孟公子相助，小侄才能逃出生天，回来报信，还请伯父赶紧派人上山，悄悄通知家父，一起抢回奇石！”",
+      "vi": "Hoa Luân ngôn ngữ giản dị, kể lại ngắn gọn trải nghiệm và dự định của mình, cuối cùng chỉ vào Mạnh Kỳ nói: “Đa tạ Mạnh công tử tương trợ, tiểu điệt mới có thể thoát khỏi tử địa, quay về báo tin. Xin bá phụ mau phái người lên núi, bí mật thông tri gia phụ, cùng nhau đoạt lại kỳ thạch!”"
+    },
+    {
+      "id": 21,
+      "cn": "虽然宁几道、黄允和张知返为了避嫌，肯定还在山上，但能当场抢走奇石，罗教那人的实力不可谓不强，因此以防万一，最好还是有九窍的父亲在。",
+      "vi": "Tuy Ninh Cơ Đạo, Hoàng Dận và Trương Tri Hoàn vì tránh nghi kỵ, chắc chắn vẫn còn ở trên núi, nhưng kẻ của La Giáo có thể đoạt kỳ thạch ngay tại chỗ, thực lực không thể coi là yếu. Vì phòng bất trắc, tốt nhất vẫn nên có cha của Cửu Kháo ở đó."
+    },
+    {
+      "id": 22,
+      "cn": "“孟公子大恩大德，鄙派必有报答。”听到罗教，白堂主的神色颇为畏惧，但还是不失礻L数地对孟奇道了一声谢，然后不浪费时间地问道，“天外奇石藏在哪里？”",
+      "vi": "“Mạnh công tử đại ân đại đức, phái ta nhất định sẽ báo đáp.” Nghe đến La Giáo, sắc mặt Bạch Đường chủ lộ vẻ kinh sợ, nhưng vẫn giữ lễ số mà cảm tạ Mạnh Kỳ, sau đó không lãng phí thời gian, hỏi: “Kỳ thạch ngoài trời được giấu ở đâu?”"
+    },
+    {
+      "id": 23,
+      "cn": "“北山山脚属于秦山剑派的那处庄子。”华纶有点咬牙切齿。",
+      "vi": "“Ngôi trang thuộc về Tầm Sơn Kiếm phái ở chân núi Bắc Sơn.” Hoa Luân nghiến răng ken két."
+    },
+    {
+      "id": 24,
+      "cn": "之前他有给孟奇讲过，宁几道、黄允与张知返会悄悄放开一条道路，让逃到北山的罗教之人下山，但凑热闹的江湖好汉人多势众，处处分布，稍不留神，就会被碰到，所以他们叮嘱罗教之人不要急着离开，而是先躲到秦山剑派位于附近的庄子，等第二日风头过去，混到入城采买的下人里从容而去。",
+      "vi": "Trước đó hắn đã kể cho Mạnh Kỳ nghe, Ninh Cơ Đạo, Hoàng Dận và Trương Tri Hoàn sẽ bí mật mở một con đường, để kẻ của La Giáo chạy trốn đến Bắc Sơn có thể xuống núi. Nhưng hào khách giang hồ hiếu kỳ đông đúc, phân bố khắp nơi, chỉ cần sơ sẩy là sẽ bị phát hiện. Vì vậy, họ dặn dò người của La Giáo đừng vội rời đi, mà nên ẩn náu trước tại ngôi trang của Tầm Sơn Kiếm phái ở gần đó, đợi đến ngày hôm sau khi gió bão qua đi, lẫn vào đám hạ nhân vào thành mua sắm mà từ từ rời đi."
+    },
+    {
+      "id": 25,
+      "cn": "之所以不选择深夜逃跑，是人多眼杂，少不了心怀鬼胎之辈想要到秦山剑派的庄子浑水摸鱼，发笔横财，这种情况下，夜深人静忽有人离开是异常醒目的事情，难免被人发现和怀疑。",
+      "vi": "Lý do không chọn chạy trốn vào ban đêm là vì người đông mắt nhiều, không thiếu kẻ lòng dạ bất chính muốn đến trang của Tầm Sơn Kiếm phái đục nước béo cò, kiếm chác một phen. Trong tình huống như vậy, việc có người rời đi giữa đêm khuya tĩnh lặng là điều vô cùng nổi bật, khó tránh khỏi bị phát hiện và nghi ngờ."
+    },
+    {
+      "id": 26,
+      "cn": "白堂主沉吟了一下，看向孟奇：“孟公子有什么好提议？”",
+      "vi": "Bạch Đường chủ trầm ngâm một lát, nhìn sang Mạnh Kỳ: “Mạnh công tử có ý kiến hay gì không?”"
+    },
+    {
+      "id": 27,
+      "cn": "按照华纶的描述，这位公子的实力比白天表现出来的还厉害，算是今晚的主力之一，不能不重视他的意见。",
+      "vi": "Theo mô tả của Hoa Luân, thực lực của vị công tử này còn mạnh hơn so với biểu hiện ban ngày, có thể xem là một trong những lực lượng chủ chốt đêm nay, không thể không coi trọng ý kiến của hắn."
+    },
+    {
+      "id": 28,
+      "cn": "“能有什么好提议，无外乎便是我们先去庄子外面居高观望，防止走脱，等华门主到来再制造大的动静，引蛇出洞。”孟奇微笑说道。",
+      "vi": "“Có thể có ý kiến hay gì, ngoài việc chúng ta đến bên ngoài trang, chiếm thế thượng phong quan sát, phòng ngừa kẻ địch tẩu thoát, đợi Hoa môn chủ đến rồi mới tạo ra động tĩnh lớn, dụ rắn ra khỏi hang.” Mạnh Kỳ mỉm cười nói."
+    },
+    {
+      "id": 29,
+      "cn": "这正是白堂主的想法，他轻轻颔首道：“好，便照孟公子的想法做。",
+      "vi": "Đây chính là ý nghĩ của Bạch Đường chủ, hắn khẽ gật đầu: “Tốt, cứ theo ý của Mạnh công tử mà làm.”"
+    },
+    {
+      "id": 30,
+      "cn": "白堂主悄悄找了几名实力不错又值得信赖的弟子过来，几人一起，神不知鬼不觉地离开了增贤门，往北山而去，初步的打算是，白堂主带两名弟子上山找华天歌，借口门内有事，让他下山，而华纶、孟.奇与另外两名弟子监视庄子，以防万一。",
+      "vi": "Bạch Đường chủ bí mật gọi vài đệ tử có thực lực không tệ và đáng tin cậy đến, mấy người cùng nhau, thần không biết quỷ không hay rời khỏi Tăng Hiền Môn, hướng về phía Bắc Sơn. Dự định ban đầu là Bạch Đường chủ dẫn hai đệ tử lên núi tìm Hoa Thiên Ca, lấy cớ có việc trong môn phái, để hắn xuống núi; còn Hoa Luân, Mạnh Kỳ cùng hai đệ tử khác giám sát ngôi trang, phòng khi có biến."
+    },
+    {
+      "id": 31,
+      "cn": "走了一阵，天空突然有光芒炸亮，孟奇等人回首望去，发现是之前华纶藏身的山岭有信号之物发射！",
+      "vi": "Đi được một đoạn, bầu trời bỗng nhiên bùng lên ánh sáng chói lòa. Mạnh Kỳ và những người khác quay đầu nhìn lại, phát hiện đó là tín hiệu từ vật dụng phát tín hiệu mà Hoa Luân đã giấu ở dãy núi trước đó!"
+    },
+    {
+      "id": 32,
+      "cn": "“糟糕！”华纶脱口而出，这明显是罗教封锁山峰的教徒在通知抢夺奇石之人，告诉他自己已经脱困，秘密曝光，必须尽快离开。",
+      "vi": "“Xấu rồi!” Hoa Luân thốt lên. Rõ ràng đây là tín hiệu của giáo đồ La Giáo phong tỏa đỉnh núi, thông báo cho kẻ đang đoạt kỳ thạch rằng hắn đã thoát khỏi vòng vây, bí mật bị bại lộ, phải rời đi càng sớm càng tốt."
+    },
+    {
+      "id": 33,
+      "cn": "而现在要赶到那处庄子，除非能飞！",
+      "vi": "Mà bây giờ muốn đến kịp ngôi trang đó, trừ phi có thể bay!"
+    },
+    {
+      "id": 34,
+      "cn": "“不用急。”孟奇摆手道。",
+      "vi": "“Không cần vội.” Mạnh Kỳ vẫy tay nói."
+    },
+    {
+      "id": 35,
+      "cn": "对此，他有所预料，所以遇到罗教置空使时是毫不犹豫地下狠手，不给他反应的时间或逃脱的机会，尽量延缓他们通知抢石之人的时间。",
+      "vi": "Về điều này, hắn đã có dự liệu, cho nên khi gặp La Giáo Trí Không Sứ, hắn đã không do dự mà ra tay tàn nhẫn, không cho đối phương thời gian phản ứng hay cơ hội thoát thân, cố gắng trì hoãn thời gian họ thông báo cho kẻ đoạt thạch."
+    },
+    {
+      "id": 36,
+      "cn": "而结果不好也不坏，在置空使被杀的情况下，罗教封山的教徒群龙无首，明显混乱了一阵，直到现在才发出信号，可是，比最好的时间点还是差了不少。",
+      "vi": "Kết quả không tốt cũng không xấu. Trong trường hợp Trí Không Sứ bị giết, đám giáo đồ La Giáo phong tỏa núi mất đầu, rõ ràng đã hỗn loạn một lúc, mãi đến bây giờ mới phát tín hiệu. Tuy nhiên, so với thời điểm tốt nhất, vẫn còn kém khá xa."
+    },
+    {
+      "id": 37,
+      "cn": "孟奇预计的最好情况是自己和华纶等人已经到了庄子外面，居高监视，华天歌也差不多快赶到了，这个时候，信号发出，庄内抢石之人受惊，赶紧离庄遁走，被抓个正著，可最好的打算永远只能停留在想象之中。",
+      "vi": "Tình huống tốt nhất mà Mạnh Kỳ dự kiến là hắn và Hoa Luân cùng mọi người đã đến bên ngoài trang, chiếm thế thượng phong giám sát, Hoa Thiên Ca cũng sắp sửa đến. Lúc này, tín hiệu được phát ra, kẻ đoạt thạch trong trang hoảng sợ, vội vàng rời trang bỏ chạy, bị bắt quả tang. Nhưng dự tính tốt nhất mãi mãi chỉ có thể dừng lại trong tưởng tượng."
+    },
+    {
+      "id": 38,
+      "cn": "“孟公子，你有妙－计？”白堂主期盼地看着孟奇。",
+      "vi": "“Mạnh công tử, ngươi có diệu kế?” Bạch Đường chủ nhìn Mạnh Kỳ đầy kỳ vọng."
+    },
+    {
+      "id": 39,
+      "cn": "孟奇轻笑道：“抢石之人会逃向哪里还是能猜一下的。”",
+      "vi": "Mạnh Kỳ nhẹ cười: “Kẻ đoạt thạch sẽ chạy về đâu, vẫn có thể đoán được.”"
+    },
+    {
+      "id": 40,
+      "cn": "“他不可能逃往北山方向，那会碰到江湖好汉或本门之人，甚至是不清楚秘密的秦山剑派普通弟子。”华纶先否定了一个方向。",
+      "vi": "“Hắn không thể đào tẩu về phía Bắc Sơn, như vậy sẽ đụng độ giang hồ hảo hán hoặc người cùng môn phái, thậm chí là đệ tử bình thường của Tần Sơn Kiếm Phái không hay biết bí mật.” Hoa Luân trước tiên phủ nhận một hướng đi."
+    },
+    {
+      "id": 41,
+      "cn": "孟奇笑着接话：“他也不会往增贤门方向，除非想自投罗网。”",
+      "vi": "Mạnh Kỳ cười tiếp lời: “Hắn cũng sẽ không đi về phía Tăng Hiền Môn, trừ phi muốn tự nộp mạng.”"
+    },
+    {
+      "id": 42,
+      "cn": "白堂主沉吟了一下道：“信号发出的方向也不行，肯定有不少好汉看到，过去一探究竟，奇石有神灵之威，一旦碰上，肯定会被感应出来。”",
+      "vi": "Bạch Đường chủ trầm ngâm một lát rồi nói: “Hướng phát ra tín hiệu cũng không khả thi, chắc chắn có không ít hảo hán trông thấy, qua đó dò xét, kỳ thạch mang uy linh thần thánh, một khi chạm mặt, nhất định sẽ bị cảm ứng ra.”"
+    },
+    {
+      "id": 43,
+      "cn": "“所以现在只剩两个方向，一个是城池，一个是城外码头。”华纶同样期盼地望着孟奇。",
+      "vi": "“Vậy nên giờ chỉ còn hai hướng, một là thành trì, một là bến tàu ngoài thành.” Hoa Luân cũng đầy kỳ vọng nhìn Mạnh Kỳ."
+    },
+    {
+      "id": 44,
+      "cn": "孟奇笑了笑道：“得弄清楚罗教之人的目的，有机会的情况下，他是想拿着奇石直接离开，还是在秦山附近与我们躲迷藏？”",
+      "vi": "Mạnh Kỳ mỉm cười: “Phải làm rõ mục đích của người La Giáo, trong trường hợp có cơ hội, hắn muốn cầm kỳ thạch rời đi ngay, hay là chơi trò trốn tìm với chúng ta gần Tần Sơn?”"
+    },
+    {
+      "id": 45,
+      "cn": "“码头！”华纶脱口而出。",
+      "vi": "“Bến tàu!” Hoa Luân thốt lên."
+    },
+    {
+      "id": 46,
+      "cn": "孟奇微微颔首：“白堂主，通知华门主只要几名弟子便可，麻烦你继续去庄子外居高监视，或许那人以不变应万变，我和华公子去码头拦截。”",
+      "vi": "Mạnh Kỳ khẽ gật đầu: “Bạch Đường chủ, thông báo cho Hoa Môn chủ chỉ cần phái vài đệ tử là đủ, phiền ngài tiếp tục đi ra ngoài trang viên, chiếm địa thế cao giám sát, có lẽ kẻ đó dùng bất biến ứng vạn biến, ta và Hoa công tử đi bến tàu chặn đường.”"
+    },
+    {
+      "id": 47,
+      "cn": "“好。”白堂主当机立断。",
+      "vi": "“Được.” Bạch Đường chủ quyết đoán."
+    },
+    {
+      "id": 48,
+      "cn": "分头行事后，华纶有点忐忑地问道：“孟公子，他真的会逃向码头？”",
+      "vi": "Sau khi phân công hành sự, Hoa Luân có chút bất an hỏi: “Mạnh công tử, hắn thật sự sẽ đào tẩu về bến tàu sao?”"
+    },
+    {
+      "id": 49,
+      "cn": "“我又不会卜算，也不了解他的性格，只能说码头最有可能，所以我们要尽最大的努力把握。”孟奇坦诚回答。",
+      "vi": "“Ta cũng không biết bói toán, cũng không hiểu tính cách hắn, chỉ có thể nói bến tàu là khả năng cao nhất, nên chúng ta phải cố gắng hết sức nắm bắt.” Mạnh Kỳ thành thật đáp."
+    },
+    {
+      "id": 50,
+      "cn": "事情确实如此，若遇上爱行险之人，说不得就重返北山，从黄允等人搜索的方向直接躲入深山了。",
+      "vi": "Sự tình quả thực như vậy, nếu gặp phải kẻ thích hành hiểm, biết đâu hắn sẽ quay lại Bắc Sơn, từ hướng Hoàng Vãn và những người khác đang tìm kiếm mà lẩn vào sâu trong núi."
+    },
+    {
+      "id": 51,
+      "cn": "华纶若有所思地点了点头，不再焦躁难安。",
+      "vi": "Hoa Luân trầm ngâm gật đầu, không còn lo lắng bất an nữa."
+    },
+    {
+      "id": 52,
+      "cn": "到了码头，月色清冷，船舶起伏，夜深人静。",
+      "vi": "Đến bến tàu, trăng đêm thanh lạnh, thuyền bè nhấp nhô, đêm khuya tĩnh mịch."
+    },
+    {
+      "id": 53,
+      "cn": "由于距离更近，孟奇并不担心对方会比自己两人先到，扫了一眼后对华纶道：“我们找条小舟等着他。”",
+      "vi": "Do khoảng cách gần hơn, Mạnh Kỳ không lo đối phương sẽ đến trước hai người, liếc mắt nhìn quanh rồi nói với Hoa Luân: “Chúng ta tìm một con thuyền nhỏ chờ hắn.”"
+    },
+    {
+      "id": 54,
+      "cn": "“找小舟做什么？”华纶不解地问道，",
+      "vi": "“Tìm thuyền nhỏ làm gì?” Hoa Luân không hiểu hỏi."
+    },
+    {
+      "id": 55,
+      "cn": "孟奇微笑道：“等他来时，小舟从大船后缓缓驶出，我负手而立，道一句某等待多时，那该多有感觉？”",
+      "vi": "Mạnh Kỳ mỉm cười: “Đợi hắn đến, thuyền nhỏ từ sau thuyền lớn từ từ chèo ra, ta chắp tay sau lưng đứng đó, nói một câu ‘ta đã đợi lâu’, vậy mới có khí chất chứ?”"
+    },
+    {
+      "id": 56,
+      "cn": "“…...”华纶目瞪口呆，不敢相信是这样的理由。",
+      "vi": "“…...” Hoa Luân trố mắt, không dám tin lý do lại là như vậy."
+    },
+    {
+      "id": 57,
+      "cn": "孟奇咳嗽一声：“其实是营造气势，在他心灵里种下我一切尽在掌握，胸有成竹的印象，这样交手时，他会不自觉畏惧，十成力发挥不出七成。”",
+      "vi": "Mạnh Kỳ ho khan một tiếng: “Thực ra là tạo dựng khí thế, gieo vào tâm lý hắn ấn tượng rằng ta đã nắm chắc mọi thứ, trong lòng có sẵn chủ ý, như vậy khi giao thủ, hắn sẽ bất giác sợ hãi, mười phần lực không phát huy nổi bảy phần.”"
+    },
+    {
+      "id": 58,
+      "cn": "高手交锋，气机相争，精神暗斗，谁的心灵或精神若出现破绽，谁就难以发挥自身实力，落到失败的结局，这一点，不管开窍，还是外景，都一样！",
+      "vi": "Cao thủ giao phong, khí cơ tranh đoạt, tinh thần ám đấu, ai mà tâm lý hoặc tinh thần lộ sơ hở, kẻ đó khó phát huy thực lực, rơi vào kết cục thất bại, điều này, bất kể Khai Khiếu hay Ngoại Cảnh, đều như vậy!"
+    },
+    {
+      "id": 59,
+      "cn": "这方面，黄系武功相对更注重，主世界也类同。",
+      "vi": "Về mặt này, võ công Hoàng hệ tương đối coi trọng hơn, Chủ Thế Giới cũng tương tự."
+    },
+    {
+      "id": 60,
+      "cn": "华纶轻轻颔首：“家师和家父一直强调信心、气势方面的东西，在下一直不解，今日方才明悟。”",
+      "vi": "Hoa Luân khẽ gật đầu: “Sư phụ và gia phụ luôn nhấn mạnh vào lòng tin và khí thế, tại hạ trước giờ vẫn không hiểu nổi, hôm nay mới chợt ngộ ra.”"
+    },
+    {
+      "id": 61,
+      "cn": "他顿了顿，略显疑惑地脱口而出：“孟公子，可我总觉得你真实的理由是最开始说的那个。”",
+      "vi": "Hắn hơi khựng lại, vẻ mặt thoáng chút nghi hoặc, thốt lên: “Mạnh công tử, nhưng ta vẫn cảm thấy lý do thực sự của ngươi chính là điều ngươi đã nói lúc ban đầu.”"
+    },
+    {
+      "id": 62,
+      "cn": "孟奇望着他，一时竟无言以对。",
+      "vi": "Mạnh Kỳ nhìn hắn, nhất thời竟 không biết nói gì."
+    },
+    {
+      "id": 63,
+      "cn": "少顷，一道人影出现在码头，东张西望，寻找小船顺江而下。",
+      "vi": "Chốc sau, một bóng người xuất hiện nơi bến cảng, ngó nghiêng tứ phía, tìm kiếm chiếc thuyền nhỏ xuôi dòng."
+    },
+    {
+      "id": 64,
+      "cn": "突然，他目光一凝，看到一艘楼船后缓缓驶出一条小舟，月华迷离，洒在舟上，洒在江面，水色荡漾，波光粼粼，宛如梦幻。",
+      "vi": "Bỗng nhiên, ánh mắt hắn ngưng đọng, nhìn thấy một chiếc lâu thuyền sau đó một con thuyền nhỏ từ từ chui ra, ánh trăng迷离, rưới lên thuyền, rưới lên mặt sông, nước gợn sóng, lấp lánh ánh sáng, tựa như trong mộng."
+    },
+    {
+      "id": 65,
+      "cn": "舟上有一位青衫纱帽的俊秀男子，他负手而立，衣衫随着江风猎猎作响，说不尽的闲适潇洒。",
+      "vi": "Trên thuyền có một nam tử tuấn tú mặc áo xanh, đội mũ sa, hắn chắp tay sau lưng mà đứng, y phục phất phơ trong gió sông, toát lên vẻ nhàn nhã, phóng khoáng khôn tả."
+    },
+    {
+      "id": 66,
+      "cn": "他目光带笑，语气淡然，像是藏着极其强大的信心：",
+      "vi": "Ánh mắt hắn mang theo nụ cười, giọng điệu đạm nhiên, dường như ẩn chứa một niềm tin cực kỳ mạnh mẽ:"
+    },
+    {
+      "id": 67,
+      "cn": "“某已等待多时，不知小桑姑娘可好？”（",
+      "vi": "“Bản tọa đã chờ đợi từ lâu, không biết tiểu thư Tiểu Tang có bình an không?”"
+    }
+  ]
+}

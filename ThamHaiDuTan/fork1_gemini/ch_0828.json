@@ -1,0 +1,21 @@
+{
+  "id": 828,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi chính tả 'mắt xanh lá đậu' (dịch máy từ 绿豆眼 - mắt đậu xanh).",
+      "suggestion": "đôi mắt hạt đậu xanh"
+    },
+    "23": {
+      "issue": "Dùng từ 'Lũ nhỏ' không phù hợp khi dịch '这个心智尚不完整的小家伙' (tiểu gia hỏa này chỉ một cá thể duy nhất là con búp bê nhỏ Nilu).",
+      "suggestion": "Tiểu gia hỏa với tâm trí chưa hoàn thiện này..."
+    },
+    "38": {
+      "issue": "Dịch nhầm chức vụ '失乡号舵手' (Người lái tàu/Bánh lái tàu Mất Tích) thành 'thuyền trưởng Tàu Mất Tích'.",
+      "suggestion": "...thực hiện nhiệm vụ của mình với tư cách là “người lái tàu của Tàu Mất Tích”."
+    }
+  }
+}

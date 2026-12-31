@@ -1,0 +1,85 @@
+{
+  "id": 52,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 9,
+  "flagged_count": 19,
+  "flagged": {
+    "5": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '多出'",
+      "suggestion": "thêm một mảnh"
+    },
+    "12": {
+      "issue": "Dùng từ 'thông minh' cho tâm trí tuệ chưa chuẩn văn phong võ hiệp",
+      "suggestion": "sáng suốt"
+    },
+    "19": {
+      "issue": "Lọt cụm từ Hán Việt 'tâm phao khí táo'",
+      "suggestion": "nóng nảy bứt rứt"
+    },
+    "20": {
+      "issue": "Dịch cụm từ 'huyễn hoặc vật ngoại' chưa chuẩn nghĩa và hơi cứng nhắc so với nguyên văn '恍然物外' (thần du vật ngoại / quên mình ngoài vật).",
+      "suggestion": "dần dần nhập thần, quên cả xung quanh."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '醍醐' trong câu.",
+      "suggestion": "có cảm giác quán đỉnh."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '之' trong câu.",
+      "suggestion": "huyền chi lại huyền mà chém ra."
+    },
+    "33": {
+      "issue": "Cụm 'tâm phàm khí táo' lậm cấu trúc Hán Việt, câu văn hơi cứng.",
+      "suggestion": "tâm trạng nôn nóng bực bội"
+    },
+    "36": {
+      "issue": "Còn sót dấu '**'; Lọt dấu sao '**' trong bản dịch.",
+      "suggestion": "bao nhiêu kiếp nạn"
+    },
+    "39": {
+      "issue": "Dùng từ 'tu luyện著' có chứa chữ Hán (著).",
+      "suggestion": "tiếp tục tu luyện Kim Chung Tráo"
+    },
+    "41": {
+      "issue": "Dịch sót/sai cụm '宽袍大袖' (khoản bào đại tụ - áo rộng tay dài) thành 'rộng áo dài tay', và dùng từ 'sư huynh' trong khi bản gốc là '另外一位自己熟悉的僧人' (một vị tăng nhân quen thuộc khác, ở đây là Chân Thường).",
+      "suggestion": "Chỉ thấy Huyền Khổ, vị giới luật tăng, cùng một vị tăng nhân quen thuộc khác, đang dẫn theo hai nam tử mặc áo rộng tay dài đi tới."
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Dùng 'chắp tay sau lưng' cho cụm '背负双手' (cõng/đeo hai tay sau lưng - tức chắp tay/để tay sau lưng, nhưng ở đây là tướng đi đứng thả tay hoặc khoanh tay, 'chắp tay' dễ gây hiểu nhầm thành hành động lễ bái).",
+      "suggestion": "Hai nam tử do Huyền Khổ và Chân Thường dẫn dắt, một người để râu dài, là nam tử trung niên nhã nhặn, hắn đặt hai tay sau lưng, tự有一番 khí độ uy nghiêm..."
+    },
+    "45": {
+      "issue": "Lỗi ngữ pháp tiếng Việt 'quý tử gia đình' và lạm dụng cấu trúc Hán 'định mức không đếm xuể'.",
+      "suggestion": "\"Tựa như con nhà quyền quý...\" Mạnh Kỳ phán đoán từ trang phục, phụ kiện, khí chất của đối phương, tuy con nhà thế gia hư đốn không phải là ít..."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Dư chữ '咦' chưa được dịch hoặc giải thích, khiến câu văn có ký tự tiếng Trung lọt vào bản dịch.",
+      "suggestion": "Huyền Khổ và Chân Thường ở kỳ Khai Khiếu bị yêu khí và các loại khí tức tán loạn quấy nhiễu, lúc này mới nhìn thấy Mạnh Kỳ trong bóng tối, lập tức khẽ kêu một tiếng, trước đây hiếm có đệ tử nào mượn môi trường nơi đây tu luyện..."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ tiếng Trung '足足' thành '足足' trong tiếng Việt ('mất足足 ba năm').",
+      "suggestion": "Cần biết rằng, với tư cách là ngoại môn hoành luyện công phu, Thiết Bố Sam chủ yếu dựa vào việc đánh đập bên ngoài để tu luyện, muốn tiểu thành phải mất tròn ba năm..."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '孟奇索性闭上眼睛' vào giữa câu tiếng Việt.",
+      "suggestion": "Đây không phải tham quan sở thú! Mạnh Kỳ dứt khoát nhắm mắt lại, không thèm để ý đến bọn họ."
+    },
+    "61": {
+      "issue": "Tên riêng '崔家' dịch là 'nhà họ Côi' chưa chuẩn, trong võ hiệp/tiên hiệp họ 崔 thường dịch là 'Thôi' (Thôi gia, Thôi thị). '平津' là Bình Tân, '崔' là Thôi.",
+      "suggestion": "“Pháp chỉ của Phương trượng, cho phép người nhà họ Thôi ở Bình Tân dẫn đi yêu vật phản trốn của bọn chúng.” Giọng nói thanh nhã ấy thuộc về Chân Thường."
+    },
+    "63": {
+      "issue": "Dùng sai họ 'Côi' thay vì 'Thôi'.",
+      "suggestion": "Nhà họ Thôi Bình Tân? Mạnh Kỳ thầm nhắc lại một lần, hóa ra đây chính là người của Thôi thị Bình Tân!"
+    },
+    "64": {
+      "issue": "Dùng sai họ 'Côi' thay vì 'Thôi'.",
+      "suggestion": "Thôi thị Bình Tân, thế gia thực lực mạnh nhất Đại Tấn, đặc biệt sau khi gia chủ “Tử Khí Hạo Nhiên” Thôi Thanh Hà chứng đắc “Tử Dương Pháp Thân”, càng ép hoàng thất đến mức thở không ra hơi."
+    }
+  }
+}

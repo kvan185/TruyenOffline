@@ -1,0 +1,45 @@
+{
+  "id": 603,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Lucrécia - tên nhân vật trong bản dịch gốc là 露克蕾西娅 (Lục Khắc Lôi Tây Á / Lucretia), bản dịch tiếng Việt dùng Lucrécia nhưng ở các chương khác có thể đã thống nhất là Lucretia hoặc Lục Khắc Lôi Tây Á. Tuy nhiên không nằm trong danh sách khóa, xét về âm đọc tiếng Việt nên là Lucrecia.",
+      "suggestion": "Lucrecia"
+    },
+    "2": {
+      "issue": "tên thể thao",
+      "suggestion": "sinh viên thể năng"
+    },
+    "12": {
+      "issue": "biểu hiện khó hiểu - biểu hiện của Lucrécia là 'vi diệu' / phức tạp chứ không phải khó hiểu",
+      "suggestion": "vẻ mặt vi vi suy tư"
+    },
+    "17": {
+      "issue": "Bệnh Ngủ Mù - chữ 'Mù' (昏睡病) ở đây chỉ là bệnh hôn mê/ngủ lịm, không có chữ mù",
+      "suggestion": "bệnh hôn mê"
+    },
+    "23": {
+      "issue": "Cụm 'tầng mặt tinh thần' nghe cứng và Hán Việt, nên dùng 'tầng sâu tinh thần' hoặc 'phương diện tinh thần'.",
+      "suggestion": "Ở phương diện tinh thần, có lẽ tất cả tinh linh đều là một thể thống nhất"
+    },
+    "24": {
+      "issue": "Cụm 'tầng mặt tinh thần' tương tự câu 23.",
+      "suggestion": "Đàn ong… thể thống nhất ở phương diện tinh thần…"
+    },
+    "28": {
+      "issue": "Bản dịch gốc dịch sai tên Biển Vô Tận thành 'Biển Vùng Mất Tịch'. (Lưu ý: 无垠海 đã được khóa là Biển Vô Tận, nhưng ở đây nguyên tác chữ Hán là 消失的海域 - vùng biển biến mất / vùng biển tiêu thất). Dịch 'Biển Vùng Mất Tịch' là sai chính tả và sai nghĩa.",
+      "suggestion": "vượt qua ‘vùng biển biến mất’"
+    },
+    "29": {
+      "issue": "Dùng 'ý đồ của cha mình' chưa chuẩn bằng 'ý của cha', vì Duncan chỉ đang nói phỏng đoán chứ chưa sai khiến gì.",
+      "suggestion": "Lucrèce lập tức hiểu được ý của cha mình."
+    },
+    "44": {
+      "issue": "Từ 'điểm báo hiệu' dịch từ '信标' (beacon) trong văn cảnh dịch thuật huyền huyễn/game chưa chuẩn, nên dùng 'Hải đăng' hoặc 'Tín tiêu'.",
+      "suggestion": "Khi khoảng cách xa, ngài phải dùng ‘hóa thân’ của mình để thiết lập tín tiêu, mới có thể để Ai thực hiện ‘chuyển dịch’, đúng không?"
+    }
+  }
+}

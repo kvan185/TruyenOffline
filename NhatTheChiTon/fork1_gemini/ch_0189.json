@@ -1,0 +1,49 @@
+{
+  "id": 189,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '饶有兴趣'",
+      "suggestion": "Trong vẻ thanh lãnh, thần sắc hơi dao động, nàng đầy hứng thú nhìn Mạnh Kỳ, đây là lần đầu tiên được chứng kiến tình huống thực sự kìa!"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '灌体'",
+      "suggestion": "...ta vừa cầm lên là có tinh nguyên rót vào người..."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '黯然落幕'",
+      "suggestion": "Dùng hoàn toàn tiếng Việt: 'buồn bã rút lui' hoặc 'lặng lẽ lui sân khấu'."
+    },
+    "37": {
+      "issue": "Dư dấu gạch ngang lọt vào từ 'mặc danh kỳ diệu' (莫名其妙－)",
+      "suggestion": "Xóa dấu gạch ngang thừa, sửa thành: 'không đầu không đuôi' hoặc 'khó hiểu'."
+    },
+    "39": {
+      "issue": "Lỗi gõ phím lọt chữ '垩' trong 'đao pháp垩修炼'",
+      "suggestion": "Bỏ chữ '垩', sửa thành: 'đao pháp tiếp tục tu luyện'."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '旋即' tiếng Trung chưa được dịch.",
+      "suggestion": "Trước khi làm rõ chuyện này, A Nan Phá Giới Đao pháp phải hạn chế luyện tập và sử dụng... Mạnh Kỳ thầm nghĩ, nhưng nhanh chóng bật cười khổ."
+    },
+    "43": {
+      "issue": "Thiếu dấu chấm câu sau 'Vương Hầu Phường', dẫn đến cụm sau bị gộp ngang cấu trúc.",
+      "suggestion": "Thu gọn tinh thạch, thu liễm tâm thần, Mạnh Kỳ tăng tốc bước chân, cùng La Thắng Y, Nguyễn Ngọc Thư hướng về Vương Hầu Phường. Lúc này..."
+    },
+    "48": {
+      "issue": "Thiếu chủ ngữ hoặc vế câu kết nối bị hụt ('亦是有决断之人亲自出来见孟奇').",
+      "suggestion": "Tứ Hoàng Tử cũng là người quyết đoán, đích thân ra ngoài gặp Mạnh Kỳ..."
+    },
+    "56": {
+      "issue": "Dịch thô '孤王' thành 'Độc v王', xưng hô của hoàng tử phong kiến Việt Nam/truyện kiếm hiệp thường là 'Cô vương' hoặc 'Bổn vương'.",
+      "suggestion": "“Cô vương chọn kiếm của quân chủ.”"
+    },
+    "60": {
+      "issue": "孤王 dịch là 'ta' chưa tôn hết nét cao ngạo vương giả của hoàng tử.",
+      "suggestion": "Tứ hoàng tử cười ha hả: “Kiếm của quân chủ chẳng nằm trong tay, nếu Mạnh tiểu hữu các ngươi muốn, bảo kiếm của cô vương cứ tùy ý chọn lựa, trừ hai thanh do gia sư ban tặng.”"
+    }
+  }
+}

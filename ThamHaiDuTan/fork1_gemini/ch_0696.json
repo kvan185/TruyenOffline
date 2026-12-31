@@ -1,0 +1,53 @@
+{
+  "id": 696,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Lỗi chính tả (thiếu từ)",
+      "suggestion": "những tiếng xì xào và **tiếng** bàn tán rì rầm"
+    },
+    "22": {
+      "issue": "Dịch thừa từ 'nhìn chằm chằm' không có trong nguyên tác",
+      "suggestion": "Morris thì ở lại cùng những người khác trong “vùng an toàn” cách lăng mộ một khoảng, với vẻ căng thẳng nhìn những bóng người kia dần tiến lại gần Dị Tượng 004."
+    },
+    "32": {
+      "issue": "Dịch thoát ly quá xa ý '随口说' (nói bâng quơ, tiện miệng)",
+      "suggestion": "Nghe Rune tiện miệng nói vậy, biểu cảm của Duncan lại có chút kỳ quái."
+    },
+    "38": {
+      "issue": "森金人 dịch thành Sengold là lọt tiếng Anh",
+      "suggestion": "vị giáo hoàng cao lớn và trầm lặng của người Senjin giơ cây quyền trượng trong tay..."
+    },
+    "40": {
+      "issue": "Dùng từ 'tùy tiện' dịch cho '随口' là không tự nhiên trong ngữ cảnh hội thoại.",
+      "suggestion": "Freym quay đầu tiện miệng giải thích với Duncan."
+    },
+    "45": {
+      "issue": "Nhảy đại từ từ 'ông' sang 'hắn' cho nhân vật Freym, ngoài ra cụm 'Thân Phách Lịch sử' không đồng nhất với các đoạn khác.",
+      "suggestion": "Đứng ngay trước cửa Dị Tượng 004, sắc mặt Freym thay đổi tức thì. Ông vung mạnh cây trượng Giáo hoàng trong tay, vừa hủy bỏ triệu hồi hóa thân lịch sử vừa quát lớn cảnh báo: 'Cẩn thận, ô nhiễm!'"
+    },
+    "46": {
+      "issue": "Nhảy đại từ 'hắn' và dùng 'Thân Phách Lịch sử'.",
+      "suggestion": "Chỉ trong chớp mắt, ông dứt khoát cắt đứt liên kết triệu hồi và ban lệnh giải thể cho hóa thân lịch sử..."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '昏暗' chưa dịch.",
+      "suggestion": "Trong ánh sáng mờ ảo, nụ cười xé toạc ấy..."
+    },
+    "48": {
+      "issue": "Dùng từ 'Thân Phách Lịch sử' thay vì 'hóa thân lịch sử' như các câu khác.",
+      "suggestion": "...dù chỉ là một hóa thân lịch sử bước vào lăng tẩm, nhưng đó là hóa thân của Giáo hoàng Truyền Lửa..."
+    },
+    "49": {
+      "issue": "Dùng 'Thân Phách Lịch sử'.",
+      "suggestion": "...che khuất tầm nhìn của 'hóa thân lịch sử' đang từ từ quay đầu."
+    }
+  }
+}

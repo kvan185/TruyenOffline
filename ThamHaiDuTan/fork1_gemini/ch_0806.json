@@ -1,0 +1,29 @@
+{
+  "id": 806,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc (蠢蠢欲动)",
+      "suggestion": "Một sự thay đổi gần như không thể kìm nén, đang rục rịch chuyển động gần điểm tới hạn."
+    },
+    "21": {
+      "issue": "Cụm từ 'Cổng của Những Kẻ Mất Tích' dịch chưa chuẩn tên gọi trong hệ thống.",
+      "suggestion": "Đổi thành 'Cổng Kẻ Mất Tích'."
+    },
+    "45": {
+      "issue": "Cụm 'rung lên nhẹ' hơi ngược cấu trúc tiếng Việt, và 'vệt màu li ti' chưa sát nghĩa của '丝丝缕缕' (từng sợi, từng lọn).",
+      "suggestion": "cảm nhận được thân tàu Mất Tích rung nhẹ—ngoài mạn tàu, trong nền xám trắng đồng nhất bỗng xuất hiện những làn màu mỏng manh, dấu hiệu cho thấy hành lang dịch chuyển đã đến điểm cuối."
+    },
+    "46": {
+      "issue": "Dịch '舰船的入水声' thành 'tiếng tàu chìm xuống nước' là sai nghĩa (入水 là hạ thủy/tiếp nước, không phải chìm).",
+      "suggestion": "tiếp theo là tiếng tàu hạ thủy/chạm mặt nước—đích đến đã tới."
+    },
+    "52": {
+      "issue": "Đại từ xưng hô: Duncan lớn tuổi và là bề trên so với Alice ngốc nghếch, xưng 'tôi - cậu' nghe quá khách sáo, không hợp ngữ cảnh chủ tớ/cha con.",
+      "suggestion": "Đôi khi ta nghi ngờ em làm vậy là cố ý."
+    }
+  }
+}

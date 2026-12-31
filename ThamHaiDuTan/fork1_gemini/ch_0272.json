@@ -1,0 +1,21 @@
+{
+  "id": 272,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "10": {
+      "issue": "Dùng từ 'buồm góc' cho 角帆 là dịch thô (角帆 thường là buồm tam giác/buồm cánh)",
+      "suggestion": "giương buồm tam giác và buồm phụ"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟' vào bản dịch tiếng Việt.",
+      "suggestion": "rốt cuộc đi biển lâu ngày, thỉnh thoảng bị ảo thanh ảo thị thôi."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '总觉得' trong câu.",
+      "suggestion": "Fanna xoa trán, hồi tưởng lại cảnh tượng lần ghé thăm tiệm đồ cổ trước đó. Không hiểu vì sao, cô vẫn cảm thấy một vài chi tiết giờ nhớ lại lại khá mơ hồ."
+    }
+  }
+}

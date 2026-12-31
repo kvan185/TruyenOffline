@@ -1,0 +1,45 @@
+{
+  "id": 308,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "20": {
+      "issue": "Dịch chưa mượt phần '世事总是难如人意，不是吗？' -> 'đời người vốn khó như ý'",
+      "suggestion": "đời người vốn chẳng như ý, phải không?"
+    },
+    "21": {
+      "issue": "Dùng từ 'thánh chức' chưa chuẩn trong ngữ cảnh chỉ chức sắc tôn giáo.",
+      "suggestion": "Chúng tôi là thánh职者/thánh chức -> giáo sĩ / người phục vụ thánh điện"
+    },
+    "31": {
+      "issue": "Dùng từ 'xanh thẳm' cho '幽绿' (lục u u/xanh u ám) chưa chuẩn màu.",
+      "suggestion": "ngọn lửa xanh u u rực cháy"
+    },
+    "41": {
+      "issue": "Dịch '幽邃猎犬' thành 'chó săn tri thức u ám' thừa chữ và chưa chuẩn, từ '幽邃' trong tên riêng/thế giới này đã quy ước là U Thúy.",
+      "suggestion": "… Con chó săn U Thúy và chủ nhân mù chữ của nó sao"
+    },
+    "43": {
+      "issue": "Còn sót dấu '**'; Bản gốc có lỗi đánh máy ** (ký tự markdown) và cụm 'trên chiếc ***' bị lọt, mất nghĩa.",
+      "suggestion": "Và phía sau con chó là Shirley mù chữ đang ngủ say sưa."
+    },
+    "45": {
+      "issue": "Dịch 'Hắc Cẩu U Sâu' không đồng bộ với tên '幽邃猎犬' (U Thúy Liệp Khuyển).",
+      "suggestion": "Lời chào còn chưa dứt, con chó săn U Thúy bỗng phát lên một tiếng tru xé toạc không trung..."
+    },
+    "46": {
+      "issue": "Dịch 'căng phồng' cho '绷紧' (căng thẳng/căng cứng) là sai nghĩa với sợi xích.",
+      "suggestion": "Một tiếng rầm vang lên, sợi xích đen nối giữa A Cẩu và Shirley căng cứng trong chớp mắt."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '扑' chưa dịch.",
+      "suggestion": "vừa chạm đất đã lao tới chồm lấy A Cẩu"
+    },
+    "56": {
+      "issue": "Dịch '气息' thành 'mùi hương' chưa chính xác trong ngữ cảnh khí thế/hơi thở thần linh.",
+      "suggestion": "U Thúy Thánh Chủ! Hơi thở của U Thúy Thánh Chủ!"
+    }
+  }
+}

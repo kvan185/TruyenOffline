@@ -1,0 +1,65 @@
+{
+  "id": 431,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '那股' trong câu thoại.",
+      "suggestion": "\"Sương tan, điều này chứng tỏ luồng lực lượng dị thường đang chiếm đóng Frost cũng...\""
+    },
+    "23": {
+      "issue": "Dịch '镜像的根源还在' thành 'nguồn gốc của gương vẫn còn đó' nghe thô và chưa sát nghĩa 'gốc rễ của hình ảnh phản chiếu/thế giới gương'.",
+      "suggestion": "...Điều này là bình thường, vì nguồn cội của thế giới gương vẫn còn đó."
+    },
+    "32": {
+      "issue": "Tên phố 'Lư Lửa' (chữ Lư Lửa lặp vần kỳ lạ) hoặc dịch chưa chuẩn từ '壁炉大街' (phố Lò Sưởi).",
+      "suggestion": "Trước ngã tư phố Lò Sưởi,"
+    },
+    "33": {
+      "issue": "Cụm 'đội nhỏ' ở đây dịch từ '小队' (tiểu đội/đội nhỏ) nhưng dùng trong văn cảnh quân sự/vệ binh nghe lỏng lẻo.",
+      "suggestion": "Chỉ huy tiểu đội gầm lên,"
+    },
+    "42": {
+      "issue": "Dùng từ 'bất tường' (chữ Hán: 不祥) chưa chuẩn chính xác trong tiếng Việt, nên dùng 'bất tường' hoặc 'điềm gở/không lành'. Ở đây 'bất tường' là từ Hán Việt nhưng ít dùng độc lập làm tính từ miêu tả trực tiếp màu sắc/hiện tượng.",
+      "suggestion": "toàn bộ mặt biển đang dần bị một màu đen điềm gở bao phủ"
+    },
+    "46": {
+      "issue": "Cụm từ 'vị cao cấp trợ tế' ngược cấu trúc (trợ tế cấp cao đã dùng đúng ở câu 44).",
+      "suggestion": "trợ tế cấp cao nói nhanh"
+    },
+    "47": {
+      "issue": "Động từ 'nói bình tĩnh' đặt sau vị ngữ chưa mượt bằng trạng ngữ đặt trước.",
+      "suggestion": "Giám mục Ivan bình tĩnh nói."
+    },
+    "48": {
+      "issue": "Tương tự câu 46, 'Cao cấp trợ tế' nên đổi thành 'Trợ tế cấp cao'.",
+      "suggestion": "Trợ tế cấp cao do dự một chút"
+    },
+    "50": {
+      "issue": "Tương tự câu 46, 'Cao cấp trợ tế' nên đổi thành 'Trợ tế cấp cao'.",
+      "suggestion": "Trợ tế cấp cao do dự thêm vài giây"
+    },
+    "51": {
+      "issue": "Tương tự câu 46, 'Cao cấp trợ tế' nên đổi thành 'Trợ tế cấp cao'.",
+      "suggestion": "Trợ tế cấp cao lui xuống"
+    },
+    "52": {
+      "issue": "Dịch '寂静大圣堂的影子' thành 'bóng ma của Đại Thánh Đường Tĩnh Mịch' là sai tên riêng (đã khóa: Đại Thánh Đường Tĩnh Lặng).",
+      "suggestion": "tựa như cái bóng của Đại Thánh Đường Tĩnh Lặng"
+    },
+    "60": {
+      "issue": "Cụm 'thân xác thịt xương' lặp từ nghĩa và 'thân xác bất diệt' chưa sát nghĩa với '不息的躯壳' (thân壳 không ngừng nghỉ/vẫn kiên trì vận động).",
+      "suggestion": "Chúng ta dùng da thịt xương máu để chống lại ô uế, khi sinh mạng kết thúc, chúng ta dùng thể xác không khuất phục để bảo vệ đức tin, và khi cả thể xác cũng kết thúc…"
+    },
+    "61": {
+      "issue": "Dịch thoát ý quá đà 'trống rỗng tuyệt đối' trong khi bản gốc là '早已没有什么躯体' (vốn dĩ chẳng còn thân xác nào nữa).",
+      "suggestion": "Băng gạc được tháo ra, tựa như chiếc bình bị phong ấn và đè nén suốt mấy chục năm bỗng thoát khỏi xiềng xích. Dưới lớp băng gạc không phải là một thân xác tan tành — vốn chẳng còn thân xác nào nữa."
+    },
+    "62": {
+      "issue": "Từ 'trắng bệch' không hợp để tả khói bụi.",
+      "suggestion": "Bên dưới chỉ còn là tro bụi nhợt nhạt."
+    }
+  }
+}

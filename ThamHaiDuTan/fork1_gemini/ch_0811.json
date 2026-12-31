@@ -1,0 +1,21 @@
+{
+  "id": 811,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi đánh máy/sai nghĩa: 'trong giấc ngủ' thay vì 'trong chiếc giường ngủ' (睡**)",
+      "suggestion": "thi sĩ biến mất trên chiếc giường của mình"
+    },
+    "16": {
+      "issue": "Nhảy đại từ: Fanna là nữ, xưng hô 'Cậu' không phù hợp với ngữ cảnh tôn trọng hoặc tương tác nữ giới.",
+      "suggestion": "Ngài cũng bị mắc kẹt ở đây sao?"
+    },
+    "29": {
+      "issue": "Thiếu ngoặc kép mở đầu câu thoại của nhân vật trong bản VI",
+      "suggestion": "Thêm ngoặc kép trước chữ \"Giọng nói ấy đáp..."
+    }
+  }
+}

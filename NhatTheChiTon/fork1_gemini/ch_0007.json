@@ -1,0 +1,81 @@
+{
+  "id": 7,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 6,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Câu 'gồm nhiều tòa nhà viện nối tiếp nhau' hơi lậm cấu trúc, lủng củng so với 'tầng tầng viện lạc'.",
+      "suggestion": "Thiền Tâm Viện là nơi Thiếu Lâm tiếp đãi khách khứa, vốn do nhiều lớp viện lạc hợp thành, lúc này những hàng cây trơ trụi sừng sững, bên trên phủ một lớp tuyết mỏng."
+    },
+    "4": {
+      "issue": "Cụm 'nhìn vào mắt sinh động hơn' dịch chưa thoát nghĩa của '比少林单调的服饰入眼多了' (dễ nhìn, đẹp mắt hơn nhiều so với trang phục đơn điệu của Thiếu Lâm).",
+      "suggestion": "Mạnh Kỳ đến bên cửa nhìn vào, chỉ thấy trong phòng có bảy tám người, y phục mỗi người mỗi khác, màu sắc sặc sỡ, thuận mắt hơn hẳn bộ dạng đơn điệu của Thiếu Lâm."
+    },
+    "5": {
+      "issue": "'vàng ngỗng' là từ dịch sát từ chữ 黃 (hoàng) trong tiếng Trung, tiếng Việt thường gọi là vàng nhạt hoặc vàng kem.",
+      "suggestion": "Hả, dường như còn có con gái nữa sao? Mạnh Kỳ không dám nhìn kỹ, sợ mất phép tắc, nhưng vừa rồi liếc qua, hình như thấy một thiếu nữ mặc váy dài màu vàng nhạt."
+    },
+    "9": {
+      "issue": "Câu dịch hơi lủng củng ở đoạn 'chính là tiểu đạo sĩ đầu búi hai búi tóc nãy'.",
+      "suggestion": "Trong lúc kinh ngạc, Mạnh Kỳ mơ hồ nhận ra kẻ định ngáng chân mình chính là tiểu đạo sĩ đầu búi song 髻 lúc nãy. Ngũ quan hắn sâu sắc, điểm thu hút nhất là đôi lông mày rậm đen tựa hai thanh phi dao..."
+    },
+    "10": {
+      "issue": "'ngã sấp xuống đất thảm hại' có thể trau chuốt lại cho mượt mà phong cách kiếm hiệp.",
+      "suggestion": "Mạnh Kỳ vung vẩy hai tay cố giữ thăng bằng để khỏi ngã, nhưng tiểu đạo sĩ kia chọn thời điểm ra chân cực kỳ chuẩn xác, khiến hắn hoàn toàn không thể lấy lại trọng tâm, chỉ đành bi ai nhìn mặt đất ngày càng gần, trong đầu tưởng tượng ra cảnh mình ngã chổng vó thảm hại thế nào."
+    },
+    "11": {
+      "issue": "Cụm 'tựa như chim hồng bay từ trời giáng xuống, bất tri bất giác xuất hiện' dịch chữ '天外飞鸿，莫名出现' chưa thật sự mượt.",
+      "suggestion": "Đúng lúc ấy, một vệt vàng nhạt lọt vào tầm mắt Mạnh Kỳ, tiếp theo, một thanh trường kiếm vỏ đồng xanh nặng nề bỗng xuất hiện như chim hồng ngoại vực, nhẹ nhàng đè lên ngực Mạnh Kỳ."
+    },
+    "21": {
+      "issue": "Dịch '真是不好意思' thành 'thật là bất tiện' là sai nghĩa; trong ngữ cảnh này là 'thật ngại quá' hoặc 'thật xin lỗi'.",
+      "suggestion": "để ngươi bị cuốn vào cuộc tranh đấu giữa chúng ta, thật ngại quá."
+    },
+    "22": {
+      "issue": "Cụm '一个是 ngã nhào' bị sót tiếng và lậm cấu trúc, '随便一下' nghĩa là 'tiện tay / tiện chân làm một cái' hoặc 'đá nhẹ một cái'.",
+      "suggestion": "Ta chỉ không ngờ đệ tử Thiếu Lâm lại yếu kém đến vậy, tiện chân ngã một cái là ngã nhào."
+    },
+    "27": {
+      "issue": "Cụm '他长眉入鬓' dịch là 'hắn lông mày dài chạm tóc' không tự nhiên trong văn phong kiếm hiệp, 'nhập tấn' là xéo vào mai tóc.",
+      "suggestion": "hắn lông mày dài xéo vào mai tóc, mũi cao thẳng, đôi mắt sắc lẹm như điện."
+    },
+    "38": {
+      "issue": "Dịch sai tên công pháp đã khóa chuẩn: '百日筑基' (Bách nhật kiến cơ -> Bách nhật trúc cơ); cụm '一遍又一遍地练罗汉拳' bị dịch thừa chữ thành 'luyện La Hán Quyền đi đi lại lại'.",
+      "suggestion": "Về đến Tạp Dịch Viện, còn một lúc nữa mới đến giờ ngọ, nhưng Mạnh Kỳ lòng dạ không yên, nóng lòng muốn luyện công. Tuy “Bách nhật trúc cơ” đã hoàn thành, nhưng “Thiền định súc khí” lại không có công pháp, đành lén vào thiền phòng, luyện đi luyện lại La Hán Quyền, dùng nó để rèn luyện nhục thân."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '切磋' trong câu tiếng Việt.",
+      "suggestion": "nghe nói họ bị phân công dọn dẹp Đạt Ma Viện, nơi các đệ tử các phái giao thủ cắt xoa lần này."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '嘿嘿'",
+      "suggestion": "Thay bằng 'hì hì' hoặc 'hừm hừm' cho phù hợp văn cảnh."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '冤家路窄 (kẻ thù gặp nhau)'",
+      "suggestion": "Dịch hẳn thành 'oan gia ngõ hẹp'."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung kèm giải thích thừa",
+      "suggestion": "Bỏ phần dịch trong ngoặc đơn, chỉ giữ '“Oan gia ngõ hẹp?”'."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "51": {
+      "issue": "Lỗi viết hoa 'không kiến thần tăng'",
+      "suggestion": "Sửa thành 'Không Kiến thần tăng'."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '嘿嘿'",
+      "suggestion": "Thay bằng 'hê hê' hoặc 'hừm'."
+    },
+    "60": {
+      "issue": "Dùng từ 'gột rửa' cho nước lạnh dội vào là sai nghĩa gốc (tát/dội/tưới nước lạnh tắt hy vọng).",
+      "suggestion": "Nghe xong câu trả lời của bọn họ, tia hy vọng vừa lóe lên trong lòng Mạnh Kỳ lập tức bị một gáo nước lạnh dập tắt, tâm trí chìm vào cõi mông lung."
+    }
+  }
+}

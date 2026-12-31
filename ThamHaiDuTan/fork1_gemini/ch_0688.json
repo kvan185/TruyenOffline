@@ -1,0 +1,29 @@
+{
+  "id": 688,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi chính tả lọt ký tự mã hóa '空****的道路'",
+      "suggestion": "trấn an hoặc sửa lại thành 'trống rỗng'"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Còn sót một từ tiếng Trung '凑到' (cút đao) chưa dịch",
+      "suggestion": "cười tủm tỉm bước đến bên cạnh Duncan"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Còn sót từ tiếng Trung '凝滞' chưa dịch",
+      "suggestion": "Sau hai giây ngưng trệ"
+    },
+    "30": {
+      "issue": "Dịch đoạn trích lỗi hệ thống bị lộn xộn trật tự cú pháp và từ ngữ",
+      "suggestion": "“Lỗi neo ổn định hiệu ứng người quan sát, mã lỗi E-C6-305, ‘Vương Miện’ hỏng, hệ thống chính đang khởi động lại, thời gian khởi động lại không rõ…”"
+    },
+    "41": {
+      "issue": "Từ 'chính đáng' ở đây chưa sát nghĩa với '理直气壮' (đường đường chính chính / lý lẽ cứng cỏi / ra vẻ rất có lý).",
+      "suggestion": "Lần này Alice càng thêm ra vẻ có lý,"
+    }
+  }
+}

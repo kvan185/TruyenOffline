@@ -1,0 +1,53 @@
+{
+  "id": 221,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 6,
+  "flagged_count": 11,
+  "flagged": {
+    "24": {
+      "issue": "Dùng 'tại hạ' không đúng ngôi xưng (Hạc Mộ đang nói chuyện với Tô tiên sinh/Mạnh Kỳ, gọi 'con/em' hoặc 'tôi', 'tại hạ' mang giọng điệu khách sáo cổ trang không phù hợp văn cảnh đối thoại của thiếu niên với tiên sinh quen thuộc).",
+      "suggestion": "Đa tạ Tô tiên sinh chỉ điểm, đường chủ sư phụ đã cho phép con tham gia Võ Quán Đại Tỷ."
+    },
+    "28": {
+      "issue": "Lỗi ngữ pháp 'Đánh tốt nền tảng' (câu dịch cứng nhắc từ cấu trúc Trung Quốc).",
+      "suggestion": "Nền tảng có vững chắc, bất kể là..."
+    },
+    "30": {
+      "issue": "Cuối câu dịch 'không hề áy náy' sai nghĩa hoàn toàn với '没有一点阻塞' (không hề ngưng trệ, trôi chảy).",
+      "suggestion": "nên hắn nói trôi chảy, không hề vấp váp chút nào."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc 'đắc ý' trong cụm 'tác phẩm得意的 của hắn'.; Dịch nhầm 'Tô tiên sinh' thành 'Tô tiên sĩ'.",
+      "suggestion": "Được Tô tiên sinh khen ngợi..."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Giữ lại nguyên cụm Hán Việt trong ngoặc kép '沧海千帆', trong khi các chiêu thức khác hoặc tên riêng đều được dịch nghĩa hoặc phiên âm tiếng Việt thống nhất.",
+      "suggestion": "Ví dụ, sau khi tung ra chiêu “Thương Hải Thiên Phi”..."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót một đoạn tiếng Trung chưa dịch ở cuối câu.",
+      "suggestion": "bởi vì đó là kiếm pháp học được hàng ngày, chỉ là hắn không nhớ rõ lắm."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Trật tự từ 'cười嘿嘿' chưa thuần Việt.",
+      "suggestion": "Mạnh Kỳ cười hì hì nói:"
+    },
+    "59": {
+      "issue": "Từ '任性' trong ngữ cảnh này dịch là 'bướng bỉnh' chưa chuẩn xác bằng 'tùy hứng' hoặc 'muốn làm gì thì làm'.",
+      "suggestion": "Rảnh rỗi, tùy hứng."
+    },
+    "62": {
+      "issue": "Dùng từ 'trên cấp' (trực dịch từ 上司) là từ Hán Việt không tự nhiên trong văn phong tiên hiệp/võ hiệp Việt Nam.",
+      "suggestion": "cấp trên"
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '分寸' chưa được dịch.",
+      "suggestion": "chừng mực"
+    }
+  }
+}

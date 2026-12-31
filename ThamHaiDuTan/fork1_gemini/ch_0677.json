@@ -1,0 +1,25 @@
+{
+  "id": 677,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ khinh hạm (tàu chiến) cho巨舰 (cự hạm/tàu lớn) là sai loại phương tiện, ngữ cảnh là phương thuyền khổng lồ.",
+      "suggestion": "Phương thuyền Tuần Du — Kể từ ngày tận mắt chứng kiến những chiếc “đại hạm” khổng lồ tựa như những thành bang thu nhỏ..."
+    },
+    "10": {
+      "issue": "Lặp lại lỗi dịch 巨舰 thành khinh hạm ở câu [1].",
+      "suggestion": "… Bốn Phương thuyền Tuần Du hiện tại được xây dựng từ vài chục năm trước. Và trước khi những ‘đại hạm’ này được đưa vào sử dụng..."
+    },
+    "26": {
+      "issue": "Cụm từ 'Con tàu là neo giữ của các vị thần' nghe hơi cứng và trúc trắc trong tiếng Việt.",
+      "suggestion": "Con tàu chính là chiếc neo của các vị thần"
+    },
+    "37": {
+      "issue": "Lặp từ 'tình hình tồi tệ hơn tình hình chúng tôi tưởng' (tình hình... tình hình).",
+      "suggestion": "Đúng vậy, tình hình tồi tệ hơn chúng tôi tưởng tượng rất nhiều"
+    }
+  }
+}

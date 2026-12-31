@@ -1,7 +1,10 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
+import MobileBottomNav from '@/components/MobileBottomNav';
+import PwaRegistrar from '@/components/PwaRegistrar';
 import VipPromoModal from '@/components/VipPromoModal';
+import AntiScrapingGuard from '@/components/AntiScrapingGuard';
 import { getAllNovels } from '@/lib/novels';
 import '@/styles/globals.css';
 
@@ -11,22 +14,57 @@ export const metadata: Metadata = {
     template: '%s | Truyện Song Ngữ',
   },
   description:
-    'Đọc và nghe tiểu thuyết song ngữ Trung–Việt khớp 1-đối-1 từng đoạn. Hỗ trợ 3 chế độ đọc, bấm chữ Hán tra Pinyin + Hán–Việt + nghĩa, nghe TTS song ngữ.',
+    'Đọc và nghe tiểu thuyết song ngữ Trung–Việt khớp 1-đối-1 từng đoạn. Hỗ trợ 3 chế độ đọc, Lật trang E-Reader, Kho Offline, bấm chữ Hán tra Pinyin + Hán–Việt + nghĩa, nghe TTS song ngữ tối ưu máy yếu.',
+  manifest: '/manifest.webmanifest',
+  icons: {
+    icon: '/icon.svg',
+    apple: '/icon.svg',
+  },
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'default',
+    title: 'Truyện Song Ngữ',
+  },
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#fbf7ec',
 };
 
 const THEME_INIT_SCRIPT = `
 (function(){
+  var root = document.documentElement;
+  var theme = 'ivory';
+  var oled = true;
+  var lite = false;
+  var hasSavedLite = false;
   try {
     var raw = localStorage.getItem('to_reader_settings_v1');
     if (raw) {
       var s = JSON.parse(raw);
-      if (s && s.theme) {
-        document.documentElement.setAttribute('data-theme', s.theme);
-        return;
-      }
+      if (s && s.theme) theme = s.theme;
+      if (s && typeof s.trueBlackOled === 'boolean') oled = s.trueBlackOled;
+      if (s && typeof s.liteMode === 'boolean') { lite = s.liteMode; hasSavedLite = true; }
     }
   } catch (e) {}
-  document.documentElement.setAttribute('data-theme', 'ivory');
+  if (!hasSavedLite) {
+    try {
+      var dm = navigator.deviceMemory;
+      var hc = navigator.hardwareConcurrency;
+      var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      lite = (typeof dm === 'number' && dm <= 2) || !!rm || (typeof hc === 'number' && hc <= 4 && window.innerWidth <= 720);
+    } catch (e) {}
+  }
+  root.setAttribute('data-theme', theme);
+  root.setAttribute('data-oled', oled ? 'true' : 'false');
+  root.setAttribute('data-lite', lite ? 'true' : 'false');
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) {
+    var map = { ivory: '#fbf7ec', eink: '#f7f7f3', light: '#ffffff', dark: oled ? '#000000' : '#070a0f' };
+    meta.setAttribute('content', map[theme] || '#fbf7ec');
+  }
 })();
 `;
 
@@ -43,7 +81,14 @@ export default function RootLayout({
   }));
 
   return (
-    <html lang="vi" data-theme="ivory" translate="no" suppressHydrationWarning>
+    <html
+      lang="vi"
+      data-theme="ivory"
+      data-oled="true"
+      data-lite="false"
+      translate="no"
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
@@ -51,7 +96,10 @@ export default function RootLayout({
         <SiteHeader novels={headerNovels} />
         <div className="app-main">{children}</div>
         <SiteFooter />
+        <MobileBottomNav />
+        <PwaRegistrar />
         <VipPromoModal />
+        <AntiScrapingGuard />
       </body>
     </html>
   );

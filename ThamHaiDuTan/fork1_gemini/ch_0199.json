@@ -1,0 +1,45 @@
+{
+  "id": 199,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "20": {
+      "issue": "Đại từ xưng hô chuyển đổi bất ngờ ('Cha' ở vế đầu nhưng tiếng Trung dùng '您' - ngài/ông, xuyên suốt từ đầu truyện Morris xưng 'ông' với con gái Heidi hoặc xưng hô theo bề trên chứ không phải cha con ruột).",
+      "suggestion": "“Ông có sao không?”"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '眉头' trong bản dịch tiếng Việt.",
+      "suggestion": "lông mày của Heidi không hề giãn ra"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh' (Morris là người lớn tuổi).",
+      "suggestion": "sau khi đối mặt trực diện với bóng tối của Á Không Gian, ông không chỉ giữ được mạng sống mà còn bảo toàn được lý trí."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ 'ông' sang 'anh'.",
+      "suggestion": "tình trạng tồi tệ của ông có lẽ sẽ khiến Heidi phải lo lắng thêm một thời gian."
+    },
+    "34": {
+      "issue": "Đại từ và ngôi xưng không nhất quán với đoạn trước (Morris tự xưng 'tôi' thay vì 'ông').",
+      "suggestion": "“Rất tốn não, đến giờ tôi vẫn chưa hiểu nổi, nên hôm nay cứ hay mất tập trung... Thôi, không nói chuyện này nữa. Ta chợt nhớ ra, chẳng phải con đã hẹn bạn bè đi xem phim vào ngày nghỉ sao?”"
+    },
+    "40": {
+      "issue": "Dịch cụm '后面的话' thành 'phần sau của câu nói từ Heidi' nghe hơi văn bản hóa và cứng nhắc.",
+      "suggestion": "Morris đã không nghe rõ những lời nói sau đó của Heidi."
+    },
+    "45": {
+      "issue": "Đại từ xưng hô nhảy từ 'anh/hắn' sang 'ngài' không nhất quán. 'hắn/anh' đang dùng cho Morris (lão nhân), nhưng cuối đoạn lại dịch thành 'Ngài không nhớ ra, phải không?' trong khi Heidi đang gọi Morris bằng ông/ngài và xưng ngài/tôi.",
+      "suggestion": "“Ông không nhớ ra, phải không?”"
+    },
+    "49": {
+      "issue": "Đoạn 'là cha con bảo con làm vậy' trong bản dịch không sát bằng 'là tôi/ông đây bảo con làm vậy' (là莫里斯/nhà sử học). CN: 是我让你这么做的... (chính là ta/ông bảo con làm vậy).",
+      "suggestion": "con nói với ông ấy rằng ta bảo con làm vậy, là nhà sử học xuất sắc nhất của thành bang Pland bảo con làm vậy..."
+    },
+    "50": {
+      "issue": "Xưng hô 'ngài' ở đây chưa khớp với mối quan hệ cha con (海蒂 gọi 莫里斯 là cha, đoạn 48 đã dịch là 'tinh thần của cha mình').",
+      "suggestion": "“Còn cha thì sao? Cha định làm gì?”"
+    }
+  }
+}

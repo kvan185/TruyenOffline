@@ -1,0 +1,69 @@
+{
+  "id": 22,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 7,
+  "flagged_count": 15,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '进退' trong bản dịch.",
+      "suggestion": "tiến thoái"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '不解' trong bản dịch.",
+      "suggestion": "không hiểu"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '潇洒' trong ngoặc.",
+      "suggestion": "Bỏ phần (tiêu sái) ở bản dịch."
+    },
+    "22": {
+      "issue": "Dùng 'áo cà sa trắng' là không hợp lý trong ngữ cảnh tu sĩ mặc thường phục/tăng y màu trắng (白色僧衣似雪).; Dùng 'hào sảng' chưa sát nghĩa với '帅气' (soái khí / tuấn tú / đẹp trai).",
+      "suggestion": "Sửa thành 'chẳng phải tuấn tú phong độ lắm sao!' hoặc 'chẳng phải bảnh bao lắm sao!'."
+    },
+    "23": {
+      "issue": "Lỗi gõ sai chính tả tên riêng 'Ngũ Hổ Đoạn Môn Dao' (Dao là đao nhỏ hoặc con dao).",
+      "suggestion": "Sửa thành 'Ngũ Hổ Đoạn Môn Đao'."
+    },
+    "25": {
+      "issue": "Lỗi chính tả tên chiêu thức/bộ pháp 'Hạ Long Côn Pháp' (Hạ Long là vịnh).",
+      "suggestion": "Sửa thành 'Hàng Long Côn Pháp'."
+    },
+    "28": {
+      "issue": "Cụm từ 'trong tiếng cười ngớ ngẩn thỉnh thoảng của Chân Tuệ' bị lợn cợn cấu trúc, trạng ngữ chỉ thời gian/tần suất đặt chưa mượt.",
+      "suggestion": "Sửa thành 'giữa những tiếng cười ngớ ngẩn thỉnh thoảng bật ra của Chân Tuệ'."
+    },
+    "40": {
+      "issue": "Xưng hô 'đệ đệ' nghe hiện đại và không phù hợp trong ngữ cảnh tiểu thuyết võ hiệp/tu tiên (đang đối thoại sư huynh đệ đồng môn).",
+      "suggestion": "Đệ tử chỉ là / Ta chỉ là"
+    },
+    "44": {
+      "issue": "Xưng hô 'đệ đệ Chân Định, đệ đệ Chân Tuệ' không phù hợp văn phong cổ trang võ hiệp.",
+      "suggestion": "Chân Định sư đệ, Chân Tuệ sư đệ"
+    },
+    "45": {
+      "issue": "Lặp lại từ 'đệ đệ' cuối câu.",
+      "suggestion": "Sư huynh Chân Vĩnh, còn phải nhờ ngài chiếu cố nhiều hơn."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '恨不得' chưa được dịch.",
+      "suggestion": "hận không thể thay thế bọn họ."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '梦乡' chưa được dịch.",
+      "suggestion": "chìm vào giấc mộng"
+    },
+    "61": {
+      "issue": "Từ 'mộng du' (mộng du/somnambulism) không phản ánh đúng sắc thái của '梦呓' (tiếng nói nhảm trong giấc ngủ / mê sảng / nói mớ).",
+      "suggestion": "giọng nói lại tựa như đang nói mê:"
+    }
+  }
+}

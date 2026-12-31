@@ -1,0 +1,33 @@
+{
+  "id": 401,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "14": {
+      "issue": "Thứ tự trạng ngữ cuối câu chưa tự nhiên trong tiếng Việt ('báo cho Duncan biết lập tức').",
+      "suggestion": "phải lập tức báo cho Duncan biết."
+    },
+    "15": {
+      "issue": "Dịch lặp 'Nhà thờ Lặng Im' cho '寂静大圣堂' trong khi trước đó đã thống nhất dịch là 'Đại Thánh Đường Tĩnh Mịch'.",
+      "suggestion": "nhìn về phía khoảng đất trống đối diện Đại Thánh Đường Tĩnh Mịch."
+    },
+    "16": {
+      "issue": "Dịch lặp 'Nhà thờ Lặng Im' và dùng từ 'tháp canh' chưa chuẩn bằng 'tháp nhọn' như đoạn 1.",
+      "suggestion": "Fanna thấy tòa kiến trúc ấy cũng giống như Đại Thánh Đường Tĩnh Mịch, lặng lẽ đứng dưới bầu trời, với đỉnh nhọn vươn cao, các ngọn tháp san sát, từng ngọn tháp cao như gai góc và lưỡi dao trong sương..."
+    },
+    "37": {
+      "issue": "Bản dịch nhầm tên thành phố '普兰德' (Pland) thành 'thành bang Frost' (寒霜城邦) ở đầu câu, trong khi nguyên tác là Pland.",
+      "suggestion": "Pland"
+    },
+    "42": {
+      "issue": "Lọt tiếng Anh 'peripheral'.",
+      "suggestion": "tầm mắt ngoại vi"
+    },
+    "45": {
+      "issue": "Xưng hô 'Ngươi' không phù hợp với ngữ cảnh hai cô gái trẻ (Nina và Shirley) đang nói chuyện thân mật.",
+      "suggestion": "Cậu"
+    }
+  }
+}

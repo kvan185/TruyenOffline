@@ -1,0 +1,53 @@
+{
+  "id": 10,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 4,
+  "flagged_count": 11,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '昏暗' chưa dịch trong câu.",
+      "suggestion": "Thay 'đèn đuốc昏暗' thành 'đèn đuốc lлm mờ/mập mờ' hoặc 'đèn đuốc u ám'."
+    },
+    "14": {
+      "issue": "Từ 'các hạ' dùng không phù hợp trong ngữ cảnh nội bộ nhóm (Trương Viễn Sơn nói với các thành viên đồng đội cùng làm nhiệm vụ).",
+      "suggestion": "Sửa 'các hạ có biện pháp gì' thành 'chư vị có thủ đoạn gì'."
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán và ngoặc chưa dịch trong câu (猥琐)",
+      "suggestion": "“Hừ, tiểu tử vàng vọt mà lại giả vờ là đại hiệp danh chấn, trong hí văn có câu nói hay lắm, đại gian tợ trung…” Ngôn Vô Cương đứng bên cạnh Mạnh Kỳ, thì thầm cực nhỏ một câu. Xem ra tên nhát gan, ti tiện này rất không ưa Trương Viễn Sơn..."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Dùng từ 'Chém gió' mang sắc thái hiện đại, không hợp văn phong kiếm hiệp cổ trang.",
+      "suggestion": "Khoác lác trên miệng thì có là anh hùng gì, có bản lĩnh thì nói, có bản lĩnh thi đấu với ta thêm một trận đi?"
+    },
+    "54": {
+      "issue": "Từ '钢叉' dịch là 'giáo sắt' chưa sát nghĩa, loại vũ khí này thường có ba nhánh (đinh ba / xoa sắt).",
+      "suggestion": "Lúc này, từng bóng đen từ ngã ba phía trước xông tới, có kẻ cầm kiếm, có kẻ cầm rìu, có kẻ cầm xoa sắt."
+    },
+    "57": {
+      "issue": "Cụm 'cảnh sát sát này' là lỗi chính tả gõ nhầm.",
+      "suggestion": "May mà đã trải qua chuyện xuyên không, cảnh chém giết này so ra kém xa, hắn nhanh chóng tỉnh lại, nấp sau lưng Giang Chỉ Vi, giữ khoảng cách trong tầm kiếm dài của nàng."
+    },
+    "59": {
+      "issue": "Từ 'phân thủy châm' không đúng với loại vũ khí '分水刺' (phân thủy thích, một dạng song thích dùng dưới nước hoặc trên cạn).",
+      "suggestion": "Đồng thời, Thích Hạ lướt qua khóm hoa bụi cây, ra tay không nhiều, nhưng mỗi lần phân thủy thích tỏa ra ánh sáng trong veo, đều kèm theo một tên áo đen ngã xuống."
+    },
+    "60": {
+      "issue": "Cụm 'kiếm thân khẽ đẩy' chưa mượt và hơi lậm cấu trúc, trong bản gốc là '长剑一送' (trường kiếm một đẩy/đâm tới).",
+      "suggestion": "Trương Viễn Sơn chẳng hề phô trương, dốc toàn lực thi triển, trường kiếm vung ra một vòng bán nguyệt, dẫn dắt mấy lưỡi trường đao lệch ra ngoài vòng chiến, rồi trường kiếm đâm tới, phân hoa phất liễu, ba tên hắc y nhân trong khoảnh khắc đã ngã gục xuống đất."
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Cấu trúc câu 'bị một lưỡi trường kiếm thò ra từ khe đá đâm trúng' bị ngược và lủng củng, thuần vị ngữ Hán.",
+      "suggestion": "Bỗng nhiên, một tiếng thét thảm vang lên, Mạnh Kỳ vô thức quay đầu, vừa kịp nhìn thấy Ngôn Vô Cương nhát gan như chuột bị một lưỡi trường kiếm từ khe đá đâm thấu hậu tâm, máu tươi trào ra xối xả, rõ ràng là không thể sống nổi."
+    }
+  }
+}

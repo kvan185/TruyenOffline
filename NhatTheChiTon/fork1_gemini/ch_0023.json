@@ -1,0 +1,85 @@
+{
+  "id": 23,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 6,
+  "flagged_count": 19,
+  "flagged": {
+    "0": {
+      "issue": "Tên chương 'Tâm Thiện' chưa sát nghĩa với Hán văn 'Thiện tâm' (lòng nhân từ/thiện lương), đảo vị trí làm lệch sắc thái.",
+      "suggestion": "Chương 23: “Thiện Tâm”"
+    },
+    "2": {
+      "issue": "Dịch '陷' thành 'nuốt' là quá phóng đại và sai nghĩa gốc (hãm/lún sâu vào).",
+      "suggestion": "dường như bị cơ thịt da dẻ của hắn “hãm” sâu vào"
+    },
+    "8": {
+      "issue": "Lỗi gõ pháo/chính tả chữ 'trở' bị bỏ dấu nặng thành 'strờ/sử dụng ký tự sai'.",
+      "suggestion": "vẫn gắng gượng đứng dậy"
+    },
+    "10": {
+      "issue": "Thiếu từ 'tay' trong cụm 'đôi tay vung vẩy'.",
+      "suggestion": "Còn đôi tay vung vẩy của Chân Quan đấm lên người Mạnh Kỳ"
+    },
+    "21": {
+      "issue": "Dịch thừa 'tại hạ' không phù hợp với văn cảnh tu hành trong Thiếu Lâm tự.",
+      "suggestion": "Hắn muốn giết ta!"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lỗi lộn xộn trật tự từ tiếng Việt và chữ Trung trong cụm từ 'giường大通' (giường lớn / đại thông phô).",
+      "suggestion": "trên đại thông phô, sắc mặt Chân Ứng càng thêm u ám."
+    },
+    "27": {
+      "issue": "Nhầm đại từ xưng hô, Huyền Tâm là sư thúc của Mạnh Kỳ, không thể gọi Mạnh Kỳ là 'sư đệ'.",
+      "suggestion": "Sư điệt Chân Định à, chuyện này, ngươi thấy nên xử lý thế nào?"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lỗi lộn xộn trật tự từ 'giường大通'.",
+      "suggestion": "nhảy xuống đại thông phô, lạch bạch chạy đến bên cửa"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch cứng cấu trúc từ tiếng Trung '笑容满面' thành 'cười滿面'.",
+      "suggestion": "Huyền Tâm cười tươi roi rói nói."
+    },
+    "33": {
+      "issue": "Dùng từ 'phật trùy' không chính xác cho '佛珠' (tràng hạt / chuỗi hạt Phật).",
+      "suggestion": "tay phải hắn đeo một chuỗi phật châu màu nâu đỏ."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'mang几分' lọt chữ Hán.",
+      "suggestion": "mang theo vài phần sắc thái âm hiểm"
+    },
+    "35": {
+      "issue": "Câu trả lời của Huyền Tâm bị cứng và chưa chuẩn ngữ pháp tiếng Việt khi dịch '我这不是不想...吗'.",
+      "suggestion": "Đệ không phải là không muốn gây phiền toái cho Huyền Không sư huynh sao?"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'thêm几分' lọt chữ Hán.",
+      "suggestion": "nụ cười thêm vài phần ấm áp"
+    },
+    "40": {
+      "issue": "Dịch nhầm 'hoành luyện' thành tên kỹ năng hoặc giữ nguyên cấu trúc Hán Việt gượng gạo.",
+      "suggestion": "Vị sư đệ này, ngoại công thâm hậu thật đấy."
+    },
+    "46": {
+      "issue": "Cụm từ 'đau đầu nhức óc' không sát nghĩa với '痛心疾首' (đau đớn xót xa / căm phẫn tột độ), và 'đám khỉ con' chưa chuẩn bằng 'đám cháu con/đám rùa con' (龟孙子).",
+      "suggestion": "Đồ khốn, đám cháu chắt nhà rùa ở Giới Luật Viện này ghét nhất là thấy kẻ khác cứng cỏi trước mặt chúng! ... Huyền Tâm đau xót mắng chửi..."
+    },
+    "50": {
+      "issue": "Lỗi lọt từ 'sớm nở tối tàn' (chỉ hoa hoặc sự nghiệp ngắn ngủi, không dùng cho người 'sớm hiểu chuyện').",
+      "suggestion": "Chân Định rất hiểu chuyện, lời ăn tiếng nói chẳng giống trẻ con chút nào..."
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán 'thương贾' và '满腔', đồng thời nhầm giới tính 'tiểu thư' (真观 là nam, gọi là thiếu gia).",
+      "suggestion": "...xuất thân gia đình thương nhân, ăn mặc đủ đầy, nào ngờ người nhà trong lúc hành thương trên đường, gặp phải bảy mươi hai tên cướp Hách Liên Sơn tàn ác, không một ai sống sót. Từ đó, cậu ta từ thiếu gia biến thành cô nhi. Sau này, vì báo thù, cậu ta quy y Thiếu Lâm, nhưng đầy rẫy hận ý làm sao giấu được Huyền Khổ, bèn bị đưa đến Tạp Dịch Viện của chúng ta."
+    },
+    "55": {
+      "issue": "Từ '啧啧有声' dịch thành 'hít hít mũi' là chưa chính xác (tặc lưỡi tán thán/tắc lưỡi kêu lên).",
+      "suggestion": "Huyền Tâm tặc lưỡi: “Cái này cũng phải hắn đánh lại được đã.”"
+    },
+    "71": {
+      "issue": "Dùng từ 'diễn thị' là từ Hán Việt cứng nhắc, không thuần Việt.",
+      "suggestion": "Thay 'diễn thị' thành 'thị phạm'."
+    }
+  }
+}

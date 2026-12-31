@@ -1,0 +1,29 @@
+{
+  "id": 627,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ xưng hô chưa đồng nhất (ngài - phu nhân / ngài)",
+      "suggestion": "Thưa phu nhân... tôi nghe nói cô vừa ra tay giúp đỡ..."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tên nhân vật: Sara May ở câu [6] nhưng câu [10] và [15] lại dịch thành Sara Meyer.",
+      "suggestion": "Sara May"
+    },
+    "15": {
+      "issue": "Lỗi chính tả tên nhân vật (Sara Meyer) và lỗi hiển thị (**) ở đầu câu.",
+      "suggestion": "Khuôn mặt Sara May giật giật"
+    },
+    "16": {
+      "issue": "Lỗi chính tả tên nhân vật: Lucrecia ở các câu trước nhưng đoạn này lại viết thành Lucresia.",
+      "suggestion": "Lucrecia"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '坦然' trong câu VI",
+      "suggestion": "“Để yên tâm,” Valentine đáp một cách điềm nhiên,"
+    }
+  }
+}

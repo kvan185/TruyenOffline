@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { fetchCurrentUser, getCachedUser } from '@/lib/userSession';
+import { loadReaderSettings } from '@/lib/readingProgress';
 import { runWhenIdle } from '@/lib/idle';
 
 const SESSION_SEEN_KEY = 'to_vip_popup_dismissed_v2';
@@ -12,7 +13,8 @@ export default function VipPromoModal() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  const isSuppressedRoute = pathname === '/ung-ho' || pathname === '/admin';
+  const isSuppressedRoute =
+    pathname === '/ung-ho' || pathname === '/admin' || pathname === '/offline';
 
   const dismiss = useCallback(() => {
     setOpen(false);
@@ -37,6 +39,7 @@ export default function VipPromoModal() {
     }
 
     if (getCachedUser()?.isVip) return;
+    if (loadReaderSettings().offlineOnly || !navigator.onLine) return;
 
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | null = null;

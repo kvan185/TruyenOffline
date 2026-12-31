@@ -1,0 +1,33 @@
+{
+  "id": 267,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "12": {
+      "issue": "Dùng từ 'môi giới' (nghĩa là người trung gian) không phù hợp với ngữ cảnh '介质' (môi trường truyền dẫn / chất trung gian trong vật lý).",
+      "suggestion": "chất trung gian"
+    },
+    "14": {
+      "issue": "Dùng từ 'môi giới' không chính xác.",
+      "suggestion": "chất trung gian"
+    },
+    "15": {
+      "issue": "Bản dịch thêm thắt cụm 'khiến thân thể và tinh thần chao đảo dữ dội' không có trong bản gốc.",
+      "suggestion": "một cảm giác như đang rơi tự do rồi bỗng bị sợi dây thừng giật ngược lên giữa chừng, anh mất gần nửa phút mới bình tĩnh lại..."
+    },
+    "19": {
+      "issue": "Dịch '底座下面的半空' thành 'khoảng không phía dưới đế tròn này' chưa mượt và lặp từ đế.",
+      "suggestion": "khoảng không bên dưới phần đế."
+    },
+    "43": {
+      "issue": "Từ \"Phương tiện\" chưa sát nghĩa với \"介质\" (môi trường / chất trung gian) trong ngữ cảnh vật lý/huyền bí này.",
+      "suggestion": "Đổi \"Phương tiện vô hình\" thành \"Môi trường vô hình\""
+    },
+    "66": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

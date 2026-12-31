@@ -1,0 +1,89 @@
+{
+  "id": 74,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 3,
+  "flagged_count": 20,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi chính tả '尤不得'",
+      "suggestion": "Sửa thành '尤不得' thành 'dung不得' hoặc 'cưỡng không được', gốc Hán là 尤不得 nhưng nghĩa đúng ở đây là 'không thể không'."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '扫地' trong câu dịch.",
+      "suggestion": "mà danh tiếng quét sạch đối với hắn chẳng mảy may ảnh hưởng."
+    },
+    "40": {
+      "issue": "Tên riêng bị dịch sai so với quy định: 尤同光 phải là Du Đồng Quang, không phải Ngưu Đồng Quang.",
+      "suggestion": "“Nếu Hồng Bạo có mệnh hệ gì, lão phu dù có tán gia bại sản cũng sẽ băm vằm các ngươi thành vạn mảnh.” Du Đồng Quang nghiến răng ken két, rồi ném bản đồ kho báu cho Mạnh Kỳ."
+    },
+    "42": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "“Đúng vậy, đây là bản sao mà lão phu giữ lại.” Du Đồng Quang không hề giấu giếm."
+    },
+    "43": {
+      "issue": "Cách xưng hô 'ông lão Ngưu' chưa chuẩn, và 'trốn không nổi rằm tháng' thừa chữ tháng.",
+      "suggestion": "“Ta tạm thời tin Du lão tiên sinh một lần, nếu bản đồ kho báu là giả, chúng ta không làm gì được ngươi, nhưng còn gia quyến của ngươi thì sao? Trừ phi ngươi có thể khiến họ không bao giờ bước ra khỏi cửa, bằng không trốn được mùng một, trốn không nổi rằm.” Mạnh Kỳ thản nhiên buông lời như một tên phản diện."
+    },
+    "44": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "Du Đồng Quang hừ lạnh một tiếng: “Ta sẽ không mạo hiểm tính mạng con trai mình, vậy thì có thể nói cho ta biết địa điểm rồi chứ?”"
+    },
+    "46": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "“Không phải đã hẹn chỉ cần bản đồ kho báu sao?” Du Đồng Quang vô cùng phẫn nộ."
+    },
+    "48": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "Du Đồng Quang nắm chặt hai nắm đấm, gân xanh nổi cuồn cuộn, phải mất một lúc lâu mới bình tĩnh lại: “Ngươi hỏi đi.”"
+    },
+    "50": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "Du Đồng Quang lùi lại một bước, dùng ánh mắt kinh hãi nhìn Mạnh Kỳ: “Ngươi, ngươi nghe tin đồn từ đâu?”"
+    },
+    "52": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "“Vô lý, sao có thể được!” Du Đồng Quang cười lạnh."
+    },
+    "53": {
+      "issue": "'Ông lão Ngưu' chưa chuẩn xác với xưng hô văn học.",
+      "suggestion": "Mạnh Kỳ cười khàn khàn hai tiếng: “Du lão tiên sinh, ngươi có biết tại sao ta khẳng định ngươi là hậu duệ của Hộ pháp Tuyết Thần Cung, có truyền thừa bản đồ kho báu không?”"
+    },
+    "54": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "“Không phải là tin tức lấy được từ dư nghiệt của Tuyết Thần Cung sao?” Du Đồng Quang gọi thẳng người của Tuyết Thần Cung là “dư nghiệt” mà không chút khách khí."
+    },
+    "55": {
+      "issue": "'ông lão Ngưu' không khớp với họ Du.",
+      "suggestion": "Mạnh Kỳ cười nói: “Không phải, là Phí Chính Thanh nói cho ta biết. Ta vốn định điều tra tung tích của Đoạn Minh Thành, nhưng hắn cố tình dẫn dắt sự chú ý của ta về phía Tuyết Thần Cung, đặc biệt chỉ đích danh Du lão tiên sinh có thể là dư nghiệt của Tuyết Thần Cung, có thư từ qua lại với người của Tuyết Thần Cung.”"
+    },
+    "56": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang. Cụm 'Phí Chính Thanh ngươi thật lợi hại' dịch từ '好你个费正青' chưa mượt (nên là 'Khá lắm Phí Chính Thanh').",
+      "suggestion": "“Thư từ qua lại? Khá lắm Phí Chính Thanh!” Nghe đến thư từ qua lại, Du Đồng Quang lập tức tin lời Mạnh Kỳ, bởi vì người của Tuyết Thần Cung có thư từ qua lại với hắn đã sớm bị hắn giết để bịt miệng vào đêm đó, chỉ là không biết thư từ có bị hủy hay không, có bị Phí Chính Thanh lấy được hay không."
+    },
+    "57": {
+      "issue": "'Chủ thành Thôi' lậm cấu trúc Hán (崔城主), nên dịch là Thôi thành chủ.",
+      "suggestion": "Mạnh Kỳ nhạt giọng nói: “Trăm điều không nên, vạn điều không nên, Thôi thành chủ đêm đó đã ra tay với ta, khiến ta biết được tung tích thực sự của Đoạn Minh Thành, vì vậy mới hỏi ngươi hắn bị giam ở đâu.”"
+    },
+    "58": {
+      "issue": "Tên riêng 尤同光 bị dịch thành Ngưu Đồng Quang.",
+      "suggestion": "“Ngũ đệ đã ra tay với ngươi?” Ánh mắt của Du Đồng Quang nhìn Mạnh Kỳ như nhìn một con quái vật, không tin rằng sau khi Thôi Hủ ra tay, hắn vẫn có thể sống sót."
+    },
+    "59": {
+      "issue": "'Chủ thành Thôi' thành Thôi thành chủ, 'ông lão Ngưu' thành Du lão tiên sinh.",
+      "suggestion": "Mạnh Kỳ cười hề hề: “Ta có bảo mệnh chi vật, Thôi thành chủ thấy khó mà lui, Du lão tiên sinh, ngươi có thể trả lời ta rồi chứ?”"
+    },
+    "72": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "84": {
+      "issue": "Dùng từ 'ông' cho Mạnh Kỳ là sai đại từ nhân xưng vì nhân vật này là một tiểu hòa thượng trẻ tuổi, dùng 'hắn' hoặc 'cậu ấy' phù hợp hơn.",
+      "suggestion": "Vài ngày trước, Chân Định Pháp Sư chỉ là một tiểu tăng võ công cao cường, nhưng hôm nay, hắn thực sự đã mang chút khí chất của một vị cao tăng."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 833,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Câu dịch 'nhưng điều đó không nên khó' hơi cứng và lậm cấu trúc Hán (应该不难).",
+      "suggestion": "nhưng chắc là không khó đâu."
+    },
+    "31": {
+      "issue": "Dịch chưa chuẩn sát cụm từ '领航员版爱丽丝公馆' (Bản hoa viên/công quán Alice phiên bản Thuyền trưởng / Hoa viên Alice bản Lĩnh Hàng Viên). Từ '领航员' ở đây là danh xưng/chức nghiệp của Alice (Navigator/Lĩnh Hàng Viên) chứ không phải 'Thuyền trưởng'.",
+      "suggestion": "lấy ra chiếc chìa khóa có dây cót dùng để kích hoạt “Công Quán Alice phiên bản Lĩnh Hàng Viên”"
+    },
+    "44": {
+      "issue": "Từ 'tốt' trong 'Ồ, tốt!' chưa tự nhiên khi đáp lời và dịch từ 好",
+      "suggestion": "Ồ, được!"
+    },
+    "48": {
+      "issue": "Cụm 'Chìa khóa đồng hồ' (发条钥匙) dịch chưa chuẩn, 發條 ở đây là dây cót, lò xo dây cót",
+      "suggestion": "Chìa khóa dây cót"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

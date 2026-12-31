@@ -1,0 +1,37 @@
+{
+  "id": 474,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 3,
+  "flagged_count": 7,
+  "flagged": {
+    "8": {
+      "issue": "Còn sót chữ Hán; Sót từ tiếng Trung '博学' bị lọt vào bản dịch Việt ngữ",
+      "suggestion": "Đổi 'một người博学 như ngài' thành 'một người uyên bác như ngài'"
+    },
+    "43": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('ngươi' và 'anh trai')",
+      "suggestion": "“Ta cố ý mang thứ này từ trên tàu xuống, không phải để nghe muội trêu chọc huynh trưởng của mình ở đây đâu.”"
+    },
+    "44": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('ngươi' - 'anh trai')",
+      "suggestion": "“Thả lỏng đi, huynh trưởng, từ nay huynh không còn là hải tặc nữa, Chấp Chính Quan là một vị trí đòi hỏi cả uy nghiêm lẫn sự gần gũi,” Lucrèce mỉm cười, dường như hoàn toàn không để ý đến sự bất mãn trong giọng nói của Tirian, ngay sau đó cô lại chuyển giọng, tò mò hỏi: “Nhưng muội thực sự rất muốn biết, chuyện này… thực sự là sắp đặt của cha sao?”"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lỗi nhảy ngôi đại từ (cha con -> cha chúng ta / cha)",
+      "suggestion": "“Cha… giờ vẫn ổn chứ?”"
+    },
+    "48": {
+      "issue": "Lỗi nhảy ngôi đại từ (Con... con -> Ta... ta)",
+      "suggestion": "“À, thôi thì khỏi cần!” Lucrèce gần như phản xạ nâng cao giọng, rồi vội vàng lấy lại tư thế thục nữ, “Ta… ta vẫn cần chuẩn bị một chút, thôi không nói chuyện này nữa, ta ở bên này còn rất nhiều việc…”"
+    },
+    "49": {
+      "issue": "Đại từ xưng hô chưa đồng bộ",
+      "suggestion": "“Việc ở bên đó của muội ư?” Tirian nghe vậy, bất giác nhướng mày, “Nhân tiện, nghiên cứu bên đó của muội rốt cuộc thế nào rồi? Mảnh vỡ ‘rơi từ trên trời xuống’ kia, hiện giờ ra sao rồi?”"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung/Việt chưa dịch tên (塔兰·艾尔 -> Talan El hoặc Talan·El)",
+      "suggestion": "“Không có tiến triển gì, ngay cả Talan El ở Cảng Gió Nhẹ cũng bó tay.”"
+    }
+  }
+}

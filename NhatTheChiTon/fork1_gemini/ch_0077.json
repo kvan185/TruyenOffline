@@ -1,0 +1,69 @@
+{
+  "id": 77,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 8,
+  "flagged_count": 15,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Tên riêng '崔锦绣' bị dịch sai thành Thôi Thâm Tú.",
+      "suggestion": "Thôi Cẩm Tú"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '掌门' vào bản dịch.",
+      "suggestion": "Chưởng môn Long Du Tông"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '掌门' vào bản dịch.",
+      "suggestion": "Chưởng môn Long Du Tông"
+    },
+    "29": {
+      "issue": "Tên riêng '崔锦绣' bị dịch sai thành Thôi Thâm Tú.",
+      "suggestion": "Thôi Cẩm Tú"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Dịch sai từ '甬道' (thường là đường hầm/甬道 trong kiến trúc) thành 'huyệt đạo'.",
+      "suggestion": "đường hầm"
+    },
+    "37": {
+      "issue": "Dịch sai '甬道' thành 'huyệt đạo'.",
+      "suggestion": "trong đường hầm"
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '戒 đao'.",
+      "suggestion": "giới đao"
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '戒 đao'.",
+      "suggestion": "giới đao"
+    },
+    "66": {
+      "issue": "Dịch cụm '任人宰割' thành 'bị người ta xé xác' là chưa sát nghĩa và không hợp văn phong kiếm hiệp (nghĩa gốc là mặc người xâu xé, mặc người chém giết/mặc người đà xẻo).",
+      "suggestion": "thì sẽ thành cá trên thớt mặc người chém giết"
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '干脆' và '忽前忽后忽左忽右', cụm 'mấy đại huyệt đạo' dịch sai từ '罩门' (tráo môn/tử huyệt của công pháp).",
+      "suggestion": "dứt khoát nhắm mắt lại, nín thở, thu lại thính lực, chỉ dựa vào Thần Hành Bách Biến lúc trước lúc sau lúc trái lúc phải không theo quy luật mà lộn xộn né tránh, đồng thời dùng giới đao chết giữ lấy mấy đại tráo môn"
+    },
+    "80": {
+      "issue": "Câu dịch 'khiến vạn vật tan tành' chưa phản ánh chính xác chữ '一切' (tất cả mọi thứ/mọi thứ nói chung trong tâm cảnh).",
+      "suggestion": "khiến tất cả vỡ vụn."
+    },
+    "82": {
+      "issue": "Dùng 'thần vị' cho chữ '韵味' là sai nghĩa (韵味 là vần vị, dư vận, ý vị).",
+      "suggestion": "Thuận theo ý vị ấy, thuận theo thanh âm ấy, Mạnh Kỳ xuất đao."
+    }
+  }
+}

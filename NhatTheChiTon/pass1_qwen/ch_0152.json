@@ -1,0 +1,428 @@
+{
+  "id": 152,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 7,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 10,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 15,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 29,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 35,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 42,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第三章 “切磋”",
+      "vi": "Chương 3: “Thảo luận”"
+    },
+    {
+      "id": 1,
+      "cn": "孟奇啃著鸡腿，觉得华天歌的愁容实在太过明显，作为一派掌门，江湖经验丰富的好手，在自身五十大寿之上，在三山四水大部分好汉面前，居然表现得如此愁眉苦脸，城府涵养哪里去了？",
+      "vi": "Mạnh Kỳ gặm đùi gà, thấy vẻ ưu tư trên mặt Hoa Thiên Ca quá đỗi rõ ràng. Là một vị chưởng môn phái, lại là cao thủ dày dạn kinh nghiệm giang hồ, trong ngày đại thọ ngũ tuần của mình, trước mặt đa số hảo hán Tam Sơn Tứ Thủy, sao lại biểu hiện ra vẻ cau mày khổ sở như vậy? Thành phủ và tu dưỡng đâu rồi?"
+    },
+    {
+      "id": 2,
+      "cn": "若说毫无心理准备时，遇到惊愕或难以置信的事情，控制不住脸色是人之常情，可秦山剑派要来挑战之事乃三年之前就订下的约定，华天歌要发愁早就该发愁了，何至于还像愣头青或江湖新人一样表现出来？这样的做派哪像老江湖？",
+      "vi": "Nếu nói khi không có chuẩn bị tinh thần, gặp chuyện kinh ngạc hoặc khó tin, không kiểm soát được sắc mặt là chuyện thường tình của con người. Nhưng việc Tần Sơn Kiếm Phái đến thách thức là hẹn ước đã định từ ba năm trước. Hoa Thiên Ca nếu lo lắng thì đã phải lo từ lâu rồi, sao lại còn biểu hiện ra như kẻ ngốc nghếch hay tân thủ giang hồ? Cách làm đó nào giống lão giang hồ?"
+    },
+    {
+      "id": 3,
+      "cn": "而且只是争夺天外奇石的暂管之权，又非彻底失去，三年后还有机会拿回来嘛，何至于像死了亲人。",
+      "vi": "Hơn nữa, chỉ là tranh giành quyền tạm quản Ngoại Thiên Kỳ Thạch, chứ không phải mất hẳn. Ba năm sau vẫn còn cơ hội lấy lại, sao lại giống như mất người thân vậy?"
+    },
+    {
+      "id": 4,
+      "cn": "“这次增贤门和上次秦山剑派一样，都是从天外奇石里收获不小，新创了好几套武功，可刀法、剑法等还未来得及完善，弟子们也没有时间掌握，胜算渺茫，难怪华门主会如此发愁，连头发都白了不少。”乌琴心叹了口气道，对天外奇石，“三山四水”的各个门派和江湖好汉谁不向往，可增贤门和秦山剑派背后都有大派和世家，又占了道理，他们也只能凑凑热闹，不会当面抢夺。",
+      "vi": "“Lần này Tăng Hiền Môn giống như Tần Sơn Kiếm Phái lần trước, đều thu hoạch không nhỏ từ Ngoại Thiên Kỳ Thạch, mới sáng tạo được mấy bộ võ công. Nhưng đao pháp, kiếm pháp v.v. vẫn chưa kịp hoàn thiện, đệ tử cũng không có thời gian nắm vững, thắng lợi mờ mịt. Không trách Hoa môn chủ lại lo lắng đến vậy, tóc bạc cũng thêm không ít.” Ô Tầm Tâm thở dài nói. Đối với Ngoại Thiên Kỳ Thạch, các phái và hảo hán giang hồ Tam Sơn Tứ Thủy ai mà không ngưỡng mộ? Nhưng Tăng Hiền Môn và Tần Sơn Kiếm Phái phía sau đều có đại phái và thế gia, lại chiếm lý, bọn họ cũng chỉ có thể đến xem cho vui, không thể đoạt trước mặt."
+    },
+    {
+      "id": 5,
+      "cn": "酒席上一位矮个子老头嘿嘿笑道：“从拿到天外奇石后，华门主的白发是一天多过一天，真是让人羡慕啊。”",
+      "vi": "Một lão đầu lùn trên bàn tiệc cười hề hề: “Từ khi có được Ngoại Thiên Kỳ Thạch, tóc bạc của Hoa môn chủ ngày một nhiều, thật đáng ghen tị.”"
+    },
+    {
+      "id": 6,
+      "cn": "当然要羡慕，弹精竭智从天外奇石里领悟武功，感受上古神灵气息，哪会不消耗精力，早生华发的？",
+      "vi": "Tất nhiên phải ghen tị rồi. Dùng hết tinh lực để lĩnh ngộ võ công từ Ngoại Thiên Kỳ Thạch, cảm nhận khí tức thần linh thượng cổ, sao lại không tiêu hao tinh lực, sớm sinh hoa phát?"
+    },
+    {
+      "id": 7,
+      "cn": "上官寒轻轻咦了一声：“华纶不在？”",
+      "vi": "Thượng Quan Hàn khẽ kêu một tiếng “咦”: “Hoa Luân không ở đây?”"
+    },
+    {
+      "id": 8,
+      "cn": "陪伴于华天歌周围的弟子，他有小半不识，可不妨碍他发现华纶未在，毕竟在三山四水，华纶也是知名高手了。",
+      "vi": "Trong số đệ tử vây quanh Hoa Thiên Ca, hắn có hơn nửa không nhận ra, nhưng không ngăn cản việc phát hiện Hoa Luân vắng mặt. Dù sao ở Tam Sơn Tứ Thủy, Hoa Luân cũng là cao thủ nổi danh."
+    },
+    {
+      "id": 9,
+      "cn": "“华纶不在……”孟奇微皱眉头，事情有点不对，也许华天歌的愁容是因为别的事情。",
+      "vi": "“Hoa Luân không ở đây…” Mạnh Kỳ khẽ nhíu mày. Chuyện có chút không ổn, có lẽ vẻ ưu tư của Hoa Thiên Ca là vì chuyện khác."
+    },
+    {
+      "id": 10,
+      "cn": "作为真武派附属真一门的附庸，孟奇对增贤门自然比对秦山剑派有好感，下意识就站在了他们的立场。",
+      "vi": "Là phụ庸 của Chân Nhất Môn, mà Chân Nhất Môn lại là phụ thuộc của Chân Võ Phái, Mạnh Kỳ tự nhiên có cảm tình với Tăng Hiền Môn hơn so với Tần Sơn Kiếm Phái, vô thức đã đứng về phía họ."
+    },
+    {
+      "id": 11,
+      "cn": "不过输也只是输三年暂管之权，孟奇并没有相助动手的打算，再说也师出无名。",
+      "vi": "Nhưng thua cũng chỉ là thua quyền tạm quản ba năm, Mạnh Kỳ không có ý định ra tay giúp đỡ, hơn nữa cũng không có danh nghĩa."
+    },
+    {
+      "id": 12,
+      "cn": "“莫非华纶怕了？”酒席上，一位背着双锏的男子幸灾乐祸地说道。",
+      "vi": "“Chẳng lẽ Hoa Luân sợ rồi?” Trên bàn tiệc, một nam tử mang song côn trên lưng nói với vẻ hả hê."
+    },
+    {
+      "id": 13,
+      "cn": "因为是开流水席，华天歌没有阻止与自家门派关系不睦的武林人士来参加，而且他们也不是来吃酒席的，纯粹是听闻增贤门输得可能极高，这才过来凑个热闹，高兴一番。",
+      "vi": "Vì là tiệc lưu thủy, Hoa Thiên Ca không ngăn cản những võ lâm nhân sĩ có quan hệ không hòa hợp với phái mình tham gia. Hơn nữa, họ cũng không phải đến ăn tiệc, mà thuần túy là nghe tin Tăng Hiền Môn khả năng thua rất cao, nên đến xem cho vui, mừng rỡ một phen."
+    },
+    {
+      "id": 14,
+      "cn": "“华纶乃真一门嫡传，输人不输阵，哪怕觉得胜算渺茫，也不会临阵退缩的，再说，输给黄允黄少侠，谁能嘲笑他不成？”乌琴心觉得华纶不太可能不会出战，三山四水，除了几位掌门家主，谁敢说一定能赢黄允，输给他多正常啊。",
+      "vi": "“Hoa Luân là đích truyền của Chân Nhất Môn, thua người không thua trận. Dù cảm thấy thắng lợi mờ mịt, cũng sẽ không rút lui trước trận. Hơn nữa, thua Hoàng Dận Hoàng thiếu hiệp, ai dám cười nhạo hắn?” Ô Tầm Tâm cảm thấy Hoa Luân rất khó không xuất trận. Ở Tam Sơn Tứ Thủy, ngoài mấy vị chưởng môn và gia chủ, ai dám nói chắc chắn thắng Hoàng Dận? Thua cho hắn có gì là lạ."
+    },
+    {
+      "id": 15,
+      "cn": "孟奇很有八扑精神地听着他们议论此事，同时没有放松享受美食的进度，增贤门占据附近田地，又在深山有矿有药田，出手大方，请的厨子很是不错，盐焗的肥鸡完全散发出鸡肉的鲜香，又嫩又滑，胜过各种调味，简直停不了嘴。",
+      "vi": "Mạnh Kỳ rất có tinh thần “bát phách” (không sợ chết) mà nghe họ bàn luận, đồng thời không buông lỏng tiến độ thưởng thức mỹ thực. Tăng Hiền Môn chiếm đất đai gần đó, lại có mỏ và dược điền trong thâm sơn,出手 hào phóng, đầu bếp mời rất giỏi. Con gà béo ướp muối hoàn toàn tỏa ra hương tươi của thịt gà, vừa non vừa trơn, vượt qua mọi loại gia vị, thật sự không thể dừng miệng."
+    },
+    {
+      "id": 16,
+      "cn": "“孟小哥，等等就能看到天外奇石了。”乌琴心没有忽略自己的“同伴”。",
+      "vi": "“Mạnh ca ca, lát nữa sẽ thấy Ngoại Thiên Kỳ Thạch rồi.” Ô Tầm Tâm không bỏ qua “đồng bạn” của mình."
+    },
+    {
+      "id": 17,
+      "cn": "孟奇含着鸡内，满嘴油光，说不出话来，只能轻轻点头。",
+      "vi": "Mạnh Kỳ ngậm thịt gà trong miệng, miệng đầy dầu mỡ, không nói được, chỉ có thể khẽ gật đầu."
+    },
+    {
+      "id": 18,
+      "cn": "席上其他人哑然失笑，摇了摇头，将孟奇当做跟着乌琴心过来蹭吃蹭喝的江湖闲汉。",
+      "vi": "Những người khác trên bàn tiệc cười thầm, lắc đầu, coi Mạnh Kỳ là giang hồ nhàn rỗi đi theo Ô Tầm Tâm để ăn ké uống ké."
+    },
+    {
+      "id": 19,
+      "cn": "乌琴心皱了皱眉，孟小哥未免吃得太投入了吧，大家过来主要是观战凑热闹，而不是吃酒席啊……上官寒嘴角带笑，自己的判断果然没错。",
+      "vi": "Ô Tầm Tâm nhíu mày. Mạnh ca gia ăn quá nhập tâm rồi, mọi người đến chủ yếu là xem trận đấu cho vui, chứ không phải ăn tiệc mà… Thượng Quan Hàn khóe miệng mang cười, phán đoán của mình quả nhiên không sai."
+    },
+    {
+      "id": 20,
+      "cn": "华天歌带着几位长老、弟子走到上首，轻咳一声：“各位好汉来为老夫贺寿，老夫不胜感枚……”",
+      "vi": "Hoa Thiên Ca dẫn theo vài vị trưởng lão cùng đệ tử bước lên trên đầu, khẽ ho một tiếng: “Các vị hảo hán đến chúc thọ lão phu, lão phu cảm kích vô cùng…”"
+    },
+    {
+      "id": 21,
+      "cn": "一堆客套话之后，他叹了口气：“各位也知道，秦山剑派定于今日前来履行三年之约，有所打扰之处，还请诸位莫要见怪。”",
+      "vi": "Sau một hồi khách sáo, ông thở dài: “Các vị cũng biết, Tần Sơn Kiếm Phái hẹn ngày hôm nay đến thực hiện lời ước ba năm, có chỗ phiền toái, xin các vị chớ trách cứ.”"
+    },
+    {
+      "id": 22,
+      "cn": "众人立刻表示不介意，除了亲近增贤门的那些人外，谁不是过来看比试的？",
+      "vi": "Mọi người lập tức tỏ ra không để ý, ngoài những kẻ thân cận Tăng Hiền Môn ra, ai chẳng đến để xem trận so tài?"
+    },
+    {
+      "id": 23,
+      "cn": "华天歌从袖子里掏出一个包裹，摆在上首空着的一桌酒席之上：“此乃天外奇石，还请诸位共证。”",
+      "vi": "Hoa Thiên Ca rút từ trong tay áo ra một gói đồ, đặt lên bàn tiệc trống ở trên đầu: “Đây là kỳ thạch ngoài trời, xin các vị cùng chứng kiến.”"
+    },
+    {
+      "id": 24,
+      "cn": "江湖好汉们的呼吸都屏住了，目不转睛地盯着华天歌解开包裹，希翼著远远一瞧便能从中领悟绝世武功。",
+      "vi": "Hơi thở của các vị giang hồ hảo hán đều nín bặt, mắt không rời khỏi Hoa Thiên Ca khi ông mở gói, hy vọng chỉ cần liếc qua là có thể lĩnh ngộ tuyệt thế võ công."
+    },
+    {
+      "id": 25,
+      "cn": "孟奇夹了一筷子齐水鱼，鲜咸之味充盈口腔，目光也投射了过去。",
+      "vi": "Mạnh Kỳ gắp một miếng cá thủy, vị tươi mặn tràn ngập khoang miệng, ánh mắt cũng hướng sang phía đó."
+    },
+    {
+      "id": 26,
+      "cn": "包裹缓缓解开，露出了里面一块拳头大小的黑色石头，它看似普通，可若凝神望去，会产生一种里面封禁了恐怖凶兽的感觉，让人心神摇动。",
+      "vi": "Gói đồ từ từ được mở ra, lộ ra bên trong một tảng đá đen bằng nắm tay, trông tưởng chừng bình thường, nhưng nếu tập trung nhìn kỹ, sẽ cảm thấy bên trong phong ấn một con hung thú kinh khủng, khiến tâm thần dao động."
+    },
+    {
+      "id": 27,
+      "cn": "“神灵威压……”孟奇对此并不陌生，他自己就能模拟，而且有黑色石头封隔，这种威压若有若无，难以具体感受。",
+      "vi": "“Áp lực thần linh…” Mạnh Kỳ không xa lạ gì với cảm giác này, bản thân hắn cũng có thể mô phỏng, lại có tảng đá đen ngăn cách, nên áp lực ấy có lúc có lúc không, khó mà cảm nhận cụ thể."
+    },
+    {
+      "id": 28,
+      "cn": "“不愧是天外奇石……”乌琴心宛如失神般呢喃。",
+      "vi": "“Đáng gọi là kỳ thạch ngoài trời…” Ô Tầm Tâm thì thầm như mất hồn."
+    },
+    {
+      "id": 29,
+      "cn": "上官寒握著竹筷的手青筋毕露，眼睛完全被天外奇石吸引，恨不得将它抢过来仔细参悟。",
+      "vi": "Thượng Quan Hàn nắm chặt đôi đũa tre, gân xanh nổi lên, ánh mắt hoàn toàn bị kỳ thạch ngoài trời cuốn hút,恨不得 cướp lấy để nghiên cứu kỹ lưỡng."
+    },
+    {
+      "id": 30,
+      "cn": "“啧，除去神灵之血，天外奇石本身也是不凡啊，能隔绝大部分神灵威压，是炼器的好材料。”孟奇暗自感慨道，他用脚趾头都能想到，添加了这块天外奇石的器物应该能防护元神刺激，削弱精神攻击。",
+      "vi": "“Chậc, ngoài huyết thần linh, bản thân kỳ thạch ngoài trời cũng phi phàm, có thể ngăn cách phần lớn áp lực thần linh, là vật liệu tốt để luyện khí.” Mạnh Kỳ thầm cảm khái, hắn chỉ cần dùng ngón chân cũng nghĩ ra, khí cụ có thêm tảng đá kỳ thạch này chắc chắn có thể phòng hộ nguyên thần, suy yếu công kích tinh thần."
+    },
+    {
+      "id": 31,
+      "cn": "华天翼将天外奇石向众人展示了一番，以示自己没有私藏，这让大厅一片安静，所有人都屏气凝神地看着。",
+      "vi": "Hoa Thiên Dực đưa kỳ thạch ngoài trời ra cho mọi người xem, để chứng minh mình không tư giấu, khiến đại sảnh im lặng, tất cả đều nín thở tập trung nhìn."
+    },
+    {
+      "id": 32,
+      "cn": "他还未放下石头，大门处就响起爽朗的笑声：“华门主果然是信人，早早便将奇石拿出，老夫佩服佩服。”",
+      "vi": "Ông chưa kịp đặt đá xuống, nơi cửa lớn đã vang lên tiếng cười sảng khoái: “Hoa môn chủ quả là người đáng tin, sớm đã lấy kỳ thạch ra, lão phu bội phục bội phục.”"
+    },
+    {
+      "id": 33,
+      "cn": "孟奇随着众人转头望去，看到门边多了十来个人，走在最前方的是一位白发苍苍的老者，他容貌清瘫，穿青袍，提长剑，气质飘然。",
+      "vi": "Mạnh Kỳ quay đầu theo mọi người, thấy bên cửa thêm chừng mười người, đi đầu là một lão giả tóc bạc phơ, dung mạo thanh tú, mặc áo xanh, cầm trường kiếm, khí chất phiêu diêu."
+    },
+    {
+      "id": 34,
+      "cn": "“‘随风剑’宁几道。”乌琴心小声地给“外来人士”孟奇介绍。",
+      "vi": "“‘Tùy Phong Kiếm’ Ninh Cơ Đạo.” Ô Tầm Tâm nhỏ giọng giới thiệu cho “khách lạ” Mạnh Kỳ."
+    },
+    {
+      "id": 35,
+      "cn": "孟奇轻轻颔首，目光扫了一下宁几道的木制剑鞘，接着看向他身边的两个年轻男子，其中一人峨冠博带，宽袍大袖，剑眉星目，双手如玉，神情之间隐含倨傲，另外一个年轻男子二十出头，容貌普通，笑容温和，颇为几分潇洒之意，手中提着一口鲨鱼皮剑鞘的长剑。",
+      "vi": "Mạnh Kỳ khẽ gật đầu, ánh mắt lướt qua vỏ kiếm gỗ của Ninh Cơ Đạo, rồi nhìn sang hai nam tử trẻ tuổi bên cạnh, một người đội mũ cao, đai rộng, áo thụng tay rộng, mày kiếm mắt sao, đôi tay như ngọc, thần thái ẩn chứa ngạo khí, người còn lại ngoài hai mươi, dung mạo bình thường, nụ cười ôn hòa, có几分 phong thái, tay cầm trường kiếm vỏ da cá mập."
+    },
+    {
+      "id": 36,
+      "cn": "“‘飞云剑’黄少伙……”乌琴心看着笑容温和的年轻男子道，她眼睛发亮，让上官寒很是不爽。",
+      "vi": "“‘Phi Vân Kiếm’ Hoàng Thiếu Hoắc…” Ô Tầm Tâm nhìn nam tử trẻ tuổi cười ôn hòa, mắt sáng lên, khiến Thượng Quan Hàn rất không vui."
+    },
+    {
+      "id": 37,
+      "cn": "“另外一位是？”孟奇感觉另外一人气势不比黄允差。",
+      "vi": "“Người còn lại là ai?” Mạnh Kỳ cảm thấy khí thế của người kia không kém Hoàng Vân."
+    },
+    {
+      "id": 38,
+      "cn": "上官寒皱眉道：“不识。”",
+      "vi": "Thượng Quan Hàn nhíu mày: “Không biết.”"
+    },
+    {
+      "id": 39,
+      "cn": "乌琴心也摇了摇头，示意自己同样不认得，她指著黄允背后两位年轻剑客道：“‘惊鸿剑’洛秋生‘跗骨柔剑’陶康，他们与黄少侠并称‘秦山三剑”不过名头大部分是黄少侠挣来的，都是四窍的境界。”",
+      "vi": "Ô Tầm Tâm cũng lắc đầu, ý bảo mình cũng không nhận ra, cô chỉ vào hai kiếm khách trẻ tuổi phía sau Hoàng Vân: “‘Kinh Hồng Kiếm’ Lạc Thu Sinh, ‘Phụ Cốt Nhu Kiếm’ Đào Khang, họ cùng Hoàng thiếu hiệp được gọi là ‘Tần Sơn Tam Kiếm’, nhưng danh tiếng phần lớn do Hoàng thiếu hiệp gây dựng, đều ở cảnh giới tứ khiếu.”"
+    },
+    {
+      "id": 40,
+      "cn": "她对洛秋生和陶康颇为看不起，认为他们巴著黄允才有现在的名声。",
+      "vi": "Nàng ta khá coi thường Lạc Thu Sinh và Đào Khang, cho rằng hai kẻ ấy chỉ nhờ có Hoàng Vĩ mới có được danh tiếng ngày nay."
+    },
+    {
+      "id": 41,
+      "cn": "都没听说逆……孟奇撇了撇嘴巴。",
+      "vi": "Chẳng nghe thấy ai nhắc đến nghịch... Mạnh Kỳ khẽ nhếch mép."
+    },
+    {
+      "id": 42,
+      "cn": "“宁掌门来得也是准时，不知这位贵客是？”华天歌显然也不认得神情倨傲、峨冠博带的年轻男子。",
+      "vi": "“Ninh掌门 đến đúng giờ thật, không biết vị quý khách này là ai?” Hoa Thiên Ca hiển nhiên cũng không nhận ra tên thanh niên mang vẻ ngạo mạn, đội mũ cao, thắt đai rộng kia."
+    },
+    {
+      "id": 43,
+      "cn": "宁几道微笑介绍：“这位是陇南张氏徽郡一脉的张知返张公子，江湖人称‘烈阳神掌’。”",
+      "vi": "Ninh Kỉ Đạo mỉm cười giới thiệu: “Vị này là Trương Chi Phiên, công tử dòng họ Trương ở vùng Long Nam, chi phái Huy Quận, giang hồ tôn xưng là ‘Liệt Dương Thần Chưởng’.”"
+    },
+    {
+      "id": 44,
+      "cn": "原来是陇南张氏旁支的子弟，难怪带有几分世家傲气，孟奇恍然想道。",
+      "vi": "Hóa ra là hậu nhân chi phái của họ Trương Long Nam, không lạ gì mang theo chút khí phách của thế gia, Mạnh Kỳ chợt hiểu ra."
+    },
+    {
+      "id": 45,
+      "cn": "“原来是‘烈阳神掌”传闻他只差一点便能登上人榜，若是开了七窍，就铁定可以入了！”乌琴心大惊小怪地道。",
+      "vi": "“Hóa ra là ‘Liệt Dương Thần Chưởng’! Nghe đồn hắn chỉ còn một bước là có thể bước lên Nhân Bảng, nếu khai thông thất khiếu, thì chắc chắn sẽ nhập bảng!” Ô Tầm Tâm kinh ngạc thốt lên."
+    },
+    {
+      "id": 46,
+      "cn": "上官寒与酒席其他人都皱起了眉头：“陇南张氏直接派人来了？”",
+      "vi": "Thượng Quan Hàn cùng những người khác trong tiệc rượu đều nhíu mày: “Họ Trương Long Nam trực tiếp phái người đến sao?”"
+    },
+    {
+      "id": 47,
+      "cn": "张知返还算有礼貌地恭贺了华天歌寿诞，末了才道：“在下游历至此，听闻黄贤弟要与令郎比试，特来一观，并无其他意思。”",
+      "vi": "Trương Chi Phiên vẫn giữ phép tắc, chúc mừng sinh nhật Hoa Thiên Ca, cuối cùng mới nói: “Tại hạ du lịch đến đây, nghe tin Hoàng hiền đệ muốn so tài với tôn tử của môn chủ, nên đến xem một mắt, không có ý gì khác.”"
+    },
+    {
+      "id": 48,
+      "cn": "华天歌点了点头，苦笑道：“还请几位见谅，夫子前日外出，至今未回，老夫很是担心。”",
+      "vi": "Hoa Thiên Ca gật đầu, cười khổ: “Xin các vị lượng thứ, Phu tử mấy hôm trước ra ngoài, đến nay vẫn chưa về, lão phu rất lo lắng.”"
+    },
+    {
+      "id": 49,
+      "cn": "“华少侠未回？”宁几道微微皱眉，“华门主派哪三位弟子上阵？”",
+      "vi": "“Hoa Thiếu Hiệp chưa về?” Ninh Kỉ Đạo hơi nhíu mày, “Hoa Môn Chủ sẽ phái ba đệ tử nào ra trận?”"
+    },
+    {
+      "id": 50,
+      "cn": "众人一阵失望，期待的高手交锋莫非看不到了？华纶难道真不顾脸面，临阵脱逃？",
+      "vi": "Mọi người đều thất vọng, trận giao phong giữa các cao thủ mong đợi chẳng lẽ sẽ không được xem sao? Hoa Luân thật sự không coi trọng thể diện, bỏ chạy trước trận ư?"
+    },
+    {
+      "id": 51,
+      "cn": "华天歌尚未收回，黄允就温和笑道：“若华少侠不出战，鄙派胜之不武，不如这样，比试时间延后三日，以示本门敬意，若三日之后，华少侠尚未返回，华门主再另行委派弟子，可好？”",
+      "vi": "Hoa Thiên Ca chưa kịp đáp, Hoàng Vĩ đã ôn hòa cười nói: “Nếu Hoa Thiếu Hiệp không ra trận, phái ta thắng sẽ không công bằng. Hay là như thế này, thời gian so tài hoãn lại ba ngày, để thể hiện sự tôn trọng của bản môn. Nếu ba ngày sau Hoa Thiếu Hiệp vẫn chưa trở về, Hoa Môn Chủ sẽ phái đệ tử khác, được không?”"
+    },
+    {
+      "id": 52,
+      "cn": "华天歌没想到黄允如此通情达理，目光愕然地看向宁几道。",
+      "vi": "Hoa Thiên Ca không ngờ Hoàng Vĩ lại thông tình đạt lý đến vậy, ánh mắt kinh ngạc nhìn sang Ninh Kỉ Đạo."
+    },
+    {
+      "id": 53,
+      "cn": "宁几道沉吟了一笑，微笑道：“允儿的意见便是老夫的意见。”",
+      "vi": "Ninh Kỉ Đạo trầm ngâm một lúc rồi mỉm cười: “Ý kiến của Vĩ nhi cũng là ý kiến của lão phu.”"
+    },
+    {
+      "id": 54,
+      "cn": "“如此甚好，如此甚好。”华天歌有点感激地说道，他原本是打算另外增加一名弟子的。",
+      "vi": "“Như vậy thì tốt lắm, tốt lắm.” Hoa Thiên Ca nói với vẻ biết ơn, ban đầu hắn định thêm một đệ tử nữa."
+    },
+    {
+      "id": 55,
+      "cn": "各处酒席上的江湖好汉更加失望，不仅没有高手交锋，连比试都得三日之后，简直白跑一趟，而孟奇的想法和他们差不多，看热闹的不嫌事大。",
+      "vi": "Các hảo hán giang hồ ở các bàn tiệc càng thêm thất vọng, không chỉ không có trận giao phong giữa cao thủ, mà ngay cả cuộc so tài cũng phải hoãn ba ngày, thật sự là công cốc. Còn Mạnh Kỳ thì nghĩ giống họ, người xem náo nhiệt chẳng bao giờ sợ chuyện lớn."
+    },
+    {
+      "id": 56,
+      "cn": "一时之间，大厅有些喧闹。",
+      "vi": "Trong chốc lát, đại sảnh trở nên ồn ào."
+    },
+    {
+      "id": 57,
+      "cn": "黄允环视一圈，笑了笑：“华门主，各种好汉等了颇久，若我们就此散去，难免伤了他们热忱之心，不如本门派三名弟子，随意挑选几名好汉切磋指点，以全大家之意。”",
+      "vi": "Hoàng Vĩ nhìn quanh một vòng, cười nói: “Hoa Môn Chủ, các vị hảo hán đã chờ khá lâu, nếu chúng ta tan đi ngay bây giờ, e rằng sẽ làm tổn thương nhiệt tình của họ. Hay là phái ta cử ba đệ tử, tùy ý chọn vài vị hảo hán để giao lưu chỉ điểm, nhằm đáp ứng ý nguyện của mọi người.”"
+    },
+    {
+      "id": 58,
+      "cn": "华天歌脸色顿时就不好看了，这是喧宾夺主啊，而且黄允完全可以挑自己的弟子，现在先扇一巴掌，三日后再扇一巴掌。",
+      "vi": "Sắc mặt Hoa Thiên Ca lập tức trở nên khó coi, đây là chiếm vị chủ nhà, hơn nữa Hoàng Vĩ hoàn toàn có thể chọn đệ tử của mình, bây giờ trước tiên là một cái tát, ba ngày sau lại một cái tát."
+    },
+    {
+      "id": 59,
+      "cn": "“黄少侠果然高见！”不少看热闹的人起哄道。",
+      "vi": "“Hoa Thiếu Hiệp quả là cao kiến!” Không ít người xem náo nhiệt hô hào."
+    },
+    {
+      "id": 60,
+      "cn": "华天歌想到刚刚承了黄允人情，现在翻脸会被诟病，而宾客又兴致勃勃，于是苦笑道：“黄少侠果然体贴人心，还请你们派弟子出来指点吧。”",
+      "vi": "Hoa Thiên Ca nghĩ lại vừa rồi đã nhận ân tình của Hoàng Dận, giờ nếu đổi thái độ sẽ bị người đời chê trách, mà khách khứa lại đang hào hứng, bèn cười khổ nói: “Hoàng thiếu hiệp quả thật chu đáo, xin hãy phái đệ tử ra chỉ điểm.”"
+    },
+    {
+      "id": 61,
+      "cn": "黄允对“惊鸿剑”洛秋生使了一个眼神，让他下场。",
+      "vi": "Hoàng Dận liếc mắt nhìn “Kinh Hồng Kiếm” Lạc Thu Sinh, ra hiệu cho hắn xuống đài."
+    },
+    {
+      "id": 62,
+      "cn": "抱剑而立，脸庞无肉，冰冷消瘦的洛秋生走到酒席中央特意空出来的比试地方，双手一拱：“晚辈请胡兄指点。”",
+      "vi": "Lạc Thu Sinh ôm kiếm đứng thẳng, gương mặt gầy guộc, lạnh lẽo, bước đến chỗ so tài được dành sẵn giữa tiệc rượu, hai tay chắp lại: “Hậu bối xin Hồ huynh chỉ giáo.”"
+    },
+    {
+      "id": 63,
+      "cn": "果然……华天歌心一沉，洛秋生口中的胡兄是增贤门一位长老的弟子，预定出战的三人之一。",
+      "vi": "Quả nhiên... Hoa Thiên Ca lòng nặng trĩu, “Hồ huynh” trong miệng Lạc Thu Sinh chính là đệ tử của một vị trưởng lão Tăng Hiền Môn, một trong ba người dự định xuất trận."
+    },
+    {
+      "id": 64,
+      "cn": "众目睽睽之下，胡姓苇子无法拒绝，挺剑出战，双方剑光耀眼，极尽自身变化，叮叮当当之声不断。",
+      "vi": "Dưới ánh mắt của mọi người, tên họ Hồ không thể từ chối, đành rút kiếm xuất trận. Hai bên kiếm quang rực rỡ, biến hóa khôn lường, tiếng kim loại va chạm liên hồi."
+    },
+    {
+      "id": 65,
+      "cn": "“好剑法！”乌琴心和上官寒等人齐齐赞道，显然这两人的剑法在他们眼里很是不凡。",
+      "vi": "“Kiếm pháp hay!” Ô Tầm Tâm và Thượng Quan Hàn cùng cất tiếng tán thưởng, hiển nhiên kiếm pháp của hai người trong mắt bọn họ phi phàm."
+    },
+    {
+      "id": 66,
+      "cn": "孟奇看得也算兴趣盎然，嘴里轻轻唠叨道：“五个破绽，六个破绽，三个破统……”",
+      "vi": "Mạnh Kỳ xem cũng thấy hứng thú, miệng lẩm bẩm: “Năm sơ hở, sáu sơ hở, ba sơ hở...”"
+    },
+    {
+      "id": 67,
+      "cn": "他恨不得自己下场演练一番。",
+      "vi": "Hắn suýt nữa đã muốn tự mình xuống đài thi triển một phen."
+    },
+    {
+      "id": 68,
+      "cn": "战到酣处，洛秋生一剑挑飞了胡姓弟子的长剑，让他踉踉跄跄往后，撞到了孟奇等人的酒席前。",
+      "vi": "Khi trận đấu đang vào hồi gay cấn, Lạc Thu Sinh một kiếm hất văng trường kiếm của đệ tử họ Hồ, khiến hắn loạng choạng lùi lại, va phải bàn tiệc rượu của Mạnh Kỳ và những người khác."
+    },
+    {
+      "id": 69,
+      "cn": "孟奇长剑一横，将他挡下，免得撞翻了美食。",
+      "vi": "Mạnh Kỳ ngang trường kiếm, chặn hắn lại, kẻo va chạm làm đổ vỡ mỹ thực."
+    },
+    {
+      "id": 70,
+      "cn": "众人的目光都投射了过来，看到了嘴里叼著鸡腿的孟奇，他现在的形象就如同黑夜里的萤火虫，异常“出众”。",
+      "vi": "Ánh mắt mọi người đều đổ dồn về phía Mạnh Kỳ đang ngậm chân gà trong miệng. Hình tượng của hắn lúc này tựa như đom đóm giữa đêm tối, vô cùng “nổi bật”."
+    },
+    {
+      "id": 71,
+      "cn": "糟糕，没有摆好姿势！孟奇暗暗“后悔”。",
+      "vi": "Xấu hổ, chưa kịp tạo dáng! Mạnh Kỳ thầm “hối hận”."
+    },
+    {
+      "id": 72,
+      "cn": "“系让。”胡姓弟子羞愧难当地拱手道。",
+      "vi": "“Xin lỗi.” Đệ tử họ Hồ xấu hổ cúi đầu, chắp tay nói."
+    },
+    {
+      "id": 73,
+      "cn": "洛秋生回头看了黄允一眼，见他轻轻点头，于是改换了目标，不再挑战增贤门弟子，免得太过刻意，他看了一下，指著“鲜明出众”的孟奇：“这位少侠，可愿切磋一番？”",
+      "vi": "Lạc Thu Sinh quay đầu nhìn Hoàng Vĩ một cái, thấy hắn khẽ gật đầu, bèn đổi mục tiêu, không còn thách thức đệ tử Tăng Hiền Môn nữa, kẻo quá lộ liễu. Hắn liếc nhìn, chỉ vào Mạnh Kỳ đang “rực rỡ nổi bật”: “Vị thiếu hiệp này, có muốn giao lưu một trận không?”"
+    },
+    {
+      "id": 74,
+      "cn": "“我？”孟奇放下鸡腿骨，指著自己鼻子道，小小的用剑切磋一番应该不会暴露自己身绝……",
+      "vi": "“Ta?” Mạnh Kỳ buông xương chân gà, chỉ vào mũi mình, nghĩ thầm một trận giao lưu nhỏ bằng kiếm chắc không lộ thân tuyệt..."
+    },
+    {
+      "id": 75,
+      "cn": "洛秋生没什么表情的脸上挤出一丝笑容：“当然，大家点到即止。”",
+      "vi": "Trên gương mặt không chút biểu cảm của Lạc Thu Sinh gượng gạo nở một nụ cười: “Tất nhiên, mọi người chỉ cần điểm đến là dừng.”"
+    },
+    {
+      "id": 76,
+      "cn": "孟奇拿出手绢，姿态悠用地擦了擦嘴和手，然后将手绢丢在酒席上，笑容灿烂地看着洛秋生：",
+      "vi": "Mạnh Kỳ lấy khăn tay ra, với tư thái ung dung lau miệng và tay, rồi ném khăn lên bàn tiệc, mỉm cười rạng rỡ nhìn Lạc Thu Sinh:"
+    },
+    {
+      "id": 77,
+      "cn": "“那我就不客气了。”",
+      "vi": "“Vậy ta không khách sáo nữa.”"
+    }
+  ]
+}

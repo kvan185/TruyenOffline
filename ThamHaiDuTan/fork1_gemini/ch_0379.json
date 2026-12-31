@@ -1,0 +1,41 @@
+{
+  "id": 379,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Lỗi chính tả tiếng Việt: Đố đầu",
+      "suggestion": "Đối đầu"
+    },
+    "17": {
+      "issue": "Đại từ nhảy ngôi: 'cô' đổi thành 'nàng'",
+      "suggestion": "cô"
+    },
+    "31": {
+      "issue": "Đại từ xung hô không đồng nhất: lúc xưng 'ngài', lúc xưng 'tôi'",
+      "suggestion": "Đổi thành 'Ngài muốn dùng gì? Nước bẩn nhiễm độc? Hay bánh mì làm từ đất? Hoặc là… một chiếc bát rỗng? Ở đây chúng tôi có đủ.' hoặc sửa cho khớp văn cảnh đối thoại trên dưới."
+    },
+    "34": {
+      "issue": "Đại từ 'bà' không khớp với đại từ 'nàng' đã dùng xuyên suốt từ đầu chương",
+      "suggestion": "Đổi 'bà' thành 'nàng'."
+    },
+    "38": {
+      "issue": "Đại từ xung hô lộn xộn: nhân vật gọi Agatha là 'ngài' nhưng Agatha lại xưng 'tôi' ở câu 37, và ở đây nhân vật lại đổi lại xưng hô 'ngài' với Agatha",
+      "suggestion": "Thống nhất đại từ xưng hô giữa hai nhân vật (ví dụ: cô - tôi)."
+    },
+    "41": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'bà' ở câu [40] sang 'ngài' ở [41] chưa đồng bộ với đối tượng.",
+      "suggestion": "Xem lại hệ thống đại từ xưng hô cho nhân vật Agatha."
+    },
+    "43": {
+      "issue": "CN dùng '守门人' (Thủ Môn Nhân), VI dịch là 'Người Thủ Vệ' (trùng với tên riêng đã khóa 守卫者, nhưng đây là từ khác). Tuy nhiên cần kiểm tra xem '守门人' có nhầm với '守卫者' không.",
+      "suggestion": "Kiểm tra lại thuật ngữ 'Người Thủ Môn' cho chính xác với bản gốc '守门人'."
+    },
+    "47": {
+      "issue": "VI dịch '守门人小姐' thành 'Cô gái người gác cổng' nghe chưa sát văn phong trang trọng của tiểu thuyết.",
+      "suggestion": "Thưa cô gái gác cổng / Thưa thủ môn tiểu thư"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 239,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhân xưng không đồng nhất trong chương (Lucrèce/Lucrezia)",
+      "suggestion": "Đổi Lucrèce thành Lucrezia cho thống nhất với các câu trước."
+    },
+    "16": {
+      "issue": "Đại từ nhân xưng không đồng nhất trong chương (Lucrèce/Lucrezia)",
+      "suggestion": "Đổi Lucrèce thành Lucrezia cho thống nhất với các câu trước."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '阴森' vào giữa câu tiếng Việt và không đồng nhất tên nhân vật",
+      "suggestion": "Sửa lại: '...với vẻ rợn người, âm u.' và đổi Lucrèce thành Lucrezia."
+    },
+    "18": {
+      "issue": "Đại từ nhân xưng không đồng nhất trong chương (Lucrèce/Lucrezia)",
+      "suggestion": "Đổi Lucrèce thành Lucrezia cho thống nhất với các câu trước."
+    },
+    "30": {
+      "issue": "Tên nhân vật không thống nhất trong cùng một chương (Lucrecia lúc Lucrèce)",
+      "suggestion": "Đổi Lucrèce thành Lucrecia cho đồng nhất với các câu khác."
+    },
+    "31": {
+      "issue": "Tên nhân vật không thống nhất (Luni lúc Lunie)",
+      "suggestion": "Đổi Luni thành Lunie."
+    },
+    "33": {
+      "issue": "Đại từ xưng hô nhảy ngôi (chủ tớ mà gọi 'Ngươi')",
+      "suggestion": "Đổi thành: '...Ngài nghiêm túc chứ?'"
+    },
+    "35": {
+      "issue": "Đại từ xưng hô nhảy ngôi (chủ tớ mà gọi 'Ngươi')",
+      "suggestion": "Đổi thành: '...Được rồi, ngài nghiêm túc đấy.'"
+    },
+    "40": {
+      "issue": "Lặp từ 'tiếng ồn ào' trong cùng một câu, cấu trúc lủng củng.",
+      "suggestion": "không nghe thấy tiếng lầu bầu của Đầu Dê trong đầu, cũng không nghe thấy âm thanh quen thuộc khi Alice đánh nhau..."
+    },
+    "47": {
+      "issue": "Dùng từ 'vì sao băng' chưa chuẩn xác vì CN dùng 流星 (sao băng) kết hợp 寂静 (câm lặng) nhưng ở trên dịch là 'mưa sao băng'.",
+      "suggestion": "Một thế giới tĩnh lặng, những vệt sao băng câm lặng, bầu trời đen kịt chết chóc..."
+    },
+    "63": {
+      "issue": "Dịch nhầm '航海桌' (bàn hàng hải/bàn hải đồ) thành 'bàn điều khiển'.",
+      "suggestion": "bàn hải đồ"
+    }
+  }
+}

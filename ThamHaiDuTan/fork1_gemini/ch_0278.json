@@ -1,0 +1,33 @@
+{
+  "id": 278,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '毕竟无冤无仇的'",
+      "suggestion": "Đổi thành 'dù sao thì không oán không cù' hoặc 'dù sao cũng chẳng có thù oán gì'."
+    },
+    "15": {
+      "issue": "Tên riêng '风暴大教堂' trong câu này bị dịch lệch thành 'Đại Thánh Đường Bão Tố' trong khi các câu khác dịch là 'Đại Thánh Đường'",
+      "suggestion": "Đổi 'Đại Thánh Đường Bão Tố' thành 'Đại Thánh Đường' để đồng nhất."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Lỗi chính tả/từ vựng: 'an ninh' không phù hợp ngữ cảnh miêu tả sự bình yên của đường phố ban đêm.",
+      "suggestion": "yên bình."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "51": {
+      "issue": "Cụm 'lớn tiếng' đặt sai vị trí cấu trúc câu tiếng Việt.",
+      "suggestion": "Fanna vô thức lớn tiếng thốt lên, nhưng vừa bật ra vài chữ đã nghẹn ứ..."
+    }
+  }
+}

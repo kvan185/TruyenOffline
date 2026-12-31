@@ -1,0 +1,21 @@
+{
+  "id": 569,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "9": {
+      "issue": "Dùng từ 'cô ta nên là' (lậm cấu trúc Trung) nghe không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "cô ta có lẽ là / hẳn là"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Dịch sót/kẹt Hán Việt từ '幽邃恶魔' và 'TMD'",
+      "suggestion": "quỷ u uất (hoặc quỷ thẳm sâu), cụm 'TMD' để nguyên hoặc dịch thô tục tiếng Việt cho khớp văn cảnh đời thường của nhân vật."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Kẹt Hán Việt chữ '幽邃'",
+      "suggestion": "Chó Săn U Uất (hoặc Chó Săn Thẳm Sâu)"
+    }
+  }
+}

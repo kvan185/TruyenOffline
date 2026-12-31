@@ -1,0 +1,288 @@
+{
+  "id": 94,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 36,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第十章 新“队友”",
+      "vi": "Chương 10: \"Đồng đội\" mới"
+    },
+    {
+      "id": 1,
+      "cn": "“我说的就是剑法。”江芷微一脸的理所当然。",
+      "vi": "“Ta nói chính là kiếm pháp.” Giang Chỉ Vi vẻ mặt đương nhiên."
+    },
+    {
+      "id": 2,
+      "cn": "孟奇觉得她在调侃自己，于是苦笑道：“我不会剑法啊，而且剑法难学难精。”",
+      "vi": "Mạnh Kỳ cảm thấy nàng đang trêu chọc mình, bèn cười khổ: “Ta không biết kiếm pháp, hơn nữa kiếm pháp khó học, khó tinh thông.”"
+    },
+    {
+      "id": 3,
+      "cn": "“反正你现在也兑换不了好的搏命刀式，轮回任务的时候跟着我学学剑法也不浪费时间啊。”江芷微抿嘴笑道，分外娇美，“最主要的是，我想看一看，我这招剑法在初学者手上会暴露出什么破绽，方便我修正，嗯，你有不错的武功底子了，剑法也容易上手不少。”",
+      "vi": "“Dù sao bây giờ ngươi cũng không thể đổi được đao thức đoạt mệnh tốt, khi làm nhiệm vụ luân hồi thì theo ta học kiếm pháp cũng chẳng lãng phí thời gian.” Giang Chỉ Vi mím môi cười, càng thêm kiều mĩ, “Quan trọng nhất là ta muốn xem chiêu kiếm này trong tay người mới sẽ lộ ra sơ hở gì, để tiện cho ta sửa chữa. Ừm, ngươi có công lực căn cơ không tệ, học kiếm pháp cũng dễ dàng hơn nhiều.”"
+    },
+    {
+      "id": 4,
+      "cn": "孟奇隐约猜得出她后面一句话是想打消自己的为难，可还是忍不住开口问道：“修正？这是芷微你自创的剑招？”",
+      "vi": "Mạnh Kỳ mơ hồ đoán được câu sau của nàng là muốn xua đi sự khó xử của mình, nhưng vẫn không kìm được mà hỏi: “Sửa chữa? Đây là kiếm chiêu do Chỉ Vi tự sáng tạo sao?”"
+    },
+    {
+      "id": 5,
+      "cn": "张远山、齐正言、符真真都愕然看向江芷微，她竟然能自创剑招了？",
+      "vi": "Trương Viễn Sơn, Tề Chính Ngôn, Phù Chân Chân đều kinh ngạc nhìn sang Giang Chỉ Vi, nàng ấy đã có thể tự sáng tạo kiếm chiêu rồi sao?"
+    },
+    {
+      "id": 6,
+      "cn": "说是天生剑客，也小看了她！",
+      "vi": "Gọi là thiên sinh kiếm khách cũng là coi thường nàng!"
+    },
+    {
+      "id": 7,
+      "cn": "孟奇也有创造招式的经历，但基本是从“断清净”的变化中衍化而来，自创部分略等于没有，想不到江芷微就已经开始融汇自身所学，创造新的剑招了。",
+      "vi": "Mạnh Kỳ cũng từng có kinh nghiệm sáng tạo chiêu thức, nhưng phần lớn là biến hóa từ “Đoạn Thanh Tịnh” mà ra, phần tự sáng tạo gần như bằng không, không ngờ Giang Chỉ Vi đã bắt đầu dung hợp những gì mình học được, sáng tạo ra kiếm chiêu mới."
+    },
+    {
+      "id": 8,
+      "cn": "“对啊，我想着‘剑出无我’使用困难，一直打算简化成一式开窍期的搏命剑法，作为日常之用，可之前始终找不到思路，直到将圣灵剑法有情部分和无情部分融会贯通，才一下琢磨出了新的东西，结合两者点滴，自创了一式剑招。”江芷微坦然说道。",
+      "vi": "“Đúng vậy, ta nghĩ ‘Kiếm Xuất Vô Ngã’ sử dụng khó khăn, luôn định đơn giản hóa thành một thức kiếm pháp đoạt mệnh ở kỳ Khai Khiếu, dùng cho thường nhật, nhưng trước đó luôn không tìm được đầu mối, cho đến khi dung thông phần hữu tình và vô tình của Thánh Linh Kiếm Pháp, mới chợt nghĩ ra thứ mới, kết hợp những điểm tinh túy của cả hai, tự sáng tạo một thức kiếm chiêu.” Giang Chỉ Vi thành thật nói."
+    },
+    {
+      "id": 9,
+      "cn": "接着，她少见的脸泛薄红，如同晨曦破云，明艳不可方物：“我自己感觉，在开窍期内，它也算是最顶尖的搏命剑招了，所以，我取名叫‘阎罗帖’。”",
+      "vi": "Tiếp đó, nàng hiếm hoi mặt ửng hồng, tựa như hừng đông xuyên mây, minh diễm không thể sánh bằng: “Tự ta cảm thấy, trong kỳ Khai Khiếu, nó cũng thuộc hàng đỉnh cấp nhất trong các kiếm chiêu đoạt mệnh, nên ta đặt tên là ‘Diêm La Thiếp’.”"
+    },
+    {
+      "id": 10,
+      "cn": "这种自夸的话让她有些羞赧。",
+      "vi": "Những lời tự khen như vậy khiến nàng có chút xấu hổ."
+    },
+    {
+      "id": 11,
+      "cn": "“可，可这不算私传门派绝学吗？而且私传圣灵剑法，会被六道轮回之主抹杀的。”孟奇听得颇为心动，他对剑法有着根深蒂固的执念，而且江芷微说得很对，自己现在也兑换不了新的搏命招式，回归时再兑换，只能花费大价钱直接灌输，或同样花费善功兑换时间修炼，所以，轮回任务的时候，趁机练练剑法，属于不浪费时间的表现。",
+      "vi": "“Nhưng, nhưng chẳng phải đây là tư truyền tuyệt học môn phái sao? Hơn nữa tư truyền Thánh Linh Kiếm Pháp sẽ bị Lục Đạo Luân Hồi Chi Chủ diệt sát.” Mạnh Kỳ nghe mà vô cùng động lòng, hắn có chấp niệm sâu sắc về kiếm pháp, và Giang Chỉ Vi nói rất đúng, bây giờ hắn cũng không đổi được chiêu thức đoạt mệnh mới, khi trở về mới đổi thì chỉ có thể tốn giá lớn để trực tiếp truyền thụ, hoặc cũng tốn Thiện Công để đổi thời gian tu luyện, vì vậy, khi làm nhiệm vụ luân hồi, nhân tiện luyện kiếm pháp, thuộc về biểu hiện không lãng phí thời gian."
+    },
+    {
+      "id": 12,
+      "cn": "江芷微脸色恢复正常，笑吟吟地道：“它是我新创的招式，仅仅暗通两者的少许剑理，算不得门派绝学，也不会被六道轮回之主抹杀，我刚才悄悄问过了。”",
+      "vi": "Giang Chỉ Vi sắc mặt trở lại bình thường, cười tươi rói nói: “Nó là chiêu thức ta mới sáng tạo, chỉ ám thông một chút kiếm lý của cả hai, không tính là tuyệt học môn phái, cũng sẽ không bị Lục Đạo Luân Hồi Chi Chủ diệt sát, ta vừa lén hỏi rồi.”"
+    },
+    {
+      "id": 13,
+      "cn": "“这样啊，可它多半和‘剑出无我’还是有点相似，会不会被你们洗剑阁误会？”孟奇大为心动地问道，“阿难破戒刀法”真意传承这种东西，要么得水磨工夫，要么得另有机缘，才能领悟出新的招式，新的刀意。",
+      "vi": "“Vậy à, nhưng nó phần lớn vẫn có chút tương đồng với ‘Kiếm Xuất Vô Ngã’, có bị các ngươi ở Tẩy Kiếm Các hiểu lầm không?” Mạnh Kỳ vô cùng động lòng hỏi, thứ như chân ý truyền thừa của “A Nan Phá Giới Đao Pháp”, hoặc là phải có công phu mài giũa, hoặc phải có cơ duyên khác, mới có thể lĩnh ngộ ra chiêu thức mới, đao ý mới."
+    },
+    {
+      "id": 14,
+      "cn": "江芷微扬了扬头，故意做出高傲的样子：“你若在洗剑阁弟子面前使用这招，被他们误会，我必亲自出手，追到天涯海角也要杀掉你这偷学洗剑阁绝技的贼秃。”",
+      "vi": "Giang Chỉ Vi ngẩng đầu, cố ý làm ra vẻ cao ngạo: “Nếu ngươi dùng chiêu này trước mặt đệ tử Tẩy Kiếm Các, bị họ hiểu lầm, ta nhất định sẽ đích thân ra tay, đuổi đến tận cùng trời xa cũng phải giết tên trọc đầu trộm học tuyệt kỹ Tẩy Kiếm Các này.”"
+    },
+    {
+      "id": 15,
+      "cn": "贼秃……孟奇表情发窘，内心却很是感动，因为江芷微这明显是在打擦边球，修炼“剑出无我”和圣灵剑法体悟的心得，新创的剑招，严格来讲，也该归入洗剑阁剑法的行列，但既然六道轮回之主认为这不算圣灵剑法的衍化，那相应的也勉勉强强可以不算门派绝学，端看江芷微自己怎么想。",
+      "vi": "Trọc đầu trộm học... Mạnh Kỳ biểu tình lúng túng, trong lòng lại rất cảm động, bởi vì Giang Chỉ Vi rõ ràng đang chơi trò qua loa, tu luyện “Kiếm Xuất Vô Ngã” và Thánh Linh Kiếm Pháp, thể ngộ tâm đắc, kiếm chiêu mới sáng tạo, nghiêm khắc mà nói, cũng nên xếp vào hàng ngũ kiếm pháp Tẩy Kiếm Các, nhưng nếu Lục Đạo Luân Hồi Chi Chủ cho rằng đây không phải là biến hóa của Thánh Linh Kiếm Pháp, thì tương ứng cũng miễn cưỡng có thể không tính là tuyệt học môn phái, tùy thuộc vào Giang Chỉ Vi tự nghĩ thế nào."
+    },
+    {
+      "id": 16,
+      "cn": "想到此节，孟奇双手合十，真心诚意行了一礼，不管轮回任务的时间里，自己能否剑法入门，学成“阎罗帖”，至少这份心意值得感激和铭记。",
+      "vi": "Nghĩ đến đây, Mạnh Kỳ chắp tay, thành tâm thành ý hành lễ, bất kể trong thời gian nhiệm vụ luân hồi, mình có thể nhập môn kiếm pháp, học thành “Diêm La Thiếp” hay không, ít nhất tấm lòng này đáng được cảm kích và ghi nhớ."
+    },
+    {
+      "id": 17,
+      "cn": "江芷微也不矫情，大大方方受了孟奇这一礼，然后笑道：“还有一件事情，你既然已经开了眼窍，就该修炼金钟罩第五关了，这可是实打实的提升。”",
+      "vi": "Giang Chỉ Vi cũng không giả bộ, đại phương nhận lễ của Mạnh Kỳ, rồi cười nói: “Còn một chuyện, ngươi đã mở mắt khiếu, nên tu luyện Kim Chung Tráo quan thứ năm, đây là sự tăng tiến thực sự.”"
+    },
+    {
+      "id": 18,
+      "cn": "“对啊。”孟奇轻轻一拍自己的光头，差点忽略了这么重要的事情，自己明明都开窍了，居然没想着修炼金钟罩第五关。",
+      "vi": "“Đúng vậy.” Mạnh Kỳ nhẹ nhàng vỗ cái đầu trọc của mình, suýt nữa đã bỏ qua chuyện quan trọng này, mình rõ ràng đã Khai Khiếu, vậy mà không nghĩ đến việc tu luyện Kim Chung Tráo quan thứ năm."
+    },
+    {
+      "id": 19,
+      "cn": "究其原因，在于自己还想着回少林不花善功地翻阅金钟罩秘籍，所以下意识忘记了在六道轮回之主这里可以兑换的事情，可现在山高水远，路途迢迢，身边又有大敌，根本来不及等待回少林再修炼。",
+      "vi": "Nguyên nhân là do mình còn nghĩ về việc quay lại Thiếu Lâm không tốn Thiện Công để xem bí kíp Kim Chung Tráo, nên vô thức quên mất việc có thể đổi ở đây trước mặt Lục Đạo Luân Hồi Chi Chủ, nhưng bây giờ đường xa vạn dặm, bên cạnh lại có đại địch, căn bản không kịp chờ quay về Thiếu Lâm mới tu luyện."
+    },
+    {
+      "id": 20,
+      "cn": "而一旦现在兑换，轮回任务之中，自己很可能第五关入门，对普通利器和一般开窍高手的进攻能大幅度减伤，不易破功，至于圆满，那就是水磨工夫了。",
+      "vi": "Mà một khi đổi ngay lúc này, trong nhiệm vụ Luân Hồi, bản thân hắn rất có thể sẽ đạt đến tầng thứ năm của Kim Chung Tráo, có thể giảm sát thương đáng kể trước những cuộc tấn công của binh khí thông thường và cao thủ Khai Khiếu bình thường, khó bị phá công. Còn muốn đạt đến viên mãn, thì đó là chuyện cần công phu mài giũa lâu dài."
+    },
+    {
+      "id": 21,
+      "cn": "金钟罩从第五关开始，每一关圆满后有一个“封关”的说法，取决于每个人的资质、努力、领悟的深入程度等，最高能“封”到一品，威力强过九品近乎一倍。",
+      "vi": "Kim Chung Tráo bắt đầu từ tầng thứ năm, sau khi mỗi tầng đạt viên mãn đều có khái niệm \"phong quan\", tùy thuộc vào tư chất, nỗ lực và mức độ lĩnh ngộ sâu sắc của mỗi người, cao nhất có thể \"phong\" đến Nhất phẩm, uy lực mạnh hơn Cửu phẩm gần gấp đôi."
+    },
+    {
+      "id": 22,
+      "cn": "如此一来，每一个修炼金钟罩的人，不会在每一关圆满之后实力全部相同，而只有每一关都封到前三品的，最后才有望证得金刚法身。",
+      "vi": "Như vậy, mỗi người tu luyện Kim Chung Tráo sẽ không có thực lực hoàn toàn giống nhau sau khi đạt viên mãn ở mỗi tầng, mà chỉ có những người phong được vào ba phẩm đầu ở mỗi tầng mới có hy vọng chứng đắc Kim Cang Pháp Thân."
+    },
+    {
+      "id": 23,
+      "cn": "这也是武道常理，同一门功法，同样的圆满境界，绝大部分人都会有高低之分。",
+      "vi": "Đây cũng là lẽ thường của Võ Đạo, cùng một môn công pháp, cùng cảnh giới viên mãn, phần lớn mọi người đều sẽ có cao thấp khác biệt."
+    },
+    {
+      "id": 24,
+      "cn": "被江芷微提醒后，孟奇赶紧拿出玉册，翻看起来，任务之前的休整不会太长，再迟一点就会进入任务了。",
+      "vi": "Sau khi được Giang Chỉ Vi nhắc nhở, Mạnh Kỳ vội vàng lấy ra ngọc phách, lật xem. Thời gian nghỉ ngơi trước nhiệm vụ không dài, nếu chậm thêm chút nữa sẽ tiến vào nhiệm vụ."
+    },
+    {
+      "id": 25,
+      "cn": "“额，第五关秘籍需要两百善功。”孟奇目标明确，迅速找到了开窍期的金钟罩第五关到第八关名录，它们分别需要两百、四百、六百和八百善功。",
+      "vi": "\"À, bí kíp tầng thứ năm cần hai trăm Thiện Công.\" Mạnh Kỳ mục tiêu rõ ràng, nhanh chóng tìm thấy danh mục từ tầng năm đến tầng tám của Kim Chung Tráo ở kỳ Khai Khiếu, chúng lần lượt cần hai trăm, bốn trăm, sáu trăm và tám trăm Thiện Công."
+    },
+    {
+      "id": 26,
+      "cn": "孟奇想了想自己身上除了红日镇邪刀和暴雨梨花针，也没什么好兑换的了，于是忍住羞赧为难的情绪，笑嘻嘻地看向江芷微等人：“各位生死之交，你们看，我这么快就要求你们帮忙了，只借五十善功就行了。嘿嘿，我就是这么厚脸皮的人。”",
+      "vi": "Mạnh Kỳ nghĩ nghĩ, trên người mình ngoài Hồng Nhật Trấn Tà Đao và Bạo Vũ Lý Hoa Châm, cũng chẳng có gì tốt để đổi, bèn nén lại cảm xúc xấu hổ khó xử, cười hì hì nhìn Giang Chỉ Vi và mọi người: \"Các vị bằng hữu sinh tử, các ngươi xem, ta nhanh chóng đến mức phải nhờ các ngươi giúp đỡ rồi, chỉ mượn năm mươi Thiện Công thôi. Hì hì, ta là người mặt dày như vậy đó.\""
+    },
+    {
+      "id": 27,
+      "cn": "江芷微忍不住莞尔，小和尚真是蛮欢乐的：“你有一百五十善功，我换一粒百草丹应该够了，这样你就欠我六十善功了。”",
+      "vi": "Giang Chỉ Vi không kìm được mà mỉm cười, tiểu tăng thật là vui vẻ: \"Ngươi có một trăm năm mươi Thiện Công, ta đổi một viên Bách Thảo Đan chắc là đủ, như vậy ngươi sẽ nợ ta sáu mươi Thiện Công.\""
+    },
+    {
+      "id": 28,
+      "cn": "百草丹是开窍期疗伤灵药，一百善功一枚，换给六道轮回之主的话，不会像秘籍那样贬值，大概能换六十到七十善功。",
+      "vi": "Bách Thảo Đan là linh dược trị thương ở kỳ Khai Khiếu, một trăm Thiện Công một viên, đổi cho Lục Đạo Luân Hồi Chi Chủ sẽ không bị giảm giá như bí kíp, có lẽ đổi được sáu mươi đến bảy mươi Thiện Công."
+    },
+    {
+      "id": 29,
+      "cn": "齐正言突然开口：“江姑娘，没必要换百草丹，大家凑凑善功应该还是够的，我有三十善功备用。”",
+      "vi": "Tề Chính Ngôn đột nhiên lên tiếng: \"Giang cô nương, không cần đổi Bách Thảo Đan, mọi người góp chút Thiện Công chắc là vẫn đủ, ta có ba mươi Thiện Công dự phòng.\""
+    },
+    {
+      "id": 30,
+      "cn": "百草丹是疗伤灵药，在场每一个人都可能靠它保住一条性命，没必要这样浪费，要知道，一瓶顶多三四粒。",
+      "vi": "Bách Thảo Đan là linh dược trị thương, mỗi người ở đây đều có thể nhờ nó giữ lại một mạng, không cần lãng phí như vậy, phải biết rằng, một bình nhiều nhất chỉ có ba bốn viên."
+    },
+    {
+      "id": 31,
+      "cn": "“那够了，我还有十个善功，江师妹应该也剩下了十个善功。”张远山双掌一拍道。",
+      "vi": "\"Vậy là đủ rồi, ta còn mười Thiện Công, Giang sư muội chắc cũng còn lại mười Thiện Công.\" Trương Viễn Sơn vỗ hai lòng bàn tay nói."
+    },
+    {
+      "id": 32,
+      "cn": "凑了凑善功，孟奇顺利将金钟罩第五关的秘籍兑换了出来，然后贱贱地看着齐正言、江芷微等人：“各位生死之交，你们得尽力保护我了，要是我死了，你们的善功就收不回了，哈哈，欠债的人最大。”",
+      "vi": "Góp góp Thiện Công, Mạnh Kỳ thuận lợi đổi ra bí kíp tầng thứ năm của Kim Chung Tráo, rồi nhìn Tề Chính Ngôn, Giang Chỉ Vi và mọi người với vẻ mặt trêu chọc: \"Các vị bằng hữu sinh tử, các ngươi phải cố gắng bảo vệ ta, nếu ta chết, Thiện Công của các ngươi sẽ không thu hồi được, ha ha, kẻ nợ nần là lớn nhất.\""
+    },
+    {
+      "id": 33,
+      "cn": "这货太跳脱了，江芷微无语望天，白雾氤氲，如天庭，似仙境。",
+      "vi": "Tên này quá phóng túng, Giang Chỉ Vi bất lực ngước nhìn trời, bạch vụ nghi ngút, như thiên đình, tựa tiên cảnh."
+    },
+    {
+      "id": 34,
+      "cn": "几人又聊了聊这半年之中彼此的经历，过了片刻，有三道乳白光芒浮现。",
+      "vi": "Mấy người lại trò chuyện về những trải nghiệm của nhau trong nửa năm qua, qua một lát, có ba đạo ánh sáng sữa trắng hiện ra."
+    },
+    {
+      "id": 35,
+      "cn": "“新人？”张远山拉着符真真的手，示意她不用紧张。",
+      "vi": "\"Người mới?\" Trương Viễn Sơn nắm tay Phù Chân Chân, ra hiệu cho cô không cần căng thẳng."
+    },
+    {
+      "id": 36,
+      "cn": "光柱消散，出现了三个陌生人，两男一女，女的个子高挑，五官分开来看都不好，眯眯眼，小鼻子，厚嘴唇，但整体组合起来却颇为融洽，也算得气质美女，她大概二十多岁，身着暗紫劲装，脚踏黑色马靴，腰挎长短不一的鸳鸯刀。",
+      "vi": "Cột sáng tan đi, xuất hiện ba người lạ, hai nam một nữ, nữ giới cao ráo, ngũ quan nhìn riêng lẻ đều không đẹp, mắt hí, mũi nhỏ, môi dày, nhưng tổng thể kết hợp lại lại khá hài hòa, cũng tính là mỹ nhân có khí chất, cô ấy khoảng hai mươi mấy tuổi, mặc bộ đồ bó màu tím sẫm, chân đi ủng ngựa màu đen, hông đeo đôi đao鸳鸯 (nguyên văn: dương nga đao - đao đôi dài ngắn khác nhau)."
+    },
+    {
+      "id": 37,
+      "cn": "两个男子也颇为年轻，都二十岁出头，一个浓眉大眼，身材魁梧，肌肉将衣服撑得紧紧的，自有一种豪迈慑人的气质，他身上没有武器，让人觉得干净洒脱，一个贼眉鼠眼，笑嘻嘻地打量著孟奇等人。",
+      "vi": "Hai người nam cũng khá trẻ, đều mới ngoài hai mươi, một người mày rậm mắt to, thân hình vạm vỡ, cơ bắp căng phồng áo, tự có một khí chất hào sảng uy nghiêm, trên người hắn không có binh khí, khiến người ta cảm thấy sạch sẽ phóng khoáng; một người mắt gian xảo, cười hì hì quan sát Mạnh Kỳ và mọi người."
+    },
+    {
+      "id": 38,
+      "cn": "他们都没有初临轮回世界的惊惧和疑惑。",
+      "vi": "Họ đều không có sự kinh sợ và nghi hoặc khi lần đầu đến thế giới Luân Hồi."
+    },
+    {
+      "id": 39,
+      "cn": "“你们就是这次的队友吧？自我介绍一下，在下罗胜衣。”身材魁梧的男子拱手笑道，气场十足，“这是我的同伴夏初临，夏丹丹，他们是姐弟。”",
+      "vi": "\"Các ngươi là đồng đội lần này sao? Tự giới thiệu một chút, tại hạ là La Thắng Y.\" Người nam thân hình vạm vỡ chắp tay cười nói, khí trường đầy đủ, \"Đây là đồng hành của ta Hạ Sơ Lâm, Hạ Đan Đan, họ là chị em.\""
+    },
+    {
+      "id": 40,
+      "cn": "姐弟，这相貌差距也太大了吧，一个气质美女，一个贼眉鼠眼……这是孟奇的第一个想法，紧接着反应过来：“同伴？”",
+      "vi": "Chị em mà, dung mạo lại chênh lệch đến thế sao, một người khí chất mỹ nữ, một kẻ lại trộm cắp gian xảo... Đó là suy nghĩ đầu tiên của Mạnh Kỳ, lập tức phản ứng lại: \"Đồng bạn?\""
+    },
+    {
+      "id": 41,
+      "cn": "江芷微等人也疑惑地看着对方。",
+      "vi": "Giang Chỉ Vi cùng mấy người khác cũng nghi hoặc nhìn đối phương."
+    },
+    {
+      "id": 42,
+      "cn": "罗胜衣笑得很坦然：“轮回世界里，经常有不同的小队被安排著联手完成任务，事后或许还会合并在一起。”",
+      "vi": "La Thắng Y cười rất thản nhiên: \"Trong thế giới luân hồi, thường xuyên có những tiểu đội khác nhau được sắp xếp liên thủ hoàn thành nhiệm vụ, sau đó có thể còn hợp nhất lại với nhau.\""
+    },
+    {
+      "id": 43,
+      "cn": "“所以，这次的任务要么很艰难，需要我们两个小队联手，要么是阵营对抗任务，总之，都很危险，肯定会死人。”",
+      "vi": "\"Cho nên, nhiệm vụ lần này hoặc là rất gian nan, cần hai tiểu đội chúng ta liên thủ, hoặc là nhiệm vụ đối kháng trận doanh, tóm lại, đều rất nguy hiểm, chắc chắn sẽ có người chết.\""
+    },
+    {
+      "id": 44,
+      "cn": "看来轮回世界有不少小队……孟奇和江芷微、张远山等人对视了一眼，心中是类似的想法，然后张远山向前迈步，大概介绍了自身五人，不过他说得含含糊糊，连出身门派都没提，鬼知道对方是不是将来的敌人。",
+      "vi": "Xem ra thế giới luân hồi có không ít tiểu đội... Mạnh Kỳ và Giang Chỉ Vi, Trương Viễn Sơn cùng mấy người khác liếc nhìn nhau, trong lòng đều có suy nghĩ tương tự, rồi Trương Viễn Sơn bước lên phía trước, đại khái giới thiệu về năm người bọn họ, nhưng hắn nói rất mơ hồ, ngay cả xuất thân môn phái cũng không nhắc đến, quỷ biết đối phương có phải kẻ thù trong tương lai hay không."
+    },
+    {
+      "id": 45,
+      "cn": "“我觉得我们应该坦诚一些，至少各自的武功水准得说一说，这样任务时才好安排，我已开了七窍，擅长用拳，小有薄名。”罗胜衣当然不会自曝底牌和武功，只是粗略说了说自身的境界。",
+      "vi": "\"Ta nghĩ chúng ta nên thành thật một chút, ít nhất phải nói rõ trình độ võ công của mỗi người, như vậy khi thực hiện nhiệm vụ mới dễ sắp xếp, ta đã khai bảy khiếu, thiện dụng quyền, có chút danh tiếng.\" La Thắng Y đương nhiên sẽ không tự lộ bài tẩy và võ công, chỉ nói sơ lược về cảnh giới của mình."
+    },
+    {
+      "id": 46,
+      "cn": "“小有薄名……你是‘铁拳无敌’罗胜衣？”张远山一下想起了对方是谁。",
+      "vi": "\"Có chút danh tiếng... Ngươi là 'Thiết Quyền Vô Địch' La Thắng Y sao?\" Trương Viễn Sơn lập tức nhớ ra đối phương là ai."
+    },
+    {
+      "id": 47,
+      "cn": "“正是。”罗胜衣不自傲也不自谦地回答。",
+      "vi": "\"Chính là.\" La Thắng Y trả lời không tự kiêu cũng không tự khiêm."
+    },
+    {
+      "id": 48,
+      "cn": "看见孟奇懵懂茫然的表情，江芷微传音入密道：“他做了几件以他的境界不可能完成的大事，名声大噪，当前人榜第三十位。”",
+      "vi": "Thấy biểu cảm mơ hồ của Mạnh Kỳ, Giang Chỉ Vi truyền âm nhập mật nói: \"Hắn đã làm vài việc lớn mà với cảnh giới của hắn là không thể hoàn thành, danh tiếng chấn động, hiện tại xếp thứ ba mươi trên Nhân Bảng.\""
+    },
+    {
+      "id": 49,
+      "cn": "这比“白头秃鹫”安国邪排名还高，不可小视啊！孟奇轻轻点头，暗自决定日后不能光顾著逃跑修炼，得找找天地人榜看看了。",
+      "vi": "Cao hơn cả \"Bạch Đầu Tồ Cưu\" An Quốc Tà, không thể xem thường được! Mạnh Kỳ khẽ gật đầu, thầm quyết định ngày sau không được chỉ lo chạy trốn tu luyện, phải tìm xem Thiên Địa Nhân Bảng."
+    },
+    {
+      "id": 50,
+      "cn": "正当张远山要开口说话时，众人眼前皆是一黑，耳畔响起六道轮回之主冰冷淡漠的声音：",
+      "vi": "Đúng lúc Trương Viễn Sơn sắp mở miệng, trước mắt mọi người đều tối sầm lại, bên tai vang lên giọng nói lạnh lẽo vô tình của Lục Đạo Luân Hồi Chi Chủ:"
+    },
+    {
+      "id": 51,
+      "cn": "“魔坟即将开启，四大门派准备联手围攻魔教总坛圣火山，消灭对方主力，重新封印魔坟。”",
+      "vi": "\"Ma Phần sắp mở ra, bốn đại môn phái chuẩn bị liên thủ vây công tổng đàn Ma Giáo Thánh Hỏa Sơn, tiêu diệt chủ lực đối phương, phong ấn lại Ma Phần.\""
+    },
+    {
+      "id": 52,
+      "cn": "“主线任务一，前往风云庄，加入四大门派联盟，攻伐魔教，打破魔教总坛，封印魔坟，完成奖励三百善功，失败扣除相应善功。”",
+      "vi": "\"Nhiệm vụ chính tuyến một, đến Phong Vân Trang, gia nhập liên minh bốn đại môn phái, công kích Ma Giáo, phá vỡ tổng đàn Ma Giáo, phong ấn Ma Phần, hoàn thành sẽ thưởng ba trăm Thiện Công, thất bại sẽ trừ đi tương ứng Thiện Công.\""
+    },
+    {
+      "id": 53,
+      "cn": "“主线任务二，阵营对抗任务：杀死魔教阵营的轮回者。每杀死蓄气期一人，本阵营成员各奖励五十善功，反之每人扣除五十；每杀死六窍以下一人，全员各奖励一百善功，反之亦然；每杀死六窍以上一人，全员各奖励两百善功，反之同样；最后善功不够者，抹杀。”",
+      "vi": "\"Nhiệm vụ chính tuyến hai, nhiệm vụ đối kháng trận doanh: giết chết luân hồi giả thuộc trận doanh Ma Giáo. Mỗi giết một người ở kỳ Súc Khí, mỗi thành viên trong trận doanh được thưởng năm mươi Thiện Công, ngược lại mỗi người bị trừ năm mươi; mỗi giết một người dưới sáu khiếu, toàn viên được thưởng một trăm Thiện Công, ngược lại cũng vậy; mỗi giết một người trên sáu khiếu, toàn viên được thưởng hai trăm Thiện Công, ngược lại cũng tương tự; cuối cùng ai không đủ Thiện Công sẽ bị trảm sát.\""
+    },
+    {
+      "id": 54,
+      "cn": "PS：求求推荐~",
+      "vi": "P.S: Xin mọi người giới thiệu~"
+    }
+  ]
+}

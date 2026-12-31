@@ -1,0 +1,17 @@
+{
+  "id": 511,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "14": {
+      "issue": "Đại từ xưng hô nhảy ngôi (ngài/anh)",
+      "suggestion": "“Tôi biết, nhưng không phải mọi vấn đề anh đều giúp được,” Duncan lắc đầu nhẹ, nhưng lần này, biểu cảm của anh dịu dàng hơn đôi chút, “Anh có lòng, nhưng chúng ta hãy bàn về chuyến hành trình này đi — chúng ta sắp đến các thành bang Tiên ở phương nam. Anh biết gì về chủng tộc ‘Tiên’ không?”"
+    },
+    "31": {
+      "issue": "Dùng từ 'sống sót' chưa tự nhiên trong ngữ cảnh này, vì nhân vật đang sống bình thường chứ không phải qua tai họa hiểm nghèo.",
+      "suggestion": "vẫn kiên cường sống khỏe"
+    }
+  }
+}

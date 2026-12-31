@@ -1,0 +1,41 @@
+{
+  "id": 663,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Dịch sai cụm từ '永恒帷幕' (vĩnh hằng vi mạc / màn che vĩnh hằng) thành 'Vé vĩnh cửu'.",
+      "suggestion": "Biên giới Văn minh hay Màn che Vĩnh hằng"
+    },
+    "11": {
+      "issue": "Dịch từ '残渣' (tàn cặn, cặn bã) thành 'cặn bã' nghe mang sắc thái miệt thị sinh học, không phù hợp với văn cảnh tàn tích thế giới.",
+      "suggestion": "tàn tích / phần cặn còn lại"
+    },
+    "15": {
+      "issue": "Đại từ nhảy ngôi: Tên nhân vật 露克蕾西娅 ở các câu trước dịch là Lucrecia, câu này đổi thành Lucrèce.",
+      "suggestion": "Lucrecia"
+    },
+    "17": {
+      "issue": "Đại từ nhảy ngôi: Tên nhân vật 露克蕾西娅 dịch là Lucrèce, xưng hô 'em' với 'ngài' không đồng nhất với cách xưng hô ở các chương và các câu khác.",
+      "suggestion": "Lucrecia"
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi: Lại dùng tên Lucrèce.",
+      "suggestion": "Lucrecia"
+    },
+    "21": {
+      "issue": "Lỗi dịch cụm từ chỉ vị trí: '如果迷雾的尽头是亚空间呢？' -> '...Nếu cuối cùng của sương mù là Á Không Gian thì sao?' ngheượng và sai ngữ pháp tiếng Việt.",
+      "suggestion": "...Nếu tận cùng của sương mù là Á Không Gian thì sao?"
+    },
+    "43": {
+      "issue": "Dịch cụm '破铁锁' thành 'khóa sắt gỉ sét', nhưng từ gốc không có nghĩa gỉ sét (破 chỉ có nghĩa là rách/nát/cũ/hỏng/vô tích sự).",
+      "suggestion": "Đổi 'khóa sắt gỉ sét' thành 'ổ khóa sắt vô tích sự' hoặc 'ổ khóa sắt rởm'."
+    },
+    "45": {
+      "issue": "Câu dịch tiếng Việt 'Sức mạnh của đứa trẻ lớn, đáng tiếc là không thông minh' trúc trắc, sai ngữ pháp so với câu mang tính đùa vui/câu cửa miệng gốc.",
+      "suggestion": "Sửa thành 'Sức lực thì lớn, ngặt nỗi không thông minh' hoặc 'Đứa nhỏ sức lực thì lớn, ngặt nỗi không thông minh'."
+    }
+  }
+}

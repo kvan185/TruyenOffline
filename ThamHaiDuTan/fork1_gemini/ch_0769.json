@@ -1,0 +1,29 @@
+{
+  "id": 769,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Từ '费劲巴拉' (tốn nhiều công sức, chật vật) bên Trung là từ lóng/khẩu ngữ bình dân, dịch 'tốn công sức' ở bản dịch đôi chỗ làm mất đi sắc thái xuồng xã nhẹ của nhân vật, nhưng không sai nghĩa nặng. Tuy nhiên cụm 'tấm kén bảo hộ' ở [5] và 'căn hộ' ở [8] có sự lệch pha nhẹ trong việc dùng từ 'căn hộ' (公寓) cho một không gian cô lập mang tính siêu nhiên.",
+      "suggestion": "Có thể giữ nguyên vì không sai sót nghiêm trọng, hoặc điều chỉnh 'căn hộ' thành 'căn nhà' cho thống nhất với 'căn nhà nhỏ' ở [16]."
+    },
+    "23": {
+      "issue": "Dịch '惊人变化' thành 'thay đổi kinh hoàng' chưa chuẩn sắc thái văn cảnh khoa học viễn tưởng/huyền huyễn, nên dịch là 'kinh ngạc' hoặc 'choáng ngợp'.",
+      "suggestion": "Màn sương xám trắng mờ ảo bên ngoài cửa sổ đột ngột sụp đổ, \"phong cảnh\" tưởng chừng bất biến ấy trong một khoảnh khắc Planck đã biến thành một \"căn phòng\" sáng đèn, phong cách lộng lẫy, trông hoàn toàn lạc lõng so với khung cảnh căn hộ phía bên này cửa sổ, và đối diện cửa sổ, một quý bà xinh đẹp đang mở to đôi mắt kinh ngạc, dường như cũng bị choáng ngợp bởi sự thay đổi bất ngờ trước mắt."
+    },
+    "35": {
+      "issue": "Dịch '漂流之旅' thành 'lưu đày' làm sai nghĩa gốc của từ 'phiêu lưu/trôi dạt'.",
+      "suggestion": "Lenora nhìn thấy lớp rèm tràn ngập lưu quang đột ngột mở ra trước mắt mình — trong chuyến \"hành trình trôi dạt\" này, điều kinh ngạc và phi lý nhất đã xảy ra."
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

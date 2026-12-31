@@ -1,0 +1,81 @@
+{
+  "id": 3,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 104,
+  "auto_qc_count": 2,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'số lượng tạp dịch tăng đông đúc' lậm cấu trúc Hán, '洋洋洒洒' ở đây ý chỉ số lượng đông đảo, rải rác khắp nơi.",
+      "suggestion": "số lượng tạp dịch đông đảo"
+    },
+    "12": {
+      "issue": "Cụm 'từ trái phải, trước sau đều có đũa vươn tới' dịch chưa mượt, '斜前' là xiên phía trước.",
+      "suggestion": "từ bên trái, bên phải, đối diện và xiên phía trước đều có đũa vươn tới"
+    },
+    "22": {
+      "issue": "Dùng từ 'hủn' (chữ Hán là 荤) không thuần Việt và khó hiểu đối với độc giả phổ thông, nên dịch thoát nghĩa là 'thịt và hành tỏi' hoặc giữ nguyên 'mặn' tùy ngữ cảnh.",
+      "suggestion": "Lúc này, bên cạnh có người lạnh lùng lên tiếng: “Trước khi Khai Khiếu, chỉ kiêng đồ mặn.”"
+    },
+    "23": {
+      "issue": "Từ 'hủn' chưa được Việt hóa tốt trong ngữ cảnh này.",
+      "suggestion": "“Mặn chẳng phải là thịt sao?”"
+    },
+    "24": {
+      "issue": "Dùng từ 'quý gia tử đệ' và 'chữ hủn' hơi cứng nhắc, Hán Việt.",
+      "suggestion": "Chân Quan vẫn tiếp tục ăn, giọng điệu hơi mỉa mai: “Xem ngươi là con nhà quyền quý, vậy mà ngay cả quy tắc ăn mặn cũng không biết?”"
+    },
+    "25": {
+      "issue": "Cụm từ 'hủn tân hợp chỉ' lậm cấu trúc Hán, 'phía trước bên cạnh' lủng củng.",
+      "suggestion": "Bỗng nhiên, một vị tiểu tăng trẻ tuổi ngồi chếch phía trước, mày mắt thanh tú, mỉm cười nói: “Hủn tân vốn chỉ những thứ có mùi vị nồng đậm như hành, tỏi, không đặc chỉ thịt, nhưng gần trăm năm nay, thế nhân thường dùng chữ ‘mặn’ để thay thế cho thịt. Sư đệ không biết, thực là chuyện bình thường.”"
+    },
+    "26": {
+      "issue": "Lậm cấu trúc Hán ở một số cụm từ.",
+      "suggestion": "Mạnh Kỳ cảm kích gật đầu, vị tạp dịch tăng trẻ tuổi này tiếp tục nói: “Phật môn ta vốn chỉ cấm sát sinh và hủn tân, chứ không cấm ăn thịt. Về sau vì lòng từ bi nên mới dần cấm nốt. Nhưng Thiếu Lâm ta là đại tông võ đạo trong thiên hạ, đệ tử đa phần phải rèn luyện thân thể, nếu thiếu thịt, lại không có linh thảo đan dược bồi bổ, thì khó tránh khỏi tổn hại thân thể. Cho nên giới luật Thiếu Lâm có câu: Trước khi Khai Khiếu, đệ tử giữ ý nguyên thủy, chỉ kiêng hủn tân, chứ không được sát sinh.”"
+    },
+    "27": {
+      "issue": "Cụm từ 'đánh đấm thân thể' không phù hợp văn cảnh võ hiệp.",
+      "suggestion": "Thiếu Lâm là tông môn võ đạo Phật môn, chắc chắn phải cân nhắc tình trạng đệ tử ở giai đoạn rèn luyện thể xác, do đó mượn ý nguyên sơ của Phật môn để mở một con đường sống."
+    },
+    "31": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc Hán 'mạnh mẽ cầu giải'.",
+      "suggestion": "Hắn đang dựa vào việc thân thể này còn nhỏ tuổi, hoàn toàn có thể viện cớ chưa được người nhà dạy bảo để giả vờ hỏi thăm nhằm giải đáp thắc mắc."
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Dịch chưa chuẩn tên phái '僵尸拳' (Cương Thi Quyền) thành 'Xương Tử Quyền'.",
+      "suggestion": "Đổi 'Xương Tử Quyền' thành 'Cương Thi Quyền'."
+    },
+    "68": {
+      "issue": "Câu '师叔我可是无所不知' dịch là 'sư thúc ta không biết gì mới lạ' là dịch ngược nghĩa.",
+      "suggestion": "Đổi thành 'Sư thúc ta đây chính là cái gì cũng biết'."
+    },
+    "72": {
+      "issue": "Cụm '持剑六派，天下六擘' dịch thành 'Lục Phái Trì Kiếm, Lục Bại Thiên Hạ' là sai ý nghĩa và từ Hán Việt.; Cụm '外道六师各自留下的传承' dịch 'di truyền của Lục Sư Ngoại đạo' nghe không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "Đổi thành 'truyền thừa do Lục sư ngoại đạo để lại'."
+    },
+    "73": {
+      "issue": "Thủy Nguyệt庵 là am ni cô, không thể gọi là 'Tứ Đại Tự' nếu dịch máy móc, nhưng từ 'Am' trong Thủy Nguyệt Am đã rõ, tuy nhiên xét nguyên văn '佛门四寺' thì Thủy Nguyệt Am đứng vào danh sách寺 (tự/chùa), có thể châm chước. Tuy nhiên lỗi chính ở câu 75.",
+      "suggestion": ""
+    },
+    "83": {
+      "issue": "Dịch '传说' thành 'Truyền Thuyết' (viết hoa như danh từ riêng) là không đúng ngữ cảnh.",
+      "suggestion": "tương truyền"
+    },
+    "87": {
+      "issue": "Từ '延绵' tả hơi thở dài và liên tục, dịch 'dài dằng dặc' nghe hơi văn xuôi hiện đại/cứng.",
+      "suggestion": "dài lâu đều đặn"
+    },
+    "99": {
+      "issue": "Từ '销魂' để trong ngoặc kép 'tiêu' hồn gượng gạo, mất tự nhiên.",
+      "suggestion": "càng khiến người ta não nề xót xa"
+    }
+  }
+}

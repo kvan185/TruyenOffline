@@ -1,0 +1,105 @@
+{
+  "id": 89,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 8,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai từ '易筋锻骨篇' thành 'bài bản Dịch Cân Đốn Cốt' (phải là Dịch Cân Đột Cốt hoặc giữ nguyên phiên âm Hán Việt chuẩn là Dịch Cân Đoán Cốt / Dịch Cân Thối Cốt, và 'bài bản' nghe không hợp văn phong tiên hiệp).",
+      "suggestion": "Tuy có sự gia tăng ba thành uy lực nhờ vào thiên thư Dịch Cân Đoán Cốt"
+    },
+    "3": {
+      "issue": "Lỗi đánh máy/lẫn lộn từ ngữ: 'trái mặt bên trái'.",
+      "suggestion": "tựa như bên má trái của hắn tự đâm vào lòng bàn tay."
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung chưa dịch: 'vung戒 đao một cái'.",
+      "suggestion": "vung giới đao một cái"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung chưa dịch: 'lưỡi戒 đao'.",
+      "suggestion": "lưỡi giới đao"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung chưa dịch: 'lưỡi戒 đao'.",
+      "suggestion": "lưỡi giới đao"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Trung chưa dịch: 'lưỡi戒 đao'.",
+      "suggestion": "lưỡi giới đao"
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Từ 'quản hầu' Hán Việt ngược thứ tự, thông thường tiếng Việt dùng 'hầu quản' hoặc dịch thoát nghĩa.",
+      "suggestion": "nhiều nhất là cắt rách cổ họng, khiến hắn bị trọng thương!"
+    },
+    "20": {
+      "issue": "Dịch nhầm tên võ công “风神腿” (Phong Thần Thụ) thành Phong Thần Thác.",
+      "suggestion": "Phong Thần Cước"
+    },
+    "22": {
+      "issue": "Dùng từ “cướp công” nghe hiện đại và lậm converter đối với từ “抢攻” (cướp công/tấn công phủ đầu).",
+      "suggestion": "tấn công phủ đầu"
+    },
+    "24": {
+      "issue": "“đào vào Hãn Hải” dùng từ “đào” sai ngữ cảnh (phải là trốn chạy/chạy vào).",
+      "suggestion": "chạy vào Hãn Hải"
+    },
+    "25": {
+      "issue": "Sai tên công pháp “易筋锻骨篇” (Dịch Cân Đóng Cốt Thiên/Phần).",
+      "suggestion": "Dịch Cân Đoán Cốt Thiên"
+    },
+    "26": {
+      "issue": "Cụm “dưới lòng bàn tay” là dịch thô từ “掌上” (trong lòng bàn tay/dưới chưởng).",
+      "suggestion": "dưới chưởng"
+    },
+    "33": {
+      "issue": "“chín khiếu thiên sinh” dịch ngược nghĩa của “天生九窍” (chín khiếu bẩm sinh).",
+      "suggestion": "chín khiếu bẩm sinh"
+    },
+    "34": {
+      "issue": "Lỗi chính tả “đỗng khai”",
+      "suggestion": "đả thông"
+    },
+    "36": {
+      "issue": "Sai tên chiêu thức/vũ kỹ “冤魂十八拍” (Oan Hồn Thập Bát Phách - phách nghĩa là vỗ/đánh, không phải bại).",
+      "suggestion": "Oan Hồn Thập Bát Phách"
+    },
+    "37": {
+      "issue": "“kích động vô danh” là cấu trúc Hán Việt cứng nhắc.",
+      "suggestion": "vô cùng kích động"
+    },
+    "39": {
+      "issue": "“quan hệ không xa” là dịch thô từ “关系匪浅” (quan hệ không cạn/quan hệ sâu sắc).",
+      "suggestion": "quan hệ không cạn"
+    },
+    "47": {
+      "issue": "Câu 'Đáng giá là Thiên Thung Hoàn...' dùng từ 'Đáng giá' không phù hợp văn cảnh cảm thán, nên dùng 'Không hổ là' hoặc 'Xứng danh'.",
+      "suggestion": "\"Không hổ là Thiên Thung Hoàn...\""
+    },
+    "56": {
+      "issue": "Cụm 'từng ngôi như tinh thần' bị đảo lộn cấu trúc tiếng Việt, lậm văn phong Trung.",
+      "suggestion": "giống như từng ngôi sao sáng rực, rực rỡ thuần khiết"
+    },
+    "61": {
+      "issue": "Cụm 'đầu óc choáng váng' chưa lột tả hết cái rợn tóc gáy, đau đớn đến từ da đầu của '头皮发麻'. Đồng thời 'hỏa nhập ma' lậm cấu trúc Hán, thuần Việt nên là 'tẩu hỏa nhập ma'.",
+      "suggestion": "Mạnh Kỳ da đầu tê rần, cơn đau xé toạc từ tận linh hồn, gan như bị xé nát, đôi mắt tựa hồ đang bị ai đó moi sống ra. Nếu không có dược lực của “Thiên Thung Hoàn”, lúc này hắn e rằng đã rơi vào ảo giác, tẩu hỏa nhập ma."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'những thứ ấy旋即 tiêu tán' lọt chữ Hán '旋即'.",
+      "suggestion": "Nhưng chúng nhanh chóng tiêu tán, chỉ còn lại đôi mắt càng thêm đen thẳm, sâu thăm thẳm."
+    },
+    "74": {
+      "issue": "Còn sót chữ Hán; Cụm 'nước đến渠 thành' bị lọt chữ Hán '渠'.",
+      "suggestion": "Vốn dĩ hắn nhờ “Thiên Thung Hoàn” đã có khả năng nhất định để mở nhãn khiếu, sau nửa năm tu luyện “Dịch Cân Đột Cốt Thiên”, tự nhiên là nước chảy thành sông."
+    },
+    "77": {
+      "issue": "Lỗi lặp từ 'tạng phủ tạng' và câu văn lậm cấu trúc Hán ('nhãn khiếu tức là gan khiếu').",
+      "suggestion": "Hơn nữa, lợi ích của việc khai mở nhãn khiếu không chỉ có thế, mắt là khiếu của gan, nhãn khiếu cũng chính là can khiếu. Do đó, việc này đã rèn luyện cho gan, gan khí bùng phát, sinh sinh bất tức, khả năng hồi phục tăng lên rất nhiều, chân khí và sức mạnh cũng tăng thêm không ít. Đợi đến khi ngũ tạng lục phủ đều tu luyện hoàn thành, nguyên khí và tinh lực bí tàng tự nhiên sẽ mở ra."
+    },
+    "78": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt chữ Hán 'xa遁' và dịch sai tên chiêu thức '风神腿' (Phong Thần Thối thành Phong Thần Thác).",
+      "suggestion": "Mạnh Kỳ điều tức một lát, ổn định cảnh giới, vội vàng đứng dậy, lại lần nữa độn thổ rời đi, Phong Thần Thối giúp hắn trông vô cùng tiêu sái."
+    }
+  }
+}

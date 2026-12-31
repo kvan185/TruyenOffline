@@ -1,0 +1,33 @@
+{
+  "id": 421,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('bà Nữ Hộ Vệ' thay vì 'cô/ngài守门人' đã dùng ở các đoạn khác)",
+      "suggestion": "thưa守门人女士"
+    },
+    "22": {
+      "issue": "Dùng từ 'bà Nữ Hộ Vệ' không phù hợp với chức trách '守门人' (Người Giữ Cửa/Thủ Môn) trong bối cảnh thế giới này.",
+      "suggestion": "bà Người Giữ Cửa"
+    },
+    "30": {
+      "issue": "Dùng 'bà Người Giữ Cửa' ở đây lặp và chưa mượt so với ngữ cảnh quyền uy của nhân vật.",
+      "suggestion": "Thưa thủ lĩnh Người Giữ Cửa / Thưa Người Giữ Cửa"
+    },
+    "35": {
+      "issue": "Dịch 'vàng sôi' không đồng nhất với các câu trước dùng 'kim loại sôi' (沸金).",
+      "suggestion": "kim loại sôi"
+    },
+    "37": {
+      "issue": "Dịch 'vàng sôi' lặp lại lỗi không đồng nhất thuật ngữ với '沸金'.",
+      "suggestion": "kim loại sôi"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

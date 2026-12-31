@@ -1,0 +1,41 @@
+{
+  "id": 97,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 3,
+  "flagged_count": 8,
+  "flagged": {
+    "22": {
+      "issue": "Còn sót chữ Hán; Dùng từ Hán Việt 'đại举' chưa chuyển ngữ hoàn toàn.",
+      "suggestion": "Ma giáo phản công, đại cử đột kích vào trang ư?"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Cụm 'đôi mày黛' sai trật tự từ tính từ trong tiếng Việt.",
+      "suggestion": "Giang Chỉ Vi nhíu đôi mày ngài, lắc đầu đầy nghi hoặc:"
+    },
+    "29": {
+      "issue": "Thiếu từ phía sau 'tự nhiên hơn Mạnh Kỳ'.",
+      "suggestion": "Là đệ tử trực truyền xuất sắc nhất thế hệ này của Tẩy Kiếm Các, sự am hiểu của nàng về cảnh giới Ngoại Cảnh tự nhiên vượt trội hơn Mạnh Kỳ."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '浊 khí'.",
+      "suggestion": "“Không phải Cố Tiểu Tang.” Mạnh Kỳ thấy khói trắng tan đi, thở ra một hơi trọc khí, người nãy giờ tuy là nữ nhân, nhưng từ tình huống giao thủ một chiêu và giọng nói, tuyệt đối không phải Cố Tiểu Tang, mà phải là đồng đội của nàng."
+    },
+    "46": {
+      "issue": "Lỗi đánh máy dấu phẩy kép (,,) trong bản dịch tiếng Việt",
+      "suggestion": "\"Tiểu Tử, làm rất tốt...\""
+    },
+    "52": {
+      "issue": "Cụm 'nhìn về phía nhà mình' chưa thoát nghĩa chữ Hán '看着自家', có thể dịch mượt hơn là 'nhìn sang người của mình' hoặc 'nhìn về phía thuộc hạ'.",
+      "suggestion": "quay đầu nhìn về phía người của mình."
+    },
+    "62": {
+      "issue": "Bị sót ký tự gốc dẫn đến dấu phẩy thừa trước tên nhân vật Ảnh Sát.",
+      "suggestion": "Vân Đình Phong thu hồi ánh mắt, gật đầu: “Ảnh Sát, các ngươi có nhận định gì về kẻ địch?”"
+    },
+    "63": {
+      "issue": "Thiếu sót cụm từ chỉ người (bị cụt chủ ngữ ở vế '打扮的家伙')",
+      "suggestion": "Hắn cười hì hì nói: “La Thắng Y, Giang Chỉ Vi quả nhiên là nhân vật trong Nhân Bảng, thực sự đáng sợ, không thể khinh thường. Tên giả dạng ăn mặc kỳ quái kia cùng tiểu tình nhân của hắn cũng đáng để cao thủ chú ý một chút, một người bước chân kinh thần, một người thông thạo y lý và độc lý. Còn những kẻ khác, chẳng qua là gà đất chó sành.”"
+    }
+  }
+}

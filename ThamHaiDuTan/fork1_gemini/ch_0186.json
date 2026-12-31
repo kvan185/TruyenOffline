@@ -1,0 +1,45 @@
+{
+  "id": 186,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi chính tả đại từ/tên nhân vật: 叔叔 bị dịch thành Chúc",
+      "suggestion": "Chú cũng thật là..."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Đại từ xưng hô nhảy ngôi (em/cô ấy/chúng ta không đồng nhất trong câu nói của Duncan với Nina)",
+      "suggestion": "Đừng hỏi nhiều nữa, vết thương của Shirley chắc không đáng ngại đâu — con dẫn nó lên lầu tắm rửa thay đồ trước đi, có gì lát nữa ta giải thích."
+    },
+    "17": {
+      "issue": "Đại từ xưng hô chưa phù hợp với quan hệ tuổi tác (Shirley xưng em với Nina, nhưng đoạn trước Nina gọi tên trống không hoặc xưng em)",
+      "suggestion": "Cái đó... có gì ăn không... em muốn ăn chút gì đã..."
+    },
+    "19": {
+      "issue": "Đại từ xưng hô (chị/em không đồng nhất)",
+      "suggestion": "Hôm nay em nấu dư phần của một người... để em đi hâm lại cho em/chị ăn!"
+    },
+    "28": {
+      "issue": "Lỗi đánh máy/lẫn lộn từ trong câu thoại (Lâu lau nãy giờ)",
+      "suggestion": "Thuyền trưởng, thuyền trưởng! Lúc nãy tôi nghe Đầu Dê nói ngài lại mang đồ lên boong? Ngài lại mua từ..."
+    },
+    "43": {
+      "issue": "Thiếu từ do lỗi đánh máy ở bản gốc (**)",
+      "suggestion": "Một trong những Kẻ Truyền Đạo Tận Thế đột nhiên run rẩy cơ thể, hoặc giật nảy mình..."
+    },
+    "44": {
+      "issue": "Dùng từ 'dịu dàng' cho sóng biển ở cảnh giông bão/u ám chưa phù hợp văn cảnh",
+      "suggestion": "Sóng biển nhè nhẹ và gió biển lạnh buốt..."
+    },
+    "51": {
+      "issue": "Câu dịch 'Bộ não của tên giáo đồ này có vấn đề gì vậy?' mang đậm văn phong mạng hiện đại, chưa ra chất văn học",
+      "suggestion": "Tên giáo đồ này đầu óc có vấn đề à?!"
+    }
+  }
+}

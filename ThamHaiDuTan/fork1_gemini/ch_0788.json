@@ -1,0 +1,37 @@
+{
+  "id": 788,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Lọt tiếng nước ngoài 'Hóa out'",
+      "suggestion": "\"Thật tuyệt... Hóa ra Công Quán Alice lại là thế này,\""
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Sót tiếng Trung chưa dịch",
+      "suggestion": "\"Alice, đưa tấm bảng vẽ của con cho ta xem.\" Con bé sững người một lúc..."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung '凑'",
+      "suggestion": "Đúng lúc ấy, Alice cũng tò mò ghé sát lại, rúc đầu vào cạnh vai Duncan..."
+    },
+    "43": {
+      "issue": "Cấu trúc 'Rồi, họ cuối cùng cũng' lậm văn phong dịch máy, câu cứng nhắc.",
+      "suggestion": "Sau đó, cuối cùng họ cũng đến được đại sảnh chính của công quán."
+    },
+    "44": {
+      "issue": "Từ 'bốp, bốp' không phù hợp với âm thanh tiếng gõ cửa gỗ lớn từ ngoài vọng vào.",
+      "suggestion": "cốc, cốc."
+    },
+    "53": {
+      "issue": "Lỗi chính tả: 'nhẹ của像' (lọt tiếng Trung), cụm 'nhẹ của như lông vũ' bị sai ngữ pháp.",
+      "suggestion": "nhẹ như lông vũ"
+    },
+    "54": {
+      "issue": "Dùng 'Một mặt trời' thiếu mạo từ/từ chỉ lượng tự nhiên trong tiếng Việt.",
+      "suggestion": "Một vầng thái dương"
+    }
+  }
+}

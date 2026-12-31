@@ -1,0 +1,29 @@
+{
+  "id": 604,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Tên riêng Lucía chưa được khóa trong từ điển cần giữ nguyên là Lurexia hoặc dùng đúng tên đã xuất hiện trước đó, nhưng đề bài yêu cầu giữ nguyên tên trong từ điển. Ở đây bản gốc là 露克蕾西娅 (Lucia/Lucretia). Từ điển không khóa Lucía nên ta soát lại các chương trước, tên chuẩn là Lucretia hoặc Lurexia. Tuy nhiên theo ngữ cảnh tiếng Việt thường dịch là Lucretia hoặc Lurexia. Dù sao Lucía là tên khác.",
+      "suggestion": "Lucretia"
+    },
+    "18": {
+      "issue": "Tên riêng Lucía trùng lặp lỗi ở câu 2.",
+      "suggestion": "Lucretia"
+    },
+    "35": {
+      "issue": "Dịch sót tên riêng Rabbit thành tiếng Anh/giữ nguyên thay vì dùng tên đã khóa '拉比=Rabbi'.",
+      "suggestion": "Đổi 'Rabbit' thành 'Rabbi' ở các đoạn đối thoại của con thỏ."
+    },
+    "37": {
+      "issue": "Lỗi ngữ pháp tiếng Việt 'một gấu nhỏ'.",
+      "suggestion": "Đổi thành 'một con gấu nhỏ'."
+    },
+    "46": {
+      "issue": "Dịch chưa chuẩn tên giáo phái (黑暗教徒: tín đồ phái hắc ám / giáo phái hắc ám)",
+      "suggestion": "mặc dù hầu hết các tín đồ Hắc Ám đều quen với cách ăn mặc này"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 188,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Câu tiếng Việt bị đảo lộn cấu trúc và hiểu sai ý: 'những giáo phái có thể được coi là vật phẩm siêu phàm' (thực chất CN là 邪教徒的躯体 - thân xác của những tên giáo tà giáo vốn có thể coi là 'vật phẩm siêu phàm').",
+      "suggestion": "Duncan nhìn ba tên Kẻ Truyền Đạo Tận Thế đang điên cuồng với ánh mắt lạnh lẽo, khẽ giơ ngón tay — một ngọn lửa xanh biếc đột ngột bùng lên trên người một tên trong số đó. Ngọn lửa thiêu đốt thân xác vốn có thể coi là \"vật phẩm siêu phàm\" của tên giáo tà giáo này, khiến hắn bỗng hét to, co rúm lại trên nền đất, đồng thời cũng khiến những Kẻ Truyền Đạo Tận Thế khác phải im bặt."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'khiêu渎' (亵渎 - nhờn/xúc phạm/báng bổ) chưa được dịch sang tiếng Việt.",
+      "suggestion": "\"Lửa... lửa báng bổ...\" Một tên giáo đồ mở to mắt, ngay cả những kẻ cuồng tín theo đuổi Á Không Gian điên cuồng và không sợ đau đớn ấy, khi nhìn thấy ngọn lửa xanh lục cũng phải lộ ra vẻ sợ hãi. — \"Báng bổ, báng bổ... Đúng là thứ báng bổ!\""
+    },
+    "12": {
+      "issue": "Cụm từ 'bộ mặt nạ đó' không khớp với ngữ cảnh 'nói bộ sậu/lời lẽ đó' (那套说辞).",
+      "suggestion": "\"Chúng tôi đang đưa lịch sử trở lại quỹ đạo đúng!\" Ngay cả khi bị ngọn lửa ma quỷ đe dọa, đám Kẻ Truyền Đạo Tận Thế vẫn không quên lời lẽ quen thuộc ấy. Một tên trong số đó ngẩng cổ hét lớn: \"Khu phố 6... Khu phố 6 chỉ là một lần thử nghiệm thất bại, nhưng điều đó không tính là gì, không tính là gì...\""
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Cụm 'tên truyền đạo ấy' chưa khớp hoàn toàn với nhân vật Kẻ Truyền Đạo Tận Thế trong hệ thống danh pháp, và 'đổi người' nghe chưa tự nhiên bằng 'biến thành một con người khác'.",
+      "suggestion": "…Chúc ngài một ngày tốt lành, thưa thuyền trưởng,” kẻ truyền đạo ấy bỗng chốc như biến thành người khác, từ một tín đồ điên cuồng hóa thành một thị dân lịch thiệp. Hắn từ từ đứng dậy, lưng còng ngồi trên boong tàu, ánh mắt như vượt qua Duncan, quét qua con tàu Mất Tích to lớn và lạnh lẽo. “Ồ… vùng đất hứa, chiếc tàu hứa hẹn…"
+    }
+  }
+}

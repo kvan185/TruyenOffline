@@ -1,0 +1,17 @@
+{
+  "id": 598,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "27": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "Chú Duncan!"
+    },
+    "40": {
+      "issue": "Dùng từ ‘Bà ta’ dịch cho ‘她’ chưa phù hợp với ngữ cảnh ‘希琳’ (được miêu tả là một tinh linh nhỏ bé/thân thiện hoặc thiếu nữ), có thể dùng ‘cô ấy’.",
+      "suggestion": "Cô ấy gọi những kẻ xâm nhập là ‘ô uế’"
+    }
+  }
+}

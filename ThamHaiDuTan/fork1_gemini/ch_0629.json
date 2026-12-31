@@ -1,0 +1,41 @@
+{
+  "id": 629,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm từ ‘老看守’ (lão nhân coi giữ/người gác) thành ‘lão quản gia’.",
+      "suggestion": "vị lão nhân gác cửa"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc ‘凑’ trong câu dịch.",
+      "suggestion": "Cô ấy tò mò xích lại gần"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc ‘凑’ trong câu dịch.",
+      "suggestion": "Alice tò mò xích lại gần:"
+    },
+    "23": {
+      "issue": "Lỗi dấu câu lặp lại (?!.)",
+      "suggestion": "Cảng Gió Nhẹ đâu?! Một Cảng Gió Nhẹ lớn đến vậy mà đâu rồi?!"
+    },
+    "30": {
+      "issue": "Lọt tiếng Anh 'Uncle Duncan'",
+      "suggestion": "Chú Duncan"
+    },
+    "41": {
+      "issue": "Từ 'vốn luôn rộng lượng' dịch chưa chính xác nghĩa của '心很宽' (tâm rất rộng / vô tư, phóng khoáng, tâm hồn rộng mở không hay lo nghĩ). Ở đây ám chỉ tính cách vô tư, ngây ngô của búp bê Alice.",
+      "suggestion": "con búp bê vốn luôn vô tư này"
+    },
+    "49": {
+      "issue": "Dịch nhầm '龙骨' (long cốt / sống thuyền / xương sống tàu) thành 'xương rồng'.",
+      "suggestion": "mẫu “long cốt” tìm được"
+    },
+    "50": {
+      "issue": "Dịch nhầm '龙骨' (long cốt / sống thuyền) thành 'xương rồng'.",
+      "suggestion": "long cốt nguyên bản của Tàu Mất Tích"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 204,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "0": {
+      "issue": "Sai từ gốc bản Trung: 瞬移出本 (dịch thoát ý thành Thoát Thân Tức Thời, bỏ chữ 本 ý là phụ bản/bản đồ/khu vực)",
+      "suggestion": "Chương 204: Dịch chuyển tức thời ra khỏi phụ bản"
+    },
+    "13": {
+      "issue": "Dịch nhầm từ '窸窣' (sột soạt/xào xạc) thành 'lách cách' và '黏稠的**' bị che sao nhưng thực chất là 质 (chất)",
+      "suggestion": "Đồng thời, một âm thanh trầm thấp, sột soạt phát ra từ bóng tối gần đó... trồi lên từ một vũng chất nhầy đặc quánh."
+    },
+    "16": {
+      "issue": "Đại từ nhảy ngôi bất thường: lúc xưng hô 'cô/tôi', lúc lại dịch 'chúng tôi không nhận được tín hiệu cảnh báo từ ngài' (ngài/chúng tôi)",
+      "suggestion": "“……Chúng tôi không nhận được cảnh báo của cô, nên không có sự chuẩn bị đặc biệt nào,” Fanna bình thản nói, điều chỉnh nhịp thở của mình về trạng thái tối ưu, “Tuy nhiên…… Người Thủ Vệ luôn sẵn sàng.”"
+    },
+    "36": {
+      "issue": "Lỗi đánh máy/chính tả: 'thuyền trưởng ma' nên viết hoa là 'Thuyền Trưởng Ma' hoặc giữ nguyên 'thuyền trưởng ma' nhưng vế sau lặp từ 'bóng người' và 'thân ảnh' từ bản gốc.",
+      "suggestion": "Đổi 'thuyền trưởng ma' thành 'thuyền trưởng hồn ma' hoặc giữ văn phong trôi chảy hơn."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Trung '错愕地' vào câu tiếng Việt.",
+      "suggestion": "Fanna sững sờ ngẩng đầu lên, ngơ ngác nhìn thế giới đang mưa xối xả trong làn gió lạnh."
+    }
+  }
+}

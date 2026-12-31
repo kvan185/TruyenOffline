@@ -1,0 +1,45 @@
+{
+  "id": 795,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 4,
+  "flagged_count": 9,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tiêu đề chương '文明之躯' thành 'Thân Xá Văn Minh'",
+      "suggestion": "Thân Thể Văn Minh"
+    },
+    "7": {
+      "issue": "Cụm từ 'dài ngủ' sai ngữ pháp và nghĩa của '长眠' (giấc ngủ ngàn thu / giấc ngủ dài)",
+      "suggestion": "giấc ngủ ngàn thu"
+    },
+    "9": {
+      "issue": "Lặp lại lỗi dịch 'dài ngủ' cho từ '长眠'",
+      "suggestion": "giấc ngủ ngàn thu"
+    },
+    "29": {
+      "issue": "Cụm 'Động cơ nhảy vọt' dịch từ 跳跃引擎 (warp engine/hyperdrive trong bối cảnh khoa huyễn) nên dịch thoát ý hoặc chuẩn nghĩa khoa huyễn hơn như 'động cơ bước nhảy' hoặc 'động cơ siêu không gian'.",
+      "suggestion": "Động cơ siêu không gian khởi hành"
+    },
+    "39": {
+      "issue": "Câu tiếng Việt có lỗi lặp từ 'thế giới đang dần chìm xuống này' và cụm thừa từ '在这名为的“文明”巨人' -> 'trong cái gọi là người khổng lồ “văn minh”'.",
+      "suggestion": "Ánh nắng luân chuyển trong màn đêm dài, từng hạm đội đang lèo lái trên thế giới đang dần chìm xuống này, giống như những người khai phá thời thượng cổ khám phá các hòn đảo tối tăm, cầm rìu và đuốc trong rừng rậm, không ngừng chống lại bóng tối lan rộng và ngày càng sâu thẳm, khi người khổng lồ mang tên “văn minh” dần bước vào suy tàn, họ đang dốc hết sức để duy trì dòng máu chảy trong cơ thể người khổng lồ."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và tiếng Trung trong tên riêng (Tarán艾尔)",
+      "suggestion": "Tarán"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và tiếng Trung trong tên riêng (Tarán艾尔)",
+      "suggestion": "Tarán"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và tiếng Trung trong tên riêng (Tarán艾尔)",
+      "suggestion": "Tarán"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lỗi trộn tiếng Việt và tiếng Trung trong tên riêng (Tarán艾尔)",
+      "suggestion": "Tarán"
+    }
+  }
+}

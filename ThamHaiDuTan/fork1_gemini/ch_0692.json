@@ -1,0 +1,41 @@
+{
+  "id": 692,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Lucrecia (露克蕾西娅) bị dịch sai thành Lucía.",
+      "suggestion": "Lucrecia"
+    },
+    "14": {
+      "issue": "Dịch thô và sót cấu trúc ngoặc đơn (冷（认）静（命）).",
+      "suggestion": "nhanh chóng thở hắt ra một hơi trong sự bất đắc dĩ (đã buông xuôi)"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Dùng từ 'Vị người giữ bí mật chân lý' không tự nhiên, thừa từ 'Vị'.",
+      "suggestion": "Người giữ bí mật chân lý phủ chăn, bước đến bên bàn..."
+    },
+    "49": {
+      "issue": "Nhảy tên riêng: 'Lucrecia' ở câu 44 nhưng sang câu 49 lại thành 'Lucrèce'.",
+      "suggestion": "Nỗi nghi hoặc lập tức dâng lên trong lòng Lucrecia..."
+    },
+    "50": {
+      "issue": "Nhảy tên riêng: Dùng 'Lucrèce'.",
+      "suggestion": "...nói với Lucrecia..."
+    },
+    "51": {
+      "issue": "Dịch cứng nhắc '死死盯着' thành 'chết chóc dán mắt vào'.",
+      "suggestion": "Duncan vẫn trân trân dán mắt vào những đường nét lộn xộn..."
+    }
+  }
+}

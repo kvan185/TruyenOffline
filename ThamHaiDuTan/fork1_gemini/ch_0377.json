@@ -1,0 +1,49 @@
+{
+  "id": 377,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 10,
+  "flagged": {
+    "17": {
+      "issue": "Còn sót chữ Hán; 守门人 trước đó dịch là Người Thủ Vệ, ở đây dịch thành Người Giữ Cổng tạo sự bất nhất.",
+      "suggestion": "Người Thủ Vệ"
+    },
+    "25": {
+      "issue": "Dùng sai từ khóa đã khóa trong từ điển (守卫者 -> Người Thủ Vệ, bản dịch dùng Người Giữ Cổng).",
+      "suggestion": "Đừng nhìn thẳng vào Người Thủ Vệ!"
+    },
+    "35": {
+      "issue": "Cụm từ 'thở tấn công' lủng củng, thuần Việt hơn nên dùng 'đòn phun trào/hơi thở tấn công'.",
+      "suggestion": "Ở phía bên kia, con chó săn U Thúy đã chuẩn bị xong đợt tấn công bằng hơi thở tiếp theo."
+    },
+    "38": {
+      "issue": "Lỗi lặp từ và diễn đạt cứng: 'sọ đầu đã hoàn toàn vặn vẹo, xé toạc'.",
+      "suggestion": "Đầu gậy của Agatha phun ra ánh lửa chói lòa, một viên đạn bạc cỡ lớn đã bắn nát cái đầu vặn vẹo và rách toạc của người phụ nữ da trắng."
+    },
+    "39": {
+      "issue": "Cụm từ 'luồng thở U Thúy' không tự nhiên, tương tự lỗi ở câu 35.",
+      "suggestion": "Giây tiếp theo, cùng với việc thân xác không đầu của tên dị giáo gục xuống và bị bóng tối nuốt chửng, một luồng hơi thở U Thúy mang tính ăn mòn dữ dội cũng ầm ầm đánh trúng lưng Agatha."
+    },
+    "45": {
+      "issue": "Cụm từ 'đến cùng cực' dịch thừa nghĩa so với '更多了一丝无措' (thêm một chút lúng túng/bối rối), làm lệch sắc thái.",
+      "suggestion": "Sợ hãi trong mắt tên tà giáo cuối cùng càng thêm nồng đậm, trong nỗi sợ hãi ấy lại càng tăng thêm một tia bối rối."
+    },
+    "47": {
+      "issue": "Dùng từ 'Người canh cổng' chưa đồng bộ với danh xưng đã khóa 'Người Thủ Vệ' ở câu [40].",
+      "suggestion": "“Ngươi đang tìm thứ này sao?” Người Thủ Vệ trẻ tuổi bình thản lên tiếng."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '猛然' trong câu dịch tiếng Việt.",
+      "suggestion": "Giây tiếp theo, cô bỗng há to miệng—"
+    },
+    "49": {
+      "issue": "Dịch 幽邃猎犬 thành 'Hắc Cẩu U Sâu' (vừa sai nghĩa, vừa lệch tên định mức) và 幽邃吐息 thành 'hơi thở U Sâu'.",
+      "suggestion": "Một luồng u ám, đục ngầu và mang tính ăn mòn dữ dội, lập tức ngưng tụ trước mặt cô, rồi với khí thế và quỹ đạo y hệt như lúc nãy đã tấn công chính mình, lao thẳng trở lại phía con chó săn U Thúy bên cạnh lão già gầy gò!"
+    },
+    "50": {
+      "issue": "Dịch lặp lại lỗi tên gọi 幽邃恶魔/幽邃猎犬 thành 'quỷ U Sâu' và 'Hắc Cẩu U Sâu'.",
+      "suggestion": "Ác ma U Thúy kia bản năng nhận ra nguy hiểm, phản ứng gần như tức thì để né tránh, nhưng luồng u ám bị hoàn trả nguyên vẹn ấy lại giống như một quả đạn có mắt, đột ngột đổi hướng—nó xuyên chính xác vào đầu con chó săn U Thúy. Sau một khoảnh khắc trì hoãn ngắn ngủi, con quái vật được tạo nên từ đống xương cốt ấy nổ tung, văng vãi thành từng mảnh."
+    }
+  }
+}

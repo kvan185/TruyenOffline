@@ -1,0 +1,41 @@
+{
+  "id": 849,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "9": {
+      "issue": "Đại từ nhảy ngôi: 'Tôi tưởng anh đã rời đi rồi' (Zhou Ming nói với Lenora là nữ, gọi là 'anh' là sai ngôi)",
+      "suggestion": "Tôi tưởng cô đã rời đi rồi"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Dịch sót hoặc dịch sai từ '狂欢' (cuộc vui chơi/lễ hội) thành tiếng Trung nguyên bản '狂欢'.",
+      "suggestion": "tựa như một cuộc cuồng hoan cuối cùng"
+    },
+    "27": {
+      "issue": "Lọt tiếng Anh 'knight' vào câu văn tiếng Việt.",
+      "suggestion": "Nữ kỵ sĩ của tôi"
+    },
+    "40": {
+      "issue": "Cụm 'Sáng Thế Giới' không khớp với thế giới quan hoặc tên riêng chuẩn (世界之创 là Vết Nứt Thế Giới / Sáng Thế Chi Trương tùy bản dịch, nhưng ở đây là 'vết nứt của thế giới').",
+      "suggestion": "Thay Sáng Thế Giới thành Vết Nứt Thế Giới cho sát nghĩa và mượt."
+    },
+    "43": {
+      "issue": "Cụm 'Sáng Thế Giới' không khớp.",
+      "suggestion": "Thay Sáng Thế Giới thành Vết Nứt Thế Giới."
+    },
+    "46": {
+      "issue": "Cụm 'Sáng Thế Giới' không khớp, và 'tầm mắt liếc' nghe lậm cấu trúc Hán.",
+      "suggestion": "Sửa thành: '...dần bị Vết Nứt Thế Giới che khuất, còn trong khóe mắt cô, một khu phố khác lại lặng lẽ tan biến...'"
+    },
+    "48": {
+      "issue": "Câu 'kẻ thường ngày trông có vẻ cẩu thả này, hóa ra lại có lòng can đảm nhỏ bé đến bất ngờ' nghe cứng và Hán Việt.",
+      "suggestion": "Sửa thành: 'kẻ thường ngày tỏ ra vô tư lự ấy, hóa ra lá gan lại nhỏ bé đến bất ngờ.'"
+    },
+    "54": {
+      "issue": "'Thế giới đã hủy diệt' là dịch thô (bị động/tự động ngược nghĩa, vì thế giới bị hủy diệt).",
+      "suggestion": "Sửa thành: 'Và thế là, thế giới đã bị hủy diệt.' hoặc 'Và thế là, thế giới diệt vong.'"
+    }
+  }
+}

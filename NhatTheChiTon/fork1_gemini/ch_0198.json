@@ -1,0 +1,69 @@
+{
+  "id": 198,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 2,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'quèch' bị lỗi chính tả (có thể ý gõ nhầm chữ 'cạp' hoặc 'cấu').",
+      "suggestion": "cắn xé"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Còn sót một cụm chữ Hán chưa dịch: '布满了'.",
+      "suggestion": "đầy những"
+    },
+    "20": {
+      "issue": "Dùng từ 'bao tải' cho gói đồ của thư sinh nghe quá thô tục, không hợp ngữ cảnh cổ đại võ hiệp.",
+      "suggestion": "Gánh trên lưng chiếc bọc, Mạnh Kỳ khoác lên mình bộ dạng thư sinh đi tìm người thân..."
+    },
+    "22": {
+      "issue": "Từ 'Mi Bố' dịch âm từ Hán Việt '米铺' (cửa hàng gạo) không cần thiết, nên dịch nghĩa.",
+      "suggestion": "Biển hiệu “Cửa hàng gạo Hoán Hoa” hiện ra trước mắt..."
+    },
+    "23": {
+      "issue": "'Quản gia' chỉ người quản lý gia đình lớn, ở tiệm gạo dùng 'chưởng quỹ' hoặc 'chủ tiệm' chuẩn hơn; 'nhân viên' là từ hiện đại.",
+      "suggestion": "Lúc này trời vừa sáng sớm, Tề Chính Ngôn khoác chiếc trường bào màu xanh, mặt không biểu cảm đang chỉ bảo cho chưởng quỹ và tiểu nhị..."
+    },
+    "24": {
+      "issue": "Xưng hô 'Bác ca' sai nghĩa. 表哥 (biểu ca) là anh họ bên ngoại.",
+      "suggestion": "...nhiệt tình nói: “Biểu ca, em đến nương nhờ anh đây!”"
+    },
+    "27": {
+      "issue": "Lặp lại lỗi dùng 'quản gia và nhân viên' thay cho chưởng quỹ và tiểu nhị.",
+      "suggestion": "Chưởng quỹ và tiểu nhị thấy đó là biểu đệ của Tề chủ sự..."
+    },
+    "30": {
+      "issue": "Lại dịch nhầm '表哥' thành 'bác ca'.",
+      "suggestion": "“À đúng rồi, chúng ta xưng hô là biểu ca biểu đệ, không được để lộ sơ hở đâu.”"
+    },
+    "44": {
+      "issue": "Dịch sót tiếng Trung ‘表哥’ thành ‘Bác gia’, và sót cụm ‘强化著自己的称呼’ (nhấn mạnh cách xưng hô đang luyện tập).",
+      "suggestion": "“Biểu huynh, ngươi cũng chẳng coi trọng những thứ này, thu nhập dư ra coi như của hoạnh tài, ăn ngon mặc sướng là được.” Mạnh Kỳ tự nhủ phải củng cố lại cách xưng hô, để tránh khi ở bên ngoài gọi nhầm."
+    },
+    "47": {
+      "issue": "Dịch sai tên gia tộc ‘唐叶凌万’ (Đường, Diệp, Lăng, Vạn) thành ‘Đường, Diệt, Lăng, Vạn’ ở cả đoạn.",
+      "suggestion": "Phồn hoa náo nhiệt, có bốn đại thế gia: Đường, Diệp, Lăng, Vạn. Gia tộc Diệp và Lăng phụ thuộc vào họ Vương ở Chu Quận..."
+    },
+    "48": {
+      "issue": "Dịch ‘老头子’ (lão gia tử / ông già) thành ‘lão gia gia’ nghe rất ngô nghê.",
+      "suggestion": "“Một tháng trước, lão gia tử nhà Đường lâm bệnh nặng, không thể xử lý công việc..."
+    },
+    "51": {
+      "issue": "Dịch ‘光天化日’ thành ‘trời quang mây tạnh’ là sai nghĩa gốc (ban ngày ban mặt / giữa thanh thiên bạch nhật).",
+      "suggestion": "...nhưng võ công đặc biệt, không thể toàn lực thi triển giữa ban ngày ban mặt, nếu không dễ sinh nghi kỵ."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Lọt chữ ‘表弟’ nguyên văn chưa dịch, và cụm ‘tăng viện thủ’ lủng củng.",
+      "suggestion": "Mạnh Kỳ cười ha hả: “Chuyện nhỏ, những lần so đo sau này, để biểu đệ ta đây lo, khi gặp cường địch mà thực lực bề mặt của ngươi và sư thúc không giải quyết được, còn có thể mời phái tăng viện mà.”"
+    },
+    "56": {
+      "issue": "Dịch sai tên họ ‘叶’ (Diệp) thành ‘Diệt’, ‘李遂’ (Lý Toại) thành ‘Lý Tuệ’. Sai cụm ‘事态闹大’ (sự việc làm lớn chuyện) thành ‘sự việc lớn lên’.",
+      "suggestion": "...nhưng một đêm nọ bị khách khanh của gia tộc Diệp là ‘Quỷ Ảnh Kiếm’ Lý Toại cắt đứt gân tay gân chân, nhân chứng vật chứng đều đủ, người nhà Diệp lại nói chúng ta cố ý bịa đặt tội danh hãm hại, tìm người thân cận làm giả chứng, che chở cho Lý Toại. Sư thúc sợ làm lớn chuyện, kích động gia tộc Diệp và phái ta xung đột chính diện..."
+    },
+    "59": {
+      "issue": "Dịch sai ‘唐叶凌万’ thành ‘Đường, Diệt, Lăng, Vạn’.",
+      "suggestion": "Mạnh Kỳ gật đầu, rồi chuyển sang hỏi: “Thực lực của bốn đại thế gia Đường, Diệp, Lăng, Vạn thế nào?”"
+    }
+  }
+}

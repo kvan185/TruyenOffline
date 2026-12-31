@@ -1,0 +1,29 @@
+{
+  "id": 614,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "17": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'",
+      "suggestion": "Mối liên kết giữa hắn và \"bánh lái\" bị cắt đứt."
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'",
+      "suggestion": "Nhưng cảm nhận về toàn bộ con tàu truyền đến hắn vẫn không hề gián đoạn, hắn vẫn cảm nhận được con tàu đang gắn kết với mình — con tàu vẫn đang lướt nhanh trong bóng tối và sương mù vô tận, và trong không gian đen kịt bên ngoài mạn tàu, những cấu trúc khổng lồ trông như rễ cây và cành nhánh vẫn hiện hữu, không ngừng bay vút qua bốn phía."
+    },
+    "22": {
+      "issue": "Cụm 'đến tiến sâu vào khoang tàu' bị lặp từ và tối nghĩa so với '在前往通过船舱深处之前'.",
+      "suggestion": "trước khi tiến sâu vào khoang tàu"
+    },
+    "30": {
+      "issue": "Từ 'hỏa chủng' không sai nhưng trong ngữ cảnh văn học giả tưởng tiếng Việt, có thể dịch mượt hơn là 'ngọn lửa' hoặc giữ nguyên tùy hệ thống từ vựng.",
+      "suggestion": "Ngọn lửa đã châm ngòi cho chiếc đèn lồng"
+    },
+    "53": {
+      "issue": "Cụm 'trong bóng tối đầy kinh ngạc kia' làm lệch nghĩa gốc '惊人结构' (cấu trúc kinh người/kinh ngạc).",
+      "suggestion": "Đổi thành: cấu trúc kinh ngạc kéo dài cong vút trong bóng tối."
+    }
+  }
+}

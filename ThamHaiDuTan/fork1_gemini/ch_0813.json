@@ -1,0 +1,29 @@
+{
+  "id": 813,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Dùng từ 'lần' lặp và lủng củng ở vế trước: 'đến lần đầu tiên ngươi...'",
+      "suggestion": "Ngươi chỉ đến thời điểm trước khi nơi trú ẩn được xây dựng, lúc ngươi và các vị vua cổ xưa khác lần đầu tiên phát hiện ra 'ta'?"
+    },
+    "37": {
+      "issue": "Cụm 'đi bộ Linh Giới' nghe rất thô và cứng, không giống văn phong tiếng Việt (灵界行走 = hành tẩu Linh Giới hoặc bước chân vào Linh Giới).",
+      "suggestion": "Lần hành tẩu Linh Giới đầu tiên của Duncan diễn ra khi anh kích hoạt chiếc la bàn đồng thau đó — còn lần hành tẩu Linh Giới đầu tiên của Chu Minh diễn ra khi anh đẩy cánh cửa căn hộ độc thân, bước qua lớp sương mù dày đặc đó!"
+    },
+    "39": {
+      "issue": "Câu văn quá dài và lủng củng ở đoạn giữa 'thực chất không có khác biệt bản chất so với hai 'thi thể hóa thân' của Pland và Frost...'",
+      "suggestion": "Thực ra... những điều này anh đã lờ mờ nhận ra từ trước. Với tư cách là 'Chu Minh', anh đã nhận ra rằng cái gọi là 'bản thể' của mình trên Tàu Mất Tích thực chất không khác biệt về bản chất so với hai 'thi thể hóa thân' ở Pland và Frost. Anh nhận ra danh tính 'Duncan' mới chính là hóa thân đầu tiên mà anh sở hữu ở thế giới này, nhưng từ trước đến nay, anh chưa từng suy xét sâu hơn về ý nghĩa của điều đó —"
+    },
+    "47": {
+      "issue": "Câu này mang tính meme mạng hiện đại của Trung Quốc, dịch thẳng 'sinh viên thể dục' nghe ngang và không thuần Việt.",
+      "suggestion": "Trông cứ như học sinh thể chất đứng cạnh giáo viên, tư duy hoàn toàn lạc nhịp."
+    }
+  }
+}

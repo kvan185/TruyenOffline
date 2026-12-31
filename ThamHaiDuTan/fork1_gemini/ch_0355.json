@@ -1,0 +1,21 @@
+{
+  "id": 355,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "31": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Dịch nhầm đối tượng: '站在床铺旁边的老人' là lão quỷ (đang ngồi trên giường), nhưng bản dịch viết 'người đàn ông đứng bên cạnh giường' (đáng lẽ phải là Duncan hoặc lão quỷ ngồi chứ không phải đứng bên cạnh giường).",
+      "suggestion": "Duncan nhìn sâu vào người già đứng bên cạnh giường -> Duncan ánh mắt thâm trầm nhìn ông lão đang ngồi bên mép giường (hoặc tùy theo bối cảnh vị trí, nhưng gốc CN là Duncan nhìn lão già)."
+    },
+    "43": {
+      "issue": "Cụm 'trong lòng đường thủy' dịch từ '水路深处' chưa tự nhiên, có thể gây khó hiểu trong tiếng Việt.",
+      "suggestion": "Tôi có linh cảm không tốt, Quạ ở sâu dưới đường thủy lâu quá rồi"
+    }
+  }
+}

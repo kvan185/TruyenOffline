@@ -20,6 +20,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(BASE_DIR)
 RAW_DIR = os.path.join(BASE_DIR, "raw_chapters_clean")
 PASS1_DIR = os.path.join(BASE_DIR, "pass1_qwen")
+FORK1_DIR = os.path.join(BASE_DIR, "fork1_gemini")
 FINAL_DIR = os.path.join(BASE_DIR, "v2_final")
 WEB_DIR = os.path.join(BASE_DIR, "web_export")
 TERMS_PATH = os.path.join(BASE_DIR, "terms_master.json")
@@ -42,20 +43,60 @@ COMBINING_RE = re.compile(r"[\u0300-\u036f\u1ab0-\u1aff\u1dc0-\u1dff]")
 
 class KeyPool:
     def __init__(self, path: str):
-        with open(path, "r", encoding="utf-8") as f:
-            self.keys = [ln.strip() for ln in f if ln.strip() and not ln.strip().startswith("#")]
+        if not os.path.exists(path):
+            self.keys = []
+        else:
+            with open(path, "r", encoding="utf-8") as f:
+                self.keys = [ln.strip() for ln in f if ln.strip() and not ln.strip().startswith("#")]
         self.idx = 0
         self.dead = set()
+        self.verified = set()
+        self.last_used = {}
+        self.cooldown_until = {}
         self.lock = threading.Lock()
 
     def next_key(self):
+        while True:
+            soonest_wait = None
+            with self.lock:
+                now = time.time()
+                n = len(self.keys)
+                for _ in range(n):
+                    k = self.keys[self.idx % n]
+                    self.idx += 1
+                    if k in self.dead:
+                        continue
+                    cd = self.cooldown_until.get(k, 0.0)
+                    if cd <= now:
+                        return k
+                    wait = cd - now
+                    if soonest_wait is None or wait < soonest_wait:
+                        soonest_wait = wait
+                if self.alive_count_unlocked() == 0:
+                    raise RuntimeError("All keys exhausted or dead.")
+            if soonest_wait is not None and soonest_wait > 0:
+                time.sleep(min(soonest_wait, 10.0))
+
+    def alive_count_unlocked(self):
+        return len(self.keys) - len(self.dead)
+
+    def wait_and_stamp(self, key: str, min_interval: float, always_pace: bool = False):
         with self.lock:
-            for _ in range(len(self.keys)):
-                k = self.keys[self.idx % len(self.keys)]
-                self.idx += 1
-                if k not in self.dead:
-                    return k
-        raise RuntimeError("All keys exhausted or dead.")
+            is_ver = always_pace or (key in self.verified)
+            prev = self.last_used.get(key, 0.0)
+            now = time.time()
+            wait_s = max(0.0, (prev + min_interval) - now) if is_ver else 0.1
+            self.last_used[key] = now + wait_s
+        if wait_s > 0:
+            time.sleep(wait_s)
+
+    def mark_verified(self, key: str):
+        with self.lock:
+            self.verified.add(key)
+
+    def mark_cooldown(self, key: str, seconds: float = 65.0):
+        with self.lock:
+            self.cooldown_until[key] = time.time() + seconds
 
     def mark_dead(self, key: str):
         with self.lock:
@@ -75,6 +116,7 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
         attempts = max(1, pool.alive_count())
         for _ in range(attempts):
             key = pool.next_key()
+            pool.wait_and_stamp(key, min_interval=1.2, always_pace=True)
             payload = {
                 "model": model,
                 "messages": [
@@ -105,7 +147,7 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
                     pool.mark_dead(key)
                     continue
                 if e.code in (429, 500, 502, 503):
-                    time.sleep(0.5)
+                    pool.mark_cooldown(key, 65.0 if e.code == 429 else 10.0)
                     continue
                 raise RuntimeError(last_err)
             except Exception as e:
@@ -116,13 +158,14 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
 
 def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
     last_err = None
-    for round_wait in (0, 15, 30, 60, 90):
+    for round_wait in (0, 10, 25, 45, 75):
         if round_wait:
             time.sleep(round_wait)
         attempts = max(1, pool.alive_count())
         for _ in range(attempts):
-            time.sleep(1.2)  # Pace Gemini Free Tier RPM to avoid 429 bursts
             key = pool.next_key()
+            pool.wait_and_stamp(key, min_interval=1.2, always_pace=True)
+            pool.wait_and_stamp(key, min_interval=4.1)  # ~14.6 RPM per verified Free Tier key
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
             payload = {
                 "systemInstruction": {"parts": [{"text": sys_prompt}]},
@@ -140,15 +183,19 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
             try:
                 with urllib.request.urlopen(req, timeout=60) as resp:
                     res = json.loads(resp.read().decode("utf-8"))
+                pool.mark_verified(key)
                 return res["candidates"][0]["content"]["parts"][0]["text"]
             except urllib.error.HTTPError as e:
                 body = e.read().decode("utf-8", errors="replace")
                 last_err = f"HTTP {e.code}: {body[:200]}"
-                if e.code in (401, 403):
+                if e.code in (401, 403) or '"quota_limit_value": "0"' in body:
                     pool.mark_dead(key)
                     continue
                 if e.code in (429, 500, 502, 503):
-                    time.sleep(0.5)
+                    if "PerDay" in body or "per_day" in body.lower():
+                        pool.mark_dead(key)
+                        continue
+                    pool.mark_cooldown(key, 65.0 if e.code == 429 else 10.0)
                     continue
                 raise RuntimeError(last_err)
             except Exception as e:
@@ -240,7 +287,28 @@ def auto_qc(cn_lines, vi_lines):
     return issues
 
 
-def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: KeyPool, chunk_size: int, pass1_only: bool = False):
+def atomic_write_json(path: str, data: dict):
+    tmp = f"{path}.{os.getpid()}.{threading.get_ident()}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, path)
+
+
+def load_json_wait(path: str, max_wait_s: int = 900):
+    deadline = time.time() + max_wait_s
+    while True:
+        if os.path.exists(path):
+            try:
+                with open(path, encoding="utf-8") as f:
+                    return json.load(f)
+            except Exception:
+                pass
+        if time.time() >= deadline:
+            raise RuntimeError(f"Timed out waiting for {path}")
+        time.sleep(2.0)
+
+
+def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: KeyPool, chunk_size: int, pass1_only: bool = False, fork1_only: bool = False, fork2_only: bool = False):
     ch_path = os.path.join(RAW_DIR, f"ch_{ch_id:04d}.txt")
     if not os.path.exists(ch_path):
         return None
@@ -250,13 +318,22 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
         data = json.load(open(final_path, encoding="utf-8"))
         return {"id": ch_id, "lines": len(data["paragraphs"]), "status": "cached", "fixed": 0, "qc_left": len(data.get("qc_issues", []))}
 
+    f1_path = os.path.join(FORK1_DIR, f"ch_{ch_id:04d}.json")
+    if fork1_only and os.path.exists(f1_path):
+        f1_data = json.load(open(f1_path, encoding="utf-8"))
+        return {"id": ch_id, "lines": f1_data.get("lines", 0), "status": "cached_fork1", "fixed": f1_data.get("flagged_count", 0), "qc_left": f1_data.get("auto_qc_count", 0)}
+
+    p1_path = os.path.join(PASS1_DIR, f"ch_{ch_id:04d}.json")
+
     cn_lines = [ln.strip() for ln in open(ch_path, encoding="utf-8") if ln.strip()]
     matched = {k: v for k, v in terms.items() if any(k in ln for ln in cn_lines)}
     glossary_str = ", ".join(f"{k}={v}" for k, v in matched.items()) or "周铭=Chu Minh, 邓肯=Duncan"
 
     # Step 1: Pass 1 (qwen/qwen3.8-27b)
-    p1_path = os.path.join(PASS1_DIR, f"ch_{ch_id:04d}.json")
-    if os.path.exists(p1_path):
+    if fork1_only or fork2_only:
+        p1_data = load_json_wait(p1_path, max_wait_s=3600)
+        vi_lines = [p["vi"] for p in p1_data["paragraphs"]]
+    elif os.path.exists(p1_path):
         p1_data = json.load(open(p1_path, encoding="utf-8"))
         vi_lines = [p["vi"] for p in p1_data["paragraphs"]]
     else:
@@ -282,38 +359,67 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
             "qc_issues": auto_qc(cn_lines, vi_lines),
             "paragraphs": [{"id": i, "cn": c, "vi": v} for i, (c, v) in enumerate(zip(cn_lines, vi_lines))],
         }
-        with open(p1_path, "w", encoding="utf-8") as f:
-            json.dump(p1_data, f, ensure_ascii=False, indent=2)
+        atomic_write_json(p1_path, p1_data)
 
     if pass1_only:
         return {"id": ch_id, "lines": len(cn_lines), "status": "pass1", "fixed": 0, "qc_left": len(p1_data["qc_issues"])}
 
     # Step 2: Auto-QC + Fork 1 (Gemini 3.5 Flash-Lite) flagging
-    flagged = {}
-    for iss in auto_qc(cn_lines, vi_lines):
-        flagged[iss["id"]] = {"issue": iss["issue"], "suggestion": ""}
+    if fork2_only:
+        f1_data = load_json_wait(f1_path, max_wait_s=3600)
+        flagged = {int(k): v for k, v in f1_data.get("flagged", {}).items()}
+    elif os.path.exists(f1_path):
+        f1_data = json.load(open(f1_path, encoding="utf-8"))
+        flagged = {int(k): v for k, v in f1_data.get("flagged", {}).items()}
+    else:
+        flagged = {}
+        auto_issues = auto_qc(cn_lines, vi_lines)
+        for iss in auto_issues:
+            flagged[iss["id"]] = {"issue": iss["issue"], "suggestion": ""}
 
-    sys_fork1 = (
-        "Bạn là Tổng Biên Tập văn học tiếng Việt. Soi từng cặp [CN] và [VI].\n"
-        "CHỈ ghi chú các dòng THỰC SỰ CÓ LỖI: sai/thiếu nghĩa, câu cứng/lậm cấu trúc Hán, đại từ nhảy ngôi, lọt tiếng Anh, lỗi chính tả.\n"
-        f"TUYỆT ĐỐI KHÔNG bắt lỗi hoặc đòi đổi các tên riêng đã khóa trong từ điển: {glossary_str}.\n"
-        "Dòng nào đã mượt sẵn thì BỎ QUA.\n"
-        'Trả về JSON: {"notes": [{"id": 0, "issue": "...", "suggestion": "..."}]}'
-    )
-    for start_i in range(0, len(cn_lines), 20):
-        sub_pairs = "\n".join(
-            f"[{i}] CN: {cn_lines[i]}\n    VI: {vi_lines[i]}"
-            for i in range(start_i, min(start_i + 20, len(cn_lines)))
+        sys_fork1 = (
+            "Bạn là Tổng Biên Tập văn học tiếng Việt. Soi từng cặp [CN] và [VI].\n"
+            "CHỈ ghi chú các dòng THỰC SỰ CÓ LỖI: sai/thiếu nghĩa, câu cứng/lậm cấu trúc Hán, đại từ nhảy ngôi, lọt tiếng Anh, lỗi chính tả.\n"
+            f"TUYỆT ĐỐI KHÔNG bắt lỗi hoặc đòi đổi các tên riêng đã khóa trong từ điển: {glossary_str}.\n"
+            "Dòng nào đã mượt sẵn thì BỎ QUA.\n"
+            'Trả về JSON: {"notes": [{"id": 0, "issue": "...", "suggestion": "..."}]}'
         )
-        raw_g = call_gemini(gemini_pool, MODEL_FORK1_GEMINI, sys_fork1, sub_pairs)
-        for n in extract_json_notes(raw_g):
-            nid = n["id"]
-            if 0 <= nid < len(cn_lines):
-                if nid in flagged:
-                    flagged[nid]["issue"] += "; " + n.get("issue", "")
-                    flagged[nid]["suggestion"] = n.get("suggestion", "")
-                else:
-                    flagged[nid] = {"issue": n.get("issue", ""), "suggestion": n.get("suggestion", "")}
+        for start_i in range(0, len(cn_lines), 20):
+            sub_pairs = "\n".join(
+                f"[{i}] CN: {cn_lines[i]}\n    VI: {vi_lines[i]}"
+                for i in range(start_i, min(start_i + 20, len(cn_lines)))
+            )
+            raw_g = ""
+            if gemini_pool is not None and gemini_pool.alive_count() > 0:
+                try:
+                    raw_g = call_gemini(gemini_pool, MODEL_FORK1_GEMINI, sys_fork1, sub_pairs)
+                except Exception:
+                    raw_g = ""
+            if not raw_g and groq_pool is not None and groq_pool.alive_count() > 0:
+                raw_g = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_fork1, sub_pairs)
+            if not raw_g:
+                raise RuntimeError("Fork 1 failed: both Gemini and Groq pools unavailable.")
+            for n in extract_json_notes(raw_g):
+                nid = n["id"]
+                if 0 <= nid < len(cn_lines):
+                    if nid in flagged:
+                        flagged[nid]["issue"] += "; " + n.get("issue", "")
+                        flagged[nid]["suggestion"] = n.get("suggestion", "")
+                    else:
+                        flagged[nid] = {"issue": n.get("issue", ""), "suggestion": n.get("suggestion", "")}
+
+        f1_data = {
+            "id": ch_id,
+            "model_fork1": MODEL_FORK1_GEMINI,
+            "lines": len(cn_lines),
+            "auto_qc_count": len(auto_issues),
+            "flagged_count": len(flagged),
+            "flagged": {str(k): v for k, v in sorted(flagged.items())},
+        }
+        atomic_write_json(f1_path, f1_data)
+
+    if fork1_only:
+        return {"id": ch_id, "lines": len(cn_lines), "status": "fork1", "fixed": len(flagged), "qc_left": f1_data.get("auto_qc_count", 0)}
 
     # Step 3: Fork 2 (openai/gpt-oss-120b) targeted rewrite ONLY on flagged lines
     fixed_count = 0
@@ -390,7 +496,12 @@ def compile_exports(start_id: int, end_id: int):
     viet_parts = []
     qc_summary = []
 
-    for ch_id in range(start_id, end_id + 1):
+    # Always build manifest.json across ALL completed v2_final chapters (1..851) so partial batch runs never wipe earlier chapters
+    all_final_files = sorted(f for f in os.listdir(FINAL_DIR) if f.startswith("ch_") and f.endswith(".json"))
+    all_final_ids = [int(f.split("_")[1].split(".")[0]) for f in all_final_files]
+    scan_ids = all_final_ids if all_final_ids else list(range(start_id, end_id + 1))
+
+    for ch_id in scan_ids:
         fp = os.path.join(FINAL_DIR, f"ch_{ch_id:04d}.json")
         if not os.path.exists(fp):
             continue
@@ -409,14 +520,15 @@ def compile_exports(start_id: int, end_id: int):
         with open(os.path.join(WEB_DIR, f"ch_{ch_id:04d}.json"), "w", encoding="utf-8") as f:
             json.dump(web_ch, f, ensure_ascii=False, indent=2)
 
-        # J2 Prime suong format: 【title】 + 1 blank line between pairs
-        sn_lines = [f"【{title_vi}】"]
-        vi_lines = [f"【{title_vi}】"]
-        for p in data["paragraphs"][1:]:
-            sn_lines.append(f"{p['cn']}\n{p['vi']}")
-            vi_lines.append(p["vi"])
-        songngu_parts.append("\n\n".join(sn_lines))
-        viet_parts.append("\n\n".join(vi_lines))
+        if start_id <= ch_id <= end_id:
+            # J2 Prime suong format: 【title】 + 1 blank line between pairs
+            sn_lines = [f"【{title_vi}】"]
+            vi_lines = [f"【{title_vi}】"]
+            for p in data["paragraphs"][1:]:
+                sn_lines.append(f"{p['cn']}\n{p['vi']}")
+                vi_lines.append(p["vi"])
+            songngu_parts.append("\n\n".join(sn_lines))
+            viet_parts.append("\n\n".join(vi_lines))
 
         if data.get("qc_issues"):
             qc_summary.append({"id": ch_id, "issues": data["qc_issues"]})
@@ -430,11 +542,12 @@ def compile_exports(start_id: int, end_id: int):
     with open(os.path.join(WEB_DIR, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-    tag = f"{start_id}_{end_id}Ch"
-    with open(os.path.join(BASE_DIR, f"Tham_Hai_Du_Tan_{tag}_SongNgu.txt"), "w", encoding="utf-8") as f:
-        f.write("\n\n".join(songngu_parts) + "\n")
-    with open(os.path.join(BASE_DIR, f"Tham_Hai_Du_Tan_{tag}_Viet.txt"), "w", encoding="utf-8") as f:
-        f.write("\n\n".join(viet_parts) + "\n")
+    if songngu_parts:
+        tag = f"{start_id}_{end_id}Ch"
+        with open(os.path.join(BASE_DIR, f"Tham_Hai_Du_Tan_{tag}_SongNgu.txt"), "w", encoding="utf-8") as f:
+            f.write("\n\n".join(songngu_parts) + "\n")
+        with open(os.path.join(BASE_DIR, f"Tham_Hai_Du_Tan_{tag}_Viet.txt"), "w", encoding="utf-8") as f:
+            f.write("\n\n".join(viet_parts) + "\n")
 
     report = {
         "range": f"{start_id}-{end_id}",
@@ -454,19 +567,22 @@ def main():
     ap.add_argument("--chunk-size", type=int, default=15)
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--pass1-only", action="store_true", help="Only run Pass 1 (Groq) without Gemini/Fork 2")
+    ap.add_argument("--fork1-only", action="store_true", help="Only run Fork 1 (Gemini flagging) on existing/incoming Pass 1 chapters")
+    ap.add_argument("--fork2-only", action="store_true", help="Only run Fork 2 (Groq gpt-oss-120b) on chapters that already have Pass 1 + Fork 1")
     args = ap.parse_args()
 
     os.makedirs(PASS1_DIR, exist_ok=True)
+    os.makedirs(FORK1_DIR, exist_ok=True)
     os.makedirs(FINAL_DIR, exist_ok=True)
     terms = json.load(open(TERMS_PATH, encoding="utf-8"))
-    groq_pool = KeyPool(GROQ_KEYS_PATH)
-    gemini_pool = None if args.pass1_only else KeyPool(GEMINI_KEYS_PATH)
+    groq_pool = None if args.fork1_only else KeyPool(GROQ_KEYS_PATH)
+    gemini_pool = None if (args.pass1_only or args.fork2_only) else KeyPool(GEMINI_KEYS_PATH)
 
     done = 0
     failed = []
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
         futs = {
-            ex.submit(process_chapter, ch_id, terms, groq_pool, gemini_pool, args.chunk_size, args.pass1_only): ch_id
+            ex.submit(process_chapter, ch_id, terms, groq_pool, gemini_pool, args.chunk_size, args.pass1_only, args.fork1_only, args.fork2_only): ch_id
             for ch_id in range(args.start, args.end + 1)
         }
         for fut in as_completed(futs):
@@ -475,11 +591,12 @@ def main():
                 res = fut.result()
                 done += 1
                 if res:
-                    print(f"[{done}/{args.end - args.start + 1}] Ch.{res['id']:03d} ({res['status']}): {res['lines']} lines, fixed={res['fixed']}, qc_left={res['qc_left']}", flush=True)
+                    label = "flagged" if args.fork1_only else "fixed"
+                    print(f"[{done}/{args.end - args.start + 1}] Ch.{res['id']:03d} ({res['status']}): {res['lines']} lines, {label}={res['fixed']}, qc_left={res['qc_left']}", flush=True)
             except Exception as e:
                 failed.append({"id": ch_id, "error": str(e)})
                 print(f"[ERR] Ch.{ch_id:03d}: {e}", flush=True)
-            if done % 20 == 0:
+            if not args.pass1_only and not args.fork1_only and done % 20 == 0:
                 compile_exports(args.start, args.end)
 
     # Auto-recover any failed chapters sequentially (--workers 1) before final compile
@@ -489,15 +606,22 @@ def main():
             ch_id = item["id"]
             try:
                 time.sleep(5)
-                res = process_chapter(ch_id, terms, groq_pool, gemini_pool, args.chunk_size, args.pass1_only)
+                res = process_chapter(ch_id, terms, groq_pool, gemini_pool, args.chunk_size, args.pass1_only, args.fork1_only, args.fork2_only)
                 if res:
                     print(f"[RECOVERED] Ch.{res['id']:03d}: {res['lines']} lines, fixed={res['fixed']}, qc_left={res['qc_left']}", flush=True)
             except Exception as e:
                 still_failed.append({"id": ch_id, "error": str(e)})
         failed = still_failed
 
-    rep = compile_exports(args.start, args.end)
-    print(f"COMPLETED: compiled={rep['compiled_chapters']}, qc_left={rep['chapters_with_qc_left']}, failed={len(failed)}", flush=True)
+    if args.pass1_only:
+        p1_count = len([f for f in os.listdir(PASS1_DIR) if f.startswith("ch_") and f.endswith(".json")])
+        print(f"COMPLETED PASS 1: total_pass1={p1_count}, failed={len(failed)}", flush=True)
+    elif args.fork1_only:
+        f1_count = len([f for f in os.listdir(FORK1_DIR) if f.startswith("ch_") and f.endswith(".json")])
+        print(f"COMPLETED FORK 1: total_fork1={f1_count}, failed={len(failed)}", flush=True)
+    else:
+        rep = compile_exports(args.start, args.end)
+        print(f"COMPLETED: compiled={rep['compiled_chapters']}, qc_left={rep['chapters_with_qc_left']}, failed={len(failed)}", flush=True)
     if failed:
         with open(os.path.join(BASE_DIR, "failed_chapters.json"), "w", encoding="utf-8") as f:
             json.dump(failed, f, ensure_ascii=False, indent=2)

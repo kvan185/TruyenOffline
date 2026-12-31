@@ -1,0 +1,53 @@
+{
+  "id": 197,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 7,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '出息' trong bản dịch.",
+      "suggestion": "tiền đồ"
+    },
+    "10": {
+      "issue": "Từ 'umami' là từ hiện đại mượn từ tiếng Nhật, không phù hợp với văn cảnh võ hiệp cổ trang.",
+      "suggestion": "Vị tươi ngon đậm đà"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '奇石' và dịch cứng cụm từ.",
+      "suggestion": "Nghe nói kỳ thạch ngoài trời từng thất lạc một lần..."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '奇石' và cấu trúc Hán Việt.",
+      "suggestion": "“Đúng vậy, sau đó nhờ một vị kiếm khách Tây Lương giúp đỡ, mới đoạt lại được kỳ thạch ngoài trời từ tay La Giáo.”"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '奇石'.",
+      "suggestion": "“Có thể đoạt lại kỳ thạch ngoài trời từ tay La Giáo..."
+    },
+    "45": {
+      "issue": "Dịch chưa thoát nghĩa '置空使' (Trí Không Sử - một chức vụ trong La Giáo).",
+      "suggestion": "Trí Không Sử của La Giáo không phải là hạng dễ đối phó."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Dịch sai phiên âm '逍遥剑' (Tiêu Dao Kiếm) thành 'Tùy Diêu Kiếm', và lọt chữ Hán '奇石'.",
+      "suggestion": "“Hắn tự xưng là ‘Tiêu Dao Kiếm’, giang hồ vô danh tiểu tốt. Sau sự việc này, Hoa Luân của Tăng Hiền Môn khen hắn có phong thái quân tử, nghĩa khí hào sảng, rõ ràng có cơ hội quan sát kỳ thạch ngoài trời ba ngày mà lại phiêu nhiên rời đi, vì vậy ở Tam Sơn Tứ Thủy, người ta đều gọi hắn là ‘Quân Tử Kiếm’.”"
+    },
+    "53": {
+      "issue": "Dịch nửa Hán Việt nửa thuần Việt 'bán Lôi Thần chi thể'.",
+      "suggestion": "Có nó, ta cứ như có thể chất bán Lôi Thần..."
+    },
+    "62": {
+      "issue": "Từ '事物' (sự vật) trong ngữ cảnh này bị dịch sai thành 'những thứ', trong cổ phong/võ hiệp nên dùng 'vật phẩm' hoặc 'đồ vật'.",
+      "suggestion": "Hóa ra hắn chỉ là hồi quang phản chiếu mới trèo lên được boong thuyền, chưa kịp được ai phát hiện đã trút hơi thở cuối cùng... Mạnh Kỳ cúi người xuống, kiểm tra đồ vật trên người công tử họ Đường."
+    }
+  }
+}

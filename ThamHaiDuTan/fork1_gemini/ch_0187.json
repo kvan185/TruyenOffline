@@ -1,0 +1,17 @@
+{
+  "id": 187,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "16": {
+      "issue": "Dịch sai từ gốc '方舟' thành 'Con Tàu Nô-ê' (Noah's Ark), trong khi bối cảnh này là '方舟' (phương châu/con thuyền lớn) của Á Không Gian.",
+      "suggestion": "方舟的领航者 -> người dẫn đường cho Con Thuyền!"
+    },
+    "31": {
+      "issue": "Lỗi chính tả do ký tự lạ '飘**在'",
+      "suggestion": "trôi nổi giữa"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 328,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi chính tả tên phố: 'Phố Lửa Lửa' lặp từ",
+      "suggestion": "Phố Lò Sưởi"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '循'",
+      "suggestion": "Anh theo dõi âm thanh, thấy bóng dáng cha mình hiện ra trên boong dưới màn đêm."
+    },
+    "39": {
+      "issue": "Dùng từ 'Sau này' chưa chuẩn nghĩa với '我之后' (Lát nữa/Chốc nữa)",
+      "suggestion": "Lát nữa tôi sẽ sai Ai đưa ngươi trở về, ngươi dẫn theo đội của mình, chờ lệnh gần Frost..."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '酝酿' chưa dịch ở đoạn 'dường như đang 酝酿 một cơn bão'.",
+      "suggestion": "dường như đang ấp ủ một cơn bão"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '借着' chưa dịch ở đoạn 'Morris bước tới hai bước, 借着 ánh sáng...'.",
+      "suggestion": "Morris bước lên hai bước, nương theo ánh sáng từ đèn gas..."
+    }
+  }
+}

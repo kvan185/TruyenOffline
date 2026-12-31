@@ -1,0 +1,49 @@
+{
+  "id": 478,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ nhảy ngôi và lẫn lộn nhân vật: bản gốc dùng Duncan (邓肯), bản dịch giữ nguyên Duncan nhưng ở câu 9 lại đổi thành Chu Minh (đây là lỗi dịch giả nhầm lẫn tên nhân vật giữa các chương/nền tảng khác nhau).",
+      "suggestion": "Duncan"
+    },
+    "9": {
+      "issue": "Lỗi tên nhân vật: bản gốc là 邓肯 (Duncan), bản dịch dịch thành Chu Minh.",
+      "suggestion": "Duncan"
+    },
+    "12": {
+      "issue": "Lỗi tên nhân vật: bản gốc là 邓肯 (Duncan), bản dịch dịch thành Chu Minh.",
+      "suggestion": "Duncan"
+    },
+    "13": {
+      "issue": "Lỗi lặp từ và cứng nhắc: 'cảnh phong cảnh hùng vĩ'.",
+      "suggestion": "cảnh sắc hùng vĩ, choáng ngợp"
+    },
+    "14": {
+      "issue": "Lỗi đại từ: 'giúp Duncan tìm được' trong khi câu 12-13 dịch là Chu Minh, cần đồng nhất tên nhân vật.",
+      "suggestion": "giúp Duncan tìm được"
+    },
+    "15": {
+      "issue": "Dịch chưa sát từ '倒悬丛林': 'rừng đảo ngược' nghe chưa mượt bằng 'rừng treo ngược' đã dùng ở câu 7.",
+      "suggestion": "rừng \"treo ngược\""
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '冷静' trong bản dịch tiếng Việt.",
+      "suggestion": "Cô không biết nên thán phục thuyền trưởng Duncan vẫn có thể giữ bình tĩnh trong tình huống này"
+    },
+    "46": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'ông' trong cùng một ngữ cảnh.",
+      "suggestion": "Thay 'ông' bằng 'anh' cho thống nhất với các câu trước và sau."
+    },
+    "47": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'ông' trong cùng một ngữ cảnh.",
+      "suggestion": "Thay 'ông' bằng 'anh' cho thống nhất."
+    },
+    "53": {
+      "issue": "Cụm 'vị người bảo vệ thành bang' bị lặp từ loại và cứng nhắc.",
+      "suggestion": "Sửa thành 'vị người giữ gìn thành bang' hoặc 'vị thủ hộ giả thành bang'."
+    }
+  }
+}

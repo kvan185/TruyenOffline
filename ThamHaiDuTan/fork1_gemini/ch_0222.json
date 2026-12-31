@@ -1,0 +1,45 @@
+{
+  "id": 222,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ xưng hô không nhất quán (nàng -> cô)",
+      "suggestion": "Đổi 'cô' thành 'nàng' vì các đoạn trước đều dùng 'nàng'."
+    },
+    "18": {
+      "issue": "Dùng từ 'bóng ma' (thường chỉ hồn ma người chết) cho thần linh",
+      "suggestion": "Huyễn ảnh của nữ thần / Thần tích của nữ thần"
+    },
+    "19": {
+      "issue": "Đại từ xưng hô không nhất quán (nàng -> cô, ở đây lặp lại 'tôi')",
+      "suggestion": "Thống nhất đại từ xưng hô của Fanna."
+    },
+    "22": {
+      "issue": "Cụm '仿佛直接植入大脑般进入了她的思绪' dịch thừa và lủng củng, lặp từ ý nghĩa 'vào não' và 'vào tư duy'.",
+      "suggestion": "Như thể được cấy thẳng vào đại não, len lỏi vào dòng suy nghĩ của cô—"
+    },
+    "25": {
+      "issue": "Chữ '动**' trong bản gốc bị lỗi font, bản dịch VI thoát ý nhưng cấu trúc câu đoạn đầu hơi dài dòng.",
+      "suggestion": "Nhưng lời của Fanna chưa kịp dứt thì ảo ảnh đại dương sâu thẳm xung quanh cô bỗng rung chuyển dữ dội."
+    },
+    "37": {
+      "issue": "Dùng 'bùa chú' ở đây không mượt bằng 'phù văn' đã dùng ở câu 28.",
+      "suggestion": "Ngọn lửa nhảy múa trên cây nến khắc phù văn, từ lúc nào đã nhuốm một tầng sắc xanh lục u ám."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ xưng hô 'cô/tôi' ở các câu trước sang 'ngươi/ta' không đồng, nhân vật Fanna và Duncan ở phân đoạn này xưng hô 'tôi - anh' hoặc 'cô - tôi' tùy đoạn, cần giữ thống nhất.",
+      "suggestion": "Lại là anh kéo tôi vào giấc mơ sao?"
+    },
+    "46": {
+      "issue": "Đại từ 'Ngươi/ta' lạc điệu với văn phong chung trong hội thoại hiện đại giữa hai nhân vật.",
+      "suggestion": "Cô vẫn đang ở thế giới thực, điểm này không cần lo lắng... cho nên tôi mạnh mẽ khuyên cô đừng lại nhảy bổ tới như lần trước..."
+    },
+    "47": {
+      "issue": "Đại từ 'Ta/ngươi' không phù hợp với phân cảnh đối thoại này.",
+      "suggestion": "…Tôi không phải là kẻ man rợ chỉ biết nhảy bổ... Ngoài việc 'đến xem tình hình', anh còn muốn làm gì nữa? Tôi tưởng… anh đã rời đi hoàn toàn rồi."
+    }
+  }
+}

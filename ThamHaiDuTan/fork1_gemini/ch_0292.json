@@ -1,0 +1,49 @@
+{
+  "id": 292,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 5,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (quỷ幽邃)",
+      "suggestion": "quỷ u uất hoặc quỷ vực sâu"
+    },
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (quỷ幽邃)",
+      "suggestion": "quỷ vực sâu"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (幽邃领域)",
+      "suggestion": "lãnh địa vực sâu"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Dịch chưa thoát nghĩa (quỷ sâu thẳm)",
+      "suggestion": "quỷ vực sâu"
+    },
+    "25": {
+      "issue": "Dùng từ 'mắt cá' dịch cho '眼角' (đuôi mắt) là sai bộ phận cơ thể.",
+      "suggestion": "Dùng 'đuôi mắt'."
+    },
+    "40": {
+      "issue": "Câu 'Nơi này không nên nán lại lâu' dịch cứng cấu trúc Trung Hoa, nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "\"Nơi này không nên ở lâu.\""
+    },
+    "41": {
+      "issue": "Cụm 'khói đen cuồn cuộn bốc lên' chưa sát nghĩa với '漆黑的烟尘四溢升腾' (khói bụi đen kịt bay tứ tung bốc lên). Từ '喀拉声' dịch là 'khàn khàn' không chính xác bằng tiếng lách cách/cộc cộc của tiếng động cơ/xương khớp.",
+      "suggestion": "Trong làn khói bụi đen kịt tản mác bốc lên, rồi nó đột ngột quay đầu, nhìn chằm chằm về phía Duncan, vừa phát ra tiếng lách cách kỳ quái vừa liên tục rung rinh đôi cánh."
+    },
+    "46": {
+      "issue": "Dùng từ 'u tối' chưa hay bằng 'sâu thẳm' đã dùng ở các câu trên cho từ '幽邃'.",
+      "suggestion": "Những con quỷ sâu thẳm bình thường không có trái tim..."
+    }
+  }
+}

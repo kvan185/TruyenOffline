@@ -1,0 +1,21 @@
+{
+  "id": 190,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Từ 'gập ghẹ' sai chính tả/nghĩa trong ngữ cảnh cử động cổ.",
+      "suggestion": "vặn vẹo"
+    },
+    "36": {
+      "issue": "Dịch 'khiếm nhã' cho từ亵渎 là chưa chính xác (亵渎 là bất kính, lộng ngôn, báng bổ thần linh).",
+      "suggestion": "báng bổ"
+    },
+    "43": {
+      "issue": "Lỗi dịch cụm từ 世界之创 (vết nứt/vết thương thế giới) thành 'thế giới sáng tạo'",
+      "suggestion": "Thay thế 'thế giới sáng tạo' bằng 'vết nứt thế giới' hoặc 'vết thương thế giới'."
+    }
+  }
+}

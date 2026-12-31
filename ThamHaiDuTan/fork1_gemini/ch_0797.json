@@ -1,0 +1,21 @@
+{
+  "id": 797,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "2": {
+      "issue": "Câu gốc '海浪还存在的'Xian侧' là phía bên kia, nhưng thực tế ngữ cảnh là bên này (tồn tại sóng)",
+      "suggestion": "nhận thức của cô được neo giữ vững chắc ở 'phía' mà sóng biển vẫn còn tồn tại"
+    },
+    "31": {
+      "issue": "Cụm 'không chút nghi ngờ' dịch từ '毫无悬念' là sai nghĩa. 毫无悬念 ở đây có nghĩa là 'không mảy may nghi ngờ' hoặc 'hiển nhiên, không có gì phải bàn cãi'.",
+      "suggestion": "Và ngay chính giữa vùng biển rộng lớn ấy, Tàu Lĩnh Hàng 2 cứ thế đứng lặng lẽ, không chút che đậy, hiển nhiên và tĩnh lặng chờ đợi sự viếng thăm của khách."
+    },
+    "40": {
+      "issue": "Lặp từ 'trận trận' do dịch sót.",
+      "suggestion": "Và giữa hàng loạt khối hộp chữ nhật ấy, là thứ duy trì, kết nối toàn bộ trận địa..."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 550,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '艾尔' vào tên nhân vật Taran.",
+      "suggestion": "Đại sư Taran"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '艾尔' vào tên nhân vật Taran.",
+      "suggestion": "Taran"
+    },
+    "26": {
+      "issue": "Tên riêng 'Lucrèce' chưa được khóa nhưng ở các chương trước thường dùng 'Lucretia' hoặc 'Lucricia' tùy bản dịch, tuy nhiên ở đây có thể chấp nhận hoặc dịch là Lư Khắc Lệ Tây. Tuy nhiên lỗi chính là 'miếng thơm' nghe chưa tự nhiên bằng 'miếng tỏa hương' hoặc 'túi thơm'.",
+      "suggestion": "Trong chiếc túi xách nhỏ mang theo có chìa khóa, tiền lẻ và bản đồ; theo lời nhắc của bà Lucricia, cô còn chuẩn bị cả túi thơm và thuốc xịt đuổi muỗi, coi như đã sẵn sàng đủ đầy."
+    },
+    "33": {
+      "issue": "Câu 'không có giới thiệu là có một khu chợ cách hai dãy phố sao?' cấu trúc hơi cứng nhắc, lậm văn phong Trung.",
+      "suggestion": "“Ông chú elf chẳng phải đã bảo cách hai dãy phố có một khu chợ sao? Thôi cứ ra đó đi — dù sao tôi cũng chẳng muốn bén mảng tới cái gọi là ‘phố ẩm thực’ nữa.”"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lọt tên riêng chưa dịch toàn bộ (塔兰·艾尔 - Tarlan·El hoặc Tarlan Ai-rơ, tùy theo cách dịch nhất quán của truyện, nhưng không nên để nửa Hán nửa Việt như Tarlan·艾尔)",
+      "suggestion": "“Tarlan El đã rời đi rồi sao?”"
+    }
+  }
+}

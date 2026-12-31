@@ -1,0 +1,53 @@
+{
+  "id": 447,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Dịch cứng cấu trúc \"到底是什么情况？\" thành \"Đúng ra là chuyện gì vậy?\" chưa tự nhiên trong ngữ cảnh cấp bách.",
+      "suggestion": "\"Rốt cuộc là tình hình gì thế này?\""
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán \"神经过敏\" chưa dịch.",
+      "suggestion": "\"mẫn cảm với thần kinh\" hoặc \"quá nhạy cảm\""
+    },
+    "9": {
+      "issue": "Dịch \"喇叭\" là \"còi xe\" không phù hợp trên tàu thủy.",
+      "suggestion": "\"loa phóng thanh\" hoặc \"hệ thống loa\""
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong tên riêng",
+      "suggestion": "Tôi là Gus, Đại phó của Tàu Sồi Trắng."
+    },
+    "38": {
+      "issue": "Dịch thô cấu trúc '镜像寒霜'",
+      "suggestion": "Lúc đó chúng tôi đang thực hiện mệnh lệnh tiến về vùng Frost trong gương"
+    },
+    "41": {
+      "issue": "Câu dịch bị dài dòng và lủng củng ở vế sau so với nguyên tác ngắn gọn.",
+      "suggestion": "“Trên tàu các ngươi chẳng phải cũng có một nhà nguyện nhỏ sao?” Đại phó Gus ngẩng đầu nhìn nhà nguyện nổi bật ở đuôi tàu."
+    },
+    "45": {
+      "issue": "Đại từ xưng hô nhảy từ 'anh ta' sang tên, ngoài ra 'hạm đội Mất Tích' đã khóa, thiếu dấu ngoặc kép chuẩn.",
+      "suggestion": "Cha đã đưa cả Thẩm phán của Pland lên tàu, vậy nên việc hạm đội Tàu Mất Tích có vài vị mục sư đi theo cũng chẳng có gì là lạ."
+    },
+    "49": {
+      "issue": "Cụm 'đội bộ binh đánh bộ' bị lặp từ và thô.",
+      "suggestion": "“Thuyền trưởng Lawrence trước đó đã dẫn một tiểu đội lính thủy đánh bộ vào Thế giới Gương để tác chiến, sau đó cùng người canh cổng của Frost quay về thành bang ở thế giới thực..."
+    },
+    "50": {
+      "issue": "Dịch nhầm '水手长' (thủy thủ trưởng/thuyền trưởng phụ) thành 'Thuyền trưởng'.",
+      "suggestion": "“Gặp rắc rối?” Tirian vô thức nhíu mày, vừa định hỏi thêm chi tiết thì thấy thủy thủ trưởng của mình đang bước nhanh đến từ bên cạnh."
+    },
+    "51": {
+      "issue": "Lỗi dịch nhầm '水手长' (thủy thủ trưởng) thành 'Thuyền trưởng'.",
+      "suggestion": "Thủy thủ trưởng đi đến bên cạnh hắn, thấp giọng nhanh chóng báo cáo."
+    },
+    "60": {
+      "issue": "Dịch sai chức vụ: '大主教' (Đại Chủ Giáo) bị dịch thành 'Chấp chính quan' (执政官).",
+      "suggestion": "Đổi 'Chấp chính quan' thành 'Đại Chủ Giáo'."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 551,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "16": {
+      "issue": "Câu \"mua không mua nữa?\" dịch từ \"还买不买啊？\" chưa tự nhiên bằng \"Có mua nữa không ạ?\" hoặc \"Các cô có mua nữa không?\" theo phong cách xưng hô.",
+      "suggestion": "\"Các cô có mua nữa không?\""
+    },
+    "20": {
+      "issue": "Đại từ 'chúng' không phù hợp với ngữ cảnh hai cô gái đang đi dạo.",
+      "suggestion": "họ còn có thể vui chơi thêm một lúc lâu."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '情愿' vào câu tiếng Việt.",
+      "suggestion": "Cô kéo Shirley đang không mấy mặn mà, bước về phía những Người Thủ Vệ bên đường."
+    },
+    "61": {
+      "issue": "Cụm 'trông chừng như còn đang học trung học' lủng củng, thuần Việt hơn nên dùng 'trông như vẫn còn là học sinh cấp hai'.",
+      "suggestion": "Người Thủ Vệ khoác áo choàng học viện quay đầu lại, tò mò nhìn hai cô gái trông như vẫn còn là học sinh cấp hai bỗng dưng đi tới."
+    },
+    "66": {
+      "issue": "Cụm 'nhói đau đầu tiên mà kẻ lạc đường lãng quên cảm nhận được' dịch hơi tối nghĩa và lủng củng.",
+      "suggestion": "Trong khoảnh khắc ấy, mọi bức màn và sương mù dường như hóa thành ranh giới vô hình, và “cảm giác thực tế” khi xuyên qua ranh giới chính là cơn nhói đau đầu tiên mà kẻ lạc đường lãng quên cảm nhận được ở thế giới mới này."
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "id": 19,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 34,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 51,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第十九章 勇气",
+      "vi": "Chương 19: Dũng Khí"
+    },
+    {
+      "id": 1,
+      "cn": "孟奇腾得一下坐起，侧耳听着钟声，双拳在被子里悄然紧握：“是清景之死被发现了？还是直接失踪？”",
+      "vi": "Mạnh Kỳ bật ngồi dậy, nghiêng tai lắng nghe tiếng chuông, hai nắm đấm trong chăn siết chặt: \"Là cái chết của Thanh Cảnh bị phát hiện? Hay là hắn đã biến mất từ lâu?\""
+    },
+    {
+      "id": 2,
+      "cn": "这不同寻常的钟声里，真应、真观等对其他事情漠不关心的杂役僧都翻身而起，莫名惊慌，掩盖了孟奇的反常。",
+      "vi": "Trong tiếng chuông bất thường ấy, các tạp dịch tăng như Chân Ứng, Chân Quan vốn thờ ơ với mọi chuyện cũng lật người đứng dậy, hoảng hốt không rõ nguyên do, che lấp sự bất thường của Mạnh Kỳ."
+    },
+    {
+      "id": 3,
+      "cn": "大雄宝殿内，金身佛像双手结印，宝相庄严，慈悲怜悯地看着殿中众人。",
+      "vi": "Trong Đại Hùng Bảo Điện, pho tượng Phật vàng son kết ấn, tướng mạo uy nghiêm, ánh mắt từ bi thương xót nhìn xuống chúng sinh trong điện."
+    },
+    {
+      "id": 4,
+      "cn": "佛像正下方站着一位白眉长出脸庞垂下的老僧，他容貌清癯，著黄色僧衣，披大红袈裟，手持九环锡杖，脸藏淡金之色。",
+      "vi": "Ngay dưới chân tượng Phật đứng một lão tăng có lông mày bạc dài rủ xuống, dung mạo thanh tú, khoác áo tăng màu vàng, phủ thêm tấm cà sa đỏ thẫm, tay cầm cây tích trượng chín vòng, gương mặt nhuốm sắc vàng nhạt."
+    },
+    {
+      "id": 5,
+      "cn": "“南无阿弥陀佛，众位施主稍安勿躁。”这老僧单手竖起，宣了一声佛号。",
+      "vi": "\"Nam Mô A Di Đà Phật, các vị thí chủ xin bình tĩnh.\" Lão tăng giơ một tay, niệm một câu Phật hiệu."
+    },
+    {
+      "id": 6,
+      "cn": "他两旁分别站着近二十位披红色袈裟的僧人，有皱纹深重，苍老不堪者，有瘦削干瘪，宛如枯木者，亦有气质忧郁，儒雅成熟者。",
+      "vi": "Hai bên lão là gần hai mươi vị tăng khoác cà sa đỏ, có người nếp nhăn sâu đậm, già nua không chịu nổi, có người gầy gò khô héo tựa khúc gỗ mục, cũng có người khí chất u uất, nho nhã chín chắn."
+    },
+    {
+      "id": 7,
+      "cn": "“哼，稍安勿躁，我派弟子在你少林遇害，你却让贫道稍安勿躁？”头戴七星冠，身着阴阳道袍的老道士双眸精光如电，直视着说话之老僧，“空闻大师，我玄天宗受邀而来，却遭逢此事，你得给我们一个公道！否则，哼！”",
+      "vi": "\"Hừ, bình tĩnh? Đệ tử của phái ta bị sát hại tại Thiếu Lâm, ngươi lại bảo đạo sĩ này bình tĩnh?\" Lão đạo sĩ đội quan thất tinh, khoác đạo bào âm dương, đôi mắt tinh quang như điện, nhìn thẳng vào lão tăng đang nói: \"Không Văn đại sư, Huyền Thiên Tông ta được mời đến đây, lại gặp chuyện này, ngươi phải cho chúng ta một công đạo! Nếu không, hừ!\""
+    },
+    {
+      "id": 8,
+      "cn": "他头发雪白，脸庞却异常红润，不见一丝皱纹，正是鹤发童颜之相。",
+      "vi": "Tóc lão bạc trắng, nhưng gương mặt lại đỏ hồng dị thường, không thấy một nếp nhăn, đúng là hình tượng hạc phát đồng nhan."
+    },
+    {
+      "id": 9,
+      "cn": "这老僧正是少林方丈，证得了“降龙罗汉金身”的空闻，威压江湖已有百余载。",
+      "vi": "Lão tăng này chính là phương trượng Thiếu Lâm, đã chứng được \"Hạ Long La Hán Kim Thân\" là Không Văn, uy áp giang hồ đã hơn trăm năm."
+    },
+    {
+      "id": 10,
+      "cn": "“阿弥陀佛，守拙施主，寺中发生此等惨事，勿论凶手何人，我少林都难辞其咎。”空闻平和地说道，丝毫不见硬撑面子的表现，“可我想贵派守静施主与在场众位施主一样，更想知道凶手为谁，目的何在，还请给老衲些许时间，检查尸体，找出凶手。”",
+      "vi": "\"A Di Đà Phật, thí chủ Thủ Chuyết, trong tự xảy ra thảm sự như vậy, bất luận hung thủ là ai, Thiếu Lâm ta đều khó tránh khỏi trách nhiệm.\" Không Văn bình hòa nói, không chút biểu hiện cố giữ thể diện, \"Nhưng ta nghĩ thí chủ Thủ Tĩnh của quý phái cùng các vị thí chủ hiện diện đều muốn biết hung thủ là ai, mục đích là gì, xin hãy cho lão nạp chút thời gian, kiểm tra thi thể, tìm ra hung thủ.\""
+    },
+    {
+      "id": 11,
+      "cn": "守静道人是玄天宗掌门，据说已经触摸到了法身门槛，地榜第二。",
+      "vi": "Thủ Tĩnh đạo nhân là chưởng môn Huyền Thiên Tông, nghe nói đã chạm đến ngưỡng cửa Pháp Thân, đứng thứ hai trên Địa Bảng."
+    },
+    {
+      "id": 12,
+      "cn": "“空闻大师言之有理，守拙道友万勿急躁，你之悲恸，我等皆感同身受。”身着玄武道袍的中年道士手握一柄玉如意，出来劝诫了一句。",
+      "vi": "\"Không Văn đại sư nói có lý, đạo hữu Thủ Chuyết vạn lần chớ nóng vội, nỗi bi thương của ngươi, chúng ta đều cảm thông.\" Đạo sĩ trung niên khoác đạo bào Huyền Vũ, tay cầm một cây ngọc như ý, bước ra khuyên nhủ."
+    },
+    {
+      "id": 13,
+      "cn": "他背后的弟子之中，张远山正眼含悲戚，双拳紧握地看着白布之上躺着的清景，其头颅与身体分开，眉毛怒张，双目圆瞪，显然死前惊怒异常。",
+      "vi": "Trong số đệ tử phía sau hắn, Trương Viễn Sơn đang mắt chứa bi thương, hai nắm đấm siết chặt nhìn Thanh Cảnh nằm trên tấm vải trắng, đầu và thân đã tách rời, lông mày cau lại, đôi mắt tròn xoe, rõ ràng trước khi chết vô cùng kinh sợ và phẫn nộ."
+    },
+    {
+      "id": 14,
+      "cn": "“居然真是如此死法……”张远山悲恸之中是又惊又愕，轮回世界中怎么死掉的，在现实里竟然也是同样死法！",
+      "vi": "\"Thật sự lại chết theo cách này...\" Trong nỗi bi thương, Trương Viễn Sơn vừa kinh hãi vừa kinh ngạc, trong thế giới Luân Hồi chết như thế nào, ở thực tại lại cũng chết y hệt!"
+    },
+    {
+      "id": 15,
+      "cn": "不管确实是因为自己等人之真身被投入了“轮回”，还是幻术幻境之后的伤势投影，“六道轮回之主”都足以称得上神通广大了！",
+      "vi": "Bất luận là do thân xác thật của bọn họ bị ném vào \"Luân Hồi\", hay là vết thương sau ảo thuật ảo cảnh bị chiếu rọi, \"Lục Đạo Luân Hồi Chi Chủ\" đều xứng đáng được gọi là thần thông quảng đại!"
+    },
+    {
+      "id": 16,
+      "cn": "这可是在“降龙罗汉”眼皮底下完成的！",
+      "vi": "Đây là việc được thực hiện ngay trước mắt \"Hạ Long La Hán\" mà!"
+    },
+    {
+      "id": 17,
+      "cn": "他悄悄窥向洗剑阁弟子之中的江芷微和大江帮众人内的戚夏，只见她们脸现悲切之余，亦是难掩震惊和凝重，而齐正言只是普通弟子，没有资格随浣花剑派长辈进入大雄宝殿。",
+      "vi": "Hắn lén liếc nhìn Giang Chỉ Vi trong số đệ tử Tẩy Kiếm Các và Thích Hạ trong số người Đại Giang Bang, thấy ngoài vẻ bi thương trên mặt, còn khó che giấu sự kinh ngạc và ngưng trọng, còn Tề Chính Ngôn chỉ là đệ tử bình thường, không có tư cách theo các bậc trưởng bối Hoán Hoa Kiếm Phái vào Đại Hùng Bảo Điện."
+    },
+    {
+      "id": 18,
+      "cn": "不过玄天宗弟子在少林寺内神秘被杀之事，足以称得上惊悚了，其他年轻弟子的表情都相差仿佛，无人发现他们的异常。",
+      "vi": "Tuy nhiên, việc đệ tử Huyền Thiên Tông bị sát hại bí ẩn trong Thiếu Lâm Tự đủ để gọi là kinh hồn, biểu cảm của các đệ tử trẻ tuổi khác cũng tương tự, không ai phát hiện ra sự bất thường của họ."
+    },
+    {
+      "id": 19,
+      "cn": "守拙道人冷冷地看了真武派道士一眼：“玄元子，死的不是你家弟子，莫要装什么好人！”",
+      "vi": "Thủ Chuyết đạo nhân lạnh lùng liếc nhìn đạo sĩ Chân Võ Phái: \"Huyền Nguyên Tử, chết không phải đệ tử nhà ngươi, đừng có giả vờ làm người tốt!\""
+    },
+    {
+      "id": 20,
+      "cn": "“常闻玄天宗守拙道友脾气暴烈刚直，今日所见，果然如此。”玄元子涵养不错，且知道类似清景的弟子，玄天宗虽仍有不少，损失得起，但被人如此暗杀，简直是在往他们脸上狠狠扇耳光，守拙道人岂会不暴跳如雷，所以他只是微笑回了一句，然后看向另外一边，“苏道友，你之所见呢？”",
+      "vi": "“Thường nghe đạo hữu Thủ Chuyết của Huyền Thiên Tông tính khí bạo liệt, cương trực, hôm nay được diện kiến, quả nhiên không sai.” Huyền Nguyên Tử tu dưỡng không tệ, lại hiểu rõ những đệ tử giống như Thanh Cảnh, tuy Huyền Thiên Tông vẫn còn không ít, mất đi cũng không sao, nhưng bị ám sát như vậy, chẳng khác nào tát thẳng vào mặt bọn họ, đạo nhân Thủ Chuyết sao có thể không nổi trận lôi đình, cho nên hắn chỉ mỉm cười đáp lại một câu, rồi nhìn sang phía bên kia, “Tô đạo hữu, ngươi thấy thế nào?”"
+    },
+    {
+      "id": 21,
+      "cn": "江芷微身前站着一位模样年轻俊秀的青衣男子，看似普通，但若仔细观他，会有一种他所在空空荡荡，无我无物之感。",
+      "vi": "Trước mặt Giang Chỉ Vi đứng một nam tử trẻ tuổi, dung mạo tuấn tú, khoác áo xanh, thoạt nhìn bình thường, nhưng nếu quan sát kỹ, sẽ có cảm giác nơi hắn đứng trống rỗng, vô ngã, vô vật."
+    },
+    {
+      "id": 22,
+      "cn": "这青衣男子半阖着眼睛，右手轻轻摩挲著腰间古朴长剑，声音厚重沧桑地道：“空闻大师言之有理。”",
+      "vi": "Nam tử áo xanh này nửa khép đôi mắt, tay phải nhẹ nhàng vuốt ve thanh trường kiếm cổ xưa ở bên hông, giọng nói trầm đục, phong trần cất lên: “Đại sư Không Văn nói rất có lý.”"
+    },
+    {
+      "id": 23,
+      "cn": "他的声音与他的外表很不相衬，就像一位历经了世事沧桑，看破了红尘纷乱的老者。",
+      "vi": "Giọng nói của hắn hoàn toàn không tương xứng với ngoại hình, tựa như một lão giả đã trải qua bao sóng gió thế sự, nhìn thấu hồng trần hỗn loạn."
+    },
+    {
+      "id": 24,
+      "cn": "青衣男子说完，大雄宝殿内顿时一片安静，脾气暴烈的守拙道人竟也没有反驳，仿佛被那男子气势所夺。",
+      "vi": "Sau khi nam tử áo xanh nói xong, trong Đại Hùng Bảo Điện lập tức chìm vào tĩnh lặng, đạo nhân Thủ Chuyết tính khí bạo liệt cũng chẳng phản bác, dường như bị khí thế của nam tử kia áp chế."
+    },
+    {
+      "id": 25,
+      "cn": "守拙道人沉默了一下，打了个稽首：“还请空闻大师查看清景之伤。”",
+      "vi": "Đạo nhân Thủ Chuyết im lặng một lúc, chắp tay hành lễ: “Xin thỉnh đại sư Không Văn xem qua thương tích của Thanh Cảnh.”"
+    },
+    {
+      "id": 26,
+      "cn": "这并不是青衣男子比空闻方丈威名更甚，实力更强，在场所有人都知道，或许将来会有这么一天，但至少现在，青衣男子与空闻神僧依然有着天渊之别，真正的原因在于，空闻方丈慈悲为怀，虚怀若谷，从不恃强凌弱，与他可以争论一下道理之曲直，而青衣男子向来不耐烦口舌，惹恼了他，从来都是一剑直来直去。",
+      "vi": "Điều này không phải do nam tử áo xanh có uy danh vượt trội hơn Không Văn phương trượng, thực lực mạnh hơn, tất cả mọi người có mặt đều biết, có lẽ trong tương lai sẽ có ngày như vậy, nhưng ít nhất hiện tại, giữa nam tử áo xanh và thần tăng Không Văn vẫn có khoảng cách như trời vực, nguyên nhân thực sự nằm ở chỗ, Không Văn phương trượng từ bi hỷ xả, khiêm nhường như thung lũng, không bao giờ cậy mạnh hiếp yếu, có thể tranh luận với ông về lẽ phải, còn nam tử áo xanh xưa nay không kiên nhẫn với lời lẽ, chọc giận hắn, chỉ có một kiếm thẳng tắp, không vòng vo."
+    },
+    {
+      "id": 27,
+      "cn": "空闻将九环锡杖交给旁边那位丰神俊朗，气质忧郁的中年和尚，缓步向前，停于清景尸体旁边，双目之中隐有点点金色佛光闪耀。",
+      "vi": "Không Văn giao lại Cửu Hoàn Tích Trượng cho vị trung niên tăng lữ phong thần tuấn lãng, khí chất u uất đứng bên cạnh, chậm rãi bước tới, dừng lại bên cạnh thi thể Thanh Cảnh, trong đôi mắt ẩn hiện những tia kim sắc Phật quang lấp lánh."
+    },
+    {
+      "id": 28,
+      "cn": "“清景施主致命之伤在背心一掌，凶手实力为初入开窍，擅长铁掌，而脖子之伤，乃死后所为，凶器为长刀，用刀者实力在出掌者之上少许，故凶手有两人，皆是开了眼窍但深浅不一的好手。”空闻缓缓道出清景的死因，听得张远山、江芷微等人一愣一愣，他竟然还原的如此清晰真实！不愧是法身高人！",
+      "vi": "“Thương tích chí mạng của thí chủ Thanh Cảnh là một chưởng đánh vào giữa lưng, thực lực của hung thủ mới bước vào cảnh giới Khai Khiếu, thiện dụng Thiết Chưởng, còn vết thương ở cổ là do gây ra sau khi chết, hung khí là trường đao, người dùng đao có thực lực nhỉnh hơn người ra chưởng một chút, do đó hung thủ có hai người, đều là cao thủ đã mở Khai Khiếu nhưng trình độ sâu cạn khác nhau.” Không Văn từ tốn nói ra nguyên nhân cái chết của Thanh Cảnh, khiến Trương Viễn Sơn, Giang Chỉ Vi và những người khác đều sững sờ, hắn phục dựng lại hiện trường rõ ràng, chân thực đến vậy! Quả không hổ là cao nhân Pháp Thân!"
+    },
+    {
+      "id": 29,
+      "cn": "守拙道人脸色依然铁青：“这样的结论，贫道亦能得出，可真正的凶手呢？能让两个开窍小辈潜入院落不被贫道发现的凶手呢？能在少林之中逞凶而不被大师你天眼通、天耳通发现的凶手呢？”",
+      "vi": "Sắc mặt đạo nhân Thủ Chuyết vẫn xanh mét: “Kết luận như vậy, bần đạo cũng có thể đưa ra, nhưng hung thủ thực sự là ai? Hung thủ có thể để hai kẻ hậu bối Khai Khiếu xâm nhập viện lạc mà bần đạo không phát hiện? Hung thủ có thể hoành hành trong Thiếu Lâm mà không bị Thiên Nhãn Thông, Thiên Nhĩ Thông của đại sư ngươi phát hiện?”"
+    },
+    {
+      "id": 30,
+      "cn": "“老衲昨日禅定，以观诸净土，怕是被真凶窥见了空子。”空闻不急不徐地说道，表情隐含歉意。",
+      "vi": "“Lão nạp ngày hôm qua thiền định, quan sát các Tịnh Độ, e là đã bị hung thủ thực sự nhìn thấy sơ hở.” Không Văn nói không vội không gấp, thần sắc ẩn chứa vẻ áy náy."
+    },
+    {
+      "id": 31,
+      "cn": "守拙道人毫不退让：“空闻大师，你深入定中之事，怕无几人知晓，事情岂能如此凑巧？还请大师你展现金身之能，追溯真凶！”",
+      "vi": "Đạo nhân Thủ Chuyết không hề nhượng bộ: “Đại sư Không Văn, chuyện ngươi nhập định sâu, e rằng không mấy người biết, chuyện này sao có thể trùng hợp đến vậy? Xin thỉnh đại sư hiển lộ thần thông Kim Thân, truy cứu hung thủ thực sự!”"
+    },
+    {
+      "id": 32,
+      "cn": "他这番话占着道理，玄元子等人都轻轻点头，将目光投向了空闻。",
+      "vi": "Lời này của hắn có lý, Huyền Nguyên Tử và những người khác đều khẽ gật đầu, đưa ánh mắt nhìn về phía Không Văn."
+    },
+    {
+      "id": 33,
+      "cn": "空闻双手合十：“阿弥陀佛，老衲刚才已经试过，真凶实力不在老衲之下，已是断了‘线索’。”",
+      "vi": "Không Văn chắp tay: “A Di Đà Phật, lão nạp vừa rồi đã thử, thực lực của hung thủ không dưới lão nạp, đã đứt ‘dấu vết’ rồi.”"
+    },
+    {
+      "id": 34,
+      "cn": "“这么说，你少林找不出凶手了？那贫道得禀报掌门师兄，请出光阴刀，自行寻觅真凶！”守拙道人又气又怒地道。",
+      "vi": "“Vậy là Thiếu Lâm các hạ không tìm ra hung thủ sao? Vậy bần đạo phải bẩm báo với掌门 sư huynh, thỉnh ra Quang Âm Đao, tự mình truy tìm hung thủ thực sự!” Đạo nhân Thủ Chuyết vừa giận vừa tức nói."
+    },
+    {
+      "id": 35,
+      "cn": "“阿弥陀佛，老衲愧对玄天宗各位施主，愿上玉皇山向守静施主谢罪，与贵派一起寻觅真凶。”空闻面露悲悯地道。",
+      "vi": "“A Di Đà Phật, lão nạp có lỗi với các vị thí chủ của Huyền Thiên Tông, nguyện lên Ngọc Hoàng Sơn tạ tội với thí chủ Thủ Tĩnh, cùng quý phái truy tìm hung thủ thực sự.” Không Văn lộ vẻ bi mẫn nói."
+    },
+    {
+      "id": 36,
+      "cn": "空闻后面的首座、长老之中有几位露出了不满神色，守拙实在太咄咄逼人了，方丈又实在太软弱了！不过他们也知道，此事发生的实在太蹊跷，在找不到真凶的情况下，若不如此处理，少林清誉恐将毁于一旦。",
+      "vi": "Trong số các vị Thủ tọa, Trưởng lão phía sau Không Văn có vài người lộ vẻ bất mãn, Thủ Chuyết quá đỗi bức bách, còn phương trượng lại quá yếu đuối! Nhưng bọn họ cũng biết, sự việc xảy ra quá kỳ quái, trong trường hợp không tìm được hung thủ thực sự, nếu không xử lý như vậy, thanh danh của Thiếu Lâm e rằng sẽ bị hủy hoại."
+    },
+    {
+      "id": 37,
+      "cn": "听到空闻愿亲上玉皇山谢罪，众人都彻底愣住，守拙道人也第一次露出了尴尬表情：“空闻大师无需如此，你之诚意，贫道能感受得到，希望少林能谨守这份承诺，与鄙派一起寻觅真凶。”",
+      "vi": "Nghe Không Văn nguyện đích thân lên Ngọc Hoàng Sơn tạ tội, mọi người đều sững sờ, đạo nhân Thủ Chuyết lần đầu tiên lộ vẻ ngượng ngùng: “Đại sư Không Văn không cần phải như vậy, thành ý của ngươi, bần đạo cảm nhận được, hy vọng Thiếu Lâm có thể giữ vững lời hứa, cùng phái ta truy tìm hung thủ thực sự.”"
+    },
+    {
+      "id": 38,
+      "cn": "天榜第三，威压天下百余载的金身罗汉亲自上门谢罪，实在太考验他的道心了，这种事情，若没有确切证据，玄天宗也不愿意逼人太甚。",
+      "vi": "Thiên Bảng thứ ba, Kim Thân La Hán uy áp thiên hạ hơn trăm năm nay đích thân lên cửa tạ tội, thật sự là một thử thách lớn đối với đạo tâm của hắn, chuyện như thế này, nếu không có bằng chứng xác thực, Huyền Thiên Tông cũng không muốn ép người quá đáng."
+    },
+    {
+      "id": 39,
+      "cn": "耳中听着众位长辈议论真凶，张远山心里却思绪翻滚，老实说，虽然真武派强调弟子外出历练之事，以打磨自身，“轮回世界任务”亦算是一种另类的磨砺，但自身才开窍没多久，远远没到可以深入这等事情的地步。",
+      "vi": "Lắng nghe các vị trưởng bối bàn luận về hung thủ, trong lòng Trương Viễn Sơn lại sóng gió cuộn trào, nói thật, tuy Chân Võ Phái nhấn mạnh việc đệ tử ra ngoài luyện tập, để mài giũa bản thân, “Nhiệm vụ Luân Hồi Thế Giới” cũng được xem là một dạng rèn luyện khác, nhưng bản thân mới Khai Khiếu được một thời gian ngắn, còn xa mới đến mức có thể can dự sâu vào những chuyện như thế này."
+    },
+    {
+      "id": 40,
+      "cn": "所以，他非常想摆脱“六道轮回之主”，摆脱“轮回任务”，那些神功绝学、仙兵利器、灵丹妙药，自己虽颇为眼热，可至少目前境界而言，自身并不缺乏秘籍、兵器、丹药等，而且也没到修为增长停滞或缓慢，渐渐被同门甩下的恶劣地步。",
+      "vi": "Cho nên, hắn vô cùng muốn thoát khỏi thân phận “Lục Đạo Luân Hồi Chi Chủ”, thoát khỏi những “Luân Hồi Nhiệm Vụ”. Những thần công tuyệt học, tiên binh lợi khí, linh đan diệu dược kia, tuy hắn cũng khá đố kỵ, nhưng ít nhất với cảnh giới hiện tại, bản thân hắn không hề thiếu bí kíp, binh khí hay đan dược. Hơn nữa, tu vi của hắn cũng chưa đến mức tăng trưởng đình trệ hay chậm chạp, dần bị đồng môn bỏ lại phía sau."
+    },
+    {
+      "id": 41,
+      "cn": "现在，“降龙罗汉”当面，这是一个摆脱“六道轮回之主”的机会！",
+      "vi": "Giờ đây, “Giáng Long La Hán” đang ở ngay trước mặt, đây chính là cơ hội để thoát khỏi “Lục Đạo Luân Hồi Chi Chủ”!"
+    },
+    {
+      "id": 42,
+      "cn": "法身级高人，已是神仙一流，神通广大，哪怕还不如“六道轮回之主”，应该亦能抗衡一二，保全自己等人，若非如此，“六道轮回之主”何须神秘诡异地“拉人”去完成轮回任务，直接将整个世界的高手抓进去便可。",
+      "vi": "Cao nhân cấp Pháp Thân đã thuộc hàng thần tiên, thần thông quảng đại, dẫu chưa bằng “Lục Đạo Luân Hồi Chi Chủ”, nhưng cũng đủ sức kháng cự đôi chút, bảo toàn tính mạng cho bản thân và những người xung quanh. Nếu không phải như vậy, “Lục Đạo Luân Hồi Chi Chủ” cần gì phải bí ẩn quỷ dị “kéo người” đi hoàn thành luân hồi nhiệm vụ, chỉ cần trực tiếp bắt hết cao thủ trong thế giới này nhốt vào là xong."
+    },
+    {
+      "id": 43,
+      "cn": "当然，“六道轮回之主”顾忌的可能是别的因素。",
+      "vi": "Tất nhiên, “Lục Đạo Luân Hồi Chi Chủ” có thể đang e ngại những yếu tố khác."
+    },
+    {
+      "id": 44,
+      "cn": "“要不要将‘轮回世界’之事当众揭穿了，‘六道轮回之主’难道还能当着‘降龙罗汉’之面抹杀我不成？”",
+      "vi": "“Liệu có nên công khai vạch trần chuyện ‘Luân Hồi Thế Giới’ không? ‘Lục Đạo Luân Hồi Chi Chủ’ lẽ nào còn dám sát hại ta ngay trước mặt ‘Giáng Long La Hán’ sao?”"
+    },
+    {
+      "id": 45,
+      "cn": "“即使‘六道轮回之主’就是空闻方丈，当着各派前辈之面，他也会隐藏杀心，尽力维护我们。天下之大，法身高人可不止他一位，光是我道门的冲和前辈，在天榜之上，排名就高于他！”",
+      "vi": "“Ngay cả khi ‘Lục Đạo Luân Hồi Chi Chủ’ chính là Không Văn phương trượng, trước mặt các vị tiền bối của các phái, hắn cũng sẽ phải ẩn nấp sát ý, hết sức che chở cho chúng ta. Thiên hạ rộng lớn, cao nhân Pháp Thân đâu chỉ có một mình hắn, chỉ riêng tiền bối Xung Hòa của đạo môn ta, trên Thiên Bảng, thứ hạng còn cao hơn hắn!”"
+    },
+    {
+      "id": 46,
+      "cn": "“但如果空闻方丈是与别的法身高人合作，在我泄露此事时，完全可以由另外那位高人出手抹杀，而他只需装作猝不及防，晚了一步……”",
+      "vi": "“Nhưng nếu Không Văn phương trượng đang hợp tác với một cao nhân Pháp Thân khác, khi ta tiết lộ chuyện này, hoàn toàn có thể để vị cao nhân kia ra tay sát hại, còn hắn chỉ cần giả vờ bất ngờ, chậm một bước mà thôi...”"
+    },
+    {
+      "id": 47,
+      "cn": "“也许‘六道轮回之主’远远强于空闻方丈，达到了神话传说里道尊佛祖之能，可以不留痕迹地当面抹杀泄露轮回世界秘密之人……”",
+      "vi": "“Có lẽ ‘Lục Đạo Luân Hồi Chi Chủ’ còn mạnh hơn Không Văn phương trượng rất nhiều, đạt đến thần thông của Đạo Tôn Phật Tổ trong thần thoại truyền thuyết, có thể sát hại không để lại dấu vết kẻ tiết lộ bí mật Luân Hồi Thế Giới ngay trước mặt...”"
+    },
+    {
+      "id": 48,
+      "cn": "“若我已开九窍，倒是可以借‘轮回世界’磨砺一番……”",
+      "vi": "“Nếu ta đã khai cửu khiếu, thì có thể mượn ‘Luân Hồi Thế Giới’ để rèn giũa một phen...”"
+    },
+    {
+      "id": 49,
+      "cn": "张远山思来想去，众多想法浮现，可却始终下不定决心。",
+      "vi": "Trương Viễn Sơn nghĩ đi nghĩ lại, vô số ý niệm hiện lên trong đầu, nhưng rốt cuộc vẫn không hạ được quyết tâm."
+    },
+    {
+      "id": 50,
+      "cn": "哎，他暗自叹息了一声，自己果然有着不敢行险搏命的缺陷。",
+      "vi": "Ài, hắn thầm thở dài một tiếng, quả thật bản thân mình có khiếm khuyết là không dám liều lĩnh, không dám đánh cược mạng sống."
+    },
+    {
+      "id": 51,
+      "cn": "他自家知自家事，在沉稳干练之上，自己一向算是翘楚，被众多长辈称赞，遇事很少慌乱无措，但也正因为如此，想得太多，顾虑太多，在需要行险一搏时，缺乏必要的勇气，这才是自己真武七截经所载剑法未能入门的真正原因所在。",
+      "vi": "Hắn tự biết mình, về sự trầm ổn,干练, hắn luôn được xem là kiệt xuất, được nhiều bậc trưởng bối khen ngợi, gặp chuyện hiếm khi hoảng loạn vô phương. Nhưng cũng chính vì thế, hắn nghĩ quá nhiều, lo lắng quá nhiều, khi cần phải liều lĩnh một phen, lại thiếu đi dũng khí cần thiết. Đây mới là lý do thực sự khiến hắn chưa thể nhập môn kiếm pháp ghi trong Chân Võ Thất Tiết Kinh."
+    },
+    {
+      "id": 52,
+      "cn": "想到这里，他看向江芷微，这方面，她远远胜过自己。",
+      "vi": "Nghĩ đến đây, hắn nhìn sang Giang Chỉ Vi. Về phương diện này, nàng vượt xa hắn rất nhiều."
+    },
+    {
+      "id": 53,
+      "cn": "目光所及，只见苏无名背后的江芷微眼观鼻，鼻观心，除了带着少许悲伤外，一副置之事外的专心模样，没有一点站出来揭露轮回世界秘密的迹象。",
+      "vi": "Trong tầm mắt, chỉ thấy Giang Chỉ Vi đứng sau lưng Tô Vô Danh, mắt nhìn mũi, mũi nhìn tim, ngoài chút buồn thương, thần thái hoàn toàn tập trung, coi chuyện trước mắt như chuyện của người khác, không hề có dấu hiệu nào sẽ đứng ra vạch trần bí mật Luân Hồi Thế Giới."
+    },
+    {
+      "id": 54,
+      "cn": "张远山心中一动，想到了江芷微看着那些剑法名录时的灼热目光，于是内心苦笑了一声，暗自摇了摇头。",
+      "vi": "Trong lòng Trương Viễn Sơn chợt động, nhớ đến ánh mắt nóng bỏng của Giang Chỉ Vi khi nhìn vào danh sách kiếm pháp, bèn thầm cười khổ, khẽ lắc đầu."
+    },
+    {
+      "id": 55,
+      "cn": "“方丈大师，晚辈有一事禀报，关系清景之死。”突然，戚夏的声音传入了张远山的耳朵。",
+      "vi": "“Phương trượng đại sư, hậu bối có một chuyện muốn tấu báo, liên quan đến cái chết của Thanh Cảnh.” Đột nhiên, giọng nói của Thích Hạ truyền vào tai Trương Viễn Sơn."
+    },
+    {
+      "id": 56,
+      "cn": "他愕然看去，看到了一张隐含决绝神色的俏脸。",
+      "vi": "Hắn kinh ngạc nhìn sang, thấy một gương mặt xinh đẹp ẩn chứa thần sắc quyết tuyệt."
+    },
+    {
+      "id": 57,
+      "cn": "仿佛在数着地上蚂蚁的江芷微也惊愕抬头。",
+      "vi": "Giang Chỉ Vi, người dường như đang đếm kiến trên mặt đất, cũng kinh ngạc ngẩng đầu lên."
+    }
+  ]
+}

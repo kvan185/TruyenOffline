@@ -1,0 +1,363 @@
+{
+  "id": 134,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 3,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 42,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 49,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 55,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第五十章 起风了",
+      "vi": "Chương 50: Gió nổi rồi"
+    },
+    {
+      "id": 1,
+      "cn": "签到是荣誉和实力的体现，希望大家看更新的同时不要忘记一下右上角的签到",
+      "vi": "Việc điểm danh là biểu hiện của danh dự và thực lực, mong mọi người khi đọc bản cập nhật đừng quên bấm nút điểm danh ở góc trên bên phải."
+    },
+    {
+      "id": 2,
+      "cn": "恍然之后，孟奇不动声色地道：“我们从北面来，但路过了流沙集，瞿九娘确实美艳动人，性格火辣，见钱眼开。”",
+      "vi": "Sau khoảnh khắc tỉnh ngộ, Mạnh Kỳ bình thản nói: \"Chúng ta đến từ phía bắc, nhưng đã đi qua Lưu Sa Tập. Khúc Cửu Nương quả thực diễm lệ động nhân, tính tình nóng bỏng, thấy tiền thì mắt sáng rực.\""
+    },
+    {
+      "id": 3,
+      "cn": "“对对对，九娘看到宝石、黄金的时候，整个人美得像是会放光，那眼神，那表情，啧，真是让人心醉……”谢酒鬼顿时就激动了，絮絮叨叨不止，“不过我告诉你们，九娘最美的时候不是这些时候，是喝了酒之后，那时候的她……”",
+      "vi": "\"Đúng đúng đúng, Cửu Nương khi nhìn thấy bảo thạch, vàng bạc, cả người đẹp đến mức như tỏa sáng, ánh mắt ấy, biểu cảm ấy,啧, thật khiến người ta say đắm...\" Tả Tửu Quỷ lập tức kích động, lải nhải không ngừng, \"Nhưng ta nói cho các ngươi biết, lúc Cửu Nương đẹp nhất không phải là lúc đó, mà là sau khi uống rượu, lúc ấy nàng ấy...\""
+    },
+    {
+      "id": 4,
+      "cn": "他打了个酒嗝，忽地停了下来，醉醺醺地趴下，很快就响起呼噜声，似乎提起九娘，让他迫不及待想进入梦境，与佳人“相会”。",
+      "vi": "Hắn hắng giọng, bỗng dừng lại, say khướt ngã gục xuống, rất nhanh tiếng ngáy đã vang lên, dường như nhắc đến Cửu Nương khiến hắn không kìm được muốn chìm vào giấc mơ, để \"gặp gỡ\" mỹ nhân."
+    },
+    {
+      "id": 5,
+      "cn": "孟奇听不出任何有价值的线索，于是和顾长青一起离开了老曹酒店。",
+      "vi": "Mạnh Kỳ không nghe ra bất kỳ manh mối nào có giá trị, bèn cùng Cố Trường Thanh rời khỏi Lão Tào Khách Quán."
+    },
+    {
+      "id": 6,
+      "cn": "等到他们离开，谢酒鬼耳边突然出现了一只白嫩纤细的手，捏住他的耳朵，狠狠一拧。",
+      "vi": "Chờ đến khi họ rời đi, bên tai Tả Tửu Quỷ bỗng xuất hiện một bàn tay trắng nõn, thon dài, bóp chặt vành tai hắn, vặn mạnh một cái."
+    },
+    {
+      "id": 7,
+      "cn": "“哎哟！”谢酒鬼惨叫一声。",
+      "vi": "\"Ai ui!\" Tả Tửu Quỷ kêu thảm một tiếng."
+    },
+    {
+      "id": 8,
+      "cn": "刚踏入租住的院子，孟奇就看到忠牙奢半是激动半是畏惧地来回踱步，公沙月在旁边看着，亦是同样的神情。",
+      "vi": "Vừa bước vào sân viện thuê, Mạnh Kỳ đã thấy Chung Nha Sa vừa kích động vừa sợ hãi đi qua đi lại, Công Sa Nguyệt đứng bên cạnh, thần sắc cũng tương tự."
+    },
+    {
+      "id": 9,
+      "cn": "“大当家，出了什么事情？”得到孟奇眼神提示，顾长青关切地问道。",
+      "vi": "\"Đại đương gia, xảy ra chuyện gì?\" Nhận được ánh mắt nhắc nhở của Mạnh Kỳ, Cố Trường Thanh quan tâm hỏi."
+    },
+    {
+      "id": 10,
+      "cn": "忠牙奢扯出一抹笑容：“元孟支与白城主联名发下请帖，邀请各家兄弟前去城主府赴宴，感谢咱们一路护送。”",
+      "vi": "Chung Nha Sa gượng cười: \"Nguyên Mạnh Chi và Bạch Thành chủ liên danh phát thiệp mời, mời huynh đệ các nhà đến Thành chủ phủ dự tiệc, cảm tạ chúng ta đã hộ tống suốt đường.\""
+    },
+    {
+      "id": 11,
+      "cn": "“一路‘护送’？”孟奇表情冷峻地发出疑问，肚里却暗笑不已，元孟支亦算是睁着眼睛说瞎话。",
+      "vi": "\"Hộ tống 'suốt đường'?\" Mạnh Kỳ lạnh lùng chất vấn, trong bụng lại cười thầm, Nguyên Mạnh Chi cũng coi như là mở mắt nói dối."
+    },
+    {
+      "id": 12,
+      "cn": "忠牙奢叹了口气：“是啊，估摸著元孟支是想与我们摊牌，让我们喝完这顿酒后就离开鱼海，唉，你们没把宝石花出去吧？”",
+      "vi": "Chung Nha Sa thở dài: \"Đúng vậy, e rằng Nguyên Mạnh Chi muốn lật bài ngửa, để chúng ta uống xong bữa rượu này rồi rời khỏi Ngư Hải, ai, các ngươi chưa bán bảo thạch đi chứ?\""
+    },
+    {
+      "id": 13,
+      "cn": "“已经定下了逃跑的路子，五千银子，剩余的事成后再给。”顾长青先当头给了忠牙奢一棒，然后才笑道，“大当家，无妨，既然元孟支要强驱大伙，必然有人不满，今晚或许会生变故，到时候，我们就能浑水摸鱼了。”",
+      "vi": "\"Đã định sẵn đường rút, năm nghìn lạng bạc, phần còn lại sẽ trả sau khi thành sự.\" Cố Trường Thanh trước tiên cho Chung Nha Sa một đòn nặng, rồi mới cười nói, \"Đại đương gia, không sao, nếu Nguyên Mạnh Chi muốn cưỡng bức mọi người rời đi, ắt có người bất mãn, đêm nay có lẽ sẽ sinh biến, đến lúc đó, chúng ta có thể đục nước béo cò.\""
+    },
+    {
+      "id": 14,
+      "cn": "“也是，这么多马队大大小小估摸也有七八十名开窍高手了，七窍八窍的也各有一位，元孟支若是强行驱逐，他们难道会乖乖听命？纵使白霸征相助，咱们人多势众，也不是好相与的，哼，元孟支就算浑身是铁，又能打得了几颗钉？”忠牙奢早就想到这些，只不过需要旁人说出，好给自己安慰和勇气。",
+      "vi": "\"Cũng phải, nhiều mã đội lớn nhỏ ước chừng cũng có bảy tám mươi cao thủ Khai Khiếu, cả Thất Khiếu lẫn Bát Khiếu mỗi loại đều có một người, nếu Nguyên Mạnh Chi cưỡng chế trục xuất, bọn họ há sẽ ngoan ngoãn nghe lệnh? Cho dù Bạch Bá Chinh giúp sức, chúng ta đông người thế mạnh, cũng không phải hạng dễ đối phó, hừ, Nguyên Mạnh Chi dù có toàn thân là sắt, cũng chỉ đóng được mấy cái đinh?\" Chung Nha Sa sớm đã nghĩ đến những điều này, chỉ là cần người khác nói ra, để tự an ủi và lấy can đảm."
+    },
+    {
+      "id": 15,
+      "cn": "他顿了顿，看向孟奇和顾长青：“小孟兄弟，今晚你和小月跟着我赴宴，遇事不要莽撞，小顾兄弟和吴兄弟留在这里，让兄弟们准备好，一旦发生混乱，立刻趁火打劫。”",
+      "vi": "Hắn dừng lại, nhìn Mạnh Kỳ và Cố Trường Thanh: \"Tiểu Mạnh huynh đệ, đêm nay ngươi và Tiểu Nguyệt theo ta dự tiệc, gặp chuyện đừng nóng vội, Tiểu Cố huynh đệ và Ngô huynh đệ ở lại đây, bảo huynh đệ chuẩn bị sẵn, một khi hỗn loạn, lập tức thừa cơ cướp bóc.\""
+    },
+    {
+      "id": 16,
+      "cn": "既然宴非好宴，自然要带最强的好手去，所以哪怕孟奇表现的莽撞不讲规矩，忠牙奢也不得不带上他，而公沙月虽然是三当家，实力却要强过二当家吴勇一筹。",
+      "vi": "Vì tiệc không phải tiệc tốt, tự nhiên phải mang theo hảo thủ mạnh nhất, nên dù Mạnh Kỳ tỏ ra nóng nảy, không giữ phép tắc, Chung Nha Sa cũng buộc phải mang hắn theo, còn Công Sa Nguyệt tuy là Tam đương gia, thực lực lại hơn Nhị đương gia Ngô Dũng một bậc."
+    },
+    {
+      "id": 17,
+      "cn": "有人赴宴，也得有人看家，准备打劫之事，因此忠牙奢让“军师”顾长青留下，并安排吴勇监视和辅助他。",
+      "vi": "Có người dự tiệc, cũng phải có người giữ nhà, chuẩn bị việc cướp bóc, vì vậy Chung Nha Sa để \"quân sư\" Cố Trường Thanh ở lại, và sắp xếp cho Ngô Dũng giám sát, hỗ trợ hắn."
+    },
+    {
+      "id": 18,
+      "cn": "听到有这样的宴会，孟奇大概猜到了元孟支的心思，即使忠牙奢不让自己去，自己也得找个借口去，故而他没有推辞，言简意赅地道：“我都听你的，大当家。”",
+      "vi": "Nghe có tiệc như vậy, Mạnh Kỳ đại khái đoán được tâm tư của Nguyên Mạnh Chi, dù Chung Nha Sa không để mình đi, mình cũng phải tìm cớ mà đi, cho nên hắn không từ chối, nói ngắn gọn: \"Ta đều nghe theo ngươi, Đại đương gia.\""
+    },
+    {
+      "id": 19,
+      "cn": "“好，大伙回房休息，等待晚上，小顾兄弟，我们出发后，麻烦你再跑一趟老曹酒店，让谢酒鬼准备好。”忠牙奢很有老大气度地做了最后吩咐。",
+      "vi": "\"Tốt, mọi người về phòng nghỉ ngơi, chờ đến tối, Tiểu Cố huynh đệ, sau khi chúng ta xuất phát, phiền ngươi chạy thêm một chuyến đến Lão Tào Khách Quán, bảo Tả Tửu Quỷ chuẩn bị sẵn.\" Chung Nha Sa với khí độ lão đại, đưa ra chỉ thị cuối cùng."
+    },
+    {
+      "id": 20,
+      "cn": "回到房中，孟奇背负双手，来回踱步，心里思绪此起彼伏，难以平静。",
+      "vi": "Trở về phòng, Mạnh Kỳ chắp tay sau lưng, đi tới đi lui, tâm tư cuộn trào, khó lòng bình tĩnh."
+    },
+    {
+      "id": 21,
+      "cn": "“这种场合，若是有‘悲酥清风’，事情就简单多了。”孟奇叹了口气，他一直在等待“时机”，可那种“时机”，在沙漠中实在少见，也就绿洲里多一点，一直没能碰上，而没有“时机”，无论正面还是调虎离山等阴谋诡计，成功可能都不大，因为元孟支压根儿就是等着你这么做，完全没有出其不意的优势。",
+      "vi": "“Trong hoàn cảnh này, nếu có ‘Bi Tô Thanh Phong’, mọi chuyện sẽ đơn giản hơn nhiều.” Mạnh Kỳ thở dài. Hắn vẫn luôn chờ đợi “thời cơ”, nhưng loại “thời cơ” ấy trong sa mạc thật hiếm hoi, chỉ có ở ốc đảo mới nhiều hơn một chút, mà hắn vẫn chưa gặp được. Không có “thời cơ”, bất kể dùng kế trực diện hay điều hổ ly sơn, khả năng thành công đều không cao, bởi Nguyên Mạnh Chi vốn đang chờ hắn ra tay, hoàn toàn không có yếu tố bất ngờ."
+    },
+    {
+      "id": 22,
+      "cn": "若是时间充裕，孟奇倒是能想出办法，等待特定地形，顺着元孟支这种思维模式救人，可时不待我啊！",
+      "vi": "Nếu thời gian dư dả, Mạnh Kỳ hẳn đã nghĩ ra cách, chờ đợi địa hình đặc thù, thuận theo lối suy nghĩ của Nguyên Mạnh Chi để cứu người, nhưng thời không đợi người!"
+    },
+    {
+      "id": 23,
+      "cn": "这种宴会场合，人多味杂，鼻窍严重被影响，无色无嗅又专门针对内功的“悲酥清风”效果绝对很好，毕竟元孟支没有狂沙神功抵御毒药之能。",
+      "vi": "Trong yến tiệc như thế này, người đông, mùi vị phức tạp, lỗ mũi bị ảnh hưởng nghiêm trọng, “Bi Tô Thanh Phong” vô sắc vô mùi lại chuyên khắc chế nội công, hiệu quả chắc chắn rất tốt, bởi Nguyên Mạnh Chi không có Khương Sa Thần Công để chống lại độc dược."
+    },
+    {
+      "id": 24,
+      "cn": "而七心海棠制成的蜡烛，虽然同样无色无嗅，但它乃剧毒，对所有人都有影响，普通人发作的更快。这种宴会场合上，必然有着侍女仆役，先不提伤及无辜违不违背自身底线的问题，光是他们提前中毒发作就能让元孟支等人在中毒未深时惊醒过来，自己根本没有机会，反倒会被近百名马匪围杀。",
+      "vi": "Còn nến làm từ Thất Tâm Hải Đường, tuy cũng vô sắc vô mùi, nhưng là kịch độc, ảnh hưởng đến tất cả mọi người, người thường phát tác nhanh hơn. Trong yến tiệc tất nhiên có tỳ nữ bộc dịch, chưa bàn đến việc làm hại vô tội có vi phạm nguyên tắc hay không, chỉ cần họ phát tác sớm, Nguyên Mạnh Chi và đám người sẽ tỉnh lại khi độc chưa sâu, bản thân hắn sẽ không có cơ hội, ngược lại còn bị gần trăm tên mã tặc bao vây giết chết."
+    },
+    {
+      "id": 25,
+      "cn": "另外还有一点就是，这些手段都是建立在元孟支等人完全对放毒毫无戒备之上，可这几乎不可能，他明显是想借这种混乱的场合，引自己出手救人，各方面肯定都会考虑周到。",
+      "vi": "Ngoài ra, những thủ đoạn này đều dựa trên giả thiết rằng Nguyên Mạnh Chi và đám người hoàn toàn không đề phòng việc hạ độc, nhưng điều đó gần như không thể. Rõ ràng hắn muốn mượn hoàn cảnh hỗn loạn này để dụ hắn ra tay cứu người, mọi mặt chắc chắn đều được tính toán chu đáo."
+    },
+    {
+      "id": 26,
+      "cn": "“只能随机应变，见机行事了。”孟奇再次叹了口气，或许机会就在忠牙奢等跟随马匪与元孟支冲突，引发混乱上面，不过不知道这个机会是不是元孟支故意制造的。",
+      "vi": "“Chỉ có thể tùy cơ ứng biến, thấy cơ mà hành sự.” Mạnh Kỳ lại thở dài. Có lẽ cơ hội nằm ở chỗ Chung Nha Xa và đám người theo mã tặc xung đột với Nguyên Mạnh Chi, gây ra hỗn loạn, nhưng không biết cơ hội này có phải do Nguyên Mạnh Chi cố ý tạo ra hay không."
+    },
+    {
+      "id": 27,
+      "cn": "若是没有机会，孟奇自问也不会做必死无疑之事，只能留着有用之身，为小师弟报仇了。",
+      "vi": "Nếu không có cơ hội, Mạnh Kỳ tự hỏi mình cũng sẽ không làm việc chắc chắn chết, chỉ có thể giữ lại thân thể hữu dụng, để báo thù cho tiểu sư đệ."
+    },
+    {
+      "id": 28,
+      "cn": "整理好思绪，孟奇沉下一颗心，安静地打坐调息，到了这种时候，焦躁急切都是无用，反而会影响判断。",
+      "vi": "Dọn dẹp tâm tư, Mạnh Kỳ trầm tĩnh lại, tĩnh tọa điều tức. Đến lúc này, lo lắng vội vàng đều vô ích, ngược lại còn ảnh hưởng đến phán đoán."
+    },
+    {
+      "id": 29,
+      "cn": "不知不觉到了傍晚，孟奇被顾长青敲门的声音惊醒。",
+      "vi": "Không biết không hay đã đến chiều tối, Mạnh Kỳ bị tiếng gõ cửa của Cố Trường Thanh đánh thức."
+    },
+    {
+      "id": 30,
+      "cn": "“忠牙奢让你准备出发了。”顾长青满脸凝重地道，“你自己小心一点，没有机会就别逞强。”",
+      "vi": "“Trung Nha Sa bảo ngươi chuẩn bị xuất phát.” Cố Trường Thanh mặt mày ngưng trọng nói, “Ngươi tự cẩn thận một chút, không có cơ hội thì đừng cố chấp.”"
+    },
+    {
+      "id": 31,
+      "cn": "孟奇平和笑道：“我省的，我不做一点把握都没有的事情。”",
+      "vi": "Mạnh Kỳ bình hòa cười nói: “Ta hiểu, ta không làm chuyện mà không có chút nắm chắc nào.”"
+    },
+    {
+      "id": 32,
+      "cn": "走出房门，踏入院子，孟奇忽然感觉一阵大风吹过，将树枝吹得摇摇晃晃。",
+      "vi": "Bước ra khỏi cửa phòng, đặt chân vào sân, Mạnh Kỳ bỗng cảm thấy một trận gió lớn thổi qua, khiến cành cây lay lắt rung rinh."
+    },
+    {
+      "id": 33,
+      "cn": "他愕然抬头，看向天空，只见还被夕阳笼罩的暗红渐渐变得阴沉。",
+      "vi": "Hắn ngẩn ngơ ngẩng đầu, nhìn lên bầu trời, chỉ thấy sắc đỏ sẫm còn bị ánh hoàng hôn bao phủ dần trở nên u ám."
+    },
+    {
+      "id": 34,
+      "cn": "“起风了……”孟奇的表情非常奇怪，似惊似喜。",
+      "vi": "“Gió nổi rồi…” Biểu tình của Mạnh Kỳ rất kỳ quái, vừa kinh vừa hỉ."
+    },
+    {
+      "id": 35,
+      "cn": "他脑海里只有一个想法，来自以前不知道从什么课本什么书籍上看到过的题目：“对大型绿洲强对流天气的研究”……",
+      "vi": "Trong đầu hắn chỉ có một ý nghĩ, đến từ một đề tài nào đó mà trước đây không biết đọc được trong sách giáo khoa hay cuốn sách nào: “Nghiên cứu về thời tiết đối lưu mạnh ở các ốc đảo quy mô lớn”..."
+    },
+    {
+      "id": 36,
+      "cn": "鱼海广袤，烟波浩渺，所以这是一个延绵极广的绿洲。",
+      "vi": "Biển cá mênh mông, khói sóng bao la, cho nên đây là một ốc đảo trải dài vô cùng rộng lớn."
+    },
+    {
+      "id": 37,
+      "cn": "顾长青跟着抬头，不明所以地附和道：“对啊，起风了，要下暴雨了，可你感叹个什么劲？”",
+      "vi": "Cố Trường Thanh cũng ngẩng đầu theo, không hiểu vì sao mà phụ họa: “Đúng vậy, gió nổi rồi, sắp có mưa lớn, nhưng ngươi cảm thán cái gì vậy?”"
+    },
+    {
+      "id": 38,
+      "cn": "一般而言，这样的状态和天色都意味着暴雨。",
+      "vi": "Nói chung, trạng thái và sắc trời như vậy đều có nghĩa là mưa bão."
+    },
+    {
+      "id": 39,
+      "cn": "孟奇表情收敛，重新变得波澜不惊，不过却明显地透出几分轻松：“因为时机到了……”",
+      "vi": "Biểu tình của Mạnh Kỳ thu lại, trở nên bình thản như trước, nhưng rõ ràng lộ ra vài phần thư thái: “Bởi vì thời cơ đã đến...”"
+    },
+    {
+      "id": 40,
+      "cn": "“时机到了？”顾长青惊喜地看着孟奇。",
+      "vi": "“Thời cơ đã đến rồi sao?” Cố Trường Thanh kinh hỉ nhìn Mạnh Kỳ."
+    },
+    {
+      "id": 41,
+      "cn": "孟奇没有回答，背负双手走向忠牙奢等人，边走边哼：“下雨了，打雷了，收衣服了。”",
+      "vi": "Mạnh Kỳ không đáp, hai tay đút sau lưng, bước về phía Trung Nha Sa và những người khác, vừa đi vừa huýt sáo: “Trời mưa rồi, sấm chớp rồi, thu quần áo đi.”"
+    },
+    {
+      "id": 42,
+      "cn": "又半遮半掩！顾长青牙痒痒地看着孟奇背影，恨不得胖揍他一顿，不过他很快收敛心思，出门去老曹酒店了。",
+      "vi": "Lại nửa che nửa hở! Cố Trường Thanh ngứa răng nhìn bóng lưng Mạnh Kỳ,恨不得 đấm cho hắn một trận tơi bời, nhưng hắn nhanh chóng thu liễm tâm thần, ra cửa đến quán trọ của lão Tào."
+    },
+    {
+      "id": 43,
+      "cn": "宴非好宴，忠牙奢压力颇大，一路之上都保持着沉默，孟奇左手按剑，冷峻著一张脸，同样没有说话。",
+      "vi": "Tiệc này chẳng phải tiệc vui, Trung Nha Sa áp lực lớn, suốt đường đi đều giữ im lặng. Mạnh Kỳ tay trái đặt lên kiếm, gương mặt lạnh lùng, cũng không nói lời nào."
+    },
+    {
+      "id": 44,
+      "cn": "入了城主府，在侍女引领下走进一间宽广的大厅，找到了自己的座位，忠牙奢环顾四周，发现每一名马匪似乎都有属于自己的案几——白霸征慕中原人物风貌，喜好古礼，所以非是方桌，而是一人一几，忠牙奢等马匪头子位于道路两侧，孟奇和公沙月在他身后。",
+      "vi": "Vào đến phủ Thành chủ, dưới sự dẫn đường của tỳ nữ, họ bước vào một đại sảnh rộng rãi, tìm được chỗ ngồi của mình. Trung Nha Sa nhìn quanh, phát hiện mỗi tên mã tặc dường như đều có một án kỷ riêng — Bạch Bá Chinh ngưỡng mộ phong thái nhân vật Trung Nguyên, thích cổ lễ, nên không dùng bàn vuông, mà mỗi người một kỷ. Các thủ lĩnh mã tặc như Trung Nha Sa ngồi hai bên lối đi, Mạnh Kỳ và Công Sa Nguyệt ở phía sau hắn."
+    },
+    {
+      "id": 45,
+      "cn": "忠牙奢看着一名名熟悉的马匪进来，被侍女有条不紊地安排著，毫无混乱，内心突生恐惧，这样的情况说明，元孟支或者白霸征对自己等人的情况很了解，知道有哪些马匪头子，也知道各自带了多少弟兄。",
+      "vi": "Trung Nha Sa nhìn từng tên mã tặc quen thuộc bước vào, được tỳ nữ sắp xếp ngăn nắp, không chút hỗn loạn, trong lòng bỗng sinh ra nỗi sợ hãi. Tình huống này cho thấy, Nguyên Mạnh Chi hoặc Bạch Bá Chinh rất am hiểu tình hình của bọn họ, biết có những thủ lĩnh mã tặc nào, và mỗi người dẫn theo bao nhiêu huynh đệ."
+    },
+    {
+      "id": 46,
+      "cn": "“不能和他们起冲突。”他如此告诫著自己。",
+      "vi": "“Không thể xung đột với bọn họ.” Hắn tự nhắc nhở mình như vậy."
+    },
+    {
+      "id": 47,
+      "cn": "“忠大当家，咱们真是有缘啊。”王弘的声音忽然响在忠牙奢耳边，他被安排在了附近的位置。",
+      "vi": "“Trung đại đương gia, chúng ta thật là có duyên.” Giọng Vương Hồng bỗng vang lên bên tai Trung Nha Sa, hắn được sắp xếp ngồi ở vị trí gần đó."
+    },
+    {
+      "id": 48,
+      "cn": "孟奇左手按剑，一副随时准备动手的样子，看得王弘这袒露胸毛的家伙又恨又不自在。",
+      "vi": "Mạnh Kỳ tay trái đặt lên kiếm, dáng vẻ sẵn sàng động thủ bất cứ lúc nào, khiến Vương Hồng, kẻ để lộ lông ngực, vừa hận vừa bất an."
+    },
+    {
+      "id": 49,
+      "cn": "他看了看前方空着的位置，心中有了计较，哈哈大笑道：“小孟兄弟，你不是心高气傲，想要扬名立万吗？现在就是机会，只要能打败这里任何一名马队首领，你立刻就会出名！若是能击败元孟大哥，嘿嘿，要不了多久，整个瀚海都会传颂你的名字！”",
+      "vi": "Hắn liếc nhìn chỗ trống phía trước, trong lòng đã có toan tính, cười ha hả: “Tiểu Mạnh huynh đệ, ngươi chẳng phải kiêu ngạo, muốn dương danh lập vạn sao? Bây giờ chính là cơ hội, chỉ cần đánh bại bất kỳ thủ lĩnh mã đội nào ở đây, ngươi lập tức sẽ nổi danh! Nếu có thể đánh bại Nguyên Mạnh đại ca,嘿嘿, chẳng bao lâu nữa, cả Hãn Hải sẽ truyền tụng tên ngươi!”"
+    },
+    {
+      "id": 50,
+      "cn": "“王弘，你不要胡说八道。”忠牙奢吓了一跳，真怕孟奇跳出去挑战马匪首领，这完全不给元孟支面子！他一边用眼神示意孟奇冷静，不要冲动，一边喝骂王弘。",
+      "vi": "“Vương Hồng, ngươi đừng nói nhảm.” Trung Nha Sa giật mình, thật sợ Mạnh Kỳ nhảy ra thách thức thủ lĩnh mã tặc, điều này hoàn toàn không cho Nguyên Mạnh Chi mặt mũi! Hắn vừa dùng ánh mắt ra hiệu cho Mạnh Kỳ bình tĩnh, đừng bốc đồng, vừa quát mắng Vương Hồng."
+    },
+    {
+      "id": 51,
+      "cn": "王弘带着自己的弟兄坐下，嘿嘿笑了一声：“小孟兄弟，你不是不爱讲规矩吗？现在就是你的机会，只要挑翻了元孟老大，我们都听你的！莫非你是胆小鬼？”",
+      "vi": "Vương Hồng cùng huynh đệ của mình ngồi xuống, cười hề hề: “Tiểu Mạnh huynh đệ, ngươi chẳng phải không thích tuân thủ quy củ sao? Bây giờ chính là cơ hội của ngươi, chỉ cần lật đổ Nguyên Mạnh lão đại, chúng ta đều nghe theo ngươi! Hay là ngươi là kẻ hèn nhát?”"
+    },
+    {
+      "id": 52,
+      "cn": "孟奇闭上眼睛，精气神意内敛，等待机会。",
+      "vi": "Mạnh Kỳ nhắm mắt, tinh khí thần ý thu liễm, chờ đợi cơ hội."
+    },
+    {
+      "id": 53,
+      "cn": "见孟奇沉得住气，忠牙奢对他的评价又高了一筹，而王弘撇了撇嘴巴，继续撺掇和讽刺著孟奇。",
+      "vi": "Thấy Mạnh Kỳ trầm tĩnh được, Trung Nha Sa càng đánh giá cao hắn hơn một bậc, còn Vương Hồng bĩu môi, tiếp tục xúi giục và châm chọc Mạnh Kỳ."
+    },
+    {
+      "id": 54,
+      "cn": "过了片刻，碧绿眼眸、淡黄胡须的元孟支带着都末、真慧等从后堂步入，鱼海城城主白霸征作为主人相陪。",
+      "vi": "Một lát sau, Nguyên Mạnh Chi với đôi mắt xanh biếc, bộ râu vàng nhạt, cùng Đô Mạt, Chân Tuệ và những người khác bước ra từ hậu đường, Thành chủ Bạch Bá Chinh của Ngư Hải Thành với tư cách chủ nhân đi cùng."
+    },
+    {
+      "id": 55,
+      "cn": "白霸征有一半汉族血统，五官如同石雕，他年过半百，头发花白，戴高冠，穿宽袍，大袖飘飘，很有几分士大夫风采。",
+      "vi": "Bạch Bá Chinh có một nửa huyết thống Hán tộc, ngũ quan như tạc từ đá, tuổi đã quá ngũ tuần, tóc bạc phơ, đội mũ cao, mặc áo rộng, tay áo bay phất phơ, mang几分 phong thái sĩ đại phu."
+    },
+    {
+      "id": 56,
+      "cn": "孟奇睁开双眼，看向真慧，见他脸色如常，只是蕴含着几分难过和想念，稍微放下了一点心。",
+      "vi": "Mạnh Kỳ mở mắt, nhìn về phía Chân Tuệ, thấy sắc mặt hắn bình thường, chỉ ẩn chứa chút buồn bã và nhớ nhung, hắn hơi yên lòng một chút."
+    },
+    {
+      "id": 57,
+      "cn": "白霸征、元孟支等相继入席，而真慧被一名马匪押在一旁，眼巴巴地看着几上美食，舔了舔嘴唇。",
+      "vi": "Bạch Bá Chinh, Nguyên Mạnh Chi và những người khác lần lượt ngồi vào chỗ, còn Chân Tuệ bị một tên mã tặc áp giải sang một bên, mắt nhìn chằm chằm vào mỹ thực trên kỷ, liếm môi."
+    },
+    {
+      "id": 58,
+      "cn": "这货就知道吃！孟奇笑骂一声，重新闭上双眼，酝酿气势。",
+      "vi": "Đồ này chỉ biết ăn! Mạnh Kỳ cười mắng một tiếng, lại nhắm mắt, ngưng tụ khí thế."
+    },
+    {
+      "id": 59,
+      "cn": "元孟支看着下方众马匪，轻咳了一声，准备说话。",
+      "vi": "Nguyên Mạnh Chi nhìn xuống đám mã tặc bên dưới, ho nhẹ một tiếng, chuẩn bị lên tiếng."
+    },
+    {
+      "id": 60,
+      "cn": "轰隆！",
+      "vi": "Ầm!"
+    },
+    {
+      "id": 61,
+      "cn": "天空忽有炸雷响起，将元孟支的开口打断。",
+      "vi": "Bầu trời chợt vang lên tiếng sấm rền, cắt ngang lời đang nói dở của Nguyên Mạnh Chi."
+    },
+    {
+      "id": 62,
+      "cn": "外面乌云汇聚，一道道银蛇乱舞。",
+      "vi": "Bên ngoài mây đen cuồn cuộn tụ lại, từng tia chớp bạc uốn lượn điên cuồng."
+    },
+    {
+      "id": 63,
+      "cn": "元孟支重新咳嗽一声，吸引了众人注意，可就在这时，他看到一名少年马匪按剑从人群中走出，走到了过道中央。",
+      "vi": "Nguyên Mạnh Chi lại ho khan một tiếng, thu hút ánh nhìn của mọi người, nhưng đúng lúc ấy, hắn nhìn thấy một tên thảo khấu trẻ tuổi rút kiếm, bước ra khỏi đám đông, tiến đến giữa lối đi."
+    },
+    {
+      "id": 64,
+      "cn": "在忠牙奢茫然惊惧的表情里，孟奇冷峻平静地拔出冰阙剑，指著元孟支：",
+      "vi": "Trong ánh mắt ngơ ngác, kinh hãi của Trung Nha Sa, Mạnh Kỳ lạnh lùng, bình thản rút ra Băng Khuyết Kiếm, chỉ thẳng vào Nguyên Mạnh Chi:"
+    },
+    {
+      "id": 65,
+      "cn": "“我要挑战你。”",
+      "vi": "“Ta muốn thách đấu ngươi.”"
+    },
+    {
+      "id": 66,
+      "cn": "啊？包括王弘在内，所有人都张大了嘴巴。(",
+      "vi": "Hả? Kể cả Vương Hồng, tất cả mọi người đều há hốc mồm."
+    }
+  ]
+}

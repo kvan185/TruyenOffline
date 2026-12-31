@@ -1,0 +1,37 @@
+{
+  "id": 505,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "13": {
+      "issue": "Đại từ nhảy ngôi: 'tôi không khuyên cô nên bắt chước' trong khi Sara Mel là nam và lớn tuổi.",
+      "suggestion": "tôi không khuyên ngài nên bắt chước"
+    },
+    "16": {
+      "issue": "Đại từ xưng hô chưa chuẩn: 'Bà Lucrecia' (露克蕾西娅女士 dịch là tiểu thư/cô Lucrecia sẽ phù hợp hơn vì Lucrecia là con gái Duncan, không lớn tuổi hơn Sara).",
+      "suggestion": "cô Lucrecia"
+    },
+    "19": {
+      "issue": "Đại từ xưng hô chưa chuẩn do lỗi gọi nhầm ở câu 16: 'Bà, bà không cần...'",
+      "suggestion": "\"Cô, cô không cần nhấn mạnh tin tức này thêm lần nữa...\""
+    },
+    "24": {
+      "issue": "Dịch sai từ '惊惧' (kinh hãi/sợ hãi) thành 'kinh tởm' (ghê tởm), lệch nghĩa gốc.",
+      "suggestion": "một nỗi sợ hãi và tuyệt vọng khó tả"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (苟延残喘) chưa được dịch.",
+      "suggestion": "Một nơi trú ẩn, hay một chiếc lồng chật vật kéo dài hơi tàn — tương lai không mấy lạc quan."
+    },
+    "41": {
+      "issue": "Thế giới đang thiêu rụi là sai ngữ pháp (thiêu rụi là ngoại động từ, thiếu tân ngữ hoặc phải dùng bị động).; Cụm 'những vệt sáng bóng lộn xộn' dịch từ 错乱的光影 chưa chính xác nghĩa.",
+      "suggestion": "những luồng ánh sáng hỗn loạn"
+    },
+    "47": {
+      "issue": "Lậm cấu trúc Hán 'đến đi tự do' (来去自由).",
+      "suggestion": "thật sự muốn đến thì đến, muốn đi thì đi"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 496,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Đại từ nhảy ngôi từ số nhiều (Ngài / Tứ Thần) sang số ít (Ngài) không khớp với ngữ cảnh tiếng Việt.",
+      "suggestion": "Tứ Thần chưa chắc đã là những tồn tại trật tự ổn định, các Ngài cũng có khả năng sa ngã và mất kiểm soát, mà quá trình 'mất kiểm soát' tương tự trên thế giới này có lẽ đã xảy ra không chỉ một lần, việc thế tục hiện tại được Tứ Thần che chở, có lẽ chỉ là vì những vị thần vẫn còn giữ được sự tỉnh táo nay chỉ còn lại các Ngài;"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '淡淡' trong câu thoại của Duncan.",
+      "suggestion": "\"Ít nhất đây là những gì tôi đã thấy, đã nghe,\" Duncan điềm đạm nói, \"Tất nhiên, tình báo phiến diện..."
+    },
+    "19": {
+      "issue": "Dịch '幽邃恶魔' thành 'U Thúy Ma Quỉ' không mượt và không đồng nhất với hệ thống thuật ngữ.",
+      "suggestion": "\"Nhưng ngươi có thể mở 'đường hầm' dẫn đến U Thúy Thâm Hải, thậm chí có thể đưa Shirley trốn qua đó,\" Duncan nhìn chằm chằm con ác ma U Thúy duy nhất có mặt, \"Ngươi từng nói, chó săn U Thúy là loài ác ma sinh ra ở gần Thánh Chủ, 'nhà' của ngươi nằm ngay cạnh Thánh Chủ.\""
+    },
+    "29": {
+      "issue": "Còn sót dấu '**'; Ký tự lạ '震**' và 'rung **'",
+      "suggestion": "Thay bằng 'chấn động'"
+    },
+    "37": {
+      "issue": "Còn sót dấu '**'; Ký tự lạ 'hứng ** máu nóng'",
+      "suggestion": "Thay bằng 'hứng khởi' hoặc 'cao hứng'"
+    }
+  }
+}

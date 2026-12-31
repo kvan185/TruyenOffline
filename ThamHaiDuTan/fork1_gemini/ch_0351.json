@@ -1,0 +1,53 @@
+{
+  "id": 351,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 3,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Cụm 'cảng khu vực' gượng gạo, 'thư ký mật' chưa sát nghĩa机要秘书 (thư ký cơ yếu).",
+      "suggestion": "Tổng chỉ huy phòng thủ cảng, Lister, chỉ nghỉ ngơi chưa đầy một giờ vào nửa đêm, rồi lại tái xuất trong phòng chỉ huy. Tại đây, ông gặp mấy vị chỉ huy khác cũng đang cau mày lo lắng, cùng một thư ký cơ yếu vừa từ tòa thị chính đến."
+    },
+    "14": {
+      "issue": "Dịch sót từ 海雾号 thành Tàu Sương Biển trong khi tên gốc có chữ 号 (tàu).",
+      "suggestion": "Tín hiệu đèn từ tàu Sương Biển."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phách tiếng Việt (Li斯特).",
+      "suggestion": "Sắc mặt Lister có chút đờ đẫn..."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phách tiếng Việt (Li斯特), 'thư ký mật vụ' sai nghĩa với机要秘书 (thư ký cơ yếu/cơ quan).",
+      "suggestion": "Lister mím môi, lại chăm chú nhìn những ký hiệu lộn xộn đó thêm vài giây trước khi ngẩng đầu lên, nhìn vị thư ký cơ yếu đang đầy vẻ lo âu."
+    },
+    "31": {
+      "issue": "Đại từ không nhất quán: đoạn trước dùng 'anh' (câu 22, 23, 27, 30), câu này chuyển ngột ngạt sang 'hắn'.",
+      "suggestion": "Bữa sáng rất ngon, đáng tiếc là thân xác mà anh đang dùng hiện tại không có phúc phận để thưởng thức."
+    },
+    "32": {
+      "issue": "Dịch '副身体' thành 'bộ xương' là sai nghĩa (phải là 'thân xác/cơ thể'), đồng thời đoạn cuối lặp từ 'thân xác'.",
+      "suggestion": "Tuy đều là “thân xác tạm thời”, nhưng thân xác mà Duncan đang dùng và cơ thể trong tiệm đồ cổ của Pland thực chất hoàn toàn khác biệt. Cơ thể của Pland tuy cũng tiếp quản sau khi chết, nhưng do tổn thương nhẹ và tiếp quản kịp thời, trạng thái hiện tại gần như không khác gì người sống. Còn thân xác mà anh đang dùng ở Frost... lại đã mất đi phần lớn các chức năng bên trong."
+    },
+    "34": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Chính Duncan cũng không thể nói rõ nguyên lý bên trong là gì, nhưng thế giới này có quá nhiều chuyện kỳ quái, anh cũng sớm đã thông suốt."
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Kỳ quái thì cứ kỳ quái, dù sao bản thân anh ở thế giới này đã là thứ dị thường lớn nhất rồi."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "câu 'cảm thấy việc đối diện với sự thật cùng gã ngốc này' dịch sai từ '较真' (so đo, chấp nhặt, kỳ kèo nghiêm túc)",
+      "suggestion": "cảm thấy việc so đo với gã ngốc này thực sự là một điều khiến thân tâm đều kiệt quệ"
+    },
+    "54": {
+      "issue": "câu 'Đã có quan chức Frost bận rộn' sai nghĩa và lủng củng so với '既然寒霜当局忙起来了' (Vì chính quyền Frost đã bắt đầu bận rộn); dịch '线人' thành 'người trong cuộc' chưa chuẩn bằng 'người chỉ điểm' hoặc 'cộng tác viên'",
+      "suggestion": "chúng ta sẽ chào hỏi một 'người chỉ điểm' dưới trướng Tirian"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 711,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Thừa dấu phẩy trước dấu nháy kép ở đoạn giữa câu.",
+      "suggestion": "...khí tức u thâm nồng nặc,"
+    },
+    "10": {
+      "issue": "Dịch thừa chữ 'hai' thành 'hai chiếc' từ nguyên tác '两位两艘' (lỗi lặp từ gốc, tiếng Việt chỉ cần một từ).",
+      "suggestion": "...đang xuống từ hai chiếc thuyền nhỏ,"
+    },
+    "15": {
+      "issue": "Cụm từ 'lớp nhẹ' là lỗi dịch sót/hiểu sai từ '轻甲' (giáp nhẹ).",
+      "suggestion": "...khoác bộ giáp bó sát cùng kiểu với giáp nhẹ trên người Fanna,"
+    },
+    "20": {
+      "issue": "Từ 'khó chịu' không sát nghĩa bằng 'căng thẳng/căng cứng người' (绷不住)",
+      "suggestion": "Fanna chưa kịp nghe hết đã thấy hơi căng cứng người..."
+    },
+    "30": {
+      "issue": "Cụm 'giọng đầy tâm huyết' không phù hợp với sắc thái '语重心长' (ân cần khuyên nhủ/lời dài ý sâu)",
+      "suggestion": "Fanna suy nghĩ một lát, gương mặt vô cùng nghiêm túc nhìn người hậu bối trước mặt, ân cần khuyên nhủ:"
+    },
+    "41": {
+      "issue": "Chữ 'TM' (từ lóng tiếng Trung) bị giữ nguyên thành tiếng Anh, chưa được bản địa hóa tương đương.",
+      "suggestion": "Con đường quái quỷ này / Con đường chết tiệt này"
+    },
+    "45": {
+      "issue": "Dùng 'hòa tan vào' cho 仿佛融合在一起 (dường như dung hợp/hòa lẫn vào nhau) nghe chưa sát nghĩa chất liệu bùn đặc.",
+      "suggestion": "dường như hòa lẫn vào nền đường xung quanh, với chất kết cấu tựa như bùn lầy đông cứng."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 218,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 4,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "邺都 dịch thành 'Lữ Đô' là sai tên địa danh.",
+      "suggestion": "Nghiệp Đô"
+    },
+    "6": {
+      "issue": "Dính từ convert: 'da đầu tê dại'; 'Điểu đệ' là lỗi dịch bậy đại từ nhân xưng và từ ngữ (表弟 - biểu đệ).",
+      "suggestion": "Biểu đệ"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Dùng dấu chấm ngắt câu lủng củng và cụm 'đồ đệ bị đuổi khỏi Thiếu Lâm' không chuẩn.",
+      "suggestion": "Là Chân Định, kẻ bỏ trốn/đệ tử phá giới bị trục xuất của Thiếu Lâm."
+    },
+    "23": {
+      "issue": "Câu dịch 'thà cẩn thận hơn là tốt' lủng củng và chưa diễn đạt đúng ý 'thà cẩn thận trên hết'.",
+      "suggestion": "nhưng chuyện này thà cẩn thận trên hết, không thể lơ là đại ý."
+    },
+    "25": {
+      "issue": "Tên thành '邺都' ở các câu sau đã dịch là Diệc Đô, nhưng câu này lọt chữ '邺都' (hoặc lỗi gõ chưa Việt hóa toàn bộ).",
+      "suggestion": "Có lẽ ta sẽ thuê một cái viện ở Diệc Đô, không ra khỏi cửa, chuyên tâm luyện võ."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Từ '地契' dịch là 'địa chỉ' là sai nghĩa (地契 là văn tự nhà đất / khế ước đất đai).",
+      "suggestion": "...hắn có ba tờ khế ước nhà đất ở Giang Đông, nhưng từ Hoàn Châu đến Giang Đông, chắc phải mất hai ba tháng."
+    },
+    "28": {
+      "issue": "Lọt từ tiếng Anh 'gemstone' vào bản dịch.",
+      "suggestion": "Hắn định bán bảo thạch, mua một thanh trường kiếm lợi khí..."
+    },
+    "29": {
+      "issue": "Dịch '邪神之眼' thành 'Xà Thần Chi Nhãn' là sai chữ Tà (邪).",
+      "suggestion": "Ngoài ra, hắn còn muốn tìm cơ hội định giá \"Tà Thần Chi Nhãn\", xem có ứng dụng..."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '憧憬' chưa được dịch.",
+      "suggestion": "Họ đều còn trẻ, nhỏ nhất chừng mười tuổi, lớn nhất cũng chỉ đôi mươi, đối với giang hồ vẫn còn ở giai đoạn mơ hồ và đầy hướng tới."
+    },
+    "44": {
+      "issue": "Cụm từ 'sâu đào' dịch máy thô thiển từ 深造 (thâm tạo/học lên cao).",
+      "suggestion": "Nghiệp Đô là châu thành của Hoàn Châu, quận thành của Chu Quận, là thành trì đệ nhất phương Tây Nam, phong khí võ thuật nồng đậm, võ quán mọc lên san sát, con cái dân thường chỉ cần bỏ ra một khoản tiền nhỏ là có thể học được võ nghệ, hơn nữa những võ quán này đều có bối cảnh của các môn phái hoặc thế gia, nếu biểu hiện xuất sắc trong quán, nền tảng vững chắc, tương lai rất có thể được đề cử đến môn phái “học tập nâng cao” hoặc đến thế gia làm hộ vệ, là một trong những con đường để con cái dân thường đổi đời."
+    },
+    "45": {
+      "issue": "Lỗi dịch nghĩa từ 抄 (sao chép/chép tay) và cấu trúc Hán Việt 'chép về rồi'.",
+      "suggestion": "“Đúng vậy, quán chủ đã cho người chép bảng mới về rồi!” Một cô gái chừng mười ba mười bốn tuổi mắt long lanh nhìn vào trong võ quán."
+    },
+    "54": {
+      "issue": "Dịch cứng cấu trúc 'đánh bằng hai mươi bảy trại' từ 荡平 (đãng bình/san bằng).",
+      "suggestion": "“Tuyệt Kiếm Tiên Tử Giang Chỉ Vi đơn nhân độc kiếm san bằng hai mươi bảy trại ở Kỳ Bắc Sơn, cường tặc chín khiếu ba tên bỏ mạng, từ bảy khiếu trở lên không đếm xuể... Nhân Bảng xếp hạng thứ chín...” Cô gái nhỏ nãy giờ đọc lên những trải nghiệm gần đây của Giang Chỉ Vi."
+    },
+    "58": {
+      "issue": "Giữ nguyên cụm từ Hán Việt 'giải lực tiếp lực pháp môn' nghe rất cứng.",
+      "suggestion": "“Võ công: Khai lục khiếu, kiếm pháp từ phức tạp chuyển sang giản đơn, chớm chạm đến pháp lý, mang trong mình một môn công pháp mượn lực đả lực vô cùng quỷ dị, khinh công xuất chúng, như ma như ảo.”"
+    },
+    "59": {
+      "issue": "Dịch cứng 'dương dương tự đắc rời đi' cho 扬长而去 (dương trường nhi khứ - nghênh ngang bỏ đi).",
+      "suggestion": "“Chiến tích: Để giúp Hoa Luân của Tăng Hiền Môn, đêm xông vào núi non, dưới kiếm không có đối thủ nào chịu nổi một hiệp, bao gồm cả Tịch Không Sử của La Giáo; ban ngày bước vào thế gia, dưới sự chứng kiến của bao người trảm sát một tên kiếm khách thất khiếu, sau đó nghênh ngang rời đi, như chốn không người; tại Hoa Nguyệt Lâu ở Ấp Thành, đối mặt với bốn cao thủ cửu khiếu, mượn lực đả lực, kiếm pháp đạt đến cảnh giới hóa thê, trong chớp mắt đả thương một người, ép lui một người, sau đó dưới sự tấn công của bảo binh vẫn giữ được tính mạng trốn thoát.”"
+    },
+    "62": {
+      "issue": "Dịch '似伪' thành 'tưởng là giả' là sai nghĩa, từ '伪' ở đây có nghĩa là giả mạo, không có thật. Cấu trúc câu cũng hơi văn phong convert.",
+      "suggestion": "Thân phận: Tây Lương kiếm khách (nghi là giả mạo, thân phận thật đang chờ xác minh)."
+    }
+  }
+}

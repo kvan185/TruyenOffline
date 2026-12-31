@@ -1,0 +1,37 @@
+{
+  "id": 726,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 4,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '顺便'",
+      "suggestion": "Trong lúc chờ đợi, anh nhân tiện khảo sát môi trường kỳ quái của..."
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Lỗi dịch từ: '金属质感的' bị dịch thành 'chất kim loại nhẹ nhàng' (nhẹ nhàng là 轻飘飘/柔和, trong khi 质感 là chất cảm/độ bóng/hiệu ứng chất liệu).",
+      "suggestion": "Đổi 'chất kim loại nhẹ nhàng' thành 'chất kim loại'."
+    },
+    "28": {
+      "issue": "Cụm từ 'chém chém nhau suốt ngày' lặp từ nghe lỏng lẻo, chưa sát nghĩa với '整日厮杀' (chém giết lẫn nhau suốt ngày).",
+      "suggestion": "Đổi 'chém chém nhau suốt ngày' thành 'chém giết lẫn nhau suốt ngày'."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'đầu óc không tỉnh táo' thêm thắt nghĩa so với bản gốc '到处埋头乱撞' (lao đầu cắm cổ đâm loạn khắp nơi).",
+      "suggestion": "Đổi 'chạy khắp nơi, đầu óc không tỉnh táo' thành 'lao đầu cắm cổ chạy loạn khắp nơi'."
+    },
+    "41": {
+      "issue": "Từ 'kết nối' chưa lột tả hết ý ‘连在一起’ (gắn kết, liền một thể) trong ngữ cảnh đồng sinh cộng tử của Shirley và A Cẩu.",
+      "suggestion": "Shirley cúi đầu, nhìn A Cẩu đang gắn liền với mình..."
+    }
+  }
+}

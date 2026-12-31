@@ -1,0 +1,29 @@
+{
+  "id": 599,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Thiếu dấu ngoặc kép mở đầu lời thoại của Morris.",
+      "suggestion": "“Chính vì chúng cùng tồn tại trong một ‘giấc mơ’,” Morris giải thích, “Trong một giấc mơ không thể xuất hiện hai hay nhiều hơn hai hệ thống không-thời gian hoàn toàn độc lập..."
+    },
+    "16": {
+      "issue": "Cụm 'để lại sống sót ít nhất một người' nghe gượng gạo, chưa tự nhiên.",
+      "suggestion": "Tôi đã dặn Rabi phải bắt sống, giữ lại kẻ địch,"
+    },
+    "29": {
+      "issue": "Dùng từ 'obsidian' (tiếng Anh lọt vào văn bản tiếng Việt).",
+      "suggestion": "đôi mắt hắc diệu thạch đen kịt"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu nói của Duncan",
+      "suggestion": "Đừng nói nhiều lời vô nghĩa,"
+    },
+    "46": {
+      "issue": "Động tác '动弹了一下' (cựa quậy, nhúc nhích) bị dịch thành 'lắc đầu' sai nghĩa với '头'",
+      "suggestion": "Đầu Dên cựa quậy một chút, há miệng..."
+    }
+  }
+}

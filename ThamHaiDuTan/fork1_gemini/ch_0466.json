@@ -1,0 +1,25 @@
+{
+  "id": 466,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "14": {
+      "issue": "Đại từ nhảy ngôi từ 'cô' sang 'nàng' (hành động của nàng).",
+      "suggestion": "Thay 'nàng' thành 'cô'."
+    },
+    "40": {
+      "issue": "Dùng từ 'sân khấu' không phù hợp với không gian nghi thức tôn giáo/ma thuật trong bối cảnh u ám.",
+      "suggestion": "đài nghi lễ"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "66": {
+      "issue": "Cụm 'tâm động' (心中一动) dịch thành 'đập thình thịch' là sai nghĩa (thực tế là lòng chợt động tâm/nảy ra ý nghĩ), không phản ánh đúng trạng thái tâm lý.",
+      "suggestion": "Lòng Fanna chợt động, rồi cô thấy người canh gác khổng lồ đó đi thẳng về phía mình."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 218,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 13,
+  "flagged": {
+    "9": {
+      "issue": "Lỗi dịch cụm từ '精神恍惚' thành 'thần hồn nát' (bị cụt nghĩa).",
+      "suggestion": "Cô trông có vẻ tinh thần hoảng hốt..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Dư chữ Hán 'Thành邦' thay vì dịch hoàn toàn.",
+      "suggestion": "...nội dung không ngoài việc thành bang bị dị tượng xâm phạm..."
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'Thành邦' (lẫn tiếng Trung '邦')",
+      "suggestion": "Pland tựa như vừa khỏi bệnh nặng, trật tự trong thành bang vẫn còn hỗn loạn, nhưng ngay cả trong khung cảnh hỗn độn và căng thẳng ấy, Fanna vẫn cảm nhận được một niềm may mắn khó tả và... ấm áp."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'Thành邦' (lẫn tiếng Trung '邦')",
+      "suggestion": "...Nếu tôi nói rằng khi mưa lửa trút xuống, một mình tôi đã quét sạch cả thành bang, bạn có tin không? Fanna liếc nhìn người bạn thân, thực ra sau khi rời đi cùng Heidi, tinh thần của cô đã dần thư giãn, “Mệt muốn chết.”"
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi và không nhất quán (từ 'bạn/tôi' ở các câu trước chuyển thành 'anh/em')",
+      "suggestion": "Im lặng hai giây, Heidi lại lẩm bẩm: \"Không thích thì thôi chứ, từ nhỏ cậu đã đe dọa tớ, bữa trưa của tớ toàn bị cậu ăn hết...\""
+    },
+    "32": {
+      "issue": "Đại từ không nhất quán với đoạn trước (đổi thành 'em')",
+      "suggestion": "Trong xe sau đó chìm vào tĩnh lặng, sau vài giây im lặng, Fanna mới đột nhiên lên tiếng khẽ: \"Cảm ơn, tâm trạng tớ bình tĩnh hơn nhiều rồi.\""
+    },
+    "33": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('ta/cô' không phù hợp với đôi bạn thân xưng hô 'cậu/tớ' hoặc 'bạn/tôi')",
+      "suggestion": "\"Đương nhiên, dù sao tớ cũng là bác sĩ tâm lý xuất sắc nhất của Pland — mà cậu cũng thực sự cần một trạng thái tốt để đối mặt với ngài Dante,\" Heidi nở nụ cười như thể kế hoạch đã thành công, ngay sau đó, chiếc xe dưới sự điều khiển của cô dừng lại một cách ổn định, \"Cậu về đến nhà rồi, nữ hiệp vô địch của tớ — hãy xốc lại tinh thần, hôm nay tất cả chúng ta đều đã nhặt lại được cái mạng về đấy.\""
+    },
+    "43": {
+      "issue": "Đại từ nhảy ngôi giữa các câu trong lời thoại và lời kể (cô/ta/tôi)",
+      "suggestion": "Cô... cô có chắc... thuyền trưởng đang câu cá không?!"
+    },
+    "45": {
+      "issue": "Nhảy ngôi đại từ (ta - cô)",
+      "suggestion": "“Tôi… lúc đó nếu biết trước thì…”"
+    },
+    "47": {
+      "issue": "Nhảy ngôi đại từ (ta - cô)",
+      "suggestion": "“Tôi biết được gì chứ!” Shirley suýt nữa bật khóc, vừa nói vừa quay đầu nhìn về phía Nina, “Cậu… cậu cũng không nói với ta rằng cá của chú cậu được mang về bằng cách này…”"
+    },
+    "48": {
+      "issue": "Nhảy ngôi đại từ",
+      "suggestion": "“Tôi cũng không biết mà,” Nina lắc đầu... “Các người nói xem…”"
+    },
+    "50": {
+      "issue": "Nhảy ngôi đại từ",
+      "suggestion": "Nina gãi đầu, vẻ mặt có chút ngơ ngác: “Phải vậy không? Tôi thấy cũng bình thường mà…”"
+    },
+    "55": {
+      "issue": "Nhảy ngôi đại từ trong đoạn hội thoại",
+      "suggestion": "Giữ nhất quán đại từ xưng hô giữa các nhân vật trẻ tuổi (tớ/cậu hoặc tôi/cô)."
+    }
+  }
+}

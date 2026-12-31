@@ -1,0 +1,29 @@
+{
+  "id": 437,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Thiếu tên chương tiếng Việt",
+      "suggestion": "Chương 437: Đất đai xơ xác"
+    },
+    "32": {
+      "issue": "Dùng từ 'người giữ cổng' chưa nhất quán với thuật ngữ đã khóa '守卫者=Người Thủ Vệ' hoặc '守门人' trong các đoạn khác.",
+      "suggestion": "Đổi 'người giữ cổng' thành 'Người Thủ Vệ'."
+    },
+    "41": {
+      "issue": "Dịch '沸金矿井' thành 'mỏ kim loại sôi', nhưng ở câu [46] lại dịch là 'Mỏ Vàng Sôi'. Cần thống nhất thuật ngữ.",
+      "suggestion": "Thống nhất dịch là 'mỏ kim loại sôi' hoặc 'mỏ Phí Kim'."
+    },
+    "46": {
+      "issue": "Dịch '沸金矿井' thành 'Mỏ Vàng Sôi', chưa thống nhất với câu [41] ('mỏ kim loại sôi').",
+      "suggestion": "Đổi thành 'mỏ kim loại sôi'."
+    },
+    "48": {
+      "issue": "Dịch '另一个我' thành 'bản thân tôi khác', nghe chưa tự nhiên bằng 'bản thể khác' đã dùng ở câu [41] và [43].",
+      "suggestion": "Đổi 'bản thân tôi khác' thành 'bản thể khác'."
+    }
+  }
+}

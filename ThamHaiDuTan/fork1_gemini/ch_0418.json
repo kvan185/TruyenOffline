@@ -1,0 +1,53 @@
+{
+  "id": 418,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Dùng từ 'tên lính' chưa phù hợp với ngữ cảnh quân nhân chính quy của thành bang.",
+      "suggestion": "Một binh sĩ đeo mặt nạ hô hấp nấp sau hàng rào..."
+    },
+    "6": {
+      "issue": "Dịch '小队指挥官' thành 'chỉ huy đội nhỏ' nghe thô và cứng.",
+      "suggestion": "chỉ huy tiểu đội"
+    },
+    "7": {
+      "issue": "Dùng 'tên lính' tương tự câu 5.",
+      "suggestion": "Một binh sĩ khác đột ngột hét lên..."
+    },
+    "14": {
+      "issue": "Dịch '小队指挥官' thành 'chỉ huy đội nhỏ'.",
+      "suggestion": "Chỉ huy tiểu đội từ từ cử động thân thể..."
+    },
+    "35": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' (ở các câu 24, 29) sang 'anh' rồi lại về 'ông' ở câu 38.",
+      "suggestion": "Dùng thống nhất đại từ 'hắn' hoặc 'ông' cho Lawrence."
+    },
+    "37": {
+      "issue": "Martha dùng đại từ 'Ngươi' không phù hợp với ngữ cảnh giao tiếp thông thường với Lawrence trong bản dịch (các câu khác dùng tên hoặc cô/anh/ông).",
+      "suggestion": "Các ngươi -> Các anh / Bạn thấy rồi chứ?"
+    },
+    "41": {
+      "issue": "Dùng từ 'Theo tấm biển hiệu', nhưng câu gốc dùng '据他最近的一块铭牌上' (Gần tấm biển hiệu nhất đối với ông ấy). 'Theo' làm lệch nghĩa gốc.",
+      "suggestion": "Gần tấm biển hiệu nhất đối với ông, những dòng chữ loang lổ vẫn còn có thể nhận ra được—"
+    },
+    "42": {
+      "issue": "Dịch '上城区排污主管道' thành 'Ống cống chính khu phố trên' chưa chuẩn văn phong, '上城区' thường là Thượng Thành Khu hoặc khu Thượng Thành.",
+      "suggestion": "〖Ống dẫn nước thải chính khu Thượng Thành〗"
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi: 'anh chỉ trầm ngâm nhìn xuống hành lang' trong khi trước đó (và các chương trước) Lawrence được xưng là 'ông' (ông già, tuổi tác lớn).",
+      "suggestion": "ông chỉ trầm ngâm nhìn xuống hành lang phía trước, nơi ánh đèn chập chờn."
+    },
+    "52": {
+      "issue": "Dịch '隐隐约约的枪声' thành 'tiếng súng chập chờn' không phù hợp ngữ cảnh âm thanh (chập chờn dùng cho ánh sáng hoặc tín hiệu, âm thanh nên dùng văng vẳng hoặc mờ ảo).",
+      "suggestion": "...cùng những tiếng súng văng vẳng vọng đến từ đâu đó."
+    },
+    "56": {
+      "issue": "Lỗi lặp từ 'tháng năm' và cụm 'mấy chục năm tháng năm tháng'.",
+      "suggestion": "...mà còn là cả mấy chục năm trời – ông vội vàng ngồi dậy khỏi giường, rồi nhanh tay với lấy vật đặt bên cạnh."
+    }
+  }
+}

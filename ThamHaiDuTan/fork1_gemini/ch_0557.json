@@ -1,0 +1,45 @@
+{
+  "id": 557,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 100,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'du khách' không phù hợp với bối cảnh bạt sơn thám hiểm, tận thế (游侠 ở đây là du hiệp / lãng khách).",
+      "suggestion": "Vị lãng khách sinh ra từ dãy Trường Thanh Sơn..."
+    },
+    "3": {
+      "issue": "Dùng từ 'du khách' không phù hợp.",
+      "suggestion": "Vị lãng khách đã gục ngã..."
+    },
+    "4": {
+      "issue": "Dùng từ 'du khách' không phù hợp.",
+      "suggestion": "...giúp chúng qua mặt sự trinh sát của lãng khách..."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Dịch 亲手 lọt tiếng Trung vào bản dịch ('chúng ta đã亲手 chôn cất...').",
+      "suggestion": "Chúng ta đã tự tay chôn cất họ..."
+    },
+    "23": {
+      "issue": "Dịch cụm '沉重的使命' thành 'gánh nặng mệnh lệnh' là sai nghĩa, từ '使命' ở đây là sứ mệnh chứ không phải mệnh lệnh.",
+      "suggestion": "hắn cảm thấy nhẹ nhõm vì được giải thoát sớm khỏi sứ mệnh nặng nề này."
+    },
+    "35": {
+      "issue": "Lỗi viết hoa đầu câu: 'ba ngày sau' thiếu viết hoa chữ cái đầu.",
+      "suggestion": "Ba ngày sau, khi đoàn người vượt qua một khu rừng vô danh..."
+    },
+    "48": {
+      "issue": "Lọt tiếng Anh 'they' vào bản dịch tiếng Việt; Từ 'phập' chưa sát nghĩa tiếng Trung '啪' (tiếng lách tách/tách nhỏ)",
+      "suggestion": "tách"
+    },
+    "71": {
+      "issue": "Thiếu chữ 'tò mò' thành 'tò sao'",
+      "suggestion": "Ngươi không tò mò sao?"
+    },
+    "84": {
+      "issue": "Cụm từ 'dần lan tỏa khắp toàn thân anh' trùng lặp 'khắp' và 'toàn'.",
+      "suggestion": "Thân hình chiến binh đông cứng lại. Không hiểu vì sao, một cảm giác rùng mình vô cớ... đang dần lan tỏa khắp người anh."
+    }
+  }
+}

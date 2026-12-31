@@ -1,0 +1,33 @@
+{
+  "id": 310,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "31": {
+      "issue": "Dùng từ 'xác chết bất tử' nghe quá mức rùng rợn và chưa sát với nghĩa '不死人' (người bất tử/bất tử nhân) vốn dùng chỉ sinh vật có tri giác trong bối cảnh này.",
+      "suggestion": "những kẻ bất tử đáng sợ"
+    },
+    "37": {
+      "issue": "Dùng từ 'hồng hạc kinh鸿' là dịch sai ý từ '惊鸿' (vẻ đẹp uyển chuyển như chim hồng hạc hoảng sợ bay vút lên). Dùng 'tựa chim hồng hạc kinh ngạc' là không có nghĩa trong tiếng Việt.; Dùng đại từ 'chúng' (từ dùng cho vật/động vật) để chỉ các nữ vũ công loài người là không phù hợp.",
+      "suggestion": "họ"
+    },
+    "38": {
+      "issue": "Dùng đại từ 'chúng' để chỉ các thiếu nữ là không phù hợp.",
+      "suggestion": "họ"
+    },
+    "39": {
+      "issue": "Dùng đại từ 'chúng' để chỉ các thiếu nữ là không phù hợp.",
+      "suggestion": "họ"
+    },
+    "41": {
+      "issue": "Dịch chưa thoát ý và sai cấu trúc quan hệ nhân quả/đại từ trong câu Trung.",
+      "suggestion": "Rõ ràng, chủ nhân của những vũ nữ này không muốn đám công cụ dưới quyền vì sợ hãi mà phá hỏng mối quan hệ hòa bình giữa hắn và các thủ lĩnh hải tặc vùng Biển Lạnh."
+    },
+    "44": {
+      "issue": "Thêm từ 'ép' làm lệch sắc thái câu gốc (灌下: cho uống/nốc cạn).",
+      "suggestion": "Theo một nghĩa nào đó, việc cho uống dược tề cũng là một hình thức bảo vệ các vũ nữ."
+    }
+  }
+}

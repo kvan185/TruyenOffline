@@ -1,0 +1,93 @@
+{
+  "id": 61,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 8,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'trò chơi bài và lệnh rượu' dịch chưa chuẩn '猜拳行令' (đố quyền, tháp rượu/ép rượu uống trong tiệc).",
+      "suggestion": "nghe tiếng mời rượu ép chén ồn ào ở gần đó"
+    },
+    "8": {
+      "issue": "Thành ngữ '皮笑肉不笑' bị dịch nghĩa đen 'cười trên môi, dao trong lòng' không đúng với ngữ cảnh cười ngoài mặt mà lòng lạnh ngắt/cười gượng.",
+      "suggestion": "Kim An Thành cười nhạt ngoài mặt, đồng thời giơ tay ngăn các vệ binh bên cạnh tiến lên"
+    },
+    "11": {
+      "issue": "Cụm 'tốt nhắc nhở thí chủ một tiếng' bị lủng củng, thiếu từ.",
+      "suggestion": "Bần tăng chỉ có ý tốt nhắc nhở thí chủ một câu"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán trong ngoặc đơn chưa Việt hóa hoàn toàn.",
+      "suggestion": "Đại tiểu thư giáng lâm nơi này, thật khiến bồng tất sinh huy a."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tên riêng 'Kim楼主' sót tiếng Trung và 'Thôi Thâm Tú' không khớp với các chương trước (Thôi Cẩm Tú).",
+      "suggestion": "\"Kim lâu chủ, tiểu nữ chỉ là đi ngang qua.\" Thôi Cẩm Tú vừa nói vừa cười"
+    },
+    "15": {
+      "issue": "Dịch sai chức vụ '总捕头' (tổng bộ đầu) thành 'tổng bắt đầu'.",
+      "suggestion": "...và tổng bộ đầu thành Chân Định là Phí Chính Thanh..."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Từ 'dọa唬' là từ ghép Hán Việt lai tạp không tự nhiên.",
+      "suggestion": "...nhân cơ hội tiến lên hù dọa."
+    },
+    "21": {
+      "issue": "Cụm 'tình giao giữa hai bên' nghe cứng và Hán Việt lộ rõ.",
+      "suggestion": "Tình cảm giao thiệp giữa hai bên / quan hệ giữa hai bên"
+    },
+    "24": {
+      "issue": "Dùng 'gian thương' là không hợp nghĩa với '骗子' (kẻ lừa đảo/lừa bịp).",
+      "suggestion": "Nhìn là biết kẻ lừa đảo giang hồ!"
+    },
+    "25": {
+      "issue": "Thành ngữ '小心使得万年船' dịch thoát ý nhưng 'vạn年 thuyền không chìm' lủng củng.",
+      "suggestion": "Cẩn tắc vô áy náy / Cẩn thận đi được vạn năm thuyền..."
+    },
+    "26": {
+      "issue": "Còn sót dấu '**'; Dấu ** bị lọt vào văn bản; cụm 'có thành phần may mắn' dịch chưa mượt.",
+      "suggestion": "Hắn là một cao thủ như vậy... ít nhiều cũng nhờ vào may mắn"
+    },
+    "32": {
+      "issue": "'sự nán lại' chưa sát nghĩa '挽留' (sự níu kéo/giữ lại).",
+      "suggestion": "...hoàn toàn không để tâm đến việc Tẩy Cẩm Tú níu kéo..."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '几分' trong câu.",
+      "suggestion": "...nhưng lại có vài phần phong thái cao tăng."
+    },
+    "37": {
+      "issue": "Động từ 'mắng' (嗔道) chưa chuẩn xác cho sắc thái giận hờn yêu kiều của tiểu thư.",
+      "suggestion": "Tẩy Cẩm Tú hờn dỗi nói:"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm tiếng Trung '一口气说下去'.",
+      "suggestion": "...Tẩy Cẩm Tú một hơi nói một mạch, nhưng thấy..."
+    },
+    "41": {
+      "issue": "Lỗi cấu trúc câu Hán Việt và thiếu tự nhiên: 'đã định cho ta đính hôn'",
+      "suggestion": "đã có ý định đính hôn cho ta"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '总觉得'",
+      "suggestion": "luôn cảm thấy"
+    },
+    "51": {
+      "issue": "Dùng từ 'thất lạc' chưa chính xác cho người mất tích, và 'đại náo một trận' hơi quá so với '闹翻了' (trở mặt/cạch mặt)",
+      "suggestion": "mất tích / trở mặt thành thù"
+    },
+    "52": {
+      "issue": "Dùng từ 'thất lạc' cho người",
+      "suggestion": "mất tích"
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Dùng lẫn lộn giữa tiếng Trung và tiếng Việt trong bản dịch ('黑衣人 cẩn thận...')",
+      "suggestion": "Hắc y nhân cẩn thận lén lút tiến về phía viện lạc mục tiêu, trong lòng vô cùng hào hứng..."
+    },
+    "61": {
+      "issue": "Lỗi chính tả 'mặt nịt'",
+      "suggestion": "Dưới lớp khăn che mặt, khóe môi hắn khẽ nhếch lên, chuẩn bị lao xuống viện."
+    }
+  }
+}

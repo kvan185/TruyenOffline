@@ -1,0 +1,53 @@
+{
+  "id": 186,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 3,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '龙潭虎穴' chưa được dịch.",
+      "suggestion": "chẳng hề giống như đang ở trong đầm rồng hang hổ nguy hiểm"
+    },
+    "12": {
+      "issue": "Lỗi đánh máy cú pháp ngoặc đơn/nháy kép thừa dấu nháy đơn ở cuối câu: 'trước mặt hắn'",
+      "suggestion": "trước mặt hắn"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm tiếng Hán chưa dịch '恨不得杀之而后快'.",
+      "suggestion": "hận không thể giết ngay cho sướng tay"
+    },
+    "16": {
+      "issue": "Lỗi lọt chữ Hán pha lẫn trong tiếng Việt: '肉垩体' và '镇垩体'.",
+      "suggestion": "nhục thể / trấn áp"
+    },
+    "31": {
+      "issue": "Cụm từ ‘diễn viên kịch bản cao cấp’ nghe rất hiện đại và không phù hợp với văn phong võ hiệp.",
+      "suggestion": "Đều là cao thủ diễn xuất cả..."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm từ 'đêm qua đêm' bị lặp từ 'đêm'.",
+      "suggestion": "Đổi thành 'ngủ lại trong cung cấm'."
+    },
+    "41": {
+      "issue": "Cụm 'khinh quân, che giấu thượng quan' dịch thô, sai sắc thái 'khinh quân khi quân, man thượng' (欺君瞒上).",
+      "suggestion": "Đổi thành 'khi quân, che giấu trên dưới'."
+    },
+    "43": {
+      "issue": "Cụm 'hắn tìm được... Hắn cho hoạn quan bỏ vào' lặp đại từ 'hắn', và 'bạo tử' dịch là 'bạo tử mà chết' hơi lặp từ.",
+      "suggestion": "Đổi thành '...tìm được một viên đan dược tăng tốc hấp thu chân nguyên, có lợi hoàn toàn cho nhục thân không chút độc tố, sai hoạn quan bỏ vào thức ăn của lão quỷ, khiến hắn hấp thu tinh nguyên quá nhanh rồi bạo vong.'"
+    },
+    "44": {
+      "issue": "Cụm 'tường tận như thân kinh lịch' lậm cấu trúc Hán (thân kinh lịch = tự mình trải qua).",
+      "suggestion": "Đổi thành 'như chính mắt ngươi thấy vậy?' hoặc 'như thể ngươi tận mắt trải qua vậy?'"
+    },
+    "50": {
+      "issue": "Tên 'Thái Ất' bị cụt (bản gốc là Thái Tử nhưng do lỗi OCR/text raw thành 太垩子).",
+      "suggestion": "Đổi thành 'Thái tử'."
+    }
+  }
+}

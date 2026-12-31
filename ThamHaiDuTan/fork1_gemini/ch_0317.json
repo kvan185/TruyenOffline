@@ -1,0 +1,41 @@
+{
+  "id": 317,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 5,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Dịch chưa mượt đoạn '在船上停留的时间越久' (càng ở lại lâu trên tàu)",
+      "suggestion": "nhưng càng ở lại trên tàu lâu, Tirian càng nhận ra..."
+    },
+    "5": {
+      "issue": "Lỗi lặp từ và diễn đạt câu dài: 'những thứ vật chất mơ hồ', 'thêm nhiều vết loang lổ'",
+      "suggestion": "Anh ngồi đối diện bàn hàng hải, nhìn những vật thể tựa như thật mà lại là ảo ảnh trong phòng; rất nhiều thứ vẫn có thể tìm thấy trong ký ức, chỉ là đã phủ thêm nhiều vết loang lổ thời gian."
+    },
+    "12": {
+      "issue": "Lặp từ 'nhìn chằm chằm': 'đang... nhìn chằm chằm nhìn chằm chằm'",
+      "suggestion": "nhưng anh vẫn cảm thấy như đang bị một sinh thể sống, sở hữu uy năng khổng lồ và ý chí vĩ đại, trừng trừng nhìn thẳng vào mình!"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả lọt tiếng Trung 'Ti瑞安'",
+      "suggestion": "Tirian"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả lọt tiếng Trung 'Ti瑞安'",
+      "suggestion": "Tirian"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi từ 'hắn' sang 'anh' ở các đoạn sau, và lọt tiếng Anh 'Ti瑞安' chưa dịch hết.",
+      "suggestion": "Thống nhất dùng 'Tirian' và 'hắn'."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

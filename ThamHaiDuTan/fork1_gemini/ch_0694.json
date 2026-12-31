@@ -1,0 +1,41 @@
+{
+  "id": 694,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 4,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Dùng từ 'hắc ốc' (黑屋) dịch từ 'hắc vụ' (黑雾 - sương đen).",
+      "suggestion": "Tàu Sồi Đen xuất hiện bên cạnh Tàu Sồi Trắng như một bóng phản chiếu trồi lên từ biển sâu, bóng tàu bao phủ trong sương đen, ánh đèn lấp lánh..."
+    },
+    "32": {
+      "issue": "Lỗi từ vựng: Mái tóc (头发) nhầm thành Mâu thuẫn với ngữ cảnh nhíu mày.",
+      "suggestion": "Lông mày của Ted Riel nhíu lại, biểu cảm trên mặt có chút vi diệu:"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '圣徒' trong văn bản tiếng Việt.",
+      "suggestion": "Đổi 'Thánh徒' thành 'thánh đồ'."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt nguyên cụm tiếng Trung '邓肯一脸莫名其妙' vào bản dịch.",
+      "suggestion": "Thay bằng 'Duncan mang vẻ mặt khó hiểu.' hoặc 'Duncan đầy vẻ khó hiểu.'"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '圣徒' trong văn bản tiếng Việt.",
+      "suggestion": "Đổi 'Thánh徒' thành 'thánh đồ'."
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'Thánh Tề' và dịch '随口说道' thành 'như thể chỉ là chuyện nhỏ' chưa sát nghĩa (随口说道: tiện miệng nói, nói bâng quơ).",
+      "suggestion": "Đổi 'Thánh Tề' thành 'thánh đồ', và 'thốt lên như thể chỉ là chuyện nhỏ' thành 'tiện miệng nói'."
+    },
+    "46": {
+      "issue": "Không nhất quán phiên âm tên riêng 'Ted Riel' ở câu 41 thành 'Ted Lyle' ở câu này.",
+      "suggestion": "Đổi 'Ted Lyle' thành 'Ted Riel'."
+    }
+  }
+}

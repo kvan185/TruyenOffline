@@ -1,0 +1,37 @@
+{
+  "id": 759,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 3,
+  "flagged_count": 7,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Chữ 'bất nhẫn' dùng chưa chuẩn ngữ cảnh '不耐表情' (vẻ mặt thiếu kiên nhẫn/thiếu kiên tâm).",
+      "suggestion": "Không kiên nhẫn"
+    },
+    "25": {
+      "issue": "Thiếu nghĩa chữ 随意飘荡 (bay lượn tùy ý / trôi dạt tùy ý)",
+      "suggestion": "Giống như có vô số hạt bụi bám bên trong một chiếc lốp xe đang lăn, một trong số những hạt bụi đó đột nhiên tách khỏi thành trong và trôi dạt tùy ý, thì khi nó bị thành trong hút lại, nó có thể xuất hiện ở bất kỳ vị trí nào trên chiếc lốp."
+    },
+    "36": {
+      "issue": "Dùng từ ‘theo dõi’ chưa phù hợp ngữ cảnh tín ngưỡng/giáo đoàn (追随者 = người đi theo, tín đồ, thuộc hạ)",
+      "suggestion": "“Ông ấy hiện đang ở gần thành bang nhỏ ‘Faerun’ thuộc biên giới tây nam, cùng một nhóm tín đồ khác của tôi,” Duncan gật đầu, “Tôi có thể ‘đưa’ ông ấy đến đây bất cứ lúc nào — nhưng tôi muốn hỏi ý kiến của chính đương sự trước.”"
+    },
+    "39": {
+      "issue": "Dùng từ ‘theo dõi’ chưa chuẩn xác cho từ 追随者 (người đi theo / tín đồ)",
+      "suggestion": "“À, tôi không ngạc nhiên về điều đó, tôi có thể hình dung được trạng thái hiện tại của vị ‘thủy thủ’ kia,” Helena nhìn Duncan với vẻ mặt có chút kỳ quặc, “Tôi chỉ rất ngạc nhiên là ngài lại tôn trọng ý nguyện của những người đi theo mình đến vậy, chăm sóc cảm xúc của họ…”"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Đại từ nhảy ngôi từ 'cô' sang 'anh' (Hải Lینا là nữ).",
+      "suggestion": "“……Đó chỉ là thủ pháp tu từ phóng đại! Hơn nữa chuyện đó đã xảy ra từ năm ngoái rồi!” Helena suýt bật dậy, “Cậu nhớ kỹ chuyện đó làm gì!”"
+    },
+    "46": {
+      "issue": "Lỗi chính tả tên nhân vật 'Freym' không khớp với các câu khác ('Frem').",
+      "suggestion": "Frem không hề thay đổi biểu cảm, chỉ thong thả quay đầu nhìn Duncan, gương mặt vẫn giữ vẻ lạnh lùng, điềm tĩnh như tạc từ đá: “Họ thực sự đã nói như vậy.”"
+    }
+  }
+}

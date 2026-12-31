@@ -1,0 +1,21 @@
+{
+  "id": 508,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "26": {
+      "issue": "Dịch chưa chính xác từ '摊了摊手' (búng tay/xòe tay ra)",
+      "suggestion": "Rune xòe tay, "
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt từ 'chúc祷' (chúc đảo)",
+      "suggestion": "Helena và Freym cũng mỗi người làm ra tư thế cầu nguyện, thú tội trước Nữ thần Bão Tố và Ngọn Lửa Vĩnh Cửu phía sau lưng họ."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Cấu trúc 'tâm不在焉' dịch chưa mượt tiếng Việt",
+      "suggestion": "“Banst,” sự chú ý của Rune hướng vào vị người phát ngôn im lặng của Thần Chết, “Ngươi từ nãy đến giờ có vẻ lơ đễnh.”"
+    }
+  }
+}

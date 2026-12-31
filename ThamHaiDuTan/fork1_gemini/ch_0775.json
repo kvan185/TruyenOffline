@@ -1,0 +1,25 @@
+{
+  "id": 775,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (chưa dịch từ '赴死')",
+      "suggestion": "Họ đang trên đường chịu chết, hay đang trong hành trình quay về?"
+    },
+    "31": {
+      "issue": "Cụm 'Trong lòng sâu của màn sương mù ấy' nghe trúc trắc, chưa tự nhiên trong tiếng Việt.",
+      "suggestion": "Trong sâu thẳm màn sương mù ấy"
+    },
+    "34": {
+      "issue": "Từ 'liếm vào' không chính xác bằng hành động châm lửa cho bấc đèn.",
+      "suggestion": "Một ngọn lửa nhỏ châm vào ngọn đèn dầu trên bàn"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ '啧' nguyên bản chưa được dịch hoặc chuyển tự tiếng Trung.",
+      "suggestion": "Cô bác sĩ tâm thần khẽ chậc một tiếng, rõ ràng tâm trạng không mấy tốt đẹp."
+    }
+  }
+}

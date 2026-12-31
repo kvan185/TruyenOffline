@@ -1,0 +1,65 @@
+{
+  "id": 145,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 7,
+  "flagged_count": 14,
+  "flagged": {
+    "8": {
+      "issue": "Dùng từ 'lực lượng' hay 'sức lực' hợp lý hơn 'thể lực' trong ngữ cảnh võ hiệp (体力 -> thể lực ở đây chưa mượt bằng sức lực).",
+      "suggestion": "Mạnh Kỳ cầm thanh giới đao còn đang sôi sục máu nóng bốc hơi, vừa cất tiếng rít dài báo hiệu tiểu sư đệ có thể tiến lên, vừa quay về phía viện của Khang Chi. Tài sản của những tên đạo tặc khác, hắn không có tâm trạng cũng như không đủ sức lực để cướp bóc, nhưng 'di sản' của hai cao thủ Thất Khiếu vẫn đang chờ hắn 'kế thừa' — ba khu viện này là điểm khởi nguồn của sự tan rã, lại có tên hung thần Mạnh Kỳ ở phía sau, không tên đạo tặc nào dám quay头 lại cướp bóc."
+    },
+    "9": {
+      "issue": "Thiếu sót dấu gạch ngang '邪岭－' ở bản gốc nhưng bản dịch giữ lại hoặc để khoảng trống thừa, mặt khác 'đạp nát Tà Lĩnh' hơi hiện đại.",
+      "suggestion": "Sư huynh, một mình ngài san bằng Tà Lĩnh, chắc chắn sẽ khiến uy danh vang xa."
+    },
+    "20": {
+      "issue": "Chưa dịch câu idiom '除恶务尽'",
+      "suggestion": "Trừ ác tận gốc..."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '狰狞'",
+      "suggestion": "trở nên hung ác và dữ dằn"
+    },
+    "31": {
+      "issue": "Lỗi trật tự từ và dịch cứng 'nhiệt sóng cuộn'",
+      "suggestion": "mang theo những đợt sóng nhiệt cuồn cuộn"
+    },
+    "42": {
+      "issue": "Từ 'định giá' không phù hợp trong ngữ cảnh giám định bảo vật, pháp bảo của Lục Đạo Luân Hồi Chi Chủ.",
+      "suggestion": "giám định"
+    },
+    "43": {
+      "issue": "Dịch nhầm '拈花指' (Niêm Hoa Chỉ) thành Niệm Hoa Chỉ.",
+      "suggestion": "Niêm Hoa Chỉ"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Cụm 'bần tăng cùng sư huynh đệ' lủng củng và Hán việt hóa cấu trúc.",
+      "suggestion": "bần tăng là tăng nhân Thiếu Lâm"
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy chữ Hán 'Thất T窍'",
+      "suggestion": "cao thủ Thất Khiếu"
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Dịch nhầm '鹰爪' (Ưng trảo/móng vuốt chim ưng) thành 'Hạc Chưởng', đồng thời lặp lại lỗi đánh máy 'Thất T窍'",
+      "suggestion": "cao thủ Thất Khiếu kia giỏi Ưng Trảo, không có binh khí sắc bén."
+    }
+  }
+}

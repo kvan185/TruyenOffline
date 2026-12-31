@@ -1,0 +1,21 @@
+{
+  "id": 168,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "11": {
+      "issue": "Dùng từ 'phó thủ' nghe không tự nhiên trong văn phong tiếng Việt khi chỉ chức vụ phó của một thẩm phán/quan chức.",
+      "suggestion": "Thay 'phó thủ' bằng 'cấp dưới' hoặc 'phó quan'."
+    },
+    "13": {
+      "issue": "Tương tự câu 11, từ 'phó thủ' lặp lại, không phù hợp ngữ cảnh.",
+      "suggestion": "Thay 'phó thủ' bằng 'cấp dưới' hoặc 'người phụ tá'."
+    },
+    "30": {
+      "issue": "Đại từ xưng hô không thống nhất (ta - cô ở câu 30 nhưng trước đó dùng ông - ngươi).",
+      "suggestion": "“Ngày mai bắt đầu ngay, ta sẽ cung cấp mọi sự hỗ trợ cho ngươi,” Valentine lập tức gật đầu, “Ngoài ra, ta cũng sẽ tấu trình Giáo hoàng về những gì đã xảy ra ở đây, hy vọng Đại Thánh Đường Bão Tố có thể gửi đến chúng ta một số viện trợ……”"
+    }
+  }
+}

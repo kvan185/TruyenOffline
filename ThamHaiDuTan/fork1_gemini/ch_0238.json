@@ -1,0 +1,45 @@
+{
+  "id": 238,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "4": {
+      "issue": "Cụm 'gọi tôi trực tiếp' là cấu trúc lúp xúp ảnh hưởng từ tiếng nước ngoài (direct translation).",
+      "suggestion": "cứ gọi tôi ngay"
+    },
+    "15": {
+      "issue": "Đại từ xưng hô nhảy ngôi tùy tiện (đang dùng ngài/cô lẫn lộn), và lỗi chính tả tên riêng Lucrecia thành Lucrèce.",
+      "suggestion": "Lucrecia"
+    },
+    "16": {
+      "issue": "Lỗi chính tả tên riêng Lucrecia thành Lucrèce.",
+      "suggestion": "Lucrecia"
+    },
+    "19": {
+      "issue": "Lỗi chính tả tên riêng Lucrecia thành Lucrèce.",
+      "suggestion": "Lucrecia"
+    },
+    "46": {
+      "issue": "Tên nhân vật không nhất quán trong cùng chương (Lucrèce ở câu 40, 42; Lucrecia ở câu 46)",
+      "suggestion": "Lucrèce"
+    },
+    "49": {
+      "issue": "Tên nhân vật không nhất quán (Lucrecia)",
+      "suggestion": "Lucrèce"
+    },
+    "51": {
+      "issue": "Tên nhân vật không nhất quán (Lucrecia)",
+      "suggestion": "Lucrèce"
+    },
+    "54": {
+      "issue": "Tên nhân vật không nhất quán (Lucrecia)",
+      "suggestion": "Lucrèce"
+    },
+    "56": {
+      "issue": "Tên nhân vật không nhất quán (Lucrecia)",
+      "suggestion": "Lucrèce"
+    }
+  }
+}

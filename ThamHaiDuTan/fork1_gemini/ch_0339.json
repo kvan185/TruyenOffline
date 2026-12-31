@@ -1,0 +1,45 @@
+{
+  "id": 339,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "9": {
+      "issue": "Đại từ nhân xưng lẫn lộn. CN nói về người cha '他已经不再在海上漂泊' (ông ấy không còn phiêu bạt trên biển nữa), nhưng VI dịch thành 'Cháu không còn lang thang trên biển nữa' (biến cha thành cháu).",
+      "suggestion": "Bố cháu không còn lang thang trên biển nữa, ông ấy đã đến một nơi tốt đẹp hơn."
+    },
+    "15": {
+      "issue": "Đại từ '他' (hắn/ông ấy) của người gác mộ già bị dịch thành 'hắn', không phù hợp với giọng văn tình cảm, lớn tuổi.",
+      "suggestion": "Sau đó, ông đưa tay lên..."
+    },
+    "17": {
+      "issue": "Dùng từ 'lão cai ngục' sai nghĩa với '老看守' (lão gác mộ/người gác mộ già) đã dùng thống nhất ở các câu trước.",
+      "suggestion": "Ánh mắt của lão gác mộ già dần trở nên nghiêm nghị. Ông quay người trở lại nghĩa trang..."
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Dịch sót hoặc nhầm từ '幽邃恶魔' (Ác ma U Sâm).",
+      "suggestion": "Sửa 'quỷ幽邃' thành 'quỷ U Sâm'."
+    },
+    "37": {
+      "issue": "Nhảy đại từ nhân xưng từ 'cô' sang 'bà' trong khi Agatha là một '年轻的守门人' (người gác cổng trẻ tuổi).",
+      "suggestion": "Sửa 'bà hơi dừng lại' thành 'cô hơi dừng lại'."
+    },
+    "45": {
+      "issue": "Dịch chưa sát nghĩa chữ 森金人 (người Senkin/người Turgin tùy thiết lập, nhưng không phải nhân loại chung chung) và lạm dụng viết hoa tùy tiện.",
+      "suggestion": "\"Phát hiện tình trạng bất thường tại căn nhà số 42,\" vị mục sư lập tức lên tiếng, \"có một nữ nhân người Senkin bị tấn công bởi sức mạnh siêu nhiên và đang hôn mê, đồng thời ở tầng hai của ngôi nhà đã phát hiện ra một căn phòng bị ô nhiễm bởi vật phẩm quỷ dị.\""
+    },
+    "50": {
+      "issue": "Cụm 'đặc định' là từ Hán Việt cứng nhắc, 'mạnh mẽ' không hợp ngữ cảnh bàn thờ/tế đàn.",
+      "suggestion": "Thắp nến ở những vị trí cố định, thêm tinh dầu và bột thảo dược vào, dùng hương thơm để tẩy uế toàn bộ mặt bàn, đặt lư hương ở giữa các chân nến, tiến hành kiến thiết theo ý nghĩa biểu trưng của tế đàn — ông chuẩn bị mọi thứ một cách thuần thục, từng động tác đều như đã được diễn tập hàng nghìn lần."
+    },
+    "56": {
+      "issue": "Dùng từ 'Người già' nghe không tự nhiên bằng 'Lão nhân' hoặc 'Cụ già' trong văn cảnh này.",
+      "suggestion": "Lão nhân ngắm nghía bìa ngoài của bức thư."
+    },
+    "60": {
+      "issue": "Từ 'Người già' nghe không tự nhiên trong ngữ cảnh văn học khi dịch từ 老人 (lão nhân/ông cụ), có thể gây cảm giác như danh từ chỉ chung.",
+      "suggestion": "Lão nhân khẽ thở phào, đã hoàn toàn sẵn sàng, bèn cầm lấy con dao rọc giấy bên cạnh, cẩn thận rạch mở lớp phong bì trông có vẻ bình thường ấy."
+    }
+  }
+}

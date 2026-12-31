@@ -1,0 +1,77 @@
+{
+  "id": 167,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 4,
+  "flagged_count": 17,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Câu 'đều còn là những tên nhóc chưa kịp lớn' dịch chưa mượt, mang tính văn nói hiện đại, '黄毛小子' dịch thành tiểu tử vắt mũi chưa sạch hoặc tóc để chỏm sẽ hợp văn phong võ hiệp hơn.",
+      "suggestion": "đều còn là những tiểu tử vắt mũi chưa sạch, thực lực có thể cao đến đâu?"
+    },
+    "24": {
+      "issue": "Lỗi dịch cú pháp 'nếu biến việc hộ tống lên kinh thành một trò hề', thiếu từ 'thành'. Đồng thời 'mấy cái đinh' nên đổi thành 'mấy chiếc đinh' cho thuần Việt.",
+      "suggestion": "nếu biến việc hộ tống lên kinh thành thành một trò hề, bản thân dù có sắt thép đầy mình, cũng chỉ đóng được mấy chiếc đinh?"
+    },
+    "30": {
+      "issue": "Cụm 'đi vào lửa nước' nghe cứng và lạ tai, '赴汤蹈火' thành ngữ Hán Việt chuẩn là 'dầu sôi lửa bỏng' hoặc 'vào chảo dầu dẫm lửa hồng'.",
+      "suggestion": "chúng ta nguyện vượt qua lửa cháy nước sôi."
+    },
+    "35": {
+      "issue": "Tên riêng '焦冲' trong bản dịch viết là 'Tiêu Chong' (bị lẫn chữ tiếng Anh/Pinyin), phải phiên âm Hán Việt hoàn toàn là Tiêu Trùng.",
+      "suggestion": "Quan Thủy Lâu, Tiêu Trùng Tiêu lâu chủ."
+    },
+    "36": {
+      "issue": "Giữ nguyên lỗi 'Tiêu Chong', và cụm 'chủ tọa' không phù hợp với chức vụ lâu chủ trong giang hồ.",
+      "suggestion": "Mạnh Kỳ dùng ngón chân cũng đoán được Hổ Đạo Nhân và Tiêu Trùng là cao thủ đỉnh chóp trong đám giang hồ này, có lẽ danh vọng cũng cao nhất, nên gần như đã trở thành thủ lĩnh của nhóm giang hồ, ở bên bảo vệ Lục Quan."
+    },
+    "37": {
+      "issue": "Từ 'đáng sợ' dịch từ '后生可畏' ở đây mang nghĩa khen ngợi ('tre già măng mọc' hoặc 'hậu sinh khả úy'), dịch 'đáng sợ' là sai sắc thái nghĩa.",
+      "suggestion": "Hai vị tiểu hữu tuổi trẻ mà đã có thân thủ này, thật là hậu sinh khả úy..."
+    },
+    "38": {
+      "issue": "Câu 'chắc chắn không giới hạn' lậm cấu trúc ngoại, nghe rất cứng.",
+      "suggestion": "tương lai các ngươi chắc chắn tiền đồ vô lượng."
+    },
+    "40": {
+      "issue": "Dịch sai cụm '侠之大者，为国为民' thành 'Hảo hạo chi đại giả...', để nguyên âm Hán Việt sai nghĩa và cứng nhắc.",
+      "suggestion": "Đại hiệp là người, vì nước vì dân"
+    },
+    "43": {
+      "issue": "Từ 'an cư' không phù hợp trong ngữ cảnh sai người đi theo hầu/bố trí chỗ ở cho khách.",
+      "suggestion": "sắp xếp chỗ ở cho hai vị nghĩa sĩ"
+    },
+    "50": {
+      "issue": "Thành ngữ '一天千里' dịch thành 'một ngày bằng ba năm' là sai nghĩa gốc (nghĩa đúng là tiến bộ cực nhanh).",
+      "suggestion": "tiến bộ thần tốc"
+    },
+    "52": {
+      "issue": "Từ 'suy đoán' chưa chuẩn bằng 'suy ngẫm' hoặc 'nghiền ngẫm' khi luyện võ.",
+      "suggestion": "Đang nghiền ngẫm"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Dịch nhầm '传音入密' thành 'truyền âm vào mật đạo'.",
+      "suggestion": "Truyền âm nhập mật"
+    },
+    "70": {
+      "issue": "Lỗi dịch tên riêng '陆家家生子' (nô bộc sinh ra trong nhà họ Lục / gia nhân đời đời nhà họ Lục), không được dịch thô là 'Lục Gia Gia sinh tử'.",
+      "suggestion": "gia nhân nhà họ Lục"
+    },
+    "75": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '不解'.",
+      "suggestion": "không hiểu"
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "id": 245,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 13,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 33,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第245章 出大问题了",
+      "vi": "Chương 245: Tai họa lớn"
+    },
+    {
+      "id": 1,
+      "cn": "邓肯在思索中陷入了沉默。",
+      "vi": "Duncan chìm vào im lặng trong suy tư."
+    },
+    {
+      "id": 2,
+      "cn": "这是山羊头第一次跟自己说这么多有关亚空间的秘密，也是他和山羊头之间最开诚布公的一次交流。",
+      "vi": "Đây là lần đầu tiên Đầu Dê chia sẻ với hắn nhiều bí mật như vậy về Á Không Gian, cũng là cuộc giao tiếp thẳng thắn nhất giữa hắn và con vật này."
+    },
+    {
+      "id": 3,
+      "cn": "在今天之前，这山羊头始终表现出对亚空间的巨大抵触，对相关话题也是能回避就回避，从不正面回答自己旁敲侧击的疑问，而它那时候的态度似乎不仅仅是在担心失乡号的稳定情况，同时也是在担心“邓肯船长”的稳定情况。",
+      "vi": "Trước hôm nay, Đầu Dê luôn thể hiện sự phản đối mãnh liệt đối với Á Không Gian, né tránh mọi chủ đề liên quan, không bao giờ trả lời trực tiếp những câu hỏi vòng vo của hắn. Thái độ lúc đó dường như không chỉ lo lắng cho sự ổn định của Tàu Mất Tích, mà còn lo cho sự ổn định của \"Thuyền trưởng Duncan\"."
+    },
+    {
+      "id": 4,
+      "cn": "但就在今天，它的态度松动了——在船长跑到亚空间那边把门关上，然后又跟个没事人一样跑回来之后。",
+      "vi": "Nhưng ngay hôm nay, thái độ của nó đã mềm mỏng đi — sau khi Thuyền trưởng chạy sang phía Á Không Gian đóng cửa, rồi lại chạy về như thể không có chuyện gì xảy ra."
+    },
+    {
+      "id": 5,
+      "cn": "似乎它终于放下心来，敢把自己知道的事情说出来了。",
+      "vi": "Dường như nó cuối cùng cũng yên tâm, dám nói ra những điều mình biết."
+    },
+    {
+      "id": 6,
+      "cn": "山羊头说自己知道的事情不多，并且也不保证一系列情报的真实性，但对邓肯而言，哪怕就是它现在说出的这些东西，也足够他寻思挺长一阵子了——这不但已经超出了他目前对亚空间的认知，甚至可能也超过了目前文明世界的学者们的研究深度。",
+      "vi": "Đầu Dê nói rằng nó không biết nhiều, và cũng không đảm bảo tính xác thực của hàng loạt thông tin đó, nhưng với Duncan, ngay cả những gì nó vừa nói cũng đủ để hắn suy nghĩ trong một thời gian dài — điều này không chỉ vượt xa nhận thức hiện tại của hắn về Á Không Gian, mà thậm chí có thể còn vượt quá chiều sâu nghiên cứu của các học giả trong thế giới văn minh hiện nay."
+    },
+    {
+      "id": 7,
+      "cn": "思索了很长时间之后，邓肯才抬起头，若有所思地看着山羊头的眼睛：“……你原来知道这么多。”",
+      "vi": "Sau khi suy tư rất lâu, Duncan mới ngẩng đầu lên, nhìn vào mắt Đầu Dê với vẻ trầm ngâm: \"...Ra là ngươi biết nhiều đến vậy.\""
+    },
+    {
+      "id": 8,
+      "cn": "“多多少少知道一些吧……但我绝非有意瞒着您，”山羊头的声音听上去竟然有点紧张，“跟亚空间有关的东西，知道的越少越好，因为很多时候，知识本身就是污染，但现在看来，伟大的邓肯船长显然不必担心这个……”",
+      "vi": "\"Biết được đôi chút thôi... nhưng tôi tuyệt đối không có ý che giấu ngài,\" giọng của Đầu Dê nghe có vẻ hơi căng thẳng, \"Những thứ liên quan đến Á Không Gian, biết càng ít càng tốt, bởi vì nhiều khi, tri thức chính là sự ô nhiễm. Nhưng bây giờ xem ra, Thuyền trưởng Duncan vĩ đại rõ ràng không cần phải lo lắng về điều đó...\""
+    },
+    {
+      "id": 9,
+      "cn": "“就当你是诚心实意的赞美吧，”邓肯随口说道，接着又上下打量了山羊头一番，不甘心地问道，“真的就只知道这么多了？更多的细节有没有？比如那个苍白独眼巨人的身份之类……”",
+      "vi": "\"Coi như đó là lời khen ngợi thành tâm đi,\" Duncan nói qua loa, rồi lại nhìn kỹ Đầu Dê từ trên xuống dưới, không cam tâm hỏi: \"Thật sự chỉ biết có bấy nhiêu thôi à? Có chi tiết nào khác không? Ví dụ như thân phận của gã khổng lồ một mắt màu trắng nhợt kia...\""
+    },
+    {
+      "id": 10,
+      "cn": "“这您实在难为我了，”山羊头有点无奈，“不瞒您说，我的记忆……其实出过点问题，很多东西都遗忘在‘那边’了，现在我留下的只有这些粗浅的印象。”",
+      "vi": "\"Ngài thật sự đang làm khó tôi,\" Đầu Dê có vẻ bất lực, \"Không giấu gì ngài, ký ức của tôi... thực ra đã gặp chút vấn đề, rất nhiều thứ đều bị lãng quên ở 'phía bên kia', bây giờ tôi chỉ còn lại những ấn tượng thô sơ này.\""
+    },
+    {
+      "id": 11,
+      "cn": "邓肯默默注视着山羊头的眼睛，过了许久，他收回了目光。",
+      "vi": "Duncan lặng lẽ nhìn vào mắt Đầu Dê, sau một lúc lâu, hắn thu ánh mắt lại."
+    },
+    {
+      "id": 12,
+      "cn": "山羊头间接承认了另一件事——它果然不是这艘船上一开始就有的“乘员”，而是来自“另一侧”，来自亚空间！",
+      "vi": "Đầu Dê đã gián tiếp thừa nhận một điều khác — quả thực nó không phải là \"hành khách\" có mặt trên con tàu này từ đầu, mà đến từ \"phía bên kia\", từ Á Không Gian!"
+    },
+    {
+      "id": 13,
+      "cn": "是失乡号从亚空间脱离的过程中把什么东西给“带”了出来，而后那东西化作了山羊头？还是这个山羊头有意识地搭了顺风船，逃离了亚空间？这是一次交易吗？",
+      "vi": "Là Tàu Mất Tích đã \"kéo\" thứ gì đó ra trong quá trình tách khỏi Á Không Gian, và thứ đó sau đó hóa thành Đầu Dê? Hay là con Đầu Dê này đã có ý thức bám theo chuyến tàu, trốn thoát khỏi Á Không Gian? Đây có phải là một笔 giao dịch không?"
+    },
+    {
+      "id": 14,
+      "cn": "不知为何，邓肯脑海中又浮现出了那个死在天体碎块边缘的苍白巨人的身影。",
+      "vi": "Không hiểu vì sao, hình ảnh của gã khổng lồ màu trắng nhợt chết ở rìa mảnh vỡ thiên thể lại hiện lên trong đầu Duncan."
+    },
+    {
+      "id": 15,
+      "cn": "亚空间里挤满了旧世界碎裂之后的残骸，但那些似乎又不只是残骸……山羊头似乎就来自亚空间，而它有理智，能思考，甚至可以交流，那么亚空间里还有跟它类似的东西么？还是说……如果回到亚空间，山羊头就会变成另一副样子，变成……跟那个苍白巨人差不多的东西？所以它才如此抵触“回去”？",
+      "vi": "Á Không Gian chật chội những mảnh vụn còn sót lại sau khi thế giới cũ tan vỡ, nhưng chúng dường như không chỉ là phế liệu... Đầu Dê dường như xuất thân từ Á Không Gian, mà nó có lý trí, có thể suy nghĩ, thậm chí có thể giao tiếp, vậy trong Á Không Gian còn có những thứ tương tự nó không? Hay là... nếu quay trở về Á Không Gian, Đầu Dê sẽ biến đổi thành một hình dạng khác, trở thành... một thứ gì đó giống với người khổng lồ nhợt nhạt kia? Cho nên nó mới phản đối kịch liệt việc \"trở về\" đến vậy?"
+    },
+    {
+      "id": 16,
+      "cn": "邓肯一时间冒出来许多问题，但最后还是没有直接问出来。",
+      "vi": "Duncan chợt nảy sinh vô số câu hỏi, nhưng rốt cuộc vẫn không hỏi thẳng."
+    },
+    {
+      "id": 17,
+      "cn": "因为他知道，直接指向山羊头自身，以及可能会指向“邓肯船长”的问题，对方是绝对不会回答的——这涉及到失乡号在现实维度的稳定。",
+      "vi": "Vì anh biết, những câu hỏi trực tiếp chỉ vào bản thân Đầu Dê, cũng như có thể liên quan đến \"Thuyền trưởng Duncan\", đối phương tuyệt đối sẽ không trả lời — điều này liên quan đến sự ổn định của Tàu Mất Tích trong chiều kích thực tại."
+    },
+    {
+      "id": 18,
+      "cn": "于是他轻轻呼了口气，站起身，示意着这个话题的暂时结束。",
+      "vi": "Vì vậy, anh khẽ thở ra một hơi, đứng dậy, ra hiệu rằng chủ đề này tạm thời kết thúc."
+    },
+    {
+      "id": 19,
+      "cn": "明亮的阳光透过窗户，照在船长室内古朴典雅的陈设上，在微尘中泛开朦胧的光泽。",
+      "vi": "Ánh nắng rực rỡ xuyên qua cửa sổ, chiếu lên những món đồ nội thất cổ kính, thanh nhã trong phòng thuyền trưởng, tỏa ra ánh sáng mờ ảo giữa những hạt bụi li ti."
+    },
+    {
+      "id": 20,
+      "cn": "“我错过了今天的日出，”邓肯突然说道，“今天太阳照常升起了么？”",
+      "vi": "\"Tôi đã bỏ lỡ bình minh hôm nay,\" Duncan đột nhiên lên tiếng, \"Hôm nay mặt trời vẫn mọc đúng giờ chứ?\""
+    },
+    {
+      "id": 21,
+      "cn": "“是的，太阳在日出时准时升起，”山羊头立刻答道，“看样子之前的延迟日出只是个意外，异象001仍然在正常运行。”",
+      "vi": "\"Vâng, mặt trời mọc đúng giờ vào lúc bình minh,\" Đầu Dê lập tức đáp, \"Có vẻ như sự chậm trễ của bình minh trước đó chỉ là một tai nạn, Dị Tượng 001 vẫn đang hoạt động bình thường.\""
+    },
+    {
+      "id": 22,
+      "cn": "“……对于像异象001这样的存在，只要出过一次问题，恐惧便会永远印在人心，那些注意到‘15分钟’的人，恐怕再也不会像以前那样轻松地迎接日出了，”邓肯轻轻摇了摇头，紧接着似乎突然想起什么，“等等，你还记得昨天日落是什么时候么？”",
+      "vi": "\"……Đối với một thực thể như Dị Tượng 001, chỉ cần xảy ra một lần trục trặc, nỗi sợ hãi sẽ in hằn mãi mãi trong lòng người, những ai để ý đến '15 phút' kia, e rằng sẽ không bao giờ đón bình minh một cách nhẹ nhàng như trước nữa,\" Duncan khẽ lắc đầu, rồi dường như chợt nhớ ra điều gì, \"Khoan đã, cậu còn nhớ lúc hoàng hôn hôm qua là mấy giờ không?\""
+    },
+    {
+      "id": 23,
+      "cn": "“日落？”山羊头回忆了一下，不太肯定地开口，“日落的时间应该是准时的，并没有受影响，这有什么问……啊！”",
+      "vi": "\"Hoàng hôn?\" Đầu Dê hồi tưởng một lúc, lên tiếng với vẻ không chắc chắn, \"Thời điểm hoàng hôn lẽ ra là đúng giờ, không bị ảnh hưởng, chuyện này có gì đáng hỏi... À!\""
+    },
+    {
+      "id": 24,
+      "cn": "“你反应过来了，”邓肯将目光从窗口收回，“昨天的太阳延迟了十五分钟日出，却在准时日落，这说明一件事。”",
+      "vi": "\"Cậu đã nhận ra rồi,\" Duncan thu ánh mắt khỏi khung cửa sổ, \"Mặt trời hôm qua mọc trễ mười lăm phút, nhưng lại lặn đúng giờ, điều này chứng tỏ một điều.\""
+    },
+    {
+      "id": 25,
+      "cn": "“……它在昨天以比平时更快的速度巡游了天空，”山羊头后知后觉，“异象001……能够有意识地调整自己的运行方式？”",
+      "vi": "\"……Nó đã di chuyển trên bầu trời với tốc độ nhanh hơn bình thường vào hôm qua,\" Đầu Dê chợt hiểu ra, \"Dị Tượng 001... có thể chủ động điều chỉnh cách thức hoạt động của mình?\""
+    },
+    {
+      "id": 26,
+      "cn": "邓肯沉声开口：“至少它在昨天进行了有意识的加速，以确保在正确的时间执行‘日落’。”",
+      "vi": "Duncan trầm giọng lên tiếng: \"Ít nhất thì hôm qua nó đã chủ động tăng tốc, để đảm bảo thực hiện 'hoàng hôn' vào đúng thời điểm.\""
+    },
+    {
+      "id": 27,
+      "cn": "山羊头的语气有些迟疑：“那这……算是好事？这说明异象001有一定自我修复的机能，哪怕出了点小毛病，它也在有意识地确保世界能平稳运行……”",
+      "vi": "Giọng điệu của Đầu Dê có chút do dự: \"Vậy điều này... được tính là chuyện tốt? Điều này cho thấy Dị Tượng 001 có một cơ chế tự sửa chữa nhất định, dù có chút trục trặc nhỏ, nó vẫn đang chủ động đảm bảo thế giới vận hành ổn định...\""
+    },
+    {
+      "id": 28,
+      "cn": "邓肯却没有再开口。",
+      "vi": "Duncan lại không lên tiếng."
+    },
+    {
+      "id": 29,
+      "cn": "山羊头的态度似乎很乐观，然而他却一点没有因为异象001的“自我调整”而感到放松，反而在确认了太阳曾主动加速过一天之后感到了更大的紧张。",
+      "vi": "Thái độ của Đầu Dê dường như rất lạc quan, tuy nhiên anh lại không hề cảm thấy thư giãn trước việc \"tự điều chỉnh\" của Dị Tượng 001, mà ngược lại, sau khi xác nhận mặt trời từng chủ động tăng tốc trong một ngày, anh cảm thấy căng thẳng hơn bao giờ hết."
+    },
+    {
+      "id": 30,
+      "cn": "因为他知道一个道理——当一个庞大古老且无人监守的系统突然开始动用自己的储备资源来进行自我修复，往往并不意味着问题会被解决，反而是问题已经堆积到了危险临界的信号！",
+      "vi": "Bởi anh hiểu một lẽ — khi một hệ thống đồ sộ, cổ xưa và không người trông coi bỗng dưng huy động nguồn dự trữ của chính mình để tự sửa chữa, điều đó thường không có nghĩa là vấn đề sẽ được giải quyết, mà ngược lại, đó là tín hiệu cho thấy sự cố đã tích tụ đến ngưỡng nguy hiểm!"
+    },
+    {
+      "id": 31,
+      "cn": "邓肯忍不住来到窗前，彻底推开窗户，探头仰望着天空那正在照耀世界的巨大光体，以及那光体周围环绕的两圈符文。",
+      "vi": "Duncan không kìm được, bước đến bên cửa sổ, đẩy mạnh cánh cửa mở toang, rồi ngẩng đầu nhìn lên bầu trời, nơi một khối sáng khổng lồ đang chiếu rọi thế giới, cùng hai vòng ký tự bao quanh nó."
+    },
+    {
+      "id": 32,
+      "cn": "异象001散发出的光芒很明亮，但并不刺眼，邓肯甚至可以勉强直视它。",
+      "vi": "Ánh sáng tỏa ra từ Dị Tượng 001 rất rực rỡ, nhưng không chói lóa, Duncan thậm chí có thể cố gắng nhìn thẳng vào nó."
+    },
+    {
+      "id": 33,
+      "cn": "但突然间，邓肯的目光凝滞了。",
+      "vi": "Nhưng đột nhiên, ánh mắt của Duncan凝滞 lại."
+    },
+    {
+      "id": 34,
+      "cn": "他死死地盯着太阳，盯着那古老异象边缘的符文，他仔细分辨着，终于确认了自己没有看错。",
+      "vi": "Anh chằm chằm nhìn vào mặt trời, nhìn vào những ký tự ở rìa của dị tượng cổ xưa ấy, anh phân biệt kỹ lưỡng, và cuối cùng xác nhận mình không nhìn nhầm."
+    },
+    {
+      "id": 35,
+      "cn": "在那双重符文的外环带上，在光辉掩映之下，有一处略显暗淡，仔细看去，那里仿佛有一个隐隐约约的……缺口。",
+      "vi": "Trên vành ngoài của lớp ký tự kép, dưới sự che phủ của hào quang, có một điểm hơi mờ nhạt, nhìn kỹ lại, ở đó dường như có một... khoảng trống mơ hồ."
+    },
+    {
+      "id": 36,
+      "cn": "※※※",
+      "vi": "※※※"
+    },
+    {
+      "id": 37,
+      "cn": "普兰德，古董店内，正坐在柜台后面监督雪莉、爱丽丝和阿狗临摹字母的邓肯突然抬起头，紧接着在三个“学生”诧异的注视下快步走出了店门，来到古董店前的空地上抬头仰望天空。",
+      "vi": "Tại Pland, trong cửa hàng đồ cổ, Duncan đang ngồi sau quầy giám sát Shirley, Alice và A Cẩu tập viết chữ, bỗng ngẩng đầu lên, rồi ngay lập tức bước nhanh ra khỏi cửa, đến bãi đất trống trước cửa hàng, ngẩng đầu nhìn lên bầu trời."
+    },
+    {
+      "id": 38,
+      "cn": "过了好一会，直到这具脆弱的人类躯体都感觉有些头晕眼花的时候，邓肯才闭上眼睛，低下头来。",
+      "vi": "Phải mất một lúc lâu, cho đến khi thân xác con người mỏng manh này bắt đầu cảm thấy chóng mặt, Duncan mới nhắm mắt lại, cúi đầu xuống."
+    },
+    {
+      "id": 39,
+      "cn": "原本正在帮忙辅导雪莉等人认字的妮娜担心地跑了出来：“邓肯叔叔，您怎么了？”",
+      "vi": "Nina, người vốn đang giúp Shirley và những người khác học chữ, lo lắng chạy ra: \"Chú Duncan, chú làm sao vậy?\""
+    },
+    {
+      "id": 40,
+      "cn": "邓肯抬起头，轻轻揉了揉妮娜的头发。",
+      "vi": "Duncan ngẩng đầu, nhẹ nhàng vuốt tóc Nina."
+    },
+    {
+      "id": 41,
+      "cn": "“没事，出来看看天气罢了。”",
+      "vi": "\"Không sao, ra ngoài xem thời tiết thôi.\""
+    },
+    {
+      "id": 42,
+      "cn": "“看看天气？”妮娜疑惑地抬头看了一眼晴朗的天空，“在店里看一眼窗外不就行了么，这么晴的天……啊，是不是又要发生什么事了？”",
+      "vi": "\"Xem thời tiết?\" Nina ngẩng đầu lên, nhìn bầu trời trong xanh đầy nghi hoặc, \"Trong cửa nhìn ra ngoài cửa sổ không được sao, trời đẹp thế này... À, lại sắp có chuyện gì xảy ra phải không?\""
+    },
+    {
+      "id": 43,
+      "cn": "妮娜说着，突然压低了声音，特神神秘秘地凑过来抓着邓肯的袖子：“是不是您在船上想到什么了啊？咱们要去冒险吗？”",
+      "vi": "Nói rồi, Nina bỗng hạ thấp giọng, lén lút lại gần, nắm lấy tay áo Duncan: \"Chú nghĩ ra điều gì trên tàu rồi phải không? Chúng ta sắp đi phiêu lưu à?\""
+    },
+    {
+      "id": 44,
+      "cn": "“……冒险冒险，哪有那么多险可冒？”邓肯哭笑不得地看了一眼这个自从知道失乡号的事情之后就总是念念不忘“惊险刺激新生活”的姑娘，“别唯恐天下不乱了，世界和平不好吗。”",
+      "vi": "\"...Phiêu lưu phiêu lưu, đâu có nhiều hiểm nguy để phiêu lưu đến vậy?\" Duncan vừa buồn cười vừa bực bội nhìn cô gái từ khi biết chuyện về Tàu Mất Tích thì luôn ám ảnh với \"cuộc sống mới đầy kịch tính\", \"Đừng cứ lo lắng thế giới sẽ đổ vỡ, thế giới hòa bình chẳng phải tốt hơn sao.\""
+    },
+    {
+      "id": 45,
+      "cn": "妮娜不好意思地吐了吐舌头，而店门口因为好奇而溜过来看情况的雪莉则在听到邓肯的话之后有点发呆，她愣了好一会，才扭头跟躲藏在阴影中的阿狗嘀咕起来：“船长说他喜欢世界和平哎。”",
+      "vi": "Nina ngượng ngùng lè lưỡi, còn Shirley, vốn tò mò lén ra cửa hàng để xem tình hình, thì nghe lời Duncan xong liền sững sờ. Cô đứng đờ ra một lúc lâu, rồi mới quay đầu thì thầm với A Cẩu đang nấp trong bóng tối: “Thuyền trưởng nói ông ấy thích hòa bình thế giới.”"
+    },
+    {
+      "id": 46,
+      "cn": "阿狗没有任何反应。",
+      "vi": "A Cẩu không hề phản ứng."
+    },
+    {
+      "id": 47,
+      "cn": "雪莉皱皱眉，又重复了一遍，随后在被门框挡着的角度拽了拽跟胳膊融合在一起的链子：“阿狗你没听到我说话吗？”",
+      "vi": "Shirley nhíu mày, lặp lại lần nữa, sau đó kéo nhẹ sợi xích đã hòa vào cánh tay từ góc khuất sau khung cửa: “A Cẩu, cậu không nghe thấy tớ nói sao?”"
+    },
+    {
+      "id": 48,
+      "cn": "阿狗的声音终于从阴影中传来：“正背字母表呢，别打扰我学习。”",
+      "vi": "Giọng A Cẩu cuối cùng cũng vọng ra từ trong bóng tối: “Đang học bảng chữ cái, đừng làm phiền tớ học hành.”"
+    },
+    {
+      "id": 49,
+      "cn": "雪莉：“……你还真学进去了啊？！”",
+      "vi": "Shirley: “……Cậu nghiêm túc học thật đấy à?!”"
+    },
+    {
+      "id": 50,
+      "cn": "“废话，邓肯先生回头是要检查作业的……爱丽丝小姐都比你认真！”",
+      "vi": "“Đương nhiên rồi, ông Duncan lát nữa sẽ kiểm tra bài tập…… Cô Alice còn chăm chỉ hơn cậu nữa!”"
+    },
+    {
+      "id": 51,
+      "cn": "雪莉一愣：“作业？什么作业？”",
+      "vi": "Shirley sững người: “Bài tập? Bài tập gì?”"
+    },
+    {
+      "id": 52,
+      "cn": "然而阿狗却没有回答她。",
+      "vi": "Nhưng A Cẩu không trả lời."
+    },
+    {
+      "id": 53,
+      "cn": "因为邓肯已经带着妮娜回到了门口，而雪莉最后的一声嘀咕正落在前者耳中。",
+      "vi": "Vì Duncan đã đưa Nina quay lại cửa, và lời thì thầm cuối cùng của Shirley vừa lọt vào tai ông."
+    },
+    {
+      "id": 54,
+      "cn": "“作业就是如果你不写，我就会比较生气的东西，”邓肯笑眯眯地看着突然浑身僵硬的雪莉，“回去把字母表抄十遍吧。”",
+      "vi": "“Bài tập là thứ mà nếu cậu không làm, ta sẽ rất bực bội,” Duncan cười tươi nhìn Shirley đang cứng đờ toàn thân, “Về nhà chép bảng chữ cái mười lần đi.”"
+    },
+    {
+      "id": 55,
+      "cn": "雪莉顿时就快哭出来了：“那……那您要不打我一顿吧……”",
+      "vi": "Shirley suýt khóc: “Thì… thì ông đánh tôi một trận đi…”"
+    },
+    {
+      "id": 56,
+      "cn": "“真的？”",
+      "vi": "“Thật sao?”"
+    },
+    {
+      "id": 57,
+      "cn": "雪莉激灵一下子：“不不不，我这就去抄字母表！”",
+      "vi": "Shirley giật mình: “Không không không, tôi đi chép bảng chữ cái ngay!”"
+    },
+    {
+      "id": 58,
+      "cn": "邓肯摇了摇头，随后暂且安排雪莉、阿狗和爱丽丝去自学，并吩咐妮娜在旁监督着，他自己则最后又看了一眼外面的天空，便站在橱窗前陷入了思索。",
+      "vi": "Duncan lắc đầu, rồi tạm giao cho Shirley, A Cẩu và Alice tự học, sai Nina ở bên giám sát. Còn ông, sau khi liếc nhìn bầu trời bên ngoài lần cuối, đã đứng trước cửa kính, chìm vào suy tư."
+    },
+    {
+      "id": 59,
+      "cn": "异象001……真的出大问题了。",
+      "vi": "Dị Tượng 001… quả thật đã gặp vấn đề lớn."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 387,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "0": {
+      "issue": "Khí tức dịch thành Mùi hương là lệch nghĩa, 'khí tức' ở đây chỉ sự hiện diện, hơi thở hoặc luồng khí.",
+      "suggestion": "Chương 387: Luồng khí bất chợt xuất hiện"
+    },
+    "1": {
+      "issue": "Dị giáo dịch thoát ý thành kẻ dị giáo mới chuẩn văn phong tiếng Việt (hoặc dị giáo đồ).",
+      "suggestion": "Những kẻ dị giáo và quái thai dị dạng..."
+    },
+    "24": {
+      "issue": "Đại từ nhảy ngôi: bản dịch dùng 'co rúm người lại, cẩn thận nhìn' nhưng vế trước lại gọi 'Tôi... tôi' không khớp với không khí xưng hô (ở các đoạn khác Shirley xưng em/cháu hoặc con, tuy nhiên ở đây nguyên tác là 我, nhưng câu sau trợ từ 'thưa' hoặc đổi xưng hô cho hợp văn phong tiếng Việt).",
+      "suggestion": "“Cháu... cháu đã làm xong thẻ bài tập tính nhẩm,” Shirley phớt lờ hành động đổ lỗi sau sự việc của A Cẩu, chỉ co rúm người lại, cẩn thận nhìn Duncan uy nghiêm như một ngọn tháp sắt trước cửa sổ, “Còn một vòng từ vựng, nhưng bụng đói quá...”"
+    },
+    "35": {
+      "issue": "Đại từ xưng hô nhảy ngôi: Duncan gọi Shirley là 'cô' ở câu 35 nhưng ở câu 28 lại dịch là 'con' (Rất không thích học sao? Con trông như...).",
+      "suggestion": "“Vì kiến thức hữu ích,” Duncan im lặng một lúc, rồi nhìn Shirley rất nghiêm túc, “Những kiến thức khiến con phản cảm và đau đầu ấy đang nâng đỡ cả thế giới văn minh vận hành — nhìn những chiếc xe chạy ngoài đường, những cỗ máy gầm rú trong nhà máy, và cả đại dương vô tận bên ngoài thành bang, con chưa bao giờ tò mò chúng hoạt động thế nào sao? Chưa bao giờ tò mò những thành bang xa xôi trông như thế nào?”"
+    },
+    "37": {
+      "issue": "Nhất quán đại từ: Duncan gọi Shirley là 'cô' thay vì 'con'.",
+      "suggestion": "“Nhưng giờ con không chỉ cần no bụng nữa, Shirley,” Duncan cúi xuống, nhìn thẳng vào mắt cô, “Có lẽ con chưa hiểu, nhưng ta muốn cuộc đời con trọn vẹn hơn — con đã bỏ lỡ nhiều thứ, nhưng giờ con đã là một thành viên của Tàu Mất Tích, những gì đã lỡ sẽ nhất định được bù đắp.”"
+    },
+    "44": {
+      "issue": "Dịch thừa chữ 'bóng' trong cụm 'vệt sáng bóng'",
+      "suggestion": "một vệt sáng từ một nơi vô cùng xa xôi."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Dịch đảo trật tự cụm từ 'ngọn lửa xanh幽幽' thành 'ngọn lửa xanh幽幽' chưa thuần Việt và sót nghĩa '幽幽' (u ám/ma quái).",
+      "suggestion": "một con tàu đang cháy ngọn lửa xanh u uất"
+    }
+  }
+}

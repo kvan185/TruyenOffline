@@ -1,0 +1,49 @@
+{
+  "id": 63,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 4,
+  "flagged_count": 10,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'lão hồ đồ nhiều năm' dịch chưa chuẩn nghĩa gốc '多年老江湖' (giang hồ lão luyện nhiều năm).",
+      "suggestion": "Đây không phải vì hắn phát hiện ra Mạnh Kỳ, mà là thói quen của một tay giang hồ lão luyện nhiều năm, luôn quen vòng vèo đổi hướng, vĩnh viễn coi như có người bám đuôi."
+    },
+    "6": {
+      "issue": "Dịch nhầm '总捕头' (Tổng Bộ Đầu) thành 'Tổng Bá Đầu', và sót chữ Hán '著' trong '思索著'.",
+      "suggestion": "\"Tòa viện này bình thường, chắc chắn không phải phủ đệ của Phí Chính Thanh, Kim An Thành rốt cuộc muốn tìm ai...\" Mạnh Kỳ nhíu mày suy nghĩ, với tư cách là Tổng Bộ Đầu có quyền thế nằm trong top mười của thành Thiên Định, cái sân hai tiến \"hàn toan\" này tuyệt đối không thể là nhà của Phí Chính Thanh..."
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '随手' trong câu dịch.",
+      "suggestion": "Cộc cộc cộc, cộc cộc cộc, sau khi gõ một hồi theo nhịp, cánh cửa lặng lẽ mở ra, hắn lách người chui vào, tiện tay đóng cửa lại theo thói quen."
+    },
+    "10": {
+      "issue": "Cụm '手指沾著唾沫地' dịch thoát ý nhưng 'An tâm lắng nghe' (安心听了听) chưa mượt bằng 'Yên tâm lắng nghe'.",
+      "suggestion": "Yên tâm lắng nghe một lúc, phát hiện bên trong không có động tĩnh, Mạnh Kỳ lặng lẽ đứng dậy, ngón tay dính nước bọt chọc vào lớp giấy dán cửa sổ trắng."
+    },
+    "11": {
+      "issue": "Dịch '微不可闻的声音' thành 'một tiếng động vi mô' nghe rất khô và mang màu sắc khoa học, không hợp văn phong kiếm hiệp.",
+      "suggestion": "Sau một tiếng động khẽ đến mức không thể nghe thấy, trên giấy cửa sổ xuất hiện một lỗ thủng..."
+    },
+    "17": {
+      "issue": "Dịch sai '戒刀' (Giới đao - đao của tăng nhân) thành 'kiếm'.",
+      "suggestion": "Phập phập phập, tiếng vỗ tay vang lên từ bên cạnh giường, Mạnh Kỳ hoành đao trước ngực, không hề hoảng hốt, ngẩng mắt nhìn sang."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán ‘嘿嘿’ chưa dịch.",
+      "suggestion": "Trả lời nhỏ về việc Kim An Thành đã nói dối ở đâu, rồi ta sẽ hỏi hắn. Nếu không khớp, hắc hắc..."
+    },
+    "65": {
+      "issue": "Cụm 'Để không làm động đến rắn' là dịch sát nghĩa đen (đả thảo kinh xà), tiếng Việt dùng 'Để tránh rút dây động rừng' hoặc 'tránh bứt dây động rừng' sẽ tự nhiên hơn.",
+      "suggestion": "Để tránh bứt dây động rừng, ta đã bảo An Thành che giấu sự thật, nhưng Tiên sinh Ẩn Dật là biết rõ chuyện này."
+    }
+  }
+}

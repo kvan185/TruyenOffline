@@ -1,0 +1,41 @@
+{
+  "id": 816,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'chất vấn' không phù hợp với ngữ cảnh vong hồn ngơ ngác hỏi han; Lặp từ 'bất an' trong câu",
+      "suggestion": "nỗi lo âu cùng bóng tối"
+    },
+    "5": {
+      "issue": "Lỗi chính tả 'biết' thành 'giá': 'biết rằng cậu ta cuối cùng cũng...'",
+      "suggestion": "cho đến khi bóng hình ấy hoàn toàn biến mất trong màn đêm mênh mông phía xa."
+    },
+    "6": {
+      "issue": "Dịch nhầm '守门人女士' (bà người gác mộ) thành 'bà quản gia'",
+      "suggestion": "bà người gác mộ"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '稍稍'",
+      "suggestion": "cuối cùng cũng dịu đi"
+    },
+    "39": {
+      "issue": "Lỗi lặp từ và thừa chữ 'các cô'",
+      "suggestion": "Agatha, thế giới này bất toàn đến mức, những người thiết kế nó buộc phải dùng các phương thức như phớt lờ, lãng quên, thậm chí tự lừa dối, để phàm nhân có thể sống sót một cách lý trí bình thường trên thế giới này. Và giờ đây, quá trình đó đã chạm đến giới hạn."
+    },
+    "41": {
+      "issue": "Sai đại từ '祂们' (ngôi thứ 3 số nhiều chỉ thần linh) bị dịch thành 'Hắn' (số ít).",
+      "suggestion": "'Nhưng ‘Họ’ đã cố hết sức.' hoặc giữ nguyên 'Hệ'."
+    },
+    "46": {
+      "issue": "Dùng từ 'người theo đuổi' không chuẩn nghĩa của '追随者' (tín đồ / người đi theo).",
+      "suggestion": "Tôi nên ở bên những tín đồ..."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

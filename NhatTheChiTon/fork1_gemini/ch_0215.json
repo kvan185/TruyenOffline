@@ -1,0 +1,97 @@
+{
+  "id": 215,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 5,
+  "flagged_count": 22,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'lạ gì đường đao lại đi theo lối cương mãnh' dịch thoát nghĩa quá đà từ '难怪刀法走得是刚猛路线' (hèn chi đao pháp đi theo đường lối cương mãnh).",
+      "suggestion": "lại thảo nào đao pháp đi theo đường lối cương mãnh."
+    },
+    "8": {
+      "issue": "Cụm 'Đáng khen, chính là Hạo Nhiên chi khí' nghe ngang và không thuần Việt, '以人心鬼蜮对浩然正气' dịch 'tâm ma quỷ quái' chưa sát nghĩa 'lòng người quỷ quyệt/đầy rẫy quỷ kế'.",
+      "suggestion": "\"Không hổ là Hạo Nhiên chi khí - tuyệt học tối cao của Nho môn...\"... lấy lòng người quỷ quyệt đối đầu với Hạo Nhiên chính khí"
+    },
+    "13": {
+      "issue": "Từ 'Bộc Đầu' là sai chính tả (chức vụ trong Lục Phiến Môn là Bộ Đầu / 捕头), 'Trung thành với Thiên Tử.' viết tách câu thành câu cụt.",
+      "suggestion": "Từ khi Hoàng Tri Thanh làm Bộ Đầu... thề chết trung thành với triều đình lẫn Thiên Tử."
+    },
+    "17": {
+      "issue": "Cụm 'xanh lục đại tác' lọt chữ Hán trực tiếp (绿光大作 - ánh lục đại thịnh / ánh xanh bùng lên dữ dội).",
+      "suggestion": "ánh xanh bùng lên dữ dội, hóa thành một mũi tên sắc bén"
+    },
+    "21": {
+      "issue": "Cụm từ 'khí thế hào đại bàng bạc' dịch sát âm Hán Việt (浩大磅礴), nghe cứng nhắc và không tự nhiên trong văn phong võ hiệp tiếng Việt.",
+      "suggestion": "Đổi thành 'khí thế hào hùng bàng bạc' hoặc 'hào khí cuồn cuộn bàng bạc'."
+    },
+    "24": {
+      "issue": "Cấu trúc '半清晰融入' dịch thành 'dần trở nên rõ ràng và hòa nhập vào' bị lậm văn Hán, câu văn hơi lủng củng.",
+      "suggestion": "Sửa thành 'quỹ đạo lưu biến của hắc khí loáng thoáng hiện rõ rồi hòa quyện vào nhau'."
+    },
+    "26": {
+      "issue": "Từ 'Phập phách!' không diễn tả tốt tiếng sấm sét va chạm trong tiếng Việt bằng 'Bốp chát!' hoặc 'Pằng chát!' hay giữ nguyên tượng thanh 'Bốp! Bốp!' hoặc 'Xẹt!' (tùy ngữ cảnh tia điện).",
+      "suggestion": "Đổi thành 'Xẹt chát!' hoặc giữ nguyên tiếng tượng thanh 'Bốp chát!'."
+    },
+    "31": {
+      "issue": "Câu '滄澜割开左拳电光' (Thương Lan cắt đứt điện quang trên quyền trái) bị dịch thiếu chủ ngữ hoặc gây khó hiểu về chủ thể thực hiện ('Thương Lan' ở đây là vũ khí hay chiêu thức của ai).",
+      "suggestion": "Xem lại chủ thể, nếu là đao Thương Lan thì nên viết rõ 'lưỡi đao Thương Lan cắt đứt...'."
+    },
+    "36": {
+      "issue": "Cụm từ 'chiêu式已老' dịch thành 'chiêu thức... đã cũ' là dịch máy móc từ 'chiêu lão' trong võ hiệp, cần dùng thuật ngữ võ hiệp chuẩn.",
+      "suggestion": "Đổi thành 'chiêu thức đã già' hoặc 'chiêu thế đã cùng'."
+    },
+    "39": {
+      "issue": "Cụm từ '反应于肉身' dịch là 'phản ứng vào nhục thân' nghe rất cứng và lậm văn bản gốc Trung.",
+      "suggestion": "Sửa thành 'thể hiện lên nhục thân' hoặc 'phản ánh ra nhục thân'."
+    },
+    "40": {
+      "issue": "Dịch cụm '急着诛杀邪魔，戴罪立功' thành 'vội vàng giết sạch tà ma để chuộc tội lập công' bị thừa chữ 'sạch' (chỉ có một tên 千面人魔, không phải giết sạch đám tà ma).",
+      "suggestion": "vội vàng tiêu diệt tà ma để chuộc tội lập công."
+    },
+    "41": {
+      "issue": "Tên nhân vật '千面人魔' ở đoạn này bị dịch ngược thành 'Nhân Ma Thiên Diện', trong khi các đoạn khác và từ điển thường dùng 'Thiên Mặt Nhân Ma' hoặc 'Thousand-Face Demon'. Tuy nhiên, để nhất quán với hệ thống, nên dịch là Thiên Mặt Nhân Ma.",
+      "suggestion": "Sắc mặt Thiên Mặt Nhân Ma vặn vẹo..."
+    },
+    "47": {
+      "issue": "Lỗi đánh máy 'cũng thấy' thành 'chứng kiến', và '恰好看看见' bị lặp từ 'see' trong bản gốc, dịch 'vừa lúc nhìn thấy' sẽ chuẩn hơn.",
+      "suggestion": "Vừa lúc nhìn thấy đao pháp lật trời này."
+    },
+    "51": {
+      "issue": "Dịch '前面人魔逃走' thành 'Nhân Ma phía trước bỏ trốn' là sai nghĩa '前面' ở đây chỉ đối tượng vừa rồi.",
+      "suggestion": "ngăn chặn Nhân Ma trốn thoát."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Còn sót tên tiếng Trung '沉香' chưa được dịch.",
+      "suggestion": "bên cạnh là Trầm Hương ngồi yên tĩnh."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Còn sót tên tiếng Trung '沉香' chưa được dịch.",
+      "suggestion": "Đột nhiên, bụng của Trầm Hương phình to lên..."
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán; Còn sót tên tiếng Trung '沉香' chưa được dịch.",
+      "suggestion": "điểm vào giữa trán của Trầm Hương..."
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán; Thiếu dịch tên riêng '沉香' (Trầm Hương) thành tiếng Việt.",
+      "suggestion": "Trầm Hương khẽ nở nụ cười thanh thản, giải thoát..."
+    },
+    "62": {
+      "issue": "Dùng từ 'hư linh' không thuần Việt, đoạn sau Hán Việt hơi nặng.",
+      "suggestion": "khí chất vừa trống trải vừa toát lên vài phần tinh quái."
+    },
+    "64": {
+      "issue": "Dịch nhầm '追着道那人' (đuổi theo đạo nhân kia) thành 'đuổi theo đạo nhân'.",
+      "suggestion": "Ban đầu ta chỉ đuổi theo đạo sĩ kia vào Hoành Châu..."
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; Lọt tên tiếng Trung '沉香' chưa dịch.",
+      "suggestion": "Nàng ngồi xổm với tư thế uyển chuyển, đưa tay vuốt ve thân thể Trầm Hương."
+    },
+    "73": {
+      "issue": "Dịch '幻灭天魔' lủng củng, 'về幻灭天魔' sai ngữ pháp.",
+      "suggestion": "Vậy ngươi có thể đi rồi, về nói với Huyễn Diệt Thiên Ma..."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 404,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '幽幽' vào bản dịch tiếng Việt.",
+      "suggestion": "Ánh xanh u u của ngọn lửa"
+    },
+    "7": {
+      "issue": "Lọt chữ Trung Quốc '爪牙' vào bản dịch tiếng Việt.",
+      "suggestion": "đã từ bỏ việc dùng tay sai để kìm chân cô"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Nhảy đại từ nhân xưng ('Nàng' trong khi các câu trước và sau đều dùng 'Cô').",
+      "suggestion": "Cô liếc nhìn đốm lửa"
+    },
+    "38": {
+      "issue": "Đại từ nhảy ngôi từ 'nàng' sang 'cô' không nhất quán với các đoạn trước.",
+      "suggestion": "Nàng đi được một đoạn, bỗng như tự lẩm bẩm..."
+    },
+    "47": {
+      "issue": "Lỗi trật tự từ và dịch cứng phần vế sau: 'trench khoảnh khắc vừa nãy, khi nhìn thấy trong vũng nước đọng' làm câu bị gượng gạo.",
+      "suggestion": "Agatha lắc đầu, nhưng trong đầu lại bất giác hiện lên khung cảnh thoáng qua trong vũng nước đọng lúc nãy."
+    }
+  }
+}

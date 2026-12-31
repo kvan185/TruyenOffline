@@ -1,0 +1,105 @@
+{
+  "id": 219,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 6,
+  "flagged_count": 24,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Cụm 'đêm ngày hành tẩu sơn lĩnh' lậm cấu trúc Hán Việt và hơi cứng.",
+      "suggestion": "đêm tối hành tẩu chốn núi non"
+    },
+    "12": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Cụm 'độc lập đặc hành' là từ Hán Việt chưa được Việt hóa mượt mà.",
+      "suggestion": "độc lập đặc hành"
+    },
+    "15": {
+      "issue": "Cụm 'liếc mắt lướt qua. Lược lược浏览...' thừa dấu chấm và giữ nguyên chữ Hán chưa dịch.",
+      "suggestion": "Hắn liếc mắt thoáng nhìn qua, không đọc kỹ, vì thực sự có quá nhiều."
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Dịch sai cụm '欢喜人魔' thành 'Hỷ Xỉ Nhân Ma' và '包 công' thành 'bao công'.",
+      "suggestion": "Đổi thành: Hoan Hỉ Nhân Ma; vây công"
+    },
+    "23": {
+      "issue": "Lậm cấu trúc Hán Việt, từ 'kình phược' (bị trói buộc), 'hạ thức phản kháng' (phản kháng theo bản năng), 'bảo binh' (thần binh/bảo vật).",
+      "suggestion": "Đổi thành: Có người nhà vướng bận, tâm lý phản kháng hẳn không mạnh, thậm chí có lẽ chỉ là phản kháng theo bản năng... có lẽ Thiết Thủ Nhân Ma bị thần binh vạ lây mà chết."
+    },
+    "24": {
+      "issue": "Lỗi Hán Việt 'lịch kinh nan nhàn' (Trải qua gian khó), 'phạm văn' (mẫu mực/gương mẫu).",
+      "suggestion": "Đổi thành: trải qua muôn vàn khó khăn; thực là gương mẫu cho thế hệ sau."
+    },
+    "25": {
+      "issue": "Lỗi gõ sai chữ và cấu trúc 'Phi phách chiến tích', 'tì nhập'.",
+      "suggestion": "Đổi thành: Nếu không phải chiến tích không nổi bật, hẳn có thể chen chân vào cuối Nhân Bảng."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "35": {
+      "issue": "Dịch nhầm '听潮剑法' thành 'Thính Triều Đao Pháp'.",
+      "suggestion": "Đổi thành: Thính Triều Kiếm Pháp"
+    },
+    "36": {
+      "issue": "Dịch sai '大比' (đại tỉ/thi đấu lớn) thành 'đại tỷ', 'phi hữu hy vọng' thành lỗi chính tả.",
+      "suggestion": "Đổi thành: đại bỉ; khá có hy vọng"
+    },
+    "38": {
+      "issue": "Dịch cứng nhắc 'tấn vị xem xong' và 'võ quán đại tỷ'.",
+      "suggestion": "Đổi thành: đọc rất ngon lành; đại bỉ của võ quán"
+    },
+    "40": {
+      "issue": "Dùng từ 'phái ta phái ta' bị lặp.",
+      "suggestion": "Ừ, phái ta phái ta đến Nghiệp Đô -> Ừ, môn phái phái ta đến Nghiệp Đô"
+    },
+    "42": {
+      "issue": "Dịch '郡城' thành 'quận thành' nghe thô, trong bối cảnh kiếm hiệp nên gọi là phủ thành hoặc quận thành tùy hệ thống, nhưng 'châu thành quận thành' hơi lặp từ thành.",
+      "suggestion": "Nghiệp Đô là châu thành, quận thành -> Nghiệp Đô là châu thành quận lỵ"
+    },
+    "46": {
+      "issue": "Xưng hô lẫn lộn 'tại hạ' trong khi bản gốc Mạnh Kỳ gọi Tề Chính Ngôn là '齐师兄' (Tề sư huynh).",
+      "suggestion": "Là tại hạ đã liên lụy sư huynh -> Là ta đã liên lụy Tề sư huynh / Là ta liên lụy sư huynh rồi"
+    },
+    "49": {
+      "issue": "Cụm 'đặt bớt chút áy náy' nghe không thuận tai tiếng Việt.",
+      "suggestion": "Mạnh Kỳ đặt bớt chút áy náy -> Mạnh Kỳ vơi đi chút áy náy"
+    },
+    "51": {
+      "issue": "Lỗi dịch '金钟罩第六关' (Kim Chung Tráo đệ lục quan).",
+      "suggestion": "Kim Chung Tráo quan thứ sáu -> Kim Chung Tráo tầng thứ sáu / Kim Chung Tráo đệ lục quan"
+    },
+    "52": {
+      "issue": "Lỗi dịch tên chiêu thức '狂雷震九霄' (Cuồng Lôi Chấn Cửu Tiêu) bị dịch nhầm thành Cửu Hạo.",
+      "suggestion": "Cuồng Lôi Chấn Cửu Hạo -> Cuồng Lôi Chấn Cửu Tiêu"
+    },
+    "53": {
+      "issue": "Dịch '残缺传承' thành 'di truyền' là sai nghĩa trong văn cảnh tu tiên/võ hiệp.",
+      "suggestion": "mình có di truyền 'Thần Tiêu Cửu Diệt' còn thiếu sót -> mình có truyền thừa tàn khuyết của 'Thần Tiêu Cửu Diệt'"
+    },
+    "56": {
+      "issue": "Dính từ convert: 'đem'; Cụm 'luyện khổ' đảo trật tự từ chưa mượt.",
+      "suggestion": "đem ‘Hàn Phong Đao Pháp’ trước đó không mấy để tâm luyện tập ra luyện khổ -> đem ‘Hàn Phong Đao Pháp’ trước đây không mấy chú tâm ra khổ luyện"
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '羊肉' trong câu dịch.; Dịch sai từ '多子街' (Đa Tử Nhai thành Đa Tử Thê).",
+      "suggestion": "Thay 'Đa Tử Thê' thành 'Đa Tử Nhai'."
+    },
+    "71": {
+      "issue": "Dịch sai từ '大比' (Đại bỉ - kỳ tỷ thí lớn) thành 'đại soái'.",
+      "suggestion": "Thay 'đại soái' thành 'tỷ thí lớn' hoặc giữ nguyên 'đại bỉ'."
+    },
+    "81": {
+      "issue": "Lỗi chính tả: 'Đại tỷ võ quán' là sai, phải là 'Đại tỉ võ quán' hoặc 'Tỉ thí võ quán'.",
+      "suggestion": "Đại tỉ võ quán sắp tới"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 805,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '他总觉得'",
+      "suggestion": "Anh luôn cảm thấy trong sự hiểu biết..."
+    },
+    "25": {
+      "issue": "Lỗi đánh máy 'vừa cũng thấy rồi' lủng củng.",
+      "suggestion": "cô vừa thấy rồi"
+    },
+    "26": {
+      "issue": "Thiếu chữ trong 'mối liên hệ' hoặc 'ánh xạ' (mối quan ánh xạ).",
+      "suggestion": "mối quan hệ ánh xạ"
+    },
+    "31": {
+      "issue": "Dùng dấu ngoặc kép dạng full-width Trung Quốc (“ ”) thay vì dấu chuẩn tiếng Việt.",
+      "suggestion": "\"Không không không, ‘điểm nổ nguyên thủy’ mà tôi nói không phải là thực sự muốn nổ tung một thứ gì đó cụ thể, mà là một… sự ‘bùng nổ thông tin’ về mặt khái niệm,\" Chu Minh vội vàng vẫy tay để sửa lại cách hiểu của đối phương, sau đó lại bổ sung trong suy nghĩ, \"Có thể còn kèm theo việc giải phóng một lượng năng lượng khổng lồ, nhưng chuyện này không liên quan gì đến việc kích nổ Biển Vô Tận…\""
+    },
+    "46": {
+      "issue": "Dùng từ 'thuyền cứu sinh' chưa đồng bộ với câu [43] ('khoang thoát hiểm').",
+      "suggestion": "Khoang thoát hiểm"
+    }
+  }
+}

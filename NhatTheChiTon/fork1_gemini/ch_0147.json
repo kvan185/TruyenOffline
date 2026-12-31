@@ -1,0 +1,65 @@
+{
+  "id": 147,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 7,
+  "flagged_count": 14,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi chính tả/nhầm lẫn từ Hán Việt: 'Oan Hồn Thập Bát Bại' trong ngữ cảnh võ hiệp (十八拍) thường dịch là Thập Bát Phách (đánh/vỗ).",
+      "suggestion": "Oan Hồn Thập Bát Phách"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '嗜' chưa được dịch hoặc thuần Việt hóa.",
+      "suggestion": "tàn khốc hiếu sát"
+    },
+    "19": {
+      "issue": "Câu văn lậm cấu trúc Hán, dùng từ 'ngoại cảnh thủ đoạn' nghe cứng nhắc.",
+      "suggestion": "Bất kể hắn dùng nguyên nhân gì để thi triển thủ đoạn cấp Ngoại Cảnh, có một điểm không thay đổi, đó là thủ đoạn Ngoại Cảnh tạo thành gánh nặng cực lớn đối với thời kỳ Khai Khiếu, tiêu hao rất nhiều tinh lực. Ta muốn xem, khi không có võ công, hắn lấy gì để triệu hồi thiên lôi!"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Bỏ sót mã nguồn tiếng Trung chưa dịch (七十二匪首)",
+      "suggestion": "Thay thế đoạn '七十二 đạo tặc' bằng 'thất thập nhị phỉ'."
+    },
+    "23": {
+      "issue": "Dùng từ 'Tỳ kheo' chưa khớp với sắc thái đại sư/hòa thượng trong văn võ hiệp, hơn nữa câu sau dịch gượng.",
+      "suggestion": "Đổi thành: 'Hòa thượng Thiếu Lâm dẫn theo một đám nữ nhân, tốc độ tuyệt đối không nhanh được!'"
+    },
+    "27": {
+      "issue": "Cụm 'tương phùng ư giang hồ' trái nghĩa với '相忘于江湖' (quên nhau trong giang hồ / quên lãng giữa giang hồ).",
+      "suggestion": "Đổi thành: 'Nếu từ nay mỗi người một ngả chốn giang hồ...'"
+    },
+    "30": {
+      "issue": "Lỗi dịch tên riêng địa danh '贪汗' thành 'Thanh Hãn' (Đã tra cứu đúng là Khang Hãn / Tham Hãn) và 'ốc xanh' (绿洲 là ốc đảo).",
+      "suggestion": "Sửa thành 'Tham Hãn' và 'ốc đảo'."
+    },
+    "40": {
+      "issue": "Dịch sai nghĩa thuật ngữ Phật giáo '饶益有情戒' (Nhiêu Ích Hữu Tình Giới)",
+      "suggestion": "Theo giới luật “Nhu Ích Hữu Tình” -> Theo giới luật “Nhiêu Ích Hữu Tình”"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt cụm tiếng Trung chưa dịch '受人之托'",
+      "suggestion": "Có vị thí chủ受人之托, đã đưa lão nạp thứ này. -> Có vị thí chủ chịu ủy thác của người khác, đã đưa lão nạp thứ này."
+    },
+    "45": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '看在'",
+      "suggestion": "Sư thúc,看在 Chân Định đã cứu được nhiều người gặp nạn như vậy -> Sư thúc, nể tình Chân Định đã cứu được nhiều người gặp nạn như vậy"
+    },
+    "58": {
+      "issue": "Dịch cứng/sai thành ngữ '铁面无私'",
+      "suggestion": "Vô Tịnh sắt mặt vô tư nói. -> Vô Tịnh vô tư thiết diện nói. / Vô Tịnh nghiêm khắc vô tư nói."
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Lọt cụm tiếng Trung '一片茫然'",
+      "suggestion": "Đầu óc Mạnh Kỳ ù ù,一片茫然, chuyện sao lại đi đến nước này rồi... -> Đầu óc Mạnh Kỳ ù ù, ngẩn ngơ tại chỗ, chuyện sao lại đi đến nước này rồi..."
+    }
+  }
+}

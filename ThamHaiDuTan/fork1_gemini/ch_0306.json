@@ -1,0 +1,33 @@
+{
+  "id": 306,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi lọt tiếng Trung/chữ Hán '般' chưa được dịch ở vế '仿佛**般'",
+      "suggestion": "Thay 'tự như đang run rẩy' thành 'như đang rung bần bật' hoặc điền từ đúng."
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Dịch 亵渎之物 là \"thứ khiếm nhã\" chưa đúng sắc thái nghĩa (亵渎:亵渎, báng bổ; khiếm nhã: bất lịch sự, vô lễ).",
+      "suggestion": "Thứ báng bổ này rốt cuộc là cái gì..."
+    },
+    "34": {
+      "issue": "Dịch 亵渎邪异程度 là \"mức độ khiếm nhã và quái dị\" chưa sát nghĩa từ 亵渎 (báng bổ).",
+      "suggestion": "Thế nhưng mức độ báng bổ và quái dị của thứ trước mắt vẫn khiến cô kinh hãi tột cùng."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 323,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tiêu đề chương '临终' (lâm终/lúc sắp chết) thành 'Lệnh Tử'.",
+      "suggestion": "Lâm Tử"
+    },
+    "4": {
+      "issue": "Cụm 'tự thiêu vì đạo giáo' lủng củng và dùng từ không chính xác với '殉教' (tử vì đạo).",
+      "suggestion": "tử vì đạo ngay tại chỗ"
+    },
+    "13": {
+      "issue": "Từ 'bất an' làm giảm nghĩa của '令我不快' (khiến ta thấy khó chịu/chướng mắt).",
+      "suggestion": "khiến ta chướng mắt"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '亲历'",
+      "suggestion": "Người gác cổng trẻ tuổi nhất thời chưa liên tưởng được nhiều, nhưng lão quản ngục từng trải qua một thời đại nào đó đã lập tức hiểu ra điều gì."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '错愕'",
+      "suggestion": "Trong khi hai người trong nghĩa trang đang chìm trong sự ngỡ ngàng, Duncan đã quay trở lại vùng không gian kỳ dị u ám và hỗn mang."
+    },
+    "41": {
+      "issue": "Còn sót dấu '**'",
+      "suggestion": ""
+    }
+  }
+}

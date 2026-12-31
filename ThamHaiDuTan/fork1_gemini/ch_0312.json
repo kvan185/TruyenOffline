@@ -1,0 +1,45 @@
+{
+  "id": 312,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi ngữ pháp: 'Frost có thể không xảy hiện tượng' thiếu từ (phải là 'có thể không xảy ra hiện tượng' hoặc 'có thể không xuất hiện hiện tượng').",
+      "suggestion": "Frost có thể không xảy ra hiện tượng chết đi sống lại thực sự, nhưng rất có thể đã có người chứng kiến người đã khuất xuất hiện trong thành phố..."
+    },
+    "23": {
+      "issue": "Xưng hô đột ngột chuyển từ 'con' sang 'tôi' do trước đó (câu 20) dùng 'Cha'",
+      "suggestion": "Còn về U Thúy Thánh Chủ… con nghe nói vị thế của Ngài ngang hàng với thần minh..."
+    },
+    "29": {
+      "issue": "Dùng từ 'định danh' nghe hơi kỹ thuật/máy móc trong văn cảnh ma huyễn",
+      "suggestion": "nó có thể giúp nhận diện."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ 'con' sang 'ngươi'",
+      "suggestion": "— con đã từng thấy nó — mặc dù lúc đó con chỉ thoáng thấy trong khoảnh khắc."
+    },
+    "38": {
+      "issue": "Xưng hô 'ngài' không khớp với quan hệ cha con ở các câu trên",
+      "suggestion": "Ý cha là..."
+    },
+    "39": {
+      "issue": "Đại từ nhảy ngôi từ 'con' sang 'ngươi'",
+      "suggestion": "...sứ giả sẽ đưa con lên tàu Mất Tích. Ở đó, chúng ta có thể trao đổi thuận tiện hơn, đồng thời cũng để con tận mắt nhìn thấy thứ ta mang ra từ sâu trong lòng tàu Hắc Diệu Thạch."
+    },
+    "43": {
+      "issue": "Cụm 'nhạt giọng' dùng chưa tự nhiên trong ngữ cảnh miêu tả âm thanh phát ra từ khối băng.",
+      "suggestion": "nhạt dần / trầm lại"
+    },
+    "58": {
+      "issue": "Dùng đại từ 'chúng' cho con người (các vũ nữ) nghe phản cảm và hạ thấp nhân phẩm trong văn cảnh này.",
+      "suggestion": "họ"
+    },
+    "66": {
+      "issue": "Cụm 'đến đỏ mặt' trong tiếng Việt bị thêm thắt so với bản gốc '整个人都尴尬起来' (toàn bộ con người trở nên ngượng ngùng).",
+      "suggestion": "ngượng ngùng toàn tập, suýt nữa thì ngã khỏi bục cao."
+    }
+  }
+}

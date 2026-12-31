@@ -1,0 +1,29 @@
+{
+  "id": 732,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi dịch cụm từ '在可以预知的、极为漫长的时间内' thành 'Trong một khoảng thời gian dài không thể lường trước', làm trái nghĩa từ '预知' (lường trước/dự đoán trước).",
+      "suggestion": "Trong một khoảng thời gian có thể lường trước và vô cùng kéo dài"
+    },
+    "26": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ngươi' sang 'mình' (ngươi đốt Frost... ngọn lửa của chính mình)",
+      "suggestion": "Ngươi nên biết, ngọn lửa của chính ngươi có thể làm được những điều này."
+    },
+    "38": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ta' sang 'tôi' (sứ mệnh của tôi ắt không thể hoàn thành)",
+      "suggestion": "Nhưng trong nơi trú ẩn chật hẹp này, sứ mệnh của ta ắt không thể hoàn thành — nên từ một thời điểm nào đó, bản năng của ta bắt đầu…… thoát khỏi thiết kế ban đầu."
+    },
+    "39": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'ta' sang 'tôi' (giúp tôi hiểu được những biến đổi)",
+      "suggestion": "...giúp ta hiểu được những biến đổi trên thế giới, hoặc truyền tin tức ra bên ngoài."
+    },
+    "41": {
+      "issue": "Lỗi lặp từ 'búp bê' trong cụm 'con búp bê búp bê'.",
+      "suggestion": "Thay bằng 'con búp bê từ từ gật đầu'."
+    }
+  }
+}

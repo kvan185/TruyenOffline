@@ -1,0 +1,25 @@
+{
+  "id": 781,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Lỗi chính tả: '人耳计划无法察觉' dịch thành 'tai người thường không thể' nhưng bỏ sót chữ 计划 (tính toán/cân nhắc) hoặc dịch chưa sát, cụ thể 人耳计划无法察觉 nghĩa là 'tần số mà tai người tính toán không thể nhận biết' hoặc 'tần số vượt qua khả năng nhận biết của tai người'.",
+      "suggestion": "Lớp cát vàng nhạt bên trong đồng hồ phát ra tiếng xào xạc nhẹ nhàng vượt ngoài khả năng nhận biết của tai người"
+    },
+    "43": {
+      "issue": "Đại từ nhảy ngôi giữa 'tôi' và 'nó'.",
+      "suggestion": "…Không ngờ nó thật sự có tác dụng, tôi chỉ tiện tay thử xem sao."
+    },
+    "45": {
+      "issue": "Đại từ xưng hô chuyển từ 'cô' sang 'ngươi' hoặc ngược lại chưa khớp ngữ cảnh đối thoại.",
+      "suggestion": "Khoan đã, ý cô là… các người biết chắc chắn tôi sẽ đến, sẽ lật ngược chiếc đồng hồ cát này, và sẽ trò chuyện với cô ở đây… Tất cả đều đã được định sẵn sao?"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 321,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Từ 'bất nhẫn' trong tiếng Việt nghĩa là thương xót, không nỡ, dùng ở đây không đúng với ngữ cảnh 'không kiên nhẫn, khó chịu' (不耐烦).",
+      "suggestion": "thiếu kiên nhẫn"
+    },
+    "31": {
+      "issue": "Dịch cụm “坏心眼” thành “ác ý” là quá nặng nề so với ngữ cảnh trêu đùa nhẹ nhàng của trẻ con.",
+      "suggestion": "“Con bé này cũng bắt đầu biết trêu người rồi đấy.”"
+    },
+    "43": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('Cô nên tin...' nhưng đoạn sau nhân vật Agatha đối thoại lại dùng các xưng hô khác tùy ngữ cảnh, cần check lại từ 'Anh' ở câu 45, ở đây Agatha là nữ).",
+      "suggestion": "Cô nên tin vào kỹ thuật thôi miên của chuyên gia tâm thần..."
+    },
+    "45": {
+      "issue": "Lỗi đại từ nhân xưng: Agatha (giới tính nữ) gọi老看守 là 'ông', thì câu trả lời của Agatha không thể dùng từ 'Anh' để xưng hô.",
+      "suggestion": "“……Cậu có thể hy vọng điều tốt đẹp cho tôi một chút được không?” hoặc “……Ngài có thể nói gì đó may mắn hơn được không?”"
+    },
+    "49": {
+      "issue": "Dùng từ 'cấp cao' chưa chuẩn sắc thái văn phong bằng 'Thượng vị' đã dùng ở các câu khác (上位超凡).",
+      "suggestion": "muốn đối mặt trực diện với một siêu phàm Thượng vị, chúng ta ít nhất phải đảm bảo lý trí của chính mình."
+    }
+  }
+}

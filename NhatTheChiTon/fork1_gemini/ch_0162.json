@@ -1,0 +1,81 @@
+{
+  "id": 162,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 11,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '干练'.",
+      "suggestion": "tinh tế hoặc tháo vát"
+    },
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '八卦'.",
+      "suggestion": "Bát Quái"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '挤出'.",
+      "suggestion": "nặn ra"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '毕竟'.",
+      "suggestion": "dẫu sao"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '十来'.",
+      "suggestion": "mười mấy"
+    },
+    "15": {
+      "issue": "Dịch sai từ '干' (Cạn chén) thành 'Sấy'.",
+      "suggestion": "Cạn!"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt từ tượng thanh tiếng Trung '咕噜咕噜'.",
+      "suggestion": "ửng ực"
+    },
+    "17": {
+      "issue": "Dịch sai từ '干' thành 'Sấy'.",
+      "suggestion": "Cạn!"
+    },
+    "20": {
+      "issue": "Dùng từ 'lão diện vi hồng' (mặt già đỏ lên) nghe khá cứng và Hán Việt lộ rõ trong văn cảnh này.; Cụm 'phản vị' giữ nguyên tiếng Trung, chưa thuần Việt.",
+      "suggestion": "vừa nôn nao khó chịu"
+    },
+    "21": {
+      "issue": "Từ 'lãnh đạo' lọt tiếng hiện đại vào bối cảnh cổ phong/võ hiệp.",
+      "suggestion": "quan đầu triều / trưởng bối / người lãnh đạo"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '全靠' trong câu dịch.",
+      "suggestion": "hoàn toàn nhờ vào tổ tiên chống đỡ"
+    },
+    "27": {
+      "issue": "Cụm 'vô vi trị chi' giữ nguyên văn Hán, chưa được chuyển ngữ mượt mà.",
+      "suggestion": "luôn theo phép vô vi để quản lý"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Từ 'kỳ葩' (kỳ ba) lọt tiếng Trung/từ lóng chưa được thuần hóa.",
+      "suggestion": "của lạ / điểm kỳ dị"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Cụm 'còn có条理' sót chữ Hán '条理'.",
+      "suggestion": "vẫn khá mạch lạc"
+    },
+    "32": {
+      "issue": "Câu kết giữ nguyên văn Hán không dịch nghĩa.",
+      "suggestion": "Chữ tình mới là thứ làm người ta tổn thương nhất."
+    },
+    "36": {
+      "issue": "Cụm 'trực tiếp chỉ điểm ta' chưa chính xác nghĩa gốc (chỉ đích danh/điểm mặt gọi tên).; Từ 'khổ cười' là từ Hán Việt ngược cấu trúc.",
+      "suggestion": "cười khổ"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '掌门' trong câu dịch.",
+      "suggestion": "để chưởng môn"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

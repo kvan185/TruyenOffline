@@ -1,0 +1,29 @@
+{
+  "id": 483,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Tên riêng Lenora bị dịch thiếu/sai thành Léna.",
+      "suggestion": "Léna"
+    },
+    "26": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('ta' đối lập với 'tôi' trước đó và 'giấc mơ của ta')",
+      "suggestion": "Tuy nhiên, đối với tôi, công dụng duy nhất của nó chỉ là kết nối giấc mơ của tôi với vùng biển sâu nằm dưới Frost."
+    },
+    "27": {
+      "issue": "Đại từ xưng hô và dịch chưa thoát nghĩa (CN: 需要我为您解释... -> Ta/Tôi cần giải thích...)",
+      "suggestion": "“Có cần tôi giải thích cho ngài ý nghĩa của vùng biển sâu dưới Frost là gì không?”"
+    },
+    "45": {
+      "issue": "Dịch '他们会的' thành 'Họ sẽ làm được' là sai nghĩa ngữ cảnh; '会' ở đây mang nghĩa dự đoán, phỏng đoán ('Họ sẽ thế thôi' / 'Họ sẽ làm vậy').",
+      "suggestion": "Họ sẽ làm vậy thôi"
+    },
+    "47": {
+      "issue": "Dùng 'thành bang Frost' ở đoạn này chưa thuần Việt bằng 'thành bang', hoặc lặp lại tên riêng trong khi văn cảnh đã rõ.",
+      "suggestion": "kế hoạch Thâm Uyên của ta mất kiểm soát và thành bang rơi vào khủng hoảng sinh tồn"
+    }
+  }
+}

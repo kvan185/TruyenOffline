@@ -1,0 +1,21 @@
+{
+  "id": 535,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Cụm từ 'một tầng lớp dũng cảm khác' dịch từ '另一个层面的勇气' chưa tự nhiên, 'tầng lớp' mang nghĩa xã hội.",
+      "suggestion": "khơi dậy một tầng dũng khí khác"
+    },
+    "28": {
+      "issue": "Thiếu số lượng của ác quỷ ('一个接一个' dịch sót chữ 'một').",
+      "suggestion": "một con quỷ U Thúy lần lượt xuất hiện / từng con quỷ U Thúy lần lượt xuất hiện"
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '错愕' trong câu.",
+      "suggestion": "Trong sự bàng hoàng, hắn vô thức lên tiếng"
+    }
+  }
+}

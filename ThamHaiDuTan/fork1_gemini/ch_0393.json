@@ -1,0 +1,21 @@
+{
+  "id": 393,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi dịch nghĩa từ '销蚀': 'mục rữa' là dùng cho hữu cơ/gỗ mục, trong khi bối cảnh là bụi khô, tro tàn (phải là ăn mòn/bào mòn/tiêu hủy).",
+      "suggestion": "bào mòn"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Thiếu chủ ngữ cho động từ 'rút' hoặc 'lệnh' lặp từ",
+      "suggestion": "Agatha rút cây gậy ra khỏi tường, khó chịu phủi sạch chất bẩn dính trên đầu gậy, rồi bình thản ngẩng đầu lên..."
+    },
+    "44": {
+      "issue": "守门人 (thủ môn nhân/người gác cổng) bị dịch thành 'người giữ cửa' chưa chuẩn văn phong tu viện/giáo hội, và từ 'ánh mắt' dịch chưa chính xác từ 神色 (thần sắc/vẻ mặt).",
+      "suggestion": "Giám mục Ivan thì để ý đến vẻ mệt mỏi trên nét mặt của người gác cửa này:..."
+    }
+  }
+}

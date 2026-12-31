@@ -1,15 +1,22 @@
 export type ReadingMode = 'vi' | 'cn' | 'bilingual';
 export type ReaderTheme = 'ivory' | 'eink' | 'light' | 'dark';
 export type ReaderFont = 'serif' | 'sans';
+export type ReaderEngine = 'scroll' | 'page';
 export type TtsLangMode = 'vi' | 'zh' | 'zh-vi';
 
 export interface ReaderSettings {
   mode: ReadingMode;
   theme: ReaderTheme;
+  engine: ReaderEngine;
   fontSize: number;
   lineHeight: number;
   fontFamily: ReaderFont;
   hideViInBilingual: boolean;
+  trueBlackOled: boolean;
+  liteMode: boolean;
+  offlineOnly: boolean;
+  autoPrefetchNext: boolean;
+  dimmerLevel: number;
   ttsMode: TtsLangMode;
   zhRate: number;
   viRate: number;
@@ -25,16 +32,24 @@ export interface ReadingProgressItem {
   chapterId: number;
   chapterTitle: string;
   scrollPct: number;
+  paragraphIndex?: number;
+  pageIndex?: number;
   updatedAt: number;
 }
 
 export const DEFAULT_READER_SETTINGS: ReaderSettings = {
   mode: 'bilingual',
   theme: 'ivory',
+  engine: 'scroll',
   fontSize: 19,
   lineHeight: 1.9,
   fontFamily: 'serif',
   hideViInBilingual: false,
+  trueBlackOled: true,
+  liteMode: false,
+  offlineOnly: false,
+  autoPrefetchNext: true,
+  dimmerLevel: 0,
   ttsMode: 'zh-vi',
   zhRate: 0.9,
   viRate: 1.2,
@@ -46,11 +61,40 @@ export const DEFAULT_READER_SETTINGS: ReaderSettings = {
 const SETTINGS_KEY = 'to_reader_settings_v1';
 const PROGRESS_KEY = 'to_reading_progress_v1';
 
+export const THEME_ORDER: ReaderTheme[] = ['ivory', 'eink', 'light', 'dark'];
+export const THEME_META_COLORS: Record<ReaderTheme, string> = {
+  ivory: '#fbf7ec',
+  eink: '#f7f7f3',
+  light: '#ffffff',
+  dark: '#000000',
+};
+
+export function detectWeakDevice(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    const nav = navigator as Navigator & { deviceMemory?: number };
+    const lowMem = typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2;
+    const lowCpu =
+      typeof navigator.hardwareConcurrency === 'number' && navigator.hardwareConcurrency <= 4;
+    const reducedMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    return lowMem || reducedMotion || (lowCpu && window.innerWidth <= 720);
+  } catch {
+    return false;
+  }
+}
+
 export function loadReaderSettings(): ReaderSettings {
   if (typeof window === 'undefined') return DEFAULT_READER_SETTINGS;
   try {
     const raw = localStorage.getItem(SETTINGS_KEY);
-    if (!raw) return DEFAULT_READER_SETTINGS;
+    if (!raw) {
+      return {
+        ...DEFAULT_READER_SETTINGS,
+        liteMode: detectWeakDevice(),
+      };
+    }
     const parsed = JSON.parse(raw) as Partial<ReaderSettings> & { mode?: string };
     const normalizedMode: ReadingMode =
       parsed.mode === 'vi' || parsed.mode === 'cn' || parsed.mode === 'bilingual'
@@ -58,12 +102,29 @@ export function loadReaderSettings(): ReaderSettings {
         : parsed.mode === 'study'
         ? 'cn'
         : DEFAULT_READER_SETTINGS.mode;
+    const normalizedEngine: ReaderEngine =
+      parsed.engine === 'page' || parsed.engine === 'scroll'
+        ? parsed.engine
+        : DEFAULT_READER_SETTINGS.engine;
     return {
       ...DEFAULT_READER_SETTINGS,
       ...parsed,
       mode: normalizedMode,
+      engine: normalizedEngine,
       fontSize: Math.min(28, Math.max(15, Number(parsed.fontSize) || DEFAULT_READER_SETTINGS.fontSize)),
-      lineHeight: Math.min(2.2, Math.max(1.5, Number(parsed.lineHeight) || DEFAULT_READER_SETTINGS.lineHeight)),
+      lineHeight: Math.min(2.2, Math.max(1.4, Number(parsed.lineHeight) || DEFAULT_READER_SETTINGS.lineHeight)),
+      dimmerLevel: Math.min(65, Math.max(0, Number(parsed.dimmerLevel) || 0)),
+      trueBlackOled:
+        typeof parsed.trueBlackOled === 'boolean'
+          ? parsed.trueBlackOled
+          : DEFAULT_READER_SETTINGS.trueBlackOled,
+      liteMode:
+        typeof parsed.liteMode === 'boolean' ? parsed.liteMode : detectWeakDevice(),
+      offlineOnly: Boolean(parsed.offlineOnly),
+      autoPrefetchNext:
+        typeof parsed.autoPrefetchNext === 'boolean'
+          ? parsed.autoPrefetchNext
+          : DEFAULT_READER_SETTINGS.autoPrefetchNext,
       zhRate: Math.min(1.5, Math.max(0.5, Number(parsed.zhRate) || DEFAULT_READER_SETTINGS.zhRate)),
       viRate: Math.min(2.0, Math.max(0.7, Number(parsed.viRate) || DEFAULT_READER_SETTINGS.viRate)),
       viVoice:
@@ -84,7 +145,7 @@ export function saveReaderSettings(next: ReaderSettings): void {
   if (typeof window === 'undefined') return;
   try {
     localStorage.setItem(SETTINGS_KEY, JSON.stringify(next));
-    applyThemeToDocument(next.theme);
+    applyDisplayPrefsToDocument(next);
     window.dispatchEvent(new CustomEvent('reader-settings-changed', { detail: next }));
   } catch {
     // ignore storage quota errors
@@ -94,6 +155,36 @@ export function saveReaderSettings(next: ReaderSettings): void {
 export function applyThemeToDocument(theme: ReaderTheme): void {
   if (typeof document === 'undefined') return;
   document.documentElement.setAttribute('data-theme', theme);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) {
+    meta.setAttribute('content', THEME_META_COLORS[theme] || '#fbf7ec');
+  }
+}
+
+export function applyDisplayPrefsToDocument(settings: Pick<ReaderSettings, 'theme' | 'trueBlackOled' | 'liteMode'>): void {
+  if (typeof document === 'undefined') return;
+  const root = document.documentElement;
+  root.setAttribute('data-theme', settings.theme);
+  root.setAttribute('data-oled', settings.trueBlackOled ? 'true' : 'false');
+  root.setAttribute('data-lite', settings.liteMode ? 'true' : 'false');
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) {
+    const color =
+      settings.theme === 'dark'
+        ? settings.trueBlackOled
+          ? '#000000'
+          : '#070a0f'
+        : THEME_META_COLORS[settings.theme] || '#fbf7ec';
+    meta.setAttribute('content', color);
+  }
+}
+
+export function cycleReaderTheme(): ReaderTheme {
+  const cur = loadReaderSettings();
+  const idx = THEME_ORDER.indexOf(cur.theme);
+  const nextTheme = THEME_ORDER[(idx + 1) % THEME_ORDER.length];
+  saveReaderSettings({ ...cur, theme: nextTheme });
+  return nextTheme;
 }
 
 export function loadAllProgress(): Record<string, ReadingProgressItem> {

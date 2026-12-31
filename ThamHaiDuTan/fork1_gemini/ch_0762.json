@@ -1,0 +1,45 @@
+{
+  "id": 762,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Cụm từ 'rồi hít một hơi thật sâu' chưa sát nghĩa với '随后他又缓了缓' (sau đó anh ấy lại thả lỏng/nghỉ ngơi một chút).",
+      "suggestion": "rồi anh lại thả lỏng một chút"
+    },
+    "25": {
+      "issue": "‘水手’瞬间闭上了嘴巴。 - ‘Thủy thủ’ lập tức bịt miệng.",
+      "suggestion": "‘Thủy thủ’ lập tức ngậm miệng lại."
+    },
+    "37": {
+      "issue": "“水手”表情瞬间一整：“当然，您是知道的……” - Biểu cảm của “Thủy thủ” lập tức chỉnh đốn lại: “Tất nhiên, ngài biết đấy,…”",
+      "suggestion": "Biểu cảm của “Thủy thủ” lập tức nghiêm nghị lại: “Tất nhiên, ngài biết đấy,…”"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Dùng từ 'qua loa' không phù hợp với sắc thái tự nhiên của tiếng Việt trong hoàn cảnh này.",
+      "suggestion": "Tôi tiện miệng nói thôi"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Cụm 'vươn vai dài' nghe cứng và không tự nhiên.",
+      "suggestion": "vươn vai một cái thật dài"
+    },
+    "52": {
+      "issue": "Dịch tên '露克蕾西娅' thành Lucilla là sai, tên chuẩn trong từ điển hoặc ngữ cảnh chung thường là Lucrezia.",
+      "suggestion": "Lucrezia"
+    },
+    "55": {
+      "issue": "Từ 'hướng ra nắng' chưa mượt bằng 'hướng về phía Đông/hướng đón ánh mặt trời'.",
+      "suggestion": "mặt tiền lại hướng về phía đón nắng"
+    }
+  }
+}

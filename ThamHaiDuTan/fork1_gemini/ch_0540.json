@@ -1,0 +1,25 @@
+{
+  "id": 540,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "43": {
+      "issue": "Dùng từ 'bực bội' không phù hợp với ngữ cảnh cha con đùa giởn/bất lực ('哭笑不得')",
+      "suggestion": "Duncan cười như mếu dang hai tay ra: “Tất nhiên không nắm, ta đâu phải trẻ con.”"
+    },
+    "44": {
+      "issue": "Đại từ nhảy ngôi từ 'con' sang 'ta' ở câu 42-44 (Lucrèce xưng con gọi ngài, dịch 'ta đi bộ vậy' là sai vai vế)",
+      "suggestion": "Lucrèce “ồ” một tiếng, nhưng khi quay người lại do dự hồi lâu, cuối cùng thở dài: “Thôi, con đi bộ vậy…”"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc chưa dịch ('Talan艾尔')",
+      "suggestion": "May mà bậc thầy Talan El vì căng thẳng nên không dám cùng mình ra boong..."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc chưa dịch ('Talan艾尔')",
+      "suggestion": "Biết đâu “Nữ phù thủy biển sâu” sẽ chọn cách diệt khẩu—lúc đó Talan El sẽ thực sự chết trên con tàu này."
+    }
+  }
+}

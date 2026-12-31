@@ -1,0 +1,17 @@
+{
+  "id": 371,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 2,
+  "flagged_count": 2,
+  "flagged": {
+    "34": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '我总觉得'",
+      "suggestion": "tôi cứ có cảm giác"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 'anh总觉得'",
+      "suggestion": "anh vẫn cảm thấy"
+    }
+  }
+}

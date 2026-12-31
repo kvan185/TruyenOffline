@@ -1,0 +1,21 @@
+{
+  "id": 800,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "16": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ 'anh/ngươi' sang 'bạn'.",
+      "suggestion": "Đổi 'bạn' thành 'ngươi' cho đồng bộ với toàn bộ đoạn thoại trước đó."
+    },
+    "22": {
+      "issue": "Dùng từ 'Phập' không phù hợp với âm thanh búng tay hoặc hành động miêu tả bong bóng xà phòng vỡ.",
+      "suggestion": "Bóp, hoặc Phóc"
+    },
+    "44": {
+      "issue": "Dịch sai cụm '最终越界' thành 'Vi phạm Cự Tận'. Từ '越界' nghĩa là vượt biên giới, vượt giới hạn, phá vỡ ranh giới.",
+      "suggestion": "“Những người sáng tạo ra tôi gọi sự kiện này là ‘Vượt Giới Hạn Tối Thượng’, họ tin rằng đây có lẽ là giai đoạn cuối cùng trong sự phát triển của văn minh phàm nhân… Khi đạt đến đó, chúng ta sẽ an toàn.”"
+    }
+  }
+}

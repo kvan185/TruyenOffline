@@ -1,0 +1,33 @@
+{
+  "id": 504,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "24": {
+      "issue": "Đại từ nhân xưng chưa nhất quán. 'Ngài' ở đây chỉ chư thần (số nhiều '祂们' ở câu trước), nhưng dịch là 'Ngài' số ít làm lệch nghĩa.",
+      "suggestion": "Họ thậm chí có thể trò chuyện trong thời gian dài với những phàm nhân đủ điều kiện ở một mức độ nhất định, và kể từ Thời đại Thành bang, mối liên hệ của bọn họ với thế tục chỉ còn là những ‘gợi ý’ mơ hồ?"
+    },
+    "34": {
+      "issue": "Tên riêng Лукреция / Lucretia (露克蕾西娅) trong bản tiếng Việt bị dịch thành 'Lucrèce' (tiếng Pháp), cần giữ thống nhất theo hệ thống dịch tên chung (thường là Lucretia hoặc Lư Khắc Lôi Tây A, tùy từ điển bản dịch). Giả sử quy ước chung là Lucretia.",
+      "suggestion": "Lucretia giật mình tỉnh dậy từ một chuỗi ác mộng hỗn loạn, kỳ quái, rùng rợn và ly kỳ."
+    },
+    "42": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Thiếu từ chỉ vị trí (lọt dấu sao **)",
+      "suggestion": "nhảy nhót từ trên giường xuống sàn"
+    },
+    "44": {
+      "issue": "Lỗi chủ ngữ: 'đã cảm thấy' thiếu chủ thể trong tiếng Việt",
+      "suggestion": "rõ ràng khi nhắc đến ba chữ “chủ cũ”, cô bé đã cảm thấy áp lực vô cùng lớn."
+    },
+    "48": {
+      "issue": "Thiếu từ chỉ vị trí (lọt dấu sao **)",
+      "suggestion": "rồi đứng dậy từ trên giường"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 185,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'kinh hãi' dùng sai sắc thái khi miêu tả tư thế quái vật (gây buồn cười/nực cười).",
+      "suggestion": "trông vừa rùng rợn, vừa quái dị, lại có chút nực cười."
+    },
+    "6": {
+      "issue": "Lỗi chính tả 'làm tôi' thiếu dấu hỏi.",
+      "suggestion": "làm tôi chóng mặt..."
+    },
+    "16": {
+      "issue": "Dịch cụm '流星狗砸成终焉传道饼' thành 'bánh bị nghiền nát' chưa sát nghĩa hài hước của bản gốc (bánh pizza Kẻ Truyền Đạo).",
+      "suggestion": "cùng ba xác chết bị A Cẩu đập cho bẹp dí thành bánh pizza Kẻ Truyền Đạo ở phía không xa."
+    },
+    "18": {
+      "issue": "Đại từ 'ông' chưa chuẩn, nhân vật Duncan được xưng hô là 'anh' ở các đoạn khác.",
+      "suggestion": "Duncan chẳng hề ra tay, từ đầu đến cuối anh cũng chẳng bận tâm đến những thủ đoạn hay lời nguyền đặc biệt nào của đám Kẻ Truyền Đạo Tận Thế. Anh chỉ đơn giản là xuất hiện ở đó, rồi dường như nảy sinh chút hứng thú với bọn chúng, bèn bắt chúng đi một cách tùy tiện, tựa như nhặt vài viên đá ven đường vậy."
+    },
+    "19": {
+      "issue": "Đại từ 'ông' chưa chuẩn, cần thống nhất xưng hô là 'anh'.",
+      "suggestion": "Có lẽ anh thậm chí còn không nhận ra rằng đám giáo đồ kia cũng có \"sức chiến đấu\"."
+    },
+    "21": {
+      "issue": "Từ 'khoe khoang' không sát nghĩa với '逞能' (cố chấp tỏ ra tài giỏi/cố tỏ ra mình chịu đựng được trong ngữ cảnh này).",
+      "suggestion": "cố tỏ ra chịu đựng được"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm 'cặn bã bị ăn mòn' nghe thô và không tự nhiên trong tiếng Việt khi nói về đồ vật bị axit/ma pháp hủy hoại.",
+      "suggestion": "Khắp nơi là đồ nội thất bị đập vỡ, khắp nơi là tàn tích sau khi bị ăn mòn, thứ có giá trị hay không, tất cả đều đã bị hủy hoại sạch sẽ."
+    }
+  }
+}

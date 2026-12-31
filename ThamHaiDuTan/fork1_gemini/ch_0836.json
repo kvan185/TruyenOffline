@@ -1,0 +1,37 @@
+{
+  "id": 836,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "0": {
+      "issue": "Sai nghĩa từ '云落帷幕' (vân lạc duy m幕 -> Màn sương buông rủ/hạ xuống), dịch 'Màn Cấm Hạ Gục' là sai hoàn toàn.",
+      "suggestion": "Chương 836: Màn Sương Buông Xuống"
+    },
+    "6": {
+      "issue": "Lặp từ 'băng đóng băng'.",
+      "suggestion": "cứng đờ trên băng nguyên như bị đóng băng"
+    },
+    "11": {
+      "issue": "Dùng từ 'giá trị' chưa mượt hoặc 'đột phá tốc độ' thay vì 'đang dịch chuyển với tốc độ'.",
+      "suggestion": "di chuyển với tốc độ vượt xa trí tưởng tượng của con người"
+    },
+    "25": {
+      "issue": "Dịch nhầm tên nhân vật: 露妮 (Luni/Lony) bị dịch nhầm thành Lucrecia trong khi nhân vật này khác với 露克蕾西娅 (Lucrecia).",
+      "suggestion": "Đổi 'Lucrecia' thành 'Luni' hoặc tên tương ứng trong bản dịch."
+    },
+    "28": {
+      "issue": "Dịch nhầm tên nhân vật: 妮露 (Nilu/Nirou) ở đây là 妮露, không phải 妮娜 (Nina).",
+      "suggestion": "Đổi 'Nina' thành tên đúng của nhân vật (ví dụ: Nilu)."
+    },
+    "36": {
+      "issue": "Lọt tiếng Trung: 'bb' (bị bị - lầm bầm/càm ràm hoặc cãi lại) chưa được dịch sang tiếng Việt.",
+      "suggestion": "Dịch từ 'bb' thành 'lải nhải' hoặc 'càu nhàu'."
+    },
+    "40": {
+      "issue": "Tên nhân vật 'Lucrèce' bị dịch sai hoặc lệch so với chuẩn thông thường (thường là Lucretia hoặc Lư Khắc Lệ Tây Nhã, tuy nhiên cần kiểm tra nếu có quy ước riêng, nhưng ở đây 'Lucrèce' là tiếng Pháp khác với gốc Trung Quốc 露克蕾西娅 - Lư Khắc Lệ Tây Á).",
+      "suggestion": "Đổi 'Lucrèce' thành 'Lucretia' hoặc 'Lư Khắc Lệ Tây Á'."
+    }
+  }
+}

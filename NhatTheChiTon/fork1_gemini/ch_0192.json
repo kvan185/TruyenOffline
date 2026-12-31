@@ -1,0 +1,61 @@
+{
+  "id": 192,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "12": {
+      "issue": "Thiếu dấu câu giữa hai vế câu tiếng Việt ở đoạn suy nghĩ của nhân vật.",
+      "suggestion": "Thật ghen tị... Mạnh Kỳ nhìn mái tóc của Phù Chân Chân mà nghĩ, nhưng cũng chỉ là nghĩ thôi..."
+    },
+    "20": {
+      "issue": "Dịch sai tên riêng 'Lang嬛' thành 'Lang Hoành' (Lang Ho嬛 -> Lang Hoàn), và lỗi chính tả tiếng Việt.",
+      "suggestion": "Thập Nhị Lang Hoàn Thần Âm"
+    },
+    "26": {
+      "issue": "Dịch thô cụm từ 'đồng thuyền cộng kế' (同舟共济).",
+      "suggestion": "cùng hội cùng thuyền"
+    },
+    "28": {
+      "issue": "Lỗi đánh máy dấu phẩy và ngoặc kép thừa trong tên chiêu thức: ‘Kiếm Xuất Vô Ngã, Diễn Hóa’ và ‘Kích Thanh Hải’ (沧海 là Thương Hải).",
+      "suggestion": "‘Kiếm Xuất Vô Ngã’ diễn hóa thành một chiêu ngoại cảnh kiếm pháp: ‘Kích Thương Hải’."
+    },
+    "29": {
+      "issue": "Cụm 'tỷ mỷ/rõ ràng' bị dịch thiếu nghĩa hoặc cứng: 'được, điều này hoàn toàn hợp lý' thay cho 'luận bàn/có thể bàn tới'.",
+      "suggestion": "chứng tỏ Giang Chỉ Vi về mặt 'Kiếm Xuất Vô Ngã' lại có tinh tiến, rất đáng bàn tới."
+    },
+    "30": {
+      "issue": "Lỗi gõ phím '中悳央' và dấu nháy đơn '大还′丹'.",
+      "suggestion": "cột sáng trung tâm... Đại Hoàn Đan"
+    },
+    "34": {
+      "issue": "Lỗi gõ phím '天视′地听丸', và lỗi dịch thô 'minh diễm không thể sánh bằng'.",
+      "suggestion": "...Thiên Thị Địa Thính Hoàn... kiều diễm vô song."
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán chưa dịch '凌厉抢攻'.",
+      "suggestion": "chỉ biết sắc bén tấn công dồn dập"
+    },
+    "40": {
+      "issue": "Cụm từ 'hám đict pháp lý' (lục đắc pháp lý) và 'hữu tiến vô thối' lạm dụng từ Hán Việt khó hiểu, cấu trúc câu chưa mượt mà.",
+      "suggestion": "Nàng lĩnh ngộ “Kiếm xuất vô ngã”, khác biệt với kẻ khác, từ khởi điểm đã lĩnh hội được chút pháp lý, mỗi chiêu mỗi thức đều lấy khí thế, sắc bén, tốc độ và lực lượng làm chủ..."
+    },
+    "41": {
+      "issue": "Lỗi gõ phì/dịch sai '发祥不变规则' thành 'phát tường bất biến quy tắc'.",
+      "suggestion": "cho nên Tô Vô Danh bảo nàng phát huy quy tắc bất biến..."
+    },
+    "49": {
+      "issue": "Lỗi đánh máy dấu ngoặc kép thừa trong tên võ công.",
+      "suggestion": "còn có phần thưởng nhiệm vụ ‘Bất Tử Ấn Pháp’, cùng binh khí..."
+    },
+    "52": {
+      "issue": "Cụm từ 'khí phách chân định' nghe cứng và lậm từ Hán Việt.",
+      "suggestion": "...ngay cả Giang Chỉ Vi vốn bình tĩnh vững vàng và Nguyễn Ngọc Thư thanh lãnh tự tại..."
+    },
+    "56": {
+      "issue": "Lỗi lọt chữ tiếng Trung '中悳央光柱' chưa được dịch hoặc bị lỗi font.; 'ta phải dùng ít' ngược nghĩa với gốc '得少用' (phải dùng ít đi / phải hạn chế dùng).",
+      "suggestion": "“Cho nên, ta phải hạn chế dùng A Nan Phá Giới Đao, bắt buộc phải đổi thêm một chiêu đao pháp Ngoại Cảnh."
+    }
+  }
+}

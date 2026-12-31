@@ -1,0 +1,45 @@
+{
+  "id": 123,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 4,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Cốt cách mềm nhũn là dịch thô từ cốt cách nhuyễn hóa, trong ngữ cảnh này là xương cốt toàn thân bị chém đứt gãy hoặc mềm nhũn do kình lực",
+      "suggestion": "xương cốt toàn thân mềm nhũn"
+    },
+    "7": {
+      "issue": "Kẻ Cửu Hạo Tề Khai dùng từ Hán Việt thô, Cửu Khiếu mới đúng",
+      "suggestion": "Cao thủ Cửu Khiếu Tề Khai ấy vậy mà chết như thế ư?"
+    },
+    "9": {
+      "issue": "Cao thủ Cửu Hạo Tề Khai tương tự câu trên",
+      "suggestion": "cao thủ Cửu Khiếu Tề Khai"
+    },
+    "14": {
+      "issue": "Đầu cây lạm dụng từ Hán Việt, nên dùng ngọn cây hoặc cành cây lớn",
+      "suggestion": "thanh thản nhảy xuống ngọn cây"
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc \"几位少侠\"",
+      "suggestion": "khi thấy mấy vị thiếu hiệp"
+    },
+    "26": {
+      "issue": "Dịch '开挂的家伙' thành 'kẻ gian' là sai nghĩa hoàn toàn. '开挂' là bật hack/gian lận/hack game trong tiếng lóng hiện đại, ở đây Mạnh Kỳ tự trào vì mình có Kim Thủ Chỉ/hệ thống/buff.",
+      "suggestion": "Đối mặt với kẻ mở buff như ta, ai cũng sẽ đại ý…"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Cấu trúc 'Mặt Cố Trường Thanh lộ ra vẻ khinh miệt少许' lọt chữ Hán '少许' và cứng nhắc.",
+      "suggestion": "Cố Trường Thanh lộ vẻ hơi khinh miệt:"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán chưa dịch: '七十二匪' (thất thập nhị phỉ / 72 tên phỉ).",
+      "suggestion": "là thủ lĩnh của thất thập nhị phỉ Hắc Liên Sơn."
+    }
+  }
+}

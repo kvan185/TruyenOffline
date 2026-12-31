@@ -1,0 +1,77 @@
+{
+  "id": 259,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 11,
+  "flagged_count": 17,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung 'Fanna总觉得'",
+      "suggestion": "Fanna cảm thấy"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟'",
+      "suggestion": "xét cho cùng"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Dùng sai tên nhân vật 'Hải琳娜' thay vì 'Helena' đã được khóa",
+      "suggestion": "Helena"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Dùng sai tên nhân vật 'Hải琳娜' thay vì 'Helena' đã được khóa",
+      "suggestion": "Helena"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Dùng sai tên nhân vật 'Hải琳娜' thay vì 'Helena' đã được khóa",
+      "suggestion": "Helena"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lỗi dùng từ: 'đã ô nhiễm toàn bộ thành bang' sai cấu trúc ngữ pháp tiếng Việt (động từ ô nhiễm dùng làm ngoại động từ trực tiếp tác động lên thành bang nghe gượng).",
+      "suggestion": "… Cũng có thể nói rằng ngọn lửa ấy đã khiến toàn bộ thành bang bị ô nhiễm, và biến thành bang thành một trạng thái không còn bị ô nhiễm,"
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Nhảy tên nhân vật: Bản gốc là '海琳娜' (Hải琳娜), bản dịch đổi thành 'Helena'.",
+      "suggestion": "“Một sự thật gây sốc sinh ra từ biến động dữ dội, hoặc là không bao giờ công bố, hoặc là phải công bố ngay khi dư chấn của biến động chưa tan, khi khả năng tiếp nhận của con người đang ở đỉnh điểm,” Hải琳娜 trầm giọng nói,"
+    },
+    "32": {
+      "issue": "Nhảy tên nhân vật: Bản gốc là '海琳娜' (Hải琳娜), bản dịch đổi thành 'Helena'.",
+      "suggestion": "“Tuy nhiên, cần chú trọng đến việc định hướng dư luận, khiến mọi người nhận thức được tính đặc biệt cực lớn của ‘dị tượng’ này — không phải mọi dị tượng đều nguy hiểm. Hãy luôn ghi nhớ rằng thế giới của chúng ta vẫn duy trì đến ngày hôm nay là nhờ ánh sáng soi chiếu của Dị Tượng 001.”"
+    },
+    "34": {
+      "issue": "Nhảy tên nhân vật: Bản gốc là '海琳娜' (Hải琳娜), bản dịch đổi thành 'Helena'.",
+      "suggestion": "Hải琳娜 gật đầu, ánh mắt của bà vô tình lướt qua Fanna, rồi nói thêm: “Ngoài ra, còn một vài chuyện khác.”"
+    },
+    "36": {
+      "issue": "Nhảy tên nhân vật: Bản gốc là '海琳娜' (Hải琳娜), bản dịch đổi thành 'Helena'.",
+      "suggestion": "Hải琳娜 hơi trầm ngâm: “…Chuyện không quá khẩn cấp, đợi khi gặp mặt rồi hãy bàn chi tiết.”"
+    },
+    "38": {
+      "issue": "Nhảy tên nhân vật: Bản gốc là '海琳娜' (Hải琳娜), bản dịch đổi thành 'Helena'.",
+      "suggestion": "“Nhà thờ Bão Tố đã lênh đênh nhiều năm, cũng đến lúc cần cập bến một lần,” Hải琳娜 mỉm cười nhìn Fanna, “Hãy chuẩn bị đi, Nhà thờ Bão Tố sẽ đến Pland trong vòng một tuần — lúc đó tôi cũng tiện thể dùng chính đôi mắt của mình để xác nhận, xem đồng xu sau khi lăn này rốt cuộc đang ở tư thế nào.”"
+    },
+    "40": {
+      "issue": "Cụm từ 'quảng trường tập hội' mang âm hưởng Hán Việt cứng nhắc, '集会场' là nơi hội họp/tập trung.",
+      "suggestion": "Trên bãi đất hội họp rộng lớn, chỉ còn lại bóng dáng của Helena."
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán; Nhân vật Hải琳娜 ở các câu trước dịch là Helena, ở câu này bị lẫn tên Hán Việt 'Hải琳娜'.",
+      "suggestion": "“……Không ai có thể đoán được ý đồ của cơn bão,” Helena khẽ lắc đầu, rồi nhanh chóng chuyển chủ đề..."
+    }
+  }
+}

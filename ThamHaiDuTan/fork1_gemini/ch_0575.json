@@ -1,0 +1,17 @@
+{
+  "id": 575,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt tên riêng chưa dịch: Talan艾尔",
+      "suggestion": "Talan-El hoặc Talan El"
+    },
+    "30": {
+      "issue": "Lỗi lặp từ và diễn đạt cứng nhắc: 'giáo đồ tà giáo, một tín đồ của Tàn Diệt'",
+      "suggestion": "Đổi thành 'tên tín đồ tà giáo, một kẻ thuộc giáo派 Tàn Diệt' hoặc 'một tín đồ tà giáo, người của giáo phái Tàn Diệt'"
+    }
+  }
+}

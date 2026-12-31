@@ -1,0 +1,61 @@
+{
+  "id": 80,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 5,
+  "flagged_count": 13,
+  "flagged": {
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Dịch '咳咳' thành 'Hừm' chưa đúng ngữ cảnh thanh hắng giọng khi ngượng ngùng.",
+      "suggestion": "Khụ khụ"
+    },
+    "30": {
+      "issue": "Dịch '土昆仑' (Thổ Côn Lôn) thành 'Thổ Cốc Luân' là sai phiên âm địa danh.",
+      "suggestion": "Thổ Côn Lôn"
+    },
+    "33": {
+      "issue": "Dính từ convert: 'da đầu tê dại'",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '干脆' trong câu dịch.",
+      "suggestion": "hoặc dứt khoát giấu đi"
+    },
+    "54": {
+      "issue": "Dùng từ 'tham vọng' không phù hợp với ngữ cảnh 'tràn đầy khí phách/hăm hở' (踌躇满志).",
+      "suggestion": "hí hửng đầy hứa hẹn / vô cùng đắc ý"
+    },
+    "61": {
+      "issue": "Dịch '大好事' thành 'đại phúc' mang sắc thái phong kiến/tôn giáo hơi quá, chưa sát nghĩa thông tục 'việc tốt lớn'.",
+      "suggestion": "Dược Vương Thần Biên. Mạnh Kỳ không giấu giếm, sau này trong đội có thêm một người giỏi chữa thương quả là chuyện rất tốt."
+    },
+    "63": {
+      "issue": "Dịch nhầm '真真' (Chân Chân - tên Phù Chân Chân) thành 'Chân Chân, cô thấy thế nào?' nhưng trước đó gọi Trương Viễn Sơn gọi cô ấy là Phù Chân Chân hoặc Chân Chân tùy ngữ cảnh, tuy nhiên '真真' ở đây lặp lại tên gọi thân mật, dịch 'Chân Chân' nghe hơi lơi lả so với quan hệ đạo hữu.",
+      "suggestion": "Trương Viễn Sơn vội vàng tìm trên ngọc sách, rồi hai mắt sáng lên, vỗ tay cười: “Chân Chân, muội thấy thế nào?”"
+    },
+    "68": {
+      "issue": "Cấu trúc '江芷微自家要求简单' bị dịch lủng củng 'Giang Chỉ Vi yêu cầu của bản thân đơn giản'.",
+      "suggestion": "“Tiểu hòa thượng, còn ngươi?” Giang Chỉ Vi vốn yêu cầu đơn giản, cũng không vội, bèn quay sang hỏi Mạnh Kỳ."
+    },
+    "69": {
+      "issue": "Lậm cấu trúc Trung văn ở cụm 'một phụ trợ công pháp có thể cải thiện tư chất bản thân tốt hơn'.",
+      "suggestion": "Mạnh Kỳ trầm ngâm một lúc rồi nói: “Đối với ta hiện tại, nên đổi một môn pháp môn bảo mệnh tương tự Thiên Ma Giải Thể Đại Pháp, hay là công pháp hỗ trợ có thể cải thiện tư chất bản thân đây?”"
+    },
+    "70": {
+      "issue": "Dịch thô '三江票' thành 'ba sông phiếu'. Tam Giang phiếu là thuật ngữ xếp hạng bên điểm xuất phát (Qidian).",
+      "suggestion": "—— Cầu phiếu Tam Giang~"
+    }
+  }
+}

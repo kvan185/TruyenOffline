@@ -1,0 +1,21 @@
+{
+  "id": 812,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "5": {
+      "issue": "Câu 'trong lòng sâu thẳm của lịch sử' đọc hơi gượng gạo.",
+      "suggestion": "trong sâu thẳm lịch sử"
+    },
+    "21": {
+      "issue": "Nói đến đây, Fanna không kìm được mà thở phào nhẹ nhõm. 'Thở phào nhẹ nhõm' (thả lỏng, trút bỏ gánh nặng) chưa sát nghĩa 'hơi thở ra nhẹ' mang tính giải tỏa căng thẳng sau khi sợ hãi trong ngữ cảnh nhớ lại chuyện cũ (hơi thở nhẹ, thở ra một hơi).",
+      "suggestion": "Nói đến đây, Fanna không kìm được mà khẽ thở ra một hơi, khi hồi tưởng lại những khoảnh khắc chìm đắm và lạc lối trước đó, cô vẫn không khỏi rùng mình sợ hãi — và ngay sau đó, cô lại nhớ ra một chuyện khác."
+    },
+    "55": {
+      "issue": "Cụm 'ở ngay trước mũi' là lối dịch quá sát nghĩa đen từ '近在咫尺', trong văn cảnh tiếng Việt mang sắc thái kỳ cục, nên dùng 'ngay trong tầm với' hoặc 'ngay gần bên'.",
+      "suggestion": "Và âm thanh ấy giờ đã ở ngay gần bên—"
+    }
+  }
+}

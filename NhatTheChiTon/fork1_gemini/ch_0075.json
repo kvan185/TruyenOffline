@@ -1,0 +1,109 @@
+{
+  "id": 75,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 12,
+  "flagged_count": 25,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Giữ nguyên từ Hán Việt 'danh宿' chưa dịch.",
+      "suggestion": "không ít bậc danh gia vọng tộc, cao nhân tiền bối đã an tọa"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Giữ nguyên từ Hán Việt 'danh宿' chưa dịch.",
+      "suggestion": "không ít bậc danh gia võ lâm đều kinh ngạc thì thầm với nhau"
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'ngày mai' (明日) thay cho 'ngày thường' (平日).",
+      "suggestion": "ngày thường vốn chẳng thể gặp được"
+    },
+    "17": {
+      "issue": "Dịch sai giới tính nhân vật '总瓢把子' (tổng phiêu bả tử - đại ca/thủ lĩnh thủy lộ). Tổng tiêu bà tử là cách gọi lầm.",
+      "suggestion": "Đó là đại đương gia mười tám thủy lộ phương Nam..."
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Dịch sai tên nhân vật 崔锦绣 (Thôi Cẩm Tú) thành Thôi Thâm Mưu.",
+      "suggestion": "chỉ dựa vào Thôi Cẩm Tú và Phí Chính Thanh thì căn bản không thể trấn áp nổi thế cục."
+    },
+    "19": {
+      "issue": "Dùng từ 'tiện nghi' không phù hợp với ngữ cảnh đi vệ sinh.",
+      "suggestion": "Bần tăng muốn đi giải quyết chút nỗi buồn, không biết nên đi hướng nào?"
+    },
+    "24": {
+      "issue": "Tên riêng bị dịch sai so với từ điển khóa (尤同光)",
+      "suggestion": "Đổi Do Đồng Quang thành Vưu Đồng Quang"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán vào trong câu dịch",
+      "suggestion": "Đổi 'gõ笃笃笃' thành 'gõ ba tiếng cộc cộc cộc' hoặc 'gõ dồn dập'"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '几分' vào câu dịch",
+      "suggestion": "Đổi 'mang几分 phong thái' thành 'mang vài phần phong thái'"
+    },
+    "43": {
+      "issue": "Cụm 'do phát huy toàn lực' Hán Việt và hơi cứng.",
+      "suggestion": "do dốc toàn lực"
+    },
+    "45": {
+      "issue": "Cụm 'có hại hình tượng' thuần vị trí cấu trúc Hán.",
+      "suggestion": "thật tổn hại hình tượng"
+    },
+    "46": {
+      "issue": "Cụm 'mục tiêu rõ ràng, đó là...' hơi lủng củng.",
+      "suggestion": "với mục tiêu rõ ràng là tầng sâu nhất"
+    },
+    "47": {
+      "issue": "Từ 'nha tể' dịch không chuẩn nghĩa獄卒 (ngục tốt/ngục tử).",
+      "suggestion": "ngục tốt"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Sót tên riêng Hán tự '尤同光' chưa dịch thành Uy Tông Quang.",
+      "suggestion": "Uy Tông Quang"
+    },
+    "51": {
+      "issue": "Dùng từ 'con hẻm' không phù hợp cho 甬道 (đường hầm/lối đi nhỏ trong kiến trúc).",
+      "suggestion": "đường hầm"
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Sót tên riêng Hán tự '尤同光' chưa dịch.",
+      "suggestion": "Uy Tông Quang"
+    },
+    "56": {
+      "issue": "Thiếu chủ ngữ 'có' trong câu.",
+      "suggestion": "nằm dưới đất một thanh niên / có một thanh niên đang nằm"
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Sót tên riêng Hán tự '尤同光' chưa dịch.",
+      "suggestion": "Uy Tông Quang"
+    },
+    "59": {
+      "issue": "Cụm 'không kinh không nộ' giữ nguyên văn Hán cấu trúc văn phong chưa thoát ý.",
+      "suggestion": "không kinh ngạc cũng chẳng phẫn nộ"
+    },
+    "71": {
+      "issue": "Cụm từ 'Tể chủ Thôi' sai trật tự và danh xưng, '城主' là Thành chủ.",
+      "suggestion": "Thành chủ Thôi"
+    },
+    "72": {
+      "issue": "Dính từ convert: 'mười phần'",
+      "suggestion": ""
+    },
+    "74": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '远遁' chưa được dịch.",
+      "suggestion": "độn thổ trốn đi / chạy trốn từ xa"
+    },
+    "75": {
+      "issue": "Cụm từ 'Tể chủ Thôi' nhầm lẫn chức vụ thành chủ.",
+      "suggestion": "Thành chủ Thôi"
+    },
+    "82": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '几分' trong câu dịch.",
+      "suggestion": "Nụ cười trên mặt Mạnh Kỳ chân thành hơn mấy phần: “Các vị bày ra cái bẫy lớn như vậy, hẳn không phải để đối phó với tiểu tăng như ta chứ?”"
+    },
+    "83": {
+      "issue": "Dịch sai tên nhân vật '闲隐' (Nhàn Ẩn) thành 'Tàn Ẩn'.",
+      "suggestion": "Do Đồng Quang gật đầu, nhìn ra sau lưng Mạnh Kỳ: “Tiên sinh Nhàn Ẩn, ra đây đi.”"
+    }
+  }
+}

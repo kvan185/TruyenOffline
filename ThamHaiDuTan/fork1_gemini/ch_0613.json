@@ -1,0 +1,25 @@
+{
+  "id": 613,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ 'bàn điều khiển' không phù hợp với bối cảnh tàu buồm cổ điển, trong khi bản gốc là '航海桌' (bàn hải đồ/bàn định vị) đã được dịch đúng ở câu [1].",
+      "suggestion": "Ngồi sau bàn hải đồ, vẻ mặt anh đã trở nên nặng nề."
+    },
+    "40": {
+      "issue": "Câu 'trong cỗ xác mạnh mẽ này, giờ đây là linh hồn...' nghe Hán Việt và hơi cứng.",
+      "suggestion": "Duncan Abnormal không còn sống đến ngày nay. Anh đã biến mất, và bên trong lớp vỏ bọc mạnh mẽ ấy giờ đây là linh hồn của một người tên 'Chu Minh'."
+    },
+    "53": {
+      "issue": "Từ '游**着' trong bản gốc bị lỗi font (游荡着), bản dịch 'lang thang vô định' ổn nhưng có thể mượt hơn.",
+      "suggestion": "Vô số cành nhánh, rễ cây cùng ánh sáng ảo mờ lan tỏa trong sương mù tràn ngập tầm nhìn của Duncan, bao vây hướng tiến của Tàu Mất Tích. Những dòng ánh sáng ấm áp ấy một lần nữa leo lên boong tàu, lượn lờ vô định quanh bệ lái."
+    },
+    "57": {
+      "issue": "Từ '游**的幻光' tương tự lỗi font gốc (游荡的), bản dịch 'lượn lờ' dùng ở câu 57 là tốt.",
+      "suggestion": "Dù biết rằng Xilantis lúc này không thể nghe thấy giọng mình, Duncan vẫn nghiêm túc đáp lời, sau đó anh phớt lờ những luồng sáng ảo đang lượn lờ quanh mình, tập trung toàn bộ sự chú ý vào con tàu dưới chân."
+    }
+  }
+}

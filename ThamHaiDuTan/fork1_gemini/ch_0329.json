@@ -1,0 +1,45 @@
+{
+  "id": 329,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '毕竟' trong bản dịch",
+      "suggestion": "Bởi vì mặt trời chưa mọc"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '显得格外' và dùng từ 'chuông điện thoại' (ở đây là chuông cửa)",
+      "suggestion": "...tiếng chuông trong tòa nhà reo lên, sắc nhọn và gấp gáp — trong đêm tĩnh mịch, tiếng chuông trở nên vô cùng đột ngột."
+    },
+    "14": {
+      "issue": "Dịch nhầm '老师的朋友' (bạn của thầy) thành 'thầy cô'",
+      "suggestion": "Tôi là bạn của thầy."
+    },
+    "17": {
+      "issue": "Dịch nhầm '对方的学生' (học sinh của người đó/Brown Scott) thành 'học trò của ông' nhưng đoạn trước lại dùng từ 'cô'",
+      "suggestion": "...học trò của ông ấy vẫn còn sống trong ngôi nhà này..."
+    },
+    "18": {
+      "issue": "Dịch nhầm '你的老师' (thầy của cô) thành 'thầy cô'",
+      "suggestion": "Thầy của cô hẳn đã từng nhắc đến tôi."
+    },
+    "30": {
+      "issue": "Tên riêng Galonie không đồng nhất với các câu trước (伽罗妮 = Garoni)",
+      "suggestion": "Đổi Galonie thành Garoni cho khớp với câu 27"
+    },
+    "46": {
+      "issue": "Lỗi chính tả tên riêng 'Galroni'",
+      "suggestion": "Galonie"
+    },
+    "50": {
+      "issue": "Lỗi chính tả tên riêng 'Galroni'",
+      "suggestion": "Galonie"
+    },
+    "51": {
+      "issue": "Lỗi chính tả tên riêng 'Galroni'",
+      "suggestion": "Galonie"
+    }
+  }
+}

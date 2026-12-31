@@ -1,0 +1,61 @@
+{
+  "id": 28,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'tôn' cho vật vô tri (Tiểu Ngọc Phật) nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "Đổi 'tôn Tiểu Ngọc Phật' thành 'miếng Tiểu Ngọc Phật' hoặc 'vật phẩm Tiểu Ngọc Phật'."
+    },
+    "12": {
+      "issue": "Dùng từ 'kiêu sa' để dịch '俏生生地' trong ngữ cảnh này chưa chuẩn, '俏生生' ở đây ý chỉ dáng vẻ xinh xắn, tươi tắn, thanh tú.",
+      "suggestion": "Đổi 'đứng kiêu sa' thành 'đứng xinh xắn' hoặc 'đứng tươi tắn'."
+    },
+    "19": {
+      "issue": "Dùng từ 'tôn' cho tiểu ngọc Phật là sai loại từ.",
+      "suggestion": "Đổi 'tôn Tiểu Ngọc Phật' thành 'cục Tiểu Ngọc Phật' hoặc 'mặt dây chuyền Tiểu Ngọc Phật'."
+    },
+    "26": {
+      "issue": "Dịch nhầm '陆地神仙' (lục địa thần tiên) thành 'La Hán Thần tiên'",
+      "suggestion": "Ngay cả bây giờ, những vị thần tiên cấp Pháp Thân ở trần thế"
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '黄土' cuối câu",
+      "suggestion": "nhưng rốt cuộc cũng khó thoát khỏi số phận một nắm đất vàng."
+    },
+    "38": {
+      "issue": "Dịch nhầm '陆地神仙' (lục địa thần tiên) thành 'La Hán Thần tiên'",
+      "suggestion": "Ừm, hiện tại những vị thần tiên cấp Pháp Thân ở trần thế"
+    },
+    "40": {
+      "issue": "Từ 'tân nhân nhập môn' mang màu sắc tông phái, chưa sát nghĩa với bối cảnh không gian Luân Hồi.",
+      "suggestion": "Lần này sẽ có người mới gia nhập."
+    },
+    "46": {
+      "issue": "Cụm 'trường bào màu sen' không khớp với '藕色长裙' (chân váy dài màu ngó sen/hồng nhạt).",
+      "suggestion": "thiếu nữ mặc váy dài màu ngó sen"
+    },
+    "50": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('ta' thay vì 'mình/ta' hoặc dịch từ góc nhìn ngôi thứ ba hạn tri). Bản gốc văn phong thuần túy kể chuyện ngôi thứ ba.",
+      "suggestion": "...nếu là một tháng trước, gặp phải hắn, chắc chắn sẽ luống cuống, nhưng giờ đây..."
+    },
+    "54": {
+      "issue": "Lỗi trật tự từ 'lặp lại nhỏ giọng'.",
+      "suggestion": "nhỏ giọng lặp lại"
+    },
+    "57": {
+      "issue": "Từ '性质缺缺' dịch là 'thản nhiên' chưa chuyển tải hết sắc thái chán nản, cụt hứng.",
+      "suggestion": "Mạnh Kỳ cụt hứng chỉ vào cột sáng:"
+    },
+    "59": {
+      "issue": "Lỗi dịch thô 'tay không buộc được sức gà' từ thành ngữ '手无缚鸡之力'.",
+      "suggestion": "tiểu nữ trói gà không chặt"
+    },
+    "69": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

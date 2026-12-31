@@ -1,0 +1,37 @@
+{
+  "id": 649,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi dịch vị trí từ trong câu '这位曾经的“造物主”抬起头来'",
+      "suggestion": "vị 'Thượng Đế' từng một thời ấy ngẩng đầu lên"
+    },
+    "5": {
+      "issue": "Dịch nhầm tên riêng Luc蕾西娅 thành Lucilla",
+      "suggestion": "Lucretia"
+    },
+    "11": {
+      "issue": "Dịch từ '亵渎原型' thành 'nguyên mẫu khiếm nhã' là sai nghĩa và không chuẩn văn phong dịch giả gốc",
+      "suggestion": "nguyên mẫu亵渎"
+    },
+    "15": {
+      "issue": "Dịch lỏng lẻo và tự ý đổi '高瘦黑衣人' thành 'bộ đồ đen cao gầy được gọi là “Xác Bụi Mặt Trời”'",
+      "suggestion": "những kẻ mặc áo đen cao gầy được gọi là “tàn dư mặt trời”"
+    },
+    "16": {
+      "issue": "Dịch '亵渎原型' và '技术造物' thô và lủng củng",
+      "suggestion": "nguyên mẫu亵渎... vật phẩm kỹ thuật"
+    },
+    "17": {
+      "issue": "Dịch lặp lại lỗi 'Nguyên Mẫu Khi Nhục'",
+      "suggestion": "nguyên mẫu亵渎"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (khiêu渎) trong bản dịch tiếng Việt",
+      "suggestion": "nguyên mẫu báng bổ"
+    }
+  }
+}

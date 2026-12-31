@@ -1,0 +1,368 @@
+{
+  "id": 158,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 1,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 3,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 13,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 27,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 28,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第九章 压制",
+      "vi": "Chương 9: Áp Chế"
+    },
+    {
+      "id": 1,
+      "cn": "孟奇手按长剑，脚步一跨，便如随风柳絮，平淡自然地离开小船，“走”上码头。",
+      "vi": "Mạnh Kỳ tay đặt lên trường kiếm, bước chân một sải, tựa như liễu絮 theo gió, bình đạm tự nhiên rời khỏi thuyền nhỏ, “đi” lên bến."
+    },
+    {
+      "id": 2,
+      "cn": "他步伐不快，缓缓走向身着黑衣却并未蒙面的罗教之人，仿佛一切尽在掌握。",
+      "vi": "Hắn bước chân không nhanh, thong thả tiến về phía kẻ mặc hắc y nhưng không bịt mặt của La Giáo, tựa như vạn sự đều trong lòng bàn tay."
+    },
+    {
+      "id": 3,
+      "cn": "这名罗教之人乃中年男子，五官普通，唯一让人印象深刻的是他嘴唇很薄，而越是靠近他，越能感觉到淡淡的神灵威压，显然天外奇石正在他怀里。",
+      "vi": "Kẻ La Giáo này là nam nhân trung niên, ngũ quan bình thường, duy nhất khiến người ta ấn tượng là đôi môi rất mỏng, mà càng đến gần hắn, càng cảm nhận được thần linh uy áp nhạt nhòa, hiển nhiên天外奇石 đang nằm trong lòng hắn."
+    },
+    {
+      "id": 4,
+      "cn": "“自与小桑姑娘魔坟一别，某甚是想念，音容笑貌，宛如眼前，不知她可曾修炼好魔主绝学？未曾得到此传承，某非常遗憾。”孟奇悠闲而行，语速不急不缓地说道。",
+      "vi": "“Từ khi biệt ly cô nương Tiểu Tang tại Ma Phần, ta rất nhớ nhung, âm dung tiếu mạo, tựa như trước mắt, không biết nàng ấy đã tu luyện tốt tuyệt học của Ma Chủ chưa? Chưa được thừa kế di truyền này, ta vô cùng di hận.” Mạnh Kỳ nhàn nhã mà đi, giọng nói không vội không chậm."
+    },
+    {
+      "id": 5,
+      "cn": "顾小桑善于挑拨离间，自己也会！",
+      "vi": "Cố Tiểu Tang giỏi kích động ly gián, bản thân ta cũng vậy!"
+    },
+    {
+      "id": 6,
+      "cn": "魔坟之事，她多半不会告知他人，自己则已经禀告了师父，身上也没有任何魔主气息，且名声不显，孤剑天涯，不怕泄露，因此即使眼前罗教之人死于自己之手，也有华纶将此事传开，在罗教圣女与法王、神使之间埋下猜忌的种子，哪怕效果一时不显，亦算是自己对顾小桑的第一步反击。",
+      "vi": "Chuyện Ma Phần, nàng ta phần lớn sẽ không nói với người khác, bản thân ta đã tâu báo sư phụ, trên người cũng không có bất kỳ khí tức Ma Chủ nào, hơn nữa danh tiếng không nổi, cô kiếm thiên hạ, không sợ lộ ra, cho nên ngay cả khi kẻ La Giáo trước mắt chết dưới tay ta, cũng có Hoa Luân sẽ truyền tin này ra, gieo hạt giống nghi kỵ giữa La Giáo Thánh Nữ với Pháp Vương, Thần Sứ, dù hiệu quả nhất thời không hiển hiện, cũng coi như bước phản kích đầu tiên của ta đối với Cố Tiểu Tang."
+    },
+    {
+      "id": 7,
+      "cn": "而且，说得如此详细，暴露如此大秘，会让事情显得真实，使眼前罗教之人下意识相信自己确实与顾小桑去过魔坟，争夺过魔主传承，虽然失败，但能从人榜第四的“大罗妖女”手下逃脱，境界实力显然相差仿佛！",
+      "vi": "Hơn nữa, nói chi tiết như vậy, lộ ra bí mật lớn như vậy, sẽ khiến sự việc trở nên chân thực, khiến kẻ La Giáo trước mắt tự động tin rằng mình quả thực đã cùng Cố Tiểu Tang đến Ma Phần, tranh đoạt di truyền Ma Chủ, tuy thất bại, nhưng có thể thoát khỏi tay “Đại La Yêu Nữ” đứng thứ tư Nhân Bảng, cảnh giới thực lực hiển nhiên tương đương!"
+    },
+    {
+      "id": 8,
+      "cn": "罗教之人紧握双拳，看着对面翩翩青衫公子慢慢行来，声音平缓，娓娓问好，加上江风明月，幽静水波，顿时产生了一种对方信心强大，所有事情尽在掌握，所以不急于动手的感觉。",
+      "vi": "Kẻ La Giáo nắm chặt hai nắm đấm, nhìn thiếu niên thanh sam đối diện từ từ đi tới, giọng nói bình ổn, từ tốn hỏi thăm, cộng thêm gió sông trăng sáng, thủy ba u tĩnh, lập tức sinh ra cảm giác đối phương tự tin mạnh mẽ, vạn sự đều trong lòng bàn tay, nên không vội ra tay."
+    },
+    {
+      "id": 9,
+      "cn": "他与圣女是旧识，一个层次的高手，这样的做派实属正常！",
+      "vi": "Hắn với Thánh Nữ là cố tri, cao thủ cùng một tầng bậc, phong thái như vậy thực thuộc bình thường!"
+    },
+    {
+      "id": 10,
+      "cn": "而与圣女差距极大的自己，拿什么对抗这个境界的剑客？",
+      "vi": "Còn bản thân ta, chênh lệch với Thánh Nữ rất lớn, lấy gì đối kháng kiếm khách cảnh giới này?"
+    },
+    {
+      "id": 11,
+      "cn": "孟奇按剑缓行，一步一步迈出，胜似闲庭信步，可在罗教之人眼中，却仿佛他每一步都踩在自己心上，与心跳节奏合拍，咚咚咚咚，压力越来越大，额头泌出了一层冷汗。",
+      "vi": "Mạnh Kỳ an kiếm thong thả mà đi, từng bước một, thắng như nhàn đình tín bộ, nhưng trong mắt kẻ La Giáo, tựa như mỗi bước hắn đều giẫm lên tim mình, hợp nhịp với nhịp tim, đùng đùng đùng đùng, áp lực ngày càng lớn, trán tiết ra một lớp hàn hãn."
+    },
+    {
+      "id": 12,
+      "cn": "忽然，他听到了轻微的呼吸之声，发觉楼船之上还藏着别的敌人，顿时惶然，原来自己已经落入了陷阱，之所以别人不围攻，是因为眼前公子有足够的信心足够的实力轻松拿下自己！",
+      "vi": "Đột nhiên, hắn nghe thấy tiếng hô hấp nhẹ nhàng, phát giác trên lâu thuyền còn ẩn nấp kẻ địch khác, lập tức hoảng hốt, hóa ra mình đã rơi vào bẫy, lý do người khác không vây công, là vì thiếu niên trước mắt có đủ tự tin, đủ thực lực dễ dàng hạ mình!"
+    },
+    {
+      "id": 13,
+      "cn": "楼船上的华纶按照孟奇吩咐，故意没用敛息秘法，暴露出了位置，给罗教之人添加压力，此时，他看着孟奇不疾不徐地走向敌人，衣衫飘舞，脸庞如玉，气质出众，而对方如临大敌，既畏惧抢攻，也不敢转身逃跑，竟有战战兢兢之感，当即有一种孟公子气势如同实质，真切压住了对方的感觉。",
+      "vi": "Hoa Luân trên lâu thuyền theo lệnh Mạnh Kỳ, cố ý không dùng敛息 bí pháp, lộ ra vị trí, thêm áp lực cho kẻ La Giáo, lúc này, hắn nhìn Mạnh Kỳ không nhanh không chậm tiến về phía kẻ địch, y phục bay lượn, dung nhan như ngọc, khí chất xuất chúng, mà đối phương như lâm đại địch, vừa sợ hãi cướp công, cũng không dám quay đầu bỏ chạy, quả thực có cảm giác chiến chiến kinh kinh, lập tức có cảm giác khí thế của Mạnh công tử tựa như thực chất, chân thực áp chế đối phương."
+    },
+    {
+      "id": 14,
+      "cn": "“真是高手风范啊。”华纶发自内心地赞叹了一句，“难怪能从大罗妖女手下逃生，孟公子将来必将登临人榜……”",
+      "vi": "“Thật là phong thái cao thủ.” Hoa Luân từ đáy lòng tán thán một câu, “Không lạ gì có thể thoát khỏi tay Đại La Yêu Nữ, Mạnh công tử tương lai tất sẽ đăng lâm Nhân Bảng…”"
+    },
+    {
+      "id": 15,
+      "cn": "顾小桑名声在外，战绩彪悍，又有法身级真意传承，华纶并不相信仅是四窍到六窍境界的孟奇会是她的对手，但能从她手下活着离开，孟奇的实力非同小可，说不得已经接近人榜末尾的水准。",
+      "vi": "Cố Tiểu Tang danh tiếng lừng lẫy, chiến tích hung hãn, lại có Pháp Thân cấp chân ý di truyền, Hoa Luân không tin rằng Mạnh Kỳ chỉ ở cảnh giới tứ khiếu đến lục khiếu lại là đối thủ của nàng, nhưng có thể sống sót rời khỏi tay nàng, thực lực của Mạnh Kỳ phi đồng tiểu khả, nói không chừng đã tiếp cận mức độ cuối Nhân Bảng."
+    },
+    {
+      "id": 16,
+      "cn": "不过也正因为顾小桑实力强横，华纶才一点也没怀疑孟奇从魔坟得到了好处，他能活下来便是最大的好处了！",
+      "vi": "Nhưng cũng chính vì thực lực Cố Tiểu Tang cường hoành, Hoa Luân mới không hề nghi ngờ Mạnh Kỳ có được lợi ích từ Ma Phần, hắn có thể sống sót chính là lợi ích lớn nhất!"
+    },
+    {
+      "id": 17,
+      "cn": "而且，若是他真的在魔坟有奇遇，会将此事公布于众？谁不遮掩的死死的，不让任何人知道？",
+      "vi": "Hơn nữa, nếu hắn thật sự có kỳ ngộ tại Ma Phần, sẽ công bố sự việc này cho thiên hạ? Ai không che đậy kín mít, không để bất kỳ ai biết?"
+    },
+    {
+      "id": 18,
+      "cn": "孟奇拔出长剑，轻轻一弹，声如龙鸣，温和笑道：“小桑姑娘的无生指和千丝万罗让某印象深刻，不知尊驾可会，某想再次一试。”",
+      "vi": "Mạnh Kỳ rút trường kiếm, nhẹ nhàng một đanh, thanh âm như long minh, ôn hòa cười nói: “Vô Sinh Chỉ và Thiên Tư Vạn La của cô nương Tiểu Tang khiến ta ấn tượng sâu sắc, không biết tôn giá có biết không, ta muốn thử lại một lần.”"
+    },
+    {
+      "id": 19,
+      "cn": "罗教之人瞳孔微微收缩，不自觉摆出防御的姿态，他确实与圣女交过手！",
+      "vi": "Đồng tử kẻ La Giáo hơi co lại, bất giác bày ra tư thế phòng ngự, hắn quả thực đã giao thủ với Thánh Nữ!"
+    },
+    {
+      "id": 20,
+      "cn": "圣女会“无生指”之事，由于六扇门人榜的传扬，江湖之人人尽皆知，可“千丝万罗”，只有派内置空使之上的人才知道！",
+      "vi": "Chuyện Thánh Nữ sử dụng \"Vô Sinh Chỉ\", nhờ Lục Phiến Môn và Nhân Bảng truyền bá, giang hồ ai nấy đều biết. Nhưng \"Thiên Tư Vạn La\" thì chỉ những người ở vị trí cao hơn Không Sử trong phái mới được biết!"
+    },
+    {
+      "id": 21,
+      "cn": "而他与圣女交过手后，居然还活着！",
+      "vi": "Mà hắn đã giao thủ với Thánh Nữ, vậy mà vẫn còn sống!"
+    },
+    {
+      "id": 22,
+      "cn": "咚咚咚，看着孟奇春日游堤般一步一步行来，罗教之人再次有他每一步都让自己心脏被握紧的感觉。",
+      "vi": "Thình thịch, thình thịch, nhìn Mạnh Kỳ từng bước đi tới như du xuân bên bờ đê, người của La Giáo lại một lần nữa cảm thấy mỗi bước chân của hắn đều khiến trái tim mình bị bóp chặt."
+    },
+    {
+      "id": 23,
+      "cn": "咚咚咚，对面公子青衫单薄，却风姿出众，宛如嫡仙，他深吸口气，压下内心畏惧，决定全力而为，抢先出手，搏得一线生机！",
+      "vi": "Thình thịch, thình thịch, đối phương là một công tử áo xanh mỏng manh, nhưng phong tư xuất chúng, tựa như đích tiên. Hắn hít sâu một hơi, đè nén nỗi sợ hãi trong lòng, quyết tâm dốc hết sức, ra tay trước để tranh thủ một tia sinh cơ!"
+    },
+    {
+      "id": 24,
+      "cn": "他大喝一声，身形前扑，脚步诡异交错，右拳毫无力气般打出。",
+      "vi": "Hắn quát lớn một tiếng, thân hình lao tới, bước chân quỷ dị xen kẽ, quyền phải đánh ra như không có chút sức lực nào."
+    },
+    {
+      "id": 25,
+      "cn": "这一拳看似无力，却给了孟奇小流涓涓，柔水无形之感！",
+      "vi": "Quyền này thoạt nhìn vô lực, nhưng lại mang đến cho Mạnh Kỳ cảm giác như dòng suối nhỏ róc rách, nước mềm vô hình!"
+    },
+    {
+      "id": 26,
+      "cn": "“小流归河”，“百川入海”，拳到中途，已是发生了两次变化，到了最后，更是滔滔江水，连绵不绝，如水之不争而善胜，势不可挡！",
+      "vi": "\"Tiểu Lưu Quy Hà\", \"Bách Xuyên Nhập Hải\", quyền vừa đi đến giữa chừng đã hai lần biến hóa, đến cuối cùng lại cuồn cuộn như nước sông, liên miên bất tuyệt, như nước không tranh mà hay thắng, thế không thể cản!"
+    },
+    {
+      "id": 27,
+      "cn": "远远看着这一拳，华纶眉头一下皱起，目光凝固，又惊又愕，连交手范围之外的自己都能感觉到小溪汇成长河，百川争先入海的韵味，说明对方这门诡秘拳法属于外景，且已练至小成，只差一步，便能催发出拳意！",
+      "vi": "Từ xa nhìn quyền này, Hoa Luân nhíu mày, ánh mắt凝 lại, vừa kinh vừa ngạc nhiên, ngay cả mình đang ở ngoài phạm vi giao thủ cũng cảm nhận được hương vị của dòng suối nhỏ hợp thành sông lớn, trăm sông đua nhau đổ về biển, chứng minh môn quyền pháp bí ẩn này thuộc Ngoại Cảnh, và đã luyện đến tiểu thành, chỉ còn một bước là có thể kích phát quyền ý!"
+    },
+    {
+      "id": 28,
+      "cn": "可即使如此，也是意蕴悠长，威力不可小视。",
+      "vi": "Nhưng ngay cả như vậy, ý vị cũng悠 dài, uy lực không thể xem nhẹ."
+    },
+    {
+      "id": 29,
+      "cn": "罗教不愧是邪魔九道之一，派来抢夺一块普通奇石的教徒也有这样的实力！不仅从身手看，已是开了七窍，而且将一门外景拳法练至了小成！",
+      "vi": "La Giáo quả không hổ là một trong Cửu Đạo Tà Ma, giáo đồ phái đến cướp một phiến kỳ thạch bình thường cũng có thực lực như vậy! Không chỉ từ thân thủ mà đã khai bảy khiếu, hơn nữa còn luyện một môn quyền pháp Ngoại Cảnh đến tiểu thành!"
+    },
+    {
+      "id": 30,
+      "cn": "孟公子能抵挡吗？",
+      "vi": "Mạnh công tử có thể chống đỡ được không?"
+    },
+    {
+      "id": 31,
+      "cn": "面对这一拳，孟奇心中无波，若是正常情况下，自己只有全力而为，拔出红日镇邪刀，施展阿难破戒刀法，才能破掉这一拳，然后回手阎罗帖将对方斩杀。",
+      "vi": "Đối mặt với quyền này, trong lòng Mạnh Kỳ không gợn sóng, nếu là tình huống bình thường, mình chỉ có thể dốc hết sức, rút Hồng Nhật Trấn Tà Đao, thi triển A Nan Phá Giới Đao Pháp, mới có thể phá được quyền này, sau đó dùng Diêm La Thiếp chém đối phương."
+    },
+    {
+      "id": 32,
+      "cn": "可现在，气势压制，“精神”交锋中，对方明显落在了下风，心灵出现了破绽，这一拳居然抢攻，与“不争”韵味冲突，暴露出了一个本不该有的破绽！",
+      "vi": "Nhưng bây giờ, khí thế áp chế, trong \"tinh thần\" giao phong, đối phương rõ ràng đã rơi vào thế hạ phong, tâm linh xuất hiện sơ hở, quyền này lại tranh công, xung đột với ý vị \"bất tranh\", bộc lộ một sơ hở không nên có!"
+    },
+    {
+      "id": 33,
+      "cn": "孟奇不退反进，迎著拳头斜迈一步，长剑扬起。",
+      "vi": "Mạnh Kỳ không lùi mà tiến, đón quyền, nghiêng bước một bước, trường kiếm nâng lên."
+    },
+    {
+      "id": 34,
+      "cn": "这看得华纶震惊担忧，面对如此恐怖的拳法，他居然还想抢攻。",
+      "vi": "Điều này khiến Hoa Luân kinh ngạc lo lắng, đối mặt với quyền pháp khủng khiếp như vậy, hắn lại còn muốn tranh công."
+    },
+    {
+      "id": 35,
+      "cn": "一抹剑光亮起，明净纯粹，蕴含森严死意，似从九幽飞出，一闪而逝！",
+      "vi": "Một vệt kiếm quang lóe lên, minh tịnh thuần khiết, hàm chứa tử ý nghiêm trang, tựa như bay ra từ Cửu U, chớp mắt đã biến mất!"
+    },
+    {
+      "id": 36,
+      "cn": "华纶猛地站起，双眼放光，又是震愕又是激动，这是开窍剑法的极致了吧？",
+      "vi": "Hoa Luân đứng bật dậy, đôi mắt sáng rực, vừa chấn kinh vừa kích động, đây là cực hạn của Khai Khiếu Kiếm Pháp rồi sao?"
+    },
+    {
+      "id": 37,
+      "cn": "剑光消失，孟奇落在罗教之人旁边，长剑还鞘，负手而立。",
+      "vi": "Kiếm quang biến mất, Mạnh Kỳ rơi xuống bên cạnh người của La Giáo, trường kiếm thu vào vỏ, chắp tay sau lưng mà đứng."
+    },
+    {
+      "id": 38,
+      "cn": "罗教之人仿佛没有看到他，擦身而过，前冲几步，然后猛地栽倒，鲜血从头颅下流出，染红了尘埃。",
+      "vi": "Người của La Giáo dường như không nhìn thấy hắn, lướt qua, lao tới vài bước, rồi đột ngột ngã xuống, máu tươi chảy ra từ dưới đầu, nhuộm đỏ bụi đất."
+    },
+    {
+      "id": 39,
+      "cn": "“气势压制，心灵交锋，精神暗斗，果然有效果……”孟奇“高手寂寞”般负手望着天空明月，心中颇为感慨，自己也算踏入了这个大门。",
+      "vi": "\"Khí thế áp chế, tâm linh giao phong, tinh thần ám đấu, quả nhiên có hiệu quả...\" Mạnh Kỳ chắp tay sau lưng nhìn vầng trăng sáng trên trời, lòng đầy cảm khái, mình cũng đã bước vào cánh cửa này."
+    },
+    {
+      "id": 40,
+      "cn": "华纶同样沉默，呆呆立于甲板，完全没想到能使出如此可怕拳法的敌人会连孟公子一剑都挡不住，如此看来黄允根本不是他的对手，“烈阳神掌”张知返或有一拼之力。",
+      "vi": "Hoa Luân cũng chìm trong im lặng, đờ đẫn đứng trên boong tàu, hoàn toàn không ngờ rằng kẻ địch có thể thi triển quyền pháp kinh khủng đến vậy lại không đỡ nổi một kiếm của Mạnh công tử. Xem ra Hoàng Vĩnh căn bản không phải đối thủ của hắn, “Liệt Dương Thần Chưởng” Trương Tri Kiến hay có thể tranh một phen sống chết."
+    },
+    {
+      "id": 41,
+      "cn": "过了一阵，孟奇摆姿势摆得有点累了，这才转身对华纶笑道：“华公子，检视一下奇石可在？”",
+      "vi": "Qua một lát, Mạnh Kỳ giữ tư thế có phần mệt mỏi, bèn quay người cười nói với Hoa Luân: “Hoa công tử, kiểm tra xem kỳ thạch có còn không?”"
+    },
+    {
+      "id": 42,
+      "cn": "华纶茫然点头，跳下楼船，快步走到罗教之人身前，俯身搜寻，找出了天外奇石。",
+      "vi": "Hoa Luân ngơ ngác gật đầu, nhảy xuống sàn tàu, nhanh bước đến trước người kẻ La Giáo, cúi người lục soát, tìm ra viên kỳ thạch ngoài trời."
+    },
+    {
+      "id": 43,
+      "cn": "“是奇石。”华纶退开一步，示意罗教之人身上其他物品归孟公子。",
+      "vi": "“Là kỳ thạch.” Hoa Luân lùi lại một bước, ra hiệu những vật phẩm khác trên người kẻ La Giáo đều thuộc về Mạnh công tử."
+    },
+    {
+      "id": 44,
+      "cn": "不是应该你仔细搜寻后，双手奉上吗？高手自己摸尸很掉价的！孟奇腹诽了一句，还是蹲了下来，寻觅战利品。",
+      "vi": "Chẳng lẽ không phải ngươi cẩn thận lục soát rồi hai tay dâng lên sao? Cao thủ tự mình sờ xác thì mất giá lắm! Mạnh Kỳ thầm nghĩ một câu, nhưng vẫn cúi người xuống, tìm kiếm chiến lợi phẩm."
+    },
+    {
+      "id": 45,
+      "cn": "今日手气不好……孟奇哀怨地想道，这货是来抢夺奇石的，自然不会带秘籍出门，又善于拳法，没有利器，身上除了些银子，就是不算利器的普通飞镖和一瓶似乎是迷药的东西。",
+      "vi": "Hôm nay vận khí không tốt... Mạnh Kỳ than vãn trong lòng, tên này đến để tranh đoạt kỳ thạch, tự nhiên không mang bí tịch theo, lại giỏi quyền pháp, không có lợi khí, trên người ngoài chút bạc ra, chỉ có những phi tiêu thường không được sắc bén và một bình dường như là mê dược."
+    },
+    {
+      "id": 46,
+      "cn": "孟奇将迷药和普通飞镖捡起，揣入怀中，唉，聊胜于无吧。",
+      "vi": "Mạnh Kỳ nhặt mê dược và phi tiêu thường lên, nhét vào trong áo, thở dài, tạm thời coi như có hơn không có."
+    },
+    {
+      "id": 47,
+      "cn": "华纶上前几步，将天外奇石递给孟奇：“此事全靠公子拔剑相助，请公子收下奇石，感悟三日。”",
+      "vi": "Hoa Luân tiến lên vài bước, đưa kỳ thạch ngoài trời cho Mạnh Kỳ: “Chuyện này hoàn toàn nhờ công tử xuất kiếm tương trợ, xin công tử nhận lấy kỳ thạch, cảm ngộ ba ngày.”"
+    },
+    {
+      "id": 48,
+      "cn": "到了这个地步，他觉得不用请示父亲了。",
+      "vi": "Đến nước này, hắn cảm thấy không cần phải thỉnh thị cha mình nữa."
+    },
+    {
+      "id": 49,
+      "cn": "送上门来的好处，又是自己的“劳动报酬”，孟奇自然不会矫情地拒绝，于是右手接过奇石，下意识精神外放，检查奇石。",
+      "vi": "Lợi ích dâng đến tận cửa, lại là “tiền công lao động” của mình, Mạnh Kỳ tự nhiên không giả tạo từ chối, bèn dùng tay phải nhận lấy kỳ thạch, theo bản năng thần thức phóng ra, kiểm tra kỳ thạch."
+    },
+    {
+      "id": 50,
+      "cn": "精神刚刚接触奇石，孟奇就感觉到一股吸力，正待收回，负在身后的左手手背之上，紫色欲滴的雷痕自行凸显，奇石的吸力陡然变大，狂猛无比，一下将孟奇所有精神吸了进去！",
+      "vi": "Thần thức vừa tiếp xúc kỳ thạch, Mạnh Kỳ liền cảm thấy một lực hút, đang định thu hồi, thì trên mu bàn tay trái đang đeo sau lưng, những vết sấm màu tím sắp nhỏ giọt tự nhiên nổi lên, lực hút của kỳ thạch đột ngột tăng lớn, cuồng mãnh vô cùng, một cái hút toàn bộ thần thức của Mạnh Kỳ vào trong!"
+    },
+    {
+      "id": 51,
+      "cn": "“怎么回事？”孟奇惊愕无比，眼前出现了一个电蛇狂舞的世界，有青雷，有紫雷，有混沌难以描述之雷，不胜枚举，光是看到，就让人头痛欲裂，心悸难忍。",
+      "vi": "“Sao lại thế?” Mạnh Kỳ kinh ngạc vô cùng, trước mắt xuất hiện một thế giới rắn sấm cuồng vũ, có thanh lôi, có tử lôi, có hỗn độn khó mà mô tả được, không đếm xuể, chỉ cần nhìn thấy thôi đã khiến người ta đau đầu muốn nứt, tim đập loạn không chịu nổi."
+    },
+    {
+      "id": 52,
+      "cn": "雷光分开，走出来一位男子，他长发乱飞，状如巨人，看不清面目，但身上肌肉虬结，遍布各种雷痕，整个身体都仿佛由雷光凝聚变化。",
+      "vi": "Sấm quang tách ra, bước ra một nam tử, hắn tóc dài bay loạn, dáng như cự nhân, không rõ mặt mũi, nhưng cơ bắp trên người gồ ghề, khắp nơi là các vết sấm, toàn thân dường như ngưng tụ biến hóa từ sấm quang."
+    },
+    {
+      "id": 53,
+      "cn": "他抬起一根紫电缠绕的长矛，猛地斜斜一挥，似枪矛抽打如长刀劈斩，一道道雷光应势而生，从虚空钻出，劈开混沌。",
+      "vi": "Hắn giơ lên một cây trường mâu quấn quanh tử điện, đột ngột vung chéo một cái, tựa như thương mâu quất đánh như trường đao phách chém, từng đạo sấm quang ứng thế mà sinh, từ hư không chui ra, phách mở hỗn độn."
+    },
+    {
+      "id": 54,
+      "cn": "一个个朦胧世界随之浮现，又在长矛雷光之下破灭，末日降临般的气息弥漫，直接将孟奇进去的精神粉碎。",
+      "vi": "Từng thế giới mơ hồ theo đó hiện ra, rồi lại dưới sấm quang trường mâu mà phá diệt, khí tức như tận thế giáng lâm lan tỏa, trực tiếp nghiền nát thần thức của Mạnh Kỳ vừa đi vào."
+    },
+    {
+      "id": 55,
+      "cn": "眼前景色恢复，华纶正四周打量，防止还有别的敌人，孟奇则觉得头疼欲裂，刚才获得的残缺招式在脑海里不断演变。",
+      "vi": "Cảnh sắc trước mắt khôi phục, Hoa Luân đang nhìn quanh bốn phía, phòng ngừa còn có kẻ địch khác, Mạnh Kỳ thì cảm thấy đau đầu muốn nứt, những chiêu thức tàn khuyết vừa thu được trong đầu không ngừng biến diễn."
+    },
+    {
+      "id": 56,
+      "cn": "由于招式实在太过残缺，孟奇只记住了几个变化和仿佛雷鸣般的声音：",
+      "vi": "Do chiêu thức quá mức tàn khuyết, Mạnh Kỳ chỉ nhớ được vài biến hóa và âm thanh tựa như sấm rền:"
+    },
+    {
+      "id": 57,
+      "cn": "“‘神宵九灭’，‘天打五雷轰’！”",
+      "vi": "“‘Thần Tiêu Cửu Diệt’, ‘Thiên Đả Ngũ Lôi Oanh’!”"
+    },
+    {
+      "id": 58,
+      "cn": "迷雾升腾的深山中，一处不似此界的地方，一个供奉著一把黝黑长刀的殿堂内。",
+      "vi": "Trong thâm sơn sương mù bốc lên, một nơi không giống thế giới này, bên trong điện đường thờ phụng một thanh trường đao đen ngòm."
+    },
+    {
+      "id": 59,
+      "cn": "长刀忽地发亮，电闪雷鸣，通体仿佛由紫雷铸成，雷灭雷生之中隐约能看到一个个世界。",
+      "vi": "Trường đao bỗng phát sáng, chớp giật sấm rền, toàn thân dường như đúc bằng tử lôi, trong lúc lôi diệt lôi sinh, mơ hồ có thể nhìn thấy từng thế giới."
+    },
+    {
+      "id": 60,
+      "cn": "殿堂内端坐的白纱女子，气质高雅，飘飘似仙，被长刀惊动，凝目望去，久久不语，等到长刀平静下来，她才若有所思地道：",
+      "vi": "Người phụ nữ khoác lụa trắng ngồi ngay ngắn trong điện, khí chất cao nhã, phiêu phiêu tựa tiên, bị thanh trường đao kinh động, ngưng mục nhìn sang, lâu lâu không nói lời nào. Mãi đến khi trường đao bình tĩnh trở lại, nàng mới như có điều suy nghĩ, cất tiếng:"
+    },
+    {
+      "id": 61,
+      "cn": "“雷神传人出世了？”",
+      "vi": "“Hậu nhân của Lôi Thần đã xuất thế rồi sao?”"
+    },
+    {
+      "id": 62,
+      "cn": "“这是神话时代雷神之血……”孟奇顿时明悟。",
+      "vi": "“Đây là huyết mạch của Lôi Thần thời Thần Thoại…” Mạnh Kỳ lập tức minh ngộ."
+    },
+    {
+      "id": 63,
+      "cn": "天外奇石看似毫无变化，但孟奇知道里面只有少许痕迹残留了，真正核心的，华纶等人没办法获得的残缺真意已经被身负雷神印记的自己得到了。",
+      "vi": "Kỳ thạch ngoài trời trông như không hề thay đổi, nhưng Mạnh Kỳ biết bên trong chỉ còn sót lại chút dấu vết, phần cốt lõi chân ý bị khuyết thiếu mà Hoa Luân cùng bọn người không thể đoạt được, giờ đã thuộc về bản thân mang ấn ký Lôi Thần của hắn."
+    },
+    {
+      "id": 64,
+      "cn": "“雷神之血……罗教想要抢夺……这人恐怕是顾妖女派来的吧……”结合魔坟、天庭之事，孟奇若有所思地猜道。",
+      "vi": "“Huyết mạch Lôi Thần… La Giáo muốn tranh đoạt… Người này e là do Cố yêu nữ phái đến…” Kết hợp với sự việc ở Ma Phần và Thiên Đình, Mạnh Kỳ suy đoán đầy ẩn ý."
+    },
+    {
+      "id": 65,
+      "cn": "虽然罗教人手众多，顾小桑不会事事亲力亲为，但现在消息传回，她是很有可能亲自前来，而以江芷微六窍便能搏杀九窍观之，也许还是八窍也许已经九窍的顾小桑，杀华天歌、宁几道等人不算难事，除非通知真一门，找来外景，设下陷阱，可以自己现在的身份，获得了一点雷神传承的事实，真武派与少林交好的现状，不适宜做此事，因此……",
+      "vi": "Tuy La Giáo nhân thủ đông đảo, Cố Tiểu Tang không phải việc gì cũng thân lực thân vi, nhưng giờ tin tức đã truyền về, nàng rất có khả năng đích thân tới. Xét thấy Giang Chỉ Vi với sáu khiếu đã có thể giao phong với cửu khiếu, thì Cố Tiểu Tang có lẽ đã đạt bát khiếu hoặc cửu khiếu, giết Hoa Thiên Ca, Ninh Ki Đạo cùng bọn người chẳng phải chuyện khó. Trừ phi thông báo cho Chân Nhất Môn, mời Ngoại Cảnh đến, giăng bẫy, nhưng với thân phận hiện tại, sự thật đã tiếp nhận một phần di truyền Lôi Thần, lại thêm mối quan hệ giao hảo giữa Chân Võ Phái và Thiếu Lâm, không thích hợp làm chuyện này. Vì vậy…"
+    },
+    {
+      "id": 66,
+      "cn": "孟奇脸色一正，对华纶拱手道：“在下还有要事，就此别过，奇石就不看了。”（",
+      "vi": "Sắc mặt Mạnh Kỳ nghiêm lại, chắp tay vái Hoa Luân: “Tại hạ còn có yếu sự, xin cáo biệt, không xem kỳ thạch nữa.”"
+    }
+  ]
+}

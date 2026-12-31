@@ -1,0 +1,53 @@
+{
+  "id": 20,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 5,
+  "flagged_count": 11,
+  "flagged": {
+    "8": {
+      "issue": "Dịch '剑柄' thành 'kiếm bao' là sai nghĩa (剑柄 là chuối kiếm/cán kiếm, 剑鞘 mới là vỏ kiếm/kiếm bao).",
+      "suggestion": "Trương Viễn Sơn vô thức lách người ra sau lưng sư bá Huyền Nguyên Tử, tay trái nắm chặt, tay phải chạm vào chuôi kiếm. Cảm giác lạnh lẽo ấy hơi xoa dịu nỗi căng thẳng lo âu trong lòng, nhưng cảm giác khô rát cổ họng vẫn không hề giảm. Hắn liếc nhìn Giang Chỉ Vi, thấy tay phải nàng cũng đang đặt lên chuôi kiếm."
+    },
+    "9": {
+      "issue": "Dư dấu phẩy (,,) và dịch '回禀' thành 'Bái báo' không tự nhiên.",
+      "suggestion": "Sau khi thốt ra câu ấy, Thích Hạ không còn đường lui. Nàng nhìn các vị tiền bối và 'Giáng Long La Hán' Không Văn, thầm mong bậc cao thủ cấp Pháp Thân có thể trấn áp và ngăn cản 'Lục Đạo Luân Hồi Chi Chủ'. Ngay cả khi Phương trượng Không Văn chính là kẻ đứng sau, dưới ánh mắt của mọi người, để không lộ tẩy, hắn cũng sẽ bảo vệ nàng, thậm chí đích thân hộ tống nàng về Đại Giang Bang. Một khi về đến Đại Giang Bang, nhờ lời cảnh báo của nàng, các bậc trưởng bối như cha nàng chắc chắn sẽ triệu hồi thần binh trấn phái 'Đạo Hải Phiên Giang Côn', an toàn của nàng sẽ được đảm bảo."
+    },
+    "10": {
+      "issue": "'回禀方丈大师' nên dịch là 'Bẩm báo Phương trượng đại sư' thay vì 'Bái báo'.",
+      "suggestion": "\"Bẩm báo Phương trượng đại sư, Thanh Cảnh và ta đều bị Lục...\" Thích Hạ sắp xếp lời lẽ, cố gắng trong thời gian ngắn nhất khơi dậy sự cảnh giác của các vị trưởng bối."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "'锐利锋芒' dịch là 'sát khí sắc bén' chưa sát nghĩa gốc (锋芒 là phong mang/sắc bén), và cấu trúc câu hơi lợn cợn.",
+      "suggestion": "Giữa vẻ mặt ngơ ngác kinh ngạc của Giang Chỉ Vi, Tô Vô Danh thu kiếm về, tay trái vuốt ve thân kiếm, đôi mắt vốn đang nửa khép bỗng mở to, sắc bén và đầy phong mang, nhưng thần sắc lại vô cùng ngưng trọng, tràn ngập vẻ tư lự."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '古井无波' chưa dịch.",
+      "suggestion": "\"A Di Đà Phật, lão nạp chậm một bước.\" Không Văn chắp tay, không còn Phật quang trang nghiêm thần thánh nào hiện ra. Trên gương mặt cổ tỉnh vô ba của hắn, lần đầu tiên xuất hiện sự kinh ngạc và sững sờ."
+    },
+    "31": {
+      "issue": "Lỗi dịch sót chữ '高败' thành 'cao bại', 'Thụ Vụ Thủ Tọa' không chính xác.",
+      "suggestion": "Huyền Nguyên Tử là Chân Võ Phái thứ vụ thủ tọa... Hắn lại bị một cao thủ trong 'tổ chức' không mấy nổi tiếng đánh bại"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '狼狈' chưa dịch.",
+      "suggestion": "...đại chiến một trận, chật vật tháo chạy..."
+    },
+    "34": {
+      "issue": "Cụm 'các gia tộc, phái môn' hơi cứng.",
+      "suggestion": "...các đại môn đại派 âm thầm liên kết..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '前者' và '后者'.",
+      "suggestion": "...cái trước giá trị năm mươi vạn Thiện Công, cái sau tám vạn..."
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

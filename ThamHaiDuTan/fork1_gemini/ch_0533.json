@@ -1,0 +1,21 @@
+{
+  "id": 533,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Cụm từ \"đã lặng lẽ đi vào trạng thái ngủ đông\" dịch thoát ý quá đà so với gốc \"已经安静下来\" (đã yên tĩnh trở lại).",
+      "suggestion": "Ngay cả con sứa khói cộng sinh với hắn cũng đã yên tĩnh trở lại, chỉ trông có vẻ ủ rũ..."
+    },
+    "27": {
+      "issue": "Lỗi chính tả \"bất tường\", từ đúng tiếng Việt là \"bất cát\" hoặc \"điềm gở\" / \"quái dị\".",
+      "suggestion": "...rải rác trên sàn nhà, tỏa ra ánh sáng lạnh lẽo và điềm gở trong bóng tối."
+    },
+    "31": {
+      "issue": "Cụm từ \"ra ngoài hoạt động liều lĩnh\" cấu trúc chưa mượt, \"贸然在户外活动\" nghĩa là mạo muội/liều lĩnh hoạt động ở ngoài trời.",
+      "suggestion": "Giờ đây đã là giờ giới nghiêm, Người Thủ Vệ đã xuất hiện trên đường phố, mạo muội hoạt động ngoài trời rất dễ bị bắt giữ và thẩm vấn..."
+    }
+  }
+}

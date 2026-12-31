@@ -1,0 +1,45 @@
+{
+  "id": 691,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Từ 'lách cách' chưa phù hợp để tả chất lỏng chảy (淅淅沥沥 - tích tích lịch lịch: rả rích, tí tách).",
+      "suggestion": "để rượu chảy tí tách xuống boong tàu"
+    },
+    "10": {
+      "issue": "Dùng 'ngài giữ bí mật' chưa mượt bằng dịch thoáng hoặc giữ nguyên danh hiệu, đồng thời câu văn hơi dài dòng.",
+      "suggestion": "“Đây là điều anh muốn hỏi, ngài Thủ Bí Nhân,” nhận ra biểu cảm của Ted, “Thủy thủ” quay đầu liếc nhìn, rồi ánh mắt lại hướng về bầu trời, “Hơn nữa, anh không thấy sao? Mặt trời đã tắt hai lần, thảm họa cấp thành bang xảy ra liên miên, những thứ bị báng bổ và lưu đày không ngừng tỉnh giấc, quay trở lại. Trong mắt tôi, thế giới này đâu đâu cũng là vết nứt, bóng tối, khoảng trống, và những tiếng ồn tựa như sắp chết... Những người cao quý và kiên cường như các anh — tôi không có ý mỉa mai — cả ngày chỉ nghĩ đến việc vá víu thế giới này, nhưng hãy dùng lý trí của một học giả mà suy nghĩ kỹ xem... còn vá nổi không?”"
+    },
+    "13": {
+      "issue": "Lặp từ 'việc' và 'lỗ thủng' trong một câu.",
+      "suggestion": "“Thế giới này sắp tiêu đời rồi, ngài Thủ Bí Nhân. Là một ‘thủy thủ’, tôi ngửi thấy hơi thở của cơn bão sắp đến rõ hơn anh. So với vài trăm năm trước, thế giới hiện tại đã rạn nứt khắp nơi, giống như một ngôi nhà cũ bị thủng vô số lỗ lớn, gió lạnh rít qua sẽ phá hủy tất cả những thứ đang chao đảo này vào lần khe hở mở rộng tiếp theo — việc vá víu của các anh hoàn toàn vô nghĩa. Khi nền móng sụp đổ, việc quét vôi tường hay dán giấy báo lên chỗ rách cũng chỉ mang lại cho người trong nhà một chút bình yên giả tạo trong chốc lát — hãy lắng tai nghe, ngài Thủ Bí Nhân, hãy lắng tai nghe thật kỹ...”"
+    },
+    "18": {
+      "issue": "Lỗi chính tả 'thoải mái hơn, lười nhác' và đổi xưng hô đột ngột (ngươi - tôi) trong khi các đoạn trước dùng (anh - tôi).",
+      "suggestion": "“Thả lỏng đi, ngài Thủ Bí Nhân — làm việc với Á Không Gian là thế đấy, dính một chút là dính cả đời,” con “thủy thủ” ấy dường như chẳng hề bận tâm đến ánh mắt kia, nó đổi sang tư thế ngồi thoải mái hơn, lười nhác dựa vào một đống dây thừng, “Mặc dù anh đã kỳ tích thoát ra khỏi nơi đó — tôi tạm thời không tò mò xem ‘kỳ tích’ nào đã cứu mạng anh, nhưng rõ ràng, Á Không Gian vẫn để lại trên người anh một chút dấu vết… So với những kẻ xui xẻo chỉ cần liếc nhìn Á Không Gian một cái là phát điên thành quái vật, thì ảnh hưởng này đã là may mắn lắm rồi.”"
+    },
+    "31": {
+      "issue": "“Sáng Thế Giới” dịch sai hoặc gò pé trênd từ 世界之创 (Vết thương Thế Giới / Vết nứt Thế Giới).",
+      "suggestion": "Vết Thương Thế Giới"
+    },
+    "32": {
+      "issue": "Tên nhân vật Ted Ryle bị lệch thành Ted Lyle (trước đó dịch là Ted Ryle).",
+      "suggestion": "Ted Ryle"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '凵' trong câu dịch.",
+      "suggestion": "Alice đang đứng đó, ngẩng đầu tò mò ghé sát vào quả cầu đá để quan sát thứ to lớn kỳ quái này."
+    },
+    "50": {
+      "issue": "Cụm từ 'đầy chính nghĩa' không phù hợp với ngữ cảnh nhân vật ngốc nghếch tỏ vẻ lý lẽ đương nhiên.",
+      "suggestion": "Alice ra vẻ lý sự: “Tôi có nhìn thấy mà, khắp nơi đều hiển thị ‘Không có thông tin’ mà...”"
+    }
+  }
+}

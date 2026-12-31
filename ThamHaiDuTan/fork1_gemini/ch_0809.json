@@ -1,0 +1,21 @@
+{
+  "id": 809,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Cụm từ 'xói mòn nghiêm trọng' lặp nghĩa từ 'mòn' và chưa thật mượt trong ngữ cảnh văn bản chữ viết.",
+      "suggestion": "Đoạn cuối có thể sửa thành: 'còn phần dưới là những dòng chữ bị mòn và phai mờ nghiêm trọng.'"
+    },
+    "40": {
+      "issue": "花坛 dịch là 'vườn hoa' chưa chuẩn bằng 'bồn hoa', vì đoạn sau miêu tả có hoa tàn và cây cỏ héo úa bên trong một cấu trúc nhỏ.",
+      "suggestion": "Cứ như thể vẫn có ai đó không ngừng chăm sóc bồn hoa vỡ nát cùng những cây cỏ héo úa bên trong."
+    }
+  }
+}

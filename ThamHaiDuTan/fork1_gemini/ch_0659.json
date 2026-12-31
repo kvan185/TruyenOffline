@@ -1,0 +1,45 @@
+{
+  "id": 659,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "6": {
+      "issue": "Từ 'chi tiết' không phù hợp khi dịch 节肢 (chi, chân đốt của loài nhện/côn trùng).",
+      "suggestion": "vung những chiếc chân đốt dài"
+    },
+    "15": {
+      "issue": "Dịch '活人' (người sống) thành 'sinh linh' là lệch nghĩa.",
+      "suggestion": "đủ để nấu chín một con người trong chớp mắt"
+    },
+    "17": {
+      "issue": "Từ 'chi tiết' dùng sai ngữ cảnh cho 骸骨节肢 (chi xương).",
+      "suggestion": "vung những chiếc chi xương khô"
+    },
+    "31": {
+      "issue": "Chữ '圣徒' ở câu [31] dịch là 'Thánh đồ' ở [20] nhưng lại đổi thành 'Thánh Tử' ở đây không thống nhất.",
+      "suggestion": "Thánh đồ"
+    },
+    "34": {
+      "issue": "Dùng thừa từ 'xương cốt' trong 'con nhện xương cốt'",
+      "suggestion": "con nhện xương"
+    },
+    "37": {
+      "issue": "Dùng thừa từ 'xương cốt' trong 'con nhện xương cốt'",
+      "suggestion": "con nhện xương"
+    },
+    "39": {
+      "issue": "Thiếu dấu phẩy và ngắt câu lủng củng ở vế đầu",
+      "suggestion": "\"Thần Quan Diệt Vong\" — kẻ đã hoàn toàn không còn giữ được hình hài con người — vẫn còn sống"
+    },
+    "49": {
+      "issue": "Dịch nhầm từ '圣徒' (Thánh đồ/Kẻ cuồng tín/Tông đồ) thành 'Thánh Tử'.",
+      "suggestion": "Tuy nhiên, điều khiến “Thánh đồ” bất ngờ là..."
+    },
+    "52": {
+      "issue": "Dịch nhầm từ '圣徒' (Thánh đồ/Kẻ cuồng tín) thành 'Thánh Tử'.",
+      "suggestion": "Trong cảm nhận mơ hồ, Thánh đồ chợt nhận ra điều gì đó..."
+    }
+  }
+}

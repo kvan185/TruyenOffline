@@ -1,0 +1,33 @@
+{
+  "id": 211,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('tôi' thay vì 'chú' ở đoạn cuối).",
+      "suggestion": "Thay 'tôi đã nhìn thấy… một tia chiếu xạ từ Á Không Gian. Khi chân lý cực đoan và nguy hiểm ấy giáng xuống, tôi đã gửi một lời cầu nguyện đến Á Không Gian' thành 'ta đã nhìn thấy… một tia chiếu xạ từ Á Không Gian. Khi chân lý cực đoan và nguy hiểm ấy giáng xuống, ta đã gửi một lời cầu nguyện đến Á Không Gian'."
+    },
+    "16": {
+      "issue": "Dịch chưa khớp với đại từ xưng hô ở câu trước ('Chú' thay vì 'tôi').",
+      "suggestion": "Sửa thành '“Chú đã gửi lời cầu nguyện đến Á Không Gian?” Fanna kinh ngạc nhìn Dante, “Cầu nguyện điều gì?”'."
+    },
+    "17": {
+      "issue": "Dùng 'Tôi' không đúng với mối quan hệ chú cháu (Dante là chú, xưng ta hoặc chú).",
+      "suggestion": "Thay 'Tôi mong mọi thứ chưa từng xảy ra' thành 'Ta mong mọi thứ chưa từng xảy ra'."
+    },
+    "33": {
+      "issue": "Lỗi dịch nghĩa câu cuối '职责所在' (bổn phận/trách nhiệm vốn dĩ), 'nơi có trách nhiệm' sai nghĩa hoàn toàn.",
+      "suggestion": "như chú đã dạy con từ nhỏ, đó là bổn phận."
+    },
+    "47": {
+      "issue": "Câu 'từng cột lửa một lần nữa xé trời' dịch chưa chính xác nghĩa của '一道又一道冲天的火焰' (từng đạo hỏa diễm xé trời bay lên, liên tiếp nhau).",
+      "suggestion": "Nàng nhìn thấy từng đạo hỏa diễm bốc lên ngút trời từ khắp nơi trong thành bang..."
+    },
+    "48": {
+      "issue": "Cụm 'lửa sống thiêu rụi' dịch chưa mượt từ '活火熔城' (thành phố bị dung nham/hỏa diễm sống nuốt chửng).",
+      "suggestion": "Chuông vốn chưa từng ngừng vang kể cả trong thảm họa hỏa thiêu thành phố trước đây..."
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "id": 823,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 35,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第823章 安葬",
+      "vi": "Chương 823: An Táng"
+    },
+    {
+      "id": 1,
+      "cn": "在夜幕笼罩的碎石荒原上，无数身披黑袍的身影沉默着走向同一个方向，来自某个不可见维度的黄昏微光照耀着他们那夜幕般的长袍，让这些高大的幻影身边环绕着一层似真似幻的辉光，他们在荒原上行走，渐渐汇聚成为一道道流淌在黑暗中的黄昏之河——而最终，这些黄昏之河来到了死亡旷野的中心，环绕在那场葬礼周围。",
+      "vi": "Trên vùng hoang nguyên đá vụn chìm trong màn đêm, vô số bóng đen khoác áo choàng đen lặng lẽ tiến về cùng một hướng. Ánh hoàng hôn nhạt nhòa từ một chiều không gian vô hình rọi xuống những bộ áo choàng tựa màn đêm của chúng, bao quanh những bóng ma khổng lồ ấy bằng một lớp hào quang nửa thực nửa hư. Chúng bước đi trên hoang nguyên, dần tụ lại thành những dòng sông hoàng hôn chảy trong bóng tối — và cuối cùng, những dòng sông ấy đã đến trung tâm của đồng hoang tử thần, bao quanh tang lễ."
+    },
+    {
+      "id": 2,
+      "cn": "那里伫立着一座大门，三角形的门扉缄默而庄严，起初，邓肯甚至以为那是一座小山头，但几乎眨眼间，他便来到了那扇门附近，看到它宛若另一片竖起的大地般宏伟高耸，而三角形中心的门洞则紧闭着，血管一般的暗红色纹路覆盖在那扇门上，如锁链层层束缚。",
+      "vi": "Ở đó sừng sững một cánh cổng lớn, cánh cửa hình tam giác im lặng và trang nghiêm. Ban đầu, Duncan thậm chí còn tưởng đó là một ngọn đồi nhỏ, nhưng chỉ trong chớp mắt, anh đã đến gần cánh cửa, nhìn thấy nó vĩ đại và cao lớn tựa như một mảng đất khác dựng đứng, còn lỗ cửa ở tâm tam giác thì đóng chặt, những đường vân đỏ sẫm như mạch máu phủ khắp cánh cửa, ràng buộc từng lớp như xiềng xích."
+    },
+    {
+      "id": 3,
+      "cn": "死亡的秩序已经被这扇大门锁死，现在那个亲自给它上锁的神祇便静静地坐在大门前的王座上——祂比邓肯想象的还要高大，甚至超过了塔瑞金，即便坐在椅子上，那副躯体也几乎与一座房屋相当。",
+      "vi": "Trật tự của cái chết đã bị cánh cổng này khóa chặt, và vị thần đích thân đóng khóa giờ đang ngồi yên trên ngai vàng trước cửa — Ngài còn cao lớn hơn Duncan tưởng, thậm chí vượt qua cả Tarejin, dù đang ngồi trên ghế, thân hình ấy vẫn gần bằng một ngôi nhà."
+    },
+    {
+      "id": 4,
+      "cn": "祂穿着漆黑如夜的破烂长袍，长袍外又缠绕着暗红的荆棘，长袍的阴影下却看不清面孔，就仿佛祂本来就没有面目，而只是一团被长袍勾勒出形体的黑影——正如死亡教会的神圣经典中记述的那样：",
+      "vi": "Ngài khoác áo choàng rách nát đen kịt như đêm, bên ngoài áo choàng quấn quanh những gai góc đỏ sẫm, dưới bóng tối của áo choàng không thể nhìn rõ khuôn mặt, cứ như thể Ngài vốn không có hình hài, mà chỉ là một bóng đen được áo choàng định hình — đúng như kinh điển thiêng liêng của Giáo hội Tử Vong đã ghi lại:"
+    },
+    {
+      "id": 5,
+      "cn": "〖死亡是一个没有面目的影子，祂隐藏在名为黑暗的外套中，这影子无处不在，而当你看到祂的时候，祂便也看到你了。〗",
+      "vi": "\"Cái chết là một bóng ma không mặt, Ngài ẩn náu trong chiếc áo khoác mang tên Bóng tối, bóng ma ấy ở khắp nơi, và khi ngươi nhìn thấy Ngài, Ngài cũng đang nhìn thấy ngươi.\""
+    },
+    {
+      "id": 6,
+      "cn": "但现在这位没有面目的死亡之影已经死了，一柄曲折尖锐如同异形荆棘般的短剑穿透了祂的胸膛，几乎将祂钉在那个暗沉的王座上，祂的兜帽歪在一旁，仿佛死亡的最后一刻还在回望身后那扇代表着生死秩序的三角大门。",
+      "vi": "Nhưng giờ đây, bóng ma cái chết không mặt ấy đã chết, một thanh đoản kiếm cong queo, nhọn hoắt như gai dị hình xuyên thủng ngực Ngài, gần như đóng đinh Ngài vào ngai vàng u ám, mũ trùm đầu lệch sang một bên, dường như khoảnh khắc cuối cùng của cái chết vẫn đang ngoái nhìn cánh cổng tam giác phía sau, biểu tượng cho trật tự sinh tử."
+    },
+    {
+      "id": 7,
+      "cn": "这一幕宛若谋杀，只不过凶手就是死者自己。",
+      "vi": "Cảnh tượng này tựa như một vụ sát hại, chỉ khác là hung thủ chính là nạn nhân."
+    },
+    {
+      "id": 8,
+      "cn": "这是在四位“已死之神”中最为特殊的一幕——在死亡与腐烂的末途，巴托克对自己执行了第二次“杀戮”。",
+      "vi": "Đây là khoảnh khắc đặc biệt nhất trong số bốn vị \"Thần đã chết\" — trên con đường cuối cùng của cái chết và sự mục ruỗng, Bartok đã tự thực hiện lần \"giết chóc\" thứ hai lên chính mình."
+    },
+    {
+      "id": 9,
+      "cn": "无数身披暮光的幻影环绕在那座大门周围，仿佛凝滞的墓碑般沉默伫立，一动不动，但他们之间又有一条小径，仿佛特意留给访客一般，从荒野一直延伸到那座暗沉的王座旁。",
+      "vi": "Vô số bóng ma khoác ánh hoàng hôn bao quanh cánh cổng, im lặng đứng sững như những bia mộ đông cứng, không động đậy, nhưng giữa chúng có một lối đi nhỏ, dường như được dành riêng cho khách viếng, kéo dài từ hoang nguyên đến tận ngai vàng u ám."
+    },
+    {
+      "id": 10,
+      "cn": "引路的高大守门人慢慢向前走去，邓肯与阿加莎跟在其身后，沿着小径一路穿过了那些安静伫立的幻影，周围那些幻影洒下的黄昏辉光也映照在他们身上，邓肯并不受那黄昏辉光的影响，阿加莎那原本虚幻透明的躯体却在辉光中渐渐凝实起来，甚至仿佛短暂拥有了实体。",
+      "vi": "Người gác cổng khổng lồ dẫn đường chậm rãi bước tới, Duncan và Agatha đi theo sau, dọc theo lối đi xuyên qua những bóng ma đang đứng yên lặng, ánh hào quang hoàng hôn từ những bóng ma xung quanh cũng chiếu lên người họ. Duncan không bị ảnh hưởng bởi ánh hào quang hoàng hôn, nhưng thân thể vốn hư ảo, trong suốt của Agatha lại dần ngưng tụ trong hào quang, thậm chí như thể tạm thời có được thực thể."
+    },
+    {
+      "id": 11,
+      "cn": "他们最终在王座前停下脚步，那引路的高大守门人无声地点了点头，便默默走向一旁，站在其他守门人之间。",
+      "vi": "Họ cuối cùng dừng bước trước ngai vàng, người gác cổng khổng lồ dẫn đường gật đầu im lặng, rồi lặng lẽ bước sang một bên, đứng giữa hàng ngũ những người gác cổng khác."
+    },
+    {
+      "id": 12,
+      "cn": "邓肯抬起头，看着王座上那个比塔瑞金还要高大的身影，看着这个世界上第一个，也是最后一个死者。",
+      "vi": "Duncan ngẩng đầu, nhìn bóng hình trên ngai vàng cao lớn hơn cả Tarejin, nhìn người chết đầu tiên, và cũng là cuối cùng trên thế giới này."
+    },
+    {
+      "id": 13,
+      "cn": "难怪阿加莎利用水手伪造出的“死者”无法引来守门人的驻足——因为真正的，最终的死者就在这里。",
+      "vi": "Không lạ gì khi \"người chết\" do Agatha dùng thủy thủ giả tạo không thể khiến người gác cổng dừng bước — vì người chết thực sự, người chết cuối cùng đang ở đây."
+    },
+    {
+      "id": 14,
+      "cn": "阿加莎仰起头，长久地注视着这位身披黑暗的神祇，连邓肯都无从知道她此刻在想些什么——这位拥有着死亡教会虔诚信徒的全部记忆，却又只是一副“赝品”的“守门人”从未想过自己可以来到这里，来到这个无数虔诚信徒终生苦修都无法抵达的地方，更没有想过自己会看到这一幕，看到死神的葬礼现场。",
+      "vi": "Agatha ngẩng đầu, nhìn chằm chằm vị thần khoác bóng tối này trong thời gian dài, đến mức Duncan cũng không biết cô đang nghĩ gì — vị \"người gác cổng\" này mang trong mình toàn bộ ký ức của những tín đồ sùng đạo Giáo hội Tử Vong, nhưng lại chỉ là một \"hàng giả\", chưa bao giờ nghĩ mình có thể đến được nơi này, nơi mà vô số tín đồ khổ tu cả đời cũng không thể chạm tới, càng không ngờ mình sẽ chứng kiến cảnh tượng này, tang lễ của thần chết."
+    },
+    {
+      "id": 15,
+      "cn": "她就这样静静地站了很久，才慢慢收回视线，用一种复杂的语气开口道：“……船长，我们接下来怎么做？”",
+      "vi": "Cô đứng lặng lẽ rất lâu, rồi mới từ từ thu tầm mắt lại, lên tiếng bằng giọng điệu phức tạp: \"...Thuyền trưởng, chúng ta làm gì tiếp theo?\""
+    },
+    {
+      "id": 16,
+      "cn": "邓肯还没有开口，另一个原本站在王座旁边的守门人便默默走了过来，这个高大的幻影弯下腰，将一样东西放在邓肯手中，随后又转身回到王座周围的队列中。",
+      "vi": "Duncan chưa kịp mở miệng, một người gác cổng khác vốn đứng cạnh ngai vàng đã lặng lẽ bước tới, bóng ma khổng lồ này cúi xuống, đặt một vật vào tay Duncan, rồi quay người trở về hàng ngũ quanh ngai vàng."
+    },
+    {
+      "id": 17,
+      "cn": "邓肯低下头，看到自己手中是一个古旧而精致的沙漏——他认得它，在利维坦女王最后沉睡的宫殿里，他见过一模一样的东西。",
+      "vi": "Duncan cúi đầu, thấy trong tay mình là một chiếc đồng hồ cát cổ xưa và tinh xảo — anh nhận ra nó, trong cung điện nơi Nữ hoàng Leviathan cuối cùng chìm vào giấc ngủ, anh đã thấy một vật y hệt."
+    },
+    {
+      "id": 18,
+      "cn": "但眼前这个沙漏中没有沙子。",
+      "vi": "Nhưng chiếc đồng hồ cát trước mắt không có cát."
+    },
+    {
+      "id": 19,
+      "cn": "邓肯下意识皱了皱眉，抬头想要询问那位送上沙漏的守门人，但突然间，他仿佛从周围的微风中听到低沉的呢喃，渐渐明白了什么。",
+      "vi": "Duncan vô thức nhíu mày, ngẩng đầu muốn hỏi người gác cổng đã đưa đồng hồ cát, nhưng đột nhiên, anh như nghe thấy tiếng thì thầm trầm thấp từ gió nhẹ xung quanh, dần dần hiểu ra điều gì đó."
+    },
+    {
+      "id": 20,
+      "cn": "在阿加莎关切的注视中，他向着那沙漏上方伸出手，一簇浸染着星光的火焰在他指尖跳跃，随后缓慢穿透了沙漏的外壳，流淌进它的玻璃容器中——沙漏曾经记录过的生机在火焰中短暂复苏，并随着沙漏的翻转而开始流淌。",
+      "vi": "Dưới ánh mắt đầy lo âu của Agatha, anh đưa tay lên phía trên chiếc đồng hồ cát. Một ngọn lửa nhuốm màu sao trời nhảy múa trên đầu ngón tay anh, rồi từ từ xuyên qua lớp vỏ ngoài, chảy tràn vào bên trong bình thủy tinh — sinh khí từng được ghi nhận trong chiếc đồng hồ cát ấy thoáng chốc hồi sinh trong ngọn lửa, và bắt đầu chảy xiết khi nó được lật ngược."
+    },
+    {
+      "id": 21,
+      "cn": "下一秒，邓肯听到耳边传来虚幻的风声呼啸，光与暗无声破碎，又在视野中盘旋重组。",
+      "vi": "Giây tiếp theo, Duncan nghe thấy tiếng gió ảo vù vù bên tai, ánh sáng và bóng tối vỡ vụn trong im lặng, rồi lại xoáy tròn, tái cấu trúc trước mắt."
+    },
+    {
+      "id": 22,
+      "cn": "他站在一座小土丘上，土丘被无源的微光照亮，远处却是根本看不到尽头的黑暗夜幕，在他脚下则盛开着无名的野花，微风吹来，野花在风中摇曳，散发着似真似幻的幽香。",
+      "vi": "Anh đứng trên một gò đất nhỏ, nơi được soi rọi bởi thứ ánh sáng vi diệu không nguồn gốc. Phía xa là màn đêm đen kịt không thấy điểm cuối, còn dưới chân anh là những đóa hoa dại vô danh đang nở rộ. Gió nhẹ thổi qua, hoa lay lắt trong gió, tỏa ra hương thơm mơ hồ, nửa thực nửa hư."
+    },
+    {
+      "id": 23,
+      "cn": "铁锹挖掘声从旁边传来，邓肯转过头，看到一个瘦瘦小小的老人正弯着腰，用力在地上挖掘着。",
+      "vi": "Tiếng xẻng đào đất vang lên từ bên cạnh. Duncan quay đầu, thấy một ông lão gầy gò, nhỏ bé đang cúi lom khom, dùng sức đào bới mặt đất."
+    },
+    {
+      "id": 24,
+      "cn": "他已经挖出了一个浅浅的土坑，土坑旁边则是堆积起来的黑色泥土，他一锹一锹地挖着，尽管挖出来的土坑很浅，给人的感觉却仿佛已经在这里挖掘了一百个世纪之久。",
+      "vi": "Ông đã đào được một hố nông, bên cạnh là đống đất đen sẫm chất đống. Ông đào từng xẻng một, dù hố đào ra rất nông, nhưng cảm giác lại như thể ông đã đào bới ở đây suốt một trăm thế kỷ."
+    },
+    {
+      "id": 25,
+      "cn": "邓肯看着这一幕，随后迈步走向那位正在挖掘的老人。",
+      "vi": "Duncan nhìn cảnh tượng ấy, rồi bước về phía ông lão đang đào."
+    },
+    {
+      "id": 26,
+      "cn": "“我来了……抱歉，我可能来晚了一步。”",
+      "vi": "“Tôi đến rồi… Xin lỗi, có lẽ tôi đến muộn một chút.”"
+    },
+    {
+      "id": 27,
+      "cn": "“不晚，”老人一边继续弯腰挖着一边说道，“死亡是一件永远也不早，但永远也不晚的事情，什么时候赴约都恰到好处。”",
+      "vi": "“Chưa muộn,” ông lão vừa tiếp tục cúi xuống đào vừa nói, “Cái chết là điều không bao giờ đến sớm, nhưng cũng không bao giờ đến muộn. Bất kỳ lúc nào gặp gỡ cũng đều vừa vặn.”"
+    },
+    {
+      "id": 28,
+      "cn": "他又伸出手，指了指旁边的那个小土堆——不知何时，那堆积起来的黑色泥土上又插了一把额外的铁锹：“可以帮帮忙吗？”",
+      "vi": "Ông lại đưa tay, chỉ vào đống đất nhỏ bên cạnh — không biết từ lúc nào, trên đống đất đen sẫm ấy lại cắm thêm một chiếc xẻng: “Có thể giúp tôi một tay không?”"
+    },
+    {
+      "id": 29,
+      "cn": "邓肯没有说什么，只是上前一步拿起了那把铁锹，随后默默地来到老人身旁，弯下腰用力铲入土中。",
+      "vi": "Duncan không nói gì, chỉ bước lên một bước, cầm lấy chiếc xẻng, rồi lặng lẽ đến bên ông lão, cúi xuống dùng sức xúc vào đất."
+    },
+    {
+      "id": 30,
+      "cn": "一时间，小丘上只剩下挖掘的声音。",
+      "vi": "Trong chốc lát, trên gò đất chỉ còn lại tiếng đào bới."
+    },
+    {
+      "id": 31,
+      "cn": "过了不知多久，那瘦小的老人才突然再次开口：“其他三个……我最后一次见他们已经是很久以前了，那之后一直只能通过领航二号留下的‘信道’联系，他们现在情况怎么样？”",
+      "vi": "Không biết bao lâu sau, ông lão gầy gò ấy bỗng nhiên lên tiếng lần nữa: “Ba người còn lại… Lần cuối tôi gặp họ đã là rất lâu rồi. Kể từ đó, tôi chỉ có thể liên lạc thông qua ‘kênh tín hiệu’ do Tàu Lĩnh Hàng 2 để lại. Tình hình của họ bây giờ thế nào?”"
+    },
+    {
+      "id": 32,
+      "cn": "“他们还好，”邓肯一边认真挖着泥土一边平静地说道，“我和他们约定了，会在新世界再会。”",
+      "vi": "“Họ vẫn ổn,” Duncan vừa chăm chú đào đất vừa bình thản nói, “Tôi đã hẹn với họ, sẽ gặp lại ở thế giới mới.”"
+    },
+    {
+      "id": 33,
+      "cn": "老人点了点头：“哦，那就挺好……这是值得期待的事情。”",
+      "vi": "Ông lão gật đầu: “Ồ, vậy là tốt… Đó là điều đáng mong đợi.”"
+    },
+    {
+      "id": 34,
+      "cn": "邓肯沉默了几秒，抬起头看着身旁的老人：“这是你本来的模样？”",
+      "vi": "Duncan im lặng vài giây, ngẩng đầu nhìn ông lão bên cạnh: “Đây là hình dạng thật của ông sao?”"
+    },
+    {
+      "id": 35,
+      "cn": "“不，”老人没有抬头，只是一边认真挖掘着泥土一边慢慢说道，“我没有面目，从一开始就没有，只是我觉得……既然都已经决定离开了，多少还是应该留下一副面容。”",
+      "vi": "“Không,” ông lão không ngẩng đầu, chỉ vừa chăm chú đào đất vừa chậm rãi nói, “Tôi không có khuôn mặt, ngay từ đầu đã không có. Chỉ là tôi nghĩ…既然 đã quyết định rời đi, thì ít nhất cũng nên để lại một gương mặt.”"
+    },
+    {
+      "id": 36,
+      "cn": "“你没有面目？”邓肯有些意外和好奇。",
+      "vi": "“Ông không có khuôn mặt?” Duncan có chút ngạc nhiên và tò mò."
+    },
+    {
+      "id": 37,
+      "cn": "“是的，我和其他三个不一样——我是‘死亡’本身。”老人淡淡说道。",
+      "vi": "“Đúng vậy, tôi khác với ba người còn lại — tôi chính là ‘Cái chết’.” Ông lão thản nhiên nói."
+    },
+    {
+      "id": 38,
+      "cn": "邓肯没有开口，他等着老人继续说下去。",
+      "vi": "Duncan không lên tiếng, anh chờ ông lão tiếp tục."
+    },
+    {
+      "id": 39,
+      "cn": "“每一个世界的毁灭，过程都不太一样，有的持续了数年，有的持续更久，而有的……那些世界的文明苦苦支撑，用各种方法来推迟末日，甚至坚持了百年之久。”",
+      "vi": "“Sự hủy diệt của mỗi thế giới, quá trình đều không giống nhau. Có những thế giới kéo dài vài năm, có những thế giới kéo dài hơn, và có những thế giới… nền văn minh nơi đó cố gắng trụ vững, dùng đủ mọi cách để trì hoãn ngày tận thế, thậm chí kiên trì suốt trăm năm.”"
+    },
+    {
+      "id": 40,
+      "cn": "老人一边挖掘着脚下的泥土，一边继续说道。",
+      "vi": "Người già vừa đào bới lớp đất dưới chân, vừa tiếp tục nói."
+    },
+    {
+      "id": 41,
+      "cn": "“而在我的世界……一切都发生得很快——快到没有来得及经历任何形式的衰退和抵抗，却又不够短，没有短到可以让人们无法察觉那万物崩灭的刹那，它……恰恰好，足够让所有人知道死亡来临的过程。",
+      "vi": "“Còn ở thế giới của ta… mọi thứ diễn ra quá nhanh — nhanh đến mức không kịp trải qua bất kỳ hình thái suy tàn hay kháng cự nào, nhưng lại không đủ ngắn để con người không thể nhận ra khoảnh khắc vạn vật sụp đổ. Nó… vừa vặn, đủ để tất cả mọi người biết được quá trình cái chết ập đến."
+    },
+    {
+      "id": 42,
+      "cn": "“许多人——所有人，在那个瞬间死去了，死亡在时空中呼啸，甚至震动了那些摇摇欲坠的群星，在故乡世界的最后一秒钟，‘死亡’成为了整个宇宙中最闪耀的，共通的，且唯一诞生的事物。",
+      "vi": "“Nhiều người — tất cả mọi người, đã chết trong khoảnh khắc ấy. Cái chết gầm rít trong không-thời gian, thậm chí còn làm rung chuyển những vì sao đang chao đảo. Trong giây cuối cùng của thế giới quê hương, ‘Cái Chết’ trở thành thứ duy nhất được sinh ra trong toàn bộ vũ trụ, rực rỡ nhất, phổ quát nhất."
+    },
+    {
+      "id": 43,
+      "cn": "“而所有美好的，丑陋的，恐惧的，勇敢的，坚韧却又脆弱的人性与思维，都被压缩在那一秒钟内。",
+      "vi": "“Và tất cả những gì tốt đẹp, xấu xí, đáng sợ, dũng cảm, kiên cường nhưng cũng mong manh — cả bản tính lẫn tư duy của con người — đều bị nén lại trong một giây duy nhất đó."
+    },
+    {
+      "id": 44,
+      "cn": "“就这样，死亡诞生在死亡之后——我睁开眼睛，第一次眨眼时，万物正在我眼前进行最终的崩溃，第二次眨眼时，灼热而混沌的灰烬已经取代了我那仅仅见过一面的故乡。”",
+      "vi": "“Và thế là, cái chết được sinh ra sau cái chết — khi ta mở mắt, lần chớp mắt đầu tiên, vạn vật đang tiến hành sự sụp đổ cuối cùng trước mắt ta; lần chớp mắt thứ hai, tro bụi nóng bỏng và hỗn mang đã thay thế quê hương mà ta chỉ mới gặp một lần.”"
+    },
+    {
+      "id": 45,
+      "cn": "老人用力压下铁锹，将泥土从坑中铲出，甩在一旁。",
+      "vi": "Người già dùng sức ấn mạnh xẻng xuống, cào đất từ hố lên, quẳng sang một bên."
+    },
+    {
+      "id": 46,
+      "cn": "“我已经挖很久了，在庇护所建立的那一天，我就在挖这个坑，但这项工作几乎无法完成——死亡很难杀死死亡本身，不过幸好，有你帮忙，篡火者。”",
+      "vi": "“Ta đã đào rất lâu rồi. Ngay từ ngày nơi trú ẩn được lập nên, ta đã bắt đầu đào cái hố này, nhưng công việc này gần như không thể hoàn thành — cái chết rất khó giết chết chính bản thân nó. Nhưng may mắn thay, có cậu giúp đỡ, Kẻ Trộm Lửa.”"
+    },
+    {
+      "id": 47,
+      "cn": "“你不想去新世界看看吗？如果你愿意，或许还有办法……”",
+      "vi": "“Cậu không muốn đến thế giới mới xem sao sao? Nếu cậu đồng ý, có lẽ vẫn còn cách…”"
+    },
+    {
+      "id": 48,
+      "cn": "“不了，谢谢你的邀请，”老人轻轻摇了摇头，再次铲起一锹土，随后抬起头平静地看着邓肯，“我和其他‘人’不一样，你应该想到了——我不是旧世界的幸存者，我就是大湮灭的产物，是这灼热灰烬的一部分，也是因此，为这个世界厘定事物凋亡规则的工作才一直只能由我完成——庇护所需要我这样的‘回收机制’，以完成诞生和消亡的完整循环，但在新世界……事物的消亡不应该由一个类似的‘神’来执行，哪怕是留下这个可能性都不行。",
+      "vi": "“Không, cảm ơn lời mời,” người già khẽ lắc đầu, lại xúc một xẻng đất, rồi ngẩng lên bình thản nhìn Duncan. “Ta khác với những ‘người’ khác, cậu hẳn đã nghĩ ra — ta không phải người sống sót từ thế giới cũ, ta là sản phẩm của Đại Hủy Diệt, là một phần của tro bụi nóng bỏng này. Cũng chính vì vậy, công việc xác lập quy luật suy tàn của vạn vật trong thế giới này luôn chỉ có thể do ta thực hiện — nơi trú ẩn cần một ‘cơ chế thu hồi’ như ta để hoàn thành vòng tuần hoàn trọn vẹn giữa sinh và diệt. Nhưng ở thế giới mới… sự suy tàn của vạn vật không nên do một ‘thần’ tương tự thực hiện, ngay cả việc để lại khả năng đó cũng không được."
+    },
+    {
+      "id": 49,
+      "cn": "“诞生自大湮灭的，就留给大湮灭吧。”",
+      "vi": "“Những gì sinh ra từ Đại Hủy Diệt, hãy để lại cho Đại Hủy Diệt.”"
+    },
+    {
+      "id": 50,
+      "cn": "邓肯静默伫立片刻，将又一锹土撒入墓穴中。",
+      "vi": "Duncan im lặng đứng đó một lúc, rồi lại rắc thêm một xẻng đất vào huyệt mộ."
+    },
+    {
+      "id": 51,
+      "cn": "“不感觉遗憾吗？”",
+      "vi": "“Cậu không cảm thấy hối tiếc sao?”"
+    },
+    {
+      "id": 52,
+      "cn": "“不，”老人露出微笑，“我做完了所有该做的事情，在这之后享受永久不被人打扰的安眠，本就是对‘死亡’最大的褒奖。但是对你……我有一句忠告。”",
+      "vi": "“Không,” người già mỉm cười. “Ta đã làm xong mọi việc cần làm. Sau đó, được hưởng giấc ngủ vĩnh cửu không bị ai quấy rầy, vốn là lời khen ngợi lớn nhất dành cho ‘Cái Chết’. Nhưng với cậu… ta có một lời khuyên.”"
+    },
+    {
+      "id": 53,
+      "cn": "邓肯手中的动作停了下来。",
+      "vi": "Động tác trong tay Duncan dừng lại."
+    },
+    {
+      "id": 54,
+      "cn": "“不要轻言牺牲，虽然你可能会觉得这句话不该由我说出口，”老人平静地注视着邓肯的眼睛，“但在你身上，我嗅到了赴死的味道……这味道我很熟悉，可是它不应该出现在你身上。”",
+      "vi": "“Đừng dễ dàng nói về sự hy sinh. Mặc dù cậu có thể nghĩ rằng câu này không nên do ta nói ra,” người già bình thản nhìn vào mắt Duncan. “Nhưng trên người cậu, ta ngửi thấy mùi vị của việc đi tìm cái chết… Mùi này ta rất quen thuộc, nhưng nó không nên xuất hiện trên người cậu.”"
+    },
+    {
+      "id": 55,
+      "cn": "邓肯没有开口，他只是静静地站着。",
+      "vi": "Duncan không lên tiếng, anh chỉ đứng yên lặng."
+    },
+    {
+      "id": 56,
+      "cn": "而在他身旁，并没有那位瘦小老人的身影，也没有第二把铁锹——站在这里的只有他一个人。",
+      "vi": "Và bên cạnh anh, không còn bóng dáng của người già gầy gò ấy, cũng không có chiếc xẻng thứ hai — chỉ có một mình anh đứng ở đây."
+    },
+    {
+      "id": 57,
+      "cn": "死亡之神静静地躺在墓穴中，身体大半已经被泥土掩埋，他平静地闭着眼睛，似乎从很早很早以前，他就已经躺在那里了。",
+      "vi": "Vị thần của Cái Chết nằm yên trong huyệt mộ, phần lớn thân thể đã bị đất vùi lấp. Ông nhắm mắt bình thản, dường như từ rất lâu, rất lâu trước đó, ông đã nằm ở đó rồi."
+    },
+    {
+      "id": 58,
+      "cn": "长久的沉默之后，邓肯弯下腰，继续将泥土撒入墓穴中。",
+      "vi": "Sau một khoảng im lặng dài, Duncan cúi xuống, tiếp tục rắc đất vào huyệt mộ."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": 567,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "13": {
+      "issue": "半透明 dịch là trong suốt một nửa là chưa chính xác, nên dịch là bán trong suốt hoặc trong suốt.",
+      "suggestion": "Trông nó bán trong suốt, có loại có độc, có loại ăn được."
+    },
+    "47": {
+      "issue": "Dịch nhầm tên riêng Lucrèce, bản gốc là 露克蕾西娅 (Lucretia).",
+      "suggestion": "cô Lucretia cũng không thấy"
+    },
+    "48": {
+      "issue": "Lỗi lậm cấu trúc Hán 'trước tiên an ủi'.",
+      "suggestion": "nhưng anh vẫn trấn an Alice đang bất an trước"
+    }
+  }
+}

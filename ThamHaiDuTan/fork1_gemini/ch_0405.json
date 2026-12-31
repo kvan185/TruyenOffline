@@ -1,0 +1,21 @@
+{
+  "id": 405,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "27": {
+      "issue": "Từ 'Lách đi!' dùng không tự nhiên trong ngữ cảnh hô hoán tránh tai nạn giao thông/vật thể rơi.",
+      "suggestion": "Né ra! hoặc Tránh ra!"
+    },
+    "40": {
+      "issue": "Tiếng bật cò súng chưa sát nghĩa với 枪机保险打开 (tiếng mở khóa an toàn/chốt an toàn của súng)",
+      "suggestion": "Tiếng mở chốt an toàn của súng"
+    },
+    "41": {
+      "issue": "Lặp từ 'trong không khí' (không khí quỷ dị trong không khí)",
+      "suggestion": "nhưng bầu không khí quỷ dị không thể qua mắt được giác quan của người lính già"
+    }
+  }
+}

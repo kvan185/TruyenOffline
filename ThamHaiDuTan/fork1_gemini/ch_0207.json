@@ -1,0 +1,25 @@
+{
+  "id": 207,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "8": {
+      "issue": "Cụm 'những luồng nhiệt sóng uốn éo quanh nó' dịch từ '扭曲的热浪' chưa tự nhiên, 'uốn éo' không hợp miêu tả nhiệt lượng.",
+      "suggestion": "những làn sóng nhiệt vặn vẹo quanh nó"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Cụm 'xanh thẳm' chưa sát nghĩa với '幽绿' (lục u u/xanh u ám)",
+      "suggestion": "Hơn chục quả cầu lửa màu xanh u u rực cháy xé ngang không trung..."
+    }
+  }
+}

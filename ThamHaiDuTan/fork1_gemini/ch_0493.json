@@ -1,0 +1,33 @@
+{
+  "id": 493,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "17": {
+      "issue": "Lỗi dịch tên riêng: ‘爱丽丝断头台’ bị dịch thành Đầu Dê Alice.",
+      "suggestion": "Đài Trảm Alice hoặc Máy Chém Alice"
+    },
+    "27": {
+      "issue": "Đại từ bị lẫn lộn: CN nói 'tòa dinh thự và cô' (你身上/你之间的联系), VI dịch thành 'giữa tòa dinh thự và cô ấy'",
+      "suggestion": "Rõ ràng là mối liên hệ giữa tòa dinh thự và cô là mạnh mẽ nhất, thậm chí hai người có lẽ còn mang mối quan hệ ‘tâm ý đồng thể’."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung/Việt lộn xộn trong cụm từ 'kính舷 cửa sổ'",
+      "suggestion": "qua lớp cửa sổ mạn tàu dày cộp"
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi: 'Duncan tự kể cho chính mình' sai nghĩa với gốc '邓肯在上浮过程中向自己讲述的那些事情' (Những chuyện Duncan kể cho cô nghe trong quá trình nổi lên... - người nghe là Agatha)",
+      "suggestion": "Những chuyện mà Duncan kể trong quá trình nổi lên vẫn còn quẩn quanh trong tâm trí..."
+    },
+    "52": {
+      "issue": "Dịch cụm '浅尝辄止' (chỉ dừng lại ở bề ngoài, chưa đi sâu) thành 'nếm thử lý thuyết' là sai nghĩa và cứng nhắc",
+      "suggestion": "cũng chỉ dừng lại ở mức bề nổi đối với lý thuyết..."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 313,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Câu ‘chuyến đi này nên là an toàn’ nghe cứng, rập khuôn theo cấu trúc tiếng Trung.",
+      "suggestion": "Chuyến đi này có lẽ sẽ an toàn."
+    },
+    "19": {
+      "issue": "Lỗi lặp từ ‘Thép Thép Trung tướng’ do dịch thừa.",
+      "suggestion": "‘Trung tướng Sắt’ hoặc ‘Thiết Giáp Trung tướng’ tùy theo từ điển, ở đây đề bài yêu cầu giữ nguyên tên riêng, nhưng từ ‘钢铁’ (cương thiết) bị lặp hai chữ ‘Thép’."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ 'cậu/tôi' ở các câu trước sang 'anh/tôi' ở câu này.",
+      "suggestion": "Cậu ấy bảo kiểu đầu của tôi rất gợi cảm..."
+    },
+    "67": {
+      "issue": "Cụm 'nợ nần của ngươi đã được thanh toán' mang sắc thái hiện đại, chưa ăn nhập với văn phong kỳ ảo/cổ điển.",
+      "suggestion": "Xin mời vào, món nợ của ngươi đã được thanh toán."
+    }
+  }
+}

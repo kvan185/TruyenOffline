@@ -1,0 +1,33 @@
+{
+  "id": 167,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi dịch từ '闭上了嘴巴' (ngậm miệng lại) thành 'bịt miệng', gây sai nghĩa và hành động kỳ quặc.",
+      "suggestion": "Nói xong, anh ngậm miệng lại, đứng lặng lẽ trong vòng ngọn lửa, duy trì khí trường bí ẩn và uy nghiêm."
+    },
+    "20": {
+      "issue": "Đại từ 'mình' không phù hợp với văn phong kể chuyện ngôi thứ ba về Duncan.",
+      "suggestion": "hắn nên để lại một hình ảnh bí ẩn rồi từ tốn rút lui."
+    },
+    "24": {
+      "issue": "Dùng từ 'ác thú vị' (恶趣味) dịch thoát nhưng 'cảm giác thích thú mãnh liệt' làm giảm đi sắc thái quái đản/tinh quái của nhân vật.",
+      "suggestion": "một cảm giác ác ý buồn cười dâng lên trong lòng hắn."
+    },
+    "27": {
+      "issue": "'Sụp đổ ầm ĩ' nghe hơi văn nói và không tự nhiên đối với không gian giấc mơ.",
+      "suggestion": "Giấc mơ ầm ầm sụp đổ, kết nối hoàn toàn đứt đoạn."
+    },
+    "32": {
+      "issue": "Dùng từ '怼' (dồn hết sức/tẩn/húc) bị dịch thành 'dồn hết sức lực' nhưng 'đẩy hết sức bú sữa' hoặc 'dồn hết trăm phần công lực' sẽ giữ được sắc thái văn phong hơn, tuy vậy tạm ổn.",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Cụm 'cô mới cuối cùng thở phào nhẹ nhõm' lạm dụng cấu trúc Hán Việt và lủng củng.",
+      "suggestion": "cô mới thở phào nhẹ nhõm."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 703,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Dịch sót một cụm từ tiếng Trung (四分五裂) bằng cách mở ngoặc đơn chú thích thay vì dịch hoàn chỉnh vào văn bản.",
+      "suggestion": "Lửa linh thể bán trong suốt đang cưỡng ép \"giữ lại\" con thuyền vốn đã tan tành này..."
+    },
+    "11": {
+      "issue": "Dùng từ 'tàu Noah' không phù hợp với văn phong chung của thể loại huyền huyễn/giả tưởng phương Tây (thường giữ nguyên 'Ark' hoặc dịch là 'Hòm Bia' / 'Thuyền Thánh' tùy hệ thống thế giới, tránh dùng từ mang tính Kinh Thánh Do Thái - Cơ Đốc trực diện như Noah nếu bản gốc dùng '方舟').",
+      "suggestion": "...thậm chí cả những con tàu phương舟 của nhà thờ, đều sẽ trở nên nhỏ bé như hạt bụi."
+    },
+    "17": {
+      "issue": "Dùng từ 'phất phơ' miêu tả bóng dáng xuất hiện qua gương là không phù hợp với sắc thái trang trọng, tĩnh lặng của nhân vật Agatha.",
+      "suggestion": "...và ngay giây tiếp theo, bóng dáng Agatha liền hiện lên trong tấm gương ấy: “Tôi đây.”"
+    },
+    "30": {
+      "issue": "Lọt tiếng Anh 'Véu' và 'Véu Vĩnh Cửu' thay vì dịch đúng nghĩa là màn trướng/màn.",
+      "suggestion": "Trong mô hình mà ông Morris vừa hoàn thiện gần đây, cấu trúc ‘màn trướng’ ở biên giới không chỉ phải phong tỏa đồng thời cả thực tại lẫn Linh Giới, mà thậm chí còn có khả năng lan rộng xuống tận Thâm Hải u tối. Hơn nữa, không chỉ là phong tỏa theo không gian… mà theo chiều thời gian, hẳn cũng phải tồn tại một cấu trúc tương tự ‘Màn Trướng Vĩnh Cửu’ để đảm bảo tính toàn vẹn của toàn bộ ‘Nơi Tị Nạn’…"
+    },
+    "45": {
+      "issue": "Lỗi chính tả tên riêng 'Luni' thay vì 'Lunie'.",
+      "suggestion": "Lunie"
+    },
+    "48": {
+      "issue": "Lỗi chính tả tên riêng 'Luni' thay vì 'Lunie'.",
+      "suggestion": "Lunie"
+    }
+  }
+}

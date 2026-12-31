@@ -1,0 +1,45 @@
+{
+  "id": 255,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '循'",
+      "suggestion": "Tirian nương theo tiếng động nhìn sang"
+    },
+    "15": {
+      "issue": "Dùng 'kẻ bán đứng' nghe không mượt trong ngữ cảnh này, nguyên tác chỉ là người máus lẻo/người tố giác.",
+      "suggestion": "Tất nhiên, tôi chưa bao giờ là kẻ đi má lẻo."
+    },
+    "20": {
+      "issue": "Đại từ xưng hô 'nó' chưa phù hợp với ngữ cảnh nhân vật Alice (dù Duncan coi là búp bê nhưng dùng 'nó' ở đây lạnh lùng hơn bản Trung).",
+      "suggestion": "Ban đầu cô ta cứ bám riết không rời, nhưng sau đó tôi phát hiện ra cô ta vẫn có thể dùng được vào vài việc."
+    },
+    "38": {
+      "issue": "Dịch sai nghĩa từ '大海盗' (hải tặc lớn/đại hải tặc) thành 'hải tặc lớn tuổi'.",
+      "suggestion": "Tên đại hải tặc lẩm bẩm một câu, giơ tay định vỗ vỗ vào cái đầu đang choáng váng vì say chim..."
+    },
+    "45": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' (câu 44) sang 'hắn' (câu 45).",
+      "suggestion": "Đổi 'hắn' thành 'anh'."
+    },
+    "49": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'.",
+      "suggestion": "Thống nhất dùng 'anh' cho Tirian."
+    },
+    "52": {
+      "issue": "Đại từ nhảy ngôi.",
+      "suggestion": "Thống nhất dùng 'anh'."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '简直' vào bản dịch.",
+      "suggestion": "Đổi thành 'hệt như'."
+    },
+    "54": {
+      "issue": "Đại từ nhảy ngôi.",
+      "suggestion": "Thống nhất dùng 'anh'."
+    }
+  }
+}

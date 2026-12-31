@@ -1,0 +1,57 @@
+{
+  "id": 243,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "15": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'",
+      "suggestion": "Anh bước về phía xa, cẩn trọng và dè dặt rời xa cánh cửa kia."
+    },
+    "18": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'",
+      "suggestion": "Hắn càng đi càng thận trọng..."
+    },
+    "19": {
+      "issue": "Đại từ nhảy ngôi từ 'anh' sang 'hắn'",
+      "suggestion": "Đột nhiên, anh nhận thấy những dòng chữ hiện ra dưới chân đã thay đổi —"
+    },
+    "30": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh' (các câu trước dùng 'hắn').",
+      "suggestion": "Hắn quay đầu lại, cánh cửa lối vào giờ chỉ còn là một điểm sáng mờ ảo, nhưng vẫn lặng lẽ đứng đó trong bóng tối."
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Chu Minh dứt khoát quay người đi ngược lại — bất kể trong bóng tối sâu thẳm kia còn tồn tại thứ gì, vào khoảnh khắc dòng thông tin hiển thị dưới chân hắn chạm đến giới hạn, hắn đã biết mình không thể tiến thêm bước nào nữa."
+    },
+    "32": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Tốc độ quay về nhanh hơn lúc đi, chẳng mấy chốc hắn đã vượt qua vùng hư vô tăm tối ấy, trở lại trước cánh cửa dẫn đến Tàu Mất Tích..."
+    },
+    "33": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'anh'.",
+      "suggestion": "Bàn tay đặt lên mặt cửa, cảm giác vững chãi truyền đến khiến Chu Minh, người đã lang thang khám phá trong bóng tối suốt một thời gian dài, bỗng thấy một sự an tâm khó tả. Sau đó, hắn hít một hơi nhẹ, bước qua cánh cửa."
+    },
+    "38": {
+      "issue": "Dịch cụm '残破的失乡号' thành 'Tàu Mất Tích Phá Hoại' không suôn sẻ, nên dịch thoát nghĩa hơn.",
+      "suggestion": "Tình huống bất ngờ này khiến anh có chút ngơ ngác, bởi chỉ một giây trước khi bước qua cánh cửa trong bóng tối kia, anh vẫn đang suy tính cách tiếp tục khám phá con \"Tàu Mất Tích đổ nát\" để tìm đường trở về, nào ngờ việc bước qua cánh cửa ở đó lại đưa anh thẳng về thực tại... Quy luật của việc này là gì?"
+    },
+    "39": {
+      "issue": "Dịch cụm '残破失乡号' thành 'Tàu Mất Tích Phá Hoại' chưa mượt.",
+      "suggestion": "Muốn trở về chiều không gian thực tại từ con \"Tàu Mất Tích đổ nát\" nghi là nằm trong Á Không Gian, chỉ cần dùng Cửa Người Mất Tích làm trung chuyển là được sao?"
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凭空' trong câu dịch.",
+      "suggestion": "Cánh thứ ba nằm ở trung tâm đáy tàu, cánh cửa xuất hiện từ hư không, kết nối Á Không Gian với chiều không gian thực tại, có lẽ có thể gọi là 'Cửa Á Không Gian'."
+    },
+    "43": {
+      "issue": "Dịch sai từ '残破的失乡号' (Tàu Mất Tích Phá Hoại thành Tàu Mất Tích Phá Hoại? Ý là Tàu Mất Tích tàn tàn/rách nát).",
+      "suggestion": "Và trên con \"Tàu Mất Tích tàn tàn\", dù là \"Cánh Cửa Cuối Cùng\" dẫn xuống hầm tàu hay \"Cửa Á Không Gian\", các ký hiệu trên khung cửa đều bị xóa sạch."
+    },
+    "44": {
+      "issue": "Dịch sai từ '出口' (lối ra/cửa ra) thành 'xuất'.",
+      "suggestion": "Xét cho cùng, sự \"nhất quán\" này có lẽ ngay từ đầu đã chỉ ra \"lối ra\" thực sự!"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 844,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Đại từ nhảy ngôi: 'vừa đi qua' không chính xác với nghĩa gốc 'tới từ hướng nào' (自己来时的方向), lạm dụng từ 'nhẹ nhàng'.",
+      "suggestion": "Cảm giác chóng mặt thoảng qua cùng sự bất an mơ hồ lại dâng lên. Tại ngã tư cuối cùng trên đường về nhà, Heidi đầy nghi hoặc dừng bước, ngoảnh lại nhìn hướng mình vừa đi tới."
+    },
+    "9": {
+      "issue": "Dịch chưa mượt và có từ ngữ chưa tự nhiên.",
+      "suggestion": "Heidi gật đầu, lịch sự nói cảm ơn rồi thu hồi ánh mắt. Ngay sau đó, cô lại thấy một người lạ mặc áo khoác dài màu xanh bước ra từ màn sương..."
+    },
+    "25": {
+      "issue": "Dùng từ 'chi tiết' không phù hợp ngữ cảnh dịch từ '肢体' (chi thể/tay chân/thân thể quái vật).",
+      "suggestion": "Từ một ngôi nhà gần đó, một bộ phận thể xác khổng lồ bằng máu thịt chui ra."
+    },
+    "31": {
+      "issue": "Cụm 'đã kích hoạt một thứ gì đó' chưa thoát nghĩa chữ '引发了**' (có thể là bạo loạn/hỗn loạn bị che mờ).",
+      "suggestion": "dường như ai đó trong nỗi sợ hãi đã gây ra bạo loạn"
+    },
+    "33": {
+      "issue": "Từ 'vung vẩy' (vung tay múa chân) không hợp khi chạy váy dài. Chữ '抓起' ở đây là túm/nhấc váy lên để chạy.",
+      "suggestion": "Nàng nhấc váy dài lên, chạy qua vài chục mét cuối cùng..."
+    },
+    "38": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'mẹ' sang 'bà' trong cùng một câu nói với người thân.",
+      "suggestion": "Không kịp giải thích nữa, mẹ, mẹ đi với con ngay bây giờ..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

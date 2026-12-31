@@ -1,0 +1,29 @@
+{
+  "id": 332,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "森金人 (Senkin) được dịch thành 'người đàn ông... của bộ tộc Sengim', nhưng thực tế Galoni là nữ (伽罗妮仍然在沉睡着...这位身材高大...女).",
+      "suggestion": "Người đàn bà / Nữ nhân cao lớn, làn da như đá của bộ tộc Sengim tựa vào một góc sofa..."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Lỗi dịch từ '几根' (vài sợi dây/cọng) thành 'mấy cây' do nhầm lẫn với cột đèn ở câu trước.",
+      "suggestion": "Thiếu mấy sợi?"
+    },
+    "49": {
+      "issue": "Dịch '幽邃恶魔' thành 'quỷ dữ' làm giảm đi sắc thái chuyên ngành so với '幽邃圣主' (U Thúy Thánh Chủ) đã được khóa.",
+      "suggestion": "đã đạt đến mức cộng sinh sâu sắc với ác ma U Thúy"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 83,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'khoác áo cà sa màu vàng, khoác thêm y bát màu đỏ' lặp từ 'khoác' và dịch chưa chuẩn '红色袈裟' (màu đỏ là áo cà sa, không phải y bát).",
+      "suggestion": "một vị hòa thượng khoác áo cà sa màu vàng, mặc cà sa đỏ."
+    },
+    "7": {
+      "issue": "Cụm 'sắc lạnh, lạnh lùng' bị lặp từ.",
+      "suggestion": "duy chỉ có đôi mắt sắc bén và lạnh lùng."
+    },
+    "14": {
+      "issue": "Thiếu dấu ngoặc kép đóng ở cuối câu ('断清净”).",
+      "suggestion": "làm sao Thủ tọa lại không nhận ra đó là thức thứ nhất của ‘A Nan Phá Giới Đao Pháp’ – ‘Đoạn Thanh Tịnh’?”"
+    },
+    "23": {
+      "issue": "Dịch nhầm đại từ nhân xưng 'mình' thành tên nhân vật 'Chân Diệu', làm sai lệch hoàn toàn ý nghĩa câu 'thành thật mà nói, nếu đổi lại là mình, cũng sẽ không tin lời giải thích của Chân Diệu...'.",
+      "suggestion": "Thành thật mà nói, nếu đổi lại là bản thân, hắn cũng sẽ không tin lời giải thích này, nhưng lúc này chỉ có thể cố chấp biện hộ."
+    },
+    "24": {
+      "issue": "Thiếu dấu ngoặc kép đóng mở chính xác cho tên bí tịch, đồng thời lỗi đánh máy đặt nhầm vị trí dấu ngoặc kép.",
+      "suggestion": "“Tu luyện Kim Chung Tráo thì có liên quan gì đến ‘A Nan Phá Giới Đao Pháp’ chứ?”"
+    },
+    "26": {
+      "issue": "Cụm từ 'kinh nghiệm thân cận' dịch sai nghĩa từ '亲身经历' (trải nghiệm bản thân / thân tự trải qua).",
+      "suggestion": "vì là bản thân trực tiếp trải qua, nên vô cùng chi tiết."
+    },
+    "31": {
+      "issue": "Cụm từ 'buông đao sát' hơi trúc trắc, không thuận tai bằng thành ngữ quen thuộc 'buông dao đồ tể'.",
+      "suggestion": "buông dao đồ tể, ắt có thể lập địa thành Phật."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Cụm từ 'quà tặng từ trời' mang sắc thái hiện đại, lọt tiếng Việt mang phong cách meme/internet, không hợp văn phong tiên hiệp.",
+      "suggestion": "Ý của ông, Mạnh Kỳ nghe hiểu rõ ràng, có lẽ là một cao thủ Ngoại Cảnh tu luyện độc công nào đó đã vớ được món hời lớn từ trên trời rơi xuống."
+    },
+    "57": {
+      "issue": "Dùng từ '尤不得' trong ngữ cảnh này bị cứng, '尤不得他不紧张' nghĩa là 'không thể không căng thẳng', nhưng dịch '尤不得' thành 'Dưới áp lực như vậy, hắn không thể không' lặp nghĩa và trúc trắc.",
+      "suggestion": "Dưới áp lực lớn nhường ấy, sao hắn có thể không căng thẳng cho được."
+    }
+  }
+}

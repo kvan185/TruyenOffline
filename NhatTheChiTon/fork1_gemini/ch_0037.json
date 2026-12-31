@@ -1,0 +1,73 @@
+{
+  "id": 37,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 11,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '凛然' trong câu.",
+      "suggestion": "Chính khí lẫm liệt"
+    },
+    "4": {
+      "issue": "Dùng từ 'ám sát' (暗杀) chưa chuẩn xác cho tình huống đối đầu công khai, chính diện.",
+      "suggestion": "tập kích"
+    },
+    "13": {
+      "issue": "Dùng từ 'hào phóng' (慷慨) ở đây không hợp nghĩa tiếng Việt, '慷慨赴死' là hiên ngang/anh dũng chịu chết.",
+      "suggestion": "hiên ngang chịu chết"
+    },
+    "21": {
+      "issue": "Lỗi dịch từ: '脸如金纸' (mặt vàng như nghệ/giấy vàng) nhưng VI dịch 'mặt đỏ như giấy vàng'",
+      "suggestion": "mặt vàng như nghệ"
+    },
+    "26": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc 'khang khái激昂'",
+      "suggestion": "khảng khái sục sôi"
+    },
+    "27": {
+      "issue": "Dịch thô '榆木脑袋' thành 'đầu óc gỗ sồi' không hợp ngữ cảnh kiếm hiệp",
+      "suggestion": "đầu gỗ / đầu óc cứng nhắc"
+    },
+    "32": {
+      "issue": "Câu 'thầm tự mắng mình một câu' chưa chuẩn nghĩa của '腹诽' (thầm phỉ nhổ/oán trách)",
+      "suggestion": "thầm oán trách"
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '激昂'",
+      "suggestion": "sục sôi"
+    },
+    "36": {
+      "issue": "Dính từ convert: 'mười phần'; Lọt chữ Trung Quốc '劲力'",
+      "suggestion": "kình lực"
+    },
+    "39": {
+      "issue": "Dịch sai từ lót '呵呵' (cười trừ/cười khổ) thành 'Hừ'",
+      "suggestion": "ha ha"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

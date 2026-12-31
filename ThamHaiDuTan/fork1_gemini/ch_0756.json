@@ -1,0 +1,37 @@
+{
+  "id": 756,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "7": {
+      "issue": "Bị sót tiếng Trung 'Ta在对自己低语'",
+      "suggestion": "Nó đang thì thầm với chính mình"
+    },
+    "20": {
+      "issue": "Từ '致敬' dịch thành 'chào mừng' chưa chính xác trong ngữ cảnh này, nên dịch là 'bày tỏ lòng kính trọng' hoặc 'chào hỏi'.",
+      "suggestion": "Tàu Mất Tích đang phát tín hiệu bày tỏ lòng kính trọng… chỉ có vậy thôi."
+    },
+    "21": {
+      "issue": "Cụm ' bằng mắt liếc' nghe rất văn nói và kỳ cục trong văn học.",
+      "suggestion": "nhưng cảm giác ấy nhanh chóng bị cắt ngang: bằng khóe mắt, bà nhận ra bóng dáng con tàu lớn trong màn sương dày đang tăng tốc rời đi."
+    },
+    "30": {
+      "issue": "Cụm 'giữa sáu biển' không thoát nghĩa của '六海里' (sáu hải lý).",
+      "suggestion": "...vượt qua ranh giới sáu hải lý... Họ đang gọi từ cõi trần, hãy đi tìm Họ..."
+    },
+    "32": {
+      "issue": "Từ 'cầu tàu' dùng sai, đây là khu vực điều khiển lái tàu ('舰桥' là đài chỉ huy/buồng lái).",
+      "suggestion": "đài chỉ huy từng sạch sẽ sáng bóng giờ đã trở thành đống đổ nát mục ruỗng..."
+    },
+    "38": {
+      "issue": "So sánh '粗哑的像砂石摩擦一样' dịch 'đá cuội cọ xát' chưa đúng với '砂石' (cát sỏi/đá dăm).",
+      "suggestion": "giọng khàn đặc như tiếng cát sỏi cọ xát: “Thuyền trưởng, chào mừng trở lại con tàu—trông có vẻ ngài vẫn chưa đến lúc nghỉ hưu.”"
+    },
+    "44": {
+      "issue": "Từ 'Kéo' chưa sát nghĩa với '让' (làm cho/khiến cho)",
+      "suggestion": "Làm cho con tàu này di chuyển"
+    }
+  }
+}

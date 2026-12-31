@@ -1,0 +1,65 @@
+{
+  "id": 179,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 4,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '显得'",
+      "suggestion": "nhưng quá mức lại显得 phô trương -> nhưng quá mức lại phô trương"
+    },
+    "13": {
+      "issue": "Lỗi chính tả tên riêng '太垩子' và '九指神捕'; Lỗi chính tả tên người 'Niệm Vấn'",
+      "suggestion": "Niệm Vấn -> Nhiếp Vấn"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '狼狈'",
+      "suggestion": "cũng không quá狼狈 -> cũng không quá chật vật"
+    },
+    "19": {
+      "issue": "Dịch cứng câu tục ngữ '青出于蓝而胜于蓝'",
+      "suggestion": "chưa đến mức xanh hơn xanh mà vượt hơn xanh -> chưa đến mức thanh xuất vu lam nhi thăng vu lam (hoặc: vượt qua cả sư phụ của hắn)"
+    },
+    "21": {
+      "issue": "Dịch Hán Việt cứng nhắc 'một kiến như cố'",
+      "suggestion": "tâm giao ý hợp"
+    },
+    "22": {
+      "issue": "Cụm từ 'kéo kéo' nghe chưa mượt, lạc phong cách",
+      "suggestion": "niềm nở kéo tay"
+    },
+    "24": {
+      "issue": "Thiếu động từ trong câu 'đến Lục soái câu này'",
+      "suggestion": "chuyển lời này của ta đến Lục soái"
+    },
+    "33": {
+      "issue": "Dịch 'đắc được chân tuý' chưa tự nhiên, 'rối của Ma Hậu' hơi lủng củng",
+      "suggestion": "đạt tới chân tủy... rối lót dạ / khôi lỗi của Ma Hậu"
+    },
+    "38": {
+      "issue": "Giữ nguyên từ Hán Việt 'thần hướng'",
+      "suggestion": "hướng ngoại / hướng về"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' trong câu dịch.",
+      "suggestion": "Mạnh Kỳ hơi sững người, liền tỉnh ngộ: “Hữu Tướng muốn đích thân đi nghênh đón thiếu chủ tộc Giang?”"
+    },
+    "46": {
+      "issue": "Cụm 'một lão giả rộng áo lớn tay' lậm cấu trúc và sai ngữ pháp tiếng Việt (宽袍大袖的老者).",
+      "suggestion": "từ xa đã thấy Lục Quan, Ba Đồ cùng một vị lão giả tay áo rộng thùng thình bước lên thuyền nhỏ, hướng về phía bờ bên kia."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Còn sót từ tiếng Trung '扫地' chưa dịch.",
+      "suggestion": "chỉ cần sơ sẩy một chút là thất bại, danh tiếng quét sạch, cho nên, ngay cả khi mọi chuyện suôn sẻ, thời gian cũng đủ để Hữu Tướng đi và về."
+    },
+    "49": {
+      "issue": "Lỗi chính tả '洛水中垩央' bên bản Trung lọt vào bản dịch thành '洛水中垩央' hoặc lỗi gõ phím 'định cư/neo đậu giữa dòng sông Lạc'.",
+      "suggestion": "Mạnh Kỳ và La Thắng Y tìm một con thuyền nhỏ khác, neo đậu giữa dòng sông Lạc, nhìn Hữu Tướng, Lục Quan và Ba Đồ dừng lại ở cửa sau của một tiểu viện đá xanh."
+    },
+    "61": {
+      "issue": "若有所思地道 dịch thành 'trầm ngâm nói' bị lặp từ 'trầm ngâm' với câu 60 (trầm ngâm nói).",
+      "suggestion": "'La Thắng Y như có điều suy nghĩ nói' hoặc 'La Thắng Y vừa suy nghĩ vừa nói'."
+    }
+  }
+}

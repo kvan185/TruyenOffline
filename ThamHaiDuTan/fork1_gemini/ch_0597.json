@@ -1,0 +1,21 @@
+{
+  "id": 597,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "18": {
+      "issue": "Lỗi chính tả ký tự lạ '游**'",
+      "suggestion": "những đốm sáng lang thang ấy"
+    },
+    "25": {
+      "issue": "CN gốc có từ bị lỗi hiển thị '游**' (thường là 游荡), bản dịch dùng từ 'nàng' chưa khớp vì đoạn trước nói về vầng sáng vô tính hoặc chưa rõ giới tính, nhưng quan trọng hơn là dịch 'vầng sáng ấy gọi tên nàng lần này đến lần khác' bị sai chủ ngữ và nghĩa so với '那光芒一遍遍地呼唤着' (vầng sáng ấy gọi lên từng tiếng một / kêu gọi liên tục).",
+      "suggestion": "Vầng sáng ấy cứ lặp đi lặp lại tiếng gọi, những luồng ánh sáng trôi dạt quanh buồng lái rồi tụ lại..."
+    },
+    "48": {
+      "issue": "Cụm 'thế giới đã hủy diệt này' nghe cứng, nên dịch thoát nghĩa hơn là 'thế giới đã lụi tàn này' hoặc 'thế giới đã bị hủy diệt này'.",
+      "suggestion": "Ngươi không thuộc về thế giới đã lụi tàn này—trên người ngươi vẫn còn sức sống, trong khi thế giới này đã rất lâu không còn dấu hiệu của sự sống."
+    }
+  }
+}

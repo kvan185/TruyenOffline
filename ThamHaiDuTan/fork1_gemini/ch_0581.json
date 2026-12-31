@@ -1,0 +1,41 @@
+{
+  "id": 581,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Thiếu từ do lỗi OCR tiếng Trung (từ **); Trật tự từ chưa mượt",
+      "suggestion": "Rabbit buồn chán quá trên tàu... -> Rabbit ở trên tàu chán chết đi được..."
+    },
+    "8": {
+      "issue": "Đại từ và cách xưng hô hơi lỏng lẻo",
+      "suggestion": "Tạm thời không cần cậu -> Tạm thời chưa cần đến ngươi / Tạm thời không có việc của ngươi"
+    },
+    "11": {
+      "issue": "Thiếu từ do lỗi OCR tiếng Trung (từ **)",
+      "suggestion": "trở lại giường -> trở lại trên giường"
+    },
+    "14": {
+      "issue": "Dịch sai nghĩa từ '不耐烦' (thiếu kiên nhẫn, số sốt ruột) thành 'bất nhẫn'",
+      "suggestion": "vẻ mặt hơi bất nhẫn vì đã chờ quá lâu -> vẻ mặt hơi thiếu kiên nhẫn vì phải chờ lâu"
+    },
+    "21": {
+      "issue": "Cụm 'sinh không bằng tử' là từ Hán Việt gượng gạo, bản gốc '生无可恋' nghĩa là không còn gì lưu luyến cuộc đời/chán chường.",
+      "suggestion": "chán đời"
+    },
+    "36": {
+      "issue": "Cụm 'vào tối sau khi đã phản ứng lại' dịch rối nghĩa và sai trật tự so với gốc '在反应过来之后愣头愣脑地问自己一句' (sau khi hoàn hồn sẽ ngẩn ngơ hỏi một câu).",
+      "suggestion": "sau khi hoàn hồn vẫn sẽ ngẩn ngơ hỏi anh một câu tối nay muốn ăn gì..."
+    },
+    "43": {
+      "issue": "Đại từ nhảy ngôi: Duncan là nam nhưng bản dịch dùng ‘Anh có thử kiểm tra...’ khi Fanna (nữ) đang báo cáo với Duncan (hoặc ngược lại, nhầm lẫn ngôi xưng giữa hai người).",
+      "suggestion": "“Ý cậu là... Cậu có thử kiểm tra trạng thái tinh thần sâu hơn của những người đó không?”"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

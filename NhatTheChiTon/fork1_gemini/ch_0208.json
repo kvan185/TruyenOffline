@@ -1,0 +1,117 @@
+{
+  "id": 208,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 7,
+  "flagged_count": 27,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch 'Cái, cái này... cần thiết sao?' lủng củng và dùng từ Hán Việt chưa mượt.",
+      "suggestion": "“Cái, cái này... có cần thiết vậy không?”"
+    },
+    "2": {
+      "issue": "Lỗi dùng từ 'thấp đầu hơn một bậc' (không tự nhiên trong tiếng Việt) và 'thâm hậu' (không hợp với phong cách tả vị thế gia chủ).",
+      "suggestion": "thấp hơn hắn một bậc, dường như hắn mới là gia chủ thực sự, là người uy nghiêm, trầm ổn, nắm giữ cục diện."
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '恨不得', 'trưởng phòng' (nhầm lẫn với 长房 - chi trưởng/phòng trưởng), và 'chủ tâm cốt' (chủ tâm cốt là gì? phải là chủ tâm cốt/cột sống tinh thần?).",
+      "suggestion": "trong nhà có hạn, sau khi Đường Nhị gia tiếp quản đại quyền, dù có lôi kéo thế lực chi trưởng, nhưng cũng cần bố trí tâm phúc của mình, nên khó tránh khỏi việc một bộ phận lớn tộc nhân phụ thuộc vào chi trưởng bị tổn hại lợi ích hoặc cảm thấy sẽ bị lạnh nhạt trong tương lai. Đúng lúc họ đầy bụng oán thán hoặc lo lắng nhưng không có chủ tâm cốt để hình thành hợp lực, một khi thấy đích trưởng tử, Nhị thiếu gia trở về, người nhà của chi trưởng trở về, đương nhiên họ trở nên táo bạo, trở nên hung hăng, hận không thể ngay lập tức giành lại những thứ đã mất."
+    },
+    "10": {
+      "issue": "Dùng 'trong trưởng phòng và các phòng khác' là sai nghĩa của 长房 (chi trưởng).",
+      "suggestion": "mà trong chi trưởng và các chi khác, những người sẵn lòng ủng hộ đích trưởng tử đâu chỉ có mười người?"
+    },
+    "12": {
+      "issue": "Lỗi 'Đường Cảnh nhỏ', 'thế gia chủ' (sai cấu trúc từ), còn sót chữ Hán 恨不得 ở câu 13.",
+      "suggestion": "chỉ cần tiểu tử Đường Cảnh giơ tay hô một tiếng, lập tức có thể biến mình thành một “đại gia chủ” thế đơn lực cô..."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Dùng từ 'hệ thống trực tiếp' nghe giống thuật ngữ cơ khí/công nghệ hơn là gia tộc võ hiệp.",
+      "suggestion": "không phải hệ thống trực hệ thì khấu trừ nửa năm tiền lương và dược liệu, đan dược; hệ trực hệ thì phế bỏ võ công, đày đến trang viên làm tạp dịch."
+    },
+    "22": {
+      "issue": "Dịch sai từ '长房' (trưởng phòng - ý chỉ chi trưởng trong gia tộc) thành 'trưởng phòng'.",
+      "suggestion": "Đường Thù là trưởng lão, tính tình vốn chẳng được hiền lành. Bình thường ắt tích tụ không ít oán hận, giờ đây tất cả đều bộc phát, cộng thêm thế lực của chi trưởng phụ họa, thanh thế vô cùng kinh người."
+    },
+    "27": {
+      "issue": "Thiếu vế dịch '不待其他说话' (Không đợi người khác nói thêm / Không đợi người khác lên tiếng).",
+      "suggestion": "Không đợi người khác lên tiếng, Mạnh Kỳ hơi ngẩng đầu, với tư thái của gia chủ đưa ra quyết định..."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '竟' chưa được dịch thành tiếng Việt.",
+      "suggestion": "Sau khi thân hình cao lớn hơn, hắn bỗng có cảm giác uy nghiêm cường hãn..."
+    },
+    "31": {
+      "issue": "Dịch sai '长房' thành 'trưởng phòng'.",
+      "suggestion": "Đường Minh Nguyệt ra hiệu cho những người thân cận thuộc chi trưởng, để họ đứng ra nói chuyện."
+    },
+    "32": {
+      "issue": "Dịch sai '长房' thành 'trưởng phòng'.",
+      "suggestion": "“Đúng vậy, ai biết các ngươi có phải một bọn không? Chúng ta chỉ tin Nhị thiếu gia, Nhị thiếu gia là đích tử của chi trưởng, là gia chủ tương lai, lời của hắn, chúng ta tin!”"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán; Lọt cụm từ tiếng Trung '简直唯唯诺诺' chưa được dịch vào câu.",
+      "suggestion": "Chuyện đã định đoạt, cho đến lúc này, Đường Nhị gia và Đường Thất gia mới thầm thấy không đúng, vừa rồi sao lại biến Đường tiểu tử thành gia chủ thế này? Hai người bọn họ quả thực chỉ biết vâng dạ, khác nào đang cầu xin!"
+    },
+    "43": {
+      "issue": "Lỗi trật tự từ và dịch thô vị trí '唐家祖宗祠堂内' và '长房'.",
+      "suggestion": "Ầm một tiếng, bên trong từ đường tổ tông Đường gia náo nhiệt như muốn bùng nổ. Tộc nhân phụ thuộc đại phòng cuồng hỉ kích động, Nhị thiếu gia nhanh như vậy đã muốn bảo vệ bọn họ rồi sao?"
+    },
+    "44": {
+      "issue": "Dịch thô '长房嫡子' thành 'đích tử của trưởng phòng'.",
+      "suggestion": "Không hổ là đích tử đại phòng!"
+    },
+    "45": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Dịch nhầm '唐小二' thành 'Đường Nhị tiểu' (nhân vật là nam).",
+      "suggestion": "Đường Tiểu Nhị, ngươi có ý gì?"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Lạm dụng từ Hán Việt 'tùy ý vọng vi' và 'lượng dung người'.",
+      "suggestion": "Nếu ngươi không nói ra được, thì đó là Nhị thúc ngươi lấy thế hiếp người, công tư không phân, càn quấy làm càn, không có lòng bao dung người khác!"
+    },
+    "51": {
+      "issue": "Câu văn lủng củng, lạm dụng cấu trúc Hán.",
+      "suggestion": "Theo tiếng quát hỏi của hắn, thế lực đại phòng càng thêm sục sôi. Trong từ đường tổ tông vang lên một mảnh tiếng thảo phạt Đường Nhị gia, làm nền cho Mạnh Kỳ dường như đang đại diện cho cả gia tộc."
+    },
+    "52": {
+      "issue": "Dịch sai '唐小二' và '血脉鉴别'.",
+      "suggestion": "Giận đến mức tay phải run rẩy, run rẩy chỉ vào Mạnh Kỳ: “Đường Tiểu Nhị, ngươi, ngươi muốn đoạt quyền! Đừng quên, ngươi còn chưa làm kiểm tra huyết mạch!”"
+    },
+    "53": {
+      "issue": "Lỗi dịch '我是有一个言而有信的人' (ta là một người nói lời giữ lời).",
+      "suggestion": "“Nhị thúc, ta là một kẻ nói lời giữ lời, cũng là người rất có kiên nhẫn.” Mạnh Kỳ chắp tay sau lưng nhìn xà nhà."
+    },
+    "56": {
+      "issue": "Dịch sai '唐小二'.",
+      "suggestion": "Đường Tiểu Nhị rốt cuộc muốn làm gì?"
+    },
+    "59": {
+      "issue": "Câu quá dài, lạm dụng từ Hán Việt (tiền xe chi giám, quyền lực điều chỉnh).",
+      "suggestion": "Thế lực đại phòng lập tức hiểu ra, bắt đầu hùa theo Mạnh Kỳ. Rút kinh nghiệm đau thương từ Đường Nhị gia, khi Đường Thất gia điều chỉnh quyền lực chắc chắn sẽ phải chiếu cố bọn họ. Nếu hắn không chịu, hoặc giống như Đường Nhị gia... dù sao vẫn còn Bát gia, Thập Tam gia, không nhất thiết phải là hắn. Tâm phúc của Đường Thất gia cùng người các phòng khác cũng ngửi thấy mùi cơ hội, liền nhao nhao hô hào đồng tình với đề nghị của Mạnh Kỳ, chỉ có phe cánh Đường Nhị gia là mặt cắt không còn giọt máu."
+    },
+    "60": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Thành ngữ 'Thế đạo hơn người' dịch sai nghĩa của '形势比人强' (Tình thế ép người / Thế yếu hơn người).",
+      "suggestion": "Tình thế ép người"
+    },
+    "62": {
+      "issue": "Giữ nguyên hán việt 'Đệ kính nhi bất từ' nghe cứng nhắc trong ngữ cảnh này.",
+      "suggestion": "Đệ xin cung kính không bằng tuân mệnh."
+    },
+    "67": {
+      "issue": "Dịch '长房势力' thành 'thế lực trưởng phòng' là sai nghĩa (长房 ở đây chỉ đại phòng / chi trưởng trong gia tộc).",
+      "suggestion": "thế lực đại phòng"
+    }
+  }
+}

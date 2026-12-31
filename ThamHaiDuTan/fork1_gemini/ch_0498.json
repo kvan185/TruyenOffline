@@ -1,0 +1,21 @@
+{
+  "id": 498,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 3,
+  "flagged_count": 3,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '执着' trong câu dịch.",
+      "suggestion": "quá bận tâm / quá chấp nhất"
+    },
+    "31": {
+      "issue": "Còn sót dấu '**'; Lọt ký tự thô `**` chưa được dịch.",
+      "suggestion": "Thay thế dấu `**` bằng từ ngữ phù hợp trong tiếng Việt như 'cựa quậy' hoặc bỏ qua nếu là lỗi định dạng từ nguồn."
+    },
+    "32": {
+      "issue": "Còn sót dấu '**'; Lọt ký tự thô `**` chưa được dịch.",
+      "suggestion": "Thay thế dấu `**` bằng từ ngữ phù hợp."
+    }
+  }
+}

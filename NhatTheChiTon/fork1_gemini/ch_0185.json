@@ -1,0 +1,61 @@
+{
+  "id": 185,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy chữ Hán trong bản dịch (chữ 拙 để nguyên chưa dịch và lỗi font từ Nóng bỏng)",
+      "suggestion": "Chương 36: Khôn khéo thành vụng về"
+    },
+    "1": {
+      "issue": "Dịch nhầm tên điện (勤政殿 là Cần Chính Điện, không phải Cẩn Chính Điện)",
+      "suggestion": "Cần Chính Điện"
+    },
+    "13": {
+      "issue": "Từ 'đánh trúng' chưa mượt bằng 'đập trúng' hoặc 'nện trúng'",
+      "suggestion": "nện trúng"
+    },
+    "22": {
+      "issue": "Lỗi lặp từ 'thiên địa giữa trời đất'",
+      "suggestion": "trong mắt thủ lĩnh thị vệ, giữa thiên địa dường như chỉ còn duy nhất một quyền này!"
+    },
+    "23": {
+      "issue": "Dịch thô cấu trúc Hán Việt '沉胯开声'",
+      "suggestion": "Thủ lĩnh thị vệ trầm thân hít khí, xoắn eo vung cánh..."
+    },
+    "26": {
+      "issue": "Từ 'liêm trụ' dịch không chuẩn nghĩa của 梁柱 (xà nhà, cột nhà)",
+      "suggestion": "mũi chân điểm vào xà nhà, lao thẳng lên tường thành..."
+    },
+    "29": {
+      "issue": "Sai nghĩa từ 扔住 (ném và móc/bám chặt)",
+      "suggestion": "...Mạnh Kỳ đã động, phi trảo vung lên, móc chặt vào mái hiên..."
+    },
+    "36": {
+      "issue": "Dịch thô cụm 敲山震虎 (đả thảo kinh xà / đánh cỏ động rắn)",
+      "suggestion": "...đến lúc đó, bất kể là búng viên đá, hay đánh cỏ động rắn, đều có cách thực hiện..."
+    },
+    "37": {
+      "issue": "Lỗi lọt từ 'chích' (一刺 dịch thành một chích)",
+      "suggestion": "Lách đến trước mặt hai tên thị vệ, Mạnh Kỳ đâm một kiếm xiêu vẹo, hoàn toàn vi phạm yếu quyết kiếm pháp."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Cụm từ 'nuôi cấy/hạ đối thủ yếu' không chính xác bằng nghĩa 'vùi dập lính té riu/đồ tể gà con' vốn ám chỉ việc dùng võ công cao để hành hạ kẻ yếu.",
+      "suggestion": "Độc Cô Cửu Kiếm quả là bâm sát côn trùng/bắt nạt lính lát..."
+    },
+    "52": {
+      "issue": "Dịch nhầm '邪劫冰阙各自摆出一个姿势' khiến Tà Kiếp và Băng Khuyết hóa thành 'mỗi người đều đưa ra một tư thế'.",
+      "suggestion": "Tà Kiếp và Băng Khuyết từng cái hoạnh định thế tấn công, tinh thần phóng ra..."
+    },
+    "65": {
+      "issue": "Dịch thiếu động từ '得到了' (đạt được/có được).",
+      "suggestion": "“Hắn đã có được di vật của Thánh Tôn..."
+    }
+  }
+}

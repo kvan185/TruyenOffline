@@ -1,0 +1,33 @@
+{
+  "id": 492,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Dịch sai cụm '断头台' (Đoạn Đầu Đài) thành 'Đầu Đuôi'.",
+      "suggestion": "đổi 'Đầu Đuôi' thành 'Đoạn Đầu Đài'"
+    },
+    "32": {
+      "issue": "Cụm 'vết lõm lồi lõm' lặp từ lồi/lõm không tự nhiên.",
+      "suggestion": "đổi thành 'những vết gồ ghề'"
+    },
+    "34": {
+      "issue": "Cụm 'vết lõm lồi lõm' lặp từ lồi/lõm không tự nhiên.",
+      "suggestion": "đổi thành 'Những vết gồ ghề đó'"
+    },
+    "38": {
+      "issue": "Cụm 'dường như đang quay đi quay lại, lặp đi lặp lại' Hơi rườm rà và lặp nghĩa (quay đi quay lại + lặp đi lặp lại).",
+      "suggestion": "đổi thành 'vẫn văng vẳng lặp lại không dứt'"
+    },
+    "41": {
+      "issue": "Bố cục mệnh đề bị lủng củng và dịch chưa thoát ý đoạn '湮灭教徒那本极有可能隐藏着历史真相的《亵渎之书》中记载'.",
+      "suggestion": "Trong cuốn *Sách Khi Nhục* của giáo phái Diệt Vong — nơi rất có thể ẩn chứa sự thật lịch sử — có ghi chép rằng Thời Đại Biển Sâu bắt đầu sau khi nhân loại bình an vượt qua Đêm Dài thứ ba, và thế giới cũng tồn tại đến tận ngày nay kể từ đó."
+    }
+  }
+}

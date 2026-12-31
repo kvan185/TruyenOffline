@@ -1,0 +1,29 @@
+{
+  "id": 670,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm '风车' (chong chóng) thành 'diều giấy'",
+      "suggestion": "trong tay cầm những chiếc chong chóng đủ màu sắc"
+    },
+    "6": {
+      "issue": "Dịch thừa 'Há miệng... ơ...' cho từ '哈欠' (ngáp)",
+      "suggestion": "Shirley ngáp dài một cái..."
+    },
+    "15": {
+      "issue": "Xưng hô đột ngột chuyển thành 'em' thay vì 'tôi' như các câu trước",
+      "suggestion": "Nina lẩm bẩm... trước đó tôi còn định mời cô Fanna thử..."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán chưa dịch: 'biến đổi翻天覆 địa'",
+      "suggestion": "Trải qua những biến đổi trời lở đất / biến đổi long trời lở đất"
+    },
+    "39": {
+      "issue": "Dịch sai nghĩa từ '亵渎原型' (nguyên mẫu báng bổ/mạo phạm thành 'nguyên mẫu khiếm nhã')",
+      "suggestion": "nguyên mẫu báng bổ"
+    }
+  }
+}

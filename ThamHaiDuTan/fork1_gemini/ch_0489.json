@@ -1,0 +1,41 @@
+{
+  "id": 489,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 4,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai từ '揉了揉眉心' (xoa huyệt thái dương / xoa mi tâm) thành 'chớp mắt trước, anh xoa nhẹ giữa hai lông mày'.",
+      "suggestion": "Một lát sau, Duncan đưa tay xoa nhẹ mi tâm trước, cảm nhận một cảm xúc kỳ quái dâng lên trong lòng, nỗi bất an ấy cứ dai dẳng không tan."
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '凑' trong câu 'cô凑 lại gần hỏi'.",
+      "suggestion": "\"Thuyền trưởng,\" Alice chớp mắt đầy tò mò sau khi thấy phản ứng của Duncan, cô xích lại gần hỏi, \"Sao ngài không nói gì vậy? Em nói sai điều gì sao?\""
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '既然' trong câu 'nhưng既然 thuyền trưởng đã khen như vậy'.",
+      "suggestion": "Cô không biết tại sao thuyền trưởng đột nhiên khen mình có \"trí tuệ\", thậm chí còn không nghĩ đến việc mình có thể có trí tuệ, nhưng hễ thuyền trưởng đã khen như vậy, thì chắc chắn đó là điều đáng vui mừng."
+    },
+    "34": {
+      "issue": "Dùng từ 'áo khoác' cho '衣服' (quần áo bình thường) không chính xác, gây hiểu lầm ngữ cảnh.",
+      "suggestion": "Đổi thành 'quần áo' hoặc 'lớp áo'."
+    },
+    "39": {
+      "issue": "Dùng từ 'Áo khoác' cho '衣服' (y phục/áo) là sai nghĩa gốc.",
+      "suggestion": "Đổi thành 'Phần áo' hoặc 'Áo'."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Cụm 'và đang đi, một cảm giác' lậm cấu trúc, diễn đạt tiếng Việt không tự nhiên.",
+      "suggestion": "Đi được nửa đường, một cảm giác quen thuộc bỗng dâng lên trong lòng Duncan."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 792,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 7,
+  "flagged_count": 9,
+  "flagged": {
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '迎面' chưa dịch.",
+      "suggestion": "Nhưng đột nhiên, ý thức đang vui vẻ chảy xiết của Alice cảm nhận được một lực cản ập tới..."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu dịch",
+      "suggestion": "Đổi '总觉得 có một bóng đen...' thành 'cứ có cảm giác có một bóng đen...'"
+    },
+    "44": {
+      "issue": "Đại từ nhân xưng và sắc thái chưa đúng (爱丽丝 là con gái, 阿加莎 là nữ)",
+      "suggestion": "Đổi 'Có kiểu đi lại ngang ngược như anh không?' thành 'Có kiểu đi lại ngang ngược như cậu thế à?' hoặc 'như cô thế à?'"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Đổi '…嘿嘿.' thành '…Hắc hắc.'"
+    },
+    "49": {
+      "issue": "Lỗi ngữ pháp 'với chuyên nghiệp của một cựu quản gia'",
+      "suggestion": "Đổi thành 'với tác phong chuyên nghiệp của một cựu quản gia'"
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung trong câu dịch",
+      "suggestion": "Đổi 'nhưng总觉得…' thành 'nhưng cứ thấy…'"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Đổi '总觉得?' thành 'Cứ thấy?'"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung",
+      "suggestion": "Đổi '…卧槽!' thành '…ĐM!' hoặc '…Vãi chưởng!'"
+    }
+  }
+}

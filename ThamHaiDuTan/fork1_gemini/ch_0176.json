@@ -1,0 +1,45 @@
+{
+  "id": 176,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Trật tự trạng ngữ chỉ thời gian lọt giữa câu gây ngắt quãng không tự nhiên: 'giải thích nhỏ giọng'.",
+      "suggestion": "Nina nhỏ giọng giải thích:"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '总' vào bản dịch.",
+      "suggestion": "Nina sững sờ nhìn Duncan, cô luôn cảm thấy chú mình bỗng trở nên hơi kỳ lạ"
+    },
+    "16": {
+      "issue": "Dùng 'quầy tính' chưa tự nhiên bằng 'quầy hàng' hoặc 'tủ quầy' trong bối cảnh tiệm đồ cổ.",
+      "suggestion": "ném bừa chiếc cặp sách lên quầy,"
+    },
+    "17": {
+      "issue": "Đại từ xưng hô 'tôi - cô' đột ngột xuất hiện giữa hai chú cháu (trong khi các câu khác dùng 'chú - con').",
+      "suggestion": "“……Thật ra chú thấy ngay cả việc đẩy xe, con cũng cần phải học lại từ đầu,” Duncan nhìn vẻ vụng về của Nina, vừa buồn cười vừa bất lực thở dài một hơi, rồi bước tới đỡ lấy tay lái, “Nhưng nhìn vẻ mặt mong chờ của con, hay là lên xe trước đi — Chú sẽ giữ xe cho con, con hãy thử cảm nhận việc đạp chân và thăng bằng khi xe đang di chuyển.”"
+    },
+    "19": {
+      "issue": "Đại từ xưng hô chưa đồng bộ với câu 17 sau khi sửa.",
+      "suggestion": "“Được rồi, được rồi, con cứ tin chú là được……”"
+    },
+    "22": {
+      "issue": "Dịch sai '头戴矮礼帽' (đội mũ phớt tròn thấp/mũ bowler) thành 'mũ lưỡi trai thấp'.",
+      "suggestion": "Đội mũ phớt thấp"
+    },
+    "24": {
+      "issue": "Dịch '平凡的家庭日常' thành 'sinh hoạt gia đình và tầm thường' là sai nghĩa từ 平凡 (bình thường) và cứng nhắc.",
+      "suggestion": "sinh hoạt gia đình bình dị và ấm áp"
+    },
+    "34": {
+      "issue": "Nhảy đại từ: Morris là 'ông lão' ở các câu trước, sang câu này VI đổi thành 'Anh'.",
+      "suggestion": "Ông ấy thì thầm..."
+    },
+    "47": {
+      "issue": "Dịch cụm '在“睁开”自己那双曾受赐福的双眼的情况下' thành 'khi đôi mắt từng được ban phước ấy \"mở ra\"' làm lệch nghĩa gốc (lúc đó mắt anh ta vốn dĩ đang mở và đang dùng năng lực quan sát, không phải vừa mở mắt ra).",
+      "suggestion": "anh từ từ quay đầu, cuối cùng dưới tình trạng mở to đôi mắt từng được ban phước ấy mà nhìn thấy phương hướng phát ra âm thanh."
+    }
+  }
+}

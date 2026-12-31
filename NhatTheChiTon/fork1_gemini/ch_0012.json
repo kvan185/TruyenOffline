@@ -1,0 +1,85 @@
+{
+  "id": 12,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 3,
+  "flagged_count": 19,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ tiếng Anh '金星' trong câu văn tiếng Việt.",
+      "suggestion": "trước mắt đom đóm lóe lên"
+    },
+    "9": {
+      "issue": "Cụm '案上之鱼肉' dịch là 'miếng mồi trên bàn' chưa chuẩn ngữ cảnh võ hiệp, đúng ra là cá trên thớt.",
+      "suggestion": "trở thành con cá mặc sức cho tiểu tăng mặc tình chém thớt"
+    },
+    "13": {
+      "issue": "Câu 'Lộn quyền đánh chết lão sư phụ' dịch sát nghĩa đen, văn phong kiếm hiệp thường dùng câu tục ngữ quyền cước tương đương.",
+      "suggestion": "\"Quyền cước loạn đả đánh chết sư phụ già...\""
+    },
+    "19": {
+      "issue": "Dùng sai chữ Hán-Việt '著' (捂著 - ôm che).",
+      "suggestion": "Trình Vĩnh ôm lấy cánh tay trái"
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Dịch chưa sát sắc thái '一脸无辜' (mặt đầy vẻ vô tội) và 'ại hạ' (bên Trung không xưng xưng tại hạ trong ngữ cảnh này).",
+      "suggestion": "Mạnh Kỳ mang vẻ mặt vô tội đối diện với ánh mắt phẫn nộ của hắn, dường như cũng hiểu được sự thay đổi vừa rồi, cố ý nói: “Xin lỗi, phản ứng của ta quá chậm, để các hạ thất vọng rồi.”"
+    },
+    "24": {
+      "issue": "Dịch '与小和尚一起被杀，我也是笑死的' thành 'dù có bị tiểu hòa thượng này giết cùng, ta cũng sẽ cười chết' là sai nghĩa (Tiểu hòa thượng bị giết chứ không phải giết Giang Chỉ Vi).",
+      "suggestion": "“Ha ha.” Giang Chỉ Vi ôm bụng, cười đến mức sắp co giật, ta biết ngay sẽ thế này! Ha ha, dù có chết cùng tiểu hòa thượng, ta cũng cười chết mất!"
+    },
+    "26": {
+      "issue": "Cụm từ 'sinh tử phân' Hán Việt sốngượng.",
+      "suggestion": "hiểu rằng sắp tới là chuyện sống còn."
+    },
+    "28": {
+      "issue": "Lỗi chính tả 'vô梳理' sót chữ.",
+      "suggestion": "vẫn chưa thể thu liễm chân khí đang hỗn loạn."
+    },
+    "29": {
+      "issue": "Giữ nguyên thuật ngữ võ học 'không thủ nhập bạch nhận' (tay không bắt dao bạch khí) thay vì dịch thô.",
+      "suggestion": "dường như muốn dùng tay không bắt dao."
+    },
+    "31": {
+      "issue": "Cụm 'đã bị chưởng hạ rồi' lậm Hán ngữ.",
+      "suggestion": "thì có lẽ Mạnh Kỳ đã mất mạng dưới chưởng của hắn rồi."
+    },
+    "35": {
+      "issue": "Lỗi 'đồng quy với tận' sai thành ngữ.",
+      "suggestion": "vẻ như muốn đồng quy vu tận với Trình Vĩnh."
+    },
+    "40": {
+      "issue": "Cụm từ 'hở hang' không phù hợp với ngữ cảnh võ hiệp (đang nói về sơ hở/cơ thể để lộ sơ hở).",
+      "suggestion": "hở lớn sơ hở hoặc lộ sơ hở lớn"
+    },
+    "41": {
+      "issue": "Cụm 'đầu mặt người và y phục' bị thừa chữ 'người' và dịch chưa mượt.",
+      "suggestion": "khắp đầu mặt và y phục"
+    },
+    "43": {
+      "issue": "Cụm 'đánh bại' chưa sát nghĩa với '杀掉' (giết chết/tiêu diệt) ở vế sau, và 'đạo' ở cuối câu chưa được dịch thoát nghĩa.",
+      "suggestion": "Mình lại bị một tiểu tăng chỉ biết chém bừa chém càn như vậy lừa gạt, để rồi bị một kẻ võ công tầm thường như thế giết chết sao?"
+    },
+    "45": {
+      "issue": "Dùng từ 'a' cuối câu thoại mang cảm giác hiện đại/lậm convert.",
+      "suggestion": "ta biết quyền pháp mà! Ngốc rồi chứ!"
+    },
+    "50": {
+      "issue": "Từ 'huấn luyện' mang màu sắc hiện đại (quân đội/cảnh sát), ngữ cảnh giang hồ thế gia nên dùng từ phù hợp hơn.",
+      "suggestion": "được dạy dỗ / truyền thụ kinh nghiệm"
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Tên riêng '戚姐姐' (Tịch tỷ tỷ) dịch nhầm thành 'tỷ tỷ Tịch', trật tự từ nhân xưng có vấn đề trong tiếng Việt.",
+      "suggestion": "Đổi 'tỷ tỷ Tịch' thành 'Tịch tỷ tỷ'."
+    }
+  }
+}

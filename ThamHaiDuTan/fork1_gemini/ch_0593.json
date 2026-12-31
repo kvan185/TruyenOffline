@@ -1,0 +1,25 @@
+{
+  "id": 593,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 3,
+  "flagged_count": 4,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung chưa dịch",
+      "suggestion": "Đổi '趁时' thành 'tranh thủ' hoặc 'nhân lúc'"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '莫名的'",
+      "suggestion": "Đổi thành 'nỗi buồn mơ hồ' hoặc 'nỗi buồn khó tả'."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '总觉得'",
+      "suggestion": "Đổi thành 'luôn có cảm giác' hoặc 'luôn cảm thấy'."
+    },
+    "47": {
+      "issue": "Cụm 'căng thẳng toàn thân cơ bắp' bị lậm cấu trúc Trung Quốc, đọc lủng củng.",
+      "suggestion": "Cô vừa căng cứng toàn thân, chú ý đến phương hướng..."
+    }
+  }
+}
