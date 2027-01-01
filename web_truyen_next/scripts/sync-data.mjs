@@ -2,6 +2,7 @@
 /**
  * Optional deploy helper: copies ../<Novel>/web_export/ and ../kho_tu_dien_han_viet/
  * into web_truyen_next/data/ so the Next.js app can be deployed standalone (e.g. Vercel).
+ * Uses incremental mtime + size check so syncing 2,500+ chapter JSONs is near-instant.
  * Never modifies files in ../DaoQuyDiTien/ or ../kho_tu_dien_han_viet/.
  */
 import fs from 'fs';
@@ -23,7 +24,28 @@ function toSlug(input) {
     .replace(/^-+|-+$/g, '');
 }
 
+/**
+ * Copy file incrementally: skip if target exists with matching size and mtime >= source mtime.
+ * Returns true if copied, false if skipped.
+ */
+function copyIfChanged(srcPath, destPath) {
+  const srcStat = fs.statSync(srcPath);
+  try {
+    const destStat = fs.statSync(destPath);
+    if (destStat.size === srcStat.size && destStat.mtimeMs >= srcStat.mtimeMs) {
+      return false;
+    }
+  } catch {
+    // destination does not exist yet
+  }
+  fs.copyFileSync(srcPath, destPath);
+  return true;
+}
+
 let syncedNovels = 0;
+let totalCopied = 0;
+let totalSkipped = 0;
+
 for (const entry of fs.readdirSync(repoRoot, { withFileTypes: true })) {
   if (!entry.isDirectory() || entry.name.startsWith('.')) continue;
   const exportDir = path.join(repoRoot, entry.name, 'web_export');
@@ -35,11 +57,21 @@ for (const entry of fs.readdirSync(repoRoot, { withFileTypes: true })) {
   const destDir = path.join(targetNovels, slug);
   fs.mkdirSync(destDir, { recursive: true });
 
+  let copied = 0;
+  let skipped = 0;
   for (const file of fs.readdirSync(exportDir)) {
     if (!file.endsWith('.json')) continue;
-    fs.copyFileSync(path.join(exportDir, file), path.join(destDir, file));
+    if (copyIfChanged(path.join(exportDir, file), path.join(destDir, file))) {
+      copied++;
+    } else {
+      skipped++;
+    }
   }
-  console.log(`Synced novel "${manifest.novel}" (${manifest.chapters?.length ?? 0} chapters) -> data/novels/${slug}`);
+  totalCopied += copied;
+  totalSkipped += skipped;
+  console.log(
+    `Synced novel "${manifest.novel}" (${manifest.chapters?.length ?? 0} chapters: +${copied} copied, ${skipped} unchanged) -> data/novels/${slug}`
+  );
   syncedNovels++;
 }
 
@@ -49,10 +81,12 @@ if (fs.existsSync(dictSource)) {
   for (const file of ['hanviet.json', 'unihan_hanviet.json', 'full_char_dict.json']) {
     const src = path.join(dictSource, file);
     if (fs.existsSync(src)) {
-      fs.copyFileSync(src, path.join(targetDict, file));
-      console.log(`Synced dictionary -> data/dict/${file}`);
+      const changed = copyIfChanged(src, path.join(targetDict, file));
+      if (changed) {
+        console.log(`Synced dictionary -> data/dict/${file}`);
+      }
     }
   }
 }
 
-console.log(`Done. Synced ${syncedNovels} novel(s).`);
+console.log(`Done. Synced ${syncedNovels} novel(s) (${totalCopied} copied, ${totalSkipped} skipped unchanged).`);

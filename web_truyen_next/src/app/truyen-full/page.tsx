@@ -1,36 +1,54 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
-import { getAllStories } from '@/lib/database';
+import { getAllNovels } from '@/lib/novels';
+import NovelShelfCard from '@/components/NovelShelfCard';
 
-export default function FilterPage() {
-  const stories = getAllStories();
+export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: 'Truyện Song Ngữ Full (Hoàn Thành)',
+  description:
+    'Danh sách tiểu thuyết song ngữ Trung – Việt đã dịch hoàn thành đủ chương, khớp 1-đối-1 từng đoạn, hỗ trợ nghe TTS và đọc offline.',
+  alternates: { canonical: '/truyen-full' },
+};
+
+export default function FullNovelsPage() {
+  const allNovels = getAllNovels();
+  const fullNovels = allNovels.filter((n) => n.isCompleted);
 
   return (
-    <div className="container" style={{ minHeight: '800px', marginTop: '20px' }}>
-      <div className="title-list">
-        <h2>Danh Sách Truyện Đã Hoàn Thành (CSDL)</h2>
+    <main className="shell catalog-page">
+      <nav className="breadcrumb-line" aria-label="Breadcrumb">
+        <Link href="/">Trang chủ</Link>
+        <span>/</span>
+        <span>Truyện Full</span>
+      </nav>
+
+      <div className="catalog-head">
+        <h1>Truyện Song Ngữ Đã Hoàn Thành (Full)</h1>
+        <p className="muted-tag">
+          Hiện có <strong>{fullNovels.length}</strong> bộ truyện đã hoàn tất trọn bộ
+        </p>
       </div>
 
-      <div style={{ marginTop: '20px' }}>
-        {stories.map(st => (
-          <div key={st.slug} style={{ display: 'flex', gap: '20px', padding: '15px 0', borderBottom: '1px dashed #ccc' }}>
-            <img src={st.cover} alt={st.title} style={{ width: '80px', height: '115px', objectFit: 'cover', borderRadius: '4px' }} />
-            <div>
-              <h3 style={{ fontSize: '18px', margin: '0 0 6px 0', fontWeight: 'bold' }}>
-                <Link href={`/${st.slug}`} style={{ color: '#006aff' }}>
-                  {st.title} <span style={{ fontSize: '14px', color: '#d97706', fontWeight: 'normal' }}>({st.original_title})</span>
-                </Link>
-              </h3>
-              <div style={{ fontSize: '13px', color: '#777', marginBottom: '8px' }}>
-                Tác giả: <strong>{st.author} ({st.original_author})</strong> • Thể loại: <strong>{st.category}</strong> • Số chương: <strong>{st.chapters_count.toLocaleString()}</strong>
-              </div>
-              <p style={{ fontSize: '13px', color: '#555', margin: 0 }}>
-                {st.desc_vi}
-              </p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
+      {fullNovels.length === 0 ? (
+        <div className="empty-box">
+          <p style={{ margin: '0 0 12px' }}>
+            Các bộ truyện hiện đang được biên dịch hoàn thiện. Bạn có thể xem toàn bộ tủ truyện tại
+            trang chủ.
+          </p>
+          <Link href="/" className="btn-primary">
+            ← Xem toàn bộ tủ truyện ({allNovels.length})
+          </Link>
+        </div>
+      ) : (
+        <div className="novel-grid">
+          {fullNovels.map((novel) => (
+            <NovelShelfCard key={novel.slug} novel={novel} />
+          ))}
+        </div>
+      )}
+    </main>
   );
 }

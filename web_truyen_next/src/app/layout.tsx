@@ -8,13 +8,41 @@ import AntiScrapingGuard from '@/components/AntiScrapingGuard';
 import { getAllNovels } from '@/lib/novels';
 import '@/styles/globals.css';
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:8088';
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'Truyện Song Ngữ Trung – Việt | Đọc & Nghe Tiểu Thuyết',
     template: '%s | Truyện Song Ngữ',
   },
   description:
-    'Đọc và nghe tiểu thuyết song ngữ Trung–Việt khớp 1-đối-1 từng đoạn. Hỗ trợ 3 chế độ đọc, Lật trang E-Reader, Kho Offline, bấm chữ Hán tra Pinyin + Hán–Việt + nghĩa, nghe TTS song ngữ tối ưu máy yếu.',
+    'Đọc và nghe tiểu thuyết song ngữ Trung–Việt khớp 1-đối-1 từng đoạn. Hỗ trợ 3 chế độ đọc, Lật trang E-Reader, Kho Offline, bấm chữ Hán tra Pinyin + Hán–Việt + nghĩa, Sổ từ vựng và nghe TTS song ngữ tối ưu máy yếu.',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'vi_VN',
+    url: '/',
+    siteName: 'Truyện Song Ngữ Trung – Việt',
+    title: 'Truyện Song Ngữ Trung – Việt | Đọc & Nghe Tiểu Thuyết',
+    description:
+      'Đọc và nghe tiểu thuyết song ngữ Trung–Việt khớp 1-đối-1 từng đoạn. Tra từ Hán–Việt tức thì, Sổ từ vựng Anki, Lật trang E-Reader và nghe TTS song ngữ.',
+    images: [
+      {
+        url: '/covers/dao-quy-di-tien.jpg',
+        alt: 'Truyện Song Ngữ Trung – Việt',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Truyện Song Ngữ Trung – Việt | Đọc & Nghe Tiểu Thuyết',
+    description:
+      'Đọc và nghe tiểu thuyết song ngữ Trung–Việt khớp 1-đối-1 từng đoạn, tra từ Hán–Việt & nghe TTS song ngữ.',
+    images: ['/covers/dao-quy-di-tien.jpg'],
+  },
   manifest: '/manifest.webmanifest',
   icons: {
     icon: '/icon.svg',

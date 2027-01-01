@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { toSlug } from './slug';
 
 export interface ChapterMeta {
   id: number;
@@ -41,6 +42,7 @@ export interface NovelSummary {
   description: string;
   genres: string[];
   status: string;
+  isCompleted: boolean;
   chapterCount: number;
   totalExpected?: number;
   firstChapterId: number;
@@ -55,6 +57,7 @@ export interface NovelDetail extends NovelSummary {
 }
 
 interface ExtraNovelMeta {
+  author?: string;
   description: string;
   genres: string[];
   status: string;
@@ -82,18 +85,19 @@ const NOVEL_EXTRA_META: Record<string, ExtraNovelMeta> = {
     accentColor: '#0f4c5c',
     cover: '/covers/tham-hai-du-tan.jpg',
   },
+  'nhat-the-chi-ton': {
+    author: 'Ái Tiềm Thủy Đích Ô Tặc',
+    description:
+      'Mạnh Kỳ xuyên không vào Thiếu Lâm Tự thời loạn thế, bất ngờ bị cuốn vào Không gian Lục Đạo Luân Hồi đầy kỳ ngộ và sinh tử khảo nghiệm. Từ tiểu hòa thượng mang danh Lôi Đao Cuồng Tăng, hắn từng bước tung hoành chư thiên vạn giới, vấn đỉnh Bỉ Ngạn. Bản dịch song ngữ Trung–Việt khớp 1-đối-1 từng đoạn.',
+    genres: ['Tiên Hiệp', 'Võ Hiệp', 'Huyền Huyễn', 'Vô Hạn Lưu'],
+    status: 'Đang dịch chuẩn v3',
+    totalExpected: 1398,
+    accentColor: '#1e3a5f',
+    cover: '/covers/nhat-the-chi-ton.jpg',
+  },
 };
 
-export function toSlug(input: string): string {
-  return input
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'd')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
+export { toSlug } from './slug';
 
 interface CacheEntry<T> {
   mtimeMs: number;
@@ -225,20 +229,27 @@ function loadNovelDetailFromDir(slug: string, exportDir: string): NovelDetail | 
   if (!raw || !raw.novel || !Array.isArray(raw.chapters)) return null;
 
   const sortedChapters = [...raw.chapters].sort((a, b) => a.id - b.id);
+  const chapterCount = sortedChapters.length;
+  const totalExpected = raw.total_expected ?? extra?.totalExpected;
+  const isCompleted = Boolean(totalExpected && chapterCount >= totalExpected);
+  const status = isCompleted
+    ? 'Hoàn thành'
+    : raw.status || extra?.status || 'Đang cập nhật';
 
   const detail: NovelDetail = {
     slug,
     novel: raw.novel,
     original: raw.original || '',
-    author: raw.author || 'Đang cập nhật',
+    author: raw.author || extra?.author || 'Đang cập nhật',
     description:
       raw.description ||
       extra?.description ||
       `Đọc và nghe truyện song ngữ Trung–Việt "${raw.novel}" với bản dịch căn chỉnh 1-đối-1 từng đoạn.`,
     genres: raw.genres && raw.genres.length > 0 ? raw.genres : extra?.genres || ['Song Ngữ', 'Tiểu Thuyết'],
-    status: raw.status || extra?.status || 'Đang cập nhật',
-    chapterCount: sortedChapters.length,
-    totalExpected: raw.total_expected ?? extra?.totalExpected,
+    status,
+    isCompleted,
+    chapterCount,
+    totalExpected,
     firstChapterId: sortedChapters[0]?.id ?? 1,
     lastChapterId: sortedChapters[sortedChapters.length - 1]?.id ?? 1,
     accentColor: extra?.accentColor || '#8c4a1c',
@@ -264,6 +275,24 @@ export function getAllNovels(): NovelSummary[] {
   }
 
   return list.sort((a, b) => b.chapterCount - a.chapterCount);
+}
+
+export function getAllGenres(novels?: NovelSummary[]): { slug: string; name: string; count: number }[] {
+  const source = novels ?? getAllNovels();
+  const map = new Map<string, { slug: string; name: string; count: number }>();
+  for (const n of source) {
+    for (const g of n.genres) {
+      const s = toSlug(g);
+      if (!s) continue;
+      const existing = map.get(s);
+      if (existing) {
+        existing.count += 1;
+      } else {
+        map.set(s, { slug: s, name: g, count: 1 });
+      }
+    }
+  }
+  return Array.from(map.values()).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'vi'));
 }
 
 export function getNovelBySlug(slug: string): NovelDetail | null {

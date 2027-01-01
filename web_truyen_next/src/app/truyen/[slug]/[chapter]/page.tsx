@@ -24,6 +24,8 @@ import ChapterReaderClient from '@/components/ChapterReaderClient';
 
 export const dynamic = 'force-dynamic';
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:8088';
+
 export async function generateMetadata({
   params,
 }: {
@@ -37,9 +39,41 @@ export async function generateMetadata({
   const chapter = getChapterData(slug, chapId);
   if (!chapter) return { title: `${novel.novel} – Không tìm thấy chương ${chapId}` };
 
+  const titleText = `${chapter.title_vi} – ${novel.novel}`;
+  const descText = `Đọc & nghe song ngữ Trung–Việt ${chapter.title_vi}${
+    chapter.title_cn ? ` (${chapter.title_cn})` : ''
+  } của truyện ${novel.novel}${novel.original ? ` (${novel.original})` : ''}.`;
+  const canonicalPath = `/truyen/${novel.slug}/${chapter.id}`;
+
   return {
-    title: `${chapter.title_vi} – ${novel.novel}`,
-    description: `Đọc & nghe song ngữ Trung–Việt ${chapter.title_vi} (${chapter.title_cn}) của truyện ${novel.novel} (${novel.original}).`,
+    title: titleText,
+    description: descText,
+    alternates: {
+      canonical: canonicalPath,
+    },
+    openGraph: {
+      type: 'article',
+      locale: 'vi_VN',
+      url: canonicalPath,
+      title: titleText,
+      description: descText,
+      ...(novel.cover
+        ? {
+            images: [
+              {
+                url: novel.cover,
+                alt: `Ảnh bìa ${novel.novel}`,
+              },
+            ],
+          }
+        : {}),
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: titleText,
+      description: descText,
+      ...(novel.cover ? { images: [novel.cover] } : {}),
+    },
   };
 }
 
@@ -110,19 +144,75 @@ export default async function ChapterPage({
   const { prev, next } = getAdjacentChapters(novel.chapters, chapId);
   const safeChapter = access.allowed ? chapter : { ...chapter, paragraphs: [] };
 
+  const novelUrl = `${SITE_URL}/truyen/${novel.slug}`;
+  const chapterUrl = `${novelUrl}/${chapter.id}`;
+  const coverUrl = novel.cover ? `${SITE_URL}${novel.cover}` : undefined;
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        headline: `${chapter.title_vi} – ${novel.novel}`,
+        ...(chapter.title_cn ? { alternativeHeadline: chapter.title_cn } : {}),
+        author: {
+          '@type': 'Person',
+          name: novel.author,
+        },
+        isPartOf: {
+          '@type': 'Book',
+          name: novel.novel,
+          url: novelUrl,
+        },
+        inLanguage: ['vi', 'zh'],
+        url: chapterUrl,
+        ...(coverUrl ? { image: coverUrl } : {}),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Trang chủ',
+            item: SITE_URL,
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: novel.novel,
+            item: novelUrl,
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: chapter.title_vi,
+            item: chapterUrl,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
-    <ChapterReaderClient
-      novelSlug={novel.slug}
-      novelTitle={novel.novel}
-      novelOriginal={novel.original}
-      novelAuthor={novel.author}
-      novelCover={novel.cover}
-      chapter={safeChapter}
-      prevChapter={prev}
-      nextChapter={next}
-      totalChapters={novel.chapterCount}
-      lockedAccess={access.allowed ? null : access}
-      lockedRealmTitle={cultivation.fullTitle}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <ChapterReaderClient
+        novelSlug={novel.slug}
+        novelTitle={novel.novel}
+        novelOriginal={novel.original}
+        novelAuthor={novel.author}
+        novelCover={novel.cover}
+        chapter={safeChapter}
+        prevChapter={prev}
+        nextChapter={next}
+        totalChapters={novel.chapterCount}
+        lockedAccess={access.allowed ? null : access}
+        lockedRealmTitle={cultivation.fullTitle}
+      />
+    </>
   );
 }

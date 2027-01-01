@@ -23,26 +23,32 @@ export default function ContinueReadingBanner() {
         <span className="muted-tag">Lưu trên trình duyệt</span>
       </div>
       <div className="continue-grid">
-        {recent.map((item) => (
-          <Link
-            key={item.slug}
-            href={`/truyen/${item.slug}/${item.chapterId}`}
-            className="continue-card"
-            prefetch={true}
-          >
-            <div className="continue-meta">
-              <span className="continue-novel">{item.novelTitle}</span>
-              {item.originalTitle && (
-                <span className="continue-cn">{item.originalTitle}</span>
-              )}
-            </div>
-            <div className="continue-chapter">{item.chapterTitle}</div>
-            <div className="continue-foot">
-              <span>Tiến độ chương: {Math.round(item.scrollPct)}%</span>
-              <span className="continue-cta">Đọc tiếp →</span>
-            </div>
-          </Link>
-        ))}
+        {recent.map((item) => {
+          const pct = Math.min(100, Math.max(0, Math.round(item.scrollPct || 0)));
+          return (
+            <Link
+              key={item.slug}
+              href={`/truyen/${item.slug}/${item.chapterId}`}
+              className="continue-card"
+              prefetch={true}
+            >
+              <div className="continue-meta">
+                <span className="continue-novel">{item.novelTitle}</span>
+                {item.originalTitle && (
+                  <span className="continue-cn">{item.originalTitle}</span>
+                )}
+              </div>
+              <div className="continue-chapter">{item.chapterTitle}</div>
+              <div className="continue-progress-track" aria-hidden="true">
+                <div className="continue-progress-fill" style={{ width: `${pct}%` }} />
+              </div>
+              <div className="continue-foot">
+                <span>Tiến độ chương: {pct}%</span>
+                <span className="continue-cta">Đọc tiếp →</span>
+              </div>
+            </Link>
+          );
+        })}
       </div>
     </section>
   );

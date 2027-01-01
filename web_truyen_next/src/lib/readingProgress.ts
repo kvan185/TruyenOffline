@@ -106,11 +106,16 @@ export function loadReaderSettings(): ReaderSettings {
       parsed.engine === 'page' || parsed.engine === 'scroll'
         ? parsed.engine
         : DEFAULT_READER_SETTINGS.engine;
+    const normalizedTtsMode: TtsLangMode =
+      parsed.ttsMode === 'vi' || parsed.ttsMode === 'zh' || parsed.ttsMode === 'zh-vi'
+        ? parsed.ttsMode
+        : DEFAULT_READER_SETTINGS.ttsMode;
     return {
       ...DEFAULT_READER_SETTINGS,
       ...parsed,
       mode: normalizedMode,
       engine: normalizedEngine,
+      ttsMode: normalizedTtsMode,
       fontSize: Math.min(28, Math.max(15, Number(parsed.fontSize) || DEFAULT_READER_SETTINGS.fontSize)),
       lineHeight: Math.min(2.2, Math.max(1.4, Number(parsed.lineHeight) || DEFAULT_READER_SETTINGS.lineHeight)),
       dimmerLevel: Math.min(65, Math.max(0, Number(parsed.dimmerLevel) || 0)),

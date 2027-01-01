@@ -15,12 +15,20 @@ import {
   ReaderSettings,
   ReaderTheme,
   ReadingMode,
+  TtsLangMode,
   applyDisplayPrefsToDocument,
   getNovelProgress,
   loadReaderSettings,
   saveNovelProgress,
   saveReaderSettings,
 } from '@/lib/readingProgress';
+import {
+  VocabEntry,
+  isWordSaved,
+  loadVocabList,
+  removeVocabEntry,
+  saveVocabEntry,
+} from '@/lib/vocabBook';
 import {
   getCachedChapterIds,
   getChapterFromVault,
@@ -43,6 +51,11 @@ const PageTurnReader = dynamic(() => import('./PageTurnReader'), {
   loading: () => (
     <div className="ereader-loading-box">Đang căn trang E-Reader...</div>
   ),
+});
+
+const VocabBookDrawer = dynamic(() => import('./VocabBookDrawer'), {
+  ssr: false,
+  loading: () => null,
 });
 
 interface DictWordEntry {
@@ -91,6 +104,7 @@ interface ChapterReaderClientProps {
 }
 
 const TTS_CONTINUE_KEY = 'to_tts_auto_continue';
+const STUDY_TIP_DISMISSED_KEY = 'to_study_tip_dismissed_v1';
 const MAX_DICT_MEM_CACHE = 200;
 const MAX_TOC_MEM_CACHE = 10;
 
@@ -319,7 +333,7 @@ export default function ChapterReaderClient({
   // Per-paragraph peek state when hideViInBilingual is active
   const [revealedVi, setRevealedVi] = useState<Record<number, boolean>>({});
 
-  // Study mode dictionary state
+  // Study mode dictionary & Sổ từ vựng state
   const [selectedSpan, setSelectedSpan] = useState<{
     paraIdx: number;
     start: number;
@@ -327,6 +341,10 @@ export default function ChapterReaderClient({
   } | null>(null);
   const [dictResult, setDictResult] = useState<DictLookupResponse | null>(null);
   const [dictLoading, setDictLoading] = useState(false);
+  const dictCardRef = useRef<HTMLElement | null>(null);
+  const [vocabEntries, setVocabEntries] = useState<VocabEntry[]>([]);
+  const [showVocabDrawer, setShowVocabDrawer] = useState(false);
+  const [studyTipDismissed, setStudyTipDismissed] = useState(true);
 
   // TTS state
   const [ttsPlaying, setTtsPlaying] = useState(false);
@@ -408,22 +426,49 @@ export default function ChapterReaderClient({
     };
   }, [tocItems, chapFilter, chapter.id, chapWindowBefore, chapWindowAfter]);
 
-  // 1. Load saved settings & subscribe to external changes
+  // 1. Load saved settings, vocab notebook, study tip state & subscribe to external changes
   useEffect(() => {
     const loaded = loadReaderSettings();
     setSettings(loaded);
     applyDisplayPrefsToDocument(loaded);
+    setVocabEntries(loadVocabList());
+    try {
+      setStudyTipDismissed(localStorage.getItem(STUDY_TIP_DISMISSED_KEY) === '1');
+    } catch {
+      setStudyTipDismissed(false);
+    }
     setHydrated(true);
 
     const onExternalSettings = () => {
       const next = loadReaderSettings();
       setSettings(next);
     };
+    const onVocabChanged = () => {
+      setVocabEntries(loadVocabList());
+    };
     window.addEventListener('reader-settings-changed', onExternalSettings);
+    window.addEventListener('vocab-book-changed', onVocabChanged);
     return () => {
       window.removeEventListener('reader-settings-changed', onExternalSettings);
+      window.removeEventListener('vocab-book-changed', onVocabChanged);
     };
   }, []);
+
+  // Dismiss dictionary popover cleanly on outside click/tap
+  useEffect(() => {
+    if (!dictResult && !dictLoading) return;
+    const onOutsidePointer = (e: PointerEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+      if (dictCardRef.current && dictCardRef.current.contains(target)) return;
+      if (target.closest('.para-cn')) return;
+      setDictResult(null);
+      setSelectedSpan(null);
+      setDictLoading(false);
+    };
+    document.addEventListener('pointerdown', onOutsidePointer);
+    return () => document.removeEventListener('pointerdown', onOutsidePointer);
+  }, [dictResult, dictLoading]);
 
   // Sync data-page-mode & chrome visibility on <html> when Page-Turn Engine is active
   useEffect(() => {
@@ -922,9 +967,7 @@ export default function ChapterReaderClient({
       } | null => {
         if (paraIdx < 0 || paraIdx >= chapter.paragraphs.length) return null;
         const p = chapter.paragraphs[paraIdx];
-        const curMode = settingsRef.current.mode;
-        const mode: 'vi' | 'zh' | 'zh-vi' =
-          curMode === 'vi' ? 'vi' : curMode === 'cn' ? 'zh' : 'zh-vi';
+        const mode: TtsLangMode = !hasChinese ? 'vi' : settingsRef.current.ttsMode;
 
         const cnText = (p.cn || '').trim();
         const viText = (p.vi || '').trim();
@@ -1159,11 +1202,11 @@ export default function ChapterReaderClient({
         synth.speak(utter);
       };
 
-      const curMode = settingsRef.current.mode;
+      const mode: TtsLangMode = !hasChinese ? 'vi' : settingsRef.current.ttsMode;
       const initialPhase: 'zh' | 'vi' =
-        curMode === 'vi'
+        mode === 'vi'
           ? 'vi'
-          : curMode === 'cn'
+          : mode === 'zh'
           ? 'zh'
           : startPhaseOverride || 'zh';
       speakStep(Math.max(0, startIdx), initialPhase);
@@ -1173,6 +1216,7 @@ export default function ChapterReaderClient({
       chapter.paragraphs,
       chapter.title_vi,
       cleanupAudioElement,
+      hasChinese,
       navigateToChapter,
       nextChapter,
       novelOriginal,
@@ -1181,6 +1225,21 @@ export default function ChapterReaderClient({
       offlineReaderMode,
       voices,
     ]
+  );
+
+  // Switch independent TTS language mode and immediately apply if actively speaking
+  const handleTtsModeChange = useCallback(
+    (nextMode: TtsLangMode) => {
+      settingsRef.current = { ...settingsRef.current, ttsMode: nextMode };
+      updateSettings({ ttsMode: nextMode });
+      if (ttsPlaying && !ttsPaused) {
+        speakFromParagraph(
+          ttsActiveIdx >= 0 ? ttsActiveIdx : 0,
+          nextMode === 'vi' ? 'vi' : 'zh'
+        );
+      }
+    },
+    [updateSettings, ttsPlaying, ttsPaused, ttsActiveIdx, speakFromParagraph]
   );
 
   // Switch voice and immediately apply to active speech if currently reading that language
@@ -1355,6 +1414,7 @@ export default function ChapterReaderClient({
         setDictResult(null);
         setSelectedSpan(null);
         setShowSettingsDrawer(false);
+        setShowVocabDrawer(false);
       }
     };
     window.addEventListener('keydown', onKeyDown);
@@ -1497,6 +1557,10 @@ export default function ChapterReaderClient({
   }, [dictResult, dictLoading]);
 
   const effectiveMode: ReadingMode = !hasChinese && settings.mode !== 'vi' ? 'vi' : settings.mode;
+  const effectiveTtsMode: TtsLangMode = !hasChinese ? 'vi' : settings.ttsMode;
+  const isCurrentWordSaved = Boolean(
+    dictResult?.matchedWord && isWordSaved(dictResult.matchedWord, vocabEntries)
+  );
   const isUsingDeviceVoice =
     settings.viVoice.startsWith('native:') && settings.zhVoice.startsWith('native:');
 
@@ -1511,7 +1575,7 @@ export default function ChapterReaderClient({
     <div
       className={`reader-page ${showTtsDock ? 'has-tts-dock' : ''} ${
         isPageMode ? 'is-page-mode' : ''
-      }`}
+      } ${dictResult || dictLoading ? 'has-dict-card' : ''}`}
     >
       {/* Night Dimmer Eye-Comfort Overlay (0 GPU cost, pointer-events: none) */}
       {settings.dimmerLevel > 0 && !blackoutMode && (
@@ -1739,6 +1803,18 @@ export default function ChapterReaderClient({
               title="Nghe đọc TTS song ngữ"
             >
               🔊 <span className="hide-sm">{ttsPlaying ? 'Đang đọc' : 'Nghe'}</span>
+            </button>
+            <button
+              type="button"
+              className={`bar-icon-btn ${showVocabDrawer ? 'active' : ''}`}
+              onClick={() => setShowVocabDrawer((v) => !v)}
+              title={`Sổ từ vựng đã lưu (${vocabEntries.length})`}
+              aria-label={`Mở Sổ từ vựng (${vocabEntries.length} từ)`}
+            >
+              ⭐ <span className="hide-sm">Sổ từ</span>
+              {vocabEntries.length > 0 && (
+                <span className="vocab-count-pill">{vocabEntries.length}</span>
+              )}
             </button>
             <button
               type="button"
@@ -2121,6 +2197,33 @@ export default function ChapterReaderClient({
                 </>
               )}
 
+              {!isLocked &&
+                hasChinese &&
+                (effectiveMode === 'bilingual' || effectiveMode === 'cn') &&
+                !studyTipDismissed && (
+                  <div className="study-tip-bar" role="note">
+                    <span>
+                      💡 Bấm vào chữ Hán bất kỳ để tra Pinyin + Hán–Việt và lưu vào Sổ từ
+                    </span>
+                    <button
+                      type="button"
+                      className="study-tip-close"
+                      onClick={() => {
+                        setStudyTipDismissed(true);
+                        try {
+                          localStorage.setItem(STUDY_TIP_DISMISSED_KEY, '1');
+                        } catch {
+                          // ignore
+                        }
+                      }}
+                      aria-label="Ẩn gợi ý tra từ"
+                      title="Ẩn gợi ý"
+                    >
+                      ✕
+                    </button>
+                  </div>
+                )}
+
               {effectiveMode === 'bilingual' && hasChinese && settings.hideViInBilingual && (
                 <div className="study-hint">
                   🙈 Đang ẩn bản dịch tiếng Việt để luyện đọc — bấm vào từng đoạn để xem nhanh nghĩa.
@@ -2272,7 +2375,7 @@ export default function ChapterReaderClient({
 
       {/* Dictionary Popup Card */}
       {(dictResult || dictLoading) && (
-        <aside className="dict-card" role="dialog" aria-label="Tra từ Hán–Việt">
+        <aside ref={dictCardRef} className="dict-card" role="dialog" aria-label="Tra từ Hán–Việt">
           <div className="dict-card-head">
             <div className="dict-word-row">
               <span className="dict-word">
@@ -2297,17 +2400,53 @@ export default function ChapterReaderClient({
                 </button>
               )}
             </div>
-            <button
-              type="button"
-              className="dict-close-btn"
-              onClick={() => {
-                setDictResult(null);
-                setSelectedSpan(null);
-              }}
-              aria-label="Đóng khung tra từ"
-            >
-              ✕
-            </button>
+            <div className="dict-head-actions">
+              {dictResult?.matchedWord && (
+                <button
+                  type="button"
+                  className={`dict-save-btn ${isCurrentWordSaved ? 'saved' : ''}`}
+                  onClick={() => {
+                    if (isCurrentWordSaved) {
+                      setVocabEntries(removeVocabEntry(dictResult.matchedWord));
+                    } else {
+                      const hvFallback = dictResult.chars
+                        .map((c) => c.hanviet)
+                        .filter(Boolean)
+                        .join(' ');
+                      setVocabEntries(
+                        saveVocabEntry({
+                          word: dictResult.matchedWord,
+                          pinyin: dictResult.entry?.pinyin || '',
+                          hanviet: dictResult.entry?.hanviet || hvFallback,
+                          meaning: dictResult.entry?.meaning || '',
+                          novelSlug,
+                          novelTitle,
+                          chapterId: chapter.id,
+                        })
+                      );
+                    }
+                  }}
+                  title={
+                    isCurrentWordSaved
+                      ? 'Đã lưu trong Sổ từ (bấm để bỏ lưu)'
+                      : 'Lưu vào Sổ từ vựng để ôn tập'
+                  }
+                >
+                  {isCurrentWordSaved ? '✓ Đã lưu' : '⭐ Lưu vào Sổ từ'}
+                </button>
+              )}
+              <button
+                type="button"
+                className="dict-close-btn"
+                onClick={() => {
+                  setDictResult(null);
+                  setSelectedSpan(null);
+                }}
+                aria-label="Đóng khung tra từ"
+              >
+                ✕
+              </button>
+            </div>
           </div>
 
           {dictLoading && !dictResult ? (
@@ -2375,6 +2514,30 @@ export default function ChapterReaderClient({
                 </button>
               </div>
 
+              {/* Independent Bilingual TTS Language Mode Selector */}
+              <div className="tts-pop-row">
+                <span className="tts-pop-label">Ngôn ngữ đọc</span>
+                <div className="setting-pills">
+                  {(
+                    [
+                      ['vi', 'Chỉ Việt', false],
+                      ['zh', 'Chỉ Trung', !hasChinese],
+                      ['zh-vi', 'Trung → Việt', !hasChinese],
+                    ] as [TtsLangMode, string, boolean][]
+                  ).map(([id, label, isDisabled]) => (
+                    <button
+                      key={id}
+                      type="button"
+                      disabled={isDisabled}
+                      className={`pill-btn ${effectiveTtsMode === id ? 'active' : ''}`}
+                      onClick={() => handleTtsModeChange(id)}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
               {/* 1-tap Offline Device Voice vs AI Neural toggle */}
               <div className="tts-pop-row">
                 <span className="tts-pop-label">Nguồn giọng</span>
@@ -2402,7 +2565,7 @@ export default function ChapterReaderClient({
                 </div>
               </div>
 
-              {hasChinese && effectiveMode !== 'vi' && (
+              {hasChinese && effectiveTtsMode !== 'vi' && (
                 <div className="tts-pop-row">
                   <span className="tts-pop-label">Giọng Trung</span>
                   <select
@@ -2444,7 +2607,7 @@ export default function ChapterReaderClient({
                 </div>
               )}
 
-              {effectiveMode !== 'cn' && (
+              {effectiveTtsMode !== 'zh' && (
                 <div className="tts-pop-row">
                   <span className="tts-pop-label">Giọng Việt</span>
                   <select
@@ -2698,6 +2861,17 @@ export default function ChapterReaderClient({
             <div className="blackout-unlock-hint">Chạm đúp vào nền đen để mở khóa màn hình</div>
           </div>
         </div>
+      )}
+
+      {/* Study Mode Sổ Từ Vựng Drawer */}
+      {showVocabDrawer && (
+        <VocabBookDrawer
+          open={showVocabDrawer}
+          entries={vocabEntries}
+          onClose={() => setShowVocabDrawer(false)}
+          onSpeakZh={speakWordZh}
+          onEntriesChange={setVocabEntries}
+        />
       )}
     </div>
   );
