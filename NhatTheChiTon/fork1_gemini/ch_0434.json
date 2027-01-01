@@ -1,0 +1,93 @@
+{
+  "id": 434,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "7": {
+      "issue": "Dùng từ 'kiêu ngạo' cho ý 'đắc ý, lướt qua chút tự đắc' không sát nghĩa",
+      "suggestion": "Mu An hơi đắc ý tự nhủ."
+    },
+    "9": {
+      "issue": "Từ 'đầu lò' sai nghĩa với '地头蛇' (thổ địa, kẻ có thế lực ở địa phương)",
+      "suggestion": "Trước kia ở nơi ở của thổ địa địa phương..."
+    },
+    "10": {
+      "issue": "Câu văn tiếng Việt lủng củng, lặp từ 'nên do nàng dẫn đường, nên không thể'",
+      "suggestion": "Giang Chỉ Vi bám sát gã râu chữ bát, chứng kiến cảnh này, hơi sững sờ. Nếu không phải bọn họ thận trọng, lần này thiếu nữ y phục xanh là do Nguyễn Ngọc Thư hóa trang, phục kích e rằng đã thất bại, thuật phù chú quả thật quỷ dị khó lường. Nàng phải đảm nhận cận chiến cường công, do đó không thể lộ khí tức, phòng khi đối phương có dị nhân mang huyết mạch đặc biệt phân biệt được chút khác biệt."
+    },
+    "12": {
+      "issue": "Dịch sai tên 'Tầm Nhân Cốc' (phải là bùa tìm người hoặc trùng tìm người theo ngữ cảnh trước)",
+      "suggestion": "Sâu tìm người bay lượn phía trước..."
+    },
+    "14": {
+      "issue": "Ngắt câu cụt lủn sai ngữ pháp",
+      "suggestion": "Đúng lúc hắn có chút do dự thì đột nhiên nghe thấy một tiếng kêu nhẹ..."
+    },
+    "17": {
+      "issue": "Chấm câu sai giữa chừng làm đứt mạch câu",
+      "suggestion": "Do lo ngại thuật phù chú của đối phương quỷ dị, chỉ cần sơ sẩy là hắn sẽ trốn thoát..."
+    },
+    "19": {
+      "issue": "Lỗi gõ sai tên nhân vật (Mu An thay vì Mục An), 'thắt/xuyên vào kiếm khí'",
+      "suggestion": "Khi thấy Mục An bối rối, Giang Chỉ Vi rút kiếm dài, thẳng chỉ vào trán đối phương, cố gắng phóng kiếm khí vào, khóa chặt nguyên thần..."
+    },
+    "20": {
+      "issue": "Lỗi gõ sai tên nhân vật (Mộ An)",
+      "suggestion": "...nhưng ngay khoảnh khắc ấy, da thịt Mục An nổi lên từng nốt sần nhỏ li ti..."
+    },
+    "22": {
+      "issue": "Lỗi gõ sai tên nhân vật (Mộ An)",
+      "suggestion": "...đều mang theo chút khí tức của Mục An, hắn dường như muốn đoạn tí cầu sinh!"
+    },
+    "24": {
+      "issue": "Lỗi gõ sai tên nhân vật (Mu An)",
+      "suggestion": "Kiếm đâm trúng mi tâm Mục An..."
+    },
+    "27": {
+      "issue": "Lỗi gõ sai tên nhân vật (Mộ An)",
+      "suggestion": "Mục An chảy máu từ khóe mắt..."
+    },
+    "29": {
+      "issue": "Dịch '琴音分离' thành 'âm thanh đàn tranh tách rời' là sai nghĩa (琴音 là tiếng đàn, 分离 ở đây là thần hồn bị tách rời/phân ly bởi tiếng đàn)",
+      "suggestion": "Thật không thể tin được, hắn vẫn có thể tự nổ chết khi nguyên thần đã bị tiếng đàn làm cho phân ly, lại bị kiếm khí khóa chặt?"
+    },
+    "35": {
+      "issue": "Dịch cứng nhắc '别出机杼' thành 'biệt xuất cơ trí'",
+      "suggestion": "Đối mặt với sự liên thủ của mọi người, Mục An luôn không có sức phản kháng, nhưng vu cổ quỷ dị, luôn có thể tung ra thủ đoạn mới lạ, không bị khóa chặt tất cả sinh cơ."
+    },
+    "40": {
+      "issue": "Dịch nhầm '灰白蜈蚣' (con rết màu xám trắng) thành 'bạch xà' (rắn trắng).",
+      "suggestion": "Bùm! Hắn hai chân đạp vững, mặt đất xung quanh chấn động một cái, sau đó hai tay hạ xuống, hung hãn nắm lấy thân thể con rết xám trắng, kéo nó ra ngoài."
+    },
+    "41": {
+      "issue": "Dịch nhầm '灰白蜈蚣' thành 'bạch xà' và cấu trúc Hán Việt 'tựu thuần túy sức mạnh'.",
+      "suggestion": "Con rết này vốn sức lực kỳ đại, nhưng giờ đây dù giãy giụa thế nào cũng vô ích, tựa như bị kìm thép kẹp chặt, bị núi non đè nén, bị sức mạnh thuần túy chế ngự."
+    },
+    "44": {
+      "issue": "Dịch nhầm '灰白蜈蚣' thành 'bạch xà'.",
+      "suggestion": "Đúng lúc nó định thử nghiệm cửu khiếu thiên sinh, trên thân thể đối phương bỗng bùng lên một tầng hỏa diệm xích hồng. Nóng bỏng vô cùng, thế quấn chặt lập tức tan rã, nó treo lủng lẳng ở đó, giống như một con rết chết."
+    },
+    "47": {
+      "issue": "Dịch sai nguyên âm '沧海桑田' (Thương hải tang điền - bãi bể nương dâu) thành 'thanh hải tang điền' và để nguyên cụm Hán Việt 'luân hồi bất đoạn'.",
+      "suggestion": "Tay cầm con rết cháy xém, khí thế của Mạnh Kỳ thay đổi, tựa như hỏa thần giáng thế, lại giống như tiên phật cúi nhìn phàm trần, bãi bể nương dâu, luân hồi không dứt!"
+    },
+    "54": {
+      "issue": "Lỗi chính tả tên nhân vật '尹冷辉' (Doãn Lãng Huy) thành 'Yīn Lạnh Huy' và dịch sót/sai '手中多了一个' (trong tay có thêm một).",
+      "suggestion": "Doãn Lãng Huy mở phắt hai mắt, hào quang âm u luân chuyển, trong tay có thêm một con rối vải xám trắng."
+    },
+    "61": {
+      "issue": "Dịch nhầm '蜈蚣' (rết) thành 'cào cào'.",
+      "suggestion": "Con rết bay lên giữa không trung đã bị thiêu thành tro bụi, hoàn toàn dung nhập vào đoàn hắc diễm kia, mà hắc diễm co giãn biến hóa, duỗi dài thành một bàn tay khổng lồ, năm ngón tay bốc lên khí đen, chụp về phía Mạnh Kỳ."
+    },
+    "63": {
+      "issue": "Dịch sai thành 'Trừ hồn đoạt phách' thay vì 'Trừ' (Hút/Rút).",
+      "suggestion": "Hút hồn đoạt phách!"
+    },
+    "68": {
+      "issue": "Dịch gượng gạo cụm '万家之火' (vạn nhà chi hỏa / khói lửa muôn nhà).",
+      "suggestion": "Nhờ đốm lửa muôn nhà cách đó không xa, Mạnh Kỳ nhanh chóng rút lui, xóa bỏ dấu vết."
+    }
+  }
+}

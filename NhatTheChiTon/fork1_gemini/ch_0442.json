@@ -1,0 +1,97 @@
+{
+  "id": 442,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "17": {
+      "issue": "Dùng đại từ 'Ngài' không phù hợp với văn phong kiếm hiệp đối với nhân vật phản diện đang lao vào đánh nhau.",
+      "suggestion": "Hắn lướt lên không trung, bước nhẹ như bay, lao về phía Đỗ Hoài Thương..."
+    },
+    "21": {
+      "issue": "Câu văn ngắt quãng lủng củng do dịch sát nghĩa chữ Hán ở phần 'Sẽ ngưng kết ra tương ứng hư ảo pháp tướng...'",
+      "suggestion": "sẽ ngưng kết thành pháp tướng hư ảo tương ứng, thần thông quảng đại, uy lực kinh hồn."
+    },
+    "24": {
+      "issue": "Dịch '血脉神魔' thành 'huyết mạch thánh tông' là sai lệch nghĩa gốc chỉ huyết mạch thần ma.",
+      "suggestion": "Những hậu duế thần ma luyện tập huyết mạch bản thân cũng tương tự..."
+    },
+    "25": {
+      "issue": "Dùng 'Ngài hô vang một tiếng' và 'kim ngưu giang cánh' (Kim Ngưu là con trâu vàng, gốc Hán là 金乌 Kim Ô - quạ vàng) là sai sót.; Lỗi từ vựng 'tan chảy băng lớp' và 'khí đen'.",
+      "suggestion": "xuyên thủng bóng tối, làm tan lớp băng, tiêu diệt hắc khí."
+    },
+    "26": {
+      "issue": "Cụm từ 'cứng tiếp lên' nghe rất cứng nhắc và thô.",
+      "suggestion": "vậy mà cứ thế tung đòn cứng đối cứng."
+    },
+    "35": {
+      "issue": "Dùng từ Hán Việt 'mỹ bất năng thu' giữ nguyên trong văn dịch tiếng Việt bị lọt chữ.",
+      "suggestion": "kiếm quang ngưng tụ, đẹp đến nao lòng, vô ngã vô tha, không chừa đường lui."
+    },
+    "37": {
+      "issue": "Dịch nhầm '云霞' (mây hồng/mây ráng) thành 'vân hạc' (mây hạc), đồng thời 'hủi ám' là lỗi gõ phím/chính tả.",
+      "suggestion": "Kiếm khí phun trào, chém đứt mây trời, từ xa nhìn lại, một kiếm hoành không, chẻ đôi toàn bộ màn u ám."
+    },
+    "47": {
+      "issue": "Yên Lạnh Huy là tên dịch sai, từ điển quy định尹冷辉 là Doãn Lãnh Huy",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "49": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "56": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47), ngoài ra 'người phụ nữ đánh đàn không kéo theo gió lạnh trái' dịch sai nghĩa cấu trúc lôi kéo",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy, sửa vế sau thành: nữ tử gảy đàn lại không nhắm vào Tả Hàn Phong, mà chạy tới đối phó với mình!"
+    },
+    "58": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "59": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "60": {
+      "issue": "Yển Lạnh Huy là tên dịch sai",
+      "suggestion": "Đổi Yển Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "61": {
+      "issue": "Đại từ nhân xưng lộn xộn (hắn lập tức thôi thúc), trong khi đây là góc nhìn nội tâm của Nguyễn Ngọc Thư (nữ)",
+      "suggestion": "Đổi 'hắn lập tức' thành 'nàng lập tức'"
+    },
+    "62": {
+      "issue": "Yển Lạnh Huy (lỗi tương tự câu 60)",
+      "suggestion": "Đổi Yển Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "64": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "65": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47), cụm 'vô biểu cảm' lậm cấu trúc Hán",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy, sửa 'vô biểu cảm' thành 'vẻ mặt vô cảm'"
+    },
+    "66": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "68": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "71": {
+      "issue": "Doãn Lãnh Huy (lỗi tương tự câu 47)",
+      "suggestion": "Đổi Yên Lạnh Huy thành Doãn Lãnh Huy"
+    },
+    "73": {
+      "issue": "Giang Thịnh Hồng là tên dịch sai, 蒋盛洪 phải là Tưởng Thịnh Hồng",
+      "suggestion": "Đổi Giang Thịnh Hồng thành Tưởng Thịnh Hồng"
+    },
+    "76": {
+      "issue": "Tưởng Thịnh Hồng (lỗi tương tự câu 73), 'bỏ mạng' ở đây dịch sai nghĩa chữ 逃命 (bỏ chạy giữ mạng)",
+      "suggestion": "Đổi Giang Thịnh Hồng thành Tưởng Thịnh Hồng, sửa 'bỏ mạng' thành 'bỏ chạy'"
+    }
+  }
+}

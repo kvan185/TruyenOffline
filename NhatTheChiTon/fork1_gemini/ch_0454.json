@@ -1,0 +1,21 @@
+{
+  "id": 454,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "31": {
+      "issue": "Lỗi chính tả 'phát祥'",
+      "suggestion": "phát huy/phát triển"
+    },
+    "62": {
+      "issue": "Thiếu từ 'của' trong cụm từ 'bầu trời xanh thẳm'.",
+      "suggestion": "Hắn ngước nhìn bầu trời khoáng đạt, xanh thẳm và trong vắt, đờ đẫn xuất thần."
+    },
+    "68": {
+      "issue": "Lỗi chính tả 'với' viết thành 'với' (thường xuyên khổ não với/về điều này).",
+      "suggestion": "“Cái gì có thể biến, cái gì không thể biến, phương thiên địa này có phải là duy nhất, nhật nguyệt tinh thần lại có thực chất khác biệt ra sao, hậu bối thường xuyên khổ não về điều này.” Mạnh Kỳ thản nhiên đáp."
+    }
+  }
+}

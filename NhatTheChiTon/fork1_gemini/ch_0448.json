@@ -1,0 +1,85 @@
+{
+  "id": 448,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "4": {
+      "issue": "Dịch sai nghĩa từ '坐死关' (ngồi tử quan/bế tử quan) thành 'ngồi chết quan', và sai cụm '烈女怕缠郎' (liệt nữ sợ trai lì).",
+      "suggestion": "Thật ra, bế tử quan thì sợ gì, chỉ cần có thể xuất quan, chứ đâu phải không thể gả người, liệt nữ sợ trai lì, đến lúc đó chỉ cần chịu khó mặt dày, chịu bỏ công sức mài giũa..."
+    },
+    "9": {
+      "issue": "Dịch sai cụm từ Phật giáo '心有菩提，慈悲为怀' (tâm có Bồ Đề, lấy từ bi làm trọng) thành 'từ bi hỷ xả', và vế cuối '双宿双栖' dịch lủng củng.",
+      "suggestion": "Nghĩ lại năm xưa, nàng ấy vốn tâm có Bồ Đề, lấy từ bi làm trọng, một môn một ý chỉ hướng Phật gia, cuối cùng còn thực sự cạo đầu xuất gia, nhưng kết quả ra sao? Chẳng phải vẫn bị ta chiếm được, đôi lứa xứng đôi sao."
+    },
+    "10": {
+      "issue": "Lỗi đánh máy/sai nghĩa '青灯古佛' (thanh đăng cổ phật) bị dịch thành 'Đồ Phật Thanh Đèn cổ xưa'.",
+      "suggestion": "Nếu nàng lúc ấy thực sự bạn bạn với thanh đăng cổ phật, e rằng nay vẫn còn sống. Là ta hại nàng, chính là ta hại nàng!"
+    },
+    "12": {
+      "issue": "Lỗi dịch cụm '狂歌当哭' (cuồng ca đương khóc / ngửa cổ hát dài thay cho khóc).",
+      "suggestion": "Hắn hình như lại có xúc động ngửa cổ cất cao tiếng hát thay cho khóc."
+    },
+    "15": {
+      "issue": "Dịch sai thành ngữ '蝇营狗茍' (doanh doanh cẩu cẩu / bầy nhầy luồn cúi) và '杀了清净' (giết cho sạch cửa sạch nhà).",
+      "suggestion": "Bề ngoài là gia tộc lớn, phụ thuộc hoàng tộc, thực chất lại âm thầm cấu kết môn phái, luồn cúi bỉ ổi. Lúc đó thật là giết hay, giết cho một bầu trời trong sạch!"
+    },
+    "23": {
+      "issue": "Lỗi dịch tên nhân vật '冲和' và '陆大' thành 'xung hòa' và 'Lục Đại'. Nhớ quy tắc tên riêng nhưng đây là danh từ/tên nhân vật xuất hiện trong văn bản gốc cần giữ hoặc viết hoa chuẩn.",
+      "suggestion": "Cao Lãm vỗ vào vò rượu, nói: 'Họ ư? Hừ, Cổ Nhĩ Đa nắm giữ Thiên Tru Phủ, lại có Đại Mãn tương trợ, mà vẫn không thể triệt để áp chế Xung Hòa và Lục Đại, tính được gì là đệ nhất Thiên Bảng?'"
+    },
+    "24": {
+      "issue": "Lỗi viết thường tên nhân vật '冲和' (Xung Hòa).",
+      "suggestion": "Hắn quả thật là uống rượu luận Pháp Thân… Mạnh Kỳ lau mồ hôi lạnh, học theo Lưu Hoàng Thúc mà nói: 'Tiền bối Xung Hòa thì sao? Thành danh hơn hai trăm năm, không biết trên con đường Pháp Thân đã đi xa đến đâu rồi.'"
+    },
+    "25": {
+      "issue": "Lỗi viết thường '冲和' (Xung Hòa).",
+      "suggestion": "'Xung Hòa ư? Chưa đột phá, đã già nua, đại hạn sắp tới, chỉ là thây ma trong mồ mà thôi!' Cao Lãm xua xua tay."
+    },
+    "26": {
+      "issue": "Lỗi dịch '少林方丈' thành 'Trưởng sư Shaolin' (lọt tiếng Anh và sai từ phương trượng).",
+      "suggestion": "“Còn phương trượng Thiếu Lâm Không Văn thần tăng thì sao? Ngày nay chỉ có hắn mới có thành tích tiêu diệt hoặc trấn áp cao nhân Pháp Thân.”"
+    },
+    "41": {
+      "issue": "Dịch sai nghĩa cụm từ '凭你也敢和我结拜' (Sao mày cũng dám kết nghĩa huynh đệ với ta?) và lỗi lặp từ 'dám dám'.",
+      "suggestion": "“Dựa vào ngươi mà cũng dám kết nghĩa với ta?”"
+    },
+    "44": {
+      "issue": "Dùng từ 'Bộc Đầu' không chính xác cho chức vụ bộ khoái trong Lục Phiến Môn, và lỗi dịch thừa.",
+      "suggestion": "\"Vừa nhận được tin, Tuyệt Kiếm Tiên Tử đã bế tử quan, kỳ Nhân Bảng này phải sửa lại rồi mới công bố.\" Một tên bổ đầu mặc y phục ám đỏ cầm tờ giấy xông vào phòng..."
+    },
+    "47": {
+      "issue": "Dùng từ 'Bộc Đầu' không chính xác.",
+      "suggestion": "Các bổ đầu bên trong đều phát ra tiếng cảm khái, tiếp đó sửa đổi Nhân Bảng."
+    },
+    "50": {
+      "issue": "Dùng từ 'Bộc Đầu' không chính xác.",
+      "suggestion": "Bổ đầu xông vào phòng cẩn thận nhìn phần đầu, chỉ thấy thay đổi cực lớn:"
+    },
+    "52": {
+      "issue": "Lỗi dịch thô, lậm cấu trúc convert: 'mở cửa huyền môn ở trung tâm trán' (mở mày tâm huyền quan), 'bán mét' (phương viên nhất trượng = một trượng khoảng hơn ba mét), 'khát vọng giết người' (sát ý), 'Kiếm Giết' (sát kiếm).",
+      "suggestion": "“Võ công: Cửu khiếu, đã vô hạn tiệm cận mở mày tâm huyền quan, nguồn gốc võ công không rõ, có thể tạo ra chút ít thần dị, sinh ra màn đen phương viên một trượng, không có tiếng động và ánh sáng rò rỉ, sở trường ảnh hưởng cảm quan, can thiệp phán đoán, tạo ảo ảnh, lấy sự nhanh nhẹn, tốc độ và sát ý làm chủ, lại mang theo tuyệt học, có thể dùng bản thân diễn hóa sát kiếm, sánh ngang ‘Kiếm Xuất Vô Ngã’."
+    },
+    "60": {
+      "issue": "Dịch sai các thuật ngữ võ công: 'pháp bảo cứng' (hứng công/ngạnh công), 'dao phải' (hữu đao), 'pháp kiếm' (kiếm pháp), 'pháp dao' (đao pháp).",
+      "suggestion": "“Võ công: Bát khiếu hoặc cửu khiếu, ban đầu tu luyện Kim Chung Tráo, hiện nay nghi ngờ đã chuyển sang tu luyện ngoại công hộ thân tương tự, cho nên sức mạnh nổi trội; chủ yếu dùng đao tay phải, phụ trợ kiếm tay trái, kiếm pháp không thành hệ thống nhưng giỏi liều mạng, đao pháp thì đã đạt được chân ý thức thứ nhất và thức thứ hai của A Nan Phá Giới Đao, không cần kích phát tinh huyết là có thể liên tục sử dụng."
+    },
+    "61": {
+      "issue": "Đoạn này bị lọt tiếng Anh hoàn toàn do lỗi dịch máy sót.",
+      "suggestion": "“Mượn bảo binh trong tay, còn có thể diễn hóa đao chiêu ngoại cảnh mang tính lôi đình, dốc toàn lực thì có thể phát ra một kích gần như ngoại cảnh; đồng thời, đao đạo đã thành, tinh nghĩa nhập hóa, bước vào hàng đại gia, ngoài ra còn có thủ đoạn triệu hồi thiên lôi.”"
+    },
+    "62": {
+      "issue": "Lỗi dịch sai: 'Đọ kiếm' (Bốc sát/giết), 'trường thao trường của huyện nha Diệc Đô' (quận nha Diệp Đô huyện nha hiệu trường), 'đường núi Long Vân' (Long Nham sơn đạo).",
+      "suggestion": "“Chiến tích: Chém chết ‘Bạch Đầu Túc Cưu’ An Quốc Tà; tại hiệu trường quận nha Diệp Đô, thắng hiểm nửa chiêu trước ‘Thủ Chính Kiếm’ Vương Tải; trong Đông Dương Biệt Phủ, bức ‘Toán Tận Trường Sinh’ Vương Tư Viễn thu kiếm phòng thủ; trên đường phố Trường Xuyên ở Giang Châu, thắng hiểm ‘Ngũ Phương Đế Đao’ Thanh Dư; bôn ba vạn dặm, ngoài thần miếu bên đường núi Long Nham, bị Ma Ảnh Hàn Chưởng, Lôi Diễm Nhân Ma và Lạc Hồn Tiêu vây sát, một địch ba, chém sạch đối phương, chi tiết giao thủ không rõ; trong Hưng Vân Trang, một trận với Lang Vương, thắng bại không rõ.”"
+    },
+    "65": {
+      "issue": "Lỗi dịch từ 'khất đồ' (người ăn xin), nguyên tác là Thiếu Lâm khí đồ (đệ tử bị trục xuất khỏi Thiếu Lâm).",
+      "suggestion": "“Thân phận: Đệ tử bỏ của Thiếu Lâm, hiệp khách giang hồ.”"
+    },
+    "66": {
+      "issue": "Dùng từ 'nha đầu' (con hầu/cô gái trẻ) cho một nam bộ đầu là sai hoàn toàn.",
+      "suggestion": "Tên bổ đầu kia thở dài một tiếng: “Hô, Nhân Bảng đệ nhất và đệ nhị mới ra lò...”"
+    }
+  }
+}

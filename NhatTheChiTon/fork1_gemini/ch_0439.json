@@ -1,0 +1,53 @@
+{
+  "id": 439,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 106,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "9": {
+      "issue": "Sai đại từ xung hô/danh xưng: Các mẫu hầu hạ không đúng nghĩa gốc '嬷嬷丫环们' (bà mụ và các tỳ nữ).",
+      "suggestion": "Các bà mụ tỳ nữ"
+    },
+    "21": {
+      "issue": "Dùng từ sai ngữ cảnh: 'Rời phố ra' câu văn trúc trắc, lạm dụng cấu trúc Hán. 'lánh về phủ để lại' sai nghĩa gốc '遁回了留守府' (ẩn độn/độn thổ/lẻn về Lưu Thủ phủ). 'tự kiểm tra hậu phương' sai từ 'tự', 'ngay lập tức hô hàm lớn' sai chính tả 'hô hàm lớn' (đại hơ hác/hét lớn).",
+      "suggestion": "Rời khỏi con phố, Mạnh Kỳ tìm nơi kín đáo thay đổi trang phục, lẻn về Lưu Thủ phủ, ngẩng cao đầu tuần tra khu vực phía sau. Nếu phát hiện binh lính lười nhác hoặc thiếu cảnh giác, hắn liền lớn tiếng quát mắng..."
+    },
+    "24": {
+      "issue": "Lỗi chính tả và gõ phím sai: 'Cứ lết dài lê thà, đợi thu thê xác à?' sai từ 'thê xác'.",
+      "suggestion": "Cứ lết thết chậm chạp, đợi thu thây chắc? / Mài mòn thời gian đợi nhặt xác à?"
+    },
+    "28": {
+      "issue": "Dịch sai tên nhân vật (ngoài từ điển nhưng liên quan bản dịch): 'Doái Hoài' là nhầm lẫn tên Đỗ Hoài Thương (杜怀伤).",
+      "suggestion": "Đỗ Hoài Thương"
+    },
+    "33": {
+      "issue": "Từ 'mặt' lặp và sai nghĩa: 'Mạnh Kỳ nghiến răng' không phù hợp ngữ cảnh '呲了呲牙' (nhe răng cười/cười hì hì/nhếch miệng).",
+      "suggestion": "Mạnh Kỳ nhếch miệng cười, một mặt cảm ứng bốn phía..."
+    },
+    "35": {
+      "issue": "Lỗi từ vựng: '1借着' dịch thành 'Nhân đó' không mượt, nên dùng 'Tiếp đó' hoặc 'Lợi dụng lúc đó'.",
+      "suggestion": "Tiếp đó, Mạnh Kỳ vươn tay ra..."
+    },
+    "45": {
+      "issue": "Dịch nhầm '左依倩' (Tả Y Thiến) thành 'Tả Y Tiền' và '嬷嬷' (bà vú/ma ma) thành 'mẫu hầu'.",
+      "suggestion": "đánh thức Tả Y Thiến, khiến bà vú tới."
+    },
+    "47": {
+      "issue": "Từ ' đứng im ngắm nhìn' chưa sát nghĩa '怔怔发呆' (ngẩn ngơ/thất thần), 'tướng binh lính' hơi lủng củng.",
+      "suggestion": "thần thái buồn bã, ngẩn ngơ thất thần. Phía sau nàng, một nam nhân mặc trang phục tướng lĩnh thân binh đang thong thả..."
+    },
+    "59": {
+      "issue": "Dịch nhầm '杜怀伤杜天王' (Đỗ Hoài Thương Đỗ Thiên Vương) thành 'Đỗ Hoài Thương đã làm thương Đỗ Thiên Vương'.",
+      "suggestion": "“Đúng vậy, nhưng là Đỗ Hoài Thương - Đỗ Thiên Vương ư?” Mạnh Kỳ ném khối ngọc bội kỳ lạ tỏa ánh ngũ sắc cho Đỗ Hoài Thương."
+    },
+    "67": {
+      "issue": "Dịch ' băng đông' (đóng băng) không mượt, và 'Sự việc thế gian thật làm người lậm lỡ' câu văn hơi cứng.",
+      "suggestion": "Đỗ Hoài Thương sững sờ, hơi thở ngưng trệ, một lúc lâu sau mới thở dài: “Thế sự vô thường……”"
+    },
+    "71": {
+      "issue": "Lỗi chính tả '紧身其后' trong tiếng Trung tương ứng với '緊隨其後' (lặng lẽ theo sát phía sau), nhưng tiếng Việt dùng 'tiếp' hoặc 'bám' chuẩn hơn.",
+      "suggestion": "Sắc mặt Đỗ Hoài Thương hơi trầm xuống, bám sát theo sau."
+    }
+  }
+}

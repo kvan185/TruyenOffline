@@ -1,0 +1,45 @@
+{
+  "id": 451,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "9": {
+      "issue": "Dùng từ 'pháp kiếm' không phù hợp với ngữ cảnh nhân vật dùng đao",
+      "suggestion": "đao pháp"
+    },
+    "47": {
+      "issue": "Dịch cụm từ 'ngoại thích chi hỷ' cho câu '意外之喜了' là sai nghĩa. 意外之喜 nghĩa là niềm vui bất ngờ.",
+      "suggestion": "may mà mình không đặt kỳ vọng quá lớn, có manh mối về Vô Ưu Cốc đã là niềm vui bất ngờ rồi!"
+    },
+    "50": {
+      "issue": "Câu tiếng Việt bị ngắt quãng vô lý bởi dấu chấm ('chưa được bao xa. Hắn nhìn thấy').",
+      "suggestion": "Vừa ra thành môn chưa được bao xa, hắn nhìn thấy trên quan đạo phía trước đứng một người, chính là Thượng Quan Hăng với hàng lông mày rậm rạp mà lộn xộn."
+    },
+    "52": {
+      "issue": "Từ 'hai quyền' và 'chèn ra' dùng chưa tự nhiên trong văn cảnh.",
+      "suggestion": "Thượng Quan Hăng siết chặt hai nắm đấm, cắn chặt hàm răng, hồi lâu mới nặn ra hai chữ từ kẽ răng: “Không có.”"
+    },
+    "57": {
+      "issue": "Từ 'bẻ mặt' dịch sai chữ 扳著一张脸 (mặt nặng mày nhẹ / xị mặt).",
+      "suggestion": "Hắn hoàn toàn không để ý mà bước đi, Thượng Quan Hăng mặt nặng mày nhẹ, cách hai ba trượng theo sau."
+    },
+    "61": {
+      "issue": "Tên nhân vật 'Thượng Quan Hoành' bị lệch so với các câu khác là 'Thượng Quan Hăng'.",
+      "suggestion": "“Tự động thu hồi hộ thể cương khí? Hắn muốn làm gì?” Thượng Quan Hăng nhìn bóng lưng áo xanh phía trước..."
+    },
+    "71": {
+      "issue": "Lỗi chính tả từ '锲和' (khớp, phù hợp) dịch thành 'sơ bộ suy nghĩ ra' hoặc '锲合' viết sai thành 'sơ bộ suy nghĩ'. Từ 锲合应当对应 khế hợp / phù hợp.",
+      "suggestion": "“Nếu có thể sơ bộ tìm ra con đường khế hợp với bản thân nhất..."
+    },
+    "84": {
+      "issue": "Giữ nguyên nguyên văn chữ Hán trong khi các câu hỏi triết lý phía trước và sau đều được dịch nghĩa, gây lệch phong cách văn bản.",
+      "suggestion": "“Thuở hồng hoang mới mở, ai là kẻ truyền đạo?”"
+    },
+    "85": {
+      "issue": "Giữ nguyên nguyên văn chữ Hán, làm gián đoạn mạch cảm xúc và phong cách dịch thuật của đoạn đối thoại.",
+      "suggestion": "“Trời đất chưa định hình, làm sao mà khảo cứu?”"
+    }
+  }
+}

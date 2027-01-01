@@ -1,0 +1,33 @@
+{
+  "id": 446,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "21": {
+      "issue": "Tên riêng bị lệch phiên âm thành chữ nước ngoài (Thanh Chen phái).",
+      "suggestion": "Sửa thành 'Thanh Thần phái'."
+    },
+    "22": {
+      "issue": "Lỗi gõ phím/chính tả tên riêng ở chú thích (Thanh Chen phái).",
+      "suggestion": "Sửa thành 'Thanh Thần phái'."
+    },
+    "28": {
+      "issue": "Tên công pháp dịch sai nghĩa chữ Hán (易筋锻骨篇 -> Dịch Cân Đoạn Cốt Thiên/Thiên Dịch Cân Đoạn Cốt).",
+      "suggestion": "Sửa thành 'Dịch Cân Đoạn Cốt Thiên'."
+    },
+    "43": {
+      "issue": "Lậm cấu trúc Hán 'xúc loại bàng thông'",
+      "suggestion": "xem có thể suy ra từ một biết mười hay không"
+    },
+    "50": {
+      "issue": "Dịch thừa chữ 'Kiếm Đao' (ngoài gốc là 剑招)",
+      "suggestion": "Ngoại Cảnh Đao Pháp hay Ngoại Cảnh kiếm chiêu"
+    },
+    "53": {
+      "issue": "Dịch thừa chữ 'Kiếm Đao' (ngoài gốc là 剑法)",
+      "suggestion": "thấu hiểu Ngoại Cảnh kiếm pháp"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 462,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi chính tả '锲和'",
+      "suggestion": "khít khao hoặc phù hợp"
+    },
+    "14": {
+      "issue": "Lỗi chính tả '锲和'",
+      "suggestion": "khít khao hoặc phù hợp"
+    },
+    "16": {
+      "issue": "Lỗi dịch nghĩa và thứ tự đại từ 'ta chắc chắn là người qua ngoại ma phản thù trong số những người bối rối nhất'",
+      "suggestion": "ta chắc chắn là một trong những kẻ vượt qua ngoại ma phản phệ mà hồ đồ nhất"
+    },
+    "20": {
+      "issue": "Lỗi dùng từ 'tuyết tích dày cừn'",
+      "suggestion": "tuyết tích dày cộm"
+    },
+    "42": {
+      "issue": "Dùng lẫn lộn danh xưng 'Thanh Thấu' và 'Thanh Thấu Bổ Đầu' cho từ Thanh Thấu (青绶)",
+      "suggestion": "Thống nhất gọi là Thanh Thấu hoặc Thanh Thấu bổ đầu ở tất cả các câu (ví dụ câu 42, 64, 71)."
+    },
+    "49": {
+      "issue": "Dịch '不堪回事' thành 'nhớ lại chuyện cũ' là sai nghĩa (phải là không nỡ nhìn lại / không muốn nhắc lại chuyện cũ)",
+      "suggestion": "Ô Ân lộ vẻ không nỡ nhìn lại chuyện cũ, rồi sắc mặt nghiêm lại:"
+    },
+    "62": {
+      "issue": "Lọt tên dịch nghĩa 'Vua Sói' thay vì giữ nguyên 'Lang Vương' như các câu khác, và lỗi dịch 'như làm vô tình' rất lủng củng.",
+      "suggestion": "Điều duy nhất có thể nhận ra là, khi Lang Vương ngày càng mạnh, hắn không còn thèm muốn giết hại quá nhiều những kẻ yếu hơn mình, nhưng vẫn còn rải rác một vài vụ, tựa như tiện tay làm vậy."
+    },
+    "64": {
+      "issue": "Lại lọt tên dịch nghĩa 'Vua Sói' và giữ nguyên tên Hán Việt 'Uân' thay vì 'Ô Ân' như đoạn trên.",
+      "suggestion": "“Không biết Thanh Thấu có tin tức gì về Lang Vương không?” Mạnh Kỳ thành kính nhìn địa đầu xà Ô Ân."
+    },
+    "66": {
+      "issue": "Thành ngữ '死马当活马医' dịch là 'chết còn hơn sống' là sai nghĩa hoàn toàn (phải là 'còn nước còn tát' hoặc 'coi ngựa chết như ngựa sống để chữa').",
+      "suggestion": "“Ai?” Mạnh Kỳ vốn mang tâm thế còn nước còn tát, ai ngờ lại thật sự có manh mối?"
+    }
+  }
+}

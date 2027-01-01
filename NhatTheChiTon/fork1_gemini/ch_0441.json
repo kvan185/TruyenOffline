@@ -1,0 +1,65 @@
+{
+  "id": 441,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Tên nhân vật '尹冷辉' bị dịch không thống nhất thành 'Dĩnh Lỗi Huy' ở câu này nhưng lại là 'Dịch Lệnh Huy' / 'Doãn Lãnh Huy' ở các câu sau.",
+      "suggestion": "Thống nhất dịch là Doãn Lãnh Huy hoặc Dịch Lệnh Huy xuyên suốt."
+    },
+    "10": {
+      "issue": "Dùng đại từ 'ngươi' không khớp với mạch văn kể chuyện ngôi thứ ba.",
+      "suggestion": "Đổi 'ngươi' thành 'hắn'."
+    },
+    "12": {
+      "issue": "Câu văn lủng củng, sai góc nhìn nhân vật: '...mạch tổ tâm ở mức luyện tập, ta vẫn có sức mạnh đạt tới ngoại cảnh.'",
+      "suggestion": "Sửa lại cho mượt và đúng ngôi kể: '...mở Ẩn Khiếu ở mi tâm, hắn cũng có thực lực cấp độ Ngoại Cảnh.'"
+    },
+    "22": {
+      "issue": "Lỗi lậm cấu trúc Hán và dùng từ sai: 'pháp thuật ngươi của mình', 'trừ khử ngươi'.",
+      "suggestion": "Sửa thành: 'pháp thuật của bản thân', 'đào thải/bài xích bản thân'."
+    },
+    "38": {
+      "issue": "Dùng từ 'trùng tặc' nghe không thuận tai trong văn cảnh tiên hiệp/võ hiệp.",
+      "suggestion": "Sửa thành 'côn trùng' hoặc '蛊虫' dịch là 'trùng độc'."
+    },
+    "44": {
+      "issue": "Dịch nhầm '杜怀伤' (Đỗ Hoài Thương) thành Đốc Hoài Thương",
+      "suggestion": "Đỗ Hoài Thương"
+    },
+    "45": {
+      "issue": "Dịch 'y thanh' lậm cấu trúc Hán",
+      "suggestion": "thiếu nữ mặc y phục thanh sắc hoặc thiếu nữ áo xanh"
+    },
+    "54": {
+      "issue": "Dịch 'trói tiên thừng' lậm cấu trúc/chưa thuần Việt",
+      "suggestion": "dưới dây Trói Tiên"
+    },
+    "60": {
+      "issue": "Dịch 'Quấn Tiên Thừng' chưa chuẩn",
+      "suggestion": "dây Trói Tiên"
+    },
+    "71": {
+      "issue": "Dịch 'Quấn Tiên Thừng' chưa chuẩn",
+      "suggestion": "dây Trói Tiên"
+    },
+    "79": {
+      "issue": "Dịch 'ý hậu sợ' lậm cấu trúc Hán",
+      "suggestion": "cảm giác sợ hãi/sợ hãi khôn nguôi"
+    },
+    "83": {
+      "issue": "Cụm 'Pháp thân hay cao nhân hơn' dịch lỏng nghĩa so với '法身或者以上高人' (cao nhân từ Pháp thân trở lên).",
+      "suggestion": "Đổi thành: 'dù là cao nhân từ Pháp thân trở lên'."
+    },
+    "84": {
+      "issue": "Cụm 'hậu bối' không sát với '我辈' (bối phận/thế hệ chúng ta).",
+      "suggestion": "Đổi thành: 'thật sự là tấm gương cho thế hệ chúng ta noi theo!'"
+    },
+    "85": {
+      "issue": "Lỗi dịch tên chiêu thức: '龙吟苍莽' (Long Ngâm Thương Mãng/Thương Mang) bị dịch nhầm thành 'Long Ngâm Thương Mộng'.",
+      "suggestion": "Đổi thành: 'Long Ngâm Thương Mang'."
+    }
+  }
+}

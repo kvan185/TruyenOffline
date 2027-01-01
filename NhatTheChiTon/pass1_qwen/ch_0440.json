@@ -1,0 +1,348 @@
+{
+  "id": 440,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 36,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第二百九十一章 斗谋",
+      "vi": "Chương 291: Đấu mưu"
+    },
+    {
+      "id": 1,
+      "cn": "月上中天，清辉洒入，左依倩忽然惊醒，猛地站起，快步走向密门，打算向杜怀伤表明身份，并让他立下神魔之誓，不得伤害自己的家人，否则就斩断情缘，激发护身物品，告知爷爷。",
+      "vi": "Vầng trăng treo giữa trời, ánh sáng trong trẻo rọi vào, Tả Y Thiến bỗng giật mình tỉnh giấc, lập tức đứng dậy, bước nhanh về phía bí môn, định tỏ rõ thân phận với Đỗ Hoài Thương, bắt hắn thề thốt thần ma, không được làm hại gia quyến của nàng, bằng không sẽ đoạn tuyệt tình duyên, kích hoạt bảo vật hộ thân, rồi báo cho ông nội."
+    },
+    {
+      "id": 2,
+      "cn": "密门缓缓打开，她顺着木梯而下，进了密道之后，清冷寂静之意弥漫四周。",
+      "vi": "Bí môn từ từ mở ra, nàng men theo cầu thang gỗ đi xuống, vừa bước vào bí đạo, không khí thanh lãnh tĩnh mịch bao trùm tứ phía."
+    },
+    {
+      "id": 3,
+      "cn": "她怔了怔，压低声音喊道：“杜大哥？杜大哥？”",
+      "vi": "Nàng sững sờ, hạ thấp giọng gọi: \"Đỗ ca ca? Đỗ ca ca?\""
+    },
+    {
+      "id": 4,
+      "cn": "回音袅袅，了无人迹，左依倩脸色刷得一下变白，寻遍了密道内的石室，发现杜怀伤已然不见。",
+      "vi": "Tiếng vang vọng lại, vắng bóng người, sắc mặt Tả Y Thiến chợt tái mét, tìm kiếm khắp các thạch thất trong bí đạo, phát hiện Đỗ Hoài Thương đã biến mất."
+    },
+    {
+      "id": 5,
+      "cn": "她身体微晃，忽地泛起苦笑，低声道：",
+      "vi": "Thân hình nàng hơi chao đảo, bỗng nở nụ cười khổ, khẽ nói:"
+    },
+    {
+      "id": 6,
+      "cn": "“果然只有一两日的瓜葛了……”",
+      "vi": "\"Quả nhiên chỉ có một hai ngày duyên phận...\""
+    },
+    {
+      "id": 7,
+      "cn": "“当真是一语成谶，铁口直断……”",
+      "vi": "\"Thật sự là lời nói thành sự, tiên tri chuẩn xác...\""
+    },
+    {
+      "id": 8,
+      "cn": "两日之后，文成手下一名密探正四处游荡，从贩夫走卒口中打探杜怀伤以及那几名男女的下落。",
+      "vi": "Hai ngày sau, một tên mật thám dưới trướng Văn Thành đang lang thang khắp nơi, dò la tung tích của Đỗ Hoài Thương cùng mấy nam nữ kia từ miệng những kẻ buôn bán."
+    },
+    {
+      "id": 9,
+      "cn": "“你说塌鼻子，大嘴巴，扫帚眉，似乎得过面瘫？”卖菜的小贩听到密探的询问后略微愣了愣，出言反问。",
+      "vi": "\"Ngươi nói mũi tẹt, miệng rộng, lông mày như chổi, hình như từng bị liệt mặt?\" Tiểu thương bán rau nghe mật thám hỏi thì hơi sững người, lên tiếng hỏi lại."
+    },
+    {
+      "id": 10,
+      "cn": "见此情状，密探心中一喜，精神一振：“可是见过？”",
+      "vi": "Thấy vậy, mật thám trong lòng mừng rỡ, tinh thần phấn chấn: \"Có phải đã gặp qua?\""
+    },
+    {
+      "id": 11,
+      "cn": "“适才我穿过那条巷子时，正好碰到这样的一个人，他脑袋埋得很低，行色匆匆，拐入一处行商的院子。”小贩回忆道。",
+      "vi": "\"Vừa nãy ta đi qua con hẻm kia, tình cờ gặp một người như vậy, hắn cúi đầu rất thấp, đi vội vàng, rẽ vào sân một nhà buôn.\" Tiểu thương nhớ lại."
+    },
+    {
+      "id": 12,
+      "cn": "密探深吸两口气，化解突然激动的心情，站起身，装作若无其事的样子，慢慢走向了那条巷子。",
+      "vi": "Mật thám hít sâu hai hơi, trấn tĩnh lại cảm xúc kích động bất chợt, đứng dậy, giả vờ như không có chuyện gì, chậm rãi bước về phía con hẻm đó."
+    },
+    {
+      "id": 13,
+      "cn": "这一天内，他连续更换打扮，或为酒鬼，或为贩夫，或做抄近路之人，与几名同伴轮流踏入这条巷子，密切监视着里面的行人。",
+      "vi": "Trong ngày hôm đó, hắn liên tục thay đổi trang phục, khi thì làm kẻ say rượu, khi thì làm tiểu thương, khi thì làm người đi đường tắt, cùng vài đồng bọn thay nhau bước vào con hẻm, giám sát chặt chẽ những người đi lại bên trong."
+    },
+    {
+      "id": 14,
+      "cn": "傍晚时分。他提着一块猪头肉和二两水酒，哼著小曲，再入巷子。",
+      "vi": "Buổi chiều. Hắn xách một miếng thịt đầu heo và hai lượng rượu nước, huýt sáo bài hát nhỏ, lại bước vào hẻm."
+    },
+    {
+      "id": 15,
+      "cn": "走着走着。他看见对面行来一名少女，素衣白裙。明艳绝伦。",
+      "vi": "Đi được một đoạn. Hắn thấy một thiếu nữ đi tới từ phía đối diện, áo phàm váy trắng. Diễm lệ tuyệt trần."
+    },
+    {
+      "id": 16,
+      "cn": "“是她！把青衣换成了白裙……”密探脸皮一跳，旋即收敛，依然哼著艳词，与少女擦身而过。",
+      "vi": "\"Là nàng! Đã đổi áo xanh thành váy trắng...\" Da mặt mật thám giật giật, lập tức thu liễm, vẫn huýt sáo lời ca dâm đãng, lướt qua thiếu nữ."
+    },
+    {
+      "id": 17,
+      "cn": "接着，他装作色迷心窍，在拐角时回首望去，恰好看到那名少女进入了一间院子，正是之前卖菜小贩描述的行商居所。",
+      "vi": "Tiếp đó, hắn giả vờ mê sắc, khi rẽ góc thì ngoái đầu nhìn lại, vừa hay thấy thiếu nữ kia bước vào một gian sân, chính là nơi ở của nhà buôn mà tiểu thương bán rau đã mô tả."
+    },
+    {
+      "id": 18,
+      "cn": "“大功啊。大功一件！”他欣喜若狂。",
+      "vi": "\"Đại công a. Một đại công!\" Hắn vui mừng khôn xiết."
+    },
+    {
+      "id": 19,
+      "cn": "密室之内，听到蒋盛洪和文成的禀报，藏于屏风后的左寒风没有开口，而是将目光投向尹冷辉和他的教主周永。",
+      "vi": "Trong mật thất, nghe Giang Thịnh Hồng và Văn Thành tấu báo, Tả Hàn Phong ẩn sau bình phong không lên tiếng, mà đưa ánh mắt nhìn về phía Doãn Lạnh Huy và giáo chủ của hắn Chu Vĩnh."
+    },
+    {
+      "id": 20,
+      "cn": "尹冷辉哼了一声：“杜怀伤刚斩断我的巫蛊之术，恢复伤势，他们就暴露了行藏，世间哪有此等巧合之事？”",
+      "vi": "Nhậm Lãng Huy hừ lạnh một tiếng: “Đỗ Hoài Thương vừa mới chém đứt thuật phù chú ta đặt trên người hắn, khôi phục thương thế, thì bọn họ liền lộ rõ tung tích. Thế gian nào có chuyện trùng hợp đến thế?”"
+    },
+    {
+      "id": 21,
+      "cn": "“尹先生，你的意思是……”文成震惊失声，蒋盛洪不知道巫蛊之术的事情，亦有点惊愕。",
+      "vi": "“Tiên sinh Nhậm, ý ngài là…” Văn Thành kinh hãi thốt lên, Tưởng Thịnh Hồng không biết chuyện thuật phù chú, cũng lộ vẻ kinh ngạc."
+    },
+    {
+      "id": 22,
+      "cn": "“自然是陷阱。”周永闭着眼睛。淡然回答。",
+      "vi": "“Tự nhiên là bẫy.” Chu Vĩnh nhắm mắt, đáp lời đạm nhiên."
+    },
+    {
+      "id": 23,
+      "cn": "尹冷辉详细说道：“两日前，杜怀伤彻底消弭了我在他身上留下的巫蛊之术，以地阶强者的恢复之力。如今至少恢复七八成了，而就在这个时候，来救援他的人暴露了行藏，怎能不让人警惕和怀疑？”",
+      "vi": "Nhậm Lãng Huy nói chi tiết: “Hai ngày trước, Đỗ Hoài Thương triệt tiêu hoàn toàn thuật phù chú ta để lại trên người hắn. Với sức khôi phục của cường giả Địa giai, giờ đây hắn ít nhất đã hồi phục bảy tám phần. Đúng vào lúc này, người đến cứu viện hắn lại lộ rõ tung tích, sao có thể không khiến người ta cảnh giác và nghi ngờ?”"
+    },
+    {
+      "id": 24,
+      "cn": "“看来是救援之人找到了杜怀伤，帮他除掉了尹先生的巫蛊之术，等他恢复过半，就自爆行藏，引我等前去围捕，然后突然发难。争取在留守大人反应过来前除掉尹先生或周先生，如此一来。留守大人独木难支，就无力阻挡他们逃出大宁了。”蒋盛洪并不会因为厌恶尹冷辉就丧失自己的理智判断。",
+      "vi": "“Ta thấy người cứu trợ đã tìm được Đỗ Hoài Thương, giúp hắn phá bỏ bùa ngải của ông Yên, khi hắn hồi phục được một phần, tự bốc hỏa diệt thân, dẫn ta tới bao vây, rồi đột ngột phát nguy. Cố gắng trong lúc Lưu Thủ đại nhân chưa kịp phản ứng tiêu diệt ông Yên hay ông Chu, như vậy Lưu Thủ đại nhân một mình không thể trụ, sẽ không còn sức ngăn họ trốn khỏi Đại Ninh.” Giang Thịnh Hồng không vì ghét Yên Lãnh Huy mà mất lý trí."
+    },
+    {
+      "id": 25,
+      "cn": "若仅仅是青衣少女等人。自己这边肯定只会出动尹冷辉、周永和自己，还不至于劳烦左寒风，这样的情况将给他们可趁之机，尤其他们可能已经与杜怀伤会和了。",
+      "vi": "Nếu chỉ là cô gái áo xanh và những người khác, bên ta chắc chỉ ra mặt Yên Lãnh Huy, Chu Vĩnh và ta, chưa đến mức phải phiền bận Tả Hàn Phong; trường hợp ấy sẽ cho chúng cơ hội, nhất là khi chúng có thể đã hòa giải với Đỗ Hoài Thương."
+    },
+    {
+      "id": 26,
+      "cn": "尹冷辉笑道：“很简单的计划，但有的时候，越是简单越是有效，可惜已经被本座看穿。”",
+      "vi": "Nhậm Lãng Huy cười nói: “Kế hoạch rất đơn giản, nhưng đôi khi, càng đơn giản càng hiệu quả. Tiếc rằng đã bị bản tọa nhìn thấu.”"
+    },
+    {
+      "id": 27,
+      "cn": "“那该如何做？总不能眼睁睁看着他们离开吧？”目前负责密探的文成觉得好不容易抓住对方的尾巴，若是不利用，委实可惜。",
+      "vi": "“Vậy phải làm sao? Không thể để mắt mở nhìn chúng rời đi được chăng?” Hiện thời phụ trách mật thám Văn Thành cho rằng đã khó khăn mới nắm được đuôi kẻ địch, nếu không tận dụng thì thật là tiếc."
+    },
+    {
+      "id": 28,
+      "cn": "周永轻叹道：“若早有一两日，留守大功告成，无论他们有什么阴谋诡计，都是无妨，要不我们假装没发现，再拖两日。”",
+      "vi": "Chu Vĩnh nhẹ thở dài: “Nếu sớm hơn một hai ngày, Lưu Thủ đại nhân đại công cáo thành, bất kể bọn chúng có âm mưu quỷ kế gì, đều không thành vấn đề. Hay là chúng ta giả vờ không phát hiện, kéo dài thêm hai ngày nữa.”"
+    },
+    {
+      "id": 29,
+      "cn": "留守大人在做什么？蒋盛洪和文成尚是初次知晓此事，既震动又惊讶，隐约有着被瞒住的不爽，看来自己不再是留守大人的心腹了。",
+      "vi": "Lưu Thủ đại nhân đang làm gì? Tưởng Thịnh Hồng và Văn Thành lần đầu tiên biết được chuyện này, vừa chấn động vừa kinh ngạc, trong lòng thoáng chút bất mãn vì bị che giấu. Xem ra mình không còn là tâm phúc của Lưu Thủ đại nhân nữa."
+    },
+    {
+      "id": 30,
+      "cn": "“不行。”左寒风突然开口，否定了周永的建议，“如果是陷阱，杜狗贼肯定已经知道我们的密探发现了，若我们拖延时日，不立刻动手，他们就会闻出不对，明白我们在等待什么，不便行动，然后他们就会抓住这个机会，直接闯关，突出大宁，逃之夭夭。”",
+      "vi": "“Không được.” Tả Hàn Phong đột ngột lên tiếng, phủ nhận đề nghị của Chu Vĩnh, “Nếu là bẫy, cẩu tặc Đỗ Hoài Thương chắc chắn đã biết mật thám của chúng ta phát hiện ra chúng. Nếu chúng ta trì hoãn, không lập tức ra tay, bọn chúng sẽ ngửi ra điều bất thường, hiểu được chúng ta đang chờ đợi điều gì, không tiện hành động. Rồi chúng sẽ nắm lấy cơ hội này, trực tiếp phá quan, đột xuất Đại Ninh, tẩu thoát.”"
+    },
+    {
+      "id": 31,
+      "cn": "“可留守大人您？”周永皱眉道。",
+      "vi": "“Nhưng Lưu Thủ đại nhân ngài thì sao?” Chu Vĩnh nhíu mày hỏi."
+    },
+    {
+      "id": 32,
+      "cn": "“无妨，纵使未曾圆满，亦相差不多了，只要没有别的地阶，收拾他们易如反掌。”左寒风信心十足。",
+      "vi": "“Không sao, dù chưa viên mãn, cũng đã gần xong rồi. Chỉ cần không có Địa giai khác, thu thập bọn chúng dễ như trở bàn tay.” Tả Hàn Phong đầy tự tin."
+    },
+    {
+      "id": 33,
+      "cn": "周永略展眉头，不便提对方是轮回者，可能藏有对付外景的秘宝，反正也没什么，自己亦有一件！",
+      "vi": "Chu Vĩnh hơi giãn mày, không tiện nhắc đối phương là luân hồi giả, có thể tàng trữ bí bảo đối phó Ngoại Cảnh. Dù sao cũng chẳng có gì, bản thân mình cũng có một kiện!"
+    },
+    {
+      "id": 34,
+      "cn": "“好，那我们就将计就计，直接踩破陷阱。”尹冷辉冷笑起来，“他们最大的问题便是太想当然，低估了我们，觉得我们不可能将两件事情联系起来。”",
+      "vi": "“Được, vậy chúng ta sẽ dùng kế của chúng, trực tiếp đạp vỡ cái bẫy.” Nhậm Lãng Huy cười lạnh, “Lỗi lớn nhất của bọn chúng là quá chủ quan, đánh giá thấp chúng ta, cho rằng chúng ta không thể liên hệ hai chuyện này lại với nhau.”"
+    },
+    {
+      "id": 35,
+      "cn": "“而且还有留守大人的提升……”周永淡笑道。",
+      "vi": "“Hơn nữa còn có sự tăng tiến của Lưu Thủ đại nhân…” Chu Vĩnh mỉm cười đạm nhiên."
+    },
+    {
+      "id": 36,
+      "cn": "蒋盛洪看着侃侃而谈的他们，心中憋闷，朗声道：“卑职立刻召集高手，与大人一起围捕杜狗贼！”",
+      "vi": "Giang Thịnh Hồng nhìn họ tự tin nói chuyện, trong lòng ngột ngạt, lên tiếng to: “Thân tôi ngay lập tức triệu tập cao thủ, cùng đại nhân bao vây Đồ Cẩu tặc!”"
+    },
+    {
+      "id": 37,
+      "cn": "“不用，多余之人反而容易惊到他们，于我们出手前再次隐匿。”左寒风摆手道，“此次行动，由本官与两位先生突袭，你和蓝蝶守住外围，预防漏网之鱼。”",
+      "vi": "“Không cần, người thừa chỉ dễ làm bọn chúng hoảng hốt, lại ẩn nấp trước khi chúng ta ra tay.” Tả Hàn Phong vẫy tay, “Lần này, do bản quan cùng hai vị tiên sinh đột kích, ngươi và Lam Điệp giữ ngoại vi, phòng ngừa cá lọt lưới.”"
+    },
+    {
+      "id": 38,
+      "cn": "他没调动纪陶和文成，防止对方声东击西，突袭留守府，以家眷为人质，只要有高手在，主持大阵，自无后顾之忧。",
+      "vi": "Hắn không điều động Kỷ Đào và Văn Thành, phòng khi đối phương đánh đông kích tây, đột kích Lưu Thủ phủ, lấy gia quyến làm con tin. Chỉ cần có cao thủ ở lại, chủ trì đại trận, tự nhiên không có hậu hoạn."
+    },
+    {
+      "id": 39,
+      "cn": "“是，大人！”蒋盛洪与文成当即应承下来。",
+      "vi": "“Tuân lệnh, đại nhân!” Tưởng Thịnh Hồng và Văn Thành lập tức đáp lời."
+    },
+    {
+      "id": 40,
+      "cn": "至于方圆一里内的人，肯定不会提前疏散，那简直是在给对方通风报信，反正到时候留守大人和杜怀伤都会力求威力集中，在余波蔓延开来前，若运气足够，还是可以逃离的，至于不幸身亡的那些。只能说明他们命中注定，怨不得自己等人。",
+      "vi": "Còn những kẻ trong phạm vi một dặm, tất nhiên không thể sơ tán trước, làm vậy chẳng khác nào thông phong báo tin cho đối phương. Dẫu sao, đến lúc ấy, Đại nhân Lưu Thủ cùng Đỗ Hoài Thương đều sẽ tập trung uy lực, trước khi dư ba lan rộng, nếu may mắn đủ, vẫn có thể đào thoát. Còn những kẻ bất hạnh bỏ mạng, chỉ có thể nói là mệnh số đã định, oán trách ai cũng vô ích."
+    },
+    {
+      "id": 41,
+      "cn": "行商院子内，孟奇已经抛弃了纪陶的身份。与杜怀伤、江芷微等相对而立。",
+      "vi": "Trong sân nhà Hành Thương, Mạnh Kỳ đã vứt bỏ thân phận Kỷ Đào, đứng đối diện với Đỗ Hoài Thương, Giang Chỉ Vi và những người khác."
+    },
+    {
+      "id": 42,
+      "cn": "“他们真能察觉这是‘陷阱’？”杜怀伤的双手垂在两侧，精气神意内敛。没有丝毫犹疑和害怕。",
+      "vi": "“Họ thật sự có thể nhận ra đây là ‘bẫy’ không?” Đỗ Hoài Thương buông hai tay xuống hai bên, tinh khí thần ý thu liễm, không hề có chút do dự hay sợ hãi."
+    },
+    {
+      "id": 43,
+      "cn": "孟奇微笑道：“只要尹冷辉没被蛊虫吃掉脑子，应当能看得出来。”",
+      "vi": "Mạnh Kỳ mỉm cười nói: “Chỉ cần Yên Lãng Huy chưa bị côn trùng quỷ ăn mất não, ắt có thể nhìn ra.”"
+    },
+    {
+      "id": 44,
+      "cn": "“我们真正的目的是将左寒风、尹冷辉和周永调出留守府，不在他们有阵法辅助的地盘战斗，去掉地利的因素，将筹码集中于人和。”",
+      "vi": "“Mục đích thực sự của chúng ta là điều Tả Hàn Phong, Yên Lãng Huy và Chu Vĩnh ra khỏi Lưu Thủ Phủ, không giao chiến trên địa bàn có trận pháp hỗ trợ của chúng, loại bỏ yếu tố địa lợi, tập trung quân bài vào nhân hòa.”"
+    },
+    {
+      "id": 45,
+      "cn": "“而若他们看不出来，那岂不是更好？左寒风不至，我们可以从容收拾尹冷辉、周永和蒋盛洪，铲除左寒风的羽翼。让他独木难支。”",
+      "vi": "“Còn nếu chúng không nhìn ra, thì chẳng phải càng tốt hơn sao? Tả Hàn Phong không đến, chúng ta có thể ung dung thu dọn Yên Lãng Huy, Chu Vĩnh và Giang Thịnh Hồng, trừ khử cánh tay phải của Tả Hàn Phong, khiến hắn đơn độc khó chống.”"
+    },
+    {
+      "id": 46,
+      "cn": "这是孟奇学自算尽苍生和文曲星君的布局之法，只要隐藏好目的，很多时候，对方怎么选择都不太要紧，仅仅是难易程度的区别。",
+      "vi": "Đây là pháp bố cục mà Mạnh Kỳ học từ Toán Tận Thương Sinh và Văn Khúc Tinh Quân, chỉ cần ẩn giấu tốt mục đích, phần lớn thời điểm, đối phương chọn lựa thế nào cũng chẳng quan trọng, chỉ là khác biệt về mức độ dễ hay khó mà thôi."
+    },
+    {
+      "id": 47,
+      "cn": "“他们最大的问题是不了解我们的整体实力。”赵恒笑了一声，“到时候，我和殷妹妹分别缠住尹冷辉和周永，你们四人加秘宝，快速解决左寒风。”",
+      "vi": "“Vấn đề lớn nhất của chúng là không hiểu rõ thực lực tổng thể của chúng ta.” Triệu Hằng cười một tiếng, “Đến lúc ấy, ta và Diên muội muội sẽ phân biệt kiềm chế Yên Lãng Huy và Chu Vĩnh, bốn người các ngươi cộng thêm bí bảo, nhanh chóng giải quyết Tả Hàn Phong.”"
+    },
+    {
+      "id": 48,
+      "cn": "殷桃是指阮玉书，化用的假名。",
+      "vi": "Diên Đào chính là Nguyễn Ngọc Thư, dùng tên giả hóa thân."
+    },
+    {
+      "id": 49,
+      "cn": "杜怀伤是地阶九品。相当于外景水准，有他正面抗衡，再加上捆仙绳。以及孟奇、江芷微与齐正言的集火，左寒风似乎没有活下来的可能，就像孟奇等人在魔界碎片碰到的那个外景血魔，故而赵恒觉得希望极大，自己和阮玉书不用苦撑太久。",
+      "vi": "Đỗ Hoài Thương là Địa giai cửu phẩm, tương đương với chuẩn Ngoại Cảnh, có hắn chính diện kháng cự, cộng thêm Khốn Tiên Thằng, cùng hỏa lực tập trung của Mạnh Kỳ, Giang Chỉ Vi và Tề Chính Ngôn, Tả Hàn Phong dường như không có khả năng sống sót, giống như tên Huyết Ma Ngoại Cảnh mà Mạnh Kỳ và những người khác gặp phải ở mảnh vỡ Ma Giới, cho nên Triệu Hằng cảm thấy hy vọng rất lớn, bản thân và Nguyễn Ngọc Thư không cần phải khổ chiến quá lâu."
+    },
+    {
+      "id": 50,
+      "cn": "孟奇微皱眉头：“有两个问题不太妥当。”",
+      "vi": "Mạnh Kỳ hơi nhíu mày: “Có hai vấn đề không được ổn thỏa.”"
+    },
+    {
+      "id": 51,
+      "cn": "“什么问题？”杜怀伤挑了挑眉毛。",
+      "vi": "“Vấn đề gì?” Đỗ Hoài Thương nhướng mày."
+    },
+    {
+      "id": 52,
+      "cn": "“周永来历神秘，可能也身怀秘宝，若不预防这点，或许满盘皆输，损失惨重。”这是孟奇和江芷微等人早就讨论过的问题。到时候可能出现双方兑子的情况：左寒风和杜怀伤暂时脱离战斗，自己五人对抗尹冷辉和周永。",
+      "vi": "“Chu Vĩnh lai lịch bí ẩn, có thể cũng thân hoài bí bảo, nếu không phòng bị điểm này, có lẽ sẽ toàn bộ thất bại, tổn thất nặng nề.” Đây là vấn đề mà Mạnh Kỳ và Giang Chỉ Vi cùng những người khác đã thảo luận từ lâu. Đến lúc ấy có thể xuất hiện tình huống đổi quân: Tả Hàn Phong và Đỗ Hoài Thương tạm thời thoát khỏi chiến đấu, năm người bọn họ đối kháng Yên Lãng Huy và Chu Vĩnh."
+    },
+    {
+      "id": 53,
+      "cn": "他们都是半步外景中不错的水准。又身怀诡秘的巫蛊之术，胜负难料。而若短时间内不能削弱敌人，取得优势，等到左寒风脱困，事情就麻烦了。",
+      "vi": "Họ đều ở mức độ không tệ trong Bán Bộ Ngoại Cảnh, lại thân hoài thuật phù chú quỷ bí, thắng bại khó lường. Mà nếu trong thời gian ngắn không thể suy yếu kẻ địch, giành được ưu thế, đợi đến khi Tả Hàn Phong thoát khỏi khốn cảnh, sự tình sẽ trở nên phiền toái."
+    },
+    {
+      "id": 54,
+      "cn": "“还有一点，左寒风这段时日神神秘秘，不知道再做什么，不能不防。”孟奇将心中忧虑合盘道出。",
+      "vi": "“Còn một điểm nữa, Tả Hàn Phong mấy ngày nay thần thần bí bí, không biết đang làm gì, không thể không phòng bị.” Mạnh Kỳ nói hết nỗi lo trong lòng."
+    },
+    {
+      "id": 55,
+      "cn": "这也是他选择尽快动手的原因，不能再拖下去了，越拖越是危险。",
+      "vi": "Đây cũng là lý do hắn chọn ra tay sớm, không thể trì hoãn thêm nữa, càng trì hoãn càng nguy hiểm."
+    },
+    {
+      "id": 56,
+      "cn": "“可除了周永和尹冷辉，没谁知道左寒风在做什么，而且时光不等人，来不及详细调查了。”江芷微手握长剑，面无波澜。",
+      "vi": "“Nhưng ngoài Chu Vĩnh và Yên Lãng Huy, không ai biết Tả Hàn Phong đang làm gì, mà thời gian không chờ đợi ai, không kịp điều tra chi tiết.” Giang Chỉ Vi tay cầm trường kiếm, mặt không gợn sóng."
+    },
+    {
+      "id": 57,
+      "cn": "杜怀伤负手踱步：“可有良策？”",
+      "vi": "Đỗ Hoài Thương chắp tay sau lưng, đi lại: “Có thượng sách gì không?”"
+    },
+    {
+      "id": 58,
+      "cn": "他一贯不以计谋见长。",
+      "vi": "Hắn nhất quán không lấy mưu kế làm sở trường."
+    },
+    {
+      "id": 59,
+      "cn": "其实孟奇也差不多，但有学习的对象，舒展眉头，呵呵笑道：“我们可以把两个问题并在一起解决，将目标从左寒风改成周永，无论左寒风再有什么变化，有殷桃的琴音，有杜天王的正面抗衡，拖住几息还是能办到的，然后老五与表哥联手缠住尹冷辉，我直接动用秘宝，与师姐一起瞬杀周永，让他来不及祭出秘宝！”",
+      "vi": "Thực ra Mạnh Kỳ cũng chẳng khác là bao, nhưng có đối tượng để học hỏi, giãn mày, ha hả cười nói: “Chúng ta có thể giải quyết hai vấn đề cùng lúc, đổi mục tiêu từ Tả Hàn Phong sang Chu Vĩnh, bất luận Tả Hàn Phong có biến hóa gì, có cầm âm của Diên Đào, có chính diện kháng cự của Đỗ Thiên Vương, trì hoãn vài hơi thở vẫn làm được, rồi Lão Ngũ cùng biểu ca liên thủ kiềm chế Yên Lãng Huy, ta trực động dụng bí bảo, cùng sư tỷ tức sát Chu Vĩnh, khiến hắn không kịp tế xuất bí bảo!”"
+    },
+    {
+      "id": 60,
+      "cn": "对付外景的捆仙绳用来对付周永，那绝对是大材小用，可如此一来，可以很快解决他，若处置得当，还能得到他手中的秘宝，反过来再对付左寒风，纵使他没有秘宝，自己等人也铲除了左寒风的羽翼，哪怕打不过，逃还是能逃掉的。",
+      "vi": "Dùng Thôn Tiên Thằng để đối phó với kẻ ở cảnh Ngoại Cảnh, rồi lại dùng nó để đối phó với Chu Vĩnh, quả thực là đại tài tiểu dụng. Nhưng làm vậy có thể nhanh chóng giải quyết hắn, nếu xử trí khéo léo, còn có thể đoạt được bí bảo trong tay hắn, sau đó quay lại đối phó với Tả Hàn Phong. Dẫu hắn không có bí bảo, bọn ta cũng đã nhổ đi cánh tay của Tả Hàn Phong, cho dù không đánh lại, thì chạy vẫn chạy được."
+    },
+    {
+      "id": 61,
+      "cn": "有周永身上的物品在，自不怕善功扣除，而且救出了杜怀伤，任务也算完成一半！",
+      "vi": "Có vật trên người Chu Vĩnh, tự nhiên không sợ bị trừ Thiện Công, hơn nữa đã cứu được Đỗ Hoài Thương, nhiệm vụ cũng coi như hoàn thành một nửa!"
+    },
+    {
+      "id": 62,
+      "cn": "这样的情况，每个人都想到，被孟奇一说，皆是豁然开朗，江芷微轻笑道：“老王，你不愧是老王……”",
+      "vi": "Trong tình huống như vậy, ai nấy đều nghĩ tới, nghe Mạnh Kỳ nói một câu, mọi người đều hốt nhiên khai mở, Giang Chỉ Vi khẽ cười: “Lão Vương, ngươi quả không hổ là Lão Vương……”"
+    },
+    {
+      "id": 63,
+      "cn": "她这是在调侃孟奇有点像老王王思远了。",
+      "vi": "Nàng đang trêu chọc Mạnh Kỳ có chút giống Lão Vương Vương Tư Viễn."
+    },
+    {
+      "id": 64,
+      "cn": "杜怀伤思忖了一遍，绝对没有问题，重重点头：“好，就等着他们来了！”",
+      "vi": "Đỗ Hoài Thương suy nghĩ một lượt, tuyệt đối không có vấn đề, gật đầu thật mạnh: “Được, cứ đợi bọn họ tới!”"
+    },
+    {
+      "id": 65,
+      "cn": "天色近暗，街道行人减少，一片安宁祥和的景象，而暗流开始湍急。",
+      "vi": "Trời sắp tối, người qua lại trên đường phố giảm bớt, một cảnh an ninh hòa hợp, mà dòng chảy ngầm bắt đầu cuồn cuộn."
+    },
+    {
+      "id": 66,
+      "cn": "左寒风、尹冷辉和周永悄然靠近了行商院子。(",
+      "vi": "Tả Hàn Phong, Doãn Lệnh Huy và Chu Vĩnh lặng lẽ tiến gần đến sân của thương nhân."
+    }
+  ]
+}

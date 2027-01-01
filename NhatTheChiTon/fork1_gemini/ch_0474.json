@@ -1,0 +1,117 @@
+{
+  "id": 474,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 100,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "1": {
+      "issue": "Dịch nhầm '师镖头' (Sư tiêu đầu) thành 'Thầy bảo đầu'. '师' là họ Sư.",
+      "suggestion": "Sư tiêu đầu và những người đồng hành đều chưa từng nghe tới Lục Diệt Nhân Ma..."
+    },
+    "21": {
+      "issue": "Dịch nhầm '师镖头' thành 'Thầy bảo đầu'; '懒驴打滚' dịch lộn xộn khó hiểu ('như lừa lộn một con lừa lười'); '避开要害' thiếu sót.",
+      "suggestion": "Sư tiêu đầu không thể kiềm chế, lao lên đón lấy móng quỷ. Trong lúc vội vã, hắn tung mình lượn một cú né tránh yếu hại."
+    },
+    "22": {
+      "issue": "Lậm cấu trúc Hán Việt và ngắt câu cụt lủn ('Kiếm quang nhất nhãn', 'phẫn bất quý thân').",
+      "suggestion": "Kiếm quang lóe lên, Cố Trường Thanh bất chấp tất cả gạt phăng mấy tên bên cạnh, toàn lực cứu viện."
+    },
+    "24": {
+      "issue": "Giữ nguyên cụm Hán Việt khó hiểu ở cuối câu.",
+      "suggestion": "Trải qua nhiều biến cố, trong lòng Cố Trường Thanh tràn đầy tử khí quyết tâm chiến đấu đến cùng!"
+    },
+    "25": {
+      "issue": "Câu văn bị lủng củng, thiếu vị ngữ ('trên thân Cố Trường Thanh mấy chỗ thương hoạn').",
+      "suggestion": "Phập phập phập! Lợi khí đâm vào thịt, trên người Cố Trường Thanh trúng mấy vết thương, máu tươi tuối xối xả, hắn vẫn cắn răng xông thẳng đến trước mặt Sư tiêu đầu."
+    },
+    "26": {
+      "issue": "Lậm cấu trúc Hán Việt ('chiến đắc khởi hứng', 'tả thủ tùy chi', 'chí đại thịnh').",
+      "suggestion": "“Cùng chết đi!” Ngạ Quỷ Tán Nhân đánh đến hăng máu, tay trái vung lên theo, âm khí lạnh lẽo đại thịnh, khiến vùng xung quanh tựa như biến thành địa phủ."
+    },
+    "27": {
+      "issue": "Lậm Hán Việt nặng nề và giữ nguyên từ tiếng Trung ('đông cương', 'bất cấp', 'mang nhiên', 'Hồ hải' viết thường sai tên riêng).",
+      "suggestion": "Huyết mạch Cố Trường Thanh đông cứng, vung kiếm không kịp, chỉ có thể trơ mắt nhìn quỷ chưởng đánh tới. Trong lòng hắn bất giác dâng lên vô số niệm đầu: nhớ lại thiên luân chi lạc thời niên thiếu, nhớ đến sự sảng khoái khi tung hoành ngang dọc ở Hãn Hải, nghĩ đến nỗi đau khi nghe tin dữ, nghĩ đến sự ngỡ ngàng và khoái cảm khi báo thù rửa hận, nghĩ đến sự kiên trì phát phẫn đồ cường, nằm gai nếm mật, cuối cùng tụ lại thành một tiếng thở dài:"
+    },
+    "31": {
+      "issue": "Dịch thô và lậm Hán Việt ('náo nộ chi ý', câu tục ngữ 'ai ăn gấu tâm báo tử đản').",
+      "suggestion": "Lúc âm thanh vừa cất lên, trong lòng Ngạ Quỷ Tán Nhân còn đang giận dữ, kẻ nào ăn gan hùm mật gấu mà dám nhúng tay vào chuyện của La Giáo?"
+    },
+    "32": {
+      "issue": "Lậm cấu trúc Hán Việt ('nan dĩ tự trì', 'tử sắc lôi điện loạn toan', 'khuy tán').",
+      "suggestion": "Nhưng tiếng thét như sấm sét cuồn cuộn rót vào tai, khiến nguyên thần hắn chấn động, khó giữ mình tĩnh táo, trước mắt toàn là tia chớp tím xẹt ngang dọc, xung quanh là những luồng âm tà chi khí đang tản mát."
+    },
+    "33": {
+      "issue": "Dịch thô, lậm cấu trúc Hán Việt ('Vật lộn quay đầu', 'tượng đất gỗ').",
+      "suggestion": "Hắn chật vật quay đầu lại, chỉ thấy một bóng người từ dưới sườn núi xông thẳng vào vòng vây, đao quang trong tay chớp liên hồi, từng tên giáo chúng như bù nhìn bằng đất, hoàn toàn không có sức phản kháng, mặc cho hắn lướt qua."
+    },
+    "37": {
+      "issue": "Lậm Hán Việt ('Nhân đích danh, thụ đích ảnh', 'lược hồ do dự', 'cao thanh lực hô').",
+      "suggestion": "Tên tuổi của người, cái bóng của cây, đồng tử hắn co rụt lại, do dự một chút rồi cất cao giọng gầm lên:"
+    },
+    "39": {
+      "issue": "Lậm Hán Việt nặng nề ('tẩu gia chi cẩu', 'trực toan sơn cương tả측 mật lâm', 'chuyển thốn tiêu thất').",
+      "suggestion": "Lời vừa dứt, hắn đã như chó nhà có tang, lao thẳng vào khu rừng rậm bên trái sườn núi, biến mất trong chớp mắt."
+    },
+    "48": {
+      "issue": "Hân xuýt vài câu",
+      "suggestion": "Hàn huyên vài câu"
+    },
+    "65": {
+      "issue": "Cố Trường Thu thu lại hộp gỗ",
+      "suggestion": "Cố Trường Thanh thu lại hộp gỗ"
+    },
+    "67": {
+      "issue": "Cố Trường Thu nói ngắn gọn",
+      "suggestion": "Cố Trường Thanh nói ngắn gọn"
+    },
+    "69": {
+      "issue": "Cố Trường Thu cười nhẹ",
+      "suggestion": "Cố Trường Thanh cười nhẹ"
+    },
+    "70": {
+      "issue": "Thấy Cố Trường Thu không có biểu hiện",
+      "suggestion": "Thấy Cố Trường Thanh không có biểu hiện"
+    },
+    "71": {
+      "issue": "Trường Thu, sau khi báo thù",
+      "suggestion": "Trường Thanh, sau khi báo thù"
+    },
+    "72": {
+      "issue": "Cố Trường Thu sững người",
+      "suggestion": "Cố Trường Thanh sững người"
+    },
+    "74": {
+      "issue": "Ánh mắt Cố Trường Thu trở nên u ám",
+      "suggestion": "Ánh mắt Cố Trường Thanh trở nên u ám"
+    },
+    "76": {
+      "issue": "Cố Trường Thu có chút mơ hồ",
+      "suggestion": "Cố Trường Thanh có chút mơ hồ"
+    },
+    "78": {
+      "issue": "Cố Trường Thu cười khổ",
+      "suggestion": "Cố Trường Thanh cười khổ"
+    },
+    "86": {
+      "issue": "Cụm '他先干为尽' dịch thành 'Hắn uống cạn chén trước' chưa đúng nghĩa gốc 'uống trước một chén để làm cạn (ly)' hoặc 'uống cạn làm biểu suất'.",
+      "suggestion": "Nâng ly uống cạn trước."
+    },
+    "87": {
+      "issue": "Từ '下巴略勾' dịch là 'cằm hơi hất lên' là chưa chuẩn, '勾' nghĩa là hơi cụp/quặp xuống hoặc trỏm nhẹ.",
+      "suggestion": "cằm hơi cụp xuống"
+    },
+    "88": {
+      "issue": "Cụm '关系匪浅' dịch là 'không hề xa lạ' bị giảm nghĩa, thực tế là quan hệ rất sâu sắc/không tầm thường.",
+      "suggestion": "quan hệ rất sâu sắc"
+    },
+    "90": {
+      "issue": "Vế '樊长苗挥洒意气' dịch thành 'Phan Trường Miêu tung hồn khí' là sai nghĩa và lạm dụng từ lạ, '挥洒意气' là phóng khoáng, thể hiện hào khí/ý khí.",
+      "suggestion": "Phan Trường Miêu phóng khoáng bày tỏ hào khí."
+    },
+    "91": {
+      "issue": "Cụm '一艘楼船' ở đây dịch lộn xộn thành 'một tàu lầu'.",
+      "suggestion": "một chiếc lâu thuyền"
+    }
+  }
+}

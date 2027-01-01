@@ -1,0 +1,21 @@
+{
+  "id": 465,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi gõ chữ lọt ký tự Trung Quốc và dịch sai tên",
+      "suggestion": "Đổi 'Ngày Tư ngày ấy' thành 'Na Nhật Tô'."
+    },
+    "43": {
+      "issue": "Dùng từ 'kiếm' cho trường hợp nhân vật dùng đao, và cụm 'một cú chọc' nghe ngang và thô.",
+      "suggestion": "Hắn rút trường đao ra với tiếng vang rền, nhẹ nhàng lướt một cái, moi ra một túi hương từ trong ngực áo của Độc Nhãn..."
+    },
+    "61": {
+      "issue": "Cụm 'Tuyết Hoa nheo mắt' dịch chưa chính xác nghĩa của từ '雪花眯眼' (tuyết bay làm nheo mắt).",
+      "suggestion": "Tuyết rơi làm nheo mắt, nhưng cảm giác đối phương ngày càng gần..."
+    }
+  }
+}

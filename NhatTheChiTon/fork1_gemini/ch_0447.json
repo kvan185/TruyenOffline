@@ -1,0 +1,81 @@
+{
+  "id": 447,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 1,
+  "flagged_count": 18,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'gà肋' lạm dụng âm Hán Việt cứng nhắc",
+      "suggestion": "gân gà"
+    },
+    "15": {
+      "issue": "Lỗi gõ phẩy thành chấm và dịch sai thành ngữ '高屋建瓴' (cao ốc kiến linh -> cao xá kiến linh/ như đứng trên cao dựng sào)",
+      "suggestion": "còn đao kiếm chi pháp ở Khai Khiếu kỳ thì quá mức nông cạn và cơ bản, với cảnh giới đao pháp và kiếm pháp hiện tại của Mạnh Kỳ, bản thân cũng có thể rất nhanh mò mẫm ra."
+    },
+    "27": {
+      "issue": "Đại từ 'Ngài' không phù hợp với không gian thoại nội tâm và xưng hô của nhân vật",
+      "suggestion": "Hắn lúc này tâm trạng hỗn độn, như có cảm giác một chén rượu giải thoát ngàn nỗi buồn."
+    },
+    "35": {
+      "issue": "Dịch sai xưng hô 'đệ tử truyền thừa chính tông' thành lủng củng, lậm cấu trúc",
+      "suggestion": "Đại ca, chẳng phải lúc trước đệ từng nhắc đến một vị tri kỷ sinh tử sao? Đích truyền đại tông phái võ đạo, hào quang rực rỡ, lòng ôm kiếm ý, phóng khoáng hào sảng..."
+    },
+    "40": {
+      "issue": "Tử Quan",
+      "suggestion": "Tử quan (死关 - bế quan sinh tử)"
+    },
+    "43": {
+      "issue": "Lão diện",
+      "suggestion": "Mặt già / Gương mặt già nua"
+    },
+    "52": {
+      "issue": "Cao Lạn; có tình ly? Tổng lại",
+      "suggestion": "tình ly biệt? Tóm lại"
+    },
+    "58": {
+      "issue": "Kiếm Nhị Tam",
+      "suggestion": "Kiếm Hai Mươi Ba"
+    },
+    "60": {
+      "issue": "Cao ca ca",
+      "suggestion": "Cao đại ca"
+    },
+    "73": {
+      "issue": "Cao Lạn",
+      "suggestion": "Cao Lãm"
+    },
+    "79": {
+      "issue": "bạn回来",
+      "suggestion": "ngươi trở về"
+    },
+    "80": {
+      "issue": "Cụm 'từ xưa tình ly biệt' hoặc 'tâm sự chia ly' thuần Việt hơn; 'nghĩ lại muốn gặp ngươi một lần nữa' lủng củng so với 'nghĩ rằng muốn gặp lại ngươi'.",
+      "suggestion": "Luôn có chút tâm sự chia ly, nghĩ đến việc muốn gặp lại ngươi..."
+    },
+    "86": {
+      "issue": "Lậm cấu trúc Hán Việt 'hãn bất uý tử' (không sợ chết).",
+      "suggestion": "...vậy mà lại dám liều mình, không sợ chết mà chiến đấu."
+    },
+    "88": {
+      "issue": "Lậm nguyên văn Hán Việt 'não co' (não tàn/tưng tửng), 'nhân tiền hiển thánh', 'bình thư', 'nhất mã đương tiên'.",
+      "suggestion": "“Ngươi luôn tự nói mình hay dở hơi, thích thể hiện trước mặt người khác, luôn muốn trở thành loại hiệp khách trong sách bình thoại, luôn có những lời lẽ thú vị, những hành động buồn cười, khiến người ta không nhịn được cười. Nhưng vào lúc then chốt, ngươi tuyệt đối xông lên đầu tiên, không hề lùi bước mà chắn ở phía trước, khiến người ta có thể tin cậy.”"
+    },
+    "89": {
+      "issue": "'Tượng đá ngọc bột' dịch sai nghĩa của '粉雕玉砌' (phấn điêu ngọc khí - chỉ trẻ con bụ bẫm, trắng trẻo như nặn bằng bột phấn, đẽo bằng ngọc); 'không thiếu' ngược nghĩa với '没把子' (vô lằn ranh/vô tích sự/không có điểm dừng hoặc tùy tiện); 'ổn định, đáng tin cậy' chưa mượt bằng 'chững chạc, đáng tin'.",
+      "suggestion": "Lúc ấy, ngươi bụ bẫm đáng yêu, ta xem ngươi như em trai, nhưng dần dần, ngươi cao hơn ta, cũng ngày càng trưởng thành, miệng lưỡi dẫu hay đùa cợt không điểm dừng, nhưng hành động thực tế lại chững chạc, đáng tin cậy."
+    },
+    "90": {
+      "issue": "'Ngọc Thư muội cùng ta cô đơn từ nhỏ' lủng củng.",
+      "suggestion": "...còn có Ngọc Thư muội muội có hoàn cảnh cô đơn từ nhỏ giống ta..."
+    },
+    "98": {
+      "issue": "'nàng giọng mềm mại nói' cấu trúc ngược và lủng củng.",
+      "suggestion": "Nàng cất giọng thanh tao ngâm nga:"
+    },
+    "100": {
+      "issue": "'Sơn hoa diễm lệ mà đa tư' còn mang âm hưởng tiếng Trung.",
+      "suggestion": "...chỉ thấy hoa núi rực rỡ muôn màu, dần dần che khuất bóng dáng áo vàng kia."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 455,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Câu dịch 'Phượng thăng' mà đến sao? bị lỗi chính tả và cứng nhắc cấu trúc.",
+      "suggestion": "“Phi thăng” mà đến sao?"
+    },
+    "19": {
+      "issue": "Dùng từ 'đầu óc' không phù hợp với văn phong tiên hiệp cổ trang.",
+      "suggestion": "trò đùa / ý tưởng mới lạ thú vị"
+    },
+    "21": {
+      "issue": "Tên riêng 'Càn Luân' sai âm Hán Việt chuẩn, nguyên tác là 昆仑 (Côn Lôn).",
+      "suggestion": "Côn Lôn"
+    },
+    "29": {
+      "issue": "Cụm từ 'Viên diệu' là lỗi chính tả gõ phím, cần sửa thành 'Huyền diệu'.",
+      "suggestion": "Huyền diệu"
+    },
+    "40": {
+      "issue": "Câu dịch 'bản thân cũng chỉ là bằng chứng phụ, nguồn gốc chính vẫn là Trái Đất và thế giới luân hồi Lục Đạo' lủng củng và sai lệch ý '旁证' (bằng chứng bên lề / chứng cứ tham khảo bên ngoài).",
+      "suggestion": "Dù sao bản thân cũng chỉ dùng để tham khảo bên ngoài, nguồn gốc thực sự vẫn là Trái Đất và thế giới luân hồi Lục Đạo của bản thân."
+    },
+    "43": {
+      "issue": "Cụm 'không vào城不生火' bị sót chữ 'thành', và vế 'không vào thành thì không nhóm lửa' chưa chính xác nghĩa gốc (không vào thành, không nhóm lửa nấu nướng).",
+      "suggestion": "Không vào thành, không nhóm lửa, đói thì hái quả, buồn ngủ thì nằm đất đả tọa..."
+    }
+  }
+}

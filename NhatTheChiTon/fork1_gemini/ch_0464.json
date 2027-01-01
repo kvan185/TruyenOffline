@@ -1,0 +1,37 @@
+{
+  "id": 464,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi dịch '虚幻一拨' thành 'ảo ảnh một đợt' gây lủng củng, không rõ nghĩa.",
+      "suggestion": "hất tay một cái/lệnh bài hư ảo khẽ động"
+    },
+    "20": {
+      "issue": "Dịch nhầm '萨满' thành 'Sa-ma-ma' (phải là thầy cúng hoặc shaman giống các câu trước).",
+      "suggestion": "thầy cúng"
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'hứng thú với hàng Nam' ở bản gốc tiếng Trung là '南货' (hàng hóa miền Nam/hàng Nam, nhưng câu này lậm: '很有兴趣南货' là cấu trúc động từ 'muốn buôn bán hàng Nam' hoặc dịch thoát nghĩa là 'có hứng thú với việc buôn bán hàng Nam').",
+      "suggestion": "rất hứng thú với việc buôn bán hàng Nam"
+    },
+    "50": {
+      "issue": "Dùng từ 'Vua Sói' không nhất quán với các đoạn khác ('Lang Vương').",
+      "suggestion": "Tính ra thời gian, Lang Vương gần như đã hồi phục từ những thương tích hắn gây ra cho mình, với cảnh giới trước đây, hắn nên đã đến giai đoạn tìm kiếm đột phá; nếu thực sự như vậy, chưa chắc không có cơ hội, vấn đề là trên thảo nguyên có không ít đối tượng thích hợp, nên khó xác định mục tiêu của Lang Vương."
+    },
+    "52": {
+      "issue": "Dịch nhầm '中原' (Trung Nguyên) thành 'Trung Nguyên' nhưng đoạn sau '铁升这个狼崽子少有出手' lại dịch là 'đứa sói con ít khi ra tay' lậm cấu trúc và sai nghĩa, '中原回来后' là 'sau khi từ Trung Nguyên trở về'.",
+      "suggestion": "Dù sau khi từ Trung Nguyên trở về, con sói non Thiết Thăng này rất ít khi ra tay, trông có vẻ đã đến giai đoạn sắp đột phá, nhưng ngoại trừ dòng chính của Kim Trướng và Trường Sinh Giáo, những cường giả thảo nguyên có thể thỏa mãn nhu cầu đột phá của hắn không ít, chúng ta chỉ có thể chọn ra trọng điểm."
+    },
+    "60": {
+      "issue": "Tên nhân vật 那日苏 đoạn trước dịch là 'Na Nhật Tô' (đúng), đoạn này dịch thành 'Nạp Nhĩ Tư' gây bất nhất.",
+      "suggestion": "“Na Nhật Tô?” Mạnh Kỳ căn bản chẳng biết kẻ này là ai."
+    },
+    "63": {
+      "issue": "Tên nhân vật 那日苏 đoạn trước dịch là 'Na Nhật Tô', ở đây lại dịch thành 'Nạp Nhĩ Tư'.",
+      "suggestion": "“Chúng ta sẽ một lần nữa tung tin bất lợi cho Lang Vương, hy vọng lão huynh Đặc Mộc Nhĩ và đệ đệ Triết Biệt giám sát Na Nhật Tô cùng thuộc hạ của hắn, truy tung tìm ra Lang Vương!” Đạt Nhật A Xích hơi ngẩng đầu, giọng nói âm trầm."
+    }
+  }
+}

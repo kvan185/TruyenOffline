@@ -1,0 +1,49 @@
+{
+  "id": 475,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "12": {
+      "issue": "Sai tên riêng địa danh/nhân vật do dịch nghĩa và nhầm lẫn: án Thái lâu -> An Thái Lâu, Trương Nghị -> Triệu Nghị, Nhân tứ -> Nhân tích (人迹)",
+      "suggestion": "Qua trung sân của An Thái Lâu, Triệu Nghị ngó thấy một khung cảnh hồ quang sơn thủy, cây xanh che phủ. Nơi đây vốn hiếm dấu chân người, chỉ có vài tiểu lâu đứng vững trong đó, toàn hưởng niềm yên tĩnh thanh bình."
+    },
+    "26": {
+      "issue": "Dùng từ 'phàm tục' chưa chuẩn xác với ngữ cảnh 'vội vã, nôn nóng' (浮躁急切)",
+      "suggestion": "Trong mắt Phùng Chinh và Triệu Nghị, chỉ thấy động tĩnh của hắn đều tự nhiên như trời tạo, cử chỉ đều hài hòa với chốn thanh tĩnh, khiến sự nôn nóng vội vã trong lòng họ dần chìm xuống."
+    },
+    "30": {
+      "issue": "Dùng từ 'phàm tục' không khớp với nghĩa gốc 'sự nôn nóng, bứt rứt'",
+      "suggestion": "Nhìn Mạnh Kỳ không nhanh không chậm rót trà, nhìn động tác của hắn hợp với tiết tấu trời đất, nhìn làn sương trắng cuồn cuộn và lớp bọt sữa trên mặt nước, Triệu Nghị cảm thấy sự bứt rứt trong lòng bị rửa sạch hoàn toàn, cả người chìm đắm trong cõi trời đất thanh tĩnh an nhiên này, tâm thần bình hòa, vui vẻ tự tại."
+    },
+    "34": {
+      "issue": "Cụm 'kính nể' dùng quá nặng cho thái độ của Phùng Chinh (vốn đang kiêu ngạo, chỉ là thừa nhận sự lợi hại)",
+      "suggestion": "Nghĩ đến sự tĩnh lặng bình yên vừa rồi gần như cuốn cả mình vào, Phùng Chinh nheo mắt, lại một lần nữa nhìn cao Mạnh Kỳ, quả nhiên đệ nhất Nhân Bảng có chút phi phàm."
+    },
+    "35": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc và sai nghĩa thoát ý đoạn '再打熬年龄内外交汇'",
+      "suggestion": "Hắn chưa từng trải qua Thiên Nhân hợp nhất mà đã đột phá đến bán bộ, sau đó lại mài giũa để nội ngoại giao hội theo đúng tuổi tác, nên thiếu hiểu biết trực quan về cảnh giới này, chỉ sau vụ Hưng Vân Trang mới thực sự coi trọng, giờ lại càng thấy phi thường."
+    },
+    "49": {
+      "issue": "Cụm từ 'sơ học tạt luyện' và 'trà đạo sư' lậm cấu trúc Hán và sai thuật ngữ",
+      "suggestion": "Hắn mới học việc không lâu, chiều nay thấy người pha trà phân chia trà như thế, bèn y theo đó học tập, giả làm phong thái cao nhân để dọa Triệu lão tam."
+    },
+    "52": {
+      "issue": "Lỗi dịch nghĩa câu 'gần như có cảm giác của Hà Cửu và Vương Tư Viễn ban đầu' và đoạn 'dưới sự kéo kéo của khí khí một bước lên thiên'",
+      "suggestion": "Không được xem nhẹ, có phong phanh cảm giác như Hà Cửu và Vương Tư Viễn thuở trước, nhưng thời gian còn non, thiếu chút hỏa hầu. Nếu có cơ hội, vielleicht dưới sự tác động của khí cơ có thể một bước lên mây, nếu có thể lôi kéo, ba bốn năm tới sẽ đủ sức trọng dụng."
+    },
+    "53": {
+      "issue": "Lỗi dịch 'tự bỏ phần thân thể, kiếm đi lối lệch'",
+      "suggestion": "tự cụt đi một phần thân thể, kiếm đi lối tắt, mới có thể bước lên ngoại cảnh, sau này đột phá sẽ vô cùng gian nan, còn nhân vật như Tô Mạnh..."
+    },
+    "80": {
+      "issue": "Cụm 'quét sạch tám phương' đặt ở cuối câu làm dịch vị bị lủng củng, lậm cấu trúc convert.",
+      "suggestion": "Đó là Bàn Long Trượng nặng tám mươi cân, có uy lực quét sạch tám phương!"
+    },
+    "86": {
+      "issue": "Lỗi dịch máy ngớ ngẩn 'Chủ quán tiền' (tiền là họ Tiền) và 'thần thánh lảo đảo' (thần thần đảo đảo = thần trí bất định, lẩm cẩm).",
+      "suggestion": "“Tiền quán chủ không biết vì sao mãi vẫn không thể đột phá, ngược lại còn trở nên thần trí bất định, thực lực giảm sút rõ rệt…”"
+    }
+  }
+}

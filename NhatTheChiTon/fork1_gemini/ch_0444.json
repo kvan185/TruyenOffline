@@ -1,0 +1,97 @@
+{
+  "id": 444,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 93,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Lỗi đánh máy trong từ 'ơng'",
+      "suggestion": "Vô nhân dám đương kỳ phong"
+    },
+    "1": {
+      "issue": "Cấu trúc 'thân khổ chiến bì khốn' lậm Hán Việt nặng nề và khó hiểu",
+      "suggestion": "ai chẳng phải thân thể mệt mỏi, khổ chiến bơ phờ"
+    },
+    "3": {
+      "issue": "Dùng từ 'sát chiêu' lặp lại trong câu; 'tay phải gãy' chưa mượt",
+      "suggestion": "Giang Chỉ Vi gãy tay phải, trọng thương đầy mình, ước chừng chỉ còn đủ sức tung ra một đòn sát thủ"
+    },
+    "5": {
+      "issue": "Lỗi đánh máy chữ 'đồng nghiệp' (同事)",
+      "suggestion": "đồng thời"
+    },
+    "10": {
+      "issue": "Tên bảo vật bị dịch lệch so với đoạn trước và sau ('真皇玺' dịch là Chân Hoàng Ấp)",
+      "suggestion": "Nó tương tự 'Chân Hoàng Ấp', nhưng uy nghiêm hơn..."
+    },
+    "12": {
+      "issue": "Lỗi gõ sai tên bảo vật (Ấp thay vì Ấn)",
+      "suggestion": "Bản sao của 'Cửu Long Ấn'? Bản sao thần binh gia truyền của họ Triệu ở Thần Đô?"
+    },
+    "14": {
+      "issue": "Tên nhân vật bị dịch nhầm thành Triệu Hằng (trong bản gốc chữ Hán là Triệu thị / Hoàng tử)",
+      "suggestion": "Thật có thể Thần Đô Triệu thị lại nỡ tách khí tức thần binh cho một vị hoàng tử không được coi trọng sao?"
+    },
+    "20": {
+      "issue": "Từ 'thoát súc' (脱缩) dịch thành 'co rút' chưa chuẩn văn cảnh võ hiệp",
+      "suggestion": "cũng không mảy may lùi bước."
+    },
+    "24": {
+      "issue": "Cụm 'kim hoàng đại tác, tựa như mặt trời' lậm cấu trúc Hán",
+      "suggestion": "toàn thân chói lọi ánh kim, tựa như một vầng thái dương"
+    },
+    "29": {
+      "issue": "Từ 'Triệu Đại Hộ' (Đại Hộ ở đây nghĩa là nhà giàu/đại gia) dịch chưa thoát ý",
+      "suggestion": "Triệu đại gia đã dùng tiểu ấn..."
+    },
+    "33": {
+      "issue": "Cụm 'mặt không biểu cảm, hơi nghiến răng nghiến lợi' mâu thuẫn biểu cảm",
+      "suggestion": "Tề Chính Ngôn mặt không biểu cảm, ngầm nghiến răng dồn chút sức lực cuối cùng"
+    },
+    "39": {
+      "issue": "Cụm 'diệt vong tiên nhân' thoát ý và nghe rất lạ",
+      "suggestion": "tẩy sạch thanh thiên, chém rụng tiên nhân."
+    },
+    "42": {
+      "issue": "Dịch cụm 'lạnh lẽo, hồn kiên cường' rất lủng củng và sai nghĩa gốc 'lệnh hồn phách băng lãnh/rung động'.",
+      "suggestion": "Kiếm khí vây thân, kiếm ý giá lạnh thấu xương khiến tâm thần chấn động"
+    },
+    "44": {
+      "issue": "Thiếu danh từ chỉ phương hướng (phía trên bên [trái/phải]).",
+      "suggestion": "phía trên bên chéo xuất hiện một bóng người"
+    },
+    "47": {
+      "issue": "Dịch 'hư chưởng' là sai, chữ '斩' (trảm) trong '虚斩' nghĩa là chém gió/chém vào hư không.",
+      "suggestion": "tựa như chém vào hư không"
+    },
+    "58": {
+      "issue": "Cụm 'Ngực trái màu vàng nhạt mờ... pháp thuật huyền' rất lủng củng và sai thuật ngữ tiên hiệp.",
+      "suggestion": "Vết kim sắc nhạt trên ngực trái Mạnh Kỳ tuy mờ đi nhưng chưa vỡ, vì tay ngắn hơn đao, Giang Thịnh Hồng chỉ đánh trúng hắn bằng chưởng kình ngoại phóng, mà sau khi chết thì kình lực phía sau tự nhiên tiêu tan, không thể phá vỡ huyền công của Mạnh Kỳ."
+    },
+    "64": {
+      "issue": "Cụm 'tử có thể dạy' và 'đầu dao một khúc' sai ngữ pháp và tối nghĩa.",
+      "suggestion": "Không tệ, dạy dỗ được! Thế thì, có thể làm thế này! Mạnh Kỳ vừa mừng vừa sợ, chợt nghĩ ra cách, mũi đao hất lên, để thủ cấp của Giang Thịnh Hồng rơi vào tay trái."
+    },
+    "67": {
+      "issue": "Thiết sót động từ '运转' (vận chuyển cái gì không dịch rõ) và 'thả lỏng/buông thõng' thay vì 'buông dài'.",
+      "suggestion": "Mệnh Kỳ tay trái xách thủ cấp và bảo binh, tay phải buông thõng trường đao, vận chuyển chân khí"
+    },
+    "74": {
+      "issue": "Dùng từ 'chính sách/cấp bậc' chưa chuẩn cho ngữ cảnh võ hiệp (dưới cấp Giang Thịnh Hồng).",
+      "suggestion": "ít nhất không phải là đám thân binh dưới trướng Giang Thịnh Hồng có thể nhìn thấu!"
+    },
+    "80": {
+      "issue": "Cụm từ 'cường giả thủ lưu' chưa thuần Việt và có phần lậm cấu trúc Hán ngữ.",
+      "suggestion": "Chỉnh lại thành 'cường giả ở lại trấn thủ' hoặc 'cường giả trấn thủ'."
+    },
+    "82": {
+      "issue": "Cụm 'thủ lưu phủ' dịch sát nghĩa đen nhưng không mượt trong ngữ cảnh võ hiệp (phủ đệ của kẻ ở lại trấn thủ).; Cấu trúc câu 'trong lòng mừng rỡ nhất là lúc ban đầu, ôm tâm thái...' hơi lủng củng và gượng gạo.",
+      "suggestion": "Chỉnh lại: 'trong lòng may mắn nhất là lúc trước, ôm tâm lý nếu Chu Vĩnh không có bí bảo...'"
+    },
+    "92": {
+      "issue": "Cụm 'nhìn chằm chằm' không sát nghĩa với '目瞪口呆' (mắt chữ O mồm chữ A, ngây người ra).",
+      "suggestion": "Đổi thành 'ngây người kinh hãi' hoặc 'trợn mắt há hốc'."
+    }
+  }
+}

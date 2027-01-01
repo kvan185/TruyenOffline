@@ -1,0 +1,73 @@
+{
+  "id": 467,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'Bán Bộ' bị viết hoa tùy tiện giữa câu, lậm cấu trúc Hán khi dịch 'bốn tên Bán Bộ'.",
+      "suggestion": "bốn cao thủ nửa bước"
+    },
+    "8": {
+      "issue": "Dịch nhầm 'trương bạt' (lều) thành 'giường/lều ra ngoài'.",
+      "suggestion": "A Cổ La không dám vén lều ra ngoài hít thở không khí trong lành"
+    },
+    "14": {
+      "issue": "Lạm dụng từ Hán Việt 'vua sói' (nên thống nhất gọi Lang Vương như các chương khác).",
+      "suggestion": "Lang Vương như bóng ma quỷ quyệt, lướt vào..."
+    },
+    "21": {
+      "issue": "Dịch sai địa danh 'thiên khê' (chân trời/vòm trời), lậm cấu trúc Hán 'minh ám giao hội'.",
+      "suggestion": "Đao quang vạch ngang vòm trời, mang theo khí thế cương nhu song hành, sáng tối giao hòa..."
+    },
+    "22": {
+      "issue": "Lạm dụng từ Hán Việt 'vua sói'.",
+      "suggestion": "Không thể bị phá vỡ… Khi cảm nhận được đao này, trong tâm hồn Lang Vương đột nhiên nảy sinh suy nghĩ tương tự."
+    },
+    "23": {
+      "issue": "Dịch sai 'Hoàn Mỹ bán bộ' (Hoàn Mỹ nửa bước/Bán Bộ hoàn mỹ), lậm cấu trúc Hán.",
+      "suggestion": "...dù đối diện là một cao thủ nửa bước hoàn mỹ, hay Ngoại Cảnh..."
+    },
+    "25": {
+      "issue": "Dịch cứng nhắc 'bò đất vào biển' và 'sự khóa định'.",
+      "suggestion": "Đao khí phát ra trước chìm nghỉm như đá đáy biển, lặng lẽ không tiếng động... sự khóa chặt của trường đao lên Lang Vương bỗng chốc biến mất!"
+    },
+    "30": {
+      "issue": "Lạm dụng từ Hán Việt và câu văn cứng nhắc.",
+      "suggestion": "...thân hình hơi cúi, hạ thấp trọng tâm, đột ngột tăng tốc, triển khai toàn bộ thân pháp, nhanh đến mức Mạnh Kỳ chỉ có thể bắt được tàn ảnh!"
+    },
+    "31": {
+      "issue": "Lậm văn phong Trung Quốc.",
+      "suggestion": "Đây là một trong những chỗ lợi hại nhất trong công pháp của hắn, cũng là chỗ dựa để hắn thành danh!"
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'mục lực' bị dịch thành 'mục lực'.",
+      "suggestion": "...với nhãn lực của Mạnh Kỳ lúc đó, thậm chí còn không thấy được bóng người của hắn!"
+    },
+    "36": {
+      "issue": "Dịch lủng củng, lậm từ Hán Việt 'phong nhạn' (lưỡi đao).",
+      "suggestion": "Đao vừa tới, tay ló dạng, trảo phải của Lang Vương giống như chủ động đâm vào bảo binh, nếu không đổi hướng thì chẳng khác nào dùng thân xác phàm trần thử sức bén của lưỡi đao, lấy trứng chọi đá!"
+    },
+    "38": {
+      "issue": "Lậm từ Hán Việt 'âm khỏa' và 'phong nhạn'.",
+      "suggestion": "Trảo thế của Lang Vương không đổi, ngón trỏ và ngón giữa trước sau kẹp chặt lấy hai bên lưỡi đao..."
+    },
+    "54": {
+      "issue": "Cụm từ \"cứng chống\" nghe thô, \"đắc lực\" không hợp văn phong",
+      "suggestion": "Thay bằng: buộc phải chống đỡ chật vật, nếu không phải thân pháp của hắn quả thực cao cường"
+    },
+    "56": {
+      "issue": "Dịch \"Vua Sói\" chưa đồng nhất với đại từ \"Lang王\" đã khóa",
+      "suggestion": "Thay bằng: Lang Vương"
+    },
+    "60": {
+      "issue": "Dịch sai \"自身罩门\" (chỗ yếu huyệt/tử huyệt của bản thân) thành \"thân pháp có hạn\"",
+      "suggestion": "Thay bằng: Do sơ hở của bản thân có hạn"
+    },
+    "70": {
+      "issue": "Lỗi trật tự từ \"long tử lôi\"",
+      "suggestion": "Thay bằng: rồng sấm tím"
+    }
+  }
+}

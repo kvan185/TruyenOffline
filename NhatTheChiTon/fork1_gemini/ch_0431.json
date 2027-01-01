@@ -1,0 +1,37 @@
+{
+  "id": 431,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "28": {
+      "issue": "Dịch sai bét nhè tên riêng và cụm từ do lỗi OCR hoặc máy dịch tự động đoạn này: 'Gió bắc lạnh tàn hùng mạnh, Đài Ninh...', 'Gió bắc lạnh đột ngột...', 'thành và ngoại cách ly, ta không còn tin tức đại ca...'",
+      "suggestion": "Sửa lại cho đúng ngữ cảnh Đại Ninh, thành trì và giữ đúng các tên riêng."
+    },
+    "29": {
+      "issue": "Lỗi ngớ ngẩn 'Đài Ninh' thay vì 'Đại Ninh' và văn phong bị lủng củng.",
+      "suggestion": "Đổi 'Đài Ninh' thành 'Đại Ninh'."
+    },
+    "37": {
+      "issue": "Lỗi dịch sát nghĩa chữ Hán 'thanh hải tang điền' (青海桑田 là đọc sai mặt chữ của 沧海桑田 - thương hải tang điền).",
+      "suggestion": "Đổi 'thanh hải tang điền' thành 'thương hải tang điền' hoặc 'bãi bể nương dâu'."
+    },
+    "41": {
+      "issue": "Dịch sai cụm '左寒风' thành 'Gió bắc lạnh', đây là tên riêng của nhân vật Tả Hàn Phong.",
+      "suggestion": "Khi binh đội áo đỏ do người đứng đầu mô tả chi tiết tình trạng của Tả Hàn Phong xong"
+    },
+    "53": {
+      "issue": "Từ '馄饨' bị dịch thành 'hủn thủý' là tiếng lóng hoặc lỗi gõ phím sai chính tả, cần dịch là hoành thánh hoặc vằn thắn.",
+      "suggestion": "một mặt gọi một bát hoành thánh, một mặt hỏi người bán hàng"
+    },
+    "55": {
+      "issue": "Từ '馄饨' tiếp tục bị dịch thành 'hủn thủý'.",
+      "suggestion": "Mạnh Kỳ xì xụp ăn hoành thánh, vòng vo thăm dò."
+    },
+    "61": {
+      "issue": "Câu '给某拿下！' bị dịch sai nghĩa thành 'Đưa cho người nào đó lấy đi!'. '某' ở đây là đại từ tự xưng của nam giới cổ đại (bản thân ta/lão tử).",
+      "suggestion": "Bạc? Hay là để rẻ cho bọn ta đi! Bắt lấy chúng cho ta!"
+    }
+  }
+}

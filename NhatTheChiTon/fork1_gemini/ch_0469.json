@@ -1,0 +1,41 @@
+{
+  "id": 469,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "14": {
+      "issue": "Tên nhân vật '狼王' (Lang Vương) bị dịch nhầm thành 'Sát Vương'.",
+      "suggestion": "Lang Vương trước khi chết đã nói một câu."
+    },
+    "17": {
+      "issue": "Cụm '杀性难驯' dịch là 'giết người tính khó thuần' nghe trúc trắc, 'tính sát phạt khó thuần' hoặc 'bản tính khát máu khó thuần' sẽ mượt hơn. Cụm '杀狼会建立起来了' dịch là 'khi việc giết sói đã lập nên' là sai nghĩa, phải là 'Sát Lang Hội đã được thành lập'.",
+      "suggestion": "Ta đã biết bản tính khát máu của hắn khó thuần, sớm muộn gì cũng sẽ chĩa mũi nhọn về phía chúng ta. Hơn nữa, khi Sát Lang Hội đã được thành lập, Lang Vương dĩ nhiên sẽ vô dụng; nếu chờ hắn phá cảnh, bước vào Ngoại Cảnh, theo tính cách của hắn, chẳng mấy chốc sẽ thu hút sự chú ý hoặc truy sát của các đại nhân vật, điều này vô cùng bất lợi cho chúng ta."
+    },
+    "35": {
+      "issue": "Cụm '图腾神' (đồ đằng thần) bị dịch thành 'Tộc Văn Thần' là sai nghĩa và sai văn phong tiên hiệp.",
+      "suggestion": "Ý ngầm là ngươi đã thề trước Trường Sinh Thiên và Đồ Đằng Thần rồi. Muốn thoát cũng không thoát được."
+    },
+    "45": {
+      "issue": "Dùng từ 'kẻ thứ hai' ở cuối câu chưa thoát nghĩa chữ '第二' (Đệ Nhị) trong bối cảnh Nhân Bảng, dễ gây hiểu lầm là người đứng thứ hai về võ công.",
+      "suggestion": "Bao nhiêu năm rồi, đây là lần đầu tiên kẻ đứng thứ hai giết chết người đứng đầu Nhân Bảng để đăng đỉnh!"
+    },
+    "60": {
+      "issue": "Lỗi dịch cụm từ chỉ thời gian '十四五年', 'mười bốn, mười năm' nghe lủng củng và thừa.",
+      "suggestion": "Chỉ vỏn vẹn mười lăm năm!"
+    },
+    "75": {
+      "issue": "Dịch sai tên nhân vật '碧霞元君' thành 'Bích Hạo Nguyên Quân'.",
+      "suggestion": "Trước cửa Tiên Khuyết, Mạnh Kỳ nhìn thấy Khúc Cửu Nương đeo mặt nạ “Bích Hạ Nguyên Quân”."
+    },
+    "76": {
+      "issue": "Dịch sai tên nhân vật '碧霞元君' thành 'Bích Hạo Nguyên Quân'.",
+      "suggestion": "“Khá lợi hại đấy, ‘Cuồng đao sát Lang Vương tại Ba Ngạn’, thực sự đã nổi danh khắp nơi!” Bích Hạ Nguyên Quân không rõ là khen ngợi hay mỉa mai, rồi chuyển lời, vẻ như không có gì, “Lang Vương đã săn giết nhiều cao thủ, thu hoạch không nhỏ nhỉ?”"
+    },
+    "79": {
+      "issue": "Dùng từ 'hâm mộ' không tự nhiên bằng 'ghen tị' hoặc 'thèm thuồng' trong ngữ cảnh trao đổi vật phẩm tu tiên.",
+      "suggestion": "“Chỉ có một thanh kiếm… cũng không tệ đâu…” Giọng nói của Bích Hạ Nguyên Quân tràn đầy sự ghen tị, “Ngươi đến làm gì? Nhận nhiệm vụ năm nay sao?”"
+    }
+  }
+}

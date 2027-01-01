@@ -1,0 +1,45 @@
+{
+  "id": 473,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "7": {
+      "issue": "Dịch sai tên riêng/cụm từ 'vân quặc ba quy'",
+      "suggestion": "Thần Đô tình hình phức tạp"
+    },
+    "21": {
+      "issue": "Câu văn bị cụt nghĩa và lậm cấu trúc Hán 'đợi khi xác định là Thần Đô'",
+      "suggestion": "đợi khi xác định địa điểm là Thần Đô"
+    },
+    "50": {
+      "issue": "Dịch sót tên riêng Qiong Hoa thành Tiệc Qiong Hoa thay vì Quỳnh Hoa Yến (tương ứng với vế trước '琼华宴').",
+      "suggestion": "“Tiệc Quỳnh Hoa?” Mạnh Kỳ cau mày, thì thầm."
+    },
+    "64": {
+      "issue": "Lọt pinyin 'Pú cì' (Phác xí) và dịch sót '琼华宴' thành Tiệc Qiong Hoa, lọt từ 'ta' thay vì 'ngươi'.",
+      "suggestion": "Phì cười, Nguyễn Ngọc Thư hiếm khi được dịp bật cười, thu lại vẻ mặt, nghiêm túc bảo: “Ta có gia tộc giúp đỡ, tham gia Quỳnh Hoa Yến không khó, ngươi chọn thế nào tùy ngươi.”"
+    },
+    "78": {
+      "issue": "Lỗi dịch thuật '四窍' và '七窍' dịch nhầm thành Tứ Khố và Thất Khố (đáng lẽ là Tứ Khiếu và Thất Khiếu).",
+      "suggestion": "Ba năm qua, hắn nằm gai nếm mật, nỗ lực nâng cao thực lực, từ Tứ Khiếu khi mới đến Thần Đô đã tiến đến Thất Khiếu Nội Thiên Địa sơ thành..."
+    },
+    "80": {
+      "issue": "Cụm 'sơn cao' dịch từ '山岗' (sơn cương/gò đồi) chưa chính xác, và 'từng đạo nhân ảnh' hơi cứng nhắc.",
+      "suggestion": "Bưu sư vừa định mở miệng, bốn phía gò đồi bỗng vang lên tiếng quỷ khóc sói gào, từng bóng người từ khắp nơi lao ra, vây đoàn người kín như bưng."
+    },
+    "81": {
+      "issue": "Thiếu danh từ sau 'mặc rộng thênh thang' (bỏ sót chữ bào/áo), và 'vật bưu' nên dịch thoát nghĩa là tiêu vật hoặc tiêu kỳ.",
+      "suggestion": "“Hừ, lão già Giang cố tình rời đi, dụ chúng ta đuổi theo, thực chất tiêu vật vẫn giấu ở chỗ các ngươi đúng không?” Kẻ đầu sỏ mặc áo rộng thùng thình, tóc hơi ngả xanh, dưới màn đêm trông chẳng khác nào ác quỷ."
+    },
+    "82": {
+      "issue": "'lấy cớ gì mà' dịch từ '何德何能' (tài hèn đức mọn sao dám) chưa đúng sắc thái võ hiệp.",
+      "suggestion": "Đồng tử Sư tiêu đầu co rụt lại, lùi một bước: “Lẽ nào là Ngạ Quỷ Tán Nhân của La Giáo đường đường giá đáo? Tài hèn đức mọn như chúng ta, sao dám gánh vác trọng trách hộ tống tiêu vật quan trọng nhường này?”"
+    },
+    "83": {
+      "issue": "'Lục Diệt Nhân Ma huynh' để nguyên cấu trúc Hán Việt hơi gượng.",
+      "suggestion": "Ác quỷ tóc xanh cười lạnh: “Yên tâm, chỗ lão già Giang tự có Lục Diệt Nhân Ma huynh đài bên Diệt Thiên Môn chặn lại, La Giáo bọn ta làm việc, xưa nay thà giết lầm còn hơn bỏ sót!”"
+    }
+  }
+}

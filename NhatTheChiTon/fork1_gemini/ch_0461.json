@@ -1,0 +1,49 @@
+{
+  "id": 461,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'người dùng sau khi quên kiếm' dịch thô, tối nghĩa.",
+      "suggestion": "người dùng thanh kiếm này sau khi Vong Kiếm"
+    },
+    "18": {
+      "issue": "Lỗi đánh máy 'Kiếm Kinh Thần' và văn phong hơi lủng củng ở đoạn giữa.",
+      "suggestion": "nhưng Kinh Thần Kiếm lại khác, hắn công pháp mạnh mẽ, sức sống thanh xuân dạt dào, lực lượng và tốc độ đều kinh người"
+    },
+    "29": {
+      "issue": "Thiếu sót từ '除了的欺瞒' (trừ năng lực lừa gạt/che đậy của...)",
+      "suggestion": "Tất nhiên, ngoài năng lực lừa gạt và hộ thể, những thứ khác cũng không thể thi triển"
+    },
+    "37": {
+      "issue": "Dịch '若有似无' thành 'hữu vô bất định' chưa mượt bằng sát nghĩa.",
+      "suggestion": "hư hư thực thực"
+    },
+    "56": {
+      "issue": "Dịch '剑脊' thành 'kiếm tủy' là sai nghĩa (剑脊 là sống kiếm, phần gờ dọc ở giữa lưỡi kiếm).",
+      "suggestion": "sống kiếm"
+    },
+    "59": {
+      "issue": "Cụm 'mắt hoa ý lạ' dịch thoát ly và khó hiểu từ '目眩异彩' (mắt hoa lên vì ánh sáng rực rỡ / kinh diễm trước ánh sáng kỳ ảo).",
+      "suggestion": "Ma Hậu hoa mắt trước ánh sáng rực rỡ"
+    },
+    "70": {
+      "issue": "Dùng từ Hán Việt 'kiếm chủy' không phổ biến và 'không sai li ly' nghe rất cứng.",
+      "suggestion": "lại là mũi kiếm đối mũi kiếm, không sai một ly!"
+    },
+    "71": {
+      "issue": "Dùng từ 'kiếm chủy' giống câu trên.",
+      "suggestion": "nơi mũi kiếm tiếp xúc"
+    },
+    "78": {
+      "issue": "Cấu trúc câu '“Kiếm Kinh Thần” dài, thanh kiếm nghiêng chỉ' bị lộn xộn và sai vị trí từ ngữ.",
+      "suggestion": "“Kinh Thần Kiếm” trường kiếm nghiêng chỉ"
+    },
+    "81": {
+      "issue": "Cụm 'từ già trẻ lại' hơi lủng củng và Hán Việt lộ rõ.",
+      "suggestion": "từ già chuyển trẻ"
+    }
+  }
+}

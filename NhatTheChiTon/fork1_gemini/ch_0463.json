@@ -1,0 +1,41 @@
+{
+  "id": 463,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Lỗi đánh máy từ tiếng Trung ‘二十出头’ thành ‘二十出头’ (hoặc nhầm chữ Hán lọt vào bản dịch)",
+      "suggestion": "mới hơn hai mươi tuổi"
+    },
+    "12": {
+      "issue": "Tên nhân vật không nhất quán (Ô Ân / Ngô Ân)",
+      "suggestion": "Ô Ân"
+    },
+    "17": {
+      "issue": "Lỗi ngắt câu và thừa dấu chấm: ‘đỏ rực, sưởi ấm mùa冬 giá rét.’",
+      "suggestion": "đỏ rực để sưởi ấm mùa đông giá rét."
+    },
+    "22": {
+      "issue": "Tên nhân vật không nhất quán (Ô Ân / Oa Ân)",
+      "suggestion": "Ô Ân"
+    },
+    "25": {
+      "issue": "Tên nhân vật không nhất quán (Ô Ân / Oa Ân)",
+      "suggestion": "Ô Ân"
+    },
+    "28": {
+      "issue": "Tên nhân vật không nhất quán (Ô Ân / Oa Ân) và lặp từ ‘hợp tác’",
+      "suggestion": "Nhưng điều này không có tác dụng với Ô Ân, bọn họ chỉ là đối tác, hắn cười lùi một bước"
+    },
+    "67": {
+      "issue": "乌恩 ở câu đầu dịch là Ôn Nạp, sang câu này lại dịch thành Ngô Ân, chưa thống nhất tên nhân vật.",
+      "suggestion": "Đổi Ngô Ân thành Ôn Nạp cho khớp với các đoạn trước."
+    }
+  }
+}

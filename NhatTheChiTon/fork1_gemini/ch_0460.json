@@ -1,0 +1,77 @@
+{
+  "id": 460,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 17,
+  "flagged": {
+    "9": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "12": {
+      "issue": "Dùng từ 'Kiếm Kinh Thần' đảo ngược với tên nhân vật đã định hình, và cụm từ 'rồng đại thăng sinh' lậm convert.",
+      "suggestion": "Đối với người thấu hiểu như hắn, ba mươi chữ này mỗi chữ đều ẩn chứa sự hiểu biết của Kiếm Hoàng và Kinh Thần Kiếm đối với kiếm pháp, và đem những biến đổi căn bản, cốt lõi, đầy thần vận biến thành các nét bút; mỗi chữ đều giấu một chiêu thức tuyệt đỉnh, mười bốn chữ đầu và mười sáu chữ sau lại liên thành một bộ kiếm pháp liền mạch, như rồng lớn tung bay lên chín tầng trời, như mây hồng rực rỡ ngút trời, tỏa sáng trong đêm sao!"
+    },
+    "23": {
+      "issue": "Dịch từ '光耀门楣' thành 'làm rạng danh cổng ng楣' là thô và cứng.",
+      "suggestion": "Khi ấy, hoặc sáng lập tông phái, hoặc trở thành vọng tộc hào hùng, đều là việc làm rạng danh môn miếu!"
+    },
+    "24": {
+      "issue": "Từ 'Ngài' dùng không phù hợp cho ngôi thứ ba ở đây (hắn là một tướng lĩnh phản bội lòng tin đi in trộm, không phải bề trên được kính trọng).",
+      "suggestion": "Hắn vội vã về nhà, lấy dụng cụ phù hợp, in ba mươi chữ trên mộc nhân lên lụa trắng, dẫu mất đi phần thần vận ban đầu, nhưng hắn không dám thẳng tay chiếm lấy mộc nhân hay tự mình làm giả..."
+    },
+    "25": {
+      "issue": "Từ 'phê chuẩn' sai nghĩa trong ngữ cảnh tự ý đề tên lên kiếm phổ.",
+      "suggestion": "In nổi xong, hắn suy nghĩ một lát, viết thêm bên cạnh mười bốn chữ đầu: “Trấn Tà Kiếm Pháp.”"
+    },
+    "29": {
+      "issue": "Dùng từ 'Thần Kiếm Nhân Bằng' do dịch máy từ '木偶' (Mộc Nhân).",
+      "suggestion": "Và điều hắn không ngờ tới là, “Thần Kiếm Mộc Nhân” cùng hai bộ kiếm pháp “Trấn Tà” và “Kinh Thần” sau này sẽ gây ra nhiều lần phong vân tế hội trong giang hồ, tạo nên từng vị danh động thiên hạ."
+    },
+    "30": {
+      "issue": "Lại lặp lại lỗi dịch '木偶' thành 'nhân bằng'.",
+      "suggestion": "In nổi xong, hắn lau sạch vết mực trên mộc nhân, vội vàng rời nhà, trở về hoàng cung phục mệnh."
+    },
+    "31": {
+      "issue": "Lỗi dịch '木偶' thành 'búp bê' không hợp phong cách võ hiệp, cùng với cấu trúc câu lủng củng.",
+      "suggestion": "Kiếm Hoàng già yếu, ngồi quỳ gối trên đất, trước mặt đặt thanh trường kiếm. Ngài tiếp lấy mộc nhân, tỉ mỉ quan sát phản hồi của Mạnh Kỳ, khiến viên tướng lĩnh cấm quân đổ mồ hôi hột; dù có cẩn thận thế nào, sau khi in ấn thế nào cũng khó tránh khỏi vài vết bẩn!"
+    },
+    "32": {
+      "issue": "Lại dùng từ 'nhân bằng'.",
+      "suggestion": "Hắn vốn tưởng Kiếm Hoàng chỉ xem qua phản hồi rồi sẽ đặt mộc nhân xuống, giống như “Kinh Thần Kiếm” vậy, nên mới gan lớn tày trời, lén đem đi in trước, nào ngờ Kiếm Hoàng lại nhìn tỉ mỉ đến thế."
+    },
+    "33": {
+      "issue": "Từ 'nhân bằng' lặp lại.",
+      "suggestion": "“Chỉ trong năm năm ngắn ngủi, hắn đã đi đến bước đường này, thảo nào lại nằm mơ thấy giao thủ với hắn...” Kiếm Hoàng liếc nhìn vị tướng lĩnh cấm quân, không nói gì, đưa mộc nhân cho vị đệ tử nhỏ tuổi nhất — “Xưng Thiên Kiếm” Tống Minh."
+    },
+    "37": {
+      "issue": "Dùng từ 'nhân bằng'.",
+      "suggestion": "Tống Minh đang định hỏi thêm, bỗng khẽ “hả” một tiếng, ánh mắt dán chặt vào mộc nhân, bản năng của một kiếm khách khiến hắn nhìn đến mê mẩn."
+    },
+    "38": {
+      "issue": "Dùng từ 'nhân bằng' và 'Kiếm Hoàng già nua nói' nghe ngang phè.",
+      "suggestion": "“Đây là tinh túy kiếm pháp của vi sư và ‘Kinh Thần Kiếm’, con hãy tỉ mỉ suy ngẫm, ắt sẽ thu hoạch được không ít. Vi sư cả đời không lập văn tự, không truyền bí kíp, chỉ dùng mộc nhân này để trao lại thôi.” Khi Kiếm Hoàng cất lời với giọng điệu tang thương, giữa không trung dường như vang lên tiếng kiếm khí xé gió vù vù không dứt, trên bề mặt mộc nhân xuất hiện từng lỗ nhỏ li ti, chính là các khiếu huyệt trên cơ thể người, lại có thêm những vết kiếm chỉ dẫn phương hướng vận chuyển chân khí..."
+    },
+    "46": {
+      "issue": "Dịch xót đoạn '惊神剑' (Kinh 神剑/Kiếm Kinh Thần), cấu trúc '对...而言' dịch thành 'Đối với cô, một đại sư' bị lọt chữ/lỏng nghĩa so với '大宗师' (đại tông sư).",
+      "suggestion": "Đối với một đại tông sư như nàng, có cơ hội quan sát đồng cấp giao đấu là thu hoạch không thể thay thế bằng vật chất nào, nên khi nghe tin Kiếm Hoàng và Kinh Thần Kiếm ước chiến, sau khi sắp xếp thỏa đáng các đối sách cho chiến quả khác nhau, lập tức một mình đuổi tới, không hề dây dưa dài dòng."
+    },
+    "50": {
+      "issue": "Cụm 'thông tin linh thông' nghe cứng nhắc, lạm dụng cấu trúc Hán Việt.",
+      "suggestion": "Trận chiến này không phô trương, chỉ có một số ít người thạo tin tụ tập, nên không hề hỗn loạn."
+    },
+    "53": {
+      "issue": "Dịch sai xưng hô '相公' (tướng công/đại thần chức tể tướng, ở đây chỉ Vương Đức让) thành 'tướng quân'.",
+      "suggestion": "“Hoàng thượng có chỉ, mời tướng công hộ giá ngài ấy đến Lật Nhật Phong quan chiến.”"
+    },
+    "54": {
+      "issue": "Đổi nhầm tên nhân vật '王德让' (Vương Đức Nhượng) thành 'Vương Tư Viễn' trong lời dẫn thoại.",
+      "suggestion": "Vương Đức Nhượng thoạt đầu vui mừng, liền cau mày: “Đấng Cửu Ngũ Chí Tôn há có thể đứng dưới bức tường nguy hiểm?”"
+    },
+    "55": {
+      "issue": "Dịch câu thoại '师父做最后一战，弟子不到场的' lủng củng, lạm dụng cấu trúc Hán.",
+      "suggestion": "“Hoàng thượng bảo rằng sư phụ đánh trận cuối cùng mà đệ tử lại không có mặt thì ra thể thống gì?”"
+    }
+  }
+}

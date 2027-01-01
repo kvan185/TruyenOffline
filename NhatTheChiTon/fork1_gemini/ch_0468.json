@@ -1,0 +1,33 @@
+{
+  "id": 468,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 107,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'khai dài xa tẩu' là dịch thô từ '扬长远遁', sai ngữ pháp và ngữ nghĩa tiếng Việt.",
+      "suggestion": "nhanh chóng bỏ chạy từ xa."
+    },
+    "11": {
+      "issue": "Thiếu chủ ngữ hoặc cấu trúc câu bị lủng củng ở vế đầu.",
+      "suggestion": "Vua Sói không có cảm xúc oán hận, chỉ còn lại sự lạnh lùng và giết chóc..."
+    },
+    "22": {
+      "issue": "Dịch nhầm '葛根高勒内' (Cát Căn Cao Lặc Nội - một địa danh/thành trì) thành 'Lục Phiến Môn'.",
+      "suggestion": "Trong Cát Căn Cao Lặc nội, A Cổ La chưa ngủ..."
+    },
+    "64": {
+      "issue": "Dùng lẫn lộn giữa 'Lang Vương' và 'Vua Sói', đoạn này trước đó và sau đó đều dịch là Lang Vương.",
+      "suggestion": "Lang Vương"
+    },
+    "66": {
+      "issue": "Dùng 'Vua sói' thay vì 'Lang Vương', và 'Bùng' dịch từ '砰' không đồng nhất với câu 67 dịch là 'Bùm'.",
+      "suggestion": "Lang Vương"
+    },
+    "67": {
+      "issue": "Lỗi chính tả 'đo đến' hoặc 'đo tới' (đo tới đất / ngã xuống đất), chữ '到地' bị dịch sai thành 'đo toạ' hoặc gõ nhầm 'đo toạ' trong bản thảo, bản dịch ghi 'đo toạ' là sai.",
+      "suggestion": "ngã xuống đất"
+    }
+  }
+}

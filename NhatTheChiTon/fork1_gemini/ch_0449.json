@@ -1,0 +1,77 @@
+{
+  "id": 449,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'người hành hạ' không phù hợp ngữ cảnh giang hồ hành tẩu.",
+      "suggestion": "Vì nằm sát biên giới của Đại Tấn và Đại Chu, Lạc Lê tràn ngập tiếng nói từ khắp phương trời, có vô số người hành tẩu mang kiếm gươm qua lại, trong thành thương vụ sầm uất nhất là các quán rượu, khách sạn và buôn bán hàng phương Nam, phương Bắc."
+    },
+    "21": {
+      "issue": "Dịch cụm từ 'danh danh suốt nhiều năm, hạ thù vô số cao cường' và 'Kiếm Điên' bị lủng củng, sai lệch văn phong võ hiệp.",
+      "suggestion": "Vua Sói đứng đầu không nhắc tới, thành danh nhiều năm, chém giết cao thủ không ít; người thứ hai là 'Cuồng Đao' chẳng lẽ chưa từng đấu thực sự với top mười Nhân Bảng? Hoặc là chạy trốn chật vật, hoặc là chấm dứt nhanh, mới chỉ hơn mười chín tuổi, có lẽ vừa mới khai khiếu chín cửu, đã được đẩy lên vị trí hiện tại, thực sự coi anh hùng thiên hạ là bù nhìn cỏ rác sao?"
+    },
+    "41": {
+      "issue": "Cụm từ 'mắt thấu' không tự nhiên trong tiếng Việt khi dịch từ '眼力价' (nhãn lực giá: nhãn lực, sự tinh đời).; Cụm từ 'khép lại giọng nói' nghe cứng và không thuần Việt.",
+      "suggestion": "Đổi thành 'hạ giọng xuống' hoặc 'thu lại giọng điệu'."
+    },
+    "43": {
+      "issue": "Dịch 'họ gia Tư' ngược cấu trúc và lủng củng.",
+      "suggestion": "Đổi thành 'gia tộc Tư' hoặc 'nhà họ Tư'."
+    },
+    "44": {
+      "issue": "Cụm 'Hắn trộm mắt chuột mắt' bị lỗi dịch máy lủng củng.",
+      "suggestion": "Đổi thành 'Hắn ta có đôi mắt gian xảo như mắt chuột'."
+    },
+    "46": {
+      "issue": "Cụm 'bữa tiệc người Đại Tấn' sai nghĩa vì '大晋之人' chỉ người nước Đại Tấn.",
+      "suggestion": "Đổi thành 'nhóm người Đại Tấn'."
+    },
+    "48": {
+      "issue": "Thiếu dấu ngoặc kép đóng câu thoại mở đầu và dịch sai '卢龙' thành 'Lư Long' ở câu này trong khi câu 41 đã dịch 'Lỗ Long'.",
+      "suggestion": "Thêm dấu ngoặc kép và thống nhất tên địa danh thành 'Lỗ Long'."
+    },
+    "49": {
+      "issue": "Dịch 'giá trị Tư Không' không mượt, nên dùng thống nhất 'gia tộc Tư Không'.",
+      "suggestion": "Đổi thành 'gia tộc Tư Không'."
+    },
+    "50": {
+      "issue": "Cụm 'thượng thượng chi chọn' và 'giang hồ đại đạo kim bồn rửa tay' bị lậm cấu trúc Hán Việt nặng.",
+      "suggestion": "Đổi thành 'lựa chọn hàng đầu cho một đại đạo tẻ tách giang hồ, rửa tay gác kiếm'."
+    },
+    "51": {
+      "issue": "Cụm 'được bí thuật' thiếu sự liên kết mượt mà.",
+      "suggestion": "Đổi thành 'thu được bí thuật'."
+    },
+    "56": {
+      "issue": "Dịch 'phong thư kín' không chính xác với '口信' (khẩu tín: lời nhắn, nhắn nhủ bằng miệng).",
+      "suggestion": "Đổi thành 'lời nhắn'."
+    },
+    "59": {
+      "issue": "Cụm 'bước ra nhanh' sai trật tự từ tự nhiên.; Câu 'Xin công tử mời vào' lủng củng.",
+      "suggestion": "Đổi thành 'Mời công tử vào'."
+    },
+    "60": {
+      "issue": "Cụm 'tiểu nam tuổi sáu bảy' không tự nhiên.; Thiếu từ chỉ hành động của mồ hôi ('đường mồ hôi chảy...').",
+      "suggestion": "Đổi thành 'mồ hôi ròng ròng chảy xuống trên trán'."
+    },
+    "61": {
+      "issue": "Dịch 'đạo tặc lưu manh' không sát.",
+      "suggestion": "Đổi thành 'đại đạo giang hồ'."
+    },
+    "62": {
+      "issue": "Lỗi chính tả gõ nhầm tên nhân vật 'Tịch Không Đồ'.; Cụm 'khách chết nơi đất khách' lặp từ và gượng gạo.",
+      "suggestion": "Đổi thành 'mỏ cỏ nơi đất khách quê người'."
+    },
+    "63": {
+      "issue": "Dịch 'hồi lang' thay vì hành lang.",
+      "suggestion": "Đổi thành 'hành lang'."
+    },
+    "67": {
+      "issue": "Dịch 'tùy tiện khép cánh cửa lại' từ '随手' không hợp cảnh huống tĩnh lặng, trang trọng.",
+      "suggestion": "Đổi thành 'tiện tay khép cửa lại'."
+    }
+  }
+}

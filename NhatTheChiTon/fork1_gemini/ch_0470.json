@@ -1,0 +1,65 @@
+{
+  "id": 470,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "4": {
+      "issue": "Dùng sai tên riêng 'Bích Hạo Nguyên Quân' thay vì 'Bích霞/Bích Hạ Nguyên Quân' (dù không có trong từ điển khóa cứng nhưng trong bản dịch các chương khác thường dịch là Bích Hạ Nguyên Quân). Hơn nữa '碧霞' phải dịch là Bích Hạ.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "21": {
+      "issue": "Dịch chữ 'tiên tích' viết thường, đây là tên tổ chức/thế giới cần viết hoa.",
+      "suggestion": "Tiên Tích"
+    },
+    "25": {
+      "issue": "Lặp lại lỗi dịch tên Bích Hạ Nguyên Quân.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "26": {
+      "issue": "VI dịch 'Tiền bối muốn đổi...' làm sai đại từ nhân xưng và lệch nghĩa CN '晚辈想从仙迹换取' (Vãn bối muốn đổi từ Tiên Tích...).",
+      "suggestion": "“Vãn bối muốn đổi ‘Huyền Công’ Ngoại Cảnh thiên từ Tiên Tích.”"
+    },
+    "28": {
+      "issue": "VI dịch 'Tiền bối sẽ ký kết khế ước' sai góc nhìn, Mạnh Kỳ là vãn bối đang đáp lời Thiên Tôn.",
+      "suggestion": "“Vãn bối sẽ lập khế ước.”"
+    },
+    "41": {
+      "issue": "Tên vật phẩm dịch chưa chuẩn xác hoặc lộn xộn",
+      "suggestion": "Đổi 'Đản Tuyết Xung' thành 'Đảm Tuyết Mãng' hoặc 'gan tuyết mãng' cho đúng nguyên tác (雪蟒之胆)"
+    },
+    "43": {
+      "issue": "Lỗi ngữ pháp 'con đường ban đầu'",
+      "suggestion": "Sửa thành 'con đường mới manh chớm' hoặc 'con đường vừa hé lộ' cho mượt"
+    },
+    "45": {
+      "issue": "Thiếu số từ",
+      "suggestion": "Sửa 'Bình thường là một vạn' thành 'Bình thường là một vạn [thiện công]' hoặc 'Mười vạn' tùy ngữ cảnh, nhưng kiểm tra lại '正常千' có thể là lỗi OCR thiếu chữ, tạm dịch thoát ý: 'Bình thường là một vạn'"
+    },
+    "54": {
+      "issue": "Dùng từ Hán Việt lạm dụng 'cảnh'",
+      "suggestion": "Sửa 'ở Ngoại Cảnh cảnh' thành 'ở cảnh giới Ngoại Cảnh'"
+    },
+    "60": {
+      "issue": "Dịch sai tên chiêu thức",
+      "suggestion": "Đổi 'Kỳ Thiên Đáo Hải Cự Pháp' thành 'Tề Thiên Đáo Hải Côn Pháp' (齐天蹈海棍法)"
+    },
+    "73": {
+      "issue": "Cụm từ 'ánh sáng bóng tối biến hóa' ngheượng gạo",
+      "suggestion": "Sửa thành 'quang ảnh biến ảo' hoặc 'ánh sáng chớp tắt'"
+    },
+    "78": {
+      "issue": "Lỗi chính tả thành ngữ",
+      "suggestion": "Sửa 'thanh hải tang điền' thành 'thương hải tang điền'"
+    },
+    "79": {
+      "issue": "Lỗi lặp từ 'ngầm sóng ngầm'",
+      "suggestion": "Sửa thành 'sóng ngầm cuồn cuộn' hoặc '暗流汹涌' -> 'dưới Nam Tấn Thần Đô, sóng ngầm cuồn cuộn'"
+    },
+    "81": {
+      "issue": "Cụm 'cảm thấy một thứ cảm giác' lặp từ và hơi lậm văn phong Trung.",
+      "suggestion": "Thần Đô……” Mạnh Kỳ bỗng chốc sinh ra cảm giác nhân quả khó trốn thoát."
+    }
+  }
+}

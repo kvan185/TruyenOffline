@@ -1,0 +1,77 @@
+{
+  "id": 458,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 93,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "19": {
+      "issue": "Câu văn bị ngắt quãng vô lý bởi dấu chấm giữa hai mệnh đề quan hệ.",
+      "suggestion": "Nhưng nếu người khác không muốn nói, mình cũng không cần hỏi thêm."
+    },
+    "21": {
+      "issue": "Dịch cụm từ 'hổ bằng ho友' (hô bằng hoắt hữu) thành 'hô bằng dẫn bạn' nghe trúc trắc, không phải thành ngữ tiếng Việt chuẩn.",
+      "suggestion": "chỉ là tại hạ thích kết giao bằng hữu, uống rượu bát lớn, ăn thịt miếng to"
+    },
+    "22": {
+      "issue": "Cụm 'tiêu diêu phàm tục' không khớp với chữ '消弭浮躁' (tiêu trừ sự táo bạo/nóng nảy).",
+      "suggestion": "Biết dẹp bỏ tính nóng vội, ngắm nhật thưởng tinh"
+    },
+    "26": {
+      "issue": "Dùng từ 'sứ tiết quán' nghe cứng, Hán Việt lộ liễu, nên dùng 'nhà khách sứ thần' hoặc giữ nguyên 'quán trọ sứ tiết'.",
+      "suggestion": "“Đây là quán sứ thần, các ngươi nếu không có việc chính, xin mời đi cho.”"
+    },
+    "29": {
+      "issue": "Cụm 'cùng du ngoạn kỳ du tinh thần' lủng củng, lậm cấu trúc Hán.",
+      "suggestion": "cùng trải qua chuyến hành trình kỳ diệu của tinh thần"
+    },
+    "37": {
+      "issue": "Chữ 'sát tà quân' lặp từ hoặc dịch thừa chữ sát, phần sau 'sống giết Thái tử' dịch thô từ '生杀' (sinh sát).",
+      "suggestion": "dẫn thiên lôi tiêu diệt Tà Quân; cường tập phủ Thái tử, dưới sự bảo vệ của đông đảo cao thủ vẫn nắm giữ sinh tử Thái tử..."
+    },
+    "56": {
+      "issue": "Từ '兹兹' là tiếng lách cách/xèo xèo, trong ngữ cảnh máy tính chạy dòng lệnh thì dịch là 'chạy lách cách' hoặc 'nhấp nháy' sẽ thuận tai hơn chữ lách cách gượng gạo.",
+      "suggestion": "Chúng nhấp nháy liên hồi, cuối cùng ngưng tụ thành một khung hình."
+    },
+    "66": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "còn Phật Tổ cũng có những biến hóa như đồ tể, đại bàng, tướng quân."
+    },
+    "71": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "Đối diện với khoảng trống, Phật Tổ vẫn đang truy ngược từng kiếp, và mỗi kiếp của hắn cuối cùng đều hướng tâm về Phật pháp."
+    },
+    "74": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "Điều này, Mạnh Kỳ biết, Phật Tổ cũng rõ!"
+    },
+    "75": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "Nhưng lúc này, Mạnh Kỳ đã đến tận cùng, bình thường vô vị, còn Phật Tổ càng lúc càng tràn đầy thiền ý, mặt trời lớn phía sau tựa như thật."
+    },
+    "77": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "Trong Vân Yến Quán, Trường Tôn Cảnh và những người khác nhìn thấy đôi tay của Phật Tổ đang đứng sững vô thức kết thành Nhật Luân, toàn thân như có ánh sáng tỏa ra, tựa như Đại Nhật giáng lâm."
+    },
+    "78": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "“Đại Nhật giáng lâm, Phật Tổ rốt cuộc đã luyện đến cảnh giới cao nhất sao?” Sứ giả Tây Lỗ kinh hỉ khôn xiết."
+    },
+    "79": {
+      "issue": "Dùng từ 'Hoạt Phật' không nhất quán với các câu trên (dùng 'Phật Tổ').",
+      "suggestion": "Còn Mạnh Kỳ đang đối diện với Phật Tổ thì đờ đẫn như một thân xác không hồn!"
+    },
+    "81": {
+      "issue": "Dịch '强行' thành 'mạnh mẽ' là lậm cấu trúc, nghe văn phong hiện đại/cứng nhắc.",
+      "suggestion": "Có nên ngắt quãng cưỡng bức không?"
+    },
+    "82": {
+      "issue": "Dịch '惊神剑小孟' thành 'Kiếm Thần tiểu Mạnh' là sai biệt danh (惊神剑 là Kinh Thần Kiếm).",
+      "suggestion": "cảm thấy Kinh Thần Kiếm tiểu Mạnh có điều bất ổn."
+    },
+    "87": {
+      "issue": "Cụm '压箱底手段' dịch thoát nhưng 'giấu trong tay' nghe chưa chuẩn khẩu ngữ kiếm hiệp.",
+      "suggestion": "chắc chắn có thủ đoạn áp đáy hòm (hoặc: thủ đoạn cuối cùng/át chủ bài) để bảo mệnh."
+    }
+  }
+}

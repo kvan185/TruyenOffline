@@ -1,0 +1,101 @@
+{
+  "id": 435,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm tên riêng '穆安' (Mục An) thành 'Mỗ An'.",
+      "suggestion": "Mục An"
+    },
+    "3": {
+      "issue": "Dịch nhầm tên riêng '穆安' (Mục An) thành 'Mỗ An' và lỗi ngữ pháp 'thân thể nghiệm qua'.",
+      "suggestion": "Mục An thần thông quảng đại, thủ đoạn quỷ dị, trong trường không biết bao nhiêu người từng tận thân trải nghiệm..."
+    },
+    "6": {
+      "issue": "Lỗi gõ sai chính tả 'Tả Y Tiền' (Tả Y倩 -> Tả Y Thiến) và 'hình hàm khủng khiếp' (sai nghĩa từ 长相可怕 - tướng mạo đáng sợ).",
+      "suggestion": "Tả Y Thiến ôm miệng, không dám tin kẻ có tướng mạo đáng sợ này..."
+    },
+    "12": {
+      "issue": "Lỗi ngắt câu sai làm đứt quãng nghĩa ('đầu hàng. Được tín trọng'), và dịch sai tên '尹冷辉' (Doãn Lãng Huy thay vì Doãn Lãnh Huy ở các câu khác).",
+      "suggestion": "...cho đến khi Doãn Lãnh Huy đầu hàng và được tín trọng, mới có thêm người được tự do phát ngôn, cũng chính vì thế, mối quan hệ giữa Doãn Lãnh Huy và vài dị nhân khác với thân binh, cung phụng của Lưu Thủ Phủ vô cùng tồi tệ."
+    },
+    "16": {
+      "issue": "Lỗi dịch thô tục/sai nghĩa cụm '食其肉寝其皮' (thực kỳ nhục tẩm kỳ bì - ăn thịt lột da / hận thấu xương).",
+      "suggestion": "...dường như hận không thể ăn thịt lột da hắn."
+    },
+    "20": {
+      "issue": "Lỗi thiếu chủ ngữ và sai họ nhân vật '蒋盛洪' (Khương Thịnh Hồng ở câu 15 nhưng ở đây lại dịch thành Giang Thịnh Hồng).",
+      "suggestion": "Khương Thịnh Hồng cùng hắn kẻ tung người hứng, hết sức che chở."
+    },
+    "21": {
+      "issue": "Lỗi dịch không nhất quán tên nhân vật '尹冷辉' (Doãn Lạnh Huy).",
+      "suggestion": "Doãn Lạnh Huy"
+    },
+    "23": {
+      "issue": "Lỗi dịch không nhất quán tên nhân vật.",
+      "suggestion": "Doãn Lạnh Huy"
+    },
+    "28": {
+      "issue": "Lỗi dịch không nhất quán tên nhân vật (Yên Lãnh Huy) và tên '穆安' (Mục An).",
+      "suggestion": "Doãn Lạnh Huy có biện pháp sao? Sau khi Mục An bị giết, cơn thịnh nộ không nơi trút của hắn chẳng lẽ là giả vờ?"
+    },
+    "29": {
+      "issue": "Lỗi dịch loạn tên nhân vật ('Yên Lãnh Huy', 'Ký Đào').",
+      "suggestion": "Tả Y Thiến mở đôi mắt đẹp đen trắng rõ ràng, nửa sợ hãi nửa tò mò nhìn Doãn Lạnh Huy. Đối với một dị nhân có thủ đoạn quỷ dị, đầy sâu bọ trên người, cô còn sợ hơn cả Kỷ Đào..."
+    },
+    "31": {
+      "issue": "Lỗi dịch sai tên nhân vật và xưng hô ('Yên Lãnh Huy', 'Địa Chủ Lưu Thủ đại nhân' - thừa chữ Địa Chủ).",
+      "suggestion": "Doãn Lạnh Huy cười thâm hiểm: \"Vì tại hạ sức cùng lực kiệt, suy đi tính lại, cảm thấy chỉ có thể nhờ Lưu Thủ đại nhân giúp đỡ.\""
+    },
+    "33": {
+      "issue": "Lỗi dịch sai tên nhân vật.",
+      "suggestion": "Doãn Lạnh Huy nói:"
+    },
+    "35": {
+      "issue": "Lỗi dịch thừa từ 'Địa Chủ' và lỗi chính tả 'khí ức'.",
+      "suggestion": "“Lưu Thủ đại nhân, trước đó tại hạ từng giao thủ từ xa với thủ lĩnh đối phương, tuy không thể bắt sống mà để hắn trốn mất, nhưng tại hạ đã ngầm lấy được một sợi ‘khí tức’ của hắn, phong ấn trong ‘hình nhân vu thuật’ này..."
+    },
+    "37": {
+      "issue": "Lỗi dịch sai họ '蒋盛洪' (Khương Thịnh Hồng).",
+      "suggestion": "Khương Thịnh Hồng có thực lực và cảnh giới cao cường cũng khó tránh khỏi kinh ngạc."
+    },
+    "38": {
+      "issue": "Lỗi dịch sai tên nhân vật.",
+      "suggestion": "...không ngờ thủ đoạn của Doãn Lạnh Huy lại quỷ dị đến mức này!"
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'khí ức' và dịch sai tên nhân vật.",
+      "suggestion": "...đâu ngờ rằng trong lúc thần không biết quỷ không hay, Doãn Lạnh Huy lại ‘trộm’ mất một sợi ‘khí tức’ của mình!"
+    },
+    "48": {
+      "issue": "Lỗi lặp dấu câu và từ ngữ cứng nhắc.",
+      "suggestion": "\"Đại nhân lưu thủ, ngài chỉ cần nắm lấy mộc ngẫu phù thủy, kích phát nó, duy trì ánh sáng không tan.\""
+    },
+    "61": {
+      "issue": "Lỗi thừa dấu chấm ngắt câu giữa câu thành ngữ.",
+      "suggestion": "Mạnh Kỳ mắt nhìn mũi, mũi nhìn tâm, bề ngoài và nội tại hoàn toàn khác biệt."
+    },
+    "82": {
+      "issue": "Dịch sai từ 阁下 (các hạ) thành Đại hạ.",
+      "suggestion": "“Các hạ là...”"
+    },
+    "83": {
+      "issue": "Cụm 'cảm giác thương tang, ưu viễn' nghe cứng nhắc, lậm cấu trúc Hán ngữ và từ Hán Việt chưa thoát nghĩa.",
+      "suggestion": "Đạo nhân kia mở song mắt, khí chất tang thương, sâu thẳm lan tỏa..."
+    },
+    "86": {
+      "issue": "Từ 'khai phách' lậm âm Hán Việt thuần túy, trong văn cảnh tiên hiệp nên dùng từ thuần Việt hoặc Hán Việt quen thuộc hơn cho động từ mở ra/khai thiên lập địa.",
+      "suggestion": "Nguyên Thủy mở mắt, thiên địa sơ khai!"
+    },
+    "88": {
+      "issue": "Từ 'Kẽc' mô phỏng tiếng vỡ chưa chuẩn tiếng Việt, 'con búp bê thuật phù pháp' nghe lủng củng.",
+      "suggestion": "Rắc, con búp bê Vu thuật trong tay Tả Hàn Phong vỡ vụn thành từng mảnh."
+    },
+    "89": {
+      "issue": "Cụm 'vừa kinh hãi vừa kinh ngạc' bị lặp ý từ (kinh hãi và kinh ngạc tương đương nhau).",
+      "suggestion": "Doãn Lạnh Huy lùi lại mấy bước, máu tươi trào ra mũi, ánh mắt đầy vẻ kinh ngạc, hoảng hốt."
+    }
+  }
+}

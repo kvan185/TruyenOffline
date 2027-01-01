@@ -1,0 +1,45 @@
+{
+  "id": 438,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'công toi một nong' không có nghĩa trong tiếng Việt.",
+      "suggestion": "Đổi thành 'dẫn đến công sức đổ sông đổ bể'."
+    },
+    "2": {
+      "issue": "Dịch sát nghĩa đen 'phò tang đạo hỏa sở bất tiếc' thành văn Hán Việt sốngượng.",
+      "suggestion": "Đổi thành 'nếu có khó khăn, chúng ta dẫu có phải lên núi đao xuống biển lửa cũng không tiếc'."
+    },
+    "5": {
+      "issue": "Cụm 'Lạnh gió tập tập' lậm cấu trúc Hán (liêm phong tập tập).",
+      "suggestion": "Đổi thành 'Gió lạnh hiu hiu'."
+    },
+    "29": {
+      "issue": "Cụm 'phù chú thuật' không chính xác với ngữ cảnh võ hiệp tiên hiệp về cổ độc.",
+      "suggestion": "Đổi thành 'Vu cổ chi thuật'."
+    },
+    "30": {
+      "issue": "Từ 'mang máng' không phù hợp để tả thần tình/vẻ mặt khi bối rối, ngẩn ngơ.",
+      "suggestion": "Đổi thành 'ngơ ngác' hoặc 'mơ hồ'."
+    },
+    "61": {
+      "issue": "Lỗi lọt tên tiếng Anh/phiên âm chưa Việt hóa (Yin Lạnh Huy)",
+      "suggestion": "Doãn Lạnh Huy"
+    },
+    "63": {
+      "issue": "Dịch sai tên nhân vật (Dư Lãng Huy -> Doãn Lạnh Huy)",
+      "suggestion": "Doãn Lạnh Huy"
+    },
+    "77": {
+      "issue": "Để nguyên văn Hán Việt chưa dịch nghĩa đối câu",
+      "suggestion": "Sống chết định sẵn chẳng tính mình, khẩu xà gan thiết phán như thần. / Duyên phận kham đong chẳng đo lòng, một lời phán chuẩn suốt đời đau."
+    },
+    "79": {
+      "issue": "Để nguyên văn Hán Việt chưa dịch nghĩa vế sau",
+      "suggestion": "Thương thay, xót thay, tâm khiếu linh lung, trao lầm người chẳng đáng."
+    }
+  }
+}

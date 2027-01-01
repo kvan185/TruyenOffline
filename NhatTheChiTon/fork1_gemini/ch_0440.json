@@ -1,0 +1,61 @@
+{
+  "id": 440,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "24": {
+      "issue": "Lỗi dịch tên nhân vật (Yên Lãnh Huy)",
+      "suggestion": "Đổi 'ông Yên' thành 'Doãn tiên sinh' hoặc '尹先生' để khớp với Doãn Lạnh Huy ở các đoạn khác."
+    },
+    "36": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Lỗi dịch 'Đồ Cẩu tặc' không mượt và sai cấu trúc",
+      "suggestion": "Đổi thành 'Đỗ cẩu tặc' cho khớp với mạch truyện."
+    },
+    "43": {
+      "issue": "Tên nhân vật 尹冷辉 bị dịch là 'Yên Lãng Huy' chưa chuẩn âm Hán Việt (尹: Doãn, 冷: Lãnh, 辉: Huy -> Doãn Lãnh Huy).",
+      "suggestion": "Doãn Lãnh Huy"
+    },
+    "44": {
+      "issue": "Doãn Lãnh Huy (尹冷辉) dịch thành Yên Lãng Huy; 'tập trung quân bài vào nhân hòa' câu hơi cứng.",
+      "suggestion": "Doãn Lãnh Huy; tập trung vào nhân hòa."
+    },
+    "47": {
+      "issue": "Doãn Lãnh Huy bị dịch thành Yên Lãng Huy. 'Vấn đề lớn nhất của chúng là không hiểu rõ thực lực tổng thể của chúng ta' lặp từ 'chúng'.",
+      "suggestion": "Vấn đề lớn nhất của chúng là không hiểu rõ thực lực tổng thể của phe ta."
+    },
+    "48": {
+      "issue": "殷桃 (Ân Đào) bị dịch nhầm thành Diên Đào.",
+      "suggestion": "Ân Đào"
+    },
+    "52": {
+      "issue": "Doãn Lãnh Huy bị dịch thành Yên Lãng Huy. 'thân hoài bí bảo' lạm dụng cấu trúc Hán.",
+      "suggestion": "Doãn Lãnh Huy; mang theo bí bảo / có trong tay bí bảo"
+    },
+    "53": {
+      "issue": "Doãn Lãnh Huy bị dịch thành Yên Lãng Huy; 'thuật phù chú quỷ bí' không khớp với '巫蛊之术' (thuật vu cổ / vu thuật nuôi cổ).",
+      "suggestion": "Doãn Lãnh Huy; thuật vu cổ quỷ bí"
+    },
+    "56": {
+      "issue": "Doãn Lãnh Huy bị dịch thành Yên Lãng Huy.",
+      "suggestion": "Doãn Lãnh Huy"
+    },
+    "59": {
+      "issue": "Doãn Lãnh Huy bị dịch thành Yên Lãng Huy, Ân Đào bị dịch thành Diên Đào; 'trực động dụng bí bảo' (lọt chữ Hán), 'tức sát' (chém chết ngay / chớp mắt giết chết).",
+      "suggestion": "Doãn Lãnh Huy, Ân Đào; ta trực tiếp dùng bí bảo, cùng sư tỷ chớp mắt giết chết Chu Vĩnh!"
+    },
+    "60": {
+      "issue": "Dùng 'Thôn Tiên Thằng' (lỗi tên khí tài, đoạn trên dịch Khốn Tiên Thằng, đoạn này dịch Thôn Tiên Thằng), 'đại tài tiểu dụng' lạm dụng từ Hán Việt.",
+      "suggestion": "Dùng Khốn Tiên Thằng để đối phó với Chu Vĩnh, quả thực là dao mổ trâu dùng cắt tiết gà..."
+    },
+    "64": {
+      "issue": "'tuyệt đối không có vấn đề' câu văn thuần Việt nghe ngang phè.",
+      "suggestion": "hoàn toàn không có vấn đề gì"
+    },
+    "66": {
+      "issue": "尹冷辉 (Doãn Lãnh Huy) lại bị dịch thành Doãn Lệnh Huy.",
+      "suggestion": "Doãn Lãnh Huy"
+    }
+  }
+}

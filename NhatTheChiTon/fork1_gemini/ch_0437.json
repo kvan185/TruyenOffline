@@ -1,0 +1,45 @@
+{
+  "id": 437,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "0": {
+      "issue": "Dịch thô tên chương 'Hư với ủy xà'",
+      "suggestion": "Chương 288: Vòng vo tam quẹo"
+    },
+    "11": {
+      "issue": "Nhầm tên nhân vật 'Yên Lỗi Huy'",
+      "suggestion": "Doãn Lãng Huy"
+    },
+    "16": {
+      "issue": "Nhầm tên nhân vật 'Yên Lỗi Huy'",
+      "suggestion": "Doãn Lãng Huy"
+    },
+    "37": {
+      "issue": "Dịch 'thử thuật phù chú' chưa chính xác với '巫蛊术' (vụ cổ thuật)",
+      "suggestion": "cường giả về vu cổ thuật"
+    },
+    "38": {
+      "issue": "Cụm 'hãy chi tiết sau' lậm cấu trúc, câu cụt lủn",
+      "suggestion": "lúc đó hãy nói tiếp"
+    },
+    "43": {
+      "issue": "Dịch sai nghĩa câu '似乎恨不得立刻签订契约合作' (dường như hận không thể lập tức ký kết khế ước hợp tác). Cụm 'không muốn' làm đảo ngược hoàn toàn ý nghĩa gốc.",
+      "suggestion": "dường như hận không thể lập tức ký kết khế ước hợp tác"
+    },
+    "50": {
+      "issue": "Nhiều lỗi lậm Hán Việt, sai sót từ vựng: 'nhiệm vụ của ta' (phải là nhiệm vụ của chúng ta), 'đấu tranh phe' (phe chiến/trận doanh đối kháng), 'dấu vòng luân hồi' (luân hồi phù), 'cương thế này' (thế giới này), 'Thần Huyền' (lỗi dịch sai Thần Hỏa/Thần Thoại - 神话), 'lực thế riêng' (thế lực riêng).",
+      "suggestion": "“Nhiệm vụ của chúng ta khá xung đột, nếu bình thường, lẽ ra sẽ xuất hiện nhiệm vụ trận doanh đối kháng.” Mạnh Kỳ thong thả nói, “Nếu không phải trận doanh đối kháng, tức là bọn họ hoặc là dùng Luân Hồi Phù cưỡng chế xâm nhập thế giới này, gây nhiễu loạn nhiệm vụ, giống như ‘Thần Thoại’ trước kia, hoặc bọn họ là luân hồi giả bản địa, giống như ‘Tiên Tích’ và ‘Thần Thoại’ ở Chủ Thế Giới, phát triển thế lực của bản thân, nhờ đó thu được nhiều tài nguyên hơn, đổi lấy nhiều Thiện Công hơn.”"
+    },
+    "53": {
+      "issue": "Lỗi xưng hô và từ vựng: 'đẩy ta vào' (chúng ta), 'cương thế này' (thế giới này).",
+      "suggestion": "“Lục Đạo có thể đưa chúng ta vào thế giới khác, dĩ nhiên cũng có thể kéo người từ thế giới khác tới.” Mạnh Kỳ tỏ ra bình thản, “Kẻ được gọi là giáo chủ và Lam Điệp kia không hề sở hữu huyết mạch thần ma, có lẽ chỉ là phế nhân của thế giới này, mà Lục Đạo đã cho bọn chúng cơ hội.”"
+    },
+    "68": {
+      "issue": "Lỗi chính tả tên riêng: 'bọn Lạn Điệp' phải là Lam Điệp.",
+      "suggestion": "“Được rồi, tạm thời không nghĩ đến chuyện này, tóm lại hãy cẩn thận nhóm Lam Điệp, cố gắng tung hỏa mù lừa gạt bọn chúng, nhân cơ hội ám sát Tả Hàn Phong.” Mạnh Kỳ ngẩng đầu nhìn trời, “Phải rồi, trước đó ngươi có tâm sự gì à?”"
+    }
+  }
+}

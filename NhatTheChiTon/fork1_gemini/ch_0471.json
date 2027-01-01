@@ -1,0 +1,69 @@
+{
+  "id": 471,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "17": {
+      "issue": "Dịch chưa chuẩn hành động 'tự mình lau mặt bàn': 'He took a clean towel, and wiped the table himself.' Chứ không phải lau mặt bàn.",
+      "suggestion": "Hắn lấy khăn sạch, tự mình lau mặt bàn, vẻ mặt ghét bỏ lớp dầu mỡ lúc trước."
+    },
+    "21": {
+      "issue": "Dịch từ '土豹子' thành 'sói hoang quê mùa' là sai nghĩa. '土豹子' là từ lóng chỉ nhà quê, kẻ nhà quê chưa thấy sự đời.",
+      "suggestion": "“Bọn nhà quê này, biến cố trên Nhân Bảng thì kẻ nên biết đều đã biết từ lâu rồi…”"
+    },
+    "23": {
+      "issue": "Câu giải thích 'khiến lời nói trở nên đặc biệt lịch sự, đặc biệt kính trọng' dịch từ '特别客气特别礼貌' nhưng bị lặp từ 'đặc biệt' và dịch '礼貌' thành 'kính trọng' chưa chính xác bằng 'lịch sự'.",
+      "suggestion": "Dùng “Ngươi” với người quen hay bạn bè cũng là đặc trưng của Thần Đô, khiến câu nói trở nên đặc biệt khách khí, đặc biệt lịch sự."
+    },
+    "30": {
+      "issue": "Cụm 'đột ngột băng lại' nghe rất lạ và cứng nghĩa tiếng Trung.",
+      "suggestion": "Hắn quét mắt nhìn xuống, ánh mắt bỗng chốc ngưng đọng."
+    },
+    "32": {
+      "issue": "Lỗi địa danh '巴彦' bị dịch thành 'Bân Nam' là không đúng, '巴彦' phiên âm là Ba Ngạn (vùng Ba Ngạn Thảo Nguyên ở Nội Mông).",
+      "suggestion": "“Giết Lang Vương tại Ba Ngạn trên thảo nguyên.”"
+    },
+    "36": {
+      "issue": "Từ '생생' (sinh sinh / sống sượng) dịch là 'sống sượng' không hợp văn cảnh võ hiệp, có thể dùng 'sinh sôi', 'sống giằng co' hoặc lược bớt từ này cho mượt.",
+      "suggestion": "“Lang Vương kiêu ngạo một đời lại cứ thế bị giết chết sao?”"
+    },
+    "39": {
+      "issue": "Thành ngữ '少见多怪' tiếng Việt dùng câu tương đương là 'Đại kinh tiểu quái' hoặc 'Ít thấy nhiều lạ' nhưng để mượt văn phong võ hiệp nên dùng 'Đại kinh tiểu quái'.",
+      "suggestion": "“Đại kinh tiểu quái.” Hồ Đấu thỏa mãn mắng nhỏ một tiếng, hoàn toàn quên mất vẻ kinh ngạc há hốc mồm khi lần đầu nghe tin."
+    },
+    "42": {
+      "issue": "Thiếu giới từ/cụm từ chỉ vị trí (面前放着长剑的男子 -> Người đàn ông đặt trường kiếm trước mặt).",
+      "suggestion": "Người đàn ông đặt trường kiếm trước mặt gượng cười một tiếng..."
+    },
+    "44": {
+      "issue": "Thiếu giới từ (面前放着长剑的男子).",
+      "suggestion": "Người đàn ông đặt trường kiếm trước mặt cố tình giấu ý nói: “Ngươi thử nghĩ xem thân phận của hắn là gì?”"
+    },
+    "49": {
+      "issue": "Lỗi dịch sai tên riêng (Khuông Đao) và lỗi Hán Việt (Vũ Cửu - từ Vũ Cửu/Vũ Trực/Vũ Khoa), cụm từ \"không thể chịu đựng được một cú đánh nào\" cứng nhắc.",
+      "suggestion": "“Nhưng Cuồng Đao cũng là thí sinh võ cử khoa đó, kết quả lại xem danh hiệu Trạng Nguyên như giày rách, chẳng thèm đến. Mọi người đều nói, nếu không nhờ hắn rút lui, Phan Trường Miêu mới giành được thắng lợi cuối cùng, bằng không thì hắn chỉ là kẻ không chịu nổi một đòn…”"
+    },
+    "52": {
+      "issue": "Thiếu chủ ngữ rõ ràng trong tiếng Việt (\"hắn e rằng...\" dễ nhầm với Lang Vương).",
+      "suggestion": "“Đúng là lẽ đó, nhưng ngay cả cao thủ ngạo mạn như Lang Vương cũng bị cuồng đao trảm sát, Phàn Trường Miêu e rằng ngay cả dũng khí đối mặt cũng không có!”"
+    },
+    "71": {
+      "issue": "Dịch cụm \"太子之位，皇室之争，天下大势\" chưa mượt và lậm Hán Việt (\"cường quốc đại thế\").",
+      "suggestion": "“Tiểu Mạnh, ta thật muốn được như ngươi, lãng du mây trời, tự do tự tại, ngôi vị thái tử, tranh chấp hoàng tộc, đại thế thiên hạ, thật là quá nặng nề, quá mệt mỏi.”"
+    },
+    "74": {
+      "issue": "Thiếu động từ \"nhấc/vén\" trước \"vạt áo lên\" (提起衣摆).",
+      "suggestion": "Triệu Hằng lắc đầu, nhấc vạt áo lên, cứ thế ngồi xuống bên cạnh Mạnh Kỳ một cách không giữ hình tượng..."
+    },
+    "80": {
+      "issue": "Cụm 'chứng não rút co giật' dịch khá thô và lậm văn phong hiện đại, không hợp ngữ cảnh tiên hiệp.",
+      "suggestion": "Triệu Hằng hơi đờ đẫn, trong lòng thầm nghĩ, Tiểu Mạnh quả nhiên giống hệt lời bọn họ nói, cái gì mà bệnh thần kinh thất thường lúc có lúc không..."
+    },
+    "87": {
+      "issue": "Lỗi ngược nghĩa: '报杨无量的杀父之仇' là báo thù cha của Dương Vô Lượng (tức Dương Vô Lượng là kẻ thù cần giết, chứ không phải cha của Dương Vô Lượng được báo thù).",
+      "suggestion": "Đây là nhiệm vụ tại Thần Đô của Tiên Tích, thay một vị thành viên dự bị báo thù cha nuôi/cha bị Dương Vô Lượng giết."
+    }
+  }
+}

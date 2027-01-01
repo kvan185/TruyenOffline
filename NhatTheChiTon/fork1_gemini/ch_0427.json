@@ -1,0 +1,41 @@
+{
+  "id": 427,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi gõ sai tên vật phẩm và nhân vật (Đậu Tử Hoàn, Tân Trung Tử, quái tộc)",
+      "suggestion": "Sửa thành: Giới Tử Hoàn, Vân Trung Tử, yêu tộc"
+    },
+    "8": {
+      "issue": "Lỗi dịch sai tên vật phẩm Chân Hoàng Ấp",
+      "suggestion": "Sửa thành: Chân Hoàng Tỉ"
+    },
+    "9": {
+      "issue": "Lỗi dịch sai tên vật phẩm Chân Hoàng Ấp và cụm từ 'tử mệnh cách'",
+      "suggestion": "Sửa thành: Chân Hoàng Tỉ, mệnh cách thiên tử"
+    },
+    "11": {
+      "issue": "Lỗi dịch sai tên vật phẩm Chân Hoàng Ấp",
+      "suggestion": "Sửa thành: Chân Hoàng Tỉ"
+    },
+    "23": {
+      "issue": "Lỗi dịch sai tên vật phẩm Giới Tử Hoàn (Đậu Tử Hoàn) và bao đao",
+      "suggestion": "Sửa thành: Giới Tử Hoàn, vỏ kiếm màu đen"
+    },
+    "25": {
+      "issue": "Lỗi dùng từ 'quan sách' (nhà cái/sổ sách) và 'mặc áo gấm đen' cho trang phục bình thường",
+      "suggestion": "Sửa thành: tiên sinh dạy học (hoặc người làm sổ sách), mặc kình trang màu đen"
+    },
+    "28": {
+      "issue": "Lỗi dịch lủng củng 'vừa làm một trò khéo léo' và 'vợ ngực âm dương'",
+      "suggestion": "Sửa thành: giật mình tỉnh ngộ"
+    },
+    "30": {
+      "issue": "Lỗi dịch cứng nhắc 'hân hân tựa như bảo vật tiên gia' và 'nhãn mục kiếm mi'",
+      "suggestion": "Sửa thành: tuôn trào tựa như bảo vật tiên gia, mày kiếm mắt sáng"
+    }
+  }
+}

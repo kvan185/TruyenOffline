@@ -1,0 +1,81 @@
+{
+  "id": 428,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Sai từ Hán-Việt 'Thâm sát' cho từ '刺杀' (thích sát/ám sát)",
+      "suggestion": "Ám sát"
+    },
+    "10": {
+      "issue": "Dịch sai từ '镖师' (tiêu sư) thành 'bình thường tiêu sư'",
+      "suggestion": "con gái của một tiêu sư bình thường"
+    },
+    "15": {
+      "issue": "Sai từ 'Thâm sát' tương tự câu 1",
+      "suggestion": "Ám sát"
+    },
+    "20": {
+      "issue": "Dịch cứng cấu trúc đoạn cuối",
+      "suggestion": "cùng với hộ vệ do thân phận Hương chủ mang lại, mục tiêu hẳn phải ở cảnh giới từ Tứ Khiếu đến Lục Khiếu."
+    },
+    "24": {
+      "issue": "Lỗi lọt tiếng Trung/dịch sai '别离魔剑' thành 'kiếm ma'",
+      "suggestion": "Biệt Ly Ma Kiếm"
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'Thây Ma Cửu Đạo'",
+      "suggestion": "Tà Ma Cửu Đạo"
+    },
+    "32": {
+      "issue": "Lỗi cụm từ 'mọi người hô hán'",
+      "suggestion": "người người kêu đánh"
+    },
+    "37": {
+      "issue": "Lỗi gõ sai chính tả 'trù trạch mãn chí'",
+      "suggestion": "trù thâm mãn chí"
+    },
+    "42": {
+      "issue": "Ngũ Tu Tiên dịch sai tên nhân vật (伍修贤)",
+      "suggestion": "Ngũ Tu Hiền"
+    },
+    "45": {
+      "issue": "Cụm 'xa quê xa xứ' không phù hợp ngữ cảnh giang hồ hành tẩu (人生地不熟: nơi đất khách quê người / chưa quen địa bàn)",
+      "suggestion": "nhưng nơi đất khách quê người, làm sao biết được..."
+    },
+    "51": {
+      "issue": "Mạn Nhân Long sai chính tả tên nhân vật",
+      "suggestion": "Mẫn Nhân Long"
+    },
+    "52": {
+      "issue": "Dịch sai nghĩa hoàn toàn cụm '软筋散下不倒' và '地头蛇', lủng củng lộn xộn",
+      "suggestion": "“Thế mà vẫn đứng vững được dưới dược lực Nhuyễn Cân Tán, thảo nào sớm nhìn ra manh mối?”"
+    },
+    "57": {
+      "issue": "Hộ Thân Ngưng Công dịch sai nghĩa chữ Hán 硬功 (ngạnh công/công phu ngoại gia)",
+      "suggestion": "“Hộ thân ngạnh công?”"
+    },
+    "61": {
+      "issue": "Ôn Linh Ngọc dịch không đồng nhất (đoạn trước dịch là Ông Linh Ngọc)",
+      "suggestion": "Mẫn Nhân Long và những người khác..."
+    },
+    "62": {
+      "issue": "Dịch cứng nhắc 'dao găm một giơ'",
+      "suggestion": "Người quản sự mặt đen nghiến răng, đâm một nhát dao găm..."
+    },
+    "65": {
+      "issue": "Cụm 'cứng công' Hán Việt ngược dòng văn",
+      "suggestion": "...nhằm phá vỡ ngạnh công."
+    },
+    "67": {
+      "issue": "Lọt tiếng Anh 'Crispy...' vào bản dịch tiếng Việt",
+      "suggestion": "“Giòn rụm…”"
+    },
+    "68": {
+      "issue": "Lỗi chính tả 'Ngươi chủ quầy'",
+      "suggestion": "Tên chủ quán mặt đen"
+    }
+  }
+}

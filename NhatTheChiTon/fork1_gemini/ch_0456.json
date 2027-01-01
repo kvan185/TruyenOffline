@@ -1,0 +1,17 @@
+{
+  "id": 456,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "26": {
+      "issue": "Từ '外因' trong văn cảnh này dịch là 'ngoại nhân' (người ngoài) là sai nghĩa, phải là nguyên nhân bên ngoài / ngoại nhân.",
+      "suggestion": "không phải do bên trong sinh ra, mà là do yếu tố bên ngoài."
+    },
+    "35": {
+      "issue": "Dấu phẩy cuối câu bị lọt dấu chấm hỏi/phẩy thành dấu chấm ngắt sai ngữ pháp.",
+      "suggestion": "...tuấn mỹ ôn hòa này."
+    }
+  }
+}

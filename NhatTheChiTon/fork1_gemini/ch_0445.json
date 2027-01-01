@@ -1,0 +1,65 @@
+{
+  "id": 445,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "15": {
+      "issue": "Câu dịch bị rối cấu trúc và lạm dụng từ ngữ: 'Ta nhanh chóng đổi chiến lợi phẩm thành thiện công... khẩn trương người ta.'",
+      "suggestion": "“Chúng ta mau đem chiến lợi phẩm đổi thành thiện công, rồi đổi lấy thông tin nhiệm vụ tiếp theo.” Giang Chỉ Vi khác thường, hối thúc mọi người."
+    },
+    "18": {
+      "issue": "Từ 'phù chú' dịch sai cho '巫蛊' (vũ cổ/bùa ngải).",
+      "suggestion": "Bên trong có những quả trứng sâu bọ sặc sỡ, một cuốn bí kíp bìa vàng sẫm, trên đó viết bốn chữ tà dị: “Hóa Huyết Thần Chưởng”, còn có một lá cờ nhỏ màu xám, trên đó khắc họa nhiều hoa văn quái dị, chỉ cần nhìn thấy, đã khiến người ta hoa mắt chóng mặt, cảm giác linh hồn như muốn xuất khỏi xác."
+    },
+    "19": {
+      "issue": "Dùng sai từ 'phù chú' cho '巫蛊' (vũ cổ).",
+      "suggestion": "Ngoài ra, còn có một đống đồ vật vu cổ quái dị và đan dược trị thương, bao gồm một viên Đại Hoàn Đan."
+    },
+    "24": {
+      "issue": "Tên pháp bảo 'Triêu Hồn Phán' dịch sai âm/nghĩa (招魂幡 - Chiêu Hồn Phán -> Chiêu Hồn Phiên), 'Phù Đạo' sai (巫道 -> Vu Đạo).",
+      "suggestion": "“Chiêu Hồn Phiên, bảo vật của Vu Đạo, cấp bậc Khai Khiếu, luyện thành từ tám mươi mốt sinh hồn cùng nghi thức vu thuật, giỏi làm hôn mê nguyên thần… Có thể đổi lấy bảy trăm thiện công.”"
+    },
+    "25": {
+      "issue": "Hóa Huyết Thần Dao là sai chính tả (Hóa Huyết Thần Đao).",
+      "suggestion": "“Hóa Huyết Thần Chưởng, tuyệt học Ngoại Cảnh, biến hóa từ ‘Hóa Huyết Thần Đao’. Nếu thực lực không vượt qua người dùng chưởng một cảnh giới..."
+    },
+    "31": {
+      "issue": "Câu văn lủng củng, lạm dụng cấu trúc Hán Việt: 'tệ hơn cho Ngài' hoặc dịch chưa thoát ý.",
+      "suggestion": "Bảo兵 này giá gốc là hai nghìn bốn trăm, Lục Đạo chỉ “thu mua” với giá năm phần mươi, nhưng Mạnh Kỳ vài người đều không giỏi dùng loại binh khí này, cộng thêm Giang Chỉ Vi dường như đang cần gấp, không đợi được Mạnh Kỳ tốn công tốn sức đem bán ở “Tiên Tích”, đành chịu thiệt cho nó vậy."
+    },
+    "35": {
+      "issue": "Câu dịch cứng nhắc, lậm cấu trúc Hán: 'hoàn toàn震惊于...'",
+      "suggestion": "Mạnh Kỳ và những người khác nhìn nhau, trong mắt đều lộ vẻ kinh ngạc, chẳng buồn trách móc Lục Đạo – tốn bốn trăm thiện công mà đổi về thứ đồ thế này, mà hoàn toàn bị sốc trước mấy chữ “diễn ra tại thế giới của mình”."
+    },
+    "37": {
+      "issue": "Câu 'ngoại cảnh đa như chó, bán bước khắp nơi đi' dịch quá thô và lậm convert.",
+      "suggestion": "...còn thế giới của mình là nơi nào, đừng nói Ngoại cảnh nhiều như chó, Bán Bộ đi đầy đường, thì đó cũng là nơi cường giả như mây, cao nhân rỉ rả, hơi sơ sẩy một chút là rước lấy kẻ địch không thể chống lại ngay."
+    },
+    "45": {
+      "issue": "Dịch thô cụm từ '坐死关' thành 'ngồi chết quan', nghe trúc trắc và khó hiểu trong tiếng Việt.",
+      "suggestion": "Ta định bế tử quan, đấu với chính mình."
+    },
+    "47": {
+      "issue": "Dùng lại từ 'ngồi chết quan' không thuần thuận, và 'Tẩy Kiếm Các' có quy định từ điển.",
+      "suggestion": "Mạnh Kỳ trước đó đã có linh cảm mơ hồ, nhưng khi thực sự nghe thấy, trong lòng vẫn dậy sóng dữ dội. “Bế tử quan”, nghe tên cũng đủ hiểu là hướng về cái chết mà sống, tuyệt đối không phải lựa chọn an toàn. Từ xưa đến nay, người bế tử quan tại Tẩy Kiếm Các không nhiều nhưng cũng không ít, song chỉ có số ít hiếm hoi thành công."
+    },
+    "57": {
+      "issue": "Lại lặp lại lỗi dịch thô 'ngồi chết quan'.",
+      "suggestion": "Người thành công “bế tử quan” trung bình tiêu hao thời gian là một năm rưỡi, nên trước đó không ít người cho rằng Tô Vô Danh đã chết trong tĩnh thất, ai ngờ ba năm sau mới ra, kiếm quang tung hoành, chấn động thế nhân."
+    },
+    "60": {
+      "issue": "Đại từ xưng hô 'các hạ' không phù hợp với ngữ cảnh đồng đội thân thiết trong nhóm.",
+      "suggestion": "Nhiệm vụ của mọi người, do thiếu ta mà sẽ giảm đi độ khó."
+    },
+    "61": {
+      "issue": "Chữ 'thiện công' viết thường (cần viết hoa theo từ điển) và xưng hô 'các hạ' không hợp nhóm.",
+      "suggestion": "Hiện tại Thiện Công của ta đã đủ, định đổi lấy một năm thời gian, hai năm nếu không xuất quan, các ngươi cứ coi như ta đã chết."
+    },
+    "62": {
+      "issue": "Lỗi dịch thô 'ngồi chết quan'.",
+      "suggestion": "Kẻ bế tử quan mà không thành công bị kéo vào luân hồi, chắc chắn là thân tử."
+    }
+  }
+}

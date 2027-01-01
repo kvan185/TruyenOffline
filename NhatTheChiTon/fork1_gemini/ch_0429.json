@@ -1,0 +1,49 @@
+{
+  "id": 429,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "21": {
+      "issue": "Thừa từ 'khả năng hành động' kết hợp với 'khôi phục lại', và cụm 'mỗi người đều bị hắn bổ thêm một kiếm' sai logic vì có nhiều người.",
+      "suggestion": "Mẫn Nhân Long hồi phục khả năng di chuyển, bực bội tiến lên bổ mỗi người một kiếm."
+    },
+    "32": {
+      "issue": "Thiếu từ 'là' trong câu giới thiệu.",
+      "suggestion": "Ví dụ như Ông Linh Ngọc, nàng là thiếu nữ bán nước đường bên đường..."
+    },
+    "52": {
+      "issue": "Tên nhân vật Phù Sái dịch sai âm hoặc lỗi chính tả so với đoạn sau (Phù Sắc/Phù Trắc).",
+      "suggestion": "Phù Sắc"
+    },
+    "53": {
+      "issue": "Lỗi gõ phím/chính tả tên Phù Sắc.",
+      "suggestion": "Phù Sắc"
+    },
+    "55": {
+      "issue": "Lỗi gõ phím/chính tả tên Phù Sắc.",
+      "suggestion": "Phù Sắc"
+    },
+    "62": {
+      "issue": "Lỗi gõ phím/chính tả tên Phù Sắc.",
+      "suggestion": "Phù Sắc"
+    },
+    "63": {
+      "issue": "Lỗi gõ phím/chính tả tên Phù Sắc.",
+      "suggestion": "Phù Sắc"
+    },
+    "64": {
+      "issue": "Lỗi gõ phím/chính tả tên Phù Sắc.",
+      "suggestion": "Phù Sắc"
+    },
+    "65": {
+      "issue": "Lỗi gõ phím/chính tả tên Phù Sắc.",
+      "suggestion": "Phù Sắc"
+    },
+    "66": {
+      "issue": "Nguyên văn là 挑花的元央 (Nguyên Ân/Nguyên Xương/Nguyên Ương gánh hàng hoa), dịch 'thêu hoa' chưa chuẩn bối cảnh.",
+      "suggestion": "Nguyên Ương gánh hoa"
+    }
+  }
+}

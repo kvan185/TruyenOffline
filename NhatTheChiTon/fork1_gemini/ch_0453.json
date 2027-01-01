@@ -1,0 +1,93 @@
+{
+  "id": 453,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Thiếu nghĩa chữ '疯子' (tên điên/kẻ điên) và dịch 'Ngươi cư trú' không hợp ngữ cảnh.",
+      "suggestion": "tự nguyện bỏ qua hai chữ “kẻ điên”, “Hắn ở đâu?”"
+    },
+    "6": {
+      "issue": "Dịch sai '雪怪冰蛇' (quái vật băng rắn -> mãnh thú băng, rắn tuyết) và '雪莲' (tuyết liên) bị dịch nhầm thành 'lụa tuyết'.",
+      "suggestion": "Trên núi thường có mãnh thú băng và rắn tuyết xuất hiện, không thiếu kẻ có thể gây lở tuyết; nếu không phải Ngoại Cảnh mà lại mạnh mẽ, thì sao có thể sánh được với sức mạnh thiên địa? Hơn nữa, Ngọc Nguyên Tuyết Sơn sản xuất tuyết liên, đủ mọi năm tháng đều có, càng lên cao, càng đi sâu, càng dễ tìm thấy những bông có niên đại hàng ngàn năm..."
+    },
+    "7": {
+      "issue": "Lỗi chính tả '运气后' (nếu vận khí tốt) -> '运气好'.",
+      "suggestion": "Nếu vận khí tốt, dọc đường vô sự, đương nhiên có thể thuận lợi đến đỉnh núi..."
+    },
+    "11": {
+      "issue": "Dịch '角力不下' thành 'thế lực không cân bằng' chưa chính xác nghĩa gốc giằng co/đấu lực.",
+      "suggestion": "Tự nhiên là do tranh chấp không phân thắng bại, mỗi bên chiếm giữ..."
+    },
+    "24": {
+      "issue": "Lỗi dịch thuật '九窍齐开' (Cửu Khiếu Tề Khai) bị dịch sai thành 'Cửu Hạo Tề Khai'.",
+      "suggestion": "Với cảnh giới Cửu Khiếu Tề Khai, chân khí ngoại phóng của chúng ta..."
+    },
+    "27": {
+      "issue": "Dịch '跟随捡了一包石炭' (thuận tay nhặt một túi đá than) chưa mượt.",
+      "suggestion": "liền tiện tay nhặt một túi đá than..."
+    },
+    "34": {
+      "issue": "Dịch '摧冰石如粪土' (phá băng đá dễ như bùn đất) chưa chuẩn nghĩa.",
+      "suggestion": "Thấy vậy, Thượng Quan Hoành cũng đưa tay thành trảo, phá băng đá dễ như bùn đất, vững vàng đi lên."
+    },
+    "35": {
+      "issue": "Lỗi cấu trúc tiếng Việt 'thân mang và Kim Chung Tráo'.",
+      "suggestion": "dù Mạnh Kỳ thân mang Kim Chung Tráo, cũng không mảy nghi ngờ..."
+    },
+    "36": {
+      "issue": "Câu văn tiếng Việt bị đứt đoạn gượng gạo ở cụm mở đầu.",
+      "suggestion": "Mang cảm giác cẩn trọng mà lại như nâng nhẹ vật nặng ấy, hai người leo qua..."
+    },
+    "51": {
+      "issue": "Dịch chưa mượt và thoát ý cụm '当他要趁胜追击'",
+      "suggestion": "Khi hắn định thừa thắng xông lên..."
+    },
+    "54": {
+      "issue": "Lỗi chính tả 'xà đanh'",
+      "suggestion": "...một viên xà đởm màu tím nhạt."
+    },
+    "58": {
+      "issue": "Câu dịch 'Công lực nhẹ nhàng quá...' chưa chuẩn văn phong võ hiệp cho '好轻功...'",
+      "suggestion": "“Khinh công hảo thủ…”"
+    },
+    "59": {
+      "issue": "Lỗi chính tả 'xà đanh'",
+      "suggestion": "...thu xà đởm lại, nhanh chóng leo lên."
+    },
+    "62": {
+      "issue": "Nhầm tên nhân vật Thượng Quan Hoành thành Thượng Quan Hạo",
+      "suggestion": "Thấy Mạnh Kỳ và Thượng Quan Hoành ngày càng tiến gần..."
+    },
+    "63": {
+      "issue": "Nhầm tên nhân vật Thượng Quan Hoành thành Thượng Quan Hạo",
+      "suggestion": "Mạnh Kỳ và Thượng Quan Hoành chẳng buồn liếc nhìn..."
+    },
+    "65": {
+      "issue": "Nhầm tên nhân vật Thượng Quan Hoành thành Thượng Quan Hạo",
+      "suggestion": "Mạnh Kỳ và Thượng Quan Hoành nhanh chóng tìm..."
+    },
+    "66": {
+      "issue": "Nhầm tên nhân vật Thượng Quan Hoành thành Thượng Quan Hạo",
+      "suggestion": "Thượng Quan Hoành gượng gạo thốt lên hai chữ."
+    },
+    "68": {
+      "issue": "Nhầm tên nhân vật Thượng Quan Hoành thành Thượng Quan Hạo",
+      "suggestion": "Thượng Quan Hoành không quấy rầy hắn..."
+    },
+    "70": {
+      "issue": "Nhầm tên nhân vật Thượng Quan Hoành thành Thượng Quan Hạo",
+      "suggestion": "Thượng Quan Hoành mở mắt..."
+    },
+    "71": {
+      "issue": "Dịch lủng củng và nhầm tên 'Thượng Quan Hành'",
+      "suggestion": "Ít lâu sau, một nam nhân y phục dính máu đông áp sát lại gần, tóc xõa tung, có chút chật vật. Khi cảm ứng được ánh lửa, hắn liếc nhìn, thấy Thượng Quan Hoành đang ngồi ngay ngắn cùng Mạnh Kỳ có dáng vẻ nhàn nhã thất thần."
+    },
+    "74": {
+      "issue": "Lỗi chính tả '頭也不会离去'",
+      "suggestion": "Sau khi ném Tuyết Liên, nam tử kia tăng nhanh cước bộ, đầu không ngoảnh lại rời đi..."
+    }
+  }
+}

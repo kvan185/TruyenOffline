@@ -1,0 +1,93 @@
+{
+  "id": 472,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "16": {
+      "issue": "Chuyển địa danh Trường Xá không chuẩn xác từ 校场街 (Hiệu Tràng Nhai).",
+      "suggestion": "Đổi Trường Xá thành Hiệu Tràng Nhai cho đúng nguyên tác."
+    },
+    "40": {
+      "issue": "Câu văn dịch bị lủng củng và thừa ý ở vế cuối.",
+      "suggestion": "Đầu thu, giờ Ngọ, người và vật đều nhiễm vẻ lười nhác, lính tuần tra lơ đễnh nhiều không kể xiết."
+    },
+    "41": {
+      "issue": "Cụm từ 'thời khắc nguy hiểm nhất, dễ bị ám sát nhất' Hán Việt hóa và hơi cứng.",
+      "suggestion": "'Lão phu năm xưa bạt kiếm giang hồ từng nghe tiền bối nhắc nhở, thời điểm nguy hiểm nhất và dễ bị ám sát nhất chính là giờ Ngọ, chứ không phải ban đêm.'"
+    },
+    "44": {
+      "issue": "Một số cụm từ Hán Việt giữ nguyên cấu trúc khó hiểu.",
+      "suggestion": "Hễ ai đi lại giang hồ, ai không biết đêm trăng gió lớn là lúc giết người? Tự nhiên phải đề phòng cẩn thận, như là các kiểu bố trí, phòng bị công khai hay bí mật, linh giác do tu luyện tổ khiếu sinh ra, đủ mọi kiểu thế, ngược lại khiến kẻ ám sát không thể ra tay."
+    },
+    "45": {
+      "issue": "Lỗi cụm từ 'thân đã đầu đã rời' không tự nhiên.",
+      "suggestion": "'...nếu gặp ám sát chắc chắn sẽ phản ứng chậm chạp, chưa hoàn hồn thì thân hình và đầu đã một nơi.'"
+    },
+    "49": {
+      "issue": "'lưu ý khi phiêu bạt giang hồ, ở Thần Đô thì không cần dùng đến' chưa mượt.",
+      "suggestion": "'...đây chỉ là mẹo đi lại giang hồ, ở Thần Đô lại chẳng dùng được, nơi này đâu đâu cũng có cường giả Ngoại Cảnh, tiểu tặc nào đui mù mà dám ám sát ban ngày?'"
+    },
+    "53": {
+      "issue": "'lén hắt một hơi dài' sai nghĩa với '打个哈欠' (ngáp một cái).",
+      "suggestion": "...lén ngáp một cái dài."
+    },
+    "54": {
+      "issue": "'xe chở than lớn' chưa chính xác.",
+      "suggestion": "...xe lớn chở than đẩy từ góc đường tới..."
+    },
+    "56": {
+      "issue": "Câu văn bị ngắt quãng vô lý và Hán Việt nặng nề.",
+      "suggestion": "Đúng lúc ấy, một cỗ xe đẩy do một tráng nam áo xanh đẩy đi thẳng người lên. Hắn bước lớn lao tới, đạp mạnh mấy bước là vượt qua đám thị vệ, áp sát Dương Vô Lượng."
+    },
+    "61": {
+      "issue": "Giữ nguyên cụm Hán Việt khó hiểu như 'thủy lãng phất khởi', 'thâm trầm cận hắc', 'thiên càn chi thế', 'bạch khiết tựa như ý'.",
+      "suggestion": "Đến hay! Hắn giận quá hóa giận, quát thầm một tiếng, cũng tung quyền đánh ra. Xung quanh sóng nước dâng trào, thâm trầm gần như hóa đen, tựa như biển cả mênh mông, mang theo thiên quân vạn mã nghênh chiến quyền đầu trắng muốt như ngọc như ý."
+    },
+    "63": {
+      "issue": "Dùng từ Hán Việt chưa chuyển ngữ mượt: 'hóa quyền vi trảo, ngũ chỉ thành hư, vậy mà chủ động dẫn quyền đầu...'",
+      "suggestion": "Quyền vừa đánh ra liền biến thành trảo, năm ngón tay khum lại mở ảo, vậy mà lại chủ động dẫn dắt quyền kình và sóng biển của Dương Vô Lượng vỗ về phía chính mình."
+    },
+    "64": {
+      "issue": "'tấn công' sai ngữ cảnh phòng thủ/đỡ đòn.",
+      "suggestion": "Dương Vô Lượng không kìm được lao chúi tới trước, quyền đập trúng lòng bàn tay đối phương, chỉ thấy chạm vào vô cùng mềm mại, tựa tơ tằm như lưới lụa, nhưng lại giống như tơ vàng tơ bạc đan thành lưới nhện, đánh cách nào cũng không rách nổi."
+    },
+    "65": {
+      "issue": "'trái tay' dịch sai từ '左手' (tay trái).",
+      "suggestion": "Nguy rồi! Hắn đã thấy tay trái đối phương lật lên, từ trên đánh xuống, năm ngón tay trắng trẻo thon dài tràn ngập sức hút kỳ lạ, trước chưởng u ám mờ mịt như thể trời lật đất đổ, càn khôn vỡ vụn!"
+    },
+    "67": {
+      "issue": "Lỗi Hán Việt và dịch thoát nghĩa chưa chuẩn: 'từ thiên cái hạ'.",
+      "suggestion": "Nó dường như không còn phân biệt trước sau trái/phải, chẳng còn khác biệt quá khứ tương lai, bỗng nhiên giơ tay, từ trên trời giáng xuống, vũ trụ vỡ nát, quay về nguyên thủy!"
+    },
+    "70": {
+      "issue": "Câu dịch lủng củng, lạm dụng cấu trúc Hán.",
+      "suggestion": "Phùng Chinh đứng phắt dậy, nhất thời do dự không biết đây có phải kế điệu hổ ly sơn hay không, không biết nên bảo vệ Tấn Vương, sai khách khanh khác đi cứu viện kiêm mở trận pháp, hay là tự mình ra tay cho chắc ăn."
+    },
+    "74": {
+      "issue": "'U ám đại tác' và 'đảo khuynh' giữ nguyên Hán Việt nặng nề.",
+      "suggestion": "U ám đại thịnh, trời đất đảo điên, tay trái Dương Vô Lượng bị đánh lật ngược trở lại, năm ngón tay trắng muốt thon dài ấn thẳng lên trán hắn!"
+    },
+    "75": {
+      "issue": "'Đầu óc bùng nổ, huyết tươi phun ừng, nhũ bạch lưu chảy' dịch sai và thô.",
+      "suggestion": "Đầu vỡ tung, máu tươi phun xối xả kèm theo dịch não trắng nhợt, Mạnh Kỳ mượn lực quyền tay trái của Dương Vô Lượng lộn người nhảy lùi, né tránh vòng vây của mấy tên thị vệ, tung mình vọt ra ngoài cửa."
+    },
+    "78": {
+      "issue": "'sắc mặt sắt xanh' sai thành ngữ.",
+      "suggestion": "Phùng Chinh sắc mặt tái xanh cảm nhận khí tức, thân hình dần bay lên, chớp mắt đã sắp đuổi kịp."
+    },
+    "80": {
+      "issue": "Dịch nhầm '魏王府' (Ngụy Vương phủ) thành 'Uy Vương phủ'.",
+      "suggestion": "Đổi 'Uy Vương phủ' thành 'Ngụy Vương phủ'."
+    },
+    "81": {
+      "issue": "Dịch '该死的狗贼' (tên cẩu tặc đáng chết) thành 'Con khốn kiếp' không đúng sắc thái và đối tượng (cẩu tặc thường chỉ nam giới).",
+      "suggestion": "Đổi 'Con khốn kiếp' thành 'Tên cẩu tặc đáng chết!'."
+    },
+    "82": {
+      "issue": "Dịch nhầm '魏王府' (Ngụy Vương phủ) thành 'Uy Vương phủ'.",
+      "suggestion": "Đổi 'Uy Vương phủ' thành 'Ngụy Vương phủ'."
+    }
+  }
+}

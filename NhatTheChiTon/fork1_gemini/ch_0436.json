@@ -1,0 +1,93 @@
+{
+  "id": 436,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Dùng 'pháp thuật bí mật' nghe hơi văn phong game hiện đại, không hợp tiên hiệp",
+      "suggestion": "Triển khai bí pháp Vu thuật"
+    },
+    "2": {
+      "issue": "Tên nhân vật bị dịch lệch so với các đoạn sau (Yên Lãnh Huy -> Dư Lạnh Huy), từ 'kinh tởm' (người) dùng sai sắc thái nghĩa",
+      "suggestion": "Dư Lạnh Huy -> Yên Lãnh Huy; vẻ mặt cực kỳ dữ tợn"
+    },
+    "4": {
+      "issue": "'trục đẩy ra' lủng củng; 'hành động phản kháng hủy diệt búp bê' chưa chuẩn nghĩa 'phản phệ'",
+      "suggestion": "bị đối phương nhân cơ hội trục xuất, thông qua phản phệ mà hủy diệt búp bê"
+    },
+    "9": {
+      "issue": "Lỗi đánh máy '一本读小说象'",
+      "suggestion": "thậm chí trước đây họ không thể tưởng tượng nổi"
+    },
+    "14": {
+      "issue": "Lỗi ngắt câu vô duyên ('...với sự kiêu ngạo của Dư Lạnh Huy. Hắn vốn dĩ...'); 'phù thủy' không đúng cho thuật sĩ dùng vu thuật",
+      "suggestion": "Với sự kiêu ngạo của Yên Lãnh Huy, hắn vốn...; vu thuật của Yên Lãnh Huy thất hiệu"
+    },
+    "17": {
+      "issue": "'hồn trước' là lỗi chính tả gõ phím",
+      "suggestion": "kiếp trước"
+    },
+    "20": {
+      "issue": "Lỗi dịch từ 'rúp bê/hình nhân' thành 'nhân tấu'",
+      "suggestion": "Hơn nữa, búp bê đã bị hủy, bất luận bọn họ muốn làm gì"
+    },
+    "23": {
+      "issue": "Tên nhân vật Yên Lãnh Huy bị đổi thành Ân tiên sinh",
+      "suggestion": "nghe lệnh sai phái của Yên tiên sinh"
+    },
+    "26": {
+      "issue": "Đổi tên nhân vật Yên Lãnh Huy thành Ân Lạnh Huy",
+      "suggestion": "nghe thấy Tả Hàn Phong và Yên Lạnh Huy đều khẽ thở dài một tiếng"
+    },
+    "29": {
+      "issue": "'lời nguyện' sai nghĩa với yêu cầu/thỉnh cầu; 'Ký Đào' lỗi chính tả tên Kỷ Đào; 'tay cầm' sai từ",
+      "suggestion": "Đối với thỉnh cầu của hắn, Văn Thành tự nhiên không có gì không vui; hắn đang lo ngại Kỷ Đào quản lý đội mật thám đã lâu, tâm phúc rất nhiều, có thể làm mình thành bù nhìn"
+    },
+    "37": {
+      "issue": "'bóng dáng nga nga' là lỗi dịch lậu từ tiếng Trung",
+      "suggestion": "một bóng người yểu điệu"
+    },
+    "38": {
+      "issue": "Nhân vật Yên Lãnh Huy bị đổi tên thành Ân Lạnh Huy",
+      "suggestion": "thuộc hạ của Yên Lạnh Huy, một dị nhân khác"
+    },
+    "67": {
+      "issue": "Dĩnh Lãng Huy bị dịch thành Doãn Lạnh Huy",
+      "suggestion": "Đổi lại thành Dĩnh Lãng Huy cho đúng từ điển khóa."
+    },
+    "68": {
+      "issue": "chủ giáo",
+      "suggestion": "Nên dùng giáo chủ thay vì chủ giáo cho đồng bộ với các câu trước."
+    },
+    "69": {
+      "issue": "di truyền",
+      "suggestion": "Nên dùng 'truyền thừa' thay vì 'di truyền' (di truyền mang nghĩa sinh học)."
+    },
+    "70": {
+      "issue": "Doãn Lạnh Huy",
+      "suggestion": "Đổi lại thành Dĩnh Lãng Huy."
+    },
+    "71": {
+      "issue": "Chủ giáo",
+      "suggestion": "Đổi lại thành Giáo chủ."
+    },
+    "72": {
+      "issue": "Doãn Lạnh Huy",
+      "suggestion": "Đổi lại thành Dĩnh Lãng Huy."
+    },
+    "75": {
+      "issue": "Chủ giáo",
+      "suggestion": "Đổi lại thành Giáo chủ."
+    },
+    "76": {
+      "issue": "Doãn Lạnh Huy",
+      "suggestion": "Đổi lại thành Dĩnh Lãng Huy."
+    },
+    "78": {
+      "issue": "Dấu ngoặc đơn thừa ở cuối câu",
+      "suggestion": "Xóa dấu ngoặc thừa ở cuối câu."
+    }
+  }
+}

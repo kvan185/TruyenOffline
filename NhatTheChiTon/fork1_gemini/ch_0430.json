@@ -1,0 +1,41 @@
+{
+  "id": 430,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "24": {
+      "issue": "Lỗi ngữ pháp: 'Dài tóc' là sai trật tự từ và ngữ pháp tiếng Việt.",
+      "suggestion": "Mái tóc dài của Nguyễn Ngọc Thư..."
+    },
+    "34": {
+      "issue": "Lỗi nội dung/nhân vật: Bản dịch lộn xộn tên nhân vật (Cố Tiểu Tang, Nhân Hoàng) không khớp với ngữ cảnh gốc, câu văn bị lủng củng.",
+      "suggestion": "Nguyễn Ngọc Thư biểu hiện thái độ, giọng điệu rất nghiêm túc, ra vẻ Kim Cang Ấn và Mạnh Kỳ chính là một cặp trời sinh."
+    },
+    "48": {
+      "issue": "Dịch sai tên bảo vật 真皇玺 thành Chân Hoàng Ấp.",
+      "suggestion": "Chân Hoàng Ấn"
+    },
+    "49": {
+      "issue": "Dịch sai 真皇玺 thành ấn thiếp.",
+      "suggestion": "bảo ấn"
+    },
+    "60": {
+      "issue": "Đổi tên bảo vật từ '捆仙绳' (Khốn Tiên Thằng) thành 'Thôn Tiên Thằng' chưa chính xác với điển tích.",
+      "suggestion": "Khốn Tiên Thằng"
+    },
+    "61": {
+      "issue": "Lặp lại lỗi dịch '捆仙绳' thành 'Thôn Tiên Thằng'.",
+      "suggestion": "Khốn Tiên Thằng"
+    },
+    "84": {
+      "issue": "Dịch '符篆' (phù triện/bùa chú) thành 'phù tráp' (hộp bùa) là sai nghĩa.",
+      "suggestion": "Lão Lục, ngươi chẳng phải đã thiêu hủy bùa chú do dị nhân lưu lại, có thể thỉnh thượng sư đến giúp sao? Sao vẫn chưa xuất hiện?"
+    },
+    "85": {
+      "issue": "Dịch '符篆' thành 'phù tráp' (hộp bùa).",
+      "suggestion": "Lão Lục là một nam tử vô cùng tinh quái, thở dài than thở: “Tiểu đệ chỉ thử vận may một lần, ai ngờ bùa chú của dị nhân lại không tác dụng…”"
+    }
+  }
+}

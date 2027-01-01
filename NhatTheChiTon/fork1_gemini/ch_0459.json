@@ -1,0 +1,77 @@
+{
+  "id": 459,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'trung tâm thuần địa' dịch chưa thoát nghĩa chữ '净土中央的佛陀' (Phật ở giữa cõi tịnh thổ).",
+      "suggestion": "như Phật đà ở giữa cõi tịnh thổ"
+    },
+    "11": {
+      "issue": "Câu văn bị ngắt quãng gượng gạo bằng dấu chấm: 'đại tự tại. Tâm thần chấn động'.",
+      "suggestion": "đại tự tại, tâm thần chấn động"
+    },
+    "14": {
+      "issue": "Thiếu giới từ/động từ chỉ phương hướng trong cụm 'mỗi phương đi bảy bước'.",
+      "suggestion": "về bốn phương mỗi hướng bảy bước"
+    },
+    "19": {
+      "issue": "Lỗi gõ sai chính tả từ 'kết già đọa tọa'.",
+      "suggestion": "kết già phu tọa"
+    },
+    "23": {
+      "issue": "Dấu chấm sai quy cách giữa các vế liệt kê.",
+      "suggestion": "Không ở nơi này, không ở nơi kia, không ở giữa, quay đầu lại là thấy."
+    },
+    "40": {
+      "issue": "Cụm 'đoạn kỳ du tinh thần' mang nặng cấu trúc Hán văn (精神奇旅).",
+      "suggestion": "Chuyến du hành tinh thần kỳ thú này..."
+    },
+    "47": {
+      "issue": "Lỗi chính tả: 'không thể tin nổi' nhưng nguyên văn '不成思议' là 'không thể nghĩ bàn' hoặc 'không thể tưởng tượng'. Nếu giữ văn phong tiên hiệp, dùng 'không thể tưởng tượng nổi'.",
+      "suggestion": "không thể tưởng tượng nổi"
+    },
+    "60": {
+      "issue": "'nửa đường tu hành' chưa thoát nghĩa câu gốc '半吊子和尚' (hòa thượng nửa mùa / nửa chữ bẻ đôi).",
+      "suggestion": "tuy là một tên trọc đầu nửa mùa"
+    },
+    "64": {
+      "issue": "Lỗi đánh máy/lọc chữ: 'cũng là cầu cá trên cây' (cầu mộc cầu ngư) và lỗi dấu câu 'cũng là缘木求鱼，后者则是'.; Dư từ 'của' và lỗi chính tả 'cũng làs': 'cũng là緣木求鱼，后者则是具体的步骤' -> 'cũng là dã tràng xe cát, còn cái sau là bước đi cụ thể'.",
+      "suggestion": ""
+    },
+    "65": {
+      "issue": "Cụm 'thiếu bước hoàn chỉnh như cao tòa dựng ngọn' dịch thoát ý '缺少高屋建瓴的完整步骤' nhưng hơi lủng củng. 'Cao kh建瓴' nghĩa là đứng trên cao đổ nước xuống, ý chỉ tầm nhìn cao rộng.",
+      "suggestion": "nhưng vẫn thiếu một bước hoàn chỉnh có tầm nhìn cao rộng bao quát"
+    },
+    "66": {
+      "issue": "Lỗi chính tả: 'nghe say sưa' thay vì 'nghe như say như sỉn' (如此如醉 -> 如痴如醉).",
+      "suggestion": "đều nghe đến mức say sưa mê mẩn"
+    },
+    "67": {
+      "issue": "Lỗi viết hoa/chính tả: 'hoạt phật' cần viết hoa theo quy ước tên riêng/danh hiệu trong đoạn trước.",
+      "suggestion": "Hoạt Phật"
+    },
+    "69": {
+      "issue": "Cụm 'ý nghĩ không truyền dạy nhẹ nhàng cần được báo đáp' sai nghĩa chữ '道不成轻传需得报答' (đạo không thể truyền nhẹ nhàng, cần phải có lễ vật/báo đáp).",
+      "suggestion": "cũng không có ý nghĩ đạo không thể truyền nhẹ, cần phải được báo đáp"
+    },
+    "80": {
+      "issue": "Dùng trợ từ 'a' cuối câu thuần Việt chưa tự nhiên.",
+      "suggestion": "Đây chính là một bộ ‘Tuyệt Thế Kiếm Pháp’..."
+    },
+    "81": {
+      "issue": "Trợ từ '本' (bổn/quyển) trong tiếng Trung dùng để đếm sách, dịch là 'bản' nghe ngang và lậm gốc Hán.",
+      "suggestion": "Đây chính là một “quyển” bí kíp kiếm pháp!"
+    },
+    "83": {
+      "issue": "Trạng từ '奇怪地' bổ nghĩa cho động từ '闻到' nhưng dịch thành 'kỳ quái' bổ nghĩa cho khí tức là lệch nghĩa gốc (hắn cảm thấy kỳ lạ khi ngửi thấy...).",
+      "suggestion": "Mạnh Kỳ hơi cảm khái cảnh giới của Kiếm Hoàng, lại kinh ngạc ngửi thấy một tia khí tức ngoại ma."
+    },
+    "86": {
+      "issue": "Câu cầu phiếu tác giả (求首订/求月票) dịch thành 'Lần cập nhật đầu tiên, xin ủng hộ' là sai nghĩa hoàn toàn.",
+      "suggestion": "ps: Cầu chương đầu / Cầu vote"
+    }
+  }
+}

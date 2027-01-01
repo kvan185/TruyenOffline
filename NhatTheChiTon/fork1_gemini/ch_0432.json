@@ -1,0 +1,69 @@
+{
+  "id": 432,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "13": {
+      "issue": "Câu văn bị ngắt cụt: 'hòa vào thân thể, tuần hoàn xói mòn xương cốt nội tạng.'",
+      "suggestion": "hoặc nối liền thành 'hòa vào thân thể, tuần hoàn xói mòn cốt cách nội tạng.'"
+    },
+    "34": {
+      "issue": "Lỗi dịch thuật 'Tụ Kháo ở giữa mày'",
+      "suggestion": "mi tâm tổ khiếu"
+    },
+    "39": {
+      "issue": "Lỗi dịch tên chức vụ: 'Tể Tả sử'",
+      "suggestion": "Doãn tả sứ"
+    },
+    "41": {
+      "issue": "Tên nhân vật '尹' bị dịch nhầm thành 'Dư' trong khi các đoạn sau (44, 49, 50, 51, 62) đều dịch là 'Dân' hoặc 'Ân'. Cần thống nhất họ của 尹左使 là Doãn.",
+      "suggestion": "Tả sử họ Doãn là ai?"
+    },
+    "42": {
+      "issue": "Dùng họ Dư không khớp với hệ thống tên.",
+      "suggestion": "Tả sử họ Doãn này chẳng lẽ chính là dị nhân mà Tả Hàn Phong mới chiêu mộ?"
+    },
+    "44": {
+      "issue": "Lỗi dịch tên 尹冷辉 (Doãn Lãnh Huy) thành Dư Lạnh Huy; 巫蛊之术 dịch là 'thuật phù chú' là sai nghĩa (phù chú là đạo gia/bùa chú, 巫蛊 là vu cổ/bùa ngải độc).",
+      "suggestion": "Kỷ Đào nói: “Tả sử họ Doãn tên là Doãn Lãnh Huy, người bản địa Đại Ninh, từ nhỏ vô danh tiểu tốt, hơn một tháng trước bỗng nhiên đến Lưu Thủ phủ tự tiến, nói là được dị nhân truyền thụ, giỏi thuật vu cổ, muốn trong loạn thế phò trợ hiền lương.”"
+    },
+    "47": {
+      "issue": "Thiếu từ tính từ chỉ bộ phận trong câu 'Lưu Thủ phái mật thám xác minh'.",
+      "suggestion": "Kỷ Đào gật đầu: “Mật thám của Lưu Thủ phủ đã xác minh..."
+    },
+    "48": {
+      "issue": "Dùng họ Dư không khớp.",
+      "suggestion": "“Vì sao tự xưng là Tả sử?”"
+    },
+    "49": {
+      "issue": "Lỗi tên nhân vật và lỗi dịch 巫蛊之术 (vu cổ thay vì phù chú).",
+      "suggestion": "Kỷ Đào nói: “Doãn Lãnh Huy dẫn theo hai đồng bạn đến quy thuận, nói là đệ tử của một giáo môn bí mật. Bản thân hắn là Tả sử của giáo môn ấy. À đúng rồi, sau đó hắn nói Đỗ Hoài Thương bị thuật vu cổ ảnh hưởng, một hai tháng đừng hòng khôi phục. Cho nên tuyệt đối không thể trốn khỏi Đại Ninh.”"
+    },
+    "50": {
+      "issue": "Lỗi tên nhân vật 尹冷辉.",
+      "suggestion": "“Doãn Lãnh Huy là Nhân giai hay Địa giai?”"
+    },
+    "51": {
+      "issue": "Cấu trúc 'nhiều thần kỳ thủ đoạn' hơi cứng, lậm Hán việt.",
+      "suggestion": "Kỷ Đào lắc đầu: “Không rõ, có lúc hắn giống Nhân giai, có lúc giống Địa giai. Còn hai đồng bạn của hắn cũng là dị nhân, có rất nhiều thủ đoạn kỳ lạ, không nhìn ra được là Địa giai hay Nhân giai.”"
+    },
+    "54": {
+      "issue": "Cụm từ 'nhân sinh địa bất thuộc' là gượng ép, nên thuần Việt hóa.",
+      "suggestion": "“Đỗ Hoài Thương ẩn náu kín đáo, Tả Hàn Phong phong thành đại soát cũng không tìm được, chúng ta chân ướt chân ráo đến đây, e rằng càng không thể nào.”"
+    },
+    "55": {
+      "issue": "Từ 'ngưng trọng' dùng cho biểu cảm/thái độ chưa mượt bằng trầm trọng hoặc nghiêm nghị.",
+      "suggestion": "Tề Chính Ngôn vẻ mặt hơi nghiêm nghị: “Nếu là tùy tiện dò hỏi, còn có thể đụng phải bẫy của Tả Hàn Phong.”"
+    },
+    "62": {
+      "issue": "Lỗi dịch tên nhân vật 尹冷辉 thành Ân Lãnh Huy.",
+      "suggestion": "Doãn Lãnh Huy và những người khác bí ẩn mạnh mẽ, nếu không nắm rõ đáy tích của họ, hành động ám sát Tả Hàn Phong rất dễ thất bại."
+    },
+    "63": {
+      "issue": "Dịch 'Công việc này dễ làm' nghe giống văn phòng hiện đại, không hợp khẩu khí tiên hiệp; lội chính tả 'Ký Đào' thay vì 'Kỷ Đào'.",
+      "suggestion": "“Chuyện này dễ.” Mạnh Kỳ bất chợt cười, cơ bắp trên mặt thay đổi, có phần giống Kỷ Đào."
+    }
+  }
+}

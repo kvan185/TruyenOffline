@@ -1,0 +1,53 @@
+{
+  "id": 466,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "9": {
+      "issue": "Thiết Thăng kẻ sói này là ám sát ham giết",
+      "suggestion": "Thiết Thăng con sói này là kẻ ám sát hiếu sát"
+    },
+    "13": {
+      "issue": "Chúng ta trong hội giết sói",
+      "suggestion": "Sát Lang Hội chúng ta"
+    },
+    "22": {
+      "issue": "Hắn thở ra hơi bẩn",
+      "suggestion": "Hắn thở ra một ngụm trọc khí"
+    },
+    "30": {
+      "issue": "Mạnh Kỳ lại chìm vào trạng thái tĩnh tâm",
+      "suggestion": "Mạnh Kỳ lại tĩnh tâm lại"
+    },
+    "41": {
+      "issue": "Tên nhân vật Đặc Mỗ Nhĩ bị đổi thành Đặc Mộc Nhĩ ở các câu sau (bản dịch gốc dùng Đặc Mỗ Nhĩ ở câu 43)",
+      "suggestion": "Thống nhất dùng Đặc Mỗ Nhĩ"
+    },
+    "65": {
+      "issue": "Cụm 'Quanh nhìn bốn phía' lậm cấu trúc Hán",
+      "suggestion": "Nhìn quanh bốn phía"
+    },
+    "71": {
+      "issue": "Cụm 'trước sau âm huyệt' hoặc 'tiền hậu âm khiếu' dịch chưa thoát nghĩa, 'trước sau âm khiếu' nghe thô",
+      "suggestion": "giải phóng tạp chất qua đại tiểu tiện"
+    },
+    "81": {
+      "issue": "Cụm 'lời lẽ giản dị' diễn đạt chưa mượt và không sát nghĩa với '言简意赅' (ngắn gọn súc tích).",
+      "suggestion": "“Hắn quả nhiên rất kiên nhẫn.” Mạnh Kỳ đánh giá ngắn gọn một câu."
+    },
+    "91": {
+      "issue": "Cụm 'tình huống xung quanh đất nhà' dịch chữ '土屋' (nhà đất / căn nhà đất) thành 'đất nhà' là sai nghĩa.",
+      "suggestion": "Mạnh Kỳ nhắm mắt lại, hồi tưởng lại đủ thứ, đặc biệt là lần ra tay của Lang Vương trong Thiên Mệnh Quán, cùng tình hình xung quanh căn nhà đất."
+    },
+    "92": {
+      "issue": "Từ 'phàm tục' không sát nghĩa bằng 'nóng vội/nôn nóng' cho từ '浮躁'.",
+      "suggestion": "“Ta ở đây đợi hắn.” Mạnh Kỳ mở bừng hai mắt, đã không còn dao động, không còn nôn nóng, ý chí dường như kiên cố như bàn thạch."
+    },
+    "97": {
+      "issue": "Cụm 'trước đất nhà' dịch sai '土屋' (nhà đất).",
+      "suggestion": "Một bóng người đứng sừng sững trước căn nhà đất, cao gầy, lạnh lẽo."
+    }
+  }
+}

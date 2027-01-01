@@ -1,0 +1,101 @@
+{
+  "id": 450,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 2,
+  "flagged_count": 23,
+  "flagged": {
+    "2": {
+      "issue": "Tên riêng '司空图' ở các dòng sau được dịch là 'Tư Không Đồ', nhưng ở dòng này lại dịch là 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa 'Tịch Khang Đồ' thành 'Tư Không Đồ'."
+    },
+    "3": {
+      "issue": "Câu 'hắn tay trung như phép ảo thuật thêm một gói' bị lậm cấu trúc Hán (tay trung = trong tay).",
+      "suggestion": "Sửa thành: 'Trong lúc nói, trong tay hắn như có phép ảo thuật, bỗng xuất hiện một gói đồ.'"
+    },
+    "4": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "6": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "7": {
+      "issue": "Dính từ convert: 'đem'; Cụm từ 'phá bình thì phá' là dịch sát nghĩa đen của '破罐子破摔', không phải tiếng Việt tự nhiên.",
+      "suggestion": "Sửa thành: 'Chỉ có một số ít kẻ buông xuôi, vì vinh hoa trước mắt...'"
+    },
+    "8": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "9": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "10": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "11": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "14": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "15": {
+      "issue": "Câu 'Hành trăm lý người nửa chín mươi' là dịch word-by-word, không thoát ý.",
+      "suggestion": "Sửa thành: 'Đi trăm dặm, chín mươi dặm mới là nửa đường.' (hoặc giữ nguyên câu Hán Việt: 'Hành bách lý giả bán cửu thập')."
+    },
+    "16": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "17": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "18": {
+      "issue": "Lỗi lọt tiếng Anh 'Wipe' và tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành: 'Lau nước mắt, vợ Tư Không Đồ nhạt giọng...'"
+    },
+    "19": {
+      "issue": "Tên riêng '司空图' dịch sai thành 'Tịch Khang Đồ'.",
+      "suggestion": "Sửa thành 'Tư Không Đồ'."
+    },
+    "33": {
+      "issue": "Lỗi chính tả 'Cửu Kháo' (phải là Cửu Khiếu).",
+      "suggestion": "Sửa thành 'Cửu Khiếu'."
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'Tổ Kháo' (phải là Tổ Khiếu).",
+      "suggestion": "Sửa thành 'Tổ Khiếu'."
+    },
+    "42": {
+      "issue": "Cụm 'coi như chết còn hơn sống' không sát nghĩa với '死马当活马医' (chữa ngựa chết như ngựa sống, tức là còn nước còn tát, thử vận may).",
+      "suggestion": "coi như còn nước còn tát, thử vận may xem sao."
+    },
+    "61": {
+      "issue": "Lỗi thuật ngữ tu luyện: Cửu Khảo sai thành Cửu Khỏa/Cửu Khảo, đúng ra là 9 khiếu (九窍).",
+      "suggestion": "Hắn vừa khai thông Cửu Khiếu chưa bao lâu"
+    },
+    "64": {
+      "issue": "Dùng từ 'tàn tạ' không phù hợp với '沧桑' (tang thương, từng trải sương gió).",
+      "suggestion": "Khí thế của hắn thay đổi, mang vẻ tang thương, đạm bạc"
+    },
+    "67": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "68": {
+      "issue": "Cụm 'bị cuốn vào sóng hồng' dịch thô từ '被翻红浪' (tiếng lóng chỉ việc ân ái mây mưa).",
+      "suggestion": "cùng nhau mây mưa."
+    },
+    "76": {
+      "issue": "Từ 'Cảm tạ' không chính xác cho ngữ cảnh tỷ võ '承让' (nhường nhịn, nhường bước).",
+      "suggestion": "“Đa tạ nhường bước.”"
+    }
+  }
+}

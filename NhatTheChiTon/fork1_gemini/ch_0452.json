@@ -1,0 +1,45 @@
+{
+  "id": 452,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi chính tả 'đoạn đại'",
+      "suggestion": "đứt đoạn"
+    },
+    "16": {
+      "issue": "Lỗi chính tả 'đoạn đại'",
+      "suggestion": "đứt đoạn"
+    },
+    "20": {
+      "issue": "Dùng từ 'di truyền' không hợp ngữ cảnh võ hiệp tiên hiệp (chỉ võ học, công pháp, truyền thừa)",
+      "suggestion": "truyền thừa"
+    },
+    "22": {
+      "issue": "Dùng từ 'di truyền' không hợp ngữ cảnh võ hiệp tiên hiệp",
+      "suggestion": "Truyền thừa"
+    },
+    "23": {
+      "issue": "Dùng từ 'di truyền' không hợp ngữ cảnh võ hiệp tiên hiệp",
+      "suggestion": "truyền thừa"
+    },
+    "31": {
+      "issue": "Dùng từ 'di truyền' không hợp ngữ cảnh võ hiệp tiên hiệp",
+      "suggestion": "truyền thừa"
+    },
+    "41": {
+      "issue": "Câu '当真不疯魔不成活？' dịch là 'quả thực không điên không thành được sao?' chưa lột tả hết thành ngữ 'bất phong ma bất thành hoạt' (không cuồng nhiệt/say đắm thì không đạt thành tựu).",
+      "suggestion": "Quả thực không cuồng ma thì không thành sống sao?"
+    },
+    "47": {
+      "issue": "Từ '容纳' dịch là 'Nạp dung' nghe Hán Việt cứng nhắc và lủng củng.",
+      "suggestion": "Dung nạp biến hóa, thân thành bất diệt, nhất thiết giai không, tâm chứng Bồ Đề."
+    },
+    "57": {
+      "issue": "Cụm '身不动而起' dịch là 'thân hình bất động mà đứng dậy' có phần mâu thuẫn và chưa mượt võ hiệp.",
+      "suggestion": "Thân không động mà đã đứng lên"
+    }
+  }
+}

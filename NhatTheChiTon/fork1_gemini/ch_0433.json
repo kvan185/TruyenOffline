@@ -1,0 +1,125 @@
+{
+  "id": 433,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 143,
+  "auto_qc_count": 1,
+  "flagged_count": 29,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'hương khí' nghe lả lướt, không hợp văn phong võ hiệp/tiên hiệp.",
+      "suggestion": "thấu hiểu khí tức của hắn"
+    },
+    "4": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng' (蔣盛洪 là Chiêu/Tưởng Thịnh Hồng, không phải Khương).",
+      "suggestion": "Thân quân thống lĩnh Tưởng Thịnh Hồng"
+    },
+    "13": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "14": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "18": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "20": {
+      "issue": "Dịch nhầm tên họ của nhân vật 蒋盛洪 thành Giang ở đoạn này.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "22": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "27": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "31": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "33": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "34": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "35": {
+      "issue": "Nhầm tên nhân vật 'Khương Thịnh Hồng'.",
+      "suggestion": "Tưởng Thịnh Hồng"
+    },
+    "38": {
+      "issue": "Dịch nhầm '雷痕' (Lôi Ngân/Vết sấm sét) thành Lôi Hồn.",
+      "suggestion": "kết hợp Lôi Ngân"
+    },
+    "53": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Từ \"gạt bỏ\" dùng không tự nhiên trong ngữ cảnh bị chê bai, xa lánh.",
+      "suggestion": "ghẻ lạnh"
+    },
+    "60": {
+      "issue": "Dịch nhầm \"纪陶\" thành \"Ký Đào\" và \"血脉\" thành \"huyết tộc\".",
+      "suggestion": "\"Ngươi Kỷ Đào không phải tự xưng là huyết mạch Thần Sấm, là người đứng đầu dưới quyền chỉ huy sao?\""
+    },
+    "64": {
+      "issue": "Từ \"bắn著脸\" dịch thành \"bẻ mặt\" là sai nghĩa (vẻ mặt nghiêm nghị, lạnh lùng).",
+      "suggestion": "sầm mặt"
+    },
+    "75": {
+      "issue": "Từ \"tôn quý\" dùng sai ngữ cảnh mỉa mai ngoại hình xấu xí.",
+      "suggestion": "mặt mũi"
+    },
+    "100": {
+      "issue": "Tên nhân vật '尹冷辉' bị dịch sai thành 'Nhậm Lạnh Huy' ở một số câu (cần thống nhất là Dịch Lệnh Huy như câu 84, 85).",
+      "suggestion": "Đổi Nhậm Lạnh Huy thành Dịch Lệnh Huy."
+    },
+    "106": {
+      "issue": "Tên nhân vật '尹冷辉' bị dịch sai thành 'Nhậm Lạnh Huy'.",
+      "suggestion": "Đổi Nhậm Lạnh Huy thành Dịch Lệnh Huy."
+    },
+    "108": {
+      "issue": "Tên nhân vật '尹冷辉' bị dịch sai thành 'Nhậm Lạnh Huy'.",
+      "suggestion": "Đổi Nhậm Lạnh Huy thành Dịch Lệnh Huy."
+    },
+    "109": {
+      "issue": "Tên nhân vật '尹冷辉' bị dịch sai thành 'Nhậm Lạnh Huy'.",
+      "suggestion": "Đổi Nhậm Lạnh Huy thành Dịch Lệnh Huy."
+    },
+    "110": {
+      "issue": "Tên nhân vật '尹冷辉' bị dịch sai thành 'Nhậm Lạnh Huy'.",
+      "suggestion": "Đổi Nhậm Lạnh Huy thành Dịch Lệnh Huy."
+    },
+    "120": {
+      "issue": "Lỗi dịch thuật nghiêm trọng: 'tạ thiết đã hồi phục khá, muốn dẫn binh dưới giúp đỡ' sai hoàn toàn nghĩa và lậm convert so với bản gốc '卑职伤势好了不少，想带着手下帮忙'.",
+      "suggestion": "Mạnh Kỳ tiếp tục nói: “Đại nhân, thương thế của ti职 đã hồi phục khá nhiều, muốn dẫn thủ hạ đi giúp một tay.”"
+    },
+    "121": {
+      "issue": "Từ 'cảm kích' không phù hợp ngữ cảnh cấp trên nói với cấp dưới (蒋盛洪大感欣慰).",
+      "suggestion": "Giang Thịnh Hồng vô cùng hài lòng / thấy được an ủi."
+    },
+    "122": {
+      "issue": "Tính từ 'cảnh giác' dùng chưa mượt trong văn phong võ hiệp khi dịch '为人机警'.",
+      "suggestion": "tính tình tinh ranh / lanh lợi."
+    },
+    "131": {
+      "issue": "Cụm 'chỉ dẫn của kẻ thù' dịch cứng nhắc từ '敌人线索' (manh mối về kẻ địch).",
+      "suggestion": "mất dấu vết của kẻ địch."
+    },
+    "140": {
+      "issue": "Dùng từ 'tuyến người' là lỗi convert từ '线人' (tên chỉ điểm / mật báo viên).",
+      "suggestion": "đành phải nhờ mật thám và chỉ điểm viên giúp đỡ."
+    },
+    "141": {
+      "issue": "Lỗi chính tả tên nhân vật: 'Mỗ An' thay vì 'Mộc An'.",
+      "suggestion": "Mộc An cuối cùng cũng phấn chấn trở lại"
+    }
+  }
+}

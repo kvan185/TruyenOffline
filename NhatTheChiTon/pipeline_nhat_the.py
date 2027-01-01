@@ -44,8 +44,9 @@ EDITORIAL_RE = re.compile(
 MODERN_CN_RE = re.compile(r"穿越前|地球|前世|现代|电脑|手机|公司|上班|老板|网络|小说|电影|电视|女朋友|男朋友")
 TOI_SAFE_RE = re.compile(r"\b(?:tôi luyện|tôi rèn|nước tôi|lò tôi|tôi tớ|tôi đòi|bề tôi|tôi trung|người tôi)\b", re.I)
 MODERN_PRONOUN_RE = re.compile(r"\b(?:tôi|anh ấy|cô ấy)\b", re.I)
+_VI_UPPER = "A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ"
 MODERN_CO_HO_RE = re.compile(
-    r"(?<!Độc )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt|Băng|Thành)\b)[A-ZÀ-Ỹ][a-zà-ỹ]+"
+    rf"(?<!Độc )(?<!Kim )(?<!Thất )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt|Băng|Thành)\b)[{_VI_UPPER}][a-zà-ỹđ]+"
 )
 
 
@@ -132,6 +133,20 @@ class KeyPool:
             return len(self.keys) - len(self.dead)
 
 
+_GROQ_MODEL_DEAD = {}
+_GROQ_MODEL_DEAD_LOCK = threading.Lock()
+
+
+def _is_groq_model_dead(model: str, key: str) -> bool:
+    with _GROQ_MODEL_DEAD_LOCK:
+        return key in _GROQ_MODEL_DEAD.get(model, set())
+
+
+def _mark_groq_model_dead(model: str, key: str):
+    with _GROQ_MODEL_DEAD_LOCK:
+        _GROQ_MODEL_DEAD.setdefault(model, set()).add(key)
+
+
 def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
     url = "https://api.groq.com/openai/v1/chat/completions"
     last_err = None
@@ -139,8 +154,12 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
         if round_wait:
             time.sleep(round_wait)
         attempts = max(1, pool.alive_count())
+        tried_live = 0
         for _ in range(attempts):
             key = pool.next_key()
+            if _is_groq_model_dead(model, key):
+                continue
+            tried_live += 1
             pool.wait_and_stamp(key, min_interval=0.8, always_pace=True)
             payload = {
                 "model": model,
@@ -173,6 +192,9 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
                 if (e.code == 400 and "organization_restricted" in body) or e.code in (401, 403):
                     pool.mark_dead(key)
                     continue
+                if e.code == 429 and ("tokens per day" in body.lower() or "requests per day" in body.lower() or "(tpd)" in body.lower() or "(rpd)" in body.lower()):
+                    _mark_groq_model_dead(model, key)
+                    continue
                 if e.code in (429, 500, 502, 503):
                     pool.mark_cooldown(key, 35.0 if e.code == 429 else 8.0)
                     continue
@@ -180,6 +202,8 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
             except Exception as e:
                 last_err = str(e)
                 time.sleep(0.5)
+        if tried_live == 0:
+            raise RuntimeError(f"Groq TPD/RPD exhausted for {model} across all keys: {last_err}")
     raise RuntimeError(f"Groq failed ({model}): {last_err}")
 
 

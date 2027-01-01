@@ -1,0 +1,85 @@
+{
+  "id": 457,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "12": {
+      "issue": "Dùng từ 'vật dục mê hoặc chúng sinh' không sát nghĩa với 'đây là một tuyệt sắc vô song mê hoặc chúng sinh'.",
+      "suggestion": "Nhưng một tuyệt sắc giai nhân mê hoặc chúng sinh như vậy"
+    },
+    "14": {
+      "issue": "Câu văn bị ngắt cụt giữa chừng ở phần dịch, cấu trúc lủng củng.",
+      "suggestion": "Dị tượng sấm sét chớp giật chỉ xuất hiện khi giao thủ với Đại Tông Sư cùng tầng bậc, ngoài việc cảnh giới không đủ, cần phải có khí cơ dẫn dắt ra, thì còn một nguyên nhân là thực lực đôi bên tương đương, dẫn đến không kiểm soát được."
+    },
+    "19": {
+      "issue": "Dùng từ 'tuyệt đại dục vật' không đúng nghĩa trong ngữ cảnh miêu tả Ma Hậu.",
+      "suggestion": "Mạnh Kỳ quay người, coi tuyệt đại vưu vật này như bồ đoàn hương nến"
+    },
+    "21": {
+      "issue": "'Tử ngạn bỉ ngạn' sai chính tả từ '此岸' (Thử ngạn).",
+      "suggestion": "“Thử ngạn bỉ ngạn, hà cần siêu độ.”"
+    },
+    "22": {
+      "issue": "'thanh thanh như cái' dịch cứng nhắc.",
+      "suggestion": "Xanh tươi rợp bóng."
+    },
+    "36": {
+      "issue": "Cụm từ 'ngoài phi phàm nhân gian đại tông sư' lủng củng và sai cấu trúc.",
+      "suggestion": "ngoại trừ những Đại Tông Sư thần tiên trên nhân gian"
+    },
+    "39": {
+      "issue": "Giữ nguyên cụm Hán Việt 'hổ bối hùng yêu' nghe cứng, nên dịch thoát nghĩa tiếng Việt.",
+      "suggestion": "Hắn nay đã vạm vỡ, vai hùm lưng gấu"
+    },
+    "43": {
+      "issue": "Dịch nhầm '剑法' (kiếm pháp) thành 'đao pháp'",
+      "suggestion": "Bần tăng tự nhiên không phải Hoa Hòa Thượng, nhưng Như Trân cô nương thường xuyên suy tư Phật pháp."
+    },
+    "44": {
+      "issue": "Lỗi lạm dụng cấu trúc Hán Việt '军中', '陆帅'",
+      "suggestion": "Đạo tu hành cần rèn giũa và chiến đấu, trong quân chính là lựa chọn tốt nhất, ta theo Lục soái đông chinh tây phạt..."
+    },
+    "45": {
+      "issue": "Dịch sai '并肩作战' (sát cánh chiến đấu) thành 'song thân tác chiến'",
+      "suggestion": "Năm xưa kháng cự Tây Lỗ, bần tăng chỉ tùy tiện chỉ điểm ngươi vài câu, lại cùng ngươi sát cánh chiến đấu, vậy mà để ngươi nhìn thấu bí mật quyền chưởng của ta, hóa nhập vào đao pháp."
+    },
+    "47": {
+      "issue": "Lỗi lạm dụng từ Hán Việt '铭感五内'",
+      "suggestion": "Mạnh Kỳ là cao thủ đầu tiên nghiêm túc chỉ điểm cho Trường Tôn Cảnh về chiêu thức sau khi hắn có kỳ ngộ, hắn tự nhiên ghi nhớ sâu sắc, cảm động đến tận tâm can."
+    },
+    "48": {
+      "issue": "Dịch nhầm câu chữ Hán khiến chủ ngữ và vị ngữ bị đảo lộn khó hiểu",
+      "suggestion": "Như Ý Tăng nghe vậy sững sờ, dường như nhớ lại cuộc giao thủ của mình với Kinh Thần Kiếm Tiểu Mạnh, khi ấy hắn vậy mà lại sinh sinh giết chết Thái tử ngay trước mặt các cao thủ như bọn họ!"
+    },
+    "55": {
+      "issue": "Dịch '洒然' (tiêu sái, khoáng đạt) thành 'sảng khoái' không hợp ngữ cảnh miêu tả khí chất",
+      "suggestion": "Trường Tôn Cảnh chớp mắt, không thể chồng khít người này với bóng dáng năm xưa, ngũ quan đã nảy nở, càng thêm tuấn mỹ, khí chất lại không còn vẻ lạnh lùng, thay vào đó là sự ôn hòa, tiêu sái, giống như một hồ nước bị gió thổi gợn sóng, chứ không phải biển băng đóng đến tận đáy."
+    },
+    "58": {
+      "issue": "Dịch nhầm '剑法' (kiếm pháp) thành 'đao pháp'",
+      "suggestion": "“Kinh Thần Kiếm” năm xưa tuy kiếm pháp xuất thần nhập hóa, nhưng thực tế cảnh giới tu vi trong mắt bọn họ vẫn là cái ao nhỏ nhìn thấy đáy..."
+    },
+    "59": {
+      "issue": "Lỗi chính tả '多年未久' dịch cứng",
+      "suggestion": "Mạnh Kỳ cười gật đầu: 'Nhiều năm không gặp, ngươi đã trở thành một phương cao thủ rồi.'"
+    },
+    "61": {
+      "issue": "Lỗi dịch '修炼有成' và cấu trúc Hán Việt",
+      "suggestion": "Trường Tôn Cảnh hiện tại tuổi tác cũng chưa lớn, chừng hai mươi ba, hai mươi bốn. Nghe vậy cười nói: 'Mới năm năm thôi, Mạnh đại hiệp xem ra tu luyện có thành tựu, ngược lại trông còn trẻ hơn cả ta.'"
+    },
+    "64": {
+      "issue": "Dịch sai nát bét đoạn này (陆帅拜将 = Lục soái bái tướng/nhận lệnh phong tướng, 西虏 = Tây Lỗ, 七皇子 = Thất hoàng子, 活佛 = Hoạt Phật)",
+      "suggestion": "Trường Tôn Cảnh vội vã đáp: 'Năm năm trước, khi thánh thượng hiện nay lên ngôi, Lục soái nhận lệnh phong tướng, dẫn quân lên phía bắc kháng cự Tây Lỗ. Hai năm đầu Tây Lỗ mạnh mẽ, phía đông nam lại có Thất hoàng tử khởi binh, tình hình vô cùng gian nan. Nhờ thánh thượng kiên định, các bậc võ lâm chính đạo như Như Ý đại sư trợ giúp, Kiếm Hoàng thì vào thảo nguyên đánh bại Hoạt Phật chỉ trong nửa chiêu, cuối cùng cũng vượt qua được, nghênh đón thời cơ chiến thắng. Hai năm trước, Tây Lỗ bị trục xuất ra khỏi cửa ải, Lục soái huân soái vung quân nam hạ nghênh chiến Thất hoàng tử, nay đã chiếm thế thượng phong, chỉ chờ vững vàng đánh chắc thắng chắc để thu lấy thành quả.'"
+    },
+    "65": {
+      "issue": "Dịch sai '军前右相' (hữu tướng trước quân/tiền tuyến) thành 'Thượng Tướng Phó quân'",
+      "suggestion": "'Ai ngờ một tháng rưỡi trước, thánh thượng khẩn cấp hạ chiếu triệu Hữu tướng ở tiền tuyến về kinh trấn áp, mọi người đoán Kiếm Hoàng thời gian không còn nhiều, Lục soái bèn sai ta về kinh thăm dò tin tức.'"
+    },
+    "70": {
+      "issue": "Dịch sai '灌顶秘法' (pháp môn quán đỉnh), '活佛' (Hoạt Phật)",
+      "suggestion": "Trường Tôn Cảnh cũng biết vụ án này, nhăn mặt nhắc nhở: 'Hoạt Phật nhất mạch có bí pháp quán đỉnh, có thể thu được tinh nguyên của người đi trước, truyền thừa ký ức và tri thức; cái trước bị giới hạn bởi thể xác không bàn tới, cái sau lại giúp các đời Hoạt Phật trí tuệ thông suốt, tinh thần cường đại, truyền tụng có thể kéo người vào luân hồi túc thế, tựa như thần Phật, so với các đại tông sư khác thì có sự kỳ dị riêng, hơn nữa thần công Đại Nhật Li Hỏa Luân cũng danh trấn qua nhiều đời.'"
+    }
+  }
+}
