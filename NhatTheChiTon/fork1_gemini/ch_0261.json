@@ -1,0 +1,105 @@
+{
+  "id": 261,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sót và lạm dụng từ Hán Việt, cấu trúc câu lủng củng, tên chiêu thức/vũ khí dịch sai.",
+      "suggestion": "Giang Chỉ Vi cũng đồng ý với ý kiến của Mạnh Kỳ: “Các chiêu thức đơn thuần có thể rộng mở, quan sát sự tương đồng và khác biệt của trăm nhà để thấu hiểu đạo lý, còn những chiêu thức tủ của bản thân thì tốt nhất là tinh thông một môn và thật tinh thuần. Nếu vũ khí trong tay, chiêu thức Ngoại Cảnh và chân khí không phối hợp với nhau, chúng sẽ kéo kìm hãm lẫn nhau, uy lực ngược lại sẽ giảm đi. Giống như tiểu tăng, khi dùng Thanh Ngữ, uy lực A Nan Phá Giới Đao sẽ mạnh hơn ba phần, Đao Tử Lôi thì yếu hơn vài phần, còn khi dùng Tà Kiếp và Thiên Chi Thương thì ngược lại.”"
+    },
+    "2": {
+      "issue": "Toàn bộ câu giữ nguyên văn tiếng Trung chưa được dịch sang tiếng Việt.",
+      "suggestion": "“Cho nên chọn lựa binh khí cũng là một môn học vấn, chúng ta hiện tại không còn ở giai đoạn đầu thực lực kém cỏi, cần phải dựa vào binh khí để ứng phó với các tình huống khác nhau nữa.”"
+    },
+    "3": {
+      "issue": "Giữ nguyên văn tiếng Trung (convert) không dịch.",
+      "suggestion": "Nàng nói vậy là để đề phòng tà ma nên Mạnh Kỳ mới chọn Hồng Nhật Trấn Tà Đao chứ không phải thanh trường đao chuyên dùng cho A Nan Phá Giới Đao pháp; còn để áp chế yêu khí, Tề Chính Ngôn đã chọn Long纹赤金剑 (Long Văn Xích Kim Kiếm)."
+    },
+    "4": {
+      "issue": "Nhiều từ convert chưa dịch, lỗi chính tả 'áp hòm đáy'.",
+      "suggestion": "Tề Chính Ngôn nghe rất chăm chú, nhẹ nhàng gật đầu: “Nếu có chiêu thức Ngoại Cảnh và bảo binh phối hợp, cho dù ta đã mở tám khiếu, luyện Tử Tinh Hà, chân khí Bích Băng Tuyết cũng sẽ không có vẻ thiếu hụt, ngược lại còn có thể đồng thời trở thành thủ đoạn làm cạn đáy hòm. Vậy ta trước tiên sẽ nâng cấp Long Văn Xích Kim Kiếm, rồi căn cứ vào số thiện功 còn thừa để chọn lựa chiêu thức Ngoại Cảnh.”"
+    },
+    "5": {
+      "issue": "Giữ nguyên văn tiếng Trung convert ở nửa sau câu.",
+      "suggestion": "Long Văn Xích Kim Kiếm vốn đã là lợi khí gần sát Bán Bộ Ngoại Cảnh, muốn nâng cấp lên thành bảo binh kỳ thật tốn kém không quá nhiều, nhưng nếu muốn thăng hoa theo hướng Hàn Thi, thì phải đổi thêm một gốc “Hàn Thi Thảo”, cuối cùng tổng cộng tiêu tốn tám trăm thiện công."
+    },
+    "6": {
+      "issue": "Lỗi convert/chính tả: 'y vân phiến phi', 'tinh anh'.",
+      "suggestion": "Quang hoa thăng đằng, mây lành cuồn cuộn, từng điểm linh光 tản mác dần trở nên tinh khiết, thấu ra cõi trần thanh lãnh hàn khí."
+    },
+    "7": {
+      "issue": "Lỗi dịch từ: 'kiếm bích' (thực ra là kiếm bính - chuôi kiếm), 'thưởng lệ' (phần thưởng).",
+      "suggestion": "Đợi đến khi ánh sáng tan đi, Long Văn Xích Kim Kiếm đang trôi nổi trong cột sáng, thân kiếm thẳng tắp, giữa sắc vàng đậm thấu ra ánh xanh, hoa văn trên đóập phềnh, nối liền thành một con rồng không sừng, xung quanh hàn khí ngưng tụ giống như giá rét căm căm, chuôi kiếm tựa như trảo rồng, vô cùng tôn quý và đường hoàng."
+    },
+    "8": {
+      "issue": "Giữ nguyên văn convert ở một số chỗ thuật ngữ.",
+      "suggestion": "“Long Văn Xích Kim Kiếm (Hàn Thi). Bảo binh, đây là một thanh trường kiếm đã qua nhiều lần thăng hoa, lấy tinh khí Hàn Thi làm chủ. Đã quán thông tất cả chất liệu long tính, uy nghiêm thâm trọng. Yêu tà tránh lui, chấn nhiếp lòng người, lưỡi kiếm sắc bén, chặt vàng chém đá, người trúng kiếm huyết mạch đông cứng lan đến tận tim; nếu toàn lực thôi phát, có thể phun mây nhả sương, cuồn cuộn mười dặm, có thể đổi trời đổi mùa, kiếm khí đóng băng sông nước, giá trị một nghìn sáu trăm thiện công.”"
+    },
+    "10": {
+      "issue": "Lỗi dịch: 'kiếm bích', 'hàn run', 'tử nhân diện', 'hỷ ý'.",
+      "suggestion": "Khi Tề Chính Ngôn nắm lấy chuôi kiếm, toàn thân chợt run lên một cái, dường như chạm phải vạn năm băng giá, sau đó trên gương mặt cứng đờ như người chết liền hiện lên một tia ý cười không tự chủ: “Kiếm tốt.”"
+    },
+    "11": {
+      "issue": "Lỗi dịch cụm từ 'sác sác dư dư'.",
+      "suggestion": "Sau khi nâng cấp Long Văn Xích Kim Kiếm, hắn vẫn còn thừa hơn ba nghìn rưỡi thiện công, việc lựa chọn chiêu thức Ngoại Cảnh trở nên vô cùng dư dả, hoàn toàn không cần quá bận tâm về giá cả."
+    },
+    "12": {
+      "issue": "Lỗi ngắt câu và giữ nguyên văn convert.",
+      "suggestion": "Loại trừ đi các môn phái tuyệt học của đại phái thế gia để tránh gây ra tranh chấp, những lựa chọn còn lại cũng không tính là quá nhiều, trong đó không thiếu những môn mà Mạnh Kỳ từng biết:"
+    },
+    "13": {
+      "issue": "Lỗi dịch: 'cứng hãn', 'thuỳ kê lệ'.",
+      "suggestion": "“Thiên Tử Kiếm Pháp... Quá đắt. Nếu có mệnh cách chân long thiên tử, nói không chừng có thể cứng rắn đối đầu với Pháp Thân, thế thì còn đáng tiền; đằng này Tề sư huynh nhìn thế nào cũng không giống có mệnh cách thiên tử, bộ kiếm pháp này vì thế trở nên hoàn toàn vô tích sự...”"
+    },
+    "14": {
+      "issue": "Lỗi dịch: 'nhữ bất quá'.",
+      "suggestion": "“Thiên Tinh Kiếm Quyết... Cùng Hồn Thiên Bảo Giám ngược lại là có duyên, nhưng không có Thiên Tinh Kiếm, uy lực sẽ giảm sút lớn, tỷ lệ giá thành/hiệu năng quá thấp!”"
+    },
+    "16": {
+      "issue": "Lỗi dịch: 'thiên ma đạo'.",
+      "suggestion": "“Thiên Thương Địa Hàn, nghiêng về ma đạo. Lại có chút mâu thuẫn với sự đại khí chính thống của 'Hồn Thiên'...”"
+    },
+    "17": {
+      "issue": "Toàn bộ câu bị convert thô chưa dịch.",
+      "suggestion": "Do Giang Chỉ Vi đã suy nghĩ cơ bản ổn thỏa về thứ mình muốn đổi, Tề Chính Ngôn đành là người cuối cùng. Mạnh Kỳ có chút kén chọn giống như đi so giá ba hàng, Giang Chỉ Vi và Nguyễn Ngọc Thư chốc chốc lại đưa ra đề nghị, nhưng rồi lại tự mình phủ định, bởi vì hoặc là thuộc công pháp chủ tu không thể kiêm tu, hoặc là giá cả quá cao không thể gánh nổi, cứ thế mãi, mọi người nhất thời không thể hạ quyết tâm."
+    },
+    "18": {
+      "issue": "Lỗi dịch: 'hắn môn', 'nài như thế'.",
+      "suggestion": "Tề Chính Ngôn nghe bọn họ thảo luận, bỗng chỉ vào một môn kiếm pháp và hỏi: “Môn này thì thế nào?”"
+    },
+    "19": {
+      "issue": "Lỗi dịch: 'Binh Phách', 'môn nài', 'túc đẩu'.",
+      "suggestion": "“Băng Phách Hàn Quang Kiếm Pháp...” Mạnh Kỳ chăm chú nhìn lại, nhưng đây không phải là môn mà hắn biết, mà là một bộ ngoại cảnh kiếm pháp đã thất truyền từ thời Thượng cổ. Tuy nói không phải quá cường đại, nhưng uy lực cũng không hề yếu, đối với cảnh giới hiện tại của Tề Chính Ngôn thì đã hoàn toàn đủ dùng."
+    },
+    "27": {
+      "issue": "Cụm từ Sư huynh Tề chưa thuận tự nhiên theo ngữ pháp xưng hô kiếm hiệp thông thường.",
+      "suggestion": "Tề sư huynh"
+    },
+    "28": {
+      "issue": "Thiếu từ tính từ chỉ mức độ ở cụm Bán Bộ Khai Khiếu.",
+      "suggestion": "Bán Bộ Khai Khiếu"
+    },
+    "43": {
+      "issue": "Cụm 'đẹp đến nỗi người không dám nhìn thẳng' hơi thô, và vế sau 'như đói khát lật qua' lậm QT.",
+      "suggestion": "Đẹp đến mức không dám nhìn thẳng, đã đổi lấy Kiếm Hai Mươi Ba, như cơn hạn gặp mưa rào lật giở đọc ngấu nghiến."
+    },
+    "51": {
+      "issue": "Từ 'vô khép vô mở' hay 'không mặn không nhạt' tùy tính cách, nhưng 'vô khép vô mở' ở đây dịch sai nghĩa gốc '无可无不可' (thế nào cũng được, không ý kiến gì).",
+      "suggestion": "Nguyễn Ngọc Thư thái độ dửng dưng không ý kiến đổi lấy một viên Bổ Thần Ích Khí Đan."
+    },
+    "52": {
+      "issue": "Lỗi cấu trúc Hán Việt: 'Lần này kinh nghiệm hung hiểm dị thường, đồng bạn sinh tử'.",
+      "suggestion": "Lần này trải qua kiếp nạn vô cùng hung hiểm, đồng bạn sinh tử cách biệt..."
+    },
+    "53": {
+      "issue": "Cụm 'đều thông cảm' không đúng ngữ cảnh 'đều tương thông' (đồng cảm, thấu hiểu lẫn nhau).",
+      "suggestion": "...nỗi buồn và đau khổ của mọi người đều tương thông, nhưng đừng quá bận lòng..."
+    },
+    "55": {
+      "issue": "Cụm 'khi não rút' là từ lóng mạng Trung Quốc, dịch sát nghĩa gốc nhưng không thuần Việt và mất chất kiếm hiệp.",
+      "suggestion": "...hắc hắc, lúc nào dở chứng thì vẫn cứ dở chứng thôi."
+    }
+  }
+}

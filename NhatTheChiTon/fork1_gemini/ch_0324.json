@@ -1,0 +1,105 @@
+{
+  "id": 324,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "8": {
+      "issue": "Câu dịch 'Ta suýt mới bắt được kẻ thù đã giết cha, mà hắn lại để kẻ ấy thoát khỏi ngục tối' bị lủng củng và sai logic so với nguyên tác (bắt được rồi lại để sổng mất).",
+      "suggestion": "Hoàng Hoa Phong tức giận nói: \"Khó khăn lắm mới bắt được kẻ thù giết cha, vậy mà lại để hắn trốn thoát từ ngục tối Lục Phiến Môn canh phòng nghiêm ngặt!\""
+    },
+    "13": {
+      "issue": "Từ 'không rõ' bị dịch thành 'có không rõ' (bị lẫn chữ bất minh 不明).",
+      "suggestion": "\"Cai ngục không rõ ma công của Đoạn Thụy có thể biến nước bọt của chính mình thành kịch độc...\""
+    },
+    "21": {
+      "issue": "Đoạn Thụy nghi ngờ đã luyện tập Dịch Cân Kinh câu chữ còn cứng, chữ nghi ngờ dùng chưa chuẩn ngữ cảnh.",
+      "suggestion": "Đoạn Thụy nghi là đã luyện Dịch Cân Kinh"
+    },
+    "25": {
+      "issue": "Nghĩa khí trời sinh là cụm từ thuần Việt, lậm văn phong hiện đại không hợp tiên hiệp.",
+      "suggestion": "Tô thiếu hiệp, Tề thiếu hiệp quả thực là hiệp can nghĩa đảm."
+    },
+    "35": {
+      "issue": "Lỗi chính tả dùng sai ký tự phồn thể '著' trong văn bản tiếng Việt.",
+      "suggestion": "không kìm được mà ôm đầu"
+    },
+    "42": {
+      "issue": "Câu 'Khi ta làm thợ săn, chưa bao giờ mềm lòng' và 'Nhưng ngươi đã hại sư phụ...' lạm cấu trúc và chưa mượt so với ngữ cảnh nhân vật tự phân thân.",
+      "suggestion": "\"Khi ta làm thợ săn chưa từng mềm lòng, nhưng ngươi lại hại sư phụ, khiến ta trăm miệng không thể bào chữa, đánh mất cuộc sống bình yên...\""
+    },
+    "45": {
+      "issue": "Cụm 'Vì ta tốt?' nghe hơi cứng.",
+      "suggestion": "\"Vì tốt cho ta? Tốt cho ta thì không nên giết sư phụ!\""
+    },
+    "46": {
+      "issue": "Đoạn này bị lẫn lộn đại từ nhân xưng (ta/ngươi) giữa phân thân và bản thể, dẫn tới sai lệch hoàn toàn ngữ cảnh đấu tranh nội tâm.",
+      "suggestion": "Môi hắn nở nụ cười lạnh: \"Sao hắn cứu ngươi? Chẳng phải vì hắn coi trọng thiên phú của chúng ta, đoán rằng chúng ta mang trong mình tuyệt kỹ? Ngày đó hắn đã nghi ngờ nguồn gốc võ công của chúng ta, nếu khai ra hết, chắc chắn sẽ bị giết người diệt khẩu, ta đành phải ra tay trước vì cường giả vi tôn!\""
+    },
+    "48": {
+      "issue": "Lỗi thiếu vắng từ và ngữ pháp Hán Việt thô.",
+      "suggestion": "Hắn đầy vẻ khinh miệt: \"Ngày thường, ông ta có hay bóng gió hỏi về bộ công pháp cường thân kiện thể kia không? Đây chẳng phải là nhòm ngó thần công thì là gì?\""
+    },
+    "52": {
+      "issue": "Dịch nhầm từ '替死鬼' (thế thân/con tốt thí) thành 'con tin'.",
+      "suggestion": "\"Lão điên đó tự mình không dám luyện, đem ngươi ra làm kẻ chết thay. May mà ta lanh lợi, luôn giấu ông ta và cố ý dẫn dắt sai hướng, hê hê, thế nên ông ta luyện mãi thành điên...\""
+    },
+    "53": {
+      "issue": "Lỗi lặp từ 'chứng' trong 'ly hồn chứng'.",
+      "suggestion": "Tiếp đó, biểu cảm hắn trở nên nghiêm túc: \"Ngươi tưởng 'Cuồng Dao' Tô Mạnh là người tốt ư? Chẳng phải cũng nhòm ngó thần công của chúng ta sao? Lúc ở trong tù, hắn từng nhắc đến cách chữa chứng ly hồn của ngươi chưa? Toàn là hỏi về 'công pháp cường thân kiện thể'!\""
+    },
+    "55": {
+      "issue": "Câu văn bị cụt lủn và lạm dụng cấu trúc tiếng Trung.",
+      "suggestion": "\"Nhân tâm hiểm ác, chúng ta chỉ có thể tin vào chính mình. Ta chính là ngươi, ngươi chính là ta, ta sao lại hại ngươi? Người khác mới là kẻ hại! Hắn nào cũng nhòm ngó thần công của chúng ta, muốn hại chúng ta!\" Biểu cảm hắn trở nên điên cuồng, tràn ngập sự căm hận với kẻ khác. \"Chúng ta luyện được thần công bực này, sao có thể cả đời vô danh tiểu tốt ở thành nhỏ? Đã trốn ra được, chớ có nghĩ đến chuyện quay về, tung hoành ngang dọc một đời há chẳng sướng sao?\""
+    },
+    "58": {
+      "issue": "Lọt chữ pinyin 'Ying' chưa dịch hoàn toàn.",
+      "suggestion": "Hắn khi thì đi trên quan đạo, khi thì vượt núi băng ngàn, ba ngày sau, đã rời xa phạm vi thành Dĩnh."
+    },
+    "63": {
+      "issue": "Dịch nhầm từ 'càn khôn' (乾坤), nguyên văn là '苍天' (thượng thiên/ông trời).",
+      "suggestion": "Nàng có chút oán hận ông trời, sao lại gặp phải một con hổ già sắp thành tinh?"
+    },
+    "64": {
+      "issue": "Dịch thô và chưa chuẩn cụm '虎头虎脑' (vẻ mặt khờ khạo, đáng yêu của trẻ con hoặc thiếu niên), '就这是' gõ nhầm thành '就这时'.",
+      "suggestion": "Đúng lúc này, nàng nhìn thấy một thiếu niên mặt mày lanh lợi, dáng vẻ chất phác tiến lại gần, ban đầu mừng rỡ, rồi lại thất vọng, lớn tiếng hô: \"Đừng lại gần, hổ tinh nguy hiểm!\""
+    },
+    "65": {
+      "issue": "Cụm '势大力沉' dịch là 'thế lực đạo trầm trọng' là sai nghĩa và cứng nhắc.",
+      "suggestion": "Đoạn Thụy hít sâu một hơi, bước chân nhanh như chớp, một bước đã lao đến bên cạnh con hổ, tung ra một quyền vô cùng nặng nề, uy lực mạnh mẽ."
+    },
+    "66": {
+      "issue": "Cụm '一爪拍下段瑞' dịch thiếu động từ tác động lên Đoạn Thụy.",
+      "suggestion": "Con hổ dựa vào việc đao thương bất nhập, cắn chặt vai lão bộc không nhả, vung một trảo chụp thẳng về phía Đoạn Thụy."
+    },
+    "68": {
+      "issue": "Lỗi ngữ pháp 'có bảy bát khiếu' (七八窍) và cấu trúc lủng củng.",
+      "suggestion": "Gia nhân của nàng có người là cao thủ mở được bảy, tám khiếu, không ít cao thủ Khai Khiếu, đều chết dưới vuốt hổ tinh, vậy mà thiếu niên này chỉ một quyền đã đánh chết nó?"
+    },
+    "69": {
+      "issue": "Từ 'đạm bạc' không hợp cảnh dùng để tả ánh mắt/nét mặt quan tâm.",
+      "suggestion": "\"Cô nương, cô không sao chứ?\" Đoạn Thụy đỡ lão bộc đi đến, nét mặt lộ vẻ quan tâm dịu dàng."
+    },
+    "75": {
+      "issue": "Lỗi chính tả 'hỏi chấm/dấu câu' hoặc từ 'biết怎得'.",
+      "suggestion": "Không biết sao, hắn có chút vui mừng, trước đây chưa từng có nữ tử nào nhìn mình như vậy."
+    },
+    "80": {
+      "issue": "Câu gốc '你们如何结仇的' dịch thành 'các hạ và bọn họ kết oán thế nào' bị lệch đại từ (hỏi trực tiếp Đoạn Thụy nhưng lại dùng 'bọn họ').",
+      "suggestion": "Đoạn công tử, hai người kết oán thế nào vậy?"
+    },
+    "81": {
+      "issue": "'被人觊觎身上的秘籍' dịch 'bị kẻ khác tham lam bí tịch trên người' nghe lủng củng, 'tham lam' là tính từ không dùng làm động từ bị động ở đây được.",
+      "suggestion": "Bị người ta vu oan, bị kẻ khác nhòm ngó bí tịch trên người..."
+    },
+    "84": {
+      "issue": "'联袂而来' dịch thành 'liên袂 tới' hoặc 'phi tới' chưa chính xác nghĩa gốc là cùng nhau cưỡi ngựa đến.",
+      "suggestion": "chẳng bao lâu sau, hai người phi ngựa đồng thời tới."
+    },
+    "85": {
+      "issue": "'哒哒哒' tiếng móng ngựa gõ thường dịch là lộc cộc hoặc lóc cóc thay vì tách tách.",
+      "suggestion": "Lóc cóc lóc cóc, tiếng ngựa đến gần..."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 298,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai tên riêng '八臂天龙' thành 'Bát Tịch Thiên Long'.",
+      "suggestion": "Đổi 'Bát Tịch Thiên Long' thành 'Bát Vệ Thiên Long' hoặc giữ nguyên 'Bát Tí Thiên Long' cho đúng chữ Tí/Bát Tí (tám tay). Lưu ý đoạn sau cũng bị lặp lại lỗi này ở câu [6] và [9] và [12]."
+    },
+    "6": {
+      "issue": "Dịch sai '八臂天龙' thành 'Bát Tịch Thiên Long'.",
+      "suggestion": "Bát Tí Thiên Long"
+    },
+    "9": {
+      "issue": "Dịch sai '八臂天龙' thành 'Bát Tịch Thiên Long'.",
+      "suggestion": "Bát Tí Thiên Long"
+    },
+    "12": {
+      "issue": "Dịch sai '八臂天龙' thành 'Bát Tịch Thiên Long'.; Câu văn ngắt quãng vô lý do dấu chấm giữa câu: 'Tà Ma Cửu Đạo, để lại hậu họa cho võ lâm.'",
+      "suggestion": "để cơ duyên rơi vào tay Tà Ma Cửu Đạo, gây họa cho võ lâm."
+    },
+    "22": {
+      "issue": "Cụm 'hoặc là thân chuyển tung hoành, gần như bất khả thi mà xuyên qua đám đông, hoặc là cao thấp biến hóa' dịch cứng, văn phong võ hiệp chưa mượt.",
+      "suggestion": "hoặc lướt nhẹ né tránh, tung hoành giữa đám đông gần như không thể chen chân, hoặc tung người bay lượn, thân ảnh thoắt ẩn thoắt hiện"
+    },
+    "24": {
+      "issue": "Cụm 'các sân nhà phần lớn ở làng nước Giang Đông' lủng củng, sai ngữ pháp tiếng Việt.",
+      "suggestion": "phần lớn các viện tử ở vùng sông nước Giang Đông"
+    },
+    "25": {
+      "issue": "Dịch '捕头' thành 'nha đầu' là sai hoàn toàn (nha đầu là con hầu/gái trẻ, ở đây Phản Hư/bổ đầu/bổ khoái mới đúng).",
+      "suggestion": "nha môn tra án"
+    },
+    "29": {
+      "issue": "Cụm 'móng vuốt, kiếm tích, máu cục' dịch thô, 'kiếm tích' nên là vết kiếm, 'máu cục' nghe kém hay.",
+      "suggestion": "vết quyền, vết móng vuốt, vết kiếm, vết máu vón cục"
+    },
+    "34": {
+      "issue": "Dịch '双方势均力敌' là 'hai bên thế lực cân bằng' chưa chuẩn ngữ cảnh giao chiến.",
+      "suggestion": "hai bên đánh nhau ngang sức ngang tài sao?"
+    },
+    "44": {
+      "issue": "Hữu Tướng của Ma Hậu",
+      "suggestion": "Ma Hậu Hữu Tướng"
+    },
+    "46": {
+      "issue": "hư không không chịu lực",
+      "suggestion": "hư nhi bất thụ lực"
+    },
+    "49": {
+      "issue": "hóa thành “hỏa” lãng cuồn cuộn. Nhanh chóng “cháy” về phía Mạnh Kỳ.",
+      "suggestion": "hóa thành “hỏa” lãng cuồn cuộn, nhanh chóng “thiêu đốt” về phía Mạnh Kỳ."
+    },
+    "62": {
+      "issue": "Cụm 'Đỉnh tuyệt phong' lậm cấu trúc Hán, nghe cứng và ngược ngữ pháp Việt.",
+      "suggestion": "Đăng lâm tuyệt đỉnh"
+    },
+    "64": {
+      "issue": "Dịch sai chủ ngữ '我们是一个' (Chúng ta là một tổ chức...) thành 'Ta là một tổ chức...'.",
+      "suggestion": "Chúng ta là một tổ chức giúp đỡ lẫn nhau..."
+    }
+  }
+}

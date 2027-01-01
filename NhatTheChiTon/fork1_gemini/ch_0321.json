@@ -1,0 +1,69 @@
+{
+  "id": 321,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Câu văn Hán Việt nặng nề 'trên đầu đặt sáu chiếc ghế, lần lượt ngồi...'",
+      "suggestion": "Trong đại sảnh nghị sự của Tụ Hoa phái, sáu chiếc ghế ở vị trí chủ tọa lần lượt có Lục Phiến Môn tri sự Vương bộ đầu, đại hiệp Lâm Bảo Chi, trưởng lão Sa gia Sa Vạn Hào, danh túc trong thành Đái Vũ Thông, cùng cao thủ Nhân Bảng “Cuồng đao” Tô Mạnh, đệ tử Hoán Hoa Kiếm phái Tề Chính Ngôn ngồi."
+    },
+    "5": {
+      "issue": "'Hồi đáp Tô công tử' nghe hơi cộc và lậm văn phong convert.",
+      "suggestion": "“Bẩm Tô công tử, ta chính là Đoạn Thụy..."
+    },
+    "10": {
+      "issue": "Dấu câu bị ngắt sai giữa câu 'ngửa người ngã về phía ghế. Lồng ngực lõm...'",
+      "suggestion": "“Sư phụ hỏi ta tiến triển võ công gần đây, khen ta là kỳ tài hiếm thấy trong môn, sau này nếu võ đạo có thành, đương nhiên có thể kế vị chưởng môn. Ta biết mình tư cách nông cạn, không dám vọng tưởng, đang định từ chối, sư phụ bỗng ngửa người ngã về phía ghế, lồng ngực lõm xuống, miệng phun huyết tươi, rất nhanh đã mất hơi thở……”"
+    },
+    "13": {
+      "issue": "Lỗi ngắt câu sai dấu chấm: 'Sau khi ngươi chạy khỏi thư phòng. Một nửa người... ngoài chính môn. Không ai có thể...'",
+      "suggestion": "Tiêu Lương nghiến răng nói: “Sau khi ngươi chạy khỏi thư phòng, một nửa người chúng ta đuổi theo ngươi, một nửa người lục soát thư phòng. Ở đó không có cửa sổ, ngoài chính môn ra thì không ai có thể ra vào, nhưng bên trong ngoài thi thể sư phụ ra thì không có ai cả! Không phải ngươi, thì là ai?”"
+    },
+    "14": {
+      "issue": "Dấu chấm giữa tên và câu thoại.",
+      "suggestion": "Vương bộ đầu trầm ngâm một lúc rồi nói: “Đoạn Thụy, ngươi lúc đó vì sao phải chạy?”"
+    },
+    "15": {
+      "issue": "Lỗi ngắt câu: 'vô cớ mà chết. Trong thư phòng...'",
+      "suggestion": "Đoạn Thụy hít sâu một hơi nói: “Tiểu tử xuất thân quê mùa, ít hiểu biết, bỗng nhiên thấy sư phụ vô cớ bỏ mạng, trong thư phòng lại không có người khác, trong lòng vừa kinh vừa sợ, nhất thời không kìm được mới cuồng chạy rời đi, vừa sợ quỷ hồn đòi mạng, vừa lo bị các sư huynh oan uổng.”"
+    },
+    "23": {
+      "issue": "Dùng từ 'máu mồm phun người' chưa thuần phong cách võ hiệp, câu văn bị lậm hiện đại.",
+      "suggestion": "Ngậm máu phun người, ngậm máu phun người!"
+    },
+    "24": {
+      "issue": "'trong lòng động đậy' nghe rất cứng và buồn cười.",
+      "suggestion": "trong lòng khẽ động."
+    },
+    "26": {
+      "issue": "Dùng 'máu mồm phun người' và 'kịch bản này' không hợp văn cảnh cổ trang/võ hiệp.",
+      "suggestion": "quay về đây ngậm máu phun người, thủ đoạn này chẳng phải hợp lý hơn câu chuyện của ngươi sao?"
+    },
+    "33": {
+      "issue": "Lỗi dịch tên 'Trật Thường Đạo Kinh' (sai ngữ cảnh, bản gốc là 真常盗经 - Chân Thường Đạo Kinh hoặc vụ trộm kinh thư của Chân Thường).",
+      "suggestion": "chính là sau vụ trộm kinh thư ở Chân Thường quán..."
+    },
+    "36": {
+      "issue": "'nói đến sau' là lối dịch sát nghĩa từng chữ từ tiếng Trung.",
+      "suggestion": "Đoạn Thụy kể đến đây, trong lòng tràn đầy lòng biết ơn đối với sư phụ."
+    },
+    "43": {
+      "issue": "Dịch '少林弃徒' thành 'đồ đệ bị Thiếu Lâm đuổi' chưa chuẩn xác văn phong tiên hiệp, lạm dụng từ thông tục.",
+      "suggestion": "Tô công tử quả nhiên là kẻ bị Thiếu Lâm vứt bỏ môn tường / kẻ phản đồ Thiếu Lâm..."
+    },
+    "49": {
+      "issue": "Cụm 'thương tích chết người quả là đấm vào ngực, sườn gãy hết, năm tạng nổ tung' lủng củng và cứng nhắc.",
+      "suggestion": "chí mạng thương tích quả nhiên là trúng một quyền vào ngực, xương sườn gãy nát, ngũ tạng câu nát."
+    },
+    "57": {
+      "issue": "Câu thoại 'Ngươi hả? Ngươi hả đã giả tạo dấu ấn đấm thương tích!' lộn xộn, sai ngữ pháp tiếng Việt.",
+      "suggestion": "Là các ngươi? Là các ngươi ngụy tạo quyền ngân!"
+    },
+    "59": {
+      "issue": "Đoạn 'các hạ đã thấy hung thủ là ai rồi chứ' không khớp với đại từ '四位前辈，两位少侠' ở vế trước.",
+      "suggestion": "bốn vị tiền bối, hai vị thiếu hiệp, các vị đã thấy rõ hung thủ là ai rồi chứ?"
+    }
+  }
+}

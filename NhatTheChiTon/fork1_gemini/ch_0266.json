@@ -1,0 +1,117 @@
+{
+  "id": 266,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "1": {
+      "issue": "Thiếu nghĩa, dịch sai cụm từ '恒原郑' và '蒋氏三爷'",
+      "suggestion": "‘Chỉ Thủ Phù Lãng’ Ngô Thịnh Lợi. Hắn cùng ‘Đao Ba’ Diêm Hiểu, ‘Hồng Tô Thủ’ Tiêu Nguyệt mỗi người chiếm ba phần giang hồ hắc đạo Dương Hạ, nghe nói thế lực chống lưng là Trịnh thị Hằng Nguyên."
+    },
+    "3": {
+      "issue": "Cụm từ 'mới đắc' dùng không thuận tai trong ngữ cảnh tiên hiệp, '新晋半步外景' nên dịch là 'mới bước vào Bán Bộ Ngoại Cảnh'",
+      "suggestion": "Năm người mà hắn giới thiệu chính là đại diện cho năm thế lực mạnh nhất Dương Hạ. Đại công tử nhà Khâu có thực lực mạnh nhất, độ chừng hơn bốn mươi tuổi. Tuy Mạnh Kỳ không thể từ bước chân, động tác, lưu chuyển chân khí để phán đoán cụ thể cảnh giới, nhưng sự giao hòa kỳ dị giữa động tĩnh của hắn với môi trường xung quanh lại là dấu hiệu của Bán Bộ Ngoại Cảnh vừa mới bước vào, là triệu chứng sau khi thiên địa huyền quan mở ra nhưng chưa hoàn toàn thích nghi và ổn định."
+    },
+    "5": {
+      "issue": "Lỗi ngữ pháp: '相对而言，只有八窍的知事捕头郑巨山' dịch thiếu từ.",
+      "suggestion": "Về phần Trịnh Cự Sơn, Tri sự bổ đầu tương đối chỉ có bát khiếu, nhưng hắn đại diện cho ý chí của Triệu thị Thần Đô, đại diện cho uy nghiêm của triều đường, nắm trong tay đại nghĩa, nếu không cần thiết, những người khác đều sẽ nể mặt hắn."
+    },
+    "6": {
+      "issue": "Dịch chưa mượt cụm '消息通的名声'",
+      "suggestion": "“Hai tiểu đạo sĩ kia là hạng người nào, sao lại khiến Tri sự đại nhân cùng năm người kia ra đón tiếp?” Lý Chong nhíu mày tự lẩm bẩm, cảm thấy đã làm mất danh hiệu thông thạo tin tức của mình."
+    },
+    "7": {
+      "issue": "Lọt tên tiếng nước ngoài 'Yao Tiểu Quỷ' và dịch thoát ý chưa chuẩn '份位不轻'",
+      "suggestion": "Mạnh Kỳ mắt dõi theo Diêu Tiểu Quỷ cùng những người khác biến mất trong đại sảnh “Túy Dương Hạ”, tiện miệng nói: “Hẳn là truyền nhân Chân Võ Phái, hơn nữa thân phận không thấp.”"
+    },
+    "8": {
+      "issue": "Lặp từ 'thông tin thông', dịch chưa chuẩn '份位不轻'",
+      "suggestion": "“Ừ, có khả năng.” Lý Chong nghĩ ngợi, cảm thấy Tiểu Tô bổ đầu nói có lý, ăn vận đạo sĩ, thân phận tôn quý. Bốn châu lân cận cũng chỉ có đệ tử đích truyền của Chân Võ Phái, “Tiểu Tô bổ đầu, vừa hay mấy vị chủ sự đều ở đây, chúng ta mau đi bẩm báo Trịnh tri sự thôi, sớm triệu tập nhân thủ điều tra lão Chung đầu.”"
+    },
+    "9": {
+      "issue": "Dịch sai ngôi đại từ nhân xưng (CN là độc thoại nội tâm của Mạnh Kỳ, VI dịch thành 'Ngươi hãy...')",
+      "suggestion": "Phải nhanh chóng vứt bỏ cái nhiệm vụ nguy hiểm này mới được!"
+    },
+    "12": {
+      "issue": "Lọt tên tiếng nước ngoài 'Yao Tiểu Quỷ', lỗi ngữ pháp đoạn 'vừa tiện tìm một cái cớ để giao lưu với hắn. Hắn muốn luyện tập cùng Dương Hòa'",
+      "suggestion": "Hắn không rõ Diêu Tinh Lưu có nhận ra mình hay không, bình thường thì cũng chẳng sợ bị hắn nhận ra, vừa vặn tìm cái cớ giao thủ một trận với hắn để củng cố tâm ý mài giũa đao pháp, nhưng nay nhìn thấy họ, luôn nhớ đến Trương sư huynh, người đã khuất, cảnh còn người mất, tình này biết tính sao đây? Nếu Diêu Tiểu Quỷ nhắc đến chuyện ấy, hắn phải lấy tâm trạng gì để đáp lời?"
+    },
+    "18": {
+      "issue": "Lỗi dấu câu giữa câu thoại",
+      "suggestion": "Lý Chong cười ha hả: “Tiểu Tô bổ đầu, đừng coi thường lão Lý ta, chút nhãn sắc này ta vẫn hiểu, chỉ nói lão Chung đầu sai khiến Đao Ba giết thủy thủ. Thủy thủ chỉ mơ hồ thấy Tần bổ đầu từ bến tàu đi qua, không rõ hắn đi làm gì.”"
+    },
+    "19": {
+      "issue": "Dịch sai thành ngữ '老而弥坚' (Càng già càng dẻo dai/càng già càng mạnh mẽ)",
+      "suggestion": "“Gừng càng già càng cay!” Mạnh Kỳ cười tủm tỉm giơ ngón cái lên."
+    },
+    "20": {
+      "issue": "Dùng từ 'du lịch' không hợp với bối cảnh võ hiệp (游历 nên dịch là du ngoạn/luyện công/hành tẩu).",
+      "suggestion": "Trong một khu viện phía sau “Túy Dương Hạ”, đám hào cường Dương Hạ đang bày tiệc tiếp đón Chân Võ Dương và Diêu Tinh Lưu, những bậc cao nhân đang hành tẩu đến đây."
+    },
+    "24": {
+      "issue": "Dịch nhầm Cửu Kh竅 (chín khiếu) thành Cửu Hào.",
+      "suggestion": "“Đao Ba” Diêm Hiểu tuy buông thả mấy năm nay, thân thể suy kiệt, tinh thần ủ rũ, nhưng một thân công phu cũng chẳng dễ dàng tiêu tan, vẫn còn mạnh hơn thường nhân Cửu Khiếu, sao có thể nói bệnh là bệnh?"
+    },
+    "25": {
+      "issue": "Dịch nhầm Cửu Kh竅 (chín khiếu) thành Cửu Hào.",
+      "suggestion": "“Thật đấy! Đại ca, ngài chưa thấy bộ dạng của ‘Đao Ba’ bây giờ, thật khó tin, bậc cao thủ tả đạo từng áp chế vô số Cửu Khiếu ở Dương Hạ, tên đao phủ tàn nhẫn, lại khóc như đứa trẻ yếu đuối, đại tiểu tiện không kiểm soát, thân thể co rúm, nước mắt nước mũi lem nhem khắp mặt, còn đáng sợ hơn tên đạo tặc tự bóp cổ chết trước kia.” Thuộc hạ của Khâu Phi thao thao bất tuyệt kể lại tin tức đã dò la được."
+    },
+    "30": {
+      "issue": "Từ 'nếm bọt' sai nghĩa với '口吐白沫' (sủi bọt mép/nôn ra bọt trắng).",
+      "suggestion": "“Theo cung khai của tỳ nữ ‘Đao Ba’, Lý Tửu Quỷ chỉ giải thích một câu, bổ đầu hiệp lý chẳng làm gì, vừa định mở miệng, ‘Đao Ba’ đã co giật khắp người mà lâm bệnh, ban đầu hắn còn sủi bọt mép, vô cùng kinh tởm, giờ tuy như đứa trẻ nhưng bệnh tình đã ổn định, không còn nguy hiểm đến tính mạng.” Thuộc hạ của Khâu Phi chủ động khai báo nguồn tin."
+    },
+    "32": {
+      "issue": "Thiếu chủ ngữ hoặc cấu trúc câu hơi gượng.",
+      "suggestion": "Một cao thủ Cửu Khiếu nói bệnh là bệnh, đối mặt lại là tên hiệp lý bổ đầu nhỏ bé, mà còn làm ra bộ dạng thảm hại như vậy, sao người ta lại không sinh nghi?"
+    },
+    "35": {
+      "issue": "Xưng hô 'Đại ca nhà họ Khâu' nghe hiện đại và không thuận miệng trong văn phong cổ trang.",
+      "suggestion": "“Tham kiến Khâu đại gia!” Lý Chưng thấy hắn, vội vàng chào hỏi."
+    },
+    "37": {
+      "issue": "Xưng hô 'Đại ca nhà họ Khâu' lặp lại và chưa mượt.",
+      "suggestion": "“Ôi oan uổng! Khâu đại gia, tiểu nhân oan uổng! Nước chưa uống một ngụm, lời chưa nói trọn, Diêm lão đại đã tự khóc tự la, đại tiểu tiện bừa bãi.” Lý Chưng trong lòng giật mình, Khâu Phi biết tin nhanh quá."
+    },
+    "45": {
+      "issue": "Thiếu chủ ngữ ở vế sau 'sao có thể để mạo hiểm', làm câu bị cụt.",
+      "suggestion": "sao có thể để họ mạo hiểm"
+    },
+    "50": {
+      "issue": "Tên nhân vật '崔' bị dịch nhầm thành 'Cưi', phải là 'Thôi'.",
+      "suggestion": "“Thôi tiên sinh cũng đến…”"
+    },
+    "51": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cưi' và dùng sai dấu chấm thành dấu chấm câu giữa câu.",
+      "suggestion": "Mạnh Kỳ cố ý giảm tốc độ, cùng Lý Sung đi cuối đội hình, nghe vậy bèn hỏi: “Thôi tiên sinh?”"
+    },
+    "52": {
+      "issue": "Lỗi đánh máy dấu chấm thành dấu chấm câu (sau chữ 'nhiều hơn') và dịch sai họ '崔' thành 'Cưi'.",
+      "suggestion": "“Tiểu Tô bổ đầu, vị này chính là cao thủ đệ nhất Dương Hạ của chúng ta.” Lý Sung sau khi thả lỏng, lời nói rõ ràng nhiều hơn, “Hắn thuở trẻ, nhờ họ Thôi và thiên tư phi phàm, được Bình Tân Thôi thị coi trọng..."
+    },
+    "53": {
+      "issue": "Dịch sai họ '崔' thành 'Cưi' và câu cuối hơi lậm cấu trúc Hán 'thà cẩn thận trước sự'.",
+      "suggestion": "Trịnh Cự Sơn không chỉ mời Thôi tiên sinh, còn mời thêm vài vị võ lâm danh túc ẩn cư tại Dương Hạ. Khâu Phi và Giang Vũ Lâm cũng mỗi người lấy bảo binh trấn tộc, thà cẩn thận từ đầu, chứ quyết không để xảy ra chuyện rồi mới hối hận!"
+    },
+    "56": {
+      "issue": "Dịch sai họ '崔' thành 'Cưi'.",
+      "suggestion": "Trịnh Tri sự vừa định cất tiếng gọi, Thôi tiên sinh phất tay áo, ra hiệu hắn chớ vội nóng nảy."
+    },
+    "58": {
+      "issue": "Lỗi đánh máy 'Cưi tiên' thành thừa thiếu từ.",
+      "suggestion": "“Không có ai, không có người sống.” Thôi tiên sinh thần sắc ngưng trọng."
+    },
+    "59": {
+      "issue": "Dịch sai nát bét đoạn cuối 'thưa ông Tùy' (lỗi sinh ra do dịch nhầm họ Thôi/Cưi trước đó).",
+      "suggestion": "Bao gồm cả Mạnh Kỳ, mọi người đều rúng động, cẩn thận đi theo Thôi tiên sinh áp sát viện tử."
+    },
+    "65": {
+      "issue": "Dùng từ 'trực tiếp' mang sắc thái hiện đại.",
+      "suggestion": "Bước qua ngưỡng cửa, Thôi tiên sinh lập tức kiểm tra một cỗ thi thể, mày nhíu chặt lại, thấp giọng lẩm bẩm:"
+    },
+    "67": {
+      "issue": "Dịch '血肉经脉皆存' thành 'Xương máu kinh mạch đều còn' là sai nghĩa (血肉 là máu thịt, không phải xương).",
+      "suggestion": "Mạnh Kỳ hòa lẫn trong đám người, đi đến trước một cỗ thi thể, tinh thần phóng thích, chân khí thăm dò, những chi tiết mơ hồ của thi thể liền hiện lên trong đầu: 'Thế mà lại không có xương? Máu thịt kinh mạch đều còn, nhưng lại không có xương...'"
+    }
+  }
+}

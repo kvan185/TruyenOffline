@@ -1,0 +1,89 @@
+{
+  "id": 264,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tiêu đề chương '噩梦人生' (Ác Mộng Nhân Sinh). Dịch thành 'Giấc Mộng Ác Nhân Sinh' làm lệch nghĩa gốc.",
+      "suggestion": "Chương 115: Cuộc Đời Ác Mộng"
+    },
+    "9": {
+      "issue": "Lọt tàn dư mã nguồn HTML/văn bản gốc '{长＋风}文学' vào bản dịch.",
+      "suggestion": "Xóa bỏ đoạn thừa, dịch: Tất cả những thứ này quá đỗi quen thuộc..."
+    },
+    "22": {
+      "issue": "Lỗi chính tả tiếng Anh 'He Hóa Tự Tại Thiên Ma'.",
+      "suggestion": "Tha Hóa Tự Tại Thiên Ma"
+    },
+    "24": {
+      "issue": "Dùng từ 'khô héo' không tự nhiên khi miêu tả người bị hút cạn sinh cơ thành thây khô.",
+      "suggestion": "thành thây khô"
+    },
+    "25": {
+      "issue": "Lỗi chính tả '奔溃' dịch thành 'bờ vực sụp đổ' nhưng ở câu 26 lại gõ nhầm thành 'bơi rối'.",
+      "suggestion": "sụp đổ"
+    },
+    "26": {
+      "issue": "Lỗi dịch và lạm dụng từ: 'khiến người bối rối lại rõ ràng' sai nghĩa với '让人奔溃之事却分外清晰' (những chuyện khiến người ta sụp đổ lại vô cùng rõ ràng). Cụm 'một lần này lại một lần khác' hơi lậm cấu trúc.",
+      "suggestion": "đủ mọi đau khổ và tuyệt vọng, những chuyện khiến người ta sụp đổ lại vô cùng rõ ràng, hết lần này đến lần khác trải qua!"
+    },
+    "30": {
+      "issue": "Câu dịch bị cụt đuôi ở cuối: 'đâm vào...'",
+      "suggestion": "đâm vào người hắn."
+    },
+    "38": {
+      "issue": "Lỗi ngữ pháp tiếng Việt 'Hắn càng thêm sụp đổ của, co rúm lại...'",
+      "suggestion": "Hắn càng thêm sụp đổ, co rúm lại dữ dội hơn..."
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'phủ bạch sa' (vải lụa trắng) dịch từ '白纱女子' (nữ tử mặc y phục/lụa trắng).",
+      "suggestion": "đám nữ tử mặc y phục trắng"
+    },
+    "41": {
+      "issue": "Lỗi chính tả '奔溃' (sụp đổ) bị dịch thành 'vỗ tay'.; Lỗi dịch nghĩa '轻拍著剑柄' (vỗ nhẹ chuôi kiếm) thành 'vỗ tay lên chuôi kiếm'.",
+      "suggestion": "Đao Ba trong trạng thái sụp đổ, run rẩy nhìn Tiểu Tô bổ đầu, chỉ thấy hắn nhẹ nhàng vỗ lên chuôi kiếm."
+    },
+    "43": {
+      "issue": "Lỗi dịch nghĩa '捕快的直觉' (trực giác của bộ khoái/bổ đầu) thành 'bản năng của một bổ đầu'.",
+      "suggestion": "Lý Sung vốn đã tỉnh lại, định đưa Tiểu Tô bổ đầu rời đi, không quấy rầy Đao Ba đang phát bệnh, nhưng lại nghe được câu trả lời như vậy, trực giác của bổ đầu khiến hắn nén lại cơn bốc đồng."
+    },
+    "45": {
+      "issue": "Lỗi chính tả '奔溃' (sụp đổ).",
+      "suggestion": "“Là, là Lão Chung đầu bảo ta làm, ta không rõ nguyên nhân cụ thể.” Đao Ba đã hoàn toàn sụp đổ, hỏi gì đáp nấy."
+    },
+    "51": {
+      "issue": "Ngắt câu sai và sai dấu câu ở đoạn miêu tả.; Lỗi chính tả '奔溃' (sụp đổ).",
+      "suggestion": "Mạnh Kỳ càng cười thanh khiết vô hại, Đao Ba càng run rẩy, từ lần sụp đổ này sang lần sụp đổ khác, “Hơn hai mươi năm trước, Lão Chung đầu từng cứu ta.”"
+    },
+    "53": {
+      "issue": "Lỗi dịch nhầm tên riêng '邱家' (Khâu gia) thành 'họ Kiêu', và dịch nhầm '邪性' (quái dị/tà tính) thành 'xấu xa'.",
+      "suggestion": "Lý Sung khó khăn nuốt một ngụm nước bọt, sự việc này ngày càng trở nên quái dị, không chỉ liên quan tới Lão Chung đầu mà còn dính dáng tới Khâu gia, thật mong muốn Đao Ba vẫn như trước kia giữ miệng kín như bưng!"
+    },
+    "58": {
+      "issue": "Lỗi dịch nghĩa '难怪如此放纵自己' (hèn chi buông thả bản thân như vậy) thành 'lạ gì lại buông thả bản thân như vậy'.",
+      "suggestion": "Nói xong, hắn quay đầu nhìn lại nơi ở của Đao Ba, thở dài: “Không ngờ Đao Ba mang bệnh kín, hèn chi lại buông thả bản thân như vậy, nhưng cũng may hắn phát bệnh, nếu không chúng ta chẳng thể tra ra tin tức hữu ích.”"
+    },
+    "63": {
+      "issue": "Các lỗi lạm dụng từ Hán Việt và dịch thoát nghĩa chưa chuẩn: 'khí công' (nên dùng 'chân khí'), 'cửu khuyết' (sai, phải là 'cửu khiếu'), 'lạ gì có người trong Nhân Bảng ba mươi đầu tiên cách mười năm trước' (câu tối nghĩa, lậm cấu trúc), 'pháp thuật huyền sâu' (nên là 'thần công/huyền công'), 'mức độ chung' (nên là 'cảnh giới đại khái').",
+      "suggestion": "Hắn vừa mới bước chân vào cửa, mượn tinh thần của Bất Tử Ấn Pháp để thăm dò địch thủ, dùng chân khí dò xét, phát hiện chân khí của 'Đao Vết' lưu chuyển cân bằng, không có chỗ yếu, lại liên tục biến hóa khiến người ta không thể nắm bắt tiên cơ ra đòn. Võ công của hắn đã đạt đến giới hạn Cửu Khiếu, lại không phải võ học thông thường, thảo nào mười năm trước đã có thực lực top 30 Nhân Bảng. Nếu không nhờ huyền công của mình tinh thông khống chế động tác tay chân cùng chân khí lưu chuyển, cực kỳ giỏi che giấu, sợ rằng đã bị Đao Vết nhìn thấu đại khái cảnh giới."
+    },
+    "64": {
+      "issue": "Nhất quán tên nhân vật: 'Đao Thâm' bị dịch sai từ '刀疤' (Đao Vết). Cấu trúc câu bị lậm văn phong Trung Quốc.",
+      "suggestion": "Nếu muốn trực tiếp ra tay, bản thân e rằng phải dùng đến một chiêu thức Ngoại Cảnh mới có thể thắng, mà Đao Vết nhìn qua cũng không có ý định hợp tác. Không còn cách nào khác, cuộc điều tra chỉ đành dừng lại ở việc Đao Vết 'giấu nhẹm' đám thủy thủ, bất kể bổ đầu nào tới cũng không giao người, khiến manh mối bị cắt đứt ngay tại chỗ."
+    },
+    "65": {
+      "issue": "'tiếp cận khiêm tốn' là dịch máy từ '低调接近' (tiếp cận một cách kín đáo/khiêm tốn thấp调); 'Đao Thâm' sai tên.",
+      "suggestion": "Thế nhưng, hắn thấy Đao Vết buông thả, lỗ hổng tâm linh không nhỏ, đúng là có cơ hội lợi dụng. Nhân cơ hội tiếp cận một cách kín đáo lúc nãy, hắn liền thử nghiệm môn 'Biến Thiên Kích Địa' mới luyện để xem có thu hoạch được tình báo quan trọng nào không!"
+    },
+    "66": {
+      "issue": "'Cửu Khảo' sai tên cảnh giới so với từ điển (phải là 'Cửu Khéu' hoặc giữ nguyên 'cửu khuyết' tùy ngữ cảnh, nhưng ở đây là chín khiếu).",
+      "suggestion": "Có kinh nghiệm tu luyện A Nan Phá Giới Đao Pháp, Mạnh Kỳ chỉ mất một tháng đã nhập môn 'Biến Thiên Kích Địa'. Dù vẫn còn rất xa mới có thể đánh thức ký ức luân hồi kiếp trước tàn khuyết ngủ say trong sâu thẳm tâm linh mỗi người do còn kém nhiều tu vi, trước Cửu Khiếu chưa chắc đã đạt tới, nhưng hắn đã có thể giống như lúc dùng 'Đoạn Thanh Tịnh', khơi gợi chấp niệm đau khổ của kẻ khác để đánh thức toàn bộ ký ức đau thương của đối phương, lặp đi lặp lại một đời bi thảm."
+    },
+    "67": {
+      "issue": "Câu văn lủng củng, lặp từ 'Đoạn Thanh Tịnh' gây khó hiểu.",
+      "suggestion": "Tiêu hao tinh thần khi dùng 'Biến Thiên Kích Địa' một lần xấp xỉ bằng một nửa 'Đoạn Thanh Tịnh'. Nhưng do tu vi của Mạnh Kỳ hạn chế, không thể khiến ai ai cũng trúng chiêu như 'Đoạn Thanh Tịnh'; nếu gặp kẻ có lỗ hổng tâm linh không lớn hoặc tâm chí kiên định như bàn thạch thì hiệu quả không tốt lắm, vẫn cần Mạnh Kỳ tiếp tục tu luyện sâu hơn."
+    }
+  }
+}

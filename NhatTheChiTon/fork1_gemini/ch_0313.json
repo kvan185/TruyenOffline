@@ -1,0 +1,61 @@
+{
+  "id": 313,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'đại động khô canh' (lậm từ Hán Việt dở dang) dịch sai từ '大动干戈' (động binh mã, làm lớn chuyện).",
+      "suggestion": "nguyên nhân của sự việc tại Mạo Lăng liệu có xứng đáng với giá trị khiến cho người ta làm lớn chuyện thế này không?"
+    },
+    "13": {
+      "issue": "Dùng dấu chấm giữa câu ('lao cũi. dần dần'), làm đứt quãng cấu trúc.",
+      "suggestion": "hư không biến thành lao cũi, dần dần siết chặt lại."
+    },
+    "43": {
+      "issue": "Dịch sai cụm '使用轮回符' thành 'vòng hồi ký', cấu trúc '小心驶得万年船' dịch lủng củng.",
+      "suggestion": "Khi sử dụng Luân Hồi Phù trong lúc lâm vào cảnh nguy hiểm, Mạnh Kỳ cho rằng lúc trở về thế nào cũng phải chuẩn bị sẵn sàng, cẩn thận vẫn hơn."
+    },
+    "47": {
+      "issue": "Cụm '针点' dịch là 'điểm kim' là sai nghĩa (针点 là điểm nhỏ bằng mũi kim, điểm kim là điểm vàng).",
+      "suggestion": "Màu trắng xóa hoàn toàn tan biến, vết nứt Cửu U giống như con rết trong Nội Phủ cuộn tròn lại, co nhỏ dần, ngưng tụ thành một chấm nhỏ bằng mũi kim rồi tiêu tán hoàn toàn."
+    },
+    "52": {
+      "issue": "Đại từ '给她们讲过' -> 'cho chúng nghe' nghe hơi cộc và giống văn dịch máy, nên dùng 'cho các nàng nghe'.",
+      "suggestion": "Giang Chỉ Vi và Nguyễn Ngọc Thư không hề ngạc nhiên, bởi Mạnh Kỳ đã kể cho các nàng nghe rằng mình đã gặp một cao nhân nghi là “Nhất Tâm Kiếm”."
+    },
+    "53": {
+      "issue": "Câu văn ngắt quãng lộn xộn ('Chính mình đang ở...'), lạm dụng dấu chấm làm đứt đoạn văn phong cổ phong.",
+      "suggestion": "Trong đó, Giang Chỉ Vi từng có ý định đi bái kiến Lục tiền bối, nhưng sau nhiều lần cân nhắc, nàng đã quyết định từ bỏ. Nàng đang trong giai đoạn tự mày mò con đường, thăm dò Nội Thiên Địa của chính mình. Quan sát kiếm pháp trăm nhà không sai, nhưng nếu gặp phải đại sư kiếm đạo quá mạnh, rất dễ bị con đường của đối phương ảnh hưởng khiến bản thân đánh mất chính mình. Thôi thì cứ đợi qua giai đoạn này rồi tính tiếp, ngay cả việc về núi bái kiến sư phụ, nàng cũng tạm thời chưa đưa vào kế hoạch."
+    },
+    "58": {
+      "issue": "Cụm '东阳神君的传承' dịch là 'di truyền của Đông Dương Thần Quân' là sai từ ngữ (传承 ở đây là truyền thừa / y bát).",
+      "suggestion": "Sách có màu xanh nhạt, ánh sáng lưu chuyển, không giống phàm vật. Dưới ánh mắt của Mạnh Kỳ, đây hẳn là món đồ trân quý nhất, phần lớn chính là truyền thừa của Đông Dương Thần Quân."
+    },
+    "59": {
+      "issue": "Cụm '在场凡是' dịch thành 'Những ai trong trường' là lỗi dịch lướt / sót chữ.",
+      "suggestion": "“Đông Hoa Thanh Thư…” Phàm là người có mặt nhận ra chữ triện thượng cổ đều đọc to tên cuốn sách, Nguyễn Dao Quang và Vương Bất Trì thì lộ vẻ hơi nghi hoặc."
+    },
+    "60": {
+      "issue": "Dịch từ '传承' thành 'di truyền' là sai nghĩa trong ngữ cảnh võ hiệp/tiên hiệp, phải là 'truyền thừa'.",
+      "suggestion": "《Đông Hoa Thanh Thư》 là một trong những truyền thừa của chi mạch Thanh Đế..."
+    },
+    "62": {
+      "issue": "Cụm 'sổ lam' và 'thước ngọc tím khói mây, một nhìn đã thấy' dịch cứng nhắc, lủng củng.",
+      "suggestion": "Bên cạnh cuốn sách màu xanh, thước ngọc tía bốc khói mây ngút ngàn, nhìn qua là biết ngay vật phẩm cấp bảo binh..."
+    },
+    "65": {
+      "issue": "Cụm 'truyền âm mật báo' không tự nhiên trong văn phong tiên hiệp, thường dùng 'truyền âm nhập mật'.",
+      "suggestion": "Giang Chỉ Vi và Nguyễn Ngọc Thư đều truyền âm nhập mật nói cho Mạnh Kỳ..."
+    },
+    "69": {
+      "issue": "Từ 'trận pháp' không có trong bản gốc (bản gốc là '屏障' - màn chắn/chướng bích).",
+      "suggestion": "...lại đánh thủng cả màn chắn của biệt phủ..."
+    },
+    "73": {
+      "issue": "Câu 'Vương đại công tử há phải kẻ danh không tương xứng thực?' hơi lủng củng và Hán Việt.",
+      "suggestion": "Vương đại công tử há phải là kẻ hư danh vô thực?"
+    }
+  }
+}

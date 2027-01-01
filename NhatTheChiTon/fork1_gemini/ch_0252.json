@@ -1,0 +1,69 @@
+{
+  "id": 252,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tên chương '琅嬛神音' (Lang嬛 Thần Âm -> Lang Hoàn Thần Âm). Chữ '嬛' ở đây đọc là 'huyên' hoặc 'hoàn', trong tên thư viện Lang Hoàn (琅嬛) thì phải dịch là Lang Hoàn.",
+      "suggestion": "Chương 103: Lang Hoàn Thần Âm"
+    },
+    "10": {
+      "issue": "Lỗi ngữ pháp/chính tả cụm từ '至此今日' (cho đến tận ngày nay) dịch thành 'đến tận ngày nay' nhưng bị lỗi chữ '至此今日' -> 'từ xưa đến nay' hoặc 'cho đến tận hôm nay'.",
+      "suggestion": "Tiếng quát tháo của Đại Thánh khắc vào thiên địa, trường cửu bất tuyệt, cho đến tận hôm nay?"
+    },
+    "11": {
+      "issue": "Lỗi chính tả tên binh khí: Kim Cốt Bang (phải là Kim Cô Băng / Kim Cô Bổng, trong bản dịch có chỗ đúng chỗ sai).",
+      "suggestion": "...cũng không thể nhìn rõ cảnh tượng gần Kim Cô Bổng, không hiểu rốt cuộc là tình trạng gì."
+    },
+    "13": {
+      "issue": "Lỗi sót chữ bẩn từ OCR '孟[长_风]文学奇' lọt vào đoạn tiếng Trung nhưng dịch giả dịch sót cụm 'từ việc Kim Cốt Bang phóng đại...' và sai tên binh khí.",
+      "suggestion": "“Sao ư?” Mạnh Kỳ tùy tiện đáp một câu, từ việc Kim Cô Bổng phóng đại đến mức này..."
+    },
+    "17": {
+      "issue": "Lỗi dấu câu: 'Với thực lực của chúng ta. Không nên...' dùng dấu chấm giữa câu.",
+      "suggestion": "Với thực lực của chúng ta, không nên tiến sâu hơn nữa..."
+    },
+    "18": {
+      "issue": "Dịch '黑洞自生' thành 'hắc lỗ tự sinh' là lạm dụng từ Hán Việt thô, nên dịch thuần Việt hoặc đúng nghĩa vật lý tiên hiệp là 'hố đen tự sinh'.",
+      "suggestion": "...bên trong nói không chừng còn có không gian sụp đổ, hố đen tự sinh..."
+    },
+    "26": {
+      "issue": "Dịch nhầm đại từ nhân xưng 'hắn' cho nhân vật yêu quái Bôn Ba Nhi Bá vốn là giống cái hoặc trung tính (và đoạn sau gọi là nó).",
+      "suggestion": "Lúc ấy, nó hai chân run rẩy..."
+    },
+    "31": {
+      "issue": "Lỗi dịch tên nhân vật Bôn Ba Nhi Bá thành 'Bằng Bô Nha', đồng thời cụm '深入之后说不得就有地方用上他' dịch sai nghĩa thành 'sau khi sâu thâm không thể nói ra'.",
+      "suggestion": "Bôn Ba Nhi Bá giận từ trong lòng sinh ra, “Hơn nữa tiểu tử kia có duyên với Phật môn, đi sâu vào rồi nói không chừng có chỗ phải dùng tới hắn..."
+    },
+    "33": {
+      "issue": "Câu tiếng Việt bị lủng củng và cụm 'ai biết nàng còn có ám khí tương tự hay không' bị dính liền vào câu trước do lỗi ngắt câu.",
+      "suggestion": "Hắn quan sát một lúc, quyết định giết trước thiếu nữ mặc y phục trắng váy trắng kia. Lúc giao thủ trước đó, ám khí nàng đánh ra đã khiến hắn bị thương nặng. Khi tiểu cô nương dùng kính kia không có mặt, nàng ta nguy hiểm hơn những người khác. Ai mà biết nàng ta còn ám khí tương tự hay không?"
+    },
+    "37": {
+      "issue": "Cụm 't对着后方半空劈出了紫殇' dịch thừa chữ 'nửa'.",
+      "suggestion": "“Không ổn!” Hắn nghĩ cũng không nghĩ, xoay phắt người chém ra Tử Thương về phía không trung phía sau."
+    },
+    "66": {
+      "issue": "Dịch sai và lủng củng đoạn 'nó tâm... thành đạt thân thể Đại Yêu thật, làm nên danh hiệu xứng đáng của Vua Bích Ba', đồng thời dùng sai tên riêng 'Bằng Bô Nha' thay vì 'Bôn Ba Nhi Bá', và sót một đoạn nguyên tác ('心中压制的欲望' bị lướt).",
+      "suggestion": "Bôn Ba Nhi Bá cơ thể như bị tiếng chim phượng hoàng ràng buộc, trong lúc cấp bách khó thể thoát ra, đối mặt với 'Lạc Hồng Trần', dục vọng bị đè nén trong lòng hắn bỗng bộc phát, muốn đi sâu vào trong, tìm kiếm binh khí của các đại thánh yêu vương, nhận lấy truyền thừa của bọn họ, tìm được bảo vật đan dược của phật môn, luyện thành đại yêu chân thân, quay về Bích Ba Đàm, làm một Bích Ba đại vương danh thực kỳ thật."
+    },
+    "68": {
+      "issue": "Dịch '强弩之末' (nỏ mạnh hết đà) thành 'ở giai đoạn cuối cùng của sức mạnh' nghe rất văn xuôi và lậm cấu trúc.",
+      "suggestion": "Khinh Ngữ đã là nỏ mạnh hết đà, không thể chém thủng giáp tỏa tử và vảy cá đen của Bôn Ba Nhi Bá."
+    },
+    "71": {
+      "issue": "Dịch '沧海' (thương hải / biển rộng) thành 'thái dương' là sai nghĩa.",
+      "suggestion": "Hoàng hoàng đường đường, thiên địa đảo điên, trường kiếm mở ra mọi sự trói buộc, vô ngã vô tướng, Thái Thượng Vong Tình, vượt qua biển rộng, băng qua núi cao, trực tiếp xuất hiện trước mặt Bôn Ba Nhi Bá."
+    },
+    "73": {
+      "issue": "Cụm '双眼欲赤' dịch là 'đôi mắt hắn sắp đỏ ngầu' không thuận miệng, '近在咫尺' ở câu sau dịch thừa chữ 'trong tấc'.",
+      "suggestion": "Đôi mắt hắn đỏ ngầu, há miệng phun ra một viên yêu đan đen kịt. Khác với Bán Bộ Ngoại Cảnh, viên yêu đan này đã ngưng tụ thành thực chất, chung quanh sóng nước cuồn cuộn, dẫn dắt thiên địa biến hóa, nội cảnh ngoại hiển!"
+    },
+    "74": {
+      "issue": "Dịch '第二更求' thành 'Bản thứ hai, cầu bình luận' là dịch thoát ý cẩu thả.",
+      "suggestion": "Cầu chương thứ hai / Cầu vé tháng phiếu bình chọn"
+    }
+  }
+}

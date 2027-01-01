@@ -1,0 +1,125 @@
+{
+  "id": 272,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "1": {
+      "issue": "Dùng 'Phong Thần Chưởng' là sai, bản gốc là '风神腿' (Phong Thần Cước).",
+      "suggestion": "Phong Thần Cước"
+    },
+    "4": {
+      "issue": "Cụm 'khi mới ra lò, đối mặt với biết bao hài xác chết trạng' dịch thoát ý, lủng củng và sai từ ('hài xác chết trạng').; 'bất biến thể xác chết' hoặc dịch thô 'biến thể xác chết', bản gốc là 尸变 (thi biến).; 'mải mải suy nghĩ' nghe không tự nhiên.",
+      "suggestion": "ngồi thừ người bên đống lửa"
+    },
+    "5": {
+      "issue": "'một mảnh tang thương' không phù hợp với cảnh tượng viện tích đổ nát do giao thủ.",
+      "suggestion": "hoang tàn bừa bãi"
+    },
+    "7": {
+      "issue": "Lỗi ngắt câu và dịch nghĩa đoạn cuối: 'một trận chiến kết thúc, có thể hủy thành đoạn giang.'; Cụm 'phạm vi ảnh hưởng không đến một phần mười phạm vi tác động của hắn' lặp từ và khó hiểu, bản gốc là 正常外景交手，波及范围是他影响范围的一成不到 (Giao thủ Ngoại Cảnh bình thường, phạm vi lan ra chưa đến một phần mười phạm vi uy hiếp của bản thân).",
+      "suggestion": "Giao thủ ở cấp độ Ngoại Cảnh bình thường, phạm vi dư chấn lan ra chưa đến một phần mười uy lực thật sự"
+    },
+    "8": {
+      "issue": "Dịch nhầm 'ông Côi', bản gốc là 崔先生 (Thôi tiên sinh).",
+      "suggestion": "Thôi tiên sinh"
+    },
+    "13": {
+      "issue": "Dịch 'hồn ác' ngược cấu trúc Hán Việt, và cụm 'bề ngoài giàu kinh nghiệm' không hợp văn cảnh trẻ tuổi.",
+      "suggestion": "lệ quỷ... ra vẻ từng trải"
+    },
+    "14": {
+      "issue": "Dùng dấu chấm sai quy cách giữa các vế câu tiếng Việt.",
+      "suggestion": ", không chỉ Mạnh Kỳ cảm thấy như vậy, Diêu tiểu quỷ với tư cách là một đạo sĩ nửa mùa cũng cảm thấy thế."
+    },
+    "16": {
+      "issue": "Lỗi dấu câu ngắt đoạn: 'Non phải Mạnh Kỳ hiện tại có thể唤醒... do đó, sự thật trước đó chứng minh rằng...'",
+      "suggestion": "Những thứ này không phải thứ mà Mạnh Kỳ hiện có thể đánh thức, cho nên sự việc vừa rồi đã chứng minh"
+    },
+    "20": {
+      "issue": "Dịch sai ‘活死人’ thành ‘Hỏa Tử Nhân’, và ‘不留活口’ thành ‘không để lại sống’.",
+      "suggestion": "Chỉ là bọn họ hành sự bí mật, ngoại mạo của “Hoạt Tử Nhân” lại có biến hóa, bình thường ra tay cũng cơ bản không để lại người sống, cho nên đến nay vẫn chưa bị vạch trần."
+    },
+    "23": {
+      "issue": "Lỗi đánh máy ‘truyền âm nhập mật đạo’.",
+      "suggestion": "Trên suốt đường đi, Diêu Tinh Lưu đều giữ im lặng, khi đã trèo vào trong thành, sắp chia tay, hắn mới truyền âm nhập mật: “Ngươi, ngươi là ‘Cuồng Dao’ Tô Mạnh phải không?”"
+    },
+    "25": {
+      "issue": "Dịch ngược trật tự tên gọi ‘刀狂’ (Dao Cuồng) trong khi từ điển đã khóa ‘狂刀’ là Cuồng Dao, hoặc nên giữ là Đao Cuồng cho thống nhất.",
+      "suggestion": "Vừa rồi Diêu Tiểu Quỷ không bỏ chạy khi lâm trận, Mạnh Kỳ đối với nhân phẩm của hắn khá yên tâm, thở dài một tiếng: “Đao Cuồng.”"
+    },
+    "30": {
+      "issue": "Dịch lạm dụng cấu trúc Hán ‘phương vị truyền thừa nào’.",
+      "suggestion": "“Lão Lý, kỳ ngộ mà Tiêu Nguyệt đạt được thuộc về truyền thừa phương nào?” Mạnh Kỳ đối với Tiêu Nguyệt chỉ mới lướt qua phần giới thiệu đại khái trong mật án, cụ thể không rõ."
+    },
+    "36": {
+      "issue": "Lỗi dịch sai ‘青绶官印’ (Thanh thụ quan ấn - ấn quan đai xanh) thành ‘thanh thú quan ấn’, và ‘直夜捕头’ (bổ đầu trực đêm) thành ‘bổ đầu trực ban đêm’.",
+      "suggestion": "“Thế à…” Mạnh Kỳ không hỏi thêm, sau khi trở về Lục Phiến Môn, trực tiếp lấy ra thanh thụ quan ấn của mình, kích phát quang mang xanh nhạt. Trấn áp được bổ đầu trực đêm, gọi Trịnh Tri Sự đến, để hắn lấy ra giấy và bút đặc biệt."
+    },
+    "37": {
+      "issue": "Dịch sai tên trận pháp ‘千里同船’ (Thiên lý đồng thuyền) thành ‘Thân Lý Đồng Thuyền’.",
+      "suggestion": "——“Thiên lý đồng thuyền”, trong khoảnh khắc đi được ngàn dặm. Nhưng chỉ giới hạn ở những vật phẩm đặc biệt..."
+    },
+    "38": {
+      "issue": "Dịch ‘老钟头’ thành ‘lão đầu họ Chung’ không mượt, và dịch nhầm ‘活死人’ thành ‘Hỏa Tử Nhân’.",
+      "suggestion": "“……Phải ra lệnh cho bốn châu lân cận và Giang Đông nghiêm phòng Lão Chung Tố với Ninh Châu Đại Hiệp. Một kẻ tính tình tàn nhẫn, một kẻ linh trí khuyết tật…” Mạnh Kỳ báo cáo toàn bộ chuyện tối nay, bao gồm cả chuyện Hoạt Tử Nhân của Sinh Tử Vô Thường Tông, chỉ là che giấu “Biến Thiên Kích Địa” của mình, nói thành là không kiểm soát được mà chịu phản phệ."
+    },
+    "39": {
+      "issue": "Dịch cứng cấu trúc ‘提高证实’ thành ‘tăng tính xác thực’ (thực ra là tăng mức độ chứng thực/tin cậy).",
+      "suggestion": "“Không có vấn đề gì chứ?” Mạnh Kỳ đưa công văn cho Lão Lý Đầu, để hắn phó ký, một là với tư cách người tham gia, tăng thêm sự xác thực, hai là chia sẻ một phần công lao cho hắn và Trịnh Tri Sự."
+    },
+    "40": {
+      "issue": "Dùng từ 'phụ ký' chưa thuần Việt và không tự nhiên trong văn phong hành chính võ hiệp.",
+      "suggestion": "ký tên phó bản hoặc ký tên phụ"
+    },
+    "41": {
+      "issue": "Dùng từ 'ký họa' không chính xác (ký họa là vẽ tranh), '画押' ở đây là điểm chỉ, ấn ký hoặc ký tên đóng dấu.",
+      "suggestion": "lập tức điểm chỉ"
+    },
+    "42": {
+      "issue": "Dùng cụm 'Lọt vào nội bộ tổ chức' nghe hiện đại và lậm phong cách tổ chức tội phạm hiện đại.",
+      "suggestion": "Gia nhập nội bộ tổ chức"
+    },
+    "43": {
+      "issue": "Lỗi chính tả tên họ '邱': đoạn trước dịch là 'Khâu', đoạn này lại dịch nhầm thành 'Kiều'.",
+      "suggestion": "điều tra nhà Khâu"
+    },
+    "44": {
+      "issue": "Lỗi chính tả tên địa danh '邺都': đoạn trước hoặc sau thường dịch là 'Nghi Đô', ở đây dịch 'Diệc Đô'.",
+      "suggestion": "một con đến từ Nghi Đô"
+    },
+    "45": {
+      "issue": "Cụm 'nhưng bọn họ chính là không nói' mang cấu trúc dịch sát tiếng Trung, chưa mượt.",
+      "suggestion": "nhưng bọn họ cứ ngậm miệng không nói"
+    },
+    "47": {
+      "issue": "Dùng từ 'nên bị' chưa thoát ý của '应该都被' (có lẽ đều đã bị).",
+      "suggestion": "thì có lẽ đã bị nhà Khâu xóa sạch"
+    },
+    "48": {
+      "issue": "Cụm 'vô phương' dịch từ '无妨' (không sao, không ngại gì) ở đây không hợp ngữ cảnh.",
+      "suggestion": "Không sao"
+    },
+    "51": {
+      "issue": "Dịch '口词' thành 'lời khai' thì được nhưng 'bổ đầu Cai' lại dịch sai từ '蔡捕头' (Thái bổ đầu / Cai vốn là họ khác).",
+      "suggestion": "nhìn thấy Thái bổ đầu rời khỏi thuyền nhà Khâu"
+    },
+    "54": {
+      "issue": "Từ '修炼' ở đây dùng cho tàu thuyền (tu thuyền/sửa chữa), dịch là 'tu luyện' là sai nghĩa.",
+      "suggestion": "đang ở xưởng thuyền sửa chữa"
+    },
+    "60": {
+      "issue": "Cụm 'nhân đêm khẩn hành' còn lậm cấu trúc Hán, chưa mượt.",
+      "suggestion": "nhân lúc đêm tối gấp rút lên đường"
+    },
+    "65": {
+      "issue": "Cụm 'tinh thần ngoại phóng mạnh mẽ' nghe giống văn bản dịch máy kỹ thuật.",
+      "suggestion": "cường đại tinh thần ngoại phóng / hoặc phóng thích tinh thần mạnh mẽ"
+    },
+    "73": {
+      "issue": "Cụm 'hít một hơi nhẹ' dịch ngược trật tự.",
+      "suggestion": "nhẹ hít một hơi"
+    }
+  }
+}

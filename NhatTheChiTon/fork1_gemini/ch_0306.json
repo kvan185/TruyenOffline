@@ -1,0 +1,121 @@
+{
+  "id": 306,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 28,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm tên '八臂天龙' (Bát Tí Thiên Long) thành Bát Tịch Thiên Long.",
+      "suggestion": "Bát Tí Thiên Long"
+    },
+    "5": {
+      "issue": "Dịch thô và cứng cụm '中小话事人' (các đại sự nhân/người quản sự vừa và nhỏ). Cụm 'hỏa binh' giữ nguyên Hán Việt nhưng ngữ cảnh này là nội chiến/tự tàn sát.",
+      "suggestion": "tự tàn sát với các thế lực quy mô vừa và nhỏ khác"
+    },
+    "8": {
+      "issue": "Câu 'ngươi vẫn còn não' mang văn phong ngôn ngữ mạng hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "ngươi vẫn còn chút khôn ngoan / ngươi vẫn có đầu óc"
+    },
+    "10": {
+      "issue": "Dịch từ '货' (hàng hóa, ở đây dùng ám chỉ người theo kiểu thân mật/suồng sã) thành 'đồ này' nghe mất chất kiếm hiệp.",
+      "suggestion": "tên này / tiểu tử này"
+    },
+    "12": {
+      "issue": "Bản dịch nhầm ý '最讨厌' (rất ghét/cực kỳ ghét) thành 'thích nhất'.",
+      "suggestion": "Ta cũng cực kỳ ghét!"
+    },
+    "16": {
+      "issue": "Dịch lủng củng cụm '金钟罩第八关也入门了，第八窍的相关穴道凝练了大半' -> 'Kim Chung Tráo quan thứ tám cũng nhập môn rồi, các huyệt đạo liên quan đến thứ tám khiếu...'",
+      "suggestion": "Kim Chung Tráo đệ bát quan cũng đã nhập môn, các huyệt đạo liên quan đến khiếu thứ tám đã ngưng luyện được hơn nửa."
+    },
+    "18": {
+      "issue": "Từ '小伙伴们' (các đồng đội / tiểu đồng bọn) dịch thành 'các bạn bè' nghe gượng gạo, văn nói hiện đại.",
+      "suggestion": "bằng hữu không thể lúc nào cũng ở bên nhau"
+    },
+    "19": {
+      "issue": "Cụm 'với chút cười' sai ngữ pháp tiếng Việt.",
+      "suggestion": "với nụ cười thoáng qua"
+    },
+    "20": {
+      "issue": "Từ '一本正经' dịch là 'chân thành' là lệch nghĩa, gốc nghĩa là 'ra điều nghiêm túc', 'vẻ mặt nghiêm trang'.",
+      "suggestion": "Đổi thành 'ra vẻ nghiêm trang' hoặc 'nghiêm túc'."
+    },
+    "23": {
+      "issue": "Câu '“卖”完简单粗暴的风格' lạm dụng chữ 'Bán' trong tiếng Trung (bán phong cách), dịch thô thành 'Bán xong phong cách' nghe rất cứng và tối nghĩa.",
+      "suggestion": "Dịch uyển chuyển hơn như: 'Vứt bỏ cái phong cách đơn giản thô bạo ấy đi...' hoặc 'Sau màn thể hiện phong cách đơn giản thô bạo...'"
+    },
+    "24": {
+      "issue": "Đoạn 'khi có cơ hội nhất định, nhất định phải đánh một trận cho chúng!' lặp từ 'nhất định' và cụm cuối 'cho chúng' không sát nghĩa 'bắt giò/đánh cho một trận' (暴揍一顿).",
+      "suggestion": "Sửa thành: 'có cơ hội nhất định phải cho một trận nên thân!'"
+    },
+    "31": {
+      "issue": "Giữ nguyên cụm Hán Việt 'đắc kỳ âm, nhi vị đắc kỳ thần' ở cuối câu thoại trong văn cảnh kiếm hiệp tiên hiệp không sai, nhưng vế trước 'kỹ thuật đàn' nghe hơi hiện đại.",
+      "suggestion": "Đổi 'kỹ thuật đàn' thành 'cầm nghệ' hoặc 'tiếng đàn'."
+    },
+    "40": {
+      "issue": "Từ 'bụng dè bỉu' nghe cứng và ngượng gạo.",
+      "suggestion": "Mạnh Kỳ thầm phỉ nhổ một câu..."
+    },
+    "41": {
+      "issue": "Dịch nhầm 北街 (Bắc Nhai/phố phía Bắc) thành 'Bắc Tuyền'.",
+      "suggestion": "Lang Vương trước đó chắc chắn ở phố Bắc..."
+    },
+    "43": {
+      "issue": "Dịch sai 捕头 (bộ đầu/đội trưởng bổ khoái) thành 'Bộc Đầu', và 青绶 (Thanh Thụy/dâyéo xanh) thành 'Thanh Thược'.",
+      "suggestion": "Ngày hôm sau, Thanh Thụy Bộ đầu Đại Phi mời..."
+    },
+    "45": {
+      "issue": "Dịch nhầm 代青绶 (Đại Thanh Thụy/đại nhân Thanh Thụy) thành 'Đại Thanh Thược', và câu hỏi 'is he from where/what background' thành 'người nhà ai'.",
+      "suggestion": "Đại nhân Thanh Thụy, không biết hắn có lai lịch ra sao? Các ngươi đã điều tra ra chưa?"
+    },
+    "47": {
+      "issue": "Tên người 邱非 dịch nhầm thành 'Tưu Phi', chuẩn xác phải là Khâu Phi.",
+      "suggestion": "...hẳn là đuổi theo Khâu Phi mà đến..."
+    },
+    "50": {
+      "issue": "Thiếu vế dịch hoặc dịch lỏng lẻo đoạn 'lão đồng hồ' (老钟头).",
+      "suggestion": "Có lẽ là vì cơ duyên rơi vào tay Lão Chung đầu, hắn rất coi trọng những tin tức liên quan,"
+    },
+    "53": {
+      "issue": "Lỗi dịch 捕头 và 青绶 giống câu 43.",
+      "suggestion": "Đại Phi với tư cách là Thanh Thụy Bộ đầu, nhìn theo hướng có tiếng, lập tức ngẩn người: 'Hóa ra là đích nữ nhà Nguyễn đến.'"
+    },
+    "61": {
+      "issue": "Dịch sai '阮夫人' (Phu nhân họ Nguyễn / mẹ của Nguyễn Ngọc Thư) thành 'Nữ Nguyễn', '来观锦水大潮，于大觉寺上了一炷香' thành 'đến xem trào lưu Cẩm Thủy... thắp một nhú hương', '琴心天生' dịch lầm thành 'tâm hồn đàn tranh sinh ra bẩm sinh', '阮女' dịch thành 'Nữ Nguyễn', '好事之徒' dịch thành 'kẻ lợi dụng'.",
+      "suggestion": "Sửa thành: 'Nghe nói khi Nguyễn phu nhân mang thai nàng, tới xem triều cường Cẩm Thủy, từng thắp một nén hương ở Đại Giác Tự, mới sinh ra thiên bẩm kiếm tâm/cầm tâm của nàng... (Giữ nguyên tên Nguyễn Ngọc Thư) ... Đại Phi cười ha hả, 'Nghe đồn Nguyễn gia tiểu thư có nhan sắc tuyệt thế Giang Đông... không lạ gì khi tin tức lan ra, lại có nhiều kẻ hiếu kỳ đến vây xem như thế.'"
+    },
+    "62": {
+      "issue": "Dịch sai '世家嫡女' (đích nữ thế gia) thành 'Thê nữ chính thống của thế gia'.",
+      "suggestion": "Sửa thành: 'Đích nữ thế gia không giống đệ tử các môn phái...'"
+    },
+    "63": {
+      "issue": "Dịch sai '必须入赘' (phải ở rể / nhập th赘) thành 'phải nạp thê'.",
+      "suggestion": "Sửa thành: '...muốn cưới Nguyễn Ngọc Thư, bắt buộc phải ở rể...'"
+    },
+    "64": {
+      "issue": "Dịch sai '阮女' (nữ tử nhà họ Nguyễn) thành 'Nữ Nguyễn', '琴艺' (nghệ thuật đánh đàn / cầm nghệ) thành 'nghệ thuật đàn tranh'.",
+      "suggestion": "Sửa thành: 'Đại Phi thở dài: \"Đại tiểu thư nhà họ Nguyễn danh tiếng vang dội khắp Giang Đông, cầm nghệ cũng được xưng tụng là vô song phàm tục...\"'"
+    },
+    "65": {
+      "issue": "Dịch sai '琴声' (tiếng đàn) thành 'tiếng tỳ bà'.",
+      "suggestion": "Sửa thành: '...vì ở Giang Đông mà chưa từng được nghe tiếng đàn.'"
+    },
+    "66": {
+      "issue": "Dịch sai '琴者' (người chơi đàn) thành 'nhạc công', '琴声' (tiếng đàn) thành 'tiếng tỳ bà'.",
+      "suggestion": "Sửa thành: 'Tưởng Hoành Xuyên lắc đầu: \"Đích nữ thế gia sao lại là kỹ nữ gảy đàn ở thanh lâu? Nếu không phải bạn bè thế giao, trong dịp riêng tư, sao lại dùng tiếng đàn để giải khuây cho người khác?\"'"
+    },
+    "67": {
+      "issue": "Dịch sai '琅嬛十二神音' (Lang Hoàn Thập Nhị Thần Âm) thành 'mười hai thần âm Lang Hoành'.",
+      "suggestion": "Sửa thành: '...được nghe Lang Hoàn Thập Nhị Thần Âm.'"
+    },
+    "68": {
+      "issue": "Dịch sai '琴艺' (cầm nghệ / kỹ nghệ đánh đàn) thành 'kỹ nghệ tỳ bà'.",
+      "suggestion": "Sửa thành: 'Cái này không còn tính là cầm nghệ bình thường nữa.'"
+    },
+    "70": {
+      "issue": "Dịch sai '世家嫡女' (đích nữ thế gia) thành 'thê nữ chính thống của thế gia'.",
+      "suggestion": "Sửa thành: '...đích nữ thế gia bình thường khó mà gặp được.'"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": 315,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'hán dũng' là lỗi gõ phì âm/sai nghĩa từ '悍勇' (hãn dũng: gan dạ, dũng mãnh).",
+      "suggestion": "dũng mãnh"
+    },
+    "6": {
+      "issue": "Cụm '乐多逼得' bị lỗi convert Hán Việt thành '乐多', nghĩa gốc là 'lại càng ép được' (更能/哪有).",
+      "suggestion": "càng ép không được"
+    },
+    "13": {
+      "issue": "Câu 'Vương Tư Viễn cầm kiếm sắt bất ngờ đâm ra' thiếu chữ 'thường' hoặc 'cây' cho mượt; cụm 'đọc' ở 'vừa khớp với mũi dao' là do lỗi OCR/convert từ '点' (điểm: chạm vào); 'lực mạnh kỳ lạ' chưa chuẩn văn phong võ hiệp.; Cụm 'phong thái dao' ở cuối câu không hợp nghĩa, phải là thế đao/đao thế.",
+      "suggestion": "đao thế"
+    },
+    "16": {
+      "issue": "Cụm 'Phong thái dao tan biến' sai từ 'dao' (đao) và 'phong thái' (thế đao).",
+      "suggestion": "Đao thế tiêu tan"
+    },
+    "20": {
+      "issue": "Từ 'phôi pha' dịch từ '浮躁' (nóng nảy, nôn nóng, xao động) là sai nghĩa.",
+      "suggestion": "Thiên Chi Thương trầm trọng khổng lồ, nhưng nhát đao này lại phô diễn trọn vẹn vẻ đẹp thanh linh, phiêu dật. Đao phong run rẩy, biến hóa không ngừng, mỗi lần biến đổi đều khiến người ta sinh lòng xao động, tựa như nhớ lại những chuyện cũ khó quên, khó mà bình phục được sóng gió trong lòng."
+    },
+    "22": {
+      "issue": "Cụm 'núi non sông núi' (山川河岳) lặp từ, cấu trúc Hán Việt 'sông núi' đứng cạnh 'núi non'.",
+      "suggestion": "Nếu không có bất trắc, cảnh giới tâm tính của Mạnh Kỳ hiện ra sơn xuyên hà nhạc, thế cục trời đất, chúng rải rác như sao, ẩn chứa quy luật, cả người như được nâng cao lên hư không, nhìn xuống vạn vật."
+    },
+    "34": {
+      "issue": "Thiếu giới từ trong phép so sánh 'như lá cây trong gió cuồng'.",
+      "suggestion": "Vương Tư Viễn lại giơ tay, không lộ vẻ gì, một kiếm, lấy công thay thủ, xuyên thủng từng lớp khí lưu, như chiếc lá trong cuồng phong, giống con cá giữa dòng xiết, ung dung xuyên qua khe hở mà người thường không thể nắm bắt, đâm vào cổ tay Mạnh Kỳ."
+    },
+    "37": {
+      "issue": "Cụm 'đang đọc sách bằng ngón tay' (指读后进) dịch sai, '指读' là chỉ dạy, chỉ điểm, '后进' là vãn bối, người đi sau.",
+      "suggestion": "Ba chiêu qua, Vương Tư Viễn đều lấy công thay thủ, ép Mạnh Kỳ buộc phải từ bỏ biến hóa, từ bỏ \"câu chuyện\" tiếp theo, dáng vẻ như thong dong, tựa như đang chỉ điểm vãn bối, như thể đã nhìn thấu mọi suy nghĩ của hắn, quả là đối thủ đáng sợ!"
+    },
+    "38": {
+      "issue": "Thiếu từ trong cụm 'trong lòng nảy sinh nhiều ý nghĩ' (心诸多想法浮现).",
+      "suggestion": "Mạnh Kỳ là người không chịu thua, đối mặt với tình cảnh này, không hề nản lòng, trong lòng hiện lên vô số ý nghĩ:"
+    },
+    "48": {
+      "issue": "Dùng từ 'dầu nhiên' là lạm dụng âm Hán Việt không tự nhiên.",
+      "suggestion": "tự nhiên vung ra / bỗng nhiên tung ra"
+    },
+    "49": {
+      "issue": "Cụm 'cho ăn chiêu' là dịch thô từ 喂招 (luyện chiêu/đối luyện).",
+      "suggestion": "được Hoàng Phủ Đào luyện chiêu cùng tại Chân Võ Nghi Trủng"
+    },
+    "56": {
+      "issue": "Cấu trúc 'Mạnh Kỳ trường đao ngang' bị thiếu động từ, câu cứng.",
+      "suggestion": "Mạnh Kỳ hoành đao trước ngực, một tiếng “keng” chặn đứng Tam Tư."
+    },
+    "58": {
+      "issue": "Lỗi lọt tiếng Trung/chính tả '其的'.",
+      "suggestion": "hết sức hấp thu dưỡng chất từ đó."
+    },
+    "63": {
+      "issue": "Cụm 'có tài năng tương đồng kỳ lạ' dịch chưa chuẩn '有异曲同工之妙' (có sự tương đồng kỳ diệu / có cùng một vẻ đẹp diệu kỳ).",
+      "suggestion": "Kiếm này có diệu dụng tương đồng kỳ lạ với chỉ Quy Nhất!"
+    },
+    "66": {
+      "issue": "Dùng từ 'tin tâm' là Hán Việt nửa vời, ngữ cảnh này nên dùng 'lòng tin' hoặc 'tự tin'.",
+      "suggestion": "Chẳng lẽ hắn đã mất đi lòng tin ép Vương Tư Viễn phải hồi phòng một chiêu, nên đành tìm kiếm thu hoạch khác?"
+    },
+    "69": {
+      "issue": "Lỗi đánh máy '读向圆心' -> 'đọc hướng' sai nghĩa với 'đâm thẳng vào tâm'.",
+      "suggestion": "Vương Tư Viễn giơ tay một kiếm, đâm thẳng vào tâm hình tròn, bất luận biến hóa thế nào..."
+    },
+    "74": {
+      "issue": "Dùng 'khí dao' lặp cọc, đoạn cuối 'sông chảy gầm gừ làm dậy sóng biển khổng lồ' không chính xác với ngữ cảnh sông nước bình thường (滔天浪潮: sóng ngập trời).",
+      "suggestion": "Sau khi đao khí bùng phát, bầu trời bỗng chốc tối sầm, vô số tia điện màu bạc đan xen thành đao khí, như rồng như rắn chém về phía Vương Tư Viễn, dòng sông bên cạnh ầm ầm nổi lên những con sóng ngập trời."
+    }
+  }
+}

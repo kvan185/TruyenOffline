@@ -1,0 +1,97 @@
+{
+  "id": 294,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "2": {
+      "issue": "Dịch cụm từ '有如斯伟力' là 'uy lực kinh thiên' là hơi quá đà so với bản gốc (chỉ mang nghĩa 'có uy lực lớn thế này').",
+      "suggestion": "Quả không hổ danh Phật Tiền Thanh Đăng, dù đã hư hại, vẫn có uy lực lớn nhường này."
+    },
+    "5": {
+      "issue": "Dùng từ 'ý nghĩa quang minh ấm áp vẫn rưới xuống thân' chưa mượt và sát nghĩa, 'ý nghĩa' là do dịch máy từ 意 (vẻ, luồng, ánh sáng/hơi ấm).",
+      "suggestion": "nhưng luồng ánh sáng ấm áp ấy vẫn bao phủ lấy thân, trong khoảnh khắc ngắn ngủi, âm khí không thể lan tràn tái sinh."
+    },
+    "6": {
+      "issue": "Dịch '拾起脚步之物' thành 'nhặt lên vật rơi dưới chân' chưa chuẩn xác (vật rơi cạnh chân/vật dưới chân).",
+      "suggestion": "“Đây là…” Mạnh Kỳ nhặt lên vật rơi ngay dưới chân."
+    },
+    "7": {
+      "issue": "Lỗi dịch '触手温润' (chạm vào ôn nhuận/mát mẻ mịn màng) thành 'mát mẻ', và '雷痕' (vết sấm sét) thành 'vết sẹo sấm'.",
+      "suggestion": "Đó là một khối ngọc bội màu xanh, chạm vào ôn nhuận, chưa bị âm khí xâm nhiễm, trên đó có khắc vài đạo lôi ngân, cả mặt trước lẫn mặt sau đều có văn tự."
+    },
+    "9": {
+      "issue": "Lỗi chính tả 'cây cung cổ' (nguyên tác 古琴 là cổ cầm), 'bẽo nhợt' (lẽ ra là bệo nhợt hoặc tái nhợt), và lọt tiếng Anh 'Cảnh Nữ Hư Hồn' (phải là Thiện Nữ U Hồn).",
+      "suggestion": "Nàng Nguyễn Ngọc Thư lại ôm chặt lấy cổ cầm, khuôn mặt tái nhợt, mái tóc đen xõa tung, trong nét thanh tú lại phảng phất vẻ u ám, càng mang đến cảm giác giống như trong Thiện Nữ U Hồn."
+    },
+    "10": {
+      "issue": "Lỗi dịch '望将过来' (nhìn sang đây) thành 'nhìn giặc qua đây'.",
+      "suggestion": "Nàng vừa tấu khúc “Phượng Minh Cửu Thiên”, tinh lực hao tổn, thấy Mạnh Kỳ nhìn sang, vẫn chưa lên tiếng mà chỉ lắc đầu, ý bảo mình không biết “Cửu Thần Trang”, cũng chẳng rõ Hoàng Phủ Tháo là ai."
+    },
+    "12": {
+      "issue": "Dịch '雷神传承' là 'Thần Lôi' ngược thứ tự gốc, và '助他解脱' là giúp hắn siêu thoát/giải thoát thay vì 'giúp hắn giải thoát' cũng ổn nhưng có thể mượt hơn.",
+      "suggestion": "“Hắn có được một phần truyền thừa của Lôi Thần, đạo thống để lại hẳn cũng liên quan đến chuyện này, đây không chỉ là nhiệm vụ, mà còn là cơ duyên.”"
+    },
+    "16": {
+      "issue": "Lỗi ngắt câu sai dấu chấm giữa câu ('...manh mối do Chân Võ Đại Đế để lại. Rời khỏi lăng mộ.'), và cụm 'Mấy lúc trước' chưa chuẩn.",
+      "suggestion": "“Vừa rồi ác quỷ đã chịu ảnh hưởng từ Phật Tiền Thanh Đăng mà lùi vào trong mộ thất, chúng ta phải thừa lúc nó và đám hoài thi ngoại cảnh chưa thoát khỏi ảnh hưởng, nhanh chóng tìm ra manh mối do Chân Võ Đại Đế để lại rồi rời khỏi lăng mộ.”"
+    },
+    "18": {
+      "issue": "Lỗi dịch '化生为死的改变' (sự biến đổi từ sinh thành tử) thành 'hóa sinh thành chết', và '没有胃口' (không có tâm trạng/chán ngán) thành 'mất khẩu vị'.",
+      "suggestion": "“Sớm hoàn thành nhiệm vụ.” Trên gương mặt lãnh diễm của Nguyễn Ngọc Thư lộ ra vẻ chán ghét. Sự biến đổi từ sinh thành tử cùng đủ loại tình trạng trong lăng mộ khiến nàng cảm thấy không thích ứng, chẳng có tâm trạng gì."
+    },
+    "19": {
+      "issue": "Lỗi dấu câu ngắt quãng ('深托著青灯，提着天之伤。走到了...').",
+      "suggestion": "“Được.” Mạnh Kỳ nâng cao thanh đăng, xách theo Thiên Chi Thương, bước đến cửa chủ mộ thất, nhìn chằm chằm cánh cửa đá đen kịt rồi hít sâu một hơi, trong lòng dâng lên cảm giác kích động như đang chứng kiến lịch sử và truy ngược thời thượng cổ."
+    },
+    "38": {
+      "issue": "Dịch lặp từ và cứng nhắc: 'vết sét sấm' và 'Thần Sấm' chưa chuẩn.",
+      "suggestion": "Đổi 'Thần Sấm' thành 'Lôi Thần', 'vết sét sấm' thành 'vết lôi ngân' hoặc 'vết sét'."
+    },
+    "40": {
+      "issue": "Cụm 'người thừa kế di truyền' nghe đậm chất sinh học/hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "người nhận được truyền thừa của Thần Lôi"
+    },
+    "47": {
+      "issue": "Dịch '意像之画' thành 'tranh tượng hình' chưa chính xác nghĩa văn học (ý tượng/ý cảnh), và 'ý nghĩa thật' sai nghĩa của '真意' (chân ý).",
+      "suggestion": "Tất cả chúng đều là tranh về ý tượng, không chứa đựng chân ý."
+    },
+    "49": {
+      "issue": "Cụm 'trông như thường ngày' dịch từ '正正常常' là chưa chuẩn trong bối cảnh lăng mộ cổ.",
+      "suggestion": "Nó bình thường, hơi mang tử khí, vô cùng ngay ngắn..."
+    },
+    "54": {
+      "issue": "Cụm 'lấy lý do gì' dịch thoát ý nhưng hơi lủng củng và văn phong bị hiện đại hóa.",
+      "suggestion": "dựa vào đâu mà có thể sống đến bây giờ?"
+    },
+    "61": {
+      "issue": "Cụm 'đối với lời đề nghị của bọn họ không tỏ thái độ' lậm cấu trúc Hán.",
+      "suggestion": "Nguyễn Ngọc Thư nhìn đàn cổ, không tỏ ý kiến gì trước đề nghị của bọn họ..."
+    },
+    "63": {
+      "issue": "Cụm 'một con Long Tinh Nguyên Đồng' sai trật tự từ (nguyên bản là 元铜龙精 - Nguyên Đồng Long Tinh).",
+      "suggestion": "Mạnh Kỳ vượt qua một con Nguyên Đồng Long Tinh, cùng lúc với Giang Chỉ Vi bước đến ngay trước quan tài."
+    },
+    "65": {
+      "issue": "Từ 'tích thế' giữ nguyên âm Hán Việt cứng nhắc.",
+      "suggestion": "Hai người liếc nhìn nhau, Giang Chỉ Vi thủ thế nâng kiếm..."
+    },
+    "71": {
+      "issue": "Câu dịch 'bất luận có biến hóa gì đi nữa, sự trống rỗng trước mắt cũng khiến bọn họ kinh ngạc' chưa mượt và thoát ý.",
+      "suggestion": "“Chuyện này...” Hai người cùng chấn động, rõ ràng nói là táng Nhất Thế Chi Thân ở đây, dù có xảy ra biến cố gì đi nữa, sự trống rỗng trước mắt vẫn khiến bọn họ kinh ngạc hơn cả!"
+    },
+    "75": {
+      "issue": "Lỗi chính tả 'tán dịch' (phải là tán dật 散逸).",
+      "suggestion": "Quả thực không đúng, nếu thật sự có Nhất Thế Chi Thân ở đây, sau khi chết khí tức tán dật, ắt phải để lại dấu vết khó xóa nhòa bên trong quan tài..."
+    },
+    "76": {
+      "issue": "Danh xưng 'Thần Lôi' bị dịch ngược thứ tự so với nguyên tác '雷神' (Lôi Thần).",
+      "suggestion": "“Cũng có nghĩa là, Chân Võ Đại Đế xây dựng xong lăng tẩm, chuẩn bị tọa hóa tại đây, khi táng Nhất Thế Chi Thân, bỗng nhiên phiêu nhiên rời đi, thậm chí còn chưa vào quan tài, ác niệm vì thế không có vật chết thay ư?” Mạnh Kỳ nhíu mày nói, “Thảo nào Lôi Thần tâm linh dao động, khí tức ngoại tiết!”"
+    },
+    "81": {
+      "issue": "Tên riêng '真武' trong ngữ cảnh này không nên dịch là 'chân Võ Đại Đế' mà phải giữ theo từ điển hoặc dịch thuần theo bản gốc là Chân Võ, ngoài ra từ '陨落' nghĩa là vẫn lạc (ngã xuống/陨落), dùng từ 'diệt vong' chưa sát nghĩa tiên hiệp.",
+      "suggestion": "“Bí ẩn Chân Võ vẫn lạc bước thứ hai: Tìm kiếm Huyền Vũ bội.”"
+    }
+  }
+}

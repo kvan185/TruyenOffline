@@ -1,0 +1,73 @@
+{
+  "id": 275,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 1,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Tự nhiên thêm từ 'tự như tạc bằng gỗ' trong khi bản gốc chỉ là 'tựa như điêu khắc' (宛如雕刻), không có chữ 'mộc' (木).",
+      "suggestion": "Ở cửa cầu thang tầng bốn, một lão giả hình mạo đặc dị đang đứng đó. Tóc ông ta hoa râm, hai cánh tay dài vượt xa người thường, buông thõng chạm đến đầu gối, tựa như khỉ vượn, hai bàn tay xương khớp rõ ràng, tựa như được điêu khắc."
+    },
+    "11": {
+      "issue": "Từ 'lạch cạch lạch cạch' (được dịch từ '蹬蹬蹬') thường dùng cho tiếng gõ cửa hoặc giày cao gót, không phù hợp tiếng bước chân lùi mạnh làm thủng sàn nhà của cao thủ.",
+      "suggestion": "Dưới tác dụng kép của Bất Tử Ấn Pháp và Âm Dương Tam Hợp đao chiêu, cùng với trọng lượng đáng sợ của “Thiên Chi Thương”, cương khí hộ thể của lão giả bị phá vỡ, cả người như bị một đôi bàn tay lớn đẩy, lùi liền mấy bước đến mép tường, mỗi bước lùi, sàn nhà đều bị giẫm thủng một lỗ."
+    },
+    "20": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Bản dịch dùng 'pháp kiếm' cho CN '刀法' (đao pháp), dẫn đến lỗi sai vũ khí vì Tô Mạnh và Thanh Dư dùng đao chứ không phải kiếm.",
+      "suggestion": "Đổi 'pháp kiếm' thành 'đao pháp'."
+    },
+    "30": {
+      "issue": "Dịch '九窍高手' thành 'cao thủ Cửu Hào' là sai thuật ngữ cảnh giới, phải là Cửu Khiếu.",
+      "suggestion": "Đổi 'Cửu Hào' thành 'Cửu Khiếu'."
+    },
+    "34": {
+      "issue": "Dịch '九窍之前' thành 'Trước khi Cửu Hào khai mở' mắc lỗi tương tự dòng 30.",
+      "suggestion": "Đổi 'Cửu Hào' thành 'Cửu Khiếu'."
+    },
+    "35": {
+      "issue": "Cụm 'với môi trường bên kia' nghe rất cứng và gượng gạo, chưa thoát ý 'với phương môi trường/thiên địa đó'.",
+      "suggestion": "Đổi thành 'với môi trường xung quanh' hoặc 'với phiến thiên địa đó'."
+    },
+    "39": {
+      "issue": "Cụm 'thanh khiếu một tiếng' dịch từ '清啸一声' nhưng dùng từ 'thanh khiếu' nghe tối nghĩa và không thuần Việt.",
+      "suggestion": "Đổi thành 'thét dài một tiếng' hoặc 'hét lên một tiếng thanh thúy'."
+    },
+    "44": {
+      "issue": "Cụm 'có thể thấy một dấu hiệu!' dịch thô, tối nghĩa so với ngữ cảnh '可见一斑' (thấy đốm sáng qua ống, ý chỉ thấy rõ một phần bản chất).",
+      "suggestion": "Cực Quang Điện Kiếm, quả đúng là danh bất hư truyền!"
+    },
+    "50": {
+      "issue": "Dịch 'suýt chút nữa đã không đỡ được' mâu thuẫn với vế sau '险险挡住了' (hiểm hiểm/suýt sao mà đỡ được, nghĩa là ĐÃ đỡ được nhưng rất hiểm nghèo).",
+      "suggestion": "Đây là lần đầu tiên Mạnh Kỳ rút đao kể từ khi xông vào Anh Hùng Lâu, suýt chút nữa đã không kịp đỡ điện kiếm của Tiêu Trấn Hải."
+    },
+    "55": {
+      "issue": "Lỗi gõ sai chính tả 'đồng với việc'.",
+      "suggestion": "Tiêu Trấn Hải mượn lực phản hồi của trường kiếm, chuẩn bị xuất chiêu lần nữa, một kiếm nhanh hơn một kiếm, không cho “Cuồng Đao” thời gian thở dốc, nhưng cổ tay hắn vừa động, liền thấy trường đao hình dáng kỳ dị của Tô Mạnh chém xiên tới, nếu hắn theo dự định ban đầu vung kiếm, chẳng khác nào tự dâng cổ tay cho đao phong."
+    },
+    "59": {
+      "issue": "Cụm 'tranh công' không phù hợp ngữ cảnh võ hiệp (抢攻 ở đây là chủ động tấn công, cướp tiên cơ).",
+      "suggestion": "Mạnh Kỳ tâm như gương sáng, phản chiếu dòng chân khí lưu động cùng phản ứng cơ bắp của Tiêu Trấn Hải, xuất phát từ quy luật bất biến và cảnh giới cao thâm ẩn chứa trong Độc Cô Cửu Kiếm, lấy đao phá kiếm, chiêu chiêu hậu phát mà tiên phát, chiêu chiêu cướp công."
+    },
+    "60": {
+      "issue": "Chữ 'cận âm' dịch chưa chính xác nghĩa gốc '快剑近音' (gần đạt đến kiếm nhanh / tiệm cận kiếm nhanh).",
+      "suggestion": "Ngươi chẳng phải là người tiệm cận kiếm nhanh sao?"
+    },
+    "64": {
+      "issue": "Cụm '扬长而过' dịch là 'dương dương tự đắc' chưa sát nghĩa, từ này chỉ việc nghênh ngang, phất phơ lướt qua.",
+      "suggestion": "trơ mắt nhìn “Cuồng Đao” Tô Mạnh nghênh ngang lướt qua, bước lên bậc thềm."
+    },
+    "66": {
+      "issue": "Từ '沮丧' dịch là 'uất ức' chưa chuẩn, nghĩa chính xác là chán nản, thất vọng.",
+      "suggestion": "Thất vọng, chán nản, đau khổ, tất cả đều có đủ."
+    },
+    "68": {
+      "issue": "Cụm '一个少有奇遇的江湖散修' (một tán tu giang hồ ít có kỳ ngộ) bị dịch ngược thành 'hiếm có kỳ ngộ' (nhiều kỳ ngộ).",
+      "suggestion": "Tiếc thay, hắn chỉ là một tán tu giang hồ ít có cơ duyên kỳ ngộ, nếu không, đến giờ cũng chẳng đến nỗi chưa phá vỡ sinh tử huyền quan."
+    }
+  }
+}

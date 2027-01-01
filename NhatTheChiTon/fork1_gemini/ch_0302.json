@@ -1,0 +1,105 @@
+{
+  "id": 302,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "3": {
+      "issue": "Đại từ nhân xưng nhảy ngôi từ 'mình' sang 'ta' không đồng nhất (sau lưng người ta mà dịch là 'quay lưng lại với ta')",
+      "suggestion": "Người sống sót nhìn vị bạch y kiếm khách vẫn quay lưng về phía mình, không dám làm càn..."
+    },
+    "6": {
+      "issue": "Dịch sai từ '火并' (hỏa tính/thanh trừng nội bộ) thành 'hỏa đồng'",
+      "suggestion": "Xà Vương sao lại chọn đúng lúc này để thanh trừng nội bộ?"
+    },
+    "10": {
+      "issue": "Dịch '北街' thành 'Bắc Tề' và '无理' vô lý",
+      "suggestion": "Bắc Nhai nhập Cẩm Thủy..."
+    },
+    "13": {
+      "issue": "Lỗi nhảy ngôi đại từ và dịch sai tên riêng (Không Văn thay vì Lịch Hành Không)",
+      "suggestion": "Không còn ánh kiếm sắc bén phản chiếu, trong mắt Lịch Hành Không, Mạnh Kỳ..."
+    },
+    "14": {
+      "issue": "Lỗi lộn nhân vật (Không Văn) và dịch sai tên địa danh (Đường Bắc thành Bắc Tề)",
+      "suggestion": "Lịch Hành Không dựa vào Tưởng Hoành Xuyên để đứng dậy, cười khổ nói: 'Bắc Nhai ngày nào cũng có biến động...'"
+    },
+    "15": {
+      "issue": "Dịch nhầm địa danh Bắc Tề",
+      "suggestion": "'Đây là chuyện thường ngày ở Bắc Nhai, ta hỏi là hiện tượng bất thường.'"
+    },
+    "18": {
+      "issue": "Dịch sai '火并' thành 'hỏa đồng'",
+      "suggestion": "Tưởng Hoành Xuyên đứng khoanh tay bên cạnh, ra dáng tiểu đồng tiêu chuẩn, Mạnh Kỳ khóe môi mang theo chút ý cười nói: 'Xà Vương muốn thanh trừng nội bộ, liên tục đến viện sát thủ chẳng phải rất bình thường sao?'"
+    },
+    "20": {
+      "issue": "Dịch '站得笔直' thành 'đứng thẳng đứng' nghe lủng củng, lậm cấu trúc.",
+      "suggestion": "đứng thẳng tắp."
+    },
+    "21": {
+      "issue": "Dịch sai '北街' (Bắc Nhai) thành 'Bắc Tuyền'.",
+      "suggestion": "dựa vào đặc thù của Bắc Nhai để thu thập tin tức"
+    },
+    "22": {
+      "issue": "Dịch sai '北街' thành 'Bắc Tuyền'.",
+      "suggestion": "“Người thường? Bắc Nhai sao lại có người thường?”"
+    },
+    "24": {
+      "issue": "Dịch sai '北街' thành 'Bắc Tuyền'. Lỗi lặp từ 'bất thường'.",
+      "suggestion": "“Đều bình thường. Ở Bắc Nhai, tin tức tức là tiền bạc, tiền bạc không có gì bất thường. Việc truyền bá tin tức tự nhiên cũng chẳng có gì lạ.”"
+    },
+    "29": {
+      "issue": "Câu văn dài, dịch '韩三娘子' thành 'Hàn Tam Nương' (thiếu chữ Tử), vế sau lủng củng.",
+      "suggestion": "“Ừm, viện của sát thủ chắc chắn có địa đạo. Khi chúng ta không biết rõ Lang Vương trốn ở đâu mà liều lĩnh xông vào, chỉ khiến hắn giật mình bỏ chạy, chi bằng tìm Xà Vương trước. Nhưng ta cảm thấy bên phía Hàn Tam Nương tử có khả năng cao hơn, rốt cuộc Xà Vương liên tục đến viện sát thủ có rất nhiều cách giải thích.”"
+    },
+    "34": {
+      "issue": "Dịch '十几年' (mười mấy năm) thành 'mấy chục năm' là sai số lượng. '非是易于' dịch thoát ý nhưng hơi cứng.",
+      "suggestion": "Lệ Hành Không dù lăn lộn giang hồ hơn chục năm... không phải dễ đối phó"
+    },
+    "38": {
+      "issue": "Lỗi nhảy đại từ nhân xưng/tên riêng: 'Không Văn' lọt vào đoạn của Mạnh Kỳ và Lệ Hành Không. Dịch '蛇王' thành 'Vua Rắn' không nhất quán với các đoạn khác.",
+      "suggestion": "Kiêu ngạo ập tới mặt, Lệ Hành Không nhất thời không nói nên lời, đúng vậy, Xà Vương quá già..."
+    },
+    "40": {
+      "issue": "Dịch nhầm tên nhân vật 厉行空 (Lệ Hành Không) thành Không Văn, và cụm 'thở một hơi thở' chưa mượt.; Dịch sai '龙潭虎穴' (Long Đàm Hổ Huyệt) thành 'Long Đàm Hổ Hụ'.",
+      "suggestion": "xem Long Đàm Hổ Huyệt chẳng ra gì"
+    },
+    "41": {
+      "issue": "Cụm '这名强横九窍，比靠药物晋升上来的强了不知多少' dịch thoát ý nhưng 'ngang ngược' cho '强横' ở đây chưa chuẩn nghĩa (cường hãn/mạnh mẽ phù hợp hơn).",
+      "suggestion": "Ngoài ra còn có ‘Tu La Chưởng’, một cường giả Cửu Khổng cường hãn, mạnh hơn những kẻ dựa vào dược vật thăng cấp không biết bao nhiêu lần…"
+    },
+    "43": {
+      "issue": "Dịch '北街' (Bắc Nhai) thành 'Bắc Tuyền' và lỗi nhầm ngôi đại từ ở vế cuối.",
+      "suggestion": "Ngươi hãy lan truyền chuyện bị tập kích, để cả Bắc Nhai đều biết ngươi và Xà Vương đã nước lửa không dung, bất cứ lúc nào cũng có thể báo thù hắn."
+    },
+    "47": {
+      "issue": "Dịch '北街' (Bắc Nhai) thành 'Bắc Tuyền'.",
+      "suggestion": "Trại của Xà Vương nằm ở đoạn giữa Bắc Nhai, chiếm diện tích cực rộng, bố cục phức tạp."
+    },
+    "50": {
+      "issue": "Cụm '气质干练' dịch là 'khéo léo' chưa chính xác (năng lực, gọn gàng, tháo vát). Cụm '白衣风流' dịch là 'kiếm trắng' là sai nghĩa.",
+      "suggestion": "Sau một lúc, một người đàn ông trung niên khí chất tháo vát mở cánh cửa nhỏ ra, vừa định nói, bất chợt nhìn thấy vị kiếm khách bạch y phong lưu, khuôn mặt lạnh lùng, cùng với kẻ đi theo hắn: “Chuyện này là sao?”"
+    },
+    "53": {
+      "issue": "Đại từ bị nhảy ngôi 'ta đều tin tưởng' trong khi đây là nội dung thôi miên nhân vật kia tự nói/nghĩ.",
+      "suggestion": "Mỗi lời hắn nói, bản thân đều từ tận đáy lòng tin tưởng: “Được. Ngươi là người họ mời đến giúp.”"
+    },
+    "54": {
+      "issue": "Dịch '韩三娘子' thành 'Hàn Tam Nương' (tên đã khóa yêu cầu giữ nguyên, nhưng chữ 子 là chỉ tiểu thư/nương tử nhà họ Hàn hoặc gọi thân mật). Và 'công cốc' hơi văn nói hiện đại.",
+      "suggestion": "“Lệ Hành Không âm thầm đầu hàng Hàn Tam Nương tử, chúng ta thất bại trong gang tấc.”"
+    },
+    "55": {
+      "issue": "Dịch '干练男子' (nam tử tháo vát/gọn gàng) thành 'Người đàn ông dứt khoát' và dịch '闻言' thành 'nghe lời' là sai.",
+      "suggestion": "“Thật vậy sao, ta sẽ dẫn các ngươi đi gặp hộ pháp.” Người đàn ông tháo vát nghe vậy cả kinh."
+    },
+    "57": {
+      "issue": "Lỗi chính tả tiếng Việt có dấu ngã/hỏi ở từ 'rực rỡ' và 'tỉa móng tay' (trong văn bản gốc là '修剪著指甲', '泛著灿烂').",
+      "suggestion": "trong sảnh, vài tên sát thủ nấp ở góc tối, nam nhân cao gầy tóc vàng ngồi ở ghế đầu bên trái, hai tay giấu trong tay áo, chính là “Tu La Chưởng”. Đối diện hắn, một thanh niên đang tỉa móng tay, trên mặt luôn nở nụ cười rực rỡ, lại là “Độc Thủ La Hán”."
+    },
+    "59": {
+      "issue": "Dịch nhầm tên riêng '岳谷' (Nhạc Cốc) thành 'Uyết Cốc'.",
+      "suggestion": "“Đó là người trợ giúp do Nhạc Cốc mời.” Người đàn ông tháo vát trả lời “thật thà”."
+    }
+  }
+}

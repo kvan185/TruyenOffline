@@ -1,0 +1,45 @@
+{
+  "id": 312,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'cô cô' chưa chính xác với quan hệ '姑婆婆' (cô tổ mẫu / chị em gái của ông nội/bà nội, tức là bà cô họ).",
+      "suggestion": "bà cô"
+    },
+    "7": {
+      "issue": "Dịch cụm '不该如此失态' thành 'không hề được thất thái như vậy' là sai ngữ pháp và cấu trúc Việt.; Dịch '紫薇星主' thành 'Văn Khúc Tinh Chủ' là sai tên riêng đã khóa ('文曲星君' = Văn Khúc Tinh Quân, '紫薇星主' = Tử Vi Tinh Chủ). Ở đây nguyên tác là 文曲星君.",
+      "suggestion": "Văn Khúc Tinh Quân"
+    },
+    "9": {
+      "issue": "Cụm '一网打尽' dịch là 'một lưới đánh bắt' nghe rất cứng và Hán Việt.",
+      "suggestion": "một mẻ bắt gọn"
+    },
+    "16": {
+      "issue": "Dịch '老钟头' thành 'lão đầu' là bỏ sót từ, nguyên văn là lão Chung đầu.",
+      "suggestion": "lão Chung đầu"
+    },
+    "17": {
+      "issue": "Dịch '老钟头' thành 'lão đầu' tương tự câu 16.",
+      "suggestion": "lão Chung đầu"
+    },
+    "20": {
+      "issue": "Dịch '老钟头' thành 'lão đầu' là thiếu mất biệt hiệu 'lão Chung đầu'.",
+      "suggestion": "Ngươi ý nói, phía lão Chung đầu kia có một cường giả Ngoại Cảnh?"
+    },
+    "28": {
+      "issue": "Dịch '老钟头' thành 'lão đầu' là thiếu tên nhân vật.",
+      "suggestion": "Không chỉ ta biết, Chỉ Vi cũng biết, Ngọc Thư cũng biết, nếu không sẽ không dám mạo hiểm đối phó lão Chung đầu……"
+    },
+    "32": {
+      "issue": "Dịch '北街' thành 'Bắc Tuyền' là sai địa danh.",
+      "suggestion": "Ngươi nói Lang Vương ở Bắc Nhai, thì chắc chắn ở Bắc Nhai, nên chúng ta đã đến Bắc Nhai, gặp chuyện Xà Vương, phát hiện lão Chung đầu. Nhưng suy ngược lại, việc Lang Vương ẩn náu ở Bắc Nhai có phải là trùng hợp, hay có người cố tình sắp đặt? Nếu không, Mạo Lăng rộng lớn như vậy, nơi có thể ẩn náu không ít. Dĩ nhiên, Bắc Nhai hỗn loạn, ẩn ở đó cũng hợp lý, nên Tưởng huynh không nghi ngờ."
+    },
+    "35": {
+      "issue": "Câu cuối bị cắt cụt nghĩa so với bản gốc '怕是在试探什么吧？' (Sợ là đang thử điều gì đó chứ gì?).",
+      "suggestion": "‘Có lẽ là khi Lang Vương vừa vào Mậu Lăng, liền bị Vương đại công tử ngươi chặn lại, đạt được giao dịch; hắn giúp ngươi ra tay đánh lén Thanh Cảnh, còn ta, phỏng chừng là hắn trên đường trở về tiện tay làm luôn để thỏa mãn sở thích giết chóc, nhưng tại sao ngươi lại muốn Lang Vương đánh lén Thanh Cảnh? Chẳng lẽ đang thử探 cái gì sao?’"
+    }
+  }
+}

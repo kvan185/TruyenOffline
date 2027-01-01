@@ -1,0 +1,85 @@
+{
+  "id": 311,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'võ phục' chưa mượt, và 'năm trăm mười lăm cân' dịch sai từ '百五十斤' (bách ngũ thập cân = 150 cân)",
+      "suggestion": "Mạnh Kỳ diện trang phục gọn gàng anh vũ, thần thái lưu loát... mà là một thanh đại phác đao nặng một trăm năm mươi cân."
+    },
+    "2": {
+      "issue": "Câu văn lủng củng, dùng từ 'chiêu bố' không phải tiếng Việt, 'nhắm mắt tới Kiều huynh' sai nghĩa '觊觎邱兄' (nhòm ngó/dòm ngó Kiều huynh)",
+      "suggestion": "Thật là một nước cờ hay, bề ngoài dùng bản thân làm quân cờ, làm xáo trộn bàn cờ, gây hỗn loạn cục diện, kiềm chế Nhậm Lâu Chủ..."
+    },
+    "3": {
+      "issue": "Dịch '老钟头' thành 'lão đầu kia' là thiếu sót so với các đoạn khác gọi là 'lão Chung'",
+      "suggestion": "...nhưng vẫn còn lão Chung."
+    },
+    "4": {
+      "issue": "Từ 'độc nhọn' không chuẩn xác trong văn phong tiên hiệp",
+      "suggestion": "Kiều Phi nghe xong lại hít một hơi lạnh, tính kế này thật quá độc ác!"
+    },
+    "5": {
+      "issue": "Lỗi dịch 'chiêu bố' và 'đập tan quỷ头' (魔头 = ma đầu)",
+      "suggestion": "...rồi lấy việc đối phó với hắn làm cái cớ, dệt nên bước đi tiếp theo."
+    },
+    "8": {
+      "issue": "Dịch '老钟头' thành 'lão đầu ra tay' là dịch sót tên",
+      "suggestion": "Hắn lải nhải một đống, không trực tiếp triệu tập lão Chung ra tay..."
+    },
+    "13": {
+      "issue": "Dịch '老钟' thành 'lão đầu'",
+      "suggestion": "“Lão Chung là bậc xuất sắc trong Bán Bộ Ngoại Cảnh..."
+    },
+    "14": {
+      "issue": "Lỗi gõ phím '指著', dịch 'chiêu bố', gọi nhầm tên nhân vật Tưởng Hoành Xuyên thành 'Tưởng anh'",
+      "suggestion": "Mạnh Kỳ bỗng bật cười, chỉ vào Khưu Phi đang đứng cạnh cảm thán về cục diện: “Tưởng huynh, ngươi có để ý thấy cảm xúc của Khưu huynh không?"
+    },
+    "22": {
+      "issue": "Dịch sai địa danh 茂陵 (Mậu Lăng) thành Tảo Lăng.",
+      "suggestion": "Mậu Lăng"
+    },
+    "25": {
+      "issue": "Cụm từ 'sau khi bọn họ sơ hở' thiếu động từ/nghĩa tiếng Việt chưa thoát ý từ chữ '疏忽' (sơ suất/lơ là).",
+      "suggestion": "cuối cùng đợi đến khi bọn họ lơ là"
+    },
+    "27": {
+      "issue": "Dịch sai 八臂天龙 (Bát Tí Thiên Long) thành Bát Tịch Thiên Long; 'Trục Phong Cừu' Khâu Phi chưa mượt, tên nhân vật là 逐风棍邱非 (Trục Phong Côn Khâu Phi).",
+      "suggestion": "Bát Tí Thiên Long; 'Trục Phong Côn' Khâu Phi"
+    },
+    "29": {
+      "issue": "Dịch lậm cấu trúc Hán 'Tông Sinh Tử Vô Thường' và sai trật tự từ 'nhạt ra tầm mắt'.",
+      "suggestion": "Sinh Tử Vô Thường Tông; 'giả tử' rút khỏi tầm mắt"
+    },
+    "33": {
+      "issue": "Dịch sai địa danh 北街 (Bắc Nhai - phố Bắc) thành Bắc Tuyền; 'hư ứng sự' nghe cứng.",
+      "suggestion": "phố Bắc; đối phó cho có lệ"
+    },
+    "40": {
+      "issue": "Lỗi lậm cấu trúc Hán trong câu 'Kết quả, Lão Chung khi bị hắn sai đi dò xét Tô hiền đệ, lại bị Tô hiền đệ giết chết tại chỗ'",
+      "suggestion": "Kết quả, lúc Lão Chung bị hắn sai đi dò xét Tô hiền đệ, lại bị Tô hiền đệ giết chết tại chỗ..."
+    },
+    "41": {
+      "issue": "Từ 'xuất trường' là từ mượn Hán-Việt chưa được thuần hóa trong ngữ cảnh này",
+      "suggestion": "Xà Vương đơn độc khó chống, cũng chẳng cần phải “lên sân khấu” nữa."
+    },
+    "48": {
+      "issue": "Cụm 'Loại thứ làm tay quyết định thắng bại như vậy' câu văn lủng củng, tối nghĩa",
+      "suggestion": "Loại át chủ bài quyết định thắng bại này..."
+    },
+    "53": {
+      "issue": "Lỗi chính tả '衰落在地'",
+      "suggestion": "rơi phịch xuống đất"
+    },
+    "54": {
+      "issue": "Từ 'hấp thực' dịch chưa mượt, có thể dùng từ thông dụng hơn trong tiên hiệp",
+      "suggestion": "bởi thi thể Bạch Vô Thường không bị hút sạch tinh huyết!"
+    },
+    "56": {
+      "issue": "Lỗi dịch ngược tên nhân vật: 阮前辈 (Nguyễn tiền bối) bị dịch thành Tiền bối Nhiếp",
+      "suggestion": "Trên mặt Vương Tư Viễn lần đầu tiên lộ vẻ kinh ngạc: “Nguyễn tiền bối…”"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": 297,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai '铁面无私' thành 'Thiêm Diện Vô Tư' (lỗi gõ hoặc dịch âm Hán-Việt sai chữ 'Thiết' thành 'Thiêm'). Từ điển đã khóa '铁面无私' = 'Thiết Diện Vô Tư'.",
+      "suggestion": "\"Thiết Diện Vô Tư\""
+    },
+    "4": {
+      "issue": "Dịch ngược từ Hán-Việt '天字一号赌坊' thành 'Thiên Tự Nhất Hao Thác Phường' (Thác Phường là dịch nghĩa tiếng Nhật hoặc sai lầm, phải là Sòng bạc/Đặc Phường/Hào Phường, nhưng trong đoạn 13 lại dịch là 'sòng bài', đoạn này dịch lộn xộn, hơn nữa chữ 赌坊 dịch là sòng bạc hoặc sòng bài).",
+      "suggestion": "Thiên Tự Nhất Hào Đăng Phường / sòng bài Thiên Tự Nhất Hào"
+    },
+    "5": {
+      "issue": "Lặp lại lỗi 'Thiêm Diện无私'. Ngoài ra '阮氏' ở đoạn 11 dịch là 'Nhóm thị' nhưng ở đây '叶韬光' là nhạc phụ của Du Thiếu Huy nên '姐夫' là anh rể chứ không phải nhạc phụ.",
+      "suggestion": "\"Thiết Diện Vô Tư\" Diệp Đào Quang, cũng chỉ có vài tên tâm phúc Ngoại Cảnh, thuộc loại đối tác hơn là thuộc hạ... (đổi 'nhạc phụ' thành 'anh rể')"
+    },
+    "9": {
+      "issue": "Cụm '不计前嫌' dịch thành 'không chấp trước kiến' là sai nghĩa (chấp trước kiến là niệm Phật/đạo giáo, còn 'bất kế tiền hiềm' là không nhớ lỗi cũ / bỏ qua hiềm khích cũ).",
+      "suggestion": "\"Nếu Du Phường Chủ bỏ qua hiềm khích cũ, cho chúng ta biết tin tức...\""
+    },
+    "11": {
+      "issue": "Tên họ '阮氏' (Nguyễn thị) bị dịch nhầm thành 'Nhậm thị'.",
+      "suggestion": "với Vương thị, Nguyễn thị đồng danh mà thôi!"
+    },
+    "13": {
+      "issue": "Lỗi dịch tên '天字一号赌场' thành 'Thiên Tự Nhất Hao Thác Phường' (không thống nhất với 'sòng bài Thiên Tự Nhất Hào').",
+      "suggestion": "...chống đỡ được sòng bài Thiên Tự Nhất Hào này..."
+    },
+    "16": {
+      "issue": "Cụm '黄毛小子' dịch thành 'tiểu tử vàng son' là sai nghĩa, '黃毛小子' chỉ tiểu tử ranh con, trẻ người non dạ.",
+      "suggestion": "...đấu khí với một tên nhóc vắt mũi chưa sạch / ranh con chưa nếm mùi vị tuyệt mỹ của nhân sinh?"
+    },
+    "20": {
+      "issue": "Du Thiếu Huy dùng '坊主' (Phường chủ) nhưng bản dịch đổi thành 'bang chủ'.",
+      "suggestion": "Có thể dịch là 'Phường chủ' cho sát bản gốc và nhất quán với các đoạn sau."
+    },
+    "21": {
+      "issue": "Từ '坊主' bị dịch thành 'bang chủ'.",
+      "suggestion": "Sửa thành 'Du phường chủ'."
+    },
+    "22": {
+      "issue": "Từ '效果' dịch là 'hiệu ứng' nghe rất cứng và hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "Sửa thành 'hiệu quả'."
+    },
+    "26": {
+      "issue": "Cụm '为了出一口气' dịch là 'Vì một chút sĩ diện' chưa sát nghĩa gốc ('để trút giận/giải tỏa cơn giận').",
+      "suggestion": "Sửa thành 'Vì muốn trút giận'."
+    },
+    "29": {
+      "issue": "Cụm '带笑的声音' dịch là 'giọng nói đầy cười' là lỗi lạm cấu trúc, nghe kỳ cục.",
+      "suggestion": "Sửa thành 'giọng mang theo tiếng cười' hoặc 'giọng cười nói'."
+    },
+    "31": {
+      "issue": "Cụm '含着少许玩味' dịch thành 'mang chút vị chơi dread' nghe lủng củng, không tự nhiên.",
+      "suggestion": "Sửa thành 'mang theo vài phần thú vị' hoặc 'chứa đựng ý cười cợt'."
+    },
+    "35": {
+      "issue": "Cụm '铁面无私' bị dịch gõ sai chính tả thành 'Thiêm Diện Vô Tư'.",
+      "suggestion": "Sửa thành 'Thiết Diện Vô Tư'."
+    },
+    "38": {
+      "issue": "Cụm '目光狭隘，大意疏忽' dịch là 'Mộng tưởng hão huyền, đại ý sơ suất' sai nghĩa từ '目光狭隘' (tầm nhìn hẹp hòi / ánh mắt hạn hẹp).; Dấu chấm bị đặt nhầm thành dấu câu ngắt giữa câu: '能成大事者。没有一个是易与之辈。'",
+      "suggestion": "Sửa thành 'kẻ có thể làm nên đại sự, không ai là hạng dễ đối phó.'"
+    },
+    "40": {
+      "issue": "Dịch chưa chuẩn từ '坊主' (phường chủ) thành 'bang chủ'. Ở các câu sau dịch là 'Du phưởng chủ'.",
+      "suggestion": "Đổi 'Du bang chủ' thành 'Du phường chủ'."
+    },
+    "41": {
+      "issue": "Dịch '过火' là 'quá đáng' chưa sát nghĩa ngữ cảnh hành động/thủ đoạn vượt quá giới hạn, và '不着痕迹' là 'không lưu dấu vết' thay vì 'vô tung vô ảnh'.",
+      "suggestion": "Sửa thành: 'Làm có phần quá tay, không còn lưu lại chút dấu vết như trước nữa.'"
+    },
+    "50": {
+      "issue": "Lỗi dấu câu ngắt quãng giữa câu: 'Lúc này. Ba người...'",
+      "suggestion": "Sửa thành: 'Lúc này, ba người...'"
+    },
+    "54": {
+      "issue": "Dịch '天字一号赌场' là 'sòng bài Thiên số một' chưa mượt và chuẩn tên riêng loại địa điểm.",
+      "suggestion": "Sửa thành: 'sòng bạc Thiên Tự Nhất Hào'."
+    },
+    "56": {
+      "issue": "Cụm 'tôn kho/nhà kho di động' hoặc 'kho vàng di động' (金库), và câu sau dịch '吃这套' là 'chịu nhận cách này' chưa tự nhiên.",
+      "suggestion": "Sửa 'kho vàng di động' thành 'kho bạc di động', và 'không hề chịu nhận cách này' thành 'không hề mua chiêu này'."
+    },
+    "57": {
+      "issue": "Tên thế lực '金钱帮' (Kim Tiền Bang) dịch nhầm thành 'Tiền Kim Bang'.",
+      "suggestion": "Sửa 'Tiền Kim Bang' thành 'Kim Tiền Bang'."
+    },
+    "58": {
+      "issue": "Lỗi chính tả 'kim bi huy hoàng'.",
+      "suggestion": "Sửa thành 'kim bích huy hoàng'."
+    },
+    "60": {
+      "issue": "Dịch nhầm từ '捕头' (bộ đầu/đội trưởng bộ khoái) thành 'nha đầu' (con hầu gái), và '八臂天龙' (Bát Tý Thiên Long) bị dịch nhầm thành 'Bát Tịch Thiên Long'.",
+      "suggestion": "Đổi 'nha đầu' thành 'bộ khoái' hoặc 'đội trưởng bộ khoái', và đổi 'Bát Tịch Thiên Long' thành 'Bát Tý Thiên Long'."
+    }
+  }
+}

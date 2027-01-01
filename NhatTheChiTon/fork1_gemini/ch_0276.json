@@ -1,0 +1,125 @@
+{
+  "id": 276,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 29,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'chư thần bái kiến thiên đình' và 'xé toang ra ngoài' chưa thật sự hợp văn phong tiên hiệp cổ điển.",
+      "suggestion": "chư thần triều bái, theo đó mà chấn động, một luồng khí tức tôn quý uy nghiêm, cao hơn thế tục, đột ngột bùng phát, phóng thẳng ra ngoài."
+    },
+    "2": {
+      "issue": "Dịch '这种逼退堂皇正大，威而不肃' sót từ chữ 逼退 (bức thối).",
+      "suggestion": "Cách bức lui này đường hoàng chính đại, uy mà không nghiêm..."
+    },
+    "3": {
+      "issue": "Câu 'ngang đời' chưa chuẩn xác cho '旷世'.",
+      "suggestion": "quang thế / tuyệt thế"
+    },
+    "12": {
+      "issue": "Câu 'Đi thẳng vào vấn đề.' bị ngắt cụt cụt lủn làm đứt mạch văn từ câu trước.",
+      "suggestion": "nhằm đi thẳng vào vấn đề."
+    },
+    "13": {
+      "issue": "Câu 'Danh tiếng của con người, bóng dáng của cây.' lậm cấu trúc '人名树影'.",
+      "suggestion": "Cây có bóng, người có danh."
+    },
+    "19": {
+      "issue": "嬰兒初发 dịch là 'tóc non của trẻ sơ sinh' nghe kỳ lạ, '婴儿初发' trong ngữ cảnh luyện đao thường chỉ tơ tóc/tóc tơ mới mọc của trẻ nhỏ để lấy ý nguyên khí sơ khai.",
+      "suggestion": "tơ tóc của trẻ sơ sinh..."
+    },
+    "21": {
+      "issue": "Dùng sai từ ‘kiếm’ thành ‘đao’ (đây là bảo đao Thiên Chi Thương), sai dịch ‘cơ/sương thiên’ (苍天), ‘ấn thâm’",
+      "suggestion": "Tên đao ‘Thiên Chi Thương’, nghịch phạt thương thiên, lưu lại ấn ký của ta."
+    },
+    "22": {
+      "issue": "Dịch sai ‘道的药渣外景’ (Đạo Dược Trá) thành ‘Bán Bộ Ngoại Cảnh của Đạo Dược Trá’",
+      "suggestion": "không thể đại ý như dược tra Ngoại Cảnh của Đạo gia."
+    },
+    "23": {
+      "issue": "Dịch sai ‘不会伤’ (sẽ không bị thương / không tổn thương) thành ‘không hại ngươi’",
+      "suggestion": "“Thiên sẽ già, sẽ không tổn thương.”"
+    },
+    "24": {
+      "issue": "Dùng nhầm từ ‘kiếm’ thành ‘đao’, sai dịch ‘sương thiên’ thành ‘sương thiên’",
+      "suggestion": "Trong thời đại cổ xưa, thương thiên chính là một danh xưng khác của Thiên Đế, tên đao của Mạnh Kỳ ẩn chứa chút ý nghĩa tranh phong đối lập, nên Thanh Dư mới có câu này."
+    },
+    "26": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Dùng nhầm từ ‘kiếm’ thành ‘đao’",
+      "suggestion": "Vừa rồi, Thanh Dư quay đầu báo tên đao, hắn hận không thể ngay lập tức rút đao."
+    },
+    "30": {
+      "issue": "Dịch sai ‘nghịch phá sương thiên’",
+      "suggestion": "Vì vậy, ta đồng hành cùng ngươi giả bộ, cố tình thêm bốn chữ “nghịch phạt thương thiên”, làm rối loạn tâm cảnh ngươi, khiến ngươi khi giao đấu thì nôn nóng muốn thành công!"
+    },
+    "33": {
+      "issue": "Lỗi dịch thô lậu ‘thanh sóc từ bây giờ đã bắt đầu’ (chữ thanh sóc là lỗi dịch máy nhảm nhí)",
+      "suggestion": "cũng có nghĩa là cuộc đọ sức từ bây giờ đã bắt đầu."
+    },
+    "36": {
+      "issue": "Dịch sai ‘狂刀’ (Cuồng Đao) thành ‘Cương đao’",
+      "suggestion": "“Cuồng Đao chiến Đế đao, lão phu rất mong đợi a.”"
+    },
+    "39": {
+      "issue": "Dịch sai ‘震惊百里’ (Chấn Kinh Bách Lý) thành ‘Chống Kinh Bách Lý’, dịch ‘đăng bờ’",
+      "suggestion": "Giờ đây Mạo Lăng ám lưu cuồn cuộn, loại tranh đấu này sẽ không ít, nghe nói ‘Đao Khí Trường Hà’, ‘Chấn Kinh Bách Lý’, ‘Thanh Liên Công Tử’, cùng ‘Lang Vương’ Thiết Thăng, đều sắp đến rồi, ngay cả ‘Vô Hình Kiếm’ đã nửa năm không rời Đông Hải Kiếm Trang cũng đã lên bờ."
+    },
+    "40": {
+      "issue": "Cấu trúc 'tự thuật cho hắn biết là có ý gì' lậm văn phong Trung Quốc.",
+      "suggestion": "Nhậm Bình Sinh nói cho hắn biết điều này là có ý gì?"
+    },
+    "42": {
+      "issue": "Tên nhân vật '邱非' ở đây đang bị dịch nhầm thành Thâu Phi, trong khi các câu sau dịch là Thâu Phi hoặc Khuê Phi, nhưng thực chất âm Hán Việt chuẩn của 邱 là Khâu (hoặc Cưu). Vì '邱非' chưa có trong từ điển khóa, cần sửa thành Khâu Phi cho đồng nhất với các chương trước.",
+      "suggestion": "Khâu Phi, Đông Dương Biệt Phủ, trong đó lại đóng vai trò gì?"
+    },
+    "47": {
+      "issue": "Từ 'thấp điệu' là từ mượn tiếng Trung (低调), tiếng Việt nên dùng 'khiêm tốn' hoặc 'kín đáo'. Tên '邱非' dịch nhầm thành Thâu Phi.",
+      "suggestion": "Tin tức này như mọc chân, lan truyền nhanh chóng khắp Mạo Lăng và vùng lân cận, trong khi Mạnh Kỳ lại trở nên kín đáo, thuê một cái sân, âm thầm giám sát Khâu Phi đang ngụ tại Hoa Châu Hội Quán."
+    },
+    "48": {
+      "issue": "Tên '邱非' dịch sai thành Thâu Phi.",
+      "suggestion": "Vài ngày sau, hắn nhận được một tin, Khâu Phi rốt cuộc cũng rời khỏi hội quán, mục tiêu là sòng bài Thiên Tự Số Một."
+    },
+    "49": {
+      "issue": "Tên '邱非' dịch sai thành Thâu Phi.",
+      "suggestion": "Bèn vậy, Mạnh Kỳ dùng Huyền Công thu ngắn chiều cao, thay đổi chút cơ bắp, cộng thêm vật liệu biến đổi dung mạo, khiến hắn khác xa “Cuồng Đao” Tô Mạnh, cách một con phố theo dõi Khâu Phi, trông như một kẻ cờ bạc nóng lòng muốn gỡ gạc vốn."
+    },
+    "53": {
+      "issue": "Thiếu từ trong cụm 'cũng chưa đến mức', và tên '邱非' dịch sai.",
+      "suggestion": "Tất nhiên, tiền đề là, Mạnh Kỳ tự tin có nắm chắc việc bảo toàn tính mạng, dù có thảm bại trước mấy cao thủ đầu bảng Nhân Bảng, dù bị Khâu Phi ở Bán Bộ Ngoại Cảnh truy sát, cũng chưa đến mức mất mạng."
+    },
+    "55": {
+      "issue": "Dịch sai tên '邱非' thành Khuê Phi, dịch cụm '进入赌场' thành 'vào cờ bạc' là sai ngữ pháp, và tên sòng bạc bị dịch lộn xộn.",
+      "suggestion": "Sau khi theo Khâu Phi bước vào sòng bài, Mạnh Kỳ lập tức bị tiếng ồn trong đó làm cho giật mình; khắp nơi đầy tiếng hô “Lục a lục a”, “Báo”, “Nhân bài”, cùng tiếng thở than hoặc vui mừng; xí ngầu, bài cửu, mã điếu, mọi thứ cần có, sòng bài Thiên Tự Số Một đều có."
+    },
+    "56": {
+      "issue": "Cụm 'một tay chơi tiền nhỏ' nghe rất cứng và tối nghĩa.",
+      "suggestion": "Với thính lực của Mạnh Kỳ, nghe ra số điểm xúc xắc không có chút vấn đề, vì vậy vừa vứt tiền cược nhỏ, vừa âm thầm theo dõi Khâu Phi."
+    },
+    "57": {
+      "issue": "Từ 'bất nhẫn' dùng sai hoàn toàn ngữ cảnh (bất nhẫn là không nỡ lòng). 邱非 dịch sai thành Thâu Phi.",
+      "suggestion": "Khâu Phi rất mất kiên nhẫn với sự ồn ào của đại sảnh, trực tiếp đi về phía nhã gian."
+    },
+    "59": {
+      "issue": "Câu văn bị lủng củng, lạm dụng cấu trúc dịch sát nghĩa tiếng Trung ('Tây Du hành', 'ấn tứ của mạch mũi' v.v.).",
+      "suggestion": "Điều này không thể so với đám quái vật Tây Du chỉ dựa vào bản năng nửa bước kia; từ chiêu thức, chân khí cho tới binh khí đều không thiếu, hơn nữa chúng còn rất giỏi vận dụng nguyên thần ở mi tâm tổ khiếu. Về mặt khai thác tinh thần, chúng mạnh hơn không biết bao nhiêu lần so với huyễn hình và Bất Tử Ấn Pháp mà hắn dùng để bám theo, chỉ kém một chút so với sự đặc biệt của 'Biến Thiên Kích Địa' cấp độ Ngoại Cảnh."
+    },
+    "62": {
+      "issue": "Từ 'huyệt đạo' chưa chuẩn xác với ngữ cảnh '罩门' (tráo môn/tử huyệt/chỗ yếu trên cơ thể trong công phu).",
+      "suggestion": "Đây là một trong những tử huyệt của các môn công phu hoành luyện..."
+    },
+    "65": {
+      "issue": "Cụm 'như trước như sau' dịch sát nghĩa đen từ '似前往后', nghe cứng và khó hiểu trong văn cảnh võ hiệp.",
+      "suggestion": "Bỗng nhiên, dao găm rung lên, như tiến lại lùi, thoát khỏi tay trái của Mạnh Kỳ..."
+    },
+    "66": {
+      "issue": "Cụm 'kẻ cờ bạc thường' chưa mượt mà, thiếu tự nhiên.",
+      "suggestion": "...nhưng hắn cảm thấy mỗi người xung quanh đều là kẻ cờ bạc bình thường..."
+    }
+  }
+}

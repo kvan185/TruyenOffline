@@ -1,0 +1,161 @@
+{
+  "id": 326,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 38,
+  "flagged": {
+    "1": {
+      "issue": "Dịch chưa sát nghĩa '赐教' (chỉ giáo thay vì ban cho vài lời chỉ giáo).",
+      "suggestion": "Không biết còn vị huynh đài nào muốn chỉ giáo tại hạ không?"
+    },
+    "4": {
+      "issue": "Lỗi xưng hô 'ta và các người' lậm khẩu ngữ hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "đệ tử xuất chúng của Hoán Hoa Kiếm Phái, dù chưa lên Nhân Bảng, chúng ta lẽ ra cũng phải nghe tới"
+    },
+    "9": {
+      "issue": "Sai địa danh '郢城' (Dĩnh Thành, không phải Doanh Thành).",
+      "suggestion": "Tại hạ vừa từ Dĩnh Thành tới, Thanh Liên Công Tử quả thực là kiếm tửu phong lưu!"
+    },
+    "12": {
+      "issue": "Dịch sai '爪法' (trảo pháp - chiêu thức dùng móng/trảo) thành 'chưởng法' (chưởng pháp).",
+      "suggestion": "Nhờ nắm vững một thức ngoại cảnh trảo pháp mà đánh bại cao thủ Cửu Khiếu đã thành danh"
+    },
+    "16": {
+      "issue": "Dịch sai '挥毫泼墨' (vung bút vẩy mực) và '状若' (tựa như).",
+      "suggestion": "Động tác tiêu sái, tựa như vung bút vẩy mực, đã lĩnh hội được vài phần thần ý của Hoán Hoa Kiếm Phái."
+    },
+    "18": {
+      "issue": "Từ '恰好到处' (đúng lúc, vừa vặn) dịch thành 'vừa hay hô lên đúng lúc' bị lặp nghĩa và thô.",
+      "suggestion": "Mạnh Kỳ vừa vặn hô lên một tiếng."
+    },
+    "20": {
+      "issue": "Từ 'họa long' sai nghĩa với '龙纹隐现' (vân rồng ẩn hiện), 'uy nghi dịu dàng' sai sắc thái của '威严淡淡' (uy nghi thoắt ẩn thoắt hiện/nhạt nhòa).",
+      "suggestion": "Lúc ấy, Tề Chính Ngôn rút kiếm dài ra khỏi bao, hoa văn rồng ẩn hiện, uy nghi nhạt nhòa, khiến các bậc cao nhân dưới lầu cũng thu lại không ít sự khinh bỉ."
+    },
+    "21": {
+      "issue": "Từ 'chớp chớp môi' không đúng hành động '吧嗒了一下嘴唇' (chép miệng).",
+      "suggestion": "Mạnh Kỳ chép miệng: 'Cảnh tượng Tề Chính Ngôn vừa rồi nắm lấy chuôi kiếm...'"
+    },
+    "25": {
+      "issue": "Từ 'hai tay thành chưởng' mâu thuẫn với bản gốc '双手成爪' (hai tay thành trảo).",
+      "suggestion": "Phương Bạch chân trái bước trước, chân phải lùi sau, thân thể hơi cúi, hai tay thành trảo, một trên một dưới, tựa như một con chân long đang tích thế chờ phát, khí thế nội liễm, ẩn tại cửu uyên."
+    },
+    "26": {
+      "issue": "Cụm 'Mô tả đối thủ thật tốt' chưa mượt, 'thâm thông đạo lý này' hơi hướng Hán Việt cứng.",
+      "suggestion": "Mô tả đối thủ thật chuẩn xác, chiến thắng hắn mới có giá trị lớn hơn, Mạnh Kỳ rất rành chuyện này."
+    },
+    "28": {
+      "issue": "Cụm 'hình đồng khiêu khích' lậm cấu trúc Hán.",
+      "suggestion": "Đây mới là nhận định thực sự của Mạnh Kỳ, một khi nói ra thì khác gì khiêu khích."
+    },
+    "30": {
+      "issue": "Từ 'cô mịch' không chuẩn nghĩa của '孤鹜' (cô dã/chim én cô đơn hoặc chim sẻ).",
+      "suggestion": "Tề Chính Ngôn với tư cách là người thách đấu, đương nhiên ra chiêu trước, một thức Lạc Hà Thu Thủy Kiếm chém ra, tựa như chim én ngang bay, thương mang hoang liêu."
+    },
+    "31": {
+      "issue": "Từ 'chưởng trái kéo lại' sai với '左爪拖后' (trảo trái kéo lùi về sau).",
+      "suggestion": "Phương Bạch tay phải chộp tới, đầu ngón tay có kình phong bắn ra, quả nhiên không sợ lợi khí, trảo trái kéo lùi ra sau, chờ đợi tay phải móc ra trường kiếm, độc long xuất động."
+    },
+    "33": {
+      "issue": "Lỗi chính tả 'chiến thành một đoàn' (lẽ ra là chiến đấu hỗn loạn/quấn lấy nhau) và 'phong nhụy' (锋锐 là sắc bén).",
+      "suggestion": "Bành bành bành, kiếm và trảo va chạm, Tề Chính Ngôn kiếm pháp triển khai toàn diện, nhưng không thúc phát phong mang của bảo binh, cùng Phương Bạch đánh giáp lá cà."
+    },
+    "37": {
+      "issue": "Từ 'hưng hức' sai chính tả, 'móng trái một vẽ, bám vào' không chuẩn xác cho '左爪一探，抓向'.",
+      "suggestion": "Phương Bạch đánh đến hưng phấn, năm ngón tay khép lại, tạo hình miệng rồng, điểm một cái lên thân Long Văn Xích Kim Kiếm, hất văng nó ra, rồi trảo trái vươn lên, chớp lấy ngực bụng Tề Chính Ngôn."
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'hạc quang' (lẽ ra là 'hạ quang' hoặc 'dạ quang', chữ Hán 霞光 là hạ quang/ánh chiều tạ).",
+      "suggestion": "Đúng lúc này, trong cơ thể Tề Chính Ngôn phóng ra từng đạo hạ quang, đỏ rực như lửa, tựa như hoa sen nở rộ, lập tức đẩy trảo trái của Phương Bạch sang một bên."
+    },
+    "42": {
+      "issue": "Lỗi lậm cấu trúc Hán 'Bước chân một sai' (脚步一错)",
+      "suggestion": "Phương Bạch lướt chân một bước"
+    },
+    "43": {
+      "issue": "Lỗi dùng từ 'rẩy' sai chính tả và cấu trúc 'hơi lạnh lan tỏa khắp' lậm Hán",
+      "suggestion": "bất ngờ có những bông tuyết rơi lả tả. / hơi lạnh tỏa tứ phía"
+    },
+    "44": {
+      "issue": "Lỗi lậm cấu trúc Hán 'phá không hư空', 'tinh anh', 'đông vụ'",
+      "suggestion": "Kiếm quang rực rỡ, phá vỡ hư không, bắn vút ra, xung quanh ngưng kết một lớp sương lạnh."
+    },
+    "46": {
+      "issue": "Lỗi lậm cấu trúc Hán 'tay hữu dùng ngón cái làm chủ'",
+      "suggestion": "tay phải dùng ngón cái làm chủ, vồ mạnh về phía kiếm quang."
+    },
+    "47": {
+      "issue": "Lỗi dịch thô 'ánh kiếm trong suốt bị vỡ'",
+      "suggestion": "Bốp, kiếm quang trong suốt vỡ vụn, tay phải Phương Bạch phủ một lớp sương trắng"
+    },
+    "49": {
+      "issue": "Lỗi dùng từ 'danh khách' và câu văn cứng nhắc",
+      "suggestion": "Các cao thủ và đám đông dưới lầu xem đến mức ngây người. Sao chớp mắt đã vượt qua tầng thứ Khai Khiếu rồi."
+    },
+    "50": {
+      "issue": "Lỗi dịch thô 'cấp thanh đạo' và 'nội ngoại thiên địa tương hỗ ảnh hưởng'",
+      "suggestion": "vội lên tiếng: “Uy lực dường như chỉ ở mức độ Khai Khiếu. Tề Chính Ngôn cũng không có dấu hiệu nội ngoại thiên địa hô ứng, hẳn là do công pháp đặc dị!”"
+    },
+    "51": {
+      "issue": "Lỗi dịch thô 'chăng là... ngoài hành trình gặp gỡ kỳ thú'",
+      "suggestion": "chẳng lẽ là do Tề Chính Ngôn ra ngoài du ngoạn gặp được kỳ ngộ?"
+    },
+    "52": {
+      "issue": "Lỗi dịch thô 'ít vài môn' và 'sức lực thiên địa'",
+      "suggestion": "Thời Cổ đại và Trung cổ có lác đác vài môn công pháp ngay ở giai đoạn Khai Khiếu đã có thể dựa vào phương pháp tu luyện đặc biệt để dẫn động thiên địa chi lực, có lẽ đây là một trong số đó!"
+    },
+    "53": {
+      "issue": "Lỗi dịch thô 'động kinh bất ngờ', 'thấu hiểu, hỡi, vậy mà'",
+      "suggestion": "Nghe tiếng “kinh ngạc ngẩn ngơ” của hắn, các cao thủ dưới lầu bỗng bừng tỉnh đại ngộ, hóa ra là vậy, tiểu tử này kiến thức thật tốt!"
+    },
+    "55": {
+      "issue": "Lỗi lậm Hán 'Khai Khiếu thì có thể khơi dậy Ngoại Thiên Địa!'",
+      "suggestion": "Không ngờ Khai Khiếu đã có thể dẫn động ngoại thiên địa!"
+    },
+    "56": {
+      "issue": "Lỗi dịch sai tên họ 'gia tộc Tứ Quận Vương' (thực tế là Vương thị ở quận Chu)",
+      "suggestion": "Dĩ nhiên có, hạo nhiên chi khí của Vương thị ở Chu Quận chẳng phải thế sao? Dưỡng hạo nhiên chính khí trong lồng ngực, ở cảnh giới Khai Khiếu đã có thể dẫn động hạo nhiên chi khí lấp đầy thiên địa để gia trì bản thân, công dụng vô cùng kỳ diệu!"
+    },
+    "57": {
+      "issue": "Lỗi dịch thô 'đa số là được kỳ ngộ xuất loại bạt tụy'",
+      "suggestion": "cùng lắm chỉ xem như có được kỳ ngộ xuất chúng mà thôi."
+    },
+    "58": {
+      "issue": "Lỗi lậm Hán 'Tổng chi' và 'chúng khẩu thiêu kim'",
+      "suggestion": "Tóm lại, không thể để họ tùy tiện đoán mò khiến Tề sư huynh bị nghi ngờ, đúng là ba người thành hổ, miệng lưỡi thế gian đáng sợ!"
+    },
+    "59": {
+      "issue": "Lỗi lậm Hán 'truyền dương khai khứ', 'qua được minh lộ'",
+      "suggestion": "Như vậy, cứ truyền đi thế thì khả năng Tề Chính Ngôn bị nghi kỵ sẽ giảm mạnh, “Hồn Thiên Bảo Giám” cũng có được danh chính ngôn thuận."
+    },
+    "65": {
+      "issue": "Dịch sai từ '中指' (ngón giữa) thành 'trung nguyên', và '食指' (ngón trỏ) thành 'chỉ trỏ'.",
+      "suggestion": "Ngón giữa hùng tráng, ngón trỏ bí ẩn..."
+    },
+    "70": {
+      "issue": "Cụm 'đã đến lúc cường nỏ cuối cùng' lậm cấu trúc Hán và lủng củng.",
+      "suggestion": "đã thành nỏ mạnh hết đà"
+    },
+    "72": {
+      "issue": "Lỗi dịch từ '楼下' (dưới lầu) thành 'dưới hầm', và '奇遇' (kỳ ngộ) thành 'kỳ gặp'.",
+      "suggestion": "Các danh nhân dưới lầu đều cảm thán, đệ tử đại thụ vốn là thế, kỳ ngộ cũng ưu ái bọn họ..."
+    },
+    "74": {
+      "issue": "Dịch thừa chữ và cứng nhắc 'quá đáng ghét người'.",
+      "suggestion": "công pháp của ngươi thật là khi dễ người."
+    },
+    "75": {
+      "issue": "Dịch thừa tên 'Phương Bạch Hàn' trong khi bản gốc chỉ có Phương Bạch, và 'Trọng Thần Y' thay vì 'Chung Thần Y'.",
+      "suggestion": "trò chuyện vài câu với Phương Bạch, sau đó lấy cớ đi tìm Chung Thần Y"
+    },
+    "76": {
+      "issue": "Dịch sai '黑衣劲装男子' (nam tử mặc kình trang áo đen) thành 'người đàn ông mặc áo đen kiên cường', sai '嘴角抽搐' (khóe miệng giật giật) thành 'cười khúc khích', và '无耻' (vô sỉ) thành 'vô thẩm'.",
+      "suggestion": "Nhìn thấy nam tử áo đen mặc kình trang nãy giờ vẫn luôn bình luận giải thích rời đi cùng Tề Chính Ngôn, các danh nhân đều không khỏi giật giật khóe môi, trong đầu nảy ra hai chữ: Vô sỉ!"
+    },
+    "79": {
+      "issue": "Dịch sai nghĩa '当初自己怎么就没遇到这种好事！' (Sao lúc trước mình không gặp được chuyện tốt thế này chứ!)",
+      "suggestion": "Sao lúc trước ta lại không gặp được chuyện tốt thế này cơ chứ!"
+    }
+  }
+}

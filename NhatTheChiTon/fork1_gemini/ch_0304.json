@@ -1,0 +1,85 @@
+{
+  "id": 304,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "5": {
+      "issue": "Dịch nhầm '北街' (phố Bắc) thành 'Bắc Tề'.",
+      "suggestion": "vào phố Bắc"
+    },
+    "6": {
+      "issue": "Từ '恶鱼' (con cá hung dữ/ác ngư) nhưng bối cảnh là từ đường, cần xem xét lại hoặc dịch thoáng hơn là 'cá dữ', tuy nhiên 'ác ngư' không sai hẳn nghĩa. Tuy nhiên câu sau '拍晕了好几条恶鱼' dịch là 'đập ngất mấy con ác ngư' nghe hơi cấn trong văn cảnh từ đường ở đây.",
+      "suggestion": "đánh ngất mấy con cá dữ."
+    },
+    "10": {
+      "issue": "Cụm '九窍中的佼佼者' dịch 'Cửu Khảo' là sai chính tả, phải là Cửu Tiếu hoặc Cửu Khiếu.",
+      "suggestion": "kẻ kiệt xuất trong Cửu Khiếu"
+    },
+    "11": {
+      "issue": "Dấu chấm giữa câu 'tinh thần suy kiệt. thân thể lão hóa' là lỗi đánh máy.",
+      "suggestion": "tinh thần suy kiệt, thân thể lão hóa"
+    },
+    "14": {
+      "issue": "Câu 'ngôi tiểu tháp' không phù hợp với văn cảnh '小楼' (tiểu lâu) ở các câu trước.",
+      "suggestion": "toàn bộ tiểu lâu"
+    },
+    "18": {
+      "issue": "Cụm '平分秋色' bị dịch ngược thành 'phân bình sắc', không có nghĩa tiếng Việt.",
+      "suggestion": "bất phân thắng bại"
+    },
+    "28": {
+      "issue": "“Bắc Tuyền” dịch sai từ “北街” (Bắc Nhai).",
+      "suggestion": "Bắc Nhai"
+    },
+    "40": {
+      "issue": "Cụm 'hậu phát tiên chí' giữ nguyên Hán Việt nhưng trong văn cảnh này có thể thuần Việt hóa hoặc trau chuốt hơn, tuy nhiên dùng Hán Việt quen thuộc trong võ hiệp nên tạm bỏ qua, nhưng câu 'chờ sẵn trên đường' hơi thô.",
+      "suggestion": "Một ngón tay ấy rút ngắn khoảng cách, hậu phát tiên chí, tựa như đã chực sẵn dọc đường, điểm trúng bóng đen."
+    },
+    "43": {
+      "issue": "Dùng 'Vương Xà' nhưng trước đó (câu 41) dịch '蛇王' là 'bóng đen', đến câu 43 dịch 'thân hình Vương Xà' chưa đồng bộ với danh xưng xuất hiện ở câu trước.",
+      "suggestion": "Gió mạnh bùng nổ, Tưởng Hoành Xuyên liên tục lùi ba bước, mỗi bước đều đạp vỡ sàn nhà, thân hình Xà Vương ngửa ra sau, bay ngược về phía sau, không còn cách nào bám lấy mặt đất."
+    },
+    "45": {
+      "issue": "Lỗi lậm cấu trúc Hán 'khí thế hắn, đều là thanh kiếm cô ngạo sắc bén' và đại từ chỉ ngôi bị rối ('hắn tuy chưa rút kiếm... lông mày hắn, mắt hắn...').",
+      "suggestion": "Đột nhiên, đồng tử Xà Vương co rút dữ dội, phản chiếu hình ảnh Mạnh Kỳ áo trắng phấp phới. Dù hắn chưa rút kiếm, nhưng Xà Vương đã cảm nhận được một luồng kiếm ý sắc bén xuyên thẳng vào nguyên thần. Lông mày, đôi mắt, thân thể và khí thế của y, tất cả đều hóa thành một thanh kiếm cô ngạo, sắc bén!"
+    },
+    "47": {
+      "issue": "Cụm 'phi hồng ngoài trời' dịch sát nghĩa đen chữ '天外飞虹' nhưng nghe lủng củng, trong kiếm hiệp thường dùng cầu vồng ngoài trời hoặc dải lụa bay ngoài trời.",
+      "suggestion": "Rồi trường kiếm đâm ra. Xà Vương không còn thấy bóng dáng Mạnh Kỳ đâu nữa, chỉ còn lại một đạo kiếm quang rực rỡ huy hoàng tựa cầu vồng rẽ mây bay tới."
+    },
+    "52": {
+      "issue": "Cụm 'nửa không trung' lậm cấu trúc Hán, 'nâng lên ý chí chống đỡ' nghe cứng.",
+      "suggestion": "Xà Vương đang lơ lửng giữa không trung, khó lòng tránh né, cơ mặt vặn vẹo, cắn rách đầu lưỡi phun ra một ngụm tinh huyết, cưỡng ép vực dậy chiến ý."
+    },
+    "54": {
+      "issue": "Cụm 'cảm thấy ghê tởm trơn nhớt' diễn đạt tiếng Việt không tự nhiên.",
+      "suggestion": "Kiếm quang chạm thể, Mạnh Kỳ trước tiên cảm nhận được cảm giác trơn trượt đầy khó chịu, trường kiếm suýt thì trượt lệch sang bên."
+    },
+    "56": {
+      "issue": "Cụm 'cơ thịt co giật bịt lại' chưa mượt.",
+      "suggestion": "Hắn duỗi thẳng thân thể, đứng dậy lần nữa, bụng dưới mang vết kiếm gần như xuyên thủng. Máu tươi chỉ rỉ ra vài giọt đã bị cơ bắp cuồn cuộn ép chặt lại."
+    },
+    "57": {
+      "issue": "Lỗi 'Mạnh Kỳ hạ thân' dịch sai nghĩa chữ '落地' (đất liền, chạm đất).",
+      "suggestion": "Mạnh Kỳ chạm đất, Tưởng Hoành Xuyên bước vào, chặn đứt hoàn toàn đường trốn chạy của Xà Vương."
+    },
+    "59": {
+      "issue": "Vế 'nếu không phải liều mạng thì không liều' dịch lủng củng và chưa thoát ý '能不拼命就不拼命了' (có thể không liều mạng thì kiêng dè/tránh né không liều mạng nữa).",
+      "suggestion": "Khi còn trẻ, hắn là sát thủ sẵn sàng dùng tính mạng đổi lấy tính mạng bất cứ lúc nào; nhưng khi đã già, có thể không liều mạng thì hắn sẽ tuyệt đối tránh liều mạng."
+    },
+    "60": {
+      "issue": "Lỗi lặp từ thế trong cụm 'bất khả thế thế'",
+      "suggestion": "bất khả thế thay"
+    },
+    "64": {
+      "issue": "Lỗi dịch sót chủ ngữ ở đoạn sau do lạm dụng câu dài, xưng hô không khớp góc nhìn",
+      "suggestion": "Điều này không phải do ta và Tưởng Hoành Xuyên... mà nằm ở... nếu Giang Chỉ Vi... Mạnh Kỳ có thể..."
+    },
+    "65": {
+      "issue": "Đại từ nhân xưng lộn xộn (ta - hắn) trong nội tâm nhân vật Mạnh Kỳ",
+      "suggestion": "Nhưng người bên cạnh lại là Tưởng Hoành Xuyên, kẻ thậm chí còn không xứng gọi là bằng hữu, nếu ra tay quá tàn độc, mà hắn lại sinh lòng bất lương, thì phải làm sao?"
+    }
+  }
+}

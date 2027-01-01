@@ -1,0 +1,93 @@
+{
+  "id": 323,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'yêu ma thích sát' nghe hơi văn phong hiện đại/cụt lủn.",
+      "suggestion": "Yêu ma hiếu sát"
+    },
+    "2": {
+      "issue": "Cụm 'cảm giác hữu chất' dịch thô từ 实质之感 (cảm giác có thực chất/như thật).",
+      "suggestion": "cảm giác chân thật như sờ thấy"
+    },
+    "3": {
+      "issue": "Câu 'lão tử vào mẹ ngươi' lậm cách nói của Trung Quốc (cao nhân mắng chửi), tiếng Việt thường dùng 'thụ thai mẹ mày' hoặc 'địt mẹ mày' (nếu đúng sắc thái thô tục giang hồ). Tuy nhiên nếu muốn thuần phong mỹ tục hơn thì có thể dịch thoáng hơn, nhưng về nghĩa thì 'vào mẹ ngươi' là sai/thiếu nghĩa thuần Việt.",
+      "suggestion": "tổ cha mày"
+    },
+    "7": {
+      "issue": "Cụm 'con chó chân chó tay ngươi' lậm cấu trúc Hán (鹰爪狗腿 - ưng trảo cẩu thối).",
+      "suggestion": "đồ tay sai chó săn các ngươi"
+    },
+    "13": {
+      "issue": "Câu 'Khi thấy Vua Bảo Đầu hai người rời đi' bị lỗi dịch nhầm 'Vua Bảo Đầu' (Vương bổ đầu), đồng thời cấu trúc lủng củng thiếu chủ ngữ vế đầu.; Cụm 'mới cho được móng đại bàng, chân chó làm hài lòng' dịch sai nát nghĩa câu '才能让鹰爪狗腿讨好' (mới có thể khiến đám tay sai chó săn nịnh hót/lấy lòng).",
+      "suggestion": "mới khiến đám tay sai chó săn phải nịnh hót"
+    },
+    "21": {
+      "issue": "Dịch cụm '卖屁股的小子' thành 'hạng bán thân cầu sống' là làm giảm đi tính chất thô tục và chính xác của nguyên tác ('bán mông', nam sắc).",
+      "suggestion": "Đám nhát gan như chuột, đầu tóc chải chuốt, nhìn là biết hạng nam sủng lượn lờ..."
+    },
+    "22": {
+      "issue": "Cấu trúc 'hắn đầu óc quay cuồng' lậm ngữ pháp Trung Quốc, tiếng Việt không dùng 'hắn đầu óc'.",
+      "suggestion": "đầu óc hắn quay cuồng, trước mắt chỉ còn lại một màu đỏ thẫm"
+    },
+    "29": {
+      "issue": "Cụm 'Trong trường hợp không liên quan đến cụ thể âm thanh đàn' nghe rất cứng và gượng ép.",
+      "suggestion": "Không cần đến tiếng đàn cụ thể, Nguyễn Ngọc Thư đã hào phóng truyền thụ kỹ thuật và pháp môn cho hắn..."
+    },
+    "32": {
+      "issue": "Câu văn tiếng Việt lặp cụm 'bị làm cho thảm hại đến thế' và 'lúng túng đến vậy', đồng thời dịch '弄得如此狼狈' thành 'lúng túng' là sai nghĩa (phải là thảm hại/vật vã).",
+      "suggestion": "Tất cả tù nhân xung quanh đều im bặt. Ngay cả Ngụy Trì Cung, kẻ có thực lực thuộc hàng top trong đám họ lại kiêu ngạo bất kham, cũng bị hành hạ thảm hại đến thế. Đối phương rõ ràng chưa ra tay, chỉ đứng nhìn thôi mà đã khiến hắn ra nông nỗi này, đám người bọn họ tốt nhất vẫn nên khiêm tốn một chút!"
+    },
+    "34": {
+      "issue": "Cụm 'Thật bất ngờ, không di chuyển, không lời nói' dịch thoát ý kém, mang cảm giác văn dịch cứng.",
+      "suggestion": "Chẳng cần động thủ hay cất lời mà đã thu thập được Ngụy Trì Cung!"
+    },
+    "37": {
+      "issue": "CN gọi là '苏公子' (Tô công tử), bản dịch lại dịch là 'Sư huynh' là sai đại từ xưng hô.",
+      "suggestion": "“Tô công tử, cứ hỏi tự nhiên.” Đoạn Thụy tràn đầy kỳ vọng nói."
+    },
+    "45": {
+      "issue": "Cụm 'Mày râu' dịch từ '眉毛' là chưa chính xác vì '眉毛' chỉ là lông mày, không bao gồm râu.",
+      "suggestion": "Lông mày của nghĩa phụ rất nhạt..."
+    },
+    "51": {
+      "issue": "Câu văn bị ngắt cụt và lủng củng ở vế 'Nghĩa phụ tập luyện công pháp cường thân kiện thể lại phát điên.'",
+      "suggestion": "Nghĩa phụ đã tập luyện công pháp cường thân kiện thể mà lại phát điên."
+    },
+    "56": {
+      "issue": "Dùng từ 'hạ bộ' không phù hợp ngữ cảnh võ hiệp (tiếng Trung '小腹' là bụng dưới / đan điền).",
+      "suggestion": "...hai tay đặt ở bụng dưới, hai chân chống lên ngực..."
+    },
+    "59": {
+      "issue": "Cụm 'âm độc chi cảm' còn vương vấn văn phong Hán Việt cứng nhắc.",
+      "suggestion": "...càng lúc càng có cảm giác âm độc."
+    },
+    "60": {
+      "issue": "Đoạn Thụì dịch sai chính tả (Thụì -> Thụy), xưng hô sai (Sư huynh -> Tô công tử)",
+      "suggestion": "Đoạn Thụy... Tô công tử"
+    },
+    "61": {
+      "issue": "Đoạn Thụì sai chính tả",
+      "suggestion": "Đoạn Thụy"
+    },
+    "62": {
+      "issue": "Đoạn Thụì sai chính tả",
+      "suggestion": "Đoạn Thụy"
+    },
+    "63": {
+      "issue": "Đoạn Thụì sai chính tả",
+      "suggestion": "Đoạn Thụy"
+    },
+    "65": {
+      "issue": "Xưng hô sai (Sư huynh -> Tô công tử)",
+      "suggestion": "Đa tạ Tô công tử."
+    },
+    "68": {
+      "issue": "Lậm cấu trúc Hán (tính từ làm phó từ: 'từ từ quỳ xuống')",
+      "suggestion": "ngồi xổm xuống điểm huyệt."
+    }
+  }
+}

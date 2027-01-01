@@ -1,0 +1,97 @@
+{
+  "id": 283,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Dịch tên chương '分头行动' thành 'Phân Đầu Hành Động' là dịch lướt theo từ điển, nghĩa chuẩn trong ngữ cảnh này là 'Hành động chia tay mỗi người một ngả' hoặc 'Chia ra hành động'.",
+      "suggestion": "Chương 133: Chia Ra Hành Động"
+    },
+    "2": {
+      "issue": "Lỗi chính tả 'doanh' thành 'do' hoặc gõ nhầm: '做到角落里' dịch là 'ngồi vào góc khuất' nhưng nguyên văn là 'zuò dào' (đến ngồi vào).",
+      "suggestion": "ngồi vào góc"
+    },
+    "3": {
+      "issue": "Dịch sai '震惊百里' (Chấn Kinh Bách Lý) thành 'Kinh Súng Bách Lý'.",
+      "suggestion": "'Chấn Kinh Bách Lý'"
+    },
+    "5": {
+      "issue": "Lỗi Hán Việt và cụm từ tối nghĩa: '风起云涌' dịch là 'phong khởi vân du' (mây trôi gió thổi) nghe rất cứng, chuẩn phải là 'mây tuôn gió thổi' hoặc 'gió nổi mây vần'. 'cỏ non bị lật turf' -> thảm cỏ bị nhổ bật/cuốn bay.",
+      "suggestion": "gió nổi mây vần, chớp giật sấm rền, đại địa nứt toác, cây cối gãy gục, thảm cỏ bị hất văng, nhà cửa sụp đổ, khắp nơi đen thui..."
+    },
+    "14": {
+      "issue": "Thiếu sót nghĩa và lạm dụng từ Hán Việt: '雷电之属' dịch là 'thuộc loại sấm sét' tạm ổn nhưng chưa thoát ý 'thuộc về lôi điện'.",
+      "suggestion": "Đường đệ của Tưởng Hoành Xuyên bị giết, Cuồng Dao có mặt tại hiện trường, vết thương do đao cũng mang thuộc tính lôi điện."
+    },
+    "16": {
+      "issue": "Đoạn này dịch lỗi cực kỳ nghiêm trọng, biến tên nhân vật và binh khí thành lộn xộn: '名宿' (danh túc/bậc túc cao vọng trọng) dịch thành 'danh tướng'; '冤枉了狂刀' dịch sai tên thành 'Khuông Đao'; '刀法和兵器' dịch thành 'pháp kiếm và vũ khí' (đao pháp thành pháp kiếm).",
+      "suggestion": "Nhưng hôm nay Tưởng Hoành Xuyên đã tuyên bố với mấy vị bậc túc cao vọng trọng rằng hôm qua hắn quá lỗ mãng, chưa hỏi cho rõ đã oan uổng Cuồng Dao, sự việc quá trùng hợp, tất có gian tình. Hơn nữa vết thương do đao tuy mang thuộc tính lôi điện, nhưng thực chất lại có chút khác biệt so với đao pháp cùng binh khí của Cuồng Dao. Cho nên hắn đang đi khắp nơi tìm kiếm Cuồng Dao để cầu xin tha thứ."
+    },
+    "18": {
+      "issue": "Cấu trúc '心灵修为' dịch thành 'tâm linh tu vi' rất lậm văn phong convert/Hán Việt.",
+      "suggestion": "có thể bước vào Nhân Bảng, tu vi tâm cảnh của Tưởng Hoành Xuyên không thể nào thấp, dù có điên cuồng, dù có nhập ma, cũng sẽ không để cơn giận che mờ lý trí."
+    },
+    "19": {
+      "issue": "Lỗi cực kỳ ngớ ngẩn ở cuối: '背刀负剑' (bối đao phụ kiếm - vác đao đeo kiếm) lại bị dịch thành 'Bút đao phùng kiếm'.",
+      "suggestion": "Mang đao vác kiếm, đi trên đại đạo."
+    },
+    "20": {
+      "issue": "Dịch thừa từ 'đồng hồ' trong 'Ba khắc đồng hồ'.",
+      "suggestion": "Ba khắc sau, Mạnh Kỳ..."
+    },
+    "26": {
+      "issue": "Cụm '天高地阔而小江河' dịch thành 'trời cao đất rộng, sông nhỏ nước hẹp' bị tối nghĩa và gượng ép.",
+      "suggestion": "trời cao đất rộng, sông ngòi chằng chịt."
+    },
+    "28": {
+      "issue": "Đại từ nhảy ngôi đột ngột ('ta', 'ngươi, Tô Mạnh' không khớp văn cảnh đối thoại cổ trang).",
+      "suggestion": "“Hôm qua Tưởng mỗ bốc đồng tức giận, thất thố tâm cảnh, còn xin Tô thiếu hiệp lượng thứ.”"
+    },
+    "36": {
+      "issue": "Dịch sai chức vụ '代青绶' (Đại Thanh Thụ) thành 'Đại Thanh Thụ' và '总镖头' (Tổng tiêu đầu) thành 'tổng soái đầu'.",
+      "suggestion": "“Sau đó ta cùng Lục Phiến Môn Dư Ngân Chương, Đại Thanh Thụ, Trấn Viễn Tiêu Cục Lương tổng tiêu đầu cùng kiểm tra thi thể..."
+    },
+    "42": {
+      "issue": "Dùng từ 'lược lược' không thuần Việt, 'đệ huynh' dịch chưa chuẩn quan hệ họ hàng (đây là đường đệ/em họ).",
+      "suggestion": "Mạnh Kỳ sơ lược kể lại chuyện quan tài và việc chưởng quỹ ngậm giấy trong miệng. Cuối cùng hỏi: “Tưởng huynh, có huynh trấn giữ, sao em họ của huynh lại bị người ta sát hại?”"
+    },
+    "46": {
+      "issue": "Cụm 'trường cao thủ Thiên Tự Số Một' dịch cứng, 'bị ép thế chấp nợ nần' câu văn chưa mượt.",
+      "suggestion": "“Ta liên lạc không được với tam đệ, đành bí mật đến Mạo Lăng, phát hiện hắn căn bản không gặp chuyện gì, chỉ là mê muội cờ bạc, thua sạch sành sanh tại sòng bạc Thiên Tự Hào, bị giữ lại gạt nợ. Khổ sở lắm mới gom đủ tiền chuộc người ra.”"
+    },
+    "47": {
+      "issue": "Câu văn tiếng Việt bị ngắt quãng vô lý ở cuối: 'từ kẻ chủ mưu, nhắc nhở ta cẩn thận với người thân khác!'",
+      "suggestion": "“Ta thấy chuyện này quỷ dị, cố ý không lộ diện, dùng tên giả ở khu nhà gần tam đệ để điều tra kẻ đã dẫn ta đến Mạo Lăng. Tối qua bỗng có manh mối, nhưng bị lừa đi một vòng rồi thoát mất. Về đến nơi vừa uống xong một chén trà thì nghe thấy động tĩnh từ Hòa Phong Tiểu Trúc, ta liền vội vàng qua xem, đúng lúc bắt gặp, trong lòng vừa kinh hãi vừa phẫn nộ, cho rằng đó là lời cảnh cáo nhằm vào ta từ kẻ chủ mưu. Cẩn thận những người thân khác!”"
+    },
+    "50": {
+      "issue": "Lỗi dịch cú pháp 'ngươi nói chuyện đó, ta nào biết là chuyện gì'",
+      "suggestion": "Nghe xong lời miêu tả của Tưởng Hoành Xuyên, Mạnh Kỳ cười khổ một tiếng: “Chính ta cũng đang mù tịt, ngươi nói cái gọi là chuyện kia, ta nào biết là chuyện gì?”"
+    },
+    "52": {
+      "issue": "Lỗi trật tự từ 'có nghi ngờ đối tượng nào không'",
+      "suggestion": "“Tưởng huynh, có đối tượng nào để hoài nghi không?”"
+    },
+    "60": {
+      "issue": "Dịch nhầm tên '邱非' (Khâu Phi) thành 'Chu Phi', và dịch nhầm '机缘' thành 'nguyên cơ' (trong khi các câu sau dùng cơ duyên/nguyên cơ không đồng nhất, bản dịch gốc bên dưới dùng cơ duyên, nhưng ở đây dùng nguyên cơ là lẹm nghĩa, hơn nữa tên riêng Khâu Phi bị sai).",
+      "suggestion": "Khâu Phi đã đắc được “cơ duyên”..."
+    },
+    "61": {
+      "issue": "Từ '机缘' ở câu 60 và 61 nên dịch thống nhất là 'cơ duyên' thay vì 'nguyên cơ'.",
+      "suggestion": "“Tưởng huynh, cơ duyên có cần thời điểm cố định không?”"
+    },
+    "62": {
+      "issue": "Từ '机缘' lặp lại, nên dịch là 'cơ duyên'.",
+      "suggestion": "Tưởng Hoành Xuyên khẳng định: “Không cần, nhưng cơ duyên xuất thế hình như tập trung trong một khoảng thời gian.”"
+    },
+    "63": {
+      "issue": "Lỗi lặp từ 'sóng ngầm' ('ngầm sóng ngầm cuồn cuộn').",
+      "suggestion": "“Tưởng huynh, Mạo Lăng tụ tập vô số cao thủ trẻ tuổi, sóng ngầm cuồn cuộn, chuyện này e là có ẩn tình..."
+    },
+    "65": {
+      "issue": "Dịch nhầm '掌柜' (chưởng quỹ / chủ quán) thành 'quản gia'.; Xưng hô 'tại hạ' không khớp với đại từ '我/ngoại tánh' mà Mạnh Kỳ hay dùng (thường tự xưng là ta hoặc dùng tên), và bản gốc không dùng chữ tại hạ ở đây.",
+      "suggestion": "...ta sẽ đi điều tra mục đích đến Mạo Lăng của những cao thủ trẻ tuổi khác."
+    }
+  }
+}

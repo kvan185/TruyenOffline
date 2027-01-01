@@ -1,0 +1,49 @@
+{
+  "id": 273,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Dịch nhầm tên riêng Lý nạp thiếp/Lý Cung (李充), lão đầu/lão Chung đầu (老钟头), Tưu Phi (邱非).",
+      "suggestion": "Sửa thành: Lý Sung, lão Chung đầu, Khâu Phi."
+    },
+    "3": {
+      "issue": "Tưu Phi dịch sai.",
+      "suggestion": "Sửa thành: Khâu Phi."
+    },
+    "9": {
+      "issue": "Lâu thuyền nhà Tưu -> nhà Khâu.",
+      "suggestion": "Sửa thành: Lâu thuyền nhà Khâu đã..."
+    },
+    "15": {
+      "issue": "Đoàn thuyền nhà Tưu -> nhà Khâu.",
+      "suggestion": "Sửa thành: cùng thuyền nhà Khâu xuôi dòng mà đi..."
+    },
+    "16": {
+      "issue": "Dịch sai 'hồng hoang kiếp nạn' (历次浩劫 - các lần hạo kiếp qua).",
+      "suggestion": "Sửa thành: trong các lần hạo kiếp..."
+    },
+    "42": {
+      "issue": "Từ \"thư giãn\" chưa chính xác trong ngữ cảnh y tế/bệnh lý (giúp người bệnh dễ thở hơn).",
+      "suggestion": "giúp hắn dễ chịu hơn"
+    },
+    "52": {
+      "issue": "Cụm \"tình cảm buông đao\" dịch sai nghĩa từ \"纵刀之情\" (纵 ở đây là tung hoành, phóng khoáng, ý chỉ sự sảng khoái khi múa đao).",
+      "suggestion": "hào tình tung đao"
+    },
+    "59": {
+      "issue": "Dùng từ \"bất nhẫn\" không hợp ngữ cảnh (\"不耐\" là thiếu kiên nhẫn, sốt ruột).",
+      "suggestion": "chút thiếu kiên nhẫn nào"
+    },
+    "80": {
+      "issue": "Thuật ngữ vũ khí trong kiếm hiệp không dùng 'nhập bao' mà dùng 'vỏ đao' hoặc 'hoàn tụ'. 'Thu đao nhập bao' nghe hơi hiện đại và văn phong kiếm hiệp chưa chuẩn.",
+      "suggestion": "Thanh niên thu đao vào vỏ, quay đầu rời khỏi bờ đê, bước về phía chủ nhà."
+    },
+    "81": {
+      "issue": "Cụm 'sợ đến xanh mặt, sắc mặt trắng bệch' bị lặp nghĩa (xanh mặt và trắng bệch là một).",
+      "suggestion": "“Có thư của ngươi.” Chủ trọ vừa chứng kiến cảnh tượng ban nãy, sợ đến tái mặt."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 263,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "8": {
+      "issue": "Dịch cụm từ '地头蛇' thành 'con trăn địa phương' nghe rất cứng và lạ tai trong tiếng Việt.",
+      "suggestion": "Đổi thành 'thổ địa' hoặc 'địa phương xưng hùng'."
+    },
+    "9": {
+      "issue": "Câu dịch tiếng Việt 'Kính đề Lý bổ đầu, mong ngài bày trợ nhiều.' bị lủng củng, không khớp với ngữ cảnh đối thoại tự nhiên.",
+      "suggestion": "Đổi thành 'Phiền Lý bổ khoái chiếu cố nhiều hơn.'"
+    },
+    "10": {
+      "issue": "Cụm 'càng đồng tình bằng cả hai tay và hai chân' dịch sai nghĩa của từ '举双手双脚赞同' (giơ hai tay hai chân ủng hộ/tán thành hoàn toàn).",
+      "suggestion": "Đổi thành 'càng giơ hai tay hai chân tán thành'."
+    },
+    "11": {
+      "issue": "Lỗi dịch tên người '蔡祥' thành 'Tài Tường Cai Hương' bị lặp và sai, hơn nữa tên này thuộc nhóm cần giữ nguyên hoặc dịch chuẩn là Thái Tường (giống câu 14). Đồng thời lỗi gõ 'Địa Đô' thay vì Nghiệp Đô.",
+      "suggestion": "Sửa thành 'Xác của Thái Tường được phát hiện bốn ngày trước khi bản văn thư tới Nghiệp Đô'."
+    },
+    "15": {
+      "issue": "Dùng từ 'Tiểu quan' không phù hợp với chức vụ bổ khoái cấp thấp trong Lục Phiến Môn.",
+      "suggestion": "Đổi thành 'Biên chức tuân mệnh' hoặc 'Thuộc hạ xin tuân mệnh'."
+    },
+    "16": {
+      "issue": "Câu dịch 'bị gạt sang để điều tra chuyện này, không lạ gì hắn được hưởng lợi ích của chức hiệp lý bổ đầu, sau này chắc chắn sẽ bị phạt' diễn đạt lủng củng, sai logic nhân quả so với bản gốc.",
+      "suggestion": "Đổi thành 'Hóa ra Tiểu Tô bổ đầu bị đày đến đây để điều tra vụ án này, thảo nào được ban cho chức vị hiệp lý bổ đầu, sau này e là khó tránh khỏi việc bị liên lụy trừng phạt!'"
+    },
+    "17": {
+      "issue": "Lỗi trật tự từ 'dẫn ta đi gặp Dao Xà' trong khi tiếng Trung là '带去我见一下刀疤' (đưa ta đi gặp Đao Ba - Sẹo Lượng).",
+      "suggestion": "Đổi thành 'dẫn ta đi gặp Đao Ba'."
+    },
+    "33": {
+      "issue": "Tên nhân vật Đao Xa bị dịch sai âm Hán Việt và không thống nhất (Đao Xa ở câu 33, Đao Xa ở câu 35).",
+      "suggestion": "Đổi Đao Xa thành Đao Ba."
+    },
+    "37": {
+      "issue": "Dịch từ 不耐 (bất nại: thiếu kiên nhẫn) thành bất nhẫn là sai nghĩa.",
+      "suggestion": "Đổi không chút bất nhẫn thành không chút thiếu kiên nhẫn."
+    },
+    "38": {
+      "issue": "Dịch sai nát bét đoạn đầu: '整个阳夏' (Cả Dương Hạ) dịch thành 'Cả mùa Dương Hạ', '郑知事' dịch thành 'Trịnh Cự Sơn' (lệch tên riêng đã khóa Trịnh Cự Sơn), '腆著老脸上门叨扰' dịch thành 'nhổ mặt già cỗi tới xâm phạm', '传音入密' dịch thành 'truyền âm vào mật'. Lại còn gọi nhầm tên nhân vật Lý Sung thành Lý Trùng.",
+      "suggestion": "Sửa lại: \"Cả thành Dương Hạ, người có thể khiến Đao Ba nể mặt không nhiều, trong nha môn chỉ có Trịnh tri sự là có tư cách này, ta cũng nhờ điểm ấy mới dám dày mặt đến quấy rầy. Tiểu Tô bổ đầu, ngươi vạn lần không được hành động hồ đồ, chi bằng thế này, lát nữa chủ yếu để ta lên tiếng, ngươi có thắc mắc gì cứ dùng truyền âm nhập mật nói cho ta. À, ngươi biết truyền âm nhập mật chứ?\""
+    },
+    "40": {
+      "issue": "Cụm từ 'rốt cuộc là kẻ dễ gây ra lòng đố kỵ' chưa mượt, mang tính dịch máy.",
+      "suggestion": "chẳng qua là dễ khiến người ta sinh lòng đố kỵ thôi."
+    },
+    "41": {
+      "issue": "Tên 'Dao Xa' là dịch sai từ '刀疤' (Đao Ba - mặt sẹo). Cần sửa lại theo đúng nghĩa ngoại hiệu của nhân vật.",
+      "suggestion": "Bảy năm trước, Đao Ba lên đến vị trí hiện tại..."
+    },
+    "42": {
+      "issue": "Lỗi dịch tên 'Dao Xa'.",
+      "suggestion": "“Hắn sao lại lấy biệt danh là Đao Ba? Hoàn toàn không có phong thái của cao thủ tả đạo.” Mạnh Kỳ hỏi bâng quơ."
+    },
+    "43": {
+      "issue": "Lỗi dịch tên 'Dao Xa', đoạn đầu câu dùng từ 'vết sẹo dao' không tự nhiên.",
+      "suggestion": "Lý Sung cười khẽ: “Vấy vết sẹo trên mặt hắn là thương tích nặng nhất mà hắn từng chịu khi còn trẻ... sau đó hắn tuyên bố lấy Đao Ba làm hiệu, không quên chuyện ngày xưa sơ sẩy bị người ta ám toán.”"
+    },
+    "49": {
+      "issue": "Lỗi dịch tên 'Dao Xa', cụm 'Ngõ nhà hắn ở tồi tàn' không khớp với bối cảnh '院子' (viện tử/cái viện, sân nhà).",
+      "suggestion": "Xuyên qua cửa hàng bên ngoài, qua thiên tỉnh, vượt qua lớp lớp hộ vệ, Mạnh Kỳ cuối cùng cũng gặp được hào cường Dương Hạ, cao thủ tả đạo, “Đao Ba” Diêm Hiểu. Cái viện hắn ở tồi tàn, hoàn toàn không xứng với thân phận..."
+    },
+    "50": {
+      "issue": "Lỗi dịch tên 'Dao Xa'.",
+      "suggestion": "Hắn buông thả quá đáng thật…… Gặp Đao Ba, trong lòng Mạnh Kỳ chỉ hiện lên câu này."
+    },
+    "51": {
+      "issue": "Lỗi dịch tên 'Dao Xa'.",
+      "suggestion": "Trong phòng khách của Đao Ba đặt thẳng một chiếc giường lớn màu đen..."
+    },
+    "52": {
+      "issue": "Lỗi dịch tên 'Dao Xa'.",
+      "suggestion": "...chẳng lẽ cho rằng ta Đao Ba không còn lửa giận sao?"
+    }
+  }
+}

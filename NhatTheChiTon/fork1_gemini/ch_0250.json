@@ -1,0 +1,57 @@
+{
+  "id": 250,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'vào mật hỏi' do dịch máy từ 'chuẩn bị truyền âm nhập mật' hoặc tương tự, cấu trúc tiếng Việt không tự nhiên.",
+      "suggestion": "truyền âm hỏi."
+    },
+    "14": {
+      "issue": "Thành ngữ '灯下黑' dịch là 'đèn dưới bóng tối' nghe lủng củng và Hán Việt.",
+      "suggestion": "chính là 'quang minh chính đại dưới bóng râm' hoặc 'dưới đèn thì tối'."
+    },
+    "17": {
+      "issue": "Lỗi chính tả từ 'phàm' trong 'toàn quân phàm mất'.",
+      "suggestion": "toàn quân vong mạng hoặc toàn quân tiêu diệt."
+    },
+    "20": {
+      "issue": "Câu 'chúng ta chắc chắn sẽ bắt trước những tiểu yêu ở ngoại vi' dùng từ 'bắt trước' sai chính tả (phải là 'bắt chước', hoặc ở đây dùng 'bắt giữ', 'tóm lấy' sẽ chuẩn ngữ cảnh tra hỏi hơn).",
+      "suggestion": "Chúng ta chắc chắn sẽ bắt giữ những tiểu yêu ở ngoại vi để tra hỏi"
+    },
+    "22": {
+      "issue": "Cụm 'khả năng chúng bỏ sót là rất cao,虽然也有点靠运气' bị gãy câu, vế '虽然' bị sót chưa dịch thành 'mặc dù'.",
+      "suggestion": "Loại địa điểm này, khả năng chúng bỏ sót là rất cao. Mặc dù cũng có phần dựa vào may mắn, nhưng Mạnh Kỳ vẫn nắm chắc vài phần."
+    },
+    "32": {
+      "issue": "Câu 'Mạnh Kỳ và Giang Chỉ Vi cùng những người khác lộ vẻ nghi hoặc trên mặt. Chứ không phải là bẫy sao?' dịch thô và sai sắc thái câu hỏi tu từ '莫非是陷阱？' (Chẳng lẽ là bẫy?).",
+      "suggestion": "Mạnh Kỳ, Giang Chỉ Vi và những người khác đều lộ vẻ nghi hoặc, chẳng lẽ là bẫy?"
+    },
+    "48": {
+      "issue": "Từ 'Bộc Phong' (nhà dịch nhầm từ 捕风) trong 'mật thám Bộc Phong' là sai nghĩa; trong Lục Phiến Môn, bộ phận này chuyên đi điều tra tin tức nên phải dịch là 'Bộ Phong'.",
+      "suggestion": "trở thành mật thám Bộ Phong"
+    },
+    "52": {
+      "issue": "Cụm từ 'thiên thân pháp' (thiên = trời) là lỗi gõ phím/chính tả, bản gốc là '施展开身法' (thi triển ra thân pháp).",
+      "suggestion": "thi triển thân pháp"
+    },
+    "53": {
+      "issue": "Từ 'được' trong 'né tránh những tiểu yêu nằm ngổn ngang lười biếng trong chùa' thừa chữ hoặc lủng củng, hơn nữa chữ '躲避著' dùng chữ Hán giản thể '著' lọt vào bản dịch tiếng Việt.",
+      "suggestion": "né tránh tiểu yêu nằm ngổn ngang lười biếng trong chùa"
+    },
+    "64": {
+      "issue": "Dùng từ 'Bất số' sai chính tả tiếng Việt, và thừa chữ 'hành' trong Tây Du hành.",
+      "suggestion": "Vô số suy nghĩ trào dâng... truyện Tây Du:"
+    },
+    "69": {
+      "issue": "Dịch '大无谓' thành 'đại vô vi' là sai nghĩa gốc Phật giáo, '无畏' ở đây là vô úy (không sợ hãi).",
+      "suggestion": "...tỏa ra lưu ly tịnh quang, đại quang minh, đại vô úy, đại từ bi."
+    },
+    "73": {
+      "issue": "Cụm 'từ từ lưu chuyển khúc điệu thiền' nghe rất cứng và văn phong hiện đại, không hợp tiên hiệp.",
+      "suggestion": "...còn tấm biển Đại Lôi Âm Tự từ từ lưu chuyển thiền vận."
+    }
+  }
+}

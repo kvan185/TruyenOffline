@@ -1,0 +1,65 @@
+{
+  "id": 269,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'bẫy sai' và 'lợi dụng lúc yếu vào' lạm dụng cấu trúc Hán Việt, đọc rất cứng và khó hiểu.",
+      "suggestion": "Sửa thành: 'một bước sai, từng bước sai, nếu lại một lần nữa, dồn toàn lực, sẽ không bẽ bàng đến thế'."
+    },
+    "20": {
+      "issue": "Dịch từ 'uy vận kỳ dị' không thuận tai và mang âm hưởng Hán Việt cứng nhắc.",
+      "suggestion": "Thay bằng 'vần điệu kỳ lạ' hoặc 'ý vị đặc biệt'."
+    },
+    "29": {
+      "issue": "Cụm từ 'pháp võ' ngược thứ tự (võ pháp/võ công), 'pháp cờ' nghe thô.",
+      "suggestion": "Sửa thành 'Võ công thật kỳ lạ... Mạnh Kỳ chỉ có thể dựa vào sự giải đọc chiêu thức và dấu hiệu của 'Độc Cô Cửu Kiếm' để ra chiêu, chỉ có thể dùng cách đánh cờ để mưu tính.'"
+    },
+    "33": {
+      "issue": "Dùng 'khí thật' là sai lệch thuật ngữ (phải là 'chân khí' hoặc 'nội lực'), 'như đã tiên cảm một nhát' lủng củng.",
+      "suggestion": "Sửa thành 'Nội lực và chân khí bên trong bỗng bùng nổ, như núi gầm biển động, lũ lụt vỡ đê, Mạnh Kỳ chỉ có thể triệt tiêu bớt một chút, trường kiếm tựa như biết trước hất lên một cái, gạt văng cây gậy.'"
+    },
+    "34": {
+      "issue": "Dịch '剑柄' (chuôi kiếm) thành 'kiếm bích' là sai nghĩa hoàn toàn.",
+      "suggestion": "Sửa thành 'chảy về phía chuôi kiếm'."
+    },
+    "36": {
+      "issue": "Lỗi lặp từ 'có một' (có một có một) và cụm từ 'xung quanh nơi' lủng củng.",
+      "suggestion": "Sửa thành 'Những cơn âm phong vây quanh khiến Mạnh Kỳ có cảm giác lạnh thấu xương, máu huyết lạnh lẽo, cứng đờ.'"
+    },
+    "44": {
+      "issue": "Cấu trúc 'thần kỳ kiếm pháp trước đây từng đánh bại Tiêu Nguyệt' lậm văn phong Trung Quốc, cụm từ 'thần kỳ kiếm pháp' nghe ngang.",
+      "suggestion": "bộ kiếm pháp thần kỳ từng đánh bại Tiêu Nguyệt trước đây"
+    },
+    "47": {
+      "issue": "Câu 'hồi đó mình liên tục công kích nhiều kiếm' lủng củng, dùng đại từ chưa mượt.",
+      "suggestion": "hồi đó hắn liên tục tung ra rất nhiều kiếm"
+    },
+    "48": {
+      "issue": "Dùng từ 'bề ngoài tưởng như bị bức mà ra những chiêu đỡ lúng túng' chưa thuần Việt.",
+      "suggestion": "tuy trông có vẻ lúng túng vì bị ép phải đỡ đòn"
+    },
+    "56": {
+      "issue": "Từ 'trái tay lật lên' dịch chưa chuẩn động từ lật bàn tay.",
+      "suggestion": "lật ngược tay trái"
+    },
+    "65": {
+      "issue": "Lọt tiếng Anh 'Rely' vào câu văn tiếng Việt.",
+      "suggestion": "Dựa vào thực lực của ngươi mà cũng muốn giết lão đầu này?"
+    },
+    "66": {
+      "issue": "'Đao Sa' là dịch thô từ '刀疤' (Sẹo Lồi / Sẹo Đao), trong võ hiệp không gọi tên biệt hiệu kiểu này.",
+      "suggestion": "Chỉ mạnh hơn 'Sẹo Đao' nửa trù tính mà thôi! / Chỉ hơn 'Sẹo Đao' nửa bậc!"
+    },
+    "67": {
+      "issue": "Cụm từ 'tự hành tiêu tán' lậm cấu trúc Hán Việt nặng nề.",
+      "suggestion": "Thần sắc Mạnh Kỳ phẳng lặng như giếng cổ, chân khí không chống cự mà tự tan đi, nhanh chóng trống rỗng."
+    },
+    "73": {
+      "issue": "Cụm 'niệm đầu điện chuyển' dịch nghĩa đen từ tiếng Trung, đọc rất cứng và lậm văn phong convert.",
+      "suggestion": "Kẻ đuổi thi nhân tâm niệm chuyển động cực nhanh, từ bỏ ý định tự mình ra tay, trực tiếp hạ lệnh:"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 271,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "32": {
+      "issue": "Cụm '形势比人强' dịch là 'thế lực hơn người' là sai nghĩa. Ở đây có nghĩa là 'tình thế ép người' hoặc 'thế cô người yếu', hoàn cảnh không cho phép chống cự.",
+      "suggestion": "Tình thế ép người"
+    },
+    "33": {
+      "issue": "Cụm '守护心灵' dịch là 'hộ tống tâm linh' nghe rất văn phong Google dịch, không phù hợp võ hiệp.",
+      "suggestion": "bảo vệ tâm linh / thủ hộ tâm thần"
+    },
+    "38": {
+      "issue": "Từ 'huyện thành' ở đây không chính xác với bối cảnh '郡城衙门' (Phủ nha quận thành/thành quận).",
+      "suggestion": "quận thành"
+    },
+    "42": {
+      "issue": "Dịch nhầm '崔先生' (Thôi tiên sinh) thành 'ông Côi'.",
+      "suggestion": "nhưng vì có Thôi tiên sinh ở đây"
+    },
+    "52": {
+      "issue": "Dư chữ 'Nàng' trước 'Tiêu Nguyệt' dẫn đến lặp và lộn xộn đại từ.",
+      "suggestion": "Toàn thân Tiêu Nguyệt run rẩy dữ dội"
+    },
+    "57": {
+      "issue": "'老钟头' là lão Chung đầu, dịch 'lão đầu già' là thừa từ và không sát.",
+      "suggestion": "Đây là lão Chung đầu?"
+    },
+    "58": {
+      "issue": "'扬长而去' là nghênh ngang/hiên ngang bỏ đi, dịch 'dương dương tự đắc rời đi' chưa chuẩn sắc thái.",
+      "suggestion": "Lão Chung đầu ăn mòn hấp thụ Tiêu Nguyệt, nghênh ngang bỏ đi"
+    },
+    "61": {
+      "issue": "Dùng từ 'lão đầu' trống không không tự nhiên, nguyên tác là '老钟头' (Lão Chung Đầu).",
+      "suggestion": "Lão Chung Đầu có thừa thời gian, thu dọn sạch sẽ mọi thứ..."
+    },
+    "66": {
+      "issue": "'giải thoát' là dịch sai từ '释然' (thích nhiên - buông bỏ nghi ngờ, nhẹ nhõm). 'rất dễ suy đoán' ngược nghĩa với '非常理能够推断' (không thể dùng lý lẽ bình thường để suy đoán).",
+      "suggestion": "Nhưng hắn lập tức nhẹ nhõm, rút ra được một bài học: kẻ tu luyện Thiên Ma Công tính tình thay đổi, cực đoan hẹp hòi, gần như kẻ điên, không thể dùng lý lẽ thường tình để suy đoán, giống như nữ ma đầu tâm thần Cố Tiểu Tang, sau này đối mặt với bọn họ, không thể cứ dựa vào lô-gíc bình thường."
+    }
+  }
+}

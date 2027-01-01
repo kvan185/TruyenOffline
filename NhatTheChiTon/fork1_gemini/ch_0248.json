@@ -1,0 +1,57 @@
+{
+  "id": 248,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Cụm 'giải quyết Bán Bộ Ngoại Cảnh' dịch sai nghĩa chữ '解决' trong ngữ cảnh này. Ở đây ý chỉ uy lực của mỗi âm thanh chỉ tương đương với mức độ uy hiếp/đánh ngang ngửa một kẻ địch ở cấp bậc Bán Bộ Ngoại Cảnh.",
+      "suggestion": "mỗi âm thanh chỉ có uy lực tương đương mức độ đối phó với Bán Bộ Ngoại Cảnh."
+    },
+    "12": {
+      "issue": "Cụm 'tiệt lấy càn thiên' dịch thô, chữ '苍天' ở đây là thanh thiên/thượng thiên/trời xanh, kết hợp với Chân Võ Tiệt Thiên Kiếm.",
+      "suggestion": "tiệt đoạn trời xanh!"
+    },
+    "17": {
+      "issue": "Câu '转妖怪就成了五指，右三左二' dịch thoát ý nhưng hơi lủng củng và cụt lủn.",
+      "suggestion": "trong chớp mắt yêu quái chỉ còn lại năm ngón tay, bên phải ba, bên trái hai."
+    },
+    "18": {
+      "issue": "Từ 'bật bật' lặp chữ nghe không tự nhiên.",
+      "suggestion": "hất văng Đằng Xà Kiếm ra."
+    },
+    "19": {
+      "issue": "Câu 'Gửi là tử thiếp' ngắt câu sai, lạm dụng dấu chấm làm đứt đoạn ý văn ('送的是死帖' là dùng kiếm chiêu mang ý nghĩa gửi thiếp báo tử).",
+      "suggestion": "mang theo tử thiếp, tử hồng kiếm khí bộc phát..."
+    },
+    "43": {
+      "issue": "Dịch chưa chuẩn nghĩa từ '要害' (hiểm yếu/yết hầu) thành 'huyệt đạo'.",
+      "suggestion": "tránh được chỗ hiểm"
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'Phá Yêu Thiến' (lẽ ra là Phá Yêu Tiễn - 破妖箭).",
+      "suggestion": "Phá Yêu Tiễn"
+    },
+    "51": {
+      "issue": "Lặp từ 'Tử Thương Tím' ( 紫殇 - Tử Thương).",
+      "suggestion": "tung ra Tử Thương."
+    },
+    "55": {
+      "issue": "Cụm 'đạo vương' là từ Hán Việt gượng ép, không mượt.",
+      "suggestion": "mới là quan trọng nhất."
+    },
+    "57": {
+      "issue": "Lỗi dịch tên chiêu thức '十二琅嬛神音' (Thập Nhị Lang嬛 Thần Âm / Thập Nhị Lang Hoàn Thần Âm).",
+      "suggestion": "Thập Nhị Lang Hoàn Thần Âm"
+    },
+    "63": {
+      "issue": "Dùng từ 'hiệu ứng' mang phong cách game/hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "Đổi 'hiệu ứng của' thành 'uy lực của' hoặc bỏ hẳn chữ hiệu ứng."
+    },
+    "64": {
+      "issue": "Dính từ convert: 'đem'; Cấu trúc 'Đem Chân Chân chạy trốn' bị lậm văn Convert/Hán Việt.",
+      "suggestion": "Đưa Chân Chân trốn chạy,"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": 318,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 30,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'trừ ra' bị lặp từ và cứng nhắc do dịch sát cấu trúc '除非之外'.",
+      "suggestion": "Sửa thành 'ngoài ra' hoặc 'trừ cái đó ra'."
+    },
+    "3": {
+      "issue": "Lặp từ 'hoa văn' (đầy những hoa văn chạm rỗng, tạo thành hoa văn khá phức tạp).",
+      "suggestion": "Sửa thành 'đầy những đường nét chạm rỗng, cấu thành những hoa văn khá phức tạp'."
+    },
+    "5": {
+      "issue": "'Giang Chỉ Vi cùng nàng lại gần' nghe giống văn dịch Trung, 'pháp lý nội ẩn' và 'vật chất hỗn hợp' chưa mượt.",
+      "suggestion": "Sửa thành 'Giang Chỉ Vi bước đến cạnh nàng, đưa tay nhận lấy... Không có nội vận pháp lý, chỉ là chất liệu hỗn hợp đặc biệt.'"
+    },
+    "9": {
+      "issue": "Tên pháp bảo '芥子环' trong từ điển đã khóa hoặc dịch sai chính tả (芥子环 là Giới Tử Hoàn, không phải Khôi Tử Hoàn).",
+      "suggestion": "Sửa thành 'Giới Tử Hoàn'."
+    },
+    "11": {
+      "issue": "Dùng từ 'định giá' không phù hợp với ngữ cảnh Lục Đạo Luân Hồi Chi Chủ giám định vật phẩm.",
+      "suggestion": "Sửa thành 'giám định'."
+    },
+    "12": {
+      "issue": "Câu tiếng Việt thiếu chủ ngữ hoặc vị ngữ rõ ràng ('Giang Chỉ Vi chỉ là theo thói quen nhắc nhở một câu').",
+      "suggestion": "Sửa thành 'Giang Chỉ Vi chỉ theo thói quen nhắc nhở một câu'."
+    },
+    "14": {
+      "issue": "'Tịch dương tây hạ' là cụm Hán Việt giữ nguyên chưa được thuần Việt hóa.",
+      "suggestion": "Sửa thành 'Mặt trời lặn về tây'."
+    },
+    "17": {
+      "issue": "Dùng dấu chấm sai ngữ pháp giữa các vế câu liệt kê ('khối gỗ. Cũng không còn tượng').",
+      "suggestion": "Sửa thành 'khối gỗ, cũng không còn tượng'."
+    },
+    "18": {
+      "issue": "Tên nhân vật '陆之平' (Lục Chi Bình) bị mâu thuẫn với từ điển khóa '陆大先生' (Lục Đại Tiên Sinh). Trong đoạn này nguyên tác gọi Lục Đại Tiên Sinh, cần đồng nhất.",
+      "suggestion": "Sửa 'Lục Chi Bình' thành 'Lục Đại Tiên Sinh'."
+    },
+    "20": {
+      "issue": "Dịch cụm 'thủy triều lớn ở Cẩm Thủy' lủng củng và chưa thoát ý.",
+      "suggestion": "Đổi thành: 'sau cơn đại triều ở Cẩm Thủy'."
+    },
+    "22": {
+      "issue": "Cụm 'lửa dữ nấu dầu' dịch nghĩa đen từ '烈火烹油' nghe rất cứng và không hợp văn phong kiếm hiệp tiếng Việt.",
+      "suggestion": "Đổi thành: 'như lửa hồng nấu dầu' hoặc 'như hoa gấm trên lửa'."
+    },
+    "24": {
+      "issue": "Cụm 'nguồn nước không có' bị lậm cấu trúc Hán Việt, đảo ngữ không tự nhiên.",
+      "suggestion": "Đổi thành: 'suối không nguồn'."
+    },
+    "27": {
+      "issue": "Dịch '这件木雕就当是你旁观几日的礼物' thành 'món đồ chạm gỗ này...' chưa thực sự mượt.",
+      "suggestion": "Đổi thành: 'món tượng gỗ này coi như quà tạ lễ vì ngươi đã quan sát mấy ngày qua.'"
+    },
+    "35": {
+      "issue": "Từ 'quan trọng là ăn cua' dịch thiếu từ 'nhưng' (重要是吃蟹).",
+      "suggestion": "Đổi thành: 'quan trọng là được ăn cua.'"
+    },
+    "37": {
+      "issue": "Đoạn 'sợ nàng bị打击' dịch là 'sợ nàng bị tổn thương' không đúng nghĩa trong ngữ cảnh này (đả kích/chê bai người khác).",
+      "suggestion": "Đổi thành: 'Mạnh Kỳ sợ nàng nói lời chê bai'."
+    },
+    "40": {
+      "issue": "Giọng nhạt nhẽo mang sắc thái chê bai, không hợp ngữ cảnh bình thản.",
+      "suggestion": "thờ ở đáp:"
+    },
+    "41": {
+      "issue": "Từ '恁个' là phương ngôn chỉ mức độ (thế này/sao mà), dịch 'Như vậy phiền phức quá' chưa sát nghĩa thốt lên kiểu 'Sao mà phiền thế'.; Cụm 'vây quanh đầy tỳ nữ gia nhân' bị lặp từ vây quanh.",
+      "suggestion": "xung quanh lại vây đầy tỳ nữ gia nhân,"
+    },
+    "46": {
+      "issue": "Cụm 'bị nước bọt sặc vào' lủng củng.",
+      "suggestion": "bị nước bọt làm sặc,"
+    },
+    "47": {
+      "issue": "Câu văn thiếu chủ ngữ ở vế sau do ngắt dấu phẩy.",
+      "suggestion": "Giang Chỉ Vi vốn chỉ đùa, thấy Mạnh Kỳ chuyển đề tài nên cũng không ngăn cản, mỉm cười nói:"
+    },
+    "50": {
+      "issue": "Món '月牙雪丝鱼' (nguyệt nha tuyết ti ngư) dịch là cá tuyết là sai nguyên liệu, nguyên tác không nói là cá tuyết.",
+      "suggestion": "cá sợi trăng lưỡi liềm."
+    },
+    "54": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn.",
+      "suggestion": "Gió thu lồng lộng, sóng nước dập dờn,"
+    },
+    "55": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn ở hai chỗ.",
+      "suggestion": "Đặt chén rượu xuống, Nguyễn Ngọc Thư lấy một con cua, động tác cực nhanh bóc vỏ tách chân, chỉ trong chớp mắt, thịt cua béo bở, gạch cua các loại đã hiện ra nguyên vẹn."
+    },
+    "57": {
+      "issue": "Lỗi chính tả '快蟹肉' (快 đọc chệch âm của 块) trong bản dịch thành 'khóa' hoặc sai chữ khối.",
+      "suggestion": "Chấm nước chấm, ăn một miếng thịt cua,"
+    },
+    "59": {
+      "issue": "Lỗi dịch cú pháp '让人孟奇食指大动'.",
+      "suggestion": "khiến Mạnh Kỳ thèm thuồng nhỏ dãi,"
+    },
+    "63": {
+      "issue": "Dùng từ 'trần trụi' cho con cua sau khi lột vỏ nghe thô và không hợp ngữ cảnh ẩm thực võ hiệp.",
+      "suggestion": "đã được lột sạch vỏ / đã trơ ra phần thịt"
+    },
+    "64": {
+      "issue": "Lỗi chính tả: 'ăn miếng thịt cua, chỉ thấy hương vị' nhưng trước đó lại gõ nhầm 'ăn nhanh thịt cua' hoặc 'ăn快'",
+      "suggestion": "ăn một miếng thịt cua"
+    },
+    "67": {
+      "issue": "Dùng 'tục ngữ' cho 俚词 (lời ca bình dân/ca dao tục ngữ miền quê) chưa chuẩn xác bằng 'khúc ca quê' hoặc 'dân ca'",
+      "suggestion": "những khúc dân ca bình dị"
+    },
+    "75": {
+      "issue": "Dùng 'thời này' là sai dịch (暂时没有线索 = tạm thời chưa có manh mối).",
+      "suggestion": "tiếc là tạm thời chưa có manh mối"
+    },
+    "77": {
+      "issue": "Xưng hô 'Sư huynh Tề' ngược thứ tự tên họ thông thường trong truyện kiếm hiệp (齐师兄 = Tề sư huynh).",
+      "suggestion": "Tề sư huynh"
+    },
+    "81": {
+      "issue": "Câu thơ dịch lửng lơ giữa tiếng Trung (phiên âm) và tiếng Việt, làm mất đi ý nghĩa văn học kinh điển.",
+      "suggestion": "“Đại giang cuồn cuộn chảy về đông, sóng gạn sạch anh hùng...”"
+    }
+  }
+}

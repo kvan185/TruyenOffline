@@ -1,0 +1,145 @@
+{
+  "id": 293,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 34,
+  "flagged": {
+    "7": {
+      "issue": "Cụm từ 'sống chết nhân' dịch từ '活死人' là chưa đúng nghĩa tiếng Việt, ở đây nên dịch là 'người sống chết' hoặc 'xác sống'.",
+      "suggestion": "mà chỉ sai khiến người sống chết hoặc giăng lên sương mù"
+    },
+    "8": {
+      "issue": "Lỗi lặp từ và cấu trúc Hán Việt 'phong ấn bố cục' đọc không thuận tai.",
+      "suggestion": "để phòng làm hỏng bố cục phong ấn."
+    },
+    "10": {
+      "issue": "Dùng từ 'huyệt đạo' cho '甬道' (sử đạo/hành lang trong lăng mộ) là sai nghĩa, '甬道' ở đây phải dịch là hành lang hoặc đường hầm.",
+      "suggestion": "lộ ra một con đường hầm lát bằng gạch xanh, hai bên đều có chín ngọn đèn đồng cổ kính, không hoa không văn, lặng lẽ cháy, xua đi bóng tối đen kịt trong đường hầm"
+    },
+    "11": {
+      "issue": "Ngắt câu cụt lủn và lỗi 'sống chết nhân'.",
+      "suggestion": "Mạnh Kỳ bước vào trước, do lối vào chật hẹp nên Giang Chỉ Vi lùi lại một bước. Bỗng nhiên, ánh điện ngân bạch từ vòm trời rơi xuống, trường thương với tư thế chậm rãi đâm về phía Mạnh Kỳ, người mặc áo rộng tay dài lại tấn công!"
+    },
+    "14": {
+      "issue": "Câu văn bị ngắt quãng vô lý ('so sánh với hắn. Kiếm Cực Quang Điện...', 'trong một chiêu “nhanh” duy nhất. Đã phá vỡ...'), dịch chưa mượt.",
+      "suggestion": "so với nó, Cực Quang Điện Kiếm của Tiêu Trấn Hải chẳng khác nào trò trẻ con, đã vượt qua ranh giới tiên phàm ở chữ 'nhanh'."
+    },
+    "19": {
+      "issue": "Lỗi 'sống chết nhân' và 'huyệt đạo'.",
+      "suggestion": "Nhân lực phản chấn, người mặc áo rộng tay dài lượn vòng bay lên, bám sát vòm trời di chuyển nhanh chóng, biến mất ở cuối đường hầm."
+    },
+    "23": {
+      "issue": "Dịch nhầm '活死人' (hoạt tử nhân/xác sống) thành 'Họa Tử Nhân', và '镇压中的恶鬼' (ác quỷ trong trấn áp / ác quỷ bị trấn áp) thành 'ác quỷ đang trấn áp hắn'.",
+      "suggestion": "Đổi 'Họa Tử Nhân' thành 'hoạt tử nhân', và '‘ác quỷ’ đang trấn áp hắn' thành '‘ác quỷ’ bị trấn áp bên trong hắn'."
+    },
+    "25": {
+      "issue": "Lỗi dịch sót chữ '反噬' (phản phệ) thành 'phản kích trước đó'.",
+      "suggestion": "Đổi 'phản kích trước đó' thành 'sự phản phệ trước đó'."
+    },
+    "27": {
+      "issue": "Lọt tiếng Anh 'Rely' vào câu văn tiếng Việt.",
+      "suggestion": "Đổi 'Rely vào bản thân và những người khác' thành 'Dựa vào bản thân bọn họ'."
+    },
+    "29": {
+      "issue": "Dịch nhầm '活死人' (hoạt tử nhân/xác sống) thành 'Họa Tử Nhân'.",
+      "suggestion": "Đổi 'Họa Tử Nhân' thành 'hoạt tử nhân'."
+    },
+    "30": {
+      "issue": "Lỗi dịch sai thành ngữ '挟山岳负沧海' (kẹp núi mang biển lớn / mang núi vác biển) và dịch cứng nhắc 'kè núi ải biển'.",
+      "suggestion": "Đổi 'kè núi ải biển' thành 'mang theo uy thế lở núi lấp biển'."
+    },
+    "32": {
+      "issue": "Lỗi dùng từ Hán Việt chưa mượt 'tích thế' và dịch nhầm '活死人' thành 'Họa Tử Nhân', '传承' (truyền thừa) thành 'di truyền'.",
+      "suggestion": "Đổi thành: 'chỉ cảnh giác tích lũy thế công, bởi vì họ nhìn ra được hoạt tử nhân mặc áo rộng tay dài đang kích thích tiềm năng của Mạnh Kỳ, tiềm năng có được từ truyền thừa sót lại của “Thiên Đả Ngũ Lôi Oanh”'."
+    },
+    "36": {
+      "issue": "Dịch nhầm '活死人' thành 'Họa Tử Nhân'.",
+      "suggestion": "Đổi 'Họa Tử Nhân' thành 'hoạt tử nhân'."
+    },
+    "37": {
+      "issue": "Bỏ sót một chữ trong danh sách tinh ý (快、缓、重、虚等: nhanh, chậm, nặng, hư v.v.) nhưng bản dịch lại chấm lửng cụt lủn sau 'hư', đồng thời lỗi cấu trúc 'đối với... đã có...'.",
+      "suggestion": "Đổi thành: '“Thiên Đả Ngũ Lôi Oanh, chẳng lẽ là năm loại tinh nghĩa nhanh, chậm, nặng, hư...?” Giang Chỉ Vi quan sát hai người giao thủ, đã hiểu thêm phần nào về thức Thần Tiêu Cửu Diệt này.'"
+    },
+    "40": {
+      "issue": "雷神取名字和你一样。 dịch thành Thần Lôi lấy tên giống ngươi chưa chính xác ý gốc (Lôi Thần đặt tên giống ngươi/tên của ngươi là do Lôi Thần đặt).",
+      "suggestion": "“Tên của Lôi Thần cũng giống như ngươi.” hoặc “Lôi Thần lấy tên giống ngươi vậy.”"
+    },
+    "41": {
+      "issue": "外景活死人仅是喂招 dịch là 'Ngoại Cảnh sống chết' là sai, 'hoạt tử nhân' ở đây là 'người sống chết' hoặc 'thi cối/cương thi' dạng người sống mà như đã chết (đối luyện).",
+      "suggestion": "Vì kẻ chết trôi Ngoại Cảnh chỉ đang luyện chiêu..."
+    },
+    "43": {
+      "issue": "声音飘荡 dịch là 'bay lơ lửng' nghe kỳ lạ, không hợp ngữ cảnh miêu tả âm thanh.",
+      "suggestion": "Giọng nói của Nguyễn Ngọc Thư thoắt ẩn thoắt hiện."
+    },
+    "46": {
+      "issue": "甬道 dịch là 'huyệt đạo' là sai, 'chuyên đạo/hành lang mộ' trong lăng mộ phải dịch là 'đường hầm' hoặc '甬道' là dâm đạo/甬道. Ở đây là đường hầm/hành lang trong mộ.",
+      "suggestion": "Xuyên qua con đường hầm này..."
+    },
+    "50": {
+      "issue": "唯我唯剑 dịch là 'chỉ có ta và kiếm' lạm dụng cấu trúc Hán Việt 'duy ngã duy kiếm' nhưng chưa đủ tự nhiên trong văn phong thuần Việt.",
+      "suggestion": "Rốt cuộc người sau trong lòng chỉ có kiếm đạo."
+    },
+    "51": {
+      "issue": "Dấu chấm câu sai giữa câu 'bất kể đi theo con đường nào vào.'",
+      "suggestion": "“Cũng có nghĩa là, bất kể đi theo con đường nào vào, đều sẽ đi qua hai trong chín tầng bố cục này?”"
+    },
+    "54": {
+      "issue": "Cắt Thiên Kiếm Pháp là dịch sai tên kiếm pháp, phải là Tiệt Thiên Kiếm Pháp theo nghĩa thông lệ.",
+      "suggestion": "...nắm giữ ba thức Tiệt Thiên Kiếm Pháp..."
+    },
+    "57": {
+      "issue": "旋即化成粉末，成雷霆森林浮现 dịch thoát ý sai cú pháp tiếng Việt: 'liền nhanh thành bột, rồi hiện ra rừng sấm sét'.",
+      "suggestion": "...mặt đất trước tiên cháy đen, lập tức hóa thành bột mịn, một khu rừng sấm sét hiện ra."
+    },
+    "60": {
+      "issue": "Cụm 'hơn mười ba mười bốn tên' dịch thô và lậm cấu trúc Hán '十三四名'.",
+      "suggestion": "hơn chục tên"
+    },
+    "61": {
+      "issue": "Cụm 'Mạnh Kỳ cùng các người' nghe cứng và không thuần Việt.",
+      "suggestion": "Mạnh Kỳ và những người khác"
+    },
+    "63": {
+      "issue": "Cụm 'Năng khí được kéo dắt' dịch sai nghĩa của '气机牵动' (Khí cơ dắt dẫn/kéo động).",
+      "suggestion": "Khí cơ dắt dẫn"
+    },
+    "67": {
+      "issue": "Cụm 'một cái dựa vào' là lỗi dịch máy thô từ '一下靠在了'.",
+      "suggestion": "ngả người tựa vào"
+    },
+    "70": {
+      "issue": "Cụm 'thảm kêu thê lương' lộn xộn trật tự từ.",
+      "suggestion": "thét lên thê lương"
+    },
+    "71": {
+      "issue": "Dịch nhầm '劲装' (cận trang/quần áo gọn gàng) thành 'mặc áo giáp hầm hố'; dịch lộn trật tự tên kiếm đã khóa.",
+      "suggestion": "Tề Chính Ngôn vung Long Văn Xích Kim Kiếm... mặc trang phục gọn gàng"
+    },
+    "72": {
+      "issue": "Cụm 'long vô giác' (rồng không sừng) nghe kém thuần Việt, gốc Hán là '无角之龙' (giao long/rồng không sừng).",
+      "suggestion": "giao long không sừng"
+    },
+    "74": {
+      "issue": "Cụm 'đỡ trên tay trái' chưa chính xác với hành động cầm/nâng (托着).",
+      "suggestion": "nâng trong tay trái"
+    },
+    "75": {
+      "issue": "Cụm 'từng đoạn tụng kinh chi thanh' lậm cấu trúc Hán.",
+      "suggestion": "từng hồi tiếng kinh tụng"
+    },
+    "79": {
+      "issue": "Lỗi ngữ pháp 'Chúng thối rữa nhanh chóng, chỉ trong một tức, tất cả đều hóa thành mủ nước'.",
+      "suggestion": "Chúng thối rữa rất nhanh, chỉ trong một nhịp thở đã hóa thành mủ nước"
+    },
+    "80": {
+      "issue": "Dùng từ 'Hoạt Xạ Nhân' cho '活死人' (Hoạt Tử Nhân) là sai nghĩa và sai chính tả, '活死人' phải dịch là Hoạt Tử Nhân (người sống mà như đã chết). Cụm 'thảm kêu' cấu trúc ngược và thô.",
+      "suggestion": "Đổi 'Hoạt Xạ Nhân' thành 'Hoạt Tử Nhân', và 'phát ra tiếng thảm kêu' thành 'phát ra tiếng kêu thảm thiết'."
+    },
+    "81": {
+      "issue": "Dùng từ 'Hoạt Xạ Nhân' cho '活死人' (Hoạt Tử Nhân) là sai.",
+      "suggestion": "Đổi 'Hoạt Xạ Nhân' thành 'Hoạt Tử Nhân'."
+    }
+  }
+}

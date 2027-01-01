@@ -1,0 +1,61 @@
+{
+  "id": 288,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Thành ngữ '珠玉在前' (ngọc quý ở trước) bị dịch thoát nghĩa thành 'lấy ngọc trước mắt', gây khó hiểu.",
+      "suggestion": "Đổi thành: 'nếu không nhờ nàng mượn ngọc quý ở trước mở cửa phế tích Cửu Trọng Thiên'"
+    },
+    "12": {
+      "issue": "Cụm 'trang phục kình trang màu chàm thẫm' bị lặp từ (kình trang bản chất là trang phục gọn gàng để vận động).",
+      "suggestion": "Đổi thành: 'Tề Chính Ngôn mặc kình trang màu chàm thẫm'"
+    },
+    "18": {
+      "issue": "Câu 'Nàng tuổi đã lớn, hơn mười chín tuổi' dịch chữ '渐长' (lớn dần) không mượt, 'tuổi đã lớn' dễ gây hiểu lầm thành già.",
+      "suggestion": "Đổi thành: 'Nàng dần trưởng thành, đã hơn mười chín tuổi'"
+    },
+    "19": {
+      "issue": "Lỗi chính tả 'Thanh Thấu Bộc Đầu' (phải là Thanh Tự Bộ Đầu theo hệ thống Lục Phiến Môn).",
+      "suggestion": "Đổi thành: 'Thanh Tự Bộ Đầu'"
+    },
+    "22": {
+      "issue": "Dịch '六扇门捕头' thành 'đầu mục' chưa chuẩn, trong bối cảnh Lục Phiến Môn phải là bộ khoái/bổ đầu.",
+      "suggestion": "Đổi 'đầu mục' thành 'bổ đầu' hoặc 'bộ khoái'."
+    },
+    "25": {
+      "issue": "Dịch '我外出游历' thành 'Ta đi du lịch' mang cảm giác hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "Đổi 'Ta đi du lịch' thành 'Ta ra ngoài du lịch' hoặc 'Ta ra ngoài lịch lãm'."
+    },
+    "28": {
+      "issue": "Dịch '即将打开九窍' thành 'sắp mở Cửu Khoáng' là sai thuật ngữ cảnh giới, phải là cửu khiếu.",
+      "suggestion": "Đổi 'Cửu Khoáng' thành 'Cửu Khiếu'."
+    },
+    "31": {
+      "issue": "Dịch '开了六窍' thành 'mở được Lục Khoáng' là sai thuật ngữ cảnh giới.",
+      "suggestion": "Đổi 'Lục Khoáng' thành 'Lục Khiếu'."
+    },
+    "35": {
+      "issue": "Đoạn dịch bị lỗi lởm chởm và dịch sai: '实力不俗' dịch thành 'sức lực không hèn hạ' (lỗi nặng); '琴心天生' dịch thành 'tâm hồn nhạc cung bẩm sinh' (nghĩa tối nghĩa); '茂陵' bị lọt chữ nguyên bản tiếng Anh 'Maoling'.",
+      "suggestion": "Sửa lại: 'dẫu cho thực lực không tầm thường, cầm tâm thiên sinh, nhưng từ xưa chưa từng được phép ra ngoài lịch lãm... Mạo Lăng nằm ngay Giang Đông'."
+    },
+    "38": {
+      "issue": "Dịch '表哥' thành 'bác' là sai đại từ xưng hô trong ngữ cảnh nhóm tiểu đội luân hồi (biểu ca/anh họ).",
+      "suggestion": "Đổi 'bác' thành 'biểu ca' hoặc 'anh họ'."
+    },
+    "48": {
+      "issue": "Cụm 'một cái bao trùm' dịch từ '一下将四人包裹' là lỗi lạm dụng từ hoặc dịch máy, '一下' ở đây biểu thị hành động xảy ra nhanh chóng.",
+      "suggestion": "Thanh quang đại thịnh, lập tức bao trùm bốn người, biến mất trong bóng tối u ám."
+    },
+    "52": {
+      "issue": "Cụm 'cao nhân thượng thế' nghe cứng và ngược cấu trúc tiếng Việt so với '世外高人'.",
+      "suggestion": "Thầy của hắn là một lão đạo sĩ tóc bạc trắng, tay cầm Càn Khôn Bàn, mình giắt Mai Hoa Thiêm, dáng vẻ như một cao nhân ẩn thế."
+    },
+    "56": {
+      "issue": "Từ 'bá lẫm' (霸临) dịch chưa mượt, đồng thời vế sau chưa thoát ý.",
+      "suggestion": "Cho dù là các đời Cửu Hương Chi Chủ, hoặc những cường giả đạt danh hiệu “Thiên Nguyên”, uy bá đương thế..."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 258,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "5": {
+      "issue": "Dùng từ 'đại ải' (giữ nguyên Hán Việt) nghe cứng và không thuần Việt trong ngữ cảnh này.",
+      "suggestion": "Bị thương chút, thi độc nhập thể, nhưng không tính là trở ngại lớn / đại sự."
+    },
+    "10": {
+      "issue": "Lỗi chính tả 'Chum thanh đăng'.",
+      "suggestion": "Cây thanh đăng / Chiếc thanh đăng"
+    },
+    "11": {
+      "issue": "Từ '著称' (nổi tiếng/được gọi là) bị dịch sai nghĩa thành 'chất liệu gì đó...'.",
+      "suggestion": "Thân đèn không biết làm bằng chất liệu gì, không hề sụp đổ..."
+    },
+    "13": {
+      "issue": "Dấu chấm sai quy cách giữa câu: 'cầm thanh đăng. Về phía...' hoặc lủng củng.",
+      "suggestion": "cầm lấy thanh đăng, bước về phía Giang Chỉ Vi và những người khác."
+    },
+    "14": {
+      "issue": "Dấu chấm sai quy cách giữa câu: 'vết thương. Một bên'.",
+      "suggestion": "vết thương, một bên quay đầu nhìn ra ngoài điện:"
+    },
+    "15": {
+      "issue": "Dấu chấm sai quy cách giữa câu: 'Tề sư huynh. Ta vốn...'.",
+      "suggestion": "Tề sư huynh, ta vốn nghĩ sau khi ngươi thoát khỏi con quái vật đó..."
+    },
+    "17": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc và sai đại từ nhân xưng: 'giúp ta và các người, hởi là một...'.",
+      "suggestion": "giúp đỡ mọi người, đây mới chính là sinh tử chi giao chân chính!"
+    },
+    "22": {
+      "issue": "Cụm từ 'tâm lực giao cùi' là lỗi đánh máy sai chính tả chữ 'cùy' hoặc Hán Việt, nguyên tác là 心力交瘁 (tâm lực giao tụy).",
+      "suggestion": "Nguyễn Ngọc Thư đã ổn định thương thế, chỉ là tâm lực giao tụy, nhắm mắt nghỉ ngơi, chẳng buồn nhúc nhích..."
+    },
+    "23": {
+      "issue": "Cụm 'đèn xanh' chưa thuần, 青灯 dịch là 'thanh đèn' hoặc 'đèn xanh thẳm/thanh đăng' sẽ hợp không khí tu tiên võ hiệp hơn.",
+      "suggestion": "...Mạnh Kỳ đặt thanh đăng trước mặt Giang Chỉ Vi..."
+    },
+    "30": {
+      "issue": "捕风密探 dịch là 'mật thám Bộc Phong' bị sai âm Hán Việt, 捕风 (bổ phong) nghĩa là bắt gió, thường dịch là 'Bộ Phong mật thám' hoặc 'mật thám Bộ Phong'.",
+      "suggestion": "...ta định chấp nhận lời mời của Lục Phiến Môn, làm mật thám Bộ Phong..."
+    },
+    "31": {
+      "issue": "Từ 'tra hỏi' không phù hợp ngữ cảnh tự suy ngẫm về thân thế của bản thân.",
+      "suggestion": "Cũng phải tra cứu lại thân thế của mình, phòng khi đến Thần Đô xảy ra bất trắc."
+    },
+    "33": {
+      "issue": "Giống câu 30, 捕风密探 cần sửa thành 'Bộ Phong mật thám'.",
+      "suggestion": "“Bộ Phong mật thám không tệ, chúng ta bí mật quá nhiều..."
+    },
+    "43": {
+      "issue": "Dùng từ 'hơi nước' cho từ '氤氲' (hơi khí/mây mù bao phủ) là chưa chính xác trong cảnh trị liệu của chủ thần.",
+      "suggestion": "Bên người mây mù bốc lên, mát lạnh thấm vào lòng..."
+    },
+    "45": {
+      "issue": "Cụm 'không phải điều trị có thể loại bỏ' là văn cứng, lậm cấu trúc Hán.",
+      "suggestion": "Hiện tại mọi người thân tâm kiệt quệ, không phải cứ trị thương là hồi phục ngay, nếu đi tiếp đến Chân Võ Nghi Trủng..."
+    },
+    "54": {
+      "issue": "Dùng từ 'hộ tống bản thân' cho '护佑自身' là sai nghĩa (hộ tống là đi theo bảo vệ người di chuyển, ở đây là gia trì hộ thân).",
+      "suggestion": "...đốt cháy nghiệp lực, có thể hộ thân, vạn tà bất xâm..."
+    },
+    "55": {
+      "issue": "Dịch '冷玉佛像' thành 'tượng Phật Lạnh Ngọc' nghe thô và không thuận tai.",
+      "suggestion": "...nghi ngờ là phần tiếp theo của tượng Lãnh Ngọc Phật..."
+    },
+    "57": {
+      "issue": "Dùng từ 'do dự' thay cho '挣扎' (giãy giụa, ở đây ý nói giằng xé/đắn đo nội tâm) sẽ tự nhiên hơn.",
+      "suggestion": "...Giang Chỉ Vi mỉm cười nói, không chút đắn đo."
+    },
+    "59": {
+      "issue": "Dịch sai hoàn toàn tên chương gốc '第二更求' (cầu phiếu chương 2).",
+      "suggestion": "Cầu chương mới / Cầu phiếu chương 2"
+    }
+  }
+}

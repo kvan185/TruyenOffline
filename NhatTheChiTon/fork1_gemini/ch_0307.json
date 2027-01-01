@@ -1,0 +1,137 @@
+{
+  "id": 307,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 32,
+  "flagged": {
+    "8": {
+      "issue": "Nam Cung có thể có diện mạo hùng vĩ",
+      "suggestion": "Nam Cung thế gia có thể có mặt mũi lớn bao nhiêu"
+    },
+    "10": {
+      "issue": "Vừa Vừa Đủ",
+      "suggestion": "Vừa Tròn Vừa Trị"
+    },
+    "11": {
+      "issue": "ngoại sự trưởng lão của Vương thị. Canh giữ",
+      "suggestion": "ngoại sự trưởng lão của Vương thị, canh giữ"
+    },
+    "12": {
+      "issue": "nhưng rõ ràng hắn cho rằng Lãnh Vương do Du Yết Trúc có lợi cho việc làm rối loạn tình thế",
+      "suggestion": "nhưng rõ ràng hắn cho rằng Lang Vương đang lang thang có lợi cho việc làm đục ngầu cục diện"
+    },
+    "14": {
+      "issue": "Bắc Tắc",
+      "suggestion": "Bắc Nhai"
+    },
+    "16": {
+      "issue": "Bắc Tắc; đánh ra cự mãng",
+      "suggestion": "đánh rắn động cỏ / đánh cỏ động rắn"
+    },
+    "20": {
+      "issue": "Bắc Tắc là lỗi chính tả gõ sai, bản gốc là 北街 (Bắc Nhai/phố Bắc).",
+      "suggestion": "phố Bắc"
+    },
+    "22": {
+      "issue": "cụm 'để im lặng, để nghi ngờ tự lên men' dịch chưa thoát ý, lạm dụng từ. '不能什么也不做，任由怀疑发酵' là không thể mặc kệ không làm gì, để mặc cho mối nghi ngờ lan rộng/phát triển.",
+      "suggestion": "không thể mặc kệ không làm gì, để mặc cho mối nghi ngờ lan rộng, gây ra sai lầm lớn."
+    },
+    "28": {
+      "issue": "'rượu nước' là dịch thô từ 水酒 (thủy tửu: rượu nhẹ, rượu nhạt đãi khách).",
+      "suggestion": "nhấp rượu nhạt"
+    },
+    "29": {
+      "issue": "'Chiếc trà tử sa' thiếu từ bình/ấm.",
+      "suggestion": "Chiếc ấm tử sa"
+    },
+    "30": {
+      "issue": "Từ '楼主' dịch ở đây là 'chủ sự' chưa chuẩn bằng 'lâu chủ' (chủ nhân Anh Hùng Lâu). Các câu sau cũng tương tự.",
+      "suggestion": "Nhậm lâu chủ"
+    },
+    "32": {
+      "issue": "'trong lòng động đậy' nghe rất kỳ lạ, thuần Việt dùng 'trong lòng khẽ động' hoặc 'chợt động tâm'.",
+      "suggestion": "Mạnh Kỳ trong lòng khẽ động"
+    },
+    "33": {
+      "issue": "Lỗi dịch cụm '震惊百里之手' (thủ đoạn/tay của Chấn Kinh Bách Lý). Dịch là 'kẻ có thần thông kinh thiên động địa' là sai nghĩa gốc tên người/biệt hiệu.",
+      "suggestion": "mất mạng dưới tay Chấn Kinh Bách Lý?"
+    },
+    "38": {
+      "issue": "Lỗi dịch nhiều chỗ đoạn này: 'dù có kiếm báu, ta cũng chỉ phát huy được bao nhiêu' (刀 -> đao, 凡 -> phàm/sao lại thành ta), 'sức lực sáu bảy khuyết' (六七窍 -> lục thất khiếu), 'có ít nào có sức mạnh Ngoại Cảnh' (几有外景之威 -> gần như có uy thế Ngoại Cảnh).",
+      "suggestion": "Nếu thực lực không đủ, dù có bảo đao, thì có thể phát huy được mấy phần? Có mấy kẻ có thể dùng thực lực lục thất khiếu mà rút lui toàn thân từ tay kẻ đạt đến Thiên Nhân Hợp Nhất? Hôm đó phong vân biến ảo, gần như có uy thế Ngoại Cảnh, thực lực của Tô công tử qua đó có thể thấy được phần nào."
+    },
+    "40": {
+      "issue": "Câu 'phong khởi vân dung' là dịch thô từ chữ Hán (风起云涌 - phong khởi vân dũng)",
+      "suggestion": "Đổi thành 'phong vân cuồn cuộn' hoặc 'mây tuôn gió thổi'"
+    },
+    "42": {
+      "issue": "Lỗi lậm cấu trúc Hán 'chứ không phải thân tàn chí kiên' (身残志坚 trong võ hiệp thường chỉ nhân vật cụt tay cụt chân nhưng ý chí kiên cường, ở đây dùng 'thân tàn chí kiên' nghe kỳ quặc trong ngữ cảnh chiến đấu)",
+      "suggestion": "Đổi thành 'hoặc là thân mang trọng thương'"
+    },
+    "44": {
+      "issue": "Dịch nhầm '瞿九娘' (Cù Cửu Nương) thành 'Quả Cửu Nương'",
+      "suggestion": "Đổi thành 'Cù Cửu Nương'"
+    },
+    "45": {
+      "issue": "Cụm 'sớm nhất nổi danh tại đây' là văn phong dịch sát chữ Hán (最早在这里成名)",
+      "suggestion": "Đổi thành 'nổi danh ở đây từ sớm'"
+    },
+    "46": {
+      "issue": "Câu 'Nói đến sau' nghe rất cứng và lậm tiếng Hán (说到后来)",
+      "suggestion": "Đổi thành 'Nói đến đây' hoặc 'Càng về sau'"
+    },
+    "48": {
+      "issue": "Lỗi sai đại từ nhân xưng và dịch nhầm tên địa danh: 'tiễn từ' (đáng ra là cáo từ), 'Hùng Anh Lầu' (lệch tên Anh Hùng Lầu), 'ta' (đột ngột nhảy ngôi xưng hô thành ta trong khi văn bản đang dùng ngôi thứ ba kể về Mạnh Kỳ)",
+      "suggestion": "Đổi thành: '...đứng dậy cáo từ, lần này tới Anh Hùng Lầu, hắn đã giảm bớt một phần nghi ngờ đối với Nhậm Bình Sinh.'"
+    },
+    "49": {
+      "issue": "Dịch sai xưng hô: 'Sư ca' (thực tế gốc là 楼主任平生徒弟/hoặc đồng môn, ở đây Cung Thiếu Trạch gọi Mạnh Kỳ là Tô thiếu hiệp, dịch là 'Sư ca' là sai hoàn toàn nghĩa và xưng hô). 'Chủ nhân' dịch từ 楼主 (lâu chủ)",
+      "suggestion": "Đổi thành: '...Tô thiếu hiệp, lâu chủ đã buồn bã cả một ngày. May có ngươi đến giải khuây.'"
+    },
+    "50": {
+      "issue": "Câu 'Tùy tiện trò chuyện thôi' mang văn phong hiện đại, lọt tiếng thông tục",
+      "suggestion": "Đổi thành 'Chỉ trò chuyện phím vài câu thôi'"
+    },
+    "57": {
+      "issue": "Câu 'muốn cùng Tiêu huynh so tài nhanh' nghe cụt lủn và thô",
+      "suggestion": "Đổi thành 'muốn đọ xem ai nhanh hơn với Tiêu huynh'"
+    },
+    "61": {
+      "issue": "Lỗi chính tả 'kỹ ngáy khó chịu' (dịch lỗi từ 技痒难耐 - kỹ dưỡng nan nại, nghĩa là ngứa tay ngứa chân không chịu nổi).",
+      "suggestion": "ngứa ngáy khó chịu"
+    },
+    "62": {
+      "issue": "Câu 'Tiêu Trấn Hải giữ thân độc thân.' nghe cụt lủn và Hán việt cứng nhắc.",
+      "suggestion": "Tiêu Trấn Hải vẫn độc thân."
+    },
+    "63": {
+      "issue": "Nhảy đại từ xưng hô nhầm lẫn từ 'Mạnh Kỳ' thành 'Sư thiếu hiệp', trong khi '苏少侠' (Tô thiếu hiệp) là cách gọi giả danh của Mạnh Kỳ.",
+      "suggestion": "Tô thiếu hiệp?"
+    },
+    "64": {
+      "issue": "Dịch nhầm '苏某' (Tô mỗ) thành 'Sư mỗ'.",
+      "suggestion": "Tô mỗ luyện được một thức khoái đao, xin Tiêu huynh chỉ giáo."
+    },
+    "70": {
+      "issue": "Dịch sát nghĩa đen 'đánh động rắn' từ câu '打草惊蛇'.",
+      "suggestion": "rút dây động rừng"
+    },
+    "72": {
+      "issue": "Dịch sai '青绶' (Thanh thụy - dải lụa xanh/đai xanh chỉ chức quan) thành 'Thanh Thấu'.",
+      "suggestion": "Đại thanh thụy"
+    },
+    "75": {
+      "issue": "Cụm 'Nàng con gái chính của họ Nguyễn' ngữ pháp lủng củng, lậm convert.",
+      "suggestion": "Đích nữ nhà họ Nguyễn"
+    },
+    "81": {
+      "issue": "Dịch 宅院 thành 'cung điện' là sai nghĩa, từ này chỉ là phủ trạch/nhà ở; 机关暗器 dịch là 'cạm bẫy và vũ khí ẩn' nghe thô, nên dùng 'cơ quan ám khí'; 外景长辈 dịch 'ngoại cảnh trưởng bối' lậm cấu trúc Hán, nên đổi thành 'trưởng bối cảnh giới Ngoại Cảnh'.",
+      "suggestion": "Và cái sân gần đó là phủ trạch do nhà họ Nguyễn bí mật chuẩn bị ở Mạo Lăng, có mấy chỗ mật đạo cùng cơ quan ám khí. Nguyễn Ngọc Thư từng nói với Mạnh Kỳ rằng, nếu có trưởng bối cảnh giới Ngoại Cảnh đi theo, nàng sẽ công khai ở Đại Giác Tự hoặc nơi khác, còn ngầm trọ lại chỗ này."
+    },
+    "83": {
+      "issue": "Mao Lăng đã được dịch là Mạo Lăng ở câu 80 và 81, câu này dịch lệch thành Mạo Lăng là lỗi nhất quán tên riêng.",
+      "suggestion": "Mạnh Kỳ nghe tiếng đàn, lặng lẽ ngắm nhìn đêm thanh lạnh lẽo, tạm quên đi những dòng ngầm cuồn cuộn tại Mạo Lăng."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": 284,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 7,
+  "flagged_count": 21,
+  "flagged": {
+    "8": {
+      "issue": "Dịch thô '岁月' thành 'Tuổi Tháng', không hợp tên bảo đao/thần binh",
+      "suggestion": "Đổi 'Tuổi Tháng' thành 'Tuế Nguyệt'"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' chưa dịch",
+      "suggestion": "Đổi thành 'lập tức' hoặc 'chợt'"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Dịch thô '岁月' thành 'Tuổi Tháng'",
+      "suggestion": "Đổi 'Tuổi Tháng' thành 'Tuế Nguyệt'"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' chưa dịch, và dùng từ 'top mười' không hợp văn phong kiếm hiệp",
+      "suggestion": "Đổi '旋即' thành 'lập tức' và 'top mười Nhân Bảng' thành 'mười vị trí đầu Nhân Bảng'"
+    },
+    "20": {
+      "issue": "Dịch chưa sát nghĩa chữ '会尽天下', '会' ở đây là hội tụ/hội họp, không phải tận tuyệt.",
+      "suggestion": "Đúng vậy, sẽ hội tụ anh hùng thiên hạ."
+    },
+    "22": {
+      "issue": "Cụm 'tĩnh cực sinh động' là dịch âm cứng nhắc từ '静极思动' (trong lòng yên lặng tĩnh cực bỗng nảy sinh ý nghĩ muốn hoạt động/đi đây đi đó).",
+      "suggestion": "Cho nên bần đạo ở yên chán ngấy lại muốn động đậy, bèn đến Mạo Lăng dò xét..."
+    },
+    "26": {
+      "issue": "Cụm 'đứa trẻ bỏ nhà đi lạc' dịch sai nghĩa của '离家出走' (bỏ nhà ra đi).",
+      "suggestion": "Khi nói ra câu này, Mạnh Kỳ bỗng có cảm giác mình đang khuyên nhủ đứa trẻ bỏ nhà ra đi quay về vòng tay cha mẹ."
+    },
+    "30": {
+      "issue": "Tên đao '岁月' đã được quy ước dịch là Tuế Nguyệt, không dịch nghĩa thô là Tuổi Tháng.",
+      "suggestion": "Thanh Dư nắm lấy chuôi đao Tuế Nguyệt..."
+    },
+    "31": {
+      "issue": "Từ 'Nếm ra' (Nếm vị) dùng sai ngữ cảnh cho việc hiểu ý tứ qua lời nói.",
+      "suggestion": "Hiểu ra ý tứ trong lời nói của Thanh Dư, Mạnh Kỳ chắp tay: “Xin đạo huynh chỉ giáo.”"
+    },
+    "34": {
+      "issue": "Cụm 'ngang áp' chưa thuần Việt và khó hiểu cho nghĩa 'đè ép/trùm lên trên'.",
+      "suggestion": "...cho nên Thanh Dư mới có thuyết Thiên Đế đè ép thượng cổ."
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '陨落' chưa được dịch.",
+      "suggestion": "...Cửu Trọng Thiên biến mất, Thiên Đế vẫn lạc, ba vị đế còn lại..."
+    },
+    "39": {
+      "issue": "Tên đao '岁月' dùng Tuế Nguyệt thay cho Tuổi Tháng.",
+      "suggestion": "Thanh Dư chậm rãi rút Tuế Nguyệt, động tác cổ phác..."
+    },
+    "40": {
+      "issue": "Cụm '逝者如斯夫' là câu nổi tiếng của Khổng Tử (Kẻ đi qua như nước chảy thế đó / Ngày tháng trôi qua như thế đó), dịch 'người đi như nước chảy' là sai nghĩa.",
+      "suggestion": "Dịch là: Kẻ trôi đi như nước chảy thế đó! hoặc Ngày tháng trôi đi như nước chảy thế đó!"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '悠' trong 'dư vị悠 dài'.",
+      "suggestion": "Sửa thành: dư vị dài lâu hoặc dư vị kéo dài."
+    },
+    "48": {
+      "issue": "Dịch '岁月' thành 'Tuổi Tháng' nghe rất cứng và không thuần Việt, đây là tên chiêu thức/hoặc ý chỉ tuế nguyệt.",
+      "suggestion": "Nên để là 'Tuế Nguyệt' hoặc 'Năm Tháng' (nếu là tên đao/chiêu thức có thể để 'Tuế Nguyệt')."
+    },
+    "49": {
+      "issue": "Lại dịch '岁月' thành 'Tuổi Tháng'.",
+      "suggestion": "Sửa thành: 'Tuế Nguyệt'."
+    },
+    "54": {
+      "issue": "Lại dịch '岁月' thành 'Tuổi Tháng'.",
+      "suggestion": "Sửa thành: 'Tuế Nguyệt'."
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '恨不得'.",
+      "suggestion": "Sửa thành: hận không thể hoặc chỉ hận."
+    },
+    "80": {
+      "issue": "Dùng từ 'trực tiếp' thô, lậm cấu trúc Hán ngữ.",
+      "suggestion": "Rồi hắn cầm lấy bức tượng gỗ, bước thẳng ra ngoài."
+    }
+  }
+}

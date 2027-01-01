@@ -1,0 +1,53 @@
+{
+  "id": 309,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Câu văn bị lủng củng và cụt ngủn ở đoạn cuối do dịch sát từng từ.",
+      "suggestion": "Đổi 'Đỉnh điểm tiểu thuyết. 23.' thành 'Đỉnh Điểm Tiểu Thuyết.' hoặc lược bỏ nếu là nhãn trang web."
+    },
+    "5": {
+      "issue": "Dịch nhầm tên riêng '八臂天龙' (Bát Tí Thiên Long) thành Bát Tịch Thiên Long.",
+      "suggestion": "Sửa Bát Tịch Thiên Long thành Bát Tí Thiên Long."
+    },
+    "6": {
+      "issue": "Cụm '带着语气助词道' dịch thô là 'mang theo ngữ khí trợ từ nói', không tự nhiên trong tiếng Việt.",
+      "suggestion": "Sửa thành 'Mạnh Kỳ lên tiếng với giọng điệu đầy ẩn ý' hoặc 'Mạnh Kỳ mang theo vẻ ra chiều khó chịu'."
+    },
+    "13": {
+      "issue": "Dùng dấu chấm sai quy tắc, làm đứt đoạn câu 'sợi mát lạnh. Tựa như...'.",
+      "suggestion": "Sửa thành '...từng sợi mát lạnh, tựa như đang rửa sạch bụi trần.'"
+    },
+    "14": {
+      "issue": "Lỗi chấm câu giữa chừng: '...một mảnh hỗn độn. Đầy rẫy...' và từ 'chỉ' bị viết hoa sai.",
+      "suggestion": "Sửa thành '...bên trong một mảnh hỗn độn, đầy rẫy cỏ cây tàn tạ, linh thảo ở trung tâm...'"
+    },
+    "15": {
+      "issue": "Bản dịch tiếng Việt bị thiếu mất nửa câu đầu '真是什么都没留啊……连可持续发展都不知道……'.; Cụm 'nhà nước' là dịch lỗi từ '水榭' (thủy tạ - lầu nghỉ mát bên nước).",
+      "suggestion": "Sửa 'nhà nước' thành 'thủy tạ'."
+    },
+    "41": {
+      "issue": "Dịch '晃荡了一下' thành 'rung lắc dữ dội' là quá mức so với nguyên văn chỉ là lắc lư nhẹ một cái.; Dịch '黑气缭绕的手' thành 'bàn tay quấn quanh khí đen' chưa thật mượt mà phong cách tiên hiệp.",
+      "suggestion": "một bàn tay quấn quanh hắc khí..."
+    },
+    "42": {
+      "issue": "Dịch '万事休矣' thành 'vạn sự tiêu tan' hơi thô, trong võ hiệp thường dùng từ Hán Việt quen thuộc hơn.",
+      "suggestion": "...thì quả thật là vạn sự nghỉ ngơi!"
+    },
+    "48": {
+      "issue": "Dịch '著了道' thành 'dính bẫy' chưa thoát ý, ở đây là trúng chiêu/trúng đạo.",
+      "suggestion": "...kết quả lại trúng chiêu..."
+    },
+    "52": {
+      "issue": "Cụm '给深刻的教训' thiếu giới từ 'cho'.",
+      "suggestion": "...nếu hắn lại đến tập kích, chúng ta cho hắn một bài học sâu sắc..."
+    },
+    "59": {
+      "issue": "Lỗi đánh máy tên nhân vật '邱非' (Khâu Phi) thành 'Kiêu Phi' ở hai chỗ.; Cấu trúc '总让我芒刺在背' dịch 'làm ta cảm giác như có gai đâm lưng' bị lậm văn xuôi và dài dòng.",
+      "suggestion": "...luôn khiến ta như bị kim châm sau lưng."
+    }
+  }
+}

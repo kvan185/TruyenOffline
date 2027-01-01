@@ -1,0 +1,81 @@
+{
+  "id": 267,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "Dịch nhầm tên '崔先生' (Thôi tiên sinh) thành 'Tể tiên sinh'.",
+      "suggestion": "Tể tiên sinh -> Thôi tiên sinh"
+    },
+    "5": {
+      "issue": "Dịch nhầm '老钟头' (lão Chung đầu) thành 'lão Tông Đầu' và 'chán nản' (无聊 - ở đây ý là rảnh rỗi/thừa thãi).",
+      "suggestion": "lão Tông Đầu -> lão Chung đầu; không thể vì chán nản -> không thể rảnh rỗi quay lại vô cớ"
+    },
+    "6": {
+      "issue": "Lậm cấu trúc Hán 'trách nhiệm tâm' (责任心).",
+      "suggestion": "trách nhiệm tâm của bổ đầu -> tinh thần trách nhiệm của bổ đầu"
+    },
+    "8": {
+      "issue": "Từ 'cẩu thả' lệch sắc thái với gốc '鲁莽' (lỗ mãng, liều lĩnh).",
+      "suggestion": "May mà không lỗ mãng lao đến"
+    },
+    "10": {
+      "issue": "Dịch nhầm từ '绝顶' (tuyệt đỉnh) thành 'tuyệt đối'.; Nhảy tên nhân vật '李充' (Lý Sung) thành 'Lý Xương'.",
+      "suggestion": "Lý Xương -> Lý Sung"
+    },
+    "11": {
+      "issue": "Lỗi dịch thuật: '天色漆黑' dịch thành 'bầu trời thê lửng' (sai nghĩa); '烤著干粮' dịch thành 'nướng khô cắp' (sai chính tả/từ vựng).; Nhảy tên nhân vật '李充' (Lý Sung) thành 'Lý Xương'.",
+      "suggestion": "Lý Xương -> Lý Sung"
+    },
+    "13": {
+      "issue": "Lỗi đánh máy tên nhân vật '老钟头' thành 'lão Tông Đầu'.; Dịch sai nghĩa câu '都比过他一根手指' (không bằng một ngón tay của hắn).",
+      "suggestion": "Tất cả chúng ta cộng lại cũng chẳng bằng một ngón tay của hắn"
+    },
+    "25": {
+      "issue": "Nhân vật 刀疤 bị dịch nhầm thành Dao Thâm ở nhiều chỗ trong đoạn.",
+      "suggestion": "Đổi 'Dao Thâm' thành 'Đao Ba'."
+    },
+    "28": {
+      "issue": "Nhân vật 刀疤 bị dịch nhầm thành Dao Thâm.",
+      "suggestion": "Đổi 'Dao Thâm' thành 'Đao Ba'."
+    },
+    "33": {
+      "issue": "Lỗi dịch tên riêng '老钟头' thành 'lão Tông Đầu' và lặp câu 'Không thể biết được.' ở cuối.",
+      "suggestion": "Đổi 'lão Tông Đầu' thành 'lão Chung头' (hoặc lão Chung đầu), lược bỏ câu 'Không thể biết được.' thừa."
+    },
+    "34": {
+      "issue": "Ngắt câu sai ngữ pháp tiếng Việt ('thi thể. Không có...').",
+      "suggestion": "Sửa thành 'thi thể nhưng không có phát hiện gì lớn.'"
+    },
+    "39": {
+      "issue": "Ngắt câu sai ngữ pháp tiếng Việt ('vậy. Cùng với...').",
+      "suggestion": "Sửa thành 'vậy, cùng với những vết...'"
+    },
+    "60": {
+      "issue": "Cụm 'y như Diêu Tinh Lưu, Diêu Tiểu Quỷ vậy' dịch thừa chữ, lặp tên.",
+      "suggestion": "hệt như Diêu Tiểu Quỷ Diêu Tinh Lưu."
+    },
+    "61": {
+      "issue": "Thiếu chữ khi dịch 'lão đầu'",
+      "suggestion": "lão đầu họ Chương/lão già"
+    },
+    "66": {
+      "issue": "Từ 'lệnh một踉跄' dịch thành 'sững sờ' là sai nghĩa.",
+      "suggestion": "lảo đảo"
+    },
+    "68": {
+      "issue": "Cụm 'hàng đôi mắt thi thể phía sau đang nhìn ngươi' cấu trúc lủng củng.",
+      "suggestion": "sau lưng có từng đôi mắt của thây ma đang nhìn ngươi"
+    },
+    "78": {
+      "issue": "Từ '僵尸' dịch thành 'thi hài' chưa đủ độ mạnh so với cảnh tượng.",
+      "suggestion": "cương thi"
+    },
+    "80": {
+      "issue": "Dịch '僵尸' thành 'Thi hài' chưa chính xác trong văn cảnh võ hiệp/tiên hiệp, phải là 'cương thi' hoặc 'xác sống'.",
+      "suggestion": "Cương thi ngoài cửa, Diêu Tinh Lưu và Lý Sung trong cửa, ai nấy đều lộ vẻ ngơ ngác, không biết phải làm sao."
+    }
+  }
+}

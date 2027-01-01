@@ -1,0 +1,49 @@
+{
+  "id": 300,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Dịch sai từ '捕风密探' (Bộ Phong Mật Thám) thành 'mật thám Bộc Phong'.",
+      "suggestion": "nếu không dùng thân phận Bộ Phong Mật Thám"
+    },
+    "5": {
+      "issue": "Dịch sai tên đao '岁月' (Tuế Nguyệt) thành 'Tuổi Tháng'.",
+      "suggestion": "Thanh Dư tay phải cầm đao “Tuế Nguyệt”"
+    },
+    "12": {
+      "issue": "Lỗi dấu câu ngắt quãng giữa câu và từ 'tả nhiên' không thuần Việt.",
+      "suggestion": "Bề ngoài tiêu sái: “Cùng đi thôi, nếu lại gặp lại, ngươi ta liên thủ, nói không chừng có cơ hội giữ lại hắn.”"
+    },
+    "13": {
+      "issue": "Câu hỏi nhưng dùng dấu chấm hỏi ở cuối câu tường thuật, hoặc dùng '乐得如此' dịch là 'vui vẻ như vậy' chưa mượt.",
+      "suggestion": "“Được.” Mạnh Kỳ đương nhiên vui mừng, ngừng một chút nói: “Đạo huynh, tại hạ có một vấn đề muốn thỉnh giáo.”"
+    },
+    "15": {
+      "issue": "Cụm từ 'nói chuyện đối thoại ngày đó' bị lặp từ.",
+      "suggestion": "Đạo huynh có từng kể lại cuộc đối thoại hôm đó cho người khác không?"
+    },
+    "16": {
+      "issue": "Dùng dấu chấm giữa câu thay vì dấu phẩy.",
+      "suggestion": "Thanh Dư là đích truyền Huyền Thiên Tông, truyền nhân Thiên Đế chân chính..."
+    },
+    "24": {
+      "issue": "Dùng từ 'Bá Đầu' cho Lục Phiến Môn là sai cấp bậc và danh xưng, trong Lục Phiến Môn phải gọi là Bộ Đầu.",
+      "suggestion": "báo cho tên Bộ Đầu trực đêm về sự tình của Lang Vương Thiết Thăng."
+    },
+    "27": {
+      "issue": "Dùng từ 'Bá Đầu' (sai cấp bậc) và 'Thanh Thấu' (dịch sai chữ 青绶 - Thanh Thụ/Thanh Thụ Bộ Đầu).",
+      "suggestion": "Ngân Chương Bộ Đầu Dư Viễn Vọng, Thanh Thụ Bộ Đầu Đại Phi, Bang chủ Kim Tiền Bang..."
+    },
+    "37": {
+      "issue": "Lỗi dịch từ '街' (nhai/phố): Bắc Tắc, Lão Quan Đình Tắc. Phải là Bắc nhai, Lão Quan Đình nhai.",
+      "suggestion": "Hơn nữa, những nơi như Bắc nhai, Lão Quan Đình nhai, phạm vi ta có thể kiểm soát cũng có hạn."
+    },
+    "60": {
+      "issue": "Dịch sai địa danh '北街' (Bắc Nhai) thành 'Bắc Tuyền' ở cả câu 60, 61 và 62.",
+      "suggestion": "Sửa 'Bắc Tuyền' thành 'Bắc Nhai'."
+    }
+  }
+}

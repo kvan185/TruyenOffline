@@ -1,0 +1,61 @@
+{
+  "id": 310,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 5,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'còn lấy một chút giống nông phu?' lậm cấu trúc Hán và sai ngữ pháp tiếng Việt.",
+      "suggestion": "còn đâu chút dáng dấp nào của nông phu nữa?"
+    },
+    "6": {
+      "issue": "Dùng từ 'sự' không tự nhiên trong ngữ cảnh này ('không có sự').; Cụm 'tối ưu' hoặc 'tốt nhất' đã rõ, câu 'vui lòng...' không có nhưng 'cũng sẽ không có sự' lặp lại y hệt.",
+      "suggestion": "vì Tô hiền đệ sẽ không để ngươi xảy ra chuyện gì"
+    },
+    "7": {
+      "issue": "Cụm 'tạm thời phối hợp, mỗi người một tâm tư' dịch chưa mượt mà.",
+      "suggestion": "kiểu kết hợp tạm thời, mỗi người ôm một bụng tâm tư"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Từ 'vi mô' không hợp ngữ cảnh tu tiên/võ hiệp.; Có ký tự tiếng Trung lọt vào từ '不躁' (không vội không nộ).",
+      "suggestion": "không vội không nôn nóng"
+    },
+    "17": {
+      "issue": "Từ 'bạo mạt' là Hán Việt khó hiểu, không phổ thông.",
+      "suggestion": "lại lỗ mãng thế cơ chứ?"
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '弈 kỳ' trong câu dịch.",
+      "suggestion": "tâm trí đánh cờ sẽ càng thêm nồng nhiệt"
+    },
+    "30": {
+      "issue": "Dùng dấu chấm sai ngữ pháp giữa câu thoại (Vận dụng dấu chấm thay vì dấu phẩy), sót tên riêng Bát Tịch Thiên Long thay vì Bát Tê Thiên Long (hoặc theo từ điển nhưng ở đây lọt chữ Tịch).",
+      "suggestion": "Vì sao một chuyện đơn giản lại phải làm phức tạp đến vậy, kéo Vương đại công tử, Thanh Dư và những người khác vào?"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Dịch thừa chữ Hán và ngoặc đơn 'Nhậm楼主 (Chủ nhân)', '招惹 (gây ra)', dịch chưa thoát ý và lặp từ 'Nhậm Chủ nhân'.; Lỗi đánh máy tên riêng Bát Tịch Thiên Long (八臂天龙 là Bát Tê Thiên Long).",
+      "suggestion": "Bát Tê Thiên Long, Vân Lĩnh Tam Ưng e rằng có quan hệ không nhỏ với Nhậm楼主."
+    },
+    "33": {
+      "issue": "Lỗi tên riêng Bát Tịch Thiên Long.",
+      "suggestion": "rồi giết Khâu huynh, giết Bát Tê Thiên Long, đoạt hai mảnh vỡ Đông Dương Ấn, lặng lẽ lấy đi vật trong Nội Phủ."
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Cụm 'tầng lớp tư duy' nghe cứng và lậm QT/Hán Việt.",
+      "suggestion": "tầng bậc tư duy"
+    },
+    "42": {
+      "issue": "Cụm 'biết mình từng bị chiêu mộ' chưa mượt nghĩa chữ '受过招揽'.",
+      "suggestion": "từng được chiêu mộ"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Cụm 'miên tưởng khổ nghĩ' là dịch thô từ '冥思苦想', tiếng Việt ít dùng.",
+      "suggestion": "vắt óc suy nghĩ"
+    },
+    "51": {
+      "issue": "Cụm 'hốt nhiên khai sáng' lậm convert.",
+      "suggestion": "bỗng nhiên thông suốt"
+    }
+  }
+}

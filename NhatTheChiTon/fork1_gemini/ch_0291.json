@@ -1,0 +1,113 @@
+{
+  "id": 291,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "Câu 'Mạnh Kỳ mũi máu phun trào' lậm cấu trúc Hán văn, đọc rất gượng gạo.",
+      "suggestion": "Mạnh Kỳ phun trào ngụm máu tươi"
+    },
+    "7": {
+      "issue": "Cụm 'cổ họng đã thối rữa' không chính xác với ngữ cảnh 'cổ thối rữa' (脖子腐烂).",
+      "suggestion": "cổ đã thối rữa"
+    },
+    "9": {
+      "issue": "Từ 'tâm trạch' không phù hợp, nguyên tác là '眉心' (mi tâm / giữa trán).",
+      "suggestion": "mi tâm của sinh tử nhân"
+    },
+    "10": {
+      "issue": "Cụm 'đã chạm tới, chiếu sáng hầm mộ như cung trăng thành ban ngày' lủng củng, tối nghĩa.",
+      "suggestion": "đã lao tới, chiếu rọi hầm mộ tựa như ban ngày."
+    },
+    "11": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn ('...quá nhanh. Nhanh hơn...').",
+      "suggestion": "...quá nhanh, nhanh hơn..."
+    },
+    "14": {
+      "issue": "Dùng dấu chấm sai quy cách giữa các vế câu ('như kinh hồng. Tựa phi hà').",
+      "suggestion": "như kinh hồng, tựa phi hà"
+    },
+    "15": {
+      "issue": "Cụm 'bị trực tiếp cắt đứt' lậm cấu trúc dịch thô từ tiếng Trung.",
+      "suggestion": "bị cắt đứt hoàn toàn"
+    },
+    "20": {
+      "issue": "Mặt đất xanh đá nghe ngược và cứng, từ '青石地面' nên dịch là mặt đất đá xanh.",
+      "suggestion": "trên mặt đất đá xanh"
+    },
+    "22": {
+      "issue": "Nữ nhân bạch phát dùng từ thuần Hán Việt trong ngữ cảnh văn học võ hiệp nghe không mượt, dịch là 'Nữ tử tóc trắng' sẽ hợp hơn.",
+      "suggestion": "Nữ tử tóc trắng ngửa đầu ra sau"
+    },
+    "24": {
+      "issue": "'Nhanh hơn trước khi tấu âm' câu văn bị lủng củng, '赶在...琴音再起前' nghĩa là 'Trước khi tiếng đàn của Nguyễn Ngọc Thư vang lên lần nữa'.",
+      "suggestion": "Trước khi tiếng đàn của Nguyễn Ngọc Thư vang lên lần nữa"
+    },
+    "28": {
+      "issue": "'rộng áo dài tay' (宽袍大袖) bị đảo lộn cấu trúc ngữ pháp tiếng Việt, phải là áo rộng tay dài.; Cụm 'sống chết như nhau' lặp lại ở nhiều câu sau dịch từ '活死人' (hoạt tử nhân - người sống thành thạc/thây ma biết đi), dịch như vậy không chính xác nghĩa võ hiệp.",
+      "suggestion": "thây ma"
+    },
+    "30": {
+      "issue": "'Thì ra không ra tay...' chưa sát bằng 'Vậy mà không ra tay...' hoặc 'Thế mà không ra tay...'.",
+      "suggestion": "“Thế mà không ra tay...”"
+    },
+    "31": {
+      "issue": "Lại dùng lại từ 'sống chết như nhau' cho '活死人'.",
+      "suggestion": "Những thây ma khác đều bất chấp tất cả ra tay"
+    },
+    "34": {
+      "issue": "Tiếp tục lỗi dịch '活死人' thành 'sống chết như nhau'.",
+      "suggestion": "từ 'hoạt tử nhân' / thây ma mới nhất"
+    },
+    "35": {
+      "issue": "Lỗi dịch '活死人'.",
+      "suggestion": "đề phòng thây ma có thể mượn “nguyệt quang” để di chuyển tấn công"
+    },
+    "36": {
+      "issue": "Lỗi dịch '活死人'.",
+      "suggestion": "Nhưng đối mặt với những thây ma ở chuẩn mực Ngoại Cảnh và Bán Bộ Ngoại Cảnh"
+    },
+    "38": {
+      "issue": "Lỗi dịch '活死人'.",
+      "suggestion": "cũng như thây ma ở chuẩn mực Ngoại Cảnh vừa rồi."
+    },
+    "40": {
+      "issue": "Kẻ sống chết bất phân nghe rất cợt nhả và không thuần Việt, nguyên tác '活死人' là 'hoạt tử nhân' hoặc 'người chết trôi dạt/xác sống/thây ma tu luyện'.",
+      "suggestion": "kẻ hoạt tử nhân"
+    },
+    "45": {
+      "issue": "Lỗi gõ sai chính tả 'khí khí' và cấu trúc 'chi phí tiêu hao sẽ vô cùng lớn' bị lạm dụng từ Hán Việt (tiêu hao chi phí).",
+      "suggestion": "Nhìn ra dưới sự kéo dắt của khí機 và áp lực của kẻ thù hùng mạnh... chứ không phải dùng 'Kiếm Xuất Vô Ngã' rồi kích hoạt bảo binh là tiêu hao lớn đến vậy."
+    },
+    "47": {
+      "issue": "Cụm 'với gương mặt chết tiệt' dịch quá thô từ '顶着张死人脸' (mang gương mặt đưa đám/mặt như xác chết). 'di truyền của Lôi Thần' nên dùng 'thừa kế của Lôi Thần'.",
+      "suggestion": "Tề Chính Ngôn mang bộ mặt đưa đám, an ủi Mạnh Kỳ một câu, 'Hơn nữa, Ngoại Cảnh hoạt tử nhân vừa rồi dùng thương, nhiếp lôi, ta nghi ngờ đó là một trong những môn thừa kế của Lôi Thần.'"
+    },
+    "53": {
+      "issue": "'di truyền của Lôi Thần' không hợp ngữ cảnh tu tiên võ hiệp, phải là 'thừa kế' hoặc 'truyền thừa'.",
+      "suggestion": "Dù không phải truyền thừa của Lôi Thần, công pháp Ngoại Cảnh lôi tính cũng không tệ!"
+    },
+    "54": {
+      "issue": "'phản phách' là từ Hán Việt ít dùng trong văn cảnh này, nên dịch là 'phản phệ'.",
+      "suggestion": "Sao lại chịu phản phệ?"
+    },
+    "56": {
+      "issue": "Cụm 'Giang Chỉ Vi người皆是讶异' dịch thừa chữ 'người', câu văn bị lủng củng.",
+      "suggestion": "“Cái gì?” Giang Chỉ Vi cùng mọi người đều kinh ngạc..."
+    },
+    "58": {
+      "issue": "Nhiệm vụ liên hoàn (连环任务) không nên dịch thành 'Nhiệm vụ chuỗi', và vế sau dịch lỏng nghĩa.",
+      "suggestion": "Nhiệm vụ liên hoàn là điều tra bí ẩn Chân Võ Đại Đế vẫn lạc, nếu hắn còn sống sờ sờ ở đây điều khiển hoạt tử nhân, với phát hiện vừa rồi của chúng ta thì nhiệm vụ coi như đã hoàn thành."
+    },
+    "61": {
+      "issue": "Cụm từ 'tít tít' trong tiếng Việt mang sắc thái văn nói, chưa phù hợp với văn phong kiếm hiệp trang trọng.",
+      "suggestion": "Bên ngoài phòng mộ là bậc thang hướng xuống, nhìn xa xa mà chẳng thấy đáy."
+    },
+    "67": {
+      "issue": "Cụm 'kẻ sống chết bất phân' dịch chưa thoát ý của '活死人' (hoạt tử nhân - thây ma/người sống đời chết).",
+      "suggestion": "Tiếng gào thét dưới lòng đất, sự xuất hiện của thây ma, cùng với Trấn Long Đài vạn cổ bất biến, khiến đồng tử của Mạnh Kỳ và những người khác co rụt lại theo bản năng:"
+    }
+  }
+}

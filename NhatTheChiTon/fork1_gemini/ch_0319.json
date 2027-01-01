@@ -1,0 +1,65 @@
+{
+  "id": 319,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'thanh thúy' (trong trẻo/tiếng chim hót) dùng sai nghĩa với '青绶' (Thanh Thụ/dây đai màu xanh).",
+      "suggestion": "quan ấn thanh thụ"
+    },
+    "4": {
+      "issue": "Cụm 'cửa hàng văn phòng phẩm' mang văn phong hiện đại, không phù hợp bối cảnh võ hiệp.",
+      "suggestion": "tiệm bút mực giấy nghiên"
+    },
+    "5": {
+      "issue": "Cụm 'cứu sự bổ đầu' là dịch máy tối nghĩa từ '纠事捕头'.",
+      "suggestion": "bổ đầu củ sự"
+    },
+    "21": {
+      "issue": "Từ 'bảng đệ' là lỗi convert/gõ sai từ '表弟' (biểu đệ).",
+      "suggestion": "biểu đệ"
+    },
+    "30": {
+      "issue": "Câu 'Ta di chuyển ở Giang Đông' không khớp góc nhìn ngôi thứ ba. Nguyên tác không có đại từ xưng hô 'Ta'.",
+      "suggestion": "Đi lại ở Giang Đông, phần lớn là đi thuyền..."
+    },
+    "32": {
+      "issue": "Lỗi gõ sai tên võ công 'Phong Thần Thác' thành Phong Thần Cước.",
+      "suggestion": "Phong Thần Cước"
+    },
+    "37": {
+      "issue": "Cụm '孟奇有看到' dịch thành 'Mệnh Kỳ có thấy' hoặc 'Mạnh Kỳ có thấy' là văn nói lỏng lẻo, cấu trúc không mượt.",
+      "suggestion": "Đến gần, Mạnh Kỳ nhìn thấy có người..."
+    },
+    "38": {
+      "issue": "Từ '劲装男子' nên dịch là 'nam tử áo gọn gàng' hoặc 'cường trang nam tử' thay vì 'mặc áo giáp' (giáp y).",
+      "suggestion": "nam tử áo gọn"
+    },
+    "42": {
+      "issue": "Dùng từ 'hủ lậu' không hợp ngữ cảnh hiện đại và tính cách nhân vật (hủ lậu mang nghĩa cổ hủ, lạc hậu).",
+      "suggestion": "Tỏ ra không biết gì / tỏ vẻ mù tịt"
+    },
+    "55": {
+      "issue": "Dịch '鲁莽' thành 'cẩu thả' là sai nghĩa (cẩu thả là làm việc đại khái, qua loa; 鲁莽 là lỗ mãng, hấp tấp, liều lĩnh).",
+      "suggestion": "Hai tên lỗ mãng..."
+    },
+    "60": {
+      "issue": "Thiếu nữ khoác chiếc trường bào màu sen non yếu 릇",
+      "suggestion": "Thiếu nữ mặc trường bào màu sen, yếu ớt..."
+    },
+    "62": {
+      "issue": "nam nhân khoác y phục dạ hành, hắn giật phăng mặt nạ",
+      "suggestion": "nam nhân mặc dạ hành y, mặt nạ đã bị giật xuống"
+    },
+    "67": {
+      "issue": "bản đại nhân tâm tình tốt",
+      "suggestion": "bản đại gia tâm tình tốt / đại gia đây hứng lên"
+    },
+    "72": {
+      "issue": "trong ngoài gỗ nhà đều không có ai",
+      "suggestion": "trong ngoài mộc ốc đều không một bóng người"
+    }
+  }
+}

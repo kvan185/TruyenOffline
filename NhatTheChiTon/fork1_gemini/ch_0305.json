@@ -1,0 +1,117 @@
+{
+  "id": 305,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "0": {
+      "issue": "Câu 'Chương 156: “Sai” trong xe phụ' dịch tên chương '“误”中副车' chưa thoát ý. 'Ngộ trung phó xa' là điển tích đánh bậy đánh bạ trúng đích (bắn xe phụ nhưng trúng xe chính). Dịch thô là 'Sai trong xe phụ' người đọc không hiểu gì.",
+      "suggestion": "Chương 156: “Đánh bậy đánh bạ” trúng xe phụ"
+    },
+    "1": {
+      "issue": "Câu '追莽荒纪，还得上眼快' lọt một câu quảng cáo web truyện khác vào bản dịch.",
+      "suggestion": "Xóa bỏ câu 'Muốn truy bắt Mông Hoang Kỷ, còn phải nhanh mắt.'"
+    },
+    "2": {
+      "issue": "Cụm 'cân nhắc ngắn gọn' nghe rất cứng và không thuần Việt.",
+      "suggestion": "Sau khi chớp nhoáng cân nhắc lợi hại"
+    },
+    "5": {
+      "issue": "Dùng 'Vua Rắn' không đồng nhất với tên Xà Vương ở các câu khác trong cùng đoạn/chương.; Cụm 'còn chưa đạt tới cả giao cảm thiên nhân mà đã phá vỡ' lậm cấu trúc Hán, tối nghĩa.",
+      "suggestion": "còn chưa đạt đến Thiên Nhân giao cảm đã đột phá"
+    },
+    "10": {
+      "issue": "Lỗi ngữ pháp tiếng Việt: 'những xác của các sát thủ'.",
+      "suggestion": "thi thể của các sát thủ"
+    },
+    "11": {
+      "issue": "Dịch '北街' thành 'Bắc Tuyền' là sai, chữ Nhai (街) nghĩa là phố/đường.; Dịch '杀手院子' thành 'sát thủ viện' nghe như tên bệnh viện hoặc cơ quan.",
+      "suggestion": "viện tử của sát thủ / tòa viện của sát thủ"
+    },
+    "13": {
+      "issue": "Dịch '憋著一股火气' thành 'nén một cơn lửa trong tim' chưa mượt mà.",
+      "suggestion": "kìm nén một cục tức"
+    },
+    "19": {
+      "issue": "Lỗi dấu câu giữa hai vế câu: 'thái của thủ lĩnh. Giữ phong thái...' nhưng lại dùng dấu chấm.",
+      "suggestion": "giữ vững phong thái của thủ lĩnh."
+    },
+    "21": {
+      "issue": "Dùng từ 'chú mục sát thủ' lạm dụng cấu trúc Hán Việt, nghe cứng và sai ngữ pháp tiếng Việt.",
+      "suggestion": "Đồng thời chăm chú quan sát động tĩnh của Xà Vương"
+    },
+    "22": {
+      "issue": "Dấu chấm giữa câu ('ngoại phóng. Cảm ứng') và từ 'Thất Tấu' (lẽ ra là Thất Tiếu theo cấp bậc võ công).",
+      "suggestion": "...thần thức ngoại phóng, cảm ứng luồng chân khí lưu chuyển và phản ứng cơ bắp, e rằng khó lòng phát hiện thực lực của hắn đã đạt đến Thất Tiếu, nội thiên địa sơ thành."
+    },
+    "35": {
+      "issue": "Từ 'phập phật' không phù hợp miêu tả tiếng ngói vỡ.",
+      "suggestion": "...vài viên ngói trượt xuống, vỡ tan tành trong sân."
+    },
+    "38": {
+      "issue": "Cụm từ 'nếm ra điều bất thường' dịch thô từ chữ '品出' (phẩm xuất/nhận ra, cảm nhận ra).",
+      "suggestion": "...có lẽ đã nhận ra điều bất thường."
+    },
+    "40": {
+      "issue": "Lỗi dịch tên nhân vật và chức vụ: '代飞给的物品' dịch thành 'Thanh Thấu bắt đầu Đại Phi trao cho' là sai hoàn toàn do lỗi convert.",
+      "suggestion": "Đổi thành: do Đới Phi trao cho."
+    },
+    "42": {
+      "issue": "Cụm 'nhưng tổng cộng cũng phải' dịch cứng nhắc từ '但总的尽尽人事'.",
+      "suggestion": "Sửa thành: nhưng dẫu sao cũng phải tận lực làm hết sức mình."
+    },
+    "46": {
+      "issue": "Lỗi convert tên riêng: '余望远赶至' dịch thành 'Ngân Chương bắt đầu Dư Viễn Vọng' là sai, 余望远 là tên nhân vật (Dư Viễn Vọng), 银章捕头 là Ngân chương bộ đầu.",
+      "suggestion": "Sửa thành: Ngân chương bộ đầu Dư Viễn Vọng đã tới..."
+    },
+    "47": {
+      "issue": "Từ '火折子' dịch thành 'hỏa chủy' là sai nghĩa (hỏa chủy là dao lửa).",
+      "suggestion": "Sửa thành: ống lấy lửa / hỏaết."
+    },
+    "58": {
+      "issue": "Lỗi convert tên: '蔡捕头' bị dịch thành 'Tài bắt头'.",
+      "suggestion": "Sửa thành: Thái bộ đầu."
+    },
+    "60": {
+      "issue": "Dùng 'Cửu Hào' là sai chính tả của Cửu Khiếu trong hệ thống cảnh giới võ hiệp.",
+      "suggestion": "kẻ chỉ mới tu luyện Cửu Khiếu thông thường!"
+    },
+    "61": {
+      "issue": "Tên 'Bát Tịch Thiên Long' bị dịch sai âm tiết so với nguyên tác 'Bát Tí Thiên Long' (八臂天龙).",
+      "suggestion": "“Là Bát Tí Thiên Long cùng Vân Lĩnh Tam Anh…” Trán Tưởng Hoành Xuyên chợt nhíu lại."
+    },
+    "62": {
+      "issue": "Tên 'Bát Tịch Thiên Long' bị dịch sai âm tiết (Bát Tí Thiên Long).",
+      "suggestion": "“Cái gì?” Dư Vọng Viễn thất thanh, Bát Tí Thiên Long vốn là cao thủ Bán Bộ Ngoại Cảnh lừng lẫy..."
+    },
+    "65": {
+      "issue": "Tên 'Bát Tịch Thiên Long' bị dịch sai âm tiết (Bát Tí Thiên Long).",
+      "suggestion": "Tưởng Hoành Xuyên chỉ vào một tấm da người: “Bát Tí Thiên Long, giữa lông mày có nốt ruồi..."
+    },
+    "68": {
+      "issue": "Dịch nhầm '捕头' (bộ đầu) thành 'nha đầu'.",
+      "suggestion": "giao cho bộ đầu, nha dịch đến sau xử lý sát thủ cùng đồ vật bên trong."
+    },
+    "70": {
+      "issue": "Dịch nhầm '北街' (Bắc Nhai/phố Bắc) thành 'Bắc Tề'.",
+      "suggestion": "Mạnh Kỳ và Tưởng Hoành Xuyên không có ý kiến, cùng Dư Vọng Viễn rời khỏi phố Bắc, mỗi người trở về nơi ở."
+    },
+    "71": {
+      "issue": "Dịch nhầm '北街' (Bắc Nhai/phố Bắc) thành 'Bắc Tề'.",
+      "suggestion": "Tìm Lang Vương mà lại tìm ra lão đầu, thật là trùng hợp… Mạnh Kỳ vừa đi vừa lẩm bẩm, bỗng nhiên trong lòng động, linh quang lóe lên, lập tức quay người, tiến vào phố Bắc lần nữa."
+    },
+    "73": {
+      "issue": "Cụm 'tòa nhà trâm quý phái' tối nghĩa, lậm convert.",
+      "suggestion": "Đó là một tòa nhà tinh xảo treo lồng đèn đỏ, trước cửa đứng một nữ tì dung mạo diễm lệ, mang vẻ ngây thơ non nớt."
+    },
+    "76": {
+      "issue": "Dịch nhầm '北街' (Bắc Nhai/phố Bắc) thành 'Bắc Tề', và '韩三娘子' thành 'Hàn Tam Nương' (sai nhân vật).",
+      "suggestion": "Bên trong ngồi hai người, một người thanh tú thoát tục, mũi cao thẳng, khiến người ta luôn muốn bóp một cái, chính là một trong những người có quyền lực lớn nhất phố Bắc – Hàn Tam Nương Tử, từ bên ngoài căn bản không thể nhận ra."
+    },
+    "77": {
+      "issue": "Cấu trúc 'nắm đấm chống cằm' đọc chưa mượt tiếng Việt.",
+      "suggestion": "Đối diện nàng, một vị bạch y công tử lấy tay nắm quyền che miệng ho nhẹ, sắc mặt tái nhợt..."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 325,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "Lọt tàn dư web lậu tiếng Trung: '我会告诉你，小说的是眼.快么？'",
+      "suggestion": "Xóa bỏ câu không liên quan bị lọt vào."
+    },
+    "4": {
+      "issue": "Dùng từ 'tự chế' (tiếng Hán: 自制) chưa thuần Việt trong ngữ cảnh này.",
+      "suggestion": "hắn miễn cưỡng nén được tâm tính"
+    },
+    "10": {
+      "issue": "Lặp từ 'Ly Hồn Chứng'",
+      "suggestion": "Hắn mắc bệnh ly hồn..."
+    },
+    "14": {
+      "issue": "Ngắt câu cụt lủn, sai ngữ pháp tiếng Việt: 'Không biết phải ứng phó thế nào, nếu đồng ý...'",
+      "suggestion": "Không biết nên ứng phó thế nào: nếu đồng ý..."
+    },
+    "25": {
+      "issue": "Cụm 'cùng nhiều hơn nữa là' nghe rất cứng và lậm cấu trúc Hán ngữ.",
+      "suggestion": "Trường Xuyên, thành trì danh tiếng ở Giang Đông, có vài vị cao thủ Ngoại Cảnh, thậm chí còn nhiều Bán Bộ Ngoại Cảnh hơn, họ Phùng chính là một trong những vọng tộc tại đây."
+    },
+    "32": {
+      "issue": "Dịch cụm '预先给冯元静心理准备' thành 'nhằm chuẩn bị tâm lý cho Phùng Nguyên Tĩnh' chưa thật sự trôi chảy, thiếu từ nối hoặc cấu trúc hành văn tiếng Việt.",
+      "suggestion": "“Than ôi, Tiểu Đoạn tính tình thuần phác, chỉ có điều mắc bệnh Ly Hồn Chứng là không tốt, ta vẫn luôn tìm hắn, muốn đưa hắn đi gặp Chung Thần Y...” Mạnh Kỳ dùng giọng điệu ra điều bề trên nói, để Phùng Nguyên Tĩnh chuẩn bị trước tâm lý, nếu Chung Thái Bình không chịu chữa, y đành phải nhờ nàng giúp một tay."
+    },
+    "33": {
+      "issue": "Bị lọt tiếng Trung '艳kuai' chưa được dịch ở đoạn '十艳kuai岁'.",
+      "suggestion": "Phùng Nguyên Tĩnh nhìn chàng công tử trước mặt, cảm thấy không nói nên lời, ngươi thoạt nhìn chỉ tầm mười mấy tuổi, tối đa là đôi mươi, lớn hơn Đoạn công tử chẳng bao nhiêu mà lại gọi người ta là Tiểu Đoạn!"
+    },
+    "40": {
+      "issue": "Cụm từ 'như một cú ám sát' dịch từ '如同偷袭般' chưa mượt và không phù hợp ngữ cảnh võ hiệp (đây là đánh lén chứ không phải ám sát chính trị/mưu sát).",
+      "suggestion": "giống như đánh lén"
+    },
+    "49": {
+      "issue": "Câu văn bị ngắt quãng vô lý bằng dấu chấm.",
+      "suggestion": "hơi nghiêng người tránh khỏi nước bọt, vận thêm chân khí phong bế toàn bộ huyệt đạo của Đoạn Thụy, xách hắn đang không thể nhúc nhích lên tay."
+    },
+    "50": {
+      "issue": "Lỗi ngắt câu bằng dấu chấm giữa chừng.",
+      "suggestion": "Nước bọt bay qua người Mạnh Kỳ, rơi xuống đất phát ra tiếng xèo xèo, chỉ vài hơi thở, đám cỏ dại đang ngả vàng xung quanh đã héo úa toàn bộ."
+    },
+    "52": {
+      "issue": "Câu 'không nói đến việc không có sức phản công' lậm cấu trúc Hán (别说...连...都没有), đọc không thuận tai tiếng Việt.",
+      "suggestion": "Đoạn công tử một quyền đánh chết Hổ Tinh, đừng nói là không có sức đánh trả, hắn thậm chí còn chẳng thể phòng thủ, một chiêu đã bị đánh bại bắt sống!"
+    },
+    "62": {
+      "issue": "Dịch cụm '谋了他的秘籍' thành 'mưu đoạt bí tịch của người' là chưa sát nghĩa đại từ, ở đây là nhắm vào Đoạn công tử.",
+      "suggestion": "mưu đoạt bí tịch của Đoạn công tử."
+    },
+    "66": {
+      "issue": "Cụm 'top ba mươi Nhân Bảng' dùng từ tiếng Anh lọt vào văn phong võ hiệp, và vế sau 'đồng hành của hắn cũng khí tức trường cửu' thiếu mượt mà.",
+      "suggestion": "thực lực ít nhất cũng lọt vào top ba mươi Nhân Bảng... đồng bạn của hắn cũng có khí tức kéo dài..."
+    },
+    "68": {
+      "issue": "Từ '搭' dịch là 'đặt' chưa chính xác ngữ cảnh đặt tay lên vai một cách tự nhiên/thân thiết (bắt, tì, vỗ).",
+      "suggestion": "Mạnh Kỳ “vỗ” nhẹ lên vai Đoạn Thụy..."
+    },
+    "71": {
+      "issue": "Bản dịch bị đảo lộn cấu trúc tên chức vị và địa danh 'thiếu bảo đầu Trường Xuyên Bảo Cục' (长川镖局少镖头易松 = thiếu tiêu đầu Trường Xuyên tiêu cục Dịch Tùng).",
+      "suggestion": "“Phương Bạch, xếp thứ bốn mươi hai Nhân Bảng, hiệu ‘Ma Vân Long’, đang khiêu chiến thiếu tiêu đầu Trường Xuyên tiêu cục Dịch Tùng..."
+    },
+    "72": {
+      "issue": "Lỗi dịch tên địa danh '長街中段' (trường nhai trung đoạn - đoạn giữa con phố dài) thành 'đoạn giữa Trường Giang'.",
+      "suggestion": "...rẽ qua rẽ lại đã đến đoạn giữa dãy phố dài."
+    },
+    "73": {
+      "issue": "Câu văn dịch bị lủng củng, lạm dụng từ Hán Việt và sai tên họ (易松 = Dịch Tùng, dịch nhầm thành Ích Tùng, rồi xưng hô 'ta Y hèn hạ').",
+      "suggestion": "Chỉ thấy một tòa tửu lâu sừng sững, lầu hai có các vị danh túc cao thủ, ngay cửa có hai người đang đứng phân định thắng thua, một người chắp tay nói: “Phương huynh long trảo xuất chúng, Dịch mỗ hổ thẹn không địch lại.”"
+    },
+    "80": {
+      "issue": "Cụm 'đối với Mạnh Kỳ mà nói' lậm cấu trúc Hán Việt, 'chẳng đáng để giao thủ' dịch hơi thoát nhưng cụm '方白没有太大的交手价值' nghĩa chính xác là Phương Bạch không có giá trị giao thủ quá lớn.",
+      "suggestion": "Với Mạnh Kỳ, Phương Bạch không có quá nhiều giá trị để giao thủ, hắn cười hắc hắc: “Muốn đánh thì đánh, ta sẽ cổ vũ cho ngươi.”"
+    }
+  }
+}

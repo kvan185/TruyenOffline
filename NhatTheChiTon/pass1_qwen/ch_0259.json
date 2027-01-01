@@ -1,0 +1,363 @@
+{
+  "id": 259,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 68,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第一百一十章 收获",
+      "vi": "Chương 110: Thu hoạch"
+    },
+    {
+      "id": 1,
+      "cn": "老实说，孟奇当时第一反应是将“佛前青灯”换给六道轮回之主，又是莫名其妙的后续，又是佛门关联，鬼知道会发生什么！老是和佛门，和阿难纠缠不清，感觉太危险了！",
+      "vi": "Thẳng thắn mà nói, phản ứng đầu tiên của Mạnh Kỳ khi ấy là đổi \"Phật Tiền Thanh Đăng\" cho Lục Đạo Luân Hồi Chi Chủ, lại là hậu truyện kỳ quái, lại liên quan đến Phật môn, quỷ thần biết chuyện gì sẽ xảy ra! Luôn luôn dây dưa với Phật môn, với A Nan, cảm thấy quá nguy hiểm!"
+    },
+    {
+      "id": 2,
+      "cn": "若是这次任务前，他多半就如此做了，但他现在心态转变，明白被动不是应对轮回任务的态度，明白逃避不能解决问题，若是自己身上真有这个“牵扯”，没有佛前青灯也一样会遇到，说不得更危险，更动辄得咎，危险重重，所以，还不如留下青灯，好歹它也是不错的宝兵级器物，防身攻敌皆有妙用，能有效提高自己的活命希望，然后强大起来，男人般正面去解决这个问题。",
+      "vi": "Nếu là trước nhiệm vụ này, hắn có lẽ đã làm như vậy, nhưng hiện tại tâm thái hắn đã chuyển biến, hiểu rõ bị động không phải là thái độ ứng phó với nhiệm vụ luân hồi, hiểu rõ trốn tránh không thể giải quyết vấn đề, nếu trên người mình thực sự có \"ràng buộc\" này, không có Phật Tiền Thanh Đăng cũng sẽ gặp phải, nói không chừng còn nguy hiểm hơn, dễ dàng đắc tội, hiểm nguy chồng chất, cho nên, thà giữ lại Thanh Đăng, ít nhất nó cũng là bảo binh cấp tốt, phòng thân công địch đều có diệu dụng, có thể hiệu quả nâng cao hy vọng sống sót, rồi trở nên cường đại, giống như nam nhân mà đối mặt trực diện giải quyết vấn đề."
+    },
+    {
+      "id": 3,
+      "cn": "天留一线，总有生机！",
+      "vi": "Trời để lại một đường, luôn có sinh cơ!"
+    },
+    {
+      "id": 4,
+      "cn": "“好。”他按照六道轮回之主提示的控制方法，精神外放，烙印青灯，将它缩小，化成了蚕豆似的微雕，接着拔下一根头发穿上，把它吊在胸前衣物内。",
+      "vi": "\"Tốt.\" Hắn theo phương pháp kiểm soát mà Lục Đạo Luân Hồi Chi Chủ chỉ dẫn, thần thức ngoại phóng, ấn ký lên Thanh Đăng, thu nhỏ nó, hóa thành vi điêu giống như đậu tằm, tiếp đó nhổ một sợi tóc xỏ qua, treo bên trong y phục trước ngực."
+    },
+    {
+      "id": 5,
+      "cn": "阮玉书先取出了七彩琉璃般的舍利，放入了中央光柱。",
+      "vi": "Nguyễn Ngọc Thư trước tiên lấy ra Xá Lợi tựa như lưu ly thất sắc, đặt vào trong trụ quang trung tâm."
+    },
+    {
+      "id": 6,
+      "cn": "“罗汉舍利（非完美），金身罗汉涅槃后遗留之物，神兵级事物，但该名罗汉身前受魔气、死气沾染，几百年沉沦，涅槃时大半法力用于了净化和解脱，故仅价值七千五百善功，能用于催发佛门绝学，能作为大阵阵眼，镇压邪魔外道，佩戴于身则清心宁神，外魔不侵，阴邪难入，烦恼清净。”",
+      "vi": "\"La Hán Xá Lợi (phi hoàn mỹ), vật di lại sau khi Kim Thân La Hán Niết Bàn, thần binh cấp sự vật, nhưng La Hán này trước khi Niết Bàn bị ma khí, tử khí nhiễm bẩn, trầm luân mấy trăm năm, khi Niết Bàn phần lớn pháp lực dùng để thanh tịnh và giải thoát, cho nên chỉ giá trị bảy nghìn năm trăm Thiện Công, có thể dùng để thôi phát tuyệt học Phật môn, có thể làm trận nhãn đại trận, trấn áp tà ma ngoại đạo, đeo trên người thì thanh tâm ninh thần, ngoại ma bất xâm, âm tà nan nhập, phiền não thanh tịnh.\""
+    },
+    {
+      "id": 7,
+      "cn": "“可用相应材料将它制成佛宝，万邪难侵，神通殊胜，所需材料总计一万二千善功。”",
+      "vi": "\"Có thể dùng tương ứng vật liệu chế thành Phật Bảo, vạn tà nan xâm, thần thông thù thắng, vật liệu cần dùng tổng cộng mười hai nghìn Thiện Công.\""
+    },
+    {
+      "id": 8,
+      "cn": "江芷微和阮玉书并未说话，因为在她们看来，这是孟奇靠着小玉佛进入灵山的机缘。是用往生咒和大雷音寺匾额搏得的收获。",
+      "vi": "Giang Chỉ Vi và Nguyễn Ngọc Thư không nói gì, bởi vì trong mắt chúng, đây là cơ duyên mà Mạnh Kỳ dựa vào Tiểu Ngọc Phật tiến vào Linh Sơn. Là thu hoạch giành được bằng Vãng Sinh Chú và biển ngạch Đại Lôi Âm Tự."
+    },
+    {
+      "id": 9,
+      "cn": "孟奇毫不犹豫地道：“换成善功，大家平分，此次死亡任务的收获。除了佛前青灯有后续触发，都大家平分。”",
+      "vi": "Mạnh Kỳ không do dự nói: \"Đổi thành Thiện Công, mọi người chia đều, thu hoạch của nhiệm vụ tử vong lần này. Ngoài Phật Tiền Thanh Đăng có hậu truyện kích hoạt, đều chia đều cho mọi người.\""
+    },
+    {
+      "id": 10,
+      "cn": "若没有小伙伴们。死亡任务里自己早死掉了，若没有他们冒险陪着自己去拿大雷音寺匾额，岂能入得了灵山净土？独吞罗汉舍利的事情，以自己的性格做不出来！",
+      "vi": "Nếu không có các bạn đồng hành, trong nhiệm vụ tử vong mình đã chết từ lâu, nếu không có họ mạo hiểm cùng mình đi lấy biển ngạch Đại Lôi Âm Tự, sao có thể vào được Linh Sơn Tịnh Thổ? Việc độc thôn La Hán Xá Lợi, với tính cách của mình không thể làm được!"
+    },
+    {
+      "id": 11,
+      "cn": "而制成佛宝，做团队压箱底的东西，则善功不够；直接应用，自己又没有需要催发的佛门绝学——阿难破戒刀法到目前为止，都是违背佛门真意的。若用舍利子催发，只会适得其反，金钟罩才第六关圆满，再催发也到不了半步外景。",
+      "vi": "Còn chế thành Phật Bảo, làm vật áp đáy của đội, thì Thiện Công không đủ; trực tiếp ứng dụng, mình lại không có tuyệt học Phật môn cần thôi phát — A Nan Phá Giới Đao Pháp cho đến hiện tại, đều là vi phạm chân ý Phật môn. Nếu dùng Xá Lợi để thôi phát, chỉ có thể phản tác dụng, Kim Chung Tráo mới viên mãn quan thứ sáu, thôi phát thêm cũng không đến Bán Bộ Ngoại Cảnh."
+    },
+    {
+      "id": 12,
+      "cn": "见江芷微要开口推迟，孟奇抢先道：“我们是小队，同生共死闯过死亡任务，每一份收获都是大家的功劳，不能坏了这份情义，而且你们实力提升越大，我才越安全。做事更有把握，接下来有一个任务，我想帮忙。”",
+      "vi": "Thấy Giang Chỉ Vi sắp mở miệng trì hoãn, Mạnh Kỳ nói trước: \"Chúng ta là tiểu đội, đồng sinh cộng tử vượt qua nhiệm vụ tử vong, mỗi phần thu hoạch đều là công lao của mọi người, không thể hỏng tình nghĩa này, hơn nữa thực lực các ngươi tăng càng lớn, ta mới càng an toàn. Làm việc càng có nắm chắc, sắp tới có một nhiệm vụ, ta muốn giúp đỡ.\""
+    },
+    {
+      "id": 13,
+      "cn": "他趁此机会引出了真武大帝陨落之谜。",
+      "vi": "Hắn lợi dụng lúc này mà đưa ra bí ẩn về sự sụp đổ của Chân Võ Đại Đế."
+    },
+    {
+      "id": 14,
+      "cn": "“什么任务？”江芷微有些惊讶地道。小和尚什么时候又得到了一个任务？",
+      "vi": "\"Nhiệm vụ gì?\" Giang Chỉ Vi hơi kinh ngạc nói. Tiểu hòa thượng lúc nào lại nhận được một nhiệm vụ nữa?"
+    },
+    {
+      "id": 15,
+      "cn": "齐正言和阮玉书虽然少于表情，此时也难免变化了一下脸色。",
+      "vi": "Tề Chính Ngôn và Nguyễn Ngọc Thư tuy ít biểu cảm, lúc này cũng khó tránh khỏi biến sắc một chút."
+    },
+    {
+      "id": 16,
+      "cn": "孟奇将黑色毛皮、真武陨落之谜大概提了提，听得江芷微先是愕然，后来直接轻笑：“你真是奇遇连连，莫非是小玉佛的功劳？嘿嘿，现在没了它，你就得和我们一样了。”",
+      "vi": "Mạnh Kỳ đại khái nhắc đến da lông đen, bí ẩn Chân Võ Nghi Trủng, nghe xong Giang Chỉ Vi trước tiên ngẩn người, sau đó trực tiếp nhẹ cười: \"Ngươi thực sự là kỳ duyên liên miên, phải chăng là công lao của Tiểu Ngọc Phật? Hì hì, bây giờ không có nó, ngươi phải giống chúng ta rồi.\""
+    },
+    {
+      "id": 17,
+      "cn": "她在轮回世界里也有两三次奇遇，但哪有孟奇这么夸张，故而揶揄了一句。",
+      "vi": "Nàng trong thế giới luân hồi cũng có hai ba lần kỳ duyên, nhưng đâu có Mạnh Kỳ phóng đại như vậy, cho nên trêu chọc một câu."
+    },
+    {
+      "id": 18,
+      "cn": "齐正言惊讶之后。神情恢复了正常，似乎对孟奇的奇遇已然麻痹。",
+      "vi": "Tề Chính Ngôn kinh ngạc sau đó. Thần tình khôi phục bình thường, dường như đã tê liệt với kỳ duyên của Mạnh Kỳ."
+    },
+    {
+      "id": 19,
+      "cn": "“这是奇遇。也是牵扯，是危险。”阮玉书淡淡说了一句。身不由己，仿佛在别人安排下的奇遇并不一定是好事，就像“原来如此”的阿难。",
+      "vi": "\"Đây là kỳ duyên. Cũng là ràng buộc, là nguy hiểm.\" Nguyễn Ngọc Thư nhạt giọng nói một câu. Thân bất do kỷ, dường như kỳ duyên dưới sự sắp xếp của người khác không nhất định là chuyện tốt, giống như A Nan \"nguyên lai như thế\"."
+    },
+    {
+      "id": 20,
+      "cn": "听到阮玉书的话，孟奇感叹地吐了口气：“所以我想一起探真武疑冢，帮我分忧解难。”",
+      "vi": "Nghe lời Nguyễn Ngọc Thư, Mạnh Kỳ thở dài thườn thượt: \"Cho nên ta muốn cùng các ngươi khám phá Chân Võ Nghi Trủng, mong được chia sẻ gánh nặng, cùng nhau vượt qua gian nan.\""
+    },
+    {
+      "id": 21,
+      "cn": "“你有黑色毛皮，轮回符能送你去真武疑冢所在的世界，可我们好像只能去经历过的轮回之地。”齐正言提出了问题。",
+      "vi": "\"Ngươi có tấm da đen, Luân Hồi Phù có thể đưa ngươi đến thế giới nơi có Chân Võ Nghi Trủng, nhưng dường như chúng ta chỉ có thể đến những Luân Hồi Chi Địa mà mình từng trải qua.\" Tề Chính Ngôn nêu lên vấn đề."
+    },
+    {
+      "id": 22,
+      "cn": "这也是孟奇的担心，赶紧去房间翻出黑色毛皮，放入光柱，询问六道轮回之主。",
+      "vi": "Đây cũng là nỗi lo của Mạnh Kỳ, hắn vội vàng vào phòng lấy ra tấm da đen, đặt vào trụ ánh sáng, hỏi Lục Đạo Luân Hồi Chi Chủ."
+    },
+    {
+      "id": 23,
+      "cn": "“此连环任务最多五人共享。”六道轮回之主没有一点情绪起伏地回答。",
+      "vi": "\"Nhiệm vụ liên hoàn này tối đa chỉ có năm người cùng chia sẻ.\" Lục Đạo Luân Hồi Chi Chủ đáp, giọng không chút gợn sóng cảm xúc."
+    },
+    {
+      "id": 24,
+      "cn": "呼，孟奇长长地舒了口气，赶紧将“真武疑冢”任务共享给齐正言、江芷微和阮玉书。",
+      "vi": "Phào, Mạnh Kỳ thở dài nhẹ nhõm, vội vàng chia sẻ nhiệm vụ \"Chân Võ Nghi Trủng\" cho Tề Chính Ngôn, Giang Chỉ Vi và Nguyễn Ngọc Thư."
+    },
+    {
+      "id": 25,
+      "cn": "“那我们什么时候去？”江芷微问道。",
+      "vi": "\"Vậy chúng ta đi khi nào?\" Giang Chỉ Vi hỏi."
+    },
+    {
+      "id": 26,
+      "cn": "孟奇早就想好：“刚过了死亡任务，我想大家都是身心疲惫，需要一段时间的调养和恢复，不如等消化完收获，三个月后再一起捏碎轮回符入广场。”",
+      "vi": "Mạnh Kỳ đã sớm tính toán sẵn: \"Vừa trải qua nhiệm vụ tử vong, ta nghĩ mọi người đều thân tâm mệt mỏi, cần thời gian dưỡng thương và hồi phục. Chi bằng đợi tiêu hóa xong chiến lợi phẩm, ba tháng sau cùng nhau bóp nát Luân Hồi Phù vào quảng trường.\""
+    },
+    {
+      "id": 27,
+      "cn": "“好。”江芷微没有犹豫，经过死亡任务，她主动性更强了。",
+      "vi": "\"Được.\" Giang Chỉ Vi không chút do dự, sau nhiệm vụ tử vong, nàng trở nên chủ động hơn hẳn."
+    },
+    {
+      "id": 28,
+      "cn": "阮玉书抿了抿嘴，没有反对，齐正言同样如此。",
+      "vi": "Nguyễn Ngọc Thư mím môi, không phản đối, Tề Chính Ngôn cũng vậy."
+    },
+    {
+      "id": 29,
+      "cn": "几人很快商量好了具体的时辰，到时候一起开始“真武疑冢”任务。",
+      "vi": "Mấy người nhanh chóng bàn bạc xong giờ khắc cụ thể, đến lúc sẽ cùng bắt đầu nhiệm vụ \"Chân Võ Nghi Trủng\"."
+    },
+    {
+      "id": 30,
+      "cn": "经过这一打岔，江芷微三人不再反对将罗汉舍利换成善功。",
+      "vi": "Sau khi bị ngắt lời, ba người Giang Chỉ Vi không còn phản đối việc đổi La Hán Xá Lợi thành Thiện Công."
+    },
+    {
+      "id": 31,
+      "cn": "光芒一闪，孟奇仿佛听到了无数金钱落袋的声音，七千五百善功啊，前所未有的一笔善功。",
+      "vi": "Ánh sáng lóe lên, Mạnh Kỳ dường như nghe thấy tiếng vô số tiền bạc rơi vào túi, bảy nghìn năm trăm Thiện Công, một khoản Thiện Công chưa từng có."
+    },
+    {
+      "id": 32,
+      "cn": "之后，阮玉书陆续将其他事物放入了中央光柱：",
+      "vi": "Sau đó, Nguyễn Ngọc Thư lần lượt đặt các vật phẩm khác vào trụ ánh sáng trung tâm:"
+    },
+    {
+      "id": 33,
+      "cn": "“黑狼妖的巨锤，极品利器，可换取五百五十善功……”",
+      "vi": "\"Cây búa khổng lồ của Hắc Lang Yêu, cực phẩm lợi khí, có thể đổi lấy năm trăm năm mươi Thiện Công...\""
+    },
+    {
+      "id": 34,
+      "cn": "“黄狮妖的铁棍，特殊材料制成，完美利器，可换取八百善功……”",
+      "vi": "\"Cây gậy sắt của Hoàng Sư Yêu, chế tạo từ vật liệu đặc biệt, hoàn mỹ lợi khí, có thể đổi lấy tám trăm Thiện Công...\""
+    },
+    {
+      "id": 35,
+      "cn": "“黄狮妖的碎裂妖丹，可换取三百二十善功……”",
+      "vi": "\"Yêu Đan vỡ vụn của Hoàng Sư Yêu, có thể đổi lấy ba trăm hai mươi Thiện Công...\""
+    },
+    {
+      "id": 36,
+      "cn": "“黄牛精的熟铜棍，普通利器，但所用材料为赤血元铜，每根可换取五百善功，共三根……”",
+      "vi": "\"Cây gậy đồng rèn của Hoàng Ngưu Tinh, thường phẩm lợi khí, nhưng vật liệu sử dụng là Xích Huyết Nguyên Đồng, mỗi cây có thể đổi lấy năm trăm Thiện Công, tổng cộng ba cây...\""
+    },
+    {
+      "id": 37,
+      "cn": "“三百年黄牛精的牛黄（完好），能解百毒，能定心神，可换取八百善功，也可制成相应丹药或器物……”",
+      "vi": "\"Ngưu Hoàng (vẹn nguyên) của Hoàng Ngưu Tinh ba trăm tuổi, có thể giải bách độc, định tâm thần, có thể đổi lấy tám trăm Thiện Công, cũng có thể chế thành đan dược hoặc khí cụ tương ứng...\""
+    },
+    {
+      "id": 38,
+      "cn": "“三百年黄牛精的牛黄（破损）……可换取三百五十善功，共两块……”",
+      "vi": "\"Ngưu Hoàng (bị hư hại) của Hoàng Ngưu Tinh ba trăm tuổi... có thể đổi lấy ba trăm năm mươi Thiện Công, tổng cộng hai khối...\""
+    },
+    {
+      "id": 39,
+      "cn": "“黄牛精的牛角（一根）……价值两百善功……”",
+      "vi": "\"Ngưu giác của Hoàng Ngưu Tinh (một chiếc)... giá trị hai trăm Thiện Công...\""
+    },
+    {
+      "id": 40,
+      "cn": "“赤烈鸟的长枪（折断）……价值三百五十善功……”",
+      "vi": "“Trường thương của Xích Liệt Điểu (đã gãy)… trị giá ba trăm năm mươi thiện công…”"
+    },
+    {
+      "id": 41,
+      "cn": "“奔波儿灞的钢叉，近乎宝兵级器物，可换取八百善功……”",
+      "vi": "“Thép chĩa của Bôn Ba Nhi Bá, gần đạt cấp bảo binh, có thể đổi lấy tám trăm thiện công…”"
+    },
+    {
+      "id": 42,
+      "cn": "“奔波儿灞的黄金锁子甲（伪），凤翅紫金冠（伪），藕丝步云履（伪），其余杂碎。共可换取一千善功。”",
+      "vi": "“Hoàng kim tỏa tử giáp (giả), Phượng chĩ tử kim quan (giả), Âu ty bộ vân lữ (giả) của Bôn Ba Nhi Bá, cùng các vật phẩm tạp nham còn lại. Tổng cộng có thể đổi lấy một nghìn thiện công.”"
+    },
+    {
+      "id": 43,
+      "cn": "“奔波儿灞的鱼鳞、鱼皮，可换取八百善功，也可制成贴身软甲……”",
+      "vi": "“Vảy cá, da cá của Bôn Ba Nhi Bá, có thể đổi lấy tám trăm thiện công, cũng có thể chế thành thân cận nhuyễn giáp…”"
+    },
+    {
+      "id": 44,
+      "cn": "这简直就是哗啦啦的善功。听得孟奇有点目瞪口呆，不愧是死亡任务。不过若是队伍完整，平分下来倒也不算太夸张。",
+      "vi": "Đây quả thực là thiện công đổ ập xuống như thác nước. Nghe Mạnh Kỳ có chút kinh ngạc, quả không hổ là nhiệm vụ tử vong. Nhưng nếu đội ngũ nguyên vẹn, chia đều ra thì cũng không đến mức quá mức."
+    },
+    {
+      "id": 45,
+      "cn": "想到张远山等人的死，他的心情顿时就黯淡了下来，接着打叠起精神道：“鱼鳞鱼皮留下来制作软甲，作为最后防护，牛黄留一块破损的制成解毒灵药，可好？”",
+      "vi": "Nghĩ đến cái chết của Trương Viễn Sơn và những người khác, tâm tình hắn lập tức u ám, sau đó chấn chỉnh tinh thần nói: “Vảy cá, da cá giữ lại chế thành nhuyễn giáp, làm lớp phòng hộ cuối cùng, ngưu hoàng giữ lại một khối bị hỏng để chế thành giải độc linh dược, được không?”"
+    },
+    {
+      "id": 46,
+      "cn": "这样就不怕激烈战斗时，衣衫爆裂了……这是孟奇的第一想法。",
+      "vi": "Như vậy sẽ không sợ quần áo rách nát khi giao chiến kịch liệt… Đây là suy nghĩ đầu tiên của Mạnh Kỳ."
+    },
+    {
+      "id": 47,
+      "cn": "“没问题。”江芷微颔首道。",
+      "vi": "“Không có vấn đề.” Giang Chỉ Vi gật đầu nói."
+    },
+    {
+      "id": 48,
+      "cn": "齐正言还是死人脸：“应有之意。”",
+      "vi": "Tề Chính Ngôn vẫn giữ bộ mặt chết tiệt: “Đương nhiên là vậy.”"
+    },
+    {
+      "id": 49,
+      "cn": "阮玉书干脆就在旁边吃起了龙鱼干。没有反对。",
+      "vi": "Nguyễn Ngọc Thư thì thản nhiên ngồi bên cạnh ăn khô long ngư. Không phản đối."
+    },
+    {
+      "id": 50,
+      "cn": "于是孟奇留下了鱼鳞、鱼皮和一块破损牛黄，其余尽数兑换，得到六千六百七十善功，加上罗汉舍利的七千五百，共计一万四千一百七十，有一种赤贫突然暴富的感觉。",
+      "vi": "Thế nên Mạnh Kỳ để lại cá vảy, da cá và một mảnh sơn nhung vỡ, phần còn lại đổi lấy, được sáu nghìn sáu trăm bảy mươi công thiện, cộng thêm bảy nghìn năm trăm công thiện của tàn tích A La Hán, tổng cộng mười bốn nghìn một trăm bảy mươi, cảm thấy như người nghèo khổ bỗng dưng trở nên giàu có."
+    },
+    {
+      "id": 51,
+      "cn": "其后，他花费两百善功，将黑色鱼鳞和鱼皮制成了四套泛著幽光的软甲，薄如蝉翼，轻似鸿毛。较为柔软，却刀枪难入，接着用两百善功兑换辅助材料。两百善功炼制，把破损牛黄炼成了四粒灵丹。",
+      "vi": "Sau đó, hắn tiêu hai trăm thiện công, chế vảy cá và da cá màu đen thành bốn bộ nhuyễn giáp tỏa ánh sáng u ám, mỏng như cánh ve, nhẹ như lông hồng. Tương đối mềm mại, nhưng đao thương khó xâm nhập, tiếp đó dùng hai trăm thiện công đổi vật liệu phụ trợ. Hai trăm thiện công luyện chế, biến khối ngưu hoàng bị hỏng thành bốn viên linh đan."
+    },
+    {
+      "id": 52,
+      "cn": "“定神却毒丹，灵药，解百毒，定惊神，治离魂……”",
+      "vi": "“Định thần khước độc đan, linh dược, giải bách độc, định kinh thần, trị ly hồn…”"
+    },
+    {
+      "id": 53,
+      "cn": "收起贴身软甲和定神却毒丹后，孟奇将剩余善功均分，恰好每人三千三百八十善功，加上任务奖励。共四千三百八十，算是超过了以往的收获。也许之后几次轮回任务都未必如此丰厚。",
+      "vi": "Sau khi thu gọn thân cận nhuyễn giáp và Định thần khước độc đan, Mạnh Kỳ chia đều thiện công còn lại, vừa vặn mỗi người ba nghìn ba trăm tám mươi thiện công, cộng thêm phần thưởng nhiệm vụ. Tổng cộng bốn nghìn ba trăm tám mươi, coi như vượt qua thu hoạch trước đây. Có lẽ mấy lần luân hồi nhiệm vụ sau này chưa chắc đã phong phú như vậy."
+    },
+    {
+      "id": 54,
+      "cn": "“小和尚，你打算兑换什么？”江芷微当先开口。",
+      "vi": "“Tiểu hòa thượng, ngươi định đổi thứ gì?” Giang Chỉ Vi mở lời trước."
+    },
+    {
+      "id": 55,
+      "cn": "孟奇不答反问：“芷微。你呢？”",
+      "vi": "Mạnh Kỳ không đáp mà hỏi ngược: “Chỉ Vi. Còn ngươi?”"
+    },
+    {
+      "id": 56,
+      "cn": "“有了四千多善功，我就想兑换剑廿三，可又打算将白虹贯日剑提升为宝兵，感觉不太够，打算再斟酌一下。”因为这次任务的关系，江芷微觉得没有宝兵的剑气攻击，遇到能飞的敌人实在无奈，故而打算提前晋升白虹贯日剑。",
+      "vi": "“Có hơn bốn nghìn thiện công, ta muốn đổi Kiếm Nhị Thập Tam, nhưng lại định nâng cấp Bạch Hồng Quán Nhật Kiếm lên bảo binh, cảm thấy không đủ, định cân nhắc thêm.” Vì mối quan hệ với nhiệm vụ lần này, Giang Chỉ Vi cảm thấy nếu không có công kích kiếm khí của bảo binh, gặp kẻ địch biết bay thì thật sự bất lực, do đó định sớm thăng cấp Bạch Hồng Quán Nhật Kiếm."
+    },
+    {
+      "id": 57,
+      "cn": "而剑廿三这招外景之中称得上强横的剑招，她是垂涎已久。",
+      "vi": "Còn chiêu thức Kiếm Nhị Thập Tam, một kiếm chiêu được coi là cường hoành trong Ngoại Cảnh, nàng đã thèm khát từ lâu."
+    },
+    {
+      "id": 58,
+      "cn": "孟奇笑道：“那等我们兑换完，凑一凑零碎善功，看够不够。”",
+      "vi": "Mạnh Kỳ cười nói: “Vậy đợi chúng ta đổi xong, gom góp thiện công lẻ tẻ, xem có đủ không.”"
+    },
+    {
+      "id": 59,
+      "cn": "不等江芷微回答，他直接道：“我要兑换的有点多，‘轻语’碎了，得有一口长刀，而挑选好的利器，还不如直接兑换稍差的宝兵，也能有刀气纵横之能。”",
+      "vi": "Không đợi Giang Chỉ Vi trả lời, hắn trực tiếp nói: “Thứ ta muốn đổi có chút nhiều, ‘Khinh Ngữ’ đã vỡ, cần một khẩu trường đao, mà chọn lựa lợi khí tốt, bằng không thà trực tiếp đổi bảo binh kém hơn một chút, cũng có thể có năng lực đao khí hoành hoành.”"
+    },
+    {
+      "id": 60,
+      "cn": "这次回去，紫殇得回归叶家了。",
+      "vi": "Lần này trở về, Tử Thương phải quay lại Diệp gia."
+    },
+    {
+      "id": 61,
+      "cn": "“其次我得兑换左右互搏，等熟练后就能考虑真正刀剑合璧的绝招……玄功才修炼到耳窍，本身修为不能停滞，所以得兑换金钟罩第七关，修炼第八窍和第九窍……”",
+      "vi": "“Thứ hai, ta cần đổi lấy tuyệt kỹ Tả Hữu Hỗ Bác, đợi khi thuần thục rồi mới có thể cân nhắc tuyệt chiêu đao kiếm hợp bích thực sự... Huyền công mới tu luyện đến Nhĩ Kháo, bản thân tu vi không thể đình trệ, nên phải đổi lấy Kim Chung Tráo quan thứ bảy, tu luyện Bát Kháo và Cửu Kháo...”"
+    },
+    {
+      "id": 62,
+      "cn": "“除此之外，一式自带心法的外景剑招或锤炼精神的武功，这方面，我有点犹豫，若善功合适，或许同时兑换，如果缺少，就只兑换其中一样。”",
+      "vi": "“Ngoài ra, một thức Ngoại Cảnh kiếm chiêu tự mang tâm pháp hoặc võ công luyện luyện tinh thần, về phương diện này, ta có chút do dự, nếu Thiện Công phù hợp, có lẽ sẽ đổi đồng thời, nếu thiếu, thì chỉ đổi lấy một trong hai.”"
+    },
+    {
+      "id": 63,
+      "cn": "幻形是刺激眉心祖窍，对元神精神的修炼较少，不死印法在于身印手印，沟通内外，精神修炼也非主导，孟奇几次精神枯竭后，自然就想到了锤炼精神的武功，日后突破半步外景，这也能有极大帮助。",
+      "vi": "Huyễn Hình là kích thích Tuyền Kháo ở giữa mày, việc tu luyện nguyên thần tinh thần khá ít, Bất Tử Ấn Pháp nằm ở thân ấn và thủ ấn, giao cảm nội ngoại, việc tu luyện tinh thần cũng không phải là chủ đạo, Mạnh Kỳ mấy lần tinh thần kiệt quệ, tự nhiên liền nghĩ đến võ công luyện luyện tinh thần, ngày sau đột phá Bán Bộ Ngoại Cảnh, điều này cũng có thể giúp ích rất lớn."
+    },
+    {
+      "id": 64,
+      "cn": "“左右互搏五百善功，金钟罩第七关六百善功，你若想兑换宝兵长刀，外景剑招和精神秘法，恐怕都只能在一千上下来找。”江芷微沉吟了下道。",
+      "vi": "“Tả Hữu Hỗ Bác năm trăm Thiện Công, Kim Chung Tráo quan thứ bảy sáu trăm Thiện Công, nếu ngươi muốn đổi lấy bảo binh trường đao, Ngoại Cảnh kiếm chiêu và tinh thần bí pháp, e rằng đều chỉ có thể tìm trong khoảng một nghìn trở lên.” Giang Chỉ Vi trầm ngâm một lúc rồi nói."
+    },
+    {
+      "id": 65,
+      "cn": "齐正言没有表情地道：“以我们的修为，好的宝兵和差的宝兵，也发挥不出区别。”",
+      "vi": "Tề Chính Ngôn không chút biểu cảm nói: “Với tu vi của chúng ta, bảo binh tốt hay bảo binh xấu, cũng không phát huy được sự khác biệt.”"
+    },
+    {
+      "id": 66,
+      "cn": "“有道理。”孟奇在翻找著刚好超过一千的宝兵。",
+      "vi": "“Có lý.” Mạnh Kỳ đang lục lọi những bảo binh vừa vặn vượt quá một nghìn."
+    },
+    {
+      "id": 67,
+      "cn": "老实说，自带心法的外景剑招和锤炼精神的武功，他已经想好，只是不知道善功够不够，因为首先得满足宝兵需要。",
+      "vi": "Thẳng thắn mà nói, Ngoại Cảnh kiếm chiêu tự mang tâm pháp và võ công luyện luyện tinh thần, hắn đã nghĩ xong, chỉ là không biết Thiện Công có đủ hay không, bởi vì trước tiên phải đáp ứng nhu cầu bảo binh."
+    },
+    {
+      "id": 68,
+      "cn": "“天外飞仙”，白云城主叶孤城的绝招，刚好处在外景界限，价值一千善功。",
+      "vi": "“Thiên Ngoại Phi Tiên”, tuyệt chiêu của Bạch Vân Thành chủ Diệp Cô Thành, vừa đúng ở ranh giới Ngoại Cảnh, giá trị một nghìn Thiện Công."
+    },
+    {
+      "id": 69,
+      "cn": "“变天击地”，黄派武功里藏传佛门一系的绝学，精神奇功，价值一千善功！(",
+      "vi": "“Biến Thiên Kích Địa”, tuyệt học của hệ phái Phật môn truyền thừa trong võ công Hoàng phái, tinh thần kỳ công, giá trị một nghìn Thiện Công!"
+    }
+  ]
+}

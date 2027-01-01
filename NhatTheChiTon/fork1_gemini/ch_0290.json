@@ -1,0 +1,93 @@
+{
+  "id": 290,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "3": {
+      "issue": "Dịch cụm từ '隐瞒天机之法' thành 'pháp thuật ẩn giấu thiên cơ' chưa mượt mà, văn phong tiên hiệp thường dùng 'pháp môn che giấu thiên cơ' hoặc 'bí pháp che giấu thiên cơ'.",
+      "suggestion": "Chẳng lẽ Hoạt Tử Nhân của Sinh Tử Vô Thường Tông là do bí pháp che giấu thiên cơ thời thượng cổ này biến hóa mà thành?"
+    },
+    "7": {
+      "issue": "Lỗi lặp từ và cứng nhắc trong cụm 'pháp Biến Thiên Kích Địa Đại Pháp' (tên riêng đã có Biến Thiên Kích Địa Đại Pháp) và lỗi 'bị phản kháng' (gặp phản phệ/phản sức mạnh tinh thần nên dịch là phản phệ).",
+      "suggestion": "Vì không thể chắc chắn có phải là hoạt tử nhân hay không, Biến Thiên Kích Địa Đại Pháp của Mạnh Kỳ chưa chắc đã hiệu quả; nếu hắn đi một mình, trừ khi thật sự đường cùng hoặc có cách khác để thoát thân, nếu không hắn sẽ không dám mạo hiểm thử, nhưng nay có Giang Chỉ Vi, Tề Chính Ngôn và Nguyễn Ngọc Thư, dù thất bại bị phản phệ cũng không đến mức rơi vào tuyệt cảnh."
+    },
+    "13": {
+      "issue": "Câu tiếng Việt bị ngắt quãng vô lý bằng dấu chấm: 'quanh sát xung quanh, tựa như thuận miệng nói: '",
+      "suggestion": "Nguyễn Ngọc Thư lạnh lùng quan sát xung quanh, tựa như thuận miệng nói: “Ngươi không phải luôn lo lắng cho A Nạn sao? Sau khi luyện thành có thể tự thử một lần xem sao.”"
+    },
+    "14": {
+      "issue": "Ngắt câu sai cấu trúc nguyên tác khiến đoạn văn bị rời rạc: 'kích thích bản thân. Rồi lại trải qua luân hồi.'",
+      "suggestion": "“Bản thân không thể đánh thức ký ức khuyết thiếu luân hồi túc thế của chính mình, chỉ có thể tìm người có duyên, kẻ vướng mắc qua nhiều kiếp luân hồi. Thông qua việc đánh thức mảnh vỡ ký ức của hắn để kích thích bản thân, rồi lại trải qua luân hồi.”"
+    },
+    "19": {
+      "issue": "Lỗi cấu trúc Hán Việt 'rất giỏi trong việc nhận biết' (很有擅长).",
+      "suggestion": "“Đã có từ rất nhiều năm trước.” Nguyễn gia lấy cầm đạo lập gia, nhân văn hưng thịnh, cho nên Nguyễn Ngọc Thư rất am tường việc nhận biết ngọc bội."
+    },
+    "22": {
+      "issue": "Từ 'chửi rủa' quá nặng nề so với '腹诽' (thầm oán, thầm chê bai trong bụng).",
+      "suggestion": "Cái tên bá khí quá đỗi... Liên tưởng đến Hoàng Cương, Mạnh Kỳ không kìm được mà thầm oán trách trong lòng."
+    },
+    "31": {
+      "issue": "Dịch '活死人' thành 'sống chết bất phân' nghe không tự nhiên bằng 'hoạt tử nhân' hoặc 'thây ma sống'. Cụm '沟通天地' dịch thành 'thông thiên đạt địa' hơi văn phong kiếm hiệp cũ, nguyên nghĩa là kết nối thiên địa.",
+      "suggestion": "Xem từ văn tự, hẳn là do tên thây ma sống vừa rồi viết ra. Có thể khiến một cường giả Ngoại Cảnh kết nối thiên địa sợ hãi đến mức nói là có “quỷ”, thì sự quỷ dị kinh khủng ấy phải đến nhường nào?"
+    },
+    "34": {
+      "issue": "Dịch '活死人' thành 'sống chết bất phân' chưa chuẩn.",
+      "suggestion": "Hơn trăm năm, cách biệt theo năm tháng... Trong đầu Mạnh Kỳ lập tức hiện lên một khung cảnh: một tên thây ma sống bị ác quỷ giam cầm, nằm yên trong quan tài..."
+    },
+    "37": {
+      "issue": "Từ 'đong đưa' không hợp ngữ cảnh miêu tả âm thanh u ám, lạnh lẽo.",
+      "suggestion": "“Địa Tuyền Linh Chi.” Nguyễn Ngọc Thư nhìn vào Giới Tử Hoàn, giọng thanh lãnh dưới tác động của âm khí trở nên u ám, văng vẳng."
+    },
+    "41": {
+      "issue": "Dịch '活死人' thành 'sống chết bất phân' là sai nghĩa và không thuần Việt. '活死人' trong văn học võ hiệp/tiên hiệp nghĩa là 'người sống thành xác sống' hoặc 'cương thi/hoạt tử nhân'. Đồng thời cụm 'thực lực Bán Bộ Ngoại Cảnh' bị lọt mất ở vế sau.",
+      "suggestion": "Hắn là hoạt tử nhân, chứ không phải cương thi, không phải thời gian lắng đọng càng lâu thì càng lợi hại, thân thể hắn đang dần thối rữa, đang tiến triển thành một xác chết thực sự."
+    },
+    "42": {
+      "issue": "Lặp lại lỗi dịch '活死人' thành 'sống chết bất phân'.",
+      "suggestion": "Không đợi Giang Chỉ Vi và những người khác lên tiếng, hắn tự lẩm bẩm: 'Hắn là hoạt tử nhân, chứ không phải cương thi, không phải thời gian lắng đọng càng lâu thì càng lợi hại, thân thể hắn đang dần thối rữa, đang tiến triển thành một xác chết thực sự.'"
+    },
+    "46": {
+      "issue": "Dịch '甬道' thành 'huyệt đạo' là sai. '甬道' trong kiến trúc lăng mộ là hành lang/đường hầm dẫn vào mộ thất.",
+      "suggestion": "Xuyên qua gian mộ thất này, lại là một đoạn hành lang, hai bên không còn bích họa, chỉ còn lại một màu trắng bệch."
+    },
+    "47": {
+      "issue": "Lỗi dịch sai từ Hán Việt: '开眼窍' là 'Khai Nhãn Khiếu' (mở khiếu mắt trong võ đạo) chứ không phải 'Khai Nhãn Khảo'.",
+      "suggestion": "Càng đi càng tối tăm, ánh sáng trước đó không rõ từ đâu đến hoàn toàn biến mất, bóng tối trong mắt Mạnh Kỳ sâu thẳm, chỉ có thể dựa vào thần dị của Khai Nhãn Khiếu để miễn cưỡng phân biệt đường đi."
+    },
+    "48": {
+      "issue": "Dịch '将它弄燃' thành 'thổi cho nó cháy' là chưa chuẩn, 'n弄燃' là làm cho nó cháy/châm lửa.",
+      "suggestion": "Tề Chính Ngôn lấy ra hỏa tráp, châm cho nó cháy, ánh sáng vừa hiện lên, một trận âm phong từ hư không ập đến, thổi tắt ngúm."
+    },
+    "53": {
+      "issue": "Dịch '甬道' thành 'huyệt đạo' tương tự câu 46.",
+      "suggestion": "Lời vừa dứt, dưới ánh sáng bạc trắng, cuối hành lang hiện ra, đó là một cánh cửa đá đóng kín, trên đó khắc chữ triện cổ."
+    },
+    "56": {
+      "issue": "Cấu trúc '横胸' dịch thành 'ngang ngực' nghe hơi cụt và lậm văn phong convert.",
+      "suggestion": "Mạnh Kỳ thủ thế 'Thiên Chi Thương' ngang ngực, tay trái cầm cả vỏ lẫn kiếm đẩy mở cánh cửa đá."
+    },
+    "63": {
+      "issue": "Dùng từ 'phải đạt đến cảnh giới Ngoại Cảnh' là thêm thắt từ ngữ ngoài bản gốc, cấu trúc Hán Việt 'có ngoại cảnh' bị chuyển nghĩa.",
+      "suggestion": "Tuy chắc chắn không phải phần tốt nhất, nhưng Chân Võ Đại Đế thân phận cao quý nhường nào, công pháp lưu lại dù có kém cũng có ngoại cảnh!"
+    },
+    "74": {
+      "issue": "Cụm 'đâm thẳng vào tâm con kẻ địch' dịch chữ 眉心 (mi tâm - giữa mày) thành 'tâm can' là sai vị trí.",
+      "suggestion": "Sấm sét bùng nổ, đập tan hàn băng, trường kiếm của Tề Chính Ngôn như rồng, mang theo hàn khí đóng băng nơi này, đâm thẳng vào mi tâm kẻ địch."
+    },
+    "76": {
+      "issue": "Bản gốc dùng chữ 弹 (đàn/gảy), Nguyễn Ngọc Thư đánh đàn tranh chứ không phải niệm chú.",
+      "suggestion": "Nguyễn Ngọc Thư gảy khúc “Vãng Sinh Giải Thoát Chú”, từng tiếng lọt vào tai, tựa như thiền âm, tựa như đạo ngâm."
+    },
+    "83": {
+      "issue": "Dùng từ 'thanh tú' cho dung mạo nam nhân đạo cốt/cổ phong chưa chuẩn, Hán Việt 'thanh qúy' hoặc 'gầy gò, thanh nhã' hợp hơn.",
+      "suggestion": "dung mạo thanh gầy"
+    },
+    "84": {
+      "issue": "Dùng 'mũi máu' nghe lậm convert, thuần Việt hơn là máu tươi phun ra.",
+      "suggestion": "máu tươi phun ra"
+    }
+  }
+}

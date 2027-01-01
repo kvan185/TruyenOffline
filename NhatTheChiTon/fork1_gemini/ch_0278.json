@@ -1,0 +1,113 @@
+{
+  "id": 278,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "Lọt tiếng Anh nguyên văn vào bản dịch.",
+      "suggestion": "Nam tử trẻ tuổi có vẻ ngoài như nông dân trước tiên chấn động, rồi nửa đau đớn nửa phẫn nộ quát lên:"
+    },
+    "3": {
+      "issue": "Câu văn dài, cứng nhắc, lạm dụng cấu trúc tiếng Anh và dịch thô.",
+      "suggestion": "Bởi vì đối phương chặn mất hướng trốn, khí thế lại xuất chúng, dường như hòa làm một thể với môi trường xung quanh, trong lúc cấp bách, trừ phi cường xông qua chứ Mạnh Kỳ không tài nào rời đi được. Đối mặt với khổ chủ, hắn cũng sinh lòng kiêng dè không muốn ra đao, thể hiện ra ngoài chính là hơi do dự."
+    },
+    "4": {
+      "issue": "Dịch lủng củng, lạm dụng liên từ gây dài dòng.",
+      "suggestion": "Đến thời khắc này, sao Mạnh Kỳ lại không hiểu mình đã sập bẫy? Đưa quan tài là để dẫn dụ hắn đi điều tra lai lịch, giết chưởng quỹ và tiểu nhị quán quan tài là để che giấu manh mối thật sự, còn tờ giấy ngậm trong miệng là do hung thủ cố ý sắp đặt, dụ hắn đến tìm Tưởng Thác Ba, từ đó bị giá họa thành hung thủ giết người, lại bị huynh trưởng của Tưởng Thác Ba bắt quả tang!"
+    },
+    "5": {
+      "issue": "Lỗi diễn đạt, câu văn cứng nhắc.",
+      "suggestion": "Toàn bộ kế hoạch móc nối với nhau, 'manh mối' che giấu vô cùng hợp logic khiến hắn trong lúc cấp bách không hề nhận ra điểm bất thường."
+    },
+    "6": {
+      "issue": "Dịch lủng củng.",
+      "suggestion": "Nhưng sao bọn chúng lại chắc chắn khi nhìn thấy quan tài, hắn sẽ điều tra vào ban đêm? Đợi đến ngày mai, khi thi thể chưởng quỹ và tiểu nhị quán quan tài bị phát hiện, mẩu giấy rơi vào tay Lục Phiến Môn thì đâu còn cách nào dụ hắn cắn câu nữa!"
+    },
+    "8": {
+      "issue": "Dịch lủng củng, thoát nghĩa gốc.",
+      "suggestion": "Hay lúc đó có cao thủ đi theo hắn, thấy hắn tìm quán quan tài thì bình tĩnh ra tay sát hại, thấy hắn tìm được mẩu giấy mà không bỏ sót điều gì, liền đi trước một bước đến Hòa Phong Tiểu Trúc, nhân cơ hội hắn đang gặng hỏi tiểu nhị để ra tay giết người giá họa?"
+    },
+    "11": {
+      "issue": "Sai đại từ nhân xưng (dùng 'he' tiếng Anh).",
+      "suggestion": "Việc này xảy ra khiến Mạnh Kỳ phải xem xét lại vụ án thích khách ở sòng bạc, chưa chắc nó đã liên quan đến Khâu Phi."
+    },
+    "12": {
+      "issue": "Sai đại từ nhân xưng.",
+      "suggestion": "Xem ra bản thân đã thực sự bị một kẻ nào đó hoặc thế lực nào đó nhắm đến..."
+    },
+    "14": {
+      "issue": "Sai đại từ nhân xưng và dịch chưa mượt.",
+      "suggestion": "Vậy bọn chúng có thù oán gì với hắn? Hay là đang sợ hãi, lo lắng điều gì, mà nhất định phải đối phó với hắn? Hắn còn chưa làm gì cơ mà!"
+    },
+    "16": {
+      "issue": "Câu văn hơi cứng.",
+      "suggestion": "Khí thế này, dung mạo này, những đặc điểm này khiến hắn, kẻ rất quen thuộc với tình báo của Lục Phiến Môn, cảm thấy có chút quen thuộc."
+    },
+    "19": {
+      "issue": "Lỗi ngữ pháp và cấu trúc câu dịch thô.",
+      "suggestion": "\"Là ngươi!\" Hắn nghiến răng nghiến lợi phun ra hai chữ: \"Ta biết ngươi vì chuyện đó mà đến, nhưng tai họa không lây lan đến người nhà, chẳng lẽ ngươi không dám trực tiếp tìm ta sao?\""
+    },
+    "23": {
+      "issue": "Cụm 'dược trạch Ngoại Cảnh do Tử Lôi Thất Đao thi triển' (药渣外景用紫雷七刀干的) dịch sai nghĩa và lậm văn phong cứng nhắc. 药渣 ở đây là cặn thuốc/bã thuốc (hiểu lầm về hiện trường án mạng).",
+      "suggestion": "trừ phi bã thuốc kia là do Ngoại Cảnh dùng Tử Lôi Thất Đao làm ra"
+    },
+    "25": {
+      "issue": "Cụm 'Hắn trái tay nắm chặt cổ tay phải' (他右手捏住右腕 - lưu ý trong bản gốc tiếng Trung là 他的左手 - tay trái hắn) dịch sai thành 'trái tay'.",
+      "suggestion": "Hắn dùng tay trái nắm lấy cổ tay phải"
+    },
+    "26": {
+      "issue": "Cụm 'chưởng phong phập phồng trước mặt' chưa mượt, 'chưởng phong ập tới' sẽ hợp lý hơn.",
+      "suggestion": "chưởng phong ập tới mặt"
+    },
+    "29": {
+      "issue": "Dùng từ 'top mươi' hơi mang văn phong hiện đại/lệch tông với truyện võ hiệp.",
+      "suggestion": "hạng mười"
+    },
+    "34": {
+      "issue": "Lỗi dịch từ '九刀' (cửu đao - chín nhát đao) thành 'chín thanh'.; Cụm 'sức mạnh kiếm lớp lớp ép' bị nhầm lẫn giữa đao và kiếm (刀劲 - đao kình).",
+      "suggestion": "đao kình lớp lớp ép tới"
+    },
+    "38": {
+      "issue": "Cụm 'thoát ra một ngụm huyết tươi' hoặc 'phun ra' thay vì 'thụt lùi ra một ngụm huyết tươi' (exit/thụt lùi nhầm với phun ra). Bản dịch VI dùng 'phun ra một ngụm huyết tươi' ở đoạn trước nhưng ở đây lại viết 'thối ra một ngụm' gõ nhầm thành 'tụt/thụt'.",
+      "suggestion": "phun ra một ngụm máu tươi"
+    },
+    "41": {
+      "issue": "Dùng từ 'trái chưởng nhất trảm' giữ cấu trúc Hán Việt gượng gạo trong văn cảnh tiếng Việt.",
+      "suggestion": "vung tay trái chém một nhát"
+    },
+    "42": {
+      "issue": "Cụm 'trường đao nhất trảm' lậm cấu trúc Hán ngữ.",
+      "suggestion": "Mạnh Kỳ vung trường đao chém một nhát"
+    },
+    "43": {
+      "issue": "Giữ nguyên cấu trúc 'trái chưởng nhất phiên, hữu chưởng nghênh tiếp' và 'tự nhiên chân thú'.",
+      "suggestion": "tay trái lật úp, tay phải nghênh đón... mang theo chân thú tự nhiên"
+    },
+    "48": {
+      "issue": "Cụm từ 'nhất động' lậm văn phong Trung Quốc.",
+      "suggestion": "Mạnh Kỳ động tâm"
+    },
+    "50": {
+      "issue": "Cụm 'hắn trường đao cấp tiến' lậm cấu trúc Hán Việt.",
+      "suggestion": "hắn xông lên đánh tới tấp bằng trường đao"
+    },
+    "53": {
+      "issue": "Giữ nguyên 'hữu chưởng hóa cung, tả chưởng khinh dẫn' và 'vùng lân cận một mảnh chết chóc'.",
+      "suggestion": "tay phải hóa thành vòng cung, tay trái dẫn dắt... xung quanh chìm vào cõi chết"
+    },
+    "55": {
+      "issue": "Từ 'khinh dẫn' giữ nguyên tiếng Hán.",
+      "suggestion": "Khí cơ dắt díu"
+    },
+    "56": {
+      "issue": "Cụm 'bùn bò vào biển' dịch sai nghĩa của '泥牛入海' (bùn nặn hình trâu xuống biển là mất tăm).",
+      "suggestion": "như đất nặn xuống biển"
+    },
+    "59": {
+      "issue": "Cụm 'nhất điều' và 'đao quang không mông' dịch thô từ tiếng Trung.",
+      "suggestion": "'Thiên Chi Thương' đâm xuyên qua giữa đôi chưởng hất lên, đao quang mờ ảo"
+    }
+  }
+}

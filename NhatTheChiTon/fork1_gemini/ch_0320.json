@@ -1,0 +1,137 @@
+{
+  "id": 320,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 32,
+  "flagged": {
+    "1": {
+      "issue": "Sai nghĩa từ '采补元阴' và '血气旺盛', lỗi lặp từ 'âm' (âm âm nữ).; Dịch '高 cường' thành tính từ trong khi gốc là danh từ chỉ người (高手).",
+      "suggestion": "Không thể! Phép công ta tu luyện tuy đặc biệt, phải thu bổ nguyên âm của nữ tử, nhưng khí huyết của ta dồi dào, sao một ác quỷ tầm thường có thể tới gần ta được? Bướm đen gạt bỏ mọi tạp niệm, nhận ra mình đã gặp cao thủ!"
+    },
+    "4": {
+      "issue": "Lạm dụng Hán Việt 'thân tô cốt nhuyễn, lực chiêu giá'.",
+      "suggestion": "“Xuân phong tô cốt vụ” này là mê dược giúp hắn thành danh, lấy được từ một bộ bí điển, dù là cao thủ trên Nhân Bảng, nếu bất ngờ, ngửi phải một chút, cũng sẽ toàn thân bủn rủn, khó lòng chống đỡ!"
+    },
+    "6": {
+      "issue": "Dịch tên '黑蝴蝶' thành 'Hắc Điệp Bướm' (lặp từ Điệp và Bướm).",
+      "suggestion": "Hắn đã chủ động nín thở trước sao? Sao có thể? Ta xuất thủ không có điềm báo, giải dược cũng luôn ngậm trong miệng! Trong lòng Hắc Điệp dâng lên sóng gió cuồn cuộn, bắt đầu nghi ngờ có phải thật sự gặp ác quỷ hay không."
+    },
+    "8": {
+      "issue": "Dịch '黑蝴蝶' thành 'Hắc Điệp Bướm'.",
+      "suggestion": "Bình sinh không làm việc hổ thẹn, nửa đêm không sợ quỷ gõ cửa, Hắc Điệp nhớ lại quá khứ, hai chân run rẩy, sợ đối phương oán niệm quá sâu, đến mức khí huyết của mình không thể chế ngự!"
+    },
+    "11": {
+      "issue": "Dịch '心狠手辣' thành 'tâm độc thủ độc' nghe cứng và ngô nghê.",
+      "suggestion": "Hắn sinh tính tàn nhẫn, tâm ngo thủ lạt, lúc này vẫn không chịu tin rằng mình gặp phải ác quỷ mà bản thân khó có thể chống đỡ."
+    },
+    "12": {
+      "issue": "Dịch '黑蝴蝶' thành 'Hắc Điệp Bướm'.",
+      "suggestion": "Một kiện ám khí hình trăng lưỡi liềm trong tay áo trượt vào tay trái Hắc Điệp, bị hắn mạnh mẽ ném về sau, ám khí phá không mà đi, nhưng hoàn toàn không có động tĩnh, dường như phía sau thật sự không có người!"
+    },
+    "13": {
+      "issue": "Dấu chấm sai vị trí giữa câu.",
+      "suggestion": "Ám khí sắp đánh vào tường gỗ, đột nhiên xoay vòng chém về phía sau Hắc Điệp!"
+    },
+    "14": {
+      "issue": "Câu văn cụt lủn, dịch cứng '让人防不胜防'.",
+      "suggestion": "“Thiên nha tái hội tiêu”, sau khi đánh ra, sẽ tự động quay về, khiến đối phương phòng không thủ kịp, dùng ở đây để thăm dò là thích hợp nhất."
+    },
+    "15": {
+      "issue": "Dịch '黑蝴蝶' thành 'Hắc Điệp Bướm'.",
+      "suggestion": "Phi tiêu lướt qua thân Hắc Điệp, rơi lại vào tay trái hắn, trên đường đi không có tiếng chạm vào bất kỳ vật gì, trống rỗng."
+    },
+    "16": {
+      "issue": "Dịch '心胆俱裂' thành 'tâm can đều nứt' không thuần Việt, 'thổi gáy sau' thiếu giới từ.",
+      "suggestion": "Một luồng gió lạnh lại tới, thổi vào gáy, Hắc Điệp vỡ mật kinh hồn, hàn khí thẳng lên đầu."
+    },
+    "18": {
+      "issue": "Dấu chấm giữa câu sai ngữ pháp.",
+      "suggestion": "“Vị bằng hữu này, ta biết ngươi oán niệm khó tiêu, nhưng chúng ta không oan không cừu, hà khổ làm khó? Không bằng như vậy, ngươi để ta rời đi, mỗi năm vào lúc này, ta đốt hương quỳ lạy, mời tăng đạo làm pháp sự.” Hắc Điệp cố nén run rẩy, không lắp bắp thốt ra những lời này."
+    },
+    "19": {
+      "issue": "Ngắt câu vô lý giữa chừng ('gió lạnh tiếp tục. Thổi...').",
+      "suggestion": "Hư không vô thanh, hoàn toàn không có hồi âm, chỉ có gió lạnh tiếp tục thổi khiến Hắc Điệp toàn thân tê dại, hàn khí xuyên suốt toàn thân, tiểu tiện đại tiện suýt mất kiểm soát."
+    },
+    "20": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác so với nguyên tác Hắc Hồ Điệp (Hồ là con cáo).",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "23": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "25": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "27": {
+      "issue": "Lỗi dịch sót chữ '家' trong '龙纹赤金家' hoặc gõ nhầm thành '龙纹赤金剑' nhưng bên VI dịch thiếu thanh kiếm.",
+      "suggestion": "thanh Long Văn Xích Kim Kiếm"
+    },
+    "28": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "29": {
+      "issue": "Lỗi chính tả chữ '奔溃' (phải là sụp đổ/băng hội -> sụp đổ). VI viết là 'bên溃' (lỗi gõ).",
+      "suggestion": "sụp đổ"
+    },
+    "31": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "32": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "34": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "36": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác. Từ '事物' dịch thành 'đồ vật' nhưng nguyên văn là đồ đạc trên người.",
+      "suggestion": "đồ đạc trên người Hắc Hồ Điệp"
+    },
+    "38": {
+      "issue": "Tên nhân vật Hắc Hổ Điệp chưa chuẩn xác.",
+      "suggestion": "Hắc Hồ Điệp"
+    },
+    "40": {
+      "issue": "Cụm 'y phục hành đêm' cấu trúc Hán Việt ngược.",
+      "suggestion": "y phục đi đêm"
+    },
+    "42": {
+      "issue": "Dùng 'Vương Bá Đầu' không nhất quán với xưng hô tổng quan (Bá Đầu là chức vụ thủ lĩnh bộ khoái, ở đây nên giữ Vương bộ đầu).",
+      "suggestion": "Vương bộ đầu"
+    },
+    "45": {
+      "issue": "Câu văn lủng củng, 'từ lúc loại trừ thời gian đi đường, rốt cuộc hắn bị bắt nhanh đến mức nào?'",
+      "suggestion": "mới bao lâu ngắn ngủi, trừ thời gian dọc đường ra, hắn bị tóm nhanh đến mức nào chứ?"
+    },
+    "46": {
+      "issue": "Giữ 'Vương Bá Đầu' không chuẩn xác.",
+      "suggestion": "Vương bộ đầu"
+    },
+    "47": {
+      "issue": "Giữ 'Vương Bá Đầu' không chuẩn xác.",
+      "suggestion": "Vương bộ đầu"
+    },
+    "49": {
+      "issue": "Thứ tự tên hiệu ngược cấu trúc võ hiệp.",
+      "suggestion": "vị này là 'Cuồng Đao' Tô thiếu hiệp"
+    },
+    "51": {
+      "issue": "Dịch sai nát bét đoạn 'Ta đã lâu nghe danh...' và cấu trúc lộn xộn.",
+      "suggestion": "“Ngưỡng mộ đại danh Tô thiếu hiệp đã lâu, trận chiến Mao Lăng cùng chấn kinh trăm dặm đã lan truyền khắp Giang Đông,” trưởng lão Sa gia liền nói, “Hai vị dầm mưa dãi nắng, không bằng tới Sa gia ta tạm nghỉ, lão phu xin mở tiệc khoản đãi.”"
+    },
+    "54": {
+      "issue": "Dịch thoát ý chưa mượt mà.",
+      "suggestion": "Mạnh Kỳ gật đầu đồng ý, không tỏ ra từ chối."
+    },
+    "55": {
+      "issue": "Dùng 'Một đêm không nói' là lối dịch thô từ 'Yêu dạ vô thoại'.",
+      "suggestion": "Đêm qua không có chuyện gì xảy ra"
+    }
+  }
+}

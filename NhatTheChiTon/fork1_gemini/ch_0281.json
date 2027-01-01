@@ -1,0 +1,69 @@
+{
+  "id": 281,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "6": {
+      "issue": "Câu dịch bị lủng củng, lạm dụng cấu trúc Hán Việt và sai nghĩa đoạn 'khi ta mở quan thời điểm tấn công bất ngờ', 'nhanh thắng chậm'.",
+      "suggestion": "nếu trong bẫy có cường giả Ngoại Cảnh, hoàn toàn không cần phiền phức như vậy, lúc ta mở quan tài đánh lén sẽ hiệu quả hơn, không cần lo lắng âm mưu tinh vi móc xích với nhau sẽ thất bại vì quá nhiều biến số. Nếu là âm mưu hãm hại ta, ta tự có cách rửa sạch tội danh, vì thế mới thẳng thừng tiến vào, lấy nhanh đánh chậm, hòng nắm bắt được manh mối thực sự."
+    },
+    "7": {
+      "issue": "Dùng từ 'thanh thú quan ấn' không chính xác và Hán Việt nặng nề ở vế sau.",
+      "suggestion": "quan ấn thanh âu trên người, có triều đình và Lục Phiến Môn làm chỗ dựa, bất kỳ cao thủ võ lâm bình thường nào cũng sẽ bình tâm tĩnh khí mà trò chuyện. Án mạng được dựng cảnh vu oan tuyệt đối sẽ có sơ hở, mà không ít cường giả Ngoại Cảnh trong Lục Phiến Môn lại cực kỳ cuồng nhiệt với việc khám nghiệm tử thi."
+    },
+    "13": {
+      "issue": "Dịch nhầm 'Kinh Hoàng Bách Lý' thành '震惊百里' (Chấn Kinh Bách Lý) và dịch đoạn 'phép toán' không mượt.",
+      "suggestion": "Ngươi giao hảo với Tuyệt Kiếm Tiên Tử, lại từng giao thủ với ‘Chấn Kinh Bách Lý’, cảm thấy bọn họ ai mạnh ai yếu?"
+    },
+    "14": {
+      "issue": "Lỗi lộn xộn phần đầu câu 'Khi còn còn nhiều người giết Yú', tên nhân vật hoặc từ ngữ bị lọt tiếng nước ngoài/sai nghĩa.",
+      "suggestion": "Lúc xử lý vụ án của Vưu Hoàn Đa, Mạnh Kỳ và Giang Chỉ Vi tỏ thái độ thân quen, những cao thủ thám thính tin tức tinh thông đều biết “Cuồng Đao” và “Tuyệt Kiếm Tiên Tử” là bạn tốt, có giao tình từ Đại hội luận võ Thiếu Lâm."
+    },
+    "15": {
+      "issue": "Lạm dụng từ Hán Việt khó hiểu như 'trạch thiên nhân hợp nhất viên mãn', 'thân hoài', 'trạch hóa cảnh'.",
+      "suggestion": "Về cảnh giới, Tưởng Hoành Xuyên đã đạt đến viên mãn Thiên Nhân Hợp Nhất thì mạnh hơn. Chỉ riêng các diệu dụng do cảnh giới mang lại đã có thể khiến hắn vượt xa cửu khiếu bình thường, hơn nữa lại mang tuyệt chiêu Ngoại Cảnh, đứng trong top mười Nhân Bảng là danh thực kì hợp. Nhưng kiếm pháp của Chỉ Vi đã đạt tới hóa cảnh, chạm đến pháp lý, tương đắc tương thành với kiếm ý trong lồng ngực. Nếu cửu khiếu tề khai, lập tức có thể chạm vào cảnh giới Thiên, Nhân, Kiếm hợp nhất, cộng thêm sát chiêu Pháp thân, thứ hạng hiện tại cũng không có gì lạ."
+    },
+    "23": {
+      "issue": "Dùng từ 'y tá' không phù hợp với bối cảnh cổ đại/võ hiệp.",
+      "suggestion": "Thay 'Y tá' thành 'A đầu' hoặc ' Nha hoàn'."
+    },
+    "25": {
+      "issue": "Dịch '这货' thành 'đồ vật này' là sai nghĩa (đồ vật dùng cho vật vô tri, đây là chỉ người theo lối suồng sã).",
+      "suggestion": "Sửa thành 'tên này' hoặc 'gã này'."
+    },
+    "26": {
+      "issue": "Câu 'mở khai khi chưa lâu đã bị trục xuất khỏi môn' lủng củng và sai cấu trúc; 'nếu vì nóng vối mất' dịch sai '失之急躁'.",
+      "suggestion": "Sửa thành: 'Ngươi mới mở khiếu không lâu đã bị trục xuất khỏi sư môn... bước này, nếu vì quá mức nóng vội, không suy nghĩ thấu đáo...'"
+    },
+    "31": {
+      "issue": "Dịch '大罗妖女' thành 'đại lạc yêu nữ' là dịch âm sai tên tổ chức/danh hiệu (Đại La).",
+      "suggestion": "Sửa thành 'Đại La yêu nữ'."
+    },
+    "32": {
+      "issue": "Dùng từ 'phi thăng tiến bộ' không chuẩn văn phong võ hiệp.",
+      "suggestion": "Sửa thành 'tiến bộ thần tốc' hoặc 'vù vù tiến tới'."
+    },
+    "35": {
+      "issue": "Dịch 'chích chưởng phong vân' sai thành 'chích chưởng' (thực ra là 'hét ra lửa' hoặc 'làm mây làm mưa', chữ Hán '叱咤风云' là sấm sét đổi màu/làm mưa làm gió).",
+      "suggestion": "Sửa thành 'làm mưa làm gió' hoặc 'uy phong lẫm liệt'."
+    },
+    "39": {
+      "issue": "Dịch '风平浪静' thành 'phong bình lãng tĩnh' là từ Hán Việt cọc cạch.",
+      "suggestion": "Sửa thành 'sóng yên biển lặng'."
+    },
+    "42": {
+      "issue": "Cụm 'sẽ gây ra cảnh giác và chú ý' hơi gượng gạo.",
+      "suggestion": "sẽ khiến người khác sinh lòng cảnh giác và chú ý"
+    },
+    "49": {
+      "issue": "Thành ngữ '以彼之矛攻彼之盾' (lấy mâu của hắn đâm thuẫn của hắn) dịch là 'dùng mũi tên của đối phương để tấn công khiên' lậm nghĩa đen, chưa chuẩn xác văn phong võ hiệp.",
+      "suggestion": "gậy ông đập lưng ông"
+    },
+    "52": {
+      "issue": "Lỗi đánh máy từ 'giáo trộn cục diện' thay vì 'quấy đục cục diện' hoặc 'làm rối cục diện'.",
+      "suggestion": "như vậy chẳng phải càng nên nói cho ta biết tình báo, để còn giúp ngươi làm rối cục diện chứ?"
+    }
+  }
+}

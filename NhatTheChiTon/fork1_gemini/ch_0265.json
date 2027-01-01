@@ -1,0 +1,85 @@
+{
+  "id": 265,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'trong quan' thô và lậm Hán Việt, 'hương lan mười dặm' chưa chuẩn nghĩa 'hương thơm bay xa mười dặm'.",
+      "suggestion": "trong nha môn không ai bằng ta am hiểu ẩm thực Dương Hạ; phố Làn ‘Ngư Dương Tiên’ có món canh ngư dương được coi là một tuyệt phẩm, cừu nướng thơm phức, cá thái mỏng luộc, món nào cũng thơm ngát mười dặm."
+    },
+    "3": {
+      "issue": "Dùng từ 'phố Lam' không khớp với 'phố Làn' ở câu trên.",
+      "suggestion": "Trong lúc hai người nói chuyện, họ rẽ vào phố Làn, tìm đến “Ngư Dương Tiên”..."
+    },
+    "4": {
+      "issue": "Cụm 'tiếng nhạc xơ dũa' sai chính tả (xơ dũa -> sáo trúc/tiếng tì bà), 'một nhìn' là lỗi dịch máy.",
+      "suggestion": "phía sau có nhiều lớp sân vườn, thỉnh thoảng tiếng tì bà sáo trúc vang lên, nhìn qua là biết nơi sang trọng..."
+    },
+    "5": {
+      "issue": "Từ 'Chúy Dương Hạ' bị gõ sai chính tả, 'ném tiền qua cửa sổ' chưa thoát ý 'nhất擲千金' (tiêu tiền như nước).",
+      "suggestion": "đừng thấy ‘Ngư Dương Tiên’ không đáng chú ý, phàm là những kẻ giàu có tiêu tiền như nước ở ‘Túy Dương Hạ’, đều sẽ âm thầm sai gia nhân đến đây mua mang đi..."
+    },
+    "6": {
+      "issue": "Dịch '鱼羊羹' là 'cá cừu tươi' không chuẩn, '鱼羊' là ngư dương (cá và thịt dê).",
+      "suggestion": "Mạnh Kỳ nếm một ngụm canh ngư dương, chỉ thấy vị tươi ngon..."
+    },
+    "16": {
+      "issue": "Câu cụt lủn, lậm văn phong convert.",
+      "suggestion": "Cao thủ Bát Khiếu hẳn hoi, vậy mà lại tè ra quần..."
+    },
+    "17": {
+      "issue": "Lỗi chính tả 'bên vực' / 'sụp đổ' và cách dùng từ 'này' chưa mượt.",
+      "suggestion": "Mạnh Kỳ động tâm, tên này nhìn cũng có vẻ như tinh thần đã sụp đổ."
+    },
+    "21": {
+      "issue": "Thiếu tên nhân vật hoặc dịch sai lệch '老钟头' thành 'lão đầu'.",
+      "suggestion": "đổi 'điều tra lão đầu' thành 'điều tra Lão Chung Đầu'"
+    },
+    "23": {
+      "issue": "Dịch sai cụm '笑眯眯地道' và '生死玄关', '天地之桥', '内外交汇'.",
+      "suggestion": "đổi 'cười mắt hớp' thành 'cười tủm tỉm', 'cổng huyền sinh' thành 'sinh tử huyền quan', 'nối cầu thiên địa' thành 'thông thiên địa chi kiều', 'nội ngoại giao lưu' thành 'nội ngoại giao hội'"
+    },
+    "26": {
+      "issue": "Dịch sai '回报知事' thành 'báo cáo cho Trịnh Cự Sơn' và '城中名宿' thành 'danh tướng'.",
+      "suggestion": "đổi 'báo cáo cho Trịnh Cự Sơn' thành 'báo cáo lên tri sự', 'danh tướng trong thành' thành 'danh túc trong thành'"
+    },
+    "28": {
+      "issue": "Dịch sót '老钟头' thành 'lão đầu'.",
+      "suggestion": "đổi 'khiến lão đầu phối hợp' thành 'khiến Lão Chung Đầu phối hợp'"
+    },
+    "30": {
+      "issue": "Lỗi lặp từ và xưng hô cứng nhắc 'Ta chúng ta'.",
+      "suggestion": "đổi 'Ta chúng ta ngay lập tức' thành 'Chúng ta lập tức'"
+    },
+    "33": {
+      "issue": "Thiếu tên nhân vật '老钟头' (lặp lại 2 lần thành 'lão đầu').",
+      "suggestion": "đổi 'lão đầu càng sớm nhận được tin' thành 'Lão Chung Đầu sớm nhận được tin' và 'với lão đầu' thành 'với Lão Chung Đầu'"
+    },
+    "37": {
+      "issue": "Dịch sai biệt danh '刀疤' (đã dịch đúng ở câu 23 là 'Dao Vết', câu này lại dịch 'Dao Thẹo').",
+      "suggestion": "đổi 'thông qua Dao Thẹo' thành 'thông qua Dao Vết'"
+    },
+    "41": {
+      "issue": "Tên riêng Dao Sa chưa được định nghĩa trong từ điển hoặc bị dịch sai từ 刀疤 (Đao Ba - sẹo)",
+      "suggestion": "Đao Ba"
+    },
+    "44": {
+      "issue": "Lỗi dịch cụm '僵尸拳' (Cương Thi Quyền) thành 'Xương Tặc Quyền'",
+      "suggestion": "Cương Thi Quyền"
+    },
+    "50": {
+      "issue": "Lỗi dịch '阳夏知事捕头' thành 'tri sự bổ đầu' (thừa chữ tri sự hoặc bổ đầu, ở đây tri sự và bổ đầu là hai chức vụ khác nhau hoặc Trịnh Cự Sơn là Tri sự kiêm bổ đầu)",
+      "suggestion": "Dương Hạ tri sự Trịnh Cự Sơn"
+    },
+    "53": {
+      "issue": "Từ 'xanh xao' (chỉ bệnh tật) không phù hợp để dịch chữ '青涩' (non nớt, xanh non)",
+      "suggestion": "non nớt"
+    },
+    "60": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

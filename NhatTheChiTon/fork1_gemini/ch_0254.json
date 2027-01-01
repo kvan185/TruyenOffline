@@ -1,0 +1,69 @@
+{
+  "id": 254,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "11": {
+      "issue": "Tên nhân vật 'Bân Bô Nhĩ Ba' không đồng nhất với các đoạn khác dùng 'Bàn Ba Nhi Bá', đồng thời dịch sai nghĩa '臭小子' (thằng nhóc thối) và '小姑娘' (cô bé).",
+      "suggestion": "Đối với việc này, Bàn Ba Nhi Bá không trách móc, vì tên nhóc thối kia coi trọng tiểu cô nương, lấy bọn họ làm con tin hiệu quả sẽ tốt hơn."
+    },
+    "18": {
+      "issue": "Tên nhân vật 'Bân Bô Nhĩ Ba' bị dịch sai lệch so với các câu khác.",
+      "suggestion": "“Chỉ có một viên Đại Hoàn Đan, chỉ có thể giúp một người khôi phục thực lực, ở hoàn cảnh thế này, nếu muốn trốn đi thì dễ, nhưng muốn giết Bàn Ba Nhi Bá vẫn là một việc khó khăn...” Mạnh Kỳ tự lường rằng dẫu bản thân thực lực khôi phục trọn vẹn, khi không có Tử Thương, muốn giết một tên Bán Bộ Ngoại Cảnh gần như là bất khả thi, mà sự trợ giúp những người khác có thể cung cấp lại rất hạn chế, “Chẳng lẽ phải tìm cơ hội đoạt lại Tử Thương, rồi mới đột ngột ra tay?”"
+    },
+    "24": {
+      "issue": "Dùng từ 'phản kị' không chuẩn, bản gốc '反噬' nghĩa là phản phệ (bị tổn thương ngược lại do công pháp/đan dược).",
+      "suggestion": "phản phệ"
+    },
+    "25": {
+      "issue": "Dùng từ 'phản kị' không chuẩn.",
+      "suggestion": "phản phệ"
+    },
+    "34": {
+      "issue": "Dùng từ 'bán thương' (bán thương = nửa thương tích) nghe cứng và Hán Việt, nên dịch thuần Việt là bị thương nặng hoặc trọng thương.",
+      "suggestion": "một người bị thương"
+    },
+    "41": {
+      "issue": "Dùng từ 'ở nơi Nguyễn Ngọc Thư' nghe lủng củng, không tự nhiên.",
+      "suggestion": "trong tay Nguyễn Ngọc Thư"
+    },
+    "43": {
+      "issue": "Lặp từ 'tay trái' quá gần nhau trong câu (tay trái nắm chặt... tay trái nắm lấy...)",
+      "suggestion": "tay trái cầm chặt Đại Hoàn Đan, vẻ mặt lo lắng vội vã chạy đến bên cạnh Giang Chỉ Vi, bàn tay ấy nắm lấy tay trái của nàng"
+    },
+    "44": {
+      "issue": "Câu '恁个多情？' dịch là 'Đa tình đến vậy sao?' chưa thoát ý khẩu ngữ bặm trợn của yêu quái, '恁个' tương đương 'ngươi sao mà...'.",
+      "suggestion": "Ngươi sao lại nhiều tình cảm thế hả?"
+    },
+    "49": {
+      "issue": "Cấu trúc 'đẳng cấp tuyệt đỉnh cao thủ' hơi lậm văn phong convert.",
+      "suggestion": "cấp bậc của cao thủ tuyệt đỉnh"
+    },
+    "51": {
+      "issue": "Lỗi dịch sai từ '僵尸' (cương thi) thành 'thiếp' (vợ lẽ/thiếp thất).",
+      "suggestion": "hóa ra là con quái vật chết đi rồi biến thành cương thi!"
+    },
+    "52": {
+      "issue": "Đại từ nhân xưng 'Hắn' ở đầu câu chưa rõ chỉ ai (CN dùng '它' chỉ yêu quái Bôn Bôn Nhi Bá).",
+      "suggestion": "Nó hít một hơi thật sâu..."
+    },
+    "53": {
+      "issue": "Lại dịch nhầm '僵尸' thành 'thiếp'.",
+      "suggestion": "muốn thắng con cương thi yêu quái không có linh trí này cũng khá gian nan."
+    },
+    "54": {
+      "issue": "Lại dịch nhầm '僵尸' thành 'thiếp'.",
+      "suggestion": "thực lực của con cương thi yêu quái này kinh người..."
+    },
+    "57": {
+      "issue": "Dịch '你们忍耐' thành 'Các hạ nhẫn nhịn' bị sai đại từ nhân xưng số nhiều thành kính ngữ số ít.",
+      "suggestion": "Các ngươi hãy nhịn một chút..."
+    },
+    "60": {
+      "issue": "Cụm 'thoát khỏi vòng vây' chưa sát nghĩa gốc '逃出生天' (thoát chết trong gang tấc / trốn thoát sinh thiên).",
+      "suggestion": "Tề Chính Ngôn lại truyền âm nhập mật, an ủi Mạnh Kỳ: “Việc này cực kỳ nguy hiểm, nhưng cũng là cơ hội. Chỉ cần dẫn quái vật đi xa, miễn là không bị nó đuổi kịp, ta liền giữ được tính mạng.”"
+    }
+  }
+}

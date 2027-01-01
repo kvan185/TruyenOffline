@@ -1,0 +1,101 @@
+{
+  "id": 270,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Thân hình trung niên đại thúc cuồn cuộn",
+      "suggestion": "Trung niên đại thúc thân hình vạm vỡ"
+    },
+    "2": {
+      "issue": "giới hạn giữa thiên nhân",
+      "suggestion": "giới hạn thiên nhân"
+    },
+    "3": {
+      "issue": "Quyền tay phải",
+      "suggestion": "Nắm đấm phải"
+    },
+    "4": {
+      "issue": "đau nhức",
+      "suggestion": "nhức nhối hoặc nhức óc"
+    },
+    "20": {
+      "issue": "Câu dịch lủng củng, 'ngoại cảnh thây ma' và vế sau 'mà trước đó không hành động, đuổi người hiện diện' chưa sát nghĩa và lậm cấu trúc.",
+      "suggestion": "Ta vô duyên vô cớ đụng độ một cỗ ngoại cảnh cương thi, mà trước đó nó rõ ràng không ra tay, lại đi xua đuổi những người có mặt!"
+    },
+    "22": {
+      "issue": "Cụm 'Chư vị cường giả trong top mười Nhân Bảng đều ngang ngược đến nhường nào' dùng từ hiện đại (top mười) không hợp văn phong võ hiệp.",
+      "suggestion": "Tiểu Tô bổ đầu... Hắn trong lòng chấn động, nỗi lo âu cùng tuyệt vọng đồng thời dâng trào, uy lực của ngoại cảnh há là kẻ Khai Khiếu có thể chống đỡ? Khủng khiếp như thực lực các cõi đầu bảng Nhân Bảng, đấu với Bán Bộ Ngoại Cảnh cũng từng có người làm được. Nhưng từ xưa đến nay, chưa từng nghe vị cao thủ Nhân Bảng nào có thể giết chết cường giả ngoại cảnh, ngay cả khi đối phương chỉ mới một trọng thiên!"
+    },
+    "23": {
+      "issue": "'bí kíp bảo mệnh cuối cùng' không chính xác với '压箱底的保命绝境' hoặc '压箱底的保命绝招' (thủ đoạn/tuyệt chiêu bảo mệnh đáy hòm).",
+      "suggestion": "Tiểu Tô bổ đầu dù có mạnh mẽ đến đâu, dù có nắm trong tay tuyệt chiêu bảo mệnh đáy hòm, cũng không thể đỡ nổi một kích toàn lực của ngoại cảnh!"
+    },
+    "26": {
+      "issue": "'Tiểu Nguyệt hạ tay mỏng' là dịch thô từ '纤手' (ngọc thủ/bàn tay thon thả), 'người trừ xác' sai lệch với '赶尸之人' (kẻ đuổi thi/người趕 thi).",
+      "suggestion": "Tiểu Nguyệt buông bàn tay thon thả đang che miệng xuống. Đôi môi đỏ mọng mãi không khép lại được, kẻ đuổi thi vậy mà lại có ngoại cảnh cương thi!"
+    },
+    "30": {
+      "issue": "Dùng từ 'kẻ trừ xác' không chính xác cho '赶尸之人' (kẻ đuổi thi).",
+      "suggestion": "Khi đã có ngoại cảnh cương thi, kẻ đuổi thi đáng chết kia tại sao vẫn giả vờ yếu ớt, đề phòng nàng, dò xét nàng?"
+    },
+    "31": {
+      "issue": "Dùng 'thi thể' thay vì 'cương thi/thây ma' nghe không phù hợp ngữ cảnh.",
+      "suggestion": "Trực tiếp để cương thi ra tay là được!"
+    },
+    "33": {
+      "issue": "'thuần túy lực lượng, không mang chút hoa mỹ nào' lậm cấu trúc và thuần Việt chưa mượt.",
+      "suggestion": "Sơn phong đè xuống, trăng sáng vô quang, hư không chấn động, mặt đất lún sâu, đây là thuần túy lực lượng, không mang theo chút hoa hòe hoa sói nào!"
+    },
+    "35": {
+      "issue": "'lão Bôn Ba Nhi Bá, ngoại cảnh lão bài' cấu trúc ngược và tối nghĩa.",
+      "suggestion": "Mặc dù hắn luôn coi trọng vị trung niên đại thúc hơn kẻ đuổi thi, nhưng cũng chỉ xem đối phương như Bán Bộ Ngoại Cảnh, ai ngờ hắn lại là cường giả ngoại cảnh, chỉ vài quyền có thể đánh chết một lão quái ngoại cảnh kỳ cựu như Bôn Ba Nhi Bá!"
+    },
+    "36": {
+      "issue": "Dùng 'kẻ đuổi thi' thay cho 'kẻ trừ xác'.",
+      "suggestion": "Hèn chi kẻ đuổi thi lại có gan đến giết lão Chung đầu..."
+    },
+    "37": {
+      "issue": "'ông Côi' không rõ là ai, nếu '崔先生' có thể dịch là tiên sinh họ Thôi hoặc giữ nguyên, mặt khác 'trước khi bọn ta mời' dịch chưa mượt.",
+      "suggestion": "Nhưng trước chuyện quan trọng đến thế, vì sao hắn còn phải giả heo ăn hổ? Trực tiếp để trung niên đại thúc ra tay, hoặc giết hoặc đuổi, sớm đã quét sạch mọi kẻ nhàn rỗi, hoàn toàn đủ sức tra rõ mọi chuyện trước khi bọn họ mời Thôi tiên sinh tới!"
+    },
+    "42": {
+      "issue": "Dịch '僵尸' thành 'thi nhân' là sai (thi nhân = nhà thơ, zombie phải là cương thi/xác sống).",
+      "suggestion": "Giải quyết một con cương thi Bán Bộ Ngoại Cảnh chắc chắn không thành vấn đề..."
+    },
+    "54": {
+      "issue": "Dịch '应身' thành 'đáp thân' là sai nghĩa tu từ tiên hiệp, phải là ứng thân.",
+      "suggestion": "...trong đó có thể lẫn lộn việc Huyền Nữ ứng thân."
+    },
+    "59": {
+      "issue": "Dịch '赶尸之人' thành 'người đuổi thi nhân' vừa sai từ vừa lặp từ trước đó.",
+      "suggestion": "...hoàn toàn nghe theo lệnh của người luyện thi/người điều khiển cương thi..."
+    },
+    "60": {
+      "issue": "Dịch cụm '像另外那具僵尸，完全没有灵智和生机，还有着气息' chưa thoát nghĩa chữ '还有着气息' (vẫn còn có khí tức, nhưng vế sau lại thêm 'còn có hoạt nhân bàn chủng chủng cử động' - lặp từ 'còn có').",
+      "suggestion": "Hắn không giống như thây ma kia, hoàn toàn không có linh trí lẫn sinh cơ, mà vẫn vương chút khí tức, lại có đủ loại cử chỉ tựa người sống!"
+    },
+    "63": {
+      "issue": "Lỗi dịch tên môn phái 真武 (Chân Vũ) thành 'Trân Vũ', và cụm '围魏赵' dịch thô 'bao vây Ngụy cứu Chi' thay vì thành ngữ Hán Việt quen thuộc.",
+      "suggestion": "Diêu Tinh Lưu cắn chặt hàm răng, vượt qua xung động muốn quay đầu chạy, tuân thủ phong cách đệ tử Chân Vũ, kiếm dương mềm, kiếm âm cứng, với dáng vẻ kỳ lạ, chuẩn bị đánh thẳng vào sau đầu gã đàn ông trung niên, giải vây cho kẻ khác!"
+    },
+    "66": {
+      "issue": "Lỗi dịch nhầm từ 虐杀 (tàn sát/giết hại) thành 'thiếp sát'.",
+      "suggestion": "Tiêu Nguyệt đã định quay đầu bỏ chạy, nhân lúc ngoại cảnh thiếp sát Tiểu Tô bổ đầu tàn sát Tiểu Tô bổ đầu thì trốn đi, nhưng nàng vừa mới khởi niệm..."
+    },
+    "69": {
+      "issue": "Từ '沧桑悠远' dịch là 'tang thương ưu viễn' nghe cứng và Hán Việt thô, 'ưu viễn' không phải từ tiếng Việt thông dụng.",
+      "suggestion": "Lý Sung tuy không nhìn ra được điều gì khác, nhưng lại cảm nhận sâu sắc sự thay đổi khí chất của “Tiểu Tô bổ đầu”, trước đây hắn chỉ giống như một cao thủ thực lực siêu quần, nhưng giờ đây lại mang vài phần phi nhân, tang thương xa xăm, nhìn xuống nhân sinh, chí công vô tình."
+    },
+    "85": {
+      "issue": "Dùng 'Người thi hành pháp thuật đuổi thi' dài dòng và không thuần chất võ hiệp.",
+      "suggestion": "“Ngươi làm gì?” C趕 thi nhân quát lớn, vung gậy đuổi thây lên."
+    },
+    "87": {
+      "issue": "Dùng 'Người thi hành pháp thuật đuổi thi' dài dòng, 'Cương Quyền' bị dịch tách rời với núi non.",
+      "suggestion": "C趕 thi nhân liên tục tung ra thủ đoạn, nhưng dưới ngọn núi Cương Quyền đều tỏ ra vô cùng mỏng manh, trực tiếp bị đánh nát!"
+    }
+  }
+}

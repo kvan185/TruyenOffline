@@ -1,0 +1,49 @@
+{
+  "id": 260,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai '天雷赤金铸身' (thân đúc bằng xích kim thiên lôi), '灵木' (cây linh) và đại từ nhân xưng '若全力而为' (nếu dùng toàn lực, không có chủ ngữ 'ta').",
+      "suggestion": "Thiên Chi Thương, bảo binh, giá trị một nghìn một trăm thiện công; thân được đúc bằng xích kim thiên lôi, cán làm từ gỗ linh bị sét đánh; tỏa ra uy lực lôi phạt, nặng nề khó nhấc, cứng rắn khó hỏng, sắc bén khó đỡ. Nếu dốc toàn lực, có thể tạo ra sự thay đổi thiên tượng trong vòng ba dặm: mây đen cuồn cuộn, âm dương đan xen, tiếng nổ đinh tai nhức óc, thiên lôi dẫn đao, đao khí có thể hóa thành cuồng long sấm sét, tựa như trời có vết thương, diệt tà trấn ma."
+    },
+    "3": {
+      "issue": "Lỗi dịch cụm '雷痕处处' (vết sấm sét khắp nơi) và '金文' (chữ kim văn/kim đỉnh văn/chữ đúc trên đồ đồng, ở đây là chữ triện/chữ vàng).",
+      "suggestion": "Đây là một thanh trường đao nặng nề có hình dáng kỳ dị, tựa như một vết thương khổng lồ, thân đao đỏ thẫm gần như đen, cán đao cháy xém, nhìn thoáng qua không hề giống bảo binh, ngược lại tưởng là binh khí bình thường bị cháy đen, trên đao chằng chịt vết sét như hoa văn vết tích, hợp thành ba chữ kim văn: “Thiên Chi Thương”."
+    },
+    "5": {
+      "issue": "Thiếu nghĩa chữ '如手' (vừa tới tay / vừa cầm lấy).",
+      "suggestion": "“Thiên Chi Thương” vừa tới tay, Mạnh Kỳ lập tức cảm thấy cả người bị tay phải kéo dúi về trước, chìm xuống dưới, vội vàng gồng sức đứng vững."
+    },
+    "7": {
+      "issue": "Dịch sai '邪劫太轻' (Tà Kiếp quá nhẹ, tên một chiêu thức hoặc danh từ riêng trong kiếm pháp), '轻语' (Khinh Ngữ, tên một thanh kiếm), và '道剑' (đao đạo -> kiếm đạo/đao pháp).",
+      "suggestion": "Nhưng hắn ngay lập tức lộ vẻ vui mừng, sau khi tu luyện huyền công, sức lực của hắn tăng mạnh, cộng thêm Kim Chung Tố vốn có ưu thế về sức mạnh, hắn thường cảm thấy Tà Kiếp quá nhẹ, khó phát huy được tinh nghĩa đao pháp剛猛霸道 (cương mãnh bá đạo), đổi sang Khinh Ngữ rồi thì càng như vậy, còn “Thiên Chi Thương” hiện tại thì cảm giác rất ổn."
+    },
+    "10": {
+      "issue": "Dịch cứng cấu trúc và tối nghĩa '威力大的外景杀招' (chiêu sát phạt Ngoại Cảnh uy lực lớn), '借它' (mượn nó), ' pháp kiếm ' (kiếm pháp).",
+      "suggestion": "Tuyệt chiêu này vừa vặn phá vỡ giới hạn Khai Khiếu, thuộc cấp bậc Ngoại Cảnh, giá trị một nghìn thiện công, hoàn toàn phù hợp với mọi nhu cầu của Mạnh Kỳ, là một sát chiêu Ngoại Cảnh uy lực cực lớn, đẹp trai ngời ngời. Quả thực đẹp như tranh vẽ, không chỉ bù đắp hiệu quả nhược điểm thiếu bùng nổ ở chiêu thức kiếm tay trái, mà còn có thể mượn nó để thấu cúi soi xét ảo diệu của kiếm chiêu Ngoại Cảnh, đặt nền móng cho kiếm pháp của bản thân tiến lên một tầng cao mới."
+    },
+    "11": {
+      "issue": "Dịch '没有疑问' (không có dị nghị / không thắc mắc) thành 'không có nghi ngờ' nghe lậm văn phong Trung.",
+      "suggestion": "Đối với việc Mạnh Kỳ chọn “Thiên Ngoại Phi Tiên”, Giang Chỉ Vi không có dị nghị gì, bản thân nàng cũng muốn chọn, bởi vì chiêu thức này vừa vặn đột phá Khai Khiếu, bước vào Ngoại Cảnh, có thể thể hiện trọn vẹn chi tiết của quá trình chuyển tiếp này, giúp nàng lĩnh hội sâu hơn một tầng kiếm ý."
+    },
+    "42": {
+      "issue": "Cụm 'từ bỏ/rời khỏi phàm thai' (脱了凡胎) dịch thành 'Rời khỏi phàm thai' chưa chuẩn ngữ nghĩa tiên hiệp, ý là đã vượt qua phàm thai, lột xác thành Tiên/Vô lậu.",
+      "suggestion": "Thoát khỏi phàm thai"
+    },
+    "47": {
+      "issue": "Cụm 'cầm âm tiêu hao tinh thần' Hán Việt lủng củng, và 'tấu cầm' lặp từ.",
+      "suggestion": "khúc nhạc Ngoại Cảnh tiêu tốn nhiều tinh thần"
+    },
+    "51": {
+      "issue": "Lối dùng từ 'được tính là khuyết điểm' mang văn phong hiện đại, chưa mượt thuần phong tiểu thuyết võ hiệp.",
+      "suggestion": "Đây cũng xem như khuyết điểm của bản Bán Bộ Ngoại Cảnh “bản yếu hóa” từ đầu"
+    },
+    "53": {
+      "issue": "Câu 'hiện tại mạnh nhất của ngươi là' bị thiếu danh từ bổ nghĩa hoặc lủng củng cấu trúc.",
+      "suggestion": "hiện tại thứ lợi hại nhất của ngươi chính là Bích Băng Tuyết"
+    }
+  }
+}

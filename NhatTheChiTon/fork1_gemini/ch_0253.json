@@ -1,0 +1,97 @@
+{
+  "id": 253,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'biếc sóng trùng trùng' lậm cấu trúc Hán và đảo từ chưa thuận tai trong tiếng Việt.",
+      "suggestion": "nối liền thành từng lớp sóng biếc"
+    },
+    "8": {
+      "issue": "Cụm 'bất thường khúc khỷ' sai chính tả và dùng từ chưa chuẩn, 'ngã xuống đất với một tiếng bỗng' sai từ 'bỗng'.",
+      "suggestion": "tay phải của Giang Chỉ Vi gập lại một cách bất thường, máu tươi trong miệng trào ra như không tiền khoáng hậu; nàng bị đánh ngã nhào xuống đất, muốn gượng đứng dậy..."
+    },
+    "9": {
+      "issue": "Câu 'Mạnh Kỳ rút đao quay người, chuẩn bị xuất kiếm, nhưng bị hắc lãng cuồn cuộn tới, đánh vào trước thân' lủng củng và dùng nhầm động từ đao/kiếm.",
+      "suggestion": "Mạnh Kỳ xoay người thu đao, toan xuất kiếm thì hắc lãng đã cuồn cuộn ập tới, đánh trúng ngực hắn."
+    },
+    "11": {
+      "issue": "Cụm 'cổ đồng phật tượng' cấu trúc Hán Việt ngược.",
+      "suggestion": "tượng Phật bằng đồng cổ"
+    },
+    "14": {
+      "issue": "Từ 'tứ liệt' dùng không chính xác trong bối cảnh vết tích nước lũ.",
+      "suggestion": "tứ tán"
+    },
+    "15": {
+      "issue": "Câu 'Mạnh Kỳ một kiếm một đao xong' tối nghĩa và thô.",
+      "suggestion": "Mạnh Kỳ vừa chịu đựng một kiếm một đao xong..."
+    },
+    "17": {
+      "issue": "Cụm 'phong thế đấm' nghe thô.",
+      "suggestion": "quyền thế chậm lại"
+    },
+    "19": {
+      "issue": "Tên 'Bến Phổ Nhĩ Ba' là lỗi dịch sai tên nhân vật đã được khóa trong từ điển (Bôn Ba Nhi Bá).",
+      "suggestion": "Bôn Ba Nhi Bá"
+    },
+    "28": {
+      "issue": "Dịch '惨叫出身' thành 'kêu thảm' bỏ sót từ 出身 (hoặc chữ 出 typo từ 声音/出声), nhưng 'kêu thảm' là đủ nghĩa mượt.",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "钢叉 dịch là 'thương thép' chưa chuẩn, 叉 là xoa/đinh ba. 奔波儿灞 trong Tây Du Ký dùng bảo kiếm hoặc xoa.",
+      "suggestion": "Nên dịch là đinh ba thép hoặc xoa thép."
+    },
+    "31": {
+      "issue": "钢叉 dịch là 'thương thép' chưa chuẩn.",
+      "suggestion": "Nên dịch là đinh ba thép hoặc xoa thép."
+    },
+    "33": {
+      "issue": "避开要害 dịch là 'tránh được huyệt đạo' là sai nghĩa (要害 là yếu hại/chỗ hiểm, không phải huyệt đạo).",
+      "suggestion": "tránh được chỗ hiểm"
+    },
+    "35": {
+      "issue": "钢叉 dịch là 'thương thép' chưa chuẩn.",
+      "suggestion": "Nên dịch là đinh ba thép hoặc xoa thép."
+    },
+    "36": {
+      "issue": "满是搏命之情 dịch 'đầy tình cảm đoạt mạng' là lậm convert, nghe rất cấn.",
+      "suggestion": "đầy ý chí liều mạng / tràn ngập quyết tâm liều mạng"
+    },
+    "40": {
+      "issue": "钢叉 dịch thành 'thanh thép chùy' là sai, 钢叉 là đinh ba thép / thương thép.",
+      "suggestion": "vung loạn đinh ba thép"
+    },
+    "52": {
+      "issue": "Dùng đại từ 'ngài' cho yêu quái phản diện 奔波儿灞 là sai về sắc thái biểu đạt và không nhất quán với các câu sau (dùng 'nó').",
+      "suggestion": "Là Bích Bô Đại Vương, nó từng bị đối thủ không bằng mình ép đến mức độ này bao giờ?"
+    },
+    "54": {
+      "issue": "Dùng 'ngài', 'mạnh dạn kéo' và 'cầu xưng' không chuẩn văn phong tiên hiệp.",
+      "suggestion": "Nó đến bên Nguyễn Ngọc Thư, nhấc bổng cô lên, vặn lấy tay phải, mạnh sức gié một cái, một cánh tay đã bị xé đứt... không chịu lộ ra tư thế cầu xin."
+    },
+    "56": {
+      "issue": "Lỗi dịch sai tên nhân vật (Bến Phổ Nhĩ Ba) và dùng đại từ 'ngài' cho yêu quái.",
+      "suggestion": "Bôn Ba Nhi Bá sở dĩ chọn Nguyễn Ngọc Thư trước, thật ra là vì âm thanh Lãng Hoàn thần âm vừa rồi và Phá Yêu Tiễn trước đó đã dọa nó sợ, phải phế bỏ cô trước mới có thể an tâm để bọn họ dẫn đường — nó không biết điểm huyệt, lại cần bọn họ dẫn đường, giết thêm một người thì bớt đi một nhân thủ."
+    },
+    "57": {
+      "issue": "Cụm 'của Bán Bộ' bị lọt nghĩa hoặc dịch sót cấu trúc gốc.",
+      "suggestion": "Nó nhét cánh tay phải của Nguyễn Ngọc Thư vào miệng, dùng số răng ít ỏi còn lại nhai kĩ ken két, trực tiếp nuốt sống vào bụng, âm thanh khiến người ta rợn tóc gáy!"
+    },
+    "60": {
+      "issue": "Cụm 'nhìn đến đôi mắt đỏ ngầu' lậm cấu trúc Hán (tính từ hóa động từ cưỡng ép), nghe không tự nhiên.",
+      "suggestion": "Khốn kiếp! Mạnh Kỳ giận đến đỏ ngầu cả mắt."
+    },
+    "63": {
+      "issue": "Dịch cụm '伤害不了现在的自己' thành 'chẳng làm hại được bản đại vương lúc này' là tự thêm đại từ nhân xưng không sát bản gốc.",
+      "suggestion": "Còn La Thắng Y và Tề Chính Ngôn, Bôn Ba Nhi Bá tự nhủ rằng dù họ có nguyên vẹn, nếu không có sự phối hợp của ba người kia, cũng chẳng làm hại được bản thân nó lúc này, bèn chẳng buồn để ý, hơn nữa giờ đây họ đang trọng thương."
+    },
+    "67": {
+      "issue": "Thiếu chữ 'ra' ở cuối câu thoại.",
+      "suggestion": "“Đưa hết đan dược trị thương của các ngươi ra đây!”"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 292,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi gõ sai tên nhân vật 'Trần Vũ Vụ Lạc' và cụm từ Hán Việt không mượt 'nhiệm vụ liền khúc', 'suy đoán này'",
+      "suggestion": "Chuyển thành: 'và nếu bí ẩn Chân Võ vẫn lạc đơn giản như vậy, cũng sẽ không phải nhiệm vụ liên hoàn; cho nên suy đoán này của Mạnh Kỳ dù rất hợp lý...'"
+    },
+    "16": {
+      "issue": "Lỗi chính tả 'Phẫn cầm chước hạc', thành ngữ đúng phải là 'Đốt đàn nấu sạc'",
+      "suggestion": "Sửa lại thành: 'Đốt đàn nấu hạc.'"
+    },
+    "30": {
+      "issue": "Cụm 'Thất Kiếm Cắt Trời' nghe rất thô và lậm văn phong hiện đại/kiếm hiệp bình dân.",
+      "suggestion": "Đổi thành 'Tiệt Thiên Thất Kiếm'."
+    },
+    "36": {
+      "issue": "Cụm 'Cắt Trời còn thiếu sót' chưa chuẩn tên tuyệt học (Tiệt Thiên Kiếm hoặc Tiệt Thiên Thất Kiếm).",
+      "suggestion": "Sửa thành 'Tiệt Thiên tàn khuyết'."
+    },
+    "39": {
+      "issue": "Cụm 'kẻ sống chết bất phân' không sát nghĩa với '活死人' (hoạt tử nhân - thây ma, người sống mà như đã chết).",
+      "suggestion": "Sửa thành 'hoạt tử nhân'."
+    },
+    "63": {
+      "issue": "Cụm từ \"xác sống\" ổn nhưng \"như xác sống, nối tiếp nhau\" cấu trúc câu hơi lủng củng, \"không hồn\" hoặc \"như thây ma\" thuần Việt hơn.",
+      "suggestion": "Họ đều thẫn thờ vô hồn, lững thững nối đuôi nhau đi theo sau lưng hắn."
+    },
+    "67": {
+      "issue": "Dịch \"như người chết sống\" ngược nghĩa với \"活死人\" (hoạt tử nhân - thây ma/người chết trôi dạt/như xác chết biết đi).",
+      "suggestion": "Đại hải tâm linh rộng lớn thâm u của Giang Chỉ Vi từ từ gợn sóng, không còn phẳng lặng chết chóc như thây ma..."
+    },
+    "69": {
+      "issue": "Lỗi chính tả: \"không chịu **lưu** xuống\" phải là \"rơi xuống\" hoặc \"chảy xuống\" cho hợp văn cảnh nước mắt.",
+      "suggestion": "Một cô bé xinh đẹp như tạc từ ngọc, ôm thanh kiếm cao hơn cả thân mình, bướng bỉnh ngồi đó, nước mắt long lanh trong hốc mắt, nhưng không chịu rơi xuống nửa giọt..."
+    },
+    "75": {
+      "issue": "\"thanh tú\" dùng cho nữ, dung mạo nam nhân đạo cốt/đại đế dùng từ gầy gò thanh tao hoặc thanh gầy.",
+      "suggestion": "Lời vừa dứt, hắc vụ đột ngột tiêu tan, Mạnh Kỳ chỉ thấy trong bóng tối thâm u có bóng người đang lạnh lùng nhìn bốn người bọn họ, mặc hắc sắc cổn bào, đội Bình Thiên Quan, dung mạo thanh gầy, đôi mắt thâm u."
+    }
+  }
+}

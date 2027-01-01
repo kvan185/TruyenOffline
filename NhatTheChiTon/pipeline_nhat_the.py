@@ -38,13 +38,15 @@ CONVERTISMS = [
 HANZI_RE = re.compile(r"[\u4e00-\u9fff]")
 COMBINING_RE = re.compile(r"[\u0300-\u036f\u1ab0-\u1aff\u1dc0-\u1dff]")
 EDITORIAL_RE = re.compile(
-    r"^(?:Đổi|Thay|Sửa|Nên|Chuyển|Bỏ|Xóa|Thêm|Giữ nguyên|Viết lại|Dịch\s+(?:hẳn|lại|thành)|Gợi ý)\b",
+    r"^(?:Đổi thành|Thay bằng|Sửa thành|Nên sửa|Nên đổi|Nên dịch|Chuyển thành|Bỏ từ|Xóa từ|Thêm từ|Giữ nguyên|Viết lại|Dịch\s+(?:hẳn|lại|thành)|Gợi ý)\b",
     re.I,
 )
 MODERN_CN_RE = re.compile(r"穿越前|地球|前世|现代|电脑|手机|公司|上班|老板|网络|小说|电影|电视|女朋友|男朋友")
 TOI_SAFE_RE = re.compile(r"\b(?:tôi luyện|tôi rèn|nước tôi|lò tôi|tôi tớ|tôi đòi|bề tôi|tôi trung|người tôi)\b", re.I)
 MODERN_PRONOUN_RE = re.compile(r"\b(?:tôi|anh ấy|cô ấy)\b", re.I)
-MODERN_CO_HO_RE = re.compile(r"(?<!Độc )\bCô\s+[A-ZÀ-Ỹ][a-zà-ỹ]+")
+MODERN_CO_HO_RE = re.compile(
+    r"(?<!Độc )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt)\b)[A-ZÀ-Ỹ][a-zà-ỹ]+"
+)
 
 
 def is_valid_rewrite(cn: str, old_vi: str, cand: str, min_ratio: float = 1.45) -> bool:

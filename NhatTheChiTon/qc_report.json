@@ -1,18 +1,8 @@
 {
-  "range": "1-245",
-  "compiled_chapters": 245,
-  "chapters_with_qc_left": 11,
+  "range": "1-326",
+  "compiled_chapters": 326,
+  "chapters_with_qc_left": 10,
   "details": [
-    {
-      "id": 15,
-      "issues": [
-        {
-          "id": 23,
-          "type": "MODERN_PRONOUN_LEAK",
-          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
-        }
-      ]
-    },
     {
       "id": 81,
       "issues": [
@@ -74,32 +64,12 @@
       ]
     },
     {
-      "id": 211,
-      "issues": [
-        {
-          "id": 38,
-          "type": "TRUNCATED",
-          "issue": "Bản dịch bị cắt cụt bất thường (cn=132, vi=98)"
-        }
-      ]
-    },
-    {
       "id": 213,
       "issues": [
         {
           "id": 49,
           "type": "EDITORIAL_LEAK",
           "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
-        }
-      ]
-    },
-    {
-      "id": 218,
-      "issues": [
-        {
-          "id": 29,
-          "type": "TRUNCATED",
-          "issue": "Bản dịch bị cắt cụt bất thường (cn=76, vi=81)"
         }
       ]
     },
@@ -140,6 +110,31 @@
           "id": 54,
           "type": "EDITORIAL_LEAK",
           "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "issues": [
+        {
+          "id": 11,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 13,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "issues": [
+        {
+          "id": 68,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
         }
       ]
     }

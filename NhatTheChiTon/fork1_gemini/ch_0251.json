@@ -1,0 +1,49 @@
+{
+  "id": 251,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "22": {
+      "issue": "Cụm 'mượn bằng mũi khiếu và khẩu khiếu' dùng từ lủng củng, lậm cấu trúc.",
+      "suggestion": "thông qua tị khiếu và khẩu khiếu để bài tiết ra ngoài."
+    },
+    "35": {
+      "issue": "Đoạn 'nguyên thần và tướng tương ứng' dịch chưa sát nghĩa chữ '相冾' (tương hợp), cụm 'không phải đến từ Bát Thập Nhất Nạn' nên dùng 'trải qua' thay vì 'đến từ'.",
+      "suggestion": "nguyên thần cùng tương hợp, nếu không phải mọi người không phải trải qua Cửu Cửu Bát Thập Nhất Nạn..."
+    },
+    "36": {
+      "issue": "Tên công pháp '易筋锻骨篇' cần dịch chuẩn theo dòng văn học võ hiệp.",
+      "suggestion": "Dịch Kinh Cốt Thiên (hoặc Dịch筋 Đản Cốt Thiên)"
+    },
+    "37": {
+      "issue": "Từ 'bá tuyệt' không sát với '更加拔萃' (càng thêm nổi trội/kiệt xuất).",
+      "suggestion": "càng thêm kiệt xuất"
+    },
+    "41": {
+      "issue": "Dùng từ 'sự bán công bội' (nghĩa là nửa công sức được gấp đôi kết quả) là lối dịch lạm dụng từ Hán Việt và sai nghĩa tiếng Việt trong ngữ cảnh này.",
+      "suggestion": "chắc chắn sẽ đạt được kết quả gấp đôi với nửa công sức! / chắc chắn sẽ đạt hiệu quả gấp bội!"
+    },
+    "53": {
+      "issue": "Cụm 'ý dao' nghe không thuận tai trong văn phong kiếm hiệp tiếng Việt.",
+      "suggestion": "Cái gọi là đao ý, quyền ý, tự thân chi ý..."
+    },
+    "59": {
+      "issue": "Cụm 'ý dao' và 'một dao' chưa chuẩn xác thuật ngữ đao kiếm.",
+      "suggestion": "Còn vì sao Mạnh Kỳ và những người khác có thể trong ngoại cảnh kích phát đao ý, kiếm ý, v.v., ... Một đao phát ra... nếu không, dựa vào đâu mà Mạnh Kỳ dùng tâm ấn tâm, kích phát Tử Lôi?"
+    },
+    "62": {
+      "issue": "Từ 'biển ngạch' Hán Việt nghe cứng, không mượt bằng 'tấm biển' hoặc 'hoành phi'.",
+      "suggestion": "Mạnh Kỳ kẹp tấm hoành phi, xách Tử Thương, dẫn dắt mọi người tiếp tục leo lên."
+    },
+    "67": {
+      "issue": "Đại từ nhảy ngôi ('sẽ cướp lại' nhưng không rõ ai làm chủ ngữ, nguyên văn nội tâm nhân vật dùng ý 'ta/lão tử').",
+      "suggestion": "“Đợi bọn chúng dò xong đường, lão tử sẽ cướp lại tấm hoành phi, quay về vượt sông lần nữa...”"
+    },
+    "68": {
+      "issue": "Cụm 'nhưng có đặc biệt' lậm cấu trúc và tối nghĩa.",
+      "suggestion": "Mạnh Kỳ và những người khác đi thêm một đoạn, nhìn thấy một cánh cửa đá hùng vĩ, tuy đã rách nát không ra hình thù gì nhưng lại vô cùng đặc biệt, che khuất mọi ánh nhìn hướng về phía sau..."
+    }
+  }
+}

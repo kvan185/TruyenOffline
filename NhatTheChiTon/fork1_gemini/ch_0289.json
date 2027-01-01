@@ -1,0 +1,69 @@
+{
+  "id": 289,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "13": {
+      "issue": "Cụm 'thần linh bộ phận sấm sét' nghe rất hiện đại và cứng nhắc, không phù hợp văn phong võ hiệp/tiên hiệp.",
+      "suggestion": "Thần linh lôi bộ"
+    },
+    "15": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp ('ngoài ra. Không có gì đặc biệt').",
+      "suggestion": "Kẽo kẹt, cầu dây xích sắt rung lắc, ngoài ra không có gì đặc biệt..."
+    },
+    "17": {
+      "issue": "Cụm 'như có sự nhớt' diễn đạt không mượt và Hán Việt gượng gạo.",
+      "suggestion": "máu huyết lưu động như sắp đông đặc lại"
+    },
+    "18": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp ('những thay đổi kỳ diệu này. Chân khí...').",
+      "suggestion": "Mặc dù xuất hiện những thay đổi kỳ diệu này, chân khí vận hành..."
+    },
+    "21": {
+      "issue": "Dịch cụm 'quá giả tử' và 'giả tử' chưa mượt và chưa thoát ý.",
+      "suggestion": "chẳng lẽ chữ ‘tử’ trong ‘vượt qua giả chết’ là chỉ trạng thái giả chết của nhục thân?"
+    },
+    "27": {
+      "issue": "Câu 'Mạnh Kỳ trong lòng động' bị lậm cấu trúc Hán, chưa chuẩn ngữ pháp tiếng Việt.",
+      "suggestion": "Mạnh Kỳ động lòng, cố gắng lĩnh hội một tia huyền cơ..."
+    },
+    "32": {
+      "issue": "Lỗi chính tả tên phim 'Thiện Nữ U Hồn' bị dịch nhầm thành 'Tiễn Nữ U Hồn'.",
+      "suggestion": "Đây chẳng phải đang diễn Thiện Nữ U Hồn sao!"
+    },
+    "35": {
+      "issue": "Cụm 'cắt đứt quay về' dịch sát nghĩa đen của '中断返回', nghe cứng và không tự nhiên trong văn cảnh võ hiệp.",
+      "suggestion": "dù sao nếu thấy có gì bất thường, lập tức quay đầu là được."
+    },
+    "61": {
+      "issue": "Cụm 'Theo một cái vung tay ấy' dịch từ '随着这一抓' (với một cái vồ/trảo này) chưa chuẩn, vì đây là động tác trảo/vồ chứ không phải vung tay.",
+      "suggestion": "Theo một trảo này,"
+    },
+    "63": {
+      "issue": "Cụm 'tiếng thanh tuyệt vọng vọng' lặp từ và tối nghĩa, '清越之声' là tiếng đàn thanh thúy, trong trẻo.; Cụm 'kinh văn Phật hiệu' hơi lủng củng.",
+      "suggestion": "tiếng kinh Phạt hiệu"
+    },
+    "69": {
+      "issue": "Cụm 'lấy tốc độ và khí thế làm thắng lợi' hơi văn phong báo chí, không hợp kiếm hiệp.",
+      "suggestion": "vốn lấy tốc độ và khí thế làm trọng"
+    },
+    "71": {
+      "issue": "Cụm 'Triều nước đều hóa thành sấm sét' dịch từ '潮水皆为雷光所化', triều thủy ở đây chỉ thế đao như sóng triều hóa thành lôi quang.",
+      "suggestion": "Thủy triều đều hóa thành lôi quang"
+    },
+    "72": {
+      "issue": "Cụm 'hai tiếng thanh âm vang lên' thừa chữ thanh âm.",
+      "suggestion": "hai tiếng giòn giã vang lên"
+    },
+    "78": {
+      "issue": "Cụm 'trong lòng hắn động' bị lậm cấu trúc Trung Quốc (心中一动).",
+      "suggestion": "trong lòng hắn khẽ động"
+    },
+    "79": {
+      "issue": "Cụm 'sống chết' không chính xác bằng 'cương thi / thi thể biết đi' hoặc giữ nguyên 'hấp hối/tựa sống tựa chết', gốc là 活死人 (hoạt tử nhân: người sống đời xác chết).",
+      "suggestion": "đều là hoạt tử nhân"
+    }
+  }
+}

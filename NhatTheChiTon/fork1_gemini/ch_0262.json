@@ -1,0 +1,93 @@
+{
+  "id": 262,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai 'thanh thúy bổ đầu' (青绶捕头). 'Thanh thụ' là dải lụa xanh/áo xanh của bổ đầu, không phải 'thanh thúy'.",
+      "suggestion": "Thanh thụ bổ đầu"
+    },
+    "2": {
+      "issue": "Dịch sai tên 'Hống Dực' (孔昱 - Khổng Dục).",
+      "suggestion": "Khổng Dục"
+    },
+    "5": {
+      "issue": "Dịch sai 'mật thám Bộc Phong' (捕风密探 - Bộ Phong Mật Thám). 'Bộ phong' là bắt gió/dò thám gió.",
+      "suggestion": "mật thám Bộ Phong"
+    },
+    "6": {
+      "issue": "Dịch sai tên 'Hống Dực' (孔昱 - Khổng Dục).",
+      "suggestion": "Khổng Dục"
+    },
+    "9": {
+      "issue": "Dịch sai tên 'Hống Dực' (孔昱 - Khổng Dục).",
+      "suggestion": "Khổng Dục"
+    },
+    "12": {
+      "issue": "Dịch sai tên 'Hống Dực' (孔昱 - Khổng Dục).",
+      "suggestion": "Khổng Dục"
+    },
+    "14": {
+      "issue": "Dịch sai tên 'Hống Dực' (孔昱 - Khổng Dục).",
+      "suggestion": "Khổng Dục"
+    },
+    "15": {
+      "issue": "Dịch sai 'thanh thúy bổ đầu' (青绶捕头).",
+      "suggestion": "Thanh thụ bổ đầu"
+    },
+    "24": {
+      "issue": "Dịch sai từ '青绶印' và '捕风密探' (Lục Phiến Môn dùng từ 'Bộ', không phải 'Bộc').",
+      "suggestion": "Đổi 'Bộc Phong Mật Thám' thành 'Bộ Phong Mật Thám', 'Thanh Thấu Ấn' thành 'Thanh Thụ Ấn' hoặc 'Thanh Thụ Ấn Tín'."
+    },
+    "27": {
+      "issue": "Dùng sai từ 'bộc đầu' thay vì 'bộ đầu'.",
+      "suggestion": "Đổi 'bộc đầu' thành 'bộ đầu' cho các câu sau."
+    },
+    "28": {
+      "issue": "Dùng sai 'Bộc Đầu', cần sửa thành 'Bộ Đầu' cho đúng thuật ngữ Lục Phiến Môn.",
+      "suggestion": "Sửa 'Bộc Đầu' thành 'Bộ Đầu'."
+    },
+    "31": {
+      "issue": "Lỗi thuật ngữ 'Bộc Đầu'.",
+      "suggestion": "Sửa 'Bộc Đầu' thành 'Bộ Đầu'."
+    },
+    "32": {
+      "issue": "Lỗi 'Bộc Phong Mật Thám'.",
+      "suggestion": "Sửa 'Bộc Phong Mật Thám' thành 'Bộ Phong Mật Thám'."
+    },
+    "34": {
+      "issue": "Lỗi thuật ngữ 'Tổng Bộc Đầu' và 'Thần Bộc'.",
+      "suggestion": "Sửa thành 'Tổng Bộ Đầu' và 'Thần Bộ'."
+    },
+    "36": {
+      "issue": "Lỗi 'Bộc Phong Mật Thám' và 'Bộc Đầu'.",
+      "suggestion": "Sửa 'Bộc Phong Mật Thám' thành 'Bộ Phong Mật Thám', 'Bộc Đầu' thành 'Bộ Đầu'."
+    },
+    "37": {
+      "issue": "Dịch '孟奇计上心头' là 'Mạnh Kỳ nảy ra kế' chưa sát nghĩa, '计上心头' ở đây mang ý định tung hỏa mù hoặc tính toán trong đầu.",
+      "suggestion": "Đổi thành 'Mạnh Kỳ thầm tính toán' hoặc 'Mạnh Kỳ nảy ra chủ ý'."
+    },
+    "44": {
+      "issue": "Cụm 'thế tập bất thế' giữ nguyên Hán Việt nhưng không thuần Việt, nghĩa là thế tập đời đời không dứt.",
+      "suggestion": "Được sắc phong Thần Uy Hầu, thế tập đời đời không dứt..."
+    },
+    "48": {
+      "issue": "Lỗi dịch nát: 'bố của hắn là tông sư, một trong tám đại thần bắt, được Ngọc Hoàng ban tặng danh hiệu “Rồng Móng”, vì việc Tô Lý có tiểu phi Tăng Thị năm ấy, đã thương tổ, không có gì xuất hiện.'",
+      "suggestion": "cha là tông sư, một trong Bát Đại Thần Bổ, được ban danh hiệu “Long Trảo”, vì chuyện tiểu thiếp Đường thị của Tô Ly năm xưa mà tổn hại gốc rễ, không có con cái..."
+    },
+    "49": {
+      "issue": "'Bát Kháo' là dịch sai từ '八窍' (Bát Khiếu).",
+      "suggestion": "Tô Tử Hoa, nay hai mươi hai tuổi, là trưởng tử thứ xuất của Tô Ly, con trai tỳ nữ陪嫁 của Kha Vệ Lan, thân mang ẩn tật, thỉnh thoảng phát điên, nhưng từng có kỳ ngộ, mở được Bát Khiếu."
+    },
+    "51": {
+      "issue": "Cụm 'lên cửa' là dịch thô từ '上门' (tìm đến cửa / đến tận cửa).",
+      "suggestion": "thầm niệm cái tên này, không hề có chút cảm giác thuộc về gia tộc ấy, cũng chẳng từng nghĩ đến chuyện đến tận cửa, lý do tìm tư liệu xem xét hoàn toàn là vì sợ sau khi vào Thần Đô mà gặp chuyện bất ngờ lại không rõ nguyên do."
+    },
+    "61": {
+      "issue": "Thiếu nghĩa chữ '嘿' (hắc - tiếng cười nhạt hoặc tiếng thở ra vẻ giễu cợt) và dịch 'Hừ' chưa sát sắc thái.",
+      "suggestion": "Hắc, để không cho ta vào Thần Đô..."
+    }
+  }
+}

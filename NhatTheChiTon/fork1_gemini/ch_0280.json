@@ -1,0 +1,73 @@
+{
+  "id": 280,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'đồ chơi văn nhã' dịch từ '文玩' (văn ngoạn/đồ cổ, đồ chơi chữ nghĩa) chưa chuẩn văn phong võ hiệp.",
+      "suggestion": "Đổi 'đồ chơi văn nhã' thành 'đồ cổ văn phòng' hoặc 'cổ vật'."
+    },
+    "13": {
+      "issue": "Cấu trúc 'đối diện ngồi bên' lậm QT/Hán Việt.",
+      "suggestion": "Đổi thành 'Ngồi đối diện nhau bên bàn sách'."
+    },
+    "15": {
+      "issue": "Cụm 'kinh mạch hoạt động' nghe thô và hiện đại, không hợp tiên hiệp.",
+      "suggestion": "Đổi 'kinh mạch hoạt động' thành 'kinh mạch đả thông' hoặc 'kinh mạch thông suốt'."
+    },
+    "17": {
+      "issue": "Lỗi chính tả tên riêng 'Việt Tử Khỉnh' không đồng nhất với dòng 12 'Việt Tử Khuynh' (越子倾).",
+      "suggestion": "Sửa 'Việt Tử Khỉnh' thành 'Việt Tử Khuynh'."
+    },
+    "18": {
+      "issue": "Cụm 'gặp mặt trời nóng' chưa mượt mà chất văn học.",
+      "suggestion": "Đổi 'gặp mặt trời nóng' thành 'gặp nắng gắt' hoặc 'gặp hỏa khí'."
+    },
+    "33": {
+      "issue": "Tên nhân vật '越子倾' bị dịch thành 'Việt Tử Khỉnh' ở đoạn đầu câu này (lệch với 'Vuệ Tử Khuynh' ở các đoạn khác), cụm 'khai phá' dịch sai nghĩa của '勘破' (phải là 'khám phá' hoặc 'nhìn thấu'), 'hạ tông' nên là 'hạ thừa', 'Lạc Hạnh' sai hoàn toàn so với '罗汉' (La Hán).",
+      "suggestion": "Sửa lại thành: Vuệ Tử Khynh, đôi mắt ẩn hiện chút ánh sáng... để tìm cách nhìn thấu ảo ảnh... rơi vào hạ thừa, chỉ được quả La Hán..."
+    },
+    "36": {
+      "issue": "Cụm 'rễ sâu trong' là lỗi lạm cấu trúc Hán Việt.",
+      "suggestion": "Sửa lại thành: 'bén rễ trong nguyên thần linh hồn' hoặc 'cắm rễ sâu vào nguyên thần linh hồn'"
+    },
+    "41": {
+      "issue": "Tên nhân vật 越子倾 bị dịch nhầm thành Nguyệt Tử Khanh.",
+      "suggestion": "Việt Tử Khuynh"
+    },
+    "43": {
+      "issue": "Tên nhân vật 越子倾 bị dịch thành Nguyệt cô nương, và cấu trúc câu hỏi có phần cứng nhắc.",
+      "suggestion": "Việt cô nương làm việc đều như vậy sao?"
+    },
+    "45": {
+      "issue": "Cụm từ 'yếu ớt không lực' lậm cấu trúc Hán (无力).",
+      "suggestion": "yếu ớt vô lực"
+    },
+    "46": {
+      "issue": "Cụm từ 'bắt gió mật thám một hệ thống nơi ẩn náu bí mật' lậm cấu trúc Hán và dịch tối nghĩa (捕风密探一系的秘密据点).",
+      "suggestion": "cơ sở bí mật thuộc hệ thống Bắt Gió của Lục Phiến Môn"
+    },
+    "47": {
+      "issue": "Từ '厅内' bị dịch sai thành trong đình (trước đó mô tả là có một tòa đình, không phải sảnh).",
+      "suggestion": "trong đình"
+    },
+    "54": {
+      "issue": "Cụm từ 'thiện trường kỳ tập, kết quả lại đúng trúng đạo' văn phong lủng củng, lậm convert.",
+      "suggestion": "giỏi đánh tập kích, kết quả lại vừa vặn trúng kế."
+    },
+    "59": {
+      "issue": "Thành ngữ '竹篮打水' bị dịch thành 'rổ rá cạp lại' là không đúng nghĩa (phải là dã tràng xe cát / công dã tràng).",
+      "suggestion": "công dã tràng"
+    },
+    "63": {
+      "issue": "Cụm từ 'hoàn toàn phụ thuộc vào các vòng liên hoàn khít khao' còn hơi cứng, lậm cấu trúc Hán ngữ.; Cụm từ 'nhưng từ không dám nói' bị thiếu chữ, sai ngữ pháp tiếng Việt.",
+      "suggestion": "nhưng từ trước tới nay chưa từng dám nói"
+    },
+    "64": {
+      "issue": "Tính từ 'đơn bản' dịch sát nghĩa chữ Hán, không tự nhiên trong văn phong võ hiệp tiếng Việt.",
+      "suggestion": "đơn giản"
+    }
+  }
+}

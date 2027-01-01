@@ -1,0 +1,61 @@
+{
+  "id": 308,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "7": {
+      "issue": "Dịch thiếu vế 'đầu sỏ Lục Phiến Môn' do tự thêm vào bản dịch (Đái Phi là phó tổng bổ đầu/bổ đầu, bản gốc chỉ ghi 青绶捕头代飞 - Thanh thấu bộ đầu Đái Phi).",
+      "suggestion": "Xà Vương là đầu sỏ sát thủ lớn nhất tại Mạo Lăng, ngày thường các thế lực đều có những chuyện khó xử lý, nên luôn nhắm mắt làm ngơ với hắn, nhưng lần này hắn cấu kết với tà ma ngoại đạo vô nhân đạo bị bại lộ, thực sự không thể dung thứ."
+    },
+    "9": {
+      "issue": "Cụm từ 'đào tạo đầu sỏ' không chính xác trong văn cảnh huấn luyện bổ khoái/bộ khoái của Lục Phiến Môn.",
+      "suggestion": "Tưởng Hoành Xuyên suy nghĩ một lát rồi nói: “Những ai còn cứu được, nếu nhớ được thân thế của mình, đều được an bài chu đáo đưa về, nếu không nhớ được, thì đưa đến nơi Lục Phiến Môn đào tạo bộ khoái, còn những kẻ tay lấm lem máu, khó mà quay đầu, Lục Phiến Môn đã thu nhận một phần, không biết dùng vào việc gì, Hàn Tam Nương và La Đại Đương Gia đã chia nhau phần còn lại.”"
+    },
+    "20": {
+      "issue": "Dùng từ 'hẹn hò' không phù hợp với ngữ cảnh tình bạn trong truyện võ hiệp/tiên hiệp.",
+      "suggestion": "Dấu vết ở đầu con hẻm chính là ước định giữa hai người"
+    },
+    "21": {
+      "issue": "Dịch '与算尽苍生认识久了' thành 'Ở bên kẻ tính toán hết thảy nhân sinh' bị cứng và lậm văn phong hiện đại.",
+      "suggestion": "Quen biết 'Toản Tận Thương Sinh' lâu ngày, ngươi cũng trở nên thần thần bí bí rồi sao?"
+    },
+    "27": {
+      "issue": "Cụm 'nếu nàng cầu xin âm thầm giúp đỡ' nghe lụy và không thuần Việt trong ngữ cảnh võ hiệp.",
+      "suggestion": "đến lúc đó, nếu nàng mở lời nhờ cậy giúp đỡ âm thầm"
+    },
+    "35": {
+      "issue": "Dịch '北街' thành 'Bắc Tuyền' là sai địa danh, cần dịch là Bắc Nhai hoặc Bắc Phố.",
+      "suggestion": "Mấy ngày sau đó, Mạnh Kỳ tiếp tục cùng Tưởng Hoành Xuyên lang thang ở Bắc Nhai"
+    },
+    "38": {
+      "issue": "Tên '邱非' đã bị dịch sai thành 'Tưu Phi' (chữ 邱 cừu/khâu, không phải 璆/mưu; âm Hán Việt chuẩn là Khâu Phi).",
+      "suggestion": "nói rằng lúc chiều thấy Khâu Phi."
+    },
+    "39": {
+      "issue": "Lỗi dịch tên tương tự câu 38.",
+      "suggestion": "“Khâu Phi?” Mạnh Kỳ không ngờ lại là phát hiện tung tích của “Trục Phong Côn” Khâu Phi."
+    },
+    "48": {
+      "issue": "Lỗi ngắt câu bằng dấu chấm giữa câu.",
+      "suggestion": "Bỗng nhiên, Tưởng Hoành Xuyên dừng bước, chỉ vào bóng râm của một thân cây nói: “Ngươi xem kia.”"
+    },
+    "49": {
+      "issue": "Lỗi ngắt câu bằng dấu chấm giữa câu.",
+      "suggestion": "Mạnh Kỳ ngưng mục nhìn sang, chỉ thấy trong bóng râm mọc một bụi cỏ dại, trong đó có một cây úa vàng, như thể đã héo úa từ trước."
+    },
+    "58": {
+      "issue": "Cấu trúc 'nhờ các ngươi Chỉ Vi' bị ngược thứ tự tên và đại từ, nghe cứng nhắc.",
+      "suggestion": "Chuyện này đành nhờ Chỉ Vi và các ngươi, cố gắng đừng gây ra động tĩnh."
+    },
+    "59": {
+      "issue": "Dùng sai từ 'phát nguy' và xưng hô 'ngài Nguyễn' không hợp với nữ tiền bối.",
+      "suggestion": "Ừ, ta đã rất quen thuộc với Ngọc Thư, hẳn có thể mời Nguyễn tiền bối ra tay, nhưng chưa tính phát khó ngay lúc này, trước tiên cứ xem hắn muốn làm gì."
+    },
+    "80": {
+      "issue": "Dịch '青蒙蒙' thành 'xanh rêu' chưa chính xác với văn cảnh tiên hiệp (青蒙蒙 chỉ ánh sáng xanh mờ ảo/thanh quang mờ mịt).",
+      "suggestion": "Bỗng nhiên, hắn thở ra một hơi, lấy ra một vật màu xanh mờ ảo, tựa kim phi kim, tựa mộc phi mộc, tựa ngọc phi ngọc, trông như một phần của món đồ nào đó."
+    }
+  }
+}

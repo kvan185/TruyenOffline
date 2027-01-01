@@ -1,0 +1,53 @@
+{
+  "id": 286,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "10": {
+      "issue": "Dấu câu bị ngắt quãng vô lý giữa câu.",
+      "suggestion": "Thay thế dấu chấm thành dấu phẩy: \"thay đổi y phục, không đến nỗi bị người thường nhận ra.\""
+    },
+    "14": {
+      "issue": "Dấu chấm ngắt cụt câu trước với câu sau.",
+      "suggestion": "Thay thế dấu chấm bằng dấu phẩy: \"Nghe xong, hắn không đưa ra ý kiến...\""
+    },
+    "16": {
+      "issue": "Dấu chấm ngắt cụt trạng ngữ và vị ngữ.",
+      "suggestion": "Thay thế dấu chấm thành dấu phẩy: \"Lão giả tay không động chân không động, chuyên tâm trò chuyện.\""
+    },
+    "19": {
+      "issue": "Dấu chấm ngắt quãng sai ngữ pháp giữa mệnh đề điều kiện và kết quả.",
+      "suggestion": "Thay thế dấu chấm thành dấu phẩy: \"Nếu Sở Quan là tự sát không bị ép buộc, im lặng mới là thượng sách...\""
+    },
+    "34": {
+      "issue": "Lỗi dịch tên chức vụ '青绶捕头' (Thanh Thụ Bộ Đầu) thành 'Thanh Thấu Bộc Đầu'.",
+      "suggestion": "Thanh Thụ Bộ Đầu"
+    },
+    "45": {
+      "issue": "Dùng từ 'tự báo gia môn' hơi mang tính hiện đại và khẩu ngữ.",
+      "suggestion": "Kẻ âm mưu nào lại tự tiết lộ thân phận?"
+    },
+    "46": {
+      "issue": "Từ 'gán tội' dịch từ '栽赃' chưa sát nghĩa võ hiệp bằng 'giá họa' hoặc 'đổ oan'.",
+      "suggestion": "Ừm, ta cũng nghi ngờ là cố ý giá họa."
+    },
+    "55": {
+      "issue": "Tên nhân vật '邱非' đã dịch là 'Khâu Phi' ở câu 49, sang câu 55 lại dịch nhầm thành 'Kiều Phi'.",
+      "suggestion": "chính là “Trục Phong Côn” Khâu Phi."
+    },
+    "60": {
+      "issue": "Chữ '蠕动' nghĩa là nhúc nhích, bò lổm ngổm (như giun bò), dịch là 'rung chuyển' chưa sát nghĩa gốc.",
+      "suggestion": "Bỗng nhiên, mặt đất nhúc nhích, bùn đất phồng lên..."
+    },
+    "62": {
+      "issue": "Từ '老钟头' (lão Chung đầu) là tên hoặc biệt hiệu cụ thể của nhân vật, dịch là 'lão trượng' là mất tên riêng.",
+      "suggestion": "Vì sao người của Sinh Tử Vô Thường Tông không sớm không muộn, lại đúng vào ngày phát hiện lão Chung đầu rời đi mà xuất hiện?"
+    },
+    "63": {
+      "issue": "Tương tự câu 62, '老钟头' cần giữ nhất quán.",
+      "suggestion": "Vì sao bọn họ truy bắt lão Chung đầu bấy lâu, lại chỉ trong khoảng thời gian đó mới tìm được manh mối?"
+    }
+  }
+}

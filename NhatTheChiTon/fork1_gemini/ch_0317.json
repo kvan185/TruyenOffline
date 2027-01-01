@@ -1,0 +1,41 @@
+{
+  "id": 317,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'cùng đường' dịch từ '是一路的' chưa sát nghĩa ngữ cảnh (cùng một bọn/đồng bọn).",
+      "suggestion": "“Hắn biết được huyền diệu của Luân Hồi Phù, chẳng lẽ là người cùng một bọn với chúng ta?”"
+    },
+    "8": {
+      "issue": "Lỗi chính tả 'từ trong xương tủy run rẩy' chưa mượt bằng cấu trúc dịch thuần Việt 'run rẩy từ tận đáy lòng'.",
+      "suggestion": "Thanh âm uy nghiêm ấy trực tiếp xâm nhập tâm thần, khiến Tưởng Hoành Xuyên run rẩy từ tận đáy lòng, đây là nỗi sợ hãi bản năng..."
+    },
+    "14": {
+      "issue": "Lỗi dấu câu giữa hai vế câu ('chấn thần. ngoài gặp').",
+      "suggestion": "Trong có “Long ngâm” chấn thần, ngoài gặp “Thần kiếm” nhiếp hồn, Tưởng Hoành Xuyên dù có bản lĩnh lớn đến đâu..."
+    },
+    "42": {
+      "issue": "Cụm từ 'bị mình mưu kế mà vong mạng' cấu trúc lủng củng, lậm văn phong dịch máy.",
+      "suggestion": "Thế nhưng, trong mỗi lần thực thi nhiệm vụ, bao nhiêu kẻ đã chết dưới tay mình, bao nhiêu kẻ mất mạng vì quỷ kế của mình?"
+    },
+    "50": {
+      "issue": "Cụm 'Hài...' không phù hợp ngữ cảnh tiếng Việt biểu thị tiếng thở dài (thường dùng 'Haizz...' hoặc 'Ầy...').",
+      "suggestion": "Ầy... Hắn nghe thấy một tiếng thở dài bên tai..."
+    },
+    "51": {
+      "issue": "Cụm 'Thần tại kiếm tiên, ý lưu kiếm hậu' chưa dịch chữ 'tiên' và 'hậu' ra nghĩa tiếng Việt hoặc để nguyên Hán Việt nhưng chưa chuẩn văn phong võ hiệp.",
+      "suggestion": "Thần ở trước kiếm, ý ở sau kiếm, không có biến hóa chính là biến hóa tốt nhất, trường kiếm từ ngoài trời bay đến, hướng thẳng huyền quan, không thể cản phá."
+    },
+    "64": {
+      "issue": "Cụm 'bán sắt bán đồng' là idiom thuần Việt nhưng không hợp văn cảnh '砸锅卖铁' (đập nồi bán sắt) chỉ sự cố gắng tột cùng hoặc tiêu hết tài sản.",
+      "suggestion": "Cho dù hắn có đập nồi bán sắt, không có vật phẩm gì tốt, cũng có thể tìm kiếm manh mối!"
+    },
+    "70": {
+      "issue": "Dùng từ 'phản kháng' chưa chuẩn nghĩa với '反噬' (phản phệ/bị phản chấn do thuật pháp/tâm linh).",
+      "suggestion": "Mạnh Kỳ lùi lại một bước, mũi rớm máu, chịu phản phệ, thi thể Tưởng Hoành Xuyên đột nhiên bốc lên từng đạo kiếm khí..."
+    }
+  }
+}

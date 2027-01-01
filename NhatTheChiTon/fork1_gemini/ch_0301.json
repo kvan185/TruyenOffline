@@ -1,0 +1,85 @@
+{
+  "id": 301,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Dùng sai từ loại 'bắt đầu' thành chức vụ/danh xưng",
+      "suggestion": "Thanh Thụ bộ đầu Đại Phi"
+    },
+    "2": {
+      "issue": "Dùng sai từ 'bắt đầu' và dịch đảo tên nhân vật Dư Viễn Vọng",
+      "suggestion": "Ngân chương bộ đầu Dư Vọng远, bang chủ Kim Tiền Bang Tôn Khoa"
+    },
+    "3": {
+      "issue": "Lỗi dùng từ 'bắt đầu'",
+      "suggestion": "Đại Phi"
+    },
+    "7": {
+      "issue": "Lỗi dùng từ 'bắt đầu' và 'bắt khoái'",
+      "suggestion": "bộ đầu, bộ khoái"
+    },
+    "12": {
+      "issue": "Chấm sai dấu câu giữa câu",
+      "suggestion": "...dù bị Lang Vương ám sát, cũng..."
+    },
+    "17": {
+      "issue": "Lỗi dùng từ 'bắt đầu'",
+      "suggestion": "bộ đầu"
+    },
+    "19": {
+      "issue": "Dùng nhầm dấu chấm thành dấu phẩy ở 'Eo đeo trường kiếm'",
+      "suggestion": "bạch y thắng tuyết, eo đeo trường kiếm"
+    },
+    "40": {
+      "issue": "Thiếu cụm từ '在你之时' (khi ngươi lơ là/sơ sẩy) hoặc dịch chưa thoát ý; '茂陵' bị dịch nhầm thành 'Bắc Túc'.",
+      "suggestion": "Sửa thành: '...chờ ngươi lơ là liền cho ngươi một kích chí mạng.' và '...vốn là người Giang Đông, từng nghe qua danh tiếng của Mậu Lăng bắc nhai.'"
+    },
+    "43": {
+      "issue": "Dịch sai '茂陵北街' thành 'Bắc Túc'; '著躺' dịch thành 'nằm co' chưa chuẩn.",
+      "suggestion": "Sửa thành: '...người ngoại bang đến Mậu Lăng bắc nhai... bị phát hiện nằm trên đường...'"
+    },
+    "46": {
+      "issue": "Từ 'thướt tha' dùng cho nam giới (bạch y倜傥) không phù hợp.",
+      "suggestion": "Sửa thành: '...bạch y phong lưu/tiêu sái...'"
+    },
+    "47": {
+      "issue": "Từ '粉头' (đầu bảng/kỹ nữ đứng đầu) dịch thành 'kỹ nữ' và '话事人' (người quản sự/đại gia) dịch thành 'kẻ nói chuyện' lậm convert.",
+      "suggestion": "Sửa thành: '...kỹ nữ đầu bảng có quy củ của kỹ nữ đầu bảng, có người quản sự của các nàng...'"
+    },
+    "48": {
+      "issue": "Từ '捕头' (bổ đầu) dịch thành 'nha đầu' là sai nghĩa hoàn toàn.",
+      "suggestion": "Sửa thành: '...nếu túi tiền bị trộm, tìm bổ đầu cũng vô dụng.'"
+    },
+    "50": {
+      "issue": "Câu '让里面发出几声金属脆响' dịch sót từ '让' (khiến) và cấu trúc hơi gượng.",
+      "suggestion": "Sửa thành: '...va vào giỏ hoa của nàng, khiến bên trong phát ra mấy tiếng kim loại giòn tan, leng keng.'"
+    },
+    "52": {
+      "issue": "Cụm '泯灭人性' (tẩy não/mất hết tính người) dịch thành 'diệt trừ nhân tính' chưa chính xác.",
+      "suggestion": "Sửa thành: '...đám khốn kiếp biến trẻ con thành sát thủ mất hết nhân tính.'"
+    },
+    "54": {
+      "issue": "Lỗi dịch tên riêng địa danh '北街' (Bắc Nhai) thành 'Bắc Túc' và '捕头' (bổ đầu) thành 'nha đầu'.",
+      "suggestion": "Sửa thành: '...một trong những kẻ quản sự lớn nhỏ ở bắc nhai... Mục tiêu ưu tiên mà Thanh Thụ bổ đầu Đại Phi giao cho hai người tìm.'"
+    },
+    "56": {
+      "issue": "Cụm '兄弟一场' dịch thành 'huynh đệ một đời' không chính xác bằng 'huynh đệ một trận/từng là huynh đệ'.",
+      "suggestion": "Sửa thành: 'Chúng ta từng là huynh đệ, sao lại phản bội ta?'"
+    },
+    "59": {
+      "issue": "Cụm '出生入死' dịch thành 'sinh tử tương phùng' là sai nghĩa (phải làvào sinh ra tử).",
+      "suggestion": "Sửa thành: 'Chúng ta vào sinh ra tử, vì điều gì?'"
+    },
+    "64": {
+      "issue": "Từ 'xinh đẹp' không phù hợp khi miêu tả nam tử tuấn mỹ trong truyện võ hiệp, nên dùng 'tuấn tú' hoặc 'tuấn mỹ'.",
+      "suggestion": "Đó là một nam tử tuấn mỹ y phục trắng như tuyết, tuổi trẻ tài cao, đôi mắt không chút cảm xúc nhìn về phía mình..."
+    },
+    "70": {
+      "issue": "Bắc街 dịch thành 'Bắc Tuyền' là sai, chữ '街' nghĩa là phố, đường, phải dịch là 'Bắc Nhai' hoặc 'phố Bắc'.",
+      "suggestion": "Họ là những kẻ đã nổi danh ở phố Bắc, đều là cao thủ chuyên về ám sát và đánh lén..."
+    }
+  }
+}

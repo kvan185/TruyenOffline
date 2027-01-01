@@ -1,0 +1,69 @@
+{
+  "id": 314,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "21": {
+      "issue": "Dùng từ 'thời khắc' cho '时光' ở đây chưa mượt, vì nhân vật đang cảm nhận dòng chảy thời gian bị cô đọng lại.",
+      "suggestion": "Động tác nàng nắm lấy chuôi kiếm rất chậm, nhưng tốc độ rút kiếm lại cực nhanh, dường như đã dung hợp toàn bộ sự trì trệ, khí thế và thời gian vừa rồi vào trong sát na ấy."
+    },
+    "24": {
+      "issue": "Cụm 'làm quen lại và ôn dưỡng' có chữ 'làm quen lại' hơi văn xuôi hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "Trong hơn sáu tháng qua, lý do khiến Giang Chỉ Vi vốn đã cận kề Cửu Khiếu mà không thể đột phá, là vì nàng đã dùng phần lớn tinh lực để làm quen, ôn dưỡng lại “Bạch Hồng Quán Nhật Kiếm”, xóa bỏ sự xa lạ, một lần nữa đạt đến cảnh giới người và kiếm tâm thần hợp nhất."
+    },
+    "27": {
+      "issue": "Dùng 'hồng hạc bất ngờ' cho '惊鸿' (kinh hồng) là sai nghĩa hoàn toàn. Kinh hồng ở đây chỉ dáng người/vẻ đẹp nhẹ nhàng thoáng qua như chim hồng sải cánh.",
+      "suggestion": "Ánh kiếm này nhẹ nhàng như chim hồng lướt qua, uyển chuyển như rồng lượn, rực rỡ lấp lánh, dường như mang tính ma quái, có thể thu hút mọi tâm thần, mọi ánh mắt; một khi tâm cảnh không đủ, ngắm nhìn đến mức quên mình, nguyên thần bị áp chế, khó lòng thoát ra, không có sức ngăn cản!"
+    },
+    "35": {
+      "issue": "Cụm 'trang đao thì chỉ kém Giang Chỉ Vi một li' dịch thoát nghĩa và lủng củng so với nguyên tác '长刀差江芷微毫厘的结局' (kết cục là đao dài kém Giang Chỉ Vi một chút/vẫn chậm hơn một li).",
+      "suggestion": "Kiếm ý đáng sợ, kiếm quang khủng bố, Mạnh Kỳ đứng xem bỗng sinh cảm giác không thể chống đỡ, dù có kích phát Thiên Chi Thương, dùng ra Cuồng Lôi Chấn Cửu Tiêu cũng không chặn nổi; cảnh giới và khả năng khống chế của Giang Chỉ Vi mạnh hơn hắn không ít, nếu cứng đối cứng, rất có thể kết cục là hắn trúng kiếm, còn đao dài thì chậm hơn Giang Chỉ Vi một chút."
+    },
+    "36": {
+      "issue": "Dùng 'tranh công' cho '抢攻' (thủ pháp cướp tiên cơ tấn công trước) là sai nghĩa hoàn toàn.",
+      "suggestion": "Nếu mình giao thủ với Giang Chỉ Vi, nhất định phải cướp công tiên phát, không thể để nàng tích lũy khí thế, nhân cơ hội đẩy “Kiếm Xuất Vô Ngã” lên đến đỉnh cao nhường này!"
+    },
+    "43": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn ('Sau kiếm này. Kiếm của...').",
+      "suggestion": "Sau kiếm này, kiếm của Giang Chỉ Vi run rẩy, từ một kiếm vô ngã vô nhân quay về phàm tục."
+    },
+    "47": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng ('Không biết từ lúc nào. 'Tam Tư Kiếm'...').",
+      "suggestion": "Không biết từ lúc nào, 'Tam Tư Kiếm' xuất hiện trước mặt Vương Tư Viễn, dựng đứng chặn lại Bạch Hồng Quán Nhật."
+    },
+    "48": {
+      "issue": "Dấu chấm giữa câu ('...tinh thần hăng hái. Thần thái diễm lệ...'). Từ 'diễm lệ' (thường dùng cho sắc đẹp phụ nữ) không hợp với '神采奕奕' (thần thái hào hứng, rạng rỡ).",
+      "suggestion": "...tinh thần hăng hái, thần thái rạng rỡ, dường như còn muốn tiếp tục đánh, mặc dù Vương Tư Viễn đã bị nàng ép phải thu kiếm phòng thủ, mặc dù thân thể nàng hơi run rẩy."
+    },
+    "49": {
+      "issue": "'bạch khảm' dịch sai chữ 白绢 (bạch quyên: lụa trắng). 'Xin lỗi' không hợp ngữ cảnh 承让 (nhường nhịn/thừa nhượng).",
+      "suggestion": "Vương Tư Viễn ho dữ dội, huyết tươi lại nhuộm đỏ dải lụa trắng trên tay trái, một lúc lâu sau mới nói: 'Nhường nhịn rồi.' Giang cô nương quả nhiên danh bất hư truyền..."
+    },
+    "50": {
+      "issue": "'hít dài' chưa dịch thoát ý 翘舌 (kiều thiệt: tặc lưỡi kinh ngạc).",
+      "suggestion": "Mệnh Kỳ nhìn mà thầm tặc lưỡi, tuy bị ép phải thu kiếm phòng thủ, nhưng ngoài Ngoại Cảnh, Vương Tư Viễn có lẽ là người Khai Khiếu đầu tiên đối mặt 'Kiếm Xuất Vô Ngã' mà không bị thương..."
+    },
+    "53": {
+      "issue": "'Hắn lúc nào cũng có thể ọc máu' nghe lủng củng và thô.",
+      "suggestion": "Hắn luôn miệng ho ra máu bất cứ lúc nào, người khác làm sao nhìn ra, hơn nữa khí tức của hắn hòa quyện với trời đất..."
+    },
+    "58": {
+      "issue": "'tên ăn uống' (小吃货) dịch hơi thô, có thể dùng 'tiểu tham ăn' hoặc 'con bé ham ăn'.",
+      "suggestion": "Điều này vô cớ khiến quan hệ giữa con bé ham ăn với gia đình bị phủ bóng."
+    },
+    "59": {
+      "issue": "'đá núi khác cũng có thể công ngọc' là dịch thô câu thành ngữ 'thạch chi sơn thể chi thạch, khả dĩ công ngọc' (đá núi khác có thể dùng mài ngọc).",
+      "suggestion": "...nhà họ Nguyễn dù không thiếu công pháp, nhưng ngọc đá phương khác cũng có thể mài giũa nên nên, hơn nữa còn có thể lưu lại chút nền tảng để chiêu mộ khách khanh về sau..."
+    },
+    "62": {
+      "issue": "Dịch nhầm tên riêng 阮前辈 (Nguyễn tiền bối) thành Nguyễn Dao Quang, dẫn đến sai lệch nhân vật.",
+      "suggestion": "Đổi 'Nguyễn Dao Quang' thành 'Nguyễn tiền bối'."
+    },
+    "66": {
+      "issue": "Cụm 'sống chết người thịt trắng xương' dịch chưa mượt, thuần nghĩa Hán Việt cấu trúc ngược.",
+      "suggestion": "Đổi thành 'cải tử hoàn sinh, bạch cốt sinh nhục' hoặc 'cải tử hoàn sinh, thịt da tươi tốt'."
+    }
+  }
+}

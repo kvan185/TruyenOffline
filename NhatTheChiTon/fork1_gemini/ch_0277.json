@@ -1,0 +1,85 @@
+{
+  "id": 277,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'Quanh nhìn sòng bạc' lậm cấu trúc Hán (环视赌场), nghe cứng nhắc.",
+      "suggestion": "Đưa mắt nhìn quanh sòng bạc"
+    },
+    "13": {
+      "issue": "Lỗi ngữ pháp 'nghiêng về đã tới' do lặp từ 'tới' và thừa chữ 'được': 'hướng về tới sát thủ'.",
+      "suggestion": "Trong lòng nghiêng về việc mục đích của sát thủ là ngăn cản hoặc tiêu diệt kẻ bám đuôi Khâu Phi."
+    },
+    "15": {
+      "issue": "Từ 'tinh thần ngoại phóng' là từ Hán Việt chưa mượt trong văn cảnh này.",
+      "suggestion": "hắn phóng thích tinh thần"
+    },
+    "41": {
+      "issue": "Dùng từ 'thần thức' mang màu sắc tiên hiệp đô thị hiện đại, trong khi bối cảnh võ hiệp Kim Dung - Cổ Long hoặc Cửu U Thần Ma nên dùng 'tinh thần', 'thần hồn' hoặc 'tâm thần'.",
+      "suggestion": "Mạnh Kỳ rất tự tin vào kỹ năng tinh thần của mình..."
+    },
+    "55": {
+      "issue": "Cụm 'khí huyết tanh' chưa thuận tai bằng 'mùi máu tanh'.",
+      "suggestion": "Đột nhiên, chóp mũi hắn ngửi thấy một luồng mùi máu tanh..."
+    },
+    "56": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn ('nhẹ nhàng đẩy một cái. Nó liền...').",
+      "suggestion": "Cánh cửa này không khép kín, nửa che nửa hở, Mạnh Kỳ nhẹ nhàng đẩy một cái, nó liền ngã vào tường."
+    },
+    "58": {
+      "issue": "'Lỗ mũi lọc mùi vị' nghe hơi thô và văn phong hiện đại.",
+      "suggestion": "Hít sâu một hơi, dùng khứu giác lọc qua các mùi vị, phân biệt nguồn gốc của mùi máu tươi."
+    },
+    "63": {
+      "issue": "CN là 'Miêu tâm trung kiếm' (trúng kiếm giữa mi tâm), nhưng VI dịch thành 'Kiếm xuyên tâm, trúng ngay giữa lông mày' là thừa và sai lệch nghĩa gốc.",
+      "suggestion": "Nguyên nhân tử vong: Trúng kiếm ngay giữa mi tâm."
+    },
+    "65": {
+      "issue": "Cụm 'từ gia nhân' không chính xác bằng 'tiểu nhị/hơi giống tiểu nhị' (伙计). Cụm 'quản gia' (掌柜) dịch chuẩn là 'chưởng quỹ/chủ quán', không phải quản gia.",
+      "suggestion": "bên trong cũng nằm hai xác chết, một người mặc y phục tiểu nhị, một người ăn mặc khá sang trọng, hẳn là chưởng quỹ, cả hai đều bị kiếm đâm xuyên giữa mi tâm."
+    },
+    "66": {
+      "issue": "'Kiếm ra sắc bén' lậm cấu trúc Hán, 'kẻ giết' thiếu danh từ phía sau.",
+      "suggestion": "“Kiếm chiêu lăng lợi, vết thương sâu mà hẹp, hẳn là cao thủ dùng kiếm...” Mạnh Kỳ từ vết thương phán đoán đặc điểm võ công của hung thủ, nhưng ngoài vết thương ở mi tâm, hoàn toàn không còn dấu vết nào khác."
+    },
+    "69": {
+      "issue": "Tương tự câu 65, 'gia nhân' không đúng với '伙计' (tiểu nhị).",
+      "suggestion": "Hả? Mạnh Kỳ đột nhiên nhận ra điều bất thường. Hai tiểu nhị đều há miệng nửa chừng, mặt đầy kinh hãi, riêng chưởng quỹ tuy mặt lộ vẻ kinh hoàng nhưng môi mím chặt."
+    },
+    "70": {
+      "issue": "'Bẻ mở miệng quản gia' nghe rất cứng và văn phong không mượt.",
+      "suggestion": "Dùng chút lực, Mạnh Kỳ cạy mở miệng chưởng quỹ, phát hiện hắn đang ngậm một mẩu giấy!"
+    },
+    "72": {
+      "issue": "'ôm tâm trạng cùng chết' dịch chưa thoát ý của '同归于尽的心头' (ôm tâm niệm đồng vu tận/chết chung).",
+      "suggestion": "trong đầu Mạnh Kỳ dường như có thể hình dung lại cảnh tượng lúc đó, một tiểu nhị bị giết, người còn lại cố gắng bỏ chạy và kêu cứu, còn chưởng quỹ thấy đối phương thực lực cao cường, căn bản không thể trốn thoát, sợ đến mức mềm nhũn ngã xuống đất, ngã cạnh sọt rác, nhìn thấy mẩu giấy, bèn ôm tâm niệm chết chung, lặng lẽ nhét mẩu giấy vào miệng, mím chặt."
+    },
+    "79": {
+      "issue": "Tên riêng '蒋踏破' trong câu gốc bị gõ nhầm thành '蒋踏破' thay vì '蒋踏波', nhưng VI dịch là Giang Thạp Ba theo câu 74-75 là đúng, chỉ là kiểm tra lại tính nhất quán.",
+      "suggestion": "Chẳng lẽ Giang Thạp Ba đã bỏ trốn rồi?"
+    },
+    "82": {
+      "issue": "Từ '伙计' ở tiên hiệp/võ hiệp thường dịch là tiểu nhị thay vì đầy tớ.",
+      "suggestion": "hoàn toàn khớp với hình tượng Giang Thạp Ba mà tiểu nhị đã mô tả!"
+    },
+    "85": {
+      "issue": "Cụm '粗粗一看' dịch là 'nhìn qua một cách thô sơ' nghe rất cứng và văn phong hiện đại.",
+      "suggestion": "“Cái này... nếu nhìn lướt qua, quả thực giống như do tự tay ta làm ra!”"
+    },
+    "86": {
+      "issue": "Cụm '心中一动' là điển cố/văn phong võ hiệp quen thuộc, dịch 'động đậy' chưa mượt.",
+      "suggestion": "Trong lòng Mạnh Kỳ khẽ động, quay người nhảy ra khỏi cửa sổ, định rời khỏi nơi này trước."
+    },
+    "87": {
+      "issue": "Từ '飞来' (bay đến) kết hợp với 'bên ngoài sân bay' lặp từ 'bay', tiếng Việt dùng 'ném' hoặc 'vèo tới' hợp hơn.",
+      "suggestion": "Đúng lúc này, một tiếng “phạch” giòn tan, từ ngoài viện vèo tới một viên đá, đập trúng bậc thềm, âm thanh không lớn nhưng trong đêm tĩnh mịch lại vang vọng rất xa."
+    },
+    "88": {
+      "issue": "Cụm '试图一刀挥向石子发出的地方' câu văn bị lủng củng ở đoạn 'phía phát ra viên đá'.",
+      "suggestion": "Tinh khí thần của Mạnh Kỳ tức khắc đạt tới đỉnh cao, theo bản năng vung đao chém về hướng phát ra viên đá."
+    }
+  }
+}

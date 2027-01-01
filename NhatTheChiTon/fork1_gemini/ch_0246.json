@@ -1,0 +1,81 @@
+{
+  "id": 246,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "8": {
+      "issue": "Cụm 'đào bới tận gốc' dùng dịch thoát ý chưa sát nghĩa '掘地三尺' (đào sâu ba thước), và vế sau 'cải liễu kỷ điều lộ tuyến' dịch thành 'đổi vài tuyến đường' chưa mượt bằng 'đổi mấy con đường'.",
+      "suggestion": "Đổi thành: 'dường như đang đào ba thước đất để tìm thứ gì đó... đổi mấy con đường'."
+    },
+    "12": {
+      "issue": "Câu 'trong thân cây hơi héo có từng tấc sâu bọ đang bò' dịch chữ '一条条' (từng con/từng đàn) thành 'từng tấc' là sai.",
+      "suggestion": "Đổi thành: 'trong thân cây hơi héo có từng con sâu bọ đang bò'."
+    },
+    "13": {
+      "issue": "Dùng dấu chấm thay cho dấu phẩy làm đứt đoạn câu 'sâu hơn một chút. Càng vi mô một chút'.",
+      "suggestion": "Đổi thành: 'xa hơn một chút, sâu hơn một chút, vi mô hơn một chút, thì không thể làm gì được.'"
+    },
+    "14": {
+      "issue": "Cụm 'giống như con giun đất quái trước đó' nghe lủng củng và Hán Việt ngược.",
+      "suggestion": "Đổi thành: 'giống như con yêu quái giun đất trước đó'."
+    },
+    "15": {
+      "issue": "Câu 'nhờ vào việc Giang Chỉ Vi đã đạt đến..., Mạnh Kỳ凭借精神外和不死印法放勉强达到的“入微”' dịch bị kẹt cấu trúc, lọt chữ '精神外'.",
+      "suggestion": "Đổi thành: 'nhờ vào việc Giang Chỉ Vi đã sớm đạt đến, cùng với việc Mạnh Kỳ dựa vào thần thức phóng ra và Bất Tử Ấn Pháp mà miễn cưỡng đạt tới “Nhập Vi”'"
+    },
+    "26": {
+      "issue": "Từ '口词' dịch là 'lời khai' nghe hơi hướng hiện đại (pháp đình/công an). Tiên hiệp thường dùng 'khẩu cung' hoặc 'lời khai' nhưng 'khẩu cung' thuần chất giang hồ/tiên hiệp hơn.",
+      "suggestion": "tra hỏi khẩu cung"
+    },
+    "27": {
+      "issue": "Tiểu yêu gọi đại vương là '蛟龙爷爷' (Giao Long gia gia), dịch là 'Long tổ' chưa chuẩn xác bằng 'Giao Long gia gia' hoặc 'Giao Long gia', vì nó là yêu quái gọi đại vương cấp dưới chứ không phải tổ tông loài rồng.",
+      "suggestion": "Giao Long gia gia"
+    },
+    "29": {
+      "issue": "Từ '有生人先至' dịch là 'có người phàm đến trước' chưa sát nghĩa, chữ '生人' ở đây là 'người sống / người lạ' chứ không hẳn là 'phàm nhân' (vì tiên hiệp có tu sĩ).",
+      "suggestion": "có người lạ đến trước"
+    },
+    "36": {
+      "issue": "Từ '蜈蚣精' bị dịch thành 'bá quan tinh' là lỗi đánh máy/sai nghĩa rõ ràng. 蜈蚣 là con rết.; Cụm '妖圣进攻灵山' là sự kiện lớn, '妖圣' đã khóa, nhưng '诸位大圣、真正妖王' dịch 'yêu vương chân chính' nghe hơi xuôi theo văn convert, có thể mượt hơn thành 'chân chính yêu vương' hoặc 'những yêu vương thực thụ'.",
+      "suggestion": "các vị Đại Thánh, yêu vương thực thụ thuở trước đã biến mất gần hết."
+    },
+    "43": {
+      "issue": "照顾著 - Lỗi font chữ giản thể (著)",
+      "suggestion": "chăm sóc / che chở"
+    },
+    "46": {
+      "issue": "“Mưu! Ta biết bọn chúng khinh thường huynh đệ ta...; đầu bò người người cưỡi hắc phong",
+      "suggestion": "đầu bò thân người cưỡi hắc phong"
+    },
+    "50": {
+      "issue": "truyền âm vào mật; một con Hoàng Đầu Quái",
+      "suggestion": "một con Hoàng Ngưu Quái"
+    },
+    "58": {
+      "issue": "thời điểm chiêu thức của Hoàng Đầu Quái dùng hết",
+      "suggestion": "thời điểm chiêu thức của Hoàng Ngưu Quái dùng hết"
+    },
+    "61": {
+      "issue": "Ngưu yêu quái ồ ồ lao tới",
+      "suggestion": "Quái ngưu vừa kêu vừa lao tới"
+    },
+    "63": {
+      "issue": "từ trên cơn gió đen rơi xuống mặt đất",
+      "suggestion": "từ trên hắc phong rơi xuống đất"
+    },
+    "67": {
+      "issue": "ánh kim tối lưu chuyển",
+      "suggestion": "ánh kim quang lưu chuyển / kim sắc quang mang lưu chuyển"
+    },
+    "69": {
+      "issue": "hốc tay hắn vẫn nứt nhẹ",
+      "suggestion": "hổ khẩu hắn vẫn nứt nhẹ"
+    },
+    "74": {
+      "issue": "đập nát đầu hắn thành bột",
+      "suggestion": "đánh nát đầu hắn nát bét"
+    }
+  }
+}

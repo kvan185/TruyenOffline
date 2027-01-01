@@ -1,0 +1,93 @@
+{
+  "id": 259,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 21,
+  "flagged": {
+    "2": {
+      "issue": "Dịch cụm từ '更动辄得咎' thành 'dễ dàng đắc tội' chưa sát nghĩa và lọt chừng mực diễn đạt; '动辄得咎' nghĩa là hễ động một chút là vướng tội lỗi/chỉ trích, dễ bị quở trách.",
+      "suggestion": "nói không chừng còn nguy hiểm hơn, càng dễ vướng vào trách phạt"
+    },
+    "8": {
+      "issue": "Dùng đại từ 'chúng' cho Giang Chỉ Vi và Nguyễn Ngọc Thư là không phù hợp ngữ cảnh tiên hiệp (nghe giống văn phong dịch truyện hiện đại/động vật), nên dùng 'họ'.",
+      "suggestion": "vì trong mắt họ, đây là cơ duyên mà Mạnh Kỳ dựa vào Tiểu Ngọc Phật tiến vào Linh Sơn."
+    },
+    "9": {
+      "issue": "Câu bị lủng củng, ngắt câu gượng gạo: 'đều chia đều cho mọi người.' lặp từ và tối nghĩa so với vế trước.",
+      "suggestion": "Đổi thành Thiện Công, mọi người chia đều thu hoạch của nhiệm vụ tử vong lần này. Trừ Phật Tiền Thanh Đăng có hậu truyện kích hoạt, số còn lại đều chia đều cho tất cả."
+    },
+    "12": {
+      "issue": "Dùng từ 'trì hoãn' cho hành động từ chối/nhận quà khiêm nhường là sai nghĩa của '推辞'.; Dịch 'không thể hỏng tình nghĩa này' chưa mượt mà, văn phong võ hiệp nên dùng từ 'làm tổn hại' hoặc 'phụ'.",
+      "suggestion": "không thể phụ tấm chân tình này"
+    },
+    "16": {
+      "issue": "CN gốc là '真武陨落之谜' (bí ẩn Chân Võ vẫn lạc), bản dịch đổi thành 'bí ẩn Chân Võ Nghi Trủng' là sai lệch với nguyên tác đoạn này.",
+      "suggestion": "Mạnh Kỳ đại khái nhắc đến tấm da lông màu đen cùng bí ẩn Chân Võ vẫn lạc"
+    },
+    "17": {
+      "issue": "Cụm 'đâu có Mạnh Kỳ phóng đại như vậy' dịch rất thô và lậm convert.",
+      "suggestion": "nhưng nào có ai khoa trương như Mạnh Kỳ, cho nên nàng trêu ghẹo một câu."
+    },
+    "18": {
+      "issue": "Lỗi dấu câu ngắt đoạn vô lý: 'Tề Chính Ngôn kinh ngạc sau đó. Thần tình khôi phục bình thường...'",
+      "suggestion": "Tề Chính Ngôn sau khi kinh ngạc, thần sắc đã khôi phục bình thường"
+    },
+    "20": {
+      "issue": "Câu gốc '所以我想一起探真武疑冢，帮我分忧解难' (ta muốn cùng nhau khám phá Chân Võ Nghi Trủng, giúp ta chia sẻ gánh nặng). Bản dịch 'ta muốn cùng các ngươi' thêm từ 'các ngươi' hơi thừa, và 'cùng nhau vượt qua gian nan' dịch thoát nghĩa so với '帮我分忧解难' (giúp ta giải quyết khó khăn, chia sẻ âu lo).",
+      "suggestion": "Cho nên ta muốn cùng khám phá Chân Võ Nghi Trủng, giúp ta chia sẻ âu lo giải quyết khó khăn."
+    },
+    "29": {
+      "issue": "Thiếu từ 'hẹn' hoặc 'đến lúc đó' ở cụm '到时候一起开始'. Bản dịch 'đến lúc sẽ cùng bắt đầu' bị thiếu chữ.",
+      "suggestion": "Mấy người nhanh chóng bàn bạc xong thời gian cụ thể, đến lúc đó sẽ cùng nhau bắt đầu nhiệm vụ \"Chân Võ Nghi Trủng\"."
+    },
+    "41": {
+      "issue": "Thép chĩa của Bôn Ba Nhi Bá",
+      "suggestion": "Đinh ba thép của Bôn Ba Nhi Bá"
+    },
+    "43": {
+      "issue": "thân cận nhuyễn giáp",
+      "suggestion": "nhuyễn giáp mặc sát người"
+    },
+    "44": {
+      "issue": "quá mức",
+      "suggestion": "quá đáng"
+    },
+    "50": {
+      "issue": "cá vảy, da cá và một mảnh sơn nhung vỡ; công thiện; tàn tích A La Hán",
+      "suggestion": "La Hán xá lợi"
+    },
+    "53": {
+      "issue": "thân cận nhuyễn giáp",
+      "suggestion": "nhuyễn giáp mặc sát người"
+    },
+    "59": {
+      "issue": "một khẩu trường đao; đao khí hoành hoành",
+      "suggestion": "đao khí tung hoành"
+    },
+    "61": {
+      "issue": "Lỗi dịch sai thuật ngữ giải phẫu/huyệt đạo: 'Nhĩ Kháo' (耳窍 - nhĩ khiếu: tai), 'Bát Kháo' (八窍 - bát khiếu), 'Cửu Kháo' (九窍 - cửu khiếu).",
+      "suggestion": "Đổi thành: Nhĩ Khiếu, Bát Khiếu và Cửu Khiếu."
+    },
+    "62": {
+      "issue": "Lỗi lặp từ 'luyện luyện' trong cụm 'võ công luyện luyện tinh thần'.",
+      "suggestion": "Đổi thành: võ công rèn luyện tinh thần."
+    },
+    "63": {
+      "issue": "Lỗi dịch sai tên huyệt đạo và lặp từ: 'Tuyền Kháo ở giữa mày' (眉心祖窍 - mi tâm tổ khiếu), 'luyện luyện tinh thần'.",
+      "suggestion": "Đổi thành: Mi Tâm Tổ Khiếu ở giữa mày (hoặc ấn đường), việc tu luyện nguyên thần tinh thần khá ít... rèn luyện tinh thần."
+    },
+    "67": {
+      "issue": "Lỗi lặp từ 'luyện luyện' trong cụm 'võ công luyện luyện tinh thần'.",
+      "suggestion": "Đổi thành: võ công rèn luyện tinh thần."
+    },
+    "68": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "69": {
+      "issue": "Dịch sai nghĩa cụm '黄派武功里藏传佛门一系' (Hoàng phái võ công lý tạng truyền Phật môn nhất hệ -> hệ thống Phật môn Mật tông/Tạng truyền trong võ công của nhà văn Hoàng Yến).",
+      "suggestion": "Đổi thành: tuyệt học của hệ thống Phật môn Tạng truyền trong võ công của Hoàng (Dịch) phái."
+    }
+  }
+}

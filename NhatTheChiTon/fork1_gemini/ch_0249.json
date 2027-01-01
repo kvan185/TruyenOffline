@@ -1,0 +1,105 @@
+{
+  "id": 249,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 94,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi lậm cấu trúc Hán 'tay hữu giáo dài mạnh mẽ lao ra', câu văn cứng nhắc.",
+      "suggestion": "tay phải đâm mạnh trường thương ra"
+    },
+    "12": {
+      "issue": "Cụm 'một bóng người lóe sáng, một tay đẩy lùi Trương Viễn Sơn, còn hắn bị giáo lửa đâm vào' dịch chưa thoát ý và chưa mượt.",
+      "suggestion": "Lúc này, một bóng người chợt lóe, xô Trương Viễn Sơn ngã sang một bên, còn chính mình thì bị ngọn giáo lửa đâm trúng"
+    },
+    "13": {
+      "issue": "Từ 'đôi mắt... vừa như tâm sự' dùng từ chưa chuẩn xác trong tiếng Việt.",
+      "suggestion": "vừa như giãi bày vừa kiên định"
+    },
+    "14": {
+      "issue": "Cụm 'thiếu dũng cảm cần thiết' lậm convert.",
+      "suggestion": "lại thiếu đi sự dũng cảm cần thiết"
+    },
+    "18": {
+      "issue": "Cụm 'Đôi mắt của Phù Chân Chân rõ ràng lưu luyến' từ 'rõ ràng' không phù hợp ngữ cảnh.",
+      "suggestion": "Đôi mắt Phù Chân Chân đầy vẻ lưu luyến"
+    },
+    "27": {
+      "issue": "Dùng từ 'hiệu ứng' hơi hiện đại và lọt tiếng Anh so với văn phong võ hiệp.",
+      "suggestion": "Lửa trên người Mạnh Kỳ tắt ngấm, nhưng hiệu lực của Xả Thân Quyết cũng đã tan biến, miễn cưỡng đứng dậy, nuốt Đại Hoàn Đan. Loạng choạng đến bên cạnh Trương Viễn Sơn."
+    },
+    "31": {
+      "issue": "Ngắt câu bị đứt đoạn vô lý: '...dược trị liệu của Phù Chân Chân. Đưa cho Mạnh Kỳ...'",
+      "suggestion": "Ngừng một lát, Trương Viễn Sơn lấy ra Đại Hoàn Đan của mình cùng đan dược trị thương của Phù Chân Chân, đưa cho Mạnh Kỳ: “Ta đã không dùng đến nữa.”"
+    },
+    "37": {
+      "issue": "Cụm 'cho Mạnh Kỳ và những người khác' hơi lủng củng và văn phong hiện đại.",
+      "suggestion": "Trương Viễn Sơn không muốn tạo gánh nặng cho Mạnh Kỳ bọn họ."
+    },
+    "39": {
+      "issue": "Dùng sai thành ngữ 'dầm dầu lội lửa', trong võ hiệp thường dùng 'dầu sôi lửa bỏng' hoặc 'đao sơn hỏa hải'.",
+      "suggestion": "Thị lực Mạnh Kỳ mờ mịt, trong lòng chợt lóe lên một ý niệm, vẻ mặt trang nghiêm nói: “Trương sư huynh, nếu hai nhà các vị gặp nạn, dù phải đao sơn hỏa hải, ta cũng không tiếc!”"
+    },
+    "40": {
+      "issue": "Câu 'Nam nhi nhất ngôn trị thiên kim!' hơi cứng và lai cấu trúc. 'Trị' là từ Hán Việt dùng sai ngữ cảnh ở đây.",
+      "suggestion": "Nam nhi nhất ngôn cửu đỉnh! hoặc Một lời hứa của nam nhi đáng giá ngàn vàng!"
+    },
+    "44": {
+      "issue": "Dùng từ 'dâm ô' đối với thi thể người chết trong ngữ cảnh tiên hiệp/võ hiệp chính phái nghe rất thô và không sát nghĩa '亵渎' (báng bổ, mạo phạm, làm ô uế).",
+      "suggestion": "Không thể để thi thể các ngươi bị yêu quái báng bổ... nguyện cho huyết nhục các ngươi hòa làm một..."
+    },
+    "45": {
+      "issue": "Câu 'Tí tách, thi thể Trương Viễn Sơn và Phù Chân Chân nhanh chóng hóa thành mủ máu' lọt tiếng Việt đệm 'thi thể' không khớp nguyên tác '迅速化成脓血' và '兹兹兹' là tiếng xèo xèo (ăn mòn của axit/độc dược) chứ không phải 'tí tách'.",
+      "suggestion": "Xèo xèo, Trương Viễn Sơn và Phù Chân Chân nhanh chóng hóa thành mủ máu"
+    },
+    "46": {
+      "issue": "Cụm 'lấy kiếm' và 'đào tùy tiện một hố đất' lậm cấu trúc văn phong Trung Quốc, câu văn bị lủng củng.",
+      "suggestion": "tuyệt đối không làm ra chuyện cướp đoạt kiếm pháp của người chết, bèn vội vã đào một hố đất"
+    },
+    "47": {
+      "issue": "Cụm 'lỡ tay sẽ đánh vỡ bình sứ' văn phong chưa mượt mà, lậm QT.",
+      "suggestion": "sợ rằng sơ sẩy sẽ làm vỡ bình sứ."
+    },
+    "56": {
+      "issue": "Câu 'Không lạ gì Cát Hoài Ân bói toán hướng nào cũng đại hung' hơi cứng ngắc.",
+      "suggestion": "Hèn chi Cát Hoài Ân có bói ra hướng nào đi nữa cũng là đại hung"
+    },
+    "60": {
+      "issue": "Cụm 'phiến gió' nghe lợn cợn và không chuẩn nghĩa Hán Việt của '腾云驾雾' (cưỡi mây đạp gió).",
+      "suggestion": "Biết đâu chân chính yêu vương đang cưỡi mây đạp gió trên đường tới đây?"
+    },
+    "63": {
+      "issue": "Cụm 'đá quái gồ ghề' cấu trúc lủng củng, lậm convert.",
+      "suggestion": "Bên trong hang động đá lởm chởm kỳ dị, tựa như quái vật trong bóng tối, thoang thoảng nghe thấy tiếng nước ngầm chảy róc rách."
+    },
+    "66": {
+      "issue": "Cụm 'vật dụng để dựa vào' hơi lủng củng và thô.",
+      "suggestion": "Dĩ nhiên, tiền đề là Bích Ba Đại Vương Bân Bồ Nhĩ Ba chưa tới, nếu không thì sức mạnh ngoại cảnh của hắn đủ để giết chết đám người không có thần binh bảo khí che chở như bọn ta."
+    },
+    "69": {
+      "issue": "Từ '枯蒿' dịch thành 'cỏ khô héo úa' và 'phong chúc tàn niên' dịch thành 'năm tháng như ngọn nến gió lùa' chưa mượt mà, văn phong võ hiệp.",
+      "suggestion": "“Yêu, các ngươi không phải yêu quái sao?” Ông lão hình dung khô quắt, sức khỏe như ngọn đèn trước gió, đầu tiên là kinh ngạc, nhưng rất nhanh đã bình tĩnh lại."
+    },
+    "71": {
+      "issue": "Dùng dấu chấm sai ngữ pháp giữa câu ('hạn. lại đã').",
+      "suggestion": "“Ta đương nhiên là nhân tộc, do thức ăn trong bộ lạc có hạn, lại lớn tuổi rồi nên tự mình ra ngoài chờ chết, để lại hy vọng sống cho người trẻ tuổi.”"
+    },
+    "72": {
+      "issue": "Cụm '熄火相传' (trong bản convert có thể là do lỗi gõ chữ của raw 薪火相传) bị dịch thành '熄火' (tắt lửa) -> 'thanh âm/ngọn lửa truyền đời' bị dịch sai nghĩa thành 'truyền thừa không dứt' nhưng câu chữ có chỗ chưa chuẩn. '寰宇之尊' dịch thành 'toàn vũ trụ' chưa hợp bối cảnh tiên hiệp tu chân.",
+      "suggestion": "Thời đại yêu loạn đại địa có không ít ghi chép tương tự. Phàm là người trong bộ lạc đã lớn tuổi, đều sẽ tự giác rời khỏi nơi an toàn, đi ra ngoài chờ chết để không lãng phí lương thực. Chính nhờ sự hy sinh của họ, nhân loại mới có thể tiếp nối ngọn lửa hy vọng, dần bước lên vị trí chí tôn của hoàn vũ."
+    },
+    "76": {
+      "issue": "Cụm 'chết lòng trung thành' (死心塌地效忠) dịch chưa chuẩn sát văn phong kiếm hiệp.",
+      "suggestion": "Ông lão thở dài: “Các ngươi là người tốt, nhưng ta cũng không thể tiết lộ. Yêu quái quá nhiều, nuôi nhốt không ít người, có kẻ đã tâm phục khẩu phục quy thuận chúng. Ai, chi bằng thời cổ đại vẫn là tốt nhất, khi đó có tiên thần, có thiên binh thiên tướng, có phật đà bồ tát, có la hán tăng兵 (tăng binh), yêu quái tuy cũng ăn thịt người nhưng nào có猖獗 (cuồng bạo/hoành hành) như ngày nay. Nhân tộc chúng ta khi ấy lập ra biết bao quốc độ, không lo ăn không lo mặc...”"
+    },
+    "83": {
+      "issue": "Từ 'tên trẻ tuổi' nghe có vẻ khinh miệt, không hợp ngữ cảnh tự nhiên.",
+      "suggestion": "Lão đầu khẽ gật đầu, không hiểu vì sao người trẻ tuổi trước mặt lại kinh ngạc đến vậy."
+    },
+    "88": {
+      "issue": "'đạo tiêu' là từ Hán Việt chưa được thuần hóa rõ nghĩa trong văn cảnh này, nên dịch thoát hơn.",
+      "suggestion": "Tiểu Ngọc Phật... nghi là một loại biểu tượng, tiêu chí hoặc chìa khóa..."
+    }
+  }
+}

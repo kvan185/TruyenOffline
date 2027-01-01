@@ -1,0 +1,69 @@
+{
+  "id": 299,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "4": {
+      "issue": "Dịch sai và lộn xộn chức vụ, tên nhân vật (Đại Giang Bang, Hương chủ, Phụ đưởng chủ Trần Á Tùng, Thanh thụ bổ đầu Đại Phi...)",
+      "suggestion": "Về việc Hương chủ Đại Giang Bang là Sở Quan, Phó đường chủ Trần Á Tùng và Thanh thụ bổ đầu Đại Phi sau này cũng nhận ra có điểm bất thường, nên không dựa vào đó để báo cáo..."
+    },
+    "11": {
+      "issue": "Dịch câu '差点伤于我手' thành 'Suýt bị ta thương' nghe cụt lủn và cứng nhắc.",
+      "suggestion": "Suýt bị ta đả thương"
+    },
+    "12": {
+      "issue": "Câu '茂陵暗流汹涌' dịch là 'Mao Lăng ngầm sóng ngầm cuồn cuộn' bị lặp từ ngầm.",
+      "suggestion": "Mao Lăng ngầm nổi sóng gió"
+    },
+    "17": {
+      "issue": "Câu '怕是得将茂陵城杀得人头滚滚' dịch 'giết thành Mao Lăng đầu rơi lã chã' chưa mượt mà.",
+      "suggestion": "e rằng phải khiến Mao Lăng thành đầu rơi máu chảy"
+    },
+    "34": {
+      "issue": "Dịch nhầm '八臂天龙' (Bát Tý Thiên Long thành Bát Tịch Thiên Long).",
+      "suggestion": "Bát Tý Thiên Long"
+    },
+    "37": {
+      "issue": "Câu '放着清余不问' dịch thoát nghĩa chưa mượt, mang tính văn nói hiện đại 'Bỏ qua việc hỏi...'.",
+      "suggestion": "Sao không đi hỏi thẳng Thanh Dư, ở đây suy nghĩ vẩn vơ làm gì?"
+    },
+    "40": {
+      "issue": "Thi hài sống là từ thuần Hán Việt mang cảm giác hiện đại/phim ảnh, dùng 'cương thi' sẽ đậm chất tiên hiệp võ hiệp hơn.",
+      "suggestion": "Mạnh Kỳ từng chạm mặt cả “ác quỷ” lẫn cương thi, há sợ đường vắng đêm khuya, bất giác cảnh giác phòng bị ám sát. Hắn cất bước tiến về phía trước."
+    },
+    "50": {
+      "issue": "Cụm 'vung lên sau' cấu trúc Hán, không mượt tiếng Việt.",
+      "suggestion": "Thiên Chi Thương hất ngược ra sau, quả nhiên vẫn chém trúng không khí, tựa như không có bất kỳ kẻ địch nào."
+    },
+    "52": {
+      "issue": "Dao phong dịch thô, văn võ hiệp thường dùng 'đao phong'.",
+      "suggestion": "Đao phong cuối cùng chém trúng một vật cứng như kim thạch, một luồng kình lực ập đến, vượt qua nội lực của Mạnh Kỳ hai ba bậc."
+    },
+    "61": {
+      "issue": "Thanh Dư là nam nhân nhưng bản dịch dùng 'nàng'",
+      "suggestion": "Chỉ là búi tóc của hắn đã rối tung..."
+    },
+    "63": {
+      "issue": "Dùng từ 'thương' (danh từ) làm động từ nghe cứng và không thuần Việt",
+      "suggestion": "“Ngươi bị ai đả thương?”"
+    },
+    "67": {
+      "issue": "Cụm 'thích sát sát' bị lặp từ",
+      "suggestion": "đồn rằng hắn thích chém giết..."
+    },
+    "69": {
+      "issue": "Lỗi chính tả '欲欲跃试' phải là 'yêu yêu nhược thí' (háo hức muốn thử)",
+      "suggestion": "Đối với Sói Vương Thiết Thăng, Mạnh Kỳ vô cùng hào hứng muốn thử sức..."
+    },
+    "71": {
+      "issue": "Lỗi chính tả tên công pháp 'Xương Thiên Diệt Thế Quyết'",
+      "suggestion": "tu luyện thành công “Thương Thiên Diệt Thế Quyết”"
+    },
+    "72": {
+      "issue": "Dùng từ 'bảo binh' không chuẩn bằng 'thần binh' hoặc 'binh khí tuyệt thế' đã dùng ngay sau đó",
+      "suggestion": "mà là vì hắn nắm giữ một tuyệt thế thần兵, “Thiên Tru Phủ”."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 282,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "21": {
+      "issue": "Cụm từ 'tâm thần lên hứng' dịch từ '心神来潮' chưa thoát ý và nghe ngang.",
+      "suggestion": "Đổi thành 'Tâm huyết dâng trào' hoặc 'Linh cảm bỗng nổi lên'."
+    },
+    "23": {
+      "issue": "Tên trà '流光韶华茶' dịch là 'Trà Dòng Quang Thiệu Hoa' bị lậm cấu trúc và không thuận tai.",
+      "suggestion": "Đổi thành 'Trà Lưu Quang Thiệu Hoa'."
+    },
+    "37": {
+      "issue": "Câu 'Đàn ông làm việc chuyên tâm là có sức hấp dẫn nhất' mang văn phong hiện đại, lọt vào bối cảnh tiên hiệp/võ hiệp cổ trang.",
+      "suggestion": "Đổi thành 'Nam nhân lúc chuyên tâm làm việc vốn có một loại mị lực riêng'."
+    },
+    "41": {
+      "issue": "Từ 'cẩu thả' không phù hợp với ngữ cảnh tu luyện/tâm lý nhân vật lúc này (tương đương 鲁莽 - lỗ mãng).",
+      "suggestion": "lỗ mãng"
+    },
+    "43": {
+      "issue": "Giữ nguyên cụm Hán Việt 'cấp công cận lợi' khi dịch văn học tiên hiệp nghe hơi cứng, nên dịch thoát nghĩa hoặc thuần Việt hơn nếu cần, nhưng tạm chấp nhận được. Tuy nhiên 'cấp công cận lợi' ở đây là danh từ/tính từ chỉ sự nôn nóng lập công.",
+      "suggestion": "nôn nóng lợi trước mắt"
+    },
+    "47": {
+      "issue": "Cụm 'trong thế giới Tây Du hành' bị lọt chữ 'hành' và lủng củng.",
+      "suggestion": "trong thế giới Tây Du nhưng hắn đã cố nhịn"
+    },
+    "48": {
+      "issue": "'Bụi trần vi vút' dịch từ '尘埃微溅' không chính xác, vi vút là từ chỉ gió.",
+      "suggestion": "Bụi nhỏ bay phấp phới"
+    },
+    "51": {
+      "issue": "'Duy diệu duy tiêu' là âm Hán Việt của 惟妙惟肖, trong văn học tiếng Việt thường dùng 'sinh động như thật'.",
+      "suggestion": "sinh động như thật"
+    },
+    "63": {
+      "issue": "Dịch nhầm từ '青绶' (Thanh Thụ - dải lụa xanh, chỉ quan tước) thành 'Thanh Thấu'.",
+      "suggestion": "Tay trái của Mạnh Kỳ đưa ra trước mặt hắn, khẽ hé một khe hở, bên trong là ánh sáng mờ ảo tỏa ra từ quan ấn Thanh Thụ, vừa lộ ra liền khép lại."
+    },
+    "65": {
+      "issue": "Dịch nhầm '苏青绶' (Tô Thanh Thụ) thành 'Tô Thanh Thấu'.",
+      "suggestion": "Mạnh Kỳ theo hắn đến hậu viện, không nói lời nào, lặng lẽ chờ đợi. Qua một lát, chủ tiệm lấy ra từ nơi kín đáo một tờ giấy, đưa cho Mạnh Kỳ: “Tô Thanh Thụ, đây là tư liệu ngươi cần.”"
+    },
+    "66": {
+      "issue": "Dùng từ 'đề nghị' chưa chuẩn văn phong võ hiệp, nên dùng 'yêu cầu' hoặc 'xin'.",
+      "suggestion": "Mạnh Kỳ nhận lấy tờ giấy, mở ra xem, quả nhiên là tư liệu mà hắn đã xin."
+    }
+  }
+}

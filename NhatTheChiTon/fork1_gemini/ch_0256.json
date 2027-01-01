@@ -1,0 +1,57 @@
+{
+  "id": 256,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "41": {
+      "issue": "Từ 'bất khuất' không sát nghĩa với '不借' (bất tích - không tiếc nuối / không vướng bận) trong ngữ cảnh viên tịch.",
+      "suggestion": "Thay 'bất khuất' bằng 'không vướng bận' hoặc 'tiếc nuối'."
+    },
+    "44": {
+      "issue": "Cụm 'xé toạc bầu trời' hơi quá cường điệu so với gốc '直冲霄汉' (thẳng xông tiêu hán - bốc thẳng lên trời cao).",
+      "suggestion": "Thay bằng 'vút thẳng lên trời cao'."
+    },
+    "49": {
+      "issue": "Cụm 'bạo khởi phát nan, trực tiếp cứng rắn đối đầu' lậm văn phong convert (Hán Việt thô).",
+      "suggestion": "Thay bằng 'ra tay đánh úp, trực tiếp liều mạng'."
+    },
+    "50": {
+      "issue": "Câu 'Cơ không thể mất, mất không lại đến!' dịch quá sát cấu trúc Trung Quốc, chưa thuần Việt.",
+      "suggestion": "Thay bằng 'Cơ hội ngàn năm có một, mất đi không còn lại!'"
+    },
+    "53": {
+      "issue": "Cụm 'tuyệt tranh một tuyến' và 'cẩu diên tàn thủy' (lỗi chính tả tàn thủy/tàn suy) chưa chuẩn văn phong kiếm hiệp tiếng Việt.",
+      "suggestion": "Thay bằng 'Tranh thủ đường sống trong cõi chết, dùng hành động và nỗ lực để tìm kiếm hy vọng, hay là cẩu thả kéo dài hơi tàn, chỉ biết trông chờ vào vận may?'"
+    },
+    "55": {
+      "issue": "Câu 'Tự trợ giả, thiên phương trợ!' để nguyên văn Hán Việt nghe cứng nhắc.",
+      "suggestion": "Thay bằng 'Kẻ tự cứu mình, trời mới cứu!'"
+    },
+    "60": {
+      "issue": "Đoạt mệnh (lấy mạng) không sát nghĩa bằng bỉ mệnh/liều mạng (搏命).",
+      "suggestion": "Một đao này, là đao bất cam, cũng là đao liều mạng, dù chết cũng không hối hận!"
+    },
+    "64": {
+      "issue": "Dùng từ 'ngài' cho yêu quái Bôn Ba Nhi Bá là sai vai vế, 'làm cho ngài Bần Bố Nhĩ Ba thân thể rung lên một rung động' vừa lủng củng vừa sai tên.",
+      "suggestion": "Một đao, hai đao, ba đao, Mạnh Kỳ足足chém ra chín đao, bỗng dưng vang lên một tiếng sấm nổ giữa trời không, làm thân thể Bôn Ba Nhi Bá chấn động."
+    },
+    "69": {
+      "issue": "'Vung thương sau lưng' chưa rõ nghĩa động tác hất/gạt ngược phía sau.",
+      "suggestion": "Hắn vung xích sắt gạt ngược về sau, chặn lấy trường đao, thân thể xoay chuyển, sóng nước cuồn cuộn bảo vệ bản thân."
+    },
+    "72": {
+      "issue": "'Tay nâng đao chém' là lối dịch nghĩa đen thô, không thuần Việt.",
+      "suggestion": "Nếu Bôn Ba Nhi Bá vẫn ở cảnh giới Ngoại Cảnh, một đao “Cuồng Lôi Chấn Cửu Tiêu” này của Mạnh Kỳ chưa chắc đã phá nổi phòng ngự của hắn, nhưng lúc này, hắn chỉ có thực lực Bán Bộ Ngoại Cảnh, bị Mạnh Kỳ ra tay chớp nhoáng, điện quang lóe lên xuyên thủng lớp sóng, chém thẳng vào lớp vảy."
+    },
+    "76": {
+      "issue": "Lỗi ngữ pháp 'gì khôi phục thực lực từ khi nào'.",
+      "suggestion": "Nàng ta khôi phục thực lực từ khi nào?"
+    },
+    "78": {
+      "issue": "Đổi đại từ xưng hô 'hắn' thành 'nó' cho đồng nhất với các câu xung quanh (它的护身波浪...).",
+      "suggestion": "Lớp sóng hộ thân của nó vừa bị xuyên thủng, Giang Chỉ Vi đã ra chiêu, thừa cơ xông lên, khiến nó không có thời gian hồi khí, tái tạo phòng ngự, thời cơ nắm bắt vô cùng chuẩn xác!"
+    }
+  }
+}

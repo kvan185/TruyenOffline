@@ -1,0 +1,53 @@
+{
+  "id": 303,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tiêu đề chương '惊醒的蛇王' (Xà vương bị đánh thức/kinh động thành 'Xung kinh của Xà Vương').",
+      "suggestion": "Chương 154: Xà Vương bị kinh động"
+    },
+    "21": {
+      "issue": "Câu VI dịch thiếu chủ ngữ và cấu trúc bị đứt đoạn so với bản gốc.",
+      "suggestion": "Cơ hội mà trường kiếm đoạt mạng, đối phương vô lực hồi phòng!"
+    },
+    "30": {
+      "issue": "Lỗi chính tả 'đao võ'.",
+      "suggestion": "Nhưng trong đao võng của bọn chúng lại trống rỗng không người!"
+    },
+    "32": {
+      "issue": "Dùng từ 'liêm trụ' không chính xác bằng cột nhà (lương trụ).",
+      "suggestion": "Kiếm quang lóe lên, ba đạo thân ảnh mỗi người đều ôm cổ họng lui ra, có kẻ dựa vào cột nhà từ từ ngã xuống, có kẻ loạng choạng ngã vào ao..."
+    },
+    "33": {
+      "issue": "Cụm từ 'đại khoái duyệt nghi' là phiên âm/lạm dụng Hán Việt không mượt.",
+      "suggestion": "Bầy cá ùa đến, tranh nhau ăn lấy ăn để."
+    },
+    "34": {
+      "issue": "Lạm dụng từ Hán Việt 'đại bộ lưu tinh', 'hữu chưởng', 'ngoại thổ', 'tả chưởng'.",
+      "suggestion": "Bên kia, Tưởng Hoành Xuyên sải bước lớn, bàn tay phải mãnh liệt đánh ra, chân khí tuôn ra ngoài, cuốn lên khí lưu cuồng bạo, tiếp đó, tay trái theo sau bổ ra, chưởng kình chồng chất lên khí lưu vừa rồi."
+    },
+    "37": {
+      "issue": "Cụm 'khẩn theo sau' cấu trúc lủng củng, 'chống đỡ trước cửa' sai nghĩa với 'đến trước cửa'.",
+      "suggestion": "Đơn giản thô bạo, nhưng cũng cực kỳ nhanh chóng, Tưởng Hoành Xuyên theo sát sau Mạnh Kỳ đến trước cửa tiểu lâu."
+    },
+    "38": {
+      "issue": "Lỗi cấu trúc Hán Việt 'không trung nhi khởi'.",
+      "suggestion": "Hai người không đi cửa chính, dưới chân dùng sức, tựa đại bàng giương cánh bay vút lên trời, nhảy lên tầng hai, nơi đó là phòng ngủ của Xà Vương."
+    },
+    "77": {
+      "issue": "Đoạn '刀才起，便已到了孟奇身前那一堆黑影附近' trong bản dịch bị nhầm lẫn chủ ngữ và vị trí (đao của Mạnh Kỳ chém ra mà lại thành đến gần đống bóng đen trước mặt Mạnh Kỳ, trong khi bản gốc là đao chém tới gần bóng đen do Xà Vương tạo ra).",
+      "suggestion": "Chớp nhoáng, nhanh đến mức vượt quá tưởng tượng, đao vừa vung lên, đã đến gần đống bóng đen phía trước."
+    },
+    "79": {
+      "issue": "Cụm 'trong lòng động' lậm cấu trúc Hán.",
+      "suggestion": "Trường đao chém trúng bóng đen như chém vào hư không, Mạnh Kỳ bỗng động lòng, vung đao chém ngang."
+    },
+    "82": {
+      "issue": "Dịch '江湖' thành 'Lâu la giang hồ' là sai nghĩa. Giang hồ ở đây chỉ người từng trải trong giang hồ.",
+      "suggestion": "Giang hồ càng từng trải, gan càng nhỏ."
+    }
+  }
+}

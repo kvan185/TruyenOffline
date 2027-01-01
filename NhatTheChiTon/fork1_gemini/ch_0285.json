@@ -1,0 +1,109 @@
+{
+  "id": 285,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 25,
+  "flagged": {
+    "7": {
+      "issue": "Câu \"Lời nói có lý\" lậm cấu trúc Hán Việt, tiếng Việt tự nhiên hơn là \"Nói rất có lý\" hoặc \"Có lý lắm\".",
+      "suggestion": "Nói rất có lý."
+    },
+    "16": {
+      "issue": "Dùng từ \"nhãn quang\" hơi trang trọng và cứng so với văn cảnh thông thường của tiểu thuyết, dùng \"ánh mắt\" tự nhiên hơn.; Cụm \"đồng类\" dịch thành \"đồng loại\" nghe giống động vật, với đồ vật nên dùng \"cùng loại\" hoặc \"tương tự\".",
+      "suggestion": "Bỗng nhiên, ánh mắt hắn dồn vào một món đồ gỗ, luôn cảm thấy nó có chút đặc biệt, khác với những món cùng loại."
+    },
+    "23": {
+      "issue": "Tên riêng '蒋踏波' không khớp với các dòng sau (đã dịch là Tưởng Thạp Ba, nhưng ở câu 24-25 lại dịch là Tưởng Đạp Ba). Cần thống nhất.",
+      "suggestion": "Tên riêng đã định dạng là Tưởng Đạp Ba"
+    },
+    "24": {
+      "issue": "Cụm '变天击地大法反噬' dịch là 'phản kháng' là chưa chuẩn thuật ngữ võ hiệp, phải là 'phản phệ'. Cụm '蒋横川的堂弟' bị dịch thành 'Đồ con của Tưởng Hoành Xuyên' là sai hoàn toàn nghĩa (堂弟 là đường đệ / em họ).",
+      "suggestion": "suýt bị Biến Thiên Kích Địa Đại Pháp phản phệ, thật là Tưởng Đạp Ba! Bị người ta giá họa, còn dùng cái chết của hắn để giá họa cho chính Tưởng Đạp Ba! Đường đệ của Tưởng Hoành Xuyên!"
+    },
+    "25": {
+      "issue": "Các câu văn bị cắt cụt dấu chấm giữa câu gốc, dẫn đến dịch tiếng Việt bị đứt mạch ngữ pháp: 'nó chỉ bị sòng bạc giữ lại. Đã gom đủ bạc ra về...', 'bí mật thuê trọ. Ở gần...'.",
+      "suggestion": "tại sao Tưởng Hoành Xuyên đến Mạo Lăng, hắn chỉ bị sòng bạc giữ lại mà đã gom đủ bạc ra về, nguyên vẹn không thiếu; rõ ràng Tưởng Hoành Xuyên bí mật thuê trọ ở gần nơi Tưởng Thạp Ba cư ngụ, vì sao vẫn bị kẻ đứng sau phát hiện ở thời khắc then chốt rồi dẫn dụ đi..."
+    },
+    "27": {
+      "issue": "Cụm '身穿锦袍' dịch là 'mặc gấm bào' nghe Hán Việt cứng nhắc. Cụm '眉角有一颗不太起眼的瘤子' dịch là 'góc mày có một nốt ruồi' là sai nghĩa, 瘤子 là cái u/bướu chứ không phải nốt ruồi.",
+      "suggestion": "mặc cẩm bào, mang khí thế bề trên, khóe mày có một cái u không mấy nổi bật"
+    },
+    "28": {
+      "issue": "Cụm '炊烟唤晚' dịch là 'khói bếp gọi đêm' lậm văn phong Trung Quốc, chưa thuần Việt.",
+      "suggestion": "khói bếp chiều vương"
+    },
+    "39": {
+      "issue": "Từ '难怪' lặp lại hai lần dịch là 'lạ thật, lạ thật' không sát nghĩa, 难怪 có nghĩa là 'hèn chi' hoặc 'thảo nào'.",
+      "suggestion": "Ta đã cảm thấy quá trùng hợp, thảo nào, thảo nào!"
+    },
+    "40": {
+      "issue": "Thành ngữ '恨铁不成钢' dịch là 'thấy sắt tốt mà không chịu rèn thành thép' chưa sát nghĩa, gốc ý là hận sắt không thành thép (tiếc nuối vì không nên người).",
+      "suggestion": "Đó là nỗi đau đớn và bất lực khi tiếc rèn sắt không thành thép."
+    },
+    "42": {
+      "issue": "Cụm 'đăng ba đích đổ hữu' (踏波的赌友) bị dịch sót/nhầm thành 'bạn cờ bạc của Đại Giang', ở đây Tưởng Trạm Ba (蒋踏波) là bạn cờ bạc.",
+      "suggestion": "Đó là Hương chủ của Đại Giang Bang, Sở Quan, bạn cờ bạc của Đạp Ba."
+    },
+    "44": {
+      "issue": "Dịch nhầm '青绶' thành 'Thanh Thước' và '捕头' thành 'Bộc đầu'.",
+      "suggestion": "Phải mời Thanh Tự hoặc Ngân Chương Bộ đầu, và phải cùng với Đường chủ hoặc Phó đường chủ của phân đường Đại Giang Bang, quang minh chính đại mà đi."
+    },
+    "46": {
+      "issue": "Nhiều lỗi dịch tên chức vụ (Thanh Thước Bộc đầu) và đại từ nhân xưng 'bản thân ta' không hợp văn phong kiếm hiệp, '蒋踏波' dịch nhầm thành 'Tưởng Đại Giang'.",
+      "suggestion": "Điều này khác với việc điều tra Tưởng Đạp Ba. Hắn không có bối cảnh hiển hách, bản thân ta có thân phận Thanh Tự Bộ đầu, sẽ không xảy ra tình trạng bị oan mà không thể rửa sạch. Đây là Hương chủ của Đại Giang Bang, thế lực đỉnh cấp thiên hạ, nói không chừng chúng sẽ nhân cơ hội đó, trước tiên trừ bỏ vài cao thủ Nhân Bảng không thuộc bang hội của mình."
+    },
+    "47": {
+      "issue": "Lỗi dịch tên chức vụ (Đại Thanh Thước -> Thanh Tự đại diện/Đại Bộ đầu) và địa danh/nhân vật (余银章和代青绶 -> Dư Ngân Chương và Đại thanh tự).",
+      "suggestion": "Vừa hay Tưởng Hoành Xuyên nhờ sự việc hôm qua đã có giao tình với Dư Ngân Chương và Thanh Tự đại diện của Lục Phiến Môn Mạo Lăng. Hai người cùng ra cửa, đi qua phố xá phồn hoa, đến trước nha môn. Sau khi kể rõ đầu đuôi sự việc, họ mời được đại diện họ Đại là Đại Thanh Tự."
+    },
+    "48": {
+      "issue": "Lỗi dịch '代青绶' thành 'Đại Thanh Thước'.",
+      "suggestion": "Sau đó, do Thanh Tự đại diện đứng ra, mời được Trần Á Tùng, Phó đường chủ phân đường Mạo Lăng của Đại Giang Bang. Bốn người liên thủ, vội vã đến nhà của Sở Quan."
+    },
+    "49": {
+      "issue": "Lỗi gõ sai chính tả 'gió gió mưa mưa', dịch sai tên nhân vật '代飞代青绶' thành 'Đại Phi Đài Thanh Thú'.",
+      "suggestion": "“Không ngờ có người ở Mạo Lăng làm mưa làm gió, nếu ta biết được kẻ đó là ai, nhất định sẽ cho hắn biết tay!” Thanh Tự đại diện Đại Phi là một vị hảo hán hào sảng, vừa đi vừa lẩm bẩm mắng chửi kẻ đứng sau."
+    },
+    "50": {
+      "issue": "Dịch '代飞' thành 'Đại Phi' và câu 'bạn cho ai bài học rồi' chưa mượt.",
+      "suggestion": "Trần Á Tùng, Phó đường chủ phân đường Mạo Lăng của Đại Giang Bang, cũng là Bán Bộ Ngoại Cảnh, quen biết với Đại Phi, hừ một tiếng: “Mấy tháng trước đã bắt đầu ngầm dậy sóng, ngươi cho ai biết tay nào?”"
+    },
+    "51": {
+      "issue": "Câu 'con thú văn minh trung niên' nghe lủng củng, không thuần Việt.",
+      "suggestion": "Hắn da dẻ trắng trẻo, trông như một tên tri thức trung niên giả nhân giả nghĩa."
+    },
+    "52": {
+      "issue": "Dịch sai '代飞' thành 'Đại Phi'.",
+      "suggestion": "“Chẳng phải là không có manh mối sao?” Đại Phi quay đầu, nhìn Mạnh Kỳ. “Tô thiếu hiệp chẳng lẽ giỏi thuật bói toán, như vậy cũng có thể hỏi ra manh mối? Danh tiếng lừng lẫy quả không hư truyền!”"
+    },
+    "64": {
+      "issue": "Cụm 'đầy đau khổ và căm hận' chưa sát nghĩa '痛恨' (căm hận/hận thấu xương).",
+      "suggestion": "Hắn nhìn Mạnh Kỳ và những người khác với ánh mắt đầy căm hận, thê thiết kêu lên:"
+    },
+    "69": {
+      "issue": "Cụm 'hận hận nói' lậm cấu trúc Hán.",
+      "suggestion": "Đại Phi căm giận nói, Trần Á Tùng và Tưởng Hoành Xuyên cũng lộ vẻ khó hiểu."
+    },
+    "75": {
+      "issue": "Câu 'hắn giống như việc đang làm là điều quan trọng nhất' hơi cứng.",
+      "suggestion": "hắn cứ như việc trong tay là chuyện quan trọng nhất trên đời, hoàn toàn tâm vô tạp niệm tiến hành, mỗi nhát dao hạ xuống như đang khắc họa cuộc đời chính mình."
+    },
+    "82": {
+      "issue": "Lão giả tự nhận mình là 'lão phu nhân' (vợ già) do dịch sai từ 老夫 (lão phu - cách xưng hô của đàn ông lớn tuổi).",
+      "suggestion": "“Nào có, nào có, lão phu ngu độn, đành phải chuyên tâm.” Lão giả tự trào."
+    },
+    "84": {
+      "issue": "Dịch sai tên riêng địa danh '锦水' (Cẩm Thủy) thành 'Thâm Thủy'.",
+      "suggestion": "“Đúng vậy.” Lão giả thở dài, “Một tháng trước đến đây, đợi xem xong Cẩm Thủy Đại Triều, bèn sẽ rời đi.”"
+    },
+    "85": {
+      "issue": "Dịch sai tên riêng địa danh '锦水' (Cẩm Thủy) thành 'Thâm Thủy'.",
+      "suggestion": "“Cẩm Thủy Đại Triều? Lão trượng quả là người phong nhã.” Mạnh Kỳ cười."
+    },
+    "86": {
+      "issue": "Dịch sai tên riêng địa danh '锦水' (Cẩm Thủy) thành 'Thâm Thủy'.",
+      "suggestion": "Thần sắc của lão giả năm mươi tuổi trở nên dịu dàng, nhìn vào tượng gỗ trong tay — bức tượng nữ nhân mặc cung trang: “Thê tử trước khi mất thích nhất Cẩm Thủy Đại Triều, từ khi nàng qua đời, lão phu mỗi năm đều đến đây ngắm triều.”"
+    }
+  }
+}

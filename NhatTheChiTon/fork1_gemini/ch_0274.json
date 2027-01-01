@@ -1,0 +1,121 @@
+{
+  "id": 274,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 28,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sót và cứng nhắc cụm '银章和青绶捕头，有虎豹捕头'",
+      "suggestion": "có Ngân chương và Thanh thụ bổ đầu, có Hổ Báo bổ đầu"
+    },
+    "3": {
+      "issue": "Lọt chữ tiếng Anh 'Maoling' và dịch sai/cứng đoạn sau",
+      "suggestion": "Ngày vui ca hát, thanh xuân bạn nước, Mạo Lăng vốn ổn định phồn hoa lại chiếm giữ thủy l陆 yếu đạo là hang vàng nổi tiếng thiên hạ, sòng bạc Thiên Tự Nhất, mười dặm phồn hoa..."
+    },
+    "5": {
+      "issue": "Lỗi chính tả 'phách đao phủ kiếm'",
+      "suggestion": "bối đao cõng kiếm"
+    },
+    "6": {
+      "issue": "Dịch sai chữ '介于' (nhúng tay vào / nhúng chàm / bước vào)",
+      "suggestion": "đã định lấy thân phận cuồng đao Tô Mạnh mà quang minh chính đại nhúng tay vào vũng nước đục Mạo Lăng"
+    },
+    "8": {
+      "issue": "Dùng từ 'huyết nhiệt' nghe cứng và lậm Hán",
+      "suggestion": "vừa trang trọng, lại vừa sục sôi nhiệt huyết"
+    },
+    "9": {
+      "issue": "Dấu chấm sai vị trí thành dấu chấm câu giữa câu 'Họ một người ở trước. bốn người nghỉ ngơi'",
+      "suggestion": "Họ một người ở trước, bốn người nghỉ ngơi"
+    },
+    "14": {
+      "issue": "Dịch 'tú tài' chưa chuẩn trong văn cảnh võ hiệp",
+      "suggestion": "Nam bắc tuấn tài, dừng bước trước cửa uổng làm hảo hán."
+    },
+    "16": {
+      "issue": "Dùng chữ Hán-Việt 'với tâm thái xem náo nhiệt mà quan sát' chưa mượt",
+      "suggestion": "với tâm thế hóng chuyện đứng xem."
+    },
+    "18": {
+      "issue": "Dịch '以拙胜巧' là lấy trù thắng xảo nghe rất khó hiểu",
+      "suggestion": "lấy vụ về khéo, lấy chậm thắng nhanh."
+    },
+    "20": {
+      "issue": "Câu '甄选好汉。' bị tách rời thành một câu cụt ngủn.",
+      "suggestion": "Tuyển chọn hảo hán."
+    },
+    "21": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp: 'Đối mặt với một đao thế đại lực trầm kia. Kiếm khách trường kiếm hoành phong...'",
+      "suggestion": "Đối mặt với một đao thế đại lực trầm kia, kiếm khách hoành kiếm gạt ngang, keng một tiếng, hắn lùi lại một bước..."
+    },
+    "22": {
+      "issue": "Cụm 'bất khu tiểu tiết' giữ nguyên âm Hán Việt nghe cứng nhắc.",
+      "suggestion": "vẫn phóng khoáng hào sảng, không câu nệ tiểu tiết..."
+    },
+    "23": {
+      "issue": "Thiếu từ phía sau 'trực thủ hạ'.",
+      "suggestion": "đâm thẳng vào nách."
+    },
+    "24": {
+      "issue": "Lỗi lọt tiếng Trung/cấu trúc Hán 'cải vi hoành tảo' và dịch thô 'huýt sáo'.",
+      "suggestion": "Đột nhiên, trường đao đổi thành quét ngang, kình phong gào thét, thổi khiến mặt kiếm khách đau rát."
+    },
+    "25": {
+      "issue": "Lỗi cấu trúc Hán 'trước khi bị người ta eo trảm'.",
+      "suggestion": "Hắn mà tiếp tục tấn công, e rằng chưa kịp chạm vào mục tiêu đã bị chém ngang lưng, đành phải cưỡng ép thu kiếm đỡ đòn."
+    },
+    "26": {
+      "issue": "Lỗi lọt tiếng Trung 'Giao kích chi thanh thanh duyệt'.",
+      "suggestion": "Tiếng va chạm lanh lảnh, trường kiếm của kiếm khách tuột khỏi tay, rơi xuống đất."
+    },
+    "30": {
+      "issue": "Dịch nhầm 'chủ sàn' (楼主 là lầu chủ của Anh Hùng Lâu ở câu 20).",
+      "suggestion": "Lý do hắn đồng ý trông cổng cho lầu chủ là để luyện đao..."
+    },
+    "31": {
+      "issue": "Lỗi giữ nguyên Hán Việt: 'đao phủ lưng, kiếm đeo sau, mặc hắc sắc kình trang, buộc anh hùng khăn, bất quản thực lực thế nào, bán tương quả thực cực kỳ xuất sắc.'",
+      "suggestion": "đeo đao vác kiếm sau lưng, mặc kình trang màu đen, thắt khăn anh hùng, không cần biết thực lực thế nào, ngoại hình quả thực cực kỳ xuất sắc."
+    },
+    "37": {
+      "issue": "Lỗi lọt tiếng Trung giữ nguyên Hán Việt: 'tay lực gia trọng', 'từ chi bất cung, toàn lực nhi vi'.",
+      "suggestion": "Lực tay tăng mạnh, đối phương đã phối hợp như vậy, hắn đương nhiên không khách khí, dốc toàn lực ra tay."
+    },
+    "38": {
+      "issue": "Dịch sai từ '刀鞘' (vỏ đao) thành 'đao thoi'.",
+      "suggestion": "Trường đao chém trúng vỏ đao, phát ra tiếng trầm đục."
+    },
+    "61": {
+      "issue": "Dịch thoát ý quá đà, làm mất nghĩa gốc 'Hào khí, bá đạo'",
+      "suggestion": "“Thật cương mãnh, thật bá đạo!”"
+    },
+    "66": {
+      "issue": "Dùng từ 'thoáng đãng' không phù hợp với ngoại hình nam tử võ hiệp, '长枪背在身后' dịch thiếu chính xác; Lỗi chính tả tên riêng 'Chiêu Tử Long'",
+      "suggestion": "Triệu Tử Long"
+    },
+    "69": {
+      "issue": "Cụm '天小而地缩' dịch chưa thoát nghĩa, 'khí lưu sinh cơ' lủng củng",
+      "suggestion": "Mạnh Kỳ dường như hoàn toàn không hay biết, vẫn là một đao chém thẳng từ trên xuống, hút sạch mọi khí lưu sinh cơ, không gian như thu hẹp lại, đao thế cương mãnh bá đạo, so với lúc nãy còn mang theo khí thế kinh khủng như thiên phạt, đè nén khiến tâm thần người ta run rẩy."
+    },
+    "74": {
+      "issue": "Cụm '打开孟奇' dịch chưa mượt trong văn cảnh đánh nhau",
+      "suggestion": "Nếu sớm hơn một phần, Cao Đông Lâu hẳn có thể hoành thương gạt văng Mạnh Kỳ, nếu chậm hơn một phần thì không thể né tránh, thời cơ nắm bắt vô cùng chuẩn xác!"
+    },
+    "79": {
+      "issue": "Lặp từ 'trên lưng'",
+      "suggestion": "“Mang đao vác kiếm, chẳng lẽ là ‘Cuồng Đao’ Tô Mạnh?”"
+    },
+    "81": {
+      "issue": "Dịch nhầm biệt hiệu ‘狂刀’ (Cuồng Đao) thành ‘Kiểm Dao’.",
+      "suggestion": "Đổi ‘Kiểm Dao’ thành ‘Cuồng Đao’."
+    },
+    "84": {
+      "issue": "Dùng từ hiện đại 'top hai mươi' trong văn phong võ hiệp.",
+      "suggestion": "Đổi thành 'hai mươi vị trí đầu' hoặc 'top hai mươi' -> 'top hai mươi' (nếu giữ nguyên, nhưng nên dùng 'top hai mươi hạng đầu')."
+    },
+    "85": {
+      "issue": "Dùng từ hiện đại 'top mười' và thiếu động từ trong câu 'là ứng viên'.",
+      "suggestion": "Đổi thành 'mười hạng đầu' và sửa lại 'là ứng viên nặng ký'."
+    }
+  }
+}

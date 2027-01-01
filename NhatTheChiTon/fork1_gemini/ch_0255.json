@@ -1,0 +1,77 @@
+{
+  "id": 255,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'phát khó' là từ Hán Việt gượng ép, không thông dụng trong ngữ cảnh này.",
+      "suggestion": "Đổi thành 'ra tay' hoặc 'bùng nổ'."
+    },
+    "9": {
+      "issue": "Từ 'khí huyết' không khớp với chữ '气息' (khí tức/hơi thở). Cụm 'vừa khi hắn lướt qua' ở câu sau hơi lủng củng.",
+      "suggestion": "Đổi 'ẩn giấu khí huyết' thành 'ẩn giấu khí tức'; đoạn đầu câu sau có thể dịch là 'Hắn vừa lướt qua, chạm phải yêu khí...' cho mượt."
+    },
+    "11": {
+      "issue": "Lỗi dịch sai '赤霞' (xích hà - mây đỏ/ánh đỏ) thành 'xích hạc' (chim hạc đỏ).",
+      "suggestion": "Đổi 'xích hạc' thành 'ánh đỏ' hoặc 'xích hà'."
+    },
+    "13": {
+      "issue": "Lỗi dịch sai '玫霞带开' (mân hà đái khai - dải mây đỏ gạt ra/làm lệch đi) thành 'mai hạc dẫn đi'. Từ '玫霞' tiếp tục bị nhầm thành hạc ở đây.",
+      "suggestion": "Đổi 'mai hạc' thành 'mân hà' hoặc 'ánh mây hồng'."
+    },
+    "15": {
+      "issue": "Ngắt câu bị đứt đoạn vô lý: 'né tránh mặt trước, rồi dùng mai hạc gợn dẫn đi. Thật sự nguy hiểm!'",
+      "suggestion": "Nối lại thành: '...thì một quyền vừa rồi đã không bị Tề Chính Ngôn né tránh chính diện rồi dùng ánh mây hồng làm chệch đi, thật sự nguy hiểm!'"
+    },
+    "20": {
+      "issue": "Cụm 'nhét đầy một mũi gió' dịch từ '灌了一鼻子的风' nghe rất cứng và chưa thuận tai tiếng Việt.",
+      "suggestion": "tựa hồ như bị gió thốc ngập cả mũi."
+    },
+    "22": {
+      "issue": "'mười phần chết chín phần sống' dịch ngược nghĩa của '十死无生' (mười phần chết không có đường sống).",
+      "suggestion": "nếu rơi xuống thì chắc chắn phải chết."
+    },
+    "27": {
+      "issue": "Cụm 'quan hệ với mình cũng chẳng còn mấy liên quan' lủng củng và thừa từ.",
+      "suggestion": "chẳng còn liên quan gì đến bản thân nữa"
+    },
+    "33": {
+      "issue": "'佛祖净土' (Phật Tổ tịnh thổ) bị dịch ngược thứ tự thành 'Tịnh Xứ Phật Tổ'.",
+      "suggestion": "đá ở tịnh thổ của Phật Tổ"
+    },
+    "37": {
+      "issue": "'chủ nhân quá khứ của hắn' cấu trúc hơi lậm văn phong Trung.",
+      "suggestion": "chủ nhân cũ của hắn"
+    },
+    "44": {
+      "issue": "Câu '现在引怪可比等下引怪强' dịch lặp từ và chưa mượt phong cách võ hiệp.",
+      "suggestion": "Bây giờ dụ quái vẫn tốt hơn là để đến lát nữa. Nếu đi sâu hơn nữa, biết đâu sẽ chạm trán yêu vương cấp La Hán!"
+    },
+    "46": {
+      "issue": "Tên kỹ năng '玫霞荡' dịch thành 'Mai Hạc Đãng' là sai âm Hán Việt (玫 là Mân/Mai, 霞 là Hà, 荡 là Đãng).",
+      "suggestion": "lại không có “Bạch Vân Yên” và “Mân Hà Đãng”"
+    },
+    "53": {
+      "issue": "Cụm '内成循环' dịch là 'nội thành tuần hoàn' nghe rất cứng và tối nghĩa.",
+      "suggestion": "nhờ cửu khiếu đồng khai, nội lực tuần hoàn không dứt, hắn có thể bế khí rất lâu."
+    },
+    "59": {
+      "issue": "Câu '一介散修' dịch là 'người tu hành lẻ loi' chưa sát nghĩa, trong tiên hiệp thường dùng tán tu.",
+      "suggestion": "Bản thân ta đường đường là một tán tu, vô môn vô phái, khổ sở giãy giụa, trải qua bao gian nan mới đi đến được bước này, có tên trên Nhân Bảng, được thiên hạ ca tụng, sao có thể bỏ mạng nơi đây?"
+    },
+    "60": {
+      "issue": "Câu 'Điều này sao có thể cam tâm?' chưa hoàn chỉnh nghĩa, lậm cấu trúc Hán. '这让自己怎么甘心？' ý là 'Làm sao hắn có thể cam tâm chịu đựng như vậy?' hoặc 'Sự tình này khiến hắn làm sao cam tâm?'",
+      "suggestion": "Làm sao hắn có thể cam tâm tình nguyện như vậy?"
+    },
+    "66": {
+      "issue": "Cụm 'như đang ỉu xìu' dịch từ '情人的撒娇' (làm nũng của người tình) bị lệch nghĩa và mất đi sắc thái văn học.",
+      "suggestion": "mềm nhũn như tiếng nũng nịu của tình nhân."
+    },
+    "68": {
+      "issue": "Thiếu sót giới từ chỉ vị trí '扑倒了罗胜衣身上' -> đè lên người La Thắng Y.",
+      "suggestion": "lao đến đè lên người La Thắng Y"
+    }
+  }
+}

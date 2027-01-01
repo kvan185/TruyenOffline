@@ -1,0 +1,117 @@
+{
+  "id": 279,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'thược' trong 'Tử Ngọ xuất thược' là sai chính tả, nguyên văn tiếng Trung là 出鞘 (xuất khiêu/rút vỏ).",
+      "suggestion": "Tử Ngọ xuất khiêu"
+    },
+    "3": {
+      "issue": "Cụm 'một vết chéo chém' dịch cứng và lủng củng.",
+      "suggestion": "chém một đường chéo"
+    },
+    "8": {
+      "issue": "Cụm 'cận thân nhục bạc' lậm Hán Việt (đấu tay đôi/cận chiến thịt chọi thịt).",
+      "suggestion": "cận chiến nhục bác"
+    },
+    "10": {
+      "issue": "Câu 'sao có thể giữ ý thủ?' chưa thoát nghĩa 'nào có chuyện nương tay/giữ lại thực lực'.",
+      "suggestion": "sao có thể nương tay?"
+    },
+    "14": {
+      "issue": "'Dạ đột nhiên trở nên u ám' thiếu danh từ chỉ thời gian hoặc chủ ngữ.",
+      "suggestion": "Đêm đột nhiên trở nên u ám"
+    },
+    "19": {
+      "issue": "Cụm 'long xà lôi quang' dịch đảo trật tự hoặc chưa mượt (雷光巨龙: cự long lôi quang).",
+      "suggestion": "cự long lôi quang"
+    },
+    "20": {
+      "issue": "Dịch 'long tử lôi' là ngược cấu trúc Hán Việt (lôi cuồng long/rồng sấm sét). Trong ngữ cảnh võ hiệp, 'từng con long tử lôi cuồng bạo' nghe cứng và lủng củng.",
+      "suggestion": "từng con rồng sấm cuồng bạo"
+    },
+    "21": {
+      "issue": "Cụm 'cây ấm' do dịch máy từ '暖树' (noãn thụ: cây cối ở nơi ấm áp/đón nắng ấm).",
+      "suggestion": "cây cối bên thềm"
+    },
+    "25": {
+      "issue": "Lặp lại lỗi 'long tử lôi' từ câu 20.",
+      "suggestion": "Chín con rồng sấm cuồng bạo"
+    },
+    "26": {
+      "issue": "Từ 'tự mãn' trong tiếng Việt mang sắc thái tiêu cực (kiêu ngạo, tự đắc), trong khi '怡然自得' ở đây là thảnh thơi, tự tại.",
+      "suggestion": "vẻ mặt thảnh thơi tự tại"
+    },
+    "27": {
+      "issue": "Cụm 'phỏng theo cây sinh' và 'sơn lâm dạ túc đồ' giữ nguyên cấu trúc Hán Việt lỏng lẻo, chưa thuần Việt.",
+      "suggestion": "hoặc mô phỏng cây cỏ sinh trưởng, nhìn qua có vẻ non nớt, nhưng mỗi cử động đều tràn ngập vẻ đẹp tự nhiên, dường như trong gang tấc phác họa nên một bức tranh sơn lâm ngủ đêm"
+    },
+    "35": {
+      "issue": "Lỗi đánh máy/dịch thô 'phải chưởng' và 'toàn lực mà vi'.",
+      "suggestion": "Hắn vung chưởng đánh ra, đánh ngang vào trường đao, tung toàn lực, hoàn toàn không giữ lại."
+    },
+    "36": {
+      "issue": "Lỗi gõ chữ 'phải chưởng' thay vì 'hữu chưởng' (tay phải).",
+      "suggestion": "Trong tầm mắt Mạnh Kỳ, bàn tay phải của Tưởng Hoành Xuyên trở nên cực lớn"
+    },
+    "39": {
+      "issue": "Câu kết hơi lủng củng do dịch sát chữ đoạn 'nhưng vô thường bản thân thường tại pháp lý'.",
+      "suggestion": "mang theo vài phần đạo lý tang thương biến đổi, thế sự vô thường, mà sự vô thường ấy lại chính là quy luật hằng thường."
+    },
+    "40": {
+      "issue": "Dùng 'Ngón thức chỉ' lủng củng và thừa chữ; '流水泊泊。一下干瘪' dịch 'Nước chảy lách cách, trong chớp mắt đã khô héo' chưa chuẩn nghĩa bồng bềnh nước chảy và xẹp xuống.",
+      "suggestion": "Ngón trỏ của Tưởng Hoành Xuyên điểm trúng mặt bên của Tử Điện Cự Luân, nó lập tức giống như một cái túi nước bị ai chọc thủng, nước chảy ào ào, xẹp lép ngay tức khắc."
+    },
+    "42": {
+      "issue": "Cụm 'tuyệt học chót tay' nghe không tự nhiên.",
+      "suggestion": "Tuyệt học tủ của Tưởng Hoành Xuyên..."
+    },
+    "44": {
+      "issue": "'怡然褪去' dịch thành 'vẻ ung dung tự tại đã hoàn toàn phai nhạt' chưa chính xác nghĩa của từ '怡然' (vẻ thản nhiên/tươi tỉnh).",
+      "suggestion": "Tưởng Hoành Xuyên hộc máu tươi, lùi liên tiếp ba bước, mỗi bước đều giẫm ra vết chân sâu thẳm, sắc mặt tái nhợt, vẻ thản nhiên rút sạch, không còn duy trì nổi trạng thái tự nhiên chân thú và thiên nhân hợp nhất."
+    },
+    "47": {
+      "issue": "'một đao dứt lực' chưa thoát nghĩa của '竭尽全力的一刀' (một đao dốc hết sức lực).",
+      "suggestion": "...nhưng một đao dốc hết sức lực ấy cuối cùng cũng đổi lấy được sinh cơ, nhân cơ hội Tưởng Hoành Xuyên lùi lại..."
+    },
+    "50": {
+      "issue": "'lực tay' không hay, và 'đập vào ngực của Mạnh Kỳ' sai với bản gốc '背心' (lưng/sau lưng).",
+      "suggestion": "Tay phải vừa đánh ra, tay trái đã bồi tiếp, hai luồng chưởng lực nhấp nhô như sóng biển, sóng sau đè sóng trước, cuồn cuộn dồn dập, tốc độ nhanh đến mức khó tưởng tượng, trong chớp mắt vượt qua hư không, đánh trúng sau lưng Mạnh Kỳ."
+    },
+    "53": {
+      "issue": "'xua lui hắn ra' là dịch sai ý '将自己甩掉' (hất văng/cắt đuôi chính mình).",
+      "suggestion": "...nhưng không ngờ Mạnh Kỳ lại có thể mượn lực tăng tốc thân pháp, chớp mắt đã cắt đuôi được mình..."
+    },
+    "54": {
+      "issue": "'Một tiếng ầm ầm' sai với từ '扑通' (tỏm - tiếng nhảy xuống nước).",
+      "suggestion": "Một tiếng tõm vang lên, trong sông hoàn toàn tĩnh lặng."
+    },
+    "57": {
+      "issue": "Câu '这就如居筑观锦，不废河水万古长流' dịch thoát ý thành 'Điều này giống như ở nhà ngắm cảnh...' là hiểu sai điển tích 'Cư Trúc quan cẩm' (居筑观锦).",
+      "suggestion": "Cảnh tượng này giống như người ở Cư Trúc ngắm gấm vóc, không làm tổn hại đến dòng nước sông chảy vạn cổ."
+    },
+    "60": {
+      "issue": "Bản dịch tự thêm chi tiết 'bèn chèo xuồng' không có trong nguyên tác (CN chỉ viết là 'bèn áp sát lại', không có xuồng).",
+      "suggestion": "Lúc này, hắn phát hiện trên sông có một con thuyền lớn đang neo đậu, bèn áp sát lại, bám vào khe hở giữa các tấm ván thuyền, nấp trong bóng râm khuất ánh sáng, nuốt đan dược, vừa trốn tránh vừa điều tức."
+    },
+    "64": {
+      "issue": "Nguyên tác là gõ vào ván thuyền, không phải gõ cửa.",
+      "suggestion": "Bỗng nhiên, từ phía tấm ván thuyền mà Mạnh Kỳ đang tựa lưng có tiếng gõ vang lên!"
+    },
+    "65": {
+      "issue": "Dùng từ 'phản thủ' lậm cấu trúc Hán.",
+      "suggestion": "Đồng tử hắn hơi co lại, trở tay liền nắm chặt Luân Hồi Phù, sau đó nín thở tập trung tinh thần, chờ đợi diễn biến tiếp theo."
+    },
+    "69": {
+      "issue": "Dùng 'nghiến răng' không sát nghĩa với '呲牙咧齿' (nhe răng trợn mắt / nhăn nhó).",
+      "suggestion": "Thật là khó hiểu... Mạnh Kỳ nhăn nhó nghĩ thầm."
+    },
+    "72": {
+      "issue": "Lỗi chính tả ký tự '著'.",
+      "suggestion": "“Không biết nên xưng hô thế nào?” Mạnh Kỳ cố gắng trì hoãn thời gian."
+    }
+  }
+}

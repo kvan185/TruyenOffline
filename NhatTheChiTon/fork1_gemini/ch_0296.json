@@ -1,0 +1,105 @@
+{
+  "id": 296,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 24,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'đạp theo' nghe cứng và không tự nhiên trong tiếng Việt khi diễn tả bước đi trên ánh sáng ban mai.",
+      "suggestion": "Trời vừa hửng sáng, Mạnh Kỳ rảo bước trong ánh bình minh, hít thở bầu không khí trong lành, thong dong tiến vào Mai Lăng thành."
+    },
+    "5": {
+      "issue": "'Biệt lai vô ngượng' là lỗi gõ sai chính tả chữ 'ương' thành 'ượng', đồng thời cụm này Hán Việt hoàn toàn, nên dịch thoáng nghĩa chào hỏi.",
+      "suggestion": "Mặt trời dần cao, trời càng sáng, lão giả cuối cùng cũng tạc xong một tác phẩm gỗ, ngẩng đầu nhìn Mạnh Kỳ, hơi sững sờ: 'Tiểu ca, dạo này vẫn khỏe chứ?'"
+    },
+    "6": {
+      "issue": "Câu hỏi 'hắn nhìn ra thực tế mình đã qua ba tháng?' cú pháp hơi lủng củng và khó hiểu.",
+      "suggestion": "Đây là lời chào hỏi của người lâu ngày không gặp, Mạnh Kỳ nghe xong khựng lại, vừa kinh ngạc vừa khó hiểu, chẳng lẽ thời gian thực tế hắn đã trải qua ở thế giới khác là ba tháng rồi sao?"
+    },
+    "10": {
+      "issue": "Cụm 'đã khao khát/hứng thú', 'cám ơn' hoặc 'đáng quan tâm', từ 'đã khao khát' viết sai chính tả thành 'đã khao khát' (gốc là 感兴趣 - gǎn xìngqù: hứng thú).",
+      "suggestion": "Nếu phỏng đoán về thân phận lão giả của mình không sai, kiếm pháp hẳn là thứ khiến ông ta hứng thú, mà mình cũng không phải vô duyên vô cớ lân la tới..."
+    },
+    "13": {
+      "issue": "Đoạn dịch bị rối nghĩa và lạm dụng văn phong Hán Việt nặng: 'Người lão', 'tách tâm', 'Khiếu thiên không bằng người' (天赋不如人 - Thiên phú không bằng người nhưng dịch nhầm thành Khiếu thiên).",
+      "suggestion": "Lão giả lắc đầu, tự chế nhạo: 'Ta vốn ngốc nghếch, làm việc gì cũng không thể phân tâm, người khác có thể luyện rất nhiều chiêu kiếm cùng một lúc, còn ta chỉ có thể luyện một chiêu đến mức cực kỳ thuần thục, đưa tay là dùng được, rồi mới không bị nhiễu loạn mà luyện chiêu tiếp theo, nếu không sẽ bị trước quên sau, cả hai chiêu đều không học được. Những việc khác ta cũng vậy. Thiên phú không bằng người, thì chỉ có thể dùng sự chuyên tâm, nỗ lực và khổ luyện để bù đắp, ngoài ra không còn cách nào khác.'"
+    },
+    "15": {
+      "issue": "Dấu chấm sai vị trí giữa câu ('Lúc này. Mạnh Kỳ'), cùng với dấu phẩy lủng củng cuối câu.",
+      "suggestion": "Mãi đến lúc này, Mạnh Kỳ mới phát hiện có thanh kiếm này. Trước đó hắn hoàn toàn bỏ qua mọi thứ xung quanh lão giả, chỉ đắm chìm vào sự tập trung của ông, nghĩ lại thì thấy khá ngạc nhiên."
+    },
+    "19": {
+      "issue": "Cụm 'thứ nuôi dưỡng ở hậu thiên' lậm cấu trúc Hán Việt, nghe cứng nhắc.",
+      "suggestion": "'Sự chuyên tâm, nỗ lực và khổ luyện là do hậu thiên rèn giũa.' Lão giả nói xong lại cầm dao tạc và khối gỗ lên."
+    },
+    "32": {
+      "issue": "Sai họ nhân vật. Mạnh Kỳ đang giả danh là Tô Tử Viễn nhưng bản dịch lại gọi là Sở công tử.",
+      "suggestion": "Đổi 'Sở công tử' thành 'Tô công tử'."
+    },
+    "36": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Sai họ nhân vật. Bản dịch dịch '苏公子' thành 'Sở công tử'.",
+      "suggestion": "Đổi 'Sở công tử' thành 'Tô công tử'."
+    },
+    "41": {
+      "issue": "Dùng từ 'tựa hồ một kẻ thợ săn' hơi gượng gạo cấu trúc.",
+      "suggestion": "Ánh mắt Tưởng Hoành Xuyên thâm trầm, tựa như thợ săn."
+    },
+    "45": {
+      "issue": "Lỗi dịch '掌刑堂' thành 'Xưởng Hình' (phải là Chưởng Hình Đường hoặc đường chủ Chưởng Hình Đường).",
+      "suggestion": "Du Thiếu Huy, em vợ của Đường chủ Chưởng Hình Đường Đại Giang Bang, “Thiết Diện Vô Tư” Diệp Đào Quang..."
+    },
+    "46": {
+      "issue": "Cụm 'thêm không ít tự tin' nghe văn phong hơi lủng củng.",
+      "suggestion": "Tô công tử dường như tăng thêm không ít tự tin."
+    },
+    "49": {
+      "issue": "Dùng từ 'bất nhẫn' (chỉ lòng trắc ẩn/thương xót) sai nghĩa với từ 'không kiên nhẫn/sốt ruột' (不耐).",
+      "suggestion": "Nhìn Tưởng Hoành Xuyên bên cạnh khí định thần nhàn, không hề có chút sốt ruột vì phải chờ đợi..."
+    },
+    "51": {
+      "issue": "Thành ngữ '抬轿轿子人抬人' (kiệu người nâng người) dịch sót và lặp.",
+      "suggestion": "Tưởng huynh, chúng ta đừng có khách sáo tung hô nhau nữa."
+    },
+    "55": {
+      "issue": "Dùng 'bang chủ' cho chủ sòng bạc là không chuẩn, nguyên tác dùng '坊主' (phường chủ/chủ phường).",
+      "suggestion": "“Du Phường chủ…” Tưởng Hoành Xuyên dùng danh xưng phường chủ để gọi Du Thiếu Huy, vì hắn là chủ nhân của sòng bạc."
+    },
+    "57": {
+      "issue": "Dữ kiện gốc '眼睛看也不看孟奇两人' (mắt nhìn cũng không nhìn Mạnh Kỳ hai người) nhưng bản dịch thành 'nhìn Mạnh Kỳ và hai người' (tổng cộng 3 người).",
+      "suggestion": "Hắn cắt ngang lời Tưởng Hoành Xuyên, mắt chẳng thèm nhìn Mạnh Kỳ và người nọ: “Có chuyện gì?”"
+    },
+    "60": {
+      "issue": "Thêm cụm 'cùng đồng bạn' không có trong bản gốc, đồng thời Mạnh Kỳ đi cùng Tưởng Hoành Xuyên nên dùng số nhiều cho phù hợp.",
+      "suggestion": "“Ta vì sao phải nói cho các ngươi biết?” Du Thiếu Huy vẫn không buồn liếc mắt nhìn Mạnh Kỳ hai người."
+    },
+    "61": {
+      "issue": "Lậm cấu trúc Hán 'nhất kiến bất đắc' và đại từ xưng hô lộn xộn ('các hạ' chuyển thành 'các ngươi').",
+      "suggestion": "“Ta học võ không có thiên phú, ghét nhất là thiếu niên anh tài. Các ngươi đều là bậc đứng đầu Nhân Bảng, ta càng nhìn càng thấy ngứa mắt. Hay là thế này, các ngươi giao thủ với thuộc hạ của ta, biểu diễn võ công cho ta xem. Nếu đánh làm ta vừa ý, ta sẽ cân nhắc có nói cho các ngươi biết hay không.”"
+    },
+    "62": {
+      "issue": "Lỗi dịch tên riêng và danh xưng: 'Chủ xưởng du' sai cấu trúc, nên giữ nguyên 'Phường chủ' như các câu sau.",
+      "suggestion": "“Du Phường chủ, chúng ta không phải kép hát…”"
+    },
+    "63": {
+      "issue": "Từ 'du nhiên' giữ nguyên âm Hán Việt nghe hơi cứng.",
+      "suggestion": "Hắn bước lên một bước, thần tình thản nhiên nhìn Du Thiếu Huy: “Du Phường chủ, không biết ngươi muốn phái vị thuộc hạ nào?”"
+    },
+    "65": {
+      "issue": "Thiếu sót dấu ngoặc kép ở cuối câu thoại của Du Thiếu Huy.",
+      "suggestion": "Du Thiếu Huy cười ha hả, vẻ đắc ý, chỉ vào tên cao gầy bên cạnh: “Quỷ Ảnh Tử Đinh Hiểu Phong, tuy chưa từng có tên trên Nhân Bảng, nhưng hiện tại chỉ cách nửa bước là khai mở sinh tử huyền quan, chỉ cần ngươi có thể……”"
+    },
+    "67": {
+      "issue": "Từ 'ngã sấp xuống' (扑倒) chưa chính xác trong ngữ cảnh lao tới tấn công, và 'vết kiếm' dùng từ chưa mượt.",
+      "suggestion": "Lúc này, Đinh Hiểu Phong mới nhào tới trước mặt hắn, rốt cuộc vẫn chậm nửa bước. Trường kiếm của một cao thủ khác bên cạnh bộc phát cương khí, cưỡng ép chuyển hướng, lướt qua mặt Mạnh Kỳ bay thẳng vào bức tường đối diện, để lại một vết kiếm."
+    },
+    "68": {
+      "issue": "Dịch thoát ý đoạn '咫尺之内，你命由我不由你' cho đậm chất võ hiệp.",
+      "suggestion": "“Du Phường chủ, chúng ta không phải kép hát.” Mạnh Kỳ cười híp mắt nhìn Du Thiếu Huy: “Trong tấc vuông, sinh tử của ngươi nằm trong tay ta.”"
+    }
+  }
+}

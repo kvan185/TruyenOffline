@@ -1,0 +1,93 @@
+{
+  "id": 295,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 1,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'chính thất mộ thất' lặp từ và nghe rất thô, văn phong Hán Việt nặng nề.",
+      "suggestion": "chính điện lăng mộ hoặc chủ mộ thất"
+    },
+    "5": {
+      "issue": "Lỗi nhảy ngôi đại từ 'Nếu ngươi muốn tìm đường ra', trong khi ngữ cảnh văn bản đang kể ngôi thứ ba (Họ liếc nhìn nhau...).",
+      "suggestion": "Nếu tìm đường đi ra, gặp trường hợp thứ nhất..."
+    },
+    "7": {
+      "issue": "Từ 'hân hãn' dùng sai nghĩa trong tiếng Việt (hân hãn thường chỉ sự hung hãn, dữ tợn hoặc không phù hợp để miêu tả trụ quang).",
+      "suggestion": "mờ ảo / óng ánh / rực rỡ"
+    },
+    "12": {
+      "issue": "Cụm từ 'hậu sợ' là từ Hán Việt chưa được Việt hóa hoàn toàn trong ngữ cảnh này, nghe cứng.",
+      "suggestion": "sợ hãi / bàng hoàng"
+    },
+    "17": {
+      "issue": "Tương tự câu 12, 'bình phục nỗi hậu sợ' nghe lủng củng và không tự nhiên.",
+      "suggestion": "vượt qua nỗi sợ sau khi bị ác quỷ ám"
+    },
+    "19": {
+      "issue": "Cụm 'hít hít răng' không phải là cách diễn đạt quen thuộc của hành động 'zuo zuo ya hua zi' (hít hà xuýt xoa vì đau hoặc tiếc nuối).",
+      "suggestion": "hít một hơi lạnh / chép miệng"
+    },
+    "21": {
+      "issue": "Cụm từ 'những kẻ sống chết' dịch từ '活死人' (hoạt tử nhân/thây ma) chưa chuẩn xác trong văn cảnh võ hiệp, và 'hoàng Cương' sai tên riêng (黃岗)",
+      "suggestion": "Đổi 'những kẻ sống chết như Hoàng Cương' thành 'những thây ma như Hoàng Cương'."
+    },
+    "26": {
+      "issue": "Cụm từ 'đang cho chiêu' chưa mượt và Hán Việt trong ngữ cảnh tỉ thí võ công.",
+      "suggestion": "Đổi 'hắn đang cho chiêu' thành 'hắn đang nhường chiêu' hoặc 'hắn đang luyện chiêu'."
+    },
+    "29": {
+      "issue": "Từ '雷痕' dịch thành 'Lôi Hồn' là sai nghĩa với bản gốc (vết sét / dấu sét / Lôi Ngân), cần tra lại bản dịch cố định trong truyện (hoặc dịch là Vết Sét/Lôi Ngân).",
+      "suggestion": "Đổi 'Lôi Hồn' thành 'Vết Sét' hoặc 'Lôi Ngân'."
+    },
+    "33": {
+      "issue": "Tương tự câu 29, '雷痕' bị dịch nhầm thành 'Lôi Hồn'.",
+      "suggestion": "Đổi 'Lôi Hồn' thành 'Vết Sét' hoặc 'Lôi Ngân'."
+    },
+    "34": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Câu 'Mọi người bạn một câu tôi một câu' lậm cấu trúc convert.",
+      "suggestion": "Đổi thành 'Mỗi người một câu, ngươi một lời ta một tiếng'."
+    },
+    "37": {
+      "issue": "Cụm 'trực giác vô danh' nghe rất cứng và tối nghĩa.",
+      "suggestion": "Đổi 'trực giác vô danh' thành 'trực giác khó tả' hoặc 'giác quan kỳ lạ'."
+    },
+    "43": {
+      "issue": "Dùng từ 'thiện công' viết thường không đồng nhất với các câu khác và nguyên tác.",
+      "suggestion": "Đổi 'thiện công' thành 'Thiện Công'."
+    },
+    "44": {
+      "issue": "Cụm 'mây biến gió lạ' nghe cứng và lậm Hán, dịch thoát ý hơn sẽ mượt mà hơn.",
+      "suggestion": "Đổi 'mây biến gió lạ' thành 'tình hình phức tạp, biến số khó lường'."
+    },
+    "48": {
+      "issue": "Dấu chấm bị đặt nhầm thành dấu câu ngắt giữa câu 'Hơn nữa. Nếu không có...'.",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'Hơn nữa, nếu không có...'"
+    },
+    "51": {
+      "issue": "Dùng từ 'thiện công' viết thường không đồng nhất.",
+      "suggestion": "Đổi 'thiện công' thành 'Thiện Công'."
+    },
+    "55": {
+      "issue": "Dịch từ '辟谷' (tịch cốc) thành 'kiêng cữ không' là chưa chuẩn xác trong văn cảnh tu tiên/võ hiệp.",
+      "suggestion": "Đổi 'kiêng cữ không' thành 'tịch cốc không' hoặc 'tuyệt thực tích cốc không'."
+    },
+    "61": {
+      "issue": "Dịch '自身佛性' thành 'Phật tính trong thân' nghe thô và cứng.",
+      "suggestion": "chính là bản tính Phật của chính mình"
+    },
+    "62": {
+      "issue": "Cụm 'đặc điểm duy nhất của linh hồn' lậm văn phong convert/chưa mượt.",
+      "suggestion": "đặc điểm độc nhất vô nhị của linh hồn"
+    },
+    "67": {
+      "issue": "Dịch '照见自身佛性' thành 'chiếu thấy Phật tính trong thân' chưa chuẩn ngữ pháp tiên hiệp.",
+      "suggestion": "soi thấu bản tính Phật của chính mình"
+    },
+    "71": {
+      "issue": "Lỗi chính tả '锲和' (khế hợp) bị dịch thành 'hòa hợp', trong tiếng Việt từ chuẩn là 'khế hợp'.",
+      "suggestion": "khế hợp"
+    }
+  }
+}

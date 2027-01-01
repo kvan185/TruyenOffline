@@ -1,0 +1,105 @@
+{
+  "id": 287,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "3": {
+      "issue": "Câu văn Hán Việt nặng nề, lạm dụng cấu trúc 'không thể không'",
+      "suggestion": "nhưng bọn chúng dựa vào chút chấn động trên mặt đất, sao lại không phát hiện có người đến đây chứ, thế là đã ẩn nấp đi!"
+    },
+    "5": {
+      "issue": "Dùng sai từ Hán Việt 'khi cơ lập đoán'",
+      "suggestion": "quyết đoán ra tay"
+    },
+    "7": {
+      "issue": "Cụm từ 'cứng đấm' sai ngữ pháp và tối nghĩa",
+      "suggestion": "đành phải cứng rắn đón đỡ gậy tày ngang"
+    },
+    "8": {
+      "issue": "Lỗi đánh máy tên nhân vật (Kiêu Phi) và văn phong lủng củng 'hơn Mạnh Kỳ đáng được trọng trọng'",
+      "suggestion": "Trong lòng Khâu Phi, thoạt nhìn thì Tưởng Hoành Xuyên đang ở trạng thái thiên nhân hợp nhất rõ ràng đáng chú ý hơn Mạnh Kỳ, thế nên hắn ra tay không chút lưu tình."
+    },
+    "9": {
+      "issue": "Dùng từ 'thương hại' thay vì sát thương, cấu trúc câu lủng củng",
+      "suggestion": "Bán Bộ Ngoại Cảnh kém cỏi, hiện tượng thiên địa dấy lên không hòa hợp đủ với bản thân, chỉ có thể mượn chúng để gây nhiễu loạn chút ít kẻ địch, hoặc gia tăng sát thương..."
+    },
+    "10": {
+      "issue": "Ngắt câu cụt lủn (dấu chấm sai vị trí), 'vừa vặn, hình thành tường gió'",
+      "suggestion": "mà lại vừa khéo tạo thành một bức tường gió, bù đắp sơ hở của chiêu thức..."
+    },
+    "11": {
+      "issue": "Dấu chấm sai vị trí sau 'cây gậy dài khác'",
+      "suggestion": "Gậy tày ngang đánh xuống từ trên đỉnh đầu, không giống như những cây gậy dài khác vốn uy vũ trầm trọng, ngược lại vô cùng nhẹ nhàng bay lượn."
+    },
+    "12": {
+      "issue": "Từ 'dật nhiên' ít dùng, câu sau ngắt quãng bởi dấu chấm kỳ lạ",
+      "suggestion": "Trong tiếng gió vù vù, mặt Tưởng Hoành Xuyên hiện vẻ thản nhiên, tự đắc, hoàn toàn phớt lờ bức tường gió đang áp sát, tựa như bản thân hắn chính là một cơn gió, là một phần của môi trường, thuận theo gió mà động, nhẹ tựa tờ giấy mỏng."
+    },
+    "13": {
+      "issue": "Cụm 'dòm ngó' không phù hợp với cảnh luận bàn võ học/pháp lý",
+      "suggestion": "mỗi ấn pháp đều hàm chứa một thứ pháp lý nhất định, biến hóa khôn lường, khó lòng nắm bắt."
+    },
+    "16": {
+      "issue": "Dùng dấu chấm câu giữa câu phức",
+      "suggestion": "Đối mặt với một Khâu Phi không phải dạng Bán Bộ Ngoại Cảnh tầm thường, Tưởng Hoành Xuyên ngay từ đầu đã dốc hết sức lực!"
+    },
+    "18": {
+      "issue": "Ngắt câu cụt lủn ở 'cao nhìn xuống'",
+      "suggestion": "đệ tử áo trắng tung người nhảy lên trái với lẽ thường, từ trên cao nhìn xuống, song chưởng vỗ ra khiến khí lưu sụp đổ..."
+    },
+    "19": {
+      "issue": "Dấu chấm sai vị trí sau 'bước tới một bước'",
+      "suggestion": "Đệ tử áo đen bước lên một bước, tay trái hoành trước ngực, tay phải nhẹ nhàng vỗ ra..."
+    },
+    "40": {
+      "issue": "Hồn Bản Hồn Hóa dịch sai từ 何本何化 (Hà bản hà hóa: Bản chất gì, chuyển hóa thế nào)",
+      "suggestion": "Đổi thành “Âm Dương Tam Hợp, Bản chất gì, chuyển hóa thế nào?”"
+    },
+    "43": {
+      "issue": "Đại Thiên Hành Phạt lạm dụng cấu trúc Hán, không mượt",
+      "suggestion": "Đổi thành “uy thế thay trời hành phạt”"
+    },
+    "44": {
+      "issue": "tiêu tan ý chí sấm sét đáng sợ nhất của khí đao; gió khí lậm Hán và chưa mượt",
+      "suggestion": "Đổi thành “hóa giải ý lôi đình đáng sợ nhất của đao khí; tiếp đó từ tử chuyển sinh, chân khí và luồng khí bùng nổ dữ dội.”"
+    },
+    "46": {
+      "issue": "vết dao đen nhẻm, hoặc bùn đất chưa chuẩn văn phong võ hiệp",
+      "suggestion": "Đổi thành “vết đao cháy đen, hoặc bùn đất bị hất tung”"
+    },
+    "48": {
+      "issue": "Gió thanh tiêu tán chưa sát nghĩa",
+      "suggestion": "Đổi thành “Tiếng gió tiêu tan”"
+    },
+    "51": {
+      "issue": "Chưởng gậy giao phong, lỗi chính tả 'giao phong' thay vì giao kích/va chạm, và 'phản thân' giữ nguyên Hán Việt",
+      "suggestion": "Đổi thành “Chưởng và gậy va chạm”"
+    },
+    "52": {
+      "issue": "dương dương tự đắc dịch sai từ 扬长而去 (dương trường nhi khứ: nghễnh ngãng bỏ đi / hiên ngang rời đi)",
+      "suggestion": "Đổi thành “nghênh ngang rời đi”"
+    },
+    "55": {
+      "issue": "đồng thuận một chưởng đánh về phía đối phương chưa mượt",
+      "suggestion": "Đổi thành “ngầm hiểu ý nhau, đồng thời tung một chưởng đánh về phía đối phương.”"
+    },
+    "61": {
+      "issue": "Câu dịch bị sai nghĩa đoạn '两名九窍的核心弟子重新控制后不敢再在自己面前使用', nguyên văn là hai đệ tử cốt lõi (của Sinh Tử Vô Thường Tông) sau khi thoát khỏi sự khống chế (hoặc sau khi bản thân Mạnh Kỳ thu hồi lại Biến Thiên Kích Địa) thì không dám dùng lại trước mặt hắn nữa.",
+      "suggestion": "Hắn từng một lần mất kiểm soát, hai tên đệ tử cốt lõi sau khi lấy lại tỉnh táo liền không dám dùng chiêu đó trước mặt hắn nữa."
+    },
+    "64": {
+      "issue": "Câu '正该如此' dịch thành 'Chính đáng như vậy' là sai nghĩa, phải là 'Nên như thế' hoặc 'Đáng thế'.",
+      "suggestion": "Tưởng Hoành Xuyên tán đồng: “Nên như vậy.”"
+    },
+    "65": {
+      "issue": "Lỗi dịch tên riêng chức vụ: '青绶捕头' ở đây dịch là Thanh Thước là không đúng màu sắc (Thanh Thụ/Thanh Thụ Bộ Đầu). Tuy nhiên nếu xét theo hệ thống Lục Phiến Môn, '青绶' là Thanh Thụ.",
+      "suggestion": "Lúc này trời vừa hửng sáng, hai người vội vã đến Lục Phiến Môn, tình cờ gặp được Thanh Thụ bộ đầu Đại Phi."
+    },
+    "67": {
+      "issue": "Câu '孟奇油然冒出了一个想法：假死脱身，不牵连家族！' ở đây chủ thể là Khâu Phi chứ không phải Mạnh Kỳ, bản dịch lầm lẫn chủ ngữ.",
+      "suggestion": "Trong đầu Khâu Phi bỗng nảy ra một ý nghĩ: Giả chết để thoát thân, không liên lụy gia tộc!"
+    }
+  }
+}

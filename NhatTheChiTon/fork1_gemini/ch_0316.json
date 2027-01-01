@@ -1,0 +1,133 @@
+{
+  "id": 316,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 31,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề chương dịch thiếu chữ, 'Cung Hô' chưa chuẩn nghĩa của 'Cung Hậu' (chờ đón từ xa/đợi tiếp đón).",
+      "suggestion": "Chương 167: Cung Hậu"
+    },
+    "2": {
+      "issue": "Cụm 'huyết bồn đại khẩu' giữ nguyên Hán Việt nghe cứng và khó hiểu trong ngữ cảnh văn học.",
+      "suggestion": "Dao khí hóa thành một con rồng điện dài, trong chớp mắt đã lao đến trước mặt Vương Tư Viễn, ánh bạc cuồn cuộn, tựa như cái miệng máu to lớn."
+    },
+    "3": {
+      "issue": "Từ 'cơ nhục' là từ mượn tiếng Trung, tiếng Việt văn học thường dùng 'cơ bắp'.",
+      "suggestion": "Ánh mắt của Nguyễn Dao Quang và Vương Bất Trì đều hơi ngưng đọng, bởi vì bọn họ cũng không ngờ tới biến hóa này, chân khí lưu động và phản ứng cơ bắp của Vương Tư Viễn có thể lừa được bọn họ thì không sao, nhưng từ bao giờ 'Cuồng Dao' Tô Mạnh cũng làm được?"
+    },
+    "4": {
+      "issue": "Cấu trúc 'hắc ám u u, hắc bạch bất phân kiếm khí' lậm văn phong Hán Việt, lộn xộn vị trí bổ ngữ.",
+      "suggestion": "Tam Tư Kiếm đột ngột bắn ra một đạo kiếm khí u ám, trắng đen lẫn lộn."
+    },
+    "10": {
+      "issue": "Cụm 'hữu cảm vô cảm' dịch sát nghĩa đen tiếng Trung nhưng không thuận tai tiếng Việt.",
+      "suggestion": "Nhưng Mạnh Kỳ mơ hồ cảm nhận được, kiếm khí nhanh hơn một sát na..."
+    },
+    "12": {
+      "issue": "Từ 'bẻ mặt' là lỗi gõ hoặc dịch sai từ 'băng trước mặt/căng mặt'.",
+      "suggestion": "Mạnh Kỳ nghiến răng, căng mặt, thân thể hơi nghiêng..."
+    },
+    "13": {
+      "issue": "Dùng dấu chấm ngắt câu lủng củng trong đoạn.",
+      "suggestion": "Đột nhiên, thân thể Vương Tư Viễn hóa thành tàn ảnh, Tam Tư Kiếm mãnh liệt hất lên, kiếm khí chuyển hướng, lập tức kéo theo Thiên Chi Thương."
+    },
+    "15": {
+      "issue": "Dấu chấm lạc lõng sau chữ 'Tất cả những điều này'.",
+      "suggestion": "Tất cả những điều này, nếu sai một ly đi một dặm, nhưng cuối cùng vẫn kết thúc trong kịch tính..."
+    },
+    "18": {
+      "issue": "Cụm 'tương kích chi thời. Hư hư đàng đàng' giữ nguyên văn phong cổ văn Trung Quốc bị cứng và ngắt câu sai.",
+      "suggestion": "Lúc va chạm, hư hư thực thực, nhẹ nhàng đã bị kéo hất lên."
+    },
+    "21": {
+      "issue": "Giữ nguyên cụm Hán Việt 'bình phác trực thuật', 'Thần tại kiếm tiên', 'Vãn nhược Thiên Ngoại Phi Tiên' làm câu văn cứng nhắc, lậm văn phong convert.",
+      "suggestion": "Thẳng thắn trực diện. Thần ở trước kiếm. Tựa như Thiên Ngoại Phi Tiên."
+    },
+    "22": {
+      "issue": "Dùng 'thân mình' chưa tự nhiên bằng 'thân thể'.",
+      "suggestion": "cố gắng chống đỡ thân thể, đâm ra Tử Ngọ."
+    },
+    "23": {
+      "issue": "Cụm 'Biến Thiên Kích Địa Đại Pháp tu vi sâu thêm' lậm cấu trúc Hán ngược thứ tự.",
+      "suggestion": "tu vi Biến Thiên Kích Địa Đại Pháp thâm hậu hơn"
+    },
+    "25": {
+      "issue": "Lỗi chính tả 'thác tĩnh' (phải là thạch tĩnh hoặc giữ nguyên ý tâm như nước lặng), và 'đôi mắt không sóng' lậm Hán.",
+      "suggestion": "tâm như nước lặng, ánh mắt không gợn sóng"
+    },
+    "26": {
+      "issue": "Giữ nguyên từ Hán Việt 'phi di', 'nhanh nhược bôn lôi', 'vãn nhược một trường mộng cảnh' làm mất chất văn học.",
+      "suggestion": "Kiếm quang phiêu dật, nhanh như gió cuốn sét đánh, đẹp tựa một giấc mộng."
+    },
+    "27": {
+      "issue": "Để nguyên văn Hán Việt 'Mộng vị tỉnh, kiếm dĩ chí'.",
+      "suggestion": "Mộng chưa tỉnh, kiếm đã đến."
+    },
+    "29": {
+      "issue": "Các cụm 'chậm nhất sát na', 'phong vân cổ đàng', 'cưỡng hành' lậm nặng tiếng Trung.",
+      "suggestion": "chậm đi một thoáng, mây gió cuồn cuộn, định dùng thực lực cưỡng ép tách hai người ra."
+    },
+    "30": {
+      "issue": "Lỗi dịch thô 'mục kích ngốc', 'sở kiến', 'dĩ tận', 'khi phẫn'.",
+      "suggestion": "Khâu Phi ngây người trợn mắt, không dám tin vào cảnh trước mắt, hắn tưởng biến hóa đã hết, không ngờ vẫn còn một lớp che đậy nữa!"
+    },
+    "31": {
+      "issue": "Từ 'mến mộ' không phù hợp ngữ cảnh Giang Chỉ Vi nhìn Mạnh Kỳ xuất chiêu thành công.",
+      "suggestion": "Giang Chỉ Vi khóe môi cong lên, rất hài lòng với màn thể hiện của Mạnh Kỳ"
+    },
+    "32": {
+      "issue": "Dùng 'như lướt sóng nhẹ, bỗng dứt khoát trượt ra, nhưng ánh kiếm... khống chế không thể thoát' lủng củng, sai nghĩa.",
+      "suggestion": "như giẫm lên Lăng Bát Việp, bỗng nhiên trượt đi, thế nhưng kiếm quang của Mạnh Kỳ đã ở trong tấc gang, khó lòng thoát khỏi sự khóa chặt!"
+    },
+    "34": {
+      "issue": "Để nguyên văn Hán Việt dày đặc: 'hướng sau', 'kiếm bích vi tiêm', 'kiếm tiêm vi bích', 'cận kháp hổ khẩu', 'trường xà quá động', 'vụ khí', 'tứ vi tại nội', 'vân chưng vụ tập', 'bất khả phân minh'.",
+      "suggestion": "Không phải biến mất, mà là lật ngược ra sau, lấy đốc kiếm làm đầu nhọn, lấy mũi kiếm làm chuôi, dán chặt vào hổ khẩu, giống như rắn dài chui hang, cuốn theo sương mù dày đặc, bao trùm cả bốn bề vào trong, mây tuôn sương tụ, nhìn không rõ ràng."
+    },
+    "35": {
+      "issue": "Lậm Hán Việt: 'vụ khí hậu trọng', 'hủ ám', 'phù quang ư vụ biểu', 'cảnh trạng như ma tự huyễn'.",
+      "suggestion": "Trong làn sương dày, kiếm quang đẹp đến mức không thể tả xiết tựa như một dạo cầu vồng, chiếu sáng chốn u ám, lấp lánh trên mặt sương, cảnh tượng vừa ma mị vừa huyển ảo."
+    },
+    "36": {
+      "issue": "Lỗi dịch thô: 'Vụ khí đột địa tiêu tán', 'niết chưởng kiếm tiêm', 'đê tại hầu lũng chi tiền', 'đâm chưởng hắc bạch lưu chuyển, chiếu hình cổ phác'.",
+      "suggestion": "Sương mù chợt tan đi, bầu trời bỗng chốc sáng tỏ, Vương Tư Viễn dùng hai ngón kẹp lấy mũi kiếm, đốc kiếm tì ngay trước cổ họng, trên đó đâm ngập thanh Tử Ngọ với hắc bạch lưu chuyển, kiểu dáng cổ phác."
+    },
+    "37": {
+      "issue": "Dùng 'Bất quản như thế' là văn Trung Quốc dịch thẳng.",
+      "suggestion": "Dù sao đi nữa, cuối cùng cũng đỡ được..."
+    },
+    "38": {
+      "issue": "Tương tự câu 37.",
+      "suggestion": "Dù sao đi nữa, cuối cùng cũng bức được hắn phải hồi phòng!"
+    },
+    "39": {
+      "issue": "Lậm Hán Việt: 'nhãn giác ẩn hữu huyết chỉ', 'hỉ duyệt', 'thấu đạm đạm kích động'.",
+      "suggestion": "“Chín chiêu, nhường nhau.” Khóe mắt Mạnh Kỳ thoắt hiện tơ máu, thần sắc vui mừng, phảng phất sự kích động nhè nhẹ."
+    },
+    "68": {
+      "issue": "Tên sách '《东阳青书》' ở đoạn [68] bị dịch lệch thành 'Đông Dương Thanh Thư', trong khi ở đoạn [66] và [69] dịch là 'Đông Hoa Thanh Thư' (hoặc ngược lại, cần đồng nhất theo từ điển là Đông Hoa Thanh Thư hoặc bản dịch nhất quán).",
+      "suggestion": "Đổi 'Đông Dương Thanh Thư' thành 'Đông Hoa Thanh Thư'."
+    },
+    "71": {
+      "issue": "Từ '老钟头' (lão Chung Đầu) bị dịch lỏng thành 'lão đầu', làm mất tên riêng/biệt danh của nhân vật.",
+      "suggestion": "Đổi 'lão đầu' thành 'lão Chung Đầu'."
+    },
+    "74": {
+      "issue": "Cụm '老钟头的“尸体”' dịch là 'xác chết của lão Chung Đầu', nhưng đoạn trên lại dùng 'lão Chung Đầu'.",
+      "suggestion": "Giữ nguyên 'lão Chung Đầu' cho đồng bộ."
+    },
+    "76": {
+      "issue": "Từ '老钟头' bị dịch thành 'lão đầu'.",
+      "suggestion": "Đổi 'lão đầu' thành 'lão Chung Đầu'."
+    },
+    "80": {
+      "issue": "Cụm 'tương ứng pháp môn' lậm cấu trúc Hán Việt.",
+      "suggestion": "nếu không có pháp môn tương ứng"
+    },
+    "89": {
+      "issue": "Cụm 'trong lòng khắc khoái' sai nghĩa và cứng nhắc; 'dùng mưu kế ngay vào nước, nhờ nước lánh trond xa' chưa thoát ý của 'tương kế tựu kế, lao thẳng xuống nước, mượn nước trốn đi'.",
+      "suggestion": "Tưởng Hoành Xuyên thầm kêu tệ, giữa không trung chuyển động khó khăn, định tương kế tựu kế lao thẳng xuống nước, mượn nước trốn đi xa."
+    }
+  }
+}

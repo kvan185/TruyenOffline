@@ -1,0 +1,93 @@
+{
+  "id": 268,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "0": {
+      "issue": "Nơi công môn dịch là 'nơi công môn' nghe cứng nhắc, 'công môn' trong võ hiệp thường chỉ nha môn, cửa quan.",
+      "suggestion": "Đây là nơi công môn"
+    },
+    "1": {
+      "issue": "Từ '僵尸' dịch là 'thi thể' làm mất đi bản chất cương thi (xác sống/cương thi) trong bối cảnh đạo sĩ趕尸 (đuổi thi).",
+      "suggestion": "Hành động này thành công khiến Diêu Tinh Lưu và Lý Sung quên mất bên ngoài cửa là một con cương thi, nỗi sợ hãi được giảm đi đáng kể, thần tình kinh ngạc, gương mặt hơi co rúm."
+    },
+    "2": {
+      "issue": "Từ '不约' trong ngữ cảnh này là tiếng lóng/câu hỏi từ chối 'Không hẹn à?', dịch là 'Bất ược' là sai nghĩa hoàn toàn.",
+      "suggestion": "\"Không hẹn là thứ gì?\""
+    },
+    "3": {
+      "issue": "Từ '缓慢悠长' dịch là 'chậm rãi dài dòng' không hợp ngữ cảnh âm thanh/tiếng gõ cửa.",
+      "suggestion": "Cốc cốc cốc, tiếng gõ cửa lại vang lên, không gấp gáp như trước, chậm rãi kéo dài, tỏ ra rất lịch sự."
+    },
+    "7": {
+      "issue": "Dịch '僵尸' thành 'thi thể' không khớp ngữ cảnh phía trên là赶尸 (đuổi thi) và cương thi.",
+      "suggestion": "Phù, Diêu tiểu quỷ và lão Lý đầu đồng loạt thở phào nhẹ nhõm, hóa ra là người đuổi thi, không phải ác quỷ cương thi!"
+    },
+    "8": {
+      "issue": "Cụm '大而化之' dịch là 'đại khái' là sai nghĩa, từ này chỉ thái độ cẩu thả, qua loa, đại khái.",
+      "suggestion": "Có người nào đó luôn cẩu thả như vậy sao? Gặp tình huống ngoài dự kiến không trước tiên ẩn nấp, mà lại qua loa mở cửa?"
+    },
+    "10": {
+      "issue": "Từ '驱尸棍' nên dịch là gậy điều khiển thi thể hoặc gậy đuổi thi thay vì 'đuổi thi côn'; '搬山印' là bảo vật, dịch là 'một phiến Ban Sơn Ấn' sai loại từ (phiến dùng cho lá/tấm).",
+      "suggestion": "Hắn lại kéo mở cổng viện, bên ngoài đứng ba bóng người, người đi trước là nam tử trẻ tuổi hơn hai mươi, nhưng da dẻ u ám, gò má khô gầy, ngũ quan còn khá, nhưng âm trầm đáng sợ, hắn khoác áo đen, tay cầm gậy đuổi thi, đầu đội mũ đen chóp nhọn, thắt lưng treo một sợi dây đen, đầu kia của dây treo một枚 Ban Sơn Ấn."
+    },
+    "13": {
+      "issue": "Câu văn bị cắt cụt dấu chấm sai ngữ pháp tiếng Việt: 'ước chừng là tứ khiếu bình thường. Chỉ cần không sợ...'",
+      "suggestion": "Bên phải nam tử trẻ tuổi là con cương thi vừa nãy, lưỡi thè ra khỏi miệng, treo đến cổ họng, nhảy nhót tưng tưng nhưng không mang lại cảm giác nguy hiểm. Mạnh Kỳ ước chừng nó chỉ cỡ tứ khiếu bình thường, chỉ cần không sợ, khí huyết dương cương là đều có thể trừ khử."
+    },
+    "14": {
+      "issue": "Lỗi ngắt câu và dịch nghĩa: 'chưa một lần giơ tay; nên khiến người ta xao lòng' rất lủng củng.",
+      "suggestion": "Bên trái nam tử trẻ là một người trung niên, mặt trắng xám, hơi thở yếu ớt, nửa người nửa ma, nhưng đứng đó như nửa tháp sắt, uy nghi sừng sững, tự có một vẻ khí thế lẫm liệt, chưa cần động thủ đã khiến người ta tâm phục khẩu phục."
+    },
+    "18": {
+      "issue": "Lỗi dịch từ '并不普通阴鬼尸类般惧火' - 'không giống như loại âm quỷ thi thể bình thường'.",
+      "suggestion": "Người đuổi thi gật đầu âm trầm, đi theo bên cạnh Mạnh Kỳ, ngồi xuống bên đống lửa. Trung niên đại thúc và cương thi thì hầu lập bên cạnh hắn, không hề sợ lửa như các loại âm quỷ thi thể bình thường."
+    },
+    "19": {
+      "issue": "Từ '大大咧咧' dịch là 'đại khái' là sai nghĩa, từ này chỉ sự vô tư, nghênh ngang, phóng khoáng.",
+      "suggestion": "“Hắn rốt cuộc là người sống hay người chết……” Mạnh Kỳ cũng nghênh ngang ngồi xuống sưởi lửa, trong lòng lẩm bẩm, với thực lực của hắn, vậy mà không nhìn ra sống chết của trung niên đại thúc!"
+    },
+    "21": {
+      "issue": "Cụm từ \"giống nhau\" ở vế \"cho rằng bọn họ cũng giống nhau\" diễn đạt chưa lột tả hết ý \"xem bọn họ là một loại (người vô tích sự/bình thường)\", nghe hơi ngô nghê.",
+      "suggestion": "Hắn dường như cho rằng bọn họ cũng cá mè một lứa, không đáng để hắn lãng phí thời gian."
+    },
+    "25": {
+      "issue": "Lỗi chính tả \"đại gia\" thay vì \"đại tiểu thư\" hoặc \"tiểu thư\". Nguyên tác \"大家闺秀\" nghĩa là tiểu thư khuê các (con nhà gia thế).",
+      "suggestion": "Nàng có dung mạo thanh tú, tựa như tiểu thư khuê các, thiếu phu nhân thế gia, áo đỏ, váy đỏ, giày đỏ, đỏ rực như một ngọn đuốc, soi sáng tâm can mọi người, chính là \"Hồng Tô Thủ\" Tiêu Nguyệt!"
+    },
+    "26": {
+      "issue": "Thiếu từ bổ nghĩa cho hành động \"tỏ ra\", câu tiếng Việt bị cụt ý.",
+      "suggestion": "Mạnh Kỳ tỏ ra mọi chuyện là đương nhiên, không hề ngạc nhiên trước sự xuất hiện của Tiêu Nguyệt."
+    },
+    "34": {
+      "issue": "Thiếu động từ \"thấy\" hoặc \"gặp\" trước \"nếu bị các cô nương trong lầu của ta thấy\".",
+      "suggestion": "\"Tiểu Tô bổ đầu thật chu đáo, chậc, dung mạo xinh đẹp này, nụ cười này, nếu bị các cô nương trong lầu của ta bắt gặp, chắc sẽ nuốt sống ngươi mất.\""
+    },
+    "37": {
+      "issue": "Câu văn bị đứt quãng đoạn tả đôi tay, thiếu vị ngữ cho chủ ngữ \"đôi tay trắng nõn...\".",
+      "suggestion": "Sau khi ngồi xuống, Tiêu Nguyệt cũng chẳng thèm nhìn Mạnh Kỳ, giả vờ sưởi ấm, đôi tay trắng nõn với mười ngón thon dài đưa ra, toát lên sức hút khó tả."
+    },
+    "38": {
+      "issue": "Dịch sai từ \"阁下\" (Các hạ). \"Hạ tọa\" là từ dùng cho tăng ni Phật giáo, ở đây kẻ đuổi xác là giang hồ nên dùng \"Các hạ\".",
+      "suggestion": "Thấy kẻ đuổi xác không hề động đậy, nàng ho một tiếng, như thể đang nói với khoảng không trước mặt: \"Không biết các hạ đang tìm gì?\""
+    },
+    "47": {
+      "issue": "Câu dịch lậm cấu trúc Hán (ngươi muốn làm gì, phải trước hết...) và dùng đại từ 'ngươi' khi CN dùng số nhiều '你们'",
+      "suggestion": "“Nếu có gì thì phải nói rõ trước, nơi này là hiện trường vụ án, hơn nữa sự việc trọng đại, thuộc quyền quản lý của Lục Phiến Môn chúng ta, tính là chốn công quyền. Các người muốn làm gì, trước tiên phải thỉnh thị ta, được ta phê chuẩn mới được tiến hành. Ví dụ như, các ngươi nếu muốn đánh nhau thì phải ra ngoài, không được làm hỏng hiện trường, không được làm hỏng thi thể.”"
+    },
+    "66": {
+      "issue": "Câu \"Chứ không phải mình đã...\" mang văn phong hiện đại, chưa đúng chất võ hiệp.",
+      "suggestion": "Lẽ nào ta đã trúng đạo của thây ma, bị tà khí nhập thân rồi sao?"
+    },
+    "67": {
+      "issue": "Lỗi chính tả \"该\" dịch thành \"giai\" hoặc \"từ\", bản dịch dùng \"từ đâm chuyển thành chém\" nhưng chữ Hán là \"gai\" (该: nên/hợp lại). Ở đây ý là chuyển từ đâm sang chém.",
+      "suggestion": "Mà trường kiếm của Mạnh Kỳ đổi đâm thành chém, lại lần nữa chém về phía dải lụa."
+    },
+    "73": {
+      "issue": "Từ \"ngồi trực tiếp xuống\" hoặc \"ngồi bệt xuống\" nhưng bản dịch \"ngồi trực tiếp xuống\" chưa mượt.",
+      "suggestion": "Sau khi lùi thêm một bước, chân Tiêu Nguyệt đột nhiên vấp, cả người ngồi bệt xuống, hóa ra là đã lùi đến mép bậc thềm."
+    }
+  }
+}

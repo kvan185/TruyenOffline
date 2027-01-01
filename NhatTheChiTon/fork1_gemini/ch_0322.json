@@ -1,0 +1,65 @@
+{
+  "id": 322,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'đến đôi mắt tràn đầy kỳ vọng' lặp từ và lậm cấu trúc Hán.",
+      "suggestion": "Đoạn Thụy càng thêm tràn đầy kỳ vọng, mong Mạnh Kỳ..."
+    },
+    "9": {
+      "issue": "Tên chiêu thức '五禽散手' dịch là 'Ngũ Tầm Tán Thủ' là sai Hán Việt, phải là Ngũ Cầm Tán Thủ.",
+      "suggestion": "Hắn bước tới, trái chưởng kéo, phải chưởng đẩy ngang, dùng chiêu thức nhập môn của Tụ Hoa phái là “Ngũ Cầm Tán Thủ”, nhưng thế lực nặng nề..."
+    },
+    "11": {
+      "issue": "Cụm 'vừa vừa' bị cụt nghĩa, '聚华派好得狼狈异常' dịch nhầm '好得' (thành viên giỏi/hảo thủ) thành 'hảo đẹp/tốt'.",
+      "suggestion": "Dù mọi cử chỉ, mọi động tác đều là những chiêu thức bình thường, nhưng khi hắn dùng ra, luôn cho người cảm giác vừa vặn, trở lại nguyên sơ, tinh khiết, mạnh mẽ, khiến bảy, tám hảo thủ của phái Tụ Hóa trở nên bối rối vô cùng."
+    },
+    "14": {
+      "issue": "Nhiều lỗi dịch lố: '名宿' (danh túc/bậc lão thành) dịch thành 'danh tướng', '头' trong đầu mục/bổ khoái dịch thành 'đầu trộm', '八窍、九窍的强者' dịch thành 'khuyết năng', '蚂多堆死象' dịch thành 'mã nhiều'.",
+      "suggestion": "Ngoại trừ Mạnh Kỳ và Tề Chính Ngôn, những bậc lão thành và các bộ đầu còn lại đều kinh ngạc vô cùng; trước đây nghe đồn Đoạn Thụy một mình đánh ra khỏi phái Tụ Hóa, người ta còn cho là tin đồn nhảm. Chỉ là trò cười, phái Tụ Hóa tuy từ ba đời trước bắt đầu, đệ tử đời sau kém đời trước, không còn cao thủ nào xuất hiện, nhưng lạc đà gầy còn lớn hơn ngựa, không có cường giả bát khiếu, cửu khiếu thì cao thủ lục khiếu, thất khiếu vẫn còn một đống, kiến nhiều cắn chết voi, ai ngờ tin đồn lại là thật, Đoạn Thụy luyện võ mới hai ba năm mà đã đáng sợ đến mức này!"
+    },
+    "15": {
+      "issue": "Lỗi dịch tên chức vụ: '王捕头' là Vương bộ đầu lại dịch thành 'Vương bắt đầu'.",
+      "suggestion": "Tri sự Lục Phiến Môn là Vương bộ đầu do trách nhiệm nên lập tức đứng dậy, chân đạp bát quái, áp sát Đoạn Thụy. Hắn mới ở cảnh giới bát khiếu, đối mặt với Đoạn Thụy đã triển lộ thực lực, không dám lơ là chút nào."
+    },
+    "16": {
+      "issue": "Cụm 'Vương bắt đầu' dịch sai tên nhân vật (Vương bộ đầu).",
+      "suggestion": "Đoạn Thụy như sau gáy mọc mắt, Vương bộ đầu vừa mới tới gần, hắn liền tung một cước, đảo kích tử kim quan."
+    },
+    "17": {
+      "issue": "Lỗi tên nhân vật 'Vương bắt đầu'.",
+      "suggestion": "Vương bộ đầu tung chưởng chém chéo vào cổ chân đối phương."
+    },
+    "18": {
+      "issue": "Dấu câu sai giữa câu (dấu chấm thay vì dấu phẩy), '名宿' dịch thành 'danh tướng'.",
+      "suggestion": "Thấy tình thế bất ổn, Sa Vạn Hào, Lâm Bảo Chi, Đậu Vũ Thông ba vị cao thủ danh tiếng lừng lẫy cùng lúc ra tay."
+    },
+    "19": {
+      "issue": "'名宿' (cao thủ/lão thành) dịch thành 'danh tướng' là sai ngữ cảnh võ hiệp.",
+      "suggestion": "Trong đó Lâm Bảo Chi thực lực cao nhất, đã cửu khiếu tề khai, tự trọng thân phận nên hơi chậm lại một bước."
+    },
+    "29": {
+      "issue": "Lỗi dịch cụm 'tay phải nắm đấm đấm ra' lặp từ và nghe rất văn nói thô.",
+      "suggestion": "tay phải đấm ra một quyền"
+    },
+    "34": {
+      "issue": "Cụm 'lực lượng của Đoạn Thụy kỳ lớn, gần như có thể sánh với bản thân khi tu luyện Huyền Công ở tứ khiếu' lậm cấu trúc Hán, chưa mượt.",
+      "suggestion": "sức mạnh của Đoạn Thụy vô cùng lớn, suýt có thể sánh ngang với bản thân lúc luyện huyền công đạt tứ khiếu"
+    },
+    "62": {
+      "issue": "Cụm 'nhận tội làm công, thêm một tay đánh mạnh mẽ' dịch cứng nhắc, lậm cấu trúc Hán.",
+      "suggestion": "Đoạn Thụy lập công chuộc tội, có thêm một trợ thủ đắc lực"
+    },
+    "65": {
+      "issue": "Cụm 'thu giữ vào ngục' dịch sai nghĩa từ 收押入监 (giam giữ vào ngục).",
+      "suggestion": "phải áp giải vào ngục"
+    },
+    "67": {
+      "issue": "Cụm 'đối với sự xử trí này không có ý kiến gì' lậm văn phong Trung Quốc.",
+      "suggestion": "đối với cách xử trí này không có ý kiến gì"
+    }
+  }
+}
