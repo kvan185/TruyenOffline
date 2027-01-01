@@ -66,8 +66,11 @@ export default function HomeNovelShelf({ novels }: HomeNovelShelfProps) {
         <div className="shelf-filter-row">
           <button
             type="button"
-            className={`filter-pill ${statusFilter === 'all' ? 'active' : ''}`}
-            onClick={() => setStatusFilter('all')}
+            className={`filter-pill ${statusFilter === 'all' && !selectedGenreSlug ? 'active' : ''}`}
+            onClick={() => {
+              setStatusFilter('all');
+              setSelectedGenreSlug('');
+            }}
           >
             Tất cả <span className="filter-pill-count">{novels.length}</span>
           </button>
