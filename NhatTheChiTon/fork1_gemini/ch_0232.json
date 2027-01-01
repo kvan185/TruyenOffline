@@ -1,0 +1,69 @@
+{
+  "id": 232,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 8,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '繽紛' trong bản dịch.",
+      "suggestion": "lạc anh繽紛 -> lạc anh rực rỡ / tơi bời"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '霞' trong từ 'phi h霞'.",
+      "suggestion": "phi h霞 -> phi hà"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '霞' trong từ 'sắc h霞'.",
+      "suggestion": "sắc h霞 -> sắc hà"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '淋漓尽致' chưa được dịch.",
+      "suggestion": "thể hiện淋漓尽致 mặt tinh thông -> thể hiện một cách sinh động và triệtデ / thể hiện vô cùng sinh động"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Câu gốc '劲风四溢，席卷四周，带起遍地灰尘，洋洋洒洒。' có từ '洋洋洒洒' tả bụi bay lả tả, từ 'Khinh phong' ở bản dịch không chuẩn bằng kình phong (kình phong = gió mạnh).",
+      "suggestion": "Kình phong tứ tán, cuốn phăng tứ phía, cuốn theo bụi đất mịt mù, bay lả tả khắp nơi."
+    },
+    "43": {
+      "issue": "Bản dịch 'Bùn nước trong ao sen...' lủng củng và Hán việt lộ liễu 'Bùn nước theo tiếng vang mà gợn sóng'.",
+      "suggestion": "Nước đục trong ao sen theo tiếng vang lên dao động, gợn sóng dồn dập."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Cụm 'Trước mười chiêu, hắn chưa mất sắc khí' - chữ 'sắc khí' dịch sai từ '锐气' (nhuệ khí).",
+      "suggestion": "Mười chiêu trước, hắn nhuệ khí chưa mất, chân khí vẫn ở đỉnh phong..."
+    },
+    "60": {
+      "issue": "Lỗi chính tả và ngữ pháp: 'uống say rượu Vạn Hoa' nghe ngược, và 'Mạnh Kỳ giao lưu với Hoàng Tử Sư đầy phong độ' thứ tự Hán Việt hơi cứng.",
+      "suggestion": "Trong gian phòng nhã của họ Vương, Vương Tải nghe Mạnh Kỳ đầy phong độ giao lưu với Hoàng Tử Sư, mấy tên đệ tử họ Vương uống rượu Vạn Hoa đến ngà ngà, thì thầm bàn bạc xem nên đi đâu."
+    },
+    "61": {
+      "issue": "Tên nhân vật Đơn Túy Mây không đồng nhất với các câu sau (Đơn Tú Mi) và Hán Việt của 秀眉 là Tú Mi.",
+      "suggestion": "Chỗ Đơn Tú Mi đứng cách Vương Tải chẳng xa, nhưng trong lòng nàng bỗng dưng sinh ra bất an."
+    },
+    "62": {
+      "issue": "Lỗi dịch thuật: 'vô trọng之物' là vật không trọng lượng, 'phân烟火之气' thiếu từ nửa. 'phần烟火之气' -> nửa phần khí khói lửa.",
+      "suggestion": "Nàng vừa định mở miệng, cánh cửa phòng bỗng bay vút lên, nhẹ tựa vật không trọng lượng. Một thiếu nữ tinh tế, hư không bước vào với môn thu địa thành thốn, ngón tay thon dài không mang chút nửa phần khí khói lửa phàm trần nào, điểm nhẹ lên trán Đơn Tú Mi."
+    },
+    "66": {
+      "issue": "Lỗi dịch thuật cấu trúc đối xứng: '有塌陷，自有漩涡，有鼓胀，一向外...' dịch chưa thoát ý.",
+      "suggestion": "Có sụp lún, ắt có xoáy nước, có phình trướng; một cỗ lực hướng ra ngoài đẩy mấy tên đệ tử họ Vương dạt vào chân tường, trong khi từng sợi tơ vô hình bay lượn tựa như ma trảo quấn chặt lấy Vương Tải."
+    },
+    "69": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Đại từ 'anh ấy' không phù hợp văn phong tiên hiệp cổ trang.",
+      "suggestion": "Khi Cố Tiểu Tang ra tay, hắn xòe năm ngón tay, nhưng cuối cùng vẫn không lập tức hành động."
+    },
+    "70": {
+      "issue": "Đại từ xưng hô lộn xộn ('cô', 'ta') và dùng từ 'thế tử' không chuẩn cho đệ tử gia tộc họ Vương.",
+      "suggestion": "Yêu nữ Đại La hiện thân tuyệt đối không phải vì giết người mà giết người, chắc chắn có mưu đồ cực lớn. Nếu mục tiêu của ả là đệ tử họ Vương, hắn đương nhiên phải ra tay cứu viện; nhưng lúc này có thể đợi thêm một chốc, xem rốt cuộc sẽ xảy ra chuyện gì!"
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Dư dấu ngoặc đơn thừa ở cuối câu tiếng Trung.",
+      "suggestion": "Biểu cảm của Khổng昱 vô cùng lạnh lùng, bên cạnh hắn còn đứng một kẻ khoác áo choàng, thắt lưng thắt một sợi tơ bạc, treo lủng lẳng một viên quan ấn bạc sáng loáng!"
+    }
+  }
+}

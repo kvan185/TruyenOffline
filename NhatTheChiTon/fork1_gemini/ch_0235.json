@@ -1,0 +1,65 @@
+{
+  "id": 235,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 2,
+  "flagged_count": 14,
+  "flagged": {
+    "11": {
+      "issue": "Dấu chấm giữa câu: 'tình báo资源。都比不得'",
+      "suggestion": "Thay dấu chấm thành dấu phẩy: 'tình báo资源, đều so không được'"
+    },
+    "18": {
+      "issue": "Dịch chưa thoát ý '幡然醒悟' (sực tỉnh ngộ, hối cải hoàn lương)",
+      "suggestion": "Đổi 'phật nhiên tỉnh ngộ' thành 'hối cải hoàn lương' hoặc 'sực tỉnh ngộ'"
+    },
+    "20": {
+      "issue": "Dùng 'Hống Dật' thay vì 'Khổng Dật' (孔昱). Chữ 'Khổng' phiên âm Hán-Việt chuẩn là Khổng, không phải Hống.; Dùng 'Bộc Đầu' cho từ 捕头 (bổ đầu). Tên chức dịch của bộ khoái phải dịch là Bổ Đầu.",
+      "suggestion": "Hổ Báo Bổ Đầu tinh anh, mà khả năng lớn hơn là Tri Sự Bổ Đầu, thậm chí Thanh Thụ Bổ Đầu"
+    },
+    "22": {
+      "issue": "Dùng 'Hống công tử' và 'Thanh Thấu' chưa chuẩn. 孟奇 (Mạnh Kỳ) gọi 孔昱 (Khổng Dật) là Khổng Thanh Thụ.",
+      "suggestion": "Khổng Thanh Thụ thịnh ý chân thành"
+    },
+    "24": {
+      "issue": "Dùng 'Hống Dật' thay vì 'Khổng Dật'.",
+      "suggestion": "Khổng Dật không hề bất mãn"
+    },
+    "25": {
+      "issue": "Dùng sai từ 'Cứu Sự Bộc Đầu', 'Bộc Phong Mật Thám' và 'Thanh Thấu'. 纠事捕头 là Củ Sự Bổ Đầu, 捕风密探 là Bổ Phong Mật Thám, 青绶 là Thanh Thụ.",
+      "suggestion": "Củ Sự Bổ Đầu và Bổ Phong Mật Thám, cũng phân chia các giai vị như Tri Sự, Thanh Thụ"
+    },
+    "27": {
+      "issue": "Dùng sai 'Cứu Sự Bộc Đầu', 'Bộc Phong Mật Thám', 'Thần Bộc', 'Tổng Bộc Đầu'.; Dùng 'Hống Dật' thay vì 'Khổng Dật'.",
+      "suggestion": "Khổng Dật khẳng định"
+    },
+    "28": {
+      "issue": "Dùng 'Hống Dật' thay vì 'Khổng Dật'.",
+      "suggestion": "bỗng nghe Khổng Dật cười nói"
+    },
+    "29": {
+      "issue": "Dùng 'Bộc Đầu' thay vì 'Bổ Đầu'.",
+      "suggestion": "vừa có danh hiệu Võ Cử Tử, vừa có thể trực tiếp làm quan, làm Bổ Đầu."
+    },
+    "31": {
+      "issue": "Dùng 'Hống Dật' thay vì 'Khổng Dật'.",
+      "suggestion": "Khổng Dật cười tươi rói"
+    },
+    "35": {
+      "issue": "Dùng 'Hống Dật' thay vì 'Khổng Dật'.",
+      "suggestion": "Khổng Dật không để ý"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '厉 quỷ'",
+      "suggestion": "Lệ quỷ"
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '厉 quỷ'",
+      "suggestion": "lệ quỷ"
+    },
+    "48": {
+      "issue": "Lậm cấu trúc Hán 'Mặt lộ vẻ cười'",
+      "suggestion": "Vương Tải mỉm cười"
+    }
+  }
+}

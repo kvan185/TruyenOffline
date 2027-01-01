@@ -4,7 +4,33 @@
   "title_vi": "Chương 71: Kể chuyện",
   "flagged_count": 16,
   "fixed_count": 16,
-  "qc_issues": [],
+  "qc_issues": [
+    {
+      "id": 3,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 39,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 40,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 56,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 58,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
   "paragraphs": [
     {
       "cn": "第七十一章 讲故事",
@@ -12,7 +38,7 @@
     },
     {
       "cn": "何暮看了孟奇一眼，闷闷道：“苏先生，你嫌我还不够难过吗？而且你看了也不明白。”",
-      "vi": "Hà Mộ liếc nhìn Mạnh Kỳ một cái, âm thầm nói: “Tiên sinh Tô, ngài cho rằng tôi chưa đủ buồn sao? Hơn nữa, ngài nhìn cũng không hiểu được.”"
+      "vi": "Hà Mộ liếc nhìn Mạnh Kỳ một mắt, âm thầm thốt: “Tiên sinh Tô, ngươi cho rằng ta chưa đủ buồn sao? Hơn nữa, ngươi nhìn cũng không hiểu được.”"
     },
     {
       "cn": "他说话的同时，将右手从身后伸出，拾起了地上的木剑，眉头微皱，对自己今日怎么总是输给五师兄异常不解，耿耿于怀，以至憋闷难消。",
@@ -20,7 +46,7 @@
     },
     {
       "cn": "“第一次，我使一招‘沧海千帆’，五师兄应对‘孤帆远影’，在我变招为‘碧海青空’时，他接‘海上明月’，打中了我的手背，他以前没这么高明变招的……”何暮自话自说地舞著剑，描述著今日的比武。",
-      "vi": "Lần đầu tiên, ta dùng chiêu ‘Thương Hải Thiên Bôn’, Ngũ sư huynh đáp lại bằng ‘Cô Bôn Viễn Ảnh’. Khi ta biến chiêu thành ‘Bích Hải Thanh Không’, hắn liền đáp lại bằng ‘Hải Thượng Minh Nguyệt’, đánh trúng mu bàn tay ta. Trước đây hắn chưa từng biến chiêu cao minh đến thế… Hà Mộ vừa múa kiếm vừa tự nói, mô tả trận tỷ võ hôm nay."
+      "vi": "Lần đầu tiên, ta dùng chiêu “Thương Hải Thiên Bôn”, Ngũ sư huynh đáp lại chiêu “Cô Bôn Viễn Ảnh”; khi ta biến chiêu thành “Bích Hải Thanh Không”, hắn đáp chiêu “Hải Thượng Minh Nguyệt”, trúng vào tay sau của ta; trước đây hắn chưa từng biến chiêu tinh vi như vậy… Hà Mộ múa kiếm tự nói, tường thuật trận tỷ võ hôm nay."
     },
     {
       "cn": "他并非重视孟奇的意见，仅仅是抒发内心的耿耿于怀，复盘战斗，找出问题，争取明日取胜，不让馆主师父失望。",
@@ -28,7 +54,7 @@
     },
     {
       "cn": "孟奇将“天问”卷成筒，轻轻敲击著掌心，等到何暮练完，呵呵笑道：“听说什么‘武馆大比’将近，你五师兄找高手指点一下很正常嘛，不能总拿老眼光看他。”",
-      "vi": "Sửa 'Võ Quán Đại Tỷ' thành 'Đại tỷ võ quán' hoặc 'Đại hội võ quán'."
+      "vi": "Mạnh Kỳ cuộn “Thiên Vấn” thành ống, nhẹ nhàng gõ vào lòng bàn tay, đợi đến khi Hà Mộ luyện xong, cười khẽ thốt: “Nghe rằng ‘Võ Quán Đại Tỷ’ sắp tới, Ngũ sư huynh ngươi tìm cao thủ chỉ điểm là việc bình thường, không thể luôn dùng mắt cũ soi hắn.”"
     },
     {
       "cn": "“对啊！”何暮恍然道，“五师兄父亲是行商，颇有钱财，必定是请了高手指点！”",
@@ -56,7 +82,7 @@
     },
     {
       "cn": "平日里所见，苏先生很少出门，是少有的守得住浮躁的读书人，做事不疾不徐，虽然闲散，却又异常刻苦，若有文字上的问题向他请教，总是没什么架子，笑容灿烂，随和有趣。而且喜好美食，常常穿行于大街小巷，生活状态总让自己想到“采菊东篱下，悠然见南山”这句诗。",
-      "vi": "Dùng bản dịch thơ quen thuộc: 'Hái cúc dưới giậu đông, thảnh thơi nhìn Nam Sơn'."
+      "vi": "Ngày thường, Tiên sinh Tô hiếm khi ra ngoài, là người hiếm có giữ được sự thanh tịnh trong cơn bận lo, làm việc không vội vã, dẫu lười nhàn nhưng cực kỳ cần cù. Khi có vấn đề về văn tự, người ta xin ngài chỉ dạy, ngài luôn không có bất kỳ kiêu ngạo nào, nụ cười rạng rỡ, hòa nhã và duyên dáng. Hơn nữa, ngài yêu thích ẩm thực, thường xuyên dạo bước khắp phố phường; lối sống của ngài luôn gợi nhớ câu thơ: “Thái cúc Đông Lý hạ, du nhiên kiến Nam Sơn.”"
     },
     {
       "cn": "但自己遇到的不是学问上的疑难，而是武功，看苏先生年纪也不算大的样子，纵使儒门有六艺，亦顶多刚入门。",
@@ -84,7 +110,7 @@
     },
     {
       "cn": "“这，这真得能接……可，可是‘沧海千帆’怎么能这么改？何师父会打手心的……”何馆主要求弟子一招一式皆合规范，没得有任何差错，所以何暮一时有些接受不了。",
-      "vi": "Sửa 'Thái Cang Thiên Bôn' thành 'Thương Hải Thiên Phàm'."
+      "vi": "“Cái này, thật có thể tiếp… nhưng, nhưng ‘Thương Hải Thiên Bôn’ sao có thể đổi như thế? Thầy Hà sẽ đánh vào lòng bàn tay…” Quán chủ Hà yêu cầu đệ tử mỗi chiêu mỗi thức phải tuân quy chuẩn, không cho phép sai sót, nên Hà Mộ một lúc không thể chấp nhận."
     },
     {
       "cn": "孟奇微笑道：“为什么不能接？从故事的角度讲，这样完全合理啊。”",
@@ -164,11 +190,11 @@
     },
     {
       "cn": "五师兄没有犹豫就一招孤帆远影，长剑由上往下刺，避开了千帆。",
-      "vi": "Ngũ sư huynh không do dự, một chiêu Cô Phàm Viễn Ảnh, trường kiếm từ trên đâm xuống, tránh được ngàn buồm."
+      "vi": "Ngũ sư huynh không do dự, ngay chiêu “Cô Bôn Viễn Ảnh”, trường kiếm từ trên hạ xuống đâm thẳng, tránh được chiêu “Thương Hải Thiên Bôn”."
     },
     {
       "cn": "“孤帆”则渐渐变小，几乎消失于海天之际，落于何暮小腹。",
-      "vi": "“Cô Phàm” dần dần thu nhỏ, gần như tan biến ở nơi giao nhau của biển và trời, rồi rơi vào bụng dưới của Hà Mộ."
+      "vi": "Chiêu “Cô Bôn” dần thu nhỏ, gần như tan biến tại giao hòa biển trời, rồi rơi vào hạ dạ Hà Mộ."
     },
     {
       "cn": "何暮的千帆。起伏变大，迅速遮天蔽日。",
@@ -220,7 +246,7 @@
     },
     {
       "cn": "等一下！谁都知道，那我可以改故事的发展和结尾啊，他们都以为我“沧海千帆”后会接“海上明月”，那我可以反其道行之啊，再讲一个出人预料的故事！",
-      "vi": "Khoan đã! Ai cũng biết, vậy tôi có thể thay đổi diễn biến và kết cục của câu chuyện. Họ đều nghĩ sau “Thương Hải Thiên Phàm” sẽ là “Hải Thượng Minh Nguyệt”, nhưng tôi có thể làm ngược lại, kể một câu chuyện bất ngờ!"
+      "vi": "Khoan đã! Người ai cũng biết, thế ta có thể thay đổi diễn biến và kết cục truyện; họ đều tưởng sau “Thương Hải Thiên Phàm” sẽ nối “Hải Thượng Minh Nguyệt”, nhưng ta có thể nghịch lại, lại kể một truyện bất ngờ!"
     },
     {
       "cn": "嗯，该怎么接呢……何暮假想自己是苏先生，不受招式原本的规条拘泥，迅速有了盘算，隐含期待地回答：“好，五师兄请赐教。”",
@@ -232,7 +258,7 @@
     },
     {
       "cn": "五师兄肚里冷笑，不用“孤帆远影”，直接出“碧海青空”，剑影遮月。",
-      "vi": "Ngũ sư huynh cười lạnh trong lòng, không dùng “Cô Phàm Viễn Ảnh”, mà thẳng ra “Bích Hải Thanh Không”, kiếm ảnh che khuất trăng."
+      "vi": "Ngũ sư huynh trong lòng cười lạnh, không dùng chiêu “Cô Bôn Viễn Ảnh”, mà thẳng ra chiêu “Bích Hải Thanh Không”, kiếm ảnh che trăng."
     },
     {
       "cn": "长剑上下浮动以衍化帆影，高时遮天蔽日，可以接海上明月，可低时，帆影近无。",
@@ -240,7 +266,7 @@
     },
     {
       "cn": "于是，何暮在帆影近无时变招了，由下往上一撩，“孤峰潮起”！",
-      "vi": "Vì vậy, khi bóng buồm gần như biến mất, Hà Mộ đổi chiêu, từ dưới vung lên, “Cô Phong Triều Khởi”!"
+      "vi": "Vì thế, Hà Mộ khi bóng buồm gần như tan biến, đổi chiêu, từ hạ lên vung lên, “Cô Phong Triều Khởi”!"
     },
     {
       "cn": "五师兄捂著胸腹，木剑再次脱手，喘不过气来地道：“你，你，你怎么能这样！”",

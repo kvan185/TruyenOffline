@@ -1,0 +1,85 @@
+{
+  "id": 227,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 10,
+  "flagged_count": 19,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Cụm 'diện mạo一新' lọt tiếng Trung ('一新' nghĩa là hoàn toàn đổi mới).",
+      "suggestion": "Chương 78: Mạnh Kỳ diện mạo hoàn toàn đổi mới"
+    },
+    "5": {
+      "issue": "Dịch sót cụm '如今个月过去' (nay qua một tháng).",
+      "suggestion": "bởi đánh giá trên Nhân Bảng vốn là \"trái kiếm phải đao, kiếm pháp tinh diệu\", nay đã qua một tháng, hắn bế quan khổ tu lâu ngày, kiếm pháp tiến bộ thêm là chuyện bình thường."
+    },
+    "8": {
+      "issue": "Dịch thoát ý đoạn '九窍的知事捕头' thành 'Tri Sự Bộc Đầu Khai Khiếu' làm mất cấp bậc cụ thể của Cửu Khiếu.",
+      "suggestion": "Nghiệp Đô có ba huyện, mỗi huyện đều có một Tri Sự Bộc Đầu mang cấp bậc Cửu Khiếu, còn Lục Phiến Môn tại quận thành thì có một Ngân Chương Bộc Đầu, hai Thanh Thấu Bộc Đầu."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即'",
+      "suggestion": "lập tức"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lỗi trật tự từ 'đồng gương', sót chữ Hán '英武'",
+      "suggestion": "tấm gương đồng; anh vũ"
+    },
+    "28": {
+      "issue": "Lỗi để lọt chữ Hán 'trường thành mãn chí' (dịch sai chữ 踌躇满志 - trù trừ mãn chí: đắc ý, thỏa mãn)",
+      "suggestion": "đắc ý"
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lỗi sót chữ Hán '英俊', '总觉得'",
+      "suggestion": "anh tuấn; tổng cảm thấy / luôn cảm thấy"
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '嘿嘿'",
+      "suggestion": "hắc hắc"
+    },
+    "42": {
+      "issue": "Câu văn lủng củng, khúc chiết và lạm dụng cấu trúc dịch sát tiếng Trung: 'chứ không hề y nguyên chiêu thức', 'dùng tinh yếu để thúc phát'.",
+      "suggestion": "Mạnh Kỳ ở Ấp Thành vốn dựa vào sự lĩnh ngộ của bản thân để diễn hóa tinh yếu của A Nan Phá Giới Đao pháp và Tử Lôi Đao pháp chứ không sao chép nguyên si chiêu thức nhằm tránh bị người khác nhận ra..."
+    },
+    "43": {
+      "issue": "Cụm 'từ khác biệt với Đường Cảnh' đặt cuối câu bị cứng và ngược cấu trúc tiếng Việt.",
+      "suggestion": "Hơn nữa, trong nửa năm qua, Mạnh Kỳ đã nắm bắt sâu sắc hơn các biến hóa chiêu thức của “Cuồng Lôi Chấn Cửu Tiêu”, hoàn toàn có thể thể hiện mặt cương mãnh của đao pháp khác với Đường Cảnh."
+    },
+    "45": {
+      "issue": "Thiếu dấu phẩy ngăn cách vế câu do ngắt câu từ bản gốc.",
+      "suggestion": "Mạnh Kỳ trầm ngâm một lát, không ngăn cản Cố Tiểu Tang lấy đi Tà Kiếp, treo “Khinh Ngữ” lên thắt lưng."
+    },
+    "50": {
+      "issue": "Từ 'đồng kính' là từ Hán Việt lai căng, nên dùng 'gương đồng'.",
+      "suggestion": "Mạnh Kỳ nhìn lại gương đồng, chỉ thấy một luồng khí anh vũ cô cao ập đến."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "53": {
+      "issue": "Thành ngữ 'khổ trong có vui' nghe cứng nhắc, nên dùng 'tìm chút vui trong khổ đau' hoặc 'cố tìm vui trong chốn khổ cực'.",
+      "suggestion": "Cũng coi như tìm chút vui trong chốn khổ cực…… Mạnh Kỳ thở ra một hơi."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '商贾' chưa được dịch.",
+      "suggestion": "Trong đại đường, không ít giang hồ nhân sĩ, thương gia và tiểu quan đang dùng bữa, bàn luận về đại tỷ võ quán đang thu hút sự chú ý nhất tại Nghiệp Đô hiện nay."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch thô: 'đầu đội anh hùng khăn,身穿 bộ đồ đen gọn gàng' (còn sót tiếng Trung và cấu trúc lủng củng).",
+      "suggestion": "Một bàn khách ngồi gần cửa bỗng động tâm, quay đầu nhìn ra cửa, chỉ thấy một thanh niên đầu đội khăn anh hùng, mặc võ phục đen gọn gàng chậm rãi bước vào. Hắn mang theo đao kiếm, vẻ ngoài anh vũ dương cương, bước đi nghênh ngang tự phụ; theo sau là một nha hoàn váy xanh xinh xắn, nét mặt mỉm cười, trong mắt chỉ có chủ nhân, coi đám hảo hán trong sảnh như không có gì."
+    },
+    "57": {
+      "issue": "Cụm 'khí thế cô cao cương cứng' dùng từ 'cương cứng' không phù hợp với văn phong võ hiệp (nên dùng 'cương mãnh' hoặc 'cứng cỏi').",
+      "suggestion": "Một luồng khí thế cô cao cương mãnh khó tả theo bước chân nam tử này mà tràn ngập không gian, khách ở cửa vô thức nín lặng, không ai dám lên tiếng."
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

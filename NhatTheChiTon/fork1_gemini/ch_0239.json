@@ -1,0 +1,69 @@
+{
+  "id": 239,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "3": {
+      "issue": "Câu dịch 'kiếm sau lưng' lủng củng và thừa ý so với bản gốc '负剑' (giao phó/đeo kiếm sau lưng).",
+      "suggestion": "Thấy Mạnh Kỳ tay xách đao lưng đeo kiếm, Cao Dương hít nhẹ một hơi, cung kính nghiêm trang hành lễ:"
+    },
+    "9": {
+      "issue": "Cụm 'tiến sĩ danh thứ' dịch thô, sai trật tự từ và Hán Việt.",
+      "suggestion": "với thành tích bất bại đoạt được danh hiệu võ cử khôi thủ của Hoàn Châu, có thể vào đầu hạ năm sau, đến Thần Đô tranh đoạt thứ hạng tiến sĩ."
+    },
+    "10": {
+      "issue": "Lỗi dịch cụm '青绶捕头' (Thanh thụ bộ đầu) thành 'thanh thúy bắt đầu' do convert sai.",
+      "suggestion": "do chủ nhân trước là bộ đầu đai xanh nửa bước ngoại cảnh, diễn vũ phòng được đặc biệt xây dựng..."
+    },
+    "13": {
+      "issue": "Cụm 'ngoại cảnh sát chiêu của bản thân' và 'thủy đáo kênh thành' lậm convert, chưa thuần Việt.",
+      "suggestion": "có thể dùng làm sát chiêu ngoại cảnh của bản thân, lại qua gần hai mươi ngày rèn luyện lặp đi lặp lại, hắn đã cơ bản chế ngự được “Cuồng Lôi Chấn Cửu Tiêu”, vừa rồi chính là tâm linh cảm ứng, nước chảy thành sông bộc phát ra một đao!"
+    },
+    "16": {
+      "issue": "Ngắt câu sai bằng dấu chấm giữa câu ('bộ hắc sắc kình trang. Rời khỏi').",
+      "suggestion": "Hắn thu “Khinh Ngữ”, cầm khăn lau mồ hôi mặt, phủi phủi bộ kình trang đen rồi rời khỏi diễn vũ phòng, pha trà đọc sách điều dưỡng thân tâm."
+    },
+    "19": {
+      "issue": "Ngắt câu sai bằng dấu chấm giữa câu ('Sau khi quen thuộc. Mạnh Kỳ').",
+      "suggestion": "“Lão Khổng, có chuyện gì thế?” Sau khi quen biết, Mạnh Kỳ vẫn luôn tùy tính như vậy!"
+    },
+    "26": {
+      "issue": "Lỗi chính tả Hán-Việt 'Cửu Kháo' thay vì 'Cửu Khiếu'",
+      "suggestion": "tuy chỉ có Cửu Khiếu"
+    },
+    "28": {
+      "issue": "Dịch cụm '半步外景杀不掉判断' sai nghĩa (do raw có chữ '判断' thừa/lỗi)",
+      "suggestion": "Ngay cả Bán Bộ Ngoại Cảnh cũng không chắc giết nổi kẻ kia"
+    },
+    "32": {
+      "issue": "Lỗi thừa từ 'cô' và lặp từ dịch lỏng lẻo 'cô quái nữ'",
+      "suggestion": "Mạnh Kỳ dĩ nhiên sẽ không có bất kỳ sự bất cẩn nào đối với Cố Tiểu Tang, yêu nữ tâm trí khó đoán, xảo quyệt gian xảo, xuất tay tàn nhẫn, ai dám bất cẩn với nàng?"
+    },
+    "34": {
+      "issue": "Dịch '捕风密探' thành 'mật thám Bộc Phong' là sai, 'bắt gió/lùng bắt tin tức' nên dịch là Bộ Phong hoặc Bắt Phong, hơn nữa lỗi logic 'được Đạo nghi ngờ'",
+      "suggestion": "làm một mật thám Bộ Phong, nhưng hiện tại nhiệm vụ tử thần sắp tới..."
+    },
+    "37": {
+      "issue": "Lỗi gõ phím/chính tả 'Khẩu Kháo' thành 'Khẩu Kháo'",
+      "suggestion": "huyệt khiếu thứ tám liên quan đến Khẩu Khiếu"
+    },
+    "38": {
+      "issue": "Câu văn bị ngắt cụt lủn, tối nghĩa và dịch sai tên người (符真真=Phù Chân Chân chứ không phải Phú Chân Chân; 葛怀恩=Cát Hoài Ân chứ không phải Giáp Hoài Ân; 英气勃发=anh khí bừng bừng; 剑鞘/出鞘=xuất khiên/xuất vỏ)",
+      "suggestion": "Hắn mở mắt, nhìn thấy Tề Chính Ngôn của ngày hôm qua, mặt không biểu cảm, trông như bị cương thi nhập vào người; nhìn thấy Giang Chỉ Vi đã lâu không gặp, nàng rực rỡ xinh đẹp, anh khí bừng bừng, đứng đó tựa như một thanh danh kiếm đã tuốt vỏ; nhìn thấy Trương Viễn Sơn và Phù Chân Chân, khí tức cả hai đều tăng lên, rõ ràng đều có đột phá; nhìn thấy La Thắng Y sừng sững như núi non, quanh thân đã có hộ thể cương khí; lại nhìn thấy Cát Hoài Ân ăn mặc như thư sinh áo xanh, tay cầm đồng tiền và quẻ thẻ, bộ dạng thần thần bí bí."
+    },
+    "39": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng cấu trúc (脱俗依旧，可她...)",
+      "suggestion": "vẫn thanh cao thoát tục như ngày nào, nhưng miệng nàng sao cứ nhai nhai thế kia?"
+    },
+    "64": {
+      "issue": "Cụm 'có tính mục tiêu' là lối dịch sát nghĩa đen tiếng Trung (针对性), đọc bị cứng và lậm văn phong convert.",
+      "suggestion": "như vậy có thể đổi vật phẩm mang tính nhắm chuẩn / đổi đồ cho sát với nhiệm vụ."
+    },
+    "66": {
+      "issue": "Tên 'Cuộn Liễn Đại Tướng' dịch sai từ '卷帘大将' (Quyển Lièm Đại Tướng).",
+      "suggestion": "Quyển Liễn Đại Tướng"
+    }
+  }
+}

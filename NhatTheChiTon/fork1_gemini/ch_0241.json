@@ -1,0 +1,65 @@
+{
+  "id": 241,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm '姥姥' (Lão Lão) thành 'Ngoại Ngoại'.",
+      "suggestion": "Đổi 'Ngoại Ngoại' thành 'Lão Lão'."
+    },
+    "8": {
+      "issue": "Dịch sai tên nhân vật '葛怀恩' (Cát Hoài Ân) thành 'Cách Huyền' ở vế sau, và sai đại từ nhân xưng 'ta' thành 'chúng ta' (我们).",
+      "suggestion": "Đổi 'Cách Huyền' thành 'Cát Hoài Ân', và 'ta dường như đang ở trong tuyệt địa' thành 'chúng ta dường như đang ở trong tuyệt địa'."
+    },
+    "13": {
+      "issue": "Cụm 'hấp thanh' dùng sai từ tiếng Việt (lẽ ra là hấp cách thủy hoặc hấp chín).",
+      "suggestion": "Đổi 'hấp thanh' thành 'hấp cách thủy' hoặc 'hấp chín'."
+    },
+    "18": {
+      "issue": "Từ '兽便' dịch là 'xác thú' là chưa chính xác (phân thú vật, giống như '鸟粪' là phân chim).",
+      "suggestion": "Đổi 'phân chim và xác thú' thành 'phân chim và phân thú'."
+    },
+    "21": {
+      "issue": "Từ 'hỏa trạch' dịch sai từ '火折子' (hỏa chiết tử - ống mồi lửa / ống quẹt lửa cổ)",
+      "suggestion": "ống mồi lửa"
+    },
+    "26": {
+      "issue": "Dùng từ 'Biện ngạch' chưa thuần Việt và lậm Hán Việt",
+      "suggestion": "Hoành phi"
+    },
+    "30": {
+      "issue": "Dùng từ 'Biện ngạch' chưa thuần Việt và lậm Hán Việt",
+      "suggestion": "Hoành phi"
+    },
+    "31": {
+      "issue": "Dùng từ 'Biện ngạch' chưa thuần Việt và lậm Hán Việt",
+      "suggestion": "Hoành phi"
+    },
+    "45": {
+      "issue": "Câu 'nơi này sao không giống “Đại Lôi Âm Tự” nữa?' dịch chưa sát nghĩa gốc '这哪里像“大雷音寺”了？' (đây đâu phải/giống Đại Lôi Âm Tự chỗ nào đâu). Vế sau 'tự đập mình một cú gõ nặng' nghe lủng củng, thuần Việt hơn nên dùng 'giáng cho một đòn phủ đầu'.",
+      "suggestion": "Điều này không khoa học… Mạnh Kỳ thần tình mờ mịt, nơi này đâu còn chút gì giống “Đại Lôi Âm Tự”? Nếu ngay cả “Đại Lôi Âm Tự” cũng biến thành thế này, chẳng phải đã xảy ra biến cố không thể tưởng tượng nổi sao? Thật sự vừa mới đến đã giáng cho hắn một đòn phủ đầu!"
+    },
+    "47": {
+      "issue": "Lỗi dịch cụm từ '木头透著一丝青意，竟然保留着生机' (gỗ thoáng ánh nét thanh, vậy mà vẫn giữ lại sinh cơ). Bản dịch 'gỗ trong suốt một chút xanh' là sai nghĩa và cứng nhắc. '岁月的沧桑' dịch thành 'sự lão hóa của thời gian' là không chuẩn văn phong võ hiệp, nên dùng 'tang thương của tuế nguyệt'.",
+      "suggestion": "Mạnh Kỳ chằm chằm nhìn tấm hoành phi này, chỉ thấy thớ gỗ phảng phất ánh sắc xanh, vậy mà vẫn giữ lại sinh cơ, bốn chữ Phạn bên trên thoạt nhìn bình thường, nhưng nhìn kỹ lại khiến người ta cảm nhận được sự thanh tịnh an lạc từ tận đáy lòng, ý thiền đạm mạc mà uyên thâm, nó cứ tĩnh lặng nằm đó, như đang kể lại tang thương của tuế nguyệt, bản thân bất động mà chân thật không hư."
+    },
+    "48": {
+      "issue": "Dùng từ 'tấm biển hiệu' lặp lại nhiều lần. Trong bối cảnh chùa chiền võ hiệp, '匾额' nên dịch là 'hoành phi' hoặc 'bảng hiệu' sẽ mượt mà hơn. 'tử ngọ' là tên song kiếm hoặc đao, đã rút ra thì nên giữ nguyên cách gọi.",
+      "suggestion": "“Chẳng lẽ thật sự là ‘Đại Lôi Âm Tự’……” Mạnh Kỳ theo bản năng đút trả “Tử Ngọ”, ôm tấm hoành phi này lên. Khi hắn quay đầu nhìn về phía thiền đường, mới chợt nhận ra có điểm bất ổn: nếu đây thật sự là “Đại Lôi Âm Tự”, ngoại trừ hoành phi ra, tất cả những thứ khác đều phải là thánh vật quanh năm chịu sự thấm đượm khí tức của Như Lai Phật Tổ."
+    },
+    "50": {
+      "issue": "Lỗi dấu câu (dấu chấm giữa câu): 'ra. Bỏ lại ở nơi này?'",
+      "suggestion": "Ai lại mang hoành phi “Đại Lôi Âm Tự” của Linh Sơn Tịnh Thổ ra ngoài, vứt ở nơi này chứ?"
+    },
+    "52": {
+      "issue": "Lỗi dấu câu: 'Phật môn. Chẳng lẽ...' biến câu thành ngắt quãng cụt lủn.",
+      "suggestion": "“‘Đại Lôi Âm Tự’ có gì không ổn?” Giang Chỉ Vi khó hiểu hỏi, tiểu hòa thượng xuất thân Phật môn, chẳng lẽ biết được điều gì?"
+    },
+    "53": {
+      "issue": "Từ 'Bà Sa Tịnh Thổ' nên là 'Bà Sa' hoặc 'Tà Bà Tịnh Thổ' tùy hệ thống QT, nhưng '娑婆' trong Phật giáo thường dịch là 'Ta Bà'.",
+      "suggestion": "Theo một số kinh Phật được ghi chép trong Chủ Thế Giới, Phật Tổ cư ngụ tại Ta Bà Tịnh Thổ “Na Lan Đà Tự”, chứ Đại Lôi Âm Tự chẳng dính dáng gì đến ngài, cho nên bọn họ không hề kinh ngạc."
+    }
+  }
+}

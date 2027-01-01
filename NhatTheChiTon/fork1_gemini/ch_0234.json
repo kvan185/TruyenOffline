@@ -1,0 +1,109 @@
+{
+  "id": 234,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 6,
+  "flagged_count": 25,
+  "flagged": {
+    "0": {
+      "issue": "Chữ 'hậu sự' trong tiếng Việt thường chỉ việc ma chay, tang lễ. Bản gốc '善后' ở đây nghĩa là 'giải quyết hậu quả' hoặc 'thu dọn tàn cục'.",
+      "suggestion": "Thu dọn tàn cục"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Lỗi chính tả 'bật' thay vì 'bịt'.",
+      "suggestion": "bịt lấy cổ họng"
+    },
+    "10": {
+      "issue": "Cụm 'đạo môn徒' bị thiếu chữ, bản gốc là '道门徒' (đồ đệ đạo môn).",
+      "suggestion": "đồ đệ đạo môn"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'xa遁'",
+      "suggestion": "rồi lặng lẽ trốn xa"
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '陨 lạc', lộn tên riêng 'Thần Lôi' thay vì 'Lôi thần'",
+      "suggestion": "Bí ẩn về sự vẫn lạc của Chân Vũ Đại Đế và hai chuyện liên quan đến người kế thừa Lôi thần mới là mục tiêu của hắn!"
+    },
+    "30": {
+      "issue": "Dịch sai tên nhân vật 孔昱 (Khổng Túc/Khổng Dục) thành Hống Dực",
+      "suggestion": "nhìn thấy Khổng Dục, Vương Sách cùng vài người khác quay về"
+    },
+    "32": {
+      "issue": "Dịch sai tên nhân vật 孔昱 (Khổng Túc/Khổng Dục) thành Hống Dực",
+      "suggestion": "Sau khi dập tắt ngọn lửa, Khổng Dục lục lọi một hồi rồi đưa ra kết luận"
+    },
+    "34": {
+      "issue": "Dịch sai 孔捕头 (Khổng bộ đầu) thành Hống bát đầu",
+      "suggestion": "Khổng bộ đầu, Vương công tử, vừa nãy tại hạ đuổi theo sai hướng"
+    },
+    "35": {
+      "issue": "Dịch sai/giữ nguyên Hán Việt khó hiểu 'Ngai Vĩ'",
+      "suggestion": "Do “Cánh cửa nguy nga” tan rã thành những điểm sáng"
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '凛 nhiên', lọt Hán Việt 'kỳ thạch ngoài trời'",
+      "suggestion": "Mạnh Kỳ hỏi với vẻ chính khí lẫm liệt, nhưng thực chất lại đang quan tâm xem họ có tìm được kỳ thạch ngoài trời hay không."
+    },
+    "38": {
+      "issue": "Dịch sai tên nhân vật 孔昱 (Khổng Túc/Khổng Dục) thành Hống Dực",
+      "suggestion": "Khổng Dục lắc đầu: “Ngôi viện đó ngoài những vật dụng thường ngày, chẳng có gì đặc biệt.”"
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Dịch cụm '天外奇石' thành '奇石 ngoài trời' là sai nghĩa. Trong tiên hiệp, đây là 'Thiên ngoại kỳ thạch' (hòn đá kỳ lạ ngoài trời sao/ngoại vực).",
+      "suggestion": "Thiên ngoại kỳ thạch rõ ràng..."
+    },
+    "44": {
+      "issue": "Tên nhân vật '孔昱' (Khổng Dục) bị dịch nhầm thành 'Hống Dực'.",
+      "suggestion": "...rồi quay sang nhìn Khổng Dục, thấy hắn nhìn thẳng..."
+    },
+    "48": {
+      "issue": "Dịch sai cụm '秀眉' (Tú Mi - tên người) thành 'Tú Mày'.",
+      "suggestion": "...có thấy Tú Mi không? Đã xảy ra chuyện gì?"
+    },
+    "49": {
+      "issue": "Câu '怎么自己方便回来就完全变样了？' dịch cứng và sai nghĩa chữ '方便' (ở đây mang nghĩa 'đi giải quyết nỗi buồn/đi vệ sinh').",
+      "suggestion": "Sao mình vừa đi vệ sinh về mà mọi thứ đã hoàn toàn thay đổi?"
+    },
+    "50": {
+      "issue": "Dịch sai '道玄女传人' (người kế thừa Đạo môn / Huyền Nữ) thành 'Đạo Huyền Nữ'. Và lỗi 'truyền âm vào mật'.",
+      "suggestion": "Chuyện con trai đích hệ Vương gia có quan hệ với người kế thừa Huyền Nữ sao có thể để lộ ra ngoài? Sắc mặt Vương Tái không đổi, truyền âm nhập mật giải thích."
+    },
+    "51": {
+      "issue": "Dịch sai chức vụ '银章捕头' (Ngân Chương Bộ Đầu) thành 'Ngân Chương đầu mục', và '孔捕头' thành 'Hống đầu mục'.",
+      "suggestion": "...chỉ có Lôi Đao Cuồng Tăng, Khổng bộ đầu và Ngân Chương bộ đầu nhìn thấy..."
+    },
+    "54": {
+      "issue": "Cụm '有份之事' (lỗi chính tả tiếng Trung gốc là 有损之事 - chuyện tổn hại thể diện/mất mặt) bị dịch cứng.",
+      "suggestion": "...nếu không có lão bộc vỗ nhẹ vào lưng, chưa biết chừng sẽ làm ra chuyện gì mất mặt."
+    },
+    "56": {
+      "issue": "Dịch sai '青绶捕头孔昱' (Thanh Thụ Bộ Đầu Khổng Dục) thành 'Thanh Thụ đầu mục Hống Dực'.",
+      "suggestion": "...Mạnh Kỳ thì dưới sự hộ tống của Thanh Thụ bộ đầu Khổng Dục, đi về phía sân của mình."
+    },
+    "57": {
+      "issue": "Dịch lặp lại lỗi tên 'Hống Dực' và chức vụ 'đầu mục'.",
+      "suggestion": "“Đa tạ Tô công tử nhắc nhở, nếu không, ở Nghiệp Đô xảy ra chuyện lớn như vậy mà ta lại không hề hay biết, khó tránh khỏi bị thượng quan cho là ngồi không ăn lương.” Thấy xung quanh không có ai, Khổng Dục hạ giọng cảm ơn, “Tô công tử bị Đại La Yêu Nữ truy sát?”"
+    },
+    "58": {
+      "issue": "Dịch '孔捕头' thành 'Hống đầu mục'.",
+      "suggestion": "...rồi dẫn dắt lực lượng của Khổng bộ đầu các ngươi để đối phó với nàng ta..."
+    },
+    "59": {
+      "issue": "Dịch lặp lại lỗi tên 'Hống Dực'.",
+      "suggestion": "Khổng Dục khẽ gật đầu, ánh mắt nhìn về phía trước: “Diễn kịch phải diễn cho trọn, Tô công tử, ba ngày sau hãy thách đấu Vương Tái đi.”"
+    },
+    "60": {
+      "issue": "Dùng từ 'Tỳ-kheo' không phù hợp với văn phong võ hiệp truyền thống, nguyên tác chỉ nói 'giới luật tăng' hoặc 'tăng nhân giới luật'.",
+      "suggestion": "Nhưng mà giới luật tăng Thiếu Lâm…"
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán; Thứ tự xưng hô 'Tô Mạnh công tử' bị lộn ngược, trong tiếng Việt phải là 'công tử Tô Mạnh' hoặc 'Tô công tử'.",
+      "suggestion": "Tô công tử, có ý định gia nhập Lục Phiến Môn không?"
+    }
+  }
+}

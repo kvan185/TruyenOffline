@@ -1,55 +1,35 @@
 {
-  "range": "1-236",
-  "compiled_chapters": 220,
-  "chapters_with_qc_left": 13,
+  "range": "1-245",
+  "compiled_chapters": 245,
+  "chapters_with_qc_left": 11,
   "details": [
     {
       "id": 15,
       "issues": [
         {
-          "id": 79,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
+          "id": 23,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
         }
       ]
     },
     {
-      "id": 31,
+      "id": 81,
       "issues": [
         {
-          "id": 63,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'đem'"
+          "id": 48,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
         }
       ]
     },
     {
-      "id": 52,
+      "id": 93,
       "issues": [
         {
-          "id": 5,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "issues": [
-        {
-          "id": 33,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'da đầu tê dại'"
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "issues": [
-        {
-          "id": 50,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'da đầu tê dại'"
+          "id": 51,
+          "type": "EDITORIAL_LEAK",
+          "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
         }
       ]
     },
@@ -57,49 +37,19 @@
       "id": 105,
       "issues": [
         {
-          "id": 6,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
+          "id": 32,
+          "type": "TRUNCATED",
+          "issue": "Bản dịch bị cắt cụt bất thường (cn=47, vi=32)"
         }
       ]
     },
     {
-      "id": 128,
+      "id": 168,
       "issues": [
         {
-          "id": 25,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
-        }
-      ]
-    },
-    {
-      "id": 157,
-      "issues": [
-        {
-          "id": 57,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
-        }
-      ]
-    },
-    {
-      "id": 169,
-      "issues": [
-        {
-          "id": 18,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
-        }
-      ]
-    },
-    {
-      "id": 176,
-      "issues": [
-        {
-          "id": 17,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'mười phần'"
+          "id": 70,
+          "type": "EDITORIAL_LEAK",
+          "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
         }
       ]
     },
@@ -107,34 +57,89 @@
       "id": 193,
       "issues": [
         {
-          "id": 17,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'da đầu tê dại'"
-        }
-      ]
-    },
-    {
-      "id": 199,
-      "issues": [
-        {
-          "id": 28,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'da đầu tê dại'"
-        }
-      ]
-    },
-    {
-      "id": 209,
-      "issues": [
-        {
-          "id": 76,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'da đầu tê dại'"
+          "id": 14,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
         },
         {
-          "id": 91,
-          "type": "CONVERTISM",
-          "issue": "Dính từ convert: 'đem'"
+          "id": 17,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 52,
+          "type": "EDITORIAL_LEAK",
+          "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "issues": [
+        {
+          "id": 38,
+          "type": "TRUNCATED",
+          "issue": "Bản dịch bị cắt cụt bất thường (cn=132, vi=98)"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "issues": [
+        {
+          "id": 49,
+          "type": "EDITORIAL_LEAK",
+          "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "issues": [
+        {
+          "id": 29,
+          "type": "TRUNCATED",
+          "issue": "Bản dịch bị cắt cụt bất thường (cn=76, vi=81)"
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "issues": [
+        {
+          "id": 3,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 39,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 40,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 56,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 58,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "issues": [
+        {
+          "id": 54,
+          "type": "EDITORIAL_LEAK",
+          "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
         }
       ]
     }

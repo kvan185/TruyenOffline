@@ -6,9 +6,9 @@
   "fixed_count": 25,
   "qc_issues": [
     {
-      "id": 79,
-      "type": "CONVERTISM",
-      "issue": "Dính từ convert: 'mười phần'"
+      "id": 23,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
     }
   ],
   "paragraphs": [
@@ -106,7 +106,7 @@
     },
     {
       "cn": "一咬牙，孟奇沉声道：“江姑娘，我相信你！”",
-      "vi": "Cắn răng, Mạnh Kỳ trầm giọng nói: “Cô Giang, tôi tin tưởng vào cô!”"
+      "vi": "Một nhắm răng, Mạnh Kỳ trầm thanh thốt: “Cô Giang, ta tin ngươi!”"
     },
     {
       "cn": "反正我们是一根绳上的蚱蜢！",
@@ -214,7 +214,7 @@
     },
     {
       "cn": "“都有接近开窍的实力了……”江芷微叹息了一声，“若没有等到葛庄主等人，我们之中不知会死多少人才能杀掉这堡主。”",
-      "vi": "Cát bảo chủ"
+      "vi": "“Đã gần tới sức lực khai khiếu rồi...” Giang Chỉ Vi thở dài một tiếng, “Nếu chẳng đợi được Cát trang chủ cùng những người khác, trong chúng ta không biết sẽ phải hy sinh bao nhiêu người mới có thể giết được chủ tấu này.”"
     },
     {
       "cn": "她对自己受伤之前的实力似乎依然颇有信心。",
@@ -342,7 +342,7 @@
     },
     {
       "cn": "“妈的，人死卵朝天，不死万万年！拼了！”",
-      "vi": "Liều thôi!"
+      "vi": "“Kẻ ồ, người chết trứng bay lên trời, không chết vạn năm! Ta quyết liệt!”"
     },
     {
       "cn": "孟奇脸部肌肉扭曲，用尽所有力气向着隐皇堡堡主扑去。",

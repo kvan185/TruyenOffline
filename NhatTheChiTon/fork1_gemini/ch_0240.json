@@ -1,0 +1,61 @@
+{
+  "id": 240,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "11": {
+      "issue": "Câu dịch ‘La Thắng Y, người có kinh nghiệm nhiệm vụ phong phú nhất, bèn nói suy tư’ hơi cứng cấu trúc.",
+      "suggestion": "La Thắng Y - người có kinh nghiệm nhiệm vụ phong phú nhất - trầm ngâm nói."
+    },
+    "15": {
+      "issue": "‘Tà Thần Chi Nhãn’ không nằm trong từ điển khóa, từ gốc là 邪神之眼, trong bộ này thường dịch là Phá Thần Chi Nhãn hoặc Mắt Tà Thần, tuy nhiên tra từ điển thấy phần trên không khóa từ này, nhưng xét bản dịch thì 'Tà Thần Chi Nhãn' tạm ổn, riêng 'địa khế' và 'phòng khế' lậm Hán Việt.",
+      "suggestion": "Ngoài Tử Thương đã hóa thành đai lưng, trên người Mạnh Kỳ còn có Quỷ Ảnh Kiếm, Tà Thần Chi Nhãn và mấy bộ bí kíp đao pháp quang minh chính đại mua với cớ mài giũa đao pháp ở Nghiệp Đô — vì việc này hắn đã bán một tờ khế đất ở Giang Đông, một tờ khế nhà ở Thần Đô."
+    },
+    "19": {
+      "issue": "‘cổ đại phù thuật’ và ‘du hý trong cơ thể’ dịch chưa thoát nghĩa, ‘đại cổ phù thuật’ là thuật vu cổ thời cổ đại.",
+      "suggestion": "Công pháp của Văn Hương Giáo kỳ dị, dung hợp võ đạo, thần đạo, quỷ đạo, bàng môn tả đạo Phật môn và vu thuật thời cổ. Lắm thứ quỷ dị, Vô Tâm Lực Sĩ tuy mang danh ‘Vô Tâm’ nhưng lại luyện ‘tâm’ thành vật giống thần linh, di chuyển bên trong cơ thể."
+    },
+    "45": {
+      "issue": "Cụm 'không uy nghiêm cũng không cầu xin' dịch chưa thoát ý, từ '不祈求' ở đây mang sắc thái không khép nép, không van xin.",
+      "suggestion": "Giang Chỉ Vi thần thái kiên nghị, không cao ngạo cũng chẳng van xin:"
+    },
+    "47": {
+      "issue": "Từ 'báo cáo một tiếng' mang sắc thái hiện đại, chưa phù hợp với văn phong võ hiệp.",
+      "suggestion": "“Ta đang mang theo một kiện bảo binh mượn được.” Mạnh Kỳ nhân cơ hội này lên tiếng thông báo, để tránh việc đổi trùng, đồng thời hoàn toàn tán thành đề nghị của Giang Chỉ Vi."
+    },
+    "50": {
+      "issue": "Câu 'phần còn lại chỉ còn hơn một trăm Thiện Công' hơi lủng củng.",
+      "suggestion": "Hắn vốn đã định đổi một viên Đại Hoàn Đan để bảo mệnh, số Thiện Công còn lại chỉ vỏn vẹn hơn một trăm."
+    },
+    "56": {
+      "issue": "Câu 'Lý lẽ là như vậy' dịch cứng, không hợp ngữ cảnh võ hiệp.",
+      "suggestion": "Giang Chỉ Vi khẽ gật đầu: “Nên là như thế.”"
+    },
+    "62": {
+      "issue": "Dính từ convert: 'đem'; Dùng từ 'thất tinh hải đường nến' lạm dụng cấu trúc đảo ngữ Hán Việt.",
+      "suggestion": "đổi “Thiên La Địa Võng” và nến Thất Tinh Hải Đường."
+    },
+    "63": {
+      "issue": "Cụm từ 'u thâm ám muội' dịch sát nghĩa gốc nhưng mang sắc thái nghĩa tiếng Việt không phù hợp (ám muội thường chỉ chuyện mờ ám, nam nữ).",
+      "suggestion": "u tối thâm trầm"
+    },
+    "65": {
+      "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch",
+      "suggestion": ""
+    },
+    "68": {
+      "issue": "Dịch '看着孟奇等人' thành 'nhìn chằm chằm vào Mạnh Kỳ và những người khác' là thêm thắt từ ngữ không có trong bản gốc.",
+      "suggestion": "nhìn Mạnh Kỳ và những người khác."
+    },
+    "72": {
+      "issue": "Lỗi gõ sai chính tả 'anủi' thay vì 'an nhiên'.",
+      "suggestion": "Bát Quái Lô an nhiên đặt trên lửa"
+    },
+    "75": {
+      "issue": "Dịch '无妨' thành 'Vô phương' là sai nghĩa trong ngữ cảnh này (vô phương cứu chữa/hết cách).",
+      "suggestion": "Không sao"
+    }
+  }
+}

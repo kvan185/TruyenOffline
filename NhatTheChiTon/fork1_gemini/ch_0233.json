@@ -1,0 +1,97 @@
+{
+  "id": 233,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 7,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán; Dư thừa chữ 'chi' và giữ nguyên chữ Hán trong tiêu đề",
+      "suggestion": "Chương 84: Cổng lớn nguy nga"
+    },
+    "3": {
+      "issue": "Lỗi chính tả tên kiếm (Thấu Chính Kiếm -> Thủ Chính Kiếm theo từ điển)",
+      "suggestion": "rút Thủ Chính Kiếm"
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả tên kiếm và dịch sót tiếng Hán (Thấu Chính Kiếm, 旋即 hồi vang)",
+      "suggestion": "Thủ Chính Kiếm chém xuống, \"Thiên ti vạn la\" của Cố Tiểu Tang hư bất thụ lực, bay về phía sau, rồi xoay chuyển hồi vang..."
+    },
+    "7": {
+      "issue": "Lỗi chính tả tên chiêu thức (Vĩ vũ bất năng khuất -> Uy Vũ Bất Năng Khuất theo từ điển)",
+      "suggestion": "chuẩn bị dùng \"Uy Vũ Bất Năng Khuất\""
+    },
+    "13": {
+      "issue": "Thiếu chữ trong tên nhân vật (Cố Tiểu -> Cố Tiểu Tang)",
+      "suggestion": "chảy vào ngón tay của Cố Tiểu Tang."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Ngắt câu sai bằng dấu chấm và lỗi chính tả chiêu thức",
+      "suggestion": "Thân thể nàng nhanh chóng khô héo, Vương Tải vừa lo vừa giận, quát lớn một tiếng, hào nhiên chi khí đại thịnh, Uy Vũ Bất Năng Khuất sắp được thi triển."
+    },
+    "15": {
+      "issue": "Ngắt câu sai bằng dấu chấm",
+      "suggestion": "Đột nhiên, thân thể Đơn Tú Mi bỗng trở nên hư ảo..."
+    },
+    "18": {
+      "issue": "Lỗi diễn đạt 'tay dưới hơi chậm' và lỗi chính tả chiêu thức",
+      "suggestion": "Trong lòng Vương Tải giật mình, động tác chững lại, không thi triển Uy Vũ Bất Năng Khuất."
+    },
+    "20": {
+      "issue": "Tên riêng 孔昱 bị dịch nhầm thành Hống Dật",
+      "suggestion": "Đổi Hống Dật thành Khổng Dục"
+    },
+    "21": {
+      "issue": "Tên riêng 孔昱 bị dịch nhầm thành Hống Dật",
+      "suggestion": "Đổi Hống Dật thành Khổng Dục"
+    },
+    "28": {
+      "issue": "Tên riêng 孔昱 bị dịch nhầm thành Hống Dật",
+      "suggestion": "Đổi Hống Dật thành Khổng Dục"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '妖' chưa dịch",
+      "suggestion": "Đổi 'không妖 dị' thành 'không yêu mị' hoặc 'không yêu kiều'"
+    },
+    "37": {
+      "issue": "Tên riêng 孔昱 bị dịch nhầm thành Hống Dật",
+      "suggestion": "Đổi Hống Dật thành Khổng Dục"
+    },
+    "38": {
+      "issue": "Tên riêng 单秀眉 bị dịch nhầm thành Đơn Tú Mây",
+      "suggestion": "Đổi Đơn Tú Mây thành Đơn Tú Mi"
+    },
+    "40": {
+      "issue": "Dịch nhầm tên riêng 孔昱 thành Hống Dực, phải là Khổng Dục.",
+      "suggestion": "Quyền của Khổng Dục đánh trúng Huyền Nữ Lưu Quang..."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Còn sót ký tự tiếng Trung '旋即 đôi mắt đẹp流转,' chưa dịch hoặc xóa hẳn.",
+      "suggestion": "Cố Tiểu Tang hiếm hoi lộ vẻ kinh ngạc, đôi mắt đẹp chuyển động, nhìn về phía Mạnh Kỳ đang lạnh lùng vung đao..."
+    },
+    "45": {
+      "issue": "Thành ngữ '泥牛入海' dịch là 'bò đất vào biển' nghe thô và cứng.",
+      "suggestion": "Đao mang chém lên bia đá, tựa như muối bỏ biển / bặt vô âm tín / đá chìm đáy biển."
+    },
+    "49": {
+      "issue": "Dịch nhầm 银章捕头 (Ngân Chương Bổ Tụi/Bổ Đầu) thành Ngân Chương Bộc Đầu, và '符篆' (bùa chú/phù triện) thành 'phù tráp'.",
+      "suggestion": "Nàng không đợi Ngân Chương Bổ Đầu và Khổng Dục tấn công lần nữa, bóp nát “bùa chú” trong tay..."
+    },
+    "56": {
+      "issue": "Cụm '负手' dịch là 'chống tay' không chính xác, 负手 là chắp tay sau lưng.",
+      "suggestion": "Trong An Cẩm Lâu, một lão giả gầy gò chắp tay sau lưng nhìn về phía đó, sắc mặt ngưng trọng lẩm bẩm:"
+    },
+    "60": {
+      "issue": "Cụm 'chẳng giống cảnh giới này' dịch từ '不似此界之处' chưa chuẩn nghĩa, '此界' là cõi này / thế giới này, '之处' là chốn.",
+      "suggestion": "Trong thâm sơn bị sương mù bao phủ, chốn này chẳng giống cõi này"
+    },
+    "68": {
+      "issue": "Còn sót chữ Hán; Lỗi lọt tiếng Trung '多出 thêm' trong câu dịch.",
+      "suggestion": "trong đầu dường như có thêm thứ gì đó"
+    },
+    "70": {
+      "issue": "Còn sót chữ Hán; Lỗi trật tự từ 'Cửa巍峨' và lọt chữ Hán.",
+      "suggestion": "nơi “cửa lớn nguy nga” biến mất"
+    }
+  }
+}

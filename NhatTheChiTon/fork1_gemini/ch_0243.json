@@ -1,0 +1,73 @@
+{
+  "id": 243,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "4": {
+      "issue": "Dịch cụm '肉身被紫雷劈得外焦里嫩' thành 'nhục thân bị Tử Lôi đánh đến bên ngoài cháy xém bên trong mềm nhũn' nghe rất văn nói và hiện đại, mất chất kiếm hiệp.",
+      "suggestion": "nhục thân bị Tử Lôi đánh cho ngoài cháy trong mềm"
+    },
+    "6": {
+      "issue": "Câu 'Sinh mệnh lực của yêu vật lợi hại thật sự đủ kiên cường!' cấu trúc lủng củng, lậm văn phong convert.",
+      "suggestion": "Sức sống của yêu vật này thật là ngoan cường!"
+    },
+    "7": {
+      "issue": "Dùng 'Đả Thanh Hải' chưa chuẩn âm Hán Việt cho '击沧海' (Kích Thương Hải).",
+      "suggestion": "Kích Thương Hải"
+    },
+    "11": {
+      "issue": "Lỗi OCR/dư dấu chấm phẩy và chữ trong bản dịch: 'mắt;长;风;文学鼻孔齐齐出血'.",
+      "suggestion": "mắt mũi miệng đều rỉ máu"
+    },
+    "14": {
+      "issue": "Dùng từ 'sâu' bị lỗi chính tả thành '衰落在地上'.",
+      "suggestion": "rơi xuống đất"
+    },
+    "18": {
+      "issue": "Câu '\"Dĩ kỷ vi đạo\" là Pháp Thân sát chiêu trong đó, thức Ngoại Cảnh đỉnh phong kiếm chiêu diễn hóa từ nó chỉ có \"Chân Võ Tiệt Thiên\"' bị lủng củng và thừa cụm 'trong đó'.",
+      "suggestion": "\"Dĩ kỷ vi đạo\" là Pháp Thân sát chiêu, còn kiếm chiêu đỉnh phong Ngoại Cảnh được diễn hóa từ nó chính là \"Chân Võ Tiệt Thiên\""
+    },
+    "19": {
+      "issue": "Dịch '老货' thành 'lão ấu ấy' là sai nghĩa ('老货' nghĩa là lão già, lão khốn, lão già dịch, không phải lão ấu).",
+      "suggestion": "lão già đó"
+    },
+    "30": {
+      "issue": "Dịch nhầm tên riêng từ 孔雀 (Khổng Tước - chim công). 'Công Anh' là dịch sai.",
+      "suggestion": "Ngũ Hành Khổng Tước Chân Thể"
+    },
+    "31": {
+      "issue": "Dịch sai từ 孔雀妖王 thành Công Anh Yêu Vương.",
+      "suggestion": "Khổng Tước Yêu Vương"
+    },
+    "42": {
+      "issue": "Dịch sai thuật ngữ Phật giáo/Đạo giáo: 'Nạp Từ Mi tại giới tử' (Nạp tu-di vào hạt cải). Chữ '须弥' là Tu-Di, '芥子' là hạt cải, '纳须弥于芥子' là dung nạp càn khôn to lớn vào vật nhỏ bé.",
+      "suggestion": "Tẩy Kiếm Các thiên về Đạo môn, nên cách gọi loại khí cụ này đương nhiên không phải là “Nạp Tu Di vào hạt cải”."
+    },
+    "46": {
+      "issue": "Lỗi dịch cụm từ '纳 入只有七日的时间。符真真想拿妖丹炼药都来不及': Vế trước bị cắt cụm, chữ '纳入' dính với thời gian khiến câu văn nghĩa bị đứt đoạn, lủng củng.",
+      "suggestion": "Rất nhanh. Chiếc búa khổng lồ màu vàng và cây gậy dài đen kịt đều được thu vào vòng ngón tay, chờ khi về đổi lấy Thiện Công để phân phối, viên Yêu Đan bị hư hại kia cũng được thu vào nốt. Thời gian chỉ còn lại bảy ngày, Phù Chân Chân muốn lấy Yêu Đan đi luyện dược cũng không kịp nữa."
+    },
+    "56": {
+      "issue": "Dịch từ '爷爷' thành 'tổ phụ' nghe quá già và cứng, trong văn cảnh yêu quái/thần thoại gọi là đại gia gia hoặc ông nội/ông lớn sẽ hợp tai hơn.",
+      "suggestion": "Cơ duyên tìm tung tích các vị Đại Thánh gia gia!"
+    },
+    "63": {
+      "issue": "Cấu trúc 'khóe miệng giật giật' bị lậm văn phong Trung Quốc (trật tự từ).",
+      "suggestion": "Mạnh Kỳ giật giật khóe miệng"
+    },
+    "64": {
+      "issue": "Câu 'yêu yêu đắc nhi tru chi' dịch là 'yêu nào cũng phải giết' chưa sát và chưa thoát ý nhại theo câu cổ văn 'thử bối đắc nhi tru chi' (bọn chúng đáng phải bị giết).",
+      "suggestion": "yêu ma khắp nơi đều phải tru diệt!"
+    },
+    "65": {
+      "issue": "Cụm 'đầu óc đầy sương mù' là dịch thô từ tiếng Trung (满头雾水), nghe không tự nhiên bằng tiếng Việt.",
+      "suggestion": "Mạnh Kỳ đầy bụng nghi hoặc, chửi rủa A Nan."
+    },
+    "66": {
+      "issue": "Từ '呲牙咧嘴' dịch là 'nghiến răng' chưa chính xác (nhe răng trợn mắt / nhe răng nhăn mặt vì đau đớn/sợ hãi).",
+      "suggestion": "Hắn nhe răng nhăn mặt hỏi."
+    }
+  }
+}

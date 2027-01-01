@@ -1,0 +1,105 @@
+{
+  "id": 223,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 7,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm '欢喜人魔' thành 'Hỷ Hỷ Nhân Ma'.",
+      "suggestion": "Hoan Hỷ Nhân Ma"
+    },
+    "5": {
+      "issue": "Từ '道' ở đây chỉ một thế lực/tổ chức (có thể là La Giáo hoặc thế lực bí ẩn nào đó), dịch thành 'Đạo' viết hoa làm câu văn khó hiểu.",
+      "suggestion": "Nếu thế lực Đạo gia hoặc phe kia xác định..."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Cụm '有心算无心之下' dịch thành 'có tâm tính toán vô tâm' nghe rất tối nghĩa và lậm cấu trúc Hán.",
+      "suggestion": "lại thêm ta chuẩn bị từ trước, chắc chắn sẽ nắm chắc phần thắng..."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '韬光养晦' trong bản dịch tiếng Việt.",
+      "suggestion": "tuy giấu tài náu mình"
+    },
+    "20": {
+      "issue": "Cụm từ 'nỗi lo âu mất mát' dịch chưa thoát nghĩa từ '患得患失' (được mất đắn đo, lo được lo mất).",
+      "suggestion": "nỗi thấp thỏm lo âu được mất"
+    },
+    "27": {
+      "issue": "Lỗi chính tả 'đại tỷ' thay vì 'đại bỉ' (tỷ thí lớn/đại hội võ nghệ).",
+      "suggestion": "đại bỉ"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả 'đại tỷ' thay vì 'đại bỉ'.",
+      "suggestion": "Võ Quán đại bỉ kéo dài năm ngày"
+    },
+    "37": {
+      "issue": "Dấu câu bất thường 'tâm không tĩnh, cũng không thành' (giữa câu dùng dấu chấm thay vì dấu phẩy).",
+      "suggestion": "tâm không tĩnh, cũng chẳng thành"
+    },
+    "39": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm 'đi vào giai đoạn sâu' lậm cấu trúc Hán (深入).",
+      "suggestion": "đi vào chiều sâu"
+    },
+    "41": {
+      "issue": "Cụm 'Cùng nhau diễn một khúc chuyện đầy biến chuyển!' bị đứt câu so với bản gốc.",
+      "suggestion": "cùng với đối phương diễn tả một câu chuyện đầy bước ngoặt!"
+    },
+    "42": {
+      "issue": "Cụm 'trường kiếm chéo chém' rất cứng và lậm văn phong convert.",
+      "suggestion": "trường kiếm chém xéo một đường"
+    },
+    "44": {
+      "issue": "Câu 'Vị thẩm phán võ sư' nghe không thuận tai tiếng Việt.",
+      "suggestion": "Võ sư làm trọng tài"
+    },
+    "45": {
+      "issue": "Lỗi dấu câu giữa câu (dấu chấm lọt vào giữa các vế bổ nghĩa).",
+      "suggestion": "Hà Mộ mặt đầy hỉ sắc, không còn chút căng thẳng nào như trước, tràn đầy tự tin vào kiếm pháp của mình và câu chuyện của Sư phụ Tô."
+    },
+    "49": {
+      "issue": "Thiếu chủ ngữ vế sau và dùng từ 'hắn' dễ gây nhầm lẫn về đại từ nhân xưng.",
+      "suggestion": "Ngũ sư huynh há hốc mồm, không dám tin Hà Mộ đã thắng; ngày thường bản thân hắn đối mặt Bạch Lượng còn chẳng có chút thắng cơ, huống hồ là một kẻ kém hơn như Hà Mộ!"
+    },
+    "51": {
+      "issue": "Cụm 'nắm giữ cục diện' ở cuối câu chưa thực sự mượt mà bám sát ý gốc 'từ容自若掌握'.",
+      "suggestion": "từ hiểm nguy tứ phía, lội ngược dòng cho đến khi ứng phó một cách ung dung tự tại."
+    },
+    "53": {
+      "issue": "Từ '赞扬著' bị dính lỗi chữ Hánản (著 -> trướng/đang).",
+      "suggestion": "cười khen ngợi"
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Lỗi chính tả 'đại tỷ' thay vì 'đại tỷ' (tỷ võ/tỉ thí).",
+      "suggestion": "Vừa mới Khai Khiếu? Loại người này trong đại tỷ tại võ quán hiếm thấy lắm chứ?"
+    },
+    "66": {
+      "issue": "Dịch sai nghĩa từ '不大意' (không chủ quan/cẩn thận). Bản dịch thành 'không sơ ý' là ngược nghĩa.",
+      "suggestion": "Đối thủ nếu chủ quan, chắc chắn sẽ đi dò hỏi..."
+    },
+    "71": {
+      "issue": "Lỗi dịch sót từ '黑子' (quân cờ đen). Bản dịch bỏ mất chữ 'đen'.",
+      "suggestion": "Mạnh Kỳ đặt quân cờ đen trong tay xuống, thần sắc nghiêm túc nói..."
+    },
+    "90": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '盛事' trong câu dịch.",
+      "suggestion": "Tú Mi, đại tỉ thí võ quán là đại sự của Nghiệp Đô, lát nữa ngươi nhất định phải nhận xét đôi lời."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 229,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 93,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "11": {
+      "issue": "Dịch nhầm 'mỗi phần của thanh kiếm' (trong khi ngữ cảnh đang dùng đao: 'mỗi phần của thanh đao'), và 'hào kiệt kiếm' là cụm từ sai nghĩa lậm Hán Việt.",
+      "suggestion": "Cán dao, sống dao, lưỡi dao, mũi dao... từng phần của thanh đao dường như đều sống lại, biến hóa tùy tâm, gạt phăng từng đạo kiếm cương."
+    },
+    "16": {
+      "issue": "Dùng dấu chấm giữa câu ('bảo kiếm của mình. Chém về phía...').",
+      "suggestion": "Thanh âm Khinh Ngữ văng vẳng bên tai, Kim Tiến Hiền thấy trường đao của Mạnh Kỳ đã gạt văng bảo kiếm của mình, chém thẳng về phía ngực."
+    },
+    "20": {
+      "issue": "Cụm từ 'giật mình chớp mắt' dịch từ '眼皮一跳' chưa tự nhiên trong ngữ cảnh võ hiệp (mí mắt giật).",
+      "suggestion": "khiến Vương Tái giật mình nhảy mắt / mí mắt giật bắn."
+    },
+    "24": {
+      "issue": "Lỗi chính tả 'thành phố Yê', thiếu chữ và dùng từ hiện đại 'thành phố' không hợp văn phong võ hiệp.",
+      "suggestion": "danh nhân thành Nghiệp Đô; đoạn sau 'ngày nào nếu hắn cũng tới tuổi ấy' lủng củng, nên sửa thành 'sau này nếu hắn đến tuổi này, chẳng phải cũng sẽ bị...'."
+    },
+    "25": {
+      "issue": "Lỗi gõ phím 'Đơn Túu Mi' (Tú Mi -> Tú My).",
+      "suggestion": "Đơn Tú My"
+    },
+    "29": {
+      "issue": "Lỗi lậm Hán Việt 'Bê tiện vô sỉ' (卑鄙无耻 phải dịch là ti tiện/hèn hạ vô sỉ).",
+      "suggestion": "“Hèn hạ vô sỉ, chuyên chọn lão tiền bối ra tay!”"
+    },
+    "31": {
+      "issue": "Lỗi lậm Hán Việt nặng 'nghĩa nộ điền ngung' (义愤填膺).",
+      "suggestion": "căm phẫn tột cùng / đầy phẫn nộ."
+    },
+    "32": {
+      "issue": "Lỗi lậm Hán Việt 'danh bất tương truyền' (名不副实 phải là danh bất hư truyền hoặc danh không hợp thực tế).; Cấu trúc lủng củng 'hắn trong lòng động'.",
+      "suggestion": "đột nhiên, hắn tâm động, nhìn Mạnh Kỳ..."
+    },
+    "33": {
+      "issue": "Dịch chưa thoát ý 'chiến tích của mình và hắn sẽ không chênh lệch quá lớn' (khoảng cách chiến tích/thực lực).",
+      "suggestion": "thành tích so với hắn cũng chẳng kém là bao"
+    },
+    "34": {
+      "issue": "Dịch thoát ý chưa mượt 'nơi nào đi đến'.",
+      "suggestion": "đi tới đâu,"
+    },
+    "44": {
+      "issue": "Cụm 'danh bất tương truyền' sai nghĩa và lậm Hán Việt, nguyên tác là 名不副实 (danh bất phó thực / danh tiếng không đúng với thực tế).",
+      "suggestion": "Hắn danh không xứng thực"
+    },
+    "45": {
+      "issue": "Lỗi lậm cấu trúc và dịch thô '车轮战' thành 'đánh xe luân chiến', trong võ hiệp gọi là 'xa luân chiến' (đánh quần, đánh liên tiếp nhiều người).",
+      "suggestion": "không cần kiêng dè lời chỉ trích về việc đánh xa luân chiến"
+    },
+    "46": {
+      "issue": "Lỗi dịch tên nhân vật '王策' thành 'Vua Tắc'. Vương T策 là tên riêng, phải dịch là Vương Sách (ở câu 47 dịch đúng, câu 46 dịch sai).",
+      "suggestion": "Vương Sách khinh bỉ nhìn La Hựu Phong"
+    },
+    "82": {
+      "issue": "Cụm 'vừa vặn đến chỗ' dịch sát nghĩa đen từ '恰好到处', nghe cứng và lậm cấu trúc Hán.",
+      "suggestion": "Hai mươi tám đao, đao nào cũng phối hợp vô cùng ăn ý với Xích Dương kiếm pháp"
+    },
+    "89": {
+      "issue": "Cụm 'đao pháp đại gia' dịch ngược trật tự từ, chưa chuẩn văn phong võ hiệp.",
+      "suggestion": "đại gia đao pháp"
+    },
+    "92": {
+      "issue": "Vế 'nếu không thì làm của mình sẽ là minh châu ám đầu' cấu trúc lủng củng, tối nghĩa so với bản gốc.",
+      "suggestion": "nếu không thì phong thái của mình chẳng phải minh châu ám đầu, đánh đàn cho trâu nghe hay sao!"
+    }
+  }
+}

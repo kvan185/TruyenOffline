@@ -1,0 +1,105 @@
+{
+  "id": 238,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 3,
+  "flagged_count": 24,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi dấu câu ngắt quãng giữa câu (dùng dấu chấm thay vì dấu phẩy hoặc chấm phẩy).",
+      "suggestion": "Trong kỳ Khai Khiếu, \"Uy Vũ Bất Năng Khuất\" là pháp môn tương tự Xả Thân Quyết, có thể giao cảm với Hạo Nhiên Chi Khí trong thiên địa, trong thời gian ngắn cường đại bản thân, gặp mạnh càng mạnh, chỉ cần không chênh lệch cảnh giới, có thể leo lên mức độ của bất kỳ cường địch nào..."
+    },
+    "17": {
+      "issue": "Dịch sai đại từ nhân xưng và tên riêng, lộn xộn ngôi xưng (ngươi/hắn) gây khó hiểu.",
+      "suggestion": "Tô thiếu hiệp hẳn đã có thực lực top hai mươi Nhân Bảng, sau trận này, mọi nghi ngờ về hắn sẽ tan biến hoàn toàn."
+    },
+    "20": {
+      "issue": "Câu dịch 'thế hệ chữ 'Chân' đã đứng đầu trong nhiều năm' chưa sát nghĩa '真字辈开始顶多年' (thế hệ chữ Chân bắt đầu từ nhiều năm trước/hoặc tính đến nay đã rất nhiều năm).",
+      "suggestion": "Mỗi đời Thiếu Lâm cách nhau không cố định, tùy vào môi trường võ lâm thời đó và tình trạng tu luyện của thế hệ ấy, nhưng có một điều chắc chắn: thế hệ chữ “Chân” bắt đầu từ nhiều năm trước, đệ tử thu nhận lại phần lớn là trẻ nhỏ, còn Chân Định được cho là đệ tử của đợt trước đó, tính ra cao lắm là mười chín, thậm chí có thể chỉ mười sáu, mười bảy tuổi!"
+    },
+    "24": {
+      "issue": "Cụm 'bằng phẳng như mặt nước' lạm dụng so sánh, nguyên văn '一片坦途' nghĩa là đường bằng phẳng thuận lợi.",
+      "suggestion": "Trên cao đài nơi Vương thị tọa lạc, Vương Trạch lộ vẻ kinh hãi và xấu hổ, khiến khí sắc không còn u ám như trước, Vương Nạp Ngôn cười ha hả: 'Tải nhi không tệ, Tiểu Tô càng không tệ, nếu không có hiểm nguy nào khác, con đường Ngoại Cảnh của bọn họ sẽ rộng mở thênh thang.'"
+    },
+    "26": {
+      "issue": "'nhìn chằm chằm, thần trí lơ đãng' mâu thuẫn và chưa sát '看得怔怔出神' (ngẩn ngơ xuất thần).",
+      "suggestion": "Tề Chính Ngôn nhìn đến ngẩn ngơ xuất thần, thực lực mà Mạnh Kỳ biểu hiện còn hơn lúc cùng hắn giao thủ ba phần."
+    },
+    "33": {
+      "issue": "'giấu trong hòm' là dịch thô từ '压箱底' (áp sương để - vốn là đồ giấu kín đáy rương, nghĩa bóng là bài tẩy/tuyệt kỹ cuối cùng).",
+      "suggestion": "Tất nhiên, hắn có thủ đoạn cuối cùng, bản thân Mạnh Kỳ cũng còn những bài tẩy chưa tung ra, không kể đến Lôi Hân và Tử Thương, 'Xả Thân Quyết' cũng chưa từng dùng tới."
+    },
+    "34": {
+      "issue": "Sai chính tả 'Mông Kim Cương', thực tế tên lóng của Mạnh Kỳ là 'Mãng Kim Cương' (Mãng/Mảng nghĩa là trăn/mãng xà hoặc lỗ mãng, ở đây dịch sát là Mãng Kim Cương).",
+      "suggestion": "Mạnh Kỳ đang định bày tỏ cảm xúc sảng khoái tương tự, cùng tâm tình gặp được đối thủ xứng tầm, bỗng nghe trong tiếng hoan hô xen lẫn những lời như 'Mãng Kim Cương', biểu tình lập tức cứng đờ."
+    },
+    "45": {
+      "issue": "Lỗi dịch tên nhân vật, danh từ và sai nghĩa cấu trúc câu.",
+      "suggestion": "Sửa thành: Kết quả chiến đấu: … ngày 15 tháng Giêng, Lũng Nam, gặp phải lão hộ pháp Văn Hương Giáo ‘Vô Tâm Lực Sĩ’; lúc ấy đất nứt, đá lăn xuống, sức mạnh Bán Bộ Ngoại Cảnh hiện rõ, nhưng nàng đã dùng ‘Kiếm Xuất Vô Ngã’ mà Tô Kiếm Thần năm xưa nhờ đó mà thành danh, ánh kiếm ngang trời, đổi màu trời đất, trọng thương Vô Tâm Lực Sĩ, sau đó trải qua một trận chiến đẫm máu, trong lúc trọng thương, đã dùng chiêu kiếm Ngoại Cảnh nghi là ‘Kích Thương Hải’ để tiêu diệt đối thủ, hơn nữa khả năng là đã đả thông huyệt đạo thứ tám trong trận chiến, sau đó nàng bị thương trốn đi xa, tung tích không rõ."
+    },
+    "52": {
+      "issue": "Câu dịch bị cụt lủn ở cuối, thiếu vế dịch và lỗi dịch ‘大还丹’ (Đại Hoàn Dan), ‘密地静修’ (Mật địa tĩnh tu).",
+      "suggestion": "Sửa thành: Mạnh Kỳ thở dài, vừa kính phục khao khát, lại vừa trút bỏ được lo lắng. Giang Chỉ Vi có Đại Hoàn Dan, trọng thương trốn đi coi như an toàn, nàng đã đột phá như vậy thì sau đó hẳn là sẽ đến mật địa tĩnh tu, tiêu hóa thu hoạch, củng cố cảnh giới, chờ đợi nhiệm vụ tử vong."
+    },
+    "53": {
+      "issue": "Lỗi lọt tiếng Việt thô và thiếu mượt mà ‘Tiểu Tử’ (nên là tiểu cẩu/trạng thái biến thành tiểu thú hoặc giữ nguyên tùy ngữ cảnh, nhưng ở đây nguyên tác là 小紫 - Tiểu Tử/Tiểu Tử là tên tiểu thú, hoặc dịch là trạng thái Tiểu Tử).",
+      "suggestion": "Sửa thành: Nhưng vì sao chỉ xếp thứ tư? Mạnh Kỳ hơi bất bình, nhưng lập tức nhớ đến Đa Nhĩ Xát đã chết dưới tay Cố Tiểu Tang, tuy lúc đó hắn liều mạng đến mức trọng thương, nhưng trạng thái của Cố Tiểu Tang cũng không đúng, phần lớn thời gian ở trong trạng thái Tiểu Tử, hơn nữa sau đó căn bản không hề ra tay nghiêm túc."
+    },
+    "54": {
+      "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch; Lỗi dịch cụm từ ‘始终未能成为外景’ và câu văn lủng củng.",
+      "suggestion": "Sửa thành: Thêm vào đó ‘Vô Tâm Lực Sĩ’ từng bị trọng thương, cho đến nay vẫn chưa thể bước chân vào Ngoại Cảnh, trách chi Lục Phiến Môn lại xếp hạng như vậy."
+    },
+    "57": {
+      "issue": "Lỗi dịch chính tả ‘không xui phát tinh huyết’ và cấu trúc từ Hán Việt thô.",
+      "suggestion": "Sửa thành: “Võ công: Sáu khiếu hoặc bảy khiếu, Kim Chung Tráo tầng thứ sáu, man lực kinh nhân, tinh thần cường đại; tay trái cầm kiếm tay phải cầm đao, kiếm pháp tinh diệu, giỏi việc chém giết, đao pháp thì lĩnh hội được chân ý thức thứ nhất và thức thứ hai của A Nan Phá Giới Đao, có thể liên tục thi triển khi không thúc đẩy tinh huyết, lại nắm bắt được tinh yếu, đao pháp khai khiếu đã đạt đến mức lô hỏa thuần thanh, có thể cương có thể nhu, có thể mãnh có thể quỷ, khi thì lấy sự nhanh nhẹn, khi thì lấy khí thế, xứng bậc đại gia, ngoài ra còn có thủ đoạn triệu hồi thiên lôi.”"
+    },
+    "58": {
+      "issue": "Lỗi lặp từ ‘trường thao trường’ và dịch sai ‘邺都郡衙校场’ (Diệp Đô quận nha hiệu trường).",
+      "suggestion": "Sửa thành: “Chiến tích: Giao chiến giết chết ‘Bạch Đầu Thốc Cưu’ An Quốc Tà; dẫn một đạo thiên lôi chém chết ‘Thanh Ngọc Thủ’ Nguyên Mạnh Chi; san bằng Tà Lĩnh; chính diện đánh lùi ‘Lập Địa Diêm La’ Vưu Hoàn Đa; tại võ trường quận nha Diệp Đô, nửa chiêu hiểm thắng ‘Thủ Chính Kiếm’ Vương Tải, cuồng mãnh vô song, đao pháp kinh nhân.”"
+    },
+    "61": {
+      "issue": "Dịch sai từ '弃徒' (kẻ bỏ đi/kẻ bị trục xuất khỏi môn phái) thành 'Xả đồ', từ này không có nghĩa trong tiếng Việt.",
+      "suggestion": "Kẻ phản đồ Thiếu Lâm"
+    },
+    "62": {
+      "issue": "Câu dịch 'Đao Cuồng đã hẹn ở đâu rồi' không sát nghĩa và khó hiểu với '说好的刀狂呢'",
+      "suggestion": "Nói tốt là Đao Cuồng cơ mà... Mạnh Kỳ trước mắt tối sầm, Cuồng Đao là quỷ gì!"
+    },
+    "65": {
+      "issue": "Cụm từ 'đông đúc một phòng' là lối dịch sát nghĩa đen từ '济济一堂', nghe rất cứng.",
+      "suggestion": "hội tụ đông đủ"
+    },
+    "68": {
+      "issue": "Cụm 'từ '望着桓州六扇门衙门走去' bị dịch nhầm thành 'nhìn về phía', ngoài ra '青绶捕头' nên dịch là Thanh Thụ Bộ Đầu thay vì Bộc Đầu.",
+      "suggestion": "đi về phía nha môn Lục Phiến Môn Hoành Châu, bên cạnh có Thanh Thụ Bộ Đầu Khổng Dật đi theo."
+    },
+    "72": {
+      "issue": "Cụm '风度翩翩外表下' dịch là 'phong thái phi phi' là sai chính tả/từ Hán Việt (đáng lẽ là phiêu phiêu hoặc bảnh bao/tiêu sái).",
+      "suggestion": "phong thái tiêu sái"
+    },
+    "74": {
+      "issue": "Lỗi dịch chức vụ '青绶捕头' thành 'Thanh Thụ Bộc Đầu' và cấu trúc 'như thuộc lòng gia bảo' lủng củng.",
+      "suggestion": "Khổng Dật với tư cách là Thanh Thụ Bộ Đầu của Lục Phiến Môn, nắm rõ như lòng bàn tay các tư liệu về Võ Cử."
+    },
+    "75": {
+      "issue": "Dịch sai sót '对每个动手都不存轻视之心' (đối với mỗi người ra tay/đối thủ đều không có lòng khinh thị).",
+      "suggestion": "Mạnh Kỳ lặng lẽ lắng nghe, đối với bất kỳ đối thủ nào cũng không hề khinh suất."
+    },
+    "81": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '魁' vào giữa câu tiếng Việt.",
+      "suggestion": "“Tô thiếu hiệp, kỳ võ cử lần này, ngôi đầu bảng lẽ ra phải thuộc về ngươi.”"
+    },
+    "83": {
+      "issue": "Thiếu động từ trong vế 'ấn tượng sâu sắc', câu văn bị cụt.",
+      "suggestion": "Trong số họ, thậm chí còn không ít người đã tận mắt chứng kiến trận chiến giữa Mạnh Kỳ và Vương Tải, vô cùng ấn tượng với cảnh tượng ấy, hết mực tôn sùng thực lực của Mạnh Kỳ."
+    },
+    "85": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '魁' vào giữa câu tiếng Việt.",
+      "suggestion": "“Tô thiếu hiệp, kỳ võ cử lần này, ngôi đầu bảng lẽ ra phải thuộc về ngươi!”"
+    },
+    "86": {
+      "issue": "Bản dịch gốc bị cụt đuôi (cầu nguyệt phiếu/đề cử...)",
+      "suggestion": "Chương lớn bốn ngàn chữ, cầu vé tháng!"
+    }
+  }
+}

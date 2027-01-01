@@ -6,9 +6,19 @@
   "fixed_count": 8,
   "qc_issues": [
     {
+      "id": 14,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
       "id": 17,
-      "type": "CONVERTISM",
-      "issue": "Dính từ convert: 'da đầu tê dại'"
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 52,
+      "type": "EDITORIAL_LEAK",
+      "issue": "Bị chép nhầm lời ghi chú biên tập thay vì câu dịch"
     }
   ],
   "paragraphs": [
@@ -18,7 +28,7 @@
     },
     {
       "cn": "对于孟奇主动提及的雷痕印记，张远山、江芷微和罗胜衣等人并没有感觉奇怪，一则他能召唤天雷之事，人尽皆知，二则谁都有奇遇，当时他没详细提九霄神雷矛精气附体之事乃人之常情，大家是队友，又不是夫妻，知晓彼此大概实力和手段，明白没有恶意即可，就像刚才江芷微也只是说自己得了奇遇，开了口窍，掌握了“击沧海”，具体奇遇是什么则没有提。",
-      "vi": "Đối với việc Mạnh Kỳ chủ động đề cập đến lôi ngân ấn ký, Trương Viễn Sơn..."
+      "vi": "Đối với việc Mạnh Kỳ tự nguyện nhắc tới ấn ký Thế Lôi, Trương Viễn Sơn, Giang Chỉ Vi, La Thắng Y cùng những người khác không cảm thấy lạ lẫm. Thứ nhất, khả năng triệu hồi thiên lôi của hắn đã được mọi người biết tới; thứ hai, mọi người đều có thể gặp kỳ ngộ, nên lúc ấy hắn không chi tiết nói về việc tinh khí Cửu Tiêu Thần Lôi mâu gắn vào thân thể, điều ấy vốn là thường tình. Họ là đồng đội, không phải vợ chồng, nhau hiểu đại khái sức mạnh và thủ đoạn, nhận thấy không có ác ý là đủ. Như Giang Chỉ Vi vừa mới nói, nàng chỉ khẳng định mình đã gặp kỳ ngộ, khai khẩu khiếu, nắm được “Kích Thương Hải”, mà không đề chi tiết kỳ ngộ ấy."
     },
     {
       "cn": "而有神雷精气附体的情况下，选择“紫雷七击”是再正常不过的想法，毕竟雷神一脉最著名的刀法、矛法便是神宵九灭、霸王六斩和紫雷七击，前两者乃法身招式，孟奇距离兑换还很遥远，后者则可以换取一招了。",
@@ -34,11 +44,11 @@
     },
     {
       "cn": "符真真原本有一口师门所赐利器长剑，但品阶不高，因此一眼就看中了一长一短的鸳鸯剑，神情安恬喜乐地念著剑身上的篆文：“白首相知剑，白首相知……”",
-      "vi": "...vì vậy nàng liếc mắt là đã để ý đến một cặp uyên ương kiếm dài ngắn..."
+      "vi": "Phù Chân Chân vốn có một thanh kiếm trường lợi khí do sư môn ban tặng, nhưng cấp bậc không cao, nên ngay lập tức nàng đã để mắt tới một cặp kiếm ân dương, một dài một ngắn; với thần thái an nhiên hỷ lạc, nàng đọc lên các ký tự khắc trên thân kiếm: “Bạch Thủ Tương Tri Kiếm, Bạch Thủ Tương Tri…”."
     },
     {
       "cn": "“白首相知剑”，不错的利器宝剑，长剑阴柔，短剑阳刚，与普通截然相反，炼制之人乃一对夫妻，恩爱白首，铸剑留念，削铁如泥，缠缠绵绵，剑气扰人，别有特异，被四皇子所得，原本价值三百五十善功，若换给六道轮回之主，只能得到一百五十善功。",
-      "vi": "\"Uyên Ương kiếm\", một thanh lợi khí bảo kiếm không tồi..."
+      "vi": "“Bạch Thủ Tương Tri Kiếm” là một thanh bảo kiếm lợi khí không tầm thường; kiếm trường mang âm nhu, kiếm đoản mang dương cương, hoàn toàn trái ngược với kiếm thường. Người luyện kiếm là một đôi vợ chồng, yêu thương nhau tới bạc đầu, đúc kiếm làm kỷ niệm; kiếm có thể xé sắt như bùn, lưỡi kiếm quấn quýt kéo dài, kiếm khí làm phiền người, có nét đặc biệt. Khi được Tứ Hoàng Tử nhận, giá trị ban đầu ba trăm năm mươi Thiện Công; nếu đổi cho Lục Đạo Luân Hồi Chi Chủ, chỉ được một trăm năm mươi Thiện Công."
     },
     {
       "cn": "“如果喜欢，两百善功拿走。”孟奇一副摆地摊的模样。",
@@ -50,7 +60,7 @@
     },
     {
       "cn": "“好。”符真真交易给了孟奇两百善功，取走了“白首相知剑”，长剑自用，短剑悄悄别在了张远山腰间。",
-      "vi": "...lấy đi \"Uyên Ương kiếm\". Trường kiếm dùng cho bản thân..."
+      "vi": "“Tốt.” Phù Chân Chân giao cho Mạnh Kỳ hai trăm Thiện Công, đổi lấy “Bạch Thủ Tương Tri Kiếm”; kiếm trường để dùng cho bản thân, còn kiếm đoản lặng lẽ gắn vào eo Trương Viễn Sơn."
     },
     {
       "cn": "她顺手将自己得到的没什么太大用处的开窍秘籍与师门长剑丢入了中央光柱：“我还有八百九十善功，嗯，得还远山两百六十善功，兑换天视地听丸两百六十善功。剩下打算换一本毒经，一些毒材，自行调配。”",
@@ -70,7 +80,7 @@
     },
     {
       "cn": "还剩三百七十善功，又要毒经又要材料……孟奇瞄了一眼，顿时心中有数：“可以兑换《王难姑毒经》，只用两百善功。”",
-      "vi": "Còn lại ba trăm bảy mươi Thiện Công, vừa muốn Độc Kinh vừa muốn tài liệu... Mạnh Kỳ liếc nhìn một cái, lập tức có số trong lòng: \"Có thể đổi 'Vương Nan Cô Độc Kinh', chỉ cần hai trăm Thiện Công.\""
+      "vi": "Còn ba trăm bảy mươi Thiện Công, lại muốn Độc Kinh và vật liệu… Mạnh Kỳ liếc mắt, tức trong lòng nắm thấu: “Có thể đổi lấy 《Vương Nan Cô Độc Kinh》, chỉ cần hai trăm Thiện Công.”"
     },
     {
       "cn": "符真真仔细一看，脸绽光芒：“这本毒经不错，孟奇你对这方面好像很了解的样子？”",
@@ -82,7 +92,7 @@
     },
     {
       "cn": "符真真也只是顺嘴一说，不甚在意，兑换出《王难姑毒经》后，开始挑选起毒物材料，这方面，谁也比不过她，只能看着她一件件挑选，什么朱红阴花，什么腐毒尸粉，什么万毒朱蛤毒液，什么断肠草……看得孟奇等人有点头皮发麻，觉得不能轻易招惹她。",
-      "vi": "Phù Chân Chân cũng chỉ là nói qua loa, không để ý nhiều. Sau khi đổi được \"Vương Nan Cô Độc Kinh\", nàng bắt đầu chọn lựa độc vật tài liệu. Về phương diện này, ai cũng không bằng nàng, chỉ có thể nhìn nàng chọn từng món. Cái gì Chu Hồng Âm Hoa, cái gì Phủ Độc Thi Phấn, cái gì Vạn Độc Chu Hạp độc dịch, cái gì Đoạn Trường Thảo... khiến Mạnh Kỳ và những người khác cảm thấy da đầu tê dại, cảm thấy không thể dễ dàng chọc giận nàng."
+      "vi": "Phù Chân Chân chỉ nói qua loa, không đặt bận tâm; đổi được 《Vương Nan Cô Độc Kinh》 sau, nàng bắt đầu sắp xếp các vật liệu độc. Trong lĩnh vực này, không ai sánh kịp nàng; mọi người chỉ có thể đứng nhìn nàng lựa chọn từng món: gì là “Chu Hồng Âm Hoa”, gì là “Phú Độc Thể Phấn”, gì là “Vạn Độc Trúc Hà Độc Dịch”, gì là “Đoạn Trường Thảo”… Nhìn vậy, Mạnh Kỳ và những người kèm theo thấy da đầu rùng mình, cảm thấy không nên khinh bỉ nàng."
     },
     {
       "cn": "这些都是材料，不经炼制，发挥不出太大效果，所以价格都不高，零零碎碎一起花了符真真一百五十善功，余下二十善功备用。",
@@ -98,7 +108,7 @@
     },
     {
       "cn": "换给同伴比丢给六道轮回之主划算多了，对双方来说都是，而现在需要利器长剑又没有的只得葛怀恩一人。",
-      "vi": "Đổi cho đồng bạn còn hơn ném cho Lục Đạo Luân Hồi Chi Chủ, đối với cả hai bên đều là như vậy, mà hiện tại cần lợi khí trường kiếm lại không có, chỉ có mỗi một mình Cát Hoài Ân."
+      "vi": "Việc trao cho đồng môn hơn hẳn việc ném cho Lục Đạo Luân Hồi Chi Chủ, lợi cho cả hai bên; nay khi cần kiếm dài lợi khí mà không có, chỉ có Cát Hoài Ân một mình có thể đáp ứng."
     },
     {
       "cn": "葛怀恩温和斯文，轻轻颔首：“孟兄，在下要那口成仁取义剑。”",
@@ -190,7 +200,7 @@
     },
     {
       "cn": "也就是，差不多得花费两千善功……孟奇有点牙疼和心疼，好不容易攒起来的善功，不过自己也必须跨出这一步了，刚靠阿难破戒刀法实在隐患不小，不提阿难似乎还活着，还在轮回的事情，光是一刀刀劈下去，容易成为真和尚，就让人头皮发麻。",
-      "vi": "Đổi thành: 'Thiện Công vất vả lắm mới tích cóp được...'"
+      "vi": "Nói cách khác, gần như phải tiêu tốn hai ngàn thiện công… Mạnh Kỳ vừa đau răng vừa đau tim, thiện công mà khó nhọc tích lũy được, giờ lại phải hy sinh; tự mình cũng phải bước qua ngưỡng này. Chỉ dựa vào pháp A Nan Phá Giới Đao thực sự tiềm ẩn hiểm nguy, chưa kể A Nan dường như vẫn còn sống, vẫn đang luân hồi. Chỉ cần một lưỡi dao rải rác, dễ dàng biến thành chánh tăng thật, khiến người ta rợn tóc gáy."
     },
     {
       "cn": "“紫雷劲一千善功，第五式‘狂雷震九霄’一千善功。”孟奇做出了决定，既然是作为绝招，必须得刚猛霸道，而不是外景日常之用。",

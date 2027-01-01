@@ -1,0 +1,133 @@
+{
+  "id": 237,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 31,
+  "flagged": {
+    "13": {
+      "issue": "Câu cuối 'và无可阻挡的' bị cụt chữ, thiếu danh từ phía sau.",
+      "suggestion": "tràn đầy uy nghi của bậc vương giả và khí thế không thể cản phá."
+    },
+    "16": {
+      "issue": "Dịch nhầm '血刀刀法的诡' (Huyết Đao đao pháp chi quỹ) thành 'Đao Máu của Lôi Đao Cuồng Tăng' và sai trật tự.; Dịch nhầm '法 kiếm' và cụm phía sau.",
+      "suggestion": "sự diễn giải của hắn đối với tinh nghĩa đao pháp khiến không ít người vây xem phải thốt lên kinh ngạc."
+    },
+    "17": {
+      "issue": "'碰撞之上不大' dịch thành 'Đao kiếm va chạm không lớn' nhưng dùng từ 'trên' sai ngữ pháp; '刺向左剑' dịch thành 'đâm vào kiếm trái' là sai nghĩa (trong ngữ cảnh này Vương Tải chỉ có một kiếm, có thể là lỗi dịch từ '斜挑起来，荡开左侧' hoặc tương tự, nhưng ở đây '左剑' có thể là tự kiếm hồi viện hoặc lệch đi).",
+      "suggestion": "Tiếng đao kiếm va chạm không lớn mà trong trẻo dễ nghe, còn Thủ Chính Kiếm của Vương Tải dưới sự 'giúp đỡ' của 'Khinh Ngữ' do Mạnh Kỳ phóng ra liền bị hất lệch lên trên."
+    },
+    "20": {
+      "issue": "Cụm từ 'do không phải do tự nguyện' lặp từ 'do', 'da thịt mang sắc âm kim kiên cố' lệch nghĩa so với 'đột tiếu trướng kiên cố sắc thải đích ám kim' (暗金之中)",
+      "suggestion": "Do không phải tự nguyện, lại thêm phần lớn kình lực và khí thế đều đã tiêu hao trong khoảnh khắc giao phong đao kiếm vừa rồi, “Thủ Chính” không thể xuyên thủng vai Mạnh Kỳ, chỉ chui sâu được nửa tấc, rồi dừng lại trong lớp màu ám kim mang sắc thái kiên cố."
+    },
+    "21": {
+      "issue": "Tên nhân vật 'Mông Kim Cang' sai so với bản gốc '莽金刚' (Mãng Kim Cang).",
+      "suggestion": "lại quên mất Mãng Kim Cang!"
+    },
+    "22": {
+      "issue": "Dùng 'tứ đệ' là chưa chính xác với mối quan hệ chú cháu trong bản gốc '四侄' (tứ chất / cháu thứ tư).",
+      "suggestion": "hiểu ra đứa cháu thứ tư đã rơi vào bẫy!"
+    },
+    "24": {
+      "issue": "Lặp lại từ 'tứ đệ' (sai thành chú cháu)",
+      "suggestion": "tuyệt đối không cho đứa cháu thứ tư cơ hội hồi khí!"
+    },
+    "25": {
+      "issue": "Lại lặp lại từ 'tứ đệ'",
+      "suggestion": "chuẩn bị đổi chiêu."
+    },
+    "27": {
+      "issue": "Thiếu từ 'khao khát' hoặc cấu trúc bị đứt đoạn 'sự khao khát của Vương Tái đối với vạn vật'",
+      "suggestion": "tựa như sự khao khát của Vương Tái đối với đủ loại sự vật, từ hư ảo chuyển sang đục ngầu, mười trượng hồng trần thêu hoa như khói!"
+    },
+    "30": {
+      "issue": "Câu cuối 'có đủ loại thứ mà cầu mà không được' đọc chưa mượt mà văn phong võ hiệp.",
+      "suggestion": "Nhưng rốt cuộc vẫn có đủ loại tâm tư, có những thứ cầu mà không được!"
+    },
+    "31": {
+      "issue": "Cụm 'đột nhiên tự hành' bị lọt tiếng Hán Việt cùn cụt.",
+      "suggestion": "Nhưng Hạo Nhiên chi khí trong cơ thể đột nhiên tự động vận chuyển, tà niệm lập tức tiêu tan."
+    },
+    "34": {
+      "issue": "Cụm 'di chuyển nhục thân' chưa chuẩn nghĩa của '移肉身之躯' (dịch chuyển thể xác/thân xác).",
+      "suggestion": "dù môi trường có khắc nghiệt đến đâu, cũng không dời được chí hướng của bản thân, không dời được thân xác, kiên cố như bàn thạch!"
+    },
+    "36": {
+      "issue": "Câu 'Họ đều chứng kiến dị sắc' lậm cấu trúc Hán và cụm 'cưỡng chế nâng cao' chưa mượt.",
+      "suggestion": "Họ đều trố mắt kinh ngạc. Sự bộc phát cưỡng ép của “Uy Vũ Bất Năng Khuất” cộng với khả năng phòng thủ của “Bần Tiện Bất Năng Di” quả nhiên phi phàm, sau khi rơi vào bẫy đao pháp, vô lực hồi phòng, mà vẫn có thể chặn được đao chiêu Ngoại Cảnh!"
+    },
+    "38": {
+      "issue": "Dấu chấm bị ngắt cụt giữa câu ('chiếu rọi. Một kiếm này'), cụm 'trí tử địa nhi hậu sinh' nên thuần Việt hóa, và cụm cuối 'có tiền không hồi' sai nghĩa gốc '有前无回' (có tiến không lùi).",
+      "suggestion": "nhưng vào lúc này, dưới ánh mặt trời chiếu rọi, kiếm này vẫn tỏ ra sáng sủa thuần khiết, mang theo khí thế liều chết để sống. Có tiến không lùi, tiến thẳng không quay đầu!"
+    },
+    "42": {
+      "issue": "Dịch cụm từ 'kim tàng' từ chữ Hán 金汤 (kim thang) bị sai thành 'kim tàng', và cấu trúc 'phát ra tiếng chuông sắt bị khối gỗ đập' chưa mượt.",
+      "suggestion": "Kiếm dài của Vương Tải thu về kỳ lạ nhanh hơn kiếm gỗ của Mạnh Kỳ, lưỡi kiếm vừa vặn chặn ngang mi tâm thì va chạm với mũi kiếm gỗ, phát ra âm thanh như chuông sắt bị khối gỗ đập vào, “Bần Tiện Bất Năng Di” được thủ hộ kiên cố như thành đồng vách sắt!"
+    },
+    "43": {
+      "issue": "Cụm 'Công xuất sắc, thủ tuyệt mỹ' lậm cấu trúc Hán, 'tiếng thì thầm của Mạnh Kỳ lại chém ra' dùng từ không phù hợp với ngữ cảnh đao chiêu.",
+      "suggestion": "Công đẹp, thủ hay, quần chúng đang định cất tiếng khen ngợi, cho rằng màn giao tranh này đến đây là chấm dứt, thì một đao 'Thanh Ngữ' của Mạnh Kỳ lại chém ra."
+    },
+    "45": {
+      "issue": "Lỗi trật tự từ 'Vương Na Ngôn đồng tử co rút' và dịch 'phản kích' chưa chuẩn.",
+      "suggestion": "\"Hắn lại có thể chém ra thêm một đao A Nan Phá Giới Đao Pháp!\" Đồng tử Vương Na Ngôn co rụt lại, vô cùng chấn động, với thực lực Lục Khiếu và Thất Khiếu mà không dùng các thủ đoạn như Thiên Ma Giải Thể, vậy mà lại có thể liên tiếp thi triển hai thức Ngoại Cảnh đao chiêu!"
+    },
+    "46": {
+      "issue": "Dịch 'hít lấy tinh thạch' chưa tự nhiên, 'trong khí chân' là lỗi lộn xộn trật tự từ của 'chân khí'.",
+      "suggestion": "Mạnh Kỳ hấp thu tinh thạch Ma Tôn, tu luyện thượng thừa công pháp và Bất Tử Ấn Pháp, nên về chân khí và thể phách đã sớm có được nền tảng để không cần dùng Xả Thân Quyết mà vẫn liên tiếp tung ra “Đoạn Thanh Tịnh” và “Lạc Hồng Trần”, chỉ là nửa năm trước vướng vì nguyên thần chưa mạnh, tinh thần chưa đủ nên vẫn không tài nào làm được."
+    },
+    "48": {
+      "issue": "Lỗi dịch 'phản kích từ hai thức' (thực chất là phản phệ do dùng chiêu thức) và 'bất an lo lắng'.",
+      "suggestion": "Hắn cố nén cơn đau đầu như muốn nứt ra vì tinh thần gần như kiệt quệ cùng cảm giác linh hồn bị xé rách, cố nén sự phản phệ do liên tiếp dùng hai thức A Nan Phá Giới Đao Pháp, ảo ảnh trong đầu liên miên trào dâng, tiếng ồn trong tai vang vọng không dứt khiến tâm trí bứt rứt không yên, thế nhưng tay cầm đao vẫn vững vàng không đổi!"
+    },
+    "52": {
+      "issue": "Dịch 'thanh Thanh Ngữ' sai nghĩa (轻语 ở đây là tên chiêu thức trong đao pháp, không phải tiếng thì thầm).",
+      "suggestion": "Khuôn mặt Vương Tải hơi vặn vẹo, dường như vừa thoát khỏi trạng thái mất đi sự thanh tịnh, trường kiếm trong tay hắn kỳ lạ lật ngang, kỳ lạ dùng thân kiếm để nghênh địch, nhưng điều kỳ lạ hơn cả là hắn đã chặn được chiêu 'Thanh Ngữ' của Mạnh Kỳ!"
+    },
+    "58": {
+      "issue": "Giữ nguyên từ Hán việt 'hiệt hiệt' nghe rất cứng và không thuần Việt.",
+      "suggestion": "Trường đao cương mãnh, uy thế ngút trời."
+    },
+    "59": {
+      "issue": "Dùng từ 'gượng gạo' chưa lột tả hết ý 'khốn đốn/gượng chống đỡ' của từ 強撑.",
+      "suggestion": "Tinh thần Mạnh Kỳ khô kiệt, không còn khả năng kiểm soát biến hóa chi đạo, cho nên đành dốc sức phát huy tinh nghĩa cương mãnh của đao pháp, dựa vào chân khí luôn duy trì ở trạng thái đỉnh cao cùng sức mạnh ban tặng từ Huyền Công và Kim Chung Tráo để gượng chống tấn công."
+    },
+    "62": {
+      "issue": "Câu 'một đao vừa rồi còn chưa kịp tàn, đao tiếp theo đã hung mãnh hơn' dịch thoát ly nguyên tác '一刀刚猛过一刀地劈下' (chém xuống một đao sau cương mãnh hơn một đao trước).",
+      "suggestion": "Mạnh Kỳ nghiến chặt răng, căn bản không cho Vương Tải cơ hội hồi khí, từng đao chém xuống càng lúc càng hung mãnh."
+    },
+    "63": {
+      "issue": "Từ 'phôi pha' không phù hợp ngữ cảnh '心浮气躁' (tâm thần bất định, nôn nóng cáu kỉnh).",
+      "suggestion": "Còn Vương Tải vẫn đang chịu ảnh hưởng của Đoạn Thanh Tịnh, tâm thần bất định, toàn thân mệt mỏi..."
+    },
+    "67": {
+      "issue": "Cụm từ 'man bất lý' và 'nguyên thủy chi mỹ' lậm cấu trúc Hán Việt, nghe cứng nhắc.",
+      "suggestion": "Người quan chiến nhìn đến ngây dại, sự cuồng mãnh của đao cuồng Tô Mạnh hoàn toàn vượt ngoài sức tưởng tượng của họ, nhưng kiểu tấn công vô lý bá đạo ấy lại khiến bọn họ cảm nhận được một thứ vẻ đẹp sức mạnh nguyên thủy..."
+    },
+    "69": {
+      "issue": "Cụm 'đang dồn lực vào thân' sai nghĩa chữ '正著上身' (đang cởi trần / ở trần).",
+      "suggestion": "...cảm thấy hắn giống như thợ rèn đang ở trần, mồ hôi đầm đìa, dùng cự chùy nện vào sắt đá."
+    },
+    "76": {
+      "issue": "Từ 'xa văng' không chuẩn tiếng Việt.",
+      "suggestion": "Tiếng động vang xa, thời gian như chậm lại..."
+    },
+    "77": {
+      "issue": "Cụm 'một cái bị đánh bật' dịch thô từ chữ '一下'.",
+      "suggestion": "Tay phải hắn run rẩy kịch liệt, trường kiếm lập tức bị đánh văng!"
+    },
+    "78": {
+      "issue": "Câu 'trường kiếm đung đưa, khinh ngữ thâm nhập' dịch sai hoặc lọt từ lạ, bản gốc là '长剑荡开，轻语深入' (trường kiếm bị đánh vạt, Khinh Ngữ đâm sâu vào).",
+      "suggestion": "Trường kiếm bị đánh vạt, Khinh Ngữ đâm sâu vào."
+    },
+    "79": {
+      "issue": "Cụm 'đại thanh cười' lậm cấu trúc Hán ngữ.",
+      "suggestion": "Mạnh Kỳ thu trường đao, lùi lại một bước, thất khiếu rớm máu, ngửa mặt cười lớn:"
+    },
+    "81": {
+      "issue": "Cụm từ 'hốc hổ khẩu' là sự lặp thừa từ (hổ khẩu vốn không phải là hốc).",
+      "suggestion": "Hổ khẩu Vương Tái run rẩy, nứt toác, máu tươi nhuộm đỏ chuôi kiếm, nhưng hắn cũng cất tiếng cười lớn:"
+    }
+  }
+}

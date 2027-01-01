@@ -1,0 +1,121 @@
+{
+  "id": 224,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 10,
+  "flagged_count": 28,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'con dân bình dân' lặp từ và thuần Việt hóa quá mức, câu văn chưa mượt.",
+      "suggestion": "Yết Đô Võ Quán mở ra con đường thăng tiến cho con em bình dân, cũng xem như công đức vô lượng."
+    },
+    "4": {
+      "issue": "Dịch '青绶捕头孔昱' thành 'Khổng Dực – thanh thú của Thanh Thược Yết Đô' là sai lệch hoàn toàn so với bản gốc (Thanh thụ ở đâu ra, và 青绶 là Thanh Thụái/Thanh Thụ Bổ Đầu). Cần dịch đúng chức tước.",
+      "suggestion": "Chẳng bao lâu, Thanh thụ bổ đầu Khổng Dực của Yết Đô, ngoại sự trưởng lão Hoàng gia Hoàng Nguyên Hoa, ngoại chấp sự Hoán Hoa Kiếm Phái Liên Thủy Dao, cùng chủ sự Tề Chính Ngôn v.v. đã đến..."
+    },
+    "6": {
+      "issue": "'Gia ta trọng tài' là cấu trúc Hán Việt gượng gạo.",
+      "suggestion": "Nhà ta tiếc tài, quyết định cho hắn cơ hội tu luyện công pháp thâm sâu."
+    },
+    "10": {
+      "issue": "Tên nhân vật 何暮 bản gốc là 'Hà Mộ', dịch thành 'Hạ Mịch' là sai âm.",
+      "suggestion": "Hà Mộ của Thanh Phong Võ Quán..."
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Đoạn 'thứ hiếm thấy nhất là những英才... và những cao thủ...' có lọt chữ Hán chưa dịch, đồng thời 'võ quán đại tỷ' là gõ sai chính tả (đại bỉ).",
+      "suggestion": "Trong đại tỷ võ quán, thứ hiếm thấy nhất là những nhân tài sơ khai mắt khiếu và những cao thủ Súc Khí tiểu thành..."
+    },
+    "12": {
+      "issue": "Dùng nhầm tên 'Hạ Mịch', và 'phán quan võ sư' nên dịch là 'võ sư tài phán' hoặc 'các võ sư phán xử'.",
+      "suggestion": "Theo lời bàn luận của các võ sư tài phán và người quan chiến. Hà Mộ dùng kiếm như đánh cờ..."
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "'thiên tài ngang ngược' không sát nghĩa '天才横溢' (thiên tài bộc lộ rực rỡ / tài năng trác tuyệt).",
+      "suggestion": "...nhưng cũng không loại trừ khả năng hắn có tài năng trác tuyệt."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Dấu chấm giữa câu 'Điều này khiến Vương Tắc đắc ý. Thân tâm sảng khoái.' làm đứt quãng mạch văn.",
+      "suggestion": "Điều này khiến Vương Tắc đắc ý, thân tâm sảng khoái."
+    },
+    "22": {
+      "issue": "Dùng từ 'thiện trường' (lậm Hán Việt) và 'vật thể chuyển động nhanh' chưa sát nghĩa 'nhanh nhẹn/thao tác nhanh'.",
+      "suggestion": "Nếu nhãn khiếu đã khai, rất giỏi bắt dính những thứ nhanh nhẹn..."
+    },
+    "25": {
+      "issue": "Lỗi chính tả: '欲欲跃试' phải là 'dục dục dục thí' (nóng lòng muốn thử).",
+      "suggestion": "khiến hắn vô cùng ngứa ngáy muốn thử sức:"
+    },
+    "26": {
+      "issue": "Thiếu chữ 'hơn' ở vế 'chân khí mạnh hơn'.",
+      "suggestion": "Lực lượng của đối phương lớn hơn ngươi, chân khí mạnh hơn, tốc độ nhanh hơn ngươi..."
+    },
+    "27": {
+      "issue": "Dùng lặp từ 'thiện trường' (擅长).",
+      "suggestion": "Cẩn trọng, giỏi bố cục, giỏi dẫn dụ đối phương vào bẫy."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '摆好' chưa dịch.",
+      "suggestion": "lập sẵn thế thức ra chiêu."
+    },
+    "34": {
+      "issue": "Cấu trúc 'dùng hết toàn thân lực' hơi cứng.",
+      "suggestion": "Chiêu này, hắn đã dốc hết toàn lực, chân khí cạn kiệt, không chừa lại chút dư địa nào..."
+    },
+    "47": {
+      "issue": "Dịch chưa thoát ý, từ 'cẩu thả' không phù hợp ngữ cảnh võ hiệp chê đối phương đánh liều.",
+      "suggestion": "Sao hắn lại lỗ mãng thế! Không màng đến những biến hóa tiếp theo!"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '鲤鱼打挺' chưa dịch.; Dịch thoát ý đoạn '懒驴打滚' thành 'như con lừa lười lăn lộn' nghe hơi văn nói hiện đại, nên dùng thuật ngữ võ hiệp bình dân hơn.",
+      "suggestion": "Hắn nghiến răng lăn một vòng tránh đòn, né được một kiếm của Hà Mộ..."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Từ 'mắt khiếu' dịch chưa chuẩn thuật ngữ Khai Khiếu (có thể là nhãn khiếu nhưng giữ nguyên hán việt hoặc dùng đúng từ).",
+      "suggestion": "Hắn cảm thấy vô cùng sảng khoái, có thể ép một cao thủ nhãn khiếu đến mức chật vật như vậy..."
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt giữ nguyên '狼狈' trong câu.",
+      "suggestion": "...hôm nay có thể một kiếm khiến Tào Thừa Nghiệp chật vật đến thế..."
+    },
+    "54": {
+      "issue": "Dịch sai từ '苏先生' (Tô tiên sinh) thành 'Sư phụ'.",
+      "suggestion": "Trong đó, “địa lợi” là quan trọng nhất, và cũng không phải do bản thân hiện tại có thể tạo ra, hoàn toàn nhờ vào sự chỉ điểm và mưu kế của Tô tiên sinh."
+    },
+    "55": {
+      "issue": "Còn sót chữ Hán; Còn sót từ Hán Việt '狼狈' trong câu.",
+      "suggestion": "Vương Sách ở tầng hai nhìn thấy Tào Thừa Nghiệp ngơ ngác đối mặt với kiếm của Hà Mộ, chật vật lăn lộn để né tránh..."
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Còn sót tiếng Trung '简直' trong câu dịch.",
+      "suggestion": "Cảnh tượng này cứ như thể Tào Thừa Nghiệp đã trúng huyễn thuật vậy!"
+    },
+    "58": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Dùng từ 'hiệu ứng' mang tính hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "tỏ ra vô cùng hài lòng với kết quả đạt được."
+    },
+    "67": {
+      "issue": "Dùng từ 'Chồng ơi' quá hiện đại và sượng trong bối cảnh cổ phong/võ hiệp.",
+      "suggestion": "“Lang quân, ta biết ngay chàng sẽ đến xem Đơn Túy Mi, lên xe đi.”"
+    },
+    "69": {
+      "issue": "Thành ngữ 'dùng làm súng' (được dịch là dùng làm mũi tên) lạm dụng nguyên nghĩa, tiếng Việt thường dùng 'làm quân cờ' hoặc 'làm dao găm'.",
+      "suggestion": "Hắn không muốn bị Cố Tiểu Tang lợi dụng làm quân cờ."
+    },
+    "70": {
+      "issue": "Bản dịch 'Chồng ơi' lặp lại lỗi ở câu 67, đồng thời cụm '凭个多疑' dịch sai nghĩa thành 'bằng một sự đa nghi/chàng đa nghi quá'.",
+      "suggestion": "“Lang quân tính tình đa nghi thật, thôi, theo ta đến một nơi rồi sẽ rõ.”"
+    }
+  }
+}

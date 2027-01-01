@@ -1,0 +1,77 @@
+{
+  "id": 236,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "10": {
+      "issue": "Dịch sai cụm từ '威武不能屈' thành 'Vĩ Uy Bất Khúc'. Chữ 威 đọc là uy, không phải vĩ.; Chỗ '刀狂苏孟本身只得六窍或七窍' dịch 'Đao Cuồng Tô Mạnh' nghe ngược và lậm cấu trúc, nguyên văn chỉ Tô Mạnh hiệu Đao Cuồng.",
+      "suggestion": "Đao cuồng Tô Mạnh bản thân..."
+    },
+    "13": {
+      "issue": "Lặp lại lỗi dịch sai '威武不能屈' thành 'Vĩ Uy Bất Khúc'.",
+      "suggestion": "Uy Vũ Bất Năng Khuất"
+    },
+    "18": {
+      "issue": "Dịch cụm '博个不在他之下' thành 'tranh được không thua kém, phân chia thắng lợi' hơi cứng, có thể mượt hơn là 'giữ được thế không thua kém'.",
+      "suggestion": "đạt được thế không thua kém, ngang tài ngang sức"
+    },
+    "23": {
+      "issue": "Dịch nhầm '亲五叔' (ngũ thúc ruột) thành 'năm thúc phụ ruột'.",
+      "suggestion": "là ngũ thúc ruột của Vương Sách và Vương Tái"
+    },
+    "24": {
+      "issue": "Lọt đoạn đuôi '[综漫]干掉一切挡路滴' ([Tống Man] Tiêu diệt mọi thứ cản đường) vào cuối đoạn văn bản convert, cần xóa bỏ.",
+      "suggestion": "bản gia thường chỉ còn lại chừng mươi người Ngoại Cảnh — chẳng hạn như thúc phụ của Vương Sách, thân phụ ruột của Vương Tái, cũng là Tông Sư trẻ tuổi nhất của nhà họ Vương, hiện đang giữ chức Hộ Bộ Thượng Thư, nắm giữ tài nguyên của Đại Tấn."
+    },
+    "25": {
+      "issue": "Dịch sai tên nhân vật '王纳言' thành 'Vương Gia Ngôn'.",
+      "suggestion": "Vương Na Ngôn là một trong số ít cường giả Ngoại Cảnh"
+    },
+    "26": {
+      "issue": "Dịch sai tên nhân vật '王纳言' thành 'Vương Gia Ngôn'.",
+      "suggestion": "Vương Na Ngôn là người giỏi giao thiệp..."
+    },
+    "27": {
+      "issue": "Dịch sai tên nhân vật '王纳言' thành 'Vương Gia Ngôn'.",
+      "suggestion": "hà cớ gì phải Vương Na Ngôn tự mình đến?"
+    },
+    "30": {
+      "issue": "Dịch sai tên nhân vật '王纳言' thành 'Vương Gia Ngôn'.",
+      "suggestion": "Việc Vương Na Ngôn đích thân đến là sự tôn trọng..."
+    },
+    "32": {
+      "issue": "Dịch sai tên nhân vật '王纳言' thành 'Vương Gia Ngôn'.",
+      "suggestion": "\"Khổng Thanh Thấu. Hôm qua..."
+    },
+    "36": {
+      "issue": "Dịch sai tên nhân vật '王纳言' thành 'Vương Gia Ngôn'.",
+      "suggestion": "...Vương Na Ngôn quay đầu nhìn Vương Tái..."
+    },
+    "39": {
+      "issue": "Dịch sai nghĩa câu '苏贤弟久等了' (Hiền đệ chờ lâu rồi / Hiền đệ đợi lâu). Dùng 'lâu rồi mới gặp' là sai bối cảnh chờ đợi hiện tại.",
+      "suggestion": "Sư hiền đệ đợi lâu rồi."
+    },
+    "44": {
+      "issue": "Dịch '误伤' thành 'thương tích vô cớ' là chưa chính xác nghĩa gốc.",
+      "suggestion": "Đổi thành: 'e rằng sẽ gây thương tích nhầm' hoặc 'e rằng sẽ ngộ thương'."
+    },
+    "49": {
+      "issue": "Cụm 'Lý lẽ phải rút kiếm như thế!' lậm cấu trúc và không thuận miệng tiếng Việt.",
+      "suggestion": "Đổi thành: 'Đáng lẽ phải rút kiếm như vậy!'"
+    },
+    "50": {
+      "issue": "Cụm ' Đồng thanh hô lớn' không khớp với ngữ cảnh rút đao.",
+      "suggestion": "Đổi thành: 'Cùng lúc vang lên, đao kiếm đồng loạt xuất vỏ.'"
+    },
+    "51": {
+      "issue": "Cụm 'xé toạc màng nhĩ' làm mất đi ý nghĩa 'tiếng thì thầm quấy nhiễu bên tai' của '心声扰耳'.",
+      "suggestion": "Đổi thành: 'chỉ có tiếng thì thầm khe khẽ, nhiễu loạn tâm thần.'"
+    },
+    "56": {
+      "issue": "Dịch sai biệt hiệu '莽金刚' (Mãng Kim Cương) thành 'Mông Kim Cương'.",
+      "suggestion": "Đổi thành: 'Mãng Kim Cương'."
+    }
+  }
+}

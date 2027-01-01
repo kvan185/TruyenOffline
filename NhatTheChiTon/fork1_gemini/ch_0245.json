@@ -1,0 +1,113 @@
+{
+  "id": 245,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "8": {
+      "issue": "Dùng từ 'sinh nhân' dịch từ '生人' (người sống) không tự nhiên bằng 'sinh khí' hoặc 'hơi thở người'.",
+      "suggestion": "Hơn nữa chúng cũng không phải chuyên môn tìm kiếm bọn hắn, dọc đường sẽ không có quá nhiều trì hoãn, chỉ cần trốn đến nơi bí mật, mượn máu yêu vật, lông da yêu vật để che giấu hơi thở người, hoàn toàn có thể đứng nhìn chúng lướt qua, tiến đến ngôi chùa này."
+    },
+    "10": {
+      "issue": "Dùng từ 'sinh nhân' dịch từ '生人' (người sống) không tự nhiên.",
+      "suggestion": "Nàng cúi người thu thập máu, lông da của các tiểu yêu, đây là thứ tốt nhất để che giấu hơi thở người, vì dễ dàng thu thập, nên mọi người đều không đổi."
+    },
+    "13": {
+      "issue": "Thiếu lượng từ 'hạt' hoặc 'giọt' trước 'mồ hôi lạnh'.",
+      "suggestion": "Mạnh Kỳ lau một giọt mồ hôi lạnh, theo bọn họ che giấu khí tức."
+    },
+    "14": {
+      "issue": "Dùng dấu chấm sai ngữ pháp giữa câu ('Không bao lâu. Mỗi người...').",
+      "suggestion": "Không bao lâu, mỗi người chuẩn bị xong, nhìn sâu vào tấm biển “Đại Lôi Âm Tự” trên đất, quay người rời đi."
+    },
+    "18": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp bằng dấu chấm ('phối hợp.').",
+      "suggestion": "Yêu vật cấp Bán Bộ Ngoại Cảnh, gặp một con, với thực lực và phối hợp của đội có thể giết chết khá dễ dàng, nhưng nếu một lúc đến hai ba con thì sao?"
+    },
+    "21": {
+      "issue": "Cụm 'trong ngón tay đeo nhẫn ngọc bích' dịch từ '翡翠指环里' lậm cấu trúc Hán và lủng củng, thực chất chỉ là chiếc nhẫn ngọc bích đeo ở tay.",
+      "suggestion": "trong chiếc nhẫn ngọc bích của Nguyễn Ngọc Thư"
+    },
+    "22": {
+      "issue": "Cụm 'Mạnh Kỳ, Tề Chính Ngôn cùng hai người một tốp' thiếu chính xác vì Mạnh Kỳ và Tề Chính Ngôn chính là hai người đó.",
+      "suggestion": "Mạnh Kỳ và Tề Chính Ngôn một tốp"
+    },
+    "23": {
+      "issue": "Từ 'hung hăng' không phù hợp để tả yêu khí.",
+      "suggestion": "hung ác hoặc mạnh mẽ"
+    },
+    "31": {
+      "issue": "Cụm 'Sâu đất quái' nghe rất văn phong dịch máy thô.",
+      "suggestion": "Yêu vật giun đất! hoặc Quái vật giun đất!"
+    },
+    "37": {
+      "issue": "Từ 'để đắc ý/tự đắc' thay vì dùng 'để ý' hay 'để sờ soạng', '得瑟' ở đây nghĩa là khoe khoang, đắc ý.",
+      "suggestion": "không có thời gian tự đắc mình có học thức"
+    },
+    "39": {
+      "issue": "Cụm 'lạ gì mình chưa phát hiện ra' dịch sai nghĩa của '难怪自己未曾发现' (hèn chi/thảo nào bản thân không phát hiện ra).",
+      "suggestion": "thảo nào bản thân không phát hiện ra!"
+    },
+    "41": {
+      "issue": "Dịch '赶至' thành 'đuổi kịp' chưa chính xác trong văn cảnh này, ý là 'đến nơi' hoặc 'gấp rút đến nơi'.",
+      "suggestion": "Nếu không phải vậy, với thực lực của nó, không thể nào chỉ một đêm đã đến nơi!"
+    },
+    "45": {
+      "issue": "Từ 'xiên ngang' diễn đạt động tác vung kiếm không tự nhiên, '斜挥' là quét chéo hoặc vung chéo.; Cụm 'giun sên quái' không hợp lý vì nhân vật gốc là '蚯蚓怪' (quái vật giun đất/giun cát), không phải sên.",
+      "suggestion": "Phù Chân Chân và Tề Chính Ngôn xông lên, một người đi cứu Cát Hoài Ân, một người vung Long Văn Xích Kim Kiếm chém chéo, băng tuyết hóa thành kiếm khí, truy kích con giun quái đang bỏ chạy."
+    },
+    "46": {
+      "issue": "Lỗi lặp lại cụm 'giun sên quái' từ câu trước.",
+      "suggestion": "Long uy tràn ngập, con giun quái toàn thân run rẩy, bò rạp xuống đất, mặc cho kiếm khí đánh vào thân, đứt thành mấy đoạn, mỗi đoạn đều đóng băng."
+    },
+    "47": {
+      "issue": "Dịch '碧波王' thành 'Vua Bi Bô' và gọi địa danh '碧波' là 'Bi Bô' làm mất đi vẻ nghiêm túc của tiểu thuyết tiên hiệp.; Đại từ xưng hô 'anh em của ta' chưa chuẩn bằng 'huynh đệ'.",
+      "suggestion": "“Ôi chao, dám giết huynh đệ của Bích Ba Vương ta!” trong không trung vang lên tiếng sóng vỗ bờ, một quái vật đầu cá thân người đứng giữa sóng nước Bích Ba."
+    },
+    "49": {
+      "issue": "Dịch không đồng nhất tên nhân vật (Bân Bô Nhĩ Ba ở câu 50, 59 nhưng ở câu này dịch sai tên), và từ 'vương miện cánh phượng tím vàng' dịch chưa thoát ý '凤翅紫金冠' (Phượng Sí Tử Kim Quán).",
+      "suggestion": "Hắn chân đạp đôi giày mây ngó sen, thân mặc áo giáp hoàng kim, đầu đội Phượng Sí Tử Kim Quán, học Tề Thiên Đại Thánh một cách trọn vẹn, nhưng da quá đen, đầu quá to, trông không ra làm sao, buồn cười vô cùng."
+    },
+    "50": {
+      "issue": "Dịch sai tên nhân vật '奔波儿灞' (Bôn Ba Nhi Bá, đã xuất hiện ở câu 40).; Cụm 'giáo thép thẳng thả xuống' đọc rất cứng và tối nghĩa.",
+      "suggestion": "Bôn Ba Nhi Bá như thần trên trời, không hạ sóng, giáo thép thẳng đâm xuống, một luồng sóng xanh biếc biến thành hình dạng của giáo thép, dữ dội tràn về."
+    },
+    "53": {
+      "issue": "Cụm 'cắt cắt đều tăm tắp' bị lỗi lặp từ và văn phong gượng gạo.",
+      "suggestion": "Kiếm khí tử hồng xuyên qua bầu trời, mặt đất nứt toác theo đà, mấy cây cối gần đó có lá rụng lả tả, vết cắt đều tăm tắp."
+    },
+    "54": {
+      "issue": "Dịch 'Sóng hoa' không thuần việt và khó hiểu trong ngữ cảnh '浪花' (bọt sóng/sóng nước).",
+      "suggestion": "Bọt sóng tung bay, tử hồng vỡ tan, kiếm khí tử hồng cắt đôi sóng xanh biếc, xé vụn đầu 'thương thép', nhưng bản thân cũng bị đánh tan, không còn sức ngăn cản những con sóng tiếp theo."
+    },
+    "59": {
+      "issue": "Dịch sai tên nhân vật '奔波儿灞' thành 'Bân Bô Nhĩ Ba'.",
+      "suggestion": "Hình bóng phản chiếu trong gương, Bôn Ba Nhi Bá giữ nguyên trạng thái cây thương chuẩn bị đâm xuống, hệt như tượng đá, ngay cả ngọn sóng xanh nâng đôi chân hắn cũng đang hạ xuống."
+    },
+    "60": {
+      "issue": "Cụm 'dùng hết sức bắn ra' chưa mượt và sát nghĩa với '用力打出' (dùng sức ném/vụt ra, vì Phá Yêu Tiễn là tiễn nỏ/đồ ám khí cầm tay phóng đi chứ không phải cung tên bình thường).",
+      "suggestion": "Ở độ cao này, Trương Viễn Sơn cùng những người khác không đủ sức công kích, ám khí thông thường chắc chắn vô dụng, do đó Nguyễn Ngọc Thư không chút do dự, rút ra Phá Yêu Tiễn, dùng sức ném mạnh ra."
+    },
+    "61": {
+      "issue": "Dùng từ 'hiệu ứng' lọt chất văn phong hiện đại/game.",
+      "suggestion": "Một đạo đỏ rực như lửa, theo yêu khí mà sinh, trước khi uy lực của Chiếu Yêu Kính tiêu tan đã đánh trúng Bôn Ba Nhi Bá."
+    },
+    "64": {
+      "issue": "Dùng từ 'hiệu ứng' không phù hợp với văn phong tiên hiệp cổ trang.",
+      "suggestion": "Bôn Ba Nhi Bá kêu thảm, thân thể vẫn trì trệ, chưa hoàn toàn thoát khỏi ảnh hưởng của Chiếu Yêu Kính."
+    },
+    "67": {
+      "issue": "Lỗi chính tả 'hư hại/tàn phá': 'dư khí thì hoành hành trong nội tạng' hoặc 'kiếm khí dư thừa thì tàn phá nội tạng' (chữ 'tương tàn' hoặc 'tàn sát/hủy hoại', bản dịch dùng 'dư khí' nhưng chữ Hán là 残余剑气 - kiếm khí tàn dư).",
+      "suggestion": "Tiếng vang như kim thiết va chạm bùng nổ, tử hồng kiếm khí xuyên qua lỗ thủng đó vào trong thân thể Bôn Ba Nhi Bá, xuyên thẳng qua, kiếm khí tàn dư bên trong thì hoành hành phá nát nội tạng."
+    },
+    "69": {
+      "issue": "Dịch 'lâm vào tình trạng lộn xộn và biến mất' quá rườm rà và cứng nhắc cho cụm '狼狈而去' (lủi thủi rời đi / chật vật trốn chạy).",
+      "suggestion": "Sóng nước dâng lên, cuộn lấy nó bay vút lên cao, chật vật bỏ chạy."
+    },
+    "75": {
+      "issue": "Dấu ngoặc đơn thừa ở cuối câu kết đoạn.",
+      "suggestion": "Cát Hoài Ân và Giang Chỉ Vi bị thương cực kỳ nghiêm trọng, chân khí “Cứu Nhân Kinh” của Phù Chân Chân chỉ có thể tạm ổn định thương thế, bọn họ đành phải phục dụng Đại Hoàn Đan của chính mình để nhanh chóng khôi phục chiến lực, bằng không trong hoàn cảnh nguy hiểm rình rập, tính mạng khó bảo toàn."
+    }
+  }
+}

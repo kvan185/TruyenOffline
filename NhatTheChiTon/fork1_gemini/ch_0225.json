@@ -1,0 +1,109 @@
+{
+  "id": 225,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 5,
+  "flagged_count": 25,
+  "flagged": {
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Lỗi chính tả từ 'tấu dương bổ âm' (采阳补阴)",
+      "suggestion": "Đổi thành 'thải dương bổ âm' cho đúng thuật ngữ võ hiệp tiên hiệp."
+    },
+    "20": {
+      "issue": "Cụm 'nịnh bợ, xu nịnh' lặp ý.",
+      "suggestion": "Sửa thành 'nụ cười nịnh hót, lấy lòng'."
+    },
+    "23": {
+      "issue": "Từ 'đến Nghiệp Đô' tách biệt, thiếu mượt mà; 'rốt cuộc cũng thành công' chưa chuẩn văn cảnh ('câu dẫn thành gian' -> 'thông dâm thành công').",
+      "suggestion": "Sửa thành 'Lão đầu Bạch đến Nghiệp Đô mua sắm, bị đám tiện nhân để mắt, hôm nay cuối cùng cũng thông dâm thành công'."
+    },
+    "24": {
+      "issue": "Còn sót chữ Hán; Dịch '奇石外得' thành '奇石 ngoài trời' là sai nghĩa (tên riêng/danh từ chỉ thiên thạch ngoài thế giới); Dịch '传承' thành 'di truyền' là sai văn phong tiên hiệp.",
+      "suggestion": "Sửa 'di truyền' thành 'thừa kế' hoặc 'truyền thừa'."
+    },
+    "28": {
+      "issue": "Cụm 'phòng phụ bị hồng phấn nhẹ bao phủ' lủng củng.",
+      "suggestion": "Sửa thành 'phòng phụ bị làn khói hồng phấn bao trùm'."
+    },
+    "37": {
+      "issue": "Cụm 'nhẹ nhàng khói bay ra' lậm cấu trúc Hán Việt, đảo trật tự từ.",
+      "suggestion": "Sửa thành 'khói nhẹ bay ra'."
+    },
+    "38": {
+      "issue": "Nguyên tác '远山眉，悬胆鼻' dịch nguyên văn 'lông mày xa sơn, mũi treo mật' rất khó hiểu đối với độc giả tiếng Việt.",
+      "suggestion": "Sửa thành 'lông mày thanh tú, sống mũi cao thẳng'."
+    },
+    "39": {
+      "issue": "Cụm 'không hề kém cạnh' chuẩn hơn 'không予多让'.",
+      "suggestion": "Sửa 'không予多让' thành 'cũng không hề kém cạnh'."
+    },
+    "41": {
+      "issue": "Dùng 'chúng' cho hai người phụ nữ là Đơn Tú Mi và người bên cạnh, nghe không tự nhiên trong văn cảnh kiếm hiệp.",
+      "suggestion": "Mối quan hệ giữa bọn họ rốt cuộc là gì, đây không phải là thủ đoạn Khai Khiếu!"
+    },
+    "44": {
+      "issue": "Còn sót chữ Hán; Cụm 'quan hệ nhân sự' (人事关系) dịch lệch nghĩa trong bối cảnh giang hồ, nên dịch là quan hệ giao tế hoặc các mối quan hệ.",
+      "suggestion": "Cố Tiểu Tang đáp không đúng trọng tâm: “Đơn Tú Mi quả thực là con gái掌门 phái Chu Sơn Kiếm, xuất thân, lai lịch, võ công và các mối quan hệ đều không có vấn đề, không liên quan gì đến Đạo, nếu không thì dựa vào đâu mà qua mặt được các vị tông sư nhà Vương? Cho nên khi phu quân hỏi ta nàng có phải là truyền nhân Huyền Nữ hay không, ta chỉ có thể trả lời là ‘tính là’."
+    },
+    "47": {
+      "issue": "Linh Lông Tế Đài nghe lủng củng, '玲珑祭台' nên dịch thoát nghĩa hoặc Hán Việt chuẩn là Linh Lung Tế Đài.",
+      "suggestion": "Nàng ném vật trong tay vào Linh Lung Tế Đài."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; ‘kỳ thạch ngoài trời’ thuần Việt quá mức và thô, trong tiên hiệp thường dùng 'tờ rờ' (từ Hán Việt) hoặc giữ nguyên 'ngoại vực kỳ thạch' / 'thiên ngoại kỳ thạch'.",
+      "suggestion": "Trong tay “Đơn Tú Mi” xuất hiện một khối đá đen lớn bằng nắm tay, chính là thiên ngoại kỳ thạch. Chỉ là hồng phấn lay lắt, như ảo như thật."
+    },
+    "51": {
+      "issue": "Từ 'Yêu diễm thiếu phụ' ở vế sau đảo lộn trật tự tính từ, trong khi câu trước dịch là 'thiếu phụ diễm lệ'.",
+      "suggestion": "“Huyền Chủ, Đại La Yêu Nữ không còn dấu vết, hẳn là chưa đuổi kịp chúng ta, hoặc vì kiêng kỵ nhà Vương mà buộc phải rút lui, chúng ta tiếp theo nên làm gì?” Thiếu phụ diễm lệ hỏi."
+    },
+    "53": {
+      "issue": "Dấu chấm bị đặt sai vị trí giữa câu.",
+      "suggestion": "Nói xong, thân thể nàng bỗng chốc tan rã, lại hóa thành làn khói nhẹ màu hồng phấn, lan tỏa ra xung quanh."
+    },
+    "55": {
+      "issue": "Cụm 'di truyền Lôi Thần' nghe giống sinh học, tiên hiệp dùng 'truyền thừa'.",
+      "suggestion": "Nếu bị chúng khóa định thân phận, lại có liên hệ với Bá Vương Tuyệt Đao và truyền thừa Lôi Thần, phu quân dù ngươi có trốn đến chân trời góc bể cũng không thoát được."
+    },
+    "57": {
+      "issue": "Cụm 'được một số cổ điển' thiếu từ 'đọc' hoặc 'xem', 'người biết bên ngoài' lủng củng.",
+      "suggestion": "“Đây là đặc trưng căn bản của một mạch Huyền Nữ, người bên ngoài biết đến chuyện này gần như không có, nếu không phải ta cơ duyên xảo hợp có được một số cổ tịch, lại từng giao thủ với nàng một trận, e rằng khó mà thấu triệt chân tướng.”"
+    },
+    "58": {
+      "issue": "Từ 'Cương môn' là lỗi chính tả gõ phím.",
+      "suggestion": "Cố Tiểu Tang bỗng nhướng mày, không thừa nước đục thả câu nữa, thẳng thắn nói: “Môn kỳ công này tương tự như Ứng Thân của Phật môn.”"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '所谓' trong đoạn dịch.",
+      "suggestion": "“Ứng Thân?” Mạnh Kỳ từng có một thời gian ngắn làm hòa thượng, ít nhất cũng biết sự phân biệt giữa Pháp Thân, Báo Thân và Ứng Thân. Cái gọi là Ứng Thân, chính là thân thể mà Phật Đà Bồ Tát tùy duyên hiển hóa trong thế gian..."
+    },
+    "60": {
+      "issue": "Đoạn 'Đạo Tôn bí mật bồi dưỡng' lọt chữ Đạo Tôn, bản gốc chỉ nói 'được bí mật bồi dưỡng'",
+      "suggestion": "Đơn Tú Mi chính là ‘Ứng Thân’ của truyền nhân Huyền Nữ được bí mật bồi dưỡng"
+    },
+    "61": {
+      "issue": "Từ 'ban nhật phi thăng' dịch nguyên âm Hán Việt nghe cứng, nên dịch thoát nghĩa",
+      "suggestion": "ban ngày phi thăng"
+    },
+    "62": {
+      "issue": "Lỗi lặp từ 'kinh hãi kinh ngạc' và dịch sai '无算' (vô số) thành 'vô tính'",
+      "suggestion": "Mạnh Kỳ nghe xong kinh ngạc ngẩn ngơ, thế gian lại có loại võ công như thế, quả không hổ là thế giới mà Đạo Tôn Phật Tổ đi trước, thần ma vô số"
+    },
+    "64": {
+      "issue": "Cụm 'Tiểu mặt Cố Tiểu Tang' lậm cấu trúc Hán, 'chặt bỏ' không mượt bằng 'chém đứt/tiêu diệt'",
+      "suggestion": "Khuôn mặt nhỏ nhắn của Cố Tiểu Tang thanh khiết không linh... phải chém đứt ‘Ứng Thân’ của nàng, mượn nhờ mối liên hệ giữa Ứng Thân và bản thể để tìm ra chân thân, rồi chém giết nàng."
+    },
+    "68": {
+      "issue": "Dịch 'Vương thị tử弟' thành 'tử đệ Vương Gia' chưa chuẩn văn phong tiên hiệp",
+      "suggestion": "bao gồm cả đệ tử vương tộc / con cháu họ Vương"
+    },
+    "69": {
+      "issue": "Cụm 'dương dương mà đi rồi' lậm cấu trúc Hán (扬长而去 - nghênh ngang rời đi / phủi tay bỏ đi)",
+      "suggestion": "nghênh ngang rời đi rồi"
+    }
+  }
+}

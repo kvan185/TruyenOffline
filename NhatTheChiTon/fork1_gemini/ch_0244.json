@@ -1,0 +1,85 @@
+{
+  "id": 244,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "7": {
+      "issue": "Dịch nhầm '魔主' (Ma Chủ) thành 'Nhân Hoàng', dịch nhầm '身死道灭' thành 'chết thân, đạo diệt' (nghe rất Hán Việt cứng nhắc).",
+      "suggestion": "“Nhưng vẫn có sự khác biệt rất lớn, sự sụp đổ của Ma Chủ và việc Yêu Thánh tọa hóa cách nhau rất lâu,” Giang Chỉ Vi trầm ngâm nói, “Ma Chủ tấn công Thiên Đình, thân tử đạo tiêu ngàn năm sau thì mới có chuyện Thiên Đình đột ngột sụp đổ..."
+    },
+    "8": {
+      "issue": "Dịch nhầm '九幽' (Cửu U) thành 'Cửu Hầm', dịch nhầm '净土' (Tịnh Độ) thành 'Địa Tịnh', dùng từ 'chúng ta loài người' lủng củng.",
+      "suggestion": "“Thời đại này kéo dài không biết bao nhiêu vạn năm, một vị Phật nhập diệt, một vị tiên nhân vẫn lạc, tàn dư chỉ có thể固守 Tịnh Độ và Động Thiên, cộng thêm những ma đầu sót lại nhân gian sau khi Cửu U đóng cửa, cùng các thần linh cao cao tại thượng, nhân tộc chúng ta sống khốn khổ vô cùng, cho đến khi Nhân Hoàng trên Long Đài rèn kiếm, lên chém Thiên Thần, hạ dập ma đầu, giữa trừ yêu vật, dẫn dắt nhân tộc từng bước gian nan cầu sinh.”"
+    },
+    "9": {
+      "issue": "Dịch '真火' thành 'lửa chân thực' (sai thuật ngữ tu tiên), dịch '凤凰宝体' thành 'Thân Bảo Phượng Hoàng' (ngược cấu trúc Hán Việt).",
+      "suggestion": "“Lúc ấy, Yêu Thánh bất ngờ tọa hóa, dùng chân hỏa của mình luyện ‘Phượng Hoàng bảo thể’ thành một cây Phượng Sí Hắc Kim Thương, thời đại Yêu Loạn Đại Địa chấm dứt. Nhân tộc hưng thịnh, đăng lâm vị trí chí tôn vũ trụ, bước vào Trung Cổ..."
+    },
+    "13": {
+      "issue": "Dịch nhầm '人皇' (Nhân Hoàng) thành 'Nhân Hoàng' ở vế đầu nhưng tiểu yêu đáp lại là '人黄' (nhân hoàng/vàng người) lại dịch thành 'bộ phận của con người'. Cần giữ nguyên sự nhầm lẫn đồng âm hài hước.",
+      "suggestion": "\"Nhân Hoàng? Đây là vị hoàng đế nào của loài người à? Hình như chưa từng ăn qua……\" Tiểu yêu ngơ ngác đáp."
+    },
+    "18": {
+      "issue": "Dịch '开天辟地第一妖' (yêu quái đầu tiên khai thiên lập địa / đại yêu số một từ thuở khai thiên lập địa) thành 'yêu quái khai thiên lập địa đầu tiên' hơi lủng củng.",
+      "suggestion": "...theo ghi chép hiện tại, trên Yêu Vương là Yêu Thần, trên Yêu Thần chính là đại yêu khai thiên lập địa từ thủa ban đầu..."
+    },
+    "19": {
+      "issue": "Dịch '爷爷' trong bối cảnh yêu tộc gọi tôn xưng là 'ông nội/tổ phụ' nghe không hợp miệng, tiểu yêu đang gọi tôn kính kiểu 'đại vương/ông lớn'.",
+      "suggestion": "Tiểu yêu kính sợ nói: \"Bình Thiên Đại Thánh gia gia, Phủ Hải Đại Thánh gia gia. Hỗn Thiên Đại Thánh gia gia…… còn có Tề Thiên Đại Thánh gia gia đã thành Phật lại quy tông về yêu tộc, cùng với Kim Sí Đại Bằng Vương, Khổng Tước Đại Minh Vương.\""
+    },
+    "20": {
+      "issue": "Dùng từ 'Kim Chích' chưa chính xác với âm Hán Việt chuẩn, nên dùng 'Kim Sí'.",
+      "suggestion": "nếu lấy truyền thuyết về Kim Sí Đại Bàng Vương và Khổng Tước Đại Minh Vương"
+    },
+    "22": {
+      "issue": "Cụm 'hủ lậu kém cỏi' dịch thoát ý nhưng nghe cứng và không thuần văn phong kiếm hiệp.",
+      "suggestion": "cũng đều kiến thức nông cạn, hiểu biết ít ỏi"
+    },
+    "29": {
+      "issue": "Tên 'Bôn Ba Nhã' dịch sai âm so với nhân vật nguyên tác Tây Du Ký (Bôn Ba Nhi Ba).",
+      "suggestion": "xưa nay gọi là Bôn Ba Nhi Ba."
+    },
+    "31": {
+      "issue": "Cụm 'thân thủ tiêu diêu' không sát nghĩa với 'chấn thủ tiệp kiết' hoặc 'thân thủ lanh lẹ'.",
+      "suggestion": "ngay cả phàm nhân tay chân lanh lẹ cũng chưa chắc đánh lại được!"
+    },
+    "32": {
+      "issue": "Tên 'Bôn Ba Nhã' dịch sai âm.",
+      "suggestion": "Bôn Ba Nhi Bá dù sao cũng phải có chút thần thông pháp lực rồi!"
+    },
+    "34": {
+      "issue": "Dùng 'sổ Sinh Tử' chưa thuận tai bằng 'Sổ Sinh Tử' hoặc 'Sinh Tử Bộ'.",
+      "suggestion": "hắn cưỡng chế sửa Sổ Sinh Tử"
+    },
+    "39": {
+      "issue": "Lỗi dịch cụm '二大王很厉害' thành 'Hai Vua đại rất mạnh' (lỗi vị trí từ và dịch sai Nhị Đại Vương).; Tên 'Vương Bích Ba Bôn Ba Nhã' lộn xộn và sai âm.",
+      "suggestion": "Bích Ba Vương Bôn Ba Nhi Bá mạnh nhất cũng chỉ ở mức mới bước chân vào Ngoại Cảnh"
+    },
+    "41": {
+      "issue": "Câu 'liệu có hậu quả báo thù hay không' nghe hơi văn phong báo chí, chưa mượt chất kiếm hiệp.",
+      "suggestion": "“Đại vương nhà ngươi đâu?” Mạnh Kỳ rất quan tâm không biết có bị báo thù tiếp hay không."
+    },
+    "44": {
+      "issue": "Lỗi lậm cấu trúc Hán và dịch sai vị trí từ: 'Hai Vua đại nói rằng' và 'không ai biết nơi ẩn náu'.",
+      "suggestion": "“Nhị đại vương nói rằng vài trăm năm trước, có tên trọc đầu trải qua muôn vàn khó khăn, tìm thấy Linh Sơn đã biến mất, sau đó trở lại thế gian, tung tích không rõ, ai nấy đều đoán cơ duyên nằm trên người hắn.” Tiểu yêu tuyệt không có thiện cảm với hòa thượng."
+    },
+    "46": {
+      "issue": "Lỗi chính tả: 'băng hiệu' (hoặc từ dùng không chuẩn cho Đại Lôi Âm Tự).",
+      "suggestion": "“Nơi này không nên ở lâu, hoành phi của Đại Lôi Âm Tự cũng không thể mang theo, bằng không rất dễ rước lấy Yêu vương.” La Thắng Y trầm giọng nói."
+    },
+    "47": {
+      "issue": "Dùng từ 'bia khắc' không chính xác cho biển đề tên chùa (匾额).",
+      "suggestion": "Dù bốn phía đều là hiểm địa, nhưng dường như không đâu hiểm bằng ngôi chùa và tấm hoành phi có thể thu hút đại yêu, thế là Mạnh Kỳ và những người khác không phản đối, bàn tính rời khỏi chùa trước, tìm một chỗ kín đáo gần đó để trốn."
+    },
+    "48": {
+      "issue": "Dịch chưa sát nghĩa '妖族之血' (máu của yêu tộc) và '生人气息' (hơi thở người sống).",
+      "suggestion": "“Mang theo máu của yêu tộc để che giấu khí tức người sống của chúng ta.” Giang Chỉ Vi dặn dò một câu."
+    },
+    "51": {
+      "issue": "Lỗi chính tả từ 'chỉ著'.",
+      "suggestion": "Mạnh Kỳ ngẩn ra, ngón tay phải của Cát Hoài Ân đang chỉ về phía tây."
+    }
+  }
+}

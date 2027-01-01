@@ -1,0 +1,73 @@
+{
+  "id": 230,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 5,
+  "flagged_count": 16,
+  "flagged": {
+    "5": {
+      "issue": "Câu văn tiếng Việt lủng củng, lặp từ 'thực sự' và dịch nhầm '剑' (kiếm) thành 'kiếm' trong khi ngữ cảnh đang nói về đao pháp và kiếm pháp đan xen hoặc số kiếm của Kim Tiến Hiền (đoạn trước đánh 28 kiếm). Tuy nhiên xét kỹ hơn '确实攻了二十八剑' (thực ra đã công hai mươi tám chiêu/kiếm), nhưng ở đây Kim Tiến Hiền dùng kiếm hay đao? Đoạn trước ghi Kim Tiến Hiền dùng kiếm, nhưng đây là lỗi dịch thuật cấu trúc Hán '确实...确实...确实...' lặp lại quá nhiều gây khó đọc.",
+      "suggestion": "Họ không hề khinh thường Kim Tiến Hiền. Tuy bị Lôi Đao Cuồng Tăng nhường nhịn đến mức chênh lệch thực lực rõ rệt, nhưng nội lực cường hãn và cương khí của hắn đã phô bày không sót, lại thêm tuổi cao sức yếu, thua một cách vô cùng thể diện sau hai mươi tám chiêu, khiến không ai dám chắc nếu Lôi Đao Cuồng Tăng không nương tay thì hắn chống đỡ nổi mấy nhát."
+    },
+    "6": {
+      "issue": "Còn sót chữ Hán; Cụm từ '花轿轿子人抬人' là thành ngữ Trung Quốc, dịch sát nghĩa là 'kiệu hoa kiệu người người nâng', dịch thoát ý là 'người nâng người, ai cũng nể mặt nhau'.",
+      "suggestion": "Đã không đoán được, mọi người cũng đành thuận nước đẩy thuyền, dẫu sao Kim Quán chủ cũng là một vị danh宿 (tiền bối có tiếng) của Nghiệp Đô."
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả '欲欲跃试' -> 'dục dục dược thí' trong bản dịch tiếng Việt thành 'họ nóng lòng muốn thử' nhưng sát ngay trước đó là '欲欲跃试' (đáng ra là 跃跃欲试 - duệ duệ dục thí).",
+      "suggestion": "...họ đều rục rịch muốn thử, muốn xem khoảng cách giữa người có triển vọng lên Nhân Bảng và người thực sự ở Nhân Bảng là bao nhiêu..."
+    },
+    "12": {
+      "issue": "Lỗi gõ chính tả 'Cửu Khảo' (thường Cửu Tiếu 九窍 là Cửu Khiếu, Cửu Khảo là sai nghĩa).",
+      "suggestion": "...nhờ năm tháng mài giũa mới bước vào cảnh giới Cửu Khiếu..."
+    },
+    "14": {
+      "issue": "'折扇摇开。微微笑道' dịch là 'mở quạt gấp' là sai từ '折扇' (chiết phiến - quạt giấy xếp).",
+      "suggestion": "Hoàng Tử Sư sắc mặt hơi biến đổi, xòe quạt xếp, mỉm cười nhẹ:..."
+    },
+    "19": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Tên nhân vật '孔昱' (Khổng Dục) bị dịch sai thành 'Khổng Dực' ở câu 23 và 27; cụm từ '邺都青绶捕头' bị dịch sót '邺都青绶' (Thanh thụy bộ đầu Nghiệp Đô).",
+      "suggestion": "“Thanh thụy bộ đầu Nghiệp Đô Khổng Dục, cùng Vương Tắc, Vương Tải nhà họ Vương Chu Quận, Đỗ Thiếu Bạch của Hoán Hoa Kiếm Phái, Tề Chính Ngôn... đến bái phỏng Tô thiếu hiệp.”"
+    },
+    "27": {
+      "issue": "Tên nhân vật '孔昱' bị dịch sai thành 'Khổng Dực'.",
+      "suggestion": "Khổng Dục là một nam nhân trung niên mang vẻ ngoài thư sinh trắng trẻo, khoác trên người bộ cẩm bào màu đỏ sẫm của Lục Phiến Môn, thắt lưng bằng dải lụa xanh, đeo một viên quan ấn màu xanh nhạt."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '干练' chưa dịch.",
+      "suggestion": "Khí chất của hắn tháo vát, gọn gàng, tự có vẻ trầm ổn nội liễm..."
+    },
+    "30": {
+      "issue": "Từ '入桓' dịch thành 'nhập Hoán' nhưng câu 31 lại dịch Hoán Châu; sai tên địa danh '邺都' (Nghiệp Đô) thành '桓' (Hoán).",
+      "suggestion": "“Tô thiếu hiệp vào Nghiệp Đô, quả là đại sự của Nghiệp Đô.”"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán '全靠' chưa dịch.",
+      "suggestion": "...thiếu người chỉ điểm, thiếu bí kíp và tài nguyên, hoàn toàn dựa vào tự mình mò mẫm..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Cụm 'môn phái phế đồ' cấu trúc Hán Việt ngược và chưa mượt trong ngữ cảnh tiếng Việt.",
+      "suggestion": "kẻ bị môn phái vứt bỏ hoặc đệ tử bỏ phái/phế đồ môn phái"
+    },
+    "50": {
+      "issue": "Lỗi gõ phím 'Con tử của đại thế gia'.",
+      "suggestion": "Con cháu đại thế gia / Đệ tử đại thế gia"
+    },
+    "54": {
+      "issue": "Dịch '以待挑战' thành 'để chờ đối thủ không?' làm chệch nghĩa gốc (chờ đợi khiêu chiến/trận chiến khiêu chiến).",
+      "suggestion": "để nghênh chiến?"
+    },
+    "58": {
+      "issue": "Lỗi gõ phím 'thách thức một con tử họ Vương'.",
+      "suggestion": "thách thức một đệ tử họ Vương"
+    }
+  }
+}

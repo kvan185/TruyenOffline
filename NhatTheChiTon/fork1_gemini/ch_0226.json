@@ -1,0 +1,105 @@
+{
+  "id": 226,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 9,
+  "flagged_count": 24,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '劣 hành'",
+      "suggestion": "hành vi xấu"
+    },
+    "2": {
+      "issue": "Dùng từ 'đầu hàng' chưa chuẩn sắc thái võ hiệp cho từ 投效 (quy phục/đầu gia nhập); Dịch chưa mượt đoạn 'đắc được thần truyền Lôi Thần'",
+      "suggestion": "có được truyền thừa của Lôi Thần"
+    },
+    "4": {
+      "issue": "Từ 'quy phục' dùng cho Ứng Thân quy về Chân Thân chưa chính xác bằng quy về/hợp lưu",
+      "suggestion": "hóa thành lưu quang quy về chân thân"
+    },
+    "5": {
+      "issue": "Dịch 'Nàng thu lại vẻ kiêu kỳ' không khớp với gốc 敛衽为礼 (nàng thu vạt áo hành lễ)",
+      "suggestion": "Nàng thu lại vẻ tinh nghịch, cúi người hành lễ"
+    },
+    "6": {
+      "issue": "Lỗi cụm từ 'một con gái nhà thường dân'",
+      "suggestion": "một nữ tử nhà bình dân"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán 'tiểu gia碧玉'",
+      "suggestion": "tiểu thư khuê tú"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '流转'",
+      "suggestion": "long lanh / chuyển động"
+    },
+    "22": {
+      "issue": "Thiếu từ 'được' trước 'một vài cổ tịch' hoặc cấu trúc dịch chưa mượt.",
+      "suggestion": "Nếu không phải ta nhờ cơ duyên xảo hợp mà có được một vài cổ tịch..."
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '天外' trong cụm 'kỳ thạch天外'.",
+      "suggestion": "Nàng ở Tam Sơn Tứ Thủy nhưng không lấy thiên ngoại kỳ thạch, cắt đứt manh mối..."
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '天外' trong cụm 'kỳ thạch天外'.",
+      "suggestion": "Nàng nói phái người cướp thiên ngoại kỳ thạch là để tặng ta."
+    },
+    "34": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '天外' trong cụm 'kỳ thạch天外' và dịch 'di truyền' chưa chuẩn văn cảnh (phải là truyền thừa).",
+      "suggestion": "Cướp thiên ngoại kỳ thạch quả thực là để tặng ta, một mặt có lẽ vì phế tích Cửu Trọng Thiên cần truyền nhân Lôi Thần, mặt khác e là mượn Lôi Vết của ta để kích hoạt truyền thừa, khiến Bá Vương Tuyệt Đao biến động, dụ truyền nhân Huyền Nữ xuống núi!"
+    },
+    "35": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '天外' trong cụm 'kỳ thạch天外'.",
+      "suggestion": "Cho nên ngươi mới không lấy thiên ngoại kỳ thạch, để mặc người của Tố Nữ Đạo đến lấy..."
+    },
+    "39": {
+      "issue": "Dịch sát nghĩa chữ Hán '大目的' và '分歧' thành 'đại mục tiêu' và 'phân kỳ' nghe rất cứng và lậm convert.",
+      "suggestion": "Trong chuyện này, mục đích lớn của ta và nàng tuy đối lập, nhưng phải đề phòng sự ‘bất đồng’ vào phút chót."
+    },
+    "41": {
+      "issue": "Câu cuối 'Để hắn không tìm được người để bàn bạc và hỗ trợ.' bị ngắt câu độc lập sai ngữ pháp, nối liền với câu trước sẽ mượt hơn.",
+      "suggestion": "Ý đã định, Mạnh Kỳ bắt đầu suy tính đối sách, nhưng hôm nay Hà Mộ vừa thi đấu xong, chắc chắn sẽ có người đến dò la cao thủ đứng sau, Tề Chính Ngôn nhất định không tiện xuất hiện, khiến hắn không tìm được người để bàn bạc và hỗ trợ."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '笃笃笃' vào trong bản dịch tiếng Việt.",
+      "suggestion": "Thấy trời sắp tối, Mạnh Kỳ bỗng nghe tiếng gõ cửa cốc cốc cốc."
+    },
+    "44": {
+      "issue": "Lỗi dịch từ '大比' thành 'đại tỷ võ quán'.",
+      "suggestion": "“Vị bằng hữu, tại hạ đến xem đại bỉ võ quán, nhưng bị lạc đường ở gần đây, khát nước không chịu nổi, muốn xin một bát nước uống.”"
+    },
+    "46": {
+      "issue": "Lỗi dịch từ '打了一桶水起来。舀了一勺' (múc một xô nước... múc một muỗng), '打' bị dịch nhầm thành 'gắp'.",
+      "suggestion": "“Không sao, không sao.” Nam nhân trung niên múc một xô nước lên, múc một muỗng uống, rồi cười tươi rói: “Không biết bằng hữu họ gì, tại hạ cảm kích vô cùng.”"
+    },
+    "48": {
+      "issue": "Lỗi dịch '永安坊' (Vĩnh An Phường) thành 'An Khang Phường', và '大比' thành 'đại tỷ võ quán'.",
+      "suggestion": "Nam nhân trung niên cười ha hả: “Bần nhân họ Trình, người ở Vĩnh An Phường phía nam Nghiệp Đô, hôm nay đặc biệt đến xem đại bỉ võ quán, đúng rồi, đối diện là Thanh Phong Võ Quán phải không?”"
+    },
+    "50": {
+      "issue": "Thiếu vắng cấu trúc so sánh hoặc liên kết khi dịch '让开了眼窍的赤阳武馆弟子狼狈不堪'.",
+      "suggestion": "Nam nhân trung niên chợt hiểu: “Thì ra đây là Thanh Phong Võ Quán, hôm nay đệ tử của họ là Hà Mộ lợi hại thật. Với thực lực Súc Khí tiểu thành, lại khiến đệ tử Xích Dương Võ Quán đã mở nhãn khiếu lúng túng, suýt thua, kiếm pháp quả thật xuất chúng!”"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán; Cụm từ 'tiên phong đạo cốt' dùng sai nghĩa trong văn cảnh này, đúng ra phải là 'tiên phong đạo cốt' hoặc 'tiên phong đạo cốt' -> 'tiên phong đạo cốt' -> 'tiên phong đạo cốt'. 仙风道骨 phải dịch là tiên phong đạo cốt / phong thái đạo cốt.",
+      "suggestion": "Mạnh Kỳ đang định bịa ra hình tượng một vị cao nhân thế ngoại tiên phong đạo cốt, bỗng trong lòng khẽ động, cười hắc hắc: “Tất nhiên là có thấy.”"
+    },
+    "63": {
+      "issue": "Câu 'Chuyện như thế nào có thể tự mình nhận tội!' dịch sát nghĩa đen chữ '招认' (chiêu nhận/khai nhận tội), trong ngữ cảnh này dùng từ 'nhận tội' không hợp vị thế cao thủ hay tự trào.",
+      "suggestion": "Chuyện thế này làm gì có chuyện tự mình thú nhận!"
+    },
+    "65": {
+      "issue": "Lỗi chính tả 'Chưa từng nghe qua cao thủ nào tự xưng như vậy...'",
+      "suggestion": "Chưa từng nghe cao thủ nào tự nhận mình thế này..."
+    },
+    "68": {
+      "issue": "Đoạn 'e rằng kiếm pháp sẽ không có người kế thừa' dịch ngược nghĩa của '免得剑法后继无人' (để tránh việc kiếm pháp bị tuyệt truyền/không có người kế thừa).",
+      "suggestion": "nên đã truyền lại cho Hà Mộ vài chiêu, để tránh việc kiếm pháp đứt đoạn đời sau, phiền ngài truyền tin này về Lục Phiến Môn, để làm chứng."
+    },
+    "75": {
+      "issue": "Cụm 'rút ra khỏi sân' lậm cấu trúc Hán (từ '退出'), nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "hắn đành hậm hực bước ra khỏi viện, tiện tay khép cửa lại."
+    }
+  }
+}

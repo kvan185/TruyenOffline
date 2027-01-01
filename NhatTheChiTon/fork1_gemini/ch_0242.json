@@ -1,0 +1,81 @@
+{
+  "id": 242,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 93,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "8": {
+      "issue": "Cụm 'lão cốt già nua' bị lặp từ (lão cốt và già nua nghĩa giống nhau).",
+      "suggestion": "Biết đâu là dạng yêu quái lâu năm xương cốt già cỗi, phải chiên ngập dầu mới thơm phức!"
+    },
+    "12": {
+      "issue": "Dính chữ từ nguồn quét văn bản: 'tay vung đao gió văn học rơi'.",
+      "suggestion": "Mạnh Kỳ xông lên, tay vung đao xuống, chém văng mấy cái đầu..."
+    },
+    "23": {
+      "issue": "Cụm từ \"vừa mặt đối mặt\" là lối dịch thô, cứng nhắc từ cấu trúc Hán (刚正面).",
+      "suggestion": "chính diện đối đầu / trực diện giao thủ"
+    },
+    "29": {
+      "issue": "Cụm từ \"nam nhân vừa mặt đối mặt\" lặp lại lỗi dịch thô cấu trúc Hán.",
+      "suggestion": "một nam nhân dám trực diện giao thủ"
+    },
+    "32": {
+      "issue": "Cụm từ \"hàm thu, bụng rụt\" dịch sai hoặc thô từ \"含胸收腹\" (hàm ngực thu bụng - thuật ngữ khí công, quyền pháp).",
+      "suggestion": "hàm ngực thu bụng"
+    },
+    "33": {
+      "issue": "Từ \"phong dao\" chưa tự nhiên trong văn phong võ hiệp khi dịch từ \"风刃\" (lưỡi đao gió).",
+      "suggestion": "đao gió / gió lốc dạng dao"
+    },
+    "38": {
+      "issue": "Cụm từ \"vừa mặt đối mặt chống đỡ\" tiếp tục lặp lại lỗi dịch thô \"刚正面\".",
+      "suggestion": "chính diện chống đỡ / trực tiếp đón đỡ"
+    },
+    "41": {
+      "issue": "Cụm 'không trung của lang yêu' lậm cấu trúc Hán và lủng củng, '凌空一击' là đòn tấn công từ trên không.",
+      "suggestion": "Nhưng bất kể thế nào, ba người đã thành công đỡ được đòn tấn công từ trên không của lang yêu có thực lực Bán Bộ Ngoại Cảnh."
+    },
+    "47": {
+      "issue": "Cụm 'có thể chống lại gió' dịch sai nghĩa của '架风' (ngự phong/đạp gió bay lượn), dấu câu bị lỗi trước 'Mình'.",
+      "suggestion": "Đây không phải là nàng lười biếng, mà là nàng hiểu rõ một đạo lý, khi đối mặt với yêu vật đáng sợ có thể ngự phong bay lượn, chỉ có tốc chiến tốc quyết mới có cơ hội thắng; nếu không, sau khi nó bay lên cao, bọn họ phải làm sao?"
+    },
+    "57": {
+      "issue": "Lỗi dấu chấm sai vị trí trong cụm 'Cửu Khảo.'.",
+      "suggestion": "Dựa vào sức mạnh của Cửu Khảo, hắn có thể..."
+    },
+    "60": {
+      "issue": "Lang yêu thảm kêu một tiếng lậm cấu trúc Hán",
+      "suggestion": "Yêu lang thảm thiết kêu lên một tiếng"
+    },
+    "63": {
+      "issue": "Hắn cao nhìn xuống lậm cấu trúc Hán",
+      "suggestion": "Hắn đứng trên cao nhìn xuống"
+    },
+    "70": {
+      "issue": "tử điện loạn chui không tự nhiên",
+      "suggestion": "tử điện càn quấy khắp người"
+    },
+    "75": {
+      "issue": "thân ở nửa không lậm cấu trúc Hán",
+      "suggestion": "đang lơ lửng giữa không trung"
+    },
+    "78": {
+      "issue": "Những chất ăn mòn chảy chảy ăn mòn sắt và mắt ta thấy lậm lỗi dịch máy",
+      "suggestion": "Sức ăn mòn này có thể làm tan chảy vàng sắt, cộng thêm sự co thắt đáng sợ xung quanh, lớp ám kim trên người Mạnh Kỳ nhanh chóng phai màu, Kim Chung Tráo sắp bị phá vỡ."
+    },
+    "79": {
+      "issue": "trạng thái tựa như phàm vật Hán việt",
+      "suggestion": "trông như vật tầm thường"
+    },
+    "88": {
+      "issue": "Chữ 'Tử Lưu Xương Kiếm' dịch sai tên vũ khí (紫殇 là Tử Thương, 剑 là kiếm, không phải Tử Lưu Xương Kiếm).",
+      "suggestion": "hướng về phía trước dốc toàn lực vung ra thanh bảo kiếm Tử Thương này."
+    },
+    "90": {
+      "issue": "Dùng từ 'kiếm tích' không tự nhiên bằng 'vết kiếm' hoặc 'đường kiếm' trong văn phong võ hiệp.",
+      "suggestion": "chợt thấy mặt đất xuất hiện một vết kiếm, xé toạc từng viên gạch..."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": 231,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 6,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '拿捏著' chưa được dịch",
+      "suggestion": "Thay '拿捏 giọng điệu' thành 'bóp nắn giọng điệu' hoặc 'giữ giọng điệu'"
+    },
+    "2": {
+      "issue": "Dịch chưa thoát ý đoạn 'đạo đích ngoại cảnh'",
+      "suggestion": "Sửa 'Ngoại Cảnh của đạo' thành 'Ngoại Cảnh của ma giáo'"
+    },
+    "3": {
+      "issue": "Dịch gượng gạo cụm 'sớm muộn đều nhớ nhung' và 'dược tráp'",
+      "suggestion": "Sửa 'dược tráp' thành 'hộp thuốc' hoặc giữ nguyên theo nghĩa bóng là đồ bỏ đi/bình vại thuốc, 'sớm muộn đều nhớ nhung' thành 'ngày đêm tơ tưởng'"
+    },
+    "5": {
+      "issue": "Dịch sai từ '捕头' (Bộ Đầu) thành 'Bộc Đầu', và '九窍' (Cửu Khiếu) thành 'Cửu Hào'",
+      "suggestion": "Sửa 'Bộc Đầu' thành 'Bộ Đầu', 'Cửu Hào' thành 'Cửu Khiếu'"
+    },
+    "6": {
+      "issue": "Dịch sai '捕头' thành 'Bộc Đầu', và '和光同尘' giữ nguyên chữ Hán nửa mùa",
+      "suggestion": "Sửa 'Bộc Đầu' thành 'Bộ Đầu', 'hòa quang đồng trần' thành 'cùng đục nước béo cò' hoặc 'cùng lưu quang đồng trần'"
+    },
+    "7": {
+      "issue": "Dịch sai '捕头' thành 'Bộc Đầu', sai tên '王策' thành 'Vương Thước'",
+      "suggestion": "Sửa 'Bộc Đầu' thành 'Bộ Đầu', 'Vương Thước' thành 'Vương Sách'"
+    },
+    "9": {
+      "issue": "Lỗi chính tả 'truyêu đuổi' hoặc văn phong cứng",
+      "suggestion": "Sửa 'bị cả thiên hạ truy đuổi' thành 'bị cả thiên hạ truy sát'"
+    },
+    "14": {
+      "issue": "Dịch sai tên '王策' thành 'Vương Thước'",
+      "suggestion": "Sửa 'Vương Thước' thành 'Vương Sách'"
+    },
+    "18": {
+      "issue": "Còn sót chữ Hán; Lọt từ Hán Việt '火候'",
+      "suggestion": "Sửa 'thiếu火候' thành 'chưa tới lửa' hoặc 'chưa đủ độ chín muồi'"
+    },
+    "20": {
+      "issue": "Tên nhân vật 王策 dịch là Vương Cước là sai âm Hán Việt (Cước nghĩa là chân). Phải là Vương Sách.",
+      "suggestion": "Trong gian nhã phòng của nhà họ Vương, Vương Sách chắp tay sau lưng..."
+    },
+    "24": {
+      "issue": "Dùng lại lỗi tên 王策 -> Vương Cước.",
+      "suggestion": "Chờ hắn nói xong, Vương Sách khẽ gật đầu..."
+    },
+    "25": {
+      "issue": "Cụm từ 'dường như cực kỳ am hiểu... nhìn rõ như xem vân tay' lủng củng, lậm cấu trúc Hán '如掌上观纹'.",
+      "suggestion": "Hắn tỏ ra vô cùng am hiểu Hoàng Tử Sư, nắm rõ đối phương trong lòng bàn tay."
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '薛' trong '薛 Đông gia'.",
+      "suggestion": "Tên hậu duệ nhà họ Vương mở cửa, hừ một tiếng: “Hôm nay Đông gia Tiết sao lại hào phóng đến vậy?”"
+    },
+    "31": {
+      "issue": "Còn sót chữ Hán; Lỗi tên Vương Cước và lọt chữ Hán '薛'.",
+      "suggestion": "Lễ nhiều người không trách, Vương Sách khá hài lòng, gật đầu: “Thay ta cảm tạ Đông gia Tiết.”"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '薛'.",
+      "suggestion": "Biểu cảm của tên hậu duệ nhà họ Vương trở nên nửa cười nửa không, cuối cùng cố nén cười nói: “Đông gia Tiết quả thật là thịnh tình khó từ chối.”"
+    },
+    "34": {
+      "issue": "Lỗi tên Vương Cước.",
+      "suggestion": "“Hắn nói gì?” Sau khi tiểu nhị đóng cửa rời đi, Vương Sách nghi hoặc hỏi."
+    },
+    "36": {
+      "issue": "Lỗi tên Vương Cước. Vế cuối câu tiếng Trung bị cụt '皆是' (đều là... [ý nói đều mang vẻ mặt đó]), bản dịch bỏ sót chữ.",
+      "suggestion": "Mẫu thân của Vương Sách nuông chiều hắn, lại bảo vệ hắn, nên hắn ít khi đặt chân đến những nơi như thế này. Lúc này nghe xong, không kìm được mà mặt đỏ bừng, lén lút liếc nhìn Đơn Tú Mi một cái, rồi lại nhìn mấy người anh em – biểu cảm của bọn họ đều vô cùng đặc sắc."
+    },
+    "38": {
+      "issue": "Lỗi tên Vương Cước.",
+      "suggestion": "Vương Sách ho khan hai tiếng, không biết phải trả lời thế nào."
+    },
+    "43": {
+      "issue": "Cụm 'tuyệt không phải' hoặc 'không đành lòng' mới đúng nghĩa chữ '却不过' (không thể từ chối nể mặt), 'không nể mặt' làm đảo ngược hoàn toàn hành động của nhân vật.",
+      "suggestion": "Vương Sách không thể từ chối nể mặt, bèn liếc nhìn Đơn Tú Mi một cái..."
+    },
+    "46": {
+      "issue": "Từ 'hư linh' dùng sai văn cảnh tiên hiệp võ hiệp, chữ 空灵 ở đây thuần túy chỉ sự trống trải, linh động, khoáng đạt.",
+      "suggestion": "Trước mặt hắn, Cố Tiểu Tang khí chất trống trải khoáng đạt, siêu phàm thoát tục..."
+    },
+    "54": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

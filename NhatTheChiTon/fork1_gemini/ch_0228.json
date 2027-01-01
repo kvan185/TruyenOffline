@@ -1,0 +1,89 @@
+{
+  "id": 228,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 8,
+  "flagged_count": 20,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán ‘恨不得’ chưa dịch trong câu.; Từ ‘danh宿’ lọt tiếng Trung chưa dịch.",
+      "suggestion": "Thú vị, thú vị, hiếm khi ở Hoàn Châu lại gặp cao thủ Nhân Bảng đến thách đấu danh gia vọng trọng!"
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán; Từ ‘danh宿’ lọt tiếng Trung chưa dịch.",
+      "suggestion": "Hơn nữa, Vương Sách tự đánh giá thực lực của mình, từ lâu đã nghĩ rằng sau khi khai thông thất khiếu sẽ thách đấu các bậc tiền bối danh vọng như vậy..."
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Từ ‘danh宿’ lọt tiếng Trung chưa dịch.",
+      "suggestion": "Được xem cao thủ Nhân Bảng giao chiến với tiền bối tiền bối danh tiếng, năm nay không còn hối tiếc."
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Dịch cụm ‘酝酿气势’ thành ‘ủ men khí thế’ nghe rất kỳ cục và lậm convert.",
+      "suggestion": "Khí thế, hắn phải tích lũy khí thế, thông qua việc thách đấu tiền bối danh tiếng, cao thủ trẻ tuổi có thực lực phi phàm..."
+    },
+    "16": {
+      "issue": "Dịch cụm ‘赤阳武馆关注’ nhầm thành ‘Xích Dương Võ Quán quan tâm/chú ý’ (ở đây ‘关注’ có thể do lỗi đánh máy của bản gốc thay vì ‘馆主’ hoặc ‘guanhuai’, nhưng theo mạch truyện là thách đấu Kim Tiến Hiền - quán chủ Xích Dương Võ Quán).",
+      "suggestion": "chắc chắn đã tìm được bằng chứng mới dùng bản tôn để thách đấu Xích Dương Quán chủ."
+    },
+    "17": {
+      "issue": "Dịch cụm ‘间歇性脑抽’ là tiếng lóng hiện đại (não rút, chập mạch), dịch là ‘tâm thần bất định’ chưa sát nghĩa vui vẻ của từ này.",
+      "suggestion": "thường khiến người ta dở khóc dở cười, theo lời hắn tự nhận là “chập mạch định kỳ”."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán; Dùng từ 'danh宿' (Hán Việt chưa thuần) và cụm từ hơi cứng nhắc.",
+      "suggestion": "Khách đến phần lớn là nhân vật trên giang hồ, nghe tin “Lôi Đao Cuồng Tăng” xếp thứ ba mươi ba trên Nhân Bảng tối nay sẽ thách đấu tiền bối danh tiếng của Nghiệp Đô là “Xích Dương Kiếm” Kim Tiến Hiền, nên đều ùn ùn kéo đến, muốn tận mắt chứng kiến trận chiến hiếm có này."
+    },
+    "30": {
+      "issue": "Tên phái 'Lạc Hạc Thần Kiếm Môn' bị lệch âm so với bản gốc '落霞神剑门' (Lạc Hà Thần Kiếm Môn).",
+      "suggestion": "Các nhã gian trên lầu đã chật kín người của các thế lực khác nhau, có Vương thị Chu Quận, có Hoàng thị Nghiệp Đô, có Hoán Hoa Kiếm Phái, có Lạc Hà Thần Kiếm Môn, vân vân, không kể xiết..."
+    },
+    "37": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '人称' trong câu tiếng Việt.",
+      "suggestion": "Người bên cạnh hắn là Hoàng Tử Sư, kiệt xuất nhất thế hệ Hoàng thị, xưng là “Lạc Hoa Công Tử”, đã khai thông tám khiếu."
+    },
+    "40": {
+      "issue": "Cụm từ 'tuổi trẻ sức khỏe' dịch từ '年富力强' nghe chưa tự nhiên và hơi lủng củng trong văn phong võ hiệp.",
+      "suggestion": "tráng niên tuấn sảng hoặc tuổi trẻ tài cao / đương độ tráng niên"
+    },
+    "43": {
+      "issue": "Thiếu sót cụm từ '陪伴嫁来的' (bồi giá lai đích), và câu 'Hơn nữa, hắn bảo vệ là Vương Tắc...' dịch chưa chuẩn nghĩa đoạn cuối về việc tách rời.",
+      "suggestion": "đổi thành: sai lão bộc theo nàng từ lúc xuất giá... Hắn bảo vệ Vương Tắc chứ không phải Đơn Tú Mi, chỉ cần hắn thường xuyên ra ngoài, tất có cách tách hắn ra khỏi Đơn Tú Mi."
+    },
+    "45": {
+      "issue": "Từ '恁个话多' bị dịch lỏng nghĩa thành 'Nói nhiều quá'.",
+      "suggestion": "Sao mà lém lỉnh/lắm lời thế"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '讨好说' trong câu dịch.",
+      "suggestion": "nịnh nọt nói / nịnh hót:"
+    },
+    "49": {
+      "issue": "Từ '太尽业了' dịch là 'Quá tận tụy' chưa hoàn toàn sát nghĩa thái độ làm nha hoàn biểu diễn hết mình.",
+      "suggestion": "Nhập vai ghê cơ..."
+    },
+    "52": {
+      "issue": "Lỗi chính tả tiếng Việt 'Hậu sơn' (phía sau núi) trong khi nguyên tác là '后生' (hậu sinh).",
+      "suggestion": "Hậu sinh khả úy"
+    },
+    "53": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm từ '热风扑面' chưa được dịch ở cuối câu.",
+      "suggestion": "gió nóng phả vào mặt."
+    },
+    "63": {
+      "issue": "Cụm danh từ 'danh bất tương truyền' dùng sai thành ngữ, đúng ra phải là 'danh bất hư truyền' hoặc 'hữu danh vô thực' theo ngữ cảnh.",
+      "suggestion": "Lôi Đao Cuồng Tăng e là hữu danh vô thực..."
+    },
+    "64": {
+      "issue": "Dùng sai cấp bậc/thuật ngữ tu luyện 'Cửu Hào', đây là lỗi chính tả dịch thuật của '九窍' (Cửu Khiếu).",
+      "suggestion": "Bị lão nhân tuổi cao sức yếu đả thông Cửu Khiếu liên công hai mươi bảy kiếm mà không thể phản kích."
+    },
+    "67": {
+      "issue": "Lặp lại lỗi dịch 'Cửu Hào' cho '九窍' (Cửu Khiếu).",
+      "suggestion": "Chỉ dựa vào đao pháp Ngoại Cảnh mang chân ý, không thể thắng cao thủ Cửu Khiếu, bọn họ tự có hộ thể cương khí."
+    },
+    "68": {
+      "issue": "Cụm 'nhạt nhẽo nhất' dịch từ '最水' chưa sát nghĩa giang hồ, '水' ở đây chỉ thực lực cùi bắp, kém cỏi, hàng dỏm.",
+      "suggestion": "Đây e là cao thủ Nhân Bảng kém cỏi nhất rồi chứ?"
+    }
+  }
+}
