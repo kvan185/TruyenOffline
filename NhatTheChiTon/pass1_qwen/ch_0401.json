@@ -1,0 +1,368 @@
+{
+  "id": 401,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 20,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 57,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第二百五十二章 一力降十会",
+      "vi": "Chương 252: Nhất lực giáng thập hội"
+    },
+    {
+      "id": 1,
+      "cn": "王载压低声音，对孟奇、严冲和楚云羽道：“白七姑是郢城白氏当代家主的妹妹，本名叫做白怜香，行七，早年搁于享乐游玩，风花雪月，无甚名声，可三十之后，忽然醒悟，重拾荒废多年的武功，舍过去名字不用，自号七姑，或许是天赋异禀，竟然让她弥补了岁月，刚过四十便天人合一，算是郢城一桩美谈。”",
+      "vi": "Vương Tái hạ thấp giọng, nói với Mạnh Kỳ, Nghiêm Xung và Sở Vân Vũ: “Bạch Thất Cô là em gái của đương đại gia chủ họ Bạch tại Doanh Thành, bản danh gọi là Bạch Liên Hương, hành thất, thuở trẻ chỉ biết hưởng lạc du ngoạn, phong hoa tuyết nguyệt, chẳng có danh tiếng gì. Nhưng sau tuổi ba mươi, nàng bỗng nhiên tỉnh ngộ, gặt lại võ công đã bỏ bê nhiều năm, bỏ tên cũ không dùng, tự hiệu là Thất Cô. Có lẽ do thiên phú dị bẩm, nàng đã bù đắp được cho năm tháng, vừa qua tuổi bốn mươi đã đạt đến cảnh giới thiên nhân hợp nhất, được xem là một giai thoại tại Doanh Thành.”"
+    },
+    {
+      "id": 2,
+      "cn": "“白氏与米家常有联姻，子敬他娘便是白七姑的嫡亲姐姐，所以面对七姑时，他浑身不自在……”",
+      "vi": "“Họ Bạch và họ Mễ thường xuyên thông gia, mẫu thân của Tử Kính chính là chị ruột của Bạch Thất Cô, nên mỗi khi đối diện Thất Cô, hắn đều cảm thấy bất an...”"
+    },
+    {
+      "id": 3,
+      "cn": "王载难得有揶揄打趣别人的时候。",
+      "vi": "Hiếm khi Vương Tái lại có dịp trêu chọc, đùa cợt người khác."
+    },
+    {
+      "id": 4,
+      "cn": "纵使严冲和楚云羽常在江东，可碍于白七姑都是闭门苦练，顶多也就在郢城附近找人练练手，他们竟没有耳闻，如今方知，除开半步外景及以上的强者，郢城还隐藏着这么一号人物。",
+      "vi": "Dẫu Nghiêm Xung và Sở Vân Vũ thường trú tại Giang Đông, nhưng do Bạch Thất Cô luôn đóng cửa khổ luyện, nhiều lắm cũng chỉ tìm người ở gần Doanh Thành để luyện tay, nên bọn họ chưa từng nghe danh. Giờ mới hay, ngoài những cường giả Bán Bộ Ngoại Cảnh trở lên, Doanh Thành còn ẩn giấu một nhân vật như vậy."
+    },
+    {
+      "id": 5,
+      "cn": "孟奇同样未听过白七姑，但对白家之名并不陌生，在六扇门提供的郢城简要资料里，白家被排在世家之首，老家主白霸先，也就是白七姑的亲叔叔，乃绝顶高手级人物，潜心武道，没有婚配，将家主之位传给了侄子。",
+      "vi": "Mạnh Kỳ cũng chưa từng nghe danh Bạch Thất Cô, nhưng không xa lạ với danh tiếng họ Bạch. Trong tài liệu tóm tắt về Doanh Thành do Lục Phiến Môn cung cấp, họ Bạch được xếp đầu bảng các thế gia. Lão gia chủ Bạch Bá Tiên, tức là chú ruột của Bạch Thất Cô, là nhân vật cấp bậc tuyệt đỉnh cao thủ, chuyên tâm tu luyện võ đạo, không kết hôn, đã truyền lại vị trí gia chủ cho cháu trai."
+    },
+    {
+      "id": 6,
+      "cn": "另外，白家并非郢城土生土长的世家，百多年前自南荒迁来，据说是得罪了称霸南荒的血衣教，不得不远离故土，入中原避难，历经几代人的努力，他们总算在郢城站稳了脚跟，成为公认的世家——血衣教，邪魔九道之一。",
+      "vi": "Ngoài ra, họ Bạch không phải thế gia bản địa của Doanh Thành, mà di cư từ Nam Hoang hơn trăm năm trước. Tương truyền là do đắc tội với Huyết Y Giáo bá chủ Nam Hoang, buộc phải rời xa cố thổ, vào Trung Nguyên tị nạn. Trải qua nỗ lực của mấy thế hệ, họ rốt cuộc đã đứng vững tại Doanh Thành, trở thành thế gia được công nhận — Huyết Y Giáo, một trong Cửu Đạo tà ma."
+    },
+    {
+      "id": 7,
+      "cn": "有传闻当初带着白家避祸的老祖宗还活着，但仅仅是传闻。",
+      "vi": "Có tin đồn rằng lão tổ tiên năm xưa dẫn dắt họ Bạch tị nạn vẫn còn sống, nhưng chỉ là tin đồn."
+    },
+    {
+      "id": 8,
+      "cn": "米子敬被白七姑一顿抢白说得哑口无言，又不好对长辈端架子，讨好笑道：“七姑，不知你跃入场中想做什么？”",
+      "vi": "Mễ Tử Kính bị Bạch Thất Cô mắng cho đến nghẹn lời, lại không tiện tỏ thái độ với bậc trưởng bối, bèn cười nịnh nọt: “Thất Cô, không biết cô nhảy vào trường muốn làm gì?”"
+    },
+    {
+      "id": 9,
+      "cn": "“当然是挑战！”白七姑理所当然道，目光越过米子敬。在严冲和孟奇身上打转。",
+      "vi": "“Tất nhiên là thách đấu!” Bạch Thất Cô nói như chuyện đương nhiên, ánh mắt lướt qua Mễ Tử Kính, dừng lại trên người Nghiêm Xung và Mạnh Kỳ."
+    },
+    {
+      "id": 10,
+      "cn": "“可，可你这不是以大欺小，长辈挑战晚辈吗？”米子敬只觉头痛无比。自家七姨惯来任性，脾气比起年少时并未有实质性改变。唯一的不同在于，实力强了很多，否则自己当能以“暴力手段”制止。",
+      "vi": "“Nhưng, nhưng cô chẳng phải là kẻ lớn bắt nạt kẻ nhỏ, trưởng bối thách đấu hậu bối sao?” Mễ Tử Kính chỉ thấy đau đầu vô cùng. Thất di của hắn vốn hay bướng bỉnh, tính khí so với thời niên thiếu chẳng có gì thay đổi. Điểm khác biệt duy nhất là thực lực mạnh hơn rất nhiều, nếu không hắn đã có thể dùng “biện pháp bạo lực” để ngăn cản."
+    },
+    {
+      "id": 11,
+      "cn": "白七姑目光收回，恨恨地看着米子敬的耳朵，让他不由自主想起小时候被七姨揪耳朵的痛苦，打了个寒颤，退后了一步。",
+      "vi": "Bạch Thất Cô thu ánh mắt lại, nhìn Mễ Tử Kính với vẻ hận hận, khiến hắn không kìm được mà nhớ lại nỗi đau bị Thất di bứt tai thuở nhỏ, rùng mình một cái, lùi lại một bước."
+    },
+    {
+      "id": 12,
+      "cn": "“我什么时候算老了？江湖三十年一代，我们正好头尾罢了！”白七姑开始强词夺理。",
+      "vi": "“Ta bao giờ được tính là già? Giang hồ ba mươi năm một thế hệ, chúng ta đúng là đầu đuôi mà thôi!” Bạch Thất Cô bắt đầu cãi lý."
+    },
+    {
+      "id": 13,
+      "cn": "米子敬生怕大庭广众下丢脸。唯唯诺诺点头，回首看向王载和孟奇等人，征询他们的意见。",
+      "vi": "Mễ Tử Kính sợ mất mặt trước đám đông, đành gật đầu vâng vâng dạ dạ, quay đầu nhìn Vương Tái và Mạnh Kỳ cùng những người khác, hỏi ý kiến của họ."
+    },
+    {
+      "id": 14,
+      "cn": "“若是切磋，严某没有意见。”严冲抚摸著刀柄，面对势均力敌般的对手，他见猎心喜。",
+      "vi": "“Nếu là giao lưu, Nghiêm mỗ không có ý kiến.” Nghiêm Xung vuốt ve cán đao, đối mặt với đối thủ ngang tài ngang sức, hắn thấy thú vị vô cùng."
+    },
+    {
+      "id": 15,
+      "cn": "孟奇收敛起之前轻松欢脱的情绪，右手自然下垂，靠在刀身之上，语气无波道：“苏某亦然。”",
+      "vi": "Mạnh Kỳ thu lại vẻ thoải mái, vui vẻ trước đó, tay phải buông thõng tự nhiên, tựa vào thân đao, giọng nói không gợn sóng: “Tô mỗ cũng vậy.”"
+    },
+    {
+      "id": 16,
+      "cn": "王载和楚云羽见严冲和孟奇表态，对视一眼。轻轻颔首。",
+      "vi": "Vương Tái và Sở Vân Vũ thấy Nghiêm Xung và Mạnh Kỳ đã bày tỏ thái độ, liếc nhìn nhau, khẽ gật đầu."
+    },
+    {
+      "id": 17,
+      "cn": "反正以白七姑的实力境界，不会闲得无聊地挑战自己两人。",
+      "vi": "Dù sao, với thực lực cảnh giới của Bạch Thất Cô, nàng sẽ không rảnh rỗi đến mức thách đấu hai người bọn họ."
+    },
+    {
+      "id": 18,
+      "cn": "“小子敬，你看吧。他们都认同我是年轻才俊。”白七姑笑容满面，不复之前板着脸的样子。",
+      "vi": "“Thằng nhóc Tử Kính, cậu xem đi. Họ đều công nhận ta là tài tử trẻ tuổi.” Bạch Thất Cô cười tươi rói, không còn vẻ mặt nghiêm nghị như trước."
+    },
+    {
+      "id": 19,
+      "cn": "米子敬脸红耳赤，传音入密：“七姨，能不能不要再这么称呼我？”",
+      "vi": "Mễ Tử Kính mặt đỏ tai hồng, truyền âm nhập mật: “Thất di, có thể đừng gọi ta như vậy được không?”"
+    },
+    {
+      "id": 20,
+      "cn": "说完，不等白七姑回答，他语速极快地道：“七姑，你想约战哪位？”",
+      "vi": "Nói xong, chẳng đợi Bạch Thất Cô đáp lời, hắn cất giọng cực nhanh: “Thất Cô, ngươi muốn giao chiến cùng ai?”"
+    },
+    {
+      "id": 21,
+      "cn": "白七姑果然被转移了注意力，沉吟了下道：“刀气长河吧，境界足够。此战又非生死相搏，做对手正合适。”",
+      "vi": "Bạch Thất Cô quả nhiên bị chuyển hướng chú ý, trầm ngâm một lát rồi nói: “Dao khí trường hà đi, cảnh giới đủ cao. Trận này chẳng phải sinh tử tương phách, làm đối thủ cũng vừa vặn.”"
+    },
+    {
+      "id": 22,
+      "cn": "严冲没有说话。以行动作出回答，提着长刀。缓缓起身，披着的大氅留在了椅上，露出黑色劲装，慢慢走到高台边缘，每一步都如同经过丈量，丝毫不差，接着一脚踏在了虚空之中。",
+      "vi": "Ngươi không lời. Bằng hành động đáp lại, cầm kiếm dài. Nhẹ nhàng đứng dậy, áo choàng lớn để lại trên ghế, lộ ra áo giáp đen, từ từ bước tới bờ cao nguyên, mỗi bước như đã đo lường, không một sai lệch, rồi một chân đặt vào hư không."
+    },
+    {
+      "id": 23,
+      "cn": "他竟然没有直接下坠，而像踩着台阶，乘着波浪，两脚交错，一步步往下“走”去，比之刚才孟奇落叶般的徐徐飘下更让人不可思议，看得围观人士们张大了嘴巴，久久合不拢。",
+      "vi": "Hắn lại chẳng hề rơi xuống, mà tựa như đang bước trên bậc thang, cưỡi theo sóng nước, hai chân xen kẽ, từng bước “đi” xuống. So với Mạnh Kỳ lúc nãy nhẹ nhàng bay xuống như chiếc lá rụng, cảnh tượng này còn khiến người ta khó tin hơn, khiến đám đông vây xem há hốc mồm, mãi không khép lại được."
+    },
+    {
+      "id": 24,
+      "cn": "“有，点，意，思。”白七姑眯起了眼睛。",
+      "vi": "“Có, điểm, ý, tứ.” Bạch Thất Cô nheo mắt lại."
+    },
+    {
+      "id": 25,
+      "cn": "这四个字一字一顿，越来越高，“思”字便如黄钟大吕，回荡众人耳边，而她的气势也随之改变，仿佛一头游弋于远古的人形凶兽，荒蛮之感扑面而来。",
+      "vi": "Bốn chữ này đọc từng chữ một, âm lượng ngày càng cao, chữ “tứ” cuối cùng vang lên như hoàng chung đại lữ, ngân vang bên tai mọi người. Khí thế của nàng cũng thay đổi theo, tựa như một con hung thú hình người đang lượn lờ từ thời viễn cổ, cảm giác hoang dã man rợ ập đến trước mặt."
+    },
+    {
+      "id": 26,
+      "cn": "她双脚不动，踩着大地，似在从中汲取力量。",
+      "vi": "Nàng hai chân đứng yên, đạp lên mặt đất, dường như đang hấp thu lực lượng từ đó."
+    },
+    {
+      "id": 27,
+      "cn": "孟奇挺直了背，目不转睛地看着两人，果然都是开窍期不可多得的高手。",
+      "vi": "Mạnh Kỳ thẳng lưng, mắt không rời khỏi hai người, quả nhiên đều là cao thủ hiếm có ở Khai Khiếu kỳ."
+    },
+    {
+      "id": 28,
+      "cn": "严冲脚步不停，越来越快，到了十丈开外，忽然抽出了长刀，远远斩向白七姑。",
+      "vi": "Nghiêm Chong bước chân không ngừng, ngày càng nhanh. Đến khi cách xa mười trượng, hắn bỗng rút trường đao, từ xa chém về phía Bạch Thất Cô."
+    },
+    {
+      "id": 29,
+      "cn": "刀势汹涌，刀气强横，长刀似化作了巨浪，十丈的距离瞬息而过，已到了白七姑身前。",
+      "vi": "Dao thế cuồn cuộn, dao khí cường hoành. Trường đao tựa như hóa thành cự lãng, khoảng cách mười trượng trong khoảnh khắc đã qua, đã đến trước mặt Bạch Thất Cô."
+    },
+    {
+      "id": 30,
+      "cn": "白七姑依然原地站立，突地一拳打出，沉重恐怖，似能生裂虎象，仅是远远看着，磅礴大力都像压迫了胸膛，呼吸变得艰难。",
+      "vi": "Bạch Thất Cô vẫn đứng nguyên tại chỗ, bỗng nhiên tung ra một quyền, nặng nề đáng sợ, tựa như có thể xé toạc hổ tượng. Chỉ cần nhìn từ xa, lực lượng bàng bạc ấy đã đè nặng lên lồng ngực, khiến việc hô hấp trở nên khó khăn."
+    },
+    {
+      "id": 31,
+      "cn": "好大好精纯的力量……孟奇略微惊叹，纵使自己修炼玄功，要具备这种程度的力量，恐怕亦得九窍齐开，当然，若同为天人合一，自己肯定能光凭力量压住白七姑。",
+      "vi": "Sức mạnh lớn lao và tinh thuần đến nhường nào... Mạnh Kỳ hơi kinh ngạc. Dù bản thân tu luyện huyền công, muốn có được mức độ lực lượng như vậy, e rằng cũng phải Cửu Khiếu tề khai. Tất nhiên, nếu cùng đạt đến Thiên Nhân Hợp Nhất, mình chắc chắn chỉ cần dựa vào sức mạnh thuần túy là có thể áp chế Bạch Thất Cô."
+    },
+    {
+      "id": 32,
+      "cn": "不过，这好像也不是什么值得骄傲的事情，我又不是依靠蛮力之辈！",
+      "vi": "Nhưng mà, điều này dường như cũng chẳng đáng tự hào cho lắm, ta đâu phải hạng người dựa vào man lực!"
+    },
+    {
+      "id": 33,
+      "cn": "附近高台的应少卓默默看了看之前自己制造出来的深深脚印，再结合白七姑的表现，顿生一力降十会的感觉。",
+      "vi": "Ứng Thiếu Trác trên cao đài gần đó lặng lẽ nhìn những vết chân sâu hoắm mà mình đã tạo ra trước đó, kết hợp với biểu hiện của Bạch Thất Cô, lập tức sinh ra cảm giác nhất lực giáng thập hội."
+    },
+    {
+      "id": 34,
+      "cn": "刀与拳碰撞了一记，白七姑没有半点摇晃，而严冲则借势展开身法，刀招滚滚，真如狂风巨浪，四面八方斩向白七姑。",
+      "vi": "Dao và quyền va chạm một cái, Bạch Thất Cô không hề lay động, còn Nghiêm Chong thì mượn thế triển khai thân pháp, đao chiêu cuồn cuộn, thật sự như cuồng phong cự lãng, từ bốn phương tám hướng chém về phía Bạch Thất Cô."
+    },
+    {
+      "id": 35,
+      "cn": "他刀法入化，时而奔腾不休，时而刚猛澎湃，时而暗流汹涌，时而阴柔莫测，或攻破绽，或布杀局，或近法理，或简或繁，信手拈来，随心所欲，不拘泥于常识，但又彼此连为一体，演绎出一副暴风雨的景象。",
+      "vi": "Đao pháp của hắn đã nhập hóa, khi thì bôn tề không dứt, khi thì cương mãnh bàng bạc, khi thì ám lưu cuồn cuộn, khi thì âm nhu khó lường. Hoặc công phá kẽ hở, hoặc bày sát cục, hoặc gần với đạo lý, hoặc giản hoặc phàm, tùy ý mà làm, tùy tâm mà ứng, không bị trói buộc bởi thường thức, nhưng lại liên kết với nhau thành một thể, diễn tả nên một cảnh tượng bão tố."
+    },
+    {
+      "id": 36,
+      "cn": "这看得孟奇眼放异彩，不愧是人榜前十的刀者，刀道境界尤胜自己半筹，等同于未开九窍前的江芷微。",
+      "vi": "Cảnh tượng này khiến Mạnh Kỳ mắt sáng rực. Quả không hổ là đao giả trong top mười Nhân Bảng, đao đạo cảnh giới còn hơn mình nửa bước, tương đương với Giang Chỉ Vi trước khi khai Cửu Khiếu."
+    },
+    {
+      "id": 37,
+      "cn": "而白七姑又是另一番景象，一拳一脚皆有龙象之力，沉重而磅礴，或横扫，或直进，简简单单的几招就似乎构成了完美整体，将力量演绎出了美感，将严冲的刀招全部挡下，逼得他不得不变招，因为若是刀拳相击，肯定是严冲吃亏，积累下去，败势则成。",
+      "vi": "Còn Bạch Thất Cô lại là một cảnh tượng khác, mỗi quyền mỗi chân đều mang lực lượng long tượng, nặng nề mà bàng bạc. Hoặc hoành tảo, hoặc trực tiến, chỉ vài chiêu đơn giản dường như đã cấu thành một chỉnh thể hoàn mỹ, diễn tả sức mạnh thành mỹ cảm, chặn đứng toàn bộ đao chiêu của Nghiêm Chong, ép hắn phải biến chiêu. Bởi lẽ nếu đao quyền tương kích, chắc chắn Nghiêm Chong sẽ chịu thiệt, tích lũy lâu dài, bại thế sẽ thành."
+    },
+    {
+      "id": 38,
+      "cn": "天色忽然昏暗了下来，一朵朵乌云汇聚，银白的闪电乍露还藏。",
+      "vi": "Bầu trời bỗng chốc tối sầm, từng đám mây đen tụ lại, tia chớp bạc trắng chợt lóe rồi lại ẩn đi."
+    },
+    {
+      "id": 39,
+      "cn": "气流变得潮湿，围绕着严冲似要形成水流，若是闭上眼睛，纯以精神感觉，会发现周围有一滴滴水珠凝聚，随着严冲的刀势，化成了“汪洋大海”，起伏不定，波浪汹涌。",
+      "vi": "Khí lưu trở nên ẩm ướt, bao quanh Nghiêm Chong tựa như muốn hình thành dòng nước. Nếu nhắm mắt lại, thuần túy dùng tinh thần cảm nhận, sẽ phát hiện xung quanh có từng giọt nước ngưng tụ, theo đao thế của Nghiêm Chong, hóa thành “vương dương đại hải”, nhấp nhô không định, sóng gió cuồn cuộn."
+    },
+    {
+      "id": 40,
+      "cn": "轰隆！",
+      "vi": "Oanh long!"
+    },
+    {
+      "id": 41,
+      "cn": "银白闪过，巨雷响起，整个校场乃至更远的地方都有雨水落下，渐渐如注。",
+      "vi": "Ánh bạc lóe lên, sấm rền vang rền, mưa rơi khắp trường thao và cả vùng đất xa hơn, dần dần như trút xuống."
+    },
+    {
+      "id": 42,
+      "cn": "两人交手附近水色凝聚，幽深近黑，在暴雨闪电衬托下，似乎那里有一汪不平静的海洋。",
+      "vi": "Nước quanh nơi hai người giao thủ ngưng tụ lại, màu sắc u ám gần như đen kịt, dưới ánh chớp và mưa bão, nơi ấy tựa như một vùng biển cả không yên."
+    },
+    {
+      "id": 43,
+      "cn": "两人都没有刻意引动神异，毕竟他们还没办法借此谋利，但气机牵引之下，天象随之改变！",
+      "vi": "Hai người đều không cố ý khơi gợi thần dị, vì chúng chưa thể dùng để trục lợi, nhưng dưới sự kéo dắt của khí khí, thiên tượng đổi thay!"
+    },
+    {
+      "id": 44,
+      "cn": "在孟奇的眼中，白七姑荒蛮气息更盛，就像回到了人族崛起的岁月，拿着石棍石头，便能砸死凶猛的荒兽妖物，举手投足之间虽疏于招式变化，但大气强横，似乎“外景杀招”毫不费力。",
+      "vi": "Trong mắt Mạnh Kỳ, khí tức hoang dã của Bạch Thất Cô càng thêm hung mãnh, tựa như quay về thời kỳ nhân tộc trỗi dậy, chỉ cần cầm gậy đá, đá là có thể đập chết yêu thú hung mãnh, tuy động tác thiếu sự biến hóa chiêu thức, nhưng khí thế cường hoành, dường như \"Ngoại Cảnh sát chiêu\" chẳng hề tốn sức."
+    },
+    {
+      "id": 45,
+      "cn": "渐渐的，白七姑越战越是凶猛，严冲虽未露败像，但已明显处在了下风，找不到机会施展自身绝招。",
+      "vi": "Dần dần, Bạch Thất Cô càng đánh càng hung, Nghiêm Xung tuy chưa lộ bại tướng, nhưng đã rõ ràng rơi vào thế hạ phong, không tìm được cơ hội thi triển tuyệt chiêu của mình."
+    },
+    {
+      "id": 46,
+      "cn": "战到酣处，白七姑一拳逼退严冲，目光转向高台，看着孟奇：",
+      "vi": "Đánh đến hồi say sưa, Bạch Thất Cô một quyền ép Nghiêm Xung lùi lại, ánh mắt hướng về cao đài, nhìn Mạnh Kỳ:"
+    },
+    {
+      "id": 47,
+      "cn": "“你也来！”",
+      "vi": "\"Ngươi cũng đến!\""
+    },
+    {
+      "id": 48,
+      "cn": "孟奇本待拒绝，宁愿一对一输掉，也不要背上以二对一的名声，但他突然感觉到白七姑眼神中的渴求，心中顿时一动，有所明悟，叹了口气，就当日行一善吧。",
+      "vi": "Mạnh Kỳ vốn định từ chối, thà thua một chọi một, cũng không muốn mang tiếng dùng hai người đối phó một, nhưng hắn đột nhiên cảm nhận được sự khao khát trong ánh mắt Bạch Thất Cô, trong lòng chợt động, có chút minh ngộ, thở dài, coi như ngày nay làm một việc thiện."
+    },
+    {
+      "id": 49,
+      "cn": "铮，长刀抽出，孟奇腾空而起，居高临下，似要将山岳斩开般劈落。",
+      "vi": "Chanh, trường đao rút ra, Mạnh Kỳ bay lên không trung, từ trên cao nhìn xuống, tựa như muốn chém đứt sơn nhạc mà chém xuống."
+    },
+    {
+      "id": 50,
+      "cn": "“天之伤”斩落的过程中，一直在颤动，每一个颤动都仿佛一重蓄力，一道沉雷，半空银白的闪电似乎在往附近汇聚。",
+      "vi": "Trong quá trình \"Thiên Chi Thương\" chém xuống, nó liên tục rung động, mỗi lần rung động đều tựa như một tầng tích lực, một tiếng sấm trầm, ánh chớp bạc trắng giữa không trung dường như đang hội tụ về phía gần đó."
+    },
+    {
+      "id": 51,
+      "cn": "轰隆隆！",
+      "vi": "Oanh long long!"
+    },
+    {
+      "id": 52,
+      "cn": "万雷齐鸣，长刀以挟山超海的刚猛沉重之势斩到了白七姑头上。",
+      "vi": "Vạn lôi đồng minh, trường đao mang theo thế cương mãnh trầm trọng như kẹp núi vượt biển chém xuống đầu Bạch Thất Cô."
+    },
+    {
+      "id": 53,
+      "cn": "白七姑再是强横，也不能小视这一刀，右拳猛然上击，像在挥舞石头砸向飞鸟。",
+      "vi": "Bạch Thất Cô dù cường hoành đến đâu cũng không thể coi thường một đao này, quyền phải đột ngột đánh lên, tựa như đang vung đá ném vào chim bay."
+    },
+    {
+      "id": 54,
+      "cn": "孟奇出刀时机的把握恰到好处，似乎一下接过了战斗，给了严冲反击的机会。",
+      "vi": "Thời điểm Mạnh Kỳ xuất đao nắm bắt vừa vặn, dường như một cái đã tiếp quản trận chiến, tạo cơ hội cho Nghiêm Xung phản kích."
+    },
+    {
+      "id": 55,
+      "cn": "他长刀由下往上，转而向下，刀势汹涌，刀意澎湃，似乎爆发出了撕天裂地的海啸。",
+      "vi": "Trường đao của hắn từ dưới lên trên, rồi chuyển xuống dưới, đao thế cuồn cuộn, đao ý bàng bạc, dường như bùng nổ ra thủy triều xé trời nứt đất."
+    },
+    {
+      "id": 56,
+      "cn": "附近水色如有所感，化作了黑海，浮现严冲身后，以壮声势。",
+      "vi": "Nước gần đó như có cảm ứng, hóa thành hắc hải, hiện ra sau lưng Nghiêm Xung, nhằm tăng thêm khí thế."
+    },
+    {
+      "id": 57,
+      "cn": "海啸扑来，吞没万物，闷雷阵阵，行天之罚，白七姑同时受敌，岌岌可危。",
+      "vi": "Thủy triều ập đến, nuốt chửng vạn vật, sấm rền vang lên, thi hành thiên phạt, Bạch Thất Cô đồng thời bị địch, tình thế nguy cấp."
+    },
+    {
+      "id": 58,
+      "cn": "但她没有认输，气势反而借此攀升，不断攀升，双脚仿佛与大地练成了一体，双拳一上一前，荒蛮沉重。",
+      "vi": "Nhưng nàng không chịu thua, khí thế ngược lại nhờ đó mà leo thang, không ngừng leo thang, đôi chân dường như đã luyện thành một thể với đại địa, đôi quyền một lên một trước, hoang dã trầm trọng."
+    },
+    {
+      "id": 59,
+      "cn": "两拳与两刀碰个正著，闪电四蹿，水浪飞溅，白七姑气势被压，双拳飙血。",
+      "vi": "Hai quyền và hai đao va chạm chính diện, chớp điện bắn tung tóe, sóng nước bắn lên, khí thế Bạch Thất Cô bị đè nén, đôi quyền bắn máu."
+    },
+    {
+      "id": 60,
+      "cn": "突然之间，她发出一声长啸，攀升的气势突破了某个阻碍，眉心处有风云凝聚，吸摄目光，如凝黑洞。",
+      "vi": "Bỗng nhiên, nàng phát ra một tiếng trường khiếu, khí thế đang thăng trầm đột ngột phá vỡ một tầng trở ngại, nơi mi tâm có phong vân ngưng tụ, hút hết ánh nhìn, tựa như một hắc hole ngưng kết."
+    },
+    {
+      "id": 61,
+      "cn": "天空骤然大亮，驱散乌云，荡去水雾，大地轻颤不已，周围高台无端下陷一寸！",
+      "vi": "Bầu trời bỗng chốc sáng rực, xua tan mây đen, cuốn đi sương nước, mặt đất rung chuyển không ngớt, những cao đài xung quanh vô cớ lún xuống một tấc!"
+    },
+    {
+      "id": 62,
+      "cn": "风起云涌，身体变重，孟奇借势落到地面，恰好看见白七姑哈哈大笑，转身而去，只留下一句话：",
+      "vi": "Gió nổi mây cuộn, thân thể trở nên nặng nề, Mạnh Kỳ mượn thế đáp xuống mặt đất, vừa lúc thấy Bạch Thất Cô cười ha hả, quay người rời đi, chỉ để lại một câu:"
+    },
+    {
+      "id": 63,
+      "cn": "“这份人情我记下了！”",
+      "vi": "“Nhân tình này ta ghi nhớ rồi!”"
+    },
+    {
+      "id": 64,
+      "cn": "“多谢两位。”米子敬凑了上来，帮白七姑陪着笑，“我七姨就是这样，年纪一大把了还任性妄为。”",
+      "vi": "“Đa tạ hai vị.” Mễ Tử Kính tiến lại gần, thay Bạch Thất Cô cười gượng, “Thất di ta ta tính tình như vậy, tuổi đã cao mà vẫn bướng bỉnh tùy hứng.”"
+    },
+    {
+      "id": 65,
+      "cn": "孟奇和严冲对视一眼，目露惊愕，都看懂了彼此的意思：",
+      "vi": "Mạnh Kỳ và Nghiêm Chong nhìn nhau, ánh mắt lộ vẻ kinh ngạc, đều hiểu được ý của đối phương:"
+    },
+    {
+      "id": 66,
+      "cn": "何九的兴云之宴，莫非也是这样？",
+      "vi": "Hứng Vân Chi Yến của Hà Cửu, chẳng lẽ cũng là như vậy sao?"
+    },
+    {
+      "id": 67,
+      "cn": "他要以一己之力，同时挑战近十位人榜前列的高手？",
+      "vi": "Hắn muốn dùng một mình mình, đồng thời thách đấu gần mười vị cao thủ đứng đầu Nhân Bảng?"
+    },
+    {
+      "id": 68,
+      "cn": "应该没那么夸张吧……",
+      "vi": "Nên là không đến mức quá đáng như vậy chứ..."
+    },
+    {
+      "id": 69,
+      "cn": "若除去王思远和江芷微，倒有几分可能……(",
+      "vi": "Nếu trừ đi Vương Tư Viễn và Giang Chỉ Vi, thì cũng có phần khả thi..."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": 339,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Đại từ 'hắn' không khớp với chủ ngữ số nhiều 'bọn họ/Thôi Hạo cùng mọi người' ở vế trước.",
+      "suggestion": "Đêm càng lúc càng sâu, Thôi Hạo cùng mọi người vượt đèo qua núi, vòng tránh con đường núi đã bị cắt đứt, tiếp tục truy theo dấu vết của Mạnh Kỳ... họ tới một nơi trú ẩn tự nhiên..."
+    },
+    "4": {
+      "issue": "Dịch sai thành ngữ '小心驶得万年船' (cẩn tắc vô ưu / cẩn thận đi đêm lắm có ngày gặp ma...)",
+      "suggestion": "Độc vụ sót lại cơ bản đã mất tác dụng, nhưng cẩn tắc vô ưu, ngậm một viên giải độc đan cũng chẳng phải chuyện gì quá phiền phức."
+    },
+    "16": {
+      "issue": "Lỗi chính tả 'lũy ngỗi' gõ sai thành 'lưu loát/liên miên' hoặc từ Hán Việt bịa 'luy 廓案'. 累廓案 nghĩa là những vụ án tày trời/chồng chất.",
+      "suggestion": "Từng uy danh lừng lẫy, phạm phải những vụ án tày trời, kéo theo vô số truy sát..."
+    },
+    "17": {
+      "issue": "Dịch sai hoàn toàn ý '寒掌失控，好不容易才活了下来' (Hàn chưởng mất kiểm soát, chật vật lắm mới giữ được mạng).; Lỗi dịch ngớ ngẩn: '寒掌失控' thành 'băng thảo mất kiểm soát' và '每出掌一次' thành 'mỗi khi ra một đòn thở'.",
+      "suggestion": "...sức mạnh giảm sút lớn, cảnh giới suýt nữa tụt lại, mỗi lần ra chưởng lại bị hàn khí phản phệ thêm một phần."
+    },
+    "24": {
+      "issue": "Cụm '连出绝招，提前遭受反噬' dịch thành 'liên tục ra chiêu quyết, trước thời gian chịu phản hồi' là lậm cấu trúc và sai nghĩa (đặc biệt là 'chiêu quyết' và 'phản hồi').; Dùng 'Kỵ sĩ áo xanh' không đồng nhất với 'Kỵ sĩ Thanh bào' ở các câu khác (21, 23, 34).",
+      "suggestion": "Kỵ sĩ Thanh bào"
+    },
+    "25": {
+      "issue": "Từ '扬长而去' dịch là 'dương dương tự đắc' là lệch nghĩa (từ này chỉ việc nghênh ngang bỏ đi, đi thẳng).",
+      "suggestion": "nghênh ngang rời đi rồi sao"
+    },
+    "30": {
+      "issue": "Cụm '稳居人魔前五' dịch thành 'đứng trong top năm' lọt từ tiếng Anh không phù hợp văn phong võ hiệp.",
+      "suggestion": "vững vàng đứng trong top đầu Nhân Ma"
+    },
+    "34": {
+      "issue": "Cụm '惊险精彩' dịch thành 'kinh thiên động địa và tuyệt mỹ' bị quá đà, '精彩' ở đây là đặc sắc, hấp dẫn.",
+      "suggestion": "kịch tính và đặc sắc"
+    },
+    "40": {
+      "issue": "Tên nhân vật '崔浩' trước đó thường dịch là Thôi Hạo, chữ '崔' dịch là Tụy là sai âm Hán Việt.",
+      "suggestion": "Thôi Hạo"
+    },
+    "44": {
+      "issue": "Cụm '如此的不敢想象' dịch là 'đến mức không dám tin' nghe hơi văn nói hiện đại, có thể thuần việt hóa hoặc sát nghĩa hơn.",
+      "suggestion": "lại khó tin đến mức độ này!"
+    },
+    "47": {
+      "issue": "Tên nhân vật '崔浩' dịch nhầm thành Tụy Hạo; '人榜前十' (Nhân Bảng tiền thập) nên dịch chuẩn theo từ điển.",
+      "suggestion": "Thôi Hạo... top mười Nhân Bảng"
+    },
+    "48": {
+      "issue": "Cụm '生死相搏' dịch là 'sinh tử tương bó' là lỗi lạm cấu trúc Hán và sai nghĩa.",
+      "suggestion": "sinh tử quyết đấu"
+    },
+    "49": {
+      "issue": "Tên nhân vật '崔浩' dịch nhầm thành Tụy Hạo.",
+      "suggestion": "Thôi Hạo"
+    },
+    "50": {
+      "issue": "Cụm '纸上谈兵还是可以的' dịch là 'nhưng bàn giấy thì vẫn làm được' nghe gượng gạo, '纸上谈兵' là bàn chuyện trên giấy / khua môi múa mép.",
+      "suggestion": "nhưng khua môi múa mép trên giấy thì vẫn được."
+    },
+    "57": {
+      "issue": "Cụm '十息的时间' dịch là 'trong mười hít thở' nghe chưa thuận tai trong văn phong kiếm hiệp.",
+      "suggestion": "trong mười nhịp thở"
+    },
+    "68": {
+      "issue": "Cụm 'Trên孟奇有意拉近关系之上' dịch gượng gạo, lậm cấu trúc Hán.",
+      "suggestion": "Nhờ Mạnh Kỳ chủ động kéo gần khoảng cách, hai bên..."
+    },
+    "70": {
+      "issue": "Dịch sai tên riêng '崔浩' (Thôi Hạo) thành 'Tào Hạo'.; Dịch sai '龙岩城' (Long Nham Thành) thành 'Long Ngâm Thành'.",
+      "suggestion": "sự hỗn loạn ở Long Nham Thành đã yên"
+    }
+  }
+}

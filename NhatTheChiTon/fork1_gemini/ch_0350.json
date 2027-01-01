@@ -1,0 +1,105 @@
+{
+  "id": 350,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "6": {
+      "issue": "Cụm từ 'trăm thước can đầu tiến thêm một bước' là dịch sát từ '百尺竿头更进一步', nghe rất cứng và lậm văn phong Trung Quốc.",
+      "suggestion": "trăm thước gậy cao lại tiến một bước, hoặc chuyển thành: tiến thêm một bước dài"
+    },
+    "7": {
+      "issue": "Từ 'để suy yếu chi tiết' dịch sai nghĩa chữ '枝叶' (chi diệp: nhánh cây lá cỏ, ý chỉ vây cánh, lực lượng bên ngoài).",
+      "suggestion": "để suy yếu vây cánh"
+    },
+    "11": {
+      "issue": "Cụm 'Trong bình thường' là lỗi dịch thô, và 'đội quân ác ma' không hợp phong cách tiên hiệp (nên dùng 'đại quân tà ma').",
+      "suggestion": "Bình thường mà nói / Đáng ra, Binh Ma nên có \"đại quân tà ma\" do hắn sai khiến bảo vệ..."
+    },
+    "13": {
+      "issue": "Cụm 'nếu không phải Binh Ma không lường trước được' lặp phủ định lủng củng.",
+      "suggestion": "nếu không phải Binh Ma lường trước được đối phương tập kích kiểu này"
+    },
+    "18": {
+      "issue": "'thành chưởng' mâu thuẫn với '五指成爪' (năm ngón thành trảo/vuốt).",
+      "suggestion": "năm ngón tay phải Hỏa Ma cụp thành trảo"
+    },
+    "19": {
+      "issue": "Cụm 'một cái tách ra' rất lủng củng, 'bạch vụ bay lơ lửng' không thoát ý của 'bạch vụ lượn lờ/trắng xóa'.",
+      "suggestion": "đột ngột tách tan hàn khí mịt mùng, bốc hơi lớp băng, sương trắng cuồn cuộn."
+    },
+    "26": {
+      "issue": "Tên riêng '朵儿察' bị dịch sai thành 'Đa Nhĩ Tắc' (nhân vật này đã được thống nhất dịch là Đa Nhĩ Sát trong toàn bộ hệ thống).",
+      "suggestion": "Đa Nhĩ Sát"
+    },
+    "27": {
+      "issue": "Tên riêng '朵儿察' bị dịch thành 'Đoẻ Nghi Thá' (sai lệch hoàn toàn so với chuẩn từ điển Đa Nhĩ Sát).",
+      "suggestion": "Đa Nhĩ Sát"
+    },
+    "28": {
+      "issue": "Tiếp tục lỗi dịch sai tên '朵儿察' thành 'Đoẻ Nghi Thá'. Cụm từ '小紫状态' (tiểu tử trạng thái) bị dịch nhầm thành 'tiểu tử trạng thái' hoặc cấu trúc không mượt.",
+      "suggestion": "Đa Nhĩ Sát"
+    },
+    "30": {
+      "issue": "Cụm '北上 xa xưa' là dịch máy cứng nhắc cho '沧桑悠远' (tang thương u viễn/xa xăm).",
+      "suggestion": "tang thương u viễn"
+    },
+    "34": {
+      "issue": "Lỗi dịch từ '九窍未至' (Cửu Khiếu vị chí - chưa đạt cửu khiếu) thành 'Cửu Hào chưa tới'.",
+      "suggestion": "chưa đạt Cửu Khiếu"
+    },
+    "39": {
+      "issue": "Cụm 'qua kích thanh hải, trảm đoạn vông dương' lạm dụng từ Hán Việt và sai chính tả (vông dương -> uông dương).",
+      "suggestion": "vượt qua thương hải, chém đứt uông dương"
+    },
+    "41": {
+      "issue": "Cụm từ 'thân thể hắn đã lộ toàn bộ yếu huyệt' lậm cấu trúc Hán, đọc chưa tự nhiên.",
+      "suggestion": "nhưng sơ hở đầy mình, nếu bị một kích như vậy chém trúng"
+    },
+    "42": {
+      "issue": "Dùng từ 'vô thị' là từ Hán Việt thô, chưa được thuần hóa sang tiếng Việt.",
+      "suggestion": "có thể phớt lờ một bên!"
+    },
+    "43": {
+      "issue": "Từ 'hỏa bả' là từ gốc Hán chỉ cây đuốc, dịch nguyên văn không phù hợp.",
+      "suggestion": "từ Hỏa Ma biến thành một ngọn đuốc sống"
+    },
+    "44": {
+      "issue": "Cụm 'cao nhiệt' và 'lưu thất' là từ Hán Việt nguyên cục, câu văn bị cứng.",
+      "suggestion": "bị ngọn lửa nhiệt độ cao quấn lấy, uy lực nhanh chóng tiêu tan"
+    },
+    "47": {
+      "issue": "Dịch sai tên '沧海' (Thương Hải thành Thanh Hải) và các từ Hán Việt lạm dụng như 'phân thối', 'bần cận'.",
+      "suggestion": "Một kiếm chém đứt Thương Hải phá tan biển lửa, từng vòng liệt diễm dạt ra, áp sát trước ngực Hỏa Ma."
+    },
+    "49": {
+      "issue": "Lỗi đánh máy dấu câu (dấu chấm giữa câu: 'đúng lúc này. Kiếm quang') và dịch sai '两掌之剑' (giữa hai lòng bàn tay/hai chưởng).",
+      "suggestion": "đúng lúc này, kiếm quang bỗng tiêu tán, như cá lợn bơi lội, tựa chim én tung bay, nhẹ nhàng lướt qua giữa hai chưởng"
+    },
+    "51": {
+      "issue": "Cụm 'thủ đoạn áp hòm' là dịch sát nghĩa đen của '压箱底手段'.",
+      "suggestion": "Lại dùng cả chủ bài giấu kín làm hư chiêu!"
+    },
+    "55": {
+      "issue": "Cụm 'nếu chẳng vì kẻ nhóc đáng chết kia kéo vào' nghĩa chưa thoát ý, hơi cứng.",
+      "suggestion": "nếu không bị tên tiểu tử đáng chết kia cản trở"
+    },
+    "57": {
+      "issue": "Cụm 'không kịp lo cho báo thù' lậm ngữ pháp Hán.",
+      "suggestion": "chẳng thèm nghĩ đến chuyện báo thù"
+    },
+    "59": {
+      "issue": "Dịch sai sót đoạn '玫霞荡属火，碧冰雪酷寒，对火遁等有着常人难及的感应', dùng từ 'hỏa thoát' và các vế dịch lủng củng.",
+      "suggestion": "Mân Tương Đãng thuộc tính hỏa, Bích Băng Tuyết cực kỳ lạnh lẽo, có cảm ứng với độn pháp hỏa diễm vượt xa người thường, thế là Long Văn Xích Kim Kiếm chém ra, ngàn dặm băng phong!"
+    },
+    "64": {
+      "issue": "Dùng từ 'bạch tương' dịch từ '白浆' nghe thô và không thuần Việt trong ngữ cảnh võ hiệp tiên hiệp (thường chỉ óc/dịch thể não).",
+      "suggestion": "Thay 'bạch tương' bằng '脑浆' (óc tuỷ / não tương)."
+    },
+    "74": {
+      "issue": "Lỗi đánh máy tên riêng 'Bội Lôi Kiếm Tiên' trong bản dịch, cần sửa lại cho chuẩn.",
+      "suggestion": "Sửa 'Bội Lôi Kiếm Tiên' thành 'Phích Lịch Kiếm Tiên' cho khớp với chữ 霹雳."
+    }
+  }
+}

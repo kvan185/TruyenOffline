@@ -1,0 +1,121 @@
+{
+  "id": 361,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 28,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi chính tả 'vấy máu', thiếu nghĩa từ '擦拭' (lau chùi).",
+      "suggestion": "Giang Chỉ Vi lau sạch vết máu vương trên trường kiếm..."
+    },
+    "3": {
+      "issue": "Dịch sai nghĩa câu '没有大碍，只是皮肉之伤，顶多也就最后剑气勃发伤了经脉' ('没有大碍' là không đáng ngại/không có gì đáng ngại, không phải 'không có đại hại').; Dịch thoát ý quá đà làm sai nghĩa '我不死怕也废了' (ta không chết thì phế).",
+      "suggestion": "\"...nếu không phải ngươi dùng 'Kiếm Xuất Vô Ngã' mà do dự một chút, ta không chết cũng thành phế nhân.\""
+    },
+    "5": {
+      "issue": "Dịch sai '对血肉的渴望，对杀戮的向往' (khát khao huyết nhục/máu thịt chứ không phải huyết thị). Cấu trúc phía sau hơi lủng củng.",
+      "suggestion": "...chỉ còn khát khao máu thịt, khát khao giết chóc; dẫu gặp vật quen thuộc, vì ý niệm trì trệ tương tự, không thể kiềm chế thân thể; khi dùng ‘Kiếm Xuất Vô Ngã’ thì cảm giác ấy càng nồng đậm, cuối cùng ảnh hưởng tới cả ngoài 'giấc mộng'."
+    },
+    "8": {
+      "issue": "Dịch lủng củng '元魔意识无法入侵的'.",
+      "suggestion": "...Ta còn tưởng Tô tiền bối sẽ cho ngươi vật hộ thân giúp ý thức Nguyên Ma không thể xâm nhập."
+    },
+    "10": {
+      "issue": "Lỗi ngắt câu bằng dấu chấm sai ngữ pháp '...nếu xem lại ký ức. Việc trộm học...' và dịch chưa mượt từ '类似意识附体的遭遇'.",
+      "suggestion": "Cô dừng lại một lúc, tiếp tục nói: “Nhưng đối với tình huống bị ý thức chiếm thể xác tương tự thì có lẽ không có tác dụng gì... nếu muốn xem lại ký ức để trộm học ‘Thái Thượng Kiếm Kinh’, cũng chỉ giới hạn ở phần ta đã thấu hiểu.”"
+    },
+    "12": {
+      "issue": "Dấu chấm ngắt câu sai ngữ pháp '...tự tin. 故而有此一说。'.",
+      "suggestion": "...Mạnh Kỳ sợ chuyện này làm tổn thương sự tự tin của Giang Chỉ Vi, nên mới nói như vậy."
+    },
+    "13": {
+      "issue": "Dịch cụm '眉心窍穴' (mi tâm khiếu huyệt) thành 'khiếu huyệt giữa hai mày' nghe thuần Việt nhưng trong văn hiệp thường dùng mi tâm hoặc huyệt mi tâm.",
+      "suggestion": "...có thể trực tiếp tu luyện 'Thái Thượng Kiếm Kinh' để ngưng luyện pháp môn ở huyệt mi tâm."
+    },
+    "16": {
+      "issue": "Dịch thiếu vế sau '谁没点？' (ai mà không có chút tò mò/mấy cái đó chứ).",
+      "suggestion": "Câu hỏi này nàng đã nén trong lòng một thời gian, ai mà không có chút tò mò chứ?"
+    },
+    "17": {
+      "issue": "Dịch '屠鸡剑神' là Đồ tể kiếm thần không hợp với văn phong kiếm hiệp (thường là Đồ Kê Kiếm Thần hoặc Kiếm thần sát gà).",
+      "suggestion": "\"Kiếm Thần Giết Gà.\""
+    },
+    "18": {
+      "issue": "Dịch '忍俊不住' thành 'nhẫn nụt cười' là sai chính tả và từ vựng.",
+      "suggestion": "...nhưng bản thân lại nhịn không được phì cười: \"Đây là biệt danh đầu tiên trong đời ta.\""
+    },
+    "20": {
+      "issue": "Câu 'tính tình còn khá khai mở' nghe cứng và Hán việt hóa, chưa chuẩn văn phong tiếng Việt.",
+      "suggestion": "Dẫu ta tự nhận tính tình khá cởi mở."
+    },
+    "26": {
+      "issue": "Đại từ xưng hô chưa đồng nhất với câu thoại trước và sau (ở dưới Triệu Hằng gọi các ngươi).",
+      "suggestion": "“Triệu huynh, ngươi không sao chứ?”"
+    },
+    "28": {
+      "issue": "Dùng từ 'phụ thân' (nghĩa là cha) ở đây là sai nghĩa do convert từ chữ Hán 附身 (phụ thân / nhập vào người).",
+      "suggestion": "“Nguyên Ma tầm thường cũng dám nhập vào ta?”"
+    },
+    "30": {
+      "issue": "Lỗi 'phụ thân' giống câu 28.",
+      "suggestion": "“Nguyên Ma phân ra một sợi ý thức, cố gắng nhập vào ta, đúng lúc ta chuẩn bị sẵn một kiện bí bảo, khiến chúng tự hủy diệt lẫn nhau.”"
+    },
+    "32": {
+      "issue": "Thành ngữ 'cẩn thận mới đi được vạn năm thuyền' dịch thô, tiếng Việt thường dùng câu khác.",
+      "suggestion": "“Tứ gia, không, Ngũ gia, cẩn tắc vô ưu, xin ngươi chịu cho Thanh Đăng chiếu một cái, nếu còn sót lại ý thức Nguyên Ma và uế trọc chi khí, đều khó che giấu dấu vết.”"
+    },
+    "34": {
+      "issue": "Chuyển đổi đại từ xưng hô lộn xộn giữa 'ngươi' và 'các hạ'.",
+      "suggestion": "“Cũng được, ta cũng có thể xem các ngươi có còn sót lại ý thức Nguyên Ma không.”"
+    },
+    "36": {
+      "issue": "Dùng 'ý thức Nguyên Thần' lộn xộn với các câu khác gọi là 'ý thức Nguyên Ma'.",
+      "suggestion": "...nhưng không có dấu vết ý thức Nguyên Ma và uế trọc ma khí..."
+    },
+    "41": {
+      "issue": "Bích Hạm Nguyên Quân là lỗi chính tả tên riêng trong từ điển, nhân vật là 碧霞元君 (Bích Xá Nguyên Quân). Lỗ mũi phun ra nghe rất thô và không đúng văn cảnh tiên hiệp.",
+      "suggestion": "Bích Xá Nguyên Quân hít sâu một hơi, vầng hào quang nhạt nhòa tỏa ra từ chóp mũi..."
+    },
+    "42": {
+      "issue": "Cụm 'Khi còn trẻ' dịch sai từ 少时 (Thiếu thời / Chẳng bao lâu sau).",
+      "suggestion": "Chẳng bao lâu sau, một luồng khí mạnh mẽ và bạo ngược tiến lại gần..."
+    },
+    "43": {
+      "issue": "Lỗi tên riêng Bích Hạm Nguyên Quân.",
+      "suggestion": "Bích Xá Nguyên Quân đã ngưng việc hấp thu thiên địa nguyên khí qua từng lỗ chân lông, tự biến mình thành một kẻ đã chết."
+    },
+    "46": {
+      "issue": "Nhân xưng lộn xộn ('Ta' trong khi các câu khác dùng 'nàng').",
+      "suggestion": "Nàng chỉ giết hai tên tà ma Bán Bộ Ngoại Cảnh..."
+    },
+    "48": {
+      "issue": "Lỗi tên riêng Bích Hạm Nguyên Quân.",
+      "suggestion": "Sao bỗng dưng lại có biến cố? Ta còn chưa làm gì cả! Bích Xá Nguyên Quân từ những tư liệu thu thập được biết rằng..."
+    },
+    "51": {
+      "issue": "Câu tiếng Trung 想不想做 (muốn làm hay không / có tính làm...) nhưng bản dịch hỏi ngược thành 'có muốn làm... không'.",
+      "suggestion": "Chẳng lẽ nàng muốn làm điều gì đó dẫn đến biến cố?"
+    },
+    "53": {
+      "issue": "Lỗi tên riêng Bích Hạm Nguyên Quân. Cụm 'phù tráp' không chính xác bằng 'phù triện' hoặc 'bùa chú'.",
+      "suggestion": "Bích Xá Nguyên Quân trước đó đã nói dối, nàng chuẩn bị giúp Mạnh Kỳ và những người khác phá đứt thông đạo, cách ly nội ngoại, đợi khi họ quay về, sẽ lập tức bố trí trận pháp, thiêu đốt phù triện tương ứng..."
+    },
+    "54": {
+      "issue": "Lỗi tên riêng Bích Hạm Nguyên Quân.",
+      "suggestion": "Đây là kế hoạch dự phòng của Tiên Tích, phòng ngừa tình huống bất ngờ, chứ không phải như Bích Xá Nguyên Quân nói với Mạnh Kỳ và những người khác..."
+    },
+    "56": {
+      "issue": "Lỗi tên riêng Bích Hạm Nguyên Quân.",
+      "suggestion": "Chẳng lẽ là bọn họ đã làm điều gì đó, kích phát biến cố? Bích Xá Nguyên Quân kinh ngạc nhìn về phía lối vào."
+    },
+    "61": {
+      "issue": "Thiện chiến âm công lậm Hán ngữ.",
+      "suggestion": "sửa thành 'giỏi âm công' hoặc 'chuyên về âm công'"
+    },
+    "66": {
+      "issue": "Từ 'tra hỏi' chưa chính xác với ngữ cảnh điều tra thông tin, dò tìm.",
+      "suggestion": "sửa thành 'tra cứu' hoặc 'điều tra'"
+    }
+  }
+}

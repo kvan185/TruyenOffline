@@ -1,0 +1,113 @@
+{
+  "id": 417,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "Từ tượng thanh 'Suốt, suốt, suốt' lặp lại gượng gạo trong tiếng Việt.",
+      "suggestion": "Vút, vút, vút, vút"
+    },
+    "2": {
+      "issue": "Câu văn 'thân thể bị đập thành vô vàn vết thương... bốn mảnh năm phần' lậm cấu trúc và chưa mượt.",
+      "suggestion": "thân thể sẽ chi chít vết thương, không, chưa chắc đã là chi chít vết thương, có lẽ chỉ một luồng kiếm khí phát nổ là đủ khiến toàn thân tan xác."
+    },
+    "3": {
+      "issue": "Từ 'Nghiêm Xung' dùng không nhất quán với đoạn sau ('Nghiêm Sùng'), bản gốc đều là 严冲.",
+      "suggestion": "Nghiêm Sùng"
+    },
+    "4": {
+      "issue": "Cụm 'tiếng kim giao minh' dịch sai từ 金铁交鸣声 (kim thiết giao minh).",
+      "suggestion": "tiếng kim loại va chạm"
+    },
+    "5": {
+      "issue": "Cấu trúc 'rơi vào thế bị động phòng ngự hạ phong' trúc trắc.",
+      "suggestion": "rơi vào thế bị động hạ phong phải phòng ngự."
+    },
+    "7": {
+      "issue": "Từ 'nhục chưởng' dùng Hán Việt quá đà trong văn cảnh này.",
+      "suggestion": "bàn tay bằng thịt"
+    },
+    "9": {
+      "issue": "Từ 'khảo phá' không phù hợp nghĩa gốc 勘破 (khám phá, nhìn thấu).",
+      "suggestion": "nhìn thấu"
+    },
+    "14": {
+      "issue": "Dùng lẫn lộn 'đao thế' trong khi ngữ cảnh đang tả kiếm pháp.",
+      "suggestion": "kiếm thế"
+    },
+    "19": {
+      "issue": "Đoạn 'thanh kiếm như kéo, như chém... lớp thép dày dặn bảo vệ bị nghiền nát qua' dịch sai và lủng củng (刀似抽打似劈砍 = đao như quất như chém; 压得一层层气流... 像厚厚的钢板碾压过去 = ép các lớp khí lưu... như nghiền qua một tấm thép dày).",
+      "suggestion": "Mệnh Kỳ hô lớn một tiếng, trường đao như quất như chém, vừa mang theo sự hư vô của trời xanh, vừa có sức nặng ngàn cân của sấm sét. Đao thế ép từng lớp không khí co cụm lại hướng về phía kiếm khí, dữ dội nghiền qua như một tấm thép dày."
+    },
+    "25": {
+      "issue": "Tên nhân vật 洪潜 dịch là 'Hồng Thiêm', nhưng đoạn sau lại là 'Hồng Thiêm'. Cần thống nhất (thường là Hồng Tiềm).",
+      "suggestion": "Hồng Tiềm"
+    },
+    "26": {
+      "issue": "Lỗi đánh máy 'xuất thược'.",
+      "suggestion": "xuất vỏ"
+    },
+    "27": {
+      "issue": "Tên 王锐之 dịch là 'Vương Nhụy Chi' chưa chuẩn âm Hán Việt (锐 = Duệ).",
+      "suggestion": "Vương Duệ Chi"
+    },
+    "29": {
+      "issue": "Cụm 'kim bò' là lỗi gõ phím hoặc dịch sai từ 牛毛细针 (ngưu mao tế châm - kim nhỏ như lông bò).",
+      "suggestion": "kim nhỏ như lông trâu"
+    },
+    "34": {
+      "issue": "Nhất quán tên nhân vật Hồng Tiềm.",
+      "suggestion": "Hồng Tiềm"
+    },
+    "35": {
+      "issue": "Cụm 'trong quá trình đó rút kiếm khỏi vỏ một mạch liền' thiếu mượt mà.",
+      "suggestion": "thao tác rút kiếm xuất vỏ diễn ra liền một mạch."
+    },
+    "46": {
+      "issue": "Dùng từ 'kích động' cho nội dung kiếm khí bùng phát/dao động là chưa tự nhiên trong văn cảnh kiếm hiệp.",
+      "suggestion": "Lúc này, kiếm khí xung quanh bị đánh tan đánh nát lại lần nữa cuồn cuộn dâng trào..."
+    },
+    "49": {
+      "issue": "Lỗi chính tả 'Xương Thiên' (Cụm từ gốc chỉ vòm trời/thanh thiên).",
+      "suggestion": "dùng Hư của Thương Thiên hấp thu hết thảy kiếm khí gần đó"
+    },
+    "55": {
+      "issue": "Lỗi gõ chữ 'Vương Nhụy chi' (Tên nhân vật Vương Thụy).",
+      "suggestion": "hắn thấy Vương Thụy điểm ra một ngón tay."
+    },
+    "58": {
+      "issue": "Dùng từ 'pháo hoa' không hợp bối cảnh cổ trang võ hiệp (vốn dùng từ pháo bông hoặc yên hoa).",
+      "suggestion": "Những đóa hoa lửa nở rộ so với nó..."
+    },
+    "62": {
+      "issue": "Dỗi lỗi dịch chữ 'Cửu Hào' (Cửu Khiếu).",
+      "suggestion": "Hà Cửu dường như đột phá trực tiếp từ cảnh giới Cửu Khiếu Thiên Nhân Hợp Nhất lên Ngoại Cảnh..."
+    },
+    "65": {
+      "issue": "Dùng cụm từ 'rên rỉ một tiếng' cho tiếng thét dài đột phá của kiếm khách là sai sắc thái ngữ nghĩa.",
+      "suggestion": "Hà Cửu thét dài một tiếng..."
+    },
+    "68": {
+      "issue": "Dùng từ 'du hý' (chơi đùa) không đúng nghĩa chữ '游走' (du tẩu / di chuyển vòng quanh).",
+      "suggestion": "xung quanh dường như có một đạo kiếm khí đang du tẩu..."
+    },
+    "78": {
+      "issue": "Cụm 'chim đầu chim' là lỗi lặp từ và sai thành ngữ gốc.",
+      "suggestion": "không chịu làm chim đầu đàn..."
+    },
+    "80": {
+      "issue": "Dịch '咳' (khụ/hắng giọng) thành 'Hừ' là sai sắc thái âm thanh và biểu cảm.",
+      "suggestion": "Khụ, đa tạ Hà huynh."
+    },
+    "81": {
+      "issue": "Thêm từ 'tu sĩ' vào 'mấy tên tu sĩ Ngoại Cảnh' là thừa và không phù hợp văn phong võ hiệp truyền thống.",
+      "suggestion": "Mãi đến lúc này, bao gồm cả mấy vị Ngoại Cảnh, mọi người mới phát hiện..."
+    },
+    "87": {
+      "issue": "Dịch thô cụm Hán Việt '假以时日' thay vì thuần hóa ngữ pháp tiếng Việt.",
+      "suggestion": "Cho thêm thời gian, nhất định phải cho Vương Thần Côn một trận nên thân!"
+    }
+  }
+}

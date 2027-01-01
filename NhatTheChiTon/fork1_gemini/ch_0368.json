@@ -1,0 +1,133 @@
+{
+  "id": 368,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 31,
+  "flagged": {
+    "4": {
+      "issue": "Tên riêng Bích Hỷ Nguyên Quân chưa đúng chuẩn từ điển (碧霞元君).",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "7": {
+      "issue": "Tên riêng Bích Hỷ Nguyên Quân chưa đúng chuẩn từ điển (碧霞元君).",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "11": {
+      "issue": "Tên riêng Bích Hỷ Nguyên Quân chưa đúng chuẩn từ điển (碧霞元君).; Cụm '旋长风文学即收敛' trong bản gốc bị dính lỗi OCR ( 长风文学 ), dịch thoát là nhanh chóng thu lại nhưng 'suy nghĩ' bị ngắt quãng, cần kiểm tra lại câu.",
+      "suggestion": "rồi nhanh chóng thu liễm tâm thần, không tiếp tục suy nghĩ."
+    },
+    "20": {
+      "issue": "Câu 'họa ư phúc chi sở ỷ' dịch chưa mượt cấu trúc Hán Việt, vế trước 'hy vọng' không khớp với cụm thành ngữ.",
+      "suggestion": "“Hy vọng việc gia nhập ‘Tiên Tích’ là họa phúc xen lẫn.” hoặc “Hy vọng việc gia nhập ‘Tiên Tích’ trong họa có phúc.”"
+    },
+    "22": {
+      "issue": "Cụm 'lại có A Nan Phá Giới Đao...' nghe lủng củng, thiếu liên kết.",
+      "suggestion": "“...lại mang theo A Nan Phá Giới Đao, Tiểu Ngọc Phật và Phật Tiền Thanh Đăng. Sợ rằng không phải chuyện tốt, ngươi phải tự cẩn thận.”"
+    },
+    "25": {
+      "issue": "'鱼海' dịch thành 'biển cá' là dịch nghĩa đen thô, '符篆' bị dịch nhầm thành 'phù tráp' (hộp bùa), trong khi nguyên tác là phù văn/bùa chú.",
+      "suggestion": "Trở về Chủ Thế Giới, Mạnh Kỳ nhân đêm trèo tường ra khỏi thành, tìm một nơi ẩn mật, lấy ra phù lục do vị “tiên nhân” bí ẩn trên Ngư Hải ban cho."
+    },
+    "26": {
+      "issue": "'符篆' lại bị dịch thành 'phù tráp'.",
+      "suggestion": "Bùa chú từ từ bốc cháy..."
+    },
+    "29": {
+      "issue": "Cấu trúc đảo ngữ 'Ở cửa, người đứng là...' thuần Trung.",
+      "suggestion": "Người đứng chờ ở cửa chính là quen thuộc của Mạnh Kỳ – Bích Hạ Nguyên Quân..."
+    },
+    "30": {
+      "issue": "'Mạnh Kỳ cười khẽ' không sát nghĩa '嘴角抽了一下' (khóe miệng giật một cái). Cụm 'vừa mở Cổng Thanh, vừa xuất hiện...' hơi cứng.",
+      "suggestion": "“Hả, không phải ở đâu cũng vào được Tiên Tích à…” Mạnh Kỳ giật giật khóe miệng. Cảnh tượng Cổng Thanh mở ra lúc nãy cùng sự xuất hiện của Bích Hạ Nguyên Quân đã khiến hắn chấn động không nhỏ..."
+    },
+    "31": {
+      "issue": "Câu 'Có sao có việc tốt như thế?' sai ngữ pháp tiếng Việt.",
+      "suggestion": "“Làm gì có chuyện tốt thế?”"
+    },
+    "32": {
+      "issue": "Cụm 'Nguyên Quân, không phải vì ta...' lủng củng, 'vô ngữ nghĩ' lậm QT.",
+      "suggestion": "“Nguyên Quân, không thể vì ta sắp gia nhập Tiên Tích mà ngươi không thèm giả vờ nữa, cứ thế lòi ra mặt thật chứ? Chú ý hình tượng chút đi!” Mạnh Kỳ thầm cạn lời."
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'thế gia' thay vì 'thế giới'.",
+      "suggestion": "...cuối cùng nhìn thấy ánh sáng, nhìn thấy thế giới mang khí tượng tiên gia vừa rồi."
+    },
+    "35": {
+      "issue": "'chưa qua lâu' lậm convert.",
+      "suggestion": "...chẳng mấy chốc đã hạ xuống một ngôi đạo cung hùng vĩ..."
+    },
+    "37": {
+      "issue": "'hãi lãng phan đằng' (sóng dữ cuồn cuộn) bị dịch thành 'hãi lãng phan đằng' hoặc convert thô.",
+      "suggestion": "Bích Du Cung… Mạnh Kỳ trực tiếp bỏ qua hai chữ đầu, sóng tình trong lòng cuồn cuộn..."
+    },
+    "38": {
+      "issue": "'người hiếm thưa' nghe gượng gạo.",
+      "suggestion": "Trong cung rất vắng vẻ, ngoại trừ lác đác vài tiểu đồng và Bích Hạ Nguyên Quân..."
+    },
+    "39": {
+      "issue": "'treo lên những vật muốn bán' chưa đủ thoát ý '挂出想卖的事物' (niêm yết những món đồ muốn bán).",
+      "suggestion": "“Không có việc gì đặc biệt thì mọi người rất ít khi đến Bích Du Cung, chỉ đến ‘Tiên Tích Phố’ bên cạnh để nhận nhiệm vụ, bày bán những thứ mình muốn hoặc tìm kiếm vật phẩm cần thiết.”"
+    },
+    "40": {
+      "issue": "Dùng từ 'Cầu xin' không phù hợp với ngữ cảnh yêu cầu bình thường giữa các đồng đạo.",
+      "suggestion": "Xin ngài / Xin Nguyên Quân"
+    },
+    "44": {
+      "issue": "Dịch 'trảm sát' thừa thãi ở đoạn hủy diệt, bản gốc là 抹杀 (mạt sát / xóa sổ).",
+      "suggestion": "lập tức xóa sổ. Hủy thi diệt tích."
+    },
+    "52": {
+      "issue": "Cụm 'tiến thủ tâm' là từ Hán Việt lỏng lẻo, cấu trúc tiếng Trung.",
+      "suggestion": "tinh thần cầu tiến"
+    },
+    "57": {
+      "issue": "Cụm 'hổ thị Đan đan' (như hổ rình mồi) dịch thoáng thành 'ánh mắt sắc bén' nghe hơi lỏng; hoặc 'hổ thị' có thể dịch sát nghĩa hơn là hau háu/nhìn chằm chằm, nhưng 'ánh mắt sắc bén' cũng tạm được. Tuy nhiên, 'ký tên bản thân' nghe lủng củng.",
+      "suggestion": "ký tên mình / lưu lại tên mình"
+    },
+    "59": {
+      "issue": "Bản gốc dùng 抹杀 (mạt sát), đoạn trên dịch 'xóa sổ' hoặc 'tiêu diệt', đoạn này lại dịch 'trảm sát' không đồng nhất.",
+      "suggestion": "kẻ vi phạm sẽ bị xóa sổ."
+    },
+    "60": {
+      "issue": "Tên riêng '碧霞元君' trong các câu trước đã dịch là Bích Hạ Nguyên Quân, nhưng ở đây bị dịch nhầm thành Bích Huyên Nguyên Quân.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "62": {
+      "issue": "Tên riêng '碧霞元君' bị dịch nhầm thành Bích Huyên Nguyên Quân.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "63": {
+      "issue": "Cụm '道貌岸然' dịch là 'đạo mạo an nhiên' chưa chuẩn xác nghĩa (phải là đạo mạo ra vẻ thanh cao nhưng bên trong tiểu nhân), '口花花的登徒子' dịch 'đăng đồ tử miệng hoa' nghe hơi thô và lủng củng.",
+      "suggestion": "đạo mạo nghiêm trang, thực chất lại là một tên đăng đồ tử trăng hoa lươn lẹo!"
+    },
+    "65": {
+      "issue": "Tên riêng '碧霞元君' (Bích Hạ Nguyên Quân) ở câu này dịch đúng, nhưng các câu khác lại dịch sai thành Bích Huyên. Cần thống nhất. '弃之若履' dịch 'bỏ nó như bỏ giày' nghe chưa hay.",
+      "suggestion": "vứt bỏ như vứt giày rách"
+    },
+    "67": {
+      "issue": "Tên riêng '碧霞元君' bị dịch nhầm thành Bích Huyên Nguyên Quân.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "68": {
+      "issue": "Tên riêng '碧霞元君' bị dịch nhầm thành Bích Huyên Nguyên Quân.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "69": {
+      "issue": "Từ '万剑分尸' dịch là 'vạn剑 phân thân' là sai nghĩa (phân thây mới đúng cốt truyện võ hiệp).",
+      "suggestion": "vạn kiếm phân thây"
+    },
+    "71": {
+      "issue": "Bị đảo ngược ý nghĩa giữa hai nhóm trước (前者) và sau (后者). Tiếng Trung: 前者 (nhóm trước - tức nhắc đến trong câu 70 là loại tối sẫm không sáng) là Nguyên Thủy Thiên T尊..., 后者 (nhóm sau - tức có thanh quang) là Linh Bảo Thiên T尊... Bản dịch tiếng Việt đang gán nhầm lẫn nhóm.",
+      "suggestion": "Nhóm trước lần lượt là “Nguyên Thủy Thiên Tôn”, “Thái Ất Thiên Tôn”..., còn nhóm sau thì là “Linh Bảo Thiên Tôn”, “Đấu Mẫu Nguyên Quân”..."
+    },
+    "72": {
+      "issue": "Đoạn '并非预备小队都是预备成员' bản dịch bị lướt hoặc dịch thoát ý thành 'không phải tất cả thành viên dự bị đều là thành viên chính thức' làm sai lệch ý so với nguyên văn (ý là không phải cứ là thành viên dự bị tiểu đội là đều có danh hiệu, mà phải qua sàng lọc).",
+      "suggestion": "nghĩa là số thành viên dự bị có hai ba mươi người, không phải tiểu đội dự bị nào cũng đều là thành viên dự bị..."
+    },
+    "74": {
+      "issue": "Tên riêng '碧霞元君' bị dịch nhầm thành Bích Huyên Nguyên Quân.",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    }
+  }
+}

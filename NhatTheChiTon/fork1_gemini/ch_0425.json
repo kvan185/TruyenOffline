@@ -1,0 +1,65 @@
+{
+  "id": 425,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "10": {
+      "issue": "Tên rượu '醉仙' bị dịch sai chính tả thành 'Chúy Tiên'.",
+      "suggestion": "Túy Tiên"
+    },
+    "12": {
+      "issue": "Câu dịch 'Khô!' sai hoàn toàn nghĩa (Khô/Cạn ly), nhầm lẫn chủ ngữ Mạnh Kỳ thay vì Cao Lãm.",
+      "suggestion": "“Nói hay lắm, rượu không làm say, người tự say! Cạn ly!” Cao Lãm nâng bình rượu trước mặt, ngửa cổ uống một ngụm lớn."
+    },
+    "16": {
+      "issue": "Tên rượu '醉仙' lại bị dịch sai chính tả thành 'Chúy Tiên'.",
+      "suggestion": "Túy Tiên"
+    },
+    "21": {
+      "issue": "Cụm 'đi gặp một mặt' đậm chất Trung, chưa mượt.",
+      "suggestion": "đến gặp một lần!"
+    },
+    "28": {
+      "issue": "Lỗi lậm cấu trúc Hán 'đệ tử ta giữ mình cực kỳ chính trực' (小弟持身极正).",
+      "suggestion": "tiểu đệ đây giữ mình cực kỳ chính trực"
+    },
+    "31": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Đoạn cuối câu dịch bị loạn nghĩa và lặp từ hoàn toàn so với bản gốc.",
+      "suggestion": "Quy tắc của thế gia đỉnh cấp nhiều hơn ngươi lạ gì, nếu lấy cô ấy, hì hì, có ngươi phải khổ đấy, không hợp không hợp, còn một người nữa thì sao?"
+    },
+    "32": {
+      "issue": "Dịch sai từ '天才横溢' (tài hoa xuất chúng/tràn trề) thành 'tài năng ngang ngược', và '开朗大方' thành 'khai khoáng đại phương'.",
+      "suggestion": "\"Người còn lại là đích truyền của đại tông võ đạo, tài hoa xuất chúng, hào quang chói lọi, trong lòng ôm kiếm ý, hành sự dứt khoát, cởi mở phóng khoáng...\""
+    },
+    "41": {
+      "issue": "Dịch thô cấu trúc '能狂歌当哭' thành 'có thể cuồng ca đương khóc'",
+      "suggestion": "Nhưng mà, có thể cất tiếng ca thay cho tiếng khóc!"
+    },
+    "60": {
+      "issue": "Dùng từ 'tên trung niên nam tử' nghe thô và mang sắc thái khinh miệt không phù hợp ngữ cảnh cha con",
+      "suggestion": "Người đàn ông trung niên"
+    },
+    "62": {
+      "issue": "Dịch sai nghĩa '招惹了厉害仇家' (rước họa/gây chuyện với kẻ thù lợi hại) thành 'mời gọi kẻ thù hùng mạnh'; Dịch sai nghĩa ' nàng vẫn còn một chút danh dự' (vẫn có chút thể diện/quan hệ)",
+      "suggestion": "nàng ấy vẫn còn chút thể diện..."
+    },
+    "80": {
+      "issue": "Dịch '老，老是' thành 'già, già nua' là sai nghĩa ngữ cảnh (ở đây chỉ sự lặp lại: hoài, cứ mãi).",
+      "suggestion": "Đổi, đổi, cứ, cứ mãi bi thương có ý nghĩa gì"
+    },
+    "81": {
+      "issue": "Dịch '沧海' (Thương hải - biển xanh/biển rộng) thành 'Xanh biếc' là không hợp ngữ cảnh tên bài hát nổi khấn (Tiếu ngạo giang hồ).",
+      "suggestion": "Biển rộng một tiếng cười, cuồn cuộn hai bờ sóng..."
+    },
+    "83": {
+      "issue": "Dịch '清风' (Thanh phong) thành 'Xanh biếc' sai nghĩa.",
+      "suggestion": "“Gió mát cười…”"
+    },
+    "86": {
+      "issue": "Dịch '苍生' (Thương sinh) thành 'Xanh biếc' sai nghĩa.",
+      "suggestion": "“Chúng sinh cười…”"
+    }
+  }
+}

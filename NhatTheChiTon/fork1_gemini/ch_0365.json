@@ -1,0 +1,133 @@
+{
+  "id": 365,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 31,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai nghĩa từ '摇签' (Dao Thiêm - rút thăm/xóc thẻ).",
+      "suggestion": "Rút Thẻ"
+    },
+    "2": {
+      "issue": "Lỗi dịch tên nhân vật '碧霞元君' thành 'Bích Hào Nguyên Quân'.",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "3": {
+      "issue": "Dịch lủng củng và thoát nghĩa cụm '临死毁掉了菩提子'.",
+      "suggestion": "trước khi chết đã hủy đi Bồ Đề Tử"
+    },
+    "7": {
+      "issue": "Dịch sai '神话' (Thần Thoại - tên tổ chức) thành 'Thần Họa', và '四面楚歌' dịch cứng nhắc thành 'bốn phía như tiếng hò hẹn'.",
+      "suggestion": "Thần Thoại; bốn bề thọ địch"
+    },
+    "8": {
+      "issue": "Dịch sai tổ chức '神话' thành 'Thần Họa'; '开窍小朋友' dịch thành 'trẻ đã khai khiếu' là sai ngữ cảnh (tiểu bằng hữu mở khiếu/đệ tử khai khiếu).",
+      "suggestion": "Thần Thoại; các tiểu tử khai khiếu"
+    },
+    "9": {
+      "issue": "Lỗi dịch tên nhân vật '碧霞元君' thành 'Bích Hào Nguyên Quân'.",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "11": {
+      "issue": "Lỗi đảo cấu trúc Hán Việt '魔界碎片' (Ma Giới toái phiến).",
+      "suggestion": "Mảnh vỡ Ma Giới"
+    },
+    "14": {
+      "issue": "Câu cụt lủn do tách dấu chấm.",
+      "suggestion": "Giống hệt thần thái của Chân Tuệ."
+    },
+    "15": {
+      "issue": "Lỗi dịch tên nhân vật '碧霞元君' thành 'Bích Hào Nguyên Quân'.",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "16": {
+      "issue": "Dịch lủng củng '气功' (chân khí/chân nguyên) thành 'khí công', và '威力相差仿佛' thành 'sức mạnh khác nhau như mây'.",
+      "suggestion": "chân khí tương ứng; uy lực xấp xỉ"
+    },
+    "17": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp tiếng Việt ('Cho nên. Ngươi có thể...').",
+      "suggestion": "Cho nên, ngươi có thể..."
+    },
+    "18": {
+      "issue": "Lỗi đảo cấu trúc Hán Việt '魔界碎片'.",
+      "suggestion": "Mảnh vỡ Ma Giới"
+    },
+    "23": {
+      "issue": "Câu 'chợt sáng mắt' lạm dụng từ Hán Việt thô, 'đã đặt trong' cứng nhắc.",
+      "suggestion": "Khi bóng tối hoàn toàn che khuất tầm nhìn, mắt Mạnh Kỳ bỗng sáng lên, phát hiện bản thân đã đứng trong cột sáng nghi ngút khói, đang thụ hưởng sự chữa trị của Lục Đạo Luân Hồi Chi Chủ."
+    },
+    "25": {
+      "issue": "Lỗi chính tả tên riêng Bích Hỷ Nguyên Quân (đoạn 32 và nguyên tác là Bích Hạ Nguyên Quân).",
+      "suggestion": "Nhiệm vụ chính tuyến hoàn thành vượt mức, chẳng lẽ Bích Hạ Nguyên Quân đã giết chết Nguyên Ma?"
+    },
+    "26": {
+      "issue": "Lỗi chính tả Bích Hỷ, cấu trúc 'hôn mê qua' lậm văn phong Trung Quốc.",
+      "suggestion": "Sau khi Bích Hạ Nguyên Quân đến, hắn cũng ngất lịm đi."
+    },
+    "27": {
+      "issue": "Cụm 'đã nói sau' lủng củng, đảo trật tự từ tiếng Việt.",
+      "suggestion": "Tránh lão Triệu ra rồi hãy hay."
+    },
+    "28": {
+      "issue": "Dịch 'tiểu thực khách' nghe cứng và ngớ ngẩn (chỉ Nguyễn Ngọc Thư).",
+      "suggestion": "còn Chỉ Vi, Tề sư huynh và tiểu tham ăn, tốt nhất nên úp mở nhắc qua một chút để họ thêm phần cảnh giác..."
+    },
+    "31": {
+      "issue": "Dịch 'chiêu quyết' lủng củng, 'giữ cho đến khi' không tự nhiên.",
+      "suggestion": "Đúng vậy, nhờ Giang Chỉ Vi thiêu đốt sinh mệnh tung ra tuyệt chiêu, mới làm suy yếu ác ma, cầm cự được đến lúc Bích Hạ Nguyên Quân chạy đến."
+    },
+    "32": {
+      "issue": "Lỗi chính tả Bích Hỷ Nguyên Quân, chữ 'tiên tích' nên viết hoa hoặc dịch thoáng vì đây là tổ chức Tiên Tích.",
+      "suggestion": "Triệu Hằng nhẹ gật đầu, may mà có Bích Hạ Nguyên Quân của Tiên Tích."
+    },
+    "34": {
+      "issue": "Câu hỏi 'khai khiếu cả rồi?' lặp từ khai khiếu và chưa mượt.",
+      "suggestion": "Đã đả thông Cửu khiếu rồi ư?"
+    },
+    "36": {
+      "issue": "Câu 'lúc đó ta còn có thể dùng...' hơi lủng củng, 'oán trách' đổi thành 'cằn nhằn' hợp ngữ cảnh bạn bè hơn.",
+      "suggestion": "...lúc đó ta vốn có thể dùng Xả Thân Quyết kích phát Phật Tiền Thanh Đăng thêm lần nữa, có khi ngươi chỉ cần dùng 'Kiếm Xuất Vô Ngã' phối hợp là được."
+    },
+    "38": {
+      "issue": "Cụm 'bụng phỉ' là từ Hán Việt thô chưa được Việt hóa.",
+      "suggestion": "Làm người phải biết linh hoạt... Mạnh Kỳ thầm mắng trong lòng."
+    },
+    "43": {
+      "issue": "Dùng từ 'thành' thừa trong 'có thể thành thể hiện một tia Đại Đạo' hoặc bản dịch 'có thể lĩnh hội được một tia Đại Đạo' có vẻ ổn nhưng chữ 'thành' trong 'năng thành thể' bị sót.",
+      "suggestion": "nói không chừng có thể lĩnh hội được một tia Đại Đạo."
+    },
+    "47": {
+      "issue": "Cụm từ 'căn bản là bất khả năng' lậm cấu trúc Trung Quốc.",
+      "suggestion": "người khác muốn phán đoán nguồn gốc kiếm pháp của nàng từ những chiêu thức bình thường là điều bất khả thi."
+    },
+    "53": {
+      "issue": "Lỗi chính tả 'Kiêu thức Ngoại Cảnh'.",
+      "suggestion": "Chiêu thức Ngoại Cảnh đi"
+    },
+    "55": {
+      "issue": "Cụm từ 'Ánh sáng bóng tối loé lên' dịch thoát ý từ 光影闪动 (quang ảnh thiểm động - ánh sáng bóng đổ/hiệu ứng ánh sáng chuyển động), dịch 'bóng tối' không phù hợp ngữ cảnh.",
+      "suggestion": "Ánh sáng chớp động,"
+    },
+    "59": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Câu dịch lủng củng, 'ma giới tàn phiến' giữ nguyên Hán Việt nhưng vế trước lại dịch nghĩa 'hủy hoại Ma Giới Tàn Phiến', cấu trúc câu cứng nhắc.",
+      "suggestion": "Vì không có Ma Tinh nên mảnh vỡ Ma Giới đã bị hủy, do đó năm khối Ma Giới này vẫn được tính là thu hoạch."
+    },
+    "62": {
+      "issue": "Dùng từ 'nội tướng' chưa chuẩn xác với bối cảnh võ hiệp (thường dùng 'nội đan', 'ngoại tương', 'tướng' ở đây là hiện thân/tướng mạo).",
+      "suggestion": "“Ma Hỏa Diệm Tâm, ngoại tương của Hỏa Ma Bán Bộ Ngoại Cảnh, có thể đổi lấy sáu trăm Thiện Công.”"
+    },
+    "63": {
+      "issue": "Dùng từ 'nội tướng' chưa chuẩn xác với bối cảnh võ hiệp.",
+      "suggestion": "“Huyết Sắc Ma Cốt, ngoại tương của Huyết Cốt Tà Ma Bán Bộ Ngoại Cảnh, có thể đổi lấy sáu trăm Thiện Công.”"
+    },
+    "71": {
+      "issue": "Dùng từ 'đồng bạn' nghe hơi văn phong game/hiện đại, chưa thuần chất kiếm hiệp.",
+      "suggestion": "Thẳng thắn mà nói, Mạnh Kỳ có chút áy náy, bản thân hắn thu được lợi ích lớn nhất, vậy mà còn phân chia Thiện Công, nhưng chuyện này không thể nói toạc móng heo, chỉ mong sau này đem công pháp ngộ ra chia sẻ cùng các đồng môn."
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": 344,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 2,
+  "flagged_count": 17,
+  "flagged": {
+    "7": {
+      "issue": "Cụm 'những quy tắc luân hồi được gọi là “quy tắc”' lặp từ và thuần Việt hóa hơi gượng gạo so với bản gốc.",
+      "suggestion": "Nếu vị ấy không có ý thức tự chủ, thì việc tìm kẽ hở để lách luật là rất tốt, nhưng nếu vị ấy là một vị đại năng, thì cái gọi là quy tắc luân hồi chắc chắn không thể trói buộc vị ấy..."
+    },
+    "8": {
+      "issue": "Cụm 'giọng không có cảm xúc lên lên' bị lỗi chính tả/đánh máy, và 'nhiều uyên thâm, sâu sắc' hơi lủng củng.",
+      "suggestion": "...Tề Chính Ngôn lên tiếng, giọng không có chút cảm xúc dao động nào. Hắn mặc áo xanh, dắt trường kiếm bên hông, lưng thẳng tắp, có phong thái của một kiếm khách, nhưng khác với sự sắc bén của Giang Chỉ Vi, hắn mang lại cảm giác uyên thâm hùng hồn, chính là công phu của Hồn Thiên Bảo Giám."
+    },
+    "15": {
+      "issue": "Dấu chấm giữa câu làm ngắt nhịp đoạn văn miêu tả.",
+      "suggestion": "“Ừm, có người đồn rằng ‘Cuồng Dao’ khổ chiến tại Sơn Thần Miếu, đầu bù tóc rối tắm máu, dáng vẻ tựa ma thần, gần như Kim Cang.”"
+    },
+    "20": {
+      "issue": "Dịch sai chủ ngữ và cụm từ 'mặt rực rỡ sắc màu lạ', 'hy sinh thân mình'. Từ 'ta' lọt vào không khớp ngôi kể.",
+      "suggestion": "Mạnh Kỳ tiết kiệm thời gian, chỉ đề cập sơ qua nguyên nhân và hậu quả, nhưng cũng nghe đến mức Giang Chỉ Vi mặt ánh lên vẻ khác lạ, như hận không thể dùng thân mình để thay thế."
+    },
+    "26": {
+      "issue": "Lối dịch 'đổi lấy phần thưởng' chưa sát nghĩa gốc '兑换' (đổi/quy đổi), và 'đừng vội đổi lấy' lặp từ.",
+      "suggestion": "“Ừ, lần này đổi thành Thiện Công xong thì đừng vội đổi vật phẩm ngay, hãy hỏi rõ nội dung nhiệm vụ rồi hãng chọn lựa cho nhắm trúng mục tiêu.” Mạnh Kỳ vội nói."
+    },
+    "27": {
+      "issue": "Lỗi lặp từ 'cẩn thận thận trọng'.",
+      "suggestion": "Đây là lần luân hồi đầu tiên sau nhiệm vụ tử vong, không thể không cẩn trọng đối đãi."
+    },
+    "33": {
+      "issue": "Cụm 'ngoài việc không thể đổi lấy phần thưởng' dịch lỏng nghĩa so với '除了不能将其兑换' (ngoài việc không thể đem nó đi đổi).",
+      "suggestion": "Bí tịch mà bản thân thu được nếu truyền cho người khác, trong trường hợp chưa đổi thành Thiện Công, luân hồi giả biết bí tịch ngoài việc không thể đem nó đi đổi ra, có thể tùy ý truyền thụ, mỗi truyền cho một người, Thiện Công có thể đổi được sẽ giảm một nửa..."
+    },
+    "36": {
+      "issue": "Câu văn tiếng Trung bị cụt đoạn cuối ('包括芥子环处之以公...'), bản dịch tiếng Việt bị rời rạc, lủng củng.",
+      "suggestion": "Mạnh Kỳ đại khái đã hiểu rõ quy tắc, không nói nhiều nữa, đem toàn bộ vật phẩm thu được chung quy đổi thành Thiện Công, bao gồm cả Giới Tử Hoàn. Phải xử sự công bằng thế này mới không tạo ra vết rạn cho đội ngũ, dẫu sao sau này bản thân cũng sẽ có."
+    },
+    "40": {
+      "issue": "Dính từ convert: 'đem'; Dịch sai tên đao '烈焰魔刀' (Liệt Diệm Ma Đao) thành 'Luyến Diệm Ma Dao'.",
+      "suggestion": "Liệt Diệm Ma Đao"
+    },
+    "41": {
+      "issue": "Dịch sai tên đao '烈焰魔刀' thành 'Luyến Diệm Ma Dao'.",
+      "suggestion": "Liệt Diệm Ma Đao"
+    },
+    "43": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Cụm 'tử vong' hoặc 'ngã xuống' phù hợp với tiên hiệp hơn là 'diệt vong'.",
+      "suggestion": "Có phải là tàn dư khi Ma Giới vỡ vụn sau khi hắn ngã xuống?"
+    },
+    "58": {
+      "issue": "Từ 'đổi phổ' lọt cấu trúc Hán, dịch thoát ý là 'danh sách đổi thưởng'.",
+      "suggestion": "Khi lật xem danh sách đổi thưởng, Tề Chính Ngôn bỗng chỉ vào một vật phẩm nói."
+    },
+    "60": {
+      "issue": "Cụm 'ngoại cảnh tam trọng thiên cấp' lậm cấu trúc Hán Việt, cụm 'tiêu trừ năm hơi thở ma khí' chưa mượt nghĩa gốc (tiêu trừ ma khí trong thân suốt năm nhịp thở).",
+      "suggestion": "Trấn Ma Tháp, vật phẩm cấp bảo binh, tháp này giáng xuống, tà ma Ngoại Cảnh tam trọng thiên cũng bị tiêu trừ toàn bộ ma khí trong năm nhịp thở, thực lực mười phần không còn một, chỉ dùng được một lần, giá trị hai nghìn thiện công."
+    },
+    "61": {
+      "issue": "Cụm 'nhíu đôi ngọc mũi' thuần chất dịch máy, không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Giang Chỉ Vi nhíu cái mũi dọc dừa xinh xắn, cảm thấy Trấn Ma Tháp quả thực không tệ."
+    },
+    "64": {
+      "issue": "Cụm 'ý niệm thiền môn Phật giáo nồng đậm' lặp từ (thiền môn và Phật giáo trùng nghĩa) và hơi cứng.",
+      "suggestion": "Sau khi mỗi người góp năm trăm thiện công, ánh sáng lóe lên, một tòa tháp lưu ly bảy tầng nhỏ nhắn xinh xắn bồng bềnh trong làn sương mù, mang đậm thiền ý Phật môn, thỉnh thoảng có tiếng thuyết pháp văng vẳng bên tai."
+    },
+    "65": {
+      "issue": "Cụm 'nếu ma khí nhập thể, có thể dùng nó để trừ bỏ' lủng củng.",
+      "suggestion": "Nguyễn Ngọc Thư thu nó vào giới tử hoàn, sau đó tốn sáu trăm thiện công mua một tấm “Đãng Ma Phù” để phòng ngừa tà ma vây công cùng ma khí xâm thực; tiếp đó, nàng dùng hai trăm thiện công đổi một viên “Bạt Uế Đan”, nếu bị ma khí nhập thể thì có thể khu trừ, số còn lại để dự phòng."
+    }
+  }
+}

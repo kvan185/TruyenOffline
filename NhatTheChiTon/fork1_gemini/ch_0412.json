@@ -1,0 +1,77 @@
+{
+  "id": 412,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "0": {
+      "issue": "Tên riêng 'Yên Vũ Niệu' (烟雨酿) bị dịch sai âm Hán Việt thành 'Niệu' (phân/nước tiểu), phải là 'Niện' hoặc giữ nguyên 'Nhượng'. Ở các đoạn sau (như đoạn 24) cũng bị lỗi này.",
+      "suggestion": "Chương 263: Hà Tâm Yên Vũ Nhưỡng"
+    },
+    "19": {
+      "issue": "Câu dịch cứng nhắc, lậm cấu trúc Trung.",
+      "suggestion": "“Công tử có khách khác sao?” Mạnh Kỳ thấy Lưu Tô không giống như là đang cố ý chờ mình."
+    },
+    "23": {
+      "issue": "Cụm 'mỗi người một lần sạch sẽ' sai nghĩa và tối nghĩa so với '各干而净' (mỗi người uống cạn sạch).",
+      "suggestion": "Hai người chạm chén, mỗi người uống một hơi cạn sạch; Mạnh Kỳ cảm thấy rượu vào họng, hóa thành luồng lửa chảy thẳng vào dạ dày, ngay sau đó hương thơm ngào ngạt lan tỏa, hơi ấm lan khắp người, thuần khiết mà ngọt ngào, liền vỗ nhịp khen ngợi: “Rượu ngon!”"
+    },
+    "24": {
+      "issue": "Lỗi dịch sai chữ 'Niệu' (như chú thích id 0).",
+      "suggestion": "“Lâu Ngoại Lâu Yên Vũ Nhưỡng, vò này đã ba mươi năm, ta phải dày mặt lắm mới xin được.”"
+    },
+    "27": {
+      "issue": "Từ 'thanh sắc' sai nghĩa trong ngữ cảnh này (chữ '切磋' là cắt mài, luận bàn, tỉ thí).",
+      "suggestion": "“Ta nghe Tề sư đệ kể, ngươi từng muốn tìm ta tỉ thí?”"
+    },
+    "30": {
+      "issue": "Thiếu từ và lủng củng trong câu 'Xin hãy chuyển lời đến Tề sư huynh, rằng lão già có ác cảm với hắn...'",
+      "suggestion": "“Còn xin công tử chuyển lời giúp Tề sư huynh, rằng cái lão già có ác cảm với hắn đã xuất hiện ở Doanh Thành.”"
+    },
+    "35": {
+      "issue": "Lặp từ 'thiện trường' (sở trường) và dịch chưa mượt tên gọi.",
+      "suggestion": "“Đạo Vương?” Mạnh Kỳ không xa lạ gì với cái tên này, hắn là nhân vật có tên trong hải bổ văn thư của Lục Phiến Môn, thành danh nhiều năm, Bán Bộ Ngoại Cảnh, giỏi khinh công thân pháp, giỏi ẩn giấu tung tích, giỏi cơ quan thuật, từng trộm không ít gia sản, cũng đào bới không ít ngôi mộ, bị khổ chủ căm hận thấu xương."
+    },
+    "36": {
+      "issue": "Cụm 'phân bình sắc' là lỗi convert/dịch sai từ '平分秋色' (phân tranh 50-50 / bất phân thắng bại).",
+      "suggestion": "“Trước đây ta du lịch Giang Đông, từng chạm trán Tư Không, cố gắng bắt hắn, nhưng rốt cuộc lực bất tòng tâm, đành bất phân thắng bại..."
+    },
+    "44": {
+      "issue": "Dùng từ 'lão đầu' thiếu tôn trọng hoặc chưa chuẩn xác so với '老钟头' (lão Chung đầu).",
+      "suggestion": "lão Chung đầu"
+    },
+    "53": {
+      "issue": "Dùng từ 'hắn' có thể gây nhầm lẫn giữa Mễ Tử Kính và nam tử hắc bào (bên Trung Quốc dùng '他', nhưng vế trước nhắc Mễ Tử Kính đóng cửa sổ, vế sau '他脸上' là chỉ Mễ Tử Kính).",
+      "suggestion": "trên mặt Mễ Tử Kính toàn là vẻ nghiêm túc trang trọng"
+    },
+    "54": {
+      "issue": "Cụm 'mũi rượu tiêu đặc trưng' lủng củng, '酒糟鼻' là mũi bợm rượu / mũi cà chua.",
+      "suggestion": "chiếc mũi cà chua đặc trưng"
+    },
+    "59": {
+      "issue": "Dịch thô cụm từ '过眼云烟' thành 'quá nhãn vân yên', nên dịch thoát ý tiếng Việt.",
+      "suggestion": "đều tựa mây bay nước chảy / tan thành mây khói"
+    },
+    "67": {
+      "issue": "Dùng 'lão đầu' thay cho lão Chung đầu.",
+      "suggestion": "lão Chung đầu"
+    },
+    "69": {
+      "issue": "Cấu trúc '的正他苦思之际' dịch là '的正他苦思之际' bị lủng củng chữ '的正'.",
+      "suggestion": "Đang lúc hắn khổ tư suy nghĩ"
+    },
+    "70": {
+      "issue": "Dịch '簪花小楷' thành 'chữ triện nhỏ' là sai, 簪花小楷 là kiểu chữ Khải nhỏ thanh tú như trâm cài.",
+      "suggestion": "chữ khải nhỏ thanh tú"
+    },
+    "71": {
+      "issue": "Dịch sai tên địa danh '乱坟谷' thành 'Lộn Phàn Cốc', 乱坟谷 là Loạn Phôn Cốc / Thung lũng mồ mả hoang.",
+      "suggestion": "Thung lũng Mồ Hoang"
+    },
+    "72": {
+      "issue": "Dùng 'lão đầu' thay cho lão Chung đầu.",
+      "suggestion": "Hạ lạc của lão Chung đầu?"
+    }
+  }
+}

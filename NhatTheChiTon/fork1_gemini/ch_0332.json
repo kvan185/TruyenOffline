@@ -1,0 +1,125 @@
+{
+  "id": 332,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi gõ sai chính tả 'Tiểu Lin' và dịch sai vế 'minh tu sạn đạo, ám độ trần thương'.",
+      "suggestion": "Đổi 'Tiểu Lin' thành 'Thiếu Lâm', và dịch lại 'minh tu sạn đạo ám độ trần thương' (Minh tu sạn đạo, ám độ Trần Thương) cho đúng nghĩa."
+    },
+    "3": {
+      "issue": "Xưng hô 'Thần y Chung gia' ngược so với ngữ cảnh (Chung Thái Bình chính là Thần y, không phải gọi người khác).",
+      "suggestion": "Đổi thành 'Chung thần y'."
+    },
+    "9": {
+      "issue": "Xưng hô 'Thần y Chung gia' không phù hợp.",
+      "suggestion": "Đổi thành 'Chung thần y'."
+    },
+    "10": {
+      "issue": "Lọt chữ 'văn học Trường Phong' (tên website convert gốc).",
+      "suggestion": "Xóa cụm 'văn học Trường Phong'."
+    },
+    "13": {
+      "issue": "Dịch nhầm 'môn phái Giang Đông uyên thâm' (nhà Nguyễn là môn phiệt/thế gia lớn ở Giang Đông, không phải môn phái).",
+      "suggestion": "Đổi thành 'môn phiệt Giang Đông' hoặc 'thế gia Giang Đông'."
+    },
+    "16": {
+      "issue": "Từ 'thiên vị' mang sắc thái tiêu cực, và 'ta vô lực' lậm cấu trúc Hán.",
+      "suggestion": "Đổi thành 'ưu ái' hoặc 'cấp bậc ưu tiên', và 'ta cũng đành chịu' thay cho 'ta vô lực'."
+    },
+    "20": {
+      "issue": "Câu '龍飞凤舞书就一页' dịch thành 'hắn múa bút như rồng bay phượng múa, viết xong một trang' bị lạm dụng cấu trúc Hán Việt và thừa thãi.",
+      "suggestion": "hắn vung bút viết phắt một trang"
+    },
+    "22": {
+      "issue": "Cụm '阮摇光阮前辈' bị dịch cứng 'Nguyễn Dao Quang, tiền bối nhà Nguyễn', làm sai lệch tên người (Nguyễn Dao Quang là tên riêng).; Cụm '门房' dịch thành 'quan phòng' là sai nghĩa (門房 là người gác cửa, phòng canh cổng); '宰相门前七品官啊' dịch thành 'vì ngài là quan cấp bảy trước cửa Thủ tướng' là dịch sai bét nhè thành quan chức.",
+      "suggestion": "nhưng phải chuẩn bị ít bạc để打发 (thưởng/đút lót) gác cổng, cửa nhà tể tướng người gác cũng như quan thất phẩm đấy."
+    },
+    "25": {
+      "issue": "Cụm '兔崽子' dịch là 'con thỏ con' nghe rất buồn cười và mất chất võ hiệp.",
+      "suggestion": "tiểu tử thối"
+    },
+    "26": {
+      "issue": "Cụm '离魂症' dịch là 'Ly Hồn chứng' bị lặp từ chứng; '段公子患有离魂症' bị dịch thành 'Đoạn công tử mắc chứng Ly Hồn chứng'.",
+      "suggestion": "Đoạn công tử mắc chứng ly hồn"
+    },
+    "28": {
+      "issue": "Cụm '病入膏肓' dịch là 'bệnh nhập cao hoàng' là lỗi gõ sai chính tả Hán Việt (cao hoang mới đúng).",
+      "suggestion": "bệnh đã ngoặt nghèo / bệnh đã nhập cao hoang"
+    },
+    "32": {
+      "issue": "Từ '掌柜' trong bối cảnh tiệm cầm đồ tiếng Việt thường gọi là chưởng quỹ chứ không phải chưởng quản.",
+      "suggestion": "Chưởng quỹ"
+    },
+    "33": {
+      "issue": "Dùng từ 'chưởng quản' không phù hợp ngữ cảnh tiệm cầm đồ cổ trang.",
+      "suggestion": "Chưởng quỹ"
+    },
+    "35": {
+      "issue": "Dùng từ 'chưởng quản' không phù hợp.",
+      "suggestion": "Chưởng quỹ"
+    },
+    "36": {
+      "issue": "Cụm '青绶官印' bị dịch thành 'Thanh Thấu quan印' (Thanh Thấu là sai, Thấu/Thấu là lộn chữ Thụ 绶 - đai ngọc/dải lụa ấn tín).",
+      "suggestion": "Thanh Thụ quan ấn"
+    },
+    "37": {
+      "issue": "Dùng từ 'chưởng quản' không phù hợp.",
+      "suggestion": "Chưởng quỹ"
+    },
+    "39": {
+      "issue": "Cụm '苏青绶' (Tô Thanh Thụ) bị dịch thành 'Tô Thanh Thấu'.; Dùng từ 'chưởng quản' không phù hợp.",
+      "suggestion": "Chưởng quỹ"
+    },
+    "45": {
+      "issue": "Đại từ xưng hô sai lầm (Kỳ viên này), gốc là 卑职 (tiêu chức/hạ thần).",
+      "suggestion": "Đổi thành: Bị chức... hoặc Hạ thần..."
+    },
+    "54": {
+      "issue": "Câu dịch tối nghĩa và sai văn phong võ hiệp (như lời tục ngữ hô một hơi lạnh).",
+      "suggestion": "Đổi thành: nam tử nửa tục nửa đạo hít vào một ngụm khí lạnh..."
+    },
+    "57": {
+      "issue": "Cụm 'du lịch bên ngoài' nghe hiện đại.",
+      "suggestion": "Đổi thành: khi ra ngoài du lịch / lúc bôn ba giang hồ"
+    },
+    "62": {
+      "issue": "Câu 'Kỳ lạ sao một trận liền xếp được hạng hai mươi tám!' lạm cấu trúc Hán.",
+      "suggestion": "Thảo nào chỉ một trận đã leo lên thẳng hạng hai mươi tám!"
+    },
+    "66": {
+      "issue": "Lỗi chính tả 'Phàm Càn Khôn'.",
+      "suggestion": "Phần Càn Khôn"
+    },
+    "69": {
+      "issue": "Các lỗi: 'Pháp võ' (Võ công), 'Thất Khuyết' (Thất Khiếu), 'pháp thân xác' (công pháp luyện thể), 'đấu tranh' (giao tranh/cận chiến).",
+      "suggestion": "“Võ công: Thất Khiếu, số lớp Kim Chung Tráo không rõ, nghi là đã chuyển sang tu luyện công pháp rèn luyện thân thể tương tự, tinh thần mạnh mẽ, thần lực kinh khủng; trái cầm kiếm, phải cầm đao, kiếm pháp tinh tế, giỏi cận chiến, có một chiêu đẹp như Thiên Ngoại Phi Tiên, đao pháp đã lĩnh hội được chân ý của A Nan Phá Giới Đao thức thứ nhất và thứ hai, có thể liên tục thi triển mà không cần kích hoạt tinh huyết.”"
+    },
+    "70": {
+      "issue": "Lọt tiếng Anh nguyên văn 'Borrowing the treasure weapon in hand...' không được dịch.",
+      "suggestion": "“Dựa vào bảo binh trong tay, hắn còn có thể diễn hóa đao chiêu Ngoại Cảnh mang tính chất lôi đình, dốc toàn lực thì có thể phát ra một đòn gần như Ngoại Cảnh. Đồng thời, đao đạo của hắn đã thành tựu, tinh nghĩa nhập hóa, bước vào hàng đại gia, ngoài ra còn có thủ đoạn triệu hồi thiên lôi,”"
+    },
+    "71": {
+      "issue": "Lỗi dịch: 'Bạc sát' (Trảm sát/Giết chết), 'Kinh Kinh Bách Lý' (Chấn Kinh Bách Lý), 'Giang Trường Trường Xuyên đầu đường' (Đầu phố Xuyên Giang Châu).",
+      "suggestion": "“Chiến tích: Giết chết ‘Bạch Đầu Túc Cưu’ An Quốc Tà; dẫn một đạo thiên lôi chém chết ‘Thanh Ngọc Thủ’ Nguyên Mạnh Chi; đạp phá Tà Lĩnh; chính diện đánh lùi ‘Lập Địa Diêm La’ Do Hoàn Đa; tại võ đài nha môn quận Nghiệp Đô, nửa chiêu hiểm thắng ‘Thủ Chính Kiếm’ Vương Tải; ở Cẩm Uyển thuộc Mậu Lăng Quan, Giang Châu, dưới sát tâm của ‘Chấn Kinh Bách Lý’ Tưởng Hoành Xuyên mà vẫn toàn thân rút lui, phong vân biến sắc, sấm chớp đùng đùng; trong biệt phủ Đông Dương, ép ‘Toán Tận Trường Sinh’ Vương Tư Viễn phải hồi kiếm phòng thủ; ở đầu phố Xuyên Giang Châu, hiểm thắng ‘Ngũ Phương Đế Đao’ Thanh Dư……”"
+    },
+    "74": {
+      "issue": "Lỗi gõ chữ 'khí đồ' thay vì 'kẻ bỏ đi/đồ đệ bị trục xuất'.",
+      "suggestion": "“Thân phận: Đệ tử Thiếu Lâm bị trục xuất, giang hồ hiệp khách.”"
+    },
+    "75": {
+      "issue": "Lỗi dịch cụm 'pháp kiếm vươn lên thành đại gia' (đao pháp bước vào hàng đại gia).",
+      "suggestion": "“Một đòn gần như ngoại cảnh, đao pháp bước vào hàng đại gia…” Nam nhân tựa tục tựa đạo kinh ngạc lẩm bẩm."
+    },
+    "76": {
+      "issue": "Lỗi dịch: 'cấp biến' (phi nước đại), 'roi ngựa' (quất roi vào ngựa), 'yếu sự' (việc gấp).",
+      "suggestion": "Đột nhiên, hắn nghe thấy tiếng móng ngựa lộc cộc, quay đầu nhìn lại, chỉ thấy trên con đường quan đạo lầy lội vì tuyết tan, một nam nhân áo xanh đang phi ngựa như bay. Ngũ quan hắn thoạt nhìn bình thường, nhưng nhìn kỹ lại rất khá, da mặt căng chặt, liên tục quất roi giục ngựa trên đoạn đường trơn trượt, trông như có việc gấp phải lên đường."
+    },
+    "77": {
+      "issue": "Lỗi dịch nát bét đoạn cuối và lọt dấu ngoặc đơn thừa.",
+      "suggestion": "Gió lạnh cắt da, non xanh phủ tuyết, đường sá dơ bẩn, vị kỵ sĩ này phi nước đại lướt qua."
+    }
+  }
+}

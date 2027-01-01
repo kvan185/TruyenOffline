@@ -1,0 +1,101 @@
+{
+  "id": 371,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch bị thừa cụm 'vậy mà giờ đây' không có trong bản gốc.",
+      "suggestion": "Đấu Mẫu Nguyên Quân... Mạnh Kỳ trong lòng giật thót, hơn mười năm trước đã là Ngoại Cảnh đỉnh phong rồi sao?"
+    },
+    "2": {
+      "issue": "Dịch sai chức vụ '庶务首座' (Thủ Tọa Thứ Vụ) thành 'Thủ Tọa Tư Vụ Chủ Tịch' mang văn phong hành chính hiện đại. '仙迹' đã được mặc định là tên tổ chức 'tiên tích' nhưng trong bối cảnh này vốn là tên riêng (hoặc thế lực), tuy nhiên trong bản dịch dùng chữ thường và ngoặc kép. Tuy nhiên lỗi lớn nhất là chức vụ của Huyền Nguyên Tử.",
+      "suggestion": "Khi ở trong Đại Hùng Bảo Điện của Thiếu Lâm, Thủ tọa Thứ vụ của Chân Võ Phái là Huyền Nguyên Tử đã từng đề cập rằng hắn lầm lỡ đụng phải “Đấu Mẫu Nguyên Quân” của Tiên Tích, sau một trận đại chiến liền hoảng hốt bỏ chạy."
+    },
+    "3": {
+      "issue": "Thiếu chữ '半步法身' dịch thành 'Bán Bộ Pháp Thân' (đúng từ khóa), nhưng '仙迹' nên giữ nhất quán viết hoa hoặc theo quy ước.",
+      "suggestion": "Hắn là nhân vật cấp Tông sư, có tên trên Địa Bảng, cho nên chắc chắn Đấu Mẫu Nguyên Quân là Ngoại Cảnh đỉnh phong. Tính thời gian, hai bên giao thủ từ nay tính ngược về trước đã hơn mười năm, Đấu Mẫu Nguyên Quân nói không chừng đã đạt Bán Bộ Pháp Thân rồi. Ngay cả khi chưa đột phá, so với sư phụ và cửu cữu (cậu) của mình, nàng ta cũng chỉ có mạnh hơn chứ không kém. Trong “Tiên Tích”, nàng ta e rằng là cường giả đứng trong top ba dưới chân “Linh Bảo Thiên T尊”."
+    },
+    "6": {
+      "issue": "Từ '传承' dịch là 'di truyền' là sai nghĩa trong tiên hiệp/võ hiệp, phải là 'truyền thừa'. Tên riêng '碧霞元君' dịch nhầm thành 'Bích Hỷ Nguyên Quân' (đúng ra là Bích Hạ Nguyên Quân).",
+      "suggestion": "Nàng đang nhìn vào tấm \"cáo thị\" trên ngọc trụ, cảm nhận được sự tiếp cận của Mạnh Kỳ và Bích Hạ Nguyên Quân, từ từ quay người, lộ ra gương mặt đeo mặt nạ \"Đấu Mẫu Nguyên Quân\", đưa mắt đánh giá Mạnh Kỳ từ trên xuống dưới, giọng nói thanh thúy, phiêu hốt: \"Cuối cùng cũng có người chọn truyền thừa của 'Nguyên Thủy Thiên Tôn'.\""
+    },
+    "7": {
+      "issue": "Dịch 'tàn sương' cho từ '沧桑' (tang thương) là không hợp cảnh, '沧桑' ở đây là tang thương, từng trải.",
+      "suggestion": "Đôi mắt nàng thâm trầm u ám, mang theo chút tang thương nhàn nhạt, phảng phất vẻ cảm khái kỳ lạ."
+    },
+    "11": {
+      "issue": "Cụm 'vào mật' và 'đối... bảo' lậm cấu trúc convert/Hán Việt cứng nhắc.",
+      "suggestion": "“Đấu Mẫu Nguyên Quân sao cứ có vẻ thần thần叨叨 thế nhỉ...” Mạnh Kỳ truyền âm nhập mật nói với Bích Hạ Nguyên Quân."
+    },
+    "12": {
+      "issue": "Lỗi dịch tên riêng '碧霞元君' thành 'Bích Hỷ Nguyên Quân'.",
+      "suggestion": "Bích Hạ Nguyên Quân mỉm cười đáp: \"Nguyên Quân thực lực cao cường, thân phận tôn quý, là bậc đại nhân vật, tự nhiên có thể nhìn thấy những 'sự vật' mà kẻ khác không thấy được.\""
+    },
+    "14": {
+      "issue": "Cụm 'không chút thiện ý' cho '没带好意' chưa mượt.",
+      "suggestion": "\"Với cảnh giới của Nguyên Quân, Truyền Âm Nhập Mật của ngươi chẳng khác nào la hét ầm ĩ giữa chốn đông người...\" Bích Hạ Nguyên Quân cười khẩy đầy ác ý."
+    },
+    "15": {
+      "issue": "Câu 'Đã nói lời râm ran về người lớn' dịch sai nghĩa và cú pháp của '说了大人物的闲话' (nói xấu/bàn tán đại nhân vật).",
+      "suggestion": "Ta vừa nói nàng ấy thần thần叨叨... Mạnh Kỳ mặt cứng đờ, mình vừa tới đã chọn ngay cái danh hiệu chuốc lấy sự khinh bỉ của người ta, lại còn nói xấu đại nhân vật..."
+    },
+    "16": {
+      "issue": "Xưng hô 'mẹ' là sai hoàn toàn so với ngữ cảnh nhân vật Mạnh Kỳ (tiểu tử này gọi Bích Hạ Nguyên Quân là 'nương' theo kiểu trêu chọc hoặc nghĩ trong đầu, nhưng ở đây '娘' trong ngữ cảnh tiếng Trung hiện đại/nữ giả nam hoặc cách nghĩ về tiền bối nữ, ở đây Bích Hạ Nguyên Quân không phải mẹ Mạnh Kỳ). Thực chất Bích Hạ Nguyên Quân là tiền bối nữ, Mạnh Kỳ gọi thầm là 'vị đại tỷ này' hoặc 'nương' theo kiểu đùa cợt nữ nhân, nhưng chắc chắn không phải mẹ ruột.",
+      "suggestion": "Đúng rồi, rõ ràng ban nãy nàng ta tự dùng Truyền Âm Nhập Mật trước mà!"
+    },
+    "17": {
+      "issue": "Lặp lại lỗi dịch từ '娘' thành 'mẹ'.",
+      "suggestion": "Không đúng, nàng truyền âm nhập mật có nói xấu gì đâu, hơn nữa nàng là cường giả Ngoại Cảnh, cái này... đây là cố ý dẫn dắt mình học theo đây mà!"
+    },
+    "18": {
+      "issue": "Dịch 'tâm lý trả thù thật mạnh' nghe rất văn phòng hiện đại.",
+      "suggestion": "Người phụ nữ này lòng dạ hẹp hòi thật đấy!"
+    },
+    "19": {
+      "issue": "Lỗi ngắt câu giữa chừng 'hoàn thành三个。就能'.",
+      "suggestion": "Bích Hạ Nguyên Quân toàn thân toát lên vẻ hài lòng, chỉ vào từng cây ngọc trụ nói: \"Ngươi có thể tự chọn nhiệm vụ, hoàn thành trong vòng một năm là được, nếu không sẽ vi phạm khế ước. Chỉ cần ngươi hoàn thành ba cái là có thể nộp đơn khảo hạch thành viên chính thức.\""
+    },
+    "22": {
+      "issue": "Dịch sai chữ '功法物品' (công pháp, vật phẩm) thành 'pháp thân và vật phẩm'.",
+      "suggestion": "Đáng tiếc là công pháp và vật phẩm của bản thân, hoặc đã đổi thành Thiện Công, hoặc đang có dụng ích, không còn thừa món nào để lấy ra..."
+    },
+    "23": {
+      "issue": "Dấm đài ngắt câu kỳ lạ từ dấu chấm.",
+      "suggestion": "Đột nhiên, ánh mắt hắn sáng lên..."
+    },
+    "28": {
+      "issue": "Lỗi gõ sai tên nhân vật Bích Hạ Nguyên Quân thành 'Bích Hào'.",
+      "suggestion": "Bích Hạ Nguyên Quân giới thiệu chi tiết:"
+    },
+    "35": {
+      "issue": "Lỗi gõ sai tên nhân vật Bích Hạ Nguyên Quân thành 'Bích Hào'.",
+      "suggestion": "Bích Hạ Nguyên Quân chế nhạo:"
+    },
+    "41": {
+      "issue": "Tên nhân vật Bích Hào Nguyên Quân bị dịch sai ở dòng 41 và 44 so với các dòng khác (Bích X霞 Nguyên Quân).; Cụm 'đừng để ý đến nó' Hán Việt hơn, có thể mượt hơn là 'đừng để tâm tới nó' hoặc 'đừng nhúng tay vào'.",
+      "suggestion": "ngươi tạm thời đừng nhúng tay vào nó."
+    },
+    "44": {
+      "issue": "Tên nhân vật Bích Hào Nguyên Quân.",
+      "suggestion": "Bích X霞 Nguyên Quân kể lại..."
+    },
+    "51": {
+      "issue": "'Thiên Hương' chưa chuẩn sát với '天之乡' (Thiên之乡 đã được dịch là Thiên Chi Hương ở câu 49).",
+      "suggestion": "sợ không đủ thời gian đến ‘Thiên Chi Hương’."
+    },
+    "54": {
+      "issue": "'trong ngoài kích hồi phù' bị thiếu chữ/lỗi từ ‘激回符’ (kích hoạt phù).; 'Dương Ngọc Trụ' bị mất chữ 'Trung' (央玉柱 - Trung Ngọc Trụ).",
+      "suggestion": "Bích X霞 Nguyên Quân chỉ vào Trung Ngọc Trụ, nói..."
+    },
+    "62": {
+      "issue": "Thiếu nghĩa chữ '各个' và dịch '千里山脉' (trong khi từ điển khóa '千里山' là Thiên Lý Sơn).",
+      "suggestion": "Có thể chọn các cửa ra của các hướng 'Thiên Lý Sơn'..."
+    },
+    "67": {
+      "issue": "Từ '著' (zhe) lọt vào bản Trung, và dịch '行夜路之人' thành 'người đi đường đêm' hơi cứng, lậm cấu trúc Hán.",
+      "suggestion": "Trong trạng thái này, hắn dường như có thể cảm ứng phạm vi cực rộng, nghe thấy tiếng bước chân hỗn tạp vang lên, có kẻ đi đêm đang đến gần ngôi miếu hoang."
+    }
+  }
+}

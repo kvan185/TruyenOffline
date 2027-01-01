@@ -1,0 +1,37 @@
+{
+  "id": 386,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Dịch nhầm tên riêng Qin Qing thành Pinyin thay vì giữ nguyên Tiểu Khanh (hoặc Tần Khanh nếu xét theo ngữ cảnh trước).",
+      "suggestion": "vừa buồn bã vì Tiểu Khanh rời đi"
+    },
+    "10": {
+      "issue": "Từ 'Bổn toàn' không đúng ngữ pháp tiếng Việt, tiếng Trung là 补全 (bổ toàn/bổ khuyết).",
+      "suggestion": "... Bổ khuyết 'Thiên Đả Ngũ Lôi Oanh' tàn thức cần năm trăm Thiện Công."
+    },
+    "15": {
+      "issue": "Cụm 'Sâu hít một hơi' sai trật tự từ tiếng Việt.",
+      "suggestion": "Hít sâu một hơi"
+    },
+    "19": {
+      "issue": "Thiếu từ nối và sót nghĩa của chữ 'hỗn độn chi lôi kinh khủng'.",
+      "suggestion": "Lôi quang ngưng tụ thành đại dương, từng đạo hóa thành nước, thanh lôi cương mãnh, tử lôi tôn quý, hỗn độn chi lôi kinh khủng."
+    },
+    "30": {
+      "issue": "Lỗi dịch tên nhân vật Bích Hỷ Nguyên Quân thành Bích Hỷ và lỗi dịch 'vừa thấy cũng vậy'.",
+      "suggestion": "'Bích Xương Nguyên Quân' đã rời đi từ lâu, những người như 'Đấu Mẫu Nguyên Quân' trước đó cũng vậy"
+    },
+    "53": {
+      "issue": "Đại từ nhân xưng dịch sai (Ngươi -> Hắn/Mạnh Kỳ)",
+      "suggestion": "Hắn lục tung xem xét, thu được không ít tin tức hữu ích, như trong Thần Đô có một gia tộc nội chiến, suýt nữa gây nên thảm kịch."
+    },
+    "73": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Dịch sai xưng hô '我家少爷' (thiếu gia nhà ta -> gia chủ nhà tôi)",
+      "suggestion": "\"Tô công tử, thiếu gia nhà ta mời ngài dự tiệc Hưng Vân.\""
+    }
+  }
+}

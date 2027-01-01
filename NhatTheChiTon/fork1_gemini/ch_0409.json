@@ -1,0 +1,149 @@
+{
+  "id": 409,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 35,
+  "flagged": {
+    "7": {
+      "issue": "Dùng từ 'hàng rào' cho '藩篱' (phiên li) chưa thoát nghĩa võ hiệp, nên dùng 'giậu tre' hoặc 'hàng rào thưa'. Cụm 'kẹp kích' nghe hơi cứng.",
+      "suggestion": "như chim lồng thoát khỏi giậu thưa, xòe cánh bay cao, thoát khỏi thế giáp công..."
+    },
+    "10": {
+      "issue": "Lỗi nhảy ngôi đại từ ('bốn người còn lại vẫn có thể thay ngươi điều khiển thân thể' và 'trong não ngươi suy nghĩ liên tục'). CN dùng '他' (hắn/ông ấy), không phải '你'.; Dịch sai cụm '寻觅关隘所在' (tầm mịch quan ải sở tại). '关隘' ở đây chỉ yết hầu, mấu chốt, không phải 'khối thành'.",
+      "suggestion": "cố gắng tìm ra mấu chốt nằm ở đâu."
+    },
+    "12": {
+      "issue": "Dịch thô và sót từ '龙象虎豹鹏' (Long Tượng Hổ Bào Bằng).",
+      "suggestion": "Năm vị tăng nhân Long Tượng Hổ Bào Bằng..."
+    },
+    "15": {
+      "issue": "Cụm 'tác thế thái của thiên địa' nghe lợm cợm cấu trúc Hán.",
+      "suggestion": "lấy một loại pháp lý và xu thế của thiên địa..."
+    },
+    "17": {
+      "issue": "Tên võ công '独孤' dịch rời rạc thành 'Độc Cô', nhưng đoạn trước đã quen thuộc. Tuy nhiên cụm 'Nâng cao phẩm giai Độc Cô' chưa mượt.",
+      "suggestion": "Nâng cao phẩm giai kiếm pháp Độc Cô, lúc này mới dần có phương hướng..."
+    },
+    "23": {
+      "issue": "Dịch cấu trúc '手起刀落，似抽打似劈砍' hơi thô.",
+      "suggestion": "chợt tay nâng đao hạ, tựa như quất như chém."
+    },
+    "25": {
+      "issue": "Lỗi dịch sót và lạm dụng từ: 'mà ngươi chỉ hiểu sơ lược' và 'người hành đạo không phải là người thiện lành'. CN: '自身悟得皮毛... 道之人可不是善男信女'.",
+      "suggestion": "mà bản thân chỉ lĩnh hội được chút da lông... những kẻ đi trên con đường này không phải kẻ thiện lương gì."
+    },
+    "26": {
+      "issue": "Lỗi dịch sai '神宵九灭' (Thần Tiêu Cửu Diệt) thành 'Thần Tiêu Cửu Tịch'.",
+      "suggestion": "...dù sao Thần Tiêu Cửu Diệt từ thời trung cổ đã thất truyền..."
+    },
+    "27": {
+      "issue": "Lỗi dịch thô cụm '银白电光大亮' và '虬结雷龙'.",
+      "suggestion": "Ngân quang lóe sáng rực rỡ, theo trường đao bổ xuống như thiên phạt mà phun trào, đao kình quấn quýt lấy nhau, như hóa thành một con lôi long cuộn khúc, hung mãnh bổ về phía năm vị tăng nhân."
+    },
+    "30": {
+      "issue": "Cụm 'Cảm giác trầm mặc áp bức lòng người' chưa chuẩn từ '沉闷' (trầm muộn - ngột ngạt/trầm áp).",
+      "suggestion": "Cảm giác ngột ngạt đè nén lòng người..."
+    },
+    "31": {
+      "issue": "Lỗi ngữ pháp tiếng Việt: 'năm sư thợ rải sâu những vết dao'.",
+      "suggestion": "đất đá giữa Mạnh Kỳ và năm vị tăng xuất hiện những vết dao sâu hoắm, nhanh chóng lan rộng về phía họ."
+    },
+    "32": {
+      "issue": "Dùng từ 'sư' cụt lủn cho '五僧' (ngũ tăng).",
+      "suggestion": "Đối mặt với 'Thiên Phạt', năm vị tăng nhân không dám chậm trễ..."
+    },
+    "34": {
+      "issue": "Lỗi phiên âm Hán Việt không cần thiết: 'hạo hạo đặng đặng' (浩浩荡荡 - hạo hạo đãng đãng).",
+      "suggestion": "Lôi quang đại tác, thiên phạt cuối cùng đã tới, cuồn cuộn cuồn cuộn, hủy diệt tất cả."
+    },
+    "35": {
+      "issue": "Dịch thiếu từ '清净禅意' (Thanh tịnh thiền ý).",
+      "suggestion": "Uy lực của thiên phạt vô cùng đáng sợ, thanh tịnh thiền ý bị suy giảm rất nhiều, vẫn liên tục sinh sôi lan rộng để chống lại nó."
+    },
+    "38": {
+      "issue": "Lỗi lậm cấu trúc Hán và dịch sai thành ngữ '如臂如指' (như tý như chỉ - như tay với ngón, chỉ sự sai khiến linh hoạt). Bản dịch viết 'như tứ như chỉ' là sai.",
+      "suggestion": "Cầu nguyện vang vọng, tán tụng vang vọng, tụng kinh vang vọng, Phật hiệu vang vọng, tiếng nào tiếng nấy lọt vào tai; ý thanh tịnh, ý siêu thoát, ý độ nhân, ý xả thân, các loại ý chí hiển hiện bên ngoài, đại Phật ngồi ngay ngắn ở chính giữa, năm vị tăng nhân phối hợp linh hoạt như tay sai khiến ngón!"
+    },
+    "39": {
+      "issue": "Lỗi lậm cấu trúc Hán 'là mượn hương hỏa nguyện lực chi liên thủ chi pháp'.",
+      "suggestion": "Hóa ra là thế, đây là pháp môn liên thủ mượn nhờ hương hỏa nguyện lực!"
+    },
+    "40": {
+      "issue": "Dịch sai và thô nghĩa đoạn 'địa thanh', 'khí thật', 'như trong thân'",
+      "suggestion": "Sửa thành: 'tịnh thổ', 'chân khí', 'như ở trong cơ thể'"
+    },
+    "43": {
+      "issue": "Lỗi lọt pinyin/Hán Việt bừa bãi: 'khoáng khiếu', 'bất trảm ngũ tăng bất luận nhất nhân, phản đạo kua kích trường không'",
+      "suggestion": "Sửa thành: 'hét lớn một tiếng. Trường đao chém lại, không chém bất kỳ ai trong năm vị tăng, ngược lại tung mình vượt không trung!'"
+    },
+    "44": {
+      "issue": "Lỗi giữ nguyên văn Hán: 'không không đống đống', 'khả Hoa Nghiêm Thần Tăng mặt trên nụ cười ngưng kết, biểu tình ngũ tăng...', 'tề tề tập hướng'",
+      "suggestion": "Sửa thành: 'Trường đao hướng tới, trống không một vật, nhưng nụ cười trên mặt Hoa Nghiêm Thần Tăng ngưng tụ, biểu cảm của năm vị tăng lần đầu xuất hiện biến hóa, hoặc chưởng hoặc quyền, hoặc chỉ hoặc trảo, đồng loạt tấn công thân thể Mạnh Kỳ.'"
+    },
+    "45": {
+      "issue": "Lỗi Hán Việt thô và sai chính tả: 'tâm đê', 'tằng hận', 'oán biệt lý'",
+      "suggestion": "Sửa thành: 'từ đáy lòng, sinh lão bệnh tử khổ, căm hận, oán hận biệt ly!'"
+    },
+    "48": {
+      "issue": "Lỗi gõ sai chính tả và cấu trúc Hán: 'na ta tiện tặc nặc nhập', 'khúc ngươi Phật kinh. Huại ngươi danh thanh'",
+      "suggestion": "Sửa thành: 'thì ta đành mượn cõi này hòa nhập Phật môn, mặc cà sa của ngươi, ngâm kinh Phật của ngươi. Phủ nhận danh tiếng của ngươi'"
+    },
+    "49": {
+      "issue": "Lỗi lộn xộn từ vựng: 'Huyễn hư Phật Tồ mặt hàm từ bi. Vọng như ma đao quang, hốt nhi nhãn giác thùy lệ, quang mang quý tán.'",
+      "suggestion": "Sửa thành: 'Phật Đà hư ảo mặt đượm từ bi. Nhìn đao quang tựa ma quỷ, bỗng khóe mắt rướm lệ, quang mang tan rã.'"
+    },
+    "51": {
+      "issue": "Lỗi dịch thô: 'khí thật lại khó mà chảy trong thân như xả ý nguyện'",
+      "suggestion": "Sửa thành: 'chân khí khó mà lưu chuyển như ý trong cơ thể như trước'"
+    },
+    "52": {
+      "issue": "Lỗi dịch Hán Việt thô: 'Tráp cơ hội, Mạnh Kỳ bán không chuyển chiết, tị khai công kích'",
+      "suggestion": "Sửa thành: 'Nắm bắt cơ hội, Mạnh Kỳ lượn giữa không trung, né tránh đòn công kích'"
+    },
+    "53": {
+      "issue": "Lỗi dịch thô: 'sắc diện ngưng trọng', 'tì tì tác hưởng', 'đái tráo viên trợ'",
+      "suggestion": "Sửa thành: 'sắc mặt ngưng trọng, năm ngón tay siết chặt, kình lực réo rắt, nửa là dẫn dắt, nửa là tiêu giải, nghênh đón đao thế bá đạo này, chờ đợi cứu viện.'"
+    },
+    "54": {
+      "issue": "Lỗi giữ nguyên văn Trung Quốc chưa dịch thoát ý: 'Chỉ yếu độ quá nhãn tiền nan quan, tiện năng tái lần liên thủ.'",
+      "suggestion": "Sửa thành: 'Chỉ cần vượt qua cửa ải trước mắt, bọn họ lại có thể hợp thủ.'"
+    },
+    "55": {
+      "issue": "Lỗi dịch thô: 'nã hoàn toàn vô lực'",
+      "suggestion": "Sửa thành: 'hoàn toàn không có lực lượng'"
+    },
+    "56": {
+      "issue": "Lỗi dịch thô: 'cưỡng hành tặc lực, mãnh đích tật thối'",
+      "suggestion": "Sửa thành: 'cưỡng ép mượn lực, mạnh mẽ lùi nhanh'"
+    },
+    "57": {
+      "issue": "Lỗi dịch thô: 'bàn lâm chí đỉnh phong, hoàn tặc Long Đại Sư chi lực, khí lưu sa tạ, đao tiền tị hữu xoáy'",
+      "suggestion": "Sửa thành: 'leo lên đỉnh phong, lại mượn cả lực lượng của Long đại sư, nặng tựa núi non, khí lưu sụp đổ, tiếng sấm nổ vang, trước mũi đao như có dòng xoáy'"
+    },
+    "59": {
+      "issue": "Lỗi dịch thô: 'Chưởng tị khai phong mang... như long tị tượng'",
+      "suggestion": "Sửa thành: 'Bàn tay tránh mũi nhọn, va chạm với đao, Tượng đại sư chỉ thấy đao thế trầm trọng, lực đạo khó đương, đối phương mạnh như rồng như voi!'"
+    },
+    "65": {
+      "issue": "Lỗi dịch thô: 'Ngài nhìn chằm chằm, thấy Mạnh Kỳ trái tay duỗi ra... phong ấn lại đạo'",
+      "suggestion": "Sửa thành: 'Hắn trừng mắt nhìn, thấy Mạnh Kỳ vươn tay trái, năm ngón tay liên tục búng ra, kình chỉ vô hình đánh trúng thân thể hắn, phong tỏa huy đạo.'"
+    },
+    "69": {
+      "issue": "Lỗi dịch thô: 'lưỡi bắn xuân lôi'",
+      "suggestion": "Sửa thành: 'hét lớn một tiếng như sấm mùa xuân:'"
+    },
+    "72": {
+      "issue": "Lỗi dịch thô: 'đao bối'",
+      "suggestion": "Sửa thành: 'sống đao'"
+    },
+    "75": {
+      "issue": "Lỗi dịch thô: 'biến nhỏ trời đất'",
+      "suggestion": "Sửa thành: 'trời đất đổi dời'"
+    },
+    "81": {
+      "issue": "Cụm 'giọng ngâm nga' không phù hợp với từ '笑吟吟' (tiêu biểu cho nụ cười tươi tắn, dị dàng, mắt híp lại cười).",
+      "suggestion": "Giang Chỉ Vi mỉm cười nói: “Mười bảy chiêu.”"
+    }
+  }
+}

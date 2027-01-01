@@ -1,0 +1,73 @@
+{
+  "id": 421,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "11": {
+      "issue": "Dư thừa đoạn link quảng cáo lọt vào bản dịch: '长风文学()'",
+      "suggestion": "Xóa bỏ đoạn '长风文学()'."
+    },
+    "12": {
+      "issue": "Dịch sai cụm '丢人现眼' (mất mặt, bôi mặt ăn vỉ/làm trò cười) thành 'làm xấu hổ hiện mắt'",
+      "suggestion": "Sửa thành: 'để khỏi mất mặt' hoặc 'cho đỡ mất mặt'."
+    },
+    "19": {
+      "issue": "Cụm '虚弱上涌' dịch thô 'sự suy yếu của Mạnh Kỳ dâng lên'",
+      "suggestion": "Sửa thành: 'cảm giác suy yếu trào lên' hoặc 'cơn suy yếu ập tới'."
+    },
+    "25": {
+      "issue": "Dịch thô và sai cụm '仿狼王旧事' (noi theo vết xe đổ/việc cũ của Lang Vương) thành '仿狼王旧事'",
+      "suggestion": "Sửa 'noi theo chuyện cũ của Lang Vương' thành 'tái hiện chuyện cũ của Lang Vương'."
+    },
+    "28": {
+      "issue": "Dịch câu '事不过三，下一次就是你生命的终点！' cứng nhắc, sai thành 'Sự không qua ba...'",
+      "suggestion": "Sửa thành: 'Quá tam ba bận, lần tới chính là tận số của ngươi!'"
+    },
+    "35": {
+      "issue": "Dịch lỗi chức vụ '银章捕头钱楷' thành 'ngân chương bắt đầu Tiền Khải'",
+      "suggestion": "Sửa thành: 'Ngân chương bộ đầu Tiền Khải'."
+    },
+    "43": {
+      "issue": "Dùng sai từ ‘kiêm trình’ (兼程 - đi gấp ngày đêm) khiến câu văn cứng và lậm cấu trúc Hán ngữ.",
+      "suggestion": "Nàng cùng Hồng Tiềm còn chưa qua Thiên Tú Hà, đã cảm giác được sự tình ở Yên Vũ Sơn, bèn quay đầu lại kiểm tra, đợi phát hiện Hưng Vân Trang có dị tượng Thiên Đả Ngũ Lôi Oanh, liền hiểu Mạnh Kỳ bị tập kích, trong lòng lo lắng, vội vã chạy đến cứu viện, có Hồng Tiềm tương trợ, cũng chẳng phí bao nhiêu công sức."
+    },
+    "44": {
+      "issue": "Từ ‘từ dung’ không phù hợp trong văn cảnh miêu tả phong thái rời đi bình thản.",
+      "suggestion": "Quan sát kỹ lưỡng nơi giao thủ, nàng hơi thở phào nhẹ nhõm, vì không có dấu hiệu Mạnh Kỳ tử vong, hắn dường như là thong thả rời đi..."
+    },
+    "47": {
+      "issue": "Dịch nhầm '郢城郡' (Dĩnh Thành quận) thành 'quận huyện Vĩnh Thành'.",
+      "suggestion": "Trong nha môn Dĩnh Thành quận của Lục Phiến Môn, hoạn quan Uý Cao căng thẳng nhìn Tiền Khải cùng Hoa Nghiêm giúp Thái tử trị thương."
+    },
+    "50": {
+      "issue": "Lỗi dùng từ 'hậu sợ' (sợ hãi sau khi sự việc đã qua), không tự nhiên trong tiếng Việt.",
+      "suggestion": "Triệu Khiêm sắc mặt tái nhợt, nhưng không hề sợ hãi, cũng không hề bạo nộ."
+    },
+    "59": {
+      "issue": "Cụm 'bối hương thơm mềm ng玉' sai chính tả (để nguyên chữ Hán lọt vào hoặc dịch sai '温香软玉' - ôn hương nhuyễn ngọc).",
+      "suggestion": "Nằm trong ôn hương nhuyễn ngọc, nhìn tấm rèm thêu hình ảnh thiên nữ rải hoa, Mạnh Kỳ cảm nhận được những ngón tay tinh tế đang xoa nhẹ hai bên thái dương, làm dịu cơn đau do tinh thần trống rỗng và Xả Thân Quyết phản phệ gây ra."
+    },
+    "60": {
+      "issue": "Từ 'Thiếp gia' (chữ Hán 相公 - xưng hô chồng là 'tướng công', không phải 'thiếp gia') bị dịch sai.",
+      "suggestion": "“Tướng công, như vậy có thấy dễ chịu hơn không?” Cố Tiểu Tang khoanh chân ngồi, để Mạnh Kỳ tựa nửa người vào nàng, y như hầu hạ lão gia, giúp hắn ấn huyệt thái dương."
+    },
+    "69": {
+      "issue": "Lỗi dịch tên riêng triều đại và giáo phái: '康朝' là triều đại Khang chứ không phải Khương; '罗教' là La Giáo chứ không phải giáo phái Lạc; '素女道' bị dịch thành 'Đường Tố Nữ' (Tố Nữ Đạo).",
+      "suggestion": "Cố Tiểu Tang nói như đang trò chuyện: “Thời kỳ cuối của triều Khang, Ai Đế hợp tác nhiều với La Giáo, vì vậy chúng ta biết không ít bí mật, chẳng hạn như một số con trai có tiềm năng của họ Hàn đã được đưa vào Diệt Thiên Môn và Tố Nữ Đạo trước khi thành phố sụp đổ; do đó, chúng ta nghi ngờ ‘Ma Sư’ Hàn Quảng của Diệt Thiên Môn chính là tàn dư triều Khang.”"
+    },
+    "78": {
+      "issue": "Dùng sai đại từ 'thiếp gia' do ảnh hưởng từ lỗi ở câu 60.",
+      "suggestion": "Cửa xe mở ra, rèm được vén lên, một đại hán cao lớn, râu ria xồm xoàm thò đầu vào, ung dung cười: “Tiểu nương tử, ta muốn mượn tướng công của ngươi dùng một chút.”"
+    },
+    "82": {
+      "issue": "Cụm 'thiếp thân công phu' dịch sai nghĩa từ '相公' (phu quân/chồng). Cố Tiểu Tang gọi Mạnh Kỳ là '相公' (ông xã/chồng của thiếp).",
+      "suggestion": "Chỉ là không biết tiền bối muốn phu quân của thiếp thân làm gì, thiếp thân sẽ lo lắng."
+    },
+    "83": {
+      "issue": "Lậm Hán ngữ: 'Đặt tâm' và 'tề vân giá vụ' chưa thuần Việt.",
+      "suggestion": "“Yên tâm, ta nói không có nguy hiểm, thì chắc chắn không có nguy hiểm.” Đại hán râu quai nón đưa tay một trảo, Mạnh Kỳ liền như bay lượn trên mây, theo hắn đi mất."
+    }
+  }
+}

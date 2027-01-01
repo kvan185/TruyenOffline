@@ -1,0 +1,41 @@
+{
+  "id": 383,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'cam liệt' (甘冽) thuần Hán Việt khó hiểu trong ngữ cảnh tiếng Việt hiện đại.",
+      "suggestion": "ngọt mát"
+    },
+    "7": {
+      "issue": "Cụm 'cao ốc kiến linh' là dịch thô từ '高屋建瓴' (cao ốc kiến linh nghĩa là đứng trên cao đổ nước xuống, ý chỉ thế áp đảo, dễ dàng).",
+      "suggestion": "dễ như trở bàn tay / thuận buồm xuôi gió"
+    },
+    "15": {
+      "issue": "Câu 'thở hít tự nhiên ngậm lại, vì dưới gốc cây ngồi tĩnh lặng Đạo sư Thanh Nguyên...' lủng củng, lậm cấu trúc Hán.",
+      "suggestion": "nàng vô thức nín thở, bởi vì Đạo sư Thanh Nguyên đang ngồi tĩnh tọa dưới gốc cây..."
+    },
+    "16": {
+      "issue": "Đại từ 'ta' (viết dưới góc nhìn ngôi thứ ba của Hoàng Phủ Phi) bị sai, phải là 'nàng'.",
+      "suggestion": "đã khuếch tán tới cảm xúc và giác quan của nàng."
+    },
+    "17": {
+      "issue": "Đại từ 'ta' chưa chuẩn xác với ngôi kể.",
+      "suggestion": "\"Đạo trưởng, ta đến rồi.\" Sau khi định thần lại, Hoàng Phủ Phi hành lễ nửa thầy..."
+    },
+    "18": {
+      "issue": "Cụm 'cho ăn chiêu thức' dịch nghĩa đen từ '喂招' (vịêu - luyện tập cùng nhau, đỡ đòn cho người khác luyện tập).",
+      "suggestion": "luyện tập cùng nhau"
+    },
+    "35": {
+      "issue": "Cụm 'hãy tốt thể ngộ' sai ngữ pháp tiếng Việt.",
+      "suggestion": "hãy lĩnh hội cho kỹ"
+    },
+    "52": {
+      "issue": "Đại từ xung đột ngôi xưng (ông ấy - ta)",
+      "suggestion": "nhờ ngài ấy cứu mẫu thân và ta"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 388,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Dịch chưa thoát nghĩa '蜚短流长' (lời đồn đại thị phi) và '艳羡' (ngưỡng mộ/ghen tị). Chữ 'diễm tẫn' không hợp ngữ cảnh.",
+      "suggestion": "Lữ Kiến khổ cười, hơi trầm ngâm rồi nói: “Nếu nói điểm khác biệt so với trước, thực ra có một điểm, Kim Ly vốn vụng về lời nói, không quan tâm chuyện thị phi ngắn dài, toàn tâm toàn ý đều ở khổ tu ma luyện, nhưng ngày đó hắn hiếm hoi đề cập đến những hiệp lữ nổi tiếng trên giang hồ, dường như khá ngưỡng mộ, bị ta chế giễu một trận..."
+    },
+    "21": {
+      "issue": "Lỗi dịch tên gia tộc '金家' thành 'Gia Kim', và '九窍' (Cửu Khiếu) thành 'Cửu Khẩu'.",
+      "suggestion": "“Người nhà họ Kim cư nhiên phái cao thủ hạng này đến? Hừ, trước khi Kim Ly thất tung, muốn cầu nhà họ Kim coi trọng mà không được, mãi đến Cửu Khiếu mới miễn cưỡng được nhìn cao một chút..."
+    },
+    "22": {
+      "issue": "Dịch sai '书箧' (thư khiếp / hộp đựng sách) thành 'sách thiếp'.",
+      "suggestion": "..., nơi đó đặt một chiếc hộp đựng sách dùng cho nho sinh, trên phủ một tấm vải xanh..."
+    },
+    "25": {
+      "issue": "Dịch '成熟儒雅之辈' thành 'bậc trưởng lão thanh nhã' là chưa chuẩn xác, nên là người/bậc phong nhã, thành thục.",
+      "suggestion": "..., trước đó là bậc phong nhã điềm đạm, giờ thì thanh y phong lưu, tràn đầy sinh khí và thư hương, bước lớn hướng ra ngoài rừng."
+    },
+    "51": {
+      "issue": "Cụm từ '九窍' trong võ hiệp Tiên Hiệp dịch là Cửu Khiếu, bị dịch nhầm thành Cửu Hào.",
+      "suggestion": "đạt đến Cửu Khiếu"
+    },
+    "53": {
+      "issue": "Cụm từ '哼著小曲' dịch là 'huýt sáo bài hát nhỏ' nghe hơi văn nói hiện đại và cứng nhắc.",
+      "suggestion": "vừa huýt sáo vừa điệu hát nhỏ"
+    }
+  }
+}

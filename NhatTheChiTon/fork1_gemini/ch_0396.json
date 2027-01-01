@@ -1,0 +1,21 @@
+{
+  "id": 396,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "14": {
+      "issue": "Dịch sai từ '年货' (hàng Tết/đồ Tết) thành 'hàng năm'",
+      "suggestion": "mua sắm đồ Tết và xem đèn đoán câu đố"
+    },
+    "17": {
+      "issue": "Dịch cứng cấu trúc '南下几月' (xuống phía Nam mấy tháng)",
+      "suggestion": "Nàng xuống phía Nam vài tháng"
+    },
+    "39": {
+      "issue": "Dùng từ hiện đại 'top sáu' trong văn võ hiệp",
+      "suggestion": "top sáu -> top sáu đổi thành tốp sáu hoặc sáu vị trí đầu"
+    }
+  }
+}

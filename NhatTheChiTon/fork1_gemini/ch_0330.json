@@ -1,0 +1,141 @@
+{
+  "id": 330,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 33,
+  "flagged": {
+    "1": {
+      "issue": "Dịch cụm '刀光细密，灼烧著每一寸' thành 'đao quang mật độ, cháy xém từng tấc' là chưa chuẩn, cấu trúc tiếng Việt lủng củng.",
+      "suggestion": "Đao quang dày đặc, 'cháy xém' từng tấc."
+    },
+    "4": {
+      "issue": "Lỗi nhảy ngôi đại từ 'Hắn Mạnh Kỳ', và dịch '撑起衣物' thành 'nâng lên áo', '暗金流转' thành 'ánh vàng âm ấp luân chuyển' rất cứng nghĩa.",
+      "suggestion": "Mạnh Kỳ gồng mình căng phồng y phục, sắc vàng mờ ảo lưu chuyển, đã là toàn lực thi triển."
+    },
+    "6": {
+      "issue": "Dịch nhầm tên '易松' (Dịch Tùng) thành 'Diễm Tùng', cụm '灌入...耳中' thành 'chảy vào tai', '随着刀光' nhầm thành 'cùng với ánh kiếm' (đang là đao), '青石出现了焦黑' thành 'đá xanh xuất hiện đen cháy'.",
+      "suggestion": "Tiếng hét giận dữ vang dội từ xa, lọt vào tai Phương Bạch và Dịch Tùng cùng những người khác; trước mắt họ lửa rơi như mưa, theo đao quang từ bốn phía càn quét về phía Mạnh Kỳ, đá xanh sém đen, các hàng quán ven đường bốc khói xanh ngút ngút, hệt như cảnh tượng hỏa hoạn."
+    },
+    "7": {
+      "issue": "Dịch '随着长刀的高速斩击' thành 'theo đao cao tốc trảm kích' nghe đậm chất convert, '让气流尽数往它坍缩' thành 'khiến khí lưu toàn bộ co lại về nó' chưa mượt.",
+      "suggestion": "Trong ngọn lửa đỏ rực, theo nhát chém tốc độ cao của thanh đao, từng đạo tử điện tụ lại, áp bách tầng tầng, hóa thành một còn giao long, khiến luồng khí xung quanh cuồn cuộn sụp đổ hút về phía nó, liên đới cả ngọn lửa cũng bị cuốn theo."
+    },
+    "8": {
+      "issue": "Dịch '美不胜收' thành 'mỹ bất năng thu' là giữ nguyên âm Hán Việt thô thiển.",
+      "suggestion": "Tử sắc chói lọi, xích hồng rực rỡ, song đao va chạm tựa pháo hoa rực rỡ, đẹp đến nao lòng, thắp sáng cả buổi chiều tối và xua tan bóng đêm u ám."
+    },
+    "9": {
+      "issue": "Dịch '从头便沟通外天地，亦没有天人交感的境界' thoát nghĩa và cứng nhắc.",
+      "suggestion": "Không dựa vào bảo binh, không dùng công pháp đặc thù, từ đầu chưa hề câu thông ngoại thiên địa, cũng chẳng có cảnh giới thiên nhân giao感, thế nhưng hai bên giao chiến chỉ dựa vào chiêu thức ngoại cảnh đã diễn hóa ra khung cảnh chiến đấu gần như thần ma, chẳng khác nào phàm tục..."
+    },
+    "12": {
+      "issue": "Dịch '岁月' thành 'Tuổi Tháng' là sai tên binh khí/chiêu thức (phải giữ nguyên hoặc dịch thoáng, nhưng ở đây '岁月' là tên chiêu thức/đao của Thanh Dư).",
+      "suggestion": "Tử điện cuồng long nuốt chửng biển lửa, hóa thành vô số tiểu xà bay lượn đầy trời, tạo thành một mảnh sắc tím chói lọi, còn 'Tuổi Tháng' thì bị 'Thiên Chi Thương' chính xác chặn lại."
+    },
+    "13": {
+      "issue": "Ngắt câu cụt lủn '...với hỏa vũ tử điện rơi lả tả. Tựa như có một khoảnh khắc đông cứng.'",
+      "suggestion": "...tạo thành sự tương phản rõ rệt với cơn mưa hỏa vũ và tử điện đang rơi lả tả, tựa như có một khoảnh khắc ngưng trệ."
+    },
+    "14": {
+      "issue": "Dịch '金铁交鸣之声回荡中' thành 'Trong tiếng kim giao minh vang vọng' (kim giao minh là sai chính tả/từ Hán Việt lởm khởm).",
+      "suggestion": "Trong tiếng kim thiết giao vang vọng, Mạnh Kỳ lại gầm lên một tiếng:"
+    },
+    "16": {
+      "issue": "Dịch '皮肤泛著暗金' thành 'da dẻ lộ ra ám kim', '难与个中翘楚“玄功”加金钟罩媲美' dịch thành 'khó mà sánh được với kiệt tác trong đó là Huyền Công cộng thêm Kim Chung Tráo' rất lủng củng.",
+      "suggestion": "Dưới bộ hắc y, từng khối cơ bắp cuồn cuộn phồng lên, làn da lấp lánh ánh kim. Nếu bàn về sức mạnh, 《Thiên Đế Ngọc Sách》 dù có mạnh mẽ đến đâu, cũng khó lòng sánh được với tuyệt nghệ hàng đầu là 'Huyền Công' kết hợp cùng Kim Chung Tráo, vả lại cả hai đều mới chỉ bước đầu điều hòa nội thiên địa ở tầng thất khiếu."
+    },
+    "18": {
+      "issue": "Dịch '岁月' thành 'Tuổi Tháng'.",
+      "suggestion": "'Tuế Nguyệt' bị chém rách một tấc sinh sống!"
+    },
+    "19": {
+      "issue": "Câu dài dòng, lủng củng: 'Chính là khe hở một tấc này, không biết từ lúc nào xuất hiện ở tay trái Mạnh Kỳ, Tử Ngọ tỏa ra kiếm quang huy hoàng lộng lẫy...'",
+      "suggestion": "Đúng ngay khe hở một tấc ấy, thanh Tử Ngọ ở tay trái Mạnh Kỳ lóe lên từ lúc nào, bùng nổ kiếm quang huy hoàng chói lọi, với tư thế cô ngạo đâm thẳng về phía Thanh Dư."
+    },
+    "22": {
+      "issue": "Câu gốc '元神仿佛被剑意遥遥刺了一下' nghĩa là nguyên thần bị kiếm ý từ xa đâm một nhát, dịch là 'đâm xuyên qua' là quá nặng so với từ '了一下'.",
+      "suggestion": "Thanh Dư đột nhiên đau nhói giữa mày, nguyên thần dường như bị kiếm ý từ xa đâm nhói một cái, đành phải triển khai đao thế, không thể không biến, không thể không thủ!"
+    },
+    "24": {
+      "issue": "Cụm '岁月' (Tuổi Tháng) ở đây là tên chiêu thức/vũ khí, dịch thuần Việt là 'Tuổi Tháng' nghe lủng củng và mất chất kiếm hiệp.",
+      "suggestion": "\"Tuổi Tháng\" gấp rút vòng tròn... -> Giữ nguyên hoặc dịch thoát nghĩa hơn tùy bối cảnh, nhưng vì là tên đao pháp có thể để 'Tuế Nguyệt' hoặc 'Tuổi Tháng' tùy ý, tuy nhiên 'gấp rút vòng tròn' cấu trúc chưa mượt."
+    },
+    "31": {
+      "issue": "Thiếu tân ngữ hoặc động từ: '让斩出了' -> 'khiến hắn vung ra'. Câu tiếng Việt 'Đây là duy nhất suy nghĩ' trật tự từ ngược.",
+      "suggestion": "Đây là ý nghĩ duy nhất nảy sinh trong lòng Mạnh Kỳ, bản năng chiến đấu khiến hắn vung ra \"Thiên Chi Thương\" bằng tay phải!"
+    },
+    "35": {
+      "issue": "Lỗi chính tả: 'Khói tức' (phải là 'Khí tức' hoặc 'Luồng khí').",
+      "suggestion": "Khí tức này xông thẳng lên chín tầng trời..."
+    },
+    "37": {
+      "issue": "CN dùng '刀光' (Đao quang), VI dịch là 'Ánh kiếm'. Đao và kiếm khác nhau.",
+      "suggestion": "Đao quang tiêu sơ (hoặc: Ánh đao hiu hắt), nơi đi qua..."
+    },
+    "41": {
+      "issue": "Dịch cụm '脑海嗡嗡作响' thành 'trong đầu kêu rì rầm' chưa tự nhiên, '元神震荡' dịch là 'nguyên thần rung chuyển' ổn nhưng '再受反噬' dịch là 'lại bị phản kích' chưa sát nghĩa phản phệ/phản sức mạnh công kích. '化成血舞弥漫眼前' dịch 'hoá thành điệu múa máu lan tỏa trước mắt' là sai nghĩa '血舞' (huyết vũ/sương máu).",
+      "suggestion": "trong đầu ong ong vang lên, tinh thần đã khô kiệt nay lại chịu phản phệ, nguyên thần chấn động, suýt nữa cầm không vững đao kiếm, một ngụm máu tươi phun ra, hóa thành sương máu mờ mịt trước mắt."
+    },
+    "44": {
+      "issue": "'变招迟缓' dịch là 'biến chiêu trì hoãn' là cứng nhắc, '眼角等多是鲜血' dịch 'khóe mắt và nhiều nơi khác đều chảy máu' lủng củng.",
+      "suggestion": "biến chiêu trì trệ, sự liên kết của đòn tấn công có chút ngưng trệ, khóe mắt và những chỗ khác đều là máu tươi, do mao mạch nhỏ vỡ ra."
+    },
+    "45": {
+      "issue": "'长发劈落' (tóc dài xõa xuống/bật tung ra) dịch là 'tóc dài xõa xuống' chưa đúng nghĩa '劈落' (táp xuống/xõa tung).",
+      "suggestion": "Mạnh Kỳ trước mặt hắn cũng thất khiếu rướm máu, búi tóc bị đánh tung, tóc dài xõa xuống, mang theo vài phần dữ tợn."
+    },
+    "46": {
+      "issue": "'强提一口气' dịch là 'gượng gượng một hơi' lặp từ và không mượt.",
+      "suggestion": "Nhưng Mạnh Kỳ gắng gượng nén một hơi, dựa vào chân khí hồi phục nhờ Bất Tử Ấn Pháp mà chém ra một đao."
+    },
+    "48": {
+      "issue": "'催动' dịch là 'kích động' không phù hợp ngữ cảnh công pháp/chiêu thức võ hiệp.",
+      "suggestion": "trừ phi hắn thôi động Xả Thân Quyết..."
+    },
+    "50": {
+      "issue": "Câu '若光比力量' bị dịch sai nghĩa chữ '光' (chỉ, nếu chỉ tính/so...)",
+      "suggestion": "Tuế Nguyệt quét ngang, nếu chỉ so về sức mạnh, rõ ràng Mạnh Kỳ mạnh hơn!"
+    },
+    "51": {
+      "issue": "'承让' trong võ hiệp thường dịch là 'nhường nhịn' hoặc 'nhường chiêu'.",
+      "suggestion": "Mạnh Kỳ thu đao vào vỏ, chắp tay cười nói: “Nhường nhường.”"
+    },
+    "53": {
+      "issue": "'流淌著少许鲜血' dịch 'chảy một ít máu tươi' nghe hơi văn xuôi hiện đại.",
+      "suggestion": "Trên mặt hắn rớm vài giọt máu tươi, vừa trông có vẻ dữ tợn, lại vừa khiến người ta cảm thấy hào phóng khoáng đạt."
+    },
+    "55": {
+      "issue": "'痛快' trong ngữ cảnh này dịch là 'Sảng khoái' hợp hơn 'Thỏa mái'.",
+      "suggestion": "“Sảng khoái! Không uổng công chuyến đi này!”"
+    },
+    "59": {
+      "issue": "'赢得有点侥幸' lặp cấu trúc với câu trước, '紫雷劲' dịch 'sức mạnh sấm tím' chưa hay bằng 'tử lôi kình'.",
+      "suggestion": "Trận giao thủ vừa rồi, bản thân thắng có chút may mắn, nếu không phải sớm có ý định kể “câu chuyện” cho tiểu đạo sĩ nghe và che giấu “Cuồng Lôi Chấn Cửu Tiêu”, âm thầm lưu lại rất nhiều tử lôi kình, e rằng không thể lật ngược thế chủ động."
+    },
+    "60": {
+      "issue": "Dịch sai tên chiêu thức '火皇焚乾坤' thành Hỏa Hoàng Phàm Càn Khôn, chữ 焚 (phần: đốt cháy) bị dịch thành Phàm.",
+      "suggestion": "Hỏa Hoàng Phần Càn Khôn"
+    },
+    "64": {
+      "issue": "Dịch sai tên riêng '易松' (Dịch Tùng) thành Diễm Tùng, và thừa từ 'cùng người' (và những người khác).",
+      "suggestion": "Ở quán rượu, Phương Bạch và Dịch Tùng cùng những người khác đã nhìn đến mức không nói nên lời..."
+    },
+    "67": {
+      "issue": "Lỗi ngữ pháp đoạn 'khả năng kiểm soát của mình đối với Thanh Dư', nguyên văn là kiểm soát đòn đánh đối với Thanh Dư hoặc lực đánh.",
+      "suggestion": "Mạnh Kỳ nhìn quanh bốn phía, tỏ ra hài lòng với khả năng kiểm soát lực đạo giữa mình và Thanh Dư..."
+    },
+    "68": {
+      "issue": "Dịch sai '捕头' (bộ đầu/đội trưởng bộ khoái) thành 'nha đầu' (con hầu gái), và gọi nhầm '苏公子' thành 'Sư huynh Tô'.",
+      "suggestion": "Đúng lúc ấy, một tên bộ đầu tiến lại gần: “Tô công tử dừng bước.”"
+    },
+    "69": {
+      "issue": "Dịch sai '捕头' thành 'nha đầu'.",
+      "suggestion": "Với thân phận bộ đầu, hắn đã nhận ra “Cuồng Đao” từ cuộc giao thủ vừa rồi."
+    },
+    "71": {
+      "issue": "Dịch sai '捕头' thành 'nha đầu', dịch sai '长川知事捕头' (Bộ đầu nha môn huyện Trường Xuyên) thành 'nha đầu của tri sự trường xuyên', dịch sai '苏公子' thành 'Sư huynh Tô'.",
+      "suggestion": "Bộ đầu thi lễ: “Tại hạ là An Dư, bất tài giữ chức bộ đầu huyện Trường Xuyên. Tô công tử các ngươi tỉ thí võ nghệ là chuyện tốt, nhưng đã làm hỏng đường cái, tổn hại sinh kế của bách tính, lẽ nào không cần bồi thường sao? Tô công tử hiệp can nghĩa đảm, tin rằng sẽ không để bách tính vì thế mà chịu đói rét.”"
+    }
+  }
+}

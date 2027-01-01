@@ -1,0 +1,49 @@
+{
+  "id": 418,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Hồng Kiềm chưa chuẩn xác theo âm Hán Việt của 洪潜",
+      "suggestion": "Hồng Tiềm"
+    },
+    "11": {
+      "issue": "Uý Cao lệch âm với 魏高 (Ngụy Cao)",
+      "suggestion": "Ngụy Cao"
+    },
+    "26": {
+      "issue": "Hồng Thiêm chưa chuẩn xác theo âm Hán Việt của 洪潜",
+      "suggestion": "Hồng Tiềm"
+    },
+    "32": {
+      "issue": "Vương Nhụy Chi chưa chuẩn xác theo âm Hán Việt của 王锐之",
+      "suggestion": "Vương Duệ Chi"
+    },
+    "34": {
+      "issue": "Phùng Cao chưa chuẩn xác theo âm Hán Việt của 魏高/冯高",
+      "suggestion": "Ngụy Cao"
+    },
+    "52": {
+      "issue": "Cụm 'bạch mang mang chi khí' có chứa từ lặp và tiếng Hán Việt hơi gượng",
+      "suggestion": "Đổi thành 'bạch mang mang kiếm khí' hoặc 'luồng khí trắng xóa'"
+    },
+    "74": {
+      "issue": "Cụm 'lộ ra chiến ý trên mặt' đọc hơi văn phong dịch máy",
+      "suggestion": "Đổi thành 'trên mặt lộ ra chiến ý'"
+    },
+    "79": {
+      "issue": "Thành ngữ 'đánh ra đầu chó' (đánh đến sứt đầu mẻ trán) dùng từ 'đầu chó' quá thô và sát nghĩa đen",
+      "suggestion": "Đổi thành 'đánh nhau sứt đầu mẻ trán' cho thuận miệng tiếng Việt"
+    },
+    "80": {
+      "issue": "\"老钟头\" dịch thà \"lão đầu kia\" là chưa sát nghĩa và hơi thô. Nên dịch là \"lão Chung\".",
+      "suggestion": "“Hả, Thần Thoại có Ngoại Cảnh trấn giữ, tại sao lìm ở Lạn Phần Cốc chỉ có lão Chung ra tay, để Tư Không Đồ chạy thoát?”"
+    },
+    "82": {
+      "issue": "\"天下沢有不散的宵席\" dịch thà \"Dưới trởi đất này\" là lỗi dịch thoát ý lan man, mất thần về câu thành ngữ quen thuộc.",
+      "suggestion": "Tiệc tàn không có tiệc nào không tan, xung quanh đã yên tĩn, Mạnh Kỳ đưa mắt nhìn quanh, chỉ thấy vài tên gia nhân, tỳ nữ."
+    }
+  }
+}

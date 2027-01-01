@@ -1,0 +1,113 @@
+{
+  "id": 375,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 94,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "20": {
+      "issue": "Dư dấu phẩy và cụm 'cứu vãn tiểu thư Hoàng Phủ' chưa thoát nghĩa gốc 'giải cứu đại tiểu thư Hoàng Phủ'.",
+      "suggestion": "Hai kẻ này trong giang hồ đều khá có danh tiếng, hơn nữa còn công khai tuyên bố sẽ phá hoại hôn sự, giải cứu đại tiểu thư Hoàng Phủ. Ban đầu ai nấy đều cho rằng “Nguyệt chi hương” sẽ hết sức ngăn cản bọn họ xuất hiện, nào ngờ giờ đây chúng lại ngang nhiên tiến vào!"
+    },
+    "21": {
+      "issue": "Lỗi gõ sai chính tả tên riêng (Tái Ngoại Thần Tò -> Tái Ngoại Thần Đà).",
+      "suggestion": "Những ánh mắt kinh ngạc đổ dồn về phía Hồng Tuyến phu nhân và Tái Ngoại Thần Đà. Không ai hiểu rốt cuộc đã xảy ra chuyện gì."
+    },
+    "32": {
+      "issue": "Cụm 'đầu hàng Nguyệt chi hương' không phù hợp ngữ cảnh giang hồ/thế lực bằng 'quy thuận' hoặc 'theo về'.",
+      "suggestion": "Hồng Tuyến phu nhân tức khắc nổi trận lôi đình, chỉ thẳng vào nam tử trẻ tuổi mà quát: “Ngươi, ngươi, hay cho một tên Chung Ninh, Hoàng Phủ tiền bối không chấp nhặt xuất thân thấp kém của ngươi, thu ngươi làm đồ đệ, vậy mà ngươi lại quy thuận Nguyệt chi hương, ăn cháo đá bát, giúp ngoại nhân canh giữ Hoàng Phủ tiểu thư!”"
+    },
+    "36": {
+      "issue": "Cụm 'thất lạc' không đúng với ngữ cảnh người mất tích / bỗng dưng biến mất.",
+      "suggestion": "Chung Ninh đang kinh ngạc vì có người có thể kìm hãm tính khí nóng nảy của Hồng Tuyến phu nhân, thì thấy Mạnh Kỳ mỉm cười nhạt, cất giọng: “Chung thí chủ, bần đạo là Thanh Nguyên, là bạn vong niên của Hoàng Phủ trang chủ. Nhờ ngài chỉ điểm, bần đạo mới có thành tựu đao pháp. Nay Hoàng Phủ trang chủ mất tích, Hoàng Phủ tiểu thư lại đột ngột xuất giá, bần đạo nhất định phải gặp mặt hỏi cho ra lẽ, nếu không trong lòng khó an.”"
+    },
+    "39": {
+      "issue": "Lỗi dịch '刀柄' (cán đao) thành 'đao quai'.",
+      "suggestion": "Tay phải Mạnh Kỳ từ từ nắm lấy cán đao, giọng không mang chút tức giận: “Nếu đã vậy, bần đạo đành thay Hoàng Phủ trang chủ dạy dỗ lại đồ đệ.”"
+    },
+    "40": {
+      "issue": "Tên nhân vật '钟宁' ở đây dịch là 'Chuông Ninh' là sai, cần phải thống nhất theo các đoạn trước.",
+      "suggestion": "Chung Ninh"
+    },
+    "41": {
+      "issue": "Tên nhân vật '钟宁' dịch thành 'Chuông Ninh'.",
+      "suggestion": "Chung Ninh"
+    },
+    "48": {
+      "issue": "Tên nhân vật '钟宁' dịch thành 'Chuông Ninh'.",
+      "suggestion": "Chung Ninh"
+    },
+    "49": {
+      "issue": "Tên nhân vật '钟宁' dịch thành 'Chuông Ninh'.",
+      "suggestion": "Chung Ninh"
+    },
+    "51": {
+      "issue": "Cụm '塞外神驼' dịch là 'Sai Ngoại Thần Tò' bị sai chính tả từ 'Tò' (phải là Th驼 / Lạc đà).",
+      "suggestion": "Tái Ngoại Thần Đà"
+    },
+    "52": {
+      "issue": "Từ '霞帔' (hạ phệ/giáp bích - khăn quàng áo cưới) dịch là 'hạc phệ' là sai nghĩa và sai chính tả, '枯坐' dịch là 'ngồi khô héo' rất cứng.",
+      "suggestion": "khoác khăn quàng vai, ngồi thẫn thờ bên giường"
+    },
+    "53": {
+      "issue": "Cụm 'sớm sinh hoa phát' lậm cấu trúc Hán Việt, nên dịch thuần Việt mượt mà hơn.",
+      "suggestion": "tóc sớm điểm sương"
+    },
+    "54": {
+      "issue": "Cụm 'một lòng huyết tâm' lậm cấu trúc Hán Việt, không tự nhiên.",
+      "suggestion": "tâm huyết"
+    },
+    "60": {
+      "issue": "Câu gốc '总有拔刀' là tỉnh lược của '总有人拔刀' (ắt có người rút đao), dịch 'ắt có kẻ rút đao' nghe hơi miệt thị, không hợp khí chất hiệp khách.",
+      "suggestion": "“Bần đạo tin rằng, thấy chuyện bất bình giữa đường, ắt sẽ có người rút đao!”"
+    },
+    "63": {
+      "issue": "'xông pha lửa nước' là lối dịch sát nghĩa đen của '赴汤蹈火' (phó thang đạo hỏa), trong võ hiệp tiếng Việt nên dùng thành ngữ tương đương cho mượt.",
+      "suggestion": "“Hồng Tuyến thực lực thấp kém, nhưng nguyện dám mười phần xông pha nước sôi lửa bỏng, dẫu thân xác nát vụn cũng không sờn!”"
+    },
+    "64": {
+      "issue": "'Thần Tọa Sa Ngoại' dịch sai tên nhân vật '塞外神驼' (Tắc Ngoại Thần Đà - Lạc đà thần đất Sài Vợ).",
+      "suggestion": "Thần Đà Tắc Ngoại trang nghiêm thi lễ:"
+    },
+    "67": {
+      "issue": "'Ý chí của ba vị' không sát bằng 'Ý của ba vị' hoặc 'Thi ý của ba vị'. 'nếu lại không muốn nữa' lậm cấu trúc.",
+      "suggestion": "“Ý của ba vị, tiểu nữ ghi nhớ trong lòng, nhưng việc này dù có không muốn thì có thể làm sao?”"
+    },
+    "71": {
+      "issue": "'võ đạo tông môn' không chính xác vì Tụ Thần Trang là sơn trang gia tộc, không phải tông môn. Cần dùng 'thế lực võ đạo' hoặc 'phái võ đạo'.",
+      "suggestion": "“Cốt lõi của thế lực võ đạo là truyền thừa tuyệt học..."
+    },
+    "72": {
+      "issue": "'Lưng Hoàng Phủ Phi từ từ thẳng đứng' nghe cứng và thô.",
+      "suggestion": "Sống lưng Hoàng Phủ Phi từ từ thẳng lại..."
+    },
+    "76": {
+      "issue": "Lọt chữ Hán Việt 'bích lộ lan lữ' (筚路蓝缕) chưa dịch nghĩa, đọc lên rất khó hiểu đối với độc giả thuần Việt.",
+      "suggestion": "“Hoàng Phủ Trang chủ xuất thân bần hàn, tay trắng lập nghiệp, lúc này mới khai sáng được cơ nghiệp..."
+    },
+    "78": {
+      "issue": "'không rời xa được' nghe lủng củng.",
+      "suggestion": "“Trừ phi các ngươi đã sớm không buông bỏ được vinh hoa phú quý, không rời được chốn an lạc này?”"
+    },
+    "82": {
+      "issue": "Cụm từ 'nhu tình tựa nước' lậm cấu trúc Hán Việt, chưa thuần Việt.",
+      "suggestion": "Đôi mắt nhu tình tựa nước -> Đôi mắt dịu dàng như nước"
+    },
+    "88": {
+      "issue": "Từ 'Thủy Hợp phục' chưa chuẩn tên y phục đạo gia.",
+      "suggestion": "đạo bào Thủy Hợp phục -> áo đạo bào Thủy Hợp"
+    },
+    "89": {
+      "issue": "Dịch nhầm 'Dao Vương' thành 'Dao Vương' thay vì 'Đao Vương' (赤眉刀王).",
+      "suggestion": "Xích Mi Dao Vương -> Xích Mi Đao Vương"
+    },
+    "91": {
+      "issue": "Câu văn bị cứng cấu trúc Trung Hoa ở đoạn cuối.",
+      "suggestion": "thưởng thức hồng mai trắng tuyết nơi góc tường, không nói nên lời sự tao nhã tự tại -> ngắm nhìn hoa mai đỏ trong tuyết trắng góc tường, vẻ tao nhã tự tại không nói nên lời"
+    },
+    "92": {
+      "issue": "Cụm 'Thủy Hợp phục' lặp lại lỗi cấu trúc như câu 88.",
+      "suggestion": "vạt áo Thủy Hợp phục -> vạt áo Thủy Hợp"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": 356,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi chính tả tên riêng 'Bích Hạm Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "9": {
+      "issue": "Thiếu động từ sau chữ 'và', câu bị cụt nghĩa",
+      "suggestion": "và chuyển lời nhắc nhở của Giang Chỉ Vi đến Nguyễn Ngọc Thư cùng những người khác."
+    },
+    "13": {
+      "issue": "Lỗi chính tả tên riêng 'Bích Hạm Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "14": {
+      "issue": "Lỗi chính tả tên riêng 'Bích Hạm Nguyên Quân', cụm từ 'qua lỗ thông gió ở cao' lủng củng và chấm sai dấu trước 'Đang điều tức'",
+      "suggestion": "Bích Hạ Nguyên Quân nhẹ nhàng áp tai vào tường, nhắm mắt lắng nghe, sau đó chậm rãi bay lên, qua lỗ thông gió trên cao quan sát tình hình bên trong, một lát sau, nàng hạ xuống, truyền âm cho Mạnh Kỳ và những người khác: “Bắc Đẩu Tinh Quân ở bên cạnh Ma Giới Thông Đạo, Tây Vương Mẫu cách hắn không xa đang điều tức tọa thiền..."
+    },
+    "18": {
+      "issue": "Dịch sai tên cung điện '极天殿' (Cực Thiên Điện lại dịch thành Cực Thiên Đình)",
+      "suggestion": "Cực Thiên Điện"
+    },
+    "20": {
+      "issue": "Cụm 'chặn đứng luồng khí thế phá vỡ cửa sổ' nghe chưa mượt, 'thần thức phóng ra' lậm từ convert.",
+      "suggestion": "Mạnh Kỳ hít sâu một hơi, nghênh đón hướng cửa sổ bị đánh vỡ, tinh thần ngoại phóng, tầm mắt quét qua, tay trái buông không, tay phải xách đao, lao thẳng đến vị trí Bích Hỷ Nguyên Quân miêu tả."
+    },
+    "26": {
+      "issue": "Từ 'huy bào' lậm âm Hán Việt không chuẩn, phải là áo đen (hắc bào/ huyền bào).",
+      "suggestion": "Ma giới thông đạo... Mạnh Kỳ không phân tâm, Thiên Chi Thương vung lên, nhanh như chớp giật, một đao chém về phía nữ tử mặc huyền bào đứng không xa chiến trường của Bích Hỷ Nguyên Quân và Bắc Đẩu Tinh Quân."
+    },
+    "27": {
+      "issue": "Từ 'huy sắc' sai, bản gốc là huyền sắc (màu đen). Cụm 'nhã thú' không hợp cảnh.",
+      "suggestion": "Nàng mặc cổ bào màu đen, trên thêu những sợi kim tuyến nhỏ, vừa uy nghi nhã nhặn, lại tôn quý phi phàm."
+    },
+    "28": {
+      "issue": "Cụm 'cầm kiếm thẳng đứng, chạy nhanh' chưa thuần Việt và cứng.",
+      "suggestion": "Bên phải Mạnh Kỳ, Giang Chỉ Vi tung kiếm lao vút đi, kiếm quang thuần túy, sát khí lẫm liệt đâm thẳng vào mi tâm, Triệu Hằng song chưởng vỗ ra, phảng phất ẩn chứa đạo lý thuật số nào đó, biến hóa khôn lường, phong kín mọi đường lui của Tây Vương Mẫu."
+    },
+    "29": {
+      "issue": "Cụm 'tự hành tướng quân chi lệnh, khương khương hữu thanh' dịch rất tối nghĩa, lậm Hán Việt.",
+      "suggestion": "Tề Chính Ngôn và Nguyễn Ngọc Thư chậm lại nửa bước, một người trường kiếm phách trảm, hàn quang tinh tế phim vụt đi, đông khí bức người; một người tay trái ôm cổ cầm, tay phải khảy liên hồi, tiếng đàn đanh thép vang dội như lệnh điều binh khiển tướng, khiến uy lực chiêu thức của Mạnh Kỳ nhóm người càng thêm thịnh vượng."
+    },
+    "30": {
+      "issue": "Cụm 'không không một chộp' văn phong rất ngô nghê, lậm Hán Việt.",
+      "suggestion": "Đối mặt với năm đạo công kích, khuôn mặt đeo mặt nạ của Tây Vương Mẫu không lộ một chút biểu cảm, nàng vươn tay phải trắng nõn như ngọc, năm ngón tay mở ra, hư không vồ một cái."
+    },
+    "34": {
+      "issue": "Cụm 'trái tay uốn ngón một nẩy', 'ý kim canh' sai trật tự từ và dịch thô.",
+      "suggestion": "Tây Vương Mẫu tay trái khảy nhẹ một cái, kiếm khí trắng nhạt xé gió vù vù, ý kiếm Canh Kim sắc bén vô song, chém đứt mọi biến hóa tiếp theo của Triệu Hằng, bức hắn phải lùi lại, vô cùng chật vật!"
+    },
+    "35": {
+      "issue": "Cụm 'luyện đến thâm xử' lậm tiếng Trung.",
+      "suggestion": "Tây Vương Mẫu, 'Kim Hoàng' Tây Vương Mẫu... Mạnh Kỳ chợt bừng tỉnh. Thần công tuyệt thế của nàng, thần dị Bán Bộ Ngoại Cảnh của nàng, e rằng có liên quan đến hành 'Kim'. Luyện đến cảnh giới thâm sâu, phàm là vật thuộc kim hành đều phải thần phục; mà hiện tại, nàng đã có thể tác động đến bảo đao lợi kiếm của bọn họ, tương đương với việc trực tiếp phế đi một nửa chiến lực của năm người."
+    },
+    "37": {
+      "issue": "Câu văn lủng củng, lậm Hán Việt.",
+      "suggestion": "Kẻ nổi bật trong hàng Bán Bộ Ngoại Cảnh so với bán bộ thông thường quả thực cách biệt một trời một vực!"
+    },
+    "38": {
+      "issue": "Câu văn bị ngắt quãng vô duyên (dấu chấm giữa câu).",
+      "suggestion": "Tây Vương Mẫu bước lên một bước, Thiên Chi Thương trong tay Mạnh Kỳ rung lên suýt tuột khỏi tay, Giang Chỉ Vi phải rất miễn cưỡng mới giữ được Bạch Hồng Quán Nhật Kiếm đâm ra bình thường, còn Long Văn Xích Kim Kiếm của Tề Chính Ngôn thì trực tiếp văng lên, chém ngược về phía Nguyễn Ngọc Thư."
+    },
+    "44": {
+      "issue": "Dịch nhầm tên chiêu thức '击沧海' thành 'Kích Xá Hải'.",
+      "suggestion": "Kích Thương Hải"
+    },
+    "48": {
+      "issue": "Cụm từ 'kiếm khí hoành tráng' nghe không phù hợp với văn phong võ hiệp, nên dùng 'kiếm khí tung hoành'.",
+      "suggestion": "Nguyễn Ngọc Thư vung năm ngón tay phải, kiếm khí tung hoành, trong tiếng leng keng liên hồi, đánh rơi Long Văn Xích Kim Kiếm."
+    },
+    "49": {
+      "issue": "Dùng từ 'rình rập' và 'lộ trọn' không hợp cảnh chiến đấu tiên hiệp, cấu trúc Hán Việt '庚金太乙之气' dịch chưa mượt.",
+      "suggestion": "Tây Vương Mẫu đôi tay mười ngón uốn lượn, như có biến hóa kinh thiên động địa sinh ra, kiếm khí xung quanh ngưng tụ, sắc bén vô cùng, như chớp mắt sau sẽ có ngàn đạo vạn đạo Canh Kim Thái Ất chi气 đánh ra, xé rách vạn vật xung quanh!"
+    },
+    "51": {
+      "issue": "Lỗi lọt tiếng Anh 'Tây Vương Mother'.",
+      "suggestion": "Toàn thân Tây Vương Mẫu run rẩy..."
+    },
+    "52": {
+      "issue": "Lỗi lọt tiếng Anh 'Tây Vương Mother'.",
+      "suggestion": "...đánh vào Canh Kim chi khí hộ thân của Tây Vương Mẫu, đóng băng thành một lớp trong trẻo."
+    },
+    "55": {
+      "issue": "Viết sai tên nhân vật 'Bích Huyên Nguyên Quân' (phải là Bích Hạ Nguyên Quân theo sát nghĩa Hán 碧霞).",
+      "suggestion": "Và khi “Phượng Minh Cửu Thiên” vang lên, Bắc Đẩu Tinh Quân chịu ảnh hưởng nhẹ, bị Bích Hạ Nguyên Quân nhìn ra cơ hội..."
+    },
+    "56": {
+      "issue": "Viết sai tên nhân vật 'Bích Huyên Nguyên Quân' và dịch cụm '掌生御死之法' chưa chuẩn.",
+      "suggestion": "Bích Hạ Nguyên Quân, đạo môn nữ tiên, truyền thuyết ban đầu là sơn thần, sau nhập đạo môn, tu luyện pháp môn chưởng quản sinh tử!"
+    },
+    "57": {
+      "issue": "Dùng từ 'bù đắp' sai nghĩa với chữ '弥补' trong ngữ cảnh sát khí tràn ngập đại điện, và 'trống rỗng' không hợp với '为之一空'.",
+      "suggestion": "Tĩnh lặng lan ra, sinh cơ tràn ngập, sát khí và tử ý ngập tràn đại điện bỗng chốc tan sạch..."
+    }
+  }
+}

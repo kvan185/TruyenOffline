@@ -1,0 +1,61 @@
+{
+  "id": 367,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "3": {
+      "issue": "Dịch chưa chuẩn xác và lậm Hán Việt: 'từ 'thành thánh thiện' và 'mắt thẳng' chưa mượt so với '威严神圣的竖眼' và '长着一枚...竖眼'.",
+      "suggestion": "Đổi 'mắt thẳng uy nghi thánh thiện' thành 'trán mọc một con mắt dọc uy nghi thánh thần'."
+    },
+    "6": {
+      "issue": "Lỗi dịch nghĩa: '精神之刺' bị dịch thành 'thần thức chi thược' (chìa khóa thần thức), từ 'thược' (勺/匙) là sai nghĩa hoàn toàn với '刺' (thứ/gai/đâm).",
+      "suggestion": "Đổi 'thần thức chi thược' thành 'thần thức chi thứ' hoặc 'gai tinh thần'."
+    },
+    "7": {
+      "issue": "Lỗi chính tả: 'Hâm Ha nhị khí' sai tên thần thoại, nguyên tác '哼哈二气' phải là 'Hanh Ha nhị khí'.",
+      "suggestion": "Đổi 'Hâm Ha nhị khí' thành 'Hanh Ha nhị khí'."
+    },
+    "8": {
+      "issue": "Thiếu từ tính từ: 'toát ra chút an lủi' nghe cụt và không hợp ngữ cảnh '亦透出少许欣慰' (cũng phảng phất chút an lòng/mừng rỡ).",
+      "suggestion": "Đổi 'chút an lủi' thành 'chút an lòng' hoặc 'chút mừng rỡ'."
+    },
+    "9": {
+      "issue": "Dịch sai tên võ công: 'Bích Hồn Hàn Quang Kiếm Pháp' không đúng với tên gốc '冰魄寒光剑法' (Băng Phách Hàn Quang Kiếm Pháp).",
+      "suggestion": "Đổi 'Bích Hồn Hàn Quang Kiếm Pháp' thành 'Băng Phách Hàn Quang Kiếm Pháp'."
+    },
+    "10": {
+      "issue": "Dịch lủng củng và sai cấu trúc: 'bắt đầu nên có thể mở Khai Khiếu huyệt' đối với '应该能打开前阴窍穴' (nên có thể mở tiền âm huyệt).",
+      "suggestion": "Đổi 'mở Khai Khiếu huyệt' thành 'mở tiền âm khiếu'."
+    },
+    "22": {
+      "issue": "Dịch cụm từ '死人脸' (mặt liệt, mặt đơ không cảm xúc) thành 'mặt chết tiệt' là sai nghĩa và thô tục không hợp ngữ cảnh.",
+      "suggestion": "Tề Chính Ngôn vẫn giữ nguyên bộ mặt đơ như tượng, nhưng khóe môi khẽ giật lên một cái, tựa như đang cười."
+    },
+    "31": {
+      "issue": "Cụm từ 'thấu ra danh tính' nghe cứng nhắc, lậm cấu trúc Hán Việt.",
+      "suggestion": "...dễ bị người khác nhìn thấu thân phận."
+    },
+    "34": {
+      "issue": "Bị thừa chữ 'và' trong câu: 'trực tiếp tổn thương nguyên thần và, giá trị...'",
+      "suggestion": "“Tống Quy Chú, khúc sát phạt chuẩn Ngoại Cảnh, trực tiếp tổn thương nguyên thần, giá trị một nghìn hai trăm Thiện Công.”"
+    },
+    "36": {
+      "issue": "Tên chiêu thức '击沧海' dịch thành 'Kích Xán Hải' là sai chữ Hán (沧 là thương/cang, không phải xán).; Lỗi dịch cú pháp 'chỉ có thể dùng làm chiêu khai khiếu sát chiêu' bị lặp từ sát chiêu/khai khiếu và trúc trắc.",
+      "suggestion": "...nhưng do không có tổng cương, nên chỉ có thể dùng làm sát chiêu Khai Khiếu, giờ thì có thể thỏa mãn tâm nguyện từ lâu rồi."
+    },
+    "41": {
+      "issue": "Dịch cụm từ 'gây nhiễu loạn thị giác' chưa chính xác với ngữ cảnh kiếm hiệp (hỗn tiêu thị thính / làm lẫn lộn nghe nhìn, đánh lạc hướng đối thủ).",
+      "suggestion": "gây nhiễu loạn thị thính"
+    },
+    "44": {
+      "issue": "Dịch thừa cụm 'được xưng là “Lục Đại”' không có trong bản gốc.",
+      "suggestion": "được xưng là Lục Phái Trì Kiếm"
+    },
+    "59": {
+      "issue": "Dịch câu '恐怕没有特别的针对事物' thành 'không có đối tượng đặc biệt nào để nhắm tới' chưa thoát nghĩa.",
+      "suggestion": "e rằng không có sự khắc chế đặc biệt nào"
+    }
+  }
+}

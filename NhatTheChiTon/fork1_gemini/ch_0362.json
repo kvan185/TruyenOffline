@@ -1,0 +1,49 @@
+{
+  "id": 362,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'khó phân biệt được ai là ai' không phù hợp với cảnh vật, thực vật và cảm giác.",
+      "suggestion": "khó phân biệt thật giả."
+    },
+    "11": {
+      "issue": "Cụm 'nhẹ nhàng vuốt chuyển thành gấp gáp' nghe lủng củng, thuần Việt quá mức mất chất võ hiệp.",
+      "suggestion": "Động tác vuốt đàn chuyển thành dồn dập,"
+    },
+    "12": {
+      "issue": "Dùng 'đông tây' giữ nguyên từ Hán Việt trong ngữ cảnh này rất cứng.",
+      "suggestion": "lúc lắc qua lại."
+    },
+    "14": {
+      "issue": "Từ 'khinh nhìn' sai nghĩa và không mượt, 'vòng luân' thiếu chữ.",
+      "suggestion": "đứng trên cao nhìn xuống nhân gian, thấy thương hải tang điền, buồn vui ly biệt, luân hồi không ngừng,"
+    },
+    "20": {
+      "issue": "Dịch '苍穹' thành 'Càn cung' là sai nghĩa (Càn cung là quẻ Càn/cung điện nhà vua, trong khi 苍穹 nghĩa là vòm trời/bầu trời xanh).; Từ '迟缓' dịch là 'chần chừ' không chính xác trong văn cảnh tư duy bị chậm lại do lạnh.",
+      "suggestion": "tư duy của Mạnh Kỳ hơi trì trệ,"
+    },
+    "21": {
+      "issue": "Từ '琴谱' là phổ đàn/khúc phổ, dịch là 'đàn phổ' nghe hơi ngược và cứng.",
+      "suggestion": "...bản cầm phổ Ngoại Cảnh mà Nguyễn Ngọc Thư đã đổi..."
+    },
+    "23": {
+      "issue": "Cụm '十数里' nghĩa là mười mấy dặm, dịch là 'mấy chục dặm' là sai số lượng.",
+      "suggestion": "...kiếm khí cuồn cuộn mười mấy dặm..."
+    },
+    "27": {
+      "issue": "Từ '疾射气龙' dịch là 'bắn nhanh rồng khí' nghe lậm cấu trúc và chưa mượt.",
+      "suggestion": "...bắn ngược về phía khí long,"
+    },
+    "28": {
+      "issue": "Cụm '心底酷寒更甚' dịch là 'nỗi lạnh buốt trong lòng càng thêm' thiếu tự nhiên.",
+      "suggestion": "...cảm giác lạnh thấu tim gan càng thêm đậm đặc..."
+    },
+    "36": {
+      "issue": "Tên món ăn '罐儿野鸡，罐儿鹌鹑' dịch là 'gà rừng kho, cút kho' chưa chính xác (罐儿 ở đây chỉ món hầm/nấu trong hũ thố).; Các món '烩虾，炝虾仁儿' dịch là 'tôm ninh, tôm xào, tôm hùm xào' bị lặp và sai phương pháp nấu (烩 là nấu nhừ/nấu súp, 炝 là chần/xào lăn lửa lớn).",
+      "suggestion": "...tôm nấu súp, tôm xào lăn, tôm nõn xào..."
+    }
+  }
+}

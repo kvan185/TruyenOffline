@@ -1,0 +1,105 @@
+{
+  "id": 359,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi chính tả 'Yên ma' (đáng lẽ phải là Nguyên ma giống các đoạn sau).; Cụm từ 'mang lại nỗi đau phản kháng' cứng nhắc và chưa đúng sắc thái võ hiệp (phản phệ).",
+      "suggestion": "kéo theo nỗi đau đớn do phản phệ."
+    },
+    "7": {
+      "issue": "Câu tiếng Việt bị cụt ý và thừa dấu phẩy (,,).",
+      "suggestion": "chỉ cảm thấy trong tim vô số ác niệm không ngừng trào dâng, đủ loại tham vọng đều có..."
+    },
+    "10": {
+      "issue": "Dùng từ 'rạn đá' không tự nhiên bằng 'mỏm đá' hay 'rạn đá ngầm'.",
+      "suggestion": "lý trí còn lại của Mạnh Kỳ như mỏm đá ngầm, cố thủ không lùi."
+    },
+    "14": {
+      "issue": "Lọt tiếng Anh 'Relying' vào câu tiếng Việt.",
+      "suggestion": "\"Dựa vào bảo vật nhà Phật mà muốn chống lại việc ta phụ thể sao?\""
+    },
+    "17": {
+      "issue": "Ngắt câu cụt lủn do dịch sát cấu trúc Trung Quốc.",
+      "suggestion": "\"Tư chất của các ngươi đều rất tốt, đợi khi hoàn toàn chuyển hóa thành thân thể của ta và lớn lên, từ trong ra ngoài, ắt sẽ có thể triệt để thoát khỏi sự trấn áp của lão trọc.\" "
+    },
+    "18": {
+      "issue": "Dùng từ 'hạ xuống' không thoát nghĩa của '降临' (giáng lâm).",
+      "suggestion": "nhiệm vụ chính chỉ là ngăn cản Nguyên Ma hoàn toàn tỉnh giấc và giáng lâm..."
+    },
+    "19": {
+      "issue": "Lỗi ngữ pháp 'chưa được thiên địa chi lực'.",
+      "suggestion": "\"Nguyên thần của ngươi chưa dung hợp thiên địa chi lực, yếu ớt không chịu nổi...\""
+    },
+    "21": {
+      "issue": "Dịch '识时务者为俊杰' thành 'người biết thời vụ' là sai nghĩa (thời vụ là mùa vụ nông nghiệp).",
+      "suggestion": "Thế mới đúng, người thức thời mới là tuấn kiệt."
+    },
+    "22": {
+      "issue": "Từ '唉' (ai) dịch thành 'Hừ' là sai sắc thái biểu cảm (ai là tiếng thở dài 'Haiz' hoặc 'Than ôi').",
+      "suggestion": "Haiz, Mạnh Kỳ bỗng nhiên thở dài một tiếng."
+    },
+    "26": {
+      "issue": "Cụm '半空虚踏一步' dịch là 'nửa hư đạp một bước' nghe lủng củng, trúc trắc.; Lỗi dịch từ '苍穹' (thương khung/vòm trời) thành 'thanh vòm'.; Từ '沧桑' dịch thành 'thương cảm' chưa chuẩn xác trong ngữ cảnh võ hiệp (thường là tang thương, tang sương).",
+      "suggestion": "Dáng vẻ thần phật, ý vị tang thương đạm mạc hiển hiện:"
+    },
+    "30": {
+      "issue": "Thiếu chủ ngữ/từ sót trong bản dịch '元魔这缕发出凄厉惨叫' ('Nguyên Ma这缕[意识]').",
+      "suggestion": "“Ngươi!” Một sợi ý thức của Nguyên Ma phát ra tiếng thét thảm thiết, lập tức bị kim sắc hỏa diệm nuốt chửng tiêu hóa."
+    },
+    "31": {
+      "issue": "Dịch '护士灵台' (hộ tống linh đài) không hợp, linh đài không phải người mà hộ tống.",
+      "suggestion": "Có Phật Tiền Thanh Đăng thủ hộ linh đài, trấn áp âm tà..."
+    },
+    "32": {
+      "issue": "Dịch '极天真魔' thành 'Cực Chân Thiên 魔' (giữ nguyên hoặc dịch thoát, ở đây lệch chữ Thiên).",
+      "suggestion": "Cực Thiên Thiên Ma e rằng cũng chỉ vì tu luyện ma công..."
+    },
+    "34": {
+      "issue": "Từ '万字符' (vạn tự/chữ vạn) dịch thành 'vạn tự ký' là lạm dụng từ Hán Việt không cần thiết.",
+      "suggestion": "Tâm linh đại hải tiêu tan, Mạnh Kỳ mở mắt, phát hiện hắc sắc cuồng phong đã dừng, bản thân xuất hiện ở một nơi vô danh, trên đỉnh頭 là chữ vạn bằng vàng..."
+    },
+    "38": {
+      "issue": "Dịch '第八窍' thành 'thứ bát khiếu' nghe cứng nhắc và sai ngữ pháp tiếng Việt.",
+      "suggestion": "...huyệt đạo liên quan đến bát khiếu (huyệt thứ tám) của Mạnh Kỳ cuối cùng cũng ngưng luyện hoàn tất..."
+    },
+    "39": {
+      "issue": "Từ '消融著' (tiêu dung/dung hòa/tan chảy) dịch thành 'tiêu tan' chưa chính xác với hành động hòa tan/tiêu hủy khí chất.",
+      "suggestion": "Hắn nhìn quanh bốn phía, trong tay “Thiên Chi Thương” ngân bạch điện quang nhảy múa, “Lưu Hỏa” xích diệm bốc lên, hóa giải uế tị chi khí đang lặng lẽ tiến lại gần."
+    },
+    "40": {
+      "issue": "Đại từ 'Hắn ta' chưa sát với số nhiều '他们' (bọn họ / chúng)",
+      "suggestion": "“Bọn họ nếu bị quỷ nhập, hẳn cũng bị kéo vào nơi này.”"
+    },
+    "41": {
+      "issue": "Cụm 'đáy hang sông' dịch cứng và tối nghĩa từ '山洞河底'",
+      "suggestion": "tất cả đều quỳ rạp dưới đáy hang, ven lòng sông"
+    },
+    "50": {
+      "issue": "Tên nhân vật Bích Hỷ Nguyên Quân bị sai chính tả so với phần trước (Bích Hạ Nguyên Quân)",
+      "suggestion": "Hắn khi đó đang tìm kiếm Bích Hạ Nguyên Quân ở gần đó"
+    },
+    "55": {
+      "issue": "Dùng từ 'tiên tích' viết thường thay vì tên tổ chức 'Tiên Trích'",
+      "suggestion": "phòng khi Cực Thiên Phong trở thành bẫy của Tiên Trích"
+    },
+    "56": {
+      "issue": "Tên nhân vật Bích Hỷ Nguyên Quân bị sai chính tả",
+      "suggestion": "có Vũ Khúc Tinh Quân vào trong, Bích Hạ Nguyên Quân không thể nổ tung kênh dẫn"
+    },
+    "63": {
+      "issue": "Cụm 'đánh cho nàng ngất xỉu trên đất' hơi thô và văn phong chưa mượt mà.",
+      "suggestion": "đánh ngất nàng tại chỗ"
+    },
+    "64": {
+      "issue": "Câu 'Tề Chính Ngôn còn có thể nói chuyện được' dịch thoát ý quá đà so với gốc '齐正言还好说' (Tề Chính Ngôn thì dễ nói chuyện/dễ tính hơn).",
+      "suggestion": "Tề Chính Ngôn thì dễ tính, Triệu Hằng thì chỉ nắm chắc năm năm, còn Giang Chỉ Vi thì khỏi phải bàn."
+    },
+    "70": {
+      "issue": "Dịch chữ '切磋' (thuyết sô - trao đổi học hỏi, tỉ thí) thành 'thanh tra' là sai nghĩa hoàn toàn.",
+      "suggestion": "Chẳng lẽ cuộc 'tỉ thí' mà chúng ta hẹn nhau từ lâu lại diễn ra vào lúc này sao?"
+    }
+  }
+}

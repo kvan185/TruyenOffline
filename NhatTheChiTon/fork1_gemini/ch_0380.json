@@ -1,0 +1,109 @@
+{
+  "id": 380,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 25,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch 'Biến hóa thỏ vọt lên, diều hâu lao xuống' rất cứng và lậm cấu trúc Hán văn (thỏ khởi hạc lạc).",
+      "suggestion": "Biến cố diễn ra chớp nhoáng, ngoài Thanh Huyết Long Vương..."
+    },
+    "2": {
+      "issue": "Nhân vật '皇甫菲' (Hoàng Phủ Phi) bị dịch thiếu họ thành 'Hoàng Phi' ở nhiều chỗ.",
+      "suggestion": "Hoàng Phủ Phi"
+    },
+    "5": {
+      "issue": "Lỗi tên riêng '洗月先生' (Tẩy Nguyệt tiên sinh) bị dịch nhầm thành 'Thầy Xỉ Nguyệt'; 'thường niên Khai Khiếu' dịch thành 'hạ niên Khai Khiếu'; '一头撞死' dịch thành 'lao thẳng... và chết ngay' chưa mượt.",
+      "suggestion": "Mặt Thanh Huyết Long Vương đã tím tái vì tức giận. Là Bán Bộ Ngoại Cảnh, không chỉ bị một vãn bối Khai Khiếu đường đường chính chính đánh bại, mà đến cả Thiếu Chủ cũng không bảo vệ được; nếu đổi là kẻ có tự trọng cao, e rằng đã muốn đâm đầu tự vẫn trước mặt Tẩy Nguyệt tiên sinh."
+    },
+    "6": {
+      "issue": "Cụm 'danh tiếng quét đất' lậm convert.",
+      "suggestion": "danh tiếng quét sạch!"
+    },
+    "8": {
+      "issue": "Đại từ 'chúng' (từ chỉ người) không phù hợp trong ngữ cảnh này.",
+      "suggestion": "nhân lúc bọn họ không đề phòng, bắt giữ họ..."
+    },
+    "9": {
+      "issue": "Giọng điệu 'du dương' không hợp để hình dung ngữ điệu nói chuyện của nhân vật.",
+      "suggestion": "thong thả"
+    },
+    "10": {
+      "issue": "Cụm 'sự việc không hài' là sai nghĩa và cứng nhắc.",
+      "suggestion": "nếu có biến cố, bần đạo chắc chắn sẽ lo giữ mạng mình trước, đại không thì giết Văn thí chủ để báo thù thay bọn họ, ngày sau thong thả tính sổ sau."
+    },
+    "11": {
+      "issue": "Từ 'mức' (泌出) dịch thành 'rỉ ra' nhưng cấu trúc câu lủng củng; 'giọng điệu du dương' sai ngữ cảnh.",
+      "suggestion": "...vết thương rỉ máu, giọng điệu thong thả tràn đầy vẻ lạnh lùng, hoàn toàn không coi mạng sống của Văn Hoành Thủy và Hoàng Phủ Phi ra gì."
+    },
+    "12": {
+      "issue": "Lỗi thành ngữ 'đầu chuột sợ bình' (投鼠忌器 - ném chuột sợ vỡ đồ) dịch sai thành 'đầu chuột sợ bình'; lỗi chính tả 'đừng, không phải' và 'đôi mắt muốn nứt'.",
+      "suggestion": "Điều này khiến Thanh Huyết Long Vương và Xích Mi Dao Vương giận đến mức trợn mắt rách khóe mi, nhưng vì kiêng dè không dám mạo muội ra tay, chỉ đành trơ mắt nhìn Hoàng Phủ Phi và Hoàng Phủ phu nhân đi qua, trốn ra sau lưng Mạnh Kỳ."
+    },
+    "13": {
+      "issue": "Cụm 'nói toang' không chính xác.",
+      "suggestion": "...hiểu rằng Mạnh Kỳ có lẽ chỉ dọa suông, chưa chắc đã thực sự mặc kệ Hoàng Phủ Phi bị giết..."
+    },
+    "15": {
+      "issue": "Cụm 'giết chết đạo sĩ đáng ghét dưới lòng bàn tay' sai cấu trúc tiếng Việt.",
+      "suggestion": "...để hắn đánh chết tên đạo sĩ đáng ghét này!"
+    },
+    "21": {
+      "issue": "Dịch sai từ 'xích lãnh' (hít khí lạnh) thành 'hít hắt hơi lạnh', không chính xác.",
+      "suggestion": "đau đến mức Văn Hoành Thủy hít một ngụm khí lạnh, muốn nói mà không thốt nên lời."
+    },
+    "26": {
+      "issue": "Lỗi chính tả 'thê xác'.",
+      "suggestion": "thu thảm xác đi / thu thây đi"
+    },
+    "27": {
+      "issue": "Dịch sai tên nhân vật '青血龙王' và '赤眉刀王' ở vế sau thành 'Vua Rồng Huyết Xanh' và 'Vua Kiếm Đao Đỏ', đồng thời 'trương' nghĩa là trợn to/giương lên chứ không phải căng.",
+      "suggestion": "Hơi thở của Thanh Huyết Long Vương trở nên nặng nề, hắn khao khát ngay lập tức ra tay, nhưng mới vừa kiềm chế được. Xích Mi Đao Vương trợn trừng mày râu, như thể trong tim đã xé xác Mạnh Kỳ hàng chục, hàng trăm lần."
+    },
+    "31": {
+      "issue": "Thiếu từ 'trần trụi' (裸露地 -> 裸地 là lỗi OCR của bản raw).",
+      "suggestion": "“Long Vương, Đao Vương, không tiễn nữa. Khi đến nơi an toàn, bần đạo tự sẽ giải khai cho Văn thí chủ, sẽ không hại mạng hắn. Nếu các ngươi theo sau, sẽ làm hoa mắt bần đạo, tâm tình bần đạo sẽ không tốt. Mà khi tâm tình bần đạo không tốt, bần đạo sẽ giết người.” Mạnh Kỳ cất tiếng lớn, đe dọa không chút che đậy."
+    },
+    "33": {
+      "issue": "Lạm dụng Hán Việt thô 'đầu thú kỵ khí' từ '投鼠忌器'.",
+      "suggestion": "tất cả điểm quan trọng nhất là con tin trong tay hắn khiến bọn chúng phải kiêng dè, ném chuột sợ vỡ bình..."
+    },
+    "34": {
+      "issue": "Dịch chưa mượt câu thơ '天涯何处不相逢'.",
+      "suggestion": "“Thanh Huyết Long Vương dừng bước, đầy hận ý nói: “Thanh Nguyên đạo trưởng, người ở chân trời góc biển nào mà không gặp lại!”"
+    },
+    "38": {
+      "issue": "Lỗi dịch 'nhẹ công' (nên là khinh công) và viết hoa sai 'Hoàng Phủ Phu Nhân'.",
+      "suggestion": "Dĩ nhiên, nếu hắn trực tiếp mang theo Hoàng Phủ phu nhân và Hoàng Phủ Phi thi triển khinh công, chạy hết sức..."
+    },
+    "43": {
+      "issue": "Câu văn VI bị ngắt quãng vô lý bằng dấu chấm trước '的分他心思说话'.",
+      "suggestion": "nên sửa thành: 'nên không mở lời phân tâm hắn, mà chỉ kiên nhẫn chờ đợi...'"
+    },
+    "44": {
+      "issue": "Tên riêng Ôn Hoành Thủy dịch sai thành 'Ôn Hoành Thủy' ở đây không khớp, nhưng quan trọng hơn cụm 'ăn thịt ngủ da' (寝其皮) bị lậm và cứng.",
+      "suggestion": "sửa 'ăn thịt ngủ da' thành 'róc thịt lột da'"
+    },
+    "45": {
+      "issue": "Từ 'tính toán' có chữ Hán Việt bị sót dấu (tính toán, tính toán). 'Nguyệt Chi Hương' cần kiểm tra lại tên riêng nếu có trong từ điển, nếu không thì dịch nghĩa 'Làng Trăng' như câu 46 (Nguyệt Chi Hương / Làng Trăng không thống nhất).",
+      "suggestion": "thống nhất gọi là Nguyệt Chi Hương hoặc Làng Trăng."
+    },
+    "46": {
+      "issue": "Dùng 'Làng Trăng' lệch với 'Nguyệt Chi Hương' ở câu 45, và cụm 'vết thương không nặng, đã hồi phục' cấu trúc hơi lủng củng.",
+      "suggestion": "thống nhất 'Nguyệt Chi Hương' và sửa 'Mạnh Kỳ, vết thương không nặng, đã hồi phục' thành 'Vết thương không quá nặng của Mạnh Kỳ đã hồi phục'"
+    },
+    "48": {
+      "issue": "Lỗi gõ sai chính tả 'vận hằng thủy' thay cho Ôn Hoành Thủy, và cấu trúc 'phía sau trên' cứng nhắc.",
+      "suggestion": "sửa thành 'ném Ôn Hoành Thủy bay ngược lên phía trên' hoặc 'ném Ôn Hoành Thủy lên phía trên và ra phía sau'."
+    },
+    "55": {
+      "issue": "Cụm 'giải phong ấn' ổn, nhưng 'đạo' bị lọt chữ hoặc thiếu từ trong 'chưa kịp giải phong ấn' (chưa kịp giải khai đạo - 道).",
+      "suggestion": "giữ nguyên hoặc tinh chỉnh 'Ôn Hoành Thủy chưa kịp giải khai phong ấn'."
+    },
+    "59": {
+      "issue": "Cụm 'đạo sĩ Thanh Nguyên' là dịch từ 清源道士 (Đạo sĩ Thanh Nguyên - hiệu của Mạnh Kỳ). Tuy nhiên 'bình hư linh phong' giữ nguyên âm Hán Việt đọc hơi khó hiểu, có thể dịch thoáng hơn thành 'lướt gió đạp mây' hoặc 'vượt không ngự gió'.",
+      "suggestion": "xem xét lại 'bình hư linh phong' cho mượt mà tiếng Việt."
+    }
+  }
+}

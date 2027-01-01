@@ -1,0 +1,105 @@
+{
+  "id": 410,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 1,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai nghĩa câu '海水不可斗量' và '则是孤走了眼', dùng từ 'chén đũa' không hợp ngữ cảnh.",
+      "suggestion": "Thì ra là ta nhìn lầm, đánh giá thấp thực lực của Tô thiếu hiệp, nước biển không thể dùng đấu để đong mà."
+    },
+    "4": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Dịch sai '太子殿下' thành 'Thái tử hoàng thượng'.",
+      "suggestion": "Thái tử điện hạ"
+    },
+    "9": {
+      "issue": "Lỗi lậm cấu trúc Hán 'đồng với' và 'bạn bè ít'.",
+      "suggestion": "thì đồng nghĩa với việc tự cắt đứt quan hệ với các môn phái khác và phần lớn thế gia, nếu để lộ ra, kẻ thù nhiều mà bằng hữu ít"
+    },
+    "12": {
+      "issue": "Tên riêng '郢城' ở đây bị dịch lẫn lộn giữa Doanh Thành và Ỷ Thành (các đoạn sau cũng bị lỗi này).",
+      "suggestion": "Dĩnh Thành"
+    },
+    "16": {
+      "issue": "Dịch '越湖幽深似瞳' sai nghĩa (越湖 không phải vượt hồ mà là hồ Việt / hồ ở Việt Châu, đồng tử không phải con ngươi mà là bóng người phản chiếu trong mắt hoặc ý chỉ sâu thẳm).",
+      "suggestion": "mạch núi kéo dài như rồng, Việt Hồ u Sâu như đáy mắt."
+    },
+    "20": {
+      "issue": "Dịch nhầm tên thành 'Ỷ Thành'.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "21": {
+      "issue": "Cụm 'mặt dày hơi đỏ' chưa sát nghĩa '老脸微红' (già mặt đỏ lên/thẹn).",
+      "suggestion": "Mặt già hơi đỏ"
+    },
+    "24": {
+      "issue": "Dịch sai '定 thụ tại Thành Ấn' và 'áp chế bọn Vương Đông họ Vương'.",
+      "suggestion": "định đô ở Dĩnh Thành, từng liên tiếp xuất hiện mấy đời Pháp Thân, áp chế đến mức Giang Đông Vương thị phải韬光养晦 (giấu tài ẩn mình)"
+    },
+    "25": {
+      "issue": "Lỗi dịch tên thành 'Ỷ Thành'.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "26": {
+      "issue": "Lỗi dịch tên thành 'Ỷ Thành'.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "36": {
+      "issue": "Cụm '遁去的一' trong tiên hiệp thường dịch là 'Độn đi một' hoặc 'Độn nhất'.",
+      "suggestion": "Độn đi một tia!"
+    },
+    "37": {
+      "issue": "Dịch '入住了卧心观' thành 'nhập trạch Ngọa Tâm Quán' (nhập trạch dùng cho về nhà mới).",
+      "suggestion": "đã sớm đến ở Ngọa Tâm Quán"
+    },
+    "39": {
+      "issue": "Lỗi dịch tên 'Ỷ Thành' và 'cũng có một vị khác'.",
+      "suggestion": "Dĩnh Thành, cũng có một loại phong vị riêng."
+    },
+    "43": {
+      "issue": "Dịch '打着机锋' thành 'nói bóng gió' chưa sát nghĩa nhà Phật/tiên hiệp (đánh cơ phong/đố cơ phong)",
+      "suggestion": "“Các ngươi chẳng phải đã gặp rồi sao?” Vương Tư Viễn đánh cơ phong."
+    },
+    "44": {
+      "issue": "Tên riêng bị lệch phiên âm: Zhao Khiêm, Zhao Nghị -> Triệu Khiêm, Triệu Nghị; Thành Ấn -> Doanh Thành",
+      "suggestion": "“Triệu Khiêm, Triệu Nghị đều tới Doanh Thành, không phải chỉ để thu mộ nhân lực, mà để tham dự tiệc Vân Hưng.”"
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'kéo léo' và tên riêng Mễ/Mi không thống nhất (các đoạn dưới dùng Mi)",
+      "suggestion": "“Nhưng bọn họ phải giả vờ ra vẻ lễ hiền hạ sĩ, chiêu mộ nhân thủ. Thân phận bối cảnh của Tô Mạnh ngươi, người khác có lẽ không rõ, nhưng quyền quý Thần Đô nếu có tâm, không khó để biết được. Cho nên phải làm ra một thế thái, vừa kéo kết Tô gia, vừa tỏ thiện ý với Huyền Bi.” Vương Tư Viễn nhìn Mạnh Kỳ, miệng cười mà mắt không cười."
+    },
+    "47": {
+      "issue": "Đại từ 'ngài' không phù hợp với văn phong tiên hiệp trẻ tuổi (Mạnh Kỳ mới qua tuổi thiếu niên, xưng hô với chính mình/người khác phải là 'hắn' hoặc 'ta')",
+      "suggestion": "“Vậy họ thực sự muốn làm gì?” Mạnh Kỳ cười khẽ, môi hơi co lại vài lần, nhưng hắn chưa từng nghĩ rằng xuất thân của mình có thể bị Vương Tư Viễn và những người khác phát hiện..."
+    },
+    "51": {
+      "issue": "Tên riêng 郢城 trước dịch 'Thành Ấn', chỗ này dịch 'Ỷ Thành', cần thống nhất là Doanh Thành.",
+      "suggestion": "Mạnh Kỳ và Giang Chỉ Vi nhìn nhau, thực sự không biết tin đồn về Doanh Thành là chuyện gì."
+    },
+    "53": {
+      "issue": "Lại dịch 郢城 thành 'Ỷ Thành'",
+      "suggestion": "“Tin đồn Doanh Thành… nhà họ Mễ chắc chắn rõ ràng, trời còn sớm, chi bằng chúng ta đến nhà họ Mễ tìm Vương huynh?”"
+    },
+    "62": {
+      "issue": "Lọt tiếng Việt thô 'ji quản' và 'thịt dâm' (chưa thoát nghĩa chữ Hán '没吃过猪肉，也见过猪走路')",
+      "suggestion": "Mẹ kiếp, kỹ viện à... Mạnh Kỳ tuy chưa từng ăn thịt heo, cũng từng thấy heo chạy, nhìn biểu cảm của bọn họ, lập tức hiểu ra."
+    },
+    "63": {
+      "issue": "Họ 米 trước dịch Mễ, chỗ này dịch Mi, cần thống nhất. 'không thông' dịch sai nghĩa '无一不通' (không gì không thông, tinh thông tất cả)",
+      "suggestion": "Mễ Tử Kính cười hề hề: “Đa tạ Vương Tải huynh giữ mình cực kỳ chính trực, có hắn tháp tùng, gia phụ mới chấp thuận cho chúng ta đi. Tô công tử, cùng đi chứ? Tú Nguyệt Các là nơi đỉnh cấp nhất trên Thiên Tú Hà, các cô nương cầm kỳ thư họa không gì không thông, đảm bảo ngươi chỉ cần liếc mắt một cái là đã sắc thụ hồn dữ.”"
+    },
+    "64": {
+      "issue": "Lại lọt chữ 'ji馆'",
+      "suggestion": "Tuyệt sắc ta chưa từng thấy sao? Mạnh Kỳ thầm khinh bỉ, tuy rất phản đối thanh lâu kỹ viện, nhưng nghĩ đến việc phải hỏi thăm tin đồn ở Doanh Thành, bèn gật đầu đồng ý, chuẩn bị giả bộ qua loa, đàn bà trong lầu xanh, ai mà coi được?"
+    },
+    "76": {
+      "issue": "Dịch '联袂而至' thành 'liên miên mà đến' là sai nghĩa (phải là cùng tới, sóng vai mà đến)",
+      "suggestion": "Trò chuyện vài câu, Mạnh Kỳ còn chưa kịp hỏi han, bốn vị cô nương đã cùng nhau bước đến, có người thanh lệ như họa, có người diễm kiều đại phương, có người tú khí tư văn, cũng có người liễu mi phượng nhãn."
+    },
+    "85": {
+      "issue": "Thiếu từ hoặc dịch sót cấu trúc '原原本本...gửi cho công tử'",
+      "suggestion": "Niệm Tuyết cười khẽ: “Vừa nãy có vị cô nương bảo tiểu nữ gọi như vậy, rồi đem những lời nàng ấy hỏi thuật lại nguyên văn cho công tử.”"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": 426,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "18": {
+      "issue": "Dịch sai tên vật phẩm '真皇玺' thành Chân Hoàng Ấp",
+      "suggestion": "Chân Hoàng Ấn"
+    },
+    "21": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('Đệ tử' không phù hợp trong bối cảnh giao tiếp ngang hàng giữa huynh đệ kết nghĩa)",
+      "suggestion": "Đệ"
+    },
+    "22": {
+      "issue": "Dịch sai tên vật phẩm '真皇玺' thành Chân Hoàng Ấp, và lỗi gõ sai tên nhân vật Cao Lãn thành Cao Lả",
+      "suggestion": "Chân Hoàng Ấn ... Cao Lãm"
+    },
+    "23": {
+      "issue": "Lỗi gõ sai tên nhân vật Cao Lãn thành Cao Lãn",
+      "suggestion": "Cao Lãm"
+    },
+    "24": {
+      "issue": "Dịch sai tên vật phẩm '真皇玺' thành Chân Hoàng Ấp",
+      "suggestion": "Chân Hoàng Ấn"
+    },
+    "25": {
+      "issue": "Lỗi gõ sai tên nhân vật Cao Lãn thành Cao Lãn",
+      "suggestion": "Cao Lãm"
+    },
+    "26": {
+      "issue": "Đại từ xưng hô lộn xộn ('Ngài' không hợp khi nói về huynh đệ kết nghĩa)",
+      "suggestion": "Hắn"
+    },
+    "27": {
+      "issue": "Lỗi gõ sai tên nhân vật cao Lán thành cao Lán",
+      "suggestion": "Cao Lãm"
+    },
+    "28": {
+      "issue": "Lỗi gõ sai tên nhân vật Cao Lãn thành Cao Lãn",
+      "suggestion": "Cao Lãm"
+    },
+    "30": {
+      "issue": "Lỗi gõ sai tên nhân vật Cao Lán thành Cao Lán",
+      "suggestion": "Cao Lãm"
+    },
+    "40": {
+      "issue": "Cụm 'không phân biệt đâu là nào' dịch thô và tối nghĩa từ 不分彼此.",
+      "suggestion": "Nó hòa quyện với xác thịt, là một phần của ám kim, hòa làm một, làm tăng mạnh mẽ sức mạnh hộ thân."
+    },
+    "45": {
+      "issue": "Lỗi 'chướng môn' thay vì 'tụm/cửa yếu (罩门)' của Kim Chung Tráo.",
+      "suggestion": "Hắn lại nhắm mắt, mí mắt cũng phảng phất sắc vàng nhạt, thần thánh trang nghiêm, từ hôm nay, nhãn khiếu không còn là tử huyệt!"
+    },
+    "46": {
+      "issue": "Từ 'tinh diễm' không phù hợp ngữ cảnh miêu tả độ trong suốt.",
+      "suggestion": "Đạm kim lưu chuyển, trong suốt như ngọc, hộ thân chân khí vô hình mà cường hoành..."
+    },
+    "47": {
+      "issue": "'như thường người' lậm cấu trúc Hán (如常人).",
+      "suggestion": "...khí thế thu lại, tựa như người thường, nhưng ánh mắt sâu thẳm..."
+    },
+    "50": {
+      "issue": "'một lông không thể cộng, ruồi côn không thể rơi' dịch sai câu thành ngữ võ hiệp.",
+      "suggestion": "vượt qua cấp độ “lông gà không thêm nổi, ruồi nhặng không đậu được”, gọi là “nhất trần bất nhiễm”!"
+    },
+    "51": {
+      "issue": "'tổ khuyết' lệch thuật ngữ võ hiệp (祖窍 phải dịch là Tổ Khiếu), 'giết đòn' cứng nhắc, 'nhân thần' lệch với 'nguyên thần'.",
+      "suggestion": "“Cuối cùng cũng có thể tu luyện phần huyền công rèn luyện mi tâm tổ khiếu rồi.” Mạnh Kỳ thầm nghĩ, mình nhờ có huyễn hình, Bất Tử Ấn Pháp và Biến Thiên Kích Địa, tinh thần vẫn luôn mạnh hơn người cùng cấp rất nhiều, như thế mới có thể liên tiếp vận dụng các sát chiêu Ngoại Cảnh, nhưng chúng chung quy không phải pháp tu chính thống, hoặc là lối đi lệch pha, hoặc thiên về ứng dụng với đặc thù riêng, còn huyền công thuộc hàng tuyệt thế thần功, pháp môn tương ứng của chương Khai Khiếu trong việc ngưng tụ và đả thông huyền quan vượt xa đồng bối, nguyên thần của hắn sắp bước lên một đỉnh cao mới."
+    },
+    "53": {
+      "issue": "'cầu vấn' nên dịch thoát nghĩa hơn, 'tông sư chi tướng' dịch chưa mượt.",
+      "suggestion": "...trừ khi Mạnh Kỳ chủ động hỏi han, bằng không hắn chẳng có chút hứng thú với chuyện khác... đao pháp kiếm pháp dung hội thông suốt, loáng thoáng có khí chất tông sư tự lập một phái."
+    }
+  }
+}

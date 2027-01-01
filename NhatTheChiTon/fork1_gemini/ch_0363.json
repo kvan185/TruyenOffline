@@ -1,0 +1,109 @@
+{
+  "id": 363,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 93,
+  "auto_qc_count": 0,
+  "flagged_count": 25,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'sát khí huyết nhục' dịch thoát ý so với '杀戮血腥之意' (ý tứ sát lục huyết tinh), và từ 'đàng đàng' ít dùng trong văn phong tiên hiệp, nên dùng 'cuồn cuộn' hoặc 'uy nghiêm'.",
+      "suggestion": "Lưu Ly Phật Quang cùng hắc ám ma khí biến hóa chớp nhoáng nhiều lần, cuối cùng dơ bẩn chiếm thượng phong, toàn bộ khô thây đều chuyển sang màu mực, hắc quang lượn lờ, ý tứ sát lục huyết tinh trực xung nguyên thần, ma uy cuồn cuộn, cực kỳ kinh khủng!"
+    },
+    "2": {
+      "issue": "Tên nhân vật Bích Hỷ Nguyên Quân bị sai chính tả so với từ điển đã khóa (碧霞元君).",
+      "suggestion": "Bất quá phần lớn khí tức của nó dùng để kháng cự Lưu Ly Phật Quang, so với cảm giác kinh khủng đến cực điểm trước đó kém khá nhiều, dường như chỉ hơn Bích Xá Nguyên Quân một chút."
+    },
+    "3": {
+      "issue": "Cụm 'đương cơ lập đoán' giữ nguyên âm Hán Việt thô, nên dịch thuần Việt hoặc mượt mà hơn ('quyết định ngay lập tức').",
+      "suggestion": "Thấy biến hóa này, biết không thể kết thúc tốt đẹp, Mạnh Kỳ cùng mọi người đều sinh ra cảm giác sợ hãi, trầm trọng, kinh tâm động phách, nhưng bọn họ cũng từng trải qua sinh tử, sợ mà không loạn, hãi mà không hoảng, quyết định ngay lập tức, không chút do dự."
+    },
+    "14": {
+      "issue": "Cụm 'thiên sinh thứ bát khiếu' lậm cấu trúc Hán Việt, 'thiên sinh' ở đây là bẩm sinh/trời sinh. Đồng thời 'vượt qua những trói buộc cũ' sẽ mượt hơn 'trói buộc vốn có'.",
+      "suggestion": "Oanh, thiên sinh bát khiếu (hoặc: huyệt khiếu thứ tám bẩm sinh) lặng lẽ mở ra. Sự ủ mầm của sinh mệnh và chuyển hóa tinh khí dường như hóa thành cự luân, xoay chuyển điên cuồng, khiến chân khí của hắn, khiến tinh thần của hắn, đột phá những trói buộc vốn có, tiến thêm một bước!"
+    },
+    "16": {
+      "issue": "Câu 'Thiên chi thế run rẩy tại chỗ tám lần' dịch chưa thoát nghĩa của '势' trong võ đạo (thế/đại thế), và 'hư trảm tám đao tốc độ cao' nghe rất cứng.",
+      "suggestion": "Thiên chi thế tại chỗ run rẩy tám lần. Giống như chém gió tám đao với tốc độ cao, tử điện tràn ngập, hóa thành cuồng long."
+    },
+    "30": {
+      "issue": "Dịch sai cụm '磨盘大小' (to bằng cái cối xay) thành 'kích cỡ búa mài' làm sai nghĩa, đồng thời dùng từ Hán Việt 'Hắc ấn' trong khi câu gốc chỉ ghi '小印' (tiểu ấn).",
+      "suggestion": "Đổi thành: Tiểu ấn kích hoạt, hóa thành lớn bằng cối xay, ba con rồng vàng như có sinh mạng..."
+    },
+    "32": {
+      "issue": "Lỗi chính tả 'hóa thành... mượn thế ứng kiếm mà khai' nhưng cuối câu lại viết 'lẫn là/mượn là' (借是应剑而开). Chữ '借是' ở đây nghĩa là đều là, đều bị.",
+      "suggestion": "Đổi thành: ...ma khí Phật quang, đều bị kiếm này chém mở."
+    },
+    "35": {
+      "issue": "Thành ngữ '贼去楼空' (trộm đi nhà trống / người đi nhà trống) dịch thoát y nguyên 'như trộm đi lầu trống' nghe rất ngô nghê và tối nghĩa trong tiếng Việt.",
+      "suggestion": "Đổi thành: Tinh thần Mạnh Kỳ suy kiệt trống rỗng, thất khiếu chảy máu..."
+    },
+    "37": {
+      "issue": "Đoạn gốc ghi rõ Mạnh Kỳ dùng đao (刀身 - đao thân), dịch giả nhầm thành 'lưỡi kiếm'.",
+      "suggestion": "Đổi thành: ...chính xác đập vào thân đao của Mạnh Kỳ."
+    },
+    "40": {
+      "issue": "Cụm 'hất văng ngược' đọc chưa mượt, cấu trúc Hán Việt lỏng lẻo.",
+      "suggestion": "hất văng ngược ra"
+    },
+    "41": {
+      "issue": "Cụm 'khô thi' dùng làm danh từ gọi xác khô đôi khi nghe hơi cứng, nhưng chấp nhận được; 'cốt cách tan tành' hơi văn hóa khác, nên đổi thành xương cốt vỡ nát.",
+      "suggestion": "xương cốt vỡ nát"
+    },
+    "42": {
+      "issue": "Từ 'ít' hoặc 'chút' lặp nhẹ, 'trở nên khó khăn hơn đôi chút' ổn nhưng 'áp chế Phật quang' thành ra chủ ngữ thiếu từ nối.",
+      "suggestion": "việc áp chế Phật quang trở nên khó khăn hơn đôi chút"
+    },
+    "44": {
+      "issue": "Hàn Chư (Hàn Chi) là tên dị thú, chữ 螭 thường dịch là ly/chuy, không phải Chư.",
+      "suggestion": "Hàn Ly ập tới"
+    },
+    "50": {
+      "issue": "'Huyền Hoàng đại sáng' lậm cấu trúc Hán.",
+      "suggestion": "Huyền Hoàng sáng rực"
+    },
+    "52": {
+      "issue": "'Này tiêu bỉ trường' để nguyên Hán Việt trong ngữ cảnh này hơi sống sượng.",
+      "suggestion": "Bên này giảm bên kia tăng"
+    },
+    "53": {
+      "issue": "'Phiến nhược kinh hồng, kiêu nhược du long' giữ nguyên Hán Việt nhưng chỉnh lại chính tả câu chữ cho đúng thuần Việt.",
+      "suggestion": "Nhẹ nhàng như chim hồng kinh ngạc, uyển chuyển như rồng lượn"
+    },
+    "58": {
+      "issue": "Từ 'cang mang hào khoáng' sai chính tả âm Hán Việt (苍莽=thương mang, 浩瀚=hạo hải/hạo hãn).",
+      "suggestion": "thương mang hạo hãn"
+    },
+    "63": {
+      "issue": "Cụm 'mỹ bất năng thu' và 'tận đắc kiếm đạo pháp lý' còn lậm cấu trúc Hán Việt, 'nhiệt độ cao độ nội liễm' chưa thuần Việt.",
+      "suggestion": "Đẹp đến nao lòng, hoàn toàn lĩnh hội được pháp lý kiếm đạo, nhiệt độ cực kỳ thu liễm."
+    },
+    "64": {
+      "issue": "Từ 'vô khẩu bất nhập' (vô khổng bất nhập) dịch sai nghĩa/chính tả thành 'vô khẩu', 'kim hoàng hỏa' lậm Hán.",
+      "suggestion": "kẽ hở nào cũng chui vào, một luồng ngọn lửa vàng rực mang theo thiên long chi uy từ mi tâm càn quét xuống."
+    },
+    "66": {
+      "issue": "Cấu trúc 'trong thân khô xác' lậm Hán, 'hắc sắc ma diễm' nên dịch thuần nghĩa.",
+      "suggestion": "Đúng lúc này, trong cơ thể thây khô bùng phát ngọn lửa ma quái đen kịt..."
+    },
+    "67": {
+      "issue": "'trong thân khô xác' lậm Hán, 'hắc sắc ma diễm' nên dịch thuần nghĩa.",
+      "suggestion": "Tiếp đó, nó lại phân liệt thành các bóng đen, tung vó trốn về bốn phía, né tránh chiêu 'Băng Phong Thiên Lý' của Tề Chính Ngôn trong gang tấc..."
+    },
+    "68": {
+      "issue": "Cụm 'tập trung quan tâm' hoặc 'trọng điểm quan chiếu' dịch thành 'được ngoại cảnh cấp tà ma chú ý đặc biệt' nghe hơi văn phòng.",
+      "suggestion": "...trở thành mục tiêu chăm sóc đặc biệt của tên tà ma cấp ngoại cảnh này..."
+    },
+    "74": {
+      "issue": "Cụm 'quang côn hãn bất uý tử' giữ nguyên Hán Việt nghe cứng và khó hiểu với độc giả thuần Việt.",
+      "suggestion": "Hắn không phải kẻ vừa tuyệt vọng đã mất đi chiến ý, ngược lại mang phong thái lưu manh nhưng gan dạ, không sợ chết."
+    },
+    "75": {
+      "issue": "Câu tục ngữ '人死卵朝天，不死万万年' dịch thẳng 'Người chết trứng bay lên trời' rất thô và không thoát ý nghĩa giang hồ bặm trợn.",
+      "suggestion": "Chết là hết, sống thì vinh hiển! Có chết cũng phải kéo tên này chết chung!"
+    },
+    "88": {
+      "issue": "Câu văn lậm cấu trúc Hán Việt, cụm 'hoàn cảnh đặc định' và 'đình trệ' diễn đạt chưa thoát ý văn phong kiếm hiệp",
+      "suggestion": "Nó là chiêu thức Ngoại Cảnh, không mạnh hơn Kiếm Xuất Vô Ngã, nhưng trong hoàn cảnh cụ thể lại hữu dụng hơn Kiếm Xuất Vô Ngã, không có mạnh nhất, chỉ có phù hợp nhất!"
+    }
+  }
+}

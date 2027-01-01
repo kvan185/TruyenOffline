@@ -1,0 +1,53 @@
+{
+  "id": 423,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Sai tên riêng: Cao Lán",
+      "suggestion": "Cao Lãm"
+    },
+    "20": {
+      "issue": "Sai tên riêng: Cao Lán",
+      "suggestion": "Cao Lãm"
+    },
+    "26": {
+      "issue": "Sai từ: Chân Hoàng Ấp",
+      "suggestion": "Chân Hoàng Ấn"
+    },
+    "28": {
+      "issue": "Dịch chưa thoát nghĩa từ 甬道 và 灯台",
+      "suggestion": "hành lang / đường hầm thay vì hẻm; đèn bão / giá đèn thay vì đèn lồng"
+    },
+    "29": {
+      "issue": "Sai từ: Chân Hoàng Ấp",
+      "suggestion": "Chân Hoàng Ấn"
+    },
+    "31": {
+      "issue": "Dịch chưa thoát nghĩa từ 甬道",
+      "suggestion": "hành lang / đường hầm thay vì hẻm"
+    },
+    "32": {
+      "issue": "Dịch chưa thoát nghĩa từ 甬道",
+      "suggestion": "hành lang / đường hầm thay vì hẻm"
+    },
+    "48": {
+      "issue": "Dịch '燎原' thành 'thiêu rụi cả đồng bằng' là sai nghĩa gốc (liêu nguyên là cháy lan đồng cỏ, bùng cháy dữ dội).",
+      "suggestion": "Tàn lửa nhỏ, có thể bùng cháy cả đồng cỏ!"
+    },
+    "53": {
+      "issue": "Dịch '甬道' (Dũng đạo - hành lang, lối đi có mái che hoặc đường đi giữa hai vách đá) thành 'huyệt đạo' là sai nghĩa.",
+      "suggestion": "Con đường đá này rất đặc biệt..."
+    },
+    "56": {
+      "issue": "Dịch '将霸王绝刀带回道后' thành 'sau khi mang Bá Vương Tuyệt Dao trở về Đạo' là sai nghĩa (Đạo ở đây là chỉ 'Đạo Môn', 'đạo quán' hoặc phái của nàng, không phải Đạo giáo chung chung hay trừu tượng).",
+      "suggestion": "...mang Bá Vương Tuyệt Dao trở về Đạo môn, liền tự hủy nguyên thần mà chết."
+    },
+    "58": {
+      "issue": "Đại từ nhảy ngôi đột ngột từ ngôi thứ ba (hắn/Mạnh Kỳ) sang ngôi thứ nhất (ta) ở vế 'ta còn nghĩ'.",
+      "suggestion": "...khi nghe Cố Tiểu Tang kể chuyện Bá Vương, hắn còn tưởng Ngũ Đại Huyền Nữ thực ra là đồng minh với các phái gia tộc, nên mới có thể hại Bá Vương, nào ngờ cuối cùng nàng lại tự hủy để chết vì tình."
+    }
+  }
+}

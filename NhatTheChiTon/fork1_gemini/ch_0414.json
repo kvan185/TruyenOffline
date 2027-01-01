@@ -1,0 +1,53 @@
+{
+  "id": 414,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi dịch tên nhân vật '司空图' thành Tịch Không Đồ (ở các câu dưới vẫn bị lẫn lộn giữa Tịch Không Đồ và Tư Không Đồ), đồng thời cụm 'tảo dao tự tại' là dịch sai âm/nghĩa từ '逍遥自在'.; Cụm 'hung hăng' dùng không phù hợp khi tả năng lực bảo mệnh của võ công.",
+      "suggestion": "Sửa thành 'cường đại' hoặc 'vô cùng mạnh mẽ'."
+    },
+    "11": {
+      "issue": "Cụm 'lộn lộn đại thế' là lỗi dịch máy nghĩa bóng của từ '滚滚大势'.",
+      "suggestion": "Sửa thành 'cuồn cuộn đại thế'."
+    },
+    "12": {
+      "issue": "Cụm 'hữu tả hoàn giá' là giữ nguyên cấu trúc Hán Việt chưa thoát ý.",
+      "suggestion": "Sửa thành 'mặc cả ngược xuôi' hoặc 'trả giá kỳ kèo'."
+    },
+    "47": {
+      "issue": "Dịch sai cụm '内子亦知此门秘术' (vợ ta cũng biết môn bí thuật này) thành 'bif thuật của môn này', và '真皇玺' bị dịch nhầm thành 'Trân Hoàng Tỷ'.",
+      "suggestion": "…Ha, tốt! Nội tử cũng biết môn bí thuật này, khi ấy ngươi sẽ dùng ‘Chân Hoàng Ấn’ đổi lấy lợi ích để lấy."
+    },
+    "54": {
+      "issue": "Dịch sai từ '反噬' (phản phệ) thành 'phản kình'.",
+      "suggestion": "Bí thuật nhân quả quả nhiên huyền diệu không thể diễn tả, Tư Không Đồ thật sự không thể nhìn bề ngoài mà đoán bên trong, không lạ gì hắn có thể trốn thoát dưới đòn ám sát của Cố Tiểu Tang…… Mạnh Kỳ mở mắt, vừa kịp nhìn thấy Tư Không Đồ tự bốc cháy không cần lửa, âm hỏa từ trong cơ thể bắn ra, nhanh chóng thiêu hắn thành tro bụi, ban đầu nghi ngờ là phản phệ do hắn chuyển dịch nhân quả của chính mình."
+    },
+    "55": {
+      "issue": "Tên bảo vật '真皇玺' (Chân Hoàng Tẩy/Ấn) bị dịch sai chính tả thành 'Chân Hoàng Ấp'.",
+      "suggestion": "Rất nhanh, tại chỗ chỉ còn lại một con ấn nhỏ bằng vàng, Tư Không Đồ vẫn nói dối, hắn mang theo “Chân Hoàng Ấn” bên người!"
+    },
+    "56": {
+      "issue": "Tên địa danh '郢城' (Sính Thành) bị dịch sai thành 'Ấnh Thành'.",
+      "suggestion": "Con ấn nhỏ khắc bốn mặt có nông lâm ngư mục và sơn xuyên sông ngòi, tuy nhỏ nhưng mang lại cảm giác nặng như sơn nhạc, Mạnh Kỳ nhìn vào “nguyên hung” khiến dòng ngầm ở Sính Thành cuồn cuộn này, bỗng sinh ra cảm giác phi thực."
+    },
+    "59": {
+      "issue": "Tên địa danh '郢城' (Sính Thành) bị dịch sai thành 'Ấnh Thành' và '真皇玺' thành 'Chân Hoàng Ấp'.",
+      "suggestion": "Mình giả dạng Tư Không Đồ, dùng “Chân Hoàng Ấn” tiếp tục xúi giục dòng ngầm ở Sính Thành, tìm cơ hội dẫn dắt Thái Tử, Tấn Vương, Thần Thoại và La Giáo tranh đấu, để họ đánh nhau đến mức đầu rơi máu chảy!"
+    },
+    "62": {
+      "issue": "Dịch chữ '在下' thành 'tại hạ' là đúng nhưng '赵老五' (Triệu Lão Ngũ) có thể mượt hơn.",
+      "suggestion": "“An tâm, ta sẽ khiến Triệu Lão Ngũ trả một cái giá xứng đáng.”"
+    },
+    "65": {
+      "issue": "Tên bảo vật '真皇玺' bị dịch sai thành 'Chân Hoàng Ấp'.",
+      "suggestion": "Hơn nữa, nếu Tư Không Đồ không còn lộ diện, “Chân Hoàng Ấn” mất tung tích, Thái Tử, Tấn Vương và Thần Thoại đều rất có thể nghi ngờ đối phương đã đoạt được, từ đó ra tay thăm dò, gây ra tranh đấu."
+    },
+    "66": {
+      "issue": "Tên bảo vật '真皇玺' bị dịch sai thành 'Chân Hoàng Ấp'.",
+      "suggestion": "Hừ, mấy ngày sau, ta sẽ giấu kỹ “Chân Hoàng Ấn”, cười nhìn phong vân nổi lên!"
+    }
+  }
+}

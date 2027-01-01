@@ -1,0 +1,29 @@
+{
+  "id": 406,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "25": {
+      "issue": "Đại từ bị nhảy ngôi từ 'hắn' sang 'ngươi' (Vết thương trên cổ ngươi...).",
+      "suggestion": "Vết thương trên cổ hắn đã lành tới nửa phần..."
+    },
+    "37": {
+      "issue": "Từ 'Đốc Chủ' dùng sai, trong bối cảnh bang hội này phải là 'đà chủ'.",
+      "suggestion": "Ta theo dõi đà chủ Cái Bang, đã phát hiện nơi Lang Vương ẩn náu."
+    },
+    "43": {
+      "issue": "Ý chí phiêu dương là dịch thô từ tiếng Trung, không có nghĩa trong tiếng Việt. '飞扬之意' ở đây chỉ sự kiêu hãnh, hào khí, hừng hực tuổi trẻ.",
+      "suggestion": "sao có thể không có chút hào khí hừng hực"
+    },
+    "51": {
+      "issue": "Lỗi chính tả 'Tụ Kháo' thay vì 'tổ窍' (tổ khiếu), và cấu trúc 'cửu khiếu tề khai, sơ bộ tiếp xúc bí mật của Tụ Kháo ở mi tâm' bị lặp và sai nghĩa tổ khiếu.",
+      "suggestion": "cửu khiếu tề khai, sơ bộ tiếp xúc với bí ẩn của mi tâm tổ khiếu"
+    },
+    "54": {
+      "issue": "Từ 'thược' trong 'rút đao xuất thược' là sai chính tả hoặc dịch sai từ 'chỏm/vỏ'. Cần là 'rút đao ra khỏi vỏ'.",
+      "suggestion": "rút đao ra khỏi vỏ"
+    }
+  }
+}

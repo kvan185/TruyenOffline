@@ -1,0 +1,73 @@
+{
+  "id": 343,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'võ công không khí' dịch từ '空手功夫' (võ công tay không) bị sai nghĩa thành không khí.",
+      "suggestion": "Đổi thành 'võ công tay không'."
+    },
+    "5": {
+      "issue": "Đại từ xưng hô sai lầm: Huyền Bi là sư phụ của Mạnh Kỳ, nên xưng là 'vi sư', nhưng ở đây dịch thành 'tại hạ' là sai ngôi xưng.",
+      "suggestion": "Đổi 'tại hạ' thành 'vi sư'."
+    },
+    "10": {
+      "issue": "Lỗi chính tả 'Niệm Hoa Chỉ' (đúng ra theo bối cảnh Thiếu Lâm là 'Nhiếp Hoa Chỉ' hoặc giữ nguyên 'Niêm Hoa Chỉ').",
+      "suggestion": "Đổi thành 'Niêm Hoa Chỉ'."
+    },
+    "23": {
+      "issue": "Dịch cụm '有种苦笑不得的感觉' thành 'có chút cười không ra cười, khóc không ra khóc' nghe hơi lủng củng và văn phong không tự nhiên.",
+      "suggestion": "Đổi thành 'có cảm giác muốn cười mà không được, muốn khóc cũng không xong' hoặc 'dở khóc dở cười'."
+    },
+    "27": {
+      "issue": "Dùng 'Bàn tay Đại Lực Kim Cương' không đồng nhất với tên tuyệt học đã xuất hiện ở câu 21 ('Đại Lực Kim Cang Chưởng').",
+      "suggestion": "Đổi thành 'Đại Lực Kim Cang Chưởng'."
+    },
+    "30": {
+      "issue": "Dịch '刀法' thành 'Phép kiếm' là sai vì đây là đao pháp, không phải kiếm pháp. Đồng thời cụm 'Đại Lực Kim Cương thực thể thật bản' bị lỗi dịch máy lộn xộn ở cuối câu.",
+      "suggestion": "Sửa lại thành: 'Đao pháp của hắn nhập hóa... vài đòn đã áp chế được Đại Lực Kim Cang Chưởng của Chân Bản.'"
+    },
+    "32": {
+      "issue": "Cụm 'có điều có trật tự mà đỡ' dịch thoát ý kém, nghe cứng nhắc và tối nghĩa.",
+      "suggestion": "Sửa lại thành: 'rành mạch có trật tự mà đỡ lấy trường đao của Mạnh Kỳ.'"
+    },
+    "35": {
+      "issue": "Lỗi chính tả 'của khủng khiếp' -> 'sợ khủng khiếp' hoặc sai chữ Hán '恐怕' (e rằng) bị dịch nhầm thành 'khủng' trong 'khủng khiếp'.",
+      "suggestion": "Sửa thành: 'ẩn chứa sức bùng nổ đáng sợ.'"
+    },
+    "43": {
+      "issue": "Câu VI dịch tối nghĩa, lậm convert ('真本这是' dịch thành 'thật ra đã' nhưng bỏ sót chủ ngữ Chân Bản).",
+      "suggestion": "Việc có thể khiến mình buộc phải dùng linh giác để nắm bắt, cho thấy Chân Bản đã đạt đến Tiểu Viên Mãn..."
+    },
+    "44": {
+      "issue": "Lỗi 'trong tim khắc khởi' (vừa sai ngữ pháp vừa lậm Hán), và 'thay dao cho tim, thanh thản tiến tới một đao' chưa mượt.",
+      "suggestion": "Mạnh Kỳ trong lòng chấn động, không dám lơ là... lấy dao làm tay, lấy dao thay tâm, thong thả chém về phía trước một đao."
+    },
+    "49": {
+      "issue": "'phong lệ lâm li' là từ Hán Việt gượng gạo, không phù hợp miêu tả đao kiếm/chưởng pháp võ hiệp.",
+      "suggestion": "...thêm một loại sắc bén lăng lảnh, mang cảm giác đoạn tận phiền não."
+    },
+    "52": {
+      "issue": "Lỗi dịch sót/sai: 'đối mặt với đấm này' (phải là chưởng), 'ngẩng kiếm dài lên' (đang dùng đao), 'lại nhầm tên Chân Tuệ thay vì Chân Bản ở cuối câu'.",
+      "suggestion": "Đối mặt với chưởng này... bèn vung đao dài lên, liên trảm tốc độ cao... tàn phá Phật Quốc, dùng lực ép người, lấy mạnh phá trí!"
+    },
+    "58": {
+      "issue": "'thanh luyện' dịch sai nghĩa của 切磋 (thước tha/giao lưu, so tài, cắt mài).",
+      "suggestion": "Đã là tỷ thí (hoặc so tài), Mạnh Kỳ đành thu đao vào vỏ, không truy kích nữa."
+    },
+    "59": {
+      "issue": "Dùng 'bảy lỗ', 'tám lỗ', 'chín lỗ' nghe thô, trong cảnh giới Khai Khiếu nên dùng thuật ngữ chuẩn hoặc 'khiếu huyệt'.",
+      "suggestion": "cho dù bần tăng có mở bảy khiếu cũng không đánh lại thí chủ, e rằng phải đến tám khiếu mới được, không đúng, lúc bần tăng mở tám khiếu thì thí chủ e là đã chín khiếu rồi, vẫn đánh không lại..."
+    },
+    "61": {
+      "issue": "Dịch sai cụm từ '扬长而去' thành 'dương dương tự đắc rời đi' (sai nghĩa, thực tế là nghênh ngang rời đi / phủi áo ra đi).",
+      "suggestion": "nghênh ngang rời đi"
+    },
+    "63": {
+      "issue": "Dịch '半空' (giữa không trung) thành 'trong không gian nửa trên' nghe cứng và lạ tai.",
+      "suggestion": "giữa không trung"
+    }
+  }
+}

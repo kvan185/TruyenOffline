@@ -1,0 +1,101 @@
+{
+  "id": 358,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "3": {
+      "issue": "“Côm kia thế nào? Cảm gi¬m có tầm Bán Bộ Ngoại Cảnh kém một chút.” chưa mượt và hơi cứng cấu trúc so với nguyên tác (chḟ 较差半步外景).",
+      "suggestion": "“Con kia thế nào? Cảm gi¬m hơi kém Bán Bộ Ngoại Cảnh một chút.”"
+    },
+    "9": {
+      "issue": "Lỗi dư thừa từ lọt tiếng Trung trong tag website (一本读小说) và lỗi gõ sai chính tả “Phong Thần Thác”.",
+      "suggestion": "Bỏ chữ “one book”/tag web, sửa thành “Fong Thần Cước”."
+    },
+    "13": {
+      "issue": "“quỷ dị một gập” nghe cứng ngắc và không thuận tai tiếng Việt.",
+      "suggestion": "“thân hình quỷ dị lạch một cái” hoặc “bẻ ngoặt một cái đầy quỷ dị”."
+    },
+    "20": {
+      "issue": "Câu 'xung quanh những tia sét tím ngoằn ngoèo không ngừng giáng xuống' chưa chuyển tải hết ý '紫色雷蛇游荡' (mãng xà sét tím du động/quanh quẩn). Từ 'đập vỡ' cho '击碎著' chưa thực sự mượt.",
+      "suggestion": "xung quanh những đạo lôi xà màu tím lượn lờ, không ngừng đánh nát lớp vảy giáp ghê tởm."
+    },
+    "22": {
+      "issue": "Dịch '无角之龙' thành 'rồng không sừng' sát nghĩa đen nhưng văn phong võ hiệp chưa hay, nên dùng 'giao long không sừng' hoặc 'giảo long'. 'Ánh sáng xanh biếc' chưa bật lên được vẻ '幽蓝' (xanh u u/xanh thẫm).",
+      "suggestion": "một đạo hàn quang tựa như giao long không sừng, mang theo ánh sáng xanh u ám, từ xa chém thẳng về phía ác ma."
+    },
+    "26": {
+      "issue": "Cụm '沧海' và '劈山裂洋' dịch thành 'thái hải, phách sơn liệt dương' là sai âm và sai nghĩa (洋 là đại dương/biển lớn chứ không phải dương trong mặt trời).",
+      "suggestion": "hoành kích thương hải, phách sơn liệt dương -> hoành kích thương hải, bổ núi rẽ biển"
+    },
+    "27": {
+      "issue": "Cụm '所创严重的元神' (nguyên thần bị trọng thương) dịch thành 'nguyên thần bị tổn thương nặng nề co rụt vào trong cơ thể' có phần lủng củng, '所创' ở đây là do thương thế gây ra.",
+      "suggestion": "nguyên thần bị trọng thương chui ngược vào trong cơ thể."
+    },
+    "28": {
+      "issue": "Từ '速成品' dịch là 'phế phẩm' là sai nghĩa gốc (sản phẩm làm nhanh/hàng gia công nhanh/sản phẩm ăn liền).",
+      "suggestion": "kiên cường hơn nhiều so với loại hàng thành phẩm nhanh do ma khí quán thể."
+    },
+    "35": {
+      "issue": "Cụm '腹诽了一副他的土豪做派' (thầm chê bai một điệu bộ nhà giàu của hắn) dịch thành 'thầm chửi rủa thói nhà giàu của hắn, coi thường...' bị lệch nghĩa và cấu trúc.",
+      "suggestion": "khiến Mạnh Kỳ lại thầm mắng điệu bộ nhà giàu của hắn, tiểu 'tiền' cũng không thèm để mắt tới."
+    },
+    "37": {
+      "issue": "Cụm '绕过河边一处树林后' (đi vòng qua một khu rừng bên sông) dịch thành 'Quanh qua một khu rừng ven sông' từ 'Quanh qua' nghe không tự nhiên.",
+      "suggestion": "Đi vòng qua một khu rừng ven sông, mắt Mạnh Kỳ bỗng trừng lớn..."
+    },
+    "46": {
+      "issue": "Cấu trúc 'ngay vào thân nàng' lặp từ và chưa thuận tai, dịch từ '合身一扑，就扑到了江芷微身上' thành lao thẳng vào người Giang Chỉ Vi sẽ tự nhiên hơn.",
+      "suggestion": "Mạnh Kỳ lại sợ hãi lẫn ngạc nhiên, nhưng không kịp rút kiếm; bóng máu di chuyển nhanh đến mức gần như không thể bắt kịp, nó lao thẳng vào người Giang Chỉ Vi."
+    },
+    "53": {
+      "issue": "Từ 'hỗn' trong 'gầm lên' không hợp ngữ cảnh, '吼刀' nghĩa gốc là gầm lên kèm theo đao ý hoặc quát lên xuất đao.",
+      "suggestion": "“Trấn Ma Tháp!” Mạnh Kỳ quát lớn, tay phải cầm “Thiên Chi Thương”, tay trái “Lưu Hỏa” đã sẵn sàng xuất chiêu."
+    },
+    "55": {
+      "issue": "Dùng dấu chấm giữa câu ('...khi Giang Chỉ Vi. 就已...').",
+      "suggestion": "Khi huyết ảnh vừa lao đến người Giang Chỉ Vi, Nguyễn Ngọc Thư đã lấy Trấn Ma Tháp ra, nhân lúc Phật Tiền Thanh Đăng ảnh hưởng, liền tế nó ra."
+    },
+    "56": {
+      "issue": "Lỗi gõ phím '之上有都'.",
+      "suggestion": "Tháp lưu ly bảy tầng tỏa sáng rực rỡ, trên mỗi tầng đều nổi lên hình tượng La Hán, Bồ Tát, mỗi vị đều đang giảng kinh thuyết pháp, hội tụ thành những tàn ảnh cuồn cuộn."
+    },
+    "58": {
+      "issue": "Cụm 'cảm giác huyết ảnh mơ hồ biến mất' dịch thô từ '模模糊糊的血影感消失', nên thoát ý là hình thù huyết ảnh mơ hồ tiêu tán.",
+      "suggestion": "Toàn thân ma khí của nó phun trào, hình thù huyết ảnh mơ hồ tiêu tán, lộ ra nguyên hình, hóa ra là một tấm ma bì màu máu, có mắt có mũi!"
+    },
+    "59": {
+      "issue": "Lỗi chấm câu giữa câu ('想都没想。就一剑...').",
+      "suggestion": "Chỉ có năm tức thời gian! Mạnh Kỳ không nghĩ ngợi gì, lập tức đâm một kiếm."
+    },
+    "61": {
+      "issue": "Dùng từ 'kích thước' nghe hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "Khi kiếm này được ra, Phật Tiền Thanh Đăng nhạt dần, thu lại lớn nhỏ như cũ; lại treo trên ngực Mạnh Kỳ."
+    },
+    "65": {
+      "issue": "Thiếu sót tên bảo vật trong bản dịch, 'Phật Tiền Thanh Đăng' đã khóa trong từ điển nhưng ở đây dịch cộc lốc là 'ánh sáng Phật Tiền'.",
+      "suggestion": "Giang Chỉ Vi chỉnh một nhịp thở, nhờ đó ra kiếm, không còn giữ lại gì; Phật Tiền Thanh Đăng vì thế mà nhạt đi, giữa thiên địa như chỉ còn một chùm sáng rực rỡ của kiếm."
+    },
+    "66": {
+      "issue": "Từ 'trộn' hoặc 'nghiền nát' nghe ổn hơn nhưng 'gió lốc' không có, chữ 'chuyên sâu' sai nghĩa 'chức năng...'. Cụm 'chấn nhiếp tà ma hiệu quả凸显' bị dịch cứng.",
+      "suggestion": "Kiếm quang thuận theo quy luật mông lung nào đó, nhẹ nhàng xuyên thủng lớp băng, một điểm trúng tâm mi Huyết Sắc Ma Bì, kiếm khí kích động, hiệu quả trấn áp tà ma hiển lộ rõ ràng, nghiền nát nguyên thần."
+    },
+    "69": {
+      "issue": "Cụm 'với năng lực không sợ tổn thương bình thường của Huyết Ma' hơi lủng củng; 'Tiểu Thực Khách' là biệt hiệu nhưng có thể dịch mượt hơn; 'Lệnh Ma' ở câu 74 bị lẫn.",
+      "suggestion": "Mạnh Kỳ thầm may mắn, nếu không có Trấn Ma Tháp, với năng lực miễn dịch sát thương thông thường của Huyết Ma, bọn hắn e rằng hung nhiều cát ít, cơ hội duy nhất là Tiểu Thực Khách dùng Lang Hoàn Thập Nhị Thần Âm ảnh hưởng, Tề sư huynh toàn lực thi triển, phát ra một đòn Ngoại Cảnh để khống chế nó, còn mình thì dùng Thiên Lôi cùng một tia Bát Bộ Thiên Long Hỏa cùng các công kích khắc chế tà ma để thử gây sát thương chí mạng, đến lúc đó, nếu Chỉ Vi và Triệu Hằng mỗi người có thủ đoạn tương tự, thì vẫn còn hy vọng, bằng không Huyết Ma hồi phục lại khí lực, nơi đây sẽ chỉ còn lại một đống da người."
+    },
+    "74": {
+      "issue": "Cụm 'Mỗi người cứu mạng ta và Chỉ Vi một mạng' lủng củng, lậm cấu trúc. 'Lệnh Ma' xuất hiện đột ngột trong bản dịch (CN là 烈焰人魔 - Liệt Diễm Nhân Ma).",
+      "suggestion": "Phải cảm tạ Bôn Ba Nhi Bá, đã cứu mạng ta và Chỉ Vi mỗi người một lần... Mạnh Kỳ thầm thở phào, ngư linh nhuyễn giáp của hắn đã vỡ vụn trong ngọn lửa của Liệt Diễm Nhân Ma khi bị vây công ở Sơn Thần Miếu, không thể sửa chữa, nhưng nó đã đổi lấy chiến thắng một chọi ba, coi như đáng đồng tiền bát gạo."
+    },
+    "77": {
+      "issue": "Tên riêng '碧霞元君' dịch là Bích Hỷ là sai âm Hán Việt chuẩn, phải là Bích Hà Nguyên Quân.",
+      "suggestion": "\"Chúng ta đã có năm viên Ma Tinh, dù Bích Hà Nguyên Quân chỉ lấy được một viên, cũng đủ để đánh sập thông đạo, không bằng cứ thế quay về, ẩn nấp gần lối vào, nếu gặp tà ma cường đại, còn có thể trực tiếp về Cực Thiên Điện, chúng không thể thông qua thông đạo bất ổn này để giáng lâm.\" Mạnh Kỳ đưa ra đề nghị của mình."
+    },
+    "80": {
+      "issue": "Tên riêng '碧霞元君' đã được quy ước dịch là Bích Hà Nguyên Quân, bản dịch viết thành Bích Hỷ Nguyên Quân là sai âm Hán Việt.",
+      "suggestion": "Mong rằng Bích Hà Nguyên Quân đừng để chúng ta thất vọng."
+    }
+  }
+}

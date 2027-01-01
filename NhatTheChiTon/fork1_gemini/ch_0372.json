@@ -1,0 +1,101 @@
+{
+  "id": 372,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'chứng tỏ trời lạnh buốt' lạm dụng cấu trúc Hán Việt, hơi cứng.",
+      "suggestion": "Làm nổi bật cái lạnh thấu xương."
+    },
+    "8": {
+      "issue": "Từ 'thần quang' là yếu tố tiên hiệp cao cấp, bản gốc chỉ là '目力' (tầm mắt, thị lực/nhãn lực).",
+      "suggestion": "dùng thị lực / nhãn lực / tập trung nhìn vào"
+    },
+    "11": {
+      "issue": "Có sót mã nguồn '长风文学..' trong bản dịch.",
+      "suggestion": "Xóa bỏ đoạn mã '长风文学..' bị lọt vào."
+    },
+    "13": {
+      "issue": "Câu 'chỉ' tách rời cú pháp và có từ 'khô lương' (chữ Hán), thông dụng hơn là 'lương khô'.",
+      "suggestion": "chỉ tiện tay quét dọn tuyết tích, lấy lương khô ra..."
+    },
+    "20": {
+      "issue": "\"Gió lạnh đang lúc thịnh hành\" dùng từ \"thịnh hành\" không hợp cảnh sắc thời tiết.",
+      "suggestion": "Gió lạnh đang thổi mạnh, thổi cửa sổ..."
+    },
+    "21": {
+      "issue": "\"chỉ là người gặp nhau qua sông\" là dịch thô câu \"萍水相逢\" (bèo nước gặp gỡ).",
+      "suggestion": "...chúng ta chỉ bèo nước gặp nhau, tốt nhất không nên bàn luận về tiểu đạo trưởng..."
+    },
+    "22": {
+      "issue": "\"chạy trong đêm tuyết\" ở câu 21 nhưng bản dịch câu 22 lại dùng \"phiêu bạt\" cho từ \"奔走\" (bôn ba / vội vã chạy nạn).",
+      "suggestion": "Nghe thấy hai chữ \"bôn ba\", bầu không khí vốn đã hơi sống động lập tức lại trở nên đông cứng."
+    },
+    "25": {
+      "issue": "\"Phần công lực này phi thường bất phàm!\" câu văn bị cứng, lậm cấu trúc Hán.",
+      "suggestion": "Khinh công bực này quả thực phi phàm!"
+    },
+    "27": {
+      "issue": "\"hợp nhất thiên nhân, trở về trong tử cung\" dịch chữ \"复归胎中的感觉\" quá thô, \"hai ba mươi tấc\" sai đơn vị khoảng cách (trượng).",
+      "suggestion": "Trong trạng thái của Dịch Cân Kinh, ta như có một loại cảm giác thiên nhân hợp nhất, trở về cõi hồng mông trong bụng mẹ, nhờ đó, sự cảm nhận đối với vây quanh vượt qua bình thường, dù cách nhau hai ba mươi trượng cũng như thấy bằng mắt, nghe bằng tai."
+    },
+    "33": {
+      "issue": "\"Hồng tuyến phu nhân\" nên để nghĩa Hán Việt hoặc dịch thuần vì đây là danh hiệu giang hồ, thêm nữa \"hốt nhiên\" dùng sai từ tiếng Việt.",
+      "suggestion": "Nữ nhân dây đỏ với lão giả lưng còng không nhóm lửa, trực tiếp ngồi bệt xuống đất, ánh mắt đánh giá Văn tiên sinh và lão giả đầu hói, trước tiên là nghi hoặc, tiếp theo là bừng tỉnh, rồi lộ ra vài phần khinh miệt, như thể trước đây từng quen biết."
+    },
+    "35": {
+      "issue": "\"ẩn mình khí thế\" nghe không thuận tai.",
+      "suggestion": "Lại một đám người tới, thu liễm khí tức, lén lút rình rập..."
+    },
+    "36": {
+      "issue": "\"thị giác sai lệch tinh vi\" lủng củng.",
+      "suggestion": "...hắn có một góc nhìn tinh tế và kỳ lạ đối với nội công, đao pháp và kiếm pháp đã học, như đang soi rọi chúng từ một góc độ khác, một góc độ cao ngạo nhìn xuống."
+    },
+    "39": {
+      "issue": "\"ma ác không\" nghe ngang và không thuần Việt.",
+      "suggestion": "...chẳng lẽ là ác quỷ?"
+    },
+    "52": {
+      "issue": "Dịch sai tên nhân vật (Nàng Hồng Tiên) và xưng hô sai giới tính (Bà Hoàng Phủ), lạm dụng từ Hán Việt thô cứng.",
+      "suggestion": "Phu nhân Hồng Tuyến rút vỏ kiếm ra một tiếng ‘keng’, chỉ lên mái nhà, lớn tiếng quát: “Các ngươi thừa nước đục thả câu, há lại cho rằng Tụ Thần Trang không có trợ thủ? Hoàng Phủ tiền bối hành hiệp trượng nghĩa nhiều năm, không tiếc chỉ điểm vãn bối, bạn bè cố cựu khắp thiên hạ, há là thứ các ngươi có thể bắt nạt?”"
+    },
+    "53": {
+      "issue": "Dịch lủng củng, lọt nguyên âm Hán Việt không cần thiết ('Khí tiếc', 'thập chỉ chi số', 'tri nan nhi thối').",
+      "suggestion": "“Ha ha.” Giọng nói âm u lớn tiếng cười nói: “Đáng tiếc bạn bè cố cựu của hắn không có cường giả Ngoại Cảnh, cho nên từ khi tuyên bố hôn ước đến nay, suốt ba tháng trời, bao gồm cả hai người các ngươi, người đến Tụ Thần Trang tương trợ đếm trên đầu ngón tay. Hơn nữa sau khi bị bản tọa khuyên nhủ, đại bộ phận đều biết khó mà lui, số ít còn lại thì đi đoàn tụ với Hoàng Phủ Đào rồi.”"
+    },
+    "55": {
+      "issue": "Dịch sót và giữ nguyên cụm Hán Việt chưa thuần Việt hóa ở đoạn cuối câu.",
+      "suggestion": "Phu nhân Hồng Tuyến giận quá hóa cười, chỉ kiếm về phía Văn tiên sinh và lão giả trọc đầu: “Phải, ta biết phần lớn người đời quả thực là quân vong ân bội nghĩa, ăn cháo đá bát. Ngươi! Văn Kỳ昌, từng bị Vĩ Thủy Lục Quỷ truy sát ngàn dặm, suýt chút nữa mất mạng, may nhờ Hoàng Phủ tiền bối đi ngang qua ra tay cứu giúp mới thoát nạn. Sau đó hắn thấy ngươi trọng thương khó lành, giữ ngươi lại Tụ Thần Trang làm chấp sự, còn làm mai gả vợ cho ngươi, có đúng thế không?”"
+    },
+    "57": {
+      "issue": "Lỗi dịch nghĩa từ vựng ('lại có cảm giác nộ quý thành nộ' là dịch sai từ thẹn hóa giận).",
+      "suggestion": "Nàng lần lượt điểm tên từng người, khiến Văn tiên sinh, lão giả trọc đầu cùng những người khác đỏ bừng cả mặt, vừa xấu hổ vừa hổ thẹn, đồng thời lại sinh ra cảm giác thẹn quá hóa giận."
+    },
+    "58": {
+      "issue": "Dịch sai xưng hô ('bà Hoàng Phủ', 'yếu nữ', 'cô Hoàng Phủ') và câu văn bị lậm văn phong convert.",
+      "suggestion": "“Các ngươi chính là báo đáp hắn như vậy sao? Vào lúc Tụ Thần Trang gặp nguy nan, lại dẫn theo đám cao thủ bỏ trốn?” Phu nhân Hồng Tuyến quát lên: “Ta dẫu là nữ nhi tay yếu chân mềm, nhưng cũng từng được Hoàng Phủ tiền bối chỉ điểm, đại ân đại đức này khắc ghi trong lòng. Ngày hôm nay, dẫu có tan xương nát thịt, ta cũng phải đến Tụ Thần Trang, đòi lại công đạo cho Hoàng Phủ tiểu thư!”"
+    },
+    "59": {
+      "issue": "Giữ nguyên các chú thích trong ngoặc đơn dạng convert ('đa hoạt', 'như kim', 'này', 'trị') làm hỏng hoàn toàn câu văn tiếng Việt.",
+      "suggestion": "Sái Ngoại Thần Lạc cũng đứng dậy, cất giọng già nua nói: “Nếu không có Hoàng Phủ Trang chủ, lão lạc đà ta đã chết từ ba mươi năm trước rồi. Sống thêm ba mươi năm, sống thêm ba mươi năm phong lưu rực rỡ, nay dùng bộ xương già này để đổi, đáng lắm!”"
+    },
+    "60": {
+      "issue": "Cụm 'Đầu óc gỗ dâu' là dịch thô từ '榆木脑袋' (đầu gỗ, u mê), nghe rất kỳ quái trong tiếng Việt.",
+      "suggestion": "Đầu gỗ u mê, không biết sống chết!"
+    },
+    "62": {
+      "issue": "Cụm 'khí phóng đãng' dịch chữ '逍遥' (tiêu dao) chưa chuẩn, 'phóng đãng' mang nghĩa lệch về phong lưu trụy lạc. 'Áo gấm nước' chưa sát '水合服'.",
+      "suggestion": "Nàng Hồng Tiên cùng những người khác quay đầu nhìn, chỉ thấy bên đống lửa trong cùng, một đạo sĩ thanh tú đứng dậy, mặc đạo bào Thủy Hợp, thắt đai lụa, đi giày cỏ, sau lưng giắt bảo kiếm, đeo đao dài, tự mang một cỗ phong thái tiêu dao thoát tục."
+    },
+    "65": {
+      "issue": "Tên nhân vật '塞外神驼' bị dịch thành 'Sắc Ngoại Thần Đà' là sai, '塞外' phải dịch là Tái Ngoại.",
+      "suggestion": "Hắn tiếp lời Hồng Tiên phu nhân lúc nãy, từ tốn nói, khiến Văn Kỳ Xương và Trì Phong cảm khái không thôi, khiến Hồng Tiên phu nhân giận dữ trừng mắt, khiến Tái Ngoại Thần Đà sắc mặt âm trầm."
+    },
+    "70": {
+      "issue": "'舌战春雷' là khẩu công/âm công đặc thù, dịch thành 'Xuân Lôi Chi Chiến' làm mất nghĩa thuật ngữ võ hiệp.",
+      "suggestion": "Lời chưa dứt, chỉ thấy Mạnh Kỳ dùng khẩu công như sấm sét mùa xuân, âm thanh thu lại thành một bó:"
+    }
+  }
+}

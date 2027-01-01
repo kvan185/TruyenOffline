@@ -45,7 +45,7 @@ MODERN_CN_RE = re.compile(r"穿越前|地球|前世|现代|电脑|手机|公司|
 TOI_SAFE_RE = re.compile(r"\b(?:tôi luyện|tôi rèn|nước tôi|lò tôi|tôi tớ|tôi đòi|bề tôi|tôi trung|người tôi)\b", re.I)
 MODERN_PRONOUN_RE = re.compile(r"\b(?:tôi|anh ấy|cô ấy)\b", re.I)
 MODERN_CO_HO_RE = re.compile(
-    r"(?<!Độc )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt)\b)[A-ZÀ-Ỹ][a-zà-ỹ]+"
+    r"(?<!Độc )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt|Băng|Thành)\b)[A-ZÀ-Ỹ][a-zà-ỹ]+"
 )
 
 
@@ -135,13 +135,13 @@ class KeyPool:
 def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
     url = "https://api.groq.com/openai/v1/chat/completions"
     last_err = None
-    for round_wait in (0, 15, 30, 60):
+    for round_wait in (0, 10, 25, 45):
         if round_wait:
             time.sleep(round_wait)
         attempts = max(1, pool.alive_count())
         for _ in range(attempts):
             key = pool.next_key()
-            pool.wait_and_stamp(key, min_interval=1.5, always_pace=True)
+            pool.wait_and_stamp(key, min_interval=0.8, always_pace=True)
             payload = {
                 "model": model,
                 "messages": [
@@ -152,6 +152,8 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
             }
             if "qwen" in model.lower():
                 payload["reasoning_effort"] = "none"
+            elif "gpt-oss" in model.lower():
+                payload["reasoning_effort"] = "low"
             req = urllib.request.Request(
                 url,
                 data=json.dumps(payload).encode("utf-8"),
@@ -172,7 +174,7 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
                     pool.mark_dead(key)
                     continue
                 if e.code in (429, 500, 502, 503):
-                    pool.mark_cooldown(key, 75.0 if e.code == 429 else 10.0)
+                    pool.mark_cooldown(key, 35.0 if e.code == 429 else 8.0)
                     continue
                 raise RuntimeError(last_err)
             except Exception as e:
@@ -183,49 +185,62 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
 
 def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
     last_err = None
-    for round_wait in (0, 10, 25, 45, 75):
-        if round_wait:
-            time.sleep(round_wait)
-        attempts = max(1, pool.alive_count())
-        for _ in range(attempts):
-            key = pool.next_key()
-            pool.wait_and_stamp(key, min_interval=1.5, always_pace=True)
-            pool.wait_and_stamp(key, min_interval=4.5, always_pace=True)
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
-            payload = {
-                "systemInstruction": {"parts": [{"text": sys_prompt}]},
-                "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-                "generationConfig": {
-                    "temperature": 0.1,
-                    "responseMimeType": "application/json",
-                },
-            }
-            req = urllib.request.Request(
-                url,
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=60) as resp:
-                    res = json.loads(resp.read().decode("utf-8"))
-                pool.mark_verified(key)
-                return res["candidates"][0]["content"]["parts"][0]["text"]
-            except urllib.error.HTTPError as e:
-                body = e.read().decode("utf-8", errors="replace")
-                last_err = f"HTTP {e.code}: {body[:200]}"
-                if e.code in (401, 403) or '"quota_limit_value": "0"' in body:
-                    pool.mark_dead(key)
-                    continue
-                if e.code in (429, 500, 502, 503):
-                    if "PerDay" in body or "per_day" in body.lower():
+    fallback_models = [model]
+    if model == "gemini-3.5-flash-lite":
+        fallback_models.append("gemini-3.1-flash-lite")
+
+    for cur_model in fallback_models:
+        consec_503 = 0
+        for round_wait in (0, 5, 15):
+            if round_wait:
+                time.sleep(round_wait)
+            attempts = max(1, min(pool.alive_count(), 6))
+            for _ in range(attempts):
+                key = pool.next_key()
+                pool.wait_and_stamp(key, min_interval=1.5, always_pace=True)
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{cur_model}:generateContent?key={key}"
+                payload = {
+                    "systemInstruction": {"parts": [{"text": sys_prompt}]},
+                    "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+                    "generationConfig": {
+                        "temperature": 0.1,
+                        "responseMimeType": "application/json",
+                    },
+                }
+                req = urllib.request.Request(
+                    url,
+                    data=json.dumps(payload).encode("utf-8"),
+                    headers={"Content-Type": "application/json"},
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=45) as resp:
+                        res = json.loads(resp.read().decode("utf-8"))
+                    pool.mark_verified(key)
+                    return res["candidates"][0]["content"]["parts"][0]["text"]
+                except urllib.error.HTTPError as e:
+                    body = e.read().decode("utf-8", errors="replace")
+                    last_err = f"HTTP {e.code} ({cur_model}): {body[:200]}"
+                    if e.code in (401, 403) or '"quota_limit_value": "0"' in body:
                         pool.mark_dead(key)
                         continue
-                    pool.mark_cooldown(key, 75.0 if e.code == 429 else 10.0)
-                    continue
-                raise RuntimeError(last_err)
-            except Exception as e:
-                last_err = str(e)
-                time.sleep(0.5)
+                    if e.code in (500, 502, 503):
+                        consec_503 += 1
+                        pool.mark_cooldown(key, 8.0)
+                        if consec_503 >= 3:
+                            break
+                        continue
+                    if e.code == 429:
+                        if "PerDay" in body or "per_day" in body.lower():
+                            pool.mark_dead(key)
+                            continue
+                        pool.mark_cooldown(key, 45.0)
+                        continue
+                    raise RuntimeError(last_err)
+                except Exception as e:
+                    last_err = str(e)
+                    time.sleep(0.5)
+            if consec_503 >= 3:
+                break
     raise RuntimeError(f"Gemini failed ({model}): {last_err}")
 
 
@@ -444,10 +459,10 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
             "Dòng nào đã mượt sẵn thì BỎ QUA.\n"
             'Trả về JSON: {"notes": [{"id": 0, "issue": "...", "suggestion": "..."}]}'
         )
-        for start_i in range(0, len(cn_lines), 20):
+        for start_i in range(0, len(cn_lines), 40):
             sub_pairs = "\n".join(
                 f"[{i}] CN: {cn_lines[i]}\n    VI: {vi_lines[i]}"
-                for i in range(start_i, min(start_i + 20, len(cn_lines)))
+                for i in range(start_i, min(start_i + 40, len(cn_lines)))
             )
             raw_g = ""
             if gemini_pool is not None and gemini_pool.alive_count() > 0:
@@ -494,8 +509,8 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
             "5. BẮT BUỘC trả về đúng định dạng `[id] <toàn bộ câu đã sửa>` cho TẤT CẢ các id được gửi, mỗi dòng một id."
         )
         flagged_ids = sorted(flagged.keys())
-        for b_start in range(0, len(flagged_ids), 8):
-            batch_ids = flagged_ids[b_start:b_start + 8]
+        for b_start in range(0, len(flagged_ids), 12):
+            batch_ids = flagged_ids[b_start:b_start + 12]
             prompt_lines = []
             for nid in batch_ids:
                 prompt_lines.append(

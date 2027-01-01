@@ -1,0 +1,61 @@
+{
+  "id": 341,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi gõ sai tên nhân vật trong bản dịch (Chân Hòa thành Trân Hòa)",
+      "suggestion": "Giống như nửa thân sắt tháp, Chân Hòa và Chân Định đều lộ vẻ kinh hãi trên mặt."
+    },
+    "14": {
+      "issue": "Lỗi gõ sai tên nhân vật (Trân Hòa), dịch lủng củng 'không một chút bất nhẫn chờ đợi, áo xanh rải rác, hai tay đỡ sau lưng'",
+      "suggestion": "Lúc ấy, Chân Hòa thu lại tâm trạng kinh ngạc, lặng lẽ đánh giá Mạnh Kỳ, chỉ thấy hắn không hề có chút thiếu kiên nhẫn khi chờ đợi, áo xanh tiêu sái, vạt áo khẽ động, chắp tay sau lưng."
+    },
+    "15": {
+      "issue": "Sai đại từ nhân xưng (ta thay vì mình/hắn) và dịch cứng đoạn 'luyện tập với... chân run rụt'",
+      "suggestion": "Trân Hòa bất chợt nhớ lại quá khứ, năm xưa chính mình từng tỷ thí với sư đệ Chân Định, bị khí thế của hắn áp đảo, sợ tới mức chân mềm nhũn, thành ra có sức mạnh đầy mình mà không phát huy được, thua một cách vô cùng dứt khoát."
+    },
+    "16": {
+      "issue": "Sai đại từ nhân xưng (ta thay vì tự xưng của Trân Hòa)",
+      "suggestion": "Lúc ấy, hắn đã nghĩ rằng sư đệ Chân Định có tài năng phi thường trên võ đạo, ngày sau có lẽ sẽ đạt được thành tựu lớn."
+    },
+    "17": {
+      "issue": "Dịch cụm từ 'thái độ của cao thủ' chưa mượt",
+      "suggestion": "Giờ đây quan sát khí độ của hắn, quả thực đã có phong thái cao thủ."
+    },
+    "25": {
+      "issue": "Cụm 'ngồi tường' là dịch thô từ '面壁' (diện bích - quay mặt vào tường úp mặt suy nghĩ). Trong ngữ cảnh Thiếu Lâm tự, nên dùng 'bế quan diện bích' hoặc 'phạt quỳ diện bích'.",
+      "suggestion": "Chân Tuệ phạt quỳ diện bích ra chưa lâu"
+    },
+    "26": {
+      "issue": "Bản dịch nhầm đại từ xưng hô '师侄' (sư điệt) thành 'sư thúc'. Trí Khách tăng gọi Chân Tuệ là sư điệt.; Vẫn lỗi 'ngồi tường' như câu 25.",
+      "suggestion": "Chân Tuệ sư điệt diện bích ra chưa lâu"
+    },
+    "35": {
+      "issue": "Câu '师弟不止无恙，而且更胜往昔' bị dịch ngược chủ thể. Mạnh Kỳ (Sư đệ/Ta) đang đáp lời Chân Diệu (Sư huynh). Mạnh Kỳ phải nói bản thân mình 'khỏe hơn xưa' hoặc 'vẫn bình an, hơn nữa còn tiến bộ hơn xưa'.",
+      "suggestion": "Sư đệ vẫn bình an, hơn nữa còn tiến bộ hơn xưa, làm phiền Chân Diệu sư huynh quan tâm."
+    },
+    "38": {
+      "issue": "Cụm 'tối đa chỉ cách biệt cảnh giới một chút' bị lạm dụng cấu trúc Hán '本质性上的差距'.",
+      "suggestion": "với Tô Mạnh thất khiếu hẳn không có khoảng cách bản chất là mấy"
+    },
+    "39": {
+      "issue": "Bản dịch nhầm tên nhân vật '真妙' (Chân Diệu) thành 'Trân Diệu', đồng thời lỗi 'hạ bệ uy lực của hắn, để tránh hắn kiêu ngạo' do nhầm lẫn đại từ nhân xưng khiến câu văn lủng củng.",
+      "suggestion": "hắn không kỳ vọng Chân Diệu - người chưa từng có kinh nghiệm sinh tử thực chiến - có thể thắng Tô Mạnh, chỉ muốn gọt giũa sự kiêu ngạo của đối phương, đỡ cho kẻ nào đó cứ ra vẻ ta đây khiến người ta chướng mắt."
+    },
+    "64": {
+      "issue": "Dùng từ Hán Việt 'hàn hãn' không tự nhiên trong văn phong tiên hiệp.",
+      "suggestion": "mồ hôi lạnh"
+    },
+    "65": {
+      "issue": "Cụm 'Biến hóa sinh khởi' lậm cấu trúc Hán.",
+      "suggestion": "Biến hóa sinh sôi"
+    },
+    "73": {
+      "issue": "Câu 'Mạnh Kỳ bất ngữ nhìn Chân Tuệ' cấu trúc chưa thuần Việt, 'bất ngữ' giữ nguyên tiếng Hán.",
+      "suggestion": "Mạnh Kỳ cạn lời nhìn Chân Tuệ."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 357,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "6": {
+      "issue": "Tên nhân vật Bích Hỷ Nguyên Quân chưa chuẩn theo từ điển/ngữ cảnh, tên chuẩn là Bích Hỏa Nguyên Quân hoặc Bích Xá Nguyên Quân tùy bản dịch, nhưng ở đây '碧霞' phải là Bích Hà Nguyên Quân.",
+      "suggestion": "hội hợp với Bích Hà Nguyên Quân"
+    },
+    "7": {
+      "issue": "Từ 'tệ nan' (发难) dịch thành 'phát nan' là lậm cấu trúc Hán, không tự nhiên trong tiếng Việt.",
+      "suggestion": "đột ngột gây khó dễ"
+    },
+    "13": {
+      "issue": "Cụm từ 'khí thế hoang mang cổ mộc' dịch sai nghĩa của '气势苍莽古朴' (khí thế tang thương, cổ phác/cổ kính).",
+      "suggestion": "chém về phía Mạnh Kỳ vốn mang khí thế cổ xưa, tang thương."
+    },
+    "14": {
+      "issue": "Tên nhân vật 'Bích Hỷ Nguyên Quân' chưa đúng với '碧霞' (Bích Hà).",
+      "suggestion": "Bích Hà Nguyên Quân phía sau hắn..."
+    },
+    "18": {
+      "issue": "Cụm từ 'khí thế hoang mang' lặp lại lỗi dịch sai từ '苍莽' (tang thương, bao la, cổ phác).",
+      "suggestion": "hắn phát hiện “Quảng Thành Thiên Tôn” với khí thế cổ kính, tang thương kia lại không hạ chưởng..."
+    },
+    "28": {
+      "issue": "Cụm từ \"bảy khoảnh phun máu\" sai chính tả/nghĩa so với \"七窍喷血\" (thất tiếu/thất khiếu phun máu).",
+      "suggestion": "Đổi \"bảy khoảnh\" thành \"bảy lỗ\" hoặc \"thất tiếu\"."
+    },
+    "29": {
+      "issue": "Thiếu từ \"và\" trong \"thương tích của nguyên thần và của.\"",
+      "suggestion": "Sửa thành \"Hắn cố nén thương tích của nguyên thần, không có thời gian...\" hoặc \"thương thế của nguyên thần\"."
+    },
+    "30": {
+      "issue": "Dịch sai từ \"死\" (tử = chết) thành \"tử\" nhưng ở đây Bắc Đẩu chủ tử nghĩa là chủ quản sự chết (hoặc tử vong). Từ \"chủ tử\" dễ nhầm với chủ tớ.",
+      "suggestion": "Sửa thành \"Bắc Đẩu chủ quản sự chết!\" hoặc \"Bắc Đẩu chưởng quản sinh tử!\" (hoặc giữ nguyên Bắc Đẩu chủ tử nhưng dịch thoát nghĩa hơn là chuyên chủ về cái chết)."
+    },
+    "35": {
+      "issue": "Lỗi dịch tên khí \"庚金太乙之气\" (Canh Kim Thái Ất chi khí). VI dịch là \"khí thái ất kim hành\" bị lộn trật tự và chưa chuẩn.",
+      "suggestion": "Sửa thành \"thái ất canh kim chi khí\" hoặc \"khí Canh Kim Thái Ất\"."
+    },
+    "63": {
+      "issue": "Tên riêng 'Bích Huyên Nguyên Quân' bị dịch sai so với từ điển '碧霞元君' (Bích Xa Nguyên Quân hoặc Bích Huyên tùy bản, nhưng ở đây sai chính tả âm Hán Việt so với nguyên tác 碧霞).",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "64": {
+      "issue": "Cụm 'khóa chặt khí thở' dịch thoát ý kỳ quặc từ '锁定气息', và 'trong địa ngục' không chuẩn bằng 'trong Ma giới'.; Cụm 'Thánh Bắc Đẩu' không khớp với '北斗星君' (Bắc Đẩu Tinh Quân).",
+      "suggestion": "Bắc Đẩu Tinh Quân"
+    },
+    "67": {
+      "issue": "Bích Huyên Nguyên Quân bị sai tên.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "70": {
+      "issue": "Tên bảo vật 'Đạo Ma Ký' lệch nghĩa so với '荡魔符' (Đãng Ma Phù).",
+      "suggestion": "Đãng Ma Phù"
+    },
+    "71": {
+      "issue": "Tên bảo vật 'Mai Hường Đãng' sai so với '玫霞荡' (Mân Hối Đãng hoặc Mai Hỏa Đãng/tên riêng khí vật).",
+      "suggestion": "Mân Hối Đãng"
+    }
+  }
+}

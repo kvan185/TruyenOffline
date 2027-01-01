@@ -1,0 +1,85 @@
+{
+  "id": 352,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "0": {
+      "issue": "Lão luyện giả là dịch sai từ '资深者' (Tư thâm giả, nghĩa là thành viên kỳ cựu/thâm niên trong không gian luân hồi)",
+      "suggestion": "Thành viên kỳ cựu"
+    },
+    "4": {
+      "issue": "Từ 'áusý' là lỗi chính tả tiếng Việt",
+      "suggestion": "tiếc nuối"
+    },
+    "8": {
+      "issue": "Lỗi dấu câu ngắt đoạn sai; Cụm 'Thà rằng cuối cùng không cứng cỏi đối đầu' dịch cứng và sai văn phong",
+      "suggestion": "Đại不了最后不硬拼尸魔 -> Đại kỵ cuối cùng không dám cứng đối cứng với Thi Ma, hoặc: Cùng lắm thì cuối cùng không liều mạng với Thi Ma"
+    },
+    "10": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp và dịch thoát ý sai ở vế cuối: '又能影响多大范围？'",
+      "suggestion": "dù ma công áp đảo thiên hạ, thì còn có thể ảnh hưởng đến phạm vi bao nhiêu?"
+    },
+    "11": {
+      "issue": "Lỗi ngắt câu giữa chừng bằng dấu chấm: 'cơ hội tuyệt đối. Họ đã không...'",
+      "suggestion": "cơ hội tuyệt đối, họ đã không còn..."
+    },
+    "13": {
+      "issue": "Lỗi gõ sai tên nhân vật 'Quỷ Thiên Chân' (đúng ra phải là Cực Thiên Chân Ma theo từ điển)",
+      "suggestion": "Cực Thiên Chân Ma"
+    },
+    "14": {
+      "issue": "Dịch sai '压骨之 thương' thành 'áp cốt chi thương' không chuẩn nghĩa Hán Việt trong ngữ cảnh này (như vết thương bám vào xương)",
+      "suggestion": "như giòi trong xương"
+    },
+    "15": {
+      "issue": "Dịch sai 'bẩn thỉu thân xác' và 'đầu ma'",
+      "suggestion": "làm ô uế nhục thân và nguyên thần... dần biến thành ma đầu"
+    },
+    "16": {
+      "issue": "Tên đan dược '拔秽丹' dịch là 'Bạt Tụ Đan' là sai nghĩa (Phế/Uế nghĩa là dơ bẩn, trọc khí)",
+      "suggestion": "Bạt Uế Đan"
+    },
+    "23": {
+      "issue": "Dịch cụm '野外亦是危险，邪魔数量则有限，每日吃人嗜杀不多' thành 'nhưng ngoài đồng cũng nguy hiểm' là sai ngữ cảnh (野外 là bên ngoài thành, vùng hoang dã, không phải ruộng đồng), và 'sát sinh' không hợp với ngữ cảnh ma quỷ ăn thịt người.",
+      "suggestion": "nhưng bên ngoài cũng nguy hiểm, số lượng tà ma có hạn, mỗi ngày ăn thịt người và tàn sát không nhiều"
+    },
+    "31": {
+      "issue": "Lỗi ngắt câu 'Một khi ngẩng đầu. Hắn liền...'",
+      "suggestion": "Vừa ngẩng đầu, hắn liền nhìn thấy..."
+    },
+    "34": {
+      "issue": "Lỗi đánh máy/chính tả 'Hông thí chủ' (gốc là 熊 - Hùng).",
+      "suggestion": "Hùng thí chủ"
+    },
+    "35": {
+      "issue": "Lỗi dịch tên 'Hông Thành Chủ' và 'không trách' chưa mượt.",
+      "suggestion": "Hùng Thành Chủ hơi bừng tỉnh gật đầu, hèn chi có cảm giác ngang hàng với Bách Trượng Đạo Nhân."
+    },
+    "36": {
+      "issue": "Lỗi dấu câu ngắt đoạn sai cú pháp tiếng Việt ('thông tin. Không giới thiệu').",
+      "suggestion": "Bách Trượng Đạo Nhân sợ hắn mất kiểm soát cảm xúc mà làm lộ tin tức, nên không giới thiệu chi tiết."
+    },
+    "37": {
+      "issue": "Lỗi dịch sai tên nhân vật 'Chủ thành Hổ' (熊城主 - Hùng Thành Chủ) và 'xác ma lộn xộn đi qua' (尸魔狼狈路过 - Thi ma chật vật/thảm hại đi ngang qua).",
+      "suggestion": "Hùng Thành Chủ liếc nhìn Mạnh Kỳ cùng những người khác vài mắt, thì thầm hỏi: “Các ngươi rốt cuộc đã làm chuyện gì? Hôm qua Thi Ma thảm hại đi ngang qua, nổi trận lôi đình..."
+    },
+    "38": {
+      "issue": "Lỗi dịch sai '铁魔授首' thành 'Thép Ma' (铁魔 là Thiết Ma) và 'thu giữ đầu' (授首 là bỏ mạng/mất đầu).",
+      "suggestion": "nhờ sự trợ giúp của mấy vị nghĩa sĩ, tại phế tích Trường Xuân Quán, Hỏa Ma, Binh Ma và Thiết Ma đã mất mạng."
+    },
+    "39": {
+      "issue": "Lỗi dịch sai tên 'Hông Thành Chủ'.",
+      "suggestion": "Đồng tử Hùng Thành Chủ co rụt lại. Suýt nữa không kìm nén được giọng nói."
+    },
+    "60": {
+      "issue": "Cụm 'chính thức thành viên' lậm cấu trúc Hán (正式成员).",
+      "suggestion": "thực lực của thành viên chính thức"
+    },
+    "65": {
+      "issue": "Cụm 'có lão luyện đến' nghe cứng nhắc và lậm văn phong Trung.",
+      "suggestion": "quả thực có thành viên kỳ cựu đến"
+    }
+  }
+}

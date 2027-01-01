@@ -1,0 +1,105 @@
+{
+  "id": 416,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "Nghiêm Chong lọt tiếng Anh/phiên âm chưa thuần Việt.",
+      "suggestion": "Nghiêm Trùng"
+    },
+    "3": {
+      "issue": "Nghiêm Chong lọt tiếng Anh/phiên âm chưa thuần Việt.",
+      "suggestion": "Nghiêm Trùng"
+    },
+    "5": {
+      "issue": "Cụm từ \"khí khí kéo lôi, tương hỗ kích thích, nhờ áp lực phá vỡ\" lủng củng, dịch sát nghĩa gốc từ chữ Hán một cách cứng nhắc.",
+      "suggestion": "khí cơ hô ứng, hỗ trợ lẫn nhau, mượn áp lực để đột phá"
+    },
+    "6": {
+      "issue": "Hồng Thiềm chưa chuẩn âm Hán Việt của 洪潜.",
+      "suggestion": "Hồng Tiềm"
+    },
+    "10": {
+      "issue": "Cụm \"Hắn nâng vò rượu bên cạnh\" dùng từ \"nâng\" chưa mượt bằng \"xách/xách lấy\".",
+      "suggestion": "Hắn xách lấy vò rượu bên cạnh"
+    },
+    "18": {
+      "issue": "Từ \"xung tiêu\" hơi cứng.",
+      "suggestion": "triệt tiêu"
+    },
+    "19": {
+      "issue": "Từ \"như mây tựa hạc\" sai nghĩa so với chữ 云似霞 (như mây tựa mây/tựa ánh hồng).; Từ \"vân hạc minh diệt hoặc khả đố\" dịch sai đoạn thơ gốc (vân hà minh diệt hoặc khả đổ).",
+      "suggestion": "mây ráng mờ tỏ có thể thấy"
+    },
+    "22": {
+      "issue": "Đổi \"một chưởng\" thành \"một trỏ/một đâm\" cho khớp với hành động dùng kiếm khí.",
+      "suggestion": "một trỏ"
+    },
+    "23": {
+      "issue": "Câu \"với ác ý và thanh kiếm dài\" sai nghĩa chữ 杀意与长剑 (sát ý cùng trường kiếm).",
+      "suggestion": "với sát ý và trường kiếm"
+    },
+    "25": {
+      "issue": "Cụm \"dùng công kích ngọc của chính mình\" sai thành ngữ.",
+      "suggestion": "lấy ngọc của người để mài đá của mình"
+    },
+    "26": {
+      "issue": "Cụm \"chia đều sắc màu thu\" lậm văn phong Trung Quốc khó hiểu.",
+      "suggestion": "bất phân thắng bại"
+    },
+    "34": {
+      "issue": "Cụm \"như một mỏm trúc vượt sông\" dịch sai tích Nhất diệp độ giang (lá trúc/một chiếc lá vượt sông).; Cụm \"lòng tay cổ xưa thô sơ đáp lại\" dịch sai chữ 掌势古拙 (chưởng thế cổ phác/cổ拙).",
+      "suggestion": "chưởng thế cổ phác nghênh tiếp"
+    },
+    "36": {
+      "issue": "Từ \"khai phá ảo thực\" sai nghĩa chữ 勘破虚实 (khám phá hư thực).",
+      "suggestion": "thấu triệt hư thực"
+    },
+    "41": {
+      "issue": "Tên riêng 'Nghiêm Chong' bị gõ nhầm thành tiếng Anh/Việt lẫn lộn.",
+      "suggestion": "Nghiêm Trùng"
+    },
+    "44": {
+      "issue": "Cụm từ 'nửa không' lạm dụng cấu trúc Hán Việt, nghe cứng nhắc.",
+      "suggestion": "giữa không trung"
+    },
+    "45": {
+      "issue": "Tên riêng 'Nghiêm Chong' bị gõ nhầm.",
+      "suggestion": "Nghiêm Trùng"
+    },
+    "47": {
+      "issue": "Lỗi dịch nghĩa và lạm dụng từ Hán Việt: 'Cả như sấm vang, lại như nổ nổ', 'mây trăng', 'chia đều sắc màu thu', 'sức mạnh lan tỏa đến mức tan biến vô hình'.",
+      "suggestion": "Vừa là tiếng sấm, lại vừa là tiếng nổ, kiếm khí đao khí tản ra bốn phía như ráng mây ngập trời, hai người bất phân thắng bại, mà do có Ngoại Cảnh quan chiến, kình lực lan đến đều tự động tiêu tán."
+    },
+    "48": {
+      "issue": "Lỗi 'nửa không' và 'triều thanh không dứt' lạm dụng Hán Việt.",
+      "suggestion": "giữa không trung thủy ý đượm đà, tiếng sóng triều không dứt"
+    },
+    "55": {
+      "issue": "Dịch máy ngớ ngẩn cụm từ '旁观者' thanh và 'thành toán'.",
+      "suggestion": "Mạnh Kỳ đứng ngoài quan sát nên thấy rõ, lại tập trung vào trận chiến đã lâu, trong lòng sớm có mưu tính"
+    },
+    "58": {
+      "issue": "Dịch sai từ 'dao đơn giản' và lạm dụng Hán Việt 'nhất đao lưỡng đoạn'.",
+      "suggestion": "so với các chiêu thức tinh diệu, việc dùng những đao chiêu đơn giản nhất mà đạt được hiệu quả như thế lại càng khó có được, mang theo khí thế chém đôi chém một bổ xuống đầu"
+    },
+    "59": {
+      "issue": "Lỗi dịch sai biệt hiệu '狂刀' (Cuồng Đao) thành 'Kiên Đao'.",
+      "suggestion": "“Cuồng Đao” quả thực không thể xem thường!"
+    },
+    "64": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "67": {
+      "issue": "Lỗi gõ sai chính tả 'ba trăm sáu mươi bốn' thành 'ba trăm sáu mươi bốn đại huyệt' hoặc thiếu sót.",
+      "suggestion": "ba trăm sáu mươi tư đại huyệt quanh thân đều bắn ra kiếm khí, che trời lấp đất, chấn động cả đất trời"
+    },
+    "69": {
+      "issue": "Lỗi chính tả '粘著就死，碰著就亡' dịch thành 'dính著', 'chạm著'.",
+      "suggestion": "dính vào là chết, chạm vào là vong"
+    }
+  }
+}

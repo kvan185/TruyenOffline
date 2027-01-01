@@ -1,0 +1,113 @@
+{
+  "id": 351,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "3": {
+      "issue": "Dùng sai tên riêng của '霹雳剑仙' (Phích Lịch Kiếm Tiên) thành 'Bội Lôi Kiếm Tiên'.",
+      "suggestion": "Phích Lịch Kiếm Tiên"
+    },
+    "5": {
+      "issue": "Cụm từ 'nén động đất' dịch sai nghĩa chữ '压动大地' (áp đè đại địa/mặt đất).",
+      "suggestion": "đè ép đại địa"
+    },
+    "6": {
+      "issue": "Dùng sai tên riêng của '霹雳剑仙' (Phích Lịch Kiếm Tiên) thành 'Bội Lôi Kiếm Tiên'.",
+      "suggestion": "Phích Lịch Kiếm Tiên"
+    },
+    "11": {
+      "issue": "Dịch từ '僵尸' (cương thi/xác sống) thành 'thi tặc' là không chuẩn xác trong văn cảnh tiên hiệp.",
+      "suggestion": "cương thi"
+    },
+    "12": {
+      "issue": "Câu văn bị ngắt quãng vô lý thành hai câu bởi dấu chấm giữa chừng.",
+      "suggestion": "Trong nhiệm vụ chỉ rõ ràng viết, ít nhất cần..."
+    },
+    "13": {
+      "issue": "Câu cuối bị ngắt thành câu hỏi nhưng cấu trúc gốc là câu trần thuật khẳng định.",
+      "suggestion": "bốn người há lại không giữ nổi hỏa ma và binh ma sao?"
+    },
+    "14": {
+      "issue": "Dùng sai tên riêng của '霹雳剑仙' (Phích Lịch Kiếm Tiên) thành 'Bội Lôi Kiếm Tiên'.; Cụm từ 'chịu chi trả giá' lậm convert, câu văn lủng củng.",
+      "suggestion": "chịu trả giá đắt"
+    },
+    "15": {
+      "issue": "Cụm từ 'trường kiếm đứng chém' lậm QT, 'đứng chém' nghe rất cứng.",
+      "suggestion": "trường kiếm tung hoành chém xuống thiết ma"
+    },
+    "20": {
+      "issue": "Cụm từ 'thảm kêu' cấu trúc ngược, 'lìa đời' chưa chuẩn xác vì Hỏa Ma chưa chết hẳn.",
+      "suggestion": "kẻ đang kêu thảm, đang hấp hối/sắp chết?"
+    },
+    "21": {
+      "issue": "Dịch '僵尸' thành 'thi nhân' là sai nghĩa (thi nhân = nhà thơ, phải là cương thi/xác sống).",
+      "suggestion": "Chỉ vì không thể điều khiển cương thi mà yếu hơn Thi Ma một bậc, Hỏa Ma lại có thể bộc phát ra tiếng thét thảm thương đến nhường này?"
+    },
+    "22": {
+      "issue": "Đại từ nhảy ngôi từ 'họ' (chúng nó/bọn họ) trong bản gốc sang 'chúng ta'.",
+      "suggestion": "Bọn họ lại có thể làm đến mức độ này sao?"
+    },
+    "24": {
+      "issue": "'giống như quạt sắt giơ ra' chưa mượt, 'đen thui' quá khẩu ngữ so với văn phong tiên hiệp.",
+      "suggestion": "chưởng phải vung ra như quạt sắt, sắc trắng bệch hóa thành đen kịt"
+    },
+    "26": {
+      "issue": "'bán trong suốt' là lỗi chính tả.",
+      "suggestion": "bán trong suốt -> bán trong suốt / nửa trong suốt"
+    },
+    "27": {
+      "issue": "'Hỏa Ma e rằng sẽ gặp bất trắc' dịch từ '恐遭不惨' (lẽ ra là bất trắc/đại nạn). Bản dịch tạm ổn nhưng có thể mượt hơn. Cụm 'nhiều năm' chưa sát 'tươi mươi/nhiều năm tháng' (诸多载).",
+      "suggestion": "Hỏa Ma e gặp đại nạn, nơi này không nên ở lâu! Là đại ma đầu hoành hành thiên hạ vô số năm, Thi Ma quyết đoán, không chút do dự."
+    },
+    "29": {
+      "issue": "Câu dài, lủng củng đoạn 'quấn lấy Bách Trượng Đạo Nhân'.",
+      "suggestion": "Đột nhiên cuồng phong nổi lớn, quấn lấy thân thể và chưởng phải của Bách Trượng Đạo Nhân. Gió tụ ngày càng nhiều, xung quanh như hình thành một cơn lốc xoáy, bùn đất trên mặt đất đều bị cuốn lên, từng cọng cỏ dại bị nhổ bật gốc, nương theo uy thế của Bách Trượng Đạo Nhân, xé tan oan hồn, một chưởng vỗ trúng chưởng phải của Thi Ma."
+    },
+    "33": {
+      "issue": "'trong lòng một hỉ' lọt chữ Hán.; 'nâng cao cảnh giác' không sát nghĩa 'cân nhắc/thắt chặt tâm tư' (提起了一颗心 - treo lơ lửng trái tim/thót tim).",
+      "suggestion": "nhưng trái tim lại lập tức thót lên"
+    },
+    "36": {
+      "issue": "'trốn đất ngắn khoảng' khó hiểu, 'khí xác' sai nghĩa gốc (尸气 = thi khí).",
+      "suggestion": "Hắn giỏi Thổ độn khoảng cách ngắn và ẩn nấp, nếu Đồng Diệu không có linh vật cảm ứng thi khí, sợ là đã bị hắn ám hại từ lâu, nay dùng để trốn chạy lại càng như cá gặp nước."
+    },
+    "37": {
+      "issue": "'Thép Ma' dịch sai tên nhân vật (铁魔 = Thiết Ma). 'pháp kiếm bát chích' sai nghĩa (剑法八劈 = kiếm pháp tám đường chém).",
+      "suggestion": "Còn về Thiết Ma, hắn chạy không nhanh đến vậy; vốn muốn nhân lúc vụ nổ để tẩu thoát, nhưng Triệu Hằng vẫn luôn nhìn chằm chằm hắn, mức độ quan tâm còn hơn cả Trấn Vận Đỉnh, tám đường kiếm chém ra đều đường đường chính chính, mang theo đại thế nhân đạo, cuồn cuộn không thể cản trở."
+    },
+    "39": {
+      "issue": "'khí Ma ngầm trong' và 'thạch tinh' lủng củng, ngắt câu sai.",
+      "suggestion": "Ma thi sụp đổ, hoàn nguyên thành ma khí quán thể, ma khí ngưng kết lại, hóa thành một viên tinh thạch tối tăm u ám."
+    },
+    "44": {
+      "issue": "Thiếu chủ ngữ và dịch chưa mượt cụm '著上身'.",
+      "suggestion": "“Đây là cái gì?” Mạnh Kỳ dập tắt ngọn lửa trước ngực, cởi trần, chỉ vào ngọn lửa đỏ sẫm."
+    },
+    "45": {
+      "issue": "Câu văn bị ngắt quãng vô duyên do chấm nhầm dấu câu (thời điểm đến, nàng...), lậm cấu trúc 'nội tướng của ngoại cảnh'.",
+      "suggestion": "“Đây là Ma Hỏa Diệm Tâm.” Người lên tiếng là Nguyễn Ngọc Thư lúc này mới chạy tới. Sau khi giải quyết xong đại quân tà ma, nàng cũng qua đây ứng cứu để không cho hai tên ma đầu cơ hội trốn thoát. “Truyền thuyết kể rằng tà ma có thể câu thông thiên địa, sẽ ngưng tụ trong cơ thể nội tướng ngoại cảnh của chính mình. Đó là nguồn cội của mọi thứ thần dị, đây chính là một trong số đó, Ma Hỏa Diệm Tâm.”"
+    },
+    "47": {
+      "issue": "Từ 'hoang mang' không phù hợp với không khí võ hiệp tiên hiệp (苍莽: thương mang/hoang vu).",
+      "suggestion": "Lời của Nguyễn Ngọc Thư vừa dứt, thương mang chi khí xé trời, bàng bạc phủ khắp không gian, thiên địa chợt tối sầm."
+    },
+    "56": {
+      "issue": "Danh xưng '霹雳剑仙' dịch thành 'Pháp sư Kiếm Sấm' là sai hoàn toàn (đây là kiếm tu phong cách tiên hiệp).",
+      "suggestion": "“Một luồng âm nhu kình khí trực tiếp xuyên thủng hộp sọ, chấn nát hoàn toàn bên trong…” Tịch Lịch Kiếm Tiên trực tiếp nói ra nguyên nhân chết của đệ tử, xem Mạnh Kỳ cùng những người khác có manh mối nào không, có phải người quen hay không."
+    },
+    "59": {
+      "issue": "Cụm 'một vòng luân hồi giả' nghe lủng củng và sai thuật ngữ.",
+      "suggestion": "Ý ngoài lời của hắn thì Mạnh Kỳ nghe cực kỳ rõ ràng, không phải ma đầu thì là người khác, chẳng lẽ lại là luân hồi giả khác?"
+    },
+    "71": {
+      "issue": "Cụm từ 'gặp được kỳ ngộ bất tri' mang cấu trúc Hán Việt ngược và lủng củng.; Cụm từ 'tự kết Vong Tâm Lư' chưa thật sự mượt trong văn phong kiếm hiệp tiên hiệp.",
+      "suggestion": "tự lập Vong Tâm Lư"
+    },
+    "76": {
+      "issue": "Cụm từ 'Nam辕北辙' (Nam triệt bắc辙) được dịch thoát ý thành 'cách nhau vạn dặm' làm mất đi hình ảnh gốc, nhưng mặt nghĩa tạm ổn. Tuy nhiên, 'Nam辕北辙' nghĩa là ngược hướng nhau hoàn toàn.",
+      "suggestion": "Nhạn Sơn và Cực Thiên Điện lại ở hai hướng ngược nhau"
+    }
+  }
+}

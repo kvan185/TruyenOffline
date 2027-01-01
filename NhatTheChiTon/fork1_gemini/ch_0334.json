@@ -1,0 +1,77 @@
+{
+  "id": 334,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "9": {
+      "issue": "Lỗi OCR lọt chữ và mã HTML website [长][风]文学ww.cwx.nt",
+      "suggestion": "đối phó với Bất Nhân Lâu, một trong Cửu Đạo tà ma!"
+    },
+    "10": {
+      "issue": "Dịch sai từ '捕头' (bổ đầu) thành 'Bộc Đầu' (tên một loại mũ cổ), và dấu chấm thành dấu phẩy trước chữ 'Đều'",
+      "suggestion": "âm thầm nhờ các Ngân Chương Bổ Đầu của Lục Phiến Môn bí mật theo sát, dùng bản thân làm mồi nhử, dụ sát thủ Bất Nhân Lâu ra. Đến lúc đó, bất kể kẻ chủ mưu phái ai đến đều sẽ bị coi là sát thủ Bất Nhân Lâu..."
+    },
+    "11": {
+      "issue": "Dịch sai từ '捕风' (Bộ Phong) thành 'Phóng Phong'",
+      "suggestion": "khiến vị tăng nhân đứng sau không dám hành động tùy tiện mà không lộ mục đích thực sự cùng thân phận Mật thám Bộ Phong của mình!"
+    },
+    "14": {
+      "issue": "Tên riêng địa danh '龙岩城' (Long Nham Thành) bị dịch nhầm thành 'Long Vân Thành' ở câu này (trong khi câu 16 dịch đúng là Long Nham Sơn)",
+      "suggestion": "nhưng với việc cải trang và thay đổi tuyến đường, làm sao họ có thể chặn được hắn đúng lúc ở Long Nham Thành?"
+    },
+    "23": {
+      "issue": "Câu 'sai thuộc hạ của Bất Nhân Lâu phân tán mai phục sát thủ!' hơi cứng và dùng từ 'phân tán' chưa chính xác với ngữ cảnh thuê sát thủ.",
+      "suggestion": "rồi sai thuộc hạ đi thỉnh Bất Nhân Lâu mai phục sát thủ!"
+    },
+    "25": {
+      "issue": "Cụm 'nếu không có đặc biệt công pháp phối hợp, tinh thần ngoại phóng, tâm linh thanh trừng' lậm cấu trúc Hán và lộn xộn ngữ pháp.; Cụm 'tỷ như Nhân Bảng tam thập' (dù bản dịch dùng tam thập hay top 30 thì cụm 'Nhân Bảng tam thập' lậm Hán Việt sống sượng, hoặc giữ nguyên 'Nhân Bảng trước 30').; Cụm 'có khả năng chiết kỷ trầm sa' là dịch âm Hán Việt thô (折戟沉沙 - gãy kích chìm cát, nghĩa bóng là thất bại thảm hại).",
+      "suggestion": "e rằng cũng có khả năng bại trận bỏ mạng"
+    },
+    "29": {
+      "issue": "Cụm 'Khi kẻ buôn ngựa ra tay' là dịch sai hoặc cứng nhắc từ '马贩子' (ở đây 馬販子 là chỉ sát thủ giả làm kẻ buôn ngựa, hoặc cần dịch thoát nghĩa hơn).",
+      "suggestion": "Khi tên buôn ngựa ra tay vào lúc mọi người cho rằng sát cục đã kết thúc"
+    },
+    "33": {
+      "issue": "Cụm 'hố âm hạ mở, ruột xuyên dạ thối hoại' dịch rất tối nghĩa và thô.",
+      "suggestion": "hạ bộ bị phơi bày, ruột đứt gan nát"
+    },
+    "41": {
+      "issue": "Cụm 'Nhân thế lực va chạm' lậm cấu trúc Hán (借此碰撞之势).",
+      "suggestion": "Dựa vào đà va chạm này"
+    },
+    "42": {
+      "issue": "Từ 'vô công bất nhập' (无孔不入) bị dịch sai nghĩa thành vô công.",
+      "suggestion": "không chỗ nào không lọt"
+    },
+    "43": {
+      "issue": "Dùng từ 'Chân Mạnh Kỳ lùi lại' chưa mượt, CN là '孟奇的脚退开' (Chân Mạnh Kỳ lùi bước).",
+      "suggestion": "Chân Mạnh Kỳ lùi bước"
+    },
+    "45": {
+      "issue": "Cụm 'mỏng như một lớp' diễn đạt chưa tự nhiên.",
+      "suggestion": "mỏng tang như một lớp màng"
+    },
+    "53": {
+      "issue": "Cụm 'phụ thuộc vào đó' nghe cứng và Hán Việt.",
+      "suggestion": "quấn quýt/vận chuyển trên đó"
+    },
+    "57": {
+      "issue": "Câu văn bị lủng củng, thiếu chủ ngữ và quan hệ từ ở vế đầu.",
+      "suggestion": "Nếu bị chặn lại, thu hút cường giả trong Long Ngâm Thành tới, thì một kẻ giỏi ám sát hơn cận chiến như hắn sẽ có mọc cánh cũng khó thoát."
+    },
+    "59": {
+      "issue": "Cụm 'hẳn là cố ý điều chỉnh thu hoạch' dịch sai nghĩa hoặc rất khó hiểu so với '当是刻意调整收获'.",
+      "suggestion": "hẳn là đã cố ý điều chỉnh phương hướng/sở trường"
+    },
+    "61": {
+      "issue": "Câu 'Nếu chưa thực sự xác định rõ con đường của mình' làm sai lệch nghĩa '若非...' (Nếu không phải vì...) và nhầm lẫn đại từ nhân xưng.",
+      "suggestion": "Nếu không phải bản thân vẫn chưa thực sự xác định rõ con đường, e rằng vừa rồi đã gặp phải rồi..."
+    },
+    "62": {
+      "issue": "Dịch sai '不仁楼' thành 'Không Nhân Lầu' (lẽ ra phải giữ là Bất Nhân Lầu theo từ điển), sai cấu trúc '将计就计' (tương kế tựu kế), và dịch cụm '抓活口' thành 'bắt lấy miệng sống' rất ngô nghê.",
+      "suggestion": "May thay, kế hoạch tuy bị gián đoạn nhưng vẫn có thể tương kế tựu kế. Sát thủ Bất Nhân Lâu ai ai cũng có thể tru di, cường giả Lục Phiến Môn và một số Ngoại Cảnh không thể làm ngơ. Vừa hay có thể đại lực tuyên truyền, khiến bọn chúng như đang ẩn nấp bên mình chờ bắt sống, từ đó khiến sát thủ Ngoại Cảnh của Bất Nhân Lâu không dám hành động bừa bãi."
+    }
+  }
+}

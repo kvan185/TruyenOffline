@@ -1,0 +1,57 @@
+{
+  "id": 373,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "23": {
+      "issue": "Tên riêng '塞外神驼' dịch chưa nhất quán trong cùng chương (ở đoạn sau dịch là Thần Lừa).",
+      "suggestion": "Đổi 'Tái Ngoại Thần Tò' hoặc 'Thần Lừa' thành 'Tái Ngoại Thần Đà' cho thống nhất."
+    },
+    "24": {
+      "issue": "Dịch nhầm '老驼子' (Lão Đà Tử/Lão Lạc Đà) thành 'Lão Tò'.",
+      "suggestion": "Đổi thành 'Lão Đà Tử'."
+    },
+    "25": {
+      "issue": "Dịch thoát ý quá đà 'bạch ngựa qua khe' và nhầm tên nhân vật '塞外神驼' thành 'Thần Lừa'.; Cụm 'tse' trong bản dịch lọt chữ Hán hoặc dịch sai nghĩa các thế đao pháp (phách, khảm, mã, thiêu...).",
+      "suggestion": "Kiểm tra lại toàn bộ đoạn liệt kê chiêu thức."
+    },
+    "32": {
+      "issue": "Lại xuất hiện tên 'Thần Lừa' do dịch không đều tay từ '塞外神驼'.",
+      "suggestion": "Đổi thành 'Tái Ngoại Thần Đà'."
+    },
+    "41": {
+      "issue": "Tên nhân vật '塞外神驼' bị dịch nhầm thành 'Thái Ngoại Thần Tòe' (Tòe là lỗi chính tả/nghĩa buồn cười).",
+      "suggestion": "Thái Ngoại Thần Đà"
+    },
+    "42": {
+      "issue": "Cụm từ 'bộ thủy hợp phục' lậm cấu trúc Hán, đọc không tự nhiên trong tiếng Việt.",
+      "suggestion": "y phục vải nước"
+    },
+    "44": {
+      "issue": "Tên nhân vật '塞外神驼' bị dịch thành 'Thái Ngoại Thần Tòe'.",
+      "suggestion": "Thái Ngoại Thần Đà"
+    },
+    "51": {
+      "issue": "Tên nhân vật '塞外神驼' bị dịch thành 'Thái Ngoại Thần Tòe'.",
+      "suggestion": "Thái Ngoại Thần Đà"
+    },
+    "53": {
+      "issue": "Cụm từ 'xa cách thiên hạ' chưa chính xác nghĩa của '远走天涯' (phiêu bạt chân trời góc bể / đi xa đến chân trời góc bể).",
+      "suggestion": "phiêu bạt giang hồ"
+    },
+    "56": {
+      "issue": "Tên nhân vật '塞外神驼' bị dịch thành 'Thái Ngoại Thần Tòe'.",
+      "suggestion": "Thái Ngoại Thần Đà"
+    },
+    "58": {
+      "issue": "Từ 'im lặng' phù hợp hơn cho hành động chết không tiếng động thay vì 'trầm lặng'.",
+      "suggestion": "phát ra tiếng động rất khẽ"
+    },
+    "60": {
+      "issue": "Dịch sai '塞外神驼' thành 'Thần Tà Tái Ngoại', chữ '驼' là lạc đà, cần dịch chuẩn là Thần Đà Tái Ngoại hoặc Tái Ngoại Thần Đà.",
+      "suggestion": "Trong tiếng cười nói, phất tay giết người... Tái Ngoại Thần Đà chỉ thấy Đạo trưởng Thanh Nguyên nhàn nhã ung dung..."
+    }
+  }
+}

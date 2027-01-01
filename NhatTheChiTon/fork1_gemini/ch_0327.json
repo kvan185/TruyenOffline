@@ -1,0 +1,85 @@
+{
+  "id": 327,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "8": {
+      "issue": "Từ 'tỳ nữ' (奴婢/丫鬟) không phù hợp vì dịch từ '仆人' (bộc nhân/đầy tớ, gia nhân chung chung), dùng 'gia nhân' chính xác hơn.",
+      "suggestion": "Đây là phụ thân ta.\" Phùng Nguyên Tĩnh xua lui gia nhân, chỉ vào một vị trung niên nho sinh nói."
+    },
+    "11": {
+      "issue": "Đoạn dịch bị loạn đại từ xưng hô, nhầm lẫn nhân vật (chuyển '齐正言' thành 'Ta', '冯斌' thành 'Phong Bân', '烟霞楼' thành 'Tòa Nhân Hạ'), lệch nghĩa hoàn toàn so với bản gốc.",
+      "suggestion": "Tề Chính Ngôn vừa định mở miệng, liền thấy Phùng Bân ha ha cười nói: \"Tề thiếu hiệp không cần phải báo lại tính danh nữa. Trận chiến trước Lầu Yên Xa lúc ngọ thời, lão phu vừa vặn có mặt tại hiện trường, đã được mở rộng tầm mắt với tuyệt thế thần công của Tề thiếu hiệp...\""
+    },
+    "13": {
+      "issue": "Lỗi dịch tên riêng (Phong Bân) và dùng từ tự do không sát nghĩa gốc ('khí công của hắn bình thường', 'con gái ta đã vẽ nên hắn bằng những nét đậm đặc').",
+      "suggestion": "Còn về Mạnh Kỳ. Dưới sự che giấu tự nhiên của thần công, Phùng Bân cảm thấy chân khí của hắn rất bình thường, giống như cao thủ tầm thường, nhưng hắn không hề có chút khinh thường hay lơ là nào. Nữ nhi nhà mình đã từng miêu tả vô cùng sinh động về người này, một thiếu niên cường giả có thể đấm chết hổ tinh, ở trước mặt hắn lại giống như một đứa trẻ, chỉ có thể múa tay múa chân chống cự, đến một chiêu cũng không đỡ nổi."
+    },
+    "20": {
+      "issue": "Dịch sai '冯家父女' thành 'cha mẹ con trong họ Phong' (thực tế là Phong gia phụ nữ - cha con họ Phong). Từ 'trên hơn' bị lặp từ.",
+      "suggestion": "Ngoài hai cha con nhà họ Phong..."
+    },
+    "23": {
+      "issue": "Dịch lủng củng, thừa tên riêng 'Chung Thái Bình' và sai nghĩa vế cuối 'Chung Thái Bình thần y đã tới, ta nhận được ân huệ khiến ta ngỡ ngàng'.",
+      "suggestion": "“Chung thần y thân tới, vãn bối thụ sủng nhược kinh.”"
+    },
+    "30": {
+      "issue": "Dịch 'Cừu hận' là sai nghĩa hoàn toàn với '芥蒂' (khe khẽ gờm nhau/mối mâu thuẫn nhỏ/sự ghẻ lạnh).",
+      "suggestion": "Sự ghẻ lạnh nảy sinh vì thái độ ngạo mạn của Chung Thái Bình lúc trước lập tức tan biến như khói."
+    },
+    "34": {
+      "issue": "Thiếu chữ ở đầu câu trực tiếp (钟维完).",
+      "suggestion": "“Ta không có thiên phú học y…” Chung Duy nói tiếp..."
+    },
+    "39": {
+      "issue": "Dịch 'thiên phú hoành dật' (才华横溢/thiên phú trác tuyệt) thành 'thiên phú hoành dật' nghe trúc trắc, 'năm gần năm mươi' nên là 'gần năm mươi tuổi'.",
+      "suggestion": "Cha tài hoa xuất chúng, thành danh từ thủa trẻ, nhưng gần năm mươi tuổi vẫn chỉ là Bán Bộ Ngoại Cảnh, chẳng lẽ là giả?"
+    },
+    "42": {
+      "issue": "Cụm 'học vấn trên đời' không hợp ngữ cảnh võ hiệp (chỉ võ công/võ học).",
+      "suggestion": "Chỉ cảm thấy võ học trên đời, không gì sánh bằng."
+    },
+    "44": {
+      "issue": "Lỗi dịch sót/sai cụm '几位有所不知' thành 'Vị các vị không biết'.",
+      "suggestion": "Mấy vị không biết đấy thôi."
+    },
+    "47": {
+      "issue": "Lỗi dịch thô '养浩然之气似的内力' (nuôi dưỡng nội lực kiểu hào nhiên chi khí).",
+      "suggestion": "hoặc muốn tu luyện nội lực có hào nhiên chi khí"
+    },
+    "48": {
+      "issue": "Lỗi dịch sai tên phái 'Phái Kiếm Hoán Hoa' và tên địa danh/gia tộc 'Lương Nha Quán Thị' (琅琊阮氏, 周郡王氏).; Lỗi phiên âm sai tên người '姚话' (Diêu Thoại/Yao Hua).",
+      "suggestion": "Phái Chân Võ tìm kiếm kẻ tên Diêu Thoại kia"
+    },
+    "52": {
+      "issue": "Lọt từ tiếng Anh 'Không wonder' vào câu tiếng Việt.",
+      "suggestion": "Thảo nào hắn có thể dễ dàng chế phục Đoạn công tử…"
+    },
+    "53": {
+      "issue": "Dịch sai '狂刀' thành 'Cương đao'.",
+      "suggestion": "“Cuồng Đao Tô Mạnh?”"
+    },
+    "54": {
+      "issue": "Dịch '狂刀' thành 'cương đao'.",
+      "suggestion": "lại là Cuồng Đao đang nổi danh khắp Giang Đông gần đây"
+    },
+    "55": {
+      "issue": "Thiếu viết hoa tên riêng 'Lục Phiến Môn'.",
+      "suggestion": "Có nên gọi Lục Phiến Môn bổ đầu đến chứng kiến không…"
+    },
+    "65": {
+      "issue": "Dịch '眼神如剑' thành 'Thần sắc như kiếm' chưa chuẩn xác bằng 'Ánh mắt như kiếm'.",
+      "suggestion": "Ánh mắt như kiếm, Chung Duy thầm kêu một tiếng không ổn, lại bị nhìn thấu!"
+    },
+    "75": {
+      "issue": "Biểu cảm '你们懂' là 'các ngươi đều hiểu/biểu cảm bọn ngươi hiểu mà', dịch 'các ngươi không hiểu' là sai nghĩa.",
+      "suggestion": "Mạnh Kỳ mang vẻ mặt kiểu “các ngươi hiểu mà”."
+    },
+    "78": {
+      "issue": "'腹诽了一句' là thầm mắng/thầm nhủ, dịch 'bụng phỉ một câu' là lậm cấu trúc Hán và sai ngữ pháp tiếng Việt.",
+      "suggestion": "Mạnh Kỳ thầm mắng một câu."
+    }
+  }
+}

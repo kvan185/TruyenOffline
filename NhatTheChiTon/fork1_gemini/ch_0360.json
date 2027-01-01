@@ -1,0 +1,121 @@
+{
+  "id": 360,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 28,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề chương dịch sai chữ '挣扎' (Giãy giụa thành vò vẩn).",
+      "suggestion": "Giãy giụa"
+    },
+    "1": {
+      "issue": "Cụm 'tựu như khói mây đại vụ' lậm cấu trúc Hán (như khói mây sương lớn).",
+      "suggestion": "tựa như khói mây sương mù"
+    },
+    "2": {
+      "issue": "Cụm 'giả bộ chậm rãi mà xiên chém' lậm Hán và lủng củng.",
+      "suggestion": "vẻ chậm rãi chém chéo một đao"
+    },
+    "3": {
+      "issue": "Cụm 'vô pháp khả tá, vô pháp khả xả' giữ nguyên văn Hán Việt khó hiểu.",
+      "suggestion": "không thể mượn lực, không thể triệt tiêu"
+    },
+    "4": {
+      "issue": "Cụm 'hạ phách cổ phác cương thực' dịch đảo ngữ lủng củng.",
+      "suggestion": "chém xuống một nhát cổ phác cứng cáp"
+    },
+    "5": {
+      "issue": "Cụm 'tại không trung lưu lại khoảnh khắc' lậm cấu trúc Hán.",
+      "suggestion": "lưu lại chốc lát giữa không trung"
+    },
+    "6": {
+      "issue": "Cụm 'đại hạc xuất thanh' sai nghĩa (đại hạc là chim hạc lớn, chữ gốc là 大喝出声 - đại hát xuất thanh: quát lớn thành tiếng).; Từ 'vò vẩn' sai chính tả và lạc nhịp với tiêu đề.",
+      "suggestion": "giãy giụa"
+    },
+    "7": {
+      "issue": "Cụm 'đột địa gia tốc' lậm cấu trúc Hán.",
+      "suggestion": "đột ngột tăng tốc"
+    },
+    "10": {
+      "issue": "Cụm 'pháp kiếm pháp đao' trật tự từ và thừa từ.",
+      "suggestion": "đao pháp và kiếm pháp"
+    },
+    "11": {
+      "issue": "Chữ 'liêm trụ' sai chính tả / Hán Việt (梁柱 là lương trụ: cột nhà).",
+      "suggestion": "cột nhà"
+    },
+    "13": {
+      "issue": "Tên riêng 'Độc Cô Ái' không chính xác so với văn bản gốc (独孤奕剑 - Độc Cô Dịch Kiếm).",
+      "suggestion": "Độc Cô Dịch Kiếm"
+    },
+    "14": {
+      "issue": "Cụm 'bì ư phòng thủ' lậm Hán Việt (疲于防守).; Cụm 'một lượn sóng nối một lượn sóng' sai chính tả (lượn sóng -> lớp sóng).",
+      "suggestion": "lớp sóng này nối tiếp lớp sóng khác"
+    },
+    "15": {
+      "issue": "Cụm 'pháp kiếm, pháp đao' trật tự từ ngược.",
+      "suggestion": "đao pháp, kiếm pháp"
+    },
+    "19": {
+      "issue": "Cụm 'tiên tiền kiện lực' lậm Hán Việt nặng nề và sai chính tả (kiện lực -> kình lực).",
+      "suggestion": "kình lực trước đó"
+    },
+    "21": {
+      "issue": "Cụm 'kiếm bích' dịch từ '剑柄' (cán kiếm) là sai nghĩa hoàn toàn.",
+      "suggestion": "Giang Chỉ Vi ngang trường kiếm, chuôi kiếm như âm dương tương hấp, sai biệt li mà va trúng Lưu Hỏa của Mạnh Kỳ, nhưng lực đạo vẫn mỏng manh."
+    },
+    "28": {
+      "issue": "Cụm 'tử lôi kình cốt pháp' dịch chưa thoát ý, 'tương sai như phách' là từ Hán Việt gượng gạo.",
+      "suggestion": "Tử điện phun ra, hóa thành cuồng long, huyền công của Mạnh Kỳ sau khi đột phá đến thất khiếu, đã không cần phải cố ý tích lũy tử lôi kình, trực tiếp vận chuyển huyền công và pháp môn cốt lõi của tử lôi kình là có thể dùng chân khí bản thân mô phỏng ra tử sắc điện kình, uy lực tương đương!"
+    },
+    "31": {
+      "issue": "Cụm 'dẫm nát mọi vật, không có gì không bị tiêu diệt' nghe thô và lặp ý.",
+      "suggestion": "Rồng điện hoang dã đầu đuôi giao nhau, hấp thu khí lưu sinh khí, khiến không gian xung quanh như muốn sụp đổ về trung tâm, khiến đao thế càng thêm mênh mông, tựa như bánh xe tím cuồn cuộn, nghiền nát vạn vật, không gì không phá!"
+    },
+    "33": {
+      "issue": "Cụm 'không kiềm chế phản công', 'tấn lên dưới', 'thẳng chém lỗ hổng' dịch lủng củng, lậm cấu trúc Hán.",
+      "suggestion": "Nàng không thủ mà chuyển sang phản công, kiếm quang bùng lên, thuần khiết như một, đồng thời có thế từ trên đánh xuống, quét ngang biển lớn, chẻ núi rẽ sóng, cuồn cuộn dâng trào, không thể cản nổi, thẳng thừng chém vào một chỗ sơ hở sau khi khí thế Cuồng Lôi Chấn Cửu Tiêu leo lên đỉnh cao."
+    },
+    "38": {
+      "issue": "Cụm 'pháp huyền và đấu tranh trái phải' dịch sai tên công pháp và kỹ năng ('玄功' là huyền công, '左右互博' là tả hữu tương bác).",
+      "suggestion": "Thì ra đây là một kiếm mà nàng đã tích tụ “thế” từ lâu, chứ không phải đoán trước được việc bị lừa; nếu ta không dùng huyền công và tả hữu tương bác để vớt vát lại chút thế cục, thì bây giờ đã hoàn toàn bị động, không còn chút phần thắng nào rồi!"
+    },
+    "40": {
+      "issue": "Cụm 'rồng sấm điện cuồng dữ' lậm cấu trúc Hán Việt và lủng củng.",
+      "suggestion": "Chín con lôi long cuồng bạo"
+    },
+    "43": {
+      "issue": "'ánh sáng Phật ngọc như hèn hạ đi' sai nghĩa từ '黯淡' (ảm đạm/mờ đi) và lậm cấu trúc.",
+      "suggestion": "ánh sáng Phật ngọc dường như mờ đi một chút, đây chính là Pháp Thân sát chiêu “Kiếm Xuất Vô Ngã”."
+    },
+    "45": {
+      "issue": "'đôi mắt đỏ tươi dị dị' dùng từ 'dị dị' không tự nhiên trong tiếng Việt.",
+      "suggestion": "đôi mắt đỏ rực yêu dị"
+    },
+    "48": {
+      "issue": "Lỗi ngắt câu 'khoảng cách giữa hai người gần đến mức tấc gang. Hơi thở nghe rõ mồn một.'",
+      "suggestion": "khoảng cách giữa hai người gần trong tấc gang, có thể nghe rõ tiếng thở."
+    },
+    "49": {
+      "issue": "'nàng Pháp Thân đại chiêu vì bản thân mà gián đoạn. Có một chút phản hại' sai ngữ pháp và thô.",
+      "suggestion": "đại chiêu Pháp Thân của nàng vì chính mình mà bị gián đoạn, gánh chịu phản phệ, tạm thời không thể thôi phát bảo binh."
+    },
+    "52": {
+      "issue": "'năm ngón tay nặn ra ấn ký kỳ diệu' dùng từ 'nặn' không hợp ngữ cảnh võ hiệp.",
+      "suggestion": "năm ngón tay kết thành ấn ký kỳ diệu"
+    },
+    "54": {
+      "issue": "Lỗi lặp từ 'mũi mũi hắn'.",
+      "suggestion": "đâm trúng sống mũi hắn"
+    },
+    "58": {
+      "issue": "'Bạt Hỉ Đan' dịch sai tên đan dược (拔秽丹 = Bạt Uế Đan).",
+      "suggestion": "lấy Bạt Uế Đan ra."
+    },
+    "59": {
+      "issue": "'Bạt Tụy Đan' dịch không đồng nhất tên đan dược so với câu 58.",
+      "suggestion": "Bạt Uế Đan"
+    }
+  }
+}

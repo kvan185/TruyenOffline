@@ -1,0 +1,45 @@
+{
+  "id": 422,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'lụt' dùng sai ngữ cảnh (trăng lụt xuống), phải là 'lặn xuống' hoặc 'chiếu xuống'.",
+      "suggestion": "Ánh mắt mờ ảo, liền sáng rực, Mạnh Kỳ nhận ra mình ngồi trong một ngôi chùa núi tàn tạ, trăng lưỡi liềm sắp lặn xuống rải một dải ánh thanh trong."
+    },
+    "8": {
+      "issue": "Lỗi chính tả tên báu vật ('Trân Hoàng Tỷ' thay vì 'Chân Hoàng Ấp/Tỷ' đã dùng ở các đoạn khác).",
+      "suggestion": "“Ngươi có biết ‘Chân Hoàng Tỷ’ ở trên người ta sao?” Mạnh Kỳ ngạc nhiên không ít, ta còn tưởng thần không biết ma không thấy, ngoài Vương Đại Thần Côn, không ai hay biết, có thể cười ngắm gió mây dậy, sao bất ngờ một kẻ lữ khách cũng biết “Chân Hoàng Tỷ” đã rơi vào tay ta?"
+    },
+    "33": {
+      "issue": "Dùng từ 'phù hoa' không sát nghĩa '浮夸' (khoa trương, làm quá).",
+      "suggestion": "Nếu Tề Chính Ngôn ở đây, e rằng lại phải bình luận một câu “khoa trương”, nhưng Cao Lãn ngửa đầu cười lớn, vẻ như sảng khoái: “Ha ha, vốn tưởng nhiều năm không dấn thân giang hồ, người trong giang hồ đã quên ta, nào ngờ còn có tiểu huynh đệ ngươi là người biết hàng!”"
+    },
+    "36": {
+      "issue": "Dùng sai thành ngữ 'chỉ言词组' (vài câu chữ), phải là 'chỉ ngôn phiến ngữ' (vài lời ngắn ngủi).",
+      "suggestion": "“Cao đại ca, không biết nơi ngươi đến có cần bảo mật không? Tiểu đệ bị yêu nữ mang đi, e rằng bằng hữu lo lắng, muốn để lại vài lời cho họ, báo bình an.”"
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'Cao Lạn' sai so với 'Cao Lãn' ở các câu khác.",
+      "suggestion": "Cao Lãn thu lại nụ cười, không màng gì mà vẫy tay nói: “Không sao, ta nếu muốn làm, thiên hạ không ai có thể cản trở!”"
+    },
+    "38": {
+      "issue": "Cụm 'bỉ ni thiên hạ' giữ nguyên Hán Việt nhưng đoạn này văn phong đang thuần Việt, nên dịch thoát nghĩa hoặc thuần hóa.",
+      "suggestion": "Khi nói, hắn hào khí ngút trời, coi thường thiên hạ."
+    },
+    "42": {
+      "issue": "Dịch chưa sát nghĩa của 反正 (dù sao thì/dẫu sao thì).",
+      "suggestion": "Dẫu sao thì ta cũng chẳng biết đi đâu…"
+    },
+    "50": {
+      "issue": "Lệch đại từ xưng hô, đoạn này Cao Lãm tự xưng là 'ta' (ở câu 45) nhưng ở đây dịch 'bằng hữu', cần giữ thống nhất.",
+      "suggestion": "Cao Lãm đang ở bên cạnh, Mạnh Kỳ đành lấy chuyện Lang Vương làm cái cớ."
+    },
+    "61": {
+      "issue": "Lỗi dịch sai nghĩa từ 陨落 (ngã xuống/tử trận) thành 'đánh bại', và 坐化 (tọa hóa/tịch diệt) thành 'tọa hóa nhiều năm' nhưng ngữ cảnh này là bị giam cầm/tọa tàng.",
+      "suggestion": "Tuy nhiên, sau khi ‘Ma Sư’ vẫn bỏ mình dưới tay Không Văn La Hán, ‘Cuồng Vương’ phát cuồng, bị các môn phái Bắc Chu cùng một số thế gia liên thủ trấn áp tại Trường Lạc, đã mất tích/tọa hóa nhiều năm..."
+    }
+  }
+}

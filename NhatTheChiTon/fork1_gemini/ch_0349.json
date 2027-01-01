@@ -1,0 +1,125 @@
+{
+  "id": 349,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "1": {
+      "issue": "Câu văn còn lậm cấu trúc Hán Việt, từ 'vô pháp bài giải' nên dịch thuần Việt.",
+      "suggestion": "Đao quang phiêu miểu, mờ ảo như khói, tựa như khởi phát từ cõi lòng, khó lòng kháng cự, chỉ thẳng vào chấp niệm không thể giải tỏa."
+    },
+    "2": {
+      "issue": "Dùng từ 'thực hồn' và 'áy náy' không hợp cảnh giới tâm lý.",
+      "suggestion": "Ân ái tình thù, oán tăng hội, ái biệt ly, thứ không buông xuống được rốt cuộc vẫn chẳng thể buông, lúc nửa đêm mộng hồi, cảm giác trống rỗng và hối tiếc gặm nhấm tâm hồn."
+    },
+    "3": {
+      "issue": "Lạm dụng từ Hán Việt thô và dấu chấm lửng ngang xương (chướng nhiệt, chỉ đỉnh v.v. bộ phận, man diễn, nan đắc thanh tĩnh).",
+      "suggestion": "Hỏa Ma từng là con người, không phải tà ma sinh ra đã vậy, khó tránh khỏi những tổn thương sâu sắc bị khơi gợi lại. Mà Mạnh Kỳ không một chút nghi ngờ đã gánh chịu đòn phản công tinh thần của hắn, trong hồ tâm trí toàn là dung nam sôi sục, lửa đỏ che khuất tầm nhìn, hơi nóng lan nhanh ra các đầu ngón tay v.v., hiếm khi được thanh tịnh!"
+    },
+    "4": {
+      "issue": "Dùng từ 'phản thù' sai nghĩa chữ '反噬' (phắn phệ/phản phệ).",
+      "suggestion": "May là Mạnh Kỳ từng có kinh nghiệm giao thủ với Tưởng Hoành Xuyên, sớm chuẩn bị trước cho đòn phản phệ và quấy nhiễu; sau khi ngẩn ra một thoáng, hắn lập tức vận hành tâm pháp, cưỡng ép đè nén xuống."
+    },
+    "5": {
+      "issue": "Câu văn chưa mượt, cấu trúc bị cứng.",
+      "suggestion": "Nhưng Hỏa Ma không hề chìm đắm trong quá khứ, những hận thù và phẫn nộ từ vết thương đều bị ma khí hấp thụ, trở thành 'nhiên liệu' để nó 'cháy' rực rỡ."
+    },
+    "6": {
+      "issue": "Từ 'minh liệt' và 'chướng nhiệt' dùng sai hoặc cứng nhắc.",
+      "suggestion": "Ma khí của hắn càng thêm thịnh vượng, làn da không một sợi lông tựa như bốc cháy một lớp lửa vô hình, tôn lên vẻ chói lọi, nóng bỏng và đầy máu lạnh của hắn!"
+    },
+    "8": {
+      "issue": "Dùng từ Hán Việt sống sượng (hữu thủ thành trảo, ti ti xích hồng chi hỏa phụ tại biểu diện, nhanh tốc trảo hướng).",
+      "suggestion": "Hắn trùm tay thành trảo, từng sợi lửa đỏ rực bám trên bề mặt, vồ nhanh về phía Thiên Chi Thương đang chém tới."
+    },
+    "9": {
+      "issue": "Cụm 'thứ ma khí sở chung' còn lậm văn phong convert.",
+      "suggestion": "Những cảm xúc do 'Đoạn Thanh Tịnh' và 'Lạc Hồng Trần' khơi gợi lên chính là thứ ma khí thu hút, càng phẫn nộ, càng chứa đầy dục vọng, tà ma lại càng mạnh mẽ!"
+    },
+    "11": {
+      "issue": "Dùng từ 'thổ lộ' ở đây hoàn toàn sai nghĩa chữ '吐露' (phun ra, trào ra).",
+      "suggestion": "Từng sợi kình khí hỏa diệm trào ra, tựa như muốn nương theo 'Thiên Chi Thương' thiêu đốt vào trong cơ thể Mạnh Kỳ!"
+    },
+    "13": {
+      "issue": "Ngắt câu cụt ngủn và dịch lỗi từ '向后飘荡' (hướng hậu phiêu đãng -> bay giật lùi).",
+      "suggestion": "Mạnh Kỳ tựa hồ sớm có chuẩn bị, nhanh hơn hắn nửa nhịp, lập tức bay giật lùi về phía sau!"
+    },
+    "14": {
+      "issue": "Dùng từ 'thương hại' sai nghĩa chữ '伤害' (tổn thương), và câu văn lủng củng.",
+      "suggestion": "Hỏa diệm ma khí tuôn vào như một cái xoáy không đáy. Chẳng những không tổn hại đến Mạnh Kỳ, ngược lại còn giống như tiếp thêm lực đẩy cho cú lùi của hắn, khiến tốc độ vượt qua cả đỉnh phong!"
+    },
+    "15": {
+      "issue": "Giữ nguyên nguyên văn tiếng Trung chưa Việt hóa ('bất tễ', 'bộ phất nhất thái', 'bổn khứ').",
+      "suggestion": "Lại bị lừa rồi... Hỏa Ma càng thêm phẫn nộ, nhưng nhờ cú đẩy của nó, dù là truy đuổi hay dùng chân khí tấn công từ xa, cũng khó lòng kịp thời ngăn chặn Mạnh Kỳ. Hắn đành giậm chân một cái, toàn thân hóa thành luồng sáng lửa, phóng đi như bay, thề thiêu Mạnh Kỳ thành tro bụi."
+    },
+    "17": {
+      "issue": "Dịch lỗi '添油加醋' (thêm dầu thêm giấm -> thêm dầu vào lửa) và ngắt câu sai.",
+      "suggestion": "Hắn sớm biết hai thức đầu của 'A Nan Phá Giới Đao Pháp' hầu như không có hiệu quả với tà ma, thậm chí còn phản tác dụng như đổ thêm dầu vào lửa. Sở dĩ hắn vẫn thi triển, chính là ý ngoài lời!"
+    },
+    "18": {
+      "issue": "Ngắt câu loạn xạ bằng dấu chấm giữa câu.",
+      "suggestion": "Cừu hận, phẫn nộ cùng các loại dục vọng có thể tiếp nhiên liệu cho ma khí, khiến tà ma không bị chìm đắm trong đó và thực lực dường như tăng lên, nhưng bất cứ sinh vật nào, chỉ cần sự phẫn nộ, cừu hận và các cảm xúc cực đoan vượt qua giới hạn bình thường, đều sẽ bị che mờ tâm trí, mất đi lý trí, tà ma cũng không ngoại lệ!"
+    },
+    "19": {
+      "issue": "Quá nhiều lỗi convert để nguyên (lược vị, đắc chi khốc liệt, thất chi, minh công Hỏa Ma. Thực vi Binh Ma).",
+      "suggestion": "Chấp niệm vừa rồi mang đến khiến Hỏa Ma hơi nổi điên, xung động bạo nộ. Sự nắm bắt về kình khí hỏa diệm tuy tàn khốc đáng sợ nhưng lại kém phần tinh chuẩn ngưng luyện, lại thêm việc bỏ qua khả năng bị lừa lần nữa, khiến Mạnh Kỳ thuận lợi mượn lực 'vỗ cánh bay cao', bề ngoài tấn công Hỏa Ma nhưng thực chất là nhắm vào Binh Ma!"
+    },
+    "21": {
+      "issue": "Cụm từ 'đứng cao nhìn thấp' là dịch sát nghĩa đen của '居高临下', trong văn cảnh này dùng 'đứng trên cao nhìn xuống' hoặc 'chiếm thế thượng phong' sẽ tự nhiên hơn.",
+      "suggestion": "đứng trên cao nhìn xuống"
+    },
+    "25": {
+      "issue": "Cụm 'chưa mở được Cửu Khảo' là sai chính tả, nguyên tác '九窍' phải dịch là Cửu Khiếu.",
+      "suggestion": "tên tiểu tử chưa mở được Cửu Khiếu"
+    },
+    "26": {
+      "issue": "Lỗi đánh máy từ 'vậy là' hoặc tương tự thành 'vị này... vì thế', cụm 'thu nhỏ lại' chưa thoát nghĩa chữ '小' (ở đây là thu hẹp lại/giảm đi).",
+      "suggestion": "trời đất dường như như nhỏ lại"
+    },
+    "31": {
+      "issue": "Cụm 'Khi thấy Mạnh Kỳ phản xạ ánh sáng tới' dịch sai chữ '折射而来' (vốn ý chỉ Mạnh Kỳ lướt đến theo đường cong/bẻ góc).",
+      "suggestion": "Khi thấy Mạnh Kỳ lướt tới"
+    },
+    "42": {
+      "issue": "Dịch cụm '十里长亭，天涯不见' quá lủng củng và sát nghĩa đen ('mười dặm dài chòi, trời cuối không gặp'), không thuần tiếng Việt.",
+      "suggestion": "mười dặm trường đình, chân trời góc biển cách biệt."
+    },
+    "44": {
+      "issue": "Từ 'tinh anh nội liễm' dùng Hán Việt gượng ép trong văn cảnh này.",
+      "suggestion": "sáng bóng nội liễm / uyển chuyển nội liễm"
+    },
+    "49": {
+      "issue": "Cụm 'một con long đang xòe vuốt múa nanh' nghe thô, từ 'long' chưa được thuần hóa thành 'rồng'.",
+      "suggestion": "một con rồng gianh nanh múa vuốt."
+    },
+    "50": {
+      "issue": "Giữ nguyên 'Tang tang hoàng hoàng' là lọt tiếng Hán thuần túy vào bản dịch Việt.",
+      "suggestion": "Đường đường chính chính, đạo lớn rạng ngời"
+    },
+    "51": {
+      "issue": "Cấu trúc 'Quyền tay phải mà hắn chậm rãi đẩy ra nắm chặt' bị ngược nghĩa và lủng củng.",
+      "suggestion": "Hắn chậm rãi đẩy ra quyền tay phải đang nắm chặt"
+    },
+    "55": {
+      "issue": "Câu 'cắt cỏ như chém rơm' lộn xộn, nguyên tác là chém cỏ (割草般).",
+      "suggestion": "như chém cỏ rác, quét sạch những thây ma còn lại."
+    },
+    "56": {
+      "issue": "Tên nhân vật 'Bội Lôi Kiếm Tiên' bị sai chữ Hán hoặc sai phiên âm (霹雳 là Tịch Lịch).",
+      "suggestion": "\"Tịch Lịch Kiếm Tiên\" Đồng Dao"
+    },
+    "58": {
+      "issue": "Cụm từ 'Bách Trượng ngưu mũi' dịch sót, ngưu tỵ đạo nhân là đạo sĩ mũi trâu.",
+      "suggestion": "đạo sĩ mũi trâu Bách Trượng"
+    },
+    "59": {
+      "issue": "Cụm 'cưỡi phong phiêu lai' dùng từ Hán Việt sống sượng, và cuối câu lặp lại 'Bách Trượng ngưu mũi'.",
+      "suggestion": "theo gió phiêu diêu lướt tới... vây công lão đạo sĩ mũi trâu Bách Trượng!"
+    },
+    "60": {
+      "issue": "Cụm '江湖人士' bị dịch thành 'cao thủ giang hồ' là hơi quá nâng tầm, trong bản gốc chỉ là người giang hồ nói chung.",
+      "suggestion": "Trước mắt, chỉ có thể cầu mong Hỏa Ma cùng Binh Ma sớm hạ sát địch nhân, quét sạch những người giang hồ trong phế tích Trường Xuân Quán."
+    }
+  }
+}

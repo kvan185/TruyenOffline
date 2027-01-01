@@ -1,0 +1,101 @@
+{
+  "id": 336,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'phản kình' không đúng văn cảnh kiếm hiệp, đoạn này là sự phản phệ từ đồng đội.",
+      "suggestion": "sự phản phệ và đột kích từ \"đồng bạn\" là điều có thể dự liệu được..."
+    },
+    "5": {
+      "issue": "Từ 'điều khoản' mang sắc thái văn phòng hiện đại, không hợp văn phong võ hiệp.",
+      "suggestion": "Lúc cất bước bạo hô, những \"mục này\" hoặc \"điều này\" lần lượt hiện lên trong tâm trí Mạnh Kỳ..."
+    },
+    "6": {
+      "issue": "Cụm 'Phải nắm bắt tốt độ' câu chữ cứng nhắc, thiếu tự nhiên.",
+      "suggestion": "Phải nắm bắt cho chuẩn mức, vừa không thể ép một người nào đó vào cảnh hiểm nghèo..."
+    },
+    "12": {
+      "issue": "Lỗi đánh máy 'trực nhập tâm phì' và dùng từ 'phiền não' chưa mượt bằng 'phiền muộn'.",
+      "suggestion": "trực nhập tâm can, âm thanh mê hoặc, khiến nội tâm Mạnh Kỳ phiền muộn..."
+    },
+    "15": {
+      "issue": "Lỗi đánh máy 'khí thật'.",
+      "suggestion": "chân khí như rắn băng trắng..."
+    },
+    "16": {
+      "issue": "Dùng từ Hán Việt 'áp tráp' chưa được thuần Việt hóa hoặc dịch nghĩa rõ trong ngữ cảnh này.",
+      "suggestion": "Trong trường hợp chưa sử dụng thủ đoạn cuối cùng..."
+    },
+    "18": {
+      "issue": "Dịch nhầm '一刀斩向烈焰人魔' thành 'một kiếm chém' trong khi vũ khí của Mạnh Kỳ là đao; dịch sai '烈焰人魔' thành 'người quỷ Lửa'.",
+      "suggestion": "không thèm đếm xỉa đến Thanh Tán Nhân ở phía sau, Bát Cửu Huyền Công và Kim Chung Tráo vận chuyển toàn lực, thân thể ánh lên sắc kim tối. Cơ bắp cuồn cuộn, căng phồng y phục, như đang kéo chiếc xe nặng ngàn cân, không chút dừng lại, một đao chém về phía Liệt Diễm Nhân Ma."
+    },
+    "19": {
+      "issue": "Dịch sai đại từ nhân xưng và lộn xộn tên gọi vũ khí (dao mỏng máu đỏ -> đao mỏng; rút kiếm -> rút đao).",
+      "suggestion": "Khi Mạnh Kỳ dùng \"thu địa thành tấc\" áp sát, Liệt Diễm Nhân Ma đã vung ra thanh huyết đao mỏng manh trong tay..."
+    },
+    "21": {
+      "issue": "Dịch '自正宗邪魔手上发出' thành 'phát ra từ tay tà ma chính tông' nghe ngược nghĩa và lậm Hán (chính tông tà ma mới đúng tinh thần võ hiệp).",
+      "suggestion": "tựa như xuất phát từ tay đại ma đầu chính cống"
+    },
+    "22": {
+      "issue": "'dùng một đấm' nhưng ngữ cảnh đoạn 22 là 青散人背后一掌 (một chưởng phía sau). Đồng thời 'ánh kiếm đổi hình' chưa chuẩn vì nguyên tác dùng 刀光 (đao quang).",
+      "suggestion": "hắn không để ý tới một chưởng sau lưng Thanh Tán Nhân, bất chấp, đao quang biến đổi, không gian mờ ảo, biến thành Lạc Hồng Trần rực rỡ."
+    },
+    "24": {
+      "issue": "Cụm 'cứng chống' và 'chưa đạt toàn công' lậm cấu trúc Hán, chưa mượt văn phong kiếm hiệp Việt.",
+      "suggestion": "tuy dưới ảnh hưởng của tiếng sáo, một đao này chưa phát huy toàn lực, nhưng Liệt Diễm Nhân Ma cũng không phải Tưởng Hoành Xuyên, có thể dựa vào cảnh giới bản thân để chống đỡ..."
+    },
+    "27": {
+      "issue": "Từ 'chéo vạt trước' (dịch sai chữ 斜划 - gạt chéo/chéo qua) và 'sáo thanh tỉnh lại' (lỗi dịch máy đoạn sáo thanh/箫声).",
+      "suggestion": "đao mỏng rung lên, gạt chéo một đường phía trước, tựa như biến thành một con hỏa long dài, va chạm trực diện với Thiên Chi Thương."
+    },
+    "34": {
+      "issue": "Bản dịch nhầm '搏命一剑' (kiếm liều mạng) thành 'một đao liều mạng'.",
+      "suggestion": "vừa chặn được “Lạc Hồng Trần”, đối mặt với nhát kiếm liều mạng này, nghiến chặt răng, mãnh liệt vung đao gạt đỡ."
+    },
+    "35": {
+      "issue": "Dịch nhầm '烈焰人魔' thành 'quỷ Lửa'.",
+      "suggestion": "như thể lấy Liệt Diễm Nhân Ma làm trung tâm, có một đống củi bị đốt cháy."
+    },
+    "37": {
+      "issue": "Chữ 'Tử Ngọ' ở cuối câu không khớp với ngữ cảnh (nguyên tác: 挡向子午 - chặn hướng yếu hại/hoặc vị trí hiểm). Kiểm tra lại hoặc dịch thoát ý hơn.",
+      "suggestion": "Đao mỏng vạch theo quỹ đạo ngọn lửa chập chờn, gầm lên mang theo từng chùm liệt diễm chân thực, cản về phía trước."
+    },
+    "43": {
+      "issue": "Dịch nhầm tên nhân vật Lạn Diễm Nhân Ma thành Lạn Diễm Nhân Ma (chữ 烈焰 là Liệt Diễm).",
+      "suggestion": "ép Liệt Diễm Nhân Ma phải lùi ra"
+    },
+    "44": {
+      "issue": "Cụm 'thuốc độc vừa dùng' dịch chưa chuẩn và 'người Thanh Tán' bị nhảy ngôi/đảo ngược tên nhân vật.",
+      "suggestion": "nếu không nhờ đan dược định thần giải độc ban nãy có hiệu quả định thần, e rằng đã hoa mắt chóng mặt, rồi lại bị Thanh Tán Nhân bồi cho một chưởng."
+    },
+    "56": {
+      "issue": "Dịch nhầm tên nhân vật Lạn Diễm Nhân Ma (烈焰人魔).",
+      "suggestion": "gần Liệt Diễm Nhân Ma hơn"
+    },
+    "65": {
+      "issue": "Cụm 'người quỷ Lửa mở đầu rung lên' dịch từ '烈焰人魔最先出手' và '最先荡开' là sai nghĩa và lậm cấu trúc.",
+      "suggestion": "Ở phía bên kia, Liệt Diễm Nhân Ma ra tay nhanh nhất tự nhiên là kẻ đầu tiên ra tay ngăn cản, đao mỏng chém xuống, rung động với tốc độ cao..."
+    },
+    "67": {
+      "issue": "Cụm 'người quỷ Lửa' chưa chuẩn xác tên phiên âm/dịch nghĩa của Liệt Diễm Nhân Ma, 'khí kiếm' sai thành 'đao khí'.",
+      "suggestion": "Quả nhiên không nỡ dùng chiêu thức Ngoại Cảnh nữa… Mạnh Kỳ chợt đổi hướng, không lao về phía Lâm Bích Ngọc, mà ngược lại tự động lao thẳng vào đao khí của Liệt Diễm Nhân Ma."
+    },
+    "71": {
+      "issue": "Cụm 'người Thanh Tản và quỷ lửa người' dịch sai tên nhân vật (Thanh Tán Nhân và Liệt Diễm Nhân Ma) và lậm cấu trúc.",
+      "suggestion": "Rắc, cột nhà đã bị đòn tấn công do giận dữ của Thanh Tán Nhân và Liệt Diễm Nhân Ma đánh gãy."
+    },
+    "73": {
+      "issue": "Bản dịch nhầm '落红尘' (Lạc Hồng Trần - tên một loại vũ khí hoặc tuyệt kỹ) thành tên người hoặc dịch thoáng đi, mặt khác nguyên tác là '落魂箫' (Lạc Hồn Tiêu).",
+      "suggestion": "Từ ngay bắt đầu, Mạnh Kỳ đã sớm định đoạt, trước tiên phải giết kẻ dùng Lạc Hồn Tiêu có khả năng tấn công từ xa và khống chế, bằng không sẽ bị bó tay bó chân, trốn cũng không thoát, đánh cũng không lại, chắc chắn phải chết!"
+    },
+    "74": {
+      "issue": "Cụm 'kiếm trái, dao phải' nghe ngược thuận tiếng Việt, 'góc mắt' nên dịch là 'khóe mắt'.",
+      "suggestion": "Mạnh Kỳ tay trái cầm kiếm, tay phải nắm đao, y phục rách tơi tả, cơ bắp cuồn cuộn, ánh kim nhạt gần như ảm đạm, vết thương trên người chi chít dữ tợn, máu tươi ròng ròng, khóe mắt rỉ máu, gầm lên:"
+    }
+  }
+}

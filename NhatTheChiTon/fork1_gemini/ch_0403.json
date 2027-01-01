@@ -1,0 +1,85 @@
+{
+  "id": 403,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 2,
+  "flagged_count": 19,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi chính tả tên nhân vật: Nghiêm Chong",
+      "suggestion": "Nghiêm Trùng"
+    },
+    "21": {
+      "issue": "Sai tên riêng đã khóa: Triệu Nghị thay vì Triệu Hằng",
+      "suggestion": "Triệu Hằng"
+    },
+    "22": {
+      "issue": "Sai tên riêng đã khóa: Triệu Nghị thay vì Triệu Hằng",
+      "suggestion": "Triệu Hằng"
+    },
+    "25": {
+      "issue": "Sai nghĩa đoạn cuối do nhầm lẫn tên nhân vật (Tô Vô Danh, Mễ Tử Tĩnh)",
+      "suggestion": "Sửa lại đoạn 'cùng với Tô Vô Danh trong chỗ, mỗi người một duyên' cho khớp với bản gốc (mễ tử tảng/mễ tử tịnh gì đó, nhưng chú ý không đụng tên cấm)"
+    },
+    "29": {
+      "issue": "Sai tên riêng đã khóa: Triệu Nghị thay vì Triệu Hằng",
+      "suggestion": "Triệu Hằng"
+    },
+    "33": {
+      "issue": "Sai tên riêng đã khóa: Triệu Nghị thay vì Triệu Hằng",
+      "suggestion": "Triệu Hằng"
+    },
+    "34": {
+      "issue": "Sai tên riêng đã khóa: Triệu Nghị thay vì Triệu Hằng",
+      "suggestion": "Triệu Hằng"
+    },
+    "39": {
+      "issue": "Lỗi chính tả tên nhân vật: Nghiêm Chong",
+      "suggestion": "Nghiêm Trùng"
+    },
+    "40": {
+      "issue": "Cụm 'trường kiếm một đấm' sai nghĩa từ '长剑一弹' (trường kiếm khảy một cái/búng một cái).",
+      "suggestion": "trường kiếm búng lên"
+    },
+    "41": {
+      "issue": "Dùng từ 'tỳ nữ' cho nam giới hoạn quan/thái giám (黑纱帽侍者 / 冯公公).",
+      "suggestion": "thị vệ đội mũ đen"
+    },
+    "43": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Dịch 'kiếm dài gắng sức chém hai đao' sai nghĩa '长剑吃力荡开两刀' (trường kiếm gắng sức gạt văng hai đao).",
+      "suggestion": "trường kiếm gắng sức gạt văng hai đao"
+    },
+    "47": {
+      "issue": "Dùng từ 'tỳ nữ' cho nhân vật nam (冯公公/黑帽侍者).",
+      "suggestion": "thị vệ đội mũ đen"
+    },
+    "48": {
+      "issue": "Dịch 'trẫm' sai đại từ nhân xưng; nhân vật là thái giám nói chuyện xưng 'tạp gia' (咱家), Triệu Hằng/Triệu Nghị mới là hoàng tử.; Dùng từ 'tỳ nữ' cho nhân vật nam.",
+      "suggestion": "thị vệ đội mũ đen"
+    },
+    "50": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Nhất quán tên riêng Triệu Nghị (hoặc Triệu Hằng theo từ điển khóa). Ở đây bản gốc là 赵毅 (Triệu Nghị).; Dịch 'tôi' và 'vô ơn không nói lời cảm ơn' sai giọng văn cổ trang và nghĩa gốc '孤怕是会殒命当场，大恩不言谢，日后你们之事便是孤之事' (cô sợ là sẽ bỏ mạng tại chỗ, đại ân không nói tạ ơn, sau này chuyện của các vị chính là chuyện của cô).",
+      "suggestion": "ta sợ là sẽ bỏ mạng tại chỗ, đại ân không nói tạ ơn, sau này chuyện của hai vị chính là chuyện của ta!"
+    },
+    "52": {
+      "issue": "Nhất quán tên nhân vật Triệu Nghị.",
+      "suggestion": "Triệu Nghị"
+    },
+    "53": {
+      "issue": "Dịch 'Ngài quay đầu nói với người hầu mũ đen' sai và cứng, '孤' là cách xưng hô của thân vương/hoàng tử ('cô' hoặc 'ta'), '冯公公' là Phùng công công.; Dịch 'tốt tân ‘chiêu phục’, xem ai gan dạ dám bám dính!' sai bét nghĩa '好好‘招呼’，看是谁胆大包天' (hảo hảo 'chiếu cố', xem kẻ nào gan bằng trời!).",
+      "suggestion": "hảo hảo 'chiếu cố' cho ta, xem kẻ nào gan bằng trời!"
+    },
+    "54": {
+      "issue": "Dịch 'thần đô liền âm lưu xôn xao' lậm cấu trúc Hán và chưa mượt.",
+      "suggestion": "Thần Đô liền nổi sóng ngầm"
+    },
+    "57": {
+      "issue": "Dịch 'nhãn quan mũi, mũi quan tâm' (眼观鼻，鼻观心) là câu thành ngữ giữ nguyên âm Hán Việt hoặc dịch thoát ý thay vì dịch thô.",
+      "suggestion": "mắt nhìn mũi, mũi nhìn tâm"
+    },
+    "61": {
+      "issue": "Dịch 'Ngốc huynh' sai từ '愚兄' (Ngu huynh - cách xưng hô khiêm nhường của nam giới lớn tuổi hơn).",
+      "suggestion": "Vi huynh"
+    }
+  }
+}

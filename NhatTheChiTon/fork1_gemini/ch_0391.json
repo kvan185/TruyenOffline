@@ -1,0 +1,77 @@
+{
+  "id": 391,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "21": {
+      "issue": "Dịch nhầm tên họ nhân vật và địa điểm (沈家 thành Lỗ gia)",
+      "suggestion": "Sửa Lỗ gia thành nhà Thẩm cho khớp với các đoạn khác."
+    },
+    "23": {
+      "issue": "Dịch nhầm tên nhân vật (芍药 thành Đào Dược)",
+      "suggestion": "Sửa thành Bạch Dược hoặc Thược Dược (芍药)."
+    },
+    "25": {
+      "issue": "Dịch nhầm tên họ nhân vật (沈家 thành Lỗ gia)",
+      "suggestion": "Sửa Lỗ gia thành nhà Thẩm."
+    },
+    "26": {
+      "issue": "Dịch nhầm tên họ nhân vật (沈家 thành Lỗ gia)",
+      "suggestion": "Sửa Lỗ gia thành nhà Thẩm."
+    },
+    "27": {
+      "issue": "Dịch sai tên lầu (牡丹楼 thành Bảo Đan Lâu)",
+      "suggestion": "Sửa thành Mẫu Đơn Lâu."
+    },
+    "30": {
+      "issue": "Dịch sai tên lầu (牡丹楼 thành Bảo Đan Lâu)",
+      "suggestion": "Sửa thành Mẫu Đơn Lâu."
+    },
+    "33": {
+      "issue": "Dịch sai từ 'cổ phác thương tang' (古朴沧桑) thành 'cổ phác tàn tạ'",
+      "suggestion": "Sửa thành 'cổ kính tang thương' hoặc 'cổ phác tang thương'."
+    },
+    "36": {
+      "issue": "Dịch nhầm họ nhân vật (沈二小姐 thành Lỗ nhị tiểu thư)",
+      "suggestion": "Sửa thành Thẩm nhị tiểu thư."
+    },
+    "37": {
+      "issue": "Dịch nhầm họ nhân vật (沈二小姐 / 沈若璇 thành Lỗ nhị tiểu thư Lỗ Nhược Toàn)",
+      "suggestion": "Sửa thành Thẩm nhị tiểu thư Thẩm Nhược Tuyền."
+    },
+    "39": {
+      "issue": "Dịch nhầm họ nhân vật (沈若璇 thành Lỗ Nhược Toàn)",
+      "suggestion": "Sửa thành Thẩm Nhược Tuyền."
+    },
+    "40": {
+      "issue": "Nhãn tử gia dịch sai nghĩa '贾家公子' (công tử nhà họ Giả).",
+      "suggestion": "Công tử nhà họ Giả"
+    },
+    "41": {
+      "issue": "Nhảy họ ngẫu nhiên thành Lữ Nhược Toàn (trong khi bản gốc là 沈若璇 - Thẩm Nhược Tuyền / Thẩm Nhược璇).",
+      "suggestion": "Thẩm Nhược Tuyền"
+    },
+    "43": {
+      "issue": "Nhảy họ thành Lữ tiểu thư.",
+      "suggestion": "Thẩm tiểu thư"
+    },
+    "50": {
+      "issue": "Lẫn lộn họ Thẩm và họ Lữ (Lữ Kiến, Lữ gia).",
+      "suggestion": "Thẩm Kiến, Thẩm gia"
+    },
+    "59": {
+      "issue": "Tên nhân vật bị đổi thành Thẩm Nhuế Huyền và xưng hô đảo lộn.",
+      "suggestion": "Thẩm Nhược Tuyền mặt biến sắc, đứng phắt dậy: “Ngươi có ý gì?”"
+    },
+    "63": {
+      "issue": "Tên bị dịch sai thành Thầm Nhược Toàn.",
+      "suggestion": "Thẩm Nhược Tuyền"
+    },
+    "66": {
+      "issue": "Dùng 'Tiểu thư họ Thầm' nghe không tự nhiên bằng tên.",
+      "suggestion": "Thẩm tiểu thư"
+    }
+  }
+}

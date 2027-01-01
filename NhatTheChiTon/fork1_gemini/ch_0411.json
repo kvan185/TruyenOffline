@@ -1,0 +1,49 @@
+{
+  "id": 411,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "42": {
+      "issue": "Dịch nhầm '丝竹之声' (tiếng sáo và đàn tỳ bà/tiếng nhạc cụ dây và ống) thành 'tiếng tỳ bà'.",
+      "suggestion": "tiếng nhạc"
+    },
+    "50": {
+      "issue": "Dịch sai '米子敬一反平日形象' (Mễ Tử Kính trái ngược với hình tượng ngày thường) thành 'Tô Vô Danh'.",
+      "suggestion": "“Tô Mạnh, quan tâm một người đàn ông có gì là lạ? Nào, uống rượu!” Mễ Tử Kính trái ngược với hình tượng ngày thường, hào hứng mời rượu."
+    },
+    "54": {
+      "issue": "Dịch '乡下土财主' (địa chủ nhà quê / trọc phú nông thôn) thành 'hào phú ở quê' là lệch nghĩa.",
+      "suggestion": "Thời triều trước, gia tộc Mễ ta vẫn chỉ là một tên trọc phú nhà quê, ở Doanh Thành chẳng ai để mắt..."
+    },
+    "56": {
+      "issue": "Lỗi Hán Việt và cấu trúc câu khó hiểu: 'không thể dùng thân cao nhân trấn áp, độc mộc nan chi' (自身无法身高人镇压，独木难支 - bản thân không đủ thực lực của đại năng để trấn áp, một mình khó chống đỡ).",
+      "suggestion": "Có người nói Ai Đế ở phút chót thấy các đại thế gia lần lượt phản bội, bản thân không thể dùng thực lực cao nhân để trấn áp, cô lập khó chống..."
+    },
+    "59": {
+      "issue": "Dịch '自暴自弃' (tự暴 tự弃 / buông xuôi, chán nản tuyệt vọng) thành 'tự bỏ' là chưa đúng.",
+      "suggestion": "Còn có người nói cuối cùng hắn chán nản buông xuôi, định liên lạc với Tà Ma Cửu Đạo..."
+    },
+    "62": {
+      "issue": "Dịch '不断发问' (liên tục đặt câu hỏi) thành 'chất vấn' nghe quá nghiêm trọng và không hợp ngữ cảnh.",
+      "suggestion": "Vương Tải cũng rất hứng thú với chuyện triều trước, liên tục đặt câu hỏi, luôn gãi đúng chỗ ngứa của Mễ Tử Kính..."
+    },
+    "63": {
+      "issue": "Lỗi chính tả địa danh '郢城': Chỗ này dịch là 'Doanh Thành' (đúng với các câu trước), nhưng ở đây lại lọt chữ 'Ỷ Thành'.",
+      "suggestion": "Nghe xong những lời đồn về Doanh Thành..."
+    },
+    "66": {
+      "issue": "Dịch '温香软玉也舍得离开' (Mỹ nhân ôn hương nhuyễn ngọc trong lòng mà cũng nỡ rời đi sao) thành 'Nóng ấm mềm mại' là thuần Việt quá đà đến mức tối nghĩa.",
+      "suggestion": "Mễ Tử Kính sững sờ: “Mỹ nhân ôn hương nhuyễn ngọc mà cũng nỡ rời đi sao?”"
+    },
+    "68": {
+      "issue": "Dịch '不好留人' (không tiện giữ người lại) thành 'không nỡ giữ người' là sai ý (vì bọn họ đang ở lầu xanh uống rượu với kỹ nữ, tiếc rẻ bạn rượu chứ không phải 'không nỡ').",
+      "suggestion": "Thấy hắn không hề do dự, Mễ Tử Kính và Bạch Văn Viễn không tiện giữ người, đành gật đầu đồng ý."
+    },
+    "74": {
+      "issue": "Dịch '相公是个好和尚' (Tướng công là một vị tiểu hòa thượng tốt) thành 'Chồng là một vị tiểu tăng tốt bụng' lủng củng và sai đại từ xưng hô châm biếm trong lầu xanh.",
+      "suggestion": "“Tướng công đúng là một vị hòa thượng tốt…”"
+    }
+  }
+}

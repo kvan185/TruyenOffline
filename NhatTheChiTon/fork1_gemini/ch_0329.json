@@ -1,0 +1,93 @@
+{
+  "id": 329,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "0": {
+      "issue": "Hỏa Hoàng Phàm Càn Khôn",
+      "suggestion": "Hỏa Hoàng Phần Càn Khôn"
+    },
+    "5": {
+      "issue": "mặc áo lông chim (đúng nghĩa đen nhưng Hán Việt/võ hiệp thường dùng 'vũ y'), 'áo đen kiên cường' (sai nghĩa 'hắc y kình trang': áo đen gọn gàng bó sát để hành động/đánh nhau), 'như ngọc cây gió' (lỗi dịch 'ngọc thụ lâm phong'), 'đứng vững vàng' (lỗi dịch 'lạc lạc nhi lập': hiên ngang, cô độc thanh cao).",
+      "suggestion": "Một người mặc vũ y đội quan cổ, đứng ở đó như thiên thần hạ phàm... người còn lại mặc hắc y kình trang, giắt đao dài ở hông, ngọc thụ lâm phong, hiên ngang đứng đó..."
+    },
+    "6": {
+      "issue": "층红竟染 (lỗi OCR của 层林尽染) dịch thành 'đỏ thẫm như nhuộm, trống vắng hiu hắt. Gió thu thổi qua, gợi lên bao nhiêu u tịch, nhất thời dư huy gần như tan biến' chưa sát ý. 'dư huy' là ánh chiều tà.",
+      "suggestion": "Rừng rực một màu đỏ thẫm, trống trải hiu hắt, gió thu thổi qua mang theo bao nét tiêu sơ, ráng chiều chợp mắt nhạt nhòa."
+    },
+    "8": {
+      "issue": "Ích Tùng (tên nhân vật 易松 bị dịch sai âm thành Ích Tùng, phải là Dịch Tùng)",
+      "suggestion": "Trong tửu lâu bên trái con đường dài, Dịch Tùng, thiếu tiêu đầu của Trường Xuyên Tiêu Cục..."
+    },
+    "10": {
+      "issue": "Ích Tùng (lỗi tên nhân vật 易松)",
+      "suggestion": "\"Có người so tài?\" Dịch Tùng quá đỗi quen thuộc với tình huống như vậy."
+    },
+    "13": {
+      "issue": "Ích Tùng (lỗi tên nhân vật 易松)",
+      "suggestion": "\"Là hắn ư? Dùng đao không dùng kiếm, hẳn không phải đệ tử Hoán Hoa Kiếm Phái.\" Dịch Tùng chợt hiểu..."
+    },
+    "17": {
+      "issue": "“他比清余要强” (hắn mạnh hơn Thanh Dư - chỉ Mạnh Kỳ hoặc đối thủ) bị dịch nhầm thành 'hắn đều mạnh hơn Thanh Dư, do đó...'",
+      "suggestion": "Dù là Tưởng Hoành Xuyên hay Vương Tư Viễn, người kia đều mạnh hơn Thanh Dư, do đó tâm linh hắn không gợn chút sóng nước..."
+    },
+    "19": {
+      "issue": "'Tuổi Tháng' nghe rất văn nói, tên chiêu thức/vũ khí nên Hán Việt.",
+      "suggestion": "Ánh đao lóe lên, như gợn nước lay động, \"Tuế Nguyệt\" soi rọi cổ kim."
+    },
+    "20": {
+      "issue": "Từ 'vung' chưa chuẩn xác khi rút đao ra khỏi vỏ.",
+      "suggestion": "Dưới sự dẫn dắt của khí cơ, tay phải Mạnh Kỳ gần như đồng thời rút đao về phía chuôi, nhanh đến mức chỉ còn lại tàn ảnh."
+    },
+    "25": {
+      "issue": "Lậm cấu trúc Hán 'ngoài như thế / pháp lý' và dịch cứng đoạn cuối.",
+      "suggestion": "Cao thủ Khai Khiếu giao chiến, trừ phi chênh lệch thực lực, buộc phải dùng chiêu thức Ngoại Cảnh hoặc Pháp Thân để đánh ra sơ hở nhằm thoát thân, bằng không rất hiếm ai vừa ra tay đã dùng thủ đoạn tương tự..."
+    },
+    "26": {
+      "issue": "Cụm từ 'toàn lực mà vi, hoặc phản bại vi thắng' lậm từ Hán Việt thô.",
+      "suggestion": "...mới toàn lực ứng phó, thừa thắng xông lên, hoặc ngược dòng lật ngược thế cờ."
+    },
+    "28": {
+      "issue": "Câu VI bị loạn tên nhân vật (Chiến Thu còn lại...) và dịch sai bét nhè đoạn Hán văn.",
+      "suggestion": "Thanh Dư thi triển \"Hỏa Hoàng Phận Càn Khôn\" với thế lửa lan tràn thiêu đốt, những chỗ tưởng chừng yếu ớt có sơ hở, có lẽ trong chớp mắt đã bị biến hóa tiếp theo thay thế; biển lửa ngút trời, dẫu nhìn ra sơ hở cũng khó lòng nắm bắt."
+    },
+    "35": {
+      "issue": "Dịch sai 'sáu tấc' (六丈 là sáu trượng, không phải tấc) và nhầm 'rút kiếm' (đây dùng đao).",
+      "suggestion": "Khi hai người đối đầu, cách nhau gần sáu trượng, nhưng khi mỗi người ra đao, đã đánh thành một đoàn, người xem không ai thấy đột ngột, chỉ cảm thấy đương nhiên, phải thế mới đúng!"
+    },
+    "37": {
+      "issue": "Cụm từ 'toàn lực mà vi, dùng đến thủ đoạn áp hòm đáy' đọc rất cứng và lậm Hán.",
+      "suggestion": "Họ tự lường sức mình, nếu là mình đối mặt với hai đao thế này, e rằng phải dốc toàn lực, tung ra thủ đoạn giắt lưng cuối cùng rồi!"
+    },
+    "38": {
+      "issue": "Dùng từ 'Thằng nhóc' chưa phù hợp với văn phong kiếm hiệp trang trọng.",
+      "suggestion": "\"Tên tiểu tử ăn nói khoác lác kia lại là cường giả bực này sao?\""
+    },
+    "61": {
+      "issue": "Dịch cụm từ 'gương mặt mũi cao môi mỏng' bị lặp từ (mặt - mũi) và 'tướng gặp lương tài' lậm cấu trúc Hán Việt, chưa thuần Việt.",
+      "suggestion": "Nhìn sống mũi cao môi mỏng, ẩn chứa vẻ ngạo mạn của Thanh Dư, nhìn hắn toàn tâm toàn ý, đạo bào phồng lên, Mạnh Kỳ bỗng nhiên dâng lên một niềm hân hoan khi gặp được đối thủ xứng tầm, gặp đúng kỳ tài."
+    },
+    "64": {
+      "issue": "Cụm 'con rồng khô' dịch sát nghĩa chữ '龙鱼干' (lạc long ngư khô / cá rồng khô) nghe kỳ quái; 'lời nói đầy ắp' không sát ý 'mỉm cười, lời nói đầy ý cười/vui vẻ'.",
+      "suggestion": "Trong lòng, Cố Tiểu Tang bạch sa nửa buông, lộ ra da thịt như nước, Giang Chỉ Vi mỉm cười nhẹ nhàng, ánh mắt chứa đựng tình quang, Nguyễn Ngọc Thư nuốt xuống cá rồng khô, lưỡi hồng liếm môi; mộng hồi Ngọc Môn Quan..."
+    },
+    "69": {
+      "issue": "Cụm 'đã vô năng lực' lậm cấu trúc Hán Việt cứng nhắc.",
+      "suggestion": "Nếu đến bây giờ mới cố gắng chống đỡ, thì đã lực bất tòng tâm!"
+    },
+    "75": {
+      "issue": "Cụm 'âm vận Tử Lôi Kình' chưa mượt.",
+      "suggestion": "Mạnh Kỳ từ đầu đã thầm vận dụng Tử Lôi Kình..."
+    },
+    "76": {
+      "issue": "Từ 'xui phát' là lỗi gõ phím/chính tả.",
+      "suggestion": "...rốt cuộc chưa thúc giục 'Thiên Chi Thương'..."
+    },
+    "77": {
+      "issue": "Cụm 'tiếng rít xé không ngừng' chưa sát nghĩa '噼里啪啦之声' (tiếng lách tách / tí tách / đôm đốp).",
+      "suggestion": "Tử điện hội tụ thành trường long, tiếng nổ đôm đốp không dứt, mang theo tư thế bá đạo vô kiên bất tồi chém thẳng vào “hỏa võng”!"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": 333,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề chương dịch sai nghĩa từ '须臾' (chốc lát, khoảnh khắc) và '杀局' (cục diện chém giết/sát cục).",
+      "suggestion": "Chương 184: Chốc Lát Phá Sát Cục"
+    },
+    "2": {
+      "issue": "Lỗi dịch từ và Hán Việt cứng nhắc: 'trường xuyên' (nên dịch là đường lớn/phố dài), 'đầu sỏ' (捕头 là bộ đầu, không phải đầu sỏ), 'tỷ vũ thanh chước' (tỉ thí võ nghệ), 'hão náo lắm' (náo nhiệt lắm).",
+      "suggestion": "Tương truyền ngự đạo của Thần Đô, đầu đuôi mười tám dặm, rộng đủ ba mươi ba trượng, tương đương với chiều dài đường phố của một tiểu thành..."
+    },
+    "3": {
+      "issue": "Dịch sai tên địa danh '邺都' (Nghi Đô) thành 'Diệc Đô', 'trường xuyên' lặp lại lỗi cũ.",
+      "suggestion": "Tất nhiên, con phố rộng rãi quá mức như vậy, dẫu ở Thần Đô cũng không nhiều..."
+    },
+    "6": {
+      "issue": "Lỗi phiên âm nhầm tên nhân vật '蒋青' từ Khương Thanh thành Tướng Tưởng Thanh, '崔十二' (Thôi Thập Nhị) bị dịch thành 'Trùy Thập Nhị', từ 'Ỉ' dùng sai ngữ cảnh.",
+      "suggestion": "Tưởng Thanh cười hì hì: 'Ta đã bảo ngươi kêu người nhà dắt thẳng tới một con, khỏi cần đến Đông Thị chịu cái mùi dơ bẩn này, ngươi Thôi Thập Nhị hay thật, cứ hứng trí bừng bừng đòi qua đây tự tay chọn?'"
+    },
+    "7": {
+      "issue": "Lỗi Hán Việt thô: 'tổng phải chứng kiến một chút' và 'có một xung động'.",
+      "suggestion": "'Đã đến cõi người đi một chuyến, thế nào cũng phải mở mang tầm mắt.'"
+    },
+    "11": {
+      "issue": "Lỗi dịch từ '马贩子' (tên buôn ngựa) thành 'mã phàm tử', 'thủ đoạn' dùng ở đây không mượt bằng 'thủ pháp' hoặc 'cách thức'.",
+      "suggestion": "Đây là một chợ bán ngựa, thủ pháp của tay buôn ngựa khá tinh tế..."
+    },
+    "12": {
+      "issue": "Lỗi 'mã phàm tử' lặp lại.",
+      "suggestion": "Tay buôn ngựa đội mũ nỉ..."
+    },
+    "13": {
+      "issue": "Dịch '糖水' (nước đường/chè) thành 'đường nước' không tự nhiên trong tiếng Việt, 'chiêu dụ' lạm dụng từ Hán Việt.",
+      "suggestion": "Phía sau hắn không xa có một sạp chè, hương vị ngọt ngào xộc vào mũi, trung hòa bớt mùi hôi. Chủ nhân là một thiếu phụ mặc váy trắng, nụ cười ngọt ngào mời gọi khách hàng..."
+    },
+    "14": {
+      "issue": "Lỗi 'đường nước' lặp lại.",
+      "suggestion": "'Đi dạo xong chỗ này, làm một bát chè, xua đi cái lạnh với mùi hôi, quả thật không tệ.'"
+    },
+    "15": {
+      "issue": "Lỗi 'đường nước' lặp lại, 'bọn bán hàng, đi lại' dịch thoát ý chưa chuẩn từ '贩夫走卒' (phu phen khiêng vác, kẻ chợ).",
+      "suggestion": "Thôi Hạo cười nói: 'Ở chỗ này bày sạp chè, e rằng nhiễm đầy mùi hôi. Ngoài phu phen lao động ra, ai lại rảnh rỗi ghé uống?'"
+    },
+    "16": {
+      "issue": "Lỗi 'đường nước' lặp lại nhiều lần.",
+      "suggestion": "Lời thì nói thế, nhưng sạp chè lại buôn bán rất chạy, có lẽ thứ ngọt ngào không chỉ là món chè, mà còn là người bán..."
+    },
+    "19": {
+      "issue": "Lỗi dấu câu ngắt quãng vô lý ('trước. Hắn').",
+      "suggestion": "Lời chưa dứt, hắn đã nghe thấy một giọng nói khàn khàn như quạ..."
+    },
+    "24": {
+      "issue": "Lỗi chính tả do convert: 'chọn lựa ngựa' và 'chọn lựa' dùng ký tự phồn thể '著'.",
+      "suggestion": "đang chuyên tâm chọn lựa ngựa, tay phải nắm chặt một thanh kiếm đã rút khỏi vỏ."
+    },
+    "33": {
+      "issue": "Câu 'Hóa ra là đổi ngựa trực tiếp' chưa sát nghĩa với '竟然直接换马' (Vậy mà trực tiếp đổi ngựa luôn).",
+      "suggestion": "Vậy mà trực tiếp đổi ngựa."
+    },
+    "40": {
+      "issue": "Cụm từ 'vô công bất nhập' sai nghĩa so với bản gốc '无孔不入之势' (thế không lỗ nào không lọt/thế luồn lách khắp nơi).",
+      "suggestion": "mất đi thế vô khổng bất nhập."
+    },
+    "47": {
+      "issue": "Từ 'thảm kêu' cấu trúc Hán Việt ngược, nên dùng 'thét thảm' hoặc 'kêu thảm'.",
+      "suggestion": "Lão đầu bói toán thét lên thảm thiết,"
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'chuẩn bị lại ngân phiếu', bản gốc là 留下银票 (để lại ngân phiếu).",
+      "suggestion": "chuẩn bị để lại ngân phiếu,"
+    },
+    "58": {
+      "issue": "Cụm 'nhanh, chuẩn, hùng' không chuẩn xác với '快准狠' (nhanh, chuẩn, hiểm/độc).",
+      "suggestion": "thấu hiểu ba yếu tố nhanh, chuẩn, hiểm,"
+    },
+    "64": {
+      "issue": "Tên nhân vật '崔浩' bị dịch nhầm thành 'Tào Hạo' (xuất hiện ở câu 64, 65, 67, 73).",
+      "suggestion": "Đổi Tào Hạo thành Thôi Hạo."
+    },
+    "65": {
+      "issue": "Tên nhân vật '崔浩' bị dịch nhầm thành 'Tào Hạo'.",
+      "suggestion": "Đổi Tào Hạo thành Thôi Hạo."
+    },
+    "67": {
+      "issue": "Tên nhân vật '崔浩' bị dịch nhầm thành 'Tào Hạo'.",
+      "suggestion": "Đổi Tào Hạo thành Thôi Hạo."
+    },
+    "73": {
+      "issue": "Tên nhân vật '崔浩' bị dịch nhầm thành 'Tào Hạo'.",
+      "suggestion": "Đổi Tào Hạo thành Thôi Hạo."
+    }
+  }
+}

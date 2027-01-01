@@ -1,0 +1,57 @@
+{
+  "id": 395,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "17": {
+      "issue": "Dịch nhầm 'hắn' cho lão thuyền phu và sai chính tả 'anh hạ'.",
+      "suggestion": "“Người anh em là hảo hán giang hồ phải không?” lão nhìn thanh trường đao nổi bật ở hông Mạnh Kỳ."
+    },
+    "24": {
+      "issue": "Cụm 'trò mắt bịt ôm người với người' lủng củng, lậm cấu trúc.",
+      "suggestion": "vài thiếu gia trang phục hiệp khách đang chơi trò bịt mắt ôm người với nữ tử"
+    },
+    "25": {
+      "issue": "Dùng nhầm 'Ỷ Thành' thay vì Doanh Thành.",
+      "suggestion": "“Không ngờ gần đến năm mới, thời tiết cực hàn, Doanh Thành vẫn náo nhiệt như vậy, có nhiều nhân sĩ giang hồ...” Mạnh Kỳ cười khẩy một tiếng."
+    },
+    "32": {
+      "issue": "Cụm 'gói một con tàu' là dịch máy từ chữ '包' (thuê trọn/bao thuyền).",
+      "suggestion": "“Nhìn cái gì mà nhìn, có bản lĩnh thì tự bao một chiếc thuyền, mà nhìn mẹ mày đi!”"
+    },
+    "44": {
+      "issue": "Dùng sai từ 'lão ơ bà'",
+      "suggestion": "tú bà"
+    },
+    "59": {
+      "issue": "Dùng sai từ 'lão ơ bà'",
+      "suggestion": "tú bà"
+    },
+    "60": {
+      "issue": "Câu văn hơi cứng: 'thán dài một tiếng'",
+      "suggestion": "thở dài cảm thán"
+    },
+    "61": {
+      "issue": "Từ 'khiêm nhường' chưa sát nghĩa '矜持' (cố ý giữ gìn, ra điều kiện, hoặc ra vẻ điềm đạm/kiêu ngạo ngầm)",
+      "suggestion": "Mạnh Kỳ ra vẻ điềm tĩnh tiếp nhận"
+    },
+    "63": {
+      "issue": "Lặp từ 'áo trắng váy trắng'",
+      "suggestion": "Nàng mặc váy lụa trắng, thanh thoát tuyệt mỹ"
+    },
+    "66": {
+      "issue": "Cụm 'mặt tròn mũm' thiếu từ",
+      "suggestion": "mặt tròn xoe"
+    },
+    "69": {
+      "issue": "Đại từ nhảy ngôi hoặc chưa rõ nghĩa ('Cô bé lập tức nhìn về phía...')",
+      "suggestion": "Nàng ta lập tức nhìn về phía Mạnh Kỳ, ra hiệu cho bé gái, cô bé cất giọng trong trẻo gọi một tiếng:"
+    },
+    "72": {
+      "issue": "Dùng chữ Hán (摇著桨) và văn phong chưa mượt",
+      "suggestion": "lão thuyền phu khua mái chèo"
+    }
+  }
+}

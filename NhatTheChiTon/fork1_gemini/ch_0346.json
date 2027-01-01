@@ -1,0 +1,93 @@
+{
+  "id": 346,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tiêu đề chương. “绝世” (Tuyệt Thế) bị dịch thành Cổ Thế.",
+      "suggestion": "Chương 197: Cao Thủ “Tuyệt Thế”"
+    },
+    "6": {
+      "issue": "“踌躇满志” dịch là “tự đắc” chưa chuẩn sát nghĩa gốc (hân hoan đắc ý, đầy tự tin và hoài bão).",
+      "suggestion": "Mạnh Kỳ đầy tự tin nghĩ ngợi..."
+    },
+    "7": {
+      "issue": "“墨宝” dịch là “bảo vật mực” là dịch thô kiểu máy, Hán Việt là mặc bảo (bức thư pháp/bức tranh quý).",
+      "suggestion": "Hắn nhân tiện lấy ra mặc bảo “Ta là ai, ai là ta” và phụ kiện bí ẩn của Tưởng Hoành Xuyên..."
+    },
+    "8": {
+      "issue": "Lặp lại lỗi dịch từ “墨宝”.",
+      "suggestion": "“Mặc bảo do Đông Dương Thần Quân tự viết...”"
+    },
+    "10": {
+      "issue": "Vẫn lặp lại lỗi dịch “墨宝”.",
+      "suggestion": "...nhân tiện ném mặc bảo vào Giới Tử Hoàn của Nguyễn Ngọc Thư..."
+    },
+    "18": {
+      "issue": "“轮回符” trước đó ở đoạn cuối đã dịch chuẩn là “Luân Hồi Phù”, ở đây lại dịch thành “vòng hồi ký” gây lộn xộn thuật ngữ.",
+      "suggestion": "...thì bất kỳ ai trong chúng ta có được Luân Hồi Phù đều sẽ giao cho ngươi."
+    },
+    "22": {
+      "issue": "Dịch chưa thoát ý, 'left hand sword' bị dịch thành 'cầm trên tay trái'.",
+      "suggestion": "đổi cả thanh kiếm ở tay trái thành Bảo Binh"
+    },
+    "25": {
+      "issue": "Lỗi dịch tên riêng/cụm từ, '天涯再会镖' bị dịch sai âm Hán Việt thành 'Thiên Nha Tái Hội Biều'.",
+      "suggestion": "Thiên Nhai Tái Hội Tiêu"
+    },
+    "26": {
+      "issue": "Dịch cứng cấu trúc, '精挑细选' không nên dịch sát nghĩa từng chữ là 'tinh tế chọn lựa'.",
+      "suggestion": "chọn lựa kỹ càng"
+    },
+    "34": {
+      "issue": "Thành ngữ '艺高人胆大' dịch là 'nghệ cao người dạn' nghe rất cứng và lậm Hán Việt.",
+      "suggestion": "tài cao gan lớn"
+    },
+    "36": {
+      "issue": "Cụm '八魔涂炭生灵' dịch 'đồ tẫn sinh linh' chưa mượt và sát nghĩa tàn sát chúng sinh bằng 'đồ thán'.",
+      "suggestion": "Bát ma lầm than sinh linh (hoặc Bát ma tàn sát chúng sinh)"
+    },
+    "39": {
+      "issue": "Lỗi chính tả câu cú, 'họ ma công hắc h赫' bị ngắt câu sai dấu chấm giữa câu.",
+      "suggestion": "họ tuy ma công hách hách nhưng không thể tiêu diệt hết chúng ta"
+    },
+    "40": {
+      "issue": "Dịch sai cụm từ '苍天有幸' (Thương thiên hữu hạnh / Trời xanh có mắt) thành 'Thiên cơ hữu hạnh'.",
+      "suggestion": "Trời xanh có mắt, không ít kẻ phụ ma chỉ là nhẫn nhục gánh vác, trong lòng vẫn hướng về chính đạo."
+    },
+    "41": {
+      "issue": "Dịch sai từ '观' (Quan / Đạo quan) thành 'quan' (quan tài/cái quan).; Dịch sai '随时可止' (có thể đến bất cứ lúc nào) thành 'có thể xuất hiện bất cứ lúc nào' (dù ý tạm ổn nhưng chữ '止' ở đây văn cảnh là chí/đến, hoặc lỗi gõ nhầm từ 至).",
+      "suggestion": "Mà Tứ Ma có thể ập đến bất cứ lúc nào, nguy hiểm khôn lường."
+    },
+    "44": {
+      "issue": "Nhầm lẫn nhân vật: Lẫn lộn Đồng Dao (童瑶) thành Tưởng Hoành Xuyên (蒋横川 - tên này đã khóa trong từ điển, là nhân vật khác).",
+      "suggestion": "Hai nhóm người còn lại, thủ lĩnh của chúng lần lượt là một người phụ nữ trung niên mặc áo cung và một lão già áo dài đen, chính là người mà đạo nhân đã gọi là “Bích Lôi Kiếm Tiên” Đồng Dao, và “Bát Chỉ Thần Chưởng” Tổ Văn Trung."
+    },
+    "45": {
+      "issue": "Nhầm lẫn nhân vật Đồng Dao thành Tưởng Hoành Xuyên; dịch sai '我等' (chúng ta/bọn ta) thành 'Ta chúng'.",
+      "suggestion": "Đồng Dao dáng vẻ bình thường, nhưng tự có một khí thế bức người, tay cầm thanh kiếm dài da xanh, quyết liệt nói: “Bọn ta đã lùi lại nhiều lần, hôm nay nếu lại lùi, sợ chẳng còn lối thoát và cơ hội quay trở lại..."
+    },
+    "51": {
+      "issue": "Dịch sai '乐土' (Đất Lạc / Miền đất lành) thành 'Đất Lạc' (viết hoa như tên riêng) hoặc không thoát nghĩa, và lỗi chính tả '且能' (thế mà có thể / há lại có thể) dịch thành 'còn có thể'.",
+      "suggestion": "Họ đều quyết định tới khi biết tin, dẫu không kìm được chút sợ hãi, nhưng vẫn hào hùng nói: “Miền đất lành đã sụp đổ, Thần Châu lật ngược, há lại có thể cúi đầu chịu đựng, sống tạm bợ qua ngày?”"
+    },
+    "57": {
+      "issue": "Lỗi ngữ pháp '衣做玄色' dịch thành 'y phục màu huyền, điểm xuyết sắc đỏ sẫm' chưa mượt, cấu trúc 'chắp tay sau lưng' lặp với câu 50.",
+      "suggestion": "Chỉ thấy một nam tử trẻ tuổi bước vào cửa, hai tay sau lưng, y phục màu đen viền đỏ sẫm, lưng đeo trường kiếm hoa lệ, ngũ quan tuấn mỹ, khí chất tôn quý."
+    },
+    "61": {
+      "issue": "Từ 'biệt lai vô cượng' bị sai chính tả chữ cượng, đúng ra phải là vô dạng.",
+      "suggestion": "Lâu ngày không gặp, biệt lai vô dạng?"
+    },
+    "64": {
+      "issue": "Lỗi chính tả 'sinh linh đồ抹' (đồ mạt), trong ngữ cảnh này phải là sinh linh đồ thán.; Triệu Hằng xưng hô là 'Triệu mưu' hoặc 'ta' (ở các chương trước), không xưng 'Trẫm' khi chưa lên ngôi hoàng đế ở thế giới này.",
+      "suggestion": "Triệu mưu bất đắc dĩ phải vượt biển ra hải ngoại, tìm kiếm trợ thủ."
+    },
+    "65": {
+      "issue": "Triệu Hằng xưng 'Trẫm' ở đây là không đúng với thiết lập nhân vật (chưa xưng đế tại thế giới chính).",
+      "suggestion": "Bốn vị này chính là cao thủ tuyệt thế mà Triệu mưu đã mời từ hải ngoại về!"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 405,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Còn sót chữ Hán; Lẫn lộn tiếng Việt và tiếng Trung trong cụm từ 'một腔 nhiệt huyết'; Dùng từ chưa thuần Việt '招惹'",
+      "suggestion": "trêu chọc"
+    },
+    "3": {
+      "issue": "Lạm dụng từ Hán Việt 'phi phàm phẩm'",
+      "suggestion": "không phải vật tầm thường"
+    },
+    "19": {
+      "issue": "Đại từ nhân xưng 'Ngài' không phù hợp với miêu tả nhân vật phản diện cấp thấp trong bang hội; Dịch sai nghĩa cụm '九窍之中亦能称得不错' (trong số các vị trí Cửu Khiếu cũng coi như tạm ổn); Dịch lủng củng cụm '糅身而上，双龙出海，掌劲喷薄'",
+      "suggestion": "Lướt tới áp sát, song long xuất hải, kình lực bùng nổ"
+    },
+    "21": {
+      "issue": "Dịch thoát ý sai cụm '气机牵引，有感而发，还是能迅速确实身份的'",
+      "suggestion": "khí cơ dắt dẫn, có cảm ứng thì vẫn có thể nhanh chóng xác định danh tính"
+    },
+    "27": {
+      "issue": "Dịch sai cấu trúc '形似荒兽' (hình dáng như hồng hoang dị thú)",
+      "suggestion": "thân hình như dã thú hoang dã"
+    },
+    "36": {
+      "issue": "Lỗi dịch thuật 'đao bội' (刀背 là sống đao, không phải đao bội)",
+      "suggestion": "sống đao"
+    },
+    "41": {
+      "issue": "Dùng từ 'đao bối' (đáp ứng nguyên tác nhưng lậm Hán, tiếng Việt thông dụng là sống đao).",
+      "suggestion": "vẫn dùng sống đao."
+    },
+    "43": {
+      "issue": "Cụm 'chấn chết sống!' sai nghĩa và cấu trúc, nguyên văn '活生生震死' nghĩa là bị chấn chết tươi / bị chấn cho sống dở chết dở hoặc chấn chết một cách sống động.",
+      "suggestion": "Lại bị chấn chết tươi!"
+    },
+    "45": {
+      "issue": "Dịch nhầm '副舵主' (phó đà chủ) thành 'phó tấu chủ'.",
+      "suggestion": "“Đại hiệp, xin tha cho chúng tôi, chúng ta đều bị phó đà chủ ép buộc…”"
+    },
+    "48": {
+      "issue": "Cụm 'ba chiêu hai thức, một mảnh thanh tĩnh' dịch cứng cấu trúc Trung Hoa.",
+      "suggestion": "nhanh chóng giải quyết gọn gàng."
+    },
+    "49": {
+      "issue": "Từ 'đầy người chết' nghe lủng củng và văn phong kém.",
+      "suggestion": "nhìn khắp mặt đất toàn thi thể"
+    },
+    "51": {
+      "issue": "Dịch sai '舵主' thành 'tấu chủ' (lỗi lặp lại ở câu 45).",
+      "suggestion": "“Phó đà chủ, ý là còn có một đà chủ…”"
+    },
+    "52": {
+      "issue": "Dịch '石门刚好' (hoặc đá môn vừa mở) thành 'Đá môn vừa, ... đá môn.' gây lủng củng, câu văn bị ngắt quãng vô lý.",
+      "suggestion": "Cánh cửa đá vừa mở, tiếng trẻ con khóc lóc..."
+    },
+    "56": {
+      "issue": "Cụm 'kỳ Khai Khiếu' vị trí từ chưa mượt, và 'Nhân Bảng đầu bảng' không chính xác bằng 'dẫn đầu Nhân Bảng' hoặc 'top đầu Nhân Bảng'.",
+      "suggestion": "Không phải ám khí của Khai Khiếu kỳ vô dụng đối với top đầu Nhân Bảng..."
+    },
+    "59": {
+      "issue": "Từ 'tính chất hàn huyên' dùng sai từ.",
+      "suggestion": "Mạnh Kỳ như bỗng nổi hứng trò chuyện, tùy tiện hỏi:"
+    },
+    "62": {
+      "issue": "Dịch nhầm '舵主' thành 'Đốc chủ'.",
+      "suggestion": "…nhờ đà chủ tìm linh dược trị thương…"
+    },
+    "73": {
+      "issue": "Cụm 'quá tay tàn nhẫn' lậm cấu trúc Hán, không tự nhiên.",
+      "suggestion": "“A Di Đà Phật, thí chủ ra tay quá độc ác.”"
+    },
+    "80": {
+      "issue": "Câu 'Thiếu Lâm gia nghiệp lớn lao' bị cứng, lậm cấu trúc Hán.",
+      "suggestion": "Thiếu Lâm cơ nghiệp đồ sộ / Thiếu Lâm gia thế lớn."
+    }
+  }
+}

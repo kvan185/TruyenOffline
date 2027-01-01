@@ -1,0 +1,53 @@
+{
+  "id": 345,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'bình dân' không phù hợp với ngữ cảnh mô tả phong thái quý phái, cao ngạo của nhân vật.",
+      "suggestion": "Đổi 'bình dân' thành 'bình dị' hoặc 'gần gũi'."
+    },
+    "7": {
+      "issue": "Cụm 'để lại một rãnh sâu rõ ràng' dịch quá thô từ gốc Hán, nghe không tự nhiên trong văn phong tiên hiệp.",
+      "suggestion": "Đổi thành 'tạo ra một khoảng cách rõ rệt'."
+    },
+    "11": {
+      "issue": "Từ 'Các hạ' không khớp với đại từ xưng hô đang dùng giữa các nhân vật (thường xưng ngươi/ta hoặc các ngươi).",
+      "suggestion": "Đổi thành 'Các ngươi'."
+    },
+    "17": {
+      "issue": "Thêm từ 'Các hạ' không có trong bản gốc, làm lệch sắc thái đối thoại.",
+      "suggestion": "Đổi thành 'Bọn họ có biết không?' hoặc 'Mọi người có biết không?'."
+    },
+    "21": {
+      "issue": "Cụm từ 'vẻ mặt chết tiệt' dịch từ '死人脸' chưa chuẩn xác trong văn cảnh võ hiệp, nên dịch là 'mặt như xác chết' hoặc 'mặt lạnh như tiền'.",
+      "suggestion": "Tề Chính Ngôn giữ nguyên vẻ mặt lạnh như tiền, lắc đầu, ý bảo bản thân cũng không hay biết gì."
+    },
+    "23": {
+      "issue": "Hoàng tử tự xưng là 'bản cung' là không chính xác đối với nam nhân (bản cung dành cho thái tử, phi tần). Trong ngữ cảnh này nam nhân xưng 'ta' hoặc 'bổn vương' tùy vị trí, nhưng trong truyện phong cách này thường dùng 'ta' hoặc 'ta đây'.",
+      "suggestion": "Triệu Hằng lặng lẽ thở ra một hơi: “Chính là ta.”"
+    },
+    "34": {
+      "issue": "Cụm từ 'đội ngũ của họ không trải qua nhiều nhiệm vụ đối kháng mà lại tăng tốc độ lên đến trình độ hiện tại' hơi lủng củng và thô.",
+      "suggestion": "Sắc mặt Triệu Hằng hơi biến đổi, dù tu dưỡng tốt đến đâu, đối mặt với hai cường giả đứng đầu Nhân Bảng, hắn cũng không khỏi kinh ngạc, hèn chi đội ngũ của họ không trải qua nhiều nhiệm vụ đối kháng mà đã thăng tiến vù vù đến mức này."
+    },
+    "38": {
+      "issue": "Triệu Hằng xưng 'mục' hoặc 'ta' tùy đoạn, câu trước tự xưng 'ta' thì câu sau cũng nên giữ thống nhất thay vì dùng 'bản cung'.",
+      "suggestion": "Triệu Hằng cũng không thấy lạ, cười ha hả: “Thực lực và đường lối võ công của mấy vị, ta đại khái đều biết. Ta đã khai thông cửu khiếu, thiên nhân giao cảm, tu luyện một phần Kinh Thế Thư, cũng đổi được vài tuyệt học, giỏi chưởng, giỏi quyền, giỏi kiếm.”"
+    },
+    "47": {
+      "issue": "Thiên Nga Hội Biao là dịch sai từ 天涯再会镖 (Thiên Nhai Tái Hội Tiêu).",
+      "suggestion": "Thiên Nhai Tái Hội Tiêu"
+    },
+    "51": {
+      "issue": "Cụm 'nhận Thiện Công thì có tội' dùng từ 'có tội' không hợp văn cảnh tu tiên/võ hiệp, chữ 有愧 nghĩa là thẹn thùng, thấy ngượng ngùng.",
+      "suggestion": "nhận Thiện Công ta thấy thẹn trong lòng"
+    },
+    "59": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

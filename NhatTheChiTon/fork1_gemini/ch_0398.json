@@ -1,0 +1,97 @@
+{
+  "id": 398,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "1": {
+      "issue": "Kinh Thành không khớp với nguyên tác 郢城 (郢城 = Sảnh Thành/Dĩnh Thành).; Lỗi lặp từ hoặc dịch cứng cấu trúc.",
+      "suggestion": "Sửa lại cho mượt mà, tránh dùng lặp từ quá nhiều."
+    },
+    "2": {
+      "issue": "Dịch chưa thoát ý và hơi cứng đoạn 'hủy hoại vì sơ suất'.",
+      "suggestion": "tránh bị tổn hại do sơ sẩy."
+    },
+    "13": {
+      "issue": "Nghiêm Chong bị lệch tên so với các câu khác (Nghiêm Xung).; Nô tinh di nguyệt lặp lỗi dịch tên sao (挪星移月 = Nả Tinh Di Nguyệt hoặc Diêu Tinh Diệu Nguyệt).",
+      "suggestion": "Nả Tinh Di Nguyệt"
+    },
+    "14": {
+      "issue": "Nghiêm Chong lặp lại lỗi gõ sai tên.",
+      "suggestion": "Nghiêm Xung"
+    },
+    "16": {
+      "issue": "Khôi hài ân oán là dịch sai từ 快意恩仇 (Khoái ý ân cừu).",
+      "suggestion": "Khoái ý ân cừu, tung hoành ngang dọc."
+    },
+    "17": {
+      "issue": "Dịch thừa chữ anh sau tên nhân vật.",
+      "suggestion": "Nghiêm Xung huynh. Sở Vân Vũ huynh"
+    },
+    "20": {
+      "issue": "Nghiêm Chong lặp lỗi tên.",
+      "suggestion": "Nghiêm Xung"
+    },
+    "24": {
+      "issue": "Dùng 'Tô Tiểu Hiệp' không đồng bộ với 'Tô thiếu hiệp' ở các đoạn khác.; Đền Thần Sơn sai tên (山神庙 = miếu Sơn Thần).",
+      "suggestion": "miếu Sơn Thần"
+    },
+    "28": {
+      "issue": "Diêu Tinh Diệu Nguyệt không đồng nhất với Nô tinh di nguyệt.; dùng lực người, chuyển đổi tấn công dịch chưa thoát nghĩa của 借力打力，转移攻击.; chẳng phải vẫn chưa tìm được cơ hội rút lui xa sai nghĩa远遁 (trốn xa/rút lui nhanh).",
+      "suggestion": "chẳng lẽ còn không tìm được cơ hội chuồn êm?"
+    },
+    "29": {
+      "issue": "Giữ nguyên tiếng Trung phiên âm bồi (bất túc quái xỉ).",
+      "suggestion": "không đáng nhắc tới."
+    },
+    "30": {
+      "issue": "Nô Tinh Di Nguyệt không đồng bộ.",
+      "suggestion": "Nả Tinh Di Nguyệt"
+    },
+    "31": {
+      "issue": "đồ vật này da mặt có một phen với ta là câu dịch sai và thô (这货脸皮和我有的一拼).",
+      "suggestion": "tên này da mặt dày một chín một mười với ta..."
+    },
+    "33": {
+      "issue": "dân bản xứ đọc nghe cụt lủn và Hán Việt nặng (thực lực không tệ a).",
+      "suggestion": "thực lực kẻ này không tệ nha..."
+    },
+    "34": {
+      "issue": "Nô Tinh Di Nguyệt không đồng bộ.",
+      "suggestion": "Nả Tinh Di Nguyệt"
+    },
+    "36": {
+      "issue": "trước đây nghênh chiến là dịch sai từ 前来迎战 (tiêu chuẩn: đến đây nghênh chiến).",
+      "suggestion": "đến đây nghênh chiến!"
+    },
+    "38": {
+      "issue": "có chút không nổi tinh thần.",
+      "suggestion": "hơi mất hứng / thấy chán ngắt."
+    },
+    "39": {
+      "issue": "Tiểu Hiệp không đồng nhất với thiếu hiệp.",
+      "suggestion": "thiếu hiệp"
+    },
+    "49": {
+      "issue": "Dịch nhầm \"pháp kiếm\" thay vì \"đao pháp\" (Songệt là đao khách dùng đao)",
+      "suggestion": "đao pháp của Tống Tuyệt có vấn đề lớn"
+    },
+    "54": {
+      "issue": "Dịch sai nghĩa câu \"末次难忘\" (thành vạn kiếp bất vong)",
+      "suggestion": "tiểu tử suốt đời khó quên"
+    },
+    "58": {
+      "issue": "Dịch nhầm tên riêng \"Nghiêm Xung\" thành \"Sở thiếu hiệp\"",
+      "suggestion": "Nghiêm thiếu hiệp còn gì để bổ sung không?"
+    },
+    "60": {
+      "issue": "Lỗi chính tả tên riêng \"Mịch Tĩnh An\"",
+      "suggestion": "Mạt Tĩnh An"
+    },
+    "80": {
+      "issue": "Cụm 'nhìn chằm chằm' chưa sát nghĩa với '看着看着' (vừa nhìn vừa... / nhìn một lúc).",
+      "suggestion": "Mạnh Kỳ nhìn một lúc, bỗng lòng khẽ động..."
+    }
+  }
+}

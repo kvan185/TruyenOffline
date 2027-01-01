@@ -1,0 +1,69 @@
+{
+  "id": 419,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'lỗ hổng rỗng' dịch sai nghĩa từ '扑了空' (vồ hụt/đi công cốc). 'chúng người' lậm cấu trúc Hán.",
+      "suggestion": "Từ lần trước vồ hụt, Mạnh Kỳ và mọi người đã mất dấu vết của Vua Sói"
+    },
+    "5": {
+      "issue": "Dịch nhầm '戊土印' thành 'Ngọ Thổ Ấn' (chữ 戊 là Mậu, không phải Ngọ). 'pháp kiếm' ở câu 27 không khớp.",
+      "suggestion": "Bất Động Kim Liên - chiêu thức thủ ngoại cảnh siêu cường diễn hóa từ Mậu Thổ Ấn"
+    },
+    "24": {
+      "issue": "'Mạnh Kỳ rải những đao chém ra' nghe cứng và không thuần Việt. 'bờ dao' nên sửa thành lưỡi dao hoặc sống dao (đây là chỉ các bộ phận của đao).",
+      "suggestion": "Mạnh Kỳ từng đao chém ra, đều hài hòa với một quy luật pháp lý nào đó giữa trời đất; mũi đao, lưỡi đao, sống đao, thân đao, cán đao"
+    },
+    "27": {
+      "issue": "'Tứ Hương và Hoàng Vua Thủy Huyết' sai tên nhân vật (九乡=Cửu Hương, 青血龙王=Thanh Huyết Long Vương). Dùng từ 'pháp kiếm' không hợp bối cảnh dùng đao.",
+      "suggestion": "Khi giao đấu với Cửu Hương và Thanh Huyết Long Vương - những kẻ bán bộ ngoại cảnh bình thường, Mạnh Kỳ dựa vào thân pháp di chuyển linh hoạt, ít khi đụng độ cứng rắn, nên mới thắng; giờ đây trong bóng tối do Vua Sói tạo ra, mất tiên cơ, khó tránh né, chỉ có thể dùng đao pháp, thân xác và nội công kiên cường ngăn cản."
+    },
+    "28": {
+      "issue": "Lỗi chính tả 'thân trọng thương' (phải là thân trọng thương hoặc bị thương nặng).",
+      "suggestion": "hắn đã sớm bị thương nặng rồi!"
+    },
+    "47": {
+      "issue": "Cụm 'quay lại cuộn lại' lặp từ, dịch thô.",
+      "suggestion": "“Lưu Hỏa” cuộn ngược trở lại,"
+    },
+    "48": {
+      "issue": "Lỗi lặp từ 'dao dài dao động', cấu trúc thô.",
+      "suggestion": "nhưng hắn mượn thế trường đao chấn động, lại chém thêm một nhát,"
+    },
+    "53": {
+      "issue": "Cụm 'sống mòn chết mòn' sai ngữ cảnh võ hiệp (vốn dùng cho văn học hiện thực/đời sống).",
+      "suggestion": "Hệt như muốn sống sờ sờ mài chết Mạnh Kỳ, hoặc đợi hắn hồi phục,"
+    },
+    "55": {
+      "issue": "Thiếu mạo từ hoặc ngắt câu khiến câu văn tiếng Việt bị hụt.",
+      "suggestion": "So với lần trước, Mạnh Kỳ không dùng 'Bất Động Kim Liên' nay càng chịu thiệt lớn, đã mang trọng thương."
+    },
+    "58": {
+      "issue": "Dịch nguyên văn Hán Việt '金玉其外败絮其中' nhưng không hợp cảnh chiến đấu kiếm khí.",
+      "suggestion": "Phụt! 'Lưu Hỏa' ngoại hình thì đẹp mà bên trong đã rỗng tuếch, hoàn toàn không có lực lượng,"
+    },
+    "59": {
+      "issue": "Cụm 'sắc vàng nhạt mờ ám' sai nghĩa chữ '淡金黯淡' (kim sắc nhạt đi, ảm đạm).",
+      "suggestion": "đánh cho kim quang nhạt nhòa ảm đạm, từng tấc sắp nứt, đánh cho chưởng ấn lõm sâu, xương sườn gãy vụn."
+    },
+    "60": {
+      "issue": "Dịch 'Vua Sói' thay vì dùng 'Lang Vương' như các câu khác.",
+      "suggestion": "Dùng ngực dính chặt tay phải của Lang Vương,"
+    },
+    "69": {
+      "issue": "Đoạn cuối câu dịch nhầm 'kiếm' thành 'đao' (長刀仿佛化作了雷霆).",
+      "suggestion": "thanh đao như biến thành sấm sét, nhanh, nặng, mạnh, uy nghiêm chém xuống."
+    },
+    "80": {
+      "issue": "Cụm 'trái tay nâng lên' và 'lan rộng đến trái tay' dùng từ 'trái tay' chưa chuẩn xác theo ngữ cảnh võ hiệp (tay trái nâng lên, lan ra bàn tay trái).",
+      "suggestion": "Tay trái nâng lên... lan rộng đến bàn tay trái."
+    },
+    "82": {
+      "issue": "'Trái tay chém ra' lặp lại lỗi dùng từ 'trái tay' thay vì 'tay trái'.",
+      "suggestion": "Tay trái chém ra, nghênh đón trường đao."
+    }
+  }
+}

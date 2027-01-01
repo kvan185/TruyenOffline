@@ -1,0 +1,61 @@
+{
+  "id": 404,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Dịch chưa mượt cấu trúc tên riêng và địa danh, 'họ hàng Mễ gia, Bạch gia' nghe lủng củng.",
+      "suggestion": "Mễ gia, Bạch gia"
+    },
+    "4": {
+      "issue": "Lỗi Hán Việt 'thanh hải tang điền', thực tế là thương hải tang điền.",
+      "suggestion": "thương hải tang điền"
+    },
+    "20": {
+      "issue": "Tên riêng dịch không thống nhất trước sau ('郢城' lúc dịch là Ỷ Thành, lúc là郢城).",
+      "suggestion": "Dĩnh Thành"
+    },
+    "21": {
+      "issue": "Lỗi dịch 'ngoại tộc' cho '外戚' (ngoại thích).; Lỗi trật tự từ và Hán Việt 'Thành Ỷnh'.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "22": {
+      "issue": "Lỗi Hán Việt địa danh.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "23": {
+      "issue": "Lỗi Hán Việt địa danh.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "24": {
+      "issue": "Lỗi Hán Việt địa danh.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "33": {
+      "issue": "Lỗi Hán Việt địa danh.",
+      "suggestion": "Dĩnh Thành"
+    },
+    "60": {
+      "issue": "Cụm 'khất khách kia lạnh lùng mặt mày' cú pháp bị ngược và lợn cợn.",
+      "suggestion": "Tên ăn mày kia mặt lạnh như tiền nói:"
+    },
+    "62": {
+      "issue": "Dùng 'Lục Đại Khất Khách' không chuẩn xác theo cấp bậc Cái Bang trong bối cảnh.",
+      "suggestion": "Tên ăn mày sáu túi cười lạnh nói:"
+    },
+    "64": {
+      "issue": "Dùng 'Lục Túi Kị Giả' dịch sai và thô, đồng thời vế sau dịch sai nghĩa '招惹我们丐帮' (trêu chọc/gây sự với Cái Bang chúng ta).",
+      "suggestion": "Tên ăn mày sáu túi hừ lạnh: \"Bằng hữu, ngươi muốn cãi lý đến cùng ư? Chẳng lẽ vì chuyện vô căn cứ, vì một đứa trẻ không đâu mà muốn gây sự với Cái Bang chúng ta?\""
+    },
+    "65": {
+      "issue": "Dùng 'y phục ta quang diễm' lậm Hán Việt và sai chủ ngữ (câu gốc là chê người đối diện mặc áo hào nhoáng, hoặc chính tên ăn mày tự nhận mình rách rưới).",
+      "suggestion": "\"Ngươi chớ thấy y phục bản thân sáng sủa hào nhoáng mà khinh thường bọn ta ăn mày? Nói cho ngươi hay, hành tẩu giang hồ, chuyện không liên quan tốt nhất đừngõ xía vào!\""
+    },
+    "68": {
+      "issue": "Lỗi chính tả 'xuất thược' (phải là xuất vỏ/xuất khiếu).",
+      "suggestion": "Keng một tiếng, trường đao tuốt vỏ."
+    }
+  }
+}

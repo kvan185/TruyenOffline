@@ -1,0 +1,77 @@
+{
+  "id": 331,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai tên họ của gia tộc (琅琊阮氏 - Lang Gia Nguyễn thị). Dịch thành 'La Gia' là sai hoàn toàn.",
+      "suggestion": "ngân phiếu của ngân điếm Lang Gia Nguyễn thị"
+    },
+    "5": {
+      "issue": "Dịch sai tên nhân vật '安尤' thành 'An Doãn'.",
+      "suggestion": "An Vưu"
+    },
+    "10": {
+      "issue": "Cụm 'tùng cây sừng sững' lủng củng, 'tương phản' dùng chưa mượt.",
+      "suggestion": "tạo thành sự tương phản rõ rệt với cây tùng sừng sững"
+    },
+    "13": {
+      "issue": "Cụm 'cảm giác vô danh' lậm cấu trúc Hán (mạc danh cảm), tiếng Việt ít dùng vậy.",
+      "suggestion": "khiến hắn luôn có cảm giác khó tả"
+    },
+    "14": {
+      "issue": "Cụm 'tà ma tiêu cực' dịch từ '负面邪魔' nghe rất lủng củng và hiện đại.",
+      "suggestion": "ma ảnh tiêu cực"
+    },
+    "16": {
+      "issue": "Cụm 'tà ma tiêu cực của Đoạn Thụy muốn lừa hắn...' dịch sai nghĩa gốc (邪魔 ảnh hưởng gây ra tâm ma/tiêu cực).",
+      "suggestion": "ma chướng trong lòng Đoạn Thụy muốn lừa hắn luyện sai thứ tự..."
+    },
+    "18": {
+      "issue": "Lỗi chính tả 'hậu Sơn' viết hoa chữ S.",
+      "suggestion": "Thiếu Lâm hậu sơn"
+    },
+    "28": {
+      "issue": "Cụm từ 'trong não' mang sắc thái khoa học hiện đại, lạm dụng từ Hán Việt 'ngũ kết' (郁结), câu văn chưa thoát ý.",
+      "suggestion": "Mạnh Kỳ hít sâu điều hòa hơi thở, như có điều suy nghĩ, đây là những nghi vấn ngưng đọng trong lòng hắn đã khơi gợi lại ký ức sâu thẳm trong tâm trí!"
+    },
+    "35": {
+      "issue": "Cụm từ 'Ma tà tiêu cực' dịch sát nghĩa đen nhưng không hợp văn phong tiên hiệp, 'đại ngộ' lậm cấu trúc Hán.",
+      "suggestion": "Mạnh Kỳ chợt hiểu ra, ma niệm tiêu cực của Đoạn Thụy muốn qua mặt nghĩa phụ hắn nào có dễ dàng, nhưng nếu có một lão hòa thượng đáng sợ âm thầm giúp sức thì hoàn toàn khác biệt..."
+    },
+    "42": {
+      "issue": "Dịch thừa 'Thần y' và 'tiên sinh' gộp chung, tên riêng sai từ điển.",
+      "suggestion": "\"Chung thần y, lai lịch ma công của Đoạn Thụy đầy nghi vấn...\""
+    },
+    "48": {
+      "issue": "Dịch sai tên nhân vật '段瑞' thành 'Đoạn Thuỷ', và cụm từ 'dược đồng' dịch thành 'nam nhi phục vụ thuốc' là không chuẩn văn phong võ hiệp.",
+      "suggestion": "Nhờ ánh sáng u ám, Mạnh Kỳ ngó thấy cảnh trong phòng Đoạn Thụy, một dược đồng phục vụ yên lặng nằm trên giường ngoài, nhưng đã không còn thở."
+    },
+    "56": {
+      "issue": "Lỗi dấu câu ngắt câu giữa chừng thành câu độc lập.",
+      "suggestion": "Cách xa bao nhiêu, hắn cũng không nói rõ được."
+    },
+    "66": {
+      "issue": "Dịch cụm từ '傻子怎么能娶冯家小姐' chưa tự nhiên, 'lấy ai được' làm lệch nghĩa gốc.",
+      "suggestion": "“Hừ, một kẻ ngốc thì làm sao cưới được tiểu thư nhà họ Phùng?”"
+    },
+    "68": {
+      "issue": "Cụm '九个姿势' ở đây là chín thế thức/tư thế của ma công, dịch 'chín thế thức' là chuẩn võ hiệp, nhưng 'Chất phách của chính mình' chưa thoát ý của '我们自己的资质'.",
+      "suggestion": "“Ta cũng rất thích nàng ấy, sao lại hại nàng? Chỉ là ngươi là thích, là ngưỡng mộ, còn ta là chiếm hữu, là hưởng thụ.” “Tà ma” mang vẻ mặt đầy ẩn ý, “Nhưng ngươi hãy suy nghĩ kỹ, ngươi dựa vào cái gì mà cưới được nàng? Căn cốt của chúng ta thế nào tự mình rõ nhất, nếu không tu luyện chín thế thức kia, thì cũng chỉ là kẻ tầm thường giữa biển người. Với thân thế lai lịch của chúng ta, nếu không có thực lực cường hãn hoặc tiềm năng khiến người ta kinh ngạc, thì dựa vào đâu mà được nhà họ Phùng để mắt tới?”"
+    },
+    "70": {
+      "issue": "Đoạn cuối '上冯家提亲' dịch là 'nạp thái' là gộp bước, dùng từ 'cưới hỏi' hoặc 'đến nhà họ Phùng cầu thân' đúng ngữ cảnh võ hiệp hơn.",
+      "suggestion": "“Tà ma” biết mình đã thuyết phục được Đoạn Thụy, từ từ dẫn dắt: “Ngươi và ta không phân biệt, ai cũng không hại được ai, giống như Tô công tử đã nói, tất cả đều tùy thuộc vào bản thân ngươi có thể kiểm soát được những ý nghĩ âm u hay không, sự chủ động hoàn toàn nằm trong tay ngươi. Nếu ngươi thành tâm chính ý, lòng dạ quang minh chính đại, thì dù tu luyện ma công, vẫn là chính nhân quân tử, có thể trấn áp ta — cỗ tà ma này. Vì vậy, đừng bài xích, đừng kháng cự, chúng ta tiếp tục tu luyện chín thế thức, từ từ dung hợp, đổi tên đổi họ, trở thành một đời đại hiệp, quang minh chính đại đến nhà họ Phùng cầu thân.”"
+    },
+    "74": {
+      "issue": "Câu '段瑞不过开窍“邪魔”' dịch 'Đoạn Thụy mới chỉ Khai Khiếu “tà ma”' bị lủng củng, nguyên văn ý chỉ Đoạn Thụy mới Khai Khiếu, lại bị tà ma xâm chiếm/khống chế. Từ 'Bộc đầu' là lỗi gõ sai chữ 'Bộ đầu' (捕头).",
+      "suggestion": "“Không một tên tăng nhân nào ở các chùa gần đây có thể lẻn vào dược lư mà không đánh động Chung thần y. Dã hồ thiền phần lớn đều tương tự, mấy tên còn lại lai lịch rõ ràng, không liên quan đến Thiếu Lâm, cũng không liên quan đến tà ma ngoại đạo, không giống như là do chúng làm. Các cường giả khác đều là dân bản địa, đêm qua không có động tĩnh gì.” Đoạn Thụy chẳng qua mới Khai Khiếu mà lại mang “tà ma” trong người, cho nên Lục Phiến Môn chỉ phái Tri sự bộ đầu An Do đến thông báo tình hình."
+    },
+    "80": {
+      "issue": "Chữ 将 (đem/mang/đem theo hoặc nếu... thì) bị dịch thành 'Trừ phi' là sai hoàn toàn nghĩa.",
+      "suggestion": "Đem việc này bẩm báo sư phụ và tiểu sư đệ, nhắc nhở bọn họ đề phòng!"
+    }
+  }
+}

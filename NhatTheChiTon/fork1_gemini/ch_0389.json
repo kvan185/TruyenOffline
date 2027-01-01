@@ -1,0 +1,73 @@
+{
+  "id": 389,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "14": {
+      "issue": "Dấu chấm giữa câu tiếng Việt làm ngắt quãng mạch văn.",
+      "suggestion": "“Không phải!” Trần Trường Canh phủ nhận không do dự: “Đêm hôm đó, tại hạ hứng khởi muốn đến Yên Liễu Hạng tiêu khiển, nào ngờ vừa mở cửa bên, liền thấy trên đất nằm một người, cầm đèn lồng nhìn kỹ, là một nam thi không còn hơi thở.”"
+    },
+    "15": {
+      "issue": "Dấu chấm lặp lại làm hỏng cấu trúc câu đối thoại dài.",
+      "suggestion": "“Mặt hắn trắng bệch, gần như xanh, chết khoảng một canh giờ, thân thể không có thương tích mới rõ ràng, cũng không có dấu hiệu phát tác ác tích, bên cạnh đặt giày và quần áo của chính mình, đều chỉnh tề, giống như một mình đến trước cửa nhà ta, cởi bỏ quần áo và giày, nằm yên lặng, chờ cái chết đến.”"
+    },
+    "19": {
+      "issue": "Cụm 'diễn viên hoang dã' mang màu sắc hiện đại lạc điệu trong văn cảnh võ hiệp.",
+      "suggestion": "Tất nhiên, nếu lại là một kẻ “giả vờ diễn kịch” thì là chuyện khác, nhưng gia tộc hắn ở đây, chạy được tăng không chạy được chùa."
+    },
+    "29": {
+      "issue": "Câu văn bị cứng và lủng củng ở phần vị ngữ.",
+      "suggestion": "Trước mắt đám cao thủ gia tộc Trần đang vội vã chạy đến thoáng hoa lên, chưa kịp ra tay đã mất dấu vết kẻ địch, chỉ còn hai cánh cửa phòng lay động nhẹ theo gió lạnh."
+    },
+    "40": {
+      "issue": "Lầm Viên, Lầm tiểu thư",
+      "suggestion": "沈家 là nhà họ Thẩm,沈园 là Thẩm Viên. Đổi các từ 'Lầm' thành 'Thẩm'."
+    },
+    "41": {
+      "issue": "Nhà họ Lầm",
+      "suggestion": "Đổi thành 'Nhà họ Thẩm'."
+    },
+    "43": {
+      "issue": "Nhà họ Lầm di cư... xây dựng Lầm Viên",
+      "suggestion": "Đổi thành 'Nhà họ Thẩm di cư... xây dựng Thẩm Viên'."
+    },
+    "44": {
+      "issue": "Thiên Mệnh Quán vốn không có tên này, mấy chục năm trước. Có một...",
+      "suggestion": "Lỗi dấu câu: '...mấy chục năm trước, có một...' hoặc giữ liền mạch."
+    },
+    "45": {
+      "issue": "đổi chùa Đạo thành chùa Thiên Mệnh",
+      "suggestion": "Nguyên tác là 道观 (đạo quán), nên dịch là 'đổi đạo quán thành Thiên Mệnh Quán'."
+    },
+    "48": {
+      "issue": "tên tỳ nhân đều thị nhi vô thính",
+      "suggestion": "'thị nhi vô thính' (nhìn mà không nghe thấy) là cụm Hán Việt lủng củng, nên dịch thoát nghĩa thuần Việt như 'đều coi như không thấy'."
+    },
+    "53": {
+      "issue": "“Muốn tìm quán chủ xem mệnh cách, có thể đại vị thông truyền không?”",
+      "suggestion": "'thế ta thông truyền một tiếng được không' hoặc 'có thể thay ta chuyển lời không?'"
+    },
+    "56": {
+      "issue": "còn có giấy chứng nhận đất Giang Đông trên người",
+      "suggestion": "'giấy chứng nhận đất' nghe rất hiện đại, nên dịch là 'địa khế Giang Đông'."
+    },
+    "62": {
+      "issue": "Ta chỉ tò tại vì sao mệnh cách do trời định",
+      "suggestion": "Lỗi chính tả 'tò tại', sửa thành 'tò mò tại sao'."
+    },
+    "63": {
+      "issue": "...bất kể là tiến lên hay lùi lại, sang trái hay sang phía, kết cục...",
+      "suggestion": "Lệnh lặp hướng: 'sang trái hay sang phải'."
+    },
+    "64": {
+      "issue": "...nhưng Quán chủ chẳng phải giảng vô nhân vô quả sao?",
+      "suggestion": "Khớp với bản gốc 無因亦無果 phải là 'vô nhân cũng vô quả' hoặc 'không nguyên nhân cũng không kết quả'."
+    },
+    "68": {
+      "issue": "Mệnh Kỳ nghe mà thấy vui",
+      "suggestion": "泛乐 ở đây là buồn cười / nực cười, đổi thành 'Mệnh Kỳ nghe mà buồn cười'."
+    }
+  }
+}

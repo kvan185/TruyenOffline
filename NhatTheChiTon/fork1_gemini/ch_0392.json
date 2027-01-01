@@ -1,0 +1,41 @@
+{
+  "id": 392,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "28": {
+      "issue": "Đại từ nhân xưng và tên bị lẫn lộn hoàn toàn so với bản gốc (Đổi Kim Ly thành Mạnh Kỳ và Thẩm Nhược Toàn thành Thẩm Nhược Huyền).",
+      "suggestion": "Vì Kim Ly đã tự ý giả chết, lý do anh ta làm vậy là vì Thẩm Nhược Toàn (vợ anh ta, thực chất là rắn thành tinh). Câu VI dịch sai hoàn toàn chủ ngữ."
+    },
+    "31": {
+      "issue": "Dịch cụm từ '妖妖得而诛之' thành 'yêu yêu đắc nhi trù chi' là lạm dụng phiên âm Hán Việt không cần thiết.",
+      "suggestion": "Nên dịch thoát nghĩa hoặc thuần Việt cho câu nói đùa này, ví dụ: 'Yêu quái người người đều có thể giết'."
+    },
+    "43": {
+      "issue": "Dùng từ 'điều hoà xoắn ốc' là dịch thô và không phù hợp ngữ cảnh võ hiệp khi đối thủ xuất chiêu dạng chưởng xoắn ốc.",
+      "suggestion": "Khi hắn đang vận chưởng chuyển hóa thành kình lực xoắn ốc"
+    },
+    "51": {
+      "issue": "Chữ '抓' ở đây là trảo (năm ngón tay khum lại như móng vuốt), dịch thành 'năm ngón thành chưởng' là sai ý.",
+      "suggestion": "Đồng thời, hắn năm ngón khum lại thành trảo"
+    },
+    "58": {
+      "issue": "Phong Thần Thác là lỗi gõ hoặc lỗi dịch, gốc Hán là 风神腿 (Phong Thần Thối).",
+      "suggestion": "Mạnh Kỳ lại dùng huyền diệu mô phỏng chân khí Phong Thần Thối"
+    },
+    "59": {
+      "issue": "Cụm 'đánh một cái giáng' hoặc 'run lên' chưa mượt bằng 'giật mình thót tim'.",
+      "suggestion": "Vừa vào rừng không lâu, Mạnh Kỳ bỗng giật mình thót tim"
+    },
+    "63": {
+      "issue": "Tàng Mục Diệp bị dịch sai thành 'Tắc Mục Diệp' (chữ 障 nhầm thành 塞 hoặc lỗi khác).",
+      "suggestion": "rốt cuộc đã mất Trướng Mục Diệp và Luân Hồi Phù"
+    },
+    "70": {
+      "issue": "Từ 'Phô' không đúng biểu cảm tiếng Việt khi thở phào.",
+      "suggestion": "Phù"
+    }
+  }
+}

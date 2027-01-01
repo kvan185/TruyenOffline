@@ -1,0 +1,109 @@
+{
+  "id": 364,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 25,
+  "flagged": {
+    "2": {
+      "issue": "Dịch huyết nhục cho dòng sông là chưa chính xác với ngữ cảnh máu chảy thành sông.",
+      "suggestion": "dòng sông máu róc rách chảy."
+    },
+    "4": {
+      "issue": "Dùng 'trong khói lửa' không hợp với bối cảnh ma khí tan biến.",
+      "suggestion": "tiêu tan thành mây khói"
+    },
+    "5": {
+      "issue": "Cụm 'chỉ cách một bước' chưa thoát ý từ gốc, Phật quang ở đây đang đối lập áp đảo ma khí.",
+      "suggestion": "chỉ còn cách một chút nữa là áp đảo."
+    },
+    "9": {
+      "issue": "Dùng 'trong trường' là lỗi lạm dụng từ Hán Việt không tự nhiên.",
+      "suggestion": "không ai ở đây có thể sống sót!"
+    },
+    "11": {
+      "issue": "Dịch 'bạo tử tại chỗ' giữ nguyên cấu trúc Hán, chưa thuần Việt.",
+      "suggestion": "có thể mất mạng tại chỗ!"
+    },
+    "12": {
+      "issue": "Cụm 'kinh mạch tấc đoạn, hình đồng phế nhân' còn nặng tính Hán Việt thô.",
+      "suggestion": "kinh mạch đứt đoạn, trở thành phế nhân"
+    },
+    "13": {
+      "issue": "Dấu chấm giữa câu ngắt quãng vô lý cấu trúc gốc.",
+      "suggestion": "nhanh chóng tiêu diệt một tên tà ma Bán Bộ Ngoại Cảnh để phá sập thông đạo."
+    },
+    "19": {
+      "issue": "Dịch sai tên nhân vật 碧霞元君 thành Bích Hạc Nguyên Quân và cấu trúc 'trong lòng một hỉ' lậm Hán.",
+      "suggestion": "Bích Xá Nguyên Quân? Mạnh Kỳ mừng rỡ trong lòng, được cứu rồi!"
+    },
+    "33": {
+      "issue": "Bản dịch tiếng Việt tự ý thêm tên 'Cửu Chân' trong khi đoạn văn này bên Trung (câu 33) không hề có, phải đến câu 39 mới xuất hiện.",
+      "suggestion": "“A Di Đà Phật, lão nạp không phân chia được quá nhiều sức lực, chỉ có thể giúp vị thí chủ này trấn giữ nguyên thần, nếu có thể trong vòng bảy ngày tìm được thế ngoại cao nhân đã ngưng luyện Kim Thân, thì có thể cứu được.”"
+    },
+    "34": {
+      "issue": "'Thở dài một hơi' (长吁了一口气) trong văn cảnh này là thở phào nhẹ nhõm, dùng 'thở dài' gây hiểu lầm là chán nản.",
+      "suggestion": "Mạnh Kỳ thở phào nhẹ nhõm"
+    },
+    "43": {
+      "issue": "Cụm từ 'cẩu diên tàn thủy' là lỗi đánh máy sai chính tả từ 'cẩu diên tàn suyễn' (suyễn: thở dốc, cẩu diên tàn suyễn: kéo dài hơi tàn).",
+      "suggestion": "cẩu diên tàn suyễn"
+    },
+    "45": {
+      "issue": "Dịch '老秃驴' thành 'trọc lốc' nghe hơi cục mịch, không hợp khẩu ngữ chửi thề thường dùng trong văn học tiên hiệp.",
+      "suggestion": "lão trọc"
+    },
+    "47": {
+      "issue": "Từ 'thanh đèn' lạm dụng từ Hán Việt trong khi tiếng Việt hoàn toàn có từ 'đèn xanh'.",
+      "suggestion": "đèn xanh"
+    },
+    "48": {
+      "issue": "Dịch 'bỏ qua' chưa sát nghĩa của '割爱' (cắt ái: nhượng lại thứ mình yêu thích/quý giá).",
+      "suggestion": "đứt ruột nhượng lại"
+    },
+    "51": {
+      "issue": "Cụm từ 'có chi ngươi không muốn từ bỏ' cấu trúc Hán Việt cứng nhắc và lủng củng; 'đại nghĩa lạnh lùng' sai nghĩa với '大义凛然' (đại nghĩa lẫm nhiên).",
+      "suggestion": "có gì mà không nỡ buông bỏ?"
+    },
+    "54": {
+      "issue": "Câu 'lão thọ này dính mắc cùng ngươi' bị lỗi dịch máy (lão thọ), sai hoàn toàn nghĩa gốc '老衲' (lão nạp).",
+      "suggestion": "lão nạp cùng ngươi dây dưa"
+    },
+    "58": {
+      "issue": "Dùng từ 'thanh đèn' lặp lại lỗi Hán Việt thô.",
+      "suggestion": "ngọn đèn"
+    },
+    "62": {
+      "issue": "Thiếu sót từ '自身亦在冒出' (bản thân cũng đang...)",
+      "suggestion": "Trong cơ thể Cửu Chân, một bóng ma đang giãy giụa, rên xiết, nhưng không ngăn nổi sự tan rã, trở nên trong suốt; đồng thời, bản thân hắn cũng đang tỏa ra từng điểm kim quang, biến mất giữa không trung."
+    },
+    "63": {
+      "issue": "Dịch '秃驴' thành 'trọc lốc' chưa sát nghĩa võ hiệp, nên dùng 'trọc lưỡi' hoặc 'trọc đầu'",
+      "suggestion": "\"Cửu Chân trọc đầu, nói nghe hay ho, chẳng phải muốn giết ta sao!\" Nguyên Ma gầm lên."
+    },
+    "65": {
+      "issue": "Đoạn kinh văn chữ Hán chuyển sang tiếng Việt giữ nguyên dạng Hán Việt cổ là đúng, nhưng cụm 'Hence' là từ tiếng Anh lọt vào văn bản dịch",
+      "suggestion": "\"Cố biết rằng Bát Nhã Ba La Mật Đa là đại thần chú, là đại minh chú, là vô thượng chú, là vô đẳng đẳng chú, có thể trừ hết thảy khổ, chân thật không hư...\""
+    },
+    "71": {
+      "issue": "八臂罗汉 dịch là 'Bát Thủ La Hán' chưa chính xác, 臂 là tay (tý/bối), phải là Bát Tí La Hán",
+      "suggestion": "Cửu Chân hiển hóa kim thân, là Bát Tí La Hán, nhưng mờ nhạt như bóng, dường như sắp biến mất bất cứ lúc nào."
+    },
+    "73": {
+      "issue": "Tên riêng '碧霞元君' đã khóa nhưng bản dịch gõ nhầm thành 'Bích Hỷ Nguyên Quân'",
+      "suggestion": "Lời vừa dứt, Bích Hạ Nguyên Quân toàn thân đã rung lên ánh sáng xanh lục, lao về phía Cửu Chân."
+    },
+    "82": {
+      "issue": "Bích Hỷ Nguyên Quân là lỗi gõ sai âm hoặc dịch sai từ chữ 碧霞元君 (Bích Hà Nguyên Quân).",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "85": {
+      "issue": "Lỗi dịch sai tên tổ chức “神话” (Thần Thoại) thành Thần Huyền, cụm 'Kể cho cả tiên tích' bị lọt chữ/lỗi gõ, 'dạng thứ nhất' nên dùng 'thức thứ nhất' cho văn phong võ hiệp, 'ta chúng ta' là lỗi lặp từ.",
+      "suggestion": "Dù Tiên Tích muốn lén lút thu lợi, “Thần Thoại” cũng chắc chắn sẽ rầm rộ tuyên truyền, chỉ nói rằng “Như Lai Thần Chưởng” thức thứ nhất đã bị Tiên Tích hoặc bọn ta giành được..."
+    },
+    "87": {
+      "issue": "Dùng 'tại hạ' chưa chuẩn bằng xưng hô trực tiếp 'ta' vì Mạnh Kỳ đang đối thoại trực diện.",
+      "suggestion": "“Nguyên Quân, ta muốn gia nhập Tiên Tích!”"
+    }
+  }
+}

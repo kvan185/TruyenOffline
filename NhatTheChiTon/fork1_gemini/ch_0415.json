@@ -1,0 +1,53 @@
+{
+  "id": 415,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "31": {
+      "issue": "乱坟谷 dịch là thung lũng Hổn Trầm là sai nghĩa, loạn坟 nghĩa là mồ mả, loạn phần. Nên dịch là Loạn Phần Cốc hoặc bãi tha ma.",
+      "suggestion": "thung lũng Loạn Phần"
+    },
+    "34": {
+      "issue": "乱坟谷 dịch là thung lũng Hổn Trầm",
+      "suggestion": "thung lũng Loạn Phần"
+    },
+    "35": {
+      "issue": "Dịch nhầm đại từ nhân xưng: 本人踪迹全无 (bản nhân tung tích toàn vô - chỉ Tư Không Đồ hoặc kẻ đó) bị dịch thành 'dấu vết của ta không còn'. Đoạn cuối '即使赵毅日后发现。也怀疑不到自己' bị dịch nhầm chủ ngữ 'Trương Nghị' (nhân vật là Triệu Nghị).",
+      "suggestion": "hắn tung tích hoàn toàn không có, dường như đã trúng đòn chạy trốn... dù Triệu Nghị sau này phát hiện cũng không nghi ngờ được mình."
+    },
+    "38": {
+      "issue": "Cụm 'hơi hết lễ phép' nghe rất cứng và tối nghĩa, thuần Việt hơn là 'làm qua quýt cho có lệ' hoặc 'giữ đúng lễ nghĩa sơ lược'.",
+      "suggestion": "giữ chút lễ nghĩa qua loa"
+    },
+    "41": {
+      "issue": "Bản dịch lặp cụm từ 'không cười không cười' do lỗi đánh máy.",
+      "suggestion": "Mạnh Kỳ tìm được án kỷ có khắc tên mình, vừa ngồi xuống thì thấy Vương Tư Viễn thân hình gầy gò, khoác áo trắng, chậm rãi bước tới, ngồi bên trái hắn, gương mặt tú lệ tựa nữ nhân mang vẻ cười không cười, đưa mắt nhìn hắn từ trên xuống dưới."
+    },
+    "42": {
+      "issue": "Dịch từ '神棍' (thần côn: kẻ lừa đảo giả thần giả quỷ) thành 'thần gỗ' là sai nghĩa.",
+      "suggestion": "Đối mặt với tên “thần côn” này, Mạnh Kỳ cảm thấy toàn thân bất an, sợ kẻ ấy phát hiện “Chân Hoàng Ấp” trên người: “Vương đại công tử, ngươi đang nhìn gì?”"
+    },
+    "43": {
+      "issue": "Tên bảo vật '真皇玺' ở câu 42 dịch là 'huy hiệu Hoàng Thánh', đến câu 43 dịch là 'Chân Hoàng Ấp' đều chưa chuẩn và thiếu nhất quán.",
+      "suggestion": "Vương Tư Viễn ho vài tiếng, vẫn giữ vẻ bệnh tật, chỉ là không còn yếu ớt như trước, truyền âm nhập mật nói: 'An tâm, bản công tử tính không ra 'Chân Hoàng Ấn' ở trên người ngươi.'"
+    },
+    "48": {
+      "issue": "Cụm 'sắt miệng thẳng đoán' là dịch thô từ '铁口直断' (thiết khẩu trực đoạn).",
+      "suggestion": "\"Ta xưa nay nói thẳng không sai lệch, sao có thể nói không giữ lời?\" Vương Tư Viễn mỉm cười, dường như quan hệ với Thanh Liên công tử không tệ."
+    },
+    "58": {
+      "issue": "Từ '丫环' (nha hoàn) dịch thành 'tỳ nữ' tuy không sai nhưng trong ngữ cảnh kiếm hiệp dùng nha hoàn/a đầu sẽ chuẩn hơn; ngoài ra '一坨坨' (từng cục/từng bãi) dịch thành 'Từng đống' nghe hơi kì cục đối với máu.",
+      "suggestion": "Mạnh Kỳ chưa kịp hỏi, Vương Tư Viễn đã ho kịch liệt, ho đến xé lòng, ho đến nha hoàn hoảng hốt lo lắng."
+    },
+    "59": {
+      "issue": "Từ '一坨坨' dịch là 'Từng đống máu' không tự nhiên bằng 'Từng ngụm' hoặc 'Từng bãi'.",
+      "suggestion": "Từng ngụm máu tươi nhuộm đỏ khăn tay, Vương Tư Viễn mãi mới dừng lại, thở dốc vài hơi rồi nói: 'Thiên cơ không thể tiết lộ... Tô Mạnh, ngươi khí vận thịnh vượng, còn phải thêm phần chú ý.'"
+    },
+    "63": {
+      "issue": "Lỗi chính tả 'Dã khí trường hà' thay vì 'Đao khí trường hà'.",
+      "suggestion": "Hắn không khách sáo, không vòng vo, liếc nhìn Đao khí trường hà Nghiêm Sùng, Thanh Liên Công Tử Lưu Tô, Phật Tâm Chưởng Huyền Chân và Mạnh Kỳ, hào sảng cười lớn: “Tô thiếu hiệp, Nghiêm thiếu hiệp, Huyền Chân Thiền Sư, Lưu Tô công tử, Hà mỗ muốn thách thức các ngươi liên thủ.”"
+    }
+  }
+}

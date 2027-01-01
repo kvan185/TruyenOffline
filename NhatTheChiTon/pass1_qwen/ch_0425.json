@@ -1,0 +1,458 @@
+{
+  "id": 425,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 31,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第二百七十六章 两个醉鬼",
+      "vi": "Chương 276: Hai tên say khướt"
+    },
+    {
+      "id": 1,
+      "cn": "有高览在，出去同样顺利，两人很快便穿过人皇古道和前殿，离开了这处秘境。(顶—点)小说.２３[].",
+      "vi": "Khi có Mạnh Kỳ ở, ra ngoài cũng thuận lợi như nhau, hai người nhanh chóng băng qua Đường Cổ Nhân Hoàng và tiền điện, rời khỏi nơi bí mật này."
+    },
+    {
+      "id": 2,
+      "cn": "“走，喝酒去！”周围水光刚起，孟奇脑海内就响起高览的声音，立刻天旋地转，不辨东西。",
+      "vi": "“Đi, uống rượu đi!” Vừa khi ánh sáng nước quanh quẩn vừa khởi, trong đầu Mạnh Kỳ đã vang lên giọng nói của Cao Lãm, lập tức trời đất xoay vần, không phân biệt được đông tây."
+    },
+    {
+      "id": 3,
+      "cn": "等到他恢复对外界的感应，才发现自己已处在一座废弃的院子里，房屋年久失修，梁柱屋檐长满了蜘蛛网，由于冬日，倒是看不到什么野草。",
+      "vi": "Đợi đến khi hắn khôi phục cảm ứng với thế giới bên ngoài, mới phát hiện mình đã ở trong một cái sân bỏ hoang, nhà cửa lâu năm không sửa chữa, xà cột mái hiên mọc đầy mạng nhện, do là mùa đông, nên cũng chẳng thấy cỏ dại gì."
+    },
+    {
+      "id": 4,
+      "cn": "由于龙台内耗费了时光，此时早已入夜。",
+      "vi": "Do đã tiêu hao thời gian trong Long Đài, lúc này trời đã tối mịt."
+    },
+    {
+      "id": 5,
+      "cn": "“这是？”孟奇疑惑看向旁边的高览。",
+      "vi": "“Đây là?” Mạnh Kỳ nghi hoặc nhìn sang Cao Lãm bên cạnh."
+    },
+    {
+      "id": 6,
+      "cn": "高览随意抓下几片蛛网，走上台阶，盘腿靠着旁边柱子，变戏法般拿出好几坛酒和牛肉等物：“俺也不知道是江东哪里，反正远离龙台就对了！你家小媳妇估摸著将消息传出去了，那里已是众矢之的，没办法放心喝酒！”",
+      "vi": "Cao Lãm tùy tiện vò lấy vài mảnh mạng nhện, bước lên bậc thềm, khoanh chân tựa vào cột bên cạnh, như biến ảo thuật lấy ra mấy hũ rượu cùng thịt bò và các thứ khác: “Ta cũng không biết đây là nơi nào ở Giang Đông, chỉ cần xa Long Đài là được! Tiểu thê tử nhà ngươi e rằng đã truyền tin ra ngoài, nơi đó đã thành mục tiêu của mọi mũi tên, không thể yên tâm uống rượu!”"
+    },
+    {
+      "id": 7,
+      "cn": "小媳妇……孟奇眼角跳了跳，到高览对面坐下，随手拍开泥封，闻到一股浓郁的酒香。",
+      "vi": "Tiểu thê tử…… khóe mắt Mạnh Kỳ giật giật, ngồi xuống đối diện Cao Lãm, tùy tiện vỗ mở nút đất, ngửi thấy một mùi rượu nồng nàn."
+    },
+    {
+      "id": 8,
+      "cn": "仅仅是味道，就让孟奇浑身毛孔张开，既舒畅又发醉。",
+      "vi": "Chỉ cần mùi hương, đã khiến toàn thân lỗ chân lông của Mạnh Kỳ mở to, vừa sảng khoái lại vừa say sưa."
+    },
+    {
+      "id": 9,
+      "cn": "他知道高览是从芥子环之类的物品中取出的酒，但并未怀疑他之前所言的出门匆忙，未带价值事物，以其疯疯癫癫的性子，真做的出来只带酒食，不带秘宝。",
+      "vi": "Hắn biết Cao Lãm lấy rượu từ vật phẩm loại như Giới Tử Hoàn, nhưng không nghi ngờ lời hắn nói trước đó là ra cửa vội vàng, không mang theo vật có giá trị, với tính cách điên điên khùng khùng của hắn, thật sự có thể chỉ mang theo rượu thịt, không mang theo bí bảo."
+    },
+    {
+      "id": 10,
+      "cn": "“酒名‘醉仙’，能让俺有醉意的酒已经不多了。”高览做出高手寂寞的样子。",
+      "vi": "“Rượu tên là ‘Chúy Tiên’, rượu có thể khiến ta say đã không còn nhiều nữa.” Cao Lãm làm ra vẻ cao thủ cô độc."
+    },
+    {
+      "id": 11,
+      "cn": "不说高览，到了孟奇这个层次，即使不靠真气排解酒意，光是强横的肉身就让他很难喝醉了，闻言笑道：“哈哈，酒不醉人人自醉啊！”",
+      "vi": "Không nói đến Cao Lãm, đến tầng bậc của Mạnh Kỳ, ngay cả không dựa vào chân khí để giải rượu, chỉ riêng thân xác cường hãn cũng khiến hắn rất khó say, nghe vậy cười nói: “Ha ha, rượu không say người, người tự say!”"
+    },
+    {
+      "id": 12,
+      "cn": "“说得好，酒不醉人人自醉！干！”高览提起面前的酒坛，咕噜咕噜喝了一大口。",
+      "vi": "“Nói hay lắm, rượu không làm say, người tự say! Khô!” Mạnh Kỳ nâng bình rượu trước mặt, rót một ngụm to lớn và nuốt chát."
+    },
+    {
+      "id": 13,
+      "cn": "孟奇有样学样，只见酒液金黄，如同琥珀。尚未入口，便已感觉醉意来袭。",
+      "vi": "Mạnh Kỳ bắt chước theo, chỉ thấy rượu vàng óng, như hổ phách. Chưa kịp vào miệng, đã cảm thấy cơn say ập đến."
+    },
+    {
+      "id": 14,
+      "cn": "一线清亮甘甜滑过喉咙，落入胃袋，接着仿佛火山爆发，灼热之意烧向孟奇身体各处，将淤血暗伤等一并烧去，让人觉得既烈且爽。",
+      "vi": "Một dòng thanh lương ngọt ngào trượt qua cổ họng, rơi vào dạ dày, tiếp theo giống như núi lửa phun trào, ý nóng bỏng cháy lan khắp cơ thể Mạnh Kỳ, đốt sạch ứ huyết và thương tích ngầm, khiến người ta cảm thấy vừa mãnh liệt vừa sảng khoái."
+    },
+    {
+      "id": 15,
+      "cn": "酒意上涌，孟奇的脸庞迅速泛红，已经有点醉醺醺了：“好酒！”",
+      "vi": "Cơn say dâng lên, gương mặt Mạnh Kỳ nhanh chóng đỏ bừng, đã có chút say khướt: “Rượu ngon!”"
+    },
+    {
+      "id": 16,
+      "cn": "高览连灌几口，嚼著牛肉。含含糊糊道：“前些年，俺很受了些腌臜气，全靠‘醉仙’才撑了过去，等到了‘天明’。”",
+      "vi": "Cao Lãm liên tục uống mấy ngụm, nhai thịt bò. Nói mơ hồ: “Vài năm trước, ta chịu nhiều uất ức, nhờ có ‘Chúy Tiên’ mới gượng qua, chờ đến ‘thiên minh’.”"
+    },
+    {
+      "id": 17,
+      "cn": "“高大哥，干，祝你龙脱浅滩，重归大海！”孟奇提起酒坛道，“日后，天下只闻高览之名。再无人知魔师是谁。”",
+      "vi": "“Cao ca, khô, chúc ngươi rồng thoát cạn, trở lại đại hải!” Mạnh Kỳ nâng hũ rượu nói, “Sau này, thiên hạ chỉ nghe danh Cao Lãm. Không ai biết Ma Sư là ai nữa.”"
+    },
+    {
+      "id": 18,
+      "cn": "高览哈哈大笑，很满意孟奇的祝福，又灌了好几口，然后吧嗒下嘴唇道：“若是有选择。俺宁愿韩广没事，要死也得俺与他打过再死！”",
+      "vi": "Cao Lãm cười ha hả, rất hài lòng với lời chúc của Mạnh Kỳ, lại uống thêm mấy ngụm, rồi liếm môi nói: “Nếu có lựa chọn. Ta thà Hàn Quảng không sao, muốn chết cũng phải ta đánh với hắn rồi mới chết!”"
+    },
+    {
+      "id": 19,
+      "cn": "“小兄弟，你说奇怪不奇怪，俺与韩广并称多年。可从未交过手！”",
+      "vi": "“Tiểu huynh đệ, ngươi nói có kỳ lạ không, ta và Hàn Quảng đồng danh nhiều năm. Nhưng chưa bao giờ giao thủ!”"
+    },
+    {
+      "id": 20,
+      "cn": "孟奇向来对江湖轶闻感兴趣，闻言奇道：“高大哥，你们并称于世这么多年。居然始终缘悭一面？”",
+      "vi": "Mạnh Kỳ vốn luôn hứng thú với những giai thoại giang hồ, nghe vậy bèn kinh ngạc hỏi: \"Cao huynh, hai vị xưng bá thế gian bao nhiêu năm, vậy mà đến giờ vẫn chưa có cơ duyên gặp mặt?\""
+    },
+    {
+      "id": 21,
+      "cn": "若是自己，真有如此堪称绝代双骄的对手，那再有千山万水阻隔，也得去会上一会！",
+      "vi": "Nếu là bản thân hắn, thật sự có đối thủ xứng danh tuyệt đại song kiêu như vậy, thì dù có ngàn non vạn nước ngăn cách, cũng nhất định phải đi gặp một mặt!"
+    },
+    {
+      "id": 22,
+      "cn": "“俺倒是几次南下寻他，可他出自邪魔九道，行踪诡秘，藏头露尾，始终未能碰上，后来，后来……”高览忽然有点发怔。",
+      "vi": "\"Ta mấy lần nam hạ tìm hắn, nhưng hắn xuất thân từ Tà Ma Cửu Đạo, hành tung quỷ mị, ẩn hiện bất thường, rốt cuộc cũng không gặp được. Về sau, về sau...\" Cao Lãm bỗng chốc ngẩn người."
+    },
+    {
+      "id": 23,
+      "cn": "他提起酒坛，狠狠灌了一口，转移话题道：“小兄弟，那罗教女子是你的小媳妇？”",
+      "vi": "Hắn nâng rượu, ngửa cổ uống một ngụm thật mạnh, rồi chuyển đề tài: \"Tiểu đệ, nữ nhân La Giáo kia là tiểu thê tử của ngươi sao?\""
+    },
+    {
+      "id": 24,
+      "cn": "“不是，高大哥你误会了……”孟奇正待解释，高览就摇头晃脑道：“罗教妖女心思难测，古怪多变，勾人是勾人，可若娶了她，你怕是降伏不住，不妥不妥，可还有别的红颜知己？”",
+      "vi": "\"Không phải, Cao huynh hiểu lầm rồi...\" Mạnh Kỳ vừa định giải thích, Cao Lãm đã lắc đầu lia lịa: \"Tà nữ La Giáo tâm tư khó lường, quái dị biến hóa, dụ dỗ thì có dụ dỗ, nhưng nếu cưới nàng, e rằng ngươi không chế ngự nổi, không ổn, không ổn. Còn có hồng nhan tri kỷ nào khác không?\""
+    },
+    {
+      "id": 25,
+      "cn": "“没有，没有。”孟奇忙不迭否认。",
+      "vi": "\"Không có, không có.\" Mạnh Kỳ vội vàng phủ nhận."
+    },
+    {
+      "id": 26,
+      "cn": "高览眼睛一瞪：“你好歹也是人榜前列，呃，是人榜前列吧？怎能没几个红颜知己？”",
+      "vi": "Cao Lãm trợn mắt: \"Ngươi dù sao cũng là người đứng đầu Nhân Bảng, ừ, là đứng đầu Nhân Bảng chứ? Sao có thể không có vài hồng nhan tri kỷ?\""
+    },
+    {
+      "id": 27,
+      "cn": "他被拘禁多年，最近才秘密脱困，对当前人榜毫无了解，但他何等修为，看一看孟奇，就大概了然他的实力，知晓他在人榜能排进前列。",
+      "vi": "Hắn bị giam cầm nhiều năm, mới đây bí mật thoát thân, nên hoàn toàn không nắm rõ tình hình Nhân Bảng hiện tại, nhưng tu vi của hắn cao thâm đến nhường nào, chỉ cần nhìn Mạnh Kỳ là đã đại khái hiểu được thực lực của đối phương, biết rằng hắn có thể xếp vào hàng đầu Nhân Bảng."
+    },
+    {
+      "id": 28,
+      "cn": "“真没有，小弟持身极正，侠肝义胆，古道热肠……”‘醉仙’果然厉害，孟奇已经有点喝多了，“只是生死之交中恰好有两名是女子。”",
+      "vi": "\"Thật sự không có, đệ tử ta giữ mình cực kỳ chính trực, hiệp can nghĩa đảm, cổ đạo nhiệt trường...\" 'Túy Tiên' quả nhiên lợi hại, Mạnh Kỳ đã hơi say, \"chỉ là trong số bằng hữu sinh tử, tình cờ có hai người là nữ nhân.\""
+    },
+    {
+      "id": 29,
+      "cn": "“那也行，说来听听。”高览含含糊糊道。",
+      "vi": "\"Vậy cũng được, kể nghe xem.\" Cao Lãm lẩm bẩm."
+    },
+    {
+      "id": 30,
+      "cn": "“一个是顶尖世家嫡女，才貌双全，看似清冷，实则顽皮……”孟奇提着酒坛，絮絮叨叨道。",
+      "vi": "\"Một người là đích nữ của thế gia đỉnh cấp, tài mạo song toàn, bề ngoài thanh lãnh, thực chất tinh nghịch...\" Mạnh Kỳ nâng rượu, lải nhải kể lể."
+    },
+    {
+      "id": 31,
+      "cn": "高览啧了一声：“顶尖世家规矩最多，俺比你清楚多了，若娶了她，嘿嘿，有你受的，不妥不妥，还有一个呢？”",
+      "vi": "Mạnh Kỳ khẽ rên: “Quy tắc của gia tộc đỉnh cao nhất nhiều lắm, ta hiểu hơn ngươi nhiều, nếu lấy cô ấy, hì hì, có ngươi chịu đựng, không hợp không hợp, còn một việc nữa nữa.”"
+    },
+    {
+      "id": 32,
+      "cn": "“还有一个乃武道大宗嫡传，天才横溢，光芒四射，胸怀剑意，行事干脆，开朗大方……”孟奇抓了块风干牛肉吃。",
+      "vi": "\"Người còn lại là đích truyền của đại tông võ đạo, thiên tài ngang ngược, hào quang chói lọi, trong lòng ôm kiếm ý, hành sự dứt khoát, khai khoáng đại phương...\" Mạnh Kỳ vớ một miếng bò khô ăn."
+    },
+    {
+      "id": 33,
+      "cn": "高览已经喝干了一坛酒：“听起来执著于武道，是道侣胜过爱侣，不妥不妥。”",
+      "vi": "Cao Lãm đã uống cạn một vò rượu: \"Nghe có vẻ chuyên chú vào võ đạo, là đạo lữ hơn là ái lữ, không ổn, không ổn.\""
+    },
+    {
+      "id": 34,
+      "cn": "连被说了三次不妥，孟奇难免有点恼意，我的小伙伴是你能随便说的吗？",
+      "vi": "Bị chê ba lần \"không ổn\", Mạnh Kỳ khó tránh khỏi chút bực dọc, bạn bè của ta mà ngươi muốn nói gì thì nói sao?"
+    },
+    {
+      "id": 35,
+      "cn": "“高大哥，你总说不妥，心里怕是有‘妥当’的标准。”孟奇反唇道。",
+      "vi": "\"Cao huynh, huynh cứ nói không ổn, trong lòng e là có chuẩn mực 'đúng đắn' rồi.\" Mạnh Kỳ phản bác."
+    },
+    {
+      "id": 36,
+      "cn": "高览拍著酒坛：“当然！”",
+      "vi": "Cao Lãm vỗ vò rượu: \"Đương nhiên!\""
+    },
+    {
+      "id": 37,
+      "cn": "“姿容胜仙，高贵但不傲慢，无论贫富贵贱，一视同仁，有着怜悯慈悲的心肠，她也有小性子，偶尔娇嗔，常常做些让人啼笑皆非的事情，看起来是个吃不了苦的女子，可风风雨雨，苦难煎熬，从未见她抱怨……”",
+      "vi": "\"Tư dung thắng tiên, cao quý nhưng không kiêu ngạo, bất kể bần phú quý tiện, đều đối xử bình đẳng, có lòng từ bi thương xót. Nàng cũng có lúc bướng bỉnh, thỉnh thoảng kiều thẹn, thường làm những chuyện khiến người ta vừa cười vừa khóc, trông như nữ nhân không chịu nổi khổ, nhưng qua bao phong ba, gian nan khổ sở, chưa bao giờ thấy nàng oán thán...\""
+    },
+    {
+      "id": 38,
+      "cn": "“……是俺害了她……”",
+      "vi": "\"...là ta đã hại nàng...\""
+    },
+    {
+      "id": 39,
+      "cn": "说着说着，高览脸部肌肉扭曲，眼眶泛红，似乎要痛哭出来。",
+      "vi": "Nói đến đây, cơ mặt Cao Lãm vặn vẹo, khóe mắt đỏ hoe, dường như sắp khóc nức nở."
+    },
+    {
+      "id": 40,
+      "cn": "孟奇还不算醉得厉害，正待开口相劝，就见高览狂灌一口酒：“男儿大丈夫，流血不流泪！”",
+      "vi": "Mạnh Kỳ tuy chưa say đến mức quá quắt, đang định mở miệng khuyên can, thì thấy Cao Lãm ngửa cổ dốc cạn một ngụm rượu lớn: “Nam nhi đại trượng phu, chảy máu không chảy nước mắt!”"
+    },
+    {
+      "id": 41,
+      "cn": "他放下酒坛，缓了口气道：“不过，能狂歌当哭！”",
+      "vi": "Hắn đặt bình rượu xuống, hít sâu một hơi rồi nói: “Nhưng mà, có thể cuồng ca đương khóc!”"
+    },
+    {
+      "id": 42,
+      "cn": "拍着地面，他扯著粗犷的嗓子：",
+      "vi": "Chạm mạnh tay xuống mặt đất, hắn cất giọng thô ráp, khàn đặc:"
+    },
+    {
+      "id": 43,
+      "cn": "“百岁光阴一梦蝶，重回首往事堪嗟。”",
+      "vi": "“Bách tuế quang âm nhất mộng điệp, trọng hồi thủ vãng sự kham ta.”"
+    },
+    {
+      "id": 44,
+      "cn": "“今日春来，明朝花谢，急罚盏夜阑灯灭。”",
+      "vi": "“Kim nhật xuân lai, minh triều hoa tạ, cấp phạt chẩm dạ lan đăng diệt.”"
+    },
+    {
+      "id": 45,
+      "cn": "“想人生有限杯，浑几个重阳节？”",
+      "vi": "“Tưởng nhân sinh hữu hạn bôi, hồn mấy cái trùng dương tiết?”"
+    },
+    {
+      "id": 46,
+      "cn": "他唱的是一首《秋思》，孟奇上辈子亦听闻过，属于元曲，虽然高览唱得一般，但胜在情真意切，感伤其怀，粗犷之声更显秋风凛冽，秋意悲凉。听的人忍不住喝着拍子，唱着心中悲痛，或思故园，或念旧人。",
+      "vi": "Hắn đang hát một bài *Thu Tư*. Mạnh Kỳ kiếp trước cũng từng nghe qua, thuộc về Nguyên khúc. Tuy Cao Lãm hát không hay, nhưng thắng ở tình chân ý thiết, cảm thương trong lòng, giọng thô ráp càng làm nổi bật gió thu lạnh lẽo, thu ý bi thương. Người nghe không kìm được mà vỗ tay theo nhịp, cất tiếng hát nỗi đau trong lòng, hoặc nhớ cố viên, hoặc thương người cũ."
+    },
+    {
+      "id": 47,
+      "cn": "上辈子的亲朋再也无缘，这辈子的好友亦有生死相隔，孟奇被高览狂歌当哭之意感染，加上酒意上涌，亦打着拍子，举著酒坛，且喝且和。",
+      "vi": "Thân hữu kiếp trước đã không còn cơ hội gặp lại, bằng hữu kiếp này cũng có kẻ sinh tử cách biệt. Mạnh Kỳ bị ý “cuồng ca đương khóc” của Cao Lãm cảm nhiễm, cộng thêm men rượu dâng lên, cũng vỗ tay theo nhịp, nâng bình rượu, vừa uống vừa hòa giọng."
+    },
+    {
+      "id": 48,
+      "cn": "高览缓缓站起。提着酒坛，踉踉跄跄往外，一边灌酒一边指著上弦月高歌：",
+      "vi": "Cao Lãm từ từ đứng dậy. Nâng bình rượu, lảo đảo bước ra ngoài, vừa dốc rượu vừa chỉ vào trăng thượng huyền ca vang:"
+    },
+    {
+      "id": 49,
+      "cn": "“……怕黄昏忽地又黄昏，不怎地又，新啼痕压旧啼痕，断肠人忆断肠人……”",
+      "vi": "“… Sợ hoàng hôn chợt lại hoàng hôn, chẳng vì cớ gì, vết lệ mới đè lên vết lệ cũ, đoạn trường nhân nhớ đoạn trường nhân…”"
+    },
+    {
+      "id": 50,
+      "cn": "原本该愁肠百断的曲子被他唱得宛若狼嚎，可更添悲凉。",
+      "vi": "Bản giai điệu vốn phải làm người buồn rầu tột cùng, hắn ca như tiếng sói hú, lại càng làm tăng thêm nỗi buồn thê lương."
+    },
+    {
+      "id": 51,
+      "cn": "孟奇酒意深重，又被引发了愁肠，跟着站起。跌跌撞撞相随，放开嗓子唱道：",
+      "vi": "Mạnh Kỳ men rượu đã sâu, lại bị khơi dậy nỗi sầu trong lòng, bèn đứng dậy theo. Lảo đảo bước theo, mở to giọng hát:"
+    },
+    {
+      "id": 52,
+      "cn": "“……怕黄昏忽地又黄昏……断肠人忆断肠人！”",
+      "vi": "“… Sợ hoàng hôn chợt lại hoàng hôn… Đoạn trường nhân nhớ đoạn trường nhân!”"
+    },
+    {
+      "id": 53,
+      "cn": "两人且喝且歌，且歌且喝，出了院子。又倒在巷子口的墙壁边。",
+      "vi": "Hai người vừa uống vừa ca, vừa ca vừa uống, bước ra khỏi sân. Rồi ngã lăn ra bên tường ở đầu hẻm."
+    },
+    {
+      "id": 54,
+      "cn": "附近是座客栈，二三层都被人包了下来，某个房间内，一个脸庞白净。容貌端庄的少女正看着自家父亲发愁，旁边的丫环战战兢兢，不敢弄出任何动静。",
+      "vi": "Gần đó là một quán khách, hai ba tầng đã bị người thuê hết, trong một phòng, một cô gái trẻ da trắng, nhan sắc trang nghiêm đang lo lắng nhìn cha mình, bên cạnh hầu gái run rẩy, không dám gây tiếng động nào."
+    },
+    {
+      "id": 55,
+      "cn": "“……怕黄昏忽地又黄昏……断肠人忆断肠人……”悲凉粗犷的含糊歌声传来。让负手踱步的中年男子微微皱了皱眉。",
+      "vi": "“… Sợ hoàng hôn chợt lại hoàng hôn… Đoạn trường nhân nhớ đoạn trường nhân…” Tiếng hát bi thương, thô ráp và mơ hồ vọng lại. Người đàn ông trung niên đang khoanh tay đi tới đi lui khẽ nhíu mày."
+    },
+    {
+      "id": 56,
+      "cn": "少女回首示意丫环，让她打开窗户看看下面究竟发生了什么。",
+      "vi": "Thiếu nữ quay đầu ra hiệu cho nô tỳ, bảo nàng ta mở cửa sổ ra xem bên dưới đang xảy ra chuyện gì."
+    },
+    {
+      "id": 57,
+      "cn": "丫环到了窗边，探出脑袋，循声望去：“小姐，是两个醉鬼在干嚎。”",
+      "vi": "Nô tỳ bước đến bên cửa sổ, thò đầu ra, nhìn theo hướng tiếng hát vọng đến: “Tiểu thư, là hai tên say rượu đang gào thét.”"
+    },
+    {
+      "id": 58,
+      "cn": "“两个醉鬼？”小姐疑惑过来，凝目看去，只见左边巷子口半躺半坐着两个人，一个满脸胡子，看不出年纪，一个似乎是年轻男子，他们面前摆着几坛酒，不时纵声狂歌。",
+      "vi": "“Hai tên say rượu?” Tiểu thư nghi hoặc bước đến, nheo mắt nhìn xuống, chỉ thấy ở đầu hẻm bên trái có hai người nửa nằm nửa ngồi, một người mặt đầy râu, không rõ tuổi tác, một người dường như là nam tử trẻ tuổi. Trước mặt họ đặt vài bình rượu, thỉnh thoảng lại cất tiếng cuồng ca."
+    },
+    {
+      "id": 59,
+      "cn": "“小姐，要不要小婢下去提醒他们两句，夜深人静，扰人清梦？”丫环小心翼翼道。",
+      "vi": "“Tiểu thư, có cần tiểu tỳ xuống nhắc họ một câu không? Đêm khuya thanh vắng, làm phiền giấc ngủ của người khác?” Nô tỳ cẩn thận nói."
+    },
+    {
+      "id": 60,
+      "cn": "“不用了。”说话的是那名中年男子，“人之将死，还管这些事情做什么？”",
+      "vi": "“Không cần nữa.” Người lên tiếng là tên trung niên nam tử, “Người sắp chết rồi, còn bận tâm đến những chuyện này làm gì?”"
+    },
+    {
+      "id": 61,
+      "cn": "“爹……”少女满怀哭腔。",
+      "vi": "“Cha……” Thiếu nữ giọng đầy nức nở."
+    },
+    {
+      "id": 62,
+      "cn": "中年男子叹了口气：“是为父招惹了厉害仇家，这便将命给他们，免得连累你和你娘，今晚之后，你就与你娘去神都投靠你姑姑，她还是有几分薄面的……”",
+      "vi": "Người trung niên thở dài: “Cha đã mời gọi kẻ thù hùng mạnh, nên nay sẽ dâng mạng cho chúng, để tránh làm phiền ngươi và mẹ, sau đêm nay, ngươi cùng mẹ sẽ lên Thần Đô nương tựa dì của ngươi, nàng vẫn còn một chút danh dự...”"
+    },
+    {
+      "id": 63,
+      "cn": "“他们多厉害？能和六扇门比吗？”少女的双手搅成一团。",
+      "vi": "“Bọn chúng lợi hại đến mức nào? Có thể so với Lục Phiến Môn không?” Đôi tay thiếu nữ xoắn lại thành một nắm."
+    },
+    {
+      "id": 64,
+      "cn": "中年男子苦笑道：“是为父行差踏错，此事捅到六扇门，也难逃一个死字，而且还让你们面临报复，后患无穷，不如舍去这条命，换你们安宁。”",
+      "vi": "Người trung niên cười khẩy: “Cha đã làm sai lầm, việc này đưa tới Lục Phiến Môn, khó tránh khỏi một chữ chết, còn khiến các ngươi phải đối mặt với sự trả thù, hậu quả vô tận, hơn hết là bỏ mạng này để đổi lấy bình yên cho các ngươi.”"
+    },
+    {
+      "id": 65,
+      "cn": "少女正待说话，就听丫环战战兢兢道：“来，来了。”",
+      "vi": "Thiếu nữ đang định lên tiếng, thì nghe nha hoàn run rẩy nói: “Đến, bọn chúng đến rồi.”"
+    },
+    {
+      "id": 66,
+      "cn": "她回头望去，发现另一条街道过来一队人，皆是身着黑袍，凶神恶煞，为首者气势可怕，显得实力极强。",
+      "vi": "Nàng quay đầu nhìn lại, phát hiện từ con đường khác đang tiến đến một đội người, đều mặc hắc bào, hung thần ác sát, kẻ đi đầu khí thế đáng sợ, lộ rõ thực lực cực kỳ cường hãn."
+    },
+    {
+      "id": 67,
+      "cn": "“呵呵，他们之中至少有三人能轻松杀掉为父……”中年男子似乎失去了力气，全靠意志才能支撑。",
+      "vi": "“Hắc hắc, trong số bọn chúng ít nhất có ba người có thể dễ dàng giết chết phụ thân……” Trung niên nam tử dường như đã cạn kiệt sức lực, chỉ còn dựa vào ý chí để chống đỡ."
+    },
+    {
+      "id": 68,
+      "cn": "少女珠泪滑落，不知如何是好。",
+      "vi": "Thiếu nữ lệ châu lăn dài, không biết phải làm sao."
+    },
+    {
+      "id": 69,
+      "cn": "“……怕黄昏忽地又黄昏……断肠人忆断肠人……”这队黑衣人经过巷子口，忽然听到了狂歌之声。",
+      "vi": "“……Sợ hoàng hôn chợt lại thành hoàng hôn…… Người đoạn trường nhớ người đoạn trường……” Đội hắc y này vừa đi ngang qua miệng hẻm, bỗng nghe thấy tiếng cuồng ca vang lên."
+    },
+    {
+      "id": 70,
+      "cn": "为首者皱了皱眉：“两个酒鬼，真是晦气，将他们揍一顿，丢得远远的，免得看见咱们行事，若是反抗……”",
+      "vi": "Kẻ đi đầu nhíu mày: “Hai tên say rượu, thật là xui xẻo, đánh cho bọn chúng một trận, ném đi thật xa, kẻo nhìn thấy hành sự của chúng ta. Nếu dám phản kháng……”"
+    },
+    {
+      "id": 71,
+      "cn": "他比了比手势，示意格杀勿论。",
+      "vi": "Hắn ra hiệu, ý chỉ giết không tha."
+    },
+    {
+      "id": 72,
+      "cn": "当即有几名手下奔了过去，抽出刀剑就要教训孟奇和高览一顿。",
+      "vi": "Lập tức có mấy tên thủ hạ chạy đến, rút đao kiếm ra định dạy cho Mạnh Kỳ và Cao Lãm một bài học."
+    },
+    {
+      "id": 73,
+      "cn": "孟奇醉醺醺看着他们：“你们，来，来做什么？”",
+      "vi": "Mạnh Kỳ ngơ ngác nhìn bọn chúng: “Các ngươi, đến, đến làm gì?”"
+    },
+    {
+      "id": 74,
+      "cn": "“做什么？嘿，让你们这辈子都不用再醉酒了。”一名手下阴笑道。",
+      "vi": "“Làm gì? Hừ, để các ngươi cả đời này không bao giờ còn được say rượu nữa.” Một tên thủ hạ cười gian."
+    },
+    {
+      "id": 75,
+      "cn": "中年男子看到这一幕，不知该哭还是该笑：“这两个醉鬼真是自找的……”",
+      "vi": "Trung niên nam tử nhìn thấy cảnh này, không biết nên khóc hay nên cười: “Hai tên say rượu này thật là tự tìm đường chết……”"
+    },
+    {
+      "id": 76,
+      "cn": "少女泪眼朦胧，望了过去，忽然看见一道刀光亮起，银白闪耀，如龙蔓延。",
+      "vi": "Thiếu nữ mắt mờ lệ, nhìn sang, bỗng thấy một đạo đao quang lóe lên, ngân bạch chói lọi, như rồng uốn lượn."
+    },
+    {
+      "id": 77,
+      "cn": "等到光散，包括几丈外的为首者在内，倒了一地尸体，只有那提刀醉鬼跌跌撞撞往后。",
+      "vi": "Chờ đến khi ánh sáng tan, kể cả kẻ đi đầu cách đó mấy trượng, đều ngã gục thành một đống thi thể, chỉ còn tên say rượu cầm đao loạng choạng lùi về phía sau."
+    },
+    {
+      "id": 78,
+      "cn": "“高，高大哥，他们，他们怎么忽地没了真气？”这是孟奇一刀杀人最酣畅淋漓的一次，仅仅一招，便让对方全军覆没。",
+      "vi": "“Cao, Cao ca ca, bọn chúng, bọn chúng sao bỗng nhiên mất hết chân khí?” Đây là lần Mạnh Kỳ một đao sát người say sưa nhất, chỉ một chiêu, đã khiến đối phương toàn quân bị diệt."
+    },
+    {
+      "id": 79,
+      "cn": "高览哈哈大笑：“代，代天神拳……俺若让他们无，他们绝不敢有！”",
+      "vi": "Cao Lãm cười ha hả: “Thay, thay Thiên Thần Quyền…… Ta muốn bọn chúng không có, chúng tuyệt không dám có!”"
+    },
+    {
+      "id": 80,
+      "cn": "“好，好拳法……”孟奇豪情涌起，又灌了一口酒，“换歌，换歌，老，老是悲凉有什么意思，江，江湖中人，自有豪情！”",
+      "vi": "“Tốt, quyền pháp tuyệt vời…” Mạnh Kỳ hào khí bốc lên, lại rót một ngụm rượu, “Đổi bài, đổi bài, già, già nua bi thương có ý nghĩa gì, người giang hồ, tự có hào khí!”"
+    },
+    {
+      "id": 81,
+      "cn": "他击节而歌：“沧海一声笑，滔滔两岸潮……”",
+      "vi": "Hắn vỗ tay theo nhịp mà hát: “Xanh biếc một tiếng cười, cuồn cuộn hai bờ triều…”"
+    },
+    {
+      "id": 82,
+      "cn": "高览听了一下，虽然觉得曲子古怪，但更感有趣，跟着和道：“……涛浪淘尽红尘俗世几多娇……”",
+      "vi": "Cao Lãm nghe một lúc, tuy thấy khúc nhạc kỳ quái, nhưng càng cảm thấy thú vị, bèn hòa theo: “…Sóng vỗ cuốn trôi hồng trần tục thế bao nhiêu kiều diễm…”"
+    },
+    {
+      "id": 83,
+      "cn": "“清风笑……”歌声传入中年男子和少女耳中，惊醒了呆滞的他们。",
+      "vi": "“Xanh biếc cười…” Tiếng hát lọt vào tai nam tử trung niên và thiếu nữ, đánh thức sự đờ đẫn của họ."
+    },
+    {
+      "id": 84,
+      "cn": "“爹爹，要不要去谢，谢过他们？”少女呆呆道。",
+      "vi": "“Cha, có nên đi tạ, tạ ơn họ không?” Thiếu nữ ngơ ngác hỏi."
+    },
+    {
+      "id": 85,
+      "cn": "中年男子吐了口气：“不用了，这等世外高人，游戏红尘，最讨厌被叨扰。”",
+      "vi": "Nam tử trung niên thở dài: “Không cần, hạng cao nhân thế ngoại này, đùa giỡn hồng trần, ghét nhất bị quấy rầy.”"
+    },
+    {
+      "id": 86,
+      "cn": "“苍生笑……”孟奇与高览齐声唱完，顿感畅快，相视一笑。",
+      "vi": "“Xanh biếc cười…” Mạnh Kỳ cùng Cao Lãm đồng thanh hát xong, chợt thấy sảng khoái, nhìn nhau cười."
+    },
+    {
+      "id": 87,
+      "cn": "高览拍著大腿道：“小兄弟，俺，俺好久没遇到如此投契的朋友了，结拜！来，咱们结拜！”",
+      "vi": "Cao Lãm vỗ đùi nói: “Tiểu huynh đệ, ta, ta lâu lắm rồi chưa gặp được bằng hữu hợp ý như vậy, kết nghĩa! Nào, chúng ta kết nghĩa!”"
+    },
+    {
+      "id": 88,
+      "cn": "“好，好啊。”孟奇艰难睁着眼睛，已经不知道自己在做什么了。(",
+      "vi": "“Tốt, tốt lắm.” Mạnh Kỳ khó khăn mở mắt, đã không biết mình đang làm gì nữa."
+    }
+  ]
+}

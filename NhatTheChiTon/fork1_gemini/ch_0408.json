@@ -1,0 +1,49 @@
+{
+  "id": 408,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "13": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Câu cụt lủn và dấu câu chưa mượt (Pháp Thân có hy vọng? Hừ...)",
+      "suggestion": "Pháp Thân có hy vọng ư? Hừ, bao nhiêu đời Nhân Bảng top mười mới ra được một vị Pháp Thân?"
+    },
+    "19": {
+      "issue": "Dùng từ 'toàn thành' sai nghĩa Hán Việt (成全 là thành toàn)",
+      "suggestion": "\"Đa mông Thái tử thành toàn.\" Mạnh Kỳ cười híp mắt chắp tay nói, tiếp đó sắc mặt nghiêm lại, lớn tiếng nói:"
+    },
+    "30": {
+      "issue": "Hoạn quan tự xưng là 'trẫm' là sai (chỉ có Hoàng đế mới xưng trẫm, hoạn quan thường xưng ta hoặc tạp gia)",
+      "suggestion": "\"Đánh cho ta! Dạy cho hắn một bài học đích đáng!\""
+    },
+    "31": {
+      "issue": "Lỗi xưng hô 'trẫm' của hoạn quan",
+      "suggestion": "Dám đùa giỡn với Thái tử điện hạ và tạp gia như vậy, thật là sống chán rồi!"
+    },
+    "35": {
+      "issue": "Cụm 'bá tuyệt thời thế cảm' dịch cứng cấu trúc Trung",
+      "suggestion": "Giang Chỉ Vi đẹp mắt sáng lên, xem ra tiểu tăng không chỉ bù đắp được \"Thiên Đả Ngũ Lôi Oanh\", mà còn có lĩnh ngộ sơ bộ, cộng thêm hiệu quả của Dịch Cân Kinh, cử chỉ giữa lúc giơ tay nhấc chân đã có vài phần uy thế thay trời hành đạo, bá đạo tuyệt luân."
+    },
+    "47": {
+      "issue": "Dùng từ 'xuất thược' sai chính tả, phải là 'xuất khiếu' hoặc 'tuốt vỏ'.",
+      "suggestion": "trường đao tuốt vỏ"
+    },
+    "55": {
+      "issue": "Bản dịch nhầm 'Mạnh Kỳ kiếm' và 'Đại sư Tượng chưởng', nguyên tác là đao của Mạnh Kỳ và chưởng của Tượng đại sư. Cụm 'né tránh sắc bén của hắn' lủng củng.",
+      "suggestion": "Mạnh Kỳ đao tuy nhanh, nhưng chưởng của Tượng đại sư cũng không chậm, hắn khẽ rủ mày rũ mắt, vừa vặn vỗ ra một chưởng, trọn vẹn Kim Cương thần lực, khiến người ta không thể không né tránh mũi nhọn!"
+    },
+    "61": {
+      "issue": "Dịch nhầm khí huyết thành khí thế/khí tức, 'cản kiếm' thành 'cản đao', 'khắc chi' không hợp văn cảnh.",
+      "suggestion": "Nhưng ngũ tăng khí tức lưu转, mỗi người cản đao đều có thực lực như Thiên Nhân Hợp Nhất, một chiêu Kim Cương Chưởng bình thường cũng có thể hóa giải đao thế của Mạnh Kỳ dù ẩn chứa vô số biến hóa hay chân khí bộc phát đến đỉnh phong, không cho hắn cơ hội thi triển Ngoại Cảnh sát chiêu, không cho hắn khả năng xông ra khỏi vòng vây từ bên cạnh bọn họ!"
+    },
+    "70": {
+      "issue": "Bản dịch dùng 'Đáng tiếc' cho '不愧是' (Không hổ là).",
+      "suggestion": "\"Không hổ là đệ tử của Thất Tuyệt Thủ.\""
+    }
+  }
+}

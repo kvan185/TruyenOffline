@@ -1,0 +1,65 @@
+{
+  "id": 340,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "0": {
+      "issue": "Chương 191: Hách địa trùng du",
+      "suggestion": "Chương 191: Cố địa trùng du"
+    },
+    "2": {
+      "issue": "Long Thạch",
+      "suggestion": "Long Nham"
+    },
+    "8": {
+      "issue": "Thần công huyền của Mạnh Kỳ... khí thật của Kim Chung Tráo... công việc mài nước",
+      "suggestion": "Huyền công của Mạnh Kỳ... chân khí của Kim Chung Tráo... công phu mài giũa"
+    },
+    "20": {
+      "issue": "Dùng từ 'top năm' mang phong cách hiện đại, không hợp văn phong kiếm hiệp.",
+      "suggestion": "năm vị trí đầu"
+    },
+    "21": {
+      "issue": "Cụm 'khi sinh tử tương bó' sai chính tả và cấu trúc (sinh tử tương bác), từ 'tiện nghi' dùng chưa mượt.",
+      "suggestion": "khi sinh tử tương bác, hắn có thể lấy thương đổi thương, chiếm được không ít hời."
+    },
+    "23": {
+      "issue": "Dùng từ 'top mười' không phù hợp ngữ cảnh kiếm hiệp.",
+      "suggestion": "mười người đứng đầu"
+    },
+    "24": {
+      "issue": "Lỗi dịch tên chiêu thức 'Chi Ngạo Kiếm Pháp' (lẽ ra là Chỉ Giao Kiếm Pháp hoặc Stop Kiếm Pháp? Nguyên tác: 止戈剑法 - Chỉ戈 kiếm pháp/Chiêm Ngôn kiếm pháp...). Lỗi dịch 'top mười'.",
+      "suggestion": "Chi Giao kiếm pháp vừa mới nhập môn, có thể lên được Nhân Bảng hay không còn phải bàn, đừng nói đến top mười... -> Chỉ Giao kiếm pháp vừa mới nhập môn, có thể lên được Nhân Bảng hay không còn phải bàn, đừng nói chi đến mười hạng đầu Nhân Bảng..."
+    },
+    "26": {
+      "issue": "Dịch sai bét tên nhân vật và chiêu thức: 'Ma Ảnh Hàn Thủ' (Ma Ảnh Hàn Chưởng), 'Lửa Hỏa Nhân Ma' (Liệt Diễm Nhân Ma), 'Rơi Hồn Tiểu' (Lạc Hồn Tiêu), 'Lang Bệ làm đồng lõa' (làm đồng lõa cấu kết), 'một kẻ một giết dưới tay của hắn' (đều bị giết dưới tay hắn).",
+      "suggestion": "“Ma Ảnh Hàn Chưởng, Liệt Diễm Nhân Ma, Lạc Hồn Tiêu, cấu kết với Bất Nhân Lâu, muốn chặn giết Tô Mạnh, nhưng đều bị Tô Mạnh tiêu diệt dưới tay!”"
+    },
+    "29": {
+      "issue": "Dịch sai 'Ngân Chương Bộc Đầu' (Ngân Chương Bộ Đầu).",
+      "suggestion": "Mạnh Kỳ đã liên lạc thỏa đáng với Ngân Chương Bộ Đầu địa phương..."
+    },
+    "31": {
+      "issue": "Dịch lủng củng và sai nghĩa đoạn đầu: 'mức độ phiêu lưu', 'ngoại cảnh có thể làm ngươi tim đập... bẫy sát ác khách', 'Trưởng Cảnh Bạc Chương'.",
+      "suggestion": "Hơn nữa, lần này mức độ mạo hiểm rất thấp, không như lúc ở Long Nhai Thành, ngoại cảnh có động tâm hay không, có âm thầm chờ đợi để săn sát sát thủ hay không, tất cả cũng chỉ là khả năng cực lớn. Không thể chắc chắn, số lượng cũng không quá nhiều, tối đa chỉ khiến sát thủ kiêng dè, buộc phải kiềm chế trước. Nhưng bây giờ, Ngân Chương Bộ Đầu của Lục Phiến Môn đã chắc chắn xuất mã..."
+    },
+    "40": {
+      "issue": "Cụm từ \"bia môn\" không phù hợp để dịch chữ \"牌坊\" (vốn là cổng chào/牌楼/牌坊), dùng \"bia môn\" nghe rất lạ và cứng.",
+      "suggestion": "Đổi \"bia môn\" thành \"cổng chào\" hoặc \"cổng đá\"."
+    },
+    "41": {
+      "issue": "Thành ngữ \"得不偿失\" được dịch thành \"mất bò mới lo làm chuồng\" là sai lệch hoàn toàn về nghĩa (mất bò mới lo làm chuồng chỉ sự việc đã hỏng mới khắc phục, còn得不偿失 nghĩa là được không bù nổi mất, không đáng).",
+      "suggestion": "Đổi thành \"nếu phải trả giá quá lớn thì được không bù nổi mất / được chẳng bõ mất\"."
+    },
+    "42": {
+      "issue": "Giống câu 40, từ \"bia môn\" bị dùng sai cho \"牌坊\".",
+      "suggestion": "Đổi \"bia môn\" thành \"cổng chào\"."
+    },
+    "52": {
+      "issue": "Lỗi gõ sai tên nhân vật: \"Trân Diệu, Trân Bổ\" phải là \"真妙=Trân Diệu\" (hoặc Chân Diệu), nhưng chữ 真 ở đây đọc là Chân theo vai vế tăng lữ (pháp danh đời Chân). Cụm \"Trân Diệu, Trân Bổ\" bị sai chính tả thành chữ Trân.",
+      "suggestion": "Sửa thành \"Chân Diệu, Chân Bổ\" hoặc \"Chân Diệu, Chân Bản\" (真本=Chân Bản), đồng thời \"sáu窍\" nên dịch là \"lục khiếu\" cho thuần chất tiên hiệp."
+    }
+  }
+}

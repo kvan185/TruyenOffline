@@ -1,0 +1,89 @@
+{
+  "id": 376,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "2": {
+      "issue": "Câu dịch 'chứng kiến/giữ nụ cười thanh đạm, nhẹ nhàng' hơi cứng, lạm dụng từ Hán Việt 'thanh đạm'.",
+      "suggestion": "Mạnh Kỳ vẫn giữ nụ cười thản nhiên, nhẹ nhàng nói:"
+    },
+    "9": {
+      "issue": "Đoạn cuối câu 'toàn thân rút lui mà không hại' dịch thừa nghĩa và chưa thoát ý.",
+      "suggestion": "còn sợ không thể tìm cơ hội đưa Hoàng Phủ Phi, Hoàng Phủ phu nhân và những người khác toàn thân rút lui sao?"
+    },
+    "11": {
+      "issue": "Dấu chấm giữa câu sai ngữ pháp: 'nếu thay thế bằng gia tộc võ đạo. Cách làm này...' -> cần nối liền.",
+      "suggestion": "nếu thay bằng gia tộc võ đạo thì cách làm này dường như cũng không có gì lạ,"
+    },
+    "17": {
+      "issue": "Cụm 'tại后台抵达，高手如云的情况下' dịch 'ở hậu trường, trong tình thế cao thủ như mây' chưa chuẩn nghĩa 'hậu trường' ở đây.",
+      "suggestion": "Nỗi sợ hãi và nhục nhã vì bị bảy đao chém đứt bảy sợi tóc lúc trước, nay có hậu thuẫn vững chắc và cao thủ như mây, đã bùng nổ hoàn toàn."
+    },
+    "19": {
+      "issue": "Lỗi chấm câu giữa câu: 'Lúc này. Đám đệ tử...' -> 'Lúc này, đám đệ tử...'",
+      "suggestion": "Lúc này, đám đệ tử Tụ Thần Trang ập đến, có nhị đệ tử Thích Thiếu Xung, tứ đệ tử Hạ Yên Vân..."
+    },
+    "20": {
+      "issue": "Cụm 'gia tộc' không chính xác bằng 'nhà mẹ đẻ' hoặc 'bổn gia' khi dịch từ '娘家' trong ngữ cảnh võ hiệp.",
+      "suggestion": "để Thanh Nguyên Đạo trưởng thay mặt người nhà mẹ đẻ khảo thí"
+    },
+    "22": {
+      "issue": "'vô cớ' chưa lọt tai bằng 'bỗng nhiên' hoặc 'không hiểu sao' cho từ 莫名.",
+      "suggestion": "Nàng không hiểu sao quay đầu"
+    },
+    "24": {
+      "issue": "Thiếu Tên riêng đã khóa '神宵矛法' -> Thần Tiêu Mâu Pháp (lỗi gõ nhầm thành Mao Pháp).",
+      "suggestion": "chuẩn bị cho việc mưu tính Huyền Vũ Bội, Ngũ Lôi Chân Quyết và Thần Tiêu Mâu Pháp."
+    },
+    "27": {
+      "issue": "Dịch nhầm tên địa danh '月之乡' (Nguyệt Chi Hương) thành 'Thương Nguyệt Chi Hương'.",
+      "suggestion": "thì việc bọn họ trốn vào “Nguyệt Chi Hương” cũng không thể kết thúc êm đẹp!"
+    },
+    "30": {
+      "issue": "Cụm 'lời nói giữa chúng' lủng củng và Hán việt thô; sai từ 'không sợ bị nghi ngờ' (không cho phép nghi ngờ).",
+      "suggestion": "nhưng lời nói lại mang một vẻ thản nhiên không sợ hoài nghi."
+    },
+    "34": {
+      "issue": "Từ 'đạo sĩ hoang dã' chưa mượt bằng 'đạo sĩ lang thang' hoặc 'đạo sĩ vô danh'.",
+      "suggestion": "định sai nàng ra trận, trước tiên thử xem cân lượng của tên đạo sĩ này."
+    },
+    "46": {
+      "issue": "Dùng từ 'ngưu bí tử' (được dịch âm từ 牛鼻子 - đạo sĩ mũi trâu, một cách gọi miệt thị đạo sĩ trong tiếng Trung) nhưng giữ nguyên âm nghe rất lủng củng và không có nghĩa trong tiếng Việt.",
+      "suggestion": "Đổi thành 'đạo sĩ mũi trâu'."
+    },
+    "47": {
+      "issue": "Dịch '刀柄' thành 'đao quai' là sai nghĩa; '柄' ở đây là chuôi/cán dao. Tên bảo đao '天之伤' đã khóa là Thiên Chi Thương nhưng ở câu này dịch chệch thành 'Thiên Văn'.",
+      "suggestion": "Sửa thành: 'Mạnh Kỳ nhẹ nhàng vuốt lấy chuôi đao, mỉm cười nói: “Muốn xưng vương trong đao, trước tiên phải hỏi qua thanh Thiên Chi Thương trong tay bần đạo.”'"
+    },
+    "48": {
+      "issue": "Lỗi dấu câu ngắt quãng vô lý: 'Bất kể bên nào. Đều nảy sinh...' và cụm 'đạo sĩ vô danh tiểu tốt' hơi lạm dụng từ Hán Việt.",
+      "suggestion": "Sửa thành: 'Bất kể bên nào, đều nảy sinh ý nghĩ tương tự, một tên đạo sĩ vô danh tiểu tốt lại dám buông lời cuồng ngôn!'"
+    },
+    "56": {
+      "issue": "Cụm 'thương thiên đả lạc, vạn lôi hung đỉnh' lạm dụng từ Hán Việt thô thiển, đọc không ra văn phong tiếng Việt.",
+      "suggestion": "Sửa thành: 'quả thực có cảm giác trời xanh sập xuống, vạn đạo sấm sét giáng đỉnh!'"
+    },
+    "61": {
+      "issue": "Dùng từ 'phòng thủ' làm động từ cuối câu nghe thuần Việt văn phong hiện đại, chưa đủ độ kiếm hiệp.",
+      "suggestion": "hoặc bị đối phương đỡ được."
+    },
+    "63": {
+      "issue": "Cụm 'không thể chủ động ứng phó' dịch thoát ý nhưng '提前针对' là nhắm vào trước/phòng bị trước.",
+      "suggestion": "không thể phòng bị trước."
+    },
+    "64": {
+      "issue": "Từ 'hư chưởng' không chính xác với ngữ cảnh dùng đao chém.",
+      "suggestion": "như chém ảo tám đao."
+    },
+    "67": {
+      "issue": "Lỗi chính tả tiếng Việt: '槽糕' tiếng Trung là tệ hại, gõ lộn thành '槽糕' trong bản dịch thành 'Xấu rồi'.",
+      "suggestion": "Nguy rồi!"
+    },
+    "71": {
+      "issue": "Giữ nguyên các thành ngữ Hán Việt 'hống hống liệt liệt, hào hào đàng đàng' nghe rất cứng và lậm convert.",
+      "suggestion": "rầm rầm rộ rộ, cuồn cuộn mãnh liệt"
+    }
+  }
+}

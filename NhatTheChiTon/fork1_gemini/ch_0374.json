@@ -1,0 +1,57 @@
+{
+  "id": 374,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch 'Việc phải đến rồi cũng sẽ đến' chưa thoát ý của '该来的终究要来' (Cái gì phải đến cuối cùng vẫn sẽ đến), và 'Hoàng Phủ tiểu thư' nên dùng là 'Hoàng Phủ đại tiểu thư' để sát với bản gốc 大小姐.",
+      "suggestion": "“Thứ phải đến cuối cùng vẫn sẽ đến, chúng ta đi vào trong tìm Hoàng Phủ đại tiểu thư trước, xem ý nàng thế nào.”"
+    },
+    "4": {
+      "issue": "Dịch sai '塞外神驼' thành 'Sa Ngoại Thần Tò'.",
+      "suggestion": "Sa Ngoại Thần Đà"
+    },
+    "9": {
+      "issue": "Dịch sai '九窍，有八窍' và '九窍' thành 'Cửu Hào, có người đạt Bát Hào' và 'Cửu Hào'.",
+      "suggestion": "Cửu Khiếu, có người Bát Khiếu, ... Cửu Khiếu"
+    },
+    "14": {
+      "issue": "Lỗi dịch '师侄辈' và '九窍' thành 'sư đệ' và 'Cửu Hào'.",
+      "suggestion": "sư điểu (hoặc cháu sư môn) ... Cửu Khiếu"
+    },
+    "16": {
+      "issue": "Dịch '侠义楼楼主' thành 'Chủ Tịch của Hiệp Nghĩa Lâu' nghe hiện đại lạc điệu.",
+      "suggestion": "Lâu chủ Hiệp Nghĩa Lâu"
+    },
+    "17": {
+      "issue": "Đoạn dịch bị lỗi nặng, xưng hô nhảy ngôi, sai tên nhân vật (洗月=Tẩy Nguyệt, 星之乡=Tinh Chi Hương) và sai nghĩa hoàn toàn.",
+      "suggestion": "Hồng Tuyến Phu Nhân thấp giọng nói: “Ta chỉ không hiểu nổi, Tẩy Nguyệt Tiên Sinh đang trong thời kỳ then chốt tranh đoạt danh hiệu Thiên Nguyên Hoàng Giả, cớ sao lại phải mạo muội làm ra chuyện bỉ ổi thừa nước đục thả câu này? Chẳng lẽ không sợ ‘Trích Tinh Lão Tiên’, ‘Bất Ngữ Thiền Sư’ và ‘Kiếm Động Cửu Châu’ của Tinh Chi Hương nắm lấy điểm này để gây khó dễ sao? Hoàng Phủ Trang chủ dẫu sao cũng có không ít môn phái và gia tộc ủng hộ mà……”"
+    },
+    "21": {
+      "issue": "Tên nhân vật ‘洗月先生’ bị dịch nhầm thành ‘thầy Xỉ Nguyệt’ thay vì ‘Tẩy Nguyệt tiên sinh’ như các đoạn khác.",
+      "suggestion": "giờ nghe thì chỉ cảm thấy Tẩy Nguyệt tiên sinh âm u đáng sợ"
+    },
+    "27": {
+      "issue": "Dịch ‘双手成爪’ thành ‘hai tay thành chưởng’ là sai nghĩa (trảo là tay vuốt/quắp, chưởng là bàn tay đánh ra).",
+      "suggestion": "hai tay khum lại thành trảo, trực tiếp đánh vào lưng Mạnh Kỳ."
+    },
+    "43": {
+      "issue": "Dịch nhầm '魔界碎片' (mảnh vỡ Ma Giới) thành 'mảnh vụn của Mô Giới', và '刀剑' (đao kiếm) thành 'kiếm và dao'. Cụm 'tự mình thấu hiểu với Độc Cô Thiên Đao' chưa mượt.",
+      "suggestion": "Sau khi Giang Chỉ Vi giao đấu trong các mảnh vỡ Ma Giới, đao pháp và kiếm pháp của hắn lại có thêm tiến bộ, nay đã có thể tự do kết hợp tinh ý bản thân lĩnh ngộ với Độc Cô Thiên Đao, tùy theo hoàn cảnh và sơ hở khác nhau mà phát huy, chỉ còn cách cấp độ đao kiếm phản phách quy chân,信手拈来 (tùy tay lấy dùng), tung hoành tự do một bước nữa."
+    },
+    "45": {
+      "issue": "Dịch sai 'Cửu Hào' trong khi nguyên tác là '九窍' (Cửu Khiếu).",
+      "suggestion": "Mình còn tưởng là cao thủ Cửu Khiếu bình thường nào đó của Nguyệt Chi Hương!"
+    },
+    "55": {
+      "issue": "Lỗi ngữ pháp tiếng Việt: 'cả trang trí đèn lồng rực rỡ' (thiếu từ hoặc sai cấu trúc từ 'trang trí').",
+      "suggestion": "cả trang viên đèn lồng rực rỡ, treo giấy đỏ"
+    },
+    "57": {
+      "issue": "Thành ngữ '快刀斩乱麻' (chặt đay rối bằng dao sắc) bị dịch thô là 'dùng dao nhanh cắt rối'.",
+      "suggestion": "“Hỏng rồi, Nguyệt Chi Hương quyết đoán ra tay, tiến hành đón dâu sớm rồi.”"
+    }
+  }
+}

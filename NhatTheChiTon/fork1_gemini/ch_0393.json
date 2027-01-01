@@ -1,0 +1,45 @@
+{
+  "id": 393,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Tên gia tộc bị dịch sai từ Thẩm thành Lâu",
+      "suggestion": "gia tộc Thẩm"
+    },
+    "11": {
+      "issue": "Tên gia tộc bị dịch sai từ Thẩm thành Lâu",
+      "suggestion": "gia tộc Thẩm"
+    },
+    "25": {
+      "issue": "Lỗi lộn xộn tên nhân vật: Giai Đạo Nhân Giới Sát",
+      "suggestion": "Giới Sát Đạo Nhân"
+    },
+    "29": {
+      "issue": "Dịch sai biệt danh '狂刀' (cuồng đao) thành 'kẻ cầm kiếm điên'",
+      "suggestion": "Cuồng Đao Tô Mạnh"
+    },
+    "31": {
+      "issue": "Tên gia tộc bị dịch sai từ Thẩm thành Lầm",
+      "suggestion": "nhà Thẩm"
+    },
+    "55": {
+      "issue": "Dùng từ 'mép' không tự nhiên trong ngữ cảnh này, và 'nằm ngửa ngắm trăng' thêm thắt so với gốc.",
+      "suggestion": "Khóe miệng Mạnh Kỳ giật giật, mặt đầy trang trọng: “Đạo trưởng, ngươi gặp chuyện này, chứng tỏ vận mệnh định sẵn ngươi phải đến Lục Phiến Môn báo án, nếu không sao ta lại trốn đúng lúc đến Thiên Mệnh Quan, lại vừa vặn gặp ngươi đang ngắm trăng suy nghĩ?”"
+    },
+    "60": {
+      "issue": "Cụm 'khí lực dẫn dắt và tinh thần giải phóng' dịch lậm, 'thế giới tâm như vẽ' cấu trúc chưa mượt.",
+      "suggestion": "Vì vậy tâm hồn thanh tịnh, không sợ không giận, dưới sự牵引 của khí cơ và tinh thần phóng ra, mọi vật trong phòng từng chút một được phác họa ra trong thế giới tâm tượng, rõ mồn một."
+    },
+    "62": {
+      "issue": "Lỗi dịch tên cảnh giới võ học.",
+      "suggestion": "Mắt không thấy, tai không nghe, nhưng Mạnh Kỳ nhờ vào cảnh giới nhập vi, rốt cuộc cũng nắm bắt được manh mối."
+    },
+    "65": {
+      "issue": "Dùng 'cảnh giới Vi Nhậm' là sai tên cảnh giới 'Nhập Vi' (入微).",
+      "suggestion": "Hắn dựa vào cảnh giới nhập vi và 'Bất Động Kim Liên', tiến vào trạng thái không minh..."
+    }
+  }
+}

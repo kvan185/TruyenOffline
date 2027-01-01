@@ -1,0 +1,93 @@
+{
+  "id": 355,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'chiêu dao' là sai chính tả và lỗi từ vựng",
+      "suggestion": "chiêu thức"
+    },
+    "5": {
+      "issue": "Dịch nhầm '碧霞元君' thành 'Bích Hào Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "6": {
+      "issue": "Dịch nhầm '碧霞元君' thành 'Bích Hào Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "7": {
+      "issue": "Dịch nhầm '碧霞元君' thành 'Bích Hào Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "17": {
+      "issue": "Dịch nhầm '碧霞元君' thành 'Bích Hào Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "18": {
+      "issue": "Dịch nhầm '碧霞元君' thành 'Bích Hào Nguyên Quân'",
+      "suggestion": "Bích Hạ Nguyên Quân"
+    },
+    "21": {
+      "issue": "Dùng sai tên nhân vật (Bích Huyên thay vì Bích霞 Nguyên Quân, mặc dù Bích霞 không bị khóa tên nhưng bản dịch trước thường giữ hoặc dịch đúng là Bích Hà Nguyên Quân)",
+      "suggestion": "Bích Hà Nguyên Quân lấy ra một đạo phù văn màu lục biếc..."
+    },
+    "23": {
+      "issue": "Dùng sai tên nhân vật Bích Huyên",
+      "suggestion": "Mấy người lần lượt hướng lên trời lặp lại lời của Bích Hà Nguyên Quân vừa rồi..."
+    },
+    "26": {
+      "issue": "Dùng sai tên nhân vật Bích Huyên",
+      "suggestion": "Bích Hà Nguyên Quân thở ra một hơi..."
+    },
+    "30": {
+      "issue": "Dịch nhầm '截天七剑' (Tiết Thiên Thất Kiệt/Kiếm) thành Tiết Thiên Thất Kiếm",
+      "suggestion": "dù còn chưa sánh bằng Như Lai Thần Chưởng và Triệt Thiên Thất Kiếm..."
+    },
+    "33": {
+      "issue": "Dùng sai tên nhân vật Bích Huyên",
+      "suggestion": "Bích Hà Nguyên Quân từ từ kể lại..."
+    },
+    "34": {
+      "issue": "Dùng sai dấu câu (dấu chấm thay vì dấu phẩy giữa hai vế câu)",
+      "suggestion": "Nói cách khác, dù có mô phỏng thế nào..."
+    },
+    "38": {
+      "issue": "Lỗi cụm từ '공败垂成' (công bại thùy thành) dịch thành 'công bại thành' là mất nghĩa",
+      "suggestion": "nếu không công bại thùy thành, mọi người đều khó qua."
+    },
+    "40": {
+      "issue": "Câu dịch thiếu tự nhiên, lậm cấu trúc Trung Quốc 'tiện lợi của tổ chức'.",
+      "suggestion": "Đây chính là sự tiện lợi mà tổ chức mang lại!"
+    },
+    "41": {
+      "issue": "Từ 'bán không' là từ Hán Việt chưa được thuần hóa trong ngữ cảnh này, dịch thoát ý sẽ mượt hơn.",
+      "suggestion": "Nói xong, Bích Hỷ Nguyên Quân vung lên một đạo lục hà, cuốn lấy mọi người bay vút lên không trung, hướng về Cực Thiên Điện."
+    },
+    "45": {
+      "issue": "Cụm 'tay hữu' và 'động thái cổ xưa, hình thể hùng mạnh' nghe cứng nhắc, văn phong kiếm hiệp chưa chuẩn.",
+      "suggestion": "Mạnh Kỳ không nói gì, giơ tay phải lên cao hơn đầu, động tác cổ phác, thế đạo uy nghiêm, làm tư thế úp sấp bổ xuống."
+    },
+    "46": {
+      "issue": "Từ 'đảo nghiêng' và 'chống trời tiếp đất' Hán Việt nặng nề.",
+      "suggestion": "Môi trường xung quanh bỗng trở nên tối sầm, tựa như trời đất đảo điên, còn Mạnh Kỳ chớp mắt đã hóa thành 'khổng lồ', đội trời đạp đất, tựa như tiên thần!"
+    },
+    "47": {
+      "issue": "Cụm 'Trong vô thanh vô tức' và 'não vỡ thần tiêu' chưa thoát nghĩa tiếng Việt mượt mà.",
+      "suggestion": "Trong không gian tĩnh mịch, toàn bộ luồng khí sụp đổ, khiến Bích Hỷ Nguyên Quân đối diện dâng lên cảm giác dù có né tránh hay chống đỡ thế nào cũng sẽ bị một chưởng vỗ thẳng vào trán, thân tử đạo tiêu."
+    },
+    "48": {
+      "issue": "Dùng 'chưởng phải' thay vì 'chưởng phải của Mạnh Kỳ' (lặp từ hoặc cứng nhắc).",
+      "suggestion": "Thế tay hạ xuống của Mạnh Kỳ cực kỳ nặng nề, trước chưởng u ám mịt mờ, dường như có thể nghiền nát hư không, đè nát vạn vật, trên trời dưới đất, vô kiên bất tồi!"
+    },
+    "49": {
+      "issue": "Câu văn hơi lủng củng đoạn 'khóc cho sự diệt vong của thiên địa'.",
+      "suggestion": "Luồng khí tản ra đôi chút, mang theo tiếng rít u u tựa quỷ thần khóc lóc, đang khóc thương cho sự diệt vong của trời đất."
+    },
+    "52": {
+      "issue": "Câu dịch hơi cứng.",
+      "suggestion": "“Sự tình cấp bách, hành động ngay thôi.”"
+    }
+  }
+}

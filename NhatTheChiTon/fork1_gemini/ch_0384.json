@@ -1,0 +1,73 @@
+{
+  "id": 384,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "11": {
+      "issue": "Dư Tử Thọ / Tần Khánh không khớp với từ điển/ngữ cảnh trước (Tần Khanh)",
+      "suggestion": "Đổi Dư Tử Thọ thành Úc Tử Thọ (郁子寿), Tần Khánh thành Tần Khanh cho nhất quán."
+    },
+    "12": {
+      "issue": "Đồng bối dịch thành 'đồng thời', rùa nhìn đậu xanh dịch sát nghĩa đen.",
+      "suggestion": "Sửa thành: 'Nữ hiệp cùng thế hệ mà hắn nhắc tới là người ở Chủ Thế Giới... sao Úc Tử Thọ lại mù quáng đâm đầu, vừa vặn liếc trúng nhau thế chứ?'"
+    },
+    "21": {
+      "issue": "Lỗi chính tả 'đường hầm/trong mắt', 'mắt đen' dịch thô.",
+      "suggestion": "Sửa thành: 'đáy mắt sâu thẳm'"
+    },
+    "33": {
+      "issue": "Lỗi lặp từ và địa danh: 'Thiên Thiên Chi Hương' (lặp từ Thiên), câu văn Hán Việt nặng nề.",
+      "suggestion": "Sửa thành: '...cho đến khi lấy được “Kỳ Lân Trụy” được truyền lại qua các đời ở Thiên Chi Hương.'"
+    },
+    "34": {
+      "issue": "Dịch nhầm tên người và địa danh: 'Thiên Thiên Chi Hương', '汪东元' (Uông Đông元 -> Đông Nguyên).",
+      "suggestion": "Sửa thành: '...trà trộn vào Thiên Chi Hương, từ từ mưu tính. Khi đó, tại hạ là thợ làm vườn, Đông Nguyên là gia đinh, Anh Tử và Tần Khanh làm tỳ nữ.'"
+    },
+    "36": {
+      "issue": "Lỗi dịch cụm từ: 'Lão mặt Đông Nguyên' (lỗi dịch thô từ 老脸), 'lạc lõng đại phương' (落落大方 là phóng khoáng, tự nhiên).",
+      "suggestion": "Sửa thành: 'Đông Nguyên già mặt hơi đỏ... tỏ ra vô cùng phóng khoáng, tự nhiên...'"
+    },
+    "38": {
+      "issue": "Lỗi dịch thô: 'vật thay mặt làm hại khuôn mặt' (易容之物又颇为伤脸庞: vật dụng易容/hóa trang lại khá hại da mặt).",
+      "suggestion": "Sửa thành: '...đồ hóa trang lại khá hại da mặt, nên tạm thời tháo ra...'"
+    },
+    "41": {
+      "issue": "Dùng từ 'Nàng ta' hoặc 'cô ấy' sẽ mượt hơn từ 'nàng' lặp lại nhiều lần trong câu.",
+      "suggestion": "Xác định mục đích cô ta cải trang xâm nhập là ‘Kỳ Lân Trụy’, đồng thời cũng xác định mối quan hệ giữa ba chúng ta với cô ấy."
+    },
+    "42": {
+      "issue": "Cụm 'sự bại lộ' lậm cấu trúc Hán Việt, nghe cứng.",
+      "suggestion": "May mà chúng ta đã chuẩn bị sẵn lời lẽ biện minh khi việc bại lộ, nên mới không để lộ chuyện Lục Đạo Luân Hồi Chi Chủ."
+    },
+    "44": {
+      "issue": "Dịch sai cụm '乡长' (Hương trưởng - chức quan cấp xã/thôn) thành 'hương trưởng' nhưng bị kẹp với 'Bạo đạo' nghe không thoát nghĩa.",
+      "suggestion": "Bá đạo hương trưởng sao… Mạnh Kỳ đã không còn sức để lầm báng, nhịn cười, lên tiếng hỏi: “Rồi sao?”"
+    },
+    "55": {
+      "issue": "Tên riêng địa danh '香泉小榭' dịch khúc trước là 'Hương Tuyền Tiểu Xá', khúc sau lại thành 'Hương Tuyền Tiểu Tía' là sai.",
+      "suggestion": "đi về phía Hương Tuyền Tiểu Xá."
+    },
+    "56": {
+      "issue": "Dùng 'Hai tên tỳ nữ' nghe hơi thô cho nhân vật nữ.",
+      "suggestion": "“Đêm khuya còn ăn viên tử, cái tiện nhân kia thật sự nghĩ ra được!” Một tỳ nữ oán hận nói."
+    },
+    "58": {
+      "issue": "Câu cuối 'Nô lệ đầu tiên nói hối hận' dịch sai nghĩa từ '最初发言的丫环' (tỳ nữ vừa lên tiếng lúc đầu).",
+      "suggestion": "Tỳ nữ vừa lên tiếng lúc nãy khá hối hận mà nói."
+    },
+    "59": {
+      "issue": "Tên riêng '香泉小榭' bị dịch thành 'Hương Tuyền Tiểu Tía'.",
+      "suggestion": "“Sắp đến Hương Tuyền Tiểu Xá rồi, đừng nói nữa..."
+    },
+    "60": {
+      "issue": "Tiếp tục lỗi dịch '香泉小榭' thành 'tiểu tạ Hương Tuyền'.",
+      "suggestion": "...chẳng bao lâu sau đã gõ cửa Hương Tuyền Tiểu Xá."
+    },
+    "64": {
+      "issue": "Dịch '秦卿容貌秀美' thành 'Tần Khánh dáng đẹp' là sai tên nhân vật (Tần Khanh) và dịch sai '容貌' (dung mạo/gương mặt).",
+      "suggestion": "“Ta chỉ nhớ lại khoảnh khắc Tết Nguyên Tiêu lần trước vô lo, tự do thoải mái.” Tần Khanh dung mạo tú mỹ, biểu cảm cực kỳ lạnh lùng."
+    }
+  }
+}

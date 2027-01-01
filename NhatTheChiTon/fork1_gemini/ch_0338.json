@@ -1,0 +1,97 @@
+{
+  "id": 338,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "8": {
+      "issue": "Dịch sai cụm '远远缀著' (bám theo từ xa) thành 'cách xa, không bị đẩy ra', và dịch sai tên '烈焰人魔' thành 'Lửa Nhân Ma' (lọt tên tiếng Việt tùy tiện).",
+      "suggestion": "Nếu ngươi quay người lẩn vào rừng, bám theo từ xa, không bị hất văng, kéo dài đến mười hơi thở, liền có thể dễ dàng chiến thắng."
+    },
+    "11": {
+      "issue": "Dịch nhầm '狂刀' (Cuồng Đao - biệt hiệu của Mạnh Kỳ) thành 'Khương Dao'.",
+      "suggestion": "Quả thực nên trốn vào rừng, bám theo từ xa, chờ Cuồng Đao tự mình suy kiệt, nhưng phải cứng rắn va chạm hai ba chiêu, tìm được cơ hội tốt rồi mới làm!"
+    },
+    "12": {
+      "issue": "Dịch nhầm '狂刀' thành 'Khương Dao', và '当无力' thành 'khi không còn sức'.",
+      "suggestion": "Cuồng Đao sau khi đốt tinh huyết cũng tiêu hao không ít, hẳn là không còn sức phát ra sát chiêu gần như Ngoại Cảnh..."
+    },
+    "15": {
+      "issue": "Lỗi chính tả 'thinh đao' (phải là mỏng đao hoặc thanh đao).",
+      "suggestion": "Những ý nghĩ ấy lóe lên nhanh như phù quang lôi đình, tiếng quát vẫn chưa dứt, Liệt Diễm Nhân Ma đã lao về phía Mạnh Kỳ, mỏng đao chém nhanh như điện."
+    },
+    "18": {
+      "issue": "Lỗi chính tả 'thinh đao' (phải là mỏng đao hoặc thanh đao).",
+      "suggestion": "Mỏng đao rung động, đốt cháy khí lưu, kéo theo đuôi lửa đỏ rực, vẽ nên quỹ đạo huyền ảo, chém về phía tay trái của Mạnh Kỳ."
+    },
+    "20": {
+      "issue": "Cụm 'vô ba vô vệt' nghe rất cứng và gượng ép; 'nửa không tương kích' lậm cấu trúc Hán.",
+      "suggestion": "tâm như giếng cổ, không gợn sóng, ... đao kiếm giao nhau giữa không trung."
+    },
+    "22": {
+      "issue": "Từ 'lách cách' chưa diễn tả đúng tiếng động của điện giật/hồ quang.",
+      "suggestion": "xung quanh đều là tiếng lẹt đẹt chói tai"
+    },
+    "24": {
+      "issue": "Từ 'xui phát' là lỗi gõ phím/chính tả (đáng lẽ là 'thúc phát' hoặc 'thôi phát').",
+      "suggestion": "bởi vì Tô Mạnh thôi phát đao khí, dốc toàn lực, vốn là chuyện trong dự liệu"
+    },
+    "25": {
+      "issue": "Cụm 'thinh đao' là lỗi gõ phím sai chính tả.",
+      "suggestion": "quang mang từ thanh đao của Lạn Diễm Nhân Ma đại thịnh"
+    },
+    "28": {
+      "issue": "Câu 'Vừa nhảy lên một lúc, lá khô quanh đó tự bốc cháy không có lửa' dịch lủng củng và thừa nghĩa; 'kiếm ma' dịch sai thành kiếm trong khi bản gốc là ma đ.",
+      "suggestion": "Vèo một tiếng, lá khô quanh đó tự bốc cháy, chiếu rọi màn đêm xung quanh đỏ rực một mảng, ma đao như tinh linh trong ngọn lửa"
+    },
+    "30": {
+      "issue": "Dịch nhầm 'Lạn Diễm Nhân Ma' thành 'Lửa Nhân Ma'; 'khí công bơm vào' nghe hiện đại và lậm phong cách game.",
+      "suggestion": "Nhưng tâm thần Lạn Diễm Nhân Ma đột ngột lỡ một nhịp, đồng tử gần như ngưng trệ, bởi vì khi hai đao giao nhau, hắn mới phát hiện ra “Thiên Chi Thương” của Mạnh Kỳ vốn không được rót bao nhiêu chân khí"
+    },
+    "37": {
+      "issue": "Cụm 'tử ngọ đã ảm đạm' (子午已黯然跌向地面) - Tử Ngọ ở đây là tên binh khí hoặc ám khí, dịch 'tử ngọ' giữ nguyên hoặc thoát ý là bảo đao/vật thể; 'chân khí đã kiệt' thay cho 'chân khí tận tiết nhi xuất'.",
+      "suggestion": "Bởi vì Tử Ngọ đao đã ảm đạm rơi xuống mặt đất..."
+    },
+    "39": {
+      "issue": "Từ 'Mê khói?' dịch chưa mượt mà theo văn phong võ hiệp.",
+      "suggestion": "Mê hương?"
+    },
+    "40": {
+      "issue": "Từ 'trộm hoa' trong 'dâm tặc trộm hoa' chưa thật sự tự nhiên trong văn phong võ hiệp kiếm hiệp thuần Việt, thường dùng 'thái hoa dâm tặc' hoặc 'dâm tặc chuyên hái hoa'.",
+      "suggestion": "Loại mê hương mà những tên thái hoa dâm tặc thường dùng sao?"
+    },
+    "42": {
+      "issue": "Cụm 'xuất tự một cuốn bí thư' mang văn phong Hán Việt nặng nề, 'bí thư' ở đây dễ gây nhầm lẫn với tài liệu nhà nước.",
+      "suggestion": "Gió xuân tan xương sương, bướm đen lấy từ một cuốn bí tịch nào đó, dẫu là cao thủ Nhân Bảng..."
+    },
+    "43": {
+      "issue": "Cụm 'hoàn toàn kịp thời gian bịt kín hô hấp' lủng củng, thuần Việt hơn nên dùng 'hoàn toàn kịp nín thở'.",
+      "suggestion": "Bình thường, với thực lực của Liệt Diễm Nhân Ma, có hộ thể cương khí ngăn cách, hoàn toàn kịp nín thở. Nhưng bị huyền công lừa gạt, trở tay không kịp, rốt cuộc vẫn trúng chiêu!"
+    },
+    "44": {
+      "issue": "Cụm 'thiện đấu tử' dịch chưa chuẩn xác nghĩa của '善于搏命' (thiện ư bác mệnh - giỏi liều mạng/đánh liều mạng).",
+      "suggestion": "Mạnh Kỳ dùng hình tượng hào sảng, cuồng ngạo, cương nghị, giỏi liều mạng mà hắn xây dựng trong trận chiến này..."
+    },
+    "45": {
+      "issue": "Câu bị ngắt quãng vô lý ở đoạn 'đối với Liệt Diễm Nhân Ma đang bắt头 mê muội đầu óc. Mọi thứ đều trở nên...'",
+      "suggestion": "Bị \"Thiên Chi Thương\" vung lên chém xuống, chân khí và tinh thần ẩn giấu không giữ lại chút nào, đao quang hư ảo, gợi lên những chuyện khó mà giải tỏa và quên lãng trong lòng, khiến đầu óc Liệt Diễm Nhân Ma bắt đầu mê muội, mọi thứ đều trở nên như mộng cảnh, phiêu hốt chậm chạp."
+    },
+    "46": {
+      "issue": "Từ 'vạch' chưa đủ độ mượt cho vết thương do đao chém.",
+      "suggestion": "Ma đao hồi phòng, chậm hơn thường lệ một nhịp, Thiên Chi Thương phá khai hộ thể cương khí, nhẹ nhàng rạch một nhát lên cổ Liệt Diễm Nhân Ma."
+    },
+    "52": {
+      "issue": "Lỗi gõ phím 'An Quốc Tà Hội'",
+      "suggestion": "Về chuyện này, tin rằng An Quốc Tà dưới cửu tuyền sẽ rất vui vẻ trao đổi với hắn..."
+    },
+    "53": {
+      "issue": "Câu dịch bị thoát ý và lủng củng ở đoạn 'lời nói là lời nói', dịch sát nghĩa câu thoại của Mạnh Kỳ.",
+      "suggestion": "Mạnh Kỳ không có thời gian để nói câu như Tô mỗ xưa nay nói là làm, đã nói giết ngươi trong mười tức thì sẽ không kéo dài đến tức thứ mười một, hắn vội vàng lấy ra giải dược..."
+    },
+    "54": {
+      "issue": "Từ 'thanh bào' (áo xanh) nhưng ở cuối câu lại dịch là 'huyết y' (áo dính máu) và 'thay đổi huyết y' không mượt.",
+      "suggestion": "Tiếp đó, Mạnh Kỳ điểm lại vài đại huyệt ở lưng và sườn để cầm máu, dập tắt ngọn lửa, rồi xé phăng thanh sam ném vào đám cỏ khô đang cháy gần đó..."
+    }
+  }
+}

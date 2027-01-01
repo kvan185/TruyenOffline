@@ -1,0 +1,77 @@
+{
+  "id": 335,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Tuyết phủ xanh núi, dịch lậm cấu trúc và sai nghĩa câu '青山盖雪'.; Từ 'không nhân đạo' dịch sai nghĩa chữ '不仁楼' (Bất Nhân Lâu).",
+      "suggestion": "Bất Nhân Lâu"
+    },
+    "3": {
+      "issue": "Từ 'ngân chương thanh thược' dịch sai (银章青绶 là ngân chương thanh thụ/dây tua xanh).",
+      "suggestion": "ngân chương thanh thụ"
+    },
+    "6": {
+      "issue": "Từ 'đầu chuột sợ bình' dịch thô từ thành ngữ '投鼠忌器'.",
+      "suggestion": "cố kỵ"
+    },
+    "13": {
+      "issue": "Cụm 'mũi tên đen bắn người' dịch thô và cứng.",
+      "suggestion": "bị ám toán sau lưng"
+    },
+    "14": {
+      "issue": "Câu văn 'nếu người bên cạnh mà mình tin tưởng, không quá đề phòng...' bị lủng củng, lậm văn phong Trung.",
+      "suggestion": "nếu bên cạnh là người mình tin tưởng mà không có nhiều đề phòng..."
+    },
+    "20": {
+      "issue": "Khô lương dịch là 'khô lương' nghe như tiếng Trung hoặc từ Hán Việt khó hiểu, nên dùng 'lương khô'.",
+      "suggestion": "thà dùng nước sạch và lương khô đã chuẩn bị từ trước còn yên tâm hơn."
+    },
+    "26": {
+      "issue": "'khốn khó' chưa sát nghĩa với '艰涩' (trì trệ, khó khăn, nặng nề trong việc lưu chuyển), 'trúng đạo' lậm cấu trúc.",
+      "suggestion": "phát hiện chân khí vận hành đã trở nên trì trệ, chỉ cần sơ sẩy là trúng bẫy!"
+    },
+    "27": {
+      "issue": "'định thần độc' bị thiếu chữ '丹' (đan dược), 'không động tiếng' là văn phong cứng nhắc.",
+      "suggestion": "Hắn vẫn thản nhiên, lấy ra viên Định Thần Khử Độc Đan, làm dáng che mũi, ngậm vào miệng..."
+    },
+    "35": {
+      "issue": "'khoảng mười mấy tên trên Nhân Bảng' nghe rất thô và hiện đại.",
+      "suggestion": "trong đánh giá của Lục Phiến Môn thì thực lực có thể xếp tầm mười mấy hạng trên Nhân Bảng."
+    },
+    "42": {
+      "issue": "Dịch cụm '내伤的治愈' thành 'thương nội' chưa thuận tai tiếng Việt.",
+      "suggestion": "chữa lành nội thương"
+    },
+    "45": {
+      "issue": "Dịch nhầm '龙岩' (Long Nham) thành 'Long Thành', và '藕色长裙' (trường quần màu ngó sen) thành 'trường bào màu sen'.",
+      "suggestion": "Ngoại Cảnh phụ cận Long Nham đến giúp... váy dài màu ngó sen bay phất phơ"
+    },
+    "48": {
+      "issue": "Lỗi dịch: '高 cánh của đạo trái' (sai hoàn toàn), '九窍修为' dịch là 'chín khuyết' (Cửu Khiếu), '烈焰人魔' bị dịch sót thành 'Lửa Nhân Ma'.",
+      "suggestion": "Nàng ta cũng là cao thủ tả đạo, giỏi âm công và hạ độc... tu vi Cửu Khiếu... dẫu không bằng Liệt Diễm Nhân Ma và Thanh Tán Nhân"
+    },
+    "50": {
+      "issue": "Lỗi dịch '龙岩城内' thành 'thành Long Thành', '黄阶刺客与两名红阶刺客' dịch thành 'một tên ám sát Hoàng giai' (hoặc 'sát thủ Hoàng giai').",
+      "suggestion": "Hiện tại trong thành Long Nham đang loạn như ong mất chúa, một sát thủ Hoàng giai và hai sát thủ Hồng giai..."
+    },
+    "51": {
+      "issue": "Lỗi dịch '黄阶刺客' và '橙阶刺客', dịch '幕后僧人' thành 'Tỳ kheo ở phía sau' (trong ngữ cảnh này nên dịch là hòa thượng / tăng nhân sau màn).",
+      "suggestion": "Vậy mà có sát thủ Hoàng giai, điều này mạnh hơn nhiều so với sát thủ Cam giai mà Mạnh Kỳ nghĩ. Tăng nhân sau màn thật sự không chút nương tay..."
+    },
+    "54": {
+      "issue": "Dịch '幕后僧人' thành 'Tỳ kheo ở phía sau' cứng nhắc.",
+      "suggestion": "Chẳng lẽ tăng nhân sau màn có quan hệ mật thiết với “Thần Thoại”?"
+    },
+    "61": {
+      "issue": "Câu 'Vô phương' dịch sát nghĩa gốc nhưng trong văn cảnh võ hiệp tiếng Việt, 'Vô phương' thường mang nghĩa là không còn cách cứu vãn. Ở đây ý Mạnh Kỳ là 'Không sao đâu' hoặc 'Không trở ngại gì'.",
+      "suggestion": "“Không sao, giết các ngươi trước khi hắn đến là được!”"
+    },
+    "64": {
+      "issue": "Cụm 'lung lay lòng tin của chúng' nghe chưa được thuận tai và thuần Việt trong văn phong kiếm hiệp.",
+      "suggestion": "Tiếng quát như sấm sét của Mạnh Kỳ vang vọng xa xa, trước khi ra tay đã điểm thẳng vào sơ hở của ba tên địch, làm dao động tâm chí của chúng."
+    }
+  }
+}

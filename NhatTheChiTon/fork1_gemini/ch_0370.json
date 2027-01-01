@@ -1,0 +1,85 @@
+{
+  "id": 370,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Bích Huyên Nguyên Quân là nữ, nhưng bản dịch dùng đại từ 'hắn' để chỉ.; Lỗi chính tả tên nhân vật: Bích Huyên Nguyên Quân (chuẩn là Bích H霞 Nguyên Quân, ở đây tên Hán là 碧霞元君 -> Bích Hà Nguyên Quân).; “开辟” dịch là 'Khai Phái' là sai nghĩa (khai phá, mở ra trời đất).",
+      "suggestion": "Sửa 'Khai Phái' thành 'Khai Phá' hoặc 'Khai Thiên'."
+    },
+    "2": {
+      "issue": "Cụm 'hạ vô' là lỗi gõ phím/chính tả (nguyên tác: 陨落 - vẫn lạc / vẫn lạc, diệt vong).",
+      "suggestion": "Sửa 'hạ vô' thành 'vẫn lạc' hoặc '陨落'."
+    },
+    "5": {
+      "issue": "Lỗi tên nhân vật 'Bích Huyên Nguyên Quân'.",
+      "suggestion": "Sửa thành 'Bích Hà Nguyên Quân'."
+    },
+    "9": {
+      "issue": "Câu 'đồ vật này quá thú vị rồi!' dùng đại từ 'đồ vật' chỉ người là sai ngữ pháp tiếng Việt (hắn/gã/tên này).",
+      "suggestion": "Sửa thành 'tên này quá thú vị rồi!' hoặc 'gã này quá thú vị rồi!'."
+    },
+    "11": {
+      "issue": "Câu 'Đa số là mặt tối mấy days mà thôi' lủng củng và dùng từ không thuần Việt (mặt tối).",
+      "suggestion": "Sửa thành 'Cùng lắm là sắc mặt khó coi mấy ngày mà thôi'."
+    },
+    "13": {
+      "issue": "Từ 'thao phẫn' giữ nguyên dạng bính âm/Hán Việt không thoát ý, và vế sau 'dù sao trong đội của ta cũng là vai trò này' bị lủng củng.",
+      "suggestion": "Sửa 'thao phẫn' thành 'khiêu khích', sửa 'trong đội của ta cũng là vai trò này' thành 'trong đội của ta cũng gánh vác vai trò này'."
+    },
+    "16": {
+      "issue": "Cụm 'huy hoàng huy hoàng ngoài tủ' bị lặp từ và dịch lủng củng.",
+      "suggestion": "Sửa thành 'tầng hào quang huyền hoàng bên ngoài chiếc tủ'."
+    },
+    "17": {
+      "issue": "Ngọc giản dùng từ 'thanh' (lượng từ cho kiếm) là không phù hợp.",
+      "suggestion": "Sửa 'một thanh ngọc giản' thành 'một viên ngọc giản' hoặc 'một khối ngọc giản'."
+    },
+    "18": {
+      "issue": "Cụm 'Ngẫu nhiên nói' là dịch máy từ 随口说道 (tiện miệng nói / tùy tiện nói).",
+      "suggestion": "Sửa 'Ngẫu nhiên nói' thành 'tiện miệng nói'."
+    },
+    "21": {
+      "issue": "Tên nhân vật '碧霞元君' trong các chương trước dịch là Bích霞 Nguyên Quân hoặc Bích Hư Nguyên Quân không đồng nhất (ở đây dịch là Bích Hư, nhưng tiếng Trung là 碧霞 - Bích Hà).",
+      "suggestion": "Đổi Bích Hư Nguyên Quân thành Bích Hà Nguyên Quân cho chuẩn âm Hán Việt."
+    },
+    "23": {
+      "issue": "Lỗi đánh máy '首三印' (tam ấn đầu) dịch thành 'Tiết Thiên Như Lai' (sai cả tên '截天' - Tiệt Thiên).",
+      "suggestion": "Sửa 'Tiết Thiên Như Lai' thành 'Tiệt Thiên, Như Lai'."
+    },
+    "27": {
+      "issue": "Lỗi dịch '截天和如来' thành 'Tiết Thiên và Như Lai' và '神话的‘羲’' (Thần thoại 'Hy') dịch thành 'Thần thoại 'Hy'' cứng nhắc.",
+      "suggestion": "Sửa 'Tiết Thiên và Như Lai' thành 'Tiệt Thiên và Như Lai', xem lại cách xưng hô với tổ chức 'Thần thoại' (Thần Thoại 'Hi')."
+    },
+    "39": {
+      "issue": "Dấu phẩy bị nhầm lẫn thành dấu chấm trong chuỗi liệt kê kỹ năng.",
+      "suggestion": "Sửa dấu chấm thành dấu phẩy giữa ‘Bất Động Kim Liên’. ‘Hậu Thổ Tải Vật’ thành ‘Bất Động Kim Liên’, ‘Hậu Thổ Tải Vật’."
+    },
+    "40": {
+      "issue": "Bích Huyên Nguyên Quân là lỗi gõ sai tên nhân vật (Bích X霞 Nguyên Quân)",
+      "suggestion": "Bích Xỉa Nguyên Quân / Bích X霞 Nguyên Quân -> giữ nguyên Bích X霞 Nguyên Quân hoặc sửa thành Bích X霞 Nguyên Quân cho đúng từ điển (chú ý:碧霞元君 = Bích X霞 Nguyên Quân)"
+    },
+    "43": {
+      "issue": "Bích Huyên Nguyên Quân lặp lại lỗi tên nhân vật",
+      "suggestion": "Bích X霞 Nguyên Quân"
+    },
+    "50": {
+      "issue": "Câu văn tiếng Việt lủng củng, lặp từ 'một đóa kim liên'",
+      "suggestion": "tựa như một đóa kim liên đang từ từ nở rộ, hòa làm một thể với đại địa, hào quang vạn đạo, đã đỡ được một chưởng ấy."
+    },
+    "54": {
+      "issue": "Thiếu động từ 'Nhỏ' ở đầu câu",
+      "suggestion": "Nhỏ một giọt tinh huyết lên ‘Tiên Tích Khấu’ này"
+    },
+    "59": {
+      "issue": "Thứ tự từ tính từ/danh từ lậm cấu trúc Hán 'thủy hợp phục đạo袍'",
+      "suggestion": "đạo bào thủy hợp"
+    },
+    "64": {
+      "issue": "Dịch sai tên riêng '碧霞元君' thành 'Bích Hỷ Nguyên Quân' (đúng phải là Bích Hà Nguyên Quân).",
+      "suggestion": "“Đấu Mẫu Nguyên Quân.” Bích Hà Nguyên Quân truyền âm nhập mật giới thiệu một câu."
+    }
+  }
+}

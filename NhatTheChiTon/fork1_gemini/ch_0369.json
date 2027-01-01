@@ -1,0 +1,81 @@
+{
+  "id": 369,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "10": {
+      "issue": "Cụm từ 'trải nghiệm thân thiết' dịch từ '亲身经历' là không chính xác, gây cười.",
+      "suggestion": "Chính mình cũng từng có trải nghiệm thân thể (hoặc: tự mình từng trải qua)!"
+    },
+    "13": {
+      "issue": "Lỗi dịch từ '符篆法术': 'phù tráp pháp thuật' là sai nghĩa.",
+      "suggestion": "phù triện pháp thuật"
+    },
+    "15": {
+      "issue": "Tên nhân vật '碧霞元君' bị dịch thành 'Bích Hỷ Nguyên Quân' trong khi các đoạn khác dịch là Bích Hạ.; Lỗi ngữ pháp: 'thân của Đạo môn của Thanh Đế' nghe rất lủng củng.",
+      "suggestion": "Đạo Môn hóa thân của Thanh Đế"
+    },
+    "18": {
+      "issue": "Lỗi dịch từ '陨落': 'lạc xuống' không phù hợp với văn cảnh tu tiên.",
+      "suggestion": "tọa hóa / vẫn lạc"
+    },
+    "20": {
+      "issue": "Thiếu vắng một vế trong câu liệt kê '神道佛三界'",
+      "suggestion": "chẳng lẽ vị Đại Đế thân kiêm tam giới Thần, Đạo, Phật này vẫn còn sống?"
+    },
+    "21": {
+      "issue": "Dịch nhầm tên riêng Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "22": {
+      "issue": "Lỗi cụm từ 'diễn xuất một lưu'",
+      "suggestion": "Mạnh Kỳ ra vẻ diễn xuất hạng nhất, nhíu mày nói"
+    },
+    "24": {
+      "issue": "Dịch nhầm tên riêng Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "26": {
+      "issue": "Dịch sai trang phục '扇云冠' và '水合服'",
+      "suggestion": "Nếu không, ngươi đầu đội Phiến Vân Quán, mình mặc Thủy Hợp Phục, eo thắt đai lụa, chân đạp giày cỏ..."
+    },
+    "27": {
+      "issue": "Câu hỏi bị dịch thành câu trần thuật thiếu dấu hỏi ở bản gốc tiếng Trung nhưng ngữ cảnh là câu hỏi ngược",
+      "suggestion": "“Ta đã nói với ngươi rồi, danh hiệu này đã bị người khác chọn? Nếu ‘Thanh Nguyên Diệu Đạo Chân Quân’ không tu luyện Bát Cửu Huyền Công, chúng ta làm sao biết được năng lực mô phỏng của nó, mà cố ý tách ra một phần đường vận khí ngoài mặt cùng pháp môn ngưng tụ khí thế của công pháp để cho hắn luyện tập? Ngươi tưởng ta vô duyên vô cớ mà biết được pháp môn liên quan đến Phiên Thiên Ấn sao?” Bích Hà Nguyên Quân bất mãn nói."
+    },
+    "33": {
+      "issue": "Dịch nhầm tên riêng Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "36": {
+      "issue": "Dịch nhầm tên riêng Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "38": {
+      "issue": "Dịch nhầm tên riêng Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "40": {
+      "issue": "Tên riêng '碧霞元君' bị dịch thành 'Bích Huyên Nguyên Quân' thay vì 'Bích Hỏa Nguyên Quân' hoặc 'Bích Xá Nguyên Quân' (dù không khóa từ điển, nhưng trong các đoạn sau và bản dịch chung thường dùng Bích Xá Nguyên Quân). Kiểm tra lại bản dịch đang dùng lẫn lộn Bích Huyên.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "42": {
+      "issue": "Lặp lại lỗi dịch tên '碧霞元君' thành 'Bích Huyên Nguyên Quân'.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "43": {
+      "issue": "Lặp lại lỗi dịch tên '碧霞元君' thành 'Bích Huyên Nguyên Quân'.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "44": {
+      "issue": "Lặp lại lỗi dịch tên '碧霞元君' thành 'Bích Huyên Nguyên Quân'. Cụm 'thế thái hưng thịnh' nghe chưa mượt bằng 'cục diện hưng thịnh' hoặc 'cảnh tượng hưng thịnh'.",
+      "suggestion": "Bích Xá Nguyên Quân... cục diện hưng thịnh"
+    },
+    "48": {
+      "issue": "Cụm 'để làm che giấu' nghe lủng củng, thuần Việt hơn là 'để ngụy trang' hoặc 'để làm vỏ bọc'.",
+      "suggestion": "cho qua loa... để làm vỏ bọc che đậy."
+    }
+  }
+}

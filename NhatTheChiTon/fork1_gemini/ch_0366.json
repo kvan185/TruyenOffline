@@ -1,0 +1,61 @@
+{
+  "id": 366,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "3": {
+      "issue": "Dịch cụm từ '一人计短，众人计长' thành 'Kế hoạch của một người ngắn...' nghe rất văn cứng và lạ tai.",
+      "suggestion": "\"Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao\" hoặc dùng \"Ý kiến một người ngắn, mưu trí nhiều người dài, đúng hợp ý ta.\""
+    },
+    "4": {
+      "issue": "Bích Hào Nguyên Quân là lỗi dịch sai tên riêng (碧霞元君 -> Bích Xa Nguyên Quân hoặc giữ Hán Việt Bích Hà Nguyên Quân).",
+      "suggestion": "Bích Hà Nguyên Quân"
+    },
+    "6": {
+      "issue": "Cụm 'giao nhau bí mật' nghĩa tiếng Việt tối nghĩa và lậm cấu trúc.",
+      "suggestion": "trao đổi đáy lòng, thăm dò thực lực lẫn nhau"
+    },
+    "9": {
+      "issue": "Câu 'đặt dưới hòm kín, nên yếu ớt không được' văn phong lủng củng, tối nghĩa.",
+      "suggestion": "\"vì dù sao cũng dùng làm bài tẩy thông thường trong nhiệm vụ luân hồi, yếu quá thì không được.\""
+    },
+    "10": {
+      "issue": "'Sao mà dạy ta?' là cách dịch thô cứng từ '何以教我'.",
+      "suggestion": "\"Xin cao nhân chỉ giáo cho?\" hoặc \"Xin ngài chỉ điểm cho?\""
+    },
+    "17": {
+      "issue": "Dùng lẫn lộn ký tự chữ Hán giản thể (著) trong bản dịch tiếng Việt.",
+      "suggestion": "Triệu Hằng cân nhắc chọn thức nào."
+    },
+    "22": {
+      "issue": "Dịch sai tên thức kiếm pháp: ‘Hỏa Long Cửu Hạo Khởi Phong Vân’ (火龙九霄起风云), chữ '霄' (tiêu) bị dịch nhầm thành 'hạo'.",
+      "suggestion": "Đổi 'Hỏa Long Cửu Hạo Khởi Phong Vân' thành 'Hỏa Long Cửu Tiêu Khởi Phong Vân'."
+    },
+    "23": {
+      "issue": "Cụm 'bảo vật bí mật bảo thân' lậm cấu trúc Hán, 'vẻ mặt như bị thương' chưa chuẩn xác với '肉痛' (nhói lòng/xót ruột vì tốn tiền).",
+      "suggestion": "Sửa thành 'bảo vật phòng thân' và 'hơi lộ vẻ mặt xót ruột'."
+    },
+    "28": {
+      "issue": "Cụm 'ngụ ý mình hoàn toàn không suy đoán' và 'chia sẻ với giá ưu đãi' nghe hơi hiện đại, thô cứng.",
+      "suggestion": "Sửa thành 'ra hiệu bản thân hoàn toàn không để ý tới số Thiện Công còn lại của Triệu Hằng' và 'có thể chia lại cho ngươi với giá rẻ'."
+    },
+    "34": {
+      "issue": "Cụm 'Nếu nghiến răng gò bó' (咬牙凑一凑) dịch chưa thoát ý; 'vật hữu dụng' (有用物品) nên dịch là 'vật phẩm có ích'.",
+      "suggestion": "Sửa thành 'Nếu nghiến răng góp nhặt thêm' và 'dùng vật phẩm có ích để đổi cho Lục Đạo Luân Hồi Chi Chủ'."
+    },
+    "39": {
+      "issue": "Cụm 'truyền âm mật báo' (传音入密) dịch sai nghĩa thành mật báo, đúng ra phải là truyền âm nhập mật.",
+      "suggestion": "Sửa thành 'truyền âm nhập mật'."
+    },
+    "43": {
+      "issue": "Từ 'Muốn!' trong ngữ cảnh này hơi cụt và lậm convert, trong tiếng Việt nên dùng 'Đổi!' hoặc 'Cần!' theo đúng văn phong giao dịch.",
+      "suggestion": "Đổi!"
+    },
+    "50": {
+      "issue": "Tên nhân vật '血刀老祖' (Huyết Đao Lão Tổ) bị dịch sai thành 'Huyết Dao Lão Tổ'.",
+      "suggestion": "Huyết Đao Lão Tổ"
+    }
+  }
+}

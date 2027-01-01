@@ -1,0 +1,77 @@
+{
+  "id": 402,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 2,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm tên riêng '严冲' thành 'Nghiêm Chong'.",
+      "suggestion": "Đổi 'Nghiêm Chong' thành 'Nghiêm Trùng'."
+    },
+    "4": {
+      "issue": "Dịch nhầm tên riêng '严冲' thành 'Nghiêm Chong'.; Cụm từ 'hẻm vực cực lớn' và 'thăng tiến' dùng chưa mượt trong văn cảnh võ hiệp.",
+      "suggestion": "Sửa thành 'khoảng cách vô cùng to lớn' và 'hoàn mỹ thăng cấp'."
+    },
+    "17": {
+      "issue": "Dịch nhầm tên riêng '严冲' thành 'Nghiêm Chong'.",
+      "suggestion": "Đổi 'Nghiêm Chong' thành 'Nghiêm Trùng'."
+    },
+    "19": {
+      "issue": "Dịch nhầm tên riêng '严冲' thành 'Nghiêm Chong'.",
+      "suggestion": "Đổi 'Nghiêm Chong' thành 'Nghiêm Trùng'."
+    },
+    "20": {
+      "issue": "Dịch nhầm tên riêng '严冲' thành 'Nghiêm Chong'.",
+      "suggestion": "Đổi 'Nghiêm Chong' thành 'Nghiêm Trùng'."
+    },
+    "21": {
+      "issue": "Thiên về từ Hán Việt cứng trong ngữ cảnh võ hiệp (Pháp bất khinh truyền).",
+      "suggestion": "Sửa thành 'Pháp môn không thể truyền bừa!' hoặc 'Đại pháp không thể truyền nhẹ nhàng!'."
+    },
+    "22": {
+      "issue": "Dịch sai từ '九窍' (Cửu Khiếu) thành 'Cửu Khảo'.",
+      "suggestion": "Sửa 'Cửu Khảo' thành 'Cửu Khiếu'."
+    },
+    "28": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Dịch nhầm quan hệ nhân vật '七姨' (thất di - dì bảy) thành 'thất thúc' (chú bảy).; Dịch nhầm địa danh '郢城' (郢城 - Dĩnh Thành) thành 'Ỷ Thành'.",
+      "suggestion": "Sửa 'Ỷ Thành' thành 'Dĩnh Thành'."
+    },
+    "29": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Dịch nhầm tên riêng '严冲' thành 'Nghiêm Chong'.",
+      "suggestion": "Đổi 'Nghiêm Chong' thành 'Nghiêm Trùng'."
+    },
+    "41": {
+      "issue": "Câu văn bị lặp từ 'người' và cấu trúc dịch sát nghĩa đen (word-by-word) khiến câu bị cứng.",
+      "suggestion": "Trên đầu bên trái ngồi một nam một nữ. Nam tử ngũ quan thô kệch nhưng không khó coi, tuổi còn trẻ, thân hình cao lớn, cơ bắp căng đầy dưới lớp áo rộng rãi; nữ tử lông mày mảnh, mắt tinh, mặt trái xoan, môi anh đào, mang khí chất như nước."
+    },
+    "42": {
+      "issue": "Dịch sai nghĩa '家妹子汀' (em gái ta là Tử Tinh) và '七姑亲侄' (cháu ruột của cô bảy).",
+      "suggestion": "“Em gái ta, Tử Tinh.” Mễ Tử Kính giới thiệu cô gái kia trước, rồi chỉ vào nam tử thô kệch, “Bạch gia Bạch Văn Viễn, con trai đích xuất của gia chủ, cháu ruột của cô bảy ta.”"
+    },
+    "48": {
+      "issue": "Lỗi dịch '挂相' (tướng mạo giống nhau/có nét giống) và '郢城' (Thành Dĩnh).",
+      "suggestion": "Hóa ra là anh trai Triệu Lão Ngũ, thảo nào thấy quen mắt, trông có vài nét giống nhau... Mạnh Kỳ chợt tỉnh ngộ, nhưng kẻ này đến Thành Dĩnh làm gì?"
+    },
+    "50": {
+      "issue": "Dịch sai nghĩa '闻名不如见面' (trăm nghe không bằng một thấy).",
+      "suggestion": "Triệu Nghị xoay xoay chiếc nhẫn ngọc bích trên tay, đứng phắt dậy, mỉm cười ấm áp: “Nghe danh tiệc Hưng Vân đã lâu, cô không khỏi khao khát, nên xin phép rời kinh đô tới Thành Dĩnh. Hôm nay được gặp các vị hảo hán, quả là trăm nghe không bằng một thấy.”"
+    },
+    "51": {
+      "issue": "Dịch sai nghĩa '称孤道寡' (xưng vương xưng bá/tự xưng là cô, là quả).",
+      "suggestion": "Trước mặt ta mà tự xưng cô, quả... Triệu Lão Ngũ biết cách làm người hơn ngươi nhiều!"
+    },
+    "53": {
+      "issue": "Dịch sai nghĩa '礼贤下士' (lễ độ với người hiền tài).",
+      "suggestion": "Đối mặt với thái độ hạ mình cầu hiền của Triệu Nghị, Nghiêm Xung tỏ ra khá hài lòng, giữ vẻ khiêm nhường nói: “Không ngờ tiệc Hưng Vân lại thu hút được chân long.”"
+    },
+    "55": {
+      "issue": "Dịch sai nghĩa '浮夸' (phô trương/làm màu) và '一眼' (một cái).",
+      "suggestion": "Kẻ này còn làm màu hơn cả ta... Mạnh Kỳ khinh bỉ nhìn Sở Vân Vũ một cái, rõ ràng cảm nhận được đối phương đang diễn kịch."
+    },
+    "57": {
+      "issue": "Dịch sai nghĩa '观' (xem/dự).",
+      "suggestion": "“Tấn Vương đến dự tiệc Hưng Vân sao?” Sau khi hành lễ, Mạnh Kỳ thuận miệng hỏi."
+    }
+  }
+}

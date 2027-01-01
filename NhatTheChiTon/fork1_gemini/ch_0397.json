@@ -1,0 +1,53 @@
+{
+  "id": 397,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "31": {
+      "issue": "Dùng từ 'tiểu điếm' cho nhà gia đinh của trang viên là không phù hợp ngữ cảnh nhà hào môn.",
+      "suggestion": "tiểu nhân"
+    },
+    "36": {
+      "issue": "Dịch đảo trật tự 'khí kiếm' thành 'kiếm khí'.; Dịch '九窍' là 'chín lỗ', chưa chuẩn xác với thuật ngữ cảnh giới đã khóa.",
+      "suggestion": "Cửu Khiếu"
+    },
+    "44": {
+      "issue": "Từ 'bình phác' không phổ biến và không mượt trong ngữ cảnh văn học võ hiệp tiếng Việt.",
+      "suggestion": "Giản đơn, thẳng thắn, cảm giác của người đứng đầu Nhân Bảng bỗng nhiên dâng lên."
+    },
+    "47": {
+      "issue": "Dịch nhầm '狂刀你' (Cuồng Đao ngươi) thành 'Khuynh Đao' và nhầm biệt hiệu.",
+      "suggestion": "còn ngươi Cuồng Đao lại đường đường chính chính tới, khiến ta phải nhìn bằng con mắt khác, không hổ với danh hiệu 'Cuồng'."
+    },
+    "49": {
+      "issue": "Cụm 'chệch môi một chút' nghe rất lạ và cứng, 'thô thản' không đúng nghĩa.",
+      "suggestion": "Hà Cửu giật giật khóe miệng, vẻ hào hùng phóng khoáng bị phá hỏng đôi chút, nhưng ngay sau đó vỗ bàn cười lớn: “Thật sảng khoái, thật trực khoắt!”"
+    },
+    "53": {
+      "issue": "Nguyên tác '越湖' (Việt Hồ) bị dịch thành 'Vọng Hồ'.",
+      "suggestion": "Hà Cửu sắp xếp Mạnh Kỳ ở “Tàn Tuyết Lâu”, gần Việt Hồ, có thể thấy mặt hồ in bóng trăng, trời đất hai tầng, hai cõi nhân gian."
+    },
+    "56": {
+      "issue": "Cụm 'thay đổi vô danh' dịch sát chữ '莫名改变' (vô danh/không tên nghĩa là khó hiểu/không rõ nguyên nhân), nghe không xuôi.",
+      "suggestion": "chúng cũng có những thay đổi kỳ lạ, đang phát triển theo chiều hướng tốt."
+    },
+    "57": {
+      "issue": "Câu dịch 'sự gấp đôi mà công gấp đôi' bị lủng củng và sai cấu trúc, do dịch máy '事半功倍' (sự bán công bội).",
+      "suggestion": "Tất nhiên, quan trọng hơn cả là việc tu luyện sẽ đạt được kết quả gấp đôi với công sức bỏ ra một nửa."
+    },
+    "60": {
+      "issue": "Cụm '雪雪而下' trong ngữ cảnh nội công tu luyện không phải 'tuyết rơi lả tả' mà là tiếng dòng chảy xiết hoặc ào ạt.",
+      "suggestion": "tựa như đại giang cuồn cuộn, ào ào trào xuống."
+    },
+    "62": {
+      "issue": "Cụm '就可以只修了' dịch thoát nghĩa bị cụt và tối nghĩa.",
+      "suggestion": "tính toán tiến độ, đợi khi Kim Chung Tráo đả thông cửu khiếu, thất quan viên mãn, là có thể chuyên tâm tu luyện môn này."
+    },
+    "64": {
+      "issue": "Tên thành '郢城' ở câu [43] dịch là 'Ỷ Thành', sang câu [64] lại dịch thành 'Doanh Thành' là không nhất quán.",
+      "suggestion": "Ở lại Hưng Vân Trang một ngày, Vương Tải đích thân đến đón Mạnh Kỳ, võ sự được định sẵn ở Ỷ Thành đã bắt đầu."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 379,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Thần Tiêu Mao Pháp",
+      "suggestion": "Thần Tiêu Mâu Pháp"
+    },
+    "3": {
+      "issue": "Xương Nguyệt chi Hương",
+      "suggestion": "Nguyệt Chi Hương"
+    },
+    "7": {
+      "issue": "Thần Tòe",
+      "suggestion": "Thần Đà"
+    },
+    "11": {
+      "issue": "Thần Tòe Sa Ngoại",
+      "suggestion": "Tái Ngoại Thần Đà"
+    },
+    "20": {
+      "issue": "Dịch nhầm từ '外景' thành 'ngoại cảnh', đây là danh giới tu luyện 'Ngoại Cảnh' đã khóa trong từ điển, bên cạnh đó 'tươi tản' là lỗi chính tả (tươi tắn).",
+      "suggestion": "Khi thấy hắn tiêu sái tự tại, tự tin tràn đầy, Hoàng Phủ Phi cũng như bị lây nhiễm, đầy ắp tự tin, như thể Ngoại Cảnh của Long Đàm Hổ Huyệt chẳng qua cũng chỉ thế thôi."
+    },
+    "24": {
+      "issue": "Từ '丝绛' dịch là 'đai lụa đỏ' chưa chuẩn xác (绛 là màu đỏ sậm/đỏ tía), và 'nói các hạ ra trận thách thức bần đạo' lậm cấu trúc Hán.",
+      "suggestion": "Kẽo kẹt một tiếng, cửa gỗ mở ra, Mạnh Kỳ mặc thủy hợp phục, thắt đai lụa thâm, đi giày gai bước ra trước, chắp tay hành lễ: 'Văn thí chủ, Hoàng Phủ tiểu thư đã đổi ý, không cần các ngươi khiêu chiến bần đạo nữa, nhưng hôn nhân đại sự, lẽ nào lại không có đạo lý cáo tế tổ tông? Nếu ngươi thành tâm, hãy cùng nàng đến từ đường tổ tông nhà Hoàng Phủ tế bái một phen trước đã.'"
+    },
+    "25": {
+      "issue": "Cụm từ 'quy ninh' và 'làm trước, hơi chút làm mất mặt' đọc rất cứng và lậm văn phong dịch máy.",
+      "suggestion": "Nghe xong lời này, Văn Hoành Thủy lập tức thở phào nhẹ nhõm, so với việc đánh bại Thanh Nguyên đạo trưởng thâm bất khả trắc, việc tế bái tổ tông nhà Hoàng Phủ thực sự chẳng tính là khó khăn gì. Theo thường lệ, đợi sau khi thành thân, lúc về thăm nhà mẹ đẻ cũng sẽ đến cáo tế, bây giờ chỉ là tiến hành sớm hơn một chút để hơi vớt vát thể diện của kẻ thắng cuộc."
+    },
+    "26": {
+      "issue": "Cụm từ 'phạm chúng nộ' dịch thành 'phạm chúng nộ' nghe lọt cấu trúc Hán không thuần Việt.",
+      "suggestion": "Về điểm này, bản thân hắn và phụ thân sẽ không để ý, chỉ cần đạt được thực chất bên trong, lại không đến mức khiến Nguyệt Chi Hương chọc giận cả quần hùng, thì vạn sự đều dễ nói."
+    },
+    "30": {
+      "issue": "Cụm từ 'nhà thường', 'Thần Tiêu Mao Pháp' và 'ngoại ý chi hỉ' chưa mượt mà, từ 'Mao Pháp' (矛法) tương ứng với thương pháp/mâu pháp.",
+      "suggestion": "Hoàng Phủ Phi không hề che khăn voan đỏ như tân nương nhà bình thường, gương mặt kiều diễm cùng cách trang điểm tinh tế khiến nội tâm Văn Hoành Thủy nóng lên, hài lòng gật đầu. Dù mục tiêu chính là Ngũ Lôi Chân Quyết và Thần Tiêu Mâu Pháp, là thôn tính Tụ Thần Trang, nhưng thê tử nhà mình xuất sắc cũng coi như niềm vui bất ngờ."
+    },
+    "35": {
+      "issue": "Cụm từ 'theo lệ trước' dịch chưa thoát nghĩa của '按照之前的惯例'.",
+      "suggestion": "Đoạn hành lang cuối cùng không dài nhưng khá quanh co, hai bên đều là hồ sen. Khi đi đến một khúc cua, Thanh Huyết Long Vương theo lệ cũ bước lên phía trước một chút để phòng ngừa mai phục và đột kích, còn Xích Mày Dao Vương thì hộ vệ bên cạnh Văn Hoành Thủy."
+    },
+    "61": {
+      "issue": "Cấp trí là từ Hán Việt cứng nhắc, không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Thời gian cấp bách, hắn nào có sự thông minh ứng biến kịp thời để nghĩ ra kế hoạch chu toàn, đành phải “làm liều” như vậy."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 348,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'gai góc đâm vào lưng' dịch thô, không tự nhiên cho thành ngữ '芒刺在背' (như có gai đâm sau lưng).",
+      "suggestion": "như có gai đâm sau lưng."
+    },
+    "6": {
+      "issue": "Dịch nhầm '死无葬僧地' (chết không có đất chôn thân) thành 'chết không có chỗ chôn' với từ '僧' (tăng, thầy tu).",
+      "suggestion": "chết không có đất chôn thân."
+    },
+    "12": {
+      "issue": "Lỗi đánh máy/chính tả: 'khí luồng đột ngột' và '帖著' (dính sát/áp sát).",
+      "suggestion": "luồng khí đột ngột... dính chặt vào da lan tỏa."
+    },
+    "24": {
+      "issue": "Câu 'bỗng nhiên. Toàn thân hắn...' bị ngắt quãng dấu chấm sai ngữ pháp.",
+      "suggestion": "bỗng nhiên, toàn thân hắn đỏ rực bốc hơi..."
+    },
+    "25": {
+      "issue": "Từ '展开一切' dịch thành 'xé toạc mọi thứ' chưa chuẩn xác bằng 'khai triển/bao trùm mọi thứ', và lỗi chính tả 'chưởng phải' ở vế trước nhưng đoạn sau lặp từ.",
+      "suggestion": "dường như có thể ăn mòn vạn vật, khai triển mọi thứ."
+    },
+    "28": {
+      "issue": "Lỗi chính tả 'sẽ尚剧毒' dịch lướt thành 'e rằng còn mang theo kịch độc' nhưng từ 'sử dụng/vương' bị dịch sai thành 'sản/sáng/s尚'.",
+      "suggestion": "e rằng còn dính kịch độc."
+    },
+    "38": {
+      "issue": "Cụm 'tâm quyết tử' Hán Việt ngược và chưa thuận tai.",
+      "suggestion": "đã ôm lòng quyết tử,"
+    },
+    "39": {
+      "issue": "玉镯 là vòng ngọc, dịch thành 'ngọc chùy' (cái chùy ngọc) là sai nghĩa hoàn toàn.",
+      "suggestion": "chiếc vòng ngọc trong suốt trên tay trái của Đồng Dao"
+    },
+    "48": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('Đồng phu nhân họ trước' nghe không tự nhiên và lộn xộn trong ngữ cảnh võ hiệp).",
+      "suggestion": "Bách Trượng tiền bối, ngài hãy đi cứu Đồng phu nhân trước, nơi này giao cho vãn bối..."
+    },
+    "50": {
+      "issue": "Lỗi chính tả ('khí định thần xỉu') và lỗi đại từ xưng hô ('ta, ngươi?' bị lậm convert).",
+      "suggestion": "Triệu Hằng khí định thần nhàn, cười một tiếng: “Tiền bối có lẽ đã quên nguồn gốc biệt danh của vãn bối rồi chứ?”"
+    },
+    "54": {
+      "issue": "Dịch sai tên nhạc cụ ('栖凤琴' - Thê Phượng Cầm lại dịch thành 'đàn Phong Hạc', đồng thời '插在原地' là cắm ở tại chỗ chứ không phải chôn sâu trong đất).",
+      "suggestion": "Giang Chỉ Vi ôm kiếm đứng ngoài đống đổ nát, như một thanh bảo kiếm cắm thẳng tại chỗ; Nguyễn Ngọc Thư khoanh chân ngồi dưới chân tường, hai tay lơ lửng đặt trên Thê Phượng Cầm, như đang ủ cảm xúc, lại như đang nhắm mắt nghỉ ngơi."
+    },
+    "56": {
+      "issue": "Lỗi dấu câu trong tiếng Việt ('họ hoặc佝偻。或残缺').",
+      "suggestion": "Đúng lúc này, từng bóng người áp sát, chúng hoặc còng lưng, hoặc tàn phế, tư thái khác nhau..."
+    },
+    "58": {
+      "issue": "Dịch sai tên đàn ('栖凤琴' - Thê Phượng Cầm bị dịch thành 'tỳ phong cầm').",
+      "suggestion": "“Chỉ Vi tỷ tỷ, ta canh giữ ở đây, phòng khi ma vật xông vào, tỷ đi hỗ trợ bọn họ đi.” Nguyễn Ngọc Thư lại đặt tay lên Thê Phượng Cầm."
+    },
+    "59": {
+      "issue": "Dịch lủng củng và Hán Việt nặng nề ('较弱' dịch là 'kẻ địch yếu kém khắp nơi' là chưa chuẩn, '较弱敌人' là địch thủ tương đối yếu).",
+      "suggestion": "Giang Chỉ Vi hiểu rằng để đối phó với đám tiểu tốt số lượng lớn nhưng thực lực tương đối yếu, Nguyễn Ngọc Thư có ưu thế hơn mình..."
+    }
+  }
+}

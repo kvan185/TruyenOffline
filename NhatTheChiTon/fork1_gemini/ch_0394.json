@@ -1,0 +1,45 @@
+{
+  "id": 394,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi gõ phì từ \"khí khí\" và \"lâm sàng\"",
+      "suggestion": "Đổi \"khí khí của Vua Sói dẫn dắt lên tinh thần, mới lâm sàng đạt được\" thành \"khí cơ của Lang Vương dẫn dắt tinh thần thăng hoa, mới miễn cưỡng đạt được\""
+    },
+    "16": {
+      "issue": "Dùng từ chưa mượt, ngắt câu cụt lủn do dịch sát",
+      "suggestion": "Đổi \"tay hữu nâng lên. Ngón tay mở rộng, dùng lực nặng nề như muốn đè sập bầu trời, đập vào Vua Sói\" thành \"giơ tay phải lên, năm ngón tay xòe ra, mang theo thế nặng ngàn quân đè sập bầu trời, vỗ về phía Lang Vương\""
+    },
+    "30": {
+      "issue": "Dịch sai tên riêng địa danh \"郢城\" (Dĩnh Thành)",
+      "suggestion": "Đổi \"Kinh Thành\" thành \"Dĩnh Thành\""
+    },
+    "41": {
+      "issue": "Dịch nhầm '郢城' thành 'Vĩnh Thành', đúng ra phải là Anh Thành (như các câu 69, 74).",
+      "suggestion": "Đổi 'Vĩnh Thành' thành 'Anh Thành'."
+    },
+    "50": {
+      "issue": "Dịch thoát ý '有自知之明' thành 'có tự tri' nghe lủng củng và cụt lủn.",
+      "suggestion": "Sửa thành 'biết lượng sức mình' hoặc 'có tự lượng sức mình'."
+    },
+    "56": {
+      "issue": "Lỗi đánh máy trong bản dịch: 'Thiên Tru Tru' thừa chữ.",
+      "suggestion": "Sửa thành 'Thiên Tr诛斧' hoặc 'Thiên Trụ Phủ' (tùy theo từ điển, nhưng ở đây có thể dịch thoáng là 'Thiên Tr诛 Phủ' hoặc 'Thiên Trụ Phủ', lưu ý từ gốc là 天诛斧 - Thiên Tr诛 Phủ hoặc Thiên Tru Phủ)."
+    },
+    "57": {
+      "issue": "Lỗi đánh máy tương tự câu 56: 'Thiên Tru Tru'.",
+      "suggestion": "Sửa thành 'Thiên Tru Phủ'."
+    },
+    "63": {
+      "issue": "Dịch thừa chữ 'lại' trong 'hoặc lại để lại tin tức'.",
+      "suggestion": "Sửa thành 'hoặc để lại tin tức'."
+    },
+    "65": {
+      "issue": "Dịch 'sụp đổ' cho '陨落' (vận lạc/tử trận/mất mạng) ở ngữ cảnh người là không phù hợp.",
+      "suggestion": "Sửa thành 'mất mạng' hoặc 'tử trận'."
+    }
+  }
+}

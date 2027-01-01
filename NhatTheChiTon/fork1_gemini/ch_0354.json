@@ -1,0 +1,81 @@
+{
+  "id": 354,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tên nhân vật: 碧霞元君 (Bích Xá Nguyên Quân) bị dịch thành Bích Hào.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "11": {
+      "issue": "Dịch sai tên nhân vật: 碧霞元君 (Bích Xá Nguyên Quân) bị dịch thành Bích Hào.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "12": {
+      "issue": "Dịch sai tên nhân vật: 碧霞元君 (Bích Xá Nguyên Quân) bị dịch thành Bích Hào.",
+      "suggestion": "Bích Xá Nguyên Quân"
+    },
+    "14": {
+      "issue": "Dịch sai nghĩa: ‘唯我独尊’ ở đây chương này đã được dịch đúng là 'Vô Ngã Độc Tôn' ở đoạn trên, nhưng xuống dưới lại dịch thành 'Vô Ngã Độc Tôn' không khớp với chữ '唯' (Duy). Tuy nhiên, tên thức này thường dịch là 'Duy Ngã Độc Tôn' hoặc giữ nguyên theo bản dịch trước đó.",
+      "suggestion": "Duy Ngã Độc Tôn"
+    },
+    "21": {
+      "issue": "Dịch sai cụm '一拍两散' (lưỡng bại俱伤, tan thành mây khói, hoặc hai bên cùng chết). 'Một phát lưỡng tán' là dịch máy thô, tối nghĩa.",
+      "suggestion": "phòng khi đối phương liều mạng cá chết lưới rách."
+    },
+    "23": {
+      "issue": "Dịch sai đoạn '羲一时半会儿得绊在那边' (Hy Nhất chốc lát nữa sẽ bị vướng ở đó). 'Hy Nhất nhất thời rảnh rỗi' là sai nghĩa hoàn toàn với 'nhất thời rảnh rỗi'.",
+      "suggestion": "Hy Nhất trong chốc lát sẽ bị mắc kẹt ở đó."
+    },
+    "25": {
+      "issue": "Dịch sai '胖头鱼奔波儿灞' (Bôn Ba Nhi Bá cá đầu to). Chữ 'cá' bị mất, và 'đầu to béo' chưa chuẩn bằng 'Bôn Ba Nhi Bá cá đầu to'.",
+      "suggestion": "tuyệt đối không phải loại hàng ba vô dụng như Bôn Ba Nhi Bá cá đầu to,"
+    },
+    "26": {
+      "issue": "Dịch nhầm '琴心' (Cầm Tâm) thành 'Tâm Khuyết', và '奔波儿灞' (Bôn Ba Nhi Bá) thành 'Bồn Bô Nhân Ba'.; Cụm 'ta cùng các người' nghe cứng và lậm văn phong Trung.",
+      "suggestion": "bọn ta cũng mang sức sát thương..."
+    },
+    "27": {
+      "issue": "Lỗi lặp từ và thiếu từ 'đánh không lại hắn' -> 'đánh cũng không đánh nổi hắn'.",
+      "suggestion": "nói không chừng ngay cả đánh cũng chẳng đánh được hắn,"
+    },
+    "30": {
+      "issue": "Dịch thô cụm '肉身硬功' (ngoãnh công nhục thân / ngoại công luyện thể) và '肤成淡金' (da hóa sắc vàng nhạt).",
+      "suggestion": "tương tự như Kim Chung Tráo và các môn ngạnh công nhục thân, mà tuyệt học có đặc điểm da dẻ hóa sắc vàng nhạt cũng không phải không có,"
+    },
+    "35": {
+      "issue": "Dịch cứng '表面运气路线' (đường vận khí trên bề mặt / quỹ đạo vận chuyển chân khí ngoài bề mặt).",
+      "suggestion": "ta sẽ truyền cho ngươi quỹ đạo vận chuyển chân khí ngoài bề mặt và pháp môn ngưng tụ khí thế của ‘Phiên Thiên Ấn’ do Quảng Thành Thiên Tôn sáng tạo."
+    },
+    "38": {
+      "issue": "Lỗi đánh máy 'Phản Thiên Ấn' trong khi đoạn trên đã dịch đúng là 'Phiên Thiên Ấn', và 'thảo pháp' là sai chính tả của 'chưởng pháp'.",
+      "suggestion": "“Phiên Thiên Ấn” vốn không chỉ là pháp bảo, mà còn là chưởng pháp..."
+    },
+    "40": {
+      "issue": "Cụm 'công đức thiện công' lặp nghĩa và dịch sai từ '善功'.; Cụm 'các tiên tích' (仙迹 - Tiên Tích) là tên tổ chức, dịch lỏng lẻo và thừa chữ.",
+      "suggestion": "Tiên Tích chúng ta"
+    },
+    "41": {
+      "issue": "Từ 'mới lên ngôi' không phù hợp với ngữ cảnh tu tiên/cường giả giang hồ.",
+      "suggestion": "mới gia nhập"
+    },
+    "42": {
+      "issue": "Đoạn 'ta sẽ ngay lập tức vào Ma Giới, chúng ta...' bị nhảy đại từ nhân xưng (tôi/chúng ta) và dịch sai 'nổ trong nội để phá đoạn đường'.",
+      "suggestion": "chúng ta lập tức vào Ma Giới, chia nhau tiêu diệt các đại ma cường đại, gom đủ Ma Tinh, sau đó các ngươi từ bên trong đánh sụp thông đạo, cô lập trong ngoài..."
+    },
+    "44": {
+      "issue": "Cụm 'lật miệng' nghe không tự nhiên bằng 'diệt khẩu' hoặc 'lật lọng'.",
+      "suggestion": "giết người diệt khẩu"
+    },
+    "45": {
+      "issue": "Lỗi nhảy đại từ nhân xưng 'ta và các người' trong khi bản gốc là 'chính mình' (bọn họ).",
+      "suggestion": "các ngươi không đủ Thiện Công để đổi."
+    },
+    "46": {
+      "issue": "Dịch sai '极天殿' thành Cực Thiên Đình, và '道契约' thành Đạo Hợp Đồng.",
+      "suggestion": "trở về Cực Thiên Điện... ta có một Đạo Khế trên người"
+    }
+  }
+}

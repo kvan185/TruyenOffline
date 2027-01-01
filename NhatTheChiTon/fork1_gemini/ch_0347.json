@@ -1,0 +1,85 @@
+{
+  "id": 347,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'Cửu Kháo' là sai chính tả, nguyên tác là Cửu Khiếu (九窍).",
+      "suggestion": "chưa đầy Cửu Khiếu"
+    },
+    "5": {
+      "issue": "Lỗi dịch cụm từ '不卑不亢' (bất ti bất kháng), nghĩa là đúng mực, không luồn cúi cũng không kiêu ngạo.",
+      "suggestion": "Mạnh Kỳ và những người khác hành lễ một cái rất đúng mực..."
+    },
+    "6": {
+      "issue": "Dùng từ 'Cửu Kháo' là sai chính tả, nguyên tác là Cửu Khiếu (九窍).",
+      "suggestion": "chưa đầy Cửu Khiếu"
+    },
+    "12": {
+      "issue": "Lỗi dịch '气机牵引' (khí cơ khiên dẫn), và 'ngươi' (ngôi thứ hai không phù hợp văn cảnh miêu tả khách quan).",
+      "suggestion": "trước chỉ có khí cơ牽引. Khi sức mạnh lên tới đỉnh cao, mới có thể gây ra biến đổi thiên tượng cục bộ, còn phía sau như hòa hợp với thiên địa. Mỗi cử chỉ đều gần gũi với một nhịp điệu nào đó, muốn kích hoạt giao cảm thiên nhân là có thể kích hoạt."
+    },
+    "20": {
+      "issue": "Câu ‘khí thế bức người của... quả là đáng gờm’ làm lệch nghĩa ‘仅仅是气势逼人’ (chỉ là khí thế bức người, chưa đủ thực chất).",
+      "suggestion": "Khí thế bức người của ‘Đao Trấn Bát Phương’ trước mắt quả thực rất bức người. Nhưng cũng chỉ là khí thế bức người mà thôi."
+    },
+    "22": {
+      "issue": "‘quây mắt quanh’ là cụm từ sai chính tả và cấu trúc tiếng Việt. ‘một thanh dao’ lọt chữ dao (đao).",
+      "suggestion": "Mạnh Kỳ đảo mắt nhìn quanh, thái độ thư thái cười nói: “Tại hạ tài múa rìu qua mắt thợ, khiến các vị hảo hán chê cười, nơi này có một đao, xin các vị thưởng thức.”"
+    },
+    "24": {
+      "issue": "Lặp cụm từ ‘lưng đeo’ (lưng đeo trường kiếm, lưng đeo bảo đao).",
+      "suggestion": "“Xin các vị hãy thưởng thức.” Mạnh Kỳ thanh bào khẽ động, lưng đeo trường kiếm, hông giắt bảo đao, ung dung chắp tay sau lưng."
+    },
+    "30": {
+      "issue": "‘Sư phụ Tô’ dịch sai từ ‘苏施主’ (Tô thí chủ).",
+      "suggestion": "Tô thí chủ, e rằng ngươi phù hợp với hai chữ Lôi Tích hơn phu nhân Đồng."
+    },
+    "34": {
+      "issue": "‘ba tên ma đầu thân thiện khác’ dịch sai từ ‘交好魔头’ (ma đầu có quan hệ tốt / giao hảo với nhau).",
+      "suggestion": "Bách Trượng Đạo Nhân cũng giới thiệu ‘Lôi Tích Kiếm Tiên’ và ‘Bát Chỉ Thần Chưởng’ cho Mạnh Kỳ và mọi người, cuối cùng nói: “Thời gian cấp bách, chúng ta đừng hàn huyên nữa, lão đạo xin lược thuật tình hình của Tứ Ma, lần này kẻ dò ra tung tích ‘Trấn Vận Đỉnh’ là Thiết Ma, hắn vì muốn lập công nên không báo cáo lên Cực Thiên Chân魔, mà bí mật mời ba tên ma đầu có giao hảo với mình cùng liên thủ, lần lượt là Thi Ma, Hỏa Ma và Binh Ma.”"
+    },
+    "35": {
+      "issue": "‘tiện tay gọi theo đặc điểm’ dịch cứng, ‘giang hồ nhân sĩ’ lạm dụng từ Hán Việt.",
+      "suggestion": "Thất Đại Ma Tướng trước khi bị ma khí quán thể đều có danh hiệu và tên tuổi riêng, nhưng nay đều trở thành tồn tại nửa người nửa ma, người trên giang hồ đơn giản gọi theo đặc điểm cho đỡ phiền phức."
+    },
+    "39": {
+      "issue": "‘năm sinh lực quân’ sai trật tự từ và Hán Việt lạm dụng.",
+      "suggestion": "Trước đó chỉ có ba người, chia ra canh giữ tỏ ra vô cùng thiếu thốn và cực kỳ nguy hiểm, nay bỗng nhiên thêm năm người mới đầy sức sống, Bách Trượng Đạo Nhân không khỏi thở phào nhẹ nhõm."
+    },
+    "45": {
+      "issue": "Tên nhân vật Đồng Diệu chưa chuẩn, nguyên tác là 童瑶 (Đồng Dao).",
+      "suggestion": "Hắn đặt Đồng Dao và Tổ Văn Trung lại với nhau..."
+    },
+    "47": {
+      "issue": "Cụm từ \"hơn người đạo sư đã rõ\" lậm cấu trúc và sai nghĩa của \"比老道清楚\" (rõ hơn lão đạo).",
+      "suggestion": "“Bốn vị là bằng hữu, cách phối hợp ra sao hẳn rõ hơn lão đạo, các ngươi tự quyết định đi.”"
+    },
+    "48": {
+      "issue": "Cụm từ \"truyền âm vào mật giao tiếp vài hơi, vang lên\" lủng củng, lậm convert.",
+      "suggestion": "Mạnh Kỳ truyền âm bàn bạc với Giang Chỉ Vi và những người khác vài câu, rồi cất giọng nói:"
+    },
+    "50": {
+      "issue": "Từ \"tận cùng\" chưa chính xác bằng \"đến rìa/ mép\", \"mặt chính\" nên dịch là \"chính diện\".",
+      "suggestion": "Mạnh Kỳ đi tới mép khu vực, quan sát địa hình xung quanh, chỉ tay về phía không xa nói: “Nơi đó giáp với rừng núi, e rằng có ma đầu vòng tới. Tề sư huynh, chi bằng ngươi canh giữ chính diện, ta canh giữ bên đó, hai bên ỷ giم nhau, lúc nào cũng có thể tiếp ứng."
+    },
+    "52": {
+      "issue": "Tên phái \"Bội Lôi Kiếm Tiên\" sai âm Hán Việt của chữ 霹雳 (Phích Lịch).",
+      "suggestion": "Phía sau họ, hơn mười đệ tử của “Phích Lịch Kiếm Tiên” tiến vào khu vực này..."
+    },
+    "53": {
+      "issue": "Động từ \"quan sát... âm thanh\" là lỗi dùng từ sai ngữ pháp.",
+      "suggestion": "Thiếu nữ mặc váy màu nhạt Hoàng Đại lén lút nhìn về phía Mạnh Kỳ và Tề Chính Ngôn, thì thầm hỏi đồng bạn."
+    },
+    "58": {
+      "issue": "Từ \"hư không\" chưa lột tả hết ý \"không linh/ thanh tịnh tự nhiên\" của tu đạo.",
+      "suggestion": "...đôi mắt nửa mở nửa khép, khí chất bỗng trở nên trầm ổn mà u tịch, như có như không."
+    },
+    "63": {
+      "issue": "Dùng đại từ 'chúng' cho Hoàng Đại và Phạn Vũ là không tự nhiên trong văn phong võ hiệp, nên dùng 'hai nàng'.",
+      "suggestion": "Đúng lúc ấy, hai nàng nghe thấy một tiếng đao ngâm, du dương tựa như thanh âm của rồng, bèn kinh ngạc quay đầu lại, chỉ thấy vị thiếu hiệp áo xanh phong thái ung dung, thanh trường đao trên đầu gối khẽ nhảy lên, tựa như đang cảnh báo."
+    }
+  }
+}

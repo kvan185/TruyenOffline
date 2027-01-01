@@ -1,0 +1,81 @@
+{
+  "id": 401,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 2,
+  "flagged_count": 18,
+  "flagged": {
+    "20": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Dịch nhầm tên nhân vật '严冲' (Nghiêm Xung) thành 'Ngươi' và 'Nghiêm Chong'.",
+      "suggestion": "Nghiêm Xung không nói gì, dùng hành động để đáp lại, tay xách trường đao."
+    },
+    "28": {
+      "issue": "Lỗi chính tả tên nhân vật: 'Nghiêm Chong'.",
+      "suggestion": "Nghiêm Xung"
+    },
+    "34": {
+      "issue": "Lỗi chính tả tên nhân vật: 'Nghiêm Chong'.",
+      "suggestion": "Nghiêm Xung"
+    },
+    "41": {
+      "issue": "Lặp từ 'rền vang rền'",
+      "suggestion": "sấm rền vang, mưa rơi khắp trường thao"
+    },
+    "43": {
+      "issue": "Lỗi gõ phìa 'khí khí'",
+      "suggestion": "khí cơ"
+    },
+    "44": {
+      "issue": "Dùng từ 'đá' lặp và lạm dụng cấu trúc Hán 'cầm gậy đá, đá là có thể'",
+      "suggestion": "chỉ cần cầm gậy đá là có thể đập chết yêu thú hung mãnh"
+    },
+    "45": {
+      "issue": "Dịch '败像' thành 'bại tướng' chưa chuẩn xác bằng 'thế bại'",
+      "suggestion": "Nghiêm Xung tuy chưa lộ thế bại"
+    },
+    "48": {
+      "issue": "Cụm 'ngày nay làm một việc thiện' chưa mượt văn phong võ hiệp",
+      "suggestion": "coi như hôm nay làm việc thiện vậy"
+    },
+    "49": {
+      "issue": "Từ 'Chanh' là phiên âm tiếng kêu chưa thuần Việt bằng 'Keng'",
+      "suggestion": "Keng, trường đao rút ra"
+    },
+    "52": {
+      "issue": "Lỗi dịch nghĩa '挟山超海' (mang theo uy thế dời non lấp biển) thành 'kẹp núi vượt biển'",
+      "suggestion": "trường đao mang theo thế dời non lấp biển, cương mãnh nặng nề chém xuống đầu Bạch Thất Cô."
+    },
+    "55": {
+      "issue": "Lặp từ 'chém xuống/chuyển xuống' và dịch '海啸' thành 'thủy triều' chưa tới nghĩa hải tiếu/sóng thần",
+      "suggestion": "Trường đao của hắn từ dưới hất lên rồi bổ xuống, đao thế cuồn cuộn, đao ý bàng bạc, tựa như sóng thần xé trời nứt đất bùng nổ."
+    },
+    "57": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Cụm 'đồng thời bị địch' là lối dịch sát thô từ Hán ngữ",
+      "suggestion": "Bạch Thất Cô chịu đòn giáp công, tình thế nguy cấp."
+    },
+    "58": {
+      "issue": "Lỗi chính tả '练成' (luyện thành -> liên thành) và '一前' (một trước -> một sau)",
+      "suggestion": "đôi chân dường như đã liền làm một thể với đại địa, đôi quyền một trước một sau, hoang dã trầm trọng."
+    },
+    "59": {
+      "issue": "Lỗi gõ dấu '正著' thành 'chính diện'",
+      "suggestion": "Hai quyền và hai đao va chạm chính diện, điện chớp bắn tung tóe..."
+    },
+    "60": {
+      "issue": "Lọt tiếng Anh 'hắc hole' vào bản dịch",
+      "suggestion": "tựa như một hắc động ngưng kết."
+    },
+    "64": {
+      "issue": "Lỗi lặp từ 'ta ta'",
+      "suggestion": "“Thất di của ta tính tình chính là như vậy..."
+    },
+    "65": {
+      "issue": "Lỗi gõ tên riêng 'Nghiêm Chong'",
+      "suggestion": "Mạnh Kỳ và Nghiêm Xung nhìn nhau"
+    }
+  }
+}

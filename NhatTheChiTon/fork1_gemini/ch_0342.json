@@ -1,0 +1,49 @@
+{
+  "id": 342,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'nhất trần bất nhiễm' (nhất trần bất nhiễm / không vướng một hạt bụi) bị dịch nhầm thành 'nhất trần bất nhiễm' (giữ nguyên âm Hán Việt nhưng nghĩa gốc tiếng Trung 一尘不染 là 'không vướng bụi trần', 'tấm áo cà sa xám xịt cũng toát lên vẻ thanh tịnh, không vướng bụi trần').",
+      "suggestion": "tỏa ra khí chất thanh tịnh, không vướng bụi trần"
+    },
+    "14": {
+      "issue": "Tên chiêu thức '拈花指' đã bị gõ sai chính tả thành 'Niệm Hoa Chỉ' thay vì 'Niêm Hoa Chỉ'.; Lọt tiếng Anh 'top ba' trong văn phong võ hiệp.",
+      "suggestion": "hàng đầu"
+    },
+    "18": {
+      "issue": "Câu 'Trận chiến ở Long Tây còn nhiều' tối nghĩa và lậm cấu trúc Hán (陇西战尤还多).; Cụm 'đao thí các anh hùng ở Nghiệp Đô' chưa chuẩn văn phong, '刀试邺都群雄' là đao thử thách/chém quần hùng Nghiệp Đô.; Cụm 'phố trường xuyên' bị viết thường và dịch thoát ý chưa chuẩn tên địa danh/đường phố (长川街头).",
+      "suggestion": "phố Trường Xuyên"
+    },
+    "19": {
+      "issue": "Đại từ bị nhảy ngôi nhầm lẫn: bản dịch viết 'cho Chân Bản và các người khác nghe' nhưng bản gốc là '真和他们' (Chân Hòa và bọn họ). Chân Hòa là tên một tiểu hòa thượng đồng môn.",
+      "suggestion": "cho Chân Hòa và bọn họ nghe"
+    },
+    "26": {
+      "issue": "Cụm '荏苒' (nhẫm nhễm - chỉ thời gian trôi qua âm thầm, thấm thoắt) bị dịch thành 'sự trôi chảy của thời gian' nghe rất văn phong dịch máy, cứng nhắc.",
+      "suggestion": "Chỉ từ lúc gặp lại đến nay, mới hay thời gian thấm thoắt thoi đưa / mới thấu hết nỗi niềm năm tháng đổi dời."
+    },
+    "30": {
+      "issue": "Cụm 'y bát đỏ' không chính xác vì nguyên tác là '红色袈裟' (ca-sa đỏ). Trong Phật giáo, y bát là vật truyền thừa, còn khoác trên người là cà sa.",
+      "suggestion": "Mặt áo cà sa màu vàng, khoác cà sa đỏ"
+    },
+    "45": {
+      "issue": "Dùng từ 'tại hạ' không phù hợp với sư-phụ xưng hô trong Phật門 (Huyền Bi đang nói với đệ tử Mạnh Kỳ, phải xưng là 'vi sư').",
+      "suggestion": "không để kẻ khác dễ dàng hãm hại hay ra tay từ phía sau."
+    },
+    "53": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Dịch thô cụm từ '他山之石' (Hòn đá núi khác có thể dùng để mài ngọc, nghĩa Việt tương đương là 'đá núi khác có thể giũa ngọc' hoặc 'tham khảo ý kiến người ngoài').",
+      "suggestion": "dùng làm đá núi khác, cũng rất hữu dụng!"
+    },
+    "58": {
+      "issue": "Lỗi gõ sai chính tả từ 'Sở' thành 'Sơ' hoặc ngược lại trong tên chiêu thức (困神锁体手 -> Khốn Thần Tỏa Thể Thủ).",
+      "suggestion": "phong cấm là ‘Khốn Thần Tỏa Thể Thủ’"
+    }
+  }
+}

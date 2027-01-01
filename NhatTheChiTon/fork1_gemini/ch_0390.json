@@ -1,0 +1,25 @@
+{
+  "id": 390,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'lại' không mượt và chữ 'tục' bị dịch thành 'tuyệt' hoặc sai chính tả ngữ pháp tiếng Việt (卻找 ->卻 thành 却/tuyệt? Thực ra chữ 却 trong bản gốc nghĩa là 'lại/bèn/hãy'). 'Lại/hãy' sẽ hợp hơn.",
+      "suggestion": "Có lẽ là tại hạ học nghệ chưa tinh, vị thí chủ này, hay là ta lập tức khởi hành, tìm sư huynh cùng sư thúc của ta đến xem qua?"
+    },
+    "32": {
+      "issue": "Cụm 'đến Giới Sát Đạo Nhân nơi' lủng củng, lậm cấu trúc Hán.",
+      "suggestion": "Mạnh Kỳ khẽ cười thầm, ra ngoài tìm đạo đồng, bảo hắn dẫn mình đến chỗ của Giới Sát."
+    },
+    "42": {
+      "issue": "Tên riêng Kim Li bị dịch thành Kim Ly",
+      "suggestion": "Sửa Kim Ly thành Kim Li cho đồng bộ với các đoạn khác."
+    },
+    "45": {
+      "issue": "Cụm từ 'tiên hoa trước thềm, liệt hỏa phàm du' dịch thô, sai thành ngữ gốc '鲜花著锦，烈火烹油' (hoa tươi cắm gấm, lửa lớn nấu dầu).",
+      "suggestion": "Sửa thành 'hoa tươi cắm gấm, lửa lớn châm dầu'."
+    }
+  }
+}

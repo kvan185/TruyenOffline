@@ -1,0 +1,177 @@
+{
+  "id": 377,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 138,
+  "auto_qc_count": 1,
+  "flagged_count": 42,
+  "flagged": {
+    "10": {
+      "issue": "Cụm từ 'dạo sĩ dã ngoại cùng kỳ Khai Khiếu mà danh bất kinh truyền' nghe rất cứng và lậm convert/Hán Việt.",
+      "suggestion": "Đạo sĩ hoang dã vô danh tiểu tốt cùng ở Khai Khiếu kỳ"
+    },
+    "12": {
+      "issue": "Dịch 'Thần Tiêu Mao Pháp' là lạm dụng phiên âm Hán Việt không chuẩn, phải theo hệ thống dịch thuật thông thường.",
+      "suggestion": "Thần Tiêu Thương Pháp"
+    },
+    "17": {
+      "issue": "Câu 'liên kết đêm đi trên tuyết nguyên' cấu trúc rất lủng củng và văn phong kém.",
+      "suggestion": "cùng Mạnh Kỳ đi đêm vượt tuyết nguyên"
+    },
+    "18": {
+      "issue": "Cụm từ 'có lực lượng' ở đây diễn đạt rất ngang và cứng nhắc.",
+      "suggestion": "có tiềm lực"
+    },
+    "24": {
+      "issue": "Dùng từ 'rảnh rỗi' không phù hợp với văn phong võ hiệp trang trọng khi nhân vật đang đối địch.",
+      "suggestion": "bản công tử không tiếp tục cùng các vị chơi đùa nữa."
+    },
+    "33": {
+      "issue": "Thần Tiêu Mao Pháp là dịch sai từ Thần Tiêu Thương Pháp (máo 矛 là thương/mâu).",
+      "suggestion": "lại nắm giữ một phần tinh nghĩa của Thần Tiêu Thương Pháp"
+    },
+    "35": {
+      "issue": "Cụm 'sát tổ chi cừu' nghe Hán Việt sốngượng, chưa mượt.",
+      "suggestion": "sợ là hai bên đã có thù giết tổ tiên rồi."
+    },
+    "40": {
+      "issue": "Còn sót chữ Hán; Còn sót thẻ Hán tự '恨不得' chưa dịch.",
+      "suggestion": "Thích Thiếu Chong toàn thân run rẩy, kích động vô cùng. Hắn hận không thể lập tức truy vấn tung tích của sư phụ..."
+    },
+    "41": {
+      "issue": "Dịch '难怪' thành 'Thật là kỳ lạ' là sai nghĩa (phải là 'Hèn chi' hoặc 'Thảo nào').",
+      "suggestion": "“Thảo nào.” Thanh Huyết Long Vương cười hề hề..."
+    },
+    "45": {
+      "issue": "Từ 'xui phát' là lỗi gõ phím/chính tả (phải là 'thôi phát').",
+      "suggestion": "...có uy lực bằng việc bản thân thôi phát bảo binh hoặc dùng Tử Lôi Kình thúc đẩy..."
+    },
+    "50": {
+      "issue": "Từ 'kiếm bích' là dịch sai từ '剑柄' (cán kiếm).",
+      "suggestion": "...trong cảm giác kỳ quái của mọi người đã nắm được cán kiếm."
+    },
+    "51": {
+      "issue": "Từ 'xuất thược' là lỗi chính tả của 'xuất khiếu' hoặc gõ sai 'xuất vỏ'.",
+      "suggestion": "Chanh, trường kiếm xuất vỏ, tựa như có một đoạn hỏa quang chưng đằng."
+    },
+    "52": {
+      "issue": "Cụm 'hạt hạt thất bại' là lỗi lặp từ và dịch ngớ ngẩn từ '失败的种子'.",
+      "suggestion": "...hạt giống thất bại đó lại càng được chôn sâu hơn."
+    },
+    "53": {
+      "issue": "Đảo tên nhân vật Thanh Huyết Long Vương thành 'Vua Rồng Huyết Thanh' không mượt và không nhất quán.",
+      "suggestion": "Thanh Huyết Long Vương nheo mắt, như không hề hay biết..."
+    },
+    "55": {
+      "issue": "Cụm 'thống khoái tê liệt' là mâu thuẫn nghĩa (thống khoái là sướng, đau là thống khổ).",
+      "suggestion": "...bị chúng quỷ phệ thân, nguyên thần từng trận tê dại đau đớn."
+    },
+    "56": {
+      "issue": "Dịch vụng về các điển cố/thành ngữ Hán Việt ('phủng thị', 'thương mãng', 'quá nhãn vân yên').",
+      "suggestion": "May mà hắn đã vận chuyển Biến Thiên Kích Địa từ trước, hóa thành thần phật bàng quan nhìn bể dâu tang thương, khí tức thương mang, nguyên thần cất cao, âm phong quỷ khóc tựa như mây bay qua mắt, chẳng chút động tâm."
+    },
+    "58": {
+      "issue": "Dịch lộn xộn kiếm/đao (Đoạn trước rút trường kiếm, đoạn sau lại thành 'mũi kiếm' và 'thanh kiếm dài', trong khi bản gốc ghi rõ là dùng đao '长刀').",
+      "suggestion": "Vua Rồng Huyết Thanh như đã sớm biết trước, thân mình hơi nghiêng, chân trái đá ngang, mang theo ánh xanh lấp lánh, rít lên một tiếng đá thẳng vào mũi đao của Mạnh Kỳ, muốn đánh bay trường đao trong tay hắn."
+    },
+    "59": {
+      "issue": "Cụm 'nguyên thần và仿佛' bị lỗi sót chữ/lẫn tiếng Trung.",
+      "suggestion": "...nguyên thần của bọn họ dường như cũng sắp bị đông cứng."
+    },
+    "61": {
+      "issue": "Dịch pinyin/Hán Việt thô lộ liễu nguyên văn tiếng Trung.",
+      "suggestion": "Từ khi thăng cấp Ngoại Cảnh đến nay, Thanh Huyết Long Vương chưa từng gặp kẻ nào dưới Thiên Nhân Giao Cảm mà có thể đỡ nổi mười chiêu của mình, dù hắn chưa dùng toàn lực cũng vậy. Bởi vì đại đa số bọn họ không chịu nổi âm phong gặm xương rết thịt, chẳng mấy chiêu là toàn thân run rẩy, tay chân cứng đờ, thực lực suy giảm đến mức mặc người chém giết."
+    },
+    "62": {
+      "issue": "Câu văn lủng củng, lạm dụng cấu trúc Hán Việt, 'để tự kỷ chân tâm' sai ngữ pháp.",
+      "suggestion": "Tuy nhiên, dẫu có một số ít người sở hữu công pháp đặc thù, có thể khắc chế và kháng cự âm phong, thì cũng chỉ giúp bản thân hắn có thể nghênh chiến một cách nghiêm túc mà thôi."
+    },
+    "63": {
+      "issue": "Dùng sai từ 'kiếm' (刀 là đao), 'đại nhân' không phù hợp ngữ cảnh.",
+      "suggestion": "Nhưng giờ đây, kẻ thù phía đối diện lại khác hẳn với mọi Khai Khiếu ta từng gặp; da hắn ánh lên sắc vàng nhạt, khí thế bao la cao rộng, như thần như Phật, đối mặt với âm phong lạnh thấu linh hồn mà hoàn toàn dửng dưng như không có chuyện gì. Hắn không ngừng di chuyển, liên tục vung đao, mỗi nhát đao đều nhắm thẳng vào sơ hở trong chiêu thức của ta. Tùy theo tình hình, khi nhanh lúc chậm, khi nặng lúc nhẹ, lúc thì cuồn cuộn như sóng trào, lúc lại mờ ảo như tâm quang, đao pháp đạt đến cảnh giới tông sư."
+    },
+    "64": {
+      "issue": "Dịch thô cấu trúc Hán Việt, 'thế lực' không hợp nghĩa chữ 势 (thế/khí thế).",
+      "suggestion": "Còn thanh kiếm ở tay trái của hắn vẫn rủ xuống, mũi kiếm khẽ rung, như đang ấp ủ sự biến hóa, như đang tính toán sơ hở. Dẫu chưa ra chiêu, nhưng khí thế ấy lại khiến ta không thể không thận trọng đối phó, buộc phải chừa lại vài phần sức lực để đề phòng."
+    },
+    "65": {
+      "issue": "Dịch nguyên âm Pinyin thô thiển, sai tên nhân vật (Hoàng Phủ Đào bị dịch thành Tháo).",
+      "suggestion": "Về cảnh giới chiêu thức mà có thể đạt đến trình độ này, Thanh Huyết Long Vương thực sự chưa thấy mấy ai, kể cả Thiên Nguyên Hoàng Giả mạnh nhất lịch sử là Hoàng Phủ Đào. Tính ra thì đếm trên đầu ngón tay, và hiển nhiên không bao gồm chính hắn."
+    },
+    "68": {
+      "issue": "Lỗi gõ phím, lọt chữ Pinyin và từ sai nghĩa ('thương hoán', 'khốn phảo').",
+      "suggestion": "Thế nên mọi người mới thấy Mạnh Kỳ đánh rất chật vật, mỗi lần tấn công đều tựa như lao đầu vào lưới rướm máu, bị song chưởng của Thanh Huyết Long Vương – đôi bàn tay bao phủ bởi từng lớp lân hỏa – bức phải chập chờn đổi chiêu. Nếu không nhờ thân pháp của hắn quá quỷ dị, góc độ chuyển đổi thường vượt ngoài dự liệu, ảo diệu như ma qu sớm đã bị Thanh Huyết Long Vương tung một chưởng đánh cho trọng thương."
+    },
+    "70": {
+      "issue": "Dịch sót và sai ngữ pháp ('tương đương bất hảo', 'bẫy', 'tử mệnh').",
+      "suggestion": "Thân pháp của hắn rất quỷ dị, chân khí lưu động vô cùng kỳ lạ, quả thực rất lợi hại. Chẳng lẽ đây là tuyệt thế thần công lấy được trong lăng tẩm? Nếu đổi lại là kẻ hở Khai Khiếu khác, Thanh Huyết Long Vương sớm đã dựa vào dòng chảy chân khí và phản ứng cơ bắp để tiên đoán biến hóa của đối phương, sớm mai phục bẫy rập, một chưởng đoạt mạng rồi."
+    },
+    "71": {
+      "issue": "Dịch thô và sai từ ('tử diệp' là lá tía tô, nguyên tác là 种子 - hạt giống).",
+      "suggestion": "Nhưng vị đạo sĩ họ Thanh kia lại khác. Khi thi triển thân pháp, chân khí toàn thân hắn lưu chuyển tốc độ cao, ngưng kết thành từng hạt giống chân khí chực chờ nổ tung tại mỗi huy đạo trọng yếu. Cho đến tận khoảnh khắc sắp đổi hướng, hắn mới bất ngờ 'dẫn bạo' hạt giống tương ứng, tạo ra dòng chân khí bùng nổ đầy uy lực, nhờ đó thúc đẩy cú chuyển hướng quỷ dị kỳ lạ."
+    },
+    "72": {
+      "issue": "Dịch cứng nhắc, sai nghĩa từ ngữ.",
+      "suggestion": "Điều đó khiến việc dự đoán của ta trở nên vô cùng khó khăn, bởi vì các hạt giống chân khí trải khắp mọi huy đạo trọng yếu, chỉ đến khoảnh khắc hắn sắp đổi hướng mới bị 'dẫn bạo'. Cho dù có phán đoán ra cũng không cách nào chặn trước được, tối đa là không bị đánh lừa, buộc hắn phải tiếp tục thay đổi thân pháp."
+    },
+    "74": {
+      "issue": "Sai nghĩa từ 'thiển tránh' (tránh né), 'thối sàng' (thất vọng/nản lòng).",
+      "suggestion": "Mạnh Kỳ tâm như nước lặng, không hề cảm thấy nản lòng dù bị bức đến mức phải né tránh chật vật, khó có thể tạo ra uy hiếp thực sự cho đối phương."
+    },
+    "78": {
+      "issue": "Dịch thô và sai lỗi chính tả ('thêu nhuần' -> thấm nhuần).",
+      "suggestion": "Trong thế giới luân hồi, có mấy tên Khai Khiếu được tận mắt bàng quan pháp thân cao nhân điêu khắc, được người truyền thụ thấm nhuần, nhận sự chỉ điểm?"
+    },
+    "79": {
+      "issue": "Câu tiếng Việt bị cụt ý, thiếu từ ở vế đầu.",
+      "suggestion": "Khoảnh khắc này, Mạnh Kỳ đã quên mất khao khát chiến thắng, cũng quên đi nỗi sợ thất bại, trong mắt chỉ còn lại Thanh Huyết Long Vương, chỉ còn lại Thiên Chi Thương và Lưu Hỏa của chính mình."
+    },
+    "82": {
+      "issue": "Dịch thô cấu trúc '水到渠成了' (nước chảy thành sông/thuận theo tự nhiên) thành 'thuận lợi như nước chảy đến kênh'.",
+      "suggestion": "cuối cùng cũng tự nhiên mà thành, nước chảy thành sông"
+    },
+    "83": {
+      "issue": "Đảo ngược trật tự thành 'Vi Nhập chi cảnh' (Nhập Vi Chi Cảnh).",
+      "suggestion": "Nhập vi chi cảnh"
+    },
+    "87": {
+      "issue": "Dịch thô '十几二十个回合' (mười mấy hai mươi chiêu) thành 'mười hai mươi chiêu'.",
+      "suggestion": "Sau hơn mười mấy hai mươi hiệp thăm dò"
+    },
+    "89": {
+      "issue": "Lỗi dịch từ '成竹在胸' (thành trúc trong ngực / sẵn có tính toán) và '发刀' (xuất đao).",
+      "suggestion": "Hắn đã cóسự chuẩn bị từ trước, mặc cho Mạnh Kỳ du tẩu, hóa thành tàn ảnh, liên tục xuất đao."
+    },
+    "90": {
+      "issue": "Lỗi từ '大鹏展翅' (đại bàng giương cánh) dịch thành 'đại bàng dải cánh' và '一脚踏在' (một chân đạp lên).",
+      "suggestion": "như đại bàng giương cánh, mạnh mẽ lao đến một vị trí không người... Khi Mạnh Kỳ đạp một cước lên lớp tuyết phủ ánh xanh..."
+    },
+    "95": {
+      "issue": "Lỗi dịch sai '身份诡秘' (thân pháp quỷ mị/quỷ dị) thành 'thân phận bí ẩn'.",
+      "suggestion": "họ sớm đã nhìn ra Mạnh Kỳ đang dựa vào thân pháp quỷ dị để cưỡng ép chống đỡ"
+    },
+    "96": {
+      "issue": "Lỗi câu cụt '紫色辉煌' (tử sắc huy hoàng) và '如同高速虚斩八刀' (giống như trong nháy mắt hư trảm tám đao).",
+      "suggestion": "tựa như trong chớp mắt chém ra tám đao hư ảo... ánh tím rực rỡ."
+    },
+    "125": {
+      "issue": "Cụm 'trong đạn' do dịch máy từ '在弹中' (trong lúcúng/gảy đàn) là sai nghĩa hoàn toàn.",
+      "suggestion": "Thanh Huyết Long Vương da đầu tê dại, lúcúng trường kiếm, hắn đã hiểu..."
+    },
+    "126": {
+      "issue": "Cụm 'sánh ngang với Nhất Nguyệt Tiên Sinh' sai tên nhân vật (洗月先生 là tẩy nguyệt chứ không phải nhất nguyệt).",
+      "suggestion": "Đối mặt với một kích này sánh ngang với Tẩy Nguyệt Tiên Sinh..."
+    },
+    "131": {
+      "issue": "Từ 'phát kế' giữ nguyên âm Hán Việt không chuẩn, và 'mặt hắn mang sắc đạm kim' lậm cấu trúc.",
+      "suggestion": "Mặt hắn ánh lên sắc kim nhạt, khóe mắt, khóe miệng và lỗ mũi đều có tơ máu rỉ ra, nhưng búi tóc chưa xõa..."
+    },
+    "133": {
+      "issue": "'Cảm tạ' chưa sát với '承让' (nhường nhịn/nhận nhường trong tỷ thí), và 'đao kiếm quy thược' lỗi gõ phím/lậm chữ.",
+      "suggestion": "“Nhường nhịn.” Mạnh Kỳ thu đao kiếm vào vỏ, mỉm cười nhẹ nhàng."
+    },
+    "134": {
+      "issue": "Thành ngữ '贼去楼空' (giặc đi lầu không / người đi nhà trống) bị dịch thô là 'trộm đi lầu không'.",
+      "suggestion": "Giờ bề ngoài hắn có vẻ tiêu sái phiêu dật, nhưng tinh thần sớm đã cạn kiệt, tùy tiện xuất hiện một cao thủ Khai Khiếu cũng đủ khiến hắn đau đầu."
+    }
+  }
+}

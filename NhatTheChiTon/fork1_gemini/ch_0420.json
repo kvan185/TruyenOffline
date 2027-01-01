@@ -1,0 +1,77 @@
+{
+  "id": 420,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Cụm từ \"hộ thân cứng công\" dịch cứng nhắc và lủng củng.",
+      "suggestion": "Đổi thành \"công phu hộ thân\" hoặc \"ngoại công hộ thân\"."
+    },
+    "14": {
+      "issue": "\"vạn lôi đồng minh\" là lỗi dịch máy từ 万雷齐鸣 (vạn lôi tề minh).",
+      "suggestion": "Đổi thành \"vạn lôi đồng loạt vang lên\" hoặc \"vạn lôi cùng gầm\"."
+    },
+    "21": {
+      "issue": "\"Kiếm sát\" nghe ngược và không thuận tai trong văn phong võ hiệp.",
+      "suggestion": "Đổi thành \"Sát kiếm\"."
+    },
+    "28": {
+      "issue": "\"Kẻ tiểu nhân\" chưa sát với \"好贼子\" trong ngữ cảnh giang hồ.",
+      "suggestion": "Đổi thành \"Nghiệt súc\" hoặc \"Tên tặc tử\"."
+    },
+    "34": {
+      "issue": "\"phát huy sát chiêu\" chưa mượt bằng \"sử dụng sát chiêu\" hay \"tung ra sát chiêu\".",
+      "suggestion": "Đổi thành \"tung ra sát chiêu\"."
+    },
+    "42": {
+      "issue": "Dùng từ 'trù phùng' không tự nhiên trong văn phong tiên hiệp/võ hiệp Việt Nam.",
+      "suggestion": "tình cờ gặp phải, vận khí đưa đẩy"
+    },
+    "44": {
+      "issue": "Dịch nhầm '神话' thành 'Thần Huyền' thay vì 'Thần Thoại'.",
+      "suggestion": "nên hơn tin lời giải thứ hai; như vậy Vua Sói hiển nhiên đã cấu kết với “Thần Thoại”, hắn âm thầm tấn công ta là vì trút giận, không phải đại diện “Thần Thoại”, thì cũng là do “Thần Thoại” sai khiến."
+    },
+    "48": {
+      "issue": "Cụm 'đạm kim u ám' diễn đạt chưa mượt.",
+      "suggestion": "Sắc vàng nhạt trên người Mạnh Kỳ mờ dần"
+    },
+    "50": {
+      "issue": "Lọt tên tiếng nước ngoài 'Nghiêm Chong'.",
+      "suggestion": "khiến Nghiêm Trùng, Lưu Tô và những người khác tâm linh chấn động"
+    },
+    "56": {
+      "issue": "Cụm 'mã đao tà dị, hẹp dài' cấu trúc chưa thuận tai.",
+      "suggestion": "một thanh loan đao tà dị, hẹp và dài"
+    },
+    "58": {
+      "issue": "Dùng từ 'lão khang' không chuẩn xác nghĩa ổ cợt/sào huyệt.",
+      "suggestion": "kẻ bị mình đánh sập sào huyệt Tắc La Cư!"
+    },
+    "62": {
+      "issue": "Dịch nhầm địa danh '郢城' thành 'Ỷ Thành' trong khi ở câu 54 dịch là 'Doanh Thành' (hoặc 'Ứng Thành').",
+      "suggestion": "Hy vọng 'Tiên Tích' có người ở Ứng Thành, phát hiện 'Thần Thoại' xuất hiện, bèn đến đây dò xét?"
+    },
+    "67": {
+      "issue": "Lẫn lộn tên tà giáo 'Vô Sinh Lão Mẫu' thành 'Hư Không Gia Hương'.; Dịch nhầm địa danh '郢城' thành 'Ỷ Thành'.",
+      "suggestion": "nên ta trực tiếp đến Ứng Thành chờ ngươi"
+    },
+    "69": {
+      "issue": "Cụm 'chân chính Tả Đạo Tà Ma' dịch cứng nhắc.",
+      "suggestion": "một đại ma đầu tà đạo chính hiệu"
+    },
+    "73": {
+      "issue": "Dịch '将魂魄锁入邪刀' thành 'khép linh hồn vào kiếm ác' (lẫn kiếm và đao).",
+      "suggestion": "đem hồn phách phong tỏa vào tà đao"
+    },
+    "76": {
+      "issue": "Cụm 'nhan nhiên nhất tiếu' dịch thành 'nhan nhiên nhất tiếu' (chưa dịch nghĩa Hán Việt).",
+      "suggestion": "bỗng nhiên mỉm cười rạng rỡ"
+    },
+    "82": {
+      "issue": "Câu 'lừa người đến chết mà không cần bồi thường' dịch quá sát nghĩa đen, mất đi uy khí và ngữ điệu giang hồ/tiên hiệp thuần Việt.",
+      "suggestion": "Lời của yêu nữ thật giả lẫn lộn, lừa người chết không đền mạng!"
+    }
+  }
+}

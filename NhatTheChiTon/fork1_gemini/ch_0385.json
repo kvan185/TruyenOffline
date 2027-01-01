@@ -1,0 +1,121 @@
+{
+  "id": 385,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 28,
+  "flagged": {
+    "3": {
+      "issue": "Dùng từ 'không hỏi xanh đỏ trắng đen' chưa phù hợp văn phong võ hiệp, nên dùng 'không phân phải trái' hoặc 'không hỏi nguyên do'.",
+      "suggestion": "nếu trực tiếp phát nan, không phân phải trái, rất dễ bỏ lỡ tin tức quan trọng, cắt đứt cầu nối giao tiếp."
+    },
+    "6": {
+      "issue": "Câu dịch 'Số lượng ngoại cảnh dưới thiên hạ ít ỏi, chỉ thể đếm trên ngón tay' lủng củng và sai chính tả ('thể' thay vì 'thể').",
+      "suggestion": "Số lượng Ngoại Cảnh trên thiên hạ ít ỏi, đếm trên đầu ngón tay, đều là người quen, không thể vô cớ lại xuất hiện thêm một người."
+    },
+    "7": {
+      "issue": "Dịch nhầm tên riêng Tần Khanh thành 'Tần Khánh', và 'Ngọc mặt phi long' thiếu viết hoa.",
+      "suggestion": "“Vị này, đêm khuya lẻn vào thiên quốc, lén lút tới, rốt cuộc có mục đích gì?” Ngọc Diện Phi Long vô thức đứng trước Tần Khanh, ngăn cách hai người, bày ra tư thế bảo vệ."
+    },
+    "8": {
+      "issue": "Cụm 'một mắt có thể nhìn thấu' và 'cơ nhục phản ứng' rất thô, mang màu sắc dịch máy.",
+      "suggestion": "cả người trống rỗng, dường như liếc qua là nhìn thấu, nhưng tỉ mỉ dò xét lại phát hiện ánh mắt đều bị hư vô nuốt chửng, vô duyên vô cớ tiêu tán, căn bản không cảm giác được chân khí lưu động hay cơ bắp phản ứng."
+    },
+    "10": {
+      "issue": "Cụm 'có phần vài phần' lặp từ, 'mộng mê nhân' dịch thô.",
+      "suggestion": "thanh âm như chuông như khánh, văng vẳng trong phòng, phảng phất có tác dụng thức tỉnh người trong mộng cõi khổ hải."
+    },
+    "16": {
+      "issue": "Dịch thô 'phi thị truyền văn', 'như nay', 'hoành ngang chư thiên'.",
+      "suggestion": "“Thượng cổ Cửu Thiên Thập Địa không phải là truyền thuyết, chỉ là nay các giới chia cắt, khó lòng thông suốt. Mà tổ chức của chúng ta là đại thế lực hoành hành chư thiên. Thực lực cường hoành thế nào, ngươi có thể hỏi Tần Khanh.”"
+    },
+    "18": {
+      "issue": "Dùng từ 'người thắng bọn họ' không chuẩn nghĩa.",
+      "suggestion": "Tần Khanh nhàn nhạt nói: “Cường giả như Tẩy Nguyệt tiên sinh trong tổ chức chúng ta chỉ có thể tính là thành viên bình thường, vượt trội hơn bọn họ không biết bao nhiêu mà kể, đều là nhân vật thần tiên.”"
+    },
+    "20": {
+      "issue": "Dùng từ 'di truyền' cho công pháp/thừa kế võ học là không chính xác trong tiên hiệp.",
+      "suggestion": "“Cửu Hương cũng có truyền thuyết về các đạo môn Thiên Tôn như Linh Bảo, nhưng ngươi có từng nghĩ tại sao chỉ có truyền thừa của Đãng Ma Thiên Tôn lưu lại không?”"
+    },
+    "21": {
+      "issue": "Dùng từ 'di truyền' không hợp ngữ cảnh.",
+      "suggestion": "“Truyền thừa của Đãng Ma Thiên Tôn? Hừ, đó đều là thần thoại do tiên dân thượng cổ kiến thức nông cạn truyền miệng lại. Sao có thể là thật?”"
+    },
+    "22": {
+      "issue": "Dùng từ 'di truyền' không chuẩn.",
+      "suggestion": "“Thật sao? Nếu ngươi hỏi các đệ tử cốt lõi của Tụ Thần Trang, sẽ hiểu được truyền thừa ở Cửu Hương đều xuất phát từ Đãng Ma Thiên Tôn.”"
+    },
+    "26": {
+      "issue": "Lỗi lủng củng 'cũng lộ vẻ kinh ngạc trên mặt'.",
+      "suggestion": "Tần Khanh cũng lộ vẻ kinh ngạc, về chuyện lăng tẩm trên mạch núi Thiên Lý Sơn, nàng sớm đã nghe qua, ai ngờ lại là di vật của Đãng Ma Thiên Tôn."
+    },
+    "27": {
+      "issue": "Dùng từ 'đường vòng' và 'di truyền' sai ngữ cảnh.",
+      "suggestion": "“Ta cũng chỉ nghe truyền miệng, nói là do Tụ Thần Trang truyền ra. Nếu Cửu Hương có di vật của Đãng Ma Thiên Tôn, vậy truyền thừa của các Thiên Tôn khác ở đâu?”"
+    },
+    "31": {
+      "issue": "Dùng từ 'bình thản thuật lại' chưa hay cho ngữ cảnh uy hiếp.",
+      "suggestion": "Mạnh Kỳ nói thẳng không vòng vo."
+    },
+    "36": {
+      "issue": "Thành ngữ 'ở trên đầu mình' nghe thô, nên dịch là 'cao hơn mình'.",
+      "suggestion": "Không nói đến chuyện khác, ít nhất “Nguyên Thủy Thiên Tôn” trước mắt rất mạnh, biết đâu còn cao hơn mình!"
+    },
+    "38": {
+      "issue": "Dịch nguyên văn 'vô ba' (không sóng) nghe cứng nhắc.",
+      "suggestion": "“Muộn rồi.” Dục Tử Thọ nghe thấy “Nguyên Thủy Thiên Tôn” trước mặt bình thản đáp lời."
+    },
+    "39": {
+      "issue": "Câu 'cũng hoàn toàn không thể' dịch sai cấu trúc '完全不了'.",
+      "suggestion": "“Đây là thật, nhiệm vụ đã thay đổi, dù có lấy được Kỳ Lân Trụy cũng không thể hoàn thành.”"
+    },
+    "40": {
+      "issue": "Dùng tay nói chuyện là văn nói hiện đại, cứng nhắc.",
+      "suggestion": "quyết định dùng thực lực để nói chuyện"
+    },
+    "42": {
+      "issue": "Dịch thô cấu trúc thời gian Hán Việt.",
+      "suggestion": "mới đó mà đã hủy diệt trong tay ngươi"
+    },
+    "44": {
+      "issue": "Ngắt câu cụt lủn, lạm dụng dấu chấm làm đứt đoạn nhịp văn.",
+      "suggestion": "e rằng cũng sẽ day dứt khôn nguôi, không còn thiết cười nói, chỉ muốn đâm đầu vào tường chết quách cho xong."
+    },
+    "46": {
+      "issue": "Từ 'dễ dung' sai nghĩa gốc (易容 là hóa trang/giả trang).",
+      "suggestion": "tháo bỏ lớp giả trang"
+    },
+    "56": {
+      "issue": "Lỗi chính tả 'Hỗ thục nhiễm trần ai'.",
+      "suggestion": "Hà xứ nhiễm trần ai"
+    },
+    "59": {
+      "issue": "Dùng từ 'đỡ đỡ' bị lặp, 'vị trí' nghe văn phòng.",
+      "suggestion": "không thể đỡ đòn, không thể trốn tránh, cảm giác nặng nề đè nặng tâm linh, giáng thẳng lên trán!"
+    },
+    "63": {
+      "issue": "Lỗi đánh máy 'xương khung'.",
+      "suggestion": "vòm trời"
+    },
+    "66": {
+      "issue": "Cụm từ 'tốn kém giá mà đến lại cũng được' lủng củng, tối nghĩa.",
+      "suggestion": "ngày sau dẫu tốn kém tâm sức tìm lại cũng được"
+    },
+    "68": {
+      "issue": "Trật tự từ 'tương đối đơn giản nhất' lủng củng.",
+      "suggestion": "cứu người từ bên cạnh hắn là đơn giản nhất"
+    },
+    "71": {
+      "issue": "Từ 'cưỡng ép bám theo' chưa mượt.",
+      "suggestion": "đành cắn răng bám theo sát phía sau"
+    },
+    "72": {
+      "issue": "Tên nhân vật 汪东元 dịch sai âm Hán Việt.",
+      "suggestion": "Uông Đông Nguyên"
+    },
+    "77": {
+      "issue": "Đại từ nhảy ngôi từ 'hắn' sang 'Ngài' không phù hợp ngữ cảnh.",
+      "suggestion": "Hắn vái dài một cái"
+    }
+  }
+}

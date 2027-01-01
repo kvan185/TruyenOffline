@@ -1,0 +1,41 @@
+{
+  "id": 353,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm đoạn '仅以身免' thành 'bỏ mạng mà thoát thân', thực tế từ này nghĩa là chỉ giữ được tính mạng, thoát chết trong gang tấc.",
+      "suggestion": "đã khiến đội ngũ hoàn chỉnh của bọn họ bị tiêu diệt, chỉ có thể may mắn thoát thân"
+    },
+    "13": {
+      "issue": "Dịch '硬拼极天真魔' là 'cứng đầu đối头' nghe lủng củng và không chuẩn ngữ pháp.",
+      "suggestion": "biết đâu sẽ phải liều mạng đánh nhau to với Cực Thiên Chân Ma"
+    },
+    "17": {
+      "issue": "Đại từ '你们' dịch là 'Các hạ' ở số nhiều nghe không hợp ngữ cảnh hội thoại nhóm.",
+      "suggestion": "“Các ngươi vẫn còn lựa chọn khác.”"
+    },
+    "40": {
+      "issue": "Dùng từ 'các hạ' trong ngữ cảnh đồng đội/người quen là sai đại từ, trong bản gốc nữ nhân vật chỉ dùng '你们' (các ngươi/các vị).",
+      "suggestion": "cho nên muốn hợp tác với các vị."
+    },
+    "44": {
+      "issue": "Tên riêng Bích Hỷ Nguyên Quân bị gõ nhầm dấu chữ Hỷ thành Hỷ (thay vì Bích Xá/Bích Hạ tùy theo bản dịch, nhưng ở câu 52 đã dịch là Bích Hạ).",
+      "suggestion": "Bích Hạ Nguyên Quân đạm nhiên nói:"
+    },
+    "49": {
+      "issue": "Tên riêng Bích Hỷ Nguyên Quân bị gõ nhầm dấu.",
+      "suggestion": "Bích Hạ Nguyên Quân ho nhẹ một tiếng,"
+    },
+    "52": {
+      "issue": "Dịch sai '魔界' thành 'địa ngục ma', '魔晶' thành 'tinh ma', '九真禅师' thành 'Tựu Chân Thiền sư'.",
+      "suggestion": "trước khi vào Ma giới, chúng ta tự sẽ để lại ma tinh. ... là vì đã nhận được tin tức về Cửu Chân Thiền Sư."
+    },
+    "54": {
+      "issue": "Tên riêng Bích Hỷ Nguyên Quân bị gõ nhầm dấu.",
+      "suggestion": "Bích Hạ Nguyên Quân lại một lần nữa"
+    }
+  }
+}

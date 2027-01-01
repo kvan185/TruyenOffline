@@ -1,0 +1,101 @@
+{
+  "id": 424,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "6": {
+      "issue": "Dịch cụm '比仁圣多走两步' thành 'ở vị trí cách Nhân Thánh đi thêm hai bước' chưa thoát nghĩa, làm câu lủng củng.",
+      "suggestion": "ở vị trí tiến xa hơn Nhân Thánh hai bước"
+    },
+    "7": {
+      "issue": "Tên 'Chân Hoàng Ấp' bị sai chính tả chữ Ấn/Ấp, và 'Thủ Thánh' không khớp với bối cảnh 'Số Thánh' (người giỏi thuật số).",
+      "suggestion": "Chân Hoàng Ấn... Số Thánh"
+    },
+    "9": {
+      "issue": "Cụm 'nhổ một bãi' nghe rất thô và không thuần Việt trong ngữ cảnh này.",
+      "suggestion": "nhổ nước bọt"
+    },
+    "10": {
+      "issue": "Dịch '连连称是' thành 'liên miên khẳng định' là sai nghĩa và cứng nhắc.",
+      "suggestion": "liên tục phụ họa"
+    },
+    "21": {
+      "issue": "Tên nhân vật 'Cao Lãn' bị gõ nhầm thành 'Cao Lãn' ở câu này (trong khi các câu khác đúng). Chú ý lỗi chính tả dấu hỏi/ngã.",
+      "suggestion": "Cao Lãm"
+    },
+    "22": {
+      "issue": "Tên nhân vật 'Cao Lãn' bị gõ nhầm thành 'Cao Lãn'.",
+      "suggestion": "Cao Lãm"
+    },
+    "25": {
+      "issue": "Dịch nguyên văn Hán Việt 'Nguyên lai thị như thử' là lỗi lọt chữ Hán/câu cứng nhắc.",
+      "suggestion": "“Hóa ra là thế.”"
+    },
+    "28": {
+      "issue": "Tên nhân vật 'Cao Lãn' bị gõ nhầm thành 'Cao Lãn'.",
+      "suggestion": "Cao Lãm"
+    },
+    "31": {
+      "issue": "Tên nhân vật 'Cao Lãn' bị gõ nhầm thành 'Cao Lãn'.",
+      "suggestion": "Cao Lãm"
+    },
+    "33": {
+      "issue": "Tên nhân vật 'Cao Lãn' bị gõ nhầm thành 'Cao Lãn'.",
+      "suggestion": "Cao Lãm"
+    },
+    "36": {
+      "issue": "Dữ liệu 'Đại Nhật lạc địa' dịch giữ nguyên Hán Việt thô.",
+      "suggestion": "Mặt trời rơi xuống"
+    },
+    "39": {
+      "issue": "Dùng từ 'u nhã' cho tiếng va chạm kim thiết là sai nghĩa (u nhã thường chỉ phong cảnh, âm thanh êm dịu, trong khi đây là tiếng kim thiết vang dội).",
+      "suggestion": "trầm hùng / vang dội"
+    },
+    "48": {
+      "issue": "Dùng từ 'hít thở thán phục' không sát nghĩa với '啧啧有声' (tặc lưỡi tán thán/tắc lưỡi khen ngợi).",
+      "suggestion": "Cao Lãm tặc lưỡi tán thán:"
+    },
+    "52": {
+      "issue": "Lỗi gõ sai chính tả tên bảo vật và dịch sai từ '催发' (thôi phát/thúc giục).",
+      "suggestion": "...tay cầm Chân Hoàng Ấn, nhắm mắt tĩnh tâm, thúc giục bảo vật..."
+    },
+    "58": {
+      "issue": "Dùng từ Hán Việt 'hàn hãn' không phù hợp văn cảnh truyện, nên dịch thuần Việt hoặc dùng từ thông dụng.",
+      "suggestion": "...Mạnh Kỳ lau mồ hôi hột không có thật."
+    },
+    "60": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãn' (phải là Cao Lãm theo từ điển).",
+      "suggestion": "...Cao Lãm đã tự thuyết phục được bản thân..."
+    },
+    "61": {
+      "issue": "Dịch chữ '蹲下' (ngồi xổm/khụy xuống) thành 'quỳ xuống' là chưa chính xác.",
+      "suggestion": "Khi sắp đi hết bậc thang, hắn đột nhiên ngồi xổm xuống, đưa tay vào biển lửa mà vớ lấy hai vật..."
+    },
+    "62": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãn' (phải là Cao Lãm).",
+      "suggestion": "Cao Lãm thất vọng lộ rõ trên mặt."
+    },
+    "64": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãn'.",
+      "suggestion": "Cao Lãm hít sâu một hơi:"
+    },
+    "66": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãn'.",
+      "suggestion": "Cao Lãm chỉ vào vật dạng thanh:"
+    },
+    "68": {
+      "issue": "Lỗi gõ sai chính tả tên bảo vật 'Chân Hoàng Ấp' (phải là Chân Hoàng Ấn) và lỗi tên nhân vật 'Cao Lãn'.",
+      "suggestion": "...coi như là thù lao tiểu huynh đệ mượn 'Chân Hoàng Ấn' của ta.\" Cao Lãm ném khối sắt đầy u bướu cho Mạnh Kỳ..."
+    },
+    "71": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãn'.",
+      "suggestion": "...thấy Cao Lãm có ý rời đi, hắn liền hạ giọng hỏi:"
+    },
+    "72": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãn'.",
+      "suggestion": "“Ừ!” Cao Lãm ôm thanh “sắt”, gật đầu mạnh mẽ."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 407,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "13": {
+      "issue": "Câu văn tiếng Việt bị đứt đoạn, lủng củng ('Như vậy Giang Chỉ Vi như được...').",
+      "suggestion": "Khiến Giang Chỉ Vi như được tắm trong ánh sáng tiên thần."
+    },
+    "19": {
+      "issue": "Dùng từ 'tảo thực' (ăn chay sáng) không khớp với nguyên tác '素宴' (tịch chay/tiệc chay).",
+      "suggestion": "La Hán tố yến của Phổ Hiền Trai"
+    },
+    "20": {
+      "issue": "Đã xuất gia rồi lại đi chùa chiền (vốn dĩ phải là hoàn tục rồi).",
+      "suggestion": "Nhưng đã hoàn tục rồi, thì đến chùa chiền có gì mà sợ?"
+    },
+    "23": {
+      "issue": "Dịch nhầm '郢城' (Đĩnh Thành/Ỷ Thành) thành 'Doanh Thành'.",
+      "suggestion": "nhưng chưa nói chi tiết là ở Ỷ Thành."
+    },
+    "28": {
+      "issue": "Cụm 'đeo tay' không có nghĩa trong tiếng Việt.",
+      "suggestion": "Người đứng đầu chắp tay sau lưng nhìn xa"
+    },
+    "32": {
+      "issue": "Cụm 'thân hình暗红勁裝 (kình trang đỏ sẫm) dịch thành 'trang phục sẫm màu' là sót nghĩa màu đỏ.",
+      "suggestion": "vệ sĩ mặc kình trang màu đỏ sẫm"
+    },
+    "34": {
+      "issue": "Lỗi chính tả '太晋太子' (Thái tử Đại Tấn) dịch sai thành 'Đại Tấn Thái tử, Lương Vương', trong truyện là Đại Tấn Thái tử, Triệu Khiêm (hoặc Lương Vương Triệu Khiêm tùy xưng hô, nhưng không đảo ngược vô lý).",
+      "suggestion": "Thái tử Đại Tấn, Lương Vương Triệu Khiêm."
+    },
+    "43": {
+      "issue": "Dịch '山野鄙夫' thành 'Kẻ nông dân núi non' chưa chính xác, nên dùng 'Kẻ áo vải chốn sơn dã' hoặc 'Kẻ thô kệch chốn núi rừng'.",
+      "suggestion": "Kẻ áo vải chốn sơn dã đã gặp Thái tử."
+    },
+    "46": {
+      "issue": "Cụm 'đại hòm hòm' là lỗi đánh máy/sai nghĩa.",
+      "suggestion": "vị đại sư mập mạp bên cạnh"
+    },
+    "49": {
+      "issue": "Từ 'các tăng cao' sai thứ tự và cấu trúc.",
+      "suggestion": "đã là cao tăng"
+    },
+    "73": {
+      "issue": "Thiếu tên vị đại sư thứ tư trong chuỗi 'Long Tượng, Hổ Báo, Bằng' (龙象虎豹鹏: Long, Tượng, Hổ, Báo, Bằng).",
+      "suggestion": "năm vị đại sư Long, Tượng, Hổ, Báo, Bằng"
+    }
+  }
+}

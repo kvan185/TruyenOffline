@@ -1,0 +1,69 @@
+{
+  "id": 400,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi dịch nhầm '长剑' (trường kiếm) thành 'thanh kiếm dài', trong khi đoạn sau và ngữ cảnh nhân vật Mạnh Kỳ dùng đao.",
+      "suggestion": "thanh đao dài"
+    },
+    "25": {
+      "issue": "Lỗi dịch nhầm '长刀' (trường đao) thành 'thanh kiếm dài'.",
+      "suggestion": "thanh trường đao"
+    },
+    "40": {
+      "issue": "Câu Hán Việt cứng nhắc: 'Trường kiếm một phong'.",
+      "suggestion": "Trường kiếm vừa hoành, chặn đứng Thiên Chi Thương."
+    },
+    "43": {
+      "issue": "Lậm cấu trúc Hán: 'Trường đao hạ áp', 'muốn rút thân'.",
+      "suggestion": "Trường đao đè xuống, mặt Ứng Thiếu Trác đỏ bừng, toàn thân lực lượng tựa hồ bị dính chặt vào đao, muốn rút lui cũng không được."
+    },
+    "44": {
+      "issue": "Lỗi lặp từ và địa danh: 'trường trường nửa tấc', '校场' dịch là trường trường.",
+      "suggestion": "Thiên Chi Thương lại đè xuống, trường kiếm phát ra âm thanh khiến người ta buốt răng, dường như sắp gãy vụn, song túc Ứng Thiếu Trác lún sâu vào bùn đất bãi luyện võ nửa tấc, từng chút một chìm xuống!"
+    },
+    "45": {
+      "issue": "Cụm danh từ cụt lủn do dịch sát chữ Hán: 'Thuần túy lực lượng, bá đạo lực lượng!'.",
+      "suggestion": "Lực lượng thuần túy, lực lượng bá đạo!"
+    },
+    "46": {
+      "issue": "Dùng từ 'song chẩm' sai nghĩa (chẩm là gáy/gối).",
+      "suggestion": "Trường đao thu hồi, Ứng Thiếu Trác cố gắng đứng dậy, nhưng hai chân run rẩy, đôi tay bần bật, nhất thời chẳng thể rút chân ra được."
+    },
+    "47": {
+      "issue": "'quy thược' là lỗi gõ phím/convert sai chữ 鞘 (khiêu/sỏn/vỏ kiếm), dịch thành quy thược là sai nghĩa.",
+      "suggestion": "“Nhường bước.” Mạnh Kỳ thu đao vào vỏ, mỉm cười chắp tay."
+    },
+    "51": {
+      "issue": "Lọt chữ Hán 'tư hữu sở tư'.",
+      "suggestion": "Nghiêm Xung khẽ gật đầu, vẻ mặt trầm ngâm, đối thủ như vậy mới đáng mong đợi!"
+    },
+    "53": {
+      "issue": "'cúi tay' không phải thành ngữ tiếng Việt chỉ hành động拱手 (chắp tay).",
+      "suggestion": "Sau khi hắn chắp tay cáo biệt, Mạnh Kỳ nhận được tiếng reo hò, mỉm cười trở lại chỗ ngồi, quan sát cuộc đấu tiếp theo."
+    },
+    "54": {
+      "issue": "Cấu trúc lủng củng, 'vô danh tiểu tốt chỉ có lèo tèo vài người' chưa mượt.",
+      "suggestion": "Sau đó, từng trận giao lưu diễn ra, bọn họ đều bình luận vài câu, đến cuối cùng, người thắng hoặc là mấy vị có danh trên Nhân Bảng, hoặc là cao thủ thành danh nhiều năm, còn kiểu như Ứng Thiếu Trác trước kia vốn vô danh tiểu tốt thì chỉ có lèo tèo vài người."
+    },
+    "55": {
+      "issue": "Lậm cấu trúc Hán: 'lạc vào trường trung'.",
+      "suggestion": "Đúng lúc bọn họ định phân thắng bại, thách thức Mạnh Kỳ và những người khác, bỗng nhiên có một đạo nhân ảnh rơi vào giữa sân."
+    },
+    "57": {
+      "issue": "Biểu cảm 'cười khẩy' không phù hợp với ngữ cảnh 'cười trừ/cười khổ' (苦笑道).",
+      "suggestion": "Khi nhìn thấy nữ tử này, mặt Mi Tử Kính lập tức biến sắc, cười khổ nói: “Thất Cô, ngài cũng tới góp vui làm gì?”"
+    },
+    "60": {
+      "issue": "Dịch chưa thoát ý và chưa chuẩn thuật ngữ võ hiệp: 'mở Huyền Quan', 'Bán Bộ'.",
+      "suggestion": "Bạch Thất Cô hừ lạnh một tiếng: “Ta há lại không trẻ? Mới bốn mươi ba tuổi, đối với người tu luyện võ đạo như ta, đây chính là thời kỳ phong hoa chính mậu. Nếu ta nhân đây đả thông Huyền Quan, trở thành Bán Bộ Ngoại Cảnh, rồi nội ngoại giao hội, ai dám không khen ta một tiếng là Ngoại Cảnh trẻ tuổi?”"
+    },
+    "61": {
+      "issue": "Lọt tên tiếng Anh: 'Nghiêm Chong'.",
+      "suggestion": "Nàng dường như đang vô lý gây chuyện, nhưng biểu cảm của Mạnh Kỳ, Nghiêm Xung và những người khác đều đã trở nên ngưng trọng, bởi khí thế mà Bạch Thất Cô mang lại đã gần với Hà Cửu!"
+    }
+  }
+}

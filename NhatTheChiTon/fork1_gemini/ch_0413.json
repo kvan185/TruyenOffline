@@ -1,0 +1,89 @@
+{
+  "id": 413,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "8": {
+      "issue": "Dùng sai địa danh dịch nghĩa từ tiếng Hán '乱坟谷' và nhầm lẫn với phân đoạn trước.",
+      "suggestion": "Đổi 'Lạn Phần Cốc' thành 'Loạn Phần Cốc' cho đồng nhất với các đoạn khác."
+    },
+    "9": {
+      "issue": "Dịch sai bừa bãi chữ '谷' (cốc) thành 'ngục' (Thấp Mộ Ngục, ngục này).",
+      "suggestion": "Sửa thành: '...tiến tới Loạn Phần Cốc: “Thật không kém, ngày đông như xuân. Cỏ cây bừng rộ, thung lũng này quả thực có phần thần kỳ.”'"
+    },
+    "10": {
+      "issue": "Dùng sai từ 'ngục' thay cho 'cốc'.",
+      "suggestion": "Sửa 'cửa ngục' thành 'cửa cốc'."
+    },
+    "12": {
+      "issue": "Dùng sai địa danh 'Lạn Phần Cốc'.",
+      "suggestion": "Sửa 'Lạn Phần Cốc' thành 'Loạn Phần Cốc'."
+    },
+    "25": {
+      "issue": "Dùng sai địa danh 'Lạn Mộ Cốc'.",
+      "suggestion": "Sửa 'Lạn Mộ Cốc' thành 'Loạn Phần Cốc'."
+    },
+    "26": {
+      "issue": "Lỗi chính tả 'lão Chung đầu'.",
+      "suggestion": "Sửa 'lão Chung đầu' thành 'lão Chung Đầu'."
+    },
+    "29": {
+      "issue": "Dùng sai địa danh 'Lạn Mộ Cốc'.",
+      "suggestion": "Sửa 'Lạn Mộ Cốc' thành 'Loạn Phần Cốc'."
+    },
+    "32": {
+      "issue": "Dịch sai địa danh '郢城' thành 'Ỷ Thành' (thành Ấnh).",
+      "suggestion": "Sửa 'Ỷ Thành' thành 'thành Ấnh'."
+    },
+    "36": {
+      "issue": "Lỗi chính tả 'Mẫu hoa đinh'.",
+      "suggestion": "Sửa thành 'Mai hoa đinh'."
+    },
+    "37": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 洪潜 (Hồng Tiềm) thành 'Hồng Hàm'.",
+      "suggestion": "Sửa 'Hồng Hàm' thành 'Hồng Tiềm'."
+    },
+    "39": {
+      "issue": "Dịch sai địa danh '郢城' thành 'Ỷ Thành' và dùng sai từ 'lão mũi rượu' cho '酒糟鼻' (mũi rượu tiêu / gã mũi bệu).",
+      "suggestion": "Sửa 'Ỷ Thành' thành 'thành Ấnh' và 'lão mũi rượu' thành 'gã mũi rượu tiêu'."
+    },
+    "40": {
+      "issue": "Nhân vật '晋王' bị dịch thành 'Vương Tư远', lọt tên riêng khác và sai nghĩa.; Cụm '他一个盗贼拿此无用' dịch thành 'Ngài là kẻ trộm vô dụng' sai đại từ nhân xưng và nghĩa.",
+      "suggestion": "Sửa thành 'Hắn là một tên trộm, cầm vật này vô dụng'."
+    },
+    "41": {
+      "issue": "Cụm '坐地起价' dịch thành 'ngồi không chờ giá' chưa thoát nghĩa chuẩn của thành ngữ này (hét giá tại chỗ/đưa ra điều kiện tại chỗ).",
+      "suggestion": "Sửa thành 'tại chỗ hét giá'."
+    },
+    "42": {
+      "issue": "Thành ngữ '螳螂捕蝉，黄雀在后' dịch thành 'đom đóm bắt ve' là sai tên côn trùng (bọ ngựa bắt ve).",
+      "suggestion": "Sửa thành 'bọ ngựa bắt ve, chim sẻ ở sau'."
+    },
+    "46": {
+      "issue": "Cụm '‘神话’的邪魔一路追杀他' dịch thành '‘Thần Họa’ của ác ma' là sai cấu trúc sở hữu.",
+      "suggestion": "Sửa thành 'ma đầu của \"Thần Thoại\"'."
+    },
+    "47": {
+      "issue": "Đại từ nhảy ngôi và dịch sai nhân xưng ('ngươi giả vờ... hỏi ngươi có tin tức gì').",
+      "suggestion": "Sửa thành 'hắn giả vờ... hỏi thử hắn có tin tức gì'."
+    },
+    "54": {
+      "issue": "Lỗi chính tả '來援' (nguồn cội/nơi phát ra) bị dịch nhầm thành 'lao vào cứu viện'.",
+      "suggestion": "Sửa thành 'tìm nơi phát ra tiếng rên rỉ'."
+    },
+    "61": {
+      "issue": "Dịch nhầm '流苏' (Lưu Tô) thành đại từ 'hắn' và '妖女暗袭' thành 'nàng yêu quái tấn công thầm lặng'.",
+      "suggestion": "Sửa thành 'trông cậy vào Lưu Tô, cầu xin hắn cứu trị, ai ngờ lại bị yêu nữ đánh lén'."
+    },
+    "62": {
+      "issue": "Xưng hô '这位朋友' dịch thành 'Bạn hiền này' nghe chưa đúng khẩu khí giang hồ tiểu thuyết.",
+      "suggestion": "Sửa thành 'Vị bằng hữu này'."
+    },
+    "65": {
+      "issue": "Lỗi chính tả '郢城' bị dịch thành 'Tỉnh Thành'.",
+      "suggestion": "Sửa thành 'Dĩnh Thành'."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": 378,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "24": {
+      "issue": "Thiếu từ 'đứng' hoặc 'ở' trong cụm '双双门边'.",
+      "suggestion": "Đẩy cửa phòng ra, Mạnh Kỳ thấy Hoàng Phủ Phi và Hoàng Phủ phu nhân đều đứng bên cửa..."
+    },
+    "25": {
+      "issue": "Lỗi chính tả tên riêng: 'Tái Ngoại Thần Tò' phải là 'Tái Ngoại Thần Đà'.",
+      "suggestion": "Hồng Tuyến phu nhân và Tái Ngoại Thần Đà vào trong, khép lại cánh cửa."
+    },
+    "32": {
+      "issue": "Dùng đại từ 'hắn' không phù hợp khi Hoàng Phủ Phi nói về cha mình (gia phụ).",
+      "suggestion": "Hoàng Phủ Phi mặt mày đỏ bừng, vẻ kích động khó kìm: 'Đã từng nghe... khó lẽ, chẳng lẽ đạo trưởng đã gặp gia phụ trong lăng tẩm? Ngài... ngài vẫn ổn chứ?'"
+    },
+    "34": {
+      "issue": "Từ 'mủi mưng' bị sai chính tả và hơi thô so với văn phong võ hiệp.",
+      "suggestion": "Mạnh Kỳ không trả lời trực tiếp câu hỏi của Hoàng Phủ Phi, mà nửa thật nửa giả thêm thắt kể lại chuyện ác quỷ: 'Hoàng Phủ trang chủ và những người khác được truyền thừa thần công đều mừng rỡ khôn xiết, nhưng không ngờ đã bị ác quỷ nhập thân, đợi đến tuổi chiều tà, gần đất xa trời, ác quỷ đành phải quay về, thế là họ lần lượt biến thành những kẻ sống dở chết dở canh giữ lăng mộ, không, có kẻ vì thời gian quá lâu, nhục thân đã chết hoàn toàn, thối rữa mưng mủ.'"
+    },
+    "36": {
+      "issue": "Lỗi chính tả tên riêng: 'Tái Ngoại Thần Tò'.",
+      "suggestion": "Hồng Tuyến phu nhân và Tái Ngoại Thần Đà cũng có cảm giác tương tự, không ngờ vụ việc chấn động và quỷ dị nhất võ lâm lại do ác quỷ gây ra."
+    },
+    "42": {
+      "issue": "Dùng từ 'pháp pháp' (lặp từ), 'thế gian chỉ biết Hoàng Phủ Tao từ lăng mộ bí ẩn nhận được truyền thừa pháp pháp sấm sét... chọn pháp pháp sẵn có', sai 'Ngũ Sấm Chân Ký và Thần Tiêu Mác Pháp'.",
+      "suggestion": "Thế gian chỉ biết Hoàng Phủ Tao từ lăng mộ bí ẩn nhận được truyền thừa Lôi霆 chính pháp, nhờ đó bứt phá nhanh chóng, trở thành Ngoại Cảnh, thay trời hành phạt, nhưng họ không rõ Hoàng Phủ Tao không trực tiếp chọn công pháp sẵn có, mà từ một vết sấm cổ xưa thấu hiểu nhiều bí mật, nửa truyền thừa nửa tự diễn, nên mới có Ngũ Lôi Chân Quyết cùng Thần Tiêu Mao Pháp."
+    },
+    "44": {
+      "issue": "Dịch sai chủ ngữ đoạn '孟奇难掩内心得瑟... 不难推断出他是自行悟法', biến 'ta tự mình ngộ pháp' thành Mạnh Kỳ tự xưng 'ta'.",
+      "suggestion": "Mạnh Kỳ khó giấu được nội tâm đắc ý, Hoàng Phủ Tao dĩ nhiên không thể mở miệng kể cho hắn bí mật, nhưng phàm đi qua, ắt để lại dấu vết, kết hợp các loại manh mối, không khó suy ra đối phương là tự mình ngộ pháp."
+    },
+    "46": {
+      "issue": "Dùng từ 'pháp' cụt lủn và lặp ('chọn pháp có khuyết điểm, còn các pháp sẵn có... ngoại trừ tự ngộ pháp').",
+      "suggestion": "Vì vậy, có thể phá vỡ xiềng xích của tiền nhân, trở thành mạnh nhất các đời, Hoàng Phủ Tao chắc chắn không chọn công pháp có khuyết điểm, mà công pháp sẵn có trong lăng mộ đều có tì vết, ngoại trừ tự mình ngộ pháp, không còn khả năng nào khác."
+    },
+    "47": {
+      "issue": "Lỗi dịch từ '壮年发疯' (tráng niên phát điên / phát điên lúc tráng niên) thành 'trưởng thành phát điên'.",
+      "suggestion": "Ngược lại, sự lựa chọn của Hoàng Phủ Tao cũng tạo thành việc hắn “phát điên khi tráng niên”, ác quỷ không thể ngồi chờ hắn phá vỡ cảnh giới!"
+    },
+    "48": {
+      "issue": "Cụm từ 'tiền âm khiếu huyệt' dịch chưa thuận, và lặp từ 'khiếu'.",
+      "suggestion": "Trong lúc nói chuyện, tâm thần của Mạnh Kỳ nửa chìm trong huyệt vị Tiền Âm Khiếu, nơi còn gọi là Tinh Khiếu, khiếu của tinh khí, khiếu của sinh mệnh."
+    },
+    "50": {
+      "issue": "Dịch lạm dụng từ 'sự' và 'bốc hơi', chưa sát văn phong võ hiệp.",
+      "suggestion": "Mạnh Kỳ vận chuyển khiếu huyệt nơi đó, luyện hóa tinh khí, từ đan điền xoáy lên, qua sự thấm đẫm của nước, sự sinh phát của mộc, sự bốc hơi của lửa, sự thu liễm của kim, hóa thành kỳ diệu chi khí, dung hợp dược lực, xuyên vào huyền quan, bổ ích linh hồn, khôi phục tinh thần."
+    },
+    "53": {
+      "issue": "Dịch '皇甫庄主' thành 'Chủ tịch Hoàng Phủ Trang' là sai ngữ cảnh cổ trang/võ hiệp.",
+      "suggestion": "Trong lúc vội vã khôi phục, Mạnh Kỳ tiếp tục nói: “Thứ hai là Hoàng Phủ Trang chủ đã lấy đi một vật phẩm từ sâu thẳm lăng mộ, gián tiếp tăng cường sức mạnh của ác quỷ, vì vậy ác quỷ mới có thể phát nạn thành công, khống chế hắn, khiến hắn phát điên.”"
+    },
+    "57": {
+      "issue": "Dùng từ 'sư huynh trưởng' nghe không tự nhiên.",
+      "suggestion": "Hoàng Phủ Phi lùi lại hai bước, vừa kinh vừa sợ nói: “Ta, ta đã đưa cho đại sư huynh rồi, huynh ấy, huynh ấy sẽ không có chuyện gì chứ?”"
+    },
+    "59": {
+      "issue": "Dịch sai '玄武佩' (Huyền Vũ Bội) thành 'Huyền Vũ Bối'.",
+      "suggestion": "Cùng lúc ấy, hắn thở phào nhẹ nhõm, Huyền Vũ Bội quả nhiên đã bị Hoàng Phủ Tao lấy đi."
+    },
+    "62": {
+      "issue": "Thiếp phụ (vợ tôi) không khớp với ngoại tại của nhân vật nói là nữ (Hoàng Phủ phu nhân nói về chồng mình).",
+      "suggestion": "Phu quân / Ngoại tử"
+    },
+    "64": {
+      "issue": "Hoàng Phủ Thỉnh sai tên riêng. Bản gốc là 皇甫涛 (Hoàng Phủ Đào).",
+      "suggestion": "Hoàng Phủ Đào"
+    },
+    "66": {
+      "issue": "Tái Ngoại Thần Tò lỗi chính tả (Thần Đà/Thần Đà mới đúng âm Hán Việt của 驼).",
+      "suggestion": "Tái Ngoại Thần Đà"
+    },
+    "68": {
+      "issue": "Thiếp phụ không đúng, Hoàng Phủ phu nhân đang nhắc tới chồng (ngoại tử).",
+      "suggestion": "phu quân"
+    },
+    "70": {
+      "issue": "Huyền Vũ Bảo không chuẩn, gốc là 玄武佩 (Huyền Vũ bội); Thầy Tẩy Nguyệt lạm dụng từ thuần Việt không hợp văn phong; Hở Tham Thương sai chính tả (Hà Tham Thương).",
+      "suggestion": "Huyền Vũ bội; Tẩy Nguyệt tiên sinh; Hà Tham Thương"
+    },
+    "71": {
+      "issue": "Hoàng Phủ Thỉnh sai tên riêng.",
+      "suggestion": "Hoàng Phủ Đào"
+    },
+    "72": {
+      "issue": "Hoàng Phủ Thỉnh sai tên riêng.",
+      "suggestion": "Hoàng Phủ Đào"
+    }
+  }
+}

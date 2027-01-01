@@ -1,0 +1,57 @@
+{
+  "id": 387,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'tiểu gia gia' dịch '少爷' là sai hoàn toàn nghĩa (tiểu gia gia là ông nội nhỏ).",
+      "suggestion": "Hãy nói với thiếu gia nhà ngươi, Tô mỗ tự nhiên sẽ đúng hẹn đến dự tiệc."
+    },
+    "10": {
+      "issue": "Dùng từ 'chín khuyết' thay vì 'Cửu Khiếu'; 'nước tới lửa' là dịch thô từ '水里来火里去'.",
+      "suggestion": "có lẽ sẽ yên ổn trở thành Cửu Khiếu... qua bao phen sinh tử"
+    },
+    "20": {
+      "issue": "Thứ tự dịch '六扇门文安衙门' bị đảo lộn và thừa chữ 'và'.",
+      "suggestion": "Họ đi ngang qua nha môn Lục Phiến Môn ở Văn An."
+    },
+    "23": {
+      "issue": "Lỗi dịch từ '狂' (Cuồng) thành 'Cường'.",
+      "suggestion": "“Cuồng, cuồng đao Tô Mạnh thứ hạng lại tăng lên!”"
+    },
+    "27": {
+      "issue": "Lỗi dịch '硬功' thành 'cứng công', '搏命' thành 'bạc mệnh', '右手刀' thành 'đao hữu thủ', '左手之剑' thành 'kiểm tả thủ', '不催发精血' thành 'xui phát'.",
+      "suggestion": "Võ công: Thất Khiếu, ban đầu tu luyện Kim Chung Tráo, hiện tại nghi ngờ chuyển tu ngoại công hộ thân tương tự... chuyên tâm liều mạng... không thúc giục tinh huyết..."
+    },
+    "28": {
+      "issue": "Đoạn này bị lọt tiếng Anh hoàn toàn (Borrowing the treasure weapon...).",
+      "suggestion": "Dựa vào bảo binh trong tay, hắn còn có thể diễn hóa đao chiêu ngoại cảnh mang thuộc tính lôi đình, dốc toàn lực thì có thể phát ra một kích gần như ngoại cảnh. Đồng thời, đao đạo đã thành, tinh nghĩa nhập hóa, bước vào hàng đại gia, ngoài ra còn có thủ đoạn triệu hồi thiên lôi."
+    },
+    "29": {
+      "issue": "Lỗi dịch '搏杀' thành 'Bạc sát', '长川街头' dịch nhầm thành 'Giang Trường Trường Xuyên phố đầu'.",
+      "suggestion": "Chiến tích: Chém chết ‘Bạch Đầu Tù Cưu’ An Quốc Tà... trên phố Trường Xuyên ở Giang Châu..."
+    },
+    "30": {
+      "issue": "Lỗi lọt chữ 'etc' và cụm từ 'thiện tại' (tiếng Trung lọt vào bản dịch), '山道旁神庙外' dịch chưa mượt.",
+      "suggestion": "thân phụ Kim Chung Tráo và các ngoại công khác, rõ ràng giỏi đối phó với những tình huống tương tự hơn các cao thủ Nhân Bảng khác."
+    },
+    "49": {
+      "issue": "Cụm 'bỏ tay' chưa rõ nghĩa trong ngữ cảnh chắp tay/để tay sau lưng, và 'khăn lụa' chưa chính xác bằng 'khăn trùm đầu/khăn xếp' (纶巾).",
+      "suggestion": "Hắn lặng lẽ đứng bên bờ cầu, chắp tay nhìn những câu đố treo trên cây gần đó, áo xanh thanh lịch, đầu đội khăn quấn, phong thái nho nhã, tự do."
+    },
+    "52": {
+      "issue": "Cụm 'năm chiếu' là lỗi gõ phím/convert sai nghĩa của '五官' (ngũ quan).",
+      "suggestion": "“Ngươi chính là Lữ Kiến?” Công tử áo xanh quay đầu, để lộ một khuôn mặt với ngũ quan thoạt nhìn cổ phác, nhưng kết hợp lại với nhau lại toát lên sức hút kỳ dị như thần ma, giọng nói trầm ổn, nặng trĩm."
+    },
+    "53": {
+      "issue": "Từ '机灵' trong '打了个机灵' ở đây là giật mình, rùng mình tỉnh ngộ, dịch là 'cơ linh' là sai nghĩa.",
+      "suggestion": "Lữ Kiến giật mình thon thót, hoàn hồn lại: “Chính là tại hạ, không biết công tử có việc gì muốn hỏi?”"
+    },
+    "56": {
+      "issue": "Câu gốc '阁下是金家之人？' (Các hạ là người nhà họ Kim?) nhưng bản dịch lại dịch thành 'Đệ hạ là người nhà họ Kim?', sai đại từ xưng hô.",
+      "suggestion": "Lữ Kiến nhìn sang hai bên, ra hiệu cho vệ sĩ đưa Lữ Hỏa đi xa hơn một chút, rồi mới chắp tay nói: “Các hạ là người nhà họ Kim?”"
+    }
+  }
+}

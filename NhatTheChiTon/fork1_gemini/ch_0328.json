@@ -1,0 +1,41 @@
+{
+  "id": 328,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "0": {
+      "issue": "Câu dịch 'con đường dài sạch sẽ' nghe lậm cấu trúc Hán và thô, 'đối diện từ xa' chưa thoát ý '遥遥相对' (đứng từ xa đối chọi nhau).",
+      "suggestion": "Trong chốc lát, trên con đường dài vắng lặng, chỉ còn lại hai người đứng cách nhau một khoảng xa, giằng co đối chọi."
+    },
+    "18": {
+      "issue": "Đoạn dịch \"一体双魂\" thành \"nhị thể song hồn\" và câu \"胎中之迷带来\" dịch thành \"Nhờ bối rối trong thai nhi mang đến\" là sai nghĩa hoàn toàn, lậm QT.",
+      "suggestion": "Sửa thành: \"Loại lớn của chứng Ly Hồn là 'nhất thể song hồn' (một thể hai hồn), từ xưa đã có, có kẻ bẩm sinh đã thế, do Thai trung chi mê mang lại, có kẻ bị 'mượn xác hoàn hồn'... lão phu đã từng chữa khỏi một ca 'nhất thể song hồn'.\""
+    },
+    "22": {
+      "issue": "Cụm 'tuổi thơ còn non trẻ' thừa thãi và lủng củng; 'sáu bảy khuyết' là dịch sai từ '六七窍' (lục thất khiếu - sáu bảy huyệt khiếu); 'tim sinh khát vọng' lậm cấu trúc Hán.",
+      "suggestion": "Phép công của hắn tu luyện rất mạnh, tuổi còn nhỏ đã có thể đánh bại kẻ địch mạnh ở sáu bảy khiếu, thật khiến người ta khao khát ngưỡng mộ, nhưng lại khiến bản thân rơi vào cảnh chật vật thế này..."
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'ngải huyệt' phải là '哑穴' (á huyệt - huyệt câm).",
+      "suggestion": "Mạnh Kỳ búng ngón tay bắn ra một luồng chỉ phong, giải khai á huyệt cho hắn, đồng thời nhắc nhở Phùng Nguyên Tĩnh và những người khác chú ý 'nước bọt'."
+    },
+    "43": {
+      "issue": "Lỗi dấu câu: 'người sống một đời. Ai mà chẳng...' ngắt câu sai vị trí.",
+      "suggestion": "người sống một đời, ai mà chẳng chút âm u?"
+    },
+    "44": {
+      "issue": "Lỗi dấu câu: 'cưới thiếp. Hại những đồng môn...' ngắt câu sai.",
+      "suggestion": "cưới thiếp, hại những đồng môn thường ngày không hợp?"
+    },
+    "65": {
+      "issue": "Câu 'Nhưng ‘tà ma’ nói hắn không tin, bảo ta tập trước.' dịch sai ngữ cảnh và đại từ; bản gốc là 段瑞复述义父的话时提到‘邪魔’自稱或别人称呼，此处逻辑混乱。",
+      "suggestion": "Nhưng 'Tà Ma' nói hắn không tin, bảo ta luyện trước."
+    },
+    "73": {
+      "issue": "Dịch '长街' (đường dài, phố dài) thành 'trường đình' là sai nghĩa (trường đình là chòi nghỉ mát bên đường).",
+      "suggestion": "Đang đi trên phố dài, Mạnh Kỳ bỗng cảm thấy trong lòng dao động..."
+    }
+  }
+}
