@@ -1,0 +1,21 @@
+{
+  "id": 645,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "22": {
+      "issue": "Dịch sai từ gốc '日陨' (Nhật Vẫn - Mặt Trời rơi/hủy diệt) thành 'Nhật Uẫn'.",
+      "suggestion": "Nhật Vẫn"
+    },
+    "34": {
+      "issue": "Dịch sai từ gốc '日陨' (Nhật Vẫn) thành 'Nhật Uẫn'.",
+      "suggestion": "Nhật Vẫn"
+    },
+    "36": {
+      "issue": "Cụm '升出第二个念头' dịch '升出' thành 'sức/nảy sinh' nhưng dùng 'sân xuất' hoặc 'nảy sinh' sẽ thuần việt hơn. 'nảy sinh ý nghĩ' mượt hơn 'sức ra'.",
+      "suggestion": "nảy sinh ý nghĩ thứ hai"
+    }
+  }
+}

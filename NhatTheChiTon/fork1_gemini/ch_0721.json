@@ -1,0 +1,33 @@
+{
+  "id": 721,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "21": {
+      "issue": "Dùng 'Thượng Tam Phẩm' không nhất quán với câu 13 và 14 (Hạ tam phẩm).",
+      "suggestion": "Thượng tam phẩm"
+    },
+    "23": {
+      "issue": "Từ 'minh hoàng' bị lặp và đảo cấu trúc lủng củng ở 'bào rộng màu vàng minh hoàng'.",
+      "suggestion": "người mặc trường bào màu minh hoàng rộng rãi"
+    },
+    "26": {
+      "issue": "Tương tự lỗi ở câu 23, lặp từ 'minh hoàng'.",
+      "suggestion": "Người mặc trường bào màu minh hoàng rộng rãi"
+    },
+    "43": {
+      "issue": "Câu 'Cực kỳ dễ bị phát hiện!' ngắt câu cụt lủn so với cấu trúc liền mạch bên CN.",
+      "suggestion": "Cực kỳ dễ bị phát hiện."
+    },
+    "45": {
+      "issue": "Dùng 'tâm thân' lạm dụng cấu trúc Hán, tiếng Việt thông thường là 'thân tâm'.",
+      "suggestion": "Mạnh Kỳ thân tâm bình lặng, không kiêu không nôn nóng, tựa như lần chờ đợi Lang Vương năm ấy."
+    },
+    "50": {
+      "issue": "Dùng 'hơi thở' không đồng nhất với các câu đếm nhịp thở trước đó (nhịp thở).",
+      "suggestion": "Mười nhịp thở... Huyết thống Dị Ma của Sâm La Thiên Quân bỗng nảy sinh dự cảm..."
+    }
+  }
+}

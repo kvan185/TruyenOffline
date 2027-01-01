@@ -1,0 +1,29 @@
+{
+  "id": 718,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "38": {
+      "issue": "Thiếu vắng dấu chấm lửng/ngắt câu thành câu hoàn chỉnh giữa hai mệnh đề '玄龟本身就是，孟奇现在只差...' gây ngắt cụt ý.",
+      "suggestion": "Trị rùa đen bản thân đã là thế, Mạnh Kỳ hiện tại..."
+    },
+    "43": {
+      "issue": "Cụm 'loạt đạo bào' nghe hơi hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "đạo bào các loại"
+    },
+    "46": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Từ 'cộng chủ' dùng đúng nghĩa Hán Việt nhưng trong văn cảnh này dịch là 'chủ chung' hoặc 'minh chủ chung' sẽ thuần Việt và thoát ý hơn.; Cụm 'mũi nhọn binh phong' bị lặp từ (mũi nhọn và binh phong đều chỉ hướng đánh).",
+      "suggestion": "binh phong quét sạch"
+    },
+    "60": {
+      "issue": "Thiếu dấu ngoặc kép ở đầu câu thoại do lỗi đoạn gốc dính dấu ngoặc đơn ở cuối.",
+      "suggestion": "\"Nhiệm vụ nhánh..."
+    }
+  }
+}

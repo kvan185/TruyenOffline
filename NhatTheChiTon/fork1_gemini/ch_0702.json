@@ -1,0 +1,45 @@
+{
+  "id": 702,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 94,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "11": {
+      "issue": "Câu thoại gốc '当即问道。' bị ngắt dấu chấm sai thành hai câu.",
+      "suggestion": "\"Là gì?\" Mạnh Kỳ không che giấu, lập tức hỏi."
+    },
+    "23": {
+      "issue": "Cụm 'quả thực vào cơ thể' dịch sát nghĩa và lậm cứng.",
+      "suggestion": "sau khi quả vào cơ thể"
+    },
+    "34": {
+      "issue": "Vế 'không phải đối thủ của nàng lúc đang suy yếu' có đại từ và vị trí bổ ngữ gây lộn xộn chủ thể (ai suy yếu?).",
+      "suggestion": "bản thân đang chịu sự phản phệ của Thiên Tâm Ngã Ý Quyết, không phải là đối thủ của nàng lúc này"
+    },
+    "65": {
+      "issue": "Từ 'mặt dày' trong ngữ cảnh này đảo ngược ý nghĩa so với bản gốc '脸皮薄' (mặt mỏng, da mặt mỏng).",
+      "suggestion": "Chẳng lẽ phu quân da mặt mỏng, ngại ngùng?"
+    },
+    "66": {
+      "issue": "Dịch nhầm '脸皮薄' thành 'mặt dày', khiến câu nói trở nên mâu thuẫn.",
+      "suggestion": "Ta có gì mà da mặt mỏng chứ? Dù sao chuyện này, nam nhân cũng không hề thiệt thòi!"
+    },
+    "67": {
+      "issue": "Từ 'lại nhu hòa' (再揉) ở đây ý chỉ ánh mắt day dỗ, vò võ hoặc day động mang tính quyến rũ/thân mật hơn là chỉ thuần túy nhu hòa.",
+      "suggestion": "Ánh mắt Cố Tiểu Tang lại day động, tựa như một hồ nước..."
+    },
+    "83": {
+      "issue": "Câu 'đâu cần phải thúc động' lậm cấu trúc Hán, chưa mượt mà trong văn phong võ hiệp.",
+      "suggestion": "Cách thiếp thân thoát ra vốn không cần thúc giục."
+    },
+    "88": {
+      "issue": "Cụm 'có bảy tám phần nắm chắc giết được chàng' nghe lợn cợn, chưa thuận miệng tiếng Việt.",
+      "suggestion": "nếu thiếp thân ra tay lúc này, có bảy tám phần chắc chắn giết được chàng."
+    },
+    "93": {
+      "issue": "Bản dịch 'quất ngựa truy phong' làm sai lệch ý nghĩa giễu cợt của nguyên tác ('拔x无情' - qua cầu rút ván / quất xong phủi đít / vô tình sau khi ân ái).",
+      "suggestion": "Đây tính là qua cầu rút ván sao?"
+    }
+  }
+}

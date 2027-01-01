@@ -1,0 +1,17 @@
+{
+  "id": 711,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "39": {
+      "issue": "Thiếu từ khi dịch câu '在短时间内宗师相抗'",
+      "suggestion": "trong thời gian ngắn có thể chống lại tông sư"
+    },
+    "59": {
+      "issue": "Lỗi chính tả từ '飘荡' (phiêu đãng/bay lượn) trong bản gốc bị dịch thành 'dải lụa đen', trong khi ngữ cảnh trước đó dùng '黑带' (hắc đới - đai đen/dải băng đen). Bản dịch viết '黑色飘荡' thành 'dải lụa đen bị chém thành từng đoạn' là sót danh từ.",
+      "suggestion": "dải băng đen bị chém thành từng đoạn"
+    }
+  }
+}

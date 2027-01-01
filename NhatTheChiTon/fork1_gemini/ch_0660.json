@@ -1,0 +1,29 @@
+{
+  "id": 660,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "21": {
+      "issue": "Lỗi chính tả 'trong' thành 'trên' hoặc thiếu dấu",
+      "suggestion": "bất kể biến hóa có nhiều hay hoa mỹ thế nào"
+    },
+    "61": {
+      "issue": "Thiếu từ 'phản' sau 'mang theo ánh xanh' hoặc 'phản phất/ánh xanh'",
+      "suggestion": "Trong tay hắn xách một thanh trường kiếm lấp lánh ánh xanh, nhàn nhã chém xuống."
+    },
+    "64": {
+      "issue": "Dịch thô '游历的力量' (sức mạnh du lịch/lưu động)",
+      "suggestion": "cho đến tận cùng vũ trụ, nguồn năng lượng xung quanh bị hấp thu toàn bộ"
+    },
+    "75": {
+      "issue": "Lỗi đánh máy 'thái độ'",
+      "suggestion": "\"Bạch\", \"Tào Thái\" đầu cắm xuống đất, thất khiếu phun máu, trút hơi thở cuối cùng."
+    },
+    "79": {
+      "issue": "Câu dịch bị cụt đuôi, thiếu nửa sau",
+      "suggestion": "Gia chủ Tào gia cầm trong tay một cây thước dài ngưng tụ bởi tử sắc lôi đình, khí thế bừng bừng sẵn sàng xuất thủ."
+    }
+  }
+}

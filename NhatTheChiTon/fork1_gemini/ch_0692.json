@@ -1,0 +1,33 @@
+{
+  "id": 692,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "20": {
+      "issue": "Từ 'tiêu diêu' dùng sai nghĩa trong văn cảnh này (tiêu diêu nghĩa là thong dong, tự tại, ở đây bản gốc là 消弭 - tiêu mỉ/tiêu trừ hoặc tiêu biến).",
+      "suggestion": "tiêu biến vào hư vô, trở về trạng thái ban đầu."
+    },
+    "22": {
+      "issue": "Cụm 'hồng trần thê lương' dịch sai nghĩa chữ '种种' (chủng chủng: đủ loại, muôn vẻ), gốc không có ý thê lương.",
+      "suggestion": "hồng trần muôn vẻ"
+    },
+    "23": {
+      "issue": "Cụm 'Ngón tay bạch ngọc như ngọc' lặp từ 'ngọc'.",
+      "suggestion": "Ngón tay trắng muốt như ngọc"
+    },
+    "35": {
+      "issue": "Từ 'tiêu diêu' sai nghĩa tương tự câu 20.",
+      "suggestion": "oanh nhiên tiêu biến"
+    },
+    "37": {
+      "issue": "Cụm 'tại hào ly chi gian' và 'kiểm chế chi lực khả xưng biến thái' lậm cấu trúc Hán Việt cứng nhắc, đọc không mượt.",
+      "suggestion": "vậy mà trong gang tấc lại đổi chiêu, khả năng khống chế có thể gọi là biến thái!"
+    },
+    "73": {
+      "issue": "Cụm 'núi sông sông ngòi' bị lặp từ sông ngòi, bản gốc là 山川河流 (sơn xuyên hà lưu).",
+      "suggestion": "Sửa thành 'sơn hà xã hội' hoặc 'núi non sông ngòi'."
+    }
+  }
+}

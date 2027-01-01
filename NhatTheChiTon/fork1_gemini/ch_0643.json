@@ -1,0 +1,53 @@
+{
+  "id": 643,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 94,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Dùng từ \"người máu xanh\" không nhất quán với \"người Lam Huyết\" ở các câu trước.",
+      "suggestion": "người Lam Huyết"
+    },
+    "22": {
+      "issue": "Dùng từ \"người Máu Xanh\" không nhất quán với \"người Lam Huyết\".",
+      "suggestion": "người Lam Huyết"
+    },
+    "26": {
+      "issue": "Dùng từ \"Người Máu Xanh\" không nhất quán.",
+      "suggestion": "Người Lam Huyết"
+    },
+    "27": {
+      "issue": "Cụm từ \"Cửu Chỉ của người Máu Xanh\" chưa mượt.",
+      "suggestion": "Cửu Chỉ của người Lam Huyết"
+    },
+    "30": {
+      "issue": "Cụm từ \"Cửu Chỉ蓝血元神\" dịch sót, \"Cửu Chỉ蓝血\" là tên nhân vật hoặc danh hiệu.",
+      "suggestion": "nguyên thần của Cửu Chỉ Lam Huyết"
+    },
+    "36": {
+      "issue": "Cụm từ \"biết rõ ràng rằng\" hơi lặp ý.; Cụm từ \"Cửu Chỉ蓝血\" chưa dịch đầy đủ.",
+      "suggestion": "Cửu Chỉ Lam Huyết"
+    },
+    "50": {
+      "issue": "Dấu chấm bị ngắt nhầm giữa câu.",
+      "suggestion": "hóa thành một cự chưởng chộp tới."
+    },
+    "67": {
+      "issue": "Dùng từ 'ngược sát' mang sắc thái hiện đại/game.",
+      "suggestion": "chỉ có đường bị tàn sát"
+    },
+    "87": {
+      "issue": "Dùng từ 'bốc hơi' thì thừa từ 'sạch sẽ' hoặc sai từ 'bị bốc hơi sạch sẽ' (chữ '蒸空' ở đây nghĩa là làm khô cạn/bốc hơi nước, 'bị bốc hơi' đã là hoàn tất).",
+      "suggestion": "Biển lôi đình biến mất, giữa không trung chỉ còn lại một cường giả Lam Huyết, pháp tướng sau lưng hóa thành vòng xoáy, thân thể khô quắt, dường như nước trong người đã bị bốc hơi cạn sạch."
+    },
+    "93": {
+      "issue": "Dịch '帮手' thành 'viện binh' nghe mang màu sắc quân sự hiện đại/chiến tranh, trong văn cảnh võ hiệp tiên hiệp nên dịch là 'đồng bọn' hoặc 'tay sai/trợ thủ'.",
+      "suggestion": "\"Đồ hèn nhát, còn đồng bọn không? Ta có thể đánh mười tên!\""
+    }
+  }
+}

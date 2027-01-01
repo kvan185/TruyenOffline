@@ -1,0 +1,17 @@
+{
+  "id": 658,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "24": {
+      "issue": "Lỗi chính tả: '节外生技' nghĩa là 'tiết ngoại sinh chi' (sinh chuyện ngoài ý muốn), bản dịch gõ sai thành 'sinh技'.",
+      "suggestion": "Chuyện thảo nguyên không liên quan gì đến mình, tốt nhất đừng gây thêm rắc rối!"
+    },
+    "32": {
+      "issue": "Dấu câu lạm dụng (chấm thay cho phẩy): 'Và. Nếu' -> 'Và nếu'.",
+      "suggestion": "Hơn nữa, nếu Tào Hiến Chi có tư tâm, đặt tầm quan trọng của gia tộc sau bản thân, mọi chuyện sẽ thuận buồm xuôi gió, mình muốn tránh né rủi ro thì luôn phải trả giá chút ít."
+    }
+  }
+}

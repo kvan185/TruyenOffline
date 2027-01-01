@@ -1,0 +1,17 @@
+{
+  "id": 689,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "17": {
+      "issue": "Lỗi đánh máy dấu chấm trong tên riêng/thuật ngữ: 'Mạnh奇.玄功' bị lọt dấu chấm.",
+      "suggestion": "Mạnh Kỳ và Huyền Công"
+    },
+    "53": {
+      "issue": "Cụm từ 'má lúm đồng tiền nông nông' nghe rất ngô nghê và không tự nhiên trong văn phong tiên hiệp.",
+      "suggestion": "Cố Tiểu Tang cười tủm tỉm má lúm đồng tiền nông sâu..."
+    }
+  }
+}

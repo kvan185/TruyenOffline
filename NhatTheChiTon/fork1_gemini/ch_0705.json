@@ -1,0 +1,25 @@
+{
+  "id": 705,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "55": {
+      "issue": "Dấu chấm hỏi giữa câu làm đứt quãng ý nghĩa.",
+      "suggestion": "Dù ngươi chạy nhanh thì sao? Có thể trốn thoát sự truy đuổi của cổ trùng, sự kết nối ngầm của Nguyên Thần không? Cả vùng Nam Hoang này, sẽ không còn chỗ cho ngươi dung thân!"
+    },
+    "58": {
+      "issue": "Lỗi chính tả 'cho' thành 'với'",
+      "suggestion": "Ngươi đang nói đến cái bố trí để liên lạc với phân đàn kia sao?"
+    },
+    "83": {
+      "issue": "Câu gốc '满头白发如根根细蛇' nghĩa là mái tóc trắng xõa ra tua tủa như những con rắn nhỏ, bản dịch 'tóc trắng như những con rắn nhỏ đang mở bừng mắt' bị lủng củng và gộp sai vế.",
+      "suggestion": "Một lão giả đầu tóc trắng phơ tua tủa như những con rắn nhỏ bỗng mở bừng mắt, đầy vẻ giận dữ:"
+    },
+    "89": {
+      "issue": "Từ 'tầng lớp cao tầng' bị lặp từ (tầng lớp - cao tầng).",
+      "suggestion": "Mạnh Kỳ xách Lưu Hỏa, bay về phía núi Trường Xà, hắn cố ý không che giấu hoàn toàn hành tung, tránh để cao tầng Huyết Y Giáo không có manh mối, đành phải mời \"Huyết Hải La Sát\" xuất sơn!"
+    }
+  }
+}

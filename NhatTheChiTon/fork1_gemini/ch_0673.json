@@ -1,0 +1,21 @@
+{
+  "id": 673,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "31": {
+      "issue": "Cụm 'ý chí sắc bén' dịch từ 锋利之意 chưa chuẩn bối cảnh vật lý (độ sắc bén/phong mang).",
+      "suggestion": "sắc bén dường như có thể đâm xuyên vạn vật."
+    },
+    "55": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Dùng từ 'Quanh sát' sai chính tả.",
+      "suggestion": "Quan sát tứ phía"
+    }
+  }
+}

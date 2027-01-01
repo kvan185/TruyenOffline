@@ -1,0 +1,17 @@
+{
+  "id": 683,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 29,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "3": {
+      "issue": "Cụm từ 'thâm cư xuất thế' sai nghĩa và lậm Hán Việt. Nguyên tác '深居简出' nghĩa là thâm cư giản xuất, ít ra ngoài giao du.",
+      "suggestion": "vốn ít khi ra ngoài"
+    },
+    "16": {
+      "issue": "Câu 'Mạnh Kỳ coi như không thấy' dùng từ chưa thoát nghĩa sát bản gốc '视若罔顾' (xem như không thấy/làm ngơ).",
+      "suggestion": "Mạnh Kỳ làm như không thấy"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 682,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 4,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh '撑'",
+      "suggestion": "hắn chống ô giấy dầu"
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '悠长'",
+      "suggestion": "khí tức dài lâu hoặc miên man"
+    },
+    "9": {
+      "issue": "Dùng từ 'sa sảng' (từ Hán Việt không chuẩn cho tính từ chỉ khí chất nữ nhi)",
+      "suggestion": "vẻ hào sảng"
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt chữ '垂'",
+      "suggestion": "hàng mi rủ xuống"
+    },
+    "11": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '抖落'",
+      "suggestion": "rũ sạch"
+    },
+    "35": {
+      "issue": "Lọt tiếng Trung '孕育著'",
+      "suggestion": "huyết nhục ẩn chứa"
+    }
+  }
+}

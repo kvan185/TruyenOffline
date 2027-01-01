@@ -1,0 +1,29 @@
+{
+  "id": 647,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "36": {
+      "issue": "Tên riêng '王思远' bị dịch sai thành 'Vương Tư Vẫn' ở dòng 36 và 37.",
+      "suggestion": "Vương Tư Viễn"
+    },
+    "48": {
+      "issue": "Chưa mượt, câu Hán Việt dài dòng",
+      "suggestion": "\"Vương gia ta trước thời Số Thánh, tuy chưa có gia huấn 'Quẻ không thể tính tận, việc không thể làm tuyệt', nhưng hành sự cũng chẳng thể gọi là ngang ngược, vẫn biết nhẫn nhục chịu đựng, nếu không thì không đủ sức vượt qua các kiếp nạn như Yêu Loạn Đại Địa để truyền thừa đến thời Bá Vương.\""
+    },
+    "63": {
+      "issue": "Dịch chưa sát nghĩa 'hơn nữa sau này ngươi khó tránh khỏi việc trải qua đủ loại bí mật'",
+      "suggestion": "\"hơn nữa sau này ngươi sẽ không tránh khỏi việc tiếp xúc với đủ loại bí sử.\""
+    },
+    "71": {
+      "issue": "Thiếu động từ 'làm' trong cụm 'đang làm việc thiện'",
+      "suggestion": "Chẳng lẽ Vương đại công tử cũng đang làm việc thiện tích đức sao? Hay là đang \"bày cờ bố cục\"?"
+    },
+    "75": {
+      "issue": "Dịch cụm '黑白支离破碎' chưa thoát ý văn phong võ hiệp",
+      "suggestion": "\"quân đen quân trắng tuy tan nát rời rạc, nhưng lại ẩn chứa sinh cơ!\""
+    }
+  }
+}

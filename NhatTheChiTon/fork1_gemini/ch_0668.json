@@ -1,0 +1,29 @@
+{
+  "id": 668,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "22": {
+      "issue": "Dịch nhầm tên nhân vật '蟒先锋' (Mãng Tiên Phong) thành 'Xà Tiên Phong'.",
+      "suggestion": "Mãng Tiên Phong"
+    },
+    "51": {
+      "issue": "Dùng từ 'thiên binh' viết thường không đồng nhất với các câu trước và sau ('Thiên binh').",
+      "suggestion": "Thiên binh"
+    },
+    "61": {
+      "issue": "Dùng 'hắn' cho Ngân Mãng Vương trong khi các câu khác miêu tả là yêu vật/Yêu Vương (thường dùng nó hoặc tên riêng).",
+      "suggestion": "nó"
+    },
+    "69": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "80": {
+      "issue": "Từ 'mạnh mẽ' dịch từ '猛地' ở đây mang nghĩa đột ngột, dùng 'mạnh mẽ' bị cứng văn hành động.",
+      "suggestion": "Đột nhiên, trong lòng Mạnh Kỳ thắt lại, phắt quay đầu nhìn về phía Thiên Binh."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 640,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'Đại tế ti' lọt chữ Hán Việt kết hợp chưa chuẩn hoặc lạm dụng cấu trúc",
+      "suggestion": "Đại tế ti Lam Huyết nhân -> Đại tế ti người máu xanh"
+    },
+    "30": {
+      "issue": "Giữ nguyên 'Lam Huyết nhân' chưa đồng nhất với cụm 'người máu xanh' ở các câu trước",
+      "suggestion": "không phải là Lam Huyết nhân -> không phải là người máu xanh"
+    },
+    "45": {
+      "issue": "Từ '肆掠' trong bản Trung thường bị lạm dụng từ, bản dịch dùng 'càn quét' tương đối ổn nhưng có thể mượt hơn thành 'hoành hành' hoặc 'càn quét khắp nơi'. Tuy nhiên lỗi chính tả tiếng Việt là 'thao túng/càn quét', từ '肆掠' chính xác là '肆虐' (tàn sát/hoành hành). 'vạn đạo kiếm khí càn quét' đã tạm được, giữ nguyên hoặc đổi thành 'hoành hành ngang dọc'. Ở đây xét thấy ý nghĩa cơ bản đạt, nhưng bỏ qua vì không sai lệch nặng.",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Lỗi lặp từ 'Ngươi tưởng lão phu' chứa cả 'Ngươi' và 'lão phu' trong cùng một câu nói đối thoại bộc phát, gốc CN là '你以为我老夫不敢？' (Ngươi tưởng lão phu không dám?). Cụm 'ngươi tưởng lão phu' thuần Việt nghe hơi cấn ở chỗ kết hợp đại từ trực diện 'ngươi' với tự xưng 'lão phu'.",
+      "suggestion": "Mày tưởng lão phu không dám sao?"
+    }
+  }
+}

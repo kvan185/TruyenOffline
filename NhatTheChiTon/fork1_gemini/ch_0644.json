@@ -1,0 +1,21 @@
+{
+  "id": 644,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "22": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Từ 'hung hãn' không thực sự phù hợp với khí chất của '绝顶高手' (tuyệt đỉnh cao thủ) trong văn cảnh cao thủ chính tà giao tranh",
+      "suggestion": "trong đó không thiếu những tuyệt đỉnh cao thủ cường hãn"
+    },
+    "44": {
+      "issue": "Cụm 'nợ nhiều không lo' dịch chưa thoát ý, '债多了不仇' ở đây là nợ nhiều quá không thèm lo nữa / nợ nhiều không nặng lòng",
+      "suggestion": "còn những chuyện khác, nợ nhiều không đè nặng, mối thù với Tố Nữ Đạo, Diệt Thiên Môn cùng các đại thế lực sớm đã chồng chất!"
+    }
+  }
+}

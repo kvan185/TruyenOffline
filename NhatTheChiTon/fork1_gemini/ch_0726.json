@@ -1,0 +1,21 @@
+{
+  "id": 726,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "41": {
+      "issue": "Dấu câu đối thoại chưa chuẩn xác theo phong cách văn học",
+      "suggestion": "Đổi dấu phẩy thành dấu hai chấm sau tên nhân vật: ...tên, nhìn về phía Mạnh Kỳ và Tề Chính Ngôn: \"Là lục soát...\""
+    },
+    "59": {
+      "issue": "Lỗi chính tả và dấu câu: 'đến nơi. 左等...' bị sót chữ Hán và ngắt câu sai",
+      "suggestion": "Sửa thành: ...nhưng ta đến nơi chờ mãi không thấy hắn, còn tưởng chiến sự căng thẳng, hắn bị Miêu Hầu cấm túc..."
+    },
+    "60": {
+      "issue": "Dùng sai từ Hán Việt '引著'",
+      "suggestion": "Đổi thành: Nàng dẫn Mạnh Kỳ và Tề Chính Ngôn..."
+    }
+  }
+}

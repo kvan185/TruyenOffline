@@ -1,0 +1,29 @@
+{
+  "id": 712,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "31": {
+      "issue": "Câu văn bị ngắt quãng vô lý bằng dấu chấm.",
+      "suggestion": "trong tình thế cấp bách không còn tâm trí che giấu thực lực, Mạnh Kỳ lấy ra một vật có màu sắc đen kịt, chằng chịt vết nứt, tỏa ra sương đỏ, còn có tiếng nước chảy róc rách truyền ra."
+    },
+    "57": {
+      "issue": "Cuối câu dùng dấu chấm thay vì dấu hỏi trong câu hỏi tu từ.",
+      "suggestion": "Nhân vật như vậy kịp thời chạy đến, sao không khiến những cường giả Ngoại Cảnh đang phong tỏa phía xa phấn chấn, sao không khiến Tống Bỉnh Đức cùng Tiểu Như tuyệt vọng?"
+    },
+    "58": {
+      "issue": "Dùng sai từ 'Hai Đầu Bốn Tay' thay vì cấu trúc pháp thân.",
+      "suggestion": "Mà Mạnh Kỳ vừa kết thúc một trận chiến, trừ khi sử dụng Thiên Tâm Ngã Ý Quyết, nếu không trong thời gian ngắn không thể dùng Pháp Thiên Tượng Địa và Song Đầu Tứ Tí, trong khi kẻ địch lại mạnh hơn vừa rồi rất nhiều."
+    },
+    "82": {
+      "issue": "Cụm từ 'nào có chút sợ hãi nào' bị lặp từ 'nào', văn phong hơi lủng củng.",
+      "suggestion": "Đối phó với loại kẻ địch có khiếm khuyết rõ ràng ở cấp độ Tông Sư này, bản thân y từ trước tới nay nào hề sợ hãi!"
+    },
+    "87": {
+      "issue": "Dùng từ 'top mười' mang màu sắc hiện đại, chưa phù hợp với văn phong võ hiệp cổ trang.",
+      "suggestion": "Chưa tới Tông Sư mà đã cho người ta cảm giác gần như lọt vào top mười Nam Hoang! -> Chưa tới Tông Sư mà thực lực đã gần như chạm đến top mười Nam Hoang!"
+    }
+  }
+}

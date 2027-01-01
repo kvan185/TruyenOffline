@@ -1,0 +1,65 @@
+{
+  "id": 664,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "20": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "21": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "22": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho tên riêng hoặc từ ngữ",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "23": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho câu hỏi",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "25": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "26": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "31": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "32": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "33": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "35": {
+      "issue": "Dùng sai dấu ngoặc kép kiểu Trung Quốc cho đoạn hội thoại tiếng Việt",
+      "suggestion": "Đổi dấu “...” thành dấu ngoặc kép chuẩn \"...\""
+    },
+    "42": {
+      "issue": "Cụm '欲欲跃试' trong bản Trung bị lặp từ (đúng ra là 跃跃欲试), bản dịch dùng 'nóng lòng muốn thử cảm ngộ' chưa sát nghĩa hào hứng, năng nổ.",
+      "suggestion": "Giang Chỉ Vi đang hừng hực khí thế muốn thử cảm ngộ"
+    },
+    "44": {
+      "issue": "Cụm 'còn với mình vốn chẳng thân thích' dịch thoáng nhưng hơi lủng củng và dùng đại từ chưa chuẩn văn phong tiên hiệp.",
+      "suggestion": "hơn nữa hai người vốn chẳng thân thích gì"
+    },
+    "45": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp ('dù là cha mẹ bạn bè thân thiết cũng phải chú ý điểm này. Có đôi khi...' hoặc giữ nguyên dấu phẩy của bản gốc).",
+      "suggestion": "Có đôi khi, dù là cha mẹ bạn bè thân thiết, cũng phải chú ý điểm này"
+    },
+    "52": {
+      "issue": "Cụm 'liếc nhìn một cái' hơi lạm dụng từ 'một cái' theo văn phong hiện đại.",
+      "suggestion": "Giang Chỉ Vi liếc nhìn, nhấc Thiên Hà Kiếm lên"
+    }
+  }
+}

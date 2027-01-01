@@ -1,0 +1,21 @@
+{
+  "id": 694,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 26,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "15": {
+      "issue": "Lỗi đánh máy/thiếu chữ ở cụm 'nếu tình ti thì dễ cắt đứt'.",
+      "suggestion": "nếu tình ti dễ cắt đứt"
+    },
+    "19": {
+      "issue": "Thiếu dấu câu giữa hai vế câu: 'che khuất Hàn Quảng là nhân vật thế nào'.",
+      "suggestion": "che khuất. Hàn Quảng là nhân vật thế nào"
+    },
+    "22": {
+      "issue": "Từ 'Khắc xẻ' dịch từ '喀嚓' (cạch/rắc) không mượt trong ngữ cảnh kiếm chém vỡ kiến trúc.",
+      "suggestion": "Rắc một tiếng"
+    }
+  }
+}

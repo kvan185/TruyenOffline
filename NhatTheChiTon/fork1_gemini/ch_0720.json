@@ -1,0 +1,25 @@
+{
+  "id": 720,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "38": {
+      "issue": "Lỗi chính tả/thiếu từ ở cụm 'cũng办法'",
+      "suggestion": "cũng không cách nào"
+    },
+    "62": {
+      "issue": "Dùng từ 'côn trùng độc' lặp và chưa thuần Việt ở đoạn giữa ('côn trùng độc lan ra' trong khi bản gốc là 蛊虫 - cổ trùng).",
+      "suggestion": "Một sợi tuyến nhân quả từ trên người cổ trùng lan ra, xuyên thấu hư không, Mạnh Kỳ dùng Ngọc Hư Thần Toán toàn lực suy diễn, truy ngược chủ nhân."
+    },
+    "63": {
+      "issue": "Dùng từ 'con côn trùng độc' chưa chuẩn văn phong tiên hiệp.",
+      "suggestion": "Ta đại khái đã tìm được chủ nhân của cổ trùng, vậy ta sẽ đi ngay."
+    },
+    "65": {
+      "issue": "Tên riêng '侯跃' ở câu [59] dịch là 'Hầu Dược', nhưng sang câu [65] lại dịch thành 'Hầu Duyệt' (không thống nhất tên nhân vật).",
+      "suggestion": "“Đa tạ thượng sư.” Hồ Chí Cao và Hầu Dược không từ chối."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 661,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "53": {
+      "issue": "Câu 'Cô mang lòng hoài bão thiên hạ' lủng củng và thừa từ (mang lòng + hoài bão).",
+      "suggestion": "Cô hoài bão thiên hạ"
+    },
+    "60": {
+      "issue": "Lỗi chính tả: 'Vị cao thủ tuyệt đỉnh này không hề nghi ngờ, động tĩnh khi di hài Địa Tiên rời khỏi Băng Nhãn vừa rồi, hắn cũng có thể cảm ứng được.' -> '绝对高手' dịch là 'cao thủ tuyệt đối' hoặc 'cao thủ tuyệt đỉnh', từ 'tuyệt đỉnh' chuẩn hơn, nhưng '绝对' ở đây nghĩa là tuyệt đối (không chút nghi ngờ).",
+      "suggestion": "Vị cao thủ tuyệt đối này không hề nghi ngờ..."
+    }
+  }
+}

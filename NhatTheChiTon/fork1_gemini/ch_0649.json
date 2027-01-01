@@ -1,0 +1,37 @@
+{
+  "id": 649,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 120,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "38": {
+      "issue": "Câu văn dịch \"Vừa hàn huyên không nặng không nhẹ\" hơi cứng nhắc và lậm cấu trúc.",
+      "suggestion": "Hắn nhạt nhẽo hàn huyên vài câu, hoặc Thờ ơ hàn huyên vài câu"
+    },
+    "57": {
+      "issue": "Lỗi chấm phẩy ngắt câu giữa chừng (câu dài bị tách vụn).",
+      "suggestion": "Nếu bị đoạt xá, chính mình còn có thể tìm Lục Đạo trị liệu, còn Hà Tham Thương phải làm sao? Hơn nữa, ác念 có thể mượn cớ này mà giấu trời qua biển, thoát ra ngoài, khiến nhiệm vụ của mình thất bại trong gang tấc."
+    },
+    "67": {
+      "issue": "Dùng từ 'thủy hợp phục' (nghĩa gốc chữ Hán) chưa được thuần Việt hóa cho tự nhiên.",
+      "suggestion": "Một người là Hà Tham Thương quen thuộc, một người là đạo sĩ trẻ mặc đạo bào nước biếc, thanh tú tiêu sái, khí tức phiêu miểu, khó mà phán đoán thực lực cùng cảnh giới."
+    },
+    "77": {
+      "issue": "Cụm từ '一招面' dịch thành 'một招面' hoặc 'vừa chạm mặt' nhưng vế trước hơi cứng.",
+      "suggestion": "Thế nhưng vừa chạm mặt đã bị người ta nhìn thấu?"
+    },
+    "79": {
+      "issue": "Câu văn dịch hơi lủng củng, lặp từ 'mình', vế sau so sánh cảm giác khó thoát ý.",
+      "suggestion": "Nhìn kẻ từng truy sát mình chật vật trốn chạy nay đã kém xa mình, tâm trạng Mạnh Kỳ khá vi diệu. Ở thế giới cũ, sự trưởng thành của bản thân và tình trạng của kẻ thù hắn đều nắm rõ trong lòng, nên không có cảm giác chấn động như khi bất ngờ chạm mặt thế này."
+    },
+    "91": {
+      "issue": "Dấu câu bị lỗi phân cách giữa hai câu liền kề: '阴森似鬼。要么暗藏隐患'",
+      "suggestion": "Thái Âm Đãng Ma Chân Giải sau khi bị sửa đổi, càng luyện càng thủy hỏa bất dung, hoặc là âm u như quỷ, hoặc là ẩn chứa tai họa ngầm,"
+    },
+    "117": {
+      "issue": "Từ '撞' trong ngữ cảnh '腰酸欲撞' (đau lưng mỏi gối/ê ẩm) bị dịch thành 'muốn gãy' hoặc chưa chính xác, nguyên văn là triệu chứng tuổi già/bệnh tật ở thắt lưng.",
+      "suggestion": "trong lúc tâm cảnh không ổn định, lập tức cảm thấy tim đau như cắt, thắt lưng mỏi nhừ."
+    }
+  }
+}

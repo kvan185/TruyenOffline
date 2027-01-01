@@ -1,0 +1,65 @@
+{
+  "id": 642,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "36": {
+      "issue": "Cụm 'khống thủy thao sinh' dịch chưa thoát nghĩa, 'thao sinh' ở đây là thao túng sinh cơ/sự sống.",
+      "suggestion": "Lúc này, khống chế nước thao túng sinh cơ, thần dị triển khai..."
+    },
+    "44": {
+      "issue": "Dùng từ 'diễm lệ' cho âm thanh là sai ngữ cảnh (thường dùng cho sắc đẹp hoặc văn phong hoa mỹ).",
+      "suggestion": "cầm âm càng tuyệt diệu!"
+    },
+    "46": {
+      "issue": "Cụm 'không có bất kỳ đào tẩu hay thân tránh nào' lậm cấu trúc Hán Việt, lủng củng.",
+      "suggestion": "không hề né tránh hay tháo chạy"
+    },
+    "48": {
+      "issue": "Từ 'ngậm ngùi' không sát nghĩa với '含含糊糊' (lẩm bẩm, ú ớ không rõ ràng do sắp chết).",
+      "suggestion": "thều thào không rõ tiếng:"
+    },
+    "51": {
+      "issue": "Dùng 'thanh âm thanh nhã diễm lệ như cầm động' tiếp tục bị lỗi từ 'diễm lệ'.",
+      "suggestion": "thanh âm thanh nhã êm tai như tiếng đàn,"
+    },
+    "52": {
+      "issue": "Câu bị sót chữ, chữ Hán '早就置之度外' dịch thành 'chi chi độ ngoại' là lỗi đánh máy/convert.",
+      "suggestion": "Sinh tử bản thân sớm đã vứt ra ngoài ngວn cỏ!"
+    },
+    "58": {
+      "issue": "Cụm 'phát ra bạo liệt bạo phát' lặp từ và cứng nhắc, 'trầm nhập di lưu trạng thái' để nguyên convert.",
+      "suggestion": "phát ra tiếng nổ kinh hoàng, Đại Tư Tế trực tiếp rơi vào trạng thái hấp hối."
+    },
+    "63": {
+      "issue": "Sai chính tả danh xưng 'Nguyễn tam gia' (chữ 'tam gia' cần viết hoa vì là biệt hiệu/thế lực định danh).",
+      "suggestion": "Nguyễn Tam Gia một mắt trống rỗng"
+    },
+    "71": {
+      "issue": "Sai chính tả danh xưng 'Nguyễn tam gia'.",
+      "suggestion": "Nguyễn Tam Gia tung mình bay lên"
+    },
+    "74": {
+      "issue": "Sai chính tả danh xưng 'Nguyễn tam gia'.",
+      "suggestion": "bảo binh cổ cầm của Nguyễn Tam Gia lập tức"
+    },
+    "75": {
+      "issue": "Sai chính tả danh xưng 'Nguyễn tam gia'.",
+      "suggestion": "Tiếng đàn chợt vang, Nguyễn Tam Gia rơi xuống đất"
+    },
+    "78": {
+      "issue": "Sai chính tả danh xưng 'Nguyễn tam gia'.",
+      "suggestion": "Mái tóc búi cao của Nguyễn Tam Gia bị đánh tan"
+    },
+    "86": {
+      "issue": "Từ 'oanh oanh' không sát nghĩa bằng '嗡嗡' (vù vù/ông ông).",
+      "suggestion": "từ bên trong phát ra tiếng rung ông ông."
+    },
+    "89": {
+      "issue": "Từ '沾染' ở đây mang nghĩa bị ảnh hưởng/dính phải hơi thở, dịch 'vấy bẩn' chưa chuẩn văn cảnh thần binh.",
+      "suggestion": "nhưng chậm một nhịp, không thể ngăn cản, chỉ đành bị ảnh hưởng!"
+    }
+  }
+}

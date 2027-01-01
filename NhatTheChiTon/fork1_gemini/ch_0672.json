@@ -1,0 +1,41 @@
+{
+  "id": 672,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi chính tả/từ vựng: 'gói ghém hành lý' không phù hợp với văn cảnh '包裹一卷' (cuốn gói, gom đồ đạc tháo thân).",
+      "suggestion": "cuốn gói"
+    },
+    "24": {
+      "issue": "Lỗi dịch nghĩa: 'gói ghém của cải' cho '包裹款款' chưa chính xác; '款款' ở đây chỉ của cải, tài sản mang theo.",
+      "suggestion": "gom góp tài sản"
+    },
+    "38": {
+      "issue": "Lỗi từ vựng: 'đầu rơi máu chảy' (chặt đầu) dùng sai ngữ cảnh '頭破血淋' (u đầu chảy máu).",
+      "suggestion": "u đầu sứt trán"
+    },
+    "47": {
+      "issue": "Cụm từ 'chạm vào để thu lấy' hơi thô và hiện đại so với văn cảnh tiên hiệp, gốc là '触摸收起' (chạm vào để thu cất)",
+      "suggestion": "đưa tay phải ra rồi lại thôi, cuối cùng không dám chạm vào để thu cất"
+    },
+    "48": {
+      "issue": "Cụm từ 'thời thượng cổ thiên đình' cấu trúc Hán Việt hơi ngược, nên dùng 'thời thượng cổ của Thiên Đình' hoặc 'Thiên Đình thời thượng cổ'",
+      "suggestion": "nơi đây sẽ tái hiện phong thái của Thiên Đình thời thượng cổ"
+    },
+    "55": {
+      "issue": "Từ '袅绕' bị dịch thành 'lởn vởn' nghe hơi hiện đại, có thể dùng 'quẩn quanh' hoặc 'vương vấn'",
+      "suggestion": "Nghi vấn này quẩn quanh trong tâm trí Mạnh Kỳ"
+    },
+    "56": {
+      "issue": "Lỗi đánh máy thừa dấu",
+      "suggestion": "nơi đó vẫn giữ nguyên trạng thái."
+    },
+    "59": {
+      "issue": "Lỗi chính tả: 'hoàn toàn không hứng thú' nhưng VI viết là 'hoàn toàn không 'đã' hứng thú' hoặc sai từ 'đang'",
+      "suggestion": "hơn nữa hoàn toàn không hứng thú với Thiên Hà"
+    }
+  }
+}

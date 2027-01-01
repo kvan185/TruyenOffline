@@ -1,0 +1,21 @@
+{
+  "id": 654,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "15": {
+      "issue": "Câu dịch bị lủng củng phần cuối do sắp xếp sai trật tự từ Hán-Việt.",
+      "suggestion": "Tam Bảo Như Ý Quyền do Nguyên Thần của Mạnh Kỳ thi triển hiểm hóc đánh trúng thanh trường kiếm ngưng tụ từ thủy hắc chi khí."
+    },
+    "39": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "82": {
+      "issue": "Câu 'bốn vị ấy là có khả năng nhất' lậm cấu trúc Hán ngữ, 'điểm này tiểu nhân nhận không sai đâu' chưa mượt.",
+      "suggestion": "bốn vị đó là có khả năng nhất, nhưng tuyệt đối không phải khí tức của họ, điểm này tiểu nhân tuyệt đối nhận không lầm!"
+    }
+  }
+}

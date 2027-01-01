@@ -1,0 +1,25 @@
+{
+  "id": 708,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'khiếm nhã' cho '出言不逊' (thất lễ, ăn nói ngạo mạn/hỗn xược) chưa chuẩn xác trong ngữ cảnh võ hiệp tiên hiệp (khiếm nhã thiên về hành vi quấy rối/thiếu lịch sự lịch thiệp hơn là nói năng ngông cuồng thách thức).",
+      "suggestion": "Chính là vị kiếm khách áo trắng vừa rồi ăn nói ngạo mạn."
+    },
+    "14": {
+      "issue": "Dịch '古朴' thành 'cổ quái' là sai nghĩa (古朴 là cổ xưa mộc mạc; ở đây tả khuôn mặt già nua phong sương).",
+      "suggestion": "khuôn mặt cổ kính"
+    },
+    "61": {
+      "issue": "Tên nhân vật 宋德斌 bị lộn ngược so với tên Tống Bỉnh Đức ở các câu trước.",
+      "suggestion": "Đổi Tống Đức Bân thành Tống Bỉnh Đức cho đồng nhất."
+    },
+    "82": {
+      "issue": "Đại từ xưng hô chưa sát: 'muội' không có cơ sở trong đoạn trích, và Mạnh Kỳ gọi là 'Tiểu Như' trong bối cảnh cải trang hoặc quen biết thông thường nên dùng 'em' hoặc xưng hô trung tính hơn tùy ngữ cảnh, nhưng ở đây dùng 'muội' là tự thêm giới tính xưng hô.",
+      "suggestion": "Tiểu Như, Tiểu Như, em không sao chứ?"
+    }
+  }
+}

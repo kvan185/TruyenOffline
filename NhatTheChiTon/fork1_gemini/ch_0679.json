@@ -1,0 +1,33 @@
+{
+  "id": 679,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "18": {
+      "issue": "Dịch sai '天雷赤金' (thiên lôi xích kim) thành 'thiên vũ đỏ kim'.; Dịch sai '雷击灵木' (lôi kích linh mộc - gỗ linh bị sét đánh) thành 'sấm đánh linh mộc'.",
+      "suggestion": "gỗ linh sét đánh"
+    },
+    "39": {
+      "issue": "Dịch sai '改天变季' (thay trời đổi mùa) thành 'cải thiên hoán quý'.",
+      "suggestion": "thay trời đổi mùa"
+    },
+    "41": {
+      "issue": "Dính từ convert: 'đem'; Cụm 'đem những chỗ tốt nói ra tường tận' lậm cấu trúc chữ Hán, câu văn cứng nhắc.",
+      "suggestion": "kể tường tận về những lợi ích."
+    },
+    "46": {
+      "issue": "Từ 'trực tiếp' là từ Hán Việt thừa thãi trong văn phong kiếm hiệp, 'chọn cách bế quan' chưa tự nhiên.",
+      "suggestion": "Nói xong, hắn quay người bước thẳng về phòng, quyết định bế quan"
+    },
+    "47": {
+      "issue": "Từ 'kỳ quái' dùng trong văn cảnh này nghe giống văn dịch hiện đại.",
+      "suggestion": "lạ lùng"
+    },
+    "53": {
+      "issue": "Đại từ xưng hô 'nàng' chưa chuẩn vì Mạnh Kỳ đang nói chuyện với Giang Chỉ Vi (thường dùng ngươi - ta hoặc cô - ta trong nhóm bạn đồng môn).",
+      "suggestion": "Chỉ Vi, sau khi rời khỏi Luân Hồi, ngươi dẫn Ngọc Thư tới Tiên Tích, ta sẽ tìm Tề sư huynh nói chuyện tử tế."
+    }
+  }
+}

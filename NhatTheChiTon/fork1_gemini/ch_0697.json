@@ -1,0 +1,29 @@
+{
+  "id": 697,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "21": {
+      "issue": "Từ \"đùa bỡn\" dùng chưa chuẩn xác trong ngữ cảnh này (dễ gây hiểu lầm thành nghĩa khác), \"đậu bỉ\" hoặc \"tếu táo\" phù hợp hơn.",
+      "suggestion": "vẫn còn đang tếu táo kia"
+    },
+    "31": {
+      "issue": "Dùng từ \"đùa bỡn\" không hợp nghĩa chữ \"逗比\" (đậu bỉ / hài hước, tếu táo).",
+      "suggestion": "đại ca tếu táo"
+    },
+    "49": {
+      "issue": "Lỗi chính tả tiếng Việt: 'điều chỉnh著' dùng sai ký tự chữ Hán '著'.",
+      "suggestion": "điều chỉnh nội cảnh cùng kết cấu nhục thân, Mạnh Kỳ..."
+    },
+    "55": {
+      "issue": "Lỗi chính tả tiếng Việt: 'đèn xanh Phật cổ' thuần Việt nhưng sai ngữ cảnh dịch thuật, và 'từm' thành 'từ' trong 'từm透著'.",
+      "suggestion": "trước mắt là thanh đăng cổ Phật, thanh tịnh, giải thoát, nhưng lại toát lên nỗi đau thấu hồng trần."
+    },
+    "62": {
+      "issue": "Cụm 'ý chí không cam lòng xông thẳng lên trời' dịch từ '不甘之意冲霄' chưa mượt, 'chông xông' hoặc 'xông thẳng' không hợp với 'bóng lưng'.",
+      "suggestion": "nhìn thấy bóng lưng với sự không cam lòng ngút trời, mà trong sâu thẳm sương mù, còn có rất nhiều bóng người không thấy rõ!"
+    }
+  }
+}

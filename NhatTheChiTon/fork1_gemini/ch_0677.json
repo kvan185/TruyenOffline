@@ -1,0 +1,29 @@
+{
+  "id": 677,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "31": {
+      "issue": "Lỗi chính tả 'ghi chép者', 'quan sát者', 'mức miện có hoa văn...者', 'cuộc sống của tiên dân...者' do lậm cấu trúc tiếng Trung hoặc sót chữ.",
+      "suggestion": "Sửa lại các vế cho thuần Việt, ví dụ: 'người thì lấy sổ nhỏ ra chăm chú ghi chép, người tò mò quan sát tế đàn, người đội mũ miện có hoa văn cổ xưa thần bí, lại có người ngẩng đầu nhìn bầu trời xanh, mơ màng tưởng tượng về cuộc sống của tiên dân thuở trước.'"
+    },
+    "56": {
+      "issue": "Lỗi ngắt câu bằng dấu chấm phẩy giữa chừng: 'mất hiệu lực.' rồi đến 'hè khí tức'",
+      "suggestion": "Giang Chỉ Vi mỉm cười, sau khi bí pháp mất hiệu lực, khí tức của nàng đã trở nên suy yếu..."
+    },
+    "82": {
+      "issue": "Dùng từ Hán Việt 'Quy hồi' ở văn cảnh này hơi cứng nhắc, không tự nhiên bằng tiếng Việt thuần.",
+      "suggestion": "Trở về."
+    },
+    "85": {
+      "issue": "Dịch thô nguyên văn chữ Hán 'Giản chí thành thục, luân hồi tái tiến, tử vong nhiệm vụ' gây cứng nhắc, lậm cấu trúc Hán ngữ.",
+      "suggestion": "“Đã dần trưởng thành, luân hồi tiến cấp, nhiệm vụ lần sau là nhiệm vụ tử vong, sẽ bắt đầu sau một năm, xin hãy chuẩn bị sẵn sàng.”"
+    },
+    "86": {
+      "issue": "Vế 'các vật phẩm như phong ấn bí bảo' và 'đạo bào cùng các loại hộ cụ và dược đan trị thương thì mỗi người chỉ được chuẩn bị một món' cấu trúc câu chưa mượt, hơi lủng củng.",
+      "suggestion": "“Nhiệm vụ lần này sẽ phong ấn bí bảo và các vật phẩm khác, chỉ được phép sử dụng võ công và binh khí của bản thân, còn đạo bào, hộ cụ hay đan dược trị thương mỗi loại chỉ được mang theo một món.”"
+    }
+  }
+}

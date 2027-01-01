@@ -1,0 +1,29 @@
+{
+  "id": 641,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 30,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi chính tả '肆掠', nghĩa tiếng Việt chuẩn là càn quét.",
+      "suggestion": "càn quét"
+    },
+    "10": {
+      "issue": "Lỗi chính tả '肆掠', nghĩa tiếng Việt chuẩn là càn quét.",
+      "suggestion": "càn quét"
+    },
+    "12": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Dùng từ 'kình thôn' chưa mượt bằng 'thôn phệ' hoặc 'nuốt chửng' ở ngữ cảnh này.",
+      "suggestion": "thôn phệ"
+    },
+    "28": {
+      "issue": "Dùng từ 'Đại tế tự' thay cho 'Đại tế sỉ' để thuần Việt và chuẩn văn phong tiên hiệp.",
+      "suggestion": "Đại tế ti"
+    }
+  }
+}

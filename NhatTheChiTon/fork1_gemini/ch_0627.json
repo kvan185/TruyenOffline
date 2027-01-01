@@ -1,0 +1,21 @@
+{
+  "id": 627,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi lặp dấu ngoặc kép khi kết thúc câu đối thoại.",
+      "suggestion": "Sửa lại thành cơ hội cảm ngộ Bá Vương Tuyệt Dao."
+    },
+    "60": {
+      "issue": "Thiếu chữ ở đầu câu dịch",
+      "suggestion": "“Gì cơ?” hoặc “Vấn đề gì?”"
+    },
+    "69": {
+      "issue": "Dịch sai tên riêng/cụm từ 'Yīng Níng' thay vì giữ nguyên, và 'đệ tử thụ hưởng trực tiếp' là dịch lỗi cứng nhắc từ 'đích truyền' (đệ tử đích truyền).",
+      "suggestion": "Anh Ninh là đệ tử đích truyền của Hoan Hỉ Bồ Tát?"
+    }
+  }
+}

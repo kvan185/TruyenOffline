@@ -1,0 +1,21 @@
+{
+  "id": 678,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "25": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Lỗi ngữ pháp tiếng Việt: 'với Thiên tài địa bảo'",
+      "suggestion": "Dạ dày của Dã Ngưu Tinh cùng thiên tài địa bảo, linh thảo đan dược… tổng cộng một vạn Thiện Công."
+    },
+    "58": {
+      "issue": "Lỗi chính tả '练丹' dịch thành 'luyện đan' là đúng, nhưng trong câu 56 bản dịch dùng 'luyện hai lò', ở đây dùng 'luyện đan' là nhất quán, tuy nhiên cần kiểm tra lỗi gõ phím nếu có. Thực tế câu này ổn.",
+      "suggestion": ""
+    }
+  }
+}

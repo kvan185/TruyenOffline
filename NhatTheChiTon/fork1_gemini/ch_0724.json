@@ -1,0 +1,33 @@
+{
+  "id": 724,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "36": {
+      "issue": "Lỗi ngữ pháp và lậm cấu trúc Hán: 'thân hình bành trướng, kẻ địch nhỏ bé, dường như có cảm giác đội trời đạp đất' không khớp chủ ngữ, nguyên tác là '渺小敌人' bổ nghĩa cho cảm giác hoặc bối cảnh ngược lại.",
+      "suggestion": "Thân hình bành trướng, giữa thiên địa nhỏ bé như kiến cỏ mà lại có cảm giác đội trời đạp đất..."
+    },
+    "58": {
+      "issue": "Dùng từ 'hung dữ' cho sóng nước là chưa tự nhiên, nên dùng 'dữ dội' hoặc 'cuồn cuộn'.",
+      "suggestion": "Bên ngoài doanh trại nghĩa quân, Ngoan Thạch Chân Nhân và Hầu Dược đứng bên bờ sông, nhìn về phía đối diện, vì quá đỗi rộng lớn nên họ chỉ có thể phán đoán từ sự dữ dội của nước sông rằng bên kia quả thực đã xảy ra biến cố."
+    },
+    "59": {
+      "issue": "Câu dịch 'dần dần lớn hơn' nghe kỳ quặc, ý gốc là cái đầu nhô lên mặt nước rồi to dần (rõ hình thù hơn).",
+      "suggestion": "Đúng lúc này, họ nhìn thấy một cái đầu nhô lên khỏi mặt nước, dần hiện rõ, chính là Mạnh Kỳ."
+    },
+    "78": {
+      "issue": "Chữ '始' trong ngữ cảnh này (đại sư/thượng sư của Hồng Y Quân) là do Mạnh Kỳ tự xưng hoặc người ngoài gọi dựa theo tên, nhưng âm Hán Việt của '始' là 'Thủy' hoặc 'Thuỷ'. Dù là biệt hiệu, dịch là 'Thủy' chuẩn hơn chữ Hán việt gượng gạo.",
+      "suggestion": "\"Thượng sư Hồng Y Quân, tục danh là 'Thủy', công pháp không rõ, lai lịch không rõ, thủ đoạn không rõ, tại đại doanh triều đình, giữa vòng vây của Thần binh và các cường giả Thượng Tam Phẩm như Võ Hoàng, tập sát Ảnh Vương, rồi phiêu nhiên rời đi, Nhất phẩm thiên hạ!\""
+    },
+    "82": {
+      "issue": "Cụm 'một đòn mất mạng' là dịch thô từ '一击毙命', ngữ cảnh này dùng 'một đòn mất mạng' nghe ngang tai, không thuần Việt.",
+      "suggestion": "một đòn chí mạng"
+    },
+    "92": {
+      "issue": "Cụm 'không xuống đài được' là dịch thô từ '下不了台', nghĩa là không xuống đài được/mất mặt.",
+      "suggestion": "không xuống đài được"
+    }
+  }
+}

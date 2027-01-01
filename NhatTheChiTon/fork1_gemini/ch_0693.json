@@ -1,0 +1,37 @@
+{
+  "id": 693,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "19": {
+      "issue": "Thiếu từ tính từ ở cụm '古怪的想'",
+      "suggestion": "Chẳng lẽ vật như thanh sắt kia chính là Nhân Hoàng Kiếm? Mạnh Kỳ, kẻ đọc nhiều tiểu thuyết, lập tức nảy ra suy nghĩ kỳ quặc này: ..."
+    },
+    "52": {
+      "issue": "Dùng từ 'Chủ tài thần binh' chưa thuận tai và lậm cấu trúc Hán Việt, các câu trước đã dịch là 'vật liệu chính của thần binh'.",
+      "suggestion": "Vật liệu chính của thần binh!"
+    },
+    "53": {
+      "issue": "Dùng từ 'chủ tài thần binh' tương tự câu 52.",
+      "suggestion": "vật liệu chính của thần binh"
+    },
+    "54": {
+      "issue": "Dùng từ 'chủ tài thần binh' tương tự.",
+      "suggestion": "vật liệu chính của thần binh"
+    },
+    "58": {
+      "issue": "Dùng từ 'chủ tài thần binh' tương tự.",
+      "suggestion": "vật liệu chính của thần binh của Hy"
+    },
+    "64": {
+      "issue": "Cụm từ 'hút lực mạnh mẽ' nghe cứng và lậm cấu trúc Hán.",
+      "suggestion": "luồng lực hút mạnh mẽ"
+    },
+    "67": {
+      "issue": "Cụm từ 'Hút lực gia tăng' lặp lỗi cấu trúc như câu 64.",
+      "suggestion": "Lực hút gia tăng"
+    }
+  }
+}

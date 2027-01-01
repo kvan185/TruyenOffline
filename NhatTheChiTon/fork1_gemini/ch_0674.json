@@ -1,0 +1,37 @@
+{
+  "id": 674,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "5": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Cụm 'làm hổ làm lang' dịch thoát ý từ thành ngữ '为虎作伥' nhưng không tự nhiên trong văn phong võ hiệp, nên dùng 'làm tay sai cho giặc' hoặc 'trợ Trụ vi ngược'.",
+      "suggestion": "trợ Trụ vi ngược"
+    },
+    "47": {
+      "issue": "Lỗi đánh máy dấu câu (làm, làm).",
+      "suggestion": "làm chân khí, khiến nguyên huyết thực ảnh dường như rơi vào đình trệ"
+    },
+    "50": {
+      "issue": "Lỗi chính tả dấu câu (dấu chấm thay vì dấu phẩy).",
+      "suggestion": "nhanh, chuẩn, hiểm."
+    },
+    "52": {
+      "issue": "Lỗi đánh máy dấu câu (dấu chấm giữa câu).",
+      "suggestion": "Bỗng nhiên, kiếm quang phân hóa..."
+    },
+    "58": {
+      "issue": "Dùng từ 'giẫm bằng đạiティ địa' không thuận tai và sai nghĩa chữ '踏平' (đạp bằng/ san bằng).",
+      "suggestion": "san bằng đại địa"
+    },
+    "62": {
+      "issue": "Thiếu mạo từ/trợ từ trước 'bạch khói', cấu trúc chưa mượt.",
+      "suggestion": "khói trắng làm mờ mắt"
+    }
+  }
+}

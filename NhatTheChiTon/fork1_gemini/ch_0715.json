@@ -1,0 +1,21 @@
+{
+  "id": 715,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 3,
+  "flagged_count": 3,
+  "flagged": {
+    "41": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 671,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "25": {
+      "issue": "Cụm từ 'vạn dặm' không khớp với không gian vũ trụ/hằng tinh trong bản gốc.",
+      "suggestion": "đổi thành 'vô cùng xa xôi' hoặc 'cách nhau khoảng cách vô tận'"
+    },
+    "39": {
+      "issue": "Thiếu độ mượt ở cụm 'trao đổi khí qua lỗ chân lông một cách kín đáo nhất'.",
+      "suggestion": "đổi thành 'qua lại hô hấp bằng vi khí qua lỗ chân lông toàn thân' hoặc 'thở nhẹ qua từng lỗ chân lông một cách kín đáo'"
+    }
+  }
+}

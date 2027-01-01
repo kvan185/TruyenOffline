@@ -1,0 +1,45 @@
+{
+  "id": 646,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 96,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'cang không' là lậm Hán tự, tiếng Việt nên dùng 'thương khung' hoặc 'trời cao'.",
+      "suggestion": "lấp đầy thương khung"
+    },
+    "15": {
+      "issue": "Từ 'cang trời' là lậm Hán tự.",
+      "suggestion": "dường như đại hải và bầu trời bị đảo ngược"
+    },
+    "17": {
+      "issue": "Cụm từ 'huyền nước' nghe thô, trong ngữ cảnh này nên dịch là 'nước huyền' hoặc 'hắc thủy'.",
+      "suggestion": "ngưng tụ thành hắc thủy vô biên"
+    },
+    "45": {
+      "issue": "Lỗi Hán Việt: '捧典神灵' dịch là 'Phụng Điển Thần Linh' trong khi các câu trước dùng 'Phụng Điển Thần Sứ'",
+      "suggestion": "Đổi Phụng Điển Thần Linh thành Phụng Điển Thần Sứ"
+    },
+    "58": {
+      "issue": "Thứ tự từ chưa thuần Việt: 'Cửu Chỉ Lam Huyết Cao Càn Nguyên' lậm cấu trúc",
+      "suggestion": "Đổi thành Cao Càn Nguyên Cửu Chỉ Lam Huyết hoặc Cao Càn Nguyên tay máu chín ngón tùy theo ngữ cảnh, nhưng giữ tên chính xác"
+    },
+    "68": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "82": {
+      "issue": "Cụm 'thầm chê bai trong lòng' bị lặp nghĩa từ 'thầm' và 'trong lòng'.",
+      "suggestion": "Mạnh Kỳ không biết nên khen ngợi hay thầm phỉ nhổ nữa."
+    },
+    "86": {
+      "issue": "Từ 'thanh lãnh' hơi cứng, là từ Hán Việt ít dùng trong văn phong kiếm hiệp thuần Việt cho ngữ cảnh này.",
+      "suggestion": "Nguyễn Ngọc Thư điềm nhiên nói."
+    },
+    "92": {
+      "issue": "Câu 'nhìn và nghe' hơi văn xuôi hiện đại, chưa đủ độ mượt võ hiệp.",
+      "suggestion": "Mạnh Kỳ mỉm cười lắng nghe, cho đến khi bàn đá ở Lang Hoàn Đình được bày kín."
+    }
+  }
+}

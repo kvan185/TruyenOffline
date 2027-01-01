@@ -1,0 +1,65 @@
+{
+  "id": 636,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'Khí khí kéo dắt' bị lặp từ và cứng nhắc, 'mây hải' lậm cấu trúc Hán.",
+      "suggestion": "Khí cơ kéo dắt, gió nổi sóng trào, cùng với hai người đối mắt, bầu trời đột nhiên tối sầm lại, ánh dương rực rỡ bị biển mây che khuất..."
+    },
+    "2": {
+      "issue": "Cấu trúc 'Dùng giọng Đại Tấn quan thoại kỳ quái và vụng về nói' hơi cứng, 'toàn thân bề ngoài thư thái' lậm Hán Việt.",
+      "suggestion": "“Ngươi rất mạnh.” Ninh Đài dùng quan thoại Đại Tấn kỳ quái và vụng về nói, bề ngoài toàn thân thả lỏng, nhưng thực chất tinh thần ý chí căng thẳng đến cực điểm, leo lên đỉnh cao nhất."
+    },
+    "4": {
+      "issue": "Lỗi đánh máy dấu phẩy kép (,,).",
+      "suggestion": "“Ngươi cũng không tệ.” Mạnh Kỳ tay phải tùy ý đặt lên chuôi đao, giọng điệu không lộ vẻ kiêu ngạo nhưng toát lên sự tự tin đầy hào sảng, cả người đứng thẳng tắp, anh vũ hùng vĩ, khiến người ta phải khiếp phục."
+    },
+    "9": {
+      "issue": "Lặp đại từ 'Ngươi muốn thách thức ngươi!' sai nghĩa nguyên tác (Ta muốn thách thức ngươi).",
+      "suggestion": "“Ta muốn khiêu chiến ngươi!”"
+    },
+    "15": {
+      "issue": "Từ 'không锲和' bị lỗi font chữ Trung Quốc (锲), và 'pháp thân bình thường' chưa mượt.",
+      "suggestion": "Lần bế quan này, hắn đã dung hợp một phần đao pháp tham ngộ vào chiêu thức tự sáng tạo “Khai Thiên Bế Địa”, và diễn đạt các biến hóa tiếp theo thông qua “Ngã Thân Độc Tồn”, khiến chiêu đao pháp này đạt đến tiểu viên mãn, đã tiếp cận đỉnh cao Ngoại Cảnh. Phối hợp với pháp tướng nội cảnh thi triển, còn mạnh hơn việc sử dụng tuyệt chiêu Pháp Thân thông thường không tương hợp với bản thân!"
+    },
+    "18": {
+      "issue": "Cụm 'cô lậu quả văn' và 'nếm ra' chưa thoát nghĩa Hán Việt trong văn cảnh.",
+      "suggestion": "Hắn không phải là kẻ hiểu biết nông cạn, bản thân cũng giỏi về một kích rút kiếm. Hắn có thể cảm nhận được sự huyền ảo và cường đại trong chiêu này của Mạnh Kỳ!"
+    },
+    "19": {
+      "issue": "Tên riêng 'Đông Xương' sai lệch so với văn phong chung, và 'Đông桑' (Đông Tang) cần dịch chuẩn.",
+      "suggestion": "Võ học Đông Tang coi trọng nhất thức đầu tiên của chiêu thức..."
+    },
+    "21": {
+      "issue": "Từ 'liến thoắng' không phù hợp với miêu tả bước chân võ thuật.",
+      "suggestion": "Bỗng nhiên, chiếc thuyền nhỏ chuyển động, phóng vút về phía lâu thuyền như điện xẹt. Ninh Đài bước những bước ngắn tiến lên, rời khỏi thân thuyền."
+    },
+    "22": {
+      "issue": "Từ 'Cẳng, cẳng, cẳng' miêu tả tiếng bước chân rất kỳ lạ và không tự nhiên.",
+      "suggestion": "Tốc độ của hắn chợt tăng vọt. Lộp bộp, lộp bộp, đạp lên hư không, “xông” về phía Mạnh Kỳ, thân hình hơi khom, tay trái cầm vỏ kiếm, tay phải nắm chặt chuôi kiếm, vẫn chưa xuất chiêu!"
+    },
+    "29": {
+      "issue": "Câu văn bị ngắt quãng nhiều dấu phẩy, cụm 'theo thanh trường đao chém xuống mà rơi' lủng củng.",
+      "suggestion": "Kiếm quang rực rỡ mang theo sát ý bừng bừng, sóng biển cuồn cuộn dâng cao mấy chục trượng, thẳng tắp lao lên tận trời cao rồi theo đao quang chém xuống."
+    },
+    "30": {
+      "issue": "Đại từ 'Chúng' dùng cho sóng biển chưa mượt bằng lặp lại hình ảnh.",
+      "suggestion": "Sóng biển có sắc xanh thẫm gần đen, ngưng tụ cao độ, nặng đến vạn cân, đủ sức nghiền nát mọi thứ trước mặt thành bùn nhão!"
+    },
+    "39": {
+      "issue": "Cụm 'mạnh nhân ngoại cảnh' dùng từ không chuẩn xác trong võ hiệp.",
+      "suggestion": "Trong thành Lang Gia, tại phủ Nguyễn nơi Hà Cửu cư ngụ, và Vương Tư Viễn ở trên núi, từng vị cường giả Ngoại Cảnh đồng thời quay đầu nhìn về phía cảng."
+    },
+    "78": {
+      "issue": "Có sự pha trộn ký tự phồn thể '著' trong bản dịch tiếng Việt.",
+      "suggestion": "Đổi '杵著' và 'đánh giá Mạnh Kỳ từ trên xuống dưới rồi' thành '杵着' hoặc 'chống' cho thuần nhất."
+    },
+    "85": {
+      "issue": "Câu 'ngươi vẫn là đừng mạo hiểm thì hơn' lạm dụng cấu trúc tiếng Trung '你还是...'.",
+      "suggestion": "Ngươi chớ nên mạo hiểm thì hơn."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 628,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Sai từ Xích Niên thành Xích Niên Tiên Giới thay vì Xưa/Năm xưa",
+      "suggestion": "Xưa Năm Tiên Giới"
+    },
+    "4": {
+      "issue": "Nhân duyên không phù hợp bằng nhân quả trong bối cảnh tiên hiệp",
+      "suggestion": "nhân quả"
+    },
+    "7": {
+      "issue": "Lọt cụm từ tiếng Việt lai tạp 'sách đọc sau này'",
+      "suggestion": "đối phó với tình huống sau này"
+    },
+    "23": {
+      "issue": "Dùng từ không thuần Việt 'khởi trần' hoặc Hán Việt lỏng lẻo",
+      "suggestion": "thẳng thắn thành khẩn"
+    },
+    "57": {
+      "issue": "Thành ngữ '青菜萝卜，各有所好' (Cải xanh củ cải, mỗi người mỗi sở thích) dịch thành 'Chín người mười ý' làm mất ý gốc so sánh đồ ăn thức uống.",
+      "suggestion": "Mỗi người một sở thích, chín người mười ý."
+    },
+    "61": {
+      "issue": "Từ '枢机' trong ngữ cảnh trận pháp tu tiên thường dịch là trung tâm cơ vận/trung樞/trục chính hơn là 'cơ quan'.",
+      "suggestion": "đỡ cho ngươi phải chờ đợi sự thay đổi mấu chốt mỗi ngày hoặc có người đi qua."
+    }
+  }
+}

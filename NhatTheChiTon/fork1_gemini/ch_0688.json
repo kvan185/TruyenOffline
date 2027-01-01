@@ -1,0 +1,29 @@
+{
+  "id": 688,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "39": {
+      "issue": "Lỗi chính tả 'ở đó' bị viết thành 'ở Richard' hoặc sai dấu hỏi ngã ('tại đó' thay vì 'tại nơi đó' hoặc 'ở đâu').",
+      "suggestion": "chỗ kỳ quái nằm ở đâu"
+    },
+    "44": {
+      "issue": "Lỗi lọt phiên âm Pinyin \"Khách xả\" (喀嚓 - kāchā)",
+      "suggestion": "Rắc, khớp xương hai tay Mạnh Kỳ..."
+    },
+    "48": {
+      "issue": "Dùng từ \"mảnh khảnh\" cho miệng/môi chưa chuẩn xác trong văn phong võ hiệp",
+      "suggestion": "Lúc này, đôi môi nhỏ nhắn của Cố Tiểu Tang khẽ mở..."
+    },
+    "61": {
+      "issue": "Tên nhân vật '羲' ở dòng này bị dịch thành \"Hy\", trong khi các câu trước dịch là \"Hi\"",
+      "suggestion": "\"Hi đạm nhiên nói.\""
+    },
+    "63": {
+      "issue": "Lỗi trật tự từ \"một tia cười ý\" lậm cấu trúc Hán",
+      "suggestion": "...lộ ra một nụ cười."
+    }
+  }
+}

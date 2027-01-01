@@ -1,0 +1,41 @@
+{
+  "id": 655,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "20": {
+      "issue": "Dịch sót một chút đại từ xưng hô, '真君让小的告诉...' bị dịch thành 'Chân quân bảo kẻ nhỏ nhắn nhủ...', từ '小的' nên dịch là 'tiểu bối' hoặc 'tên tiểu nhân' cho nhất quán với các đoạn trước.",
+      "suggestion": "Chân Quân bảo tiểu bối nói cho người tương lai nhận được ngọc bội biết, ngài ấy muốn đi tới di tích Cửu Trọng Thiên."
+    },
+    "21": {
+      "issue": "Lẫn tên riêng Dương Kiện / Dương Tiễn. Toàn bộ các chương trước đều dùng Dương Kiện.",
+      "suggestion": "Dương Kiện đi tới di tích Cửu Trọng Thiên?"
+    },
+    "22": {
+      "issue": "Lẫn tên riêng Dương Kiện / Dương Tiễn.",
+      "suggestion": "Hay là vì nguyên do khiến Dương Kiện, Dương Nhị Lang cũng phải trịnh trọng đi tới đó?"
+    },
+    "39": {
+      "issue": "Xưng hô 'kẻ nhỏ' chưa nhất quán với 'tiểu bối' ở các đoạn trên.",
+      "suggestion": "Tiểu bối sao có thể không nhận ra?"
+    },
+    "56": {
+      "issue": "Lỗi chính tả '厚著脸皮'",
+      "suggestion": "Đổi thành '厚着脸皮'"
+    },
+    "59": {
+      "issue": "Dịch chưa thoát ý '触类旁通'",
+      "suggestion": "Đổi thành 'thông tuệ thấu suốt' hoặc 'thông tuệ mọi bề'"
+    },
+    "66": {
+      "issue": "Dịch sai nghĩa '将错就错'",
+      "suggestion": "Đổi thành 'đành cứ thế mà tiếp tục' hoặc 'đành đi tiếp con đường này'"
+    },
+    "72": {
+      "issue": "Lỗi chính tả '兑换事物'",
+      "suggestion": "Đổi thành 'đổi vật phẩm' hoặc 'đổi vật tư' cho phù hợp văn cảnh"
+    }
+  }
+}

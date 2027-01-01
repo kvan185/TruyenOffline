@@ -1,0 +1,17 @@
+{
+  "id": 675,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "3": {
+      "issue": "Cụm từ 'dù có thôi phát chủ tài thần binh cũng vậy' cấu trúc Hán Việt hơi cứng.; Cụm 'với thực lực và cảnh giới của Tông Sư' cấu trúc chưa thật mượt mà.",
+      "suggestion": "với thực lực và cảnh giới của một tông sư."
+    },
+    "78": {
+      "issue": "Lỗi dịch thuật: 池塘粗细 nghĩa là to bằng cái ao (vô lý cho một con rắn). Ở đây phải hiểu là to bằng miệng giếng hoặc bề ngang cái ao nhỏ tùy ngữ cảnh, nhưng chuẩn nhất trong võ hiệp là to bằng miệng giếng / thân cọc / bắp đùi tùy ý, nguyên văn 池塘粗细 dịch là to bằng cái ao là sai tỷ lệ.",
+      "suggestion": "to bằng cái giếng"
+    }
+  }
+}

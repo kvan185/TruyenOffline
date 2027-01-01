@@ -1,0 +1,21 @@
+{
+  "id": 700,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "18": {
+      "issue": "Lỗi chính tả 'vạn pháp bất nhiễm', trong võ hiệp thường dùng 'vạn pháp bất xâm'.",
+      "suggestion": "vạn pháp bất xâm"
+    },
+    "43": {
+      "issue": "Dịch cụm '靠撞孟奇双脚' thành 'dùng vai húc vào hai chân Mạnh Kỳ' là tự thêm từ 'vai' không có trong nguyên tác.",
+      "suggestion": "Thân hình hơi nghiêng, va vào hai chân Mạnh Kỳ."
+    },
+    "53": {
+      "issue": "Cụm 'tốt' trong 'khả năng trấn áp nhân quả khá tốt' mang văn phong hiện đại, chưa hợp với ngữ cảnh tiên hiệp.",
+      "suggestion": "Mà bản thân ngũ đức đã có năng lực trấn áp nhân quả không tầm thường, thắng bại cuối cùng ra sao, thật khó mà dự đoán."
+    }
+  }
+}

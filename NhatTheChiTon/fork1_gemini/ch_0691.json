@@ -1,0 +1,17 @@
+{
+  "id": 691,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "37": {
+      "issue": "Lỗi lặp từ và diễn đạt câu 'tự nhiên do Cổ Viễn Cổ Lôi Thần thống trị'",
+      "suggestion": "tự nhiên do Viễn Cổ Lôi Thần thống trị"
+    },
+    "61": {
+      "issue": "Cụm 'lùi lại phía sau' chưa chính xác với hành động đón đánh cản hậu của Pháp Thân khi bị truy đuổi.",
+      "suggestion": "Độ Thế Pháp Vương lùi lại -> Độ Thế Pháp Vương xoay người chặn lại / quay người nghênh đón"
+    }
+  }
+}

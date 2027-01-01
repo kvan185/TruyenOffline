@@ -1,0 +1,37 @@
+{
+  "id": 657,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "20": {
+      "issue": "Từ '画舫' (họa phảng) bị dịch thành 'hoa phàm' là sai nghĩa và lỗi chính tả.",
+      "suggestion": "Đổi 'hoa phàm' thành 'thuyền hoa' hoặc 'họa phảng'."
+    },
+    "22": {
+      "issue": "Từ '画舫' (họa phảng) tiếp tục bị dịch thành 'hoa phàm'.",
+      "suggestion": "Đổi 'hoa phàm' thành 'thuyền hoa'."
+    },
+    "26": {
+      "issue": "Từ '画舫' (họa phảng) lại bị dịch thành 'hoa phàm'.",
+      "suggestion": "Đổi 'hoa phàm' thành 'thuyền hoa'."
+    },
+    "27": {
+      "issue": "Từ '画舫' (họa phảng) tiếp tục bị dịch thành 'hoa phàm'.",
+      "suggestion": "Đổi 'hoa phàm' thành 'thuyền hoa'."
+    },
+    "48": {
+      "issue": "Lỗi ngắt câu giữa chừng (dấu chấm thay vì dấu phẩy) làm đứt đoạn mạch văn.",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: ...e là hắn sẽ tự trách và do dự, cho nên tốt nhất đừng nói thẳng cụ thể là vật gì."
+    },
+    "61": {
+      "issue": "Đại từ xưng hô nhảy ngôi từ 'các hạ' sang 'ngươi' không nhất quán trong cùng một lời thoại.",
+      "suggestion": "Thống nhất dùng 'các hạ' hoặc 'huynh': Nếu các hạ có thể giúp đỡ, bảo vật thu được sẽ chia đều một phần, còn công pháp truyền thừa sẽ đặt tại Tiên Tích, các hạ có quyền được cảm ngộ bất cứ lúc nào."
+    },
+    "68": {
+      "issue": "Dính từ convert: 'đem'; Lẫn lộn cách xưng hô (các hạ / ngài ấy) đối với Tia-Gia chủ Tào gia.",
+      "suggestion": "Đổi 'các hạ' thành 'chúng tôi' hoặc 'tôi' cho đúng vai vế: ...Việc này ta sẽ giấu đi những điểm mấu chốt và thân phận của các vị, xin gia chủ quyết định. Ngày mai các vị hãy đợi ta ở đây..."
+    }
+  }
+}

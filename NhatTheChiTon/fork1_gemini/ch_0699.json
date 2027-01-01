@@ -1,0 +1,25 @@
+{
+  "id": 699,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Câu văn 'hắn không nỡ vứt bỏ Đại Đạo Chi Thụ, đành nhìn nó tiếp tục điên cuồng hấp thụ' bị ngắt quãng dấu phẩy lỏng lẻo.",
+      "suggestion": "Mạnh Kỳ không nỡ vứt bỏ Đại Đạo Chi Thụ nên đành nhìn nó tiếp tục điên cuồng hấp thụ,"
+    },
+    "21": {
+      "issue": "Thiếu nghĩa từ 'dịch động/rung chuyển' ở vế sau khiến câu bị cụt.",
+      "suggestion": "Tam Sinh Điện rung chuyển, nền điện bắt đầu sụp đổ, Cao Lãm và những người khác trong đại điện đá xám chỉ cảm thấy chấn động dữ dội."
+    },
+    "33": {
+      "issue": "Dịch thiếu động từ sau '全开' (Toàn lực khai thích/vận chuyển toàn lực).",
+      "suggestion": "Sự kinh hoàng như trời sập đất lở xuất hiện khắp nơi, Mạnh Kỳ vận toàn lực, xoay chuyển né tránh trong gang tấc,"
+    },
+    "54": {
+      "issue": "Chẳng phải ta, chẳng phải ngã",
+      "suggestion": "Chẳng phải ta, chẳng phải ngã (từ 'ngã' ở đây lặp nghĩa chữ ta/wo trong Phật giáo, nên dịch thoát là 'chẳng phải ta, chẳng phải ta')"
+    }
+  }
+}

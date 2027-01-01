@@ -1,0 +1,17 @@
+{
+  "id": 725,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "28": {
+      "issue": "Lỗi chính tả/dịch nghĩa từ '一大义军': một đại nghĩa quân không hợp ngữ cảnh, trong đoạn là chỉ quân của Miêu Hổ hoặc một thế lực lớn trong nghĩa quân",
+      "suggestion": "một nhánh nghĩa quân lớn đã phản bội!"
+    },
+    "51": {
+      "issue": "Dịch '浩荡尊贵' thành 'hào sảng tôn quý' là chưa chính xác, 'hào sảng' hợp với tính cách hơn là khí thế.",
+      "suggestion": "khí thế bừng bừng, hào hùng tôn quý."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 687,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "32": {
+      "issue": "Từ 'thanh tú' (清癯) ở đây dịch sai nghĩa gốc, 'thanh' là gầy gò/thanh bọc, 'qúy/thanh' kết hợp với 'quý' miêu tả người cao tuổi gầy gò mà có phong thần đạo cốt.",
+      "suggestion": "Khuôn mặt gầy gò thanh tao lộ ra vẻ uy nghiêm"
+    },
+    "62": {
+      "issue": "Cụm '凸显雷痕' dịch thành 'làm nổi bật lôi ngân' chưa chính xác trong ngữ cảnh này, ý chỉ lôi ngân hiển hiện/hiện rõ ra bên ngoài.",
+      "suggestion": "Tướng công hãy hiển hiện lôi ngân, dùng Thần Tiêu Cửu Diệt chém qua là được."
+    }
+  }
+}

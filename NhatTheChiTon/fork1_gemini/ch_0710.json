@@ -1,0 +1,25 @@
+{
+  "id": 710,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "23": {
+      "issue": "Lỗi chính tả 'sẻ'/'thời gian': '小半个时候后' dịch là 'chừng nửa canh giờ sau' hoặc 'chừng nửa khắc sau', không dùng 'thời gian' kiểu 'hơn nửa thời gian'.",
+      "suggestion": "chừng nửa khắc sau"
+    },
+    "32": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Dùng từ 'làm nhục/khuất phục' không hợp cảnh, bản dịch 'đem恐慌担忧等慑服' thành 'trấn áp nỗi hoảng sợ và lo âu' chưa chuẩn xác về động từ.",
+      "suggestion": "Mạnh Kỳ chậm rãi thở ra, thu lại sự hoảng sợ và lo âu. Đối với chuyện Vĩnh Sinh Cốc, hắn chỉ còn một nghi vấn cuối cùng."
+    },
+    "71": {
+      "issue": "Câu tiếng Trung bị cụt ở cuối '双脚。', bản dịch để dấu chấm lửng hay sao mà mất tích luôn.",
+      "suggestion": "Tống Bỉnh Đức lời còn chưa dứt, lại một đạo lưu quang phóng tới như điện chớp, lộ ra một đứa trẻ bụ bẫm, mặt mày tươi cười nhưng ánh mắt lại vô cùng tàn nhẫn, dưới chân..."
+    }
+  }
+}

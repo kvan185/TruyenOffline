@@ -1,0 +1,57 @@
+{
+  "id": 680,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'tập quan' sai chính tả/nghĩa so với '闭关' (bế quan).",
+      "suggestion": "bế quan"
+    },
+    "9": {
+      "issue": "Từ 'Bộc Đầu' sai chính tả (đúng ra là Bộ Thụ/Bộ Đầu tùy hệ thống, nhưng trong Lục Phiến Môn thường dùng Bộ Đầu).",
+      "suggestion": "Bộ Đầu"
+    },
+    "11": {
+      "issue": "Dùng 'Thấu' cho '绶' (Thụ/dải lụa ấn tín), và lặp lỗi 'Bộc Đầu'.",
+      "suggestion": "Thử/Bộ Đầu"
+    },
+    "12": {
+      "issue": "Lỗi 'Tử Thấu' tương tự câu 11.",
+      "suggestion": "Tử Thụ"
+    },
+    "13": {
+      "issue": "Lỗi 'Tử Thấu Bộc Đầu'.",
+      "suggestion": "Tử Thụ Bộ Đầu"
+    },
+    "20": {
+      "issue": "Dịch nhầm 'đến cửa nhà Mạnh Kỳ' (trước cửa Mạnh Kỳ hoặc trước cửa quận nha).",
+      "suggestion": "dừng lại trước cửa."
+    },
+    "47": {
+      "issue": "Lỗi chính tả '看见拿到污痕'",
+      "suggestion": "Đổi thành 'Nhìn thấy vết máu đó'."
+    },
+    "62": {
+      "issue": "Lỗi font chữ Hán giản thể '昭示著一切'",
+      "suggestion": "Sửa thành 'Chi tiết phơi bày tất cả!' hoặc 'Chi tiết biểu thị tất cả!'"
+    },
+    "70": {
+      "issue": "Lỗi chính tả 'lại bao nhiêu người'",
+      "suggestion": "Sửa thành 'có bao nhiêu người'."
+    },
+    "84": {
+      "issue": "Chữ 'Thiện Công' bị thiếu trong từ điển chuẩn (đã có trong prompt), nhưng dịch từ '六道' thành 'Thiện Công' là sai nghĩa gốc (六道 là Lục Đạo Luân Hồi / Lục Đạo Không Gian).",
+      "suggestion": "Đổi 'Thiện Công' thành 'Lục Đạo'."
+    },
+    "89": {
+      "issue": "Câu 'đạo khác biệt, không cùng mưu tính' lậm cấu trúc Hán, chưa thuận tai tiếng Việt.",
+      "suggestion": "Đổi thành 'Đạo khác nhau, không chung đường mưu tính' hoặc 'Đạo khác biệt, bất tương mưu'."
+    },
+    "91": {
+      "issue": "Lặp lại câu 89 và bị lậm cấu trúc Hán.",
+      "suggestion": "Đổi thành 'Đạo khác nhau, không chung đường mưu tính'."
+    }
+  }
+}

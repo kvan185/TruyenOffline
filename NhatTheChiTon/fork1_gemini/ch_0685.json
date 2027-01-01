@@ -1,0 +1,21 @@
+{
+  "id": 685,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "38": {
+      "issue": "Câu gốc dùng '勾动天地', bản dịch trước ở câu [2], [4], [19] đều dịch là 'câu động thiên địa', câu này lại dịch là 'dẫn động thiên địa' gây bất nhất.",
+      "suggestion": "Không câu động thiên địa chi lực, vẫn có thể ẩn mình vào hư không bóng tối..."
+    },
+    "50": {
+      "issue": "Dịch nhầm tên nhân vật 任景秀 (Nhậm Cảnh Tú) thành Tôn Việt Tú trong đoạn trước.",
+      "suggestion": "Tôn Việt Tú"
+    },
+    "65": {
+      "issue": "Dùng từ 'sát thủ cấp Lam' chưa đồng nhất với cụm 'thích khách Lam giai' ở câu 50 và 55.",
+      "suggestion": "thích khách Lam giai"
+    }
+  }
+}

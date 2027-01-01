@@ -1,0 +1,81 @@
+{
+  "id": 633,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'đao quải' và 'tuyệt đối tĩnh chỉ' lậm cấu trúc Hán ngữ, chưa thuần Việt.",
+      "suggestion": "Thanh trường đao đen nhánh đang buông thõng trong tay hắn bỗng chốc như có thêm vỏ đao, xuất hiện khoảng khắc “tuyệt đối tĩnh lặng”!"
+    },
+    "3": {
+      "issue": "Dùng từ 'quải', 'phục địa' lậm Hán, câu văn cứng nhắc.",
+      "suggestion": "Trường đao xuất “vỏ”, xông phá ràng buộc, đập tan sự tĩnh lặng tuyệt đối, bộc phát toàn bộ lực lượng ngưng tụ từ trước, từ dưới đánh lên nhanh đến không thể tưởng tượng, diễn dịch ra một đạo tử quang xé trời, huy hoàng rực rỡ, tràn ngập bá khí..."
+    },
+    "9": {
+      "issue": "Cụm 'hoành quét lạc diệp' cấu trúc thuần Hán.",
+      "suggestion": "Trường đao chuyển động, chém ngang một nhát, ẩn chứa vô số biến hóa khó lường, tựa như ngọn gió thu quét sạch lá rụng, tràn ngập sát khí điêu tàn, không hề âm nhu mà chỉ có cương mãnh!"
+    },
+    "13": {
+      "issue": "Lỗi 'đạo kiếm' trong khi ngữ cảnh toàn truyện và đoạn văn là đao pháp.",
+      "suggestion": "Với trình độ đao đạo của Mạnh Kỳ lúc này..."
+    },
+    "15": {
+      "issue": "Từ 'thụ thủ' dịch thô từ Hán Việt (chịu đầu/chịu trảm).",
+      "suggestion": "“Đao thứ ba, thân nhập Cửu U, yêu ma đền tội!”"
+    },
+    "20": {
+      "issue": "Lỗi dùng từ 'Đao quang xé toạc hư không' nhưng bản gốc là '刀中虚空' (hư non trong đao).",
+      "suggestion": "Hư không trong đao quét sạch âm u, tiêu diệt trọc uế, sấm sét bùng nổ..."
+    },
+    "21": {
+      "issue": "Cụm 'tu sĩ Ngoại Cảnh' không chính xác vì bối cảnh này là ảo ảnh/pháp tắc, chưa chắc đã là 'tu sĩ'.",
+      "suggestion": "Cho dù cao thủ Ngoại Cảnh ra tay cũng chỉ có thể ảnh hưởng đến một vùng rộng lớn..."
+    },
+    "22": {
+      "issue": "Câu văn cụt lủn, lậm Hán và ngắt câu sai.",
+      "suggestion": "Hơn nữa chiêu này vận dụng tinh diệu tùy tâm ứng biến, nếu chém vào hư không thì hư không vỡ vụn, nếu chém vào địch nhân thì chính là đao pháp công kiên."
+    },
+    "25": {
+      "issue": "Lỗi đánh máy 'đợi 'từ' hắn' (chứ không phải 'đợi ithe'). Dấu chấm lửng bị cắt cụt.",
+      "suggestion": "...nhưng Bá Vương không đợi hắn, bỗng cất tiếng trường khiếu, chỉ mang theo ý cười ngạo mạn, khinh miệt."
+    },
+    "26": {
+      "issue": "Dùng 'Hải sấm' nghe ngang tai.",
+      "suggestion": "Biển sấm xung quanh điên cuồng dâng trào, cuồn cuộn dữ dội..."
+    },
+    "32": {
+      "issue": "Dùng 'hạc lập kê quần' không mượt bằng thuần nghĩa tiếng Việt trong ngữ cảnh này.",
+      "suggestion": "...khiến hắn đứng nổi bật giữa đại phá灭, ngạo nghễ sinh tồn!"
+    },
+    "34": {
+      "issue": "Thành ngữ 'bất đồng lối nhưng cùng về' nghe nửa mùa.",
+      "suggestion": "Đại đạo ba ngàn, bàng môn tám trăm, nhưng đều chung một ngả!"
+    },
+    "37": {
+      "issue": "Câu dịch 'khói tan mây vơi' chưa sát và chưa hay bằng 'khói mây tan sạch' hoặc 'như mây bay khói tỏa'.",
+      "suggestion": "“Đao thứ năm, chuyện cũ như khói mây!”"
+    },
+    "39": {
+      "issue": "Dùng 'ánh kiếm' trong khi đây là đao pháp.",
+      "suggestion": "...nhưng ít nhất vẫn nhìn ra được hướng đi tổng thể của ánh đao và kết quả cuối cùng."
+    },
+    "53": {
+      "issue": "Câu văn bị lủng củng ở phần đầu: 'Tổng cương nhập thần, Bá Vương Lục Trảm chỉ có... là nhận được truyền thừa...'",
+      "suggestion": "Tổng cương nhập thần, nhưng trong Bá Vương Lục Trảm, Mạnh Kỳ chỉ nhận được truyền thừa của hai thức “Thân nhập Cửu U, yêu ma thụ thủ” và “Thiên địa bất存, ngã thân độc tồn”, có thể tham ngộ ra chút da lông."
+    },
+    "63": {
+      "issue": "Cụm từ 'bốn thức pháp thân' dịch từ '法身招数' chưa mượt, vì đây là các chiêu thức đạt đến cấp bậc pháp thân chứ không phải bốn thức pháp thân.",
+      "suggestion": "Mạnh Kỳ đã đoạn tuyệt nhân quả, nhận được tổng cương của Bá Vương Lục Trảm cùng bốn chiêu thức cấp Pháp Thân, sự thấu hiểu về đao đạo đã tiến thêm một tầng cao mới, lòng đã mãn nguyện, không hề có chút tham lam hay luyến tiếc nào."
+    },
+    "82": {
+      "issue": "Cụm 'chẳng phải phong tỏa Tiên giới bao lâu liền mở ra' dịch cứng nhắc và tối nghĩa so với ngữ cảnh 'không phải vì Tiên giới phong tỏa bao lâu mà là được mở ra sớm'.",
+      "suggestion": "Bởi vì Cố Tiểu Tang đã trốn thoát, Bá Vương Tuyệt Đao cũng bình an vô sự, đương đại Huyền Nữ bấm ngón tay tính toán nhưng chỉ thấy mông lung, khó mà thấy rõ kết quả, cho rằng Mạnh Kỳ đã cùng Cố Tiểu Tang trốn đi, nên Tiên giới cũng chẳng phong tỏa bao lâu đã được mở ra."
+    },
+    "85": {
+      "issue": "Cụm 'Ở Đạo môn' (在道的事情) dịch thoát nghĩa; chữ '道' ở đây chỉ đại đạo/chuyện tu hành hoặc thế giới của Chân Thần Đạo Môn, dịch 'Chuyện ở Đạo môn' chưa chuẩn xác bằng 'Mọi chuyện liên quan đến Đại đạo'.",
+      "suggestion": "Mọi việc liên quan đến Đại đạo tuy coi như thuận lợi, nhưng áp lực từ Bán Bộ Pháp Thân, vô số cường giả cùng uy thế của một thế giới độc lập, chỉ cần đi sai một bước là tan thành mây khói, cộng thêm sự quỷ dị khó lường và tinh quái của yêu nữ họ Cố, đều khiến tinh thần Mạnh Kỳ căng như dây đàn, nơm nớp lo sợ, cho đến tận lúc này mới đột nhiên thả lỏng."
+    }
+  }
+}

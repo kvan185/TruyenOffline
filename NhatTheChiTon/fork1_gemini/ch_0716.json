@@ -1,0 +1,17 @@
+{
+  "id": 716,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 2,
+  "flagged_count": 2,
+  "flagged": {
+    "16": {
+      "issue": "Dính từ convert: 'đem'; Thiếu sót nghĩa của từ '沾因果' (Trạm Nhân Quả / Dính Nhân Quả)",
+      "suggestion": "Đổi 'Trạm Nhân Quả' thành 'Dính Nhân Quả' hoặc 'trảm nhân quả bằng pháp bảo Trạm Nhân Quả' tùy theo ngữ cảnh kiếm khí/vũ khí, nhưng ở đây nguyên tác là 沾因果 (dính nhân quả do chém Cửu Thiên Lôi Thần), dịch 'dùng Trạm Nhân Quả chém giết' là sai tên pháp bảo và sai nghĩa."
+    },
+    "39": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

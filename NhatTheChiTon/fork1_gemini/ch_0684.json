@@ -1,0 +1,21 @@
+{
+  "id": 684,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "9": {
+      "issue": "Tên riêng Tôn Duệ Tú (孙越秀) bị dịch sai âm Hán Việt thành Duệ Tú, cần chuẩn hóa thành Tôn Việt Tú để đồng bộ với các chương khác.",
+      "suggestion": "Mạnh Kỳ dường như hơi hiểu được Tôn Việt Tú và những người khác đang tranh đoạt thứ gì."
+    },
+    "28": {
+      "issue": "Nhân vật 孙越秀 ở câu [9] dịch là Tôn Duệ Tú nhưng sang câu [28] lại đổi thành Tôn Việt Tú, gây bất nhất.",
+      "suggestion": "Mạnh Kỳ đại khái kể lại chuyện của Tôn Việt Tú và những người khác:"
+    },
+    "76": {
+      "issue": "Cụm từ 'trên cầu Kim Thủy' dịch chưa thoát ý chữ '长街道' (con đường dài cạnh cầu hoặc dài dọc theo cầu).",
+      "suggestion": "Nàng chỉ về phía con phố dài bên cầu Kim Thủy:"
+    }
+  }
+}

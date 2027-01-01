@@ -1,0 +1,17 @@
+{
+  "id": 722,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi viết hoa chữ cái đầu sau dấu ngoặc kép (vị).",
+      "suggestion": "“Vị tiên sinh, ngài muốn đi đâu?”"
+    },
+    "38": {
+      "issue": "Lỗi gõ phím từ 'tán' thành 't瘫' (dư chữ Hán/lỗi font) và sai chính tả 't瘫软'.",
+      "suggestion": "chỉ vào tên thích khách đang mềm nhũn"
+    }
+  }
+}

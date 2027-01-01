@@ -1,0 +1,17 @@
+{
+  "id": 670,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "60": {
+      "issue": "Thiếu nội dung dịch trong câu thoại",
+      "suggestion": "“被杀了……” -> “Bị giết rồi……” thiếu hẳn chủ ngữ, nên sửa thành “Nó bị giết rồi……”"
+    },
+    "84": {
+      "issue": "Dịch '界碑' thành 'bia giới hạn' là chưa chuẩn, trong bối cảnh tiên hiệp/thần thoại đây là ranh giới của một khu vực hoặc địa danh, nên dịch là 'bia ranh giới' hoặc 'bia đá'.",
+      "suggestion": "Ánh mắt Mạnh Kỳ quét qua, phát hiện phía trước doanh trại có một tấm bia đá tàn khuyết nằm trong mây trắng, trên đó còn sót lại bốn chữ triện:"
+    }
+  }
+}

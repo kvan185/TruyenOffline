@@ -1,0 +1,25 @@
+{
+  "id": 650,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi ngữ pháp đoạn cuối: 'một bên âm u ẩm ướt, hai luồng khí xung đột, xé nát tạng phủ.' (thiếu chủ ngữ hoặc cấu trúc ngắt quãng sai)",
+      "suggestion": "Hắn chợt thấy lồng ngực như bị lửa đốt, phần eo lại âm u ẩm ướt, hai luồng khí xung đột xé nát tạng phủ."
+    },
+    "28": {
+      "issue": "Từ 'hồi thủ' dùng sai ngữ cảnh (hồi thủ là quay đầu lại, đây là dùng binh khí gạt/đỡ phản kích).",
+      "suggestion": "Hoàng Phủ Đào vung trường mâu phản kích, kịp thời chặn đứng một đao này..."
+    },
+    "41": {
+      "issue": "Từ 'thanh tú' dùng cho nam giới lớn tuổi hoặc Chân Võ Đại帝 mang sắc thái hơi nữ tính/thư sinh, bản gốc  qīng qù (清癯) nghĩa là gầy gò thanh thoát.",
+      "suggestion": "gầy gò uy nghiêm"
+    },
+    "46": {
+      "issue": "Từ 'thanh tú' lặp lại vấn đề như câu 41 đối với diện mạo Chân Võ Đại Đế.",
+      "suggestion": "gầy gò thanh thoát"
+    }
+  }
+}

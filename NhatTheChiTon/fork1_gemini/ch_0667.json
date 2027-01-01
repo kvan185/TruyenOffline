@@ -1,0 +1,21 @@
+{
+  "id": 667,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "28": {
+      "issue": "Lỗi dấu câu giữa câu (dấu chấm thay vì dấu phẩy trước '提心吊胆')",
+      "suggestion": "khiến chúng nghi thần nghi quỷ, nơm nớp lo sợ, hành tiến chậm chạp"
+    },
+    "51": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn.",
+      "suggestion": "sau khi tự mình tìm kiếm không có kết quả, liền phái thuộc hạ đi \"giăng lưới rộng\"."
+    },
+    "67": {
+      "issue": "Dấu chấm bị dùng nhầm thành dấu phẩy ở giữa câu.",
+      "suggestion": "Trong cảm giác như ác mộng ấy, chúng lại thấy vài đội đồng bạn lần lượt quay trở về."
+    }
+  }
+}

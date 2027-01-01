@@ -1,0 +1,41 @@
+{
+  "id": 665,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 117,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'kết bạn' ở đây chưa sát nghĩa 'cùng nhau bay ra ngoài' (结伴飞往出口)",
+      "suggestion": "cùng nhau bay về phía lối ra"
+    },
+    "27": {
+      "issue": "Dịch sót/sai tên địa danh '播密' (Bác Mật) thành 'phát mật'; Dịch sai '黄泉下落' (hành tung của Hoàng Quỳ / Hoàng Tuyền đi về đâu) thành 'Hạ Lỗi Hoàng Tuyền'; Dịch '数圣' (Số Thánh) thành 'số thánh'",
+      "suggestion": "Số Thánh"
+    },
+    "28": {
+      "issue": "Lọt tiếng Anh 'Hollow' trong câu văn tiếng Việt",
+      "suggestion": "Trống rỗng"
+    },
+    "62": {
+      "issue": "Dùng từ 'lưu loát' chưa chuẩn văn cảnh khi dịch chữ 流淌 (chảy)",
+      "suggestion": "chậm rãi trôi chở sự phồn hoa"
+    },
+    "65": {
+      "issue": "Sai từ 'đại sương' (đại sương là sương mù lớn, trong văn bản là áo choàng lớn); Dùng từ 'vừa' thay cho 'vẫn' hoặc 'hơn' (顽胜 sai nghĩa)",
+      "suggestion": "thực lực vượt trội hơn hẳn hắn"
+    },
+    "69": {
+      "issue": "Lặp từ 'Bên trái' ở cả hai vế đầu",
+      "suggestion": "Bên trái có đôi vợ chồng kết bạn dạo phố, bên phải có người mẹ dắt tay con trẻ"
+    },
+    "71": {
+      "issue": "Dùng 'nhiệt huyết với cuộc sống' nghe hiện đại, không hợp văn phong tiên hiệp",
+      "suggestion": "nhiệt tình với cuộc sống"
+    },
+    "92": {
+      "issue": "Chữ '大' bị thừa/lỗi OCR thành '大将近', gây sai nghĩa thời gian.",
+      "suggestion": "Sắp Tết đến gần,..."
+    }
+  }
+}

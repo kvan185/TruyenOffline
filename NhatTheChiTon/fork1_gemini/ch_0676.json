@@ -1,0 +1,29 @@
+{
+  "id": 676,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "16": {
+      "issue": "Câu văn tiếng Việt bị ngắt quãng vô lý thành hai câu độc lập",
+      "suggestion": "Nhục thân và nguyên thần không đồng nhất, nguyên thần xung đột với chấp niệm còn sót lại của bản thể... Mắt Mạnh Kỳ hơi nheo lại, dường như bị uy áp của Đãng Sơn Quân trấn nhiếp, không hề có chút động tĩnh."
+    },
+    "61": {
+      "issue": "Dịch nhầm tên riêng '寅将军' (Dần Tướng Quân) thành 'Tân tướng quân'.",
+      "suggestion": "Giang Chỉ Vi liếc nhìn Dần Tướng Quân đang điên cuồng chạy trốn..."
+    },
+    "80": {
+      "issue": "Cụm 'từ Thiên Hà' đặt cuối câu bị lậm cấu trúc Hán, nghe cứng ngắc.",
+      "suggestion": "Thoát khỏi chiến đấu từ Thiên Hà -> Thoát khỏi Thiên Hà để kết thúc giao chiến."
+    },
+    "82": {
+      "issue": "Dịch 'Phù Cổ Phá Không' ngược thứ tự tên vật phẩm so với Hán Việt tiêu chuẩn.",
+      "suggestion": "Phù Cổ Phá Không -> Phá Không Cổ Phù."
+    },
+    "86": {
+      "issue": "Dịch '我去……' thành 'Ta đi thôi...' làm mất sắc thái chửi thề lóng 'vãi chưởng / đết mẹ'.",
+      "suggestion": "Ta đi thôi... -> Lại thế nữa... / Khốn kiếp..."
+    }
+  }
+}

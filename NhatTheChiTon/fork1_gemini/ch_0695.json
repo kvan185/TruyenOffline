@@ -1,0 +1,25 @@
+{
+  "id": 695,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "43": {
+      "issue": "Dịch nhầm '今生镜' (Kim Sinh Kính) thành 'Kim Sinh Kính' nhưng ở câu sau lại dịch chuẩn là 'Kim Sinh Điện', cần đồng nhất tên bảo vật thành Kim Sinh Kính.",
+      "suggestion": "nhìn thấy Kim Sinh Kính"
+    },
+    "49": {
+      "issue": "Lỗi chính tả từ '尬尴', bản dịch gõ sai thành 'lúng túng' nhưng trong câu gốc là '尬尴' (gắng gượng/ngượng ngùng), hoặc tiếng Việt viết sai chính tả '尬尴' -> 'ngượng ngùng'.",
+      "suggestion": "hơi ngượng ngùng đáp"
+    },
+    "54": {
+      "issue": "Câu 'Mạnh Kỳ thầm mắng trong lòng' dùng từ 'mắng' hơi quá mức so với '腹诽' (phúc phỉ: thầm chê bai/nghĩ thầm trong bụng).",
+      "suggestion": "Mạnh Kỳ thầm oán trong bụng"
+    },
+    "61": {
+      "issue": "Lỗi chính tả '恩？' dịch là 'Hả?' nhưng có kèm dấu ngoặc thừa ở cuối câu.",
+      "suggestion": "Ứ? Mạnh Kỳ nghi hoặc khó hiểu nhìn nàng."
+    }
+  }
+}

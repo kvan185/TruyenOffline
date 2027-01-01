@@ -1,0 +1,21 @@
+{
+  "id": 632,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "14": {
+      "issue": "Dịch sai chữ '遗蜕' (di thối) thành 'diệt thối'. '遗蜕' trong tiên hiệp nghĩa là xác lột/nhục thân/di hài để lại của cao nhân khi phi thăng hoặc qua đời.",
+      "suggestion": "Đổi 'diệt thối' thành 'di hài' hoặc 'nhục thân'."
+    },
+    "27": {
+      "issue": "Cụm từ 'hai vị sư phụ thuộc dòng Huyền Nữ' chưa chuẩn văn phong, gốc là '玄女一脉两位宗师' (hai vị tông sư nhất mạch Huyền Nữ).",
+      "suggestion": "Đổi thành 'hai vị tông sư nhất mạch Huyền Nữ'."
+    },
+    "61": {
+      "issue": "Cụm 'tử sắc nhỏ giọt' dịch thô, sai ngữ pháp tiếng Việt và không khớp cảnh giới/chiêu thức.",
+      "suggestion": "tử quang lóe lên, hoặc điểm sáng tím chói lọi,"
+    }
+  }
+}

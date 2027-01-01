@@ -443,7 +443,23 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
         return {"id": ch_id, "lines": f1_data.get("lines", 0), "status": "cached_fork1", "fixed": f1_data.get("flagged_count", 0), "qc_left": f1_data.get("auto_qc_count", 0)}
 
     p1_path = os.path.join(PASS1_DIR, f"ch_{ch_id:04d}.json")
-    cn_lines = [ln.strip() for ln in open(ch_path, encoding="utf-8") if ln.strip()]
+    raw_lines = [ln.strip() for ln in open(ch_path, encoding="utf-8") if ln.strip()]
+    cn_lines = []
+    for ln in raw_lines:
+        if len(ln) <= 500:
+            cn_lines.append(ln)
+            continue
+        # Split giant unsplit paragraph cleanly on Chinese sentence endings into ~120-char paragraphs
+        sents = [s.strip() for s in re.split(r"(?<=[。！？…”」])", ln) if s.strip()]
+        buf = ""
+        for s in sents:
+            if buf and len(buf) + len(s) > 140:
+                cn_lines.append(buf)
+                buf = s
+            else:
+                buf += s
+        if buf:
+            cn_lines.append(buf)
     matched = {k: v for k, v in terms.items() if any(k in ln for ln in cn_lines)}
     glossary_str = ", ".join(f"{k}={v}" for k, v in matched.items()) or "孟奇=Mạnh Kỳ, 真定=Chân Định, 少林寺=Thiếu Lâm Tự"
 

@@ -1,0 +1,37 @@
+{
+  "id": 719,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "11": {
+      "issue": "Lặp từ sát khí trong câu",
+      "suggestion": "lấy sát khí, sát khí của chúng sinh làm gốc -> lấy sát khí và oán khí của chúng sinh làm gốc, hoặc lấy sát khí của chúng sinh làm gốc"
+    },
+    "25": {
+      "issue": "Lỗi chính tả Hán Việt: Ti chức -> Thư chức/Ty chức",
+      "suggestion": "Ti chức Từ Nguy -> Ty chức Từ Nguy"
+    },
+    "38": {
+      "issue": "Dịch chưa thoát ý từ Hán Việt: bất lương -> bất quỹ/ý đồ xấu",
+      "suggestion": "đề phòng kẻ bất lương -> đề phòng kẻ có ý đồ xấu"
+    },
+    "42": {
+      "issue": "Dùng từ 'thiên hạ thương sinh' hơi ngược cấu trúc, tiếng Việt thường dùng 'thương sinh thiên hạ' hoặc 'chúng sinh thiên hạ'.",
+      "suggestion": "giữ lại chút sinh lực cho thương sinh thiên hạ"
+    },
+    "46": {
+      "issue": "Đại từ 'hắn' ở đây không khớp (đoạn này là Mạnh Kỳ đang nói chuyện, 'hắn' chỉ Mạnh Kỳ nhưng câu gốc dùng '七情上面，悲痛道' ám chỉ biểu cảm của Mạnh Kỳ, dịch thành 'hắn' làm ngắt mạch xưng hô).",
+      "suggestion": "Thế là hắn lộ vẻ đau buồn -> Thế là y lộ vẻ đau buồn hoặc Mạnh Kỳ liền ra vẻ đau buồn"
+    },
+    "50": {
+      "issue": "Đại từ 'hắn' cuối câu 'hắn theo Từ Nguy' có thể gây nhầm lẫn (ai theo Từ Nguy? Mạnh Kỳ theo Từ Nguy).",
+      "suggestion": "Mạnh Kỳ theo Từ Nguy đến phía sau doanh trại này"
+    },
+    "57": {
+      "issue": "Cụm 'Ta trước hết sẽ biến hóa đi' nghe lủng củng, đậm chất văn convert.",
+      "suggestion": "Ta đi biến hóa tìm người quen thuộc trong Hồng Y Quân trước"
+    }
+  }
+}

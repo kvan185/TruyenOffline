@@ -1,0 +1,41 @@
+{
+  "id": 666,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'di truyền' (遺伝) là từ Hán-Nhật/Hán-Việt dùng sai ngữ cảnh, đây là '传承' (truyền thừa).",
+      "suggestion": "bao gồm cả truyền thừa 'Đạo Truyền Hoành Vũ' mà Lục Đạo Luân Hồi Chi Chủ gọi là 'Cây Đại Đạo'"
+    },
+    "17": {
+      "issue": "Lỗi định dạng dấu ngoặc kép và viết hoa đầu câu.",
+      "suggestion": "“Cùng với Lưu Hỏa của ngươi xấp xỉ như nhau..."
+    },
+    "21": {
+      "issue": "Thừa dấu chấm ngắt câu giữa chừng.",
+      "suggestion": "nên hắn không hề kiêng dè, trực tiếp hỏi thẳng."
+    },
+    "23": {
+      "issue": "Dư dấu ngoặc kép mở đầu dòng.",
+      "suggestion": "“Cũng không phải thứ gì tốt đẹp.”"
+    },
+    "28": {
+      "issue": "Cụm từ 'sát hữu giới sự, trọng đối' giữ nguyên tiếng Trung, chưa dịch nghĩa.",
+      "suggestion": "Mạnh Kỳ ra điều nghiêm túc, đáp lại đầy vẻ trang trọng:"
+    },
+    "30": {
+      "issue": "Dùng từ 'di truyền' không đúng ngữ cảnh văn học tiên hiệp.",
+      "suggestion": "di truyền Thất Kiếm Cắt Thiên -> truyền thừa Tiệt Thiên Thất Kiếm"
+    },
+    "69": {
+      "issue": "Lỗi trật tự từ Hán Việt trong tên nhiệm vụ",
+      "suggestion": "Trên Ngũ Chỉ Sơn, mảnh vỡ Thiên Đình hiện, ngăn cản yêu tộc đắc thủ, thành công thưởng ba ngàn năm trăm Thiện Công, thất bại khấu trừ Thiện Công tương ứng."
+    },
+    "81": {
+      "issue": "Cấu trúc 'Thứ đến cả tầm nhìn cũng nuốt chửng rơi vào trong lò đan' chưa mượt, lậm cấu trúc câu chữ Hán.",
+      "suggestion": "Thứ vật chất ngay cả tầm nhìn cũng nuốt chửng ấy rơi vào trong lò đan"
+    }
+  }
+}

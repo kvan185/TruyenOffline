@@ -1,0 +1,25 @@
+{
+  "id": 698,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "31": {
+      "issue": "Thiếu từ 'chậm' ở cuối câu so với bản gốc '不慢'",
+      "suggestion": "Độ Thế Pháp Vương nửa ẩn trong hư không, cảm giác tồn tại cực thấp, nhưng trong lúc ẩn hiện lại không hề chậm hơn Cao Lãm và Hàn Quảng."
+    },
+    "40": {
+      "issue": "Dùng đại từ 'ta' không khớp với cách xưng hô '俺' (ngạo mạn, bộc trực, tự xưng là 'ta' nghe hơi văn vẻ không hợp khẩu khí Cao Lãm, bản gốc dùng '俺' thường dịch là 'ta' hoặc 'lão tử' nhưng ở đây xưng 'hắn' hoặc 'ta' tùy ngữ cảnh, tuy nhiên vế trước dịch 'hướng về' chưa đủ ý 'hướng tới/khao khát').",
+      "suggestion": "Đây là đại năng bực nào, thật khiến ta khao khát hướng tới!"
+    },
+    "50": {
+      "issue": "Lỗi lặp từ 'sông' (山川河流凸显 -> núi sông sông ngòi nổi bật).",
+      "suggestion": "Nhân Hoàng Kiếm vung lên, hư ảnh chúng sinh hiện ra, yêu ma quỷ quái tiên thần vây quanh, núi non sông ngòi nổi bật, nhật nguyệt tinh thần xếp hàng..."
+    },
+    "56": {
+      "issue": "Thiếu tân ngữ hoặc dịch thiếu nghĩa đoạn cuối câu (从茂密的枝叶抽取 - rút ra từ cành lá xum xuê cái gì đó, hoặc cành lá rút lấy năng lượng).",
+      "suggestion": "Trong mật đạo Tam Sinh Điện, gốc cây quỷ dị kia vẫn chưa khô héo, mà đang rút lấy dưỡng chất từ cành lá xum xuê!"
+    }
+  }
+}

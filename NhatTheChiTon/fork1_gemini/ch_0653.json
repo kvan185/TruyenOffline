@@ -1,0 +1,29 @@
+{
+  "id": 653,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "23": {
+      "issue": "Cụm từ \"giữa tiên và nhân\" dùng sai ngữ cảnh hoặc Hán Việt thô; \"拒绝的力量\" bị dịch sai thành \"sức mạnh tuyệt đối giữa tiên và nhân\" (nghĩa gốc là sức mạnh cao cao tựa như thần tiên cự tuyệt/cách biệt với phàm nhân).",
+      "suggestion": "sức mạnh cách biệt như giữa tiên và phàm!"
+    },
+    "27": {
+      "issue": "Tên nhân vật bị đổi thành \"Chân Võ Ác Niệm\" (trong từ điển hoặc các câu trước dùng \"ác niệm Chân Võ\").",
+      "suggestion": "Nắm lấy cơ hội, ác niệm Chân Võ sắc mặt khó coi thu hồi trường kiếm."
+    },
+    "45": {
+      "issue": "Dịch sai từ '黄泉骸骨' thành 'Hào Cốt Hoàng Tuyền', trong khi ở câu 46 dịch đúng là 'Hài Cốt Hoàng Tuyền' hoặc 'Hồn Cốt', tuy nhiên cần thống nhất. Ở đây 'Hào Cốt' là lỗi gõ hoặc dịch sai nghĩa từ hài cốt.",
+      "suggestion": "Thông qua những gì phát hiện từ Hài Cốt Hoàng Tuyền"
+    },
+    "46": {
+      "issue": "Lặp lại lỗi dịch 'Hào Cốt Hoàng Tuyền'.",
+      "suggestion": "ngay cả khi Hài Cốt Hoàng Tuyền trong tay mình có khả năng thống trị nhất định đối với các Hài Cốt Hoàng Tuyền khác."
+    },
+    "89": {
+      "issue": "Cụm 'thủy hợp服身影' dịch gượng gạo, '水合服' là loại trang phục hoặc đạo bào.",
+      "suggestion": "Đột nhiên, một đạo身影 mặc thủy hợp phục cấp tốc đuổi tới"
+    }
+  }
+}

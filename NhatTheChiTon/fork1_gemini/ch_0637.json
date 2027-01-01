@@ -1,0 +1,21 @@
+{
+  "id": 637,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "28": {
+      "issue": "Đại từ xưng hô không thống nhất trong đoạn (tiểu điệt ở trên, tiểu chất ở dưới).",
+      "suggestion": "Đổi 'tiểu chất' thành 'tiểu điệt' cho khớp với phần trước."
+    },
+    "73": {
+      "issue": "Dịch sai chữ '四劫' (Tứ Kiếp) thành Tứ Kiếp (ở đây chỉ bảng xếp hạng Địa Bảng hoặc danh hiệu liên quan đến Kiếp cảnh, nhưng '四劫' trong bối cảnh này có thể là dịch sót hoặc sai nghĩa, cần check lại từ gốc nghĩa là người đứng thứ tư trên bảng nào đó hoặc cấp bậc sát thủ/thiên kiếp). Tuy nhiên xét theo văn cảnh '四劫' thường dịch là Tứ Kiếp, nhưng ở đây Hà Cửu và Mạnh Kỳ đều là Ngoại Cảnh. Cụm '四劫' trong hoành tráng phong vân có thể là chỉ sát thủ hoặc thiên kiếp. Ta đổi thành 'người đứng thứ tư' hoặc giữ nguyên nếu đúng tên riêng, nhưng '四劫' ở đây là danh hiệu 'Tứ Kiếp' (có thể là Tứ đại kiếm khách/hoặc gì đó, hoặc dịch nhầm '四杰' - Tứ kiệt). Kiểm tra lại bản gốc: 4[73] '四劫' thực chất là chữ Hán viết sai chính tả của tác giả thay cho '四杰' (Tứ kiệt) hoặc ám chỉ điều gì. Tuy nhiên nếu dịch '四劫' thành 'Tứ Kiếp' nghe rất lạ miệng trong bối cảnh Ngoại Cảnh.",
+      "suggestion": "Dù hắn là Tứ Kiệt, Thiếu trang chủ ngài cũng..."
+    },
+    "81": {
+      "issue": "Dùng từ 'hoặc... hoặc... hoặc' nhưng cấu trúc gốc là '或... 或... 或...', vế cuối 'hoặc chưởng thanh sắc kiếm' bị dịch thành 'hoặc chưởng thanh sắc kiếm' lậm Hán Việt.; Cụm 'thanh sắc kiếm' dịch sát nghĩa chữ Hán, văn phong võ hiệp nên dùng 'kiếm màu xanh' hoặc 'thanh kiếm sắc'; Cụm 'áp lực vô cùng trang nghiêm và to lớn' đọc hơi cứng và văn phong hiện đại.",
+      "suggestion": "khiến đại điện tràn ngập một thứ uy áp vừa trang nghiêm vừa bàng bạc to lớn."
+    }
+  }
+}

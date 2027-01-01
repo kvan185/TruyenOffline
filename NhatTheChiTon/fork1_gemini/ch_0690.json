@@ -1,0 +1,21 @@
+{
+  "id": 690,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi gõ phím 'quan tâm vấn đề' thành 'quan tâmu vấn đề' hoặc 'quan tâm câu hỏi'",
+      "suggestion": "\"Tướng công có chuyện phiền lòng?\" Cố Tiểu Tang ra vẻ quan tâm hỏi."
+    },
+    "51": {
+      "issue": "Lỗi lặp từ 'huyền bào đen' (huyền bào vốn đã mang nghĩa áo đen).",
+      "suggestion": "Cao Lãm mặc huyền bào, khí vũ hiên ngang."
+    },
+    "55": {
+      "issue": "Dịch chưa mượt cụm '半步法身持神兵', cấu trúc Bán Bộ Pháp Thân bị đảo lộn.; Lỗi dùng từ 'là của hắn' lủng củng ở vế đầu.",
+      "suggestion": "Tiêu diệt chủ lực các thế gia Đại Tấn như Thôi Thanh Hà vốn là mục tiêu của hắn"
+    }
+  }
+}

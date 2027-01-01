@@ -1,0 +1,25 @@
+{
+  "id": 696,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "18": {
+      "issue": "Cụm từ '空乏着声音' bị dịch thành 'lên tiếng bằng giọng khàn đục' chưa chuẩn xác về sắc thái miêu tả âm thanh.",
+      "suggestion": "có thể dịch thoát ý thành 'phát ra thứ âm thanh trống rỗng' hoặc 'cất giọng trống rỗng'."
+    },
+    "38": {
+      "issue": "Lỗi chính tả 'giải trừ著' do lẫn lộn ký tự tiếng Trung/Việt (chữ '著').",
+      "suggestion": "giải trừ cấm pháp và cạm bẫy của mật đạo"
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'suy tính著' do lọt ký tự tiếng Trung (chữ '著').",
+      "suggestion": "suy tính tìm cớ khác"
+    },
+    "61": {
+      "issue": "Dùng từ 'tức phụ' (tiếng lóng Trung Quốc) trong văn bản dịch tiếng Việt",
+      "suggestion": "Đổi thành 'vợ' hoặc 'nương tử'."
+    }
+  }
+}

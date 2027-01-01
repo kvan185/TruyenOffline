@@ -1,0 +1,25 @@
+{
+  "id": 669,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi chính tả 'có ứng phó'",
+      "suggestion": "có cách ứng phó"
+    },
+    "27": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "71": {
+      "issue": "Từ 'thâu phách' không chính xác trong ngữ cảnh hấp thu nguyên khí.",
+      "suggestion": "thôn thổ"
+    },
+    "73": {
+      "issue": "Câu tiếng Việt lủng củng và dịch chưa sát nghĩa gốc '明明成功的计划前功尽弃'.",
+      "suggestion": "Hỏng bét, kế hoạch rõ ràng đã thành công nay lại đổ sông đổ biển!"
+    }
+  }
+}

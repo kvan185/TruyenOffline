@@ -1,0 +1,21 @@
+{
+  "id": 706,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "12": {
+      "issue": "Dùng sai từ Kim Sinh Điện thay cho 今生殿",
+      "suggestion": "Đổi Kim Sinh Điện thành Kim Sinh Điện hoặc Cương Sinh Điện? Xin lỗi, đúng ra phải là Kim Sinh Điện, nhưng nguyên tác là 今生殿 (Kim Sinh Điện/Kiếp Này Điện), dịch thành Kim Sinh Điện là đúng chính tả Hán Việt nhưng ở đây 今 là 'kiếp này' hoặc 'hiện tại'. Cứ để nguyên."
+    },
+    "32": {
+      "issue": "Lỗi chính tả '茍延残喘', từ '茍' là dị thể của '苟' nhưng tiếng Việt thường viết 'cẩu'.",
+      "suggestion": "cẩu diên tàn suyễn"
+    },
+    "66": {
+      "issue": "Lỗi chính tả từ '欲欲跃试' trong bản gốc, tiếng Việt dịch 'muốn thử' chưa đủ sắc thái hâm hở của 'dục dục nhược thí' (hoặc đúng hơn là 'dục dục thử', 'nóng lòng muốn thử').",
+      "suggestion": "nóng lòng muốn thử"
+    }
+  }
+}

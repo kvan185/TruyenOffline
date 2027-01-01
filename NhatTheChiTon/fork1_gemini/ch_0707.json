@@ -1,0 +1,29 @@
+{
+  "id": 707,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "17": {
+      "issue": "Dịch nhầm từ '诈尸' (giả chết/quỷ nhập trào/xác chết chồm dậy/cương thi bật dậy) thành 'giả chết'.",
+      "suggestion": "chỉ là không ngờ lại bật dậy thành cương thi nhanh đến thế"
+    },
+    "18": {
+      "issue": "Tên nhân vật không nhất quán, đoạn trước gọi là '小如' (Tiểu Như), đoạn sau đổi thành '阿如' (A Như).",
+      "suggestion": "Tiểu Như"
+    },
+    "36": {
+      "issue": "Tên nhân vật không nhất quán ('阿如' thay vì '小如').",
+      "suggestion": "Tiểu Như"
+    },
+    "38": {
+      "issue": "Dịch sai tên họ '易家兄弟' (anh em nhà Dịch) thành 'Hành gia huynh đệ'.",
+      "suggestion": "Anh em nhà Dịch"
+    },
+    "58": {
+      "issue": "Lỗi chính tả từ 'chỉ' thành 'đã' (thừa chữ 'đã').",
+      "suggestion": "A Như chỉ có má lúm đồng tiền bên trái..."
+    }
+  }
+}

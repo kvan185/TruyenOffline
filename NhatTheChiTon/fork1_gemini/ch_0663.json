@@ -1,0 +1,29 @@
+{
+  "id": 663,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "21": {
+      "issue": "Dùng từ 'Địa Tiên di thuế' ngược cấu trúc Hán-Việt so với các câu khác",
+      "suggestion": "di hài Địa Tiên"
+    },
+    "37": {
+      "issue": "Dùng từ 'Địa Tiên di thuế' ngược cấu trúc Hán-Việt",
+      "suggestion": "di hài Địa Tiên"
+    },
+    "38": {
+      "issue": "Dùng từ 'Địa Tiên di thuế' ngược cấu trúc Hán-Việt",
+      "suggestion": "di hài Địa Tiên"
+    },
+    "52": {
+      "issue": "Cụm từ 'quá đáng quá mức' bị lặp nghĩa, tiếng Trung là '太过分'.",
+      "suggestion": "Nên sửa thành 'quá mức' hoặc 'quá đáng'."
+    },
+    "60": {
+      "issue": "Cụm 'tiểu thụ bích lục' lọt chữ Hán chưa được dịch.",
+      "suggestion": "Sửa thành 'cây nhỏ màu xanh biếc'."
+    }
+  }
+}

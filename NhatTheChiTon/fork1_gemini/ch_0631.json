@@ -1,0 +1,33 @@
+{
+  "id": 631,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'vạn sự nhất thất' không thuận miệng và sai nghĩa của cụm '力求万无一失' (cố gắng vạn phần không để xảy ra sơ sót).",
+      "suggestion": "cố gắng vạn无一失 / cầu mong vạn sự chu toàn"
+    },
+    "16": {
+      "issue": "Còn sót chữ Hán; Thêm từ '(tuyệt vọng)' vào bản dịch làm lệch nghĩa gốc chữ '沮丧' (chỉ có nghĩa là chán nản, thất vọng, không đến mức tuyệt vọng).",
+      "suggestion": "trên mặt hắn đầy沮丧, thất lạc và bất cam"
+    },
+    "25": {
+      "issue": "Cụm 'hèn gì Đạo muốn tìm...' bị lọt chữ hoặc tối nghĩa, '道' ở đây chỉ Ma Sư Cổ Nhĩ Đa hoặc phe của bọn chúng (hoặc 'hèn gì bọn chúng muốn tìm...').",
+      "suggestion": "Hèn gì bọn họ muốn tìm truyền nhân Lôi Thần..."
+    },
+    "55": {
+      "issue": "Dịch chưa thoát nghĩa cấu trúc Hán 'vững như núi thái sơn' (thực tế 'Thái Sơn' là tên riêng núi, viết hoa và dịch thoáng hơn).",
+      "suggestion": "vững như núi Thái Sơn"
+    },
+    "64": {
+      "issue": "Lỗi đánh máy 'đạo傀儡' hoặc 'khôi lỗi đạo' nghe chưa xuôi, Hán Việt chuẩn là 'đạo khôi lỗi'.",
+      "suggestion": "trở thành đạo khôi lỗi"
+    },
+    "72": {
+      "issue": "Từ '妙曼' dịch là 'uyển chuyển' tạm được nhưng với động tác chải tóc thì dùng 'mỹ miều' hoặc 'mềm mại/thướt tha' sẽ thuần Việt và mượt hơn.",
+      "suggestion": "thướt tha chải chuốt"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 630,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Dùng từ 'người đàn ông' chưa hợp văn phong kiếm hiệp, nên dùng 'nam tử' hoặc 'nam nhân'.",
+      "suggestion": "Người đàn ông đứng đầu -> Nam tử đứng đầu"
+    },
+    "15": {
+      "issue": "Dùng 'đè nặng khiến' lặp nghĩa.",
+      "suggestion": "đè nặng khiến -> đè ép khiến"
+    },
+    "23": {
+      "issue": "Dùng từ 'địa ngục' chưa phù hợp với bối cảnh Tiên Giới / cung điện.",
+      "suggestion": "địa ngục -> vùng lân cận / phụ cận"
+    },
+    "27": {
+      "issue": "Dùng từ 'vội vàng' dịch từ '急冲冲' (vội vã, hầm hầm) nhưng ngắt câu tiếng Việt chưa mượt.",
+      "suggestion": "vội vàng rời khỏi điện -> hầm hầm rời khỏi đại điện"
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'bạch qùy', đúng phải là 'bạch quần' hoặc 'vạt áo trắng'.",
+      "suggestion": "bạch qùy -> bạch y"
+    },
+    "62": {
+      "issue": "Lỗi dùng từ 'tâm tư' thay vì 'tâm lý/cõi lòng' và lỗi logic 'chỉ may mắn là... không... mà giao cho' gây lủng củng.",
+      "suggestion": "tâm trí Liễu Sấu Ngọc lập tức căng thẳng đến cực điểm, chỉ may mắn là Cố Tiểu Tang không sơ suất, không để đồ quyển và túi nhỏ trên người hai người kia, mà giao lại cho mình bảo quản."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 703,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "29": {
+      "issue": "Lỗi chính tả 'vay mươ' ở cuối câu",
+      "suggestion": "vay mượn"
+    },
+    "60": {
+      "issue": "Cụm '甘之若饴' dịch thành 'hưởng thụ cảm giác này' là làm mất đi sắc thái nghĩa gốc (thấy cay đắng/khổ sở mà vẫn thấy ngọt ngào, hoan hỉ chịu đựng).",
+      "suggestion": "Hơi ngọt bùi cay đắng/ Hoan hỉ tiếp nhận/ Chịu đựng mà vẫn thấy ngọt ngào."
+    },
+    "61": {
+      "issue": "Cụm '时光所处可见之感' (có chỗ dịch nhầm thành hiện hữu khắp nơi), chữ '所处' ở đây là lỗi gõ phỏng sinh của bản gốc (lẽ ra là 处处 hoặc 所见). Tuy nhiên xét nghĩa ngữ cảnh là cảm giác thời gian như hiển hiện trước mắt.",
+      "suggestion": "mang theo cảm giác thời gian như hiển hiện ngay trước mắt."
+    },
+    "76": {
+      "issue": "Từ '博闻广记' tuy dùng được nhưng trong văn phong kiếm hiệp/tiên hiệp thuần Việt, thành ngữ chuẩn xác và hay hơn là 'bác văn cường trí' hoặc 'bác học đa闻'.",
+      "suggestion": "Bần đạo bác văn cường trí..."
+    },
+    "81": {
+      "issue": "Câu 'nhiệm vụ tử vong có thể dựa dẫm là hữu hạn' dịch cứng cấu trúc Trung Quốc, chưa mượt.",
+      "suggestion": "'nhiệm vụ tử vong' có thể dựa vào rất có hạn"
+    }
+  }
+}

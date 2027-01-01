@@ -1,0 +1,61 @@
+{
+  "id": 651,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'khá hoạt động' là lối dịch sát nghĩa đen (活跃), trong văn phong tiên hiệp tiếng Việt nên dùng từ 'rất năng nổ' hoặc 'hoạt động thường xuyên' thì mượt mà hơn.",
+      "suggestion": "chỉ có Cửu Thiên Huyền Nữ cùng các vị thần tiên còn sót lại và khá năng nổ"
+    },
+    "10": {
+      "issue": "Cụm 'cách nói của ác niệm Chân Võ' ở câu 5 dùng từ '恶念' là ác niệm, nhưng ở câu 10 lặp lại 'ác niệm nhỏ bé' (小小恶念). Tuy nhiên, câu 10 dịch 'Ác niệm Chân Võ cười nhạt, duy trì hình tượng...' nghe hơi cứng nhắc khi đối thoại trực tiếp. Có thể giữ nguyên nhưng lưu ý câu 14 'ác niệm Chân Võ trầm xuống'.",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Câu văn hơi dài và cấu trúc Hán Việt hơi nặng ở đoạn 'với thân phận tôn quý là một trong Ngũ Đế thượng cổ, Đạo Môn Cửu Tôn, ngài cũng có...'.",
+      "suggestion": "dường như với thân phận tôn quý là một trong Ngũ Đế thượng cổ và Đạo Môn Cửu Tôn, ngài cũng mang một sự kính sợ không thể nói rõ đối với mấy vị kia:"
+    },
+    "24": {
+      "issue": "Cụm từ 'trở mặt không nhận người' (翻脸不认人) dịch sát nghĩa đen, trong kiếm hiệp/tiên hiệp tiếng Việt hay dùng 'trở mặt thành thù' hoặc 'trở mặt không nhận tình nghĩa'.",
+      "suggestion": "không sợ mấy vị kia trở mặt không nhận tình nghĩa sao?"
+    },
+    "31": {
+      "issue": "Câu 'ta một nghe không hiểu' dịch thành 'ta nghe mà chẳng hiểu gì cả' là chấp nhận được, nhưng 'Cảnh giới ngươi nói, ta nghe mà chẳng hiểu gì.' sẽ tự nhiên hơn.",
+      "suggestion": "Cảnh giới ngươi nói, ta nghe mà chẳng hiểu gì."
+    },
+    "44": {
+      "issue": "Hoàng Tuyền tuy chỉ tương đương với Phật Đà bình thường, nhưng trong tình huống Cửu U vẫn còn, bản thể nó có thể phát huy thực lực gần bằng ta trong thời gian ngắn",
+      "suggestion": "Hoàng Tuyền tuy chỉ tương đương với Bồ Tát bình thường (hoặc Phật Đà tùy bản dịch, nhưng trong Phàm Nhân/Thế Giới Hoàn Mỹ... thông thường Thiên Tôn/Đại Đế ngang Phật Đà, Hoàng Tuyền chỉ ngang Bồ Tát/A La Hán)"
+    },
+    "45": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "nhưng trước khi lâm vào quan tài",
+      "suggestion": "nhưng trước khi bước vào quan tài"
+    },
+    "62": {
+      "issue": "cùng một phần truyền thừa của Cắt Thiên Thất Kiếm",
+      "suggestion": "cùng một phần truyền thừa của Tiệt Thiên Thất Kiếm"
+    },
+    "64": {
+      "issue": "Chân Võ Ác niệm hừ lạnh một tiếng",
+      "suggestion": "Chân Võ ác niệm hừ lạnh một tiếng"
+    },
+    "67": {
+      "issue": "Chân Võ Ác niệm cười khẽ",
+      "suggestion": "Chân Võ ác niệm cười khẽ"
+    },
+    "71": {
+      "issue": "khí tức cũng vậy",
+      "suggestion": "chân khí cũng vậy (真气=chân khí)"
+    },
+    "73": {
+      "issue": "Cắt Thiên Thất Kiếm",
+      "suggestion": "Tiệt Thiên Thất Kiếm"
+    }
+  }
+}

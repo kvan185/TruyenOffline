@@ -1,0 +1,17 @@
+{
+  "id": 681,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi dịch tên riêng Kình Tử thay vì Cự Tử",
+      "suggestion": "“Ta dù sao cũng là Cự Tử của Mặc gia!”"
+    },
+    "47": {
+      "issue": "Từ 'hậu nhật' dùng trực tiếp trong văn phong tiếng Việt chưa được thuần thục, có thể dịch thoáng nghĩa là 'ngày kia'.",
+      "suggestion": "Nếu là Thanh Nguyên thì không khó trà trộn vào, ngươi có lẽ sẽ gặp chút khó khăn, nhưng ngày kia lão phu trực tại phủ Hoàng thái đệ, ngươi cứ đường hoàng mà vào là được."
+    }
+  }
+}

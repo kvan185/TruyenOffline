@@ -1,0 +1,21 @@
+{
+  "id": 723,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "48": {
+      "issue": "Thiếu từ khi dịch câu '影王略感兴趣睁眼'",
+      "suggestion": "Ảnh Vương hơi hứng thú mở mắt ra"
+    },
+    "62": {
+      "issue": "Dịch thiếu vế so với nguyên văn '侯跃和胡志高一片茫然'",
+      "suggestion": "“Chuyện này…” Hầu Dược và Hồ Chí Cao ngẩn người ra một lúc."
+    },
+    "73": {
+      "issue": "Cụm 'đóa mây hình nấm tuyệt đẹp' nghe hiện đại và không phù hợp văn phong võ hiệp",
+      "suggestion": "phía sau lưng là một đám mây hình nấm rực rỡ từ từ dâng lên."
+    }
+  }
+}

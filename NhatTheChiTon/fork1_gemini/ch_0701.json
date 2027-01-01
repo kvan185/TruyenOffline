@@ -1,0 +1,37 @@
+{
+  "id": 701,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "21": {
+      "issue": "Cụm từ 'cháy đen nhạt vàng' dịch từ '焦黑淡金' chưa thoát ý, ở đây chỉ sắc thái của đạo bào bị hỏa khí cao độ làm biến chất.",
+      "suggestion": "thiêu đốt đạo bào hóa thành tro tàn và ánh kim nhạt"
+    },
+    "37": {
+      "issue": "Từ 'hoang mang' chưa sát nghĩa với '荒莽' (hoang mang là bối rối, trong khi 荒莽 chỉ cảnh tượng hồng hoang, hoang dã, nguyên thủy).",
+      "suggestion": "cổ xưa bất hủ, tang thương hồng hoang"
+    },
+    "44": {
+      "issue": "Câu 'Khí hóa biến mất.' cụt lủn và không mượt nghĩa trong tiếng Việt.",
+      "suggestion": "hóa thành hư vô."
+    },
+    "47": {
+      "issue": "Dùng từ 'từng bước' thay cho 'bước chân này' sẽ thuần Việt và thoát ý Hán hơn.",
+      "suggestion": "Cho nên, bước chân này, vạn cổ thời gian cọ rửa. -> Cho nên, bước tiến này vừa ra, vạn cổ thời gian cọ rửa."
+    },
+    "49": {
+      "issue": "Dịch '古拙' là 'cổ quái' là sai nghĩa (cổ quái là kỳ lạ, quái dị; cổ拙 là mộc mạc, cổ kính, thô sơ mang phong cách cổ).",
+      "suggestion": "khuôn mặt cổ kính mộc mạc"
+    },
+    "55": {
+      "issue": "Lặp từ 'Thiếp thân, thiếp thân' trong văn đối thoại tiếng Việt.",
+      "suggestion": "Thiếp... thiếp lại cứu tướng công một lần nữa."
+    },
+    "65": {
+      "issue": "Để nguyên cụm thành ngữ tiếng Hán 'đạp phá thiết hài vô mịch xử, đắc lai toàn bất phí công phu' trong câu văn dịch tiếng Việt.",
+      "suggestion": "đúng là mòn giày tìm kiếm không thấy, nay được đến hoàn toàn không mất chút công sức!"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 656,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "1": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Thiếu chữ ở cụm 'ông光上移'",
+      "suggestion": "ông ánh mắt dời lên cao / ông dời ánh mắt lên cao"
+    },
+    "42": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Lỗi dịch từ \"切磋\" thành \"cắt xẻo\" (nghĩa gốc là đọ sức, luận bàn võ nghệ).",
+      "suggestion": "Thách đấu, luận bàn, xuất phong đầu, tranh danh tiếng..."
+    }
+  }
+}

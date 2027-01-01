@@ -1,0 +1,21 @@
+{
+  "id": 638,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 32,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "17": {
+      "issue": "Dính từ convert: 'đem'; Câu 'chỉ đạo tác dụng chính yếu' hoặc 'đây là thể hiện chủ yếu của năng lực cốt lõi' lạm dụng cấu trúc Hán Việt, hơi cứng.",
+      "suggestion": "đây chính là biểu hiện chủ yếu của năng lực cốt lõi \"Thiện Tị Tai Kiếp\"!"
+    },
+    "21": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Cụm 'không lậm cấu trúc Hán Việt' hoặc cụm 'không lùi mà tiến' (不闪返进 - không tránh mà tiến vào) dịch thành 'không lùi mà tiến' nghe lủng củng và sai chữ 返.",
+      "suggestion": "cả thân hình không né tránh mà lao thẳng lên, chủ động nghênh đón những điểm sáng."
+    }
+  }
+}

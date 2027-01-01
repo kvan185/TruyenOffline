@@ -1,0 +1,29 @@
+{
+  "id": 686,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Lỗi gõ sai hoặc lậm từ Hán Việt 'trường trường' (长街 là trường nhai / phố dài).",
+      "suggestion": "trường nhai"
+    },
+    "10": {
+      "issue": "Lỗi 'trường trường' giống câu 9.",
+      "suggestion": "trường nhai"
+    },
+    "13": {
+      "issue": "Cụm 'bản đồ nhập khẩu' là dịch máy ngớ ngẩn từ '入口图' (bản đồ đường vào).",
+      "suggestion": "bản đồ đường vào"
+    },
+    "34": {
+      "issue": "Cụm 'pháp thân coi trọng chính mình' là dịch sai hoặc cứng nhắc từ '真正的法身，真正（或正牌）的法身' (Pháp thân chân chính, pháp thân đích thực).",
+      "suggestion": "Pháp thân chân chính, pháp thân đích thực"
+    },
+    "83": {
+      "issue": "Cụm 'bốn phía liên kích' dịch thô, giữ nguyên cấu trúc Hán ngữ.",
+      "suggestion": "Bốn bề liên tiếp tung đòn"
+    }
+  }
+}

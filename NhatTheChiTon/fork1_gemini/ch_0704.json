@@ -1,0 +1,25 @@
+{
+  "id": 704,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "19": {
+      "issue": "Dấu chấm giữa câu làm ngắt nhịp đoạn văn miêu tả.",
+      "suggestion": "tóc tết thành nhiều bím nhỏ, đôi mắt sáng lấp lánh."
+    },
+    "20": {
+      "issue": "Lẫn lộn loại ngoặc kép giữa các đoạn.",
+      "suggestion": "\"Ta tìm ngươi là muốn hỏi thăm tình hình Nam Hoang.\""
+    },
+    "42": {
+      "issue": "Cụm 'đại quy mô truy lùng một trận' lậm cấu trúc Hán ngữ, nghe ngang và cứng.",
+      "suggestion": "Nghe nói Huyết Y Giáo lúc đó đã đại lực truy lùng một phen, nhưng về sau thì không còn tin tức gì nữa."
+    },
+    "45": {
+      "issue": "Dùng từ 'khiêu chiến' chưa sát nghĩa '挑' (đánh sập, san bằng, tập kích) trong ngữ cảnh tấn công phân đàn ma giáo.",
+      "suggestion": "Không cần đâu, trước khi đến Trường Xà Sơn ta muốn tìm Huyết Y Giáo gây phiền phức, chẳng lẽ nàng muốn đi theo ta san bằng phân đàn của Huyết Y Giáo sao?"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 639,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Cụm từ \"một lần uống một lần ăn\" dịch thô từ \"一饮一啄\" (nhân quả báo ứng / duyên số định sẵn).",
+      "suggestion": "Một ẩm một trác, đúng là khiến người ta thổn thức, chúc mừng chúc mừng."
+    },
+    "54": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Tên nhân vật '戒赌和尚' bị dịch sai thành 'Giới Độc' ở các đoạn cuối",
+      "suggestion": "Đổi 'Giới Độc' thành 'Giới Đổ' (戒赌 là giới赌/cờ bạc)."
+    },
+    "75": {
+      "issue": "Dịch cụm '蓝血人' thành 'người máu xanh', trong khi đoạn [45] dịch là 'người Lam Huyết' cần thống nhất",
+      "suggestion": "Đổi 'người máu xanh' thành 'người Lam Huyết'."
+    },
+    "80": {
+      "issue": "Cụm 'Đã thấy nhà họ Nguyễn không có chuyện gì lớn' dịch từ '既然阮家没什么大事' chưa chuẩn nghĩa, từ '既然' ở đây mang nghĩa 'Đã là/Vì... thì...'.",
+      "suggestion": "Vì nhà họ Nguyễn không có chuyện gì lớn, hai ngày sau sẽ rõ, Mạnh Kỳ quyết định tĩnh quan kỳ biến."
+    },
+    "87": {
+      "issue": "Từ 'trống trải' dùng không phù hợp khi nói về gia tộc, thực chất câu này ý chỉ lực lượng phòng thủ bên trong nhà họ Nguyễn đang vô cùng trống rỗng/hư không.",
+      "suggestion": "Hiện tại nhà họ Nguyễn vô cùng trống rỗng, chỉ là để làm tê liệt người máu xanh..."
+    }
+  }
+}

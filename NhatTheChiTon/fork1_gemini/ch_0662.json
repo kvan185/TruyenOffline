@@ -1,0 +1,49 @@
+{
+  "id": 662,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi ngắt câu trong câu văn dài, dấu chấm thay vì dấu phẩy.",
+      "suggestion": "Nước phía dưới ngưng kết thành băng, càng nhìn vào sâu bên trong, màu sắc càng hiện lên vẻ xanh thẫm, nơi sâu nhất tựa như có một lỗ thủng không phải do tự nhiên tạo thành, thông đến nơi vô định, tuôn trào dòng băng xanh thẫm."
+    },
+    "16": {
+      "issue": "Cụm từ \"cơ mà\" hoặc \"nhưng mà\" bị gộp lộn xộn \"có thể, nhưng mà...\" hoặc \"có thể, nhưng dẫu...\", nguyên tác là 可但凡 (nhưng hễ/nhưng hễ ai có...).",
+      "suggestion": "Những mảnh vỡ đã mất đi sức mạnh, tỏa hết hàn ý, nhưng phàm ai có chút nhãn lực đều có thể nhận ra sự phi phàm của chúng năm xưa!"
+    },
+    "60": {
+      "issue": "Tên chiêu thức dịch sai quy tắc khóa từ điển (Triệt Thiên Thất Kiếm)",
+      "suggestion": "Triệt Thiên Thất Kiếm thứ năm"
+    },
+    "66": {
+      "issue": "Điện mang thôn phách dịch chưa thoát ý của 吞吐 (thôn thổ: phun nhả/nuốt nhả)",
+      "suggestion": "đôi mắt có điện mang chớp lóe"
+    },
+    "67": {
+      "issue": "Nhầm lẫn từ 日 (mặt trời) thành ngày (一日 dịch là một ngày)",
+      "suggestion": "như một vầng thái dương"
+    },
+    "69": {
+      "issue": "Lỗi lặp từ đè/khiến trong cấu trúc 'đè khiến'",
+      "suggestion": "uy lực khủng bố đè ép khiến tâm thần Mạnh Kỳ chấn động"
+    },
+    "73": {
+      "issue": "Dịch nhầm 烟花 (pháo hoa) thành hoa đăng",
+      "suggestion": "tựa như pháo hoa rực rỡ"
+    },
+    "75": {
+      "issue": "Dịch sai tên võ học Triệt Thiên Thất Kiếm thành Trục Thiên Thất Kiếm",
+      "suggestion": "không phải Triệt Thiên Thất Kiếm thì cũng là Nguyên Thủy Cửu Ấn"
+    },
+    "83": {
+      "issue": "Dùng từ 'lẩm bẩm tự nói' hơi rườm rà và lậm văn phong convert.",
+      "suggestion": "lẩm bẩm một mình"
+    },
+    "88": {
+      "issue": "Bản dịch 'trấn áp cơn chấn động' đổi nghĩa so với gốc '将震动平息' (làm dịu/dần dập tắt chấn động).",
+      "suggestion": "dần dần dập tắt cơn chấn động"
+    }
+  }
+}

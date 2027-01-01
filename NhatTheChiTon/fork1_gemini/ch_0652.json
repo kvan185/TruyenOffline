@@ -1,0 +1,29 @@
+{
+  "id": 652,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "33": {
+      "issue": "Từ 'xui phát' là lỗi gõ phím/QT không phải tiếng Việt chuẩn.",
+      "suggestion": "thúc giục"
+    },
+    "37": {
+      "issue": "Từ 'chộp chụp' và 'lực có chưa tới' đọc lủng củng, thuần Trung.",
+      "suggestion": "túm lấy / lực bất tòng tâm"
+    },
+    "58": {
+      "issue": "Lỗi chính tả từ 'bôn溃' (bùn quỹ - dịch sai từ bēngkuì)",
+      "suggestion": "sụp đổ"
+    },
+    "64": {
+      "issue": "Thiếu viết hoa danh từ riêng đã khóa",
+      "suggestion": "Chân Võ Ác Niệm"
+    },
+    "65": {
+      "issue": "Thiếu viết hoa danh từ riêng đã khóa",
+      "suggestion": "Chân Võ Ác Niệm"
+    }
+  }
+}
