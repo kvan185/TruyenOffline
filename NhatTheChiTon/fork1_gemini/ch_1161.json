@@ -1,0 +1,25 @@
+{
+  "id": 1161,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "40": {
+      "issue": "Từ 'thể nghiệm' lặp lại hai lần liền nhau trong cụm 'thể nghiệm lại những trải nghiệm xưa'.",
+      "suggestion": "Sửa thành: 'thể nghiệm lại những gì đã qua.' hoặc 'trải nghiệm lại quá khứ.'"
+    },
+    "42": {
+      "issue": "Cụm 'tự nhận thức' lặp lại ở câu 42 và 52, cấu trúc Hán Việt hơi cứng.",
+      "suggestion": "Sửa 'tia tự nhận thức' thành 'tia bản ngã' hoặc 'tia tự thức'."
+    },
+    "46": {
+      "issue": "Cụm 'cảm quan của loài chuột' lặp từ 'lão thử' (con chuột) bên cạnh là thừa nghĩa do đã có 'thân xác của loài chuột'.",
+      "suggestion": "Sửa thành: 'không cần dựa vào cảm quan hay thân xác của chúng'."
+    },
+    "47": {
+      "issue": "Dùng từ 'biến hình ký' chưa thuần Việt và mang tính hiện đại.",
+      "suggestion": "Sửa thành: 'cuộc hóa thân kỳ lạ' hoặc 'cuộc lột xác'."
+    }
+  }
+}

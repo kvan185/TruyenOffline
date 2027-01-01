@@ -1,0 +1,33 @@
+{
+  "id": 1154,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "9": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Lỗi chính tả từ 'giả' lọt chữ '垩'",
+      "suggestion": "Mạnh Kỳ ngẩn ngơ đứng trước núi, chợt bật cười thành tiếng, trong lòng quả nhiên vẫn còn chút không buông bỏ được chuyện đó."
+    },
+    "39": {
+      "issue": "Lỗi chính tả từ 'Quả nhiên' lọt chữ '垩'",
+      "suggestion": "Mạnh Kỳ thở dài một tiếng thật dài, mỉm cười nói: \"Quả nhiên là vậy, đây chính là ngươi, đây chính là ta.\""
+    },
+    "46": {
+      "issue": "Thân mình bị cương phong bao bọc dịch chưa thoát ý của '身被罡风'",
+      "suggestion": "Thân chịu cương phong hoặc mình tắm trong cương phong"
+    },
+    "61": {
+      "issue": "Niềm tin cậy duy nhất lặp từ và chưa mượt so với ý gốc 依",
+      "suggestion": "sự cậy nhờ duy nhất"
+    },
+    "64": {
+      "issue": "Niềm tin cậy lớn nhất chưa khớp với cụm 依仗和依赖 trước đó",
+      "suggestion": "chỗ dựa và sự ỷ lại lớn nhất"
+    }
+  }
+}

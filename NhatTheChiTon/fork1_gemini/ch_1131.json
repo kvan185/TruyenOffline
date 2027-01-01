@@ -1,0 +1,41 @@
+{
+  "id": 1131,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "20": {
+      "issue": "Câu văn tiếng Việt dài, lủng củng đoạn cuối: 'làm cho khí thế của hắn tăng vọt từng bậc, sức mạnh tăng lên mấy lần, mấy chục lần so với trước đó' thiếu động từ nối.",
+      "suggestion": "Chúng bay vào thân thể Bá Vương, khiến khí thế của hắn tăng vọt từng bậc, bùng nổ sức mạnh gấp mấy lần, mấy chục lần so với trước."
+    },
+    "35": {
+      "issue": "Dùng từ 'trung đoạn' (中段) dịch thành 'giai đoạn này' chưa chuẩn nghĩa võ hiệp, ở đây ý chỉ đòn bùng nổ giữa chừng/khúc giữa.",
+      "suggestion": "Cho dù sức mạnh có suy yếu, cũng không cần sợ hãi sự can thiệp khác nữa. Với sự sắc bén của Tuyệt Đao, cùng sự bùng nổ mạnh mẽ giữa đòn tấn công của bản thân, đủ để chém mở nhục thân bất hoại của hắn!"
+    },
+    "37": {
+      "issue": "Cụm 'phá vỡ bóng trăng dưới nước' thuần nghĩa văn học, nhưng cụm 'lật người' ở vế sau ('bột thân lật người') đọc hơi thô và chưa thoát ý 'phiêu dật' của động tác.",
+      "suggestion": "Trường đao thuận thế hạ xuống, chém trúng Pháp Thân của hắn, thế nhưng lại như chém vào hư ảo, nước tan trăng vỡ, Mạnh Kỳ nhanh hơn đao quang một bước lộn người né tránh."
+    },
+    "44": {
+      "issue": "Cụm từ 'biến hóa đón gió' dịch quá sát nghĩa đen, đây là tên kỹ năng 'Nghênh Phong Biến Hóa'.",
+      "suggestion": "đó là những phân thân mà Mạnh Kỳ dùng Nghênh Phong Biến Hóa để thế mạng."
+    },
+    "47": {
+      "issue": "Thiếu nghĩa của chữ '首' trong '元始首印' (thủ ấn đứng đầu/đầu tiên).",
+      "suggestion": "với tư cách là thủ ấn đứng đầu của Nguyên Thủy."
+    },
+    "49": {
+      "issue": "Chưa dịch thoát ý từ '货' (hàng/thứ/gã) mang sắc thái suồng sã của nhân vật.",
+      "suggestion": "May mắn là, cái thứ Tuyệt Đao này còn nhận mình là chủ nhân."
+    },
+    "51": {
+      "issue": "Cụm 'rút thân khỏi kẹp giữa hai lòng bàn tay' hơi lủng củng.",
+      "suggestion": "quỷ dị rút ngược về khỏi thế kẹp giữa hai lòng bàn tay Mạnh Kỳ."
+    },
+    "52": {
+      "issue": "Bỏ sót thuật ngữ '泥丸' (Nê Hoàn - cung Nê Hoàn trên đỉnh đầu).",
+      "suggestion": "Mà từ cung Nê Hoàn trên đỉnh đầu Mạnh Kỳ, Tiên Thiên Chi Khí xông ra."
+    }
+  }
+}

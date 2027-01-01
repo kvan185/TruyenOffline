@@ -1,0 +1,29 @@
+{
+  "id": 1163,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "23": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Cụm 'bị đối phương ép buộc phải \"từng bước\" lùi lại' dịch từ '被对方硬生生“步步”往前' chưa thoát nghĩa (往前 là ép tiến lên/ép ép sát vào trong, không phải lùi lại).",
+      "suggestion": "bị đối phương ép phải \"từng bước\" tiến sát lại gần."
+    },
+    "42": {
+      "issue": "Cụm 'kế cùng lộ diện' dịch từ '图穷匕见' (đồ cùng chủ kiến/bản đồ cùng thì dao găm hiện) là chưa chuẩn nghĩa tiếng Việt. Tục ngữ/thành ngữ tương đương là 'cùng đường mạt lộ' hoặc 'mặt nạ rơi xuống', hoặc dịch thoát ý là 'Chẳng lẽ đã đến lúc ngửa bài rồi sao?'",
+      "suggestion": "Chẳng lẽ đã đến lúc ngửa bài rồi sao?"
+    },
+    "70": {
+      "issue": "Cụm 'nhân quả liên tuyến' lậm cấu trúc Hán Việt, nên đảo lại thành 'đường dây nhân quả' hoặc 'dây nhân quả' cho mượt.",
+      "suggestion": "từng đường dây nhân quả hiện rõ, đều kết nối với hình chiếu \"tha ngã\", chúng hóa lượng biến thành chất biến, kết thành một đóa Bỉ Ngạn kim liên tỏa ra ức vạn hào quang."
+    },
+    "76": {
+      "issue": "Lỗi lặp từ 'nhìn/trông': 'khó mà trông thấy' trong khi vế trước là 'mông lung mờ ảo'. Ngoài ra 'khó mà trông thấy' hoặc 'khó mà nhìn thấy' thay vì 'khó mà nhìn thấy trông thấy'.",
+      "suggestion": "nơi cao nhất mông lung mờ ảo, khó mà nhìn thấy."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1143,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "27": {
+      "issue": "Dùng sai từ \"慎重\" thành \"sấn trọng/thận trọng\" thay vì \"thâm trọng/nặng nề\" (污雾慎重)",
+      "suggestion": "Mắt thấy sắp vòng qua một ngọn núi, trong màn đêm đen kịt đầy sương mù ô uế nồng nặc bên cạnh đột nhiên lao ra..."
+    },
+    "49": {
+      "issue": "Sai chính tả chữ Thao Thiết (饕餮 viết sai thành 饕鬄)",
+      "suggestion": "Thao Thiết"
+    }
+  }
+}

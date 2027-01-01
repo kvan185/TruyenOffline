@@ -1,0 +1,29 @@
+{
+  "id": 1134,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Bộ Đặc Biệt (dịch thô/lọt từ)",
+      "suggestion": "Đặc Biệt Hành Động Khoa / Đặc Hành Khoa"
+    },
+    "23": {
+      "issue": "Đại từ nhảy ngôi (CN: 他/顾良 - VI: Ngươi)",
+      "suggestion": "Hắn"
+    },
+    "39": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "42": {
+      "issue": "Thiếu chữ '击' trong '击能力' (đáng lẽ là 射击能力 hoặc 攻击能力)",
+      "suggestion": "Năng lực bắn súng của bản thân vốn luôn chỉ ở mức miễn cưỡng đạt yêu cầu!"
+    },
+    "44": {
+      "issue": "Dịch chưa thoát nghĩa tên thần 暴与天灾之神",
+      "suggestion": "Thần Bạo Chúa và Thiên Tai có thần lực như vậy..."
+    }
+  }
+}

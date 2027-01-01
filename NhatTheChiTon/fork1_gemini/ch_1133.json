@@ -1,0 +1,21 @@
+{
+  "id": 1133,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "37": {
+      "issue": "Chữ 圣法老 trong Cthulhu Mythwos thường dịch là Pháp Vương hoặc Pharaon, nhưng trong ngữ cảnh này bản gốc là 法老 (Pháp Lão / Pharaon), 'Pháp Vương' không sát bằng 'Pháp Lão'.",
+      "suggestion": "Vô Diện Pháp Lão"
+    },
+    "44": {
+      "issue": "Lỗi chính tả từ '稀bó' do lỗi gõ chữ tiếng Trung lọt vào bản dịch.",
+      "suggestion": "Sương sớm trên phố loãng dần..."
+    },
+    "58": {
+      "issue": "Lỗi chính tả từ 'bó片' do lỗi gõ chữ tiếng Trung lọt vào bản dịch.",
+      "suggestion": "...phát hiện bên trong là một mảnh kim loại mỏng bằng bạc..."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 1158,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "56": {
+      "issue": "Câu '有着十万八千里之遥' dịch 'xa cách vạn dặm' chưa chuẩn, bên gốc dùng thành ngữ mười ngàn tám ngàn dặm (thập vạn bát thiên lý).",
+      "suggestion": "xa cách mười vạn tám ngàn dặm"
+    },
+    "60": {
+      "issue": "Chữ 'cổ thụ' trong 'Phù Tang cổ thụ' bị viết thường chữ c.",
+      "suggestion": "Phù Tang Cổ Thụ"
+    },
+    "70": {
+      "issue": "Chữ 'cổ thụ' trong 'Phù Tang cổ thụ' bị viết thường chữ c.",
+      "suggestion": "Phù Tang Cổ Thụ"
+    }
+  }
+}

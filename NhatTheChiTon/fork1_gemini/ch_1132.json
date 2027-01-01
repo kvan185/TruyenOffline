@@ -1,0 +1,29 @@
+{
+  "id": 1132,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'Thụ Thủ' (chịu đầu hàng/bị bắt) là sai nghĩa với '授首' (thọ thủ - đền tội/bị chặt đầu).",
+      "suggestion": "Yêu Ma Đền Tội"
+    },
+    "26": {
+      "issue": "Dùng từ 'sống sượng' nghe ngang và không thuần Việt trong văn cảnh này.",
+      "suggestion": "cố sống cố chết / chật vật"
+    },
+    "31": {
+      "issue": "Thiếu từ nối hoặc vị trí so sánh trong vế 'đẩy sức tấn công... như tảng đá lớn'.",
+      "suggestion": "dưới sức tấn công... hắn vững như tảng đá lớn"
+    },
+    "45": {
+      "issue": "Cụm 'tha ngã hình chiếu' dịch ngược trật tự từ Hán Việt so với thông lệ (thường là 'hình chiếu tha ngã').",
+      "suggestion": "hình chiếu tha ngã"
+    },
+    "51": {
+      "issue": "Thành ngữ 'đạn tận lương tuyệt' là từ Hán Việt gượng ép, không phù hợp ngữ cảnh tiên hiệp.",
+      "suggestion": "cạn kiệt tâm sức / sức cùng lực kiệt"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 1144,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "35": {
+      "issue": "Lỗi lặp từ 'người tộc nhân tộc'.",
+      "suggestion": "chính là vị trợ thủ nhân tộc mà Thanh Khâu mời đến."
+    },
+    "36": {
+      "issue": "Dịch sát nghĩa '袖里乾坤' thành 'Tay áo trong càn khôn' nghe rất ngô nghê và lậm cấu trúc Hán.",
+      "suggestion": "\"Càn khôn trong tay áo!\""
+    },
+    "37": {
+      "issue": "Lại lặp lại lỗi dịch thô cụm từ '袖里乾坤'.",
+      "suggestion": "Càn khôn trong tay áo?"
+    }
+  }
+}

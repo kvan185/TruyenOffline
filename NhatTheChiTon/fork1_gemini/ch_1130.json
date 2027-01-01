@@ -1,0 +1,57 @@
+{
+  "id": 1130,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "6": {
+      "issue": "Lệch nghĩa tên kỹ năng/thể loại, 'bên kia có thể mài ngọc' chưa thoát nghĩa Hán Việt thô.",
+      "suggestion": "Bạo Vương là cá Thần Sấm -> Bá Vương là cá Lôi Thần; 'Thần Sấm ta ngã' -> 'Lôi Thần tha ngã'; 'công đôi bội một' -> 'đạt được kết quả gấp đôi với nửa công sức' hoặc 'làm ít công lớn'."
+    },
+    "27": {
+      "issue": "Dịch cụm '海眼神秘空间' thành 'không gian bí ẩn của Hải Mắt' và 'gào lên sóng thần' là lậm convert, chưa chuẩn văn phong võ hiệp.",
+      "suggestion": "không gian bí ẩn của Hải Nhãn; dấy lên sóng thần khủng khiếp"
+    },
+    "33": {
+      "issue": "'để nhận di truyền' sai thuật ngữ tiên hiệp (传承 là truyền thừa).",
+      "suggestion": "để nhận truyền thừa"
+    },
+    "46": {
+      "issue": "Dịch '鲲鹏巨鸟' thành 'Khổng Tước khổng lồ' là sai loài chim (Côn Bằng khác Khổng Tước).",
+      "suggestion": "Đổi thành Côn Pằng khổng lồ hoặc đại bàng Côn Pằng."
+    },
+    "47": {
+      "issue": "Cụm 'tỏa ra hào quang nhạt màu' chưa đủ thoát ý '淡金毫光' (hào quang sắc vàng nhạt).",
+      "suggestion": "Tỏa ra hào quang sắc kim nhạt."
+    },
+    "48": {
+      "issue": "Câu văn bị lủng củng đoạn cuối 'mở rộng đại điện thành một vũ trụ bao la' (生生扩展了浩瀚宇宙).",
+      "suggestion": "Sinh sinh mở rộng cả đại điện thành một vũ trụ bao la!"
+    },
+    "55": {
+      "issue": "Lỗi gõ sai tên nhân vật 'Bạo Vương' và dịch '紫电雷刀' thành 'Kiếm Sấm Tím điện' là sai binh khí (đây là đao, không phải kiếm).",
+      "suggestion": "Sửa thành Bá Vương và Tử Điện Lôi Đao."
+    },
+    "58": {
+      "issue": "Từ 'búa rơi' (锤落) không phù hợp với động tác đánh quyền/nện quyền.",
+      "suggestion": "Oanh nhiên giáng xuống!"
+    },
+    "64": {
+      "issue": "Câu 'Cán đao chưa tới, bá khí ảnh hưởng, quyền头 quả nhiên có một tia trì hoãn' lọt tiếng Trung '头' và lủng cấu trúc.",
+      "suggestion": "Cán đao chưa tới, nhưng dưới ảnh hưởng của bá khí, quyền kình lại có chút trì trệ, không thể né tránh."
+    },
+    "65": {
+      "issue": "Dịch '生生矮了一寸' thành 'sống lưng thấp xuống một tấc' là sai nghĩa (矮 ở đây chỉ thế đao bị nén xuống thấp hơn một tấc).",
+      "suggestion": "Kình lực bị ép thấp xuống một tấc."
+    },
+    "70": {
+      "issue": "Câu 'Mạnh Kỳ trái ngón tay năm con rì rào' là lỗi dịch máy cực nặng (五指蠕动).",
+      "suggestion": "Năm ngón tay trái Mạnh Kỳ co duỗi, khuấy đảo bốn tượng..."
+    },
+    "72": {
+      "issue": "Dịch đoạn đầu lủng củng, và cuối câu dịch 'đạo kiếm' là sai vì Bá王的 vũ khí là đao.",
+      "suggestion": "Từ khi khai chiến bất ngờ rơi vào thế bị động đến nay, hắn dùng hết mọi thủ đoạn nhưng vẫn không thể lật ngược tiên cơ. Đây là tình cảnh chưa từng gặp kể từ khi đao đạo của hắn đại thành!"
+    }
+  }
+}

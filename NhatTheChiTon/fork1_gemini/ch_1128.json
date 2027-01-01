@@ -1,0 +1,77 @@
+{
+  "id": 1128,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 129,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi chính tả 'Quán垩音菩萨' lọt vào bản dịch thành 'Quán Thế Âm Bồ Tát' nhưng nguyên tác chữ hán có lỗi OCR (垩 thay vì 世)",
+      "suggestion": "Quán Thế Âm Bồ Tát"
+    },
+    "14": {
+      "issue": "Dùng từ 'Cô nương' không hợp khi Minh Thông là một vị Ni trưởng (lớn tuổi, xuất gia). Nguyên tác là '您' (Ngài/Ngài ấy/Người).",
+      "suggestion": "Ngài lặn lội đường xa vạn dặm đến đây..."
+    },
+    "15": {
+      "issue": "Cụm 'từ vòng hạt cải nội lấy ra' dịch thô thiển cấu trúc '从芥子环内取出' (lấy ra từ trong Giới Tử Hoàn).",
+      "suggestion": "lấy ra một chiếc lá cây từ trong Giới Tử Hoàn"
+    },
+    "17": {
+      "issue": "Lỗi gõ phím 'kim cừu gậy' (chắc do gõ nhầm từ kim cô bổng).",
+      "suggestion": "kim cô bổng"
+    },
+    "32": {
+      "issue": "Lỗi OCR chữ Hán '齐天垩大圣' trong nguyên tác bị dịch sót chữ 垩 thành 'Tề Thiên Đại Thánh'.",
+      "suggestion": "Tề Thiên Đại Thánh"
+    },
+    "33": {
+      "issue": "Lỗi dịch tên Kim Thiền Tử thành 'Kim Tàn Tử'.",
+      "suggestion": "Kim Thiền Tử"
+    },
+    "36": {
+      "issue": "Lỗi dịch 'Kim Cốt Bang' thay vì 'Kim Cô Bổng'.",
+      "suggestion": "Kim Cô Bổng"
+    },
+    "52": {
+      "issue": "Dịch chưa chuẩn xác cụm từ '虚拟他我' (Hư Ngã) và '他我投影' (Hư Ngã ảnh chiếu).",
+      "suggestion": "Sửa lại 'Hư Ngã' thành 'Hư Ngã' hoặc 'tha ngã' cho nhất quán với hệ thống thuật ngữ tiên hiệp."
+    },
+    "60": {
+      "issue": "Dịch sai cụm từ '他我' thành 'hắn ta'.",
+      "suggestion": "Sửa 'hắn ta' thành 'tha ngã' hoặc 'hắn và ta' tùy theo văn cảnh hệ thống."
+    },
+    "62": {
+      "issue": "Dịch sai cụm từ '他我' thành 'hắn ta'.",
+      "suggestion": "Sửa 'A Nan hắn ta' thành 'A Nan tha ngã'."
+    },
+    "84": {
+      "issue": "Dịch cụm '最快最简捷地吸纳' chưa mượt, 'chiếu rọi' có thể thay bằng 'hình bóng' hoặc 'thân ngoại hóa thân/phân thân' cho thuần Việt phong cách tiên hiệp (tùy ngữ cảnh, nhưng 'chiếu rọi' tạm chấp nhận được, chỉ sửa cấu trúc câu cho thoát ý).",
+      "suggestion": "Họ không muốn thấy mình bị cục diện ép buộc, đi con đường nhanh nhất và đơn giản nhất là hấp thu “phân thân Nguyên Thủy” để trở thành một vị Nguyên Thủy Thiên Tôn khác..."
+    },
+    "87": {
+      "issue": "Cụm 'tích lũy qua các năm về “tha ngã của A Nan”' hơi lủng củng.",
+      "suggestion": "Nếu thành công, có được sự tích lũy năm tháng về “tha ngã của A Nan”, quá trình tạo ra “ấn ký tha ngã” vốn dĩ cần đến hai ba mươi năm hoặc lâu hơn của hắn có thể rút ngắn còn mười năm..."
+    },
+    "92": {
+      "issue": "Dịch '通向着何处' thành 'thông tới bảy biển hai mươi tám giới' là đúng ý, nhưng 'hải nhãn Đông Hải của Chân Thực Giới' có thể đảo lại cho êm tai hơn.",
+      "suggestion": "...mà là hải nhãn ở Chân Thực Giới, không biết nơi ấy thông về đâu."
+    },
+    "100": {
+      "issue": "Dịch '扇云冠' (Phiến Vân Quan) thành 'Phiến Vân Quan' (hoặc mão Phiến Vân) thay vì dịch là 'gió lùa' hay giữ nguyên Hán Việt nhưng thiếu dấu ngoặc.",
+      "suggestion": "Mạnh Kỳ khẽ đẩy mão Phiến Vân, hiện ra Thái Thượng Vô Cực Nguyên Thủy Khánh Vân..."
+    },
+    "102": {
+      "issue": "Dịch '拾“级”而下' thành 'bước từng bậc xuống dưới' chưa thoát nghĩa chữ 'hàng bậc thang/cấp bậc'.",
+      "suggestion": "...càng đi càng sâu, theo từng bậc thềm đi xuống, đồng thời..."
+    },
+    "115": {
+      "issue": "Từ '砰得打开' dịch là 'bành một tiếng' nghe hơi thô và văn nói hiện đại.",
+      "suggestion": "Ngay lúc này, cánh cửa lớn như đã đóng bụi từ lâu bỗng phát ra tiếng kẽo kẹt, rồi 'ầm' một tiếng mở tung, lăn ra một quả cầu."
+    },
+    "120": {
+      "issue": "Từ 'lẩm bẩm nhắc tới' chưa sát nghĩa với '念叨' trong ngữ cảnh này (nhớ nhung, ao ước, nhắc đi nhắc lại mong mỏi).",
+      "suggestion": "Hắn rốt cuộc đã vượt ngục thành công, đặt chân đến Yêu Hoàng Điện mà hắn vẫn luôn ao ước nhắc tới sao?"
+    }
+  }
+}

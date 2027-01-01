@@ -1,0 +1,73 @@
+{
+  "id": 1135,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "25": {
+      "issue": "Dùng từ 'hào cốt' không đúng ngữ cảnh (nguyên tác ý chỉ các cấp bậc đốc tra).",
+      "suggestion": "Thay 'hào cốt' bằng 'cấp bậc' hoặc 'quân hàm'."
+    },
+    "32": {
+      "issue": "Dịch '如果不是能得到奉献' thành 'Nếu không thể nhận được cúng dường' là ngược nghĩa với bản gốc (nếu không phải vì có thể nhận được phụng hiến/hiến tế).",
+      "suggestion": "Sửa thành 'Nếu không phải vì có thể nhận được hiến tế...' hoặc 'Nếu không nhờ có thể thu hoạch phụng hiến...'."
+    },
+    "35": {
+      "issue": "Dịch nhầm tên nhân vật '顾良' (Cố Lương) thành 'Khách Lương'.",
+      "suggestion": "Sửa 'Khách Lương' thành 'Cố Lương'."
+    },
+    "40": {
+      "issue": "Cụm 'giáo hội tà ác' lạm dụng từ Hán Việt ngược và chưa mượt. Bản gốc '邪教案子' là vụ án tà giáo.",
+      "suggestion": "vụ án tà giáo này"
+    },
+    "41": {
+      "issue": "Cụm 'phần còn lại đều thất bại, kẻ thù hoặc trốn chạy hoặc tự hủy diệt' dịch sai nghĩa chữ '其余全部失手，对方要么逃要么自毁' (những kẻ còn lại đều tóm hụt, bọn chúng hoặc bỏ trốn hoặc tự sát).",
+      "suggestion": "nhưng đều vồ hụt những kẻ còn lại, chúng hoặc bỏ trốn hoặc tự sát."
+    },
+    "42": {
+      "issue": "Cụm 'Khi lưỡng tay bắt được' là lỗi dịch máy ngớ ngẩn từ '从抓住的这位成员口中' (Từ miệng thành viên bị bắt đó...).",
+      "suggestion": "Từ lời của tên thành viên bị bắt đó,"
+    },
+    "43": {
+      "issue": "Cụm 'những tử nhân về quan hệ nhân sự' rất cứng và sai nghĩa '那些死者的人际关系' (mối quan hệ xã hội của những người chết).",
+      "suggestion": "quan hệ xã hội của những nạn nhân đã chết"
+    },
+    "44": {
+      "issue": "Cụm 'Cố Lương thay lại tinh thần phấn chấn' sai ngữ pháp Việt. 'ngài' không phù hợp với nhân vật Cố Lương (đang ở ngôi thứ ba hạn tri).",
+      "suggestion": "Nhưng Cố Lương ngược lại rất tinh thần phấn chấn, vì khi đọc ngày càng nhiều tài liệu, hắn phát hiện..."
+    },
+    "45": {
+      "issue": "Cụm 'đội bảo vệ' sai nghĩa '留守小队' (đội ngũ ở lại túc trực).",
+      "suggestion": "đội ngũ ở lại túc trực"
+    },
+    "47": {
+      "issue": "Câu 'Lạy thần Bão và Thiên Tai vô năng không' dịch sai '无所不能' (vô sở bất năng = vạn năng/toàn năng) thành 'vô năng không', và trật tự cú pháp lủng củng.",
+      "suggestion": "“Hỡi thần Bão tố và Thiên tai vạn năng, tín đồ thành kính của ngài xin thực hiện nguyện vọng.”"
+    },
+    "49": {
+      "issue": "Nhân vật 'Khách Quý Lương' là lỗi dịch nhầm tên Cố Lương (顾良) thành từ khác.",
+      "suggestion": "“Ta muốn có được sức mạnh siêu phàm giống như các thần quan khác,” Cố Lương kích động nói..."
+    },
+    "51": {
+      "issue": "Cụm 'tự thân làm sao biết cống hiến đủ chưa, hả không có thước đo…' lủng củng, lọt từ 'hả'.",
+      "suggestion": "làm sao hắn biết được cống hiến đã đủ hay chưa, lại chẳng có thước đo nào..."
+    },
+    "53": {
+      "issue": "Lỗi nhảy ngôi đại từ 'Ngươi không dám nghi ngờ...' trong khi nhân vật chính là Cố Lương.",
+      "suggestion": "Hắn không dám mạo phạm chất vấn Thần Bão tố và Thiên tai, ngậm ngùi suy nghĩ rồi nói: “Cho ta xin sức mạnh siêu phàm có thể đạt được với lượng cống hiến hiện tại.”"
+    },
+    "55": {
+      "issue": "Cụm 'thần bão vĩ đại và thần thiên tai, đây là chi lực siêu phàm?' sai cấu trúc xưng hô và câu hỏi.",
+      "suggestion": "“Thần Bão tố và Thiên tai vĩ đại, đây là sức mạnh siêu phàm gì vậy?”"
+    },
+    "56": {
+      "issue": "Cụm 'tiếng vang như sấm chớ một chút nụ cười' lỗi chính tả 'chớ' và cứng nhắc.",
+      "suggestion": "giọng điệu vang như sấm không mang theo chút ý cười nào."
+    },
+    "57": {
+      "issue": "Lỗi lọt chữ 'Tư' trong 'Xử Nữ Tư tiểu vũ trụ'.",
+      "suggestion": "Tiểu vũ trụ Xử Nữ?"
+    }
+  }
+}

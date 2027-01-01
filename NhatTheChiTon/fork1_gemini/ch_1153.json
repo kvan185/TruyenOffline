@@ -1,0 +1,17 @@
+{
+  "id": 1153,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "39": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Cụm 'công pháp câu thúc' từ chữ 拘俗 (câu tục: câu nệ thói đời/thế tục)",
+      "suggestion": "Không bị công pháp câu thúc -> Không bị công pháp hay thế tục câu nệ"
+    }
+  }
+}

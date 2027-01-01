@@ -1,0 +1,57 @@
+{
+  "id": 1127,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "12": {
+      "issue": "Dùng từ 'tiểu điếm' (quán nhỏ) không phù hợp với đại phác xưng hô của gia nhân/thú cưng trong phủ ('小的' nghĩa là 'tiểu nhân' hoặc 'tiểu điêu/tiểu thảo' tùy vật thể).",
+      "suggestion": "Tiểu nhân"
+    },
+    "17": {
+      "issue": "Dịch '玉虚快递' là 'Ngọc Hư Thụ Tín' là sai nghĩa và sai văn phong (快递 là dịch vụ chuyển phát/express, ở đây là 'Đưa thư Ngọc Hư' hoặc 'Chuyển phát Ngọc Hư').",
+      "suggestion": "Ngọc Hư Chuyển Phát"
+    },
+    "19": {
+      "issue": "Dịch '油锅' thành 'dầu cao' là sai (dầu cao là cao dán), dầu trong 'đao sơn hỏa hải' là vạc dầu.; Dịch '不皱半点眉头' là 'không nhíu nửa đầu mày' nghe cứng và ngô nghê.",
+      "suggestion": "không thèm chớp mắt"
+    },
+    "20": {
+      "issue": "Dịch '自己腿拔了出来' thành 'rút chân ra khỏi đất' là thừa từ và sai ngữ cảnh (rút chân ra khỏi đùi/chân mình vì bị ôm chặt).",
+      "suggestion": "rút chân mình ra"
+    },
+    "33": {
+      "issue": "Dùng sai từ 'hạ ngã' thay vì 'tha ngã' (từ chuyên môn tiên hiệp).",
+      "suggestion": "tha ngã"
+    },
+    "34": {
+      "issue": "Dịch '心头自有定见' thành 'trong lòng đã có định kiến' là sai sắc thái nghĩa (định kiến mang nghĩa tiêu cực, ở đây là chủ kiến/chủ định).",
+      "suggestion": "đã có chủ định"
+    },
+    "44": {
+      "issue": "Lọt tiếng Anh 'bó'",
+      "suggestion": "Thay bằng 'mảnh kim loại' hoặc 'phiến kim loại'."
+    },
+    "46": {
+      "issue": "Lọt tiếng Anh 'bó'",
+      "suggestion": "Thay bằng 'kim loại'."
+    },
+    "49": {
+      "issue": "Lọt chữ Hán '冇'",
+      "suggestion": "Sửa thành 'Là hắn!'"
+    },
+    "53": {
+      "issue": "Dùng từ 'huy hoàng' cho thần sắc không phù hợp",
+      "suggestion": "Sửa thành 'phấn chấn' hoặc 'hồng hào'."
+    },
+    "54": {
+      "issue": "Dịch thô 'chiến đấu' (战斗)",
+      "suggestion": "Sửa thành 'ý chí' hoặc 'hứng thú'."
+    },
+    "56": {
+      "issue": "Lọt chữ Hán/dịch thô 'đại xuy'",
+      "suggestion": "Sửa thành 'tay áo lớn phất phơ'."
+    }
+  }
+}

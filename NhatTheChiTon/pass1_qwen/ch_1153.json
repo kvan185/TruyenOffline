@@ -1,0 +1,283 @@
+{
+  "id": 1153,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 39,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第二百二十五章 关你何事",
+      "vi": "Chương 225: Liên quan gì đến ngươi"
+    },
+    {
+      "id": 1,
+      "cn": "宇宙浩瀚，即使是光，也要花上亿万年的时间才能完成一段旅行，与此相比，人类的生命是如此短暂如此渺小，可就是这样短暂渺小的生命却靠着文明的世代相传和永不停止的探索慢慢了解了宇宙秘密，听到了宇宙的声音。",
+      "vi": "Vũ trụ bao la, dù là ánh sáng cũng phải mất hàng ức vạn năm mới hoàn thành một chuyến hành trình. So với điều đó, sinh mệnh con người thật ngắn ngủi và nhỏ bé biết bao. Thế nhưng, chính sinh mệnh ngắn ngủi nhỏ bé ấy lại dựa vào sự truyền thừa đời đời của văn minh và sự khám phá không ngừng nghỉ để dần hiểu rõ bí mật vũ trụ, lắng nghe được thanh âm của vũ trụ."
+    },
+    {
+      "id": 2,
+      "cn": "在他们所处的其中一颗蔚蓝与青绿交织的星球上，在某个戒备森严的研究所内，超级光脑正飞快运算，台台联合，光芒闪烁，充满着科幻的色泽。",
+      "vi": "Trên một hành tinh đan xen sắc xanh lam và xanh lục mà họ đang sinh sống, tại một viện nghiên cứu canh phòng nghiêm ngặt, siêu máy tính đang vận hành cực nhanh, các cỗ máy liên kết với nhau, ánh sáng nhấp nháy, tràn ngập sắc thái khoa học viễn tưởng."
+    },
+    {
+      "id": 3,
+      "cn": "研究人员们紧张地看着这一幕，呼吸下意识放轻，生怕惊扰了超级光脑。",
+      "vi": "Các nhân viên nghiên cứu căng thẳng nhìn cảnh tượng này, vô thức nín thở, sợ rằng sẽ làm kinh động đến siêu máy tính."
+    },
+    {
+      "id": 4,
+      "cn": "这是一项至关重要的运算，涉及人类向着高层次生命，向着告别短暂与渺小发展的努力。",
+      "vi": "Đây là một phép tính vô cùng quan trọng, liên quan đến nỗ lực của nhân loại trong việc tiến tới sinh mệnh tầng thứ cao, hướng tới việc từ biệt sự ngắn ngủi và nhỏ bé."
+    },
+    {
+      "id": 5,
+      "cn": "他们于第七超星系团第一千五百九十六河系左旋臂第九恒星系一颗荒蛮星球上发掘到了一些超过本身文明理解的诡异事物，怀疑是亿万年前远古时代的外星人文明残留。",
+      "vi": "Họ đã khai quật được một số sự vật kỳ quái vượt quá sự hiểu biết của văn minh bản địa tại một hành tinh hoang dã thuộc hệ sao thứ chín, cánh tay xoắn trái của thiên hà thứ một ngàn năm trăm chín mươi sáu, trong siêu đám thiên hà thứ bảy. Họ nghi ngờ đó là tàn tích văn minh của người ngoài hành tinh từ thời viễn cổ cách đây ức vạn năm."
+    },
+    {
+      "id": 6,
+      "cn": "这些事物是一座座类人石像，与蛮荒环境相得益彰，彼此形貌不一，但又似乎有着千丝万缕的联系，像是同一个存在的不同面孔，交织出了种种匪夷所思让人惊悚的特异，几乎使饱受文明熏陶的探索队成员怀疑真的遇鬼或者被神灵注视着。",
+      "vi": "Những sự vật này là những bức tượng đá hình người, hòa hợp với môi trường hoang dã, hình dáng mỗi bức mỗi khác nhưng dường như lại có mối liên hệ mật thiết, tựa như những gương mặt khác nhau của cùng một tồn tại, đan xen ra đủ loại đặc tính kỳ dị khó tin khiến người ta kinh hãi, gần như khiến các thành viên đội thám hiểm vốn được văn minh hun đúc phải nghi ngờ rằng mình thực sự đã gặp quỷ hoặc đang bị thần linh dõi theo."
+    },
+    {
+      "id": 7,
+      "cn": "经过一段时间的研究，他们惊喜地发现所有的特异都来自于高层次生命状态，属于当前诸多科学家孜孜不倦探索的领域：亿万年前的古老外星人文明不知为什么接触到了高层次生命，奉之为神灵，而那一座座类人石像就是高层次生命在不同场合不同地点的显化形象，蕴藏着祂的本质特点，对当前研究有着无可估量的作用。",
+      "vi": "Sau một thời gian nghiên cứu, họ vui mừng phát hiện ra tất cả những điều kỳ dị đều bắt nguồn từ trạng thái sinh mệnh tầng thứ cao, thuộc về lĩnh vực mà biết bao nhà khoa học hiện nay đang miệt mài khám phá: Văn minh người ngoài hành tinh cổ đại cách đây ức vạn năm không biết vì sao đã tiếp xúc được với sinh mệnh tầng thứ cao, tôn sùng làm thần linh, mà những bức tượng đá hình người kia chính là hình ảnh hiển hóa của sinh mệnh tầng thứ cao ở những dịp và địa điểm khác nhau, ẩn chứa bản chất đặc trưng của Ngài, có tác dụng không thể đong đếm đối với nghiên cứu hiện tại."
+    },
+    {
+      "id": 8,
+      "cn": "这就像人类对高层次生命状态原本只有初步的理解，有模糊的公式，而类人石像便是一个个方程，解开它们的未知数，就能还原公式，描述清楚高层次生命，于是，运算开始了，随着石像发掘的增多，运算出结果的可能大大提升，在漫长时光之后，如今似乎已经到了成功边缘。",
+      "vi": "Điều này giống như việc nhân loại vốn chỉ có hiểu biết sơ bộ về trạng thái sinh mệnh tầng thứ cao, có những công thức mơ hồ, còn những bức tượng đá hình người chính là từng phương trình một. Giải được ẩn số của chúng là có thể khôi phục công thức, mô tả rõ ràng về sinh mệnh tầng thứ cao. Thế là, phép tính bắt đầu, cùng với việc khai quật được ngày càng nhiều tượng đá, khả năng tính ra kết quả tăng lên đáng kể. Sau quãng thời gian đằng đẵng, nay dường như đã đến bên bờ vực thành công."
+    },
+    {
+      "id": 9,
+      "cn": "急速运转，光芒闪烁，研究人员的脸孔之上阵明阵暗，异彩变迁，眼睛里满是期待。",
+      "vi": "Vận hành cấp tốc, ánh sáng nhấp nháy, gương mặt các nhân viên nghiên cứu lúc sáng lúc tối, thần sắc biến đổi, trong mắt tràn đầy sự mong đợi."
+    },
+    {
+      "id": 10,
+      "cn": "渐渐的，超级光脑发出兹兹兹的声音，显示屏亮起了炽白。",
+      "vi": "Dần dần, siêu máy tính phát ra tiếng rè rè, màn hình hiển thị sáng lên ánh trắng chói lòa."
+    },
+    {
+      "id": 11,
+      "cn": "“要出结果了？”一位位研究人员屏住了呼吸，等待着文明史划时代标志的出现。",
+      "vi": "\"Sắp có kết quả rồi sao?\" Từng nhân viên nghiên cứu nín thở, chờ đợi sự xuất hiện của cột mốc mang tính thời đại trong lịch sử văn minh."
+    },
+    {
+      "id": 12,
+      "cn": "可就在这时，轰隆之声接连响起，超级光脑剧烈震颤，轰然坍塌了。",
+      "vi": "Thế nhưng đúng lúc này, tiếng ầm ầm vang lên liên hồi, siêu máy tính rung chuyển dữ dội rồi sụp đổ tan tành."
+    },
+    {
+      "id": 13,
+      "cn": "研究人员们目瞪口呆看着这一幕，眼神呆滞，形同石雕，他们想过得不到结论，可完全没料到超级光脑竟然因为超过极限而自毁！",
+      "vi": "Các nhân viên nghiên cứu ngây người nhìn cảnh tượng này, ánh mắt đờ đẫn, trông như những bức tượng đá. Họ từng nghĩ đến việc không đạt được kết luận, nhưng hoàn toàn không ngờ rằng siêu máy tính lại tự hủy vì vượt quá giới hạn!"
+    },
+    {
+      "id": 14,
+      "cn": "一切的运算前功尽弃。",
+      "vi": "Mọi phép tính đều đổ sông đổ biển."
+    },
+    {
+      "id": 15,
+      "cn": "“最先进的超级光脑也无法承担这个运算？”研究人员们又愕然又叹息。",
+      "vi": "\"Ngay cả siêu máy tính tiên tiến nhất cũng không thể gánh nổi phép tính này sao?\" Các nhân viên nghiên cứu vừa kinh ngạc vừa thở dài."
+    },
+    {
+      "id": 16,
+      "cn": "“可能是条件还不充分，缺少关键点。”有人皱眉思索。",
+      "vi": "\"Có lẽ điều kiện vẫn chưa đủ, thiếu đi điểm mấu chốt.\" Có người nhíu mày suy tư."
+    },
+    {
+      "id": 17,
+      "cn": "这项研究看来只能告一段落了。",
+      "vi": "Xem ra nghiên cứu này chỉ đành dừng lại ở đây."
+    },
+    {
+      "id": 18,
+      "cn": "而昆仑山玉虚宫圝内，孟奇也长叹一声，多有遗憾，通过科学道路打开传说之门的尝试宣告失败了，自己还是得老老实实勘破“我之为我”。",
+      "vi": "Mà tại Ngọc Hư Cung trên núi Côn Luân, Mạnh Kỳ cũng thở dài một tiếng, đầy vẻ tiếc nuối. Nỗ lực mở cánh cửa Truyền Thuyết thông qua con đường khoa học đã tuyên bố thất bại, bản thân vẫn phải thành thật mà kham phá \"Ta là ta\"."
+    },
+    {
+      "id": 19,
+      "cn": "在神游万界时，他发现了这个文明相当发达的宇宙，他们已经对高层次生命状态，也就是传说有了模糊的认知，于是伪造了遗迹，留下自身不同“他我形象”特征对应的石雕，便于这个文明研究，随着树立的“他我形象”和吞噬“元始投影”的增多，则出土的石雕随之增多，直到九百九十九个。",
+      "vi": "Khi thần du vạn giới, hắn đã phát hiện ra vũ trụ có văn minh khá phát triển này. Họ đã có nhận thức mơ hồ về trạng thái sinh mệnh tầng thứ cao, tức là Truyền Thuyết, thế là hắn đã ngụy tạo di tích, để lại những bức tượng đá tương ứng với đặc trưng \"hình ảnh tha ngã\" khác nhau của bản thân, thuận tiện cho văn minh này nghiên cứu. Cùng với việc \"hình ảnh tha ngã\" được dựng lên và số lượng \"Nguyên Thủy chiếu rọi\" bị thôn phệ ngày càng nhiều, số lượng tượng đá xuất thổ cũng tăng theo, cho đến khi đạt con số chín trăm chín mươi chín."
+    },
+    {
+      "id": 20,
+      "cn": "孟奇希望这个文明通过“联立他我方程”，结合所研究的理论，解开传说之秘，让自己直接掌握到本身传说后的详细状况，以此绕过“我之为我”这个关隘，直接晋升传说。",
+      "vi": "Mạnh Kỳ hy vọng văn minh này thông qua việc \"thiết lập phương trình tha ngã\", kết hợp với lý thuyết đang nghiên cứu để giải mã bí mật của Truyền Thuyết, giúp bản thân nắm bắt tường tận trạng thái sau khi đạt tới Truyền Thuyết, từ đó vượt qua ải \"ta là ta\", trực tiếp tấn thăng Truyền Thuyết."
+    },
+    {
+      "id": 21,
+      "cn": "可惜，也许是这个宇宙的文明还不够发达，努力遭遇了失败。",
+      "vi": "Đáng tiếc, có lẽ văn minh của vũ trụ này vẫn chưa đủ phát triển, nên nỗ lực đã gặp thất bại."
+    },
+    {
+      "id": 22,
+      "cn": "“如果传说本质这么好掌握，那早就量产了……”孟奇摇头低语，弹了弹衣襟，从云床上起身，一袭青色道袍，头扎木簪。",
+      "vi": "\"Nếu bản chất của Truyền Thuyết dễ nắm bắt đến thế, thì đã sớm sản xuất hàng loạt rồi...\" Mạnh Kỳ lắc đầu lẩm bẩm, phủi nhẹ vạt áo, đứng dậy từ trên giường mây, thân vận đạo bào màu xanh, đầu cài trâm gỗ."
+    },
+    {
+      "id": 23,
+      "cn": "他打算一边借助昊天镜碎片寻找更加高级的研究型文明，一边外出游历，寻找勘破“我之为我”的契机。",
+      "vi": "Hắn dự định vừa mượn mảnh vỡ Hạo Thiên Kính để tìm kiếm những văn minh nghiên cứu cao cấp hơn, vừa ra ngoài du ngoạn, tìm kiếm cơ duyên để thấu hiểu \"ta là ta\"."
+    },
+    {
+      "id": 24,
+      "cn": "绝刀气息弥漫，化作道道紫色电蛇融入孟奇手掌，遮掩着他的气息与天机。",
+      "vi": "Khí tức Tuyệt Đao lan tỏa, hóa thành từng đạo điện xà màu tím dung nhập vào lòng bàn tay Mạnh Kỳ, che giấu khí tức và thiên cơ của hắn."
+    },
+    {
+      "id": 25,
+      "cn": "一步迈出，孟奇悄然离开了昆仑山玉虚宫，来到了画眉山庄。",
+      "vi": "Một bước sải ra, Mạnh Kỳ lặng lẽ rời khỏi Ngọc Hư Cung trên núi Côn Luân, đi tới Họa Mi Sơn Trang."
+    },
+    {
+      "id": 26,
+      "cn": "这是游历的第一步，和陆大先生面对面交流“我之为我”的问题！",
+      "vi": "Đây là bước đầu tiên trong chuyến du ngoạn, chính là đối mặt trao đổi với Lục Đại Tiên Sinh về vấn đề \"ta là ta\"!"
+    },
+    {
+      "id": 27,
+      "cn": "孟奇考虑过自封记忆和力量，深入红尘，再历一生，以此找到“我之为我”的缘由，类似于夜帝的“千面万世历劫法”，但更加极端，不求他人为我，只通过一段段经历找到“我之为我”。",
+      "vi": "Mạnh Kỳ từng cân nhắc việc tự phong ấn ký ức và sức mạnh, dấn thân vào hồng trần, trải qua một kiếp người nữa để tìm ra căn nguyên của \"ta là ta\", tương tự như \"Thiên Diện Vạn Thế Lịch Kiếp Pháp\" của Dạ Đế, nhưng cực đoan hơn, không cầu người khác là ta, mà chỉ thông qua từng đoạn trải nghiệm để tìm ra \"ta là ta\"."
+    },
+    {
+      "id": 28,
+      "cn": "我是谁，谁是我，这是青帝遗忘了自身后一直在询问的疑难，也会是自封记忆和力量后自己希望得到明悟的问题。",
+      "vi": "Ta là ai, ai là ta, đây là nghi vấn mà Thanh Đế vẫn luôn truy cầu sau khi quên đi bản thân, cũng sẽ là vấn đề mà hắn hy vọng đạt được minh ngộ sau khi tự phong ấn ký ức và sức mạnh."
+    },
+    {
+      "id": 29,
+      "cn": "指不定日后诸天万界就多了一个疯疯癫癫的道士，逢人就问“我是谁，谁是我”。",
+      "vi": "Biết đâu sau này chư thiên vạn giới lại xuất hiện thêm một đạo sĩ điên điên khùng khùng, gặp ai cũng hỏi \"ta là ai, ai là ta\"."
+    },
+    {
+      "id": 30,
+      "cn": "这个办法危险重重且历时甚多，对希望几年内突破的自己而言是最后的选择，因此先找走最艰难最纯粹道路的陆大先生交流交流。",
+      "vi": "Phương pháp này hiểm nguy trùng trùng lại tốn nhiều thời gian, đối với kẻ đang hy vọng đột phá trong vài năm như hắn mà nói thì đây là lựa chọn cuối cùng, thế nên hắn mới tìm đến Lục Đại Tiên Sinh, người đã đi con đường gian nan và thuần túy nhất để trao đổi."
+    },
+    {
+      "id": 31,
+      "cn": "到了自身这个层次，光靠万界通识符的对话有的时候并不能涵盖所有意思，大道难以描述，言有尽而意无尽，佛祖拈花，迦叶一笑，何曾有对话？",
+      "vi": "Đạt đến tầng thứ như bọn họ, chỉ dựa vào đối thoại qua Vạn Giới Thông Thức Phù đôi khi không thể bao hàm hết ý nghĩa, đại đạo khó mà diễn tả bằng lời, ngôn từ có hạn mà ý tứ vô cùng, Phật Tổ niêm hoa, Ca Diếp mỉm cười, nào có cần đối thoại?"
+    },
+    {
+      "id": 32,
+      "cn": "气机的牵扯，一举一动的韵味，各种因素铺陈出的感觉，都来自于面对面的交谈。",
+      "vi": "Sự dẫn dắt của khí cơ, vận vị trong từng cử chỉ hành động, cảm giác được tạo nên từ đủ loại yếu tố, tất cả đều đến từ việc đối mặt đàm đạo."
+    },
+    {
+      "id": 33,
+      "cn": "画眉山庄，后山草庐，因传说气息侵袭而受伤的陆大先生穿着灰袍，一丝不茍地浇灌著奇花异草，身边没有“寒冰仙子”叶玉琦，因为对方在轮回里寻到了契机，进入了梦境宇宙，正重演一生，以圆满心灵，证道法圝身。",
+      "vi": "Họa Mi Sơn Trang, thảo lư sau núi, Lục Đại Tiên Sinh vì bị hơi thở Truyền Thuyết xâm nhập mà bị thương, ông mặc áo bào xám, tỉ mỉ tưới tắm cho những đóa kỳ hoa dị thảo, bên cạnh không có \"Hàn Băng Tiên Tử\" Diệp Ngọc Kỳ, bởi đối phương đã tìm được cơ duyên trong Luân Hồi, tiến vào Mộng Cảnh Vũ Trụ, đang diễn lại cuộc đời để viên mãn tâm linh, chứng đạo Pháp Thân."
+    },
+    {
+      "id": 34,
+      "cn": "陆大先生的气息还不稳定，传说之威足见一斑，察觉孟奇到来后，仍然坚持将手中的一个浇灌动作做完，接着才抬起头，微微颔首道：",
+      "vi": "Khí tức của Lục Đại Tiên Sinh vẫn chưa ổn định, uy năng của Truyền Thuyết đủ thấy rõ một góc, sau khi nhận ra Mạnh Kỳ đến, ông vẫn kiên trì làm xong động tác tưới nước trong tay, lúc này mới ngẩng đầu, khẽ gật đầu nói:"
+    },
+    {
+      "id": 35,
+      "cn": "“你要问‘我之为我’的事情？”",
+      "vi": "\"Ngươi muốn hỏi chuyện 'Ta là ta'?\""
+    },
+    {
+      "id": 36,
+      "cn": "“前辈明鉴。”孟奇笑呵呵拱了拱手，一撩青袍，随意席地而坐，坦然自若道：“晚辈有三问。”",
+      "vi": "\"Tiền bối anh minh.\" Mạnh Kỳ cười hì hì chắp tay, vén vạt áo bào xanh, tùy ý ngồi xuống đất, thản nhiên nói: \"Vãn bối có ba câu hỏi.\""
+    },
+    {
+      "id": 37,
+      "cn": "“第一问是宙光碎片，当天地出现时光上的分裂，因未来不同可能而各成一界，不到传说者必然随之分化，出现新的‘他我’，那么，在不了解哪边是真实界哪边缺少传说的前提下，因为共有过去，性格、经历、爱好、感情都完全一致，怎么分辨‘谁是我’？”",
+      "vi": "\"Câu hỏi thứ nhất là về mảnh vỡ Trụ Quang, khi thiên địa xuất hiện sự phân tách về thời gian, vì tương lai có những khả năng khác nhau mà mỗi bên thành một giới, kẻ chưa đạt Truyền Thuyết tất sẽ theo đó mà phân hóa, xuất hiện 'Tha Ngã' mới, vậy thì, trong điều kiện không biết bên nào là Chân Thực Giới, bên nào thiếu vắng Truyền Thuyết, vì có chung quá khứ, tính cách, trải nghiệm, sở thích, tình cảm đều hoàn toàn giống nhau, làm sao phân biệt được 'ai là ta'?\""
+    },
+    {
+      "id": 38,
+      "cn": "宙光碎片内的“他我”等于复制品，难以分辨，让自身独一无二的认知受到动摇，我能为“我”，他也能为“我”。",
+      "vi": "\"Tha Ngã\" trong mảnh vỡ Trụ Quang chẳng khác nào bản sao, khó mà phân biệt, khiến nhận thức về sự độc nhất vô nhị của bản thân bị lung lay, ta có thể là \"ta\", hắn cũng có thể là \"ta\"."
+    },
+    {
+      "id": 39,
+      "cn": "陆大先生放下浇灌物品，盘腿坐于草庐内，目光看向旁边的妻子坟茔，沉吟了一下道：“他之‘我’非你之‘我’，就像你认知的自我不是魔佛的自我一样。”",
+      "vi": "Lục Đại Tiên Sinh đặt dụng cụ tưới nước xuống, khoanh chân ngồi trong thảo lư, ánh mắt nhìn về phía ngôi mộ của người vợ bên cạnh, trầm ngâm một lát rồi nói: \"'Ta' của hắn không phải 'ta' của ngươi, cũng giống như cái tôi mà ngươi nhận thức không phải là cái tôi của Ma Phật vậy.\""
+    },
+    {
+      "id": 40,
+      "cn": "“一旦出现分裂，因为宙光碎片本质上的降低，与大道的联系会有变化，所出现的‘他我’本性真如与你的本性真如自然有着些微不同，且等一等看一看，五年之后，十年之后，你们的分别便会慢慢出现的。”",
+      "vi": "“Một khi xuất hiện sự phân liệt, do bản chất của mảnh vỡ Trụ Quang bị hạ thấp, sự liên hệ với Đại Đạo sẽ có biến hóa, ‘Tha Ngã’ xuất hiện sẽ có bản tính chân như hơi khác biệt với bản tính chân như của ngươi. Cứ đợi một chút, nhìn một chút, năm năm sau, mười năm sau, sự khác biệt giữa các ngươi sẽ dần dần lộ rõ.”"
+    },
+    {
+      "id": 41,
+      "cn": "“过去独一无二，是你之所以为你的重要因素，但不是唯一因素，它就像根茎像枝干，可以长出两片不同的叶子。”",
+      "vi": "“Quá khứ độc nhất vô nhị là yếu tố quan trọng khiến ngươi là chính ngươi, nhưng không phải là yếu tố duy nhất. Nó giống như rễ cây, như cành nhánh, có thể mọc ra hai chiếc lá khác biệt.”"
+    },
+    {
+      "id": 42,
+      "cn": "孟奇若有所思点头，既然宙光碎片与真实界会有区别，不提自己因为牵涉传说以上，不会分裂“他我”，哪怕分裂，也会因为环境本质上的不同而有所区别，不动摇独一无二的认知。",
+      "vi": "Mạnh Kỳ gật đầu như có điều suy nghĩ. Nếu mảnh vỡ Trụ Quang và Chân Thực Giới có sự khác biệt, chưa kể bản thân mình vì liên quan đến cảnh giới trên Truyền Thuyết nên sẽ không phân liệt ra “Tha Ngã”, cho dù có phân liệt, cũng sẽ vì bản chất môi trường khác nhau mà có sự khác biệt, không hề lay chuyển nhận thức về sự độc nhất vô nhị."
+    },
+    {
+      "id": 43,
+      "cn": "他右手轻敲著左手手背，再次开口道：“第二问，如果有大人物复制你的真灵，创造一个与你所处环境完全一致不分高下的世界，给予他完全一样的经历，不会比你多，也不会比你少，那如何坚持自己的独一无二？”",
+      "vi": "Hắn dùng tay phải khẽ gõ lên mu bàn tay trái, lại lên tiếng: “Câu hỏi thứ hai, nếu có đại nhân vật sao chép chân linh của ngươi, tạo ra một thế giới có môi trường hoàn toàn giống hệt không phân cao thấp với nơi ngươi đang ở, ban cho hắn trải nghiệm y hệt, không hơn không kém, vậy làm sao để kiên trì sự độc nhất vô nhị của chính mình?”"
+    },
+    {
+      "id": 44,
+      "cn": "要做到这种事情的条件很苛刻，更接近于假想中的天方夜谭，但世上有着彼岸者这种可以几乎违背逻辑的强大存在，完全能办到类似之事，就像地球上的孟小奇。",
+      "vi": "Điều kiện để làm được việc này vô cùng khắc nghiệt, gần như là chuyện viển vông trong giả thuyết, nhưng trên đời có những tồn tại mạnh mẽ như Bỉ Ngạn giả, những kẻ có thể gần như đi ngược lại logic, hoàn toàn có thể làm được những việc tương tự, giống như Mạnh Tiểu Kỳ ở Trái Đất vậy."
+    },
+    {
+      "id": 45,
+      "cn": "勘不破这一点，成为传说时必然迷失自我，遭遇失败。",
+      "vi": "Nếu không nhìn thấu điểm này, khi trở thành Truyền Thuyết tất sẽ lạc mất bản thân, gặp phải thất bại."
+    },
+    {
+      "id": 46,
+      "cn": "陆大先生因为是要走“不假他我”的独一无二道路，对类似问题不乏思考，没有停顿，没有沉吟，微微一笑，和缓说道：",
+      "vi": "Lục Đại Tiên Sinh vì muốn đi con đường độc nhất vô nhị “không mượn Tha Ngã”, nên không thiếu những suy ngẫm về vấn đề tương tự, ông không dừng lại, không trầm ngâm, mỉm cười nhẹ nhàng nói:"
+    },
+    {
+      "id": 47,
+      "cn": "“这就是‘一念之差’。”",
+      "vi": "“Đây chính là ‘nhất niệm chi sai’.”"
+    },
+    {
+      "id": 48,
+      "cn": "“佛门说真如，道家言本性，都在说同一个事物，不受后天沾染，不受经历影响，不受功法拘俗的先天性灵，祂出于大道，贴近大道，独一无二，再是大人物也不可能真正地复制本性真如，否则也就没有传说‘我之为我’的关隘了。”",
+      "vi": "“Phật môn nói chân như, Đạo gia nói bản tính, đều là đang nói về cùng một sự vật. Đó là tiên thiên linh tính không bị hậu thiên vấy bẩn, không bị trải nghiệm ảnh hưởng, không bị công pháp câu thúc. Nó xuất phát từ Đại Đạo, gần gũi với Đại Đạo, độc nhất vô nhị. Cho dù là đại nhân vật cũng không thể thực sự sao chép được bản tính chân như, nếu không thì đã chẳng có cửa ải ‘ta là ta’ của Truyền Thuyết rồi.”"
+    },
+    {
+      "id": 49,
+      "cn": "“即使过去相同，即使真灵一致，即使种种前因完全吻合，在未来处置某一件事情上，也会因为本性真如的些微区别而出现一念之差，从而产生区别。”",
+      "vi": "“Cho dù quá khứ giống nhau, cho dù chân linh nhất trí, cho dù mọi tiền nhân quả hoàn toàn khớp nhau, thì trong việc xử lý một sự việc nào đó ở tương lai, cũng sẽ vì sự khác biệt nhỏ nhoi trong bản tính chân như mà xuất hiện một niệm sai biệt, từ đó tạo ra sự khác biệt.”"
+    },
+    {
+      "id": 50,
+      "cn": "“这是老夫愚见，不一定做得准，你自己斟酌吧。”",
+      "vi": "“Đây là ngu kiến của lão phu, chưa chắc đã chuẩn xác, ngươi hãy tự mình cân nhắc.”"
+    },
+    {
+      "id": 51,
+      "cn": "说到这里，陆大先生顿了顿道：“其实，你自身已经独一无二，斩断了过去牵扯，没有‘他我’，也没有来世，这不独一无二，什么是独一无二？”",
+      "vi": "Nói đến đây, Lục Đại Tiên Sinh dừng lại một chút rồi bảo: “Thực ra, bản thân ngươi đã là độc nhất vô nhị rồi, đã trảm đứt sự ràng buộc của quá khứ, không có ‘Tha Ngã’, cũng không có lai thế, nếu thế mà không phải độc nhất vô nhị, thì cái gì mới là độc nhất vô nhị?”"
+    },
+    {
+      "id": 52,
+      "cn": "“即使再出现另外一个你，完全一样的你，与你有什么关系？关你何事？是你‘他我’吗？是你过去吗？是你来世吗？”",
+      "vi": "“Cho dù có xuất hiện thêm một ngươi nữa, một ngươi hoàn toàn giống hệt, thì có liên quan gì đến ngươi? Can hệ gì tới ngươi? Là ‘Tha Ngã’ của ngươi sao? Là quá khứ của ngươi sao? Hay là lai thế của ngươi?”"
+    },
+    {
+      "id": 53,
+      "cn": "孟奇猛地一怔，轻敲著左手手背的右手戛然停止，像是受到了当头棒喝。(",
+      "vi": "Mạnh Kỳ chợt sững sờ, bàn tay phải đang khẽ gõ lên mu bàn tay trái bỗng dừng lại, như thể vừa bị một gậy đánh trúng đầu."
+    }
+  ]
+}

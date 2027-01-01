@@ -1,0 +1,33 @@
+{
+  "id": 1162,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Dư thừa từ 'giữa' trong cụm 'cuồng phong sóng dữ'",
+      "suggestion": "Thế nhưng, dù đốm lửa tựa như cuồng phong bão táp, Mạt Nhật Chi Chu vẫn sừng sững bất động..."
+    },
+    "21": {
+      "issue": "Từ 'đầm' không phù hợp với 'lôi trì' trong tiên hiệp",
+      "suggestion": "...hình thành một lôi trì cổ xưa tang thương, hợp cùng ánh nước thánh đức nhuần thấm vạn vật..."
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'tổ chức' thay vì 'ngăn cản'",
+      "suggestion": "...trong tình thế phải thận trọng từng bước, tất sẽ bị các thế lực khác can thiệp và cản trở."
+    },
+    "46": {
+      "issue": "Cụm từ 'xoay quanh xung quanh' bị lặp từ 'quanh'.",
+      "suggestion": "nhưng lại không rời xa hắn, mà xoay tròn xung quanh, kết nối với bản thân bằng những sợi dây ánh sao rực rỡ."
+    },
+    "48": {
+      "issue": "Lỗi chính tả 'trong dương có âm' nhưng bản gốc là '阳中由阴' (chữ 由 ở đây mang nghĩa do/trong, nhưng thường dịch là 'trong dương chứa âm' hoặc 'trong dương có âm' cho thuận miệng, tuy nhiên lỗi chính tả ở đây là từ '既' trong '有阴既有阳' phải là 'già' hay 'ký' gì đó? Nguyên tác: '有阴既有阳' -> 'có âm thì có dương').",
+      "suggestion": "Có chính tất có phản, có âm tất có dương, hậu thiên và tiên thiên vốn là tương đối, không hề phân định rạch ròi, tiên thiên sẽ bị hậu thiên vấy bẩn, hậu thiên cũng sẽ bị tiên thiên ảnh hưởng, cho nên, sự vấy bẩn của hậu thiên có thể thay đổi đôi chút tiên thiên, hoàn toàn vứt bỏ ngược lại là vì buông bỏ mà buông bỏ, giống như đồ hình Thái Cực, trong âm tàng dương, trong dương tàng âm, cưỡng gọi là Đạo."
+    },
+    "49": {
+      "issue": "Cấu trúc 'Tư duy mô thức tạo thành...' mang âm hưởng Hán Việt cứng nhắc.",
+      "suggestion": "Từng mảnh vỡ tạo thành các mô hình tư duy khác nhau, xoay quanh Mạnh Kỳ..."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 1129,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "5": {
+      "issue": "Tên nhân vật 'Đầu Vệ Tử' dịch sai âm so với các đoạn khác dùng 'Chùy Dực Tử'.; Dịch sai câu '咱见人就说话' và 'thấu mắt nhận anh hùng'.",
+      "suggestion": "Ngươi nghĩ ta cứ gặp người là nói nhảm à? Hồi ở Thiếu Lâm, ta vốn có tuệ nhãn nhìn anh hùng..."
+    },
+    "9": {
+      "issue": "Dịch nhầm '鲲鹏' (Côn Bằng) thành 'Khổng Tước'.",
+      "suggestion": "Côn Bằng"
+    },
+    "14": {
+      "issue": "Tên nhân vật 'Đầu Vệ Tử' sai, và dịch sai 'bá vật', 'máu xấu'.",
+      "suggestion": "Chùy Dực Tử ... bảo vật ... xui xẻo tám đời"
+    },
+    "15": {
+      "issue": "Dịch nhầm '妖师'鲲鹏 (Yêu Sư Côn Bằng) thành Khổng Tước.",
+      "suggestion": "'Yêu Sư' Côn Bằng tổ tiên nhà ta"
+    },
+    "20": {
+      "issue": "Dịch nhầm '鲲鹏' (Côn Bằng) thành 'Khổng Tộc', và 'Thuy Ích Tử' sai chính tả tên nhân vật.",
+      "suggestion": "Côn Bằng ... Chùy Dực Tử"
+    },
+    "23": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "26": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "28": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "30": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "32": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "35": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "37": {
+      "issue": "Dùng sai tên 'Thuy Ích Tử'.",
+      "suggestion": "Chùy Dực Tử"
+    },
+    "38": {
+      "issue": "Dịch nhầm '鲲鹏' (Côn Bằng) thành 'Khổng Tộc'.",
+      "suggestion": "Hậu duệ Côn Bằng"
+    },
+    "40": {
+      "issue": "Dùng từ 'yểu như' không phù hợp ngữ cảnh cổ phong/võ hiệp.",
+      "suggestion": "Thay 'yểu như' thành 'ra dáng' hoặc 'hệt như'."
+    },
+    "43": {
+      "issue": "Dịch 'mục tiêu/pháp kiếm' sai nghĩa gốc 'đao đạo' (con đường đao pháp).",
+      "suggestion": "Thay 'pháp kiếm' thành 'đao đạo'."
+    },
+    "44": {
+      "issue": "Lỗi dịch thô 'thổi héo, làm tan rã' đối với từ '吹枯拉朽' (như bẻ cành khô, quét sạch mọi thứ).",
+      "suggestion": "Thay 'thổi héo, làm tan rã' thành 'quét sạch như chẻ tre'."
+    },
+    "49": {
+      "issue": "Dùng 'Thì thiếp' ở đầu câu nghe không mượt và chưa chuẩn sắc thái cổ đại.",
+      "suggestion": "Thay 'Thì thiếp' thành 'Thiếp'."
+    },
+    "52": {
+      "issue": "Dịch sai tên bảo vật '雷刀' (Lôi Đao) thành 'Lôi Dao' (con dao).",
+      "suggestion": "Thay 'Lôi Dao' thành 'Lôi Đao'."
+    },
+    "54": {
+      "issue": "Bản gốc ghi '鲲鹏后裔' (hậu duệ Côn Bằng) nhưng bản dịch dịch nhầm thành 'hậu duệ của Khương Tề'.",
+      "suggestion": "Thay 'hậu duệ của Khương Tề' thành 'hậu duệ của Côn Bằng'."
+    },
+    "56": {
+      "issue": "Dịch sai bảo vật '绝刀' (Tuyệt Đao) thành 'Tuyệt Dao'.",
+      "suggestion": "Thay 'Tuyệt Dao' thành 'Tuyệt Đao'."
+    }
+  }
+}

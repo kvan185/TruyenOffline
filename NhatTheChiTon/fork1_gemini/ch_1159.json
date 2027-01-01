@@ -1,0 +1,29 @@
+{
+  "id": 1159,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "34": {
+      "issue": "Dịch chưa thoát ý tên riêng '费正青世界' (Phí Chính Thanh)",
+      "suggestion": "Nên dịch hoặc uyển ngữ theo thế giới hiện đại/văn hóa mà Đại Thanh Căn nhiễm phải thay vì để nguyên phiên âm 'Phí Chính Thanh' có thể gây khó hiểu cho độc giả đọc kiếm hiệp."
+    },
+    "40": {
+      "issue": "Dịch '二位人皇遗族' thành 'hai vị di tộc Nhân Hoàng' dễ gây hiểu lầm thành dòng dõi bị lưu đày hoặc tộc khác.",
+      "suggestion": "hai vị hậu duệ Nhân Hoàng"
+    },
+    "42": {
+      "issue": "Lỗi chính tả '将幻想当中真实的疯子' (CN: 将幻想当成真实的疯子) - dịch 'coi ảo tưởng thành kẻ điên có thật' hơi tối nghĩa.",
+      "suggestion": "một kẻ điên coi ảo tưởng thành hiện thực"
+    },
+    "49": {
+      "issue": "'情绪的激荡，身先士卒的习惯，应该前往那里的意愿' dịch cứng nhắc cấu trúc Hán, lặp từ 'ý nguyện/ý nghĩ'.",
+      "suggestion": "sự dao động cảm xúc, thói quen xông pha đi đầu, hay mong muốn được tiến về nơi đó"
+    },
+    "58": {
+      "issue": "Lỗi chính tả 'mặc phục' -> 'phục sức' (cổ phục), và lỗi gõ chữ Hán '托著' (trở thành '托着' - nâng/đỡ).",
+      "suggestion": "mặc cổ phục... Hi Nga nâng trên tay chiếc Mạt Nhật Chi Chu"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1160,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 39,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Thiếu dấu ngoặc kép mở đầu câu thoại/nội dung suy nghĩ tiếng Trung.",
+      "suggestion": "“Rốt cuộc đã xảy ra dị biến gì?”"
+    },
+    "25": {
+      "issue": "Từ '防备' ở đây dùng với nghĩa là 'để phòng', 'nhằm đề phòng' chứ không phải 'đề phòng làm...'",
+      "suggestion": "“Có khi nào, ta tự hỏi liệu Kim Hoàng có phải cố tình lấy cớ trừ khử mối họa của Tiểu Tang để làm bình phong che đậy việc mưu tính những chuyện quan trọng khác hay không.”"
+    }
+  }
+}

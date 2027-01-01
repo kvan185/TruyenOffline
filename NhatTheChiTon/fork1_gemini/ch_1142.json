@@ -1,0 +1,13 @@
+{
+  "id": 1142,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "36": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu: 'trở thành Linh Sơn' sai nghĩa gốc (阿难渡尽了苦海，成为了灵山 -> A Nan đã độ tận khổ hải, biến thành Linh Sơn / hóa thành Linh Sơn).",
+      "suggestion": "A Nan vậy mà đã độ tận khổ hải, hóa thành Linh Sơn, còn Phật Tổ..."
+    }
+  }
+}
