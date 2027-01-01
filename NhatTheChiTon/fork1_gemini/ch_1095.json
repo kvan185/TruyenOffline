@@ -1,0 +1,21 @@
+{
+  "id": 1095,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "41": {
+      "issue": "Cụm 'Gen di truyền khớp lệnh thành công' mang văn phong khoa học kỹ thuật hiện đại khô khan, không hợp với văn phong tiên hiệp/đô thị tu chân.",
+      "suggestion": "Xác nhận khớp gen thành công"
+    },
+    "46": {
+      "issue": "Lỗi dịch thô cấu trúc Trung Quốc '全军覆没' thành 'toàn quân bị diệt'.",
+      "suggestion": "suýt chút nữa thì toàn quân bị diệt / gần như toàn quân bị diệt"
+    },
+    "62": {
+      "issue": "Cụm 'biên bản xuất cảnh của cảnh sát' dùng từ 'xuất cảnh' không đúng ngữ cảnh báo cảnh sát dân sự trong nước.",
+      "suggestion": "biên bản xuất cảnh -> biên bản xuất cảnh của cảnh sát / biên bản xuất động của cảnh sát"
+    }
+  }
+}

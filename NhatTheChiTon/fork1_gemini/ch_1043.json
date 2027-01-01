@@ -1,0 +1,17 @@
+{
+  "id": 1043,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "7": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "35": {
+      "issue": "Lỗi chính tả 'tranh minh', đúng phải là 'tranh鸣' hoặc 'tranh biện/tranh hùng'. Trong ngữ cảnh Chư Thánh thì dùng 'Bách gia tranh minh' hoặc 'Chư tử tranh minh'.",
+      "suggestion": "Chư Thánh tranh minh -> Chư Thánh tranh minh"
+    }
+  }
+}

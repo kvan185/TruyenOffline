@@ -1,0 +1,25 @@
+{
+  "id": 1032,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "21": {
+      "issue": "苏妲己是正派天仙，背景深厚 -> 苏妲己怎么可能是正派？原意应为正经/正统/魔门对立面，但原文通常指正道或背景深厚的阵营，此处“正派”略显突兀或不符合其妖女身份。",
+      "suggestion": "苏妲己是出自正宗的天仙"
+    },
+    "31": {
+      "issue": "这宝贝袋子认主 -> “宝贝袋子”略显口语化，与仙侠/佛教法宝语境稍有违和。",
+      "suggestion": "Cái bảo bối này đã nhận chủ"
+    },
+    "43": {
+      "issue": "Sa di mày vàng lậm cấu trúc Hán",
+      "suggestion": "hoàn thành 'sa di lông mày vàng' hoặc 'sa di mi vàng'"
+    },
+    "49": {
+      "issue": "主人公 dịch là Chủ nhân nhưng đoạn sau lại dùng chủ nhân, tuy nhiên 主人公 trong bối cảnh này thường chỉ nhân vật chính hoặc chủ nhân/chủ tử. Xét ngữ cảnh phật môn và đệ tử gọi người trên là Chủ nhân hoặc Tôn chủ. Tuy nhiên từ '主人公' tiếng Trung đôi khi dùng như 'chủ nhân' ở một số ngữ cảnh hiện đại/truyện tranh. Kiểm tra lại bản dịch: câu 49 dịch '主人公' là 'Chủ nhân', câu 51 cũng là 'chủ nhân', ổn nhưng có thể thuần việt hơn thành 'Tôn thượng' hoặc giữ nguyên 'Chủ nhân'.; 后天袋 dịch là Hậu Thiên Túi",
+      "suggestion": "Nên dịch là 'Hậu Thiên Đới' hoặc 'Túi Hậu Thiên' thay vì giữ trật tự Hán Việt 'Hậu Thiên Túi'."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 1040,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "41": {
+      "issue": "Cụm từ 'di thuế' là âm Hán Việt của 遗蜕 (vỏ thiền sư/xác lột), nhưng trong ngữ cảnh tiên hiệp thường dùng 'xác phàm' hoặc 'nhục thân để lại' cho thuần Việt.",
+      "suggestion": "Không giống ảo ảnh cũng chẳng giống nhục thân để lại"
+    },
+    "47": {
+      "issue": "Lỗi chính tả 'thanh triệt' (清彻) thực ra chữ Hán đúng là 清澈, dịch nghĩa là trong suốt/trong trẻo.",
+      "suggestion": "Thân như lưu ly, trong ngoài trong trẻo…"
+    },
+    "49": {
+      "issue": "Lỗi chính tả 'thiên hoa loạn trụy' -> 'trụy' (坠) là rơi, gõ nhầm thành trụy.",
+      "suggestion": "Thiên hoa loạn trụy, dưới đất trào dâng thanh liên"
+    },
+    "53": {
+      "issue": "Cụm 'Nguyệt Quang Bồ Tát thanh âm trầm thấp nói' cấu trúc bị lậm Hán (danh từ + thanh âm + động từ).",
+      "suggestion": "Nguyệt Quang Bồ Tát cất giọng trầm thấp nói"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1123,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "38": {
+      "issue": "Dùng 'ốc đảo' cho cảnh lụt lội là sai nghĩa gốc (chỗ có nước giữa sa mạc). Sơn phong hóa cô đảo phải dịch là 'biến núi non thành đảo cô lập' hoặc 'hòn đảo nhỏ'.",
+      "suggestion": "nhấn chìm thành trì, biến núi non thành những hòn đảo nhỏ cô lập."
+    },
+    "43": {
+      "issue": "Từ 'ghi nhớ' lặp lại quá gần với từ 'ghi nhớ' ở câu 44 (ghi nhớ - khắc ghi), và cụm 'những đặc trưng nhân quả cùng các mối liên hệ liên quan đến' hơi rườm rà.",
+      "suggestion": "Cho nên, hắn ghi nhận những đặc trưng nhân quả và mọi mối liên hệ của hai mươi bốn viên Định Hải Châu..."
+    }
+  }
+}

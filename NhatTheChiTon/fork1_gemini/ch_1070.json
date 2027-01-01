@@ -1,0 +1,17 @@
+{
+  "id": 1070,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "31": {
+      "issue": "Lỗi định dạng dấu ngoặc kép sử dụng dấu tiếng Trung (“” thay vì “”)",
+      "suggestion": "Thay thế dấu ngoặc kép Trung Quốc bằng dấu ngoặc kép chuẩn."
+    },
+    "49": {
+      "issue": "Cụm 'ẩn danh mai danh' bị lặp từ (ẩn danh/mai danh) và có chút lậm văn phong Trung Quốc.",
+      "suggestion": "nay đổi tên ẩn tích, ẩn mình tại Thiên Trụ Sơn..."
+    }
+  }
+}

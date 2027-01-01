@@ -1,0 +1,21 @@
+{
+  "id": 1033,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "21": {
+      "issue": "Dùng từ 'hỗn tạp' không phù hợp với văn phong võ hiệp/tiên hiệp cao cấp (hỗn tạp thường chỉ tạp chất, lộn xộn xấu). Từ '混杂' ở đây ý chỉ kiếm trận hòa quyện, dung hợp.",
+      "suggestion": "Kiếm阵混杂，诛仙乃成 -> Kiếm trận dung hợp, Tru Tiên thành hình"
+    },
+    "34": {
+      "issue": "Cụm 'hư hữu kỳ biểu' là Hán Việt nửa vời, không chuẩn nghĩa gốc '虚有其表' (hữu danh vô thực / ngoài mạnh trong rỗng / đẹp đẽ bề ngoài).",
+      "suggestion": "它似乎虚有其表 -> Dường như nó chỉ là hữu danh vô thực"
+    },
+    "49": {
+      "issue": "Câu tiếng Việt bị lỗi hiển thị ở cụm `“”` dẫn đến thiếu sót nội dung so với bản gốc.",
+      "suggestion": "Sửa lại đoạn cuối câu thành: miệng lặp đi lặp lại những lời nói trong ngoặc kép."
+    }
+  }
+}

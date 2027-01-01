@@ -1,0 +1,33 @@
+{
+  "id": 1073,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "27": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Thiếu dấu câu hoặc ngắt đoạn giữa chừng khiến câu bị dính liền",
+      "suggestion": "Ồ, nhân quả nối liền với hư vô, lại có thể giấu diếm được Chư Quả Chi Nhân của ta? Đợi đến khi Quy Thừa tướng nói xong, Mạnh Kỳ đã có kết luận, khẽ nhíu mày."
+    },
+    "43": {
+      "issue": "Cụm 'giữa Ngao Trinh, Ngao Thanh với' lặp từ 'với' hoặc thiếu liên từ kết nối rõ ràng.",
+      "suggestion": "tìm thấy mối liên hệ giữa Ngao Trinh, Ngao Thanh và thế giới bên ngoài."
+    },
+    "46": {
+      "issue": "Cụm 'có một ngôi sao hằng tinh' bị lặp từ (ngôi sao và hằng tinh là một), 'xung quanh bao quanh bởi' lặp từ.",
+      "suggestion": "có một hằng tinh kích thước vừa phải, xung quanh bao bọc bởi mười mấy hành tinh"
+    },
+    "47": {
+      "issue": "Dịch '几千上万年' thành 'mấy ngàn vạn năm' là sai cấp số nhân (vạn là 10.000, trong khi bản gốc là mấy ngàn đến vạn năm).",
+      "suggestion": "e rằng cũng phải mất mấy ngàn đến vạn năm mới có thể tới nơi."
+    },
+    "49": {
+      "issue": "Cụm 'phụ vương cùng các cường giả thủy tộc dù có biết tung tích cũng không thể đuổi kịp' chưa mượt mà chỗ 'cùng'.",
+      "suggestion": "tin rằng phụ vương cùng cường giả thủy tộc dù có biết tung tích cũng không kịp đến cứu"
+    }
+  }
+}

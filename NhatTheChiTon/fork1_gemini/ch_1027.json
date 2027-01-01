@@ -1,0 +1,29 @@
+{
+  "id": 1027,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm '刀光' (đao quang) thành 'kiếm'",
+      "suggestion": "một tia sáng đao trong sáng thuần khiết chém ra."
+    },
+    "14": {
+      "issue": "Cụm 'pháp kiếm Tru Tiên' lậm cấu trúc và sai từ gốc (kinh điển dùng kiếm pháp hoặc kiếm kinh)",
+      "suggestion": "là sự kết hợp của Ấn Vô Cực và Tru Tiên kiếm pháp"
+    },
+    "25": {
+      "issue": "Dịch sai '主干河道' thành 'đại giếng sông chính'",
+      "suggestion": "trực tiếp ảnh hưởng tới ‘dòng chính’, gây một số sự vật đột ngột biến mất... làm ‘dòng chính’ sụp đổ... đại giếng sẽ nuốt chửng"
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'Thiên Tru Trủy' (phải là Phủ/Búa)",
+      "suggestion": "Thiên Tru Phủ của Cổ Nhĩ Đa"
+    },
+    "40": {
+      "issue": "Câu 'đi sớm về sớm' nghe hơi văn nói hiện đại, chưa đủ nét cổ phong kiếm hiệp.",
+      "suggestion": "Phu quân đi thong thả, sớm ngày trở về."
+    }
+  }
+}

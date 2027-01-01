@@ -1,0 +1,17 @@
+{
+  "id": 1041,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "40": {
+      "issue": "Cụm '彼岸者' dịch là 'Bỉ Ngạn giả' nghe rất văn phong game, không hợp văn học tiên hiệp.",
+      "suggestion": "Đổi 'Bỉ Ngạn giả' thành 'đại năng bỉ ngạn' hoặc 'cường giả bỉ ngạn'."
+    },
+    "46": {
+      "issue": "Cụm 'tới khi được sửa chữa' (修正) dịch thoát ly nghĩa gốc trong tiên hiệp (chỉ thời gian lịch sử tự động sửa chữa, dung hợp sau khi bị ngoại lực can thiệp).",
+      "suggestion": "Đổi thành 'chống đỡ đến khi lịch sử tự ổn định/tự sửa chữa'."
+    }
+  }
+}

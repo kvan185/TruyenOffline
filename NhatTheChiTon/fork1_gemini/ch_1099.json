@@ -1,0 +1,29 @@
+{
+  "id": 1099,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 96,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "18": {
+      "issue": "Dùng từ 'dò hỏi từ bên cạnh' cho thành ngữ '旁敲侧击' chưa tự nhiên trong văn phong tiên hiệp/kiếm hiệp.",
+      "suggestion": "Mạnh Kỳ tung hoành bóng gió, thậm chí còn vận dụng Nguyên Tâm Ấn..."
+    },
+    "60": {
+      "issue": "Dịch cụm 'Vạn Giới Thông Thức Tập đoàn' ngược trật tự so với bản gốc '万界通识集团' (Tập đoàn Vạn Giới Thông Thức).",
+      "suggestion": "Tập đoàn Vạn Giới Thông Thức"
+    },
+    "78": {
+      "issue": "Lỗi chính tả '身资', trong tiếng Trung từ đúng là '身姿' (dáng người), bản dịch viết thành 'dáng người uyển chuyển' nhưng từ gốc là thân tư. Dùng từ 'dáng người' ở đây ổn nhưng '身资' không phải từ chuẩn.",
+      "suggestion": "dáng người uyển chuyển"
+    },
+    "83": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "85": {
+      "issue": "Câu gốc dùng '竟然真的' (vậy mà lại thực sự), bản dịch dùng 'Chẳng lẽ' làm đổi nghĩa thành nghi vấn.",
+      "suggestion": "Mình vậy mà thực sự đã trở thành Chủ tịch kiêm Tổng giám đốc điều hành?"
+    }
+  }
+}

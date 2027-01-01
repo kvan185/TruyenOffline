@@ -1,0 +1,17 @@
+{
+  "id": 1098,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "50": {
+      "issue": "Lỗi lặp từ hoặc gượng ép khi dịch chữ '着' (光滑著)",
+      "suggestion": "Làn da hơi nhăn nheo trên tay cũng phẳng mịn trở lại với tốc độ có thể thấy bằng mắt thường."
+    },
+    "64": {
+      "issue": "Cụm 'từ bỏ cho chó ăn' dịch hơi thô, lệch văn phong võ hiệp/tiên hiệp",
+      "suggestion": "Giáo chủ tóc tai bù xù, tiên phong đạo cốt sớm đã không còn, trước mắt..."
+    }
+  }
+}

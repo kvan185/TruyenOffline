@@ -1,0 +1,33 @@
+{
+  "id": 1083,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "25": {
+      "issue": "Cụm từ '满此时脑子' dịch thô",
+      "suggestion": "Lúc này trong đầu Phí Chính Đào toàn là..."
+    },
+    "40": {
+      "issue": "Thiếu nghĩa từ '目光专注道'",
+      "suggestion": "lão giả đang cúi đầu chạm trổ, ánh mắt tập trung nói:"
+    },
+    "50": {
+      "issue": "Dùng từ 'mình' chưa mượt trong ngữ cảnh này",
+      "suggestion": "Trong lòng khó hiểu, hắn trả tiền đặt cọc..."
+    },
+    "54": {
+      "issue": "Dùng từ 'chỗ hình thành ấn ký' chưa chuẩn xác với 'đến ấn ký'",
+      "suggestion": "khoảng cách tới ấn ký vẫn còn một đoạn..."
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'thiếu/sai' cấu trúc",
+      "suggestion": "thông thường phải tới cảnh giới Tạo Hóa mới tu luyện như vậy để hóa Chân Thực Giới..."
+    },
+    "62": {
+      "issue": "Lỗi chính tả chữ 'wǎng'",
+      "suggestion": "triều đình Đại Chu cùng Vạn Giới Thông Thức Cầu. Bất kể là thế giới nào, chỉ cần tầng lớp trên không hoàn toàn bóc lột tầng lớp dưới, thì cuối cùng đều sẽ phát triển theo hướng giao lưu thuận tiện."
+    }
+  }
+}

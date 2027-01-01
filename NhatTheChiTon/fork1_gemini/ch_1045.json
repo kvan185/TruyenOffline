@@ -1,0 +1,49 @@
+{
+  "id": 1045,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "18": {
+      "issue": "Thiếu chủ ngữ ở vế sau ('Một người mang theo hương thơm đón lấy' là dịch cứng cấu trúc lạm dụng danh từ hóa).",
+      "suggestion": "Một mụ ma ma mang theo hương thơm đón lấy."
+    },
+    "20": {
+      "issue": "Đại từ nhảy ngôi và văn phong hội thoại bị rối ('Hắn chỉ chỉ...', 'ra hiệu là bậc trưởng bối' trong khi đây là lời của tú bà/ma ma).",
+      "suggestion": "“Ai da, Nguyệt Hạ vừa có khách quý, là, là…” Ả chỉ tay về hướng Ninh Tây Kiếm Phái, ra hiệu là bậc trưởng bối trong phái."
+    },
+    "22": {
+      "issue": "Thiếu chủ ngữ và lỗi ngắt câu làm sai nghĩa gốc ('chưa kịp suy nghĩ gì đã thấy họ chặn trước mặt' nhưng thực ra là tú bà chặn, đoạn sau lại gán lời thoại của tú bà cho nhân vật khác).",
+      "suggestion": "Nói đoạn, hắn xoay người định rời đi, ánh mắt vừa chạm tới hai vị lão giả vốn dĩ bất phàm, còn chưa kịp suy nghĩ gì thì ả tú bà đã chặn ngang trước mặt: “Ôi chao, Chu công tử của ta ơi, không có Nguyệt Hạ thì còn Nguyệt Lan, Nguyệt Thu các nàng mà!”"
+    },
+    "25": {
+      "issue": "Thiếu chủ ngữ ở đầu câu.",
+      "suggestion": "Ả xoắn xuýt tay áo, do dự một lát, lúc này mới hạ thấp giọng nói: “Tối nay Nguyệt Tịch có rảnh…”"
+    },
+    "28": {
+      "issue": "Thiếu chủ ngữ ở đầu câu.",
+      "suggestion": "Ả cười híp mắt nói: “Lão thân dẫn ngươi đi, có thành hay không còn phải xem biểu hiện của chính ngươi.”"
+    },
+    "51": {
+      "issue": "Dùng sai ký tự phồn thể '著' trong đoạn dịch tiếng Việt.",
+      "suggestion": "Con đường của ta không mượn người khác……” Hà Thất nghe mà chấn động lại mờ mịt, trong lòng không ngừng vang vọng câu nói này."
+    },
+    "56": {
+      "issue": "Lỗi chính tả 'không đên tđh' và thừa dấu.",
+      "suggestion": "Lão giả hai tay biến hóa ấn pháp, đang chuyên tâm luyện chế con rối trước mắt, con rối giống hệt bản thân lão. Trên đỉnh điện thỉnh thoảng rủ xuống đủ loại cánh tay, có long trảo, có ma thủ, có cơ quan tạo vật, mỗi loại mang theo ngọn lửa khác nhau, phụ trợ cho việc chế tạo của lão, toàn bộ quá trình tràn đầy vẻ đẹp cơ khí chính xác."
+    },
+    "61": {
+      "issue": "Dùng sai ký tự phồn thể '著'.",
+      "suggestion": "Lão thở dài một tiếng, lộ ra một tia nụ cười đầy ngưỡng vọng: \"Có lẽ đợi đến khi lão phu hủ bại thành thần thoại, ngay cả Mặc Cung cũng đã loang lổ, nó vẫn đang ngao du chư thiên vạn giới, thay lão phu khám phá đại đạo...\""
+    },
+    "62": {
+      "issue": "Dùng sai ký tự phồn thể '著'.",
+      "suggestion": "Mạnh Kỳ nghe xong mà kính phục không thôi, bất kể bản thân có tán đồng quan điểm của chư thánh hay không, ít nhất tinh thần luôn kiên trì lý niệm của bản thân, không ngừng khám phá đại đạo của họ đều đáng để kính trọng."
+    },
+    "65": {
+      "issue": "Thừa dấu ngoặc đơn mở ngoặc ở cuối câu.",
+      "suggestion": "“Cổ Nhĩ Đa, Tô Đát Kỷ và Bá Vương tách ra, đang hướng về Ngọc Hoàng Sơn.”"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 1030,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi dịch từ '鞘' (vỏ đao) thành 'thược' (chìa khóa).",
+      "suggestion": "Đổi 'vô hình chi thược' thành 'vô hình chi vỏ' hoặc 'vỏ đao vô hình'."
+    },
+    "27": {
+      "issue": "Lỗi dịch '鞘' (vỏ) thành 'thược' (chìa khóa).",
+      "suggestion": "Sửa 'thược' thành 'vỏ đao'."
+    },
+    "31": {
+      "issue": "Lỗi dịch nhầm 'vũ khí' (kiếm tuyệt/đao) và tên nhân vật (bàng vương).",
+      "suggestion": "Sửa 'Kiếm tuyệt trong bao vô hình' thành 'Tuyệt đao trong vỏ vô hình', và 'bàng vương' thành 'Bá Vương'."
+    },
+    "39": {
+      "issue": "Dịch nhầm lẫn tên nhân vật và hành động ở cuối câu: Cổ Nhĩ Đô và Tô Mạnh ngồi bên cạnh mắt toát thèm muốn.",
+      "suggestion": "Sửa lại cho đúng bản gốc: '...còn Cổ Nhĩ Đa và Tô Đà Kỷ đang đứng cạnh hổ rình mồi.'"
+    },
+    "40": {
+      "issue": "Dịch '传承' thành 'di truyền' là sai nghĩa trong ngữ cảnh tiên hiệp (phải là 'thừa kế', 'truyền thừa').",
+      "suggestion": "trước tiên đoạt lấy truyền thừa của Thuần Dương Tử"
+    },
+    "41": {
+      "issue": "Lỗi dịch '传承' thành 'di truyền'.",
+      "suggestion": "mình có thể đặt lại truyền thừa, bố trí lăng tẩm"
+    },
+    "42": {
+      "issue": "Lỗi chính tả tên nhân vật 'Bàng Vương' (Bá Vương) và 'chết định' (tất tử / chịu chết).",
+      "suggestion": "Nhưng sức mạnh của Bá Vương còn mạnh hơn dự đoán... ra tay đỡ đòn tất tử của Bá Vương."
+    },
+    "43": {
+      "issue": "Lỗi chính tả 'Tuyệt Dao' (phải là Tuyệt Đao).",
+      "suggestion": "ít nhất Tuyệt Đao sẽ không thật sự chém chết “chủ nhân” này của mình!"
+    },
+    "45": {
+      "issue": "Dịch '长剑当胸' thành 'trường kiếm khiên ngực' là sai nghĩa / cứng nhắc ('khiên' không có nghĩa ở đây, đúng ra là 'giữ trước ngực' hoặc 'hoành kiếm trước ngực').",
+      "suggestion": "Mạnh Kỳ hoành kiếm trước ngực, đột ngột bật dậy"
+    },
+    "47": {
+      "issue": "Lỗi dịch tên kiếm pháp '诛仙' (Tru Tiên) thành 'Trừ Tiên'.",
+      "suggestion": "Tru Tiên vừa xuất, Đại La thụ thủ!"
+    },
+    "54": {
+      "issue": "Lỗi dịch tên kiếm pháp '诛仙剑法' (Tru Tiên Kiếm Pháp) thành 'Trừ Tiên Kiếm Pháp'.",
+      "suggestion": "để ứng phó với Tru Tiên Kiếm Pháp chính là..."
+    },
+    "59": {
+      "issue": "Dịch '浩浩荡荡' (hạo hạo đãng đãng - cuồn cuộn, mênh mông) thành 'Dày dạn' là sai nghĩa hoàn toàn.",
+      "suggestion": "Cuồn cuộn, thiên địa mất màu."
+    }
+  }
+}

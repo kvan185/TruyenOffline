@@ -1,0 +1,17 @@
+{
+  "id": 1036,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "45": {
+      "issue": "Câu dịch 'phong thái vương giả tự tin, nhìn quanh thiên hạ hiện rõ mồn một' bị dài dòng và thêm thắt so với gốc '顾盼自雄的王者风姿'.",
+      "suggestion": "vương giả phong thái ngạo thị quần hùng."
+    },
+    "49": {
+      "issue": "Cụm 'ẩn danh mai danh' bị lặp nghĩa từ ẩn danh và mai danh.",
+      "suggestion": "ẩn thế mai danh"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 1120,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Thiếu nghĩa chữ '离仙' (lệ tiên / ly tiên, một dạng tiên kiếm hoặc kiếm quyết), dịch thành 'tiên khí' là sai bản chất.",
+      "suggestion": "hoặc vung Lệ Tiên,"
+    },
+    "18": {
+      "issue": "Lỗi ngắt câu và đại từ: 'thông báo có đạo nhân cầu kiến khi. mình còn cậy...' bị ngắt thành hai câu.",
+      "suggestion": "thông báo có đạo nhân cầu kiến, mình còn cậy khí thế,"
+    },
+    "21": {
+      "issue": "Thừa chữ 'bạn' và lỗi dấu câu.",
+      "suggestion": "“Chỉ cần ngươi rút bỏ kiếm trận, ta biết gì nói nấy, không giấu giếm điều chi.”"
+    },
+    "24": {
+      "issue": "Lỗi ngữ pháp chữ 'bị tiêu ma hình chiếu'",
+      "suggestion": "hoặc là không nói gì cả, hình chiếu dưới Tru Tiên Kiếm Trận bị tiêu ma,"
+    },
+    "27": {
+      "issue": "Từ 'sủng vật' hơi hiện đại, văn võ hiệp thường dùng 'thú cưng' hoặc 'linh sủng'.",
+      "suggestion": "Là linh sủng của Quan Âm,"
+    },
+    "33": {
+      "issue": "Thiếu động từ 'nói' ở vế miêu tả.",
+      "suggestion": "Mạnh Kỳ tựa như thần nhân thay trời hành phạt, cất lời hỏi: “Ma Chủ đánh lên Thiên Đình là vào lúc nào?”"
+    },
+    "38": {
+      "issue": "Lỗi chính tả '现有狰狞'",
+      "suggestion": "lộ vẻ dữ tợn,"
+    },
+    "52": {
+      "issue": "Cụm '勾连的的' bị lặp từ '的', và cụm 'cộng thêm 'Tha Ngã' chiếu rọi kết nối' dịch thừa thãi, lạm dụng cấu trúc.",
+      "suggestion": "Tuy báo thân tịnh thổ của Quan Âm Bồ Tát không phải viên mãn, Bát Bảo Công Đức Trì trong đó không thể tái tạo Pháp Thân, nhưng kết hợp với bóng dáng 'Tha Ngã' có liên kết, có thể giúp Linh Cảm Đại Vương mượn đó trùng sinh."
+    },
+    "57": {
+      "issue": "Từ 'tích niên' (积年) là từ Hán Việt cũ kỹ, giữ lại nghe cứng và lậm văn phong Trung Quốc.",
+      "suggestion": "\"Không hổ là yêu vương lâu năm, cường giả tiệm cận Truyền Thuyết, vậy mà cũng có thể thoát thân.\""
+    },
+    "62": {
+      "issue": "Cụm 'với thứ phong phú này' dịch chưa chuẩn nghĩa của '与这丰厚的家伙对换' (đổi với tên giàu có/nhiều đồ này).",
+      "suggestion": "Nếu không có, vậy thì ném toàn bộ tích lũy bao năm của Linh Cảm Đại Vương cùng cự chùy trước mặt Đông Hải Long Vương, đổi lấy từ tên nhà giàu này!"
+    }
+  }
+}

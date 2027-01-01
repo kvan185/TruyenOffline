@@ -1,0 +1,13 @@
+{
+  "id": 1126,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi đánh máy/ký tự thừa '着' trong bản gốc bị dịch sót hoặc dính vào",
+      "suggestion": "Thay 'xâm nhiễm' bằng 'xâm thực' hoặc giữ nguyên nếu mượt, nhưng 'thấm nhuần' hợp hơn."
+    }
+  }
+}

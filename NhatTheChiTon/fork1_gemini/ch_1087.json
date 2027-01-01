@@ -1,0 +1,21 @@
+{
+  "id": 1087,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "21": {
+      "issue": "Dùng từ 'Ngô' chưa thuần Việt và không khớp với phong cách nhân vật ở ngữ cảnh này.",
+      "suggestion": "\"Tại nơi này, không ai có thể làm tổn thương ta.\""
+    },
+    "42": {
+      "issue": "Thiếu sót dấu câu hoặc ngắt đoạn dính liền ở cuối câu tiếng Việt so với bản gốc.",
+      "suggestion": "Ầm ầm, bốn phía từng tấc vỡ vụn, hư vô lan tràn về phía Sáng Thế Thần Nhân, phối hợp với Tuế Nguyệt Chi Trảm, trong nháy mắt khiến Hư Huyễn Trường Hà cũng phải khựng lại, khiến Sáng Thế Thần Nhân tựa như bị bao phủ bởi tầng tầng xiềng xích."
+    },
+    "52": {
+      "issue": "Câu dịch bị dính liền phần cuối (e rằng đã mất mạng tại chỗ / Cái đầu mới mọc...)",
+      "suggestion": "Nếu không phải Vô Cực Ấn đỡ được một chút, khiến bản thân có cơ hội nghênh phong biến hóa, độn xuất chân linh, e rằng đã mất mạng tại chỗ. Cái đầu mới mọc của Mạnh Kỳ mở mắt, lộ ra vẻ kinh hãi."
+    }
+  }
+}

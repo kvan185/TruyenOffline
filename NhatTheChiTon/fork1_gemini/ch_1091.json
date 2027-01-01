@@ -1,0 +1,17 @@
+{
+  "id": 1091,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "28": {
+      "issue": "Lỗi chính tả từ 'out': '涌了出啦'",
+      "suggestion": "Sửa thành 'tuôn ra' hoặc 'tràn ra' (trong VI bị lọt chữ 'out' thành 'tuôn ra ngoài' hoặc 'suôn ra' - kiểm tra lại từ '出啦' bị dịch thừa chữ 'ra' hoặc gõ sai chính tả 'từ' -> 'ra'). Bản dịch VI: 'tuôn ra' đã chấp nhận được nhưng 'ra ngoài' thừa chữ. Cụ thể lỗi: '涌了出啦' -> 'tuôn ra' là đúng, nhưng trong VI là 'tuôn ra từ啦' hay sao? Xem lại VI: 'tuôn ra' - không có lỗi rõ, nhưng kiểm tra kỹ chữ '出啦' (chū la). Tạm bỏ qua nếu mượt."
+    },
+    "42": {
+      "issue": "Lỗi lặp cụm từ 'thời cơ sớm hơn' do bản gốc lặp (时机若是再早)",
+      "suggestion": "Sửa vế sau thành: 'nếu thời cơ ra tay sớm hơn nữa...'"
+    }
+  }
+}

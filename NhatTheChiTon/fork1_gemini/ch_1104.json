@@ -1,0 +1,17 @@
+{
+  "id": 1104,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "34": {
+      "issue": "Từ 'tự tin có thể hoành áp' lậm cấu trúc Hán",
+      "suggestion": "tự tin có thể áp đảo"
+    },
+    "58": {
+      "issue": "Lỗi chính tả '镇垩压'",
+      "suggestion": "鎮压 (trấn áp)"
+    }
+  }
+}

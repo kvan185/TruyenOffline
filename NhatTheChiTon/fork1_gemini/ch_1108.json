@@ -1,0 +1,29 @@
+{
+  "id": 1108,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Dịch cụm '就孟奇一阵心悸' thiếu động từ gây cụt câu ('khiến Mạnh Kỳ một trận tâm悸')",
+      "suggestion": "chỉ riêng cú đấm trông có vẻ bình thường này đã khiến Mạnh Kỳ một phen tim đập chân run"
+    },
+    "26": {
+      "issue": "Cụm '闪现出道' dịch thành 'lóe lên ra ngoài, ở nơi đó' bị gãy nghĩa và lủng củng",
+      "suggestion": "bước chân lùi lại, đã chớp nhoạt biến mất. Tại nơi đó, hắn không cách nào bắt lấy liên hệ..."
+    },
+    "29": {
+      "issue": "Lọt thuật ngữ 'Thánh Đấu Sĩ' từ truyện tranh Saint Seiya vào tiểu thuyết tiên hiệp",
+      "suggestion": "quanh thân hiện ra vị kim thân Phật trước tòa nhắm mắt ngồi tĩnh tọa"
+    },
+    "34": {
+      "issue": "Dùng từ 'không nhìn thấy' chưa mượt bằng 'vô hình'",
+      "suggestion": "bị từng đôi bàn tay vô hình tóm lấy"
+    },
+    "51": {
+      "issue": "Bản dịch tách '绝刀仙剑' thành 'Tuyệt Đao, Tiên Kiếm' làm sai sót tên bảo vật trong nguyên tác (Tuyệt Đao và Tiên Kiếm là hai món hoặc là tên kép, nhưng ở đây '绝刀仙剑' là chỉ các món bảo vật của Mạnh Kỳ gồm Tuyệt Đao).",
+      "suggestion": "Tuyệt Đao và Tiên Kiếm"
+    }
+  }
+}

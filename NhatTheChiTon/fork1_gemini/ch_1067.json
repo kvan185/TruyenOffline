@@ -1,0 +1,33 @@
+{
+  "id": 1067,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "22": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "23": {
+      "issue": "Câu thoại Tiếng Việt thiếu chủ ngữ hoặc chưa mượt cấu trúc giao tiếp cổ trang.",
+      "suggestion": "“Vãn bối sẽ chuyển lời đến gia sư, tuy nhiên gia sư cũng từng nói, đã có tuyệt thế thần công..."
+    },
+    "29": {
+      "issue": "Thiếu sót dấu ngoặc kép đầu câu và từ ngữ bị cụt cuối câu.",
+      "suggestion": "“呃？”黑甲魔圣常受杀戮之意干扰，表示了不解 -> “Hả?” Hắc Giáp Ma Thánh thường xuyên bị ý niệm sát lục quấy nhiễu, lộ vẻ khó hiểu."
+    },
+    "32": {
+      "issue": "“thắng vượt” lậm QT, sai ngữ pháp.",
+      "suggestion": "tuyệt đối không phải loại tà ma truyền thống chỉ biết dùng sức mạnh"
+    },
+    "37": {
+      "issue": "Dư dấu phẩy và cụm từ bị cụt 'với'.",
+      "suggestion": "Hắn giỏi về chiến đấu và sát lục, thường bị cảm xúc phương diện này chi phối, nên tỏ ra đần độn trong việc phân tích cục diện."
+    },
+    "44": {
+      "issue": "Từ '漂泊' mang sắc thái trôi dạt lang thang, dùng cho lâu thuyền đậu tĩnh lặng trên biển mây là chưa chính xác.",
+      "suggestion": "Trên biển mây, lâu thuyền hoa lệ của Dạ Đế lẳng lặng tĩnh lập / lững lờ trôi, Vân Nguyệt đang báo cáo tin tức thu thập được:"
+    }
+  }
+}

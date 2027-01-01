@@ -1,0 +1,41 @@
+{
+  "id": 1058,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'phần sơn' chưa nhất quán với các đoạn khác ('núi mộ').",
+      "suggestion": "Ngân hà hư ảo, Vương Tư Viễn cùng núi mộ càng thêm hư ảo."
+    },
+    "22": {
+      "issue": "Lỗi lặp từ 'mà' hoặc thiếu sót ('Nó xuyên thấu ngân hà, mà xuyên thấu...').",
+      "suggestion": "Nó xuyên thấu ngân hà, rồi xuyên thấu Vương Tư Viễn cùng núi mộ, sau đó xuyên thấu đại địa, xuyên thấu động thiên, đánh thẳng vào hư vô."
+    },
+    "36": {
+      "issue": "Dùng từ 'phần sơn' thay vì 'núi mộ' như các câu trước.",
+      "suggestion": "Nắm đấm này vừa xuất hiện, ngoại trừ 'Thiên Đạo Quái Vật', tất cả quan tài trên núi mộ đều phát ra tiếng quỷ khóc..."
+    },
+    "38": {
+      "issue": "Lỗi chính tả 'không còn trong phạm vi thần chức' nhưng trước đó viết 'không còn trong phạm vi' -> 'ngoài phạm vi' hoặc 'không nằm trong'. Sai chính tả 'nữa' thành 'nữa' (không, '不再神职范围之内' -> 'không còn nằm trong phạm vi thần chức'). Lỗi 'phần sơn'.",
+      "suggestion": "Mặc dù sức mạnh Truyền Thuyết của Ngài đến từ thần vị Địa Phủ, đến từ thần chức do Chân Linh Đồ sắc phong, một khi rời khỏi Địa Phủ, không còn nằm trong phạm vi thần chức, thực lực sẽ giảm sút đáng kể, nhưng cũng đã rất gần với cấp Truyền Thuyết, dưới một quyền này, vật trên núi mộ không gì có thể cản nổi!"
+    },
+    "45": {
+      "issue": "Cụm 'tình cảnh mỗi món thần binh đều trấn压' dịch thoát ý nhưng chưa mượt, nguyên tác '各有神兵镇压的情况下' nghĩa là 'Trong trường hợp có thần binh trấn áp riêng'",
+      "suggestion": "Khi mỗi món đều có thần binh trấn áp,"
+    },
+    "46": {
+      "issue": "Dùng ký tự Trung Quốc '著' trong từ '穿透著'",
+      "suggestion": "xuyên thấu đại trận mờ mịt"
+    },
+    "47": {
+      "issue": "Dùng ký tự Trung Quốc '著' trong từ '束缚著'",
+      "suggestion": "tiếp tục trói buộc \"Quỷ Thần Chân Linh Đồ\","
+    },
+    "48": {
+      "issue": "Dùng ký tự Trung Quốc '著' trong từ '挪移著'",
+      "suggestion": "chậm chạp nhưng kiên định di chuyển về phía Thái Cổ Trấn Hồn Quan,"
+    }
+  }
+}

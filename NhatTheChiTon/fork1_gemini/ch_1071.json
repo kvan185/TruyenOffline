@@ -1,0 +1,21 @@
+{
+  "id": 1071,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "36": {
+      "issue": "Lỗi chính tả dấu chấm giữa câu ('xung quanh đã hóa thành tro bụi, không còn dấu vết.').",
+      "suggestion": "xung quanh đã hóa thành tro bụi, không còn dấu vết."
+    },
+    "47": {
+      "issue": "Câu tiếng Việt lủng củng do lặp cụm từ 'đã chứng đắc Đạo Quả đã ra tay'.",
+      "suggestion": "Đúng vậy, Phật Tổ chứng đắc Đạo Quả đã ra tay."
+    },
+    "54": {
+      "issue": "Vế 'cùng các vị Phật Đà, Bồ Tát thiết lập Vạn Phật Đại Trận' chưa mượt và hơi dài dòng.",
+      "suggestion": "Yêu Thánh đánh lên Linh Sơn rất đột ngột, cộng thêm sự phản bội của Khổng Tước Đại Minh Vương cùng các thế lực Phật môn quy thuận Yêu tộc, khiến nơi này nhanh chóng suy sụp. Lúc này, A Nan và Ca Diếp lâm nguy nhận lệnh, chủ trì đại kết giới của Ta Bà Tịnh Thổ, tranh thủ thời gian cho các Tịnh Thổ khác đến viện trợ và giúp chư vị Phật Đà, Bồ Tát thiết lập Vạn Phật Đại Trận. Cùng lúc đó, A Di Đà Phật ở Tây Phương Cực Lạc Thế Giới và Cổ Phật ở Bồ Đề Tịnh Thổ đã truyền ý niệm, sắp sửa ra tay."
+    }
+  }
+}

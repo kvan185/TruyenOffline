@@ -1,0 +1,45 @@
+{
+  "id": 1062,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'hình như một loại bảo mệnh chi pháp khác biệt' dịch từ '形如另类的保命之法' chưa mượt, cấu trúc Hán Việt nặng.",
+      "suggestion": "giống như một loại bảo mệnh chi pháp đặc biệt"
+    },
+    "10": {
+      "issue": "Câu bị cụt đuôi ở cuối 'khiến người ta càng thêm...'",
+      "suggestion": "khiến người ta càng thêm khó lòng phán đoán"
+    },
+    "12": {
+      "issue": "Từ 'Vương Tư' bị thiếu chữ 'Viễn' so với nguyên tác 王思远.",
+      "suggestion": "Vương Tư Viễn"
+    },
+    "15": {
+      "issue": "Dùng từ '粘走' dịch là 'dính đi' nghe chưa chuẩn văn phong võ hiệp, nên dùng 'dính lấy' hoặc 'cuốn đi'.",
+      "suggestion": "khiến mọi nhân quả đều bị cuốn đi"
+    },
+    "21": {
+      "issue": "Thành ngữ '投桃报李' dịch thành 'ném đào báo lý' là dịch sát nghĩa đen, văn phong tiên hiệp thường dùng 'ném đào trả lý' hoặc 'có qua có lại'.",
+      "suggestion": "có qua có lại"
+    },
+    "23": {
+      "issue": "Cụm 'lấy cái chết làm bàn cờ' chưa thoát nghĩa của '以死布局' (bố cục bằng cái chết / dùng cái chết để bày cục).",
+      "suggestion": "dùng cái chết để bày cục"
+    },
+    "29": {
+      "issue": "Từ '攥取' dịch là '攥取' (trạn thủ - nắm lấy/vơ vét) mà dịch thành '攥取' nguyên gốc hoặc 'đoạt lấy' thì '攥' tương đương với vơ vét/thu vén.",
+      "suggestion": "thu vén lợi ích cực lớn"
+    },
+    "34": {
+      "issue": "Cụm 'không厌其烦' nghĩa là 'không thấy phiền phức/kiên nhẫn giải thích', dịch là 'không ngại phiền phức' nhưng thêm 'Vì một đao giúp đỡ của Mạnh Kỳ' (因为……之助) nên dịch thoát ý hơn.",
+      "suggestion": "Vì có một đao giúp sức của Mạnh Kỳ, Vương Tư Viễn không chút phiền lòng, phân tích lại mọi chuyện từ đầu đến cuối"
+    },
+    "41": {
+      "issue": "Lỗi chính tả 'Chỉ得'",
+      "suggestion": "Chỉ có"
+    }
+  }
+}

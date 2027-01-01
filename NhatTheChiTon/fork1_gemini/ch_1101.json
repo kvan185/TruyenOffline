@@ -1,0 +1,21 @@
+{
+  "id": 1101,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "17": {
+      "issue": "Dịch chưa thoát nghĩa chữ 'Phạt' trong '宝筏' (bè báu), '宝筏' là chiếc bè lớn giúp người ta vượt qua khổ hải (độ thế), ở đây dịch là 'Phạt' (cái bè tre/gỗ nhỏ hoặc phạt đền) là sai nghĩa hoàn toàn.",
+      "suggestion": "Độ Thế Bảo Phạt -> Độ Thế Bảo Phạt / Bè Báu Độ Thế"
+    },
+    "22": {
+      "issue": "Dịch sai chữ 'Phạt' trong '渡世宝筏' thành 'Phạt'.",
+      "suggestion": "Độ Thế Bảo Phạt -> Độ Thế Bảo Phạt / Bè Báu Độ Thế"
+    },
+    "40": {
+      "issue": "Cụm 'có gì phân phó' hơi cứng nhắc, lậm cấu trúc Hán ngữ.",
+      "suggestion": "Sư phụ có dặn dò gì ạ?"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1100,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "34": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'nữ thư ký' bị gõ sai thành 'nữ thư sử'.",
+      "suggestion": "với nữ thư ký"
+    },
+    "52": {
+      "issue": "Lỗi chính tả 'nếu sợ赌' và 'Bách Hối Viên' (Cần check kỹ tên riêng, nhưng từ '赌' trong bản dịch viết sai thành '赌' thay vì 'đổ/tắc đường', và '百汇园' nên là Bách Hối Viên)",
+      "suggestion": "Nếu sợ tắc đường, trên sân thượng có trực thăng, chỉ là cạnh Bách Hối Viên không có chỗ đỗ."
+    },
+    "53": {
+      "issue": "Lỗi chính tả 'nữ秘史' (bí sử) dịch sót chữ Hán hoặc gõ nhầm.",
+      "suggestion": "Mạnh Tiểu Kỳ lúc này mới có chút tự giác, sau đó nhìn thấy nữ thư ký mở một cánh cửa..."
+    },
+    "80": {
+      "issue": "Tên riêng '蔡杨' (Thái Dương) ở đây là tên người, nhưng dịch thành 'Thái Dương' dễ bị hiểu nhầm thành mặt trời hoặc tước hiệu. Tuy nhiên nếu đây là tên nhân vật đã định thì kiểm tra lại âm Hán Việt của 蔡 (Thái/Sái). Ở đây 蔡楊 thường phiên là Thái Dương hoặc Sái Dương, nhưng xét ngữ cảnh tên người Trung Quốc, 蔡 thường là Thái.",
+      "suggestion": "Giữ nguyên Thái Dương nếu đúng từ điển."
+    }
+  }
+}

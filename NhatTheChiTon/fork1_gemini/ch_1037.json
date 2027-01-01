@@ -1,0 +1,17 @@
+{
+  "id": 1037,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "48": {
+      "issue": "Cụm 'thần thái bay bổng' lậm cấu trúc Hán (神采飞扬).",
+      "suggestion": "đôi mắt từng vô cùng rạng rỡ, nay lại đờ đẫn như cá chết"
+    },
+    "49": {
+      "issue": "Thứ tự từ 'đỉnh phong Thiên Tiên' ngược với văn phong kiếm hiệp thông thường.",
+      "suggestion": "Trác Triều Sinh ở cảnh giới Thiên Tiên đỉnh phong"
+    }
+  }
+}

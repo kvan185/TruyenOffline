@@ -1,0 +1,33 @@
+{
+  "id": 1056,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Cụm từ \"刚架通真实与虚幻之间桥梁的法身\" dịch thành \"Pháp Thân vừa mới bắc cầu giữa thực và ảo\" hơi lủng củng và thô.",
+      "suggestion": "Pháp Thân vừa mới dựng nên nhịp cầu giữa thực và ảo"
+    },
+    "19": {
+      "issue": "Thành ngữ \"一诺千金\" dịch là \"một lời cửu đỉnh\" là sai nghĩa và pha tạp số từ (một lời / chín đỉnh). Phải là nhất ngôn cửu đỉnh hoặc một lời đáng giá ngàn vàng.",
+      "suggestion": "Tô Mạnh ta xưa nay một lời ngàn vàng"
+    },
+    "30": {
+      "issue": "Cụm \"tích hợp phần lớn thần thoại truyền thuyết liên quan vào hệ thống của chính mình, cho nên mới có Thập Điện Quỷ Đế...\" đoạn cuối bị cụt (\"hệ thống của chính mình, cho nên...\" -> \"hệ thống của mình, vì thế...\")",
+      "suggestion": "hệ thống của riêng mình, thế nên mới có Thập Điện Quỷ Đế"
+    },
+    "41": {
+      "issue": "Ngụm từ 'ngũ quan thanh tú' là văn phong hiện đại/ngôn tình phổ thông, kiếm hiệp/tiên hiệp thường dùng 'ngũ quan thanh tú' hoặc 'khuôn mặt thanh tú' nhưng '清朗' dịch là 'thanh lãng' hoặc 'khoáng đạt, sáng sủa' sẽ hợp chất cổ phong hơn, tuy nhiên tạm chấp nhận được. Tuy nhiên 'râu đen tiêu sái' nghe hơi lủng củng.",
+      "suggestion": "Một vị nam tử trung niên ngũ quan thanh tú, râu đen phiêu dật m..."
+    },
+    "43": {
+      "issue": "Cụm 'Thiên Tiên trong tầm mắt' hơi lạm dụng cấu trúc Hán Việt, nghe cứng.",
+      "suggestion": "Đại trưởng lão lại sắp bước vào cảnh giới Thiên Tiên, bất cứ lúc nào cũng có thể đột phá."
+    },
+    "46": {
+      "issue": "Từ 'theo đuổi' không phù hợp trong ngữ cảnh thần phục, trung thành với gia chủ.",
+      "suggestion": "các mạch chúng ta vốn đều một lòng trung thành đi theo, nhưng hắn quá điên rồi..."
+    }
+  }
+}

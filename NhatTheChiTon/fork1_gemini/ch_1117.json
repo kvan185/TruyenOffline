@@ -1,0 +1,29 @@
+{
+  "id": 1117,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Ký tự lạ '京吅城' trong bản Trung không được xử lý hoặc bị lỗi gõ.",
+      "suggestion": "Sửa thành kinh thành cho mượt."
+    },
+    "17": {
+      "issue": "Lỗi đánh máy '著' trong từ 'hướng著'.",
+      "suggestion": "Sửa thành hướng về."
+    },
+    "21": {
+      "issue": "Ký tự lỗi '冇' trong bản Trung.",
+      "suggestion": "Sửa thành cuồng loạn."
+    },
+    "31": {
+      "issue": "Dịch nhầm '东皇' thành 'Đông Hải'.",
+      "suggestion": "Sửa thành 'Đông Hoàng'."
+    },
+    "32": {
+      "issue": "Ký tự lỗi '体吅内' trong bản Trung.",
+      "suggestion": "Sửa thành trong cơ thể."
+    }
+  }
+}

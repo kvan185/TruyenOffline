@@ -1,0 +1,21 @@
+{
+  "id": 1078,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Tên nhân vật '覆海王' ở đây bị dịch nhầm thành 'Phúc Hải Vương', cần sửa lại cho đúng với từ điển võ hiệp chuẩn.",
+      "suggestion": "Đổi 'Phúc Hải Vương' thành 'Phủ Hải Vương'."
+    },
+    "31": {
+      "issue": "Tên nhân vật '覆海王' bị dịch nhầm thành 'Phúc Hải Vương'.",
+      "suggestion": "Đổi 'Phúc Hải Vương' thành 'Phủ Hải Vương'."
+    },
+    "42": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

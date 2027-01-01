@@ -1,0 +1,13 @@
+{
+  "id": 1057,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "59": {
+      "issue": "Lỗi dùng từ Hán Việt/đại từ trong tiếng Việt: 'đầy' hoặc 'lấp đầy' thay vì dùng chữ Hán Việt 'thừa trướng' hoặc 'trước đây'",
+      "suggestion": "điên cuồng lấp đầy nơi này"
+    }
+  }
+}

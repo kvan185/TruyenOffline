@@ -1,0 +1,21 @@
+{
+  "id": 1061,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Chữ 'chưa kịp thành hình' bị dịch nhầm thành 'chưa kịp sao trời' do lỗi gốc tiếng Trung '尚未星辰的雷霆' (lỗi đánh máy chữ 成形 thành 星辰).",
+      "suggestion": "chưa kịp thành hình"
+    },
+    "46": {
+      "issue": "Cụm '五指连通' dịch thành 'năm ngón tay... kết thành' là thoát ý chưa chuẩn sát nghĩa cơ bản (liên thông/duỗi thẳng).",
+      "suggestion": "Năm ngón tay của bàn tay khổng lồ nghi là Phục Hoàng duỗi thẳng, tạo thành một đạo thủ ấn quỷ dị"
+    },
+    "62": {
+      "issue": "Thiếu chữ 'môn' ở cuối câu so với bản gốc '道门'.",
+      "suggestion": "giống như Đạo môn sau loạn Ma Phật vậy."
+    }
+  }
+}

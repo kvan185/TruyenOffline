@@ -1,0 +1,33 @@
+{
+  "id": 1088,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "26": {
+      "issue": "Cụm 'Nguyên Thủy chiếu rọi' dùng từ 'chiếu rọi' chưa mượt mà trong ngữ cảnh danh tính hoặc thực thể thần thoại.",
+      "suggestion": "phân thân Nguyên Thủy"
+    },
+    "28": {
+      "issue": "Từ 'chiếu rọi' lặp lại và không chuẩn nghĩa Hán-Việt cho 投影 (ảnh tượng/hình chiếu).",
+      "suggestion": "hình chiếu Nguyên Thủy"
+    },
+    "29": {
+      "issue": "Dùng 'chiếu rọi' chưa sát nghĩa với bản gốc và văn phong chung.",
+      "suggestion": "hình chiếu Nguyên Thủy"
+    },
+    "32": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Cụm '彻底宇宙本质' dịch thành 'Bản chất hoàn toàn của vũ trụ' bị lủng củng và sai cấu trúc.",
+      "suggestion": "Bản chất triệt để của vũ trụ"
+    },
+    "41": {
+      "issue": "Cụm '將身一跃' dịch là 'thân hình khẽ động' chưa thể hiện hết động tác nhảy phắt đi, hơi nhẹ nhàng so với bản gốc.",
+      "suggestion": "vung mình nhảy lên"
+    }
+  }
+}

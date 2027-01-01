@@ -1,0 +1,33 @@
+{
+  "id": 1068,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "35": {
+      "issue": "Chấm câu sai giữa câu: 'phăng phắc, một mảnh an tĩnh.'",
+      "suggestion": "phăng phắc, một mảnh an tĩnh."
+    },
+    "48": {
+      "issue": "Dịch cụm từ 'tro bụi đầy mặt' không mượt và sai sắc thái với từ '灰头土脸' (đầu bù mặt nhọ, nhếch nhác do bám bụi đất sau tai nạn).",
+      "suggestion": "nhếch nhác, mặt mày lem luốc"
+    },
+    "52": {
+      "issue": "Dịch từ '实物' thành 'thực vật' là sai nghĩa (thực vật là cây cỏ, ở đây là vật thật).",
+      "suggestion": "vật thật"
+    },
+    "68": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "76": {
+      "issue": "Lỗi chính tả '正面' dịch thành 'dưỡng mặt' hoặc sai từ trong cụm '这正面这次的编号...' (đáng lẽ là '这 membời/chứng tỏ').",
+      "suggestion": "điều này chứng tỏ"
+    },
+    "79": {
+      "issue": "Cụm '但胆子太不好意思' bị sót nghĩa hoặc dịch cứng, nguyên văn là 'nhưng gan quá nhỏ, cảm thấy ngại ngùng/không dám'.",
+      "suggestion": "nhưng gan nhỏ nên thấy ngại"
+    }
+  }
+}

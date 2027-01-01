@@ -1,0 +1,21 @@
+{
+  "id": 1039,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "33": {
+      "issue": "Thiếu từ 'hủy hoại' hoặc tương đương ở cụm 'bị, mất đi linh tính'.",
+      "suggestion": "nó phần lớn sẽ bị hủy, mất đi linh tính, biến thành đống sắt vụn."
+    },
+    "40": {
+      "issue": "Cụm 'Không cửa!' là dịch thô kiểu Trung Quốc từ '没门！', tiếng Việt thông dụng nên dùng 'Nằm mơ!' hoặc 'Đừng hòng!'",
+      "suggestion": "Muốn chạy? Đừng hòng! Hắn hừ lạnh một tiếng..."
+    },
+    "43": {
+      "issue": "Câu 'lặng lẽ đứng đó' nhưng chủ ngữ trước đó là 'mảnh vỡ của một tấm gương cổ xưa' gây hiểu nhầm vật vô tri biết đứng, tiếng Trung gốc ý chỉ Mạnh Kỳ đứng đó.",
+      "suggestion": "Hắn không hề bỏ chạy, một tay nắm lấy Trác Triều Sinh, tay kia xòe ra, trong lòng bàn tay cầm mảnh vỡ của một tấm gương cổ xưa, đen kịt không chút ánh sáng, lặng lẽ đứng đó, tựa như đang tĩnh tâm tụng niệm kinh văn."
+    }
+  }
+}

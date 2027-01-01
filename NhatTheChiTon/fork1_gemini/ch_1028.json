@@ -1,0 +1,45 @@
+{
+  "id": 1028,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm 'chư vị Thiên Hoàng Cửu Hoa' thay vì Cửu Hoa Đế Quân, sai xưng hô 'Học sinh' thay vì thư sinh.",
+      "suggestion": "Nhưng người lại nói rằng Cửu Hoa Đế Quân cưỡi mây hạ xuống, cho rằng quái vật này là thần thú canh cổng của mình, đã lẻn vào hạ giới, còn xin các vị giơ cao đánh khẽ, cho phép hắn mang về động phủ, nghiêm khắc quản giáo… Thư sinh mặt khô vàng, giả bộ dáng vẻ, “Thôi được, muốn biết chuyện sau ra sao, hãy nghe hồi sau phân giải.”"
+    },
+    "9": {
+      "issue": "Dịch 'bờ kè bị sông ngập phá' lậm cấu trúc, 'hòa thành' viết sai chính tả thành 'hoà thành'.",
+      "suggestion": "Tìm kiếm một lúc, Mạnh Kỳ bất ngờ phát hiện bờ kè phía trước bị nước sông phá vỡ, sóng trắng đập vỡ cửa nước, tràn vào một thành phố, cuốn trôi bao dân chúng, biến phồn hoa trần thế thành vùng nước, khắp nơi đều là bi kịch gia đình tan vỡ, kẻ mất cha, vợ mất chồng, mẹ mất con. Cha mất con, vợ mất chồng, con mất mẹ, không khí bi thương tuyệt vọng ngưng kết thành “đám mây đen”."
+    },
+    "13": {
+      "issue": "Câu cụt lủn ở vế cuối do tách dấu chấm sai.",
+      "suggestion": "Lũ ngày càng dữ dội, sóng trào liên tiếp, nữ tử dần không thể chống đỡ, thân thể trở nên nặng nề, lạnh buốt từng cơn, sắp kéo theo chậu gỗ chìm xuống, khiến nó lật úp."
+    },
+    "14": {
+      "issue": "Dịch 'Nắm chặt răng' thành 'Nắm chặt răng', văn phong chưa mượt.",
+      "suggestion": "Cắn chặt răng, nữ tử dùng sức đẩy chậu gỗ ra xa, mang theo ánh mắt lưu luyến không rời bị dòng lũ nuốt chửng, trong đầu chỉ có một ý niệm, hy vọng cường giả Ngoại Cảnh trên không cao sớm cứu được đứa trẻ nhà mình."
+    },
+    "17": {
+      "issue": "Lỗi chính tả 'ngũ kỷ chi khí' (lẽ ra là ngũ hành hoặc戊己 - mậu kỷ).",
+      "suggestion": "Nắm đấm hấp thu Mậu Kỷ chi khí, ngày càng lớn, đánh mạnh vào đê bờ, cắt đứt một phần dòng lũ đang cuồn cuộn."
+    },
+    "22": {
+      "issue": "Dịch 'con rồng hào' là sai nghĩa (蛟龙 là Giao Long).",
+      "suggestion": "Hóa ra là một con đại yêu làm mưa làm gió! Mạnh Kỳ trong lòng chợt hiểu ra, tay trái vung lên, tay áo mở rộng, thiên địa lập tức u ám, những người dân lâm nạn lần lượt bay lên, rơi vào trong tay áo, nơi lũ lụt ngập chìm không sót lại gì, chỉ còn trơ lại con Giao Long."
+    },
+    "38": {
+      "issue": "Câu bị ngắt quãng vô lý 'đưa về tự. Nghiêm khắc quản giáo'.",
+      "suggestion": "Xin thí chủ giao nó cho bần tăng, đưa về tự nghiêm khắc quản giáo, khiến nó không dám làm càn làm bậy nữa."
+    },
+    "65": {
+      "issue": "Dịch sai nghĩa cụm '大智圣僧请施主回寒蝉寺一叙' thành 'Đại trí Thánh Tăng kính mời vị thượng đế...'. '施主' là thí chủ, không phải thượng đế.",
+      "suggestion": "“Đại Trí Thánh Tăng mời thí chủ về Hàn Thiền Tự một chuyến.”"
+    },
+    "66": {
+      "issue": "Lỗi chính tả 'mở phải tay' và 'trong lòng tay'.",
+      "suggestion": "Sáu vị Bồ Tát và La Hán mỗi người giơ tay phải lên, trong lòng bàn tay..."
+    }
+  }
+}

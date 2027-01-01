@@ -1,0 +1,41 @@
+{
+  "id": 1115,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "19": {
+      "issue": "Lỗi chính tả 'quả垩然'",
+      "suggestion": "quả nhiên"
+    },
+    "32": {
+      "issue": "Lỗi chính tả 'quả垩然'",
+      "suggestion": "quả nhiên"
+    },
+    "39": {
+      "issue": "Từ 'quyến luyến' không phù hợp với ngữ cảnh '眷者' (người được chiếu cố/sủng ái)",
+      "suggestion": "người được Thiên Tôn chiếu cố"
+    },
+    "51": {
+      "issue": "Lỗi OCR có ký tự lạ '京垩城外'",
+      "suggestion": "Ngoài Kinh thành,"
+    },
+    "52": {
+      "issue": "Dùng từ 'đồng bản' không tự nhiên bằng 'đồng tiền'",
+      "suggestion": "trong tay gõ đồng tiền,"
+    },
+    "60": {
+      "issue": "Lỗi OCR có ký tự lạ '长垩老果垩然'",
+      "suggestion": "Trưởng lão Hộ Quốc Quan quả nhiên"
+    },
+    "65": {
+      "issue": "Lỗi OCR có ký tự lạ '果垩然'",
+      "suggestion": "Quả nhiên"
+    },
+    "66": {
+      "issue": "Lỗi OCR có ký tự lạ 'chính_中垩央'",
+      "suggestion": "chính giữa"
+    }
+  }
+}

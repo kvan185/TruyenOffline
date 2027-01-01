@@ -1,0 +1,37 @@
+{
+  "id": 1110,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "18": {
+      "issue": "Dịch nhầm từ '冇'",
+      "suggestion": "Thật sao? Giao cảm với Chân Võ Đại Đế, chẳng phải đó là thiên chi kiêu tử ngàn năm mới xuất hiện một người sao?"
+    },
+    "19": {
+      "issue": "Lọt ký tự lạ '吅'",
+      "suggestion": "chưa kịp thống nhất thiên hạ đã anh niên tảo thế."
+    },
+    "20": {
+      "issue": "Dịch cứng cấu trúc và lỗi chính tả 'hoành hành ngoài hải ngoại'",
+      "suggestion": "“Nay kẻ đang hoành hành ngoài biển khơi kia dường như cũng ở cấp bậc Ngũ Phương Ngũ Đế, đáng tiếc quan phủ và đạo quán phong tỏa tin tức, khó mà biết được……”"
+    },
+    "24": {
+      "issue": "Dịch không đồng nhất thuật ngữ '失眷人' (trước đó dịch là 'người mất quyền năng', đoạn này lại dịch thành 'kẻ mất quyến thuộc')",
+      "suggestion": "chỉ mạnh hơn “người mất quyền năng” mà thôi."
+    },
+    "27": {
+      "issue": "Dịch không đồng nhất '失眷人' (ở đây lại dịch là 'kẻ mất quyến thuộc')",
+      "suggestion": "Hừ, con của hai người mất quyền năng thì có thành tựu gì chứ?"
+    },
+    "34": {
+      "issue": "Lọt ký tự lạ '吅' trong 'Kim Đồng Ngọc Nữ'",
+      "suggestion": "“Vì nước chọn tài, thỉnh thần chính lễ, Hoàng Thiên ở trên, Hậu Thổ cùng giám…”"
+    },
+    "45": {
+      "issue": "Lỗi chính tả '冇但'",
+      "suggestion": "nhưng"
+    }
+  }
+}

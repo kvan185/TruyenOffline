@@ -1,0 +1,17 @@
+{
+  "id": 1116,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "53": {
+      "issue": "Lỗi chính tả từ '待': '待回身救援' nghĩa là 'đợi quay người cứu viện', bản dịch viết 'Hứa Tĩnh Hư muốn quay lại...' nên dùng chữ 'toan' hoặc 'muốn' thay vì chữ 'đợi'.",
+      "suggestion": "Hứa Tĩnh Hư toan quay lại cứu viện"
+    },
+    "68": {
+      "issue": "Dịch sót ý chữ '言' (nói): '东皇言不惜一切代价' là Đông Hoàng nói không tiếc mọi giá, bản dịch viết 'mệnh lệnh' là thêm thắt ngoài văn bản.",
+      "suggestion": "\"Đã Đông Hoàng đã nói không tiếc mọi giá, vậy thì cứ làm như thế đi.\""
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1086,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'hạt sen Hỗn Độn Thanh' chưa thuận",
+      "suggestion": "hạt sen Hỗn Độn Thanh nên đổi thành hạt sen Thanh Liên Hỗn Độn hoặc giữ theo phong cách trước đó."
+    },
+    "13": {
+      "issue": "Lỗi đánh máy 'che đậy thiên cơ và sự dò xét.'",
+      "suggestion": "che đậy thiên cơ và sự dò xét,"
+    },
+    "15": {
+      "issue": "Dùng từ 'tựa như từng vòng xoáy cổ xưa đáng sợ, thông tới...' lạm dụng từ Hán Việt",
+      "suggestion": "tựa như từng dòng xoáy cổ xưa đáng sợ, thông đến..."
+    },
+    "16": {
+      "issue": "Cụm '疯狂漩涡' dịch thành 'xoáy điên cuồng' chưa chuẩn động từ",
+      "suggestion": "xoay cuồng điên cuồng"
+    },
+    "24": {
+      "issue": "Lỗi chính tả 'cổ tỉnh'",
+      "suggestion": "giếng cổ"
+    },
+    "26": {
+      "issue": "Lỗi chính tả 'cổ tỉnh'",
+      "suggestion": "giếng cổ"
+    },
+    "33": {
+      "issue": "Lỗi chính tả 'cổ tỉnh'",
+      "suggestion": "giếng cổ"
+    },
+    "50": {
+      "issue": "Cụm 'Nguyên Thủy ác niệm' bị dịch thành 'Nguyên Thủy ác niệm một mặt' rồi đảo lộn cấu trúc thành 'Nguyên Thủy ác niệm一面投影', đọc rất lủng củng.",
+      "suggestion": "Lý giải: 元始恶念一面投影的“旧日宇宙” -> 'Cựu Nhật Vũ Trụ' do một mặt ác niệm của Nguyên Thủy hình chiếu thành?"
+    },
+    "51": {
+      "issue": "Cụm '让自...分别到...' ở đây ý chỉ bảo Mạnh Kỳ và các đệ tử khác, dùng 'mình và những người khác' gây mơ hồ về đại từ nhân xưng.",
+      "suggestion": "Lý giải: 让让自己等人分别到... -> để hắn và mọi người lần lượt đến..."
+    }
+  }
+}

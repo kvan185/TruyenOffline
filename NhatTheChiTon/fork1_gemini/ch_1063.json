@@ -1,0 +1,33 @@
+{
+  "id": 1063,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Câu văn quá dài và lạm dụng dấu phẩy, dịch thoáng đoạn '以求最大程度真实' thành 'để đạt được sự chân thực tối đa' chưa làm rõ nghĩa ẩn dụ trong ngữ cảnh tu tiên/cơ cấu thế giới.",
+      "suggestion": "E rằng nàng sẽ hy sinh cả mạch ẩn và các động thiên khác để che đậy thật hoàn hảo, không để Phong Đô Đại Đế và cái gọi là 'Thiên Đạo' nghi ngờ dù chỉ một chút."
+    },
+    "12": {
+      "issue": "Cụm 'nàng ánh mắt sâu xa' sai ngữ pháp tiếng Việt (thiếu quan hệ từ hoặc đảo cấu trúc).",
+      "suggestion": "nàng có ánh mắt sâu xa, tâm tư khó lường, bố cục tinh diệu..."
+    },
+    "19": {
+      "issue": "Dùng từ 'bản thân' chưa chuẩn ngôi xưng trong độc thoại nội tâm của nhân vật.",
+      "suggestion": "Mối quan hệ giữa Tiểu Tang và Vô Sinh Lão Mẫu cũng gần như mối quan hệ giữa mình và Ma Phật... còn Vô Sinh Lão Mẫu chỉ là tự mình nhảy ra khỏi dòng sông thời gian, chìm vào trong hỗn độn. Nếu chuyện mình tìm kiếm Hỗn Độn Thanh Liên Tử bị lộ..."
+    },
+    "20": {
+      "issue": "Dùng từ 'bản thân' ở đầu câu chưa mượt, lạc tông giọng văn.",
+      "suggestion": "Cho nên, đây là một việc rủi ro cực cao, ta buộc phải chuẩn bị tâm lý sẵn sàng cho khả năng vẫn lạc, mà trước đó, những việc cần hoàn thành tốt nhất nên làm xong..."
+    },
+    "40": {
+      "issue": "Cụm 'trong vô tri vô giác' là lối dịch sát nghĩa đen tiếng Trung, văn phong tiếng Việt nghe cứng và kỳ quặc.",
+      "suggestion": "Lục Đại Tiên Sinh vậy mà lại vô thanh vô tức đột phá."
+    },
+    "45": {
+      "issue": "Cụm 'làm cho môn phái không thể yên ổn' dịch từ '派不聊生' (bái bất liêu sinh), từ 'bái' ở đây chơi chữ từ 'dân bất liêu sinh' chỉ các môn phái/thế lực chứ không hẳn là môn phái, và vế sau dịch hơi lỏng.",
+      "suggestion": "dường như bị chuyện Nam Hoang làm cho các phái gà nhà không yên, không có tà ma nào đáng sợ hơn thế nữa."
+    }
+  }
+}

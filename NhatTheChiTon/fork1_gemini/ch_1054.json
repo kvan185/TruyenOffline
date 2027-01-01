@@ -1,0 +1,13 @@
+{
+  "id": 1054,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "43": {
+      "issue": "Lỗi chính tả '判官之辈', bản gốc là 判官之笔 (bút phán quan).",
+      "suggestion": "Đổi 'bút phán quan' thành 'bút của phán quan'."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1124,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "22": {
+      "issue": "Dùng từ 'đảo lưu' chưa thuần Việt trong văn cảnh này.",
+      "suggestion": "Thật sự là thời gian đảo ngược!"
+    },
+    "23": {
+      "issue": "Lỗi đánh máy 'đã giao chú' hoặc sai từ tiếng Trung '交出了', đồng thời 'đảo lưu' chưa mượt.",
+      "suggestion": "Sự giao thủ của mấy vị Bỉ Ngạn giả ở Cửu Trọng Thiên đã tạo ra thời gian đảo ngược ảnh hưởng đến toàn bộ bốn đại bộ châu và tất cả đại dương của thế giới Tây Du, thậm chí cả Chân Thực Giới cũng có thể bị ảnh hưởng!"
+    },
+    "25": {
+      "issue": "Cụm 'mỗ ngột' hoặc lỗi tiếng Trung sót lại '冇有一', cần Việt hóa rõ nghĩa.",
+      "suggestion": "Thất Sát Bia là tuyệt thế chí bảo thuộc hệ thời gian, tuy không phải cấp Bỉ Ngạn, nhưng cũng có thể khiến người ta quay về quá khứ, đối mặt với thời gian đảo ngược mà có một mức độ chống cự nhất định, lại thêm bản thân hắn sở hữu đặc trưng Bỉ Ngạn, không có quá khứ và tương lai..."
+    },
+    "36": {
+      "issue": "Dính chữ Hán phồn thể '著' trong từ '昭示著'.",
+      "suggestion": "Một \"tinh thần\" tương ứng với một vị Tinh Quan, mỗi một giọt \"nước mưa\" đều báo hiệu sự ngã xuống của một vị cường giả."
+    },
+    "49": {
+      "issue": "Thiếu chữ 'nó' sau từ 'làm cho'",
+      "suggestion": "Nó khiến cho người ta trở nên vô cùng quen thuộc, dường như đã từng gặp qua."
+    },
+    "59": {
+      "issue": "Lỗi chính tả dấu ngoặc trong từ 'hộ tống著'",
+      "suggestion": "hộ tống chở"
+    },
+    "67": {
+      "issue": "Dính chữ Hán '冇' vào bản dịch",
+      "suggestion": "hoàn toàn không phát giác ra \"lịch sử đã thay đổi đôi chút\"."
+    },
+    "76": {
+      "issue": "Dính chữ Hán '吅' vào từ 'đạo'",
+      "suggestion": "cũng từng nói với bản vương một câu tráng kiện như xưa."
+    },
+    "82": {
+      "issue": "Lỗi lặp từ 'đều là, đều là'.",
+      "suggestion": "Mà những kẻ có thể quay về quá khứ đều là, đều là..."
+    }
+  }
+}

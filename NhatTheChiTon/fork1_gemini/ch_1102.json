@@ -1,0 +1,21 @@
+{
+  "id": 1102,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "57": {
+      "issue": "Dùng từ 'trên'/'dưới' sẽ thuận tai hơn bản dịch Hán Việt 'tiền âm hậu âm'",
+      "suggestion": "tiền âm hậu âm chìm xuống, diễn dịch Cửu U -> bộ phận sinh dục trước sau trầm xuống, diễn dịch Cửu U"
+    },
+    "59": {
+      "issue": "Câu văn quá dài và lủng củng ở đoạn cuối do ôm đồm cấu trúc Hán",
+      "suggestion": "hướng về phía tập hợp vô số quả cầu ánh sáng đang diễn biến từ vũ trụ hóa thân mà tụ lại... -> hướng về phía khối tụ hợp gồm vô số quả cầu ánh sáng do vũ trụ hóa thân diễn hóa..."
+    },
+    "68": {
+      "issue": "Cụm 'đạo lý chính' nghe rất cứng và lậm convert",
+      "suggestion": "mới là đạo lý chính -> mới là chính sự"
+    }
+  }
+}

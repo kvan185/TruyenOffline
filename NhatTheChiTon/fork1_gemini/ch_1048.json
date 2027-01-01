@@ -1,0 +1,21 @@
+{
+  "id": 1048,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "23": {
+      "issue": "Sai giới tính hoặc từ Hán Việt: di cô nghĩa là cháu gái đời sau của vua chúa hoặc con gái mồ côi, ở đây Hàn Quảng là nam nhi (di cô -> di cô/di du/hậu duệ).",
+      "suggestion": "Tư Mã Thạch hoàn toàn không ngờ tới đáp án này, hồi lâu sau mới nói: “Ma Sư là hậu duệ tiền triều, vậy mà không nhân cơ hội này lật đổ Đại Tấn sao?”"
+    },
+    "68": {
+      "issue": "Dùng từ 'đón lấy' không mượt trong ngữ cảnh học trò chạy ra đón sư phụ.",
+      "suggestion": "Sư phụ, người không sao chứ? Hai đệ tử vội vàng nghênh đón, vừa kinh ngạc vừa vui mừng hỏi."
+    },
+    "75": {
+      "issue": "Dịch '嬉皮笑脸' thành 'mặt dày mày dạn' bị nặng nề, lệch sắc thái so với cợt nhả/tươi cười nham nhở.",
+      "suggestion": "Không có gì, chỉ xem Bồ Tát có ở đó không thôi. Mạnh Kỳ cười cợt đáp."
+    }
+  }
+}

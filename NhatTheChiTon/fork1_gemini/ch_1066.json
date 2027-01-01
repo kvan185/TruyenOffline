@@ -1,0 +1,25 @@
+{
+  "id": 1066,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "15": {
+      "issue": "Câu dịch 'Nàng biết tính tình nàng ấy mà' bị lẫn lộn chủ ngữ, nguyên tác là Hoắc Ly Thương nói về Lưu Thường hoặc Vân Nguyệt.",
+      "suggestion": "Nàng biết tính tình của tỷ ấy mà."
+    },
+    "26": {
+      "issue": "Thừa từ 'của' trong 'hít một hơi khí lạnh', hoặc lặp từ 'khí'.",
+      "suggestion": "U Hồ, Hà Phi cùng các thị thiếp đều hít một hơi lạnh..."
+    },
+    "53": {
+      "issue": "Thiếu động từ hoặc sai chính tả từ '多年' (chưa rõ là 'nán lại' hay 'để tâm lâu'), nguyên văn '没敢多年' nghĩa là không dám ở lại nhiều năm, nhưng ngữ cảnh là không dám nán lại lâu.",
+      "suggestion": "Hà Mộ không dám nán lại lâu..."
+    },
+    "57": {
+      "issue": "Từ '驽钝' (nô độn) trong tiếng Việt thường dịch là 'cù tuột' hoặc 'kém cỏi', 'ngu độn' mang sắc thái quá nặng và thô so với ngữ cảnh võ hiệp.",
+      "suggestion": "...có kẻ thiên phú trác tuyệt và kẻ tư chất kém cỏi..."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1118,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Dùng từ 'chết mà chưa cứng' nghe rất thô và không thuần Việt, Hán Việt là 'tử nhi bất cương' hoặc 'chết mà vẫn cứng nhắc/không chịu khuất phục'.",
+      "suggestion": "chết mà vẫn cứng đầu"
+    },
+    "10": {
+      "issue": "Lỗi chính tả '茍延残喘': '茍' phải viết đúng là '苟' (cẩu trong cẩu thả/cẩu diễn).",
+      "suggestion": "thoi thóp"
+    },
+    "18": {
+      "issue": "Lỗi chính tả tương tự: '茍延残喘'.",
+      "suggestion": "thoi thóp"
+    },
+    "35": {
+      "issue": "Cụm 'hoặc là cắt xẻo chiêu thức' dịch từ '或切磋' là sai nghĩa hoàn toàn. 切磋 ở đây là luận bàn, cắt xẻo nghe rất lủng củng và vô nghĩa trong võ hiệp.",
+      "suggestion": "hoặc là luận bàn chiêu thức"
+    },
+    "41": {
+      "issue": "Dịch sót một vế so sánh '不如东海龙王' (ví như Đông Hải Long Vương) thành 'nữa' (lỗi chính tả 'not/nữa').",
+      "suggestion": "ví như Bất Tử Yêu Thần, ví như Đông Hải Long Vương, ví như Linh Cảm Đại Vương ở Nam Thiệm Bộ Châu."
+    }
+  }
+}

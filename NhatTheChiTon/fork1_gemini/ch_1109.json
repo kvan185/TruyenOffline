@@ -1,0 +1,13 @@
+{
+  "id": 1109,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "47": {
+      "issue": "Cụm 'thử riêng' dịch từ '私下尝试' chưa tự nhiên trong ngữ cảnh tu tiên/huyền huyễn, nên dùng 'thử lén' hoặc 'tự mình thử'.",
+      "suggestion": "Một thiếu niên mười mấy tuổi ngồi ngẩn ngơ dưới mái hiên, nhìn ánh trăng, vẻ mặt đầy mê mang, ngày mai chính là ngày cảm ứng và câu thông với \"Hộ Hữu Thần Tiên\", thế nhưng lúc tự mình thử, vẫn không có lấy nửa điểm phản ứng."
+    }
+  }
+}

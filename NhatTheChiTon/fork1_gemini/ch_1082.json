@@ -1,0 +1,17 @@
+{
+  "id": 1082,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "37": {
+      "issue": "Sai chính tả từ 'người' (đại từ xưng hô với bề trên/sư phụ phải dùng 'Ngài').",
+      "suggestion": "Sư phụ. Chuyện đã giải quyết xong, lời dạy của Ngài thật đúng!"
+    },
+    "62": {
+      "issue": "Thiếu chữ Nguyên Hoàng trong 'Hoàng tệ'.",
+      "suggestion": "Hắn nhìn ba mươi đồng Nguyên Hoàng tệ còn lại..."
+    }
+  }
+}

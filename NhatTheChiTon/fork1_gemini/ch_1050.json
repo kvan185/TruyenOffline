@@ -1,0 +1,29 @@
+{
+  "id": 1050,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Đại từ nhân xưng 'hắn' bị nhầm lẫn giữa Mạnh Kỳ và Lục Áp",
+      "suggestion": "đến mức lập tức đe dọa đến tính mạng của mình. Đồng thời, dường như lão cũng chưa phát hiện ra Đả Thần Tiên, không đến mức khiến mình trở thành kẻ dâng bảo vật."
+    },
+    "41": {
+      "issue": "Dịch '一点事物' thành 'một điểm sự vật' nghe thô, cứng nhắc và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Một đốm sáng / Một luồng sáng"
+    },
+    "42": {
+      "issue": "Dịch '熟悉的声音' thành 'một bóng hình quen thuộc' (âm thanh thành bóng hình - nhầm lẫn giữa 音 và 身/影 do convert hoặc đọc lướt).",
+      "suggestion": "Một bóng người quen thuộc"
+    },
+    "48": {
+      "issue": "Cụm 'từ... và chỉ言词组中' lọt chữ Hán 'chỉ言词组' (chỉ ngôn từ tổ / dăm ba câu nói).",
+      "suggestion": "Từ việc Giang Chỉ Vi thoát khỏi luân hồi cùng những lời lẽ tẻ nhạt"
+    },
+    "54": {
+      "issue": "Thừa chữ 'đạo' trong 'Mạnh Kỳ ngẩn ra đỗ, chợt bật cười' hoặc cấu trúc lủng củng.",
+      "suggestion": "Mạnh Kỳ ngẩn người, chợt bật cười"
+    }
+  }
+}

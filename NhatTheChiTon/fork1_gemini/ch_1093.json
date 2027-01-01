@@ -1,0 +1,17 @@
+{
+  "id": 1093,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "28": {
+      "issue": "Lỗi chính tả từ 'thể' thành 'để' trong 'thể hiện'.",
+      "suggestion": "Sa Ngộ Tĩnh trầm mặc một lát: “Theo ta được biết, Phong Thần tuy gián đoạn tại Vạn Tiên Trận, thiên địa vì thế mà tàn phá, nhưng không có nghĩa là chuyện Phong Thần thất bại hoàn toàn..."
+    },
+    "47": {
+      "issue": "Ngọc Hư Cung không khớp với Ngọc Thanh Cung ở đoạn trước (玉清宫/玉虚宫). Tuy nhiên bản gốc dùng 玉虚宫 ở câu này, nhưng câu 44 dùng 玉清宫. Kiểm tra lại bản dịch đoạn 44 và 47 cho đồng nhất vì trong nguyên tác đoạn 44 là 往玉清宫走回 (đi về phía Ngọc Thanh Cung), nhưng đoạn 47 lại là 消失于玉虚宫 (biến mất ở Ngọc Hư Cung - thực chất Ngọc Hư Cung và Ngọc Thanh Cung là một hoặc cạnh nhau, nhưng giữ nguyên tên cho sát bản gốc từng câu thì tốt hơn). Ở đây đoạn 47 dịch Ngọc Hư Cung là đúng với bản gốc, nhưng đoạn 44 dịch Ngọc Thanh Cung là do tiếng Trung gốc câu 44 ghi 玉清宫. Sửa đoạn 44 thành Ngọc Hư Cung hoặc đoạn 47 thành Ngọc Thanh Cung cho thống nhất bối cảnh.",
+      "suggestion": "Nhìn Sa Ngộ Tĩnh khuất bóng nơi Ngọc Thanh Cung, Mạnh Kỳ chợt thở hắt ra, chỉ cảm thấy vô cùng mệt mỏi."
+    }
+  }
+}

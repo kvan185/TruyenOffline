@@ -1,0 +1,21 @@
+{
+  "id": 1038,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "37": {
+      "issue": "Lỗi đánh máy lặp từ '形成了了一点无极'",
+      "suggestion": "hình thành một điểm Vô Cực."
+    },
+    "38": {
+      "issue": "Lỗi chính tả từ '批了过去'",
+      "suggestion": "chém tới"
+    },
+    "40": {
+      "issue": "Cụm từ 'Mạnh Kỳ离仙剑上' bị dịch thành 'Ly Tiên Kiếm của Mạnh Kỳ' làm đảo ngược cấu trúc sở hữu; trong bản gốc, '离仙剑' (Ly Tiên Kiếm) là kiếm do Mạnh Kỳ rời tay hoặc kiếm mang tên Ly Tiên của Mạnh Kỳ, nhưng ở đây '离仙剑' là tên kiếm, cần dịch chuẩn xác hơn.",
+      "suggestion": "Thái Thượng Thiên Ma một quyền đánh lên Ly Tiên Kiếm của Mạnh Kỳ"
+    }
+  }
+}

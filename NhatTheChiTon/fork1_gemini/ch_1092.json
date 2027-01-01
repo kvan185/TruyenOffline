@@ -1,0 +1,41 @@
+{
+  "id": 1092,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "2": {
+      "issue": "Từ '垩' bị lỗi font/lọt ký tự lạ trong 'nhưói垩bạch' hoặc tương đương, câu gốc là '有力垩薄弱' nhưng VI dịch là 'mạnh yếu' (ổn), tuy nhiên cần kiểm tra kỹ lỗi OCR.",
+      "suggestion": "Kiểm tra lại từ OCR nếu cần, nhưng bản dịch VI đã xử lý tốt."
+    },
+    "5": {
+      "issue": "Từ '垩' lọt vào tiếng Việt: 'diệt thần之力垩化作'",
+      "suggestion": "Xóa ký tự lạ '垩': Sức mạnh diệt trời diệt đất diệt thần hóa thành bóng tối sâu thẳm..."
+    },
+    "19": {
+      "issue": "Từ '垩' lọt vào tiếng Việt: 'trước thái垩子赵谦'",
+      "suggestion": "Xóa ký tự lạ '垩': ...cựu thái tử Triệu Khiêm với nụ cười rạng rỡ..."
+    },
+    "24": {
+      "issue": "Dùng từ 'trầm ngủ' không chuẩn bằng 'trầm miên' hoặc 'ngủ say' trong văn phong tiên hiệp.",
+      "suggestion": "nên dùng từ ngủ say thay cho trầm ngủ"
+    },
+    "28": {
+      "issue": "Dùng từ 'trầm ngủ' không chuẩn.",
+      "suggestion": "Có Na Tra ngủ say ở đây..."
+    },
+    "30": {
+      "issue": "Cụm từ 'linh động không u' dịch thoát ý từ '灵动空幽' chưa mượt, '空幽' là quạnh hiu, u tịch hoặc trống trải u tịch.",
+      "suggestion": "mày mắt như họa, linh động u tịch"
+    },
+    "32": {
+      "issue": "Dịch thơ thiếu nhịp điệu và có chỗ hiểu chưa sát 'đạo trở lại dài' (道阻且长 - đường hiểm trở lại dài).",
+      "suggestion": "\"Trời tối đường nguy, đạo trở hiểm dài, sinh tử khó lường, chẳng thấy ngày mai\""
+    },
+    "37": {
+      "issue": "Dùng từ 'trầm ngủ'.",
+      "suggestion": "Đã là nơi Linh Châu Tử ngủ say..."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1055,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 37,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai từ '管中窥豹' (quản trung khuy báo - nhìn trộm báo qua ống)",
+      "suggestion": "Nhìn báo qua ống, bí mật thượng cổ"
+    },
+    "25": {
+      "issue": "Câu [25] và [32] cùng dịch một câu gốc '来而不往非礼也' thành hai kiểu khác nhau, cần thống nhất văn phong.",
+      "suggestion": "Có qua có lại mới toại lòng nhau!"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 1105,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "10": {
+      "issue": "Cắt xẻo là từ dùng sai nghĩa trong ngữ cảnh này (chỉ hành vi mổ xẻ/chặt chém).",
+      "suggestion": "cùng nhau trao đổi"
+    },
+    "12": {
+      "issue": "Dịch Hán Việt cứng nhắc 'phong bình lãng tĩnh'.",
+      "suggestion": "điềm nhiên nói"
+    },
+    "20": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 'Cao Lãnh' thay vì 'Cao Lãm' xuyên suốt các đoạn cuối.",
+      "suggestion": "Cao Lãm"
+    },
+    "24": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 'Cao Lãnh'.",
+      "suggestion": "Cao Lãm"
+    },
+    "27": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 'Cao Lãnh'.",
+      "suggestion": "Cao Lãm"
+    },
+    "29": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 'Cao Lãnh'.",
+      "suggestion": "Cao Lãm"
+    },
+    "32": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 'Cao Lãnh'.",
+      "suggestion": "Cao Lãm"
+    },
+    "36": {
+      "issue": "Dùng lại cụm từ 'đầu óc có vấn đề' không phù hợp với sắc thái uy nghiêm của nhân vật lúc này, nên dịch thoát nghĩa hơn.",
+      "suggestion": "ông đại ca ngông cuồng này"
+    },
+    "38": {
+      "issue": "Lỗi gõ nhầm tên nhân vật 'Cao Lãnh'.",
+      "suggestion": "Cao Lãm"
+    },
+    "40": {
+      "issue": "Câu 'cùng trẫm hợp tịch song tu' lậm cấu trúc Hán ngữ, 'cùng' dùng ở đây không tự nhiên bằng 'cùng với' hoặc 'cùng trẫm'.",
+      "suggestion": "Đợi Yến Nhiên phục sinh, cùng trẫm hợp tịch song tu -> Đợi Yến Nhiên phục sinh, song tu hợp tịch với trẫm"
+    },
+    "42": {
+      "issue": "Câu 'tư duy của người bệnh tâm thần thật rộng mở' nghe rất hiện đại và văn phong khoa học, không phù hợp với ngữ cảnh tiên hiệp.",
+      "suggestion": "Có thể nói tư duy của người bệnh tâm thần thật rộng mở chăng? -> Có thể nói tâm tư của người điên vốn rộng rãi chăng? hoặc Đạo lý của kẻ tâm thần quả nhiên khác biệt chăng?"
+    },
+    "47": {
+      "issue": "Cụm 'tụ hợp chúng sinh chi lực khổng lồ như vậy, lại khiến chúng chịu đựng được' chưa mượt, từ 'chúng' ở đây hơi lộn xộn giữa lực lượng và vật thể.",
+      "suggestion": "tụ hợp chúng sinh chi lực khổng lồ như vậy, lại khiến chúng chịu đựng được -> tụng tập và ngưng tụ chúng sinh chi lực bàng bạc nhường ấy, lại bảo đảm chúng chịu được"
+    }
+  }
+}

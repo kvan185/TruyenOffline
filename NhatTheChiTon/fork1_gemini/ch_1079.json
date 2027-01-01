@@ -1,0 +1,33 @@
+{
+  "id": 1079,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Cụm từ 'Cố quốc không dám ngoảnh đầu nhìn lại dưới ánh trăng' chưa chuẩn nhịp thơ/thể thơ cổ.",
+      "suggestion": "Cố quốc chớ ngoảnh đầu nhìn lại, dưới trăng sáng."
+    },
+    "11": {
+      "issue": "Dùng từ 'tư Mã Thạch' bị lỗi hoa thường hoặc ngắt câu.",
+      "suggestion": "giúp Tư Mã Thạch - người đã dừng chân ở cảnh giới bán bộ nhiều năm - chứng đắc Pháp Thân,"
+    },
+    "65": {
+      "issue": "Từ 'chuyển phát' không chuẩn ngữ cảnh chia sẻ bài viết lên các nền tảng mạng xã hội/diễn đàn trong tiếng Việt hiện đại.",
+      "suggestion": "Đã chia sẻ năm diễn đàn"
+    },
+    "67": {
+      "issue": "Câu tiếng Việt bị cụt vị ngữ ở phần 'trông có vẻ rất lợi hại'.",
+      "suggestion": "trông có vẻ rất lợi hại..."
+    },
+    "82": {
+      "issue": "“Vạn Giới Tìm Kiếm” dịch sát nghĩa nhưng trong văn cảnh tiên hiệp/hệ thống, từ “搜索” (Sưu Tầm/Tìm Kiếm) kết hợp với “万界” thường giữ nguyên dạng tính năng hoặc dùng từ mượt hơn như Vạn Giới Tra Cứu.",
+      "suggestion": "Thế là, hắn mở Vạn Giới Tra Cứu, nhập vào dòng chữ..."
+    },
+    "83": {
+      "issue": "Câu dịch mang đậm văn phong thông báo kiểm duyệt hiện đại của web, có thể thuần việt hóa nhẹ để hợp bối cảnh tiên hiệp hơn.",
+      "suggestion": "“Căn cứ vào luật lệ và quy định liên quan, một số kết quả tìm kiếm không được hiển thị.”"
+    }
+  }
+}

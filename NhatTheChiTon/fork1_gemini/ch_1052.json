@@ -1,0 +1,13 @@
+{
+  "id": 1052,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "29": {
+      "issue": "Sai từ 'difficult/hard to pass -> difficult/hardly' trong ngữ cảnh 'khó trách'",
+      "suggestion": "Thảo luận: Đổi 'khó trách' thành 'hèn chi' hoặc 'thảo nào' cho tự nhiên."
+    }
+  }
+}

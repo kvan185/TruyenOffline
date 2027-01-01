@@ -1,0 +1,21 @@
+{
+  "id": 1034,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "32": {
+      "issue": "Lỗi chính tả '茍且保存' bên Trung, bản dịch dùng 'tồn tại' chưa bật hết nghĩa 'sống tạm bợ/cố kéo dài hơi tàn'.; Từ 'thẹn thùng' không hợp ngữ cảnh chiến trận và tâm lý của một kiêu hùng như Cổ Nhĩ Đa bị châm chọc.",
+      "suggestion": "sự thẹn quá hóa giận"
+    },
+    "42": {
+      "issue": "Cụm 'đã hóa thành cự nhân' không chính xác với nguyên văn '皆为巨人' (cả hai đều là cự nhân/đều có thể hóa thành cự nhân trong trạng thái đó).",
+      "suggestion": "hơn nữa dư ba từ cuộc giao thủ giữa Mạnh Kỳ và Cổ Nhĩ Đa bên cạnh vô cùng đáng sợ, lại thêm cả hai đều là cự nhân"
+    },
+    "50": {
+      "issue": "Dịch 'tiếng Trung là 'tới sáng/tới bến' nhưng dịch 'tận cùng' mất đi ngữ khí hài hước thông tục.",
+      "suggestion": "tử chiến với Cổ Nhĩ Đa và Tô Đát Kỷ đến sáng!"
+    }
+  }
+}

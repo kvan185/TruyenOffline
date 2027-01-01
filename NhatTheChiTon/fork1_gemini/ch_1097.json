@@ -1,0 +1,29 @@
+{
+  "id": 1097,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi chính tả 'hỏi著老爸'",
+      "suggestion": "hỏi rằng老爸 / hỏi cha"
+    },
+    "12": {
+      "issue": "Lỗi chính tả 'giới hạn/thao tác' hoặc đánh máy nhầm 'mình không những không hiếu kính cha, mà còn luôn nhăm nhe quỹ đen của tao'",
+      "suggestion": "Đổi xưng hô cho đồng bộ (cha/tao -> cha/con hoặc bố/mày)"
+    },
+    "15": {
+      "issue": "Lỗi chính tả '老爸借过钱'",
+      "suggestion": "Cha nhận tiền (lấy chữ 借 nhầm thành mượn)"
+    },
+    "42": {
+      "issue": "Lỗi chính tả '垩'",
+      "suggestion": "Mạnh Kỳ vuốt ve đầu mèo, lặng lẽ ngồi đó..."
+    },
+    "66": {
+      "issue": "Lỗi chính tả '垩'",
+      "suggestion": "Tuổi tác lớn rồi, thân thể không còn được như trước, bắt buộc phải bắt đầu rèn luyện thôi."
+    }
+  }
+}

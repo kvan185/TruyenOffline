@@ -1,0 +1,21 @@
+{
+  "id": 1044,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "33": {
+      "issue": "Lỗi chính tả dấu câu: Dấu chấm cuối câu hỏi bị lạm dụng thành dấu chấm (từ 'vài phần, nên không ảnh hưởng tới Thiên Mệnh Đạo Nhân?').",
+      "suggestion": "Thay dấu chấm bằng dấu phẩy và đảm bảo cấu trúc câu hỏi/câu kể phù hợp."
+    },
+    "45": {
+      "issue": "Câu văn tiếng Việt bị ngắt quãng bằng dấu chấm (\"kim kiếm trong tay hắn. Ánh mắt...\") làm gãy nhịp cấu trúc nguyên tác.",
+      "suggestion": "nhìn vào thanh Nhân Hoàng kim kiếm trong tay hắn với ánh mắt vô cùng chấn kinh."
+    },
+    "53": {
+      "issue": "Cụm từ \"đoạn tuyệt hậu hoạn\" không sát nghĩa với \"handuowei\" (thủ vĩ/đầu đuôi sự việc, giải quyết những chuyện rắc rối còn sót lại).",
+      "suggestion": "chỉ còn thu xếp nốt những việc đuôi đầu..."
+    }
+  }
+}

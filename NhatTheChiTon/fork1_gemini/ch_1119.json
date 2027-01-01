@@ -1,0 +1,29 @@
+{
+  "id": 1119,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "25": {
+      "issue": "Dùng từ 'đồng niên' thay vì 'đồng nam'",
+      "suggestion": "Ngươi hưởng thụ huyết tế, thôn phệ đồng nam đồng nữ, tội nghiệt thâm trọng, bần đạo hôm nay thay trời hành phạt!"
+    },
+    "42": {
+      "issue": "Cụm 'Truyền Thuyết chiếu ảnh' cấu trúc chưa mượt, nên dịch thoát nghĩa hơn theo văn phong tiên hiệp.",
+      "suggestion": "là một loại chiếu ảnh Truyền Thuyết"
+    },
+    "47": {
+      "issue": "Dùng từ 'cuồng loạn' cho mực nước dâng không hợp cảnh giới võ hiệp, nên dùng 'điên cuồng' hoặc 'dâng cao dữ dội'.",
+      "suggestion": "Mực nước dâng cao điên cuồng, không ít ngọn núi đã bị nhấn chìm mất một nửa."
+    },
+    "58": {
+      "issue": "Từ 'xoay ra' dùng không chuẩn xác trong ngữ cảnh xuất hiện đột ngột từ hư vô.",
+      "suggestion": "đã thấy bên tay trái bước ra một vị hòa thượng tuấn tú"
+    },
+    "59": {
+      "issue": "Câu thoại của hòa thượng trợ giúp hơi lấn cấn về đại từ xưng hô và ngữ nghĩa cứu trợ.",
+      "suggestion": "\"Nam mô Tôn Thượng Thánh Phật, bần tăng đến giúp ngươi một tay!\""
+    }
+  }
+}

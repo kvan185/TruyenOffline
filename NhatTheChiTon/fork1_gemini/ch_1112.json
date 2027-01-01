@@ -1,0 +1,17 @@
+{
+  "id": 1112,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Dịch nhầm tên Nguyên Thủy Thiên Tôn thành Nguyên Thủy Thiên Tôn ở đoạn này nhưng không nằm trong danh sách khóa, cần chú ý đoạn sau chữ [20] có nhắc đến Nguyên Thủy Thiên Tôn (nguyên tác là 元始天尊)",
+      "suggestion": "Sửa lại cho đúng ngữ cảnh nếu cần, hoặc giữ nguyên theo từ điển."
+    },
+    "43": {
+      "issue": "Câu '杀死我也！' cấu trúc Hán ngữ ngược, dịch thoát ý sẽ mượt hơn.",
+      "suggestion": "Giết ta đi!"
+    }
+  }
+}

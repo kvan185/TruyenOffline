@@ -1,0 +1,21 @@
+{
+  "id": 1047,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "33": {
+      "issue": "Lỗi chính tả dấu tiếng Việt (đọc著); Lỗi chính tả dấu tiếng Việt (lật著)",
+      "suggestion": "Đổi 'lật著' thành 'lật'"
+    },
+    "41": {
+      "issue": "Cụm từ 'mệnh danh/thấy xấu hổ' chưa sát nghĩa với '犯了尴尬' (bỗng thấy gượng gạo/ngượng ngùng).",
+      "suggestion": "Giang Chỉ Vi đọc đến cuối, không hiểu sao thấy hơi ngượng ngùng, nhịn không được mà lắc đầu bật cười..."
+    },
+    "50": {
+      "issue": "Từ '寻觅著' lọt chữ Hán '著'.",
+      "suggestion": "Trên một chiếc lâu thuyền, đông đảo võ giả và khách đi biển nhìn quanh bốn phía, tìm kiếm dấu vết."
+    }
+  }
+}

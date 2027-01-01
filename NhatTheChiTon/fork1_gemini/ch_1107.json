@@ -1,0 +1,33 @@
+{
+  "id": 1107,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "22": {
+      "issue": "Lỗi chính tả/diễn đạt: 'còn lại nơi cổ của nữ tử mặc áo cưới đã sớm cạn khô máu tươi' bị ngược nghĩa chữ 'hủy', trong bản gốc là 'cổ của nữ tử mặc áo cưới máu tươi sớm đã trào ra đến mức khô cạn'.",
+      "suggestion": "Thế nhưng, trong đôi mắt đen láy của ông, cổ của nữ tử mặc giá y máu tươi sớm đã tuôn trào đến cạn khô, sắc đỏ trên người chẳng biết là áo cưới hay váy máu."
+    },
+    "44": {
+      "issue": "Cụm 'cứu tế chúng sinh thiên hạ' nghe văn phong Hán Việt cồng kềnh, 'cứu tế' thường dùng cho thiên tai.",
+      "suggestion": "cứu độ chúng sinh trong thiên hạ"
+    },
+    "50": {
+      "issue": "Cụm 'chém giết toàn bộ kẻ địch hư ảo' chưa mượt mà với bối cảnh kiếm hiệp.",
+      "suggestion": "tiêu diệt toàn bộ kẻ địch hư ảo"
+    },
+    "60": {
+      "issue": "Cụm 'bước phi thăng ban ngày' và 'xuất hiện mất khống chế' lậm cấu trúc Hán.",
+      "suggestion": "trước khi bước chân vào cảnh ban ngày phi thăng, nàng đã mất kiểm soát"
+    },
+    "63": {
+      "issue": "Từ 'dở hơi' mang sắc thái hiện đại, suồng sã, không hợp với văn phong kiếm hiệp - tiên hiệp.",
+      "suggestion": "đại ca ngốc nghếch / đại ca kỳ quặc"
+    },
+    "65": {
+      "issue": "Lại lặp lại từ 'dở hơi' và 'bá khí lộ rõ' dịch thô từ '霸气侧漏'.",
+      "suggestion": "Đại ca chuẩn bị bao nhiêu năm, bá khí lộ ra ngoài"
+    }
+  }
+}

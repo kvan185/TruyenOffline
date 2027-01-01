@@ -1,0 +1,29 @@
+{
+  "id": 1059,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "33": {
+      "issue": "Lỗi chính tả chữ Hán-Việt (昭示著)",
+      "suggestion": "Nên dùng chữ 'thế' thuần Việt hoặc đúng chính tả '昭示着' -> 'biểu thị rằng'."
+    },
+    "41": {
+      "issue": "Cụm 'dưới một kích' nghe hơi cứng nhắc và thuần văn phong Hán Việt.",
+      "suggestion": "Ngay lúc này, sức mạnh sinh ra từ việc hiến tế dưới một đòn của Phong Đô Đại Đế đã suy giảm nhanh chóng..."
+    },
+    "47": {
+      "issue": "Từ 'thanh tú' thường dùng cho nam thanh niên thư sinh hoặc nữ giới, trong khi '清癯' (thanh cù) chỉ người gầy gò, hốc hác nhưng cốt cách thanh cao.",
+      "suggestion": "dung mạo gầy gò thanh cao, tóc trắng xóa..."
+    },
+    "51": {
+      "issue": "Cụm 'không để Phong Đô Đại Đế cùng vị năm xưa...' hơi lủng củng, '专美于此' dịch thoát ý là độc chiếm vinh quang/lợi ích.",
+      "suggestion": "không để Phong Đô Đại Đế và vị năm xưa từng 'ban cho' Lạc Thư nhà họ Vương độc chiếm lợi ích này..."
+    },
+    "55": {
+      "issue": "Cụm 'trên cao không' lặp từ không gian và thừa chữ.",
+      "suggestion": "Trên không bỗng chuyển đỏ thẫm, mây mù biến hóa..."
+    }
+  }
+}

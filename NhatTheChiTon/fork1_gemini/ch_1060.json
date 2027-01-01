@@ -1,0 +1,21 @@
+{
+  "id": 1060,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "13": {
+      "issue": "Sai chính tả từ 'phần sơn' (núi mồ mả). Cần dùng 'phần mộ' hoặc 'mộ sơn' tùy ngữ cảnh.",
+      "suggestion": "chớp mắt đã ra khỏi phần mộ."
+    },
+    "43": {
+      "issue": "Thiếu sót dấu câu hoặc cụm từ so với bản gốc Trung văn, câu bị lủng củng đoạn đầu.",
+      "suggestion": "“Hôm nay chứng? Nói chứng là chứng ngay? Không trấn áp Ma Hoàng Trảo trước, không phòng bị Ma Quân tập kích sao?”"
+    },
+    "55": {
+      "issue": "Cấu trúc 'hắn lại làm chuyện che đậy vụng về, khiến việc phản kháng ai có tâm đều biết' bị lậm văn phong Trung Quốc, nghe không thuận tai.",
+      "suggestion": "Thảo nào hắn lại che giấu đầu hở đuôi, cố ý làm cho những kẻ hữu tâm đều biết chuyện mưu phản để thu hút sự dòm ngó."
+    }
+  }
+}

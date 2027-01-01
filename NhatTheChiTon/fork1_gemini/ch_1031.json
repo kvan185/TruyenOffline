@@ -1,0 +1,105 @@
+{
+  "id": 1031,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sót số 6 trong '6大先生', khiến tên nhân vật không đồng nhất với các câu sau (Lục Đại Tiên Sinh).",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "4": {
+      "issue": "Dịch sót số 6 thành 'Lục Đại Tiên Sinh' nhưng ở câu 2 lại dịch 'Lục Đại Tiên', cần thống nhất.",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "6": {
+      "issue": "Cụm từ '长在身后乱舞' (tóc dài sau lưng múa may) bị dịch sót mất chữ tóc thành 'mọc ra những thứ lộn xộn'.; Từ '恒星' (hằng tinh/ngôi sao) bị dịch nhầm thành 'sao thường'.",
+      "suggestion": "hằng tinh"
+    },
+    "14": {
+      "issue": "Tên bảo vật '戊己金莲' bị dịch thành 'Ngũ Kỷ Kim Liên', chưa chuẩn theo Hán Việt (Mậu Kỷ).",
+      "suggestion": "Mậu Kỷ Kim Liên"
+    },
+    "17": {
+      "issue": "Cụm '自天生强横者绝迹以来' dịch thoát ý hơi cứng, '天生强横者' là kẻ cường hoành sinh ra đã mạnh (thiên sinh cường hoành).",
+      "suggestion": "Kể từ khi những kẻ cường hoành bẩm sinh tuyệt tích"
+    },
+    "19": {
+      "issue": "Lỗi chính tả gõ sai dấu: 'tấn công' thành 'xung kích', từ '恢复度' bị dịch sót chữ tốc thành 'hồi phục độ'.",
+      "suggestion": "tốc độ hồi phục"
+    },
+    "21": {
+      "issue": "Lỗi dịch sót nhân vật '6大先生' thành 'sáu vị đại tiên' (cần dùng tên riêng Lục Đại Tiên).",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "22": {
+      "issue": "Lỗi dịch tên riêng '6大先生' thành 'sáu vị đại tiên'.",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "23": {
+      "issue": "Lỗi dịch tên riêng '6大先生' thành 'sáu vị đại tiên'.",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "25": {
+      "issue": "Lỗi dịch tên riêng '6大先生' thành 'sáu vị đại tiên'.",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "28": {
+      "issue": "Lỗi dịch tên riêng '6大先生' thành 'sáu vị đại tiên'.",
+      "suggestion": "Lục Đại Tiên"
+    },
+    "30": {
+      "issue": "Tên kiếm trận '诛仙剑阵' bị dịch sai thành 'Trừ Tiên Kiếm Trận' (phải là Tru Tiên).",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "31": {
+      "issue": "Lỗi dịch tên riêng '6大先生' thành 'sáu vị đại tiên', và '诛仙剑阵' thành 'Trừ Tiên'.",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "41": {
+      "issue": "Câu 'đợi đến khi Thiên Tiên trở lại rồi hãy tìm ta' dịch chưa chính xác nghĩa chữ '再' (lại, nữa). '等到天仙再来找我' là 'đợi đến khi Thiên Tiên lại tìm đến ta' hoặc 'đợi Thiên Tiên đến tìm ta lần nữa'.",
+      "suggestion": "Cho các ngươi thêm một cơ hội, tự mình rời đi đi, đợi Thiên Tiên đến tìm ta lần nữa rồi hẵng nói."
+    },
+    "42": {
+      "issue": "Từ '边走' nghĩa là vừa đi vừa... hoặc quay đầu đi thẳng, dịch 'quay đầu bước đi' chưa thoát ý. '被偷袭' dịch là 'bị ám sát' không chuẩn trong ngữ cảnh võ hiệp (phải là bị đánh lén).",
+      "suggestion": "Nói xong, hắn vừa quay đầu vừa bước đi, chẳng hề lo lắng bị đánh lén, thân hình cao lớn vạm vỡ, bước chân mang khí thế long hổ."
+    },
+    "48": {
+      "issue": "Câu '艸，生死看淡，不服就干！' là tiếng lóng mạng Trung Quốc, chữ '艸' (thảo) là uyển ngữ của chữ '操' (thao - chửi thề). Dịch 'Chết sống coi nhẹ' có thể mượt hơn thành 'Sống chết mặc bay, không phục thì múc!'.",
+      "suggestion": "Mẹ kiếp, sống chết mặc bay, không phục thì múc!"
+    },
+    "49": {
+      "issue": "Ý niệm '放水' trong bối cảnh này là 'nương tay', 'giả vờ thua', 'chơi gian lận/nhường nhịn', dịch 'buông lỏng' nghe chưa hợp văn phong tiên hiệp.",
+      "suggestion": "Ngươi phải tạo cơ hội cho ta nương tay!"
+    },
+    "51": {
+      "issue": "Thứ nhất, cụm '双眼忽然亮' thiếu chữ '起' nhưng nghĩa là sáng bừng lên. Thứ hai, câu truyền âm '让古尔多与苏妲己交给你纠缠了' bị lộn chủ ngữ cấu trúc. Phải là 'để ta kiềm chân Cổ Nhĩ Đa và Tô Đà Kỷ, còn ngài đánh với Bá Vương' hoặc 'Cổ Nhĩ Đa và Tô Đà Kỷ giao cho ngài dây dưa, ta đi kìm chân Bá Vương' (trong bản dịch VI đang bị lộn xộn vị trí).",
+      "suggestion": "Cơ hội nương tay, cơ hội nương tay… Mạnh Kỳ chuyển ý nhanh như chớp, đôi mắt bỗng sáng lên, truyền âm cho Lục Đại Tiên Sinh: “Lục tiền bối, Cổ Nhĩ Đa và Tô Đà Kỷ giao cho ngài dây dưa, ta đến kìm chân Bá Vương.”"
+    },
+    "54": {
+      "issue": "Cụm '金皇一脉' dịch là 'hậu duệ của Kim Hoàng một mạch' là thừa từ 'hậu duệ'.",
+      "suggestion": "Nhất mạch của Kim Hoàng?"
+    },
+    "55": {
+      "issue": "Cụm '虚有其表' nghĩa là 'hữu danh vô thực', 'vỏ ngoài trống rỗng', dịch 'hư danh' chưa chính xác.",
+      "suggestion": "Mạnh Kỳ dựa vào những lần tiếp xúc trước đây, mượn Ly Tiên Kiếm, mô phỏng ra uy năng hữu danh vô thực của Kim Hoàng, nhân lúc Tuyệt Dao bị “áp chế”, bỗng nhiên vung tay áo lên!"
+    },
+    "57": {
+      "issue": "Lỗi chính tả: 'Túy Lý Càn Khôn' phải là 'Tay Áo Càn Khôn' hoặc 'Tụ Lý Càn Khôn' (袖里乾坤).",
+      "suggestion": "“Tụ Lý Càn Khôn” là đại thần thông, thường có thể thu địch vượt cấp, còn có thể giam giữ được hay không thì lại là chuyện khác."
+    },
+    "59": {
+      "issue": "Câu '孟奇袖袍如要炸开' dịch thành 'Mạnh Kỳ xé áo choàng như muốn nổ tung' là sai chữ '袖袍' (tay áo/vạt áo rộng). Phải là ống tay áo của Mạnh Kỳ như muốn nổ tung.",
+      "suggestion": "Ống tay áo Mạnh Kỳ như muốn nổ tung, cất bước một cái, thoát khỏi lối vào, xuất hiện dưới đáy sông."
+    },
+    "60": {
+      "issue": "Nhiều lỗi trong câu này: '为者' (vị thủ lĩnh/người dẫn đầu) dịch thành 'kẻ'; '如同净月' dịch thành 'như Tịnh Nguyệt' (thực ra là Tịnh Nguyệt nào đó hoặc Tịnh Nguyệt hòa thượng, chữ '如' ở đây có thể là 'vị' hoặc tên); '后天袋' dịch thành 'hậu thiên đại' (sai hoàn toàn, phải là Hậu Thiên Mật Đại / Túi Hậu Thiên).",
+      "suggestion": "Lúc này, trong làn nước bốn phía, có mấy vị cao nhân Phật môn hiện ra kim thân Bồ Tát đang tìm kiếm, người dẫn đầu chính là Đại Trí Thánh Tăng tựa như Tịnh Nguyệt, tay cầm Hậu Thiên Đại của Di Lặc Phật Tổ!"
+    },
+    "63": {
+      "issue": "Từ '秃驴' dịch là 'Trọc lốc' nghe rất lạ và thô kiểu văn nói hiện đại kém sang, trong kiếm hiệp hay dịch là 'trọc lưỡi', 'lũ trọc', 'đầu trọc'.",
+      "suggestion": "“Lũ trọc, gia gia mày ở đây, có bản lĩnh thì đến đánh ta đi!”"
+    }
+  }
+}

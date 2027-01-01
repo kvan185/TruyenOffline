@@ -1,0 +1,33 @@
+{
+  "id": 1111,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "37": {
+      "issue": "Từ '崭亮' trong tiếng Trung ở đây nghĩa là sáng ngời/sáng rực, nhưng dịch '崭亮' thành '崭亮' (không dịch) hoặc 'đôi mắt崭亮' là sót tiếng Trung (lọt chữ Hán).",
+      "suggestion": "đôi mắt sáng ngời"
+    },
+    "43": {
+      "issue": "Đại từ 'chúng ta' và 'chúng tôi' trong tiếng Việt cần phân định rõ (bao gồm cả người nghe hay không). Ở đây Ngô Cự nói với Cam Nhược Hư về việc giấu giếm đối với gia đình họ, dùng 'chúng tôi' hoặc 'chúng ta' đều chưa mượt bằng 'mọi người' hoặc 'chúng ta'.",
+      "suggestion": "Ngươi cứ không chịu nói cho chúng ta biết dị trạng -> Ngươi cứ giấu bọn ta chuyện dị trạng"
+    },
+    "51": {
+      "issue": "Cụm từ '皓首苍发' dịch thành 'tóc bạc trắng' là đủ, thừa chữ '苍发' nếu gộp cả nghĩa bạc trắng, hoặc 'tóc bạc da mồi'. Tuy nhiên 'tóc bạc trắng' là ổn, nhưng 'như chớp giật' cho '以迅雷不及掩耳之势' chưa tự nhiên trong văn phong võ hiệp (nên dùng 'nhanh như chớp').",
+      "suggestion": "như chớp giật lao tới -> nhanh như chớp lao tới"
+    },
+    "53": {
+      "issue": "Cụm 'rủ lòng thương' hơi mang sắc thái Phật giáo/truyện phàm tình, với Tam Thanh Đạo Tổ nên dùng 'chiếu cố' hoặc 'ưu ái'.",
+      "suggestion": "rủ lòng thương -> chiếu cố"
+    },
+    "54": {
+      "issue": "Từ 'địch quốc dụ hoặc' dịch thoát ý tốt nhưng 'dụ hoặc' là từ Hán Việt còn sống nguyên khối.",
+      "suggestion": "dụ hoặc -> dụ dỗ"
+    },
+    "57": {
+      "issue": "Cụm 'tăng cường liên hệ' hơi mang văn phong hiện đại/ngoại giao.",
+      "suggestion": "tăng cường liên hệ -> sâu sắc thêm liên kết / thắt chặt liên hệ"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1103,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "36": {
+      "issue": "Lỗi đánh máy dấu phẩy kép (,,) trong câu.",
+      "suggestion": "hư không trong hắc khí tan rã, thời gian co rút, mang đến sự hỗn loạn tột cùng lúc nhanh lúc chậm."
+    },
+    "40": {
+      "issue": "Chữ '观垩音' trong bản gốc là lỗi đánh máy của '观音', bản dịch dịch là 'Thiên Thủ Quan Âm' là đúng nghĩa nhưng từ 'mỗi cánh tay' trước đó lặp lại và lỏng lẻo.",
+      "suggestion": "Phập phập phập! Trên thể bề hắn mọc ra từng cánh tay, mỗi một cánh tay đều nắm giữ một ngôi sao đen, tựa như Thiên Thủ Quan Âm tụ lại trước ngực, ngưng tụ thành một bức tử vong tinh đồ!"
+    },
+    "42": {
+      "issue": "'tiêu diệt từ cả hai phương diện thời gian và không gian' nghe văn phong hiện đại, dịch văn học võ hiệp nên dùng từ cổ phong hơn.",
+      "suggestion": "Nắm đấm trắng muốt đánh tới, tinh đồ lập tức tan rã, từ hai phương diện thời gian không gian mà phá diệt, chẳng hề có chút tác dụng ngăn cản nào!"
+    },
+    "44": {
+      "issue": "Lỗi gõ sai tên '两罗' thành 'Lưỡng La' hoặc bản dịch để nguyên nhưng tên nhân vật không chính xác theo ngữ cảnh.",
+      "suggestion": "Bành! Nắm đấm của Mạnh Kỳ đánh trúng một cái đầu của con ma vật, khiến nó trực tiếp nổ tung thành mưa máu..."
+    },
+    "45": {
+      "issue": "'chính ngày tận thế' nghe lủng củng và hiện đại.",
+      "suggestion": "Ánh mắt nó hỗn loạn, nhìn khuôn mặt tái nhợt âm u trước mắt, nhìn nắm đấm tựa như không gì không phá vỡ kia, dường như thấy được sự giáng lâm của dấu chấm hết."
+    },
+    "51": {
+      "issue": "Lỗi chính tả 'hơi thở kinh hoàng đó' và 'khỏe/khoẻ' -> bản gốc '恐怕' (phải là 恐怖 - khủng bố/đáng sợ), bản dịch dùng 'kinh hoàng' tạm ổn nhưng 'hơi thở' nên đổi thành 'khí thế' hoặc 'yêu khí/ma khí'.",
+      "suggestion": "Khuôn mặt dữ tợn đó, khí thế khủng khiếp đó, khiến Tiêu Thiên run rẩy cả người, khiến Phí Chính Đào cùng các khán giả đều nhận thức rõ ràng sự cường hãn và đáng sợ của ma đầu này."
+    }
+  }
+}

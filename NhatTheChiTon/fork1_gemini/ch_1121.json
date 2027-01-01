@@ -1,0 +1,17 @@
+{
+  "id": 1121,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "43": {
+      "issue": "Cụm 'khi diệt khi hiện' dùng từ Hán Việt chưa thuần, không mượt bằng 'lúc ẩn lúc hiện' hoặc giữ nguyên cấu trúc song đối với vế trước.",
+      "suggestion": "Đất rung nước chuyển, Thủy Tinh Cung chấn động dữ dội, cấm pháp xung quanh lúc sáng lúc tắt, lúc hiện lúc ẩn."
+    },
+    "47": {
+      "issue": "Câu 'nhân vật cỡ này, nhất định phải đối đãi khách khí!' hơi lậm cấu trúc văn phong Trung Quốc.",
+      "suggestion": "Nhân vật bực này, tuyệt đối không thể thất lễ!"
+    }
+  }
+}

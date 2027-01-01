@@ -1,0 +1,49 @@
+{
+  "id": 1113,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Dư thừa chữ '吅' trong '京吅城' (lỗi font/OCR tiếng Trung sót lại)",
+      "suggestion": "kinh thành"
+    },
+    "11": {
+      "issue": "Dịch nhầm từ '既东皇太一' (既 đọc là jì, nghĩa là 'tức là/cũng chính là', bị nhầm thành '既然' hoặc '既...又').",
+      "suggestion": "tức Đông Hoàng Thái Nhất"
+    },
+    "14": {
+      "issue": "Dư thừa chữ '吅' trong '京吅城' (lỗi font/OCR tiếng Trung sót lại)",
+      "suggestion": "kinh thành"
+    },
+    "23": {
+      "issue": "Từ '笑吟吟冇说着' lọt chữ '冇' (tiếng Quảng Đông).",
+      "suggestion": "cười tủm tỉm kể về"
+    },
+    "24": {
+      "issue": "Dư thừa chữ '吅' trong '道吅德天尊' và '中吅央' (lỗi font/OCR tiếng Trung sót lại)",
+      "suggestion": "Đạo Đức Thiên Tôn trung ương"
+    },
+    "31": {
+      "issue": "Câu hỏi '你什么抵达的？' dùng từ '什么' (cái gì) thay vì '什么时候' (khi nào/lúc nào) hoặc 'từ khi nào'.",
+      "suggestion": "Ngươi đến từ lúc nào?"
+    },
+    "51": {
+      "issue": "Dịch chưa thoát ý đoạn '如箭打向了甘若虚', 'đánh như tên' nghe cứng và không thuận tai bằng 'như tên bắn'.",
+      "suggestion": "Lâm Phong Khiếu giơ tay lên, rắn phun chất lỏng đen lao vù vụt về phía Cam Nhược Hư như tên bắn"
+    },
+    "57": {
+      "issue": "Dính lỗi gõ tiếng Trung '汪吅洋大海' và '无冇掌心' trong bản dịch, cần loại bỏ và dịch mượt lại.",
+      "suggestion": "như đại dương mênh mông biến mất không dấu vết, còn luồng chất lỏng đen như tên kia chui vào lòng bàn tay Cam Nhược Hư"
+    },
+    "70": {
+      "issue": "Dính lỗi gõ tiếng Trung '中吅央' trong bản dịch.",
+      "suggestion": "Từng đạo ánh sáng thuần trắng bừng lên, trận pháp trở nên tựa như tinh không, rồi một vệt sao xẹt qua bầu trời u ám, rơi thẳng vào trung tâm."
+    },
+    "73": {
+      "issue": "Dính lỗi gõ tiếng Trung '体吅内' trong bản dịch.",
+      "suggestion": "Cam Nhược Hư ngơ ngác lắc đầu, cầm lấy tấm bia đá, nhưng bia đá vừa chạm vào tay liền vút một tiếng chui tọt vào trong cơ thể hắn, tiến nhập vào mi tâm tổ khiếu."
+    }
+  }
+}

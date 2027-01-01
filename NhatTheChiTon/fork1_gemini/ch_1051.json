@@ -1,0 +1,17 @@
+{
+  "id": 1051,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "37": {
+      "issue": "Lỗi chính tả 'lúc này' bị gõ nhầm thành 'thời gian/lúc đó' (thực tế bản dịch dùng từ 'lúc này' nhưng kiểm tra bản nguồn là '此时' -> dịch 'lúc này' hợp lý, tuy nhiên check lại: '此时' trong ngữ cảnh này dịch 'nữa' hoặc 'lúc này' đều tạm ổn, nhưng câu '孟奇没有再问此时' dịch 'Mạnh Kỳ không hỏi thêm lúc này nữa' sẽ mượt hơn)",
+      "suggestion": "Mạnh Kỳ không hỏi thêm lúc này nữa"
+    },
+    "40": {
+      "issue": "Cụm 'tổ tông từ đường' lậm cấu trúc Hán ngữ trực vị trí.",
+      "suggestion": "Đổi thành 'từ đường tổ tiên'."
+    }
+  }
+}

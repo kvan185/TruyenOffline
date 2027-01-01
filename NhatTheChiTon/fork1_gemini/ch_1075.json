@@ -1,0 +1,21 @@
+{
+  "id": 1075,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "27": {
+      "issue": "Dịch cụm từ '几千上万年' thành 'mấy ngàn vạn năm' là sai số lượng (vạn là mười ngàn, ở đây là mấy ngàn đến vạn năm).",
+      "suggestion": "mấy ngàn đến vạn năm"
+    },
+    "33": {
+      "issue": "Cụm '见机起意' dịch là 'thấy lợi nổi lòng tham' chưa chuẩn nghĩa gốc (thấy cơ hội liền nảy sinh ý đồ xấu/tội phạm).",
+      "suggestion": "nảy sinh ý đồ xấu"
+    },
+    "58": {
+      "issue": "Dùng từ 'Tay áo Càn Khôn' ở câu 58 nhưng câu 60 và 68 lại dùng 'Tụ Lý Càn Khôn', cần đồng bộ thuật ngữ.",
+      "suggestion": "Tụ Lý Càn Khôn"
+    }
+  }
+}

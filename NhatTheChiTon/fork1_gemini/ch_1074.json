@@ -1,0 +1,13 @@
+{
+  "id": 1074,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "35": {
+      "issue": "Dùng sai tên nhân vật: 翻海王 dịch thành Phiên Hải Vương nhưng bản gốc là lật biển, thông thường tên riêng mang tính chất mô tả nên giữ nguyên hoặc dịch sát nghĩa. Tuy nhiên tra từ điển có thể là Phàn Hải Vương hoặc Phiên Hải Vương tùy ngữ âm. Tạm chấp nhận nếu không sai nghĩa, nhưng '翻海王' thường Hán Việt là Phiên Hải Vương hoặc Phàn Hải Vương.",
+      "suggestion": "Phiên Hải Vương"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1094,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "29": {
+      "issue": "Câu 'tâm chi sở trú, một đi không trở lại' dịch sai nghĩa gốc '一往而无回' (nhắm thẳng tới phía trước mà không quay đầu lại/tiến lên không lùi bước).",
+      "suggestion": "tâm chi sở hướng, tiến thẳng không lùi."
+    },
+    "40": {
+      "issue": "Cụm 'ngẩn người xuất thần' bị lặp nghĩa và Hán Việt (ngẩn người + xuất thần).",
+      "suggestion": "ngẩn ngơ xuất thần hoặc thừ người xuất thần"
+    },
+    "42": {
+      "issue": "Cụm 'không lời nào tả xiết' dịch thoát nhưng 'huyền diệu không thể diễn tả' sẽ chuẩn văn phong tiên hiệp hơn.",
+      "suggestion": "thâm sâu u ám, huyền diệu không thể tả."
+    },
+    "43": {
+      "issue": "Dùng từ 'phân thân thế mạng' chưa chuẩn xác với bản gốc '投影替死' (ảnh tử/phản ảnh thế mạng).",
+      "suggestion": "hình bóng thế mạng hoặc phân thân thế mạng"
+    },
+    "46": {
+      "issue": "Cụm 'một đạo thân ảnh áo xanh' mang cấu trúc Hán Việt thô.",
+      "suggestion": "một bóng áo xanh"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 1049,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "35": {
+      "issue": "Lỗi chính tả 'Hiển thị' bị viết sai thành 'hiển thị' theo kiểu gõ hoặc font chữ có dấu sắc",
+      "suggestion": "Hiển thị"
+    },
+    "50": {
+      "issue": "Thiếu sót cụm từ '鱼尾冠' (búi tóc hình đuôi cá/mũ cá rô). Bản dịch viết '鱼尾观' là sai chữ '冠' thành '观' và dịch thành 'búi tóc đuôi cá' là chưa chuẩn dạng quan miện đạo sĩ.",
+      "suggestion": "hóa thành Lục Áp Đạo Quân dáng người thấp bé cổ quái, đội mũ ngư vĩ, mặc áo bào đỏ rực."
+    },
+    "58": {
+      "issue": "Thiếu động từ trong vế '了你的话语' (đã hoàn thành/chuyển đạt xong lời của ngài/ông). Bản dịch 'đã truyền đạt lời của ngài' ở câu sau có thể chấp nhận nhưng đoạn này bị lủng nghĩa nhẹ do thiếu động từ.",
+      "suggestion": "Đạo Quân, ta đã gặp Thanh Đế, đã chuyển đạt lời của ngài."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1090,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "38": {
+      "issue": "Dùng từ 'thiên vị' cho chữ '徇私' (tuần tư) không hoàn toàn chính xác trong ngữ cảnh này, '徇私' có nghĩa là thiên vị việc công vì tình riêng, trái với quy tắc. Ở đây Bích Cảnh Tuyền niệm tình xưa mà châm chước/nương tay, dùng 'nương tay' hoặc 'châm chước' mượt hơn.",
+      "suggestion": "tạ ơn sự 'châm chước' của Bích Cảnh Tuyền"
+    },
+    "41": {
+      "issue": "Cụm từ 'tròn đầy đầy đủ' bị lặp từ (tròn đầy và đầy đủ đồng nghĩa).",
+      "suggestion": "bản chất cao xa mênh mông tròn đầy sung túc, hoặc bản chất cao xa mênh mông viên mãn tột cùng"
+    }
+  }
+}

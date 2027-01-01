@@ -1,0 +1,25 @@
+{
+  "id": 1076,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "11": {
+      "issue": "Tên nhân vật không thống nhất trong cùng một chương (Đoạn [10] dùng Phúc Hải Vương, đoạn [11] lại dùng Hắc Lân Giao Long, đoạn [26] dùng Phủ Hải Vương).",
+      "suggestion": "Thống nhất gọi là Phúc Hải Vương hoặc Hắc Lân Giao Long toàn văn."
+    },
+    "26": {
+      "issue": "Lỗi gõ sai chính tả tên nhân vật: Phủ Hải Vương.",
+      "suggestion": "Phúc Hải Vương"
+    },
+    "28": {
+      "issue": "Lỗi gõ sai chính tả tên nhân vật: Phủ Hải Vương.",
+      "suggestion": "Phúc Hải Vương"
+    },
+    "34": {
+      "issue": "Lỗi gõ sai chính tả tên nhân vật: Phủ Hải Vương.",
+      "suggestion": "Phúc Hải Vương"
+    }
+  }
+}

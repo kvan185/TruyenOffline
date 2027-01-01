@@ -1,0 +1,37 @@
+{
+  "id": 1081,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "32": {
+      "issue": "Dùng từ 'rẻ tiền' cho quan hệ sư đồ nghe rất phản cảm và thô tục.",
+      "suggestion": "Đổi thành 'hời' (giống câu [1])"
+    },
+    "48": {
+      "issue": "Câu 'Nếu thắng, biết đâu chúng sẽ tìm thêm viện binh, làm tới cùng.' chưa thoát ý đoạn '如果输了，说因... 如果输了... 只有惨胜' ở trên (lẫn lộn thắng thua).",
+      "suggestion": "Nếu thua, biết đâu chúng sẽ tìm thêm viện binh, làm tới bến; cho nên chỉ có thắng một cách thảm hại..."
+    },
+    "50": {
+      "issue": "Lỗi dùng ngoặc kép tiếng Trung lẫn lộn với tiếng Việt ở đầu câu thoại.",
+      "suggestion": "\"Đương nhiên, bằng không làm sao tới lượt ta được Thiên Tôn khâm định...\""
+    },
+    "51": {
+      "issue": "Lỗi dùng ngoặc kép tiếng Trung.",
+      "suggestion": "\"Bài viết chém gió... Phí Chính Đào đột nhiên cảm thấy có chút không đáng tin: \"Sư phụ, hay là con đi Thương Thành mua chút bảo vật phòng thân?\"\""
+    },
+    "53": {
+      "issue": "Lỗi dùng ngoặc kép tiếng Trung.",
+      "suggestion": "\"Không cần, không cần, vi sư ở đây có, hà tất phải đi Thương Thành!\"..."
+    },
+    "58": {
+      "issue": "Lỗi dùng ngoặc kép tiếng Trung.",
+      "suggestion": "\"Thân mang lợi khí, sát tâm tự khởi...\""
+    },
+    "59": {
+      "issue": "Lỗi dùng ngoặc kép tiếng Trung.",
+      "suggestion": "\"Nhóm giao lưu võ đạo gì cơ?\" Phí Chính Đào theo bản năng hỏi."
+    }
+  }
+}

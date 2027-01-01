@@ -1,0 +1,25 @@
+{
+  "id": 1106,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "32": {
+      "issue": "Dùng từ 'tưng tửng' không phù hợp với văn phong võ hiệp - tiên hiệp trang trọng.",
+      "suggestion": "đổi thành 'cục súc' hoặc 'ghẻ lở' hoặc giữ nguyên 'đại ca' (bỏ từ 'tưng tửng' vì bản gốc chỉ là 大哥)"
+    },
+    "42": {
+      "issue": "Cụm 'cổ xưa u thâm' lậm cấu trúc Hán Việt, nghe cứng và chưa thuần Việt.",
+      "suggestion": "Cửa lớn đóng kín, u tịch và cổ kính."
+    },
+    "45": {
+      "issue": "Cụm 'một làm nhân định thắng thiên' (làm từ '一做') dịch sai nghĩa chữ 'làm', và cụm 'lôi kiếp đè đỉnh' chưa mượt.",
+      "suggestion": "Đao kiếm cùng hạ xuống, hào quang vạn trượng, một bên thể hiện nhân định thắng thiên, một bên diễn hóa khai thiên tích địa, giữa tiếng nổ ầm ầm, cấm pháp Tố Nữ Điện vỡ vụn từng tấc, cửa lớn trực tiếp biến mất."
+    },
+    "46": {
+      "issue": "Cụm 'trống trải hư không' lậm cấu trúc Hán, từ 'trống trải' là đủ nghĩa.",
+      "suggestion": "Thế nhưng, bên trong đại điện rộng lớn với bốn cây cột chống đỡ vòm mái, trống không một bóng người, chẳng thấy Huyền Nữ đâu cả!"
+    }
+  }
+}
