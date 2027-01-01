@@ -1,0 +1,33 @@
+{
+  "id": 575,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Câu văn 'Vô viễn phất giới' giữ nguyên Hán Việt trong ngữ cảnh này nghe cụt lủn và tối nghĩa.",
+      "suggestion": "Khắp nơi không chỗ nào không đến, dưới đợt tấn công như vũ bão..."
+    },
+    "19": {
+      "issue": "Cụm 'bị đánh sống sượng rơi xuống' dùng từ 'sống sượng' không phù hợp văn phong võ hiệp.",
+      "suggestion": "nhưng bị đánh cho sinh sôi rơi xuống mặt đất thấp hơn mười mấy trượng..."
+    },
+    "23": {
+      "issue": "Cụm 'thượng cử' là từ Hán Việt chưa được thuần hóa, đọc gượng gạo.",
+      "suggestion": "với thế giơ lên nâng trời"
+    },
+    "39": {
+      "issue": "Câu bị ngắt quãng bởi dấu chấm sai ngữ pháp: 'không sử dụng bí bảo và dính nhân quả. Mạnh Kỳ tự nhận...' và cụm 'chiếm tiện nghi đối phương' chưa mượt.",
+      "suggestion": "nếu sức mạnh của Trần Văn Đăng hoàn toàn quy về bản thân, không sử dụng bí bảo và dính nhân quả thì Mạnh Kỳ tự nhận phải dùng hết thủ đoạn mới có thể chiến thắng, đây vẫn là chiếm chút hời vì đối phương không có chiêu thức pháp thân và tuyệt học ngoại cảnh lợi hại."
+    },
+    "40": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "58": {
+      "issue": "Cụm 'Ngươi là căn cơ gì?' lậm cấu trúc Hán (你是何根脚)",
+      "suggestion": "Ngươi vốn là loài gì? / Ngươi có lai lịch ra sao?"
+    }
+  }
+}

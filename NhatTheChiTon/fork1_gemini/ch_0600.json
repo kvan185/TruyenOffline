@@ -1,0 +1,37 @@
+{
+  "id": 600,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi chính tả từ 'chỉ言词组'",
+      "suggestion": "Đổi 'chỉ言词组' thành 'chỉ ngôn xưng ngữ' hoặc 'lời nói ngắn gọn'."
+    },
+    "16": {
+      "issue": "Dịch chưa thoát nghĩa từ '苦主'",
+      "suggestion": "Đổi 'chủ khổ' thành 'người bị hại'."
+    },
+    "21": {
+      "issue": "Dịch sai từ '贵' (tầng lớp quý tộc) thành 'Quý tiện'",
+      "suggestion": "Đổi 'Quý tiện không chỉ là sự phân biệt' thành 'Tầng lớp quý tộc không chỉ cao ngạo'."
+    },
+    "32": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Lỗi chính tả từ '不再少数'",
+      "suggestion": "Đổi 'không ít đại đạo cường tặc' thành 'không ít đại đạo cường tặc' hoặc 'không dưới số ít'."
+    },
+    "59": {
+      "issue": "Dịch lặp từ 'cảnh giới': 'binh tốt cảnh giới đã sớm đề phòng, ba năm người thành một đội'",
+      "suggestion": "Nhưng binh lính cảnh giới đã sớm đề phòng, ba bốn người thành một đội, chặn lại bắt giữ."
+    },
+    "65": {
+      "issue": "Câu văn chuyển ý lộn xộn giữa lời trần thuật và độc thoại nội tâm của nhân vật, dễ gây khó hiểu.",
+      "suggestion": "Giang Chỉ Vi và Nguyễn Ngọc Thư không ngẩng đầu, bước chân lảo đảo nhưng tâm trạng lại vô cùng vui vẻ: Các ngươi không phải muốn bắt bọn ta sao? Ta chủ động vào đại lao cho các ngươi xem!"
+    }
+  }
+}

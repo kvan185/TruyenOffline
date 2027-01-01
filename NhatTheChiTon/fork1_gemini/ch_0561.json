@@ -1,0 +1,45 @@
+{
+  "id": 561,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "6": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dùng từ 'đồng thanh lên tiếng' chưa chuẩn xác vì nhân vật chỉ lần lượt nói theo lượt.",
+      "suggestion": "Mạnh Kỳ và Giang Chỉ Vi lần lượt lên tiếng, giọng điệu nặng nề."
+    },
+    "37": {
+      "issue": "Dịch sai nghĩa từ '尚玄' (thích màu đen/mặc huyền y). '玄' ở đây là màu đen, '尚' mang nghĩa chuộng, ưa chuộng hoặc mặc áo đen.",
+      "suggestion": "Cù Cửu Nương đã đợi sẵn ở đó, y phục vẫn một màu đen huyền, làm nổi bật làn da trắng như tuyết, càng thêm kiều diễm."
+    },
+    "41": {
+      "issue": "Thừa chữ 'dạo' hoặc cấu trúc lặp trong 'nói đạo:'",
+      "suggestion": "Mạnh Kỳ lắc đầu nói: “Tạm thời chưa gấp, ta có việc quan trọng muốn diện kiến Thiên Tôn.”"
+    },
+    "50": {
+      "issue": "Dịch nhầm '赐福天官' (Xưởng/Thứ Phúc Thiên Quan) thành Thất Phúc",
+      "suggestion": "“Thứ Phúc Thiên Quan”"
+    },
+    "59": {
+      "issue": "Dịch nhầm '掌福' (Chưởng Phúc) thành Xưởng Phúc",
+      "suggestion": "“Chưởng Phúc Thiên Dao”"
+    },
+    "60": {
+      "issue": "Dịch nhầm '赐福天官' thành Tứ Phúc (phải đồng nhất với đoạn trên là Xưởng Phúc hoặc Thứ Phúc)",
+      "suggestion": "“Thứ Phúc Thiên Quan” Chu Thu Sơn"
+    },
+    "81": {
+      "issue": "Cụm 'âm thầm thông đồng với nhau' dịch từ '暗通曲款' nghe hơi có sắc thái tiêu cực hoặc tầm thường, không hợp với văn phong tiên hiệp trang trọng.",
+      "suggestion": "Lĩnh giáo sự lợi hại của Ngũ Sắc Thần Chưởng, không ngờ hắn và Hàn thí chủ đã liên thủ từ trước."
+    }
+  }
+}

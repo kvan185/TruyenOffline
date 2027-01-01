@@ -1,0 +1,29 @@
+{
+  "id": 608,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi chính tả dấu câu: 'trừ khi tình cờ gặp gỡ, bằng không rất khó tìm thấy.' Chữ 'phóng' trong bản dịch bị gõ nhầm thành dấu chấm 'bằng không.'",
+      "suggestion": "trừ khi tình cờ gặp gỡ, bằng không rất khó tìm thấy."
+    },
+    "22": {
+      "issue": "Lỗi chính tả: từ 'quốt cước' (hoặc 'quốt cạo') bị gõ thành 'quốc蹉' trong bản gốc, tiếng Việt dịch 'mờ ám' nhưng chữ Hán là 龌龊 (ốc xì - dơ bẩn, mờ ám). Chữ 'quốt cước' không chuẩn.",
+      "suggestion": "mờ ám"
+    },
+    "34": {
+      "issue": "Lỗi chính tả: 'biến hóa thành con chuột' thay vì 'biến hóa làm con chuột' cho mượt.",
+      "suggestion": "biến thành chuột"
+    },
+    "44": {
+      "issue": "Dịch đảo trật tự tên gọi '“飞鸟”孟奇' thành 'Mạnh Kỳ 'phi điểu'', làm gián đoạn nhịp văn biệt hiệu.",
+      "suggestion": "Đổi thành: 'Phi điểu' Mạnh Kỳ lặng lẽ nhìn cặp song sinh này..."
+    },
+    "46": {
+      "issue": "Thiếu từ '罗教' trong bản dịch gốc tiếng Trung '难道是道所赠' (bản gốc có chữ 道 nhưng thực chất là viết tắt hoặc thiếu chữ La, tuy nhiên ở đây trong bối cảnh La Giáo xét theo đoạn 46 trước đó: 'nếu là do La Giáo tặng'). Cụm 'thái âm bổ dương' chưa chuẩn văn phong tiên hiệp, phải là 'thải âm bổ dương'.",
+      "suggestion": "Chẳng lẽ là do La Giáo tặng, cung cấp cho Đoan Mộc Bắc thải âm bổ dương..."
+    }
+  }
+}

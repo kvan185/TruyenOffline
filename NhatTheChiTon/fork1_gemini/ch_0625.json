@@ -1,0 +1,37 @@
+{
+  "id": 625,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "31": {
+      "issue": "Cụm từ \"có chút vội vàng\" dịch từ \"颇有点急吼吼味道地\" chưa lột tả hết sắc thái lém lỉnh, suồng sã trong tiếng Trung.",
+      "suggestion": "có vẻ khá là sốt sắng"
+    },
+    "34": {
+      "issue": "Lỗi chính tả dấu câu giữa hai vế câu: \"...thánh khiết và thương xót hơn nhiều. 'Nàng' y phục nửa hở...\"",
+      "suggestion": "thánh khiết và thương xót hơn nhiều, "
+    },
+    "44": {
+      "issue": "Thiếu sót dịch thuật: '与不灭元神相融一' dịch thiếu chữ 相 (hoặc bị gộp), và vế sau dịch 'nhiếp phục mọi tạp niệm' chưa sát nghĩa 'chế trụ/thu nhiếp các loại dục niệm' như đoạn trên.",
+      "suggestion": "Phật âm như sấm, chữ \"Ta\" ấy vượt lên trên mọi loại dục niệm, hòa làm một với Bất Diệt Nguyên Thủy Tướng, nhiếp trụ mọi loại dục niệm."
+    },
+    "45": {
+      "issue": "Cụm 'hơi thở dài mà dày đặc' nghe thô và không sát nghĩa chữ '绵厚' (miên hậu: dài lâu và thâm hậu/sâu lắng).",
+      "suggestion": "Máu chảy chậm lại, nhịp tim bình ổn, hơi thở kéo dài mà thâm sâu, Mạnh Kỳ đã thoát khỏi..."
+    },
+    "56": {
+      "issue": "Lỗi lặp từ 'cơ hội' trong câu: 'chờ đợi cơ hội trở thành đệ tử nam có cơ hội tiếp cận Tuyệt Đao'.",
+      "suggestion": "Ngày mai? Lòng Mạnh Kỳ thắt lại, chẳng lẽ đêm nay phải để \"Độc Thủ\" biến mất, đổi một thân phận khác lẻn vào đảo, chờ đợi thời cơ trở thành nam đệ tử có cơ hội tiếp cận Tuyệt Đao."
+    },
+    "59": {
+      "issue": "Cụm 'Địa Sát số biến hóa' giữ nguyên dạng Hán Việt có phần khó hiểu đối với ngữ cảnh phép biến hóa 36 thiên cương 72 địa sát.",
+      "suggestion": "Dựa theo những gì nhìn thấy dọc đường, Mạnh Kỳ phát hiện nơi này nuôi rất nhiều linh thú, chúng lấy dã thú làm thức ăn, nếu mình biến thành chuột hay thứ gì khác, còn phải đề phòng chúng tấn công, sơ sẩy một chút là lộ tẩy; còn các sinh vật nhỏ bé như côn trùng, thì phải đợi đến lúc luyện được phép biến hóa Địa Sát mới làm được."
+    },
+    "61": {
+      "issue": "Dư dấu ngoặc đơn mở ngoặc ở cuối câu.",
+      "suggestion": "Dùng lý do gì để Độc Thủ biến mất mà không khiến người ta nghi ngờ mục đích, rồi lùng sục khắp đảo?"
+    }
+  }
+}

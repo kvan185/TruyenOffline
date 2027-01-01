@@ -1,0 +1,33 @@
+{
+  "id": 601,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "19": {
+      "issue": "Lỗi chính tả 'trên' thành 'zain'",
+      "suggestion": "Có đại trận đất phong, có trận đồ quân ngũ, với thực lực Ngoại Cảnh của bản thân, dù Tông Sư đích thân tới, trong chốc lát cũng không thể phá vỡ, Tô Mặc có đức có tài gì mà dám buông lời cuồng vọng?"
+    },
+    "32": {
+      "issue": "Lỗi gõ phì '接来而落'",
+      "suggestion": "Theo nhát trường đao chém xuống, năm đạo tia chớp to bằng thùng nước liên tiếp giáng xuống, hòa quyện cùng đao khí lôi quang, với thế thái hùng vĩ đáng sợ chém thẳng vào đại trận."
+    },
+    "61": {
+      "issue": "Câu 'Nay Công Dương Đăng, mai Tăng với Bạc' dịch chưa thoát ý và sai tên nhân vật (Công Dương Tăng và Công Dương Bạc bị gộp thành 'Tăng với Bạc').",
+      "suggestion": "Nay là Công Dương Đăng, ngày mai sẽ đến lượt Công Dương Tăng và Công Dương Bạc."
+    },
+    "62": {
+      "issue": "Cụm 'buộc hiếu đại' lủng củng và sai từ ('hiếu đại' không có nghĩa, tiếng Trung là 扎孝带 = buộc khăn tang).",
+      "suggestion": "...khoác bạch bào, chít khăn tang, viết chữ bất nghĩa..."
+    },
+    "83": {
+      "issue": "Cụm 'không sở trường' đặt sai vị trí, làm nghĩa câu bị ngược (đang nói là dùng thứ không sở trường để đấu mà đối phương không chịu).",
+      "suggestion": "Hừ, ta vốn chỉ muốn dùng miệng lưỡi, trị quốc và nội hàm không phải sở trường để đấu với các ngươi, các ngươi lại không chịu, cứ ép ta phải dùng đến thứ sở trường nhất!"
+    },
+    "85": {
+      "issue": "Cụm 'tự cam đọa lạc' (tự cam chịu sa đọa) không sát nghĩa với '自暴自弃' (tự bạo tự khí - buông xuôi, chán nản, mặc kệ bản thân).",
+      "suggestion": "Giây phút này, Mạnh Kỳ có chút 'buông xuôi mặc kệ'..."
+    }
+  }
+}

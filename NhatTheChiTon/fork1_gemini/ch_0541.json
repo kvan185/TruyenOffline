@@ -1,0 +1,85 @@
+{
+  "id": 541,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 6,
+  "flagged_count": 19,
+  "flagged": {
+    "5": {
+      "issue": "Câu dịch bị cụt lủn, thiếu đoạn cuối.",
+      "suggestion": "hoàn thiện câu: ...mặc áo cà sa, tay xách giới đao, xuất hiện trước cửa Hán Hải đệ nhất gia, ngẩng đầu nhìn Mạnh Kỳ, khí cơ từ xa khóa chặt."
+    },
+    "7": {
+      "issue": "Đại từ nhảy ngôi từ 'mình/ông ấy' sang 'hắn' hoặc lẫn lộn góc nhìn.",
+      "suggestion": "với cảm ứng huyền công của hắn, vừa rồi vậy mà cũng không phát hiện ra!"
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '粗犷' chưa dịch.",
+      "suggestion": "Tên lạt ma dung mạo thô kệch đạp không mà bước..."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dùng từ 'vô vọng chi tai' (tai họa vô vọng) chưa thuận tai bằng 'tai bay vạ gió' trong ngữ cảnh võ hiệp.",
+      "suggestion": "Xem ra Cửu Nương gặp phải tai bay vạ gió rồi?"
+    },
+    "20": {
+      "issue": "Dịch nhầm '谢酒鬼' (Tạ Tửu Quỷ) thành 'Xạ Tửu Quỷ'.",
+      "suggestion": "Chuyện này và vụ Tạ Tửu Quỷ bị tập kích..."
+    },
+    "25": {
+      "issue": "Lỗi lậm cấu trúc Hán '来往外景哪会不驻足观看' và 'Pháp sư lời này đại ngộ'.",
+      "suggestion": "\"Pháp sư nói thế thật sai lầm, Lưu Sa Tập xảy ra biến hóa lớn như vậy, ngoại cảnh qua lại nào có ai không dừng chân quan sát?\""
+    },
+    "26": {
+      "issue": "Cụm 'Một lần toàn lực mà làm' rất cứng nhắc.",
+      "suggestion": "Vừa dốc toàn lực, Mạnh Kỳ lập tức cảm nhận được sự bất thường của Lưu Sa Tập..."
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '挺拔' chưa dịch.",
+      "suggestion": "...người dẫn đầu mặc thanh bào, tư thái hiên ngang, ý hứng nhàn du..."
+    },
+    "30": {
+      "issue": "Lỗi dịch nghĩa '笃信' (sùng tín/tin tưởng sâu sắc) và '渊源深厚' (cơ duyên/giao tình sâu đậm). Chữ 'cừu' trong duyên cừu là thù hận, sai hoàn toàn.; Lỗi chính tả 'Hàn Hải' thay vì 'Hán Hải'.",
+      "suggestion": "...đối với việc Thái tử đến Hán Hải không còn thấy kỳ lạ."
+    },
+    "32": {
+      "issue": "Cụm 'không quá chuẩn mực Ngoại Cảnh' tối nghĩa.",
+      "suggestion": "...đều chỉ có thực lực Ngoại cảnh bình thường..."
+    },
+    "36": {
+      "issue": "Còn sót chữ Hán; Lỗi chính tả 'tiền往常往'.",
+      "suggestion": "...đều bị Thần Chưởng hấp dẫn, hướng về Ngư Hải và Tham Hãn..."
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'Hàn Hải'.",
+      "suggestion": "E rằng việc điều tra dị thường ở rìa Hán Hải là một chuyện..."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Lọt tiếng Anh 'Thiên Ladder' và dịch sai 'tin tâm' (tự tin), 'hư không' (không)",
+      "suggestion": "tầng thứ nhất Thiên Tiền/Thiên Thê, nhưng ta vẫn có lòng tin hạ được ngươi, không có gian nan, tự nhiên không còn gì!"
+    },
+    "48": {
+      "issue": "Lọt tiếng Anh 'Thiên Ladder'",
+      "suggestion": "tầng thứ nhất Thiên Thê."
+    },
+    "49": {
+      "issue": "Lọt tiếng Anh 'Thiên Ladder' và dịch sai 'tin tâm'",
+      "suggestion": "Không lạ gì hắn lại tự tin đến vậy đối với đối thủ dưới tầng thứ nhất Thiên Thê!"
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Dịch sai 'không chịu giáo huấn kẻ vô danh' (bản gốc: kiếm không chém/không thèm tuốt ra với kẻ vô danh)",
+      "suggestion": "bảo kiếm của tại hạ không chém kẻ vô danh!"
+    }
+  }
+}

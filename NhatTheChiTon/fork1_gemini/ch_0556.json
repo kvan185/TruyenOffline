@@ -1,0 +1,25 @@
+{
+  "id": 556,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 114,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "18": {
+      "issue": "Câu 'A Nan trong tăng bào trắng dựng đứng tay trái' lậm cấu trúc Hán, đọc cứng và khó hiểu.",
+      "suggestion": "A Nan mặc tăng bào trắng, tay trái dựng trước ngực"
+    },
+    "38": {
+      "issue": "Thiếu từ sau cụm 'có chút', câu văn bị cụt nghĩa (có chút gì đó tăng nhanh?).",
+      "suggestion": "Mạnh Kỳ không khỏi tim đập nhanh hơn, thứ chờ đợi mình sẽ là gì?"
+    },
+    "54": {
+      "issue": "Câu dịch thiếu động từ (孟奇越危险越冷静之人 -> Mạnh Kỳ là người...)",
+      "suggestion": "Mạnh Kỳ là người càng nguy hiểm lại càng bình tĩnh,"
+    },
+    "98": {
+      "issue": "Cụm 'Hãn Hải qua vách núi' dịch sai từ '瀚海戈壁' (Hãn Hải戈壁 - Gobi Hãn Hải / sa mạc Gobi)",
+      "suggestion": "Không Văn nhìn về phía sa mạc Gobi"
+    }
+  }
+}

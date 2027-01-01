@@ -1,0 +1,49 @@
+{
+  "id": 558,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "20": {
+      "issue": "Dấu ngoặc kép và chữ cái đầu câu bị lỗi format lộn xộn.",
+      "suggestion": "\"Nguyện nghe tường tận!\" Mạnh Kỳ thần tình chấn động."
+    },
+    "22": {
+      "issue": "Lậm cấu trúc Hán ngữ và từ Hán Việt thừa thãi ('Pháp Thân tích niên').; Dịch sai cụm '宙光碎片' (trước đó dịch là Trụ Quang mảnh vỡ, ở đây lại để nguyên trật tự Hán Việt ngược ngữ).",
+      "suggestion": "Tô thí chủ, đã từng nghe qua 'mảnh vỡ Trụ Quang' chưa?"
+    },
+    "24": {
+      "issue": "Lỗi lặp từ và cấu trúc cứng nhắc.",
+      "suggestion": "Có lẽ là do đại năng giao thủ, có lẽ do thiên địa dị biến, hoặc vì cơ duyên nào khác, thế giới của chúng ta thỉnh thoảng sẽ xuất hiện sự đổ vỡ..."
+    },
+    "25": {
+      "issue": "Lại lỗi trật tự cụm từ '宙光碎片'.",
+      "suggestion": "Thông thường mà nói, loại mảnh vỡ Trụ Quang này rất không ổn định..."
+    },
+    "31": {
+      "issue": "Thành ngữ '千丝万缕的联系' dịch là 'nghìn sợi tơ vạn sợi tóc' nghe rất văn phong dịch máy/cứng nhắc.",
+      "suggestion": "Trụ Quang mảnh vỡ bắt nguồn từ thế giới của chúng ta, có mối liên hệ tơ hào vạn mối..."
+    },
+    "34": {
+      "issue": "Lỗi trật tự từ '宙光碎片'.",
+      "suggestion": "Bên trong mảnh vỡ Trụ Quang chỉ để lại truyền thuyết..."
+    },
+    "38": {
+      "issue": "Lỗi trật tự từ '宙光碎片'.; Lỗi trật tự từ '宙光碎片'.",
+      "suggestion": "Nơi này hẳn là mảnh vỡ Trụ Quang nhỏ lấy A Nan mật cảnh làm cốt lõi..."
+    },
+    "48": {
+      "issue": "Dịch nhầm cụm 'thân tử đạo tiêu' (thân xác hủy diệt)",
+      "suggestion": "Sửa '邪魔身陨' thành 'thân xác tà ma vẫn lạc' hoặc 'tà ma vẫn lạc'."
+    },
+    "58": {
+      "issue": "Dịch sai thành ngữ 'tiềm hóa mặc nhiễm' (潛移默化 - tiềm hóa mặc hóa/ảnh hưởng ngầm), cấu trúc hơi cứng.",
+      "suggestion": "Sửa 'có thể tiềm hóa mặc nhiễm dụ dỗ người khác sa đọa' thành 'có thể mưa dầm thấm lâu, dẫn dụ người ta sa đọa'."
+    },
+    "69": {
+      "issue": "Dịch sai tên riêng '宙光' thành 'Chu Quang' (ở các đoạn trên đã dịch đúng là Trụ Quang).",
+      "suggestion": "Sửa 'mảnh vụn Chu Quang' thành 'mảnh vỡ Trụ Quang'."
+    }
+  }
+}

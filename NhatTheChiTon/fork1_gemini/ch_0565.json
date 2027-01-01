@@ -1,0 +1,37 @@
+{
+  "id": 565,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "13": {
+      "issue": "Dịch pinyin/nguyên văn lỗi (Hán Việt sống sượng): 'giác ngộ đối phương hữu thối khứ chi ý...', lọt cả tiếng Trung.",
+      "suggestion": "hốt nhiên phát hiện đối phương có ý định rút lui, đồng thời lại cảm ứng được tổng cương thần chưởng sắp rơi vào tay con quái vật kia, trong lòng khẽ động."
+    },
+    "14": {
+      "issue": "Lỗi convert/pinyin nguyên văn: 'Dữ yêu vương nhi ngôn, đỉnh cái điếu dụng...', chưa dịch nghĩa.",
+      "suggestion": "Đối với yêu vương mà nói, 'Như Lai Thần Chưởng' có tích sự gì đâu, nếu không phải tính toán nhân cơ hội này suy yếu nhân tộc, e là lười nhác nhúng tay!"
+    },
+    "16": {
+      "issue": "Lỗi convert/pinyin nguyên văn đoạn đầu và cuối.",
+      "suggestion": "Bỗng nhiên xung quanh Quỳ Ngưu Yêu vương vang lên tiếng 'phụt phụt phụt' không dứt, lôi quang thanh tử hộ thể của hắn bị đâm thủng vô số lỗ nhỏ. Nếu không phải nhục thân của yêu vương lợi hại, lại có lôi quang đỡ phần lớn uy lực, sợ là đã biến thành cái sàng!"
+    },
+    "17": {
+      "issue": "Lỗi convert/pinyin.",
+      "suggestion": "Điều quan trọng nhất là, nó vẫn chưa hiểu rõ kiếm khí từ đâu bay tới!"
+    },
+    "19": {
+      "issue": "Lỗi convert/pinyin nguyên văn: 'Tại nã quan lai...', dịch sai đại từ nhân xưng và lộn xộn chữ Hán Việt.",
+      "suggestion": "Theo hắn thấy, tổng cương thần chưởng tuy trân quý, có thể dùng làm nền tảng truyền thừa, nhưng bản thân chỉ có thể coi như tham khảo, Đông Hải Kiếm Trang cũng không thiếu truyền thừa. Lấy được thì tất nhiên tốt, nhưng không đáng vì nó mà bất chấp hậu quả."
+    },
+    "20": {
+      "issue": "Dịch sai tên nhân vật 'Xung Hòa' thành 'Thụy Hòa' hoặc để lẫn lộn ở các câu trước (câu này đúng tên Xung Hòa nhưng đoạn trên lệch).",
+      "suggestion": "Nếu Xung Hòa ngã xuống, bản thân hắn và Thôi Thanh Hà trừ phi lập tức rút lui, không tranh đoạt tổng cương thần chưởng nữa, bằng không tất sẽ bị yêu vương và Hàn Quảng nhắm tới. Dù không đi vào vết xe đổ của Xung Hòa, e rằng cũng phải trả cái giá cực kỳ đắt đỏ."
+    },
+    "53": {
+      "issue": "Lỗi chính tả tên riêng Lan Kha Tự bị đổi thành Lan Kơ Tự hoặc sai dấu",
+      "suggestion": "Xung Hòa không lộ diện, là vị kia của Lan Kha Tự, hay là Lục Đại Tiên Sinh?"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 619,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "22": {
+      "issue": "Dùng từ 'chém hại' không tự nhiên trong văn cảnh võ hiệp.",
+      "suggestion": "Thay 'chém hại' bằng 'tập kích' hoặc 'sát hại'."
+    },
+    "29": {
+      "issue": "Dịch sót cụm '蓝血人不现' (Người máu xanh không hiện diện/chưa xuất hiện).",
+      "suggestion": "Người máu xanh không hiện thân, việc nội bộ nhà họ Vân..."
+    },
+    "40": {
+      "issue": "Câu 'Nói chuyện chưa dứt' cứng nhắc, lậm cấu trúc Hán '说话间'.",
+      "suggestion": "Trong lúc nói, hắn từ từ quỳ xuống..."
+    },
+    "44": {
+      "issue": "Dùng đại từ 'chúng' không phù hợp khi dịch hai nữ nhân phái nữ, và 'phàm thủy giai địch' để nguyên Hán Việt trong ngoặc kép nhưng sắc thái câu chưa mượt.",
+      "suggestion": "Nhưng giờ đây, hô hấp của hai nàng trở nên dập dồn..."
+    },
+    "53": {
+      "issue": "Thiếu chữ 'nhất' trong 'của người' hoặc dịch sót ý '蓝血人之[事]'. Bản dịch: 'từ từ tiết lộ chuyện Lam Huyết Nhân cho Nhậm Tam gia'. Và lưu ý tên nhân vật阮三爷 bản dịch trước là Nguyễn Tam gia, câu 53 và 55 dùng Nhậm Tam gia là lẫn lộn.",
+      "suggestion": "Tốt nhất nên tiết lộ chuyện Lam Huyết Nhân cho Nguyễn Tam gia."
+    },
+    "55": {
+      "issue": "Nguyễn Tam gia ở câu 53 bị đổi thành Nhậm Tam gia ở câu 55 (阮=Nguyễn).",
+      "suggestion": "Chẳng lẽ nói cho các ngươi biết ta phát hiện Nguyễn Tam gia rất quan tâm đến Lam Huyết Nhân?... Nhậm gia sửa thành Nguyễn gia."
+    },
+    "57": {
+      "issue": "魔痕 dịch thành 'Ma Vân' là sai nghĩa (Hệ thống tên đã khóa hoặc từ gốc 魔痕 là Ma Ngân/Vết ma).",
+      "suggestion": "...làm rõ chuyện Ma Ngân!"
+    }
+  }
+}

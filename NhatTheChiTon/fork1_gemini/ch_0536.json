@@ -1,0 +1,45 @@
+{
+  "id": 536,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm tên riêng thành Ní Điêu (đây là thành ngữ 'mức độ bùn nặn cũng có mấy phần hỏa khí')",
+      "suggestion": "Đối diện với kẻ như vậy, ngay cả bùn nặn cũng có mấy phần hỏa khí"
+    },
+    "23": {
+      "issue": "Nhân vật '楼伽' (Lâu伽) bị dịch nhầm thành 'La Già'",
+      "suggestion": "Đúng lúc Lâu伽 sắp bất chấp tất cả mà tấn công"
+    },
+    "25": {
+      "issue": "Nhân vật '楼伽' (Lâu伽) bị dịch nhầm thành 'La Già'",
+      "suggestion": "Bất ngờ trước phản ứng của Lâu伽"
+    },
+    "26": {
+      "issue": "Nhân vật '楼伽' (Lâu伽) bị dịch nhầm thành 'La Già'",
+      "suggestion": "Lâu伽 liếc nhìn hai người"
+    },
+    "30": {
+      "issue": "Cụm '传音入 mật道' dịch thừa chữ 'đạo'",
+      "suggestion": "Giang Chỉ Vi truyền âm nhập mật:"
+    },
+    "61": {
+      "issue": "Lỗi Hán Việt thô 'Hùng bối cao tính đại danh'",
+      "suggestion": "Hảo hán cao tính đại danh?"
+    },
+    "64": {
+      "issue": "Cụm 'bất đắc dĩ' không khớp nghĩa '无可无不可' (thong thả/tùy ý/không sao cả)",
+      "suggestion": "liền tùy ý theo Tiền Giai vào lầu rượu"
+    },
+    "72": {
+      "issue": "Lỗi đánh máy 'không bám theo được'",
+      "suggestion": "tiếc là không theo kịp"
+    },
+    "79": {
+      "issue": "Lỗi đánh máy 'cao cất' và 'Phát Mật' (Bố Mật)",
+      "suggestion": "cấp bậc tuyệt đỉnh cao thủ, sắp tới... cũng từ Bố Mật"
+    }
+  }
+}

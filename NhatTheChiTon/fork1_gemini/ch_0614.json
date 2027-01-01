@@ -1,0 +1,21 @@
+{
+  "id": 614,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Dịch sót hoặc cứng nhắc từ 'Thiên Ladder' (thiên thê).",
+      "suggestion": "Mới ngoài năm mươi tuổi đã bước qua tầng thứ nhất của thiên thê, mười năm gần đây..."
+    },
+    "45": {
+      "issue": "Tên nhân vật '乌横剑' bị dịch sai âm là Ô Hềng Kiếm, phải là Ô Hoành Kiếm (giống các câu 59, 61...).",
+      "suggestion": "Ô Hoành Kiếm"
+    },
+    "46": {
+      "issue": "Tên nhân vật '乌横剑' bị dịch sai âm là Ô Hềng Kiếm, phải là Ô Hoành Kiếm.",
+      "suggestion": "Ô Hoành Kiếm"
+    }
+  }
+}

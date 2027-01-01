@@ -1,0 +1,45 @@
+{
+  "id": 546,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Tứ Phúc Thiên Cung bị dịch thành tên nhân vật thay vì cơ quan/thế lực",
+      "suggestion": "tâm linh và tinh thần của Tứ Phúc Thiên Cung"
+    },
+    "7": {
+      "issue": "Lỗi chính tả Hán Việt: Xương Tử Quyền thay vì Cương Thi Quyền, xương tử thay vì cương thi",
+      "suggestion": "tu luyện “Cương Thi Quyền” lẽ nào sẽ thực sự biến thành cương thi?"
+    },
+    "15": {
+      "issue": "Lỗi nghĩa từ 'phận' và 'tiền đồ': 性格破烂 -> tính cách tàn nhẫn (hoặc tệ hại), 菜钱饭钱 -> tiền thức ăn tiền cơm",
+      "suggestion": "nhưng thần thái lạnh lùng, tính cách tệ hại. Không chút sắc mặt tốt với khách, nhưng tiền thức ăn tiền cơm lại định giá cực kỳ đắt đỏ..."
+    },
+    "22": {
+      "issue": "Lỗi chính tả Hán Việt: địa hạm ám hà",
+      "suggestion": "Chẳng phải nàng đang ở trong địa đạo ám hà giữa Ngư Hải và Thàm Hãn sao?"
+    },
+    "25": {
+      "issue": "Lỗi chính tả Hán Việt: địa hạm ám hà",
+      "suggestion": "mà lúc đó chúng ta vừa mới thám hiểm địa đạo ám hà xong."
+    },
+    "27": {
+      "issue": "Lỗi chính tả Hán Việt: địa hạm ám hà",
+      "suggestion": "Nếu Cửu Nương thật sự ở Thàm Hãn, vậy “Cửu Nương” trong địa đạo ám hà là ai?!"
+    },
+    "29": {
+      "issue": "Lỗi chính tả Hán Việt: địa hạm ám hà",
+      "suggestion": "bẫy rập gần địa đạo ám hà còn hung hiểm hơn chúng ta suy đoán!"
+    },
+    "33": {
+      "issue": "Lỗi chính tả Hán Việt: qua bích",
+      "suggestion": "Hãn Hải cát vách có lẽ là một trong những nơi thuận lợi nhất cho việc độn thổ"
+    },
+    "52": {
+      "issue": "Lỗi chính tả 'có课黑痣'",
+      "suggestion": "dưới lông mày phải có một nốt ruồi đen."
+    }
+  }
+}

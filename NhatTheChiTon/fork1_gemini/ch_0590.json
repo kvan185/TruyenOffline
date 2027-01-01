@@ -1,0 +1,21 @@
+{
+  "id": 590,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "27": {
+      "issue": "Lỗi chính tả từ 'mệnh' thành 'lệnh' trong cụm 'đặt tên là Mặc Thư'",
+      "suggestion": "đặt tên là 'Mặc Thư'!"
+    },
+    "28": {
+      "issue": "Lỗi dịch thuật cụm 'túy nạp đích thiên khí nguyên khí' (吐纳的天气元气)",
+      "suggestion": "thổi nạp thiên địa nguyên khí"
+    },
+    "53": {
+      "issue": "Lỗi ngắt câu thành hai câu độc lập trong tiếng Việt: '故而即使外景。也只能按照几条固定的通道穿过。'",
+      "suggestion": "cho nên dù là Ngoại Cảnh cũng chỉ có thể đi theo vài con đường cố định để xuyên qua."
+    }
+  }
+}

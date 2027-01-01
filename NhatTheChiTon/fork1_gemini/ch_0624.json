@@ -1,0 +1,33 @@
+{
+  "id": 624,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "27": {
+      "issue": "Lỗi chính tả 'đã không thể无视直视'",
+      "suggestion": "Đã sửa thành 'không thể nhìn thẳng'."
+    },
+    "34": {
+      "issue": "Dư chữ 'đạo' trong 'đạo欢喜一脉'",
+      "suggestion": "Sửa thành 'Hoan Hỉ nhất mạch'."
+    },
+    "38": {
+      "issue": "Lỗi chính tả '若弱风扶柳'",
+      "suggestion": "Sửa thành 'nhược phong phù liễu' hoặc 'như gió trước liễu'."
+    },
+    "43": {
+      "issue": "Dùng từ 'nữ phương' lậm cấu trúc Hán (女方), tiếng Việt nên dùng 'phía nữ' hoặc 'đối phương'.",
+      "suggestion": "nếu phía nữ thực lực không cao thì còn đỡ... nếu phía nữ có cấp bậc Ngoại Cảnh"
+    },
+    "54": {
+      "issue": "Dịch cụm '性命双丢' thành 'tính mạng và nguyên thần đều mất' bị lặp ý và chưa mượt.",
+      "suggestion": "mất cả tính mạng lẫn tu vi"
+    },
+    "57": {
+      "issue": "Lỗi dịch '多年未久' (nhiều năm không gặp) thành 'nhiều năm không lâu'.",
+      "suggestion": "nhiều năm không gặp"
+    }
+  }
+}

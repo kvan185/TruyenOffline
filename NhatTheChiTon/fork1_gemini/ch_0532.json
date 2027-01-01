@@ -1,0 +1,77 @@
+{
+  "id": 532,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 1,
+  "flagged_count": 17,
+  "flagged": {
+    "17": {
+      "issue": "Tên nhân vật Phương Hoa ngâm (方华吟) bị tách sai thành Phương Hoa ngâm và lỗi xưng hô sai văn cảnh.",
+      "suggestion": "Đổi thành: Ta Phương Hoa Ngâm sống hai mươi ba năm..."
+    },
+    "20": {
+      "issue": "Tên nhân vật Phương Hoa ngâm bị tách sai.; Dịch nhầm từ '求肯' (cầu xin/bái sư) thành 'Cầu Khẩn' và gọi Mạnh Kỳ là 'ông họ Tô'.",
+      "suggestion": "Đổi thành: ...cùng ta bái sư cầu xin, cho đến khi Tiên sinh họ Tô và cô nương họ Giang ưng thuận."
+    },
+    "21": {
+      "issue": "Gọi Mạnh Kỳ là 'ông họ Tô' không phù hợp ngữ cảnh tiên hiệp trẻ tuổi.",
+      "suggestion": "Đổi thành: ...Tiên sinh họ Tô chẳng hề tỏ thái độ gì."
+    },
+    "27": {
+      "issue": "Gọi Mạnh Kỳ là 'ông họ Tô'.",
+      "suggestion": "Đổi thành: Sau khi thấy ‘tiên tích’ nội cảnh ngoại hiển của Tiên sinh họ Tô..."
+    },
+    "39": {
+      "issue": "Gọi Mạnh Kỳ là 'ông họ Tô'.",
+      "suggestion": "Đổi thành: ...dám cướp của Tiên sinh họ Tô và cô nương họ Giang..."
+    },
+    "41": {
+      "issue": "Dùng sai đại từ xưng hô hoặc gõ sai chính tả 'Sû'",
+      "suggestion": "Sử dụng 'Su' cho đúng với tên 苏先生 (Tô tiên sinh) ở các đoạn sau, hoặc 'Sô'."
+    },
+    "45": {
+      "issue": "Cụm từ 'sau đó mới thương người' nghe rất thô và cứng nhắc",
+      "suggestion": "sau đó mới đả thương người"
+    },
+    "53": {
+      "issue": "Từ 'nhân thế mà' lạm dụng cấu trúc Hán Việt, không tự nhiên",
+      "suggestion": "nhân đà đó mà / tiện đà"
+    },
+    "60": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Vế 'vừa rồi hai vị sát thần kia ngồi ở vị trí phu xe' cú pháp lủng củng",
+      "suggestion": "với vị trí đánh xe là hai vị sát thần ban nãy"
+    },
+    "65": {
+      "issue": "Từ 'Sử dụng sai 'doanh Mặc' (营墨)",
+      "suggestion": "Doanh Mặc"
+    },
+    "73": {
+      "issue": "Dịch '一具...傀儡' thành 'Một tượng đài' là sai nghĩa hoàn toàn",
+      "suggestion": "Một cỗ khôi lỗi / Con rối"
+    },
+    "77": {
+      "issue": "Câu văn lủng củng, lạm dụng cấu trúc",
+      "suggestion": "Ý nghĩ vừa lóe lên, ánh mắt họ đã đông cứng, thấy nam phu xe tung người vọt lên trước từ sớm, chỉ vài bước đã áp sát con rối màu đen thẫm, thân hình hạ thấp né kích, kiếm quang lóe lên lướt qua người."
+    },
+    "78": {
+      "issue": "Dịch '傀儡' thành 'Tượng đài'",
+      "suggestion": "Con rối"
+    },
+    "79": {
+      "issue": "Dịch '正觉高枕无忧' sai nghĩa, '高枕无忧' là cao gối không lo, an tâm",
+      "suggestion": "đang đinh ninh bản thân vô sự"
+    },
+    "80": {
+      "issue": "Cụm 'vung trường kiếm gập lại' dịch từ '长剑一折' chưa thoát nghĩa, thực chất là chiêu thức kiếm uyển chuyển bẻ cong góc độ hoặc đổi hướng kiếm.",
+      "suggestion": "Kiếm quang sắc lục thẫm chém tới bên xe ngựa, nữ xa phu lật trường kiếm, giáng xuống kiếm quang."
+    },
+    "90": {
+      "issue": "Cụm 'âm dương bất định' là lỗi lạm dụng từ Hán Việt trong ngữ cảnh này. '阴晴不定' ở đây tả sắc mặt lúc xanh lúc tái, lúc nắng lúc mưa (âm tình bất định).",
+      "suggestion": "Giữa lúc bàn tán xôn xao, sắc mặt ba người Vương Đông lúc xanh lúc tái."
+    }
+  }
+}

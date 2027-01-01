@@ -1,0 +1,69 @@
+{
+  "id": 529,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "8": {
+      "issue": "Dịch nhầm tên họ nhân vật: Chúc Khôi (祝奎) ở dưới gọi là Chu Quý ở trên, và Xích Long (朱龙) lại dịch thành Chu Long gây lệch nghĩa.",
+      "suggestion": "Sửa lại 'Chu Quý' thành 'Chúc Quý' và 'Chu Long' thành 'Xích Long' cho đồng nhất."
+    },
+    "16": {
+      "issue": "Dịch sai tên nhân vật Chúc Khôi thành Trúc Long.",
+      "suggestion": "Sửa 'Trúc Long' thành 'Xích Long'."
+    },
+    "26": {
+      "issue": "Dịch sai tên nhân vật Chúc Khôi thành Chu Long.",
+      "suggestion": "Sửa 'Chu Long' thành 'Xích Long'."
+    },
+    "27": {
+      "issue": "Dịch sai tên nhân vật Chu Long.",
+      "suggestion": "Sửa 'Chu Long' thành 'Xích Long'."
+    },
+    "30": {
+      "issue": "Dịch sai tên nhân vật Chu Long.",
+      "suggestion": "Sửa 'Chu Long' thành 'Xích Long'."
+    },
+    "32": {
+      "issue": "Dịch sai tên nhân vật Chu Long.",
+      "suggestion": "Sửa 'Chu Long' thành 'Xích Long'."
+    },
+    "37": {
+      "issue": "Dịch sai tên nhân vật Chu Long.",
+      "suggestion": "Sửa 'Chu Long' thành 'Xích Long'."
+    },
+    "43": {
+      "issue": "Cụm 'cuồng phong trong hư không' sai động từ và ngữ pháp (CN: 狂奔 - cuồng bôn/chạy như điên).",
+      "suggestion": "vẫn đang cuồng bôn trong hư không"
+    },
+    "46": {
+      "issue": "Từ 'dứt dứt đập' là lỗi đánh máy, lặp từ vô nghĩa.",
+      "suggestion": "vung mạnh đập về phía Mạnh Kỳ"
+    },
+    "66": {
+      "issue": "Cụm 'chết chóc nhìn chằm chằm' dùng phó từ sai ngữ pháp.",
+      "suggestion": "chằm chằm nhìn Mạnh Kỳ"
+    },
+    "80": {
+      "issue": "Dùng từ 'top mười' trong văn hiệp khách là không phù hợp phong cách văn học, nên đổi thành 'mười vị trí đầu' hoặc 'top đầu'.",
+      "suggestion": "ngay cả trong hàng ngũ ‘Tông Giả’ cũng có thể xếp vào top đầu."
+    },
+    "81": {
+      "issue": "Cụm 'khoác y phục sắc hồng thẫm' chưa chuẩn, 绛色 là màu đỏ đậm/đỏ sậm chứ không phải hồng thẫm.",
+      "suggestion": "Một nữ tử khoác y phục sắc đỏ sẫm lên tiếng"
+    },
+    "83": {
+      "issue": "Từ 'đến từ bên ngoài' lậm cấu trúc văn phong hiện đại/ngoại quốc.",
+      "suggestion": "chẳng lẽ... chẳng lẽ đến từ bên ngoài thế giới này?"
+    },
+    "85": {
+      "issue": "Cụm 'không rõ ràng' ở đây chưa mượt, nghĩa gốc 知之不详 là hiểu không sâu/biết không tường tận.",
+      "suggestion": "“Chuyện này chúng ta biết không tường tận, hay là xem phản ứng của Vạn Tượng Môn đã.”"
+    },
+    "90": {
+      "issue": "Lời quảng cáo cuối chương dịch hơi lủng củng, câu 'tốc độ trát khẩn lạp' (速度抓紧啦) dịch là 'nhanh lên' là được, không cần 'nhiều lời'.",
+      "suggestion": "Tiểu thuyết của ta sẽ có thêm nhiều nội dung mới trên nền tảng WeChat chính thức, đồng thời còn có đại lễ bốc thăm 100 lần gửi đến mọi người! Lập tức mở WeChat, góc trên bên phải bấm dấu “+”, chọn “Thêm bạn”, tìm kiếm công chúng hào “qdread” rồi theo dõi, mau chóng hành động nào!"
+    }
+  }
+}

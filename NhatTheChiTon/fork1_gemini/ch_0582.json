@@ -1,0 +1,33 @@
+{
+  "id": 582,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Sai tên riêng đã khóa: 言无我 (Ngôn Vô Ta) bị dịch thành Ngôn Vô Ngã.",
+      "suggestion": "Sửa thành Ngôn Vô Ta."
+    },
+    "38": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Dịch thiếu từ 'bất kỳ' trong cấu trúc 'bất kỳ ... nào'",
+      "suggestion": "bất kỳ mười hai loại nào trong mười lăm loại thiên tài địa bảo này"
+    },
+    "60": {
+      "issue": "Lỗi chính tả 'giấu giếm' nhưng ở đoạn trước hoặc sau có thể dùng sai, câu này 'giấu giếm' đúng nhưng cụm 'giảm đi đôi phần' Hán Việt chưa thoát nghĩa hoàn toàn (đả chiết)",
+      "suggestion": "giảm sút đôi phần"
+    },
+    "70": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=100, vi=87)",
+      "suggestion": ""
+    }
+  }
+}

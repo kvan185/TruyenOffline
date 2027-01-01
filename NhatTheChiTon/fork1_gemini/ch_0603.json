@@ -1,0 +1,69 @@
+{
+  "id": 603,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "34": {
+      "issue": "Cụm '满脸桃花开' dịch là 'nở hoa khắp mặt' nghe rất hiện đại và lệch văn phong võ hiệp.",
+      "suggestion": "có thể dịch thoát ý thành 'mặt mày bầm dập' hoặc 'máu me đầm đìa'."
+    },
+    "43": {
+      "issue": "Dịch cụm '成为六霸之首' thành 'trở thành đứng đầu sáu vị bá chủ' bị lặp từ và ngượng ngùng.",
+      "suggestion": "trở thành đứng đầu sáu vị bá chủ -> trở thành đứng đầu chư hầu bá chủ / đứng đầu chư hầu"
+    },
+    "47": {
+      "issue": "Cụm 'tay đao chém kẻ hung ác này' lậm cấu trúc và chưa mượt nghĩa của '手刃此獠'.",
+      "suggestion": "tay đao chém kẻ hung ác này -> tự tay chém chết kẻ ác này"
+    },
+    "49": {
+      "issue": "Dịch '内景诸相纷纷纳入混洞' thiếu tự nhiên, 'các tướng trong nội cảnh' chưa chuẩn nghĩa thuật ngữ.",
+      "suggestion": "các tướng trong nội cảnh lần lượt thu vào hỗn động -> các hiện tượng nội cảnh lần lượt thu vào hỗn động"
+    },
+    "63": {
+      "issue": "Lỗi đánh máy tên nhân vật '赤霞' (Xích Hà) bị dịch thành 'Tích Hạm'.",
+      "suggestion": "Tích Hạm -> Xích Hà"
+    },
+    "64": {
+      "issue": "Lỗi dịch tên nhân vật và xưng hô cứng nhắc 'công dương thầy chắt mất mạng'.",
+      "suggestion": "công dương thầy chắt mất mạng -> Công Dương sư điểu mạng vong"
+    },
+    "67": {
+      "issue": "Lỗi tên nhân vật '赤霞' bị dịch nhầm thành 'Tích Hạm'.",
+      "suggestion": "Tích Hạm -> Xích Hà"
+    },
+    "69": {
+      "issue": "Dịch sai đại từ '他们' (họ/bọn họ) thành 'Hắn ta'.",
+      "suggestion": "Hắn ta có liên quan -> Bọn họ có liên quan"
+    },
+    "71": {
+      "issue": "Lỗi tên nhân vật '赤霞' bị dịch thành 'Tích Hạm'.",
+      "suggestion": "Tích Hạm -> Xích Hà"
+    },
+    "73": {
+      "issue": "Lỗi tên nhân vật '赤霞' bị dịch thành 'Tích Hạm'.",
+      "suggestion": "Tích Hạm -> Xích Hà"
+    },
+    "76": {
+      "issue": "Giữ nguyên từ Hán Việt 'tọa tại bán không' trong văn cảnh thuần Việt nghe cọc.",
+      "suggestion": "tọa tại bán không -> lơ lửng giữa không trung"
+    },
+    "80": {
+      "issue": "Sai chữ Hán trong tên bảo vật: 戳目珠 (Xích/Trọc Mục Châu) bị dịch thành Xích Mục Châu, và 遁地金光符 (Thuận Địa Kim Quang Phù) bị dịch sai thành Thôn Địa Kim Quang Phù.",
+      "suggestion": "Đổi 'Xích Mục Châu' thành 'Trọc Mục Châu', và 'Thôn Địa Kim Quang Phù' thành 'Thuận Địa Kim Quang Phù'."
+    },
+    "83": {
+      "issue": "Còn sót chữ Hán; Thiếu khoảng trắng trước danh hiệu 矩子 (Cự Tử).",
+      "suggestion": "Sửa thành 'Vâng, Cự Tử.'"
+    },
+    "84": {
+      "issue": "Dịch nhầm tên nhân vật 赤霞道人 (Xích Hà Đạo Nhân) thành Hích Hà Đạo Nhân.",
+      "suggestion": "Sửa 'Hích Hà Đạo Nhân' thành 'Xích Hà Đạo Nhân'."
+    },
+    "86": {
+      "issue": "Dùng từ 'tinh thần' theo văn phong hiện đại làm câu bị cứng nghĩa.",
+      "suggestion": "Sửa 'già nua nhưng tinh thần' thành 'già nua nhưng quắc thước' hoặc 'già nua nhưng lanh lẹ'."
+    }
+  }
+}

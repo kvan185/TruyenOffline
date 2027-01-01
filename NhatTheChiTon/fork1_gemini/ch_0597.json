@@ -1,0 +1,25 @@
+{
+  "id": 597,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai từ Khấu Đáy Chuôi Tân",
+      "suggestion": "Chương 96: Rút củi dưới đáy nồi"
+    },
+    "43": {
+      "issue": "Chữ 'hôm qua mới quay lại' dịch từ '昨日方归' chưa sát nghĩa, '方' ở đây là vừa mới/mới vừa, kết hợp với đoạn trước '前段时日返回无当山' (cách đây ít lâu về Vô Đang Sơn) thì Công Dương Bạc đi từ hôm trước nay mới về.",
+      "suggestion": "hôm qua mới về"
+    },
+    "53": {
+      "issue": "Lỗi dùng từ 'Trời sắc ảm đạm', 'trời sắc' nghe lợm cợm cấu trúc Hán.",
+      "suggestion": "Trời tối sầm lại"
+    },
+    "56": {
+      "issue": "Lỗi đảo trật tự cụm từ 'cựu Tư Khấu Điền Hoành tên Điền Quát' lủng củng và Hán việt hóa nặng.",
+      "suggestion": "con trai út của cựu Tư Khấu Điền Hoành là Điền Quát"
+    }
+  }
+}

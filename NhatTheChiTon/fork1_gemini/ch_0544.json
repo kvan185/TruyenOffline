@@ -1,0 +1,41 @@
+{
+  "id": 544,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "1": {
+      "issue": "Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích X霞 Nguyên Quân"
+    },
+    "2": {
+      "issue": "Bích Hỷ Nguyên Quân",
+      "suggestion": "Bích X霞 Nguyên Quân"
+    },
+    "6": {
+      "issue": "Ngôn Vô Ngã",
+      "suggestion": "Ngôn Vô Ta"
+    },
+    "19": {
+      "issue": "Hỷ Xỉ Miếu",
+      "suggestion": "Hỷ Tịch Miếu"
+    },
+    "39": {
+      "issue": "Ngôn Vô Ta",
+      "suggestion": "Ngôn Vô Ngã"
+    },
+    "49": {
+      "issue": "Dịch từ \"可惜功亏一篑\" thành \"tiếc rằng công cốc\" chưa thoát ý, \"công cốc\" nghe hơi suồng sã, nên dịch là \"tiếc rằng lại hỏng ngay trước thành\" hoặc \"tiếc là thất bại trong gang tấc\".",
+      "suggestion": "tiếc rằng lại thất bại trong gang tấc."
+    },
+    "61": {
+      "issue": "Từ \"chuột sa\" bị cụt chữ, nguyên văn là 沙鼠 (chuột sa mạc).",
+      "suggestion": "chuột sa mạc"
+    },
+    "65": {
+      "issue": "Cụm \"đang xui khiến thiên địa xung quanh biến hóa\" dùng từ \"xui khiến\" sai ngữ cảnh tiên hiệp (xui khiến thường dùng cho xúi giục người khác, ở đây pháp thân/ngoại cảnh là câu thông/lôi động/dẫn động thiên địa).",
+      "suggestion": "bởi đang dẫn động thiên địa xung quanh biến hóa!"
+    }
+  }
+}

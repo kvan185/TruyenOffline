@@ -1,0 +1,21 @@
+{
+  "id": 573,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "44": {
+      "issue": "Đại từ nhảy ngôi giữa 'Hắn' và 'Bọn họ'",
+      "suggestion": "“Bọn họ đều chết rồi? Gần như cùng một lúc chết?”"
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "65": {
+      "issue": "Thiếu từ hoặc dịch thoát ý cấu trúc '当真人不可貌相'",
+      "suggestion": "Quả nhiên người không thể nhìn mặt mà bắt hình dong, ai có thể nhìn ra được lão già gầy gò ốm yếu này lại cùng với các tuần phủ khác..."
+    }
+  }
+}

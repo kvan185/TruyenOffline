@@ -1,0 +1,29 @@
+{
+  "id": 592,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Tên nhân vật Bặc Lạc Quân bị gõ sai chính tả.",
+      "suggestion": "Đổi thành Bác Lạc Quân cho khớp với đoạn trước."
+    },
+    "22": {
+      "issue": "Lỗi chính tả từ 'Tràn Giáo'.",
+      "suggestion": "Sửa thành 'Triệt Giáo' hoặc 'Xiển Giáo' (theo phong cách võ hiệp tiên hiệp, ở đây là Ngọc Hư cung nên là Xiển Giáo)."
+    },
+    "38": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '腾云驾雾' và lỗi dịch thoát 'xa遁' thành tiếng Việt không chuẩn.",
+      "suggestion": "Sửa thành: 'Đằng vân giá vũ, nhanh chóng trốn đi xa...'"
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Từ 'cải lương' ở đây mang nghĩa cải cách, đổi mới (giống như cải cách ruộng đất hay đổi mới tư tưởng), dùng từ 'cải lương' tiếng Việt dễ bị hiểu nhầm thành bộ môn nghệ thuật tuồng cải lương.",
+      "suggestion": "Vừa hay Mặc học đã được cải cách hoàn tất, điều gì có thể nói ở các nước nhỏ..."
+    }
+  }
+}

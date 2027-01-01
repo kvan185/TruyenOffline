@@ -1,0 +1,37 @@
+{
+  "id": 531,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "64": {
+      "issue": "Cụm 'ý nhị vị' bị lỗi gõ phím, cần sửa thành 'ý nhị vị' hoặc 'ý của nhị vị'.",
+      "suggestion": "không biết ý của nhị vị tiểu hữu thế nào?"
+    },
+    "66": {
+      "issue": "Cụm 'dẫn thư tín giả đi đến Giang Đông' dịch sai, '信者' là người mang thư (sứ giả/người đưa thư), không phải 'thư tín giả'. '初歩立足' dịch là 'sơ bộ lập chân' nghe rất cứng và Hán Việt, nên dịch là 'đứng vững gót chân' hoặc 'tạo dựng cơ ngơi ban đầu'. '符篆丹药' là phù triện (bùa chú) và đan dược, không phải 'phù tráp đan dược'.",
+      "suggestion": "dẫn sứ giả đi đến Giang Đông, đứng vững chân bước đầu, đồng thời mang theo thiên tài địa bảo mà bên ngoài thiếu hụt cùng bùa chú đan dược do bản môn luyện chế, đổi lại những thứ mà chúng ta thiếu."
+    },
+    "68": {
+      "issue": "Câu thành ngữ '固我所愿，不敢请尔' (Cố sở ngã nguyện, bất cảm thỉnh nhĩ) dịch nguyên văn Hán Việt nghe rất cứng và khó hiểu trong ngữ cảnh này, nên dịch thoát nghĩa tiếng Việt.",
+      "suggestion": "Đúng là điều ta mong muốn, chỉ sợ ngươi không dám nhận thôi."
+    },
+    "76": {
+      "issue": "'nhiều bát pháp' là dịch sai từ '诸多阵法' (nhiều trận pháp). 'hang thiên' là lỗi đánh máy của 'động thiên'. Đoạn cuối '阳神' bị dịch nhầm thành 'âm thần' ở câu thoại của Quách Thiên Sư.",
+      "suggestion": "chúng ta còn bố trí rất nhiều trận pháp, giúp sinh ra thiên tài địa bảo, dù không kịp tiêu hao, trong mười vạn năm cũng không lo, sao phải mạo hiểm thế này để giao lưu với bên ngoài động thiên, ít nhất, ít nhất là đợi đến khi Chân Nhân ngài đạt tới Dương Thần!"
+    },
+    "78": {
+      "issue": "Đoạn 'đạt thành âm thần' dịch sai nguyên tác '阳神' (Dương Thần). '神符' bị dịch thành 'thần tượng'.",
+      "suggestion": "Lão đạo đã sống gần bốn trăm năm, đạt thành Dương Thần vẫn còn mấy phần nắm chắc, nên mới càng khẩn thiết mong muốn giao lưu với bên ngoài, sở dĩ mang theo thần phù là để bày tỏ thực lực cho họ thấy, chấn nhiếp những kẻ có thể sinh lòng thèm thuồng."
+    },
+    "80": {
+      "issue": "Từ 'Thấp thiết' dùng sai từ Hán Việt trong bối cảnh này, '迫切' ở đây nghĩa là cấp bách, nóng lòng.",
+      "suggestion": "Cấp bách……"
+    },
+    "84": {
+      "issue": "Dịch nhầm '苏先生' (Tô tiên sinh/Tô thiếu hiệp/Mạnh Kỳ) thành 'Sư phụ'.",
+      "suggestion": "Tô tiên sinh và Giang cô nương lần lượt bước lên xe..."
+    }
+  }
+}

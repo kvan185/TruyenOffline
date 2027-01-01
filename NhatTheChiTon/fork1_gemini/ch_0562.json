@@ -1,0 +1,53 @@
+{
+  "id": 562,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi đánh máy: 'đại công một kiện' cấu trúc Hán Việt ngược.",
+      "suggestion": "đại công cáo thành hoặc một kiện đại công"
+    },
+    "14": {
+      "issue": "Từ 'khiêm tốn' dùng không chuẩn cảnh giới Yêu tộc ẩn nấp.",
+      "suggestion": "thu liễm / ẩn mình"
+    },
+    "15": {
+      "issue": "Dấu chấm giữa câu đột ngột.",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: Chỗ 'nghiến răng nghiến lợi之余。气息'"
+    },
+    "43": {
+      "issue": "Dùng từ 'mơ tưởng' hơi tiêu cực so với gốc '肖想' (nghĩ ngợi, suy tưởng trong vô vọng/mong mỏi).",
+      "suggestion": "Trong lúc suy tưởng."
+    },
+    "45": {
+      "issue": "Dùng 'vui vẽ Họa Mi' sai chính tả (vẻ/vẽ) và cấu trúc chưa mượt.",
+      "suggestion": "lấy ý nghĩa 'vui vẻ vẽ mày' hoặc giữ nguyên 'vui vẽ hạo mi'."
+    },
+    "46": {
+      "issue": "Từ 'diễm lệ' thường dùng cho nhan sắc người, phong cảnh dùng 'diễm麗' dịch là rực rỡ/kiều diễm hợp hơn.",
+      "suggestion": "phong cảnh kiều diễm"
+    },
+    "47": {
+      "issue": "Thiếu dấu chấm phân tách giữa các vế câu.",
+      "suggestion": "thấy Mạnh Kỳ đeo đao mà đến, khí vũ hiên ngang, không dám coi thường, bèn lập tức tiến lên hỏi han."
+    },
+    "54": {
+      "issue": "Cụm 'xung kích Hãn Hải' nghe hơi lậm convert, trong ngữ cảnh này là lao nhanh/đột kích.",
+      "suggestion": "vừa chưa đầy một tháng đã bôn tập đến Hãn Hải, tiêu diệt một cường giả Ngoại Cảnh lâu năm?"
+    },
+    "68": {
+      "issue": "Lỗi chính tả 'Tấu Quang Tàn Phiến' (phải là Trụ Quang Toái Phiến/mảnh vỡ Trụ Quang).",
+      "suggestion": "Hóa ra là nhờ mối liên hệ thiên ti vạn lũ giữa mảnh vỡ Trụ Quang và địa phương ban đầu!"
+    },
+    "69": {
+      "issue": "Sai từ Hán Việt: 'ngoại cảnh tăng nhân' -> 'tăng nhân Ngoại Cảnh', 'Hỷ Nạp Miếu' -> 'Hoan Hỷ Tự' hoặc 'Hoan Hỷ Miếu' (tùy bộ, nhưng 'Hỷ Nạp Miếu' sai âm).",
+      "suggestion": "Hai vị tăng nhân Ngoại Cảnh của Hoan Hỷ Miếu ngã quỵ xuống đất..."
+    },
+    "73": {
+      "issue": "Dùng 'áo La Hán' không chính xác bằng 'áo cà sa' hoặc 'áo tăng bào kiểu Lạt Ma'.",
+      "suggestion": "mấy vị tăng nhân mặc áo cà sa kiểu Lạt Ma."
+    }
+  }
+}

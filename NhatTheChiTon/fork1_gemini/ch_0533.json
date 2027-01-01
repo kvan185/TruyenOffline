@@ -1,0 +1,105 @@
+{
+  "id": 533,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 1,
+  "flagged_count": 24,
+  "flagged": {
+    "14": {
+      "issue": "Dấu câu bị cắt cụt vô lý giữa chừng (\"đến hiện tại đều là...\").",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: \"...cho đến hiện tại đều là nội dung mà bản thân từng tu luyện, nhưng...\""
+    },
+    "17": {
+      "issue": "Dịch cụm \"让自己等人吃不了兜著走\" thành \"khiến ta và các người không thể chịu nổi\" là sai ý và lạm dụng từ đại từ, làm gãy văn phong.",
+      "suggestion": "Đổi thành: \"...đủ để khiến bọn họ lãnh đủ hậu quả.\" hoặc \"...đủ để bọn họ ôm hận không thôi.\""
+    },
+    "20": {
+      "issue": "Dùng sai dấu câu (\"。\"), trong tiếng Việt các vế câu biền ngẫu nên dùng dấu phẩy hoặc chấm phẩy cho mượt.",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: \"Nhân sinh thiên địa gian, thượng ứng tinh tú, hạ liên hậu thổ, thiên hữu cửu trùng, thân hữu cửu khiếu...\""
+    },
+    "21": {
+      "issue": "Dùng sai dấu câu (\"。\").",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: \"Tinh đẩu trần liệt, chu thân hữu huyệt, tự nhiên chi đạo, chưởng văn cốt tiết...\""
+    },
+    "36": {
+      "issue": "Dùng đại từ \"它们\" (chỉ vật) cho con người và võ đạo (\"让它们沉醉\").",
+      "suggestion": "Đổi thành: \"...khiến bọn họ say đắm quên cả lối về.\""
+    },
+    "44": {
+      "issue": "Dùng từ Hán Việt gượng gạo 'huy thiên giáng'.",
+      "suggestion": "như ráng trời giáng xuống"
+    },
+    "48": {
+      "issue": "Dịch sai từ '悬崖' (vực thẳm/vách núi) thành 'huyền uy'.",
+      "suggestion": "vực sâu vạn trượng"
+    },
+    "50": {
+      "issue": "Lỗi chính tả 'Cửu cử'.",
+      "suggestion": "Nơi này"
+    },
+    "54": {
+      "issue": "Dịch sai từ '悬崖' thành 'huyền uy'.",
+      "suggestion": "vách núi"
+    },
+    "59": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc Hán 'so với bọn họ còn đang khổ sở mò mẫm, mạnh hơn không biết bao nhiêu lần'.",
+      "suggestion": "mạnh hơn không biết bao nhiêu lần so với những kẻ hãy còn đang khổ sở mò mẫm"
+    },
+    "66": {
+      "issue": "Lỗi dấu câu ngắt quãng vô lý 'Nhất ngôn dĩ xuất. Mạc bất cảm tòng'.",
+      "suggestion": "Là quyền thế một lời nói ra, không ai dám không tuân theo"
+    },
+    "68": {
+      "issue": "Lỗi dấu câu 'Đột nhiên. Phương Hoa ngâm...'",
+      "suggestion": "Đột nhiên, Phương Hoa ngâm..."
+    },
+    "71": {
+      "issue": "Lỗi đánh máy/ký tự lạ '米分身碎骨'.",
+      "suggestion": "thân tàn ma dại"
+    },
+    "78": {
+      "issue": "Dịch cứng nhắc 'vũ đạo thế kỷ này'.",
+      "suggestion": "võ đạo đời này"
+    },
+    "81": {
+      "issue": "Dịch nhầm tên riêng '方华吟' (Phương Hoa Ngâm) thành 'Phương Hoa ngâm', dịch nhầm '苏先生' thành 'Sưu tiên sinh'.",
+      "suggestion": "Bên vệ đường, Phương Hoa Ngâm nhìn cỗ xe ngựa dừng lại, bức rèm đen cuối cùng được vén lên, vị Tô tiên sinh trong bộ áo xanh phong lưu và Giang cô nương diễm lệ tuyệt trần đồng thời bước ra."
+    },
+    "83": {
+      "issue": "Lỗi viết hoa tên riêng: 'Phương Hoa ngâm'.",
+      "suggestion": "Mạnh Kỳ mỉm cười nhìn Phương Hoa Ngâm: “Còn không quỳ lạy?”"
+    },
+    "84": {
+      "issue": "Lỗi viết hoa tên riêng: 'Phương Hoa ngâm'.",
+      "suggestion": "Phương Hoa Ngâm linh cảm chợt đến, lật người quỳ xuống lạy: “Đệ tử bái kiến sư phụ!”"
+    },
+    "85": {
+      "issue": "Xưng hô lộn xộn ('tại hạ' trong khi nói chuyện với đệ tử mới thu, bản gốc dùng '为师' - vi sư).",
+      "suggestion": "Mạnh Kỳ vẫy tay: “Gặp tuyệt vọng mà không nản chí, ở nơi hiển hách mà không lạc lối, không tệ, không tệ. Nhưng hiện tại ngươi chỉ được tính là đệ tử ký danh. Quyển sách này là do vi sư cùng Giang sư bá của ngươi trong hơn hai tháng qua suy diễn mà sáng tạo ra, chỉ thẳng vào sự giao hội của nội ngoại, đồng thời đính kèm không ít chiêu thức công pháp và chú thích. Ngươi mang về mà tu luyện cho tốt, vi sư sẽ thường xuyên đến khảo nghiệm. Nếu không đủ tận tâm, thì chỉ có thể làm đệ tử ký danh cả đời.”"
+    },
+    "86": {
+      "issue": "Lỗi viết hoa tên riêng: 'Phương Hoa ngâm'.",
+      "suggestion": "Phương Hoa Ngâm vừa kinh hãi vừa vui mừng, tiếp nhận quyển sách, lại quỳ lạy lần nữa: “Đa tạ sư phụ ban sách.”"
+    },
+    "88": {
+      "issue": "Lỗi viết hoa tên riêng: 'Phương Hoa ngâm'.",
+      "suggestion": "Khi Phương Hoa Ngâm đang quỳ lạy, Mạnh Kỳ và Giang Chỉ Vi sánh vai rời đi, rất nhanh đã biến mất ở cuối con đường quan đạo."
+    },
+    "89": {
+      "issue": "Lỗi dịch nghĩa và tên riêng: '自身' ở đây là chỉ Mạnh Kỳ (bản thân hắn), dịch là 'chính mình' hoặc 'hắn'; '米分雕玉砌' bị lọt chữ hán '米分' (phấn) thành 'nhỏ bé bằng ngọc chạm khắc'; lỗi viết hoa 'Phương Hoa ngâm'.",
+      "suggestion": "“Thời gian trôi qua nhanh quá, không biết từ lúc nào ngươi đã trở thành sư phụ của người khác rồi…” Đợi đến khi Phương Hoa Ngâm không còn nhìn thấy bóng dáng Mạnh Kỳ, Giang Chỉ Vi cảm thán một câu. Nàng dường như vẫn còn nhớ rõ hình ảnh tiểu tăng phấn điêu ngọc trác trong Thiếu Lâm Tự."
+    },
+    "91": {
+      "issue": "Lỗi viết hoa tên riêng: 'Phương Hoa ngâm'.",
+      "suggestion": "“Ghép đủ số mười hai đi. Hê, sau này nếu Phương Hoa Ngâm tu luyện có thành tựu, sẽ ban cho nàng đạo hiệu Từ Hàng.” Mạnh Kỳ vừa nói vừa khởi lên tâm ý đùa giỡn, thấy như vậy rất hay."
+    },
+    "100": {
+      "issue": "Dịch sai từ '神师' (Thần Sư) thành 'Đấng thần thầy', dịch cứng nhắc câu thoại.",
+      "suggestion": "Vị thần sư này gật đầu: “Có Vân Hạc Chân Nhân dẫn đầu, chúng ta khá yên tâm, sẽ dùng những thiên tài địa bảo đặc sản của Động Thiên để đổi lấy vật phẩm quý hiếm.”"
+    },
+    "101": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=141, vi=202); Dịch sai '我墨宫想要请托' (Mặc Cung ta muốn nhờ vả) thành 'ta ở Mặc Cung muốn nhờ vả', xưng hô 'các hạ' không phù hợp khi Thần Sư đang nói chuyện với hai người.",
+      "suggestion": "Nàng hơi khựng lại, giọng điệu đạm mạc: “Ngoài ra còn có một chuyện, Mặc Cung ta muốn nhờ vả, nếu các ngươi có thể tìm được một đoạn ‘Thanh Hoa Linh Mộc’ vạn năm, ba mươi sáu món bí khí tùy ý các ngươi chọn hai món.”"
+    }
+  }
+}

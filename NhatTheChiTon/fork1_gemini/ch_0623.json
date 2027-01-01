@@ -1,0 +1,41 @@
+{
+  "id": 623,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "17": {
+      "issue": "Lỗi chính tả 'phát khó'",
+      "suggestion": "phát khó -> phát khó / phát难 dịch chuẩn là gây khó dễ hoặc ra tay"
+    },
+    "18": {
+      "issue": "Cấu trúc lậm Hán '且能妾身份说'",
+      "suggestion": "且能妾身份说 -> hãy để thiếp thân nói rõ"
+    },
+    "19": {
+      "issue": "Lỗi dịch tên hoặc cụm từ 'dưới 'Đại Từ Đại Bi Quán Tự Tại Bồ Tát kim thân'', sai ngữ pháp tiếng Việt",
+      "suggestion": "từ 'Đại Từ Đại Bi Quán Tự Tại Bồ Tát kim thân' -> từ 'Đại Từ Đại Bi Quán Tự Tại Bồ Tát kim thân' thành"
+    },
+    "31": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc Hán văn ở đoạn cuối",
+      "suggestion": "Không phát hiện ra sự ẩn nấp chỉ là bề ngoài, thực chất là biến hóa. -> Việc không phát hiện ra sự ẩn nấp chỉ là bề ngoài, thực chất vẫn là do sự thay đổi diện mạo."
+    },
+    "36": {
+      "issue": "Dư dấu ngoặc kép ở chữ 'tới'",
+      "suggestion": "'tới' -> tới"
+    },
+    "43": {
+      "issue": "Dịch '处子之身' thành 'thân xác xử nữ' nghe thô và không mượt văn phong kiếm hiệp, nên dùng 'thân thể nguyên âm' hoặc 'thân thể thuần âm/bạch bích'.",
+      "suggestion": "Tạm thời chưa cần, thân thể nguyên âm của ngươi phải dùng vào chỗ then chốt."
+    },
+    "45": {
+      "issue": "Cụm 'tác phẩm gốc: 这货身份不明' (hắn/con hàng này) dịch thành 'Kẻ này' ổn, nhưng 'định lực không vững' chuẩn hơn 'định tính không vững'.",
+      "suggestion": "Kẻ này thân phận không rõ, quỷ mới biết tu luyện có bí thuật gì, nếu đổi lại là kẻ định lực không vững, e là đã bị thải bổ thành thây khô rồi."
+    },
+    "46": {
+      "issue": "Câu thoại tiếng Trung là câu hỏi '你说什么就是什么？' nhưng bản dịch lại dịch thành câu khẳng định.",
+      "suggestion": "“Tiên sinh nói gì thì là cái đó sao?” Anh Ninh dường như cũng có chút khẩn trương, nghe vậy liền thở phào một hơi."
+    }
+  }
+}

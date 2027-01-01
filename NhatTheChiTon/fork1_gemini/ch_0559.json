@@ -1,0 +1,21 @@
+{
+  "id": 559,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "34": {
+      "issue": "Lỗi ngắt câu giữa 'nhục thân.' và 'Lúc thì'.",
+      "suggestion": "Lúc thì Kim Ô lao tới, hóa thành khí huyết nhục thân. Lúc thì Canh Kim hóa thành trường hồng..."
+    },
+    "51": {
+      "issue": "Từ 'khó khăn' dùng ở đây chưa sát nghĩa với '艰涩' (gian sấp/trì trệ) trong ngữ cảnh vận chuyển của Tiên giới.",
+      "suggestion": "Sửa thành 'trì trệ' hoặc 'gian nan'."
+    },
+    "63": {
+      "issue": "Dùng từ 'nhẹ' thay cho 'nén/cầm' (捏著 - niết trứ) đối với bí bảo, hoặc dùng 'siết chặt'.",
+      "suggestion": "Bí bảo đang cầm trong tay cùng Lôi đao..."
+    }
+  }
+}

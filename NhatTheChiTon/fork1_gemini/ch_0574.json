@@ -1,0 +1,25 @@
+{
+  "id": 574,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "23": {
+      "issue": "Dùng sai từ '财狼' (phải là '豺狼', tức sói lang/thú dữ). Bản dịch ghi '财狼' (tài lang) và dịch là 'lũ sói lang', tuy tạm hiểu được nhưng gốc Hán Việt chính xác là 'Sài lang'. Tuy nhiên tên riêng không đổi, từ ghép có thể châm chước. Xét câu tiếp theo có lỗi.",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Cụm '分身乏术' dịch thoát nghĩa nhưng '陈文登' không có lỗi, đoạn '不仅整编护卫队' dịch hơi cứng.",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Cụm 'Phương Bất Đồng đại kinh' dùng từ Hán Việt trực tiếp nghe cứng và cụt.",
+      "suggestion": "Phương Bất Đồng cả kinh"
+    },
+    "63": {
+      "issue": "Cụm 'miệng lẩm bẩm không ngừng' hơi văn phong hiện đại, chưa chuẩn võ hiệp.",
+      "suggestion": "lẩm bẩm lầu bầu"
+    }
+  }
+}

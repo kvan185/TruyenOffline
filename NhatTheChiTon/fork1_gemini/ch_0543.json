@@ -1,0 +1,37 @@
+{
+  "id": 543,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Tên nhân vật 'Bích Hào Nguyên Quân' không khớp với bản gốc '碧霞元君' (Bích Hà Nguyên Quân), đồng thời 'Tả Tửu Quỷ' lệc nghĩa so với '谢酒鬼' (Tạ Tửu Quỷ).",
+      "suggestion": "Sửa lại thành 'Bích Hà Nguyên Quân' và 'Tạ Tửu Quỷ'."
+    },
+    "15": {
+      "issue": "Cụm từ 'dù không đổi tiên đan, dù cùng một loại...' lặp từ và câu văn bị ngắt quãng nhiều chỗ làm giảm độ mượt.",
+      "suggestion": "Sửa thành: '...dù không đổi tiên đan, dẫu cùng một loại đan dược dùng lần thứ hai không còn hiệu quả, nhưng liên tục luân phiên đổi dùng, gom góp lại từng chút một, e rằng cũng có thể kéo dài thêm hai, ba trăm năm thọ nguyên, đột phá không phải là không thể!'"
+    },
+    "30": {
+      "issue": "Từ 'hủ nhi' là từ lóng tiếng Trung/Hán Việt không chuẩn, không phù hợp văn phong võ hiệp thuần Việt.",
+      "suggestion": "Sửa lại thành 'đứa trẻ' hoặc 'anh nhi'."
+    },
+    "35": {
+      "issue": "Tên '何休' bị dịch sai âm Hán Việt thành 'Hà Hiu' thay vì 'Hà Hưu'.",
+      "suggestion": "Sửa lại thành 'Hà Hưu'."
+    },
+    "36": {
+      "issue": "Biệt hiệu '冷面索魂使' dịch là 'Lãnh Diện Tố Hồn Sử' bị sai chữ 'Tố' (素), đúng ra '索' là Tác/Tỏa (dùng trong câu hồn đoạt phách).",
+      "suggestion": "Sửa thành 'Lãnh Diện Tác Hồn Sứ' hoặc 'Lãnh Diện Toả Hồn Sứ'."
+    },
+    "64": {
+      "issue": "Quang Âm Dao chưa chuẩn theo quy ước từ điển dịch tiên hiệp (hoặc thường gặp là Quang Âm Đao)",
+      "suggestion": "Quang Âm Đao"
+    },
+    "65": {
+      "issue": "Quang Âm Dao chưa chuẩn",
+      "suggestion": "Quang Âm Đao"
+    }
+  }
+}

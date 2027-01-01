@@ -1,0 +1,25 @@
+{
+  "id": 615,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "12": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc 'động từ +着', ngắt nhịp chưa thuận tiếng Việt.",
+      "suggestion": "Cơn mưa lớn hắt nước bay mù mịt, con phố dài đọng một lớp nước lênh láng gột rửa những phiến đá, nối liền với dãy nhà hai bên."
+    },
+    "13": {
+      "issue": "Dùng từ 'bành trướng' không hợp văn cảnh võ hiệp cổ trang.",
+      "suggestion": "màn sương nước tựa như lão già gần đất xa trời, từng chút một phình to"
+    },
+    "22": {
+      "issue": "Thiếu dấu phẩy làm đứt đoạn câu.",
+      "suggestion": "Tức thì, thiên địa nguyên khí, mưa sa, chưởng kình, tất thảy đều đổ dồn về phía miệng hắn, thân thể hắn."
+    },
+    "65": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

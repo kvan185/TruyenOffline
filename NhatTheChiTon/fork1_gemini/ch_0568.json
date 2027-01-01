@@ -1,0 +1,17 @@
+{
+  "id": 568,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "61": {
+      "issue": "Dùng sai từ \"phản bác\" (trong ngữ cảnh này Mạnh Kỳ đang thuận theo, không hề chống lại).",
+      "suggestion": "hành động chống lại / phản đối"
+    },
+    "75": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

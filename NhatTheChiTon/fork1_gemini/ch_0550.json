@@ -1,0 +1,45 @@
+{
+  "id": 550,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi lặp cụm từ 'giữ lại mầm mống cho sự phục hưng của Thiếu Lâm, giữ lại mầm mống để xua đuổi man tộc' và dịch chữ 家师 thành 'sư phụ của nhà'.",
+      "suggestion": "Vị tăng nhân mang vẻ bi thương ánh mắt biến chuyển, dường như nhớ lại kiếp nạn diệt tự năm xưa, gió nổi mây vần, sấm sét lửa thiêu, nhiều tăng nhân xả thân, không ít hảo hán vì nghĩa mà chết, sư phụ Tâm Tịch của hắn thậm chí còn trì hoãn và trọng thương Đa Nhĩ Xá, lưu lại hỏa chủng cho sự phục hưng của Thiếu Lâm, lưu lại hỏa chủng để xua đuổi man tộc!"
+    },
+    "10": {
+      "issue": "Từ 'vách đá' chưa mượt ở ngữ cảnh này, và '无风自动' nên dịch là 'tự động không gió bay phấp phới' cho đúng chất võ hiệp.",
+      "suggestion": "Trong vách đá phía sau họ, Mạnh Kỳ chắp tay sau lưng lắng nghe, áo xanh tự động bay phần phật dẫu không có gió."
+    },
+    "15": {
+      "issue": "Lỗi dấu câu ngắt sai giữa câu 'bên ngoài các hiệp khách và tăng nhân vẫn đang đốt vàng mã. Tế bái anh linh năm xưa.'",
+      "suggestion": "Hít một hơi thật sâu, gạt bỏ cảm xúc hoài niệm cảm khái, Mạnh Kỳ chắp tay sau lưng bước vào sâu trong hang đạo, bên ngoài các hiệp khách và tăng nhân vẫn đang đốt vàng mã, tế bái anh linh năm xưa."
+    },
+    "20": {
+      "issue": "Dịch '在他们身后的崖壁里' thành 'Trong vách đá' nhưng ở đây là 'Trong lòng hành lang/Đường hầm' (甬道内).",
+      "suggestion": "Trong hành lang không một tia sáng, bốn phía tối tăm tĩnh mịch, dường như ẩn chứa những yêu ma quỷ quái đáng sợ nhất. Mạnh Kỳ mở to các khiếu huyệt, vận chuyển Đại Nhật Hư Tướng, đôi mắt hắn tựa như có hai vầng thái dương mọc lên, bóng tối bị đẩy lùi vào sau những vách đá."
+    },
+    "44": {
+      "issue": "Dịch '日陨' thành 'Nhật Uẫn' là sai nghĩa và sai chính tả Hán Việt.",
+      "suggestion": "Nhật Vẫn"
+    },
+    "58": {
+      "issue": "Dịch '沾因果' thành 'Chạm Nhân Quả' là chưa chuẩn, chiêu thức này trong bản dịch chính thức thường dùng từ 'êm đềm/dính líu' hoặc giữ nguyên 'Chiêm Nhân Quả'. Tuy nhiên có thể dùng 'Dính Nhân Quả'.",
+      "suggestion": "Dính Nhân Quả"
+    },
+    "59": {
+      "issue": "Dịch '沾因果' thành 'Chạm Nhân Quả' chưa chuẩn.",
+      "suggestion": "Dính Nhân Quả"
+    },
+    "62": {
+      "issue": "Lỗi chính tả ký tự '著'.",
+      "suggestion": "dính chặt lấy lưng hắn"
+    },
+    "75": {
+      "issue": "Dịch 'ngự sử' là sai từ, thần兵 là thần binh, 'ngự sử' là chức quan.",
+      "suggestion": "ngự sử"
+    }
+  }
+}

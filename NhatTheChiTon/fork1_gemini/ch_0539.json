@@ -1,0 +1,73 @@
+{
+  "id": 539,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 110,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "9": {
+      "issue": "Đại từ xưng hô nhảy ngôi giữa các nhân vật (sư thúc/sư tổ).",
+      "suggestion": "Chỉnh lại quan hệ vai vế của Vô Tịnh đối với Không Văn và Huyền Bi cho thống nhất."
+    },
+    "14": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('sư thúc Vô Tịnh', 'sư tổ').",
+      "suggestion": "Kiểm tra lại vai vế của Huyền Bi gọi Vô Tịnh và Không Văn cho đúng."
+    },
+    "17": {
+      "issue": "Lỗi xưng hô ('sư thúc Vô Tịnh' trong câu nói của Không Văn).",
+      "suggestion": "Đổi 'sư thúc Vô Tịnh' thành 'sư điệt Vô Tịnh' hoặc 'Tông sư Vô Tịnh'."
+    },
+    "19": {
+      "issue": "Lỗi gõ phím/chính tả tên nhân vật ('Không Vấn' hoặc 'Không Gian').",
+      "suggestion": "Đổi 'Thủ tọa Đạt Ma Viện Không Kiến' thay vì nhầm lẫn."
+    },
+    "31": {
+      "issue": "Dùng từ Hán Việt chưa thoát nghĩa gốc ('hủ thần thiền âm').",
+      "suggestion": "Đổi 'hủ thần thiền âm' thành 'mê thần thiền âm'."
+    },
+    "35": {
+      "issue": "Lỗi chính tả ('trừ phi' viết nhầm thành 'unless' hoặc 'trừ ra').",
+      "suggestion": "Đổi 'trừ phi' hoặc 'ngoại trừ điều đó' thành 'ngoại trừ ra'."
+    },
+    "53": {
+      "issue": "Dùng từ 'Hỷ Hỷ chân khí' là lỗi đánh máy/sai tên phái (欢喜真气 = Hoan Hỷ chân khí).",
+      "suggestion": "thiêu đốt Hoan Hỷ chân khí!"
+    },
+    "57": {
+      "issue": "Cấu trúc 'giữa cường giả của nhân thế và thế gia triều đình trong Tà Ma Cửu Đạo' bị lộn xộn, nghĩa gốc là giữa người Tà Ma Cửu Đạo với cường giả thế gia triều đình.",
+      "suggestion": "Đây chính là sự khác biệt trong cách hành sự giữa người của Tà Ma Cửu Đạo và cường giả các thế gia triều đình, càng vô pháp vô thiên, càng ngang ngược không kiêng dè!"
+    },
+    "58": {
+      "issue": "Lỗi tên phái 'Hỷ Hỷ Miếu' (欢喜庙 = Hoan Hỷ Miếu).",
+      "suggestion": "Nếu không, Phương Trượng của Hoan Hỷ Miếu cũng sẽ không cố ý khiêu khích người có hy vọng thành Pháp Thân như Tô Vô Danh!"
+    },
+    "63": {
+      "issue": "Lỗi tên phái 'Hỷ Xỉ Miếu' (欢喜庙 = Hoan Hỷ Miếu).",
+      "suggestion": "Tuyệt học danh chấn giang hồ của Hoan Hỷ Miếu!"
+    },
+    "76": {
+      "issue": "Lỗi tên 'Hỷ Xỉ Phật Đà' (欢喜佛陀 = Hoan Hỷ Phật Đà).",
+      "suggestion": "Bản nguyện lực của Hoan Hỷ Phật Đà!"
+    },
+    "84": {
+      "issue": "Cụm từ 'khắp bán không' lậm cấu trúc Hán (半空).",
+      "suggestion": "Giang Chỉ Vi liên tục bị hất văng ngược, thất khiếu đều trào ra máu tươi, đối mặt với pháp tướng chi lực cùng chút ít pháp lý gia trì của Thập Tâm Thượng Nhân, nàng phòng thủ vô cùng gian nan."
+    },
+    "85": {
+      "issue": "Chữ '著' bị lọt chữ Trung Quốc.",
+      "suggestion": "Thập Tâm Thượng Nhân thấy cấp bách mà không thành, lo lắng cao thủ tuyệt đỉnh Tẩy Kiếm Các quay về, bèn âm thầm chấn động hư không, truyền âm cho Tuyết Lạnh Chiêu: “Chiêu nhi, còn đứng đờ ra làm gì? Sao không mau đến trợ giúp bần tăng?”"
+    },
+    "101": {
+      "issue": "Dùng từ 'Dao quang' là lỗi chính tả, phải là 'Đao quang'.",
+      "suggestion": "Đao quang lâm thân, từ đầu đến chân, từng tầng ánh sáng rực rỡ đều không thể ngăn cản, Thập Tâm Thượng Nhân đôi mắt trợn trừng, không dám tin sẽ có biến hóa như vậy!"
+    },
+    "108": {
+      "issue": "Chữ '著' bị lọt chữ Trung Quốc.",
+      "suggestion": "Nhìn lên cao hơn nữa, nàng thấy một nam tử trẻ tuổi tuấn mỹ dương cương, hắn đang giữ tư thế, xoa cằm, nghi hoặc nhìn xuống thi thể bên dưới với đôi mắt chưa khép lại, hỏi nữ tử đối diện:"
+    },
+    "109": {
+      "issue": "Dư dấu ngoặc đơn thừa ở cuối câu.",
+      "suggestion": "“Cái hòa thượng này là ai? Cảm giác khá mạnh.”"
+    }
+  }
+}

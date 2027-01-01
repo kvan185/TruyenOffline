@@ -1,0 +1,49 @@
+{
+  "id": 578,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "22": {
+      "issue": "Tên riêng Nguyên Ương bị dịch nhầm thành Nguyên Ương ở câu này trong khi các câu khác là Nguyên Dương.",
+      "suggestion": "Đổi Nguyên Ương thành Nguyên Dương cho nhất quán."
+    },
+    "25": {
+      "issue": "Tên riêng Nguyên Ương bị dịch nhầm thành Nguyên Ương.",
+      "suggestion": "Đổi Nguyên Ương thành Nguyên Dương."
+    },
+    "26": {
+      "issue": "Tên riêng Nguyên Ương bị dịch nhầm thành Nguyên Ương.",
+      "suggestion": "Đổi Nguyên Ương thành Nguyên Dương."
+    },
+    "28": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Cụm 'mãn thiên bí术' dịch thành 'Mãn Thiên' giống tên riêng, thực ra là bí thuật che trời/qua mặt trời.; Từ 'quần thảo' dùng không hợp cảnh giả vờ giao tranh.",
+      "suggestion": "...giả vờ giao chiến với Đại A Tu La..."
+    },
+    "43": {
+      "issue": "Lỗi chính tả 'Lan Kha Tự' theo từ điển đã khóa.",
+      "suggestion": "...Lan Kha Tự thần bí nhúng tay vào, bình định phân tranh."
+    },
+    "48": {
+      "issue": "Cụm 'cầu ông ta đi qua' sai nghĩa từ '桥' (cầu - cái cầu).; 'xông tiên khí' nghe không thuận, từ '冲' ở đây là bùng nổ, phóng thích.",
+      "suggestion": "...đẩy đạo quan, phóng tiên khí, hóa Tam Thanh..."
+    },
+    "52": {
+      "issue": "'mày bay sắc múa' là dịch thô từ '眉飞色舞'.",
+      "suggestion": "...Thanh Sam công tử kể đến mức nhập tâm, mặt mày hớn hở, lại vỗ thanh mộc..."
+    },
+    "59": {
+      "issue": "Dấu ngoặc kép ở chữ 'phản ứng' không cần thiết trong văn phong kiếm hiệp.",
+      "suggestion": "...Một vị hảo hán thân hình vạm vỡ sau khi phản ứng lại liền cười lớn."
+    },
+    "70": {
+      "issue": "Lỗi cấu trúc Hán Việt 'Nhà ta công tử'.",
+      "suggestion": "\"Công tử nhà ta mời Tô công tử ra hậu viện gặp mặt.\""
+    }
+  }
+}

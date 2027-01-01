@@ -1,0 +1,378 @@
+{
+  "id": 588,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 9,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 71,
+      "type": "TRUNCATED",
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=94, vi=84)"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第八十七章 述苦之会",
+      "vi": "Chương 87: Hội nghị kể khổ"
+    },
+    {
+      "id": 1,
+      "cn": "不用转头，孟奇等人感应之中就自然浮现出了来者的模样。",
+      "vi": "Chẳng cần quay đầu, trong cảm ứng của Mạnh Kỳ và những người khác đã tự nhiên hiện lên dáng vẻ của kẻ vừa tới."
+    },
+    {
+      "id": 2,
+      "cn": "他四十上下，面黄无须，门客打扮，腰间系著长剑，气息与天地相连，俨然是名外景。",
+      "vi": "Hắn chừng bốn mươi tuổi, mặt vàng không râu, ăn mặc như môn khách, bên hông đeo trường kiếm, khí tức hòa hợp với thiên địa, rõ ràng là một cao thủ Ngoại Cảnh."
+    },
+    {
+      "id": 3,
+      "cn": "“这位兄台，有何要事？”孟奇不解问道。",
+      "vi": "\"Vị huynh đài này, có chuyện gì quan trọng sao?\" Mạnh Kỳ khó hiểu hỏi."
+    },
+    {
+      "id": 4,
+      "cn": "面黄无须者呵呵笑道：“在下赵柏，博乐君府上门客。”",
+      "vi": "Người mặt vàng không râu cười ha hả đáp: \"Tại hạ là Triệu Bách, môn khách trong phủ Bác Nhạc Quân.\""
+    },
+    {
+      "id": 5,
+      "cn": "他用简单两句话交代清楚了身份，然后拱手道：“适才值守厅外，听闻先生高论，感同身受，特来拜会。”",
+      "vi": "Hắn dùng hai câu ngắn gọn làm rõ thân phận, rồi chắp tay nói: \"Vừa rồi tại hạ trực bên ngoài sảnh, nghe được cao luận của tiên sinh, cảm thấy đồng cảm sâu sắc, nên đặc biệt tới bái hội.\""
+    },
+    {
+      "id": 6,
+      "cn": "“赵兄出自寒微？”孟奇旁边的赵恒插嘴问道。",
+      "vi": "\"Triệu huynh xuất thân hàn vi sao?\" Triệu Hằng bên cạnh Mạnh Kỳ chen lời hỏi."
+    },
+    {
+      "id": 7,
+      "cn": "齐正言非擅长言辞之人，江芷微和阮玉书则都不喜辩论，故而之前早就商量好，遇到需要动嘴皮子的事情由孟奇和赵恒出头。",
+      "vi": "Tề Chính Ngôn vốn không giỏi ăn nói, Giang Chỉ Vi và Nguyễn Ngọc Thư lại không thích tranh luận, cho nên trước đó cả nhóm đã bàn bạc, gặp chuyện cần dùng đến miệng lưỡi thì để Mạnh Kỳ và Triệu Hằng đứng ra."
+    },
+    {
+      "id": 8,
+      "cn": "赵柏点了点头，叹了口气：“在下乃秦地平民，偶得奇遇，有了今日这番修为，可惜秦国等阶森严，贵族腐朽，看不到上进希望，后听闻博乐君广收门客，不拘身份，一视同仁，这才万里迢迢赶来汉国，故而对苏先生尚贤之论感同身受。”",
+      "vi": "Triệu Bách gật đầu, thở dài một tiếng: \"Tại hạ là bình dân đất Tần, ngẫu nhiên có kỳ ngộ mới có được tu vi như ngày hôm nay. Đáng tiếc nước Tần đẳng cấp nghiêm ngặt, quý tộc hủ bại, không thấy được hy vọng tiến thân. Sau nghe tin Bác Nhạc Quân rộng rãi thu nhận môn khách, không câu nệ thân phận, đối xử bình đẳng, nên mới lặn lội vạn dặm tới nước Hán, vì vậy đối với luận điểm 'Thượng Hiền' của Tô tiên sinh cảm thấy vô cùng đồng cảm.\""
+    },
+    {
+      "id": 9,
+      "cn": "君选臣，臣择君，不愧是礼崩乐坏的时代……孟奇微微颔首，不过这对自己等人的传道是利好，至少“尚贤”之说在不少有见识的诸侯贵族心里早有萌芽。",
+      "vi": "Vua chọn tôi, tôi chọn vua, quả không hổ danh là thời đại lễ băng nhạc hoại... Mạnh Kỳ khẽ gật đầu, nhưng điều này lại có lợi cho việc truyền đạo của nhóm người mình, ít nhất thì thuyết \"Thượng Hiền\" đã sớm nảy mầm trong lòng không ít chư hầu quý tộc có kiến thức."
+    },
+    {
+      "id": 10,
+      "cn": "几人寒暄了几句后，赵柏热情道：“在下尚有多位好友，经历皆是相仿，还请先生驾临寒舍，不吝赐教。”",
+      "vi": "Mấy người hàn huyên vài câu, Triệu Bách nhiệt tình nói: \"Tại hạ còn nhiều bằng hữu, trải nghiệm cũng tương tự, kính mời tiên sinh giá lâm hàn xá, không tiếc chỉ giáo.\""
+    },
+    {
+      "id": 11,
+      "cn": "他表现出了一种对见识对观点的渴望。",
+      "vi": "Hắn biểu lộ ra một loại khao khát đối với kiến thức và quan điểm."
+    },
+    {
+      "id": 12,
+      "cn": "这出乎了孟奇的预料，在博乐君府内时，自己仅是空口白话了几句，道了道当今积弊和唯才是举的重要性。还来不及兜售核心的学说，怎么就被当做贤者大才来对待了？",
+      "vi": "Điều này nằm ngoài dự liệu của Mạnh Kỳ, khi ở trong phủ Bác Nhạc Quân, hắn chỉ nói suông vài câu, bàn về những tệ nạn đương thời và tầm quan trọng của việc tiến cử người tài. Còn chưa kịp rao bán học thuyết cốt lõi, sao đã bị đối đãi như bậc hiền giả đại tài rồi?"
+    },
+    {
+      "id": 13,
+      "cn": "见他们沉默犹豫，赵柏急切道：“天下积弊已久，民不得生，士不得活，我等虽然能看到这一点，但如盲人于道，不见前路，想独善其身都难，今日先生之论让在下大受启发。且听出先生还有未尽之意，故而才厚颜请教。”",
+      "vi": "Thấy họ trầm mặc do dự, Triệu Bách vội vàng nói: \"Thiên hạ tệ nạn đã lâu, dân không được sống, sĩ không được yên, bọn ta tuy thấy được điểm này, nhưng như người mù đi đường, không thấy lối trước, muốn giữ mình cũng khó. Hôm nay luận điểm của tiên sinh khiến tại hạ vô cùng khai sáng. Lại nghe ra tiên sinh vẫn còn ý chưa tận, cho nên mới mặt dày thỉnh giáo.\""
+    },
+    {
+      "id": 14,
+      "cn": "于他所代表的这个阶层而言，这确实是个茫然困惑的时代，难免有所感叹，博乐君虽然不拘身份招收门客，名望远播，但他毕竟不是国君，随时可能出现变化，这让赵柏总有种不踏实之感。对将来没有信心，对天下之势非常悲观。",
+      "vi": "Đối với tầng lớp mà hắn đại diện, đây quả thực là một thời đại mịt mờ khốn đốn, khó tránh khỏi có chút cảm thán. Bác Nhạc Quân tuy không câu nệ thân phận mà chiêu mộ môn khách, danh vọng vang xa, nhưng dù sao hắn cũng không phải quốc quân, bất cứ lúc nào cũng có thể xảy ra biến cố, điều này khiến Triệu Bách luôn có cảm giác không an tâm. Đối với tương lai không có lòng tin, đối với thế cục thiên hạ vô cùng bi quan."
+    },
+    {
+      "id": 15,
+      "cn": "他们屡次尝试改变这种状况，可碍于见识，还是只能以武功卖好贵族。在一次次努力皆遭受失败，沮丧颓唐后，稍微有点火花曙光就能让他们牢牢抓住，所以即使孟奇仅是空谈了几句尚贤、节用和节葬。就让他似乎颇受启发，赶紧前来请教。",
+      "vi": "Họ đã nhiều lần thử thay đổi tình trạng này, nhưng vì kiến thức hạn hẹp, vẫn chỉ có thể dùng võ công để lấy lòng giới quý tộc. Sau những lần nỗ lực đều thất bại, chán nản suy sụp, chỉ cần một tia hy vọng le lói cũng đủ khiến họ nắm chặt lấy không buông. Cho nên, dù Mạnh Kỳ chỉ mới bàn suông vài câu về Thượng Hiền, Tiết Dụng và Tiết Táng, cũng đủ khiến hắn như được khai sáng, vội vàng đến thỉnh giáo."
+    },
+    {
+      "id": 16,
+      "cn": "孟奇与江芷微等人目光交接，都隐约能体会赵柏等人所处的境况和目前的心态。于是微不可及颔首，有意一试，多了解现实，就像刚才游说博乐君一样，为之后正式游说小国诸侯积累经验，做好准备。",
+      "vi": "Mạnh Kỳ cùng Giang Chỉ Vi và những người khác giao lưu ánh mắt, đều mơ hồ thấu hiểu cảnh ngộ và tâm thái hiện tại của Triệu Bách cùng đồng bọn. Thế là hắn khẽ gật đầu, có ý muốn thử một phen, tìm hiểu thêm về thực tế, giống như vừa rồi thuyết phục Bác Lạc Quân, để tích lũy kinh nghiệm và chuẩn bị cho việc chính thức thuyết phục các chư hầu nước nhỏ sau này."
+    },
+    {
+      "id": 17,
+      "cn": "从一开始，三个月的期限就让他们将目标定位在较偏僻又无力进攻外界的小国！",
+      "vi": "Ngay từ đầu, thời hạn ba tháng đã khiến họ định vị mục tiêu vào những nước nhỏ hẻo lánh, không đủ sức tấn công ra bên ngoài!"
+    },
+    {
+      "id": 18,
+      "cn": "反正我们身怀秘宝，还怕你有陷阱不成？孟奇暗道一声，对赵柏道：“赵兄请。”",
+      "vi": "Dù sao chúng ta cũng mang theo bí bảo, còn sợ ngươi có cạm bẫy hay sao? Mạnh Kỳ thầm nghĩ, rồi nói với Triệu Bách: \"Triệu huynh mời.\""
+    },
+    {
+      "id": 19,
+      "cn": "以赵柏目前表现出来的实力，即使不用秘宝，孟奇相信自己和江芷微都能吊打他，他的同伴亦不可能都是外景，否则早是博乐君门下一股举足轻重的力量了。",
+      "vi": "Với thực lực mà Triệu Bách thể hiện ra lúc này, dù không dùng bí bảo, Mạnh Kỳ tin rằng mình và Giang Chỉ Vi đều có thể dễ dàng đánh bại hắn. Đồng bọn của hắn cũng không thể đều là cao thủ Ngoại Cảnh, nếu không thì đã sớm trở thành một thế lực quan trọng dưới trướng Bác Lạc Quân rồi."
+    },
+    {
+      "id": 20,
+      "cn": "赵柏脸露欣喜，忙不迭引路，下了夯土高台，转过几条巷子，拐入了一间大屋。",
+      "vi": "Triệu Bách lộ vẻ mừng rỡ, vội vàng dẫn đường, xuống khỏi đài cao đất nện, rẽ qua mấy con hẻm rồi bước vào một gian nhà lớn."
+    },
+    {
+      "id": 21,
+      "cn": "他让孟奇等人在厅外稍微等待，自己进去招集同伴，少顷，他换了身宽袍，走出厅房，拱手道：“几位先生请，大家都在等着你们。”",
+      "vi": "Hắn để Mạnh Kỳ và những người khác chờ ngoài sảnh một lát, tự mình đi vào triệu tập đồng bạn. Chốc lát sau, hắn thay một bộ trường bào rộng rãi, bước ra khỏi sảnh, chắp tay nói: \"Mấy vị tiên sinh mời, mọi người đều đang đợi các vị.\""
+    },
+    {
+      "id": 22,
+      "cn": "孟奇脸色不变，缓步而入，大厅内铺着草席，与两侧分别跪坐着二三十人，除掉赵柏，气息有外景者二，一黑袍冷冽，膝横长剑，一颔下留有短须，面色悲苦，衣着陈旧。",
+      "vi": "Sắc mặt Mạnh Kỳ không đổi, chậm rãi bước vào. Trong đại sảnh trải chiếu cỏ, hai bên có chừng hai ba mươi người đang quỳ ngồi. Ngoài Triệu Bách ra, có hai người mang khí tức Ngoại Cảnh: một kẻ mặc hắc bào lạnh lùng, trên đầu gối đặt ngang một thanh trường kiếm; người còn lại dưới cằm để râu ngắn, sắc mặt bi khổ, y phục cũ kỹ."
+    },
+    {
+      "id": 23,
+      "cn": "见到孟奇等人进来，他们纷纷拱手行礼，态度恭敬。",
+      "vi": "Thấy Mạnh Kỳ và những người khác bước vào, họ lần lượt chắp tay hành lễ, thái độ vô cùng cung kính."
+    },
+    {
+      "id": 24,
+      "cn": "引孟奇等人入座后，赵柏将之前的话语重复了一遍，以引起话题，末了道：“先生所讲尚贤之说，我等皆是认同，可各国能无视身份贵贱而重用人才的君主或贵族甚少，一是等阶森严，目不下视，二是从平民之中简拔花费甚巨，往往教万人而无一所得，先生可有教我？”",
+      "vi": "Sau khi mời Mạnh Kỳ và mọi người ngồi xuống, Triệu Bách nhắc lại lời trước đó để khơi gợi chủ đề, đoạn nói: \"Thuyết 'Thượng Hiền' của tiên sinh, chúng ta đều tán đồng. Thế nhưng quân chủ hay quý tộc các nước có thể coi nhẹ thân phận sang hèn mà trọng dụng nhân tài thì rất ít. Một là do đẳng cấp nghiêm ngặt, mắt không nhìn xuống dưới; hai là việc tuyển chọn từ bình dân tốn kém quá lớn, thường dạy vạn người mà chẳng thu được kết quả gì. Tiên sinh có cao kiến gì chăng?\""
+    },
+    {
+      "id": 25,
+      "cn": "先前孟奇刚讲到节用节葬就被博乐君打断，所以赵柏迫切想听到下文。",
+      "vi": "Trước đó Mạnh Kỳ vừa giảng đến \"Tiết dụng\", \"Tiết táng\" thì bị Bác Nhạc Quân ngắt lời, cho nên Triệu Bách vô cùng nóng lòng muốn nghe đoạn sau."
+    },
+    {
+      "id": 26,
+      "cn": "孟奇沉吟了下道：“一则节用节葬，贵族大兴土木，修建宫台，花费之巨足以教千人万人，而且为求死后长存之道，墓室修建宛若身前，奢华浪费，摆藏宝物，比宫台更甚，但古往今来，能死而复生，成仙成神者有几人？若能节制这两方面，何忧无钱教人？”",
+      "vi": "Mạnh Kỳ trầm ngâm một lát rồi nói: \"Một là tiết dụng, tiết táng. Quý tộc đại hưng thổ mộc, xây dựng cung đài, phí tổn lớn đến mức đủ nuôi dạy ngàn vạn người. Hơn nữa vì cầu đạo trường tồn sau khi chết, mộ thất xây dựng chẳng khác nào lúc còn sống, xa hoa lãng phí, bày biện trân bảo còn hơn cả cung đài. Nhưng từ xưa đến nay, kẻ có thể chết mà sống lại, thành tiên thành thần được mấy người? Nếu có thể tiết chế hai phương diện này, còn lo gì không có tiền dạy người?\""
+    },
+    {
+      "id": 27,
+      "cn": "他考虑到此地没有贵族，所以暂时不改节葬之说。",
+      "vi": "Hắn cân nhắc nơi này không có quý tộc, nên tạm thời không sửa đổi thuyết \"Tiết táng\"."
+    },
+    {
+      "id": 28,
+      "cn": "这时，颌下有短须的男子拱手道：“苏先生，鬼神非无稽之谈，各国诸侯贵族或为仙人苗裔，或是神灵后代，死后自能通天，让他们节葬难如登天！”",
+      "vi": "Lúc này, người đàn ông có chùm râu ngắn dưới cằm chắp tay nói: \"Tô tiên sinh, quỷ thần không phải chuyện vô căn cứ. Chư hầu quý tộc các nước hoặc là dòng dõi tiên nhân, hoặc là hậu duệ thần linh, sau khi chết tự nhiên có thể thông thiên, muốn họ tiết táng khó như lên trời!\""
+    },
+    {
+      "id": 29,
+      "cn": "这就是封神世界与自己上辈子春秋战国的区别啊……孟奇心思转动，缓缓开口：“古往今来，能成仙成神有谁？或得授大۰法，勤修苦炼，超脱凡俗，或在兴天下之利，除天下之害时立下大功，得仙圣鬼神褒奖敕封，昔年武王伐纣，才成就一批神灵，乃今日不少诸侯贵族之祖。”",
+      "vi": "Đây chính là điểm khác biệt giữa thế giới Phong Thần và thời Xuân Thu Chiến Quốc ở kiếp trước của mình... Mạnh Kỳ tâm tư xoay chuyển, chậm rãi mở lời: \"Từ xưa đến nay, kẻ có thể thành tiên thành thần là những ai? Hoặc là được truyền đại pháp, cần mẫn tu luyện, siêu thoát phàm tục; hoặc là khi hưng lợi trừ hại cho thiên hạ mà lập đại công, được tiên thánh quỷ thần khen ngợi sắc phong. Năm xưa Võ Vương phạt Trụ mới thành tựu được một nhóm thần linh, chính là tổ tiên của không ít chư hầu quý tộc ngày nay.\""
+    },
+    {
+      "id": 30,
+      "cn": "“尤此可见，上秉天志，鬼神监察，要想死后登天，成神成仙，长存世间，修的不是古墓，而是功德，是对天志的遵循！”",
+      "vi": "\"Từ đó có thể thấy, thượng bỉnh thiên chí, quỷ thần giám sát, muốn sau khi chết đăng thiên, thành thần thành tiên, trường tồn thế gian, cái cần tu không phải là cổ mộ, mà là công đức, là sự tuân thủ thiên chí!\""
+    },
+    {
+      "id": 31,
+      "cn": "“诸侯贵族看重墓葬，不恤民众，不得上天好生之德，于此求死后长存，不亚于欲往南方，车子却向北行。”",
+      "vi": "\"Chư hầu quý tộc coi trọng mộ táng, không thương xót dân chúng, không có đức hiếu sinh của thượng thiên, mà lại cầu trường tồn sau khi chết ở đây, chẳng khác nào muốn đi về phương Nam mà xe lại chạy về phương Bắc.\""
+    },
+    {
+      "id": 32,
+      "cn": "类似之论此前从未出现过，赵柏等人听得面面相觑，既感震动，又觉发人深省。似乎这才是正道，才是天地之理！",
+      "vi": "Luận điểm tương tự chưa từng xuất hiện trước đây, Triệu Bách và những người khác nghe xong nhìn nhau ngơ ngác, vừa cảm thấy chấn động, vừa thấy vô cùng sâu sắc. Dường như đây mới là chính đạo, mới là đạo lý của đất trời!"
+    },
+    {
+      "id": 33,
+      "cn": "否则修炼自身不勤，又为非作歹者，只要可以建一座奢华古墓，死后就能成神长存？",
+      "vi": "Bằng không, bản thân tu luyện không cần mẫn, lại làm điều ác, chỉ cần xây được một ngôi mộ cổ xa hoa là sau khi chết có thể thành thần trường tồn sao?"
+    },
+    {
+      "id": 34,
+      "cn": "光是想想就不符合上古善恶之说！",
+      "vi": "Chỉ nghĩ thôi đã thấy không phù hợp với thuyết thiện ác thời thượng cổ rồi!"
+    },
+    {
+      "id": 35,
+      "cn": "“兴天下之利，除天下之害……明天志，敬鬼神……”颌下有短须者喃喃自语，其余人等皆露出深思的表情。",
+      "vi": "\"Hưng thiên hạ chi lợi, trừ thiên hạ chi hại... Minh thiên chí, kính quỷ thần...\" Người có chùm râu ngắn lẩm bẩm, những người còn lại đều lộ vẻ trầm tư."
+    },
+    {
+      "id": 36,
+      "cn": "孟奇吐了口气，看到江芷微对自己竖起的拇指及阮玉书等人的点头，以表彰自己的临场发挥。",
+      "vi": "Mạnh Kỳ thở phào một hơi, thấy Giang Chỉ Vi giơ ngón cái về phía mình cùng cái gật đầu của Nguyễn Ngọc Thư và những người khác, như đang tán thưởng màn ứng biến của hắn."
+    },
+    {
+      "id": 37,
+      "cn": "目前为止。“他”的墨家学说更契合鬼神存在的世界了，不过孟奇不知道的是，他发祥之意越来越贴近中古器圣的观点，而非简单扼要的解释。",
+      "vi": "Đến hiện tại, học thuyết Mặc gia của \"hắn\" đã càng phù hợp với thế giới có quỷ thần tồn tại hơn. Tuy nhiên, điều Mạnh Kỳ không biết là ý tứ phát dương của hắn ngày càng tiệm cận với quan điểm của Khí Thánh thời Trung Cổ, chứ không còn là cách giải thích đơn giản ngắn gọn nữa."
+    },
+    {
+      "id": 38,
+      "cn": "不等他们再问，孟奇继续道：“二则简拔常人花费其实不巨。”",
+      "vi": "Không đợi họ hỏi thêm, Mạnh Kỳ tiếp tục nói: \"Hai là, việc tuyển chọn người thường thực ra phí tổn không hề lớn.\""
+    },
+    {
+      "id": 39,
+      "cn": "“呃？”赵柏讶异看向孟奇。",
+      "vi": "\"Hả?\" Triệu Bách ngạc nhiên nhìn Mạnh Kỳ."
+    },
+    {
+      "id": 40,
+      "cn": "“若能开放功法的传授，外景以下又无需天材地宝，只要人口充足，粮食丰收，草药不乏种植。也就是国度和封地兴盛，选拔和教导常人花费不会太多……”孟奇完全将这次当做演练，“而可以通过初次考核选拔得传功法者，亦不可能万中才有一人成功。”",
+      "vi": "“Nếu có thể mở rộng việc truyền thụ công pháp, mà dưới cảnh giới Ngoại Cảnh lại không cần đến thiên tài địa bảo, chỉ cần nhân khẩu dồi dào, mùa màng bội thu, thảo dược không thiếu trồng trọt. Nói cách khác, quốc độ và phong địa hưng thịnh, chi phí tuyển chọn và giáo huấn thường nhân sẽ không quá lớn…” Mạnh Kỳ hoàn toàn coi lần này như một buổi diễn tập, “Mà những người có thể vượt qua kỳ khảo hạch sơ bộ để được truyền thụ công pháp, cũng không thể nào vạn người mới có một thành công.”"
+    },
+    {
+      "id": 41,
+      "cn": "“选拔……开放功法传授……”这完全未听闻的词汇让赵柏等人耳目一新。只觉眼前打开了一扇新的大门。",
+      "vi": "“tuyển chọn…… mở rộng truyền thụ công pháp……” những từ ngữ hoàn toàn chưa từng nghe qua này khiến Triệu Bách và những người khác cảm thấy mới mẻ, chỉ cảm thấy trước mắt như vừa mở ra một cánh cửa mới."
+    },
+    {
+      "id": 42,
+      "cn": "在底层人才以举荐和察访为主的时代，考核与选拔简直违背常理！黑袍剑客默默想着，在南方，在吴国。似乎有类似之事发生……",
+      "vi": "Trong thời đại mà nhân tài tầng lớp dưới chủ yếu dựa vào tiến cử và tra xét, việc khảo hạch và tuyển chọn quả thực trái ngược với lẽ thường! Kiếm khách áo đen lặng lẽ suy nghĩ, ở phương nam, tại nước Ngô, dường như cũng có chuyện tương tự xảy ra……"
+    },
+    {
+      "id": 43,
+      "cn": "就在这时，颔下有短须者正色道：“诸侯相争乃天下动乱黑暗之源，而他们所争无外乎霸位、封地和人口。按先生所言，岂不是纷争更甚？”",
+      "vi": "Đúng lúc này, người có râu ngắn dưới cằm nghiêm mặt nói: “Chư hầu tranh giành là nguồn gốc của loạn lạc và u ám trong thiên hạ, mà những thứ họ tranh giành không ngoài bá vị, phong địa và nhân khẩu. Theo lời tiên sinh, chẳng phải tranh chấp sẽ càng thêm dữ dội sao?”"
+    },
+    {
+      "id": 44,
+      "cn": "他隐有点忧国忧民。",
+      "vi": "Hắn ẩn chứa chút ưu quốc ưu dân."
+    },
+    {
+      "id": 45,
+      "cn": "正题来了……孟奇腰背一直：“息刀兵，劝农桑，不兴无义之战，让民众不至于死于非命，何愁国度不盛？何需劫掠他国？”",
+      "vi": "Chính đề đến rồi… Mạnh Kỳ thẳng lưng: “Ngừng binh đao, khuyên nông tang, không khởi vô nghĩa chi chiến, để dân chúng không phải chết oan uổng, lo gì quốc độ không hưng thịnh? Cần gì phải cướp bóc nước khác?”"
+    },
+    {
+      "id": 46,
+      "cn": "他语气变得“沉痛”：“当今之世，明里诸侯相争是祸乱之源，实际是他们只知自爱，不知兼爱，没有怜悯仁慈之心，以自身之利坏他人之利，国与国不相爱，则纷争连绵，以强凌弱，毁城灭村，伏尸千里，白骨盈野，人与人不相爱，则以贵欺贱，以奸弄愚，横征暴敛，民不得存！”",
+      "vi": "Ngữ khí của hắn trở nên “đau xót”: “Thế gian ngày nay, bề ngoài chư hầu tranh giành là nguồn cơn của loạn lạc, thực chất là vì họ chỉ biết yêu bản thân, không biết kiêm ái, không có lòng thương xót nhân từ, lấy lợi ích của mình làm hại lợi ích của người khác, nước với nước không yêu thương nhau, thì tranh chấp liên miên, lấy mạnh hiếp yếu, hủy thành diệt thôn, thây nằm ngàn dặm, bạch cốt đầy đồng, người với người không yêu thương nhau, thì lấy quý hiếp tiện, lấy gian lận ngu, sưu cao thuế nặng, dân không thể sống!”"
+    },
+    {
+      "id": 47,
+      "cn": "看见堂下跪坐之人或多或少对这番话流露出悲悯沉重之色，似乎都有所感受，孟奇心中一动道：“诸位可曾有过类似经历？”",
+      "vi": "Thấy những người quỳ ngồi dưới đường ít nhiều lộ vẻ bi thương nặng nề trước lời lẽ này, dường như đều có cảm nhận, Mạnh Kỳ trong lòng động, nói: “Các vị có từng có trải nghiệm tương tự không?”"
+    },
+    {
+      "id": 48,
+      "cn": "空谈白话虽然能给人见识广博发人思考的感觉，但要深入人心可不能只依靠于此！",
+      "vi": "Không khí trong đại sảnh trở nên bi thương, dường như mỗi người đều bị chạm đến, nhớ lại những chuyện đau thương của chính mình."
+    },
+    {
+      "id": 49,
+      "cn": "孟奇发问的突然，场面一时有点沉凝尴尬，或在回味他刚才所言，或不愿开口。",
+      "vi": "Câu hỏi của Mạnh Kỳ đột ngột, không khí một lúc có chút trầm ngưng ngượng ngùng, hoặc đang hồi vị những gì hắn vừa nói, hoặc không muốn mở miệng."
+    },
+    {
+      "id": 50,
+      "cn": "好在颔下有短须者对“兼爱”之说颇感兴趣，沉吟了下道：“在下白松，出身唐国，原本只是田间农夫，家有父母兄姊，那年楚国为夺附近土地，招集诸多外景，进攻唐国，交战余波蔓延，让房舍坍塌，让火焰燃烧……”",
+      "vi": "May mà người có râu ngắn dưới cằm rất hứng thú với thuyết “kiêm ái”, trầm ngâm một lúc rồi nói: “Tại hạ Bạch Tùng, xuất thân từ Đường Quốc, vốn chỉ là nông phu trong ruộng, nhà có phụ mẫu huynh tỷ. Năm đó, Sở Quốc để đoạt đất đai lân cận, triệu tập nhiều cao thủ Ngoại Cảnh, tấn công Đường Quốc, dư ba giao chiến lan rộng, khiến nhà cửa sụp đổ, lửa cháy lan… ”"
+    },
+    {
+      "id": 51,
+      "cn": "说到这里，他神色渐渐有点悲伤：“我们一家虽然不富，但也能勉强生存，常有欢笑，可熟睡里，大火波及而来，点燃了茅屋，父母最先惊醒，抱起我们，试图冲出去，但火势甚大，难以成功，后来，后来，父亲脱衣将我裹住，不顾自身，强行冲入火海，将我丢进水井，等到天明，我艰难爬出，只看见四具烧成焦炭的尸体，父亲抱着兄长和姐姐，距离水井只有十步……”",
+      "vi": "Nói đến đây, thần sắc hắn dần trở nên bi thương: “Gia đình chúng ta tuy không giàu có, nhưng cũng miễn cưỡng sống qua ngày, thường có tiếng cười, thế nhưng trong lúc ngủ say, lửa lớn lan đến, đốt cháy nhà tranh, cha mẹ tỉnh dậy đầu tiên, ôm lấy chúng ta, cố gắng xông ra ngoài, nhưng thế lửa quá lớn, khó lòng thành công, sau đó, sau đó, cha cởi áo bọc lấy ta, không màng bản thân, cưỡng ép xông vào biển lửa, ném ta xuống giếng nước, đợi đến khi trời sáng, ta khó khăn bò lên, chỉ nhìn thấy bốn cái xác cháy thành than, cha ôm lấy huynh trưởng và tỷ tỷ, khoảng cách đến giếng nước chỉ còn mười bước……”"
+    },
+    {
+      "id": 52,
+      "cn": "大厅内的气氛变得悲凉，似乎每个人都有所触，想起了自身的惨痛往事。",
+      "vi": "Không khí trong đại sảnh trở nên bi thương, dường như mỗi người đều bị chạm đến, nhớ lại những chuyện đau thương của chính mình."
+    },
+    {
+      "id": 53,
+      "cn": "黑袍剑客道：“我乃吴国人王起，偶得某位贵族看重，得授功法，成为属下，但他之子暴虐，凌۰辱我妻儿，我一时不忿，将他杀死，之后，父母妻儿横死，我大难得脱，远走他乡……”",
+      "vi": "Kiếm khách hắc bào nói: “Ta là Ngô Quốc nhân Vương Khởi, tình cờ được một quý tộc nào đó coi trọng, được truyền thụ công pháp, trở thành thuộc hạ. Nhưng con trai hắn bạo ngược, lăng nhục thê nhi của ta. Ta nhất thời bất phẫn, giết hắn. Sau đó, phụ mẫu thê nhi đều chết oan, ta đại nạn bất tử, xa quê hương…”"
+    },
+    {
+      "id": 54,
+      "cn": "他说的简单，竭力平淡，可沉郁痛恨之意怎么都掩饰不住。",
+      "vi": "Hắn nói đơn giản, cố gắng bình thản, nhưng ý nghĩa trầm uất và đau hận không thể che giấu nổi."
+    },
+    {
+      "id": 55,
+      "cn": "随着他们的述说，其他人慢慢放开心房，一个个讲起自身的遭遇，凄凉处更是忍不住悲泣，别看他们现在都身怀不错实力，有一定地位，当初基本是各有各自的心酸和艰难。",
+      "vi": "Theo lời kể của họ, những người khác dần dần mở lòng, từng người một kể lại trải cảnh của bản thân, chỗ thê lương lại không kìm được mà khóc than, đừng nhìn họ bây giờ đều mang trong mình thực lực không tồi, có địa vị nhất định, lúc ban đầu cơ bản đều có những nỗi khổ tâm và gian nan riêng."
+    },
+    {
+      "id": 56,
+      "cn": "在这个等阶森然的时代，平民要想出头，往往都要付出很大代价。",
+      "vi": "Trong thời đại đẳng cấp nghiêm ngặt này, bình dân muốn nổi lên, thường phải trả giá rất lớn."
+    },
+    {
+      "id": 57,
+      "cn": "听到他们的哽咽声，听到他们对贵族对因一已之利引动战争行为的痛恨，孟奇忍不住看向江芷微等人，他们都难掩脸上讶异。",
+      "vi": "Nghe tiếng nghẹn ngào của họ, nghe sự phẫn nộ của họ đối với quý tộc và hành vi gây chiến vì lợi ích cá nhân, Mạnh Kỳ không kìm được mà nhìn về phía Giang Chỉ Vi và những người khác, họ đều khó che giấu vẻ kinh ngạc trên mặt."
+    },
+    {
+      "id": 58,
+      "cn": "这述苦大会的效果好得出乎他们意料！",
+      "vi": "Hiệu quả của buổi kể khổ này tốt hơn dự liệu của họ!"
+    },
+    {
+      "id": 59,
+      "cn": "孟奇原本以为他们之中肯定有几个具备惨痛经历，用互相述苦的形式可以加强他们的感同身受，提高对兼相爱交相利与非攻的认同，但没想到从平民成长起来的高手，竟十之七八都有控诉，仅少数野心勃勃，想趁这样的乱世成就一番事业，但他们对贵族对诸侯的嫉妒和痛恨亦不会少！",
+      "vi": "Mạnh Kỳ vốn tưởng rằng trong số họ chắc chắn có vài người có trải nghiệm đau thương, dùng hình thức kể khổ lẫn nhau có thể tăng cường sự đồng cảm, nâng cao sự tán đồng đối với kiêm tương ái giao tương lợi và phi công, nhưng không ngờ những cao thủ trưởng thành từ bình dân, lại có đến mười phần bảy tám đều có lời tố cáo, chỉ số ít là kẻ đầy tham vọng, muốn nhân thời loạn thế này mà gây dựng sự nghiệp, nhưng sự đố kỵ và căm hận của họ đối với quý tộc và chư hầu cũng chẳng hề ít!"
+    },
+    {
+      "id": 60,
+      "cn": "难怪墨家能成为显学，贵族以下阶层人心所向啊……孟奇暗自感慨了一句。",
+      "vi": "Thảo nào Mặc gia có thể trở thành hiển học, lòng người tầng lớp dưới quý tộc đều hướng về đó... Mạnh Kỳ thầm cảm thán một câu."
+    },
+    {
+      "id": 61,
+      "cn": "等到他们述苦完毕，看孟奇等人的眼神已截然不同，能一阵见血讲出问题所在，提出解决方法的人似乎就是这个世道的希望所在，让自己等人于茫然之中看到了一条道路！",
+      "vi": "Đợi đến khi họ trút hết nỗi lòng, ánh mắt nhìn Mạnh Kỳ và những người khác đã hoàn toàn khác biệt, người có thể chỉ ra vấn đề một cách sắc bén, đưa ra phương pháp giải quyết dường như chính là hy vọng của thế đạo này, khiến cho đám người họ nhìn thấy một con đường giữa cơn mê man!"
+    },
+    {
+      "id": 62,
+      "cn": "别看这些概念这些想法都很简单，但那是因为有前人摸索和总结，后来者才觉得不过如此，随便想想就知道了，但在初次听闻又感同身受者心里，这便是微言大义！",
+      "vi": "Đừng thấy những khái niệm và tư tưởng này đơn giản, đó là vì có người đi trước đã mò mẫm và đúc kết, người đến sau mới thấy chẳng qua cũng chỉ có vậy, tùy tiện nghĩ cũng ra, nhưng trong lòng những người lần đầu nghe thấy mà lại cảm nhận sâu sắc, thì đây chính là vi ngôn đại nghĩa!"
+    },
+    {
+      "id": 63,
+      "cn": "当孟奇正准备深入讲述“兼相爱交相利”与“非攻”时，颔下有短须的白松翻身拜倒，朗声道：",
+      "vi": "Khi Mạnh Kỳ đang định giảng giải sâu hơn về \"Kiêm tương ái, giao tương lợi\" và \"Phi công\", Bạch Tùng, người có chòm râu ngắn dưới cằm, xoay người bái lạy, cất giọng sang sảng:"
+    },
+    {
+      "id": 64,
+      "cn": "“先生大才，洞悉世事，对天下积弊了然于心，在下不才，愿追随先生左右，结束这纷乱世道！”",
+      "vi": "\"Tiên sinh đại tài, thấu hiểu thế sự, tường tận những tệ nạn tích tụ trong thiên hạ, tại hạ bất tài, nguyện đi theo bên cạnh tiên sinh, chấm dứt thế đạo hỗn loạn này!\""
+    },
+    {
+      "id": 65,
+      "cn": "“在下不才，愿追随先生！”堂内大部分人跟随拜倒。",
+      "vi": "\"Tại hạ bất tài, nguyện đi theo tiên sinh!\" Phần lớn người trong đường đều cúi lạy theo."
+    },
+    {
+      "id": 66,
+      "cn": "“天下渴先生之才久矣！”赵柏最后发声。",
+      "vi": "\"Thiên hạ khát khao tài năng của tiên sinh đã lâu!\" Triệu Bách lên tiếng cuối cùng."
+    },
+    {
+      "id": 67,
+      "cn": "这也太简单了吧……孟奇有点发怔，但能体会得到赵柏王起等人苦乱世久矣，想要摆脱又找不到道路的心态，他们目前就像沉溺之人抓住了一根树枝，自然有此激烈反应。",
+      "vi": "Việc này cũng quá đơn giản rồi... Mạnh Kỳ có chút ngẩn người, nhưng có thể thấu hiểu được tâm trạng của Triệu Bách, Vương Khởi và những người khác đã khổ sở vì loạn thế quá lâu, muốn thoát ra mà không tìm thấy con đường, họ hiện tại giống như người sắp chết đuối vớ được một cành cây, tự nhiên sẽ có phản ứng mãnh liệt như vậy."
+    },
+    {
+      "id": 68,
+      "cn": "“我觉得应该收下他们，游说小国诸侯时，我们实力越强，带来的帮助越大，越容易成功，只要他们能虚与委蛇，撑过三个月，任务就算完成！”赵恒传音道。",
+      "vi": "\"Ta nghĩ nên thu nhận họ, khi đi thuyết phục các nước nhỏ chư hầu, thực lực chúng ta càng mạnh, sự giúp đỡ mang lại càng lớn, càng dễ thành công, chỉ cần họ có thể hư hư thực thực, chống đỡ qua ba tháng, nhiệm vụ coi như hoàn thành!\" Triệu Hằng truyền âm nói."
+    },
+    {
+      "id": 69,
+      "cn": "孟奇点了点头，这也是自己心中所想！",
+      "vi": "Mạnh Kỳ gật đầu, đây cũng là điều hắn đang nghĩ!"
+    },
+    {
+      "id": 70,
+      "cn": "只不过真要先秘密传道，发展成一个有着严密组织的团体？",
+      "vi": "Chỉ là thật sự phải bí mật truyền đạo trước, phát triển thành một đoàn thể có tổ chức chặt chẽ sao?"
+    },
+    {
+      "id": 71,
+      "cn": "可这样会被别人忌惮，带来意料之外的危险……（天上掉馅饼的好活动，炫酷手机等你拿！关注起点/公众号（微信添加朋友添加公众号输入dd即可），马上参加！人人有奖，现在立刻关注dd微信公众号！）(",
+      "vi": "Nhưng làm vậy sẽ khiến người khác kiêng dè, mang đến những nguy hiểm ngoài ý muốn..."
+    }
+  ]
+}

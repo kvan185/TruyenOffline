@@ -1,0 +1,45 @@
+{
+  "id": 618,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "24": {
+      "issue": "Dùng 'Người máu xanh' không đồng nhất với các đoạn khác đã dịch là 'Người Lam Huyết'",
+      "suggestion": "Người Lam Huyết"
+    },
+    "26": {
+      "issue": "Dùng 'Người máu xanh' không đồng nhất với các đoạn khác đã dịch là 'Người Lam Huyết'",
+      "suggestion": "Người Lam Huyết"
+    },
+    "30": {
+      "issue": "Dùng 'Người máu xanh' không đồng nhất với các đoạn khác đã dịch là 'Người Lam Huyết'",
+      "suggestion": "Người Lam Huyết"
+    },
+    "31": {
+      "issue": "Thiếu động từ 'như thấy' hoặc 'coi' sau cụm 'mới như bừng tỉnh, kẻ trước mặt'",
+      "suggestion": "Lúc này hắn mới như thấy kẻ trước mặt chính là một đại ma đầu"
+    },
+    "33": {
+      "issue": "Dùng 'Người máu xanh' không đồng nhất với các đoạn khác đã dịch là 'Người Lam Huyết'",
+      "suggestion": "Người Lam Huyết"
+    },
+    "39": {
+      "issue": "Dùng 'Người máu xanh' không đồng nhất với các đoạn khác đã dịch là 'Người Lam Huyết'",
+      "suggestion": "Người Lam Huyết"
+    },
+    "45": {
+      "issue": "Cụm 'cưỡi ngự thủy hành chi lực' bị lặp từ (cưỡi - ngự) và gượng gạo.",
+      "suggestion": "sở trường ngự sử thủy hành chi lực!"
+    },
+    "58": {
+      "issue": "Từ 'phách phủ' dịch sai từ '肺腑' (phế phủ - tạng phủ).; Cụm 'mùi vị quỷ phách thần công' nghe không xuôi tai.",
+      "suggestion": "tràn ngập cảm giác quỷ phủ thần công."
+    },
+    "66": {
+      "issue": "Dùng sai đại từ xưng hô khi Mạnh Kỳ đang giả làm cao tăng ('bần tăng' ở sau nhưng trước đó lại lọt từ 'lão nạp').",
+      "suggestion": "bần tăng vốn định rời khỏi Lâm Hải... bần tăng sợ làm liên lụy... bần tăng một tay niệm Phật hiệu."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 538,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "21": {
+      "issue": "Lỗi chính tả từ 'tài bổ' (thực chất trong bản gốc tiếng Trung 采补 ý chỉ 'thải bổ' - thuật ngữ song tu/hút tinh khí).",
+      "suggestion": "thải bổ"
+    },
+    "22": {
+      "issue": "Lỗi tương tự dòng 21, 'tài bổ' cần sửa thành 'thải bổ'.",
+      "suggestion": "thải bổ"
+    },
+    "49": {
+      "issue": "Dùng lẫn lộn tiếng Việt và tiếng Trung ('Cửu Niang')",
+      "suggestion": "Đổi thành Cửu Nương."
+    },
+    "52": {
+      "issue": "Dịch sai tên địa danh/cụm từ '鱼海贪汗一线'",
+      "suggestion": "Đổi thành tuyến Ngư Hải Tham Hãn."
+    },
+    "55": {
+      "issue": "Lạm dụng từ Hán Việt và cấu trúc cứng nhắc 'trọng trù căn cơ, lần nữa tiền hành'",
+      "suggestion": "Sửa lại cho thuần Việt hơn, ví dụ: 'gầy dựng lại căn cơ, lại lần nữa tiến bước'."
+    },
+    "74": {
+      "issue": "Dịch sai xưng hô '姐夫' (tỷ phu - anh rể) thành 'Mặc gia'",
+      "suggestion": "Đổi thành 'Anh rể'."
+    },
+    "77": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=99, vi=42)",
+      "suggestion": ""
+    }
+  }
+}

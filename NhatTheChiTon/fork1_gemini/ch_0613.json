@@ -1,0 +1,37 @@
+{
+  "id": 613,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "13": {
+      "issue": "Dịch nhầm tên nhân vật Lệnh Hồ Đào thành Hồ Đào",
+      "suggestion": "khiến Lệnh Hồ Đào cùng các cường giả Tả Đạo"
+    },
+    "38": {
+      "issue": "Lỗi lặp từ và diễn đạt câu 'bước thêm nửa bước vào Pháp Thân'",
+      "suggestion": "nhưng vẫn chưa thể bước tiếp nửa bước để đạt tới Pháp Thân"
+    },
+    "44": {
+      "issue": "Dịch '延寿丹药' thành 'đan dược trường sinh' là chưa chuẩn xác bằng 'đan dược kéo dài tuổi thọ' hoặc 'diên thọ đan'.",
+      "suggestion": "Mà mình rõ ràng nhớ Vân lão gia đã mua hai viên đan dược diên thọ khác loại, đủ để kéo dài thọ mệnh hai mươi lăm năm, đợi đến khi nhà Vân xuất hiện một vị Tông Sư!"
+    },
+    "46": {
+      "issue": "Nhầm lẫn '阮家' (Nguyễn gia) thành 'nhà Nhậm'.",
+      "suggestion": "Còn xét từ tình hình nhà Nguyễn mà Tiểu Thực Khách phản hồi, lô đan dược diên thọ đó không có vấn đề gì, nước sâu lắm!"
+    },
+    "48": {
+      "issue": "Nhầm lẫn '阮家' và '阮三爷' thành 'nhà Nhậm' và 'Nhậm Tam gia'.",
+      "suggestion": "Nói đến đây, bà ta dường như nhớ đến chuyện gì thú vị, cười khúc khích: “Nghe đồn người nhà Nguyễn cử đến sẽ là Nguyễn Tam gia, giống như Độc Thủ tiên sinh ngươi, ẩn dật nhiều năm, nay tái xuất giang hồ. Chỉ có điều hắn là tẩu hỏa nhập ma, và năm xưa từng vào Địa Bảng, sau đó mới bị xóa tên.”"
+    },
+    "49": {
+      "issue": "Nhầm lẫn '阮三爷' và '阮家' thành 'Nhậm Tam gia' và 'nhà Nhậm'.",
+      "suggestion": "Nguyễn Tam gia đi viếng? Nguyễn gia có quá coi trọng không? Mạnh Kỳ mặt không đổi sắc hỏi các đại biểu gia tộc khác, phát hiện ngoài Đông Hải Kiếm Trang có thể cử Hà Cửu đến, các gia tộc khác đều không phải nhân vật quan trọng đích thân tới, rốt cuộc quan hệ giữa nhà Vân với phía Đại Tấn này không bằng với các thế lực Đông Hải."
+    },
+    "50": {
+      "issue": "Nhầm lẫn '阮老爷子' và '阮三爷' thành 'Nhậm lão gia' và 'Nhậm Tam gia'.",
+      "suggestion": "Có lẽ là Nguyễn lão gia muốn bồi dưỡng lại uy vọng của Nguyễn Tam gia... Mạnh Kỳ nghĩ vậy, rồi chuyển sang hỏi: “Các hạ âm thầm ủng hộ ai trong nhà Vân?”"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 606,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "22": {
+      "issue": "Dịch đảo lộn thứ tự và thêm thắt thông tin không có trong bản gốc (như 'như Vạn Trùng Nhãn...')",
+      "suggestion": "Một tấm 'Sơn Hà Xã Tắc Đồ' của yêu quái Thiên Lý Nhãn và Thuận Phong Nhĩ, một gốc Đào Tinh bản thể, một chiếc Giới Tử Hoàn, ba món thiên tài địa bảo như con mắt rết;"
+    },
+    "23": {
+      "issue": "Dịch thoát ý quá đà, cụm 'công Dương Đăng' bị tách từ 'công dương tăng' (公羊增)? Khoan đã, bản gốc ghi 公羊登 (Công Dương Đăng) và 公羊薄 (Công Dương Bạc). Tuy nhiên cụm 'nhưng số lượng phần lớn là lẻ' dịch từ '多为单数' nghĩa là số lượng là số lẻ (1, 3, 5...), không phải 'phần lớn là lẻ'.",
+      "suggestion": "Túi trữ vật của Công Dương Đăng và Giới Tử Hoàn của Công Dương Bạc, bên trong đều có bảo binh, bí bảo, thiên tài địa bảo cùng đan dược, nhưng số lượng đa phần là số lẻ, hơn nữa phẩm giai vật phẩm của người trước không cao;"
+    },
+    "25": {
+      "issue": "Cụm 'Thoán Địa Kim Quang Phù' (遁地金光符) bị dịch nhầm thành 'Thôn Địa Kim Quang Phù' ở câu 37, nên đồng bộ.",
+      "suggestion": "Giới Tử Hoàn của Công Dương Tăng, tổng cộng mười món thiên tài địa bảo, linh thảo đan dược như Canh Kim Chi Tinh. Bốn món bí bảo gồm Phá Vân Thương, Huyết Sát Kiếm là bảo binh thượng phẩm, cùng Ngũ Quang Thạch của Ngũ Trọng Thiên, Độn Địa Kim Quang Phù, Tứ Tượng Tỳ Bà và Chọc Mục Châu của Tứ Trọng Thiên."
+    },
+    "28": {
+      "issue": "Lỗi đánh máy 'Mạnh Kỳ cười, lộ ra một hàm răng trắng' - chữ cười để dấu hỏi hoặc sắc?",
+      "suggestion": "Mạnh Kỳ cười đến mức lộ ra một hàm răng trắng: \"Nhưng có Công Dương Tăng, mỗi người ít nhất cũng kiếm được hơn năm nghìn.\""
+    },
+    "37": {
+      "issue": "Lỗi dịch tên bí bảo 'Thôn Địa Kim Quang Phù' không nhất quán với câu 25 (Độn Địa Kim Quang Phù).",
+      "suggestion": "Giữa Độn Địa Kim Quang Phù, Tứ Tượng Tỳ Bà và Sơn Hà Xã Tắc Đồ, Mạnh Kỳ không chút do dự, chọn \"Sơn Hà Xã Tắc Đồ\"..."
+    },
+    "54": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Tên bảo vật '戳目珠' dịch là 'Xúc Mục Châu' chưa chính xác âm Hán Việt, nên dịch là 'Trạc Mục Châu'.",
+      "suggestion": "Trạc Mục Châu"
+    }
+  }
+}

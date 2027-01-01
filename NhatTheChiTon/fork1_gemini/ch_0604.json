@@ -1,0 +1,29 @@
+{
+  "id": 604,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi chính tả 'hạng' thành 'hàng' ở cụm 'không còn nằm trong hàng đại quốc'",
+      "suggestion": "không còn nằm trong hạng đại quốc"
+    },
+    "48": {
+      "issue": "Chấm câu giữa chừng làm đứt đoạn cấu trúc câu",
+      "suggestion": "Giang Chỉ Vi bước chân không ngừng, từng tên ngục tốt bị đánh trúng yếu huyệt, ngất xỉu tại chỗ, không hề có sức phản kháng."
+    },
+    "54": {
+      "issue": "Lỗi chính tả: '肆掠' là 'tàn phá/cướp bóc', tiếng Việt hay dùng 'tàn sát' hoặc 'tàn phá'",
+      "suggestion": "bên trong đã bị kiếm khí tàn phá thành một cái xác rỗng."
+    },
+    "56": {
+      "issue": "Dùng từ 'Mặc Giả' chưa thống nhất, câu trước là 'tù nhân', 'ngục tốt', đoạn này lọt 'Mặc giả Cửu Khiếu'",
+      "suggestion": "nhanh đến mức đám tù nhân Cửu Khiếu căn bản không thể bắt kịp bóng kiếm..."
+    },
+    "81": {
+      "issue": "Cụm 'công việc hậu sự' dùng không đúng nghĩa ở đây. 'Hậu sự' tiếng Việt thường chỉ việc ma chay người chết. Trong ngữ cảnh này Mặc giả chỉ đang lo liệu các việc phát sinh sau đó cho tổ chức/thành viên.",
+      "suggestion": "sắp xếp công việc phía sau cho các Mặc giả"
+    }
+  }
+}

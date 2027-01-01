@@ -1,0 +1,33 @@
+{
+  "id": 549,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 104,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "18": {
+      "issue": "Tên chiêu thức không đồng nhất với các đoạn khác",
+      "suggestion": "Thiên Đả Lôi Pách Đồ Chân Long"
+    },
+    "22": {
+      "issue": "Tên chiêu thức dịch chưa chuẩn theo hệ thống",
+      "suggestion": "Thiên Đả Lôi Pách Đồ Chân Long"
+    },
+    "33": {
+      "issue": "Lỗi gõ hoa sai chính tả (Quang Bí Bảo -> quang bí bảo)",
+      "suggestion": "dùng hết bí bảo"
+    },
+    "37": {
+      "issue": "Tên chiêu thức không đồng nhất",
+      "suggestion": "Thiên Đả Lôi Pách Đồ Chân Long"
+    },
+    "65": {
+      "issue": "Sai chính tả 'tím ngắt' thành 'tím茫茫' (紫茫茫: mênh mông tím/tràn ngập ánh tím).",
+      "suggestion": "Mạnh Kỳ chỉ thấy trước mắt một mảnh ngập sắc tím"
+    },
+    "98": {
+      "issue": "Dính ký tự giản thể chữ '著' trong 'phân tích著'.",
+      "suggestion": "phân tích"
+    }
+  }
+}

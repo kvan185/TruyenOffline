@@ -1,0 +1,29 @@
+{
+  "id": 596,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 105,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "29": {
+      "issue": "Câu tiếng Việt bị cụt ý ở cuối câu.",
+      "suggestion": "Cho dù thành công, cũng khó thoát khỏi cơn thịnh nộ của Trần Vương, chắc chắn phải chết!"
+    },
+    "62": {
+      "issue": "Dư dấu chấm và Hán Việt 'quan tân'",
+      "suggestion": "Đổi thành: “Đại Tư Đồ, pháp lệnh này vừa ra, nước Trần tất loạn. Nếu có kẻ bất hảo tập kích sát hại thủ vệ quan ải, rồi vu khống họ thu thuế quan ải, thì phải làm sao?”"
+    },
+    "71": {
+      "issue": "Lỗi đánh máy 'Chengdou' (成都 - Đô Thành)",
+      "suggestion": "Đổi thành: Con trai hắn cười nói: “Mọi người đều là vì không thu thuế quan ải mà tới..."
+    },
+    "85": {
+      "issue": "Cụm 'tài vật này coi như tiền đặt cọc' dịch thoát ý nhưng '质押' trong ngữ cảnh này là vật thế chấp/chất vấn, dùng 'đặt cọc' ở đây tạm ổn nhưng '此物先做质押' nghĩa gốc là vật này dùng làm thế chấp trước.",
+      "suggestion": "vật này dùng làm thế chấp trước, lúc rời đi sẽ thanh toán một thể."
+    },
+    "95": {
+      "issue": "Cụm '饱一顿饥三顿' nghĩa là bữa đói bữa no, nhưng chữ Hán là một bữa no ba bữa đói (饥三顿).",
+      "suggestion": "nay ít nhất cũng không phải chịu cảnh một bữa no ba bữa đói nữa."
+    }
+  }
+}

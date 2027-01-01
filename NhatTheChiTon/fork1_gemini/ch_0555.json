@@ -1,0 +1,33 @@
+{
+  "id": 555,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi dấu câu giữa câu (dấu chấm thay vì dấu phẩy trước chữ '以此')",
+      "suggestion": "...quan sát sự trôi nổi của những sợi nhân quả lấp lánh gần đó, từ đó mưu tính..."
+    },
+    "18": {
+      "issue": "Lỗi dấu câu giữa câu (dấu chấm thay vì dấu phẩy trước chữ '即使')",
+      "suggestion": "...không quá đáng sợ, đến cuối cùng, dù có né không kịp..."
+    },
+    "19": {
+      "issue": "Dịch chưa thoát ý, 'ý chí nguy hiểm mãnh liệt' nghe cứng nhắc",
+      "suggestion": "Ý niệm vừa dấy lên, Mạnh Kỳ đột nhiên cảm nhận được sự nguy hiểm mãnh liệt bao trùm!"
+    },
+    "65": {
+      "issue": "Từ '粘' trong bản gốc ở đây mang nghĩa tước đoạt/bóc tách (như bóc nhãn dán), dịch là 'dính lấy' nghe không thoát nghĩa võ hiệp.",
+      "suggestion": "bóc tách"
+    },
+    "66": {
+      "issue": "Lại lỗi dùng từ 'dính đi', không phù hợp với ngữ cảnh tước bỏ nhân quả để xóa sổ sự tồn tại.",
+      "suggestion": "tước sạch"
+    },
+    "68": {
+      "issue": "Dùng từ 'dính chặt' chưa chuẩn xác cho hành vi trượng đao can thiệp nhân quả.",
+      "suggestion": "giam giữ"
+    }
+  }
+}

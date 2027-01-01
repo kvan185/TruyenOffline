@@ -1,0 +1,113 @@
+{
+  "id": 527,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "4": {
+      "issue": "Tên phái Phi Hài Môn dịch chưa chuẩn sát âm hoặc lộn với đoạn dưới.",
+      "suggestion": "Đổi thành Phi Hạc Môn cho đồng nhất."
+    },
+    "13": {
+      "issue": "Dùng từ 'vừa' và 'đã' chưa mượt ở đoạn 'dần dần mở rộng lực lượng', từ '夸张' dịch là 'khoác lách/làm quá' nhưng trong ngữ cảnh này là khuếch trương/mở rộng thế lực.; Dịch nhầm tên riêng Hạ Tiền (thay vì 谢弦 - Tạ Huyền), Tắc La Cư (thay vì 则罗居 - Tắc La Cư), Ô Dương Trinh (thay vì 欧阳征 - Âu Dương Trinh).",
+      "suggestion": "Sửa lại tên nhân vật cho đúng:谢弦=Tạ Huyền, 则罗居=Tắc La Cư, 欧阳征=Âu Dương Trinh."
+    },
+    "14": {
+      "issue": "Dịch nhầm tên nhân vật 谢弦 thành Hạ Tiền.",
+      "suggestion": "Đổi 'Hạ Tiền' thành 'Tạ Huyền'."
+    },
+    "17": {
+      "issue": "Tên phái Phi Hài Môn dịch chưa khớp bản gốc và đoạn trước.",
+      "suggestion": "Đổi thành Phi Hạc Môn."
+    },
+    "25": {
+      "issue": "Dịch nhầm tên nhân vật Oánh Dương Chinh.",
+      "suggestion": "Đổi thành Âu Dương Trinh."
+    },
+    "31": {
+      "issue": "Từ '绝失望' nghĩa là hoàn toàn tuyệt vọng, dịch 'tuyệt diệt từ thời loạn lạc của yêu thú' hơi thoát ý và lủng củng.",
+      "suggestion": "Sửa thành 'tuyệt vọng vì truyền thừa Luyện Khí Sĩ đã đứt đoạn từ thời yêu ma loạn lạc'."
+    },
+    "32": {
+      "issue": "Tên phái Phi Hạc Môn trong bản dịch tiếng Việt đoạn này mới chuẩn.",
+      "suggestion": "Giữ nguyên Phi Hạc Môn."
+    },
+    "36": {
+      "issue": "Lỗi dịch tên nhân vật Hạ Tiền và Ô Dương Trinh, cụm 'hồi phục trí tuệ' nghe rất văn phong máy móc.",
+      "suggestion": "Sửa thành: Tạ Huyền và Âu Dương Trinh vẫn luôn chìm trong kinh ngạc, mãi lúc này mới định thần lại."
+    },
+    "39": {
+      "issue": "Lỗi dịch tên nhân vật Oánh Dương Chinh và cụm từ 'trắng nõn, đầy sức mạnh' lủng củng.",
+      "suggestion": "Sửa thành: Âu Dương Trinh vừa thẹn vừa giận, lại vô cùng ấn tượng với cảnh bàn tay chắc khỏe trắng trẻo búng bay phi kiếm..."
+    },
+    "43": {
+      "issue": "Thiếu nghĩa từ '大马金刀'",
+      "suggestion": "Thường Hoan lấy từ trong túi trữ vật ra một vật, kêu kẽo kẹt, hóa thành một món cơ quan vừa giống khiên lại vừa giống rùa, sau đó hắn hiên ngang ngồi xếp bằng trên lưng rùa..."
+    },
+    "45": {
+      "issue": "Dùng từ 'tràn đầy' không tự nhiên",
+      "suggestion": "Mạnh Kỳ nói năng lưu loát, mô tả hòn đảo nơi mình ở nằm sâu trong Nam Hải..."
+    },
+    "47": {
+      "issue": "Dịch chưa mượt câu '听过江东诸多神奇传闻，以及丰富的想象力'",
+      "suggestion": "Chỉ cần xem qua phim khoa học thường thức, nghe những truyền thuyết kỳ diệu của Giang Đông, cộng thêm trí tưởng tượng phong phú..."
+    },
+    "49": {
+      "issue": "Dùng từ 'mặc xa' (chữ Hán việt)",
+      "suggestion": "Khách chủ đều vui vẻ, bất tri bất giác xe mặc đã đến Vĩnh Châu..."
+    },
+    "58": {
+      "issue": "Lỗi ngữ pháp 'khô cười'",
+      "suggestion": "Mạnh Kỳ cười khan hai tiếng, qua quýt đáp..."
+    },
+    "60": {
+      "issue": "Dùng từ 'xe đen' (dịch sai từ 墨车 - xe của Mặc gia)",
+      "suggestion": "...mấy tên võ giả mang đao đeo kiếm vừa xuống xe Mặc gia đã bám theo đến tận đây..."
+    },
+    "61": {
+      "issue": "Dịch sai nghĩa cụm '厚著脸皮'",
+      "suggestion": "Theo bản tâm của họ, lúc này nên mặt dày tới thăm..."
+    },
+    "63": {
+      "issue": "Dùng từ 'thô bạo' không hợp cảnh",
+      "suggestion": "...nhìn mặt mũi thì thấy tạm ổn, nhưng khi kết hợp lại thì có vẻ hơi thô kệch, cứng rắn..."
+    },
+    "65": {
+      "issue": "Thiếu chủ ngữ ở vế câu",
+      "suggestion": "“Đúng vậy!” Tên có vết sẹo trên mặt tiếp lời, “Ta chịu đủ lắm rồi...”"
+    },
+    "72": {
+      "issue": "Dùng từ 'di truyền' không đúng văn cảnh tu tiên/võ hiệp (传承)",
+      "suggestion": "“Tông giả, lai lịch của bọn họ không rõ ràng, đột nhiên xuất hiện truyền thừa thượng cổ luyện khí sĩ quả thực đáng nghi.”"
+    },
+    "73": {
+      "issue": "Lỗi dùng từ 'di truyền' (传承)",
+      "suggestion": "...chẳng phải đều là tình cờ có được truyền thừa của một môn phái nào đó trong quá khứ mới lập nên tông môn sao? Chỉ cần hắn quả thực là luyện khí sĩ, có thể quy thuận Mặc Cung chúng ta, không giấu giếm truyền thừa..."
+    },
+    "78": {
+      "issue": "Lỗi dùng từ 'di truyền' (传承)",
+      "suggestion": "...chỉ có trở thành Tông giả, mới có thể nhận được truyền thừa ba mươi sáu mật khí của Mặc Cung..."
+    },
+    "81": {
+      "issue": "Tên riêng Oánh Dương Chinh bị gõ sai chính tả thành Oánh Dương Chinh thay vì Âu Dương Chinh theo bản gốc 欧阳征.",
+      "suggestion": "Trong Vạn Tượng Quan, Quách Thiên Sư trấn thủ châu thành, sắc mặt không chút biến động, lắng nghe xong bẩm báo của Âu Dương Chinh."
+    },
+    "83": {
+      "issue": "Tên riêng Oánh Dương Chinh bị gõ sai chính tả.",
+      "suggestion": "Âu Dương Chinh không hiểu vì sao, chắc nịch đáp: “Đúng vậy.”"
+    },
+    "86": {
+      "issue": "Tên riêng Oánh Dương Chinh bị gõ sai chính tả.",
+      "suggestion": "Âu Dương Chinh vừa mừng rỡ, rồi lại nghi hoặc: “Thiên Sư, bọn họ hình như muốn đầu gia nhập Mặc Cung hoặc Tiên Tông, chúng ta có nên...”"
+    },
+    "87": {
+      "issue": "Dùng từ 'di truyền' cho truyền thừa luyện khí sĩ không tự nhiên trong văn phong tiên hiệp.",
+      "suggestion": "“Không rõ bọn họ đã thu được bao nhiêu truyền thừa của Luyện Khí Sĩ…” Quách Thiên Sư mặc đạo bào xanh sẫm trầm ngâm nói, “Bần đạo sẽ bẩm báo Chưởng môn chân nhân trước, rồi qua đó dò xét một phen, không thể để Mặc Cung hời được.”"
+    },
+    "88": {
+      "issue": "Lỗi đại từ nhân xưng 'ngươi lên' cuối câu, sai ngữ cảnh vì Quách Thiên Sư tự nâng mình lên.",
+      "suggestion": "Trong lúc nói, hắn tay bấm một pháp quyết, mây mù dưới chân tụ lại, nâng hắn bay lên."
+    }
+  }
+}

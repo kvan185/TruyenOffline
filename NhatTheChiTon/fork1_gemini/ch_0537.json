@@ -1,0 +1,45 @@
+{
+  "id": 537,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "14": {
+      "issue": "鱼海人烟稀少起来，随便问问人就能顺着找过来。对应翻译漏 hoặc dùng từ 'vùng biển cá' chưa chuẩn.",
+      "suggestion": "魚海 có thể dịch là Ngư Hải thay vì vùng biển cá."
+    },
+    "34": {
+      "issue": "对的控制极强: Câu tiếng Trung bị khuyết danh từ (thiếu từ chỉ cơ thể hoặc chân khí), bản dịch tiếng Việt 'khả năng khống chế cực kỳ mạnh mẽ' tuy ổn nhưng vế trước 'nội ngoại giao hội' cần mượt hơn.",
+      "suggestion": "Giữ nguyên hoặc tinh chỉnh: Sau khi nội ngoại giao hội, nguyên thần lớn mạnh, năng lực khống chế cơ thể cực kỳ kinh người..."
+    },
+    "58": {
+      "issue": "Cụm từ 'rất xa không phải là đối thủ' dịch thô từ '远远非是敌手'.",
+      "suggestion": "mình còn lâu mới là đối thủ!"
+    },
+    "67": {
+      "issue": "Cụm 'khuấy đục nước đục' bị lặp từ đục, 'ông câu卡' bị lỗi font tiếng Trung.",
+      "suggestion": "khuấy nước đục để đục nước béo cò, ngư ông đắc lợi"
+    },
+    "71": {
+      "issue": "Câu văn lủng củng, lặp từ 'không giúp', 'không lo', 'không thể'.",
+      "suggestion": "Tất nhiên, nếu Tiên Tích cảm thấy quá nguy hiểm, bản thân không giúp được gì, thậm chí không bảo đảm được an toàn và không thể hỗ trợ vây sát Cửu Thiên Lôi Thần, thì tốt nhất ta nên rời đi càng sớm càng tốt."
+    },
+    "72": {
+      "issue": "Dùng 'Pháp Thân thiên' chưa chuẩn xác bằng 'Pháp Thân thiên chương' hoặc giữ nguyên 'Pháp Thân thiên'.",
+      "suggestion": "Sự hấp dẫn của Tổng cương Thần Chưởng đối với bản thân còn kém xa so với Huyền công và Pháp Thân thiên của Nguyên Thủy Kim Chương!"
+    },
+    "80": {
+      "issue": "Tên nhân vật '谢酒鬼' (Tạ Tửu Quái) bị dịch nhầm thành 'Tả Tửu Quái'.",
+      "suggestion": "Tạ Tửu Quái"
+    },
+    "82": {
+      "issue": "Tên nhân vật '谢酒鬼' bị dịch nhầm thành 'Tả Tửu Quái'.",
+      "suggestion": "Tạ Tửu Quái"
+    },
+    "88": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=94, vi=31)",
+      "suggestion": ""
+    }
+  }
+}

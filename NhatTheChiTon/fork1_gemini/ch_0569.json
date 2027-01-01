@@ -1,0 +1,17 @@
+{
+  "id": 569,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "11": {
+      "issue": "Cụm 'bản phương thế giới' lậm cấu trúc Hán ngữ, nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "Thế giới này"
+    },
+    "74": {
+      "issue": "Cụm từ 'rơi vào trầm ngủ' nghe không thuận tai, lậm cấu trúc Hán.",
+      "suggestion": "khiến nó chìm vào giấc ngủ sâu."
+    }
+  }
+}

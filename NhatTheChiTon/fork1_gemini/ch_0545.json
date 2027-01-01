@@ -1,0 +1,45 @@
+{
+  "id": 545,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 94,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Lọt chữ tiếng Anh 'Heaven Ladder'",
+      "suggestion": "tầng thứ nhất của Thiên Thê"
+    },
+    "11": {
+      "issue": "Dịch sai '僵尸拳' thành Xương Tử Quyền",
+      "suggestion": "Cương Thi Quyền"
+    },
+    "14": {
+      "issue": "Dịch sai '僵尸' (cương thi) thành xúy xở",
+      "suggestion": "cương thi"
+    },
+    "16": {
+      "issue": "Dịch nhầm Hán Bá thành 'Phiên bản đực của Hán Bá'",
+      "suggestion": "Hán Bạt phiên bản nam?"
+    },
+    "18": {
+      "issue": "Dịch sai '僵尸拳' thành Xương Tử Quyền và '赤龙' thành Hồng Long (chỗ này bản gốc dùng 赤龙/Xích Long)",
+      "suggestion": "Cương Thi Quyền... Xích Long"
+    },
+    "20": {
+      "issue": "Dịch sai '旱魃兼有两行，由火生土' và '始祖' (hành hỏa sinh thổ, thủy tổ)",
+      "suggestion": "Hán Bạt kiêm cả hai hành, do hỏa sinh thổ, chính là thủy tổ."
+    },
+    "23": {
+      "issue": "Đại từ nhân xưng 'hắn' lộn xộn với pháp tướng",
+      "suggestion": "pháp tướng Hán Bạt đang bốc cháy phía sau Ngôn Vô Ngã"
+    },
+    "55": {
+      "issue": "Dịch sai tên riêng '崔清河' thành Tùi Thanh Hà (đúng ra phải là Thôi Thanh Hà)",
+      "suggestion": "cộng thêm Thôi Thanh Hà và Hà Thất"
+    },
+    "89": {
+      "issue": "Từ '看门人' dịch là 'Khai môn nhân' không đúng nghĩa gốc, '看门人' ở đây là người gác cổng, người canh cửa.",
+      "suggestion": "Đổi 'Khai môn nhân' thành 'Người canh cửa' hoặc 'Người gác cổng'."
+    }
+  }
+}

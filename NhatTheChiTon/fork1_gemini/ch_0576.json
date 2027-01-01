@@ -1,0 +1,29 @@
+{
+  "id": 576,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "35": {
+      "issue": "Lỗi chính tả từ 'dẫn落'",
+      "suggestion": "dẫn đường"
+    },
+    "47": {
+      "issue": "Dịch chưa thoát ý và sai từ loại ở cụm '两人同时枝条药精'. '枝条' ở đây là tiểu yêu gốc cành cây, kết hợp với ngữ cảnh '药精' (dược tinh), '两人同时枝条药精' là lỗi gốc thiếu động từ hoặc viết tắt, bản dịch 'Hai người đồng thời nhìn về phía chi nhánh dược tinh' chưa chính xác ('chi nhánh' là chi nhánh cây/công ty, không phải tên sinh vật).",
+      "suggestion": "Hai người đồng thời nhìn về phía dược tinh cành cây."
+    },
+    "56": {
+      "issue": "Cụm 'chi nhánh dược tinh đi theo' dùng từ 'chi nhánh' sai nghĩa hoàn toàn trong ngữ cảnh tiên hiệp.",
+      "suggestion": "dược tinh cành cây đi theo"
+    },
+    "73": {
+      "issue": "Dịch 'mang theo Dược Tinh' nhưng ở các câu trước đã gọi là 'chi nhánh dược tinh' / '药精', cần thống nhất cách gọi nhân vật này.",
+      "suggestion": "mang theo dược tinh cành cây"
+    },
+    "75": {
+      "issue": "Dịch 'Dương Tiễn môn hạ Ngọc Hư' bị ngược cấu trúc Hán Việt so với nguyên tác '玉虚门下杨戬' (Ngọc Hư môn hạ Dương Tiễn).",
+      "suggestion": "\"Dương Tiễn thuộc Ngọc Hư môn hạ\" hoặc giữ chuẩn cấu trúc \"Ngọc Hư môn hạ Dương Tiễn\"."
+    }
+  }
+}

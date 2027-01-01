@@ -1,0 +1,21 @@
+{
+  "id": 610,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "36": {
+      "issue": "Từ 'chia lìa' chưa lột tả hết ý '支离' (vỡ nát, rách nát, tan tành) trong ngữ cảnh phá vỡ ảo cảnh tối tăm.",
+      "suggestion": "vỡ nát"
+    },
+    "54": {
+      "issue": "Tên phái 'Chiếu Ảnh Môn' được định nghĩa là tà phái nhưng gốc là '左道名门' (danh môn tà phái/danh môn tà phái bên tả đạo). Dù vậy có thể châm chước. Câu 'lão phu sao có thể chưa từng nghe qua' hơi cứng, có thể mượt hơn.",
+      "suggestion": "“Chiếu Ảnh Môn cũng coi là danh môn tả đạo, lão phu sao lại chưa từng nghe tới? Tôn trưởng lão của quý môn vẫn khỏe chứ?”"
+    },
+    "73": {
+      "issue": "Từ 'đại xá' thường dùng cho tội phạm, tu tiên/võ hiệp hay dùng 'đại xá thiên hạ' hoặc 'như trút được gánh nặng' / 'như đại xá' (đã châm chước nhưng có thể mượt hơn).",
+      "suggestion": "Thẩm Nhạc như được đại xá, lại có chút không dám tin, cẩn thận đề phòng rồi độn đi, ra đến trăm dặm ngoài mới thả lỏng tâm thần, thân thể vẫn còn hơi run rẩy."
+    }
+  }
+}

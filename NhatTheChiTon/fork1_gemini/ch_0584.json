@@ -1,0 +1,33 @@
+{
+  "id": 584,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "8": {
+      "issue": "Dịch sai tên phái '僵尸拳' (Cương Thi Quyền) thành 'Xung Xí Quyền'.",
+      "suggestion": "Đổi thành Cương Thi Quyền."
+    },
+    "36": {
+      "issue": "Lỗi dịch '银章捕头' thành 'Thợ Bắt Đầu bạc'.",
+      "suggestion": "Đổi thành Ngân Chương Bộ Đầu."
+    },
+    "41": {
+      "issue": "Cụm '屈指手指轻弹' dịch thừa chữ 'ngón tay' (屈指 là búng ngón tay).",
+      "suggestion": "Mạnh Kỳ búng ngón tay"
+    },
+    "43": {
+      "issue": "Dùng từ 'bế quan tu luyện' thay cho 'tiềm tu' (潛修) không sai nghĩa nhưng làm đổi giọng văn, và cụm 'làm việc thiện' tốt hơn là 'hảo nhân hảo sự' giữ nguyên nghĩa tốt.",
+      "suggestion": "Đáng tiếc thời gian này tiềm tu, không có thời gian đi làm việc thiện"
+    },
+    "51": {
+      "issue": "Dịch '周身窍穴' thành 'chu thiên khiếu huyệt' là lạm dụng từ Hán Việt khó hiểu trong ngữ cảnh này.",
+      "suggestion": "Ngươi đã ngưng luyện xong toàn bộ khiếu huyệt khắp người"
+    },
+    "56": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=102, vi=118)",
+      "suggestion": ""
+    }
+  }
+}

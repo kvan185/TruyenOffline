@@ -1,0 +1,33 @@
+{
+  "id": 602,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Lọt chữ rác: 'nchưởngnphầnnchữnxuấtnhập', 'w∷▼∧t'",
+      "suggestion": "Xóa các ký tự lọt vào do lỗi trích xuất văn bản (nchưởngnphầnnchữnxuấtnhập, w∷▼∧t)."
+    },
+    "44": {
+      "issue": "Cụm 'tâm trạng chập chờn không yên' chưa mượt và hơi lạ tai trong văn cảnh võ hiệp.",
+      "suggestion": "Công Dương Bạc tâm thần bất định, đang bồn chồn đi đi lại lại..."
+    },
+    "47": {
+      "issue": "Cụm 'với đám cơ thiếp được sủng ái' đọc chưa thoát ý tiên hiệp.",
+      "suggestion": "...với đám cơ thiếp được sủng hạnh mấy ngày..."
+    },
+    "54": {
+      "issue": "Cụm 'bảo hộ thân nguyên thần' trật tự từ chưa thuận.",
+      "suggestion": "...dường như có bí bảo hộ thân, nhưng phẩm cấp thấp kém..."
+    },
+    "59": {
+      "issue": "Cụm 'Kim quang hộ thể do phản ứng tự vệ của hắn' hơi lủng củng.",
+      "suggestion": "Bốp! Kim quang hộ thể tự phát của hắn bị chém vỡ..."
+    },
+    "76": {
+      "issue": "Cụm 'trật tự phân phó mệnh lệnh' Hán Việt nặng nề.",
+      "suggestion": "Hắn cố nén đau thương, có quy có củ hạ lệnh."
+    }
+  }
+}

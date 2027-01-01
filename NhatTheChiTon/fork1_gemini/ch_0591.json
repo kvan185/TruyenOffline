@@ -1,0 +1,37 @@
+{
+  "id": 591,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "23": {
+      "issue": "Lỗi chính tả dấu câu (dùng dấu chấm thay vì dấu phẩy ngăn cách các vế trong câu đơn miêu tả ngoại hình)",
+      "suggestion": "Mạnh Kỳ đội cổ quan, mặc áo rộng, khẽ mỉm cười: \"Không ngại, cứ tĩnh quan kỳ biến!\""
+    },
+    "26": {
+      "issue": "Thiếu từ hoặc lậm cấu trúc ở cụm 'sớm đã rút ra một thanh'",
+      "suggestion": "Giang Chỉ Vi sớm đã rút ra một thanh trường kiếm tựa như bạch hồng, chỉ vào xung quanh nói: \"Chúng ta rơi vào đây đã vài hơi thở, vẫn chưa thấy sát trận phát động, chứng tỏ nó chỉ có khả năng vây khốn, chúng ta vẫn còn cơ hội.\""
+    },
+    "51": {
+      "issue": "Chữ 'thường' hay 'thương'? Dịch sai '伤痕' (vết thương) thành Thiên Chi Thương do nhầm lẫn, nhưng nguyên tác ghi là '巨大伤痕' (vết thương khổng lồ).",
+      "suggestion": "một tay xách vết thương khổng lồ"
+    },
+    "66": {
+      "issue": "CN ghi '两头四臂' (hai đầu bốn手臂/lục tí), VI dịch thành 'ba đầu sáu tay' (bản gốc Trung đã sửa ở đoạn này thành hai đầu bốn tay hoặc tương tự, cần khớp với đoạn trên).",
+      "suggestion": "hai đầu bốn tay"
+    },
+    "76": {
+      "issue": "Cấu trúc '不是一本，都为' dịch chưa mượt nghĩa so sánh.",
+      "suggestion": "Thảo nào Yêu Hoàng Điển và Phượng Hoàng Dục Hỏa Quyết không phải cùng một bộ, mà đều là tuyệt thế thần công!"
+    },
+    "82": {
+      "issue": "Dịch '尘封不知多少年' thành 'Nơi đã bị bụi trần phong ấn' là chưa chuẩn, '尘封' ở đây mang nghĩa phong ấn, bụi đóng (bị bỏ hoang/niêm phong lâu năm).",
+      "suggestion": "Phong ấn không biết bao nhiêu năm, ngay cả yêu tộc canh giữ cũng không thể bước vào Yêu Hoàng Điện!"
+    },
+    "83": {
+      "issue": "Câu gốc '求' bị cụt, bản dịch thêm 'nguyệt phiếu' là hợp nghĩa nhưng 'Tái bút' đối với 'ps' đôi khi dùng 'Lưu ý' hoặc giữ nguyên 'PS' sẽ tự nhiên hơn trong văn phong convert/webnovel.",
+      "suggestion": "PS: Chỉ còn hơn hai ngày nữa, cầu nguyệt phiếu!"
+    }
+  }
+}

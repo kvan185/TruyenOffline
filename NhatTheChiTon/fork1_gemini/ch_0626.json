@@ -1,0 +1,21 @@
+{
+  "id": 626,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "70": {
+      "issue": "Lỗi chính tả gõ lặp chữ \"này\"",
+      "suggestion": "Lúc này, mấy nam đệ tử..."
+    },
+    "81": {
+      "issue": "Dùng đại từ phản thân 'chính mình' nghe cứng nhắc, lậm văn phong Trung Quốc.",
+      "suggestion": "Thương Thủy Tiên Tử sao lại chọn trúng mình?"
+    },
+    "87": {
+      "issue": "Dịch sai nghĩa câu '小爷可不想给个寡妇！' (Tiểu gia đây không muốn đưa mạng cho một quả phụ / làm quả phụ gì đó - ý nói không muốn chết dưới tay ả). Hiện tại dịch là 'không muốn làm góa phụ' là sai chủ ngữ (Mạnh Kỳ là nam không thể làm góa phụ).",
+      "suggestion": "Vào trong rồi ra tay ư? Tiểu gia đây không muốn mất mạng vào tay một quả phụ đâu!"
+    }
+  }
+}

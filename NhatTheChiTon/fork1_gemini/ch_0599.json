@@ -1,0 +1,17 @@
+{
+  "id": 599,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "33": {
+      "issue": "Dấu chấm hỏi ở cuối câu trần thuật mang tính khẳng định.",
+      "suggestion": "Đổi dấu hỏi thành dấu chấm: ...đều không thể làm ngơ."
+    },
+    "56": {
+      "issue": "Thiếu nghĩa, chữ ‘之能’ bị dịch sót.",
+      "suggestion": "Tề Chính Ngôn biết năng lực biến hóa của Mạnh Kỳ, cũng giữ vẻ bình thản."
+    }
+  }
+}

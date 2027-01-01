@@ -1,0 +1,33 @@
+{
+  "id": 566,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "22": {
+      "issue": "Thiếu từ '寺' trong tên riêng Lan Kha Tự",
+      "suggestion": "Hơn nữa Không Văn, Lục Đại Tiên Sinh hoặc vị cao tăng Lan Kha Tự kia có thể tới bất cứ lúc nào!"
+    },
+    "50": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "59": {
+      "issue": "Thiếu nghĩa hoặc dịch chưa thoát ý đoạn 'sát lục bốn phía' cho cụm '杀戮四气' (Sát lục tứ khí: khí sát phạt của bốn phương/bốn đạo).",
+      "suggestion": "sắc bén tung hoành, sát phạt tứ khí, hóa thành vạn loại 'khí binh' như đao, kiếm, thương, kích có uy năng gần như thần binh đánh về phía Thủ Tĩnh."
+    },
+    "66": {
+      "issue": "Lỗi dịch cụm từ '何七十八剑' (Hà Thất thập bát kiếm - 18 kiếm của Hà Thất), dịch thành 'hệ Thất mười tám kiếm' hoặc sót dấu.",
+      "suggestion": "chịu trọn mười tám kiếm của Hà Thất"
+    },
+    "78": {
+      "issue": "Câu bị cắt cụt lủn ở cuối, thiếu vế dịch '尚...' (vẫn còn...).",
+      "suggestion": "Trận chiến Pháp Thân đã hủy diệt toàn bộ tuyến Ngư Hải Tham Hãn, nhưng 'Khô Vinh Bồ Đề' vẫn..."
+    },
+    "83": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=25, vi=17)",
+      "suggestion": ""
+    }
+  }
+}

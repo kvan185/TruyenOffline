@@ -1,0 +1,21 @@
+{
+  "id": 598,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Cụm từ 'Nửa khuôn mặt lõm xuống, nhuốm đầy máu tươi' nhưng vế trước là 'Lưu Hỏa bị hất văng lên cao' chen giữa, khiến cấu trúc câu tiếng Việt bị ngắt quãng, chưa mượt.",
+      "suggestion": "Nửa khuôn mặt lõm xuống, đầm đìa máu tươi, trông vô cùng dữ tợn."
+    },
+    "62": {
+      "issue": "Lỗi chính tả '士一层' dịch thành 'tầng lớp sĩ nhân' chưa thoát ý, nguyên văn '士一层' ở đây có thể là lỗi OCR của từ '士族' hoặc chỉ cấp bậc gia nhân/thường dân, nhưng dịch 'tầng lớp sĩ nhân' nghe rất cứng và lạc điệu trong bối cảnh võ hiệp.",
+      "suggestion": "Nhìn cách bài trí, nhiều nhất chỉ là dân thường..."
+    },
+    "78": {
+      "issue": "Cụm 'hỏa độn của Mạnh sư đệ quả là có lựa chọn!' câu văn rất cứng, mang phong cách dịch máy.",
+      "suggestion": "Lộ tuyến Hỏa Độn của Mạnh sư đệ là đã có tính toán trước!"
+    }
+  }
+}

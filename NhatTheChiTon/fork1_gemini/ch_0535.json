@@ -1,0 +1,37 @@
+{
+  "id": 535,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "0": {
+      "issue": "Lỗi dịch tên chương, 'ngươi nhân quả thân' sai ngữ pháp và cấu trúc.",
+      "suggestion": "Chương 34: Ngươi mang nhân quả quấn thân"
+    },
+    "14": {
+      "issue": "Dùng dấu phẩy liên tục làm câu văn bị vụn, cụm 'trong trạng thái căng thẳng cảnh giác' Hán Việt.",
+      "suggestion": "Ngoài câu cuối cùng, những ý nghĩ tương tự đồng loạt nảy sinh trong lòng Mạnh Kỳ và Giang Chỉ Vi. Giữa lúc căng thẳng đề phòng, hai người nhanh chóng đưa ra quyết định, ra tay toàn lực tạo ra động tĩnh lớn để thu hút cường giả chính đạo."
+    },
+    "17": {
+      "issue": "Cấu trúc câu 'sinh ra cảm giác Huyền Nữ thanh khiết...' chưa mượt, vế cuối 'không dung phàm tục' chưa sát nghĩa 'bất khả lộng/không thể mạo phạm'.",
+      "suggestion": "Thanh âm ấy lọt vào tai, kết hợp với bóng người thanh nhã tựa tiên trước mặt, khiến Mạnh Kỳ bỗng nhiên sinh ra cảm giác Huyền Nữ vô cùng thanh khiết trang nghiêm, phiêu diêu xuất trần, không cho phép người ta mạo phạm."
+    },
+    "23": {
+      "issue": "Dịch sai '欢喜菩萨一脉' và '采补'. Hoan Hỷ Bồ Tát là tông phái tà ma chuyên hái âm bổ dương (thải bổ).",
+      "suggestion": "Ta, Huyền Nữ một mạch, hoàn toàn khác biệt với Hoan Hỷ Bồ Tát một mạch, sẽ không thải bổ ngươi, các đời hộ pháp đều là tâm nguyện tự tình..."
+    },
+    "24": {
+      "issue": "Lỗi lặp từ 'nghe tới' và dịch lỏng lẻo cụm 'tim như có một tội lỗi vô hình dâng lên'.",
+      "suggestion": "Tiếng nói trong trẻo, tình cảm chân thành, vô cùng lay động lòng người; Minh Hư và Minh Quang nghe đến ngẩn ngơ như muốn đáp lời ngay lập tức để xua tan nỗi buồn của tiên tử; còn Mạnh Kỳ thì trong lòng dâng lên một nỗi niềm hổ thẹn khó hiểu, bàn tay nắm đao càng thêm vô lực!"
+    },
+    "73": {
+      "issue": "Dịch sai từ '真人' (chân nhân/chưởng giáo) thành 'môn chủ thật'.",
+      "suggestion": "Đổi thành: chân nhân / chưởng giáo."
+    },
+    "81": {
+      "issue": "Cụm 'đứng cao nhìn thấp' là dịch sát nghĩa đen (居高临下), trong văn phong kiếm hiệp tiếng Việt thường dùng 'đứng trên cao nhìn xuống' hoặc 'với ánh mắt bề trên'.",
+      "suggestion": "Nam tử của Tu La Tự nghe thấy động tĩnh, liếc mắt một cái, bỗng nhiên bay tới, đứng trên cao nhìn xuống, hung hăng quát:"
+    }
+  }
+}

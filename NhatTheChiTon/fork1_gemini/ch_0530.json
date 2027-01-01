@@ -1,0 +1,65 @@
+{
+  "id": 530,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "21": {
+      "issue": "Dùng sai từ Vạn Tượng Đình trong khi bản gốc là Vạn Tượng Điện",
+      "suggestion": "Đổi Vạn Tượng Đình thành Vạn Tượng Điện."
+    },
+    "22": {
+      "issue": "Dịch nhầm 'hân hân' hoặc thừa cụm 'quanh thân bao phủ khí tức hân hân', bản gốc là 氤氲之气 (ngưng vân chi khí / khí tức mờ ảo)",
+      "suggestion": "Đổi 'quanh thân bao phủ khí tức hân hân' thành 'bốc lên khí tức mờ ảo' hoặc 'được bao phủ bởi một làn khí tức mờ ảo'."
+    },
+    "29": {
+      "issue": "Dịch sai '师侄' (sư điểh/cháu sư môn) thành 'sư thúc'",
+      "suggestion": "Đổi 'Quách sư thúc' thành 'Quách sư điệt'."
+    },
+    "31": {
+      "issue": "Dịch nhầm tên riêng '谢弦' (Tạ Huyền) thành 'Tả Huyền'",
+      "suggestion": "Đổi Tả Huyền thành Tạ Huyền."
+    },
+    "39": {
+      "issue": "Lỗi đánh máy 'phải tay phải'",
+      "suggestion": "Đổi 'phải tay phải' thành 'tay phải'."
+    },
+    "40": {
+      "issue": "Sai đại từ 'Cố đạo' và 'khiếm danh'.",
+      "suggestion": "Lão đạo Vân Hạc, thẹn vì kiêm nhiệm chức chưởng môn Vạn Tượng..."
+    },
+    "61": {
+      "issue": "Lỗi đánh máy 'Sơ hữu'.",
+      "suggestion": "Tô tiểu hữu, Giang tiểu hữu..."
+    },
+    "63": {
+      "issue": "Sai cụm 'tông và Mặc Cung cấp trên' và 'sấm giết'.",
+      "suggestion": "tiên tông và cao tầng Mặc Cung... như bị sét đánh..."
+    },
+    "64": {
+      "issue": "Dùng từ 'di truyền' không hợp văn phong tiên hiệp.",
+      "suggestion": "truyền thừa"
+    },
+    "66": {
+      "issue": "Lỗi đánh máy 'cố đạo' và 'phát khó'.",
+      "suggestion": "lão đạo... đến để gây khó dễ..."
+    },
+    "67": {
+      "issue": "Dùng từ 'di truyền' và 'hoành dật'.",
+      "suggestion": "truyền thừa... tài hoa xuất chúng..."
+    },
+    "77": {
+      "issue": "Dùng từ 'đại dương' (Hán Việt ở đây không hợp nghĩa) và 'bức lực'.",
+      "suggestion": "thần thông quảng đại... sợ ép buộc mở cửa... "
+    },
+    "80": {
+      "issue": "Câu dịch hơi cứng, 'thần thái hơi có phần trang trọng' chưa đậm chất võ hiệp bằng 'vẻ mặt hơi nghiêm nghị'.",
+      "suggestion": "Vân Hạc Chân Nhân nói xong, hai mắt nhìn Mạnh Kỳ và Giang Chỉ Vi, vẻ mặt hơi nghiêm nghị:"
+    },
+    "81": {
+      "issue": "Cụm 'đã từng chấm dứt chưa' nghe văn phong dịch máy, không tự nhiên trong ngữ cảnh hỏi thăm tình hình hiện tại.",
+      "suggestion": "“Hai vị tiểu hữu, không biết đại loạn do Ma Phật gây ra đã dừng lại chưa?”"
+    }
+  }
+}

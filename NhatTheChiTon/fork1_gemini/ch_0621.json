@@ -1,0 +1,49 @@
+{
+  "id": 621,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Dịch nhầm Nguyễn tam gia thành Nhậm Tam gia ở các đoạn trên, và ngược lại.",
+      "suggestion": "Thống nhất gọi là Nguyễn Tam gia."
+    },
+    "13": {
+      "issue": "Lỗi chấm câu ngắt quãng câu dài: '...hơn nữa hiệu quả còn tốt hơn, chính xác hơn, nếu là bản thân hắn, mười phần...' ",
+      "suggestion": "Thay dấu chấm thành dấu phẩy: '...hơn nữa hiệu quả còn tốt hơn, chính xác hơn; đổi lại là hắn, mười phần có lẽ...' "
+    },
+    "16": {
+      "issue": "Lọt chữ Anh 'writhing' chưa dịch.",
+      "suggestion": "co giật"
+    },
+    "19": {
+      "issue": "Câu văn bị cụt nghĩa do lỗi dịch thuật: 'sau khi bí mật được đan dược trường thọ lại âm thầm nuốt vào'",
+      "suggestion": "sau khi lén lấy được đan dược tăng tuổi thọ lại âm thầm nuốt lấy"
+    },
+    "21": {
+      "issue": "Dùng từ 'Lam Huyết Nhân' (Hán Việt thô) trong khi các đoạn khác dịch là 'người Máu Xanh'.",
+      "suggestion": "người Máu Xanh"
+    },
+    "22": {
+      "issue": "Dùng từ 'Nhan bá' viết thường chữ b.",
+      "suggestion": "Nhan Bá"
+    },
+    "26": {
+      "issue": "Lỗi dấu câu ngắt quãng: 'Đúng vậy. Cư ngụ...' thành 'Đúng vậy. Lam Huyết Nhân cư ngụ...'",
+      "suggestion": "Đúng vậy, người Máu Xanh cư ngụ..."
+    },
+    "32": {
+      "issue": "Thừa chữ 'ra' trong 'ngưng tụ ra từ những giọt nước'",
+      "suggestion": "ngưng tụ từ những giọt nước"
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'bản *i*ên' thành 'bản *ư*a'",
+      "suggestion": "vốn tưởng"
+    },
+    "67": {
+      "issue": "Lỗi dịch cụm từ \"旁敲侧击\" (bàng khiêu trắc kích - đánh trống lảng, dò hỏi vòng vo) thành \"gõ mõ khua chuông\" là sai nghĩa trong ngữ cảnh này.",
+      "suggestion": "Độc Thủ Ma Quân lại dò hỏi vòng vo, đột ngột hỏi đến việc này..."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 547,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 3,
+  "flagged_count": 8,
+  "flagged": {
+    "21": {
+      "issue": "Đại từ xung đột: 'Các hạ sắp tới có kế hoạch gì không?' không khớp với góc nhìn đối thoại thân mật giữa đồng môn Ngôn Vô Ngã và Khúc Cửu Nương.",
+      "suggestion": "Ngươi sắp tới có kế hoạch gì không?"
+    },
+    "25": {
+      "issue": "Lỗi chính tả 'thiên trù'",
+      "suggestion": "thiên诛 / trời tru"
+    },
+    "41": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Dịch cụm từ '从六道那里兑换几件你需要的来换' lủng củng và lậm Hán Việt.",
+      "suggestion": "ta sẽ dùng thiện công trực tiếp đổi từ Lục Đạo vài món ngươi cần."
+    },
+    "43": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Cấu trúc 'mượn một cái hắc sắc trữ vật túi bán thành phẩm cho Cửu Nương' sai trật tự từ và lậm tiếng Trung.",
+      "suggestion": "Ngôn Vô Tôi cho Cửu Nương mượn một chiếc túi trữ vật màu đen hàng bán thành phẩm."
+    },
+    "47": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Dịch sai tên khoáng vật '渊海玄石' thành 'Yên Hải Huyền Thạch', đúng ra phải là Uyên Hải.",
+      "suggestion": "luyện hóa 'Uyên Hải Huyền Thạch'."
+    },
+    "81": {
+      "issue": "Dùng lẫn lộn tiếng Anh 'Thiên Ladder' thay vì thuần Việt.",
+      "suggestion": "Thiên thê"
+    },
+    "82": {
+      "issue": "Dùng từ 'Di truyền' không hợp cảnh giới võ hiệp, phải là 'truyền thừa'.",
+      "suggestion": "Truyền thừa của Lôi Thần và Bá Vương chỉ có thể thuộc về ta!"
+    }
+  }
+}

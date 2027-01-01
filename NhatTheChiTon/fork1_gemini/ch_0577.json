@@ -1,0 +1,25 @@
+{
+  "id": 577,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "8": {
+      "issue": "Thiếu nghĩa hoặc dùng từ chưa chuẩn xác cho '腰牌' (lệnh bài/thẻ lưng). 'Thiêu bài' là sai chính tả/từ không có nghĩa.",
+      "suggestion": "“Lệnh bài của đệ tử Ngọc Hư Cung!”"
+    },
+    "48": {
+      "issue": "Lỗi chính tả '指著'",
+      "suggestion": "chỉ vào"
+    },
+    "53": {
+      "issue": "Lỗi chính tả '问著'",
+      "suggestion": "hỏi"
+    },
+    "57": {
+      "issue": "Lỗi chính tả '征询著'",
+      "suggestion": "thỉnh ý"
+    }
+  }
+}

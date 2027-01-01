@@ -1,0 +1,45 @@
+{
+  "id": 560,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "9": {
+      "issue": "Cụm 'tần tiếu hô hoán' hoặc 'mây mưa hoan lạc' dịch từ 'bị phiên hồng lãng, dâm thanh lãng vũ' chưa chuẩn văn phong võ hiệp, 'bị phiên hồng lãng' nghĩa gốc là chăn uyên ương lật qua lật lại (hoan ái).",
+      "suggestion": "Thế gian lắm nỗi khiếm khuyết, điều tốt đẹp chẳng được bao lâu, tiểu khất cái phát hiện nàng còn có rất nhiều nam sủng, rất nhiều lô đỉnh, thường xuyên chăn gối phập phồng, tiếng dâm dục râm ran."
+    },
+    "16": {
+      "issue": "Câu 'Tử Điện cải biến thân xác' lậm cấu trúc Hán Việt.",
+      "suggestion": "Hy vọng ngày môn đao pháp này thành tựu, Tử Điện cải tạo thân xác, được Bá Vương Tuyệt Đao công nhận, trở thành truyền nhân thực thụ."
+    },
+    "26": {
+      "issue": "Vế sau 'bị đối phương ngự kháng' dịch thành 'đối phương đều phải gánh chịu' làm mất nghĩa gốc bị đối phương chống đỡ/kháng cự.",
+      "suggestion": "Nó có thể vượt cấp, chỉ cần thực lực không chênh lệch quá nhiều, dù đối phương có cứng rắn chống đỡ cũng vô dụng!"
+    },
+    "38": {
+      "issue": "Lỗi chính tả đại từ xưng hô: 'ngươi' thay vì 'hắn' hoặc 'ngài', nhưng trong ngữ cảnh này Mạnh Kỳ đang nói chuyện trực diện với Huyền Nữ ứng thân (hoặc ám chỉ Cửu Thiên Lôi Thần), kiểm tra lại tính nhất quán của đại từ.",
+      "suggestion": "“Tiền bối, đã sớm nói với ngươi là nhân quả của ngươi quá nặng!”"
+    },
+    "41": {
+      "issue": "Tên bảo vật '两仪分界帕' ở câu 41 dịch là 'Ba', nhưng đến câu 65, 66, 68 lại dịch là 'Phả'. Dịch sai chữ 帕 (pháp/khăn).",
+      "suggestion": "Thống nhất dịch là 'Lưỡng Nghi Phân Giới Pháp' hoặc 'Lưỡng Nghi Phân Giới Khăn'."
+    },
+    "65": {
+      "issue": "Lỗi dịch tên bảo vật thành 'Lưỡng Nghi Phân Giới Phả'.",
+      "suggestion": "Sửa thành 'Lưỡng Nghi Phân Giới Pháp' hoặc 'Lưỡng Nghi Phân Giới Khăn'."
+    },
+    "66": {
+      "issue": "Lỗi dịch tên bảo vật thành 'Lưỡng Nghi Phân Giới Phả'.",
+      "suggestion": "Sửa thành 'Lưỡng Nghi Phân Giới Pháp' hoặc 'Lưỡng Nghi Phân Giới Khăn'."
+    },
+    "68": {
+      "issue": "Lỗi dịch tên bảo vật thành 'Lưỡng Nghi Phân Giới Phả'.",
+      "suggestion": "Sửa thành 'Lưỡng Nghi Phân Giới Pháp' hoặc 'Lưỡng Nghi Phân Giới Khăn'."
+    },
+    "72": {
+      "issue": "Dính từ convert: 'đem'; Cụm từ 将云鹤真人‘收起’ dịch là 'đem Vân Hạc Chân Nhân 'thu lại'', nghe như bắt cóc hoặc cất giấu người vào túi, ý gốc là cất đồ (hoặc kết thúc việc mượn trợ lực/cho ông ấy đứng sang một bên).",
+      "suggestion": "Sửa lại cho mượt nghĩa, ví dụ: 'cho Vân Hạc Chân Nhân lui ra' hoặc 'thu tay lại'."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 534,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "18": {
+      "issue": "Dùng từ 'câu nhiếp thiên địa' chưa mượt bằng 'câu nhiếp thiên địa chi lực' hoặc 'câu nhiếp thiên địa', nhưng từ 'hơn hai mươi tuổi đã có thể câu nhiếp thiên địa' ổn, tuy nhiên cụm 'tổng lại còn kém xa Ngoại Cảnh' cấu trúc hơi lỏng.",
+      "suggestion": "tóm lại còn kém xa Ngoại Cảnh"
+    },
+    "21": {
+      "issue": "Dùng từ 'di truyền' không chuẩn trong ngữ cảnh tu tiên võ hiệp, phải là 'truyền thừa'.",
+      "suggestion": "Mà truyền thừa của Luyện Khí Sĩ thượng cổ cũng tương tự như vậy!"
+    },
+    "22": {
+      "issue": "Cụm 'phù tráp, đan dược' (符篆、丹药) dịch là phù tráp không phổ biến bằng phù lục hoặc bùa chú/phù triện, và cuối câu 'xin hai vị tiểu hữu phiền lòng' nghe ngược nghĩa (lẽ ra là 'làm phiền hai vị tiểu hữu').",
+      "suggestion": "Trên đây là thiên tài địa bảo do bản môn cung cấp, phù lục, đan dược tự luyện, cùng những vật phẩm cần thiết, làm phiền hai vị tiểu hữu tốn tâm tư."
+    },
+    "24": {
+      "issue": "Dùng từ 'phù tráp' tương tự câu 22.",
+      "suggestion": "Lần này vật phẩm chủ yếu là phù lục và đan dược"
+    },
+    "26": {
+      "issue": "Dùng từ 'phù tráp' không chuẩn.",
+      "suggestion": "phát hiện là hai tấm phù lục màu vàng sẫm viết đầy vân mây"
+    },
+    "28": {
+      "issue": "Cụm 'hạ bệ sẵn sàng dấn thân qua lửa nước, không ngại gì' dịch quá thô và dùng đại từ 'hạ bệ' không hợp vai vế tiểu bối nói chuyện với tiền bối.",
+      "suggestion": "Kính xin ngài yên tâm, vãn bối muôn chết không tiếc, xin sẵn sàng!"
+    },
+    "43": {
+      "issue": "Dịch chưa thoát nghĩa từ '辜负' và cấu trúc đảo ngữ.",
+      "suggestion": "Tên say rượu họ Tạ phụ tấm lòng trời cho một bộ mặt không tồi, cúi đầu cọ mặt lên bàn, lảo đảo đứng dậy:"
+    },
+    "52": {
+      "issue": "Thiếu từ, 'Biết Vương thị nghĩ gì' chưa logic bằng 'Không rõ Vương thị nghĩ gì'.",
+      "suggestion": "Tên say rượu họ Tạ ợ một tiếng: \"Ai biết Vương thị nghĩ gì mà lại trực tiếp tuyên truyền ra ngoài...\""
+    },
+    "64": {
+      "issue": "Dịch cứng nhắc 'nhiều như sao'.",
+      "suggestion": "\"Nơi này cường giả Ngoại Cảnh tụ hội, sao có thể cứ thế rời đi?\""
+    },
+    "66": {
+      "issue": "Lỗi gõ tiếng Việt 'người trong kiệu' bị dịch thành 'người trong gian'.",
+      "suggestion": "...một sợi dây nhân quả mơ hồ nối liền giữa hắn và người trong kiệu!"
+    },
+    "68": {
+      "issue": "Lỗi thuật ngữ 'Nhẫn Nhân Quả' (hoặc quán thể liên quan đến Nhân quả).",
+      "suggestion": "Nếu không phải đã quán thể dính nhân quả, tu luyện Chư Quả Chi Nhân..."
+    }
+  }
+}

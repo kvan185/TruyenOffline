@@ -1,0 +1,53 @@
+{
+  "id": 540,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "26": {
+      "issue": "Dịch nhầm Hỷ Di Miếu thành Hỷ Tịch Miếu",
+      "suggestion": "Hỷ Di Miếu"
+    },
+    "37": {
+      "issue": "Dịch nhầm Hỷ Di Miếu thành Hỷ Tịch Miếu",
+      "suggestion": "Hỷ Di Miếu"
+    },
+    "38": {
+      "issue": "Dịch sai nghĩa '则罗居富裕' (so với Tắc La Cư/Thiết Lực Cư...)",
+      "suggestion": "không giàu bằng Thiết Lực Cư"
+    },
+    "44": {
+      "issue": "Lỗi chính tả 'thăng văng' trong 'Phật quang thăng văng'.",
+      "suggestion": "Đổi thành 'Phật quang thăng đằng' hoặc 'Phật quang rực sáng'."
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'thăng văng' trong 'Phật quang thăng văng'.",
+      "suggestion": "Đổi thành 'Phật quang thăng đằng' hoặc 'Phật quang rực sáng'."
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'thăng văng' và sai tên nhân vật 'Thập Tâm Nhân' (十心上人 = Thập Tâm Thượng Nhân).",
+      "suggestion": "Sửa 'thăng văng' thành 'thăng đằng', và 'Thập Tâm Nhân' thành 'Thập Tâm Thượng Nhân'."
+    },
+    "52": {
+      "issue": "Lối dịch lậm cấu trúc Hán 'Chứ không phải... sao?' ở vế '莫非...有什么大动作？'.",
+      "suggestion": "Đổi thành 'Chẳng lẽ Tuyết Sơn Phái, Kim Cương Tự và Tu La Tự có động tác lớn gì sao?'."
+    },
+    "53": {
+      "issue": "Thiếu nghĩa chữ '将' (đem/đưa) trong 'sẽ trước tiên chuyển lời'.",
+      "suggestion": "Sửa thành 'Ta sẽ đem lời nhắc nhở của Tuyết Lạnh Chiêu chuyển cho hai vị trưởng bối'."
+    },
+    "55": {
+      "issue": "Dịch sai tên '谢酒鬼' (Tạ tửu quỷ) thành 'Tả Tửu Quỷ'.",
+      "suggestion": "Sửa 'Tả Tửu Quỷ' thành 'Tạ Tửu Quỷ'."
+    },
+    "56": {
+      "issue": "Dịch sai tên '谢酒鬼' (Tạ tửu quỷ) thành 'Tả Tửu Quỷ'.",
+      "suggestion": "Sửa 'Tả Tửu Quỷ' thành 'Tạ Tửu Quỷ'."
+    },
+    "61": {
+      "issue": "Dịch sót động từ '带着……到处转转' (dẫn... đi dạo khắp nơi) nên cụm 'dẫn theo Sâm La Vạn Tượng Môn' nghe cụt lủn, thiếu tân ngữ.",
+      "suggestion": "Sửa thành 'hãy dẫn người của Sâm La Vạn Tượng Môn đi dạo khắp nơi'."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 620,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Thiếu dấu ngoặc kép mở đầu ở đầu câu.",
+      "suggestion": "\"Hà Hưu phải..."
+    },
+    "37": {
+      "issue": "Dùng từ \"người máu xanh\" chưa thuần Việt trong ngữ cảnh tiên hiệp, nên dùng lại \"người Lam Huyết\" như các đoạn trước.",
+      "suggestion": "Chuyện về người Lam Huyết, bọn họ..."
+    },
+    "65": {
+      "issue": "Chữ 'bách bộ' Hán Việt thừa thãi khi đi kèm 'chắp tay đi'.",
+      "suggestion": "Hương chủ bang thuyền Trần Tường chắp tay đi đi lại lại, thần tình ẩn hiện vẻ khẩn trương và nôn nóng, chốc chốc lại nhìn về phía đầu phố mới Lâm Hải."
+    },
+    "85": {
+      "issue": "Cụm 'đánh cái cơ linh' (打了个机灵) bị dịch cứng nhắc thành 'rùng mình một cái', nhưng trong văn cảnh này nhân vật giật mình tỉnh ngộ/kinh hãi.",
+      "suggestion": "Ô Hoành Kiếm giật nảy mình, nhận ra thân phận của người tới!"
+    },
+    "87": {
+      "issue": "Lỗi lậm cấu trúc Hán: 'có thể thấy được qua đây' (可见一斑).",
+      "suggestion": "Bóng ma và lỗ hổng tâm lý mà Mạnh Kỳ lưu lại trong lòng hắn trước đó đủ thấy rõ qua đây!"
+    }
+  }
+}

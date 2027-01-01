@@ -1,0 +1,21 @@
+{
+  "id": 570,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "34": {
+      "issue": "Câu 'nàng lập tức xuất hiện cảm giác sống không còn gì luyến tiếc!' hơi cứng và lậm cấu trúc Hán văn.",
+      "suggestion": "nàng lập tức dâng lên cảm giác sống không còn gì lưu luyến! hoặc nàng tức đến mức sống không còn gì tha thiết!"
+    },
+    "63": {
+      "issue": "Đại từ xưng hô 'tại hạ' không phù hợp với quan hệ thân thiết giữa Mạnh Kỳ và Linh Bảo Thiên Tôn trong tổ chức Tiên Tics.",
+      "suggestion": "Đổi 'tại hạ' thành 'con' hoặc 'đệ tử'."
+    },
+    "66": {
+      "issue": "Từ 'đáng chết' chưa thể hiện đúng độ 'bựa' và cảm thán của từ '卧槽' trong bối cảnh tu tiên võ hiệp này.",
+      "suggestion": "Đổi 'đáng chết' thành 'vãi chưởng' hoặc 'mẹ kiếp'."
+    }
+  }
+}

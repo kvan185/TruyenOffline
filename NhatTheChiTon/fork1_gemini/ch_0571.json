@@ -1,0 +1,29 @@
+{
+  "id": 571,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Câu văn bị ngắt quãng vô lý bằng dấu chấm.",
+      "suggestion": "Tinh thần thăm dò vào. Mạnh Kỳ bỗng cảm thấy nguyên thần và võ đạo ý chí của bản thân hòa làm một, quán thông toàn thân, thế là tai 'nhìn' thấy vai..."
+    },
+    "15": {
+      "issue": "Câu văn bị ngắt quãng bởi dấu chấm ở giữa.",
+      "suggestion": "Hóa ra nhục thân còn ẩn giấu nhiều bí mật đến thế, luyện đến cực điểm, mỗi một khiếu huyệt, mỗi một tấc huyết nhục đều diễn hóa thành một trọng vũ trụ, một phương thế giới, quả không phải hư ảo!"
+    },
+    "16": {
+      "issue": "Dấu chấm sai ngữ pháp giữa câu.",
+      "suggestion": "\"Ngươi nhúng tay vào chuyện Tổng cương, hiện tại danh tiếng đang lẫy lừng, dễ bị kẻ khác ám toán, chi bằng hãy tĩnh tâm tu luyện, ẩn mình chờ thời một thời gian thì tốt hơn.\" Lúc này, Linh Bảo Thiên Tôn lên tiếng nhắc nhở một câu."
+    },
+    "43": {
+      "issue": "Lan Kha Báo Thân Tịnh Thổ đã kế thừa Tịnh Thổ của người - câu văn lủng củng, lặp từ \"Tịnh Thổ\".",
+      "suggestion": "Lan Kha Báo Thân Tịnh Thổ đã kế thừa tịnh thổ của đối phương"
+    },
+    "52": {
+      "issue": "thanh trường đao đang nhảy múa điện quang xanh tím - dùng từ \"nhảy múa\" không hợp văn cảnh vũ hiệp/tiên hiệp.",
+      "suggestion": "thanh trường đao có điện quang xanh tím đang nhảy múa trong tay"
+    }
+  }
+}

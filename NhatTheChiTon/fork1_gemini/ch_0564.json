@@ -1,0 +1,45 @@
+{
+  "id": 564,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 3,
+  "flagged_count": 9,
+  "flagged": {
+    "64": {
+      "issue": "Tùi Thanh Hà sai họ",
+      "suggestion": "Đổi Tùi thành Thôi (Cửu Vĩ / 崔清河)"
+    },
+    "66": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Cô Vinh Bồ Đề sai chính tả",
+      "suggestion": "Đổi Cô Vinh thành Khô Vinh"
+    },
+    "68": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Cô Vinh Bồ Đề sai chính tả",
+      "suggestion": "Đổi Cô Vinh thành Khô Vinh"
+    },
+    "73": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Cô Vinh Bồ Đề sai chính tả",
+      "suggestion": "Đổi Cô Vinh thành Khô Vinh"
+    },
+    "75": {
+      "issue": "Tiếng cười 'Cúc cúc' không tự nhiên trong văn phong võ hiệp",
+      "suggestion": "Đổi Cúc cúc thành Khúc khúc hoặc Khục khục"
+    },
+    "82": {
+      "issue": "Cụm 'sinh sát cho đoạt' là dịch âm bồi chữ Hán (生杀予夺), không có nghĩa trong tiếng Việt.",
+      "suggestion": "sinh sát quyền uy"
+    },
+    "88": {
+      "issue": "Cấu trúc 'một tôn đạo nhân tướng' bị lậm văn phong Trung Quốc, dùng từ 'tôn' sai vị trí.",
+      "suggestion": "Đó là pháp tướng của một đạo nhân cao xa siêu nhiên"
+    },
+    "91": {
+      "issue": "Từ 'hình dung' trong tiếng Hán Việt chỉ tướng mạo, nhưng dịch thành 'hình dung già nua' nghe rất cứng và gượng.",
+      "suggestion": "Một vị vẻ mặt già nua"
+    },
+    "92": {
+      "issue": "Từ 'ngoại mạo' lậm Hán Việt, nên dùng ngoại hình hoặc dáng vẻ.",
+      "suggestion": "Một vị dáng vẻ thanh tú"
+    }
+  }
+}

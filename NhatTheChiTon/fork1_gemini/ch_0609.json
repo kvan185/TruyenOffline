@@ -1,0 +1,29 @@
+{
+  "id": 609,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "3": {
+      "issue": "Chữ 'áo bào nhẹ nhàng' chưa thoát nghĩa chữ Hán '轻袍缓带' (khinh bào hoãn đái - áo nhẹ đai rộng, phong thái thong thả).",
+      "suggestion": "áo nhẹ đai rộng"
+    },
+    "12": {
+      "issue": "Dùng từ 'tư liệu' nghe hơi hiện đại, văn võ hiệp thường dùng 'tình báo' hoặc 'tin tức'.",
+      "suggestion": "tin tức"
+    },
+    "23": {
+      "issue": "Đoan Mộc Bắc xưng hô với 'Độc Thủ Ma Quân' là 'các hạ' chưa sát nghĩa, vì vốn quen biết (thậm chí từng ngang hàng bối phận), gọi trực tiếp hoặc dùng đại từ khinh miệt/ngang hàng.",
+      "suggestion": "ngươi"
+    },
+    "30": {
+      "issue": "Lỗi chính tả 'giỏi bề bảo toàn'.",
+      "suggestion": "giỏi bề"
+    }
+  }
+}

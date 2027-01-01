@@ -1,0 +1,508 @@
+{
+  "id": 564,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 66,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 68,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 73,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第六十三章 冲和的真正实力",
+      "vi": "Chương 63: Thực lực chân chính của Xung Hòa"
+    },
+    {
+      "id": 1,
+      "cn": "比起韩广假冒的“空闻”，真空闻似乎显得苍老了许多，面容愈发消瘦，只有那两道长出脸庞垂下的白眉和脸藏的淡金之色才别无二致。",
+      "vi": "So với \"Không Văn\" do Hàn Quảng giả mạo, Không Văn chân chính dường như già đi rất nhiều, khuôn mặt càng thêm gầy gò, chỉ có hai hàng lông mày trắng dài rủ xuống tận mặt và sắc vàng nhạt ẩn hiện trên da là không chút khác biệt."
+    },
+    {
+      "id": 2,
+      "cn": "也是，这处宙光碎片与自身世界的时光流速有差别，外界一年，此地大概三年，真的空闻方丈被困这里十几年，怕是耗去了四五十年的寿元，他原本又是威压江湖百余载的积年法身，如今真实年龄怕是超过两百了……孟奇先是一愣，旋即恍然。",
+      "vi": "Cũng phải thôi, mảnh vỡ Trụ Quang này có tốc độ thời gian khác biệt với thế giới bên ngoài, bên ngoài một năm thì nơi đây khoảng ba năm, Không Văn phương trượng thật sự bị nhốt ở đây hơn mười năm, sợ là đã tiêu hao mất bốn năm mươi năm thọ nguyên, vốn dĩ ông đã là Pháp Thân tích niên uy áp giang hồ hơn trăm năm, nay tuổi thật sợ là đã vượt quá hai trăm... Mạnh Kỳ thoáng ngẩn người, rồi chợt hiểu ra."
+    },
+    {
+      "id": 3,
+      "cn": "不过这对法身实力没有任何影响，他们都是死前方朽，而且少林作为武道大宗，延寿丹药应该还是有些的，若是不然，自己的东极长生丹卖法身可比卖外景收获要多！",
+      "vi": "Thế nhưng điều này chẳng ảnh hưởng gì đến thực lực Pháp Thân, họ đều là chết mới mục nát, hơn nữa Thiếu Lâm là đại tông võ đạo, đan dược kéo dài tuổi thọ chắc hẳn vẫn còn một ít, nếu không thì Đông Cực Trường Sinh Đan của mình bán cho Pháp Thân thu hoạch chắc chắn nhiều hơn bán cho Ngoại Cảnh!"
+    },
+    {
+      "id": 4,
+      "cn": "第六层阵法在陆大先生一剑之下分崩离析，露出了山峰本来模样，让孟奇依稀看到了第七层的状况。",
+      "vi": "Trận pháp tầng thứ sáu dưới một kiếm của Lục Đại Tiên Sinh đã tan tành mây khói, lộ ra bộ dạng vốn có của ngọn núi, khiến Mạnh Kỳ lờ mờ nhìn thấy tình trạng của tầng thứ bảy."
+    },
+    {
+      "id": 5,
+      "cn": "第七层没有阵法存在的痕迹，但到处都是毁灭的迹象，若非净土不毁，山峰不崩，以孟奇看到的巨大天坑和裂开的缝隙，此地早该轰然坍塌了！",
+      "vi": "Tầng thứ bảy không có dấu vết của trận pháp, nhưng khắp nơi đều là dấu hiệu của sự hủy diệt, nếu không phải Tịnh Thổ không hủy, ngọn núi không sụp, thì với những hố thiên thạch khổng lồ và khe nứt mà Mạnh Kỳ nhìn thấy, nơi này sớm đã sụp đổ tan tành rồi!"
+    },
+    {
+      "id": 6,
+      "cn": "看来韩广在闯过第七层阵法时颇费了番手脚……对比之前几层的轻松，孟奇得出了这个显而易见的迹象。",
+      "vi": "Xem ra Hàn Quảng khi xông qua trận pháp tầng thứ bảy đã tốn không ít công sức... So sánh với sự nhẹ nhàng ở mấy tầng trước, Mạnh Kỳ rút ra được dấu hiệu hiển nhiên này."
+    },
+    {
+      "id": 7,
+      "cn": "“阿弥陀佛，既然阵法已毁，我们不如上峰顶看看有何蛛丝马迹。”空闻也注意到了第七层的异状，开口建议。",
+      "vi": "\"A Di Đà Phật, đã phá trận rồi, chi bằng chúng ta lên đỉnh núi xem thử có manh mối gì không.\" Không Văn cũng chú ý tới dị trạng ở tầng thứ bảy, lên tiếng đề nghị."
+    },
+    {
+      "id": 8,
+      "cn": "陆大先生无可无不可点头，目视前方，迈步登临，直接出现于峰顶，而有他剑气席卷，孟奇也瞬息间抵达，倒是空闻，慢了两拍。",
+      "vi": "Lục Đại Tiên Sinh gật đầu không ý kiến, mắt nhìn phía trước, cất bước đăng lâm, trực tiếp xuất hiện trên đỉnh núi, còn có kiếm khí của ông cuốn lấy, Mạnh Kỳ cũng trong nháy mắt tới nơi, ngược lại Không Văn thì chậm hơn hai nhịp."
+    },
+    {
+      "id": 9,
+      "cn": "“阿弥陀佛，老衲被困多年。有些不妥之处。”空闻语气平和，不见丝毫沮丧和愤恨，像在说着别人家的事情。",
+      "vi": "\"A Di Đà Phật, lão nạp bị nhốt nhiều năm, có chút không ổn.\" Giọng điệu Không Văn bình thản, không chút chán nản hay phẫn hận, như đang kể chuyện nhà người khác."
+    },
+    {
+      "id": 10,
+      "cn": "陆大先生和孟奇都能够理解。哪有被困几十年而毫发无损者？",
+      "vi": "Lục Đại Tiên Sinh và Mạnh Kỳ đều có thể hiểu được. Làm gì có ai bị nhốt mấy chục năm mà không mảy may tổn hại chứ?"
+    },
+    {
+      "id": 11,
+      "cn": "峰顶不算宽阔，只有十来丈方圆。涌出的泉水干涸，种植的金莲异草等早就枯败的不成样子，似乎只要随意一碰，它们就会化作飞灰。",
+      "vi": "Đỉnh núi không tính là rộng rãi, chỉ chừng mười trượng vuông vức. Nước suối tuôn trào đã khô cạn, kim liên dị thảo trồng ở đó sớm đã héo tàn không ra hình thù gì, dường như chỉ cần chạm nhẹ là chúng sẽ hóa thành tro bụi."
+    },
+    {
+      "id": 12,
+      "cn": "但除此之外，别无特殊，只是核心处的八宝功德池出现了人为破坏的迹象，它的周围依然，似乎有人特意抹去了某些痕迹。",
+      "vi": "Nhưng ngoài ra thì không có gì đặc biệt, chỉ là Bát Bảo Công Đức Trì ở trung tâm xuất hiện dấu vết bị phá hoại bởi con người, xung quanh nó vẫn vậy, dường như có người cố ý xóa đi một vài dấu vết."
+    },
+    {
+      "id": 13,
+      "cn": "“阿弥陀佛。韩施主为人谨慎，没留下任何线索。”空闻感叹了一句。",
+      "vi": "\"A Di Đà Phật. Hàn thí chủ làm người cẩn trọng, không để lại bất kỳ manh mối nào.\" Không Văn cảm thán một câu."
+    },
+    {
+      "id": 14,
+      "cn": "即使知道此地隐秘，等闲不会有旁人进入，但韩广还是小心为上，毁掉了峰顶痕迹，让人无从推测“主世界”少林后山的隐秘。",
+      "vi": "Dù biết nơi này ẩn mật, người ngoài khó lòng đặt chân tới, nhưng Hàn Quảng vẫn cẩn thận là trên hết, hủy đi dấu vết trên đỉnh núi, khiến người ta không cách nào suy đoán ra bí mật ở hậu sơn Thiếu Lâm \"Chủ Thế Giới\"."
+    },
+    {
+      "id": 15,
+      "cn": "陆大先生提着剑，专注四望，不因线索被韩广抹去而沮丧，青衫略显宽大，在风中猎猎作响。",
+      "vi": "Lục Đại Tiên Sinh cầm kiếm, tập trung nhìn quanh, không vì manh mối bị Hàn Quảng xóa sạch mà chán nản, áo xanh hơi rộng, tung bay phần phật trong gió."
+    },
+    {
+      "id": 16,
+      "cn": "突然。他迈前一步，走到了峰顶断崖处，凭虚而立。双眼半闭，似乎在感应着什么。",
+      "vi": "Đột nhiên, ông bước tới một bước, đi đến vách đá trên đỉnh núi, đứng giữa hư không, đôi mắt khép hờ, dường như đang cảm ứng điều gì đó."
+    },
+    {
+      "id": 17,
+      "cn": "注意到陆大先生的异状，空闻亦轻咦了一声，跟了过去。",
+      "vi": "Chú ý tới dị trạng của Lục Đại Tiên Sinh, Không Văn cũng khẽ \"ồ\" một tiếng, đi theo qua đó."
+    },
+    {
+      "id": 18,
+      "cn": "孟奇没有发现，满心疑惑，两三步赶至，学着陆大先生，闭目感应。",
+      "vi": "Mạnh Kỳ không phát hiện ra điều gì, lòng đầy nghi hoặc, vội vã chạy tới, học theo Lục Đại Tiên Sinh, nhắm mắt cảm ứng."
+    },
+    {
+      "id": 19,
+      "cn": "身心天地不分彼此，随着元气大海向着无限远处蔓延。孟奇灵台如明镜，映照着附近一切。",
+      "vi": "Thân tâm thiên địa không phân biệt lẫn nhau, theo biển nguyên khí lan tỏa ra nơi vô tận xa xôi, linh đài Mạnh Kỳ như tấm gương sáng, soi chiếu mọi thứ xung quanh."
+    },
+    {
+      "id": 20,
+      "cn": "一点一滴。散逸在半空的微不可及气息被他发现，脑海内油然而生一道高大的身影。",
+      "vi": "Từng chút một. Những hơi thở nhỏ bé không thể nhận ra tản mát giữa không trung bị hắn phát hiện, trong đầu hắn tự nhiên hiện lên một bóng hình cao lớn."
+    },
+    {
+      "id": 21,
+      "cn": "他穿着黑色盔甲。提着一口黝黑长刀，身躯昂藏，姿态雄伟，长发纷乱，随风飘舞，四周缭绕着道道紫电，张牙舞爪，噼里啪啦作响，似乎排斥着任何人的靠近。",
+      "vi": "Hắn mặc giáp đen, tay cầm một thanh trường đao đen nhánh, thân hình vạm vỡ, tư thế hùng vĩ, mái tóc rối bời tung bay theo gió, xung quanh quấn quýt những tia tử điện, nhe nanh múa vuốt, kêu lách tách, dường như bài xích bất cứ kẻ nào lại gần."
+    },
+    {
+      "id": 22,
+      "cn": "光是站在那里，他就给了孟奇至阳至刚至猛至烈的感觉，潇洒，霸道，高傲！",
+      "vi": "Chỉ đứng đó thôi, hắn đã mang lại cho Mạnh Kỳ cảm giác chí dương chí cương, chí mãnh chí liệt, tiêu sái, bá đạo, kiêu ngạo!"
+    },
+    {
+      "id": 23,
+      "cn": "这股气息，孟奇曾经遇过，印象深刻：",
+      "vi": "Luồng khí tức này, Mạnh Kỳ từng gặp qua, ấn tượng vô cùng sâu sắc:"
+    },
+    {
+      "id": 24,
+      "cn": "“霸王！”",
+      "vi": "\"Bá Vương!\""
+    },
+    {
+      "id": 25,
+      "cn": "杀得中古法身凋零的霸王！",
+      "vi": "Vị Bá Vương từng giết chóc khiến Pháp Thân thời Trung Cổ điêu linh!"
+    },
+    {
+      "id": 26,
+      "cn": "陆大先生睁开眼睛，专注看着前方云海，语气不急不缓：“霸王曾经来过此处。”",
+      "vi": "Lục Đại Tiên Sinh mở mắt, chăm chú nhìn biển mây phía trước, giọng điệu không nhanh không chậm: \"Bá Vương từng tới nơi này.\""
+    },
+    {
+      "id": 27,
+      "cn": "得到肯定后，孟奇皱起了眉头，霸王怎么会来这里？",
+      "vi": "Sau khi được xác nhận, Mạnh Kỳ nhíu mày, sao Bá Vương lại tới đây?"
+    },
+    {
+      "id": 28,
+      "cn": "莫非是为了峰顶之物？",
+      "vi": "Chẳng lẽ là vì vật trên đỉnh núi?"
+    },
+    {
+      "id": 29,
+      "cn": "可韩广费尽心机谋划说明峰顶之物尚存！",
+      "vi": "Nhưng Hàn Quảng tốn bao tâm cơ mưu tính, chứng tỏ vật trên đỉnh núi vẫn còn tồn tại!"
+    },
+    {
+      "id": 30,
+      "cn": "“阿弥陀佛，霸王施主果然到了‘传说’之境。”空闻低宣了声佛号。",
+      "vi": "\"A Di Đà Phật, Bá Vương thí chủ quả nhiên đã đạt tới cảnh giới 'Truyền Thuyết'.\" Không Văn khẽ niệm một tiếng Phật hiệu."
+    },
+    {
+      "id": 31,
+      "cn": "自身唯一，诸宙光碎片，诸净土洞天，只留痕迹和故事，是为“传说”！",
+      "vi": "Bản thân là duy nhất, chư mảnh vỡ trụ quang, chư tịnh thổ động thiên, chỉ để lại dấu vết và câu chuyện, đó chính là \"Truyền Thuyết\"!"
+    },
+    {
+      "id": 32,
+      "cn": "孟奇曾经听空闻解释过此事，闻言好奇道：“需得什么果位才能算‘传说’？”",
+      "vi": "Mạnh Kỳ từng nghe Không Văn giải thích việc này, nghe vậy liền tò mò hỏi: \"Cần quả vị gì mới được tính là 'Truyền Thuyết'?\""
+    },
+    {
+      "id": 33,
+      "cn": "空闻是佛门罗汉，孟奇自然是问果位。",
+      "vi": "Không Văn là La Hán của Phật môn, Mạnh Kỳ tự nhiên là hỏi về quả vị."
+    },
+    {
+      "id": 34,
+      "cn": "空闻慈和道：“最少大阿罗汉、大菩萨果位，并无限接近佛陀。”",
+      "vi": "Không Văn từ hòa nói: \"Ít nhất phải là quả vị Đại A La Hán, Đại Bồ Tát, và vô hạn tiếp cận Phật Đà.\""
+    },
+    {
+      "id": 35,
+      "cn": "这是“诸佛唯一”……孟奇似懂非懂。",
+      "vi": "Đây chính là \"Chư Phật duy nhất\"... Mạnh Kỳ hiểu hiểu không không."
+    },
+    {
+      "id": 36,
+      "cn": "除了霸王痕迹，三人再无发现，陆大先生收回目光，看着空闻与孟奇：“阵法被破，韩广必有所感，恐在争夺神掌总纲时突然发难，事不宜迟，我们立刻回返。”",
+      "vi": "Ngoài dấu vết của Bá Vương, ba người không phát hiện thêm gì nữa, Lục Đại Tiên Sinh thu hồi ánh mắt, nhìn Không Văn và Mạnh Kỳ: \"Trận pháp bị phá, Hàn Quảng tất sẽ cảm nhận được, e rằng khi tranh đoạt tổng cương Thần Chưởng sẽ đột ngột ra tay, sự tình khẩn cấp, chúng ta lập tức quay về.\""
+    },
+    {
+      "id": 37,
+      "cn": "鱼海上空，舍利子所化威武金刚正在打开阵眼，白发遮掩著面容且没有生机气息的羽衣星冠者和“大阿修罗”蒙南，四足三臂怪物护在附近，提防其他法身的抢夺。",
+      "vi": "Phía trên Ngư Hải, vị uy vũ Kim Cương do Xá Lợi Tử hóa thành đang mở trận nhãn, kẻ đội mũ tinh quan mặc áo lông vũ với mái tóc trắng che khuất khuôn mặt không chút hơi thở sự sống cùng \"Đại A Tu La\" Mông Nam, và quái vật bốn chân ba tay đang hộ vệ xung quanh, đề phòng các Pháp Thân khác cướp đoạt."
+    },
+    {
+      "id": 38,
+      "cn": "三大妖王与冲和、崔清河、何七、空闻这四大人族法身隔着鱼海与蒙南等人对峙。",
+      "vi": "Ba đại Yêu Vương cùng bốn vị Pháp Thân nhân tộc là Xung Hòa, Thôi Thanh Hà, Hà Thất, Không Văn đang đối đầu với Mông Nam và những kẻ khác qua biển cá."
+    },
+    {
+      "id": 39,
+      "cn": "“空闻”见冲和答应联手驱逐妖王后，又开始传音联络何七和崔清河。",
+      "vi": "\"Không Văn\" sau khi thấy Xung Hòa đồng ý liên thủ trục xuất Yêu Vương, lại bắt đầu truyền âm liên lạc với Hà Thất và Thôi Thanh Hà."
+    },
+    {
+      "id": 40,
+      "cn": "突然，他神色微变，目光闪烁了几下，握著九环锡杖的手紧了紧。",
+      "vi": "Đột nhiên, thần sắc hắn hơi biến, ánh mắt lóe lên vài lần, bàn tay nắm chặt cây trượng chín vòng càng siết chặt hơn."
+    },
+    {
+      "id": 41,
+      "cn": "古符破碎，空闻脱困了！",
+      "vi": "Cổ phù đã vỡ, Không Văn thoát khỏi vòng vây rồi!"
+    },
+    {
+      "id": 42,
+      "cn": "是有人相救，还是空闻突破关隘，自行破阵？",
+      "vi": "Là có người tương cứu, hay là Không Văn đột phá quan ải, tự mình phá trận?"
+    },
+    {
+      "id": 43,
+      "cn": "种种疑问泛起，但丝毫不影响他的决断：",
+      "vi": "Vô số nghi vấn dâng lên, nhưng hoàn toàn không ảnh hưởng đến quyết đoán của hắn:"
+    },
+    {
+      "id": 44,
+      "cn": "既然如此，就没有什么需要遮遮掩掩的事情了，少林怕是待不下去了，只能启动后手，如今必须趁冲和等法身尚未知晓此事时给予他们重创。",
+      "vi": "Đã như vậy, thì chẳng còn gì cần che giấu, Thiếu Lâm e là không ở lại được nữa, chỉ có thể kích hoạt hậu thủ, giờ đây phải nhân lúc Chung Hòa cùng các Pháp Thân chưa hay biết chuyện này mà giáng cho họ một đòn trọng thương."
+    },
+    {
+      "id": 45,
+      "cn": "尤其冲和，天榜第二，实力强横，乃日后行事之大患，得趁早除去！",
+      "vi": "Đặc biệt là Chung Hòa, đứng thứ hai trên Thiên Bảng, thực lực cường hãn, là đại họa cho việc hành sự về sau, phải sớm trừ đi!"
+    },
+    {
+      "id": 46,
+      "cn": "而且，他有三成可能是“灵宝天尊”！",
+      "vi": "Hơn nữa, hắn có ba phần mười khả năng chính là “Linh Bảo Thiên Tôn”!"
+    },
+    {
+      "id": 47,
+      "cn": "就在这时，浩大的佛音禅唱响起，地上涌出清澈泉水，开放朵朵金莲，半空有诸多金身佛像虚幻呈现，围绕着鱼海中央缓慢升起的一物，各诵本愿。",
+      "vi": "Đúng lúc này, Phật âm thiền ca hùng tráng vang lên, dưới đất phun trào suối nước trong lành, nở rộ từng đóa kim liên, trên không trung hiện ra vô số Phật tượng kim thân ảo ảo hữu hữu, bao quanh một vật đang chậm rãi dâng lên từ giữa biển cá, mỗi vị đều tụng niệm bản nguyện của mình."
+    },
+    {
+      "id": 48,
+      "cn": "万佛朝宗！",
+      "vi": "Vạn Phật triều tông!"
+    },
+    {
+      "id": 49,
+      "cn": "被“怒目金刚”竭力提起的是一株菩提树，半枯半荣，半生半死，树干凹陷进去。仿佛雕刻着一位盘腿而坐的僧人，他似存在非存在，满是涅槃超脱之意。",
+      "vi": "Vật bị “Nộ Mục Kim Cang” dùng hết sức nhấc lên là một cây Bồ Đề, nửa khô nửa tươi, nửa sống nửa chết, thân cây lõm sâu vào, tựa như tạc hình một vị tăng ngồi kiết già, hắn như có như không, tràn đầy ý vị Niết Bàn siêu thoát."
+    },
+    {
+      "id": 50,
+      "cn": "菩提佛树。枯荣两相，树下苦修。佛祖悟道！",
+      "vi": "Bồ Đề Phật Thụ. Khô vinh lưỡng tướng, khổ tu dưới gốc. Phật Tổ ngộ đạo!"
+    },
+    {
+      "id": 51,
+      "cn": "神掌总纲一现，紧绷的气氛顿时被点燃，白虎妖王反应最快，发出长啸，震得大地都为之颤抖，震得众人都似乎迟缓了一点。",
+      "vi": "Thần Chưởng Tổng Cương vừa hiện ra, bầu không khí căng thẳng lập tức bị châm ngòi, Bạch Hư Yêu Vương phản ứng nhanh nhất, phát ra tiếng trường khiếu, chấn động cả mặt đất run rẩy, khiến mọi người dường như đều chậm lại một nhịp."
+    },
+    {
+      "id": 52,
+      "cn": "此时此刻，它似人形又似毛发纯白的老虎，双掌化剑。劈向了威严凶猛的丈六金刚！",
+      "vi": "Lúc này, nó vừa mang hình người lại vừa giống con hổ lông trắng thuần khiết, song chưởng hóa kiếm, chém thẳng về phía Kim Cang trượng lục uy nghiêm hung mãnh!"
+    },
+    {
+      "id": 53,
+      "cn": "与此同时，随着它双掌斩出，鱼海附近金气汇聚，凝成了一口口锐利之剑，从四面八方奔流而来，密密麻麻，遮蔽了长空。",
+      "vi": "Đồng thời, theo song chưởng của nó chém ra, kim khí gần biển cá hội tụ, ngưng kết thành từng thanh kiếm sắc bén, từ bốn phương tám hướng cuồn cuộn chảy đến, dày đặc che khuất cả bầu trời."
+    },
+    {
+      "id": 54,
+      "cn": "万剑归宗，毁天灭地！",
+      "vi": "Vạn Kiếm Quy Tông, hủy thiên diệt địa!"
+    },
+    {
+      "id": 55,
+      "cn": "没有生机的可怕白发男子迈出一步，挡在万剑归宗之前，右手握拳。猛地打出。",
+      "vi": "Tên nam tử tóc trắng đáng sợ không chút sinh cơ bước một bước, chắn trước Vạn Kiếm Quy Tông, nắm chặt quyền tay phải, đột ngột đánh ra."
+    },
+    {
+      "id": 56,
+      "cn": "虚空发出破裂的声音，白发男子拳头前方出现了一点针尖般的“混洞”，无穷无尽的吸力从里面传出。撕扯著大地，撕扯著鱼海，撕扯著铺天盖地而来的长剑，让它们尽数投入其中，方圆之界仿佛化作了虚无，来到了末日！",
+      "vi": "Không gian phát ra tiếng nứt vỡ, phía trước quyền của nam tử tóc trắng xuất hiện một điểm “Hỗn Động” nhỏ như đầu kim, sức hút vô tận từ bên trong truyền ra, xé toạc mặt đất, xé toạc biển cá, xé toạc những thanh trường kiếm phủ trời đất đang ập đến, khiến chúng tất cả đều bị hút vào trong, phạm vi quanh đó dường như hóa thành hư vô, ngày tận thế đã đến!"
+    },
+    {
+      "id": 57,
+      "cn": "孔雀妖王“太离”亦振翅扑向威猛金刚，阻止它拿到枯荣菩提，但四足三臂的怪物挡在了它的身前。",
+      "vi": "Khổng Tước Yêu Vương “Thái Ly” cũng vỗ cánh lao về phía Kim Cang uy mãnh, ngăn cản nó lấy được Khô Vinh Bồ Đề, nhưng con quái vật tứ túc tam ải đã chắn trước mặt nó."
+    },
+    {
+      "id": 58,
+      "cn": "太离仿佛又化作了人形，但孔雀真身依旧。右手抬起，赤黄青白黑五色浮现。尾部羽毛亦流转不休，演绎著五行变化之妙。改变着附近法理。",
+      "vi": "Thái Ly dường như lại hóa thành hình người, nhưng chân thân khổng tước vẫn còn. Tay phải nâng lên, năm màu đỏ, vàng, xanh, trắng, đen hiện ra. Lông đuôi cũng lưu chuyển không ngừng, diễn tả diệu dụng của ngũ hành biến hóa, thay đổi pháp lý gần đó."
+    },
+    {
+      "id": 59,
+      "cn": "右掌落下，黑光一刷，四足三臂的怪物顿时被刷落进尾羽衍化的五道沉重光芒里！",
+      "vi": "Chưởng phải hạ xuống, hắc quang quét một cái, con quái vật tứ túc tam ải lập tức bị quét rơi vào năm đạo quang mang nặng nề do đuôi lông hóa sinh!"
+    },
+    {
+      "id": 60,
+      "cn": "见状，大阿修罗蒙南六臂齐发，刀枪剑珠齐齐打向太离，没有花哨，只有纯粹的毁灭、杀戮和血腥。",
+      "vi": "Thấy vậy, Đại A Tu La Mông Nam sáu cánh tay cùng lúc phát động, đao thương kiếm châu đồng loạt đánh về phía Thái Ly, không chút hoa mỹ, chỉ có sự hủy diệt, sát lục và huyết tinh thuần túy."
+    },
+    {
+      "id": 61,
+      "cn": "与此同时，他六只眼睛喷出黑色火焰，焚烧向太离，凡是触及此火焰者，皆无声无息消失。",
+      "vi": "Cùng lúc đó, sáu con mắt của hắn phun ra ngọn lửa đen kịt, thiêu đốt hướng về phía Thái Ly, bất cứ thứ gì chạm phải ngọn lửa này đều biến mất trong im lặng tuyệt đối."
+    },
+    {
+      "id": 62,
+      "cn": "太离五色神掌展开，时而刷灭火焰，时而刷开长枪，在镇压着四足怪物的同时，居然还能与大阿修罗战得难解难分！",
+      "vi": "Thái Ly triển khai Ngũ Sắc Thần Chưởng, khi thì quét tắt ngọn lửa, khi thì gạt ngang trường thương, vừa trấn áp quái vật bốn chân, lại vừa chiến đấu với Đại A Tu La đến mức khó phân thắng bại!"
+    },
+    {
+      "id": 63,
+      "cn": "不愧为妖王第一！",
+      "vi": "Quả thật xứng danh là số một trong các yêu vương!"
+    },
+    {
+      "id": 64,
+      "cn": "崔清河现出法身，高大庄严，缭绕着紫气，迸发着光芒，脑后有一轮紫色大日悬挂！",
+      "vi": "Tùi Thanh Hà hiện ra Pháp Thân, cao lớn trang nghiêm, quanh thân quấn quýt khí tím, tỏa sáng rực rỡ, phía sau đầu treo một mặt nhật lớn màu tím!"
+    },
+    {
+      "id": 65,
+      "cn": "他挥出长剑，止戈平武，阻挡的火焰平息，剑光平息，吸力亦随之平息。",
+      "vi": "Hắn vung trường kiếm, chỉ ca bình võ, chặn đứng ngọn lửa đang bốc lên, kiếm quang dịu lại, lực hút cũng theo đó mà yên lặng."
+    },
+    {
+      "id": 66,
+      "cn": "长剑斩到了“丈六金刚”身前，逼得他只能暂时放弃“枯荣菩提”，暴喝一声，戒刀竖劈，斩断一切，除魔卫道！",
+      "vi": "Trường kiếm chém đến trước mặt \"Trượng Lục Kim Cang\", ép hắn phải tạm thời buông bỏ \"Cô Vinh Bồ Đề\", quát lớn một tiếng, giới đao vung lên chém dọc, cắt đứt mọi thứ, trừ ma vệ đạo!"
+    },
+    {
+      "id": 67,
+      "cn": "当！剑气刀光相交，满空紫气金芒耀眼。",
+      "vi": "Keng! Kiếm khí và đao quang giao nhau, khắp không trung khí tím và kim quang chói lòa."
+    },
+    {
+      "id": 68,
+      "cn": "突然，一道无形无相剑光不知什么时候飞到了枯荣菩提旁边，将它一卷，就要遁走。",
+      "vi": "Đột nhiên, một đạo kiếm quang vô hình vô tướng không biết từ lúc nào đã bay đến bên cạnh \"Cô Vinh Bồ Đề\", cuốn lấy nó, chuẩn bị đào tẩu."
+    },
+    {
+      "id": 69,
+      "cn": "轰隆！",
+      "vi": "Oanh long!"
+    },
+    {
+      "id": 70,
+      "cn": "青紫色雷光如同巨树，劈向了无形无相剑光，逼得“它”只能一个盘旋躲开。",
+      "vi": "Sấm sét xanh tím như cây cổ thụ khổng lồ, chém xuống đạo kiếm quang vô hình vô tướng, ép \"nó\" phải lách vòng để né tránh."
+    },
+    {
+      "id": 71,
+      "cn": "夔牛妖王单足而立，长出手臂，挥着一把缠绕着雷龙的巨锤，让方圆近千里之地化作了雷霆森林！",
+      "vi": "Khuy Ngưu Yêu Vương đứng bằng một chân, mọc ra cánh tay, vung một cây cự búa quấn quanh rồng sấm, biến vùng đất gần ngàn dặm thành rừng sấm sét!"
+    },
+    {
+      "id": 72,
+      "cn": "这时，半空浮现出一位灰袍尼姑，她面含慈悲，右手提着一根杨柳枝，轻轻挥动，火焰熄灭，雷光消散。",
+      "vi": "Lúc này, trên không trung hiện ra một vị ni cô áo xám, dung mạo từ bi, tay phải cầm một cành dương liễu, nhẹ nhàng vung lên, ngọn lửa tắt ngấm, sấm sét tan biến."
+    },
+    {
+      "id": 73,
+      "cn": "她左手一震，黑白二气喷薄，元磁之力将“枯荣菩提”吸往上方！",
+      "vi": "Tay trái nàng chấn động, nhị khí hắc bạch phun trào, lực nguyên từ hút \"Cô Vinh Bồ Đề\" lên phía trên!"
+    },
+    {
+      "id": 74,
+      "cn": "水月庵当代庵主携神兵前来抢夺！",
+      "vi": "Đương đại Án chủ Thủy Nguyệt Am mang thần binh đến tranh đoạt!"
+    },
+    {
+      "id": 75,
+      "cn": "咯咯，半空突响娇俏笑声，虚空裂开，九品莲台飞出，上方端坐一位女菩萨，花容月貌，肌肤胜雪，似露非露，像要布施众生。",
+      "vi": "Cúc cúc, trên không đột nhiên vang lên tiếng cười kiều mị, hư không nứt toác, Cửu Phẩm Liên Đài bay ra, phía trên ngồi một vị nữ Bồ Tát, hoa dung nguyệt mạo, da dẻ trắng như tuyết, nửa kín nửa hở, như muốn bố thí cho chúng sinh."
+    },
+    {
+      "id": 76,
+      "cn": "她屈指一点，阴阳变化，元磁二极陡换，“枯荣菩提”当即被弹向了她！",
+      "vi": "Nàng cong ngón tay điểm nhẹ, âm dương biến hóa, hai cực nguyên từ đột ngột hoán đổi, Khô Vinh Bồ Đề lập tức bị bắn ngược về phía nàng!"
+    },
+    {
+      "id": 77,
+      "cn": "总纲现世，各方高人手段齐出！",
+      "vi": "Tổng cương hiện thế, các phương cao nhân đồng loạt thi triển thủ đoạn!"
+    },
+    {
+      "id": 78,
+      "cn": "冲和拔出长剑，似要挑向“菩提”，但他背后的空闻却突然出掌，拍向了他的背心！",
+      "vi": "Xung Hòa rút trường kiếm, dường như muốn chọc vào \"Bồ Đề\", nhưng Không Văn phía sau lưng hắn đột nhiên xuất chưởng, vỗ vào lưng hắn!"
+    },
+    {
+      "id": 79,
+      "cn": "出掌之际，空闻气息陡变，现出一尊高大深黑的法身，穿帝袍，戴天冠，气息高渺，气势威严，似乎是天地的主宰者，是生死的掌控者，是仙人和邪魔的共同之皇！",
+      "vi": "Khi xuất chưởng, khí tức của Không Văn đột ngột biến đổi, hiện ra một Pháp Thân cao lớn, màu đen thẫm, mặc đế bào, đội thiên quan, khí tức cao siêu, khí thế uy nghiêm, dường như là chủ tể của trời đất, là người nắm giữ sinh tử, là hoàng đế chung của tiên nhân và tà ma!"
+    },
+    {
+      "id": 80,
+      "cn": "此掌一出，方圆千里顿时有凝固的迹象，只余黑白二色，似乎天地毁灭，时光破碎！",
+      "vi": "Chưởng này vừa xuất ra, phương viên ngàn dặm lập tức có dấu hiệu ngưng đọng, chỉ còn lại hai màu đen trắng, dường như thiên địa hủy diệt, thời gian vỡ vụn!"
+    },
+    {
+      "id": 81,
+      "cn": "上下，古往今来，万物众生，皆属吾臣！",
+      "vi": "Trên dưới, xưa nay, vạn vật chúng sinh, đều thuộc về thần tử của ta!"
+    },
+    {
+      "id": 82,
+      "cn": "吾之一言，生杀予夺，要灭即灭，要生即生！",
+      "vi": "Một lời của ta, sinh sát cho đoạt, muốn diệt liền diệt, muốn sinh liền sinh!"
+    },
+    {
+      "id": 83,
+      "cn": "“魔师”韩广再现江湖！",
+      "vi": "\"Ma Sư\" Hàn Quảng tái xuất giang hồ!"
+    },
+    {
+      "id": 84,
+      "cn": "与此同时，太离背后五根尾羽所化的神光一抖，摔出了四足三臂的怪物，逼退了大阿修罗蒙南，猛地扑向冲和，手掌一按，赤黄青白黑五色流转。",
+      "vi": "Cùng lúc đó, năm chiếc lông đuôi sau lưng Thái Ly hóa thành thần quang khẽ rung lên, hất văng quái vật bốn chân ba tay ra, bức lui Đại A Tu La Mông Nam, rồi mãnh liệt lao về phía Xung Hòa, lòng bàn tay ấn xuống, năm màu đỏ vàng xanh trắng đen luân chuyển không ngừng."
+    },
+    {
+      "id": 85,
+      "cn": "两人配合默契异常，杀局顿显！",
+      "vi": "Hai người phối hợp ăn ý lạ thường, sát cục lập tức hiện ra!"
+    },
+    {
+      "id": 86,
+      "cn": "啪！韩广拍中了冲和，但他的身体却像琉璃般破碎了，而太离的五色神光只刷中了幻影！",
+      "vi": "Bốp! Hàn Quảng đánh trúng Xung Hòa, nhưng thân hình lão lại vỡ tan như lưu ly, còn ngũ sắc thần quang của Thái Ly chỉ quét trúng ảo ảnh!"
+    },
+    {
+      "id": 87,
+      "cn": "不好！韩广心中刚冒出这个念头，就看见不远处冲和凸显，法身呈现。",
+      "vi": "Không ổn! Ý niệm này vừa lóe lên trong lòng Hàn Quảng, liền thấy Xung Hòa hiện thân ở cách đó không xa, Pháp thân hiển lộ."
+    },
+    {
+      "id": 88,
+      "cn": "这是一尊高远超然的道人之相，头戴高冠，面容年轻，仿佛天地之间“有”和“存在”的象征。",
+      "vi": "Đó là một tôn đạo nhân tướng cao xa siêu nhiên, đầu đội cao quan, dung mạo trẻ trung, tựa như biểu tượng của \"có\" và \"tồn tại\" giữa đất trời."
+    },
+    {
+      "id": 89,
+      "cn": "他右手提着一口赤红长剑，左手一推道冠，清气喷出，又化作了三位道人！",
+      "vi": "Tay phải hắn xách một thanh trường kiếm đỏ rực, tay trái khẽ đẩy đạo quan, thanh khí phun trào, lại hóa thành ba vị đạo nhân!"
+    },
+    {
+      "id": 90,
+      "cn": "一位面容古拙，手拿纯白长剑，轻轻一点，毁灭剑气射向韩广。",
+      "vi": "Một vị dung mạo cổ phác, tay cầm trường kiếm trắng tinh, khẽ điểm một cái, hủy diệt kiếm khí bắn thẳng về phía Hàn Quảng."
+    },
+    {
+      "id": 91,
+      "cn": "一位形容苍老，悠然挥出了深黑长剑。",
+      "vi": "Một vị hình dung già nua, ung dung vung ra thanh trường kiếm đen thẫm."
+    },
+    {
+      "id": 92,
+      "cn": "一位外貌清癯，青色宝剑当头劈下。",
+      "vi": "Một vị ngoại mạo thanh tú, thanh bảo kiếm màu xanh chém thẳng xuống đầu."
+    },
+    {
+      "id": 93,
+      "cn": "一气化三清？纯阳宗那门至高绝学？韩广与太离瞬间已被四位道人包围！",
+      "vi": "Nhất Khí Hóa Tam Thanh? Tuyệt học chí cao kia của Thuần Dương Tông? Hàn Quảng cùng Thái Ly trong nháy mắt đã bị bốn vị đạo nhân vây kín!"
+    },
+    {
+      "id": 94,
+      "cn": "冲和本尊提剑刺出，天地变色，青红白黑剑气纵横，事物泯灭，只余黑白，虚空坍塌，复返破灭！",
+      "vi": "Xung Hòa bản tôn cầm kiếm đâm ra, đất trời biến sắc, kiếm khí xanh đỏ trắng đen tung hoành, vạn vật tiêu tan, chỉ còn lại đen trắng, hư không sụp đổ, quay về thời kỳ phá diệt!"
+    },
+    {
+      "id": 95,
+      "cn": "他竟以一己之力布出了诛仙剑阵！",
+      "vi": "Hắn lại có thể dùng sức một mình bày ra Tru Tiên Kiếm Trận!"
+    },
+    {
+      "id": 96,
+      "cn": "这就是冲和之道！(",
+      "vi": "Đây chính là đạo của Xung Hòa!"
+    }
+  ]
+}

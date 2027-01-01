@@ -1,0 +1,25 @@
+{
+  "id": 572,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Câu '暗合天地之数' bị tách thành câu độc lập, gãy mạch văn.",
+      "suggestion": "Nên nối liền: ...đi dọc theo con đường phân chia bởi dải lụa đỏ, thầm hợp với số thiên địa."
+    },
+    "36": {
+      "issue": "Lỗi đánh máy/thiếu từ '尚' (Chuyện của chúng ta Bích Du Cung...)",
+      "suggestion": "Sửa thành: Chuyện của chúng ta chắc Bích Du Cung sẽ không quá coi trọng..."
+    },
+    "66": {
+      "issue": "Dấu câu bị lỗi dấu chấm thay vì dấu phẩy.",
+      "suggestion": "Hắn tiêu sái phiêu dật mà tới, đôi mắt nửa mở nửa khép, khí tức thu liễm, không có chút dị thường nào, tựa như bảo kiếm giấu trong vỏ, nhưng giữa sấm sét, sương mù và sóng biển, hắn dường như mới là nhân vật chính, là trung tâm của vạn vật!"
+    },
+    "67": {
+      "issue": "Dấu câu bị lỗi dấu chấm thay vì dấu phẩy.",
+      "suggestion": "Khí thế này, phong thái này, cảm giác này... Trương Ngọc Tuyền co rút đồng tử, cảm nhận được sự đáng sợ của người tới, đáng sợ hơn chính là, ý hung ác âm u và ác quỷ vô hình xung quanh khiến người ta khó lòng phòng bị!"
+    }
+  }
+}

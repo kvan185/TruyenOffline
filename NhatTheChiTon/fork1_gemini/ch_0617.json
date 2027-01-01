@@ -1,0 +1,21 @@
+{
+  "id": 617,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "17": {
+      "issue": "Dùng từ 'nội tàng dính nhân quả' cấu trúc hơi lủng củng, không mượt tiếng Việt.",
+      "suggestion": "Thấy vậy, Mạnh Kỳ lặng lẽ thở phào nhẹ nhõm, hắn ngầm vận dụng nhân quả để kiềm chế khí cơ của Hoàng Thái Xung."
+    },
+    "66": {
+      "issue": "Sai tên riêng đã khóa trong từ điển: 潜力岛 phải dịch là Tiềm Ly Đảo",
+      "suggestion": "Trở lại sân khách điếm ở Tiềm Ly Đảo, Bách Hoa phu nhân che giấu vẻ kinh ngạc..."
+    },
+    "80": {
+      "issue": "Câu '原本只是跟着你，看你还窥出了什么' dịch 'Vốn dĩ chỉ định đi theo ngươi xem ngươi còn dò ra được điều gì' chưa thoát nghĩa chữ '窥' (dò xét, thám thính) và vế trước hơi lủng củng.",
+      "suggestion": "Vốn dĩ chỉ định đi theo ngươi xem ngươi có dò ra thêm được gì không"
+    }
+  }
+}

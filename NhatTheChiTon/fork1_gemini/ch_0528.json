@@ -1,0 +1,53 @@
+{
+  "id": 528,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Sai nghĩa từ '长足十几丈' (dài mười mấy trượng).",
+      "suggestion": "đổi 'dài tới mười vài thước' thành 'dài tới mười mấy trượng'"
+    },
+    "16": {
+      "issue": "Lỗi ngữ pháp/cấu trúc Hán Việt 'sụp đổ sơn phong'.",
+      "suggestion": "đổi 'hoặc có thể sụp đổ sơn phong' thành 'hoặc có thể làm sụp đổ đỉnh núi'"
+    },
+    "18": {
+      "issue": "Dùng từ 'di truyền' không phù hợp cho truyền thừa võ học/tiên hiệp.",
+      "suggestion": "đổi 'di truyền' thành 'truyền thừa'"
+    },
+    "34": {
+      "issue": "Thiếu động từ trong câu '脚下再次白云' (dưới chân lại [xuất hiện/ngưng tụ] mây trắng).",
+      "suggestion": "đổi 'dưới chân lại hiện ra mây trắng' thành 'dưới chân lại ngưng tụ mây trắng'"
+    },
+    "36": {
+      "issue": "Dùng từ 'di truyền' không phù hợp trong bối cảnh tiên hiệp.",
+      "suggestion": "đổi 'di truyền' thành 'truyền thừa'"
+    },
+    "37": {
+      "issue": "Dùng từ 'tương phùng' sai ngữ cảnh (tương phùng là gặp lại nhau).",
+      "suggestion": "đổi 'tương phùng' thành 'tôn nhau lên' hoặc 'làm tôn lên lẫn nhau'"
+    },
+    "54": {
+      "issue": "Dùng từ 'Sư phụ Tô' không khớp với đại từ '先生' (tiên sinh/tiên sinh Tô) trong bối cảnh này, nhân vật không phải là đệ tử.",
+      "suggestion": "Tiên sinh Tô"
+    },
+    "56": {
+      "issue": "Dùng từ 'di truyền' không chính xác cho ngữ cảnh truyền thừa võ học/pháp môn.",
+      "suggestion": "truyền thừa"
+    },
+    "61": {
+      "issue": "Lỗi dịch cụm từ '人身一天地，身外一天地' và '即是 cảnh nội hiện ngoại' (nội cảnh ngoại hiển).",
+      "suggestion": "\"Người là một tiểu thiên địa, bên ngoài là đại thiên địa... tức là nội cảnh ngoại hiển...\""
+    },
+    "81": {
+      "issue": "Từ 'sột soạt' chưa diễn tả đúng tiếng mưa '哗啦' (ào ào/rào rào).",
+      "suggestion": "Lời vừa dứt, tiếng mưa ào ào vang dội..."
+    },
+    "91": {
+      "issue": "Câu 'vẫn là ngươi đến công ta đi' dịch lậm cấu trúc Hán, nghe cứng nhắc.",
+      "suggestion": "“Chúc Tông giả, chi bằng ngươi ra tay đi!”"
+    }
+  }
+}

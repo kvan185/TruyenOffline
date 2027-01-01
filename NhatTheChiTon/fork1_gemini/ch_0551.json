@@ -1,0 +1,21 @@
+{
+  "id": 551,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi ngữ pháp 'từ' thành 'thành phần', cấu trúc câu tiếng Việt bị gượng.",
+      "suggestion": "khiến Mạnh Kỳ có cảm giác như mình đang bước vào một chiến trường cổ đại nào đó, lại còn là chiến trường chưa từng được thu dọn hài cốt."
+    },
+    "8": {
+      "issue": "Dùng sai đại từ (Hắn chỉ xác sống/thi thể), chấm sai dấu giữa câu.",
+      "suggestion": "Nó mặc áo cà sa trăm mảnh, đỉnh đầu không tóc, khuôn mặt và thân thể có nhiều chỗ thối rữa, sâu đến tận xương, chảy ra mủ vàng, vô cùng ghê tởm; trong tay cầm một vật, chính là chân trái của chính nó, gốc chân máu thịt bầy nhầy, dường như bị xé đứt trực tiếp, rồi nhét vào bên miệng, duy trì tư thế gặm nhấm."
+    },
+    "30": {
+      "issue": "Lỗi chính tả 'hướng' hoặc 'thừa' từ, '深处' dịch sai thành 'sâu'.",
+      "suggestion": "Vương Tư Viễn vươn tay phải ra, nhẹ nhàng vuốt ve tám chữ này:"
+    }
+  }
+}

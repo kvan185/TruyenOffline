@@ -1,0 +1,29 @@
+{
+  "id": 553,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Dịch sai cụm từ '瞒天过海' thành 'qua mặt trời biển'.",
+      "suggestion": "Đổi 'qua mặt trời biển' thành 'qua mặt trời biển' hoặc 'qua mặt giấu trời' / 'che trời vượt biển'."
+    },
+    "20": {
+      "issue": "Cụm 'hài nhanh' dùng từ chưa thuần Việt và tối nghĩa cho dịch võ hiệp.",
+      "suggestion": "Đổi 'hài nhanh' thành 'hài tốc hành' hoặc 'nhanh nhẹn'."
+    },
+    "26": {
+      "issue": "Dùng 'nhãn trận' không đồng nhất với câu 15 dùng 'mắt trận'.",
+      "suggestion": "Đổi 'nhãn trận' thành 'mắt trận'."
+    },
+    "27": {
+      "issue": "Dùng 'nhãn trận' không đồng nhất với câu 15 dùng 'mắt trận'.",
+      "suggestion": "Đổi 'nhãn trận' thành 'mắt trận'."
+    },
+    "80": {
+      "issue": "Từ '未' trong '没有丢失' ở đây mang nghĩa là 'bị' hoặc 'bị mất đi' trong ngữ cảnh đặt câu hỏi, dịch 'chưa hề thất lạc' làm lệch ý 'tại sao vẫn còn nguyên vẹn/chưa bị mất'.",
+      "suggestion": "Vì sao chân ý ngoài cửa vẫn chưa bị mất đi?"
+    }
+  }
+}

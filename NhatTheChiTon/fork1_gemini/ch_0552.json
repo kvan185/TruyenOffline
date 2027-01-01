@@ -1,0 +1,25 @@
+{
+  "id": 552,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Câu dịch bị cụt lủn ở cuối câu.",
+      "suggestion": "Tôi vẫn chưa đoạn tuyệt lục căn, thường có đủ loại..."
+    },
+    "26": {
+      "issue": "Dùng từ 'lòng phân biệt phải trái' chưa sát nghĩa với '明辨是非之心' (lòng phân biệt rõ phải trái / lòng minh bạch thị phi).",
+      "suggestion": "lòng ích kỷ có, tình cảm cũng có, nhưng lòng minh bạch thị phi càng có hơn!"
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "69": {
+      "issue": "Dịch nhầm \"神秘佛陀\" (Thần bí Phật Đà) thành Bồ Tát.",
+      "suggestion": "Đổi thành Phật Đà thần bí hoặc vị Phật thần bí."
+    }
+  }
+}

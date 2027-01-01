@@ -1,0 +1,29 @@
+{
+  "id": 595,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi lậm cấu trúc Hán và lộn xộn từ vựng đoạn 'Thượng hiền dụng năng cùng tiết dụng tiết táng tạm thời chỉ liên quan đến Trần Vương và phạm vi người nhỏ'; Dịch sai cụm '关津之税' thành 'thuế quan tân'",
+      "suggestion": "thuế quan ải"
+    },
+    "21": {
+      "issue": "Dịch sai cụm '关津之税' thành 'thuế quan tân'",
+      "suggestion": "thuế quan ải"
+    },
+    "24": {
+      "issue": "Câu văn Việt không tự nhiên 'Đây cũng không mất là một cách'",
+      "suggestion": "Đây cũng không失为 (coi như) là một cách"
+    },
+    "46": {
+      "issue": "Cụm từ 'phát nạn' là dịch sát từ '发难' (phát nan), trong văn cảnh võ hiệp tiếng Việt nghĩa là nổi dậy, gây khó dễ, ra tay gây sự.",
+      "suggestion": "gặp cường giả Ngoại Cảnh hoặc quân đội có trận đồ cưỡng ép thu thuế quan liền có thể trực tiếp phát khó"
+    },
+    "59": {
+      "issue": "Từ '碎碎念著' có chữ '著' (chữ Hán), bị lọt ký tự tiếng Trung vào bản dịch tiếng Việt.",
+      "suggestion": "Mạnh Kỳ lẩm bẩm trong lòng"
+    }
+  }
+}

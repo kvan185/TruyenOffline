@@ -1,0 +1,25 @@
+{
+  "id": 581,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "27": {
+      "issue": "Lỗi chính tả dấu tiếng Việt (寬慰著 ->寬慰著)",
+      "suggestion": "Đổi '宽慰著' thành 'cố gắng an ủi bản thân' hoặc sửa lỗi gõ '宽慰著' (宽慰着 ->宽慰着)"
+    },
+    "34": {
+      "issue": "Lỗi chính tả dấu tiếng Việt (握著 -> 握著)",
+      "suggestion": "Sửa lại thành 'cầm'"
+    },
+    "42": {
+      "issue": "Dùng 'bản thân ông dựa lưng vào Chân Võ Phái' hơi lậm văn phong hiện đại/cấu trúc dịch.",
+      "suggestion": "Nếu đổi lại là người khác, trong vòng hơn một tháng ngắn ngủi thật khó mà làm được, nhưng ông dựa vào Chân Võ Phái đằng sau, cũng không phải là không có khả năng!"
+    },
+    "55": {
+      "issue": "Cụm 'Nhìn việc xây dựng mộ thất của chính mình' chưa mượt và thoát ý.",
+      "suggestion": "Lão nhân gầy gò đang nhìn công trình mộ thất của chính mình được xây dựng, bóp nát Thái Dương Thần Thạch trong bàn tay còn lại."
+    }
+  }
+}

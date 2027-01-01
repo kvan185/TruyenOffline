@@ -1,0 +1,37 @@
+{
+  "id": 554,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "25": {
+      "issue": "Đại từ nhảy ngôi từ 'y' sang 'hắn' không thống nhất trong ngữ cảnh.",
+      "suggestion": "Đổi 'y mới thở phào nhẹ nhõm' thành 'hắn mới thở phào nhẹ nhõm'."
+    },
+    "31": {
+      "issue": "Lỗi đánh máy 'liền cùng' thành 'liền đồng' hoặc sai chính tả 'liên đồng'.",
+      "suggestion": "Sửa 'hai tay liên đồng' thành 'hai tay liên động'."
+    },
+    "58": {
+      "issue": "Cụm từ 'Bát Cửu liên quan' hoặc 'Bát Cửu liên quan kiến thức' dịch thoát ý nhưng hơi lỏng lẻo so với nguyên tác '八九相关知识' (kiến thức liên quan đến Bát Cửu [Huyền Công]).",
+      "suggestion": "kiến thức liên quan đến Bát Cửu"
+    },
+    "61": {
+      "issue": "Từ 'ho sặc sụa' diễn đạt chưa mượt bằng 'ho dữ dội' ở câu 43 cùng ngữ cảnh.",
+      "suggestion": "ho dữ dội"
+    },
+    "81": {
+      "issue": "Câu gốc '阴森死寂之意如同死寂' có sự lặp từ '死寂' (bản dịch dùng 'chết chóc... tịch diệt' nhưng vế trước 'ý vị âm u chết chóc tựa như tịch diệt' nghe hơi lủng củng và sát nghĩa cứng).",
+      "suggestion": "Trong một tòa cổ mộ, ý tứ âm u tử khí nồng đậm như muốn tịch diệt vạn vật."
+    },
+    "83": {
+      "issue": "Cụm từ 'quấn quýt huyết hoàng tử vụ' nghe kỳ lạ, 'tử vụ' dịch từ 死雾 (tử vụ = sương mù chết chóc), 'quấn quýt' không hợp với sương mù bao quanh.",
+      "suggestion": "Lúc này, nam tử quanh thân lượn lờ huyết hoàng tử vụ bước vào trong, cung kính nói:"
+    },
+    "87": {
+      "issue": "Cụm từ 'quấn quýt huyết hoàng vụ' lặp lại lỗi từ kháp trước.",
+      "suggestion": "Nam tử quấn lấy huyết hoàng tử vụ cười lạnh nói:"
+    }
+  }
+}

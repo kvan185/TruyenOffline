@@ -1,0 +1,25 @@
+{
+  "id": 616,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "38": {
+      "issue": "Câu văn bị ngắt cụt gâу cụt lủn ở vế cuối: 'Tập trung cao độ, không hề tiến lại gần quan tài. Khiến người trong linh đường đều thầm khen...'",
+      "suggestion": "Tập trung cao độ nhưng không hề tiến lại gần quan tài, khiến người trong linh đường đều thầm khen..."
+    },
+    "47": {
+      "issue": "Dịch chưa thoát nghĩa của cụm '死因亡果' (nhân quả của việc chết / tử nhân vong quả)",
+      "suggestion": "Nhìn hai chữ “tử nhân, vong quả”"
+    },
+    "55": {
+      "issue": "Thiếu giới từ 'cùng với' lủng củng, 'Vạn Thủ' là ai hoặc lọt tên người?",
+      "suggestion": "...không nói thêm gì nữa, cùng Vạn Thủ điếu tang xong, chậm rãi lui khỏi linh đường."
+    },
+    "63": {
+      "issue": "Tóc vàng khác với tóc bạc (头发泛黄 = tóc ngả vàng / hơi vàng)",
+      "suggestion": "Chốc lát sau, Hà Cửu cùng một lão giả tóc ngả vàng, và Hà Tu với vẻ mặt lạnh lùng dị thường..."
+    }
+  }
+}

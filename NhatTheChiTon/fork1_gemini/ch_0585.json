@@ -1,0 +1,33 @@
+{
+  "id": 585,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "31": {
+      "issue": "Từ 'Đắc Hoán Phổ' dịch chưa thoát nghĩa của '兑换谱' (Đoái Hoán Phổ - Sổ đổi vật phẩm / Danh mục đổi thưởng trong Lục Đạo).",
+      "suggestion": "Sửa thành “danh mục đổi thưởng” hoặc “đồ hình luyện chế thần binh trong lục đạo”."
+    },
+    "35": {
+      "issue": "Tên riêng 'Bích Huyên Nguyên Quân' dịch sai so với từ điển 'Bích Xa Nguyên Quân', và 'Xà Vương' không khớp với bản gốc '孔雀妖王' (Khổng Tước Yêu Vương).",
+      "suggestion": "Đổi thành “Bích Xa Nguyên Quân” và “Khổng Tước Yêu Vương”."
+    },
+    "37": {
+      "issue": "Cụm từ 'ngôn vô ngã thủ' bị lậm cấu trúc Hán Việt, không mượt trong ngữ cảnh tiếng Việt.",
+      "suggestion": "Sửa thành “giữ kín như bưng” hoặc “giữ miệng rất kín”."
+    },
+    "51": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "80": {
+      "issue": "Cụm 'trở về thế giới bản thân sẽ không còn bị hạn chế khoảng cách thời gian' dịch chưa thoát ý và hơi gượng so với bản gốc '不再没有间隔' (không còn cách quãng/khoảng thời gian chờ).",
+      "suggestion": "Việc quay về thế giới của mình sẽ không còn bị giới hạn thời gian cách quãng."
+    },
+    "84": {
+      "issue": "Đoạn quảng cáo rác từ convert giữ nguyên tiếng nước ngoài và lủng củng.",
+      "suggestion": "Loại bỏ hoặc dịch thoáng phần quảng cáo trong ngoặc."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 586,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Dịch cụm từ '天梯' thành 'Thiên Ladder' là lỗi trộn lẫn tiếng Anh và Hán Việt.",
+      "suggestion": "Đổi 'Thiên Ladder' thành 'Thiên Tiệm' hoặc 'thang trời'."
+    },
+    "21": {
+      "issue": "Dịch sai từ '天梯圆满' thành 'Thiên Ladder viên mãn'.",
+      "suggestion": "Đổi thành 'Thiên Tiệm viên mãn' hoặc 'bậc thang trời viên mãn'."
+    },
+    "26": {
+      "issue": "Dịch cụm từ '天梯' thành 'Thiên Ladder'.",
+      "suggestion": "Đổi 'Thiên Ladder' thành 'Thiên Tiệm'."
+    },
+    "64": {
+      "issue": "Lỗi trật tự từ: 'rời đi cưỡng ép' nghe rất kỳ quái, đúng nghĩa là 'cưỡng ép rời đi' hoặc 'rời đi trong trường hợp bất đắc dĩ'.",
+      "suggestion": "Nếu mọi người có nhiều Thiện Công như vậy, chi bằng mỗi người giữ lại hai ngàn năm trăm làm chuẩn bị cho việc cưỡng ép rời đi, số còn lại gom chung lại, thống nhất đổi đồ."
+    },
+    "72": {
+      "issue": "Dịch sai từ '失魂落魄' (thất hồn lạc phách -> mất hồn mất vía/mất tinh thần). Dịch thành 'hồn phi phách tán' là quá nặng, giống như chết đi rồi.",
+      "suggestion": "Lạc Hồn Chung (phỏng chế), bí bảo cấp Bảo Binh, chuông này vang lên, người dưới Tông Sư sẽ mất hồn mất vía, Tông Sư cũng bị choáng váng, dùng được một lần, người đạt Cửu Khiếu dốc toàn lực có thể thúc đẩy, giá trị sáu ngàn chín trăm Thiện Công."
+    }
+  }
+}

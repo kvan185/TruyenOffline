@@ -1,0 +1,33 @@
+{
+  "id": 579,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "14": {
+      "issue": "Cụm từ 'ngập tràn quáຄhứ' do dịch máy từ '淹没了过去' là sai nghĩa ngữ cảnh (quá khứ ở đây là bổ nghĩa cho hướng chuyển động).",
+      "suggestion": "với tư thế như mưa trút nước đổ ập tới!"
+    },
+    "20": {
+      "issue": "Dùng từ 'kém một tấc' không mượt bằng 'sai một ly' đã dùng ở các câu trước.",
+      "suggestion": "khiến chưởng đao vẫn sai một ly"
+    },
+    "31": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "82": {
+      "issue": "Dịch '有所了然' thành 'đã sớm hiểu rõ đôi phần' là thêm thắt từ ngữ không sát nghĩa gốc ('đã hiểu thấu' hoặc 'đã rõ ràng').",
+      "suggestion": "e là đã rõ rồi!"
+    },
+    "86": {
+      "issue": "Dịch '闲聊之心大盛' thành 'lòng hiếu kỳ dâng cao' là sai nghĩa (闲聊 là trò chuyện, phiếm, chứ không phải hiếu kỳ).",
+      "suggestion": "thế là hứng trò chuyện dâng cao"
+    },
+    "88": {
+      "issue": "Dịch '引领自己等人的前辈' thành 'vị tiền bối đã dẫn dắt bọn họ năm xưa' bị thêm từ 'năm xưa' (từ 自身等人 chỉ nhóm người mình, không có ý chỉ thời gian xa xôi trong quá khứ).",
+      "suggestion": "vị tiền bối đã dẫn dắt bọn họ"
+    }
+  }
+}

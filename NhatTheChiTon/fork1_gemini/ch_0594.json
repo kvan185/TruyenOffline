@@ -1,0 +1,25 @@
+{
+  "id": 594,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "53": {
+      "issue": "Lỗi ngữ pháp: 'vào đại vương' thay vì 'với đại vương'",
+      "suggestion": "Thuế quan ải phần lớn là do đất phong tự ý thiết lập, rơi vào tay quý tộc, vốn chẳng liên quan gì đến Đại vương, nếu có thể bãi bỏ toàn bộ thuế quan ải..."
+    },
+    "71": {
+      "issue": "Dịch sai nghĩa câu '固我所愿，不敢请尔'",
+      "suggestion": "\"Đó là điều ta hằng mong ước, chỉ sợ không dám thỉnh cầu mà thôi!\""
+    },
+    "83": {
+      "issue": "Cụm 'ngươi chết thì là ta vong' lậm cấu trúc Hán, văn phong chưa thuần Việt.",
+      "suggestion": "ngươi chết ta sống"
+    },
+    "84": {
+      "issue": "Dư dấu ngoặc đơn mở ( ở cuối câu.",
+      "suggestion": "Xóa dấu ( thừa ở cuối câu."
+    }
+  }
+}

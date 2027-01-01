@@ -1,0 +1,93 @@
+{
+  "id": 542,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 104,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "1": {
+      "issue": "Giữ nguyên nguyên âm tiếng Trung 'sở hướng bì my'",
+      "suggestion": "sở hướng bễ mễ"
+    },
+    "2": {
+      "issue": "Dùng 'Ly Lưu' thay vì 'Lưu Ly' cho từ 琉璃",
+      "suggestion": "Lưu Ly"
+    },
+    "3": {
+      "issue": "Dùng 'vi bất cập đạo' là từ Hán Việt khó hiểu cho 'rất nhỏ không đáng kể'",
+      "suggestion": "không đáng kể"
+    },
+    "6": {
+      "issue": "Dùng 'mở toát' và 'khiếu huyệt' cứng nhắc",
+      "suggestion": "mở hết các huyệt khiếu toàn thân"
+    },
+    "15": {
+      "issue": "Lỗi chính tả 'tà tuỷ'",
+      "suggestion": "tà tuế"
+    },
+    "20": {
+      "issue": "Dùng 'Dao quang' thay vì 'Đao quang', 'vô tri vô giác' sai nghĩa với '无牵无挂' (vô牵无挂: không vướng bận)",
+      "suggestion": "Đao quang sáng ngời, lại vung ra, không vướng bận"
+    },
+    "22": {
+      "issue": "Dùng 'phách Mạnh Kỳ' sai ngữ pháp",
+      "suggestion": "chém cho Mạnh Kỳ"
+    },
+    "23": {
+      "issue": "Dùng 'thò khí khai thanh' là dịch máy sai",
+      "suggestion": "hét lớn một tiếng"
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'đắc thế bất nhơn'",
+      "suggestion": "đắc thế không tha"
+    },
+    "35": {
+      "issue": "Lỗi chính tả 'khinh dẫn' và 'phong nhậm'",
+      "suggestion": "Khí cơ牽引 (kéo theo), trên lưỡi đao"
+    },
+    "46": {
+      "issue": "Dịch sai cụm từ '居高临下' (cư cao lâm hạ) thành 'cao thủ lâm hạ'.",
+      "suggestion": "Thay 'cao thủ lâm hạ' thành 'đứng cao nhìn xuống' hoặc 'chiếm thế cao nhìn xuống'."
+    },
+    "53": {
+      "issue": "Tên nhân vật '魏高' ở đây được dịch là 'Uý Cao', nhưng ở câu 77 lại dịch là 'Ngụy Cao', cần thống nhất.",
+      "suggestion": "Đổi 'Uý Cao' thành 'Ngụy Cao'."
+    },
+    "54": {
+      "issue": "Lỗi chính tả dấu chấm thành dấu phẩy trong cụm 'Đại nhật chi uyển. Hoại thiên diệt địa!', và chữ 'uyển' sai nghĩa với '陨' (vẫn/rơi).",
+      "suggestion": "Sửa thành 'Đại nhật chi vẫn, huỷ thiên diệt địa!'"
+    },
+    "60": {
+      "issue": "Dùng từ 'trượng đao' thay vì 'giới đao' đã dùng xuyên suốt từ đầu.",
+      "suggestion": "Sửa 'trượng đao' thành 'giới đao'."
+    },
+    "62": {
+      "issue": "Dịch nhầm '日陨' (Nhật Vẫn) thành 'Nhật Ván'.",
+      "suggestion": "Sửa 'Nhật Ván' thành 'Nhật Vẫn'."
+    },
+    "71": {
+      "issue": "Dùng từ 'miệng còn nợ đòn' mang văn phong hiện đại/meme, không phù hợp với văn phong võ hiệp.",
+      "suggestion": "Sửa thành 'miệng tiện truyền âm một câu' hoặc 'còn không quên truyền âm một câu'."
+    },
+    "84": {
+      "issue": "Câu gốc '对自己身上这根似重视非重视了' có nghĩa là đối với khúc xương trên người mình có thái độ nửa coi trọng nửa hờ hững. Bản dịch 'đối với khúc cốt trên người hắn lại có thái độ coi trọng mà cũng không coi trọng' chưa thực sự mượt mà.",
+      "suggestion": "lại có thái độ nửa coi trọng nửa hờ hững với khúc cốt trên người hắn."
+    },
+    "89": {
+      "issue": "Câu '迟恐生变' dịch thành 'Sinh biến ư' không chính xác, nguyên nghĩa là 'chậm trễ sợ sẽ sinh biến'.",
+      "suggestion": "“Chậm trễ sợ sẽ sinh biến”!"
+    },
+    "91": {
+      "issue": "Cụm '郑重精神' ở đây có nghĩa là thu liễm tâm thần, nghiêm túc tập trung, dịch là 'chỉnh đốn tinh thần' nghe hơi cứng.",
+      "suggestion": "thu liễm tâm thần"
+    },
+    "102": {
+      "issue": "Cụm '鱼海贪汗一线' (đường tuyến Ngư Hải Hãn Quốc / tuyến đường Ngư Hải - Hãn Quốc) bị dịch thành 'Trong biển cá, chỉ có một dòng', sai hoàn toàn nghĩa.",
+      "suggestion": "Tuyến đường Ngư Hải - Hãn Quốc"
+    },
+    "103": {
+      "issue": "Dấu ngoặc đơn thừa ở cuối câu dịch.",
+      "suggestion": "Đây là giới thiệu riêng cho Mạnh Kỳ."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 593,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "20": {
+      "issue": "Dịch nhầm tên nhân vật Điền Giản thành Điền Kiệm.",
+      "suggestion": "Điền Giản"
+    },
+    "26": {
+      "issue": "Dịch nhầm tên nhân vật Điền Giản thành Điền Kiệm.",
+      "suggestion": "Điền Giản"
+    },
+    "27": {
+      "issue": "Dịch nhầm tên nhân vật Điền Giản thành Điền Kiệm.",
+      "suggestion": "Điền Giản"
+    },
+    "30": {
+      "issue": "Để sót tiếng Trung chưa dịch hoặc convert dạng 'Khiên kim thiên hạ vô nghĩa chiến!'.",
+      "suggestion": "\"Chiến tranh không có nghĩa lý ư? Thiên hạ ngày nay không có chiến tranh nào là có nghĩa cả!\""
+    },
+    "34": {
+      "issue": "Dùng từ Hán Việt thô và cấu trúc lủng củng ở 'thuyết khổ đại hội', 'thích đắc kỳ phản', 'Phi Công'.",
+      "suggestion": "Nàng không chủ trì đại hội kể khổ, cũng không giảng về thần phật tiên thánh, vương hầu tướng tướng thà có giống loài sao, chỉ là trong lời lẽ mang theo vài ý tứ nhằm tránh khoét sâu mâu thuẫn với tầng lớp quý tộc trước khi đại nghiệp thành công. Còn ý định tiêu diệt các nước, thống nhất thiên hạ, đem lại thái bình cho bách tính thì tuyệt đối không thể nói ra. Trần quốc chỉ là một nước nhỏ, căn bản không có dã tâm ấy, nói ra chỉ phản tác dụng, cứ dùng tinh thần 'Phi công' đơn thuần là đủ."
+    },
+    "35": {
+      "issue": "Lạm dụng từ Hán Việt và cấu trúc cứng nhắc: 'trực cầu kiến', 'Bác Lạc Quân', 'đánh phát', 'tiêu phí thời gian'.",
+      "suggestion": "Trong hơn một tháng qua, bọn họ không trực tiếp cầu kiến Trần vương. Dù sao ông ta cũng chẳng phải vị quân chủ 'chiêu hiền đãi sĩ' gì, với thân phận vô danh tiểu tốt, khả năng bị đuổi thẳng cổ là rất cao. Thế nên, họ đành tốn thời gian chuyên tâm giảng học, mở rộng thanh thế và tạo dựng danh vọng, vừa có thể củng cố thực lực, vừa khiến Trần vương phải chủ động triệu kiến."
+    },
+    "36": {
+      "issue": "Lọt cụm từ Hán Việt thô: 'xuất kỳ tốt', 'vô nhân vấn tân', 'bàng thính', 'giao khẩu tán thán', 'khâm phục bất dĩ'.",
+      "suggestion": "Hiệu quả mang lại cũng vô cùng tốt đẹp. Nhờ sự tuyên truyền và nỗ lực của Triệu Bách cùng mọi người, buổi giảng học từ chỗ chẳng ai ngó ngàng nay không chỉ có bình dân bách tính đến nghe, mà ngay cả các đại phu, sĩ tử có học thức cũng tới dự thính, liên tục khen ngợi và vô cùng khâm phục."
+    },
+    "38": {
+      "issue": "Cấu trúc 'một vị vị thính giả', 'cung thủ tương tống' lậm văn phong convert.",
+      "suggestion": "Thấy Nguyễn Ngọc Thư kết thúc buổi giảng, từng thính giả vội vã đứng dậy, chắp tay tiễn biệt, ánh mắt ngập tràn vẻ ngưỡng mộ, thái độ vô cùng cung kính."
+    },
+    "53": {
+      "issue": "Lỗi chính tả từ '打开离去'",
+      "suggestion": "Đổi 'mở' thành 'quay' cho hợp ngữ cảnh: Điền Giản xoay người rời đi."
+    }
+  }
+}

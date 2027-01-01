@@ -1,0 +1,41 @@
+{
+  "id": 605,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'tê liệt' (麻木) ở đây dùng chưa tự nhiên trong văn phong võ hiệp, nên dịch là 'tê dại' hoặc 'chai lì'.",
+      "suggestion": "Về sau phát hiện trong nhà họ còn có những thành viên tên là Vô Tri, Chư Nhi, hắn dần dần cũng thành chai lì, tuy rằng Tề Hoàn Công của thế giới Phong Thần tên là gì thì Mạnh Kỳ không biết, nhưng khi thấy người 'họ Khương, thị Lữ, tên Tiểu Bạch' xuất hiện trước mặt, hắn luôn đoán già đoán non như vậy!"
+    },
+    "14": {
+      "issue": "Cụm từ 'lải nhải' (唠叨) không hợp với phong thái của một vị tiền bối bậc thầy, nên dịch là 'cảm thán' hoặc 'lầm bầm'.",
+      "suggestion": "Nhắc đến việc này, Tề Hoàn Công có chút cảm thán, cũng không lo lắng Mạnh Kỳ chưa đạt đến tầng thứ Pháp Thân sẽ dựa vào đó mà tìm được Ngọc Hư Cung, nhanh chân đến trước."
+    },
+    "26": {
+      "issue": "Từ 'chỉu chỉu' hoặc 'chỉ là vài câu' chính xác hơn là 'vài câu chữ', 'chỉ định một cụm từ'. Hán việt là 'chỉ ngôn từ tổ' (只言词组), dịch là 'vài câu ngắn ngủi'.",
+      "suggestion": "Bởi vì trước khi biến mất, họ đều từng để lại vài câu ngắn ngủi, ý nghĩa quy kết lại chỉ có một: 'Quy khứ!'"
+    },
+    "30": {
+      "issue": "Từ 'chất vấn' mang sắc thái điều tra căng thẳng, trong ngữ cảnh này Mạnh Kỳ chỉ đang 'hỏi tiếp'.",
+      "suggestion": "Mạnh Kỳ thầm ghi nhớ chuyện này, tiếp tục hỏi, còn Tề Hoàn Công thì muốn nói thì không giấu, không muốn nói thì không hở một giọt, khiến Mạnh Kỳ vô cùng bực bội, đến cuối cùng, đành phải thỉnh giáo về nội dung của Nguyên Thủy Kim Chương, ví dụ như Ngọc Hư Thần Toán."
+    },
+    "32": {
+      "issue": "Từ 'Mạt giả' sai chính tả so với ngữ cảnh Mặc gia (墨者 - Mặc giả / người theo tư tưởng Mặc gia).",
+      "suggestion": "Thấy bên kia việc sắp xếp cho các Mặc giả đã gần xong, Mạnh Kỳ lập tức cười nói: “Sư thúc, không biết có thể để các Mặc giả trốn sang nước Tề được không?”"
+    },
+    "35": {
+      "issue": "Lỗi chính tả 'Mạt giả'.",
+      "suggestion": "Mạnh Kỳ tạ ơn sư thúc, bước sang phía Giang Chỉ Vi và những người khác, thần sắc trang nghiêm nói với các vị Mặc giả:"
+    },
+    "45": {
+      "issue": "Tên riêng Tề Hoàn公 bị gõ nhầm chữ Hoàn thành恒 trong bản dịch.",
+      "suggestion": "Sửa thành Tề Hoàn Công."
+    },
+    "58": {
+      "issue": "Từ 'đi dạo' không phù hợp với ngữ cảnh 'đi thong thả suy ngẫm' của nhân vật quyền lực.",
+      "suggestion": "Sửa thành 'chắp tay bước qua bước lại' hoặc 'chắp tay đi bách bộ'."
+    }
+  }
+}

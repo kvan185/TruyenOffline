@@ -1,0 +1,53 @@
+{
+  "id": 588,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "9": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Cụm 'thượng bỉnh thiên chí' giữ nguyên cấu trúc Hán Việt đọc hơi cứng và khó hiểu trong văn cảnh tiếng Việt.",
+      "suggestion": "Vâng theo ý trời, quỷ thần giám sát"
+    },
+    "37": {
+      "issue": "Câu 'tuy nhiên điều Mạnh Kỳ không biết là ý tứ phát dương của hắn' dịch từ '发祥之意' chưa thoát nghĩa và lậm văn phong convert.",
+      "suggestion": "ý tưởng khởi nguồn của hắn"
+    },
+    "44": {
+      "issue": "Dịch chưa thoát ý, lậm từ Hán Việt 'ưu quốc ưu dân'",
+      "suggestion": "Hắn thoáng có lòng lo nước thương dân."
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'kiêm ái', đoạn sau dịch là 'kiêm ái' nhưng đây là bản lặp ý. Cụm 'lấy gian lận ngu' chưa mượt",
+      "suggestion": "lấy khôn lỏi lừa dối kẻ khờ"
+    },
+    "48": {
+      "issue": "Câu VI bị lặp nội dung với câu 52, dịch sai lệch nguyên tác đoạn 'Không khí...'",
+      "suggestion": "Những lời bàn suông tuy có thể khiến người ta thấy kiến thức uyên bác, khơi gợi tư duy, nhưng muốn đi vào lòng người thì không thể chỉ dựa vào đó!"
+    },
+    "53": {
+      "issue": "Dịch đảo ngược trật tự tên và danh hiệu",
+      "suggestion": "Ta là người nước Ngô, Vương Khởi"
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'iên' thành 'i' trong 'i.x.l'",
+      "suggestion": "lợi ích cá nhân"
+    },
+    "60": {
+      "issue": "Dịch sót nghĩa chữ '贵族以下' (từ tầng lớp quý tộc trở xuống)",
+      "suggestion": "Thảo nào Mặc gia có thể trở thành hiển学, lòng người từ giai tầng quý tộc trở xuống đều hướng về đó..."
+    },
+    "68": {
+      "issue": "Dịch sai thành ngữ '虚与委蛇' (đóng kịch, ứng phó qua loa)",
+      "suggestion": "chỉ cần họ có thể khéo léo ứng phó"
+    },
+    "71": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=94, vi=84)",
+      "suggestion": ""
+    }
+  }
+}

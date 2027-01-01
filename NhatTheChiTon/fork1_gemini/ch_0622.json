@@ -1,0 +1,45 @@
+{
+  "id": 622,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Câu dịch bị đảo lộn cấu trúc và thiếu chủ ngữ, 'giới tử hoàn của Ô Hoành Kiếm trực tiếp ném vào trong ma tướng' là sai logic (phải là vật phẩm trong giới tử hoàn bị ném vào).",
+      "suggestion": "Cùng lúc đó, giới tử hoàn của Ô Hoành Kiếm trực tiếp ném vào trong ma tướng -> Cùng lúc đó, những vật trong giới tử hoàn của Ô Hoành Kiếm trực tiếp ném thẳng vào ma tướng"
+    },
+    "5": {
+      "issue": "Lỗi đánh máy từ 'mảnh' thành 'mạnh' (một thô một mảnh).",
+      "suggestion": "một thô một mảnh -> một thô một mảnh"
+    },
+    "18": {
+      "issue": "Cụm 'đen kịt rơi rụng' diễn đạt chưa thoát ý của '魔气已然炸开，漆黑掉落' (ma khí nổ tung, màu đen rơi rụng/rơi lả tả).",
+      "suggestion": "nhưng ma khí đã nổ tung, đen kịt rơi rụng -> nhưng ma khí đã nổ tung, sắc đen rơi lả tả"
+    },
+    "20": {
+      "issue": "Lỗi trật tự từ: 'Thanh tử ma tướng vỡ nát đầu' nghe lủng củng.",
+      "suggestion": "Thanh tử ma tướng vỡ nát đầu, tựa như dưa hấu rơi từ trên cao xuống. -> Đầu ma tướng xanh tím vỡ nát, tựa như dưa hấu rơi từ trên cao xuống."
+    },
+    "27": {
+      "issue": "Cụm 'Tay trái Mạnh Kỳ đánh ra cực kỳ trầm trọng' lậm cấu trúc và chưa mượt.",
+      "suggestion": "Tay trái Mạnh Kỳ đánh ra cực kỳ trầm trọng -> Tay trái Mạnh Kỳ tung chưởng nặng như ngàn cân"
+    },
+    "38": {
+      "issue": "Lỗi thừa từ và cấu trúc lủng củng ở cuối câu: 'thi triển phong cấm thuật bao bọc lại, rồi thu vào Giới Tử Hoàn'.",
+      "suggestion": "thi triển phong cấm thuật bao bọc lại, rồi thu vào Giới Tử Hoàn -> thi triển thuật phong cấm phong ấn lại, rồi cất vào giới tử hoàn"
+    },
+    "65": {
+      "issue": "Dịch Lam Huyết Nhân thay vì người Máu Xanh để thống nhất với thuật ngữ trước đó",
+      "suggestion": "Chuyện người Máu Xanh, các ngươi đều có hiềm nghi."
+    },
+    "71": {
+      "issue": "Nhân vật Hà Hưu lọt vào bản dịch (có thể do lỗi convert tên), cần kiểm tra lại tên tiếng Trung",
+      "suggestion": "..."
+    },
+    "80": {
+      "issue": "Cụm 'lấy Hà Hưu và Hà Cửu làm đầu' lậm cấu trúc Hán ngữ, nghe cứng nhắc.",
+      "suggestion": "Do Hà Hưu và Hà Cửu dẫn đầu"
+    }
+  }
+}

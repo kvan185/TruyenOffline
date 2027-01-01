@@ -1,0 +1,29 @@
+{
+  "id": 589,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "12": {
+      "issue": "Thiếu nghĩa chữ '不仅自爱。还是兼爱他人'",
+      "suggestion": "không chỉ tự yêu mình, mà còn phải kiêm ái người khác..."
+    },
+    "23": {
+      "issue": "Lỗi dùng từ 'bị cấm/không tự nhiên' trong tiếng Việt 'bị/được/có/sở hữu' -> 'Đúng lúc Tào Hòa chuẩn bị rời đi'",
+      "suggestion": "Đúng lúc Tào Hòa vừa định rời đi"
+    },
+    "45": {
+      "issue": "Cụm '为了礼贤下士。为了招揽贤者' bị cắt thành hai câu chấm câu sai cấu trúc so với nguyên tác.",
+      "suggestion": "Đổi thành: '...hình thành thế lực; nhằm lễ hiền hạ sĩ, chiêu mộ hiền tài, các chư hầu hoặc quý tộc có hoài bão và lý trí ít nhất cũng sẽ giả vờ diễn kịch...'"
+    },
+    "54": {
+      "issue": "Thiếu từ liên kết 'và' trước 'bái kiến Bác Nhạc Quân', câu bị cụt.",
+      "suggestion": "Đổi thành: '...không biết làm thế nào rời khỏi Triệu phủ để bái kiến Bác Nhạc Quân.'"
+    },
+    "67": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=109, vi=99)",
+      "suggestion": ""
+    }
+  }
+}

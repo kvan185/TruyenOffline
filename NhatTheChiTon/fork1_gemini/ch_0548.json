@@ -1,0 +1,45 @@
+{
+  "id": 548,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'bán không' lậm cấu trúc Hán Việt.",
+      "suggestion": "lẩn khuフト trong màn đêm giữa không trung."
+    },
+    "3": {
+      "issue": "Dùng đại từ 'thiếp' không phù hợp với ngữ cảnh quan hệ giữa tiền bối và vãn bối/đồng đạo.",
+      "suggestion": "sao không báo trước cho ta, để ta nhận diện?"
+    },
+    "5": {
+      "issue": "Lỗi cẩu thả văn bản (dính chuỗi quảng cáo web) và dịch sai cụm '蒙在鼓里' (mơ màng trong mộng -> nằm trong trống / bị gạt mà không biết).",
+      "suggestion": "e rằng vẫn còn bị gạt mà không hay biết."
+    },
+    "9": {
+      "issue": "Lỗi gõ phím thừa dấu hai chấm (:).",
+      "suggestion": "hồng trần tục thế hóa thành tiên cảnh siêu phàm."
+    },
+    "14": {
+      "issue": "Câu văn ngắt quãng cụt lủn do dịch '但却'.",
+      "suggestion": "Nàng khoác tấm lụa trắng, ngoài tay và khuôn mặt ra thì không lộ nửa tấc da thịt, nhưng lại mang đến cảm giác vô cùng mỹ lệ..."
+    },
+    "28": {
+      "issue": "Dùng từ 'lão luyện gian trá' đối với tiền bối tu đạo nghe không thoát ý chữ '老奸巨猾' trong ngữ cảnh tiên hiệp.",
+      "suggestion": "Hắn cáo già ranh mãnh, nói động thủ liền động thủ..."
+    },
+    "67": {
+      "issue": "Cụm 'hư hữu kỳ biểu' là Hán Việt sốngượng, chưa được thuần hóa sang tiếng Việt.",
+      "suggestion": "Chỉ là bề ngoài khoa trương / hư trương thanh thế"
+    },
+    "69": {
+      "issue": "Cụm 'khi quân' sai nghĩa trong ngữ cảnh võ hiệp (khi quân nghĩa là gạt vua), gốc Hán là 欺瞒 (khi man - lừa dối, che giấu).",
+      "suggestion": "Chiêu giả tạo ra từ sự biến hóa che giấu của Huyền Công!"
+    },
+    "77": {
+      "issue": "Dùng từ 'giao chiến' chưa phản ánh đúng sắc thái 'bort杀' (tiêu diệt, chém giết đổi mạng) trong tình huống sinh tử.",
+      "suggestion": "Đối tượng hắn chọn để liều mạng tiêu diệt là Khiếu Nguyệt Thần Khuyển"
+    }
+  }
+}
