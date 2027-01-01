@@ -1,0 +1,25 @@
+{
+  "id": 880,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "17": {
+      "issue": "Cụm 'khai sơn phá thạch' chưa sát nghĩa với '筚路蓝缕' (筚路蓝缕: đi xe thô sơ mặc áo vải rách, chỉ sự gian khổ lập nghiệp buổi đầu)",
+      "suggestion": "nếu không nhờ từng vị tiền bối nhọc nhằn khai cơ lập nghiệp"
+    },
+    "59": {
+      "issue": "Dịch sai từ '请教切磋' (thỉnh giáo, cắt xẻo -> thỉnh giáo, luận bàn/thăm dò)",
+      "suggestion": "chỉ cần có宗师 ra ngoài, lập tức tiến lên thỉnh giáo luận bàn"
+    },
+    "60": {
+      "issue": "Lỗi định dạng dấu ngoặc kép / chữ hoa đầu câu",
+      "suggestion": "“Thủ Huyền Thiên Tông nửa năm?”"
+    },
+    "79": {
+      "issue": "Đại từ nhân xưng lộn xộn ('nàng và Tần Sương Hoa' trong khi nhân vật chính là Tần霜莲 và Tần霜华)",
+      "suggestion": "Trên gương mặt Tần Sương Liên và Tần Sương Hoa đồng thời có những giọt lệ lăn dài"
+    }
+  }
+}

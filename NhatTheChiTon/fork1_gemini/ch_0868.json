@@ -1,0 +1,37 @@
+{
+  "id": 868,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi gõ phì từ bản raw: '中垩央' -> chữ '垩' bị lọt vào giữa.",
+      "suggestion": "Xóa ký tự thừa '垩', dịch là 'tọa trấn trung tâm'."
+    },
+    "14": {
+      "issue": "Lỗi gõ phì từ bản raw: '喷垩薄' -> chữ '垩' bị lọt vào.",
+      "suggestion": "Xóa ký tự thừa '垩', dịch là 'phun trào'."
+    },
+    "16": {
+      "issue": "Lỗi gõ phì từ bản raw: '红毛垩尸王' -> chữ '垩' bị lọt vào.",
+      "suggestion": "Xóa ký tự thừa '垩', dịch là 'thi vương lông đỏ'."
+    },
+    "26": {
+      "issue": "Lỗi gõ phì từ bản raw: '垩江芷微' -> chữ '垩' bị lọt vào.",
+      "suggestion": "Xóa ký tự thừa '垩', dịch là 'Giang Chỉ Vi'."
+    },
+    "36": {
+      "issue": "Lỗi gõ phì từ bản raw: '红毛垩尸王' -> chữ '垩' bị lọt vào.",
+      "suggestion": "Xóa ký tự thừa '垩', dịch là 'Thi Vương lông đỏ'."
+    },
+    "47": {
+      "issue": "Cụm từ 'khóe miệng hổ khẩu' mâu thuẫn vị trí (hổ khẩu là kẽ giữa ngón cái và ngón trỏ, không phải khóe miệng).",
+      "suggestion": "Hai tay Giang Chỉ Vi run rẩy không cách nào khống chế, hổ khẩu rỉ ra máu tươi, nhưng thần tình nàng lại vô cùng khoái lạc, đối với trận chiến vừa rồi vẫn còn đầy dư vị."
+    },
+    "55": {
+      "issue": "Dùng 'cương thi vương' lệch so với nguyên tác '垩尸王' đã dịch ở câu trước là 'Ác Thi Vương'.",
+      "suggestion": "Hắn cầm khúc xương tay đen kịt, dẫn theo Hồng Mao Ác Thi Vương, chân bước những bước đi quỷ dị, đi đi lại lại trong thung lũng, và một cảnh tượng kỳ quái xuất hiện."
+    }
+  }
+}

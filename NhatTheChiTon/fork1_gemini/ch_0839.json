@@ -1,0 +1,33 @@
+{
+  "id": 839,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "8": {
+      "issue": "Tên nhân vật '朱琳' (Chu Lâm) bị dịch nhầm thành '朱莉' (Chu Lỵ) ở các đoạn sau.",
+      "suggestion": "Đổi 朱莉 thành Chu Lâm cho đồng nhất."
+    },
+    "17": {
+      "issue": "Tên nhân vật '朱莉' (Chu Lỵ) ở đây không khớp với '朱琳' (Chu Lâm) lúc trước.",
+      "suggestion": "Đổi 朱莉 thành Chu Lâm."
+    },
+    "18": {
+      "issue": "Tên nhân vật '朱莉' (Chu Lỵ) tiếp tục xuất hiện thay vì '朱琳'.",
+      "suggestion": "Đổi 朱莉 thành Chu Lâm."
+    },
+    "22": {
+      "issue": "Lỗi nhầm tên nhân vật '朱莉' (Chu Lỵ) thay vì '朱琳'.",
+      "suggestion": "Đổi 朱莉 thành Chu Lâm."
+    },
+    "47": {
+      "issue": "Câu 'đi đường tối không xong, thì cứ đường hoàng mà tới!' hơi văn nói hiện đại, chưa chuẩn văn phong tiên hiệp.",
+      "suggestion": "Dùng phương án khác uyển chuyển hơn, ví dụ: 'đi đường tối không được, vậy thì đi đường chính diện!'"
+    },
+    "50": {
+      "issue": "Cụm 'nhảy múa loạn xạ' chưa sát nghĩa với '乱蹿' (loạn thoán - chui rúc/chạy loạn tung tăng).",
+      "suggestion": "Dòng điện xẹt xẹt bắn tung tóe, va chạm với từ trường và lò phản ứng xung quanh."
+    }
+  }
+}

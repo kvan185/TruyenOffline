@@ -1,7 +1,7 @@
 {
-  "range": "1-826",
-  "compiled_chapters": 826,
-  "chapters_with_qc_left": 32,
+  "range": "1-926",
+  "compiled_chapters": 926,
+  "chapters_with_qc_left": 36,
   "details": [
     {
       "id": 81,
@@ -378,6 +378,51 @@
       "issues": [
         {
           "id": 8,
+          "type": "CONVERTISM",
+          "issue": "Dính từ convert: 'đem'"
+        }
+      ]
+    },
+    {
+      "id": 835,
+      "issues": [
+        {
+          "id": 60,
+          "type": "CONVERTISM",
+          "issue": "Dính từ convert: 'đem'"
+        }
+      ]
+    },
+    {
+      "id": 871,
+      "issues": [
+        {
+          "id": 51,
+          "type": "CONVERTISM",
+          "issue": "Dính từ convert: 'đem'"
+        }
+      ]
+    },
+    {
+      "id": 886,
+      "issues": [
+        {
+          "id": 21,
+          "type": "CONVERTISM",
+          "issue": "Dính từ convert: 'đem'"
+        }
+      ]
+    },
+    {
+      "id": 909,
+      "issues": [
+        {
+          "id": 58,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 69,
           "type": "CONVERTISM",
           "issue": "Dính từ convert: 'đem'"
         }

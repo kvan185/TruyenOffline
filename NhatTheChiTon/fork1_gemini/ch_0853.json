@@ -1,0 +1,17 @@
+{
+  "id": 853,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "40": {
+      "issue": "Lỗi OCR chữ Hán ('垩')",
+      "suggestion": "thần không biết quỷ không hay"
+    },
+    "47": {
+      "issue": "Lỗi OCR chữ Hán ('垩')",
+      "suggestion": "Quả nhiên"
+    }
+  }
+}

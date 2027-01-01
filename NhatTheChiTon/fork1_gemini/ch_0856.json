@@ -1,0 +1,17 @@
+{
+  "id": 856,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "31": {
+      "issue": "Hoàng đế bạo bệnh (bạo bế/chết bất đắc kỳ tử) dùng từ 'bạo bệnh' không hợp ngữ cảnh tiên hiệp võ hiệp bằng 'bạo斃' (chết bất đắc kỳ tử)",
+      "suggestion": "Sở dĩ ‘Bắc Chu tân khách’ phải đến Thần Đô, chẳng phải là thấy hoàng đế chết bất đắc kỳ tử, Tổng bộ đầu mất tích, nên thấy có cơ hội sao?"
+    },
+    "61": {
+      "issue": "Dịch '暴毙' thành 'bạo bệnh qua đời' là chưa chuẩn, 'bạo毙' nghĩa là chết bất đắc kỳ tử / chết thảm / chết đột ngột.",
+      "suggestion": "Bản thân vừa bước chân vào Thiếu Lâm ngày mùng hai tháng hai, mùng năm tháng hai đã xảy ra chuyện chết bất đắc kỳ tử, ba ngày vừa vặn là khoảng thời gian ngắn nhất để tin tức hành tung của mình truyền tới Thần Đô và lên men đầy đủ, quá mức trùng hợp!"
+    }
+  }
+}

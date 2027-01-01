@@ -1,0 +1,29 @@
+{
+  "id": 914,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "50": {
+      "issue": "Dùng từ 'kho báu' chưa chuẩn xác với ngữ cảnh kho lương thực/tiền tài của quốc gia.",
+      "suggestion": "Đổi 'kho báu' thành 'kho lẫm' hoặc 'kho cất giữ'."
+    },
+    "55": {
+      "issue": "Cụm từ 'một bầu không khí chướng khí mù mịt' hơi lủng củng.",
+      "suggestion": "Đổi thành 'tràn ngập chướng khí' hoặc 'một bầu không khí ô trọc'."
+    },
+    "60": {
+      "issue": "Lỗi dấu câu và định dạng hội thoại tiếng Việt.",
+      "suggestion": "Sửa lại thành: “Có cảm tưởng gì?” Mạnh Kỳ trầm giọng hỏi."
+    },
+    "78": {
+      "issue": "Có ký tự lạ '垩' lọt vào trong câu thoại.",
+      "suggestion": "Xóa ký tự lạ, sửa lại thành: “Vương đại công tử nói ở đây có thể gặp được ngươi, quả nhiên linh nghiệm.”"
+    },
+    "82": {
+      "issue": "Lỗi chính tả '果垩然'",
+      "suggestion": "Bỏ qua từ gốc tiếng Trung, bản dịch 'Quả nhiên' là chính xác."
+    }
+  }
+}

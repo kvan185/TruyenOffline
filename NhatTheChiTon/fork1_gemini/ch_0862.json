@@ -1,0 +1,17 @@
+{
+  "id": 862,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "25": {
+      "issue": "Cụm từ 'mọi loại pháp thuật này' chưa chính xác vì trong võ hiệp tiên hiệp không dùng từ 'pháp thuật' cho pháp bảo/thời gian, và bản gốc là '此法' (pháp môn này/cách này).",
+      "suggestion": "khắc chế mọi phương diện này"
+    },
+    "60": {
+      "issue": "Bản dịch thêm thắt câu 'mới là bậc đại trượng phu chứ' không có trong nguyên tác.",
+      "suggestion": "Cha à, phải vững vàng lên, núi lở trước mắt mà sắc mặt không đổi!"
+    }
+  }
+}

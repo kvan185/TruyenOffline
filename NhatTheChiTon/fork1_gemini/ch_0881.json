@@ -1,0 +1,17 @@
+{
+  "id": 881,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'Đạo đức' ở đây dễ gây hiểu lầm là môn đạo đức học, nguyên văn '道德有言' là nhắc đến sách Đạo Đức Kinh của Lão Tử.",
+      "suggestion": "Đạo Đức Kinh có câu, hoặc Đạo Kinh có câu"
+    },
+    "50": {
+      "issue": "Cụm 'co rút đôi mắt' hoặc 'co rút mắt' (缩了缩眼睛) trong tiếng Trung thường được dịch thoát ý thành 'nheo mắt' hoặc 'co rút con ngươi', dùng từ 'nheo mắt lại' tuy tạm ổn nhưng trong văn phong võ hiệp, khi chấn động hoặc kinh ngạc thường dùng 'co rụt con ngươi'.",
+      "suggestion": "Đổi thành: Mạnh Kỳ và Giang Chỉ Vi đồng thời co rút con ngươi."
+    }
+  }
+}

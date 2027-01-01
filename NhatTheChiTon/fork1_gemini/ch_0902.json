@@ -1,0 +1,33 @@
+{
+  "id": 902,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "34": {
+      "issue": "Dịch chưa chuẩn sát cụm '过去种种，烟消云散' so với các đoạn trước đã thống nhất dịch là 'Quá khứ mọi điều, khói tan mây tản'.",
+      "suggestion": "Nếu “Quá khứ mọi điều, khói tan mây tản” và “Bước vào trường hà, mệnh không định sẵn” đều liên quan đến quá khứ..."
+    },
+    "40": {
+      "issue": "Dư thừa chữ 'ngoài' trong 'ngoài sông'",
+      "suggestion": "Tông chủ đang đợi ở trên lầu thuyền trên sông."
+    },
+    "41": {
+      "issue": "Bản gốc có chữ '垩' bị lặp lỗi OCR thành '镇垩压', dịch giả bị sót chữ '垩'",
+      "suggestion": "Quảng Lăng có tuyệt thế thần binh trấn áp, tông chủ không dám vào thành."
+    },
+    "42": {
+      "issue": "Bản gốc OCR lỗi '垩江面' (chữ 垩 thừa), dịch giả dịch sót",
+      "suggestion": "Mặt sông ngoài thành Quảng Lăng... Mạnh Kỳ vẫn luôn chú ý sự thay đổi cảm xúc của Túc Bắc, nhưng vì sự tồn tại của dị bảo kia, khí tức tiết lộ không nhiều, hắn không phát hiện ra điểm bất thường."
+    },
+    "44": {
+      "issue": "Lỗi chính tả '楼主' trong tiếng Trung bị convert nhầm thành lầu chủ/lẩu, nhưng ngữ cảnh là lầu thuyền",
+      "suggestion": "Sau khi báo cho Vương gia một tiếng, Mạnh Kỳ cùng Túc Bắc ra khỏi thành, đi tới trên đại giang, chỉ thấy một chiếc lầu thuyền đỗ ở bờ đối diện, trong ánh hoàng hôn đèn đuốc sáng trưng."
+    },
+    "47": {
+      "issue": "Lặp từ 'nhất là' và cụm từ hơi lủng củng ở vế sau",
+      "suggestion": "Tâm niệm Mạnh Kỳ khẽ động, nhìn về phía mũi thuyền, chỉ thấy trong làn sương mỏng, một người bước ra như rẽ hoa vạch liễu, y phục trắng tinh khôi, dung nhan tinh xảo, khí chất không linh, xinh đẹp tuyệt trần, một cái nhìn nghiêng thành, hai cái nhìn nghiêng nước, đâu phải Huyền Nữ, rõ ràng chính là 'Đại La Yêu Nữ' Cố Tiểu Tang!"
+    }
+  }
+}

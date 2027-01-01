@@ -1,0 +1,29 @@
+{
+  "id": 903,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "44": {
+      "issue": "Lỗi gõ phì/lọt chữ '垩' trong từ gốc (暴垩力 -> bạo lực).",
+      "suggestion": "bạo lực"
+    },
+    "55": {
+      "issue": "Sai chính tả từ '肆掠' (phải là 弒掠/thường dịch là càn quét/hoành hành, ở đây bản dịch dùng 'càn quét' nhưng câu 55 lại dùng '肆掠, nhưng', cần check lại chính tả tiếng Việt). Từ '肆掠' thường dịch là càn quét/hoành hành, bản dịch viết '肆掠' giữ nguyên hoặc dịch thoát, nhưng kiểm tra kỹ chữ Hán gốc là 肆掠, tiếng Việt gõ 'càn quét' là đúng nghĩa.",
+      "suggestion": "Địa hỏa phong thủy hoành hành"
+    },
+    "77": {
+      "issue": "Lỗi gõ phì/lọt chữ '垩' trong từ gốc (巨垩浪 -> sóng dữ).",
+      "suggestion": "sóng gió lớn"
+    },
+    "85": {
+      "issue": "Lỗi chính tả '血垩染一身', chữ '垩' trong tiếng Trung gốc là '污' hoặc '染', bản dịch bị lỗi gõ phím thành '血垩'.",
+      "suggestion": "Máu nhuộm đẫm cả người"
+    },
+    "91": {
+      "issue": "Dùng từ '精灵' cho Cố Tiểu Tang ở đây mang sắc thái tiên hiệp hiện đại, dịch là 'bóng hình' hoặc 'tinh linh' nghe không hợp văn phong võ hiệp cổ điển.",
+      "suggestion": "trước mắt hắn dường như có bóng dáng thiếu nữ váy trắng"
+    }
+  }
+}

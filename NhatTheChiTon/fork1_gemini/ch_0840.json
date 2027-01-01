@@ -1,0 +1,77 @@
+{
+  "id": 840,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 99,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ nhục thân",
+      "suggestion": "nhục thân"
+    },
+    "7": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ nhục thân",
+      "suggestion": "nhục thân"
+    },
+    "8": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ nhục thân",
+      "suggestion": "nhục thân"
+    },
+    "16": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ lông tóc dựng đứng",
+      "suggestion": "lông tóc dựng đứng"
+    },
+    "28": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ hang động",
+      "suggestion": "hang động"
+    },
+    "29": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ hang động",
+      "suggestion": "hang động"
+    },
+    "30": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ hang động",
+      "suggestion": "hang động"
+    },
+    "32": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ phồng lên",
+      "suggestion": "phồng lên"
+    },
+    "38": {
+      "issue": "Lỗi gõ phìm/lọt ký tự lạ trong từ hang động và trào ra",
+      "suggestion": "hang động, trào ra"
+    },
+    "53": {
+      "issue": "Lỗi ngữ pháp: 'đều dốc sức truy tìm' không phù hợp với chủ ngữ 'Hắc Sơn老妖' (số ít hoặc dùng chung)",
+      "suggestion": "nhưng Hắc Sơn Lão Yêu dốc sức truy tìm"
+    },
+    "54": {
+      "issue": "Lỗi chính tả/gõ nhầm: '白垩皙'",
+      "suggestion": "trắng nõn"
+    },
+    "56": {
+      "issue": "Lỗi chính tả/gõ nhầm: '连垩锁'",
+      "suggestion": "liên khóa"
+    },
+    "57": {
+      "issue": "Lỗi chính tả/gõ nhầm: '法垩身'",
+      "suggestion": "Pháp Thân"
+    },
+    "73": {
+      "issue": "Lỗi dịch thuật: '龙蛇七转' bị dịch nhầm thành 'Long Xà Thất Chuyển', các câu trước đó dùng 'Long Hổ Thất Chuyển'",
+      "suggestion": "Long Hổ Thất Chuyển"
+    },
+    "76": {
+      "issue": "Lỗi chính tả/gõ nhầm: '肉垩身'",
+      "suggestion": "nhục thân"
+    },
+    "77": {
+      "issue": "Lỗi chính tả/gõ nhầm: '旺垩盛'",
+      "suggestion": "vượng thịnh"
+    },
+    "93": {
+      "issue": "Lỗi lọt từ 'video' (视频 dịch sai bối cảnh, ở đây là sự kiện/hình ảnh/giao diện trong nguyên tác)",
+      "suggestion": "Mà ở thế giới Nam Cung Xung, hình ảnh của tông chủ Thương Thiên Tông vẫn là tông chủ Thương Thiên Tông!"
+    }
+  }
+}

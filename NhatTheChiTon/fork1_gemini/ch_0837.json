@@ -1,0 +1,25 @@
+{
+  "id": 837,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "27": {
+      "issue": "Dùng từ 'tuấn lãng anh tuấn' bị lặp nghĩa (cả hai từ đều chỉ vẻ ngoài anh tuấn).",
+      "suggestion": "Kẻ cầm đầu là một thanh niên tuấn lãng, tuổi tác xấp xỉ Nam Cung Xung, nhưng diện mạo lại xuất chúng hơn hắn quá nhiều."
+    },
+    "76": {
+      "issue": "Lỗi chính tả 'suốt' thành 'suốt' hoặc 'tiếng'",
+      "suggestion": "Ba tiếng sau"
+    },
+    "86": {
+      "issue": "Lỗi chính tả '办公司'",
+      "suggestion": "Đổng Nguyên nhìn quanh bốn phía, xác nhận văn phòng của mình..."
+    },
+    "96": {
+      "issue": "Dùng từ 'vạch trần' không phù hợp ngữ cảnh cởi áo kiểm tra vết thương",
+      "suggestion": "Tần Sương Liên cùng những người khác tuyệt vọng nhìn cảnh tượng này, nhìn thấy sắc mặt Thiên Sư nặng nề vén lớp áo sau lưng vị Tông sư kia, nhìn thấy chữ 'Sát' đỏ tươi như máu!"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 833,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Tên riêng 'Yến Hách Tầm' không khớp với các đoạn sau (Yến Xích Hà).",
+      "suggestion": "Yến Xích Hà"
+    },
+    "3": {
+      "issue": "Tên 'Ngô Tăng' chưa chuẩn, bên dưới gọi là Ngu Tăng.",
+      "suggestion": "Ngu Tăng"
+    },
+    "4": {
+      "issue": "Nhất quán tên nhân vật 愚僧 (Ngu Tăng).",
+      "suggestion": "Ngu Tăng"
+    },
+    "10": {
+      "issue": "Cụm từ 'đốt cháy đất thành màu đen' nghe thô, lạm dụng cấu trúc dịch nghĩa.",
+      "suggestion": "làm mặt đất cháy sém một vùng"
+    },
+    "24": {
+      "issue": "Lỗi gõ phìa cuối câu: 'Thương Thiên垩大垩法'.",
+      "suggestion": "Thương Thiên Tông Pháp"
+    },
+    "36": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

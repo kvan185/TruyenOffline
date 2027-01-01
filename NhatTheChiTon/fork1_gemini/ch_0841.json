@@ -1,0 +1,37 @@
+{
+  "id": 841,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "25": {
+      "issue": "Lỗi chính tả '垩'",
+      "suggestion": "Đổi 'Đại垩Háp' thành 'Đại Háp' hoặc lỗi gõ phì từ '垩' (堊). Dịch chuẩn: 'Thương Thiên đại ác pháp' hoặc 'Thương Thiên đại pháp'."
+    },
+    "27": {
+      "issue": "Lỗi chính tả '垩'",
+      "suggestion": "Đổi 'ẩn chứa垩sức' thành 'ẩn chứa sức'."
+    },
+    "39": {
+      "issue": "Lỗi chính tả '垩'",
+      "suggestion": "Đổi 'nhục垩thân' thành 'nhục thân', 'sung垩huyết' thành 'sung huyết'."
+    },
+    "44": {
+      "issue": "Cụm 'Khải thiên tích địa đại bùng nổ' kết hợp từ Hán Việt và tiếng Việt thuần (đại bùng nổ) nghe cứng nhắc và lai tạp.",
+      "suggestion": "Đại bùng nổ khai thiên tích địa! hoặc Đại hồng thủy khai thiên tích địa!"
+    },
+    "51": {
+      "issue": "'Bí bảo ứng biến' chưa chuẩn xác bằng 'bí bảo ứng phó' hoặc 'bảo vật phòng thân'.",
+      "suggestion": "hỏa diễm nuốt chửng bảo vật phòng thân"
+    },
+    "61": {
+      "issue": "Cụm 'chiến hạm pha' là lỗi gõ phím/lọc OCR từ '相位战舰' (tương vị chiến hạm / chiến hạm không gian pha).",
+      "suggestion": "chiến hạm không gian"
+    },
+    "64": {
+      "issue": "Lỗi đánh máy ký tự lạ 'giản nan cố垩 thủ'.",
+      "suggestion": "gian nan cố thủ"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 843,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Dịch cụm '姥姥的秘法' thành 'bí pháp của Lão Mỗ' là sai, trong nguyên tác đây là bí pháp của Hắc Sơn Lão Yêu (hoặc cây yêu quái, '姥姥' ở đây chỉ cây姥姥 trong Thiện Nữ U Hồn, thường gọi là Lão Mỗ/Thụ Yêu姥姥).; Cụm 'dù sao pháp chuyển thế của Lục Đạo đều là cấp Pháp Thân' dùng từ 'pháp' hơi cụt và lậm convert.",
+      "suggestion": "dù sao pháp môn chuyển thế của Lục Đạo đều là cấp Pháp Thân"
+    },
+    "47": {
+      "issue": "Từ 'tư lạo' (肆掠) trong văn cảnh này bị dịch thành 'càn quét', nhưng '肆掠' (hoặc ình 掠) mang nghĩa tung hoành tàn phác.",
+      "suggestion": "thường xuyên có triều dâng tà ma, hoành hành đại địa."
+    },
+    "49": {
+      "issue": "Câu 'nhưng Mạnh Kỳ luôn cảm thấy có chút bất thường' thiếu một từ chỉ mức độ hoặc danh từ cho trọn nghĩa 'cảm giác một tia bất thường'.",
+      "suggestion": "nhưng Mạnh Kỳ luôn cảm thấy có chút bất thường / cảm nhận được một tia bất thường"
+    },
+    "50": {
+      "issue": "Tên kiếm pháp '截天七剑' đã được dịch chuẩn là 'Triệt Thiên Thất Kiếm', nhưng '总纲' là tổng cương, 'Trảm Đạo Kiến Ngã' là bản sắc tông môn. 'tông môn mình' nghe hơi văn nói hiện đại.",
+      "suggestion": "để nắm bắt huyền diệu trong đó, phản hồi về 'Trảm Đạo Kiến Ngã' của bổn môn"
+    }
+  }
+}

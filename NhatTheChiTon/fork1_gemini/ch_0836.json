@@ -1,0 +1,25 @@
+{
+  "id": 836,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "9": {
+      "issue": "Lỗi gõ phì từ chữ Hán (不垩行 -> 不行)",
+      "suggestion": "Tri Động liền hoàn toàn không ổn rồi"
+    },
+    "65": {
+      "issue": "Đại từ nhảy ngôi: 'Ngu Tăng và Thiên Đế' trong khi văn bản gốc và các câu trước dùng 'Thiên Sư'.",
+      "suggestion": "nhưng Ngu Tăng và Thiên Sư lại có vài phần không dám nhìn thẳng"
+    },
+    "70": {
+      "issue": "Lọt từ không phù hợp bối cảnh tiên hiệp: 'chính phủ'.",
+      "suggestion": "kết hợp với tình hình rà soát của triều đình"
+    },
+    "80": {
+      "issue": "Cụm 'không quản ngươi làm sao' lậm cấu trúc Hán (不管你怎么)",
+      "suggestion": "Trẫm mặc kệ ngươi làm sao có được Thất Sát Bia... hoặc Trẫm không quan tâm ngươi lấy được Thất Sát Bia thế nào..."
+    }
+  }
+}

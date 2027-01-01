@@ -1,0 +1,53 @@
+{
+  "id": 897,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'Chúng' không phù hợp với ngữ cảnh cảnh sát phương Tây đi điều tra.",
+      "suggestion": "Họ từng kinh qua không ít vụ án"
+    },
+    "5": {
+      "issue": "Dùng từ 'Chúng' không phù hợp với ngữ cảnh cảnh sát phương Tây.",
+      "suggestion": "Họ hít một hơi khí lạnh"
+    },
+    "12": {
+      "issue": "Dịch '内部骚垩乱' bị lỗi ký tự lạ '垩', nghĩa là nội loạn.",
+      "suggestion": "hỏa hoạn, cướp bóc, sét đánh và nội loạn"
+    },
+    "16": {
+      "issue": "Dùng từ 'chúng' cho cảnh sát.",
+      "suggestion": "Quan trọng nhất là, họ ít nhiều..."
+    },
+    "20": {
+      "issue": "Nơi thì dịch là 'thám tử râu quai nón', nơi lại dịch 'cảnh sát điều tra râu quai nón', cần đồng bộ.",
+      "suggestion": "Thám tử râu quai nón quả quyết như đinh đóng cột."
+    },
+    "26": {
+      "issue": "Dùng từ 'Cảnh sát điều tra' không đồng nhất với các câu trên ('thám tử').",
+      "suggestion": "Các thám tử khác thì tiếp đãi kẻ trừ tà phương Đông"
+    },
+    "29": {
+      "issue": "Câu bị cụt nghĩa phần cuối 'phát ra tiếng kêu đau đớn, từ từ quỳ xuống'.",
+      "suggestion": "cậu bé dường như bị tạt cho tỉnh lại, phát ra tiếng kêu đau đớn rồi từ từ ngồi thụp xuống."
+    },
+    "35": {
+      "issue": "Dùng 'cảnh sát điều tra' không đồng bộ.",
+      "suggestion": "Các thám tử hoảng loạn"
+    },
+    "62": {
+      "issue": "Thừa dấu phẩy liền nhau (màn hình xuất hiện '..,' thay vì ',').",
+      "suggestion": "Sửa thành: '...lóe lên từng bức tranh hoang sơ, Mạnh Kỳ đột nhiên thấy đầu đau nhói...'"
+    },
+    "81": {
+      "issue": "Dùng từ 'chấn kinh' là từ Hán Việt chưa được thuần hóa trong văn cảnh này.",
+      "suggestion": "Lục Đạo Luân Hồi Chi Chủ? Mạnh Kỳ không hề thấy mừng rỡ, chỉ cảm thấy kinh hãi."
+    },
+    "83": {
+      "issue": "Cụm từ 'tự mình lộ diện' hơi lặp từ 'tự mình'.",
+      "suggestion": "Là Bích Du Cung không có tác dụng che giấu, hay là Ngài đã sớm biết rõ thân xác chuyển thế của Hoàng Tuyền ở đâu, nên chỉ đợi mình chủ động lộ diện?"
+    }
+  }
+}

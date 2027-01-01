@@ -1,0 +1,29 @@
+{
+  "id": 894,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "17": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Dùng sai đại từ xưng hô, nhân vật đang là Huyền Hoàng Chân Long nhưng đoạn sau lại dùng 'ông/gã' hoặc 'hắn' tùy đoạn, ở đây lọt từ 'hắn' trong khi trước đó là 'nó' hoặc 'thân hình'.",
+      "suggestion": "Thay 'hắn' thành 'nó' hoặc giữ nguyên 'thân hình'."
+    },
+    "51": {
+      "issue": "Thiếu sót dấu ngoặc kép hoặc ký tự trong bản dịch so với nguyên tác",
+      "suggestion": "Bổ sung hoặc kiểm tra lại các đoạn ngắt câu cho mượt mà hơn."
+    },
+    "81": {
+      "issue": "Cụm 'một ấn Khai Thiên' chưa thuần Việt và chưa chuẩn tên thần khí, nguyên tác 开天印 (Khai Thiên Ấn).",
+      "suggestion": "vì Khai Thiên Ấn mà đáng sao?"
+    },
+    "91": {
+      "issue": "Cụm 'Nguyên Thủy lĩnh vực' dùng từ Hán Việt lỏng lẻo, cấu trúc 'ngắt quãng kết thúc' ở cuối câu tối nghĩa, lủng củng.",
+      "suggestion": "Quan trọng nhất là, hắn nhờ vào vực Nguyên Thủy, Thất Sát Bi và môi trường hỗn độn xung quanh, khiến Sở Trang Vương phán đoán thời gian hơi bị rối loạn, dự đoán thời điểm tự bạo sớm hơn một sát na. Nói cách khác, lúc hắn chọn né tránh tự bạo, mình vẫn còn dư địa để dừng lại!"
+    }
+  }
+}

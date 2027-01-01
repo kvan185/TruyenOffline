@@ -1,0 +1,45 @@
+{
+  "id": 899,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "0": {
+      "issue": "Thiếu nghĩa và lậm cấu trúc Hán: 'thanh niên, áo xanh mỏng manh' không chuyển tải đúng ý thơ 'niên thiếu áo xanh mỏng', có thể dịch mượt hơn là 'Thuở ấy thiếu niên áo mỏng manh'.",
+      "suggestion": "Chương 397: Thuở ấy thiếu niên, áo xanh mỏng manh"
+    },
+    "14": {
+      "issue": "Sai nghĩa từ '军国/君子/亲朋好友': 'quân tử' sai nghĩa hoàn toàn so với '亲朋好友' (thân bằng cố hữu, người thân bạn bè).",
+      "suggestion": "thậm chí phải cùng người thân bạn bè, ân nhân tri kỷ vung đao tương hướng"
+    },
+    "31": {
+      "issue": "Lậm cấu trúc Hán: 'Khi đó thiếu niên thanh sam bạc' dịch chưa thoát ý tiếng Việt, từ 'thanh sam bạc' lọt chữ Hán.",
+      "suggestion": "Khi đó còn là thiếu niên áo xanh phong trần"
+    },
+    "42": {
+      "issue": "Cụm 'vị thế luyện hóa chúng sinh chi lực' cấu trúc Hán Việt lủng củng.",
+      "suggestion": "phải có vị trí có thể luyện hóa sức mạnh của chúng sinh"
+    },
+    "43": {
+      "issue": "Từ 'Hoàng thái垩子' bị lọt chữ Hán '垩' do lỗi gõ chữ.",
+      "suggestion": "Hoàng thái tử"
+    },
+    "44": {
+      "issue": "Từ 'đại ca quả垩然' bị lọt chữ Hán '垩' do lỗi gõ chữ.",
+      "suggestion": "đại ca quả nhiên"
+    },
+    "48": {
+      "issue": "Câu 'mà trong lòng hắn càng chấn động hơn, bản thân đang vận chuyển Nguyên Tâm Ấn mà vừa rồi lại không thể phán đoán...' hơi lộn xộn cấu trúc.",
+      "suggestion": "còn trong lòng hắn thì chấn động nhiều hơn, rõ ràng bản thân đang vận Nguyên Tâm Ấn mà vừa rồi lại không sao phán đoán nổi rốt cuộc Cao Lãm có đang nói đùa hay không!"
+    },
+    "51": {
+      "issue": "Từ 'trầm trọng' dùng chưa chuẩn xác trong ngữ cảnh biểu cảm.",
+      "suggestion": "trầm giọng"
+    },
+    "57": {
+      "issue": "Vế 'ta cũng sẽ không vì không nỡ mà không hạ sát thủ' lủng củng và phủ định dây chuyền khó hiểu.",
+      "suggestion": "ta cũng sẽ không nương tay hạ sát thủ đâu, tự lo lấy đi."
+    }
+  }
+}

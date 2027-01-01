@@ -1,0 +1,25 @@
+{
+  "id": 879,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 151,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "68": {
+      "issue": "Dịch chưa mượt và lặp từ 'người'.",
+      "suggestion": "Biển người vô biên vô tận, mà tà ma trước mắt Mạnh Kỳ đâu chỉ mấy vạn, dày đặc san sát, dường như bao phủ cả đại địa mênh mông."
+    },
+    "113": {
+      "issue": "Lỗi đánh máy '剁椒' (ớt băm) bị dịch thành 'dậm chân' nhưng gõ sai thành 'đồ chua' hoặc tương tự, và dấu chấm sai ngữ pháp giữa câu 'vừa hư ảo. lại vừa ngưng thực'.",
+      "suggestion": "Nhục Sơn Ma Tướng thấy vậy, mạnh mẽ dậm chân xuống đất, mặt đất rung chuyển..."
+    },
+    "135": {
+      "issue": "Lỗi chính tả: '粱稻' dịch thành 'lựu/lương' (lương thực), nhưng ở đây là 'liên đạo/lúa nước' hoặc 'lương đạo' viết sai chính tả từ '粮稻' (lúa lương thực). Bản dịch dùng 'lượng/lúa' cần chuẩn xác hơn.",
+      "suggestion": "Thay 'lượng' thành 'lúa' hoặc 'lúa nếp'."
+    },
+    "141": {
+      "issue": "Cấu trúc dịch cứng nhắc: 'mạnh mẽ vô song, ngay cả toàn lực cũng chưa dùng tới mà Ma tướng núi thịt đã ngã xuống' (chưa mượt, tên Ma tướng bị đảo trật tự ngược với đoạn trước là Nhục Sơn Ma Tướng).",
+      "suggestion": "Sửa thành: 'tiền bối quả nhiên mạnh mẽ một thời, thậm chí còn chưa dùng toàn lực mà Nhục Sơn Ma Tướng đã ngã xuống.'"
+    }
+  }
+}

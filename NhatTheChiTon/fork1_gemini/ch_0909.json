@@ -1,0 +1,41 @@
+{
+  "id": 909,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 2,
+  "flagged_count": 8,
+  "flagged": {
+    "21": {
+      "issue": "Dùng từ 'lệ ngân đẫm mắt' nghe văn phong không mượt, '暗含泪水' ở đây ý chỉ rơi lệ ngầm hoặc kìm nén nước mắt, trong khi vế sau là tâm cảnh bình hòa, từ bi.",
+      "suggestion": "Hoan Hỉ Bồ Tát nén giấu giọt lệ, tâm cảnh bình hòa, từ bi từ ái nói:"
+    },
+    "28": {
+      "issue": "Đoạn 'từng câu từng chữ vụn vặt' dịch từ '只言词组' (thường là 只言片语) chưa thoát ý, 'chú chim non' (稚鸟) là non nớt.",
+      "suggestion": "Một chữ \"Phải\" vang lên kinh thiên động địa, thân hình Thiệu Trường Ca lảo đảo, có cảm giác yếu ớt không chịu nổi một cơn gió, nàng tuy chưa từng gặp Cuồng Đao, nhưng sự quen thuộc đối với hắn tuyệt đối mạnh hơn bất cứ ai ở đây, tiểu thư nhà mình năm xưa luôn vô tình nhắc đến Tô Mạnh, chỉ dăm ba câu nói cũng đủ để ghép thành một hình tượng sống động: gã thích hiển thánh trước mặt người khác, kẻ non nớt giả vờ dày dạn kinh nghiệm, tên ngốc thường hay thẹn quá hóa giận... mà sự quen thuộc chẳng thể xóa đi dù chỉ một chút sợ hãi."
+    },
+    "31": {
+      "issue": "Đại từ 'hắn' (không hợp ngữ cảnh vì Thiệu Trường Ca là nữ, đang nghĩ về tiểu thư Cố Tiểu Tang).",
+      "suggestion": "Nhân vật như vậy cuối cùng đều chết trong tay \"Cuồng Đao\" Tô Mạnh, sao có thể không khiến nàng nhuốm thêm vài phần màu sắc kinh hoàng?"
+    },
+    "40": {
+      "issue": "Cụm 'thâm sâu' dùng chưa chuẩn xác bằng 'thâm sâu nông/thâm uy', và 'chẳng kém gì' lặp nghĩa với 'giống'.",
+      "suggestion": "Tuy ta chưa nhìn thấu nông sâu của hắn, nhưng cảm giác hắn đáng sợ xấp xỉ Pháp Thân..."
+    },
+    "58": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Từ 'isử dụng' chưa mượt: 'tisuốt/thỉnh thoảng lại ho khan'. Chữ '是不是' bên Trung bị convert nhầm nghĩa thành 'có phải là', ở đây nghĩa là 'thỉnh thoảng'.",
+      "suggestion": "...tú lệ tựa như nữ tử, thỉnh thoảng lại ho khan vài tiếng..."
+    },
+    "69": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "77": {
+      "issue": "Thành ngữ '不疯魔不成活' dịch thoát ý nhưng 'không điên ma' lọt chữ Hán Việt không mượt.",
+      "suggestion": "Không cuồng ma chẳng thành sống, không đoạn tuyệt đường lui chẳng thấy đường sinh..."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 913,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "17": {
+      "issue": "Dùng từ 'tuyên bố' chưa sát nghĩa với 宣言 (ở đây chỉ lời nói/lời đe dọa vừa rồi của Vạn Trùng Tôn Giả).",
+      "suggestion": "lúc này nghe thấy lời hắn, trong lòng lo lắng"
+    },
+    "30": {
+      "issue": "Dấu chấm giữa câu trong cụm 'Zhan yinguo yi chu.' chuyển thành dấu phẩy hoặc nối liền.",
+      "suggestion": "Dính Nhân Quả vừa xuất hiện, mình chắc chắn phải chết!"
+    },
+    "54": {
+      "issue": "Lỗi dấu câu: 'nguy hiểm. Ta' thành dấu phẩy hoặc vế câu chưa tròn nghĩa.",
+      "suggestion": "Công tử không sợ dọc đường nguy hiểm, ta làm mất tấm gương này sao?"
+    },
+    "60": {
+      "issue": "Lỗi định dạng: Dấu ngoặc kép bị lệch chữ thường 'đi thôi.'",
+      "suggestion": "\"Đi thôi.\""
+    },
+    "74": {
+      "issue": "Lọt tiếng Trung chưa dịch: '风流总被雨打风吹去'",
+      "suggestion": "Phong lưu tổng bị mưa giũ gió vùi..."
+    },
+    "85": {
+      "issue": "Dấu câu cuối câu hỏi lại dùng dấu chấm hỏi thay vì dấu chấm, và cụm từ 'cải sửa nhân quả' hơi cứng nhắc.",
+      "suggestion": "Nhưng việc thao túng vận mệnh ở biên độ nhỏ, thay đổi nhân quả, đâu phải ai cũng có thể làm được."
+    },
+    "86": {
+      "issue": "Cụm 'giọng điệu ngưng trọng' lậm cấu trúc Hán Việt, nên đổi thành 'giọng điệu vô cùng ngưng trọng' hoặc 'giọng điệu trầm trọng'.",
+      "suggestion": "“Đặc trưng Truyền Thuyết ư?” Huyết Hải La Sát trầm giọng hỏi."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 848,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "27": {
+      "issue": "Lỗi chính tả từ '嘴巴' (miệng), bản dịch gõ nhầm thành '嘴巴' nhưng tiếng Việt dịch là 'miệng', đoạn này 'tới miệng' dùng từ chưa mượt hoặc lọt '嘴巴' thành '嘴边' trong bản gốc.",
+      "suggestion": "Thế nhưng lời vừa đến bên miệng"
+    },
+    "52": {
+      "issue": "Tên riêng 赵警世 bị dịch sai thành Triệu Cảnh Thế",
+      "suggestion": "Triệu Cảnh Thế cần sửa theo từ điển khóa là Triệu Cảnh Thế nhưng bản dịch viết Triệu Cảnh Thế là đúng, kiểm tra lại thấy bản dịch viết Triệu Cảnh Thế nên bỏ qua. Tuy nhiên 赵警世 âm Hán Việt là Triệu Cảnh Thế, bản dịch đúng rồi, xin lỗi."
+    }
+  }
+}

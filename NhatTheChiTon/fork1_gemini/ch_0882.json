@@ -1,0 +1,49 @@
+{
+  "id": 882,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "14": {
+      "issue": "Có ký tự lạ '大垩事'",
+      "suggestion": "Đại sự"
+    },
+    "20": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "22": {
+      "issue": "Có ký tự lạ '果垩然'",
+      "suggestion": "Quả nhiên"
+    },
+    "29": {
+      "issue": "Có ký tự lạ '强垩迫'",
+      "suggestion": "Cưỡng ép"
+    },
+    "34": {
+      "issue": "Có ký tự lạ 'pháp垩门'",
+      "suggestion": "Pháp môn"
+    },
+    "39": {
+      "issue": "Có ký tự lạ 'đại垩日'",
+      "suggestion": "Đại nhật"
+    },
+    "47": {
+      "issue": "Lỗi đánh máy có ký tự thừa '垩' trong từ '果垩然'.",
+      "suggestion": "quả nhiên"
+    },
+    "48": {
+      "issue": "Lỗi đánh máy có ký tự thừa '垩' trong từ '不垩行' và lỗi dấu thanh '指著'.",
+      "suggestion": "\"Không được.\" ... chỉ vào"
+    },
+    "56": {
+      "issue": "Từ 'đợi ở bên ngoài' dùng từ Hán Việt 'chờ đợi' hoặc 'lưu thủ' sẽ hợp khẩu vị tiên hiệp hơn, nhưng 'đợi' cũng không hẳn sai, tuy nhiên 'đang' hoặc 'hãy' có thể mượt hơn. Lỗi lọt dấu ngoặc đơn thừa ở câu 59.",
+      "suggestion": "hãy chờ ở bên ngoài"
+    },
+    "59": {
+      "issue": "Cuối câu bị dính dấu ngoặc đơn mở thừa '（'.",
+      "suggestion": "nội trung càn khôn đại!"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 924,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "35": {
+      "issue": "Lỗi chính tả từ '齐天垩大圣' do OCR/convert nhầm chữ 圣 thành垩",
+      "suggestion": "Tề Thiên Đại Thánh"
+    },
+    "37": {
+      "issue": "Lỗi chính tả từ '肉垩体' do OCR/convert nhầm",
+      "suggestion": "nhục thân"
+    },
+    "40": {
+      "issue": "Dùng từ Cả Diếp là sai chính tả hoa thường và tên",
+      "suggestion": "Ca Diếp"
+    },
+    "42": {
+      "issue": "Dùng từ Hán Việt 'địa điểm này' lặp và chưa mượt",
+      "suggestion": "vùng đất này"
+    },
+    "57": {
+      "issue": "Cụm từ 'tự nhất quán' Hán Việt ngược và lủng củng",
+      "suggestion": "tự tương thích"
+    },
+    "62": {
+      "issue": "Lỗi chính tả chữ 's' trong 'đấu đá/bán đứng'",
+      "suggestion": "bán đứng"
+    },
+    "70": {
+      "issue": "Dịch thoát ý 'gặm/ngậm trong miệng' thành 'ngậm trong miệng' nhưng trước đó dùng 'ném... xuống' là ổn, tuy nhiên cần chuẩn hóa từ 'Thiên Long trắng' thành 'Bạch Thiên Long' hoặc giữ nguyên 'Thiên Long màu trắng'",
+      "suggestion": "Bạch Thiên Long"
+    },
+    "76": {
+      "issue": "Lỗi thừa dấu ngoặc đơn mở ( dính ở cuối câu",
+      "suggestion": ""
+    }
+  }
+}

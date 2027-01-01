@@ -1,0 +1,29 @@
+{
+  "id": 919,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "50": {
+      "issue": "Dùng từ 'lão giả đạo mạo' có sắc thái tiêu cực trong tiếng Việt (giống kẻ tiểu nhân ra vẻ đạo đức), trong khi '道装老者' chỉ là lão giả mặc đạo bào.",
+      "suggestion": "Đổi thành 'lão đạo sĩ' hoặc 'lão giả mặc đạo bào'."
+    },
+    "55": {
+      "issue": "Dùng từ 'lão giả đạo mạo' không phù hợp.",
+      "suggestion": "Đổi thành 'lão đạo sĩ' hoặc 'lão giả mặc đạo bào'."
+    },
+    "57": {
+      "issue": "Dùng từ 'lão giả đạo mạo' không phù hợp.",
+      "suggestion": "Đổi thành 'lão đạo sĩ' hoặc 'lão giả mặc đạo bào'."
+    },
+    "64": {
+      "issue": "Dùng từ 'thực dân hóa' mang màu sắc hiện đại/chính trị, văn phong tiên hiệp nên dùng từ Hán Việt thuần túy hoặc thuần Việt mượt hơn.",
+      "suggestion": "Đổi thành 'chiếm cứ' hoặc 'thống trị'."
+    },
+    "69": {
+      "issue": "Cụm 'đạo trang lão giả' dịch ngược cấu trúc Hán (道装老者).",
+      "suggestion": "Đổi thành 'lão đạo sĩ' hoặc 'lão giả mặc đạo bào'."
+    }
+  }
+}

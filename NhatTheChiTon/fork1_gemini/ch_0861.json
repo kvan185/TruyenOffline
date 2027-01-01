@@ -1,0 +1,21 @@
+{
+  "id": 861,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "39": {
+      "issue": "Dùng từ 'đạo tiêu' chưa chuẩn xác với thuật ngữ đạo gia/tiên hiệp trong bối cảnh này, 'đạo tiêu' là tiêu điều/mất đi. Ở đây '道标' nghĩa là mốc/chỉ tiêu/biểu tượng đạo pháp.",
+      "suggestion": "đạo tiêu"
+    },
+    "40": {
+      "issue": "Cuối câu tiếng Trung thừa chữ 'reads;' do lỗi copy từ trang web.",
+      "suggestion": "Kiểm tra và lược bỏ nếu còn sót."
+    },
+    "53": {
+      "issue": "Cụm từ 'Lâu thuyền mỗi người một ngả' dùng cho thuyền là không phù hợp ngữ cảnh.",
+      "suggestion": "Hai chiếc lâu thuyền đi về hai hướng khác nhau / Hai chiếc lâu thuyền mỗi chiếc một ngả"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 827,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 3,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Lỗi chính tả dấu câu: 'ngoài nhân viên của công ty Xung Khung, người khác tuyệt đối bị từ chối vào trong' có dấu chấm lửng giữa câu không đúng chỗ.",
+      "suggestion": "Thay dấu chấm thành dấu phẩy: ...nhân viên của công ty Xung Khung, người khác..."
+    },
+    "21": {
+      "issue": "Dịch chưa thoát ý và thuần Việt: 'Nguyên Tâm Ấn không cần vận dụng hết sức cũng có thể phát huy bảy tám phần công lực' (chữ 'vận dụng' hơi thô so với cảnh giới tông sư, và 'Nguyên Tâm Ấn' có thể mượt hơn).",
+      "suggestion": "Nguyên Tâm Ấn vốn chẳng cần dùng hết sức cũng phát huy được bảy, tám phần"
+    },
+    "39": {
+      "issue": "Lỗi chính tả từ 'xuất thủ' bị dịch nhầm thành 'thưa/mời cô quẹt thẻ': 'mời cô quẹt thẻ nhân viên' trong bản gốc là 请她刷员工卡 (mời cô ấy quẹt thẻ nhân viên).",
+      "suggestion": "Yêu cầu cô quẹt thẻ nhân viên"
+    },
+    "56": {
+      "issue": "Thiếu dấu chấm câu cuối câu, bản dịch cụt ngủn.",
+      "suggestion": "Một nỗi sợ hãi và hoang mang chưa từng có ập đến trong lòng hắn."
+    },
+    "74": {
+      "issue": "Dùng từ 'vung lên' chưa chính xác với hành động '一摄' (nhiếp/nhiếp lấy, tóm lấy bằng nội lực/tay).",
+      "suggestion": "Mạnh Kỳ tay trái vung lên -> Mạnh Kỳ tay trái hất lên / tóm lấy"
+    },
+    "81": {
+      "issue": "Chữ '没有开口' nghĩa là không mở miệng, bản dịch dùng 'không dám mở miệng' là thêm thắt sắc thái chủ quan.",
+      "suggestion": "Sửa thành: 'không mở miệng.' hoặc 'chưa mở miệng.'"
+    },
+    "84": {
+      "issue": "Thiếu dịch vế '有本事就搞定六道来' (có bản lĩnh thì giải quyết/xử lý Lục Đạo rồi đến...). Bản dịch 'bảo Lục Đạo đến' là chưa sát nghĩa.",
+      "suggestion": "Sửa thành: 'có bản lĩnh thì giải quyết Lục Đạo rồi đến “Chủ Thế Giới” đánh ta đi!'"
+    }
+  }
+}

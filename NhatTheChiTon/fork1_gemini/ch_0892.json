@@ -1,0 +1,25 @@
+{
+  "id": 892,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "29": {
+      "issue": "Dịch sai cụm '咫尺天涯' thành 'Xích Tử Thiên Nhai' (lỗi lậm âm Hán Việt và sai nghĩa hoàn toàn).",
+      "suggestion": "Sửa 'Xích Tử Thiên Nhai' thành 'Cốm chân thành góc trời' hoặc giữ nguyên 'Trực xích thiên nhai' / dịch thoát ý là 'khoảng cách gần ngay trước mắt mà xa cách vạn dặm'."
+    },
+    "35": {
+      "issue": "Tiếp tục lỗi dịch '咫尺天涯' thành 'Xích Tử Thiên Nhai'.",
+      "suggestion": "Sửa 'Xích Tử Thiên Nhai' thành 'khoảng cách thước tấc'."
+    },
+    "70": {
+      "issue": "Lỗi chính tả: '乘乘兵车' bị dịch thành 'từng cỗ binh xa' nhưng nguyên tác là '乘乘' (thừa thừa/từng cỗ xe mã), tuy nhiên ở đây '乘' đếm xe thường dùng là cỗ, nhưng '乘乘' lặp từ có thể là lỗi OCR của bản raw (đáng lẽ là 辆辆 hoặc cỗ cỗ). Tuy nhiên cụm '乘乘兵车' dịch thoát là xe chiến, hoặc 'từng cỗ binh xa' chấp nhận được. Kiểm tra lại từ '乘乘': tiếng Trung '乘' đếm xe đọc là shèng (thừa). Dịch 'từng cỗ binh xa' đã ổn nghĩa, không bắt lỗi này.",
+      "suggestion": ""
+    },
+    "83": {
+      "issue": "Câu dịch 'Bọn họ kẻ thấp giọng thì thầm, kẻ sắc mặt ngưng trọng' lạm dụng cấu trúc Hán, đọc bị cứng và gượng gạo.",
+      "suggestion": "Bọn họ ai nấy thấp giọng thì thầm, sắc mặt ngưng trọng, rồi nhìn thấy đạo nhân tóc trắng Tề Hoàn Công."
+    }
+  }
+}

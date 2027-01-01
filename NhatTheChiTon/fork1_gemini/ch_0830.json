@@ -1,0 +1,97 @@
+{
+  "id": 830,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 4,
+  "flagged_count": 22,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'Xung Hông' là bản dịch sai pinyin của 苍穹 (Cương Khung), trong khi tên công ty game này dịch đúng ở câu [6] là 'Xung Hông' nhưng thực ra Cương Khung phải là Thương Khung. Tuy nhiên, ở đây cần xem xét tính chính xác của tên công ty.",
+      "suggestion": "Đổi 'Xung Hông' thành 'Thương Khung' cho đồng nhất với nghĩa gốc 苍穹."
+    },
+    "6": {
+      "issue": "Chữ 'Kinh Ngạch Thành' là lỗi convert từ 京垩城 (Kinh Thành), chữ '垩' là ký tự rác do lỗi OCR/text tiếng Trung. Tương tự, tên công ty 'Xung Hông' lặp lại lỗi như câu 3.",
+      "suggestion": "Sửa 'Kinh Ngạch Thành' thành 'Kinh Thành', sửa 'Xung Hông' thành 'Thương Khung'."
+    },
+    "7": {
+      "issue": "Lỗi chữ rác '垩' trong '警垩察' (cảnh sát), 'đại quy垩mô' (quy mô lớn), 'Kinh Ngạch Thành' (Kinh Thành), và cụm 'thủ đoạn sử dụng vũ khí sát thương quy mô lớn' dịch hơi lủng củng.",
+      "suggestion": "Sửa lại các lỗi chứa chữ rác '垩' thành từ chuẩn: cảnh sát, quy mô lớn, Kinh Thành; điều chỉnh lại câu cho mượt mà hơn."
+    },
+    "10": {
+      "issue": "Lỗi chữ rác '垩' trong '警垩察'.",
+      "suggestion": "Sửa 'xe cảnh sát' cho đúng chính tả."
+    },
+    "12": {
+      "issue": "Lỗi chữ rác '垩' trong '警垩察'.",
+      "suggestion": "Sửa 'Cảnh sát' cho đúng chính tả."
+    },
+    "13": {
+      "issue": "Lỗi dịch '吓了一条' (hết hồn/giật mình mà dịch thành 'sợ một con rắn/thằn lằn').",
+      "suggestion": "Sửa 'Không ít người giật mình' thay vì 'sợ một đường'."
+    },
+    "14": {
+      "issue": "Lỗi chữ rác '垩' trong '警垩察'.",
+      "suggestion": "Sửa thành 'vài chiếc xe cảnh sát' và 'vài cảnh sát'."
+    },
+    "18": {
+      "issue": "Dịch nhầm tên riêng Nam Cung Chong (南宫冲) thành Nam Cung Xung ở câu này.",
+      "suggestion": "Đồng nhất tên nhân vật thành Nam Cung Chong."
+    },
+    "23": {
+      "issue": "Lỗi chữ rác '垩' trong '警垩察', và 'lệnh bài' không phù hợp bối cảnh hiện đại (phải là lệnh捜 / lệnh khám xét / giấy phép).",
+      "suggestion": "Sửa thành 'Cảnh sát giơ lệnh khám xét ra.'"
+    },
+    "24": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Lỗi chữ rác '垩' trong '为首警垩察'.",
+      "suggestion": "Sửa thành 'Tên cảnh sát cầm đầu'."
+    },
+    "28": {
+      "issue": "Lỗi chữ rác '垩' trong '警垩察'.",
+      "suggestion": "Sửa thành 'cảnh sát trưởng' hoặc 'tên cảnh sát cầm đầu'."
+    },
+    "29": {
+      "issue": "Dính chữ phồn thể '著' (chương) và lỗi chữ rác '垩' trong '真垩相'.",
+      "suggestion": "Sửa thành 'Đổng Nguyên thầm suy đoán chân tướng sự việc.'"
+    },
+    "43": {
+      "issue": "Lỗi chính tả từ '肉垩体' trong bản gốc bị dịch dính ký tự lạ hoặc lọt chữ.",
+      "suggestion": "Sửa thành 'thể xác' hoặc 'nhục thể'."
+    },
+    "52": {
+      "issue": "Lỗi chính tả từ '警垩察' trong bản gốc.",
+      "suggestion": "Sửa thành 'cảnh sát'."
+    },
+    "53": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "60": {
+      "issue": "Lỗi chính tả từ '上垩位' trong bản gốc.",
+      "suggestion": "Sửa thành 'kẻ cả' hoặc 'ngôi cao'."
+    },
+    "70": {
+      "issue": "Lỗi chính tả từ '警垩察' trong bản gốc.",
+      "suggestion": "Sửa thành 'cảnh sát'."
+    },
+    "79": {
+      "issue": "Lỗi chính tả từ '警垩察' trong bản gốc.",
+      "suggestion": "Sửa thành 'cảnh sát'."
+    },
+    "81": {
+      "issue": "Lỗi đánh máy 'trên sạu vị' thành 'trên s垩vi'",
+      "suggestion": "Trong tòa nhà đối diện, người đàn ông uy nghiêm trong điện thoại hình ảnh há hốc miệng, cơ mặt co giật, đánh mất tinh thần và sự trầm ổn vốn có của kẻ bề trên lâu năm."
+    }
+  }
+}

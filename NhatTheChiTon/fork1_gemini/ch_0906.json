@@ -1,0 +1,17 @@
+{
+  "id": 906,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "14": {
+      "issue": "Đại từ nhảy ngôi: CN dùng '你' (ngươi/cậu), VI dịch 'nàng' là sai vai vế đối thoại giữa Vương Đồng và Mục Vân Nhạc.",
+      "suggestion": "Vân Nhạc cô nương, sao muội cứ cảm thấy kỳ lạ thế? Cứ mãi hỏi han vị tăng nhân này?"
+    },
+    "46": {
+      "issue": "Câu 'đặc biệt là trong điều kiện không có truyền thừa tốt mà nàng ấy đã sắp bước qua' có cấu trúc lủng củng và hơi cứng nhắc.",
+      "suggestion": "Đặc biệt là trong hoàn cảnh không có truyền thừa đỉnh cao, vậy mà nàng ấy đã sắp bước qua tầng thang trời thứ nhất rồi!"
+    }
+  }
+}

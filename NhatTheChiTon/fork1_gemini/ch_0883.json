@@ -1,0 +1,29 @@
+{
+  "id": 883,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "12": {
+      "issue": "Cụm từ 'nhân gian' dịch chưa sát nghĩa từ '人奸' (gian tế nhân tộc/nội gian loài người)",
+      "suggestion": "Đổi 'nhân gian' thành 'nội gian loài người' hoặc 'gian tế nhân tộc'."
+    },
+    "48": {
+      "issue": "Lỗi chính tả 'bạo垩力'",
+      "suggestion": "bạo lực"
+    },
+    "60": {
+      "issue": "Viết thường tên riêng 'Hắc giáp ma tướng' (đã xuất hiện là Hắc Giáp Ma Tướng ở câu 43, 44)",
+      "suggestion": "Hắc Giáp Ma Tướng"
+    },
+    "62": {
+      "issue": "Viết thường tên riêng 'Hắc giáp ma tướng'",
+      "suggestion": "Hắc Giáp Ma Tướng"
+    },
+    "64": {
+      "issue": "Viết thường tên riêng 'Hắc giáp ma tướng'",
+      "suggestion": "Hắc Giáp Ma Tướng"
+    }
+  }
+}

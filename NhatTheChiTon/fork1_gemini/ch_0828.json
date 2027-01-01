@@ -1,0 +1,29 @@
+{
+  "id": 828,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi gõ sai chính tả từ \"hào bạc\" (thiếu dấu hoặc sai từ gốc, gốc là ngân hồ/ánh bạc) và tên riêng Nam Cung Xung bị nhầm thành Nam Cung Chống ở một số chỗ.",
+      "suggestion": "Đổi \"hào bạc\" thành \"ánh bạc\" hoặc \"vạch bạc\"."
+    },
+    "10": {
+      "issue": "Dịch nhầm tên Nam Cung Xung thành Nam Cung Chong (giữ nguyên bính âm).",
+      "suggestion": "Đổi \"Nam Cung Chong\" thành \"Nam Cung Xung\"."
+    },
+    "31": {
+      "issue": "Cụm \"đòn gậy bổng quát tháo\" chưa thuần Việt và dịch thừa nghĩa từ \"gậy bổng\".",
+      "suggestion": "Đổi thành \"đòn gậy hét thẳng vào tâm can\" hoặc \"đòn gậy quát thẳng vào đầu\"."
+    },
+    "54": {
+      "issue": "Lỗi chính tả '垩人体的物质'",
+      "suggestion": "Sửa thành 'con người' hoặc 'nhân thể' tùy ngữ cảnh (垩 là lỗi OCR chữ 人)"
+    },
+    "73": {
+      "issue": "Thành ngữ '云淡风起' dịch cứng, tiếng Việt dùng 'bình chân như vại' hoặc 'thản nhiên'",
+      "suggestion": "Mạnh Kỳ nói một cách thản nhiên."
+    }
+  }
+}

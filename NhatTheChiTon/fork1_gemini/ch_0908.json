@@ -1,0 +1,29 @@
+{
+  "id": 908,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi chính tả từ '垩化'",
+      "suggestion": "Lực hút hóa thành lực đẩy (垩化 là lỗi gõ phím, cần đổi thành chữ Hán tương đương hoặc dịch thoát ý là biến thành/hóa thành)"
+    },
+    "37": {
+      "issue": "Lỗi chính tả từ '喉垩咙'",
+      "suggestion": "cổ họng dần khô khốc (bỏ chữ 垩 thừa)"
+    },
+    "68": {
+      "issue": "Cụm 'tựa như vừa từ Cửu U bước trở về nhân gian' dịch từ '似乎一下从九幽走回了现实', chữ '现实' nên dịch là 'hiện thực' hoặc 'thực tại' để giữ đúng sắc thái đối lập với không gian ảo ảnh/Cửu U thay vì dùng 'nhân gian'.",
+      "suggestion": "tựa như vừa từ Cửu U bước trở về hiện thực."
+    },
+    "91": {
+      "issue": "Câu '浑身竟有颤抖' dịch thoát ý nhưng '浑身竟有颤抖' thành 'toàn thân竟有 run rẩy' có chữ '竟有' dư thừa hoặc cấu trúc hơi cứng, có thể mượt hơn là 'toàn thân bất giác run lẩy bẩy'. Cụمة '将九品莲台绽放' dịch là 'phóng thích Cửu Phẩm Liên Đài' chưa thật sự chuẩn ngữ cảnh tiên hiệp, '绽放' là nở rộ/bung mở, ở đây là bung tỏa hào quang phòng thủ của liên đài.",
+      "suggestion": "Hoan Hỉ Bồ Tát toàn thân khẽ run rẩy, không kìm được mà thôi phát Cửu Phẩm Liên Đài."
+    },
+    "95": {
+      "issue": "Câu '苏孟简直匪夷所思！' chủ ngữ là Tô Mạnh nhưng vị ngữ '匪夷所思' (phi di sở tư: không thể tưởng tượng nổi) thường dùng để chỉ sự việc, hành động chứ không trực tiếp dùng cho người như vậy trong văn phong này.",
+      "suggestion": "Thủ đoạn của Tô Mạnh quả thực không thể tưởng tượng nổi!"
+    }
+  }
+}

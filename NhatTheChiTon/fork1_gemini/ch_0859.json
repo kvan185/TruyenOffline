@@ -1,0 +1,25 @@
+{
+  "id": 859,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "22": {
+      "issue": "Dùng đại từ 'hắn' cho Độ Thế Pháp Vương nhưng câu trước nhắc Phụng Điển Thần Sứ dễ gây lộn xộn chủ ngữ.",
+      "suggestion": "Hắn tuyệt đối không nói dối, bởi nếu Độ Thế Pháp Thân có thể phân tâm, đã sớm tự mình đến đây, nắm chắc phần thắng, hà tất phải phiền phức như vậy? -> Độ Thế Pháp Thân tuyệt đối không nói dối, bởi nếu có thể phân tâm, đã sớm tự mình đến đây nắm chắc phần thắng, hà tất phải phiền phức như vậy?"
+    },
+    "24": {
+      "issue": "Đại từ 'hắn' không rõ nghĩa (chỉ Mạnh Kỳ hay Độ Thế Pháp Thân)",
+      "suggestion": "Nếu hắn dốc toàn lực, gần như đánh cược tất cả... -> Nếu Mạnh Kỳ dốc toàn lực, gần như đánh cược tất cả..."
+    },
+    "27": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "52": {
+      "issue": "Cụm 'sen bước nhẹ nhàng' là dịch thô từ '莲步轻移' (liên bộ khinh di), nghe cứng nhắc và lậm cấu trúc Hán.",
+      "suggestion": "gót sen khẽ dịch"
+    }
+  }
+}

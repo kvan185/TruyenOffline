@@ -1,0 +1,49 @@
+{
+  "id": 858,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Dư chữ '垩' trong '肉垩体' lọt từ bản convert.",
+      "suggestion": "nhục thân"
+    },
+    "20": {
+      "issue": "Câu văn dịch bị vụn và hơi cẩu thả phần cuối.",
+      "suggestion": "vóc người không cao không thấp, không mập không ốm, hòa lẫn trong đám đông. Hắn thậm chí không thèm kiểm tra xem Lâm Khang đã chết hẳn hay chưa, cũng chẳng buồn liếc mắt nhìn lấy một cái, liền lao thẳng về phía cửa sổ, dường như vô cùng tự tin vào kỹ năng ám sát của mình."
+    },
+    "34": {
+      "issue": "Dư chữ '垩' trong '肉垩体'.",
+      "suggestion": "nhục thân"
+    },
+    "35": {
+      "issue": "Dính chữ '垩' trong '杀手垩组织'.",
+      "suggestion": "tổ chức sát thủ"
+    },
+    "37": {
+      "issue": "Dính chữ '垩' trong '长垩老'.",
+      "suggestion": "trưởng lão"
+    },
+    "39": {
+      "issue": "Cụm 'câu cá chấp pháp' dùng từ lóng hiện đại không phù hợp văn phong tiên hiệp cổ trang.",
+      "suggestion": "muốn giăng câu chấp pháp"
+    },
+    "44": {
+      "issue": "Lỗi đánh máy ký tự lạ '垩' trong từ 'an垩全'",
+      "suggestion": "an toàn"
+    },
+    "45": {
+      "issue": "Dịch chữ '为明' thành 'làm minh' chưa thoát nghĩa văn phong, ở đây là 'lấy... làm sáng/làm chủ đạo' hoặc 'dùng... làm gốc'. Cụm '菩萨欢喜织' phía sau cũng chưa thoát ý kết hợp",
+      "suggestion": "xem 'Cực Lạc Vô Biên Chỉ' của Hoan Hỉ Bồ Tát làm chủ, 'Bồ Tát Hoan Hỉ Chức' sinh ra từ Cửu Phẩm Liên Đài quấn lấy từ trong bóng tối"
+    },
+    "49": {
+      "issue": "Lỗi đánh máy ký tự lạ '垩' trong từ '暗垩杀神剑'",
+      "suggestion": "Ám Sát Thần Kiếm"
+    },
+    "61": {
+      "issue": "Từ 'bất giác' và 'không khỏi' bị trùng nghĩa (pleonasm) trong cụm 'không khỏi bất giác'",
+      "suggestion": "không khỏi rùng mình một cái / bất giác rùng mình một cái"
+    }
+  }
+}

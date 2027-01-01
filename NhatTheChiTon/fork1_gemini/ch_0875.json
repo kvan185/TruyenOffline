@@ -1,0 +1,21 @@
+{
+  "id": 875,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "19": {
+      "issue": "Dùng từ 'triều đại tà ma' nghe sai ngữ cảnh và Hán Việt cho từ 魔之潮/魔潮 (ma triều).",
+      "suggestion": "triều lướt tà ma"
+    },
+    "27": {
+      "issue": "Cấu trúc liệt kê 'vừa đau khổ, vừa phẫn nộ, lại vừa thở dài và tê liệt' lủng củng, đổi 'mặt' từ danh từ sang động từ/tính từ không mượt.",
+      "suggestion": "vừa đau khổ, phẫn nộ, lại thở dài trong tê dại"
+    },
+    "31": {
+      "issue": "Lỗi đánh máy chính tả '粱稻' dịch thành 'lúa má' nhưng chữ Hán gõ sai (lương mễ/lúa gạo). Ở đây '粱稻' có thể giữ là lúa nước/lúa mạch. Lỗi chính tả tiếng Việt '粱稻' dịch là 'lúa má' chưa chuẩn.",
+      "suggestion": "lúa gạo"
+    }
+  }
+}

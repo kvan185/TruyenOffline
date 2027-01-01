@@ -1,0 +1,33 @@
+{
+  "id": 896,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Từ '打垩压' có ký tự lạ do lỗi OCR hoặc gõ phím.",
+      "suggestion": "Đổi thành 'đả áp'."
+    },
+    "15": {
+      "issue": "Sai tên chiêu thức và lỗi dịch thuật đoạn 'Ni Hoàn. Phiên Thiên Ấn... Ngũ Kỷ Ấn'.",
+      "suggestion": "Sửa thành: '...tổ khiếu. Khai Thiên Ấn và Âm Dương Ấn giao nhau ở hai tay, Tứ Tượng Ấn và Hư Không Ấn dung hợp hai chân...' (hoặc giữ nguyên các ấn đúng tên trong bản gốc, riêng Ngũ Kỷ Ấn/Vụ Kỷ Ấn/Vô Cực Ấn tùy theo bản convert, kiểm tra lại '戊己印' là Mậu Kỷ Ấn)."
+    },
+    "16": {
+      "issue": "Dùng từ 'rình rập' không phù hợp với ngữ cảnh hai nguyên thần/pháp tướng dung hợp.",
+      "suggestion": "Đổi thành 'chuyển động' hoặc 'nhúc nhích'."
+    },
+    "19": {
+      "issue": "Dùng từ 'rình rập' sai ngữ cảnh, 'mạnh dạn' không hợp văn phong tiên hiệp.",
+      "suggestion": "Sửa thành: 'Tiếng lách tách, Nguyên Thần và Pháp Tướng quấn quýt dung hợp, tốc độ đột ngột tăng nhanh, mạnh mẽ phóng ra vô lượng thanh quang!'"
+    },
+    "38": {
+      "issue": "Từ '果垩然' có ký tự lạ do lỗi.",
+      "suggestion": "Đổi thành 'quả nhiên'."
+    },
+    "43": {
+      "issue": "Lỗi chính tả 'không tởi' -> 'không tởi' hoặc 'chưa chắc chính mình đã không làm được' trong bản dịch dùng từ 'chưa chắc chính mình đã không垩行' bị lỗi font chữ '垩行'.",
+      "suggestion": "chưa chắc chính mình đã không làm được"
+    }
+  }
+}

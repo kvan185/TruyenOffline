@@ -1,0 +1,17 @@
+{
+  "id": 916,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "17": {
+      "issue": "Câu văn tiếng Việt bị cắt vụn bởi dấu chấm thành ba câu độc lập, làm đứt gãy mạch văn so với bản gốc.",
+      "suggestion": "Hai người sợ mất mật, vội vàng bỏ chạy, bay về phía nơi Trường Sinh Thiên trở về, giống như thiếu hiệp mới bước chân vào giang hồ gặp trắc trở, liền tìm kiếm sự che chở của sư trưởng."
+    },
+    "62": {
+      "issue": "Dịch cụm từ '沾因果' (Chiêm Nhân Quả) thành 'Chiêm Nhân Quả' không chính xác về nghĩa Phật học/võ hiệp trong bối cảnh này, chữ Chiêm (沾) ở đây nghĩa là dính, vướng mắc, nhiễm. Cần đổi thành Dính Nhân Quả.",
+      "suggestion": "Dính Nhân Quả"
+    }
+  }
+}

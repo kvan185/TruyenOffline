@@ -1,0 +1,21 @@
+{
+  "id": 846,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 99,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "37": {
+      "issue": "Cụm '将手踏入' dịch thành 'đưa tay vào' là chưa chính xác với hành động nắm lấy thần binh.",
+      "suggestion": "Đưa tay chộp lấy / Đưa tay vươn tới"
+    },
+    "81": {
+      "issue": "Cụm 'vẫn một bộ thanh sam' lậm cấu trúc tiếng Trung.",
+      "suggestion": "hắn vẫn mặc thanh sam"
+    },
+    "97": {
+      "issue": "Từ 'bạo毙' nghĩa là chết bất đắc kỳ tử (chết thình lình/đột tử), dịch là 'bạo bệnh qua đời' là lệch nghĩa.",
+      "suggestion": "Đại Tấn hoàng đế đột tử"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 904,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "23": {
+      "issue": "Chỗ này dịch '天榜' thành 'Nhân Bảng' là sai nghĩa so với bản gốc.",
+      "suggestion": "Mục Vân Nhạc lật xem Thiên Bảng, thấy không có thay đổi gì lớn so với hai năm trước, liền trực tiếp bỏ qua, nhìn sang Địa Bảng."
+    },
+    "42": {
+      "issue": "Lỗi lặp từ 'ngày nay ngày nay'",
+      "suggestion": "Nếu hắn còn sống, vào lúc này, Địa Bảng ai người có thể địch?"
+    },
+    "46": {
+      "issue": "Dùng từ 'người' chưa chuẩn, xưng hô tôn kính phải dùng 'ngài'",
+      "suggestion": "Lương tiền bối, chúng ta hộ tống ngài!"
+    }
+  }
+}

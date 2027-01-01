@@ -1,0 +1,37 @@
+{
+  "id": 870,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi gõ phím từ bản gốc Trung Quốc (dính chữ 垩 trong 'đại垩日', 'chúng dại')",
+      "suggestion": "đại nhật"
+    },
+    "32": {
+      "issue": "Lỗi gõ phím từ bản gốc Trung Quốc (dính chữ 垩 trong 'chưởng垩老')",
+      "suggestion": "trưởng lão"
+    },
+    "41": {
+      "issue": "Dịch chưa mượt đoạn '无处不在周旋'",
+      "suggestion": "Thiên Tiên chỉ còn lại thi thân cùng động thiên trong cơ thể, e rằng không giết nổi Địa Tiên có đặc trưng Truyền Thuyết. Nếu có thêm Tô Vô Danh tương trợ, Lục Đại chưa chắc đã không thể chống cự, nhưng Bắc Cực Chân Long cùng Tiên Thiên Thần Thi thì phải dựa vào khả năng tung hoành vô sở bất tại của Tô Vô Danh rồi."
+    },
+    "43": {
+      "issue": "Từ 'lạch cạch' chưa phù hợp với tiếng sấm sét lửa điện",
+      "suggestion": "Bắc Cực Chân Long từ đầu đến cuối đồng thời trúng kiếm, một ngàn hai trăm sáu mươi chín vị trí trên thân thể khổng lồ đều bị chém trúng, đùng đùng đùng đùng, ánh lửa cùng tia điện lóe lên thành mảng, lan tràn từ hai sừng kéo dài đến tận đuôi."
+    },
+    "49": {
+      "issue": "Dùng từ 'kẻ', 'người' chưa trang trọng cho tăng nhân trong đạo Phật tu vi cao",
+      "suggestion": "Mấy bóng người kia chính là những vị hòa thượng mặc tăng bào vàng, khoác cà sa đỏ, người dẫn đầu có dung mạo tuấn lãng, thoáng nét ưu tư, chính là sư phụ của Mạnh Kỳ – Huyền Bi. Họ vừa xuất hiện liền khoanh chân ngồi xuống, kết thành Tiểu Thai Tạng trận pháp, vị thì cầm xá lợi lưu ly, vị thì nắm giữ các loại Phật bảo, còn Huyền Bi gõ mõ, miệng thấp thoáng niệm kinh văn, từng đạo chữ Vạn màu vàng bay ra, tịnh hóa tử khí, vây chặt lấy Tiên Thiên Thần Thi."
+    },
+    "51": {
+      "issue": "Câu '底蕴深厚' dịch là 'nội tình thâm hậu' hơi cứng",
+      "suggestion": "Muốn đối phó với Sinh Tử Vô Thường Tông, sao có thể không tìm chuyên gia? Mà Sinh Tử Vô Thường Tông truyền thừa mấy vạn năm, nền tảng thâm hậu, Mạnh Kỳ sao dám khinh suất!"
+    },
+    "57": {
+      "issue": "Câu '得道者多助，失道者寡助' là câu danh ngôn cổ, dịch thành văn xuôi thông thường làm mất đi khí chất",
+      "suggestion": "\"Ngươi vẫn chưa hiểu sao? Người chính nghĩa được giúp nhiều, kẻ phi nghĩa ít kẻ giúp!\""
+    }
+  }
+}

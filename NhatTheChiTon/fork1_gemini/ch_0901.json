@@ -1,0 +1,45 @@
+{
+  "id": 901,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "Dịch chưa mượt và lạm dụng từ: 'mắt ngươi chớp chớp' sai đại từ (nhân vật là Mạnh Kỳ), 'áo xanh áo choàng nhẹ' lủng củng, 'điệu trai' là tiếng lóng hiện đại không hợp phong cách kiếm hiệp.",
+      "suggestion": "Khi ra khỏi cổng Tẩy Kiếm Các, Mạnh Kỳ đang định cất bước bay đi, bỗng trước mắt loé lên, xuất hiện một bóng người. Y mặc áo xanh đơn giản, trẻ trung tuấn tú, đứng đó nhưng lại như đang ở nơi xa xôi vô tận, toàn thân trống rỗng, không ta không người."
+    },
+    "15": {
+      "issue": "Lỗi dịch thô: 'Bất minh cảm giác đạm đạm dâng lên' và 'linh quang nhất sát' (lọt tiếng Trung/Hán Việt gượng gạo).",
+      "suggestion": "Một cảm giác khó tả lờ mờ dâng lên, Mạnh Kỳ chợt lóe linh quang, lúc nhìn lại Tô Vô Danh thì thấy vô cùng quen thuộc, y thốt lên:"
+    },
+    "21": {
+      "issue": "Gõ nhầm chữ Hoa/Việt lẫn lộn: 'Hạ Ngã' thay vì 'Tha Ngã'.",
+      "suggestion": "Dung hợp một phần “Tha Ngã” chính là đã mở ra cửa ải Truyền Thuyết sao? Vậy chẳng phải Tô Vô Danh đã tự mình mở ra cánh cửa đó rồi hay sao?"
+    },
+    "22": {
+      "issue": "Gõ nhầm chữ Hoa/Việt: 'Hạ Ngã' thay vì 'Tha Ngã'.",
+      "suggestion": "...tồn tại dưới dạng ‘Tha Ngã’ chưa dung hợp, đồng thời ngụy tạo và cắt đứt trùng trùng nhân quả nhằm qua mặt đối thủ..."
+    },
+    "28": {
+      "issue": "Gõ nhầm chữ Hoa/Việt: 'Hạ Ngã' thay vì 'Tha Ngã'.",
+      "suggestion": "“Tô tiền bối, vậy phải làm sao để cắt đứt liên hệ giữa ‘Tha Ngã’ và ‘Bản Ngã’?”"
+    },
+    "34": {
+      "issue": "Từ 'Hừ' không phù hợp ngữ cảnh thở phào nhẹ nhõm (thường 'Hừ' biểu thị bất mãn hoặc coi thường).",
+      "suggestion": "Phào một tiếng, Mạnh Kỳ lặng lẽ thở phào nhẹ nhõm, phương hướng của mình không sai!"
+    },
+    "35": {
+      "issue": "Gõ nhầm chữ Hoa/Việt: 'Hạ Ngã' thay vì 'Tha Ngã'.",
+      "suggestion": "“Liên hệ giữa ‘Bản Ngã’ và ‘Tha Ngã’ bắt nguồn từ Đại Đạo..."
+    },
+    "39": {
+      "issue": "Gõ nhầm chữ Hoa/Việt: 'Hạ Ngã' thay vì 'Tha Ngã'.",
+      "suggestion": "...thì không chỉ cần chém đứt liên hệ giữa ‘Bản Ngã’ và ‘Tha Ngã’, bởi vì mỗi kiếp trong túc thế luân hồi của ngươi đều sẽ biến thành hắn, dung hợp vào ‘Bản Ngã’..."
+    },
+    "54": {
+      "issue": "Lỗi chính tả tiếng Việt: \"thuê\" hoặc \"giữ\" thay vì dùng chữ Hán-Việt lai tạp \"收著\" (thu triệt thành thu著)",
+      "suggestion": "Nàng cứ giữ giúp ta"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 860,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "24": {
+      "issue": "Lỗi chính tả từ 'cản'",
+      "suggestion": "Đội khăn cản -> Đội khăn cân"
+    },
+    "53": {
+      "issue": "Lỗi chính tả 'occupy/spread' dịch thành chữ 'đổ' dư thừa: 'chiếm垩据了'",
+      "suggestion": "Triệu Cảnh Thế vô cùng đau lòng, nhưng nghĩ đến hậu quả nếu chuyện làm lớn, nghĩ đến việc bản thân không có năng lực giữ chân Cuồng Đao, chỉ đành nhẫn nhịn, ngay cả với sự tích lũy phong phú qua bao đời của hoàng thất, túi bảo vật này cũng chiếm một phần không nhỏ, việc này chẳng khác nào chặt đứt một cánh tay!"
+    },
+    "63": {
+      "issue": "Lỗi chính tả 'là' thành 's': 'đi đâu s,'",
+      "suggestion": "Nhưng khi Tô Ly hỏi nên đi đâu, Mạnh Kỳ lại chẳng biết phải trả lời thế nào, đại kiếp đã tới, thiên hạ tuy lớn, nhưng liệu có nơi nào là chốn đào nguyên?"
+    }
+  }
+}

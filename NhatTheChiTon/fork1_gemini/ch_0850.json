@@ -1,0 +1,17 @@
+{
+  "id": 850,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "58": {
+      "issue": "Lỗi lậm cấu trúc Hán trong cụm 'trung hạ tầng'.",
+      "suggestion": "tầng lớp trung và hạ tầng -> tầng lớp trung lưu và hạ lưu"
+    },
+    "65": {
+      "issue": "Dùng từ Hán Việt 'Ti chức' nghe chưa mượt trong văn cảnh võ hiệp quen dùng từ thuộc hạ.",
+      "suggestion": "Ti chức -> Thuộc hạ"
+    }
+  }
+}

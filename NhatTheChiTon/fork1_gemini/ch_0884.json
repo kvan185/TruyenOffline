@@ -1,0 +1,37 @@
+{
+  "id": 884,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "15": {
+      "issue": "Lỗi font chữ Hán lọt vào bản dịch (垩)",
+      "suggestion": "một ngón tay chỉ trời, một ngón tay chạm đất"
+    },
+    "17": {
+      "issue": "Lỗi font chữ Hán lọt vào bản dịch (垩)",
+      "suggestion": "một ngón tay chỉ trời, một ngón tay chạm đất"
+    },
+    "33": {
+      "issue": "Lỗi font chữ Hán lọt vào bản dịch (垩)",
+      "suggestion": "đại kiếp cao trào"
+    },
+    "39": {
+      "issue": "Lỗi font chữ Hán lọt vào bản dịch (垩)",
+      "suggestion": "Đại Nhật Phổ Chiếu"
+    },
+    "41": {
+      "issue": "Cụm từ 'cùng trường đao của Mạnh Kỳ' đặt cuối câu Hán Việt và lậm cấu trúc, diễn đạt chưa thuận miệng.",
+      "suggestion": "cuối cùng tạo thành thế trận phối hợp với trường đao của Mạnh Kỳ."
+    },
+    "46": {
+      "issue": "Dùng từ 'diệt thế chi diễm' hơi lậm Hán Việt ở vế cuối câu.",
+      "suggestion": "cây Phượng Sí Hắc Kim Thương được bao phủ bởi một tầng ngọn lửa hủy diệt!"
+    },
+    "48": {
+      "issue": "Cụm từ 'Pháp Thân yêu tộc của ta' chưa tự nhiên, đổi trật tự cho đúng khẩu khí võ hiệp.",
+      "suggestion": "Pháp Thân của yêu tộc chúng ta sẽ tới"
+    }
+  }
+}

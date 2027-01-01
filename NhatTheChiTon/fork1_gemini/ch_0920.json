@@ -1,0 +1,25 @@
+{
+  "id": 920,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "51": {
+      "issue": "Từ '孕育著' trong bản gốc dùng chữ Hán phồn thể (著), bản dịch dùng từ 'chứa đựng' nhưng 'Keng keng cạch cạch' miêu tả tiếng đàn chưa thực sự tự nhiên bằng tiếng Việt.",
+      "suggestion": "Đinh đang lách cách, Nguyễn Ngọc Thư gảy lên một khúc cầm du dương..."
+    },
+    "58": {
+      "issue": "Lỗi lặp từ 'trong' (vào sâu trong hư không thần bí).",
+      "suggestion": "Tiếng nói văng vẳng, La Thắng Y biến mất vào sâu chốn hư không thần bí, cũng chẳng hỏi Mạnh Kỳ dựa vào đâu mà có thể tìm được kiếp sau của mình."
+    },
+    "60": {
+      "issue": "Cụm 'nơi thâm sâu Linh Sơn' hơi cứng, mang âm hưởng Hán Việt lộ liễu.",
+      "suggestion": "“Vị kia ở nơi thâm sơn cùng cốc của Linh Sơn……” hoặc “Vị kia ở sâu trong Linh Sơn……”"
+    },
+    "63": {
+      "issue": "Câu 'không nỡ ngoảnh đầu nhìn lại' dịch thoát ý chữ '不堪回首' (bất kham hồi thủ) nhưng chưa chuẩn sắc thái văn học tiên hiệp.",
+      "suggestion": "Chúng như thể vừa nhìn thấy những ký ức không dám ngoảnh đầu nhìn lại thuở trước."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 925,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ '6大先生' bị sót số Trung Quốc trong bản dịch.",
+      "suggestion": "Sửa thành 'Lục đại tiên sinh'."
+    },
+    "35": {
+      "issue": "Lỗi lặp từ '比孟奇比更决绝'.",
+      "suggestion": "Sửa thành 'quyết liệt hơn Mạnh Kỳ'."
+    },
+    "36": {
+      "issue": "Thiếu chữ trong câu 'từng sợi tóc trước trán Giang Chỉ Vi đứt lìa' (đầu 一根根断落).",
+      "suggestion": "Sửa thành 'từng sợi tóc trước trán Giang Chỉ Vi đứt lìa'."
+    },
+    "56": {
+      "issue": "Lỗi chính tả từ '菩萨树枝' trong bản Trung dịch thành 'cành bồ đề' ở câu 55 nhưng câu 56 lại dịch là 'Cành bồ đề', tuy nhiên trong câu 56 nguyên tác viết là '菩萨树枝' (Bồ Tát thụ chi), gõ nhầm từ chữ 菩提 (Bồ Đề) thành 菩萨 (Bồ Tát).",
+      "suggestion": "Sửa '菩萨树枝' thành 'cành bồ đề' cho nhất quán với cảnh giới và đoạn trước."
+    },
+    "77": {
+      "issue": "Thiếu chữ 'phát' trong từ 'phát hiện'.",
+      "suggestion": "Sửa 'không muốn bị kẻ khác phát hiện' thành 'không muốn bị kẻ khác phát hiện'."
+    }
+  }
+}

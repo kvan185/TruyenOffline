@@ -1,0 +1,21 @@
+{
+  "id": 845,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "1": {
+      "issue": "Trời trong khí sạch nghe cứng và Hán việt",
+      "suggestion": "Trời trong gió mát"
+    },
+    "12": {
+      "issue": "Không thể tới đây không sát nghĩa bằng 'không kịp tới' hoặc 'không đến dự được'",
+      "suggestion": "không kịp tới dự"
+    },
+    "71": {
+      "issue": "Dùng từ 'top ba mươi' mang văn phong hiện đại, không phù hợp với ngữ cảnh kiếm hiệp/tiên hiệp.",
+      "suggestion": "Trinta hàng đầu thiên hạ / ba mươi vị trí đầu thiên hạ"
+    }
+  }
+}

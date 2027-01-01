@@ -1,0 +1,53 @@
+{
+  "id": 832,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai từ '姥姥' (lão lão/bà ngoại/bà mụ trong Thiến Nữ U Hồn chỉ Thụ Yêu姥姥, ở đây là quái vật cây thành tinh). Bản dịch dịch thành 'Ngoại Tổ' là sai hoàn toàn.",
+      "suggestion": "Lão Yêu"
+    },
+    "1": {
+      "issue": "Lỗi chính tả '肉垩体', bản dịch thoát ý nhưng nguyên tác tiếng Trung có lỗi gõ phím. Tuy nhiên bản dịch 'thân xác' là chấp nhận được, có thể bỏ qua hoặc giữ nguyên.; Cụm 'giải quyết thành công' nghe rất hiện đại và lạc điệu với văn phong tiên hiệp/cổ phong.",
+      "suggestion": "đi tiểu xong"
+    },
+    "7": {
+      "issue": "Dịch sai tên thế giới '倩女幽魂世界' (Thiến Nữ U Hồn thế giới). Bản dịch dịch thành 'Truyền Thuyết Nữ Yêu'.",
+      "suggestion": "thế giới Thiến Nữ U Hồn"
+    },
+    "12": {
+      "issue": "Dịch thoát ý từ '姥姥' thành 'Ngoại Tổ', sai hoàn toàn bối cảnh nhân vật.",
+      "suggestion": "Lão Yêu"
+    },
+    "21": {
+      "issue": "Lỗi dịch tên nhân vật '聂小倩' thành 'Nhiếp Tiểu Thiến' (trong khi ở câu [15] dịch là 'Nhiết Tiểu Khiên', cần thống nhất).",
+      "suggestion": "Nhiếp Tiểu Khiên"
+    },
+    "37": {
+      "issue": "Lỗi chính tả từ '颗' (cây cối dùng lượng từ 'cây' hoặc 'khỏa'). Bản dịch viết '颗有乌鸦巢穴的白杨树' nhưng tiếng Việt dịch là 'cây bạch dương' rồi lại gõ nhầm 'cây bạch dương có tổ quạ kia' - à nhầm, tiếng Việt viết '颗' thành 'cây' nhưng từ '颗' là sai chính tả tiếng Trung, tiếng Việt dịch 'tới cây có'. Lỗi ở bản dịch tiếng Việt: 'cây bạch dương' lặp từ 'cây'.",
+      "suggestion": "cây bạch dương có tổ quạ"
+    },
+    "38": {
+      "issue": "Câu tiếng Trung '见状，姥姥负隅顽抗' (Thấy vậy, Lão Yêu ngoan cố chống cự). Bản dịch dịch 'Lão Yêu bà' nhưng ở câu [12] lại dịch là 'Ngoại Tổ', cần thống nhất dịch là 'Lão Yêu'.",
+      "suggestion": "Lão Yêu"
+    },
+    "55": {
+      "issue": "Lỗi chính tả từ '垩人' (chữ '垩' bị lỗi font thành chữ Hán thay vì chữ 'người')",
+      "suggestion": "chuyển thế thành người"
+    },
+    "61": {
+      "issue": "Dùng từ 'lão bà' chưa chuẩn xác với ngữ cảnh gốc '姥姥' (Lão Mẫu/bà ngoại)",
+      "suggestion": "Lão Mẫu hoan hô một tiếng"
+    },
+    "67": {
+      "issue": "Lỗi gõ phím từ '中垩央' (chữ '垩' lọt vào giữa chữ Trung và chữ Ương)",
+      "suggestion": "trung tâm"
+    },
+    "69": {
+      "issue": "Dùng 'lão bà' không khớp với nhân vật 姥姥",
+      "suggestion": "Tiếng của Lão Mẫu vang vọng rồi dần nhỏ đi"
+    }
+  }
+}

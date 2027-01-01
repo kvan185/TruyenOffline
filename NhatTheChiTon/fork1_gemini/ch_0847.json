@@ -1,0 +1,49 @@
+{
+  "id": 847,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "10": {
+      "issue": "Dùng từ '垩' lọt vào bản dịch tiếng Việt ('cao chọc trời san sát' là dịch từ 垩大树林立, chữ 垩 bị dính vào).",
+      "suggestion": "Nơi đây cây cối cao lớn rợp trời san sát..."
+    },
+    "11": {
+      "issue": "Chữ '垩' lọt vào tiếng Việt ('đại sự').",
+      "suggestion": "Tổng bộ đầu mất tích quả thực là đại sự chưa từng có tại Lục Phiến Môn..."
+    },
+    "36": {
+      "issue": "Dịch '自身六扇门' thành 'thấy thân Lục Phiến Môn' hoặc 'trong Lục Phiến Môn của mình' chưa thoát ý, chữ '自身' ở đây nghĩa là 'bản thân Lục Phiến Môn / trong Lục Phiến Môn'.",
+      "suggestion": "Không ngờ bản thân Lục Phiến Môn lại có một vị “Đại tông sư”..."
+    },
+    "42": {
+      "issue": "Lỗi chính tả '垩基' (bị dính lỗi OCR do chữ cơ 基 bị tách thành 垩)",
+      "suggestion": "Triệu Hằng vẫn chưa kịp đăng cơ."
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'đại垩事' (đại sự)",
+      "suggestion": "Trong Chu Y Lâu, 'Phi Long Thần bộ' Triệu Minh Triệt, 'Long Trảo Thần bộ' Kha Dự Chương cùng tám vị Thần bộ đều tề tựu – xảy ra chuyện lớn như Tổng bộ đầu mất tích, mấy vị Thần bộ đang tuần tra bên ngoài đều thông qua biện pháp khẩn cấp, tất cả đều trở về Thần Đô trong vòng ba ngày."
+    },
+    "47": {
+      "issue": "Lỗi chính tả 'trung垩央' (trung ương)",
+      "suggestion": "Mà ở phía trên họ, Triệu Hằng mặc hoàng bào màu vàng sáng, từng dải kim long quấn quanh, khí độ trầm ổn, ngồi ngay ngắn ở trung ương, hai bên mỗi bên một chiếc ghế, lần lượt ngồi là Thượng thư Tả bộc xạ, Thôi Diễn của Bình Tân Thôi thị, cùng Thượng thư Hữu bộc xạ, Tống Thủ Nhân của Lư Dương Tống thị, họ là Tả Hữu nhị tướng của Chính sự đường, đại diện cho Chính sự đường mà đến."
+    },
+    "48": {
+      "issue": "Lỗi chính tả '垩朝会' (triều hội)",
+      "suggestion": "Sau khi trao đổi và thương thảo trong hai ba ngày trước, đến hôm nay khi triều hội chính thức đề cập đến vấn đề Tổng bộ đầu, Chính sự đường đã nhanh chóng đạt được sự thống nhất."
+    },
+    "49": {
+      "issue": "Lỗi chính tả 'gia垩族' (gia tộc)",
+      "suggestion": "Đối với các thế gia đỉnh cấp mà nói, tuy vì lợi ích tổng thể mà buông lỏng sự kiểm soát đối với Triệu thị ở Thần Đô, nhưng ai cam tâm tụt hậu, đều đang dốc sức trở thành gia tộc Pháp thân mới, cho nên, khi cần tranh giành lợi ích, khi cần kiềm chế Triệu gia, họ không hề nương tay, ngầm liên kết thông đồng, hình thành đại thế, một hơi cướp lấy vị trí Tổng bộ đầu từ tay Triệu gia!"
+    },
+    "52": {
+      "issue": "Lỗi chính tả 'gia垩族' (gia tộc)",
+      "suggestion": "Thực lực của họ đủ mạnh, sau lưng lại có thế gia đỉnh cấp, ai cũng hy vọng trở thành Tổng bộ đầu, tất cả đều xem các đại gia tộc ngầm liên lạc và trao đổi thế nào, mà hai người sau mới trở về không quá một canh giờ, vẫn chưa rõ kết quả thảo luận của Chính sự đường, nhất thời khó tránh khỏi khẩn trương."
+    },
+    "68": {
+      "issue": "Thừa dấu ngoặc đơn mở phía cuối câu",
+      "suggestion": "\"Ngươi dám!\""
+    }
+  }
+}

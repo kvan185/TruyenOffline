@@ -1,0 +1,21 @@
+{
+  "id": 852,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "32": {
+      "issue": "Lỗi đánh máy \"垩\" lọt vào câu",
+      "suggestion": "Nữ cường giả Ngoại Cảnh tương tự không phải là ít, mỗi một vị nữ Bồ Tát của Tố Nữ Đạo đều có thể đảm đương việc này. Vấn đề nằm ở chỗ, một cường giả Ngoại Cảnh làm sao có thể lặng lẽ lẻn vào tẩm cung của Hoàng đế mà không ai hay biết? Thần Đô Triệu thị vốn dĩ sở hữu và chiêu mộ số lượng cường giả nhiều hơn hẳn các thế gia khác!"
+    },
+    "40": {
+      "issue": "Thiếu mất thời gian '半个时辰' (nửa canh giờ) trong câu gốc ('半个时辰，张禹金章刚将冯征提出...').",
+      "suggestion": "Bẩm Tổng bộ đầu, nửa canh giờ trước, Kim chương Trương Vũ vừa mới..."
+    },
+    "41": {
+      "issue": "Cụm 'tạo nên để gây khó dễ' dịch thoát ý chữ '掺沙子' (cài cát vào, hàm ý chọc phá, gài người vào quấy rối) chưa sát nghĩa võ hiệp.",
+      "suggestion": "vốn là Kim chương bộ đầu được cài vào để quấy rối."
+    }
+  }
+}

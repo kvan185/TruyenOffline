@@ -1,0 +1,37 @@
+{
+  "id": 874,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Lỗi gõ phím '长垩老'",
+      "suggestion": "Trưởng lão"
+    },
+    "5": {
+      "issue": "Lỗi gõ phím '大垩事'",
+      "suggestion": "Chuyện lớn"
+    },
+    "26": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "44": {
+      "issue": "Lỗi gõ phím '镇垩压', có thừa chữ '垩'.",
+      "suggestion": "镇压"
+    },
+    "46": {
+      "issue": "Lỗi gõ phím '占垩据', có thừa chữ '垩'.",
+      "suggestion": "占据"
+    },
+    "66": {
+      "issue": "Dịch cụm '经常出现' thành 'như cơm bữa' là quá văn nói hiện đại, không hợp văn phong tiên hiệp cổ trang.",
+      "suggestion": "sẽ diễn ra thường xuyên"
+    },
+    "72": {
+      "issue": "Dư dấu ngoặc đơn mở '(' ở cuối câu.",
+      "suggestion": "Lại là một lần nhiệm vụ luân hồi."
+    }
+  }
+}

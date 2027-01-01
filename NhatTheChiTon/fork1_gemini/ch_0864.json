@@ -1,0 +1,29 @@
+{
+  "id": 864,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "10": {
+      "issue": "Cụm 'tỷ phút chốc/thời gian ngắn' bị dịch thô 'phân phút phút' hoặc lặp từ không thuần Việt (分分钟钟 -> phân phút / trong chớp mắt).",
+      "suggestion": "thì chỉ trong chớp mắt sẽ bị Lục Đạo phát hiện"
+    },
+    "17": {
+      "issue": "Từ '贱役' nghĩa là việc tiện dịch/việc hèn mọn, dùng từ 'hạ đẳng' nghe hơi hiện đại và gắt đối với văn phong cổ trang võ hiệp.",
+      "suggestion": "vẫn phải bắt đầu từ việc hèn mọn, việc quét dọn tòa đình viện phía trước giao cho ngươi phụ trách"
+    },
+    "27": {
+      "issue": "Từ '贱役' lặp lại, dịch 'việc tiện dịch' không mượt bằng 'việc hèn mọn'.",
+      "suggestion": "Làm việc hèn mọn mà không lười biếng"
+    },
+    "47": {
+      "issue": "Từ 'làm' bị lặp hoặc sai chính tả trong 'làm, tóc đen nhánh' (hoặc do gõ nhầm từ 'mặc' thành 'làm').",
+      "suggestion": "Trong xe ngồi một nam tử búi tóc, tóc đen nhánh, mặc áo rộng tay dài..."
+    },
+    "55": {
+      "issue": "Cụm 'nhắm mắt tới' lậm cấu trúc Hán (瞄向 - miểu hướng) và nghe không tự nhiên trong tiếng Việt.",
+      "suggestion": "Sau khi nếm được vị ngọt, hắn liền hướng ánh mắt về phía Lạc Ấp, nhắm tới Thủ Tàng Thất..."
+    }
+  }
+}

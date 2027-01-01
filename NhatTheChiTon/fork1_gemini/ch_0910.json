@@ -1,0 +1,57 @@
+{
+  "id": 910,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "24": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa hoặc sai quy tắc",
+      "suggestion": "Công tử Vũ"
+    },
+    "25": {
+      "issue": "Lỗi viết hoa sai quy tắc trong từ 'thủ tàng thất'",
+      "suggestion": "Thủ Tàng Thất"
+    },
+    "27": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa",
+      "suggestion": "Công tử Vũ"
+    },
+    "29": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa",
+      "suggestion": "Công tử Vũ"
+    },
+    "30": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa",
+      "suggestion": "Công tử Vũ"
+    },
+    "32": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa",
+      "suggestion": "Công tử Vũ"
+    },
+    "33": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa",
+      "suggestion": "Công tử Vũ"
+    },
+    "38": {
+      "issue": "Dùng sai chữ hoa ở tên riêng đã khóa",
+      "suggestion": "Công tử Vũ"
+    },
+    "41": {
+      "issue": "Cấu trúc 'ánh mắt... nhìn' chưa mượt trong tiếng Việt, lậm văn phong dịch.",
+      "suggestion": "Nam tử kia nhìn hắn bằng ánh mắt thâm sâu mà mệt mỏi, chậm rãi nói:"
+    },
+    "44": {
+      "issue": "Vế 'vút bay chín vạn dặm lên cao' đảo trật tự từ chưa thật sự khí thế và thơ mộng.",
+      "suggestion": "Đại Bằng một ngày cùng gió lớn nổi, dựng đứng vút lên chín vạn dặm!"
+    },
+    "45": {
+      "issue": "Cụm 'hiện lên những câu thơ danh tác' nghe hơi văn xuôi hiện đại, chưa hợp văn phong tiên hiệp.",
+      "suggestion": "Mục Vân Nhạc tâm tình cực kỳ thoải mái đi tới đi lui, ngắm nhìn sắc hè trên núi, trong đầu thỉnh thoảng lướt qua những danh ngôn thi phú, đồng thời theo bản năng cảnh giác xung quanh..."
+    },
+    "50": {
+      "issue": "Bản dịch thiếu chữ 'điểm' trong '点了点头' (gật gật đầu).",
+      "suggestion": "Nàng bỗng nhiên trở nên thùy mị hơn hẳn, gật đầu nói: “Vãn bối biết rõ, xin dẫn đường cho đại sư ngay đây.”"
+    }
+  }
+}

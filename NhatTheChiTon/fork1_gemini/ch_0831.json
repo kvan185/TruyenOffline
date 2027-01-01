@@ -1,0 +1,53 @@
+{
+  "id": 831,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi OCR/tạp tự tiếng Trung '垩' lọt vào từ 'Kinh Ác Thành' và 'an垩全', 'giai đoạn' (大规垩模).",
+      "suggestion": "Sửa thành Kinh Thành và an toàn, quy mô lớn."
+    },
+    "2": {
+      "issue": "Dịch 'guo jia da shi' (quốc gia đại sự) thừa thãi so với nguyên văn '事关重大' (việc lớn liên quan), làm lủng củng câu.",
+      "suggestion": "Sửa thành: \"Việc này cực kỳ quan trọng, Kinh Thành chắc chắn sẽ không ngồi yên...\""
+    },
+    "5": {
+      "issue": "Lỗi dịch tên công ty: 苍穹 game là 'Trò chơi Thương Khung' nhưng ở đây bị dịch thành 'Xung Cừu' không khớp với các câu khác.",
+      "suggestion": "Sửa thành 'công ty trò chơi Thương Khung'."
+    },
+    "15": {
+      "issue": "Cụm 'chủ tôn của Thương Thiên Tông' dịch thô và sai nghĩa chữ '宗主' (Tông chủ).",
+      "suggestion": "Sửa thành: 'Tông chủ Thương Thiên Tông mặc áo xanh...'"
+    },
+    "17": {
+      "issue": "Lại lỗi tên công ty 'Xung Cừu' thay vì 'Thương Khung'.",
+      "suggestion": "Sửa thành 'công ty trò chơi Thương Khung'."
+    },
+    "19": {
+      "issue": "Lỗi dịch tên nhân vật '聂小倩' (Nhiếp Tiểu Khiên) thành 'Niết Tiểu Khiên'.",
+      "suggestion": "Sửa thành 'Nhiếp Tiểu Khiên'."
+    },
+    "29": {
+      "issue": "Lỗi tạp tự '垩' trong 'bạo垩力' và '政垩府'.",
+      "suggestion": "Sửa thành 'bạo lực' và 'chính phủ'."
+    },
+    "60": {
+      "issue": "Câu văn tiếng Việt bị lặp từ 'tàn ảnh' và cụm 'hiển thị/phô diễn' ở đoạn đầu",
+      "suggestion": "Hắn ngồi ngay ngắn trên ghế, thân hình bỗng chốc kéo ra những tàn ảnh khác biệt về mọi hướng, phô diễn các động tác khi thì Đại Bàng Triển Sí, khi thì tay nở hoa sen..."
+    },
+    "63": {
+      "issue": "Đại từ 'Bản thân hắn' (自己) ở câu này là nội tâm của Mạnh Kỳ, dùng 'hắn' dễ gây hiểu nhầm sang Nam Cung Xung ở câu trước",
+      "suggestion": "Bản thân Huyền Quan đã định, không còn cách nào điều chỉnh quy mô lớn nội cảnh, chỉ có thể chờ đợi ngày sau phản phác quy chân..."
+    },
+    "68": {
+      "issue": "Tên riêng công ty dịch chưa chuẩn hoặc hơi thô (Thương Khung Trò Chơi Công Ty)",
+      "suggestion": "Nghe nói thiết bị của Công ty trò chơi Thương Khung đã bị phá hủy..."
+    },
+    "72": {
+      "issue": "Câu văn lọt góc nhìn ngôi thứ nhất ('Mình') trong khi toàn bộ truyện dùng ngôi thứ ba ('Nam Cung Xung/hắn' ở đoạn trước, đây là nội tâm Mạnh Kỳ nhưng dịch thoát ý chưa chuẩn)",
+      "suggestion": "Hắn cũng không phải Nữ Đế và những người khác,既然既然... đành đổi thành: Dù sao mình cũng không phải Nữ Đế hay những người khác, đã thiết lập liên hệ..."
+    }
+  }
+}

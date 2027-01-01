@@ -1,0 +1,17 @@
+{
+  "id": 891,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "0": {
+      "issue": "Cụm từ 'sách thực tế ngoại truyện Áo Thuật' dịch chưa chính xác nghĩa và văn phong (实体书 ở đây là sách in vật lý, 周边 là vật phẩm lưu niệm/merchandise).",
+      "suggestion": "sách in vật lý cùng quà lưu niệm Áo Thuật"
+    },
+    "37": {
+      "issue": "Từ '肆掠' trong bản Trung tương ứng với 'tung hoành/hoành hành', bản dịch dùng '肆掠' nhưng tiếng Việt thường dùng 'tàn khốc' hoặc 'hoành hành', '肆掠' là từ Hán Việt ít dùng.",
+      "suggestion": "hoành hành"
+    }
+  }
+}

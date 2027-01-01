@@ -1,0 +1,37 @@
+{
+  "id": 911,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi thiếu từ (ngữ pháp): '远自己的认知' thiếu chữ '超过' hoặc 'hơn'.",
+      "suggestion": "vượt xa nhận thức của nàng!"
+    },
+    "40": {
+      "issue": "Dùng từ 'tử vong' cho cánh cổng viện nghe rất văn phong dịch máy, khô khan.",
+      "suggestion": "Theo tiếng 'cạch' mở cửa viện / Theo sự mở ra của cánh cổng viện"
+    },
+    "47": {
+      "issue": "Dịch nhầm đại từ nhân xưng 'she' (tả Giới Sát Đạo Nhân) thành 'nàng' trong vế 'tả ma ngoại đạo trừ bỏ Pháp Thân ra, nàng ít nhất cũng đứng trong top ba' khiến văn cảnh lủng củng và sai logic khi so sánh.",
+      "suggestion": "Tà ma ngoại đạo trừ Pháp Thân ra, người này ít nhất cũng đứng top ba"
+    },
+    "51": {
+      "issue": "Cụm '灰色僧人' bị dịch thiếu danh từ 'tăng nhân', và chuyển động của Mạnh Kỳ dùng từ 'chuyển động' không hợp nghĩa văn cảnh tu từ.",
+      "suggestion": "Mạnh Kỳ trong bộ tăng bào xám cử động theo sát ý"
+    },
+    "55": {
+      "issue": "Lỗi chính tả 'chỉ言词组' (chỉ ngôn từ tổ) bị dịch thành 'chỉ một chữ nào', tuy nhiên nghĩa tiếng Việt nên mượt hơn.",
+      "suggestion": "không bỏ sót một chữ nào / không bỏ sót nửa câu nửa chữ"
+    },
+    "56": {
+      "issue": "Cụm '也无风雨也无晴' là câu thơ nổi tiếng của Tô Đông Thao, dịch là 'không còn sợ hãi mưa gió cũng chẳng màng đến nắng trời' làm mất chất thơ.",
+      "suggestion": "mang loại tâm cảnh nhìn thấu thế sự, mặc kệ mưa gió chẳng màng nắng râm."
+    },
+    "63": {
+      "issue": "Bị lọt tên gốc '苏孟' (Tô Mạnh) trong khi đoạn này nhân vật đang xưng là Mạnh Kỳ/Chân Định.",
+      "suggestion": "điên cuồng tuôn về phía Mạnh Kỳ"
+    }
+  }
+}

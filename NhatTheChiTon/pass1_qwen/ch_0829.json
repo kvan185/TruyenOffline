@@ -1,0 +1,378 @@
+{
+  "id": 829,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 11,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第三百二十七章 熟练的宣传手法",
+      "vi": "Chương 327: Thủ pháp tuyên truyền thuần thục"
+    },
+    {
+      "id": 1,
+      "cn": "吴游铭知道苍穹游戏公司与本地政界警界有着不比寻常的关系，所以，一进城就提议放弃飞车，换成别的交通工具，不回南宫冲和他自己的家，免得被灭口。",
+      "vi": "Ngô Du Minh biết rằng Công ty trò chơi Xung Khống có quan hệ bất thường với giới chính trị và cảnh sát địa phương, nên vừa vào thành liền đề nghị bỏ xe bay, đổi sang phương tiện giao thông khác, không về nhà của Nam Cung Xung và bản thân hắn, để tránh bị diệt khẩu."
+    },
+    {
+      "id": 2,
+      "cn": "对此，孟奇完全赞同，然后微笑开口道：",
+      "vi": "Về việc này, Mạnh Kỳ hoàn toàn tán đồng, rồi mỉm cười mở lời:"
+    },
+    {
+      "id": 3,
+      "cn": "“我们先去找家水军公司，否则人气全靠运道。”",
+      "vi": "“Chúng ta hãy tìm một công ty thủy quân trước, nếu không khí thế sẽ chỉ dựa vào vận may.”"
+    },
+    {
+      "id": 4,
+      "cn": "“水军公司？”吴游铭表情错愕，南宫冲愈发呆滞。",
+      "vi": "“Công ty thủy quân?” Ngô Du Minh lộ vẻ kinh ngạc, Nam Cung Xung thì càng thêm đờ đẫn."
+    },
+    {
+      "id": 5,
+      "cn": "他这都知道？",
+      "vi": "Hắn cũng biết cả chuyện này sao?"
+    },
+    {
+      "id": 6,
+      "cn": "简直像是生活在这里十几二十年的原住民！",
+      "vi": "Thật giống như một cư dân bản địa đã sống ở đây mười mấy, hai mươi năm!"
+    },
+    {
+      "id": 7,
+      "cn": "吴游铭身为苍穹公司核心组成员，有身份的网络从业者，对类似水军公司并不陌生，略微思索便道：“黑白公关公司，购买掌握了很大一批身份号，擅长宣传造势，什么任务都接，不管黑白，不怕违背良心，办点地点就在附近。”",
+      "vi": "Với tư cách là thành viên cốt lõi của công ty Xung Khống, một người làm nghề mạng có thân phận, Ngô Du Minh không xa lạ gì với các công ty thủy quân, sau khi suy nghĩ một chút liền nói: “Công ty quan hệ công chúng Hắc Bạch, mua lại và nắm giữ một lượng lớn số định danh, giỏi trong việc tuyên truyền tạo thế, nhận mọi loại nhiệm vụ, không phân biệt đen trắng, không sợ vi phạm lương tâm, văn phòng của họ nằm ngay gần đây.”"
+    },
+    {
+      "id": 8,
+      "cn": "当前的网络是实名制，但只要“沟通”好警界，总有绕过的办法。",
+      "vi": "Mạng lưới hiện tại là chế độ thực danh, nhưng chỉ cần “giao tiếp” tốt với giới cảnh sát, luôn có cách để lách luật."
+    },
+    {
+      "id": 9,
+      "cn": "在吴游铭引路下，孟奇等人见到了黑白公关公司的负责人，一个喜欢红酒的小胡子男人。",
+      "vi": "Dưới sự dẫn đường của Ngô Du Minh, Mạnh Kỳ và những người khác gặp được người phụ trách công ty quan hệ công chúng Hắc Bạch, một người đàn ông có ria mép thích rượu vang."
+    },
+    {
+      "id": 10,
+      "cn": "“我们制作了一部划时代的电影，希望你们能帮忙宣传，这是有关视频，让你们的人一口咬定是真实的，从各种角度论证事情属实。”孟奇简单交代著。",
+      "vi": "“Chúng tôi đã sản xuất một bộ phim mang tính thời đại, hy vọng các người có thể giúp tuyên truyền, đây là video liên quan, hãy để người của các người khẳng định chắc nịch rằng đó là sự thật, lập luận từ mọi góc độ rằng sự việc là có thật.” Mạnh Kỳ đơn giản giao việc."
+    },
+    {
+      "id": 11,
+      "cn": "小胡子男人呵呵一笑：“很简单的事情，何必让吴先生亲自出面？给我打个电话，把视频传输过来就行。”",
+      "vi": "Người đàn ông ria mép cười hề hề: “Chuyện rất đơn giản, hà cớ gì phải để ông Ngô đích thân ra mặt? Chỉ cần gọi điện cho tôi, truyền video sang là được.”"
+    },
+    {
+      "id": 12,
+      "cn": "类似的宣传手法是这个行当的入门功课，上个世纪，就有人用“真实的遇鬼录像”、“真实的撞鬼经历”将自身电影、自身书籍卖了个盆满钵满，或者打响了名气。",
+      "vi": "Thủ pháp tuyên truyền tương tự là bài học nhập môn của ngành này, vào thế kỷ trước, đã có người dùng “video gặp ma thật”, “trải nghiệm va chạm với ma thật” để bán hết sạch phim và sách của mình, hoặc tạo dựng danh tiếng."
+    },
+    {
+      "id": 13,
+      "cn": "然后。在南宫冲茫然麻木的目光里摆弄着他的个人便携终端，用吴游铭的身份号注册了一个大型网站的论坛，刷够了积分，将那段视频发布于在线人数最多的爆料版块，取名为：",
+      "vi": "Rồi. Trong ánh mắt mơ hồ, tê liệt của Nam Cung Xung, hắn nghịch ngợm thiết bị đầu cuối cá nhân di động của mình, dùng số định danh của Ngô Du Minh để đăng ký diễn đàn của một trang web lớn, tích đủ điểm, đăng đoạn video đó lên khu vực tiết lộ tin nóng có số người trực tuyến đông nhất, đặt tên là:"
+    },
+    {
+      "id": 14,
+      "cn": "“惊爆！‘女帝’驾临苍穹公司。激战苍天宗宗主，‘黑山老妖’竟是真实世界！”",
+      "vi": "“Kinh hoàng! ‘Nữ Đế’ giáng lâm Công ty Xung Khống. Giao chiến với Tông chủ Thương Thiên Tông, ‘Hắc Sơn Lão Yêu’ hóa ra là thế giới thực!”"
+    },
+    {
+      "id": 15,
+      "cn": "女帝有实力有魅力有个性有地位，堪称“黑山老妖”游戏十年最有人气者，男人钦慕她，喜欢她，女人崇拜她。欣赏她，向往著成为她这样的人物，除开厌恶这种性格或羡慕嫉妒恨者，她的受众具有相当的普适性，用她做标题最为引人关注。",
+      "vi": "Nữ Đế có thực lực, có sức hút, có cá tính, có địa vị, có thể coi là người có khí thế nhất trong mười năm trò chơi “Hắc Sơn Lão Yêu”, đàn ông ngưỡng mộ nàng, thích nàng, phụ nữ sùng bái nàng, ngưỡng mộ nàng, khao khát trở thành một nhân vật như nàng, ngoại trừ những kẻ ghét bỏ tính cách này hoặc ghen tị đố kỵ, đối tượng khán giả của nàng có tính phổ quát khá cao, dùng nàng làm tiêu đề sẽ thu hút sự chú ý nhất."
+    },
+    {
+      "id": 16,
+      "cn": "耸人听闻的标题下。只有一行文字：“秘密潜入苍穹游戏公司所见。”",
+      "vi": "Dưới tiêu đề gây sốc đó. Chỉ có một dòng chữ: “Những gì thấy được khi bí mật xâm nhập Công ty trò chơi Xung Khống.”"
+    },
+    {
+      "id": 17,
+      "cn": "文字后面有两个视频，第一个是进入所见和战斗场面，第二个则是刚才吴游铭与孟奇的对话，将事情的起源和经过用问答的方式大概描述了清楚。",
+      "vi": "Sau dòng chữ là hai video, video đầu tiên là cảnh quan sát khi vào và cảnh chiến đấu, video thứ hai là cuộc đối thoại giữa Ngô Du Minh và Mạnh Kỳ vừa rồi, mô tả rõ ràng nguồn gốc và diễn biến của sự việc bằng hình thức hỏi đáp."
+    },
+    {
+      "id": 18,
+      "cn": "在这个大型网站的新闻部门，始终有人关注著爆料版块，以寻找新闻线索，今天轮值的是实习生张东海。",
+      "vi": "Tại phòng tin tức của trang web lớn này, luôn có người theo dõi khu vực tiết lộ tin nóng, để tìm kiếm manh mối tin tức, hôm nay người trực là thực tập sinh Trương Đông Hải."
+    },
+    {
+      "id": 19,
+      "cn": "此时，他见到这个相当荒谬又分外吸引人的标题。下意识就点了进去，打开了视频。",
+      "vi": "Lúc này, hắn nhìn thấy tiêu đề khá phi lý nhưng lại vô cùng hấp dẫn đó. Theo bản năng liền bấm vào, mở video."
+    },
+    {
+      "id": 20,
+      "cn": "“是宣传什么呢？”张东海一手端著茶杯，一手摩挲著下巴。怀疑是苍穹游戏公司自己所为。",
+      "vi": "“Đó là tuyên truyền chi hả?” Trương Đông Hải một tay nâng chén trà, một tay vuốt cằm. Ngờ rằng là công ty Trò chơi Cương Không tự mình gây ra."
+    },
+    {
+      "id": 21,
+      "cn": "无需加载，视频流畅播放，张东海看到了前台小姐婀娜的背影，看到视频拍摄者悄悄跟在她的身后，闪入了电梯。",
+      "vi": "Không cần tải, video phát mượt mà, Trương Đông Hải nhìn thấy bóng lưng yểu điệu của cô nàng lễ tân, nhìn thấy người quay phim lén lút đi theo phía sau nàng, lách mình vào thang máy."
+    },
+    {
+      "id": 22,
+      "cn": "“不怕被扫描发现，当场击毙？”张东海先是疑惑。接着升起了浓烈的兴趣。",
+      "vi": "“Không sợ bị máy quét phát hiện rồi bắn hạ tại chỗ sao?” Trương Đông Hải ban đầu nghi hoặc, sau đó dấy lên sự hứng thú nồng nhiệt."
+    },
+    {
+      "id": 23,
+      "cn": "苍穹游戏公司内部始终没有外人进去看过，即使高层领导视察。外国友人访问，也只是走马观花。被局限在某些区域，所以，这种类似秘密潜入的方式相当吊人胃口，对此早就好奇的他忍不住聚精会神，看看究竟会发生什么事情。",
+      "vi": "Bên trong Thương Khung Công Ty Game từ trước đến nay chưa từng có người ngoài đặt chân vào, ngay cả lãnh đạo cấp cao đi thị sát hay bạn bè quốc tế đến thăm cũng chỉ cưỡi ngựa xem hoa, bị giới hạn trong một vài khu vực nhất định. Vì vậy, kiểu xâm nhập bí mật thế này cực kỳ kích thích sự tò mò, vốn đã hiếu kỳ từ lâu, hắn không nhịn được mà tập trung tinh thần, muốn xem rốt cuộc sẽ xảy ra chuyện gì."
+    },
+    {
+      "id": 24,
+      "cn": "画面隐约有些扭曲和抖动，似乎被磁场干扰，但张东海预想之中的扫描锁定并未发生，也没有武器被激发的状况出现。",
+      "vi": "Hình ảnh hơi vặn vẹo và rung lắc, dường như bị từ trường gây nhiễu, nhưng máy quét khóa mục tiêu như Trương Đông Hải dự đoán đã không xảy ra, cũng không có tình trạng vũ khí bị kích hoạt."
+    },
+    {
+      "id": 25,
+      "cn": "张东海换了个姿势，放下了茶杯，看得专心致志，心中油然猜测道：“要么找到了屏蔽感应的办法，要么就是苍穹公司自己故意暴露，做某些宣传……”",
+      "vi": "Trương Đông Hải đổi tư thế, đặt chén trà xuống, xem một cách chăm chú, trong lòng tự suy đoán: “Hoặc là đã tìm ra cách che chắn cảm ứng, hoặc là chính Thương Khung Công Ty cố ý phơi bày để làm tuyên truyền…”"
+    },
+    {
+      "id": 26,
+      "cn": "电梯外是金属墙壁，中间为激光通道，通道对面是玻璃门，门外有改造了肉体、安装了外骨骼的强力保全。",
+      "vi": "Bên ngoài thang máy là tường kim loại, ở giữa là lối đi laser, đối diện lối đi là cửa kính, bên ngoài cửa có đội bảo an hùng mạnh đã cải tạo cơ thể và lắp đặt ngoại cốt cách."
+    },
+    {
+      "id": 27,
+      "cn": "“原来里面不止一层防御……”张东海看得津津有味。",
+      "vi": "“Hóa ra bên trong không chỉ có một tầng phòng ngự…” Trương Đông Hải xem đến mức say sưa."
+    },
+    {
+      "id": 28,
+      "cn": "在不同的地方，不同的网络终端，和他状态类似不胜枚举。",
+      "vi": "Ở những nơi khác nhau, trên các thiết bị đầu cuối mạng khác nhau, những người có trạng thái tương tự hắn nhiều không đếm xuể."
+    },
+    {
+      "id": 29,
+      "cn": "“咦，他们怎么能在保全眼前让自己消失……”张东海眉头微皱，受过专业培训的保全怎么可能看不到就跟在前台小姐背后的拍摄者？",
+      "vi": "“Ủa, sao họ có thể khiến bản thân biến mất ngay trước mắt bảo an…” Trương Đông Hải nhíu mày, bảo an đã qua đào tạo chuyên nghiệp sao có thể không nhìn thấy người quay phim đang đi ngay sau lưng cô lễ tân?"
+    },
+    {
+      "id": 30,
+      "cn": "莫非他们有突破了最大技术难关的人体隐形设备？张东海猜测的同时越来越倾向于这是苍穹游戏公司的宣传片。",
+      "vi": "Chẳng lẽ họ đã đột phá được thiết bị tàng hình cơ thể người – rào cản kỹ thuật lớn nhất? Trong lúc Trương Đông Hải suy đoán, hắn càng nghiêng về phía đây là video tuyên truyền của Thương Khung Công Ty Game."
+    },
+    {
+      "id": 31,
+      "cn": "只有这个解释最合理！",
+      "vi": "Chỉ có giải thích này là hợp lý nhất!"
+    },
+    {
+      "id": 32,
+      "cn": "过了玻璃墙，打开了房间门，看到了似乎在睡觉的吴游铭。",
+      "vi": "Qua khỏi tường kính, mở cửa phòng ra, nhìn thấy Ngô Du Minh dường như đang ngủ."
+    },
+    {
+      "id": 33,
+      "cn": "“没有呼吸，没有心跳，已经死亡。”这时，一道醇厚的声音传入了张东海的耳朵。",
+      "vi": "“Không hơi thở, không nhịp tim, đã tử vong.” Lúc này, một giọng nói trầm đục truyền vào tai Trương Đông Hải."
+    },
+    {
+      "id": 34,
+      "cn": "这时拍摄者第一次说话！新闻工作者的职业素养让张东海一边记忆这个声音，一边看向吴游铭，从他的脸色等判断是否真的死亡。",
+      "vi": "Đây là lần đầu tiên người quay phim lên tiếng! Tố chất nghề nghiệp của một nhà báo khiến Trương Đông Hải vừa ghi nhớ giọng nói này, vừa nhìn về phía Ngô Du Minh, phán đoán xem hắn ta có thực sự đã chết hay không dựa vào sắc mặt."
+    },
+    {
+      "id": 35,
+      "cn": "突然，他听到了前台小姐莫名其妙的话语：时间到了，听到了金属般冰冷的声音回应，接着看到银灰之线伸展过来，绑住吴游铭尸体，将他还原为血肉，重组着肉身的骇人一幕。",
+      "vi": "Đột nhiên, hắn nghe thấy lời nói khó hiểu của cô lễ tân: Thời gian đã đến. Nghe thấy tiếng đáp lại lạnh lẽo như kim loại, tiếp đó nhìn thấy sợi chỉ bạc xám vươn ra, trói lấy thi thể Ngô Du Minh, hoàn nguyên hắn thành máu thịt, tái tạo lại cơ thể, một cảnh tượng kinh hoàng."
+    },
+    {
+      "id": 36,
+      "cn": "这……张东海嘴巴略微张开，先是感受到了一种强烈的冲击，震动异常，然后内心自语：“这是特效！这是剪辑！果然是苍穹公司拍的宣传片！”",
+      "vi": "Cái này… miệng Trương Đông Hải hơi há hốc, ban đầu cảm nhận được một sự chấn động mạnh mẽ, tâm trí rung chuyển dữ dội, sau đó tự nhủ trong lòng: “Đây là kỹ xảo! Đây là cắt ghép! Quả nhiên là video tuyên truyền do Thương Khung Công Ty quay!”"
+    },
+    {
+      "id": 37,
+      "cn": "只有这样解释，他才能感受到自己的真实存在，所以异常笃定！",
+      "vi": "Chỉ có giải thích như vậy, hắn mới cảm thấy sự tồn tại của chính mình là chân thực, vì thế hắn vô cùng khẳng định!"
+    },
+    {
+      "id": 38,
+      "cn": "头盔落下，吴游铭“复活”，与拍摄者对话，这一段受“强烈磁场”干扰，让观看者不清楚南宫冲的身份和相貌。",
+      "vi": "Mũ bảo hiểm rơi xuống, Ngô Du Minh “hồi sinh”, đối thoại với người quay phim, đoạn này bị “từ trường mạnh” gây nhiễu, khiến người xem không rõ thân phận và diện mạo của Nam Cung Xung."
+    },
+    {
+      "id": 39,
+      "cn": "一行人离开房间，走出了玻璃门，对面电梯打开，走出一位熟悉的女子，在不少人梦中出现过的女子！",
+      "vi": "Nhóm người rời khỏi phòng, bước ra khỏi cửa kính, thang máy đối diện mở ra, một người phụ nữ quen thuộc bước ra, người phụ nữ từng xuất hiện trong giấc mơ của không biết bao nhiêu người!"
+    },
+    {
+      "id": 40,
+      "cn": "“女帝！”张东海又惊又喜，他从未见过能这么像“女帝”的人，简直一模一样，容貌、气质、穿着、打扮没有半点差别！",
+      "vi": "“Nữ Đế!” Trương Đông Hải vừa kinh ngạc vừa mừng rỡ, hắn chưa từng thấy ai giống “Nữ Đế” đến thế, quả thực giống hệt như đúc, dung mạo, khí chất, y phục, cách trang điểm không chút khác biệt!"
+    },
+    {
+      "id": 41,
+      "cn": "“顶级cos！呃。也可能是虚拟现实技术模拟的影像，然后植入宣传片……”张东海采访过“虚拟偶像”，对此并不陌生。",
+      "vi": "“Cosplay đỉnh cao! Ừm, cũng có thể là hình ảnh mô phỏng bằng công nghệ thực tế ảo, sau đó lồng ghép vào video quảng bá…” Trương Đông Hải từng phỏng vấn “thần tượng ảo”, nên chuyện này không hề xa lạ với hắn."
+    },
+    {
+      "id": 42,
+      "cn": "兹！电火花一闪而逝，张东海看见一条腿仿佛鞭子，拖着残影。抽到了金属墙壁上，啪的一声将它踢得凹陷破裂，露出里面的电线等物。",
+      "vi": "Xẹt! Tia lửa điện lóe lên rồi vụt tắt, Trương Đông Hải nhìn thấy một cái chân tựa như roi da, kéo theo tàn ảnh quất mạnh vào bức tường kim loại, tiếng “bộp” vang lên khiến nó lõm xuống nứt toác, lộ ra dây điện cùng những thứ bên trong."
+    },
+    {
+      "id": 43,
+      "cn": "然后，一只手伸了过去，直接扭断电线，抓住手里。银白的电光蜂拥而出。",
+      "vi": "Sau đó, một bàn tay vươn tới, trực tiếp vặn đứt dây điện, nắm chặt trong tay. Ánh điện bạc trắng ồ ạt tuôn ra."
+    },
+    {
+      "id": 44,
+      "cn": "灯光全灭，视线漆黑，张东海微微吸气，表情又震动又兴奋：“刚才的特效简直与真实没有区别，比任何大制作电影都像真的。这就是苍穹游戏公司要宣传的技术突破？”",
+      "vi": "Đèn đuốc tắt ngấm, tầm nhìn tối đen, Trương Đông Hải khẽ hít một hơi, biểu cảm vừa chấn động vừa phấn khích: “Hiệu ứng đặc biệt vừa rồi quả thực không khác gì thực tế, còn chân thực hơn bất kỳ bộ phim bom tấn nào. Đây chính là bước đột phá công nghệ mà công ty game Thương Khung muốn tuyên truyền sao?”"
+    },
+    {
+      "id": 45,
+      "cn": "哐当！黑暗中，他听到了撞墙声，看到了电弧乱蹿，熔融著墙壁，然后视角一转，一位略显沧桑的青衫男子抓着两个人，与女帝在苍穹公司外墙激烈打斗。",
+      "vi": "Loảng xoảng! Trong bóng tối, hắn nghe thấy tiếng va đập vào tường, nhìn thấy hồ quang điện nhảy múa loạn xạ, nung chảy cả bức tường, rồi góc nhìn chuyển hướng, một nam tử áo xanh hơi lộ vẻ tang thương đang túm lấy hai người, kịch liệt giao đấu với Nữ Đế bên ngoài bức tường công ty Thương Khung."
+    },
+    {
+      "id": 46,
+      "cn": "两人平衡极强，借助上下楼层的栏杆凸起等物不断下跃。时而反向往上，盘旋前后，手脚飞快。远超常人，近乎只有残影，不断发出对撞气爆声，将外墙波及得或凹陷或残破，甚至有碎块掉落。",
+      "vi": "Hai người giữ thăng bằng cực tốt, mượn lực từ lan can và các điểm lồi trên các tầng lầu để liên tục nhảy xuống. Lúc thì ngược chiều vọt lên, xoay chuyển trước sau, tay chân nhanh như chớp. Vượt xa người thường, gần như chỉ còn lại tàn ảnh, liên tục phát ra tiếng nổ khí do va chạm, khiến bức tường bên ngoài chỗ thì lõm vào, chỗ thì vỡ nát, thậm chí có cả mảnh vụn rơi xuống."
+    },
+    {
+      "id": 47,
+      "cn": "张东海看得全神贯注，这样激烈的打斗在电影里都未出现过。他还是初次遇到。",
+      "vi": "Trương Đông Hải xem đến mức toàn tâm toàn ý, những màn giao đấu kịch liệt như thế này ngay cả trong phim cũng chưa từng xuất hiện. Đây là lần đầu tiên hắn bắt gặp."
+    },
+    {
+      "id": 48,
+      "cn": "兹，电光浮现。火焰蔓延，青衫男子化作雷神。女帝则变做火人，两人的打斗迅速破坏焦黑了外墙，四溢了火花与电蛇，点燃了下方的草坪，绚烂而华丽。",
+      "vi": "Xẹt, ánh điện hiện lên. Ngọn lửa lan tràn, nam tử áo xanh hóa thành Lôi Thần. Nữ Đế thì biến thành Hỏa Nhân, cuộc giao đấu của hai người nhanh chóng phá hủy và làm cháy sém bức tường ngoài, tia lửa cùng rắn điện văng tung tóe, đốt cháy cả bãi cỏ phía dưới, rực rỡ mà hoa lệ."
+    },
+    {
+      "id": 49,
+      "cn": "一直到孟奇化作电流遁走，张东海张大的嘴巴才缓缓闭拢：“这不是宣传片……这是大制作的电影，黑山老妖的剧场版！女帝反向来到游戏公司，帮助他们抵抗苍天宗宗主的电影！”",
+      "vi": "Mãi đến khi Mạnh Kỳ hóa thành dòng điện độn đi, cái miệng đang há hốc của Trương Đông Hải mới từ từ khép lại: “Đây không phải video quảng bá… đây là một bộ phim bom tấn, phiên bản điện ảnh của Hắc Sơn Lão Yêu! Phim về việc Nữ Đế xuyên ngược tới công ty game, giúp họ chống lại tông chủ Thương Thiên Tông!”"
+    },
+    {
+      "id": 50,
+      "cn": "“这特效简直没法用语言形容！”",
+      "vi": "“Hiệu ứng đặc biệt này quả thực không ngôn từ nào tả xiết!”"
+    },
+    {
+      "id": 51,
+      "cn": "作为“黑山老妖”迷，他兴奋难以自制，干净又看了吴游铭与孟奇的对话。",
+      "vi": "Là một fan cứng của “Hắc Sơn Lão Yêu”, hắn phấn khích không thể kiềm chế, liền xem tiếp đoạn đối thoại giữa Ngô Du Minh và Mạnh Kỳ."
+    },
+    {
+      "id": 52,
+      "cn": "“从黑山老妖世界反穿越而来……由碎片模拟而来游戏……十年典藏版……哦，这就是大背景吗？像真的一样！有趣，有趣！”张东海兴奋异常，赶紧拉到回复，要与同好交流。",
+      "vi": "“Xuyên không ngược từ thế giới Hắc Sơn Lão Yêu tới… game được mô phỏng từ những mảnh vỡ… phiên bản kỷ niệm mười năm… Ồ, đây chính là bối cảnh lớn sao? Như thật vậy! Thú vị, thú vị!” Trương Đông Hải vô cùng phấn khích, vội vàng kéo xuống phần bình luận để giao lưu cùng những người cùng sở thích."
+    },
+    {
+      "id": 53,
+      "cn": "“老胡子”：“沙发！”",
+      "vi": "“Lão Hồ Tử”: “Tem!”"
+    },
+    {
+      "id": 54,
+      "cn": "“十年生死两茫茫”：“不错啊！这特效完爆目前所有电影！”",
+      "vi": "“Thập Niên Sinh Tử Lưỡng Mang Mang”: “Được đấy! Hiệu ứng này đè bẹp tất cả các bộ phim hiện nay!”"
+    },
+    {
+      "id": 55,
+      "cn": "“女帝好帅，我要跪舔！”“女帝的宠物”道。",
+      "vi": "“Nữ Đế ngầu quá, ta muốn quỳ liếm!” “Thú Cưng Của Nữ Đế” nói."
+    },
+    {
+      "id": 56,
+      "cn": "“苍天宗宗主竟然能与女帝近乎平手，这是新的boss吗？”“小白不是狗”道。",
+      "vi": "“Tông chủ Thương Thiên Tông vậy mà có thể đấu ngang tay với Nữ Đế, đây là boss mới sao?” “Tiểu Bạch Không Phải Chó” nói."
+    },
+    {
+      "id": 57,
+      "cn": "“最爱聂小倩”跟着就回答：“昨天有人在别的论坛说遭遇隐藏boss苍天宗前代宗主，原来就是为今天造势！给舅舅党跪了！”",
+      "vi": "“Yêu Nhất Nhiếp Tiểu Thiến” đáp lời ngay: “Hôm qua có người trên diễn đàn khác nói gặp phải boss ẩn là tông chủ đời trước của Thương Thiên Tông, hóa ra là tạo thế cho ngày hôm nay! Quỳ lạy các thánh thạo tin!”"
+    },
+    {
+      "id": 58,
+      "cn": "类似的内容一刷就是好多条，但张东海看得津津有味，这是同好者才有的心理。",
+      "vi": "Những nội dung tương tự xuất hiện liên tục, nhưng Trương Đông Hải xem rất say sưa, đây là tâm lý chỉ người cùng sở thích mới có."
+    },
+    {
+      "id": 59,
+      "cn": "突然，有“终结者”回复：“这不是电影！我从苍穹游戏公司附近路过，亲眼看到了这件事情！”",
+      "vi": "Đột nhiên, có một tài khoản tên “Kẻ Hủy Diệt” trả lời: “Đây không phải phim! Ta đi ngang qua gần công ty game Thương Khung, tận mắt nhìn thấy chuyện này!”"
+    },
+    {
+      "id": 60,
+      "cn": "“滚，水军！”众口一词。",
+      "vi": "“Cút đi, lũ thủy quân!” Mọi người đồng thanh hô lớn."
+    },
+    {
+      "id": 61,
+      "cn": "“我也看到了，苍穹公司外墙的痕迹还在，谁要是不信，现在就去看！或者让政府公布卫星照片！”“小甜甜”说得笃定无比。",
+      "vi": "“Ta cũng đã thấy, dấu vết trên tường ngoài của Thương Khung công ty vẫn còn đó, ai không tin thì cứ đi xem ngay bây giờ! Hoặc là yêu cầu chính phủ công bố ảnh vệ tinh!” “Tiểu Điềm Điềm” nói với vẻ vô cùng chắc chắn."
+    },
+    {
+      "id": 62,
+      "cn": "“真的？这是完全可以验证的事情，撒谎被雷劈！”“小偷小摸”疑惑了。",
+      "vi": "“Thật sao? Đây là chuyện hoàn toàn có thể kiểm chứng, kẻ nào nói dối sẽ bị sét đánh!” “Tiểu Thâu Tiểu Mô” bắt đầu nghi hoặc."
+    },
+    {
+      "id": 63,
+      "cn": "三人成虎，有人略微犹豫，有人态度依旧坚定，事情迅速发酵，传播到了网络各个地方。",
+      "vi": "Ba người nói hổ thành thật, có kẻ hơi do dự, có kẻ thái độ vẫn kiên định, sự việc nhanh chóng lên men, lan truyền khắp mọi ngóc ngách trên mạng."
+    },
+    {
+      "id": 64,
+      "cn": "这时，一个电话打到了某个部门，负责人微笑接听，旋即回答：“小事一件，不用你亲自打电话。”",
+      "vi": "Lúc này, một cuộc điện thoại gọi đến một cơ quan nọ, người phụ trách mỉm cười nghe máy, rồi đáp ngay: “Chuyện nhỏ thôi, không cần ngươi phải đích thân gọi điện.”"
+    },
+    {
+      "id": 65,
+      "cn": "然后，他吩咐秘书：“通知各大网站，删除所有潜入苍穹游戏公司的视频，并发布公告，有黑客窃取了苍穹公司正秘密制作的剧场版电影，为保护商业权益，所以才删除，他们也会同时发律师函。”",
+      "vi": "Sau đó, hắn dặn dò thư ký: “Thông báo cho các trang web lớn, xóa sạch mọi video đột nhập vào công ty game Thương Khung, đồng thời đăng thông báo rằng có hacker đánh cắp bộ phim điện ảnh đang được bí mật sản xuất của công ty Thương Khung, vì bảo vệ quyền lợi thương mại nên mới xóa, họ cũng sẽ gửi thư luật sư kèm theo.”"
+    },
+    {
+      "id": 66,
+      "cn": "苍穹公司游戏内部，一位高层看着面前的女帝，呵呵笑道：“陛下不用担心，苍天宗宗主非我们世界之人，即使吴游铭帮他在网络传播，我们也能让所有人不信，让视频全部被删除，让他有话传播不出！”",
+      "vi": "Bên trong công ty game Thương Khung, một vị cao tầng nhìn nữ đế trước mặt, cười khà khà nói: “Bệ hạ không cần lo lắng, tông chủ Thương Thiên Tông không phải người thế giới chúng ta, dù Ngô Du Minh có giúp hắn lan truyền trên mạng, chúng ta cũng có thể khiến mọi người không tin, khiến video bị xóa sạch, khiến hắn có lời mà không thể truyền đi!”"
+    },
+    {
+      "id": 67,
+      "cn": "“恩，警察已经开始搜捕他们，给予的权限很高。”",
+      "vi": "“Ừm, cảnh sát đã bắt đầu truy lùng bọn chúng, quyền hạn được cấp rất cao.”"
+    },
+    {
+      "id": 68,
+      "cn": "土豹子有什么好怕的！",
+      "vi": "Lũ nhà quê thì có gì mà phải sợ!"
+    },
+    {
+      "id": 69,
+      "cn": "视频被删除，讨论的风潮却没有，删除的举动反倒让不少人觉得藏有秘密，这是人类的共性。",
+      "vi": "Video bị xóa, nhưng làn sóng thảo luận lại không hề dứt, hành động xóa bỏ ngược lại khiến không ít người cảm thấy có ẩn tình, đây là bản tính chung của nhân loại."
+    },
+    {
+      "id": 70,
+      "cn": "“接下来怎么做？”南宫冲觉得视频完全无用。",
+      "vi": "“Tiếp theo phải làm sao?” Nam Cung Xung cảm thấy video hoàn toàn vô dụng."
+    },
+    {
+      "id": 71,
+      "cn": "“去大型新闻公司，能直通你们国家高层的新闻公司。”孟奇微微一笑，态度从容，“有了视频的造势，他们大概知道是什么事情了，不会弄不清楚状况，现在，就是老夫亲自出场见他们的时候。”",
+      "vi": "“Đến các công ty tin tức lớn, những công ty có thể thông thẳng tới tầng lớp cao nhất của quốc gia các ngươi.” Mạnh Kỳ mỉm cười, thái độ ung dung, “Có sự tạo thế của video, bọn họ đại khái đã biết là chuyện gì, sẽ không đến mức không nắm rõ tình hình, bây giờ chính là lúc lão phu đích thân xuất hiện gặp bọn họ.”"
+    },
+    {
+      "id": 72,
+      "cn": "“老夫自己就是证据！”(",
+      "vi": "“Lão phu chính là bằng chứng!”"
+    }
+  ]
+}

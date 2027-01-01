@@ -1,0 +1,21 @@
+{
+  "id": 922,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "7": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Nghĩa của '务民之义' trong Luận Ngữ là 'lo tròn đạo nghĩa cho dân', dịch 'dịch vụ/nghĩa cử' là sai ngữ cảnh Khổng giáo.",
+      "suggestion": "Chuyên tâm vào đạo nghĩa của dân..."
+    },
+    "53": {
+      "issue": "Cụm 'âm tào hoàng giả' lậm cấu trúc Hán Việt, 'vàng huyết' sai trật tự từ.",
+      "suggestion": "có vị hoàng giả âm tào mặc cổn bào đội đế quan, có minh thần mặc giáp trụ thâm trầm... chống đỡ một dòng sông hư ảo màu huyết hoàng"
+    }
+  }
+}

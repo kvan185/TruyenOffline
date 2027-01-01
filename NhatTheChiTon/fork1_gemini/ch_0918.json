@@ -1,0 +1,61 @@
+{
+  "id": 918,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 2,
+  "flagged_count": 13,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'trấn垩压' bị dính lỗi ký tự đặc biệt do hệ thống chống lặp.",
+      "suggestion": "trấn áp"
+    },
+    "8": {
+      "issue": "Từ 'tôia' hoặc 'ngập trời' đi với 'đại kiếp nạn' nhưng bị dính 'giữa đường' từ 'tôia' (chữ 'đại' bị kẹt chữ '垩').",
+      "suggestion": "giới hạn hoặc bãi bỏ chữ 垩 thành ngập trời"
+    },
+    "23": {
+      "issue": "Từ 'trấn垩压' bị dính lỗi ký tự đặc biệt.",
+      "suggestion": "trấn áp"
+    },
+    "24": {
+      "issue": "Từ 'trấn垩压' bị dính lỗi ký tự đặc biệt.",
+      "suggestion": "trấn áp"
+    },
+    "25": {
+      "issue": "Từ 'trấn垩压' bị dính lỗi ký tự đặc biệt.",
+      "suggestion": "trấn áp"
+    },
+    "26": {
+      "issue": "Từ 'trân垩vật' hay 'châne' bị lỗi chữ '垩'.",
+      "suggestion": "chân tướng"
+    },
+    "28": {
+      "issue": "Từ 'trấn垩压' bị dính lỗi ký tự đặc biệt.",
+      "suggestion": "trấn áp"
+    },
+    "30": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "70": {
+      "issue": "Lỗi chính tả ' tiểu垩姐 ' lọt vào bản dịch.; Thiếu nội dung câu chữ Hán '就你。' (thiếu động từ phía sau).",
+      "suggestion": "thì chuyển lời này đến ngươi."
+    },
+    "74": {
+      "issue": "Cụm từ 're_nào hư_không' hoặc 'trên hư_không' bị lỗi dịch máy '重新虚空'.",
+      "suggestion": "xuyên thủng hư không"
+    },
+    "84": {
+      "issue": "Dịch '孤僧' thành 'tăng cô độc' nghe ngược nghĩa và lậm cấu trúc, đúng ra là 'cô tăng' hoặc 'tăng nhân cô độc'.",
+      "suggestion": "Mười năm cô tăng, mười năm hoa sen, hôm nay lại làm 'Cuồng Đao'."
+    },
+    "85": {
+      "issue": "Cụm 'chỉ hướng nơi nào!' thêm từ 'nơi nào' làm mất đi khí thế dứt khoát của nguyên tác '所向'.",
+      "suggestion": "Hận muốn cuồng, trường đao hướng về đâu!"
+    }
+  }
+}

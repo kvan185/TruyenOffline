@@ -1,0 +1,49 @@
+{
+  "id": 872,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "2": {
+      "issue": "Bản dịch gõ nhầm 'quả垩然' (thừa chữ 垩), 'xác' hay lỗi OCR",
+      "suggestion": "Khúc xương tay này quả nhiên là thứ đặc biệt nhất"
+    },
+    "15": {
+      "issue": "Bản dịch gõ nhầm 'người béo' hay lỗi OCR từ '肉垩体'",
+      "suggestion": "Nhục thể đen kịt"
+    },
+    "18": {
+      "issue": "Dư chữ '垩' trong từ 'đại垩法'",
+      "suggestion": "Biến Thiên Kích Địa Đại Pháp"
+    },
+    "19": {
+      "issue": "Dư chữ '垩' từ bản convert",
+      "suggestion": "Biến Thiên Kích Địa Đại Pháp"
+    },
+    "20": {
+      "issue": "Lỗi OCR '肉垩体'",
+      "suggestion": "Mất đi nhục thân làm chỗ dựa"
+    },
+    "22": {
+      "issue": "Lỗi OCR '长垩老'",
+      "suggestion": "đã được trưởng lão của Sinh Tử Vô Thường Tông"
+    },
+    "24": {
+      "issue": "Lỗi OCR '肉垩体'",
+      "suggestion": "chỉ cần có thêm một nhục thân Pháp Thân tươi sống"
+    },
+    "40": {
+      "issue": "Cụm 'tối hậu' trùng nghĩa với 'cuối cùng' (cuối cùng cũng là tối hậu), hơn nữa văn phong võ hiệp thường dùng 'cực điểm' hoặc 'cuối cùng'.",
+      "suggestion": "vấn đề cuối cùng và cũng là tuyệt đỉnh"
+    },
+    "43": {
+      "issue": "Từ 'trống trải' (thường mang nghĩa cô đơn, trống vắng) không lột tả hết ý 'không lọt một hạt bụi, thông thấu thấu triệt' của '空透'.",
+      "suggestion": "tâm linh trong suốt thông thấu"
+    },
+    "45": {
+      "issue": "Lặp từ 'tiêu tán' trong một câu (Thân ảnh Tâm Thánh tiêu tán, hư phù tan biến).",
+      "suggestion": "Thân ảnh Tâm Thánh tan biến, cảnh tượng hư ảo tiêu tán"
+    }
+  }
+}

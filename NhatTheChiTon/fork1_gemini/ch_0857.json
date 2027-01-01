@@ -1,0 +1,33 @@
+{
+  "id": 857,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Chữ '家垩族' lọt ký tự lạ (chữ Hán '垩').",
+      "suggestion": "gia tộc"
+    },
+    "20": {
+      "issue": "Dùng sai dấu ngoặc kép thẳng tiếng Anh thay vì ngoặc kép tiếng Việt hoặc để nguyên văn bản gốc.",
+      "suggestion": "“Tốt, thật tốt!” Thôi Thanh Vũ cười ha hả..."
+    },
+    "35": {
+      "issue": "Chữ 'động垩乱' lọt ký tự lạ (chữ Hán '垩').",
+      "suggestion": "động loạn"
+    },
+    "57": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Lỗi dịch từ \"中指\" (trúng ngón tay/trúng đòn bằng ngón tay). 'Cố búng ngón tay... mà một khi trúng chiêu...' nhưng bản dịch nhầm thành 'một khi trung chỉ'.",
+      "suggestion": "mà một khi trúng đòn"
+    },
+    "68": {
+      "issue": "Lỗi chính tả: 'trong khi... đã không còn dư lực để chống đỡ, nếu né tránh... trong việc chống đỡ' -> 'trong để' hoặc 'trong' thừa.",
+      "suggestion": "đã không còn dư lực để chống đỡ"
+    }
+  }
+}

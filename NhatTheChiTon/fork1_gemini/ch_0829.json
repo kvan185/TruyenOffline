@@ -1,0 +1,41 @@
+{
+  "id": 829,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "11": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Lỗi đánh máy \"Cương Không\" không khớp với \"Xung Khống\" ở các đoạn trước.",
+      "suggestion": "Công ty trò chơi Xung Khống"
+    },
+    "23": {
+      "issue": "Tên công ty dịch không thống nhất (Thương Khung Công Ty Game) với các đoạn trước.",
+      "suggestion": "Công ty trò chơi Xung Khống"
+    },
+    "25": {
+      "issue": "Tên công ty dịch không thống nhất.",
+      "suggestion": "Công ty Xung Khống"
+    },
+    "30": {
+      "issue": "Tên công ty dịch không thống nhất.",
+      "suggestion": "Công ty trò chơi Xung Khống"
+    },
+    "36": {
+      "issue": "Tên công ty dịch không thống nhất.",
+      "suggestion": "Công ty Xung Khống"
+    },
+    "51": {
+      "issue": "Dịch nhầm từ '干净' (sạch sẽ/nhanh chóng) thành 'thân cứng' hoặc tương tự, hoặc lậm convert.",
+      "suggestion": "Là một fan cứng của “Hắc Sơn Lão Yêu”, hắn phấn khích không thể kiềm chế, liền nhanh chóng xem tiếp đoạn đối thoại giữa Ngô Du Minh và Mạnh Kỳ."
+    },
+    "69": {
+      "issue": "Thiếu nghĩa chữ '没有' trong '讨论的风潮却没有', trào lưu thảo luận không những không hết mà còn...",
+      "suggestion": "Video bị xóa, nhưng làn sóng thảo luận không những không lắng xuống mà ngược lại, hành động xóa bỏ càng khiến không ít người cảm thấy ẩn giấu bí mật, đây là bản tính chung của con người."
+    }
+  }
+}

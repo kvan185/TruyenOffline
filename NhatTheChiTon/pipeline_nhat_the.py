@@ -235,7 +235,7 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str, js
         for round_wait in (0, 5, 15):
             if round_wait:
                 time.sleep(round_wait)
-            attempts = max(1, min(pool.alive_count(), 6))
+            attempts = max(1, pool.alive_count())
             tried_live = 0
             for _ in range(attempts):
                 key = pool.next_key()

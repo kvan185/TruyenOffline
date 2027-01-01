@@ -1,0 +1,21 @@
+{
+  "id": 838,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "37": {
+      "issue": "安南重型犯监狱 dịch thành Nhà tù phạm nhân trọng tội An Nam chưa mượt",
+      "suggestion": "Nhà tù trọng phạm An Nam"
+    },
+    "43": {
+      "issue": "Dịch '安南重型犯监狱' thành 'nhà tù trọng phạm An Nam' chưa mượt, nên đổi theo đúng chuẩn tên gọi tổ chức trong mạch truyện.",
+      "suggestion": "Nhà tù trọng phạm An Nam"
+    },
+    "46": {
+      "issue": "Dịch '你好' thành 'Chào các hạ' là thêm thắt không phù hợp với bối cảnh gọi điện thoại hiện đại (đây là thế giới hiện đại/đô thị hoặc giao thoa), nên dịch là 'Alo' hoặc 'Xin chào'.",
+      "suggestion": "\"Xin chào, xin hỏi muốn thăm phạm nhân thì cần thủ tục gì?\""
+    }
+  }
+}

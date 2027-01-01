@@ -1,0 +1,33 @@
+{
+  "id": 851,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi gõ phì từ ký tự lạ '垩' (果垩然).",
+      "suggestion": "Quả nhiên là ngày đó..."
+    },
+    "8": {
+      "issue": "Lỗi gõ phì từ ký tự lạ '垩' (虔诚垩信徒).",
+      "suggestion": "...nhưng sau đó lại sa đọa thành tín đồ thành kính."
+    },
+    "11": {
+      "issue": "Lỗi gõ phì từ ký tự lạ '垩' (虔诚垩信徒).",
+      "suggestion": "...bắt giữ cốt cán tà giáo và tín đồ thành kính."
+    },
+    "16": {
+      "issue": "Lỗi gõ phì từ ký tự lạ '垩' (动垩乱).",
+      "suggestion": "...đồng thời gửi kèm tài liệu về vài lần tà giáo bạo loạn trước đây..."
+    },
+    "20": {
+      "issue": "Lỗi gõ phì từ ký tự lạ '垩' (果垩然).",
+      "suggestion": "Quả nhiên mình còn kém Tổng bộ đầu rất xa..."
+    },
+    "33": {
+      "issue": "Lỗi gõ phì từ ký tự lạ '垩' (太垩子).",
+      "suggestion": "...vốn là nơi lễ Phật của phế Thái tử năm xưa..."
+    }
+  }
+}

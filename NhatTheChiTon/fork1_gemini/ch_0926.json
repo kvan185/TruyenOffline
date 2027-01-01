@@ -1,0 +1,37 @@
+{
+  "id": 926,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 121,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "16": {
+      "issue": "Dùng sai từ Hán Việt 'Bước Vân Lý' thay vì 'Bước Vân Lý/Hài'",
+      "suggestion": "Đổi 'Bước Vân Lý' thành 'Bước Vân Lý' hoặc 'guốc mây' (hoặc giữ 'Ngẫu Ti Bước Vân Lý' nếu tuân thủ từ điển riêng, nhưng 'Lý' là giày)."
+    },
+    "26": {
+      "issue": "Đóng ngoặc kép không đồng nhất (dùng ngoặc kép tiếng Trung “ ” thay vì \" \").",
+      "suggestion": "Dùng dấu ngoặc kép chuẩn như các đoạn khác."
+    },
+    "33": {
+      "issue": "Lỗi dịch: 'đến ngự trị' hoặc 'ra tay', 'chưa vội ra tay' chứ không phải 'chưa vội đối thủ'.",
+      "suggestion": "Đổi 'không vội đối thủ' thành 'không vội ra tay'."
+    },
+    "36": {
+      "issue": "Dấu chấm giữa câu: 'Trận chiến Linh Sơn năm xưa.'",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'Trận chiến Linh Sơn năm xưa, chư Phật...'"
+    },
+    "59": {
+      "issue": "Dịch cụm '逝者如斯夫' thành 'Thời gian trôi đi như nước chảy qua cầu' làm mất đi âm hưởng cổ văn và điển tích Khổng Tử.",
+      "suggestion": "Nên dịch là: \"Đạm mạc như nước chảy qua cầu!\" hoặc giữ nguyên sắc thái triết lý: \"Kẻ ra đi vẫn như thế này sao!\" hoặc \"Mọi thứ trôi đi như thế này ư!\""
+    },
+    "84": {
+      "issue": "Cụm '爱和漫画的孟奇' dịch thiếu nghĩa (和 ở đây là động từ: thích vẽ tranh/manga, hoặc yêu thích truyện tranh tùy ngữ cảnh, nhưng chữ 爱和 nghĩa là thích truyện tranh).",
+      "suggestion": "một Mạnh Kỳ yêu thích truyện tranh;"
+    },
+    "105": {
+      "issue": "Lỗi gõ phím 'thổi ngọc tiêu, dường như đang gọi phu quân;' có từ thừa 'với' (吹奏者著玉箫 ->吹奏着玉箫 -> thổi ngọc tiêu).",
+      "suggestion": "thiếu nữ váy trắng xinh đẹp đứng nơi đầu thuyền, thổi ngọc tiêu, dường như đang gọi phu quân;"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 873,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Lọt chữ '规垩模' (chứa ký tự lỗi/thừa do OCR) dẫn đến bản dịch gượng gạo, lậm văn phong hiện đại.",
+      "suggestion": "Đúng là một loại vũ khí hủy diệt diện rộng cấp bản đồ..."
+    },
+    "5": {
+      "issue": "Cụm từ 'không thần thánh lại vừa tà dị' dịch thoát ý nhưng thiếu mượt, chữ '没' bị sót nghĩa hoặc dính lỗi gõ.",
+      "suggestion": "mang cảm giác vừa thần thánh vừa tà dị."
+    },
+    "14": {
+      "issue": "Lọt chữ '垩' trong '果垩然'.",
+      "suggestion": "Ma Sư quả nhiên đã tới! Ban đầu Mạnh Kỳ nghĩ rằng có chim sẻ rình sau lưng..."
+    },
+    "16": {
+      "issue": "Lọt chữ '垩' trong '果垩然'.",
+      "suggestion": "Hà Thất quả nhiên ở trong tối! Mắt Hàn Quảng hơi nheo lại..."
+    },
+    "24": {
+      "issue": "Lọt chữ '垩' trong '巨垩浪'.",
+      "suggestion": "Đột nhiên, nước Hoàng Tuyền sôi trào, dấy lên những con sóng lớn cao hàng trăm trượng..."
+    },
+    "27": {
+      "issue": "Dùng từ 'lên' sau 'trò chơi/thám hiểm' hoặc 'thu hút không ít tu sĩ đến thám hiểm' bị thừa từ 'lên'.",
+      "suggestion": "thu hút không ít tu sĩ tới thám hiểm."
+    },
+    "28": {
+      "issue": "'triệu âm binh mượn đường' dịch chưa chuẩn xác Hán-Việt trong văn cảnh tiên hiệp (thường dùng bách vạn âm binh).",
+      "suggestion": "không còn thấy Quỷ Vương Phán Quan, không còn thấy triệu vạn âm binh mượn đường..."
+    },
+    "37": {
+      "issue": "Từ '衷声' dịch là '衷声' hoặc 'thành kính' nhưng bản dịch đang dùng '衷声' có vẻ chép nhầm từ '忠声' hoặc '钟声', tiếng Việt nên dùng 'thành kính'.",
+      "suggestion": "đồng loạt quỳ rạp xuống đất, thành kính hô vang:"
+    },
+    "39": {
+      "issue": "Đại từ '祂们' áp dụng cho nam tử mặc giáp đen là không phù hợp (thường chỉ thần linh hoặc chí tôn), và câu văn đoạn cuối chưa thật sự trôi chảy.",
+      "suggestion": "Trong một bí giới an tĩnh, không chút sinh cơ, đứng đó hai nam tử mặc giáp đen toàn thân, bọn họ tỏa ra hơi thở độc hữu của thần linh..."
+    },
+    "60": {
+      "issue": "Dùng từ 'khinh nhờn' đối với di hài tiên hiền chưa đủ trang trọng, văn phong tiên hiệp thường dùng 'mạo phạm' hoặc 'bất kính'.",
+      "suggestion": "Di hài tiên hiền không thể mạo phạm, chi bằng chọn một nơi phong thủy hữu tình để an táng ngài lần nữa."
+    },
+    "63": {
+      "issue": "Số 'bốn phần mười' viết như vậy lủng củng và thô, nên dùng 'bốn phần' cho tự nhiên.",
+      "suggestion": "Bàn bạc xong xuôi, Lục Đại Tiên Sinh lấy bốn phần bảo vật của U Minh Đế Quân, Tô Vô Danh đứng bên cạnh thản nhiên nói: \"Ta cũng muốn bốn phần.\""
+    },
+    "64": {
+      "issue": "Lỗi chính tả 'được' viết thành 'được' nhưng ở đây là 'không có hứng thú' thành 'đang hứng thú' hoặc 'đóng hứng thú' (được->đông/đoái)? Cụm 'được' -> 'đến', từ gốc là 对尸体不感兴趣 (không có hứng thú với thi thể).",
+      "suggestion": "Hắn không có hứng thú với thi thể."
+    },
+    "67": {
+      "issue": "Lỗi lậm cấu trúc Hán 'chạm loại bàng thông' (触类旁通 - xúc loại bàng thông), tiếng Việt thông dụng là 'loại suy' hoặc 'thông suốt'.",
+      "suggestion": "có thể giúp 'Ma Kha Phục Ma Quyền' thông suốt, hơn nữa nó đầy rẫy lệ khí chấp niệm, rất cần Phật pháp hóa giải siêu độ."
+    }
+  }
+}

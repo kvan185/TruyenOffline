@@ -1,0 +1,25 @@
+{
+  "id": 907,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "20": {
+      "issue": "Đại từ nhảy ngôi (\"nàng hãy đi tìm\") trong khi Vương Đồng đang nói chuyện trực tiếp với Mục Vân Nhạc.",
+      "suggestion": "\"Vân Nhạc cô nương, cô hãy đi tìm Lương đại hiệp trước...\" hoặc \"Vân Nhạc cô nương, ngươi hãy đi tìm Lương đại hiệp trước...\""
+    },
+    "52": {
+      "issue": "Thiếu từ 'là' hoặc 'vốn' sau 'vô danh tiểu tốt' khiến câu bị cụt.",
+      "suggestion": "Mười năm trước còn là một kẻ vô danh tiểu tốt, nay đã đứng trong hàng ngũ Bát Đại Thiên Ma..."
+    },
+    "58": {
+      "issue": "Dịch '一刻钟前' thành 'một khắc trước' nghe hơi văn cổ lịm, trong khi ngữ cảnh các câu khác là kiếm hiệp/tiên hiệp hiện đại. Nên dùng 'một khắc trước' hoặc 'mười lăm phút trước'.",
+      "suggestion": "Anh Ninh cũng thấy kỳ lạ, theo lẽ thường, một khắc trước đáng lẽ sư phụ phải tới đây rồi, chẳng lẽ đã xảy ra chuyện ngoài ý muốn?"
+    },
+    "66": {
+      "issue": "Dùng từ 'khổ' hoặc 'bi thương' sẽ thuần Việt hơn từ Hán Việt 'bi khổ'.",
+      "suggestion": "Độn quang vừa khởi, trước mắt nàng bỗng sáng bừng, tượng Phật vẫn đang nhìn nàng đầy bi thương, tăng nhân áo xám vẫn ngồi nghiêng người gõ mõ..."
+    }
+  }
+}

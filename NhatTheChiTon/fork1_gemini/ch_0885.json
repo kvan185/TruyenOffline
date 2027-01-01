@@ -1,0 +1,33 @@
+{
+  "id": 885,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Có từ '垩' bị lọt vào bản dịch.",
+      "suggestion": "Đổi '垩江芷微' thành 'Giang Chỉ Vi'."
+    },
+    "9": {
+      "issue": "Có từ '垩' bị lọt vào bản dịch.",
+      "suggestion": "Đổi 'bắt đầu được tám垩九十万善功' thành 'bắt đầu được tám chín mươi vạn Thiện Công'."
+    },
+    "29": {
+      "issue": "Có từ '垩' bị lọt vào bản dịch.",
+      "suggestion": "Đổi 'bạo垩动' thành 'bạo động'."
+    },
+    "41": {
+      "issue": "Từ 'lãng mạn' dùng không đúng sắc thái cổ phong võ hiệp (chữ lãng mạn hiện đại khác với 烂漫 - rạng rỡ, ngây thơ trong văn cảnh này).",
+      "suggestion": "gương mặt dung hòa giữa nét thuần chân ngây thơ và vẻ quyến rũ khắc cốt ghi tâm"
+    },
+    "46": {
+      "issue": "Cụm '拔×无情' là tiếng lóng mạng hiện đại (rút cạn vô tình / quất ngựa truy phong / vô tình vô nghĩa), dịch 'rút kiếm vô tình' làm lệch nghĩa gốc.",
+      "suggestion": "Bảo ngươi quất ngựa truy phong vô tình!"
+    },
+    "47": {
+      "issue": "'搟面棒' là cán giần/cây cán bột, không phải 'chiếc đũa cán bột'.",
+      "suggestion": "to bằng cây cán bột"
+    }
+  }
+}

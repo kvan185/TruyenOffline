@@ -1,0 +1,21 @@
+{
+  "id": 863,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Từ 'Phụng phịu' dùng sai nghĩa, văn cảnh này là thầm chê bai/bất bình trong bụng.",
+      "suggestion": "Lầm bầm trong lòng thì cứ lầm bầm"
+    },
+    "55": {
+      "issue": "Dịch cụm từ 'dân chúng thứ dân' chưa thoát ý, lặp từ và thô.",
+      "suggestion": "Sửa thành: 'quan tâm đến dân chúng cùng tầng lớp thứ dân'."
+    },
+    "64": {
+      "issue": "Cụm 'ngựa đỏ thẫm' nghe văn xuôi hiện đại, không hợp văn phong cổ trang võ hiệp.",
+      "suggestion": "Sửa thành: 'ngựa hồng thẫm' hoặc 'ngựa xích thố'."
+    }
+  }
+}

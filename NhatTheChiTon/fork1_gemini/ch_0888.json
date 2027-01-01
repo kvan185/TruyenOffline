@@ -1,0 +1,37 @@
+{
+  "id": 888,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "11": {
+      "issue": "Lọt ký tự lạ '垩' trong từ '广垩场'",
+      "suggestion": "Luân Hồi Quảng Trường"
+    },
+    "22": {
+      "issue": "Lọt ký tự lạ '垩' trong từ '垩江芷微'",
+      "suggestion": "Giang Chỉ Vi"
+    },
+    "37": {
+      "issue": "Lọt ký tự lạ '垩' trong từ '垩任务'",
+      "suggestion": "phần thưởng nhiệm vụ"
+    },
+    "41": {
+      "issue": "Câu dịch 'nhắm vào mục tiêu mà hành động' hơi rườm rà so với cụm '有的放失' (có mục đích, nhắm bắn có đích).",
+      "suggestion": "Chúng ta hãy đổi tin tức về nhiệm vụ lần tới trước, khi tu luyện sẽ cố gắng nhắm đúng đích."
+    },
+    "47": {
+      "issue": "Lỗi chính tả 'Trong việc để nàng làm quen': 'Trong việc' thay vì 'Đang để/Để'",
+      "suggestion": "Nguyễn Ngọc Thư cũng vậy, dù có Cầm Tâm thiên bẩm, dù đã trải qua thoát thai hoán cốt, dù Nguyễn gia dốc hết tài nguyên bồi dưỡng để nàng làm quen với thần binh, tranh thủ nhận chủ sớm nhất, từ Ngũ Trọng Thiên đến Tông Sư thế nào cũng phải bốn năm năm."
+    },
+    "49": {
+      "issue": "Thiếu chữ 'Chủ' trong danh xưng Lục Đạo Luân Hồi Chi Chủ.",
+      "suggestion": "Lục Đạo Luân Hồi Chi Chủ tiếp tục nói:"
+    },
+    "57": {
+      "issue": "Cụm 'qua mặt được Pháp Vương' dùng từ chưa trang trọng bằng bản gốc 'giấu diếm/qua mặt' trong văn cảnh tu tiên.",
+      "suggestion": "Xét thuần túy về đối chiếu thực lực, nhiệm vụ này không khó, nhưng Phụng Điển Thần Sứ là cao tầng của La Giáo, muốn giết hắn nói không chừng phải qua mặt được Pháp Vương."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 877,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 3,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "48": {
+      "issue": "Dính từ convert: 'đem'; Từ '难奈' bị dịch thành 'khó nén nổi' chưa sát nghĩa, '难奈' (hoặc '难耐') ở đây mang sắc thái khó kiềm chế, khó chịu đựng sự kích động.",
+      "suggestion": "Tần Sương Liên khó kiềm chế được sự kích động..."
+    },
+    "56": {
+      "issue": "Cụm 'һ một thân thanh bào phác tố' cấu trúc lậm chữ Hán và lộn xộn vị trí từ.",
+      "suggestion": "Trên không trung Trường Ninh thành, Tề Chính Ngôn khoác thanh bào giản dị đang nhìn xuống thành trì..."
+    },
+    "58": {
+      "issue": "Dùng từ 'tương phản' không hoàn toàn khớp với '违和' (cảm giác không hợp, gượng gạo, lệch pha).",
+      "suggestion": "...lúc này đột nhiên hiện lên nụ cười nịnh nọt, vô cùng lạc lõng với dáng vẻ ban đầu:"
+    },
+    "61": {
+      "issue": "'放开限制' dịch là 'mở rộng hạn chế' trái nghĩa với gốc (phải là nới lỏng/bãi bỏ hạn chế).",
+      "suggestion": "“Chỉ có phá bỏ hạn chế, để mọi người có cơ hội bình đẳng..."
+    }
+  }
+}

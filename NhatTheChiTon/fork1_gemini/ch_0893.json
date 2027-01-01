@@ -1,0 +1,21 @@
+{
+  "id": 893,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi chính tả 'nhục垩thân' do dính chữ Hán thừa.",
+      "suggestion": "nhục thân"
+    },
+    "41": {
+      "issue": "Cụm từ \"quân bài mặc cả\" hơi hiện đại, không hợp văn phong tiên hiệp.",
+      "suggestion": "Nói đến đây, Mạnh Kỳ lại thêm một trọng lượng cho bàn cân:"
+    },
+    "51": {
+      "issue": "Câu \"Sở Trang Vương cùng Hán Vũ Vương đồng thời có tiếng thì thầm vang vọng\" bị lậm cấu trúc Hán, đọc không tự nhiên.",
+      "suggestion": "Tiếng thì thầm của Sở Trang Vương và Hán Vũ Vương đồng thời vang lên:"
+    }
+  }
+}

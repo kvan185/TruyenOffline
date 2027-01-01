@@ -1,0 +1,21 @@
+{
+  "id": 878,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "36": {
+      "issue": "Từ '日' trong ngữ cảnh này là tiếng lóng thô tục (chửi thề) của Trung Quốc, dịch là 'chọc thủng' hay 'đụ/địt' đều chưa thoát ý ngạo mạn, nghênh thiên của ma đạo.",
+      "suggestion": "Đợi ta luyện lại ma khu, sẽ lại nghịch thiên một phen!"
+    },
+    "44": {
+      "issue": "Lỗi đánh máy trong bản gốc hoặc bản dịch lọt chữ 'đại规垩模'",
+      "suggestion": "Sửa thành 'đại quy mô'"
+    },
+    "50": {
+      "issue": "Dịch sai từ '人奸' (gian tế loài người/kẻ phản bội nhân tộc thành 'nhân gian')",
+      "suggestion": "Sửa thành 'gian tế hoặc tà ma ẩn nấp'"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 900,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "10": {
+      "issue": "Dịch nhầm Cao Lãm thành Cao Lạn (tên riêng đã khóa)",
+      "suggestion": "Đây là kết quả của Cao Lãm cảm thụ..."
+    },
+    "14": {
+      "issue": "Dịch nhầm '今生镜' (Kim Sinh Kính) thành 'Sinh Kiếp Kính'",
+      "suggestion": "...đặt Kim Sinh Kính trước mặt..."
+    },
+    "20": {
+      "issue": "Lỗi đánh máy '肉垩体' -> nhục thân (có dấu gạch ngang hoặc thừa chữ)",
+      "suggestion": "...chứ không liên quan đến nhục thân?"
+    },
+    "22": {
+      "issue": "Dịch nhầm '来世镜' (Lai Thế Kính) thành 'Lai Thế Kính' (đúng) nhưng ở câu 14 lại dịch sai thành Sinh Kiếp. Cần thống nhất '来世镜' là Lai Thế Kính.",
+      "suggestion": "Tiếp đó, Mạnh Kỳ lấy ra mảnh vỡ Lai Thế Kính của mình..."
+    },
+    "29": {
+      "issue": "Dịch nhầm '今生镜' (Kim Sinh Kính) thành 'Kim Thế Kính'",
+      "suggestion": "...bắt đầu kết hợp Kim Sinh Kính, Lai Thế Kính..."
+    },
+    "40": {
+      "issue": "Chữ '大垩日' trong bản gốc bị lỗi OCR (phải là 大日 - Đại Nhật), bản dịch dịch là 'mặt trời đỏ' nhưng cần mượt hơn",
+      "suggestion": "Lúc này, vầng thái dương mọc ở phương đông"
+    },
+    "58": {
+      "issue": "Thiếu giới từ giữa 'trân trối nhìn' và 'bóng lưng'",
+      "suggestion": "trân trối nhìn bóng áo xanh của Mạnh Kỳ"
+    }
+  }
+}

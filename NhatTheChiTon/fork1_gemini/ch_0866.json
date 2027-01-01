@@ -1,0 +1,17 @@
+{
+  "id": 866,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Đoạn đối thoại bị lẫn dấu ngoặc kép tiếng Trung “ ” thay vì dùng ngoặc kép tiếng Việt \" \".",
+      "suggestion": "\"Hắn không phải nói có thể đoán cát hung, biết tương lai sao, sao lại không lường trước được thương thế của tại hạ phát tác?\""
+    },
+    "60": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

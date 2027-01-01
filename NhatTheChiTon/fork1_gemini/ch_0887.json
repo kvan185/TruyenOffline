@@ -1,0 +1,33 @@
+{
+  "id": 887,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "24": {
+      "issue": "Thiếu nghĩa chữ '身灭'",
+      "suggestion": "Thêm từ 'đạo tiêu' sau 'thân diệt' cho đúng văn phong tiên hiệp (thân diệt đạo tiêu)."
+    },
+    "50": {
+      "issue": "Cụm 'đen kịt dơ bẩn' dịch từ '漆黑污秽' nghe chưa hay và không hợp văn phong tiên hiệp, '污秽' ở đây mang nghĩa u ám, dơ bẩn, ô trọc.",
+      "suggestion": "đen kịt ô trọc"
+    },
+    "56": {
+      "issue": "Cụm 'hư không lướt bóng, xuất hiện năm đạo vết nứt, nơi cuồn cuộn vô số màu đen' lủng củng và sai cấu trúc.",
+      "suggestion": "hư không lướt qua, xuất hiện năm đạo vết nứt, nơi tuôn trào vô số sắc đen"
+    },
+    "58": {
+      "issue": "Lỗi đánh máy 'phun垩薄', chữ '垩' bị lọt vào.",
+      "suggestion": "phượng hoàng chân hỏa phun trào"
+    },
+    "66": {
+      "issue": "Đại từ 'hắn' chỉ '祂' (Lục Đạo Luân Hồi Chi Chủ/thần linh) dùng chưa chuẩn ngôi.",
+      "suggestion": "Trong tay Ngài nếu không phải có Luân Hồi Ấn, thì chính là Phong Thần Bảng!"
+    },
+    "67": {
+      "issue": "Dư dấu ngoặc đơn ở cuối câu.",
+      "suggestion": "Chân chính phục sinh? Luân Hồi Ấn, Phong Thần Bảng? Mạnh Kỳ ngẩn người."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 869,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Từ '上垩位者' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'kẻ bề trên'."
+    },
+    "14": {
+      "issue": "Từ '镇垩压' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'trấn áp'."
+    },
+    "19": {
+      "issue": "Từ 'red毛垩尸王' và '喷垩薄' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'Hồng Mao Thi Vương' và 'phun trào'."
+    },
+    "20": {
+      "issue": "Từ 'red毛垩尸王' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'Hồng Mao Thi Vương'."
+    },
+    "24": {
+      "issue": "Từ 'đại垩日' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'đại nhật'."
+    },
+    "27": {
+      "issue": "Từ 'đại垩法' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'Đại Pháp'."
+    },
+    "39": {
+      "issue": "Từ 'red毛垩尸王' có lọt chữ Hán '垩' do lỗi đánh máy.",
+      "suggestion": "Sửa thành 'Hồng Mao Thi Vương'."
+    }
+  }
+}

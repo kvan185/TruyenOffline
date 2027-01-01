@@ -1,0 +1,37 @@
+{
+  "id": 835,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "10": {
+      "issue": "Có từ '대' (大垩法) bị lỗi mã hóa thành chữ Hán chứa ký tự đặc biệt '垩'.",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "14": {
+      "issue": "Lỗi tương tự dòng 10: 'Thương Thiên Đại Đệ Pháp' sai nghĩa so với bản gốc '苍天大垩法'.",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "25": {
+      "issue": "Có ký tự lỗi '垩' lọt vào từ 'bát cửu'.",
+      "suggestion": "bát cửu không rời"
+    },
+    "28": {
+      "issue": "Có ký tự lỗi '垩' lọt vào từ 'đùi to'.",
+      "suggestion": "ôm lấy cái đùi to này."
+    },
+    "34": {
+      "issue": "Có ký tự lỗi '垩' lọt vào từ 'gọi là cẩu diễn tàn suy'.",
+      "suggestion": "chỉ đành cẩu thả kéo dài hơi tàn"
+    },
+    "58": {
+      "issue": "Cụm 'không biết sự đời' dịch từ '不省人事' là sai nghĩa (bất tỉnh nhân sự/bất tỉnh nhân sự).",
+      "suggestion": "Phương Tri Động đột nhiên ngất xỉu, bất tỉnh nhân sự!"
+    },
+    "60": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

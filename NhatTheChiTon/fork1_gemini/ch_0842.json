@@ -1,0 +1,17 @@
+{
+  "id": 842,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "32": {
+      "issue": "Lỗi chính tả '互垩看背后'",
+      "suggestion": "nhìn lưng nhau"
+    },
+    "60": {
+      "issue": "Dịch cụm '啐了一口' thành 'nhổ một ngụm' nghe rất thô và không hợp văn cảnh nữ hiệp cười đùa.",
+      "suggestion": "Đổi thành 'phì một tiếng' hoặc 'cười mắng một tiếng'."
+    }
+  }
+}

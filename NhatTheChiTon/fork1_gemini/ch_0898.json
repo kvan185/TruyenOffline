@@ -1,0 +1,13 @@
+{
+  "id": 898,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "34": {
+      "issue": "Cụm từ '逗比的疯皇' bị dịch thành 'gã đại ca tưng tửng Phong Hoàng', dịch sai '疯皇' (Phong Hoàng - nghĩa là vị hoàng đế điên/điên cuồng, chỉ trạng thái tinh thần của Cao Lãm trước đây).",
+      "suggestion": "vị hoàng đế điên cuồng kia không phải là Phong Hoàng tưng tửng!"
+    }
+  }
+}

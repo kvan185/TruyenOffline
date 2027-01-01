@@ -1,0 +1,21 @@
+{
+  "id": 890,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "35": {
+      "issue": "Lỗi chính tả Hán Việt: 'tự thẹn' thay vì 'so với người khác' hoặc cấu trúc lậm chữ Hán ở cụm 'cũng相形见拙 (tương hình kiến拙)'.",
+      "suggestion": "ngay cả bản thân ông cũng cảm thấy hổ thẹn"
+    },
+    "47": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "53": {
+      "issue": "Tên nhân vật 'Tô Mặc' là lỗi dịch nhầm từ '苏孟' (Tô Mạnh)",
+      "suggestion": "Sửa Tô Mặc thành Tô Mạnh"
+    }
+  }
+}

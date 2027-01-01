@@ -1,0 +1,45 @@
+{
+  "id": 876,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 124,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "29": {
+      "issue": "Lỗi chính tả từ '暗垩杀'",
+      "suggestion": "Lược bỏ chữ thừa: '暗垩杀' -> '暗杀'"
+    },
+    "51": {
+      "issue": "Lỗi đánh máy cú pháp tiếng Việt: 'lẫn dấu phẩy và dấu chấm' (người bên tin. , từ...)",
+      "suggestion": "từ lão giả bắt đầu run rẩy đôi tay, nhìn qua là sắp không giữ nổi người bên trong, sắp rơi khỏi xe ngựa."
+    },
+    "52": {
+      "issue": "Nhầm lẫn đại từ nhân xưng từ Hán Việt (lạp tha 啦她 -> lạp cừ 啦他)",
+      "suggestion": "khóc thét muốn vươn tay kéo ông lại, trong phút chốc, cỗ xe ngựa này trở nên hỗn loạn..."
+    },
+    "63": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "79": {
+      "issue": "Lỗi chính tả 'nử' thành 'nể' (vẫn còn dùng từ 'nẫn' hoặc lỗi đánh máy 'nẫn' thay vì 'ném')",
+      "suggestion": "nàng thầm mắng một tiếng rồi ném xuống đất."
+    },
+    "94": {
+      "issue": "Thừa chữ tỷ thứ hai",
+      "suggestion": "Đại, đại lao, đại tỷ..."
+    },
+    "110": {
+      "issue": "Lỗi chính tả '掏出'",
+      "suggestion": "thoát khỏi"
+    },
+    "116": {
+      "issue": "Lỗi dịch từ '在场牢房' (phạm nhân/người trong nhà lao)",
+      "suggestion": "Những người trong đại lao"
+    },
+    "120": {
+      "issue": "Chữ '亡垩魂' trong bản gốc có lỗi đánh máy (垩), dịch là 'vong hồn' là tạm ổn nhưng câu văn dịch đoạn đầu hơi lặp từ 'nhớ tới' liên tục.",
+      "suggestion": "Tần Sương Liên quỳ rạp trên mặt đất, nhớ tới người cha tử trận nơi đầu thành, chín vong hồn gia tộc, những người quen kẻ lạ bỏ mạng trong ma triều, cùng từng vị anh hào lẫm liệt xả thân. Lòng nàng trăm mối ngổn ngang, hai hàng lệ châu lăn dài, dập đầu thật mạnh trước mặt Mạnh Kỳ:"
+    }
+  }
+}

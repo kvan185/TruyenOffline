@@ -1,0 +1,37 @@
+{
+  "id": 905,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "27": {
+      "issue": "Dùng từ 'bồi kinh' (chữ Hán: 陪京) giữ nguyên âm Hán Việt nghe cứng và khó hiểu trong ngữ cảnh dịch nghĩa tiếng Việt.",
+      "suggestion": "Đổi thành 'Nam Kinh' hoặc 'kinh đô phụ' tùy theo bối cảnh địa danh lịch sử."
+    },
+    "37": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Chữ 'rả rích' không sát nghĩa với '哗啦' (ào ào/xối xả), mưa rả rích là mưa nhỏ kéo dài, trong khi văn cảnh là mưa rào lớn '雨水如织'.",
+      "suggestion": "Mục Vân Nhạc cảnh giác nhìn quanh, chỉ thấy ngoài chùa tiếng mưa ào ào, nước mưa như dệt..."
+    },
+    "42": {
+      "issue": "'Ý vị họa đồ' nghe hơi văn phong hiện đại hoặc lủng củng, '画意' ở đây là chất họa, cảnh trí như tranh.",
+      "suggestion": "Tiếng hát phiêu đãng, tràn ngập chất họa."
+    },
+    "43": {
+      "issue": "'Đầy từ tính' là cách dịch thô từ tiếng nước ngoài (magnetic voice), trong võ hiệp/tiên hiệp nên dùng từ thuần Việt hoặc Hán Việt mượt hơn như 'trầm ấm đầy cuốn hút'.",
+      "suggestion": "Lúc này, nàng nhìn thấy tăng nhân áo xám quay đầu lại, mở mắt ra, giọng trầm thấp đầy cuốn hút: “Bài hát này là ai dạy ngươi?”"
+    },
+    "45": {
+      "issue": "'Nỗi bi thương' hơi nặng nề so với '感伤' (cảm thương, xót xa, thương cảm).",
+      "suggestion": "“Chân Tuệ thần tăng…” Tăng nhân áo xám Chân Định ngẩn người, chính là Mạnh Kỳ, trong lòng bỗng dâng lên nỗi xót xa:"
+    },
+    "53": {
+      "issue": "Dư dấu ngoặc đơn mở ngoặc '(' cuối câu.",
+      "suggestion": "“Phiền恼落尽，红尘远离。”"
+    }
+  }
+}

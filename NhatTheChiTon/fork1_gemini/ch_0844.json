@@ -1,0 +1,17 @@
+{
+  "id": 844,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "47": {
+      "issue": "Chữ 'làm lại yêu tinh' cấu trúc chưa mượt mà trong ngữ cảnh tiên hiệp, '精' ở đây dịch là 'thụ tinh' hoặc 'thành tinh' sẽ hợp phong cách hơn.",
+      "suggestion": "Làm lại cuộc đời, không, làm lại yêu tinh -> Làm lại cuộc đời, không, làm thành tinh mới"
+    },
+    "53": {
+      "issue": "Cụm 'vào dầu sôi lửa bỏng cũng không từ' bị lặp ý với 'lên núi đao xuống chảo dầu' và dịch chưa chuẩn thành ngữ '赴汤蹈火' (phó thang đạo hỏa).",
+      "suggestion": "dù lên núi đao xuống chảo dầu cũng không nhíu mày, vào dầu sôi lửa bỏng cũng không từ -> dầu sôi lửa bỏng cũng không chối từ"
+    }
+  }
+}

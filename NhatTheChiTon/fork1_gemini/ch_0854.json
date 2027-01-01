@@ -1,0 +1,41 @@
+{
+  "id": 854,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi lọt chữ '曝垩光'",
+      "suggestion": "vị khách thần bí kia không thể để lộ ra ngoài"
+    },
+    "20": {
+      "issue": "Đổi đại từ xưng hô 'tại hạ' trong khi các đoạn khác dùng 'ta'",
+      "suggestion": "Đến phủ đệ họ Trương, phát hiện Phùng Chinh 'bị diệt khẩu', ta thực ra đã phản ứng lại rồi"
+    },
+    "23": {
+      "issue": "Đổi đại từ xưng hô 'tại hạ'",
+      "suggestion": "lấy đó để ta liên tưởng đến lời khai của thái giám cung nữ"
+    },
+    "26": {
+      "issue": "Đổi đại từ xưng hô 'tại hạ'",
+      "suggestion": "liệu có thể che giấu sự bất thường trước mặt ta?"
+    },
+    "27": {
+      "issue": "Lỗi chính tả '锲和'",
+      "suggestion": "vừa khít với cảm xúc"
+    },
+    "43": {
+      "issue": "Cụm 'xoay chuyển không kịp' chưa thoát ý văn phong võ hiệp, nghe hơi lạ tai.",
+      "suggestion": "Là một thần bộ lâu năm, ngay cả hắn nhất thời cũng có chút trở tay không kịp."
+    },
+    "60": {
+      "issue": "Đại từ xưng hô chuyển từ 'tại hạ' hoặc 'ta' trước đó sang 'm某' không hợp ngữ cảnh đối thoại gia nhân.",
+      "suggestion": "“Không cần kinh động người khác, ta nghỉ ngơi trước.”"
+    },
+    "61": {
+      "issue": "Lỗi chính tả gõ nhầm 'tiểu垩xã'",
+      "suggestion": "“Tử Duyệt tiểu thư biết thiếu gia trở về Thần Đô..."
+    }
+  }
+}

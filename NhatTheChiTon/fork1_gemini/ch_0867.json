@@ -1,0 +1,17 @@
+{
+  "id": 867,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Thiếu dấu ngoặc kép mở đầu câu thoại tiếng Trung trong bản dịch.",
+      "suggestion": "\"Bảo vật không tồi.\""
+    },
+    "73": {
+      "issue": "Thừa chữ 'thủ' trong 'thủ cốt Hoàng Tuyền', các câu trước dịch là 'xương tay' hoặc 'xương Hoàng Ác Tuyền'.",
+      "suggestion": "Ngươi tìm một thuộc hạ, bảo hắn mang theo 'Thi Vương' tổ sư đi đoạt lấy xương tay Hoàng Ác Tuyền!"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 871,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ \"Tâm Thánh di hài\" theo cấu trúc Hán Việt ngược.",
+      "suggestion": "Di hài Tâm Thánh"
+    },
+    "41": {
+      "issue": "Cụm 'sinh sinh đánh lui' mang đậm cấu trúc convert, đọc cứng nhắc.",
+      "suggestion": "sống sượng đánh lui Lục Đại Tiên Sinh"
+    },
+    "43": {
+      "issue": "Cụm 'thắng vạn kiếm quy tông không biết bao nhiêu trăm ngàn lần' lủng củng, thuần Hán Việt thô.",
+      "suggestion": "vượt xa vạn kiếm quy tông gấp trăm ngàn lần"
+    },
+    "49": {
+      "issue": "Từ 'quản đen lông trắng, quản trắng lông đen' dịch thô từ Sinh Tử Bút (quản bút).",
+      "suggestion": "cán đen lông trắng, cán trắng lông đen"
+    },
+    "51": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "57": {
+      "issue": "Lỗi lọt chữ 'hố' và cụm 'để hố những kẻ' không hợp văn phong tiên hiệp.",
+      "suggestion": "để tẩn những kẻ thừa nước đục thả câu"
+    }
+  }
+}
