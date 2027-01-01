@@ -1,0 +1,21 @@
+{
+  "id": 970,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "26": {
+      "issue": "Cụm '翩翩浊公子一名' dịch thoát ý nhưng '浊公子' (trọc công tử) ở đây bị dịch nhầm sắc thái, trong ngữ cảnh này là phong lưu công tử hoặc công tử tuấn nhã, '浊' không có nghĩa là trong sạch hay phong lưu theo kiểu tích cực.",
+      "suggestion": "đúng là một vị công tử phong lưu / tuấn tú lịch lãm."
+    },
+    "48": {
+      "issue": "Cụm 'lấy lòng thương cảm' không mượt bằng 'khêu gợi lòng trắc ẩn' hoặc 'khiến người ta thương xót'.",
+      "suggestion": "Giọng điệu thê lương, khơi gợi lòng thương cảm, rất dễ kích thích lòng bảo vệ của nam nhân."
+    },
+    "66": {
+      "issue": "Tên riêng '霞帔' (Hà Bội/Vân Nguyệt Hà Bội) ở đây bị dịch sót hoặc cứng nhắc thành 'Hà Bội', cần tra lại phân đoạn trước (câu 45 dịch là Vân Nguyệt Hà Phi).",
+      "suggestion": "Vân Nguyệt đến thỉnh thị công tử xem nên làm gì tiếp theo."
+    }
+  }
+}

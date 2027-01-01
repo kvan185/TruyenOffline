@@ -1,0 +1,17 @@
+{
+  "id": 949,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Lọc từ thừa hoặc lặp: 'Hoặc cấm炽热' có chữ '吃' thừa.",
+      "suggestion": "hoặc nóng rực, hoặc băng giá"
+    },
+    "63": {
+      "issue": "Tên nhân vật 'Huyễn Ma Thiên Ma' chưa nhất quán với dòng 52 ('Huyễn Diệt Thiên Ma').",
+      "suggestion": "Huyễn Diệt Thiên Ma"
+    }
+  }
+}

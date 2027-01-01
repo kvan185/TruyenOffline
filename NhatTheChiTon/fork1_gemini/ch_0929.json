@@ -1,0 +1,65 @@
+{
+  "id": 929,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi gõ phím 'khí tử' (lẽ ra là tử khí), 'hắc hoàng' sai cấu trúc/nghĩa so với '玄黄和黑白' (huyền hoàng và hắc bạch).",
+      "suggestion": "Trong Hang Kim Quang, Vua Chu Trang đang cau mày trầm ngâm, suy tính hoàn cảnh khó khăn gần đây, tìm xem có cách nào hóa giải mưu đồ liên hoành của Tề Hoàn Công hay không. Bất chợt, không gian xuất hiện tử khí, những đốm huyền hoàng cùng hắc bạch từ từ rơi xuống."
+    },
+    "5": {
+      "issue": "Dùng cụm 'đạo đức ngôn' lậm cấu trúc Hán.",
+      "suggestion": "Chỉ mới nghĩ một thoáng, khi Sở Trang Vương hoàn hồn, thì nghe thấy đã là: 'Giải kỳ phân, hòa kỳ quang, đồng kỳ trần...' Đã bỏ sót rất nhiều câu trong Ngôn ngữ Đạo Đức, khiến hắn vô thức gãi đầu gãi tai, hối hận khôn xiết."
+    },
+    "6": {
+      "issue": "Thiếu từ tính từ 'vạn giới di chi đạo' -> đạo dời đổi vạn giới.",
+      "suggestion": "Hắn vận chuyển đạo di chuyển vạn giới, trong mắt chiếu ra nguồn cội của đại đạo luân âm, truy cứu xem rốt cuộc là chuyện gì xảy ra."
+    },
+    "9": {
+      "issue": "Lỗi chính tả 'Mộc gia cự tử'.",
+      "suggestion": "Lại là Tô Mặc, Mặc gia cự tử, người đã nhận được Khai Thiên Ấn, có quan hệ thâm hậu với Ngọc Hư Cung!"
+    },
+    "11": {
+      "issue": "Lỗi chính tả 'bách垩家' dính ký tự lạ.",
+      "suggestion": "Thánh nhân xuất thế, bách gia tranh hưng!"
+    },
+    "16": {
+      "issue": "Lỗi gõ phím cụm 'mây óc trắng trắng'.",
+      "suggestion": "Bốn vó tung bay, dưới chân trâu xanh mây trôi cuồn cuộn, ngày một lên cao, phía trước mây trắng ngút ngàn, tựa như đại dương, sóng gió hùng vĩ."
+    },
+    "17": {
+      "issue": "Lỗi gõ phím 'dại垩日'.",
+      "suggestion": "Lúc này là giờ Ngọ, thái dương chiếu thẳng xuống, biển mây một màu vàng óng, huy hoàng mà tráng lệ."
+    },
+    "22": {
+      "issue": "Dịch chưa mượt đoạn kiếm bay và đao đổi màu.",
+      "suggestion": "Dạo bước tiến về phía cổng, Mạnh Kỳ áo xanh phấp phới, tóc mai hơi điểm bạc, Nhân Hoàng Kiếm trong tay từ lâu đã bay đi, trở về bên cạnh Cao Lãm để tránh bị mượn thêm mười năm, còn Bá Vương Tuyệt Dao lại chuyển thành màu đen nhánh, thỉnh thoảng lóe lên vài tia tử điện, soi chiếu toàn thân trong suốt."
+    },
+    "25": {
+      "issue": "Dùng từ 'hồi lang minh mẫn' không phù hợp ngữ cảnh kiến trúc.",
+      "suggestion": "Xuyên qua cánh cổng son đỏ, trước mắt Mạnh Kỳ là hành lang sáng sủa, cấm pháp đều thu liễm, tựa như đang đón tiếp khách quý."
+    },
+    "26": {
+      "issue": "Lỗi lọt chữ 'Duyệt' trong khi bản gốc là '曰' (viết là / đề là).",
+      "suggestion": "Xuyên qua hành lang, bố cục hoàn toàn khác với mấy lần trước, hiện ra thẳng một tòa đại điện cổ phác thâm thúy, cao quý uy nghi, có tấm biển đề:"
+    },
+    "37": {
+      "issue": "Dịch 'Hãn Hải hành sự cẩu thả' chưa chính xác sắc thái 'mạo hiểm' của từ '莽撞'.",
+      "suggestion": "Sự trùng hợp khi phát hiện Chân Thường Đạo Kinh, sự liều lĩnh khi hành sự ở Hãn Hải, cùng vô số chuyện khác đều hiện lên trong đầu Mạnh Kỳ, cuối cùng hội tụ thành một câu: Hóa ra là thế!"
+    },
+    "46": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "61": {
+      "issue": "Lỗi chính tả 'đây là 'đây là' hoặc sai từ 'lỗ hổng/sai sót' (thay vì 'lư', nguyên văn '这屡分神')",
+      "suggestion": "Phân thần này cũng sắp trở về bản thể"
+    },
+    "65": {
+      "issue": "Nhầm xưng hô (師兄 là sư huynh, trong khi Dương Tiễn ở vai vế cao hơn hoặc xem Mạnh Kỳ là đồng môn, dịch là 'sư đệ' bị ngược vai vế hoặc lệch nghĩa)",
+      "suggestion": "vẫn còn có thể gặp lại sư điệt / đồng môn"
+    }
+  }
+}

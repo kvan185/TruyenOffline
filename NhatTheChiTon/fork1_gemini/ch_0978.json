@@ -1,0 +1,21 @@
+{
+  "id": 978,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "22": {
+      "issue": "Lỗi chính tả 'đại nhật thần thoại'",
+      "suggestion": "Đại Nhật Thần Hỏa"
+    },
+    "44": {
+      "issue": "Tên nhân vật '范离双' bị dịch thành 'Phạm Ly Song' là chưa chuẩn xác, có thể '范离' là họ tên, '双' là chữ đệm hoặc tên (Phạm Li Song)",
+      "suggestion": "Phạm Ly Song"
+    },
+    "50": {
+      "issue": "Cụm '向有决断' nghĩa là vốn có tính quyết đoán, chữ '向' ở đây là phó từ chỉ thói quen/vốn dĩ, dịch 'Hoắc Ly Thương hướng có quyết断' là sai ngữ pháp.",
+      "suggestion": "Hoắc Ly Thương vẫn là người quyết đoán"
+    }
+  }
+}

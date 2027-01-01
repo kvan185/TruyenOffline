@@ -1,0 +1,33 @@
+{
+  "id": 955,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Dùng từ 'hơn là' thay vì 'thế nhưng/mà là' khiến câu bị ngược nghĩa so với nguyên văn (不管是不是... 而应该是...)",
+      "suggestion": "Dù là đi theo hay từ chối, cũng nên có chút phản ứng chứ!"
+    },
+    "55": {
+      "issue": "Từ 'lão giả thanh tú' chưa sát nghĩa, '清癯' chỉ người gầy gò, xương xẩu nhưng thanh cao.",
+      "suggestion": "Đó là một cái đầu, một cái đầu đang nhắm chặt hai mắt, nó thuộc về một vị lão giả gầy gò thanh tao, tóc hoa râm..."
+    },
+    "61": {
+      "issue": "Lỗi gõ tiếng Việt từ 'trầm ngủ'.",
+      "suggestion": "Hắn trầm ngủ tại đây -> Hắn trầm mình ngủ say tại đây / Hắn ngủ say tại đây"
+    },
+    "65": {
+      "issue": "Lỗi gõ tiếng Việt từ 'trầm ngủ'.",
+      "suggestion": "và trầm ngủ tại đây -> và ngủ say tại đây"
+    },
+    "80": {
+      "issue": "Cụm 'cùng mảnh vỡ' (với chữ与) dịch cứng nhắc, có thể gây hiểu nhầm Dao Trì và mảnh vỡ là hai thứ khác nhau, thực chất '瑶池碎片' là mảnh vỡ Dao Trì.",
+      "suggestion": "Lão Mẫu muốn dùng mảnh vỡ Dao Trì để luyện chế cho các ngươi một thanh tuyệt thế thần binh!"
+    },
+    "82": {
+      "issue": "Cụm 'mặt đối với cảnh này' (面对于此) hơi lậm cấu trúc Hán.",
+      "suggestion": "Đối mặt tình cảnh này, Mạnh Kỳ bỗng thở dài một tiếng, tự mình luôn bị ép phải tung ra hậu thủ cuối cùng."
+    }
+  }
+}

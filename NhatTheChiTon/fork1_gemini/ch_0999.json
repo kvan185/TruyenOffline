@@ -1,0 +1,33 @@
+{
+  "id": 999,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "26": {
+      "issue": "Cụm từ 'họ分为讶异' có lỗi đánh máy chữ '分' thay vì '纷' hoặc 'phải là vô cùng/hơi ngạc nhiên'.",
+      "suggestion": "họ vô cùng kinh ngạc"
+    },
+    "36": {
+      "issue": "Từ 'Chỉ得' dịch là 'Chỉ có' sẽ thuận miệng hơn trong văn cảnh này.",
+      "suggestion": "Chỉ có Dạ Đế và Thái Ly là còn rảnh rỗi xem các màn nước khác:"
+    },
+    "37": {
+      "issue": "Cụm 'dần dần trở nên duy nhất, giống như ngưng tụ lẫn nhau, mỗi bên lấy sở trường, một khi biến mất thì không thấy xuất hiện nữa' lậm cấu trúc Hán, chưa thoát ý.",
+      "suggestion": "dường như cũng dần hợp nhất, dung hợp sở trường của nhau, một khi biến mất là mất hẳn"
+    },
+    "45": {
+      "issue": "Lỗi chính tả từ 'mẻ' thành 'mặc' hoặc dịch sót dấu",
+      "suggestion": "Ân Vị Ương bận rộn tối tăm mặt mày, nhất thời không kịp uy hiếp bắt uống thuốc."
+    },
+    "61": {
+      "issue": "Dùng lẫn lộn chữ Hán Việt (tươi/giản thể)",
+      "suggestion": "hạn chế tất cả, phá nát tất cả."
+    },
+    "63": {
+      "issue": "Dịch sai từ '焦灼' (tiêu cự/lo lắng) thành tiêu cực",
+      "suggestion": "lộ ra vài phần lo lắng:"
+    }
+  }
+}

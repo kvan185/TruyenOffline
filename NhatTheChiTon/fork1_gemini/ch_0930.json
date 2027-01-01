@@ -1,0 +1,29 @@
+{
+  "id": 930,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Tên thần binh sai chính tả so với từ điển (Bá Vương Tuyệt Dao).",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "13": {
+      "issue": "Tên thần binh sai chính tả so với từ điển (Tuyệt Dao).",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "39": {
+      "issue": "Từ '证了几息' dịch là '证' (chứng) thành 'ngẩn người' là chưa chính xác hoặc câu văn Hán Việt cứng nhắc. 'Chứng' ở đây là định thần, đứng sững lại vài nhịp thở.",
+      "suggestion": "ngẩn ngơ"
+    },
+    "40": {
+      "issue": "Từ 'Sa Môn' thường chỉ tăng nhân Phật giáo, trong khi bối cảnh là '萨满' (Sa-mãn / Shaman) của bộ lạc thảo nguyên.",
+      "suggestion": "Đổi 'Sa Môn' thành 'Sa-mãn'."
+    },
+    "41": {
+      "issue": "Cụm từ 'thiên hoa loạn trụy' giữ nguyên âm Hán Việt nhưng trong văn cảnh tiếng Việt hiện đại đoạn này nên dịch thoát nghĩa hoặc thuần Việt để mượt mà hơn, đồng thời 'đạo cột sáng' lủng củng.",
+      "suggestion": "Đổi thành: 'trời rơi hoa sen, vô số lưu quang múa lượn, hội tụ thành một cột sáng.'"
+    }
+  }
+}

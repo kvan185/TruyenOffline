@@ -1,0 +1,25 @@
+{
+  "id": 975,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'cuộn lên ngàn đống tuyết' từ '卷起千堆雪' dịch thoát ý hơi thô và cứng trong ngữ cảnh gió biển đêm.",
+      "suggestion": "Đêm xuống, gió biển se lạnh, cuốn từng đợt bọt sóng trắng xóa vỗ ầm ầm vào mép bến tàu..."
+    },
+    "58": {
+      "issue": "“地仙一流的人物，天道盟自身便有。唣弄不住阴祖。” Dấu chấm giữa câu bị tách sai thành hai câu độc lập, làm đứt quãng mạch văn.",
+      "suggestion": "Nhân vật hạng Địa Tiên thì Thiên Đạo Minh tự thân đã có, không thể dọa được Âm Tổ."
+    },
+    "80": {
+      "issue": "Tên riêng Hoắc Ly Thương chưa đúng khóa từ điển (离殇公子)",
+      "suggestion": "Ly Thương Công Tử vội vàng kéo lấy người đi đường bên cạnh, cấp thiết hỏi: \"Lão trượng, Dạ Đế Thuyền đâu rồi?\""
+    },
+    "82": {
+      "issue": "Tên riêng Hoắc Ly Thương chưa đúng khóa từ điển, và 'sắc xanh biếc' dịch từ 蔚蓝 chưa chuẩn xác bằng 'xanh thẳm/xanh lam'",
+      "suggestion": "Gió biển rít gào, thổi lướt qua gương mặt Ly Thương Công Tử, trong tầm mắt hắn, sắc xanh thẳm cùng bọt sóng tung bay, nhưng đã chẳng còn bóng dáng lâu thuyền hoa nở rộ kia nữa."
+    }
+  }
+}

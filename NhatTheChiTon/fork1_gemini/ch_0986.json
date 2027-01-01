@@ -1,0 +1,33 @@
+{
+  "id": 986,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "18": {
+      "issue": "Lọt câu tiếng Trung lộn xộn ở cuối câu.",
+      "suggestion": "Loại bỏ cụm chữ Trung Quốc thừa ở cuối: 'corrupt country to survive'."
+    },
+    "20": {
+      "issue": "Thừa dấu ngoặc kép kép và khoảng trắng đầu câu.",
+      "suggestion": "Sửa thành: “Chính là kẻ đại bại dưới tay ‘Thương Tâm Thần Chưởng’ Cố Văn Hương, Thần Mục Kiếm đó sao?”"
+    },
+    "36": {
+      "issue": "Dùng dấu phẩy ngắt quãng sai ngữ pháp tiếng Việt.",
+      "suggestion": "Thay dấu phẩy thành dấu chấm hoặc liên từ phù hợp ở đoạn: '...sự thay đổi về “thân phận”. Bây giờ...'."
+    },
+    "46": {
+      "issue": "Cụm từ 'phá vỡ hư không' chưa thật mượt trong văn tiên hiệp, nên dùng 'ph hư không' hoặc 'toái hư không'.",
+      "suggestion": "\"Kinh Thần Kiếm thuở nhỏ học võ, đến tuổi đội mũ thì đại thành, từ đó cảm ngộ tự nhiên, trên nhìn thấu thiên đạo, vì hộ tống Lục Quan vào kinh mà bước chân vào giang hồ. Nhẹ nhàng giết Độc Vô Thường, đêm trấn Sơn Thần Miếu, trên sông hội Tà Quân, trường kiếm làm chấn động kinh thành, sau đó cùng Kiếm Hoàng ngồi đàm đạo, tâm có sở ngộ, biết chuyện võ đạo khó mượn tay người khác, liền vứt bỏ vinh hoa phú quý, phiêu nhiên rời đi. Nhiều năm sau, tiến quân vô thượng võ đạo, tái hiện giang hồ, thế mà không một ai có thể chống đỡ, cùng Kiếm Hoàng đại chiến tại Lạc Nhật Phong, cả hai cùng toái hư không mà đi.\""
+    },
+    "47": {
+      "issue": "Lỗi chính tả 'hư cấu/dịch sai': '短小的概梗' dịch thành 'Những lời tóm tắt ngắn ngủi' bỏ sót chữ 'cốt truyện/đại cương', '概梗' là đại cương tóm tắt.",
+      "suggestion": "Đại cương ngắn ngủi khiến Tiền Bình An và những người khác vô cùng chấn động..."
+    },
+    "55": {
+      "issue": "Từ 'nhân tính hóa' hơi mang văn phong hiện đại, dịch sang kiếm hiệp nên là 'có tình người' hoặc 'sinh động hơn'.",
+      "suggestion": "\"Kinh Thần Kiếm Chính Truyện\" lần này chi tiết hơn nhiều so với những mảnh vụn lưu lại trước kia, hình tượng Kinh Thần Kiếm cũng được bồi đắp đầy đặn hơn. Tuy có chút khác biệt so với \"Kiếm khách lạnh lùng\" trước đây, nhưng lại càng sống động, càng gần gũi với cuộc sống thường nhật của kiếm khách trong tưởng tượng..."
+    }
+  }
+}

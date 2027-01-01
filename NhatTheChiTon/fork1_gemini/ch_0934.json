@@ -1,0 +1,21 @@
+{
+  "id": 934,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "41": {
+      "issue": "Thành ngữ '顺藤摸瓜' dịch là 'thuận nước đẩy thuyền' chưa chính xác nghĩa gốc (phải là nương theo manh mối tìm ra sự thật).",
+      "suggestion": "Lúc này, Mạnh Kỳ thần tình bình thản nói: “ Huyết Y Giáo ở Nam Hoang đang rục rịch, có nhiều hành tung, ta định nam hạ, nương theo manh mối truy lùng, tiêu diệt sinh lực của Huyết Y Giáo, đồng thời cũng coi như dẫn xà xuất động.”"
+    },
+    "45": {
+      "issue": "Cụm 'đang định độn thuật về phương Nam' nghe lủng củng và Hán Việt lộ liễu.",
+      "suggestion": "Cuộc tụ họp bí mật của các vị Pháp Thân cao nhân kết thúc, Mạnh Kỳ chậm rãi bước ra khỏi phòng, đang định độn thổ hướng về phương Nam thì thấy Vân Hạc Chân Nhân đi tới, cười tủm tỉm nói: “ Sau chuyến đi Nam Hoang, nhớ quay về Vạn Tượng Động Thiên, không được quên vị ký danh đệ tử của ngươi đấy, đã là người trong hàng ngũ thần tiên rồi, sao có thể việc gì cũng tự tay làm, có việc thì đệ tử phục dịch mới là đạo lý chính đáng.”"
+    },
+    "54": {
+      "issue": "Dùng từ 'Đứa trẻ này' không phù hợp với ngữ cảnh tu tiên/võ hiệp khi nói về một cường giả Pháp Thân.",
+      "suggestion": "“ Kẻ này nay đã không còn là vật trong ao nữa rồi.”"
+    }
+  }
+}

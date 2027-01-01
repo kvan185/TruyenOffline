@@ -1,0 +1,25 @@
+{
+  "id": 988,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "14": {
+      "issue": "Lỗi chính tả '锲和'",
+      "suggestion": "Chỉnh lại thành 'khế hợp' cho đúng ngữ cảnh."
+    },
+    "19": {
+      "issue": "Lỗi dấu câu ngắt đoạn giữa chừng",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'đến nước này, miệng lưỡi đã vô dụng.'"
+    },
+    "21": {
+      "issue": "Lỗi dấu câu ngắt cụm từ cuối câu",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'một kiếm kinh thần, quét sạch tà khí nhân gian.'"
+    },
+    "66": {
+      "issue": "Lỗi dịch từ: '著起伏不定的能量大海' (rẽ/cưỡi trên đại dương năng lượng chập chờn) bị dịch sai thành 'rẽ sóng năng lượng nhấp nhô không định', từ '著' ở đây mang nghĩa tiếp xúc/vận dụng, chữ '着' bị convert nhầm thành '著' hoặc do QT.",
+      "suggestion": "Trên mặt biển Đông Hải, một chiếc lâu thuyền hoa lệ đang lướt đi giữa không trung, cắm rễ/hòa vào đại dương năng lượng nhấp nhô không định, nằm giữa chân thực và hư ảo... hoặc lướt qua đại dương năng lượng..."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 942,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'giao lưu cắt xẻo' là lỗi dịch máy từ '交流切磋' (giao lưu cắt xẻo -> giao lưu trau dồi/học hỏi).",
+      "suggestion": "giao lưu học hỏi"
+    },
+    "45": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "54": {
+      "issue": "Hà Thất đang giảng giải cho Hà Cửu mà dịch là để lại một đạo tin nhắn (口信) là không phù hợp bối cảnh tiên hiệp, nên dịch là lời nhắn hoặc khẩu tín.",
+      "suggestion": "Tại Đông Hải Kiếm Trang, Hà Thất đang giảng giải nghi nan cho Hà Cửu, tay phải hạ xuống để lại một đạo khẩu tín, cả người hóa thành kiếm quang vô hình, độn vào hư không."
+    }
+  }
+}

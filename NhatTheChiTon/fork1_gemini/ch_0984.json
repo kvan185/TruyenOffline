@@ -1,0 +1,37 @@
+{
+  "id": 984,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'đầy ắp chí hướng' chưa lột tả hết ý 'mãn chí thù đắc/tự mãn, thỏa mãn với chí hướng của mình' từ chữ 踌躇滿志.",
+      "suggestion": "đắc ý mãn nguyện"
+    },
+    "12": {
+      "issue": "Dùng 'nụ cười buồn cười' nghe lợm cợm, không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "nụ cười quái dị / nụ cười buồn cười -> nụ cười kỳ quái"
+    },
+    "17": {
+      "issue": "Từ 'hồi phục' ở câu 21 dùng đúng hơn, còn câu 17 '孟奇恢复了疲惫' (Mệnh Kỳ khôi phục sự mệt mỏi) nghĩa là lấy lại sự mệt mỏi, nghe ngược.",
+      "suggestion": "Mạnh Kỳ đã tiêu hao rất nhiều tinh thần mới hoàn thành việc này, lúc này cảm thấy khá mệt mỏi, nhưng tâm trạng lại vô cùng tốt:"
+    },
+    "21": {
+      "issue": "Dùng 'khôi phục lại sự mệt mỏi' là sai nghĩa (phải là vượt qua sự mệt mỏi hoặc tiêu tan mệt mỏi).",
+      "suggestion": "Không biết đã qua bao lâu, Mạnh Kỳ đã vơi bớt mệt mỏi và lấy lại cảm quan với thế giới bên ngoài..."
+    },
+    "44": {
+      "issue": "Dùng từ 'thác bản' không nhất quán trong đoạn (ở câu 62 dịch là 'bản dập'). Thác bản thường dùng cho văn bia, khắc đá. Đối với kiếm pháp gọi là 'thác bản' hoặc 'bản dập' nghe lợn cợn, nên dùng 'bản khắc' hoặc 'bản dập' xuyên suốt.",
+      "suggestion": "ta nhớ cha ngươi đã mang đi mảnh bản dập lớn nhất"
+    },
+    "51": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng mạch văn: 'thường tương ứng. Bản thân...'",
+      "suggestion": "Có lẽ vì thiếu mảnh bản dập tương ứng, nên bọn họ mới mãi không thể nhập môn chiêu này?"
+    },
+    "67": {
+      "issue": "Câu văn bị đứt quãng, thiếu từ ở đoạn 'thì có thể [thông qua] sự thay đổi vi diệu này' và 'từng chút một [trở nên] chân thực viên mãn'.",
+      "suggestion": "thần thông càng mạnh, bản thân lại càng có thể thông qua sự thay đổi vi diệu này, thể ngộ xem bản tôn có đặc trưng gì khi chiếu rọi vào mảnh thiên địa này, từng chút một điều chỉnh, từng chút một đạt đến chân thực viên mãn"
+    }
+  }
+}

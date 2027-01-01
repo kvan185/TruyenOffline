@@ -1,0 +1,33 @@
+{
+  "id": 968,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "25": {
+      "issue": "Dùng từ 'Tông sư' viết thường thay vì danh xưng hệ thống tu luyện",
+      "suggestion": "Tông Sư"
+    },
+    "40": {
+      "issue": "Cụm 'tránh đánh thánh đâm' không thuần Việt và sai sắc thái cảm xúc câu cảm thán.",
+      "suggestion": "không sợ trời đánh thánh vật sao?"
+    },
+    "51": {
+      "issue": "Lỗi chính tả '金鳖岛' (Kim Ngao đảo)",
+      "suggestion": "đảo Kim Ngao"
+    },
+    "58": {
+      "issue": "Lỗi chính tả '金鳖岛' (Kim Ngao đảo)",
+      "suggestion": "đảo Kim Ngao"
+    },
+    "60": {
+      "issue": "Lỗi chính tả '金鳖岛' (Kim Ngao đảo)",
+      "suggestion": "đảo Kim Ngao"
+    },
+    "82": {
+      "issue": "Lỗi đánh máy lặp từ 'cho phép': 'làm让自己联想到了'",
+      "suggestion": "Tâm trí Mạnh Kỳ khẽ động, gã làm vườn này lại khiến hắn liên tưởng đến Lục Đại Tiên Sinh."
+    }
+  }
+}

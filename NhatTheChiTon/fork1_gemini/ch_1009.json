@@ -1,0 +1,21 @@
+{
+  "id": 1009,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "13": {
+      "issue": "Thiếu tự nhiên ở cụm 'tiểu tham ăn' (nguyên tác Tiểu Cật Hư - 小吃货, dịch lỏng tay thành tiểu tham ăn nghe hơi văn nói hiện đại, có thể đổi cho mượt hơn).",
+      "suggestion": "Trở về còn có thể khoe khoang với con sâu tham ăn một phen."
+    },
+    "40": {
+      "issue": "Cụm 'khá là có xúc động và thu hoạch' lậm cấu trúc Hán văn, diễn đạt cứng nhắc.",
+      "suggestion": "khá nhiều cảm xúc và thu hoạch."
+    },
+    "43": {
+      "issue": "Cụm 'có hy vọng nhất định' trật tự từ chưa thuận tai tiếng Việt.",
+      "suggestion": "có hy vọng bảo toàn tính mạng."
+    }
+  }
+}

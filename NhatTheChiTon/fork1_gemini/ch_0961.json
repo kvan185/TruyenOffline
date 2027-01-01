@@ -1,0 +1,29 @@
+{
+  "id": 961,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi định dạng dấu ngoặc kép 'chứ không phải ngoặc kép tiếng Việt ' “ ” '",
+      "suggestion": "Chẳng lẽ đây chính là điểm phân tách..."
+    },
+    "21": {
+      "issue": "Lỗi định dạng dấu ngoặc kép",
+      "suggestion": "Có lẽ những kẻ đã trở thành..."
+    },
+    "23": {
+      "issue": "Lỗi định dạng dấu ngoặc kép",
+      "suggestion": "Điều này đều có thể kiểm chứng..."
+    },
+    "33": {
+      "issue": "Lỗi dùng dấu phẩy ngắt quãng câu sai ngữ pháp: 'nói cách khác, giả sử... thay vì dấu chấm.'",
+      "suggestion": "nói cách khác, chân ý truyền thừa của nó cũng là cấp Truyền Thuyết, trừ khi có đại năng tinh thông môn công pháp này chế tạo lại, nếu không sẽ không tự ý phân tách."
+    },
+    "55": {
+      "issue": "Từ 'thủ bút' trong tiếng Việt thường dùng cho bút tích của chính người đó viết, còn '手书' ở đây là do các đời tiền bối viết ra, dùng 'tự tay viết' hoặc 'bản viết tay' sẽ tự nhiên hơn.",
+      "suggestion": "chỉ còn lại bản viết tay do các đời tiền bối tổ sư để lại"
+    }
+  }
+}

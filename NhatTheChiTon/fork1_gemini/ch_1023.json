@@ -1,0 +1,29 @@
+{
+  "id": 1023,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "14": {
+      "issue": "Dấu chấm giữa câu làm ngắt nhịp đoạn 'Huyết Sát Đại Trận, chém ra...'",
+      "suggestion": "lập tức phát động Huyết Sát Đại Trận, chém ra Thái Thủy Thiên Ma Kiếm."
+    },
+    "30": {
+      "issue": "Dấu chấm thừa trong cụm 'nói. Lão đạo'",
+      "suggestion": "nói, lão đạo từng nghe Di Lặc Phật Tổ nhắc qua"
+    },
+    "38": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Cụm 'dưới sự làm nền của tốc độ thời gian mà trở nên vô cùng nhanh chóng' lậm cấu trúc Hán, đọc rất cứng và trúc trắc.",
+      "suggestion": "Hắn chậm rãi đứng dậy, nhưng do thời gian xung quanh bị chậm lại nên động tác của hắn bỗng trở nên cực kỳ nhanh, trong chớp mắt đã đứng thẳng..."
+    },
+    "44": {
+      "issue": "Cụm 'Ánh sáng gợn sóng bị khuấy động thành vòng xoáy' dịch sát nghĩa đen, văn phong kiếm hiệp chưa mượt.",
+      "suggestion": "Gợn sóng nước bị khuấy động thành dòng xoáy..."
+    }
+  }
+}

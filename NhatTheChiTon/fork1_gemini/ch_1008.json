@@ -1,0 +1,21 @@
+{
+  "id": 1008,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "48": {
+      "issue": "Lỗi ngắt câu giữa chừng (dấu chấm thay cho dấu phẩy trong câu liên tục): 'hoặc述冰寒之道。或言虚实奥妙'",
+      "suggestion": "hoặc thuật lại đạo băng hàn, hoặc nói về sự huyền diệu của hư thực"
+    },
+    "51": {
+      "issue": "Lỗi nhảy đại từ nhân xưng: đoạn đầu dùng 'Vãn bối', đoạn sau bỗng chuyển thành 'ta'",
+      "suggestion": "“Vãn bối quả thực chưa từng nghe qua.” Mạnh Kỳ khẽ gật đầu nói, vãn bối chỉ mới học qua một chút “Nhân Hoàng Kim Thư”, từng dùng qua một lần Nhân Hoàng Kiếm."
+    },
+    "63": {
+      "issue": "Lỗi lọt dấu ba chấm không cần thiết từ bản convert: 'Lạc Tinh Kiếm Phái... đều có ý'",
+      "suggestion": "Yêu Nguyệt Kiếm Phái, Dao Quang Kiếm Phái, Lạc Tinh Kiếm Phái đều có ý liên hợp mời ngươi"
+    }
+  }
+}

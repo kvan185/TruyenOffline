@@ -1,0 +1,21 @@
+{
+  "id": 1002,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "24": {
+      "issue": "Lỗi chính tả \"sinh凭\"",
+      "suggestion": "Sửa thành \"bình sinh\"."
+    },
+    "26": {
+      "issue": "Lỗi lặp từ \"hệ tinh hệ\"",
+      "suggestion": "Sửa thành \"hệ sao\" hoặc \"tinh hệ\"."
+    },
+    "33": {
+      "issue": "Lỗi diễn đạt \"năm sau\" từ chữ \"年后\" (sau này/về sau trong ngữ cảnh này)",
+      "suggestion": "Sửa thành \"về sau\" hoặc \"năm tới\" tùy mạch truyện."
+    }
+  }
+}

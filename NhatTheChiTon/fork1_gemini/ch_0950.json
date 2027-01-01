@@ -1,0 +1,13 @@
+{
+  "id": 950,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "28": {
+      "issue": "Dịch chưa chính xác từ '一块巴掌大小的镜面' (Một mảnh gương to bằng bàn tay)",
+      "suggestion": "Đó là một mặt gương to bằng bàn tay"
+    }
+  }
+}

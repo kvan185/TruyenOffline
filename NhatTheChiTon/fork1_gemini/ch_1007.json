@@ -1,0 +1,21 @@
+{
+  "id": 1007,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'Hắc sắc độc xà' lọt tiếng Trung (黑色), cấu trúc không thuần Việt.",
+      "suggestion": "Độc xà đen"
+    },
+    "43": {
+      "issue": "Cụm 'từ trong hư không bay ra, hai bóng người mỗi người giữ một đầu' lủng củng, 'họa quyển' dịch thoát ý thành bức tranh nhưng vế sau lậm cấu trúc.",
+      "suggestion": "Cùng lúc đó, một bức tranh cuộn bay ra từ trong hư không, hai bóng người mỗi người giữ một đầu, trong chớp mắt đã trốn xa."
+    },
+    "56": {
+      "issue": "Thiếu từ 'thì' trước chữ 'chứng tỏ'.",
+      "suggestion": "Với thần thức của Thiên Tiên, La Thành thu vào mắt không sót chút gì, căn bản không có bất kỳ bí mật nào. Nếu chỉ biến thành phàm nhân, Thái Thượng Thiên Ma đã sớm bị lôi ra rồi, đến nay vẫn chưa có manh mối chứng tỏ hắn có thủ đoạn khác."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 946,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "34": {
+      "issue": "Lỗi chính tả Hán Việt: 藕丝步云履 phải dịch là Hẫu Ti Bộ Vân Lý thay vì Ngẫu Ti Bộ Vân Lý.",
+      "suggestion": "chân đạp Hẫu Ti Bộ Vân Lý"
+    },
+    "47": {
+      "issue": "Cụm từ 'biến nơi đặt chân dưới chân' bị lặp từ 'chân' gây lủng củng.",
+      "suggestion": "biến nơi đứng chân thành địa hỏa phong thủy hỗn loạn."
+    },
+    "50": {
+      "issue": "Từ 'mắc' hoặc 'tê dại' cho '麻痹': trong võ hiệp, bản dịch 'không hề tê dại' hơi thô, có thể dùng 'không hề tê mỏi'.",
+      "suggestion": "lúc này hai tay Mạnh Kỳ không hề tê mỏi..."
+    },
+    "55": {
+      "issue": "Tiếng lóng '艸' (thảo/mẹ kiếp) dịch thành 'Chết tiệt!' chấp nhận được nhưng có thể dùng từ băm trợn hơn cho hợp văn phong nội tâm nhân vật.",
+      "suggestion": "Mẹ kiếp! Mạnh Kỳ cuối cùng..."
+    },
+    "64": {
+      "issue": "Xưng hô '爷' (Gia gia/ông đây) dịch là 'Gia đây' nghe hơi hiện đại pha giọng giang hồ đời thực, có thể dịch thoáng hơn để hợp tiên hiệp.",
+      "suggestion": "Bổn tọa cũng là kẻ từng đọc Tây Du Ký..."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 1013,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "27": {
+      "issue": "Thiếu từ sau chữ 'chỉ' trong cụm '將控制'.",
+      "suggestion": "魔种彻底将控制 -> 魔种彻底将其控制"
+    },
+    "58": {
+      "issue": "Thiếu sót cụm từ trong bản dịch 'Pháp Thiên Tượng Địa'",
+      "suggestion": "Mạnh Kỳ đã thu hồi pháp tướng thiên địa"
+    },
+    "62": {
+      "issue": "Dịch chưa thoát nghĩa '五代玄女'",
+      "suggestion": "Vì quan hệ với Huyền Nữ đời thứ năm chăng?"
+    },
+    "66": {
+      "issue": "Lặp từ 'màu vàng sáng'",
+      "suggestion": "Hắn chỉ vài bước đã biến mất khỏi tầm mắt Ngô Đạo Minh, đang định đi tìm Huyền Nữ đời thứ năm, bỗng phát hiện bên đường đứng một nam tử mặc hoàng bào sáng rực..."
+    }
+  }
+}

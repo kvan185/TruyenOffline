@@ -1,0 +1,41 @@
+{
+  "id": 998,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "24": {
+      "issue": "Cụm '移星转斗' dịch là 'dời sao đổi chòm' nghe hơi thô và vụng, từ Hán Việt thuần thục hơn trong văn phong tiên hiệp là 'dời sao đổi đẩu' hoặc 'dời sao đổi ngôi'.",
+      "suggestion": "dời sao đổi đẩu"
+    },
+    "29": {
+      "issue": "Từ '服食' được dịch thoát là 'phục thực' ở đây không thuận tai bằng các từ thông dụng như 'phục dụng' hay 'nuốt' đã dùng ở các câu khác.",
+      "suggestion": "phục dụng Cửu Chuyển Ly Huyền Đan"
+    },
+    "34": {
+      "issue": "Cụm '服食' tiếp tục bị dịch thành 'phục thực', nên đồng bộ từ vựng.",
+      "suggestion": "phục dụng 'Cửu Chuyển Ly Huyền Đan'"
+    },
+    "37": {
+      "issue": "Cấu trúc '洪荒碎片能复刻法身？' dịch thành 'Hồng Hoang mảnh vỡ có thể...' là lỗi lậm cấu trúc lộn trật tự từ Hán, cần đảo lại thành 'Mảnh vỡ Hồng Hoang'.",
+      "suggestion": "Mảnh vỡ Hồng Hoang có thể sao chép Pháp Thân?"
+    },
+    "40": {
+      "issue": "Cụm 'tiệm cận với sự thật' chưa mượt trong văn cảnh kiếm hiệp tiên hiệp, 'sự thật' ở đây là bản thể/bản thật.",
+      "suggestion": "'kẻ mạo danh' càng lúc càng tiệm cận với bản thể, từng cử chỉ hành động ngày càng không chút sơ hở..."
+    },
+    "44": {
+      "issue": "Lỗi chính tả 'Trong không có gì ngoài' hoặc lặp từ 'về việc có khả năng'.",
+      "suggestion": "nỗi hoảng sợ vì có khả năng bị kẻ khác thay thế, sự tồn tại bị xóa nhòa dâng lên trong lòng họ."
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'Trong không có gì ngoài' (đầu câu tiếng Việt dùng từ 'Trong' sai chính tả/ngữ pháp).",
+      "suggestion": "Chẳng có chuyện gì đáng sợ hơn việc trơ mắt nhìn chính mình bị thay thế!"
+    },
+    "49": {
+      "issue": "Cụm 'liếc mắt đưa tình' (眼波一横) dùng chưa đúng sắc thái ngữ cảnh đối thoại nghiêm túc/căng thẳng.",
+      "suggestion": "Tô Đát Kỷ trừng mắt liếc ngang:"
+    }
+  }
+}

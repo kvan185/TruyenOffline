@@ -1,0 +1,41 @@
+{
+  "id": 1016,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "4": {
+      "issue": "Câu văn bị lủng củng và sai cấu trúc khi dịch đoạn '能完成控制微小结构的体现'.",
+      "suggestion": "Sức mạnh của Thiên Tiên tương đương với tinh thần, trong thời đại thần thoại, các Tinh quan Tinh thần mạnh mẽ phần lớn đều ở tầng thứ này. Thế nhưng sức mạnh của họ dù bàng bạc khủng bố đến đâu, khả năng khống chế cũng không đạt tới mức độ này. Cho dù chuyện thời đại thần thoại đã không thể khảo chứng, thì ít nhất Thiên Tiên ngày nay cũng chỉ có một người đạt tới cảnh giới khống chế cấu trúc vi mô này: một kiếm thành trận, đó chính là Số Thánh Vương Đạo Lâm. Hắn mượn nhờ Lạc Thư mới có thể làm được, chứ không phải năng lực bản thân."
+    },
+    "18": {
+      "issue": "Thiếu động từ và cụm từ 'do đại dương hư ảo nhấn chìm' bị ngược nghĩa so với nguyên tác 'Thiên địa tức thì bị đại dương hư ảo nhấn chìm'.",
+      "suggestion": "Thiên địa tức thì bị đại dương hư ảo nhấn chìm, đại đạo do tinh hà hội tụ thành, hùng hồn hạo đãng, liên miên bất tận, sóng sau nối tiếp sóng trước, nổi danh với sự bền bỉ và bàng bạc, dường như vĩnh viễn không có lúc kết thúc, là bền bỉ nhất."
+    },
+    "19": {
+      "issue": "Lỗi chính tả '再身前'.",
+      "suggestion": "Năm đạo kiếm quang trong tay Mạnh Kỳ bạo tăng, vẽ một vòng tròn trước người, ngưng tụ thành vòng sáng, giống như khi đối mặt với Ma Kiếm Thiên Vương, trói buộc chặt chẽ âm dương, diễn dịch sự u ám hỗn độn."
+    },
+    "20": {
+      "issue": "Dùng từ lặp 'cuồn cuộn cuộn trào'.",
+      "suggestion": "Kiếm quang Thiên Hải chém tới, cuồn cuộn trào vào vòng sáng này, rồi mất hút không dấu vết, cũng chẳng hề lọt ra ngoài, chỉ thấy một mảnh u ám."
+    },
+    "28": {
+      "issue": "Lỗi diễn đạt 'trong và control'.",
+      "suggestion": "Chứng kiến ba trận chiến trước, nàng đối với kiếm pháp của Mạnh Kỳ đã là thán phục không thôi, dù trước đó có lòng bất mãn, cũng không thể không thừa nhận đây là cao nhân kiếm pháp hiếm thấy trong đời, không bàn đến cảnh giới, chỉ xét riêng về kiếm pháp và khả năng khống chế, thậm chí còn vượt qua cả Càn Khôn nhị kiếm!"
+    },
+    "34": {
+      "issue": "Thiếu nghĩa chữ '剑尖' (mũi kiếm).",
+      "suggestion": "Mạnh Kỳ cười lớn một tiếng, ngón tay trái cong lại, nhẹ nhàng búng vào mũi kiếm của Ly Tiên Kiếm."
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'một bức tranh vẽ' -> 'bức tranh' đã đủ nghĩa, hoặc dùng 'bức tranh sơn dầu/thủy mặc'.",
+      "suggestion": "Tất cả những điều này đẹp tựa như một bức tranh."
+    },
+    "77": {
+      "issue": "Câu dịch thiếu vạt cuối hoặc cụt nghĩa so với gốc 总之请苏道友，我们交换秘籍吧。",
+      "suggestion": "Nói chung là làm phiền Tô đạo hữu rồi, chúng ta trao đổi bí tịch thôi."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 980,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "73": {
+      "issue": "Đại từ xung hô chưa nhất quán với văn phong Tiên hiệp (dùng 'tại hạ' trong độc thoại nội tâm hoặc ngữ cảnh thân mật là lọt từ kiếm hiệp cổ điển, bản gốc chỉ dùng '我' - ta/tôi)",
+      "suggestion": "Đổi 'tại hạ' thành 'ta' hoặc 'tôi' cho khớp với xưng hô 'tôi' ở câu sau và toàn truyện."
+    },
+    "79": {
+      "issue": "Dùng từ 'đại ca hài hước' lọt ý hiện đại vào văn phong tiên hiệp tu chân",
+      "suggestion": "Đổi 'đại ca hài hước' thành 'ông đại ca vui tính' hoặc 'đại ca bựa nhân' hoặc dịch thoáng sát nghĩa hơn như 'vị đại ca tính tình kỳ quặc' (tùy ngữ cảnh gốc, ở đây nếu chỉ lướt qua thì có thể dùng 'đại ca tính tình phóng khoáng/hài hước' nhưng 'hài hước' nghe hơi văn phong hiện đại, nên cân nhắc 'vui tính' hoặc giữ nguyên nếu dịch giả cố ý)."
+    }
+  }
+}

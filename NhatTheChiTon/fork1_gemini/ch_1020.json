@@ -1,0 +1,29 @@
+{
+  "id": 1020,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "34": {
+      "issue": "Thiếu từ sau cụm 'với' (与扯上了关系)",
+      "suggestion": "Huyền Công không thể, Viên Hồng tự nhiên cũng không thể, bởi vì lai lịch công pháp của hắn quỷ dị, biết đâu lại có liên quan đến kẻ nào đó."
+    },
+    "42": {
+      "issue": "Lỗi chính tả 'có' thành 'v' trong từ 'có' (thay vì 'v')",
+      "suggestion": "sau đó lại đụng độ Tô Đát Kỷ."
+    },
+    "43": {
+      "issue": "Dùng từ 'vừa' thay cho 'có' trong văn cảnh này sẽ mượt hơn, nhưng không bắt buộc. Lỗi 'v' và 'có': 'sau khi bị đánh lén bị thương'",
+      "suggestion": "sau khi bị đánh lén và bị thương"
+    },
+    "50": {
+      "issue": "Lỗi dịch thô từ '本身' (bản thân)",
+      "suggestion": "đây là lần đầu tiên nàng thấy có người tự nói về chính mình như vậy"
+    },
+    "51": {
+      "issue": "Đại từ nhân xưng chưa khớp, 'mình' và 'ông ấy' nghe hiện đại",
+      "suggestion": "sau lưng ta có Số Thánh, bất kể Bích Cảnh Tuyền trả lời thế nào, đều có thể tìm ngài ấy tính toán lại một lần nữa."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 1026,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 2,
+  "flagged_count": 11,
+  "flagged": {
+    "20": {
+      "issue": "Tên nhân vật '碧景璇' ở đây bị dịch nhầm thành Bích Cảnh Toàn.",
+      "suggestion": "Sửa Bích Cảnh Toàn thành Bích Cảnh Cảnh hoặc Bích Cảnh Tuyền."
+    },
+    "21": {
+      "issue": "Lỗi chính tả tên nhân vật: Đâu Suất Cung (兜率宫) là địa danh chuẩn nhưng cần khớp, bản dịch đúng nhưng các câu sau có lẫn lộn tên Bích Cảnh Tuyền/Toàn.",
+      "suggestion": "Thống nhất tên nhân vật Bích Cảnh Tuyền xuyên suốt."
+    },
+    "22": {
+      "issue": "Tên nhân vật Bích Cảnh Toàn lặp lại lỗi dịch tên.",
+      "suggestion": "Sửa Bích Cảnh Toàn thành Bích Cảnh Tuyền."
+    },
+    "25": {
+      "issue": "Lỗi dịch tên Bích Cảnh Toàn.",
+      "suggestion": "Sửa Bích Cảnh Toàn thành Bích Cảnh Tuyền."
+    },
+    "28": {
+      "issue": "Lỗi dịch tên Bích Cảnh Toàn.",
+      "suggestion": "Sửa Bích Cảnh Toàn thành Bích Cảnh Tuyền."
+    },
+    "30": {
+      "issue": "Lỗi dịch tên Bích Cảnh Toàn.",
+      "suggestion": "Sửa Bích Cảnh Toàn thành Bích Cảnh Tuyền."
+    },
+    "38": {
+      "issue": "Lỗi dịch tên Bích Cảnh Toàn.",
+      "suggestion": "Sửa Bích Cảnh Toàn thành Bích Cảnh Tuyền."
+    },
+    "70": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "79": {
+      "issue": "Cụm từ 'cắt xẻo một phen' sai nghĩa hoàn toàn trong ngữ cảnh võ hiệp (切磋 ở đây là cắt xơ/thảo luận/tỉ thí, văn phong dịch là 'tỉ thí' hoặc 'so tài').",
+      "suggestion": "Biết trước kiếm pháp của Tô Mạnh mạnh mẽ nhường này, lúc đó đã nên tìm hắn tỉ thí một phen rồi!"
+    },
+    "84": {
+      "issue": "Huyệt Đản Trung là lỗi chính tả phổ biến của Đản Trung hoặc Chiên Trung (膻中). Tuy nhiên chữ 膻 thường phiên âm chuẩn là Chiên Trung.",
+      "suggestion": "Chiên Trung"
+    },
+    "85": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 991,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'Mặt Nạ Thiên Huyễn' ngược trật tự với các đoạn khác dùng 'chức năng/danh hiệu + tên' (như Thiên Huyễn Mặt Nạ -> nên là Thiên Huyễn diện cụ hoặc mặt nạ Thiên Huyễn cho đồng nhất).",
+      "suggestion": "Mặt nạ Thiên Huyễn"
+    },
+    "21": {
+      "issue": "Lại lặp lại lỗi trật tự từ 'Thiên Huyễn Mặt Nạ'.",
+      "suggestion": "mặt nạ Thiên Huyễn"
+    },
+    "22": {
+      "issue": "Câu văn tiếng Việt đoạn cuối lủng củng và ngắt quãng sai ('tránh việc khoảng cách rút ngắn lại. trước mặt đảo chủ...').",
+      "suggestion": "tránh việc khoảng cách rút ngắn lại, để rồi trước mặt đảo chủ sẽ không còn hành động bí mật nào có thể thực hiện."
+    },
+    "58": {
+      "issue": "Từ 'mãnh liệt' dùng chưa chuẩn xác trong ngữ cảnh hành động chui tọt của con muỗi.",
+      "suggestion": "hốt nhiên/vội vã"
+    },
+    "69": {
+      "issue": "Cụm 'cổ triện tự thâm trầm' lậm cấu trúc Hán, thứ tự từ chưa mượt.",
+      "suggestion": "được viết bằng chữ cổ triện thâm trầm"
+    }
+  }
+}

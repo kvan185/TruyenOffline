@@ -1,0 +1,21 @@
+{
+  "id": 948,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "22": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "31": {
+      "issue": "Đại từ nhảy ngôi: đoạn trước dùng Mạnh Kỳ và Lục Đại Tiên Sinh, câu này bỗng nhiên xuất hiện 'Tô Vô Danh' (trong bản gốc chữ Hán là 苏无名, nhưng nhân vật đi cùng Mạnh Kỳ ở đây là Lục Đại Tiên Sinh, tác giả dùng nhầm tên hoặc bản dịch trước nhầm).",
+      "suggestion": "nhưng đều bị Lục Đại Tiên Sinh mặc thanh sam dùng một kiếm đánh lui."
+    },
+    "46": {
+      "issue": "Cụm từ \"một khẩu nhân ảnh\" dịch thành \"một bóng người\" tuy ổn nhưng 'khẩu' (口) trong tiếng Trung dùng cho bóng người là lậm Hán việt hoặc đếm sai lượng từ.",
+      "suggestion": "đổi 'một khẩu nhân影' thành 'một đạo bóng người' hoặc giữ nguyên 'một bóng người' nhưng cần tinh chỉnh lại nếu xét nguyên văn."
+    }
+  }
+}

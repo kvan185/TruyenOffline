@@ -1,0 +1,29 @@
+{
+  "id": 963,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "0": {
+      "issue": "Dịch cụm từ '当头棒喝' thành 'Đầu đường bổng hát' là sai nghĩa hoàn toàn do dịch máy tách từ (当头 = giáng đầu/trực diện, 棒喝 = bổng hát/gậy quát mắng trong nhà Phật).",
+      "suggestion": "Chương 35: Gậy quát giáng đầu"
+    },
+    "3": {
+      "issue": "Cụm 'than thở Nam Hoang, chân bước Cực Bắc' nghe cứng và Hán Việt lộ liễu.",
+      "suggestion": "từng cảm thán Nam Hoang, đặt chân đến Cực Bắc"
+    },
+    "47": {
+      "issue": "Cụm 'phương chính gần như bảo thủ' dịch từ '方正近迂' chưa thoát nghĩa, '方正' ở đây chỉ tính cách ngay thẳng, cứng nhắc/câu nệ khuôn s phép tắc.",
+      "suggestion": "ngay thẳng nhưng có phần câu nệ"
+    },
+    "49": {
+      "issue": "Cụm '屈指食指指关节' bị lặp từ '指', dịch 'co đốt ngón trỏ' là thiếu mất động tác co ngón tay.",
+      "suggestion": "co ngón trỏ lại"
+    },
+    "60": {
+      "issue": "Cụm 'gáo nước lạnh tạt thẳng vào đầu' là thêm thắt so với bản gốc '当头棒喝' (gậy ông đập lưng ông / gậy đầu gậy hét / nhát gậy đầu đình / tiếng quát tháo bên tai).",
+      "suggestion": "tiếng hét như bổ cau trúng đỉnh đầu / đòn gậy cảnh tỉnh"
+    }
+  }
+}

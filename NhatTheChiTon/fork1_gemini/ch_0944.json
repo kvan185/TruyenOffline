@@ -1,0 +1,33 @@
+{
+  "id": 944,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "9": {
+      "issue": "Câu văn tiếng Việt cụt lủn và thiếu liên kết ở đoạn cuối.",
+      "suggestion": "Tuyệt đối không có chuyện may mắn thoát nạn."
+    },
+    "13": {
+      "issue": "Dùng từ 'du lịch' không phù hợp với văn phong võ hiệp tiên hiệp khi nói về việc đệ tử đi ra ngoài rèn luyện.",
+      "suggestion": "để họ chia thành từng đợt đi về phương Nam rèn luyện."
+    },
+    "30": {
+      "issue": "Dấu ngoặc kép bị lỗi khoảng trắng.",
+      "suggestion": "\"Cẩn thận.\""
+    },
+    "36": {
+      "issue": "Lỗi đánh máy thừa từ 'thành' trong cụm 'thành có thể'.",
+      "suggestion": "e rằng đã trúng đạo rồi!"
+    },
+    "43": {
+      "issue": "Cụm 'chỉ得' bị dịch thô thành 'chỉ có duy nhất một chiếc'",
+      "suggestion": "Trong phòng trống rỗng, chỉ độc một chiếc bồ đoàn màu sẫm."
+    },
+    "64": {
+      "issue": "Câu VI lặp từ 'là kẻ nào có thể đả thương Cổ Nhĩ Đa' và lủng củng phần 'ngay cả khi...'",
+      "suggestion": "Là ai mà dưới sự liên thủ của bốn vị Pháp Thân tà đạo vẫn có thể đả thương Cổ Nhĩ Đa đang cầm Thiên Tru Phủ?"
+    }
+  }
+}

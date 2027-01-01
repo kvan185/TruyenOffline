@@ -1,0 +1,25 @@
+{
+  "id": 1019,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "16": {
+      "issue": "Dấu câu lủng củng ở cuối câu: '...với 'Toán Kinh' mà nói. Có cảm giác chính là thật.'",
+      "suggestion": "...với 'Toán Kinh' mà nói, có cảm giác chính là thật."
+    },
+    "18": {
+      "issue": "Dấu câu bị tách rời thành câu độc lập chứa lỗi dấu chấm: '...mới, hắn mỉm cười đáp lại: \"Có lẽ tương lai vãn bối thực sự có nhiều ràng buộc với Vương gia.\" \n 此将来非彼将来。 \n Tương lai này không phải tương lai kia.'",
+      "suggestion": "Giữ sát bản gốc hơn hoặc liền mạch: 'Tương lai này không phải tương lai kia.'"
+    },
+    "45": {
+      "issue": "Cụm 'hơi thở sau' dịch từ '呼吸后' chưa tự nhiên, nghĩa là hít sâu hoặc sau một nhịp thở.",
+      "suggestion": "Số Thánh gật đầu, sau một nhịp thở bỗng nhíu mày,"
+    },
+    "48": {
+      "issue": "Cụm 'hoặc cường giả do họ chỉ thị' hơi lủng củng và Hán Việt.",
+      "suggestion": "hoặc bỏ mạng dưới tay đại năng, hay bị cường giả do họ sai khiến tiêu diệt."
+    }
+  }
+}

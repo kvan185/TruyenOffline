@@ -1,0 +1,13 @@
+{
+  "id": 973,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "59": {
+      "issue": "Dùng 'Từ Bi' thay vì tên nhân vật 徐悲 (Từ Bi thực ra là tên húy/họ của Âm Tổ, nhưng trong bối cảnh này tên dịch chuẩn thường là Từ Bi hoặc giữ âm, tuy nhiên từ 'Từ Bi' nghe giống lòng từ bi nhà Phật, cần xem lại tên nhân vật gốc 徐悲, tra từ điển có thể là Từ Bi). Kiểm tra lại xem 徐悲 có dịch là Từ Bi không, nếu đúng thì bỏ qua, nếu sai sửa thành tên khác. Giữ nguyên nếu đúng.",
+      "suggestion": ""
+    }
+  }
+}

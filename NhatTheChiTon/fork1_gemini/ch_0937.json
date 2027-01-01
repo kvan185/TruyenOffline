@@ -1,0 +1,25 @@
+{
+  "id": 937,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "33": {
+      "issue": "Cụm từ 'giảm bớt số lượng liên hệ nhân quả, chuẩn bị tiền kỳ cho nhát đao này' mang màu sắc văn phong hiện đại/cứng nhắc.",
+      "suggestion": "Kết hợp Chiêm Nhân Quả với đặc trưng Bỉ Ngạn, dùng một lời một đao gom tụ nhân quả xấu của Cổ Thần, dẫn dắt thiên phạt xuống, không chỉ để trọng thương hắn, mà còn để tiêu trừ ác quả, bớt đi vướng bận nhân quả, chuẩn bị sẵn sàng cho nhát đao này. Bằng không, vướng bận quá nhiều, ác quả chồng chất, lúc bản thân chém đứt chưa chắc đã gánh nổi sự phản ph噬, chớ nói chi là gom hầu hết sang phía mình."
+    },
+    "38": {
+      "issue": "Lỗi lọt ký tự lạ '中垩央'.",
+      "suggestion": "Ví dụ như, hai chữ \"phụ cận\" trong câu \"hoang thú mạnh mẽ phụ cận tụ tập ở trung tâm Nam Hoang\" đã cho thấy phạm vi ảnh hưởng có hạn."
+    },
+    "61": {
+      "issue": "Lỗi chính tả Hán-Việt: \"首当其中\" là lỗi dùng từ, phải là \"thủ đương kỳ xung\" (首当其冲).",
+      "suggestion": "yêu cầu Ma Sư và Độ Thế Pháp Vương phải gánh vác mũi nhọn."
+    },
+    "65": {
+      "issue": "Lỗi chính tả Hán-Việt: \"phát khó\" sai nghĩa, phải là \"phát nạn\" hoặc \"ra tay\".",
+      "suggestion": "bất ngờ ra tay, vây sát hắn tại Nam Hoang."
+    }
+  }
+}

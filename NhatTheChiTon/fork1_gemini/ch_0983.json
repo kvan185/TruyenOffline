@@ -1,0 +1,33 @@
+{
+  "id": 983,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "6": {
+      "issue": "Cụm 'tựu mỏi' hoặc 'thở phào' thiếu sát nghĩa động từ '猛地了口气' (hít sâu một hơi)",
+      "suggestion": "Hứa Thành hít sâu một hơi, nhưng chợt sững sờ..."
+    },
+    "13": {
+      "issue": "Lỗi đánh máy dấu mũi tên '♂' lọt vào giữa câu tiếng Việt",
+      "suggestion": "Hứa Thành định nói ra chuyện Thần Kiếm Mộc Ngẫu, nhưng trong đầu bỗng hiện lên lời sư phụ vừa nói..."
+    },
+    "16": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "47": {
+      "issue": "Câu 'tu luyện kiếm pháp của mình làm chủ đạo' dịch chữ '主修自己的剑法' chưa mượt, cấu trúc hơi ngược.",
+      "suggestion": "Trước tiên, phải khiến người nắm giữ Thần Kiếm Mộc Ngẫu lấy kiếm pháp của mình làm chủ tu, củng cố dấu ấn bản thân!"
+    },
+    "49": {
+      "issue": "'tu luyện chính' lậm cấu trúc Hán, dùng từ chưa tự nhiên.",
+      "suggestion": "Đối với hắn, việc chọn bộ kiếm pháp nào làm chủ tu không cần phải cân nhắc..."
+    },
+    "61": {
+      "issue": "'qua nửa khắc' dịch từ '半响' (bán hưởng - một lát) chưa chuẩn xác, nửa khắc là 15 phút.",
+      "suggestion": "Thượng Cửu Minh nghi hoặc nhắm mắt lại, lần này thực sự bắt đầu tu luyện, qua một lát, hắn có chút lĩnh ngộ, liền mở mắt ra."
+    }
+  }
+}

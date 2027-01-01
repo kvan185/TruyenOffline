@@ -1,0 +1,17 @@
+{
+  "id": 951,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "23": {
+      "issue": "Lỗi dịch nghĩa từ '本座不落' và '血海不灭'.",
+      "suggestion": "\"Thế nào? Huyết hải bất diệt, bản tọa bất tử, ngươi không giết được ta đâu!\""
+    },
+    "63": {
+      "issue": "Cụm 'chết mà chưa cứng' dịch sát nghĩa đen từ '死而不僵', trong võ hiệp Việt Nam thường dùng thành ngữ 'chết mà không cứng' hoặc 'giãy chết' thay vì dùng từ cảm giác thô cứng, đoạn sau 'cho khuất mắt' là thêm thắt thừa.",
+      "suggestion": "Các ngươi là những kẻ chết mà không cứng, đã ‘chết’ rồi thì xin hãy tiếp tục chết đi!"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 969,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'hải khách' xuyên suốt nhưng câu này dịch là 'hải khách thương' làm lệch từ vựng.",
+      "suggestion": "Đổi 'hải khách thương' thành 'hải khách' cho đồng bộ."
+    },
+    "70": {
+      "issue": "Dịch nhầm tên nhân vật '霞帔' (Hà Phi) thành 'Hà Bội'.",
+      "suggestion": "Dạ Đế cười lớn một tiếng, nghiêng đầu nhìn về phía Lưu Thường cùng Hà Phi, ánh mắt sáng rực đầy nhiệt tình..."
+    },
+    "94": {
+      "issue": "Thành ngữ 'hiếm như lá mùa thu' không sát nghĩa gốc của '微乎其微' (vô cùng ít, cực kỳ nhỏ bé).",
+      "suggestion": "ít đến mức không đáng kể!"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 1018,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi định dạng dấu câu và chữ hoa đầu câu.",
+      "suggestion": "\"Ngươi cự tuyệt?\" Trác Bích Đình khựng bước chân, giọng điệu tràn đầy kinh ngạc cùng ngỡ ngàng."
+    },
+    "50": {
+      "issue": "Câu thoại cuối câu Hán dùng dấu chấm hỏi nhưng bản dịch dùng dấu chấm.",
+      "suggestion": "\"Chính là vãn bối, sao Số Thánh lại đến muộn thế này?\""
+    },
+    "54": {
+      "issue": "Cấu trúc \"một mảnh hỗn độn\" lậm văn phong Trung Quốc.",
+      "suggestion": "\"Thiên cơ của ngươi hỗn độn một mảnh, lão phu thế mà không nhìn ra được điều gì.\""
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 957,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 96,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "65": {
+      "issue": "Dùng từ 'cốt lõi' hơi văn phong hiện đại so với văn phong võ hiệp - tiên hiệp",
+      "suggestion": "Đổi thành 'lõi' cho đồng nhất với các câu khác trong chương (ví dụ câu 45, 50, 58)"
+    },
+    "66": {
+      "issue": "Dùng từ 'cốt lõi' hơi văn phong hiện đại so với văn phong võ hiệp - tiên hiệp",
+      "suggestion": "Đổi thành 'lõi' cho đồng nhất với các câu khác trong chương"
+    },
+    "68": {
+      "issue": "Thiếu giới từ khiến cụm từ 'thần sắc chi không' bị lỗi ngữ pháp tiếng Việt",
+      "suggestion": "Đổi thành 'thần sắc không chút cảm xúc' hoặc 'trên mặt không chút cảm xúc'"
+    },
+    "74": {
+      "issue": "Dùng từ 'cốt lõi' hơi văn phong hiện đại so với văn phong võ hiệp - tiên hiệp",
+      "suggestion": "Đổi thành 'lõi' cho đồng nhất với các câu khác trong chương"
+    },
+    "82": {
+      "issue": "Câu văn hơi lủng củng, lạm dụng từ 'là bởi vì' mang âm hưởng văn phong Trung Quốc trực dịch.",
+      "suggestion": "Sở dĩ hắn biết đây là mảnh vỡ Đông Hoàng Chung cùng khả năng thao túng thời gian của nó, là bởi vì sau khi tranh đoạt bắt đầu, Tô Vô Danh đã thông qua liên hệ để báo cho hắn và Lục Đại Tiên Sinh biết."
+    },
+    "86": {
+      "issue": "Cụm 'giao cho Lục Áp phiền não' nghe rất cứng và Hán Việt lộ liễu.",
+      "suggestion": "Ấn ký của Ma Quân bên trong hắn không thể tự xóa bỏ, nhưng dù sao cũng ném cho Lục Áp đau đầu, chỉ cần áp chế trong chốc lát là được."
+    },
+    "92": {
+      "issue": "Dùng từ 'câu thông' trong ngữ cảnh này chưa được thuần Việt.",
+      "suggestion": "Chém xuống như vậy, mảnh lõi Hạo Thiên Kính sẽ chia thành một lớn một nhỏ, mảnh nhỏ kia tất nhiên thuộc về mình, sau này có thể dùng để liên lạc với các vũ trụ khác nhau, thiết lập liên hệ, để lại ấn ký, đặt nền móng cho Truyền Thuyết!"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 933,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'chuyên tâm chí chí' mang âm hưởng Hán Việt nặng nề và cấu trúc chưa chuẩn văn phong tiếng Việt.",
+      "suggestion": "chuyên tâm chí chí hoặc toàn tâm toàn ý"
+    },
+    "12": {
+      "issue": "Dùng từ 'lời đồn đại vụn vặt' không sát với '只言词组' (chỉ ngôn từ组/chỉ vài câu chữ rời rạc).",
+      "suggestion": "những lời đứt quãng rời rạc"
+    },
+    "39": {
+      "issue": "Từ 'đạo' viết thường ở đây dễ gây khó hiểu hoặc nhầm lẫn, nguyên văn có thể chỉ 'Lục đạo' hoặc di tích nào đó trong bối cảnh truyện.",
+      "suggestion": "từ trong Lục Đạo ra"
+    },
+    "48": {
+      "issue": "Câu văn bị ngắt quãng vô lý bằng dấu chấm.",
+      "suggestion": "Mười mấy năm nay, Lục Đại Tiên Sinh không hề lãng phí, nhất là sau khi ông cắt đứt liên hệ với tha ngã, khai mở một con đường hoàn toàn mới, tuy từng bước hiểm nguy nhưng cũng tiến bộ vượt bậc."
+    },
+    "54": {
+      "issue": "Dịch thừa cụm 'vạn dặm' không có trong nguyên tác.",
+      "suggestion": "Pháp Thân truyền tin cực nhanh, ví dụ như Lục Đại Tiên Sinh có thể giấu tin tức vào kiếm quang, bay thẳng đến đích, nhưng cách này cũng không thể giao tiếp kịp thời..."
+    },
+    "63": {
+      "issue": "Từ '选择' (xuển trạch/lựa chọn) ở đây trong ngữ cảnh Lạc Thư bay lượn, vận chuyển biểu diễn phải là xoay chuyển/vận chuyển, dịch là 'lựa chọn' là sai nghĩa.",
+      "suggestion": "Lạc Thư xoay chuyển cực nhanh, buông xuống những đốm sáng đen trắng..."
+    },
+    "67": {
+      "issue": "Dư dấu ngoặc đơn thừa ở cuối câu.",
+      "suggestion": "\"Có thể chuyên tâm dốc sức trùng kích Pháp Thân rồi...\" Vương Tư Viễn mừng rỡ thở dài, \"Chỉ là đại kiếp ngày càng gần, chư vị đại năng e rằng sẽ mượn các tông môn thế gia có liên quan đến bản thân để bố cục.\""
+    }
+  }
+}

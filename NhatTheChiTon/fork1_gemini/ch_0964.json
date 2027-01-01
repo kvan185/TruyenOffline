@@ -1,0 +1,33 @@
+{
+  "id": 964,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'soi rọi chân thú' dùng sai từ 'thú', nguyên tác là 真趣 (chân thú / thú vị chân thật).",
+      "suggestion": "soi rọi chân thú -> soi rọi chân thú / tìm thấy thú vị chân thực"
+    },
+    "22": {
+      "issue": "Dùng sai đại từ 'hắn' cho呼图克图 (Hô Đồ Khắc Đồ) vốn đã được gọi là 'ông' (Hoạt Phật) ở các đoạn trước.",
+      "suggestion": "Ngữ khí hắn -> Ngữ khí ông"
+    },
+    "25": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Câu dịch 'khảm bảy món báu vật nhà Phật' hơi lủng củng và thô.",
+      "suggestion": "Trong tay hắn thêm một chiếc hắc luân vẽ đầy hoa văn quỷ dị, khảm Phật gia thất bảo, cầm trong tay tựa như đang nâng một vầng thái dương."
+    },
+    "41": {
+      "issue": "Cụm 'không còn tăm hơi' thêm thắt sắc thái không có trong bản gốc ('消失了' chỉ là biến mất).",
+      "suggestion": "Thiên địa bỗng nhiên biến hóa, cảnh sắc núi non xung quanh Mạnh Kỳ biến mất, Thiếu Lâm Tự trong cảm ứng cũng biến mất."
+    },
+    "42": {
+      "issue": "Cụm 'lòng bàn tay kết các loại ấn quyết' chưa sát chữ '手掌各结不同印决' (mỗi bàn tay kết các ấn quyết khác nhau).",
+      "suggestion": "Hô Đồ Khắc Đồ đứng lơ lửng giữa không trung, hiện ra \"Hàng Tam Thế Minh Vương Kim Thân\", ba mặt tám tay, toàn thân một màu thanh, có vô hình phẫn hỏa đang thiêu đốt, các bàn tay kết những ấn quyết khác nhau, trong sự trang nghiêm thần thánh lại mang theo một cảm giác quỷ dị thâm trầm."
+    }
+  }
+}

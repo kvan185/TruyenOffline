@@ -1,0 +1,25 @@
+{
+  "id": 1005,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "39": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Cụm từ \"sức mạnh thu hút và chỉnh sửa của thiên địa\" chưa chuẩn văn phong tiên hiệp, chữ 收束 nên dịch là \"thu lại/tụ lại/co lại\" kết hợp \"sửa đổi\".",
+      "suggestion": "sức mạnh thu lại và chỉnh sửa của thiên địa"
+    },
+    "47": {
+      "issue": "Câu cuối \"怎么遭受世界线修正之力小怎么选择\" dịch \"biết cách chọn lựa để chịu sự chỉnh sửa của đường thế giới ít nhất có thể\" chưa thoát nghĩa đoạn gốc, hơi lủng củng.",
+      "suggestion": "cho nên nó hoàn toàn nhận ra mình, sẽ dựa vào việc chịu ảnh hưởng ít nhất từ lực lượng sửa đổi đường thế giới để mà lựa chọn."
+    },
+    "48": {
+      "issue": "Từ \"sức mạnh thu hút\" dịch từ 收束力量 chưa chính xác trong ngữ cảnh thời gian/lịch sử này.",
+      "suggestion": "lực lượng co lại (hoặc lực lượng quy tụ)"
+    }
+  }
+}

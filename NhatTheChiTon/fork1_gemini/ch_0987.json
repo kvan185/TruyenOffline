@@ -1,0 +1,13 @@
+{
+  "id": 987,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "11": {
+      "issue": "Cụm 'nửa nợ nửa ít' dịch chưa tự nhiên từ '半买半赊点'",
+      "suggestion": "Hay là mua nửa phần, nợ nửa phần một ít hàng phương Nam mang về đó?"
+    }
+  }
+}

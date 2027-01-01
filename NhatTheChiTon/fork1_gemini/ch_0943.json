@@ -1,0 +1,33 @@
+{
+  "id": 943,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "28": {
+      "issue": "Lỗi chính tả dấu hỏi/ngã: 'cách biệt với thế giới bên ngoài' nhưng cụm từ gốc '隔绝下去' ở đây nên dịch là 'cách biệt với thế giới bên ngoài nữa'. Riêng từ 'cách biệt' đúng nhưng 'đưa' thành 'đưa đẩy' hay tương tự, hoặc lỗi dấu ngã: 'cách biệt với thế giới bên ngoài nữa'. Cụm 'cách biệt với thế giới bên ngoài' bị lặp dấu hoặc sai từ 'đưa xuống'. Sửa: 'cách biệt với thế giới bên ngoài nữa'. Hoặc 'cách biệt với thế giới bên ngoài mãi'. Từ 'đưa' không có. Hãy check: 'với thế giới bên ngoài nữa'.",
+      "suggestion": "Nếu cứ tiếp tục bế quan tỏa cảng, cách biệt với thế giới bên ngoài nữa, liệu có bị bỏ lại phía sau ngày càng xa hay không?"
+    },
+    "54": {
+      "issue": "Cụm 'tập trung tinh thần đối phó' chưa thật sự mượt mà so với ngữ cảnh 'không thể không cẩn trọng/đem hết tâm thần ra ứng phó'.",
+      "suggestion": "bọn họ không thể không cẩn trọng ứng phó."
+    },
+    "65": {
+      "issue": "Thiếu từ nối hoặc cụm từ dịch cho '咚咚咚的身影' (tiếng đập / âm thanh).",
+      "suggestion": "hắn nghe thấy tiếng thùng thùng dồn dập, tựa như tiếng tim đập dữ dội, ánh sáng trên cả con đường Băng Phách Giám Tâm Lộ chập chờn không định, bắt đầu rung chuyển kịch liệt."
+    },
+    "71": {
+      "issue": "Lỗi chính tả 'tê liệt' và phong cách dịch cứng: 'vẻ mặt tê liệt, ánh mắt đờ đẫn'.",
+      "suggestion": "Trần Chiêu mang vẻ mặt cứng đờ, ánh mắt ngẩn ngơ quay lại, tiếp tục dẫn đường."
+    },
+    "72": {
+      "issue": "Lỗi chính tả 'một睹' (một bức).",
+      "suggestion": "nơi đây có một bức tường đúc bằng hàn băng đen"
+    },
+    "79": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

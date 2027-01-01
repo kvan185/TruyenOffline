@@ -1,0 +1,17 @@
+{
+  "id": 952,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "19": {
+      "issue": "Thiếu nghĩa, dùng từ chưa chính xác trong văn cảnh Tiên hiệp (lệnh bài/thần thông/dị bảo: 'nhân gian hồ giả' -> 'sông hồ nhân gian')",
+      "suggestion": "thổi cho hồ nước sông ngòi nhân gian cuồn cuộn không ngừng"
+    },
+    "53": {
+      "issue": "Đại từ nhảy ngôi (\"bởi vì... nhưng đã bị hắn dùng...\"), chưa rõ \"hắn\" ở vế sau chỉ Mạnh Kỳ hay Huyết Hải.",
+      "suggestion": "Sửa thành: \"nhưng đã bị Mạnh Kỳ dùng Nguyên Thủy lĩnh vực làm nhiễu loạn...\""
+    }
+  }
+}

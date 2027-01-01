@@ -1,0 +1,29 @@
+{
+  "id": 995,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 122,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "8": {
+      "issue": "Lặp từ 'sông ngòi' và 'núi sông sông ngòi'",
+      "suggestion": "Ngay lúc Cao Lãm sắp bị mũi thương đâm trúng, xung quanh bỗng hiện ra hình ảnh núi sông, nhật nguyệt tinh tú xếp hàng..."
+    },
+    "11": {
+      "issue": "Cụm 'hào sảng xông pha cái chết' nghe cứng và Hán Việt lộ liễu, không mượt văn phong tiên hiệp",
+      "suggestion": "Đây là tinh thần hy sinh oanh liệt, đổi lấy sự tiếp nối của giống nòi."
+    },
+    "18": {
+      "issue": "Từ 'Đường hoàng' dùng ở đầu câu miêu tả kiếm quang chém xuống là dịch máy thô (đoạn Hán văn '堂堂皇皇' ở đây ý chỉ kiếm thế uy nghiêm, đàng hoàng, hoặc có thể lướt qua từ này vì câu sau đã có 'chém thành hai đoạn')",
+      "suggestion": "Kiếm quang lóe lên hạ xuống, Phượng Sí Hắc Kim Thương \"rắc\" một tiếng gãy lìa, Khổng Tước Thái Ly bị chém thành hai đoạn."
+    },
+    "21": {
+      "issue": "Thiếu từ liên kết hoặc sai ngữ pháp 'ép cho Thái Ly có tư duy trì trệ'",
+      "suggestion": "Một thanh trường kiếm vàng kim chém tới cuồn cuộn, thế vương đạo ép cho biển năng lượng đông cứng, khiến tư duy Thái Ly trì trệ, thân thể như lún sâu vào vũng bùn."
+    },
+    "65": {
+      "issue": "Dùng từ 'khi' chưa chính xác (当帝 -> Thiên Đế)",
+      "suggestion": "Tựa như 'Điểm Thạch Thành Kim' của Thiên Đế năm xưa."
+    }
+  }
+}

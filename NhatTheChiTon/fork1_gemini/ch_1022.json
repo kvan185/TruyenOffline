@@ -1,0 +1,21 @@
+{
+  "id": 1022,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Lỗi chính tả từ '著' (tiếng Trung) lọt vào bản dịch.",
+      "suggestion": "trơ mắt nhìn Luân Hồi Ấn giam giữ mình"
+    },
+    "43": {
+      "issue": "Cụm 'hình mẫu đạo quả' dịch từ '道果雏形' chưa đúng sắc thái tiên hiệp, '雏形' là hình thái ban đầu, sơ khai.",
+      "suggestion": "hình thái sơ khai của đạo quả"
+    },
+    "54": {
+      "issue": "Câu 'Ánh mắt Mạnh Kỳ co rút' là lối dịch sát nghĩa đen từ '目光一缩' của tiếng Trung, văn phong tiếng Việt không tự nhiên.",
+      "suggestion": "Ánh mắt Mạnh Kỳ co lại"
+    }
+  }
+}

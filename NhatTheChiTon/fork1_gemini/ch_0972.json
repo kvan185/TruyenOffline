@@ -1,0 +1,33 @@
+{
+  "id": 972,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "12": {
+      "issue": "Thiếu dấu chấm giữa hai câu liền nhau 'khuấy động bầu không khí.'",
+      "suggestion": "khuấy động bầu không khí."
+    },
+    "23": {
+      "issue": "Lỗi đánh máy 'thiên địa tịch' từ chữ '天地辟'.",
+      "suggestion": "Đại đạo xuất, thiên địa khai,"
+    },
+    "40": {
+      "issue": "Cụm từ 'đến trường hợp này' nghe rất cứng và văn phong không tự nhiên trong ngữ cảnh tiên hiệp.",
+      "suggestion": "Kẻ giả mạo dù ngày thường có giống đến đâu, đến tình huống này, chỉ cần hít thở một hơi là sẽ bị vạch trần ngay!"
+    },
+    "44": {
+      "issue": "Lỗi chính tả 'Ngoài thuyền' thay vì 'Ra khỏi khoang thuyền', và 'nơi biển lửa' chưa mượt bằng 'vùng biển lửa'.",
+      "suggestion": "Vân Nguyệt, Lưu Thường và các thị thiếp sắc mặt biến đổi vài lần, gượng cười cáo lui. Ra khỏi khoang thuyền, đến vùng biển lửa, các nàng mới trầm mặt xuống."
+    },
+    "55": {
+      "issue": "Lỗi chính tả 'liếc nhìn Hà Bội một *lược*' thay vì 'một *giống*'.",
+      "suggestion": "Âm Tổ liếc nhìn Hà Bội một cái, cảm thấy hơi kỳ lạ..."
+    },
+    "58": {
+      "issue": "Thiếu giới từ 'theo vào' và câu văn lặp từ 'đây'.",
+      "suggestion": "Hà Bội đi theo vào liền đứng sững tại chỗ, đây... đây là công tử thật sự đã trở về rồi sao?"
+    }
+  }
+}

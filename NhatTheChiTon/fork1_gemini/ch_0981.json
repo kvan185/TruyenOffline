@@ -1,0 +1,33 @@
+{
+  "id": 981,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'màu xanh hoang dại' dịch từ '青色苍莽' chưa đúng sắc thái tiên hiệp. Từ '苍莽' ở đây chỉ sắc xanh biếc mịt mờ, cổ xưa, thâm trầm của kiếm khí thiên địa.",
+      "suggestion": "Đổi 'màu xanh hoang dại' thành 'màu xanh thẳm mịt mờ' hoặc 'sắc xanh cổ xưa thâm trầm'."
+    },
+    "8": {
+      "issue": "Cụm 'màu sắc đen u tối' lặp từ và chưa mượt.",
+      "suggestion": "Đổi thành 'màu sắc u tối'."
+    },
+    "29": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "38": {
+      "issue": "Câu 'Thời gian thấm thoát thoi đưa, năm tháng trôi qua' bị lặp ý 'thời gian' và 'năm tháng trôi qua'. Nguyên tác '时光飞逝，岁月流逝' lặp từ có chủ ý của tác giả, nhưng bản dịch tiếng Việt nên uyển chuyển hơn.",
+      "suggestion": "Đổi thành 'Thời gian thấm thoát thoi đưa, năm tháng vùn vụt trôi qua' hoặc 'Năm tháng thoi đưa, chẳng mấy chốc đã sang đông'."
+    },
+    "41": {
+      "issue": "Câu văn lặp từ 'chuẩn bị' hai lần nghe thô và lậm cấu trúc văn phong Trung Quốc.",
+      "suggestion": "Làm xong công tác chuẩn bị liên thủ, giờ phải lo chuẩn bị cho riêng mình."
+    },
+    "42": {
+      "issue": "Cụm từ 'mười chín ngày thời gian' lậm cấu trúc Hán (十九日的时间), tiếng Việt tự nhiên hơn là 'mười chín ngày'.",
+      "suggestion": "Chẳng biết mười chín ngày có đủ để mượn mảnh vỡ Hạo Thiên Kính lưu lại dấu ấn của bản thân ở một vũ trụ nào đó hay không!"
+    }
+  }
+}

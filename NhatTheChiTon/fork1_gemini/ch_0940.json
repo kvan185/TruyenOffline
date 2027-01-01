@@ -1,0 +1,57 @@
+{
+  "id": 940,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 145,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "13": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Cụm 'người này nghiêm túc mà nói' nghe cứng và lậm văn phong Trung Quốc (严格来说)",
+      "suggestion": "Nghiêm túc mà nói / Xếp theo nghĩa rộng"
+    },
+    "23": {
+      "issue": "Từ 'nông cạn' ở đây dùng chưa chuẩn sắc thái dịch nghĩa văn học (浅显易懂: dễ hiểu, nông cạn thường mang ý chê bai)",
+      "suggestion": "dễ hiểu / nông sâu vừa phải"
+    },
+    "40": {
+      "issue": "Đảo trật tự thành phần phụ làm câu văn bị ngược ngữ.",
+      "suggestion": "Bọn họ rảo bước đuổi tới cửa, nhưng bóng dáng nửa điểm cũng không còn."
+    },
+    "42": {
+      "issue": "Giữ nguyên 'Gobi' chưa dịch nghĩa tiếng Việt.",
+      "suggestion": "Nàng chỉ thấy dưới chân là sa mạc Gobi vô biên vô tận, hoang vu thương mang, chưa từng nghe thấy bao giờ, như thể đã đi tới một phương thiên địa khác."
+    },
+    "48": {
+      "issue": "Giữ nguyên cụm Hán Việt 'nam viên bắc triệt' không phù hợp ngữ cảnh.",
+      "suggestion": "đành phải chậm lại hành trình, cảm thán vì đi ngược hướng mục tiêu."
+    },
+    "53": {
+      "issue": "Cụm 'mang nghệ nhập phái' lậm cấu trúc Hán, chưa mượt.",
+      "suggestion": "muốn khuyên bảo kẻ nổi danh với kiếm pháp này mang theo tuyệt nghệ gia nhập phái."
+    },
+    "72": {
+      "issue": "Thiếu từ nối trong câu cảm thán.",
+      "suggestion": "Hà Mộ đúng là giấu đầu lòi đuôi đâu dễ thấy, không ngờ lại là đệ tử của Pháp Thân cao nhân!"
+    },
+    "121": {
+      "issue": "Lỗi chính tả 'hạ trạch': 'mặt khác còn lại Vô Cực, Khai Thiên, Tứ Tượng và Nguyên Tâm'",
+      "suggestion": "những ấn còn lại là Vô Cực, Khai Thiên, Tứ Tượng và Nguyên Tâm"
+    },
+    "136": {
+      "issue": "Lỗi chính tả từ 'chúng vật': 'Kiểm tra vật phẩm bên trong Giới Tử Hoàn'",
+      "suggestion": "Phương Khâu kiểm tra đồ vật bên trong Giới Tử Hoàn"
+    },
+    "139": {
+      "issue": "Lỗi gõ phím 'thiên垩大的': 'tựa như thiên đại kỳ ngộ'",
+      "suggestion": "có thể gọi là kỳ ngộ kinh thiên động địa"
+    },
+    "144": {
+      "issue": "Dư dấu ngoặc đơn thừa ở cuối câu",
+      "suggestion": "Khương Lam trầm ngâm một lát: \"Được!\""
+    }
+  }
+}

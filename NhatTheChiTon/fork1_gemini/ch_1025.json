@@ -1,0 +1,17 @@
+{
+  "id": 1025,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "40": {
+      "issue": "Cụm 'Không dấu vết mà' lậm cấu trúc Hán (不着痕迹的), nghe cứng nhắc.",
+      "suggestion": "Khéo léo khích bác ly gián, Ma Sư quả là thủ đoạn cao minh…"
+    },
+    "46": {
+      "issue": "Cụm 'chợt bừng tỉnh đại ngộ' bị trùng nghĩa từ 'bừng tỉnh' và 'đại ngộ'.",
+      "suggestion": "Một đêm năm năm? Hóa ra mười năm của Hàn Quảng là đến từ cách này! Mạnh Kỳ chợt bừng tỉnh."
+    }
+  }
+}

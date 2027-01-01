@@ -1,0 +1,21 @@
+{
+  "id": 927,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "18": {
+      "issue": "Lỗi chính tả từ 'Địch Ngư Giả' (câu gốc 垂钓者 là Người câu cá / Kẻ câu cá)",
+      "suggestion": "Kẻ câu cá"
+    },
+    "28": {
+      "issue": "Lỗi dịch 'Phong Thánh' thay vì 'Phong Thần' theo đúng tên thế giới và bản gốc 封神",
+      "suggestion": "Phong Thần"
+    },
+    "35": {
+      "issue": "Cụm 'thiên tôn cao ngạo hỗn độn' dịch thoát nghĩa chưa mượt so với '高踞混沌的天尊' (Thiên tôn cao ngự chốn hỗn độn)",
+      "suggestion": "Thiên tôn cao ngự chốn hỗn độn"
+    }
+  }
+}

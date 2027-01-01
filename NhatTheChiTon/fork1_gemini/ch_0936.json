@@ -1,0 +1,29 @@
+{
+  "id": 936,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "7": {
+      "issue": "Từ 'thiến hoạn' Hán Việt nghe cứng nhắc, không phù hợp văn cảnh võ hiệp.",
+      "suggestion": "tự hoạn"
+    },
+    "8": {
+      "issue": "Dùng từ 'người bộ tộc' chưa mượt mà trong ngữ cảnh này.",
+      "suggestion": "tộc nhân"
+    },
+    "24": {
+      "issue": "Đại từ 'hắn' dùng cho Cổ Thần nhưng đoạn trước và sau đều dùng '祂' hoặc 'nó'.",
+      "suggestion": "nó"
+    },
+    "50": {
+      "issue": "Cụm 'ngưng thành một sợi thô dày' dịch sát cấu trúc Hán (凝成了粗壮一根), nghe lủng củng.",
+      "suggestion": "ngưng tụ thành một sợi thô to"
+    },
+    "61": {
+      "issue": "Cụm 'macro発音 / 宏大发音' dịch thoát ý hoặc sai từ, '発音' (phát âm) trong ngữ cảnh này là tiếng động/âm thanh vang lên.",
+      "suggestion": "âm thanh hùng tráng vang lên"
+    }
+  }
+}

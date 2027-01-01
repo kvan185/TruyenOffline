@@ -1,0 +1,21 @@
+{
+  "id": 962,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "31": {
+      "issue": "Thiếu từ 'không' trong 'tại sao lại không thể phát hiện ra sự tồn tại của Tịnh Thổ này?' khiến câu hỏi bị ngược nghĩa so với bối cảnh.",
+      "suggestion": "tại sao lại không phát hiện ra sự tồn tại của Tịnh Thổ này?"
+    },
+    "39": {
+      "issue": "Câu tiếng Việt 'cũng đã đến tuổi,' bị thiếu con số tuổi so với bản gốc '也有岁了'.",
+      "suggestion": "cũng đã mấy tuổi rồi,"
+    },
+    "71": {
+      "issue": "Dùng từ '奇遇魅力的' (kỳ ng遇 mị lực) từ bản gốc convert gây khó hiểu hoặc sai nghĩa trong ngữ cảnh tu tăng (có thể là phong thái/mị lực đặc biệt).",
+      "suggestion": "Một vị tăng nhân Mật Tông cao gầy nhưng có phong thái kỳ lạ bước ra khỏi tĩnh thất."
+    }
+  }
+}

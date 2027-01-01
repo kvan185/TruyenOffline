@@ -1,0 +1,25 @@
+{
+  "id": 976,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "7": {
+      "issue": "Câu văn bị lặp cụm từ 'hắn cố gắng cầu thực, không mang theo bất kỳ tín vật' do lỗi dịch sát nghĩa '力求真实'.",
+      "suggestion": "“Dạ Đế” Hoắc Ly Thương phóng túng hình hài, tùy tâm sở dục, nhưng tuyệt đối không hề ngốc. Ngay cả khi hoán đổi thân phận, dù hắn đã cố gắng làm cho chân thật nhất, không mang theo bất kỳ tín vật, thần binh hay đan dược nào, chỉ có một viên tiên đan bảo mệnh, nhưng vẫn còn những hậu thủ khác!"
+    },
+    "24": {
+      "issue": "Cụm 'diễn hóa thành các bức tượng khác nhau' chưa thoát nghĩa chữ Hán '演绎不同雕像' (diễn hóa ra các hình dáng khác nhau / tạo hình khác nhau).",
+      "suggestion": "Vân hải nhấp nhô, thỉnh thoảng những con sóng lại biến hóa thành các hình thù khác nhau, tựa núi tựa người, giống như đang du hành trên cao, tràn đầy trí tưởng tượng."
+    },
+    "58": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Câu văn dài, lủng củng, dùng từ 'thuộc hạ loại vật này' không mượt và hơi thô.",
+      "suggestion": "Trở thành thành viên ngoại vụ của Kim Ngao Đảo, có ít nhất Thiên Tiên chống lưng, tương lai có hy vọng phá vỡ trở ngại, đạt tới Địa Tiên, là chuyện tốt hiếm có. Nhưng tài nguyên loại này, càng ít người chia sẻ thì càng phong phú, quyền lực cũng vậy, càng ít người thì càng được coi trọng, cho nên Từ Bi coi việc này là bí mật..."
+    }
+  }
+}

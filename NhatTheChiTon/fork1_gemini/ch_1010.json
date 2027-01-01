@@ -1,0 +1,21 @@
+{
+  "id": 1010,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "38": {
+      "issue": "Lỗi chính tả/gõ sai: 'dù không ai có thể tu thành...' bị lọt chữ 'đạo'.",
+      "suggestion": "ngàn năm gần đây, không ai có thể tu thành"
+    },
+    "40": {
+      "issue": "Cụm 'cứng đối cứng' lạm dụng cấu trúc, dịch thô từ '硬抗'.",
+      "suggestion": "đỡ cứng, hoặc trực tiếp chống đỡ"
+    },
+    "44": {
+      "issue": "Dùng 'nàng' chưa ổn định vì nhân vật này là Ngũ đại Huyền Nữ (hoặc xưng hô ngang hàng/trên dưới tùy ngữ cảnh, nhưng ở đây Mạnh Kỳ đang cà khịa, dùng 'cô' hoặc 'ngươi' sẽ hợp miệng văn phong võ hiệp hơn).",
+      "suggestion": "Nếu cô thích ăn đậu phụ nhà Vương đại nương, vậy ba bát còn lại đều giao cho cô cả..."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 1015,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "23": {
+      "issue": "Dùng từ chưa chuẩn xác ('năm đại kiếm phái' thay vì 'vợ đại kiếm phái')",
+      "suggestion": "đẩy thanh thế của năm đại kiếm phái lên đến đỉnh cao."
+    },
+    "24": {
+      "issue": "Dùng từ chưa chuẩn xác ('búi cao thành trâm' lủng củng)",
+      "suggestion": "Trần Nguyệt Kỳ tóc đen như mây, búi cao thành trâm, thân mặc cung trang giản dị."
+    },
+    "57": {
+      "issue": "Cụm từ \"chấn chỉnh lại đội ngũ\" không phù hợp trong ngữ cảnh luận kiếm một chọi một của võ hiệp.",
+      "suggestion": "chấn hưng tinh thần"
+    },
+    "66": {
+      "issue": "Dùng từ trong ngoặc kép \"Chỉ điểm\" không nhất quán với các đoạn trước dùng \"bình phẩm\".",
+      "suggestion": "\"Bình phẩm\" lát nữa sẽ vô cùng gian nan!"
+    }
+  }
+}

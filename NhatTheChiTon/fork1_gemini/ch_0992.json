@@ -1,0 +1,25 @@
+{
+  "id": 992,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "42": {
+      "issue": "Cụm 'bút hoa nở rộ' lậm cấu trúc Hán (妙笔生花 - diệu bút sinh hoa), dịch thoát ý sẽ mượt hơn.",
+      "suggestion": "\"Ly Thương Công Tử bút lực diệu kỳ, vẽ thiếp thân đẹp đến nhường này.\""
+    },
+    "49": {
+      "issue": "Lỗi gõ chữ 'lai lịch' thành 'lao lức' hoặc nhầm nghĩa từ 原文 '时机来临'.",
+      "suggestion": "...nay thời cơ đã đến, sắp sửa tái lâm chư thiên vạn界."
+    },
+    "54": {
+      "issue": "Dùng từ 'phục hạ' chưa tự nhiên bằng 'uống' hoặc 'nuốt' trong văn phong tiên hiệp tiếng Việt.",
+      "suggestion": "...muốn các vị nuốt xuống, sau này mỗi năm dùng một lần giải dược là được..."
+    },
+    "61": {
+      "issue": "Từ 'nghênh ngang' dịch từ '扬长' (dương trường) ở đây chưa sát nghĩa ('扬长离开' là nghễu nghện/hiên ngang/thẳng thắn rời đi hoặc bỏ đi).",
+      "suggestion": "...có thể không cần phục dụng ‘Cửu Chuyển Ly Huyền Đan’ mà nghễu nghện rời khỏi Kim Ngao Đảo..."
+    }
+  }
+}

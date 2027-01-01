@@ -1,0 +1,29 @@
+{
+  "id": 1001,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "35": {
+      "issue": "Lỗi dịch tên riêng Lục Đại Tiên Sinh thành Lục Đại",
+      "suggestion": "Sửa thành Xung Hòa và Lục Đại Tiên Sinh cùng chống lại Cổ Nhĩ Đa"
+    },
+    "52": {
+      "issue": "Lỗi giới từ: 'đã áp đảo Thái Ly và Hàn Quảng xuống thế hạ' thay vì 'Áp đảo hoàn toàn... đến mức hạ phong'",
+      "suggestion": "Đẩy Thái Ly và Hàn Quảng vào thế hạ phong hoàn toàn"
+    },
+    "54": {
+      "issue": "Lỗi chính tả: '噙著' -> 'ngậm lấy' hoặc 'đạm mượn nụ cười', nhưng '噙著' ở đây là ngậm cười/đeo nụ cười mị hoặc. Từ 'chiến đấu một cách nhẹ nhàng thoải mái' hơi hiện đại.",
+      "suggestion": "Tô Đát Kỷ mang nụ cười mị hoặc, chiến đấu cực kỳ nhàn nhạt thoải mái."
+    },
+    "64": {
+      "issue": "Thiếu từ/sai ngữ pháp: 'vô số điểm sáng lấp lánh, mỗi một điểm sáng chính là một đoạn nhân sinh, một loại thân phận' (thừa chữ 'của' hoặc thiếu giới từ). Bản dịch: 'hắn toàn thân được bao phủ bởi vô số điểm sáng lấp lánh' -> 'toàn thân hắn bị vô số điểm sáng lấp lánh bao phủ'.",
+      "suggestion": "toàn thân hắn bị bao phủ bởi vô số điểm sáng lấp lánh, mỗi một điểm sáng chính là một đoạn nhân sinh, một loại thân phận."
+    },
+    "74": {
+      "issue": "Dư dấu ngoặc đơn thừa ở cuối câu.",
+      "suggestion": "Phía trên hai bàn chân ấy là một nam tử khoác pháp bào màu thanh sắc, hắn đầu bù tóc rối, tuấn tú thoát tục."
+    }
+  }
+}

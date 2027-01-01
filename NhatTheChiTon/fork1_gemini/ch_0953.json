@@ -1,0 +1,17 @@
+{
+  "id": 953,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "21": {
+      "issue": "Cụm 'tỷ lệ một phần vạn' hoặc 'chút uy năng' dịch thoát ý nhưng 'uy năng thời đỉnh cao' kết hợp 'một phần' (nhất nhị/一二) bị nghẽn chữ Hán (vô năng triển lộ đỉnh thịnh thời đích uy năng nhất nhị).",
+      "suggestion": "không cách nào phô diễn nổi một hai phần uy năng thời đỉnh cao."
+    },
+    "22": {
+      "issue": "Từ 'đại thần thông giả' lậm cấu trúc Hán (大神通者).",
+      "suggestion": "vị đại thần thông lớn"
+    }
+  }
+}

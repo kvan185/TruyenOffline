@@ -1,0 +1,73 @@
+{
+  "id": 932,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Sai nghĩa từ 'diệt vong' (陨落 ở đây là ngã xuống, vẫn trí mạng nhưng không phải bị tiêu diệt toàn bộ).",
+      "suggestion": "tọa lạc/ngã xuống"
+    },
+    "17": {
+      "issue": "Lỗi chính tả tên riêng trong bản dịch: Diệp Ngọc Khê.",
+      "suggestion": "Diệp Ngọc Kỳ"
+    },
+    "21": {
+      "issue": "Lỗi dính chữ 'Thượng Ngạ Vị' (上垩位 -> vị trí cao).",
+      "suggestion": "vị thế cao"
+    },
+    "22": {
+      "issue": "Lỗi dính chữ 'trấn垩压' và 'Ma Hoàng Chưởng' (sửa thành Ma Hoàng Trảo cho đúng vũ khí).",
+      "suggestion": "trấn áp, Ma Hoàng Trảo"
+    },
+    "23": {
+      "issue": "Lỗi dính chữ 'trấn垩压', 'chấp chưởng', 'Đạo Tiêu'.",
+      "suggestion": "trấn áp, chấp chưởng, đạo tiêu"
+    },
+    "27": {
+      "issue": "Lỗi dịch 'lồng ngòi' và lỗi chính tả tên 'Đảo Ngọc Khê' ở cuối câu.",
+      "suggestion": "lồng giam, Diệp Ngọc Kỳ"
+    },
+    "31": {
+      "issue": "Lỗi dịch 'lần nữa là để Lục Đại Tiên Sinh'.",
+      "suggestion": "kế đến là để Lục Đại Tiên Sinh"
+    },
+    "35": {
+      "issue": "Lỗi chính tả 'Đả Thần Thiển'.",
+      "suggestion": "Đả Thần Tiên"
+    },
+    "37": {
+      "issue": "Lỗi dịch 'Đổi Đổi Ngọc Trụ'.",
+      "suggestion": "Đổi Quà Ngọc Trụ"
+    },
+    "39": {
+      "issue": "Lỗi dính chữ 'trung垩央'.",
+      "suggestion": "trung ương"
+    },
+    "46": {
+      "issue": "Lỗi đánh máy từ '暗垩杀'",
+      "suggestion": "Sửa lại thành '暗杀'"
+    },
+    "61": {
+      "issue": "Từ 'an ủi' chưa sát nghĩa với '欣慰' (vui mừng, yên lòng/thỏa lòng khi thấy ai đó trưởng thành/làm tốt)",
+      "suggestion": "Trong nụ cười của hắn phần nhiều là sự vui mừng an ủi."
+    },
+    "62": {
+      "issue": "Thiếu từ 'khẽ' trước 'gật đầu' cho mượt cụm '微不可及点头'",
+      "suggestion": "Tô Vô Danh khẽ gật đầu không thể nhận ra, ánh mắt thêm một phần tán thưởng."
+    },
+    "66": {
+      "issue": "Lỗi đánh máy từ '果垩然'",
+      "suggestion": "Sửa lại thành 'Quả nhiên'"
+    },
+    "68": {
+      "issue": "Câu tiếng Việt lủng củng, không rõ ai cảm nhận ai",
+      "suggestion": "Tô Mạnh cảm ứng từ xa và Tô Mạnh đang nhìn thẳng trước mặt vậy mà lại có sự khác biệt cực lớn."
+    },
+    "69": {
+      "issue": "Dư dấu ngoặc đơn thừa ở cuối câu",
+      "suggestion": "Hắn trước mắt tựa như hòn đá chìm dưới đáy nước, chỉ cần nhìn hắn thôi cũng đủ cảm nhận được sự bào mòn của thời gian!"
+    }
+  }
+}

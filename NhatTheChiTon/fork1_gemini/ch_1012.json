@@ -1,0 +1,17 @@
+{
+  "id": 1012,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "14": {
+      "issue": "Lặp từ 'bùng nổ' và dịch vụng cụm '行星爆炸般的爆炸性' (tính bùng nổ tựa như hành tinh nổ tung).",
+      "suggestion": "tràn đầy sức mạnh bùng nổ tựa như hành tinh nổ tung."
+    },
+    "28": {
+      "issue": "Dịch nhầm '蚊蝇' (muỗi mòng/ruồi muỗi) thành 'con muỗi con ruồi' và dùng từ 'hồ' (呼) không chuẩn.",
+      "suggestion": "Đa Mục Thiên Vương giống như con ruồi con muỗi, bị đánh gãy đôi tay, một chưởng vỗ thẳng lên ma khu."
+    }
+  }
+}

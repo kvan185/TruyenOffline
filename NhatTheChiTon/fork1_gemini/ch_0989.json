@@ -1,0 +1,17 @@
+{
+  "id": 989,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "42": {
+      "issue": "Cụm từ \"gieo mình trong tay\" dịch sai nghĩa từ \"栽在\" (gặp tai họa/thất bại dưới tay ai).",
+      "suggestion": "đổi thành \"thất bại dưới tay nữ tử này\" hoặc \"gục ngã trong tay nữ tử này\""
+    },
+    "54": {
+      "issue": "Câu văn hơi lủng củng và lặp từ \"sương mù\".",
+      "suggestion": "Tiên thuyền bao phủ trong làn sương mù mờ ảo, đã tới vị trí của Kim Ngao Đảo, sương mù trên đảo tản ra..."
+    }
+  }
+}

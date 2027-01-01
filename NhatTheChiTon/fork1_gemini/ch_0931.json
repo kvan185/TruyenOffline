@@ -1,0 +1,29 @@
+{
+  "id": 931,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "0": {
+      "issue": "Dịch nhầm tựa đề 'Tái Tịch' thay vì 'Điếu tang / Tưởng niệm' hoặc giữ nguyên '凭吊'.",
+      "suggestion": "Chương 3: Tưởng Niệm"
+    },
+    "7": {
+      "issue": "Dịch sai cụm '过去种种，烟消云散' thành 'quá khứ tứ tứ, khói tan mây vơi' (lỗi OCR hoặc dịch ẩu chữ 种种).",
+      "suggestion": "ta sẽ “quá khứ种种, khói tan mây vơi”"
+    },
+    "16": {
+      "issue": "Dịch sai các danh từ 'Bảng Thần Giáng' (phải là Phong Thần Bảng) và 'Ấn Vòng Trở' (phải là Luân Hồi Ấn).",
+      "suggestion": "danh tính của ngươi chắc chẳng có trên Phong Thần Bảng, mà thuộc về Luân Hồi Ấn. Chẳng bao lâu nữa, ta sẽ cướp lấy Luân Hồi Ấn, giúp ngươi sống lại..."
+    },
+    "25": {
+      "issue": "Đại từ xưng hô nhảy ngôi ('trước khi khởi hành, ta quay lại...'). Nhân vật Mục Vân Nhạc đang dùng ngôi thứ ba hoặc xưng 'vãn bối', ở đây tự dịch thành 'ta' là lệch vai.",
+      "suggestion": "Trước khi khởi hành, ta quay lại ngôi miếu này xem thử -> Trước khi khởi hành, trở lại ngôi miếu này xem thử"
+    },
+    "74": {
+      "issue": "Thừa dấu ngoặc đơn mở ( ở cuối câu.",
+      "suggestion": "Luân Hồi mà xưa nay chưa từng có ai thoát khỏi, hôm nay lại phá vỡ tiền lệ sao?"
+    }
+  }
+}

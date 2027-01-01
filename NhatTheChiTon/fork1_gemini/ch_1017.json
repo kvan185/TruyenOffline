@@ -1,0 +1,21 @@
+{
+  "id": 1017,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "29": {
+      "issue": "Cụm từ \"náo nhiệt phi thường\" là tiếng Trung Hán Việt, dùng trong văn cảnh này hơi cứng.",
+      "suggestion": "náo nhiệt vô cùng"
+    },
+    "40": {
+      "issue": "Cụm 'tuyệt đối không bắt lỗi hoặc đòi đổi các tên riêng đã khóa trong từ điển: 孟奇=Mạnh Kỳ, 苏孟=Tô Mạnh, 陆大先生=Lục Đại Tiên Sinh, 无生老母=Vô Sinh Lão Mẫu, 魔佛=Ma Phật, 洗剑阁=Tẩy Kiếm Các, 真武派=Chân Võ Phái, 大晋=Đại Tấn, 开窍=Khai Khiếu, 法身=Pháp Thân, Nhân Tiên, Địa Tiên, 天仙=Thiên Tiên, 传说=Truyền Thuyết, 造化=Tạo Hóa, 彼岸=Bỉ Ngạn, 绝仙剑经=Tuyệt Tiên Kiếm Kinh, 诛仙剑经=Tru Tiên Kiếm Kinh, 戮仙剑经=Lục Tiên Kiếm Kinh, 罗教=La Giáo, 纯阳宗=Thuần Dương Tông, 墨宫=Mặc Cung, 渡世法王=Độ Thế Pháp Vương, 韩广=Hàn Quảng, 金鳌岛=Kim Ngao Đảo, 玉皇山=Ngọc Hoàng Sơn' -> 'câu [40] có đoạn 'không nhập chính流' giữ nguyên Hán Việt nhưng các chỗ khác thuần Việt, 'chẳng phải ma giáo tả đạo' dịch từ '非邪魔左道' (phi ma giáo tả đạo) nhưng dùng 'chẳng phải ma giáo' hơi lỏng liên kết so với '邪魔九道' sau này.",
+      "suggestion": "Không bắt lỗi này vì bản dịch đã mượt, giữ nguyên."
+    },
+    "42": {
+      "issue": "Cụm 'chín đạo ma giáo' chưa chuẩn xác với hệ thống thuật ngữ Ma giáo/Tà đạo (Ma giáo cửu đạo hoặc Cửu đạo ma môn).",
+      "suggestion": "chín phái ma đạo"
+    }
+  }
+}

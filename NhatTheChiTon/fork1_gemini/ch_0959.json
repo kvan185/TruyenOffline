@@ -1,0 +1,25 @@
+{
+  "id": 959,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "37": {
+      "issue": "Lỗi trật tự từ: 'trụ quang mảnh vỡ' lậm cấu trúc Trung Quốc, phải là 'mảnh vỡ Trụ Quang' hoặc 'mảnh vỡ thời gian'.",
+      "suggestion": "mảnh vỡ Trụ Quang"
+    },
+    "39": {
+      "issue": "Lỗi ngữ pháp: 'tìm kiếm 'Tha Ngã' khi' diễn đạt câu bị ngược, cứng nhắc.",
+      "suggestion": "khi tìm kiếm 'Tha Ngã'"
+    },
+    "43": {
+      "issue": "Cụm 'khảm vào trong pháp tắc' lủng củng và Hán Việt nặng ở gốc '镶嵌著在法则中'",
+      "suggestion": "cả phiến thiên địa khảm sâu vào trong các đạo tắc"
+    },
+    "52": {
+      "issue": "Từ 'phản hướng' giữ nguyên cấu trúc Hán việt không tự nhiên trong tiếng Việt",
+      "suggestion": "trực tiếp kéo ngược thân thể mình và Giang Chỉ Vi tới"
+    }
+  }
+}

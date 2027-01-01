@@ -1,0 +1,25 @@
+{
+  "id": 1006,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai nghĩa từ '万片' (vạn phiến - vạn mảnh) thành 'vạn dặm'.",
+      "suggestion": "vảy vàng lấp lánh muôn mảnh"
+    },
+    "13": {
+      "issue": "Dịch '自律' (tự giác tuân thủ quy tắc) thành 'tự kỷ' (từ này tiếng Việt mang nghĩa ích kỷ/tự kỷ ám thị).",
+      "suggestion": "càng cần tự giác"
+    },
+    "47": {
+      "issue": "Dùng từ Hán Việt 'một lời cửu đỉnh' không chuẩn xác bằng thành ngữ thuần Việt 'một lời cửu đỉnh' trong bối cảnh này (thường dùng 'một lời chín tiếng' hoặc 'nhất ngôn cửu đỉnh', nhưng 'nhất ngôn cửu đỉnh' chuẩn hơn).",
+      "suggestion": "Nhân Thánh xưa nay nhất ngôn cửu đỉnh, sao có thể làm chuyện thất tín như vậy?"
+    },
+    "49": {
+      "issue": "Từ 'tìm kiếm' ở cuối câu có chữ '著' (chương/trị/đốc/...) bị sót nguyên bản Trung Quốc '搜索著' thành 'tìm kiếm著'.",
+      "suggestion": "Nhậm Thu Thủy bước tới một bước, lóe hiện vào trong nhà tranh, thần thức tỏa ra, cẩn thận tìm kiếm dấu vết."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 1024,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "39": {
+      "issue": "Lỗi chính tả '展斩落'",
+      "suggestion": "chém落 -> chém xuống hoặc triển trảm"
+    },
+    "41": {
+      "issue": "Cụm 'dư ba ảnh hưởng' cấu trúc Hán Việt lủng củng.",
+      "suggestion": "ảnh hưởng của dư ba"
+    },
+    "67": {
+      "issue": "Câu hỏi 'Mười năm thời gian là thứ gì chứ?' nghe thô và không hợp ngữ cảnh tu từ tiên hiệp.",
+      "suggestion": "Mười năm thời gian tính là gì?"
+    }
+  }
+}

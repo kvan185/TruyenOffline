@@ -1,0 +1,57 @@
+{
+  "id": 990,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "15": {
+      "issue": "Cụm 'tiêu tán thần thái, tiêu tán mọi ánh nhìn' bị lặp từ 'tiêu tán' và có vẻ dịch sát nghĩa cứng nhắc từ chữ Hán.",
+      "suggestion": "có hai điểm xoáy sâu thẳm đang chậm rãi xoay chuyển, làm tiêu tán thần thái cùng mọi ánh nhìn đối diện với nàng"
+    },
+    "19": {
+      "issue": "Từ 'thời' hoặc chữ 'khi' dùng chưa mượt, câu hơi dài mang cấu trúc văn phong Trung Quốc.",
+      "suggestion": "Mặc dù khi ngao du trời đất hay tinh hải, ông cũng từng chạm mặt những Pháp Thân khác, đồng thời biết đến Phong Thần Lục Bá qua lời Mạnh Kỳ..."
+    },
+    "20": {
+      "issue": "Thứ tự từ trong cụm 'vận tố bào' có thể thuận tai hơn theo lối miêu tả tiếng Việt.",
+      "suggestion": "Hắn chậm rãi đánh giá 'Hỗn Nguyên Tiên Tử' Bích Cảnh Tuyền mặc tố bào, 'Xích Đế' Tôn Sở Từ mặc hồng bào, 'Bất Lão Tiên Ông' Chung Ly Muội tóc trắng..."
+    },
+    "26": {
+      "issue": "Cụm 'cảm giác huyền diệu' phía sau ngắt quãng bởi dấu chấm câu chưa thực sự mượt kết nối.",
+      "suggestion": "Quan trọng hơn là, không ít Pháp Thân trong số đối phương mang lại cho bọn họ cảm giác vô cùng huyền diệu, tuyệt đối không thể dùng cảnh giới bình thường để hình dung!"
+    },
+    "29": {
+      "issue": "Từ 'hư vô' ở cuối câu chưa khớp hoàn toàn với sắc thái 'không mỏng/mênh mông ảo diệu' bằng từ 'hư ảo' hoặc 'mơ hồ'.",
+      "suggestion": "tuy nhìn qua chỉ là Nhân Tiên, nhưng bên cạnh dường như lúc nào cũng có trường hà hư ảo cuồn cuộn, kiêm cả hai cảm giác duy nhất và hư mờ."
+    },
+    "32": {
+      "issue": "Cụm 'quá ngồi đáy giếng nhìn trời' là thành ngữ dịch thô từ '太坐井观天了', nghe không thuận tai tiếng Việt.",
+      "suggestion": "Trước kia thật quá mức ế ngồi đáy giếng..."
+    },
+    "42": {
+      "issue": "Từ '凸显' trong ngữ cảnh này là hiện ra, xuất hiện rõ ràng, dịch là 'từ xa một con chim khổng lồ hiện ra' hoặc 'xuất hiện' sẽ tự nhiên hơn là 'tội hiện ra'.",
+      "suggestion": "Trời rất cao rất xanh, cũng rất khoáng đạt, lúc này, từ xa một con cự điểu xuất hiện, mỗi lần vỗ cánh lại che khuất cả mặt trời, gào thét vượt qua hư không vô tận."
+    },
+    "44": {
+      "issue": "Lỗi trật tự từ 'Dạ Đế ánh mắt cuồng nhiệt' lậm cấu trúc Trung, nên để chủ ngữ trước vị ngữ hành động.",
+      "suggestion": "Ánh mắt Dạ Đế cuồng nhiệt, thưởng thức vẻ đẹp của tiên cầm thượng cổ này, không hề sợ hãi ánh sáng chói chang mà mặt trời tỏa ra."
+    },
+    "51": {
+      "issue": "Cụm 'nếu lạc đoàn' nghe cứng và Hán Việt, dùng 'lạc đường' hoặc 'bị tách đoàn' thuần Việt hơn.",
+      "suggestion": "“Bích Du Cung nằm ở sâu trong Kim Ngao Đảo, các vị hãy theo sát chúng ta mà đi, nếu bị tách đoàn, gặp phải hoang thú hung cầm, chúng ta chưa chắc đã kịp cứu.” Nữ Thiên Tiên sứ giả bình thản nói."
+    },
+    "52": {
+      "issue": "Cụm 'các Pháp Thân dựa vào quan hệ tốt mà kết thành đội' chưa thật sự mượt mà với khẩu khí tiểu thuyết võ hiệp.",
+      "suggestion": "Hồng Hoang rộng lớn, Kim Ô ẩn mình, xung quanh một mảnh u ám, các Pháp Thân theo quan hệ quen biết tự kết thành đội, theo hai vị Thiên Tiên bay ở tầm thấp tiến về phía sâu trong đảo."
+    },
+    "61": {
+      "issue": "Cụm 'hai người kẻ tâm tư riêng' thiếu động từ, câu bị cụt.",
+      "suggestion": "Hồng Hoang nguy hiểm, Kim Ngao thần bí, hai người đều mang tâm tư riêng, không dám dừng lại, lập tức mỗi người một ngả."
+    },
+    "63": {
+      "issue": "Câu gốc '遁出了本尊' ở đây ý nói phân hóa/tách ra phân thân để lại bản tôn hoặc ngược lại, dùng 'thoát khỏi bản tôn' hay 'tách bản tôn ra' chưa chuẩn nghĩa ẩn thân biến hóa.",
+      "suggestion": "Trước đó hắn cũng nương gió biến hóa, tách phân thân ra khỏi bản tôn."
+    }
+  }
+}

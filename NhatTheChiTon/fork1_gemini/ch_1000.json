@@ -1,0 +1,17 @@
+{
+  "id": 1000,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "24": {
+      "issue": "Từ 'Khắc xát' (phát âm từ 喀嚓 - kāchā) là từ tượng thanh tiếng Trung miêu tả tiếng rắc rắc hoặc nứt vỡ, dịch nguyên âm sang tiếng Việt gây khó hiểu.",
+      "suggestion": "Rắc một tiếng"
+    },
+    "48": {
+      "issue": "Cụm 'nhiều khi đã trải qua' hoặc 'những gì từng trải qua' dùng 'tưởng rằng mình đã' chưa mượt, và 'thay vì 'tưởng rằng' có thể dùng 'tưởng tượng' hoặc 'cho là'.",
+      "suggestion": "Hóa ra ta thực sự chỉ là một sợi lông trắng, những chuyện từng trải qua trước nay đều là giả dối sao... Ân Vị Ương để lại một chấp niệm đắng cay."
+    }
+  }
+}

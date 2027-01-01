@@ -1,0 +1,29 @@
+{
+  "id": 928,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 118,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "12": {
+      "issue": "Cụm từ \"Từng đạo thân ảnh mang nhãn tuyến màu đỏ đen, vạn tự ký hiệu\" lủng củng, dịch sát từ chữ Hán \"眼线红黑色万字符的身影\", \"眼线\" ở đây có thể là mang dấu vết/đặc điểm.",
+      "suggestion": "Từng đạo thân ảnh mang dấu vết vạn tự ngược màu đỏ đen trong mắt..."
+    },
+    "70": {
+      "issue": "Cụm từ 'nhân quả liên hệ' lậm cấu trúc Hán (因果联系).",
+      "suggestion": "Lúc này, liên hệ nhân quả đã hoàn toàn đứt đoạn, điện quang lôi đình chiếu rọi tinh không vô tận."
+    },
+    "96": {
+      "issue": "Thiếu từ 'không' trong cụm 'không có huyết sắc', câu dịch thiếu mượt mà cấu trúc",
+      "suggestion": "Đột nhiên, một bàn tay tái nhợt không chút huyết sắc từ trong hư không bước ra, chộp lấy Luân Hồi Ấn."
+    },
+    "98": {
+      "issue": "Dùng từ 'kẻ bất hảo' nghe không hợp văn phong tiên hiệp",
+      "suggestion": "Mạnh Kỳ cảm nhận được ánh mắt của từng vị đại năng đang dõi theo, có kẻ mang ý đồ xấu, có kẻ ẩn chứa niềm vui, nhưng cuối cùng đều không ra tay..."
+    },
+    "107": {
+      "issue": "Cụm 'khác nhau nhưng phù hợp/không hoàn toàn tương đồng với suy nghĩ' dịch chưa thoát ý '不同相符'",
+      "suggestion": "Quả là âm thanh của đại đạo, nhưng... lại không hoàn toàn tương đồng với suy nghĩ của bản thân."
+    }
+  }
+}

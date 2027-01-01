@@ -1,0 +1,25 @@
+{
+  "id": 938,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "31": {
+      "issue": "Dịch nhầm '渡世法身' (Độ Thế Pháp Vương) thành 'Độ Thế Pháp Thân'.",
+      "suggestion": "Độ Thế Pháp Vương"
+    },
+    "32": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Dịch cụm từ '功亏一篑' thành 'công dã tràng' chưa hoàn toàn chính xác trong văn cảnh này (công dã tràng chỉ sự nhọc công vô ích, còn 功亏一篑 nghĩa là thiếu một chút nữa là thành công nhưng lại hỏng vào phút cuối).",
+      "suggestion": "Đáng tiếc công chuội bỏ dở / Đáng tiếc thiếu chút nữa là thành công"
+    },
+    "60": {
+      "issue": "Cụm từ '飞遁出一段距离' dịch là 'bay thoát ra một đoạn khoảng cách' nghe hơi ngang và Hán Việt.",
+      "suggestion": "vừa bay đi được một đoạn"
+    }
+  }
+}

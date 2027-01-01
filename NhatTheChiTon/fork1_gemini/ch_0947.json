@@ -1,0 +1,29 @@
+{
+  "id": 947,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "27": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "39": {
+      "issue": "Dư cụm từ 'trên thân thì nhiều thêm bốn cánh tay, cũng là ba đầu sáu tay như thế!' dính phải rác '北宋闲王' (Bắc Tống Nhàn Vương - tên truyện khác bị dính vào văn bản)",
+      "suggestion": "Vị Đấu Chiến Thắng Phật màu xanh vàng này ở cổ lại mọc thêm hai cái đầu, trên mình mọc thêm bốn cánh tay, cũng hóa thành ba đầu sáu tay!"
+    },
+    "62": {
+      "issue": "Cụm 'thần cấp anh hùng' mang màu sắc game hiện đại, không hợp văn phong tiên hiệp cổ trang.",
+      "suggestion": "Đổi thành 'cường giả cấp thần' hoặc 'cấp bậc thần ma'."
+    },
+    "80": {
+      "issue": "Cụm 'tăng nhanh tốc độ độn thuật' nghe hơi lặp từ và cứng nhắc.",
+      "suggestion": "Hai người lập tức tăng tốc độn pháp"
+    },
+    "83": {
+      "issue": "Cụm 'thị chúng' trong tiếng Việt thường dùng với tội phạm bị đem ra bêu rếu công khai, dùng ở đây không phù hợp ngữ cảnh tiên hiệp.",
+      "suggestion": "bên ngoài hiển lộ thân phận Băng Tuyết Tiên Tôn"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 982,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "26": {
+      "issue": "Câu kết '充满求知的' bị cụt và lậm cấu trúc Hán văn.",
+      "suggestion": "đầy vẻ khát khao hiểu biết / đầy vẻ hiếu kỳ."
+    },
+    "51": {
+      "issue": "Họa Ngũ Hành Kiếm Tông phân tán",
+      "suggestion": "Họa Ngũ Hành Kiếm T宗 phân tán / Họa Ngũ Hành Kiếm Tông tan rã"
+    },
+    "57": {
+      "issue": "chính ông là người đưa bức thư ‘Thần Kiếm Mộc Ngẫu’ cho Kiếm Hoàng và Kinh Thần Kiếm",
+      "suggestion": "chính ông là người đưa bức thư cho Kiếm Hoàng và Kinh Thần Kiếm, lấy 'Thần Kiếm Mộc Ngẫu' làm tín vật"
+    }
+  }
+}

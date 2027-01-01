@@ -1,0 +1,21 @@
+{
+  "id": 996,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "8": {
+      "issue": "Cụm từ 'của túc mệnh' ở đoạn miêu tả Thiên Mệnh Đạo Nhân nghe lủng củng, không thuần Việt.",
+      "suggestion": "Thiên Mệnh Đạo Nhân đang chìm trong sự tuyệt vọng của túc mệnh."
+    },
+    "14": {
+      "issue": "Dấu chấm giữa câu ('việc.玄之又玄') làm đứt đoạn ý nghĩa.",
+      "suggestion": "Chuyện liên quan đến Đại Đạo, huyền diệu vô cùng, tuyệt đối không phải..."
+    },
+    "54": {
+      "issue": "Lỗi chính tả 'hàng thật giá thật' (tiếng Trung dùng 货真价实)",
+      "suggestion": "hàng thật giá thật"
+    }
+  }
+}

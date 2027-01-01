@@ -1,0 +1,41 @@
+{
+  "id": 935,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "18": {
+      "issue": "Lỗi chính tả 'một' trong 'một cẩn thận'.",
+      "suggestion": "Không cẩn thận đụng phải đầu"
+    },
+    "24": {
+      "issue": "Dư dấu ngoặc kép hoặc lệch dấu ngoặc khi trích dẫn.",
+      "suggestion": "“Vì muốn tiêu diệt Huyết Y Giáo…” Hy Đả lặp lại câu nói này"
+    },
+    "29": {
+      "issue": "Lỗi chính tả 'tự tiến cử' hoặc dùng từ Hán Việt chưa thuần: 'tự tiến cử' đúng chính tả phải là 'tự cử tiến' hoặc 'tự nguyện xin làm'. Tuy nhiên 'tự cáo奋勇' nghĩa là tự nguyện xung phong.",
+      "suggestion": "“Ta, ta có thể làm gì?” Hy Đả tự nguyện xung phong."
+    },
+    "49": {
+      "issue": "Lỗi đánh máy chữ '垩' bị lọt vào từ tiếng Trung (大长垩老)",
+      "suggestion": "Đại trưởng lão"
+    },
+    "52": {
+      "issue": "Lỗi đánh máy chữ '垩' bị lọt vào từ tiếng Trung (大垩日)",
+      "suggestion": "mặt trời"
+    },
+    "54": {
+      "issue": "Lỗi đánh máy chữ '垩' bị lọt vào từ tiếng Trung (中垩央); Cụm 'đặc phái/tự mình' dịch lỏng hoặc cấu trúc lợn cợn ở đoạn 'pháp thân chính đạo khác hắn cũng có thể chạy thoát'",
+      "suggestion": "những Pháp Thân chính đạo khác bản thân hắn cũng có thể trốn thoát"
+    },
+    "55": {
+      "issue": "Cấu trúc Hán Việt 'tấm cổ trận đồ kết hợp với... cấu thành'",
+      "suggestion": "Huyết Hải Đại Trận này là một bức cổ trận đồ kết hợp cùng máu và oan hồn do Huyết Y Giáo thu thập qua nhiều năm..."
+    },
+    "75": {
+      "issue": "Lọt dấu ngoặc đơn thừa ở cuối câu",
+      "suggestion": "\"Chúng ta không cần được cứu rỗi!\""
+    }
+  }
+}

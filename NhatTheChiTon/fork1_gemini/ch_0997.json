@@ -1,0 +1,21 @@
+{
+  "id": 997,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "51": {
+      "issue": "Dùng từ 'hừ' ở cuối câu thoại chưa phù hợp với sắc thái '嘿' (hắc/cười nhạt) mang tính cợt nhả, bông đùa của nhân vật.",
+      "suggestion": "hè"
+    },
+    "59": {
+      "issue": "Từ '茍且' dịch là 'tạm thời nhẫn nhịn' chưa lột tả hết ý cẩu thả qua ngày, chịu nhục khuất phục.",
+      "suggestion": "cẩu thả chịu nhục"
+    },
+    "61": {
+      "issue": "Dùng từ 'hướng về một phương hướng' pha chút cấu trúc Hán",
+      "suggestion": "hướng về một hướng"
+    }
+  }
+}

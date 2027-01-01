@@ -1,0 +1,41 @@
+{
+  "id": 965,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 93,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "25": {
+      "issue": "Cụm từ 'quá khứ hiện tại vị lai' bị dịch ngược thành 'quá khứ hiện tại la sinh'.",
+      "suggestion": "đổi 'quá khứ hiện tại la sinh' thành 'quá khứ hiện tại vị lai'."
+    },
+    "55": {
+      "issue": "Cụm từ 'tham嗔痴年' bị thừa chữ 'năm' (年 dịch thừa hoặc lỗi gõ)",
+      "suggestion": "những năm tháng tham sân si -> những tham sân si"
+    },
+    "67": {
+      "issue": "Từ 'vũ sĩ' dịch từ '羽士' (vũ sĩ/đạo sĩ áo lông) trong bối cảnh tiên hiệp/đạo gia không chuẩn, nên dịch là đạo sĩ",
+      "suggestion": "thanh y vũ sĩ -> thanh y đạo sĩ"
+    },
+    "78": {
+      "issue": "Từ 'vũ sĩ' lặp lại lỗi dịch '羽士'",
+      "suggestion": "thanh y vũ sĩ -> thanh y đạo sĩ"
+    },
+    "80": {
+      "issue": "Cụm từ 'soi sáng tâm linh thế giới' lậm cấu trúc Hán (tâm linh thế giới), và 'làm cho hàng phục Tam Thế Minh Vương' chưa chuẩn xác vì '降服三世明王' ở đây là danh xưng vị minh vật/chiêu thức được triệu hồi.",
+      "suggestion": "Sa mạc hóa thành: 'soi sáng thế giới tâm linh, phản khách vi chủ, thân hình trở nên nguy nga to lớn, lấp đầy nơi này, khiến Hàng Phục Tam Thế Minh Vương tựa như kiến cỏ'."
+    },
+    "82": {
+      "issue": "Cụm 'như bị gậy bổng quát tháo' lậm convert thô từ '被当头棒喝'.",
+      "suggestion": "Sửa thành: 'như bị gậy sẻn đánh trúng đầu'."
+    },
+    "84": {
+      "issue": "Lỗi tương tự câu 80 về 'Tâm linh thế giới'.",
+      "suggestion": "Sửa thành: 'Thế giới tâm linh tan rã'."
+    },
+    "85": {
+      "issue": "Câu 'quá khứ mọi chuyện đều đã chết' dịch chưa thoát ý văn phong kiếm hiệp, hơi thô.",
+      "suggestion": "Sửa thành: 'quá khứ muôn vàn đã qua đều đã chết, tương lai mọi điều đều là hư ảo'."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 966,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "25": {
+      "issue": "Cụm từ \"Cảm ứng一生\" dịch sai nghĩa từ \"感应一生\" (Cảm ứng vừa sinh ra/vừa xuất hiện).",
+      "suggestion": "Đổi thành \"Cảm ứng vừa hiện\" hoặc \"Cảm ứng vừa sinh ra\"."
+    },
+    "44": {
+      "issue": "Lỗi ngữ pháp: 'Nơi đây tông màu xanh đen' câu thiếu vị ngữ/động từ.",
+      "suggestion": "Nơi đây có tông màu xanh đen"
+    },
+    "52": {
+      "issue": "Dùng sai dấu câu giữa hai mệnh đề miêu tả.",
+      "suggestion": "nam tử mặc trường bào màu xanh, nữ tử mặc váy áo màu vàng nhạt"
+    },
+    "57": {
+      "issue": "Dùng sai dấu câu ngắt quãng liên tiếp cấu trúc hành động.",
+      "suggestion": "Triệu Hằng ngồi trong phòng, ẩn mình trong bóng tối..."
+    },
+    "59": {
+      "issue": "Lặp cụm từ 'thế thái nhân tình' ở cuối câu (đã dịch 'nhân tình ấm lạnh' ở trước).",
+      "suggestion": "đã có thể thấu hiểu được nhân tình ấm lạnh và thế thái lang thang / hoặc rút gọn."
+    },
+    "64": {
+      "issue": "Lỗi chính tả từ Hán Việt: 'vinh nhược bất kham'.",
+      "suggestion": "yếu ớt không chịu nổi / hoặc vô cùng suy nhược"
+    },
+    "78": {
+      "issue": "Dịch chưa thoát ý câu 'sinh ư ưu hoạn tử ư an lạc'.",
+      "suggestion": "nếu không chính đạo sẽ sinh vu ưu hoạn, tử vu an lạc / sống trong lo âu mà chết vì an nhàn"
+    },
+    "79": {
+      "issue": "Dịch chưa thoát nghĩa từ '宙光碎片' (trụ quang/thời gian không gian mảnh vỡ).",
+      "suggestion": "mảnh vỡ thời gian"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 954,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "33": {
+      "issue": "Lỗi đánh máy \"视中\" dịch thành \"đại điện rộng lớn\" nhưng trong câu tiếng Trung gốc là một lỗi đánh máy (视中 thay vì 室中 hoặc 殿中).",
+      "suggestion": "Một pho tượng Thiên Đế uy nghiêm thần thánh sừng sững giữa không gian rộng lớn, mắt nhìn thẳng phía trước..."
+    },
+    "60": {
+      "issue": "Từ '尊重' bị dịch thành 'tôn trọng' (tính từ/trạng từ bổ nghĩa cho nhìn), diễn đạt chưa chuẩn văn phong võ hiệp.",
+      "suggestion": "Lục Đại Tiên Sinh nhìn hắn đầy thâm ý, chỉ thốt lên một câu:"
+    }
+  }
+}

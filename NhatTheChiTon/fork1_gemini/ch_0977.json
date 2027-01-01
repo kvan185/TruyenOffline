@@ -1,0 +1,17 @@
+{
+  "id": 977,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 2,
+  "flagged": {
+    "20": {
+      "issue": "Dịch chưa sát nghĩa chữ '瞒' (giấu diếm/qua mặt)",
+      "suggestion": "“Hắn lại biết Thiên Diện Vạn Thế Lịch Kiếp Pháp, hèn chi lại nghi ngờ thân phận Dạ Đế của ta, suýt chút nữa đã bị ta qua mặt.”"
+    },
+    "70": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

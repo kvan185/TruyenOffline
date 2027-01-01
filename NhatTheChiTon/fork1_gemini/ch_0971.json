@@ -1,0 +1,17 @@
+{
+  "id": 971,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "12": {
+      "issue": "Cụm 'Xếp hàng ngũ Ngũ Lão Tiên' đọc chưa tự nhiên, 'xếp hàng' dễ gây hiểu lầm là xếp hàng chờ đợi.",
+      "suggestion": "Xếp vào hàng Ngũ Lão Tiên"
+    },
+    "36": {
+      "issue": "Dùng 'Mẫu Đơn' nhưng đoạn sau (37) lại dùng '牡丹' dịch là 'mẫu đơn' (hoa mẫu đơn). Cần đồng nhất tên gọi loài hoa.",
+      "suggestion": "Bích Ngọc Mẫu Đơn"
+    }
+  }
+}

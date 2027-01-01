@@ -1,0 +1,17 @@
+{
+  "id": 979,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "24": {
+      "issue": "Lỗi chính tả và cứng cấu trúc: '边如游子' dịch thành 'bên như' là sai chữ, 'không thể gian nan' sai nghĩa.",
+      "suggestion": "Người rời đại đạo, tựa như lãng du rời xa quê nhà, phải trải qua vô vàn khổ ải gian nan mới có thể quay về."
+    },
+    "56": {
+      "issue": "Dịch nhầm '长剑' (trường kiếm) thành 'trường đao' ở cuối câu, trong khi ngữ cảnh từ đầu đến cuối là đúc tiên kiếm.",
+      "suggestion": "một thanh trường kiếm như được đúc từ khí lành hiện ra."
+    }
+  }
+}
