@@ -1,0 +1,117 @@
+{
+  "id": 514,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "3": {
+      "issue": "Tên nhân vật '索命夜叉' trước dịch là 'Tố Mệnh Dạ Xoa', ở đây đổi thành 'Tặc Mệnh Dạ Xoa' là không nhất quán.",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "14": {
+      "issue": "Tên nhân vật '索命夜叉' dịch không thống nhất.",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "23": {
+      "issue": "Tên nhân vật '索命夜叉' dịch không thống nhất ('Túc Mệnh Dạ Xoa' vs 'Túc Mệnh Dạ Xoa' - check lại các chương trước, ở đây đang là 'Túc Mệnh Dạ Xoa').",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "26": {
+      "issue": "Tên nhân vật '索命夜叉' dịch không thống nhất.",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "30": {
+      "issue": "Tên nhân vật '索命夜叉' dịch không thống nhất.",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "32": {
+      "issue": "Tên nhân vật '索命夜叉' dịch không thống nhất.",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "39": {
+      "issue": "Cụm 'nhiều huyệt khiếu lớn mặt trời khi không' dịch sai nghĩa và cứng cấu trúc.",
+      "suggestion": "mặt trời chói lọi trong các huyệt khiếu"
+    },
+    "40": {
+      "issue": "Lỗi chính tả 'thôn mọt'",
+      "suggestion": "thôn một"
+    },
+    "42": {
+      "issue": "Từ 'tương phùng' không phù hợp khi kiếm và quyền cước giao tranh",
+      "suggestion": "va chạm"
+    },
+    "43": {
+      "issue": "Từ 'mẫn man' dùng sai nghĩa trong ngữ cảnh ma khí",
+      "suggestion": "mịt mờ"
+    },
+    "46": {
+      "issue": "Lỗi dịch thô cụm từ Hán Việt 'tì phu hán đại thụ'",
+      "suggestion": "châu chấu đá xe"
+    },
+    "50": {
+      "issue": "Câu văn lủng củng, lậm cấu trúc Hán",
+      "suggestion": "nhưng Lưu Hỏa vốn là thượng phẩm bảo binh chỉ hơi khựng lại đã đâm phăng vào"
+    },
+    "52": {
+      "issue": "Thiếu chủ ngữ và diễn đạt lủng củng",
+      "suggestion": "Đối phương vừa thấy Lưu Hỏa khựng lại liền thừa thế bay ngược ra sau"
+    },
+    "59": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "62": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "65": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "66": {
+      "issue": "Bản dịch bị xáo trộn trật tự và sai đại từ nhân xưng",
+      "suggestion": "Lão Chung Đầu nhìn lồng ngực thịt da đang nhúc nhích tự chữa lành nội tạng, liếc Mạnh Kỳ một cái, cười điên dại:"
+    },
+    "68": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "71": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "73": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "75": {
+      "issue": "Lỗi dịch '孟奇两人' (Mạnh Kỳ và người kia/hai người)",
+      "suggestion": "liếc nhìn Mạnh Kỳ và người kia"
+    },
+    "77": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "79": {
+      "issue": "Dùng sai tên nhân vật đã khóa",
+      "suggestion": "Sơ Mệnh Dạ Xa"
+    },
+    "80": {
+      "issue": "Cụm 'từ hư không' không có trong bản gốc (凭空凸显 nghĩa là hiện lên từ hư không/đột ngột hiển hiện).",
+      "suggestion": "Đúng lúc ấy, một đạo bóng người đột ngột hiện ra, hai tay vung lên..."
+    },
+    "81": {
+      "issue": "Mặc hoàng bào màu đen là mâu thuẫn (hoàng bào là áo vàng). Bản gốc là '帝袍' (đế bào), nên dịch là áo bào của đế vương hoặc áo bào đen.",
+      "suggestion": "Kẻ tới mặc áo bào đen của đế vương, mái tóc bạc búi cao..."
+    },
+    "82": {
+      "issue": "Thiếu chữ 'lão' trong '老钟头' (Lão Chung Đầu), dịch thành 'lão đầu' là chưa chính xác tên nhân vật.",
+      "suggestion": "“Minh Hoàng!” Lão Chung Đầu biến sắc, lấy ra một vật, quay đầu bay về phía lối ra."
+    },
+    "83": {
+      "issue": "索命夜叉 là Tác Mệnh Dạ Xa, không phải Xích Mệnh.",
+      "suggestion": "Tác Mệnh Dạ Xa ung dung tự tại, nắm chắc phần thắng, không đuổi theo..."
+    }
+  }
+}

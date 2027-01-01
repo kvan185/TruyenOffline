@@ -1,0 +1,21 @@
+{
+  "id": 523,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm tên nhân vật Cừu Cửu Nương thành Khúc Cửu Nương ở câu 2 và 25, nhưng ở câu 28, 30 lại dùng Cù Cửu Nương. Cần thống nhất một tên duy nhất.",
+      "suggestion": "Thống nhất sửa 'Khúc Cửu Nương' và 'Cù Cửu Nương' thành 'Cừu Cửu Nương'."
+    },
+    "45": {
+      "issue": "Dịch nhầm tên nhân vật Bích Xa Nguyên Quân thành Bích Hư Nguyên Quân.",
+      "suggestion": "Bích Xa Nguyên Quân đã thu liễm tâm thần..."
+    },
+    "53": {
+      "issue": "Dùng từ 'các người' nghe lủng củng, không hợp văn phong võ hiệp.",
+      "suggestion": "...nhưng không có kỳ ngộ như nhóm Mạnh Kỳ, thực lực tăng trưởng..."
+    }
+  }
+}

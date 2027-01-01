@@ -1,0 +1,53 @@
+{
+  "id": 479,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "34": {
+      "issue": "Cụm từ 'tử đích' giữ nguyên từ tiếng Trung, không có nghĩa trong tiếng Việt.",
+      "suggestion": "Xem xét lại bản gốc hoặc dịch thoáng thoát nghĩa như 'giọt tím' hoặc 'điểm tím'."
+    },
+    "41": {
+      "issue": "Cụm từ 'thân tại bán không' lậm cấu trúc Hán Việt và 'ngược bay ra ngoài' dùng từ chưa tự nhiên.",
+      "suggestion": "Mạnh Kỳ đang lơ lửng giữa không trung, không thể xoay chuyển như ý như Cửu Thiên Lôi Thần, văng ngược ra sau, va vào lớp đất bùn ở bờ đối diện..."
+    },
+    "50": {
+      "issue": "Câu 'tên này phần lớn là hạng Ngoại Cảnh dùng thuốc cặn bã để đắp lên' dịch cứng và tối nghĩa so với nguyên tác chỉ cảnh giới giả tạo bằng đan dược.",
+      "suggestion": "Tên này tám phần là một kẻ dùng đan dược miễn cưỡng bước vào Ngoại Cảnh!"
+    },
+    "56": {
+      "issue": "Lỗi gõ sai chính tả 'tử thùy' và Hán Việt lộ liễu 'kim chương'.",
+      "suggestion": "Nhưng những người qua lại trong đó phần nhiều là kẻ có khí tức cường hãn, không thiếu kẻ đeo đai tía mặc áo vàng, đủ thấy danh bất hư truyền."
+    },
+    "63": {
+      "issue": "Lỗi gõ sai chính tả 'Bộc Đầu' (phải là Bổ Đầu như các câu khác).",
+      "suggestion": "Hơn nữa, sau khi trở thành Ngân Chương Bổ Đầu, mỗi tháng bổng lộc các khoản tổng lại cũng đáng giá chừng ba trăm Thiện Công..."
+    },
+    "64": {
+      "issue": "'ngươi hai ngày sau' và 'nghiêm trang sắc mặt' lậm cấu trúc ngữ pháp Trung Quốc.",
+      "suggestion": "“Việc thưởng phạt và thăng chức, hai ngày tới ngươi cứ bí mật đến xử lý, nhân tiện gặp Hoàng thượng và Tổng Bổ Đầu, bù đắp những thủ tục còn thiếu trước đó.” Tô Việt nhắc một câu, sắc mặt nghiêm nghị..."
+    },
+    "66": {
+      "issue": "Cụm 'Kẻ gan to dạ nhỏ' là mâu thuẫn từ ngữ (to dạ nhỏ), nguyên tác là 胆大包天 (to gan lớn mật).",
+      "suggestion": "Kẻ gan to bằng trời, coi thường pháp kỷ như vậy nhất định phải nghiêm trị, để răn kẻ khác!"
+    },
+    "69": {
+      "issue": "'lộ vẻ vô cùng khâm phục' sai ngữ cảnh (Tô Việt là trưởng bối khen ngợi Mạnh Kỳ, không phải khâm phục) và 'thị chức' sai chính tả.",
+      "suggestion": "Hắn lộ vẻ cực kỳ hài lòng, vỗ vai Mạnh Kỳ: “Bị Ngoại Cảnh nhắm vào rất nguy hiểm, ngươi vẫn nên chuyển về nhà ở đi, ít ra có trận pháp lẫn Ngoại Cảnh tọa trấn, phụ thân ngươi tuy lạnh nhạt với ngươi, nhưng thực ra rất quan tâm, không chỉ giúp ngươi che giấu thân phận, tránh tai ương, mà còn cầu xin Hoàng thượng để ngươi không cần về Thần Đô trình diện...”"
+    },
+    "71": {
+      "issue": "Nhân vật 苏子悦 trong bản dịch lúc thì dịch là Tô Tử Diệt, lúc lại nhầm lẫn tên khác, cần giữ thống nhất. Đồng thời 'từng quá khứ ở' dịch rất tối nghĩa.",
+      "suggestion": "Dưới sự hộ tống của Tô Việt, hắn trở về Tô phủ, vừa đến viện ngọn uyển mình từng ở trước kia, liền thấy Tô Tử Duyệt hưng phấn kích động chạy ra đón..."
+    },
+    "73": {
+      "issue": "Lẫn lộn tên nhân vật Tô Tử Viễn với Tô Tử Duyệt/Tô Tử Diệt.",
+      "suggestion": "Thật là lợi hại, quá lợi hại rồi! Tô Tử Duyệt mắt sáng rực lên, ngay sau đó ân cần hỏi: “Nhị huynh, huynh không bị thương chứ?”"
+    },
+    "75": {
+      "issue": "Lẫn lộn tên nhân vật Tô Tử Diệt.",
+      "suggestion": "“Vậy là tốt rồi.” Tô Tử Duyệt vỗ ngực, thở phào, rồi hơi lo lắng nói: “Nhị ca, ba anh em nhà Kha nghe nói ca giao thủ với Ngoại Cảnh, định ngày mai thách đấu ca đấy! Hừ, đúng là tiểu nhân thừa nước đục thả câu!”"
+    }
+  }
+}

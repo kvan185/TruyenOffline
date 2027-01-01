@@ -1,0 +1,49 @@
+{
+  "id": 518,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Dùng sai tên riêng quốc gia, 'Bô Mật' mâu thuẫn với các chương khác và từ điển ('播密' = Bô Mật đúng là một bản dịch, nhưng bên dưới dịch là 'Ba Mật', cần thống nhất 'Bô Mật' cho toàn bộ). Tại đoạn [38] lại dịch là 'Ba Mật Quốc Sư'. Đề nghị thống nhất Bô Mật Quốc Sư.",
+      "suggestion": "Đối mặt với quốc sư Bô Mật đang phẫn nộ..."
+    },
+    "18": {
+      "issue": "Lỗi dịch nghĩa từ '初衷' (sơ tâm/ban đầu), bản dịch dùng 'sơ ý' là sai nghĩa.",
+      "suggestion": "...vì sao phân thần mà ngươi dùng mọi cách đưa ra ngoài lại quên mất sơ tâm, quên đi mọi thứ liên quan đến Vô Ưu Cốc..."
+    },
+    "22": {
+      "issue": "Lỗi dịch tên nhân vật, 'Quốc Sư Ba Mật' không đồng nhất với 'Bô Mật quốc sư' ở câu [1], và 'Quốc Sư Ba Mật' cần viết đúng chuẩn tên riêng.",
+      "suggestion": "...hóa ra “Minh Hoàng” bên ngoài là lão quái vật quốc sư Bô Mật trong khoảnh khắc tỉnh táo hiếm hoi đã tạo ra phân thần..."
+    },
+    "32": {
+      "issue": "Lỗi dịch tên riêng '播密' (Bô Mật) thành 'Bát Mật', và '八九' (Bát Cửu) bị cắt mất chữ 'Huyền Công'.",
+      "suggestion": "Toàn bộ ý lạnh lẽo ẩm ướt của Bô Mật đảo ngược cuộn trào, từng linh hồn âm u tựa như xúc tu, bay về phía xung quanh lão giả, sát ý nồng đậm khiến cho Bát Cửu Huyền Công của Mạnh Kỳ gần như bị phá giải."
+    },
+    "38": {
+      "issue": "Lỗi dịch tên riêng '播密国师' thành 'Ba Mật Quốc Sư' (lại lệch với 'Bô Mật' ở đầu chương).",
+      "suggestion": "Vốn dĩ chút công kích này đối với quốc sư Bô Mật chẳng đáng kể..."
+    },
+    "53": {
+      "issue": "Dùng từ 'đặc biệt công pháp' mang cấu trúc Hán ngữ ngược.",
+      "suggestion": "công pháp đặc biệt"
+    },
+    "69": {
+      "issue": "Sai tên riêng hoặc dịch sai địa danh/nhân vật (Tụy Thanh Hà thay vì崔清河 - Thôi Thanh Hà).",
+      "suggestion": "Thôi Thanh Hà"
+    },
+    "72": {
+      "issue": "Cụm từ 'cẩu diên tàn thủy' bị sai chính tả/gõ lộn chữ (nguồn: cẩu diên tàn suy / cẩu thả sống qua ngày).",
+      "suggestion": "cẩu thả sống qua ngày"
+    },
+    "74": {
+      "issue": "Thiếu chữ 'Bát' trong Bát Mật quốc sư hoặc dịch thiếu tên quốc gia.",
+      "suggestion": "Bát Mật quốc sư"
+    },
+    "78": {
+      "issue": "Dịch nhầm '玄武佩' (Huyền Vũ bội) thành 'Hổ Báo bội'.",
+      "suggestion": "Huyền Vũ bội"
+    }
+  }
+}

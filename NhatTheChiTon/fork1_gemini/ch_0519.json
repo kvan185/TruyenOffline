@@ -1,0 +1,25 @@
+{
+  "id": 519,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 94,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "33": {
+      "issue": "Dịch cụm từ '有光棍气质' thành 'có khí chất của kẻ cô độc' là sai nghĩa. '光棍' ở đây chỉ tính cách ngang tàng, bất cần, dám làm dám chịu (kiểu đầu gấu/lưu manh nhưng theo nghĩa tích cực là cẩu thả, liều mạng).",
+      "suggestion": "Mạnh Kỳ vốn có tính cách liều lĩnh"
+    },
+    "39": {
+      "issue": "Dịch '老钟头' thành 'lão đầu' là thiếu từ '钟' (Chung).",
+      "suggestion": "từ chỗ lão Chung"
+    },
+    "80": {
+      "issue": "Dịch nhầm '七曜邪神' (Thất Diệu Tà Thần) thành 'Thất Diệu Xà Thần'.",
+      "suggestion": "Thất Diệu Tà Thần"
+    },
+    "93": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=80, vi=43)",
+      "suggestion": ""
+    }
+  }
+}

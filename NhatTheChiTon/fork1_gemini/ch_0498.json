@@ -1,0 +1,73 @@
+{
+  "id": 498,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 98,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "16": {
+      "issue": "Dịch sai từ 'chướng môn' thay vì 'trạc môn/tử huyệt/hiểm yếu', từ Hán Việt 'chướng môn' không chuẩn trong ngữ cảnh võ hiệp (罩门).",
+      "suggestion": "chuyên công tử huyệt!"
+    },
+    "20": {
+      "issue": "Câu văn tiếng Việt lủng củng, 'hóa thành nổ tung' và dấu chấm giữa chừng làm đứt đoạn ý.",
+      "suggestion": "Cửu Long chi lực của Mạnh Kỳ trong khoảnh khắc biến mất không còn dấu vết, sắc vàng nhạt lay lắt, khóe mắt rỉ máu, mà đại hải nguyên khí xung quanh hoàn toàn sụp đổ, không thể tiếp tục hấp thu lực lượng của nó nữa!"
+    },
+    "25": {
+      "issue": "Lỗi dịch tên nhân vật: 赵恒 là Triệu Hằng, không phải U Vương.",
+      "suggestion": "Triệu Hằng xin hãy nhanh chóng rời khỏi."
+    },
+    "26": {
+      "issue": "Câu dịch lủng củng, lậm cấu trúc Hán 'khí tức trên người Bạch Thất Cô là bậc trưởng bối gia tộc không cần nhắc'.",
+      "suggestion": "Bạch Thất Cô thì thôi không nhắc tới khí tức trên người do trưởng bối để lại, Nghiêm Xung lại là một vị gia chủ có giao hảo với Tấn Vương"
+    },
+    "27": {
+      "issue": "Lỗi dịch '司马石亲自附着气息' (Tư Mã Thạch tự mình phụ họa/đính kèm khí tức lên người). 'phụ trợ' hoặc 'lưu lại khí tức' chuẩn hơn 'phụ tùng/phụ thuộc'.",
+      "suggestion": "do Tổng Bổ Đầu Tư Mã Thạch trực tiếp lưu lại khí tức"
+    },
+    "31": {
+      "issue": "Giữ nguyên tiếng Trung chưa dịch các danh từ cảnh vật: 'Xích hà truy đuổi cô vũ, bạch vân bao phủ tiên thành, bích tuyết kết thành lê thụ, tinh hà lay lắt cửu thiên'. Nên dịch thuần Việt hoặc thuần phong cách võ hiệp.",
+      "suggestion": "Mây đỏ rượt đuổi én cô đơn, mây trắng bao phủ tiên thành, tuyết biếc hóa thành cây lê, sông sao rới từ chín tầng trời"
+    },
+    "39": {
+      "issue": "Cụm 'trầm lôi trầm hưởng' dịch cứng nhắc, lậm từ Hán Việt.",
+      "suggestion": "cùng tiếng sấm trầm đục."
+    },
+    "41": {
+      "issue": "Lỗi chính tả 'phàm thiên'",
+      "suggestion": "phần thiên"
+    },
+    "55": {
+      "issue": "Dùng từ 'quỷ sứ' không phù hợp với văn phong tiên hiệp, bối cảnh này là bị khóa hành động như con rối/khôi lỗi",
+      "suggestion": "khôi lỗi"
+    },
+    "64": {
+      "issue": "Từ 'chỏm' dùng sai trong ngữ cảnh đao kiếm (đầu nhọn của đao)",
+      "suggestion": "mũi đao"
+    },
+    "65": {
+      "issue": "Lạm dụng cấu trúc Hán Việt 'chưởng hữu'",
+      "suggestion": "hữu chưởng"
+    },
+    "66": {
+      "issue": "Lạm dụng cấu trúc Hán Việt 'kiếm tả'",
+      "suggestion": "tả kiếm"
+    },
+    "69": {
+      "issue": "Lạm dụng cấu trúc Hán Việt 'chưởng tả'",
+      "suggestion": "tả chưởng"
+    },
+    "79": {
+      "issue": "Cụm từ 'hộ thể cứng công' nghe lủng củng, thuần Việt gượng gạo",
+      "suggestion": "công phu hộ thể"
+    },
+    "82": {
+      "issue": "Cụm 'khí cơ tương tranh' dịch chưa chính xác nghĩa của '气机牵扯' (khí cơ lôi kéo/dắt dây lẫn nhau), và 'thăng trầm' không sát bằng 'dâng trào/không ngừng leo thang' cho '攀升'.",
+      "suggestion": "Cần chính là ngươi dốc hết sức lực, khí cơ dắt dây, khí thế không ngừng leo thang!"
+    },
+    "83": {
+      "issue": "Từ 'tinh thần' ở đây là sao trời (星辰), dịch thành tinh thần (spirit/mind) là sai nghĩa gốc.",
+      "suggestion": "Giữa hai mày nóng bỏng, sao trời bay về, đại địa rơi xuống, Hỗn Độn cùng Kim Ô đồng loạt quy thân!"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 526,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'Mộc Cung' chưa đồng nhất với nguyên tác và các đoạn sau (Mặc Cung).",
+      "suggestion": "Đổi 'Mộc Cung' thành 'Mặc Cung'."
+    },
+    "14": {
+      "issue": "Dùng từ 'Mộc Cung' chưa đồng nhất với nguyên tác và các đoạn sau (Mặc Cung).",
+      "suggestion": "Đổi 'Mộc Cung' thành 'Mặc Cung'."
+    },
+    "16": {
+      "issue": "Dùng từ 'Mộc Cung' chưa đồng nhất với nguyên tác và các đoạn sau (Mặc Cung).",
+      "suggestion": "Đổi 'Mộc Cung' thành 'Mặc Cung'."
+    },
+    "19": {
+      "issue": "Dùng từ 'Mộc Cung' chưa đồng nhất với nguyên tác và các đoạn sau (Mặc Cung).",
+      "suggestion": "Đổi 'Mộc Cung' thành 'Mặc Cung'."
+    },
+    "22": {
+      "issue": "Tên nhân vật 'Ouy Dương Chinh' bị gõ sai chính tả.",
+      "suggestion": "Sửa thành 'Ô Dương Chinh' cho thống nhất với câu [10] và [19]."
+    },
+    "29": {
+      "issue": "Tên nhân vật 'Ouy Dương Chinh' bị gõ sai chính tả.",
+      "suggestion": "Sửa thành 'Ô Dương Chinh'."
+    },
+    "31": {
+      "issue": "Tên nhân vật 'Ouy Dương Chinh' bị gõ sai chính tả.",
+      "suggestion": "Sửa thành 'Ô Dương Chinh'."
+    },
+    "39": {
+      "issue": "Tên nhân vật 'Ouy Dương Chinh' bị gõ sai chính tả.",
+      "suggestion": "Sửa thành 'Ô Dương Chinh'."
+    },
+    "41": {
+      "issue": "Dịch nhầm tên riêng '欧阳征' thành 'Oánh Dương Chinh' (lẽ ra phải là Âu Dương Chinh theo quy chuẩn).",
+      "suggestion": "Âu Dương Chinh"
+    },
+    "42": {
+      "issue": "Dịch nhầm tên riêng '欧阳征' thành 'Oánh Dương Chinh'.",
+      "suggestion": "Âu Dương Chinh"
+    },
+    "46": {
+      "issue": "Dịch nhầm tên riêng '欧阳征' thành 'Oánh Dương Chinh'.",
+      "suggestion": "Âu Dương Chinh"
+    },
+    "53": {
+      "issue": "Dịch nhầm tên riêng '欧阳征' thành 'Âu Dương Chinh' ở nửa đầu câu nhưng các câu trước lại dịch là Oánh Dương Chinh, cần đồng bộ. Tuy nhiên 'Âu Dương Chinh' mới là đúng.",
+      "suggestion": "Âu Dương Chinh"
+    },
+    "55": {
+      "issue": "Dịch nhầm tên riêng '欧阳征' thành 'Oánh Dương Chinh'.",
+      "suggestion": "Âu Dương Chinh"
+    },
+    "58": {
+      "issue": "Dịch nhầm tên riêng '欧阳征' thành 'Oánh Dương Chinh'.",
+      "suggestion": "Âu Dương Chinh"
+    },
+    "71": {
+      "issue": "Lỗi chính tả tên nhân vật '谢弦': dịch nhầm thành 'Tắc Huyền' (câu 55 dịch là Tạ Huyền, cần đồng nhất).",
+      "suggestion": "Tạ Huyền"
+    }
+  }
+}

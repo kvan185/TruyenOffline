@@ -1,0 +1,57 @@
+{
+  "id": 481,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Tên nhân vật 'Liễu Sấu Ngọc' bị dịch thành 'Liễu Thục Ngọc' ở các đoạn sau (câu 10, 21, 37, 38, 39).",
+      "suggestion": "Thống nhất dùng 'Liễu Sấu Ngọc'."
+    },
+    "10": {
+      "issue": "Tên 'Liễu Sấu Ngọc' bị lệch thành 'Liễu Thục Ngọc'.",
+      "suggestion": "Liễu Sấu Ngọc"
+    },
+    "21": {
+      "issue": "Tên 'Liễu Sấu Ngọc' bị lệch thành 'Liễu Thục Ngọc'.",
+      "suggestion": "Liễu Sấu Ngọc"
+    },
+    "22": {
+      "issue": "Tên 'Kha Trường Cát' bị lẫn thành 'Kha Trường Kì' hoặc ngược lại (câu 4, 9, 13, 17, 22, 23). Cần thống nhất.",
+      "suggestion": "Kha Trường Cát"
+    },
+    "37": {
+      "issue": "Cụm 'thục âm thành kích' lạm dụng từ Hán Việt cứng nhắc.",
+      "suggestion": "thu âm thành thứ / gom âm thành châm"
+    },
+    "50": {
+      "issue": "Lỗi dịch tên cảnh giới: Cửu Khố",
+      "suggestion": "Cửu Khiếu"
+    },
+    "51": {
+      "issue": "Lỗi dịch thuật ngữ: pháp môn tống lực",
+      "suggestion": "pháp môn tá lực (hoặc mượn lực)"
+    },
+    "58": {
+      "issue": "Lỗi dịch thứ tự từ: Võ đạo chí ý",
+      "suggestion": "Ý chí võ đạo"
+    },
+    "60": {
+      "issue": "Lỗi dịch thuật ngữ: khí thế ngút trời không phù hợp ngữ cảnh cao lớn",
+      "suggestion": "có phong thái đường đường chính chính, đỉnh thiên lập địa"
+    },
+    "76": {
+      "issue": "Lỗi dịch đảo ngược kết quả: Kha Trường Tịch thắng Mạnh Kỳ (sai nguyên tác)",
+      "suggestion": "cuối cùng Mạnh Kỳ thắng suýt soát nửa chiêu."
+    },
+    "85": {
+      "issue": "Dùng lẫn lộn đại từ 'tại hạ' và 'ta' cho cùng một nhân vật nữ (Liễu Thục Ngọc).",
+      "suggestion": "Không dám giấu thế huynh, tiểu nữ có một vị khuê trung hảo hữu, năm tháng du lịch giang hồ, nhất mực tôn sùng thế huynh, thường xuyên nhắc đến trong thư gửi cho ta."
+    },
+    "86": {
+      "issue": "Dùng từ 'sủng ái' không phù hợp ngữ cảnh nữ tử hâm mộ nam tử.",
+      "suggestion": "Không biết là vị cô nương nào lại ưu ái đến vậy?"
+    }
+  }
+}

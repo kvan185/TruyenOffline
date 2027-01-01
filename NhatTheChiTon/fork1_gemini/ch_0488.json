@@ -1,0 +1,61 @@
+{
+  "id": 488,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "2": {
+      "issue": "Từ 'mẫu đơn' dịch sai từ '芙蓉' (phù dung / sen)",
+      "suggestion": "Sửa 'hoa mẫu đơn' thành 'hoa phù dung' hoặc 'hoa sen'."
+    },
+    "3": {
+      "issue": "Cụm 'vật dụng biến hình' chưa mượt và Hán Việt",
+      "suggestion": "Nên dịch là 'đồ hóa trang' hoặc 'vật dụng dễ dung'."
+    },
+    "24": {
+      "issue": "Từ 'xui động' bị lỗi chính tả",
+      "suggestion": "Sửa 'xui động' thành 'thôi động'."
+    },
+    "35": {
+      "issue": "Từ 'hạn' dịch thành 'hổi' hoặc lỗi đánh máy 'hạt/đổi'",
+      "suggestion": "Sửa 'hạn' thành 'trả'."
+    },
+    "43": {
+      "issue": "Dịch sai chữ 符篆 (phù triện/bùa chú) thành 'phù tráp'.; Dịch sai chữ 神捕 (thần bộ/bổ快 đầu não) thành 'Thần Bộc'.",
+      "suggestion": "Đổi 'Thần Bộc' thành 'Thần Bổ'."
+    },
+    "51": {
+      "issue": "Dịch sai chữ 神捕 thành 'Thần Bộc'.",
+      "suggestion": "Đổi 'Thần Bộc' thành 'Thần Bổ'."
+    },
+    "52": {
+      "issue": "Dịch sai chữ 捕头 (bổ đầu) thành 'Bộc Đầu', và 神捕 thành 'Thần Bộc'.",
+      "suggestion": "Đổi thành 'Bổ Đầu' và 'Thần Bổ'."
+    },
+    "55": {
+      "issue": "Dịch sai chữ 仙迹扣 (Tiên Tích Khấu - trâm cài/khuy áo của Tiên Tích) thành 'Tiên Tích Khúc'.",
+      "suggestion": "Đổi 'Tiên Tích Khúc' thành 'Tiên Tích Khấu'."
+    },
+    "56": {
+      "issue": "Dịch sai 符篆 thành 'phù tráp'.",
+      "suggestion": "Đổi 'phù tráp' thành 'bùa chú'."
+    },
+    "58": {
+      "issue": "Dịch sai chữ 神捕 thành 'Thần Bộc'.",
+      "suggestion": "Đổi 'Thần Bộc' thành 'Thần Bổ'."
+    },
+    "60": {
+      "issue": "Dịch sai chữ 神捕 thành 'Thần Bộc'.",
+      "suggestion": "Đổi 'Thần Bộc' thành 'Thần Bổ'."
+    },
+    "66": {
+      "issue": "Dịch sai chữ 神捕 thành 'Thần Bộc'.",
+      "suggestion": "Đổi 'Thần Bộc' thành 'Thần Bổ'."
+    },
+    "80": {
+      "issue": "Từ 'cô tiểu thư' chưa chuẩn xác bằng 'cô bé' hoặc 'tiểu cô nương' khi đối chiếu với '小姑娘' trong ngữ cảnh võ hiệp tiên hiệp.",
+      "suggestion": "Cảm ứng được tiểu cô nương này, sắc mặt Liễu Thục Ngọc biến đổi liên hồi, ban đầu tái mét, tiếp đó chuyển sang đen kịt, rồi lại đỏ bừng lên."
+    }
+  }
+}

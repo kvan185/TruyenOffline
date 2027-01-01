@@ -1,0 +1,53 @@
+{
+  "id": 512,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Thiên Ladder là từ pha tạp tiếng Anh không cần thiết.",
+      "suggestion": "Thiên thê"
+    },
+    "13": {
+      "issue": "Dùng từ 'địa hỏa âm u' nhưng đoạn trước dịch là 'địa hỏa'",
+      "suggestion": "lửa ngầm âm u"
+    },
+    "20": {
+      "issue": "Bản đồ ghi nhận là Bố Mật nhưng dịch thành Phổ Mật",
+      "suggestion": "Bố Mật"
+    },
+    "21": {
+      "issue": "Tên nhân vật bị đổi thành Túc Mệnh Dạ Xa",
+      "suggestion": "Sói Mệnh Dạ Xoa"
+    },
+    "22": {
+      "issue": "Bản đồ Phổ Mật lặp lại lỗi tên địa danh",
+      "suggestion": "Bố Mật"
+    },
+    "24": {
+      "issue": "Túc Mệnh Dạ Xa",
+      "suggestion": "Sói Mệnh Dạ Xoa"
+    },
+    "26": {
+      "issue": "Túc Mệnh Dạ Xa",
+      "suggestion": "Sói Mệnh Dạ Xoa"
+    },
+    "30": {
+      "issue": "Túc Mệnh Dạ Xa",
+      "suggestion": "Sói Mệnh Dạ Xoa"
+    },
+    "39": {
+      "issue": "Quốc gia Phổ Mật sai tên địa danh",
+      "suggestion": "Bố Mật"
+    },
+    "44": {
+      "issue": "Tên nhân vật không thống nhất (Túc Mệnh Dạ Xa ở đây, nhưng ở câu 65, 69, 71, 74, 76 lại dịch là Xích Mệnh Dạ Xoa).",
+      "suggestion": "Đổi thành Xích Mệnh Dạ Xoa cho đồng nhất với các câu sau."
+    },
+    "60": {
+      "issue": "Dịch đảo ngược trật tự cấu trúc Hán Việt '元神' (Nguyên thần).",
+      "suggestion": "Nguyên thần Mạnh Kỳ chấn động"
+    }
+  }
+}

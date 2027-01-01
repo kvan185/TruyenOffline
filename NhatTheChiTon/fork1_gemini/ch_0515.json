@@ -1,0 +1,97 @@
+{
+  "id": 515,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "6": {
+      "issue": "Bô Mật lặp từ hoặc sai tên địa danh/phiên âm",
+      "suggestion": "Kiểm tra lại Bô Mật/Bố Mật, đoạn sau dịch là Bí Mật."
+    },
+    "16": {
+      "issue": "Lỗi ngắt câu và dịch cứng cấu trúc",
+      "suggestion": "Nối lại câu cho mượt: 'Nếu không phải Thần Đô Đại Trận khiến Đẩu Mẫu không dám câu kết thiên địa pháp lý, điều khiển tự nhiên vĩ lực, thì với trận pháp do Cố Tiểu Tang và mấy tên Ngoại Cảnh kia kết thành, làm sao chặn nổi Đẩu Mẫu!'"
+    },
+    "24": {
+      "issue": "Dùng sai tên nhân vật (Tặc Mệnh Dạ Xoa thay vì Túc Mệnh Dạ Xoa)",
+      "suggestion": "Túc Mệnh Dạ Xoa"
+    },
+    "25": {
+      "issue": "Dùng sai tên nhân vật (Tặc Mệnh Dạ Xoa thay vì Túc Mệnh Dạ Xoa) và lỗi Hán Việt 'cang thương'",
+      "suggestion": "Túc Mệnh Dạ Xoa... tang thương"
+    },
+    "30": {
+      "issue": "Lỗi dịch cụm '清水出芙蓉般的脸庞' (thanh thủy xuất phù dung)",
+      "suggestion": "gương mặt thanh tú như hoa sen mới nở từ mặt nước"
+    },
+    "31": {
+      "issue": "Lỗi dịch tên địa danh/vùng đất (Bí Mật Thanh Lý môn hộ)",
+      "suggestion": "vào Bô Mật thanh lý môn hộ"
+    },
+    "35": {
+      "issue": "Lỗi dịch '高髻' (búi tóc cao) và cấu trúc câu",
+      "suggestion": "tóc bạc búi cao, mặt đầy nếp nhăn"
+    },
+    "42": {
+      "issue": "Dùng từ 'lão đầu' không mượt khi đi liền với tên riêng hoặc ngữ cảnh cố định, gốc là '老钟头' (lão Chung đầu).",
+      "suggestion": "trước mặt lão Chung đầu"
+    },
+    "44": {
+      "issue": "Dùng từ 'lão đầu' ở đây chưa chuẩn xác.",
+      "suggestion": "trước mặt lão Chung đầu"
+    },
+    "46": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "bên cạnh lão Chung đầu"
+    },
+    "47": {
+      "issue": "Dịch thiếu hoặc cứng đoạn kết.",
+      "suggestion": "Đấu Mẫu chậm rãi kích thích nguyên thần, dẫn động Thiên Ma Công tự nhiên vận chuyển phản kích, trong tâm hồ Mạnh Kỳ từng đạo hắc tuyến nổi lên, xâu chuỗi kinh mạch và khiếu huyệt, hiển hóa ra vô vàn biến hóa."
+    },
+    "48": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "Nhục thân lão Chung đầu ẩn hiện kim quang"
+    },
+    "52": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "biến thành lão Chung đầu"
+    },
+    "53": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "nhìn về phía lão Chung đầu"
+    },
+    "55": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "để lão Chung đầu có thể nói chuyện"
+    },
+    "57": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "Sắc mặt lão Chung đầu u ám"
+    },
+    "61": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật, thêm nữa gốc là '将他吞噬' (thôn phệ hắn).",
+      "suggestion": "Trong thân thể lão Chung đầu bùng lên ngọn lửa âm hắc, trong chớp mắt đã nuốt chửng hắn."
+    },
+    "66": {
+      "issue": "Dùng 'lão đầu' thay vì tên nhân vật.",
+      "suggestion": "hủy hoại nhục thân lão Chung đầu"
+    },
+    "69": {
+      "issue": "Dịch thiếu tên nhân vật '老钟头'.",
+      "suggestion": "“Lão Chung đầu vốn là đệ tử phản tông..."
+    },
+    "75": {
+      "issue": "Lỗi gõ sai chính tả 'xui phát'.",
+      "suggestion": "không cần toàn lực thôi phát huyền công đã chặn được chúng."
+    },
+    "84": {
+      "issue": "Cụm 'cùng hai người' là cấu trúc Hán Việt, không tự nhiên trong ngữ cảnh này.",
+      "suggestion": "hoàn toàn không để ý tới hai người Mạnh Kỳ"
+    },
+    "86": {
+      "issue": "Từ 'Phập' không phù hợp để tả tiếng đá cuội va vào mặt đất; 'va chạm mặt đất' lậm văn phong Trung.",
+      "suggestion": "Cạch, hòn đá nhỏ va vào mặt đất"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 503,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi Hán Việt và chính tả: 'lại lập địa hỏa phong thủ' và 'bảo hộ thương, hoặc khởi tranh Chu'.",
+      "suggestion": "Sửa thành 'lại lập địa hỏa phong thủy' và 'hoặc hộ tống thương nhân, hoặc giúp nhà Chu hưng thịnh'."
+    },
+    "3": {
+      "issue": "Sai nghĩa: 'Túc áo đã đại khái thuật lại...' do dịch nhầm từ '袖 (tú/tay áo) 将封神之事大概道来...'.",
+      "suggestion": "Sửa thành 'Lục Đạo Luân Hồi Chi Chủ phất tay áo đại khái thuật lại chuyện Phong Thần...'"
+    },
+    "14": {
+      "issue": "Lỗi dùng từ Hán Việt: 'truyền thuyết nói đạo hạnh còn ở trước Phật Tổ.' (域道 là lỗi gõ phì của 语道 hoặc 传道/大道).",
+      "suggestion": "Sửa thành 'truyền thuyết nói đạo pháp còn xuất hiện trước cả Phật Tổ.'"
+    },
+    "28": {
+      "issue": "Lỗi đánh máy tên nhân vật: 'Triệu Điển nhẹ thở dài' (趙恒 ở bản gốc).",
+      "suggestion": "Sửa thành 'Triệu Hằng nhẹ thở dài'."
+    },
+    "29": {
+      "issue": "Lỗi ngữ pháp và cấu trúc: 'c可是从此处在各大世家严密监视之中...'",
+      "suggestion": "Sửa thành 'nhưng từ khi ở dưới sự giám sát chặt chẽ của các đại thế gia...'"
+    },
+    "30": {
+      "issue": "Lỗi chính tả: 'lại không ngại hy sinh, việc lớn hơn là...' ('吝丧' là lỗi OCR của '吝啬' - keo kiệt/tiếc nuối).",
+      "suggestion": "Sửa thành 'hắn cũng sẽ không tiếc nuối, đại bỉt sau lại đổi một món giống hệt từ Lục Đạo.'"
+    },
+    "31": {
+      "issue": "Lỗi dịch thuật văn phong võ hiệp: 'Chim Vàng và đá Thần Mặt Trời như thiên tài địa bảo, hoặc thẳng nuốt hô hấp lửa chân nhật...'",
+      "suggestion": "Sửa thành 'lông Kim Ô và Thái Dương Thần Thạch cùng các thiên tài địa bảo khác, hoặc trực tiếp thôn thổ thái dương chân hỏa...'"
+    },
+    "33": {
+      "issue": "Lỗi chính tả: 'Nguyễn Ngọc Thư khẽ nhíu mày' ('轻餐' là lỗi gõ phì của '轻蹙').",
+      "suggestion": "Sửa thành 'Nguyễn Ngọc Thư khẽ nhíu mày'."
+    },
+    "40": {
+      "issue": "Dịch sai cụm '材料秤' (cân vật liệu/dụng cụ cân) thành 'đá bóng rồng', sai nghĩa hoàn toàn.",
+      "suggestion": "Sửa thành 'một sợi hương khí vạn gia đèn lửa và một viên long ảnh thạch.'"
+    },
+    "42": {
+      "issue": "Dịch cụm '（巾品）' (thực chất là '中品' bị lỗi font hoặc quét OCR nhầm) thành 'cấp chi'; 'tầm bảo' hoặc từ ngữ đoạn này lủng củng.",
+      "suggestion": "Sửa thành “Ngư Long Kiếm, bảo binh (trung phẩm), do hạ phẩm bảo binh thăng hoa mà thành..."
+    },
+    "48": {
+      "issue": "Lỗi Hán Việt và lậm cấu trúc: 'nhất bộ nhất cái chân dấu' (一步一个脚印 - một bước một dấu chân).",
+      "suggestion": "Sửa thành '...đi từng bước vững chắc.'"
+    },
+    "52": {
+      "issue": "Dịch sai '寒蛹鳞片' (vảy hàn dũng/nhộng lạnh) thành 'Hàn Đồng niên thiếu', và '辅助材秤' thành 'vật liệu phụ trợ khác' (có thể chấp nhận nhưng '材秤' là sai chính tả tiếng Trung của 材称/材料).",
+      "suggestion": "Sửa thành '...một chiếc vảy nhộng lạnh non cùng các nguyên liệu phụ trợ khác...'"
+    },
+    "54": {
+      "issue": "Dịch sai '寒螭' (Hàn Li) thành 'Hàn Xì'; '寒蛹精气' (tinh khí hàn dũng) thành 'tinh khí bào băng'; '中剑者血脉冻结' (người bị kiếm chém trúng đông cứng huyết mạch) thành 'người cầm trung kiếm máu tộc đông lạnh'.",
+      "suggestion": "Sửa lại tên vật phẩm là Hàn Li, và dịch chuẩn đoạn miêu tả: '...tinh khí nhộng lạnh làm chủ, luyện vào vảy Hàn Li non... người bị kiếm chém trúng huyết mạch đông lạnh...'"
+    },
+    "56": {
+      "issue": "Lỗi chính tả 'Tân phổ' (Đàn ph谱 - 琴谱).",
+      "suggestion": "Sửa thành 'Cầm phổ của ta...'"
+    },
+    "57": {
+      "issue": "Lỗi chính tả 'tân tâm thiên sinh' (琴心天生 - cầm tâm thiên sinh).",
+      "suggestion": "Sửa thành 'Nàng cầm tâm thiên sinh...'"
+    }
+  }
+}

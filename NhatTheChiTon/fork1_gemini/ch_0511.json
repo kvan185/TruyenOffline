@@ -1,0 +1,73 @@
+{
+  "id": 511,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm '本座' (bổn tọa) thành 'Bệ hạ'.",
+      "suggestion": "Đổi 'Bệ hạ' thành 'Bổn tọa'."
+    },
+    "10": {
+      "issue": "Lỗi cẩu thả, sót ký tự rác '长风文学' trong bản convert gốc.",
+      "suggestion": "Xóa các ký tự rác, chỉ giữ lại nghĩa tiếng Việt."
+    },
+    "17": {
+      "issue": "Cụm 'Tìm kiếm cái gì...' ngắt câu bị cụt.",
+      "suggestion": "Sửa thành: 'Điều bọn họ tìm kiếm có phải là cửa vào Vô Ưu Cốc…'"
+    },
+    "18": {
+      "issue": "Lỗi ngắt câu giữa chừng ('cùng lúc.摸清楚').",
+      "suggestion": "Sửa thành: '...trong lúc hoàn thành nhiệm vụ khảo hạch, dò xét rõ ràng chuyện Vô Ưu Cốc...'"
+    },
+    "30": {
+      "issue": "Dùng từ 'thương sắt' cho '钢叉' (cương xoa/đinh ba thép) là chưa chính xác.",
+      "suggestion": "Đổi 'thương sắt' thành 'đinh ba' hoặc 'cương xoa'."
+    },
+    "38": {
+      "issue": "Dùng sai tên riêng 'Bô Mật'.",
+      "suggestion": "Sửa lại thành 'Bố Mật'."
+    },
+    "43": {
+      "issue": "Dùng từ 'các hạ' không phù hợp khi tự thoại đa số đối tượng hoặc chuyển ngôi xưng.",
+      "suggestion": "tặng cho các ngươi một trận đại phú quý!"
+    },
+    "60": {
+      "issue": "Lỗi chính tả tên nhân vật: 'Tước Mệnh Dạ Xa' không khớp với các câu trước.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "64": {
+      "issue": "Lỗi chính tả tên nhân vật.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "65": {
+      "issue": "Dịch sai nghĩa cụm '平白丢掉线索': 'bình không đánh mất manh mối' là câu vô nghĩa.; Lỗi chính tả tên nhân vật.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "67": {
+      "issue": "Lỗi chính tả tên nhân vật.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "69": {
+      "issue": "Lỗi chính tả tên nhân vật.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "74": {
+      "issue": "Dịch '脸色是如何精彩' thành 'sẽ bi kịch thế nào' là chệch nghĩa biểu đạt sắc thái khuôn mặt.",
+      "suggestion": "sẽ đặc sắc thế nào"
+    },
+    "76": {
+      "issue": "Lỗi chính tả tên nhân vật.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "78": {
+      "issue": "Lỗi chính tả tên nhân vật.",
+      "suggestion": "Túc Mệnh Dạ Xa"
+    },
+    "79": {
+      "issue": "Dùng từ 'niệm trủy' là sai chính tả.",
+      "suggestion": "niệm châu"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 492,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "33": {
+      "issue": "Lỗi chính tả Hán Việt: 'bỉnh ảnh' sai thành 'bọt ảnh' trong kinh Kim Cương (泡影).",
+      "suggestion": "như mộng huyễn phao ảnh"
+    },
+    "44": {
+      "issue": "Dịch ẩu, sót nhiều cụm Hán Việt chưa chuyển ngữ thành văn.",
+      "suggestion": "Huyền Chân thấp giọng niệm Phật hiệu, từ tốn nói: “Thế nhân đều có thiền ý, chỉ vì bị các tướng mê hoặc, khó thấy Như Lai. Phật môn chúng ta vốn không cưỡng ép chúng sinh quy y, chỉ nguyện cùng các vị cùng khám phá con đường thoát khỏi khổ hải, cập bến bỉ ngạn.”"
+    },
+    "45": {
+      "issue": "Lỗi ngữ pháp 'Thái Tử phi', sai nghĩa.",
+      "suggestion": "Tất cả mọi người đều khẽ nhíu mày, đây là đang nói con đường của Thái tử chẳng phải là bài xích dị kỷ sao?"
+    },
+    "46": {
+      "issue": "Giữ nguyên cụm Hán Việt khó hiểu 'môn phái với thế gia chi tranh', 'chi nhân', 'bất động thanh sắc'.",
+      "suggestion": "Nhưng tranh chấp giữa môn phái và thế gia, nào phải một lời là có thể xóa bỏ? Người của các đại đỉnh tiêm thế gia thu hồi ánh mắt, sắc mặt không đổi."
+    },
+    "47": {
+      "issue": "Lỗi 'nhúng cát vào', 'đại trương kỳ như vậy'.",
+      "suggestion": "Tuy rằng nhiều năm qua, môn phái vẫn luôn muốn nhúng tay vào triều đình, nhưng làm lớn chuyện đến mức này thì đây là lần đầu tiên, thế nên bọn họ đều vô cùng cảnh giác, gạch bỏ Thái tử khỏi danh sách trong lòng."
+    },
+    "49": {
+      "issue": "Lỗi lậm cấu trúc Hán 'suy vi chi tranh cũng'.",
+      "suggestion": "Còn bây giờ á, hừ, chẳng qua chỉ là giãy chết mà thôi!"
+    },
+    "50": {
+      "issue": "Lỗi dịch sai tên, chữ Hán '步会' (thực tế là 走向/步向) dịch thành 'bước hội'.",
+      "suggestion": "Sau khi Huyền Chân bước về phía đài cao nơi Thái tử đang ngồi, những kẻ muốn xuống sân càng lúc càng ít."
+    },
+    "51": {
+      "issue": "Lỗi dịch pinyin/Hán Việt thô 'lang tiếu', 'linh không đạp bộ', 'lạc nhập trường trung'.",
+      "suggestion": "Đột nhiên, có kẻ cười lớn một tiếng, đạp không bước đi, rơi vào giữa sân, chính là “Tử Cực Kiếm” Thôi Xích."
+    },
+    "53": {
+      "issue": "Giữ nguyên tiếng Trung/Hán Việt bừa bãi toàn bộ câu.",
+      "suggestion": "Tiếng tiêu từ từ tỏa ra, hòa vào dòng nước, hòa vào núi rừng, trầm đục nghẹn ngào, cô tịch mịt mờ, phía trước tựa hải trào cuồn cuộn, sóng nước chập chùng. Bản thân đứng ở đầu thuyền, mặc sức trôi theo dòng nước."
+    },
+    "54": {
+      "issue": "Lỗi dịch 'tán phát nộn chu'.",
+      "suggestion": "Đập vào mắt là một màu trời nước một chớp, không có bờ bến. Giữa đất trời mông mông rộng lớn, chỉ còn lại một mình hắn cô độc, xõa tóc chèo thuyền."
+    },
+    "55": {
+      "issue": "Lỗi 'Dự lượng phùng bái'.",
+      "suggestion": "Tiếng tiêu ngày càng nhỏ dần, đại hải chìm vào tịch mịch, rồi lại dồn nén sự cuồn cuộn trào dâng."
+    },
+    "56": {
+      "issue": "Lỗi cấu trúc Hán 'giai thị hoàn mỹ', 'kỳ hoài'.",
+      "suggestion": "Ý cảnh, vận vị, giai điệu đều hoàn mỹ, khiến không ít người sinh lòng cảm khái."
+    },
+    "58": {
+      "issue": "Lỗi cấu trúc Hán 'lảo rao trung tâm', 'tấn nhập chủng ý cảnh', 'giai thị bất ngôn'.",
+      "suggestion": "Dư âm văng vẳng, vương vấn trong lòng, mọi người chìm đắm vào ý cảnh ấy, nhất thời đều lặng thinh."
+    },
+    "59": {
+      "issue": "Lỗi dịch 'tán phát nộn biên chu'.",
+      "suggestion": "“Minh triều xõa tóc chèo thuyền nhỏ, trọn vẹn được cái vị trí vận xa của tiếng tiêu…” Vương Tái cảm thán một tiếng, “Chỉ bàn về tài nghệ thuần túy, Thôi huynh vượt hơn Huyền Chân Thiền Sư và Nghiêm huynh, còn ý cảnh thì khó phân cao thấp.”"
+    },
+    "61": {
+      "issue": "Lỗi dịch 'đệ tử này'.",
+      "suggestion": "Mệnh Kỳ vừa định phụ họa, bỗng trong lòng khẽ động, mỉm cười nói: “Nếu không giới hạn ở cầm kỳ thư họa, tiểu đệ ngược lại muốn thử một lần.”"
+    },
+    "65": {
+      "issue": "Lỗi dịch nhầm 'Tể Tịch' thay vì 'Thôi Xích' (崔辙).",
+      "suggestion": "Hoàng đế phẩm bình xong, Thôi Xích trở về chỗ ngồi, khi mọi người đều đang hướng ánh mắt về phía Nguyễn Ngọc Thư, bỗng thấy một người lướt vào giữa sân..."
+    },
+    "71": {
+      "issue": "Lỗi ngắt câu cụt lủn 'điêu khắc'.",
+      "suggestion": "Học ta thì sống, giống ta thì chết… Mạnh Kỳ thầm niệm câu này, tâm thần tĩnh lặng, phẳng lặng như mặt hồ, tay đao ngón kiếm không nhanh không chậm bắt đầu điêu khắc."
+    },
+    "74": {
+      "issue": "Lỗi lặp từ và cứng nhắc 'sự điêu khắc đi sâu'.",
+      "suggestion": "Nhưng theo nhát dao điêu khắc của Mạnh Kỳ, bọn họ dần cảm thấy có điều bất thường, ánh mắt dường như cứ di chuyển theo đôi tay hắn. Hắn quá đỗi tập trung, quá đỗi thành kính, khiến cho chính họ cũng vô thức trở nên tập trung và thành kính theo."
+    },
+    "82": {
+      "issue": "Dịch '有所报' thành 'có báo ứng' mang sắc thái tiêu cực trong tiếng Việt, không phù hợp với ngữ cảnh cầu đạo tích cực.",
+      "suggestion": "Thay 'có báo ứng' thành 'có đền đáp' hoặc 'có thu hoạch'."
+    },
+    "83": {
+      "issue": "Dịch '完美半步' thành 'hoàn mỹ bán bộ' bị lậm cấu trúc Hán Việt ngược thứ tự (bán bộ hoàn mỹ).",
+      "suggestion": "Sửa thành 'bán bộ hoàn mỹ'."
+    }
+  }
+}

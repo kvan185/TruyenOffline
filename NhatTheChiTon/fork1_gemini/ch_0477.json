@@ -1,0 +1,49 @@
+{
+  "id": 477,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "19": {
+      "issue": "Câu văn tiếng Việt bị ngắt quãng giữa chừng bởi dấu chấm, làm đứt gãy mạch văn.",
+      "suggestion": "Nhìn hai chữ Đường Thị trên bia mộ, Mạnh Kỳ thở dài một tiếng, thu liễm tâm thần, trang trọng bái tế thân mẫu nơi nhục thân, nhờ vào dư ân của bà mà hắn mới lọt vào mắt xanh của sư phụ, nếu không sớm đã vì không có người chỉ dạy trong thực tế, võ công tiến triển chậm chạp, mà bỏ mạng trong nhiệm vụ luân hồi rồi."
+    },
+    "20": {
+      "issue": "Thiếu dấu ngoặc kép mở đầu câu thoại của nhân vật.",
+      "suggestion": "\"Nay huyết mạch của ngươi đã tu luyện thành công, danh vang thiên hạ, ngươi có thể mỉm cười nơi chín suối rồi...\" Trong những cái lạy liên tiếp, áo xanh của Mạnh Kỳ khẽ động, tâm cảnh trầm lắng."
+    },
+    "28": {
+      "issue": "Dùng dấu ngoặc kép lửng không đồng nhất với phong cách văn bản.",
+      "suggestion": "\"Thân hoài ẩn tật, hữu thời điên cuồng...\" Nhìn bóng lưng Tô Tử Hoa, Mạnh Kỳ khẽ nhíu mày suy nghĩ."
+    },
+    "46": {
+      "issue": "Dịch cụm '纸醉金迷' thành 'giấy say rượu mê' là sai nghĩa và lậm QT.",
+      "suggestion": "trác táng say sưa"
+    },
+    "56": {
+      "issue": "Từ 'Thần Bộc' là dịch sai từ '神捕' (Thần Bộ).",
+      "suggestion": "Thần Bộ"
+    },
+    "57": {
+      "issue": "Dùng lại từ 'Thần Bộc' thay vì 'Thần Bộ'.",
+      "suggestion": "Thần Bộ"
+    },
+    "62": {
+      "issue": "Tên riêng '苏子悦' bị dịch sai thành Tô Tử Diệt.",
+      "suggestion": "Tô Tử Duyệt"
+    },
+    "78": {
+      "issue": "Họ '阮' (Nguyễn) bị dịch nhầm thành 'Nhuyễn', và lọt chữ 'a' cuối câu.",
+      "suggestion": "Vương thị Chu Quận và Nguyễn thị Lang Nha đối với hắn xem ra rất coi trọng..."
+    },
+    "80": {
+      "issue": "Dịch sai cụm '入赘' (ở rể, nhập tế) thành 'nạp thê' (nạp vợ).",
+      "suggestion": "Hắn thân gia thanh bạch, tiềm lực cực mạnh, nếu là ở rể hay trở thành khách khanh, gia tộc nào lại không thích?"
+    },
+    "81": {
+      "issue": "Dịch '小吃货' (tiểu tham ăn/đứa bé ham ăn) thành 'Tiểu thực vật' là sai nghĩa và cứng nhắc.",
+      "suggestion": "Đứa nhỏ tham ăn này đang làm gì thế..."
+    }
+  }
+}

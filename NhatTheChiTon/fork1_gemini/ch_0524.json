@@ -1,0 +1,57 @@
+{
+  "id": 524,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Dịch nhầm '阐教' (闡教 - Xiển Giáo) thành 'Phàm Giáo' và '截教' (截教 - Tiệt Giáo) thành 'Cắt Giáo'.",
+      "suggestion": "Sửa thành: Xiển Giáo và Tiệt Giáo."
+    },
+    "21": {
+      "issue": "Dịch sai tên nhân vật '瞿九娘' (Quừ Cửu Nương) thành 'Khúc Cửu Nương'.",
+      "suggestion": "Sửa thành: Quách Cửu Nương."
+    },
+    "23": {
+      "issue": "Dịch sai tên nhân vật '瞿九娘' (Quừ Cửu Nương) thành 'Khúc Cửu Nương'.",
+      "suggestion": "Sửa thành: Quách Cửu Nương."
+    },
+    "35": {
+      "issue": "Từ '天气' trong '天气对应元气' bị dịch sót/nhầm thành 'thời tiết/thiên khí', thực chất là thiên địa chi khí.",
+      "suggestion": "Sửa thành: nguyên khí thiên địa tương ứng."
+    },
+    "44": {
+      "issue": "Câu văn hơi lủng củng và dùng từ 'bảo' không hợp với văn phong kiếm hiệp trang trọng.",
+      "suggestion": "Trước kia ngươi đổi lấy thời gian lưu lại gần một năm, lại thêm ba tháng bế quan. Cộng với nhiệm vụ đơn độc, dù không có phong thái một năm một trọng thiên như Tô sư bá, thì cũng nên ngưng luyện xong một nửa khiếu huyệt, bước vào tầng thứ hai rồi. Suy luận thật đơn giản!"
+    },
+    "45": {
+      "issue": "Cụm 'thần sắc huy hoàng' nghe không thuận tai trong ngữ cảnh tiên hiệp, '容光焕发' nghĩa là sắc mặt hồng hào, rạng rỡ.",
+      "suggestion": "Ta cũng đoán thử, sắc mặt ngươi hồng hào rạng rỡ, thu hoạch dường như không ít, hơn nữa thong thả điềm tĩnh, nửa câu không nhắc đến chuyện Vô Ưu Cốc, chẳng lẽ đã hoàn thành rồi?"
+    },
+    "47": {
+      "issue": "Từ 'ngâm nga' không chính xác cho '微笑吟吟道' (mỉm cười nói cười doanh doanh / mỉm cười nói).",
+      "suggestion": "“Được.” Giang Chỉ Vi mỉm cười đáp, không chút do dự hay nghi ngờ."
+    },
+    "48": {
+      "issue": "'Liên phiến mà đi' là dịch thô từ '连翩而行' (cùng sóng bước đi / nối đuôi nhau mà đi).",
+      "suggestion": "Hai người sóng vai cùng đi, xuyên qua phong sa, hướng về phía Ngư Hải."
+    },
+    "50": {
+      "issue": "'Chưa mấy ngày' và 'cái sân' nghe kém tự nhiên; '广陵街' là Quảng Lăng Nhai/Phố chứ không phải Kiều.",
+      "suggestion": "Tốc độ bay cực nhanh, chẳng mấy chốc, hai người đã đến Ngư Hải “Tiểu Giang Đông”, tìm được viện tử ở Quảng Lăng Phố."
+    },
+    "56": {
+      "issue": "'Tòng phòng' là lỗi gõ hoặc dịch âm, tiếng Việt gọi là phòng bên hoặc sương phòng.",
+      "suggestion": "Hai người lặng lẽ bay vào phòng bên, đứng trước bí thất, cắm chìa khóa của An Quốc Tà vào chiếc rương ở đối diện."
+    },
+    "60": {
+      "issue": "Dùng từ 'hoang phế' không chuẩn cho '沧桑古旧' (cổ xưa tang thương).",
+      "suggestion": "Sau cánh cửa đá là một khoảng không gian trống rỗng, chẳng hề giống kho tàng, chỉ có một cánh cửa đơn độc sừng sững ở giữa, trên đó khắc chạm đủ loại hoa văn, mang theo khí tức tang thương cổ kính, trông vô cùng quỷ dị."
+    },
+    "74": {
+      "issue": "Dư dấu ngoặc đơn thừa ở cuối câu.",
+      "suggestion": "“Cơ quan thiết điểu?” Giang Chỉ Vi cũng nhìn thấy nó."
+    }
+  }
+}

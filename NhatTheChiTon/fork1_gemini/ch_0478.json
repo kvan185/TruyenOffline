@@ -1,0 +1,49 @@
+{
+  "id": 478,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 96,
+  "auto_qc_count": 5,
+  "flagged_count": 10,
+  "flagged": {
+    "15": {
+      "issue": "Câu dịch bị cắt ngang, lọt tiếng Việt chưa hoàn chỉnh ở cuối câu.",
+      "suggestion": "Chàng bất giác tò mò về chuyện của Tô Tử Viễn, có động lực muốn lật xem căn phòng cũ năm xưa của hắn..."
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Trung Quốc '付出' trong câu.",
+      "suggestion": "Nhà Nguyễn đối đãi công bằng, có bỏ ra thì có thu hoạch, so với khi ở nhà, thực lực ta tiến bộ rất lớn, nửa năm trước đã khai mở nhãn khiếu."
+    },
+    "27": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Trung Quốc '幽幽' vào câu.",
+      "suggestion": "Chung Duy cười đến mức thấy răng không thấy mắt, vội vàng dẫn Mạnh Kỳ vào trong, đi xuyên qua con đường rợp bóng cây với tiếng cầm u uẩn."
+    },
+    "38": {
+      "issue": "Tên chiêu thức '拈花指' (Niêm Hoa Chỉ) bị dịch nhầm thành 'Niệm Hoa Chỉ'.",
+      "suggestion": "Chín tháng trước, Chân Tuệ tu luyện Niêm Hoa Chỉ đến sáu khiếu bắt đầu xuống núi du lịch... với sức mạnh của “Niêm Hoa Chỉ” – đứng đầu..."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Sót chữ Hán '二十出头' chưa dịch",
+      "suggestion": "ngày xưa Tô Vô Danh cũng phải hai mươi mấy tuổi mới ngồi chết quan."
+    },
+    "60": {
+      "issue": "Dùng từ 'Chit chat' không phù hợp văn phong võ hiệp",
+      "suggestion": "Trò chuyện vài câu"
+    },
+    "61": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Đại từ xưng hô chưa ổn, Vương Văn宪 là cha của bạn, Mạnh Kỳ không nên xưng là 'hắn'",
+      "suggestion": "Vương Văn Hiến cũng là khuôn mặt chữ Quốc, dường như cùng một khuôn đúc ra với Vương Tải, nhưng để râu, khí chất chín chắn mà thâm trầm."
+    },
+    "85": {
+      "issue": "Cụm 'ánh trăng đang nồng nàn' dịch sát nghĩa từ '月色正浓' nhưng nghe không thuần Việt và không phù hợp miêu tả cảnh trăng sáng.",
+      "suggestion": "ánh trăng đang độ rực rỡ / trăng sáng vằng vặc"
+    }
+  }
+}

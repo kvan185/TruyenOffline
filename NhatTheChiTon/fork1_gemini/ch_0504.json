@@ -1,0 +1,81 @@
+{
+  "id": 504,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'tự biết thân phận của mình' dịch từ '自家知自家事' chưa sát nghĩa gốc (tự mình hiểu rõ tình cảnh của mình/tự biết rõ khả năng của mình), dùng 'thân phận' ở đây lạc điệu.",
+      "suggestion": "nhưng Triệu Hằng tự biết rõ tình cảnh của mình"
+    },
+    "11": {
+      "issue": "Cụm 'đào sâu vào xương tủy' dịch thoát ý quá đà từ '深之入骨' (thấu xương/hận thấu xương), từ 'đào sâu' không hợp ngữ cảnh.",
+      "suggestion": "Huyền Thiên Tông lại càng hận Thần Tông thấu xương"
+    },
+    "13": {
+      "issue": "Từ 'đã chọn lọc' dùng thì quá khứ không khớp với văn cảnh đang thuật lại hành động liên tục trong Luân Hồi không gian.",
+      "suggestion": "chọn lọc kỹ lưỡng một bộ đồ luyện khí, đổi lấy một viên Thanh Thạch Lôi Trì, một tấm cổ triện Lôi Văn"
+    },
+    "17": {
+      "issue": "Phiên âm '踏虚筋斗步' thành 'Táp Hư Kinh Đạp Bộ' thay vì 'Kinh Đấu Bộ' cho đúng tinh thần võ hiệp (Cân Đẩu Vân/Kinh Đấu).",
+      "suggestion": "Ngọc Hư Thanh Nguyên Đao Pháp, Đại Nhật Như Lai Kiếm Pháp và Đạp Xược Cân Đấu Bộ"
+    },
+    "20": {
+      "issue": "Câu dịch 'Bản thân ta là kẻ mỗi năm ít nhất phải đột phá một tầng thiên cơ!' thêm thắt từ 'thiên cơ' không có trong bản gốc.",
+      "suggestion": "Bản thân ta chính là nam nhân muốn ít nhất mỗi năm một tầng thiên!"
+    },
+    "25": {
+      "issue": "Từ 'ngạo nghễ' không phù hợp với hành động '扬长' (vừa đi vừa nghênh ngang/thoải mái rời đi), dễ gây hiểu lầm thành kiêu ngạo.",
+      "suggestion": "sau khi trời sáng thì nghênh ngang rời khỏi Thần Đô"
+    },
+    "28": {
+      "issue": "Câu 'lạ gì không nhận ra' dịch sai nghĩa của '难怪不认识' (hèn chi không nhận ra).",
+      "suggestion": "Hèn chi không nhận ra... Mạnh Kỳ chợt hiểu"
+    },
+    "34": {
+      "issue": "Dùng từ 'phiến' cho '轮回符' (luân hồi phù) không thuận tai bằng 'tấm' hoặc 'đạo'.",
+      "suggestion": "Ngươi có một đạo luân hồi phù ở Tiên Tích Phường"
+    },
+    "40": {
+      "issue": "Dùng từ 'di truyền' không phù hợp trong văn cảnh tu tiên, võ hiệp. Từ '传承' (truyền thừa) ở đây chỉ công pháp, đạo thống, kinh nghiệm được truyền lại.",
+      "suggestion": "sự truyền thừa của lão phu cũng là ở nơi ấy."
+    },
+    "41": {
+      "issue": "Dùng từ Hán Việt 'tâm hoa nộ phách' chưa mượt và không thuần Việt bằng ý nghĩa 'mừng rỡ như nở hoa trong lòng'.",
+      "suggestion": "Mạnh Kỳ lập tức mừng rỡ trong lòng, nhưng bề ngoài vẫn không lộ vẻ gì: “Cần bao nhiêu thiện công để đổi lấy tư liệu về Phong Thần?”"
+    },
+    "50": {
+      "issue": "Cụm từ 'sư thúc đệ tử' lộn xộn, 'quỷ mê tâm khiếu' dịch cứng.",
+      "suggestion": "Sau đó thấy sư đệ, sư muội cho đến các sư điệp lần lượt vượt qua mình, nhất thời ma xui quỷ khiến, muốn dùng con đường tắt của ma đạo để bù đắp."
+    },
+    "54": {
+      "issue": "Dùng từ 'di truyền' thay vì 'truyền thừa'.",
+      "suggestion": "Với truyền thừa và thiên tư của bọn họ, thực lực nhất định phải mạnh hơn phần lớn Ngoại Cảnh trong tam trọng thiên."
+    },
+    "63": {
+      "issue": "Cụm từ 'tinh thần bảo mật' dịch sai nghĩa của '精神饱满' (tinh thần sung mãn, đầy đặn).",
+      "suggestion": "Toàn thân hắn thổ nạp thiên địa nguyên khí, tinh thần sung mãn, thể lực dồi dào, chạy như điên suốt một ngày, đến đêm, dưới chân sinh gió, bay lên không trung, mượn tầng mây che khuất, nhanh chóng phi hành."
+    },
+    "70": {
+      "issue": "Cụm 'đôi mắt nàng đầy nhiệt liệt' nghe cứng và lậm văn phong Trung.",
+      "suggestion": "Khúc Cửu Nương trong phòng mình đang tính toán, lần này đến lần khác tính toán thu nhập, đôi mắt nàng tràn đầy vẻ cuồng nhiệt, dường như đây chính là ý nghĩa cuộc đời."
+    },
+    "74": {
+      "issue": "Cụm 'khí chất cương dương' không thuần Việt, 'cương mãnh' hoặc 'nam tính' sẽ hợp hơn.",
+      "suggestion": "Sau đó, nàng nhìn thấy một nam tử áo xanh, dung mạo tuấn mỹ, khí chất cương mãnh, tuy không có dáng vẻ bụi bặm đầy người, nhưng chỉ nhìn một cái đã khiến người ta cảm thấy phong trần mệt mỏi."
+    },
+    "83": {
+      "issue": "Đại từ nhân xưng lộn xộn giữa 'mình' và 'ta', 'ngươi'. Trong văn phong võ hiệp, nên dùng thống nhất 'ta' hoặc 'hắn'/'ngươi'.",
+      "suggestion": "Nếu ta thông qua lối vào của Tiên Tích ở gần Hãn Hải để giáng lâm, thì dễ bị người ta phát hiện điểm bất thường, hôm qua còn đang chèo thuyền ở Thần Đô, hôm nay đã đến Tây Vực đại chiến, không nghi ngờ ngươi thì nghi ngờ ai? Dẫu sao thời gian ta giao thủ với Tắc La Cư không thể kiểm soát..."
+    },
+    "85": {
+      "issue": "Cụm 'ngày đêm kiêm trình, cuồng hành mười chín ngày' lậm cấu trúc Hán ngữ, đọc cứng nhắc.",
+      "suggestion": "Cho nên, ta ngày đêm phi nước đại, mười chín ngày đường đã đến Lưu Sa!"
+    },
+    "89": {
+      "issue": "Câu 'Ngưỡng vọng tây bắc, trảm tà đao!' dịch sát nghĩa gốc nhưng cấu trúc chưa ra chất thơ võ hiệp.",
+      "suggestion": "Nhìn về Tây Bắc, rút Trảm Tà Đao!"
+    }
+  }
+}

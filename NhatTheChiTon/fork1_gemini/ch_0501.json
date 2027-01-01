@@ -1,0 +1,73 @@
+{
+  "id": 501,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "3": {
+      "issue": "Cụm 'khâu khởi mở, cổng huyền phá vỡ' dịch thô, sai thuật ngữ tu tiên/võ hiệp (祖窍 = tổ khiếu, 玄关 = huyền quan).",
+      "suggestion": "Tổ khiếu mở ra, huyền quan phá vỡ"
+    },
+    "13": {
+      "issue": "Từ 'lực tay' sai nghĩa trong ngữ cảnh võ hiệp (出手威力 = uy lực ra tay).",
+      "suggestion": "uy lực ra tay"
+    },
+    "28": {
+      "issue": "Dùng từ 'biểu diễn' không phù hợp với văn phong võ hiệp khi nói về võ công.",
+      "suggestion": "thể hiện"
+    },
+    "29": {
+      "issue": "Lỗi dùng từ Hán Việt và chính tả 'hữu tay' (右手 = tay phải).",
+      "suggestion": "tay phải"
+    },
+    "32": {
+      "issue": "Từ 'cao treo' là lỗi lậm cấu trúc Hán (高悬 = treo cao).",
+      "suggestion": "treo cao"
+    },
+    "39": {
+      "issue": "Dịch nhầm tên chiêu thức (夜叉 = Dạ Xoa, không phải Nặc Xa).",
+      "suggestion": "Dạ Xoa Liêu Thiên"
+    },
+    "43": {
+      "issue": "Lỗi Hán Việt và chính tả: 'thần nguyên' và 'lỗ chẩm'.",
+      "suggestion": "Sửa thành 'nguyên thần' và 'tops/huyệt Bách Hội/lỗ chân lông' tùy ngữ cảnh, gốc 卤门 là huyệt Bách Hội/tóp đầu."
+    },
+    "46": {
+      "issue": "Cấu trúc dịch lủng củng, lậm Hán: 'xuyên tạc thần hóa cốt, chèn ép từng kẽ hở'.",
+      "suggestion": "Sửa thành 'giữa luồng gió luồn lách tôi luyện tinh thần, rèn giũa xương cốt, liên tục bị xé toạc rồi lại hồi phục!'"
+    },
+    "51": {
+      "issue": "Lỗi chính tả 'xem' thành 'sken/sái': 'xem trước' hoặc 'nhìn quanh'.",
+      "suggestion": "Sửa 'xém trước' thành 'nhìn quanh'."
+    },
+    "62": {
+      "issue": "Lỗi trật tự từ và dịch sai tên huyệt/vật thể: 'thiên sinh cửu khâu', 'nhật đại', 'kim ngọ', 'khâu huyệt', 'hít thở giữa'.",
+      "suggestion": "Sửa thành 'tiên thiên cửu khiếu', 'mặt trời', 'kim ô', 'huyệt đạo', 'giữa nhịp thở'."
+    },
+    "63": {
+      "issue": "Lỗi từ vựng 'cung hạ': sai nghĩa chữ 恭贺 (cung hò/chúc mừng).",
+      "suggestion": "Sửa 'cung hạ' thành 'chúc mừng'."
+    },
+    "69": {
+      "issue": "Lỗi chính tả 'trắng bệch' (mặt người sống) và dịch thô: 'sau sự kiện'.",
+      "suggestion": "Sửa 'trắng bệch' thành 'trắng nõn', và 'sau sự kiện' thành 'sau này'."
+    },
+    "74": {
+      "issue": "Lỗi từ vựng: 'xui động' (từ địa phương/sai chính tả).",
+      "suggestion": "Sửa thành 'thôi động'."
+    },
+    "75": {
+      "issue": "Lỗi dịch thô, ngược từ: 'nhật đại' và 'tay hữu'.",
+      "suggestion": "Sửa thành 'mặt trời' và 'tay phải'."
+    },
+    "84": {
+      "issue": "Cụm từ 'màu ngà vịt' dịch từ '鹅黄' chưa chuẩn xác trong văn cảnh cổ phong, 鹅黄 chỉ màu vàng nhạt (màu lông ngỗng non).",
+      "suggestion": "Hiện ra bóng hình Giang Chỉ Vi với bộ y phục màu vàng nhạt."
+    },
+    "95": {
+      "issue": "Từ '畏惧' nghĩa là sợ hãi, kính sợ là '敬畏', ở đây dùng 'kính sợ' chưa đúng sắc thái khi đối diện với uy áp cường giả.",
+      "suggestion": "Khiến người ta bất giác sinh lòng sợ hãi."
+    }
+  }
+}

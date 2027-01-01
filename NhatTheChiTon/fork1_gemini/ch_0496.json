@@ -1,0 +1,45 @@
+{
+  "id": 496,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "9": {
+      "issue": "Dịch sai nghĩa từ '功亏一篑' (công cốc một nửa). Cụm này có nghĩa là 'sắp thành công lại hỏng' hoặc 'trong gang tấc thì thất bại'.",
+      "suggestion": "e rằng công cốc trong gang tấc..."
+    },
+    "10": {
+      "issue": "Dịch sai đại từ '神捕' (Thần B捕 -> Thần Bộ, chức vụ trong nha môn).",
+      "suggestion": "Liễu Thần Bộ hà tất phải lo?"
+    },
+    "17": {
+      "issue": "Dịch sai đại từ '神捕' (Thần B捕 -> Thần Bộ).",
+      "suggestion": "Liễu Thần Bộ hãy tự bảo vệ mình."
+    },
+    "34": {
+      "issue": "Lỗi chính tả tên nhân vật '崔清羽' và '崔衍' (Thôi Thanh Vũ, Thôi Diên bị dịch nhầm thành Tẩy).",
+      "suggestion": "Thôi Thanh Vũ, Thôi Diên và Tống Thủ Nhân..."
+    },
+    "38": {
+      "issue": "Lỗi chính tả tên nhân vật '崔清羽' (Thôi Thanh Vũ bị dịch nhầm thành Tẩy).",
+      "suggestion": "Thôi Thanh Vũ là nhân vật cỡ nào..."
+    },
+    "63": {
+      "issue": "Lỗi chính tả từ 'lại' thành 'lại' hoặc sai dấu trong 'lại có thể' (từ 'còn khổ')",
+      "suggestion": "Nhưng sao lại cam lòng liên thủ với tà ma Cửu Đạo, tự mình sa đọa?"
+    },
+    "64": {
+      "issue": "Dư dấu phẩy.",
+      "suggestion": "Trẫm biết La Giáo và Diệt Thiên Môn cư tâm bất trắc, nhưng dẫu là độc dược, cũng phải uống xuống, để cầu lấy một tia sinh cơ!"
+    },
+    "65": {
+      "issue": "Dùng từ Hán Việt cứng nhắc 'thanh bội kiếm'",
+      "suggestion": "Trẫm biết thanh kiếm bên người của khanh là do Thanh Hà ban tặng"
+    },
+    "74": {
+      "issue": "Lỗi lậm cấu trúc Hán 'trong lòng một hỉ'",
+      "suggestion": "Đột nhiên, trong lòng Mạnh Kỳ mừng rỡ, vì bên cạnh tảng đá lớn phía trước đứng một người..."
+    }
+  }
+}

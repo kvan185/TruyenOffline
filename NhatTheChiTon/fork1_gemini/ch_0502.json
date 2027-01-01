@@ -1,0 +1,65 @@
+{
+  "id": 502,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Câu văn dịch cứng nhắc cấu trúc 'tiệm họ Đậu ... vốn luôn hỗn loạn lẫn lộn', 'nên là lựa chọn ưu tiên'.",
+      "suggestion": "Ở rìa nội thành Thần Đô, tiệm nhà họ Đậu vẫn nổi tiếng là nơi rồng rắn lẫn lộn, tin đồn bay tứ tung, là điểm đến hàng đầu của các thương nhân và võ giả ngoại tỉnh để thăm dò tin tức."
+    },
+    "4": {
+      "issue": "Dịch nhầm '樊长苗' thành Phàm Trường Miêu (chính xác là Phàn Trường Miêu). Cụm 'đồng thời法力' dịch thành 'đồng thời phát lực' là sai nghĩa gốc (pháp lực/thi triển pháp lực).",
+      "suggestion": "“Nói anh hùng, bàn anh hùng, ấy là Cuồng Đao ở trong huyễn trận, thân mang trăm vết thương, một đao chém chết trạng nguyên khoa thi năm nay là Phàn Trường Miêu, cũng chính là đại diện đời trước của Diệt Thiên Môn, kẻ được bồi dưỡng làm tông chủ tương lai – Lục Diệt Nhân Ma! Lục Diệt Nhân Ma vừa chết, huyễn trận lập tức lung lay sắp đổ, chư vị trong Chính sự đường đồng thời tung pháp lực, rốt cuộc phá vỡ trói buộc, ngăn chặn âm mưu của hôn quân cùng La Giáo và Diệt Thiên Môn. Đúng là đê nghìn dặm vỡ vì tổ kiến, cũng là tà không thắng chính, lúc nguy cấp tự khắc có anh hùng xuất thế!”"
+    },
+    "5": {
+      "issue": "Cụm 'làm thầy nói chuyện' lặp lại nhiều lần, 'kinh mộc' thay vì thước/mộc ngọc của kẻ kể chuyện. 'Bọt nước bay tứ tung' không tự nhiên.",
+      "suggestion": "Kẻ đang kể hăng say đến mức bọt mép văng tứ tung, ăn mặc theo kiểu một tay kể chuyện, áo xanh mũ nhỏ, tay cầm thước gỗ, người ở các bàn xung quanh đều nghiêng tai lắng nghe, khoảng cách giữa các bàn đã được dời lại rất gần."
+    },
+    "10": {
+      "issue": "Cụm 'đổi môn đổi họ' không chuẩn văn cảnh võ hiệp, 'chỉ là mà' lậm convert.",
+      "suggestion": "Thầy kể chuyện gõ nhẹ thước gỗ: “Chư vị trong Chính sự đường đặt đại cục lên đầu, chưa từng làm chuyện liên lụy tru di, Lục Phiến Môn từ tổng bổ đầu trở xuống vẫn giữ nguyên chức cũ, chỉ bị phạt bổng lộc mà thôi. Chỉ có điều, ngoài hai vị tông sư họ Triệu ở Thần Đô ra, e rằng các phủ khác đều đã đổi chủ, hơn nữa các đại thế gia đỉnh cấp đều có cao thủ tuyệt đỉnh gia nhập Lục Phiến Môn, đảm nhiệm chức Kim Chương bổ đầu.”"
+    },
+    "13": {
+      "issue": "Từ 'thảo mông' (草莽 - thảo mãng/giang hồ cỏ cây) bị dịch sai.",
+      "suggestion": "Lời ăn tiếng nói của hắn mang đậm vẻ văn vẻ, che giấu được khí chất giang hồ cỏ dại trên người."
+    },
+    "14": {
+      "issue": "Dịch cụm 'lễ Phật' thành 'tu thân lễ Phật' thì ổn nhưng đoạn sau 'tôn hắn làm hoàng' cứng, 'thần thoại' viết thường sai tên tổ chức.",
+      "suggestion": "“Thái tử dường như có liên quan đến chuyện của hôn quân nên không thể kế vị, chỉ được phong làm Lương Vương, nay sống cảnh thâm niên giản xuất, tu thân dưỡng tính.” Người kể chuyện hồi tưởng lại đại典 đăng cơ ba ngày trước, “Tuy trong dân gian có tin đồn Tấn Vương có liên hệ với tổ chức ‘Thần Thoại’ bí ẩn và đáng sợ, là kẻ sát phụ, nhưng rốt cuộc không có bằng chứng, sau khi chư vị trong Chính sự đường điều tra, cuối cùng vẫn suy tôn hắn lên ngôi hoàng đế.”"
+    },
+    "15": {
+      "issue": "Dịch 'Việc hủy bỏ thái tử' và 'dán dính vào' rất thô và không đúng văn phong cổ trang.",
+      "suggestion": "Phế bỏ Thái tử phải có lý do quang minh chính đại, không thể viện cớ tu hành lễ Phật được, thế nên mới phải gắn liền hắn với vị hoàng đế già."
+    },
+    "20": {
+      "issue": "Đoạn dịch bị lỗi nặng nề do convert: 'Vương Châu quận', 'công quan', 'vị Vương Ngụy', 'lương tập'.",
+      "suggestion": "“Dù là Tấn Vương, không... hiện nay Hoàng thượng vốn không có con, nhưng Châu Quận Vương tham gia chính sự vì sợ hắn thực sự cấu kết ngầm với ‘Thần Thoại’, sau khi tranh chấp không lại chư công, bèn cực lực đề nghị lập thái tử trước để làm thế cân bằng, thế là, vị Ngụy Vương xưa nay vốn không được coi trọng nay đã một bước lên mây!” Thầy kể chuyện chậc lưỡi tấm tắc, “Không dưng lượm được ngôi Thái tử, anh em nhường nhau xưa nay vẫn là ‘lịch thiệp’ mà…”"
+    },
+    "21": {
+      "issue": "Sai chính tả 'lãnh thổ/lần này', 'bản thân hắn' (此躺买卖 = chuyến buôn bán này).",
+      "suggestion": "Tên đàn ông mặt sẹo nghe rất chăm chú, tuy chuyện này không liên quan đến chuyến buôn bán lần này của hắn, nhưng lại có ảnh hưởng nhất định đến thế lực đứng sau lưng hắn."
+    },
+    "22": {
+      "issue": "Cụm 'Ông kể chuyện nói nhanh như gió, lách cách kể lại' không hợp văn cảnh.",
+      "suggestion": "… Ngoài ra, Thiên tử chi kiếm không còn do hoàng thất nắm giữ mà được đặt tại Chính sự đường, chư công luân phiên canh giữ, khi cần mới giao cho Hoàng thượng.” Thầy kể chuyện tuôn ra một lèo như đậu rang, kể rành mạch biến cố Thần Đô cho mọi người nghe: “Ngày mai hôn quân sẽ được hạ táng, thụy hiệu là ‘Lệ’.”"
+    },
+    "29": {
+      "issue": "Dịch 'phát rộng thiệp mời' và 'Hưng Vân' chưa mượt.",
+      "suggestion": "“Cuồng Đao rộng phát thiệp mời, chúng ta cứ ngỡ là bắt chước chuyện cũ của Hưng Vân Trang, thách thức toàn bộ cao thủ Nhân Bảng, mượn khí cơ dẫn dắt để một bước lên mây. Nào ngờ Cuồng Đao lại cao tay hơn Vô Hình Kiếm một bậc, chẳng cần áp lực sinh tử sát phạt, chỉ ngồi ngay ngắn trên chủ vị, vừa cười nói vừa mở ra huyền quan, trong ngoài giao hội, từ nay không còn là phàm nhân nữa!”"
+    },
+    "34": {
+      "issue": "Lỗi dịch tên riêng 'Ngoại Thiên Thần Kiếm' (Thiên Ngoại Thần Kiếm).",
+      "suggestion": "“Thiên Ngoại Thần Kiếm cũng chỉ trải qua ba trọng thiên kiếp mà thôi…” Nam nhân mặt sẹo lắc đầu, thần sắc mơ hồ."
+    },
+    "39": {
+      "issue": "Dịch sai quan hệ họ hàng 'anh em Lục Phiến Môn của ta' (小舅子 = em vợ).",
+      "suggestion": "“Nói đến Thiên Ngoại Thần Kiếm, theo như người em vợ làm ở Lục Phiến Môn của ta kể lại, sáu ngày trước, Tuyệt Kiếm Tiên Tử phá tử quan xuất quan, kiếm quang chiếu rọi trăm dặm, cũng là vượt qua ba trọng thiên kiếp!” Người bên cạnh xen vào."
+    },
+    "55": {
+      "issue": "Từ 'di truyền' không phù hợp trong văn cảnh võ hiệp tiên hiệp (chỉ gen di truyền sinh học), nên dùng 'gia truyền' hoặc 'tông môn thừa kế'.",
+      "suggestion": "Trong mắt Mạnh Kỳ, 'Thất Chân Kinh' vượt trội hơn nhiều so với gia truyền của họ Tô."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 505,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "7": {
+      "issue": "Dịch nhầm từ 'Thiên梯' thành 'Thiên Ladder'",
+      "suggestion": "Thiên thê"
+    },
+    "23": {
+      "issue": "Dịch '地契' thành 'địa chỉ' là sai nghĩa",
+      "suggestion": "khế đất"
+    },
+    "24": {
+      "issue": "Lỗi gõ sai tên nhân vật Khúc Lão Nhân thành 'Khóc Lão Nhân'",
+      "suggestion": "Khúc Lão Nhân"
+    },
+    "25": {
+      "issue": "Lỗi gõ sai tên nhân vật Khúc Lão Nhân thành 'Khóc Lão Nhân' và nhầm tên Khúc Cửu Nương thành 'Khâu Cửu Nương'",
+      "suggestion": "Khúc Lão Nhân... Khúc Cửu Nương"
+    },
+    "29": {
+      "issue": "Lỗi chính tả 'Hòa Sương'",
+      "suggestion": "Hòa thượng"
+    },
+    "36": {
+      "issue": "Lỗi dịch sai tên nhân vật Tắc La Cư thành 'Lạc Cư' và lỗi chính tả 'phản thù'",
+      "suggestion": "Tắc La Cư... phản phệ"
+    }
+  }
+}

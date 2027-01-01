@@ -1,0 +1,49 @@
+{
+  "id": 495,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "20": {
+      "issue": "Tên gia tộc '庐阳宋氏' được dịch là 'Tòng Dương Tống thị' là sai âm (庐阳 là Lư Dương, không phải Tòng Dương).",
+      "suggestion": "Lư Dương Tống thị"
+    },
+    "21": {
+      "issue": "'Hắn sinh ra muộn hơn' dịch sai chủ ngữ (họ đang nói về các công tử trẻ tuổi số nhiều, mặt khác đại từ 'hắn' không phù hợp với ngữ cảnh).",
+      "suggestion": "Bọn họ sinh ra muộn hơn"
+    },
+    "24": {
+      "issue": "'大日焚天掌' được dịch là 'Đại Nhật Phồn Thiên Chưởng' là sai chính tả chữ Hán (焚 là phần/đốt, không phải phồn).",
+      "suggestion": "Đại Nhật Phần Thiên Chưởng"
+    },
+    "28": {
+      "issue": "Lỗi chính tả 'chấn xuất thược' thay vì 'xuất khiếu' hoặc 'ra khỏi vỏ'.",
+      "suggestion": "trường đao ra khỏi vỏ"
+    },
+    "67": {
+      "issue": "Cụm '当胸一圈' trong ngữ cảnh võ hiệp là tung quyền đánh thẳng vào ngực hoặc vung quyền trước ngực, dịch 'xoay quanh ngực một vòng' là chưa chính xác động tác quyền cước.",
+      "suggestion": "đấm một quyền trước ngực"
+    },
+    "81": {
+      "issue": "孤 dịch là ta không hợp với ngữ cảnh xưng hô vương giả tiên hiệp",
+      "suggestion": "Cô"
+    },
+    "85": {
+      "issue": "Giọng nói thấp chưa mượt",
+      "suggestion": "trầm giọng nói"
+    },
+    "91": {
+      "issue": "孤 dịch là ta",
+      "suggestion": "Cô"
+    },
+    "93": {
+      "issue": "孤 dịch là ta",
+      "suggestion": "Cô"
+    },
+    "97": {
+      "issue": "Thần Bộc là sai chính tả",
+      "suggestion": "Thần Bộ"
+    }
+  }
+}

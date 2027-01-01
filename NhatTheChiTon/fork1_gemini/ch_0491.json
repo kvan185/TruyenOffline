@@ -1,0 +1,41 @@
+{
+  "id": 491,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "13": {
+      "issue": "Dấu chấm giữa câu làm gãy khúc mạch văn.",
+      "suggestion": "Vì nhiệm vụ luân hồi, bản thân mình cũng phải đoạt thứ nhất!"
+    },
+    "21": {
+      "issue": "Từ 'tráp' trong 'phù tráp' không hợp nghĩa ở đây (符篆 là bùa chú/phù triện).",
+      "suggestion": "Tấm bùa chú mà Đấu Mẫu Nguyên Quân ban cho đang nóng lên!"
+    },
+    "24": {
+      "issue": "Dùng từ 'phù tráp' sai nghĩa, và dấu chấm giữa câu.",
+      "suggestion": "Nếu không phải cảm giác nóng bỏng từ tấm bùa vẫn còn tiếp diễn, Mạnh Kỳ thật sự tưởng mình đang bị ảo giác!"
+    },
+    "27": {
+      "issue": "Dịch '难怪' (thảo nào/hèn chi) thành 'Kỳ lạ thay' là sai nghĩa.",
+      "suggestion": "Hèn chi Lục Phiến Môn tìm mãi mà không thấy!"
+    },
+    "34": {
+      "issue": "Dịch '捕头' thành 'bộc đầu' là sai (phải là bộ đầu/đội trưởng bổ khoái), và 'thành cung' nên là 'cung thành'.",
+      "suggestion": "Ngoài cung thành, Lưu Sinh Minh và Viên Ly Hỏa, hai vị thần bộ, dẫn dắt đông đảo cấm vệ và bộ đầu nghênh giá, rồi hộ tống bên ngoài, thứ tự rành mạch."
+    },
+    "35": {
+      "issue": "Dùng từ 'phù tráp' không chính xác.",
+      "suggestion": "Khi lướt qua Viên Ly Hỏa, Mạnh Kỳ xòe tay phải, lộ ra tấm bùa, tay trái lặng lẽ chỉ về phía hoàng cung phía sau."
+    },
+    "36": {
+      "issue": "Dùng từ 'phù tráp' không chính xác.",
+      "suggestion": "Không có lời nói trao đổi, nhưng biểu cảm của Viên Ly Hỏa lập tức thay đổi nhẹ. Là Quảng Thành Thiên Tôn, hắn tự nhiên biết tấm bùa trông như do đạo sĩ dại vẽ ấy ám chỉ Cố Tiểu Tang."
+    },
+    "65": {
+      "issue": "Dùng sai từ \"nhiều ngày không gặp\", tiếng Trung \"多日未久\" mang nghĩa \"chưa lâu lắm từ lần gặp trước\", dịch là \"nhiều ngày không gặp\" không chuẩn nghĩa.",
+      "suggestion": "\"Chưa lâu không gặp, Tải huynh đã cận kề...\""
+    }
+  }
+}

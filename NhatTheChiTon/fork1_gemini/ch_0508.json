@@ -1,0 +1,49 @@
+{
+  "id": 508,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Dùng lẫn lộn giữa Mật Địa và Bố Mật cho cùng một địa danh (播密)",
+      "suggestion": "Thống nhất dịch là Bố Mật ở tất cả các câu."
+    },
+    "5": {
+      "issue": "Cụm 'cao nhiệt thu liễm' lậm cấu trúc Hán Việt, nghe cứng",
+      "suggestion": "Sửa thành: nhiệt lượng thu liễm"
+    },
+    "32": {
+      "issue": "Dùng 'Bố Mật' ở câu này nhưng đoạn trên lại dùng 'Mật Địa'",
+      "suggestion": "Thống nhất dịch 播密 thành Bố Mật."
+    },
+    "34": {
+      "issue": "Dịch nhầm '互市' (chợ phiên giao dịch vùng biên/vùng kín) thành 'Hô Thị' và dịch sai '看门人' thành 'Khanh Môn Nhân' (đáng lẽ phải dịch nghĩa là Người Giữ Cửa theo đúng nhan đề chương).",
+      "suggestion": "Sửa thành: phiên chợ giao dịch (hoặc chợ đen), và 'Người Giữ Cửa'."
+    },
+    "35": {
+      "issue": "Dịch sai '看门人' thành 'Khanh Môn Nhân' thay vì dịch nghĩa.",
+      "suggestion": "Sửa thành: \"Người Giữ Cửa...\""
+    },
+    "39": {
+      "issue": "Lại bị lệch tên địa danh 'Bát Mật' thay vì Bố Mật.",
+      "suggestion": "Sửa thành: Bố Mật."
+    },
+    "43": {
+      "issue": "Dùng từ 'hộ thị' (Hán Việt thô) trong khi đoạn [42] đã dịch là 'chợ phiên', không đồng nhất từ vựng.",
+      "suggestion": "chợ phiên"
+    },
+    "44": {
+      "issue": "Lại lặp lại từ 'hộ thị' không thuần Việt.",
+      "suggestion": "chợ phiên"
+    },
+    "61": {
+      "issue": "Dùng từ 'Hô Thị' viết hoa vô lý và không đồng nhất với 'chợ phiên' ở các câu trước.",
+      "suggestion": "chợ phiên"
+    },
+    "81": {
+      "issue": "Cụm từ 'ý chí chí dương chí chính' lậm cấu trúc Hán và dịch chưa thoát ý, 'ý chí' không hợp lý với năng lượng hoặc cảnh giới võ công.",
+      "suggestion": "Ý nghĩ vừa khởi lên, nàng chợt thấy nam tử trẻ tuổi trước mắt biến mất, một vầng thái dương đỏ rực từ từ mọc lên, nhiệt lượng lan tỏa, ý cảnh chí dương chí chính tựa như kiếm quang, hệt như nhật mang, xua tan hồng vụ, chiếu rọi khắp bốn phương tám hướng!"
+    }
+  }
+}

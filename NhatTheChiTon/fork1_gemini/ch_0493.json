@@ -1,0 +1,25 @@
+{
+  "id": 493,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "54": {
+      "issue": "Lỗi chính tả từ 'Nguy huynh'",
+      "suggestion": "Ngu huynh"
+    },
+    "61": {
+      "issue": "Dịch sai cụm thành ngữ Hán Việt '白驹过隙，时光流逝'",
+      "suggestion": "Thời gian thấm thoắt thoi đưa, tuế nguyệt như thoi đưa"
+    },
+    "66": {
+      "issue": "Lỗi chính tả từ 'khinh dẫn'",
+      "suggestion": "khiêu dẫn"
+    },
+    "73": {
+      "issue": "Lỗi chính tả từ '锲和'",
+      "suggestion": "khế hợp"
+    }
+  }
+}

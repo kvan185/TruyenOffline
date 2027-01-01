@@ -207,11 +207,28 @@ def call_groq(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
     raise RuntimeError(f"Groq failed ({model}): {last_err}")
 
 
-def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
+_GEMINI_MODEL_DEAD = {}
+_GEMINI_MODEL_DEAD_LOCK = threading.Lock()
+
+
+def _is_gemini_model_dead(model: str, key: str) -> bool:
+    with _GEMINI_MODEL_DEAD_LOCK:
+        return key in _GEMINI_MODEL_DEAD.get(model, set())
+
+
+def _mark_gemini_model_dead(model: str, key: str):
+    with _GEMINI_MODEL_DEAD_LOCK:
+        _GEMINI_MODEL_DEAD.setdefault(model, set()).add(key)
+
+
+def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str, json_mode: bool = True, fallback_models=None):
     last_err = None
-    fallback_models = [model]
-    if model == "gemini-3.5-flash-lite":
-        fallback_models.append("gemini-3.1-flash-lite")
+    if fallback_models is None:
+        fallback_models = [model]
+        if model == "gemini-3.5-flash-lite":
+            fallback_models.extend(["gemini-3.1-flash-lite", "gemini-3-flash-preview"])
+        elif model == "gemini-3.1-flash-lite":
+            fallback_models.append("gemini-3-flash-preview")
 
     for cur_model in fallback_models:
         consec_503 = 0
@@ -219,17 +236,23 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
             if round_wait:
                 time.sleep(round_wait)
             attempts = max(1, min(pool.alive_count(), 6))
+            tried_live = 0
             for _ in range(attempts):
                 key = pool.next_key()
-                pool.wait_and_stamp(key, min_interval=1.5, always_pace=True)
+                if _is_gemini_model_dead(cur_model, key):
+                    continue
+                tried_live += 1
+                pool.wait_and_stamp(key, min_interval=1.2, always_pace=True)
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{cur_model}:generateContent?key={key}"
+                gen_cfg = {"temperature": 0.1 if json_mode else 0.2}
+                if json_mode:
+                    gen_cfg["responseMimeType"] = "application/json"
+                else:
+                    gen_cfg["maxOutputTokens"] = 8192
                 payload = {
                     "systemInstruction": {"parts": [{"text": sys_prompt}]},
                     "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-                    "generationConfig": {
-                        "temperature": 0.1,
-                        "responseMimeType": "application/json",
-                    },
+                    "generationConfig": gen_cfg,
                 }
                 req = urllib.request.Request(
                     url,
@@ -237,15 +260,18 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
                     headers={"Content-Type": "application/json"},
                 )
                 try:
-                    with urllib.request.urlopen(req, timeout=45) as resp:
+                    with urllib.request.urlopen(req, timeout=60) as resp:
                         res = json.loads(resp.read().decode("utf-8"))
                     pool.mark_verified(key)
                     return res["candidates"][0]["content"]["parts"][0]["text"]
                 except urllib.error.HTTPError as e:
                     body = e.read().decode("utf-8", errors="replace")
                     last_err = f"HTTP {e.code} ({cur_model}): {body[:200]}"
-                    if e.code in (401, 403) or '"quota_limit_value": "0"' in body:
+                    if e.code in (401, 403):
                         pool.mark_dead(key)
+                        continue
+                    if '"quota_limit_value": "0"' in body:
+                        _mark_gemini_model_dead(cur_model, key)
                         continue
                     if e.code in (500, 502, 503):
                         consec_503 += 1
@@ -255,7 +281,7 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
                         continue
                     if e.code == 429:
                         if "PerDay" in body or "per_day" in body.lower():
-                            pool.mark_dead(key)
+                            _mark_gemini_model_dead(cur_model, key)
                             continue
                         pool.mark_cooldown(key, 45.0)
                         continue
@@ -263,9 +289,28 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str):
                 except Exception as e:
                     last_err = str(e)
                     time.sleep(0.5)
-            if consec_503 >= 3:
+            if tried_live == 0 or consec_503 >= 3:
                 break
     raise RuntimeError(f"Gemini failed ({model}): {last_err}")
+
+
+def call_llm_text(groq_pool: KeyPool, gemini_pool: KeyPool, groq_model: str, sys_prompt: str, user_prompt: str):
+    groq_err = None
+    if groq_pool is not None and groq_pool.alive_count() > 0:
+        try:
+            return call_groq(groq_pool, groq_model, sys_prompt, user_prompt)
+        except Exception as e:
+            groq_err = e
+    if gemini_pool is not None and gemini_pool.alive_count() > 0:
+        return call_gemini(
+            gemini_pool,
+            "gemini-3.1-flash-lite",
+            sys_prompt,
+            user_prompt,
+            json_mode=False,
+            fallback_models=["gemini-3.1-flash-lite", "gemini-3-flash-preview"],
+        )
+    raise RuntimeError(f"All LLM pools failed ({groq_model}): {groq_err}")
 
 
 def extract_json_notes(raw: str):
@@ -309,10 +354,10 @@ def parse_numbered(text: str, start_idx: int, count: int):
     return None
 
 
-def translate_chunk(groq_pool: KeyPool, sys_prompt: str, lines: list, start_idx: int):
+def translate_chunk(groq_pool: KeyPool, gemini_pool: KeyPool, sys_prompt: str, lines: list, start_idx: int):
     user_msg = "\n".join(f"[{start_idx + i}] {ln}" for i, ln in enumerate(lines))
     try:
-        raw = call_groq(groq_pool, MODEL_PASS1, sys_prompt, user_msg)
+        raw = call_llm_text(groq_pool, gemini_pool, MODEL_PASS1, sys_prompt, user_msg)
         parsed = parse_numbered(raw, start_idx, len(lines))
         if parsed is not None:
             return parsed
@@ -321,11 +366,11 @@ def translate_chunk(groq_pool: KeyPool, sys_prompt: str, lines: list, start_idx:
 
     if len(lines) > 1:
         mid = len(lines) // 2
-        left = translate_chunk(groq_pool, sys_prompt, lines[:mid], start_idx)
-        right = translate_chunk(groq_pool, sys_prompt, lines[mid:], start_idx + mid)
+        left = translate_chunk(groq_pool, gemini_pool, sys_prompt, lines[:mid], start_idx)
+        right = translate_chunk(groq_pool, gemini_pool, sys_prompt, lines[mid:], start_idx + mid)
         return left + right
 
-    raw = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_prompt, user_msg)
+    raw = call_llm_text(groq_pool, gemini_pool, MODEL_FORK2_GROQ, sys_prompt, user_msg)
     parsed = parse_numbered(raw, start_idx, 1)
     if parsed is not None:
         return parsed
@@ -425,7 +470,7 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
         vi_lines = []
         for start_i in range(0, len(cn_lines), chunk_size):
             chunk = cn_lines[start_i:start_i + chunk_size]
-            vi_lines.extend(translate_chunk(groq_pool, sys_trans, chunk, start_i))
+            vi_lines.extend(translate_chunk(groq_pool, gemini_pool, sys_trans, chunk, start_i))
 
         # Immediate Pass-1 clean-up for any Hanzi/masked/broken-unicode/truncated lines before saving
         p1_hard_ids = [
@@ -443,7 +488,7 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
                 b_ids = p1_hard_ids[b_start:b_start + 8]
                 p_msg = "\n".join(f"[{nid}] {cn_lines[nid]}" for nid in b_ids)
                 try:
-                    raw_p1f = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_p1_fix, p_msg)
+                    raw_p1f = call_llm_text(groq_pool, gemini_pool, MODEL_FORK2_GROQ, sys_p1_fix, p_msg)
                     parsed_p1f = parse_numbered_dict(raw_p1f)
                     for nid in b_ids:
                         cand = parsed_p1f.get(nid, "").strip()
@@ -542,7 +587,7 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
                     f"    VI_CU: {vi_lines[nid]}\n"
                     f"    LOI: {flagged[nid]['issue']}"
                 )
-            raw_fix = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_fork2, "\n".join(prompt_lines))
+            raw_fix = call_llm_text(groq_pool, gemini_pool, MODEL_FORK2_GROQ, sys_fork2, "\n".join(prompt_lines))
             parsed_fix = parse_numbered_dict(raw_fix)
             for nid in batch_ids:
                 cand = parsed_fix.get(nid, "").strip()
@@ -574,7 +619,7 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
                 f"[{nid}] CN: {cn_lines[nid]}\n    VI_CU: {vi_lines[nid]}\n    LOI: {'; '.join(issue_map[nid])}"
                 for nid in b_ids
             ]
-            raw_h = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_hard, "\n".join(p_lines))
+            raw_h = call_llm_text(groq_pool, gemini_pool, MODEL_FORK2_GROQ, sys_hard, "\n".join(p_lines))
             parsed_h = parse_numbered_dict(raw_h)
             for nid in b_ids:
                 cand = parsed_h.get(nid, "").strip()
@@ -666,7 +711,7 @@ def compile_exports(start_id: int, end_id: int):
     return report
 
 
-def repair_chapter(ch_id: int, terms: dict, groq_pool: KeyPool):
+def repair_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: KeyPool = None):
     final_path = os.path.join(FINAL_DIR, f"ch_{ch_id:04d}.json")
     if not os.path.exists(final_path):
         return None
@@ -729,7 +774,7 @@ def repair_chapter(ch_id: int, terms: dict, groq_pool: KeyPool):
                     f"    VI_THAM_KHAO: {ref_vi}\n"
                     f"    LOI: {'; '.join(issue_map[nid])}"
                 )
-            raw_r = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_repair, "\n".join(p_lines))
+            raw_r = call_llm_text(groq_pool, gemini_pool, MODEL_FORK2_GROQ, sys_repair, "\n".join(p_lines))
             parsed_r = parse_numbered_dict(raw_r)
             for nid in b_ids:
                 cand = parsed_r.get(nid, "").strip()
@@ -763,13 +808,13 @@ def main():
     os.makedirs(FINAL_DIR, exist_ok=True)
     terms = json.load(open(TERMS_PATH, encoding="utf-8"))
     groq_pool = None if args.fork1_only else KeyPool(GROQ_KEYS_PATH)
-    gemini_pool = None if (args.pass1_only or args.fork2_only or args.repair_qc) else KeyPool(GEMINI_KEYS_PATH)
+    gemini_pool = KeyPool(GEMINI_KEYS_PATH)
 
     done = 0
     failed = []
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
         if args.repair_qc:
-            futs = {ex.submit(repair_chapter, ch_id, terms, groq_pool): ch_id for ch_id in range(args.start, args.end + 1)}
+            futs = {ex.submit(repair_chapter, ch_id, terms, groq_pool, gemini_pool): ch_id for ch_id in range(args.start, args.end + 1)}
         else:
             futs = {
                 ex.submit(process_chapter, ch_id, terms, groq_pool, gemini_pool, args.chunk_size, args.pass1_only, args.fork1_only, args.fork2_only): ch_id
@@ -796,7 +841,7 @@ def main():
             try:
                 time.sleep(5)
                 if args.repair_qc:
-                    res = repair_chapter(ch_id, terms, groq_pool)
+                    res = repair_chapter(ch_id, terms, groq_pool, gemini_pool)
                 else:
                     res = process_chapter(ch_id, terms, groq_pool, gemini_pool, args.chunk_size, args.pass1_only, args.fork1_only, args.fork2_only)
                 if res:

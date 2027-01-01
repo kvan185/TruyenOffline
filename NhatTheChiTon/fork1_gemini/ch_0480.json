@@ -1,0 +1,61 @@
+{
+  "id": 480,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai tên riêng Tô Tử Viễn thành Tô Tử Nguyệt (苏子远)",
+      "suggestion": "“Bán Bộ Ngoại Cảnh!” Tô Tử Viễn bưng miệng."
+    },
+    "1": {
+      "issue": "Dịch nhầm '苏子悦' thành 'Tô Tử Viễn' (nhân vật nữ là Tô Tử Vuyết/Tô Tử Yến, trong các câu sau dịch là Tô Tử Duyệt/Tô Tử Nguyệt, cần thống nhất và không nhầm với nam chính Tô Tử Viễn).",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "7": {
+      "issue": "Dịch nhầm tên nhân vật '苏子悦' thành 'Tô Tử Duyệt'.",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "8": {
+      "issue": "Dịch nhầm tên nhân vật '苏子悦' thành 'Tô Tử Duyệt'.",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "12": {
+      "issue": "Dịch nhầm tên nhân vật '苏子悦' thành 'Tô Tử Duyệt'.",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "19": {
+      "issue": "Dịch nhầm '苏子悦' thành 'Tô Tử Viễn' (nam).",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "22": {
+      "issue": "Dịch nhầm tên nhân vật '苏子悦' thành 'Tô Tử Nguyệt' và xưng hô 'tại hạ' không phù hợp với văn cảnh suy nghĩ nội tâm của Mạnh Kỳ.",
+      "suggestion": "Tô Tử Vuyết / ta"
+    },
+    "24": {
+      "issue": "Dịch nhầm '苏子悦' thành 'Tô Tử Nguyệt'.",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "25": {
+      "issue": "Dịch nhầm '苏子悦' thành 'Tô Tử Nguyệt'.",
+      "suggestion": "Tô Tử Vuyết"
+    },
+    "46": {
+      "issue": "Dùng từ 'tại hạ' không phù hợp với thân phận cha nói chuyện với con trai.",
+      "suggestion": "hoàng thượng quyền uy độc đoán, vi phụ cũng không rõ."
+    },
+    "52": {
+      "issue": "Dùng từ 'tại hạ' không phù hợp với thân phận cha nói chuyện với con trai.",
+      "suggestion": "Vì Tử Ngọc đã được quá kế cho mẹ ngươi, vi phụ buộc phải dẫn hắn."
+    },
+    "53": {
+      "issue": "Từ 'Phô' không có nghĩa tiếng Việt phù hợp trong ngữ cảnh miêu tả tiếng thở dài/thổi khí.",
+      "suggestion": "Hộc,"
+    },
+    "78": {
+      "issue": "Câu văn lậm cấu trúc Hán Việt, 'chỉ nhà Kha vô nhân' nghe cứng và chưa thoát ý.",
+      "suggestion": "Kha mỗ bế quan nhiều năm, vừa xuất quan đã nghe Cuồng Đao chê nhà họ Kha không có ai tài giỏi, có chuyện này không?"
+    }
+  }
+}

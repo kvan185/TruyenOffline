@@ -1,0 +1,101 @@
+{
+  "id": 506,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 106,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "4": {
+      "issue": "Đại nhật đông sinh là cấu trúc Hán Việt thô.",
+      "suggestion": "Mặt trời mọc ở hướng đông"
+    },
+    "6": {
+      "issue": "Đồng bồn là từ Hán Việt trơ trọi.",
+      "suggestion": "chậu đồng"
+    },
+    "14": {
+      "issue": "Hỗn độn bất an lạm dụng cấu trúc Hán và sai nghĩa.",
+      "suggestion": "hỗn độn không ngơi, hỗn loạn không thôi"
+    },
+    "16": {
+      "issue": "Giải khai hóa là cụm từ bị cụt nghĩa và thuần Hán.",
+      "suggestion": "giải trừ phép biến hóa"
+    },
+    "17": {
+      "issue": "Tay phải một nhiếp là cấu trúc Hán Việt cứng nhắc.",
+      "suggestion": "Tay phải trảo một cái"
+    },
+    "20": {
+      "issue": "Bản năng giơ tay trái lên che chắn chưa mượt.",
+      "suggestion": "theo bản năng giơ tay trái lên đỡ"
+    },
+    "21": {
+      "issue": "Sa hóa là thuật ngữ giữ nguyên nhưng vế trước từ nội mà ngoại dịch chưa thoát ý.",
+      "suggestion": "từ trong ra ngoài"
+    },
+    "25": {
+      "issue": "Ý chí phong nhuệ có lỗi chính tả phong nhuệ và lạm dụng từ Hán.",
+      "suggestion": "Sắc bén nhường ấy"
+    },
+    "28": {
+      "issue": "Quỷ lệ lục thạch là cụm từ Hán Việt gượng gạo.",
+      "suggestion": "Hòn đá quỷ màu lục"
+    },
+    "33": {
+      "issue": "Đốt cháy viện lạc, thiêu đốt Tắc La Cư bị lặp ý và dùng từ Hán.",
+      "suggestion": "thiêu rụi sân viện, đốt cháy Tắc La Cư"
+    },
+    "34": {
+      "issue": "Buộc phải là câu cụt lủn, thiếu chủ ngữ vị ngữ tự nhiên.",
+      "suggestion": "Bất đắc dĩ"
+    },
+    "35": {
+      "issue": "Độ hóa trong ngoặc kép không cần thiết nếu dịch thoát.",
+      "suggestion": "độ hóa"
+    },
+    "49": {
+      "issue": "Cụm từ 'phi phủ cơ quan, khai khởi trận pháp, một người không không nhi khởi' dịch cứng nhắc và lọt chữ Hán/sai nghĩa từ '枢机' và '腾空而起'.",
+      "suggestion": "Đại tướng quân Ô Tôn Kỳ, Quốc vương Diên Sư Xa cảm ứng được khí thế, một người bay đến trung tâm cơ quan khởi động trận pháp, một người tung người bay lên, lao về phía phủ Quốc Sư."
+    },
+    "63": {
+      "issue": "Cụm từ 'phía sau thanh cuồng đao' dịch sai, nguyên văn là chỉ cơ bắp sau lưng của Cuồng đao (Mạnh Kỳ).",
+      "suggestion": "chỉ thấy cơ bắp sau lưng Cuồng Đao phồng lên, mọc ra hai cánh tay!"
+    },
+    "68": {
+      "issue": "Từ 'hồi thủ phòng thủ' bị lặp từ và lậm cấu trúc.",
+      "suggestion": "không kịp thu thế phòng thủ."
+    },
+    "77": {
+      "issue": "Cụm từ 'thảm kêu' không tự nhiên bằng 'tiếng thảm thiết'.",
+      "suggestion": "Tắc La Cư phát ra tiếng kêu thảm thiết,"
+    },
+    "80": {
+      "issue": "Cụm 'không dám tin' hơi văn nói, cứng nghĩa.",
+      "suggestion": "Tràn ngập nỗi kinh hoàng, oán độc cùng sự khó tin."
+    },
+    "81": {
+      "issue": "Từ 'phiêu bạt' chưa sát nghĩa 'bôn ba' (chạy ngược chạy xuôi, bận rộn di chuyển).",
+      "suggestion": "Cuồng hành hơn hai mươi ngày, bôn ba mươi vạn dặm, chờ đợi một đêm, rốt cuộc cũng giết được Xà Dao!"
+    },
+    "87": {
+      "issue": "Giữ nguyên cấu trúc Hán 'tại thử' nghe rất ngô nghê trong tiếng Việt.",
+      "suggestion": "\"Cuồng Dao trảm Tắc La Cư ở đây!\""
+    },
+    "88": {
+      "issue": "Lặp lại lỗi 'tại thử' từ câu trước.",
+      "suggestion": "Cuồng Dao trảm Tắc La Cư ở đây... Ô Tôn Kỳ vừa kinh hãi vừa xấu hổ, cảm giác như bị ai đó tát cho một cái thật đau."
+    },
+    "97": {
+      "issue": "'Cẩu thả' hoàn toàn sai nghĩa với '鲁莽' (lỗ mãng, liều lĩnh, liều mạng).",
+      "suggestion": "Hắn ta lại lỗ mãng đến vậy!"
+    },
+    "102": {
+      "issue": "Dịch sai bét cụm '必须万魂噬神的狂刀' (Vạn hồn phệ thần Cuồng Dao / Tên Cuồng Dao hung ác tàn bạo, hoặc sát khí đằng đằng). 'Vạn Hồn Thi Thần' là dịch sai chữ '噬神' (phệ thần - cắn nuốt thần hồn).",
+      "suggestion": "Trong mắt hắn, tên Cuồng Dao giết người không chớp mắt chắc chắn đã sớm đào tẩu rồi!"
+    },
+    "105": {
+      "issue": "'Gieo mật' là dịch máy móc chữ '播密' (Bát Mật - tên một địa danh).",
+      "suggestion": "“Đến lúc phải đi Bát Mật rồi.”"
+    }
+  }
+}

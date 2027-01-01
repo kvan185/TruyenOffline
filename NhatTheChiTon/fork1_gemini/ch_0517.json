@@ -1,0 +1,53 @@
+{
+  "id": 517,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Túc Mệnh Dạ Xoa",
+      "suggestion": "Tác phẩm này bản dịch gốc thường dùng 'Tỏa Mệnh Dạ Xoa' cho 索命夜叉, cần kiểm tra lại xem có lệch với các chương trước không."
+    },
+    "13": {
+      "issue": "bị bức tường bị tương quy xà quấn quanh",
+      "suggestion": "Lỗi lặp từ 'bị' và Hán Việt 'tương quy xà' (hình tượng rùa rắn). Sửa lại: 'bị bức tường khắc hình quy xà quấn quanh'."
+    },
+    "15": {
+      "issue": "cơ nhục",
+      "suggestion": "Nên dùng từ thuần Việt 'bắp thịt' hoặc 'thịt da' thay vì giữ nguyên 'cơ nhục' nghe hơi cứng văn phong tiếng Trung."
+    },
+    "16": {
+      "issue": "khí thế trập sinh chí đỉnh phong, nội cảnh với ngoại thiên địa giao hội lưu động, bất cứ lúc nào cũng có thể bộc phát toàn lực nhất kích",
+      "suggestion": "Câu văn còn đậm chất convert, lạm dụng cấu trúc Hán Việt. Nên dịch mượt hơn: 'khí thế leo tới đỉnh phong, nội cảnh và ngoại thiên địa giao hòa, bất cứ lúc nào cũng có thể bộc phát đòn tấn công toàn lực!'"
+    },
+    "25": {
+      "issue": "Bạch Tuyết Tinh Thần Tướng",
+      "suggestion": "Bản dịch gốc 暴雪星辰相 nên dịch là 'Bạo Tuyết Tinh Thần Tướng' thay vì 'Bạch Tuyết' vì '暴雪' là bão tuyết/tuyết lớn."
+    },
+    "38": {
+      "issue": "cổ đại đại năng",
+      "suggestion": "Nên dịch là 'đại năng thượng cổ' nghe xuôi tai và đúng văn phong tiên hiệp hơn 'cổ đại đại năng'."
+    },
+    "61": {
+      "issue": "Dịch nhầm '冥皇' (Minh Hoàng) thành 'Hạng Hoàng'.",
+      "suggestion": "Đổi 'Đại Hạng Hoàng' thành 'vĩ đại Minh Hoàng'."
+    },
+    "62": {
+      "issue": "Dịch nhầm '冥皇' thành 'Hạng Hoàng'.",
+      "suggestion": "Đổi 'Hạng Hoàng' thành 'Minh Hoàng'."
+    },
+    "64": {
+      "issue": "Dịch nhầm '冥皇' thành 'Hạng Hoàng'.",
+      "suggestion": "Đổi 'Hạng Hoàng' thành 'Minh Hoàng'."
+    },
+    "65": {
+      "issue": "Dịch nhầm '冥皇' thành 'Hạng Hoàng'.",
+      "suggestion": "Đổi 'Hạng Hoàng' thành 'Minh Hoàng'."
+    },
+    "71": {
+      "issue": "Dịch nhầm '冥皇' thành 'Hạng Hoàng'.",
+      "suggestion": "Đổi 'Đại Hạng Hoàng' thành 'vĩ đại Minh Hoàng'."
+    }
+  }
+}

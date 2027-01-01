@@ -1,0 +1,21 @@
+{
+  "id": 516,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 91,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "58": {
+      "issue": "Lỗi ngắt câu giữa chừng (dấu chấm thay vì dấu phẩy).",
+      "suggestion": "...nếu bay lên, sẽ rơi thẳng xuống..."
+    },
+    "67": {
+      "issue": "Cụm từ 'bí mật nhập khẩu' lậm cấu trúc Hán và cứng nhắc.",
+      "suggestion": "...trừ phi mở ra lối vào bí mật, bằng không..."
+    },
+    "70": {
+      "issue": "Từ 'fùhé' (符合) bị dịch nhầm thành 'phù hợp' thay vì 'phụ họa/đồng ý', dẫn đến lỗi chính tả 'phụ hợp' thành 'sắp phụ hợp'.",
+      "suggestion": "Mạnh Kỳ đang định lên tiếng phụ họa, bỗng trong lòng khẽ động..."
+    }
+  }
+}

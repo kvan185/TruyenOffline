@@ -1,0 +1,49 @@
+{
+  "id": 525,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "16": {
+      "issue": "Dùng từ 'kéo sắt cày' lủng củng, không tự nhiên.",
+      "suggestion": "kéo cày sắt"
+    },
+    "17": {
+      "issue": "Lỗi dùng từ 'cũng đeo trường kiếm bên hông' lặp và cụm 'cử chỉ hào phóng' dịch chưa mượt so với '落落大方' (tự nhiên, thoải mái).",
+      "suggestion": "Cũng dắt trường kiếm bên hông, hai người sóng vai đi tới, vạt áo bay nhẹ theo gió, thật đúng là đẹp như tranh vẽ."
+    },
+    "21": {
+      "issue": "Dịch cụm '匠什么独具' bị lủng củng và gượng gạo.",
+      "suggestion": "khen hắn có tài khéo léo độc đáo, nhất định..."
+    },
+    "55": {
+      "issue": "Tên nhân vật 'Ô Dương' bị viết sai âm so với câu 54 '欧阳'",
+      "suggestion": "Âu Dương"
+    },
+    "64": {
+      "issue": "Tên nhân vật 'Oa Dương' bị viết sai âm so với câu 54 '欧阳'",
+      "suggestion": "Âu Dương"
+    },
+    "65": {
+      "issue": "Tên nhân vật 'Oa Dương' bị viết sai âm so với câu 54 '欧阳'",
+      "suggestion": "Âu Dương"
+    },
+    "68": {
+      "issue": "Tên 'Oa Dương Chinh' bị sai họ và thừa chữ 'Chinh'",
+      "suggestion": "Âu Dương"
+    },
+    "69": {
+      "issue": "Tên 'Oa Dương Chinh' bị sai họ và thừa chữ 'Chinh'",
+      "suggestion": "Âu Dương"
+    },
+    "79": {
+      "issue": "Từ '素袍' dịch là 'áo phàm' chưa chính xác, nên dịch là 'áo trắng' hoặc 'áo mộc mạc'",
+      "suggestion": "áo trắng"
+    },
+    "80": {
+      "issue": "Lỗi chính tả tên riêng: Oánh Dương Chinh",
+      "suggestion": "Âu Dương Chinh"
+    }
+  }
+}

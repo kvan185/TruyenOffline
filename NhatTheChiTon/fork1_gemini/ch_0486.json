@@ -1,0 +1,61 @@
+{
+  "id": 486,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "6": {
+      "issue": "Dịch '有刺客' thành 'Có ám sát' nghe không tự nhiên trong ngữ cảnh tiểu thuyết võ hiệp.",
+      "suggestion": "Có thích khách!"
+    },
+    "30": {
+      "issue": "Lạm dụng cấu trúc Hán Việt 'dương quần' thay vì thuần Việt.",
+      "suggestion": "như mãnh hổ vào bầy cừu"
+    },
+    "32": {
+      "issue": "Lỗi chính tả 'đển' và câu Hán Việt cứng nhắc 'nhà Ngọc gia'.",
+      "suggestion": "Ngọc gia nền móng không tệ"
+    },
+    "33": {
+      "issue": "Cụm từ 'Ca thủ Ngọc gia này người cùng kiếm' lộn xộn và sai chính tả.",
+      "suggestion": "Cao thủ Ngọc gia này người cùng kiếm nổ tung"
+    },
+    "43": {
+      "issue": "Dịch sai từ 'tiền nhân hậu quả' và 'ngọc long tử' (tên riêng Ngọc Lung Tử bị dịch sai thành ngọc long tử), 'tiểu tử' thay vì tiểu xưng hô, 'tề yến' thay vì dự yến.",
+      "suggestion": "Đồng tử Mạnh Kỳ co rút, đã hiểu rõ đầu đuôi câu chuyện, Ngọc Lung Tử chính là nguồn gốc xưng hô Tiểu Tử, Ngọc gia chính là thân phận thế gia ngoài mặt của La Giáo, không biết vì sao lộ vết tích, bị Tiên Trách phát hiện, nhân lúc bọn họ dự tiệc mà đột kích, đoạt Thánh Hoàng Ma Lệnh!"
+    },
+    "47": {
+      "issue": "Dịch sai 'Tô gia' thành 'tô gia' (cần viết hoa tên họ).",
+      "suggestion": "Sau khi thánh nữ lộ diện, hắn tuyệt không cho phép ba người Tô gia có cơ hội tạo ra đại động tĩnh!"
+    },
+    "52": {
+      "issue": "Dịch sai 'Trường quyền' (đây là roi/trường tiên).",
+      "suggestion": "Trường tiên và đao phong tương xướng, muốn quấn lấy. Nhưng Mạnh Kỳ đao bối, đao bính đều làm vũ khí, biến hóa liên miên."
+    },
+    "55": {
+      "issue": "Dịch sai 'Trường quyền' (phải là trường tiên/roi dài vì đoạn trên dùng roi).",
+      "suggestion": "Roi dài triển khai, tựa hồ hóa thành từng đạo lôi đình. Mỗi một kích đều quỷ mị nan ngôn, lại hợp với thế vận chuyển của thiên địa, diệu đến đỉnh phong."
+    },
+    "60": {
+      "issue": "Dịch sai 'xe phu' và 'Tô Tử Duệ' (Tên nhân vật là Tô Tử Huyết/Tô Tử Yến/Tô Tử Hồi? Nguyên tác là 苏子悦 - Tô Tử Duyệt, không phải Tử Duệ).",
+      "suggestion": "Tám nhát đao đầu đuôi nối liền nhau, chém khiến phu xe không khỏi phải mượn tốc độ Ngoại Cảnh để né tránh, còn Mạnh Kỳ thì trước thực sau hư. Bỗng nhiên hắn lùi lại, cán đao va chạm, Tô Tử Duyệt bay vút lên không trung, bay ra hơn mười trượng, đáp xuống bên cây, không cảm thấy đau đớn gì, nhưng đã ngất lịm đi."
+    },
+    "62": {
+      "issue": "Lỗi chính tả 'mà lại' viết sai thành 'mà起'.",
+      "suggestion": "“Đại ca tiện nghi của ta dường như đã đạt đến cảnh giới thiên nhân giao cảm, mà lại chưa dốc hết toàn lực, người không thể nhìn mặt bắt hình dong...” Ý niệm vừa lướt qua trong đầu Mạnh Kỳ, phu xe lại lao tới quấn lấy."
+    },
+    "66": {
+      "issue": "Lỗi ngữ pháp 'hai chỉ một tay' và 'phát nan'.",
+      "suggestion": "Đôi tay vốn có của hắn cầm tam tiêm lưỡng nhậm đao, áp chế gia chủ họ Ngọc, còn hai tay mới biến hóa ra, một tay cầm kiếm, một tay nắm đao, lúc đi qua nơi Mạnh Kỳ và phu xe giao thủ, bỗng nhiên ra tay, kéo cả phu xe vào vòng chiến."
+    },
+    "71": {
+      "issue": "Dịch sai 'tiếng trống linh' (空灵之声 là tiếng động không linh/u linh/thanh thoát).",
+      "suggestion": "Trong lòng Mạnh Kỳ dường như vang lên âm thanh không linh, tựa tự trào tựa than thở:"
+    },
+    "72": {
+      "issue": "Dịch thiếu từ 'công' (chàng/phu quân).",
+      "suggestion": "“Chẳng lẽ thiếp phải cứu công quân trăm lần ngàn lần, chàng mới tin tâm ý của thiếp sao?”"
+    }
+  }
+}

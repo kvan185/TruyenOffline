@@ -1,0 +1,29 @@
+{
+  "id": 482,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Lỗi đánh máy 'banh đầu'",
+      "suggestion": "ban đầu"
+    },
+    "35": {
+      "issue": "Sai thành ngữ 'dễ như trở bàn tay' hoặc 'gỡ rối', bản dịch dùng '引刃而解' (như trâu chém vào lưỡi dao hoặc dao bén chặt đứt)",
+      "suggestion": "dễ như trở bàn tay"
+    },
+    "53": {
+      "issue": "Tên riêng Cửu Tinh Kiếm / Tử Cực Kiếm dịch nhầm họ Tào",
+      "suggestion": "Đổi Tào Trác thành崔辙 (dịch chuẩn là Thôi Triệt)"
+    },
+    "57": {
+      "issue": "Lặp từ 'gợn sóng' trong cụm 'không gợn chút gợn sóng'",
+      "suggestion": "Không gợn chút tăm tích / không gợn chút gợn sóng -> không dấy lên chút gợn sóng"
+    },
+    "68": {
+      "issue": "Lỗi chính tả 'Không đọng thần sắc'",
+      "suggestion": "Hắn không đổi sắc nói:"
+    }
+  }
+}

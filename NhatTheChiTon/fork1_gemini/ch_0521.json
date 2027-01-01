@@ -1,0 +1,49 @@
+{
+  "id": 521,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "14": {
+      "issue": "Dịch thô cụm từ '内天地招式' thành 'chiêu thức Nội Thiên Địa' nghe cứng nhắc, lậm cấu trúc Hán. Nên dịch thoát nghĩa hơn theo văn phong võ hiệp.",
+      "suggestion": "chiêu thức nội thiên địa có thể hoàn thiện và trưởng thành"
+    },
+    "15": {
+      "issue": "Cụm từ 'đồng quy nhất chỉ' là sự pha trộn không chuẩn xác, trong tiếng Việt thông dụng là 'đồng quy vu tận' hoặc 'cùng chung một đích đến / quy về một mối'.",
+      "suggestion": "võ đạo và luyện khí đã quy về một mối"
+    },
+    "27": {
+      "issue": "Thành ngữ '好高骛远' dịch nguyên văn là 'hảo cao vãng viễn' (không có nghĩa trong tiếng Việt). Phải dịch thoát nghĩa là trèo cao, ham chuộng những điều xa xôi lớn lao.",
+      "suggestion": "chuyện này không thể ham cao chuộng xa"
+    },
+    "37": {
+      "issue": "Cụm từ 'Đợi đến khi Chi Vi sau' bị thiếu mất danh từ hoặc động từ phía sau (bản gốc: 等到芷微后), câu bị lủng củng.; Thành ngữ '他山之石可以攻玉' được dịch thành 'thạch của sơn khác có thể công ng玉' là dịch sai (giữ lại chữ Hán chưa Việt hóa hoàn toàn).",
+      "suggestion": "hòn đá núi khác có thể dùng để mài ngọc"
+    },
+    "39": {
+      "issue": "Cụm từ '表面运行路线' bị dịch ngược cấu trúc Hán-Việt thành 'Bề mặt vận hành tuyến'.",
+      "suggestion": "Đường vận hành ngoài mặt của tất cả công pháp trong Tiên Tích"
+    },
+    "48": {
+      "issue": "Dùng từ 'sự vật' (事物) cho nguyên liệu/vật phẩm đổi thưởng nghe không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "Hắn có quá nhiều thứ chờ Lục Đạo định giá, và rất nhiều bảo vật cần đổi lấy Thiện Công."
+    },
+    "49": {
+      "issue": "Từ '啧啧有声' ở đây diễn tả tiếng tặc lưỡi kinh ngạc, dịch 'hít hít mũi' là sai hành động.",
+      "suggestion": "Nàng tặc lưỡi liên hồi: “‘Thiên Tôn’ quả thật phi phàm, có thu hoạch gì không?”"
+    },
+    "54": {
+      "issue": "Dùng từ 'sự vật' (事物) không phù hợp khi chỉ đồ đạc, bảo vật.",
+      "suggestion": "Trong khi Bích Hỷ Nguyên Quân đang ngắm nhìn những thứ này, Mạnh Kỳ lặng lẽ lấy Huyền Thủy Đãng Ma Kỳ và mẩu xương bàn tay lấy từ chỗ lão Chung đầu ra, yêu cầu định giá."
+    },
+    "55": {
+      "issue": "Dùng sai từ 'xui phát' (âm Hán Việt không chuẩn cho từ 催发 trong bối cảnh này).",
+      "suggestion": "Do hư hỏng nghiêm trọng, thần dị ở cấp Ngoại Cảnh chỉ duy trì được ba năm. Nếu muốn thôi phát, có thể dùng hai lần với một nửa uy lực khi còn nguyên vẹn."
+    },
+    "57": {
+      "issue": "Lại mắc lỗi dùng từ 'xui phát'.",
+      "suggestion": "“Lưu ý, nếu người sử dụng chưa bước qua tầng Thiên Thê thứ nhất, thì không thể thôi phát.”"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 497,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "33": {
+      "issue": "Dùng từ 'kiếm chủy' chưa thuần Việt và không phổ thông trong văn học mạng, nên dùng 'mũi kiếm'.",
+      "suggestion": "Sắc mặt hắn biến đổi, trường kiếm dựng thẳng, mũi kiếm ngang với mi tâm, tựa như cầu nguyện tế thiên."
+    },
+    "49": {
+      "issue": "Lỗi dịch nghĩa \"宽袍大袖\" (áo rộng thùng thình/tay áo rộng lớn) thành \"rộng áo lớn tay\" nghe rất kỳ quái và lậm convert.",
+      "suggestion": "áo rộng tay dài hoặc tay áo thướt tha"
+    },
+    "66": {
+      "issue": "Cụm từ \"刀剑讲的所有故事\" bị dịch cứng là \"mọi câu chuyện mà đao kiếm kể ra\". Trong ngữ cảnh võ hiệp, đây là chiêu thức, thế đao thế kiếm.",
+      "suggestion": "mọi chiêu thức đao kiếm triển khai"
+    },
+    "69": {
+      "issue": "Câu \"若非强横，淡金闪耀\" bị thiếu danh từ (chắc là nhục thân/kim thân).",
+      "suggestion": "nếu không nhờ nhục thân cường hoành, kim quang lấp lánh"
+    },
+    "81": {
+      "issue": "Cụm từ 'buông mi mắt xuống' chưa tự nhiên, thuần Việt hơn nên dùng 'hạ mi mắt' hoặc 'rủ mi xuống'.",
+      "suggestion": "Nguyễn Ngọc Thư rủ mi xuống, thấp giọng tự lẩm bẩm:"
+    },
+    "83": {
+      "issue": "Từ 'vuốt ve' không phù hợp với hành động gảy đàn/khảy kiếm. 'Phượng múa' hoặc 'gảy' sẽ hợp nghĩa hơn.",
+      "suggestion": "Tê Phượng bay lên, tay ngọc gảy khẽ, tiếng phượng hót vang rền chín tầng trời!"
+    }
+  }
+}

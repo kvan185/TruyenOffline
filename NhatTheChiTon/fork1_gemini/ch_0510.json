@@ -1,0 +1,29 @@
+{
+  "id": 510,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "55": {
+      "issue": "Từ 'hờ hững' dùng sai ngữ cảnh khi dịch từ '隐约' (mờ ảo, thấp thoáng).",
+      "suggestion": "thấp thoáng toát ra ánh sáng u ám"
+    },
+    "59": {
+      "issue": "Thiếu từ tính từ sau 'phân森' (âm u lạnh lẽo).",
+      "suggestion": "ánh sáng u u, lạnh lẽo âm u"
+    },
+    "62": {
+      "issue": "Dịch sai '王氏卦盘' thành Bát quái bàn, đúng ra là Quái Bàn họ Vương theo đoạn [45].",
+      "suggestion": "Quái Bàn của họ Vương"
+    },
+    "74": {
+      "issue": "Dùng sai từ 'thẩm thấu' với cấu trúc '渗透着孟奇' (thấm vào/xâm nhập Mạnh Kỳ).",
+      "suggestion": "cố gắng xâm nhập vào người Mạnh Kỳ"
+    },
+    "82": {
+      "issue": "Tên riêng '毒手魔君' bị dịch thành Độc Thủ Ma Quân ở câu này, trong khi câu 80 và từ điển cố định là Độc Thủ Lang Quân (毒手郎君).",
+      "suggestion": "Đúng lúc này, hắn nghe thấy tiếng bước chân nhẹ nhàng truyền ra từ miếu thần, Độc Thủ Lang Quân đã hiện ra trong phạm vi cảm ứng!"
+    }
+  }
+}

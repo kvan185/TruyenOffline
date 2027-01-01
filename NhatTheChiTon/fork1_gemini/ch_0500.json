@@ -1,0 +1,61 @@
+{
+  "id": 500,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 162,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "20": {
+      "issue": "Dùng từ 'kéo dủi' là sai chính tả và không hợp ngữ cảnh.",
+      "suggestion": "kéo duỗi"
+    },
+    "38": {
+      "issue": "Dùng từ 'kéo dủi' là sai chính tả.",
+      "suggestion": "lôi kéo"
+    },
+    "66": {
+      "issue": "Dịch lặp từ và cứng nhắc đoạn 'gia tộc Đường', 'đi kinh'.",
+      "suggestion": "Nàng là huyết mạch của Đường gia ở Long Quận... Năm xưa Đường gia bị diệt môn... Cha nhân dịp vào kinh, đã đến Tây Châu..."
+    },
+    "80": {
+      "issue": "Dịch nhầm tên riêng '崔辙' thành 'Tẩy Trạch' (Cần giữ nguyên Thôi Triệt hoặc đúng theo từ điển, ở đây từ điển không khóa tên này nhưng dòng 81 dịch là Thôi Trạch, dòng 80 lại dịch Tẩy Trạch bị lệch)",
+      "suggestion": "Đổi Tẩy Trạch thành Thôi Triệt"
+    },
+    "81": {
+      "issue": "Dịch nhầm tên '崔辙' thành 'Tẩy Trạch'",
+      "suggestion": "Đổi Tẩy Trạch thành Thôi Triệt"
+    },
+    "93": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "97": {
+      "issue": "Dịch nhầm tên '崔辙' thành 'Tẩy Trạch'",
+      "suggestion": "Đổi Tẩy Trạch thành Thôi Triệt"
+    },
+    "103": {
+      "issue": "Tên nhân vật '苏子悦' dịch là 'Tô Tử Diễm' nhưng ở các đoạn sau có chỗ dịch là 'Tô Tử Diễm' hoặc 'Tô Tử Yết', cần thống nhất (hoặc 'Tô Tử Duyệt')",
+      "suggestion": "Thống nhất dịch 苏子悦 thành Tô Tử Duyệt"
+    },
+    "139": {
+      "issue": "Dùng từ 'thủy tửu' mang tính Hán Việt thô, không tự nhiên trong văn phong tiên hiệp tiếng Việt.",
+      "suggestion": "nếm thử rượu ngon."
+    },
+    "140": {
+      "issue": "Dùng từ 'Hừ' cho âm '咦' là không chuẩn (Hừ biểu thị bất mãn, 咦 biểu thị ngạc nhiên/ồ).",
+      "suggestion": "Ồ,"
+    },
+    "141": {
+      "issue": "Cụm 'nhưng tại trường chúng nhân' lậm cấu trúc Hán Việt, cứng nhắc.",
+      "suggestion": "nhưng những người có mặt không ai còn tâm trạng thưởng thức."
+    },
+    "150": {
+      "issue": "Dùng 'Hừ' cho '轻咦' tương tự lỗi ở câu 140.",
+      "suggestion": "“Ồ?”"
+    },
+    "161": {
+      "issue": "Chữ 'Tráng' ở đầu câu thơ tiếng Việt bị thừa và sai nguyên tác thơ cổ.",
+      "suggestion": "Mãn đường hoa say ba nghìn khách, nhất kiếm sương hàn mười bốn châu!"
+    }
+  }
+}

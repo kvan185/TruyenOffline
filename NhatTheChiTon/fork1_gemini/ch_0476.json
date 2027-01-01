@@ -1,0 +1,49 @@
+{
+  "id": 476,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "11": {
+      "issue": "Dùng từ 'thần bộc' không đúng ngữ cảnh võ hiệp (bộc là đầy tớ). Cần dùng 'thần bộ' (bổ kho đầu/thần bộ).",
+      "suggestion": "Tứ gia Tô chính là \"Kim nhãn thần bộ\" Tô Việt, một trong Bát đại thần bộ, chỉ còn một bước nữa là đạt đến cảnh giới Tông Sư."
+    },
+    "20": {
+      "issue": "Từ 'tên đàn ông mặt ngựa' lặp lại nhiều lần nghe thô, dùng 'nam tử mặt ngựa' mượt hơn.",
+      "suggestion": "Nhìn bóng dáng áo xanh phía trước, vạt áo khẽ lay động trong gió, ngắm bước chân Mạnh Kỳ vừa trầm ổn vừa phóng khoáng, cảm nhận được khí chất thiên thành tự nhiên trong từng cử chỉ, nam tử mặt ngựa không kìm được thầm thở dài một tiếng. Chỉ trong vài năm ngắn ngủi, nhị thiếu gia đã thực sự trở thành cao thủ chân chính, ngang dọc giang hồ, mang trên mình danh tiếng cuồng ngạo."
+    },
+    "27": {
+      "issue": "Cụm 'sự sinh tử của hoa cỏ' nghe cứng và không tự nhiên trong tiếng Việt.",
+      "suggestion": "“Nhị thiếu gia, trong nhà không có gì tu sửa, ngoài hoa cỏ tàn úa rồi sinh trưởng, mọi thứ đều y hệt như lúc ngài rời đi.”"
+    },
+    "31": {
+      "issue": "Từ 'đức hạnh hay tài năng' dịch thoát ý chữ '何德何能' chưa sát nghĩa võ hiệp ('tài đức gì').",
+      "suggestion": "Các gia đinh, tỳ nữ đi ngang qua đều tò mò nhìn họ. Chung thúc được Hầu gia tin tưởng sâu sắc, hiếm khi đích thân dẫn khách, thiếu niên này có tài đức gì mà khiến Chung thúc cung kính đến vậy?"
+    },
+    "34": {
+      "issue": "Cụm 'đang ở đỉnh cao phong ba' dịch chưa mượt từ '风头正劲' (đang nổi đình nổi đám / danh tiếng đang lẫy lừng).",
+      "suggestion": "“Chẳng lẽ, chẳng lẽ là?” Mọi người lập tức tỉnh ngộ, người đó hiện đang ở Thần Đô, danh tiếng đang lẫy lừng!"
+    },
+    "39": {
+      "issue": "Dùng 'đệ muội' thay vì 'anh em' cho chuẩn xác ngữ pháp.",
+      "suggestion": "Tên đàn ông mặt ngựa sợ Mạnh Kỳ rời nhà nhiều năm, không nhận ra dung mạo đã trưởng thành của huynh đệ tỷ muội, vội nói: “Vị này là tứ thiếu gia, nhi tử thứ hai của Ngũ gia, đã được quá kế cho phu nhân. Đây là lục tiểu thư, muội muội cùng cha mẹ với ngài.”"
+    },
+    "42": {
+      "issue": "Lỗi đánh máy trong biệt hiệu của Tô Việt (Kim Thần Thần Bộ thành Kim Thần Thần Bộ, đoạn sau ở câu 52, 63, 79 lại dùng Kim Thần Thần Bộc).",
+      "suggestion": "Kim Thần Thần Bộ"
+    },
+    "63": {
+      "issue": "Lỗi đánh máy 'Kim Thần Thần Bộc'.",
+      "suggestion": "Kim Thần Thần Bộ"
+    },
+    "75": {
+      "issue": "Lỗi chính tả '挥手既有', '既' phải là '即' (vẫy tay là có).",
+      "suggestion": "vẫy tay là có"
+    },
+    "79": {
+      "issue": "Lỗi đánh máy 'Kim Thần Thần Bộc'.",
+      "suggestion": "Kim Thần Thần Bộ"
+    }
+  }
+}

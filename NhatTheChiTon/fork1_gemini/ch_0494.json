@@ -1,0 +1,117 @@
+{
+  "id": 494,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 189,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "20": {
+      "issue": "Đổi đại từ xưng hô từ Phàn Trường Miêu sang Phan Trường Miêu không nhất quán với đoạn trước.",
+      "suggestion": "Đổi Phàn Trường Miêu thành Phan Trường Miêu."
+    },
+    "21": {
+      "issue": "Đổi họ của nhân vật từ Phan sang Phàn ở giữa chương.",
+      "suggestion": "Đổi Phàn Trường Miêu thành Phan Trường Miêu."
+    },
+    "24": {
+      "issue": "Đổi họ nhân vật.",
+      "suggestion": "Đổi Phàn Trường Miêu thành Phan Trường Miêu."
+    },
+    "25": {
+      "issue": "Đổi họ nhân vật.",
+      "suggestion": "Đổi Phàn Trường Miêu thành Phan Trường Miêu."
+    },
+    "30": {
+      "issue": "Đổi họ nhân vật.",
+      "suggestion": "Đổi Phàn Trường Miêu thành Phan Trường Miêu."
+    },
+    "34": {
+      "issue": "Đổi họ nhân vật.",
+      "suggestion": "Đổi Phàn Trường Miêu thành Phan Trường Miêu."
+    },
+    "45": {
+      "issue": "Dùng sai tên nhân vật: 魏王 dịch là Uý Vương, trong khi các đoạn khác và từ điển đều là Ngụy Vương.",
+      "suggestion": "Ngụy Vương"
+    },
+    "49": {
+      "issue": "Từ 'chồm hổm' (ngồi xổm) sai nghĩa với '张牙舞爪' (nhe nanh múa vuốt/vung nanh múa vuốt của rồng).",
+      "suggestion": "nhe nanh múa vuốt"
+    },
+    "50": {
+      "issue": "Câu dịch thiếu mượt, 'Long Thiên Tử' bị cụt nghĩa so với '真龙天子' (Chân Long Thiên Tử).",
+      "suggestion": "Chân Long Thiên Tử..."
+    },
+    "53": {
+      "issue": "Từ '脑门' (trán/đầu) bị dịch thành 'trán' nhưng kết hợp với '金印' (kim ấn) rơi xuống có thể dùng từ 'đỉnh đầu' hoặc 'trán' cho chuẩn phong cách tiên hiệp.",
+      "suggestion": "đỉnh đầu"
+    },
+    "61": {
+      "issue": "Dùng sai tên nhân vật: 魏王 dịch là Uý Vương.",
+      "suggestion": "Ngụy Vương"
+    },
+    "62": {
+      "issue": "Lỗi dịch tên bảo vật: '真皇玺' là Chân Hoàng Tỷ, không phải 'Chân Hoàng Ấp'.",
+      "suggestion": "Chân Hoàng Tỷ"
+    },
+    "66": {
+      "issue": "Dùng sai tên nhân vật: 魏王 dịch là Uý Vương.",
+      "suggestion": "Ngụy Vương"
+    },
+    "85": {
+      "issue": "Lỗi chính tả 'cùn cùn lai'.",
+      "suggestion": "cuồn cuộn lai"
+    },
+    "119": {
+      "issue": "Thiếu động từ 'cảm nhận được' hoặc 'chạm đến' (隐约到了).",
+      "suggestion": "Mạnh Kỳ mơ hồ cảm nhận được hơi thở của..."
+    },
+    "127": {
+      "issue": "Thiếu từ 'hơn' hoặc 'nửa bước' dịch chưa thoát ý '亦差半步' (cũng kém nửa bước)",
+      "suggestion": "chẳng lẽ Cuồng Dao đứng đầu Nhân Bảng cũng kém nửa bước so với việc cảm ngộ bia đá?"
+    },
+    "140": {
+      "issue": "Lỗi dấu câu ngắt câu giữa chừng: 'biên đá. Không có...'",
+      "suggestion": "thấy cả hai đều đang chăm chú nhìn vào bia đá, không có thất vọng, chỉ có nghi hoặc."
+    },
+    "145": {
+      "issue": "Lỗi ngắt câu vô cớ thành câu độc lập với dấu chấm: 'Cùng lúc đó. Bên trong...'",
+      "suggestion": "Cùng lúc đó, bên trong khối màu xám trắng dường như có khí tức bùng phát, hòa nhập vào cảm giác ấy."
+    },
+    "147": {
+      "issue": "Lỗi ngắt câu vô cớ thành câu độc lập với dấu chấm: 'Lúc này. Mạnh Kỳ...'",
+      "suggestion": "Lúc này, Mạnh Kỳ mở mắt, đứng dậy hành lễ, rồi bước lên cao đài."
+    },
+    "150": {
+      "issue": "Lỗi ngắt câu vô cớ thành câu độc lập với dấu chấm: 'thiên địa. Hắn...'",
+      "suggestion": "Về mặt ngộ tính và suy ngẫm đối với đạo lý thiên địa, hắn còn kém Phàn Trường Miêu..."
+    },
+    "154": {
+      "issue": "Dùng từ 'kẻ dưỡng khí' nghe không mượt và Hán Việt đối với '养气如王载' (định lực như Vương Tái / người dưỡng khí công như Vương Tái)",
+      "suggestion": "Định lực như Vương Tái cũng phải ngẩn người trợn mắt, điều này đã vượt quá sức tưởng tượng của hắn."
+    },
+    "158": {
+      "issue": "Tên riêng '崔清羽' dịch nhầm thành 'Tể Thanh Vũ' (họ Thôi phải là Thôi Thanh Vũ), và '司马石' dịch nhầm thành 'Mã Thạch' (phải là Tư Mã Thạch)",
+      "suggestion": "Đại gia chủ đời đương nhiệm của Thôi gia là Thôi Thanh Vũ đặt bàn tay phải lên đầu gối, bất giác giật nhẹ một cái, Tổng bộ đầu Lục Phiến Môn Tư Mã Thạch khẽ hít một hơi."
+    },
+    "163": {
+      "issue": "Tiếng vỡ vụn rầm rầm",
+      "suggestion": "Tiếng vỡ vụn lách tách"
+    },
+    "164": {
+      "issue": "thở dài một hơi",
+      "suggestion": "thở phào một hơi"
+    },
+    "167": {
+      "issue": "cơ duyên",
+      "suggestion": "cơ hội"
+    },
+    "173": {
+      "issue": "đệ nhất mạnh nhất",
+      "suggestion": "mạnh nhất"
+    },
+    "179": {
+      "issue": "Cái gì cũng có lần đầu tiên",
+      "suggestion": "Chuyện gì cũng có lần đầu"
+    }
+  }
+}

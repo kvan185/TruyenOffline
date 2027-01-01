@@ -1,0 +1,113 @@
+{
+  "id": 522,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 4,
+  "flagged_count": 26,
+  "flagged": {
+    "5": {
+      "issue": "Dùng từ 'cọng' không phù hợp với 'thủ cốt' (xương tay/cốt)",
+      "suggestion": "khúc thủ cốt"
+    },
+    "23": {
+      "issue": "Dịch 'tước mệnh' cho '索命' là sai nghĩa (索命 nghĩa là đòi mạng/tước mạng, nhưng cụm Ác Quỷ Sách Mệnh/Ác Quỷ Đoạt Mệnh mới thuần Việt hơn)",
+      "suggestion": "Ác Quỷ Đoạt Mệnh Thạch"
+    },
+    "25": {
+      "issue": "Câu văn bị lủng củng đoạn cuối 'có lẽ mình có thể chống...'",
+      "suggestion": "biết đâu bản thân có thể chống lại sát kiếp"
+    },
+    "31": {
+      "issue": "Thành ngữ 'Ngươi còn thà đi cướp' không thuận tai",
+      "suggestion": "Ngươi thà đi cướp còn hơn!"
+    },
+    "40": {
+      "issue": "Dùng từ 'Cát Sa' chưa thống nhất với bản gốc '黄沙' (Hoàng Sa/cát vàng), đồng thời 'Cát Sa loại thần công' lậm cấu trúc Hán.",
+      "suggestion": "“Hoàng Sa chi tinh, thiên tài địa bảo, có thể dùng để tu luyện thần công loại hoàng sa hoặc luyện chế bảo binh tương tự, giá trị một nghìn bốn trăm thiện công, có thể đổi lấy tám trăm thiện công.”"
+    },
+    "41": {
+      "issue": "Cụm 'lợi khí cấp sự vật (cực phẩm), chỉ có thu vật chi năng' quá cứng nhắc và lậm văn phong convert.",
+      "suggestion": "“Túi Cửu Cung bán thành phẩm, vật phẩm cấp lợi khí (cực phẩm), chỉ có năng lực thu nhỏ đồ vật. Giá trị tám trăm thiện công, có thể đổi lấy tám mươi thiện công.”"
+    },
+    "42": {
+      "issue": "Lỗi convert nguyên văn 'hãn bạc' và 'diệc hội quên tiền trần'.",
+      "suggestion": "“Hoa Vô Ưu, được tưới tắm bằng nước Hoàng Tuyền nhạt, có thể dùng để luyện chế nước Vong Ưu. Người ở cảnh giới Ngoại Cảnh uống vào cũng sẽ quên chuyện cũ,”"
+    },
+    "43": {
+      "issue": "Nhiều cụm từ Hán Việt thô và lậm convert: 'niên đại bất túc', 'hiệu quả bất túc', 'nhất đóa', 'ngũ thập cửu đóa'.",
+      "suggestion": "nhưng chịu sự áp chế của Huyền Thủy Hồng Vụ, vượt quá một niên hạn nhất định sẽ khô héo, cho nên niên hạn không đủ. Hiệu quả luyện chế nước Vong Ưu không tốt, chỉ là vật phẩm cấp lợi khí, một đóa trị giá chín trăm thiện công. Có thể đổi lấy chín mươi thiện công, tổng cộng năm mươi chín đóa.”"
+    },
+    "44": {
+      "issue": "Câu văn chưa thoát ý convert ('ngẩn ngơ như gỗ đá').",
+      "suggestion": "Mạnh Kỳ nghe đến ngây cả người, nếu bản thân có được hoa Vô Ưu trước khi bước vào Ngoại Cảnh, chẳng phải là..."
+    },
+    "45": {
+      "issue": "Dính từ convert: 'đem'; Cấu trúc 'có thể đem... bán cho...' lậm Hán ngữ.",
+      "suggestion": "Hắn phắt nhìn sang Khúc Cửu Nương: “Nguyên Quân, có thể bán vật phẩm cấp lợi khí cho tiểu đội Khai Khiếu không?”"
+    },
+    "46": {
+      "issue": "Tên nhân vật 'Bích Huyên' sai chính tả so với các chương trước (Bích Xỉa/Bích X霞), cụm 'sớm đã thử qua thâm thụ thương hại ngữ khí' sai nghĩa và tối nghĩa.",
+      "suggestion": "Bích Xỉa Nguyên Quân dùng điệu bộ của kẻ từng nếm đủ cay đắng nói: “Ngươi dù có bán cho bọn họ năm trăm thiện công, cuối cùng nhận lại cũng chỉ có năm mươi thiện công, đều bị Lục Đạo nuốt mất rồi!”"
+    },
+    "47": {
+      "issue": "Dính từ convert: 'đem'; Cụm 'nhất vạn nhị thiên lục bách tứ thập ngũ' giữ nguyên dạng Hán Việt dài dòng.",
+      "suggestion": "Được rồi, làm người không thể quá tham lam…… Mạnh Kỳ đem những thứ này đổi sạch, cộng thêm Xước Mệnh Ác Quỷ Thạch lúc nãy và số dư trước đó, tổng cộng có một vạn hai nghìn sáu trăm bốn mươi lăm thiện công."
+    },
+    "48": {
+      "issue": "Dính từ convert: 'đem'; Lỗi cấu trúc 'huá la la', 'ánh mắt ai thương', 'đem nhiều thiện công này cùng cướp qua', 'vạn thiện công kinh nghiệm'.",
+      "suggestion": "Nhìn Mạnh Kỳ rào rào thu về một khoản thiện công lớn như vậy, ánh mắt Khúc Cửu Nương đầy đau đớn, hận không thể cướp luôn từng ấy thiện công đi. Với thực lực hiện tại của nàng, chưa từng có trải nghiệm sở hữu cả vạn thiện công bao giờ!"
+    },
+    "49": {
+      "issue": "Dính từ convert: 'đem'; Cụm 'tư lượng gian', 'nhất vật', 'đem tay vươn về phía' lậm Hán ngữ.",
+      "suggestion": "Đổi thứ gì tốt đây…… Mạnh Kỳ đang suy tính, chợt nhớ tới một vật, liền thò tay vào vòng Giới Tử."
+    },
+    "51": {
+      "issue": "Thiếu từ liên kết trong câu liệt kê.",
+      "suggestion": "Mạnh Kỳ lấy ra chìa khóa đồng của Tắc La Cư và An Quốc Tà, cùng với khối lệnh bài kỳ lạ phi kim phi thạch, phi mộc phi tơ kia."
+    },
+    "52": {
+      "issue": "Thiếu từ nối 'chìa khóa của...'.",
+      "suggestion": "“Chìa khóa của một tòa kho hàng, nếu cần địa chỉ cụ thể: hai trăm thiện công.”"
+    },
+    "53": {
+      "issue": "Thiếu từ nối tương tự câu 52.",
+      "suggestion": "“Chìa khóa của một tòa tiểu viện, nếu cần địa chỉ cụ thể: hai trăm thiện công.”"
+    },
+    "54": {
+      "issue": "Lỗi convert dày đặc: 'khác khóa', 'định giá kết quả', 'đố tính thâm trọng', 'phạm không được'.",
+      "suggestion": "Trừ chiếc chìa khóa giống với của Tắc La Cư ra, những chiếc chìa khóa khác của An Quốc Tà đều cho kết quả giám định như vậy. Mạnh Kỳ ngẫm nghĩ một lúc, không chọn lấy địa chỉ cụ thể, bởi vì trong chỗ cất giấu của An Quốc Tà chưa chắc đã có lợi khí hay vật phẩm quý giá gì. Bản thân hắn không phải kẻ thích đánh bạc liều lĩnh, không đáng để phung phí số thiện công này. Trước kia hắn cũng nghĩ vậy nên chưa từng thử."
+    },
+    "55": {
+      "issue": "Lỗi thiếu từ 'chìa khóa của...'.",
+      "suggestion": "“Chìa khóa của một tòa viện tử bí mật, nếu cần địa chỉ cụ thể: năm trăm thiện công.”"
+    },
+    "57": {
+      "issue": "Nhiều chỗ lậm convert: 'nhất thiên ngũ bách', 'kiện vật phẩm giá trị', 'trù lượng', 'đắc tự', 'khai khởi hắn nhất xử tàng bảo địa', 'có hay không hứng thú đi tìm một tìm'.",
+      "suggestion": "Tính ra đã có một nghìn rưỡi thiện công, Mạnh Kỳ cảm thấy giá trị của món đồ đó e rằng còn cao hơn thế, bèn ngẫm nghĩ rồi lại cười nói với Khúc Cửu Nương: “Nguyên Quân, chuỗi chìa khóa này lấy được từ An Quốc Tà, mỗi chiếc đều có thể mở một nơi giấu bảo vật của hắn. Hắn là đại đạo tặc độc hành nổi danh ở Hãn Hải, trân bảo tuyệt đối không ít. Dù bị hạn chế bởi cảnh giới, chắc cũng kiếm được không ít thiện công, cô có hứng thú đi tìm thử không?”"
+    },
+    "58": {
+      "issue": "Từ 'bán hưởng' giữ nguyên tiếng Trung.",
+      "suggestion": "Bích Xỉa Nguyên Quân trầm ngâm một hồi lâu: “Tám trăm thiện công, không thể nhiều hơn nữa.”"
+    },
+    "59": {
+      "issue": "Lỗi thành ngữ convert 'chận đinh quyết sắt'.",
+      "suggestion": "“Được.” Mạnh Kỳ chém đinh chặt sắt đáp ứng."
+    },
+    "60": {
+      "issue": "Lỗi chính tả tên nhân vật 'Khư Cửu Nương'.",
+      "suggestion": "Điều này khiến Khúc Cửu Nương thầm hối hận, sớm biết thế đã ra giá sáu trăm thiện công!"
+    },
+    "61": {
+      "issue": "Lỗi chính tả tên nhân vật 'Khư Cửu Nương'.",
+      "suggestion": "Có Khúc Cửu Nương gánh vác phần lớn thiện công, Mạnh Kỳ chọn đổi:"
+    },
+    "62": {
+      "issue": "Thứ tự địa danh bị đảo ngược so với phong cách tiếng Việt.",
+      "suggestion": "“Nằm ở phố Quảng Lăng, Ngư Hải...”"
+    },
+    "64": {
+      "issue": "Dấu ngoặc đơn thừa ở cuối câu.",
+      "suggestion": "Sâm La Vạn Tượng Môn, cái tên này nghe thật cao sang kỳ vĩ... Mạnh Kỳ ngẩn ngơ một lúc."
+    }
+  }
+}

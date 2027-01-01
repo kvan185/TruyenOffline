@@ -1,0 +1,61 @@
+{
+  "id": 499,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 5,
+  "flagged_count": 13,
+  "flagged": {
+    "36": {
+      "issue": "Câu dịch bị cụt ở cuối đoạn.",
+      "suggestion": "Bổ sung hoàn chỉnh phần dịch còn thiếu của câu: '...sự đáng sợ và phản ph噬 của Liệt Thiên Biến Địa Khúc qua đó đủ thấy rõ!'"
+    },
+    "48": {
+      "issue": "Dùng từ 'Thần Bộc' không khớp ngữ cảnh '神捕' (thần bộ/bổ đầu).",
+      "suggestion": "Đổi 'Thần Bộc' thành 'Thần Bổ' hoặc 'bổ đầu'."
+    },
+    "50": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '足足' chưa dịch.",
+      "suggestion": "Đổi 'già đi足足 ba mươi tuổi' thành 'già đi tròn ba mươi tuổi'."
+    },
+    "51": {
+      "issue": "Cụm từ 'không đánh giáng thế gia' cấu trúc lủng củng và sai nghĩa của '不打击世家' (không đả kích thế gia).",
+      "suggestion": "Đổi thành 'tuy không đả kích thế gia'."
+    },
+    "57": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm từ Hán Việt '浩浩荡荡' chưa dịch.",
+      "suggestion": "Dịch bổ sung '浩浩荡荡' thành 'cuồn cuộn cuồn cuộn' hoặc 'hạo hạo đãng đãng'."
+    },
+    "58": {
+      "issue": "Dấu chấm sai quy cách trong câu 'Trận pháp như nước.'",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'Trận pháp như nước, hơi thở...'"
+    },
+    "60": {
+      "issue": "Tên nhân vật '司马石' (Tư Mã Thạch) bị dịch nhầm thành 'Tả Mã Thạch'.",
+      "suggestion": "Đổi 'Tả Mã Thạch' thành 'Tư Mã Thạch'."
+    },
+    "64": {
+      "issue": "Dịch từ '紫霞' (tử hà - mây tím/tử khí) thành 'tử hạc' là sai nghĩa.",
+      "suggestion": "Đổi 'tử hạc' thành 'tử hà' hoặc 'ráng tím'."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; Còn sót cụm chữ Hán '眼看' chưa dịch.",
+      "suggestion": "Dịch bổ sung thành 'chớp mắt sắp bị nó chém vào hoàng宫'."
+    },
+    "73": {
+      "issue": "Nhân vật '渡世法王' (Độ Thế Pháp Vương) bị đổi thành 'Chân Không Pháp Vương' không nhất quán với đoạn trước và bản gốc.",
+      "suggestion": "Đổi 'Chân Không Pháp Vương' thành 'Độ Thế Pháp Vương'."
+    },
+    "80": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' chưa được dịch.",
+      "suggestion": "Bành! Các cung các gần Thái Cực Điện bị hỗn độn nhấn chìm, kim quang vừa mới lóe lên, lập tức bị nuốt chửng."
+    },
+    "83": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '旋即' chưa được dịch.",
+      "suggestion": "Trận chiến giữa không trung đột ngột dừng lại, ngón tay trắng muốt sững sờ, nhanh chóng biến mất, hòa vào hư không."
+    },
+    "85": {
+      "issue": "Dịch sai '神捕' (Thần Bổ - chức vị trong Lục Phiến Môn) thành 'Thần Bộc'.",
+      "suggestion": "Tư Mã Thạch và một vài vị Thần Bổ biết rõ kế hoạch đều dừng tay, không còn kháng cự."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 483,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "25": {
+      "issue": "Dịch nhầm tên riêng '桓侯府' thành 'Hoành Hầu phủ', trước đó đã dịch chuẩn là 'phủ Hoàn Hầu'.",
+      "suggestion": "phủ Hoàn Hầu"
+    },
+    "26": {
+      "issue": "Cụm 'lại nghiêm trang sắc mặt' lậm cấu trúc Hán (hành văn cứng).",
+      "suggestion": "nhưng đi được vài bước, sắc mặt Mạnh Kỳ lại trở nên nghiêm nghị"
+    },
+    "54": {
+      "issue": "Dấu chấm giữa câu làm đứt quãng: 'thành viên Tiên Tích. Hắn cũng không thể'",
+      "suggestion": "Thành viên Tiên Tích, hắn cũng không thể"
+    },
+    "63": {
+      "issue": "Tên nhân vật bị đổi thành 'Quảng Thành Thiên Tử' (trong khi trước và sau đều là Quảng Thành Thiên Tôn)",
+      "suggestion": "Quảng Thành Thiên Tôn"
+    },
+    "73": {
+      "issue": "Dịch sai từ '真广' (chân quảng = thật rộng lớn/quá rộng) thành tên riêng 'Chân Quảng'",
+      "suggestion": "Nhiệm vụ này liên quan rộng thật..."
+    }
+  }
+}

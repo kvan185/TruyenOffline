@@ -1,0 +1,49 @@
+{
+  "id": 485,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "35": {
+      "issue": "Đại từ xung đột ngôi xưng ('phụ thân ta')",
+      "suggestion": "Sửa thành 'phụ thân' hoặc 'ta' cho đúng ngữ cảnh cha nói chuyện với con."
+    },
+    "41": {
+      "issue": "Tên nhân vật bị dịch sai thành Tô Tử Diệt",
+      "suggestion": "Tô Tử Duyệt"
+    },
+    "42": {
+      "issue": "Tên nhân vật bị dịch sai thành Tô Tử Diệt",
+      "suggestion": "Tô Tử Duyệt"
+    },
+    "43": {
+      "issue": "Tên nhân vật bị dịch sai thành Tô Tử Diệt",
+      "suggestion": "Tô Tử Duyệt"
+    },
+    "45": {
+      "issue": "Tên nhân vật bị dịch sai thành Tô Tử Diệt",
+      "suggestion": "Tô Tử Duyệt"
+    },
+    "47": {
+      "issue": "Đại từ xung hô 'Đạo huynh' không khớp ngữ cảnh gia đình",
+      "suggestion": "Huynh"
+    },
+    "48": {
+      "issue": "Câu văn bị cụt nghĩa '一副的模样' và tên nhân vật sai",
+      "suggestion": "Tô Tử Duyệt làm bộ dáng ra vẻ"
+    },
+    "58": {
+      "issue": "Tên nhân vật sai và dịch sai sắc thái '懊恼'",
+      "suggestion": "Tô Tử Duyệt vỗ tay, có chút ảo não nói"
+    },
+    "64": {
+      "issue": "Tên nhân vật bị dịch sai thành Tử Duyệt",
+      "suggestion": "Tử Viễn"
+    },
+    "67": {
+      "issue": "Tên nhân vật bị dịch sai thành Tô Tử Duyệt",
+      "suggestion": "Tô Tử Duyệt"
+    }
+  }
+}

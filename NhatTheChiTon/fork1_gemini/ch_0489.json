@@ -1,0 +1,33 @@
+{
+  "id": 489,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "8": {
+      "issue": "Câu 'Đợi ta lớn lên, sẽ bảo vệ mẹ, đánh bại cha xấu xa!' hơi thô, chưa đủ nét văn phong cổ trang/tiên hiệp của trẻ nhỏ.",
+      "suggestion": "Đợi ta lớn lên, sẽ bảo vệ mẹ, đánh bại người cha tồi kia!"
+    },
+    "19": {
+      "issue": "'Xuân dương sau khi bản thể bị ngươi đột kích' cấu trúc lủng củng, lậm convert.",
+      "suggestion": "Mùa xuân sau khi bản thể bị ngươi đột kích..."
+    },
+    "21": {
+      "issue": "Dư thừa và lủng củng ở đoạn 'Nhưng sau khi ký ức bản thân tỉnh giấc, Dương Xuân...'",
+      "suggestion": "Nhưng vào mùa xuân sau khi tự mình tỉnh lại ký ức, Ngọc Long Tử du lịch đến Thần Đô..."
+    },
+    "26": {
+      "issue": "'ngàn thái vạn hình' dùng từ Hán Việt chưa mượt, 'nhỏ giọt không rò rỉ' là dịch thô từ '滴水不漏'.; 'cái dược tráp kia' dịch thô từ '药渣' (dược tra/bã thuốc). Ở các chương trước 药渣 đã được dịch là dược tra hoặc cặn thuốc.",
+      "suggestion": "...không, cái bã thuốc kia dẫn động đại trận..."
+    },
+    "35": {
+      "issue": "'chết tại trường' là lỗi convert từ '当场死掉' (chết tại chỗ).",
+      "suggestion": "...chỉ cần không chết ngay tại chỗ, tổng hội có cơ hội."
+    },
+    "38": {
+      "issue": "Tên nhân vật bị gõ sai dấu thành Liễu Sấu Ngọc.",
+      "suggestion": "Liễu Thục Ngọc trong lòng đánh trống..."
+    }
+  }
+}

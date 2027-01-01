@@ -1,0 +1,45 @@
+{
+  "id": 520,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "6": {
+      "issue": "Dịch nhầm 'sắt xích' thành 'sắt xích', đoạn trước có chữ '铁链' (thiết liên) nhưng 'sắt xích' nghe thô, hơn nữa tiếng Việt thường dùng 'xiềng x sắt' hoặc giữ nguyên 'xích sắt'.",
+      "suggestion": "liếc nhìn 'xích sắt' tự động 'mở khóa' do cửa đã mở"
+    },
+    "12": {
+      "issue": "Cụm 'tranh cửa' ngược trật tự từ so với '画门' (họa môn - cửa tranh).",
+      "suggestion": "Diệp Ngọc Kỳ mặc y phục màu xanh sen bước ra từ cửa tranh."
+    },
+    "13": {
+      "issue": "Dùng từ 'món mực bảo' không tự nhiên, '墨宝' là mặc bảo (bút tích quý).",
+      "suggestion": "Hậu bối ở Đông Dương Biệt Phủ được một bức mặc bảo, là di vật của Đông Dương Thần Quân, trên đó viết chính là 'Ta là ai, ai là ta'."
+    },
+    "48": {
+      "issue": "Cụm từ 'không khó bằng' nghe cứng và lậm cấu trúc.",
+      "suggestion": "kém phần khó khăn hơn / không quá khó khăn như vậy"
+    },
+    "57": {
+      "issue": "Dịch nhầm '众星之母' (Chúng Tinh Chi Mẫu) thành 'Mẫu Tạng Tinh'.",
+      "suggestion": "Mẫu Thân Của Các Vì Sao"
+    },
+    "61": {
+      "issue": "Thiếu sót hoặc dịch chưa chuẩn '五太五德拳' (Ngũ Thái Ngũ Đức Quyền - Ngũ Thái: Thái Dịch, Thái Sơ, Thái Thủy, Thái Tố, Thái Cực).",
+      "suggestion": "Ngũ Thái Ngũ Đức Quyền"
+    },
+    "62": {
+      "issue": "Từ 'biến hóa' chưa sát nghĩa với '衍化' trong văn cảnh thần thông võ học.",
+      "suggestion": "diễn hóa / diễn biến"
+    },
+    "64": {
+      "issue": "Từ 'tự nâng cao bản thân' nghe hơi văn phong hiện đại.",
+      "suggestion": "nâng cao thực lực bản thân"
+    },
+    "67": {
+      "issue": "Bản dịch bị cắt cụt bất thường (cn=96, vi=98)",
+      "suggestion": ""
+    }
+  }
+}

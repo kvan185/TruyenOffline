@@ -1,0 +1,85 @@
+{
+  "id": 509,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'Bộ thương' không chuẩn xác ngữ cảnh thương đội.",
+      "suggestion": "Đổi thành 'Thương đội này' hoặc 'Đoàn xe buôn này'."
+    },
+    "20": {
+      "issue": "Dùng ngoặc kép sai định dạng so với các câu khác và dịch 'Âm Minh Chu Thảo' chưa đồng nhất.",
+      "suggestion": "Dùng dấu ngoặc kép đôi và sửa thành 'Lão phu ngoài Âm Minh Châu Thảo ra, lại thêm một gốc Huyết Hồn Sâm ba trăm năm.'"
+    },
+    "21": {
+      "issue": "Dịch '七曜老儿' thành 'Lão ấu Thất Diệu' là sai nghĩa (老儿 là lão già, lão tặc, không phải lão ấu/già trẻ).",
+      "suggestion": "Sửa thành 'Lão già Thất Diệu'."
+    },
+    "23": {
+      "issue": "Cụm 'Nàng tiểu nữ' lộn xộn, 'thối' là lỗi chính tả.",
+      "suggestion": "Sửa thành 'Thiếu nữ nhìn những đám sương đỏ cuồn cuộn... tiếng quỷ rít chói tai'."
+    },
+    "27": {
+      "issue": "Cụm 'Viên Thạch Oan Linh' ngược tên vật phẩm ở câu 16 ('Oan Linh Chi Thạch').",
+      "suggestion": "Sửa thành 'Oan Linh Chi Thạch'."
+    },
+    "28": {
+      "issue": "Cụm 'Viên Thạch Oan Linh' ngược tên vật phẩm.",
+      "suggestion": "Sửa thành 'Oan Linh Chi Thạch'."
+    },
+    "35": {
+      "issue": "Cụm 'khởi khí trong lỗ đỉnh đại nhật' lậm cấu trúc và sai nghĩa từ Khai Khiếu.",
+      "suggestion": "Sửa thành 'vận chuyển khiếu huyệt đại nhật'."
+    },
+    "36": {
+      "issue": "Lọt tiếng Anh 'hắc hole'.",
+      "suggestion": "Sửa thành 'hố đen'."
+    },
+    "40": {
+      "issue": "Dịch số đếm \"十几二十位\" thành \"mười hai, mười ba, mười四, thậm chí hai mươi\" là sai nghĩa gốc (mười mấy, hai mươi mấy vị).",
+      "suggestion": "mười mấy hai mươi vị"
+    },
+    "61": {
+      "issue": "Cụm \"thần bí ngoại cảnh\" bị dịch ngược thành \"ngoại cảnh bí ẩn xuất hiện hôm hôm nay\", sai trật tự từ bổ nghĩa.",
+      "suggestion": "người ở Ngoại Cảnh bí ẩn xuất hiện hôm nay"
+    },
+    "62": {
+      "issue": "Lỗi dịch từ \"看门人\" (Môn Khách / Người gác cửa) thành \"Khai Khiếu\" (tên cảnh giới, trong khi đây là danh hiệu nhân vật).",
+      "suggestion": "Người Gác Cửa"
+    },
+    "64": {
+      "issue": "Lỗi dịch từ \"看门人\" (Người Gác Cửa) thành \"Khai Khiếu\".",
+      "suggestion": "Người Gác Cửa"
+    },
+    "65": {
+      "issue": "Lỗi dịch từ \"看门人\" (Người Gác Cửa) thành \"Khai Khiếu\".",
+      "suggestion": "Người Gác Cửa"
+    },
+    "68": {
+      "issue": "Lỗi dịch nhầm tên nhân vật \"七曜邪神\" (Thất Diệu Tà Thần) thành \"Thất Nhật Ác Thần\".",
+      "suggestion": "Thất Diệu Tà Thần"
+    },
+    "71": {
+      "issue": "Cụm \"暗杀刺杀皆是好手\" lặp từ \"ám sát, ám sát\" và dịch chưa mượt.",
+      "suggestion": "đều là tay gộc về ám sát và đột kích"
+    },
+    "74": {
+      "issue": "Lỗi dịch \"看门人\" thành \"Khai Khiếu\" và câu hỏi \"看的是什么门\" (gác cánh cửa nào) bị dịch sai nghĩa.",
+      "suggestion": "Người Gác Cửa là lai lịch thế nào? Canh giữ cửa gì?"
+    },
+    "75": {
+      "issue": "Lỗi dịch \"看门人\" (Người Gác Cửa) thành \"Khai Khiếu\".",
+      "suggestion": "Người Gác Cửa"
+    },
+    "76": {
+      "issue": "Câu \"Cơ đùa này cũng không dễ học\" sai nghĩa và ngắt ý \"亦针对于本座\" (lại nhắm vào bản tọa).",
+      "suggestion": "Câu đùa này chẳng buồn cười chút nào... Mạnh Kỳ thầm mắng, lúc quay người chợt hỏi: \"Âm linh kỳ quái ban nãy là thủ bút của vị nào trong các hạ? Không đi từ đông sang tây, mà nhắm thẳng vào bản tọa, vậy mà các ngươi lại chẳng hề ngạc nhiên.\""
+    },
+    "77": {
+      "issue": "Lỗi lọt tiếng nước ngoài \"Hữu hữu\" ở đầu câu, và dịch nhầm \"索命夜叉\" (Tác Mệnh Dạ Xoa) thành \"Sở Mệnh Dạ Xoa\".",
+      "suggestion": "\"Các hạ không hiểu quy củ của Bố Mật...\" hoặc bỏ từ thừa, và đổi thành \"Tác Mệnh Dạ Xoa\""
+    }
+  }
+}
