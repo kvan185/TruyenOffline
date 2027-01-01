@@ -1,0 +1,21 @@
+{
+  "id": 826,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "28": {
+      "issue": "Bản gốc có lỗi OCR lặp chữ '大垩垩BOSS', bản dịch giữ nguyên cụm 'trùm cuối' nhưng cần kiểm tra lại toàn cục.",
+      "suggestion": "trùm cuối"
+    },
+    "29": {
+      "issue": "Lại lặp lỗi OCR '大垩垩BOSS' ở bản gốc.",
+      "suggestion": "trùm cuối"
+    },
+    "30": {
+      "issue": "Thiếu giới từ ở vế 'vào lúc một nơi nào đó'.",
+      "suggestion": "Vào lúc tại một nơi nào đó"
+    }
+  }
+}

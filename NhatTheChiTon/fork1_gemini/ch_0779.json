@@ -1,0 +1,33 @@
+{
+  "id": 779,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "4": {
+      "issue": "Đại từ nhảy ngôi từ 'lão' (chỉ Khóc Lão Nhân) thành 'lớn' do dịch sai hoặc nhầm lẫn, nhưng ở đây người nhìn thấy là Giới Sát hoặc Mạnh Kỳ.",
+      "suggestion": "Thế nhưng đúng lúc này, hắn nhìn thấy Khóc Lão Nhân vô lực đổ gục..."
+    },
+    "30": {
+      "issue": "Dịch chưa chuẩn nghĩa '小半' (hơn một nửa / một phần nhỏ) và cụm từ '多拉苏海'.",
+      "suggestion": "Những vòng sóng xung kích hóa thành cuồng phong tán loạn, thổi cho phần hồ Đa Lạp Tô Hải còn sót lại một góc dấy lên sóng lớn cuồn cuộn."
+    },
+    "45": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Chữ 'hình mẫu ban đầu' dùng chưa chuẩn văn phong võ hiệp, nên dịch là 'hình thức ban đầu' hoặc 'sơ khai'.",
+      "suggestion": "đáng tiếc lĩnh vực Nguyên Thủy của Mạnh Kỳ vẫn chỉ là hình thức sơ khai."
+    },
+    "58": {
+      "issue": "Thành ngữ '手起刀落' (thủ khởi đao lạc) nghĩa là tay đưa đao xuống (chém), dịch 'tay nâng đao hạ' nghe giống văn phong kiếm hiệp cũ kỹ, cứng nhắc.",
+      "suggestion": "Lúc này, Mạnh Kỳ ra tay chém đao, chủ động tự chặt đứt cánh tay trái của mình."
+    },
+    "61": {
+      "issue": "Đại từ 'Ả' ở đầu câu có sắc thái khinh miệt, trong khi bản gốc '她' (tha) là đại từ ngôi thứ ba trung tính bình thường (đã dùng 'Nàng' ở câu 51).",
+      "suggestion": "Nàng lạnh lùng liếc nhìn Mạnh Kỳ một cái, thấy hắn bắt đầu hồi phục chân khí, lại thêm Cố Tiểu Tang địch bạn khó phân, liền mượn lực độn thổ trốn đi, cường giả tóc hoa râm đuổi theo không rời."
+    }
+  }
+}

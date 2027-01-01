@@ -1,0 +1,29 @@
+{
+  "id": 757,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "33": {
+      "issue": "Tên thần binh Ngũ Hỏa Thất Tầm Sạn dịch sai âm Hán-Việt của chữ 禽 (cầm, nghĩa là chim/gia cầm)",
+      "suggestion": "Ngũ Hỏa Thất Cầm Sạn"
+    },
+    "36": {
+      "issue": "Tên thần binh lặp lại lỗi dịch sai chữ 禽 (cầm)",
+      "suggestion": "Ngũ Hỏa Thất Cầm Phiến"
+    },
+    "38": {
+      "issue": "Tên thần binh Đả Thần Bảng/Đả Thần Tiên bị dịch nhầm thành Đả Thần Thiên; Lại lặp lại lỗi dịch sai Ngũ Hỏa Thất Tầm Sạn",
+      "suggestion": "Ngũ Hỏa Thất Cầm Phiến"
+    },
+    "39": {
+      "issue": "Cụm '顾横翻天印' bị dịch nhầm thành tên người 'Cố Hoành', thực tế 顾横 ở đây là 'cố ý/quay đầu/không màng gì khác mà tung ra'",
+      "suggestion": "Cố Hoành -> cố ý / bèn vung"
+    },
+    "53": {
+      "issue": "Lỗi chính tả 'ấp đó'",
+      "suggestion": "Sửa thành 'ấp ấy' hoặc 'thành ấp đó' cho chuẩn văn phong."
+    }
+  }
+}

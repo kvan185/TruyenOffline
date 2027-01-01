@@ -1,0 +1,29 @@
+{
+  "id": 778,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Từ '漠然' bị bỏ sót chưa dịch, giữ nguyên chữ Hán.",
+      "suggestion": "Giới Sát khí chất lạnh lẽo, thần tình thờ ơ, thân hình nghiêng sang một bên..."
+    },
+    "14": {
+      "issue": "Cụm 'mặt bằng lòng không bằng lòng' lậm cấu trúc Hán (mặt hòa tâm không hòa).",
+      "suggestion": "Đáng tiếc Trường Sinh Giáo và Kim Trướng mặt ngoài hòa thuận nhưng trong tâm lại bất hòa..."
+    },
+    "25": {
+      "issue": "Cụm 'mày liễu mắt phượng' (mụm như họa) không sát nghĩa với 'mày đẹp như tranh vẽ' (mục như họa).",
+      "suggestion": "Cố Tiểu Tang mày ngài vẽ tranh, khí chất không linh..."
+    },
+    "42": {
+      "issue": "Lỗi chính tả từ '除非'",
+      "suggestion": "Trừ phi"
+    },
+    "67": {
+      "issue": "Cụm 'có hai kẻ mang khí thế' dùng từ chưa mượt",
+      "suggestion": "có hai vị mang khí thế"
+    }
+  }
+}

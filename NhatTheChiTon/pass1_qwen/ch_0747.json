@@ -1,0 +1,348 @@
+{
+  "id": 747,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 59,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第二百四十六章 风起云涌,大世将至",
+      "vi": "Chương 246: Phong khởi vân dũng, đại thế sắp tới"
+    },
+    {
+      "id": 1,
+      "cn": "朱衣楼外，“金眼神捕”苏越著暗金捕头服，缓步行来，打算禀报几件邪魔九道活动异常的事情。ww.w.艳kuai.c.om",
+      "vi": "Bên ngoài Chu Y Lâu, \"Kim Nhãn Thần Bộ\" Tô Việt vận bộ đồ bộ đầu màu vàng sẫm, chậm rãi bước tới, dự định bẩm báo vài chuyện về hoạt động bất thường của Tà Ma Cửu Đạo."
+    },
+    {
+      "id": 2,
+      "cn": "刚刚踏入小楼，他就看见一位熟悉的金章捕头下来，发现自己后愣了愣，旋即堆满笑容，拱手道：“恭喜苏神捕，贺喜苏神捕。”",
+      "vi": "Vừa bước vào tiểu lâu, hắn liền thấy một vị Kim Chương Bộ Đầu quen thuộc đi xuống, đối phương phát hiện ra hắn thì ngẩn người, ngay sau đó liền nở nụ cười đầy mặt, chắp tay nói: \"Chúc mừng Tô Thần Bộ, chúc mừng Tô Thần Bộ.\""
+    },
+    {
+      "id": 3,
+      "cn": "“喜从何来？”苏越好笑扬眉。",
+      "vi": "\"Hỷ sự từ đâu mà đến?\" Tô Việt buồn cười nhướng mày."
+    },
+    {
+      "id": 4,
+      "cn": "金章捕头笑道：“苏孟，呃，子远贤侄在北周三次击退蓝阶刺客，将其重创，登上地榜乃板上钉钉的事情，见苏家后继有人，中兴有望，卑职也替神捕欢喜。”",
+      "vi": "Kim Chương Bộ Đầu cười nói: \"Tô Mạnh, à, Tử Viễn hiền điệt tại Bắc Chu ba lần đánh lui sát thủ Lam Giai, khiến chúng bị trọng thương, việc lên Địa Bảng đã là chuyện ván đã đóng thuyền. Thấy Tô gia hậu thế có người, trung hưng có hy vọng, ti chức cũng thay Thần Bộ vui mừng.\""
+    },
+    {
+      "id": 5,
+      "cn": "苏越眼睛微微眯起，半响无语，好一会儿才哈哈笑道：“不愧是我苏家麒麟儿。”",
+      "vi": "Mắt Tô Việt hơi nheo lại, lặng người hồi lâu, một lúc sau mới ha ha cười lớn: \"Không hổ là kỳ lân nhi của Tô gia ta.\""
+    },
+    {
+      "id": 6,
+      "cn": "等到金章捕头离开，他脸上的笑容当即消失，长长叹了口气。",
+      "vi": "Đợi đến khi Kim Chương Bộ Đầu rời đi, nụ cười trên mặt hắn lập tức biến mất, thở dài một hơi thật dài."
+    },
+    {
+      "id": 7,
+      "cn": "桓侯府。",
+      "vi": "Hoàn Hầu Phủ."
+    },
+    {
+      "id": 8,
+      "cn": "参知政事王文宪看着手中几张薄纸，陷入短暂沉默，几个呼吸后才感慨道：“三年多前，为父还对他称赞有加，觉得是可以提携的后辈，仅仅‘转眼’，他就几能与为父并肩，后生可畏啊。”",
+      "vi": "Tham Tri Chính Sự Vương Văn Hiến nhìn vài tờ giấy mỏng trong tay, rơi vào trầm mặc ngắn ngủi, vài nhịp thở sau mới cảm thán: \"Hơn ba năm trước, phụ thân còn hết lời khen ngợi hắn, cảm thấy là hậu bối có thể nâng đỡ, chỉ trong 'chớp mắt', hắn đã gần như có thể sánh vai cùng phụ thân, hậu sinh khả úy a.\""
+    },
+    {
+      "id": 9,
+      "cn": "国字脸的王载坐于左侧椅子，闻言呆了呆，脱口而出：“苏贤弟进入地榜了？”",
+      "vi": "Vương Tải mặt chữ điền ngồi trên ghế bên trái, nghe vậy ngẩn ra, buột miệng thốt lên: \"Tô hiền đệ đã vào Địa Bảng rồi sao?\""
+    },
+    {
+      "id": 10,
+      "cn": "不到四年，从父亲后辈登至“并肩”，王载只能想到孟奇一人，再结合他向来事迹，不难猜测父亲手中的纸张是最新的地榜。",
+      "vi": "Chưa đầy bốn năm, từ hậu bối của phụ thân vươn tới \"sánh vai\", Vương Tải chỉ có thể nghĩ đến một mình Mạnh Kỳ, kết hợp với những sự tích trước nay của hắn, không khó để đoán ra tờ giấy trong tay phụ thân chính là Địa Bảng mới nhất."
+    },
+    {
+      "id": 11,
+      "cn": "“世事变化，宛若一梦，琼华之宴，如在昨日……”王文宪再次感叹，自己是王家这代最年轻的宗师，但“年轻”只是相对而言，若与狂刀比较，那真是早生华发，岁月催人老啊。",
+      "vi": "\"Thế sự biến đổi, tựa như một giấc mộng, yến tiệc Quỳnh Hoa, như mới ngày hôm qua...\" Vương Văn Hiến lại cảm thán, mình là tông sư trẻ tuổi nhất thế hệ này của Vương gia, nhưng \"trẻ tuổi\" chỉ là tương đối, nếu so với Cuồng Đao, thì thật là sớm sinh tóc bạc, năm tháng thúc người già đi a."
+    },
+    {
+      "id": 12,
+      "cn": "在他目前的年纪，自己还为人榜前列的排名而耿耿于怀。",
+      "vi": "Ở độ tuổi hiện tại của hắn, chính mình còn đang canh cánh trong lòng vì thứ hạng ở hàng đầu Nhân Bảng."
+    },
+    {
+      "id": 13,
+      "cn": "“昔年苏无名入外景五年而登地榜，比如今苏贤弟亦稍有不及，不愧多了一劫之人。”王载与孟奇结识多年，早就被打击得“麻木”。闻言也不震惊失色，笑着打趣了一句。",
+      "vi": "\"Năm xưa Tô Vô Danh nhập Ngoại Cảnh năm năm mới lên Địa Bảng, so với Tô hiền đệ bây giờ còn hơi kém một chút, không hổ là người mang bốn kiếp.\" Vương Tải quen biết Mạnh Kỳ đã nhiều năm, sớm đã bị đả kích đến \"tê liệt\". Nghe vậy cũng không kinh ngạc biến sắc, cười đùa một câu."
+    },
+    {
+      "id": 14,
+      "cn": "王文宪脸孔一板：“你认为他就仅仅由于四劫加身才如此突飞猛进？”",
+      "vi": "Mặt Vương Văn Hiến nghiêm lại: \"Ngươi cho rằng hắn tiến bộ vượt bậc như vậy chỉ vì bốn kiếp gia thân?\""
+    },
+    {
+      "id": 15,
+      "cn": "严肃的感觉让王载将本就挺直的背又挺了挺，收敛笑容道：“四劫加身仅是基础，没有足够的努力足够的磨砺足够的思考。再好的基础亦会荒废。”",
+      "vi": "Cảm giác nghiêm túc khiến Vương Tải lại ưỡn thẳng cái lưng vốn đã thẳng tắp, thu lại nụ cười nói: \"Bốn kiếp gia thân chỉ là nền tảng, không có đủ nỗ lực, đủ tôi luyện, đủ suy ngẫm, thì dù nền tảng tốt đến đâu cũng sẽ hoang phế.\""
+    },
+    {
+      "id": 16,
+      "cn": "“你懂得这点就好。”王文宪缓和了神色，“所以你也不必气馁，我王家功法传自仁圣，没有足够的阅历，没有对天地人关系的深入思考。没有踏足人道，治理黎庶的经验，实难前行，为父将你召集来京，便是希望你沉下心，担任一府一县的主官，从江湖武林与朝廷百姓的矛盾着手，逐步提高自身。”",
+      "vi": "\"Ngươi hiểu được điểm này là tốt rồi.\" Vương Văn Hiến dịu giọng, \"Cho nên ngươi cũng không cần nản lòng, công pháp Vương gia ta truyền từ Nhân Thánh, không có đủ trải nghiệm, không có sự suy ngẫm sâu sắc về mối quan hệ giữa Thiên, Địa, Nhân, không có kinh nghiệm bước chân vào nhân đạo, trị vì lê dân, thì thật khó mà tiến xa. Phụ thân triệu tập ngươi về kinh, chính là hy vọng ngươi trầm tâm xuống, đảm nhận chức quan chủ chốt của một phủ một huyện, bắt đầu từ mâu thuẫn giữa giang hồ võ lâm và triều đình bách tính, từng bước nâng cao bản thân.\""
+    },
+    {
+      "id": 17,
+      "cn": "王载之前都是通过游历来磨砺，而从家族长辈的经历，他知道自己也会有这么一遭。正色道：“孩儿遵命，必不辜负父亲厚望。”",
+      "vi": "Vương Tải trước đây đều tôi luyện thông qua du ngoạn, mà từ kinh nghiệm của các bậc trưởng bối trong gia tộc, hắn biết mình cũng sẽ có một lần như vậy. Liền nghiêm sắc mặt nói: \"Hài nhi tuân mệnh, nhất định không phụ kỳ vọng của phụ thân.\""
+    },
+    {
+      "id": 18,
+      "cn": "他心中乐观想道，或许等苏贤弟半步法身后，像如今苏无名般有所停顿时，自己有望拉近差距。",
+      "vi": "Hắn trong lòng lạc quan nghĩ, có lẽ đợi đến khi Tô hiền đệ đạt tới Bán Bộ Pháp Thân, giống như Tô Vô Danh hiện nay mà có sự chững lại, mình có hy vọng rút ngắn khoảng cách."
+    },
+    {
+      "id": 19,
+      "cn": "说完，他回过神来，皱起眉头：“苏贤弟仇家众多，一旦他登上地榜，即将宗师的消息便肯定会传扬出去，到时候。怕是会有不少人铤而走险，司马总捕头此举不太妥当。”",
+      "vi": "Nói xong, hắn hoàn hồn lại, nhíu mày: \"Tô hiền đệ kẻ thù đông đảo, một khi hắn lên Địa Bảng, tin tức sắp trở thành tông sư chắc chắn sẽ truyền ra ngoài, đến lúc đó, sợ là sẽ có không ít kẻ đánh liều, hành động này của Tư Mã Tổng Bộ Đầu không thỏa đáng lắm.\""
+    },
+    {
+      "id": 20,
+      "cn": "“此事在北周估摸已传得沸沸扬扬，司马参政若隐瞒，天地人榜就会失去信誉。”王文宪端起茶杯吹了吹。“放心，为父会亲自照看苏家的。”",
+      "vi": "“Việc này ở Bắc Chu chắc hẳn đã truyền đi xôn xao khắp chốn, nếu Tư Mã Tham chính che giấu, Thiên Địa Nhân Bảng sẽ mất đi uy tín.” Vương Văn Hiến nâng chén trà lên thổi nhẹ. “Yên tâm, cha sẽ đích thân chiếu cố Tô gia.”"
+    },
+    {
+      "id": 21,
+      "cn": "在神都，有参知政事看顾，除非法身高人出手，其他人等翻不起水浪。",
+      "vi": "Tại Thần Đô, có Tham tri chính sự che chở, trừ khi cao nhân Pháp Thân ra tay, bằng không những kẻ khác chẳng thể làm nên sóng gió gì."
+    },
+    {
+      "id": 22,
+      "cn": "平津侯府，也是一老一少在交流。",
+      "vi": "Phủ Bình Tân Hầu, cũng có một già một trẻ đang trò chuyện."
+    },
+    {
+      "id": 23,
+      "cn": "尚书左仆射。也就是当朝宰相崔衍摩挲着手中纸张，似感慨似有所思道：“一直都知道苏孟肯定会突飞猛进，多半能重演一年一重天的神话，但万万没想到他比苏无名还快还犀利。”",
+      "vi": "Thượng thư Tả bộc xạ, tức đương triều Tể tướng Thôi Diễn vuốt ve tờ giấy trong tay, vẻ như cảm khái lại như đang suy tư: “Vẫn luôn biết Tô Mạnh chắc chắn sẽ tiến bộ vượt bậc, phần lớn có thể tái hiện thần thoại một năm một trọng thiên, nhưng vạn vạn không ngờ hắn còn nhanh và sắc bén hơn cả Tô Vô Danh.”"
+    },
+    {
+      "id": 24,
+      "cn": "虽然是大人物，但谁不是从弱小一步步修炼而来，联想到自家在前面六重天耗费的时光，再看看“狂刀”苏孟，真是有一种沮丧、嫉妒又无力的感觉。",
+      "vi": "Tuy là đại nhân vật, nhưng ai chẳng phải từ nhỏ yếu từng bước tu luyện mà thành, liên tưởng đến khoảng thời gian bản thân tiêu tốn cho sáu trọng thiên đầu tiên, rồi lại nhìn “Cuồng Đao” Tô Mạnh, thật sự có một cảm giác chán nản, đố kỵ lại bất lực."
+    },
+    {
+      "id": 25,
+      "cn": "和这等人物活在同一个时代，有种莫名的悲哀，尤其自己还经历了一个个类似的时代，前有陆大先生、自家双龙、耀世双星等，中有苏无名光盖一代，如今又碰上“狂刀”苏孟，最让人颓丧的是，比狂刀比不上还好说，这一代其他佼佼者也能甩当年的自己一条街。",
+      "vi": "Sống cùng thời đại với những nhân vật như thế, có một nỗi bi ai khó tả, nhất là khi bản thân còn từng trải qua những thời đại tương tự, trước có Lục Đại Tiên Sinh, Song Long nhà mình, Diệu Thế Song Tinh, giữa có Tô Vô Danh hào quang che lấp một thế hệ, nay lại đụng phải “Cuồng Đao” Tô Mạnh, điều khiến người ta suy sụp nhất là, so với Cuồng Đao không bằng thì đã đành, những kẻ kiệt xuất khác của thế hệ này cũng có thể bỏ xa bản thân của năm xưa một đoạn dài."
+    },
+    {
+      "id": 26,
+      "cn": "再次外出游历的崔浩只能苦笑以对：“侄孙初逢苏孟，他还没有开窍，蓄气都未必大成，正在少林后山舍利塔下苦修，这十年不到，他就如彗星般崛起，超过了同辈，超过了诸多上代，让人渐渐从不服气慢慢变成嫉妒，再慢慢变成了羡慕和佩服，最终只剩仰视，什么情绪都不再具备。”",
+      "vi": "Thôi Hạo đang lần nữa ra ngoài du ngoạn chỉ biết cười khổ đáp lại: “Cháu tôn lần đầu gặp Tô Mạnh, khi đó hắn còn chưa Khai Khiếu, Súc Khí cũng chưa chắc đã đại thành, đang khổ tu dưới tháp Xá Lợi phía sau Thiếu Lâm, chưa đầy mười năm này, hắn đã trỗi dậy như sao chổi, vượt qua đồng lứa, vượt qua vô số tiền bối, khiến người ta dần dần từ không phục chuyển thành đố kỵ, rồi lại dần dần biến thành ngưỡng mộ và khâm phục, cuối cùng chỉ còn lại ngước nhìn, chẳng còn cảm xúc nào khác nữa.”"
+    },
+    {
+      "id": 27,
+      "cn": "差距大到一定程度，羡慕嫉妒恨都是那样的无力，渐渐变淡。",
+      "vi": "Khoảng cách lớn đến một mức độ nhất định, ngưỡng mộ, đố kỵ hay hận thù đều trở nên bất lực, dần dần phai nhạt."
+    },
+    {
+      "id": 28,
+      "cn": "“不过他的轻松到此为止，登上地榜后，他就会发现每一个地榜有名者，无论正邪，都是各自时代的出类拔萃者，功法、经验、心性不缺，各有擅长，各有光彩，绝非易于，昔年苏无名登上地榜后，亦是一步一个脚印登顶的。”崔衍将纸张放下。",
+      "vi": "“Nhưng sự nhẹ nhàng của hắn đến đây là kết thúc, sau khi lên Địa Bảng, hắn sẽ phát hiện mỗi người có tên trên Địa Bảng, bất kể chính tà, đều là những kẻ kiệt xuất nhất trong thời đại của mình, công pháp, kinh nghiệm, tâm tính không thiếu thứ gì, mỗi người một sở trường, mỗi người một vẻ, tuyệt đối không dễ đối phó. Năm xưa Tô Vô Danh sau khi lên Địa Bảng, cũng là từng bước một vững chắc mà leo lên đỉnh cao.” Thôi Diễn đặt tờ giấy xuống."
+    },
+    {
+      "id": 29,
+      "cn": "崔浩轻轻点头，各大顶尖势力都只得几名的宗师，肯定都非普通！",
+      "vi": "Thôi Hạo khẽ gật đầu, các thế lực đỉnh cao mỗi nơi chỉ có vài vị Tông sư, chắc chắn đều không phải hạng tầm thường!"
+    },
+    {
+      "id": 30,
+      "cn": "窦家店，龙蛇混杂，嘈杂热闹。",
+      "vi": "Đậu Gia Điếm, rồng rắn lẫn lộn, ồn ào náo nhiệt."
+    },
+    {
+      "id": 31,
+      "cn": "有人捧来了最新一期的天地人榜，悬挂于二楼拐角处。",
+      "vi": "Có người bưng tới kỳ Thiên Địa Nhân Bảng mới nhất, treo tại góc ngoặt lầu hai."
+    },
+    {
+      "id": 32,
+      "cn": "哗啦，榜单垂落拉直，显露内容，一道道目光首先集中到了人榜，这是距离他们最近的榜单，也是他们最可以企及的榜单，自然最为关注。",
+      "vi": "Xoạt một tiếng, bảng danh sách rủ xuống kéo thẳng, lộ ra nội dung, từng đạo ánh mắt trước tiên tập trung vào Nhân Bảng, đây là bảng danh sách gần gũi với họ nhất, cũng là bảng danh sách họ dễ chạm tới nhất, tự nhiên là được quan tâm nhiều nhất."
+    },
+    {
+      "id": 33,
+      "cn": "低语声，议论声不断，一位位江湖好汉从人榜上找到了诸多谈资。",
+      "vi": "Tiếng thì thầm, tiếng bàn tán không dứt, từng vị hảo hán giang hồ tìm thấy vô số đề tài từ trên Nhân Bảng."
+    },
+    {
+      "id": 34,
+      "cn": "等到尽兴，他们才将目光望向天榜和地榜，天榜人少，变动亦少，很快就被看完，地榜足有两百，最为花费时间。",
+      "vi": "Đợi đến khi thỏa mãn, họ mới dời ánh mắt sang Thiên Bảng và Địa Bảng, Thiên Bảng ít người, biến động cũng ít, rất nhanh đã xem xong, Địa Bảng có tới hai trăm vị, tốn thời gian nhất."
+    },
+    {
+      "id": 35,
+      "cn": "地榜前列无甚变动，到了五十以后才有不同，好汉豪杰们又生兴致，说得口沫横飞，就像街边车夫，最爱讨论政事堂中之蜚短流长。",
+      "vi": "Hàng đầu Địa Bảng không có biến động gì lớn, đến sau hạng năm mươi mới có điểm khác biệt, các vị hào kiệt lại nổi hứng thú, nói đến mức bọt mép bay tứ tung, giống như phu xe bên đường, thích nhất là bàn luận chuyện thị phi trong Chính Sự Đường."
+    },
+    {
+      "id": 36,
+      "cn": "说着说着，有人呵呵笑道：“有了新面孔，‘狂刀’苏孟……”",
+      "vi": "Đang nói dở, có người cười ha ha: \"Có gương mặt mới, 'Cuồng Đao' Tô Mạnh...\""
+    },
+    {
+      "id": 37,
+      "cn": "他的声音一下凝固。",
+      "vi": "Giọng nói của hắn bỗng chốc đông cứng lại."
+    },
+    {
+      "id": 38,
+      "cn": "“‘狂刀’苏孟？”",
+      "vi": "\"'Cuồng Đao' Tô Mạnh?\""
+    },
+    {
+      "id": 39,
+      "cn": "“‘狂刀’苏孟！”",
+      "vi": "\"'Cuồng Đao' Tô Mạnh!\""
+    },
+    {
+      "id": 40,
+      "cn": "或惊或疑的声音响在窦家店内，说是新面孔，这位爷还真算不上，几年前他是人榜最前，大家耳熟能详，可才三年半，有人外出准备游历还未成行，他就登上地榜了！",
+      "vi": "Trong tiệm nhà họ Đậu vang lên những tiếng kinh ngạc hoặc nghi hoặc, nói là gương mặt mới thì vị gia này thật sự không tính là mới, vài năm trước hắn đứng đầu Nhân Bảng, mọi người đều đã quen thuộc, thế mà chỉ mới ba năm rưỡi, có người còn chưa kịp xuất phát du ngoạn, hắn đã bước lên Địa Bảng rồi!"
+    },
+    {
+      "id": 41,
+      "cn": "似乎人榜和地榜之间差距不是六七重天，而是小水沟！",
+      "vi": "Dường như khoảng cách giữa Nhân Bảng và Địa Bảng không phải là sáu bảy tầng trời, mà chỉ là một con mương nhỏ!"
+    },
+    {
+      "id": 42,
+      "cn": "一道道目光从四面八方投向地榜，因为人多，且涉及宗师级强者，每人的介绍都较少，江湖好汉们迅速将内容收入眼底：",
+      "vi": "Từng ánh mắt từ bốn phương tám hướng đổ dồn về phía Địa Bảng, vì số lượng người đông, lại liên quan đến cường giả cấp Tông Sư, phần giới thiệu mỗi người đều khá ngắn gọn, các hảo hán giang hồ nhanh chóng thu hết nội dung vào tầm mắt:"
+    },
+    {
+      "id": 43,
+      "cn": "“姓名：苏孟。”",
+      "vi": "\"Họ tên: Tô Mạnh.\""
+    },
+    {
+      "id": 44,
+      "cn": "“年龄：未满廿四。”",
+      "vi": "\"Tuổi: Chưa đầy hai mươi bốn.\""
+    },
+    {
+      "id": 45,
+      "cn": "“绰号：狂刀，刀王。”",
+      "vi": "\"Biệt hiệu: Cuồng Đao, Đao Vương.\""
+    },
+    {
+      "id": 46,
+      "cn": "“功法：不详，类似金刚不坏神功，刀入至境，问心问道，代天行罚。”",
+      "vi": "\"Công pháp: Không rõ, tương tự Kim Cương Bất Hoại Thần Công, đao pháp đạt tới cảnh giới tối cao, vấn tâm vấn đạo, thay trời hành phạt.\""
+    },
+    {
+      "id": 47,
+      "cn": "“战绩：三次击退不仁楼蓝阶刺客，将其重创。”",
+      "vi": "\"Chiến tích: Ba lần đánh lui sát thủ cấp Lam của Bất Nhân Lâu, khiến đối phương bị thương nặng.\""
+    },
+    {
+      "id": 48,
+      "cn": "“评价：从名动江湖到名震江湖。”",
+      "vi": "\"Đánh giá: Từ danh động giang hồ đến danh chấn giang hồ.\""
+    },
+    {
+      "id": 49,
+      "cn": "“未满廿四，名震江湖……”有人状若呓语。",
+      "vi": "\"Chưa đầy hai mươi bốn, danh chấn giang hồ...\" Có người lẩm bẩm như kẻ mộng du."
+    },
+    {
+      "id": 50,
+      "cn": "某个酒楼雅间内，啪一声，有人捏碎了手中的酒杯，他皮肤黝黑，形貌苍老，身体瘦削，眼生重瞳，状若一直在哭。",
+      "vi": "Trong một gian phòng nhã nhặn tại tửu lâu, \"bốp\" một tiếng, có người bóp nát chén rượu trong tay, da hắn đen sạm, hình mạo già nua, thân hình gầy gò, mắt sinh trùng đồng, trông như đang khóc không ngừng."
+    },
+    {
+      "id": 51,
+      "cn": "而在他的对面，坐有一名高鼻凤眼，气质冰冷的女子。",
+      "vi": "Mà đối diện hắn, ngồi một nữ tử mũi cao mắt phượng, khí chất lạnh lùng."
+    },
+    {
+      "id": 52,
+      "cn": "咚咚咚，有人敲门。",
+      "vi": "Cộc cộc cộc, có người gõ cửa."
+    },
+    {
+      "id": 53,
+      "cn": "“谁？”仿佛在哭的老者低声道。",
+      "vi": "\"Ai?\" Lão giả trông như đang khóc trầm giọng hỏi."
+    },
+    {
+      "id": 54,
+      "cn": "他竟然无法感应外面之人的具体形貌！",
+      "vi": "Hắn thế mà không thể cảm ứng được hình mạo cụ thể của người bên ngoài!"
+    },
+    {
+      "id": 55,
+      "cn": "“助你们杀苏孟之人。”门外之人淡淡道。",
+      "vi": "\"Người giúp các ngươi giết Tô Mạnh.\" Người ngoài cửa thản nhiên đáp."
+    },
+    {
+      "id": 56,
+      "cn": "十来日后，孟奇见到了赶回山庄的“寒冰仙子”叶玉琦。",
+      "vi": "Mười ngày sau, Mạnh Kỳ gặp được \"Hàn Băng Tiên Tử\" Diệp Ngọc Kỳ đang vội vã trở về sơn trang."
+    },
+    {
+      "id": 57,
+      "cn": "叶玉琦乌黑浓密的头发柔顺垂落，当面就是一句话：“各处涉及草原奸细的武林大豪反馈，没有所谓广撒网之事。”",
+      "vi": "Mái tóc đen dày của Diệp Ngọc Kỳ buông xõa mềm mại, vừa gặp mặt đã nói ngay: \"Phản hồi từ các đại hào võ lâm liên quan đến gian tế thảo nguyên, không hề có chuyện gọi là giăng lưới rộng khắp.\""
+    },
+    {
+      "id": 58,
+      "cn": "自己判断出错了？对方怎么准确找到的周管家？孟奇一下愣住。",
+      "vi": "Phán đoán của mình sai rồi sao? Đối phương làm thế nào tìm ra Chu quản gia chính xác đến vậy? Mạnh Kỳ nhất thời ngẩn người."
+    },
+    {
+      "id": 59,
+      "cn": "叶玉琦没解释，星眸一转，继续道：“孤狼后手起效，没蓝阶刺客干扰的情况下，有母子秘密找到了画眉山庄在附近州城的话事人，提到两件事情：一是近一年前，天诛斧异动，古尔多借此闭关，最近突破到了地仙。”",
+      "vi": "Diệp Ngọc Kỳ không giải thích, đôi mắt sáng như sao xoay chuyển, tiếp tục nói: \"Hậu chiêu của Cô Lang đã phát huy tác dụng, trong tình huống không có sát thủ cấp Lam quấy nhiễu, có hai mẹ con bí mật tìm đến người phụ trách của Họa Mi Sơn Trang tại châu thành gần đó, nhắc đến hai việc: Một là gần một năm trước, Thiên Tru Phủ dị động, Cổ Nhĩ Đa nhờ đó bế quan, gần đây đã đột phá đến Địa Tiên.\""
+    },
+    {
+      "id": 60,
+      "cn": "“二是邪魔九道陆续派人前往金帐会盟，打算作为内应。”",
+      "vi": "“Thứ hai, Tà Ma Cửu Đạo lần lượt phái người tới Kim Trướng hội minh, dự định làm nội ứng.”"
+    },
+    {
+      "id": 61,
+      "cn": "邪魔九道？孟奇微微皱眉，这与自己想的不一样，而古尔多突破，当真风起云涌，大变在即！",
+      "vi": "Tà Ma Cửu Đạo? Mạnh Kỳ khẽ nhíu mày, chuyện này không giống với những gì hắn suy đoán, Cổ Nhĩ Đa đột phá, quả thực là gió nổi mây phun, đại biến sắp tới!"
+    },
+    {
+      "id": 62,
+      "cn": "然后他才反应过来第一句话，近一年前，天诛斧异动？",
+      "vi": "Sau đó hắn mới phản ứng lại câu nói đầu tiên, gần một năm trước, Thiên Phạt Môn dị động?"
+    },
+    {
+      "id": 63,
+      "cn": "那不就是天罚门被自己弄垮的时候？",
+      "vi": "Đó chẳng phải là lúc Thiên Phạt Môn bị chính mình làm cho sụp đổ hay sao?"
+    },
+    {
+      "id": 64,
+      "cn": "而天诛斧是从那里孕育出来的……",
+      "vi": "Mà Thiên Tru Phủ cũng chính là được thai nghén từ nơi đó..."
+    },
+    {
+      "id": 65,
+      "cn": "叶玉琦说完，看着孟奇：“你有什么判断？”",
+      "vi": "Diệp Ngọc Kỳ nói xong, nhìn về phía Mạnh Kỳ: \"Ngươi có phán đoán gì không?\""
+    },
+    {
+      "id": 66,
+      "cn": "孟奇嘴角抽搐了一下，苦笑道：“我的锅……”(",
+      "vi": "Khóe miệng Mạnh Kỳ co giật một cái, cười khổ nói: \"Là lỗi của ta...\""
+    }
+  ]
+}

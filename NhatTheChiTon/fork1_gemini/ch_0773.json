@@ -1,0 +1,21 @@
+{
+  "id": 773,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Thiếu nghĩa, chữ '乃' bị dịch sót chưa thoát nghĩa.",
+      "suggestion": "Đó chính là Tà Dục Bồ Tát..."
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'sẽ青' và 'ngày tàn'",
+      "suggestion": "da dẻ hơi tái xanh... huyết nhục vượng thịnh đến mức như thể sinh cơ bừng bừng ngay trước mắt (hoặc tuỳ nghĩa gốc '一日就在眼前')."
+    },
+    "49": {
+      "issue": "Dùng sai chữ Hán Việt 'giới' thành '著' (tiếng Trung dùng 著/着 tùy bản, nhưng bản dịch lọt chữ Hán '著')",
+      "suggestion": "Cảnh giác, nhưng mọi thứ vẫn không có gì thay đổi."
+    }
+  }
+}

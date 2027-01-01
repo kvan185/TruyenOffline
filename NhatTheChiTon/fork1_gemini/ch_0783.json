@@ -1,0 +1,49 @@
+{
+  "id": 783,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Cụm từ 'mặt lạc quan và cố chấp lại càng thêm mạnh mẽ' dùng từ 'mặt' chưa tự nhiên, và gốc tiếng Trung là '发茁壮' (bắt đầu phát triển khỏe mạnh/mạnh mẽ hơn) dịch thiếu nghĩa 'bắt đầu/trở nên'.",
+      "suggestion": "Phương diện lạc quan và cố chấp lại càng nảy nở mạnh mẽ"
+    },
+    "9": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "16": {
+      "issue": "Câu văn hơi lủng củng do dịch sát cấu trúc Hán, đặc biệt đoạn 'thay đổi... trên đỉnh đầu thành...' làm câu bị trúc trắc.",
+      "suggestion": "thật sự cho rằng chỉ cần thay đổi Trường Lạc Cao thị, Họa Mi Sơn Trang và Thuần Dương Tông đang đè trên đầu thành Kim Trướng thảo nguyên, thì sau đó mọi thứ vẫn như cũ sao?"
+    },
+    "25": {
+      "issue": "Lỗi chính tả 'có khả năng bị làm giả' nhưng gốc là '有可能惨假' (có khả năng có chỗ làm giả/sai sự thật), ngoài ra câu dài lủng củng.",
+      "suggestion": "Tin tức lần trước có khả năng có điểm không thật"
+    },
+    "27": {
+      "issue": "Cụm từ 'Hai bên trước đều đặt cược hai đầu' (前者两头下注) dịch sai nghĩa chữ '前者' (cái trước/bên trước, chỉ Cát Châu Thôi thị và Tây Lương Tư Mã thị được nhắc ở câu trước).",
+      "suggestion": "Bọn họ đều đặt cược hai đầu"
+    },
+    "29": {
+      "issue": "Cụm từ 'Về phần hai bên sau' dịch sai chữ '后者' (cái sau/bên sau, chỉ Tây Châu và Cam Châu).",
+      "suggestion": "Về phần hai nơi sau"
+    },
+    "38": {
+      "issue": "Lỗi chính tả 'chấn động kẻ địch' nhưng gốc là '震动他敌' (chấn nhiếp các kẻ địch khác/địch thủ khác), từ 'trừ khử Huyết Hải La Sát' bị ngắt câu thành dấu chấm thay vì dấu phẩy liên kết.",
+      "suggestion": "chắc chắn có thể trong thời gian ngắn nhất trừ khử Huyết Hải La Sát, chấn nhiếp các địch thủ khác, đưa đại thế về phía chúng ta."
+    },
+    "42": {
+      "issue": "Cụm 'sợ thiên hạ không loạn' là lối dịch sát nghĩa đen tiếng Trung (唯恐天下不乱), trong văn phong kiếm hiệp tiếng Việt thường dùng 'chỉ sợ thiên hạ không loạn' hoặc 'thích gây chuyện thị phi'.",
+      "suggestion": "Ma Sư Hàn Quảng và Độ Thế Pháp Vương đều là kẻ chỉ sợ thiên hạ không loạn"
+    },
+    "43": {
+      "issue": "Từ 'không cam lòng dưới người khác' hơi cứng nhắc, nên dùng 'không cam chịu ở dưới kẻ khác' hoặc 'không chịu khuất phục dưới tay kẻ khác'.",
+      "suggestion": "tính tình tự phụ, tuyệt đối không cam chịu ở dưới kẻ khác"
+    },
+    "52": {
+      "issue": "Câu gốc '朝霞飞腾' ở đây chỉ ráng sớm/ánh bình minh bay lên, dịch là 'ráng chiều' là sai thời điểm trong ngày (vì câu trước là 'trời tờ mờ sáng').",
+      "suggestion": "Trời tờ mờ sáng, một tia vàng óng nhuộm sáng tầng mây, ráng sớm bay lượn."
+    }
+  }
+}

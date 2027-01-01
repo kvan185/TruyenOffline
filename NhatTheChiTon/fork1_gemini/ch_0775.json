@@ -1,0 +1,25 @@
+{
+  "id": 775,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'tay chân luống cuống' chưa mượt bằng 'tay chân luống cuống/hoảng hốt'.",
+      "suggestion": "khiến người ta không kịp trở tay, luống cuống tay chân."
+    },
+    "14": {
+      "issue": "Cụm 'tựu tại' hoặc kết cấu Hán Việt 'vết cắt ở cổ nở ra...' ở các câu sau, nhưng câu 14 'một đoạn mũi đao đột ngột nhô ra ngay cổ Thác Á' chưa thoát ý.",
+      "suggestion": "Trong hào quang vàng kim tỏa ra từ con mắt dọc, giữa dòng lưu chuyển của như ý và bất như ý, một đoạn mũi đao đột ngột đâm phăng ra từ cổ Thác Á..."
+    },
+    "28": {
+      "issue": "Thiếu chủ ngữ/vị ngữ hoặc cấu trúc cụt lủn do dịch sát chữ '难平，心灵不净，越打越是心潮起伏，如焚'.",
+      "suggestion": "Kẻ sa vào đó tâm khó bình, tâm thần bất định, càng đánh càng tâm triều dâng trào như lửa đốt, thực lực theo đó mà sa sút."
+    },
+    "31": {
+      "issue": "Lỗi lậm cấu trúc Hán 'từ Chân Không Gia Hương và Vô Sinh Chỉ do Lục Dục Chân Phật gây ra' (nguyên tác: 从真空家乡加无生指中摆脱).",
+      "suggestion": "vừa thoát khỏi sự kiềm tỏa của Chân Không Gia Hương và Vô Sinh Chỉ mà Lục Dục Chân Phật vừa giáng xuống"
+    }
+  }
+}

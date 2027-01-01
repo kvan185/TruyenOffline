@@ -1,0 +1,41 @@
+{
+  "id": 772,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Chữ 'đi dạo' sai nghĩa trong ngữ cảnh võ hiệp (踱步 là đi bách bộ/đi thong thả), cụm 'châm kim đối mang' lậm cấu trúc Hán.",
+      "suggestion": "Hàn Quảng chắp tay bước chậm, đi tới mép lều... khí cơ xa xa đối chọi, châm phong đối lập,"
+    },
+    "10": {
+      "issue": "Dùng từ 'Tát Mãn' (Shaman) làm chủ thể gây khó hiểu ở vế 'sự quan trọng và sức hiệu triệu của Tát Mãn còn vượt qua Kim Trướng'.",
+      "suggestion": "thậm chí ở nhiều bộ lạc, vị thế và sức hiệu triệu của các Tát Mãn còn vượt qua cả Kim Trướng,"
+    },
+    "35": {
+      "issue": "Cụm 'đạo thải bổ, vì ngoại vật mà thành sự' câu chữ còn cứng và mang màu sắc Hán việt nặng.",
+      "suggestion": "Đạo thải bổ dựa vào ngoại vật để thành sự, Hoan Hỉ Miếu lại không có Thiên Giới để an tâm nuôi dưỡng lô đỉnh và được mạch Huyền Nữ che chở,"
+    },
+    "41": {
+      "issue": "Cụm 'vị Bán Bộ Pháp Thân này cùng hai tên tông sư' dùng từ 'tên' nghe hơi hạ thấp, không hợp văn phong tiên hiệp khi nói về cao thủ Tông sư.",
+      "suggestion": "Chiếc giới tử hoàn của Cực Ác Thiên Ma, hắn đã tự mình kiểm tra qua, phần lớn là ma đạo bí bảo pháp khí, oán khí sâu dày, cực kỳ nặng nề, thậm chí có món còn được luyện chế từ người sống, tốt nhất chính là chiếc tiểu phiên đen kịt kia, hóa ra là nhờ Hàn Quảng giúp đỡ, còn lại pháp bào và bảo binh Thiên Ma Thủ chỉ là thượng phẩm."
+    },
+    "42": {
+      "issue": "Câu 'Mạnh Kỳ đây là lần đầu tiên nhận được tin tức này' hơi cứng nhắc, mang cấu trúc văn nói hiện đại.",
+      "suggestion": "Sinh Tử Vô Thường Tông chỉ còn lại một vị Bán Bộ Pháp Thân cùng hai vị tông sư ư? Đây là lần đầu tiên Mạnh Kỳ nhận được tin tức này, nghe ý của Hàn Quảng, chẳng lẽ là hắn đã diệt sạch những kẻ còn lại?"
+    },
+    "46": {
+      "issue": "Cụm 'khi bản tôn xuất diện chưa từng thất bại' lậm cấu trúc Hán (xuất diện).",
+      "suggestion": "Tông chủ Sinh Tử Vô Thường Tông là 'U Minh Đế Quân' vô cùng thần bí, ra tay không nhiều, luôn khiến người ta chấn kinh, khi bản tôn xuất thủ chưa từng thất bại, cũng chẳng ai thấy được chân diện mục hay biết tên thật của hắn, nếu không phải khi giao thủ cách không với Tô Vô Danh mà thua kém một chiêu, thứ hạng Địa Bảng sẽ không chỉ dừng lại ở vị trí thứ năm."
+    },
+    "50": {
+      "issue": "Cụm 'Trong tiền đề' là lỗi dịch máy thô từ cấu trúc '在...前提时'.",
+      "suggestion": "Với tiền đề là Pháp Thân chỉ cần dụng tâm quan sát là có thể phát hiện bí mật của mình, lần thứ nhất có thể nói là Ma Sư lơ đễnh, khả năng bại lộ có thể có nhưng không cao, vẫn chưa vượt quá giới hạn cảnh báo của bản thân, có thể tiếp tục ẩn mình, nhưng lần thứ hai lại tới, khả năng Hàn Quảng vẫn lơ đễnh rốt cuộc còn lại bao nhiêu?"
+    },
+    "51": {
+      "issue": "Câu thành ngữ 'cẩn thận mới có thể đi được thuyền vạn năm' dịch sai nghĩa gốc và tục ngữ Việt Nam.",
+      "suggestion": "Tuy hắn trông có vẻ chưa phát hiện mình giả mạo, nhưng khả năng bại lộ cộng dồn hai lần đã không nhỏ, vượt quá giới hạn cảnh báo của bản thân, tức là bất kể dấu hiệu thực tế ra sao, đều phải rút lui, cẩn thận mới đi được vạn năm thuyền!"
+    }
+  }
+}

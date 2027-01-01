@@ -1,0 +1,17 @@
+{
+  "id": 751,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "24": {
+      "issue": "Cụm từ 'não văng óc nát' dùng từ chưa chuẩn xác trong văn phong võ hiệp, dễ gây cười hoặc khó hiểu.",
+      "suggestion": "Đổi thành 'vỡ đầu nát óc' hoặc 'bỏ mạng tại chỗ'."
+    },
+    "73": {
+      "issue": "Từ 'b勃大' trong tiếng Trung là lỗi đánh máy của nguyên tác gốc (đáng lẽ là 勃大 hoặc 庞大), nhưng dịch 'lực hút cực lớn' đã thoát nghĩa tốt, chỉ là 'b勃大' sót chữ Hán.",
+      "suggestion": "Lực hút cực lớn"
+    }
+  }
+}

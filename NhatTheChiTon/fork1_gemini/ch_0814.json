@@ -1,0 +1,29 @@
+{
+  "id": 814,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "37": {
+      "issue": "Lọt chữ Hán '垩' trong từ '卧垩槽'",
+      "suggestion": "Đổi thành 'Mẹ kiếp' hoặc 'Đệch' cho thuần Việt"
+    },
+    "43": {
+      "issue": "Lỗi gõ phím '垩'",
+      "suggestion": "Đáy quan tài sạch sẽ, chỉ có phần phía trên còn sót lại vài chục giọt máu đỏ thẫm đã khô, chúng nối thành một hàng, dường như phác họa ra một quỹ đạo huyền diệu."
+    },
+    "69": {
+      "issue": "Lỗi gõ phím '垩'",
+      "suggestion": "\"Không giống hơi thở của Ma Quân, ngược lại giống Hận Thiên Đại Đế, Tà Hoàng hoặc Vô Lượng Tà Chủ hơn...\" U Minh Đế Quân lẩm bẩm một câu."
+    },
+    "85": {
+      "issue": "Dịch '方圆千里' (vạn dặm) thành 'vạn dặm' là phóng đại khoảng cách so với nguyên tác (phương viên thiên lý là khoảng một ngàn dặm).",
+      "suggestion": "khiến một vùng ngàn dặm không trung trong vắt"
+    },
+    "93": {
+      "issue": "Dịch '相隔甚远' (cách nhau khá xa) thành 'cách xa vạn dặm' là dịch thoát ý quá đà, sai nghĩa gốc.",
+      "suggestion": "Dù cách nhau khá xa"
+    }
+  }
+}

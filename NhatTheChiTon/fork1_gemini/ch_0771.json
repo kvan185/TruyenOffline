@@ -1,0 +1,21 @@
+{
+  "id": 771,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi dùng từ 'thổi tan' cho cụm 'chuồn đạn khả phá' (da mỏng manh như muốn vỡ)",
+      "suggestion": "mỏng manh dễ vỡ"
+    },
+    "62": {
+      "issue": "Lỗi chính tả tiếng Trung '消化著' (chứa chữ Hán giản thể '著' sót lại trong bản dịch/OCR)",
+      "suggestion": "Tiêu hóa nỗi chấn động... (bỏ chữ Hán)"
+    },
+    "64": {
+      "issue": "Lậm cấu trúc Hán 'nghênh khó mà lên'",
+      "suggestion": "đối đầu khó khăn, chủ động phá giải kiếp nạn!"
+    }
+  }
+}

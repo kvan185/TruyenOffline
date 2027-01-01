@@ -1,0 +1,25 @@
+{
+  "id": 748,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "19": {
+      "issue": "Thiếu sót dấu ba chấm cuối câu so với bản gốc",
+      "suggestion": "Thêm dấu ba chấm vào cuối câu trực tiếp của Mạnh Kỳ cho đồng bộ."
+    },
+    "29": {
+      "issue": "Dịch thiếu từ 终于 (cuối cùng) ở vế sau",
+      "suggestion": "Sửa thành: '...Mạnh Kỳ nghe tin Linh Bảo Thiên Tôn đột phá, cuối cùng cũng thở phào nhẹ nhõm.' hoặc tương tự."
+    },
+    "34": {
+      "issue": "Lỗi dùng từ 'nội tình' trong ngữ cảnh tu tiên võ hiệp",
+      "suggestion": "Sửa 'nội tình' thành 'đáy hòm' hoặc 'tấm nền/cơ nghiệp'."
+    },
+    "56": {
+      "issue": "Thiếu chủ ngữ ở vế sau '道也应该能猜得到'",
+      "suggestion": "Thân phận Độc Thủ Ma Quân, Cố yêu nữ của La Giáo đã biết, Xung Hòa đạo nhân cũng có thể đoán ra..."
+    }
+  }
+}

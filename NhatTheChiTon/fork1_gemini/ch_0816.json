@@ -1,0 +1,17 @@
+{
+  "id": 816,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "9": {
+      "issue": "Dùng từ 'mặt trời rơi xuống' chưa mượt và hơi thô so với ngữ cảnh tiên hiệp, '坠落太阳' ở đây ám chỉ hỏa cầu.",
+      "suggestion": "Thay 'mặt trời rơi xuống' thành 'mặt trời sa xuống' hoặc 'hỏa cầu rơi'."
+    },
+    "24": {
+      "issue": "Câu văn bị lặp từ 'tương tự' và nhịp câu hơi rườm rà.",
+      "suggestion": "Chỉnh lại thành: '...chín ngàn chín trăm chín mươi chín mũi tên y hệt, từ trên xuống dưới, từ trái sang phải, từ trước ra sau, hoặc khúc xạ, hoặc phản xạ...'"
+    }
+  }
+}

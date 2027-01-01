@@ -46,7 +46,7 @@ TOI_SAFE_RE = re.compile(r"\b(?:tôi luyện|tôi rèn|nước tôi|lò tôi|tô
 MODERN_PRONOUN_RE = re.compile(r"\b(?:tôi|anh ấy|cô ấy)\b", re.I)
 _VI_UPPER = "A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ"
 MODERN_CO_HO_RE = re.compile(
-    rf"(?<!Độc )(?<!Kim )(?<!Thất )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt|Băng|Thành)\b)[{_VI_UPPER}][a-zà-ỹđ]+"
+    rf"(?<!Độc )(?<!Kim )(?<!Thất )\bCô\s+(?!(?:Độc|Phong|Bôn|Sơn|Ảnh|Hồn|Lập|Đơn|Quả|Tịch|Dương|Thần|Vân|Nguyệt|Băng|Thành|Lang)\b)[{_VI_UPPER}][a-zà-ỹđ]+"
 )
 
 

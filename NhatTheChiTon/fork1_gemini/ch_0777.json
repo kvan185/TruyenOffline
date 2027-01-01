@@ -1,0 +1,37 @@
+{
+  "id": 777,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Câu văn dài, cấu trúc Hán Việt hơi nặng ở vế cuối 'Tâm chiến và khí thế chiến luôn là nhãn hiệu của cường giả'.",
+      "suggestion": "Dẫu là bản thân, nếu rơi vào tình cảnh bị tông sư vây khốn, hắn cũng chắc chắn sẽ làm bộ làm tịch như vậy để lay động tâm trí kẻ địch, đả kích khí thế của chúng, khiến chúng hoài nghi bản thân lọt vào bẫy, từ đó lộ ra sơ hở để liều mạng mở đường máu. Đấu tâm và đấu khí thế luôn là sở trường của cường giả!"
+    },
+    "11": {
+      "issue": "Dấu chấm lạc giữa câu 'Đúng lúc này. Giọng nói...'",
+      "suggestion": "Đúng lúc này, giọng nói của Tát Nhân Cao Oa vừa dứt..."
+    },
+    "18": {
+      "issue": "Từ 'mục dân' chưa chuẩn ngữ pháp tiếng Việt, nên dùng 'dân du mục'.",
+      "suggestion": "Vết nứt nhanh chóng lan rộng, chạm đến bộ lạc Hải Lạp Tô của Cát Căn Cao Lặc, từng người dân du mục, từng vị võ giả, từng con gia súc đều đổ rạp xuống thành từng mảng, đôi mắt mở trừng trừng, chết không nhắm mắt."
+    },
+    "22": {
+      "issue": "Lỗi chính tả 'trở thành' thành 'được' hoặc sai giới từ 'do gió' ('so gió' / 'theo gió').",
+      "suggestion": "Xu hướng sa mạc hóa lan nhanh chóng, cỏ khô ngoài Ba Ngạn Cốc tan tác theo gió, nước hồ mênh mông của Đa Luân Tô Hải giảm xuống trông thấy..."
+    },
+    "23": {
+      "issue": "Từ 'tai hạ' hoặc 'xuống' dùng chưa mượt, 'mắt sinh trùng đồng' (trùng đồng là hai con ngươi).",
+      "suggestion": "Một lão già gầy đen xuất hiện sau lưng Mạnh Kỳ và những người khác, đầu quấn khăn đen, thân khoác áo bào trắng, lưng hơi gù, trong mắt có hai con ngươi, đuôi mắt trĩu xuống, trông như đang khóc..."
+    },
+    "31": {
+      "issue": "Cụm 'như hồn ma trong mắt người thường' dịch chưa mượt, lạm dụng từ.",
+      "suggestion": "Biết rõ gốc gác, bước chân Lục Dục Chân Phật vừa nhấc, Khóc Lão Nhân với tâm như nước lặng giẫm lên cát vàng, vỗ ra một chưởng quỷ dị khó lường như bóng ma, thoạt nhìn thì như ngăn cản, nhưng thực tế đã hiển hóa trên đỉnh đầu Lục Dục Chân Phật, mang theo oán độc sâu sắc giáng xuống."
+    },
+    "58": {
+      "issue": "Cụm từ \"sự lạnh lùng sát ý\" đọc hơi ngược và cứng.",
+      "suggestion": "sát ý lạnh lùng"
+    }
+  }
+}

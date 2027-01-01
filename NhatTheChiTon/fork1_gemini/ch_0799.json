@@ -1,0 +1,33 @@
+{
+  "id": 799,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "3": {
+      "issue": "Dịch sai từ '大垩日' (Đại Nhật - mặt trời lớn/Phật Đại Nhật) do lỗi OCR chữ '垩', và dịch sai '消融' thành 'tiêu tan' (lẽ ra là làm tan chảy).",
+      "suggestion": "Trong lúc lùi nhanh, nội cảnh của Mạnh Kỳ thay đổi, diễn hóa Đại Nhật, trong ánh sáng vàng nhạt lưu chuyển trên da thịt hiện ra từng đạo hỏa quang, làm tan giá lạnh, làm dịu sự trì trệ, chống lại sự xâm thực của băng tuyết Thái Âm."
+    },
+    "5": {
+      "issue": "Lỗi OCR '不速之客' (khách không mời) và '占垩据' (chiếm cứ) vào bản dịch, câu văn bị lủng củng đoạn 'chui vào kẻ không mời mà đến, bị nó chiếm lấy cơ quan'.",
+      "suggestion": "Thế nhưng tay phải hắn vừa chạm vào chuôi đao, nắm đấm của Ngô Quý Chân hơi trầm xuống, thế cục chỉnh thể do Thiên, Địa, Nhân, Đao tạo thành lập tức đè ép tới, chiếm lấy toàn bộ cơ tiên, khiến Mạnh Kỳ dấy lên cảm giác không thể rút đao, nếu rút đao tất sẽ bị một đòn sấm sét giáng xuống."
+    },
+    "13": {
+      "issue": "Từ '一垩手' do lỗi OCR nên dịch thành 'một tay' chưa thoát nghĩa.",
+      "suggestion": "Mạnh Kỳ trường đao hất lên, thoát khỏi bóng trảo, nhưng chưởng, chỉ, quyền, trảo của Ngô Quý Chân biến hóa liên miên, tuyệt đối không hề chậm hơn đao chiêu của Mạnh Kỳ, không hề tồn tại tình trạng không theo kịp, một đao một chưởng giống như đôi bướm đang khiêu vũ, diễn hóa ra bức tranh linh động tuyệt mỹ, lôi xà và bông tuyết cùng bay, biển băng và tia chớp cùng một sắc."
+    },
+    "21": {
+      "issue": "Từ '拖延著' ở đây mang nghĩa kéo dài/cản trở đao thế.",
+      "suggestion": "Ngô Quý Chân co hai khuỷu tay vào trong, tầng tầng hàn khí ngưng kết thành khối băng xanh thẫm, chém mãi không dứt, cản trở trường đao, ép Mạnh Kỳ buộc phải biến chiêu."
+    },
+    "28": {
+      "issue": "Dính từ convert: 'đem'; Lỗi '镇垩压' ở đoạn sau bị sót hoặc lậm cấu trúc, và cụm 'cực tận cảm giác thiên lệch khó lường' chưa mượt.",
+      "suggestion": "Sắc mặt Mạnh Kỳ biến đổi, tay phải rung lên, bàn tay đứt lìa ngay cổ tay, khiến hàn ý không còn vật bám víu, tay trái nắm lấy Trảm Ngọc Đao, thân hình di chuyển nhanh chóng, trước khi Ngô Quý Chân kịp phản ứng, hắn liên tiếp chém ra bốn đao trước sau trái phải, khi nhanh khi nặng, khi âm nhu khi dương cương, đem tất cả sở học và lĩnh ngộ cả đời dung nhập vào bốn đao này: khai thiên tích địa, điện chớp sấm rền, phiêu miểu vấn tâm, trầm trọng áp thân; hơn nữa vì là đao tay trái nên cực kỳ quỷ dị khó lường."
+    },
+    "36": {
+      "issue": "Lỗi OCR '镇垩压' lọt vào bản dịch thành '镇压' nhưng bị viết dính.",
+      "suggestion": "Duy ngã độc tôn trấn áp, Mạnh Kỳ đang định xuất đao chặn điểm này, nhưng bất thình lình, nhìn thấy đôi mắt đầy vẻ quyến luyến nhiệt thành và say mê khám phá của Ngô Quý Chân."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 740,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "22": {
+      "issue": "Cụm 'nhiều lần cắt xẻo chiêu thức' dịch sai nghĩa từ '屡次切磋' (thường xuyên cắt xẻo/đoạn chiêu thức nghe rất lảm nhảm và không thuần Việt, '切磋' ở đây là tỉ thí, trao đổi võ nghệ)",
+      "suggestion": "nhiều lần tỉ thí"
+    },
+    "40": {
+      "issue": "'kiến trúc dày代价' dịch từ '建筑厚重' chưa chính xác, '厚重' ở đây chỉ kiến trúc kiên cố, uy nghi, thô kệch vững chắc.",
+      "suggestion": "kiến trúc kiên cố"
+    },
+    "43": {
+      "issue": "'nam tử đôn hậu' dịch từ '敦实', '敦实' có nghĩa là đầm đì lực lưỡng, vạm vỡ, không phải đôn hậu (đôn hậu là 敦厚).",
+      "suggestion": "nam tử vạm vỡ"
+    },
+    "49": {
+      "issue": "'chỉ言词组' là lỗi đánh máy từ '只言片语' (chỉ ngôn phiến ngữ), nghĩa là vài lời ngắn ngủi.",
+      "suggestion": "không để lại lấy nửa lời"
+    }
+  }
+}

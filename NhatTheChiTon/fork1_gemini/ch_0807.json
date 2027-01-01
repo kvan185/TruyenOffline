@@ -1,0 +1,49 @@
+{
+  "id": 807,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "7": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Lỗi đánh máy \"喷垩薄\"",
+      "suggestion": "phun ra"
+    },
+    "27": {
+      "issue": "Lỗi đánh máy \"喷垩薄\"",
+      "suggestion": "phun ra"
+    },
+    "33": {
+      "issue": "Lỗi đánh máy \"喷垩薄\"",
+      "suggestion": "phun ra"
+    },
+    "37": {
+      "issue": "Lỗi đánh máy \"喷垩薄\" và \"大垩日\"",
+      "suggestion": "phun ra / đại nhật"
+    },
+    "40": {
+      "issue": "Thiếu cụm 'thân hình' trong bản gốc, câu gốc chỉ nói '崩散成无形无相的剑蛊' (băng tán thành Kiếm Cổ vô hình vô tướng), thêm 'thân hình' làm lệch nghĩa gốc.",
+      "suggestion": "Đao quang ập tới, Cao Càn Nguyên chỉ kịp nắm chặt \"Kiếm Cổ Phù Lệnh\", phân rã thành những con Kiếm Cổ vô hình vô tướng, hòa vào hư không xung quanh..."
+    },
+    "44": {
+      "issue": "Cụm '普照往上' dịch là 'phổ chiếu hướng thượng' nghe rất cứng và lậm cấu trúc Hán văn ('vướng' từ hướng thượng).",
+      "suggestion": "Độn quang vừa hiện, Cao Càn Nguyên đột nhiên nhìn thấy tay trái Tô Mạnh xuất hiện thêm một thanh trường kiếm, đao quang vẫn 'tỏa sáng hướng lên', nhưng kiếm thế lại cực kỳ trầm trọng, đạm mạc chém ra, va chạm vào trường đao."
+    },
+    "49": {
+      "issue": "Thiếu chữ 'dặm' ở cụm '方圆几十的残迹' (phương viên kỷ thập đích tàn tích).",
+      "suggestion": "Khi tiếng nổ lớn bùng phát, ánh sáng trắng rực đã sớm cuộn trào thành biển cả, nuốt chửng Cao Càn Nguyên, hóa hơi mặt đất và lều trại tại tâm điểm, thiêu rụi những tàn tích trong phạm vi mấy chục dặm, tạo thành một biển lửa."
+    },
+    "54": {
+      "issue": "Lỗi chủ ngữ và vị ngữ trong tiếng Việt: 'Hắn thoáng hiện lên nụ cười khổ cuối cùng' (nụ cười không thể tự hiện lên trên chủ ngữ là hắn).",
+      "suggestion": "Phải rồi, ta không xứng gọi là tông sư, cầm trong tay \"Kiếm Cổ Phù Lệnh\" mà ngay cả ba đao cũng không đỡ nổi... Trong lòng hắn dâng lên nụ cười khổ cuối cùng, khí thế bản thân bị áp chế, tâm linh xuất hiện sơ hở, thúc giục Kiếm Cổ Phù Lệnh quá vội vàng, thời cơ nắm bắt khiến người ta phải hối hận!"
+    },
+    "57": {
+      "issue": "Thiếu chi tiết 'trên chân' ở chữ '上面绑着纸条' (thượng diện bảng trước chỉ điều), bản dịch bỏ sót vị trí.",
+      "suggestion": "Lúc này, có chim bay tới, đậu trên vai trái Mạnh Kỳ, trên chân nó buộc một mảnh giấy."
+    }
+  }
+}

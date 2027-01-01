@@ -1,0 +1,328 @@
+{
+  "id": 800,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 9,
+      "type": "MODERN_PRONOUN_LEAK",
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+    },
+    {
+      "id": 10,
+      "type": "CONVERTISM",
+      "issue": "Dính từ convert: 'đem'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第二百九十八章 流罗",
+      "vi": "Chương 298: Lưu La"
+    },
+    {
+      "id": 1,
+      "cn": "悬崖峭壁，海浪拍岸，哗啦之声里无数浪花翻成白沫。",
+      "vi": "Vách đá cheo leo, sóng biển vỗ bờ, trong tiếng ầm ầm là vô số bọt sóng trắng xóa tung bay."
+    },
+    {
+      "id": 2,
+      "cn": "孟奇坐在崖边，看着潮起潮落，思绪飘飞，尽在吴季真说的“武道之心”话语上打转。",
+      "vi": "Mạnh Kỳ ngồi bên mép vực, nhìn thủy triều lên xuống, tâm tư bay bổng, tất cả đều xoay quanh những lời \"Võ đạo chi tâm\" mà Ngô Quý Chân đã nói."
+    },
+    {
+      "id": 3,
+      "cn": "依靠自身、坚定不移的武道意志，自己并不缺乏，无论“老爷爷”，还是神兵，都只是一时之用，从未产生过依赖，遇到危险不慌乱，生死之间不畏缩，对比许多宗师，自己在武道意志这方面简直强得不像话。",
+      "vi": "Dựa vào bản thân, ý chí võ đạo kiên định không lay chuyển, hắn vốn không thiếu. Dù là \"lão gia gia\" hay thần binh, tất cả chỉ là vật dụng nhất thời, hắn chưa từng nảy sinh lòng ỷ lại. Gặp nguy không hoảng loạn, giữa sinh tử không sợ hãi, so với nhiều tông sư, ý chí võ đạo của hắn mạnh đến mức khó tin."
+    },
+    {
+      "id": 4,
+      "cn": "可这样的武道意志就算完满吗？",
+      "vi": "Thế nhưng, ý chí võ đạo như vậy đã gọi là viên mãn sao?"
+    },
+    {
+      "id": 5,
+      "cn": "武道意志涉及肉身、法相、元神的融合，是迈过第三层天梯和凝结法身的重中之重，“血肉有灵”也与它相关，所以孟奇相当重视，在吴季真一番话语后，苦苦思考多日。",
+      "vi": "Ý chí võ đạo liên quan đến sự dung hợp giữa nhục thân, pháp tướng và nguyên thần, là trọng yếu của trọng yếu để bước qua tầng trời thứ ba và ngưng kết Pháp Thân, \"huyết nhục hữu linh\" cũng liên quan đến nó. Vì vậy Mạnh Kỳ vô cùng coi trọng, sau những lời của Ngô Quý Chân, hắn đã khổ sở suy ngẫm nhiều ngày."
+    },
+    {
+      "id": 6,
+      "cn": "没有武道之心的武道意志是否等于没有魂魄的肉垩体，一旦短期目标达成，就失去了前进的动力？",
+      "vi": "Ý chí võ đạo không có võ đạo chi tâm, liệu có bằng nhục thể không hồn phách, một khi mục tiêu ngắn hạn đạt được thì mất đi động lực tiến bước?"
+    },
+    {
+      "id": 7,
+      "cn": "而真正的武道之心该是什么样子？这个问题一冒出，孟奇脑海内就浮现出一位位熟人，陆大先生极于情极于剑，江芷微狂热于剑道，他们追逐此事，并不是单纯为了晋升，为了实力，或者说境界的提高反而是为了更好的追逐和探索，对武道敬畏、向往和享受，这应该就是吴季真口中的“武道之心”。",
+      "vi": "Mà võ đạo chi tâm chân chính nên là hình dáng thế nào? Câu hỏi này vừa hiện lên, trong đầu Mạnh Kỳ liền hiện ra những người quen biết. Lục Đại Tiên Sinh cực kỳ với tình, cực kỳ với kiếm; Giang Chỉ Vi cuồng nhiệt với kiếm đạo. Họ theo đuổi những điều này không đơn thuần là để thăng tiến, để có thực lực, hay nói cách khác, sự nâng cao cảnh giới ngược lại là để theo đuổi và khám phá tốt hơn. Đối với võ đạo, họ kính sợ, hướng tới và tận hưởng, đây hẳn chính là \"võ đạo chi tâm\" trong miệng Ngô Quý Chân."
+    },
+    {
+      "id": 8,
+      "cn": "这让孟奇一下回想起了过去，在地球时，自己总是震撼敬畏于浩瀚的星空，敬畏于它的无边无际和天文数字，震撼于那波澜壮阔的“美丽”，分外感觉自身的渺小，生命的短暂，刹那的光辉，而对武道，自己似乎确实没有相类的情绪。",
+      "vi": "Điều này khiến Mạnh Kỳ chợt nhớ về quá khứ. Khi còn ở Trái Đất, hắn luôn kinh ngạc và kính sợ trước bầu trời sao bao la, kính sợ sự vô biên vô tận và những con số thiên văn, choáng ngợp trước vẻ \"đẹp\" hùng vĩ tráng lệ ấy, cảm thấy bản thân vô cùng nhỏ bé, sinh mệnh ngắn ngủi, ánh sáng thoáng qua. Còn đối với võ đạo, dường như hắn thực sự không có cảm xúc tương tự."
+    },
+    {
+      "id": 9,
+      "cn": "也不能说没有，天人交感时，那与自然的融洽；天人合一时，仿佛化身天地般的震撼；极静之时，各种微小事物仿佛惊蛰般苏醒的美好；迈过第一层天梯时，放弃外在自我，用“心”感受到支撑天地规律的豁然……但这些感动，这些敬畏，这些震撼，都由于自身提高得飞快，没用多久就被抛诸脑后，更加在意于实力的对比，战力的提高，功法的完整。",
+      "vi": "Cũng không thể nói là không có. Khi thiên nhân giao cảm, sự hòa hợp với tự nhiên đó; khi thiên nhân hợp nhất, cảm giác chấn động như hóa thân thành thiên địa; lúc cực tĩnh, vẻ đẹp của vạn vật nhỏ bé như bừng tỉnh sau kỳ kinh trập; khi bước qua tầng trời thứ nhất, từ bỏ cái tôi bên ngoài, dùng \"tâm\" cảm nhận sự thông suốt chống đỡ quy luật thiên địa... Nhưng những cảm động, những kính sợ, những chấn động này, vì bản thân tiến bộ quá nhanh, chẳng bao lâu sau đã bị ném ra sau đầu, hắn chỉ chú trọng hơn vào sự so sánh thực lực, sự nâng cao chiến lực, sự hoàn thiện công pháp."
+    },
+    {
+      "id": 10,
+      "cn": "而“大道何物，生命何物”，自己亦有过思考，但随着一门门最顶尖功法的获得，自己开始忙碌于感悟学习它们，将自身招式融会贯通，像个辛辛苦苦的匠人，失去了几分洒然和自我。",
+      "vi": "Còn về \"Đại đạo là gì, sinh mệnh là gì\", hắn cũng từng suy ngẫm, nhưng theo đà có được từng môn công pháp đỉnh cao, hắn bắt đầu bận rộn với việc cảm ngộ và học tập chúng, đem chiêu thức của bản thân dung hội quán thông, giống như một gã thợ thủ công khổ cực, mất đi vài phần tiêu sái và tự ngã."
+    },
+    {
+      "id": 11,
+      "cn": "并不是“辛辛苦苦的匠人”不好，不经历这一步，所谓的大师、宗师只会虚有其表，一戳就破，但始终停留在这上面，没有对武道的热爱和思索，那就止于技而失之道。",
+      "vi": "Không phải \"gã thợ thủ công khổ cực\" là không tốt, không trải qua bước này, cái gọi là đại sư, tông sư chỉ là hư danh, đâm một cái là vỡ. Nhưng nếu cứ mãi dừng lại ở đó mà không có sự yêu thích và suy ngẫm về võ đạo, thì sẽ dừng lại ở kỹ mà mất đi đạo."
+    },
+    {
+      "id": 12,
+      "cn": "这应该就是自身目前的问题所在。",
+      "vi": "Đây hẳn chính là vấn đề của bản thân hiện tại."
+    },
+    {
+      "id": 13,
+      "cn": "该怎么解决呢？孟奇皱起了眉头，对武道的热忱、思索和追求不是假装就能哄骗自己的，到了如今的地步，再让自己像芷微和陆大先生一样狂热于剑道，或者有份浓烈到独特的感情，那真是“妾身办不到”，只能慢慢摸索自身，通过磨砺体悟，找到感动，找到“目标”，渐渐形成自己的武道之心。",
+      "vi": "Phải giải quyết thế nào đây? Mạnh Kỳ nhíu mày. Sự nhiệt thành, suy ngẫm và theo đuổi võ đạo không phải giả vờ là có thể lừa dối bản thân. Đến mức độ như hiện nay, muốn hắn giống như Chỉ Vi và Lục Đại Tiên Sinh cuồng nhiệt với kiếm đạo, hoặc có một phần tình cảm nồng nàn độc đáo, thì thật sự là \"thiếp thân không làm được\". Chỉ có thể chậm rãi mò mẫm bản thân, thông qua mài giũa thể ngộ, tìm thấy sự cảm động, tìm thấy \"mục tiêu\", dần dần hình thành võ đạo chi tâm của riêng mình."
+    },
+    {
+      "id": 14,
+      "cn": "这就是陆大先生一直说的“学我者生，像我者死”！",
+      "vi": "Đây chính là điều Lục Đại Tiên Sinh luôn nói: \"Học ta thì sống, giống ta thì chết\"!"
+    },
+    {
+      "id": 15,
+      "cn": "“过去初步弄清楚道路，调整自身的内天地，是世界观方面的构建，如今的武道之心则偏重于人生观和价值观了……”上辈子的烙印太过鲜明，孟奇思考武道时总是会往地球的知识靠拢，忍不住失笑了一声。",
+      "vi": "\"Trước kia sơ bộ làm rõ con đường, điều chỉnh nội thiên địa của bản thân là sự xây dựng về thế giới quan, còn võ đạo chi tâm hiện nay lại thiên về nhân sinh quan và giá trị quan...\" Dấu ấn kiếp trước quá rõ nét, Mạnh Kỳ khi suy nghĩ về võ đạo luôn hướng về kiến thức của Trái Đất, không nhịn được mà bật cười."
+    },
+    {
+      "id": 16,
+      "cn": "这是优势，也是劣势，过去的经验不仅仅能帮助自身，亦能蒙蔽自身的“眼睛”！",
+      "vi": "Đây là ưu thế, cũng là nhược điểm. Kinh nghiệm quá khứ không chỉ giúp ích cho bản thân, mà còn che mờ \"đôi mắt\" của chính mình!"
+    },
+    {
+      "id": 17,
+      "cn": "突然，有名丫鬟靠近，好奇又崇敬地打量了孟奇两眼后才大大方方施礼道：“苏公子，有位叫做柳漱玉的客人来访。”",
+      "vi": "Đột nhiên, có một nha hoàn tiến lại gần, sau khi tò mò và kính trọng nhìn Mạnh Kỳ hai cái mới hào phóng hành lễ nói: \"Tô công tử, có một vị khách tên là Liễu Sấu Ngọc đến thăm.\""
+    },
+    {
+      "id": 18,
+      "cn": "孟奇收回思绪，长身站起，微笑对丫鬟颔首，迈步走向三仙岛岛主府。",
+      "vi": "Mạnh Kỳ thu hồi tâm tư, đứng thẳng người dậy, mỉm cười gật đầu với nha hoàn, sải bước đi về phía phủ đảo chủ Tam Tiên Đảo."
+    },
+    {
+      "id": 19,
+      "cn": "前段时日，玄女一脉有弟子前来找“六洋狂客”吴季真帮忙，孟奇请她秘密传讯柳漱玉，言自己在三仙岛等待。",
+      "vi": "Những ngày trước, Huyền Nữ nhất mạch có đệ tử đến tìm \"Lục Dương Cuồng Khách\" Ngô Quý Chân giúp đỡ, Mạnh Kỳ đã nhờ nàng truyền tin mật cho Liễu Sấu Ngọc, nói rằng mình đang đợi ở Tam Tiên Đảo."
+    },
+    {
+      "id": 20,
+      "cn": "至于柳漱玉会不会来，孟奇有很大把握，但不能肯定，现在总算松了口气。",
+      "vi": "Về việc Liễu Sấu Ngọc có đến hay không, Mạnh Kỳ nắm chắc bảy tám phần, nhưng không dám khẳng định, giờ phút này mới coi như trút được gánh nặng trong lòng."
+    },
+    {
+      "id": 21,
+      "cn": "花厅内，吴季真“识趣”不在，一道穿着水绿近白衣裙的妙曼身影俏立栏杆边缘，欣赏著姹紫嫣红，光是背影，就给人一种清雅脱俗飘飘欲垩仙的感觉。",
+      "vi": "Trong hoa sảnh, Ngô Quý Chân \"biết điều\" không có mặt, một bóng hình yểu điệu vận váy áo màu xanh lục nhạt gần như trắng đang đứng tựa bên lan can, thưởng ngoạn trăm hoa đua nở, chỉ riêng bóng lưng thôi đã mang lại cảm giác thanh tao thoát tục, tựa như tiên tử giáng trần."
+    },
+    {
+      "id": 22,
+      "cn": "“柳漱玉进步很大……”孟奇目光闪烁了一下。",
+      "vi": "\"Liễu Sấu Ngọc tiến bộ rất lớn...\" Ánh mắt Mạnh Kỳ khẽ lóe lên."
+    },
+    {
+      "id": 23,
+      "cn": "解除顾小桑那边的隐患后，总算成为了真正的玄女传人？",
+      "vi": "Sau khi giải trừ mối họa từ phía Cố Tiểu Tang, rốt cuộc đã trở thành Huyền Nữ truyền nhân chân chính rồi sao?"
+    },
+    {
+      "id": 24,
+      "cn": "感应到孟奇的进来，柳漱玉缓缓转身，露出一张不食人间烟火般的脸庞，虽然还是鹅蛋脸，柳叶眉，杏眼薄唇，但已没了过往的温柔，顾盼之间让花厅都仿佛洗去了尘埃，脱俗秀美，飘飘渺渺，似乎下一刻就会消失在人间。",
+      "vi": "Cảm nhận được Mạnh Kỳ bước vào, Liễu Sấu Ngọc chậm rãi xoay người, lộ ra khuôn mặt thanh tú thoát tục, tuy vẫn là gương mặt trái xoan, lông mày lá liễu, mắt hạnh môi mỏng, nhưng đã không còn vẻ dịu dàng như trước, ánh mắt đảo qua khiến hoa sảnh như được gột rửa bụi trần, thoát tục tú lệ, phiêu diêu mờ ảo, dường như giây tiếp theo sẽ biến mất khỏi nhân gian."
+    },
+    {
+      "id": 25,
+      "cn": "“多年未久，果真要刮目相看。”孟奇拱了拱手，呵呵笑道。",
+      "vi": "\"Nhiều năm không gặp, quả nhiên phải nhìn bằng con mắt khác.\" Mạnh Kỳ chắp tay, cười ha hả nói."
+    },
+    {
+      "id": 26,
+      "cn": "柳漱玉手中提着一口白鞘长剑，泛起一丝浅笑：“世兄才让人惊讶，中古以来最年轻的宗师。”",
+      "vi": "Liễu Sấu Ngọc cầm trong tay một thanh trường kiếm vỏ trắng, nở nụ cười nhạt: \"Thế huynh mới là người khiến người ta kinh ngạc, Tông sư trẻ tuổi nhất kể từ thời Trung Cổ.\""
+    },
+    {
+      "id": 27,
+      "cn": "再不是以前的性子……孟奇微微一惊，开门见山道：“柳姑娘，明人不说暗话，某前段时日通过江东王氏向令师传递消息，谈感悟霸王绝刀之事，但令师的要求太过苛刻，言我必须真正加入玄女一脉，与她的应身双修，实在让人为难，不知是否有转圜的余地？”",
+      "vi": "Không còn là tính tình như trước nữa... Mạnh Kỳ hơi kinh ngạc, đi thẳng vào vấn đề: \"Liễu cô nương, người sáng suốt không nói lời mờ ám, tại hạ cách đây ít lâu thông qua Giang Đông Vương thị truyền tin cho lệnh sư, bàn về việc cảm ngộ Bá Vương Tuyệt Đao, nhưng yêu cầu của lệnh sư quá mức hà khắc, nói ta phải gia nhập Huyền Nữ nhất mạch, song tu với ứng thân của bà ấy, thật sự khiến người ta khó xử, không biết có còn chỗ nào để thương lượng hay không?\""
+    },
+    {
+      "id": 28,
+      "cn": "先问转圜余地，若没有，再打探素女道的依仗何来。",
+      "vi": "Trước tiên hỏi chỗ thương lượng, nếu không có, lại dò xét xem dựa vào đâu mà Tố Nữ Đạo lại tự tin đến thế."
+    },
+    {
+      "id": 29,
+      "cn": "柳漱玉微微一笑，大家风范：“我已离开柳家，再非漱玉，日后世兄称呼流罗便可。”",
+      "vi": "Liễu Sấu Ngọc mỉm cười, phong thái đại gia: \"Ta đã rời khỏi Liễu gia, không còn là Sấu Ngọc nữa, sau này thế huynh cứ gọi là Lưu La.\""
+    },
+    {
+      "id": 30,
+      "cn": "说完这句话，她才提及正事：“于本门而言，有素女仙界，有镇派神兵，有祖师遗蜕，霸王绝刀若非苏醒到天仙层次且被法身掌握，也就是锦上添花而已，为了锦上添花之事，能做多少让步？”",
+      "vi": "Nói xong câu này, nàng mới đề cập đến chính sự: \"Đối với bản môn mà nói, có Tố Nữ Tiên Giới, có trấn phái thần binh, có di hài tổ sư, Bá Vương Tuyệt Đao nếu không thức tỉnh đến cấp độ Thiên Tiên và được Pháp Thân nắm giữ, thì cũng chỉ là gấm thêm hoa mà thôi, vì chuyện gấm thêm hoa, có thể nhượng bộ bao nhiêu?\""
+    },
+    {
+      "id": 31,
+      "cn": "“而且世兄能够付出的东西，我们都不感兴趣，莫非将来素女道与少林与洗剑阁与画眉山庄敌对时，世兄能提着霸王绝刀，杀上正道山门？如果做不到，我们要之何用？”",
+      "vi": "\"Hơn nữa, những thứ thế huynh có thể trả giá, chúng ta đều không hứng thú. Chẳng lẽ sau này khi Tố Nữ Đạo đối địch với Thiếu Lâm, Tẩy Kiếm Các và Họa Mi Sơn Trang, thế huynh có thể cầm Bá Vương Tuyệt Đao giết lên sơn môn chính đạo? Nếu không làm được, chúng ta cần nó để làm gì?\""
+    },
+    {
+      "id": 32,
+      "cn": "“但总比一件绝世神兵只能沉睡好，尤其大劫已至。”孟奇沉声道，没有回答流罗的诛心问题。",
+      "vi": "\"Nhưng dù sao cũng tốt hơn việc một món tuyệt thế thần binh chỉ có thể ngủ say, nhất là khi đại kiếp đã tới.\" Mạnh Kỳ trầm giọng nói, không trả lời câu hỏi đầy tính sát thương của Lưu La."
+    },
+    {
+      "id": 33,
+      "cn": "柳漱玉，也就是玄女传人流罗轻启朱唇，语带淡淡笑意：“大劫之事，本门祖师早有预料，留下诸多准备，而且雷神传人什么时候只能有一个了？当此大争之世，未必没有第二位雷神传人。”",
+      "vi": "Liễu Sấu Ngọc, tức Huyền Nữ truyền nhân Lưu La khẽ mở đôi môi đỏ, giọng mang ý cười nhàn nhạt: \"Chuyện đại kiếp, tổ sư bản môn đã sớm dự liệu, để lại rất nhiều chuẩn bị, hơn nữa truyền nhân Lôi Thần từ khi nào chỉ có thể có một người? Trong thời đại tranh đoạt này, chưa chắc đã không có vị truyền nhân Lôi Thần thứ hai.\""
+    },
+    {
+      "id": 34,
+      "cn": "说到这里，流罗迈前一步，亭亭玉立：“而且，就算家师答应，世兄也无法从霸王绝刀内感悟出更多东西。”",
+      "vi": "Nói đến đây, Lưu La bước lên một bước, dáng người đứng thẳng tắp: \"Hơn nữa, cho dù gia sư đồng ý, thế huynh cũng không thể cảm ngộ thêm được gì từ Bá Vương Tuyệt Đao.\""
+    },
+    {
+      "id": 35,
+      "cn": "“什么意思？”孟奇顿时皱起眉头。",
+      "vi": "\"Ý cô là sao?\" Mạnh Kỳ lập tức nhíu mày."
+    },
+    {
+      "id": 36,
+      "cn": "流罗素面朝天，乌发柔顺披着，没有扎辫挽髻：“上次世兄得到霸王绝刀一定程度上的认可，感悟了部分神霄九灭与霸王六斩，等同于和它建立了联系，而绝世神兵至少传说往上，即使没有苏醒到这个层次，联系与沟通亦能无处不在，若它觉得世兄有资格感悟更多东西，你随时随地都能勾连感受到，不分地域，不分早晚。”",
+      "vi": "Lưu La để mặt mộc, mái tóc đen xõa dài mềm mại, không vấn tóc búi cao: \"Lần trước thế huynh nhận được sự công nhận nhất định của Bá Vương Tuyệt Đao, cảm ngộ được một phần Thần Tiêu Cửu Diệt và Bá Vương Lục Trảm, tương đương với việc thiết lập liên hệ với nó. Mà tuyệt thế thần binh ít nhất cũng là cấp độ Truyền Thuyết trở lên, dù chưa thức tỉnh đến cấp độ này, liên hệ và giao tiếp vẫn có thể tồn tại ở khắp mọi nơi. Nếu nó cảm thấy thế huynh có tư cách cảm ngộ thêm, ngươi có thể kết nối cảm nhận bất cứ lúc nào, bất kể địa điểm, bất kể sớm tối.\""
+    },
+    {
+      "id": 37,
+      "cn": "“如今世兄怕是从未感受到过与它的联系吧？”",
+      "vi": "\"Hiện tại thế huynh sợ là chưa từng cảm nhận được liên hệ với nó bao giờ nhỉ?\""
+    },
+    {
+      "id": 38,
+      "cn": "孟奇陷入了沉思，关于传说特性的描述，流罗说的与自己了解的一样，而上次霸王留于刀内的烙印确实说过类似的话语：“传承烙印暂时不能给你，除了总纲，刚才感悟多少便‘拿’多少。”",
+      "vi": "Mạnh Kỳ rơi vào trầm tư, về mô tả đặc tính Truyền Thuyết, những gì Lưu La nói giống hệt với những gì hắn biết, mà lần trước ấn ký Bá Vương để lại trong đao quả thực đã nói những lời tương tự: \"Truyền thừa ấn ký tạm thời không thể cho ngươi, ngoài tổng cương ra, vừa rồi cảm ngộ được bao nhiêu thì 'lấy' bấy nhiêu.\""
+    },
+    {
+      "id": 39,
+      "cn": "这意思就是，“暂时”结束之前，只能感悟多少拿多少。",
+      "vi": "Ý này chính là, trước khi \"tạm thời\" kết thúc, chỉ có thể cảm ngộ được bao nhiêu thì lấy bấy nhiêu."
+    },
+    {
+      "id": 40,
+      "cn": "霸王绝刀是在防备着什么，戒备着什么？",
+      "vi": "Bá Vương Tuyệt Đao rốt cuộc đang phòng bị điều gì, cảnh giác điều chi?"
+    },
+    {
+      "id": 41,
+      "cn": "自己要达到什么资格才能结束“暂时”？",
+      "vi": "Bản thân phải đạt tới tư cách gì mới có thể kết thúc sự \"tạm thời\" này?"
+    },
+    {
+      "id": 42,
+      "cn": "并且，若自己再次感悟霸王绝刀，图谋“过去种种，烟消云散”，在背后大能眼里，怕是不安分的表现，即使成功，也会遭受惩罚，连累亲长好友，所以，感悟之事得秘密谋划，以瞒过六道轮回之主为前提，就像九重天内灰石大殿中发生的事情一样……孟奇若有所思想着，装作失望认命，叹了口气道：",
+      "vi": "Hơn nữa, nếu bản thân lại lần nữa cảm ngộ Bá Vương Tuyệt Đao, mưu đồ \"quá khứ đủ loại, khói tan mây tản\", trong mắt đại năng phía sau, e là biểu hiện của kẻ không an phận, dù có thành công cũng sẽ chịu trừng phạt, liên lụy đến người thân bạn hữu, cho nên việc cảm ngộ phải được mưu tính bí mật, lấy việc giấu giếm Lục Đạo Luân Hồi Chi Chủ làm tiền đề, giống như chuyện đã xảy ra trong đại điện đá xám ở Cửu Trọng Thiên vậy... Mạnh Kỳ suy tư, giả vờ thất vọng cam chịu, thở dài nói:"
+    },
+    {
+      "id": 43,
+      "cn": "“果真如此，正邪不两立，某又不是非霸王绝刀不可。”",
+      "vi": "\"Quả nhiên là vậy, chính tà không đội trời chung, tại hạ cũng đâu phải nhất định phải có Bá Vương Tuyệt Đao.\""
+    },
+    {
+      "id": 44,
+      "cn": "流罗露出清雅笑容：“世兄能够明白最好。”",
+      "vi": "Lưu La lộ ra nụ cười thanh nhã: \"Thế huynh hiểu được là tốt nhất.\""
+    },
+    {
+      "id": 45,
+      "cn": "有见到玄女传人的机会，孟奇岂会浪费，想了想，拿出三张图纸，递给流罗：“贵派传承于九天玄女，对天庭之物应当非常熟悉吧？”",
+      "vi": "Có cơ hội gặp gỡ truyền nhân của Huyền Nữ, Mạnh Kỳ sao có thể lãng phí, suy nghĩ một chút, hắn lấy ra ba tờ bản vẽ, đưa cho Lưu La: \"Quý phái truyền thừa từ Cửu Thiên Huyền Nữ, đối với vật của Thiên Đình chắc hẳn rất quen thuộc nhỉ?\""
+    },
+    {
+      "id": 46,
+      "cn": "流罗露出几分好奇，显露少许俏皮，接过图纸，细细打量，并放开戒备，抓摄住孟奇传过来的影像。",
+      "vi": "Lưu La lộ vẻ tò mò, thoáng hiện chút tinh nghịch, nhận lấy bản vẽ, tỉ mỉ quan sát, đồng thời buông bỏ cảnh giác, nắm bắt lấy hình ảnh mà Mạnh Kỳ truyền tới."
+    },
+    {
+      "id": 47,
+      "cn": "她沉吟许久，才缓缓开口：“那碧绿茂密之树乃建木，传闻扎根于大道，连通诸天万界，是上古仙界的支撑，是法理规律的母体。”",
+      "vi": "Nàng trầm ngâm hồi lâu mới chậm rãi mở lời: \"Cây xanh tốt um tùm kia chính là Kiến Mộc, truyền thuyết nói rằng nó cắm rễ vào Đại Đạo, kết nối chư thiên vạn giới, là trụ cột của Tiên giới thượng cổ, là mẫu thể của pháp lý quy luật.\""
+    },
+    {
+      "id": 48,
+      "cn": "玄女传人果垩然知道！孟奇上次问过玄天宗清余，没有答案，如今总算知晓大道之树吞吃的是什么，对它愈发期待！",
+      "vi": "Truyền nhân Huyền Nữ quả nhiên biết! Mạnh Kỳ lần trước từng hỏi Thanh Dư của Huyền Thiên Tông mà không có đáp án, nay cuối cùng cũng biết được thứ mà cây Đại Đạo kia nuốt chửng là gì, đối với nó càng thêm mong đợi!"
+    },
+    {
+      "id": 49,
+      "cn": "“那枚妖异血桃明显是上个纪元残留的邪物，具体有什么作用，没表现出来前很难说。”流罗继续回答。",
+      "vi": "\"Quả đào máu yêu dị kia rõ ràng là tà vật còn sót lại từ kỷ nguyên trước, cụ thể có tác dụng gì thì trước khi nó biểu hiện ra, rất khó nói.\" Lưu La tiếp tục trả lời."
+    },
+    {
+      "id": 50,
+      "cn": "“那株植物和两枚三生果呢？”孟奇追问道。",
+      "vi": "\"Còn cái cây đó và hai quả Tam Sinh kia thì sao?\" Mạnh Kỳ truy vấn."
+    },
+    {
+      "id": 51,
+      "cn": "自己被顾小桑强行喂了一枚，一直惴惴不安。",
+      "vi": "Bản thân bị Cố Tiểu Tang cưỡng ép cho ăn một quả, vẫn luôn thấp thỏm không yên."
+    },
+    {
+      "id": 52,
+      "cn": "流罗眼波闪烁，忽地泛起笑意：“三生果？谁告诉你是三生果？”",
+      "vi": "Ánh mắt Lưu La chớp động, bỗng nhiên nở nụ cười: \"Quả Tam Sinh? Ai nói với ngươi đó là quả Tam Sinh?\""
+    },
+    {
+      "id": 53,
+      "cn": "“不是？”孟奇心头一沉。",
+      "vi": "\"Không phải sao?\" Tâm Mạnh Kỳ trầm xuống."
+    },
+    {
+      "id": 54,
+      "cn": "“总之，不要刻意追寻此物，你背后的大能会不高兴的。”流罗含糊道。",
+      "vi": "\"Tóm lại, đừng cố ý truy tìm vật này, đại năng phía sau ngươi sẽ không vui đâu.\" Lưu La nói một cách mơ hồ."
+    },
+    {
+      "id": 55,
+      "cn": "话音刚落，她体内有清气泛出，身影顿时变得飘渺高远，迅速消失在孟奇眼前。",
+      "vi": "Lời vừa dứt, trong cơ thể nàng tỏa ra thanh khí, thân ảnh lập tức trở nên phiêu diểu cao xa, nhanh chóng biến mất trước mắt Mạnh Kỳ."
+    },
+    {
+      "id": 56,
+      "cn": "这让孟奇反应不及，流罗不过一流高手，踏入外景没多久，单对单绝对不是自己对手，可竟然有这番手段？",
+      "vi": "Điều này khiến Mạnh Kỳ không kịp phản ứng, Lưu La chỉ là cao thủ nhất lưu, bước vào Ngoại Cảnh chưa bao lâu, đơn đả độc đấu tuyệt đối không phải đối thủ của hắn, vậy mà lại có thủ đoạn này?"
+    },
+    {
+      "id": 57,
+      "cn": "之前，孟奇有过胁迫玄女传人的想法，但如今看来，即使没打消主意，怕也没那么容易。",
+      "vi": "Trước đây, Mạnh Kỳ từng có ý định uy hiếp truyền nhân Huyền Nữ, nhưng giờ xem ra, dù chưa từ bỏ ý định thì e là cũng chẳng dễ dàng gì."
+    },
+    {
+      "id": 58,
+      "cn": "“背后的大能会不高兴？”孟奇回味着流罗的语气，“那枚果子涉及鱼摆脱垂钓者？顾小桑会这么好心？”",
+      "vi": "\"Đại năng phía sau sẽ không vui?\" Mạnh Kỳ nghiền ngẫm ngữ khí của Lưu La, \"Quả đó liên quan đến việc cá thoát khỏi người câu? Cố Tiểu Tang lại tốt bụng đến thế sao?\""
+    },
+    {
+      "id": 59,
+      "cn": "而且只是玄女传人，知道的未免也太多了吧？",
+      "vi": "Hơn nữa chỉ là truyền nhân Huyền Nữ, biết quá nhiều rồi thì phải?"
+    },
+    {
+      "id": 60,
+      "cn": "流罗回到素女仙界，直接拐入了一座宫殿，门也没敲，直接进去，开口便道：",
+      "vi": "Lưu La trở về Tố Nữ Tiên Giới, thẳng bước rẽ vào một tòa cung điện, chẳng gõ cửa mà xông thẳng vào, mở miệng liền quát:"
+    },
+    {
+      "id": 61,
+      "cn": "“你竟然拦截‘狂刀’苏孟给师父的消息，该当何罪？”（",
+      "vi": "“Ngươi dám ngăn cản tin tức của Tô Mạnh – ‘Cuồng Dao’ – gửi cho sư phụ, tội ấy đáng xử thế nào?”"
+    }
+  ]
+}

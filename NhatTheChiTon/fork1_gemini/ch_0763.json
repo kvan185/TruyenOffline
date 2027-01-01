@@ -1,0 +1,17 @@
+{
+  "id": 763,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 92,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "80": {
+      "issue": "Cụm '炼制也差不了多少' dịch là 'luyện chế cũng chẳng kém là bao' chưa làm rõ nghĩa, thực ý là việc rèn đúc Thần Binh (hoặc vật liệu tốn kém) cũng hao tổn Thiện Công xấp xỉ mức đó.",
+      "suggestion": "Ngươi phải suy nghĩ cho kỹ, nhiệm vụ thần binh rất nguy hiểm, chi phí luyện chế cũng xấp xỉ thế thôi, chỉ cần sơ sẩy một chút là tổn thất nặng nề..."
+    },
+    "81": {
+      "issue": "Cụm '见不得善功损失' dịch là 'không đành lòng nhìn Thiện Công bị hao hụt' chưa sát ý. '见不得' ở đây mang nghĩa xót xa, tiếc rẻ khi thấy tài nguyên/Thiện Công bị mất.",
+      "suggestion": "Nàng lải nhải không ngừng, tiếc đứt ruột mỗi khi Thiện Công bị hao hụt."
+    }
+  }
+}

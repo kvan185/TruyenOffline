@@ -1,0 +1,57 @@
+{
+  "id": 728,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 73,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "3": {
+      "issue": "Tên nhân vật không thống nhất trong bản dịch (Mưu Thung/Miêu Thông)",
+      "suggestion": "Đổi Mưu Thung thành Miêu Thông cho khớp với các đoạn sau."
+    },
+    "4": {
+      "issue": "Tên nhân vật không thống nhất",
+      "suggestion": "Đổi Mưu Thung thành Miêu Thông."
+    },
+    "6": {
+      "issue": "Câu văn lủng củng, dịch sai nghĩa từ 虚晃一招 và 抽身而出",
+      "suggestion": "Văn Cảnh lừa đánh hờ một chiêu, khiến Phong Kinh Đường bận rộn duy trì đại trận của doanh trại, còn bản thân hắn thì rút ra được, chuẩn bị dẫn dắt các thành viên tiểu đội khác vội vã đến Tây Khâu để vạn无一失！"
+    },
+    "7": {
+      "issue": "Lỗi dịch cụm từ 枢机流转变化的把握",
+      "suggestion": "sự nắm bắt đối với sự biến hóa lưu chuyển của cơ quan then chốt vô cùng chuẩn xác!"
+    },
+    "9": {
+      "issue": "Lỗi dịch cụm từ Thiên kinh địa lý (nghĩa gốc là chuyện đương nhiên)",
+      "suggestion": "như mặt trời mọc hướng đông, sao trời dời đổi là chuyện thiên kinh địa nghĩa"
+    },
+    "13": {
+      "issue": "Tên nhân vật không thống nhất",
+      "suggestion": "Đổi Mưu Thung thành Miêu Thông."
+    },
+    "15": {
+      "issue": "Dịch từ 泉龙 (tuyền long) thành tuyền long màu đồng sẫm là chưa chính xác, 泉 ở đây là chữ Hán Việt đọc nhầm hoặc lỗi gõ, thực chất là cự long/kim long",
+      "suggestion": "hóa thành cự long màu vàng ròng"
+    },
+    "21": {
+      "issue": "Dịch sai tên nhân vật Miêu Thông thành Miêu Thông nhưng đoạn trên lại là Mưu Thung, đồng thời lỗi 'tránh chỗ mạnh đánh chỗ yếu'",
+      "suggestion": "Miêu Thông tựa như hòa làm một với thiên địa... tránh chỗ yếu, đánh chỗ mạnh!"
+    },
+    "43": {
+      "issue": "Chưa mượt, câu văn mang cấu trúc dịch sát tiếng Trung.",
+      "suggestion": "Tâm linh hắn chấn động, cảm xúc điên cuồng thu liễm, nhưng vừa qua hơi thở thứ bảy, bước sang hơi thở thứ tám, hắn đã bước vào nửa bước Pháp Thân, cưỡng ép trấn áp tâm niệm, chỉ để lại chút gợn sóng."
+    },
+    "49": {
+      "issue": "Dịch thiếu vế 'nhưng vẫn chưa mất đi' (nhưng vẫn còn sức chiến đấu).",
+      "suggestion": "Hắn dùng cảnh giới áp chế người, chợt thoát khỏi ảnh hưởng, cảnh tượng trước mắt khôi phục, Mạnh Kỳ bị quét văng ra ngoài, miệng hộc máu tươi, thương thế không nhẹ nhưng vẫn chưa mất sức chiến đấu, vừa rồi chỉ là ảo giác do Lạc Hồng Trần tạo ra!"
+    },
+    "51": {
+      "issue": "Lỗi dùng từ 'Địa giai nhất phẩm' trong võ hiệp, cần dịch mượt hơn.",
+      "suggestion": "Còn một hơi thở nữa, giết ngươi là đủ rồi! Miêu Thông chỉ cảm thấy sức mạnh bản thân đạt đến mức độ chưa từng có, không chút nghi ngờ tin rằng mình đã vượt qua tầng thứ Địa giai nhất phẩm, giết con kiến hôi trước mắt căn bản không tốn chút sức, cho dù hắn vẫn còn bí pháp bộc phát!"
+    },
+    "68": {
+      "issue": "Lỗi chính tả '载倒' dịch thành '载倒' thay vì '栽倒'.",
+      "suggestion": "Phịch một tiếng, Miêu Thông ngã nhào, chấp niệm tiêu tan!"
+    }
+  }
+}

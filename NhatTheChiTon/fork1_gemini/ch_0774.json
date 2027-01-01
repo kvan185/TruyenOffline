@@ -1,0 +1,33 @@
+{
+  "id": 774,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "20": {
+      "issue": "Đổi đại từ xưng hô nhân vật Đào Cách Tư thành Cát Cách Tư cho đồng nhất với các đoạn khác.",
+      "suggestion": "“Là ngươi!” Cát Cách Tư trợn mắt nhìn Cố Tiểu Tang."
+    },
+    "25": {
+      "issue": "Đổi đại từ xưng hô nhân vật Đào Cách Tư thành Cát Cách Tư cho đồng nhất với các đoạn khác.",
+      "suggestion": "Có chuyện phía trước làm chứng cứ, Cát Cách Tư càng nghiêng về phía lời của Lục Dục Chân Phật, lạnh giọng nói: “Đại sư, Tha Tâm Thông có thu hoạch gì không?”"
+    },
+    "28": {
+      "issue": "Đổi đại từ xưng hô nhân vật Đào Cách Tư thành Cát Cách Tư cho đồng nhất với các đoạn khác.",
+      "suggestion": "Cát Cách Tư nhìn thấy khuôn mặt tái nhợt của Cực Ác Thiên Ma hơi biến sắc, dường như không ngờ Tha Tâm Thông của Lục Dục Chân Phật lại đáng sợ đến thế, có thể bắt được suy nghĩ chân thật giữa vô vàn tạp niệm cố ý hiện ra."
+    },
+    "42": {
+      "issue": "Lỗi lặp từ 'là' và 'tên' ('Ngươi là tên dâm tăng này...').",
+      "suggestion": "Ngươi cái tên dâm tăng này thèm khát thân thể ta..."
+    },
+    "43": {
+      "issue": "Dùng từ 'đùa bỡn' chưa sát sắc thái bỉ ổi, suồng sã của Lục Dục Chân Phật trong ngữ cảnh tu hành tà giáo.",
+      "suggestion": "cho lão nạp chơi đùa/thưởng thức..."
+    },
+    "47": {
+      "issue": "Dịch '萨满' thành 'Pháp sư' chưa chuẩn đặc trưng văn hóa Trường Sinh Giáo (thường gọi là 'Tát Mãn' hoặc 'Vu sư' trong bối cảnh võ hiệp).",
+      "suggestion": "Tát Mãn của Trường Sinh Giáo..."
+    }
+  }
+}

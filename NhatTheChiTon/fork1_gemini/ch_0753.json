@@ -1,0 +1,61 @@
+{
+  "id": 753,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 97,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'từ' bị lặp hoặc dịch thô trong cụm 'hóa kéo thành đẩy, hóa nâng thành rơi'",
+      "suggestion": "hóa kéo thành đẩy, hóa nâng thành hạ"
+    },
+    "14": {
+      "issue": "Từ 'giải离著亿万毫光' dịch thành 'phân rã vô số hào quang' chưa mượt mà",
+      "suggestion": "phân rã ra vô số hào quang"
+    },
+    "24": {
+      "issue": "Cụm 'đánh thẳng vào' hơi thô khi dịch từ '直接打中'",
+      "suggestion": "đánh trúng thẳng vào"
+    },
+    "27": {
+      "issue": "Cụm 'san bằng thành bình địa' lậm cấu trúc văn phong",
+      "suggestion": "san bằng thành bình địa"
+    },
+    "37": {
+      "issue": "Câu '当即没有克制之法吗？' dịch là 'Chẳng lẽ không có cách nào khắc chế sao?' chưa sát nghĩa chữ '当即'",
+      "suggestion": "Chẳng lẽ không có cách nào khắc chế ư?"
+    },
+    "47": {
+      "issue": "Lỗi chính tả từ 'khả năng' hoặc 'năng lực'",
+      "suggestion": "năng lượng風暴 sửa thành 'năng lượng phong bạo' hoặc 'năng lượng cuồng phong', chữ 'năng lực' trong 'khả năng/năng lực' gõ nhầm thành 'khả năng' -> năng lượng风暴 ở đây là năng lượng phong bạo"
+    },
+    "57": {
+      "issue": "Lỗi Hán Việt 'nguyên từ cổ đãng'",
+      "suggestion": "nguyên từ cuồn cuộn"
+    },
+    "75": {
+      "issue": "Lỗi chính tả 'tuyệt phát' hay 'đột phát' (突发)",
+      "suggestion": "sợi tóc đột phát kia -> sợi tóc đánh lén kia / sợi tóc bất ngờ kia"
+    },
+    "83": {
+      "issue": "Cụm 'tiểu năng thủ' lậm cấu trúc Hán ngữ, chưa thuần Việt.",
+      "suggestion": "Xin hãy gọi ta là cao thủ tự tìm đường chết!"
+    },
+    "85": {
+      "issue": "Từ 'nâng cao' dùng chưa mượt trong ngữ cảnh tinh thần lan tỏa và thăng hoa.",
+      "suggestion": "tinh thần vô hạn lan tỏa và thăng hoa."
+    },
+    "89": {
+      "issue": "Cụm 'thịt xương Mạnh Kỳ nhúc nhích' nghe hơi thô và cứng.",
+      "suggestion": "thịt da Mạnh Kỳ nhúc nhích"
+    },
+    "92": {
+      "issue": "'lửa giận bốc lên tận mây xanh' kết hợp với 'Kim Quang Động' chưa trôi chảy, 'nộ hỏa xung vân' nên dịch thoát nghĩa hơn.",
+      "suggestion": "Tại Kim Quang Động, nộ hỏa bốc tận mây xanh, tựa như thực chất."
+    },
+    "95": {
+      "issue": "Từ 'nghênh ngang' mang sắc thái hơi tiêu cực (kiêu ngạo, hống hách), trong khi bản gốc '扬长而去' ở đây mang ý nghênh ngang cất bước, ung dung rời đi.",
+      "suggestion": "thong thả rời đi."
+    }
+  }
+}

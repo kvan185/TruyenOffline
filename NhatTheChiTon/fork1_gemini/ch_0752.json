@@ -1,0 +1,17 @@
+{
+  "id": 752,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "32": {
+      "issue": "Dịch sót từ '一直' trong '一直宽的峡谷' (khe núi rộng thẳng tắp -> khe núi rộng đúng một trượng / rộng một thước... hoặc 'một đường rộng')",
+      "suggestion": "giữa hai đỉnh có một khe núi rộng một trượng, người đời sau gọi là 'Nhất Tuyến Thiên'"
+    },
+    "51": {
+      "issue": "Thiếu từ trong cụm 'lôi kéo đè ép'",
+      "suggestion": "Sửa thành 'lôi kéo, nâng hạ và đè ép' hoặc 'lôi kéo, nhấc bổng và đè ép' cho sát nghĩa '拉扯提坠'."
+    }
+  }
+}

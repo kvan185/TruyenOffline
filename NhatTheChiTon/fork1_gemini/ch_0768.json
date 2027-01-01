@@ -1,0 +1,21 @@
+{
+  "id": 768,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "10": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Dùng từ 'phát khó' là thuần Việt sai nghĩa trong ngữ cảnh võ hiệp (bắt nguồn từ chữ '发难' - phát nạn/nổi khó/gây khó dễ hoặc nổi loạn).",
+      "suggestion": "đổi thành 'ra tay' hoặc 'gây khó dễ'"
+    },
+    "47": {
+      "issue": "Cụm từ \"nhận ủy thác nhiệm vụ\" lặp nghĩa từ và hơi cứng.",
+      "suggestion": "Đã nhận nhiệm vụ ủy thác"
+    }
+  }
+}

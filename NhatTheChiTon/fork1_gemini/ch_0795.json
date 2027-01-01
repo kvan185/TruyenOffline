@@ -1,0 +1,21 @@
+{
+  "id": 795,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "33": {
+      "issue": "Từ '镇垩压' trong tiếng Trung chứa ký tự lạ (垩), bị dịch thành 'trấn垩 áp' lọt vào bản tiếng Việt.",
+      "suggestion": "trấn áp"
+    },
+    "41": {
+      "issue": "Dùng từ 'chưởng đà nhân' mang đậm màu sắc văn phong Trung Quốc hiện đại/giang hồ mạng, chưa thuần Việt.",
+      "suggestion": "Đổi 'chưởng đà nhân' thành 'chưởng môn nhân', 'đầu sỏ', hoặc 'người đứng đầu'."
+    },
+    "45": {
+      "issue": "Cụm 'giai đoạn Khai Khiếu' chưa mượt bằng thuật ngữ cấp bậc võ hiệp.",
+      "suggestion": "Đổi thành 'vẫn chỉ là một hậu bối ở cảnh giới Khai Khiếu!'."
+    }
+  }
+}

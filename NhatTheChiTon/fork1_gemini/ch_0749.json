@@ -1,0 +1,25 @@
+{
+  "id": 749,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "38": {
+      "issue": "Lỗi chính tả từ '因数' (nhân số/yếu tố toán học) bị dịch thành 'tác động của nội gián và nhiều yếu tố khác'",
+      "suggestion": "đổi 'tương tố' hoặc 'yếu tố' thay vì '因数'"
+    },
+    "44": {
+      "issue": "Câu 'Theo việc các nước nhỏ khác bãi bỏ thuế quan' lậm cấu trúc Hán (随着), đọc bị cứng.",
+      "suggestion": "'Khi các nước nhỏ khác lần lượt bãi bỏ thuế quan' hoặc 'Theo đà các nước nhỏ khác bãi bỏ thuế quan'"
+    },
+    "46": {
+      "issue": "'đạo thảo mộc' giữ nguyên hán việt nghe chưa thuần văn phong võ hiệp, nên dịch thoáng hơn thành 'phương pháp trồng trọt thảo mộc' hoặc 'đạo lý cây cỏ nông nghiệp'.",
+      "suggestion": "Mặc gia nên nghiên cứu cơ quan chi thuật, phương pháp trồng trọt,"
+    },
+    "51": {
+      "issue": "'chua xót' chưa lột tả hết ý '酸爽' (vừa ê ẩm vừa sảng khoái/dở khóc dở cười) trong ngữ cảnh này, nhưng có thể châm chước. Tuy nhiên 'chuyển hướng nói' hơi cứng.",
+      "suggestion": "Trong lòng Mạnh Kỳ khẽ dao động, khóe miệng giật giật, đổi lời nói:"
+    }
+  }
+}

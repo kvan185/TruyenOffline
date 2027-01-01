@@ -1,0 +1,33 @@
+{
+  "id": 815,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "22": {
+      "issue": "Tên nhân vật Cáp Tư Ô Lạp bị gõ nhầm thành 'Hát Tư Ô Lạp'.",
+      "suggestion": "Cáp Tư Ô Lạp"
+    },
+    "31": {
+      "issue": "Tên nhân vật Cáp Tư Ô Lạp bị gõ nhầm thành 'Hát Tư Ô Lạp'.",
+      "suggestion": "Cáp Tư Ô Lạp"
+    },
+    "38": {
+      "issue": "Tên nhân vật Cáp Tư Ô Lạp bị gõ nhầm thành 'Hát Tư Ô Lạp'.",
+      "suggestion": "Cáp Tư Ô Lạp"
+    },
+    "46": {
+      "issue": "Câu tiếng Việt bị lủng củng và thừa cụm từ ở phần cuối '...lại vừa có thể nhanh chóng hỗ trợ lẫn nhau' sau khi đã lặp cấu trúc.",
+      "suggestion": "đồng thời giữ một khoảng cách an toàn với nhau, vừa tránh bị bí bảo hay thủ đoạn quỷ dị của đối phương bao trùm hai ba người cùng lúc, lại vừa có thể nhanh chóng hỗ trợ lẫn nhau"
+    },
+    "55": {
+      "issue": "Thiếu từ 'của' hoặc sai ngữ pháp ở cụm 'chiếc cổ ánh lên sắc vàng kim của vị tông sư bị xoáy nước...'",
+      "suggestion": "Không một tiếng động, chiếc cổ ánh lên sắc vàng kim của vị tông sư đã bị xoáy nước đen kịt xé rách..."
+    },
+    "62": {
+      "issue": "Dùng từ 'hôn mê mờ mịt' không hợp cảnh giới chiến đấu, '浑浑噩噩' ở đây chỉ trạng thái ý thức hỗn loạn, mờ mịt.",
+      "suggestion": "Trước mắt hắn tối sầm lại, chỉ cảm thấy vạn vật mơ hồ mờ mịt, thiên địa hỗn độn không phân."
+    }
+  }
+}

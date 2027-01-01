@@ -1,0 +1,33 @@
+{
+  "id": 798,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "20": {
+      "issue": "Sai chính tả từ '肆掠', đúng ra phải là 'xé rách' hoặc 'gào thét' nhưng bản dịch dùng 'gào thét' rồi, từ '无损' dịch thoát ý thành 'xuyên qua' nhưng thiếu sót, tuy nhiên lỗi chính tả tiếng Việt là 'sắp xé' hay 'quét qua', CN là '肆虐' (tàn phá/gầm thét).",
+      "suggestion": "Hai chiếc thuyền cách nhau khá xa, nhưng lời của Ngô Quý Chân lại xuyên qua cơn gió biển gầm thét, truyền đến rõ mồn một."
+    },
+    "25": {
+      "issue": "Cụm từ 'gậy bổng quát tháo' dịch cứng nhắc và Hán việt, nên dịch là 'gậy ông đập lưng ông' hoặc 'như sét đánh ngang tai' / 'như hớp gậy đầu đường'.",
+      "suggestion": "Hôm nay nghe được câu này, lại có cảm giác như bừng tỉnh đại ngộ."
+    },
+    "29": {
+      "issue": "Lỗi đánh máy '穿透' (xuyên thấu) trong bản Trung thành 'mạn thuyền' (船舷), bản dịch dịch đúng là mạn thuyền nhưng kiểm tra lại hành động vỗ thuyền.",
+      "suggestion": "Mạnh Kỳ vẫn buông cần câu thẳng, tay trái khẽ vỗ mạn thuyền, thong dong ngâm rằng:"
+    },
+    "40": {
+      "issue": "Câu gốc '果垩然同一事物' có chữ '垩' là lỗi đánh máy từ chữ '然' hoặc '果然', bản dịch thoát ý thành 'quả nhiên' nhưng vế sau 'tướng mạo mỗi người nhìn thấy' dịch từ '各人所见之相' chưa thực sự mượt mà trong ngữ cảnh tiên hiệp.",
+      "suggestion": "Nhìn bộ dạng đề phòng tình địch của hắn, Mạnh Kỳ bật cười thành tiếng, thứ trân bảo hiếm có trong lòng ngươi, trong mắt ta chỉ là một bãi bùn nhơ, hận không thể đi đường vòng để khỏi làm bẩn giày, quả nhiên cùng một sự vật, hình tướng mỗi người nhìn thấy đều khác nhau do đặc tính bản thân."
+    },
+    "47": {
+      "issue": "Cụm 'quỷ quỷ túy túy' là từ láy tượng thái chỉ hành vi lén lút, mờ ám. Dịch 'quỷ quỷ túy túy' giữ nguyên âm Hán Việt nghe không tự nhiên bằng thuần Việt trong văn phong kiếm hiệp.",
+      "suggestion": "U Minh Đế Quân lén lút mờ ám, sợ trước sợ sau, bản tọa sao phải sợ hắn?"
+    },
+    "48": {
+      "issue": "Từ 'việc tạp nhủ' là lỗi chính tả gõ phím.",
+      "suggestion": "Huyền Cơ Tử phân tâm việc tạp nhũ môn phái quá nhiều, võ đạo chi tâm không thuần;"
+    }
+  }
+}

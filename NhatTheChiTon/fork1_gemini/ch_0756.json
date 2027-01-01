@@ -1,0 +1,41 @@
+{
+  "id": 756,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Cụm từ 'với việc' ở đầu câu tạo cảm giác văn dịch, không mượt mà trong ngữ cảnh kiếm hiệp tiên hiệp.",
+      "suggestion": "Nhưng nhờ đã tu luyện Huyền Công và Nguyên Thủy Kim Chương từ trước, cùng lời nhắn nhủ của Dương Tiễn ở sau..."
+    },
+    "18": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Từ 'Tâm triều' là từ Hán Việt dùng chưa chuẩn xác bằng 'Tâm triều dâng trào' hoặc 'Tâm trạng quay cuồng', hơn nữa 'tảng đá đè nặng' dịch từ 'hành lôi' (横垒) chưa thoát ý (có thể là tảng đá nghẹn trong ngực).",
+      "suggestion": "Tâm tư cuồn cuộn, trong ngực giống như có một tảng đá nghẹn lại, Mạnh Kỳ cảm thấy bực bội..."
+    },
+    "29": {
+      "issue": "Câu văn hơi dài và lủng củng ở đoạn 'Tề Hoàn Công tu vi cao thâm, tự nhiên có thể...'",
+      "suggestion": "Tề Hoàn Công tu vi bực nào, tự nhiên có thể lờ mờ nhận ra trạng thái tâm lý của Mạnh Kỳ, liền phối hợp trả lời..."
+    },
+    "43": {
+      "issue": "Từ 'yêu bài' dịch từ 腰牌 trong ngữ cảnh tu tiên võ hiệp thường dùng 'thắt lưng bài' hoặc 'lệnh bài bên hông' chuẩn hơn, 'yêu bài' dễ gây hiểu lầm thành thẻ bài của yêu ma.",
+      "suggestion": "lệnh bài"
+    },
+    "46": {
+      "issue": "Cụm 'vách ngăn tinh thể' nghe đậm chất khoa học viễn tưởng phương Tây, trong võ hiệp tiên hiệp nên dùng từ Hán Việt hoặc thuần Việt mượt mà hơn.",
+      "suggestion": "vách tinh bích"
+    },
+    "50": {
+      "issue": "Từ 'hào mang' bị lỗi chính tả dấu huyền/ngã.",
+      "suggestion": "hào quang"
+    },
+    "54": {
+      "issue": "Cụm 'Nguyên thần nâng cao' nghe chưa được tự nhiên trong văn cảnh xuất hồn/đại phát.",
+      "suggestion": "Nguyên thần vút lên"
+    }
+  }
+}

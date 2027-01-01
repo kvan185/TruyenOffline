@@ -1,0 +1,21 @@
+{
+  "id": 737,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "32": {
+      "issue": "Lặp từ 'tác dụng' và cụm 'tử chiến' (chữ '死亡' ở đây chỉ là trận nhiệm vụ tử vong vừa qua, không hẳn là tử chiến).",
+      "suggestion": "Nói xong, nàng mím môi, lộ ra vài phần bực dọc, dường như không hài lòng với thực lực bản thân, cũng không hài lòng với vai trò mà mình phát huy trong nhiệm vụ sinh tử vừa rồi."
+    },
+    "42": {
+      "issue": "Câu văn hơi lủng củng và mang cấu trúc dịch sát: 'vật bảo mệnh trước đó đều đã đổi thành Thiện Công, lúc này đành phải đổi lại một món khác, một vào một ra khiến Lục Đạo kiếm được không ít'.",
+      "suggestion": "Nguyễn Ngọc Thư cũng giống Triệu Hằng, các vật phẩm bảo mệnh trước đó đều đã quy đổi thành Thiện Công, lúc này đành phải đổi lại một món khác. Một ra một vào khiến Lục Đạo kiếm được không ít, nhưng vì nhiệm vụ tử vong, nàng chỉ đành chịu."
+    },
+    "48": {
+      "issue": "Dùng từ 'thiếu nợ' không suôn sẻ trong văn cảnh giao dịch tiên hiệp. Cụm 'để phòng hờ' hơi lặp từ.",
+      "suggestion": "\"Các ngươi tốt nhất nên đến Bích Du Thiên tìm Bão Phác Tử thiếu nợ ít đان dược trị thương, đề phòng bất trắc.\" Cuối cùng, Mạnh Kỳ đề nghị."
+    }
+  }
+}

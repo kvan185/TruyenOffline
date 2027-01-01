@@ -1,0 +1,25 @@
+{
+  "id": 800,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 4,
+  "flagged": {
+    "9": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Chữ '未久' trong tiếng Trung nghĩa là 'chưa lâu', dịch là 'Nhiều năm không gặp' là sai nghĩa.",
+      "suggestion": "Thời gian chưa lâu, quả nhiên phải nhìn bằng con mắt khác."
+    },
+    "48": {
+      "issue": "Lỗi chính tả '果垩然'",
+      "suggestion": "Sửa lại thành '果然'."
+    }
+  }
+}

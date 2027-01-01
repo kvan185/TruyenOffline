@@ -1,0 +1,33 @@
+{
+  "id": 806,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "10": {
+      "issue": "Lỗi đánh máy từ bản gốc hoặc lọt ký tự lạ '垩' trong từ 'an垩全' và '镇垩压'.",
+      "suggestion": "Sửa thành 'an toàn' và 'trấn áp'."
+    },
+    "19": {
+      "issue": "Lỗi lọt ký tự lạ '垩' trong từ 'không đư垩ợc'.",
+      "suggestion": "Sửa thành 'không được'."
+    },
+    "31": {
+      "issue": "Lỗi đánh máy lọt ký tự lạ '茍' (thay vì '苟' chuẩn hoặc 'cẩu').",
+      "suggestion": "Sửa thành 'cẩu thả' hoặc giữ nguyên 'thoi thóp' nhưng kiểm tra lại lỗi font/ký tự."
+    },
+    "46": {
+      "issue": "Cụm từ 'hướng lên cao không' nghe lủng củng và Hán Việt ngược.",
+      "suggestion": "hướng lên không trung"
+    },
+    "47": {
+      "issue": "Chữ 'đại垩日' trong bản gốc bị lỗi font chữ (垩), bản dịch giữ nguyên là không ổn, nên sửa thành đại nhật.",
+      "suggestion": "Vầng đại nhật đen kịt to lớn không biết lớn bằng bao nhiêu tinh cầu này..."
+    },
+    "54": {
+      "issue": "Cấu trúc 'Theo thực lực của ta tăng lên' hơi cứng, mang âm hưởng dịch máy.",
+      "suggestion": "Khi thực lực của ta tăng lên, ta sẽ dần giải khai phong ấn của ngươi."
+    }
+  }
+}

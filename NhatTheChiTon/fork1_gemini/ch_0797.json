@@ -1,0 +1,17 @@
+{
+  "id": 797,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "46": {
+      "issue": "Câu 'trường hợp này Tử Duyệt chất nữ...' Hơi lủng củng và Hán việt lộ liễu ở vế sau.",
+      "suggestion": "chuyện này Tử Duyệt chất nữ chắc hẳn đã biết, con bé là muốn hỏi xem Súc Ngọc có gửi thư về nhà hay không?"
+    },
+    "65": {
+      "issue": "Chữ 'a' cuối câu thuần Việt không hợp văn phong kiếm hiệp trang trọng.",
+      "suggestion": "“Liễu bá bá rất được đương kim hoàng đế tin trọng nha.”"
+    }
+  }
+}

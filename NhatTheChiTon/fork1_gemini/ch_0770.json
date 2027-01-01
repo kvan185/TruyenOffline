@@ -1,0 +1,29 @@
+{
+  "id": 770,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Lỗi đánh máy dấu trong từ 'buông thõng'.",
+      "suggestion": "buông thõng"
+    },
+    "28": {
+      "issue": "Thừa dấu phẩy liên tiếp trong câu.",
+      "suggestion": "tự nhiên đứng dậy"
+    },
+    "45": {
+      "issue": "Cụm 'trống trải thoát tục' dịch từ '空灵脱俗' chưa chính xác trong ngữ cảnh không gian (không gian tịch mịch, thoát tục, linh động).",
+      "suggestion": "Lịch sự hoặc không gian linh động thoát tục"
+    },
+    "53": {
+      "issue": "Thành ngữ '对牛弹琴' hoặc '牛嚼牡丹' dịch là 'trâu gặm hoa mẫu đơn' nghe hơi thô và vụng, nên dùng từ thuần Hán Việt hoặc tục ngữ tương đương.",
+      "suggestion": "đàn gảy tai trâu hoặc ngưu tước mẫu đơn"
+    },
+    "54": {
+      "issue": "Dùng đại từ 'chàng' chưa khớp với sắc thái hờ hững, tàn nhẫn của nhân vật khi nói về việc giết phu.",
+      "suggestion": "hắn"
+    }
+  }
+}

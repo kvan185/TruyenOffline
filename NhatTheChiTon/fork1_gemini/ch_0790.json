@@ -1,0 +1,33 @@
+{
+  "id": 790,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi đánh máy trong bản dịch: 'chồng chất lên nhau nhưng lại phân định rạch ròi, không ai can thiệp vào ai'",
+      "suggestion": "chồng chất lên nhau, lại vừa phân định rạch ròi, nước giếng không phạm nước sông"
+    },
+    "13": {
+      "issue": "Lỗi ngắt câu sai ngữ pháp (dấu chấm lửng/phẩy lộn xộn): '...lại gần, bỗng nhiên. Hắn眼现...'",
+      "suggestion": "...bỗng nhiên hắn hiện lên vẻ bừng tỉnh..."
+    },
+    "23": {
+      "issue": "Lỗi lặp từ 'với': 'chồng khít lên Tô Vô Danh và nguyên thần'",
+      "suggestion": "chồng khít lên nguyên thần của Tô Vô Danh"
+    },
+    "32": {
+      "issue": "Dùng từ Hán Việt chưa mượt: 'không mông phiêu miểu'",
+      "suggestion": "mênh mông phiêu miểu"
+    },
+    "62": {
+      "issue": "Dùng từ Hán Việt lọt cấu trúc (无处不在 giữ nguyên tiếng Trung trong bối cảnh tiếng Việt)",
+      "suggestion": "Vô sở bất tại -> Khắp nơi đều có? hoặc Khắp nơi đều thấy?"
+    },
+    "69": {
+      "issue": "Dùng từ không tự nhiên trong văn phong tiên hiệp",
+      "suggestion": "không thể tin nổi -> không dám tin / kinh hãi tột độ"
+    }
+  }
+}

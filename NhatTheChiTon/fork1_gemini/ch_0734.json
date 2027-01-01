@@ -1,0 +1,21 @@
+{
+  "id": 734,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "34": {
+      "issue": "Dịch chưa sát nghĩa '背部血肉融化' (thịt da ở lưng tan chảy / huyết nhục ở lưng hòa tan), dùng 'thịt nát xương tan' là quá nặng và sai bối cảnh bị ma công ăn mòn.",
+      "suggestion": "Lưng tuôn máu tươi và tan chảy"
+    },
+    "47": {
+      "issue": "Cụm từ 'bị thần binh lan tới' nghe chưa mượt và Hán Việt, thiếu tự nhiên trong văn phong tiên hiệp.",
+      "suggestion": "Dù đã tránh được chính diện, nhưng vẫn bị dư ba của thần binh ảnh hưởng, chịu trọng thương."
+    },
+    "53": {
+      "issue": "Cụm từ 'sự hung hãn của Mạnh Kỳ trỗi dậy' hơi lợ cợ, 'hành động' hoặc 'khí thế' sẽ hợp hơn.",
+      "suggestion": "Nhìn thấy giấy vàng chữ máu chỉ còn bốn tờ chưa cháy, Mạnh Kỳ bộc lộ sự gan dạ, nuốt Đông Cực Trường Sinh Đan..."
+    }
+  }
+}

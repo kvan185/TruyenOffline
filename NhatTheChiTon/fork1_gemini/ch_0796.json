@@ -1,0 +1,33 @@
+{
+  "id": 796,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "21": {
+      "issue": "Có ký tự lạ '垩' lọt vào văn bản tiếng Trung",
+      "suggestion": "Xóa ký tự lạ trong bản gốc: 江湖人士见过孟奇说书的江湖人士"
+    },
+    "26": {
+      "issue": "Có ký tự lạ '垩' lọt vào văn bản tiếng Trung",
+      "suggestion": "Xóa ký tự lạ trong bản gốc: 孟奇出卖王思远"
+    },
+    "36": {
+      "issue": "Câu văn quá dài và lủng củng ở phần cuối cấu trúc Hán Việt",
+      "suggestion": "Chỉnh lại phần sau: '...bí pháp hóa hình mà ngay cả Pháp Thân dốc toàn lực mới phát giác được.'"
+    },
+    "60": {
+      "issue": "Dịch chưa chuẩn thuật ngữ '沾因果'",
+      "suggestion": "Đổi 'Chàm Nhân Quả' thành 'Dính Nhân Quả'"
+    },
+    "61": {
+      "issue": "Dịch chưa chuẩn thuật ngữ '沾因果'",
+      "suggestion": "Đổi 'Chàm Nhân Quả' thành 'Dính Nhân Quả'"
+    },
+    "71": {
+      "issue": "Dịch sai tên võ công '霸王绝刀'",
+      "suggestion": "Đổi 'Bá Vương Tuyệt Dao' thành 'Bá Vương Tuyệt Đao'"
+    }
+  }
+}

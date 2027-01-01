@@ -1,0 +1,29 @@
+{
+  "id": 801,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Từ 'đắp' bị dính lỗi đánh máy 'chur垩nh' hoặc chứa ký tự ẩn '垩'",
+      "suggestion": "Sửa lại thành 'chiếm lấy thế chủ động' cho mượt mà."
+    },
+    "31": {
+      "issue": "Chứa ký tự lạ '垩'",
+      "suggestion": "Sửa lại thành 'Bát Cửu Huyền Công' và 'Côn Lôn Đạo Bào hộ thân'."
+    },
+    "43": {
+      "issue": "Lỗi đánh máy '占垩据'",
+      "suggestion": "Chiếm giữ"
+    },
+    "45": {
+      "issue": "Lỗi đánh máy '账篷', '羽衣高冠'",
+      "suggestion": "Trong một chiếc lều rách nát, đạo sĩ mặt ngựa đội mũ cao mặc áo lông vũ..."
+    },
+    "46": {
+      "issue": "Lỗi đánh máy '喉垩咙'",
+      "suggestion": "hắn ôm lấy cổ họng"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 781,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'kháng tranh' là Hán Việt thô, không tự nhiên trong ngữ cảnh tiếng Việt.",
+      "suggestion": "chống chọi"
+    },
+    "15": {
+      "issue": "Cụm từ 'bạo khởi phát nạn' lậm cấu trúc Hán ngữ, đọc cứng nhắc.",
+      "suggestion": "bộc phát ra tay"
+    },
+    "21": {
+      "issue": "Cụm từ 'đối mặt trực diện' hơi lặp ý và lậm văn phong Trung.",
+      "suggestion": "đối mặt thẳng thắn"
+    },
+    "47": {
+      "issue": "Chữ '著' bị sót chữ Hán không dịch thành 'vỗ nhẹ lên' hoặc 'vỗ vào'.",
+      "suggestion": "Cổ Nhĩ Đa vỗ vỗ cánh tay nõn nà của Hoan Hỉ Bồ Tát..."
+    }
+  }
+}

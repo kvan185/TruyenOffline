@@ -1,0 +1,29 @@
+{
+  "id": 767,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "13": {
+      "issue": "Thiếu sót nghĩa và cụm từ 'trở thành của ma' bị cụt",
+      "suggestion": "Đổi thành: '...lập tức phát điên, trở thành nô lệ của ác niệm, trở thành Thiên Ma thực thụ.'"
+    },
+    "24": {
+      "issue": "Dùng từ 'dòng giữa' chưa thoát nghĩa Hán Việt mượt mà trong ngữ cảnh Phật môn",
+      "suggestion": "Đổi thành: '...không ở bờ này, không ở bờ kia, không ở giữa dòng?'"
+    },
+    "26": {
+      "issue": "Dịch sót từ '右' (hữu - tay phải) thành 'right' lọt tiếng Việt chưa đủ nghĩa",
+      "suggestion": "Đổi thành: 'Bốp, Mạnh Kỳ dùng tay phải đánh trúng Cực Ác Thiên Ma...'"
+    },
+    "45": {
+      "issue": "Thiếu từ 'nữ' trong 'chuyển hóa/khôi phục lại nguyên dạng nữ đệ tử' hoặc 'nữ đệ tử đã hồi phục' nhưng bản dịch thiếu chữ 'nữ' làm đứt quãng cụm từ (恢复女弟子 -> hồi phục nữ đệ tử).",
+      "suggestion": "nhìn nữ đệ tử đã hồi phục"
+    },
+    "46": {
+      "issue": "Dùng 'Lục Đại, Xung Hòa' nghe cộc lốc và đậm chất văn nói hiện đại, trong văn võ hiệp nên dịch đầy đủ tôn hiệu đã nhắc tới.",
+      "suggestion": "cứ nói Độc Thủ Ma Quân bị Lục đại tiên sinh và Xung Hòa đạo nhân làm cho kinh sợ"
+    }
+  }
+}

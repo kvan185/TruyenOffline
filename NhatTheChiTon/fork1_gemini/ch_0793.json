@@ -1,0 +1,21 @@
+{
+  "id": 793,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "54": {
+      "issue": "Cụm từ 'từ bi mà lại có chút nghiêm trọng' nghe hơi văn phong hiện đại/cứng.",
+      "suggestion": "từ bi nhưng lại mang theo chút ngưng trọng"
+    },
+    "71": {
+      "issue": "Câu 'gặp phải trọng thương thế này' lậm cấu trúc Hán.",
+      "suggestion": "gặp phải đả kích nặng nề thế này"
+    },
+    "72": {
+      "issue": "Vế 'sợ rằng sẽ liên lụy đến mọi người' chưa sát nghĩa 'liên lụy một đám người/cả hội'.",
+      "suggestion": "sợ rằng sẽ liên lụy đến mọi người trong hội"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": 732,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "0": {
+      "issue": "Dịch sai thành ngữ 'Ma đao bất ngộ cật tài công' (cật tài công là đọc Hán-Việt sai chữ 砍柴工 - đốn củi).",
+      "suggestion": "Chương 231: Mài đao không lỡ việc đốn củi"
+    },
+    "1": {
+      "issue": "Câu văn lủng củng, dùng từ 'tinh anh trong tinh anh' và 'dù là nộ giang phi điểu bất quá' lậm cấu trúc Hán.",
+      "suggestion": "Do tổn thất nặng nề trong trận đại chiến trên sông lần đầu, thuyền bè của nghĩa quân không còn lại bao nhiêu, cho nên những người được tuyển chọn đều là tinh anh trong các bậc tinh anh. Thượng phẩm Tam Sîn chủ công, tuyệt đỉnh cao thủ hoặc hỗ trợ hoặc thủ thuyền, Hạ phẩm Tam Sín thì dẫn dắt những hảo thủ Khai Khiếu được chọn lựa để bố trận kết cấm, hỗ trợ hộ thuyền — dù chim bay qua sông lớn cũng không tài nào vượt nổi, nhưng dưới đáy sông ẩn chứa vô số quái vật kinh khủng..."
+    },
+    "2": {
+      "issue": "Cụm từ 'khí khí rèn đúc' sai chính tả/nghĩa, 'mây chiến tranh' cứng nhắc.",
+      "suggestion": "Như vậy, bao nhiêu cường giả trên thuyền, khí cơ mài giũa, huyết khí tràn trề, cuồn cuộn không kìm chế được mà thẳng lên mây trời, kết thành từng đám chiến vân hùng vĩ tráng lệ."
+    },
+    "3": {
+      "issue": "Cụm từ 'Đương ngang qua đã lâu' cứng nhắc, 'mặt nước cao chừng chín tầng, sắc làm huyền hoàng' lậm Hán văn.",
+      "suggestion": "Vượt qua một hồi lâu, đài tế hiện ra trước mắt. Phần dưới chìm hẳn vào dòng nước, như gắn liền với đáy sông mà hoàn toàn không có dấu hiệu quái vật quấy nhiễu; phần lộ trên mặt nước cao tới chín tầng, mang sắc huyền hoàng, chạm trổ vô số hoa văn thoạt nhìn như văn tự quỷ dị lại giống hình tượng thần linh..."
+    },
+    "4": {
+      "issue": "'hoàng tử Thẩm Vân Khánh' sai tên (Thẩm Vân Khanh), 'kiếm hoàng đế' (đao chứ không phải kiếm), 'tràn vàng' sai chính tả.",
+      "suggestion": "Ở đó, Thái tử Thẩm Vân Khanh ngồi khoanh chân, tay nâng Đế Hoàng Đao, hai mắt nửa nhắm nửa mở, khí thế đáng sợ như chân mệnh thiên tử thống trị vạn dân. Trước mặt hắn là tầng thứ chín của đài tế chỉ cao nửa người, hoàn toàn được đúc bằng các kim loại quý, thông thể kim hoàng, khảm đầy những tấm hoàng biểu viết chữ máu."
+    },
+    "6": {
+      "issue": "Dùng từ 'trọng thị' mang âm hưởng Trung Quốc.",
+      "suggestion": "“Tối đa nửa chén trà nhỏ, đài tế có thể được thôi phát.” Tề Chính Ngôn đứng bên cạnh Đỗ Hoài Thương và Mạnh Kỳ, giọng điệu mang theo vài phần nghiêm nghị: “Lát nữa bớt giết người đi, mỗi khi giết một mạng người thì tương đương hiến tế một phần lực lượng cho đài tế, giúp nó sớm hoàn thành việc kết nối cửu thiên và cửu địa.”"
+    },
+    "11": {
+      "issue": "Dịch sai 'Khâu Tiến' (寇进 là Khấu Tiến), 'Đổng Thanh' (窦青 là Đậu Thanh).",
+      "suggestion": "Tiếng trống vang động trời cao, áp đảo cả tiếng gầm thét của dòng Nộ Giang. Trấn Hải quân, Cửu Sơn quân, Phủ Địa quân và Hài Nhi quân mỗi bên có vài đạo nhân ảnh lướt ra, chia thành hai ngả tả hữu, chân đạp khúc gỗ nổi lao về hai phía đông tây của đài tế. Nơi đó lần lượt có Vũ Thông Hầu, Đại tướng quân Khấu Tiến, Chinh Nam tướng quân Đậu Thanh và Binh bộ Thượng thư Liễu Thối Chi đang trấn giữ."
+    },
+    "12": {
+      "issue": "Dùng từ 'Mãn mang nồng trọng sát khí' quá lậm văn phong convert/Hán.",
+      "suggestion": "...cùng cấm pháp hòa làm một thể, khiến bốn bề đài tế dâng lên từng tầng phòng ngự màu đỏ sậm như sương mù, tràn ngập sát khí nồng đậm, che khuất phần lớn tầm nhìn."
+    },
+    "13": {
+      "issue": "Dùng từ 'hắc sắc phi phong', 'trượng bát kim thương' lậm cấu trúc Hán ngữ.",
+      "suggestion": "Độc Cô Thế mặc một thân cẩm bào, khoác áo choàng đen, tay cầm một ngọn kim thương dài trượng tám. Cộng thêm thân hình vốn dĩ vô cùng cao lớn, đứng trong cấm pháp, hắn tựa như trung tâm của cả vùng trời đất, uy phong lẫm lẫm, khí thế bức người."
+    },
+    "14": {
+      "issue": "Câu 'khẩu liễm như thu thủy' và 'phi liệt mà ra' dịch chưa mượt, cấu trúc Hán.",
+      "suggestion": "Ngoan Thạch Chân Nhân búng tay bắn ra một luồng kiếm quang thu liễm như nước mùa thu, tay áo vung lên. Trên mặt sông mênh mông bỗng xuất hiện thêm từng khúc gỗ nổi, thân hình hắn phi thân lướt ra, chân điểm trên khúc gỗ, từ xa chém một kiếm về phía Độc Cô Thế!"
+    },
+    "15": {
+      "issue": "Dùng cụm 'âm thanh giết người tầm ngàn dặm' thô kệch.",
+      "suggestion": "Kiếm quang hóa thành tiếng gầm thét. Nước sông rẽ ra, để lộ những vùng tối tăm sâu thẳm cùng vô số quái vật đang chực chờ bên dưới. Mạnh Kỳ, Giang Chỉ Vi, Tề Chính Ngôn và Đỗ Hoài Thương theo sát phía sau, còn Nguyễn Ngọc Thư ở lại chiến thuyền, dùng Thiên Lý Sát Nhân Âm để mở rộng phạm vi tiếng đàn, trợ chiến từ xa; Triệu Hằng, Hồ Chỉ Cao và những người khác bảo vệ xung quanh để phòng ngừa cường giả triều đình đánh lén."
+    },
+    "16": {
+      "issue": "Dùng từ 'hủn ám' sai chính tả (hũn hỉn/hỗn ám -> u ám/tối tăm).",
+      "suggestion": "...lập tức bầu trời tối sầm lại, Mạnh Kỳ chỉ thấy “đầy trời sao sáng” rợp trời rớt xuống, kéo theo từng vệt đuôi sáng rực, bao trùm hoàn toàn nhóm người bọn họ, khiến họ chẳng còn thấy đài tế hay Độc Cô Thế đâu nữa!"
+    },
+    "17": {
+      "issue": "Dùng từ 'dầu nhiên sinh ra', 'bất quả vô song chi danh' lậm văn Hán.",
+      "suggestion": "Chỉ một mình hắn mà lại nhờ có trận pháp hỗ trợ, dường như có thể chặn đứng tất cả mọi người bọn họ! Trong lòng Mạnh Kỳ bất giác dâng lên suy nghĩ đó. Uy thế của “Vũ Hoàng” quả nhiên danh không hư truyền, thương pháp xứng đáng với hai chữ vô song!"
+    },
+    "21": {
+      "issue": "Dùng từ 'được câu động' nghe cứng và thô.",
+      "suggestion": "Đúng lúc ấy, Đỗ Hoài Thương với vẻ mặt vô cảm rút ra “Thừa Thiên Kiếm”, toàn thân khí tức, chân nguyên cùng với thiên địa chi lực được câu thông đều triệt để dung nhập vào thân kiếm."
+    },
+    "23": {
+      "issue": "Dùng từ 'Đế Hoàng Dao' (nhất quán dùng Đế Hoàng Đao ở đoạn trên).",
+      "suggestion": "Trước đài tế tầng chín, Thái tử Thẩm Vân Khanh đang dốc toàn lực hoàn toàn không ngờ Đỗ Hoài Thương lại lỗ mãng và trực diện đến vậy, lúc muốn vung Đế Hoàng Đao ra thì đã chậm một nhịp."
+    },
+    "26": {
+      "issue": "Khẩu hàm thiên hiến (phiên âm chưa chuẩn hán việt của 宪 - hiến).",
+      "suggestion": "“Phụng thiên thừa vận, khẩu hàm thiên hiến!”"
+    },
+    "31": {
+      "issue": "Dùng từ 'nung chảy kẻ địch' nghe không hợp ngữ cảnh võ hiệp tiên hiệp.",
+      "suggestion": "Sắc mặt Đỗ Hoài Thương lập tức tái nhợt, nhưng nhân lúc đài tế đang hỗn loạn, hắn liền lấy linh đan ra uống vào. Khí tức nhanh chóng hồi phục, tuy tạm thời không còn sức mạnh để kích phát thần binh hay tung đòn toàn lực, nhưng ít nhất cũng có năng lực tự bảo vệ mình. Phía sau hắn hiện lên ảo ảnh Đại Nhật Kim Ô, bốc hơi cả nước sông, vung quyền nung chảy mọi kẻ địch."
+    },
+    "33": {
+      "issue": "Dùng 'lực địch thiên cân' chưa mượt bằng 'sức nặng ngàn cân'.",
+      "suggestion": "Cấm pháp bị phá, khí thế áp đảo tựa ngàn cân của Độc Cô Thế lập tức suy giảm. Dù vậy, hắn vẫn uy phong lẫm liệt như thiên thần, ánh mắt sắc bén như năm xưa, phong mang hiển lộ, chiến ý dâng cao, ngọn trường thương khẽ nhấc lên đã hóa thành từng đạo lưu tinh đâm thẳng về phía Tề Chính Ngôn."
+    },
+    "34": {
+      "issue": "Dùng 'mặt nhợt' không hợp nghĩa 'mặt đơ/mặt liệt' (面瘫).",
+      "suggestion": "Đúng vậy, mục tiêu đầu tiên hắn chọn đánh không phải Ngoan Thạch Chân Nhân mà là Tề Chính Ngôn. Không hiểu vì sao, trong cõi lòng sáng như gương trong như hồ nước của hắn, luôn cảm thấy nam nhân mặt liệt này mới là kẻ nguy hiểm nhất!"
+    },
+    "36": {
+      "issue": "Dùng 'bị浪淹 (bị sóng ngập/nhấn chìm)' chưa dịch trọn nghĩa.",
+      "suggestion": "Đòn công kích còn chưa tới, kình phong đã quét qua, từng khúc gỗ nổi bị thổi bay, bị sóng lớn nhấn chìm, khiến Tề Chính Ngôn hoàn toàn mất đi không gian né tránh di chuyển."
+    },
+    "37": {
+      "issue": "Dùng từ 'nửa không trung kỳ quái đạp ra khí bạo' lậm cấu trúc Hán.",
+      "suggestion": "Da thịt Tề Chính Ngôn hơi ửng sắc máu, đôi mắt thẳm sâu như vùng u ám nhất trong thiên địa. Hắn bước mạnh một bước, đạp ra tiếng nổ giữa không trung một cách quỷ dị, nhờ thế mà xoay người cực kỳ tao nhã trên mặt sông nơi chim bay không qua nổi. Thanh trường kiếm mang theo một lớp băng tinh liên tiếp chém ra chín kiếm, mỗi đường kiếm quang đều chém chuẩn xác vào sườn những đạo lưu tinh do thương hoa biến thành, khiến tốc độ chúng chậm lại, rồi dẫn dụ và lật văng tất cả xuống dòng Nộ Giang."
+    },
+    "54": {
+      "issue": "Tên chiêu thức '曾是惊鸿照影来' bị dịch nghĩa thành 'Tằng Thị Kinh Hồng Chiếu Ảnh Lai' (lệch cấu trúc Hán Việt và biến tên riêng/chiêu thức thành từ vô nghĩa).",
+      "suggestion": "Đổi thành: 'Từng Là Kinh Hồng Chiếu Ảnh Lai' hoặc giữ nguyên phiên âm Hán Việt 'Tằng Thị Kinh Hồng Chiếu Ảnh Lai'."
+    },
+    "67": {
+      "issue": "Cụm từ '一刀皆一刀' bị dịch cứng nhắc là 'đao nối tiếp đao', nghe không thuận tai trong văn phong võ hiệp.",
+      "suggestion": "Đổi thành: 'đao này tiếp đao khác'."
+    },
+    "73": {
+      "issue": "Chữ '始' trong bản Trung bị dịch nhầm thành 'Thủy' ('Thủy' là 水, còn '始' là Thủy/khởi đầu, trong ngữ cảnh này là để chỉ bản thể khởi đầu của Mạnh Kỳ).",
+      "suggestion": "Đổi 'Thủy' thành 'Khởi' hoặc 'Bản Tôn'."
+    }
+  }
+}

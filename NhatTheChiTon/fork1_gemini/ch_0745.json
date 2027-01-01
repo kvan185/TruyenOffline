@@ -1,0 +1,21 @@
+{
+  "id": 745,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "10": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Lặp từ 'tiểu thiên thiên hạ'",
+      "suggestion": "thiên hạ bao la,"
+    },
+    "56": {
+      "issue": "Dùng thành ngữ Hán Việt 'thanh xuất ư lam nhi thắng ư lam' ngay trong văn đối thoại của nhân vật cổ trang Việt nghe cứng nhắc.",
+      "suggestion": "Xanh hơn mi chàm mà vượt qua mi chàm"
+    }
+  }
+}

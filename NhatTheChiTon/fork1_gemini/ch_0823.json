@@ -1,0 +1,25 @@
+{
+  "id": 823,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 95,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi đánh máy '垩修炼', thừa chữ '垩'.",
+      "suggestion": "tu luyện"
+    },
+    "21": {
+      "issue": "Cụm 'nhìn thấy lại đại điện' cấu trúc chưa tự nhiên.",
+      "suggestion": "nhìn thấy lại đại điện -> nhìn thấy đại điện lần nữa"
+    },
+    "83": {
+      "issue": "Từ \"thâm trường\" là từ Hán Việt Việt hoá chưa chuẩn, trong văn cảnh này nên dùng \"sâu xa\".",
+      "suggestion": "Nam Cung Xung ẩn chứa vẻ kinh hoàng, nhìn về phía Mạnh Kỳ, chỉ thấy hắn nở một nụ cười, ý vị sâu xa."
+    },
+    "94": {
+      "issue": "Cụm \"Đang chờ online\" mang âm hưởng ngôn ngữ mạng hiện đại (gaming slang) bị lệch pha so với văn phong tiên hiệp chung, \"Đang online chờ đáp\" hoặc \"Trực tuyến chờ gấp\" sẽ thuần Việt hơn.",
+      "suggestion": "\"Mọi người khi vượt phó bản Lan Nhược Tự có từng gặp một BOSS ẩn của Thương Thiên Tông không? Trực tuyến chờ, rất gấp!\""
+    }
+  }
+}

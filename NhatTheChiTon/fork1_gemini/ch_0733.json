@@ -1,0 +1,105 @@
+{
+  "id": 733,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 1,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi đánh máy 'đọc dọc', 'tím điện' chưa mượt.",
+      "suggestion": "Vừa nghe chữ “đao”, Văn Cảnh đã thấy lôi điện ngập trời, đao quang tung hoành, tiếng nổ lách cách liên hồi, thân ảnh khổng lồ che trời lấp đất ấy lại còn nhanh hơn cả thanh âm..."
+    },
+    "4": {
+      "issue": "Dịch nhầm '刀圈' (đao quyên/vòng đao) thành 'đao quyền'.",
+      "suggestion": "Từng đạo tử điện đao quang giáng xuống, Mạnh Kỳ uy thế vô song, trực tiếp xông vào vòng đao của Văn Cảnh."
+    },
+    "6": {
+      "issue": "Cụm 'tán đi, đánh tan bay hơi hồn yêu âm lục hình đầu lâu' cấu trúc lủng củng.",
+      "suggestion": "lôi đình chí dương chí cương chí chính tản ra, đánh tan nát và bốc hơi yêu hồn hình đầu lâu có màu xanh u ám."
+    },
+    "9": {
+      "issue": "Lỗi đánh máy 'ngừng ỉ'",
+      "suggestion": "Bầu trời trở nên u ám, mặt sông ngừng cuộn sóng, cuồng phong lôi đình đều ngưng tụ tại mũi đao..."
+    },
+    "14": {
+      "issue": "Cụm 'đã dùng đến tuyệt chiêu giấu trong hòm' là dịch thô từ '压箱底' (đồ đáy hòm/vật giấu kín).",
+      "suggestion": "Thân thể Văn Cảnh phình to đến chừng mوتر trượng, thi triển thủ đoạn áp đáy hòm, phía sau lưng hiện rõ một bóng yêu quái dữ tợn như thật..."
+    },
+    "17": {
+      "issue": "Lỗi gõ sai 'còn Giang Chỉ Vi bị mấy tên tuyệt đỉnh của triều đình vây khốn' (thiếu từ) và 'đạo thuật hảo thủ'.",
+      "suggestion": "còn Giang Chỉ Vi bị mấy cao thủ tuyệt đỉnh của triều đình vây khốn, tuy giết chúng máu chảy thành sông... Nguyễn Ngọc Thư dùng tiếng đàn triệt tiêu những cao thủ đạo thuật ẩn nấp trong bóng tối..."
+    },
+    "20": {
+      "issue": "Lỗi dịch '反射倒轰' thành 'Lực phản chấn ầm ầm bùng nổ' không sát nghĩa phản đòn.",
+      "suggestion": "Thanh đao màu lục u ám lại lần nữa chặn đứng trường kiếm, hấp thụ lực nặng, phản xạ đánh ngược lại, tiếp tục hất văng Mạnh Kỳ lên cao."
+    },
+    "24": {
+      "issue": "Dịch chưa thoát ý '某一式' (một thức nào đó).",
+      "suggestion": "Tuy một thức nào đó của Thiên Yêu Đồ Thần Pháp sở trường hấp thụ kình lực đối thủ, phản đòn..."
+    },
+    "25": {
+      "issue": "Thiếu nghĩa chữ '但来沉重' (nhưng thế đao vẫn nặng nề).",
+      "suggestion": "Không ngừng bị hất lên rồi rơi xuống, Mạnh Kỳ tựa như một con đại bàng đang lộn nhào, nhưng thế đao vẫn nặng nề như cũ."
+    },
+    "29": {
+      "issue": "Lỗi gõ sai chính tả 'cũng钢' -> 'cũng vừa'.",
+      "suggestion": "Tất nhiên, suy nghĩ tương tự cũng vừa lóe lên trong lòng Mạnh Kỳ."
+    },
+    "31": {
+      "issue": "Lỗi gõ sai 'bộ' thành 'toàn bộ/hết'.",
+      "suggestion": "Văn Cảnh chỉ cảm thấy đối phương như ngọn núi thật sự đang đè nặng lên mình, cuối cùng không thể hấp thụ hết trọng lực, đành lùi lại mấy bước."
+    },
+    "33": {
+      "issue": "Lỗi gõ sai 'tế sảnh'.",
+      "suggestion": "Hắn không còn thời gian để liên thủ với Giang Chỉ Vi nhằm nhanh chóng hạ sát Văn Cảnh, giờ đây phải tranh thủ từng giây từng phút tiến lên, vì tế sảnh đã sắp hoàn thành rồi!"
+    },
+    "34": {
+      "issue": "Lỗi gõ sai 'tươi' hoặc 'quấn'.",
+      "suggestion": "gào thét lao tới sau lưng Mạnh Kỳ, quấn chặt lấy hắn, hiệu quả lại có vài phần giống với Khổn Tiên Thằng!"
+    },
+    "37": {
+      "issue": "Dính từ convert: 'đem'; Lỗi gõ lặp 'triệt để và trọn vẹn nhất' và 'tướng Thái Thượng Tẫn'.",
+      "suggestion": "nhưng nàng vẫn lẫm liệt không sợ hãi, đôi mắt hiện ra thái thượng tận chi tướng, đem kiếm pháp của bản thân thi triển ra một cách triệt để."
+    },
+    "38": {
+      "issue": "Dịch 'lao đi cuồng nhiệt' không hợp văn cảnh võ hiệp.",
+      "suggestion": "Mạnh Kỳ đang cuồng bôn trong lòng chợt động, dường như cảm ứng được sự thay đổi ở phía dưới."
+    },
+    "48": {
+      "issue": "Lỗi chính tả từ '葛' trong QT bị dịch sót hoặc dịch sai thành 'Ý niệm vừa dứt'. Nguyên văn '念头葛' (hoặc '念头 葛' do lỗi OCR) thường là '念头 ả' hoặc từ khác, nhưng trong văn cảnh này 'Ý niệm vừa dứt' lột tả đúng nghĩa. Tuy nhiên cụm '念头葛' có thể là lỗi OCR của '念头一转' hoặc '念头 Cát'. Dù sao câu tiếng Việt đã mượt, nhưng kiểm tra lại thấy từ '葛' không có nghĩa là 'vừa dứt'. Tạm bỏ qua nếu chấp nhận thoát nghĩa.",
+      "suggestion": ""
+    },
+    "49": {
+      "issue": "Lỗi dấu câu: 'vẫn tạm thời蹿上风' lọt chữ Hán '蹿上风' (thốc thượng phong -> xông lên trên gió/chiếm thượng phong). Bản dịch viết: 'vẫn tạm thời蹿上风' - lọt chữ Hán chưa dịch.",
+      "suggestion": "vẫn tạm thời chiếm thế thượng phong."
+    },
+    "61": {
+      "issue": "Lỗi chính tả cuối câu: 'tạo nên một khung cảnh mộng ảo.' nhưng gốc là '一片梦幻般的嘲' (trào - có thể là lỗi OCR của 潮 hoặc 场景). Bản dịch dùng 'khung cảnh mộng ảo' là ổn, nhưng kiểm tra lại chữ '嘲' bị dịch thiếu hoặc thoát ý.",
+      "suggestion": ""
+    },
+    "64": {
+      "issue": "Thiếu từ sau chữ 'vứt bỏ': 'đây khô khốc ném ra phụ (bùa/dụng cụ gì đó)' - gốc: '扔出妇' (lỗi OCR của 符 - phù, hoặc 辅助). Bản dịch 'vứt bỏ phụ tá' nghe kỳ cục vì Đỗ Hoài Thương không có mang theo người phụ tá nào ở đây để vứt.",
+      "suggestion": "dứt khoát vứt ra linh phù, lui về nơi an toàn hơn..."
+    },
+    "70": {
+      "issue": "Thiếu từ: 'được thần ma khí tức can nhiễu nhi súc đích công kích phạm vi' -> 'bị khí tức thần ma quấy nhiễu mà thu hẹp lại'. Câu tiếng Việt bị cụt nghĩa đoạn đầu: 'Một khi tiến vào phạm vi tấn công bị khí tức thần ma quấy nhiễu mà thu hẹp lại...'",
+      "suggestion": "Một khi bước vào phạm vi tấn công đã bị thu hẹp do ảnh hưởng bởi khí tức thần ma..."
+    },
+    "77": {
+      "issue": "Thiếu từ phía sau chữ 'vội vàng đối': '让孟奇只能匆忙对' -> thiếu chữ phó từ hoặc động từ phía sau (đối phó/đỡ đòn). Bản dịch cụt: 'khiến Mạnh Kỳ chỉ có thể vội vàng đối,'",
+      "suggestion": "khiến Mạnh Kỳ chỉ có thể vội vàng đối phó,"
+    },
+    "79": {
+      "issue": "Câu dịch cứng, lậm cấu trúc Hán: 'Cứu cầm nữ, trì hoãn thời gian, không ngăn cản được đâu!'",
+      "suggestion": "Cứu cô nàng đánh đàn đi, có dây dưa thêm nữa cũng không cản kịp đâu!"
+    },
+    "80": {
+      "issue": "Cụm 'đạo thuật can nhiễu' lậm cấu trúc Hán Việt, đọc rất cứng và khó hiểu.",
+      "suggestion": "Đạo thuật can thiệp"
+    },
+    "83": {
+      "issue": "Dòng quảng cáo lọt vào chương truyện, dịch nghĩa thô cứng, lậm Hán Việt.",
+      "suggestion": "Tinh Thái Đông Phương Văn Học cung cấp các bản văn tự tác phẩm"
+    }
+  }
+}

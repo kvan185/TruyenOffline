@@ -1,0 +1,29 @@
+{
+  "id": 738,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 2,
+  "flagged_count": 5,
+  "flagged": {
+    "5": {
+      "issue": "Thiếu từ 'người ta' trong câu 'làm cho người ta bất giác'",
+      "suggestion": "khiến [người ta] bất giác quên đi sầu muộn"
+    },
+    "16": {
+      "issue": "Dùng sai đại từ 'họ' cho thần ma",
+      "suggestion": "khiến [bọn họ] hoặc cưỡng ép phi thăng"
+    },
+    "26": {
+      "issue": "Dịch chưa thoát ý đoạn Bá Mật Quốc Sư",
+      "suggestion": "chính là muốn lấy đường tắt, dùng 'Tha Nhân Chi Ngã' thay thế cho vô số 'Tha Ngã' được cảm ứng trong cõi hư vô"
+    },
+    "31": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "36": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

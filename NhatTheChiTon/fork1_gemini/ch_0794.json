@@ -1,0 +1,21 @@
+{
+  "id": 794,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 3,
+  "flagged": {
+    "34": {
+      "issue": "Lỗi chính tả từ 'trấn垩压'",
+      "suggestion": "trấn áp"
+    },
+    "42": {
+      "issue": "Cụm 'đưa vào chương trình nghị sự' mang văn phong hành chính hiện đại, không hợp không khí tiên hiệp võ hiệp.",
+      "suggestion": "đưa vào chương trình xem xét / đặt lên bàn nghị sự"
+    },
+    "50": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    }
+  }
+}

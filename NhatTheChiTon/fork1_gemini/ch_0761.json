@@ -1,0 +1,21 @@
+{
+  "id": 761,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "30": {
+      "issue": "Thiếu sót từ '篇' (thiên/thiên chương/quyển) trong '玄功法身篇'",
+      "suggestion": "Là nhân quả liên đới do Nguyên Thủy Kim Chương và Huyền Công Pháp Thân thiên gây ra sao?"
+    },
+    "72": {
+      "issue": "Lỗi đánh máy/sai nghĩa: Pháp Thân thiên của Nguyên Thủy Kim Chương",
+      "suggestion": "Pháp Thân thiên chương của Nguyên Thủy Kim Chương / Pháp Thân thiên của Nguyên Thủy Kim Chương"
+    },
+    "80": {
+      "issue": "Cụm 'Quen thuộc quán thông' dịch thô từ Hán Việt, câu cuối dùng từ 'tiệm cận' hơi cứng và lậm cấu trúc Hán ngữ.",
+      "suggestion": "Thông hiểu quán triệt, nhân quả liên thông, Mạnh Kỳ nhận ra thể xác mình ở Địa Cầu đã sinh ra biến hóa vi diệu, nội cảnh đang diễn biến, huyết nhục có linh tính, tất cả đều đang tiệm cận với bản thân hiện tại."
+    }
+  }
+}

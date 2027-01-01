@@ -1,0 +1,25 @@
+{
+  "id": 762,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'Địa Cầu' trong suy nghĩ nhân vật ở câu trước nhưng câu này lại dùng 'kiếp trước', phong cách văn tiên hiệp thường gọi là 'thế giới cũ' hoặc 'kiếp trước ở Địa Cầu' để đồng bộ.",
+      "suggestion": "Kiếp trước của ta ở Địa Cầu đâu có gì đặc biệt..."
+    },
+    "61": {
+      "issue": "Thiếu sót tên riêng hoặc dịch chưa chuẩn sát quy ước, đoạn 'Pháp thân thiên của Nguyên Thủy Kim Chương' cần khớp hoa văn danh xưng, và 'ba thiên đầu Pháp thân của Huyền Công' nên dịch mượt hơn.",
+      "suggestion": "Trong tĩnh thất, Tề Hoàn Công Tiểu Bạch sau khi trở về nhìn Bàn Đào, nhìn tổng cương Pháp Thân thiên của 《Nguyên Thủy Kim Chương》, nhìn ba phần đầu Pháp Thân của 《Huyền Công》, nhìn Nguyên Tâm Ấn, nhìn Thái Ất Phân Thần Đan, trầm mặc hồi lâu, rồi mới thở dài một tiếng."
+    },
+    "64": {
+      "issue": "Cụm 'giá trị quá mức liên thành' nghe trúc trắc, 'chột dạ' dùng cho bối cảnh tiên hiệp đôi khi chưa sang.",
+      "suggestion": "Tề Hoàn Công gõ nhẹ lên mặt bàn, nghiêm sắc mặt nói: 'Tổng cương Pháp Thân thiên của 《Nguyên Thủy Kim Chương》, Nguyên Tâm Ấn, Bàn Đào, giá trị liên thành, tuy coi như là liên thủ, nhưng lão đạo nhận lấy cảm thấy chột dạ, chi bằng thế này, lão đạo dạy ngươi 'Tụ Lý Càn Khôn', coi như huề nhau.'"
+    },
+    "65": {
+      "issue": "Từ 'tính toán như vậ...' bị cụt chữ phần cuối (như vậy), từ 'chốt hạ sự việc' có vẻ hơi hiện đại so với văn phong.",
+      "suggestion": "'Sư thúc, không cần phải câu nệ như vậ... vậy cứ quyết định như thế đi!' Mạnh Kỳ vốn định khiêm tốn đôi câu, nghe thấy nửa câu sau, vội vàng ấn định sự việc, cuối cùng 'e dè' hỏi: 'Sư thúc, đệ tử gặp chút việc khó, không biết có thể mượn 'Đả Thần Tiên' dùng một thời gian không?'"
+    }
+  }
+}

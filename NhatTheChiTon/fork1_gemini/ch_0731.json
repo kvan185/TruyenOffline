@@ -1,0 +1,25 @@
+{
+  "id": 731,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "10": {
+      "issue": "Dòng Nước Nợ là dịch sai từ 怒江 (Nộ Giang)",
+      "suggestion": "Dòng Nộ Giang"
+    },
+    "20": {
+      "issue": "Thẩm Vân Kinh là lỗi đánh máy nhầm họ tên nhân vật (Thẩm Vân Khanh)",
+      "suggestion": "Thẩm Vân Khanh"
+    },
+    "40": {
+      "issue": "Dịch 'khôn mắt' là sai chính tả hoặc ngọng từ '慧眼' (tuệ nhãn / pháp nhãn).; Dịch 'Vương Ảnh' ngược thứ tự tên nhân vật (影王).",
+      "suggestion": "Sửa thành 'Ảnh Vương'."
+    },
+    "59": {
+      "issue": "Cụm 'phá nồi chìm thuyền' dùng lối dịch nghĩa đen thô, trong ngữ cảnh võ hiệp nên dùng thành ngữ tương đương.; Dịch 'bái tế' thừa chữ bái trong 祭台 (tế đàn).",
+      "suggestion": "Sửa thành 'hủy diệt tế đàn' hoặc 'phá hủy tế đàn'."
+    }
+  }
+}

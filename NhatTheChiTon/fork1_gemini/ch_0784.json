@@ -1,0 +1,37 @@
+{
+  "id": 784,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "28": {
+      "issue": "Câu tiếng Việt bị đứt quãng, lọt vế 'và dòm ngó. Trước tình thế thế lực thảo nguyên nam hạ,' do lỗi tách câu của nguồn gốc hoặc dịch sót.",
+      "suggestion": "Mạnh Kỳ bay tới đỉnh núi, chỉ thấy kiếm khí vù vù, hóa thành bình chướng như bão tố, ngăn cản người ngoài xâm nhập và dòm ngó. Đối mặt với việc thế lực thảo nguyên nam hạ, Tàng Kiếm Lâu không dám chậm trễ, đã mở ra hộ sơn đại trận: Thiên Tàn Địa Khuyết Kiếm Sát Lạc Sinh Trận."
+    },
+    "31": {
+      "issue": "Cụm 'đầu tóc bạc trắng' có thể trau chuốt hơn thành 'mái tóc bạc trắng' cho mượt văn học.",
+      "suggestion": "Khâu Vạn Sinh mặc một bộ kình trang màu đen, mái tóc bạc trắng, hai thứ này đặc biệt không hài hòa..."
+    },
+    "33": {
+      "issue": "Cụm 'Thủy Nguyệt Am' dùng từ thuần Việt nhưng 'Thiên Thủ Bồ Tát' lại là danh hiệu, nên dịch đảo hoặc trau chuốt lại cho đúng sắc thái kiếm hiệp.",
+      "suggestion": "...xếp hạng chín mươi, sánh ngang với Thiên Thủ Bồ Tát 'Minh Pháp' của Thủy Nguyệt Am..."
+    },
+    "39": {
+      "issue": "Cụm 'lôi kéo, tha hóa một vị cường giả Tàng Kiếm Lâu' bị cứng cấu trúc, đoạn sau '杨家灭门公案' nên dịch là 'án mạng diệt môn nhà họ Dương'.",
+      "suggestion": "Diệt Thiên Môn đã lôi kéo và mua chuộc một vị cường giả Tàng Kiếm Lâu, khiến hắn trở thành 'Vô Diện Thiên Ma'. Vụ án diệt môn nhà họ Dương ở Cự Nguyên quận hai mươi ba năm trước chính là do hắn gây ra..."
+    },
+    "42": {
+      "issue": "Thiếu dấu chấm cuối câu (do ngắt câu CN bị dính)",
+      "suggestion": "Thay đoạn 'đâu giống Vô Diện Thiên Ma? Lý sư điệt và Vũ sư điệt' thành 'đâu giống Vô Diện Thiên Ma. Lý sư điệt và Vũ sư điệt'"
+    },
+    "48": {
+      "issue": "Câu dịch bị gãy khúc và lủng củng đoạn cuối 'như tiên, mà một khi ra tay giết người lại tựa ma'",
+      "suggestion": "Sửa thành 'được tặng danh hiệu \"Bất Kiến Đào Hoa\", thoạt nhìn như tiên, ra tay giết người tựa ma.'"
+    },
+    "55": {
+      "issue": "Thiếu dấu câu cuối câu",
+      "suggestion": "Thêm dấu hỏi chấm ở cuối câu."
+    }
+  }
+}

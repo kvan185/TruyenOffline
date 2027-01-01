@@ -1,0 +1,21 @@
+{
+  "id": 822,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "15": {
+      "issue": "Lọt chữ Hán '垩' trong 'Thương Thiên垩大垩 pháp'.",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "19": {
+      "issue": "Lọt chữ Hán '垩' trong 'Thương Thiên垩大垩法的'.",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "47": {
+      "issue": "Chữ '占垩据满' bị lỗi gõ phán quyết, bản dịch giữ nguyên 'chiếm trọn' nhưng cấu trúc hơi rườm rà.",
+      "suggestion": "Trong đồng tử hắn, bóng dáng áo xanh hơi chút tang thương đột nhiên áp sát, chiếm trọn tầm mắt!"
+    }
+  }
+}

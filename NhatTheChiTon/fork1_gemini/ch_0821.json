@@ -1,0 +1,29 @@
+{
+  "id": 821,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi đánh máy từ gốc bản dịch: '垩任务压力'",
+      "suggestion": "áp lực nhiệm vụ"
+    },
+    "16": {
+      "issue": "Lỗi đánh máy từ bản dịch: '大垩日', thiếu từ che khuất trước 'và sao trời'",
+      "suggestion": "mặt trời đã lặn hẳn..."
+    },
+    "61": {
+      "issue": "Lỗi chính tả 'định' thành 'do', 'hắn应当由办法'",
+      "suggestion": "hắn hẳn là có cách"
+    },
+    "81": {
+      "issue": "Cụm 'quảng trường quả nhiên phát ra tia lửa' dịch cứng nhắc cấu trúc Hán, từ 'trực thấu' hoặc không gian ở đây là 'Quảng Ngạc trường' (广垩场) nhưng bị dịch thành quảng trường.",
+      "suggestion": "Xèo xèo xèo! Nửa không gian trên Quảng Ngạc trường quả thực sinh ra tia lửa, một đạo chớp dữ dội bổ xuống, chiếu sáng rực toàn bộ Lan Nhược Tự, âm phong chợt tắt ngấm, mang theo cảm giác lạnh buốt thấu xương!"
+    },
+    "83": {
+      "issue": "'Ngu Tăng đại sư?' dịch chưa thoát ý, 'Ngu Tăng' ở đây là pháp hiệu (hoặc cách xưng hô khiêm nhường), để dấu ngoặc đơn thừa phía sau.",
+      "suggestion": "\"Ngu Tăng đại sư?\""
+    }
+  }
+}

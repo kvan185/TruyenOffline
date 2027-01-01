@@ -1,0 +1,29 @@
+{
+  "id": 736,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Sai tên riêng nhân vật '吴彻' (Ngô Triệt) thành 'Ngô Xảo', và cụm '同归于尽' (đồng quy ư tận - cùng chết chung) dịch sai thành 'cùng tử'.",
+      "suggestion": "Đổi 'Ngô Xảo' thành 'Ngô Triệt', và 'lấy cùng tử làm giá' thành 'lấy việc đồng quy ư tận làm cái giá'."
+    },
+    "13": {
+      "issue": "Dịch sai thành 'nhập gia tiên tích' và 'gà sườn' (gân gà), cụm 'source location' dịch lơ mơ.",
+      "suggestion": "Đổi thành: 'Dẫu đã gia nhập Tiên Tích, điểm cuối cùng này có vẻ như gân gà...'"
+    },
+    "47": {
+      "issue": "Cố công suy nghĩ",
+      "suggestion": "Khổ sở suy nghĩ"
+    },
+    "60": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Triệu Hằng首先得",
+      "suggestion": "Triệu Hằng lên tiếng trước."
+    }
+  }
+}

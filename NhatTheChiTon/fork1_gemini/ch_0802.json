@@ -1,0 +1,37 @@
+{
+  "id": 802,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi OCR/gõ nhầm 'một垩 thủ'",
+      "suggestion": "thủ đoạn"
+    },
+    "24": {
+      "issue": "Lỗi OCR/gõ nhầm 'Trường Lạc附近的垩江湖'",
+      "suggestion": "người giang hồ gần Trường Lạc"
+    },
+    "29": {
+      "issue": "Lỗi OCR/gõ nhầm 'đại垩事'",
+      "suggestion": "đại sự"
+    },
+    "30": {
+      "issue": "Lỗi OCR/gõ nhầm '镇垩压'",
+      "suggestion": "trấn áp"
+    },
+    "41": {
+      "issue": "Lỗi chính tả từ '안垩全' lọt vào bản dịch thành 'an垩全'",
+      "suggestion": "Lược bỏ ký tự lạ, dịch thành: 'kéo giãn khoảng cách an toàn.'"
+    },
+    "47": {
+      "issue": "Thiếu chữ 'động' trong cụm 'không chút biến sắc' (不动神色)",
+      "suggestion": "Lão ăn mày không chút đổi sắc lùi lại vài bước: / Lão ăn mày bất động thanh sắc lùi lại vài bước:"
+    },
+    "49": {
+      "issue": "Lỗi chính tả từ '大垩日' lọt vào bản dịch thành 'đại垩 nhật'; Cụm 'lão già bình thường già nua' lặp từ và chưa mượt văn phong võ hiệp",
+      "suggestion": "Sửa thành: 'hiện ra một lão già vẻ ngoài già nua, bình thường'"
+    }
+  }
+}

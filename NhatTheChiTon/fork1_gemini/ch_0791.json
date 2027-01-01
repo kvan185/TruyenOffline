@@ -1,0 +1,37 @@
+{
+  "id": 791,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "17": {
+      "issue": "Câu '未尽全功' dịch thành 'chưa đạt được toàn công' nghe rất thô và Hán Việt nặng nề.",
+      "suggestion": "chưa thể đạt tới mức trọn vẹn hoàn mỹ."
+    },
+    "21": {
+      "issue": "Dùng dấu chấm sai quy tắc tiếng Việt giữa các vế câu liệt kê.",
+      "suggestion": "nhật nguyệt tinh thần cùng tồn tại, không phân ngày đêm."
+    },
+    "23": {
+      "issue": "Cụm 'từng đóa chất lỏng' nghe lủng củng và không tự nhiên.",
+      "suggestion": "từng giọt hóa thành chất lỏng như ngọn lửa"
+    },
+    "27": {
+      "issue": "Câu bị lặp cụm từ 'Thần Tủy Châu' ở cuối câu gây trúc trắc.",
+      "suggestion": "Hương hỏa nguyện lực tích tụ đến một mức độ nhất định, trong thời gian dài đằng đẵng sẽ chậm rãi diễn hóa ra 'Thần Tủy Châu' ẩn chứa thần lực và quy tắc đại diện cho thần linh."
+    },
+    "29": {
+      "issue": "Lỗi dấu câu giữa hai vế điều kiện liền nhau.",
+      "suggestion": "Thần linh chân thân dù có thọ tận mà chết hoặc bị người giết, nếu Thần Tủy Châu còn đó và hương hỏa vẫn duy trì, thì chỉ trong vài năm hoặc mười mấy năm là có thể tái sinh."
+    },
+    "32": {
+      "issue": "Dính từ convert: 'đem'; Cụm 'thần linh chân thân chỉ印记, không ý thức' bị sót chữ Hán 'chỉ印记' chưa dịch.",
+      "suggestion": "Nhưng nếu thừa dịp thần linh chân thân của 'Trường Sinh Thiên' bị diệt, Thần Tủy Châu chỉ còn lại ấn ký mà chưa có ý thức..."
+    },
+    "41": {
+      "issue": "Lỗi dùng từ 'bằng không căn cứ không thể phát hiện ra'",
+      "suggestion": "bằng không căn bản không thể phát hiện ra"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 819,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "7": {
+      "issue": "Lỗi gõ phím từ 'nhục thân' bị dính chữ '垩' thành '肉垩体'",
+      "suggestion": "nhục thân"
+    },
+    "17": {
+      "issue": "Lỗi gõ phím từ 'Đại Pháp' bị dính chữ '垩' thành '垩大垩法' và dịch sai tên người thành 'Trung niên áo vàng'",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "19": {
+      "issue": "Lỗi gõ phím từ 'Đại Pháp' bị dính chữ '垩' thành '垩大垩法'",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "21": {
+      "issue": "Lỗi gõ phím từ 'Đại Pháp' bị dính chữ '垩' thành '垩大垩法'",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "27": {
+      "issue": "Lỗi gõ phím từ 'đại nhật' bị dính chữ '垩' thành 'đại垩日'",
+      "suggestion": "đại nhật"
+    },
+    "37": {
+      "issue": "Lỗi gõ phím từ 'Đại Pháp' bị dính chữ '垩' thành '垩大垩法'",
+      "suggestion": "Thương Thiên Đại Pháp"
+    },
+    "44": {
+      "issue": "Lỗi dịch tên chiêu thức: 苍天垩大垩法 dịch thành Thương Thiên Á Đại Pháp (chữ 垩 ngụ ý đất xám/bụi bẩn, không phải chữ á 垩/垩).",
+      "suggestion": "Thương Thiên Ách Đại Pháp hoặc Thương Thiên Trần Đại Pháp tùy theo ngữ cảnh, nhưng để an toàn và giữ âm có thể dùng Thương Thiên Ách Đại Pháp."
+    }
+  }
+}

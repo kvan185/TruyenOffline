@@ -1,0 +1,29 @@
+{
+  "id": 813,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "8": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "33": {
+      "issue": "Chính tả từ 'chân垩相'",
+      "suggestion": "chân tướng"
+    },
+    "40": {
+      "issue": "Chữ '占垩据' trong bản gốc bị dính lỗi đánh máy (垩), dịch là 'chiếm trọn lấy' tuy đúng nghĩa nhưng câu văn có thể mượt hơn.",
+      "suggestion": "Thân hình to lớn của 'U Minh Đế Quân' chiếm trọn mấy trăm bước lối vào đỉnh núi, ánh mắt nhìn chằm chằm cỗ quan tài đồng cổ xưa, miệng lẩm bẩm:"
+    },
+    "42": {
+      "issue": "'各有所得' dịch là 'thu hoạch được chút ít' là hạ thấp ý nghĩa (mỗi người đều có thu hoạch/ngộ ra điều gì đó tương ứng). '阴霾皆见' (sương mù âm u đều tan biến) bị dịch thành 'mây mù tan biến' và '见' bị nhầm thành '现/tan'.",
+      "suggestion": "Trần Chiêu và Lưu Trạch Quân cũng đã đi hết 'Băng Phách Giám Tâm Lộ', mỗi người đều có thu hoạch riêng, chỉ cảm thấy sương mù âm u tan sạch, ngày sau tất có thể từng bước gột rửa, viên mãn tâm linh."
+    },
+    "47": {
+      "issue": "Lỗi chính tả tiếng Việt: 'vẫn **z**ai cùng nhau' -> 'vẫn **đ**ang ở cùng nhau'. Từ 'zải' hoặc 'zain' không chuẩn. Cụm 'lại cùng nhau, có thể nhìn thấy đối phương' lủng củng.",
+      "suggestion": "Lúc này, Cáp Tư Ô Lạp và những người khác vẫn đang đi trên đường mòn, những người trước đó đi cùng và không phải địch thủ thì hiện tại vẫn ở bên nhau, có thể nhìn thấy đối phương."
+    }
+  }
+}

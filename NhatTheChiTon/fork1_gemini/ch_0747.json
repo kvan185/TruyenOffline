@@ -1,0 +1,49 @@
+{
+  "id": 747,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'bộ đồ bộ đầu' lặp từ và nghe thô, không hợp văn phong kiếm hiệp.",
+      "suggestion": "vận bộ cẩm y của bộ đầu / mặc bộ quan phục bổ đầu"
+    },
+    "4": {
+      "issue": "Chữ 'Lam Giai' dịch sát quá, trong võ hiệp thường dùng 'Thượng Lam' hoặc giữ nguyên cấp bậc sát thủ tùy hệ thống, nhưng 'Lam Giai' nghe thô.",
+      "suggestion": "sát thủ Lam giai / sát thủ cấp Lam"
+    },
+    "8": {
+      "issue": "Câu 'khiến cảm thấy là hậu bối có thể nâng đỡ' lủng củng, 'như trong chớp mắt' nên để tự nhiên hơn.",
+      "suggestion": "cảm thấy là hậu bối có thể bồi dưỡng, chỉ trong 'chớp mắt' hắn đã..."
+    },
+    "11": {
+      "issue": "Cụm 'năm tháng thúc người già đi a' hơi thô và lậm văn phong hiện đại.",
+      "suggestion": "năm tháng thật khiến người ta già đi mà"
+    },
+    "13": {
+      "issue": "Cụm 'người mang bốn kiếp' chưa chuẩn nghĩa võ hiệp tiên hiệp (tứ kiếp gia thân).",
+      "suggestion": "người chịu bốn lần thiên kiếp / kẻ mang bốn kiếp"
+    },
+    "18": {
+      "issue": "Cụm 'Bán Bộ Pháp Thân' đã bị khóa trong từ điển là Pháp Thân, nhưng nửa bước thì dịch là Bán Bộ Pháp Thân, tuy nhiên trong văn cảnh này nên mượt mà hơn.",
+      "suggestion": "đạt đến cảnh giới Bán Bộ Pháp Thân"
+    },
+    "26": {
+      "issue": "Từ 'Cháu tôn' (侄孙) dịch chưa chuẩn, trỏ cháu của chú/bác (chắt gọi ông bác/ông chú bằng ông cố, ở đây Thôi Hạo là cháu gọi Thôi Diễn bằng ông chú).; Cụm 'chưa khai khiếu, súc khí cũng chưa chắc đã đại thành' dịch lủng củng.",
+      "suggestion": "vẫn chưa Khai Khiếu, Súc Khí cũng chưa chắc đã đại thành"
+    },
+    "28": {
+      "issue": "Cụm 'tuyệt đối không dễ đối phó' thay vì 'tuyệt đối không đơn giản'.",
+      "suggestion": "tuyệt đối không phải chuyện dễ dàng"
+    },
+    "59": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "62": {
+      "issue": "Bản gốc ghi là 天诛斧 (Thiên Tru Phủ) nhưng bản dịch lại dịch nhầm thành Thiên Phạt Môn, gây mâu thuẫn với câu 64 bên dưới.",
+      "suggestion": "Đổi Thiên Phạt Môn thành Thiên Tru Phủ cho khớp với bản gốc 天诛斧."
+    }
+  }
+}

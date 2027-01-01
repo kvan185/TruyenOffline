@@ -1,0 +1,25 @@
+{
+  "id": 754,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 87,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi chính tả Hán Việt: \"Khổn Tiên Tắc\" (捆仙索) bị dịch nhầm thành \"Tắc\" (tức là cái gai/lưới tùy chữ, nhưng ở đây Khổn Tiên Tắc không đúng nghĩa dây trói).",
+      "suggestion": "Đổi thành \"Khổn Tiên Thỏa\" hoặc dịch thoát ý là \"dây trói tiên\"."
+    },
+    "46": {
+      "issue": "孟奇缓步走向，不夸耀，不宣讲，只问情况。: Thiếu tân ngữ sau '走向'",
+      "suggestion": "Mạnh Kỳ chậm rãi bước đến, không khoe khoang, không tuyên giảng, chỉ hỏi tình hình."
+    },
+    "52": {
+      "issue": "'trên thiên hạ' lậm cấu trúc Hán",
+      "suggestion": "Tại hạ thay mặt những người chịu khổ trong thiên hạ..."
+    },
+    "82": {
+      "issue": "Cụm 'giấu vẻ mừng rỡ trong lòng' dịch chưa được mượt và tự nhiên theo văn phong võ hiệp.",
+      "suggestion": "Mời hai vị khách nhân kia tới đây. Sở Trang Vương nén vui mừng, phân phó đồng tử."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 730,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 85,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "30": {
+      "issue": "Tên riêng '始先生' bị dịch thành 'Thủy tiên sinh'",
+      "suggestion": "Sửa lại thành 'Thỉ tiên sinh' hoặc 'Sĩ tiên sinh' (khớp với đoạn sau)."
+    },
+    "37": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Cụm 'từ phía nam sông Nộ' và 'phía bắc sông Nộ' dùng sai từ 'clear' trong bản dịch, câu 'cơ hội quét sạch tàn dư' dùng từ 'clear' bị dịch sót chữ 'rõ' thành 'clear'",
+      "suggestion": "sửa 'quét sạch rõ' thành 'quét sạch' hoặc dịch '清楚掉' thành 'quét sạch' cho trôi chảy."
+    },
+    "69": {
+      "issue": "Từ 'môn bất hộ khanh' hay 'vô danh tiểu tốt' dịch từ '名不见经传', nhưng câu gốc là 'Ảnh Vương vô danh tiểu tốt', câu dịch lại viết 'Ảnh Vương vốn vô danh tiểu tốt, vừa xuất hiện...' nghe hơi lủng củng.",
+      "suggestion": "Sửa lại: 'Ảnh Vương vốn vô danh tiểu tốt, nay vừa xuất hiện đã có thực lực...'"
+    }
+  }
+}

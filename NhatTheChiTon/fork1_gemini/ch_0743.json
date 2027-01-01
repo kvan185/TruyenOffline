@@ -1,0 +1,49 @@
+{
+  "id": 743,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 5,
+  "flagged_count": 10,
+  "flagged": {
+    "15": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "17": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "46": {
+      "issue": "Câu 'Đã thân thể mình sánh ngang...' bị lậm cấu trúc Hán ngữ, cấu trúc ngữ pháp Việt Nam chưa mượt.",
+      "suggestion": "Vì thân thể hắn nay đã sánh ngang trung phẩm bảo binh, vậy chắc chắn có thể lấy thân thay đao, thi triển \"Khai Thiên Tích Địa\", không cầu uy lực, chỉ cầu tốc độ!"
+    },
+    "55": {
+      "issue": "Giữ nguyên cụm 'thanh xuất ư lam nhi thắng ư lam' là từ Hán Việt thô, không phù hợp văn phong kiếm hiệp tự sự.",
+      "suggestion": "Đây chính là kỹ xảo ẩn giấu nhiều tầng kình lực mà Mạnh Kỳ học lỏm từ Võ Hoàng, có khả năng che giấu của Huyền Công, quả thực là xanh hơn chàm mà hơn cả chàm!"
+    },
+    "59": {
+      "issue": "'Đặt cái chết ra ngoài tầm mắt' là dịch thô từ '将死亡置之度外', tiếng Việt thường dùng 'gạt cái chết ra ngoài tợn' hoặc 'xem cái chết nhẹ tựa lông hồng' / 'coi cái chết như không'.",
+      "suggestion": "\"Thích khách Lam Giai?\" Lăng Dược bay tới, đôi mày hơi dựng, trúc côn nắm chặt, dáng vẻ như coi cái chết nhẹ tựa lông hồng."
+    },
+    "66": {
+      "issue": "Thiếu giới từ 'do' hoặc 'khi' khiến câu bị cụt.",
+      "suggestion": "\"Tô thiếu hiệp, ngươi đánh lui được sát thủ Lam Giai?\" Thạch Hiểu Tú và Thạch Tiểu Đang vừa đuổi tới nơi, mở to hai mắt, kinh ngạc thốt lên."
+    },
+    "70": {
+      "issue": "Từ 'mấp máy môi' nhưng dùng 'dẫn' hoặc 'nói' lủng củng, thêm nữa chữ 'ngươi' xưng hô với ân nhân cứu mạng chưa hợp cảnh.",
+      "suggestion": "Sắc mặt Thạch Hiểu Tú tái nhợt, mấp máy môi nói: \"Nhưng, nhưng trên đường cũng sẽ gặp tập kích, làm liên lụy đến Tô thiếu hiệp, chi bằng... chi bằng ngài ẩn mình đi mời Họa Mi Sơn Trang giúp đỡ, chúng ta cố thủ nơi này, chờ đợi cứu viện?\""
+    }
+  }
+}

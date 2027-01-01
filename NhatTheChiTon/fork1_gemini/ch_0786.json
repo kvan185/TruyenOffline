@@ -1,0 +1,53 @@
+{
+  "id": 786,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 124,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "33": {
+      "issue": "Thiếu sót từ trong bản dịch gốc '配喜菩萨'",
+      "suggestion": "Sửa thành 'phối hợp với Hoan Hỉ Bồ Tát' cho đúng ngữ cảnh và đầy đủ tên."
+    },
+    "54": {
+      "issue": "Cụm từ 'khi thi triển \"Không\" tự' bám sát Hán tự một cách cứng nhắc, chưa thuần Việt.",
+      "suggestion": "Khi thi triển bí pháp 'Không',"
+    },
+    "57": {
+      "issue": "Từ 'phát triển đến mức' lạm dụng cấu trúc dịch nghĩa sát chữ từ '发展到'.",
+      "suggestion": "cho đến lúc nhận ra kẻ đến là Tô Mạnh..."
+    },
+    "68": {
+      "issue": "Giữ nguyên cụm Hán Việt 'Càn Khôn Nhất Thu' nghe lạc điệu trong văn cảnh kể chuyện tiếng Việt.",
+      "suggestion": "Càn Khôn Thu Nhất. / Thu vào trong càn khôn."
+    },
+    "75": {
+      "issue": "Dùng từ 'chiến lực Bán Bộ Pháp Thân, Chuẩn Pháp Thân' kết hợp chữ hoa tùy tiện và thô.",
+      "suggestion": "chiến lực nửa bước Pháp Thân, chuẩn Pháp Thân"
+    },
+    "84": {
+      "issue": "Từ 'tín đồ võ sĩ' chưa chuẩn văn phong võ hiệp, nên dùng 'cân vệ' hoặc 'võ sĩ tuân đạo'.",
+      "suggestion": "từng tôn tổ linh và từng \"võ sĩ虔诚\" không ngừng xuất hiện... -> từng tôn tổ linh và từng \"võ sĩ kiền thành\" không ngừng xuất hiện..."
+    },
+    "89": {
+      "issue": "Từ 'chậm dần' ở đây chưa mượt, tiếng Hán là 污秽缓慢著大阵 (làm ô uế và làm chậm tốc độ đại trận).",
+      "suggestion": "làm ô uế và chậm dần đại trận -> làm ô uế và làm chậm đại trận"
+    },
+    "106": {
+      "issue": "Cụm từ 'cơ quan đại đạo huyền ảo' không hợp cảnh tiên hiệp (cơ quan thường chỉ máy móc/bẫy rập). Nên dùng 'đầu mối' hoặc 'mấu chốt'.",
+      "suggestion": "cơ quan đại đạo huyền ảo -> mấu chốt đại đạo huyền ảo"
+    },
+    "119": {
+      "issue": "Từ 'hất văng' ở đây chưa sát nghĩa '摔出' (rơi ra/văng ra do thu hồi thần thông).",
+      "suggestion": "hất văng Thôi Thanh Hà ra ngoài -> thả Thôi Thanh Hà ra ngoài"
+    },
+    "120": {
+      "issue": "Cụm '以至戈之剑' có thể là '以致戈之剑' hoặc tên vũ khí, dịch thoát ý 'để dùng Chí Qua chi kiếm' nghe hơi cứng.",
+      "suggestion": "Thay 'để dùng Chí Qua chi kiếm' thành 'dùng Chí Qua kiếm'."
+    },
+    "123": {
+      "issue": "Tên nhân vật '太离' bị dịch nhầm thành 'Thái Ly'. Đúng ra đây là một Đại Yêu hoặc nhân vật, kiểm tra lại ngữ cảnh.",
+      "suggestion": "Kiểm tra và sửa lại tên 'Thái Ly' nếu cần thiết, hoặc giữ nguyên nếu hệ thống từ điển quy định."
+    }
+  }
+}

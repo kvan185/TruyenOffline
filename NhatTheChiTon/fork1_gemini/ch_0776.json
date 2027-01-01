@@ -1,0 +1,17 @@
+{
+  "id": 776,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "32": {
+      "issue": "Dịch nhầm '天母萨满' thành 'Thiên Mẫu Tát Mãn' Thác Á. Nguyên tác là Thiên Mẫu Tát Mãn (chỉ một người khác) và Thác Á là hai nhân vật riêng biệt. Ở đây Thiên Mẫu Tát Mãn là người xóa dấu vết, Thác Á là người đề nghị.",
+      "suggestion": "khi Thiên Mẫu Tát Mãn xóa đi những dấu vết khác để tránh bị người nhìn ra chân tướng và đề nghị xuất phát"
+    },
+    "42": {
+      "issue": "Cụm 'hợp tác hành sự cùng Cực Ác Thiên Ma' hơi ngược cấu trúc văn phong tiên hiệp, vế sau hơi lủng củng.",
+      "suggestion": "hợp tác hành sự với Cực Ác Thiên Ma!"
+    }
+  }
+}

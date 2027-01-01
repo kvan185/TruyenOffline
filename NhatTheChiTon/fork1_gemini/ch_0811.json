@@ -1,0 +1,13 @@
+{
+  "id": 811,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 1,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi dịch tên riêng: 曾若瑄 bị dịch thành Tăng Nhược Huyên (sai so với các chương trước và từ điển).",
+      "suggestion": "Đổi Tăng Nhược Huyên thành Tăng Nhược Tuyên."
+    }
+  }
+}

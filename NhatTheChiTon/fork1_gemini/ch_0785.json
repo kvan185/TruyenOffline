@@ -1,0 +1,17 @@
+{
+  "id": 785,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "26": {
+      "issue": "Từ '常见的' dịch thành 'những... bình thường' chưa sát nghĩa ngữ cảnh (thường chỉ người qua đường, quần chúng).",
+      "suggestion": "những giang hồ hào kiệt và bách tính bình thường cũng không ngoại lệ!"
+    },
+    "38": {
+      "issue": "Cụm '慈父多败儿' dịch thành 'Cha hiền sinh con hư' lạm dụng từ Hán Việt/thành ngữ chưa thuận miệng bằng câu thuần Việt quen thuộc.",
+      "suggestion": "Thương con cho roi cho vọt / Cưng chiều con quá hóa hư, nàng nói xem."
+    }
+  }
+}

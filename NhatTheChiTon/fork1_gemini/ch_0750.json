@@ -1,0 +1,33 @@
+{
+  "id": 750,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Dính từ convert: 'đem'; Dùng sai từ Hán Việt 'Củ tử' (Củ là tra xét) thay vì 'Cự tử' (chức vị lãnh đạo phái Mặc gia).",
+      "suggestion": "Đổi 'Củ tử' thành 'Cự tử'."
+    },
+    "8": {
+      "issue": "Dùng sai từ Hán Việt 'Củ tử vi ngôn đại nghĩa' thay vì 'Cự tử vi ngôn đại nghĩa'.",
+      "suggestion": "Đổi 'Củ tử' thành 'Cự tử'."
+    },
+    "11": {
+      "issue": "Lỗi chính tả từ '锲和' (khế hợp).",
+      "suggestion": "Đổi 'thuyết phục' thành 'có lực' hoặc 'thuyết phục'."
+    },
+    "32": {
+      "issue": "Dịch sót/sai xưng hô 'Củ tử' thành 'Cự tử' như trong nguyên tác và các đoạn khác.",
+      "suggestion": "Đổi 'Cự tử' thành 'Cự tử'."
+    },
+    "38": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "43": {
+      "issue": "Thành ngữ '云淡风起' dịch thành 'thản nhiên như mây trôi nước chảy' hơi lạm dụng và chưa chuẩn xác, nguyên nghĩa là mây nhẹ gió thoảng, ý chỉ thản nhiên, bình thản.",
+      "suggestion": "Vương Đan tuổi tác đã cao, mí mắt rủ xuống, giọng điệu hờ hững thản nhiên."
+    }
+  }
+}

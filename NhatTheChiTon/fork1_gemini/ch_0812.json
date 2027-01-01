@@ -1,0 +1,65 @@
+{
+  "id": 812,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "10": {
+      "issue": "Có từ '中垩央' lọt vào văn bản tiếng Trung.",
+      "suggestion": "Trung tâm"
+    },
+    "14": {
+      "issue": "Có từ '中垩央' lọt vào văn bản tiếng Trung.",
+      "suggestion": "ở giữa"
+    },
+    "19": {
+      "issue": "Có từ '家垩族' lọt vào văn bản tiếng Trung.",
+      "suggestion": "gia tộc"
+    },
+    "33": {
+      "issue": "Có từ '真法垩' lọt vào văn bản tiếng Trung.",
+      "suggestion": "Chân Pháp"
+    },
+    "35": {
+      "issue": "Có từ '肉垩体' lọt vào văn bản tiếng Trung.",
+      "suggestion": "nhục thân"
+    },
+    "37": {
+      "issue": "Có từ '中垩央' lọt vào văn bản tiếng Trung.",
+      "suggestion": "ở giữa"
+    },
+    "48": {
+      "issue": "Cấu trúc 'chậm lại bước chân' lậm văn phong Trung Quốc.",
+      "suggestion": "Trong vô thức, Mạnh Kỳ bước chậm lại, tay phải cầm đao, tay trái cầm kiếm..."
+    },
+    "49": {
+      "issue": "Từ 'cổ quan' dịch chưa thoát nghĩa, 'thời Trung Cổ' lặp từ thời kỳ.",
+      "suggestion": "hắn đội mũ cổ, mặc áo rộng tay, tay áo bay phấp phới, ăn vận theo lối cổ xưa..."
+    },
+    "53": {
+      "issue": "Vế câu 'bình thản nhưng ẩn chứa sát ý vô cùng tận mà nói' bị cứng và lậm cấu trúc Hán.",
+      "suggestion": "bình thản nhưng ẩn chứa sát ý vô tận, cất lời: “Khải, bản tọa sẽ kéo ngươi chết chung.”"
+    },
+    "59": {
+      "issue": "Cụm từ 'ngay cả khí tức cũng không tính là' tối nghĩa và sai ngữ pháp tiếng Việt.",
+      "suggestion": "xác nhận Hận Thiên Ác Đại Đế chỉ là một tàn ảnh, thậm chí không bằng một cọng tóc khí tức, Mạnh Kỳ mang theo nghi hoặc vòng qua."
+    },
+    "60": {
+      "issue": "Từ 'như thực' dịch chưa mượt.",
+      "suggestion": "đôi mắt đỏ ngầu, hận ý ngưng thực thành chất..."
+    },
+    "63": {
+      "issue": "Cụm 'trưởng thành thành cự phách' lặp từ và thô.",
+      "suggestion": "trở thành cự phách tả đạo..."
+    },
+    "65": {
+      "issue": "Câu 'tràn đầy nỗi lòng không cam tâm' chưa tự nhiên.",
+      "suggestion": "ngửa mặt dài thở dài, tràn ngập sự không cam lòng."
+    },
+    "66": {
+      "issue": "Dư dấu ngoặc đơn mở ngoặc ở cuối câu.",
+      "suggestion": "Chỉ giữ lại dấu ngoặc kép hoặc xóa bỏ dấu mở ngoặc thừa."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 810,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi gõ phì từ 'đại垩日' do OCR hoặc bản thảo lỗi.",
+      "suggestion": "Đại nhật"
+    },
+    "7": {
+      "issue": "Lỗi gõ phì từ 'quả垩然'.",
+      "suggestion": "quả nhiên"
+    },
+    "13": {
+      "issue": "Lỗi gõ phì từ 'gia垩族'.",
+      "suggestion": "gia tộc"
+    },
+    "20": {
+      "issue": "Lỗi gõ phì từ 'gia垩族'.",
+      "suggestion": "gia tộc"
+    },
+    "36": {
+      "issue": "Từ '随机而实' dịch là 'tùy cơ mà thực' lậm convert, trong võ hiệp thường là 'ngẫu nhiên mà thực' hoặc 'biến hóa vô định'.",
+      "suggestion": "tùy cơ biến hóa"
+    },
+    "38": {
+      "issue": "Lỗi gõ phì từ 'đại垩日' và 'hạt năng lượng / phun垩薄著'.",
+      "suggestion": "đại nhật, phun trào"
+    },
+    "51": {
+      "issue": "Lỗi nhảy ngôi đại từ ('khiến ta bị áp chế' trong khi văn bản đang tả Trần Chiêu bằng ngôi thứ ba).",
+      "suggestion": "Hơn nữa đao pháp của hắn tự nhiên như tạo hóa, đủ loại chiêu thức huyền ảo đều được hắn tùy ý thi triển, khiến hắn bị áp chế chặt chẽ, chỉ còn biết chống đỡ mà thôi."
+    },
+    "53": {
+      "issue": "Dịch cụm '转守为攻了' thành 'chuyển thủ thành công' là sai nghĩa (thành công -> công kích).",
+      "suggestion": "Đúng là một con súc sinh! Từ khi xuất sư đến nay, đây là lần đầu tiên Trần Chiêu gặp phải kẻ địch như thế này, hắn nghiến răng, chỉ đành thi triển thủ đoạn áp đáy hòm, xoay chuyển cục diện, chuyển thủ thành công."
+    },
+    "55": {
+      "issue": "Dịch cụm '火球往前一飞，钻入了陈钊体内' chưa thoát ý, quả cầu lửa của Trần Chiêu sao lại chui ngược vào cơ thể Trần Chiêu?",
+      "suggestion": "Quả cầu lửa sau lưng Trần Chiêu bắt đầu tỏa nhiệt độ cao, tạo ra lĩnh vực lò luyện, nhưng Mạnh Kỳ hoàn toàn không mắc mưu, cơ thể ánh lên sắc vàng nhạt, như thần phật giáng thế. Thế là, quả cầu lửa bay ngược về phía trước, chui vào trong cơ thể Trần Chiêu, ngưng tụ sức mạnh của khiếu huyệt toàn thân thành một luồng."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 824,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "4": {
+      "issue": "Dư thừa ký tự lạ '垩' do lỗi OCR bên bản gốc Trung Quốc lọt vào.",
+      "suggestion": "Ninh Thái Thần manh manh đát chiếm lấy tầng ba..."
+    },
+    "7": {
+      "issue": "Cụm 'từ bi vì hoài' bị cứng nhắc và sai cấu trúc, tiếng Việt không dùng cụm này.",
+      "suggestion": "mới hiểu đó là do Ngu Tăng đại sư từ bi bác ái, lấy siêu độ làm chủ."
+    },
+    "8": {
+      "issue": "Dư thừa ký tự lạ '垩' do lỗi OCR bên bản gốc Trung Quốc lọt vào.",
+      "suggestion": "hắn đã đẩy Thương Thiên Đại Pháp tới cảnh giới chưa từng có người đạt được..."
+    },
+    "23": {
+      "issue": "Dư thừa ký tự lạ '垩' do lỗi OCR bên bản gốc Trung Quốc lọt vào.",
+      "suggestion": "Không có hình không có chân tướng, không, không có video không có chân tướng, ngươi có quay lại đoạn này không?"
+    },
+    "24": {
+      "issue": "Cụm 'lệ nóng tròng mắt' hơi lủng củng, thuần Việt hơn nên dùng 'rưng rưng nước mắt' hoặc 'đẫm lệ'.",
+      "suggestion": "Nam Cung Xung rưng rưng nước mắt, chỉ thiếu chút nữa là hét lên hai tiếng người thân..."
+    },
+    "28": {
+      "issue": "Đoạn 'cậu ta làm việc ở tổ cốt lõi' dịch chưa chuẩn xác đại từ quan hệ gia thuộc.",
+      "suggestion": "cậu ta làm việc ở tổ cốt lõi của công ty trò chơi Thương Khung, bảo ta chơi thử để góp ý."
+    },
+    "35": {
+      "issue": "Cụm 'từ bi vì hoài' tiếp tục lặp lại lỗi cấu trúc dịch thô.",
+      "suggestion": "đến lúc đó, Ngu Tăng đại sư đã tới, ngài từ bi bác ái, chắc chắn sẽ bảo vệ ngươi."
+    },
+    "41": {
+      "issue": "Thiếu nghĩa chữ '大垩事' (đại ác sự/việc cực kỳ tàn ác) trong bản dịch, '大垩事' bị dịch lướt thành 'đại sự'.",
+      "suggestion": "Sửa 'đại sự' thành 'một việc cực kỳ tàn ác' hoặc 'đại ác sự'."
+    },
+    "69": {
+      "issue": "Cụm từ 'dùng thân thể tạm thời hóa thành từ dòng điện' cấu trúc câu chưa mượt và lủng củng.",
+      "suggestion": "Sửa lại thành: 'Thân thể do Mạnh Kỳ dùng dòng điện tạm thời ngưng tụ không thể gánh chịu nguyên thần quá lâu...'"
+    }
+  }
+}

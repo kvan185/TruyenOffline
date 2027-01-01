@@ -1,0 +1,33 @@
+{
+  "id": 741,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 2,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi chính tả Hán Việt: 'chỉ言词组' bị dịch thành 'chỉ言词组' (vài lời nhắn nhủ), đúng ra là chỉ ngôn khuyết ngữ / dăm ba câu.",
+      "suggestion": "vài câu ngắn ngủi"
+    },
+    "28": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Lỗi chính tả Hán Việt: '只言词组' lặp lại lỗi trên.",
+      "suggestion": "lời nhắn nhủ nào"
+    },
+    "34": {
+      "issue": "Dùng từ lóng tiếng Việt không hợp phong cách võ hiệp: 'đại ca Đậu Bỉ'",
+      "suggestion": "đại ca Đậu Bỉ"
+    },
+    "52": {
+      "issue": "Lỗi chính tả 'đang ấp ủ điều gì?' thay vì 'đang ấp ủ điều gì?' nhưng nặng hơn là sai nghĩa từ '这什么' (đang ấp ủ cái quái gì / cái gì thế).",
+      "suggestion": "không biết thảo nguyên rốt cuộc đang ấp ủ cái gì?"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 780,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "51": {
+      "issue": "Lỗi ngữ pháp: 'làm nước hồ thổi qua' hoặc 'gió thổi qua mặt hồ' thay vì 'lỗi hồ thuổi qua'",
+      "suggestion": "gió hồ thổi qua"
+    },
+    "60": {
+      "issue": "Lỗi định dạng dấu ngoặc kép thụt dòng hoặc thừa dấu cách mở đầu.",
+      "suggestion": "“Con đường này đầy rẫy hiểm nguy..."
+    }
+  }
+}

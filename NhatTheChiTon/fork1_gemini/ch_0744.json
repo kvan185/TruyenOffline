@@ -1,0 +1,41 @@
+{
+  "id": 744,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "36": {
+      "issue": "Lỗi lặp từ 'tay' (dùng 'thủ' hoặc sửa câu cho mượt)",
+      "suggestion": "chỉ có thể trực tiếp đưa tay trái ra chặn trước đòn tấn công"
+    },
+    "37": {
+      "issue": "Lỗi ngữ pháp 'nắm giữ lấy'",
+      "suggestion": "Tay trái nắm chặt lấy mũi kiếm"
+    },
+    "42": {
+      "issue": "Dùng từ 'chủ tài thần兵' giữ nguyên cấu trúc Hán Việt hơi cứng, và 'cho tên kia nếm mùi đau khổ' chưa sát nghĩa với 'hắn hảo hảo hát nhất hồ' (cho hắn một trận nhớ đời/biết tay).",
+      "suggestion": "lấy ra nguyên liệu chính luyện thần兵, cho hắn biết tay!"
+    },
+    "46": {
+      "issue": "Cụm từ 'tự xin ở lại' dịch từ '自请留下' chưa mượt mà trong văn cảnh.",
+      "suggestion": "Ý định chủ động lên tiếng xin ở lại vừa nhen nhóm đã bị họ nuốt ngược trở vào."
+    },
+    "55": {
+      "issue": "Lỗi ngữ pháp: 'hồ tâm Mạnh Kỳ' (hồ nước trong lòng Mạnh Kỳ) nên đảo lại cho đúng ngữ pháp tiếng Việt.",
+      "suggestion": "tâm hồ Mạnh Kỳ đã gợn sóng"
+    },
+    "63": {
+      "issue": "Dùng từ 'sát thủ' ở câu này lệch với từ 'thích客' đã dùng xuyên suốt từ đầu (Bất Nhân Lâu thích khách).",
+      "suggestion": "tên thích khách Lam Giai đột ngột thay đổi phong cách"
+    },
+    "64": {
+      "issue": "Tương tự câu trên, đổi 'sát thủ' thành 'thích khách' để đồng nhất.",
+      "suggestion": "Đây mới là thích khách, thích khách chân chính!"
+    },
+    "68": {
+      "issue": "Dùng từ 'sát thủ' lệch với thuật ngữ 'thích khách' toàn truyện.",
+      "suggestion": "chém về phía tên thích khách chưa kịp rút lui"
+    }
+  }
+}

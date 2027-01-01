@@ -1,0 +1,29 @@
+{
+  "id": 755,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "31": {
+      "issue": "Lỗi chính tả từ '锲和'",
+      "suggestion": "Đổi 'khế hợp' thành 'khớp' hoặc 'phù hợp' (từ '锲和' là lỗi gõ của bản gốc, nghĩa chuẩn là '契合')."
+    },
+    "42": {
+      "issue": "Cụm 'nam của仿佛居然' bị dịch sót/lỗi OCR từ bản gốc tiếng Trung '男的仿佛居然，高足一丈'.",
+      "suggestion": "nam tử hình như người bù nhìn, cao tới một trượng"
+    },
+    "52": {
+      "issue": "Lỗi đánh máy '八九又肉身强横'.; Thiếu sót từ '又' trong '八九又'.",
+      "suggestion": "lại thêm Bát Cửu"
+    },
+    "53": {
+      "issue": "Dịch Hán-Việt thô cụm '大日东升' (Đại nhật đông thăng).; Lỗi dịch '崩射' (bính xạ) thành 'bắn ra'.",
+      "suggestion": "bùng nổ bắn ra"
+    },
+    "63": {
+      "issue": "Nhất quán tên chiêu thức: đoạn [45] dịch là 'Tay áo Càn Khôn', nhưng đoạn [63] lại dịch là 'Tụ Lý Càn Khôn'.",
+      "suggestion": "Tụ Lý Càn Khôn"
+    }
+  }
+}

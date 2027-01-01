@@ -1,0 +1,33 @@
+{
+  "id": 765,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 1,
+  "flagged_count": 6,
+  "flagged": {
+    "12": {
+      "issue": "Dịch sót/sai cụm từ '有利可图' (có lợi nhưng dùng từ 'để đồ' là sai nghĩa)",
+      "suggestion": "nếu có thể kiếm chút lợi lộc"
+    },
+    "13": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Thời tiết đầu xuân chưa mượt, '时值初春' nên dịch là 'Đang độ đầu xuân' hoặc 'Vào đầu xuân'.",
+      "suggestion": "Đang độ đầu xuân, thảo nguyên vẫn còn gió lạnh rít gào, không ít nơi vẫn phủ đầy tuyết trắng."
+    },
+    "44": {
+      "issue": "câu có vế 'một số nơi từng vị Tát Mãn thần xuất hiện liên tiếp' dịch chữ '萨满神' thành 'Tát Mãn thần' nghe lủng củng, '萨满' ở đây là thầy cúng Tát Mãn (Tát Mãn giáo).",
+      "suggestion": "Còn 'Kim Trướng' theo nghĩa rộng chính là vùng đất vài trăm dặm bao quanh chiếc lều khổng lồ này, từng vòng từng vòng lều trại lan tỏa, tiếng trâu ngựa hí vang, tiếng quái thú gầm thét, dựa theo địa vị khác nhau mà tự nhiên hình thành nên những khu vực riêng biệt, có nơi mùi phân trâu ngựa nồng nặc, có nơi tiếng rèn sắt vang lên không dứt, có nơi ánh sáng thi thoảng lại vọt lên, có nơi từng vị thầy cúng Tát Mãn xuất hiện liên tiếp."
+    },
+    "53": {
+      "issue": "Dịch cụm '让人不怀疑他不警惕他' thành 'khiến người ta không nghi ngờ, không cảnh giác' bị mất nghĩa phủ định thứ hai và cấu trúc hơi lủng củng.",
+      "suggestion": "Hai vị Ngoại Cảnh nhìn nhau, dường như đều cảm nhận được sự thâm bất khả trắc của đối phương, hơn nữa Độc Thủ Ma Quân dường như có một loại mị lực như thần như ma, khiến người ta không nảy lòng nghi ngờ hay cảnh giác, chỉ muốn toàn tâm toàn ý giúp đỡ hắn:"
+    },
+    "54": {
+      "issue": "Lỗi dịch sót chữ '核心' trong '核心你的身份' (hạch tâm/xác thực thân phận của ngươi), vế '核心你的身份' bị dịch thiếu hẳn chữ 'hạch tâm'.",
+      "suggestion": "\"Ma Quân, xin hãy đến 'Thanh Trướng' chờ đợi, chúng ta sẽ bẩm báo lên trên để xác minh thân phận của ngài.\""
+    }
+  }
+}

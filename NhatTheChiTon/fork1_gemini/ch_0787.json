@@ -1,0 +1,37 @@
+{
+  "id": 787,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "1": {
+      "issue": "Cụm 'chặn không được còn chẳng lẽ né không xong, tránh không thoát sao' lủng củng, lạm dụng cấu trúc phủ định.",
+      "suggestion": "chặn không được, né không xong, tránh không thoát hay sao?"
+    },
+    "10": {
+      "issue": "Dùng từ 'Ngài' chưa phù hợp với văn cảnh miêu tả Phật môn tượng pháp/Phật quang ở ngôi thứ ba khách quan.",
+      "suggestion": "Bàn tay ấy búng tay ba cái liên tiếp"
+    },
+    "17": {
+      "issue": "Lỗi chính tả 'thanh minh' (青冥 ở đây chỉ bầu trời cao xanh).",
+      "suggestion": "thanh minh -> trời xanh / thẳm xanh"
+    },
+    "32": {
+      "issue": "Lỗi chính tả 'giúp đỡ Bạch Hổ Yêu Vương' (bản dịch lặp nghĩa và dùng sai động từ 'giúp' khi Nguyên Không/Xá Lợi bị Quỳ Ngưu lừa để giải vây cho Bạch Hổ).",
+      "suggestion": "vội vàng quay lại cản trở Quỳ Ngưu để cứu nguy cho Bạch Hổ"
+    },
+    "42": {
+      "issue": "Dùng từ 'chống Yêu Thánh Thương' chưa thoát nghĩa của '挺著', lậm cấu trúc",
+      "suggestion": "chỉ có thể chống Yêu Thánh Thương -> chỉ có thể chống thương, cầm Yêu Thánh Thương"
+    },
+    "46": {
+      "issue": "Lỗi lặp từ và diễn đạt cứng: 'vẫn đang nện xuống phía hắn'",
+      "suggestion": "vẫn đang nện xuống phía hắn -> vẫn đang đánh ập về phía hắn"
+    },
+    "53": {
+      "issue": "Giữ nguyên 'nghĩa vô phản cố' là từ Hán Việt khó hiểu trong văn cảnh tiên hiệp",
+      "suggestion": "nghĩa vô phản cố -> quyết tâm tiến lên không chút do dự"
+    }
+  }
+}

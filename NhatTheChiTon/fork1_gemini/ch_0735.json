@@ -1,0 +1,49 @@
+{
+  "id": 735,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 176,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "37": {
+      "issue": "Từ 'Huyết Tộc' là dịch sai hoặc nhầm lẫn tên binh khí/đạo cụ (có thể bản gốc là vật phẩm nào đó hoặc chữ Hán đọc nhầm, nhưng ở đây dùng huyết tộc là sai loại danh từ)",
+      "suggestion": "Đổi lại thành tên phù hợp hoặc 'Huyết Nhận' / 'Huyết Đao' tùy theo ngữ cảnh bản gốc"
+    },
+    "54": {
+      "issue": "Thừa chữ 'thượng' trong cụm 'Thái Thượng Kiếm Quân thượng'",
+      "suggestion": "Thái Thượng Kiếm Quân trong mắt Giang Chỉ Vi bùng cháy dữ dội..."
+    },
+    "66": {
+      "issue": "Dịch nhầm từ '兵卒降临' (binh tốt giáng lâm/xuất hiện) thành 'binh卒降临' (binh tốt không kịp né tránh), hoặc từ '降临' dùng sai nghĩa trong văn cảnh",
+      "suggestion": "...đánh chết từng tên binh tốt giáng lâm..."
+    },
+    "74": {
+      "issue": "Lỗi chính tả '由次连续'",
+      "suggestion": "...Nguyễn Ngọc Thư liên tiếp thúc giục..."
+    },
+    "91": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "97": {
+      "issue": "Cụm 'kim quang nhạt' chưa mượt và sát nghĩa bằng 'đạm kim sắc' hoặc 'vàng nhạt'.",
+      "suggestion": "toàn thân sắc vàng nhạt nứt toác từng tấc"
+    },
+    "131": {
+      "issue": "Cụm 'nghênh đón xông ra' lậm cấu trúc Hán và lủng củng.",
+      "suggestion": "xông lên nghênh chiến"
+    },
+    "144": {
+      "issue": "Từ 'lều' không hợp bối cảnh tiên hiệp kiếm hiệp (CN: 草庐 = nhà tranh / thảo lư).",
+      "suggestion": "nhà tranh"
+    },
+    "158": {
+      "issue": "Từ 'không mông' (空蒙) dịch chưa thoát nghĩa, nên dùng mờ ảo hoặc mịt mờ.",
+      "suggestion": "cửu sắc mờ ảo"
+    },
+    "161": {
+      "issue": "Dịch sai cụm '一个个落水外景飞去' (từng tên Ngoại Cảnh rơi xuống nước bay đi/bay trốn). Câu tiếng Việt hiện tại diễn đạt thành 'rơi xuống nước bay vút đi', nghe lủng củng và sai logic hành động.",
+      "suggestion": "từng vị cao thủ Ngoại Cảnh rơi xuống nước vội vã bay đi"
+    }
+  }
+}

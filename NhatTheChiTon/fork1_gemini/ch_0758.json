@@ -1,0 +1,21 @@
+{
+  "id": 758,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "19": {
+      "issue": "Thiếu chủ ngữ ở vế sau 'Hoàn toàn không có giá trị'",
+      "suggestion": "Không có giá trị, tình trạng y hệt như ở Bích Du Cung của Linh Bảo Thiên Tôn."
+    },
+    "44": {
+      "issue": "Dùng từ 'trọng hiện' (重现) thành 'reappear', nhưng bản gốc là '重投' (trọng đầu - ném lại/lao vào lại).",
+      "suggestion": "Quả đào nhỏ hơi nghiêng người về phía trước, dáng vẻ như đang cúi đầu, tủi thân bay lên, chui lại vào trong Lôi Ngân của Mạnh Kỳ, làm nó phồng lên như một quả cầu."
+    },
+    "50": {
+      "issue": "Cụm 'Nguyên Thủy Kim Chương Pháp Thân thiên' lậm cấu trúc Hán.",
+      "suggestion": "Giống như Như Lai Thần Chưởng, thiên Pháp Thân của Nguyên Thủy Kim Chương chỉ có tổng cương, tu luyện cụ thể ẩn giấu trong Cửu Ấn..."
+    }
+  }
+}

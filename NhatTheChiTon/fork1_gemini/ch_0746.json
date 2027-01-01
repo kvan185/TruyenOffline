@@ -1,0 +1,29 @@
+{
+  "id": 746,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "3": {
+      "issue": "Từ 'hừ' không phù hợp với ngữ cảnh ngạc nhiên, thốt lên ('咦' là ê, ớ).",
+      "suggestion": "Đổi 'hừ' thành 'ê' hoặc 'ô'."
+    },
+    "9": {
+      "issue": "Dùng từ 'hai cái này' nghe hơi văn nói hiện đại.",
+      "suggestion": "Đổi thành 'hai loại này' hoặc 'hai phương diện này'."
+    },
+    "14": {
+      "issue": "Câu văn bị ngắt quãng bởi dấu chấm sai vị trí ('phát triển tiếp. đến cuối cùng').",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'phát triển tiếp, đến cuối cùng'."
+    },
+    "38": {
+      "issue": "Dấu câu bị ngắt sai ('lần này. nếu牵涉').",
+      "suggestion": "Đổi dấu chấm thành dấu phẩy: 'lần này, nếu liên quan'."
+    },
+    "53": {
+      "issue": "Bản dịch bị thừa chữ 'và' do lỗi đánh máy bên bản gốc tiếng Trung ('元神与，').",
+      "suggestion": "“Sát thủ cấp Lam, giỏi ẩn nấp, có thể phân hóa cái bóng và nguyên thần, khiến người ta khó lòng phòng bị…”"
+    }
+  }
+}

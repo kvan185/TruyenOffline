@@ -1,0 +1,25 @@
+{
+  "id": 727,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "31": {
+      "issue": "Cụm từ 'trong Lục Đạo Luân Hồi, nó thuộc loại...' có cấu trúc Hán Việt, tiếng Việt tự nhiên hơn nên dùng 'Trong không gian Luân Hồi...'",
+      "suggestion": "trong không gian Luân Hồi, nó thuộc loại công pháp cấp Pháp Thân cần hoàn thành nhiệm vụ đặc định mới đổi được, bị Mạnh Kỳ đánh giá là vừa bạo chủng vừa mở hack!"
+    },
+    "32": {
+      "issue": "Câu 'dựa vào Nhị Hạn, hẳn là công pháp tương tự' lủng củng, thiếu chủ ngữ.",
+      "suggestion": "chứ không phải dựa vào Nhị Hạn, hẳn là công pháp tương tự, nhưng có lẽ không đạt tới cấp Pháp Thân, trừ khi hắn có kỳ ngộ."
+    },
+    "54": {
+      "issue": "Dính từ convert: 'đem'; Cụm từ 'cảm nhận được đòn tấn công là có thể đưa ra ứng đối chính xác' và 'hoàn toàn là ý đi trước chiêu' dịch chưa thật mượt, cấu trúc Hán Việt còn nặng.",
+      "suggestion": "Nếu cảm nhận được đòn tấn công liền có thể đưa ra ứng đối chính xác, bản năng vung đao xuất kiếm, bất kể là sát chiêu Pháp Thân hay chiêu thức Ngoại Cảnh, đao kiếm hợp kích, đúng lúc nào dùng đúng lúc đó, hoàn toàn là ý đi trước chiêu, tùy tay lấy dùng..."
+    },
+    "74": {
+      "issue": "Từ 'mờ mịt' không sát nghĩa với '漠然' (lạnh lùng, hờ hững, vô cảm) trong ngữ cảnh sát thủ ra tay.",
+      "suggestion": "Lưu Vận Đào thần tình lạnh lùng, ánh mắt không gợn sóng, giống như vụ ám sát kiểu này đã xảy ra cả ngàn vạn lần."
+    }
+  }
+}

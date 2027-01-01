@@ -1,0 +1,29 @@
+{
+  "id": 769,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Câu dịch tiếng Việt bị lủng củng, lạm dụng cấu trúc Hán và thiếu mượt mà ở phần mô tả ngoại hình.",
+      "suggestion": "Hắn có sống mũi cao, mắt biếc tóc nâu, đúng chuẩn người Tây Vực. Ngũ quan tựa đao khắc, nhưng đôi bàn tay lại to gấp đôi người thường..."
+    },
+    "22": {
+      "issue": "Dịch sai nghĩa câu '人榜前三多得数不过来': 'Nhân Bảng đứng đầu ba hạng nhiều đếm không xuể' là sai vì Nhân Bảng chỉ có top 3 mỗi kỳ, ý ở đây là vị trí top 3 Nhân Bảng xuất hiện nhiều tới mức đếm không xuể.",
+      "suggestion": "Top 3 Nhân Bảng có bao nhiêu mà đếm không hết, nhắc chuyện này làm gì?"
+    },
+    "30": {
+      "issue": "Câu văn dài lủng củng, lạm dụng dấu phẩy nối các vế mang phong cách Hán việt.",
+      "suggestion": "Lục Đại và Trùng Hòa không biết từ lúc nào đã phá vỡ thế kẹt, tấn thăng Địa Tiên. Đại Hãn e là không thể quét ngang Trung Nguyên nữa, nhưng nếu chúng ta liên thủ, vẫn đủ sức đối phó Không Văn, Hà Thất cùng những kẻ khác..."
+    },
+    "60": {
+      "issue": "Câu tiếng Trung bị thiếu từ ở đầu câu (身怀...), dẫn đến bản dịch tiếng Việt \"Một kẻ mang trong mình tuyệt học\" phải tự chế thêm từ \"tuyệt học\" không có trong nguyên văn.",
+      "suggestion": "Giữ nguyên bản dịch hoặc kiểm tra lại bản gốc nếu bị thiếu sót."
+    },
+    "62": {
+      "issue": "Câu tiếng Trung bị thiếu chủ ngữ/danh từ ở đầu câu (以的强横...), bản dịch tiếng Việt dùng \"Với sự cường hoành của hắn\" là tạm ổn nhưng gốc bị cụt.",
+      "suggestion": "Giữ nguyên vì ngữ cảnh đã được dịch mượt."
+    }
+  }
+}

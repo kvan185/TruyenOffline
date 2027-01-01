@@ -1,0 +1,45 @@
+{
+  "id": 818,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 88,
+  "auto_qc_count": 1,
+  "flagged_count": 9,
+  "flagged": {
+    "4": {
+      "issue": "Dư thừa ký tự lạ '中垩央'",
+      "suggestion": "trung ương"
+    },
+    "5": {
+      "issue": "Dư thừa ký tự lạ '八垩九玄功'",
+      "suggestion": "Bát Cửu Huyền Công"
+    },
+    "9": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "11": {
+      "issue": "Dư thừa ký tự lạ '中垩央玉柱'",
+      "suggestion": "trung ương ngọc trụ"
+    },
+    "15": {
+      "issue": "Dư thừa ký tự lạ '八垩九'",
+      "suggestion": "Bát Cửu"
+    },
+    "24": {
+      "issue": "Dư thừa ký tự lạ '中垩央玉柱'",
+      "suggestion": "trung ương ngọc trụ"
+    },
+    "26": {
+      "issue": "Dư thừa ký tự lạ '果垩然'",
+      "suggestion": "Quả nhiên"
+    },
+    "58": {
+      "issue": "Dùng từ 'top hai mươi' mang văn phong hiện đại, lọt vào bối cảnh kiếm hiệp cổ trang.",
+      "suggestion": "lọt vào top hai mươi -> lọt vào nhóm hai mươi người đứng đầu / vào top hai mươi -> lọt vào hàng ngũ hai mươi người đứng đầu"
+    },
+    "60": {
+      "issue": "Dùng từ 'top hai mươi' mang văn phong hiện đại, không phù hợp văn cảnh tiên hiệp.",
+      "suggestion": "lọt vào top hai mươi -> lọt vào top hai mươi -> đứng vào hàng ngũ hai mươi người đứng đầu"
+    }
+  }
+}

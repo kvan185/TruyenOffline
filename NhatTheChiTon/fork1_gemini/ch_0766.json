@@ -1,0 +1,37 @@
+{
+  "id": 766,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 90,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "8": {
+      "issue": "Cụm 'đỉnh phong Ngoại Cảnh cửu trọng thiên' lạm dụng cấu trúc Hán Việt, đọc bị ngược.",
+      "suggestion": "cụ thể là thất trọng thiên, bát trọng thiên hay thậm chí là cửu trọng thiên Ngoại Cảnh đỉnh phong."
+    },
+    "11": {
+      "issue": "Lỗi đánh máy dấu câu 'tự động ngắt câu' giữa chừng (dấu chấm thay vì dấu phẩy).",
+      "suggestion": "Mạnh Kỳ đàm tiếu tự nhiên, trên mặt không lộ chút hoảng hốt."
+    },
+    "14": {
+      "issue": "Câu hỏi tu từ dùng sai dấu câu (dấu hỏi chấm cuối câu khẳng định).",
+      "suggestion": "\"Tông chủ quả thực hùng tài đại lược, nhưng bản tọa xưa nay tâm địa hẹp hòi, nếu ta trảm trước tấu sau, ngài ấy cũng sẽ không vì ngươi mà nghiêm phạt bản tọa chứ? Nếu không tin, chúng ta đánh cược một phen?\" -> bỏ dấu hỏi sau chữ bản tọa hoặc sửa cho thuận miệng."
+    },
+    "24": {
+      "issue": "Từ 'tự nhiên lại' hoặc 'nay lại' bị lặp, chữ '腾得' (tằng đắc - bỗng nhiên/đột ngột) ở bản gốc bị dịch sót hoặc thoát ý thành 'tự nhiên'.",
+      "suggestion": "Một câu nói nhẹ tựa lông hồng lập tức đốt cháy lòng tham trong lòng Cực Ác Thiên Ma..."
+    },
+    "39": {
+      "issue": "Từ 'hào sảng' không hợp nghĩa với kiếm quang '浩荡纯粹' (浩荡 ở đây chỉ sự mênh mông, cuồn cuộn, hoành tráng).",
+      "suggestion": "Một đạo kiếm quang từ xa chém tới, mênh mông thuần túy..."
+    },
+    "62": {
+      "issue": "Từ 'u uẩn' (u uẩn thường chỉ tâm sự, u uất) không phù hợp dịch chữ '至幽至微' (cực kỳ u tĩnh, vi diệu/nhỏ nhiệm) trong ngữ cảnh kiếm khí.",
+      "suggestion": "Nên dịch là 'cực kỳ u diệu' hoặc 'cực kỳ tĩnh mịch'."
+    },
+    "83": {
+      "issue": "Thiếu từ sau chữ 'mãn' trong cụm 'có hắn đang mãn是的他', lọt tiếng Trung/lỗi bản gốc.",
+      "suggestion": "có hắn đang mãn nguyện (hoặc bổ sung tính từ phù hợp với bản gốc nếu có)."
+    }
+  }
+}

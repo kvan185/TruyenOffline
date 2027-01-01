@@ -1,0 +1,53 @@
+{
+  "id": 789,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 130,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi chính tả '著屏障'",
+      "suggestion": "chướng ngại"
+    },
+    "60": {
+      "issue": "Lỗi ngắt câu giữa chừng (dấu chấm thay vì dấu phẩy hoặc nối tiếp).",
+      "suggestion": "Mệnh đề 'khôi phục sức mạnh' là mục đích của việc thôn phệ thiên địa nguyên khí, nên sửa dấu chấm thành phẩy."
+    },
+    "62": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "76": {
+      "issue": "Cụm 'đương đầu bổng hát' dịch nghĩa chưa hoàn toàn mượt mà theo văn phong tiên hiệp.",
+      "suggestion": "Nên dùng 'đương đầu bổng hống' hoặc 'gậy đầu sông' (hoặc giữ nguyên nghĩa thuần Việt là 'quát mắng đánh thức', nhưng 'đương đầu bổng hát' lạm dụng âm Hán Việt không chuẩn)."
+    },
+    "100": {
+      "issue": "Từ 'đắc địa' thường dùng cho vị trí địa lý, phong thủy; ở đây 'vô cùng đắc địa' là gượng ép.",
+      "suggestion": "vô cùng thích hợp / cực kỳ thỏa đáng"
+    },
+    "105": {
+      "issue": "Lỗi lặp chủ ngữ và lộn xộn cấu trúc trong câu tiếng Việt.",
+      "suggestion": "Giọng nói uy nghiêm vang lên bên tai gia chủ họ Tào. Kẻ đang thao túng di hài Địa Tiên này vốn lo lắng tổ trạch ở bồi đô bị người khác đánh lén, nên đã để lại Tử Điện Ngọc Xích cho các Tông Sư khác trông coi."
+    },
+    "119": {
+      "issue": "Dịch sai chữ '游离的能量' (năng lượng du ly/năng lượng tự do/năng lượng phóng thích) thành 'năng lượng du lịch'.",
+      "suggestion": "năng lượng tự do đang giảm đi / năng lượng tản mát đang giảm đi"
+    },
+    "120": {
+      "issue": "Cụm 'sức mạnh Trích Tiên' chưa thoát nghĩa chữ Hán, '谪仙之力' ở đây ám chỉ năng lực/thần thông liên quan đến chiêu thức hoặc cảnh giới mang tên Trích Tiên hoặc quy tắc tương tự, nhưng dịch thô là 'sức mạnh'.",
+      "suggestion": "Hắn thôi động Thiên Tru Phủ, liên tiếp chém ra lực lượng Trích Tiên, nhưng chỉ có thể trì hoãn, rất nhanh liền rơi vào hỗn loạn."
+    },
+    "122": {
+      "issue": "Cụm 'gia tăng sức mạnh vào bên trong' cho câu '往内添油加醋' dịch thoát ý nhưng 'thêm mắm thêm muối' (添油加醋) bị đổi nghĩa thành tăng sức mạnh nghe lậm văn phong hiện đại.",
+      "suggestion": "Ý thức Xung Hòa dung nhập vào Tru Tiên Kiếm Trận, Pháp Thân dốc toàn lực dung nạp vào bên trong, tâm cảnh tĩnh lặng như nước, nhưng bỗng nhiên thoáng hiện một chuyện cũ."
+    },
+    "124": {
+      "issue": "Từ 'đổi chác phong phú' cho '兑换的丰厚' nghe hơi phàm tục, không hợp văn phong tiên hiệp.",
+      "suggestion": "Khi đó, đám người mình vui mừng vì sự thần diệu của Luân Hồi, vì những bảo vật đổi được vô cùng phong phú, chỉ cảm thấy nó vượt xa bất kỳ kỳ ngộ nào..."
+    },
+    "125": {
+      "issue": "Từ 'mông muội' không hợp cảnh giới tu đạo, nên dùng 'mê muội' hoặc 'mông lung'.",
+      "suggestion": "Khi ấy bản thân còn mông lung, không hiểu được sự nặng nề của câu hỏi này nên đã không trả lời..."
+    }
+  }
+}

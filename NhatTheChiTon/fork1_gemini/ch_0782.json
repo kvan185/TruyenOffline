@@ -1,0 +1,41 @@
+{
+  "id": 782,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 99,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi lặp từ 'cũng đều có đột phá' và dịch cứng nghĩa",
+      "suggestion": "Đột phá tới cảnh giới Địa Tiên, sau khi Thiên Tru Phủ thức tỉnh sâu hơn, bản Hãn còn lo thiên hạ không ai đỡ nổi một búa, may thay hai vị lão bằng hữu cũng phá cảnh, cùng nhau tạo nên sự kiện trọng đại này."
+    },
+    "14": {
+      "issue": "Lỗi dịch cụm 'thanh danh thối nát nhất'",
+      "suggestion": "thanh danh tệ hại nhất"
+    },
+    "16": {
+      "issue": "Lỗi cấu trúc câu tiếng Việt bị ngắt quãng bởi dấu chấm",
+      "suggestion": "Phía trước là hai cỗ quan tài đặt ở mép lều, sương máu lượn lờ từ đầu đến cuối chưa từng lên tiếng, còn La Giáo thì vẫn ung dung tự tại."
+    },
+    "21": {
+      "issue": "Lỗi dấu câu ngoặc kép không đồng nhất",
+      "suggestion": "Đương đại Hoan Hỉ Phật trầm ngâm một lát, chắp tay trước ngực: \"A Di Đà Phật, bần tăng có một vật, là bảo vật truyền thừa nhiều đời của bổn tự, gọi là 'Tịch Địa Thần Thoa', chỉ cần hai mươi hơi thở là có thể từ Kim Trướng đến Ba Ngạn, mà Cuồng Đao trải qua đại chiến, bỏ chạy tất nhiên chưa xa, các vị đồng đạo có ai muốn cùng bần tăng đi tìm hắn báo thù, tiện thể hoàn thành việc Đại Hãn ủy thác không?\""
+    },
+    "22": {
+      "issue": "Lỗi chính tả 'rục rịch muốn thử'",
+      "suggestion": "Ngay khi không ít Kim Trướng võ sĩ, Trường Sinh Giáo Tát Mãn đang rục rịch muốn thử, Hoan Hỉ Bồ Tát đột nhiên khẽ cười một tiếng..."
+    },
+    "26": {
+      "issue": "Lỗi lậm cấu trúc Hán ngữ 'đợi sau khi Trọng Thiên mới đến'",
+      "suggestion": "Nếu Cuồng Đao có năng lực và thời gian đột phá thêm lần nữa, chắc chắn sẽ đợi sau khi đột phá Trọng Thiên mới tới, cho nên không cần lo lắng hắn đột nhiên lại mạnh lên."
+    },
+    "36": {
+      "issue": "Lỗi thiếu từ 'khẽ gật đầu vi bất khả trắc'",
+      "suggestion": "Không ít cự phách Tả Đạo có thứ hạng cao trên Hắc Bảng nghe vậy khẽ gật đầu không thôi. Chuyện chiến đấu..."
+    },
+    "61": {
+      "issue": "Dấu ngoặc kép bị lỗi định dạng (dùng dấu tiếng Trung ‘ ’ hoặc thiếu mở đầu)",
+      "suggestion": "Sửa thành dấu ngoặc kép chuẩn tiếng Việt: \"Vậy nên, ai muốn đuổi theo? Ai dám đuổi theo?\""
+    }
+  }
+}
