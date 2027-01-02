@@ -1,0 +1,48 @@
+{
+  "primary_source": "bdebooks.com/vi/books/nhat-niem-vinh-hang-nhi-can/ (EPUB — Bản dịch Bạch Ngọc Sách / HTP / Tiểu Băng)",
+  "gap_patch_source": "truyenfull.live/nhat-niem-vinh-hang/ (23 chương: 756-768, 773-782)",
+  "total_chapters": 1714,
+  "epub_chapters": 1691,
+  "patched_chapters": 23,
+  "total_chars": 12496206,
+  "convertism_markers_per_10k_chars": 1.19,
+  "short_chapters_lt_1200": [],
+  "first_chapter": "Chương 1: Hắn Tên Là Bạch Tiểu Thuần",
+  "last_chapter": "Chương 1981: Ngọn Đèn Xanh Miếu Cổ Làm Bạn Suốt Đời + Sự Lựa Chọn Của Ngươi (Cuối Cùng)",
+  "known_site_numbering_jumps_verified_continuous": [
+    "447 -> 703 (TruyenFull chuyển hệ đánh số Thượng/Hạ — nội dung nối liền câu)",
+    "902+1 -> 902+2 (2 phần chương 902 — nối liền câu)",
+    "980 -> 993 (Ám Độ Trần Thương Cũng Vô Dụng Thượng -> Hạ — nối liền câu)",
+    "1001 -> 1003 (TruyenFull bỏ qua số 1002 — 404 trên nguồn gốc)"
+  ],
+  "stitch_boundaries": [
+    {
+      "pair": "755 -> 756",
+      "prev_title": "Chương 755: Uy Lực Tụ Hồn Đan",
+      "prev_tail": "Khi vòng xoáy xuất hiện, đám oan hồn thân bất do kỷ bị hút vào bên trong, bởi vì vòng xoáy quá nhiều cho nên có không ít trộn lẫn vào nhau nên vòng xoáy càng lúc càng lớn.",
+      "next_title": "Chương 756: Chết không hối tiếc",
+      "next_head": "Đến cuối cùng tất cả oan hồn trong Minh Hà bị vòng xoáy lôi đi, ngay sau đó sinh ra tiếng nổ rung trời và vòng xoáy sụp đổ!"
+    },
+    {
+      "pair": "768 -> 769",
+      "prev_title": "Chương 768: Năm quân đoàn cướp người",
+      "prev_tail": "g nghe bọn chúng, ngươi cứ yên tâm lưu lại chỗ ta, an toàn không thành vấn đề, thảo dược không thành vấn đề, thù cũng không thành vấn đề, Nguyên Anh Đan... Cũng không thành vấn đề!",
+      "next_title": "Chương 769: Kim Đan Đại Viên Mãn (Thượng)",
+      "next_head": "Bạch Lân nói xong liền đau lòng, hắn xuất hai viên Nguyên Anh Đan nhưng vạn phần lưu luyến đưa cho Bạch Tiểu Thuần."
+    },
+    {
+      "pair": "772 -> 773",
+      "prev_title": "Chương 772: Ta Cũng Muốn Trở Thành Vạn Phu Trưởng",
+      "prev_tail": "g tu luyện, cũng không luyện đan, chỉ lo hưởng thụ vinh quang từ thân phận Thiên phu trưởng mang lại, lúc này hắn tỉnh ngộ, Thiên phu trưởng không phải mục tiêu cuối cùng của mình.",
+      "next_title": "Chương 773: Chẳng lẽ phải câu dẫn Hồng Trần Nữ",
+      "next_head": "Từ khi ý niệm muốn trở thành Vạn phu trưởng xuất hiện trong đầu, Bạch Tiểu Thuần nhớ tới Bạch Lân từng nói qua, bảo hắn cố gắng trở thành Vạn phu trưởng."
+    },
+    {
+      "pair": "782 -> 783",
+      "prev_title": "Chương 782: Nghe lời, cầm đan dược",
+      "prev_tail": ", hắn mặc dù cầm đan dược nhưng không liên tưởng đến thân phận của Bạch Tiểu Thuần, dù sao Tụ Hồn Đan không tới nổi mỗi tu sĩ trong năm đại quân đoàn đều có nhưng không kém quá xa.",
+      "next_title": "Chương 783: Ta Chết Cũng Không Đi!",
+      "next_head": "- Hầu tử đáng giận, ngươi chết không yên lành!"
+    }
+  ]
+}
