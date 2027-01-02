@@ -1,0 +1,44 @@
+{
+  "id": 41,
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "14": {
+      "issue": "Đại từ 'anh ta' dùng để chỉ Tề Hạ là sai lệch về ngôi xưng. Trong ngữ cảnh này, Tề Hạ đang nói chuyện với nhóm người (bao gồm Kiều Gia Kính), và các dòng trước/sau (15, 33) đều dùng ngôi thứ nhất 'tôi' hoặc ngôi thứ ba 'hắn' khi kể lại hành động của Tề Hạ. Việc đột ngột chuyển sang 'anh ta' làm mất tính nhất quán và gây lộn xộn ngôi xưng.",
+      "suggestion": "Thay 'anh ta' bằng 'hắn' hoặc 'Tề Hạ' để đồng nhất với các đoạn văn khác."
+    },
+    "16": {
+      "issue": "Bản dịch 'Mẹ kiếp, mẹ mày…' không truyền tải được đúng sắc thái và cấu trúc câu chửi bậy đặc trưng của tiếng Trung ('母你老母' - chửi 'mẹ' vào mặt đối phương, mang tính khiêu khích thô tục). Bản dịch hiện tại nghe như lộn xộn, thiếu sự gay gắt và đúng ngữ pháp tiếng Việt khi chửi thề.",
+      "suggestion": "Thay bằng 'Mẹ mày... chửi cái mẹ gì mà mẹ mày...' hoặc đơn giản hóa thành 'Chửi mẹ mày...?' để giữ đúng ý nghĩa chửi bậy thô tục nhưng thông thoáng hơn trong tiếng Việt."
+    },
+    "41": {
+      "issue": "Câu văn lộn xộn cấu trúc, thiếu từ nối khiến nghĩa bị gãy: 'hàng “Gà con” sẽ do quán tính di chuyển mà người cuối cùng bị tóm' nghe rất gượng và sai ngữ pháp tiếng Việt.",
+      "suggestion": "hàng “Gà con” sẽ bị quán tính di chuyển kéo theo, khiến người cuối cùng bị tóm."
+    },
+    "46": {
+      "issue": "Sai nghĩa số học. '六分多钟' nghĩa là 'sáu phút rưỡi' (6 phút + một chút), không phải 'sáu phút rưỡi' (6.5 phút) theo cách hiểu thông thường của 'rưỡi' (một nửa). Tuy nhiên, trong ngữ cảnh đếm ngược, 'sáu phút rưỡi' thường được dùng cho 6.5. Nhưng '六分多' là 6 phút có lẻ (ví dụ 6:05). Dịch là 'sáu phút rưỡi' hơi lệch, nên dùng 'sáu phút có lẻ' hoặc 'chỉ còn sáu phút nữa thôi' cho sát nghĩa 'đếm ngược'. Tuy nhiên, lỗi lớn hơn là 'sáu phút rưỡi' thường ám chỉ 6:30. Nếu tác giả muốn nói 6 phút 30 giây, CN phải là 六分半. '多' là 'nhiều hơn một chút'.",
+      "suggestion": "Sáu phút có lẻ sẽ trôi qua rất nhanh."
+    },
+    "52": {
+      "issue": "Sai nghĩa từ vựng. '熊瞎子' (gấu mù) là biệt danh dân dã của gấu đen, không phải gấu bị mù. Dịch là 'Con gấu mù' gây hiểu lầm về khuyết tật thị giác.",
+      "suggestion": "Con gấu đen này thật là dai dẳng!!"
+    },
+    "60": {
+      "issue": "Lỗi đại từ và ngôi xưng. 'Hắn' và 'gã' mang sắc thái tiêu cực/kẻ thù, trong khi Tề Hạ và người đàn ông trung niên là đồng minh. Tề Hạ gọi người đàn ông bằng 'Mày' (thân mật/hối hả) nhưng người kể chuyện dùng 'gã' (xấu) là không nhất quán và sai ngữ cảnh quan hệ.",
+      "suggestion": "Anh chợt nghĩ ra điều gì đó, lập tức cúi thấp người, cùng Kiều Gia Kính chống chặt tấm sắt, rồi quay đầu nói với người đàn ông trung niên: “Này! Anh lo điều khiển hướng đi!”"
+    },
+    "62": {
+      "issue": "Lỗi ngôi xưng và từ ngữ. 'Gã đàn ông trung niên' lại dùng 'gã' (tiêu cực). 'Dáng vẻ' hơi văn vẻ, nên dùng 'thái độ' hoặc 'cách làm'.",
+      "suggestion": "Tuy có chút không hiểu, nhưng người đàn ông trung niên biết tấm sắt trước mắt chính là sinh mệnh của cả nhóm, tự nhiên không dám lơ là, đành bắt chước theo cách làm của Tề Hạ vừa rồi, kéo áo hai người, điều khiển hướng đi của tấm sắt."
+    },
+    "70": {
+      "issue": "Sai thuật ngữ giải phẫu. 'Đồng tử' là con ngươi (pupil), không thể 'chuyển động' để biểu hiện sự suy nghĩ. CN '眼球' là 'mắt' (eyeball).",
+      "suggestion": "Nhưng người đàn ông trung niên lúc này cứ như không nghe thấy gì, mắt lia lịa đảo qua đảo lại, dường như đang suy nghĩ điều gì đó."
+    },
+    "74": {
+      "issue": "Sai nghĩa hành động. CN '一拉' là 'kéo một cái' (hành động nhanh, dứt khoát), VI 'kéo áo' nghe bị động hoặc kéo dài. Hơn nữa, 'Tiểu Kính Mát' là tên riêng đã khóa? Không, từ điển chỉ khóa Tề Hạ, Kiều Gia Kính, Đạo. '小眼镜' là 'Cậu đeo kính' hoặc 'Kính nhỏ'. 'Tiểu Kính Mát' nghe như tên riêng bịa đặt hoặc dịch máy. Nên dùng 'Cậu đeo kính'.",
+      "suggestion": "Lúc này cậu đeo kính bước ra, giật mạnh áo Tề Hạ, hét lớn: “Hướng không đúng! Lùi sang phải một chút!!”"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": 20,
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "26": {
+      "issue": "Đại từ 'hắn' dùng để chỉ Tề Hạ (nhân vật chính, nam) trong văn phong tiểu thuyết hiện đại thường mang sắc thái xa cách hoặc dùng cho nhân vật phản diện/người ngoài. Ở đây nên dùng 'anh' hoặc 'cậu' để giữ sự nhất quán với các dòng trước (dòng 6, 8, 12 dùng 'mình', 'cậu' hoặc không dùng đại từ, nhưng dòng 26 dùng 'hắn' khiến giọng văn bị lệch, thiếu tự nhiên trong bối cảnh nội tâm nhân vật chính).",
+      "suggestion": "Thay 'hắn' bằng 'anh' hoặc 'cậu' (ví dụ: 'Tề Hạ khẽ gật đầu, anh biết Cảnh sát Lý nói đúng...')."
+    },
+    "51": {
+      "issue": "Dịch sai tên riêng/thử thách: '雨后春笋' (Mưa sau xuân, nghĩa bóng là mọc lên nhanh như nấm) bị dịch thành 'Mưa Rút Sau Xuân' (sai nghĩa, 'rút' không có trong nguyên văn và làm mất đi tính ẩn dụ hoặc tên riêng đã định danh). '天降死亡' (Tử thần giáng thế/Tử thần giáng lâm) bị dịch thành 'Tử Thần Giáng Thế' (có thể chấp nhận được nhưng 'Giáng Thế' hơi nặng, thường dùng cho Chúa, 'Giáng Lâm' hoặc 'Giáng Thế' đều được, nhưng lỗi chính là 'Mưa Rút Sau Xuân').",
+      "suggestion": "Sửa 'Mưa Rút Sau Xuân' thành 'Mưa Sau Xuân' (hoặc giữ nguyên tên riêng nếu đã khóa, nhưng 'Mưa Rút' là lỗi dịch từ '雨' và '后' sai ngữ cảnh, '春笋' là 'nấm sau mưa' nhưng ở đây là tên riêng nên dịch sát nghĩa đen 'Mưa Sau Xuân' hoặc 'Nấm Sau Mưa' tùy ngữ cảnh, nhưng 'Mưa Rút' là sai). Sửa 'Tử Thần Giáng Thế' thành 'Tử Thần Giáng Lâm' cho tự nhiên hơn."
+    },
+    "52": {
+      "issue": "Lỗi chính tả/dùng từ: 'hạt cườm' (beads) dùng để chỉ '小球' (viên cầu/bóng nhỏ) trong ngữ cảnh siêu nhiên không phù hợp, 'cườm' gợi ý đồ trang sức thủ công. 'Không đáng kể' dịch '不起眼' (không nổi bật) hơi lệch, nên dùng 'nhỏ bé, bình thường' hoặc 'không mấy ấn tượng'.",
+      "suggestion": "Sửa 'những hạt cườm nhỏ bé không đáng kể' thành 'những viên cầu nhỏ bé, bình thường'."
+    },
+    "56": {
+      "issue": "Lỗi đại từ/ngôi: 'Chúng ta đều là kẻ có tội' (CN: 我们都是有罪之人). Nhân Long nói 'Chúng ta' (bao gồm cả hắn và nhóm người) nhưng sau đó nói 'Kẻ có tội không thể đắc Đạo, chỉ có... các ngươi... mới đắc Đạo'. Nếu hắn nói 'Chúng ta đều có tội' rồi lại loại trừ 'các ngươi' ra khỏi nhóm 'kẻ có tội' để nói họ là 'thiên tuyển', logic hơi mâu thuẫn hoặc cần rõ ràng hơn. Tuy nhiên, lỗi chính là 'đắc Đạo' (Hán Việt nặng, hơi cổ trang kiếm hiệp) trong bối cảnh hiện đại. 'Thành Thần' cũng hơi nặng.",
+      "suggestion": "Sửa 'đắc Đạo' thành 'thu được Đạo' hoặc 'tiếp nhận Đạo'. Sửa 'thành Thần' thành 'trở thành Thần' hoặc 'thăng Thần' (tùy ngữ cảnh, nhưng 'thành Thần' chấp nhận được). Lỗi chính là 'đắc' quá Hán. Sửa 'Chúng ta đều là kẻ có tội' -> 'Tất cả chúng ta đều là kẻ có tội'."
+    }
+  }
+}

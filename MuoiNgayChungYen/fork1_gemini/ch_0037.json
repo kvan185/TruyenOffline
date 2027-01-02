@@ -1,0 +1,28 @@
+{
+  "id": 37,
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 5,
+  "flagged": {
+    "9": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '仗' (chống/trụ vào) vào giữa câu tiếng Việt, gây lỗi chính tả và cấu trúc.",
+      "suggestion": "Những kẻ này cậy sức khỏe cường tráng mà ngang ngược trên phố, Kiều Gia Kính từng dùng tay không đánh khóc vài tên trong số đó."
+    },
+    "29": {
+      "issue": "Dịch '牛头人' (Minh Vương/Đầu Bò) thành 'Con bò đầu người' nghe thô, lạc quẻ so với ngữ cảnh tiểu thuyết huyền nghi, không nhất quán với cách gọi 'tên đầu bò' ở các dòng trước (3, 5, 16).",
+      "suggestion": "“Mọi người, xin mời ngồi.” Tên đầu bò nói, “Đừng lo, trò chơi chưa bắt đầu.”"
+    },
+    "34": {
+      "issue": "Dịch '小眼镜' (Tiểu Kính Mát - biệt danh) thành 'cậu đeo kính nhỏ' làm mất đi tính chất biệt danh riêng, gây lộn xộn với cách gọi ở dòng 1.",
+      "suggestion": "Phản ứng mạnh nhất là Tiểu Kính Mát và người đàn ông trung niên: “Hả?! Chia đội?!”"
+    },
+    "37": {
+      "issue": "Lại dùng 'Con bò đầu người' thay vì 'Tên đầu bò', thiếu nhất quán về cách xưng hô cho nhân vật này trong chương.",
+      "suggestion": "Tên đầu bò đi đến một góc phòng, tìm thấy một công tắc nút bấm, rồi quay đầu lại nhìn mọi người đầy ẩn ý, nói: “Trò chơi chính thức bắt đầu.”"
+    },
+    "61": {
+      "issue": "Sai nghĩa nghiêm trọng. Từ '丢' (diū) trong ngữ cảnh này là thán từ biểu thị sự thất vọng, chán nản hoặc 'chết tiệt' (tương đương với 'Damn' hoặc 'Fuck'), không mang nghĩa 'Đáng đời' (deserved punishment). Việc dịch thành 'Đáng đời' làm thay đổi hoàn toàn cảm xúc của nhân vật từ bất lực/thất vọng sang hả hê/chỉ trích.",
+      "suggestion": "Thay 'Đáng đời...' bằng 'Chết tiệt...' hoặc 'Thật là...' để phản ánh đúng sự bực bội và bất lực của Kiều Gia Kính khi thấy đồng đội yếu kém."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": 12,
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "39": {
+      "issue": "Lỗi nhảy ngôi: Câu trước (id 38) dùng 'Tề Hạ' (tên riêng), câu này đột ngột chuyển sang 'Hắn' (đại từ ngôi thứ ba). Trong văn phong tiểu thuyết, khi đang theo dõi góc nhìn của nhân vật chính hoặc vừa nhắc tên, việc chuyển sang 'Hắn' ngay lập tức mà không có ngữ cảnh chuyển đổi ngôi thường bị coi là lỗi nhất quán đại từ (pronoun inconsistency), đặc biệt là khi các câu trước đó (id 12, 18, 25, 29) đều dùng 'Anh' hoặc tên riêng.",
+      "suggestion": "Thay 'Hắn' bằng 'Anh' hoặc giữ nguyên 'Tề Hạ' để đảm bảo nhất quán ngôi kể với các đoạn trước đó."
+    },
+    "48": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu: 'viết lách cách' là cách diễn đạt sai (thường dùng 'viết lia lịa' hoặc 'viết thoăn thoắt'). Ngoài ra, 'từ mặt bàn đang xoay tròn nhặt lấy' nghe hơi cứng, nên dùng 'cầm lấy' hoặc 'chộp lấy' cho tự nhiên hơn trong bối cảnh hành động nhanh.",
+      "suggestion": "Tề Hạ thầm nghĩ, rồi đưa tay ra, chộp lấy một tờ giấy trắng từ mặt bàn đang xoay tròn, cầm bút đứng dậy bước sang một bên. Anh tìm một khoảng đất trống ngồi xuống, bắt đầu viết lia lịa."
+    },
+    "55": {
+      "issue": "Lỗi từ vựng lạc quẻ: 'thần thông' là từ mang tính thần tiên/kiếm hiệp, không phù hợp với bối cảnh hiện đại/logic puzzle. 'Người tổ chức' (host/organizer) là cách dịch an toàn và chính xác hơn cho '举办者' trong ngữ cảnh game sinh tồn.",
+      "suggestion": "“Khoan đã, khoan đã…” Tề Hạ mở to mắt, “Nếu như năng lực của ‘người tổ chức’ rộng lớn đến mức có thể tìm ra những người có trải nghiệm tương đồng từ vô số tỉnh thành, vậy ‘tỉnh’ cũng là một điểm mấu chốt sao?”"
+    },
+    "76": {
+      "issue": "Lỗi diễn đạt: 'nói dối một cách nghiêm trọng' nghe rất gượng gạo và không tự nhiên trong tiếng Việt. '天大的谎' (cái dối trá tày trời) nên dịch là 'cái dối trá tày trời' hoặc 'nói dối tày trời'.",
+      "suggestion": "Nếu câu trả lời của hắn không nằm trong hai lựa chọn đó, thì hắn đã nói dối tày trời."
+    },
+    "83": {
+      "issue": "Câu dịch 'theo anh ta xoay theo' bị lặp từ 'theo', cấu trúc lủng củng và thiếu tự nhiên trong tiếng Việt.",
+      "suggestion": "Mọi người tuy có chút không hiểu, nhưng vẫn răm rắp xoay theo anh."
+    }
+  }
+}

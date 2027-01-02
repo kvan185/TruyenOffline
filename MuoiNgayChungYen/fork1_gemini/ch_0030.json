@@ -1,0 +1,32 @@
+{
+  "id": 30,
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch 'Cảm giác ở đây lâu quá' bị thiếu chủ ngữ hoặc cấu trúc lủng củng, nghe như một mệnh đề phụ lơ lửng. Nguyên văn '总感觉在这里待的时间久了' nghĩa là 'Luôn cảm thấy rằng nếu ở đây lâu...'.",
+      "suggestion": "“Tôi cứ cảm thấy nếu ở đây lâu quá, chúng ta cũng sẽ phát điên mất thôi.”"
+    },
+    "11": {
+      "issue": "Lỗi nhảy ngôi đại từ: Tề Hạ đang dùng 'tôi' và 'cậu' (hoặc 'anh') để nói chuyện với Lâm Cầm ở các câu trước (10, 12, 13), nhưng ở đây lại dùng 'Ba người chúng tôi và cậu'. Trong ngữ cảnh, Tề Hạ đang tách mình và nhóm của mình (gồm Kiều Gia Kính, có thể có người khác) ra khỏi Lâm Cầm. Tuy nhiên, việc dùng 'cậu' cho Lâm Cầm (nữ) trong khi câu 12 Lâm Cầm xưng 'anh' với Tề Hạ (nam) là ổn, nhưng Tề Hạ gọi Lâm Cầm là 'cậu' ở câu 11 và 17, trong khi câu 20 lại gọi là 'cô'. Sự không nhất quán về cách xưng hô (cậu/cô) cho cùng một nhân vật nữ (Lâm Cầm) là lỗi lớn. Ngoài ra, 'không phải một đường' hơi cứng, nên dùng 'không cùng đường' hoặc 'không phải một phe'.",
+      "suggestion": "“Cậu tiếp cận tôi là vì điều gì? Dù suy xét thế nào, cậu cũng nên hành động cùng đội khác chứ? Ba người chúng tôi và cậu không cùng đường, càng không nên trở thành đồng hành.”"
+    },
+    "19": {
+      "issue": "Lỗi nhảy ngôi đại từ: Tề Hạ đang dùng ngôi thứ nhất 'tôi' ở các câu trước (13, 15, 17), nhưng ở đây lại dùng 'hắn' để chỉ chính mình trong câu tường thuật nội tâm/hành động. Trong văn học, khi chuyển từ đối thoại sang tường thuật, thường giữ ngôi thứ nhất hoặc dùng tên riêng, không đột ngột chuyển sang 'hắn' nếu câu trước đó vẫn đang duy trì mạch suy nghĩ của Tề Hạ dưới góc nhìn thứ ba nhưng gần gũi. Tuy nhiên, lỗi nghiêm trọng hơn là sự mâu thuẫn về giới tính/xưng hô với Lâm Cầm ở câu 20. Ở câu 19, 'hắn' dùng cho Tề Hạ là chấp nhận được trong văn phong thứ ba, nhưng cần kiểm tra tính nhất quán. Vấn đề chính là câu 20.",
+      "suggestion": "Giữ nguyên hoặc đổi 'hắn' thành 'Tề Hạ' cho rõ ràng hơn nếu cần, nhưng lỗi chính nằm ở câu 20."
+    },
+    "20": {
+      "issue": "Lỗi nhảy ngôi đại từ nghiêm trọng: Tề Hạ gọi Lâm Cầm là 'cô' ở đây ('Cứ tùy cô...'), trong khi ở câu 11, 17 Tề Hạ gọi Lâm Cầm là 'cậu'. Lâm Cầm là nữ (được xác định qua ngữ cảnh 'người phụ nữ' ở cuối câu 20). Việc dùng 'cậu' và 'cô' lẫn lộn cho cùng một nhân vật trong một đoạn ngắn là lỗi biên tập cơ bản. Ngoài ra, 'người phụ nữ cứng đầu không thể lý lẽ nổi' là diễn giải thêm, nguyên văn chỉ nói 'nói không thông' (không thuyết phục được).",
+      "suggestion": "“Cứ tùy cô…” Tề Hạ thấy không thuyết phục được người phụ nữ này, đành quay lưng tiếp tục bước đi."
+    },
+    "21": {
+      "issue": "Lỗi dịch nghĩa và giọng điệu: '骗人仔' là biệt danh/đồng từ thân mật hoặc chế giễu nhẹ nhàng kiểu Quảng Đông/Trung Hoa Nam Bộ, mang nghĩa 'thằng lừa đảo' hoặc 'kẻ nói dối' nhưng không quá ác ý như 'Cái tên lừa đảo kia'. 'Cái tên lừa đảo kia' nghe quá nặng nề và xa cách, không khớp với mối quan hệ hợp tác vừa thiết lập. Ngoài ra, 'chúng ta đã hẹn rồi' hơi cứng, nên dùng 'ta đã hẹn' hoặc 'mình đã hẹn'.",
+      "suggestion": "“Thằng lừa đảo, mình đã hẹn rồi, cậu có trí tuệ, tôi có sức mạnh, chúng ta hợp tác.”"
+    },
+    "30": {
+      "issue": "Lỗi cấu trúc câu và nghĩa: 'ôm chầm lấy những lão già dơ bẩn đầy nhiệt tình' nghe rất gượng gạo và sai ngữ cảnh. Nguyên văn '与那些肮脏的老男人热情相拥' nghĩa là 'ôm ấp/đón nhận nồng nhiệt những ông già dơ bẩn đó' (ám chỉ việc phải sống chung, phục vụ hoặc bị quấy rầy bởi họ). 'Ôm chầm lấy' gợi ý hành động chủ động của Điềm Điềm, trong khi ngữ cảnh là sự bất lực và chán ghét. 'Đầy nhiệt tình' đặt sau 'lão già dơ bẩn' làm câu văn lủng củng.",
+      "suggestion": "Giả sử cô thực sự trở về thế giới thực, quay lại cuộc sống ban đầu, thì mình sẽ lại sống những ngày tháng u ám, phải đón nhận nồng nhiệt những ông già dơ bẩn đó."
+    }
+  }
+}

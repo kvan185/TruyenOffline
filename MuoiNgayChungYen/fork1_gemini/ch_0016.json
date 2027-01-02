@@ -1,0 +1,40 @@
+{
+  "id": 16,
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi đại từ nhân xưng: Trong câu CN, Tề Hạ (齐夏) nói với Kiều Gia Kính (乔家劲). Ở câu VI, Tề Hạ dùng 'anh' ('liên quan gì đến anh?') để chỉ Kiều Gia Kính. Tuy nhiên, ở câu [11] ngay trước đó, Kiều Gia Kính gọi Tề Hạ là 'cậu'. Trong bối cảnh hai người này (thường là đối thủ hoặc quan hệ ngang hàng/khắc khẩu trong thể loại này), việc Tề Hạ gọi đối phương là 'anh' trong khi đối phương gọi mình là 'cậu' tạo ra sự bất nhất về ngôi xưng, hoặc ngược lại nếu Tề Hạ lớn tuổi hơn thì câu [11] cũng cần xem xét. Tuy nhiên, lỗi rõ nhất là sự thiếu nhất quán: Câu [11] Kiều Gia Kính dùng 'cậu' (gọi Tề Hạ), câu [12] Tề Hạ dùng 'anh' (gọi Kiều Gia Kính). Thông thường trong tiểu thuyết hiện đại, nếu một bên dùng 'cậu', bên kia cũng nên dùng 'cậu' hoặc 'mày' (nếu thù địch) hoặc 'anh' (nếu tôn trọng). Nhưng ở đây Tề Hạ đang lạnh lùng, việc dùng 'anh' nghe hơi khách sáo hoặc sai lệch so với giọng 'lạnh lùng' và sự đối đầu. Quan trọng hơn, nếu Kiều Gia Kính là người lớn tuổi hơn, Tề Hạ gọi 'anh' là đúng, nhưng Kiều Gia Kính gọi Tề Hạ là 'cậu' là đúng. Nếu Tề Hạ lớn tuổi hơn, Kiều Gia Kính gọi 'cậu' là sai (nên là 'anh'). Dựa vào tên và tính cách, thường Tề Hạ là nhân vật chính trẻ tuổi hơn hoặc ngang hàng. Lỗi chính là sự lộn xộn ngôi xưng giữa hai câu liền kề. Nếu Kiều Gia Kính gọi Tề Hạ là 'cậu', Tề Hạ nên gọi Kiều Gia Kính là 'cậu' hoặc 'mày' để giữ giọng lạnh lùng, hoặc nếu Tề Hạ gọi 'anh', thì Kiều Gia Kính phải gọi 'anh' ở câu 11. Ở câu 11, Kiều Gia Kính gọi 'cậu' (Tề Hạ). Ở câu 12, Tề Hạ gọi 'anh' (Kiều Gia Kính). Đây là sự không nhất quán về tuổi tác/xưng hô.",
+      "suggestion": "Thống nhất xưng hô. Nếu Kiều Gia Kính gọi Tề Hạ là 'cậu', Tề Hạ nên gọi Kiều Gia Kính là 'cậu' (hoặc 'mày' nếu muốn thể hiện sự coi thường/lạnh lùng hơn). Sửa 'liên quan gì đến anh?' thành 'liên quan gì đến cậu?' hoặc 'liên quan gì đến mày?'. Dựa vào giọng 'lạnh lùng', 'cậu' là an toàn nhất để giữ sự đối xứng với câu 11."
+    },
+    "33": {
+      "issue": "Lỗi dịch nghĩa từ khóa: '主办者' (chủ ban/chủ trì) bị dịch thành 'Chủ tọa'. 'Chủ tọa' thường dùng cho người chủ trì cuộc họp, không phù hợp với ngữ cảnh 'trò chơi sinh tồn' bí ẩn. Từ đúng hơn là 'Người tổ chức' hoặc 'Chủ trì'.",
+      "suggestion": "Thay 'Chủ tọa' bằng 'Người tổ chức' hoặc 'Chủ trì'."
+    },
+    "38": {
+      "issue": "Lỗi dịch nghĩa từ khóa: '士气' (tinh thần quân sĩ/tinh thần chiến đấu) bị dịch thành 'tinh thần chiến đấu'. Trong ngữ cảnh sinh tồn, 'tinh thần' hoặc 'sự đoàn kết' là phù hợp hơn, nhưng 'tinh thần chiến đấu' nghe hơi quân sự hóa quá mức. Tuy nhiên, lỗi lớn hơn là 'lung lay lòng quân' (động binh tâm). 'Lòng quân' là từ Hán Việt nặng nề, không phù hợp với bối cảnh nhóm người bình thường trong phòng bí ẩn. Nên dùng 'lung lay tinh thần mọi người' hoặc 'làm mất sĩ khí'.",
+      "suggestion": "Thay 'lung lay lòng quân' bằng 'lung lay tinh thần mọi người' hoặc 'làm mất sĩ khí'."
+    },
+    "41": {
+      "issue": "Lỗi đại từ và cấu trúc câu: 'Hắn buông tay đang nắm chặt tay Bác sĩ Triệu' gây lộn xộn về chủ ngữ (ai buông? tay nào?) và lặp từ 'tay'. Trong tiếng Việt, 'hắn' thường mang sắc thái tiêu cực hoặc xa cách, trong khi ngữ cảnh là đồng đội sinh tồn, nên dùng 'anh' hoặc 'ông' (Cảnh sát Lý) sẽ phù hợp hơn. Cụm 'nắm chặt tay' bị thừa chữ 'tay' thứ hai.",
+      "suggestion": "Cảnh sát Lý buông tay đang nắm chặt tay Bác sĩ Triệu, bước sang một bên nhặt cây giáo cá lên xem xét, rồi lại đi đến bên cạnh Hàn Nhất Mặc, nhìn vào cây giáo cắm trên vai anh, phát hiện ra hai cây giáo đều khắc những dòng chữ giống hệt nhau."
+    },
+    "47": {
+      "issue": "Lỗi diễn đạt số đo: 'rộng hai ba mươi phân' là cách nói sai ngữ pháp trong tiếng Việt (không thể ghép 'hai' và 'ba mươi' thành một số đo đơn lẻ như vậy). Ý gốc là '20-30cm'.",
+      "suggestion": "Tất cả những lỗ hổng trên tường lúc này đều đang từ từ biến mất, trong khi những lỗ trên trần nhà cũng bắt đầu thay đổi, xuất hiện nhiều lỗ hình chữ nhật dài chừng một mét, rộng hai mươi đến ba mươi phân, nhìn kỹ thì tổng cộng có chín lỗ."
+    },
+    "54": {
+      "issue": "Lỗi dịch nghĩa và từ vựng: 'nhặt tấm ván bàn lên' nghe rất gượng gạo và sai ngữ cảnh (ván bàn là vật cồng kềnh, không phải đồ nhỏ để 'nhặt'). 'Dựa vào tường đứng đi' là cấu trúc Hán Việt lộn xộn, thiếu tự nhiên. Ý gốc là dùng ván bàn làm khiên/chắn và đứng sát tường.",
+      "suggestion": "“Không còn nhiều thời gian nữa.” Cảnh sát Lý lên tiếng với mọi người: “Đã một giờ hai mươi ba phút rồi, có vẻ không lâu nữa chín lỗ trên trời sẽ phóng xuống thứ gì đó nguy hiểm. Mọi người hãy cầm tấm ván bàn lên, đứng sát vào tường đi.”"
+    },
+    "61": {
+      "issue": "Lỗi diễn đạt: 'lời nhắc ấy thật nhiều chuyện' là cách dịch gượng ép của '多此一举' (thừa thãi, nhiều chuyện không cần thiết). Cụm từ 'thật nhiều chuyện' trong tiếng Việt thường mang nghĩa tiêu cực (hay gây sự, hay xen vào), không diễn đạt đúng ý 'thừa thãi' trong ngữ cảnh phân tích logic.",
+      "suggestion": "Trong mắt Tề Hạ, lần này lời nhắc ấy thật thừa thãi."
+    },
+    "67": {
+      "issue": "Lỗi dịch nghĩa thành ngữ: '二五仔' (nhị ngũ tể) là từ lóng chỉ kẻ phản bội, kẻ hai mặt, kẻ bán chủ. Dịch thành 'đồ phản bội' là đúng nghĩa nhưng hơi nặng và thiếu sắc thái lóng của nguyên tác. Tuy nhiên, lỗi lớn hơn là 'biến thành đồ phản bội' nghe hơi cứng. Có thể giữ 'kẻ phản bội' hoặc 'kẻ hai mặt'. Nhưng xét kỹ, 'đồ phản bội' chấp nhận được. Lỗi thực sự nằm ở 'có chút không hiểu' - quá văn nói, thiếu nhịp truyện. Tuy nhiên, nếu soi kỹ '二五仔' thường ám chỉ kẻ phản bội trong nội bộ, 'đồ phản bội' là ổn. Tôi sẽ bỏ qua nếu không có lỗi nghiêm trọng hơn. Chờ đã, 'biến thành' nghe hơi lạ, thường là 'trở thành'. Nhưng lỗi chính là '二五仔' mang nghĩa 'kẻ hai mặt' hoặc 'kẻ phản bội'. Dịch 'đồ phản bội' là ổn. Tôi sẽ không ghi chú dòng này nếu không có lỗi chính tả hay cấu trúc sai rõ ràng. Tuy nhiên, 'có chút không hiểu' hơi yếu. Sửa thành 'hơi khó hiểu' hoặc 'không hiểu nổi'.",
+      "suggestion": "“Sao thế… Người thông minh nhất cũng trở thành kẻ phản bội rồi sao?” Kiều Gia Kính tỏ ra khó hiểu."
+    }
+  }
+}

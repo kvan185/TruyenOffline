@@ -1,0 +1,64 @@
+{
+  "id": 26,
+  "lines": 84,
+  "auto_qc_count": 1,
+  "flagged_count": 14,
+  "flagged": {
+    "0": {
+      "issue": "Câu dịch VI cho câu [83] có cách diễn đạt không tự nhiên: \"rất có khả năng\" không chuẩn trong tiếng Việt, nên dùng \"có khả năng cao\" hoặc \"có khả năng lớn\".",
+      "suggestion": "Nói cách khác, kẻ đã giết hắn không đi đâu xa, mà có khả năng cao đang ẩn náu trong số tám người còn lại."
+    },
+    "1": {
+      "issue": "Còn sót chữ Hán; VI contains leftover Chinese characters “毕竟”.",
+      "suggestion": "Xóa hoặc dịch sang tiếng Việt: “bởi vì”."
+    },
+    "12": {
+      "issue": "“dị tượng” là lỗi chính tả, đúng là “hiện tượng”.",
+      "suggestion": "Thay “dị tượng” bằng “hiện tượng”."
+    },
+    "13": {
+      "issue": "“vọng lại” không phù hợp ngữ cảnh, nên là “vọng”.",
+      "suggestion": "Sửa thành “vọng”."
+    },
+    "19": {
+      "issue": "Dịch sai số lượng: 原文 “上千万个人” = “hơn mười triệu người”, còn bản dịch là “hàng triệu”.",
+      "suggestion": "Thay “hàng triệu” bằng “hơn mười triệu”."
+    },
+    "27": {
+      "issue": "Sử dụng đại từ “hắn” không thống nhất với ngôi thứ ba trung tính của nhân vật Tề Hạ.",
+      "suggestion": "Dùng “anh ấy” hoặc “cậu ấy” cho đồng nhất."
+    },
+    "29": {
+      "issue": "Cụm “tự làm khó mình” không tự nhiên.",
+      "suggestion": "Thay bằng “tự làm khó bản thân”."
+    },
+    "34": {
+      "issue": "Câu “cô nhân viên nữ trong phòng trông như đã lâu không ăn uống” cú pháp lủng lẳng.",
+      "suggestion": "Sửa thành “cô nhân viên nữ trong phòng trông như đã lâu không ăn gì”."
+    },
+    "36": {
+      "issue": "“các yếu tố duy trì cơ bản” không chuẩn, nên là “các yếu tố dinh dưỡng cơ bản”.",
+      "suggestion": "Thay bằng “các yếu tố dinh dưỡng cơ bản”."
+    },
+    "39": {
+      "issue": "“động tĩnh” là cách diễn đạt không chuẩn.",
+      "suggestion": "Thay bằng “động thái”."
+    },
+    "56": {
+      "issue": "Câu \"giống như sự nghi hoặc hơn\" không tự nhiên, từ \"nghi hoặc\" không đúng nghĩa trong ngữ cảnh.",
+      "suggestion": "Thay bằng \"giống như sự nghi ngờ hơn\" hoặc \"giống như một sự bối rối\"."
+    },
+    "68": {
+      "issue": "Cụm \"một sinh mạng tươi đẹp\" không phù hợp khi mô tả một người đang chết.",
+      "suggestion": "Thay bằng \"một sinh mạng còn đang sống\" hoặc \"một sinh mạng còn đầy sức sống\"."
+    },
+    "73": {
+      "issue": "\"Trickster\" không phải là bản dịch chính xác của \"骗人仔\"; từ này mang nghĩa \"kẻ lừa dối\" hoặc \"kẻ gian\".",
+      "suggestion": "Thay bằng \"Kẻ lừa dối\" hoặc \"Kẻ gian\"."
+    },
+    "76": {
+      "issue": "Câu \"Một ý nghĩ không ngừng xoay vần trong tâm trí họ\" dùng từ \"xoay vần\" không chuẩn, nên là \"xoay vòng\".",
+      "suggestion": "Thay bằng \"Một ý nghĩ không ngừng xoay vòng trong tâm trí họ\"."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": 54,
+  "lines": 73,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "42": {
+      "issue": "Lỗi dịch nghĩa: 'cuộc chiến đấu' (battle/fight) không phù hợp với ngữ cảnh 'dấu hiệu của cuộc chiến đấu' (traces of a fight/scuffle). Trong tiếng Việt, 'dấu hiệu đánh nhau' hoặc 'dấu hiệu xô xát' tự nhiên hơn. 'Chiến đấu' mang tính quân sự hoặc game quá nặng.",
+      "suggestion": "Mặc dù sàn nhà vẫn rất bẩn thỉu, nhưng trông không có vết máu mới, càng không có dấu hiệu xô xát."
+    },
+    "43": {
+      "issue": "Lỗi từ vựng: 'mờ ám' (ambiguous/ambiguous in a romantic or shady sense) không đúng với '暧昧' trong ngữ cảnh kinh dị/bất thường. '暧昧' ở đây chỉ sự mơ hồ, khó hiểu, không rõ ràng, chứ không phải sự mập mờ tình cảm hay mờ ám về đạo đức. 'Quỷ dị' cũng hơi nặng, 'kỳ quái' hoặc 'bất thường' sát nghĩa hơn.",
+      "suggestion": "Trong nhà đốt một đống lửa nhỏ, không xa là thi thể của Hàn Nhất Mặc, khiến bầu không khí vừa mơ hồ lại vừa kỳ quái."
+    },
+    "44": {
+      "issue": "Lỗi cấu trúc câu: 'rảnh rỗi đến mức chơi bời ở đây' hơi lủng củng. '有闲情逸致' nghĩa là có thời gian rảnh rỗi, thư thái, không bận tâm. 'Chơi bời' mang nghĩa tiêu cực (gambling, partying), trong khi ngữ cảnh là họ đang ở đó một cách bình thản, không lo lắng. 'Thư thái' hoặc 'thảnh thơi' phù hợp hơn.",
+      "suggestion": "Tề Hạ quay đầu nhìn hai người đang lộ vẻ gian dối, chậm rãi lên tiếng hỏi: “Các cậu không phải cùng một đội sao? Hai người kia trời tối vẫn chưa về, các cậu không những không lo lắng, mà còn thảnh thơi ở đây?”"
+    },
+    "48": {
+      "issue": "Lỗi dịch nghĩa: 'tự nói với mình' (talking to oneself) không chính xác. '喃喃自语' là lẩm bẩm, nói nhỏ một mình, thường là vô thức hoặc do sợ hãi, không nhất thiết là 'tự nói với mình' (self-talk). 'Lẩm bẩm' là đủ.",
+      "suggestion": "Trong phòng, cô nhân viên nữ ngồi xổm ở góc tường, mặt quay vào tường, miệng lẩm bẩm điều gì đó."
+    },
+    "54": {
+      "issue": "Lỗi từ vựng: 'con điếm' (whore) quá thô tục và mang tính miệt thị giới tính, trong khi '妓女' (prostitute) trong ngữ cảnh này là cách gọi thẳng thừng nhưng chưa đến mức chửi rủa như 'con điếm'. 'Gái mại dâm' hoặc 'gái bán dâm' trung tính hơn, hoặc giữ 'con điếm' nếu muốn giữ giọng điệu thô của nhân vật, nhưng 'tên lưu manh' (thug) và 'con điếm' (whore) tạo cảm giác không cân xứng về mức độ thô tục. Tuy nhiên, lỗi chính là 'dính vài vệt máu trên người Tề Hạ' - câu gốc là '打量了一下齐夏那更加脏乱、沾着几丝血迹的衣服' (liếc nhìn bộ quần áo của Tề Hạ, vốn đã bẩn thỉu hơn, dính vài vệt máu). Bản dịch 'bộ quần áo ngày càng nhếch nhác' là đúng, nhưng 'dính vài vệt máu trên người Tề Hạ' hơi thừa 'trên người'.",
+      "suggestion": "“Mượn ‘Đạo’?” Bác sĩ Triệu hơi trầm ngâm, rồi liếc nhìn bộ quần áo nhếch nhác, dính vài vệt máu của Tề Hạ, “Cái ‘Đạo’ của chính các người đâu? Tên lưu manh và con điếm kia đâu?”"
+    },
+    "57": {
+      "issue": "Lỗi dịch nghĩa: 'Lập cái bia đá gì mà…' không truyền tải được '立什么牌坊'. '牌坊' (paifang) là tấm bia tưởng niệm hoặc biểu tượng danh dự, trong ngữ cảnh này là 'đeo mặt nạ', 'làm bộ', 'giữ thể diện'. 'Lập bia đá' nghe như xây dựng vật lý. 'Đeo mặt nạ' hoặc 'giữ thể diện' phù hợp hơn.",
+      "suggestion": "“Đeo mặt nạ gì mà… ” Tiêu Nhiễm kéo chặt áo khoác, cũng bước lên, “Hai người đó chẳng lẽ tham gia trò chơi rồi chết rồi sao?”"
+    },
+    "66": {
+      "issue": "Lỗi dịch nghĩa: 'chuyện tìm chết' (seeking death) không đúng. '送死' nghĩa là 'tự tìm cái chết', 'tự sát', 'đi tìm cái chết'. 'Tìm chết' nghe như đang tìm kiếm cái chết một cách chủ động nhưng thiếu sắc thái 'tự hủy hoại'. 'Tự tìm cái chết' hoặc 'tự sát' rõ nghĩa hơn.",
+      "suggestion": "“Chuyện này…” Bác sĩ Triệu nhíu mày, cười gượng vài tiếng, “Ban đầu Tiêu Nhiễm không cho phép họ mang ‘Đạo’ ra ngoài, nhưng Cảnh sát Lý nhất quyết muốn đi xem… Quan điểm của họ khác nhau, nên đã cãi nhau, chúng tôi cũng không tiện can thiệp, đành để họ tự quyết. Rốt cuộc, chuyện tự tìm cái chết như vậy, ai muốn đi cùng…”"
+    },
+    "68": {
+      "issue": "Lỗi đại từ: 'hắn' (he/him, often used for villains or third person in narration) không phù hợp với Tề Hạ, nhân vật chính. Nên dùng 'anh' hoặc 'ông' tùy ngữ cảnh, nhưng trong tiểu thuyết hiện đại, 'anh' hoặc 'Tề Hạ' là phổ biến. 'Hắn' tạo cảm giác xa cách và tiêu cực không cần thiết.",
+      "suggestion": "Nghe xong, Tề Hạ lập tức mở to mắt, túm lấy cổ áo Bác sĩ Triệu, dùng sức rất lớn."
+    },
+    "71": {
+      "issue": "Còn sót chữ Hán; Lỗi dịch nghĩa: 'giơ chân quật' (swing leg to strike) không đúng với '伸脚一绊' (extend leg to trip). 'Quật' là đánh, 'bẻ' hoặc 'vấp' là đúng. 'Giơ chân bẻ' hoặc 'duỗi chân bẻ' phù hợp hơn.",
+      "suggestion": "Tề Hạ né sang một bên, đồng thời duỗi chân bẻ, Tiêu Nhiễm lập tức ngã sấp xuống, ăn một cú “chó ăn屎” thật sự trên nền đất đầy ô uế."
+    },
+    "72": {
+      "issue": "Lỗi dịch nghĩa: 'chia rẽ nhau' (split apart) không đúng với '分道扬镳'. '分道扬镳' nghĩa là 'đi đường riêng', 'tách ra', 'không còn cùng đường'. 'Chia rẽ' nghe như mâu thuẫn nội bộ, trong khi ngữ cảnh là họ đã tách ra khỏi nhóm. 'Tách ra' hoặc 'đi đường riêng' phù hợp hơn.",
+      "suggestion": "Tề Hạ hít một hơi thật sâu, nhìn chằm chằm vào Bác sĩ Triệu, giọng đầy sát khí: “Tôi nể mặt Cảnh sát Lý mà đối xử lịch sự với các người, vậy mà các người mẹ gì mà lại tách ra?!”"
+    }
+  }
+}

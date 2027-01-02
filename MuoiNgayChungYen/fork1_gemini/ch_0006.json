@@ -1,0 +1,48 @@
+{
+  "id": 6,
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "2": {
+      "issue": "Sai nghĩa thuật ngữ nghề nghiệp: '刑警' (Cảnh sát hình sự) bị dịch thành 'thám tử hình sự'. Trong bối cảnh hiện đại Trung Quốc, đây là lực lượng công an, không phải thám tử tư hay thám tử theo nghĩa tiểu thuyết trinh thám phương Tây.",
+      "suggestion": "Thay 'thám tử hình sự' bằng 'cảnh sát hình sự'."
+    },
+    "7": {
+      "issue": "Cấu trúc câu lộn xộn, thiếu từ nối: 'Rốt cuộc' ở đầu câu không phù hợp ngữ cảnh (dùng để kết luận), và cụm 'vẫn nằm sấp một xác chết' thiếu chủ ngữ rõ ràng hoặc cấu trúc bị đảo lộn gây khó hiểu.",
+      "suggestion": "Thay bằng: 'Bên cạnh hắn vẫn nằm sấp một xác chết vỡ nát đầu sọ, khiến người ta không thể nào tĩnh tâm được.'"
+    },
+    "17": {
+      "issue": "Sai nghĩa từ vựng: '戛然而止' (giã nhi nhi chỉ) nghĩa là dừng lại đột ngột, bất ngờ (như tiếng đàn đứt phựt). Từ 'dứt khoát' mang nghĩa quyết đoán, dứt khoát, không diễn tả được sự đột ngột của việc dừng lời.",
+      "suggestion": "Thay 'dứt khoát' bằng 'dừng lại đột ngột' hoặc 'chấm dứt đột ngột'."
+    },
+    "24": {
+      "issue": "Lọt từ ngoại lai/kiểu dịch máy: 'trông cô ta rất logic' là cách nói không tự nhiên trong tiếng Việt văn học. 'Logic' là danh từ, không dùng làm tính từ trực tiếp sau 'rất' trong ngữ cảnh này.",
+      "suggestion": "Thay 'rất logic' bằng 'rất mạch lạc' hoặc 'rất rành mạch'."
+    },
+    "32": {
+      "issue": "Sai thuật ngữ pháp lý: 'Bị đơn' là người bị kiện trong vụ án dân sự. Trong ngữ cảnh 'bị lừa tiền', người này là 'nạn nhân' hoặc 'khách hàng' của luật sư, không phải bị đơn (trừ khi luật sư đang bào chữa cho người bị lừa kiện ngược lại, nhưng ngữ cảnh 'bị lừa' thường chỉ nạn nhân). Hơn nữa, 'hồ sơ xét xử' nên là 'hồ sơ vụ án' hoặc 'hồ sơ khởi kiện'.",
+      "suggestion": "Thay 'Bị đơn của tôi' bằng 'Nạn nhân của tôi' hoặc 'Khách hàng của tôi'. Thay 'hồ sơ xét xử' bằng 'hồ sơ vụ án'."
+    },
+    "35": {
+      "issue": "Sai tên địa danh do dịch máy/âm Hán Việt sai: '杜甫草堂' (Đỗ Phủ Thảo Đường) bị dịch thành 'Thác Lư Thác Đường' (lỗi nghiêm trọng, không tồn tại địa danh này). '武侯祠' (Vũ Hầu Từ) là đúng, nhưng 'Thanh Dương' (青羊) nên giữ nguyên âm Hán Việt chuẩn là 'Thanh Dương' (đường Thanh Dương ở Thành Đô).",
+      "suggestion": "Thay 'Thác Lư Thác Đường' bằng 'Đỗ Phủ Thảo Đường'. Giữ 'đại lộ Thanh Dương'."
+    },
+    "55": {
+      "issue": "Sai đại từ ngôi: 'hắn' mang sắc thái xa cách, thường dùng cho đối tượng bị nghi ngờ hoặc kẻ thù, không phù hợp khi mô tả hành động quan sát của tập thể đối với một người đang ngồi trong nhóm (Cảnh sát Lý). Trong ngữ cảnh này, 'anh ấy' hoặc 'ông ấy' tự nhiên và đúng chuẩn hơn.",
+      "suggestion": "Lúc này, mọi người nhìn chằm chằm vào Cảnh sát Lý, phát hiện ở cổ anh ấy quả thực có một vệt đỏ."
+    },
+    "59": {
+      "issue": "Sai đại từ ngôi: 'Hắn' dùng để chỉ Lý Thượng Vũ (người đang kể chuyện, thành viên trong nhóm) là không phù hợp về mặt sắc thái ngôn ngữ trong văn học hiện đại tiếng Việt, tạo cảm giác thù địch hoặc xa lạ không cần thiết. Nên dùng 'anh ấy' hoặc 'ông ấy'.",
+      "suggestion": "Anh ấy kể lại một tình huống hoàn toàn khác, trước đó, tất cả Người Tham Gia đều bị thương và bất tỉnh do tai nạn."
+    },
+    "60": {
+      "issue": "Sai đại từ ngôi: Tương tự dòng 59, 'hắn' không phù hợp để chỉ Lý Thượng Vũ trong ngữ cảnh này.",
+      "suggestion": "Chỉ có anh ấy là bị người khác tấn công rồi mới đến được nơi này."
+    },
+    "61": {
+      "issue": "Sai đại từ ngôi: 'hắn' dùng để chỉ Lý Thượng Vũ là không phù hợp. Ngoài ra, câu văn hơi dài dòng.",
+      "suggestion": "Nếu nhất quyết phải chọn ra kẻ đáng nghi nhất trong số mọi người, thì chẳng phải chính là anh ấy sao?"
+    }
+  }
+}

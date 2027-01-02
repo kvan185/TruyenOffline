@@ -1,0 +1,36 @@
+{
+  "id": 53,
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Câu 'Đúng ra đã xảy ra chuyện gì?' dịch sai nghĩa. '到底' ở đây mang nghĩa nhấn mạnh 'đáy' hay 'thực sự', không phải 'đúng ra' (vốn mang nghĩa 'về nguyên tắc' hoặc 'thực tế là').",
+      "suggestion": "Thay 'Đúng ra đã xảy ra chuyện gì?' bằng 'Đáy đã xảy ra chuyện gì?' hoặc 'Thực sự đã xảy ra chuyện gì?'"
+    },
+    "6": {
+      "issue": "Biểu đạt 'con giun muốn chui ra' (虫子想要破体而出) là ẩn dụ trong tiếng Trung chỉ cảm giác đau đầu dữ dội, khó chịu trong đầu. Dịch sát nghĩa đen thành 'con giun' khiến câu văn trở nên kỳ dị, thiếu tự nhiên trong tiếng Việt.",
+      "suggestion": "Thay 'trong đầu anh dường như có một con giun muốn chui ra' bằng 'trong đầu anh như có ngàn vạn con kiến bò' hoặc đơn giản hóa thành 'đầu óc anh quay cuồng, đau nhức như muốn nổ tung'."
+    },
+    "17": {
+      "issue": "Từ 'Rốt cuộc' (毕竟) trong ngữ cảnh này mang nghĩa 'dù sao' hoặc 'cuối cùng', dùng để dẫn dắt lý do. Dịch thành 'Rốt cuộc cô vừa rồi...' nghe hơi lủng củng và không khớp với nhịp câu tiếp theo.",
+      "suggestion": "Thay 'Rốt cuộc cô vừa rồi dường như đang sợ tôi giết cô' bằng 'Dù sao cô vừa rồi dường như đang sợ tôi giết cô'."
+    },
+    "29": {
+      "issue": "Câu 'Ý cô là...' (也就是说) là lời Tề Hạ (người nói) tự tổng kết lại suy luận của chính mình dựa trên lời Lâm Cầm, không phải là lời hỏi lại ý của Lâm Cầm. Dịch thành 'Ý cô là' làm sai chủ thể phát ngôn và logic hội thoại.",
+      "suggestion": "Thay 'Ý cô là' bằng 'Vậy là' hoặc 'Nói cách khác'."
+    },
+    "43": {
+      "issue": "Câu hỏi 'Đúng rốt cuộc là chuyện gì?' bị thừa từ 'Đúng', gây cứng và sai ngữ pháp so với bản gốc '到底是什么事？' (Rốt cuộc là chuyện gì?).",
+      "suggestion": "Rốt cuộc là chuyện gì?"
+    },
+    "45": {
+      "issue": "Dịch '语重心长' (ngữ trọng tâm trường - lời lẽ nặng tình, sâu sắc) thành 'đầy tâm huyết' là sai nghĩa. 'Tâm huyết' thường dùng cho công sức bỏ ra, không dùng cho lời khuyên. Ngoài ra, 'khuyên nhủ' nghe hơi giáo huấn, không hợp với bối cảnh cảnh báo nguy hiểm.",
+      "suggestion": "rồi trầm giọng khuyên nhủ:"
+    },
+    "52": {
+      "issue": "Dịch '死的不明不白' (chết không rõ ràng, không minh bạch) thành 'chết trong bí ẩn' nghe như thể cái chết là một bí mật cần giải mã, trong khi ý gốc là cái chết vô nghĩa, không có lý do rõ ràng hoặc bị che giấu.",
+      "suggestion": "chết một cách mờ ám."
+    }
+  }
+}

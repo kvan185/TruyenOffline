@@ -1,0 +1,72 @@
+{
+  "id": 43,
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "3": {
+      "issue": "Câu 'Đòn tấn công của nó chắc đã tới mức dừng lại' dịch cứng, lậm cấu trúc Hán (tương đương 'tới mức dừng lại' là cách nói gượng ép cho 'dừng lại ở đây').",
+      "suggestion": "“Gần xong rồi…” Tề Hạ nói, “Nó chắc đã hết sức tấn công rồi.”"
+    },
+    "11": {
+      "issue": "Từ 'cơ quan' trong [13] và 'xác' trong [11] cần kiểm tra ngữ cảnh. Tuy nhiên, lỗi chính ở [11]: 'bù chích' là âm Hán Việt thô cho 'phù chi' (噗嗤), nên dùng từ onomatopoeia thuần Việt hoặc mô tả âm thanh tự nhiên hơn sẽ mượt hơn, nhưng lỗi lớn nhất là [13].",
+      "suggestion": "Giữ nguyên hoặc đổi 'bù chích' thành 'phụt' hoặc mô tả âm thanh xé toạc. (Lưu ý: Lỗi chính nằm ở id 13)."
+    },
+    "13": {
+      "issue": "Từ 'cơ quan' (organs) trong ngữ cảnh ăn thịt người nghe rất y học/kỹ thuật, thiếu tính văn học và gây khó chịu không cần thiết. 'Bát chích bát chích' là âm Hán Việt thô cho 'ba chi ba chi' (吧唧吧唧), nên dùng từ mô tả âm thanh nhai nhồm nhoàm hoặc 'nhồm nhoàm' cho tự nhiên.",
+      "suggestion": "Tiếp theo, gấu đen dùng mũi húc húc, bắt đầu dùng lưỡi gắp những phần thịt ưng ý, không lâu sau tiếng nhai nhồm nhoàm vang lên, như đang ăn ngon lành."
+    },
+    "20": {
+      "issue": "Câu 'chuẩn bị dám liều cuối' sai ngữ pháp, thiếu từ 'một' hoặc cấu trúc 'liều mạng'. 'Dám liều cuối' không phải cách nói tự nhiên trong tiếng Việt.",
+      "suggestion": "Nó dường như cũng biết thời gian sắp hết, chuẩn bị liều mạng một lần cuối."
+    },
+    "26": {
+      "issue": "Từ 'Chút nữa' dịch sai nghĩa cho '下一秒' (giây tiếp theo/không gian thời gian rất ngắn). 'Chút nữa' ám chỉ tương lai xa hơn một chút, còn 'giây tiếp theo' là tức thì. Ngoài ra, 'đưa đầu lại gần' hơi yếu so với '探了过来' (thò/đưa đầu qua).",
+      "suggestion": "Giây tiếp theo, con gấu đen đặt hai bàn chân trước lên mép tấm sắt, thò đầu qua. Nó há miệng, kẽ răng còn vương vãi vụn thịt người."
+    },
+    "30": {
+      "issue": "Từ 'tấm bàn' (table) trong [30] và [34] là lỗi dịch thuật nghiêm trọng. Trong [22] và [24] đã dịch là 'tấm sắt' (iron plate/shield), nhưng ở đây lại thành 'tấm bàn'. Đây là sự không nhất quán về đối tượng vật lý. '桌板' (trạch bản) có thể là tấm ván gỗ hoặc tấm chắn, nhưng trong ngữ cảnh 'iron plate' (铁板) ở các dòng trước, nó phải là tấm chắn sắt/ván chắn, không phải bàn ăn. Hơn nữa, 'cố gắng ép mình thành miếng thịt' dịch '企图把自己压成肉饼' hơi thô, nên dùng 'ép bẹp' hoặc 'dập nát'.",
+      "suggestion": "Kiều Gia Kính cắn chặt răng, đẩy mạnh tấm chắn, anh rõ ràng cảm nhận được hàng trăm kilogram sức nặng đang đẩy về phía trước, định ép anh bẹp dí."
+    },
+    "34": {
+      "issue": "Lặp lại lỗi 'tấm bàn' từ dòng 30. Cần thống nhất là 'tấm chắn' hoặc 'tấm sắt'. 'Kéo lật ngay trên đất' hơi thừa, 'lật ngửa' hoặc 'lật đổ' là đủ.",
+      "suggestion": "Kiều Gia Kính và Tề Hạ vốn đang chống tấm chắn, đẩy ra ngoài, nhưng không ngờ gấu đen cũng kéo ra, khiến tấm chắn bị lật đổ xuống đất."
+    },
+    "41": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu cứng. '打滚' là lăn lộn/đập đất, không phải 'lăn tròn' (như quả bóng). 'Thở dở hơi' là cách diễn đạt sai ngữ cảnh (thường dùng cho người mất trí hoặc nói nhảm), ý gốc là khó thở/khó thở gấp.",
+      "suggestion": "Tề Hạ ngã lăn ra đất, liên tục lăn lộn, cảm thấy như vừa va vào ngực, một lúc khó thở."
+    },
+    "45": {
+      "issue": "Lỗi thuật ngữ võ thuật/cấu trúc. 'Đòn đầu gối đứng yên' là dịch sát nghĩa 'nguyên địa đỉnh khủy' nhưng nghe rất gượng gạo và không tự nhiên trong tiếng Việt. 'Từ bên hông' dịch 'từ bên cạnh' (side) nhưng trong ngữ cảnh tấn công, 'từ bên sườn' hoặc 'từ phía bên' sẽ chính xác hơn về vị trí tiếp cận.",
+      "suggestion": "Kiều Gia Kính cắn răng, dậm chân, chạy đà hai bước rồi bật nhảy lên, tung một cú gối từ bên sườn, trúng ngay vào mặt gấu đen."
+    },
+    "46": {
+      "issue": "Lỗi sai từ vựng nghiêm trọng. '前爪' là 'bàn chân trước' (của thú), không phải 'bàn tay trước'. Gấu không có tay.",
+      "suggestion": "Gấu đen rên rỉ một tiếng, lập tức nhắm mắt lại, vung bàn chân trước, đập vào bụng Kiều Gia Kính."
+    },
+    "49": {
+      "issue": "Lỗi dịch nghĩa từ '丢' (diu). Trong ngữ cảnh '丢……' sau khi bị đánh đau, đây là tiếng kêu đau đớn hoặc tiếng chửi thề bực bội (tương đương 'đau chết đi' hoặc 'chết tiệt'), không phải 'thả' (release). 'Khờ khè' cũng không chuẩn cho '咳咳' (ho khan).",
+      "suggestion": "“Khụ khụ… chết tiệt…” Kiều Gia Kính cảm thấy xương sườn mình như bị gãy."
+    },
+    "50": {
+      "issue": "Lỗi đại từ và cấu trúc câu. 'Sao, chúng ta phải làm sao…?' là câu hỏi lặp từ và thiếu tự nhiên. 'Mắt kính nhỏ' nên dùng 'cậu' hoặc 'anh' cho mượt, tránh lặp lại tên gọi như danh xưng cứng nhắc nếu đã giới thiệu trước đó, nhưng ở đây giữ tên riêng cũng được, tuy nhiên câu nói cần tự nhiên hơn.",
+      "suggestion": "“Làm sao bây giờ…?” Mắt kính nhỏ lo lắng nói, “Chúng ta phải cứu họ…”"
+    },
+    "52": {
+      "issue": "Lỗi diễn đạt 'dính lửa'. 'Tự mình dính lửa' là dịch sát nghĩa 'dẫn hỏa thượng thân' nhưng nghe rất lạ. Nên dùng thành ngữ hoặc cách nói tự nhiên hơn như 'gây họa cho mình' hoặc 'tự chuốc họa vào thân'.",
+      "suggestion": "“Đừng có ngốc nghếch!” người đàn ông trung niên đáp, “Mắt kính nhỏ, anh muốn tự chuốc họa vào thân à?! Giờ con gấu đen chỉ cần ăn hai người, chúng ta đã an toàn! Thời gian sắp hết!”"
+    },
+    "55": {
+      "issue": "Lỗi dịch nghĩa '铁板'. Trong bối cảnh game/thử thách, '铁板' thường là 'tấm sắt' hoặc 'bề mặt kim loại', nhưng 'đứng trước tấm sắt' nghe rất vô nghĩa nếu không có ngữ cảnh cụ thể về vật cản. Tuy nhiên, lỗi lớn hơn là 'cố gắng đối phó' (周旋) nên dịch là 'giao đấu' hoặc 'lách tránh' để thể hiện sự linh hoạt, 'đối phó' hơi bị động. Nhưng quan trọng nhất là 'tấm sắt' có thể là 'sàn sắt' hoặc 'bức tường sắt'. Nếu là sàn, 'đứng trên sàn sắt'. Nếu là vật cản, 'đứng trước tấm chắn sắt'. Giả sử là sàn/bề mặt kim loại.",
+      "suggestion": "Người đàn ông này vừa mới đứng trên tấm sàn sắt, cố gắng lách tránh con gấu đen; bất kể mục đích cuối cùng của anh là gì, nhưng anh thực sự đã cứu mạng cho mọi người."
+    },
+    "60": {
+      "issue": "Lỗi sai đại từ và ngữ pháp. 'Hắn tới đuổi tôi đi' là sai. 'Hắn' là ngôi thứ 3, nhưng người nói đang nói với gấu (ngôi thứ 2 'mày/ông'). '熊瞎子' là biệt danh chửi gấu (gấu mù), dịch 'Đồ gấu mù mắt' được. Câu chửi cần đúng ngôi.",
+      "suggestion": "“Đồ gấu mù…” Mắt kính nhỏ không bận tâm người đàn ông trung niên, mà lẩm bẩm chửi bới vào con gấu, “Nếu có gan, thì tới đuổi tôi đi…”"
+    },
+    "63": {
+      "issue": "Lỗi cấu trúc câu dài và lộn xộn. 'Bị một sinh vật khổng lồ... truy đuổi sẽ kinh hoàng đến vậy' là câu bị động dài dòng. 'Phát ra mùi hôi thối nhẹ' dịch '隐隐的恶臭' (mùi hôi thối mơ hồ/âm ỉ) nhưng 'nhẹ' không đúng, nên là 'mùi hôi thối thoang thoảng' hoặc 'mùi hôi thối âm ỉ'.",
+      "suggestion": "Nhưng anh chưa bao giờ nghĩ rằng việc bị một sinh vật khổng lồ, tràn đầy sát khí truy đuổi lại kinh hoàng đến vậy; phía sau anh liên tục thổi gió nóng, kèm theo mùi hôi thối âm ỉ, dù đã cố giữ bình tĩnh, nhưng đôi chân anh vẫn run rẩy, mỗi chạy hai bước lại ngã một lần."
+    }
+  }
+}

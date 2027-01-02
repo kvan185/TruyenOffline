@@ -1,0 +1,28 @@
+{
+  "id": 34,
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Lọt tiếng Anh 'Terminator' trong lời thoại, không nhất quán với việc dịch tên phim ở các dòng khác (dòng 22, 23, 28 đều giữ nguyên hoặc cần xử lý thống nhất, nhưng ở đây CN là 终结者, VI dùng tiếng Anh gây lạc quẻ trong bối cảnh truyện tiếng Việt).",
+      "suggestion": "Thay 'Terminator' bằng 'Đội Quân Bất Tử' hoặc 'Người Kết Thúc' (tên phim phổ biến) hoặc giữ nguyên 'Kết Thúc' nếu muốn sát nghĩa, nhưng tránh dùng tiếng Anh thô."
+    },
+    "22": {
+      "issue": "Lọt tiếng Anh 'Terminator' trong lời thoại, cần dịch sang tiếng Việt để đảm bảo tính thuần túy của bản dịch.",
+      "suggestion": "Thay 'Terminator' bằng 'Đội Quân Bất Tử' hoặc 'Người Kết Thúc'."
+    },
+    "23": {
+      "issue": "Lọt tiếng Anh 'Terminator' trong lời thoại.",
+      "suggestion": "Thay 'Terminator' bằng 'Đội Quân Bất Tử' hoặc 'Người Kết Thúc'."
+    },
+    "28": {
+      "issue": "Lọt tiếng Anh 'Terminator' và 'Schwarzenegger' trong lời thoại. Tên riêng người thật có thể giữ, nhưng tên phim nên dịch.",
+      "suggestion": "Thay 'Terminator' bằng 'Đội Quân Bất Tử' hoặc 'Người Kết Thúc'. Giữ 'Schwarzenegger' hoặc viết 'Arnold Schwarzenegger'."
+    },
+    "46": {
+      "issue": "Sai đại từ ngôi: 'Hắn' dùng để chỉ Tề Hạ (nhân vật chính/người nói) trong văn cảnh này là sai. Trong các dòng trước (43, 44, 45), Tề Hạ luôn được gọi là 'Tề Hạ' hoặc tự xưng 'ta'. Việc đột ngột chuyển sang 'Hắn' (thường mang nghĩa xa cách, tiêu cực hoặc dùng cho kẻ địch/người thứ ba) làm mất sự nhất quán về giọng văn và cách xưng hô của người kể chuyện.",
+      "suggestion": "Thay 'Hắn' bằng 'Tề Hạ' hoặc 'Anh ta' (tùy ngữ cảnh thân mật, nhưng 'Tề Hạ' là an toàn nhất để giữ tính khách quan của người kể chuyện)."
+    }
+  }
+}

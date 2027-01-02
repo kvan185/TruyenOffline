@@ -1,0 +1,68 @@
+{
+  "id": 25,
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi đại từ nhân xưng: Nhân vật Chương Thần Trạch (章晨泽) trong văn bản gốc và ngữ cảnh là nam giới (được nhắc đến ở dòng 14 là 'man'/'đàn ông'), nhưng bản dịch dùng 'chỉ biết' (thường dùng cho nữ hoặc trung tính yếu) và đặc biệt là dòng 13 dùng 'cô nhân viên' để chỉ nhân vật nữ khác, nhưng ở đây cần nhất quán. Tuy nhiên, lỗi rõ nhất là ở dòng 1: 'chỉ biết' không sai ngữ pháp nhưng hơi thiếu tự nhiên cho nam giới mạnh mẽ, tuy nhiên lỗi nghiêm trọng hơn là ở dòng 13: 'cô nhân viên bán hàng' dùng để chỉ nữ nhân viên, nhưng dòng 13 nói về 'người phụ nữ này' (nữ nhân viên) thì đúng. Quay lại dòng 1: 'chỉ biết bất giác lùi về phía sau' - chấp nhận được. \n\nKiểm tra kỹ hơn: Dòng 13: 'trên đùi và vùng kín của cô nhân viên bán hàng' - Đúng, nhân vật là nữ. \nDòng 1: 'Chương Thần Trạch... chỉ biết bất giác lùi về phía sau' - Chấp nhận. \n\nLỗi thực sự ở dòng 29: 'Hắn cũng do dự'. Nhân vật là Cảnh sát Lý (李警官). Trong văn học hiện đại tiếng Việt, dùng 'Hắn' cho nam giới thường mang sắc thái tiêu cực hoặc xa cách, trong khi các dòng khác dùng 'anh ấy' (dòng 39) hoặc 'chúng ta'. Dòng 29 dùng 'Hắn' tạo cảm giác lạc quẻ so với giọng văn chung. \n\nLỗi rõ ràng nhất: Dòng 35. 'tham gia những trò ‘trò chơi’ đó'. Lặp từ 'trò'. CN: 参加那些「游戏」. VI: tham gia những trò 'trò chơi'. Nên sửa thành 'tham gia những 'trò chơi' đó' hoặc 'tham gia các trò chơi đó'.",
+      "suggestion": "Sửa dòng 35: 'tham gia những trò ‘trò chơi’ đó' -> 'tham gia những ‘trò chơi’ đó' hoặc 'tham gia các trò chơi đó'.\nSửa dòng 29: 'Hắn cũng do dự' -> 'Anh ấy cũng do dự' (để nhất quán với giọng văn và tránh sắc thái tiêu cực không cần thiết)."
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "29": {
+      "issue": "Đại từ 'Hắn' dùng cho Cảnh sát Lý mang sắc thái tiêu cực/xa cách, không phù hợp với ngữ cảnh đồng đội và các dòng khác dùng 'anh ấy' (dòng 39).",
+      "suggestion": "Sửa 'Hắn' thành 'Anh ấy'."
+    },
+    "35": {
+      "issue": "Lặp từ: 'những trò ‘trò chơi’ đó'. Từ 'trò' bị lặp lại gây lộn xộn cấu trúc câu.",
+      "suggestion": "Sửa thành: 'tham gia những ‘trò chơi’ đó' hoặc 'tham gia các trò chơi đó'."
+    },
+    "41": {
+      "issue": "Câu 'ba người các người' lặp từ 'người' gây lộn xộn và cứng nhắc. Ngoài ra, 'không muốn sống sao?' dịch '不要命了吗' hơi nhẹ, thiếu sắc thái mắng mỏ gay gắt của bản gốc.",
+      "suggestion": "Các người không muốn sống nữa sao? ... Một bệnh nhân, một cô gái yếu ớt, thêm một bác sĩ, ba người định sống ở đây sao?"
+    },
+    "43": {
+      "issue": "Cụm 'Biết rằng nếu có... ở lại, mọi chuyện sẽ an toàn hơn nhiều' bị thừa từ 'mọi chuyện' và cấu trúc câu hơi dài dòng so với bản gốc '自然会更加安全' (tự nhiên sẽ an toàn hơn).",
+      "suggestion": "Bác sĩ Triệu cùng hai người kia quay đầu nhìn hắn, biết rằng nếu có Cảnh sát Lý với thân hình vạm vỡ ở lại, sẽ an toàn hơn nhiều."
+    },
+    "44": {
+      "issue": "Cụm 'đừng nói đến những con thú mang mặt nạ' dịch '不必说那些动物面具' chưa sát nghĩa. Bản gốc ý là 'chưa cần nói đến chuyện những chiếc mặt nạ động vật (đó là mối đe dọa)', còn bản dịch nghe như đang liệt kê vật thể. Hơn nữa, 'phát điên lên' dịch '发起疯来' có thể dùng 'phát cuồng' hoặc 'tỉnh mộng' tùy ngữ cảnh, nhưng 'phát điên' chấp nhận được. Lỗi chính là ở vế đầu.",
+      "suggestion": "Cảnh sát Lý gật đầu với Bác sĩ Triệu, nói: \"Gã du côn này nói đúng, ba người các người ở đây một mình quá nguy hiểm, chưa cần nói đến những chiếc mặt nạ động vật, chỉ cần người phụ nữ bên trong phát điên lên, các người cũng không đối phó nổi.\""
+    },
+    "55": {
+      "issue": "Cụm 'vén lọn tóc mai trước trán ra sau tai' hơi thừa chữ 'trước trán' vì 'tóc mai' vốn đã ở trước trán. Cụm 'phẳng lặng' dịch '语气平淡' có thể dùng 'bình thản' hoặc 'lặng lẽ' cho tự nhiên hơn trong văn học.",
+      "suggestion": "Giọng Điềm Điềm bình thản, cô vén lọn tóc mai ra sau tai, rồi nói tiếp, \"'Trận doanh' của chúng ta đã được định sẵn từ đầu rồi, đúng không?\""
+    },
+    "62": {
+      "issue": "Cụm 'mơ hồ cảm nhận được' dịch '隐隐的感觉到' hơi bị động và thiếu sắc thái. 'Mơ hồ' thường dùng cho cảm giác không rõ ràng, nhưng '隐隐' ở đây mang nghĩa 'lờ mờ', 'nhẹ nhàng'. 'Có chút vấn đề' dịch '有点问题' hơi thô, nên dùng 'có gì đó bất thường' hoặc 'có vấn đề' cho đúng ngữ cảnh trinh thám.",
+      "suggestion": "Tề Hạ lờ mờ cảm nhận được cô gái này có gì đó bất thường, nhưng lại không nói rõ được chỗ nào kỳ quặc."
+    },
+    "63": {
+      "issue": "Cụm 'Cậu không cùng loại với chúng tôi' dịch '你和我们不是同类人' hơi cứng. 'Cùng loại' nghe như phân loại sinh học. Nên dùng 'không phải người một nhà' hoặc 'không cùng phe' cho sát nghĩa '同类' trong ngữ cảnh đấu trí.",
+      "suggestion": "\"Cậu cũng đến à?\" Điềm Điềm nhìn cô gái đầy nghi hoặc, \"Cậu không phải người một nhà với chúng tôi, nếu đi theo bọn họ thì có lẽ...\""
+    },
+    "64": {
+      "issue": "Cụm 'bịt mũi miệng' dịch '捂着口鼻' hơi lạ, thường dùng 'bịt miệng' hoặc 'che miệng'. 'Mỉm cười' dịch '笑了笑' là đúng. 'Hiểu bản tính con người' dịch '我了解人性' có thể dùng 'Tôi am hiểu tâm lý con người' cho tự nhiên hơn.",
+      "suggestion": "\"Nhưng tôi rất hữu dụng.\" Lâm Cầm bịt miệng, mỉm cười với Điềm Điềm, cắt ngang lời cô, \"Tôi am hiểu tâm lý con người, biết đâu có thể giúp được gì đó.\""
+    },
+    "65": {
+      "issue": "Cụm 'hai mỹ nữ' dịch '两个靓女' hơi sáo mòn và mang tính khen ngợi quá mức, trong khi '靓女' ở đây mang tính trêu đùa, thân mật. 'Tên lừa đảo kia' dịch '骗人仔' là đúng. 'Nhàm chán' dịch '无聊' là đúng.",
+      "suggestion": "Kiều Gia Kính vươn vai, chậm rãi nói: \"Được thôi, có hai cô gái xinh đẹp bầu bạn, tôi và tên lừa đảo kia cũng sẽ không thấy nhàm chán nữa.\""
+    },
+    "66": {
+      "issue": "Cụm 'Đừng gọi tôi là tên lừa đảo' dịch '不要叫我骗人仔' hơi dài. '骗人仔' là cách gọi thân mật/trêu chọc, có thể dịch là 'gã lừa đảo' hoặc 'tên lừa đảo'. 'Hơn nữa tôi cũng không cần các cậu đi theo' dịch '而且我也不需要你们跟着' là đúng.",
+      "suggestion": "\"Đừng gọi tôi là tên lừa đảo.\" Tề Hạ nhíu mày nói, \"Hơn nữa tôi cũng không cần các cậu đi theo.\""
+    },
+    "69": {
+      "issue": "Cụm 'Giờ này đã khuya thật rồi' dịch '现在的时间真的不早了' hơi thừa chữ 'thật'. 'Cá nhân tôi đề nghị' dịch '我个人建议' hơi trang trọng, có thể dùng 'Tôi thấy nên' cho tự nhiên hơn.",
+      "suggestion": "Chưa kịp để Tề Hạ nói xong, Lâm Cầm đã lên tiếng: \"Giờ này đã khuya rồi, tôi thấy nên ra ngoài vào ngày mai.\""
+    },
+    "71": {
+      "issue": "Cụm 'không ngừng tỏa ra khí tức nguy hiểm' dịch '不断散发着危险的气息' hơi sáo mòn và mang tính kiếm hiệp. 'Khí tức' thường dùng cho mùi hương hoặc năng lượng siêu nhiên. Ở đây nên dùng 'làn hơi nguy hiểm' hoặc 'cảm giác nguy hiểm'.",
+      "suggestion": "Bầu trời càng thêm đỏ thẫm, không ngừng lan tỏa cảm giác nguy hiểm."
+    }
+  }
+}

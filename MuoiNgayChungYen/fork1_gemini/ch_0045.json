@@ -1,0 +1,32 @@
+{
+  "id": 45,
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "25": {
+      "issue": "Sai kiến thức văn hóa/ngôn ngữ: '马太效应' (Hiệu ứng Mát-thê/Matthew Effect) bị dịch nhầm thành 'Hiệu ứng Malthus' (Thomas Malthus, lý thuyết dân số). Hai khái niệm hoàn toàn khác nhau. Ngoài ra, câu kinh thánh được trích dẫn là bản dịch của Matthew Effect, không phải Malthus.",
+      "suggestion": "Thay 'Hiệu ứng Malthus' bằng 'Hiệu ứng Mát-thê' hoặc 'Hiệu ứng Matthew'."
+    },
+    "29": {
+      "issue": "Lỗi dịch nghĩa/sai đối tượng: '牛头人' (Minh Vương/Ngưu Đầu Nhân - tên gọi của Địa Ngưu hoặc nhân vật có đầu trâu) bị dịch thành 'Con trâu đầu người'. Trong ngữ cảnh, đây là cách gọi trêu hoặc tên riêng của Địa Ngưu (đã được khóa là Địa Ngưu), không phải một con vật thật. Việc gọi là 'con trâu' làm mất đi tính chất nhân vật và gây hiểu lầm về thực thể.",
+      "suggestion": "Thay 'Con trâu đầu người' bằng 'Địa Ngưu' (theo từ điển khóa) hoặc 'Minh Vương' nếu muốn giữ nguyên tính chất tên gọi, nhưng ưu tiên dùng tên riêng đã khóa 'Địa Ngưu' cho nhất quán."
+    },
+    "38": {
+      "issue": "Sai nghĩa từ vựng: '大叔' (Đại Thúc) thường chỉ người đàn ông trung niên, lớn tuổi hơn, có thể là người lạ hoặc người quen, mang tính tôn trọng hoặc thân mật tùy ngữ cảnh. Dịch thành 'Gã đàn ông trung niên' là chấp nhận được, nhưng trong ngữ cảnh Tề Hạ nói về Lão Lữ (người mà Trương Sơn bảo vệ), việc dùng 'Gã đàn ông trung niên' hơi xa lạ. Tuy nhiên, lỗi lớn hơn là '买了命' (mua mạng). Cụm 'mua mạng từ tôi' nghe hơi cứng. Nhưng điểm cần sửa chính là '大叔' ở đây có thể ám chỉ Lão Lữ. Nếu Lão Lữ là 'Lão Lữ', thì 'Gã đàn ông trung niên' là ổn. Tuy nhiên, nhìn lại dòng [3] và [5], Lão Lữ được gọi là 'Lão Lữ'. Ở dòng [38], Tề Hạ nói '那个大叔' (Gã đại thúc kia). Dịch 'Gã đàn ông trung niên' là an toàn. Lỗi thực sự nằm ở '买了命' -> 'mua mạng'. Cụm 'mua mạng từ tôi' hơi lủng củng. Nên sửa thành 'đã dùng 'Đạo' để chuộc mạng từ tay tôi' hoặc 'mua sự sống từ tôi'. Nhưng lỗi nghiêm trọng hơn là ở dòng 25 và 29. Dòng 38 có thể chấp nhận được nếu không bắt lỗi quá kỹ. Tuy nhiên, 'mua mạng' là cách nói khá lạ trong tiếng Việt, thường dùng 'chuộc mạng' hoặc 'mua sự sống'.",
+      "suggestion": "Thay 'mua mạng từ tôi' bằng 'chuộc mạng từ tay tôi' hoặc 'mua sự sống từ tôi' cho tự nhiên hơn."
+    },
+    "56": {
+      "issue": "Dịch nghĩa sai và lạc quẻ. Câu gốc '摧其坚，夺其魁，以解其体' là một câu trong 'Tam Quốc Diễn Nghĩa' (hoặc văn phong cổ trang) mang nghĩa 'Phá vỡ chỗ cứng nhất, đoạt lấy đầu sỏ, để giải thể đối phương'. Bản dịch VI lại dùng âm Hán Việt 'Tồi kỳ kiên, đoạt kỳ khuê, dĩ giải kỳ thể' nhưng 'khuê' (魁) ở đây là 'đầu sỏ/đầu lĩnh', không phải 'khuê' (khói/khuê phòng). Hơn nữa, việc giữ nguyên âm Hán Việt trong một câu thoại nội tâm của nhân vật hiện đại mà không có ngữ cảnh cổ trang rõ ràng khiến câu văn trở nên lậm, khó hiểu và sai nghĩa so với bản gốc (bản gốc là chữ Hán, bản dịch nên dịch nghĩa hoặc dùng từ Hán Việt chuẩn xác hơn nếu muốn giữ phong cách). Tuy nhiên, lỗi lớn nhất là 'khuê' bị hiểu nhầm hoặc dùng sai từ. '魁' đọc là 'khuê' (đầu sỏ), nhưng trong ngữ cảnh 'đoạt kỳ khuê' là đoạt lấy đầu sỏ. Bản dịch 'đoạt kỳ khuê' nghe như đoạt lấy khói/khuê phòng. Nên dịch nghĩa: 'Phá chỗ cứng, đoạt đầu sỏ, để giải thể.'",
+      "suggestion": "“Phá chỗ cứng, đoạt đầu sỏ, để giải thể.” Tề Hạ lại thầm niệm."
+    },
+    "60": {
+      "issue": "Cụm từ 'dùng trán cứng nhất' (dùng trán cứng nhất) nghe rất gượng gạo và không tự nhiên trong tiếng Việt. 'Cứng nhất' là tính từ so sánh, nhưng ở đây ý là dùng phần trán (nơi xương sọ dày/cứng) để húc. 'Cây gậy gỗ' cũng hơi thừa, 'đoạn chân ghế' hoặc 'cây gậy' là đủ, nhưng 'cây gậy gỗ' nghe như một vật dụng cụ thể hơn là mảnh vỡ.",
+      "suggestion": "Trương Sơn hiển nhiên không phải hạng tầm thường, hắn lập tức quay đầu, dùng trán húc thẳng vào đoạn chân ghế."
+    },
+    "62": {
+      "issue": "'Chân ghế gãy vụn theo tiếng kêu' nghe hơi lộn xộn. 'Gãy vụn' (shattered into pieces) có thể quá mức so với 'nứt/gãy' (broke) trong ngữ cảnh va chạm với trán. 'Vệt đỏ chót' (red mark) là cách diễn đạt hơi sáo, 'vệt máu' hoặc 'vệt đỏ' là đủ. 'Theo tiếng kêu' (according to the sound) là cách dịch cứng của '应声' (responding to the sound), nên dùng 'nghe tiếng kêu, chân ghế gãy' hoặc 'chân ghế gãy phập'.",
+      "suggestion": "Nghe tiếng kêu, chân ghế gãy đôi, để lại một vệt đỏ trên đầu Trương Sơn."
+    }
+  }
+}

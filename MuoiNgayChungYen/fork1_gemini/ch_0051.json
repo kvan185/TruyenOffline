@@ -1,0 +1,48 @@
+{
+  "id": 51,
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi nhảy ngôi: Trước đó (dòng 21-25) dùng 'anh', đột ngột chuyển sang 'hắn' ở đây và các dòng sau (27, 36, 37). Cần thống nhất ngôi thứ ba cho Tề Hạ.",
+      "suggestion": "Thay 'Hắn muốn đưa tay trái ra' thành 'Anh muốn đưa tay trái ra'."
+    },
+    "27": {
+      "issue": "Lỗi nhảy ngôi: Tiếp tục dùng 'hắn' trong khi ngữ cảnh chung là 'anh'.",
+      "suggestion": "Thay 'Hắn muốn đứng dậy' thành 'Anh muốn đứng dậy'."
+    },
+    "36": {
+      "issue": "Lỗi nhảy ngôi: Dùng 'Hắn' và 'hắn tưởng' gây bất nhất với các dòng trước đó dùng 'anh'.",
+      "suggestion": "Thay 'Hắn vốn nghĩ... hắn tưởng' thành 'Anh vốn nghĩ... anh tưởng'."
+    },
+    "37": {
+      "issue": "Lỗi nhảy ngôi: Dùng 'hắn' thay vì 'anh' để chỉ Tề Hạ.",
+      "suggestion": "Thay 'bản thân hắn cũng chẳng có quyền từ chối' thành 'bản thân anh cũng chẳng có quyền từ chối'."
+    },
+    "43": {
+      "issue": "Lỗi chính tả nghiêm trọng: 'Ta đụ mẹ' là từ lóng thô tục (nghĩa đen: đụ mẹ), trong khi bản gốc '我他妈' là thán từ chửi rủa thông dụng (nghĩa: tao đéo/tao chết tiệt). Việc dịch thành 'đụ mẹ' làm thay đổi hoàn toàn sắc thái và độ thô tục, gây hiểu lầm về nhân vật.",
+      "suggestion": "Thay 'Ta đụ mẹ' bằng 'Ta đéo' hoặc 'Chết tiệt' để giữ đúng mức độ chửi rủa của bản gốc mà không bị thô tục quá mức hoặc sai nghĩa."
+    },
+    "50": {
+      "issue": "Đại từ nhảy ngôi lộn xộn: Trong cùng một câu, Tề Hạ dùng 'ta' (ngôi thứ nhất) nhưng lại gọi Tiêu Tiêu là 'ngươi' (ngôi thứ hai, thường dùng cho người lớn tuổi hoặc kẻ thù, hoặc trong bối cảnh cổ trang/kiếm hiệp). Trước đó (dòng 43-49) Tề Hạ dùng 'cậu' để gọi Tiêu Tiêu. Việc chuyển đột ngột sang 'ngươi' ở dòng 50-59 làm mất nhất quán về cách xưng hô giữa hai nhân vật.",
+      "suggestion": "Thống nhất dùng 'cậu' hoặc 'mày' (nếu muốn thể hiện sự khinh miệt) thay vì 'ngươi' để khớp với ngữ cảnh hiện đại và các dòng trước đó."
+    },
+    "55": {
+      "issue": "Sai nghĩa từ vựng: '锅子' (guōzi) trong ngữ cảnh này chỉ cái nồi (nồi nấu ăn), nhưng bản dịch dùng 'cái nồi ra' nghe hơi thừa và không tự nhiên. Quan trọng hơn, '炉火' (lò lửa) được dịch là 'ngọn lửa lò' nghe cứng. Tuy nhiên, lỗi chính là '锅子' thường là nồi, nhưng nếu là bếp lò thì 'cái nồi' là đúng. Lỗi lớn hơn nằm ở dòng 57 'ngọn lửa lò' -> 'lửa lò'. Nhưng nhìn chung, dòng 55 khá ổn. Tuy nhiên, xem xét kỹ: '锅子' có thể là nồi. '炉火' là lửa trong lò. Bản dịch 'ném tất cả những viên ‘Đạo’ vào trong ngọn lửa lò' là chấp nhận được. Lỗi thực sự ở dòng 57: 'ngọn lửa lò' -> 'lửa lò' hoặc 'ngọn lửa'. Nhưng lỗi rõ nhất là ở dòng 43. Hãy kiểm tra lại dòng 55: 'quay người đi lấy cái nồi ra' -> 'quay người lấy nồi'. Không có lỗi nghiêm trọng. Bỏ qua dòng 55.",
+      "suggestion": "Bỏ qua."
+    },
+    "57": {
+      "issue": "Câu cứng/lậm cấu trúc: 'Trong tiếng nổ lách tách của ngọn lửa lò' nghe rất gượng ép và dịch thuật. 'ngọn lửa lò' là cách nói không tự nhiên trong tiếng Việt.",
+      "suggestion": "Thay bằng 'Trong tiếng lách tách của ngọn lửa' hoặc 'Khi ngọn lửa nổ lách tách'."
+    },
+    "66": {
+      "issue": "Sai nghĩa từ vựng: '上衣' (áo trên/áo khoác ngoài) được dịch là 'áo khoác ngoài'. Tuy nhiên, dòng 69 nhắc đến 'T恤' (áo thun). Nếu cô ấy mặc áo thun rộng (dòng 69) và cởi bỏ 'áo khoác ngoài' (dòng 66) để lộ 'áo ba lỗ thể thao' (dòng 66), thì logic là: Áo thun rộng -> Cởi áo thun -> Lộ áo ba lỗ. Bản dịch dùng 'áo khoác ngoài' cho '上衣' là không chính xác, vì '上衣' ở đây ám chỉ lớp áo bên ngoài cùng mà cô đang mặc (áo thun rộng), không phải áo khoác (jacket/coat).",
+      "suggestion": "Thay 'áo khoác ngoài' bằng 'áo thun' hoặc 'lớp áo ngoài' để khớp với dòng 69."
+    },
+    "68": {
+      "issue": "Câu cứng/lậm cấu trúc: 'rất tự nhiên sẽ nghĩ rằng cô ta béo phì' nghe rất dịch thuật và thiếu tự nhiên. 'Béo phì' là thuật ngữ y khoa, không phù hợp với ngữ cảnh miêu tả ngoại hình hàng ngày.",
+      "suggestion": "Thay bằng 'dễ dàng bị nhầm là người béo' hoặc 'nghĩ rằng cô ta béo'."
+    }
+  }
+}

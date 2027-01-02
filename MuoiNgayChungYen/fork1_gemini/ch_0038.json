@@ -1,0 +1,68 @@
+{
+  "id": 38,
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "11": {
+      "issue": "Dịch sai nghĩa và sai chi tiết cơ thể. '我丢' là thán từ 'Trời ơi/Chết tiệt', không phải 'Mày'. '汗毛立了起来' (lông tay/lông chân dựng đứng do sợ hãi) bị dịch thành 'lông mày dựng lên' (sai bộ phận). '有没有搞错' là 'Có nhầm không/Trời ơi', không phải 'Có gì sai lầm không' (câu hỏi logic).",
+      "suggestion": "“Trời ơi…” Lông tay Kiều Gia Kính dựng đứng, “Có nhầm không…”"
+    },
+    "14": {
+      "issue": "Lỗi cấu trúc câu lộn xộn, lặp từ. 'cao hơn người một người' là cách diễn đạt rất lậm và khó hiểu (dịch sát '一人多高' nhưng sai ngữ pháp tiếng Việt).",
+      "suggestion": "…nhưng đối phương lại là một con gấu cao hơn cả người."
+    },
+    "15": {
+      "issue": "Sai nghĩa cảm xúc. '面色沉了下来' (mặt trầm xuống/nặng nề) bị dịch thành 'mặt thở dài' (hành động vật lý, không khớp với trạng thái biểu cảm).",
+      "suggestion": "Tề Hạ nhìn kỹ, sắc mặt trầm xuống, …"
+    },
+    "25": {
+      "issue": "Lỗi dịch nghĩa nghiêm trọng. '我丢' (thán từ 'Trời ơi/Chết tiệt') bị dịch thành 'Tôi… mất đồ' (nghĩa đen sai bét).",
+      "suggestion": "“Trời ơi… sao bây giờ?” Kiều Gia Kính quay đầu nhìn về phía Tề Hạ, …"
+    },
+    "35": {
+      "issue": "Lỗi dịch nghĩa và giọng điệu. '骗人仔' là biệt danh/đồng đội thân mật (nghĩa đen 'con lừa dối' nhưng dùng như tên gọi), không phải lời mắng 'Đồ lừa dối'. Câu hỏi '装死不对吗' mang nghĩa 'Giả chết có sai không?', bản dịch 'giả chết không sao sao?' lộn xộn và mất nghĩa.",
+      "suggestion": "“Trà Lừa, giả chết có sai không?” Kiều Gia Kính nghiêm túc hỏi, “Khi gặp gấu không phải giả chết sao?”"
+    },
+    "48": {
+      "issue": "Lỗi nghĩa nghiêm trọng: '四散而逃' (chạy tán loạn về bốn phương) bị dịch thành 'tung hoành chạy trốn'. 'Tung hoành' mang nghĩa lộng hành, tự do tự tại, hoàn toàn trái ngược với bối cảnh hoảng loạn bỏ chạy.",
+      "suggestion": "Lúc đó họ mới thực sự tin rằng giả chết vô ích, và bỏ chạy tán loạn."
+    },
+    "53": {
+      "issue": "Lỗi ngữ pháp/đại từ: 'Chủ trì' là danh từ (người tổ chức), không thể làm chủ ngữ cho hành động 'để' (đặt) một cách tự nhiên trong câu hỏi tu từ này. Câu gốc '主办者不是还放了一样东西在这里吗' nhấn mạnh vào việc người tổ chức *đã* đặt sẵn thứ đó.",
+      "suggestion": "Ai bảo ở đây không có công cụ và vũ khí? Người tổ chức chẳng phải đã đặt sẵn một thứ gì đó ở đây sao?"
+    },
+    "55": {
+      "issue": "Lỗi chính tả/âm tiết: '丢' (Diu) trong '丢……你可真会挑啊' là từ lóng/đùa cợt (tương đương 'Thôi bỏ đi', 'Trời ơi'), không phải 'Thôi'. Ngoài ra, 'khách này' nghe hơi cứng, nên dùng 'khách quý' hoặc 'anh/chị' cho tự nhiên hơn trong ngữ cảnh đùa giỡn kiểu nhân viên bán hàng.",
+      "suggestion": "“Trời ơi… cậu thật biết chọn…” Kiều Gia Kính nhìn tấm sắt gần như nằm dưới chân gấu đen, lưỡng lự nói, “Thứ đó tạm thời hết hàng, khách quý có muốn đổi sang thứ khác không?”"
+    },
+    "56": {
+      "issue": "Lỗi cấu trúc câu: 'chết của chúng ta' là lỗi dịch máy điển hình (dead of us). Trong tiếng Việt, không nói 'chết của ai đó' mà nói 'sự sống còn' hoặc 'chúng ta chết'.",
+      "suggestion": "“Đừng lãng phí lời!” Tề Hạ đáp, “Nếu không dùng tấm sắt chắn gấu đen, chúng ta chết chỉ là vấn đề thời gian.”"
+    },
+    "57": {
+      "issue": "Lỗi nhảy ngôi: Kiều Gia Kính đang dùng 'cậu' (ngôi thứ 2 thân mật) với Tề Hạ ở câu trước, nhưng ở đây lại dùng 'Ta' (ngôi thứ 1 trang trọng/cổ trang) trong câu 'Ta sẽ dụ gấu'. Cần thống nhất ngôi xưng.",
+      "suggestion": "“Được rồi…” Kiều Gia Kính dường như đã quyết tâm, “Tôi sẽ dụ gấu, còn cậu lấy tấm sắt.”"
+    },
+    "61": {
+      "issue": "Lỗi nhất quán tên riêng: Trước đó (câu 41-46) gấu được gọi là 'gấu' hoặc 'gấu đen' (viết thường), nhưng ở đây và các câu sau (62, 66, 69) lại viết hoa 'Gấu Đen' như một tên riêng. Cần thống nhất. Vì đây là con vật cụ thể trong bối cảnh, viết thường 'gấu đen' hoặc 'con gấu' là tự nhiên hơn, tránh nhầm lẫn với tên riêng.",
+      "suggestion": "Chỉ thấy Kiều Gia Kính từ từ tiến lại gần con gấu đen, đột nhiên hét to: “Ê! Đồ ngốc!”"
+    },
+    "62": {
+      "issue": "Lỗi từ vựng: 'ác ý' (malice) không phù hợp để mô tả bản năng sinh tồn của động vật. '杀机' (sát cơ) nghĩa là sát khí, ý đồ giết người, mang tính bản năng và nguy hiểm hơn là 'ác ý' (tâm địa xấu).",
+      "suggestion": "Gấu đen ngạc nhiên, ngẩng đầu nhìn về phía anh, ánh mắt chỉ đầy sát khí và sự thận trọng."
+    },
+    "65": {
+      "issue": "Lỗi chính tả/âm tiết: '正蠢材' (Chính là đồ ngốc / Đúng là đồ ngốc) bị dịch thành 'Đúng là đồ ngốc' là ổn về nghĩa, nhưng '正' ở đây có thể hiểu là 'chính' (chính xác là). Tuy nhiên, lỗi lớn hơn là 'ngươi' và 'ta' trong câu nói của Kiều Gia Kính. Ở câu 57 anh dùng 'tôi/cậu', ở đây lại dùng 'ngươi/ta'. Cần thống nhất ngôi xưng. Ngoài ra, 'Đúng là đồ ngốc' nghe hơi gượng, 'Chính là đồ ngốc' sát nghĩa hơn.",
+      "suggestion": "“Chính là đồ ngốc, ngươi muốn đấu với ta một vài đòn sao?” Kiều Gia Kính nở một nụ cười mỏng, vươn tay ra và vẫy về phía mình, “Đánh ta đi.” (Lưu ý: Nếu giữ phong cách 'ta/ngươi' cho nhân vật này, cần kiểm tra lại các câu trước để thống nhất. Nếu nhân vật này dùng 'tôi/cậu', câu này nên là: “Chính là đồ ngốc, cậu muốn đấu với tôi một vài đòn sao?”... “Đánh tôi đi.”)"
+    },
+    "67": {
+      "issue": "Lỗi thừa từ: 'dùng cả hai chân vững chắc' là lỗi dịch máy. 'Vững chắc' là tính từ, không thể dùng như trạng từ bổ nghĩa cho 'dùng'. Câu gốc '用双腿站立' chỉ đơn giản là đứng bằng hai chân.",
+      "suggestion": "Nó từ từ đứng thẳng người lên bằng hai chân, khiến vóc dáng trông càng to lớn hơn."
+    },
+    "70": {
+      "issue": "Lỗi chính tả trong bản gốc CN (có dấu **), nhưng bản VI dịch 'lông cơ thể' là hơi thừa. 'Lông dựng ngược' hoặc 'lông tóc dựng ngược' là thành ngữ phổ biến hơn. 'Lông cơ thể' nghe hơi y học.",
+      "suggestion": "Tiếng gầm vang dội trong không gian chật hẹp, khiến lông tóc mọi người dựng ngược."
+    }
+  }
+}

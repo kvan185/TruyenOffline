@@ -1,0 +1,40 @@
+{
+  "id": 18,
+  "lines": 84,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "5": {
+      "issue": "Sai nghĩa nghiêm trọng. '无力' (wú lì) trong ngữ cảnh này nghĩa là 'không còn sức lực', 'yếu ớt', 'chân tay bủn rủn', không phải 'yếu thế' (thế yếu, bất lợi). Dịch 'yếu thế' làm câu văn cứng và sai ngữ cảnh sinh tồn.",
+      "suggestion": "Lúc quan trọng sao anh lại hết sức vậy?"
+    },
+    "10": {
+      "issue": "Câu văn lậm cấu trúc, thiếu tự nhiên. 'trông rất chịu đựng' nghe rất gượng gạo, không phải cách diễn đạt tự nhiên trong tiếng Việt.",
+      "suggestion": "Nhưng cô gái này trông rất kiên cường, cho đến khi máu thấm đẫm tay nắm mới rên rỉ."
+    },
+    "38": {
+      "issue": "Sai nghĩa và mất sắc thái. '人你老母' là câu chửi thề thô tục, sát nghĩa là 'Đồ con đĩ' hoặc 'Con mẹ nó'. Dịch thành 'Mẹ kiếp' quá nhẹ, không truyền tải được sự phẫn nộ và thô lỗ của Kiều Gia Kính.",
+      "suggestion": "“Con mẹ nó!” Kiều Gia Kính quát lớn, “Sau dê, chó thì đến rắn? Ngươi có tin ta giết ngươi ngay bây giờ không?”"
+    },
+    "49": {
+      "issue": "Dịch sai danh xưng '蛇头人' (rắn đầu người - hình dạng đầu rắn thân người) thành 'con đầu rắn người' (nghe như con rắn có đầu người hoặc cách nói lủng củng). Ngoài ra, 'bắt... thả họ xuống' hơi cứng, nên dùng 'khiến... hạ họ xuống' hoặc 'thả họ xuống' cho tự nhiên hơn.",
+      "suggestion": "Dù thế nào đi nữa, mục đích của mọi người là khiến con người đầu rắn này thả họ xuống, nên chỉ có thể xoay quanh chủ đề đó để hỏi. Nhưng hắn sẽ đồng ý sao?"
+    },
+    "53": {
+      "issue": "Lỗi ngữ cảnh và đại từ. Kiều Gia Kính đang quát Tề Hạ (nam) vì Tề Hạ đã hỏi câu đầu tiên, nhưng bản dịch lại dùng 'cô' (nữ) và 'cô gái đẹp' (gợi ý đang gọi Tiêu Nhiễm hoặc nhầm giới tính). Trong nguyên tác, '靓女' ở đây là cách nói mỉa/đùa cợt hoặc gọi chung, nhưng đối tượng bị quát là Tề Hạ. Cần sửa đại từ cho đúng giới tính của Tề Hạ.",
+      "suggestion": "“Này! Cậu đẹp trai?!” Kiều Gia Kính hét lớn: “Tổng cộng ba câu hỏi, cậu đừng có làm loạn!” (Hoặc: “Này! Cậu đấy?!”)"
+    },
+    "62": {
+      "issue": "Lỗi logic ngữ nghĩa do dịch cứng. Câu hỏi giả định trong CN là '你不会放我们下来吗' (Ngươi sẽ không thả chúng tôi xuống sao? - mang nghĩa phủ định/hoài nghi). Nếu Nhân Xà trả lời '是' (Đúng/Vâng), nghĩa là hắn xác nhận việc 'không thả'. Bản dịch VI dùng 'Đúng' cho câu hỏi nghi vấn phủ định nghe rất gượng và dễ gây hiểu nhầm về mặt logic trò chơi (Yes/No game). Nên giữ nguyên cấu trúc câu hỏi phủ định và đáp án 'Đúng' nhưng cần đảm bảo người đọc hiểu 'Đúng' ở đây xác nhận hành động 'không thả'. Tuy nhiên, lỗi lớn hơn là cách đặt câu hỏi trong ngoặc kép hơi văn vở. Nhưng điểm cần sửa chính là đáp án: Trong game Yes/No, nếu hỏi 'Sẽ không... sao?', đáp án '是' nghĩa là 'Đúng, sẽ không thả'. Bản dịch 'Đúng' là chấp nhận được, nhưng câu hỏi nên mượt hơn.",
+      "suggestion": "Ngay cả khi câu hỏi được đổi thành “Ngươi sẽ không thả chúng tôi xuống sao?”, câu trả lời của hắn cũng chỉ có thể là “Đúng”."
+    },
+    "74": {
+      "issue": "Lỗi dịch danh xưng. CN '蛇头人' (rắn đầu người) đã được dịch là 'Nhân Xà' ở các dòng trước (đúng theo từ điển khóa), nhưng ở đây lại dịch là 'Nhân Xà' trong khi CN viết '蛇头人'. Tuy nhiên, kiểm tra lại từ điển khóa: '人蛇' = Nhân Xà. '蛇头人' là cách gọi khác (rắn đầu người). Nếu 'Nhân Xà' là tên riêng khóa cho '人蛇', thì '蛇头人' có thể là cách gọi mô tả. Nhưng nhìn dòng 49, tôi đã sửa 'con đầu rắn người'. Ở dòng 74, Tề Hạ gọi '蛇头人'. Nếu 'Nhân Xà' là tên riêng, việc dùng 'Nhân Xà' là ổn. Tuy nhiên, cần nhất quán. Dòng 49 tôi đề xuất sửa thành 'con người đầu rắn'. Dòng 74 nên dùng 'Nhân Xà' nếu đó là tên gọi quen thuộc, hoặc 'con người đầu rắn' nếu muốn mô tả. Xét dòng 42, 44, 52, 56, 59, 60, 61, 62, 76 đều dùng 'Nhân Xà' cho '人蛇'. Dòng 74 CN là '蛇头人'. Có thể đây là cách gọi khác. Để an toàn và nhất quán với tên khóa 'Nhân Xà' (nếu '蛇头人' được coi là cách gọi khác của cùng một thực thể), giữ 'Nhân Xà' là ổn. Nhưng nếu '蛇头人' là mô tả, thì 'con người đầu rắn' sẽ chính xác hơn. Tuy nhiên, lỗi chính ở đây là gì? Không có lỗi nghiêm trọng nếu 'Nhân Xà' được chấp nhận. Tôi sẽ bỏ qua dòng này nếu không có lỗi khác. \n\nKiểm tra lại dòng 74: CN: “蛇头人。” VI: \"Nhân Xà.\" -> Hợp lý nếu Nhân Xà là tên gọi.\n\nKiểm tra dòng 76: CN: 俯视着人蛇 (nhìn xuống Nhân Xà). VI: nhìn xuống Nhân Xà. -> Hợp lý.\n\nVậy dòng 74 không có lỗi lớn.\n\nKiểm tra dòng 78: CN: 应该。 (Nên là có / Có lẽ là có). VI: \"Nên là có.\" -> Hơi lủng củng. '应该' trong ngữ cảnh này nghĩa là 'Có lẽ' hoặc 'Tôi nghĩ là có'. 'Nên là có' nghe như kết luận logic. Nên sửa thành 'Có lẽ' hoặc 'Tôi nghĩ là có'.",
+      "suggestion": "“Có lẽ là có.” Tề Hạ hít một hơi thật sâu, cẩn thận suy nghĩ về hai câu hỏi sắp đặt ra."
+    },
+    "83": {
+      "issue": "Lỗi đại từ nhảy ngôi: Nhân vật Tề Hạ (Tề Hạ) trong ngữ cảnh hiện đại thường dùng 'tôi' hoặc 'mình', việc chuyển sang 'ta' và 'ngươi' tạo cảm giác lạc quẻ, mang nặng màu sắc kiếm hiệp/cổ trang, không phù hợp với bối cảnh 'huyền nghi - đấu trí sinh tồn hiện đại'.",
+      "suggestion": "Thay 'ta' bằng 'tôi' và 'ngươi' bằng 'anh' (hoặc 'cậu' tùy quan hệ, nhưng 'anh' là an toàn nhất cho đối thủ/người lạ) để giữ giọng văn hiện đại, sắc lạnh."
+    }
+  }
+}

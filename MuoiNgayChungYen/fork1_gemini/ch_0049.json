@@ -1,0 +1,36 @@
+{
+  "id": 49,
+  "lines": 75,
+  "auto_qc_count": 1,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '凑' (cấu) chưa được dịch sang tiếng Việt.",
+      "suggestion": "Thay '凑 thành' bằng 'gộp thành' hoặc 'cộng thành'."
+    },
+    "41": {
+      "issue": "Sai nghĩa từ khóa: CN '打火机' là bật lửa (lighter), VI dịch thành 'bật lửa' nhưng trong ngữ cảnh truyện sinh tồn/huyền nghi, 'bật lửa' thường dùng cho bật lửa ga. Tuy nhiên, lỗi chính là 'vui vẻ' dịch '有些高兴' (có chút vui) hơi thừa, và 'cô bé' dịch '小姑娘' (cô bé/cô nương) là ổn. Lỗi thực sự: 'bật lửa' trong tiếng Việt thường là 'bật lửa ga' hoặc 'điếu cày' (nếu là thuốc lá), nhưng ở đây là vật dụng sinh tồn. Vấn đề lớn hơn: 'cô thực sự muốn cho chúng tôi mượn cái này sao?' - CN là '借' (mượn), nhưng ngữ cảnh là người phụ nữ đưa cho Điềm Điềm, có thể là cho hoặc mượn. Tuy nhiên, lỗi rõ nhất là 'bật lửa' nên là 'bật lửa ga' hoặc 'điếu cày' tùy ngữ cảnh, nhưng 'bật lửa' chấp nhận được. Lỗi chính: 'cô bé' (小姑娘) gọi người phụ nữ, nhưng người phụ nữ gọi Điềm Điềm là '小姑娘' (cô bé), Điềm Điềm gọi lại là 'cô bé' (cô bé) - đây là lỗi logic xưng hô. Người phụ nữ lớn tuổi hơn gọi Điềm Điềm là 'cô bé', Điềm Điềm gọi lại là 'cô bé' là sai, phải là 'chị' hoặc 'cô'.",
+      "suggestion": "Đổi 'cô bé' thành 'chị' hoặc 'cô' trong lời thoại của Điềm Điềm."
+    },
+    "45": {
+      "issue": "Sai nghĩa từ khóa: CN '微胖女生' (cô gái hơi béo/mũm mĩm), VI dịch 'Cô gái hơi béo' nghe thô và thiếu tự nhiên. 'Hơi béo' trong tiếng Việt thường mang nghĩa tiêu cực hoặc thô tục, nên dùng 'mũm mĩm' hoặc 'hơi đầy đặn' sẽ mượt hơn.",
+      "suggestion": "Đổi 'Cô gái hơi béo' thành 'Cô gái hơi mũm mĩm'."
+    },
+    "54": {
+      "issue": "Sai nghĩa thành ngữ: CN '班门弄斧' (bàn môn nộng phủ - múa rìu qua mắt thợ), VI dịch 'đừng có vụng về' là sai nghĩa. Thành ngữ này ám chỉ việc khoe khoang kỹ năng trước người giỏi hơn, hoặc làm việc gì đó trước mặt chuyên gia. Trong ngữ cảnh, Tề Hạ nghi ngờ Tiêu Tiêu đang 'múa rìu qua mắt thợ' (lừa dối một người giỏi hơn).",
+      "suggestion": "Đổi 'đừng có vụng về' thành 'đừng múa rìu qua mắt thợ' hoặc 'đừng có khoe khoang trước mặt người giỏi'."
+    },
+    "63": {
+      "issue": "Sai âm thanh: CN '咕噜咕噜' (gulu gulu - tiếng sôi sùng sục), VI dịch 'bùng bùng' là sai. 'Bùng bùng' là tiếng lửa cháy hoặc tiếng nổ. Tiếng nước sôi là 'sùng sục' hoặc 'bùng bục'.",
+      "suggestion": "Đổi 'bùng bùng' thành 'sùng sục'."
+    },
+    "67": {
+      "issue": "Lỗi ngôi: CN '我' (ta/tôi), VI dịch 'ta' trong lời thoại của Kiều Gia Kính. Trong bối cảnh hiện đại, nhân vật thường dùng 'tôi' hoặc 'mình', ít dùng 'ta' trừ khi là nhân vật cổ trang hoặc có tính cách đặc biệt. Tuy nhiên, ở dòng 69, Kiều Gia Kính dùng 'ta' ('Không phải ta tự đi giết gấu'), điều này không nhất quán với giọng văn hiện đại. Nên thống nhất dùng 'tôi' hoặc 'mình'.",
+      "suggestion": "Đổi 'ta' thành 'tôi' hoặc 'mình' trong lời thoại của Kiều Gia Kính."
+    },
+    "74": {
+      "issue": "Lỗi thuật ngữ: CN '因特网' (Internet), VI dịch 'Internet' là đúng, nhưng cách diễn đạt 'cái ‘Internet’ nổi lên mấy năm trước đó sao?' hơi cứng. 'Nổi lên' không đúng với Internet, Internet đã tồn tại lâu. Nên dùng 'phổ biến' hoặc 'lan rộng'.",
+      "suggestion": "Đổi 'nổi lên' thành 'phổ biến' hoặc 'lan rộng'."
+    }
+  }
+}

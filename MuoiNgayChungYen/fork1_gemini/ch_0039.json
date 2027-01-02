@@ -1,0 +1,36 @@
+{
+  "id": 39,
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "16": {
+      "issue": "Dịch sai nghĩa từ '生路' (lối sống/sinh lộ) thành 'lối sống' (lifestyle). Trong ngữ cảnh sinh tồn, đây là 'lối thoát' hoặc 'đường sống'.",
+      "suggestion": "Thay 'lối sống' bằng 'lối thoát' hoặc 'đường sống'."
+    },
+    "23": {
+      "issue": "Lỗi đại từ nhảy ngôi/lạc quẻ. Nhân vật Kiều Gia Kính đang dùng ngôi thứ nhất 'tao' (hàng [12]) và xưng hô bình dân, nhưng ở đây lại dùng 'ngươi' và 'ta' (giọng văn cổ trang/kiếm hiệp), không phù hợp với tính cách và ngữ cảnh hiện đại của nhân vật.",
+      "suggestion": "Thay 'ngươi tưởng ta sợ ngươi sao?' bằng 'mày tưởng tao sợ mày sao?' và 'Ngươi nghe cho kỹ' bằng 'Mày nghe cho kỹ'."
+    },
+    "36": {
+      "issue": "Lỗi đại từ nhảy ngôi/lạc quẻ. Kiều Gia Kính tiếp tục dùng 'ngươi' và 'ta' trong khi trước đó dùng 'tao/mày'. Cần thống nhất ngôi xưng.",
+      "suggestion": "Thay 'Ngươi thật sự không coi ta ra gì sao!' bằng 'Mày thật sự không coi tao ra gì sao!'."
+    },
+    "45": {
+      "issue": "Sai nghĩa từ 'hỗn loạn/hốt hoảng' (慌慌张张) thành 'lảo đảo' (chân tay run rẩy, đi không vững). Trong bối cảnh, nhân vật chạy lại vì hoảng sợ, không phải vì say xỉn hay yếu ớt.",
+      "suggestion": "chạy vội vã/hốt hoảng đến"
+    },
+    "48": {
+      "issue": "Lỗi logic ngữ nghĩa: Câu gốc nói tấm sắt nghiêng ngả vì thêm người, và vì Lão Lữ béo nên tấm sắt không che được. Bản dịch dùng 'Dù Lão Lữ có thân hình béo ục ịch' (mặc dù) làm đảo lộn quan hệ nhân quả. Gốc là 'bởi vì' (毕竟) Lão Lữ béo nên tấm sắt không đủ rộng.",
+      "suggestion": "Thay 'Dù' bằng 'Bởi vì' hoặc 'Do'. Ví dụ: '...vì sự tham gia của cậu đeo kính nhỏ. Do Lão Lữ có thân hình béo ục ịch, tấm sắt này hoàn toàn không thể che chắn được cho hai người.'"
+    },
+    "60": {
+      "issue": "Sai nghĩa động tác: '一扑' nghĩa là 'tung người ra/đập tới' (lunge/pounce), bản dịch thành 'tung một cú đấm trời giáng' (punch) là sai hoàn toàn về cơ chế tấn công của gấu (gấu dùng móng vuốt và thân mình, không đấm như người).",
+      "suggestion": "Nó vươn cẳng trước ra trước, tung người lao tới, bị Kiều Gia Kính nghiêng người né tránh."
+    },
+    "61": {
+      "issue": "Sai nghĩa từ khóa: '丢' trong ngữ cảnh này là tiếng lóng/slang mang nghĩa 'Thật tệ/Thật vô dụng/Đáng thất vọng' (tương đương 'Damn' hoặc 'You suck'), không phải 'Đi' (Go/Leave). Nhân vật đang mắng gấu vì nó quá đáng, không phải đuổi nó đi.",
+      "suggestion": "“Thật tệ!” hoặc “Đáng thất vọng!”"
+    }
+  }
+}

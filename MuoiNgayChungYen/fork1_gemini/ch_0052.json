@@ -1,0 +1,44 @@
+{
+  "id": 52,
+  "lines": 75,
+  "auto_qc_count": 2,
+  "flagged_count": 9,
+  "flagged": {
+    "27": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Anh: 'Cô甩 đi vũng máu trên đó' (từ '甩' bị bỏ sót dịch, giữ nguyên ký tự Hán/hoặc lỗi gõ phím).",
+      "suggestion": "Cô ta vung tay hất vũng máu trên đó"
+    },
+    "33": {
+      "issue": "Dịch nghĩa sai/cứng: 'vòng eo dày đặc' (dày đặc dùng cho chất liệu, không dùng cho vòng eo). CN '厚实' ở đây ám chỉ cơ thể to, chắc nịch, vững chãi như tường.",
+      "suggestion": "ôm lấy vòng eo chắc nịch như tường chịu lực của đối phương"
+    },
+    "48": {
+      "issue": "Đại từ 'ta' trong lời thoại của Dư Niệm An (nhân vật nữ, xưng hô thân mật 'cậu') bị lạc quẻ, mang âm sắc cổ trang/kiếm hiệp, không phù hợp với bối cảnh hiện đại và tính cách nhân vật.",
+      "suggestion": "Đổi 'ta' thành 'tôi' hoặc 'mình' để phù hợp ngữ cảnh hiện đại."
+    },
+    "56": {
+      "issue": "Lỗi chính tả: 'Tiêu Tiêu' không khớp với tên riêng đã khóa trong từ điển là 'Tiêu Tiêu' (chữ Tiêu khác).",
+      "suggestion": "Sửa 'Tiêu Tiêu' thành 'Tiêu Tiêu'."
+    },
+    "59": {
+      "issue": "Từ 'bất cam' là từ Hán-Việt mang tính văn chương/kiếm hiệp, hơi cứng và lạc quẻ trong câu văn hiện đại mô tả cảm xúc trực quan. Ngoài ra, 'dịch não' nghe hơi y khoa, kém tự nhiên hơn 'não' hoặc 'chất lỏng trong đầu' trong ngữ cảnh kinh dị.",
+      "suggestion": "Đổi 'bất cam' thành 'bất lực' hoặc 'không cam tâm'; đổi 'dịch não' thành 'não' hoặc 'chất lỏng sền sệt'."
+    },
+    "60": {
+      "issue": "Lỗi chính tả: 'Cá' là lỗi gõ phím (typo) của từ 'Các'.",
+      "suggestion": "Sửa 'Cá' thành 'Các'."
+    },
+    "62": {
+      "issue": "Từ 'địa ngục' là sự phóng đại nghĩa (hyperbole) so với nguyên văn '鬼地方' (nơi quỷ quái/nơi rùng rợn). Trong bối cảnh kinh dị tâm lý, 'nơi quỷ quái' hoặc 'nơi rùng rợn' sát nghĩa và giữ được sắc thái bí ẩn hơn là 'địa ngục' (gợi ý tôn giáo/chết chóc tuyệt đối).",
+      "suggestion": "Đổi 'địa ngục' thành 'nơi quỷ quái' hoặc 'nơi rùng rợn'."
+    },
+    "71": {
+      "issue": "Từ 'mất thần' là cách dịch gượng ép của '失了神' (trống rỗng/mất hồn). Trong tiếng Việt tự nhiên, dùng 'trống rỗng' hoặc 'mất hồn' sẽ mượt hơn.",
+      "suggestion": "Đổi 'mất thần' thành 'trống rỗng' hoặc 'mất hồn'."
+    }
+  }
+}

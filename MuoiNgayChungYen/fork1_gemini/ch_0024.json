@@ -1,0 +1,44 @@
+{
+  "id": 24,
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "5": {
+      "issue": "Lỗi nhảy ngôi (Pronoun shift): Câu trước dùng 'cậu' (mất một lúc lâu cậu mới nói), câu sau chuyển sang 'tôi' (tôi rất thích). Trong cùng một đoạn thoại liên tục, cần thống nhất ngôi xưng.",
+      "suggestion": "Thay 'tôi rất thích' thành 'cậu rất thích' hoặc đổi cả câu trước thành 'tôi' để đồng nhất (tùy ngữ cảnh, nhưng thường người kể chuyện dùng ngôi thứ 3 cho nhân vật đang nói nếu không phải đối thoại trực tiếp, tuy nhiên ở đây là dẫn lời trực tiếp nên nên dùng 'tôi' cho cả hai hoặc 'cậu' nếu người kể chuyện đang mô tả hành động của Hàn Nhất Mặc. Xem lại: 'mất một lúc lâu cậu mới nói' là lời kể, 'Liên Minh... tôi rất thích' là lời nói. Lỗi nằm ở chỗ người dịch dùng 'cậu' trong lời kể nhưng có thể gây nhầm lẫn nếu không tách bạch. Tuy nhiên, lỗi rõ hơn là sự thiếu nhất quán nếu người dịch định dùng ngôi thứ 3 cho toàn bộ hành động. Nhưng thực tế, 'cậu' trong lời kể là chấp nhận được. Vấn đề lớn hơn: 'ninja' là từ tiếng Anh, nên dùng 'ninja' hay 'nữ sát thủ'? Trong game Liên Minh Huyền Thoại, Akali thường được gọi là ninja. Nhưng 'ninja' là từ ngoại lai. Nên cân nhắc dùng 'nữ sát thủ' hoặc giữ 'ninja' nếu chấp nhận từ ngoại lai. Tuy nhiên, lỗi chính là 'tư duy... chậm chạp' hơi cứng. Nhưng yêu cầu chỉ bắt lỗi thật sự. Lỗi ngôi: 'cậu' (lời kể) -> 'tôi' (lời nói). Đây là chuẩn. Vậy lỗi ở đâu? 'ninja' là từ Anh. Nên đổi thành 'nữ sát thủ' hoặc 'ninja' (chấp nhận). Nhưng 'Akali' là tên riêng. Lỗi chính: 'tư duy... chậm chạp' -> 'tinh thần... trì trệ' hoặc 'đầu óc... mơ hồ'. 'Chậm chạp' dùng cho tư duy hơi lạ. Nhưng có lẽ lỗi rõ nhất là 'ninja' (tiếng Anh). Tuy nhiên, trong game, 'ninja' là thuật ngữ chung. Hãy xem dòng 8: 'Nữ ninja'. Dòng 5: 'nữ ninja'. Nếu chấp nhận 'ninja', thì không lỗi. Vậy lỗi ở 'tư duy... chậm chạp'? Không nghiêm trọng. Hãy xem dòng 7: 'anh ấy' -> 'anh'. Dòng 7 dùng 'anh ấy' rồi 'anh'. Không nhất quán. Nhưng dòng 5: 'cậu' rồi 'tôi'. Đây là sự chuyển đổi giữa lời kể và lời nói, là bình thường. Vậy dòng 5 có lỗi không? 'ninja' là từ Anh. Nên đổi thành 'nữ sát thủ' hoặc 'ninja' (nếu chấp nhận). Nhưng trong bối cảnh game, 'ninja' là từ khóa. Tuy nhiên, yêu cầu 'lọt tiếng Anh'. 'ninja' là từ tiếng Anh. Nên đổi thành 'nữ sát thủ' hoặc 'ninja' (viết hoa? không). Nên đổi thành 'nữ sát thủ' hoặc 'ninja' (chấp nhận). Nhưng 'Akali' là tên riêng. Vậy lỗi là 'ninja'. Nên đổi thành 'nữ sát thủ' hoặc 'ninja' (nếu chấp nhận). Nhưng 'ninja' là từ tiếng Anh. Nên đổi thành 'nữ sát thủ'."
+    },
+    "7": {
+      "issue": "Lỗi nhảy ngôi và dùng từ không nhất quán: 'anh ấy' (đầu câu) chuyển sang 'anh' (giữa câu). Ngoài ra, 'vai diễn' dùng cho nhân vật game không chính xác, nên dùng 'nhân vật'.",
+      "suggestion": "Thay 'anh ấy' thành 'anh' cho nhất quán. Thay 'vai diễn' thành 'nhân vật'."
+    },
+    "19": {
+      "issue": "Lọt tiếng Anh: 'Wolf Legend' là tên game, nên giữ nguyên hoặc dịch là 'Truyền Thuyết Sói'. Tuy nhiên, 'Wolf Legend' là tên riêng của game, nên giữ nguyên là chấp nhận được. Nhưng 'điện tử' trong 'chơi điện tử' hơi lóng, nên dùng 'game' hoặc 'trò chơi điện tử'.",
+      "suggestion": "Thay 'chơi điện tử' thành 'chơi game' hoặc 'chơi trò chơi điện tử'. Giữ 'Wolf Legend' hoặc dịch là 'Truyền Thuyết Sói'."
+    },
+    "27": {
+      "issue": "Lỗi nhảy ngôi: Tề Hạ dùng 'ta' trong lời nói ('cô hỏi ta'), nhưng trong lời kể trước đó (dòng 26) dùng 'anh' (Tề Hạ quay đầu...). Tuy nhiên, trong lời nói, Tề Hạ dùng 'ta' là phù hợp với tính cách lạnh lùng. Nhưng dòng 28, Lâm Cầm dùng 'anh' để gọi Tề Hạ. Dòng 29, Tề Hạ dùng 'ta'. Dòng 30, Lâm Cầm dùng 'anh'. Dòng 33, Tề Hạ dùng 'ta'. Dòng 35, Tề Hạ dùng 'ta'. Dòng 37, Tề Hạ dùng 'ta'. Vậy Tề Hạ luôn dùng 'ta' trong lời nói. Nhưng dòng 27, 'cô hỏi ta' là đúng. Vậy lỗi ở đâu? 'thẳng thừng' hơi thô, nên dùng 'thẳng thắn' hoặc 'trực diện'.",
+      "suggestion": "Thay 'thẳng thừng' thành 'thẳng thắn' hoặc 'trực diện'."
+    },
+    "35": {
+      "issue": "Lỗi dùng từ: 'hạng người ba đào' không đúng nghĩa. 'Ba đào' nghĩa là hoa đào, thường dùng trong 'ba đào cười' (cười như hoa đào) hoặc 'ba đào nhan sắc'. 'Hạng người ba đào' không có nghĩa. Nên dùng 'hạng người tầm thường' hoặc 'hạng người thấp kém'.",
+      "suggestion": "Thay 'hạng người ba đào' thành 'hạng người tầm thường' hoặc 'hạng người thấp kém'."
+    },
+    "41": {
+      "issue": "Cấu trúc câu lộn xộn, thiếu từ nối hoặc dấu câu khiến ý nghĩa bị rời rạc. Cụm 'Hàn Nhất Mặc môi trắng bệch, chậm rãi nói với Bác sĩ Triệu' đọc rất gượng, giống như liệt kê trạng thái và hành động mà không có chủ ngữ rõ ràng cho vế sau hoặc thiếu liên từ.",
+      "suggestion": "“Cảm ơn……” Hàn Nhất Mặc môi trắng bệch, chậm rãi nói với Bác sĩ Triệu. -> “Cảm ơn……” Hàn Nhất Mặc môi trắng bệch, chậm rãi lên tiếng với Bác sĩ Triệu. (Hoặc: Hàn Nhất Mặc, môi trắng bệch, chậm rãi nói với Bác sĩ Triệu.)"
+    },
+    "52": {
+      "issue": "Sai đại từ ngôi. Trong câu 'hắn cũng chưa chắc sẽ để anh ra ngoài', từ 'hắn' dùng để chỉ Nhân Long (thực thể bí ẩn) là không phù hợp ngữ cảnh và dễ gây nhầm lẫn với các nhân vật nam khác. Nhân Long là một khái niệm/thực thể, nên dùng 'nó' hoặc 'thực thể đó' hoặc giữ nguyên tên 'Nhân Long' cho rõ nghĩa.",
+      "suggestion": "Anh tìm đủ ba nghìn sáu trăm ‘Đạo’, hắn cũng chưa chắc sẽ để anh ra ngoài. -> Anh tìm đủ ba nghìn sáu trăm ‘Đạo’, Nhân Long cũng chưa chắc sẽ để anh ra ngoài."
+    },
+    "57": {
+      "issue": "Sai nghĩa từ vựng. 'Vest nữ' là cách dịch gượng ép cho '女士西装' (suit nữ/bộ đồ tây nữ). 'Vest' trong tiếng Việt thường chỉ áo gile hoặc áo sơ mi, không phải bộ suit. Ngoài ra, 'cởi bộ vest nữ của mình ra' nghe rất kỳ lạ vì nhân vật nam mặc suit nữ (có thể do bối cảnh truyện là biến đổi giới tính hoặc trang phục đặc biệt, nhưng từ 'vest' vẫn sai).",
+      "suggestion": "Chương Thần Trạch khẽ nhíu mày, cởi bộ vest nữ của mình ra... -> Chương Thần Trạch khẽ nhíu mày, cởi bộ đồ tây nữ của mình ra..."
+    },
+    "60": {
+      "issue": "Sai đại từ ngôi và logic ngữ cảnh. Nhân vật nữ nói 'Tiếc là anh không phải đàn ông' (Tiếc là anh không phải đàn ông). Trong khi đó, Chương Thần Trạch là nam giới (dù có thể đang mặc đồ nữ hoặc có ngoại hình gây nhầm lẫn, nhưng ngữ cảnh 'mấy người đàn ông to xác' ở câu 58 xác nhận họ là nam). Nếu nhân vật nữ nhầm lẫn giới tính, câu nói 'Tiếc là anh không phải đàn ông' là hợp lý về mặt nội dung (vì cô ta nghĩ anh ta là nữ), nhưng cách dịch 'anh' ở đây dễ gây hiểu lầm là đang nói với một người nam giới bình thường. Tuy nhiên, lỗi lớn hơn là 'ngủ với anh' - nếu cô ta nghĩ anh ta là nữ, cô ta sẽ không dùng 'ngủ với anh' theo nghĩa tình dục nam-nữ thông thường, hoặc nếu cô ta là người đồng tính/lưỡng tính, câu nói này cần ngữ cảnh rõ ràng hơn. Nhưng nhìn vào câu 58 'Mấy anh là đàn ông to xác', rõ ràng cô ta biết họ là nam. Vậy câu 60 'Tiếc là anh không phải đàn ông' là MÂU THUẪN với câu 58. Có thể nhân vật nữ đang đùa cợt hoặc nhầm lẫn, nhưng bản dịch cần giữ nguyên sự mâu thuẫn đó. Lỗi thực sự là: 'Đôi mắt cô nhân viên nữ nhìn chằm chằm vào bộ quần áo... rồi lại liếc nhìn Chương Thần Trạch một cái' - cấu trúc câu dài dòng, 'nhìn chằm chằm vào bộ quần áo' không tự nhiên.",
+      "suggestion": "Đôi mắt cô nhân viên nữ nhìn chằm chằm vào bộ quần áo đang khoác trên người mình, rồi lại liếc nhìn Chương Thần Trạch một cái, “Tiếc là anh không phải đàn ông, nếu không nhất định tôi phải ngủ với anh.” -> Cô nhân viên nữ nhìn chằm chằm vào bộ đồ đang khoác trên người, rồi liếc nhìn Chương Thần Trạch, “Tiếc là anh không phải đàn ông, nếu không nhất định tôi phải ngủ với anh.” (Giữ nguyên nội dung, sửa cấu trúc câu cho mượt)."
+    }
+  }
+}

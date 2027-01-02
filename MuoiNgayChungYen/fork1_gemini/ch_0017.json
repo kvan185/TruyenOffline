@@ -1,0 +1,16 @@
+{
+  "id": 17,
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "24": {
+      "issue": "Lọt tiếng Anh 'trailer' trong văn bản tiếng Việt, không phù hợp với ngữ cảnh tiểu thuyết nghiêm túc/huyền nghi.",
+      "suggestion": "Thay 'trailer' bằng 'lời báo trước' hoặc 'dự báo'."
+    },
+    "36": {
+      "issue": "Sai giới tính đại từ. Tề Hạ là nam (dùng 'anh' ở các dòng trước như 27, 28), nhưng ở đây lại dùng 'cô' (cô tên là... Tề Hạ).",
+      "suggestion": "Thay 'cô' bằng 'anh' hoặc 'chú' (tùy quan hệ, nhưng nhất quán là nam giới). Ví dụ: 'Anh tên là… Tề Hạ đúng không? Tôi cũng tin anh.'"
+    }
+  }
+}

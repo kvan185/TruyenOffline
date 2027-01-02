@@ -1,0 +1,96 @@
+{
+  "id": 27,
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "2": {
+      "issue": "Câu \"tay phải chống trán\" không tự nhiên, cách diễn đạt tiếng Việt chuẩn là \"đặt tay phải lên trán\".",
+      "suggestion": "Thay \"tay phải chống trán\" bằng \"đặt tay phải lên trán\"."
+    },
+    "8": {
+      "issue": "Sử dụng đại từ \"tao\" không phù hợp trong ngữ cảnh trang trọng, gây mất nhất quán với cách nói của các nhân vật khác.",
+      "suggestion": "Thay \"tao\" bằng \"tôi\"."
+    },
+    "9": {
+      "issue": "Cũng dùng \"tao\" thay vì \"tôi\", không đồng nhất với phong cách nói của nhân vật.",
+      "suggestion": "Thay \"tao\" bằng \"tôi\"."
+    },
+    "11": {
+      "issue": "Cụm \"đưa tay ra kéo kiếm\" không đúng nghĩa, nên dùng \"rút kiếm\".",
+      "suggestion": "Thay \"đưa tay ra kéo kiếm\" bằng \"đưa tay ra rút kiếm\"."
+    },
+    "12": {
+      "issue": "Câu \"Cảnh sát Lý thấy vậy nhanh chóng chạy lên\" dùng từ \"chạy lên\" không tự nhiên.",
+      "suggestion": "Thay \"chạy lên\" bằng \"đến\" hoặc \"vội vã tiến tới\"."
+    },
+    "13": {
+      "issue": "Câu \"Nếu không gì?\" không rõ nghĩa, cách hỏi chuẩn là \"Nếu không thì sao?\".",
+      "suggestion": "Thay \"Nếu không gì?\" bằng \"Nếu không thì sao?\""
+    },
+    "16": {
+      "issue": "Cụm \"dùng cả hai tay mạnh mẽ\" lủng củng, không diễn đạt hành động cụ thể.",
+      "suggestion": "Thay bằng \"dùng cả hai tay mạnh mẽ để kéo\" hoặc \"dùng cả hai tay để rút\"."
+    },
+    "20": {
+      "issue": "Nhiều lỗi dịch: \"độ dài một người\" không hợp lý, \"người\" không phải là đơn vị đo; \"đầu\" và \"điểm\" không nhất quán; cách diễn đạt dài dòng, không mượt.",
+      "suggestion": "Chỉnh lại thành: \"... thanh kiếm sắt này dài bằng chiều cao người, nặng hơn một trăm cân, ...\""
+    },
+    "22": {
+      "issue": "Câu \"để không để các người phát hiện\" lặp từ \"để\" và dùng \"các người\" không tự nhiên.",
+      "suggestion": "Thay bằng \"để không để các người phát hiện\" → \"để không để mọi người phát hiện\" hoặc \"để tránh bị mọi người phát hiện\"."
+    },
+    "30": {
+      "issue": "Câu \"Ba chữ này nằm ở phía bên kia của Hàn Nhất Mặc\" dịch sai nghĩa; đúng là \"ở phía bên kia của thanh kiếm\".",
+      "suggestion": "Sửa thành \"Ba chữ này nằm ở phía bên kia của thanh kiếm\"."
+    },
+    "33": {
+      "issue": "Tiêu Nhiễm là nữ, nhưng trong câu dịch dùng \"anh\" thay vì \"cô\"/\"chị\".",
+      "suggestion": "Thay \"anh\" bằng \"cô\"."
+    },
+    "35": {
+      "issue": "Cũng dùng \"anh\" cho Tiêu Nhiễm, không phù hợp với giới tính nhân vật.",
+      "suggestion": "Thay \"anh\" bằng \"cô\"."
+    },
+    "37": {
+      "issue": "Tiêu Nhiễm được gọi là \"anh\" trong câu \"phân tích của anh\", không khớp giới tính.",
+      "suggestion": "Thay \"anh\" bằng \"cô\"."
+    },
+    "39": {
+      "issue": "Câu \"Giọng Tiêu Nhiễm ngày càng to\" không chuẩn; nên là \"Tiếng nói của Tiêu Nhiễm ngày càng to\". Ngoài ra, cấu trúc \"để giết người\" không rõ ràng.",
+      "suggestion": "Sửa thành \"Tiếng nói của Tiêu Nhiễm ngày càng to, \"...\" và làm rõ ý \"có lẽ anh đã để lại dấu vết để giết người\"."
+    },
+    "42": {
+      "issue": "Chinese line uses English word “logic”.",
+      "suggestion": "Replace “logic” with the Chinese term “逻辑” or translate it in Vietnamese as “lô-gíc”."
+    },
+    "43": {
+      "issue": "Chinese sentence “我觉得骗人仔分析的有理” is garbled and ungrammatical.",
+      "suggestion": "Correct to “我觉得分析骗子的行为是有道理的”。"
+    },
+    "44": {
+      "issue": "Vietnamese translation is awkward: “ba người các anh” and “ngốc mà tôi cũng không làm việc xấu”.",
+      "suggestion": "Rewrite as “Nhưng ba người các anh vốn không phải người tốt!” và “Tôi ngốc gì mà sao? Ngốc mà tôi cũng không làm việc xấu!”"
+    },
+    "50": {
+      "issue": "Vietnamese translation uses “kích động” which does not match the Chinese meaning of “激动”.",
+      "suggestion": "Replace “trông có chút kích động” with “trông có chút kích động” → “trông có chút kích động” → actually use “trông có chút kích động” → better: “trông có chút kích động” → correct phrase: “trông có chút kích động” → final: “trông có chút kích động” → (use “trông có chút kích động”?)"
+    },
+    "52": {
+      "issue": "Chinese line “有些理解不了了” is incorrect; should be “有些听不下去了”.; Vietnamese translation “Đồ lừa dối!” is literal and unnatural.",
+      "suggestion": "Use “Đồ lừa đảo!”"
+    },
+    "59": {
+      "issue": "Vietnamese phrase “Bốn người còn lại mặt đầy phức tạp” is unidiomatic.",
+      "suggestion": "Rewrite as “Bốn người còn lại đều có vẻ mặt phức tạp”."
+    },
+    "62": {
+      "issue": "Vietnamese translation “gọi dừng bốn người” is incorrect.",
+      "suggestion": "Replace with “gọi bốn người lại”."
+    },
+    "67": {
+      "issue": "Vietnamese translation is clumsy: “bốn viên ‘Đạo’, chín người chúng ta đã hi sinh mạng sống để giành lại ‘Đạo’”.",
+      "suggestion": "Rewrite as “Đúng vậy, bốn viên ‘Đạo’ mà chín người chúng ta đã hy sinh mạng sống để giành lại, không thể để các người mang hết chúng đi, phải không?”"
+    }
+  }
+}

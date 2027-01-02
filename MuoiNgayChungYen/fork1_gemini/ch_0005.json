@@ -1,0 +1,20 @@
+{
+  "id": 5,
+  "lines": 56,
+  "auto_qc_count": 2,
+  "flagged_count": 3,
+  "flagged": {
+    "37": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '既然' (tức là 'kể từ khi'/'vì') bị bỏ sót trong câu dịch, gây lỗi cú pháp và nghĩa.",
+      "suggestion": "Thay '既然 mọi người đều đã nói về quê hương của mình' thành 'Vì mọi người đều đã nói về quê hương của mình' hoặc 'Kể từ khi mọi người đều đã nói về quê hương của mình'."
+    },
+    "38": {
+      "issue": "Sai nghĩa từ vựng: '不置可否' (bù zhì kě fǒu) nghĩa là 'không xác nhận cũng không phủ nhận' (trung lập, im lặng), nhưng bản dịch dùng 'tỏ vẻ không đồng tình' (phủ nhận rõ ràng), làm sai lệch thái độ nhân vật.",
+      "suggestion": "Thay 'tỏ vẻ không đồng tình' thành 'không nói gì' hoặc 'thể hiện thái độ trung lập'."
+    },
+    "46": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (Hán tự) '既然' vào giữa câu tiếng Việt, gây lỗi chính tả và cấu trúc câu.",
+      "suggestion": "Xóa '既然', sửa thành: \"Đúng vậy, sau khi tôi kể xong, anh cứ bám riết không buông để hỏi tôi, vậy tôi cũng có thể hỏi anh trước khi anh kể.\""
+    }
+  }
+}

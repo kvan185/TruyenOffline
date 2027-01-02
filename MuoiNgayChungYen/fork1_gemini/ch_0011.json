@@ -1,0 +1,32 @@
+{
+  "id": 11,
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "Câu 'bừa bãi chọn một hướng' mang sắc thái tiêu cực (vô trách nhiệm, cẩu thả) không khớp với ngữ cảnh nhân vật đang hoảng loạn nhưng vẫn hành động quyết đoán ('随便找了个方向' = chọn đại một hướng). Cụm 'bừa bãi' nghe cứng và sai ngữ cảnh.",
+      "suggestion": "Điềm Điềm chọn đại một hướng, bắt đầu tự xoay vòng."
+    },
+    "3": {
+      "issue": "Cấu trúc câu bị dịch sát nghĩa từ tiếng Trung ('Người cũng không đứng dậy còn có...'), gây lộn xộn và thiếu tự nhiên trong tiếng Việt.",
+      "suggestion": "Ngoài Tề Hạ, người cũng không đứng dậy còn có nhà tâm lý học Lâm Cầm."
+    },
+    "16": {
+      "issue": "Đại từ 'Hắn' dùng để chỉ Tề Hạ (nhân vật chính, ngôi thứ nhất hoặc 'anh' trong ngữ cảnh thân mật) là sai ngôi, gây cảm giác xa cách và sai lệch so với các dòng trước (dùng 'Tề Hạ' hoặc 'anh').",
+      "suggestion": "Anh suy nghĩ một lúc, lại dùng tay chỉ từ dưới lên nhắm vào cằm mình: “Hoặc là như thế này.”"
+    },
+    "22": {
+      "issue": "Sai nghĩa nghiêm trọng: Dịch '羊头人' (Người đầu dê) thành 'Nhân Cẩu' (Người chó - tên riêng khác trong từ điển khóa). Nhân vật trong đoạn này là kẻ đeo mặt nạ đầu dê, không phải Nhân Cẩu.",
+      "suggestion": "Hắn chỉ tay vào chiếc mặt nạ trong tay Kiều Gia Kính, nói: “Lý do Người đầu dê chọn bắn vào tim mình, tám phần là để bảo vệ thứ gì đó. ‘Trò chơi’ e rằng vẫn chưa kết thúc.”"
+    },
+    "60": {
+      "issue": "Dịch sai nghĩa từ khóa quan trọng. Trong ngữ cảnh câu chuyện (về các lỗ hổng và dây xích), 「正在后退」 (đang lùi lại/đang co lại) chỉ trạng thái cơ học của dây xích đang được kéo vào để nạp năng lượng (tương tự như nỏ đang được kéo dây), không phải là tên gọi hay trạng thái 'kéo dây' chung chung. Bản dịch 'đang trong trạng thái 'kéo dây'' làm mất đi tính chất động học cụ thể và gây hiểu nhầm về cơ chế hoạt động của bẫy.",
+      "suggestion": "Là giáo cá! Trong các lỗ thủng toàn là giáo cá đang co dây lại!"
+    },
+    "62": {
+      "issue": "Dịch thuật ngữ không nhất quán và thiếu chính xác. 「上弦」 trong ngữ cảnh vũ khí (nỏ, súng) nghĩa là 'căng dây' hoặc 'nạp đạn/căng nỏ'. Bản dịch 'căng dây' ở đây chấp nhận được nhưng cần đảm bảo tính nhất quán với câu 60. Tuy nhiên, lỗi chính là ở câu 60 đã dịch sai, nên câu này cần điều chỉnh để khớp với logic 'căng dây' (loading the mechanism). Ngoài ra, 'xích sắt' là thừa, CN chỉ nói '链条' (xích/dây xích).",
+      "suggestion": "“Nên là đang ‘căng dây’.” Tề Hạ nói, “Từ nãy đến giờ, bốn phía tường liên tục phát ra tiếng xích, giờ những giáo cá này đã được căng dây, bất cứ lúc nào cũng có thể bắn ra.”"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 23,
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "12": {
+      "issue": "Lỗi chính tả/cấu trúc: 'cùi' là từ sai, không có nghĩa trong ngữ cảnh này. Người dịch có thể nhầm lẫn hoặc gõ sai từ 'cùi' (bắp tay) thành 'cùi' (lõi/cùi bắp) hoặc thiếu chữ 'đẩy/vỗ'. Cụm 'dùng khuỷu tay cùi Tề Hạ' rất lậm và khó hiểu.",
+      "suggestion": "Kiều Gia Kính im lặng hồi lâu, mới dùng khuỷu tay thúc nhẹ vào Tề Hạ, nói: “Cậu cứ hy sinh đi.”"
+    },
+    "19": {
+      "issue": "Lỗi chính tả: 'cần câu' là từ sai, đúng phải là 'cần câu' (fishing rod) hoặc đơn giản là 'lưỡi câu' (hook) vì trong câu trước [22] và [24] chỉ nhắc đến 'lưỡi câu và dây câu'. Ngoài ra, 'đặt... xuống' thiếu đối tượng (đặt xuống đâu?).",
+      "suggestion": "Nói xong, cô ấy dường như lại nhớ ra điều gì, vội vàng đặt lưỡi câu và dây câu trong tay xuống, rồi chạy đến bên nồi sắt để nhìn vào trong."
+    },
+    "28": {
+      "issue": "Sai nghĩa từ vựng: 'giáo cá' (fish spear/harpoon) là từ kiếm hiệp hoặc săn bắn lạc quẻ, không phù hợp với ngữ cảnh y tế dùng 'lưỡi câu' (fishhook) xuyên qua da thịt. CN dùng '鱼叉' (cá chĩa/lưỡi câu lớn), nhưng trong ngữ cảnh khâu vết thương do lưỡi câu gây ra, nên giữ nhất quán với 'lưỡi câu' hoặc dùng 'vật nhọn' để tránh hiểu nhầm thành vũ khí săn bắn.",
+      "suggestion": "“Được rồi…” Sau khi xác nhận mọi thứ đã sẵn sàng, Bác sĩ Triệu quay đầu nói với Hàn Nhất Mặc: “Tôi sẽ lấy chiếc lưỡi câu ra, rồi khâu vết thương cho cậu.”"
+    },
+    "56": {
+      "issue": "Lỗi dịch nghĩa: '三个大男人' (ba gã đàn ông lớn) bị dịch thành 'Ba gã đàn ông lớn tuổi' (ba ông già). '大' ở đây chỉ giới tính/độ tuổi trưởng thành, không phải 'lớn tuổi' (già).",
+      "suggestion": "Ba gã đàn ông chưa bao giờ nghĩ..."
+    },
+    "59": {
+      "issue": "Lỗi chính tả/thiếu nghĩa: 'mũi lao cá' (harpoon) không đúng ngữ cảnh, CN là '鱼叉' (cá chĩa/lao cá) nhưng trong bối cảnh y tế/khẩn cấp thường dùng 'cá chĩa' hoặc 'mũi chĩa'. Tuy nhiên, lỗi lớn hơn là 'máu tươi của hắn phun trào' nghe hơi văn vở, nhưng chấp nhận được. Điểm cần sửa là 'lao cá' nên dùng 'cá chĩa' cho sát nghĩa hơn, hoặc giữ 'mũi chĩa'. Nhưng quan trọng nhất là 'mũi lao cá' nghe rất lạ trong tiếng Việt hiện đại, nên dùng 'cá chĩa' hoặc 'mũi chĩa'.",
+      "suggestion": "...đã rút cá chĩa ra khỏi người Hàn Nhất Mặc..."
+    },
+    "65": {
+      "issue": "Lỗi logic/dịch nghĩa: CN '将鱼钩穿了线' (luồn chỉ qua lưỡi câu) nhưng VI dịch 'luồn chỉ qua lưỡi câu, rồi đâm xuyên qua da thịt hắn'. Hành động 'đâm xuyên qua da thịt' ở đây là để cố định hoặc khâu, nhưng cách diễn đạt 'đâm xuyên qua' nghe như đang đâm thêm một nhát nữa gây đau, trong khi ngữ cảnh là Bác sĩ Triệu đang cố gắng giữ tỉnh táo và xử lý vết thương. Tuy nhiên, lỗi chính là 'cá chĩa' (harpoon) ở câu 59 và 'lưỡi câu' (fishhook) ở đây. CN dùng '鱼钩' (cá câu/lưỡi câu) ở đây có thể là lỗi trong bản gốc hoặc cách gọi khác, nhưng VI dịch 'lưỡi câu' là đúng. Vấn đề là 'đâm xuyên qua da thịt' nghe rất bạo lực và không khớp với 'bình thản'. Nên sửa thành 'khâu' hoặc 'cố định'.",
+      "suggestion": "Bác sĩ Triệu luồn chỉ qua lưỡi câu, rồi khâu chặt vào da thịt hắn trong chớp mắt."
+    }
+  }
+}

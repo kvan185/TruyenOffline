@@ -1,0 +1,298 @@
+{
+  "id": 5,
+  "model_pass1": "qwen/qwen3.8-27b",
+  "qc_issues": [
+    {
+      "id": 37,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    },
+    {
+      "id": 46,
+      "type": "HANZI_LEAK",
+      "issue": "Còn sót chữ Hán"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "cn": "第5章 医生",
+      "vi": "Chương 5: Bác sĩ"
+    },
+    {
+      "id": 1,
+      "cn": "“我……”白大褂看起来比其他人更加冷静，甚至连桌面上的那具尸体也影响不了他，“我叫赵海博，是一名医生，你们应该从我的穿着就能看出来。”",
+      "vi": "“Tôi…” Người mặc áo blouse trắng trông bình tĩnh hơn những người khác, ngay cả xác chết trên bàn cũng không làm anh ta nao núng, “Tôi tên là Triệu Hải Bác, là một bác sĩ, các người có thể nhìn vào trang phục của tôi để nhận ra điều đó.”"
+    },
+    {
+      "id": 2,
+      "cn": "他伸手扯了扯自己脏兮兮的白大褂，继续说道：“来这里之前，我正在给一位女士做手术。那女士得了脑室内肿瘤，肿瘤增长迅速，近半年来持续增大，已经引起了轻微脑积水，若不尽快开颅处理，会有生命危险。”",
+      "vi": "Anh ta kéo vạt áo blouse trắng bẩn thỉu của mình, tiếp tục nói: “Trước khi đến đây, tôi đang phẫu thuật cho một bệnh nhân nữ. Bà ấy bị u trong não thất, khối u phát triển nhanh chóng, liên tục to ra trong nửa năm qua, đã gây ra tình trạng phù não nhẹ. Nếu không phẫu thuật mở sọ sớm, bà ấy sẽ gặp nguy hiểm tính mạng.”"
+    },
+    {
+      "id": 3,
+      "cn": "“我选择的是额叶的手术入路，在CT定位下直接穿刺至脑室，其实这种手术每一次进行都伴随着相当大的风险，但那位女士为了长期陪伴自己年幼的儿子，选择了冒险。”",
+      "vi": "“Tôi chọn đường vào phẫu thuật qua thùy trán, dưới sự định vị của CT, tôi chọc thẳng vào não thất. Thực ra, loại phẫu thuật này mỗi lần thực hiện đều đi kèm rủi ro rất lớn, nhưng vì muốn ở bên con trai nhỏ của mình lâu dài, bà ấy đã chọn mạo hiểm.”"
+    },
+    {
+      "id": 4,
+      "cn": "“通常来说，手术室为了保证环境的稳定性，连微风都不可以有，可谁也没想到比风厉害的东西来了。”",
+      "vi": "“Thông thường, phòng mổ để đảm bảo sự ổn định của môi trường, thậm chí không được phép có cả một làn gió nhẹ, nhưng không ai ngờ thứ mạnh hơn gió đã ập đến.”"
+    },
+    {
+      "id": 5,
+      "cn": "“地震来临的时候，我刚刚取下那位女士的头骨，正在剪切硬脑膜，这一步若是出现问题，极容易造成大脑挫伤，留下毁灭性的后遗症。”",
+      "vi": "“Khi động đất xảy ra, tôi vừa mới lấy ra xương sọ của bệnh nhân nữ, đang trong quá trình cắt màng cứng. Bước này nếu có vấn đề, cực kỳ dễ gây chấn thương não, để lại di chứng hủy diệt.”"
+    },
+    {
+      "id": 6,
+      "cn": "“我当机立断，决定终止手术，将女士的头骨暂且盖回去。否则在到处扬尘的环境之下，那位女士的性命堪忧。”",
+      "vi": "“Tôi quyết định ngay lập tức, chấm dứt ca phẫu thuật, tạm thời đậy lại xương sọ của bệnh nhân. Nếu không, trong môi trường bụi bặm khắp nơi, tính mạng của bà ấy sẽ bị đe dọa.”"
+    },
+    {
+      "id": 7,
+      "cn": "“可我没想到这一步比我想象中的难度要大，我连站都站不稳，又怎么可能将一小块头骨准确无误的盖回去？”",
+      "vi": "“Nhưng tôi không ngờ bước này lại khó khăn hơn tôi tưởng. Tôi thậm chí còn không đứng vững, làm sao có thể đậy chính xác một mảnh xương sọ nhỏ trở lại?”"
+    },
+    {
+      "id": 8,
+      "cn": "“身旁的护士将我撞的东倒西歪，所有人都无法保持平衡。我在慌乱之中只能先用无菌床单将那位女士的头部盖上，然后马上转身组织众人撤离，可此时却被一辆医疗小推车撞到了腿，整个人摔到了地上。”",
+      "vi": "“Y tá bên cạnh va chạm khiến tôi ngã nghiêng ngả, tất cả mọi người đều không thể giữ thăng bằng. Trong lúc hoảng loạn, tôi chỉ có thể dùng khăn vô trùng che đầu bệnh nhân nữ, sau đó lập tức quay lại tổ chức mọi người sơ tán, nhưng lúc đó lại bị một xe đẩy y tế va vào chân, cả người ngã xuống đất.”"
+    },
+    {
+      "id": 9,
+      "cn": "“不等我重新站起来，手术室的天花板直接开裂了，我立刻就失去了意识。”",
+      "vi": "“Chưa kịp đứng dậy, trần nhà phòng mổ nứt toác, tôi lập tức mất ý thức.”"
+    },
+    {
+      "id": 10,
+      "cn": "众人听完医生的讲述，面色都不太自然。",
+      "vi": "Mọi người nghe xong lời kể của bác sĩ, sắc mặt đều không được tự nhiên."
+    },
+    {
+      "id": 11,
+      "cn": "在这段故事之中他使用了很多医学术语。",
+      "vi": "Trong câu chuyện này, anh ta đã sử dụng rất nhiều thuật ngữ y khoa."
+    },
+    {
+      "id": 12,
+      "cn": "这些术语当中若有一个词是瞎编的，任谁也无法识别。",
+      "vi": "Nếu có một từ trong số đó là bịa đặt, không ai có thể nhận ra."
+    },
+    {
+      "id": 13,
+      "cn": "“赵医生，你是哪里人？”健硕男人漫不经心的开口问道。",
+      "vi": "“Bác sĩ Triệu, anh là người ở đâu?” Người đàn ông vạm vỡ hỏi một cách hờ hững."
+    },
+    {
+      "id": 14,
+      "cn": "“我并不觉得有义务回答你的提问。”赵医生回答道，“我的故事已经讲完了。”",
+      "vi": "“Tôi không thấy mình có nghĩa vụ phải trả lời câu hỏi của anh.” Bác sĩ Triệu đáp, “Câu chuyện của tôi đã kể xong.”"
+    },
+    {
+      "id": 15,
+      "cn": "健硕男人张了张嘴，却没说什么。“该、该我了吗？”一个戴着眼镜的男生眼神闪烁了一会儿，说道，“我叫韩一墨，我是个……”",
+      "vi": "Người đàn ông vạm vỡ há miệng, nhưng không nói gì. “Đến… đến lượt tôi rồi sao?” Một nam sinh đeo kính lúng túng nhìn quanh, nói: “Tôi tên là Hàn Nhất Mặc, tôi là…”"
+    },
+    {
+      "id": 16,
+      "cn": "“等等。”山羊头忽然开口打断了韩一墨的发言。",
+      "vi": "“Khoan đã.” Đầu Dê Núi bỗng lên tiếng cắt ngang lời của Hàn Nhất Mặc."
+    },
+    {
+      "id": 17,
+      "cn": "这个举动把韩一墨吓了一跳，他不明所以的回过头去。",
+      "vi": "Hành động này khiến Hàn Nhất Mặc giật mình, anh ta quay đầu lại trong vẻ không hiểu chuyện gì."
+    },
+    {
+      "id": 18,
+      "cn": "“怎、怎么了？”",
+      "vi": "“Cái… cái gì vậy?”"
+    },
+    {
+      "id": 19,
+      "cn": "“到「中场休息时间」了。”山羊头讪笑着说道，“下面休息二十分钟。”",
+      "vi": "“Đến giờ ‘nghỉ giữa giờ’ rồi.” Đầu Dê Núi cười gượng, “Nghỉ hai mươi phút.”"
+    },
+    {
+      "id": 20,
+      "cn": "众人都有些不知所措。",
+      "vi": "Mọi người đều có vẻ lúng túng, không biết phải làm gì."
+    },
+    {
+      "id": 21,
+      "cn": "这种时候居然还有「中场休息时间」？",
+      "vi": "Vào lúc này mà lại còn có cả \"thời gian nghỉ giữa hiệp\" sao?"
+    },
+    {
+      "id": 22,
+      "cn": "齐夏看了一眼桌子中央的座钟，从醒来到现在，已经过去了半个小时。",
+      "vi": "Tề Hạ liếc nhìn chiếc đồng hồ đặt ở giữa bàn, từ lúc tỉnh dậy đến giờ đã trôi qua nửa tiếng."
+    },
+    {
+      "id": 23,
+      "cn": "现在是十二点半。",
+      "vi": "Bây giờ là mười hai giờ rưỡi."
+    },
+    {
+      "id": 24,
+      "cn": "“也就是说这个「休息」是强制性的。”齐夏心里默默念道着，“当十二点半时，无论讲述者是谁，都会强制休息二十分钟……”",
+      "vi": "\"Nghĩa là cái 'nghỉ' này mang tính bắt buộc.\" Tề Hạ thầm nghĩ trong lòng, \"Khi đến mười hai giờ rưỡi, bất kể người kể là ai, đều sẽ bị ép nghỉ hai mươi phút...\""
+    },
+    {
+      "id": 25,
+      "cn": "可是游戏才进行了三十分钟，如今光休息就要二十分钟？",
+      "vi": "Nhưng trò chơi mới chỉ diễn ra được ba mươi phút, mà giờ nghỉ ngơi đã chiếm mất hai mươi phút rồi sao?"
+    },
+    {
+      "id": 26,
+      "cn": "齐夏皱起眉头，他知道这并不是他要考虑的事情。",
+      "vi": "Tề Hạ nhíu mày, hắn biết đây không phải chuyện mình cần bận tâm."
+    },
+    {
+      "id": 27,
+      "cn": "这个游戏的举办者本来就是疯子，没必要用常人的思维去考虑。",
+      "vi": "Người tổ chức trò chơi này vốn đã là kẻ điên, không cần thiết phải dùng tư duy của người bình thường để suy xét."
+    },
+    {
+      "id": 28,
+      "cn": "于是他只能在心中一遍一遍的给自己洗脑。",
+      "vi": "Vì vậy, hắn chỉ có thể tự nhủ với bản thân trong đầu, lặp đi lặp lại như một bài thần chú."
+    },
+    {
+      "id": 29,
+      "cn": "“我叫李明，山东人。”",
+      "vi": "\"Tên tôi là Lý Minh, người Sơn Đông.\""
+    },
+    {
+      "id": 30,
+      "cn": "只有将这段话无数次的灌输给自己，轮到自己讲述时才可以脱口而出。",
+      "vi": "Chỉ có khi nhồi nhét câu nói này vào đầu vô số lần, đến lượt mình kể chuyện mới có thể thốt ra một cách tự nhiên."
+    },
+    {
+      "id": 31,
+      "cn": "众人都面露为难的静静等着。",
+      "vi": "Mọi người đều lộ vẻ khó xử, lặng lẽ chờ đợi."
+    },
+    {
+      "id": 32,
+      "cn": "说是「中场休息」，可是众人的气氛却更加压抑。",
+      "vi": "Dù gọi là \"nghỉ giữa hiệp\", nhưng bầu không khí giữa mọi người lại trở nên ngột ngạt hơn."
+    },
+    {
+      "id": 33,
+      "cn": "“请问……我们可以讲话吗？”健硕男人开口问山羊头。",
+      "vi": "\"Xin hỏi... chúng tôi có thể nói chuyện không?\" Người đàn ông vạm vỡ lên tiếng hỏi Đầu Dê Núi."
+    },
+    {
+      "id": 34,
+      "cn": "“噢，当然，你们现在是自由时间，我无权干涉。”",
+      "vi": "\"Ồ, tất nhiên rồi, bây giờ là thời gian tự do của các ngươi, ta không có quyền can thiệp.\""
+    },
+    {
+      "id": 35,
+      "cn": "健硕男人点了点头，又看向了赵医生：“赵医生，你到底是哪里人？”",
+      "vi": "Người đàn ông vạm vỡ gật đầu, rồi quay sang nhìn Bác sĩ Triệu: \"Bác sĩ Triệu, rốt cuộc ông là người ở đâu?\""
+    },
+    {
+      "id": 36,
+      "cn": "赵医生的面色沉了下来：“我说，你似乎从一开始就对我很不满，我为什么一定要告诉你我是哪里人？”",
+      "vi": "Sắc mặt Bác sĩ Triệu trầm xuống: \"Tôi nói nhé, dường như từ đầu đến giờ ông đều không hài lòng với tôi, tại sao tôi nhất định phải nói cho ông biết tôi là người ở đâu?\""
+    },
+    {
+      "id": 37,
+      "cn": "“你不要误会，我并没有恶意。”健硕男人声音沉稳的说道，“你说的越多，真实性就越强，既然大家都说了自己的家乡，你也没必要隐瞒了吧？”",
+      "vi": "\"Ông đừng hiểu lầm, tôi không có ác ý.\" Người đàn ông vạm vỡ nói với giọng trầm ổn, \"Ông nói càng nhiều, độ tin cậy càng cao.既然 mọi người đều đã nói về quê hương của mình, ông cũng không cần phải giấu giếm nữa chứ?\""
+    },
+    {
+      "id": 38,
+      "cn": "“说的越多，真实性就越强？”医生不置可否的摇了摇头，“我只知道「说多错多」，如果规则是绝对的，我现在的讲述不存在任何问题。况且我也不相信你们任何一个人。”",
+      "vi": "\"Nói càng nhiều, độ tin cậy càng cao sao?\" Bác sĩ Triệu lắc đầu, tỏ vẻ không đồng tình, \"Tôi chỉ biết rằng 'nói nhiều dễ sai'. Nếu quy tắc là tuyệt đối, thì lời kể của tôi hiện tại không hề có vấn đề gì. Hơn nữa, tôi cũng không tin bất kỳ ai trong số các ông.\""
+    },
+    {
+      "id": 39,
+      "cn": "“这话有些偏颇。”健硕男人说，“在场一共九个人，只有一个是敌人，你若是愿意和大家配合，我们可以齐心协力将那个说谎者揪出来，如今你越是隐瞒就越可疑，我已经是第二次问你了，你还要隐瞒吗？”",
+      "vi": "“Lời nói đó có phần thiên lệch.” Người đàn ông vạm vỡ nói, “Ở đây tổng cộng có chín người, chỉ có một kẻ là kẻ thù. Nếu anh sẵn lòng phối hợp với mọi người, chúng ta có thể đồng lòng vạch mặt Kẻ Nói Dối. Giờ đây, anh càng che giấu thì càng đáng nghi ngờ. Đây là lần thứ hai tôi hỏi anh rồi, anh vẫn muốn giấu giếm sao?”"
+    },
+    {
+      "id": 40,
+      "cn": "健硕男人看起来非常擅长盘问，仅仅几句话就将赵医生逼入了逻辑死角。",
+      "vi": "Gã đàn ông vạm vỡ trông cực kỳ lão luyện trong việc thẩm vấn, chỉ vài câu đã dồn Bác sĩ Triệu vào đường cùng về mặt logic."
+    },
+    {
+      "id": 41,
+      "cn": "他的话意思很明确。",
+      "vi": "Ý của hắn rất rõ ràng."
+    },
+    {
+      "id": 42,
+      "cn": "只有「说谎者」才不需要相信别人，毕竟他知道自己的身份。",
+      "vi": "Chỉ có «Kẻ Nói Dối» mới không cần tin tưởng người khác, bởi hắn biết rõ thân phận của mình."
+    },
+    {
+      "id": 43,
+      "cn": "如今医生继续隐瞒的话，反而会成为众矢之的。",
+      "vi": "Giờ đây, nếu bác sĩ tiếp tục che giấu, hắn sẽ trở thành mục tiêu bị tất cả tấn công."
+    },
+    {
+      "id": 44,
+      "cn": "可是能够成为脑科医生的人又怎么会是泛泛之辈，只见他冷哼一声，开口问道：“那你先回答我，你是谁？做什么的？”",
+      "vi": "Nhưng người có thể trở thành bác sĩ thần kinh sao lại là hạng tầm thường? Chỉ thấy hắn hừ lạnh một tiếng, lên tiếng hỏi: \"Vậy trước tiên hãy trả lời tôi, anh là ai? Làm nghề gì?\""
+    },
+    {
+      "id": 45,
+      "cn": "“我？”健硕男人没想到医生会忽然反将一军，表情有些不自然。",
+      "vi": "\"Tôi?\" Gã đàn ông vạm vỡ không ngờ bác sĩ lại đột ngột phản công, biểu cảm có chút bất tự nhiên."
+    },
+    {
+      "id": 46,
+      "cn": "“没错，既然在我讲述之后，你不依不饶的问我，那我也可以在你讲述之前先问问你。”赵医生笑了一下，“很公平吧？”",
+      "vi": "\"Đúng vậy,既然 sau khi tôi kể xong, anh cứ bám riết không buông để hỏi tôi, vậy tôi cũng có thể hỏi anh trước khi anh kể.\" Bác sĩ Triệu cười nhẹ, \"Rất công bằng chứ?\""
+    },
+    {
+      "id": 47,
+      "cn": "健硕男人思索了一下，点了点头，说道：“你说得对，我没有什么可以隐瞒的，我叫李尚武，是一名刑警。”",
+      "vi": "Gã đàn ông vạm vỡ suy nghĩ một lát, gật đầu nói: \"Anh nói đúng, tôi không có gì để che giấu. Tôi tên Lý Thượng Vũ, là một cảnh sát hình sự.\""
+    },
+    {
+      "id": 48,
+      "cn": "一句话出口，众人纷纷看向了他。",
+      "vi": "Một câu nói ra, mọi người đều nhìn về phía hắn."
+    },
+    {
+      "id": 49,
+      "cn": "在这个时候，「刑警」两个字给了众人想象不到的安全感。",
+      "vi": "Vào lúc này, hai chữ «cảnh sát hình sự» mang lại cho mọi người một cảm giác an toàn ngoài sức tưởng tượng."
+    },
+    {
+      "id": 50,
+      "cn": "“你是警察？！”医生愣了一下。",
+      "vi": "\"Anh là cảnh sát?!\" Bác sĩ Triệu sững người."
+    },
+    {
+      "id": 51,
+      "cn": "难怪从一开始就感觉这个男人在打探着什么，他也是第一个提出「要让所有人都活下去」的人，说不定他真的想救所有人出去。",
+      "vi": "Không lạ gì từ đầu lại cảm thấy gã đàn ông này đang dò la điều gì, hắn cũng là người đầu tiên đề xuất «phải để tất cả mọi người sống sót», biết đâu hắn thực sự muốn cứu tất cả mọi người thoát ra."
+    },
+    {
+      "id": 52,
+      "cn": "医生的态度很明显改观了不少：“如果是这样的话，那我对刚才的态度道歉，我是江苏人。”",
+      "vi": "Thái độ của bác sĩ rõ ràng đã thay đổi nhiều: \"Nếu là như vậy, thì tôi xin lỗi vì thái độ vừa nãy, tôi là người Giang Tô.\""
+    },
+    {
+      "id": 53,
+      "cn": "此时花臂男乔家劲的面色有些难看：“我说，赵医生，你要相信这位李警官吗？”",
+      "vi": "Lúc này, sắc mặt của gã đàn ông xăm hoa văn Kiều Gia Kính có chút khó coi: \"Tôi nói, Bác sĩ Triệu, anh có tin vị Cảnh sát Lý này không?\""
+    },
+    {
+      "id": 54,
+      "cn": "“嗯？”赵医生不明所以的看了看乔家劲，“你要说什么？”",
+      "vi": "\"Hả?\" Bác sĩ Triệu không hiểu gì, nhìn sang Kiều Gia Kính, \"Anh muốn nói gì?\""
+    },
+    {
+      "id": 55,
+      "cn": "乔家劲用手指敲了敲桌子，淡淡的说道：“现在不是「讲述时间」啊，换句话说……现在所有人都可以撒谎。”",
+      "vi": "Kiều Gia Kính dùng ngón tay gõ gõ lên mặt bàn, thản nhiên nói: \"Bây giờ không phải «thời gian kể chuyện» đâu, nói cách khác... bây giờ tất cả mọi người đều có thể nói dối.\""
+    }
+  ]
+}

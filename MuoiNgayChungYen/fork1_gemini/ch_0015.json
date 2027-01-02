@@ -1,0 +1,40 @@
+{
+  "id": 15,
+  "lines": 66,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung (Hán tự) '棘手' trong câu dịch, gây lỗi hiển thị và đọc.",
+      "suggestion": "Thay '棘手 (khó xử)' bằng 'khó xử' hoặc 'nan giải'."
+    },
+    "36": {
+      "issue": "Dịch sai nghĩa từ lóng '粉肠' (phấn trường - chỉ ruột non, thường dùng để chỉ người yếu ớt, nhát gan hoặc bộ phận sinh dục nam trong ngữ cảnh thô tục). Bản dịch 'phần ruột' quá trung tính và không truyền tải được sắc thái chế giễu/thô tục của nguyên tác, đồng thời 'cái phần ruột này' nghe rất gượng gạo trong tiếng Việt.",
+      "suggestion": "Dịch là 'cái thằng nhát gan này' hoặc 'cái đồ nhát gan này' để phù hợp với giọng điệu thô tục của Kiều Gia Kính."
+    },
+    "40": {
+      "issue": "Cụm 'cánh tay Cảnh sát Lý đã gần như tê liệt' dịch sai nghĩa gốc 'khó khăn trong việc cử động' (难以行动). 'Tê liệt' (paralysis) là trạng thái bệnh lý hoặc chấn thương nặng khiến mất cảm giác/chuyển động hoàn toàn, trong khi ngữ cảnh là Cảnh sát Lý đang cố gắng cắt dây nhưng bị giới hạn tầm với hoặc sức lực do tư thế, không phải bị tê liệt y khoa. Ngoài ra, 'mắt thấy' hơi văn chương, 'nhìn thấy' hoặc 'thấy' tự nhiên hơn.",
+      "suggestion": "Nhưng thấy Hàn Nhất Mặc chỉ còn cách bức tường chưa đầy ba mươi phân, cánh tay Cảnh sát Lý đã khó mà cử động được nữa."
+    },
+    "42": {
+      "issue": "Từ '条子' (tiáo tử) là biệt ngữ/slang chỉ cảnh sát (thường mang tính thân mật hoặc hơi thô, tương đương 'cảnh sát', 'ông chú', 'anh công an'). Dịch thành 'Cảnh sát!' nghe quá trang trọng và thiếu sắc thái của lời hô hào gấp gáp, thân mật giữa đồng đội/người quen. Trong bối cảnh khẩn cấp, nhân vật thường gọi tắt hoặc dùng từ thân mật hơn.",
+      "suggestion": "“Cảnh sát! Nhanh lên!” (Có thể giữ nguyên nếu muốn trung tính, nhưng 'Cảnh sát' ở đây là cách gọi trực tiếp. Nếu muốn sát nghĩa slang hơn có thể dùng 'Anh công an!' hoặc 'Cảnh sát!' vẫn chấp nhận được trong văn bản dịch, tuy nhiên 'Cảnh sát' là danh xưng chức vụ, không phải cách gọi trực tiếp như '条子'. Tuy nhiên, trong văn học dịch, 'Cảnh sát' thường được chấp nhận. Lỗi chính xác hơn là ở [40]. Xem xét lại [42]: '条子' là cách gọi cảnh sát. Dịch 'Cảnh sát' là ổn. Bỏ qua lỗi này nếu không có lỗi rõ ràng hơn. Chờ đã, [42] CN: “条子！快！” VI: “Cảnh sát! Nhanh lên!” -> Đây là cách gọi. Không có lỗi nghiêm trọng. Bỏ qua."
+    },
+    "44": {
+      "issue": "Cụm 'trông vô cùng kinh hoàng' dùng sai từ. 'Kinh hoàng' thường dùng để chỉ cảm giác sợ hãi của người chứng kiến hoặc sự việc gây sốc. Để mô tả ngoại hình máu me, bầm dập, nên dùng 'kinh tởm', 'đáng sợ' hoặc 'rùng rợn'. 'Kinh hoàng' không diễn tả được vẻ ngoài ghê rợn của vết thương.",
+      "suggestion": "trông vô cùng kinh tởm."
+    },
+    "50": {
+      "issue": "Từ 'Rốt cuộc' ở đầu câu dịch sai nghĩa của '毕竟' (bìng jìng). 'Bìng jìng' mang nghĩa 'dù sao thì', 'cuối cùng thì', 'vì lẽ rằng', dùng để giải thích lý do nền tảng. 'Rốt cuộc' thường dùng để hỏi kết quả cuối cùng hoặc nhấn mạnh sự bất ngờ. Ở đây là giải thích lý do tại sao phải nhét vải vào miệng.",
+      "suggestion": "Dù sao thì, con người trong trạng thái đau đớn tột cùng có thể cắn nát cả răng của chính mình."
+    },
+    "53": {
+      "issue": "Cụm 'sợi dây thừng dai dẳng' dịch sai nghĩa của '坚韧' (jiān rèn - kiên nhẫn/cứng cáp/dai). 'Dai dẳng' là tính từ chỉ sự lặp đi lặp lại, không chịu bỏ cuộc (thường dùng cho người hoặc hành vi). Dây thừng nên dùng 'dai', 'cứng', 'chắc chắn'.",
+      "suggestion": "sợi dây thừng dai cứng bị cắt đứt."
+    },
+    "62": {
+      "issue": "Cụm 'đẩy mạnh vai' dịch không sát với '推搡' (tuī sǎng - đẩy, hất, quơ tay). '推搡' mang nghĩa đẩy mạnh, có thể hơi thô hoặc thiếu kiềm chế, không chỉ đơn thuần là 'đẩy vai'. Ngoài ra, 'Đang làm cái quái gì vậy?' dịch '搞什么' là ổn, nhưng '推搡' cần từ mạnh hơn như 'hất', 'đẩy mạnh', 'quơ tay'.",
+      "suggestion": "bước tới hất mạnh vai Bác sĩ Triệu"
+    }
+  }
+}

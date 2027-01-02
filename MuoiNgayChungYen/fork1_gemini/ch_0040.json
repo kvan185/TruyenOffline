@@ -1,0 +1,48 @@
+{
+  "id": 40,
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 10,
+  "flagged": {
+    "13": {
+      "issue": "Lỗi dịch nghĩa: 'cứng đầu' (stubborn) không đúng với '结实' (sturdy/tough/physically robust). Nhân vật đang khen đối thủ chịu đòn tốt, không phải bướng bỉnh.",
+      "suggestion": "Thay 'cứng đầu' bằng 'cứng cáp' hoặc 'chịu đòn'."
+    },
+    "20": {
+      "issue": "Lỗi ngôi: Dùng 'Hắn' để chỉ Tề Hạ (nhân vật chính/ngôi thứ nhất) trong khi câu trước dùng 'Tề Hạ'. Trong văn phong tiểu thuyết, nhân vật chính thường được gọi bằng tên hoặc 'anh', tránh dùng 'hắn' (thường mang sắc thái xa cách hoặc dùng cho nhân vật phụ/kẻ địch) gây lộn xộn đại từ.",
+      "suggestion": "Thay 'Hắn' bằng 'Anh' hoặc 'Tề Hạ'."
+    },
+    "24": {
+      "issue": "Lỗi dịch nghĩa: '骗人仔' (Cái tên lừa đảo) bị dịch thành 'Cái tên lừa đảo kia' nhưng ngữ cảnh là Kiều Gia Kính gọi Tề Hạ với giọng thân mật/hài hước, 'kia' nghe hơi xa cách. Tuy nhiên, lỗi lớn hơn là 'ngáo' (drugged/high) không sát nghĩa '昏头' (dizzy/confused/lost it).",
+      "suggestion": "Thay 'bị ngáo' bằng 'mất trí' hoặc 'ngớ ngẩn'."
+    },
+    "35": {
+      "issue": "Lỗi dịch nghĩa: '粉肠' (phần ruột/phân tràng) là biệt danh hoặc cách gọi trêu chọc cho một nhóm người cụ thể trong truyện (có thể là 'Pink Intestines' hoặc tên nhóm). Dịch thành 'phần ruột' nghe như bộ phận cơ thể, thiếu tính chất tên riêng/biệt danh. Nếu đây là tên nhóm, cần giữ nguyên hoặc dịch sát hơn (ví dụ: 'đám Ruột Phấn' nếu là tên riêng, hoặc 'đám người kia' nếu là cách gọi ẩn dụ). Tuy nhiên, dựa trên ngữ cảnh 'đám... kia', có thể là biệt danh. Lỗi chính là 'phần ruột' nghe rất khó hiểu và không tự nhiên trong tiếng Việt.",
+      "suggestion": "Kiểm tra lại tên riêng/biệt danh. Nếu là tên nhóm, nên dùng 'đám [Tên Nhóm]'. Nếu là cách gọi ẩn dụ, có thể dùng 'đám người kia' hoặc giữ nguyên âm nếu là tên riêng."
+    },
+    "43": {
+      "issue": "Lỗi dịch nghĩa và phong cách: '小眼镜' (Tiểu Kính Nhãn) là biệt danh chỉ người đeo kính, không phải 'Cậu kính nhỏ'. Cụm 'Cậu kính nhỏ' nghe rất gượng gạo, không tự nhiên trong tiếng Việt. Ngoài ra, '喂' (Wei) là lời gọi thô, 'Này' hơi nhẹ, nên dùng 'Ê' hoặc 'Này, tránh ra' cho sát giọng quát.",
+      "suggestion": "Thay 'Cậu kính nhỏ' bằng 'Tiểu Kính Nhãn' (hoặc 'Kính Nhãn' tùy ngữ cảnh, nhưng giữ nguyên biệt danh là tốt nhất để phân biệt nhân vật). Sửa câu: \"Ê! Tránh ra!\" Người đàn ông trung niên gầm lên, \"Tiểu Kính Nhãn! Mau đến giúp!\""
+    },
+    "54": {
+      "issue": "Lỗi nhất quán tên riêng: Trước đó (dòng 43, 59, 61, 63) dịch là 'Cậu kính nhỏ' hoặc 'Tiểu Kính Kinh' (sai chính tả/phiên âm), ở đây lại dùng 'Cậu kính nhỏ'. Cần thống nhất. 'Tiểu Kính Kinh' là phiên âm sai (Kinh vs Nhãn). 'Cậu kính nhỏ' là dịch nghĩa gượng. Nên dùng 'Tiểu Kính Nhãn' hoặc 'Kính Nhãn' cho gọn và đúng biệt danh.",
+      "suggestion": "Thay 'Cậu kính nhỏ' bằng 'Tiểu Kính Nhãn'. Sửa câu: \"Tiểu Kính Nhãn thấy vậy vội vàng chạy lên, giọng nói đầy van xin: \"Anh ơi... không cần đến mức đó, không cần đến mức đó đâu... Anh hãy buông Lão Lữ trước đã...\"\""
+    },
+    "56": {
+      "issue": "Còn sót chữ Hán; Lỗi từ vựng: 'l狼狈' (lảng lệ) là từ Hán Việt, trong tiếng Việt hiện đại thường dùng 'lếch thếch', 'bất kham', 'lộn xộn' hoặc 'bầm dập'. Dùng 'l狼狈' trong văn xuôi hiện đại nghe rất lạc quẻ, giống văn kiếm hiệp cổ.",
+      "suggestion": "Thay 'trông có phần狼狈' bằng 'trông có phần lếch thếch' hoặc 'trông có phần bất kham'."
+    },
+    "60": {
+      "issue": "Lỗi sai nghĩa/mất chi tiết: CN '捏住了对方的脸颊' (nhiếp trụ đối phương chi liệt giáp - nắm/nhéo má đối phương) và '一只大拇指按在了碎裂的眼镜上' (một ngón cái ấn lên kính vỡ). Bản dịch bỏ mất động tác 'nắm/nhéo má' và chỉ nói 'dùng ngón cái ấn thẳng lên tròng kính'. Việc nắm má là chi tiết quan trọng thể hiện sự kiểm soát và đe dọa trực tiếp, không chỉ là ấn kính.",
+      "suggestion": "Bổ sung chi tiết nắm má. Sửa câu: \"Sắc mặt Tề Hạ lạnh buốt, lập tức đưa tay kia ra. Lần này hắn không siết cổ đối phương, mà nhéo chặt lấy má đối phương, ngón cái ấn thẳng lên tròng kính đã vỡ nát.\""
+    },
+    "61": {
+      "issue": "Lỗi nhất quán tên riêng: 'Tiểu Kính Kinh' là phiên âm sai (Kinh thay vì Nhãn) và không nhất quán với các dòng trước (dùng 'Cậu kính nhỏ'). Cần thống nhất dùng 'Tiểu Kính Nhãn' hoặc 'Kính Nhãn'.",
+      "suggestion": "Thay 'Tiểu Kính Kinh' bằng 'Tiểu Kính Nhãn'."
+    },
+    "63": {
+      "issue": "Lỗi nhất quán tên riêng và đại từ: 'Tiểu Kính Kinh' (sai chính tả/phiên âm). Ngoài ra, nhân vật này xưng hô với Tề Hạ là '大哥' (Đại ca/Anh lớn), nhưng trong câu cuối lại dùng 'các anh' (số nhiều) khi nói 'các anh nói gì chúng tôi cũng nghe theo'. CN là '你们说啥我们都听' (Các người nói gì chúng tôi cũng nghe), ở đây 'các người' có thể bao gồm cả Tề Hạ và người đàn ông trung niên, hoặc chỉ Tề Hạ. Tuy nhiên, việc dùng 'Tiểu Kính Kinh' là lỗi chính tả/phiên âm rõ ràng.",
+      "suggestion": "Thay 'Tiểu Kính Kinh' bằng 'Tiểu Kính Nhãn'. Kiểm tra lại đại từ: Nếu chỉ nói với Tề Hạ, nên dùng 'anh' hoặc 'các anh' (nếu bao gồm cả nhóm). Giữ nguyên 'các anh' nếu ngữ cảnh bao gồm cả người đàn ông trung niên, nhưng cần sửa tên."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 50,
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "50": {
+      "issue": "Sai nghĩa từ khóa: CN '还' trong ngữ cảnh '还……挺香的' mang nghĩa 'khá/không ngờ' (surprisingly), không phải 'còn' (still). Dịch 'Còn… khá thơm' nghe như đang so sánh hoặc tiếp nối trạng thái trước đó, làm mất đi sắc thái bất ngờ nhẹ nhàng của nhân vật.",
+      "suggestion": "Thay 'Còn… khá thơm đấy.' bằng 'Hóa ra… khá thơm đấy.' hoặc 'Không ngờ… khá thơm đấy.'"
+    },
+    "66": {
+      "issue": "Sai nghĩa tên riêng/đại từ khóa: CN '乔爷' (Kiều Gia/Chú Kiều - cách gọi thân mật, tôn trọng tuổi tác trong bối cảnh xã hội đen/đường phố) bị dịch thành 'Kiều Gia' (chỉ là họ + gia, thiếu chữ '爷' mang nghĩa 'ông/chú' hoặc 'bà' tùy ngữ cảnh, ở đây là 'Kiều Gia' nghe rất lạ và thiếu tính cách). Ngoài ra, 'gấu móng' là cách dịch gượng ép cho '熊掌' (chân gấu), nên dùng 'chân gấu' cho thống nhất và tự nhiên.",
+      "suggestion": "Thay 'Kiều Gia' bằng 'Kiều Gia' (nếu giữ nguyên họ tên) hoặc 'Chú Kiều'/'Kiều Gia' (tùy phong cách, nhưng 'Kiều Gia' trong bản dịch hiện tại thiếu chữ '爷' nên nghe cụt lủn). Đề xuất: 'Từ nay gọi ta là \"Kiều Gia\" (hoặc \"Chú Kiều\")... Cả đời Kiều Gia nếm trải đủ thứ rác rưởi còn nhiều hơn cả chân gấu mà ngươi từng ăn.'"
+    },
+    "74": {
+      "issue": "Sai nghĩa từ khóa: CN '珍馐' (trân hiu) nghĩa là 'món ngon quý hiếm', 'đặc sản'. Bản dịch ghi 'trân châu (món ngon quý hiếm)' là sai hoàn toàn về nghĩa gốc của từ 'trân châu' (ngọc trai). Việc thêm chú thích trong ngoặc đơn phá vỡ dòng chảy văn học và gây nhiễu.",
+      "suggestion": "Thay 'trân châu (món ngon quý hiếm)' bằng 'đặc sản' hoặc 'món ngon quý hiếm'."
+    }
+  }
+}

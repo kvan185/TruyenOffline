@@ -1,0 +1,36 @@
+{
+  "id": 19,
+  "lines": 83,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "22": {
+      "issue": "Lỗi ngữ nghĩa và cấu trúc câu: 'Lợi dụng lúc ngươi còn sống' nghe rất gượng gạo và sai ngữ cảnh. Nguyên văn '趁你还活着' mang nghĩa 'Trong khi ngươi vẫn còn sống' (cảnh báo rằng nếu không buông tay, hắn sẽ chết hoặc bị trừng phạt), không phải là 'lợi dụng' (exploit).",
+      "suggestion": "Trong khi ngươi vẫn còn sống, ta khuyên ngươi nên buông tay sớm."
+    },
+    "24": {
+      "issue": "Lỗi dịch thuật từ khóa: '蛇头人' (kẻ đầu rắn / Nhân Xà) bị dịch thành 'kẻ đầu rắn' ở đây nhưng trước đó (dòng 20, 21) đã dùng 'Nhân Xà' hoặc 'kẻ đầu rắn' không nhất quán. Tuy nhiên, lỗi chính là 'sắp sửa đập vào mặt' - nguyên văn '眼看就要飞到' (nhìn như sắp bay vào), dịch 'đập vào' là chấp nhận được nhưng 'kẻ đầu rắn' nên thống nhất với tên riêng 'Nhân Xà' hoặc giữ 'kẻ đầu rắn' nếu coi là mô tả. Vấn đề lớn hơn là 'kéo lại cánh tay' - nguyên văn '拉住了手臂' (giữ/kéo cánh tay), 'kéo lại' hơi thiếu tự nhiên, nên dùng 'giữ chặt' hoặc 'khóa chặt'.",
+      "suggestion": "Kiều Gia Kính dùng lực giơ nắm đấm, sắp sửa đập vào mặt Nhân Xà thì bị Cảnh sát Lý giữ chặt cánh tay."
+    },
+    "25": {
+      "issue": "Lỗi chính tả/ngôn ngữ: 'quên cái tên bị đập nát sọ rồi sao?' - 'cái tên' là từ lóng, phù hợp với ngữ cảnh, nhưng 'rồi sao' thừa chữ 'sao' nếu so với '忘了...了?' (Quên... rồi?). Câu 'Nếu bọn họ đều là một loại người' - 'một loại người' nghe hơi máy móc, nên là 'cùng một loại' hoặc 'giống hệt nhau'.",
+      "suggestion": "Này, ngươi quên cái tên bị đập nát sọ rồi chứ? Nếu bọn họ đều giống hệt nhau, ngươi định đánh bại họ thế nào?"
+    },
+    "27": {
+      "issue": "Lỗi ngữ nghĩa: 'nhất định ta sẽ cho bọn họ một bài học nhớ đời' - Nguyên văn '给他们好看的' (cho họ xem cái hay/cái đẹp, nghĩa bóng là trừng phạt nặng). 'Bài học nhớ đời' là cách dịch an toàn nhưng hơi nhạt. Tuy nhiên, lỗi chính là 'Đừng lo, chúng ta không phải sắp ra ngoài được rồi sao?' - 'không phải... sao' là cấu trúc câu hỏi tu từ, nhưng nguyên văn '我们不是能出去了吗?' mang nghĩa khẳng định 'Chúng ta chẳng phải đã có thể ra ngoài rồi sao?'. Cách dịch hiện tại hơi lộn xộn về mặt ngữ pháp tiếng Việt.",
+      "suggestion": "Đừng lo, chúng ta chẳng phải đã có thể ra ngoài rồi sao? Chỉ cần ra được, nhất định ta sẽ cho bọn họ một bài học đích đáng."
+    },
+    "37": {
+      "issue": "Lỗi dịch thuật: 'Thật đáng kích động!' - 'Kích động' thường mang nghĩa tiêu cực (bạo loạn, kích động đám đông) hoặc y khoa (kích thích). Nguyên văn '令人振奋' nghĩa là 'kích thích, phấn khích, hào hứng'.",
+      "suggestion": "Thật đáng phấn khích!"
+    },
+    "39": {
+      "issue": "Lỗi dùng từ: 'hiện thực hóa mọi ý tưởng' - 'Hiện thực hóa' là từ Hán Việt nặng nề, hơi lạc quẻ trong văn phong hành động/thám hiểm hiện đại. Nên dùng 'thực hiện' hoặc 'biến... thành hiện thực'.",
+      "suggestion": "Hắn có thể biến mọi ý tưởng thành hiện thực!"
+    },
+    "71": {
+      "issue": "Lọt tiếng Anh 'game' trong câu văn tiếng Việt, gây mất nhất quán về văn phong tiểu thuyết.",
+      "suggestion": "Thay 'trò “game” gì' thành 'trò chơi gì' hoặc 'cuộc chơi gì'."
+    }
+  }
+}

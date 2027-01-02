@@ -1,0 +1,68 @@
+{
+  "id": 44,
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu cứng. 'Đoàn hình lặng lẽ vốn gọn gàng' là cách dịch máy móc của '原本整齐的队伍' (đội hình vốn gọn gàng), 'lặng lẽ' (quietly) không có trong bản gốc và gây hiểu nhầm. 'Đen Gấu' là cách dịch sai tên riêng '黑熊' (Hắc Hùng/Đen Gấu là tên nhân vật nhưng 'Đen Gấu' nghe như mô tả màu sắc + loài, tuy nhiên trong ngữ cảnh này 'Hắc Hùng' hoặc giữ nguyên 'Hắc Hùng' thường phổ biến hơn, nhưng nếu đã khóa 'Đen Gấu' thì chấp nhận. Tuy nhiên, lỗi chính là cụm 'Đoàn hình lặng lẽ vốn gọn gàng tan rã' rất lộn xộn.",
+      "suggestion": "Đội hình vốn gọn gàng tan rã trong chớp mắt, mọi người tán loạn chạy trốn, nhưng Hắc Hùng chỉ đuổi theo Tiểu Nhãn Kính."
+    },
+    "4": {
+      "issue": "Lỗi đơn vị đo lường lạc quẻ. 'milimet' là đơn vị đo lường kỹ thuật, không phù hợp với văn phong tiểu thuyết hành động/huyền nghi. Bản gốc '分毫' (phân hào) nghĩa là một chút, không di chuyển được. 'Milimet' nghe rất gượng gạo và hiện đại hóa quá mức so với bối cảnh.",
+      "suggestion": "Đôi chân của Tiểu Nhãn Kính hoàn toàn không nghe lời, ngã quỵ trên đất, không thể nhúc nhích dù một chút."
+    },
+    "7": {
+      "issue": "Lỗi lặp từ và sai nghĩa. 'ngửi mũi lên khuôn mặt' là cách dịch sai của '嗅了嗅...脸庞'. 'Ngửi mũi' là hành động dùng mũi để ngửi, nhưng 'lên khuôn mặt' nghe như đang ngửi lên bề mặt mặt người một cách kỳ quặc. Bản gốc là dùng mũi ngửi mùi trên mặt đối phương.",
+      "suggestion": "Hắc Hùng đưa mũi lại, ngửi ngửi khuôn mặt của Tiểu Nhãn Kính."
+    },
+    "13": {
+      "issue": "Sai nghĩa cảm xúc. 'Bối rối' (confused) không đúng với '一怔' (chết sững/sững sờ). 'Chết sững' thể hiện sự bất ngờ, shock mạnh hơn là bối rối.",
+      "suggestion": "Giây tiếp theo, cánh cổng sắt ở xa bất ngờ mở ra, Hắc Hùng chết sững."
+    },
+    "14": {
+      "issue": "Lỗi dịch nghĩa. '哀嚎' là tiếng rú lên đau đớn/khóc than thảm thiết, không phải 'thở than' (sighing/complaining). 'Thở than' nhẹ nhàng quá so với cảnh bị hút vào cổng sắt.",
+      "suggestion": "Ngay lập tức, một lực hút mạnh mẽ bùng phát từ cánh cổng, Hắc Hùng như tờ giấy lay động trong gió, rú lên một tiếng đau đớn, rồi nhanh chóng bị một vật vô hình kéo vào bên trong."
+    },
+    "20": {
+      "issue": "Lỗi dịch tên trò chơi và đại từ. 'Cú Đập Chim' là cách dịch sai của '老鹰捉小鸡' (Đại Bàng Bắt Gà Con). 'Ngươi' dùng để xưng hô với Tề Hạ trong ngữ cảnh thân mật/bạn bè có thể hơi cứng, nhưng chấp nhận được. Lỗi chính là tên trò chơi.",
+      "suggestion": "“Mình thua…” Kiều Gia Kính giãn cơ thể đau nhói, ôm bụng rên rỉ, nói bằng giọng mệt mỏi, “Thật không dễ dàng, kẻ lừa dối, may mà có trò ‘Đại Bàng Bắt Gà Con’ của cậu.”"
+    },
+    "30": {
+      "issue": "Lỗi dịch nghĩa. 'Lão Lý nhấc kính nhỏ lên' là cách dịch sai của '老吕把小眼镜扶了起来'. '扶' là đỡ, giúp đứng dậy, không phải 'nhấc' (lift up). 'Kính nhỏ' là cách gọi thân mật của Tiểu Nhãn Kính, nên giữ nguyên tên gọi hoặc dùng 'Tiểu Nhãn Kính' cho rõ nghĩa, 'kính nhỏ' nghe như vật dụng.",
+      "suggestion": "Lão Lý đỡ Tiểu Nhãn Kính đứng dậy, cả nhóm hỗ trợ nhau chậm rãi lên cầu thang, tới phòng đã đặt ghế trước đó."
+    },
+    "33": {
+      "issue": "Lỗi dịch nghĩa. 'Đánh bại bọn chúng' (defeat them) không đúng với '揍这些人一顿' (đánh cho bọn chúng một trận). 'Đánh bại' mang nghĩa chiến thắng trong cuộc thi/trận đấu, còn 'đánh' là hành động bạo lực thể xác.",
+      "suggestion": "“Đồ chết tiệt…” Kiều Gia Kính lẩm bẩm, “Một ngày nào đó tôi sẽ đánh cho bọn chúng một trận.”"
+    },
+    "39": {
+      "issue": "Lỗi dịch nghĩa. 'Người đầu bò' (bull-headed person) là cách dịch sai của '牛头人' (Minotaur/Người đầu trâu). Trong ngữ cảnh này, Địa Ngưu là một thực thể có đầu trâu, không phải 'người đầu bò' (thường dùng cho người có đầu bò trong game/fantasy, nhưng 'trâu' là từ chính xác hơn cho '牛'). Tuy nhiên, 'người đầu trâu' là cách gọi chuẩn hơn.",
+      "suggestion": "“Cái gì…” Tề Hạ nhăn mặt, cảm thấy đầu đau như sắp nổ tung, nhanh chóng ôm trán, hỏi người đầu trâu, “Trò chơi đã kết thúc mà không ai về, nghĩa là họ đều chết sao…?”"
+    },
+    "54": {
+      "issue": "Sai nghĩa nghiêm trọng: '我靠' là thán từ chửi thề/sửng sốt (tương đương 'Fuck'/'Damn'), không phải 'Đúng thật'. Ngoài ra, 'Cô mắt kính' là cách gọi gượng ép, nên giữ nguyên 'Kính nhỏ' cho nhất quán với các dòng trước (43, 45).",
+      "suggestion": "“Trương Sơn! Trương Sơn!” Kính nhỏ hớn hở chạy tới, “Tuyệt vời! Anh không sao… Chết tiệt!!!”"
+    },
+    "55": {
+      "issue": "Thiếu nhất quán về nhân vật: Dòng 54 dùng 'Cô mắt kính', dòng 55 cũng dùng 'Cô mắt kính', trong khi dòng 43, 45 dùng 'Kính nhỏ'. Nên thống nhất dùng 'Kính nhỏ'.",
+      "suggestion": "Kính nhỏ hét lên một tiếng, lập tức lùi lại một bước."
+    },
+    "59": {
+      "issue": "Sai nghĩa: '抓痕' là vết cào/vết xước (do móng vuốt), không phải 'vết cắn'. 'Cây gỗ to' nghe hơi thô, nên dùng 'cành cây to' hoặc 'thân cây to' cho tự nhiên hơn.",
+      "suggestion": "Toàn thân anh ngập trong máu, ngực còn có ba vết cào sâu, cánh tay phải kẹp hai thứ đen kịt như hai thân cây to."
+    },
+    "61": {
+      "issue": "Sai ngữ cảnh văn hóa: '靓女仔' là tiếng Quảng Đông/Pháp Việt cổ, mang nghĩa 'cô gái xinh đẹp' nhưng cách dịch 'Các cô gái xinh đẹp' nghe rất sáo rỗng và không khớp với giọng điệu đường phố của Kiều Gia Kính. Nên dịch thoáng hơn là 'Nàng ơi' hoặc 'Các cô ơi' tùy ngữ cảnh thân mật, hoặc giữ nguyên tính chất gọi chung. Tuy nhiên, 'Các cô gái xinh đẹp' quá dài dòng. 'Nàng ơi' hoặc 'Các cô' là đủ. Nhưng vì là gọi chung 2 người, 'Các cô' hoặc 'Nàng ơi' (nếu thân). Ở đây Kiều Gia Kính gọi cả Điềm Điềm và Lâm Cầm. 'Các cô' là an toàn nhất. Hoặc 'Nàng ơi' nếu muốn giữ chút màu sắc. Nhưng 'Các cô gái xinh đẹp' là lỗi dịch cứng.",
+      "suggestion": "“Các cô ơi!” Kiều Gia Kính quét mắt lên hai người, “Các người không sao chứ?”"
+    },
+    "66": {
+      "issue": "Lỗi cấu trúc câu: 'mà nếu là một con gấu đen! Thế nào trên đời này có thể đánh bại được gấu đen chứ?' Câu hỏi tu từ bị dịch lộn xộn, mất đi sự nhấn mạnh 'Đó là gấu đen mà!'.",
+      "suggestion": "“Thôi, đừng nhắc nữa…” Kiều Gia Kính lẩm bẩm, “Nếu đối phương là người thì còn đỡ, đằng này là một con gấu đen! Trên đời này ai mà đánh lại được gấu đen chứ?”"
+    },
+    "72": {
+      "issue": "Sai nghĩa: '不客气' trong ngữ cảnh này (khiêu khích/đùa cợt) nghĩa là 'không nể nang', 'không kiêng nể', 'dám làm', không phải 'không khiêm nhường' (khách sáo). 'Cái…' dịch từ '干' (cái quái gì/đáng chết) nên giữ nguyên hoặc dùng 'Chết tiệt'.",
+      "suggestion": "Trương Sơn ném hai thứ kẹp dưới nách xuống đất, rồi ngồi phịch xuống ghế với vẻ mệt mỏi: “Chết tiệt… Địa Ngưu, anh thật là không nể nang, cái thứ ‘gấu’ này cũng chuẩn bị sẵn rồi sao?”"
+    }
+  }
+}

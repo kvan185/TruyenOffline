@@ -1,0 +1,48 @@
+{
+  "id": 29,
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch \"Lẽ nào anh vừa rồi có lời chưa nói hết?\" lủng lẳng, không tự nhiên trong tiếng Việt.",
+      "suggestion": "«Anh vừa rồi có lời chưa nói hết?», hoặc «Anh có câu gì chưa nói hết không?»."
+    },
+    "5": {
+      "issue": "Câu \"Anh nên lo cho hoàn cảnh của chính mình đi\" dùng từ \"lo cho\" không phù hợp, gây lủng lẳng.",
+      "suggestion": "«Anh nên lo cho hoàn cảnh của mình đi» hoặc «Anh nên lo cho bản thân mình»."
+    },
+    "14": {
+      "issue": "Câu \"Giờ muốn sống sót thuận lợi\" cú pháp không chuẩn, thiếu từ chỉ cách thức.",
+      "suggestion": "«Giờ muốn sống sót một cách thuận lợi» hoặc «Giờ muốn sống sót một cách dễ dàng»."
+    },
+    "15": {
+      "issue": "Câu \"Hắn muốn đến đây để xác nhận một điều\" dùng đại từ \"hắn\" không đồng nhất với ngôi thứ ba số ít đã dùng cho các nhân vật nam khác.",
+      "suggestion": "«Anh muốn đến đây để xác nhận một điều» hoặc «Cậu muốn đến đây để xác nhận một điều»."
+    },
+    "30": {
+      "issue": "Từ \"dường như\" bị viết thiếu chữ \"ư\" thành \"dường\".",
+      "suggestion": "Sửa thành «dường như»."
+    },
+    "32": {
+      "issue": "Câu \"đánh vỡ đầu\" không chuẩn, nên dùng \"đập vỡ đầu\".",
+      "suggestion": "«đập vỡ đầu»."
+    },
+    "35": {
+      "issue": "Câu \"các phòng khác đều có người chết\" thiếu cấu trúc, gây khó hiểu.",
+      "suggestion": "«các phòng khác cũng đều có người chết» hoặc «các phòng khác đều đang xảy ra tử vong»."
+    },
+    "53": {
+      "issue": "Lỗi xưng hô không nhất quán và sai ngữ cảnh. Trong cùng một câu, người dịch dùng 'Thằng nhóc' (gọi Tề Hạ) nhưng lại dùng 'cậu' (gọi Tề Hạ) ở vế sau ('mạng của cậu'). Ngoài ra, 'Thằng nhóc' mang sắc thái thô lỗ, thiếu sự uy nghiêm/bí ẩn của một nhân vật cổ quái như ông lão này, trong khi 'cậu' lại quá thân mật/hiện đại so với bối cảnh 'lão già' đang nói chuyện với người trẻ.",
+      "suggestion": "Thống nhất xưng hô. Gợi ý: 'Thiếu niên, tôi biết đáp án rồi! Chính là ‘Cược Mạng’! Chỉ cần cược mạng của ngươi, mọi chuyện đều dễ dàng!' (Dùng 'ngươi' hoặc 'thiếu niên' cho phù hợp với khí chất nhân vật)."
+    },
+    "61": {
+      "issue": "Lỗi đại từ nhảy ngôi và sai sắc thái. Ông lão đang nói chuyện với nhóm người (bao gồm Tề Hạ, Kiều Gia Kính...), nhưng lại dùng 'các ngươi' (thường mang nghĩa kẻ dưới nói với kẻ trên, hoặc kẻ thù, hoặc cổ trang nặng). Trong bối cảnh hiện đại, một ông lão bí ẩn nói với nhóm người trẻ nên dùng 'các cậu' hoặc 'bọn cậu' để tự nhiên hơn, tránh cảm giác lạc quẻ kiểu kiếm hiệp.",
+      "suggestion": "Thay 'các ngươi' bằng 'các cậu' hoặc 'bọn cậu'. Cụm: 'Thì ra là vậy… các cậu… đã gặp ‘Thiên Long’ rồi…'"
+    },
+    "64": {
+      "issue": "Lỗi đại từ 'Hắn'. Trong văn học hiện đại tiếng Việt, 'hắn' thường mang nghĩa tiêu cực, xa cách hoặc dùng cho nam giới khi người kể chuyện có ác cảm. Ở đây, dù ông lão có vẻ điên rồ, nhưng việc dùng 'hắn' đột ngột sau khi đã dùng 'ông lão' ở các dòng trước (50, 51, 52, 53...) tạo cảm giác thiếu nhất quán. Nên giữ 'ông lão' hoặc 'lão' để duy trì sự liên kết nhân vật.",
+      "suggestion": "Thay 'Hắn' bằng 'Lão' hoặc 'Ông lão'. Cụm: 'Lão vừa lẩm bẩm vừa bước xa dần, bóng lưng trông vô cùng cô độc.'"
+    }
+  }
+}

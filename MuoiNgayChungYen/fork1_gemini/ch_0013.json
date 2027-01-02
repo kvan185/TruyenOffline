@@ -1,0 +1,28 @@
+{
+  "id": 13,
+  "lines": 105,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "74": {
+      "issue": "Lỗi dịch nghĩa từ lóng/slang: '靓仔' (liang zai) là cách gọi thân mật, suồng sã kiểu Quảng Đông/Trung Quốc dành cho nam giới, tương đương 'anh bạn', 'mày', 'cậu' hoặc 'bro'. Dịch thành 'Đẹp trai' nghe rất gượng gạo, thiếu tự nhiên trong ngữ cảnh đối thoại căng thẳng giữa các nhân vật, và không truyền tải đúng sắc thái thân mật/hơi trêu chọc của nguyên tác.",
+      "suggestion": "Thay 'Đẹp trai' bằng 'Anh bạn' hoặc 'Cậu' để phù hợp với ngữ cảnh và mối quan hệ giữa Kiều Gia Kính và Tề Hạ."
+    },
+    "94": {
+      "issue": "Sai nghĩa nghiêm trọng: CN '呼吸声' (tiếng thở) bị dịch thành 'tiếng thở dài' (sigh). Trong bối cảnh căng thẳng, nhân vật đang nín thở hoặc thở gấp, không phải thở dài thườn thượt.",
+      "suggestion": "chỉ có tiếng thở gấp vang vọng giữa đám đông."
+    },
+    "99": {
+      "issue": "Sai từ vựng: CN '鱼叉' là 'cá lao' (harpoon/spear dùng để bắt cá), không phải 'lao cá' (động từ) hay 'chiếc lao cá' (cấu trúc lủng củng). 'Lao cá' thường dùng cho động tác, còn danh từ chỉ vũ khí nên dùng 'cá lao' hoặc 'mũi lao'.",
+      "suggestion": "Lực của mũi cá lao lớn đến bất thường..."
+    },
+    "102": {
+      "issue": "Sai từ vựng: CN '鱼叉' là 'cá lao', không phải 'giáo cá'. 'Giáo' là vũ khí chiến đấu, 'cá lao' là dụng cụ săn bắt, phù hợp hơn với ngữ cảnh sinh tồn/bẫy bẫy.",
+      "suggestion": "Mặt bàn trước mặt Tiêu Nhiễm bỗng bị một mũi cá lao xuyên thủng..."
+    },
+    "103": {
+      "issue": "Sai từ vựng: CN '鱼叉' là 'cá lao', không phải 'giáo cá'.",
+      "suggestion": "Tề Hạ quay đầu lại, phát hiện mũi cá lao ấy đã dừng lại ở khoảng cách chỉ chừng hai ba phân trước mắt Tiêu Nhiễm."
+    }
+  }
+}

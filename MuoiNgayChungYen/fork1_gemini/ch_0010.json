@@ -1,0 +1,40 @@
+{
+  "id": 10,
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "26": {
+      "issue": "Sai từ khóa: CN là 羊头人 (Đầu Dê Núi), VI dịch thành Nhân Dương (人羊). Nhân Dương là tên riêng khác đã khóa trong từ điển, không phải Đầu Dê Núi.",
+      "suggestion": "Thay 'Nhân Dương' bằng 'Đầu Dê Núi'."
+    },
+    "27": {
+      "issue": "Sai từ khóa: CN là 羊头人 (Đầu Dê Núi), VI dịch thành Nhân Dương. Ngoài ra, 'Điếu gia thán' là cách dịch gượng ép cho 冚家铲 (tiếng Quảng Đông nghĩa là 'đồ khốn'/'đồ khỉ'), nên dùng từ thô tục phù hợp ngữ cảnh hơn.",
+      "suggestion": "Thay 'Nhân Dương' bằng 'Đầu Dê Núi'. Thay 'Điếu gia thán' bằng 'Đồ khốn' hoặc 'Đồ khỉ'."
+    },
+    "31": {
+      "issue": "Sai từ khóa: CN là 羊头人 (Đầu Dê Núi), VI dịch thành Nhân Dương.",
+      "suggestion": "Thay 'Nhân Dương' bằng 'Đầu Dê Núi'."
+    },
+    "32": {
+      "issue": "Sai từ khóa: CN là 羊头人 (Đầu Dê Núi), VI dịch thành Nhân Dương.",
+      "suggestion": "Thay 'Nhân Dương' bằng 'Đầu Dê Núi'."
+    },
+    "38": {
+      "issue": "Sai từ khóa: CN là 羊头人 (Đầu Dê Núi), VI dịch thành Nhân Dương.",
+      "suggestion": "Thay 'Nhân Dương' bằng 'Đầu Dê Núi'."
+    },
+    "41": {
+      "issue": "Sai nghĩa nghiêm trọng: CN '冲着山羊头大喝一声' nghĩa là quát lớn *về phía* (nhắm vào) Sơn Dương/Đầu Dê Núi (có thể là phản ứng vô thức hoặc nhầm lẫn trước khi nhận ra đã chết, hoặc chỉ là hành động quát vào không gian nơi hắn đứng). Bản dịch 'quát lớn vào mặt xác' biến hành động thành tương tác vật lý trực tiếp với xác chết một cách vô lý và thiếu tự nhiên trong ngữ cảnh sinh tồn. Ngoài ra, '山羊头' trong từ điển khóa là 'Đầu Dê Núi', nhưng ở đây CN dùng '山羊头' (có thể là cách gọi tắt hoặc tên riêng của nhân vật đó), bản dịch giữ nguyên 'Đầu Dê Núi' là đúng theo khóa, nhưng động từ 'quát vào mặt xác' là lỗi diễn đạt.",
+      "suggestion": "Bác sĩ Triệu quát lớn về phía Đầu Dê Núi: “Trò chơi kết thúc rồi, chúng ta thoát ra bằng cách nào?!”"
+    },
+    "56": {
+      "issue": "Sai thuật ngữ kỹ thuật súng: CN '拉开枪膛' (kéo nòng/đò nòng để kiểm tra) và '退出弹夹' (rút hộp đạn). Bản dịch 'kéo nòng súng ra kiểm tra' nghe hơi mơ hồ (có thể hiểu là tháo nòng), và 'rút tiếp hộp đạn' là đúng. Tuy nhiên, lỗi chính là 'kéo nòng súng' trong tiếng Việt thường dùng cho súng trường/bắn tỉa, với súng ngắn (gun) thường dùng 'kéo cò' hoặc 'kéo khóa nòng' hoặc đơn giản là 'kiểm tra nòng'. Nhưng lỗi lớn hơn là 'kéo nòng súng ra' nghe rất cứng và không tự nhiên. Quan trọng hơn, '枪膛' là nòng súng (barrel/chamber), '拉开' là kéo ra. Với súng ngắn, hành động này thường là 'kéo khóa nòng' hoặc 'kiểm tra nòng'. Bản dịch 'kéo nòng súng ra' dễ gây hiểu nhầm là tháo rời nòng. Nên sửa cho mượt hơn.",
+      "suggestion": "Cảnh sát Lý thuần thục kéo khóa nòng kiểm tra, rồi rút tiếp hộp đạn, phát hiện khẩu súng này chỉ có một viên đạn, và giờ đã rỗng."
+    },
+    "59": {
+      "issue": "Sai đại từ/đại từ nhân xưng: CN '他' (hắn/ông ta) chỉ Kiều Gia Kính. Bản dịch dùng 'hắn' cho Kiều Gia Kính. Trong văn học tiếng Việt, 'hắn' thường mang sắc thái tiêu cực hoặc dùng cho nam giới xa lạ/kẻ thù. Kiều Gia Kính là đồng đội/nhân vật chính, nên dùng 'anh' hoặc 'ông' sẽ phù hợp hơn với ngữ cảnh nhóm người cùng sinh tồn. Tuy nhiên, nếu tác giả cố tình dùng 'hắn' để tạo khoảng cách hoặc do tính cách nhân vật, thì có thể chấp nhận. Nhưng nhìn chung, 'hắn' cho nhân vật chính nam trong nhóm bạn/đồng đội là không tự nhiên. Nên đổi thành 'anh'.",
+      "suggestion": "Còn Kiều Gia Kính thì gan dạ, anh đưa tay từ từ tháo mặt nạ của xác Đầu Dê Núi, phát hiện dưới lớp mặt nạ là khuôn mặt của một người đàn ông đã hoàn toàn thối rữa."
+    }
+  }
+}

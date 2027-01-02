@@ -1,0 +1,40 @@
+{
+  "id": 22,
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "26": {
+      "issue": "Lặp từ 'chằm chằm' gây câu văn lậm, khó đọc: 'đờ đẫn, chằm chằm nhìn chằm chằm vào mấy người.'",
+      "suggestion": "Đổi thành: 'Đôi mắt của nhân viên bán hàng đờ đẫn, dán chặt vào mấy người.' hoặc 'Đôi mắt của nhân viên bán hàng đờ đẫn, nhìn chằm chằm vào mấy người.'"
+    },
+    "29": {
+      "issue": "Sai đại từ nhân xưng: Tề Hạ là nam giới, nhưng bản dịch dùng 'Anh đang nói đến...' khiến người đọc hiểu nhầm là nhân viên bán hàng đang nói với một người đàn ông khác hoặc nhầm lẫn giới tính người nói/người nghe. Trong ngữ cảnh, nhân viên bán hàng đang nói với Tề Hạ (nam).",
+      "suggestion": "Đổi 'Anh' thành 'Ngươi' hoặc 'Cậu' (tùy giọng văn chung, nhưng 'Ngươi' hợp với không khí bí ẩn/kỳ dị hơn, hoặc giữ nguyên 'Anh' nếu Tề Hạ được coi là người lớn tuổi hơn, nhưng cần đảm bảo nhất quán. Tuy nhiên, lỗi chính ở đây là sự mơ hồ. Nếu Tề Hạ là nam, nhân viên bán hàng (nữ) nói với Tề Hạ, dùng 'Anh' là đúng. Nhưng nhìn lại câu 32, Kiều Gia Kính gọi Tề Hạ là 'anh'. Vậy câu 29 dùng 'Anh' là đúng. \n\nChờ đã, kiểm tra lại: Câu 29 CN: '你是说...这种针线？' (Bạn đang nói đến... loại kim chỉ này sao?). VI: 'Anh đang nói đến... loại kim chỉ này sao?'. Nếu nhân viên bán hàng nói với Tề Hạ (nam), dùng 'Anh' là chấp nhận được. \n\nKiểm tra lỗi khác:\nCâu 32: 'Kẻ lừa đảo, anh...' -> Kiều Gia Kính gọi Tề Hạ là 'anh'. Đúng.\nCâu 31: 'cô có bán không?' -> Tề Hạ hỏi nhân viên bán hàng (nữ). Dùng 'cô' đúng.\n\nCó lỗi nào khác không?\nCâu 26: 'chằm chằm nhìn chằm chằm' -> Lặp từ 'chằm chằm'. CN: '死死的望着' (nhìn chằm chằm). VI: 'chằm chằm nhìn chằm chằm'. Đây là lỗi lặp từ thừa thãi, câu văn lậm.\nSửa: 'đờ đẫn, nhìn chằm chằm vào mấy người.' hoặc 'đờ đẫn, dán chặt ánh mắt vào mấy người.'\n\nCâu 36: 'trông chẳng khác nào bộ quần áo treo lủng lẳng trên móc, hoàn toàn lạc lõng.' -> CN: '就如同衣服挂在衣架上一般不协调' (giống như quần áo treo trên giá, không hài hòa). Bản dịch thêm 'hoàn toàn lạc lõng' hơi thừa nhưng không sai nghĩa. Tuy nhiên, 'treo lủng lẳng trên móc' nghe hơi kỳ, 'treo trên giá' tự nhiên hơn. Nhưng lỗi chính là câu 26.\n\nKiểm tra câu 16: 'tỉnh táo lại' -> CN: '反应过来' (phản ứng lại/tỉnh lại). 'Tỉnh táo lại' hơi nặng, 'tỉnh lại' hoặc 'phản ứng lại' tốt hơn. Nhưng 'tỉnh táo lại' không sai chính tả.\n\nKiểm tra câu 8: 'e rằng Hàn Nhất Mặc không thể trụ được lâu như vậy.' -> CN: '韩一墨怕是坚持不了那么久'. 'Trụ được lâu như vậy' hơi thừa 'như vậy' vì đã có 'lâu'. 'Trụ được lâu' là đủ. Nhưng không phải lỗi nghiêm trọng.\n\nLỗi rõ nhất là câu 26: 'chằm chằm nhìn chằm chằm'. Đây là lỗi cấu trúc câu lặp từ, rất khó đọc."
+    },
+    "47": {
+      "issue": "Câu dịch lủng củng, lặp ý và cấu trúc rườm rà ('tổng hợp sức mạnh... cộng lại').",
+      "suggestion": "Sức lực của cô ta thậm chí còn lớn hơn tổng sức mạnh của hai gã đàn ông là Kiều Gia Kính và Tề Hạ cộng lại."
+    },
+    "52": {
+      "issue": "Sai nghĩa nghiêm trọng. CN '二人' (hai người) ở đây chỉ Tề Hạ và nữ nhân viên (bối cảnh: Tề Hạ bị kéo vào), nhưng VI dịch thành 'hai người' chung chung rồi sau đó lại nói 'Bác sĩ Triệu và Cảnh sát Lý đang kéo Tề Hạ', làm mất đi sự liên kết hành động kéo vào/kéo ra. Hơn nữa, '六七步' (sáu bảy bước) bị lược bỏ thành 'vài bước', giảm độ chính xác.",
+      "suggestion": "Khoảng cách từ Tề Hạ đến phòng nghỉ nhân viên vốn không xa, chỉ sáu bảy bước chân là đã lọt vào trong. Bác sĩ Triệu và Cảnh sát Lý đang cố kéo Tề Hạ ra ngoài, nhưng không ngờ nữ nhân viên bỗng nhiên buông tay."
+    },
+    "62": {
+      "issue": "Sai từ vựng. CN '铁锅' là nồi sắt, VI dịch thành 'chảo gang' (sai loại dụng cụ và chất liệu). Lỗi này lặp lại ở 64, 68, 72.",
+      "suggestion": "Kiều Gia Kính xoa xoa mũi, ánh mắt hướng về chiếc nồi sắt."
+    },
+    "64": {
+      "issue": "Sai từ vựng. CN '铁锅' là nồi sắt, VI dịch thành 'chảo gang'.",
+      "suggestion": "Tề Hạ liếc nhìn vào chiếc nồi sắt, bên trong đang luộc một thứ gì đó trắng muốt."
+    },
+    "68": {
+      "issue": "Sai từ vựng. CN '铁锅' là nồi sắt, VI dịch thành 'chảo gang'.",
+      "suggestion": "Kiều Gia Kính nói không sai, nhờ có chiếc nồi sắt này, mùi hương trong phòng bỗng trở nên ngào ngạt, át đi mùi hôi thối."
+    },
+    "72": {
+      "issue": "Sai từ vựng. CN '铁锅' là nồi sắt, VI dịch thành 'chảo gang'.",
+      "suggestion": "Kiều Gia Kính bắt đầu hứng thú, vừa định tiến đến bên chiếc nồi sắt để xem, thì cô nhân viên nữ bỗng kêu lên một tiếng."
+    }
+  }
+}

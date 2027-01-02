@@ -1,0 +1,24 @@
+{
+  "id": 8,
+  "lines": 75,
+  "auto_qc_count": 1,
+  "flagged_count": 4,
+  "flagged": {
+    "0": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "50": {
+      "issue": "Lỗi đại từ nhảy ngôi: Tề Hạ đang dùng ngôi thứ nhất 'Ta' (trong câu 'Ta vốn là...') nhưng lại dùng ngôi thứ hai 'các ngươi' (trong câu 'bị các ngươi lừa'). Trong bối cảnh hiện đại, nhân vật thường dùng 'tôi' và 'các người' hoặc 'mọi người' cho nhất quán và tự nhiên. Việc dùng 'Ta' và 'các ngươi' tạo cảm giác cổ trang/kiếm hiệp lạc quẻ.",
+      "suggestion": "Thay 'Ta vốn là kẻ lừa đảo, vậy mà suýt chút nữa đã bị các ngươi lừa.' thành 'Tôi vốn là kẻ lừa đảo, vậy mà suýt chút nữa đã bị mọi người lừa.'"
+    },
+    "53": {
+      "issue": "Lỗi đại từ nhảy ngôi: Đầu Dê Núi dùng 'Ngươi' (cổ trang) khi hỏi Tề Hạ, trong khi các đoạn khác dùng 'tôi/các người'. Cần thống nhất ngôi xưng hô hiện đại.",
+      "suggestion": "Thay 'Ngươi... cần thêm một tờ giấy nữa sao?' thành 'Anh... cần thêm một tờ giấy nữa sao?'"
+    },
+    "65": {
+      "issue": "Sai nghĩa/Dịch cứng: '眸子不断的扇动' (mắt chớp liên tục) bị dịch thành 'Đồng tử hắn không ngừng co giãn' (pupil dilating/constricting). 'Co giãn đồng tử' là phản ứng sinh lý (sợ hãi, kích thích), còn 'chớp mắt' là hành động cơ học. Nguyên văn nói mắt chớp, không phải đồng tử giãn.",
+      "suggestion": "Thay 'Đồng tử hắn không ngừng co giãn' thành 'Mắt hắn chớp liên tục' hoặc 'Hắn chớp mắt liên tục'."
+    }
+  }
+}

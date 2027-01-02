@@ -1,0 +1,40 @@
+{
+  "id": 47,
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "15": {
+      "issue": "Lặp từ/cấu trúc cứng: 'sức mạnh rất mạnh' là lỗi lặp từ (sức mạnh... mạnh).",
+      "suggestion": "Thay thành 'sức mạnh rất lớn' hoặc 'cực kỳ khỏe mạnh'."
+    },
+    "22": {
+      "issue": "Lộn xộn ngôi xưng: Nhân vật Địa Ngưu (một thực thể/kẻ mạnh, thường được gọi bằng 'hắn' hoặc xưng 'ta' trong ngữ cảnh này) đột ngột dùng 'tôi' và 'cậu' (ngôi thứ nhất/thứ hai thân mật hoặc trang trọng kiểu hiện đại), trong khi các dòng khác (19, 20, 21) giữ giọng điệu lạnh lùng, uy quyền hơn. Cụm 'tôi đang để mắt tới cậu' nghe quá nhẹ nhàng và thiếu tính đe dọa cần thiết cho nhân vật này.",
+      "suggestion": "Thay bằng giọng điệu uy quyền hơn, ví dụ: 'Cẩn thận đấy, ta đang để mắt tới ngươi.' hoặc 'Cẩn thận, ta đang nhìn ngươi.'"
+    },
+    "24": {
+      "issue": "Dịch sai biệt ngữ: '大只佬' (Đại chỉ lão) là biệt ngữ Quảng Đông/HK chỉ người to lớn, vạm vỡ. Dịch thành 'Cục đầu' (đầu to) là sai nghĩa, không đúng với hình tượng nhân vật và ngữ cảnh.",
+      "suggestion": "Thay 'Cục đầu' thành 'Gã to xác' hoặc 'Gã vạm vỡ'."
+    },
+    "30": {
+      "issue": "Sai tên riêng: 'Tiểu Kính Cận' là cách dịch sai hoặc thừa chữ so với từ điển khóa '小眼镜' = 'Tiểu Kính'. Trong các dòng khác (12, 13, 15...) đều dùng đúng 'Tiểu Kính', dòng này lại thêm chữ 'Cận' gây bất nhất và sai từ điển.",
+      "suggestion": "Thay 'Tiểu Kính Cận' thành 'Tiểu Kính'."
+    },
+    "42": {
+      "issue": "Lỗi dịch nghĩa tên riêng/đại từ: CN '骗先生' (Tiên sinh Gian - cách gọi trêu chọc dựa trên biệt danh 'Gian Nhân Tử' ở dòng 44) bị dịch thành 'Tiên sinh Gian' nhưng trước đó trong ngữ cảnh truyện, nhân vật này thường được gọi là 'Tiên sinh Gian' hoặc 'Gian tiên sinh'. Tuy nhiên, lỗi lớn hơn là '乔先生' (Tiên sinh Kiều) và '骗先生' (Tiên sinh Gian) bị dịch gộp hoặc thiếu nhất quán về cách xưng hô kính ngữ. Đặc biệt, '骗先生' ở đây là cách Kính Nhỏ gọi Tề Hạ (vì Tề Hạ bị gọi là 'Gian Nhân Tử'), nhưng bản dịch VI viết 'Tiên sinh Gian' nghe như tên riêng. Quan trọng hơn, '乔先生' (Tiên sinh Kiều) và '骗先生' (Tiên sinh Gian) là hai người khác nhau. Bản dịch VI: 'Tiên sinh Kiều, Tiên sinh Gian' là chấp nhận được về mặt nghĩa, nhưng '骗先生' thường được dịch là 'Tiên sinh Gian' hoặc 'Gian tiên sinh'. Lỗi thực sự nằm ở việc '骗先生' (Mr. Liar/Deceiver) bị dịch là 'Tiên sinh Gian' (Mr. Gian) - 'Gian' là chữ Hán, không phải từ tiếng Việt thông dụng, gây cảm giác lạc quẻ/cứng. Nên dùng 'Tiên sinh Gian dối' hoặc giữ nguyên 'Tiên sinh Gian' nếu đã thống nhất, nhưng 'Gian' đơn thuần là chữ Hán. Tuy nhiên, theo yêu cầu 'từ kiếm hiệp lạc quẻ', 'Tiên sinh' là từ Hán Việt, chấp nhận được. Lỗi chính: '骗先生' (Mr. Deceiver) -> 'Tiên sinh Gian' (Mr. Gian). 'Gian' là chữ Hán. Nên dịch là 'Tiên sinh Gian dối' hoặc 'Tiên sinh Lừa'. Nhưng nếu 'Gian Nhân Tử' (dòng 44) đã dùng 'Gian', thì 'Tiên sinh Gian' có thể chấp nhận được. Tuy nhiên, dòng 44 dịch 'Gian Nhân Tử' (chữ Hán) là lỗi lọt chữ Hán. Dòng 42 'Tiên sinh Gian' cũng là lỗi lọt chữ Hán 'Gian'.",
+      "suggestion": "Thay 'Tiên sinh Gian' bằng 'Tiên sinh Gian dối' hoặc 'Tiên sinh Lừa' để tránh dùng chữ Hán đơn âm 'Gian'. Nếu giữ 'Gian', cần đảm bảo ngữ cảnh đã giới thiệu. Tuy nhiên, lỗi rõ nhất là dòng 44 'Gian Nhân Tử'."
+    },
+    "44": {
+      "issue": "Lỗi lọt chữ Hán: 'Gian Nhân Tử' là phiên âm Hán Việt của '骗人仔' (Tiểu nhân gian dối / Kẻ lừa đảo nhỏ). Trong tiếng Việt tự nhiên, không ai gọi ai là 'Gian Nhân Tử'. Đây là lỗi dùng từ Hán Việt cứng/lạ, không phù hợp với giọng văn hiện đại.",
+      "suggestion": "Thay 'Gian Nhân Tử' bằng 'Kẻ gian dối' hoặc 'Tiểu nhân gian dối' hoặc 'Cậu lừa đảo' tùy ngữ cảnh thân mật/trêu chọc. Ví dụ: '...luôn gọi cậu là \"Kẻ gian dối\"...?' hoặc '...luôn gọi cậu là \"Tiểu nhân gian dối\"...?'"
+    },
+    "60": {
+      "issue": "Lỗi chính tả/sai từ: 'khả tiếc' không phải là từ tiếng Việt chuẩn. Từ đúng là 'khổ sở', 'đáng tiếc', 'tiếc nuối'. 'Khả' là chữ Hán (khả năng), ghép với 'tiếc' thành 'khả tiếc' là lỗi tạo từ sai, nghe rất gượng gạo và sai chính tả từ vựng.",
+      "suggestion": "Thay 'khả tiếc' bằng 'đáng tiếc' hoặc 'tiếc nuối'. Cụm từ: 'Từ \"đáng tiếc\" này mang tính đa nghĩa rất lớn.'"
+    },
+    "61": {
+      "issue": "Lỗi chính tả/sai từ: Tiếp tục dùng 'khả tiếc' (sai chính tả/từ vựng) như ở dòng 60.",
+      "suggestion": "Thay 'khả tiếc' bằng 'đáng tiếc' hoặc 'tiếc nuối'. Cụm từ: 'Cái \"đáng tiếc\" của Nhân Dương lúc đó...'"
+    }
+  }
+}

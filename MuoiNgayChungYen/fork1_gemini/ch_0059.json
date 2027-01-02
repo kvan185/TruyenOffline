@@ -1,0 +1,32 @@
+{
+  "id": 59,
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "27": {
+      "issue": "Sai đại từ ngôi: CN dùng '他' (hắn/ông ấy - chỉ Lão Lữ), VI dịch thành 'Hắn' nhưng ngữ cảnh là Lão Lữ đang suy nghĩ về Tề Hạ. Tuy nhiên, ở các dòng trước (26, 28, 29) cũng dùng 'hắn' để chỉ Lão Lữ. Vấn đề nằm ở dòng 31, 33, 34: CN dùng '他' để chỉ Tề Hạ (chủ thể thực hiện hành động phá vỡ cân bằng, tạo bảo hiểm), nhưng VI lại dùng 'Hắn' (thường dùng cho người thứ ba hoặc nam giới xa cách/kẻ địch). Trong văn phong tiểu thuyết, khi kể về hành động của nhân vật chính Tề Hạ, nên dùng 'Cậu' hoặc 'Anh' để phân biệt với Lão Lữ (người đang suy nghĩ). Việc dùng 'Hắn' cho Tề Hạ trong dòng 31, 33, 34 gây nhầm lẫn ngôi, vì Lão Lữ là người đang 'hiểu' (dòng 27), nhưng các dòng 31-34 mô tả hành động của Tề Hạ. Nếu 'Hắn' ở dòng 27 là Lão Lữ, thì 'Hắn' ở dòng 31 (chủ ngữ của 'khiến xác suất...') lại là Tề Hạ. Đây là lỗi nhảy ngôi/lộn xộn đại từ.",
+      "suggestion": "Thay 'Hắn' ở các dòng 31, 33, 34 thành 'Cậu' (chỉ Tề Hạ) để phân biệt rõ với Lão Lữ (người đang suy nghĩ ở dòng 27-30)."
+    },
+    "36": {
+      "issue": "Sai giọng điệu/đại từ: Nhân Trư (Nhân Trư) là nhân vật có tính cách bí ẩn, hơi ngông cuồng hoặc lạnh lùng, thường dùng 'Ta' hoặc 'Tôi' tùy ngữ cảnh, nhưng ở đây CN dùng '你' (cậu/anh) và '我' (ta/tôi). VI dịch 'Ngươi... ta sao?' tạo cảm giác quá cổ trang/kiếm hiệp, lạc quẻ so với bối cảnh hiện đại 'đấu trí sinh tồn'. Ngoài ra, 'tiểu trí tuệ' là cách dịch cứng của '小聪明' (sự khôn vặt/tinh ranh), nghe rất gượng gạo.",
+      "suggestion": "Thay 'Ngươi đang dùng tiểu trí tuệ để trêu chọc ta sao?' thành 'Cậu đang cố tỏ ra tinh ranh với tôi sao?' hoặc 'Cậu đang dùng mánh khóe vặt với tôi sao?'. Giữ giọng hiện đại, sắc lạnh."
+    },
+    "37": {
+      "issue": "Sai giọng điệu: 'Tiểu trí tuệ' lặp lại lỗi ở dòng 36. 'Mọi thứ ta làm' - Tề Hạ thường dùng 'tôi' hoặc 'cậu' trong đối thoại với Nhân Trư (nhân vật có khoảng cách tuổi tác/vị thế), việc dùng 'ta' nghe hơi cổ trang hoặc quá kiêu ngạo không phù hợp với tính cách Tề Hạ (thường bình thản, lịch sự nhưng sắc sảo).",
+      "suggestion": "Thay 'Tiểu trí tuệ?' thành 'Tinh ranh?' hoặc 'Khôn vặt?'. Thay 'Mọi thứ ta làm' thành 'Mọi thứ tôi làm'."
+    },
+    "38": {
+      "issue": "Sai giọng điệu: 'Ta quen biết...' - Nhân Trư dùng 'ta' nghe hơi cổ trang. Trong bối cảnh hiện đại, nhân vật này thường dùng 'tôi' hoặc 'cậu' để tạo sự gần gũi giả tạo hoặc lạnh lùng.",
+      "suggestion": "Thay 'Ta quen biết' thành 'Tôi quen biết'."
+    },
+    "39": {
+      "issue": "Sai giọng điệu: 'Điều này ta không thể phản bác' - Tề Hạ dùng 'ta' nghe không tự nhiên trong văn phong hiện đại.",
+      "suggestion": "Thay 'ta' thành 'tôi'."
+    },
+    "59": {
+      "issue": "Lỗi chính tả/sai nghĩa nghiêm trọng: 'xác suất bị thương ở tay phải cũng cao hơn tay phải rất nhiều' (bị lặp từ 'tay phải', thiếu 'tay trái').",
+      "suggestion": "xác suất bị thương ở tay phải cũng cao hơn tay trái rất nhiều"
+    }
+  }
+}

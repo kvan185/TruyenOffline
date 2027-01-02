@@ -1,0 +1,68 @@
+{
+  "id": 48,
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "13": {
+      "issue": "“ôm lấy cậu bé mắt kính” dùng đại từ và cách gọi không phù hợp, gây lộn xộn giới tính và độ tuổi.",
+      "suggestion": "“ôm lấy người đeo kính” hoặc “ôm lấy anh chàng đeo kính”."
+    },
+    "16": {
+      "issue": "“vật trắng trắng” lặp từ gây cứng và không tự nhiên.",
+      "suggestion": "“vật trắng” hoặc “một vật màu trắng”."
+    },
+    "20": {
+      "issue": "“cậu bé mắt kính” lại lặp cách gọi không phù hợp với ngữ cảnh và giới tính.",
+      "suggestion": "“người đeo kính” hoặc “anh chàng đeo kính”."
+    },
+    "22": {
+      "issue": "“thưa ông lừa” là cách dịch lủng củng, không tự nhiên và lẫn tiếng Anh.",
+      "suggestion": "“thưa ông lừa đảo” hoặc “thưa ông lừa”."
+    },
+    "26": {
+      "issue": "“chiết đoạn” là từ lạ, không có nghĩa trong tiếng Việt; gây hiểu lầm.",
+      "suggestion": "“đoạn tay” hoặc “cánh tay”."
+    },
+    "27": {
+      "issue": "“Cô nhận ra chiết đoạn này” thay đổi giới tính so với người nói trước, và “chiết đoạn” vẫn sai.",
+      "suggestion": "“Anh nhận ra đoạn tay này” hoặc “Anh nhận ra cánh tay này”."
+    },
+    "28": {
+      "issue": "“các người” dùng không đúng, nên là “các bạn” hoặc “các người”.",
+      "suggestion": "“các bạn”."
+    },
+    "31": {
+      "issue": "“Tề Hạ bốn người” cấu trúc câu lộn xộn, không rõ nghĩa.",
+      "suggestion": "“Tề Hạ và bốn người khác” hoặc “Tề Hạ cùng bốn người”."
+    },
+    "33": {
+      "issue": "Câu “Cầm lấy.” thiếu chủ ngữ, không rõ ai đang nói.",
+      "suggestion": "“Cầm lấy nhé.” hoặc “Cầm lấy đi.”"
+    },
+    "38": {
+      "issue": "“anh” dùng không rõ chỉ ai, nên dùng “anh ấy” để chỉ Trương Sơn.",
+      "suggestion": "“để cô gái đứng lúng túng, anh ấy quay về phía lối ra.”"
+    },
+    "41": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu. CN '靓女' là cách gọi thân mật/hào hoa kiểu Quảng Đông cho 'cô gái xinh đẹp', VI dịch thành 'cô gái xinh' nghe rất gượng gạo, thiếu tự nhiên trong ngữ cảnh đối thoại. Cụm 'sao không… trước hết…' bị cắt cụt, không truyền tải được ý 'hoặc là cô cứ đi theo trước đã' (要不然你先跟着) một cách trọn vẹn và mượt mà.",
+      "suggestion": "“Cái này…” Kiều Gia Kính cười đầy áy náy, “Cũng được… cô ơi, hay là cô cứ đi theo chúng tôi trước đã…”"
+    },
+    "51": {
+      "issue": "Lỗi đại từ và sắc thái. CN '你凭什么敢这么跟我说话' mang tính chất chất vấn gay gắt, VI dịch 'Anh dám nói với tôi như vậy vì sao?!' nghe bị động và thiếu sức nặng. Ngoài ra, 'cười giận' (怒笑) là từ ghép không phổ biến trong tiếng Việt, nên dùng 'cười gằn' hoặc 'cười đầy sát khí' cho đúng ngữ cảnh hung hãn.",
+      "suggestion": "“Ha ha!” Cô gái hơi mập cười gằn, tiến tới một tay nắm chặt cổ áo Địa Ngưu, mặt đầy hung hãn hỏi, “Mày có gan gì mà dám nói chuyện với tao như vậy?! Nói đến ‘bình thường’, các ngươi ‘Sinh Tiêu’ có hơn gì chúng ta đâu?!”"
+    },
+    "55": {
+      "issue": "Lỗi dịch từ khóa. CN '骗人仔' (phiên âm Quảng Đông: pin1 jan4 zai2) là biệt danh Tề Hạ đặt cho Kiều Gia Kính (có nghĩa là 'kẻ lừa bịp' hoặc 'thằng lừa đảo' theo cách gọi thân mật/đùa cợt). VI dịch thành 'Kẻ lừa dối' là quá trang trọng và sai bản chất biệt danh, làm mất đi tính chất thân mật/hài hước của mối quan hệ giữa hai người.",
+      "suggestion": "“Thằng lừa đảo…” Kiều Gia Kính ra ngoài rồi cẩn thận quay lại nhìn xung quanh, rồi thì thầm hỏi, “Có chuyện gì? Người phụ nữ đó có vấn đề gì không?”"
+    },
+    "58": {
+      "issue": "Lỗi lặp từ và cấu trúc câu dài dòng. CN '九个人里面会单单活下来一个弱女子' (trong chín người lại chỉ có một cô gái yếu ớt sống sót). VI dịch 'có chín người mà chỉ có một cô gái yếu ớt còn sống' nghe hơi lủng củng. Ngoài ra, câu 'nếu không tôi khó tin...' bị tách rời, nên gộp lại cho mạch lạc.",
+      "suggestion": "“Đây không phải vấn đề đoán mặt.” Tề Hạ lắc đầu, “Thứ nhất, cô ấy nói đồng đội của mình đều chết trong ‘phỏng vấn’. Nếu chuyện đó là thật, cô ấy chắc chắn đã dùng biện pháp cực đoan, bởi lẽ tôi khó tin rằng trong chín người, lại chỉ có một cô gái yếu ớt sống sót.” Tề Hạ nói tiếp, “Thứ hai, cô ấy sống sót một mình đến bây giờ, kết hợp với cách sinh tồn trong trò chơi, đủ chứng tỏ cô không phải người thường. Cô rất có thể tiếp cận chúng ta vì ‘Đạo’ của chúng ta.”"
+    },
+    "59": {
+      "issue": "Thiếu từ ngữ biểu cảm. CN '丢' (diu1) là thán từ thể hiện sự thất vọng, bực bội nhẹ hoặc 'chết tiệt', 'trời ơi'. VI bỏ qua từ này, làm mất đi sắc thái cảm xúc của Kiều Gia Kính khi nhận ra mình bị lừa.",
+      "suggestion": "Kiều Gia Kính nghe xong gật đầu thấu hiểu: “Hả, ra là vậy… Chết tiệt, tôi cứ tưởng cô ấy thật đáng thương.”"
+    }
+  }
+}

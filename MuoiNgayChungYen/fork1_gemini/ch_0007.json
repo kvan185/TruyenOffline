@@ -1,0 +1,44 @@
+{
+  "id": 7,
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "8": {
+      "issue": "Lặp từ 'trò' trong cụm 'trò \"trò chơi\"' gây lộn xộn và thừa nghĩa.",
+      "suggestion": "bị ảnh hưởng bởi cái gọi là \"trò chơi\" này"
+    },
+    "15": {
+      "issue": "Cụm 'tên du côn tên là Kiều Gia Kính' lặp từ 'tên' và cấu trúc hơi vụng về.",
+      "suggestion": "đánh giá cao tên du côn Kiều Gia Kính hơn một bậc"
+    },
+    "16": {
+      "issue": "Lỗi chính tả: còn dấu sao (*) thừa ở đầu câu.",
+      "suggestion": "Anh ta tuy trông có vẻ phóng túng, nhưng lại thông minh hơn tưởng tượng."
+    },
+    "28": {
+      "issue": "Dịch '口鼻' (miệng và mũi) thành 'che kín miệng và mũi' nghe hơi gượng, thường trong bối cảnh này là che miệng mũi để tránh bụi hoặc giấu biểu cảm, dùng 'che miệng mũi' tự nhiên hơn.",
+      "suggestion": "đưa tay che miệng mũi, tiếp tục nói"
+    },
+    "45": {
+      "issue": "Lỗi dịch nghĩa và ngữ cảnh: '贵族幼稚园' (trường mẫu giáo quý tộc) bị dịch thành 'trường mẫu giáo dành cho giới quý tộc' nghe rất gượng gạo và lạc quẻ trong bối cảnh hiện đại Việt Nam. Ngoài ra, '闭路电视' (CCTV) dịch là 'truyền hình kín' không tự nhiên, nên dùng 'camera an ninh' hoặc 'hệ thống camera' cho đúng ngữ cảnh kỹ thuật.",
+      "suggestion": "Ra là 'camera an ninh'... Đây là một trường mẫu giáo cao cấp sao..."
+    },
+    "48": {
+      "issue": "Lỗi dịch nghĩa nghiêm trọng: '混混' (hùn hùn) trong ngữ cảnh này là cách gọi thân mật/hài hước hoặc mỉa mai nhẹ của Cảnh sát Lý dành cho Kiều Gia Kính (có thể hiểu là 'thằng nhóc', 'thằng ngố', hoặc 'thằng hay gây sự'), nhưng bản dịch 'Tên lưu manh' mang nghĩa tội phạm, làm thay đổi hoàn toàn sắc thái nhân vật và mối quan hệ giữa hai người. 'Cậu lại đây rồi' cũng sai nghĩa của '你又来了' (cậu lại bắt đầu rồi/cậu lại gây sự rồi).",
+      "suggestion": "Thằng nhóc, cậu lại bắt đầu rồi. Tiêu Nhiễm ở Vân Nam, còn vị Lâm Cầm này ở Ninh Hạ, ai lại vượt qua khoảng cách địa lý xa xôi như vậy để tìm một nhà tâm lý học?"
+    },
+    "53": {
+      "issue": "Lỗi xưng hô: '这位林女士' (Chị Lâm/Bà Lâm) bị dịch thành 'Chị Lâm' là ổn, nhưng trong văn cảnh pháp lý/quy tắc, Luật sư Chương thường dùng cách gọi trang trọng hơn hoặc giữ nguyên 'Bà Lâm'/'Chị Lâm' tùy độ tuổi, tuy nhiên lỗi chính là ở câu sau. 'Chị Lâm' có thể chấp nhận được nếu Lâm Cầm lớn tuổi hơn, nhưng cần kiểm tra nhất quán. Tuy nhiên, lỗi rõ hơn là ở [55].",
+      "suggestion": "Giữ nguyên hoặc điều chỉnh tùy độ tuổi nhân vật, nhưng ưu tiên sửa [55]."
+    },
+    "55": {
+      "issue": "Lỗi đại từ và xưng hô: '你' (Cậu/Chị) trong câu '你别误会' (Cậu/Chị đừng hiểu lầm) bị dịch thành 'Chị'. Trong khi đó, câu trước [53] Luật sư Chương gọi Lâm Cầm là 'Chị Lâm'. Tuy nhiên, ở câu '若那位幼师的经历是你编的' (Nếu trải nghiệm... là do chị bịa ra), việc dùng 'chị' là nhất quán. Lỗi chính nằm ở 'Chị đừng hiểu lầm' - nếu Luật sư Chương trẻ hơn hoặc ngang tuổi, có thể dùng 'Cậu'. Nhưng quan trọng hơn, '咄咄逼人' (áp đảo/dọa nạt) dịch là 'áp đảo' hơi nhẹ, nên dùng 'gây áp lực' hoặc 'mạnh mẽ'.",
+      "suggestion": "Cậu đừng hiểu lầm, tôi không có ý gì khác. ... nếu trải nghiệm của cô giáo mầm non đó là do cậu bịa ra..."
+    },
+    "56": {
+      "issue": "Lỗi đại từ: '你……！' (Cậu...!) bị dịch thành 'Cậu...!' là đúng nếu Lâm Cầm gọi Chương Thần Trạch là 'Cậu'. Tuy nhiên, câu 'Vừa rồi Bác sĩ Triệu và Cảnh sát Lý đều nói rồi, tỉnh của chúng tôi khác nhau' - 'tỉnh của chúng tôi' nghe hơi cứng, nên là 'tỉnh của chúng ta' hoặc 'tỉnh nơi chúng ta ở'.",
+      "suggestion": "Cậu...! Lâm Cầm không ngờ người phụ nữ trước mặt lại có thể gây áp lực đến vậy, đành phải biện bạch: 'Vừa rồi Bác sĩ Triệu và Cảnh sát Lý đều nói rồi, tỉnh của chúng ta khác nhau, đây đều chỉ là trùng hợp thôi!'"
+    }
+  }
+}
