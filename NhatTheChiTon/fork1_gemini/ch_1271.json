@@ -1,0 +1,89 @@
+{
+  "id": 1271,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "1": {
+      "issue": "VI translation uses “vô luận” which is a typo; correct term is “bất luận”.",
+      "suggestion": "Replace “vô luận” with “bất luận”."
+    },
+    "5": {
+      "issue": "VI renders “仙界九幽” as “cửu u tiên giới”, which is inaccurate and confusing.",
+      "suggestion": "Translate as “cửu u thiên địa” or “cửu u thiên giới”."
+    },
+    "6": {
+      "issue": "VI translates “混沌之蛇” as “Loạn Hôn Chi Xà”, which is a wrong transliteration.",
+      "suggestion": "Use “Hỗn Độn Chi Xà”."
+    },
+    "15": {
+      "issue": "VI phrase “Cảm ngộ trước đó nói nhanh thì nhanh” is awkward and unclear.",
+      "suggestion": "Rewrite as “Cảm ngộ trước đó diễn ra trong chốc lát ngắn ngủi”."
+    },
+    "16": {
+      "issue": "VI translates “求饶著去死吧！” as “Cầu sống thì đi chết đi!” which changes the meaning.",
+      "suggestion": "Translate as “Cầu khoan, chết đi!”"
+    },
+    "18": {
+      "issue": "VI uses “vồ về” (vồ về khoảnh khắc) which is unnatural; the verb should be “vồ vào”.",
+      "suggestion": "Replace “vồ về” with “vồ vào”."
+    },
+    "30": {
+      "issue": "VI translates “哗啦！” as “Rào rào!”, which does not convey the onomatopoeia.",
+      "suggestion": "Use “Rầm rầm!” or “Xì xào!”."
+    },
+    "31": {
+      "issue": "VI contains several awkward expressions: “mười hơi thở” for “十息”, “lén lút nhìn thấy” for “仅能窥见”, and the overall sentence is clumsy.",
+      "suggestion": "Rewrite as: “Mạnh Kỳ chỉ thấy dòng sông hư không quanh mình hiện rõ, không gian và thời gian bắt đầu co lại, Chư Quả Chi Nhân tự nhiên vận hành, anh cảm nhận được hình bóng của hai khoảnh khắc quá khứ và bản thân tại nút hiện tại có mối liên hệ kỳ bí, ầm ầm thông suốt, nối thành một đường thẳng. Tiếc rằng các khả năng trong mười nhịp thở tương lai bị giới hạn ở tầng bậc giả Bỉ Ngạn, chỉ có thể lờ lững nhìn thấy. Dẫu vậy, Mạnh Kỳ đã hiểu rõ mọi biến hóa trong tim, cảm giác mọi thiên cơ đều nằm trong tay mình.”"
+    },
+    "34": {
+      "issue": "VI phrase “bất ngờ trong tay Mạnh Kỳ xuất hiện một thanh dao, sắc như chính chính, dương tối, dương hùng” is garbled and repeats “đúng”.",
+      "suggestion": "Rewrite as “bất ngờ trong tay Mạnh Kỳ xuất hiện một thanh đao, tinh khiết và rực rỡ, mang ánh điện tím tuyệt đối”."
+    },
+    "40": {
+      "issue": "Câu tiếng Việt không mượt: \"Quá khứ từng có khoảnh khắc không tồn tại\" và \"Chư Quả Chi Nhân vận chuyển\".",
+      "suggestion": "Sửa thành \"Quá khứ từng có một khoảnh khắc không tồn tại\" và \"Chư Quả Chi Nhân vận hành\"."
+    },
+    "41": {
+      "issue": "Cấu trúc câu lủng lẳng: \"đồng thời, hắn dung hợp cấu trúc thiên địa vừa nhìn thấy nhờ vào Hạo Thiên Kính vào Khai Thiên Ấn\".",
+      "suggestion": "Sửa thành \"Đồng thời, hắn dung hợp cấu trúc thiên địa vừa nhìn thấy nhờ Hạo Thiên Kính vào Khai Thiên Ấn\"."
+    },
+    "42": {
+      "issue": "Cụm từ \"gần như chân chính\" không tự nhiên.",
+      "suggestion": "Thay bằng \"gần như nguyên bản\" hoặc \"gần như thuần khiết\"."
+    },
+    "43": {
+      "issue": "Cụm \"Dao quang từ nơi cao hơn dòng sông thời gian chém xuống\" dùng từ \"chém\" không phù hợp.",
+      "suggestion": "Thay \"chém\" bằng \"cắt\" hoặc \"xuyên\" → \"Dao quang từ nơi cao hơn dòng sông thời gian cắt xuống\"."
+    },
+    "44": {
+      "issue": "Từ \"cứng cáp\" không phù hợp trong ngữ cảnh võ công.",
+      "suggestion": "Thay bằng \"cứng rắn\" hoặc \"kiên cường\" → \"cứng rắn chống đỡ một chưởng của Huyền Minh Quỷ Đế\"."
+    },
+    "45": {
+      "issue": "Nhiều cụm từ không chuẩn: \"Âm Dương Ấn vận chuyển, sinh hóa thành tử, tử làm thành sinh\", \"hóa thành sức mạnh mượn được\", \"xuyên qua liên thủ của bốn vị giả Bỉ Ngạn\".",
+      "suggestion": "Sửa thành \"Âm Dương Ấn vận hành, sinh thành tử, tử sinh thành sinh; mọi thứ lập tức biến mất, hoá thành sức mạnh được mượn, giúp hắn xuyên qua liên hợp của bốn vị giả Bỉ Ngạn, bay lượn cao vút, thoát khỏi Cửu U\"."
+    },
+    "46": {
+      "issue": "Từ \"trầm mặc\" không đúng nghĩa trong ngữ cảnh.",
+      "suggestion": "Thay bằng \"trầm lặng\" → \"Cửu U trầm lặng biến mất trước mắt Mạnh Kỳ\"."
+    },
+    "47": {
+      "issue": "Câu lủng lẳng: \"Thương thế vừa rồi do chống đỡ trực tiếp dâng lên\" và \"hắc mang từ các khiếu\".",
+      "suggestion": "Sửa thành \"Vết thương vừa rồi do chống đỡ trực tiếp gây ra dâng lên\" và \"ánh hắc từ các khiếu dần dần biến mất\"."
+    },
+    "49": {
+      "issue": "Lỗi chính tả \"mã đáo\".",
+      "suggestion": "Sửa thành \"mã đạt\" → \"Chúc mừng sư đệ chưởng giáo mã đạt công thành\"."
+    },
+    "50": {
+      "issue": "Cụm \"vị trí thượng thủ\" không chuẩn, gây nhầm lẫn.",
+      "suggestion": "Thay bằng \"vị trí trên\" hoặc \"đầu\" → \"quay về ngồi ở vị trí trên\"."
+    },
+    "54": {
+      "issue": "Trong câu Trung Quốc thiếu dấu ngoặc đóng.",
+      "suggestion": "Thêm dấu ngoặc đóng: \"就这样开始突破了？）\""
+    }
+  }
+}

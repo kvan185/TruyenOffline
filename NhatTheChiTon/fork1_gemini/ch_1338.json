@@ -1,0 +1,61 @@
+{
+  "id": 1338,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "5": {
+      "issue": "“Rút tầm mắt” không phải cách diễn đạt chuẩn trong tiếng Việt; nên dùng “Rút mắt” hoặc “Rút tầm nhìn”.",
+      "suggestion": "Rút mắt, tiếp tục xuyên qua từng đạo cổng..."
+    },
+    "9": {
+      "issue": "Cụm “không bi cũng không hỉ” không đúng nghĩa; “bi” và “hỉ” không phải từ miêu tả cảm xúc trong tiếng Việt.",
+      "suggestion": "không buồn cũng không vui"
+    },
+    "10": {
+      "issue": "Câu “Hoàng Hậu minh kiến vạn lý” không hợp ngữ pháp và nghĩa không rõ.",
+      "suggestion": "Hoàng Hậu thấu hiểu mọi việc, con tôi đến vì việc này."
+    },
+    "16": {
+      "issue": "Nhiều cụm từ không chuẩn: “đăng Bỉ Ngạn hẳn là Tề Thiên Đại Thánh”, “là sản phẩm của việc Nguyên Thủy Thiên Tôn làm giảm cầu không”. Câu văn rối và khó hiểu.",
+      "suggestion": "Theo ý kiến của con, người mới được Hoàng Hậu chú ý để lên Bỉ Ngạn chính là Tề Thiên Đại Thánh. Ngài xuất thân từ yêu tộc, là kết quả của việc Nguyên Thủy Thiên Tôn giảm bớt các ràng buộc, và có mối quan hệ thân thiết với Bồ Đề Cổ Phật..."
+    },
+    "17": {
+      "issue": "Cụm “phiêu diêu không linh” sai cú pháp; nên tách ra hoặc dùng dấu phẩy.",
+      "suggestion": "có chút phiêu diêu, không linh"
+    },
+    "19": {
+      "issue": "Cụm “được Đạo Đức Thiên Tôn mười‑hai‑hai mươi vạn năm” không có nghĩa và gây nhầm lẫn.",
+      "suggestion": "được Đạo Đức Thiên Tôn hỗ trợ trong hàng chục triệu năm"
+    },
+    "21": {
+      "issue": "“Hơi nước mờ mịt” không đúng; nên là “Hơi mù mịt” hoặc “Khói mù mịt”.",
+      "suggestion": "Khói mù mịt, bốn bề tĩnh lặng..."
+    },
+    "22": {
+      "issue": "Câu quá dài, nhiều lỗi dịch thuật: “đăng Bỉ Ngạn hẳn là Tề Thiên Đại Thánh”, “luyện hoá năm cánh lông vũ tiên thiên ngũ hành”, “điểm Bỉ Ngạn mười vạn tám nghìn dặm”.",
+      "suggestion": "Một vài đại thánh còn tồn tại dựa vào biến đổi cuối cùng của thiên địa và vô vàn cơ hội, có hy vọng đạt tới Tạo Hóa trọn vẹn, nhưng khi nói tới Bỉ Ngạn, hầu như không thể. ..."
+    },
+    "27": {
+      "issue": "“cửu u đại môn” có thể là lỗi đánh máy; đúng là “cửu u đại môn”.",
+      "suggestion": "cửu u đại môn"
+    },
+    "31": {
+      "issue": "“Nhất môn lưỡng Bỉ Ngạn” không có nghĩa trong tiếng Việt; câu không rõ ràng.",
+      "suggestion": "Một môn, hai Bỉ Ngạn"
+    },
+    "32": {
+      "issue": "“Phù Tang” không phải tên địa danh đúng; có thể là “Phù Đường”.",
+      "suggestion": "giới vực cổ thụ Phù Đường"
+    },
+    "37": {
+      "issue": "“biểu lộ sự nghi hoặc” sai từ; đúng là “biểu lộ sự nghi ngờ”.",
+      "suggestion": "biểu lộ sự nghi ngờ"
+    },
+    "38": {
+      "issue": "Nhiều lỗi dịch: “Chiết của Yêu Thánh phần lớn quy cho A Nan”, “đọa lạc” nên là “đổ lạc”, “Ma Phật” nên là “Ma Phật”. Câu văn rối và không mạch lạc.",
+      "suggestion": "Chiết của Yêu Thánh phần lớn do A Nan, Ngài lại đổ lạc thành ma, mất hết lý trí, đây cũng là một trong những nguyên nhân khiến Nương Nương luôn có thiện ý với hậu bối, không muốn thấy Ngài viên mãn."
+    }
+  }
+}

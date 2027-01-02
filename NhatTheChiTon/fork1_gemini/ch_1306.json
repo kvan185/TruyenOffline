@@ -1,0 +1,129 @@
+{
+  "id": 1306,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 30,
+  "flagged": {
+    "0": {
+      "issue": "VI: “Mạt kiếp ta vi tôn” thiếu dấu “ị” trong “vi”.",
+      "suggestion": "Sửa thành “Mạt kiếp ta vị tôn”."
+    },
+    "5": {
+      "issue": "VI: “từ hữu chí vô” sai chữ “chí”.",
+      "suggestion": "Sửa thành “từ hữu tới vô”."
+    },
+    "6": {
+      "issue": "VI: “Bắc Đẩu Loan Giá” viết sai “Luân”.",
+      "suggestion": "Sửa thành “Bắc Đẩu Luân Giá”."
+    },
+    "7": {
+      "issue": "VI: “thời không như một!” câu không hợp ngữ pháp, dấu chấm thừa.",
+      "suggestion": "Sửa thành “thời không như một”."
+    },
+    "8": {
+      "issue": "VI: Câu “rối bời” không chuẩn, nên dùng “rối bời”.",
+      "suggestion": "Sửa thành “rối bời”."
+    },
+    "9": {
+      "issue": "VI: “xói mòn” không đúng ngữ cảnh, nên là “xoa mòn”.; VI: “Bắc Đẩu Đế Giá” viết sai “Gia”.",
+      "suggestion": "Sửa thành “Bắc Đẩu Đế Gia”."
+    },
+    "11": {
+      "issue": "VI: “lấy một cái” lủng lẳng, nên là “một cái”.",
+      "suggestion": "Sửa thành “không liếc nhìn Mạnh Kỳ và Lưu La một cái”."
+    },
+    "12": {
+      "issue": "VI: “điện các quen thuộc” không hợp nghĩa.",
+      "suggestion": "Sửa thành “điện cung quen thuộc”."
+    },
+    "13": {
+      "issue": "VI: “ngự trên đỉnh năm khí xoáy trào” cấu trúc câu lủng lẳng.",
+      "suggestion": "Sửa thành “ngự trên đỉnh năm khí xoáy”."
+    },
+    "14": {
+      "issue": "VI: “thanh thúy như thời thịnh niên” và “thân phận thượng cổ đại thần kiến đa thức quảng” là các cụm từ không chuẩn, gây hiểu lầm.",
+      "suggestion": "Sửa thành “thanh thản như thời thịnh niên” và “với thân phận thượng cổ đại, thần kiến đa thức rộng”."
+    },
+    "17": {
+      "issue": "VI: “cao xa, u thâm, hỗn độn khó lường” dùng từ không thống nhất; “đang quan sát chính mình!” 重复。",
+      "suggestion": "Sửa thành “cao xa, u tối, hỗn độn khó lường, nhưng rõ ràng đang quan sát bản thân”."
+    },
+    "18": {
+      "issue": "VI: “bất khả khuy” viết sai “khuỷ”.",
+      "suggestion": "Sửa thành “bất khả khuỷ”."
+    },
+    "20": {
+      "issue": "VI: “đạo thanh quang khủng bố” và “hai chữ “Thanh Bình”” không đúng nghĩa; “青萍” bị dịch sai.",
+      "suggestion": "Sửa thành “ánh sáng thanh khiết” và “hai chữ “青萍””."
+    },
+    "21": {
+      "issue": "VI: “bực bội liếc nhìn” dùng từ không chuẩn; “lộ vẻ nghi hoặc” nên là “lộ vẻ nghi ngờ”.",
+      "suggestion": "Sửa thành “bực bội, liếc nhìn” và “lộ vẻ nghi ngờ”."
+    },
+    "23": {
+      "issue": "VI: Câu “đoạn quang mang cuồn cuộn” và “tòa sơn phong thanh tịnh” không chuẩn; “khủng bố” dùng sai ngữ cảnh.",
+      "suggestion": "Sửa thành “đoạn quang cuồn cuộn” và “núi thanh tịnh”."
+    },
+    "32": {
+      "issue": "VI: Nhiều từ dịch sai như “Tôn Ngộ Không”, “phong ấn cứu vãn Ngưu Ma Vương”, “Tề Thiên E Đại Thánh”.",
+      "suggestion": "Sửa thành “Tôn Ngộ Không”, “phong ấn cứu Ngưu Ma Vương”, “Tề Thiên Địa Đại Thánh”."
+    },
+    "33": {
+      "issue": "VI: Câu “Thảo nào Yêu Thánh không kịp cứu vãn cường giả dưới trướng.” không hợp ngữ pháp.",
+      "suggestion": "Sửa thành “Thật là Yêu Thánh không kịp cứu vãn cường giả dưới trướng.”"
+    },
+    "35": {
+      "issue": "VI: “đạo đạo khí tức ngang dọc cổ kim” là cụm từ vô nghĩa.",
+      "suggestion": "Sửa thành “điều khí xuyên suốt thời gian, lay động mọi không gian”."
+    },
+    "42": {
+      "issue": "“cang thương” không phải từ tiếng Việt; nên là “căng thương”.; Cụm “tựa như đang cảm khái” không tự nhiên, “cảm khái” không phải từ đúng.",
+      "suggestion": "Thay bằng “tựa như đang cảm thấu” hoặc “tựa như đang thở dài”."
+    },
+    "43": {
+      "issue": "“quả nhiên khó mượn vật ngoại” dịch không đúng nghĩa của câu gốc “果真难假外物”.",
+      "suggestion": "Dịch thành “thật sự khó giả dối ngoại vật” hoặc “thật là khó giả dối với vật bên ngoài”."
+    },
+    "44": {
+      "issue": "“Thời điểm Thiên Đình sụp đổ” dịch không mạch lạc; “thời điểm” nên là “khi”.",
+      "suggestion": "Sửa thành “khi Thiên Đình sụp đổ”."
+    },
+    "46": {
+      "issue": "“ngược dòng tiến về phía trước” mâu thuẫn; “ngược dòng” đã là hướng ngược lại, không cần “tiến về phía trước”.",
+      "suggestion": "Sửa thành “ngược dòng tiến”."
+    },
+    "48": {
+      "issue": "“đồng thanh” dùng cho người, nhưng ở đây là “đồng thời” nói ra, nên nên dùng “cùng lúc”.",
+      "suggestion": "Sửa thành “cùng lúc”."
+    },
+    "49": {
+      "issue": "“Bắc Đẩu Đế Giá” không phải cách dịch chuẩn của “北斗帝驾”.",
+      "suggestion": "Dịch thành “cỗ ngựa của Bắc Đẩu Đế” hoặc “cỗ ngựa Bắc Đẩu Đế”."
+    },
+    "50": {
+      "issue": "“ánh sáng trong mắt Lưu La nhảy nhót, trí tuệ lấp lánh” cấu trúc câu lủng lẳng, không liền mạch.",
+      "suggestion": "Viết lại: “Ánh sáng trong mắt Lưu La nhảy lên, trí tuệ lóe sáng”."
+    },
+    "51": {
+      "issue": "“Ta hiểu vì sao Nguyên Thủy rút Phong Thần, Đạo Đức cắt Tây Du là để che giấu điều gì rồi.” câu không mạch lạc, thiếu dấu câu và “rút Phong Thần” không rõ nghĩa.",
+      "suggestion": "Sửa thành “Ta hiểu rằng Nguyên Thủy rút Phong Thần, còn Đạo Đức cắt Tây Du để che giấu điều gì đó.”"
+    },
+    "52": {
+      "issue": "Câu quá dài, “e rằng” là lỗi đánh máy, nên là “có rằng”.",
+      "suggestion": "Sửa thành “… muốn biết điểm đến cuối cùng của cả hai, có rằng phải hợp nhất Tam Giới, đưa trường giang thời gian trở về trạng thái ban sơ!”"
+    },
+    "55": {
+      "issue": "“liễu” trong “nhíu mày liễu” không phù hợp, thường dùng “liễu” cho tóc, không cho lông mày.",
+      "suggestion": "Thay bằng “nhíu mày nhẹ”."
+    },
+    "56": {
+      "issue": "“e rằng” lại xuất hiện, là lỗi đánh máy; “có thể” hoặc “có lẽ” phù hợp hơn.; Câu “tự lập môn hộ” không đúng ngữ pháp, nên là “tự lập một môn hộ”.",
+      "suggestion": "Sửa thành “tự lập một môn hộ”."
+    },
+    "57": {
+      "issue": "Nội dung không liên quan tới truyện, có nhiều lỗi chính tả và cấu trúc: “tấn công bảng xếp hạng phong bao 515”, “mưa phong bao”, “Một đồng cũng là yêu thương”.",
+      "suggestion": "Nếu cần giữ, nên viết lại: “Sắp đến ngày 15/5, hy vọng tiếp tục leo lên bảng xếp hạng phong bao 515, để ngày 15/5 mưa phong bao có thể đáp lại độc giả và quảng bá tác phẩm. Một đồng cũng là yêu thương, chắc chắn sẽ cập nhật tốt!”"
+    }
+  }
+}

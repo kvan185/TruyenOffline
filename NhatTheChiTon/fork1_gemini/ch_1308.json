@@ -1,0 +1,81 @@
+{
+  "id": 1308,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "0": {
+      "issue": "CN [40]: Câu “力撼幼年时便闻名已久的两位妖族大圣而丝毫不落下风” cú pháp không trôi chảy, thiếu chủ ngữ cho phần “而丝毫不落下风”.",
+      "suggestion": "Sửa thành “力撼幼年时便闻名已久的两位妖族大圣，仍丝毫不落下风”。"
+    },
+    "1": {
+      "issue": "VI [40]: Cụm “hai vị Đại Thánh yêu tộc danh chấn thiên hạ” dùng từ “yêu tộc” không đúng ngữ cảnh, gây lủng lẳng.",
+      "suggestion": "Thay thành “hai vị Đại Thánh yêu tộc danh tiếng khắp thiên hạ”."
+    },
+    "2": {
+      "issue": "VI [44]: “Giữa chân mày” dịch sai vị trí; 眉心 nghĩa là “ở giữa trán”.",
+      "suggestion": "Thay thành “Ở giữa trán”."
+    },
+    "3": {
+      "issue": "VI [45]: “thần sắc ngưng trọng dị thường” cấu trúc câu lủng lẳng, từ “ngưng” không phù hợp.",
+      "suggestion": "Thay thành “trong lòng chấn động, cảm giác nặng nề, không bình thường”."
+    },
+    "4": {
+      "issue": "VI [48]: Câu “là có thể biết được một hai!” không tự nhiên, “một hai” không có nghĩa trong tiếng Việt.",
+      "suggestion": "Sửa thành “có thể suy ra được một vài điều”."
+    },
+    "5": {
+      "issue": "VI [49]: Dịch “Quả không hổ là đạo sư nhập đạo của A Di Đà Phật” sai nghĩa; “不愧为” nghĩa là “xứng đáng là”.",
+      "suggestion": "Thay thành “Thật không hổ, là đạo sư nhập đạo của A Di Đà Phật”."
+    },
+    "6": {
+      "issue": "VI [52]: “Kẽo kẹt” không phù hợp với âm thanh “吱吱嘎嘎”; câu “vết nứt vô hình này đến vết nứt vô hình khác” lặp từ không cần thiết.",
+      "suggestion": "Thay thành “Tiếng kẽo kẹt, dòng sông thời gian bốn phía như bánh xe rỉ sét bị kéo, ‘hổ phách’ trong suốt xuất hiện dải nứt vô hình liên tiếp”."
+    },
+    "7": {
+      "issue": "VI [58]: “không có lúc nào là yếu ớt” lủng lẳng, không khớp với nghĩa “无有弱小之时”.",
+      "suggestion": "Thay thành “không có thời điểm yếu ớt”."
+    },
+    "8": {
+      "issue": "VI [59]: “đạo thanh sắc kiếm quang” không tự nhiên; “đạo” ở đây không cần thiết.",
+      "suggestion": "Thay thành “một luồng sáng kiếm sắc chia cắt hư vô”."
+    },
+    "9": {
+      "issue": "VI [60]: Dịch “khinh ta Ngọc Hư Cung vô nhân?” không đúng; “欺” nghĩa là “lừa dối, làm khinh báng”.",
+      "suggestion": "Thay thành “Đạo hữu chẳng lẽ lừa dối Ngọc Hư Cung không có người?”."
+    },
+    "10": {
+      "issue": "VI [61]: “một đạo, lại một đạo kiếm quang” dùng từ “đạo” không phù hợp; nên dùng “luồng”.",
+      "suggestion": "Thay thành “một luồng, lại một luồng kiếm quang bừng lên”."
+    },
+    "11": {
+      "issue": "VI [62]: “tiếng cộng hưởng” không chính xác; 建木共鸣指的是“âm thanh”.",
+      "suggestion": "Thay thành “âm thanh cộng hưởng của Kiến Mộc”."
+    },
+    "12": {
+      "issue": "VI [63]: Câu “phiền toái là tốt” không truyền đạt ý “麻烦得好”.",
+      "suggestion": "Thay thành “Thật là phiền toái quá!”."
+    },
+    "13": {
+      "issue": "VI [64]: Dòng kết thúc có dấu ngoặc mở “(” không có cặp, gây lỗi định dạng.",
+      "suggestion": "Xóa dấu ngoặc mở hoặc bổ sung nội dung cần thiết."
+    },
+    "29": {
+      "issue": "Tên nhân vật 'Vương Phượng Ma' bị đảo ngược so với câu 23 ('Bằng Ma Vương').",
+      "suggestion": "Bằng Ma Vương"
+    },
+    "31": {
+      "issue": "Tên nhân vật 'Vương Phượng Ma' bị đảo ngược.",
+      "suggestion": "Bằng Ma Vương"
+    },
+    "32": {
+      "issue": "Tên nhân vật 'Vương Phượng Ma' tiếp tục bị đảo ngược, và cụm 'đã ăn bao nhiêu miệng của Mô Hầu La Ca' dịch chưa thoát nghĩa, lậm convert.",
+      "suggestion": "Bằng Ma Vương"
+    },
+    "39": {
+      "issue": "Tên nhân vật 'Vương Ngưu Ma' bị đảo ngược so với câu 33 ('Ngưu Ma Vương').",
+      "suggestion": "Ngưu Ma Vương"
+    }
+  }
+}

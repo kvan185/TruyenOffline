@@ -1,0 +1,141 @@
+{
+  "id": 1324,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 1,
+  "flagged_count": 33,
+  "flagged": {
+    "0": {
+      "issue": "VI translation of “贫道” is rendered as “bần đạo”, which is incorrect; the proper term is “bán đạo”.",
+      "suggestion": "Replace “bần đạo” with “bán đạo”."
+    },
+    "1": {
+      "issue": "VI sentence “đạo hắc sắc lệ mang xé gió” is nonsensical; “lệ” and “xé gió” are mistranslations of “黑色厉芒”.",
+      "suggestion": "Rewrite as “một tia sáng đen sắc mạnh mẽ xé gió”."
+    },
+    "2": {
+      "issue": "Câu \"từng “sắc lấp lánh” đều chớp chớp\" lặp từ \"chớp\" gây rườm rà; \"lặng lẽ như dế mùa đông\" không truyền đạt đúng nghĩa \"噤若寒蝉\" (im lặng như dế mùa đông).; VI phrase “tiên kiếm khí xung đấu ngưu” is unclear and deviates from the original “仙剑合二为一”.",
+      "suggestion": "Change to “kiếm tiên hợp nhất”."
+    },
+    "3": {
+      "issue": "Cụm \"Sư phụ vẫn chưa lộ tung tích\" không chuẩn; \"lộ tung tích\" là cách nói lạ, nên dùng \"lộ dấu tích\".; VI uses “cao giọng quát” for “高喝一声”; the idiomatic Vietnamese is “cao lên một tiếng”.",
+      "suggestion": "Replace with “cao lên một tiếng”."
+    },
+    "4": {
+      "issue": "Nhiều lỗi cú pháp và từ ngữ: \"thời kỳ Phong Thần\" nên viết thường \"thời kỳ phong thần\"; \"trừ đi những kẻ siêu thoát mà nói một câu là sai\" không mạch lạc; \"bỉ ngạn cổ xưa nhất\" lặp nghĩa; \"sát kiếp\" không đúng ngữ cảnh; \"sống lưng thẳng tắp\" lạ; \"thất tung\" sai thành \"phát tung\"; \"đối mặt với Linh Bảo sư thúc\" tên không thống nhất; \"cầu đạo quả\" không chuẩn.; VI “xích hạc như bích luyện” mistranslates “赤霞如同匹练”. “bích luyện” is a typo; should be “bích luyện” (bích = scarlet, luyện = banner).",
+      "suggestion": "Correct to “đỏ hào như một dải bích luyện”."
+    },
+    "5": {
+      "issue": "VI “đạn kim đại thịnh” misinterprets “淡金大盛”; “đạn” is wrong, and the phrase should convey “toàn thân phủ một lớp vàng nhạt rực rỡ”.",
+      "suggestion": "Rewrite as “toàn thân phủ một lớp vàng nhạt rực rỡ”."
+    },
+    "6": {
+      "issue": "Câu \"côn cánh dám cản xe\" dịch sai nghĩa của \"螳臂当车\" (cố gắng ngăn cản xe bằng cánh bọ ngựa); \"u sầu rút lui\" không tự nhiên, nên dùng \"đầu hàng\" hoặc \"lùi bước\".; VI “binh giải” for “兵解” is inaccurate; the correct meaning is “bằng sức mạnh phá vỡ”.",
+      "suggestion": "Replace with “bằng sức mạnh phá vỡ”."
+    },
+    "7": {
+      "issue": "VI “xích Tinh Ngải Tử” lacks proper spacing and diacritics; should be “Xích Tinh Ngải Tử”.",
+      "suggestion": "Capitalize and separate as “Xích Tinh Ngải Tử”."
+    },
+    "8": {
+      "issue": "VI phrase “đạo bạch mang xé rách thời không mà ra” is garbled and does not reflect “一道白芒刺破时空而出”.",
+      "suggestion": "Rewrite as “một tia sáng trắng xé toạc không gian và xuất hiện”."
+    },
+    "9": {
+      "issue": "VI “xung quanh lượn lờ âm dương hắc bạch chi tướng” is a literal, confusing translation of “缭绕黑白阴阳之相”.",
+      "suggestion": "Simplify to “xung quanh luân chuyển âm dương đen trắng”."
+    },
+    "10": {
+      "issue": "VI uses “đạo hạnh” for “道行”; the correct term is “đạo hành”.",
+      "suggestion": "Replace “đạo hạnh” with “đạo hành”."
+    },
+    "11": {
+      "issue": "VI “e rằng” is a typo for “vì rằng”.",
+      "suggestion": "Replace “e rằng” with “vì rằng”."
+    },
+    "12": {
+      "issue": "VI “ba vị sư đệ chờ ta” should be “ba vị sư đệ chờ ta”. The word “chờ” is correct but the surrounding structure is awkward.",
+      "suggestion": "Rewrite as “ba vị sư đệ chờ ta”."
+    },
+    "13": {
+      "issue": "Cụm \"đồng bối đã sớm tiêu điều\" sai nghĩa; \"tiêu điều\" không tồn tại trong tiếng Việt.; VI “bản tôn” misinterprets “本尊”; the proper translation is “bản thân”.",
+      "suggestion": "Replace with “bản thân”."
+    },
+    "14": {
+      "issue": "Câu dài, cấu trúc lủng lẳng, một số từ dùng không chuẩn: \"điểm danh giết sư đệ chưởng giáo\" nên là \"điểm danh giết sư đệ chưởng giáo\"; \"gửi thư yêu cầu chúng ta tự hủy\" không rõ nghĩa; \"cùng thù chung không gì bằng thế này\" lặp từ; \"không còn đường lui, thì không cần phải lui nữa\" lặp ý.; VI “độ” and other fragmented phrases in the long sentence are unclear and break the flow.",
+      "suggestion": "Re‑phrase the whole sentence for clarity, e.g., “trên đỉnh đầu hiện ra một ánh sáng trong xanh, bao quanh ba bông hoa ảo ảnh sắp thành quả đạo, mỗi bông mang màu xanh lục cổ điển, hoặc là khói tử, hoặc là ánh sáng vô âm, rồi tan rã như dầu lửa vô tận, giúp kiếm Trừ Tiên bùng cháy rực rỡ.”"
+    },
+    "15": {
+      "issue": "\"vỗ áo tiên tử thêu\" không đúng; \"tiên tử\" là \"tiên tử\" (tiên nhân), còn \"thêu\" không cần thiết.; VI “đúng lúc nàng muốn theo đuổi” mistranslates “正当她要跟随前往时”; “đuổi” is incorrect.",
+      "suggestion": "Replace with “đúng lúc nàng muốn theo”."
+    },
+    "16": {
+      "issue": "Câu quá dài, một số từ không chuẩn: \"Nhiên Đăng\" chưa được giới thiệu; \"đăng lâm bỉ ngạn\" lủng lẳng; \"cầu con đường tiên đạo vốn đã mờ mịt\" không tự nhiên.; VI “Văn Thù sư muội” should keep the honorific “sư muội” without extra spacing.",
+      "suggestion": "Write as “Văn Thù sư muội”."
+    },
+    "17": {
+      "issue": "VI “đối vì Ngọc Hư nhẫn nhục chịu nặng” is a garbled translation of “请为玉虚忍辱负重”.",
+      "suggestion": "Rewrite as “xin hãy chịu đựng nhục nhã cho Ngọc Hư, gánh vác trọng trách”."
+    },
+    "18": {
+      "issue": "VI “đăng lâm Bỉ Ngạn” should be “đăng lâm Bỉ Ngạn” (no error in wording but the phrase is awkward).",
+      "suggestion": "Consider “đạt tới Bỉ Ngạn”."
+    },
+    "19": {
+      "issue": "Cụm \"khôi phục biểu cảm luôn miệng cười\" sắp xếp sai; nên là \"khôi phục biểu cảm luôn cười\".; VI “chém vào Chân Không Gia Hương hoà lẫn âm phủ” misspells “hòa lẫn”.",
+      "suggestion": "Correct to “hòa lẫn”."
+    },
+    "20": {
+      "issue": "VI “đom đóm đốt cháy” misuses “đom đóm” (fireflies) for “飞蛾” (moths).",
+      "suggestion": "Replace with “đom đóm” → “cánh bướm” or keep “một đàn bướm”."
+    },
+    "21": {
+      "issue": "VI “bốn đạo kiếm quang xích thanh hắc bạch” is a literal, confusing rendering of “赤青黑白四道剑光”.",
+      "suggestion": "Simplify to “bốn tia sáng kiếm đỏ, xanh, đen, trắng”."
+    },
+    "22": {
+      "issue": "VI “vặn vẹo nghiền nát” for “绞碎” is inaccurate; “vặn vẹo” suggests twisting, not crushing.",
+      "suggestion": "Replace with “bẻ gãy”."
+    },
+    "23": {
+      "issue": "VI “Truyền lời cho Lão Mẫu” misinterprets “回报老母”; the meaning is “đáp báo” or “đền đáp”.",
+      "suggestion": "Change to “Đáp báo Lão Mẫu”."
+    },
+    "24": {
+      "issue": "Dính từ convert: 'đem'; VI “ta Ngọc Hư Cung xưa nay luôn che chở người nhà!” is awkward; “xưa nay” is redundant and “người nhà” does not match “护短”.",
+      "suggestion": "Rewrite as “ta, Ngọc Hư Cung, luôn bảo vệ kẻ yếu”."
+    },
+    "25": {
+      "issue": "VI “đạm bạc phiêu diêu” contains a typo; the correct phrase is “đạm bạc phiêu du”.",
+      "suggestion": "Replace “diêu” with “du”."
+    },
+    "26": {
+      "issue": "VI “ánh sáng báu sáng” is redundant; “báu sáng” already means “bright treasure light”.",
+      "suggestion": "Simplify to “ánh sáng báu”."
+    },
+    "27": {
+      "issue": "VI “cũng sẽ có con đường kết thúc cuối cùng” is awkward; the original means “cũng sẽ có con đường kết thúc”.",
+      "suggestion": "Rewrite as “cũng sẽ có con đường kết thúc”."
+    },
+    "40": {
+      "issue": "Từ 'Thoát Long Truông' sai tên pháp bảo kinh điển trong Phong Thần Diễn Nghĩa.",
+      "suggestion": "Đổi 'Thoát Long Truông' thành 'Độn Long Tỏa' hoặc 'Độn Long Trụ'."
+    },
+    "41": {
+      "issue": "Lỗi OCR tên nhân vật '赤精垩子' thành 'Xích Tinh A Tử', và cụm 'tọa lạc của sư phụ' sai nghĩa từ '座前' (tọa tiền / trước chỗ ngồi).; Cụm 'ba năm năm nhóm' là dịch thô từ '三五成群'.",
+      "suggestion": "Sửa thành 'từng tốp ba năm'."
+    },
+    "48": {
+      "issue": "Lỗi OCR '镇垩压' thành 'trấn áp', tuy nghĩa không sai nhưng Hán tự gốc có lỗi đánh máy. Ngoài ra 'vào trong thân' nghe hơi cứng.",
+      "suggestion": "Sửa thành 'vào trong cơ thể'."
+    },
+    "50": {
+      "issue": "Đại từ 'Hắn' cho Đông Hoàng (祂/thần linh) chưa chuẩn, và 'thanh đồng cổ chung' lậm cấu trúc Hán.",
+      "suggestion": "Sửa 'khiến hắn thèm khát' thành 'khiến nó thèm thuồng', và 'thanh đồng cổ chung' thành 'chuông đồng cổ'."
+    },
+    "53": {
+      "issue": "'ánh lưỡi kiếm tím' và 'thờ lạy chủ nhân' chưa đủ văn phong tiên hiệp.",
+      "suggestion": "Sửa thành 'tử quang của Tuyệt Đao đại thịnh' và 'triều bái chúa tể'."
+    }
+  }
+}

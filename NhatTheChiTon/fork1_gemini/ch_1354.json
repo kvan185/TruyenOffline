@@ -1,0 +1,173 @@
+{
+  "id": 1354,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 41,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề dịch sai nghĩa: “Trang Sinh Hiểu Mộng Mê Hổ Điệp” không phản ánh nguyên bản “庄生晓梦迷蝴蝶” (Trang Sinh tỉnh mơ mê bướm).",
+      "suggestion": "Dịch thành “Chương 5: Trang Sinh Tỉnh Mơ Mê Bướm”."
+    },
+    "4": {
+      "issue": "Cụm từ “hoa trời rơi xuống” không đúng với “天花乱坠”.",
+      "suggestion": "Dịch là “cánh hoa trời rơi rải” hoặc “hoa trời rơi lộn xộn”."
+    },
+    "6": {
+      "issue": "Dịch nhầm tên vị thần: “Thần Hầu và Thủy Bác” thay vì “Phong Hầu và Vũ Bá”. Câu “hùng hồn tráng lệ, uy lực kinh người, mỗi luồng khí đều làm cho ta ngậm ngùi tội lỗi” dịch không đúng nghĩa của “自惭形秽”.",
+      "suggestion": "Sửa thành “Phong Hầu và Vũ Bá, hai vị đại năng truyền thuyết, dẫn dắt binh sĩ thần tiên mở đường, hùng hồn tráng lệ, uy lực kinh người, mỗi luồng khí đều khiến Đàm Bình cảm thấy hổ thẹn”."
+    },
+    "8": {
+      "issue": "Dịch “Xe Ngọc Đế” không khớp với “帝车”. Cụm “hương khí thối thùng” không đúng nghĩa của “沧桑妖异的气息”.",
+      "suggestion": "Dùng “Đế Xe” và dịch “cảm giác hoài cổ, kỳ dị lan tỏa khắp bầu trời”."
+    },
+    "9": {
+      "issue": "Các danh từ “sơn xuyên hà lưu, nhật nguyệt tinh thần” dịch lộn, không phản ánh “山川河流，日月星辰”.",
+      "suggestion": "Dịch là “có sơn, hà, lưu, nhật, nguyệt, tinh, thần bao quanh”."
+    },
+    "14": {
+      "issue": "Câu kết “đại cơ duyên a!” có thừa “a”.",
+      "suggestion": "Xóa “a”, thành “đại cơ duyên!”."
+    },
+    "15": {
+      "issue": "Cụm “đại năng đại thần thông giả” lủng củng, “phàm sự nghiệp” không tự nhiên.",
+      "suggestion": "Sửa thành “các đại năng, đại thần thông giả”. “không khó để thành công một sự nghiệp phi thường, thành tiên làm tổ”."
+    },
+    "16": {
+      "issue": "“điển tịch” sai chính tả, nên là “điển ký”.",
+      "suggestion": "Thay “điển tịch” bằng “điển ký”."
+    },
+    "17": {
+      "issue": "“tiền cảnh” không đúng ngữ cảnh, nghĩa là “tương lai”.",
+      "suggestion": "Thay “tiền cảnh” bằng “tương lai”."
+    },
+    "18": {
+      "issue": "Dùng đại từ “ta” thay vì “Đàm Bình”, gây nhảy ngôi.",
+      "suggestion": "Giữ đại từ nhân vật: “Đàm Bình ngộ nghĩnh suy tưởng”."
+    },
+    "20": {
+      "issue": "Câu “không trung sớm đã khôi phục như thường” dịch lủng củng, không rõ “高空”.",
+      "suggestion": "Dịch là “trên cao đã trở lại bình thường”."
+    },
+    "22": {
+      "issue": "“cuồng hỉ” không phù hợp, nên là “cuồng vui”.",
+      "suggestion": "Thay “cuồng hỉ” bằng “cuồng vui”."
+    },
+    "27": {
+      "issue": "“đại nhân vật” không chuẩn, “vô sở bất tại” lủng củng.",
+      "suggestion": "Sửa thành “đại nhân vật” và “vô vị bất tại”."
+    },
+    "29": {
+      "issue": "“đặt lên ánh sáng ẩn lánh” dịch sai, không đúng nghĩa của “架起遁光”.",
+      "suggestion": "Dịch là “kiến dựng ánh sáng ẩn lánh”."
+    },
+    "30": {
+      "issue": "“thực vật” không đúng, nên là “địa vật” (địa danh).",
+      "suggestion": "Thay “thực vật” bằng “địa vật”."
+    },
+    "32": {
+      "issue": "Dùng đại từ “ta” thay vì “Đàm Bình”, gây nhảy ngôi.",
+      "suggestion": "Giữ đại từ nhân vật: “Đàm Bình hạ ánh sáng ẩn lánh…”."
+    },
+    "34": {
+      "issue": "Dùng đại từ “ta” thay vì “Đàm Bình”.",
+      "suggestion": "Sửa thành “Đàm Bình kiềm chế xúc động…”."
+    },
+    "35": {
+      "issue": "Nhiều cụm từ dịch sai: “bạch vân” (cải vân), “tử khí” (tử khí), “sinh cơ ảm đạm” vô nghĩa.",
+      "suggestion": "Dịch lại: “cải vân chồng chất, tử khí tràn đầy, khắp nơi có kỳ hoa, địa địa phun linh thác, cỏ cây phát triển rực rỡ, sinh khí hiện hữu”."
+    },
+    "36": {
+      "issue": "“điện các tầng tầng” dịch lủng củng, không đúng “殿阁层层”.",
+      "suggestion": "Dịch là “các cung điện lớp lớp”."
+    },
+    "38": {
+      "issue": "“đội vương miên tre” không chuẩn, nên là “đội mũ tre”.",
+      "suggestion": "Thay “vương miên” bằng “mũ”."
+    },
+    "39": {
+      "issue": "Câu “đợi phát hiện” không đúng ngữ pháp, nên là “đến khi phát hiện”.",
+      "suggestion": "Sửa thành “đến khi phát hiện vị đạo nhân”."
+    },
+    "40": {
+      "issue": "Câu tiếng Việt \"kẻ không rõ sống chết\" không tự nhiên, thiếu từ \"hay\" và cấu trúc không chuẩn.; Câu tiếng Trung \"恭恭敬敬对着不知是死是活的太乙救苦天尊行礼道\" có cấu trúc Hán cứng, thiếu trạng từ \"地\" sau \"恭恭敬敬\".",
+      "suggestion": "Viết lại thành \"恭恭敬敬地对不知是死是活的太乙救苦天尊行礼\"."
+    },
+    "41": {
+      "issue": "Tiếng Việt \"Hậu bối vô ý mạo phạm Thiên Tôn\" dùng \"Hậu bối\" không phù hợp với ngữ cảnh lịch sử, nên dùng \"Hạ bối\".; Câu \"chỉ là theo đồ mà tìm\" dịch không chính xác, \"按图索骥\" nghĩa là \"theo bản đồ tìm ngựa\" (tìm kiếm theo chỉ dẫn), không phải \"theo đồ\".",
+      "suggestion": "Dịch lại: \"chỉ là theo chỉ dẫn mà đến\" hoặc \"theo bản đồ mà tới\"."
+    },
+    "42": {
+      "issue": "Tiếng Việt \"lòng run rẩy\" không đúng, nên là \"lòng rung động\" hoặc \"lòng run rẩy\"? Câu gốc \"心底悸动\" nghĩa là \"trái tim rung động\".; Câu \"khí tức dần dần lan tỏa ra\" dịch sai \"气息\" (hơi thở, khí) thành \"khí tức\" (cảm xúc tức giận).",
+      "suggestion": "Thay \"khí tức\" bằng \"hơi thở\" hoặc \"khí\"."
+    },
+    "45": {
+      "issue": "Tiếng Việt \"được dọa phát điên\" không tự nhiên, \"dọa\" là động từ gây sợ, không phù hợp với \"快被吓疯\".",
+      "suggestion": "Sửa thành \"sắp bị hoảng loạn\" hoặc \"sắp phát điên vì sợ hãi\"."
+    },
+    "46": {
+      "issue": "Tiếng Việt \"Ta hiểu rồi\" dịch sai ngôi: trong ngữ cảnh nhân vật nam, nên dùng \"Tôi hiểu rồi\" hoặc \"Ta hiểu rồi\" tùy ngôi, nhưng tiếng Trung \"我\" không nhất thiết là \"ta\".",
+      "suggestion": "Giữ \"Tôi hiểu rồi\" nếu muốn ngôi thứ nhất lịch sự."
+    },
+    "48": {
+      "issue": "Tiếng Việt \"A!\" không cần dịch, nhưng dấu câu nên là \"\"A!\"\" (dấu ngoặc kép) hoặc \"A!\" không cần dấu cách.",
+      "suggestion": "Giữ nguyên \"\"A!\"\"."
+    },
+    "50": {
+      "issue": "Câu \"Giấc mộng mà ngay cả khí thế của Thánh Hoàng Khải và Thái Ất Cứu Khổ Thiên Tôn cũng có thể mô phỏng?\" dịch không mượt, \"模仿\" nghĩa là \"bắt chước, mô phỏng\" chứ không phải \"có thể mô phỏng\".",
+      "suggestion": "Sửa thành \"Giấc mộng mà ngay cả khí thế của Thánh Hoàng Khải và Thái Ất Cứu Khổ Thiên Tôn cũng có thể bắt chước?\" hoặc \"... cũng có thể sao chép?\""
+    },
+    "51": {
+      "issue": "Tiếng Việt \"vật\" quá chung chung, nên dùng \"đồ vật\" hoặc \"vật phẩm\"; \"tải沉载浮\" dịch không rõ, cần diễn đạt \"nhiều ký tự pháp chú trôi nổi\".",
+      "suggestion": "Sửa thành \"... một hạt ngọc tỏa ra ánh xanh lấp lánh, bên trong như có vô số ký tự pháp chú trôi nổi, kỳ bí bất thường.\""
+    },
+    "52": {
+      "issue": "Tiếng Việt \"thiếu nữ\" nên viết hoa đầu câu \"Thiếu nữ\"; \"đầy nghi hoặc\" sai, nên là \"đầy nghi ngờ\".",
+      "suggestion": "Sửa thành \"Thiếu nữ mặc áo hồng hỏi đầy nghi ngờ.\""
+    },
+    "53": {
+      "issue": "Tiếng Việt \"Mình không hề nhớ Đàm ca có viên châu đẹp như vậy…\" dùng \"Đàm ca\" không đúng, nên là \"Đàm Bình\".",
+      "suggestion": "Thay \"Đàm ca\" bằng \"Đàm Bình\"."
+    },
+    "55": {
+      "issue": "Câu \"Trong “giấc mộng” có thực sự quay về quá khứ?\" dịch không mượt, nên là \"Trong giấc mộng có thực sự quay lại quá khứ?\"",
+      "suggestion": "Sửa thành \"Trong giấc mộng có thực sự quay lại quá khứ?\""
+    },
+    "56": {
+      "issue": "Tiếng Việt \"lông mày thưa thớt\" không tự nhiên, nên là \"lông mày thưa\".",
+      "suggestion": "Sửa thành \"Người đàn ông lông mày thưa kinh ngạc thốt lên.\""
+    },
+    "57": {
+      "issue": "Câu \"Đàm Bình bình tĩnh lại một chút, suy nghĩ rồi nói: “Hay là các ngươi cũng thử?”\" dịch không chính xác, \"要不你们也试试\" nghĩa là \"thì các người cũng thử đi\".",
+      "suggestion": "Sửa thành \"Đàm Bình bình tĩnh lại một chút, rồi nói: “Các người cũng thử đi nhé?”\""
+    },
+    "58": {
+      "issue": "Tiếng Việt \"Chúng ta có thể sao?\" dịch không đúng ngữ cảnh, nên là \"Chúng ta có thể thử không?\"",
+      "suggestion": "Sửa thành \"Chúng ta có thể thử không?\""
+    },
+    "59": {
+      "issue": "Câu \"Người thấy thì có phần, duyên tiên cùng hưởng, mới là bằng hữu chí giao.\" cấu trúc lủng lẳng, không mượt.",
+      "suggestion": "Sửa thành \"Ai thấy được sẽ có phần, duyên tiên cùng hưởng, mới là bạn chí cốt.\""
+    },
+    "60": {
+      "issue": "Tiếng Việt \"thậm chí là giết người diệt khẩu\" dùng từ \"diệt khẩu\" không chuẩn, nên là \"giết người và diệt miệng\" (nghĩa là \"giấu lặng\") hoặc \"giết người và xóa dấu\".",
+      "suggestion": "Sửa thành \"thậm chí giết người và xóa dấu\"."
+    },
+    "61": {
+      "issue": "Câu \"thiếu nữ mặc áo hồng nằm xuống, chìm trong mộng mị\" dịch không chính xác, \"沉着黄粱\" nghĩa là \"đắm mình trong giấc mộng Hoàng Lương\".",
+      "suggestion": "Sửa thành \"thiếu nữ mặc áo hồng nằm xuống, đắm mình trong giấc mộng Hoàng Lương, ngủ say sưa.\""
+    },
+    "63": {
+      "issue": "Tiếng Việt \"sắc màu tối sầm\" không đúng, nên là \"sắc màu u ám\" hoặc \"tối màu\".",
+      "suggestion": "Sửa thành \"chỉ thấy sắc màu u ám, hoa văn mờ mịt...\""
+    },
+    "65": {
+      "issue": "Câu \"Vậy chúng ta đến Trường Môn Đảo rồi hãy tính.\" dịch không mượt, \"再说\" nghĩa là \"sau này mới nói\".",
+      "suggestion": "Sửa thành \"Vậy chúng ta đến Trường Môn Đảo rồi sẽ bàn lại.\""
+    },
+    "66": {
+      "issue": "Câu \"cả trời đất tựa như vừa được gột rửa\" dịch không tự nhiên, nên là \"cả bầu trời và đất đai như vừa được rửa sạch\".",
+      "suggestion": "Sửa thành \"cả bầu trời và đất đai như vừa được rửa sạch.\""
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 1317,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 37,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi OCR trong bản gốc tiếng Trung (垩)",
+      "suggestion": "Lược bỏ ký tự rác '垩' trong 'đầu tay'."
+    },
+    "3": {
+      "issue": "Lỗi OCR trong bản gốc tiếng Trung (垩)",
+      "suggestion": "Sửa lại đoạn 'Bát Cốt Cửu Huyền Công' thành 'Bát Cửu Huyền Công'."
+    },
+    "5": {
+      "issue": "Nhầm lẫn tên nhân vật 'Nguyên Hồng' thành 'Viên Hồng'",
+      "suggestion": "Sửa 'Nguyên Hồng' thành 'Viên Hồng'."
+    },
+    "6": {
+      "issue": "Nhầm lẫn tên nhân vật 'Nguyên Hồng' thành 'Viên Hồng'",
+      "suggestion": "Sửa 'Nguyên Hồng' thành 'Viên Hồng'."
+    },
+    "9": {
+      "issue": "Lỗi dịch thuật 'Bát Cốt Cửu Huyền Công' không chính xác",
+      "suggestion": "Sửa thành 'Bát Cửu Huyền Công'."
+    },
+    "10": {
+      "issue": "Lỗi dịch lặp từ và tối nghĩa 'hắn tấn công hắn mình'",
+      "suggestion": "Sửa thành 'chính hắn tấn công chính mình'."
+    },
+    "11": {
+      "issue": "Nhầm lẫn tên nhân vật 'Lục Át' thành 'Lục Áp'",
+      "suggestion": "Sửa 'Lục Át' thành 'Lục Áp'."
+    },
+    "14": {
+      "issue": "Nhầm lẫn tên nhân vật 'Lục Át' thành 'Lục Áp'",
+      "suggestion": "Sửa 'Lục Át' thành 'Lục Áp'."
+    },
+    "15": {
+      "issue": "Lỗi dịch 'Hoàng Tử Cổ Đại' chưa chuẩn văn phong tiên hiệp",
+      "suggestion": "Sửa thành 'Hoàng giả Thái Cổ'."
+    },
+    "19": {
+      "issue": "Nhầm lẫn tên nhân vật 'Lục Át' thành 'Lục Áp'",
+      "suggestion": "Sửa 'Lục Át' thành 'Lục Áp'."
+    },
+    "20": {
+      "issue": "Nhầm lẫn tên nhân vật 'Lục Át' thành 'Lục Áp'",
+      "suggestion": "Sửa 'Lục Át' thành 'Lục Áp'."
+    },
+    "23": {
+      "issue": "Nhầm lẫn tên nhân vật 'Lục Át' thành 'Lục Áp'",
+      "suggestion": "Sửa 'Lục Át' thành 'Lục Áp'."
+    },
+    "25": {
+      "issue": "Lỗi dịch sai 'Bát Ngao Cửu Hóa Thân'",
+      "suggestion": "Sửa thành 'Bát Cửu hóa thân'."
+    },
+    "29": {
+      "issue": "Lỗi dịch 'Tấu Lý Càn Khôn' sai chính tả",
+      "suggestion": "Sửa thành 'Tay áo càn khôn'."
+    },
+    "36": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    }
+  }
+}

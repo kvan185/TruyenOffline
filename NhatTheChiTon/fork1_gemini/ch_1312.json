@@ -1,0 +1,21 @@
+{
+  "id": 1312,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "48": {
+      "issue": "Dùng từ 'đùn quang' là sai chính tả (đúng ra phải là 'độn quang').; Cụm từ 'thanh huyết mát mẻ' nghe gượng gạo, từ 'thanh huyết' không phù hợp ngữ cảnh miêu tả cây cối.",
+      "suggestion": "thanh u mát mẻ"
+    },
+    "54": {
+      "issue": "Thiếu từ tính từ hoặc danh từ (thiếu chữ 'tử' trong tu giả/tu sĩ).; Lỗi chính tả 'kiên trúc'.",
+      "suggestion": "kiến trúc"
+    },
+    "64": {
+      "issue": "Cụm 'đùn quang lên' sai chính tả, 'gần làng cảm sợ' dịch sai nghĩa chữ 近乡情怯 (cận hương tình khiếp: về gần quê nhà đâm ra sinh lòng sợ hãi/e dè).",
+      "suggestion": "độn quang lóe lên, ... nhưng gần quê động lòng e sợ"
+    }
+  }
+}

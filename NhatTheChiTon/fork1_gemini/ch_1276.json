@@ -1,0 +1,29 @@
+{
+  "id": 1276,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ xung hô và hành động lúng túng ('Khi ta, Mạnh Kỳ, cảm thụ quanh quẩn, nhận thấy chút khác biệt')",
+      "suggestion": "Khi Mạnh Kỳ cảm thụ bốn phía, nhận thấy chút ít điều khác biệt,"
+    },
+    "34": {
+      "issue": "Lỗi lộn xộn đại từ xưng hô, dùng từ Hán Việt thô ('sư em ta', 'hạ tông', 'tay hữu sờ sàng cuốn Kim Thư')",
+      "suggestion": "Nếu ta không dám đối mặt, ngược lại rơi vào hạ thừa. Cốt lõi của Nguyên Thủy Kim Chương và Huyền Công đều bao dung vạn vật..."
+    },
+    "40": {
+      "issue": "Dịch '虚幻大道' thành 'Huyễn Hư Đại Đạo' bị lộn trật tự từ, đúng nghĩa là Hư Huyễn Đại Đạo.",
+      "suggestion": "Nếu bản thân không phải đã sớm ngưng tụ ý cảnh Vô Cực Hỗn Độn thành Hư Huyễn Đại Đạo, hắn cũng đồng dạng không dám nhìn mấy thiên cuối của bộ “Huyền Công” mà Dương Nhị Lang lưu lại trong Đâu Suất Cung."
+    },
+    "41": {
+      "issue": "Thiếu vế so sánh '同样是' (đồng dạng là thế).",
+      "suggestion": "“Không xem” là lẽ thường hằng, nhưng sự việc nào cũng có ngoại lệ, và điều đó cũng tương tự như vậy."
+    },
+    "43": {
+      "issue": "Lỗi dịch tên riêng '灵宝道墟' (Linh Bảo Đạo Khư) bị dịch thành 'Linh Bảo Đạo Tụ'.",
+      "suggestion": "...Ngọc Hư Tinh Hải, Linh Bảo Đạo Khư chiếm cứ..."
+    }
+  }
+}

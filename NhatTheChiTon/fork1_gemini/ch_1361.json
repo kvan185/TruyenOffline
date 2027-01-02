@@ -1,0 +1,45 @@
+{
+  "id": 1361,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "VI translation repeats “luồng” (Một luồng luồng hùng mạnh…) causing redundancy.",
+      "suggestion": "Remove the duplicate word: “Một luồng hùng mạnh tráng lệ của khí thánh…”."
+    },
+    "5": {
+      "issue": "Typo “e rằng” in the Vietnamese sentence; should be “vậy rằng”.",
+      "suggestion": "Replace “e rằng” with “vậy rằng”."
+    },
+    "7": {
+      "issue": "Incorrect name “Đạo Đức Sư Thúc” – the correct term is “Đạo Đức Sư Thú”.",
+      "suggestion": "Change to “Đạo Đức Sư Thú”."
+    },
+    "12": {
+      "issue": "Phrase “thấp giọng tự ngữ” is unnatural; should be “thấp giọng tự nói”.",
+      "suggestion": "Replace with “thấp giọng tự nói”."
+    },
+    "14": {
+      "issue": "Expression “không chút dây dưa” is nonsensical in Vietnamese.",
+      "suggestion": "Replace with a clearer phrase, e.g., “không chút do dự”."
+    },
+    "24": {
+      "issue": "Phrase “chủ khách hoán vị” is awkward; the intended meaning is “chủ và khách đổi vị”.",
+      "suggestion": "Replace with “chủ và khách đổi vị”."
+    },
+    "30": {
+      "issue": "Verb “kích động” is misused; the context requires “không kìm được”.",
+      "suggestion": "Change to “không kìm được”."
+    },
+    "42": {
+      "issue": "Cụm \"Phi Tưởng Phi Phi Tưởng\" lặp từ không cần thiết, gây nhầm lẫn.",
+      "suggestion": "Sửa thành \"Phi Tưởng Phi Tưởng\"."
+    },
+    "44": {
+      "issue": "Lỗi chính tả \"Thống qua\" thay vì \"Thông qua\"; cách diễn đạt \"nối kết\" hơi cứng; \"Quang Âm Đao\" nên viết liền \"QuangÂm Đao\" hoặc giữ nguyên tùy ngữ cảnh.",
+      "suggestion": "Sửa thành \"Thông qua Lục Á, hắn lại nối với Ma Phật, tạm thời thoát khỏi sự bi quan tuyệt vọng do Kim Hoàng tạo ra, theo chỉ dẫn, lần này phải đi tìm thế giới của giấc mộng bốn mươi năm thuở trước, những mảnh vụn của Chu Quang bị QuangÂm Đao chém ra!\""
+    }
+  }
+}

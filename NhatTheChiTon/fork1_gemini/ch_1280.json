@@ -1,0 +1,53 @@
+{
+  "id": 1280,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Câu “hành tung ít bị chú ý hơn” không tự nhiên, “hành tung” không phù hợp ngữ cảnh.",
+      "suggestion": "Sửa thành “hành động ít bị chú ý hơn” hoặc “cách hành xử ít bị chú ý hơn”."
+    },
+    "6": {
+      "issue": "Dịch “Cửu Đầu Thú Hống phủ” sai so với nguyên bản “九头虫洞府”.",
+      "suggestion": "Sửa thành “Cửu Đầu Trùng Động phủ” hoặc “Cửu Đầu Trùng”."
+    },
+    "7": {
+      "issue": "Câu “tựa như từng con” bị thiếu phần kết, gây ngắt quãng.",
+      "suggestion": "Thêm phần hoàn chỉnh, ví dụ: “tựa như từng con rắn hoặc sâu bọ đang quằn quại”."
+    },
+    "8": {
+      "issue": "“giòi bọ” là lỗi chính tả, từ đúng là “giòi bọ”.",
+      "suggestion": "Sửa thành “giòi bọ”."
+    },
+    "10": {
+      "issue": "Câu quá dài, cấu trúc lủng củng, nhiều từ không chuẩn: “gió xanh lam”, “hỗn hợp hàng ngàn, hàng chục nghìn bóng đen”, “xô trôi bên trái”, “nâng cô thiếu nữ kiều diễm này lên, ném xuống chân núi”, “họ mỗi người đều mang theo hai người hầu dưới Pháp Thân nhưng vô cùng mạnh mẽ”.",
+      "suggestion": "Chia thành các câu ngắn, ví dụ: “Nhìn vậy, Cổ Việt xung quanh bùng lên gió xanh, xoáy thành lốc. Bên trong lốc là hàng ngàn bóng đen hung ác. Chúng quây quanh Cổ Việt, xuyên qua cấm địa lầu thuyền, bay qua vùng lạnh và lời nguyền, an toàn tới đỉnh núi, hạ xuống ở hông. Phía sau Kim Lân Tiên Tử hiện ra sóng xanh biếc, xô trôi sang trái, đẩy lùi mọi vật. Sau đó, họ nâng cô thiếu nữ kiều diễm lên và đưa cô xuống chân núi; mỗi người đều có hai hầu dưới Pháp Thân nhưng vô cùng mạnh mẽ.”"
+    },
+    "13": {
+      "issue": "“bà lão khí tức không kém gì nàng bước ra từ đám đông” dùng từ “khí tức” không đúng nghĩa.",
+      "suggestion": "Sửa thành “bà lão khí thế không kém gì nàng, bước ra từ đám đông”."
+    },
+    "15": {
+      "issue": "“tâm phúc” không đúng từ ngữ; ngữ cảnh muốn nói “tâm phó” hoặc “tâm bộc”.",
+      "suggestion": "Sửa thành “trước tiên phải giao cho tâm phó trông coi”."
+    },
+    "26": {
+      "issue": "Tên địa danh “Cửu Đầu Long” sai; nguyên bản là “九头虫洞府”.",
+      "suggestion": "Sửa thành “Cửu Đầu Trùng Động phủ”."
+    },
+    "38": {
+      "issue": "Cụm từ “lời to tát” không chuẩn, gây hiểu lầm.",
+      "suggestion": "Sửa thành “lời lẽ thô lỗ” hoặc “lời lẽ thô bạo”."
+    },
+    "40": {
+      "issue": "Câu dịch \"Hà Mộ xưa nay luôn cẩn trọng\" không tự nhiên; \"xưa nay\" lặp nghĩa. Cụm \"khắc đồng hồ\" là dịch literal không đúng nghĩa, nên dùng \"một khoảnh khắc\" hoặc \"một phút\".",
+      "suggestion": "Sửa thành: \"Hà Mộ luôn cẩn trọng, quay đầu nhìn Cửu Ly, thành khẩn nói: “Di phủ của thượng cổ Đại Thánh phi thường, tuyệt không thể coi thường. Cửu Ly cô nương, xin cho ta một khoảnh khắc, nếu không thể nhận ra, lúc đó hãy thử mở cửa cũng chưa muộn.”"
+    },
+    "43": {
+      "issue": "Câu dịch \"Văn tự đều là đạo văn diễn hóa mà ra\" cú pháp cứng, dùng từ không chuẩn; nên dùng \"đạo văn chuyển hoá\" hoặc \"đạo văn biến hoá\".",
+      "suggestion": "Sửa thành: \"Văn tự đều là đạo văn chuyển hoá, càng cao cấp thì càng gần với đạo ý. Thượng cổ Xích Minh Ngọc Văn là một loại trong số đó, Thái Cổ văn tự cũng không ngoại lệ. Tầng bậc thấp thì bản thân không có cách nào, nhưng tầng bậc cao chắc chắn sẽ có điểm chung!\""
+    }
+  }
+}

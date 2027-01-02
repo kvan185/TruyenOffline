@@ -1,0 +1,49 @@
+{
+  "id": 1322,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "“phun ra một đạo quang minh tĩnh lặng và chết chóc” 用词不当，“đạo quang”不符合汉越对应，且“chết chóc”与前文语境冲突。",
+      "suggestion": "改为 “phun ra một luồng sáng tĩnh lặng, lạnh lẽo”"
+    },
+    "9": {
+      "issue": "“轰隆！” được dịch thành “Oanh long!” – không đúng nghĩa, nên dịch là “Rầm rầm!” hoặc “Ồn ào vang dội!”.",
+      "suggestion": "Thay “Oanh long!” bằng “Rầm rầm!”"
+    },
+    "19": {
+      "issue": "同上，翻译错误。",
+      "suggestion": "同上，改为 “Rầm rầm!”"
+    },
+    "22": {
+      "issue": "同上，翻译错误。",
+      "suggestion": "同上，改为 “Rầm rầm!”"
+    },
+    "24": {
+      "issue": "同上，翻译错误。",
+      "suggestion": "同上，改为 “Rầm rầm!”"
+    },
+    "33": {
+      "issue": "“tủa ra” 拼写错误，应为 “tỏa ra”。",
+      "suggestion": "改为 “tỏa ra”"
+    },
+    "35": {
+      "issue": "“Cung nghênh lão mẫu quy lai!”” 中的 “lão mẫu” 用词不当，原文 “老母” 指的是 “老母” (尊称)，应译为 “lão mẫu” 或 “cự mẫu”。",
+      "suggestion": "改为 “Cung nghênh lão mẫu trở về!” 或 “Cung nghênh cự mẫu trở về!”"
+    },
+    "41": {
+      "issue": "Cụm từ 'phật tượng hơi gầy gò' dịch chưa mượt, 'trượng lục' giữ nguyên Hán Việt nhưng phía trước đổi cấu trúc gây cảm giác văn phong bị gãy.",
+      "suggestion": "thấy một tôn kim thân phật đà có tướng hơi gầy gò, ngồi thanh tịnh trên liên đài..."
+    },
+    "51": {
+      "issue": "Sai tên riêng vật phẩm 'Tuyệt Dao', phải là Tuyệt Đao.",
+      "suggestion": "Trong Tuyệt Đao, vô biên lôi hải sáng tối bất định."
+    },
+    "52": {
+      "issue": "Lỗi gõ sai chính tả tên vật phẩm 'Tạo Hóa Ngọc Đệ', đúng ra phải là Ngọc Điệp.",
+      "suggestion": "Mạnh Kỳ và Cố Tiểu Tang mỗi người cầm một bên “Tạo Hóa Ngọc Điệp”..."
+    }
+  }
+}

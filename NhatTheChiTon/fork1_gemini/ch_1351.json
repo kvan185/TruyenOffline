@@ -1,0 +1,125 @@
+{
+  "id": 1351,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "20": {
+      "issue": "Câu tiếng Việt lủng lẳng, dùng từ không phù hợp và cấu trúc ngữ pháp sai (\"vi thời vị muộn\", \"cách ly kỷ nguyên chung kết thượng hữu số bách tải thời quang\", \"ngươi hựu vi hà bất năng\").",
+      "suggestion": "Lập địa thành Phật, chưa muộn, còn còn hàng trăm năm trước khi kỷ nguyên chấm dứt, Tô thí chủ có thể hành, còn ngươi sao không?"
+    },
+    "21": {
+      "issue": "Dùng \"bật lên nụ cười khổ\" không chuẩn, \"bất lực\" dịch sai nghĩa \"无奈\".",
+      "suggestion": "Nghe thấy A Di Đà Phật thốt lên lời ấy, Nhiên Đăng nửa như soi thấy tiền kiếp chấp niệm, nửa như nở nụ cười khổ và bất lực."
+    },
+    "22": {
+      "issue": "Câu dài, cấu trúc lủng lẳng, \"因果道果\" dịch thành \"Nhân Quả Đạo Quả\" không đúng; \"cừu oán\" (怨) bị dịch thành \"cừu oán\" sai nghĩa.",
+      "suggestion": "Ngoài việc điểm hoá bản thân để loại bỏ chấp niệm, Tiếp Dẫn Phật Tổ còn phải dùng \"Nhân Quả Đạo Quả\" – một ảo ảnh chỉ còn thiếu một chút viên mãn – cùng Nguyên Thủy Thiên Tôn Tô Mạnh hoà giải oán thù."
+    },
+    "23": {
+      "issue": "\"tân Nguyên Thủy Thiên Tôn\" không cần \"tân\"; \"cưỡng cầm tại Tịnh Độ\" không đúng ngữ pháp; \"buông bỏ Nhân Quả chi đạo\" dịch sai \"因果之道\"; \"khả năng trốn tránh\" dịch không chuẩn.",
+      "suggestion": "Trước đây hắn còn lo lắng sẽ bị Nguyên Thủy Thiên Tôn gây khó dễ và nhắm vào, chỉ có thể ẩn mình trong Tịnh Độ nhờ che chở; mà không ngờ A Di Đà Phật đã mở miệng khiến hắn buông bỏ con đường nhân quả, ngay cả khả năng trốn tránh cũng không còn."
+    },
+    "24": {
+      "issue": "\"Bỉ Ngạn giả\" không đúng, nên là \"Bỉ Ngạn\"; \"đại nhân vật cao cao tại thượng\" lủng lẳng.",
+      "suggestion": "Đây chính là Bỉ Ngạn, đây chính là những người cao cả trên thượng."
+    },
+    "25": {
+      "issue": "\"tự tuyệt đạo đồ\" lủng lẳng, \"bản kỷ nguyên vô vọng siêu thoát\" không chuẩn; \"đại đạo chi tranh\" sai dịch; \"có thể liên thủ\" không đúng.",
+      "suggestion": "Cũng đúng, Nguyên Thủy Thiên Tôn Tô Mạnh tự tuyệt đạo, thời đại này vô vọng siêu thoát; với A Di Đà Phật, Đạo Đức Thiên Tôn và Kim Hoàng cùng các cổ lão khác không còn tranh đại đạo, nên nhiều việc có thể hoà giải, có thể hợp lực."
+    },
+    "26": {
+      "issue": "\"Một đao ấy\" không tự nhiên; \"chém ra vô cùng biến số\" lủng lẳng; \"tạo ra thế thái tốt nhất cho chính hắn\" dùng đại từ \"hắn\" không nhất quán.",
+      "suggestion": "Một đao của Nguyên Thủy Thiên Tôn Tô Mạnh, dù đã chém đứt hy vọng thành đạo, nhưng cũng mở ra vô vàn biến số, tạo ra thế thế cầm tốt nhất cho bản thân."
+    },
+    "27": {
+      "issue": "\"trầm mặc hồi lâu\" không chuẩn; \"trút bỏ chấp niệm từng khiến hồn phách mơ màng\" có từ \"phách\" lạ và cấu trúc không mượt.",
+      "suggestion": "Nhiên Đăng im lặng một thời gian, cuối cùng thở dài một tiếng, dường như đã trút bỏ chấp niệm đã làm hồn mình mơ màng."
+    },
+    "29": {
+      "issue": "\"Bất phá bất lập\" dịch không chuẩn; \"mượn lấy Niết Bàn Kim Thân này\" nên là \"mượn thân Niết Bàn kim\"; \"bất tịnh bất cấu\" không đúng nghĩa; \"bất tăng bất giảm\" lặp lại.",
+      "suggestion": "Không phá không lập, mượn thân Niết Bàn kim, buông bỏ quá khứ, cắt đứt con đường nhân quả, tái sinh trong Cực Lạc, một tâm một ý tu hành Phật pháp, thành vị Phật Tổ tương lai, không tịnh không ô uế, không tăng không giảm."
+    },
+    "30": {
+      "issue": "\"kết già toạ\" sai; \"khép hờ đôi mắt\" không chuẩn; \"Niết Bàn ấn\" nên là \"đại thừa Niết Bàn\"; \"tràn đầy thanh tịnh từ bi\" lặp ý.",
+      "suggestion": "Nhiên Đăng lộ nụ cười khổ cuối cùng, để lại sự bất lực trên thế gian, rồi ngồi bám chân, khép mắt, hai tay chắp lại thành vị Niết Bàn, nụ cười trở nên trong suốt, tràn đầy thanh tịnh và từ bi."
+    },
+    "31": {
+      "issue": "\"Ngài khẽ niệm\" nên là \"Ngài nhẹ nhàng tụng niệm\" để phù hợp ngữ cảnh.",
+      "suggestion": "Ngài nhẹ nhàng tụng niệm:"
+    },
+    "32": {
+      "issue": "\"Nhược ngã\" không đúng nghĩa; \"đã chứng Bồ Đề\" nên là \"đạt chứng Bồ Đề\"; \"tất chiếu sáng\" nên là \"chiếu sáng tất cả\"; \"giữa các kỷ nguyên\" dịch lủng lẳng.",
+      "suggestion": "Nếu tôi đạt chứng Bồ Đề, sẽ chiếu sáng mọi thiên vạn giới, quá khứ, hiện tại và tương lai, giữa các kỷ nguyên..."
+    },
+    "33": {
+      "issue": "\"trận lưu ly kim hỏa\" không chuẩn; \"tĩnh lặng cháy rụi\" lủng lẳng; \"luyện kim thân\" nên là \"rèn luyện kim thân\"; \"đèn chạn\" không rõ nghĩa; \"đóa đóa thiên hoa loạn trụy\" không mượt.",
+      "suggestion": "Một luồng lửa lưu ly kim từ trong thân Ngài bốc lên, tĩnh lặng cháy lên, rèn luyện kim thân, nuốt chửng đèn thắp, xung quanh tiếng kinh và tiếng Phật hiệu không ngừng, những bông hoa thiên nhiên rơi rụng."
+    },
+    "34": {
+      "issue": "\"điểm lưu ly chi quang\" không chuẩn; \"tôn Phật cổ lão thanh tịnh\" nên là \"đại đức Phật cổ thanh tịnh\"; \"tắm gội trong nước Bát Bảo Công Đức Trì\" lủng lẳng; \"hóa thành một vị tăng chúng bình thường khí tức yếu ớt\" không mượt.",
+      "suggestion": "Khi mọi thứ yên lặng, một tia sáng lưu ly bay vào trong tay của vị Phật cổ thanh tịnh trên cao, tiến vào Cực Lạc, tắm trong nước Bát Bảo công đức, hoá thành một tăng thường yếu ớt."
+    },
+    "35": {
+      "issue": "\"điểm Xá Lợi tử tròn vo\" không chuẩn; \"hào mang lưu chuyển\" nên là \"hào sáng lưu chuyển\"; \"phức tạp lại vừa thanh ninh\" lủng lẳng.",
+      "suggestion": "Tại trung tâm Tịnh Độ Phật Quốc, nơi Nhiên Đăng ngồi, để lại một viên xá lợi tròn, đen trắng trong suốt, hào sáng lưu chuyển, vừa tinh vi vừa thanh tịnh."
+    },
+    "36": {
+      "issue": "\"phép quang trên cao không trung\" lủng lẳng; \"thời không cách\" không chuẩn; \"Phật Quốc dưới đất\" không hợp; \"Di Lặc có kim thân phệ lớn\" dịch sai \"肥大金身的弥勒\".",
+      "suggestion": "Ánh sáng Phật trên cao biến mất, viên xá lợi này nhảy lên, xuyên qua các lớp không gian, rơi xuống Phật Quốc dưới đất, rơi vào tay Di Lặc có thân kim to lớn."
+    },
+    "37": {
+      "issue": "\"độn về\" không chuẩn; \"độn về Ngọc Hư Cung\" nên là \"đến Ngọc Hư Cung\"; \"cười tươi bỗng nhiên thở dài một tiếng\" cấu trúc lủng lẳng.",
+      "suggestion": "Nhìn viên xá lợi, Di Lặc cười tươi, rồi thở dài một tiếng, sau đó nhảy lên, bay về Ngọc Hư Cung trên cao."
+    },
+    "38": {
+      "issue": "Câu quá dài, nhiều lỗi dịch: \"điều công đức chi khí giống như chân long\" không chuẩn; \"cánh cửa son đỏ\" nên là \"cửa đỏ thẫm\"; \"khảm ba trăm sáu mươi lăm chiếc đinh vàng\" không tự nhiên; \"ba mặt có thể nhìn thấy\" lủng lẳng; \"hai mươi bốn miệng đang bốc lên dị quang\" không mượt.",
+      "suggestion": "Xuyên qua các tầng u ám, thời gian như ngừng lại, trước mắt Di Lặc hiện ra một cung điện cổ hoàng màu vàng, mái ngói treo những luồng công đức như rồng, uy nghiêm, cửa đỏ thẫm đóng chặt, gắn 365 đinh vàng. Cung điện có ba mặt nhìn thấy, mỗi mặt có chín giếng cổ sâu không đáy, bao quanh bằng lan can ngọc, trang nghiêm. Trong số đó, 24 giếng đang bốc lên ánh sáng huyền ảo, mơ hồ."
+    },
+    "39": {
+      "issue": "\"đạo trường Bỉ Ngạn\" không đúng; \"bừng sáng thần thái\" nên là \"bừng sáng thần khí\"; \"ngày càng sâu thẳm\" lủng lẳng; \"kìm được mà thầm cảm thán\" cấu trúc không mượt; \"dầu nhiên\" sai từ; \"đè nặng sự kính sợ sâu sắc\" không chuẩn.",
+      "suggestion": "Di Lặc không phải lần đầu đến Ngọc Hư Cung, nhưng khi nhìn thấy đạo trường Bỉ Ngạn này lại bừng sáng thần khí, sâu thẳm hơn, vẫn không kìm được mà thầm thở dài, trong lòng dâng lên một sự kính sợ sâu sắc."
+    },
+    "40": {
+      "issue": "Câu “đại nhân vật cao cao tại thượng” cứng, lặp từ và không tự nhiên.",
+      "suggestion": "Sửa thành “những bậc đại nhân cao ngất” hoặc “những bậc đại nhân uy nghiêm”."
+    },
+    "42": {
+      "issue": "“bẩm báo” không chuẩn, nên dùng “báo”. “thi lễ một cái” lủng lẳng, không tự nhiên.",
+      "suggestion": "Sửa thành “Xin báo Thiên Tôn, Di Lặc đến cầu kiến.” và “chắp tay thành lạy”."
+    },
+    "43": {
+      "issue": "Nhiều lỗi: “Đại Thanh Căn há” → “đã”; “đại lễ của một phương giáo chủ” không rõ nghĩa; “ho khan một tiếng” → “khóc một tiếng”; “ngạo nghễ” → “ngạo nghễ”.",
+      "suggestion": "Sửa thành “Đại Thanh Căn đã từng nhận được đại lễ của một phương giáo chủ, vị Phật Tổ tương lai như vậy, cả thân thực vật đều lâng lâng như sắp thăng tiên, côc một tiếng, ngạo nghễ nói: ‘Bồ Tát xin chờ một lát.’”"
+    },
+    "45": {
+      "issue": "“bước ra với những bước chân khoan thai” dùng từ “khoan thai” không phù hợp.",
+      "suggestion": "Thay “khoan thai” bằng “bước chậm rãi” hoặc “bước đi từ tốn”."
+    },
+    "49": {
+      "issue": "Câu quá dài, nhiều cấu trúc Hán cứng và từ ngữ không chuẩn: “trùng trùng điện các”, “cây xanh biếc phủ ánh sáng thanh khiết cùng quả thực”, “thanh trường đao lấp lánh tử điện và như ý tử bạch thanh kim”.",
+      "suggestion": "Chia thành các câu ngắn, ví dụ: “Một cánh cổng lớn lần lượt mở ra, Di Lặc xuyên qua các điện hội, cuối cùng đến trước Ngọc Thanh Điện. Ở đó, khói sương cuồn cuộn, u ám thâm trầm, một vầng sáng tròn trong trẻo treo trên trời. Ở dưới, cây xanh biếc phủ ánh sáng thanh khiết, quả thực lấp lánh, và những thanh đao lấp lánh điện tử cùng như ý bằng bạc và xanh ngọc.”"
+    },
+    "50": {
+      "issue": "“thu liễm cảm xúc” viết sai, phải là “thu liêm”.",
+      "suggestion": "Sửa thành “thu liêm cảm xúc”."
+    },
+    "52": {
+      "issue": "“cách biệt thiên uyên” không chuẩn, từ “uyên” không phù hợp trong ngữ cảnh.",
+      "suggestion": "Thay bằng “cách biệt thiên viễn” hoặc “cách biệt thiên địa”."
+    },
+    "53": {
+      "issue": "“Không cần đa lễ.” cú pháp không tự nhiên.",
+      "suggestion": "Sửa thành “Không cần lễ đa.”"
+    },
+    "55": {
+      "issue": "Câu “Tiếp Dẫn Phật Tổ nghe nói Thiên Tôn có di hận với Chư Quả Chi Nhân” lủng lẳng, “di hận” không chuẩn.",
+      "suggestion": "Sửa thành “Tiếp Dẫn Phật Tổ nghe rằng Thiên Tôn có đối hận với Chư Quả Chi Nhân”."
+    },
+    "56": {
+      "issue": "“đoạn tuyệt tiền nhân” dùng từ không chuẩn; nên là “đoạn tuyệt tiền kiếp”.",
+      "suggestion": "Sửa thành “đoạn tuyệt tiền kiếp”."
+    }
+  }
+}

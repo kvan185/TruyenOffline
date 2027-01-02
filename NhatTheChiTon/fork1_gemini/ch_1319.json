@@ -1,0 +1,113 @@
+{
+  "id": 1319,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "0": {
+      "issue": "“Cơ quan toán” dịch sai nghĩa; “机关算尽” nghĩa là “tính toán tỉ mỉ, khéo léo”.",
+      "suggestion": "Chương 154: Tính toán tỉ mỉ, quá thông minh"
+    },
+    "1": {
+      "issue": "Câu “đợt phát bao lì xì 515 lần này chắc chắn phải xem, bao lì xì mà không tranh thì còn đợi gì” lủng lẳng, không tự nhiên và có từ “xem” không phù hợp ngữ cảnh.",
+      "suggestion": "Đợt phát bao lì xì 515 lần này chắc chắn phải chú ý, bao lì xì mà không tranh thì còn chờ gì, nhớ đặt báo thức nhé."
+    },
+    "4": {
+      "issue": "“thoáng” dùng sai, nên là “đột ngột”.",
+      "suggestion": "Giọng nói trang nghiêm như đang thuyết pháp của Nhiên Đăng Cổ Phật đột ngột dao động."
+    },
+    "7": {
+      "issue": "Dịch “自己凶多吉少” thành “ta e rằng hung nhiều cát ít!” không đúng nghĩa; nghĩa đúng là “tôi có nhiều xấu, ít tốt”.",
+      "suggestion": "ta e rằng xấu nhiều, tốt ít!"
+    },
+    "8": {
+      "issue": "Câu “Tuyệt Dao nhất thời nhất khắc chưa thể loại bỏ hết mọi xiềng xích” cú pháp cứng, không mượt.",
+      "suggestion": "Tuyệt Dao trong thời gian ngắn chưa thể loại bỏ hết mọi xiềng xích."
+    },
+    "10": {
+      "issue": "“Thế là.” không tự nhiên; nên dùng “Vậy là”.",
+      "suggestion": "Vậy là."
+    },
+    "15": {
+      "issue": "“琉璃盏” dịch thành “chén lưu ly” chưa chuẩn; nên là “đèn ngọc”.",
+      "suggestion": "dưới ánh hào quang của đèn ngọc"
+    },
+    "16": {
+      "issue": "Câu “tôn Vô Thượng Chân Phật kia là đại họa trong lòng của ta và ngươi” cú pháp cứng, không tự nhiên.",
+      "suggestion": "tôn Vô Thượng Chân Phật ấy là đại họa trong tim ta và ngươi"
+    },
+    "17": {
+      "issue": "“Lân Đăng Cổ Phật” viết sai tên, phải là “Nhiên Đăng Cổ Phật”.",
+      "suggestion": "Nhiên Đăng Cổ Phật"
+    },
+    "25": {
+      "issue": "Câu \"lan rộng sinh trưởng\" không tự nhiên, gây khó hiểu.",
+      "suggestion": "Thay \"lan rộng sinh trưởng\" bằng \"mở rộng và sinh sôi\" hoặc \"lan tỏa và phát triển\"."
+    },
+    "26": {
+      "issue": "Nhiều cụm từ không chuẩn: \"tú lệ\" (sai từ), \"kinh tâm động phách\" (cấu trúc lủng lẳng).",
+      "suggestion": "Sửa thành \"khiến dung mạo như nữ nhân thêm phần hung tợn, quỷ dị và gây kinh hãi\"."
+    },
+    "28": {
+      "issue": "Cụm \"Khí tức bạo ngược hung lệ\" và \"kìm được ôm đầu đau khổ ai oán\" không hợp ngữ pháp, gây rối.",
+      "suggestion": "Viết lại: \"Khí tức bạo, ngược hung lệ, điên cuồng hỗn loạn không ngừng tỏa ra, khiến Sa Khẩn vừa tỉnh táo cũng không kìm được nỗi đau khi ôm đầu than vãn\"."
+    },
+    "29": {
+      "issue": "Cụm \"tiếng chín khối lệnh bài vỡ vụn\" không đúng nghĩa; \"lệnh bài\" lạ.",
+      "suggestion": "Thay bằng \"tiếng vỡ vụn của chín khối lệnh\"."
+    },
+    "30": {
+      "issue": "Tên riêng \"Sở Khiêm\" không khớp với từ điển (đúng là Sa Khẩn).",
+      "suggestion": "Thay \"Sở Khiêm\" bằng \"Sa Khẩn\"."
+    },
+    "31": {
+      "issue": "Câu \"Đúng vào khoảnh khắc nguy cấp này\" không tự nhiên; \"quỷ dị\" không phù hợp trong ngữ cảnh.",
+      "suggestion": "Viết lại: \"Ngay trong khoảnh khắc nguy cấp này, tựa như có sấm sét vô thanh nổ tung, vẻ đỏ sẫm hỗn loạn trong mắt Vương Tư Viễn lập tức suy yếu, tóc đen dài vô biên bị cắt đứt, mạch máu bớt nổi lên... mọi thứ đều bị kìm hãm một cách kỳ lạ, và sự điên cuồng trước đó mất đi chỗ dựa.\""
+    },
+    "36": {
+      "issue": "Câu \"ho, rốt cuộc đã xảy ra, ho, biến cố gì?\" thiếu động từ sau \"đã\"; \"ho khan\" không cần dấu cách.",
+      "suggestion": "Sửa thành \"Ho, rốt cuộc đã xảy ra gì? Ho, biến cố gì?\""
+    },
+    "37": {
+      "issue": "Tên riêng \"Sở Khiêm\" sai; nên dùng \"Sa Khẩn\". Ngoài ra, câu dài, cấu trúc lủng lẳng.",
+      "suggestion": "Thay \"Sở Khiêm\" bằng \"Sa Khẩn\" và chia câu thành các câu ngắn hơn để rõ ràng."
+    },
+    "38": {
+      "issue": "Cụm \"bù nhìn Thái Nhất\" thiếu giới từ, gây mơ hồ.",
+      "suggestion": "Sửa thành \"bù nhìn của Thái Nhất\"."
+    },
+    "39": {
+      "issue": "Cụm \"sự thật của sự việc\" lặp từ, không cần thiết.",
+      "suggestion": "Rút gọn thành \"sự thật của vụ việc\"."
+    },
+    "44": {
+      "issue": "Câu dịch không rõ ràng, dùng đại từ \"hắn\" không khớp với chủ ngữ và thiếu từ \"hề\" trong \"không hề hay biết\".",
+      "suggestion": "Tình trạng bên phía Vương Tư Viễn, Mạnh Kỳ hoàn toàn không hề hay biết, anh đang dở khóc dở cười."
+    },
+    "45": {
+      "issue": "Cụm \"Phí hết\" không tự nhiên, \"uy năng\" không phải từ thường dùng, \"Tuyệt Dao\" nên viết là \"Tuyệt Đao\".",
+      "suggestion": "Phí hết tâm huyết, hóa giải nguy hiểm, rốt cuộc cũng chỉ đổi ấn ký Ma Phật lấy huyết nhục Đông Hoàng, uy lực của Tuyệt Đao vẫn y nguyên như cũ."
+    },
+    "46": {
+      "issue": "\"vung tay áo\" không tự nhiên, nên là \"vung áo\"; \"trở về Ngọc Hư Cung trên Côn Luân Sơn\" nên là \"trở về Ngọc Hư Cung ở Côn Luân Sơn\".",
+      "suggestion": "Quả nhiên trong kiếp số không thể thiếu những gập ghềnh và trắc trở, không dễ dàng hóa giải như vậy... Mạnh Kỳ thở dài, vung áo, thu Kim Ngao Đảo vào trong nội tại càn khôn, rồi quay về Ngọc Hư Cung ở Côn Luân Sơn."
+    },
+    "48": {
+      "issue": "\"Đại Đạo chi Thụ\" là dịch không chuẩn của \"大道之树\".",
+      "suggestion": "Đại Đạo chi Cây đang tích thế chờ phát, phòng khi Yêu Dị Huyết Đào xuất hiện biến hóa rồi mất kiểm soát."
+    },
+    "49": {
+      "issue": "\"Song mục\" sai, phải là \"Song mắt\"; \"dẫn ra một tia dư tức\" không tự nhiên, nên là \"dẫn ra một luồng khí dư\".",
+      "suggestion": "Song mắt nửa mở nửa khép, hắn cẩn thận dẫn ra một luồng khí dư của huyết nhục Đông Hoàng, xây dựng mối liên hệ nhân quả mới, rồi đưa vào nơi Yêu Dị Huyết Đào đang ở, cũng chính là phía sau lưng Cố Tiểu Tang."
+    },
+    "51": {
+      "issue": "Câu văn quá cứng, nhiều từ dịch không chuẩn: \"kích động dị thường\" → \"kích động bất thường\", \"đám tinh vân ngưng tụ\" → \"đám tinh vân tụ lại\", \"con trường hà cuộn mình\" → \"dòng sông cuộn mình\", \"vô số đạo văn\" → \"vô số đoạn văn\".",
+      "suggestion": "Tiểu Đào Tử tựa như say rượu, kích động bất thường, dưới da thịt mạch máu lờ lẽ hiện ra ánh sáng lấp lánh, giống như một đám tinh vân tụ lại, một dòng sông cuộn mình, vô số đoạn văn trong đó lúc chìm lúc nổi, cấu thành chủ thể, phát khởi ra bên ngoài thì hình thành từng bộ công pháp cổ xưa từ cao thâm đến thô thiển, lần lượt là “Tục Mệnh Chân Kinh”, “Trường Sinh Bất Lão chi Yếu”, “Tuế Nguyệt Cửu Ca” v.v."
+    },
+    "52": {
+      "issue": "Câu dịch lặp từ \"ngưng tụ\" và cấu trúc rườm rà, gây khó hiểu.",
+      "suggestion": "Mạnh Kỳ không hề kinh ngạc về những điều này; điều khiến anh vui mừng là Tiểu Đào Tử dường như đã thu thập được phần liên quan đến thọ nguyên và quang âm trong hư ảo đạo quả của Đông Hoàng Thái Nhất, dù phần này vẫn chưa hoàn chỉnh, nhưng cũng phi thường."
+    }
+  }
+}

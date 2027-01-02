@@ -1,0 +1,113 @@
+{
+  "id": 1263,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "VI: “Dương Tiễn” không phải là phiên âm của 杨戬; nên dùng “Dương Kiểm”.",
+      "suggestion": "Thay “Dương Tiễn” bằng “Dương Kiểm”."
+    },
+    "2": {
+      "issue": "VI: “hậu kế hưng thịnh” là cách dịch cứng, không tự nhiên.",
+      "suggestion": "Dùng “hậu kế phát đạt” hoặc “hậu kế thịnh vượng”."
+    },
+    "3": {
+      "issue": "VI: “là một thế lực có số trong chư thiên vạn giới” câu cú lủng lẳng, không truyền đạt nghĩa đúng.",
+      "suggestion": "Dịch thành “là một thế lực có vị thế trong chư thiên vạn giới”."
+    },
+    "4": {
+      "issue": "VI: “Tử Địch Tinh” (赤精垩子) và “Kích Khê Sơn” (启溪山人) không khớp với tên gốc; gây nhầm lẫn.",
+      "suggestion": "Giữ nguyên “Tử Địch Tinh” cho 赤精垩子 và “Kích Khê Sơn” cho 启溪山人, hoặc dùng “Tử Địch Tinh” và “Kích Khê Sơn Nhân”."
+    },
+    "5": {
+      "issue": "VI: “Văn Thù Quảng Pháp Thiên Tôn truyền thụ trực tiếp cho Kiểm Oán Lâm” – tên “Kiểm Oán Lâm” (简琬琳) sai; “简琬琳” nên dịch là “Kiểm Oán Lâm”.",
+      "suggestion": "Sửa thành “Văn Thù Quảng Pháp Thiên Tôn truyền thụ trực tiếp cho Kiểm Oán Lâm”."
+    },
+    "6": {
+      "issue": "VI: “đệ tử của Tử Địch Tinh, người núi Kích Khê Sơn” cấu trúc lủng lẳng, không rõ ràng.",
+      "suggestion": "Viết lại: “đệ tử của Tử Địch Tinh, Kích Khê Sơn Nhân”."
+    },
+    "7": {
+      "issue": "VI: “sau khi có Pháp Thân, hình hài tuổi tác thường chỉ phụ thuộc vào tâm trạng của bản thân” câu dài, cú pháp không chuẩn.",
+      "suggestion": "Viết lại: “sau khi có Pháp Thân, ngoại hình thường phụ thuộc vào tâm trạng”."
+    },
+    "8": {
+      "issue": "VI: “Khởi Khê Sơn Nhân khí tức bàng bạc thâm viễn” có từ “bàng bạc” không đúng nghĩa; nên là “bàng hoàng”.",
+      "suggestion": "Thay “bàng bạc” bằng “bàng hoàng”."
+    },
+    "9": {
+      "issue": "VI: “Giản Uyển Lâm” (简婉琳) sai; đúng là “Kiểm Oán Lâm”.",
+      "suggestion": "Sửa thành “Kiểm Oán Lâm”."
+    },
+    "10": {
+      "issue": "VI: “cảnh giới Tạo Hóa” (造化) nên giữ nguyên “Tạo Hóa”.",
+      "suggestion": "Không thay đổi; chỉ lưu ý dùng đúng thuật ngữ “Tạo Hóa”."
+    },
+    "11": {
+      "issue": "VI: “điểm mạnh” trong câu “e rằng” không tự nhiên; “e rằng” là cách dịch cứng.",
+      "suggestion": "Thay “e rằng” bằng “có lẽ”."
+    },
+    "12": {
+      "issue": "VI: “điều thiện không gì hơn” câu cú lủng lẳng, không tự nhiên.",
+      "suggestion": "Viết lại: “đó là việc tốt đẹp nhất”."
+    },
+    "13": {
+      "issue": "VI: “đôi mắt sâu thẳm” dịch “深潭” không chính xác; “深潭” nghĩa là “đầm sâu”.",
+      "suggestion": "Dùng “ánh mắt sâu như thẳm hồ”."
+    },
+    "14": {
+      "issue": "VI: “điều này” trong “điều này” không khớp với “这方净土”.",
+      "suggestion": "Dùng “mảnh Tịnh Thổ này”."
+    },
+    "15": {
+      "issue": "VI: “có thể dùng để trao đổi” câu không mạch lạc.",
+      "suggestion": "Viết lại: “có thể dùng làm vật trao đổi”."
+    },
+    "16": {
+      "issue": "VI: “phần tử” trong “đồng tử” nên là “đồng tử” (童子) đúng, nhưng câu “Không ai phù hợp hơn đồng tử dưới trướng Đạo Đức Thiên Tôn để làm việc này!” thiếu dấu câu và cấu trúc.",
+      "suggestion": "Viết lại: “Không ai phù hợp hơn đồng tử dưới trướng Đạo Đức Thiên Tôn để thực hiện việc này!”."
+    },
+    "17": {
+      "issue": "VI: “Bần đạo lĩnh pháp chỉ của Chưởng Giáo” không rõ nghĩa; “领掌教法旨” nghĩa là “tiếp nhận chỉ đạo của Chưởng Giáo”.",
+      "suggestion": "Dịch thành “Tôi nhận lấy chỉ đạo của Chưởng Giáo”."
+    },
+    "18": {
+      "issue": "VI: “các vị trước đó cho rằng hắn thâm niên không đủ, tuổi tác quá trẻ, cảnh giới hơi kém, e rằng khó lòng phục chúng” câu dài, cấu trúc lủng lẳng.",
+      "suggestion": "Viết lại: “Các vị trước đây cho rằng hắn chưa đủ thâm niên, tuổi quá trẻ, cảnh giới còn kém, nên khó có thể làm chủ được họ”."
+    },
+    "19": {
+      "issue": "VI: “đúng lúc Xích Tinh Ngải Tử sắp mở miệng” dịch “正当赤精垩子要开口” nên là “Khi Tử Địch Tinh chuẩn bị mở miệng”.",
+      "suggestion": "Thay “Xích Tinh Ngải Tử” bằng “Tử Địch Tinh”."
+    },
+    "20": {
+      "issue": "VI: “lời của Chưởng Giáo một phái đã nói đến mức này” câu không tự nhiên.",
+      "suggestion": "Viết lại: “Lời của Chưởng Giáo đã được nói đến mức này”."
+    },
+    "21": {
+      "issue": "VI: “có khả năng rất lớn sẽ bắt chước chuyện cũ của Ma Chủ năm xưa” dịch “仿效昔年魔主旧事” không mạch lạc.",
+      "suggestion": "Dùng “có khả năng sẽ mô phỏng lại hành động của Ma Chủ thời xưa”."
+    },
+    "22": {
+      "issue": "VI: “điều này” trong “điều này” không khớp ngữ cảnh; nên dùng “điều này”.",
+      "suggestion": "Kiểm tra lại từ “这方净土” và dịch thành “mảnh Tịnh Thổ này”."
+    },
+    "23": {
+      "issue": "VI: “điều này” trong “điều này” không khớp ngữ cảnh; nên dùng “điều này”.",
+      "suggestion": "Kiểm tra lại từ “这方净土” và dịch thành “mảnh Tịnh Thổ này”."
+    },
+    "42": {
+      "issue": "Bản gốc '垩人道统天' là lỗi gõ chữ (thực tế là '人道统天' hoặc 'nhân đạo'), bản dịch dịch thành 'đạo thống Nhân Đạo' chưa thoát hết ý hoặc lặp từ không mượt.",
+      "suggestion": "hoàn thành đại nghiệp Nhân đạo"
+    },
+    "43": {
+      "issue": "Cụm 'đã đạt quả vị của Phật môn' dịch lỏng lẻo cấu trúc '古佛、大菩萨果位的大神通者'.",
+      "suggestion": "Những vị đại thần thông giả đạt quả vị Cổ Phật, Đại Bồ Tát của Phật môn"
+    },
+    "45": {
+      "issue": "Tên nhân vật '赤精垩子' bị lỗi chữ trong bản gốc CV, bản dịch sửa thành 'Xích Tinh Lão Tổ' nhưng chưa chuẩn xác so với nguyên tác phong thần (Xích Tinh Tử - 赤精子).",
+      "suggestion": "Xích Tinh Tử cũng nói:"
+    }
+  }
+}

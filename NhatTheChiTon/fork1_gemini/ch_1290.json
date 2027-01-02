@@ -1,0 +1,69 @@
+{
+  "id": 1290,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "0": {
+      "issue": "“Cao không bỗng vang lên một tiếng thanh minh” – dùng “vang lên” không phù hợp với tiếng Việt; nên dùng “phát ra”.",
+      "suggestion": "Cao không bỗng phát ra một tiếng thanh minh"
+    },
+    "1": {
+      "issue": "“hóa thành vân cái” – “cái” thừa, gây cú pháp cứng.",
+      "suggestion": "hóa thành vân"
+    },
+    "2": {
+      "issue": "“斗笠者” được dịch là “đội nón đấu”, không đúng nghĩa; “斗笠” là nón lá. Ngoài ra “长刀” là “đao dài” chứ không phải “kiếm”.; “nâng một tấm cổ bảng tỏa ra kim quang rực rỡ rơi xuống Phong Thiên Đài” – thiếu dấu câu, câu dài gây lủng lẳng.",
+      "suggestion": "nâng một tấm cổ bảng tỏa ra kim quang rực rỡ, rơi xuống Phong Thiên Đài"
+    },
+    "3": {
+      "issue": "“trên đó khắc ba chữ ngọc văn sắc đỏ:” – “sắc đỏ” không cần thiết, gây lặp nghĩa; có thể giữ “ngọc văn đỏ” hoặc “ngọc văn sắc”.",
+      "suggestion": "trên đó khắc ba chữ ngọc văn đỏ:"
+    },
+    "4": {
+      "issue": "Câu dịch “Sao ngươi lại tiêu điều đến thế?” không phản ánh nghĩa gốc “你怎么颓丧至此？” (tại sao ngươi lại buồn bã đến vậy?).",
+      "suggestion": "“Tần Khoan? Sao ngươi lại buồn bã đến thế?”"
+    },
+    "6": {
+      "issue": "Nhiều chỗ dịch sai: “video ngươi bại dưới kiếm của Bạch Y Khanh Hầu” không có trong nguyên bản; “Vạn Giới Thông Thức Thiên Địa” nên là “Vạn Giới Thông Thức Thiên Địa”; câu dài lủng lẳng, cấu trúc không tự nhiên.",
+      "suggestion": "“Kiếm khách cô độc Tần Khoan, một mình câu cá trên thuyền lẻ loi, tận hưởng cô đơn của tuyết sông, giang hồ có mấy người không biết? Hừ, thời chưa có Vạn Giới Thông Thức Thiên Địa, có lẽ còn có, bây giờ video ngươi bị đánh bại dưới kiếm của Bạch Y Khanh Hầu vẫn là đề nóng, có phải thất bại này khiến ngươi chán nản, mượn rượu giải sầu?”"
+    },
+    "9": {
+      "issue": "Dịch “Ngươi là ai? Ta thích uống rượu thì có phiền đến ngươi?” không đúng nghĩa gốc “你谁啊？我爱喝酒碍着你了？” (Bạn là ai? Tôi thích uống rượu, có phiền bạn không?).",
+      "suggestion": "“Ngươi là ai? Ta thích uống rượu, có phiền ngươi không?”"
+    },
+    "10": {
+      "issue": "Câu dịch “Nhân Hoàng đương thế” nên là “Nhân Hoàng hiện tại”; “đạo môn chưởng giáo tại Ngọc Hư Cung trên Côn Luân Sơn” nên là “đạo môn chưởng giáo tại Ngọc Hư Cung, Côn Luân Sơn”.",
+      "suggestion": "“... ngay cả Nhân Hoàng hiện tại và vị chưởng giáo đạo môn tại Ngọc Hư Cung, Côn Luân Sơn cũng chưa từng phủ nhận...”"
+    },
+    "16": {
+      "issue": "“Vương huynh có hứng thú tốt.” không tự nhiên và không đúng nghĩa gốc “王兄好兴致”。",
+      "suggestion": "“Vương huynh, có hứng thú không?”"
+    },
+    "17": {
+      "issue": "Dịch sai tên và chức vụ: “Tướng Vương Tứ của Châu Quận, vị trưởng sơn của bốn mươi hai thư viện” không khớp với nguyên bản “周郡王氏七十二书院总山长”。",
+      "suggestion": "“Kẻ đến chính là Vương Tải, con trai của Vương Quận Châu, trưởng sơn của bảy mươi hai thư viện.”"
+    },
+    "18": {
+      "issue": "Câu dịch “Anh Nghiêm đến Ký Đô, ta Vương không thể lơ là khách quý?” không phản ánh đúng nghĩa gốc “严兄驾临邺都，王某岂能怠慢贵客？”",
+      "suggestion": "“Anh Nghiêm đã tới Ký Đô, Vương này sao có thể làm phiền khách quý?”"
+    },
+    "24": {
+      "issue": "Dịch nhiều tên và danh hiệu sai: “Tu La Miếu”, “Ma Sư”, “La Hầu”, “Tử Cực Kiếm”… không khớp với các danh xưng gốc (修罗庙, 魔师, 罗睺, 紫极剑).",
+      "suggestion": "“Sau khi tàn dư của Tu La Miếu bị Ma Sư hợp nhất, La Hầu đã không còn dấu vết, ‘Kiếm Tử Cực’ của Thôi Chước đã để lại di sản, ...”"
+    },
+    "34": {
+      "issue": "Câu dịch “khí hậu thiên hà” là dịch sai hoàn toàn; nguyên bản “浩然之气” nghĩa là “khí thiêng hùng hồn”.",
+      "suggestion": "“Anh Vương, khí thiêng hùng hồn của ngươi đã to lớn và cứng cáp, ...”"
+    },
+    "37": {
+      "issue": "Dịch sai các địa danh: “bốn mươi tám giới của bảy biển” không đúng; nguyên bản là “七海二十八界三霄岛”.",
+      "suggestion": "“... ở bảy biển, hai mươi tám giới, Tam Tiêu Đảo, ...”"
+    },
+    "38": {
+      "issue": "“Mạnh Kỳ ngồi thẳng” không phản ánh đúng nghĩa “端坐” (ngồi thẳng, thanh tịnh).",
+      "suggestion": "“Mạnh Kỳ ngồi thẳng, đôi mắt thu lại ánh sáng thần...”"
+    }
+  }
+}

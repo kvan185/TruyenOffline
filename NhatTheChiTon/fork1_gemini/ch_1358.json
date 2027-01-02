@@ -1,0 +1,113 @@
+{
+  "id": 1358,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 40,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch \"vị Vua Phật tự do thế gian ngay lập tức cảm thấy không đúng\" lủng lẳng, không truyền đạt ý \"世间自在王佛顿时又感觉不对\" (cảm thấy bất thường, không ổn).",
+      "suggestion": "Dịch: \"Vua Phật Tự Do Thế Gian ngay lập tức cảm thấy có gì không ổn.\""
+    },
+    "2": {
+      "issue": "Câu \"Bất kể vị Bỉ Ngạn nào đã gửi ra Hoàng Lương Trẩm có mưu tính thế nào\" lộn cấu trúc, \"送出黄粱枕的那位彼岸\" nghĩa là \"kẻ đã phát hành (cung cấp) Hoàng Lương Trẩm\" chứ không phải \"gửi ra\".",
+      "suggestion": "Dịch: \"Dù kẻ Bỉ Ngạn nào đã phát hành Hoàng Lương Trẩm có mưu tính gì, chỉ khi liên quan tới thi thể Cố Tiểu Tang thì không thể tránh khỏi người ở Ngọc Hư Cung!\""
+    },
+    "3": {
+      "issue": "Câu \"Hắn đã đăng lâm Bỉ Ngạn\" dịch sai \"登临\" (lên đỉnh, tới) thành \"đăng lâm\"; đồng thời \"本尊\" không phải \"bản tôn\" mà là \"cái thân thật\"; câu quá dài, cấu trúc Hán cứng.",
+      "suggestion": "Dịch: \"Anh ấy đã lên Bỉ Ngạn, hồi tưởng thời gian, thống nhất quá khứ; thanh đao cuồng nộ đang phẫn nộ vươn lên trời chính là thân thật, cũng là Bỉ Ngạn chân chính; không có lúc nào yếu ớt, nên nếu ai dám âm mưu chiếm đoạt thi thể Cố Tiểu Tang trong vòng tay hắn, chắc chắn sẽ làm hắn bận tâm; ngay cả việc hắn dòm ngó cũng sợ bị phát hiện.\""
+    },
+    "5": {
+      "issue": "Câu \"đúng lúc Ngài chuẩn bị vận chuyển thời gian tích lũy của bản thân để chống lại luồng hỗn loạn khi quay về\" dịch không mạch lạc; \"运转自身时光积累\" nghĩa là \"điều khiển sự tích tụ thời gian của mình\".",
+      "suggestion": "Dịch: \"Khi Ngài chuẩn bị vận hành sự tích tụ thời gian của mình để chống lại luồng hỗn loạn khi quay về, bất ngờ nhìn thấy bóng dáng nam tính, mạnh mẽ ôm lấy thi thể Cố Tiểu Tang, từng bước tiến về phía sông lớn, không chạm sóng, như muốn chìm xuống đáy nước.\""
+    },
+    "6": {
+      "issue": "Câu \"lửa nghiệp Vô Minh bỗng dậy lên, lung linh cháy rực, khó dập tắt, vừa như lời nguyền vừa như phản kháng\" có cấu trúc lủng lẳng; \"无明业火\" thường dịch là \"ngọn lửa nghiệp vô minh\".",
+      "suggestion": "Dịch: \"Trong xác Cố Tiểu Tang, đột nhiên bùng lên ngọn lửa nghiệp vô minh, cháy rực rỡ, khó dập tắt; vừa như lời nguyền, vừa như sự phản kháng, khiến bóng người áo trắng trở nên mờ ảo như ảo ảnh; nếu không chứng kiến bằng mắt, nếu không phải người có thần thông, sẽ không nhận ra cô đang dần tan biến.\""
+    },
+    "7": {
+      "issue": "Câu \"bản thân nàng thuộc về luân hồi giả\" dịch sai \"她本身属于轮回者\" (cô là người thuộc vòng luân hồi).",
+      "suggestion": "Dịch: \"Cô thuộc về vòng luân hồi, bị Lục Đạo nắm giữ...\""
+    },
+    "8": {
+      "issue": "Câu \"sản vật làm giảm cầu không của Vô Sinh Lão Mẫu\" dịch không rõ nghĩa; \"做减求空产物\" nghĩa là \"sản phẩm của việc giảm bớt và tìm kiếm không\".",
+      "suggestion": "Dịch: \"sản phẩm của việc giảm bớt và tìm kiếm không\" hoặc \"sinh vật được Vô Sinh Lão Mẫu tạo ra để giảm bớt khát vọng không\"."
+    },
+    "10": {
+      "issue": "Câu \"đều không thể tránh khỏi Ma Phật đã thực hiện việc thiêu đốt \"lúc trước\"\" lộn nghĩa; \"当初\" chỉ là thời điểm trước đây, không phải \"lúc trước\" trong câu hiện tại.",
+      "suggestion": "Dịch: \"đều không thể tránh khỏi Ma Phật, người đã thực hiện việc thiêu đốt vào thời điểm ban đầu, cùng với Kim Hoàng và Nguyên Thủy Thiên Tôn Tô Mạnh, người đã thoát khỏi khổ hải và lên Bỉ Ngạn.\""
+    },
+    "11": {
+      "issue": "Câu \"pháp môn làm giảm cầu không của Kim Hoàng và Phật Tổ\" dịch sai \"金皇做减求空的法门与佛祖\"; \"金皇\" là một danh hiệu, không phải \"Kim Hoàng\"; cần giữ nguyên \"金皇\" hoặc dịch là \"Vương Kim\" tùy ngữ cảnh.",
+      "suggestion": "Dịch: \"Do Thế Gian Tự Tại Vương Phật không rõ pháp môn giảm cầu không của Vương Kim và Phật Tổ có gì khác nhau...\""
+    },
+    "12": {
+      "issue": "Câu \"Vô Danh Nghiệp Hỏa bốc lên trong cơ thể Cố Tiểu Tang từ từ tắt ngấm\" lộn cấu trúc; \"缓缓熄灭了\" nghĩa là \"từ từ tắt đi\".",
+      "suggestion": "Dịch: \"Vô Danh Nghiệp Hỏa bốc lên trong cơ thể Cố Tiểu Tang từ từ tắt đi.\""
+    },
+    "13": {
+      "issue": "Câu \"ôm tâm thái thà bỏ lỡ chứ không bỏ sót\" dịch lủng lẳng; \"宁错过不放过的心态\" nghĩa là \"tâm thế không muốn bỏ lỡ cũng không muốn tha thứ\".",
+      "suggestion": "Dịch: \"với tâm thế không muốn bỏ lỡ, không muốn tha thứ\"."
+    },
+    "14": {
+      "issue": "Câu \"giữa hai cánh tay Tô Mạnh bỗng trở nên u ám\" dịch không đúng \"双臂之间突然变得幽暗\"; nghĩa là \"khoảng không gian giữa hai cánh tay Tô Mạnh bỗng trở nên u ám\".",
+      "suggestion": "Dịch: \"Giữa hai cánh tay Tô Mạnh, không gian bỗng trở nên u ám...\""
+    },
+    "15": {
+      "issue": "Câu \"tro bay khói tan trong tay hắn\" dịch không mạch lạc; \"飞灰湮灭于他的手上\" nghĩa là \"tro bay tan trong tay hắn\".",
+      "suggestion": "Dịch: \"tro bay tan trong tay hắn\"."
+    },
+    "17": {
+      "issue": "Câu \"Thế Gian Tự Tại Vương Phật vô cùng xác nhận điều này\" lặp từ \"vô cùng\" không cần; \"无比确认\" chỉ cần \"xác nhận mạnh mẽ\".",
+      "suggestion": "Dịch: \"Thế Gian Tự Tại Vương Phật xác nhận mạnh mẽ điều này.\""
+    },
+    "18": {
+      "issue": "Câu \"đôi mắt của Ma Phật\" không hợp ngữ cảnh; \"而天边皎洁明月\" là \"trăng thanh khiết trên bầu trời\" không phải \"vầng trăng trắng muốt\"; câu dài, cấu trúc Hán cứng.",
+      "suggestion": "Dịch: \"...đó là mắt của Ma Phật, còn mặt trăng thanh khiết trên bầu trời dường như xuất hiện những gợn sóng nhẹ nhàng, không còn khuyết, trọn vẹn không tì vết.\""
+    },
+    "19": {
+      "issue": "Câu \"bị chính trí tưởng tượng của mình dọa sợ\" dịch lủng lẳng; \"被自己的想象给吓到了\" nghĩa là \"bị trí tưởng tượng của mình làm cho sợ hãi\".",
+      "suggestion": "Dịch: \"bị trí tưởng tượng của mình làm cho sợ hãi\"."
+    },
+    "22": {
+      "issue": "VI: “Oanh long!” is a literal transliteration of 轰隆 and does not convey the onomatopoeic meaning in Vietnamese.",
+      "suggestion": "Viết thành “Rầm rầm!” hoặc “Kêu ầm ầm!”"
+    },
+    "23": {
+      "issue": "Câu tiếng Việt quá cứng, có nhiều lỗi ngữ pháp và từ ngữ không chuẩn: “bên tai Ngài vang lên tiếng nổ xé toạc tâm can” (cấu trúc không tự nhiên), “bôn tẩu tới” (từ “bôn tẩu” không đúng), “phải dốc hết toàn lực mới miễn cưỡng không bị loạn lưu nuốt chửng” (câu dài, lủng lẳng, dùng “miễn cưỡng” và “loạn lưu” không hợp nghĩa).",
+      "suggestion": "Bên tai Ngài vang lên tiếng nổ rền rĩ, khiến bờ đại giang như đang chạm ngưỡng tận thế. Xác Cố Tiểu Tang dưới ba phương kéo co tan thành tro bụi, khói tan biến. Sóng dữ này dâng lên, ảnh hưởng đến khả năng điều khiển thời quang của Ngài; Ngài phải dồn hết sức mới tránh bị cuốn vào dòng xoáy hỗn loạn."
+    },
+    "26": {
+      "issue": "Nhiều từ ngữ không đúng nghĩa hoặc không tự nhiên: “kết già đọa tọa” (cần “ngồi kiết gà đọa”), “bồ đoàn” (cần “bồ đề”), “thuần vị uyển chuyển” (cần “thiền vị uyển chuyển”), “điều Phật ý” (cần “đạo Phật ý”), “ngưng tụ tại mi tâm hắn thành vạn tự ký hiệu màu lưu ly” (cấu trúc lủng lẳng, “vạn tự ký hiệu” không hợp).",
+      "suggestion": "Triệu Kiêm ngồi tĩnh thất, kiết gà đọa, dưới người là bồ đề thiền vị uyển chuyển. Xung quanh nở rộ những đóa sen, thanh tịnh siêu phàm, du viễn không linh. Một ánh Phật ý dường như từ hư không minh mông rơi xuống, ngưng tụ tại mũi trán, tạo thành một vạn tự màu lưu ly."
+    },
+    "27": {
+      "issue": "“khóe môi khẽ cong, lê đào nông nông” dùng từ “lê đào” sai; nên là “lệ đào”.",
+      "suggestion": "khóe môi khẽ cong, lệ đào nông nông"
+    },
+    "28": {
+      "issue": "“phun ra một ngụm kim sắc Phật huyết” diễn đạt không tự nhiên; “ngụm” thường dùng cho chất lỏng, còn “kim sắc” và “Phật huyết” không hợp nhau.",
+      "suggestion": "phun ra một luồng máu Phật màu vàng kim, suýt chút nữa nhuộm lên bi ba một màu chết chóc"
+    },
+    "29": {
+      "issue": "Câu “phi thường bất khả” không đúng thành ngữ; nên dùng “phi thường bất khả” hoặc “phi thường bất khả”.",
+      "suggestion": "“Chuyện này phi thường bất khả, phải hồi báo A Di Đà Phật.”"
+    },
+    "30": {
+      "issue": "“Ngài một đường tiền hành” cấu trúc không chuẩn; nên là “Ngài tiến một bước” hoặc “Ngài tiến về phía trước”.",
+      "suggestion": "Ngài tiến một bước, vào nơi cốt lõi tựa không tựa mộng..."
+    },
+    "34": {
+      "issue": "Câu “Trước kia cảm thấy đoán trúng thiên ý, liệu có phải cũng do ai đó để ta đoán trúng không?” lủng lẳng, “để ta đoán trúng” không hợp ngữ pháp.",
+      "suggestion": "Trước kia khi cảm thấy mình đã đoán trúng thiên ý, có phải cũng là do ai đó sắp đặt cho ta không?"
+    },
+    "35": {
+      "issue": "Tên “Hoàng Lương Trản” sai; đúng là “Hoàng Lương Trăn”.",
+      "suggestion": "ánh sáng nhạt mờ phủ trên Hoàng Lương Trăn dần dần tối lại"
+    },
+    "38": {
+      "issue": "“thanh tân” viết sai; đúng là “thanh tịnh”.",
+      "suggestion": "thanh tịnh thoát tục"
+    }
+  }
+}

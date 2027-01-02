@@ -1,0 +1,45 @@
+{
+  "id": 1325,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "16": {
+      "issue": "Lọt tiếng Anh 'wriggle' vào câu dịch.",
+      "suggestion": "hóa thành từng con rắn dài, điên cuồng quằn quại, lan vào hư không"
+    },
+    "19": {
+      "issue": "Lỗi dịch nghĩa '可惜' (đáng tiếc) thành 'Khí tiếc'.",
+      "suggestion": "\"Đáng tiếc, thời không đợi ta...\""
+    },
+    "26": {
+      "issue": "Lọt tiếng Anh 'Causality' vào câu dịch.",
+      "suggestion": "\"Bản năng muốn nuốt chửng Nhân Quả đại đạo mà ta kết ra...\""
+    },
+    "34": {
+      "issue": "Dịch nhầm '紫色长刀' (trường đao màu tím) thành 'kiếm dài màu tím'.",
+      "suggestion": "...hội tụ lại thành một thanh trường đao màu tím nặng nề..."
+    },
+    "40": {
+      "issue": "Dùng từ 'thông cảm' không đúng ngữ cảnh dịch thuật tiên hiệp (chữ 沟通 ở đây mang nghĩa là kết nối, liên thông, giao cảm).",
+      "suggestion": "liên thông với Mạnh Kỳ..."
+    },
+    "43": {
+      "issue": "Cụm 'co rúm theo' nghe văn phong không mượt, mang tính hài hước không phù hợp với không khí trang nghiêm, khốc liệt.",
+      "suggestion": "đồng thời cuộn mình lại"
+    },
+    "44": {
+      "issue": "Dịch nhầm '绝刀' (Tuyệt Đao - tên vũ khí) thành 'kiếm tuyệt', và dịch sai '九幽' (Cửu U) thành 'Cửu Hạ'.",
+      "suggestion": "Tuyệt Đao bất ngờ vươn lên... trượt xuống Cửu U!"
+    },
+    "47": {
+      "issue": "Dịch '暗黑暴猿' thành 'khỉ quỷ đen tối', và '撑天连地' thành 'vươn lên trời và chạm đất' nghe thô, lậm convert.",
+      "suggestion": "một con ma viên màu đen chống trời đạp đất!"
+    },
+    "49": {
+      "issue": "Dịch sai bét câu thoại '老君让俺老孙等在这里，借你绝刀一用' và tiếp tục dịch nhầm '绝刀' thành 'kiếm tuyệt'.",
+      "suggestion": "“Lão Quân bảo俺老孙 chờ ở đây, mượn ngươi Tuyệt Đao dùng một chút.” Ma viên nhếch miệng cười."
+    }
+  }
+}

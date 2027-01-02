@@ -1,0 +1,61 @@
+{
+  "id": 1292,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi gõ phì hoặc OCR thừa chữ: 'Cửu Hầm', 'Phật đất', '占垩据'",
+      "suggestion": "Sửa 'Cửu Hầm' thành 'Cửu U', 'Phật đất' thành 'Phật thổ', bỏ ký tự lỗi."
+    },
+    "6": {
+      "issue": "Lỗi OCR '占垩据', '垩', '垩子'",
+      "suggestion": "Kiểm tra và xóa các ký tự lỗi gõ '垩'."
+    },
+    "18": {
+      "issue": "Lỗi gõ 'Cửu Hầm'",
+      "suggestion": "Sửa thành 'Cửu U'."
+    },
+    "20": {
+      "issue": "Lỗi OCR tên nhân vật: 'Tề Thiên Á Thánh Tôn Tôn Ngộ Không'",
+      "suggestion": "Sửa thành 'Tề Thiên Đại Thánh Tôn Ngộ Không'."
+    },
+    "21": {
+      "issue": "Lỗi gõ 'Cửu Hầm'",
+      "suggestion": "Sửa thành 'Cửu U'."
+    },
+    "22": {
+      "issue": "Lỗi gõ 'Cửu Hầm'",
+      "suggestion": "Sửa thành 'Cửu U'."
+    },
+    "23": {
+      "issue": "Lỗi OCR 'Tề Thiên Á Thánh Tôn'",
+      "suggestion": "Sửa thành 'Tề Thiên Đại Thánh'."
+    },
+    "24": {
+      "issue": "Lỗi viết hoa 'cửu u'",
+      "suggestion": "Sửa thành 'Cửu U'."
+    },
+    "25": {
+      "issue": "Lỗi OCR 'Tề Thiên Á Thánh Tôn'",
+      "suggestion": "Sửa thành 'Tề Thiên Đại Thánh'."
+    },
+    "26": {
+      "issue": "Lỗi viết hoa 'cửu u'",
+      "suggestion": "Sửa thành 'Cửu U'."
+    },
+    "29": {
+      "issue": "Lỗi viết hoa 'cửu u'",
+      "suggestion": "Sửa thành 'Cửu U'."
+    },
+    "41": {
+      "issue": "Dịch nhầm '封天台' (Phong Thiên Đài) thành 'Đảo Phong Thiên'.",
+      "suggestion": "Phong Thiên Đài"
+    },
+    "47": {
+      "issue": "Lặp từ 'sự động động này' và dùng từ 'cảm thấu' không thuận tai văn phong tiên hiệp.",
+      "suggestion": "Cảm nhận được động tĩnh này, đáy lòng Mạnh Kỳ không khỏi dâng lên niềm cảm khái."
+    }
+  }
+}

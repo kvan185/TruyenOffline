@@ -1,0 +1,45 @@
+{
+  "id": 1348,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 78,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "1": {
+      "issue": "VI translation of “神马最全的免费小说” is wrong – “Thần mã” is unrelated and “tiểu thuyết” is duplicated.",
+      "suggestion": "“Tiểu thuyết miễn phí đầy đủ nhất”"
+    },
+    "2": {
+      "issue": "Câu “bay vút” và “xuyên thấu vào thân xác” không tự nhiên; “tầng tầng lớp lớp” là dịch cứng, không có nghĩa trong tiếng Việt.",
+      "suggestion": "“Vô số hình ảnh bay lên, từ quá khứ tới tương lai, xuyên qua thân thể Mạnh Kỳ, lớp lớp chồng lên nhau, cuối cùng ngưng tụ thành một đạo, cùng hai đạo quả ảo hình thành, nâng đỡ linh quang bay ra khỏi dòng thời gian.”"
+    },
+    "4": {
+      "issue": "Cụm “cái \"Vô\" chết chóc tĩnh mịch” lủng củng, không tự nhiên và gây nhầm lẫn.",
+      "suggestion": "“Nếu không phá vỡ được “Vô” tĩnh lặng này, thì sẽ không thể thoát khỏi khổ hải, không thể đạt tới bỉ ngạn.”"
+    },
+    "5": {
+      "issue": "“Hằng Vĩnh Chi Vô” không phản ánh đúng nghĩa của “永恒之无”.",
+      "suggestion": "“Vô Vĩnh Hằng”"
+    },
+    "9": {
+      "issue": "“Oanh long!” không phải là cách dịch của “轰隆！”.",
+      "suggestion": "“Rầm rầm!” hoặc “Ồn ào!”"
+    },
+    "11": {
+      "issue": "Lặp lại lỗi dịch “Oanh long!” cho câu “轰隆！”.",
+      "suggestion": "Sử dụng “Rầm rầm!” như trên."
+    },
+    "16": {
+      "issue": "“ngọc bích ba mươi ba tầng vàng” sắp xếp từ ngữ lộn xộn, gây khó hiểu.",
+      "suggestion": "“một ngọn tháp ngọc bích ba mươi ba tầng, phủ vàng rực rỡ”"
+    },
+    "17": {
+      "issue": "Câu quá dài, cấu trúc lủng củng, nhiều từ ngữ không chuẩn: “đèn băng”, “cờ phướn”, “kim liên ngũ kỷ”, “cổ chung thanh đồng”…",
+      "suggestion": "Tách thành các câu ngắn, dùng từ chuẩn: “Ánh sáng thay đổi, rồi đen trắng quấn thành hình cá âm dương nối đầu cuối, bánh xe sinh tử chư thiên quay không ngừng, các cuốn sách như thánh kinh, đỉnh ngọc được phúc đức biến thành, cờ trắng ngưng tụ ý âm đức, hoa sen kim rơi liên tục, chuông đồng vang khắp tam giới, trái tim như chuông bị màu tím nhuộm bầu trời, hỗn loạn của lửa, gió, nước lan tràn khắp nơi…”"
+    },
+    "24": {
+      "issue": "“cái “Vô” tuyệt đối” lặp lại “cái” và “tuyệt đối” không cần thiết; “đồng hóa” nên dùng “hòa nhập”.",
+      "suggestion": "“Nếu không phá vỡ được “Vô” tuyệt đối này, sẽ không thể thoát khỏi khổ hải, không thể đạt tới bỉ ngạn.”"
+    }
+  }
+}

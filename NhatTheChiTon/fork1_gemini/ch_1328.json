@@ -1,0 +1,53 @@
+{
+  "id": 1328,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Tên nhân vật 'Đan Đăng' sai so với từ điển.; Địa danh 'Thanh Địa' dịch sai chữ '净土' (Tịnh Thổ).; Địa danh 'Cửu Hầm' sai so với nguyên tác ('九幽' - Cửu U).",
+      "suggestion": "Đổi 'Cửu Hầm' thành 'Cửu U'."
+    },
+    "3": {
+      "issue": "Từ '垩行动' có lỗi gõ phím tiếng Trung lọt vào bản dịch.; Cụm từ 'Ả ảnh' nghe cứng và lạ.",
+      "suggestion": "Đổi 'Ả ảnh' thành 'Phân thân' hoặc 'Bóng mờ'."
+    },
+    "22": {
+      "issue": "Từ '垩' lỗi gõ phím lọt vào tên nhân vật 'Kỳ Thiên Ngộ'.",
+      "suggestion": "Đổi 'Kỳ Thiên Ngộ' thành 'Tề Thiên Đại Thánh'."
+    },
+    "23": {
+      "issue": "Đại từ nhân xưng 'Ngự ấy' sai chính tả.",
+      "suggestion": "Đổi 'Ngự ấy' thành 'Ngài ấy'."
+    },
+    "24": {
+      "issue": "Dịch sai tên các Đạo Vấn (chữ Hán '焚', '噬', '诛', '灭' tương ứng với Phần, Phệ, Tr诛/Tru, Diệt).",
+      "suggestion": "Đổi thành 'Phần', 'Phệ', 'Tru', 'Diệt'."
+    },
+    "34": {
+      "issue": "Tên vũ khí 'Thiên Trừ' sai so với câu 6 ('Thiên Tru Phủ').",
+      "suggestion": "Đổi 'Thiên Trừ' thành 'Thiên Tru'."
+    },
+    "35": {
+      "issue": "Thuật ngữ 'Niệm Hoàn Cung' sai, đúng phải là Nê Hợp Cung hoặc Nê Vườn Cung theo nguyên tác (泥丸宫 = Nê Hữu Cung / Nê Vườn Cung / Nê Hoàn Cung).",
+      "suggestion": "Kiểm tra lại 'Niệm Hoàn Cung', có thể dùng 'Nê Hoàn Cung'."
+    },
+    "37": {
+      "issue": "Đại từ nhân xưng 'Ngự ấy' sai chính tả.",
+      "suggestion": "Đổi 'Ngự ấy' thành 'Ngài ấy'."
+    },
+    "39": {
+      "issue": "Cụm từ 'vung kiếm tuyệt đao' mâu thuẫn (cầm đao mà lại vung kiếm).; Cụm từ 'Đại Náo Trời Cung' chưa chuẩn văn phong tiên hiệp.",
+      "suggestion": "Đổi 'Trời Cung' thành 'Thiên Cung'."
+    },
+    "46": {
+      "issue": "Lỗi dịch cụm từ '梨涡浅浅' (lúm đồng tiền nông/nhạt) thành 'lồi lõm đào đào' và 'cứu công' bị thiếu chữ.",
+      "suggestion": "“Tin tưởng thiếp.” Cố Tiểu Tang khóe môi cong lên, lúm đồng tiền nông, ánh mắt lưu chuyển, tựa cười tựa không cười, “Chẳng lẽ thiếp cứu lang quân trăm lần ngàn lần, ngươi mới tin tâm ý của thiếp sao?”"
+    },
+    "50": {
+      "issue": "Dịch sai '九幽' (Cửu U) thành 'Cửu Hầm' và '天诛斧' (Thiên Tr诛 Phủ) thành 'rìu Thiên Trừ'.",
+      "suggestion": "Lúc ấy, vầng thần quang minh nguyệt tròn đầy vô khuyết treo lơ lửng ngoài Cửu U đột nhiên lung lay, từ trăng tròn chuyển sang trăng khuyết, nhấp nháy qua lại, vô cùng bất ổn, rìu Thiên Tr诛 chém xuống không nghi ngờ gì cũng trở nên chậm chạp và yếu ớt!"
+    }
+  }
+}

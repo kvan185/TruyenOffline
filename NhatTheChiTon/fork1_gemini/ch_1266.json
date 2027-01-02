@@ -1,0 +1,69 @@
+{
+  "id": 1266,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "3": {
+      "issue": "Câu dịch \"có thể chém đứt Thất Sát của cõi giới này\" không truyền tải đúng nghĩa của \"七杀\" (bảy tử) trong nguyên bản.",
+      "suggestion": "Dịch thành \"có thể chém đứt bảy tử của cõi giới này\" hoặc \"có thể chém đứt bảy chết\"."
+    },
+    "6": {
+      "issue": "Câu \"để cho kẻ ngồi không hưởng lợi\" dịch sai cụm \"让渔翁得利\" (để người ngư dân được lợi).",
+      "suggestion": "Dịch thành \"để kẻ ngư dân được lợi\" hoặc \"để người thu lợi được lợi\"."
+    },
+    "9": {
+      "issue": "Từ \"trà trộn\" không đúng nghĩa, nguyên bản muốn nói \"trộn lẫn\".",
+      "suggestion": "Thay \"trà trộn\" bằng \"trộn lẫn\"."
+    },
+    "12": {
+      "issue": "Âm thanh \"噗\" được dịch là \"Phụt\" không phù hợp.",
+      "suggestion": "Dịch thành \"Bù\" hoặc \"Bùm\" tùy ngữ cảnh."
+    },
+    "30": {
+      "issue": "Cụm \"Cửu U gia trì\" không đúng, nguyên bản nói \"被九幽加持过的孟奇\" (Mạnh Kỳ đã được Cửu U (九幽) tăng cường).",
+      "suggestion": "Dịch thành \"Mạnh Kỳ đã được Cửu U tăng cường\"."
+    },
+    "31": {
+      "issue": "Câu dịch dài có nhiều chỗ lủng lẳng, ví dụ \"rút lại ánh mắt thì đã không còn chỗ để lợi dụng\" không mạch lạc.",
+      "suggestion": "Chỉnh lại: \"Khi Cửu Loạn Thiên Tôn rút lại tầm nhìn, không còn cơ hội nào để lợi dụng, nên Ngài khôi phục tỉnh táo và lý trí.\""
+    },
+    "37": {
+      "issue": "Từ \"Cửu Hầm\" không đúng, nguyên bản là \"九幽\" (Cửu U).",
+      "suggestion": "Thay \"Cửu Hầm\" bằng \"Cửu U\"."
+    },
+    "39": {
+      "issue": "Có ký tự \"**\" trong \"激**起伏\" gây lỗi hiển thị.",
+      "suggestion": "Xóa bỏ các dấu \"**\" để câu thành \"cảm xúc của chúng kích động lên xuống\"."
+    },
+    "41": {
+      "issue": "Dịch cụm '阎魔守卫' thành 'Diêm Ma vệ binh' nghe hơi văn phong báo chí hiện đại, không hợp không khí võ hiệp tiên hiệp.",
+      "suggestion": "\"Vị huynh đệ này, ngươi mới đến phải không?\" Hộ vệ Diêm Ma hỏi."
+    },
+    "45": {
+      "issue": "Lỗi lặp từ và trật tự từ: 'rốt cuộc cũng không phải là sự hủy diệt, phá hoại vô tận và trống rỗng'. Bản gốc là '反正不是无尽与空虚的破坏毁灭'.",
+      "suggestion": "\"À...\" Hộ vệ Diêm Ma sững sờ, \"Dù sao cũng không phải là sự hủy diệt và phá hoại vô tận đầy trống rỗng.\""
+    },
+    "47": {
+      "issue": "Dùng từ 'đồng bào' cho ma tộc/tà ma nghe không sát nghĩa (bản gốc 同袍 - đồng bào/đồng đội mặc chung áo, hoặc đồng chí). Trong ma đạo dùng 'đồng đạo' hoặc 'đồng môn/đạo hữu' hợp hơn.",
+      "suggestion": "...Hai là giao lưu với đồng đạo về nỗi đau quá khứ..."
+    },
+    "49": {
+      "issue": "Lỗi dịch tên chiêu thức/thần thông: '戊己之光' (Mậu Kỷ chi光) bị dịch nhầm thành 'Ngũ Kỷ chi quang'. Mậu Kỷ chỉ hành Thổ trong ngũ hành.",
+      "suggestion": "...hóa thành một đạo Mậu Kỷ chi quang, chìm xuống mặt đất..."
+    },
+    "52": {
+      "issue": "Cụm 'cửa vòng' dịch từ '结界入口' (lối vào kết界/kết giới) là sai nghĩa.",
+      "suggestion": "Triệu Hằng nhìn về phía lối vào kết giới, nhăn mày nói..."
+    },
+    "56": {
+      "issue": "Dịch trang phục '水合服，扇云冠' thành 'áo choàng nước, mũ quạt mây' là dịch thô từng chữ, mất chất đạo bào tiên hiệp.",
+      "suggestion": "...chỉ thấy phía trước gò núi lặng lẽ đứng một bóng quen thuộc, mặc đạo bào Thủy Hợp, đội mũ Phiến Vân, tiêu sái thoát tục."
+    },
+    "64": {
+      "issue": "Thừa dấu chấm câu ở cuối câu.",
+      "suggestion": "Không khí lập tức ngưng trệ."
+    }
+  }
+}

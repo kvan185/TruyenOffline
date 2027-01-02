@@ -1,0 +1,237 @@
+{
+  "id": 1363,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 125,
+  "auto_qc_count": 0,
+  "flagged_count": 57,
+  "flagged": {
+    "0": {
+      "issue": "VI: “điện các u thâm” không tự nhiên, nên là “điện u thâm”.",
+      "suggestion": "điện u thâm"
+    },
+    "1": {
+      "issue": "VI: “để đạt đến viên mãn” dùng sai giới từ, nên là “đạt được viên mãn”.",
+      "suggestion": "đạt được viên mãn"
+    },
+    "2": {
+      "issue": "VI: “Thần sắc Mạnh Kỳ” không hợp ngữ, nên dùng “Thần thái Mạnh Kỳ”.",
+      "suggestion": "Thần thái Mạnh Kỳ"
+    },
+    "3": {
+      "issue": "Câu dịch \"phật quang hình dáng tựa bạch liên thưa thớt lấp lánh\" không tự nhiên, dùng từ \"phật quang\" và \"thưa thớt\" không chuẩn.; VI: “đập mạnh vào đỉnh Thượng Chân Phật” từ “đỉnh” không phù hợp, nên là “đầu”.",
+      "suggestion": "đầu Thượng Chân Phật"
+    },
+    "4": {
+      "issue": "VI: “phân cắt ánh Phật” diễn đạt lủng lẳng, nên là “chia cắt ánh sáng Phật”.",
+      "suggestion": "chia cắt ánh sáng Phật"
+    },
+    "5": {
+      "issue": "VI: “u ám mở rộng” không rõ nghĩa, nên là “bóng tối mở rộng”.",
+      "suggestion": "bóng tối mở rộng"
+    },
+    "6": {
+      "issue": "Câu \"Tiếng tụng niệm ức ức chấn động chư thiên\" lặp từ \"ức\" không cần thiết.; VI: “đạo lý nghịch đảo Ngũ Thái” cụm từ không chuẩn, nên là “đạo lý nghịch đảo Ngũ Thái”.",
+      "suggestion": "đạo lý nghịch đảo Ngũ Thái"
+    },
+    "7": {
+      "issue": "Dịch \"sông Dòng Định mệnh\" sai; \"命运之河\" nghĩa là \"sông Định Mệnh\".; VI: “bốn đạo kiếm quang xích, thanh, hắc, bạch” cách liệt không hợp lý, nên là “bốn đạo kiếm quang: đỏ, xanh, đen, trắng”.",
+      "suggestion": "bốn đạo kiếm quang: đỏ, xanh, đen, trắng"
+    },
+    "8": {
+      "issue": "VI: “cùng với trận đồ vừa kịp thời gian đến nối liền” câu không mạch lạc, nên sửa thành “cùng với trận đồ kịp thời tới, nối liền thành một”.",
+      "suggestion": "cùng với trận đồ kịp thời tới, nối liền thành một"
+    },
+    "9": {
+      "issue": "Dịch \"Xá lợi, xá lợi\" cho câu \"善哉善哉\" không đúng nghĩa.; VI: “Sát trận đệ nhất từ thời Thái Cổ!” dịch không đúng nghĩa của “太古第一杀阵！”.",
+      "suggestion": "Bản án giết người đầu tiên thời Cổ Đại!"
+    },
+    "10": {
+      "issue": "VI: “làm tránh bị Ma Phật thừa cơ mà hạ thủ” cấu trúc lủng lẳng, nên là “để tránh Ma Phật lợi dụng”.",
+      "suggestion": "để tránh Ma Phật lợi dụng"
+    },
+    "11": {
+      "issue": "Thiếu từ \"Mô\" trong câu \"Nam Vô A Di Đà Phật!\"; nên là \"Nam Mô A Di Đà Phật!\".; VI: “diệt sát mọi sinh cơ” sai từ, nên là “diệt sát mọi sinh khí”.",
+      "suggestion": "diệt sát mọi sinh khí"
+    },
+    "12": {
+      "issue": "VI: “cái Vô ban đầu” diễn đạt không chuẩn, nên là “vô cùng ban đầu”.",
+      "suggestion": "vô cùng ban đầu"
+    },
+    "13": {
+      "issue": "Cụm từ \"dung hợp\" không chuẩn; nên dùng \"hợp nhất\".; VI: “Thiên Tru Phủ” sai chữ, đúng là “Thiên Trù Phủ”.",
+      "suggestion": "Thiên Trù Phủ"
+    },
+    "14": {
+      "issue": "VI: “đạo văn” nên là “đạo văn”.",
+      "suggestion": "đạo văn"
+    },
+    "15": {
+      "issue": "VI: Đoạn 51 nội dung rối rắm, nhiều cụm từ không hợp nghĩa (ví dụ: “khoảng cách giữa những kẻ cổ xưa gần với đạo quả”).",
+      "suggestion": "Cần viết lại đoạn này cho rõ nghĩa, tránh dùng “khoảng cách giữa những kẻ cổ xưa gần với đạo quả”."
+    },
+    "16": {
+      "issue": "Cụm \"kim thân trượng lục\" không tự nhiên; \"trượng lục\" (1.6m) không cần thiết trong ngữ cảnh.; Từ \"thần tình\" không đúng, nên là \"tâm tình\" hoặc \"tâm từ\".; Câu \"tựa như một vầng thái dương lặn chiếu rọi bí mật chư thiên\" cú pháp cứng, không lưu loát.; VI: “búa thiên trừng” đúng, nhưng “búa đồng đồng” lặp từ, nên là “búa đồng”.",
+      "suggestion": "búa đồng"
+    },
+    "17": {
+      "issue": "VI: “một vài sát na” sai từ, nên là “một vài giây”.",
+      "suggestion": "một vài giây"
+    },
+    "18": {
+      "issue": "Cụm \"ba thân pháp báo, ứng thân, viên mãn\" bị lộn xộn, không đúng thứ tự.; VI: “kim mang vạn đạo” diễn đạt lủng lẳng, nên là “vạn dải ánh kim”.",
+      "suggestion": "vạn dải ánh kim"
+    },
+    "19": {
+      "issue": "Dịch \"Mi Đà\" cho \"弥\" sai; đúng là \"Di\" (Di Đà).; VI: “Kẻ gần đạo quả, \"trời ghen ghét\", chúng sinh ngăn cản!\" câu không mạch lạc, nên viết lại: “Kẻ gần đạo quả, ‘trời ghen ghét’, bị chúng sinh ngăn cản!”.",
+      "suggestion": "Kẻ gần đạo quả, ‘trời ghen ghét’, bị chúng sinh ngăn cản!"
+    },
+    "20": {
+      "issue": "VI: “cây thước tỏa ra tử khí phù quang” cách diễn không chuẩn, nên là “cây thước phát ra ánh sáng tử khí”.",
+      "suggestion": "cây thước phát ra ánh sáng tử khí"
+    },
+    "21": {
+      "issue": "VI: “hùng hồn hạ xuống” cụm từ không tự nhiên, nên là “hùng hồn hạ xuống”.",
+      "suggestion": "hùng hồn hạ xuống"
+    },
+    "22": {
+      "issue": "VI: “cầm tay khổng lồ đầy bạo ngược” sai từ, nên là “cầm tay khổng lồ đầy bạo lực”.",
+      "suggestion": "cầm tay khổng lồ đầy bạo lực"
+    },
+    "23": {
+      "issue": "Câu tiếng Việt quá cứng, dùng từ không chuẩn (\"đạo quan\", \"hơi thở yếu ớt\", \"phong sương mục nát\").; VI: “đường tử tuyến” không đúng, nên là “đường tử quang”.",
+      "suggestion": "đường tử quang"
+    },
+    "25": {
+      "issue": "Câu tiếng Việt lủng lẳng, cấu trúc không mạch lạc (\"kẻ không phải Bỉ Ngạn căn bản không thể nhìn thấy cụ thể cuộc giao chiến\").",
+      "suggestion": "Sửa thành: \"Kẻ không thuộc Bỉ Ngạn căn bản không thể nhìn thấy rõ ràng cuộc giao chiến.\""
+    },
+    "27": {
+      "issue": "Nhiều cụm từ dịch không tự nhiên, lặp từ và dùng từ không chuẩn (\"tư thái cao cao tại thượng\", \"đồ cuộn phân hóa thành hai, trỗi dậy sức mạnh nhân đạo tựa vạn gia đăng hỏa cùng hơi thở hoang dã man dã của chúng sinh yêu tộc\").",
+      "suggestion": "Sửa thành: \"Tấm cuộn này hiện ra chư thiên vạn giới, Cửu U Hoàng Tuyền, nhật nguyệt tinh, với tư thế đứng trên cao muốn bao trùm toàn bộ Phật Quốc trên mặt đất. Đáng sợ hơn, cuộn chia thành hai phần: một phần sinh ra sức mạnh nhân đạo như ánh sáng vạn gia, phần còn lại mang hơi thở hoang dã của các sinh linh yêu tộc. Hai phần hòa quyện dưới Thánh Đức như nước, mỗi phần đều mang cảm giác Bỉ Ngạn có thể lay động quá khứ và tương lai.\""
+    },
+    "31": {
+      "issue": "Câu tiếng Việt không chuẩn, dùng từ \"mặc nhận\" không đúng ngữ cảnh.",
+      "suggestion": "Sửa thành: \"Nếu không phải Bồ Đề Cổ Phật phái Chuẩn Đề ra để bày tỏ thái độ, Nữ Hoa sẽ chấp nhận kết cục và phải dốc toàn lực.\""
+    },
+    "33": {
+      "issue": "Câu dịch lủng lẳng, cấu trúc không mạch lạc (\"khiến Xá Lợi hướng về Đạo Quả hư ảo thành hình\").",
+      "suggestion": "Sửa thành: \"...hướng về Di Lặc vẫn đang tập trung lực lượng, khiến Xá Lợi hướng tới việc hình thành Đạo Quả hư ảo.\""
+    },
+    "34": {
+      "issue": "Câu quá dài, dùng từ không chuẩn và lặp (\"ba Bỉ Ngạn là Thanh Đế, Ma Phật, Kim Hoàng\", \"cùng với Vô Thượng Chân Phật và quái vật Thiên Đạo sẽ bị điều khiển\", \"e rằng cũng hữu tâm vô lực\").",
+      "suggestion": "Sửa thành: \"A Di Đà Phật và Bồ Đề Cổ Phật đã can thiệp, chặn được Đạo Đức Thiên Tôn và Yêu Hoàng, nhưng còn ba Bỉ Ngạn khác là Thanh Đế, Ma Phật và Kim Hoàng, cùng Vô Thượng Chân Phật và các sinh vật Thiên Đạo có thể bị điều khiển. Dù Chưởng Giáo Thiên Tôn muốn giúp Di Lặc và đã kết thiện duyên với A Di Đà Phật để chuẩn bị cho Chưởng Giáo Phu nhân xông pha vào Bỉ Ngạn, nhưng khả năng vẫn còn hạn chế.\""
+    },
+    "35": {
+      "issue": "Lỗi lặp từ \"vong vong\".",
+      "suggestion": "Sửa thành: \"...Di Lặc sẽ vong vì ngoại nhân, hoàn toàn lạc xuống, không còn hy vọng vị trí Phật Tổ...\""
+    },
+    "38": {
+      "issue": "Câu dịch sai chính tả \"Dư ba\" thay vì \"Dưới\"; cấu trúc câu không tự nhiên.",
+      "suggestion": "Sửa thành: \"Dưới ảnh hưởng của cuộc giao chiến giữa A Di Đà Phật, Đạo Đức Thiên Tôn, Bồ Đề Cổ Phật và Yêu Hoàng, đã hình thành một đại dương ánh sáng thuần khiết đến mức không thể chứa bất kỳ tạp chất nào. Bên trong mơ hồ hiện ra một vị Phật thuần trắng, khó có thể nhìn thẳng vào.\""
+    },
+    "39": {
+      "issue": "Câu dịch không chuẩn, dùng từ \"kim thân lập lờ\" không đúng; cấu trúc câu rối rắm.",
+      "suggestion": "Sửa thành: \"Vô Thượng Chân Phật hiện ra, ngay lập tức \"bay vút\" các vị Phật, Bồ Tát và La Hán, thân kim lấp lánh, lưu ly phủ khắp không gian; một tay chỉ trời, một tay chạm đất; ngón cái và ngón giữa chạm nhau, cầm hoa vô hình, mỗi vị thi triển một chiêu Như Lai Thần Chưởng.\""
+    },
+    "85": {
+      "issue": "Dịch sai nghĩa; câu gốc “反正贫道债多不了仇。” nghĩa là “Dù sao, bậc mình (phật tử) còn nợ nhiều hơn hận thù”.",
+      "suggestion": "“Dù sao, bậc mình còn nợ nhiều hơn hận thù.”"
+    },
+    "86": {
+      "issue": "Câu “đưa tay chỉ một cái” không tự nhiên; “一指” nghĩa là “chỉ một ngón tay”.",
+      "suggestion": "“đưa tay chỉ một ngón”"
+    },
+    "88": {
+      "issue": "“cấp Bỉ Ngạn yếu ớt” thừa “ý”.",
+      "suggestion": "“cấp Bỉ Ngạn yếu”"
+    },
+    "90": {
+      "issue": "“Vô Cực Hỗn Độn chi đạo” cấu trúc không chuẩn; nên là “Vô Cực Hỗn Độn đạo”.",
+      "suggestion": "“Vô Cực Hỗn Độn đạo”"
+    },
+    "91": {
+      "issue": "“đạo tử sắc đao quang” lặp “đạo”; nghĩa gốc là “đao sắc”.",
+      "suggestion": "“đao sắc”"
+    },
+    "92": {
+      "issue": "“hơi chiếm thượng phong” câu cứng, không tự nhiên.",
+      "suggestion": "“hơi chiếm ưu thế”"
+    },
+    "93": {
+      "issue": "“cùng kháng Tô Mạnh” dịch sai; “共抗苏孟” nghĩa là “cùng kháng lại Tô Mạnh”.",
+      "suggestion": "“cùng kháng lại Tô Mạnh”"
+    },
+    "94": {
+      "issue": "“chiên dương ngày cũ” thừa “ngày cũ”.",
+      "suggestion": "“chiên dương”"
+    },
+    "96": {
+      "issue": "“tử điện như đao” dịch sai; “紫电如刀” nghĩa là “điện tử màu tím như dao”.",
+      "suggestion": "“điện tử màu tím như dao”"
+    },
+    "97": {
+      "issue": "Câu dịch “không còn quan tâm đến Phục Hoàng, để hắn dùng trạng thái liều mạng chặn đứng Kim Hoàng” không đúng nghĩa; cần diễn đạt “không quan tâm tới Phục Hoàng, mà tự mình dùng trạng thái liều mạng để chặn Kim Hoàng”.",
+      "suggestion": "“không còn quan tâm tới Phục Hoàng, mà tự mình dùng trạng thái liều mạng để chặn Kim Hoàng.”"
+    },
+    "98": {
+      "issue": "“Cổ Lão giả Kim Hoàng cường hãn” cấu trúc lủng lẳng, không phản ánh “古老者金皇”.",
+      "suggestion": "“Kim Hoàng cổ đại, cường hãn”"
+    },
+    "100": {
+      "issue": "“gầm thét kinh thiên” không chuẩn; “gầm thét kinh hùng” phù hợp hơn.",
+      "suggestion": "“gầm thét kinh hùng”"
+    },
+    "101": {
+      "issue": "“phun trào từng đạo quang” lủng lẳng; nên là “phun trào những tia sáng thuần khiết”.",
+      "suggestion": "“phun trào những tia sáng thuần khiết”"
+    },
+    "104": {
+      "issue": "“旃檀功德佛” dịch thành “Chiên Đàn Công Đức Phật” sai; “旃檀” là “Thiên Đàn”.",
+      "suggestion": "“Thiên Đàn Công Đức Phật”"
+    },
+    "105": {
+      "issue": "Nhiều lỗi: “phật ấn trong người cũng bị áp chế, trong sát na xuất hiện vẻ đờ đẫn” không mượt; “đờ đẫn” nên là “đờ đẫn”.",
+      "suggestion": "“Phật ấn trong người cũng bị áp chế, ngay lập tức xuất hiện vẻ đờ đẫn”"
+    },
+    "106": {
+      "issue": "“Hàng ức vạn năm” sai chữ; đúng là “Hàng vạn năm”.",
+      "suggestion": "“Hàng vạn năm”"
+    },
+    "109": {
+      "issue": "Tên “夏秀” dịch thành “Hạ Tú” nhưng trong câu “夏秀种植于当前的白莲” nên là “Hạ Tú”.",
+      "suggestion": "“Hạ Tú”"
+    },
+    "110": {
+      "issue": "“vạn tự tự” lặp “tự”; câu gốc “万字符” là “vạn tự”.",
+      "suggestion": "“vạn tự”"
+    },
+    "114": {
+      "issue": "“mùi vị” không phù hợp với “味道”; nên dùng “hương”.",
+      "suggestion": "“hương”"
+    },
+    "117": {
+      "issue": "“cười mà như không” cấu trúc sai; nên là “cười mà không”.",
+      "suggestion": "“cười mà không”"
+    },
+    "119": {
+      "issue": "“bản kỷ nguyên” không tự nhiên; “kỷ nguyên” đủ, không cần “bản”.",
+      "suggestion": "“kỷ nguyên”"
+    },
+    "120": {
+      "issue": "Câu tiếng Việt \"Đối với Kim Hoàng mà nói\" không tự nhiên, cấu trúc \"mà nói\" không phù hợp.",
+      "suggestion": "Sửa thành \"Đối với Kim Hoàng thì\" hoặc \"Đối với Kim Hoàng, biến hóa này là có lợi, không cần ngăn cản.\""
+    },
+    "121": {
+      "issue": "Cụm \"ngáp dài một cái\" không chuẩn, nên là \"ngáp một cái\"; \"mỉm cười mà không cười\" mâu thuẫn, gây khó hiểu.",
+      "suggestion": "Sửa thành \"ngáp một cái, thu lại Xá Lợi trên đỉnh đầu, mỉm cười mà không rõ ràng\" hoặc \"cười mỉm\" tùy ngữ cảnh."
+    },
+    "122": {
+      "issue": "Cụm \"xung kích Bỉ Ngạn\" không đúng nghĩa so với nguyên bản \"冲击彼岸\" (tiến tới/đột phá Bỉ Ngạn).",
+      "suggestion": "Thay \"xung kích Bỉ Ngạn\" bằng \"tiến tới Bỉ Ngạn\" hoặc \"đột phá Bỉ Ngạn\"."
+    },
+    "123": {
+      "issue": "Tên vật \"Thiên Trù Phủ\" dịch không chính xác; 原文 天诛斧 là \"Thiên Trù Búa\". Ngoài ra \"treo lơ lửng\" lặp ý.",
+      "suggestion": "Sửa thành \"mặc cho Thiên Trù Búa treo lơ lửng phía sau lưng\"."
+    }
+  }
+}

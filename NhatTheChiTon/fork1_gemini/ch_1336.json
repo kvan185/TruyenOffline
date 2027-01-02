@@ -1,0 +1,97 @@
+{
+  "id": 1336,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 40,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "2": {
+      "issue": "“chém ra một đạo kiếm khí u ám hỗn mang hướng lên cao” – “đạo” dùng sai, nên là “đường”. “hỗn mang” viết sai thành “hỗn mang”.",
+      "suggestion": "chém ra một **đường** kiếm khí u ám **hỗn mang** hướng lên cao"
+    },
+    "3": {
+      "issue": "“liên thủ” không chuẩn, nên là “liên hợp”. “phát khóan” viết sai, đúng là “phát khóa”.",
+      "suggestion": "hai người sẽ **liên hợp** phát khóa Hắc Thiên Đế"
+    },
+    "4": {
+      "issue": "“Kiếm khí luân hồi” nghĩa không phù hợp, nên dùng “luân chuyển”.",
+      "suggestion": "Kiếm khí **luân chuyển**, như tự thành xoắn ốc…"
+    },
+    "5": {
+      "issue": "“các bóng ma âm” dùng từ lủng lẳng, nên là “âm ma”.",
+      "suggestion": "núi non tràn ngập **âm ma**"
+    },
+    "7": {
+      "issue": "“có sự trong suốt và tinh anh như đá quý đen” “tinh anh” không tự nhiên, nên là “tinh khi”.",
+      "suggestion": "có **sự trong suốt và tinh khi** như đá quý đen"
+    },
+    "10": {
+      "issue": "Câu quá dài, một số từ dùng không chuẩn: “đúng lúc này” → “đúng lúc”. “điểm” → “đánh”. “điểm” → “điểm”. “điểm” → “điểm”. “điểm” → “điểm”. (các lỗi này gây rối cho người đọc).",
+      "suggestion": "Đúng lúc, từ trên cao dường như bị phá ra một lỗ thủng lớn, rơi xuống sáu đạo kiếm khí: một đạo màu vàng nâu đầy ý chết, ẩn chứa chút sinh khí; một đạo đỏ rực như máu; …"
+    },
+    "14": {
+      "issue": "“trở thành một trong những giả bỉ ngạn có số tại Cửu U” diễn đạt lủng lẳng, nên chỉnh thành “trở thành một trong những giả bỉ ngạn có danh tiếng tại Cửu U”.",
+      "suggestion": "trở thành một trong những **giả bỉ ngạn có danh tiếng** tại Cửu U"
+    },
+    "15": {
+      "issue": "“Cuối thời thượng cổ” sai, nên là “Cuối thời cổ đại”. “huyết mạch” không chuẩn, nên là “huyết tộc”. “các tà ma tà thần” lặp từ, nên chỉ “các tà ma, các thần”. “ma thần chi thê” không tự nhiên, nên là “ma thần”.",
+      "suggestion": "Cuối thời cổ đại, Ma Quân với thiên tống kỳ tài, tham khảo “Ma Hoàng Điển”, chuyển đổi thần thông và võ đạo từ **huyết tộc** của các **tà ma, các thần** thành công pháp… cuối cùng ngưng tụ thành **ma thần**…"
+    },
+    "19": {
+      "issue": "Thành ngữ “唇亡齿寒” dịch sai thành “Môi mất răng lạnh”, nên tách ra: “Nếu môi mất, răng sẽ lạnh”.",
+      "suggestion": "Nếu **môi** mất, **răng** sẽ lạnh, không giúp thì không được!"
+    },
+    "20": {
+      "issue": "“huyết lãng cuồn cuộn” – từ “lãng” không đúng, nên là “làn”.",
+      "suggestion": "huyết lan cuồn cuộn"
+    },
+    "23": {
+      "issue": "“tinh tú tắt ngấm” – cấu trúc ngữ pháp không tự nhiên, “tắt ngấm” lủng lẳng.",
+      "suggestion": "tinh tú tắt lịm"
+    },
+    "27": {
+      "issue": "“bắn ra tứ phân ngũ liệt” – cách diễn đạt lạ, không phù hợp với tiếng Việt võ hiệp.",
+      "suggestion": "bị bắn tan tành"
+    },
+    "28": {
+      "issue": "“đỉnh đầu Mạnh Kỳ nê hoàn hốt nhiên mở ra” – câu vô nghĩa, từ “nê hoàn hốt” không tồn tại.",
+      "suggestion": "đỉnh đầu Mạnh Kỳ bất ngờ mở ra"
+    },
+    "29": {
+      "issue": "“tiểu sa di tuấn tú tao nhã” – thứ tự từ không hợp lý, gây rối cho người đọc.",
+      "suggestion": "tiểu sa di tuấn tú, tao nhã"
+    },
+    "30": {
+      "issue": "“ngày một sâu thẳm không thể hiểu” – “ngày một” không đúng ngữ pháp, nên là “ngày một” → “ngày một” → “ngày một” → “ngày một” (cần bỏ “ngày một”).",
+      "suggestion": "ngày một sâu thẳm không thể hiểu"
+    },
+    "31": {
+      "issue": "“bốn trụ tầng Cửu U này” – “tầng Cửu U” không chuẩn, nên là “cột Cửu U”.",
+      "suggestion": "bốn cột Cửu U này"
+    },
+    "32": {
+      "issue": "“vương đạo chi thế” – cách dịch không tự nhiên, nên dùng “vương đạo” hoặc “vương đạo thế”.",
+      "suggestion": "vương đạo áp chế"
+    },
+    "34": {
+      "issue": "“ngưng trọng” – viết sai, đúng là “ngặng trọng”.",
+      "suggestion": "ngặng trọng"
+    },
+    "36": {
+      "issue": "“đối kháng ba lão quái vật” – “quái vật” không phù hợp, nên là “ba lão”.",
+      "suggestion": "đối kháng ba lão"
+    },
+    "37": {
+      "issue": "“Nhân cơ hội này” – từ “Nhân” không đúng, nên là “Nhân lúc này” hoặc “Nhân cơ hội này”.",
+      "suggestion": "Nhân lúc này"
+    },
+    "38": {
+      "issue": "“nhân cơ hội này” – lặp lại lỗi của dòng trên, không cần “nhân”.",
+      "suggestion": "lúc này"
+    },
+    "39": {
+      "issue": "Dòng cuối có dấu ngoặc mở “(” không có dấu đóng, gây lỗi cú pháp.",
+      "suggestion": "Xóa dấu ngoặc mở hoặc thêm dấu đóng phù hợp."
+    }
+  }
+}

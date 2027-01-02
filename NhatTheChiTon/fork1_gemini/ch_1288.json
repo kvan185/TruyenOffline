@@ -1,0 +1,77 @@
+{
+  "id": 1288,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "1": {
+      "issue": "Dịch cụm 'đóng lớn cửa' nghe lủng củng và sai cấu trúc tiếng Việt.",
+      "suggestion": "đóng cửa lại ngay hoặc tiện tay khép cửa lại"
+    },
+    "3": {
+      "issue": "Từ 'bá chi' (lọt Hán Việt và sai chính tả) và 'văn cử và võ cử bình trọng'.",
+      "suggestion": "thao túng / nắm giữ; văn cử và võ cử đều quan trọng như nhau"
+    },
+    "4": {
+      "issue": "Lỗi gõ sai chính tả 'Ngũ Ngoại Diêm Dương Biên' so với bản gốc '宇外炎阳篇'.",
+      "suggestion": "Vũ Ngoại Viêm Dương Thiên"
+    },
+    "12": {
+      "issue": "Cụm 'đều ưu' và 'giỏi tạp vụ' đọc chưa mượt phong cách tiên hiệp.",
+      "suggestion": "đều ưu tú; giỏi việc vặt / giỏi chính vụ"
+    },
+    "15": {
+      "issue": "Thành ngữ 'Thầy biệt ba ngày' (Sĩ biệt tam nhật) dùng sai ngữ cảnh cho bạn bè.",
+      "suggestion": "Kẻ sĩ ba ngày không gặp đã phải nhìn bằng con mắt khác"
+    },
+    "23": {
+      "issue": "Câu 'không có việc gì thì chẳng dám lên Tam Bảo Điện chứ' dùng từ phủ định bị lủng.",
+      "suggestion": "không có việc sự tất không lên điện Tam Bảo chứ"
+    },
+    "30": {
+      "issue": "Cụm từ 'liên khuỷu bước vào' dịch chữ '联袂而入' (liên mệ nhi nhập) thành khuỷu tay nghe rất ngang.",
+      "suggestion": "cùng bước vào"
+    },
+    "33": {
+      "issue": "Cụm 'nổi lên như quân dị' là lỗi dịch thuật hoặc gõ sai.",
+      "suggestion": "nổi bật lên như một thế lực mới / quật khởi bất ngờ"
+    },
+    "35": {
+      "issue": "Cụm 'hai con cá lớn ở Hoán Châu' đối với Vương gia Chu Quận và Hoán Hoa Kiếm Phái là sai (đây là thế lực lớn, 'bàng nhiên đại vật' không phải cá lớn, hơn nữa Hoán Hoa Kiếm Phái là ở Hoán Hoa Sơn, không phải Hoán Châu).",
+      "suggestion": "hai cọc lớn / hai thế lực bàng đại"
+    },
+    "41": {
+      "issue": "Lỗi OCR/chính tả chữ '垩族' thành 'họ Ngọ tộc', sai nghĩa.",
+      "suggestion": "Giới thế biến động, đại thế thay đổi, có thế gia sa lầy, tự nhiên cũng có thế gia hưng thịnh!"
+    },
+    "43": {
+      "issue": "Lỗi dịch sai '神捕' (Thần Bổ) thành 'Thần Bộc', và '捕头' (Bộ Đầu) thành 'Bộc Đầu'.",
+      "suggestion": "Cố Trường Thanh, với tư cách là một trong ba mươi sáu Thần Bổ của Lục Phiến Môn Đại Chu đương thời, có thể xem là quyền cao chức trọng. Hơn nữa, bản thân hắn cũng là kẻ tích lũy đã lâu ở cảnh giới nửa bước, lại có bối cảnh thâm hậu, khiến các bộ đầu thuộc hạ không dám có chút bất kính nào."
+    },
+    "44": {
+      "issue": "Lỗi '神捕' dịch thành 'Thần Bộc', '捕头' dịch thành 'Bộc Đầu'.",
+      "suggestion": "“Cố Thần Bổ, sáng sớm tốt lành.” Một vị Kim Chương Bộ Đầu thấy Cố Trường Thanh, người chủ trì công việc Lục Phiến Môn tại vùng Thần Đô đi tới, vội vàng chắp tay hành lễ."
+    },
+    "48": {
+      "issue": "Lỗi '神捕' dịch thành 'Thần Bộc', '捕头' dịch thành 'Bộc Đầu'.",
+      "suggestion": "Cố Thần Bổ vậy mà đi sớm thế…… Vị Kim Chương Bộ Đầu kia trố mắt kinh ngạc."
+    },
+    "51": {
+      "issue": "Tên nhân vật '苏子悦' lúc trước dịch là Tô Tử Vị (câu 51), sau lại dịch là Tô Tử Duyệt (câu 52, 53). Cần thống nhất.",
+      "suggestion": "Hắn vừa ôm lấy đứa bé gái đáng yêu, quay đầu nói chuyện phiếm với vợ là Tô Tử Vuyết, con trai cả năm sáu tuổi Cố Tô Đồng đã lảo đảo chạy vào, mặt đầy vẻ khó hiểu nói: “Mẹ ơi, mẹ ơi, con có chuyện muốn hỏi mẹ.”"
+    },
+    "52": {
+      "issue": "Tên nhân vật '苏子悦' không đồng nhất.",
+      "suggestion": "Để Tô Tử Vuyết bình ổn vượt qua tầng thiên kiếp thứ hai, mười năm gần đây họ mới bắt đầu nghĩ đến chuyện con cái."
+    },
+    "53": {
+      "issue": "Tên nhân vật '苏子悦' không đồng nhất.",
+      "suggestion": "“Chuyện gì vậy?” Tô Tử Vuyết mỉm cười xoa đầu con trai."
+    },
+    "57": {
+      "issue": "Đại từ '他' khi nói về em vợ/cậu của con nên dịch là 'ông ấy' hoặc 'cậu', dịch 'Hắn' nghe xa lạ và kém tự nhiên trong ngữ cảnh gia đình.",
+      "suggestion": "“Cậu ấy á? Cậu ấy là một đại anh hùng đỉnh thiên lập địa, tuyệt thế vô song……”"
+    }
+  }
+}

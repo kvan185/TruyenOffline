@@ -1,0 +1,97 @@
+{
+  "id": 1331,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "9": {
+      "issue": "Tên nhân vật/đại từ bị lọt tiếng Anh (Lin) và dịch sai cấu trúc tên người",
+      "suggestion": "Lâm Tố Hà"
+    },
+    "10": {
+      "issue": "Dịch sai tên vật phẩm '星河陨晶' thành 'Sinh Hà Diệt Tinh' (vốn xuất hiện đúng ở câu 12 là 'tinh thạch sao hà')",
+      "suggestion": "Tinh Thạch Tinh Hà"
+    },
+    "12": {
+      "issue": "Lọt tiếng Anh (Lin) và dịch sai '星河陨晶' (tinh thạch sao hà suy -> tinh thạch Tinh Hà)",
+      "suggestion": "Lâm Tố Hà ... tinh thạch Tinh Hà"
+    },
+    "14": {
+      "issue": "Dịch sai '马吊' (mạt chược) thành 'gõ cầm ngựa', và '炊饼' (bánh nướng/bánh kếp) thành 'bánh nướng'",
+      "suggestion": "đánh mạt chược ... bánh nướng (hoặc bánh bao)"
+    },
+    "15": {
+      "issue": "Dịch sai '遁光' (độn quang) thành 'ánh hàm'",
+      "suggestion": "độn quang"
+    },
+    "16": {
+      "issue": "Dịch sai '星河陨晶' thành 'Sinh Hà Diệt Tinh'",
+      "suggestion": "tinh thạch Tinh Hà"
+    },
+    "19": {
+      "issue": "Lọt tiếng Anh (Lin) và dịch sai '遁光' (độn quang)",
+      "suggestion": "Lâm Tố Hà ... độn quang"
+    },
+    "20": {
+      "issue": "Dịch sai '遁光' (độn quang) thành 'Dộn quang'",
+      "suggestion": "Độn quang"
+    },
+    "21": {
+      "issue": "Dịch sai '遁光' (độn quang) thành 'dộn quang'",
+      "suggestion": "độn quang"
+    },
+    "24": {
+      "issue": "Lọt tiếng Anh (Lin), dịch sai '遁光' (hàm), '岛屿' (hòn đảo), '传送阵' (bùa truyền -> trận pháp truyền tống), và tên '扶桑' (Phù Tang)",
+      "suggestion": "Lâm Tố Hà ... độn quang ... trận pháp truyền tống ... Phù Tang"
+    },
+    "27": {
+      "issue": "Lọt tiếng Anh (Lin), lỗi dịch tên/từ ngữ ('黑日' mặt trời đen, '水合服' áo thủy hợp, '芒鞋' giày cỏ, '清源妙道真君杨戬' bị dịch nhầm thành 'thánh nhân Đạo Nhất Ấn')",
+      "suggestion": "Khi Lâm Tố Hà... hắc nhật... áo nước... giày rơm... Thanh Nguyên Diệu Đạo Chân Quân Dương Tiễn"
+    },
+    "31": {
+      "issue": "Dịch sai '东皇血肉' (huyết nhục Đông Hoàng) thành 'Hoàng Tôn máu thịt'",
+      "suggestion": "huyết nhục Đông Hoàng"
+    },
+    "33": {
+      "issue": "Dịch thừa từ 'tiểu đào tử'",
+      "suggestion": "đào nhỏ / quả đào nhỏ"
+    },
+    "38": {
+      "issue": "Dịch sai '九幽' (Cửu U) thành 'Cửu Hầm'",
+      "suggestion": "Cửu U"
+    },
+    "39": {
+      "issue": "Dịch sai tên '弥勒' (Di Lặc) thành 'Mạt Lợi'",
+      "suggestion": "Di Lặc"
+    },
+    "40": {
+      "issue": "Chinese: “占垩据” is a typo; correct form is “占据”。 The phrase “佛国占垩据了真实界半壁江山，又遍及了万界宇宙” is awkward and redundant (万界宇宙).",
+      "suggestion": "改为 “佛国占据了真实界半壁江山，且遍及万界”。"
+    },
+    "41": {
+      "issue": "Vietnamese translation of “本末倒置” is wrong: “không thể bản mạt đảo trí” is nonsensical.",
+      "suggestion": "使用 “không thể đảo lộn thứ tự” 或 “không thể lộn ngược bản mạt”."
+    },
+    "42": {
+      "issue": "Chinese sentence is garbled: “荡魔前辈便是太着紧机会，才勉强行事，落得惨淡收场的局面”。 It should read something like “荡魔前辈太过紧抓机会，才勉强行事，落得惨淡收场”。 Vietnamese translation mirrors the same confusion.",
+      "suggestion": "改为 “荡魔前辈太过紧抓机会，才勉强行事，落得惨淡收场”。 Vietnamese: “Tiền bối Đãng Ma quá nóng vội nắm bắt cơ hội, nên hành động một cách lỏng lẻo, cuối cùng rơi vào kết cục thảm hại”。"
+    },
+    "43": {
+      "issue": "Chinese: “自追寻元始老师下落开始” 应为 “自从追寻元始老师下落开始”。 “不自家尝试” 应为 “不自行尝试”。 “成就彼岸的希望亦是如此” 表达不清。 Vietnamese translation contains multiple nonsensical phrases: “truy tìm tung tích”, “hành tung”, “bất minh”, “căn cơ tích lũy e rằng”.",
+      "suggestion": "改为 “自从追寻元始老师下落开始，你的行踪一直不明，显得高深莫测。历经万古后，根基积累恐怕更甚弥勒，成就彼岸的希望亦如此。为何不自行尝试，反而将希望寄托于我身上？” Vietnamese: “Từ khi truy tìm dấu vết của Nguyên Thủy sư phụ, hành động của ngươi luôn bí ẩn, cao thâm khó lường. Qua vạn cổ, căn cơ của ngươi có lẽ còn hơn Di Lặc, hy vọng đạt tới Bỉ Ngạn cũng vậy. Vậy tại sao ngươi không tự mình thử, mà lại đặt hy vọng vào ta?”"
+    },
+    "44": {
+      "issue": "Chinese: “藏私放水” 用词不当，意义不明；“五五之数” 常用表达为 “五成”。 Vietnamese translation has many errors: “giấu kín và để chỗ cho nước chảy”, “sở thích dám liều mình”, “Tôn Khổng Tử” (should be “Tôn Hầu Tử” or keep “孙猴子”).",
+      "suggestion": "改为 “我这人谨慎布置惯了，一直喜欢藏拙保守，没有拼命的爱好，也就少了争夺一线的气势，这一点上，我不如小师叔你，也不如孙猴子，而即使一切皆备，无有彼岸阻道，挣脱苦海的可能也不过五成，一旦失败，再无重来的机会”。 Vietnamese: “Ta này đã quen thận trọng bố trí, luôn thích giấu mình và giữ kín, không có sở thích liều mình, nên thiếu khí thế quyết liệt. Về mặt này, ta không bằng tiểu sư chú ngươi, cũng không bằng Tôn Hầu Tử, dù mọi thứ đã sẵn sàng, không có gì cản trở Bỉ Ngạn, khả năng thoát khỏi biển khổ chỉ khoảng năm mươi phần trăm. Một khi thất bại, sẽ không còn cơ hội tái sinh”。"
+    },
+    "45": {
+      "issue": "Vietnamese translation of “批语” uses “phê” which is incomplete; should be “phê bình”或“phê chỉ”。",
+      "suggestion": "改为 “Tổ Sư để lại cho ta lời phê bình”。"
+    },
+    "48": {
+      "issue": "Chinese sentence is nonsensical: “他我”、“做减求空产物”、以及“八垩九起”均为错误或笔误。 Vietnamese translation repeats the nonsense (“tha ngã của Ma Phật”, “sản phẩm làm giảm cầu không”).",
+      "suggestion": "改为 “小师叔你不仅仅是魔佛的他者，也是祖师的求空产物。从你接受‘道一印’开始，就像孙猴子修炼八卦九起”。 Vietnamese: “Tiểu sư chú ngươi không chỉ là đối tượng của Ma Phật, mà còn là sản phẩm của Tổ Sư trong việc tìm kiếm không. Từ khi ngươi nhận ‘Đạo Nhất Ấn’, giống như Tôn Hầu Tử tu luyện Bát Quái Cửu Khởi”。"
+    }
+  }
+}

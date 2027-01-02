@@ -1,0 +1,69 @@
+{
+  "id": 1323,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "11": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "14": {
+      "issue": "Câu 'Cao Lạn Phệ gắn trên hông thanh Kiếm Nhân Hoàng' bị sai tên nhân vật (Cao Lãm) và lỗi diễn đạt 'Phệ gắn'.",
+      "suggestion": "Cao Lãm đeo thanh Kiếm Nhân Hoàng bên hông bỗng phát ra tiếng ngân nhẹ..."
+    },
+    "15": {
+      "issue": "Lỗi chính tả tên nhân vật: 'Cao Lãm' (đúng) nhưng ở dòng 14 lại viết là 'Cao Lạn'.",
+      "suggestion": "Thống nhất tên nhân vật là Cao Lãm."
+    },
+    "24": {
+      "issue": "Lỗi dịch số từ: '两三息' là hai ba hơi thở, không phải 'ba hai hớp'.",
+      "suggestion": "mất đi chừng hai ba hơi thở thời gian."
+    },
+    "31": {
+      "issue": "Câu 'điều này có thể tha thứ, điều kia không thể tha thứ' là dịch sát nghĩa đen của '是可忍孰不可忍' (một thành ngữ Hán Việt).; Cụm 'không giáo dục mà giết' là dịch thô từ '不教而诛'.",
+      "suggestion": "không dạy mà giết (hoặc giữ nguyên Hán Việt nếu văn phong cho phép)."
+    },
+    "34": {
+      "issue": "Lặp lại lỗi dịch 'người Bỉ Ngạn' thay vì 'Bỉ Ngạn giả' (đã dùng ở các dòng trước).",
+      "suggestion": "Chỉ có Bỉ Ngạn giả mới có thể đối kháng với Bỉ Ngạn giả!"
+    },
+    "41": {
+      "issue": "Câu \"thời không đợi ngươi\" thiếu danh từ chỉ thời gian, gây cú pháp không hoàn chỉnh.",
+      "suggestion": "Thay \"thời không đợi ngươi\" bằng \"thời gian không đợi ngươi\"."
+    },
+    "42": {
+      "issue": "Cụm \"thiên địa mênh mông mà rộng lớn\" lặp nghĩa, gây câu cứng.",
+      "suggestion": "Viết lại thành \"thiên địa mênh mông, rộng lớn\" hoặc \"thiên địa mênh mông rộng lớn\"."
+    },
+    "43": {
+      "issue": "Dịch \"Cố Tiểu Tang ẩn náu trong Tuyệt Dao\" không phản ánh đúng nghĩa của \"藏身绝刀内的顾小桑\"; \"Tuyệt Dao\" (绝刀) không phải là địa danh mà là \"đao cắt\".; Câu \"ngươi có hy vọng Bỉ Ngạn\" không tự nhiên, thiếu giới từ.; Cụm \"truy hồi thời gian\" không chuẩn, nên dùng \"trở hồi thời gian\" hoặc \"hồi phục thời gian\".",
+      "suggestion": "Thay bằng \"trở hồi thời gian\"."
+    },
+    "44": {
+      "issue": "Dịch \"thần thức chìm vào, sâu xa nhìn nàng\" không đúng nghĩa của \"神识浸入，深深望着她\".",
+      "suggestion": "Viết \"thần thức thâm nhập, sâu sắc nhìn nàng\"."
+    },
+    "45": {
+      "issue": "Nhiều lỗi ngữ pháp và cách diễn đạt: \"lão mẫu\" nên là \"Vô Sinh Lão Mẫu\"; \"bọn họ\" nên là \"bọn chúng\"; \"ngươi là trở ngại thành đạo của nàng\" nên là \"ngươi là trở ngại cho nàng thành đạo\"; \"ta là gai trong mắt thịt trong xương của Cổ Phật\" không tự nhiên; \"không phải giao ngươi ra là có thể tránh được tử kiếp\" cú pháp sai.",
+      "suggestion": "Sửa thành: \"Ngươi không nghe lời Ngân Giác Đồng Tử, nên không biết tình trạng hiện tại. Vô Sinh Lão Mẫu trở về sớm vì đã giao dịch với A Di Đà Phật, Bồ Đề Cổ Phật và bọn chúng, tạm thời kết thành đồng minh. Ngươi là trở ngại cho nàng thành đạo, ta là đinh trong mắt, xương trong thịt của Cổ Phật. Ai cũng không thể thoát, không phải giao ngươi ra thì mới tránh được tử kiếp.\""
+    },
+    "46": {
+      "issue": "Cụm \"e rằng\" là cách nói không trang trọng, không phù hợp trong văn phong cổ trang.",
+      "suggestion": "Thay bằng \"tôi cho rằng\" hoặc \"tôi nghĩ rằng\"."
+    },
+    "47": {
+      "issue": "Cụm \"Kế sách trước mắt\" không tự nhiên; nên dùng \"Kế sách hiện tại\" hoặc \"Kế sách bây giờ\".",
+      "suggestion": "Viết lại thành \"Kế sách hiện tại, chỉ có thể dựa vào chính mình!\""
+    },
+    "48": {
+      "issue": "Từ \"quyết tuyệt\" không đúng, nên dùng \"quyết liệt\"; \"chém\" không phù hợp với ngữ cảnh chiến đấu, nên dùng \"đánh\" hoặc \"đánh vào\".",
+      "suggestion": "Viết \"Mắt Mạnh Kỳ lộ ra thần tình quyết liệt, giống như lúc ban đầu một đao một kiếm đánh về phía Ma Phật.\""
+    },
+    "49": {
+      "issue": "Câu dịch \"Con đường này thật sự mười chết không sống\" không chuẩn; nên dùng \"thực sự mười chết không sinh\". Ngoài ra, dấu ngoặc mở \"(\" ở cuối câu Trung Quốc không có cặp đóng.",
+      "suggestion": "Sửa thành \"Con đường này thực sự mười chết không sinh.\" và xóa dấu ngoặc mở trong câu Trung Quốc."
+    }
+  }
+}

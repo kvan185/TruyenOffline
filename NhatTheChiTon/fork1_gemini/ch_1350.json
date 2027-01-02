@@ -1,0 +1,113 @@
+{
+  "id": 1350,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "3": {
+      "issue": "Vietnamese translation contains nonsensical phrase “ánh sáng của kim đăng và anh lạc” and typo “thở dài thườn thượt”.",
+      "suggestion": "Replace with “ánh sáng của kim đăng và lạc” and correct to “thở dài thướt thướt”."
+    },
+    "4": {
+      "issue": "Phrase “Chưởng giáo sư đệ” adds an unnecessary “sư”.",
+      "suggestion": "Use “Chưởng giáo đệ”."
+    },
+    "5": {
+      "issue": "Sentence is clumsy and contains several semantic errors such as “cắt đứt”, “thời đại này vô vọng thoát ra”, “ràng buộc khắp người”.",
+      "suggestion": "Rewrite as: “Ta không chịu thiệt hại thực chất nào; lùi lại một bước thì gió lặng sóng yên, nhưng việc cắt đứt con đường không chỉ có nghĩa là thời đại này vô vọng, mà còn tự phản lại, ràng buộc mọi người; hạt giống của đạo quả vốn chưa xa sẽ trở nên khó khăn.”"
+    },
+    "10": {
+      "issue": "Translation of “天渊之别” as “thiên uyên chi biệt” is inaccurate and unnatural.",
+      "suggestion": "Replace with “sự chênh lệch như thiên vực”."
+    },
+    "13": {
+      "issue": "Phrases “ngăn Mạt Lợi thoát khỏi khổ hải, khiến nỗ lực làm giảm cầu không của A Di Đà Phật bị đình trệ” are awkward and mis‑translated.",
+      "suggestion": "Use “ngăn Mạt Lợi thoát khỏi khổ hải, khiến nỗ lực giảm cầu không của A Di Đà Phật bị trì trệ”."
+    },
+    "16": {
+      "issue": "Word “cảm khái” is incorrect; the proper term is “cảm kích”.",
+      "suggestion": "Replace with “cảm kích”."
+    },
+    "17": {
+      "issue": "Inconsistent naming: “Kim Hoàng” appears while earlier the character is called “Kim Mẫu”.",
+      "suggestion": "Standardize to “Kim Mẫu”."
+    },
+    "21": {
+      "issue": "Typo “trảm” (should be “trảm” → “trảm” is still wrong) and awkward phrasing “cũng phải xem sư đệ Chưởng Giáo có nguyện ý trảm ra một đao này hay không”.",
+      "suggestion": "Correct to “cũng phải xem sư đệ Chưởng Giáo có nguyện ý rút ra một đao này hay không”."
+    },
+    "23": {
+      "issue": "Same typo “trảm” and unnatural expression “trảm ra được một đao này”.",
+      "suggestion": "Replace with “rút ra một đao này”."
+    },
+    "25": {
+      "issue": "Incorrect term “đạo đồ” instead of “đạo quả”.",
+      "suggestion": "Replace with “đạo quả”."
+    },
+    "31": {
+      "issue": "Name misspelled as “Cao Lán” while the correct transliteration is “Cao Lãm”.",
+      "suggestion": "Change to “Cao Lãm”."
+    },
+    "33": {
+      "issue": "Mis‑translation of “打神鞭” as “Đả Thần Thiên”; the correct term is “đánh thần roi”.",
+      "suggestion": "Replace with “đánh thần roi”."
+    },
+    "38": {
+      "issue": "Multiple nonsensical phrases: “viên quang sau đầu minh tịnh vô tì”, “đỉnh đầu khánh vân u thâm hỗn độn”, “thân tuần kim đăng anh lạc liêu rào”.",
+      "suggestion": "Rewrite as: “Ban đầu, vì Mạnh Kỳ đã lên Bỉ Ngạn, ánh sáng tròn trong sau đầu trong sáng vô tì, đầu ngẩng lên dưới những đám mây khánh vân sâu thẳm, thân quanh kim đăng, lụa lụa rực rỡ, Giang Chỉ Vi và Nguyễn Ngọc Thư đều cảm thấy một khoảng cách xa cách mạnh mẽ…”."
+    },
+    "41": {
+      "issue": "Câu “vô cùng to lớn” là thừa từ, gây lặp nghĩa.",
+      "suggestion": "Thay bằng “rất lớn” hoặc “to lớn”."
+    },
+    "42": {
+      "issue": "Cụm “một phen” không tự nhiên trong tiếng Việt.",
+      "suggestion": "Dùng “một lần” thay cho “một phen”."
+    },
+    "44": {
+      "issue": "Dịch sai nghĩa: “đôi mắt đẫm lệ như trước” và “vẻ mặt tái nhợt” không phản ánh nội dung gốc.",
+      "suggestion": "Nên dịch là “đôi mắt mang lệ, toàn người như không có gì, chỉ trong khí chất trong sáng thêm vài phần tĩnh lặng”."
+    },
+    "45": {
+      "issue": "“đả kích” không phù hợp, “tạo hóa” dùng sai ngữ cảnh, và câu cuối thiếu mạch lạc.",
+      "suggestion": "Dùng “đánh đập” cho “đả kích”, “tạo ra” cho “tạo hóa”, và chỉnh câu cuối thành “phần nào của bản thân trong quá khứ cũng không phải do Kim Hoàng tạo ra”."
+    },
+    "46": {
+      "issue": "Câu “phu quân tin rằng ngươi sẽ dần dần bước ra khỏi.” thiếu đối tượng, và “ải Truyền Thuyết” không chuẩn.",
+      "suggestion": "Viết lại: “phu quân tin rằng ngươi sẽ dần dần vượt qua thử Truyền Thuyết”."
+    },
+    "48": {
+      "issue": "Nhiều cụm từ không tự nhiên: “không cam tâm”, “tâm tính quyết tuyệt xung kích Bỉ Ngạn”, “đổi lấy đạo quả của Ngài trong kỷ nguyên này vô vọng”.",
+      "suggestion": "Sửa thành: “nhưng trong lòng luôn không hài lòng, bước ra rồi thì sao? Không còn phải tuân theo ‘sắp xếp’ của Ngài, dùng hận thù bao la để kích lệ bản thân tiến lên, bằng tâm tính quyết liệt xung kích Bỉ Ngạn… Thà cắt bỏ bản thân để đổi lấy đạo quả của Ngài trong kỷ nguyên này, dù vô vọng”."
+    },
+    "49": {
+      "issue": "Nhầm “Kim Mẫu” thành “Kim Hoàng”.",
+      "suggestion": "Thay “Kim Mẫu” bằng “Kim Hoàng”."
+    },
+    "50": {
+      "issue": "“mày mở ra” dịch sai “眉头展开”.",
+      "suggestion": "Dùng “lông mày nhăn lại” hoặc “lông mày mở rộng”."
+    },
+    "51": {
+      "issue": "“ho nhẹ một tiếng nói” không đúng, nên là “ho nhẹ một tiếng khàn”.",
+      "suggestion": "Thay bằng “ho nhẹ một tiếng khàn”."
+    },
+    "52": {
+      "issue": "Câu “trở thành nhân vật cao cao tại thượng” không tự nhiên, ngữ nghĩa lủng lẳng.",
+      "suggestion": "Viết lại: “trở thành người cao siêu trên thiên”."
+    },
+    "54": {
+      "issue": "“song thủ cộng tồn” là lỗi dịch, không có nghĩa.",
+      "suggestion": "Thay bằng “cùng nhau tồn tại”."
+    },
+    "57": {
+      "issue": "“ánh mắt nàng chuyển đi” dịch sai “眼波一转”.",
+      "suggestion": "Dùng “ánh mắt nàng chuyển sang”."
+    },
+    "58": {
+      "issue": "Câu “Có lợi ích được gửi đến rồi.” chưa chính xác về thời gian.",
+      "suggestion": "Thay bằng “Có lợi ích đã được gửi đến”."
+    }
+  }
+}

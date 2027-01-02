@@ -1,0 +1,97 @@
+{
+  "id": 1281,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 5,
+  "flagged_count": 22,
+  "flagged": {
+    "1": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "2": {
+      "issue": "Cụm 'chữ Đỏ Minh Ngọc Văn' bị dịch sai nghĩa từ '赤明玉文' (Xích Minh Ngọc Văn).; Cụm 'càn quét' là dịch máy cứng nhắc từ 'càn' (phi lý).",
+      "suggestion": "Đổi thành: hoàn toàn không thể"
+    },
+    "3": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Từ 'thường người' lủng củng và Hán Việt.; Từ 'sâu hào' sai chính tả/nghĩa.",
+      "suggestion": "Đổi thành: sâu dày"
+    },
+    "5": {
+      "issue": "Cụm 'Đến gần cổ tự' chưa mượt và sát nghĩa chữ '近古文字' (cận cổ văn tự).",
+      "suggestion": "Đổi thành: Đến thời cận cổ"
+    },
+    "7": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "15": {
+      "issue": "Cụm 'đi lại qua lại' lặp từ.",
+      "suggestion": "Đổi thành: đi lại qua lại -> bước qua bước lại / đi tới đi lui"
+    },
+    "20": {
+      "issue": "Cụm 'hình chim đầu chín đầu' lặp từ 'đầu' và dịch chưa chuẩn '九头鸟' (Cửu Đầu Điểu).",
+      "suggestion": "Đổi thành: hình Cửu Đầu Điểu"
+    },
+    "21": {
+      "issue": "Cụm 'hình chim đầu chín đầu' lặp từ.",
+      "suggestion": "Đổi thành: hình Cửu Đầu Điểu"
+    },
+    "30": {
+      "issue": "Từ 'Hoang Hoang' lặp âm lỗi.",
+      "suggestion": "Đổi thành: Hoang Cổ"
+    },
+    "37": {
+      "issue": "Tên '姑射山人' (Cô Dật Sơn Nhân / Cô Xạ Sơn Nhân) ở đây lại dịch thành 'người Cư Xà Sơn' không nhất quán với đoạn đầu.",
+      "suggestion": "Đổi thành: Cô Xạ Sơn Nhân"
+    },
+    "40": {
+      "issue": "Cụm \"trì hoãn sự việc lớn của Đại Đen\" không rõ nghĩa, gây nhầm lẫn.",
+      "suggestion": "Xem xét chỉnh thành \"trì hoãn sự việc lớn của Đại Đen\" → \"trì hoãn việc quan trọng của Đại Đen\" hoặc diễn đạt lại cho rõ nghĩa."
+    },
+    "44": {
+      "issue": "Câu \"bừa bãi qua loa\" không tự nhiên, cấu trúc lủng lẳng.",
+      "suggestion": "Sửa thành \"Ngươi chớ bừa bãi, dùng lời hoa mỹ để dọa người.\""
+    },
+    "47": {
+      "issue": "Cụm \"bố cục bằng kim khẩu ngọc nha\" dịch sai nghĩa của \"金口玉牙的布置\".",
+      "suggestion": "Dịch lại thành \"bố trí bằng miệng vàng răng ngọc\" hoặc \"cách sắp đặt bằng miệng vàng, răng ngọc\"."
+    },
+    "48": {
+      "issue": "\"Cổ Việt thần sắc\" không hợp ngữ pháp, từ \"thần sắc\" lạ.",
+      "suggestion": "Thay bằng \"Cổ Việt thay đổi thần thái\" hoặc \"Cổ Việt biểu hiện sự thay đổi trên khuôn mặt\"."
+    },
+    "51": {
+      "issue": "Câu quá dài, nhiều cụm từ không chuẩn: \"đăng lâm Truyền Thuyết\", \"khí tức\", \"Thiên Địa Nhân Tiên\".",
+      "suggestion": "Chia câu, sửa thành: \"Sau khi đạt được Truyền Thuyết, có thể mượn khí của Chân Thực Giới để thực hiện ‘một lời thành pháp’ trên vạn giới vũ trụ, vĩnh viễn thay đổi ‘Thiên Đạo’ tại đó. Có thể tạm thời sửa đổi quy tắc trong một phạm vi nhất định của Chân Thực Giới; Thiên Địa Nhân Tiên, khi mượn đặc trưng của Truyền Thuyết, Chư Quả Chi Nhân và Bỉ Ngạn, cũng có thể đạt tới mức này..."
+    },
+    "53": {
+      "issue": "\"nghi hoặc\" không đúng, nên dùng \"nghi ngờ\".",
+      "suggestion": "Sửa thành \"Kim Lân Tiên Tử nghi ngờ không hiểu.\""
+    },
+    "54": {
+      "issue": "Cụm \"vạn cổ bất hủ\" không chuẩn, nên là \"vạn cổ bất diệt\"; một số từ dùng không tự nhiên như \"cấm chế\".",
+      "suggestion": "Sửa thành \"vạn cổ bất diệt\" và cân nhắc dùng \"cấm chế\" → \"bảo vệ\" nếu ngữ cảnh phù hợp."
+    },
+    "56": {
+      "issue": "Câu \"Nguyệt Lạc tên này thật sự nhận ra chữ cổ Thái Cổ!\" lủng lẳng, từ \"tên này\" thừa.",
+      "suggestion": "Sửa thành \"Nguyệt Lạc thật sự nhận ra chữ cổ Thái Cổ!\""
+    },
+    "59": {
+      "issue": "Có dấu ngoặc mở \"（\" không đóng, gây lỗi cú pháp.",
+      "suggestion": "Xóa dấu ngoặc mở hoặc thêm dấu ngoặc đóng phù hợp."
+    }
+  }
+}

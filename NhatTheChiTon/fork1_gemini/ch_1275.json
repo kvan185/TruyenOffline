@@ -1,0 +1,45 @@
+{
+  "id": 1275,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 61,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "6": {
+      "issue": "Đại từ và tên nhân vật dịch lộn xộn, 'đã đến thăm chó hùng thiên trở về của yêu tộc' là lỗi dịch nghĩa và cấu trúc rất tệ.",
+      "suggestion": "Đại Thanh Căn và Hạo Thiên Khẩu (hoặc giữ nguyên 哮天犬 nếu xét từ điển, nhưng ở đây đề không khóa 哮天犬, tuy nhiên Hạo Thiên Khẩu/Hạo Thiên Khuyển) từ chuyến thăm yêu tộc trở về đứng phân lập ở hai bên điện..."
+    },
+    "19": {
+      "issue": "Câu văn bị lủng củng, 'định chặt nhân quả' nghe không tự nhiên.",
+      "suggestion": "Đồng thời, Lục Áp tung ra một chiếc hồ lô nhỏ màu đỏ tươi, ánh sáng trắng bừng lên, tia sáng rực rỡ bắn ra, định trụ nhân quả, chặt đứt liên hệ."
+    },
+    "24": {
+      "issue": "Từ 'hèn hạ' dịch sai nghĩa của '渺小' (nhỏ bé/nhỏ nhoi), 'tiểu mạo' là từ Hán Việt không chuẩn cho tiểu môn tiểu phái.",
+      "suggestion": "Càng gần Bỉ Ngạn càng biết bản thân nhỏ bé, các ngươi cũng không được kiêu ngạo tự đại, chỉ biết dựa dẫm vào thế lực. Tất nhiên, Ngọc Hư Cung của ta là chính thống của Nguyên Thủy Thiên Tôn, đứng đầu chín tôn đạo môn, tự nhiên không giống những môn phái nhỏ..."
+    },
+    "25": {
+      "issue": "Tên nhân vật Phương Hoa Ngâm bị dịch thành Phương Hoa Diên.",
+      "suggestion": "Trong ánh mắt tò mò của Phương Hoa Ngâm, Tề Tẩm Tú và những người khác..."
+    },
+    "39": {
+      "issue": "Dùng 'tại hạ' không đúng ngôi xưng của sư phụ đối với đệ tử.",
+      "suggestion": "Hà Mộ, vi sư tính ra con có cơ duyên ở Tinh Vực Yêu Tộc, hãy mượn một món thần binh từ kho báu, cầm lấy mà viễn du đến nơi đó."
+    },
+    "40": {
+      "issue": "Cụm 'dại lạy bái đảo' dịch thành 'cúi đầu lễ chào nghiêm trang' chưa thể hiện hết động tác đại lễ bái sư trong văn hiệp.",
+      "suggestion": "Hà Mộ ban đầu ngỡ ngàng, liền sụp lạy hành đại lễ:"
+    },
+    "42": {
+      "issue": "Cụm 'khí tử phong đăng' dịch nguyên văn Hán Việt 'khí tử phong đăng' hoặc lấn cấn, đây là loại đèn lồng che gió thời xưa.",
+      "suggestion": "Đại năng đại thần thông giả quy hồi, tinh tú rơi như mưa. Một mặt là khí cơ dẫn dắt, mang đến biến hóa thiên tượng; mặt khác là khi bọn họ rời khỏi đại địa Chân Thực Giới thuở trước, đều mang theo những mảnh vỡ do chiến loạn cổ đại tạo ra hoặc khu vực tọa lạc động phủ của bản thân, diễn hóa thành vô số tinh tú. Đến khi quy lai, chúng treo lơ lửng ngoài thanh minh, lớn như đèn lồng che gió, có thể tranh huy với minh nguyệt."
+    },
+    "44": {
+      "issue": "Tên kiếm bị dịch lộn trật tự 'Kiếm Tiên Lệ năm sắc' (離仙劍 - Ly Tiên Kiếm).",
+      "suggestion": "Sau khi lễ tạ Mạnh Kỳ, Hà Mộ hít một hơi nhẹ, suy ngẫm một lúc, không do dự, chọn lấy thanh Ly Tiên Kiếm năm sắc lưu chuyển."
+    },
+    "53": {
+      "issue": "Từ '陨落' (vẫn lạc/陨落) bị dịch thành 'yểm lạc' là lỗi gõ hoặc Hán Việt sai nghĩa.",
+      "suggestion": "Là hắn đã đăng lâm Bỉ Ngạn, hay là trong số những đại thần thông giả vừa tỉnh giấc quy lai, có ai đã sớm vẫn lạc, bị hắn âm thầm thay thế?"
+    }
+  }
+}

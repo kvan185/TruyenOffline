@@ -1,0 +1,61 @@
+{
+  "id": 1320,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 37,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "20": {
+      "issue": "“tứ vi lập tức trở nên hư không linh động” – cấu trúc câu lủng lẳng, “linh động” không phù hợp; “bạch liên” viết sai thành “bạch liên”.",
+      "suggestion": "“tứ vi lập tức trở nên hư không, linh động” → “tứ vi lập tức trở nên hư không, linh hoạt”. Sửa “bạch liên” thành “bạch liên”."
+    },
+    "21": {
+      "issue": "“Nếu chỉ có một mình nàng” – đại từ nhảy ngôi, nhân vật là nữ nhưng ngôi thứ ba “nàng” không phù hợp trong ngữ cảnh; “nguy hiểm còn lớn hơn” diễn đạt không chuẩn.",
+      "suggestion": "Sửa thành “Nếu chỉ có một mình cô, nguy hiểm sẽ còn lớn hơn”."
+    },
+    "22": {
+      "issue": "Câu văn dài, nhiều cấu trúc Hán cứng, từ ngữ không tự nhiên: “Đại nhân vật ở Bỉ Ngạn chẳng phải là Đạo Quả, chưa chứng đạo chân chính”, “Sinh linh bên trong nhiều lắm cũng chỉ đạt đến Tạo Hóa viên mãn”, “Tuyệt Dao đã phong ấn và trấn áp nó, tuy có nguy hiểm, nhưng không đến mức cửu tử nhất sinh”.",
+      "suggestion": "Rút gọn: “Đại nhân vật ở Bỉ Ngạn chưa đạt Đạo Quả, dù ‘Chư Thiên Vạn Giới’ trong thân hoàn thiện, vẫn không có lối ngắn tới Đạo. Bên trong chỉ đạt Tạo Hóa viên mãn, là trạng thái tốt nhất. Khối huyết nhục chỉ là một phần của Đông Hoàng; dù có thể hồi phục, hiện vẫn là tàn dư. Tuyệt Dao đã phong ấn, có nguy hiểm nhưng không tới mức cửu tử một sinh.”"
+    },
+    "25": {
+      "issue": "Câu văn quá cồng kềnh, nhiều lỗi dịch: “đại hải lôi đình vô biên vô tận chiếm cứ mọi góc cạnh”, “bóng dao tím đen trấn áp chặt chẽ thanh đồng cổ chung”, “lôi kích không ngừng nổ tung”, “lăn lộn trên mặt chung”, “kích khởi ngũ quang thập sắc”, “la võng”.",
+      "suggestion": "Sửa thành: “Biển lôi vô biên chiếm mọi góc cạnh, thân trong đó điện quang bao quanh, dáng vẻ tựa thần nhân. Ở sâu bên trong, bóng dao tím đen trấn áp chặt chẽ thanh đồng cổ, sấm sét liên tục nổ tung, lăn lộn trên mặt đồng, khơi dậy ngũ sắc lửa, tạo nên một mạng lưới lưới sét rực rỡ.”"
+    },
+    "26": {
+      "issue": "“đầu đeo kim đăng và anh lạc” – từ “anh lạc” không có nghĩa; “hóa thành một đạo ám mang” không chuẩn; “la võng” sai chính tả.",
+      "suggestion": "Sửa thành: “Mạnh Kỳ đầu đeo kim đèn và vòng cổ, cẩn trọng xuyên qua lưới sét do bóng dao tím đen giăng ra, hóa thành một dải ánh tối, va chạm vào thanh đồng cổ.”"
+    },
+    "27": {
+      "issue": "“đóng băng trong thâm sâu thời không gian” diễn đạt lủng lẳng; “khử bỏ” nên là “khử bỏ” (đúng), nhưng câu chung cần mượt hơn.",
+      "suggestion": "Sửa thành: “Tiếng chuông vang vọng như có thể rung chuyển tam giới; Mạnh Kỳ ngay lập tức đông đặc tại chỗ, như bị đóng băng trong không gian sâu thẳm. Nếu không có Khánh Vân khử bỏ ánh kiếm rơi xuống, anh suýt nữa sẽ bị một giọt máu thấm vào thân.”"
+    },
+    "28": {
+      "issue": "“há phải muốn vào là vào được sao?” – từ “há” sai, nên là “hả”.",
+      "suggestion": "Sửa thành: “Thiên địa trong thân người Bỉ Ngạn, hả muốn vào là vào được sao?”"
+    },
+    "30": {
+      "issue": "“mặc cho hắn xuyên qua!” – cách dùng “mặc cho” không đúng; nên dùng “để”.",
+      "suggestion": "Sửa thành: “bề mặt huyết nhục đen kịt như nước gợn sóng, để hắn xuyên qua!”"
+    },
+    "31": {
+      "issue": "“vô cùng vô tận” lặp từ; “đạo đạo đại đạo chướng ngại” là cụm từ vô nghĩa.",
+      "suggestion": "Sửa thành: “trong khoảnh khắc, Mạnh Kỳ như đã trải qua vô vàn biến hóa thời không gian, xuyên qua các lớp rào cản đại đạo, đến một nơi hoàn toàn khác biệt với Chân Thực Giới.”"
+    },
+    "32": {
+      "issue": "Câu dài, nhiều lỗi: “Tứ vi một mảnh u ám” nên là “Tứ vi một mảnh u ám”; “u ám phân chia phương hướng” không tự nhiên; “từng đạo khí tức kinh khủng tuyệt luân lại như tiên thiên sinh ra ẩn nấp” vô nghĩa; “hai đạo ánh mắt” sai; “hắn thật sự tưởng mình đã đặt chân vào Hỗn Độn thuần túy” lặp từ.",
+      "suggestion": "Sửa thành: “Tứ vi u ám, gần như không cảm nhận được thời gian trôi qua, giống Hỗn Độn hơn cả tầng trên cùng của Tiên Giới. Nếu không phải vì Mạnh Kỳ chưa bị tiêu giải, anh vẫn có thể cảm nhận được u ám chia cắt các hướng. Ở sâu thẳm ẩn hiện những khí độc hại, cùng hai ánh mắt lạnh lẽo, thù địch đang âm thầm dõi theo. Anh thật sự nghĩ mình đã bước vào Hỗn Độn thuần túy.”"
+    },
+    "33": {
+      "issue": "Câu “vô thời gian” lặp lại “vô” không cần; “điều” không rõ nghĩa; một số từ dịch chưa mượt: “điều” → “điều này”.",
+      "suggestion": "Sửa thành: “‘Vạn vật kết thúc, chuyển thành Hỗn Độn, ươm mầm sinh khí…’ Lúc này, bên tai Mạnh Kỳ vang lên giọng của Cố Tiểu Tang: ‘Đông Hoàng đã trải qua kiếp số, có chuyện phục sinh nhưng lại bị trấn áp nhiều năm. Chư Thiên Vạn Giới trong thân tan vỡ, chuyển thành trạng thái gần như Hỗn Độn để ẩn nấp, ươm mầm sinh khí, duy trì linh tính – đó là điều hiển nhiên.’”"
+    },
+    "35": {
+      "issue": "Câu “Người khác thì khó nói, nhưng phu quân ngươi ở đây, chuyện này còn đơn giản?” cấu trúc không mượt; “Mở lại thiên địa là được!” thiếu dấu câu.",
+      "suggestion": "Sửa thành: “Người khác khó nói, nhưng phu quân ngươi ở đây, chuyện này còn đơn giản sao?” Cố Tiểu Tang cười khẽ: “Mở lại thiên địa là được!”"
+    },
+    "36": {
+      "issue": "Nội dung quảng cáo không liên quan, nhiều lỗi chính tả và dịch: “Mưa hồng bao rồi!” → “Mưa bao lì xì!”; “cướp” nên là “cướp”; “đồng xu” → “đồng tiền”; “đăng ký chương của ta” → “đăng ký chương của tôi”.",
+      "suggestion": "Xóa bỏ đoạn quảng cáo hoặc sửa thành: “Mưa bao lì xì! Bắt đầu từ 12 giờ trưa, mỗi giờ một vòng, một đợt lớn 515 bao lì xì. Các ngươi hãy tham gia, nhận đồng tiền để tiếp tục đăng ký chương của tôi!”"
+    }
+  }
+}

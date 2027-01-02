@@ -1,0 +1,41 @@
+{
+  "id": 1279,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi dịch tên riêng: 'Ngao Tần' bị dịch nhầm thành 'Áo Tần' ở các câu sau, nhưng câu 3 giữ đúng 'Ngao Tần'. Cần thống nhất 'Ngao Tần'.",
+      "suggestion": "Đổi Áo Tần thành Ngao Tần cho đồng bộ với câu 3."
+    },
+    "23": {
+      "issue": "Dịch chưa thoát nghĩa và lủng củng cụm 'dắt dỗ yêu quái sa ngã; chí ít khi ý chí chưa kiên cường, liền đắm chìm, cắt tay dậm chân'.",
+      "suggestion": "Sửa thành: 'đầy rẫy những thứ khiến yêu quái sa ngã, ý chí hơi không kiên định là lập tức chìm đắm, chặt tay cụt chân...'"
+    },
+    "32": {
+      "issue": "Dịch nhầm lẫn tên nhân vật 'Áo Tần' và cấu trúc câu lủng củng.",
+      "suggestion": "Sửa thành: 'Dù việc cùng xem cái gọi là video với tiểu yêu bình thường như Hà Mộ khiến Ngao Tần và Cổ Việt không mấy dễ chịu, nhưng sự thần kỳ của Vạn Giới Thông Thức Phủ chưa từng thấy lại khiến họ tò mò đầy rẫy...'"
+    },
+    "40": {
+      "issue": "Câu văn lủng củng, lặp từ 'chính là chính mình', đậm chất dịch máy.",
+      "suggestion": "Người đang bố trí các loại sự vụ chính là hắn!"
+    },
+    "41": {
+      "issue": "Cụm 'khi cùng những người bạn quen biết trong giang hồ du lịch' dịch thô, lậm cấu trúc Hán.",
+      "suggestion": "Vài năm trước, khi hắn cùng những đạo hữu quen biết trong lúc bôn ba giang hồ có được một tấm bản đồ phế tích tàn khuyết..."
+    },
+    "43": {
+      "issue": "Lặp cụm từ 'đệ tử' (Thân là đệ tử... đệ tử của Chư Quả Chi Nhân).",
+      "suggestion": "Thân là đương kim chưởng giáo Ngọc Hư Cung, đệ tử của Chư Quả Chi Nhân, danh tính của hắn đã sớm được các phương thế lực ghi nhớ..."
+    },
+    "45": {
+      "issue": "Dịch '何暮' thành 'Hạc Mộ' là sai âm Hán Việt.",
+      "suggestion": "Hà Mộ"
+    },
+    "49": {
+      "issue": "Dịch '离仙剑的剑柄' thành 'chuôi kiếm của Ly Tiên Kiếm' bị lặp từ kiếm.",
+      "suggestion": "Hà Mộ thu liễm mọi cảm xúc và tạp niệm, bàn tay phải nắm chặt lấy chuôi Ly Tiên Kiếm với lực vừa phải."
+    }
+  }
+}

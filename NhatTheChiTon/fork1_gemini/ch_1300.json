@@ -1,0 +1,81 @@
+{
+  "id": 1300,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "2": {
+      "issue": "“linh nhục” không phải từ phù hợp để chỉ “linh thể” sau khi tách rời; gây hiểu lầm.",
+      "suggestion": "Thay “linh nhục” bằng “linh thể”."
+    },
+    "7": {
+      "issue": "Dịch “玉柱” thành “cây ngọc trụ” không chính xác; “柱” là trụ, không phải cây.",
+      "suggestion": "Sử dụng “ngọc trụ” thay cho “cây ngọc trụ”."
+    },
+    "12": {
+      "issue": "“cảm khái” sai; từ đúng là “cảm kích”.",
+      "suggestion": "Thay “cảm khái” bằng “cảm kích”."
+    },
+    "13": {
+      "issue": "“cây ngọc trụ” lặp lại “cây” không cần thiết; gây cấu trúc cứng.",
+      "suggestion": "Viết “ngọc trụ”."
+    },
+    "14": {
+      "issue": "“Cửu U” không phải cách dịch chuẩn của “九幽”; nên là “Cửu Dương” hoặc “Cửu Dương”.",
+      "suggestion": "Thay “Cửu U” bằng “Cửu Dương”."
+    },
+    "16": {
+      "issue": "“tâm huyết” không phản ánh thành ngữ “心血来潮”; dịch literal gây sai nghĩa.",
+      "suggestion": "Dùng “bất chợt” hoặc “đột nhiên” để dịch “心血来潮”."
+    },
+    "17": {
+      "issue": "“ngưng trọng” sai chính tả; đúng là “nghiêm trọng”.",
+      "suggestion": "Thay “ngưng trọng” bằng “nghiêm trọng”."
+    },
+    "18": {
+      "issue": "Dùng đại từ “Ta” thay cho “Tôi” không đồng nhất với ngữ cảnh lịch sự.",
+      "suggestion": "Thay “Ta” bằng “Tôi”."
+    },
+    "21": {
+      "issue": "“thuận miệng hỏi” không đúng ngữ pháp; nên là “tự nhiên hỏi”.",
+      "suggestion": "Thay “thuận miệng hỏi” bằng “tự nhiên hỏi”."
+    },
+    "22": {
+      "issue": "“đại thần thông giả” dịch không mượt; có thể dùng “đại pháp sư”.",
+      "suggestion": "Thay “đại thần thông giả” bằng “đại pháp sư”."
+    },
+    "23": {
+      "issue": "“phật môn” không khớp ngữ cảnh; nên là “pháp môn”.",
+      "suggestion": "Thay “phật môn” bằng “pháp môn”."
+    },
+    "24": {
+      "issue": "“đồng liêu” sai; đúng là “đồng môn”.",
+      "suggestion": "Thay “đồng liêu” bằng “đồng môn”."
+    },
+    "31": {
+      "issue": "“dư ba” là lỗi chính tả; đúng là “dư chấn”.",
+      "suggestion": "Thay “dư ba” bằng “dư chấn”."
+    },
+    "32": {
+      "issue": "“Bay lượn lên trên” không phù hợp với ngữ cảnh di chuyển xuống; gây mâu thuẫn.",
+      "suggestion": "Thay bằng “Lên trên,” hoặc “Bước lên,” tùy ngữ cảnh."
+    },
+    "33": {
+      "issue": "“phương giới vực” không chuẩn; nên là “phạm vi” hoặc “khu vực”.",
+      "suggestion": "Thay “phương giới vực” bằng “phạm vi”."
+    },
+    "35": {
+      "issue": "“cánh long” sai; đúng là “chân long”.; “cơ đã đứt” không tự nhiên; nên là “sinh mệnh đã tắt”.",
+      "suggestion": "Thay “cơ đã đứt” bằng “sinh mệnh đã tắt”."
+    },
+    "36": {
+      "issue": "Câu quá dài, cấu trúc cứng, nhiều từ ngữ không cần thiết như “được…tự thân và hóa hình”.",
+      "suggestion": "Rút gọn: “Sáu Thiên Tổ Long, rồng chân thực đầu tiên của thời đại, sinh ra từ tán huyết tầng sáu của tiên giới, tự có ý chí, muốn tranh ngôi Thiên Đế nhưng bị Thiên Đế, Thần Sấm và chúng ta bắt giữ.”"
+    },
+    "39": {
+      "issue": "“đạp lên thời gian” không hợp ngữ pháp; nên là “đạp lên thời gian, đè nén một đời”.",
+      "suggestion": "Thay “đạp lên thời gian, đè nén một đời” bằng “đạp lên thời gian, đè nén một đời người”."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 1316,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "VI line 46: “bạch viên” is a mistranslation of 白猿 (white ape). It should be “bạch khỉ”. “nhục thể” is incorrect; the proper term is “thể xác”.",
+      "suggestion": "Thân xác Viên Hồng bị chia làm hai mảnh, nhưng hào quang bốc lên, hoa sen nở rồi khép lại, lại là một con bạch khỉ hoàn hảo vô thương, thể xác quả thực gần như bất diệt!"
+    },
+    "1": {
+      "issue": "VI line 47: “lực đạo như đá” is wrong; the phrase should be “lực như đá”.",
+      "suggestion": "Hắn nắm lấy cơ hội, sắt côn hoành quét, thế nhưng chạm vào hư vô, lực như đá chìm xuống biển."
+    },
+    "2": {
+      "issue": "VI line 48: Several mistranslations – “đám khánh vân” (should be “đám khánh vân” is acceptable but “庆云” is better rendered as “đám khánh vân”), “đạo u quang” is nonsensical, and the overall phrasing is awkward.",
+      "suggestion": "Trong tầm mắt, hắn nhìn thấy trên đỉnh đầu Mạnh Kỳ bao phủ một đám khánh vân giống như hỗn độn chân chính, ánh sáng幽光 buông xuống như bức màn nước trước hiên, công kích của hắn chỉ có thể tạo ra vài gợn sóng lăn tăn."
+    },
+    "3": {
+      "issue": "Lỗi gõ sai chính tả tên bảo bối: Trừ Tiên Kiếm Trận.; VI line 49: “Sư Mạnh” is incorrect; the character’s name is Tô Mạnh (苏孟). Also “mở hết sức mạnh” is awkward.",
+      "suggestion": "Tô Mạnh như vậy so với Tô Mạnh trước kia mở hết sức, thật như hai người!"
+    },
+    "4": {
+      "issue": "Cụm từ 'để lộ kẻ thù bằng yếu' tối nghĩa, lậm convert.; VI line 50: “cầm cự ngang ngửa” is incorrect; should be “cầm cự ngang bằng”. “năm thành thần thông” misinterprets 五成的神通; should be “năm phần thần thông”.",
+      "suggestion": "Mà trước đó, Tô Mạnh khiến hắn phải dốc hết sức lực mới có thể cầm cự ngang bằng, dường như chỉ phát huy được năm phần thần thông?"
+    },
+    "5": {
+      "issue": "VI line 52: Multiple errors – “bạch mao” should be “bạch khỉ”; the phrase “cấm pháp” is fine but the surrounding wording is confusing; “bốn đạo kiếm quang của Trừ Tuyệt Hãm Lỗ” is a garbled translation of the original.",
+      "suggestion": "Đúng lúc này, trong lòng hắn động, cảm ứng được bên cạnh Kim Ngao Đảo có biến hóa. Chỉ thấy một tôn kim thân Như Lai chỉ trời chạm đất, duy ngã độc tôn, dùng năng lực chỉ thẳng bản tâm khiến tất cả phân thân của hắn đều trở lại hình thái bạch khỉ, khiến cấm pháp xuất hiện lỗ hổng rõ ràng, bốn đạo kiếm quang của Trừ Tuyệt rơi xuống, hoàn toàn quấy trộn thành một đống nhão nát."
+    },
+    "6": {
+      "issue": "VI line 53: “vung ra một côn” does not match the original “劈出了一棒” (swing out a staff).",
+      "suggestion": "\"Không phải đơn đối đơn sao?\" Viên Hồng gầm lên, đánh ra một gậy."
+    },
+    "7": {
+      "issue": "VI line 54: “hóa thân của mỗ” is a mistranslation of “某的化身”; should be “hóa thân của ai đó”. The phrase “công kích chỗ tất yếu phải cứu” is awkward.",
+      "suggestion": "\"Đó là hóa thân của người nào đó, đang thực hiện việc công kích nơi tất yếu phải cứu.\" Mạnh Kỳ đáp nhẹ nhàng, tay phải vươn ra, trực tiếp chặn lại côn hắc của Viên Hồng."
+    },
+    "8": {
+      "issue": "VI line 56: “Cho ta dậy!” is unnatural; the original “给我起！” means “Stand up for me!”",
+      "suggestion": "\"Cho ta đứng lên!\""
+    },
+    "9": {
+      "issue": "VI line 58: The poetic line “lực bạt sơn hề khí cái thế!” is a poor translation of “力拔山兮气盖世”.",
+      "suggestion": "Hào quang lấp lánh, lực bạt sơn, khí bao thế!"
+    },
+    "10": {
+      "issue": "VI line 59: The postscript contains many nonsensical translations – “khởi điểm tệ”, “phiếu thưởng miễn phí và khởi điểm tệ” are incorrect and unclear.",
+      "suggestion": "Mục tiêu của ta từ đầu đến cuối luôn là Kim Ngao Đảo chứ không phải Viên Hồng! PS: Các bạn đọc đang theo dõi chương mới, còn phiếu thưởng miễn phí và điểm khởi đầu còn không? Bảng xếp hạng 515 đang đếm ngược, mình muốn xin thêm phiếu, mong các bạn hỗ trợ cuối cùng!"
+    },
+    "15": {
+      "issue": "Từ '冇' là tiếng Quảng Đông lọt vào văn bản tiếng Việt.",
+      "suggestion": "nghe vậy liền ha hả cười"
+    },
+    "20": {
+      "issue": "Thiếu giới từ khiến câu bị cụt và tối nghĩa.",
+      "suggestion": "nhưng lại bị dòng xoáy hỗn loạn thời không vô thanh vô tức nuốt chửng"
+    },
+    "30": {
+      "issue": "Dịch sai tên loài chim '大鹏鸟' (Đại Bằng Điểu).",
+      "suggestion": "Kim Sí Đại Bằng"
+    },
+    "31": {
+      "issue": "Dùng từ 'loại' không mượt bằng 'giống' hoặc 'loài'.",
+      "suggestion": "nhưng lại khắc chế loài long xà"
+    },
+    "33": {
+      "issue": "Dịch sai '金翅大鹏鸟' thành 'Kim Sứ Đại Bằng' và lỗi diễn đạt 'ánh sáng bóng tối'.",
+      "suggestion": "Kim Sí Đại Bằng do Viên Hồng biến hóa... Phía sau nó quang ảnh lấp lánh"
+    }
+  }
+}

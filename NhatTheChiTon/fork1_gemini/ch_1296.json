@@ -1,0 +1,57 @@
+{
+  "id": 1296,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "8": {
+      "issue": "Dùng sai đại từ xưng hô trong câu thoại ('Ngài Tô', 'Đàn Vượt')",
+      "suggestion": "“Nam Vô A Di Đà Phật, Tô thí chủ có duyên với phái Phật môn của ta, ta nên độ hóa hắn, xin Đàn Việt chớ nên nhúng tay.”"
+    },
+    "12": {
+      "issue": "Lỗi dịch nghĩa và đại từ xưng hô ('cơn thảm', 'hoa giải', 'mở mắt', 'khổ biển')",
+      "suggestion": "“Tô thí chủ là một trong những kẻ ứng kiếp, lần này nếu không thể độ hóa hắn, chưa chắc còn cơ hội lần sau. Chẳng lẽ Đàn Việt muốn trơ mắt nhìn hắn siêu thoát khổ hải, đăng lâm Bỉ Ngạn, trở thành một vị Nguyên Thủy Thiên Tonz khác? Đến lúc đó, con đường Vô Cực Hỗn Độn của hắn đại thành, dẫu Thiên Đế thật sự có cơ hội sống lại quy lai, e rằng cũng khó lòng tranh giành với hắn.”"
+    },
+    "16": {
+      "issue": "Lỗi dịch nghĩa 'không chết thủng thẳng' (không chết triệt để / chết không thấu)",
+      "suggestion": "“Thiên Đình rơi xuống, Tiên Giới hủy diệt, mà kỷ nguyên chưa tàn, trừ phi Thiên Đế chết chưa triệt để, ta thật sự không nghĩ ra lý do thứ hai..."
+    },
+    "17": {
+      "issue": "Lỗi dịch tên riêng/địa danh 'Lộng Đài' và sai hán việt 'vùng cổ vũ sao'",
+      "suggestion": "...cho đến khi Nhân Hoàng Long Đài đúc kiếm xong mới lần lượt quay về, cuối cùng giúp ngài ấy nhảy ra khỏi bàn cờ, chứng đạo Bỉ Ngạn, trong này lẽ nào không có uẩn khúc gì sao?”"
+    },
+    "19": {
+      "issue": "Lỗi dịch nghĩa 'lên cửa' (tìm đến tận cửa)",
+      "suggestion": "...nếu Thiên Đế thật sự có hậu thủ trên người bọn ta, e rằng các đại nhân vật đã sớm tìm đến tận cửa, khống chế chúng ta trong lòng bàn tay rồi..."
+    },
+    "25": {
+      "issue": "Lỗi dịch 'thước cầm trục ngọc' (ngọc sắc càn khôn xích)",
+      "suggestion": "...một tay nâng tháp vàng lanh lợi, một tay xách càn khôn xích sắc ngọc, cười ha hả nói:"
+    },
+    "43": {
+      "issue": "Cụm 'tự thân pháp' dịch thành 'thân pháp của mình' không chuẩn nghĩa của võ hiệp (pháp thể/đạo thân là thể xác/thân thể đạo hạnh). 'Xé xác' quá thô tục và lệch nghĩa so với 'nhiên nhân tể cát' (mặc người xâu xé/chém giết).",
+      "suggestion": "chỉ cảm thấy con đường ảo mộng đã bị bụi trần vấy bẩn, pháp thể đạo thân của bản thân dần hóa thành phàm tục, dường như chẳng mấy chốc, mình sẽ trở thành một kẻ phàm nhân, mặc người xâu xé."
+    },
+    "44": {
+      "issue": "Cấu trúc 'Đây chính là kinh khủng của...' lậm cấu trúc Trung Quốc.",
+      "suggestion": "Đây chính là sự đáng sợ của đạo nhân quả khi chỉ còn cách quả vị hư ảo một bước sao?"
+    },
+    "50": {
+      "issue": "Lỗi dịch cú pháp ngược: 'Vừa dứt lời của Mạnh Kỳ' (Vừa rồi 'Mạnh Kỳ thoại âm cương lạc').",
+      "suggestion": "Mạnh Kỳ vừa dứt lời, kim thân của Nhiên Đăng Cổ Phật đã thêm vài chỗ loang lổ..."
+    },
+    "53": {
+      "issue": "Cụm 'thân pháp kim cương da' sai hoàn toàn nghĩa (nguyên tác: 道体金身皮肤 - da thịt đạo thể kim thân). 'Khổ hình' không hợp cảnh.",
+      "suggestion": "Mỗi người tiên ý tiêu tan, da thịt đạo thể kim thân dần mất đi ánh sáng, Mạnh Kỳ và Nhiên Đăng Cổ Phật rơi vào cuộc kéo co trên con đường nhân quả, tuy hạ phong nhưng hoàn toàn không hiện vẻ chật vật."
+    },
+    "71": {
+      "issue": "Dịch nhầm tên phái/thân thể: 'cơ thể đạo môn quá khứ' trong văn tiên hiệp nên giữ đúng thuật ngữ.",
+      "suggestion": "Lần đầu tiên sắc mặt Nhiên Đăng Cổ Phật xuất hiện sự thay đổi, Bắc Đẩu xa giá áp sát trước mắt, không có cơ hội suy tính do dự, ngài nghĩ ngợi cũng không nghĩ liền từ bỏ Mạnh Kỳ, cùng 'Quá khứ đạo môn thân' độn đi theo hướng ngược lại, Luân Hồi Ấn cũng chui vào hư vô, biến mất không tăm tích."
+    },
+    "74": {
+      "issue": "Lọt chữ phồn thể '著' trong từ 'tuần du'.",
+      "suggestion": "Đây là giả sao? Mạnh Kỳ kinh ngạc nhìn cỗ 'Bắc Đẩu Loan Xa' cô độc tuần du trong hư vô kia, nhìn bóng dáng ngang dọc một đời nọ."
+    }
+  }
+}

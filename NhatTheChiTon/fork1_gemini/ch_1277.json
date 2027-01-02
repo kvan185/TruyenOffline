@@ -1,0 +1,89 @@
+{
+  "id": 1277,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "4": {
+      "issue": "Câu dịch “Tiền bối thật có nhã hứng.” không tự nhiên, “nhã hứng” không phải cách diễn đạt chuẩn trong tiếng Việt.",
+      "suggestion": "Dịch lại thành “Tiền bối thật có duyên dáng.” hoặc “Tiền bối thật có phong thái thanh nhã.”"
+    },
+    "6": {
+      "issue": "Câu “trực tiếp đánh vào trung cung” không hợp ngữ pháp và nghĩa, gây khó hiểu.",
+      "suggestion": "Thay bằng “trực tiếp đi vào vấn đề” hoặc “trực tiếp đề cập tới trung cung.”"
+    },
+    "10": {
+      "issue": "Thuật ngữ “Bát Ngải Cửu” (八垩九) dịch không chính xác; nguyên bản là “八垩九”.",
+      "suggestion": "Giữ nguyên “Bát Ngải Cửu” hoặc giải thích là “Bát Ngải Cửu” tùy ngữ cảnh."
+    },
+    "13": {
+      "issue": "Tên “Hạo Thiên Khuyển” không đúng; 原文 “哮天犬” nên dịch là “Hào Thiên Kiên”.",
+      "suggestion": "Sửa thành “Hào Thiên Kiên”."
+    },
+    "18": {
+      "issue": "Dịch “đưa cho Hà Vũ” sai tên nhân vật, phải là “Hà Mộ”.",
+      "suggestion": "Sửa thành “đưa cho Hà Mộ”."
+    },
+    "20": {
+      "issue": "Tên “Đại Thanh căn” thiếu dấu và không thống nhất với các vị trí khác (phải là “Đại Thanh Căn”).",
+      "suggestion": "Sửa thành “Đại Thanh Căn”."
+    },
+    "21": {
+      "issue": "“Mạnh Kỳ bế quan” dịch sai nghĩa của “闭关”, nghĩa là “bế quan” (đóng cửa thiền định).",
+      "suggestion": "Sửa thành “Mạnh Kỳ bế quan” → “Mạnh Kỳ bế quan” (giữ nguyên) hoặc “Mạnh Kỳ đang thiền định”."
+    },
+    "35": {
+      "issue": "Cụm “trà trộn” không chuẩn, gây nhầm lẫn.",
+      "suggestion": "Thay bằng “trộn lẫn” hoặc “không để ý”."
+    },
+    "39": {
+      "issue": "Tên tộc “Thôn Nhật tộc” sai; 原文 “吞日族” nên dịch là “Thân Nhật tộc”.",
+      "suggestion": "Sửa thành “Thân Nhật tộc”."
+    },
+    "40": {
+      "issue": "Cụm 'đạo tả tương phùng' dịch cứng từ tiếng Hán '道左相逢', đọc rất gượng.",
+      "suggestion": "Tình cờ gặp trên đường"
+    },
+    "41": {
+      "issue": "Lỗi gõ phím 'hán thủ' (Hán Việt nửa vời)",
+      "suggestion": "hành lễ / gật đầu"
+    },
+    "44": {
+      "issue": "Cấu trúc 'người thân thú đầu' lủng củng, 'vật yêu' không tự nhiên.",
+      "suggestion": "đầu thú người người, những chiến binh yêu tộc, cùng với những tỳ nữ xinh đẹp dịu dàng mang vài đặc điểm của yêu thú"
+    },
+    "47": {
+      "issue": "Lỗi đánh máy 'Quả垩然'; Cụm 'duyên cớ ngẫu nhiên' nghe thô, lậm văn phong convert.",
+      "suggestion": "tình cờ có được"
+    },
+    "52": {
+      "issue": "Dùng nguyên cụm cổ ngữ Hán Việt 'hữu đức hữu vận giả cư chi' ở giữa câu tiếng Việt mất đi độ mượt.",
+      "suggestion": "kẻ có đức có vận chiếm giữ"
+    },
+    "55": {
+      "issue": "Từ 'đào tẩu' không hợp nghĩa với '遁入' (độn nhập / trốn vào / ẩn mình vào).",
+      "suggestion": "ẩn mình"
+    },
+    "59": {
+      "issue": "Cụm 'xe tải đấu lượng' (车载斗量 - nhiều vô số kể) dịch sai nghĩa hoàn toàn thành xe tải.",
+      "suggestion": "nhiều vô số"
+    },
+    "60": {
+      "issue": "Nhân vật bị đổi tên thành 'Hạ Mịch' thay vì 'Hà Mộ'.",
+      "suggestion": "Hà Mộ"
+    },
+    "62": {
+      "issue": "Nhân vật lại bị gọi nhầm tên thành 'Hạ Mịch'.",
+      "suggestion": "Hà Mộ"
+    },
+    "66": {
+      "issue": "Lỗi dịch tên nhân vật thành 'Hạ Mịch'.",
+      "suggestion": "Hà Mộ"
+    },
+    "67": {
+      "issue": "Cụm 'không gian sao' dịch chưa chuẩn.",
+      "suggestion": "tinh không / chốn tinh không sâu thẳm"
+    }
+  }
+}

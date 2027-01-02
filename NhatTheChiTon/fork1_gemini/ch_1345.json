@@ -1,0 +1,85 @@
+{
+  "id": 1345,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "8": {
+      "issue": "Dịch nhầm tên riêng 'Mạnh Kỳ' (孟奇) trong khi nguyên tác là '弥勒' (Di Lặc).",
+      "suggestion": "Di Lặc tự nhận ra vị hoàng thượng đã dọc suốt thời kỳ đầu cổ..."
+    },
+    "22": {
+      "issue": "Dịch thô và cứng cụm từ '近古给不仁楼楼主种下心魔的孟奇烙印' thành 'thời cổ xưa Đầu Nhân Lâu chủ tịch gieo hạt ác tâm của Mạnh Kỳ'.",
+      "suggestion": "dấu ấn Mạnh Kỳ từng gieo tâm魔 cho Bất Nhân Lâu lâu chủ ở cận cổ..."
+    },
+    "23": {
+      "issue": "Đoạn văn liệt kê quá dài bị dịch lủng củng, lạm dụng từ Hán Việt như 'phồn phồn phi xuất', 'huyết lệ ban ban', 'tuệ khí', 'khai triển'.",
+      "suggestion": "Cửu U bên trong, những 'quá khứ' mà Mạnh Kỳ chuyển dời vào trong lần lượt bay ra: có hắn ngẩng trời gào thét, máu lệ đầm đìa; có hắn tôi luyện tâm tính, tái hiện uy thế thuở ban đầu, dũng mãnh xông vào tầng cao nhất của Cửu Trọng Thiên; có hắn luyện hóa một phần sinh tử nguyên điểm; có hắn tự chứng Truyền Thuyết; có hắn không hỏi tiền trần, không cầu lai thế, chém đứt vướng bận; có hắn tung hoành một thời nhưng cuối cùng lại ôm thi thể Cố Tiểu Tang đau đớn gào thét; có hắn từng nâng chén rượu say giữa ba ngàn khách; có hắn nhìn bóng lưng Giang Chỉ Vi dần chìm vào rừng hoa rực rỡ; có hắn áo gấm ngựa ô, khoái ý ân cừu; có hắn bước qua hoàng sa cuồn cuộn, rưng rưng tạ ơn sư phụ; có hắn trải qua đủ loại tôi luyện trong luân hồi; có hắn ở trong Thiếu Lâm Tự tương đối khô khan nhưng cũng vô cùng đơn thuần; có cả những ký ức ở Trái Đất. Những thân ảnh này bay vào trường hà, nối thành một đường thẳng, kéo dài đến tận các vạn giới vũ trụ!"
+    },
+    "25": {
+      "issue": "Dịch sai nghĩa từ '戊己杏黄旗' thành 'Ngũ Kỷ Hạnh Hoàng Kỳ' (đáng lẽ là Mậu Kỷ Hạnh Hoàng Kỳ) và câu văn bị cứng nghĩa.",
+      "suggestion": "Ánh trăng vằng vặc lay động thanh quang, ngón tay trắng ngọc thon thả tựa tiếng gọi của mẹ, tiếng gọi từ quê nhà, mang theo u ám tựa điểm tựa thiên địa điểm lên Mậu Kỷ Hạnh Hoàng Kỳ!"
+    },
+    "26": {
+      "issue": "Lỗi Hán Việt thô và chính tả tên bảo vật.",
+      "suggestion": "Vô lượng hào quang vỡ vụn, ức vạn hoa sen vàng tàn lụi, bảo vật phòng ngự của Ngọc Hư này suýt chút nữa bị đánh vỡ chỉ trong một kích."
+    },
+    "27": {
+      "issue": "Dịch lậu và lậm văn bản gốc Trung Quốc ('Do như thị, nó cũng đa năng tái đản nhất kích!').",
+      "suggestion": "Dù vậy, nó cũng chỉ có thể đỡ thêm một đòn nữa là cùng!"
+    },
+    "28": {
+      "issue": "Dịch nhầm '赤光一闪' (xích quang lóe lên) thành 'nhất thoăn', văn phong lủng củng.",
+      "suggestion": "Trên cao hồng quang lóe lên, lại có một ngọn cờ rơi xuống, sắc đỏ rực rỡ như ngọn lửa, nhưng khi trải ra theo gió thì kim, mộc, thủy, hỏa, thổ đều đủ cả, ánh sáng ngũ hành lưu chuyển, tựa như tượng trưng của vật chất, nền tảng của hiện thế."
+    },
+    "31": {
+      "issue": "Dịch máy cứng nhắc các cụm từ 'hán động', 'đáo lai'.",
+      "suggestion": "Ánh trăng vằng vặc vẫn không hề gợn sóng, ngón tay thanh mảnh mà mạnh mẽ lại điểm ra, làm rung chuyển ngũ hành kỳ trân, mang đến sự chấn động và rạn nứt cho thiên địa."
+    },
+    "33": {
+      "issue": "Lỗi Hán Việt thô và dịch sai tên pháp bảo '戊己杏黄旗'.",
+      "suggestion": "Chỉ trong khoảnh khắc ngắn ngủi, Mạnh Kỳ còn chưa kịp bắt đầu ngược dòng quá khứ, Mậu Kỷ Hạnh Hoàng Kỳ và Ly Địa Diễm Hỏa Kỳ đã lung lay sắp đổ, chừng như sắp bị phá vỡ!"
+    },
+    "34": {
+      "issue": "Dịch sai từ '舍利' (xá lợi) thành 'sa lợi'.",
+      "suggestion": "Trong tay Di Lặc cũng xuất hiện thêm một lá cờ kim quang vạn đạo, bạch khí lơ lửng, xá lợi chìm nổi, mượn nhờ nó để chống lại dư ba của cuộc giao tranh cấp Bỉ Ngạn."
+    },
+    "36": {
+      "issue": "Câu văn dịch chưa mượt mà, cấu trúc lủng củng.",
+      "suggestion": "Có nên nhân cơ hội này xông thẳng vào Bỉ Ngạn không? Cơ hội của bản thân vẫn chưa đến, tâm huyết dâng trào như sóng dữ, một khi thất bại thì sẽ vạn kiếp bất phục, không còn khả năng làm lại từ đầu."
+    },
+    "38": {
+      "issue": "Lỗi gõ tiếng Việt '翻滚著' dịch thành 'cuộn bí mật quỷ dị', thiếu tự nhiên.",
+      "suggestion": "A Nan kết già phu tọa, đỉnh đầu cuồn cuộn Luân Hồi Ấn thần bí quỷ dị, thân thể Ngài tràn ngập cảm giác chân thực, hoàn toàn không có vẻ gì là hư ảnh."
+    },
+    "39": {
+      "issue": "Dịch sai chữ '悄然' (lặng lẽ/âm thầm) thành 'tiếu nhiên'.",
+      "suggestion": "Không biết từ lúc nào, Ngài đã âm thầm thoát khốn!"
+    },
+    "45": {
+      "issue": "“Oanh long!” không phản ánh đúng âm thanh của “轰隆！”.",
+      "suggestion": "Dùng “Rầm rầm!” hoặc “Kêu ầm ầm!” để truyền tải âm thanh mạnh mẽ."
+    },
+    "46": {
+      "issue": "“Ly Địa Diễm Hỏa Kỳ” và “Ngũ Kỷ Hạnh Hoàng Kỳ” là bản dịch không chính xác của “离地焰火旗” và “戊己杏黄旗”.",
+      "suggestion": "Nên dịch là “cờ lửa bay lên” và “cờ hổ phách vàng” (hoặc “cờ hổ phách màu vàng”) để phù hợp ngữ cảnh."
+    },
+    "50": {
+      "issue": "“song mục” là lỗi dịch; “双眸” nghĩa là “đôi mắt”.",
+      "suggestion": "Thay “song mục” bằng “đôi mắt”."
+    },
+    "51": {
+      "issue": "Cụm “tranh thủ thời gian chứng đạo Bỉ Ngạn cho phu quân, tranh thủ lấy được một tia sinh cơ” có từ ngữ lạ và không mạch lạc.",
+      "suggestion": "Có thể chỉnh thành “tranh thủ thời gian để chứng đạo Bỉ Ngạn cho phu quân, giành lấy một tia sinh khí”."
+    },
+    "58": {
+      "issue": "“sắc mặt tái nhợt” và “hai bên nhìn nhau qua \"sờ\" của Thiên Đạo quái vật” không chuẩn; từ “sờ” không phù hợp.",
+      "suggestion": "Sửa thành “sắc mặt nhợt tái” và “hai bên nhìn nhau qua ‘cánh tay’ của Thiên Đạo quái vật”."
+    },
+    "67": {
+      "issue": "“đánh thức từng cái ta của quá khứ” dùng từ “cái ta” không đúng; nên là “cái tôi”.",
+      "suggestion": "Thay thành “đánh thức từng cái tôi của quá khứ”."
+    }
+  }
+}

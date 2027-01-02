@@ -1,0 +1,85 @@
+{
+  "id": 1343,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "0": {
+      "issue": "[40] “Là không giấu được” dùng từ “là” thừa, câu không tự nhiên.",
+      "suggestion": "Xóa “Là”: “Không giấu được vị cao nhân sau lưng ngươi sao?”"
+    },
+    "1": {
+      "issue": "[41] “hả hê” là tiếng lóng, không phù hợp trong văn phong trang nghiêm.",
+      "suggestion": "Thay bằng “hả hê” → “hả hênh” hoặc bỏ cụm này."
+    },
+    "2": {
+      "issue": "[42] Cụm “độ của bản thân” không hợp ngữ pháp; “tuyệt tranh” không đúng nghĩa.",
+      "suggestion": "Sửa thành “độ của mình” và “dũng khí tuyệt tranh” → “dũng khí quyết liệt”."
+    },
+    "3": {
+      "issue": "[44] “đại năng, đại thần thông giả phía sau đều có nhân vật lớn của Bỉ Ngạn” câu rối, “cầu con đường vô thượng bỉ ngạn” thiếu dấu hoa.",
+      "suggestion": "Sửa thành “các đại năng, đại thần thông giả có nhân vật lớn ở Bỉ Ngạn đều biết tin Nguyên Hoàng xưa kia sắp rời Cửu U, nên cầu con đường vô thượng Bỉ Ngạn”."
+    },
+    "4": {
+      "issue": "[45] “Kỷ nguyên sắp tận, tận thế đã đến” mâu thuẫn về thời gian.",
+      "suggestion": "Sửa thành “Kỷ nguyên sắp tận, tận thế chưa đến”."
+    },
+    "5": {
+      "issue": "[47] “thu nạp quá vãng” sai từ, nên là “thu nạp quá khứ”.",
+      "suggestion": "Thay “quá vãng” → “quá khứ”."
+    },
+    "6": {
+      "issue": "[49] “thị phi đi!” không có nghĩa, gây rối cho câu.",
+      "suggestion": "Thay bằng “thì phi” → “thì phi” (nếu muốn nhấn mạnh) hoặc xóa cụm này."
+    },
+    "7": {
+      "issue": "[50] “đi lên bờ” dịch không chính xác của “登岸”, và “đi lên thiên” dịch không chuẩn của “一步登天”.",
+      "suggestion": "Sửa thành “đến bờ” và “một bước lên thiên”."
+    },
+    "8": {
+      "issue": "[51] Câu văn dài, nhiều chỗ dùng từ không chuẩn: “Bỉ Ngạn cản trở là khó khăn lớn nhất để thoát khỏi biển khổ”, “điểm sinh tử”, “thế”.",
+      "suggestion": "Chỉnh lại thành: “Bỉ Ngạn là rào cản lớn nhất để thoát khỏi biển khổ; người thường bỏ qua nguy hiểm khi lên Bỉ Ngạn không chỉ ở bên ngoài mà còn ở bên trong…”."
+    },
+    "9": {
+      "issue": "[55] “Báo cho lão mẫu” sai tên, phải là “Báo cho Vô Sinh Lão Mẫu”. “tiếng keng” sai âm, nên là “tiếng kẽng”. “sơn xuyên hà lưu” không đúng, nên là “sông núi hà lưu”.",
+      "suggestion": "Sửa thành: “Báo cho Vô Sinh Lão Mẫu, ta Ngọc Hư Cung từ xưa luôn che chở người nhà! … tiếng kẽng vang lên, rút ra Nhân Hoàng Kiếm, ánh vàng nhạt lấp lánh, vương đạo lan tỏa, sông núi hà lưu, nhật nguyệt tinh thần dường như tự thành chư thiên.”"
+    },
+    "10": {
+      "issue": "[56] Nhiều cụm từ không hợp nghĩa: “cô gái vàng vịt”, “sư thợ dọn dẹp”, “đàn du dương”.",
+      "suggestion": "Thay bằng: “cô gái áo vàng lần đầu gặp”, “sư thợ dọn dẹp trong Tẩy Kiếm Các”, “tiếng đàn du dương”."
+    },
+    "11": {
+      "issue": "[57] “viện thủ” sai từ, nên là “viện trợ”.",
+      "suggestion": "Thay “viện thủ” → “viện trợ”."
+    },
+    "12": {
+      "issue": "[59] “Viện quân” không đúng, nên là “Quân viện”.",
+      "suggestion": "Thay “Viện quân” → “Quân viện”."
+    },
+    "13": {
+      "issue": "[60] “bá đạo chi ý hình như thực chất!” câu cú lủng củng, không tự nhiên.",
+      "suggestion": "Sửa thành “bá đạo, ý chí hiện ra như thực thể!”"
+    },
+    "14": {
+      "issue": "[64] “Khúc mắt” không đúng, nên là “Mắt”. “lăn lóc” không chuẩn, nên là “rơi lóc”.",
+      "suggestion": "Sửa thành “Mắt Mạnh Kỳ rơi lóc những giọt lệ lấm tấm…”."
+    },
+    "15": {
+      "issue": "[65] “phá hủ trầm châu” là thành ngữ sai, nên là “phá hủ trầm châu” → “phá hủ trầm châu” (có nghĩa “phá hủ, trầm châu”).",
+      "suggestion": "Thay bằng “phá hủ, trầm châu”."
+    },
+    "16": {
+      "issue": "[66] “vòng minh nguyệt viên mãn vô tỳ” dùng từ “vòng” không cần, và “từ từ” mâu thuẫn với “đột ngột”.",
+      "suggestion": "Sửa thành “vầng minh nguyệt viên mãn vô tỳ đã từ từ mọc lên”."
+    },
+    "17": {
+      "issue": "[67] “Yêu phụ” dịch sai của 妖妇 (phụ ác), nên là “yêu phụ” (nếu là nam) hoặc “yêu phụ” (nữ) → “yêu phụ”. “bạo hống một tiếng” sai, nên là “bạo hùng một tiếng”.",
+      "suggestion": "Sửa thành “Yêu phụ, chờ chết đi!” và “bạo hùng một tiếng”."
+    },
+    "18": {
+      "issue": "[69] Dòng có dấu ngoặc mở “(” không đóng, gây lỗi định dạng.",
+      "suggestion": "Xóa dấu “(” thừa."
+    }
+  }
+}

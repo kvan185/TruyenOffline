@@ -1,0 +1,73 @@
+{
+  "id": 1359,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "“cất tiếng hỏi đầy nghi hoặc.” – “nghi hoặc” sai, phải là “nghi ngờ”.",
+      "suggestion": "cất tiếng hỏi đầy nghi ngờ."
+    },
+    "5": {
+      "issue": "“Đại ca Đàm nói rất có lý.” – “Đại ca” không phù hợp trong ngữ cảnh, nên dùng “Đàm”.",
+      "suggestion": "“Đàm nói rất có lý.”"
+    },
+    "6": {
+      "issue": "“trường môn đảo” – dịch không chuẩn, nên là “đảo Trường Môn”.",
+      "suggestion": "đảo Trường Môn"
+    },
+    "7": {
+      "issue": "“cơ duyên” → “cơ duyên” (có thể chấp nhận), nhưng “đại nhân vật” nên viết “đại nhân vật”.",
+      "suggestion": "đại nhân vật"
+    },
+    "9": {
+      "issue": "“không lộ vẻ gì” → “không lộ vẻ gì” ok, nhưng “tuyệt đối không được sinh ra tranh chấp” không tự nhiên, nên “không được gây tranh chấp”.",
+      "suggestion": "không được gây tranh chấp"
+    },
+    "11": {
+      "issue": "Câu “kẻo đêm sâu mộng dài, lại để cho người khác như Chân Võ chiếm tiện nghi.” cấu trúc lủng lẳng, “chiếm tiện nghi” không đúng nghĩa.",
+      "suggestion": "kẻo đêm sâu mộng dài, lại để cho người khác như Chân Võ được lợi."
+    },
+    "12": {
+      "issue": "“Truyền Tống Điện” nên là “Truyền Tống Đình” (đúng thuật ngữ).",
+      "suggestion": "Truyền Tống Đình"
+    },
+    "14": {
+      "issue": "“được nhận quyền lực thừa thãi của Chân Võ” – “thừa thãi” không phù hợp, nên “được nhận quyền lực của Chân Võ”.",
+      "suggestion": "được nhận quyền lực của Chân Võ"
+    },
+    "15": {
+      "issue": "“đăng lâm bờ kia” → “đăng lâm” đủ, “để cho mình chiếm tiện nghi” không tự nhiên.",
+      "suggestion": "đăng lâm bờ kia, cuối cùng lại tự lợi."
+    },
+    "16": {
+      "issue": "“truyền tống trận” → “truyền tống Địa” (hoặc “truyền tống Đình”) cho đúng ngữ cảnh.",
+      "suggestion": "truyền tống Đình"
+    },
+    "21": {
+      "issue": "Câu “trái tim đen kịt sinh ra bảy khiếu!” dùng từ “sinh ra” không phù hợp, gây lủng lẳng nghĩa.",
+      "suggestion": "Sửa thành “trái tim đen kịt có bảy khiếu!”"
+    },
+    "25": {
+      "issue": "Cụm “giả Bỉ Ngạn” không rõ nghĩa; “sự phát sinh ‘từ quá khứ’ một cách đột ngột!” lặp ý và không tự nhiên.",
+      "suggestion": "Xóa “giả” hoặc thay bằng “giả Bỉ Ngạn” thành “giả Bỉ Ngạn” nếu là danh từ riêng; rút gọn câu thành “...không thể phân biệt được ký ức này là mới phát sinh, là sự xuất hiện đột ngột từ quá khứ.”"
+    },
+    "27": {
+      "issue": "Có từ tiếng Anh “string” trong câu “tâm string của bất kỳ sinh linh nào”.",
+      "suggestion": "Thay bằng “tâm” hoặc “tâm hồn” cho phù hợp: “giọng nói tựa như có thể lay động tâm hồn của bất kỳ sinh linh nào.”"
+    },
+    "32": {
+      "issue": "Câu “đã không còn là tình cảnh của thời thượng cổ tận năm” không hợp ngữ pháp và nghĩa lủng lẳng; “chứng đạo Vô Thượng Ma Đạo” dùng từ không chuẩn; “Bỉ Ngạn đã quy vị” lặp “đã”.",
+      "suggestion": "Sửa thành: “Đến mức này, không còn là hoàn cảnh của thời cổ nữa; khi đó Nhân Hoàng và Yêu Thánh tranh phong, hắn còn có Ma Hoàng Trảo trong tay, sống trong khe hở để sinh tồn và phát triển, tìm cơ hội chứng đạo Vô Thượng. Giờ Bỉ Ngạn đã trở lại, đứng trên cao, không còn chỗ dựa, chỉ dựa vào Cửu U, nên không có hy vọng thoát khỏi khổ hải.”"
+    },
+    "34": {
+      "issue": "Cụm “muôn núi triều bái” không đúng, từ “triều bái” không tồn tại trong tiếng Việt.",
+      "suggestion": "Thay bằng “muôn núi trầm bái” hoặc “muôn núi trầm bái” tùy ngữ cảnh."
+    },
+    "37": {
+      "issue": "Cụm “các điện các” lặp từ không cần thiết; “thu địa thành tấc” có thể gây hiểu lầm nếu không giải thích.",
+      "suggestion": "Sửa thành “thu địa thành tấc, xuyên qua các điện, tiến đến trước Càn Khôn Cổ Chung…”"
+    }
+  }
+}

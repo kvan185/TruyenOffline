@@ -1,0 +1,61 @@
+{
+  "id": 1307,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "5": {
+      "issue": "Dùng từ 'hung hăng' không phù hợp với văn phong tiên hiệp cổ đại khi dịch từ '强横' (cường hoành/mạnh mẽ).",
+      "suggestion": "cường đại"
+    },
+    "6": {
+      "issue": "Cụm 'tỏ ra buông lỏng' (放水) trong bối cảnh tu tiên thường dịch là 'nương tay' hoặc 'làm nước đôi/chơi trò mèo', 'buông lỏng' nghe lủng củng.",
+      "suggestion": "luôn có ý nương tay"
+    },
+    "11": {
+      "issue": "Lặp từ 'cổ xưa giả' (古老者) dịch thoát ý chưa mượt ở đoạn 'đuổi kịp những cổ xưa giả'.",
+      "suggestion": "đuổi kịp các Cổ Lão Giả"
+    },
+    "16": {
+      "issue": "Dịch nhầm '雷神' (Lôi Thần) thành 'Thần Sấm' ở đoạn này (trong khi các câu khác dịch là Lôi Thần).",
+      "suggestion": "Lôi Thần"
+    },
+    "21": {
+      "issue": "Dịch nhầm '雷神' thành 'Thần Sấm' và lặp từ 'đột ngột' trong câu.",
+      "suggestion": "từ tay Lôi Thần... việc Ma Chủ đăng lâm Bỉ Ngạn có phần đột ngột"
+    },
+    "22": {
+      "issue": "Lại xuất hiện tên 'Thần Sấm' thay vì 'Lôi Thần'.",
+      "suggestion": "Lôi Thần"
+    },
+    "30": {
+      "issue": "Dịch '窍穴' (khiếu huyệt/huyệt đạo) thành 'kinh mạch' là chưa chính xác.",
+      "suggestion": "toàn thân huyệt đạo tê liệt"
+    },
+    "43": {
+      "issue": "Câu tiếng Việt không mạch lạc, cấu trúc câu lộn xộn và dùng từ không phù hợp (\"Tiếng la hét lại dừng, mơ hồ có tiếng đau khổ truyền ra, qua hồi lâu mới gào lên yếu ớt\").",
+      "suggestion": "Tiếng la hét lại ngừng, rồi một tiếng đau khổ mơ hồ vang lên; sau một hồi lâu, người yếu ớt mới thở ra tiếng gào."
+    },
+    "45": {
+      "issue": "Nhiều lỗi ngữ pháp và từ ngữ không chính xác: \"Sắc mặt Vương Tư Viễn lộ ra vệt đỏ bệnh hoạn\" (cụm \"bệnh hoạn\" không chuẩn), \"phát giác\" (nên là \"phát hiện\"), \"đoạt xác\" (có thể dùng \"đánh chiếm thân thể\"), \"nhờ đó mà trở về\" (nghĩa không khớp với nguyên bản).",
+      "suggestion": "Khuôn mặt Vương Tư Viễn hiện lên một vệt đỏ bệnh hoạn: “Ngươi vì muốn thoát khỏi khổ hải, đã thử nghiên cứu những dấu vết còn sót lại của Bỉ Ngạn trên trời đất; không ngờ chạm phải Đông Hoàng Thái Nhất đã chết mà chưa thối rữa, suýt bị hắn chiếm thân để trở lại. Nếu không có Linh Bảo Thiên Tôn phát hiện và chém một kiếm từ xa, ngươi đã sớm trở thành Đông Hoàng Thái Nhất rồi.”"
+    },
+    "50": {
+      "issue": "Cụm \"Bắc Đẩu Đế Giá xé toạc hư không\" không tự nhiên; từ \"Giá\" không cần thiết và \"xé toạc\" nên viết là \"xé toạc\" (đúng nhưng cần ngữ cảnh).",
+      "suggestion": "Bắc Đẩu Đế xé toạc hư không, tiếp tục tiến về phía trước."
+    },
+    "54": {
+      "issue": "Câu có cấu trúc lủng củng, \"cây Đại Đạo chi trong tay áo\" không rõ nghĩa; \"trong tay áo\" nên là \"trong áo\".",
+      "suggestion": "Lời chưa kịp dứt, hắn bỗng nhận thấy cây Đại Đạo trong áo rung rinh, như cảm ứng được điều gì đó và cố gắng thoát ra."
+    },
+    "56": {
+      "issue": "Câu dài, ngữ pháp lộn xộn và dùng từ không chính xác: \"xé trời mà lên\", \"điên cuồng tràn về\".",
+      "suggestion": "Trong khoảnh khắc, từ sâu thẳm một luồng sáng thanh khiết bắn lên trời, dao động như sóng gợn, cuồn cuộn lan ra khắp hư vô, thắp sáng con đường."
+    },
+    "59": {
+      "issue": "Câu quá dài, một số danh từ không dịch đúng chuẩn: \"Thế Gian Tự Tại Vương Phật\" nên là \"Thế Gian Tự Tại Vương Phật\" (không lỗi nhưng cách viết lặp), \"cảm ứng được đạo thanh quang xuyên thủng thời không\" cú pháp không trôi chảy.",
+      "suggestion": "Ở những nơi khác của hư vô, Thế Gian Tự Tại Vương Phật, Đa Bảo Thiên Tôn, Tam Tiêu Nương Nương, Ngưu Ma Vương, Bằng Ma Vương và các vị đại thần thông như Nhiên Đăng Cổ Phật đều nghiêng đầu, cảm nhận được luồng sáng thanh khiết xuyên qua thời không."
+    }
+  }
+}

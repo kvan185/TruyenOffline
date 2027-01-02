@@ -1,0 +1,85 @@
+{
+  "id": 1264,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "“giáng lâm trước một tòa điện các trong cung thành” – từ “các” thừa, gây lỗi chính tả.",
+      "suggestion": "“giáng lâm trước một tòa điện trong cung thành”."
+    },
+    "4": {
+      "issue": "“Cao Lãn hiếm hoi mặc một bộ thường phục” – cách diễn “hiếm hoi” không tự nhiên.",
+      "suggestion": "“Cao Lãn hiếm có mặc một bộ thường phục”."
+    },
+    "5": {
+      "issue": "“giọng nói như từ ngoài trời vọng lại” – “ngoài trời” không hợp ngữ pháp, nên là “ngoài không”.",
+      "suggestion": "“giọng nói như từ ngoài không vọng lại”."
+    },
+    "6": {
+      "issue": "“Mắt cá của Mạnh Kỳ” – cụm “Mắt cá” không đúng nghĩa, gây nhầm lẫn.",
+      "suggestion": "“Mắt của Mạnh Kỳ”."
+    },
+    "12": {
+      "issue": "“có một nét sắc bén và thờ thẫn đang nấu nướng” – “nấu nướng” lạ, không phù hợp ngữ cảnh.",
+      "suggestion": "“có một nét sắc bén và thờ thẫn đang nở rộ”."
+    },
+    "15": {
+      "issue": "“Ý niệm của Mạnh Kỳ căng thẳng, càng thêm trang nghiêm” – “căng thẳng” không phù hợp với “trang nghiêm”.",
+      "suggestion": "“Ý niệm của Mạnh Kỳ dâng lên, càng thêm trang nghiêm”."
+    },
+    "20": {
+      "issue": "Dùng “trẫm” (đại từ tự xưng) quá nhiều, gây lặp và không cần thiết; một số cụm như “cửu ngũ” không rõ nghĩa.",
+      "suggestion": "Giảm việc lặp “trẫm”, thay bằng “ngài” hoặc “đại thượng”. Sửa “cửu ngũ” thành “cửu ngũ vị”."
+    },
+    "22": {
+      "issue": "Cũng dùng “trẫm” lặp lại; câu “trẫm không hiểu nàng thất vọng ở điểm nào” nên dùng “ngài”.",
+      "suggestion": "“Ngài không hiểu nàng thất vọng ở đâu”."
+    },
+    "25": {
+      "issue": "“cơ quan triển khai” dịch sai của “机关的展”.",
+      "suggestion": "“cơ cấu mở rộng”."
+    },
+    "26": {
+      "issue": "“song mục” là lỗi đánh máy, nghĩa muốn nói “sóng mắt”.",
+      "suggestion": "“sóng mắt”."
+    },
+    "30": {
+      "issue": "“đạo bào” không phải từ đúng, nên là “áo”.",
+      "suggestion": "“đạo áo” → “áo”."
+    },
+    "32": {
+      "issue": "“yêu chi đạo, ma chi đạo, thần chi đạo” cách diễn không chuẩn, gây hiểu lầm.",
+      "suggestion": "“đạo yêu, đạo ma, đạo thần”."
+    },
+    "33": {
+      "issue": "“dựng lên ánh sáng ẩn” dịch không mượt, nên dùng “giáng lên ánh sáng ẩn”.",
+      "suggestion": "“giáng lên ánh sáng ẩn”."
+    },
+    "36": {
+      "issue": "“Đa tạ sư thúc thành toàn.” câu dịch sai, không có nghĩa.",
+      "suggestion": "“Đa tạ sư thừa thành toàn.”"
+    },
+    "37": {
+      "issue": "“Đạo Đức sư thúc” không đúng, nên là “Đạo Đức sư thừa”.",
+      "suggestion": "“Đạo Đức sư thừa”."
+    },
+    "38": {
+      "issue": "“cổ thụ giới vực Phù Sang” cấu trúc lủng lẳng, không rõ nghĩa.",
+      "suggestion": "“cổ thụ giới Phù Sang”."
+    },
+    "52": {
+      "issue": "Bản dịch dùng 'bị đặt' là chưa chuẩn sát nghĩa của '无的放失' (vô đích phóng thỉ - có mục đích mới bắn tên, ngụ ý có sách mé, có căn cứ rõ ràng).",
+      "suggestion": "không phải là vô căn cứ"
+    },
+    "56": {
+      "issue": "Dịch nhầm '弥勒净土' (Di Lặc Tịnh Độ) thành 'Niết Bàn Tịnh Độ'.",
+      "suggestion": "Ngươi đến Di Lặc Tịnh Độ một chuyến"
+    },
+    "57": {
+      "issue": "Câu văn bị lủng củng ở đoạn cuối 'vị lãnh đạo hiện tại của một mạch Cổ Thiên Đình này' do dịch ngược cấu trúc.",
+      "suggestion": "giao lưu với Cửu Thiên Huyền Nữ - người chuyển thế trở về và đang lãnh đạo nhất mạch Cổ Thiên Đình thượng cổ này."
+    }
+  }
+}

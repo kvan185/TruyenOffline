@@ -1,0 +1,105 @@
+{
+  "id": 1311,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "2": {
+      "issue": "VI: “bạo phát” không phải từ đúng; nên là “bỗng phát”.",
+      "suggestion": "Sửa thành “bỗng phát”."
+    },
+    "3": {
+      "issue": "VI: “não hải ong ong” sai chính tả; phải là “não hải ồn ồn”.",
+      "suggestion": "Sửa thành “não hải ồn ồn”."
+    },
+    "4": {
+      "issue": "VI: “ho ra cả nội cảnh động thiên” cấu trúc cứng, “động thiên” chưa dịch đúng nghĩa của “洞天”.",
+      "suggestion": "Sửa thành “ho ra cả nội cảnh Động Thiên”."
+    },
+    "7": {
+      "issue": "VI: “Lưng lưng hơi cong” lặp từ “lưng”.",
+      "suggestion": "Sửa thành “Lưng hơi cong”."
+    },
+    "11": {
+      "issue": "VI: Dịch câu thành ngữ “君不闻不入虎穴焉得虎子？” sai, câu hiện tại không truyền tải nghĩa gốc.",
+      "suggestion": "Dịch lại: “Ai không dám vào hang hổ, sao có thể bắt được con hổ?”"
+    },
+    "13": {
+      "issue": "VI: “hà bất phóng thủ nhất bác?” câu dịch lủng lẳng, không rõ nghĩa.",
+      "suggestion": "Dịch lại: “Vậy tại sao không dám liều một lần?”"
+    },
+    "21": {
+      "issue": "VI: “giọng đầy cơ phong” không hợp ngữ pháp, từ “cơ phong” không tồn tại trong tiếng Việt.",
+      "suggestion": "Sửa thành “giọng đầy khéo léo” hoặc “giọng đầy âm điệu”."
+    },
+    "22": {
+      "issue": "VI: “cầu mong manh thiên quá hải” là cụm từ lộn xộn, không có nghĩa.",
+      "suggestion": "Sửa thành “cầu mong tránh thiên hải, lẩn tránh tử kiếp”."
+    },
+    "23": {
+      "issue": "VI: Câu “Còn những quả đào nhỏ hóa từ một phần đạo quả lại rơi vào tay mình?” thiếu chủ ngữ và dấu câu.",
+      "suggestion": "Sửa thành “Còn những quả đào nhỏ, do một phần đạo quả hóa ra, đã rơi vào tay mình?”."
+    },
+    "24": {
+      "issue": "VI: Dấu câu sau “Rất có khả năng.” thiếu dấu chấm và câu tiếp theo chưa nối mạch.",
+      "suggestion": "Thêm dấu chấm: “Rất có khả năng.” và nối câu tiếp theo: “Với cảnh giới và thân phận của Thanh Đế, cũng không thể khẳng định chắc chắn.”"
+    },
+    "34": {
+      "issue": "VI: Câu dịch “Không đúng, Thanh Đế không phải tính cách của ta, sao lại làm chuyện vô đích phóng thất?” ngữ pháp lủng lẳng, từ “vô đích phóng thất” không tồn tại.",
+      "suggestion": "Sửa thành “Không phải, Thanh Đế không có tính cách như tôi, sao lại làm việc vô cớ và bừa bãi?”"
+    },
+    "38": {
+      "issue": "VI: “tướng sĩ bên đường” dịch sai nghĩa của “街边相士”, nghĩa đúng là “thầy bói ven phố”.",
+      "suggestion": "Sửa thành “thầy bói ven phố”."
+    },
+    "41": {
+      "issue": "Vietnamese translation of “走投无路” is rendered as “Chốn cùng đường”, which is inaccurate and unnatural.",
+      "suggestion": "Use “đường cùng” or “đi tới bờ vực” instead of “Chốn cùng đường”."
+    },
+    "42": {
+      "issue": "Same mistranslation of “走投无路” as “Chốn cùng đường”.",
+      "suggestion": "Replace with “đường cùng”."
+    },
+    "44": {
+      "issue": "Redundant wording “đi” in “Đều tan đi đi”.",
+      "suggestion": "Write simply “Đều tan đi.”"
+    },
+    "45": {
+      "issue": "Multiple awkward phrases: “Ngài vung tay áo” (should be “vung áo”), “thanh phong” (should be “gió thanh”), “cây Kiến Mộc” (should be “cây Kiến Mộc”), and the clause “muôn màu muôn sắc, Đại Đạo mỗi loại một khác” is clumsy.",
+      "suggestion": "Ngài vung áo, gió thanh cuốn lên, thân ảnh đã biến mất, còn những lá trên cây Kiến Mộc, muôn màu muôn sắc, mỗi loại Đại Đạo một khác, đều bay ra, rơi xuống trên cây Đại Đạo trong tay Mạnh Kỳ."
+    },
+    "47": {
+      "issue": "Awkward and inaccurate translation: “Thế Gian Tự Tại Vương Phật” is unclear, “không khỏi tế ra Phiên Thiên Ấn” should be “phải tế ra”, and “trận cước” is a typo for “trận”.",
+      "suggestion": "Trong Chư Tiên Kiếm Trận, Đa Bảo Thiên Tôn hiển lộ uy phong, Thế Gian Tự Tại Vương Phật và Nhiên Đăng Cổ Phật còn áp chế Tích Tánh Tử và Ngọc Đỉnh Chân Nhân, ép Quảng Thành Tử phải liên lạc các phương, thao túng kiếm trận cứu hỏa, đồng thời phải tế ra Phiên Thiên Ấn, thỉnh thoảng giáng xuống, mới ổn định được trận."
+    },
+    "48": {
+      "issue": "Several unnatural expressions: “gió trong lành” (should be “gió thanh”), “mảng kiếm trường” (should be “trận kiếm”), “vùng quanh Đa Bảo Thiên Tôn cũng không ngoại lệ” is clumsy, “thời gian trước mắt Vua Phật tự do như nước chảy” is confusing, “gió cứng gào thét” should be “gió rít”, and “trở lại trong Chân Thực Giới” is redundant.",
+      "suggestion": "Khi ấy, gió thanh thổi tới, trong trận kiếm đầy ý nghĩa hủy diệt và kết thúc, đột nhiên bùng lên sinh khí mạnh mẽ; bốn sắc ánh sáng tan rã, và ngay cả vùng quanh Đa Bảo Thiên Tôn cũng không ngoại lệ; thời gian trước mắt Vua Phật tự do như nước chảy, có sóng gợn; khi đã ổn định thân thể, xung quanh bao phủ một lớp sương mù trong xanh, gió rít, bất chợt không nhận ra mình đã rời khỏi tầng trên cùng của tiên giới, trở lại Chân Thực Giới."
+    },
+    "49": {
+      "issue": "Incorrect transliteration of “琉璃灯盏” as “Ly Lư Đăng”.",
+      "suggestion": "Use “Lựu Đăng” for “琉璃灯盏”."
+    },
+    "50": {
+      "issue": "Wrong name for 三霄娘娘 (rendered as “Tam Tiêu Ni”); the phrase “không tự chủ được nhớ lại” is ungrammatical; “mồn một” is a typo.",
+      "suggestion": "Replace with “Tam Tiêu Nương Nương”. Write “không tự chủ mà nhớ lại”. Correct “một” instead of “mồn một”."
+    },
+    "53": {
+      "issue": "The phrase “Giao phong kịch liệt” is unnatural; should be “Giao chiến kịch liệt”.",
+      "suggestion": "Use “Giao chiến kịch liệt”."
+    },
+    "54": {
+      "issue": "The verb “đưa ra” after “Thanh Đế” is inaccurate; should be “đưa lên”. Also “cây Đại Đạo giấu trong tay áo” is confusing because the tree is described as being in the sleeve earlier.",
+      "suggestion": "Lúc này, thân ảnh Mạnh Kỳ hiện ra trên không trung, cũng bị Thanh Đế đưa lên, nhưng cây Đại Đạo giấu trong tay áo đã mọc đến chín nhánh, mỗi nhánh sinh ra chín lá, so với trước đây thêm vài phần thần vận vô danh."
+    },
+    "56": {
+      "issue": "Incorrect translation of “小桑” as “Tiểu Tang”; “giáng lâm tại” is unnatural; the phrase “đợi xong chuyện” is vague.",
+      "suggestion": "Replace with “Tiểu Tăng”. Write “giáng xuống”. Use “đợi xong việc”."
+    },
+    "58": {
+      "issue": "Mistranslation of “潜水乌贼” as “Ám Nham Ngưu Tặc”.",
+      "suggestion": "Translate as “Mực Ốc Lặn”."
+    }
+  }
+}

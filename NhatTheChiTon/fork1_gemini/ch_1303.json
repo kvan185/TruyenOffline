@@ -1,0 +1,73 @@
+{
+  "id": 1303,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "7": {
+      "issue": "Câu dịch \"两成\" được dịch là \"hai phần mười\" không tự nhiên, gây nhầm lẫn.",
+      "suggestion": "Dịch là \"hai mươi phần trăm\" hoặc \"hai chục phần trăm\" để phù hợp ngữ cảnh."
+    },
+    "8": {
+      "issue": "Câu \"ý chí cường hãn xung quanh tứ phía\" lủng lẳng, cấu trúc không tự nhiên.",
+      "suggestion": "Viết lại: \"ý chí cường hãn lan tỏa khắp bốn phía\"."
+    },
+    "10": {
+      "issue": "Từ \"quỷ dị\" (quỷ dị) không phù hợp với ngữ cảnh mô tả ký ức, gây cảm giác lạ.",
+      "suggestion": "Thay bằng \"kỳ dị\" hoặc \"lạ lùng\"."
+    },
+    "14": {
+      "issue": "Tên pháp \"八垩九玄功\" bị dịch sai thành \"Bát Cửu Huyền Công\"; chữ \"垩\" không phải \"Cửu\".",
+      "suggestion": "Dịch đúng là \"Bát Đáu Cửu Huyền Công\" hoặc giữ nguyên \"Bát Đáu Cửu Huyền Công\" tùy theo cách phiên âm."
+    },
+    "17": {
+      "issue": "Tên \"盘古幡\" được dịch thành \"Bàn Cổ Phán\" không chính xác; \"幡\" là cờ, không phải \"phán\".",
+      "suggestion": "Dịch là \"Cờ Pán Cổ\" hoặc \"Cờ Bàn Cổ\"."
+    },
+    "20": {
+      "issue": "Câu \"muôn vàn sắc quang mang lại bừng sáng rực rỡ\" lặp từ \"bừng sáng\" và \"rực rỡ\" gây thừa thãi.",
+      "suggestion": "Rút gọn thành \"muôn vàn sắc quang bừng sáng rực rỡ\"."
+    },
+    "23": {
+      "issue": "Cụm \"đại đạo tách ra\" không rõ nghĩa, dịch không khớp với nguyên bản \"分裂的大道\".",
+      "suggestion": "Dịch là \"đại đạo bị chia cắt\" hoặc \"đại đạo tách rời\"."
+    },
+    "25": {
+      "issue": "Câu quá dài, một số từ dịch không chính xác: \"Thành Tảng\" nên là \"Thành Tảng\"; \"cũng như\" thiếu; cấu trúc câu rối rắm.",
+      "suggestion": "Chia câu thành các câu ngắn hơn và sửa: \"Nơi này không ngừng hút lấy sức mạnh thể xác, quyền lực còn sót lại, đại đạo ảo và ánh sáng tinh thần của chúng, nghiền nát như cối xay. Không biết đổ vào đâu, đưa vào vòng luân hồi; vì Xíng Thiên chết sau khi bị chặt đầu mà hồi sinh bằng ý chí, Thành Tảng khi còn sống đã tách thân, nhận hương hỏa, thành công con đường thần linh, tất cả đều như vật chết, mới có thể giữ lại một chút. Mỗi lần luân hồi lại trở về thân thể nguyên, làm chậm sự tiêu tan của sức mạnh.\""
+    },
+    "36": {
+      "issue": "Từ \"e rằng\" là lỗi đánh máy, không có nghĩa.",
+      "suggestion": "Sửa thành \"e rằng\" → \"e rằng\" (nên viết \"e rằng\" là \"e rằng\"?) Hoặc thay bằng \"có thể\" tùy ngữ cảnh."
+    },
+    "44": {
+      "issue": "Câu dịch \"Lưu La tuyệt đối không xa lạ với cảnh tượng này\" không tự nhiên; \"tuyệt đối không xa lạ\" là cách diễn đạt lủng củng. Ngoài ra, \"thần sắc ngưng trọng\" là cụm từ không chuẩn, nên dùng \"trọng đại\" hoặc \"nghiêm trang\".",
+      "suggestion": "Lưu La sẽ không bao giờ lạ với cảnh tượng này, thốt lên, nghiêm trang, \"Đây là thân xác Quỷ Hoàng được luyện chế và thai nghén!\""
+    },
+    "45": {
+      "issue": "Cụm \"hậu thủ phục sinh\" dịch sai nghĩa của \"复活后手\"; nghĩa đúng là \"bàn tay sau khi phục sinh\" hoặc \"công cụ phục sinh\".",
+      "suggestion": "Đây là bàn tay sau khi phục sinh của Thiên Đế sao?"
+    },
+    "46": {
+      "issue": "Từ \"cuồn cuộn\" bị viết sai thành \"cuồn cuộn\"; nên là \"cuồn cuộn\". Ngoài ra, cấu trúc \"phóng ra tử khí và ma ý cuồn cuộn\" chưa mượt.",
+      "suggestion": "phóng ra tử khí và ma ý cuồn cuộn"
+    },
+    "49": {
+      "issue": "Cụm \"Ma Phật chiếm đoạt\" không phản ánh đúng thành ngữ \"鸠占鹊巢\" (chim bồ câu chiếm tổ chim sáo), nghĩa là \"bắt cóc, chiếm đoạt\". Cần dịch sát hơn.",
+      "suggestion": "\"Phân thân Thiên Đế đã bị Ma Phật chiếm đoạt như chim bồ câu chiếm tổ chim sáo!\""
+    },
+    "52": {
+      "issue": "Tên \"An Na\" không khớp với từ gốc \"阿难\" (A Nan). Ngoài ra, \"quay đầu mạnh mẽ\" không đúng nghĩa của \"猛地扭头\" (đột ngột quay đầu).",
+      "suggestion": "Đột nhiên, ảo ảnh A Nan ngồi thiền trong ánh sáng Phật trọn vẹn của Phật Cổ Đèn, quay đầu đột ngột, nhìn về một vị trí nào đó, như có linh cảm."
+    },
+    "53": {
+      "issue": "Câu hỏi \"Có dị tượng?\" dịch sai; từ \"异状\" nghĩa là \"dị trạng\", không phải \"dị tượng\".",
+      "suggestion": "\"Có dị trạng?\""
+    },
+    "56": {
+      "issue": "Cụm \"Bắc Đẩu Đế Xa\" không đúng với từ gốc \"北斗帝车\" (xe của Đế Bắc Đẩu).",
+      "suggestion": "\"Thật sự đang theo Xe Đế Bắc Đẩu mà tiến về...\""
+    }
+  }
+}

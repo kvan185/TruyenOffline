@@ -1,0 +1,145 @@
+{
+  "id": 1357,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 1,
+  "flagged_count": 34,
+  "flagged": {
+    "0": {
+      "issue": "“Bản lai diện mục” sai chữ “mục” thay vì “mộc”.; Câu “hắn ta sẽ dùng chiêu thức “đèn dưới bóng tối” để mưu tính điều gì!” dùng cụm từ “đèn dưới bóng tối” không tự nhiên, gây lủng lẳng cho câu.",
+      "suggestion": "Thay “đèn dưới bóng tối” bằng “đèn dưới bóng” hoặc “đèn dưới bóng tối” → “đèn dưới bóng” để câu mượt hơn."
+    },
+    "1": {
+      "issue": "Cụm “thân phận chuyển thế” không chuẩn, nên dùng “thân phận chuyển sinh” hoặc “thân phận tái sinh”.",
+      "suggestion": "Sửa thành “thân phận chuyển sinh” hoặc “thân phận tái sinh”."
+    },
+    "2": {
+      "issue": "Câu dịch cứng, lặp từ và dùng từ không chuẩn: “hừng hực không phân biệt đông tây nam bắc”, “lệ rơi lệ”, “cúi đầu thờ giảng”.",
+      "suggestion": "Nếu thời xưa, Đàm Bình đã hừng hực không phân biệt đông tây nam bắc, ngay tại chỗ rơi lệ, hân hoan quỳ gối, cúi đầu thờ lễ..."
+    },
+    "5": {
+      "issue": "“Tạo hóa viên mãn giả” nên là “Tạo Hóa viên mãn”; “được Nguyên Thủy Thiên Tôn Tô Mạnh để mắt” dùng từ không đúng; “thiên uyên chi biệt” nên là “thiên uyên chi biệt”.",
+      "suggestion": "Tạo Hóa viên mãn, được Nguyên Thủy Thiên Tôn Tô Mạnh ưu ái, ..."
+    },
+    "8": {
+      "issue": "“đáy mắt Ngài” nên là “đôi mắt Ngài”; “vẻ nghi hoặc” nên là “vẻ nghi ngờ”.",
+      "suggestion": "đôi mắt Ngài thoáng lộ vẻ nghi ngờ"
+    },
+    "11": {
+      "issue": "“thầm thở phào” nên là “thở phào”.",
+      "suggestion": "thở phào"
+    },
+    "12": {
+      "issue": "“thần sứ cầm bạt bị chưởng thần ấn chế” dùng từ không chuẩn; “đảo thiên hà” không hợp ngữ cảnh.",
+      "suggestion": "thần sứ cầm gậy bị chưởng thần ấn chế; ... thống trị nửa số đảo"
+    },
+    "15": {
+      "issue": "“có cảm giác hư thoát” không đúng nghĩa, nên là “có cảm giác kiệt sức”.",
+      "suggestion": "có cảm giác kiệt sức"
+    },
+    "16": {
+      "issue": "Câu dịch rối, dùng từ không chuẩn: “không thể nói với người ngoài”, “ngồi không yên”.",
+      "suggestion": "không thể diễn đạt với người ngoài; ngồi không yên"
+    },
+    "19": {
+      "issue": "“vô sở bất khả” là cách diễn đạt lạ, nên tách thành “vô sở, bất khả”.",
+      "suggestion": "vô sở, bất khả"
+    },
+    "20": {
+      "issue": "“hoa lên” sai, nên là “hoa mắt”; “tăng nhân tuấn lãng” nên là “tăng nhân thanh tú”; “Giữa hai mày Ngài” nên là “Giữa trán Ngài”.",
+      "suggestion": "trước mắt Đàm Bình hoa mắt, thấy một tăng nhân thanh tú, ... Giữa trán Ngài..."
+    },
+    "27": {
+      "issue": "“hồi đầu là bờ sao?”” dịch sai câu “回头是岸”.",
+      "suggestion": "“quay đầu là bờ”"
+    },
+    "35": {
+      "issue": "“Duyên phận há có thể cưỡng cầu?”” sai dấu hỏi và từ “há”; lại lặp “bản lai diện mục” sai chữ.",
+      "suggestion": "“Duyên phận hả có thể cưỡng cầu? Ta chỉ muốn thí chủ minh bạch bản lai diện mộc, rồi quyết định.”"
+    },
+    "43": {
+      "issue": "Câu tiếng Việt lủng lẳng, từ ngữ không chuẩn: “tiền trần vãng sự” và “túc thế” không đúng ngữ pháp, gây khó hiểu.",
+      "suggestion": "Đàm Bình chỉ thấy từng giọt máu, từng giọt nước trong nhục thân đều đang sôi sục, hoan hô; những ký ức tiền kiếp và ký ức hiện tại tràn về, đôi mắt tạm thời hiện ra vẻ bối rối."
+    },
+    "45": {
+      "issue": "“trùng trùng thủy dịch” lặp từ không cần thiết, gây cứng cáp.",
+      "suggestion": "…tựa như ngưng tụ của thuỷ dịch."
+    },
+    "48": {
+      "issue": "“đại nhân vật” không tự nhiên trong tiếng Việt, nên dùng “nhân vật lớn” hoặc “nhân vật quan trọng”.",
+      "suggestion": "Bên kia là nhân vật lớn của Bỉ Ngạn!"
+    },
+    "55": {
+      "issue": "Câu “cách trùng trùng chướng ngại vẫn tiếp tục chú mục vào Đàm Bình cùng mọi người” lủng lẳng, từ “trùng trùng” và “chướng ngại” không hợp nghĩa.",
+      "suggestion": "Thế Gian Tự Tại Vương Phật không giải được nghi vấn, đôi mắt hiện ra sắc lưu ly, dù có nhiều chướng ngại vẫn tiếp tục chú ý tới Đàm Bình và những người khác."
+    },
+    "56": {
+      "issue": "“khách sạn đang ở” không phù hợp ngữ cảnh, nên là “khách sạn nơi họ ở”.",
+      "suggestion": "…chậm rãi trở về khách sạn nơi họ ở."
+    },
+    "57": {
+      "issue": "“Hoàng Lương Chẩm” không phải là danh từ thông dụng; nên dùng “gối Hoàng Lương”.",
+      "suggestion": "Lúc này, Đàm Bình tùy tiện lấy gối Hoàng Lương ra nhìn..."
+    },
+    "58": {
+      "issue": "Câu “Nên lại có thể dùng được rồi.” thừa “rồi”.",
+      "suggestion": "Nên lại có thể dùng được."
+    },
+    "60": {
+      "issue": "“chẳng khách sáo” sai thành “không khách sáo”.",
+      "suggestion": "…không khách sáo từ chối..."
+    },
+    "61": {
+      "issue": "“Ánh sáng nhạt lóe lên một cái” cấu trúc lủng lẳng, “một cái” không cần thiết.",
+      "suggestion": "Ánh sáng nhạt lóe lên, ngoài Thế Gian Tự Tại Vương Phật vẫn đang chú ý quan sát họ, không ai nhận ra."
+    },
+    "64": {
+      "issue": "Câu quá dài, từ ngữ rối rắm, một số từ không chuẩn: “Ánh sáng bóng tối lay động”, “đại giang cuồn cuộn”, “đại thành trì mang đậm dấu ấn lịch sử”, “nam tử”, “bạch y”, “tuấn tú như thiếu nữ”, “đèn đuốc lờ mờ”.",
+      "suggestion": "Ánh sáng yếu ớt lóe lên, Hạ Tú chợt tỉnh dậy, thấy phía trước là một con sông lớn chảy không ngừng, bên cạnh là một thành phố cổ kính. Trên thành đứng một nam nhân mặc áo trắng, dáng vẻ thanh tú như thiếu nữ, khuôn mặt ảm đạm vì bệnh, sau lưng lờ mờ những ngọn đèn, ánh sáng phản chiếu lên mặt sông như dải ngân hà treo ngược, mơ hồ và lãng mạn."
+    },
+    "66": {
+      "issue": "“A!” không phải tiếng thốt tiếng Việt, nên viết “Á!” hoặc “A!” tùy ngữ cảnh.",
+      "suggestion": "“Á!”"
+    },
+    "67": {
+      "issue": "Câu “khiến trái tim nàng cũng không thể không u ám theo” lủng lẳng, “u ám” không phù hợp với “trái tim”.",
+      "suggestion": "…khiến trái tim nàng cũng không khỏi u sầu."
+    },
+    "68": {
+      "issue": "“bóng hình trắng tinh vô hạn” không tự nhiên, “vô hạn” không cần thiết; “bốn chiếu yếu ớt” lặp “bốn chiếu”.",
+      "suggestion": "…đang ngước trời thét than, trong vòng tay ôm một bóng hình trắng tinh, áo choàng rủ xuống, thân thể yếu ớt, sinh khí đã tan biến."
+    },
+    "69": {
+      "issue": "“Trên cao không” không đúng, nên là “Trên cao”.",
+      "suggestion": "Trên cao, Thế Gian Tự Tại Vương Phật ẩn nấp theo dõi..."
+    },
+    "73": {
+      "issue": "Câu quá dài, thuật ngữ “phàm thai” và “kim thân” lặp lại, gây rối; “trút bỏ phàm thai” nên là “trừ bỏ phàm thai”.",
+      "suggestion": "Sản vật của Phật Tổ làm giảm cầu không là Đường Tam Tạng; sau khi vượt qua Linh Vân Độ, Đường Tam Tạng đã trừ bỏ phàm thai, trở thành Công Đức Phật. Phàm thai ấy lại quay về nguyên sơ, hóa thành Kim Thiền; Vô Thượng Chân Phật dùng Kim Thiền để thoát xác sinh ra..."
+    },
+    "74": {
+      "issue": "“cây” “vị kia” dùng không nhất quán; “phàm thai” nên là “phàm thai”.",
+      "suggestion": "Cố Tiểu Tang là sản vật làm giảm cầu không của người ở Chân Không Gia Hương; nàng mượn tay của vị trong Ngọc Hư Cung, bỏ phàm thai, dùng Hỗn Độn Thanh Liên Tử để tái tạo Pháp Thân. Vậy phàm thai này có thể ươm mầm ra gì nữa?"
+    },
+    "75": {
+      "issue": "“phàm thai” và “hà thể trần tục” dùng không chuẩn; “phàm thai” nên là “phàm thai”.",
+      "suggestion": "Dù người ở Chân Không Gia Hương đã học pháp môn giảm cầu không theo Nguyên Thủy, khác với Phật Tổ, nhưng hà thể trần tục này vẫn có thể ẩn chứa một vài điều huyền kỳ..."
+    },
+    "76": {
+      "issue": "“kinh hãi giật mình” không tự nhiên, nên là “kinh hãi” hoặc “giật mình”.",
+      "suggestion": "Nghĩ đến đây, Thế Gian Tự Tại Vương Phật kinh hãi."
+    },
+    "77": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; “Cô Lĩnh nơi lập nên Côn Luân Sơn” không rõ nghĩa; “Cô Lĩnh” nên là “Cô Lĩnh” (địa danh) hoặc “đỉnh cô lập”.",
+      "suggestion": "Năm xưa vị trong Ngọc Hư Cung ôm thi thể Cố Tiểu Tang rời đi, đến một vùng cô lập nơi lập nên Côn Luân Sơn, chỉ có sen trong ao..."
+    },
+    "78": {
+      "issue": "Câu “hoặc là bị ai âm thầm phá hoại hoặc thay thế?” lặp “hoặc”.",
+      "suggestion": "Hay đã bị ai âm thầm phá hoại hoặc thay thế?"
+    },
+    "79": {
+      "issue": "“có phần hiểu vì sao lại quay về đoạn lịch sử này” cấu trúc lủng lẳng.",
+      "suggestion": "Ánh mắt của Thế Gian Tự Tại Vương Phật hướng về người đang thét than, phần nào hiểu được lý do tại sao họ lại quay trở lại đoạn lịch sử này."
+    }
+  }
+}

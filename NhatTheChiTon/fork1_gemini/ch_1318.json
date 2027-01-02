@@ -1,0 +1,85 @@
+{
+  "id": 1318,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "3": {
+      "issue": "Cụm từ 'Những đại thần thông giả' lậm cấu trúc Hán Việt, dùng từ không tự nhiên trong văn phong tiếng Việt.",
+      "suggestion": "Những đại thần thông"
+    },
+    "6": {
+      "issue": "Dịch 'Thiên Đế Hắc' bị ngược trật tự và sai nghĩa (Hắc Thiên Đế là tên nhân vật).",
+      "suggestion": "trong tay kẻ giả Bỉ Ngạn như Hắc Thiên Đế và những kẻ khác"
+    },
+    "35": {
+      "issue": "Lỗi gõ phì từ 'phách hóa' thay vì 'phân thân' hoặc 'hóa thân'.",
+      "suggestion": "bản tôn cùng ba hóa thân đồng loạt biến mất"
+    },
+    "37": {
+      "issue": "Cụm từ 'vô ngân dương dương' là lỗi dịch máy hoặc gõ nhầm từ gốc Hán (无垠汪洋).",
+      "suggestion": "đại dương vô tận"
+    },
+    "44": {
+      "issue": "Câu “chỉ có thể để ý thức của hắn xoay chuyển một cách miễn cưỡng” dùng từ “để” không đúng ngữ pháp, gây lủng lẳng.",
+      "suggestion": "Sửa thành “chỉ có thể khiến ý thức của hắn xoay chuyển một cách miễn cưỡng”."
+    },
+    "45": {
+      "issue": "“linh tính của Kiếm tuyệt” đảo ngược vị từ, không đúng với nguyên gốc 绝刀灵性.",
+      "suggestion": "Sửa thành “linh tính của Tuyệt Kiếm”."
+    },
+    "48": {
+      "issue": "“sự phát triển của tình huống suôn sẻ” dùng “suôn sẻ” không phù hợp với ngữ cảnh, gây lủng lẳng.",
+      "suggestion": "Sửa thành “sự diễn biến của tình huống trôi chảy”."
+    },
+    "49": {
+      "issue": "“tâm nguyện thành thật?” dịch sai nguyên câu 心想事成, nghĩa là “muốn gì sẽ thành”.",
+      "suggestion": "Sửa thành “Có phải mong muốn đã thành hiện thực không?”."
+    },
+    "50": {
+      "issue": "“vạn đảo ngược” không đúng với 逆向万字符, dịch sai nghĩa.",
+      "suggestion": "Sửa thành “vạn tự ký ngược”."
+    },
+    "52": {
+      "issue": "“bạo ngược” dịch sai từ “暴虐”, nghĩa là “bạo lực”.",
+      "suggestion": "Sửa thành “bạo lực”."
+    },
+    "53": {
+      "issue": "“giải khai trấn áp” không đúng ngữ pháp và nghĩa, dịch sai cụm từ “解开镇压”.",
+      "suggestion": "Sửa thành “giải phóng áp chế”."
+    },
+    "54": {
+      "issue": "“đánh cược mạng sống” dịch sai “搏命”, nghĩa là “đánh đổi mạng sống”.",
+      "suggestion": "Sửa thành “đánh đổi mạng sống”."
+    },
+    "55": {
+      "issue": "“Thanh Đế” dịch sai “天帝”, phải là “Thiên Đế”.",
+      "suggestion": "Sửa thành “Thiên Đế”."
+    },
+    "56": {
+      "issue": "Câu có nhiều lỗi: “mt” không rõ nghĩa; “hồng mã trong người, Lữ Bố trong ngựa” đảo ngược vị từ; “linh tính của Tuyệt Dao” dịch sai 绝刀.",
+      "suggestion": "Sửa thành: “Ta luôn nghĩ mình là cao thủ gây hấn, người dẫn đầu thù hận, hiếm có trên đời; ai ngờ khả năng gây thù hận của Ma Phật A Nan vô song. Thiên Đế, Phật Tổ, Yêu Thánh, Yêu Hoàng, A Di Đà Phật, Bồ Đề Cổ Phật… cuối cùng, ngay cả Đông Hoàng Thái Nhất cũng căm ghét hắn. Thật là hồng mã trong người, Lữ Bố trong ngựa, tuyệt phẩm thế gian, ta không thể sánh bằng, xứng đáng là bản tôn… Mạnh Kỳ đứng ngoài cuộc, thầm phàn nàn một câu, cố ý đổi vị trí Hồng Mã và Lữ Bố, rồi điều khiển linh tính của Tuyệt Kiếm để thu lợi.”"
+    },
+    "57": {
+      "issue": "“vạn tự ký màu đen đỏ” dịch sai “万字符像是经受了无尽岁月的冲刷”, không cần “đỏ”.",
+      "suggestion": "Sửa thành “vạn tự ký màu đen”."
+    },
+    "59": {
+      "issue": "“bị hư ảnh của Tuyệt Dao trấn áp” dịch sai 绝刀虚影, phải là “ảo ảnh của Tuyệt Kiếm”.",
+      "suggestion": "Sửa thành “bị ảo ảnh của Tuyệt Kiếm trấn áp”."
+    },
+    "60": {
+      "issue": "Nhiều lỗi: “hồi phục được một đoạn” không tự nhiên; “thủ đoạn ngồi thu lợi cá của linh tính Tuyệt Dao” dịch sai; “viên mãn” sai từ “圆满”.",
+      "suggestion": "Sửa thành: “Vừa rồi, khi hai hổ tranh giành, nhờ hồi phục một thời gian, sức mạnh tàn dư huyết nhục của Đông Hoàng đã áp đảo ấn ký Ma Phật đang bị mài mòn liên tục, khiến thủ đoạn thu lợi của linh tính Tuyệt Kiếm không đạt được sự hoàn mỹ, chỉ có thể suy yếu và trấn áp nó, không thể một lần tiêu diệt.”"
+    },
+    "61": {
+      "issue": "“Bất luận” không phải từ tiếng Việt, nên dùng “bất kể”.",
+      "suggestion": "Sửa thành “Bất kể thế nào, nguy hiểm của Mạnh Kỳ vừa rồi đã được giải trừ.”"
+    },
+    "66": {
+      "issue": "Đoạn dịch “ps. Các bạn nhỏ theo dõi cập nhật, phiếu thưởng miễn phí và Khởi Điểm tệ còn không? …” không giữ nguyên nội dung gốc, dịch sai và lạc đề.",
+      "suggestion": "Giữ nguyên câu gốc tiếng Trung hoặc dịch ngắn gọn: “ps. Các bạn đang theo dõi, còn phiếu thưởng và Qidian coin không? Đếm ngược danh sách đỏ đã tới, mình muốn kêu gọi thêm phiếu và ủng hộ, cuối cùng cố gắng một lần nữa!”"
+    }
+  }
+}

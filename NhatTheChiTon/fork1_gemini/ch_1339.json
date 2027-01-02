@@ -1,0 +1,73 @@
+{
+  "id": 1339,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "6": {
+      "issue": "“守株待兔” được dịch thành “thủ chu đãi thỏ”, không đúng nghĩa và cách dịch.",
+      "suggestion": "Dịch là “đợi chờ cơ hội” hoặc “ngồi chờ cơ hội đến”."
+    },
+    "22": {
+      "issue": "“娘亲” được dịch là “mẫu thân”, không đúng; “娘亲” nghĩa là “mẹ”.",
+      "suggestion": "Dịch là “mẹ ơi”."
+    },
+    "24": {
+      "issue": "“手伸回” dịch là “Bàn tay thu về”, cách diễn đạt không tự nhiên.",
+      "suggestion": "Dịch là “tay rút lại”."
+    },
+    "30": {
+      "issue": "“见过接引佛祖。” dịch là “Bái kiến Tiếp Dẫn Phật Tổ”, cách dịch không chuẩn.",
+      "suggestion": "Dịch là “Kính gặp Tiếp Dẫn Phật Tổ.”"
+    },
+    "32": {
+      "issue": "“佛者无祖” dịch là “Phật giả vô tổ”, từ “佛者” không phải “Phật giả”.",
+      "suggestion": "Dịch là “Phật không có tổ.”"
+    },
+    "33": {
+      "issue": "Câu dịch quá dài, nhiều thuật ngữ không chuẩn: “东皇血肉” → “huyết nhục Đông Hoàng”, “伏皇” không rõ nghĩa, “黑天帝” → “Hắc Thiên Đế”.",
+      "suggestion": "Rút gọn và chuẩn hoá: “Hắn đoán ta muốn dùng huyết nhục Đông Hoàng để liên kết quái vật Thiên Đạo, hoặc âm thầm tìm kiếm Phục Hoàng hay Thiên Đế. Nhưng chỉ dựa vào những thứ này chưa đủ, nên ta ẩn náu trong Tuyệt Dao, giả vờ bắt đầu mưu tính. Khi phu quân của ta chém đứt tay của lão mẫu thọc vào Cửu U, chặn Hắc Thiên Đế, ta mới dùng Tuyệt Dao che giấu, đặt chân vào ‘Hóa Tự Tại Thiên’, nơi ươm mầm ‘Đại Tự Tại Thiên Tử’, dùng nguồn cơn tâm ma để liên kết mộng cảnh, mời Phật Tổ đến làm khách.”"
+    },
+    "35": {
+      "issue": "“施主” dịch là “Thi chủ”, không đúng; “施主” nghĩa là “đồ hương”.",
+      "suggestion": "Dịch là “đồ hương”."
+    },
+    "36": {
+      "issue": "“e rằng mắt sẽ lồi ra ngoài” có lỗi chữ “e”.",
+      "suggestion": "Sửa thành “nếu có người ngoài chứng kiến, mắt sẽ lồi ra ngoài”."
+    },
+    "42": {
+      "issue": "“buông lỏng” không phải cách diễn đạt chuẩn trong tiếng Việt; nghĩa muốn nói là “buông thả”.",
+      "suggestion": "Thay “buông lỏng” bằng “buông thả”."
+    },
+    "49": {
+      "issue": "Câu dịch “bị Phật Tổ ngài nắm giữ” lặp thừa đại từ “ngài”.",
+      "suggestion": "Sửa thành “bị Phật Tổ nắm giữ”."
+    },
+    "50": {
+      "issue": "Cụm “tự nhiên sẽ đầu đào báo lý” không đúng ngữ pháp và không có nghĩa rõ ràng.",
+      "suggestion": "Thay bằng “tự nhiên sẽ đáp trả”."
+    },
+    "51": {
+      "issue": "“e rằng” là lỗi chính tả; từ đúng là “cho rằng”.",
+      "suggestion": "Sửa thành “cho rằng”."
+    },
+    "52": {
+      "issue": "“cúi thấp nón lá” không phải cách nói chuẩn; nên dùng “cúi nón lá”.",
+      "suggestion": "Thay “cúi thấp nón lá” bằng “cúi nón lá”."
+    },
+    "54": {
+      "issue": "“thanh huy vạn trượng” viết sai “vạn trượng”.",
+      "suggestion": "Sửa thành “thanh huy vạn trượng”."
+    },
+    "55": {
+      "issue": "“Tam Thi của Cổ Phật” dịch sai; “Tam Thể” là thuật ngữ đúng cho “三尸”.",
+      "suggestion": "Thay “Tam Thi của Cổ Phật” bằng “Tam Thể của Cổ Phật”."
+    },
+    "56": {
+      "issue": "Dòng có dấu ngoặc mở “(” thừa và thiếu dấu đóng ngoặc, gây lỗi cú pháp.",
+      "suggestion": "Xóa dấu “(” thừa và đảm bảo câu kết thúc đúng dấu câu."
+    }
+  }
+}

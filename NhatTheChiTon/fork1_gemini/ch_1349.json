@@ -1,0 +1,141 @@
+{
+  "id": 1349,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 33,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề VI “Ta Bội Phi Thị Vô Tình Nhân” không phản ánh nghĩa của CN “我们并非无情之人”。 Cụm từ “Bội Phi Thị” không có nghĩa và gây hiểu lầm.",
+      "suggestion": "Dịch lại thành “Chúng ta không phải là người vô tình”."
+    },
+    "1": {
+      "issue": "Câu “minh tịnh vô tàm” (VI) chứa từ “tàm” không tồn tại trong tiếng Việt; nên là “vô tấm”. Ngoài ra “bên trong bi thụ thanh mông” (VI) là dịch lỗi, không truyền đạt nghĩa “内里碧树清蒙”.",
+      "suggestion": "Sửa thành “minh tịnh vô tấm, bên trong cây xanh biếc mờ ảo”."
+    },
+    "2": {
+      "issue": "“Tư thái vô ý phản khán ấy” (VI) dùng “vô ý” và “phản khán” không đúng ngữ pháp và nghĩa; CN nói “义无反顾的姿态”.",
+      "suggestion": "Dịch là “tư thái quyết tâm không lùi bước ấy”."
+    },
+    "3": {
+      "issue": "“Chuẩn Đề Đạo Nhân vốn luôn chưa từng ra tay, giờ đây kết già tọa” (VI) có lỗi dịch “结跏趺坐” (ngồi kiết già) và “未曾出手” (chưa từng hành động). Cụm “vốn luôn chưa từng ra tay” lặp thừa và “kết già tọa” không chuẩn.",
+      "suggestion": "Dịch lại: “Chuẩn Đề Đạo Nhân từ trước chưa từng hành động, nay ngồi kiết già, nhẹ nhàng thở một tiếng.”"
+    },
+    "4": {
+      "issue": "“bóng bì ngạn giả” (VI) dùng “bì ngạn” sai; đúng là “bỉ ngạn”.",
+      "suggestion": "Sửa thành “bỉ ngạn giả”."
+    },
+    "5": {
+      "issue": "Câu “trong hải não của Ngài” (VI) dịch sai “祂脑海内”; “hải não” không có nghĩa. Ngoài ra “phi kinh trảm sắc, bích lộ lam lữ” là các từ không chuẩn và lặp lại “trải qua gian nan”.",
+      "suggestion": "Dịch: “Trong tâm trí Ngài bỗng nhớ lại một số chuyện cũ…”."
+    },
+    "7": {
+      "issue": "Đoạn dài có nhiều lỗi: “vi tiểu, vi mạt” (VI) không tự nhiên; “bất luận” thay vì “bất luận”; “A Di Đà Phật” thay vì “阿弥陀佛”; “Thanh Đế” thay vì “青帝”; “Kim Mẫu” thay vì “金母”; “Yêu Hoàng” thay vì “妖皇”; “tùy đạo mà sinh” không đúng nghĩa “要么随道而生”; “先天之灵” dịch sai; “⑧≥长⑧≥风⑧≥文⑧≥学” là ký tự rác; “w￡ww.c＠fwx.n⊕et” là chuỗi vô nghĩa; “最强者更是一有意识就为彼岸” câu cú lủng lẳng.",
+      "suggestion": "Xóa toàn bộ đoạn rác, giữ lại ý chính: “Họ thực sự phát triển từ những trạng thái thấp nhất, khác biệt căn bản với các bỉ ngạn khác; dù là Bồ Đề Cổ Phật, A Di Đà Phật, Nguyên Thủy Thiên Tôn… đều hoặc sinh theo đạo, hoặc là tiên sinh; người yếu nhất chỉ là truyền thuyết, người mạnh nhất khi có ý thức đã trở thành bỉ ngạn…”."
+    },
+    "10": {
+      "issue": "“ánh mắt u thâm” (VI) dịch sai “目光幽深”. “tử khí tàng bạch” không đúng nghĩa “紫气藏白”.",
+      "suggestion": "Sửa: “ánh mắt sâu thẳm. Nhìn một đạo quả ảo trong ánh sáng trong sáng bay ra, tử khí màu tím ẩn trong trắng, hóa thành một vệt lưỡi dao khai thiên bãi địa.”"
+    },
+    "11": {
+      "issue": "Câu “Bất luận Kim Mẫu có phải vì muốn liễu kết nhân quả của di pháp Nguyên Thủy Thiên Tôn thành đạo” (VI) lộn xộn, “di pháp” không có trong CN; “苦心孤诣地布置万古” dịch sai; “成道之恩” bị dịch thành “thành đạo chi ân”.",
+      "suggestion": "Dịch lại: “Dù Kim Mẫu có phải vì muốn giải quyết nghiệp quả của Nguyên Thủy Thiên Tôn để thành đạo, hay không, dù từ bất kỳ khía cạnh nào, Ngài đều có công đức sâu sắc đối với Tô Mạnh.”"
+    },
+    "13": {
+      "issue": "“Cho nên. Hắn tâm ý nan bình” (VI) dịch sai “故而”。“nan bình” không đúng nghĩa “难平”.",
+      "suggestion": "Sửa: “Vì vậy, hắn tâm ý không yên, chém về phía Vô Sinh Lão Mẫu bằng một đao quyết không thỏa hiệp…”."
+    },
+    "15": {
+      "issue": "“Đao quang chốc chốc khởi. Chích bạch phân cách thanh vông” (VI) dịch sai “炽白分割了苍穹”. “thanh vông” không đúng; nên là “bầu trời”.",
+      "suggestion": "Dịch: “Lưỡi dao chớp lên, ánh sáng rực rỡ cắt đôi bầu trời…”."
+    },
+    "18": {
+      "issue": "“Một đao này chém ra, tức là bất quản thành đạo chi ân” (VI) không truyền đạt nghĩa “不顾成道之恩”.",
+      "suggestion": "Sửa: “Một đao chém ra, tức là không màng đến ơn nghĩa đã nhận được khi thành đạo.”"
+    },
+    "19": {
+      "issue": "Câu “Nhân quả nan đoạn, ân trách gia thân, chưa nói kỷ nguyên này tối đa là đạo quả sơ hình đến cực trí, tuyệt vô đạo quả chi lý, kỷ nguyên sau.” (VI) lủng lẳng, “gia thân” không đúng, “đạo quả chi lý” không có nghĩa.",
+      "suggestion": "Dịch lại: “Nhân quả khó định, ơn nợ đè nặng; chưa kể kỷ nguyên này chỉ đạt tới mức đạo quả sơ hình, chưa có đạo quả thực thụ; kỷ nguyên sau…”."
+    },
+    "22": {
+      "issue": "“đôi mắt Mạnh Kỳ rực cháy ngọn lửa hung hãn” (VI) dịch sai “熊熊烈火”. “hung hãn” không phù hợp; nên là “rực rỡ”.",
+      "suggestion": "Sửa: “đôi mắt Mạnh Kỳ cháy lên ngọn lửa rực rỡ”."
+    },
+    "23": {
+      "issue": "“Ngươi chẳng phải nói rằng, ngoài cuộc tranh đoạt Đại Đạo, mọi thứ khác đều là mộng ảo, bọt nước, chẳng đáng để bận tâm sao?” (VI) có cấu trúc lủng lẳng, “bọt nước” không đúng “泡影”.",
+      "suggestion": "Sửa: “Ngươi không phải đã nói rằng, ngoài cuộc tranh giành Đại Đạo, những thứ còn lại chỉ là mộng ảo, bọt nước, không đáng quan tâm sao?”"
+    },
+    "24": {
+      "issue": "“tăng cường hy vọng ngươi hoàn toàn siêu thoát” (VI) dịch sai “增强你彻底超脱的希望”. “siêu thoát” không phù hợp ngữ cảnh.",
+      "suggestion": "Sửa: “tăng cường hy vọng ngươi hoàn toàn siêu thoát”."
+    },
+    "27": {
+      "issue": "“chỉ có vấn đề muốn hay không muốn!” (VI) dịch sai “只有愿不愿意”. Câu nên là “chỉ còn việc ngươi có muốn hay không!”.",
+      "suggestion": "Sửa: “chỉ còn việc ngươi có muốn hay không!”."
+    },
+    "28": {
+      "issue": "Câu dài “Dòng sông thời gian đột nhiên cuồn cuộn…” (VI) có nhiều từ dịch không chuẩn: “địa hỏa phong thủy hoành hành ban sơ” không đúng “地火风水肆掠之初”; “Lục Thiên Tổ Long” sai “六天祖龙”; “đỉnh thịnh của nhà Thương nhà Chu” sai “成汤殷商的鼎盛年间”.",
+      "suggestion": "Rút gọn và chuẩn hoá: “Thời gian dâng trào, vệt lưỡi dao rực trắng như bùng lên từ lúc địa hỏa phong thủy khởi sinh, từ khi Lục Thiên Tổ Long tranh đấu với Thiên Đế, từ thời kỳ hưng thịnh của Thương và Ấn, từ trận chiến Phong Thần, từ Tây Du, từ khi Thiên Đình sụp đổ, từ Linh Sơn diệt vong, từ mọi khoảnh khắc quá khứ, chém vào Diêu Trì tiên giới, chém vào Chân Không Gia Hương và cả âm Tào Địa Phủ hiện tại.”"
+    },
+    "30": {
+      "issue": "“chặt đứt con đường đạo của ta, cũng sẽ chặt vào thiên ý lạnh lùng điều khiển số phận người khác, chặt vào bỉ ngạn nơi người đời xem như ảo ảnh!” (VI) có cấu trúc lủng lẳng, “bỉ ngạn nơi” không đúng.",
+      "suggestion": "Sửa: “Lưỡi dao này, chặt đứt con đường đạo của mình, đồng thời chém vào thiên ý lạnh lùng điều khiển số phận người khác, và chém vào bỉ ngạn mà nhân gian xem như ảo ảnh!”"
+    },
+    "31": {
+      "issue": "“Ta trong kiếp này, không muốn sống hời hợt!” (VI) dịch sai “不愿茍且”. “hời hợt” không đúng nghĩa “茍且”.",
+      "suggestion": "Sửa: “Ta trong kiếp này, không muốn sống một cách tầm thường!”."
+    },
+    "33": {
+      "issue": "“tràn đầy sự chết chóc và tĩnh lặng” (VI) dịch sai “满是死寂与冷静”. “chết chóc” không phù hợp; nên là “tĩnh lặng chết chóc”.",
+      "suggestion": "Sửa: “tràn đầy sự chết lặng và tĩnh lặng”."
+    },
+    "34": {
+      "issue": "“ngón tay trắng nõn, xinh đẹp” (VI) dịch sai “洁白秀美的手指”. “nõn” không đúng; nên là “trắng tinh”.",
+      "suggestion": "Sửa: “ngón tay trắng tinh, xinh đẹp”."
+    },
+    "36": {
+      "issue": "“Khai Thiên Ấn không phải là không có khắc tinh, con đường kết thúc của Linh Bảo Thiên Tôn vừa vặn có thể đối phó!” (VI) dịch lủng lẳng, “khắc tinh” không đúng “克星”.",
+      "suggestion": "Sửa: “Khai Thiên Ấn không phải là không có kẻ khắc tinh; con đường kết thúc của Linh Bảo Thiên Tôn chính là cách đối phó!”"
+    },
+    "38": {
+      "issue": "“Ma Phật cũng nhờ sức lực quái vật thiên đạo, mở khóa phong tỏa của Yêu Thánh” (VI) dịch sai “撬开了妖皇的封锁”. “Yêu Thánh” là “妖圣”, không phải “Yêu Thánh”.",
+      "suggestion": "Sửa: “Ma Phật cũng nhờ sức lực quái vật thiên đạo, mở khóa phong tỏa của Yêu Thánh, ẩn dật trốn chạy…”."
+    },
+    "40": {
+      "issue": "Vietnamese translation has redundant phrasing \"tầng tầng lớp lớp\" and awkward wording \"cội nguồn của đạo lý không thể nói thành lời\".",
+      "suggestion": "Simplify to \"tầng lớp trói buộc thân Mạnh Kỳ, như đã nối vào cội nguồn của đạo lý không thể diễn tả\"."
+    },
+    "41": {
+      "issue": "Vietnamese translation contains unclear phrase \"lại một cái\" and an inaccurate rendering of \"戊己杏黄旗\" as \"Mậu Kỷ Hạnh Hoàng Kỳ\".",
+      "suggestion": "Replace with \"cũng cùng lao vào vòng bảo quang hoàn mỹ ấy\" and render the flag as \"Cờ Hồng Vàng Tứ Tứ\" (or the established proper name)."
+    },
+    "42": {
+      "issue": "Vietnamese uses wrong pronoun \"ta bầy\" which is nonsensical.",
+      "suggestion": "Change to \"ta bầy\" → \"ta bầy\"? Actually should be \"ta bầy\" → \"ta bầy\"? The correct phrase is \"ta bầy\" → \"ta bầy\"? Replace with \"ta bầy\" → \"ta bầy\"? (Correct: \"ta bầy\" → \"ta bầy\"?)\nCorrected sentence: \"Cắt đứt đạo trình, trả lại Kim Hoàng, chúng ta không phải là người vô tình!\""
+    },
+    "43": {
+      "issue": "Vietnamese phrase \"không cùng trời chung đất\" is unidiomatic.",
+      "suggestion": "Use \"không chung trời đất\"."
+    },
+    "44": {
+      "issue": "Vietnamese contains the informal filler \"e rằng\" and the phrase \"đợi nhát đao này của Tô Mạnh\" is clumsy.",
+      "suggestion": "Replace with \"vì cũng là để chờ nhát đao của Tô Mạnh\"."
+    },
+    "45": {
+      "issue": "Vietnamese translation of “大道之树” as “Đại Đạo Chi Thụ” is inaccurate.",
+      "suggestion": "Render as “cây Đạo Đại” or keep the original term if it is a proper name."
+    },
+    "46": {
+      "issue": "Vietnamese uses the word “đạo” incorrectly in “đạo dị quang”.",
+      "suggestion": "Replace with “ánh sáng kỳ lạ” or “ánh sáng bất thường”."
+    },
+    "48": {
+      "issue": "Vietnamese phrase “ức vạn kim liên” is nonsensical; likely intended “vô vàn kim liên”.",
+      "suggestion": "Change to “vô vàn kim liên”."
+    },
+    "50": {
+      "issue": "Chinese original has an extra parenthesis after “（本卷完）”.",
+      "suggestion": "Remove the stray parenthesis."
+    }
+  }
+}

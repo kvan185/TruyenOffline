@@ -1,0 +1,45 @@
+{
+  "id": 1267,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "40": {
+      "issue": "Câu tiếng Việt \"... trong vòng một hai năm tăng lên đáng kể\" thiếu từ \"đến\" và dấu gạch nối, gây khó hiểu.",
+      "suggestion": "Sửa thành \"... trong vòng một‑hai năm tăng lên đáng kể\" hoặc \"... trong vòng một đến hai năm tăng lên đáng kể\"."
+    },
+    "44": {
+      "issue": "Cụm \"Đối với con người của Tề Chính Ngôn\" không tự nhiên, gây lủng lẳng về nghĩa.",
+      "suggestion": "Thay bằng \"Về tính cách của Tề Chính Ngôn\" hoặc \"Đối với Tề Chính Ngôn, Mạnh Kỳ rất tin tưởng\"."
+    },
+    "46": {
+      "issue": "Câu \"Có những chuyện không phải giả vờ như chưa từng xảy ra là có thể thực sự phớt lờ được\" cú pháp lủng lẳng, không rõ nghĩa.",
+      "suggestion": "Sửa thành \"Có những chuyện không thể chỉ bằng cách giả vờ như chưa từng xảy ra mà thực sự phớt lờ được\"."
+    },
+    "47": {
+      "issue": "Cụm \"nhìn Mạnh Kỳ một cái sâu thẳm\" và \"quay người bước vào sâu trong dãy sơn mạch đỏ thẫm\" không chuẩn, gây rối ngữ pháp.",
+      "suggestion": "Thay bằng \"nhìn Mạnh Kỳ một cách sâu thẳm\" và \"quay người bước vào sâu trong dãy sơn mạch đỏ thẫm\"."
+    },
+    "50": {
+      "issue": "Câu \"Bỉ Ngạn Phong Ấn tự có một phần linh tính\" dùng từ \"phần\" không cần thiết; \"bắt chước khí tức của ta\" không tự nhiên.",
+      "suggestion": "Sửa thành \"Bỉ Ngạn Phong Ấn tự có linh tính\" và \"ngươi tốt nhất nên biến hóa, bắt chước hương khí của ta hoặc của nơi này\"."
+    },
+    "52": {
+      "issue": "Cụm \"khóe môi hắn từ từ cong lên\" không đúng cách diễn đạt; nên dùng \"cúm lên\".",
+      "suggestion": "Thay bằng \"khóe môi hắn từ từ cúm lên\"."
+    },
+    "53": {
+      "issue": "Thuật ngữ \"Bát Ngải Cửu Vận chuyển\" không có nghĩa, gây nhầm lẫn.",
+      "suggestion": "Sửa thành \"Bát Ngải Cửu Vận\" (hoặc cụm từ đúng trong ngữ cảnh gốc)."
+    },
+    "55": {
+      "issue": "Có lỗi chính tả \"e rằng\" và tên địa danh \"Cửu U\" không chuẩn; nên là \"Cửu Dư\".",
+      "suggestion": "Sửa thành \"... nhưng sắp tới là rằng còn nguy hiểm hơn trước... Cửu Dư, trở về Ngọc Hư Cung!\""
+    },
+    "58": {
+      "issue": "Dòng thiếu dấu ngoặc đóng và câu cú không trọn vẹn; \"cảm giác\" nên là \"cảm giác tà ác\".",
+      "suggestion": "Thêm dấu ngoặc đóng và sửa thành \"Ánh mắt nhìn ra ngoài dãy sơn mạch đỏ thẫm, sáu cảm giác tà ác đáng sợ bật lên trong lòng.\""
+    }
+  }
+}

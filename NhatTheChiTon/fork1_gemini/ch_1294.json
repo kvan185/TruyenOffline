@@ -1,0 +1,49 @@
+{
+  "id": 1294,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "3": {
+      "issue": "Dịch nhầm Hắc Tinh Tử thành 赤精子 (Xích Tinh Tử)",
+      "suggestion": "Xích Tinh Tử"
+    },
+    "16": {
+      "issue": "Dịch sai mảng màu sắc '青色空蒙' (thanh sắc không mông)",
+      "suggestion": "hoặc xanh biếc mờ ảo"
+    },
+    "17": {
+      "issue": "Dịch sai '未来星宿佛祖金身' (vị trí từ ngữ bị lộn)",
+      "suggestion": "kim thân của Tương Lai Tinh Tú Phật Tổ"
+    },
+    "24": {
+      "issue": "Lỗi chính tả tên trận đánh 'Lâm Sơn' và dịch sai tên nhân vật 'Từ Hiền', 'A Nan Già Diệt'",
+      "suggestion": "trận Linh Sơn, Từ Hàng, A Nan Ca Diếp"
+    },
+    "26": {
+      "issue": "Lỗi chính tả 'Kim Giao Kỉ' và tên nhân vật 'Tam Tiêu nương nương'",
+      "suggestion": "Kim Giao Tiễn, Tam Tiêu Nương Nương"
+    },
+    "37": {
+      "issue": "Dịch sai '妖皇' (Yêu Hoàng) thành 'Hoàng Yêu' và lỗi chính tả 'Trân Vũ'",
+      "suggestion": "Yêu Hoàng, Chân Vũ"
+    },
+    "41": {
+      "issue": "Cụm từ 'đại thần thông giả' lậm cấu trúc Hán việt, 'thời quang' giữ nguyên gốc Hán.",
+      "suggestion": "Thay 'đại thần thông giả' thành 'đại thần thông', 'thời quang như nước' thành 'dòng thời gian như nước'."
+    },
+    "42": {
+      "issue": "Dùng 'thuần bạch' và 'hắc ám' trong văn cảnh này hơi cứng, chưa thuần Việt.",
+      "suggestion": "Sửa thành 'trắng xóa như tuyết lại tựa đen kịt một màu'."
+    },
+    "44": {
+      "issue": "Từ 'chống đỡ' chưa đủ lực để diễn tả việc kháng cự sự ăn mòn của thời gian cấp độ Đại La/Bỉ Ngạn, 'thời quang' lặp lại.",
+      "suggestion": "Sửa 'chống đỡ sự xói mòn của thời quang' thành 'để chống lại sự xâm thực của thời gian'."
+    },
+    "45": {
+      "issue": "Từ 'vàng úa' chưa chuẩn xác miêu tả ánh nến u ám, cũ kỹ.",
+      "suggestion": "Sửa 'vàng úa' thành 'hổ phách' hoặc 'u ám'."
+    }
+  }
+}

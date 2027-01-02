@@ -1,0 +1,33 @@
+{
+  "id": 1321,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "13": {
+      "issue": "Dùng từ 'tứ liệt' chưa chuẩn xác nghĩa gốc của '肆掠混乱' (hoành hành, bừa bãi và hỗn loạn).",
+      "suggestion": "hoành hành hỗn loạn"
+    },
+    "15": {
+      "issue": "Dịch nhầm '岁月中诞生了“岁月老祖”' thành 'trong dòng thời gian sinh ra “Tuổi Tháng Lão Tổ”' và '太极图卷成了“道德童子”' thành 'Đạo Đắc cuộn thành'.",
+      "suggestion": "Thái Cực Đồ Quyển thành “Đạo Đức Đồng Tử”, trong dòng thời gian sinh ra “Tuế Nguyệt Lão Tổ”"
+    },
+    "20": {
+      "issue": "Lỗi lặp từ 'tay hữu phải'.",
+      "suggestion": "tay phải"
+    },
+    "28": {
+      "issue": "Dịch từ '大日星辰' (nhật nguyệt tinh thần / đại nhật tinh thần) thành 'nhật lớn sao trời' nghe thô và cứng.",
+      "suggestion": "đại nhật tinh thần"
+    },
+    "33": {
+      "issue": "Cụm 'Khi mảng mây Kiếm Thánh ngày một thu hẹp' dịch sai hoàn toàn câu gốc '诛仙剑阵不断收缩' (Tru Tiên Kiếm Trận không ngừng thu nhỏ).",
+      "suggestion": "Tru Tiên Kiếm Trận không ngừng thu hẹp"
+    },
+    "35": {
+      "issue": "Dịch '岁月老祖' thành 'Tuổi Nguyệt Lão Tổ' chưa đúng, tên vị này là Tuế Nguyệt Lão Tổ.",
+      "suggestion": "Tuế Nguyệt Lão Tổ"
+    }
+  }
+}

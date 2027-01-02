@@ -1,0 +1,121 @@
+{
+  "id": 1341,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 28,
+  "flagged": {
+    "4": {
+      "issue": "“Thời quang” không phải là cách dịch đúng của “时光”.",
+      "suggestion": "Sửa thành “Thời gian như nước, năm tháng biến đổi, Ninh Tân Thành năm Thiên Nhạc thứ ba mươi bảy.”"
+    },
+    "7": {
+      "issue": "Dịch câu “仙人抚我顶，结发授长生。” sai: “phủ đỉnh” và “kết phát” không đúng nghĩa.",
+      "suggestion": "Dịch là “Tiên nhân xoa đầu tôi, buộc tóc trao trường sinh.”"
+    },
+    "8": {
+      "issue": "“hí kịch” không phản ánh nghĩa của “戏谑” (trêu chọc, châm biếm).",
+      "suggestion": "Thay thành “không hiểu vì sao mang theo một chút châm biếm.”"
+    },
+    "12": {
+      "issue": "“tâm đầu cuồng nhảy” là cách diễn đạt lủng củng, không đúng nghĩa của “心头狂跳”.",
+      "suggestion": "Sửa thành “tâm trí đập rộn ràng” hoặc “tim đập mạnh”."
+    },
+    "13": {
+      "issue": "“tia tử ý” không đúng với “紫意” (ánh tím, màu tím).",
+      "suggestion": "Dịch là “ánh tím lạ lùng” hoặc “sắc tím kỳ bí”."
+    },
+    "14": {
+      "issue": "“Tứ mục giao tiếp” dịch sai “四目交接” (bốn mắt giao nhau).",
+      "suggestion": "Dịch là “Bốn ánh mắt giao nhau, ánh nhìn va chạm”."
+    },
+    "23": {
+      "issue": "“nơi chôn nhau cắt rốn” không phản ánh nghĩa của “出生的地方” (nơi sinh ra).",
+      "suggestion": "Sửa thành “nơi sinh ra”."
+    },
+    "25": {
+      "issue": "“tại hạ đi bái kiến gia sư trước” dịch sai “在下先去拜见家师”。",
+      "suggestion": "Dịch là “tôi sẽ đi bái gặp sư phụ trước”."
+    },
+    "27": {
+      "issue": "“hít hà cảm khái” không đúng nghĩa của “啧啧感慨”.",
+      "suggestion": "Dịch là “rên rỉ cảm thán”."
+    },
+    "29": {
+      "issue": "Câu dịch quá lộn xộn, không truyền tải đúng nghĩa của câu gốc, có nhiều từ ngữ không hợp ngữ pháp và nghĩa sai (ví dụ: “cái nhìn coi trời bằng vung”).",
+      "suggestion": "Dịch lại: “Các chủ đảo trong bảy mươi hai đảo lân cận đều kính trọng Kỷ thiếu, thường hỏi thăm sức khỏe của ông, rõ ràng là kính sợ sư phụ phía sau hắn, không dám có bất kỳ hành động nào. Nếu không phải là người trong giới tiên, với quan điểm tự cao như vậy, sao có thể như vậy?”"
+    },
+    "40": {
+      "issue": "VI: “giọng nói kích động” dùng từ không phù hợp, nghĩa “kích động” không đúng ngữ cảnh của câu.",
+      "suggestion": "Thay bằng “giọng nói kích lệ” hoặc “giọng nói hân hoan”."
+    },
+    "43": {
+      "issue": "VI: “toát ra một thân hàn hãn” là cách diễn đạt lủng củng, không tự nhiên.",
+      "suggestion": "Dùng “toát ra một luồng lạnh hàn” hoặc “đột nhiên lạnh hùng”."
+    },
+    "44": {
+      "issue": "VI: “bỗng thêm vài phần thương cảm” dịch không chuẩn, “thương cảm” không đúng nghĩa của “沧桑”.",
+      "suggestion": "Thay bằng “bỗng thêm vài nét hoài niệm” hoặc “bỗng mang trong giọng điệu đượm buồn”."
+    },
+    "45": {
+      "issue": "VI: “đại hỉ quá vọng” là cách dịch lỗi, “quá vọng” không có nghĩa.",
+      "suggestion": "Dùng “vui mừng tràn ngập” hoặc “phấn khích vô cùng”."
+    },
+    "46": {
+      "issue": "VI: “Kẽo kẹt một tiếng” không đúng ngữ pháp, “kẽo kẹt” là trạng từ, cần một danh từ.",
+      "suggestion": "Viết lại thành “Một tiếng kẽo kẹt, Kỷ Hưng nghe thấy tiếng cửa mở…”."
+    },
+    "47": {
+      "issue": "VI: “cảnh giới như thường, không thể nhìn ra sâu cạn” câu cú cồng kềnh, không mạch lạc.",
+      "suggestion": "Cải thành “cảnh giới vẫn bình thường, không thể nhận ra sâu sắc”."
+    },
+    "48": {
+      "issue": "VI: “Ta họ Hà tên Mộ” thiếu dấu phẩy, gây nhầm lẫn.",
+      "suggestion": "Viết “Ta họ Hà, tên Mộ”."
+    },
+    "50": {
+      "issue": "VI: “đây chẳng phải là kiếm tiên…?” dùng “chẳng phải” thừa thãi, làm câu lủng củng.",
+      "suggestion": "Xóa “chẳng” thành “Đây không phải là kiếm tiên…?”."
+    },
+    "52": {
+      "issue": "VI: “trước mắt” vị trí không hợp lý, gây rối nghĩa.",
+      "suggestion": "Chuyển thành “Vị sư phụ ẩn cư trên đảo nhỏ, cuộc sống giản dị, mà lại chính là ‘Thiên Khuyết Kiếm’ Hà Mộ!”."
+    },
+    "53": {
+      "issue": "VI: “các sư thúc, sư tỷ” không phải là cách gọi chuẩn trong ngữ cảnh này.",
+      "suggestion": "Thay bằng “các sư huynh, sư chị”."
+    },
+    "57": {
+      "issue": "VI: “thu liễm ý niệm” dịch không chuẩn, “thu liễm” không có nghĩa trong câu.",
+      "suggestion": "Dùng “thu liễm suy nghĩ” hoặc “thu liễm tâm trí”."
+    },
+    "60": {
+      "issue": "VI: “Kỳ Hưng” viết sai họ tên, nên đồng nhất với “Kỷ Hưng”.",
+      "suggestion": "Sửa thành “Kỷ Hưng”."
+    },
+    "61": {
+      "issue": "VI: “đầu tiên trong Chân Thực Giới thời cận đại tự chứng Truyền Thuyết” câu dài, cấu trúc lủng củng, không rõ nghĩa.",
+      "suggestion": "Rút gọn thành “được xem là vị đại năng đầu tiên trong Chân Thực Giới tự chứng Truyền Thuyết thời cận đại”."
+    },
+    "62": {
+      "issue": "VI: “cách biệt” dùng không đúng ngữ cảnh, nên là “cách nhau”.",
+      "suggestion": "Thay bằng “không biết cách nhau bao nhiêu tầng trời đất”."
+    },
+    "64": {
+      "issue": "VI: “đến tận răng” là lỗi dịch, không có nghĩa trong câu.",
+      "suggestion": "Xóa “đến tận răng”, giữ lại “cũng cung kính”."
+    },
+    "66": {
+      "issue": "Còn sót chữ Hán; VI: “Sư tổ không hề陨落” lẫn lộn tiếng Trung và tiếng Việt.",
+      "suggestion": "Viết đầy đủ bằng tiếng Việt: “Sư tổ không hề sụp đổ”."
+    },
+    "67": {
+      "issue": "VI: “theo lời dặn của Hà Vũ” tên nhân vật sai, nên là “Hà Mộ”.",
+      "suggestion": "Sửa thành “theo lời dặn của Hà Mộ”."
+    },
+    "68": {
+      "issue": "VI: “bức tượng đất nặn” dùng từ không chuẩn, nên là “đất nặn”.",
+      "suggestion": "Viết “tượng đất nặn”."
+    }
+  }
+}

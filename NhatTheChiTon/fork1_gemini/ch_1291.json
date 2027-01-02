@@ -1,0 +1,117 @@
+{
+  "id": 1291,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'tựa như long phượng bao quanh tề tụ' chưa mượt, 'tề tụ' hợp với nhân vật hơn là linh vật bao quanh.",
+      "suggestion": "tựa như long phượng vờn quanh chầu về."
+    },
+    "3": {
+      "issue": "Từ 'Kiếm Cổ Nhân Hoàng' bị lộn trật tự gốc, Hán Việt ngược.",
+      "suggestion": "eo treo Nhân Hoàng cổ kiếm"
+    },
+    "4": {
+      "issue": "Cấu trúc 'đạo đạo quang sắc bay lên' và 'trận trận địa minh' lậm convert, dịch thoát ý hơn.",
+      "suggestion": "Từng đạo hào quang trên Phong Thiên Đài bừng sáng, chấn động cả cương vực Đại Chu, phát ra từng hồi tiếng gầm từ lòng đất"
+    },
+    "7": {
+      "issue": "Lỗi gõ phím 'occupy' dính chữ '占垩据'",
+      "suggestion": "lựa chọn từ 'chiếm cứ' hoặc 'chiếm giữ'."
+    },
+    "10": {
+      "issue": "Dịch nhầm 'Bảng Thánh Phong' (đảo trật tự của Phong Thần Bảng), 'từng vị đại năng thần thông' thiếu từ.",
+      "suggestion": "Phong Thần Bảng vẫn lơ lửng trong ánh vàng pha lẫn thanh quang... từng vị đại năng đại thần thông"
+    },
+    "12": {
+      "issue": "Lỗi dịch từ 'Bảng Thánh Phong' và 'khí máy của Bệ Phong Thiên bị kéo lên' sai nghĩa gốc (气机牵引 là khí cơ牽引/hô ứng với nhau).",
+      "suggestion": "Ánh vàng ngày càng rực rỡ, Phong Thần Bảng hô ứng khí cơ với Phong Thiên Đài..."
+    },
+    "14": {
+      "issue": "Giữ nguyên cụm Hán Việt 'phong bình lãng tĩnh' nghe văn phong không mượt.",
+      "suggestion": "Toàn bộ quá trình gió êm sóng lặng, hoàn toàn không gợn sóng!"
+    },
+    "16": {
+      "issue": "Dùng từ 'tĩnh tĩnh' không chuẩn tiếng Việt.",
+      "suggestion": "lặng lẽ nhìn xuống cảnh tượng này"
+    },
+    "22": {
+      "issue": "Lỗi gõ '完成垩人道统天' (chữ 垩 lọt vào), 'Đường Vương lan tỏa' (Vương đạo bị dịch thành Đường Vương), 'của người Đế'.",
+      "suggestion": "hoàn thành bước đầu tiên của nhân đạo thống thiên."
+    },
+    "24": {
+      "issue": "Tên bảo vật dùng bất nhất, đoạn trên dịch Phong Thần Bảng, đoạn này lại thành Bảng Thánh Phong.",
+      "suggestion": "Cao Lãn trang trọng mà thành kính đặt Phong Thần Bảng lên tế đài."
+    },
+    "26": {
+      "issue": "Lỗi gõ '喷垩薄而出' và dịch 'mọi sơn hà, sông ngòi... mỗi châu phủ huyện村 (quên dịch chữ thôn)'.",
+      "suggestion": "chỉ thấy từng luồng địa khí phun trào, sắc nâu vàng, kết nối thành những con long mạch lan tràn khắp Đại Chu"
+    },
+    "31": {
+      "issue": "Dịch 'rồng mạch Địa Độc khí hỗn loạn và khí vận Thanh Quang của Trời theo đuổi Bệ Phong Thiên đang dần rạn nứt' rất lủng củng và sai nghĩa.",
+      "suggestion": "long mạch địa trọc khí và thanh quang khí vận của trời vốn đang cuồn cuộn hướng về Phong Thiên Đài bỗng chốc hỗn loạn, sắp sửa phân liệt tan rã."
+    },
+    "33": {
+      "issue": "Lỗi gõ từ '果垩然'.",
+      "suggestion": "Quái vật Thiên Đạo quả nhiên đã tới đúng như dự đoán."
+    },
+    "35": {
+      "issue": "Dịch 'tự như gương mặt' sai chữ '镜面' (mặt gương).",
+      "suggestion": "Ánh sáng này ngưng tụ lại tựa như một tấm gương"
+    },
+    "36": {
+      "issue": "Dịch 'thế giới Phong Lịch phương Đông, định đoạt được' sai hoàn toàn bối cảnh Thanh Đế.",
+      "suggestion": "Thanh Đế trực tiếp ra tay bên trong Đông Phương Lưu Ly Thế Giới, định trụ quái vật Thiên Đạo!"
+    },
+    "38": {
+      "issue": "Lỗi gõ từ '中垩央'.",
+      "suggestion": "bù đắp cho những tầng trung tâm bị phá hủy"
+    },
+    "40": {
+      "issue": "VI: “Oanh long!” is a mistranslation of the Chinese onomatopoeia “轰隆”.",
+      "suggestion": "Replace with “Hống long!”"
+    },
+    "41": {
+      "issue": "VI: “một mảnh hủ ám” is a typo; the intended phrase is “một màn âm u”.",
+      "suggestion": "Sửa thành “một màn âm u”."
+    },
+    "44": {
+      "issue": "VI: “vận chuyển” (to transport) is incorrect for the context of “运转”.",
+      "suggestion": "Thay bằng “vận hành”."
+    },
+    "45": {
+      "issue": "VI: “tựa như đã ngủ say” should be “tựa như đã ngủ say”. Also “Cửu U” is a mistranslation of “九幽”; the proper term is “Cửu Hầm”.",
+      "suggestion": "Sửa thành “tựa như đã ngủ say” và “ở Cửu Hầm”."
+    },
+    "49": {
+      "issue": "VI: “quyền bính” contains a typo; the correct word is “quyền bính”.",
+      "suggestion": "Sửa thành “quyền bính”."
+    },
+    "50": {
+      "issue": "VI: “Cửu U” should be “Cửu Hầm”. Also “chi khu” is a typo for “khu”.",
+      "suggestion": "Sửa thành “Cửu Hầm” và “khu”."
+    },
+    "51": {
+      "issue": "VI: “đạo lôi đình” is redundant; the proper phrase is “đạo lôi”.",
+      "suggestion": "Sửa thành “đạo lôi”."
+    },
+    "56": {
+      "issue": "VI: “Phòng Thần Bảng” should be “Phong Thần Bảng”. “sắc phong” is a mistranslation; the correct phrase is “được phong”.",
+      "suggestion": "Sửa thành “Phong Thần Bảng” và “được phong”."
+    },
+    "60": {
+      "issue": "VI: “ùng ùng ùng!” does not match the Chinese “嗡嗡嗡！” which is rendered elsewhere as “Oong oong oong!”.",
+      "suggestion": "Thay bằng “Oong oong oong!”."
+    },
+    "61": {
+      "issue": "VI: “thanh trường đao” is a word order error; the correct term is “đao trường”.",
+      "suggestion": "Sửa thành “đao trường”."
+    },
+    "69": {
+      "issue": "VI: Dòng dịch thiếu dấu ngoặc đóng và câu dịch không đúng nghĩa. “不愧是旷世枭雄。” nghĩa là “Xứng đáng là một anh hùng kiệt xuất thời đại.”",
+      "suggestion": "Thêm dấu ngoặc đóng và dịch lại: “Xứng đáng là một anh hùng kiệt xuất thời đại.”"
+    }
+  }
+}

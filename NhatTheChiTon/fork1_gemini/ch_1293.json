@@ -1,0 +1,49 @@
+{
+  "id": 1293,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 40,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Từ 'bạch hạc thần tú' lậm cấu trúc Hán, 'thần tú' (神骏) ở đây là tuấn mã/chim chóc khỏe mạnh, phong thái tuấn tú.",
+      "suggestion": "một con bạch hạc thần dũng ngậm hộp ng玉..."
+    },
+    "10": {
+      "issue": "Dịch 'thần lục' thành 'thần lược' ở đầu câu là sai.",
+      "suggestion": "Thần lục rơi xuống..."
+    },
+    "11": {
+      "issue": "Dùng 'nhị thập tứ phẩm thần lục' không đồng nhất với các câu khác dịch là '24 phẩm thần lục' hoặc giữ nguyên 'hai mươi bốn phẩm thần lục'.",
+      "suggestion": "để cho hai mươi bốn phẩm thần lục bao quanh thân mình..."
+    },
+    "13": {
+      "issue": "'thanh húc' là từ Hán Việt lạ hoặc gõ sai chính tả của thanh hồng/thanh quang (青虹).",
+      "suggestion": "một đạo cầu vồng xanh xuyên vào..."
+    },
+    "19": {
+      "issue": "'ngự cao ngắm xét' là văn phong tối nghĩa, lậm convert.",
+      "suggestion": "nay trẫm Cao Lãm, lấy thân phận thống trị Đại Chu và vạn phương thiên tử..."
+    },
+    "21": {
+      "issue": "'Tử quang lên lên' lủng củng, 'sao lắc lay' sai chính tả.",
+      "suggestion": "Tử quang dâng trào, quần tinh dao động..."
+    },
+    "22": {
+      "issue": "'thân mang ấn thược' sai nghĩa chữ 'ấn绶' (ấn thụ - dây ấn và ấn tín).",
+      "suggestion": "thân mang ấn thụ..."
+    },
+    "24": {
+      "issue": "Tên nhân vật nhảy múa giữa 'Hê Nga' và 'Hy Nga' (chỗ này dùng Hê Nga, chỗ khác dùng Hy Nga). 'Bão Bộ' là lỗi convert chữ 雷部 (Lôi Bộ).",
+      "suggestion": "xứng làm Lôi Bộ Thiên Tôn..."
+    },
+    "25": {
+      "issue": "'Thần Tôn Bão Bộ' và 'chi phong' (sắc phong lại dịch thành chi phong) là lỗi convert nặng.",
+      "suggestion": "tức Tử Vi Tinh Chủ, Đấu Mẫu Nguyên Quân, Cửu Thiên Huyền Nữ, Lôi Bộ Thiên Tôn... cũng chỉ có thể sắc phong hai vị..."
+    },
+    "30": {
+      "issue": "Câu văn của nhân vật dịch quá lủng củng và sai lệch biểu đạt.",
+      "suggestion": "Thần Hy Nga khấu tạ ân đức của Nhân Hoàng, nhất định dốc lòng đi theo, vận dụng quyền lực, công chính chấp pháp."
+    }
+  }
+}

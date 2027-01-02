@@ -1,0 +1,117 @@
+{
+  "id": 1278,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "3": {
+      "issue": "“妖妖皆知” được dịch thành “yêu yêu đều biết”, sai nghĩa và lặp từ.",
+      "suggestion": "Dịch là “yêu tộc đều biết”."
+    },
+    "4": {
+      "issue": "Câu “Thảo nào ta chưa từng nghe.” không có nghĩa, dịch sai “难怪我没听说过”。",
+      "suggestion": "Dịch thành “Thật là tôi chưa từng nghe.”"
+    },
+    "6": {
+      "issue": "“chu toàn” là lỗi chính tả, phải là “chú toàn”.",
+      "suggestion": "Sửa thành “chú toàn”."
+    },
+    "10": {
+      "issue": "“Cường như sư phụ nhà ta” cấu trúc không tự nhiên, nên dùng “của tôi”.",
+      "suggestion": "Sửa thành “Cường như sư phụ của tôi”."
+    },
+    "12": {
+      "issue": "“Yêu Hoàng và Yêu Thánh” dịch không đúng ngữ cảnh, nên giữ nguyên “妖皇” và “妖圣”.",
+      "suggestion": "Dịch là “Yêu Hoàng và Yêu Thánh”."
+    },
+    "14": {
+      "issue": "Nhiều lỗi dịch: “九头虫” dịch thành “Cửu Đầu Sùng” (sai), “天狗一族的哮天小圣” dịch thành “Tiểu Thánh Hạo Thiên của tộc Thiên Khuyển” (không nhất quán), câu văn rối rắm, không truyền tải nghĩa gốc.",
+      "suggestion": "Dịch lại: “Sau khi Hà Thiên Thượng Đế diệt vong, kỷ nguyên cuối cùng của Thái Cổ tan vỡ, lúc ấy Cửu Đầu Trùng (九头虫) được Yêu Hoàng bảo hộ, sống tới thời đại hiện tại, đổi tên thành Cửu Đầu Trùng. Sau đó vì một bảo vật Phật Bảo Xá Lợi tranh chấp với Tề Thiên Đại Thánh, hắn mời người giúp đánh mạnh, và cuối cùng bị Tiểu Thánh Hào Thiên của tộc Thiên Khuyển cắn mất một đầu. Khi vết thương lành, hắn theo Yêu Thánh Nương Nương lên Linh Sơn và chết trong Vạn Phật Đồng Trụy.”"
+    },
+    "15": {
+      "issue": "Câu “Hạo Thiên Khuyển xuất thân từ tộc Thiên Khuyển” lặp từ “Khuyển”.",
+      "suggestion": "Sửa thành “Hạo Thiên xuất thân từ tộc Thiên Khuyển”."
+    },
+    "16": {
+      "issue": "“Hạo Thiên sư huynh” dịch không chuẩn, “师兄” nên là “sư huynh”.",
+      "suggestion": "Sửa thành “sư huynh”."
+    },
+    "17": {
+      "issue": "Dịch sai nhiều chỗ: “Tề Thiên Đại Thánh Cửu Đầu” (không có trong nguyên bản), “hồ Bi Bô Đàm” (碧波潭) dịch thành “Bi Bô Đàm”, “hậu du” (后裔) dịch thành “dòng máu hậu du”.",
+      "suggestion": "Dịch lại: “Từ khi Cửu Đầu Đại Thánh (九头大圣) thất bại tại hồ Bi Bô Đàm, hắn chưa bao giờ trở lại, kể cả hậu du cũng chưa tới thăm. Rõ ràng có một hang phủ khác, và di tích cổ ở đó mang một vài đặc trưng thời đại đầu, tỏa ra hương khí hoang vắng, đồng thời khắc các họa tiết đầu chim Cửu Đầu, phù hợp mọi manh mối.”"
+    },
+    "20": {
+      "issue": "“bẩm báo” không đúng, nên dùng “báo”.",
+      "suggestion": "Sửa thành “báo”."
+    },
+    "22": {
+      "issue": "“liếc nhìn Hà Mộ một cái” thừa “một cái”.",
+      "suggestion": "Sửa thành “liếc nhìn Hà Mộ”."
+    },
+    "24": {
+      "issue": "Câu “Bất luận là mẫu thân ta là Huy Quang Tiểu Thánh” sai hoàn toàn, “Bất luận” phải là “Bất kể”.",
+      "suggestion": "Sửa thành “Bất kể tôi là Huy Quang Tiểu Thánh”."
+    },
+    "25": {
+      "issue": "“lừa dối thiên hạ” không phản ánh nghĩa gốc “瞒天过海”。",
+      "suggestion": "Dịch là “làm cho mọi người không biết”."
+    },
+    "26": {
+      "issue": "“Yêu Tộc chưa ngưng kết chân thân” câu không trôi, nên là “Yêu Tộc chưa đạt tới ngưng kết chân thân”.",
+      "suggestion": "Sửa thành “Yêu Tộc chưa đạt tới ngưng kết chân thân”."
+    },
+    "29": {
+      "issue": "Câu dịch rối rắm, không truyền đạt “他算出了天机，知道九头虫遗府将要回归”。",
+      "suggestion": "Dịch lại: “Hắn đã tính ra thiên cơ, biết rằng di phủ của Cửu Đầu Trùng sắp trở lại, trong khi bản thân là tiêu điểm của chư thiên vạn giới, mọi hành động đều thu hút vô số sự chú ý, nên phái đệ tử chưa đạt Pháp Thân ra đi du hành để cùng tham gia.”"
+    },
+    "31": {
+      "issue": "“若有所思想着” dịch sai, nên là “nếu đang suy nghĩ”.",
+      "suggestion": "Sửa thành “Nếu Hà Mộ đang suy nghĩ”."
+    },
+    "34": {
+      "issue": "“quen thuộc với mưu định nhi hậu động” dịch không đúng nghĩa của “习惯谋定而后动”。",
+      "suggestion": "Dịch là “quen thói quen suy tính kỹ lưỡng trước khi hành động”."
+    },
+    "37": {
+      "issue": "“cô lậu quả văn này” là dịch sai hoàn toàn, không có trong nguyên bản.",
+      "suggestion": "Dịch lại: “Cho nên, không cần mời kẻ cô độc, ít hiểu biết này.”"
+    },
+    "38": {
+      "issue": "Câu “có mặt mũi nào mà về nhà?” không có nghĩa, dịch sai “有何面目回家”。",
+      "suggestion": "Dịch là “Nếu thất bại, chúng ta sẽ có gì để xứng đáng trở về nhà?”"
+    },
+    "41": {
+      "issue": "Câu \"không sợ bị các hạ qua cầu rồi phá cầu\" dùng đại từ \"các hạ\" không phù hợp và cấu trúc câu lủng lẳng, gây khó hiểu.",
+      "suggestion": "Sửa thành \"không sợ bị các hạ qua cầu rồi phá cầu\" → \"không sợ các hạ qua cầu rồi phá cầu\" hoặc \"không sợ bị các hạ qua cầu rồi phá hỏng\"."
+    },
+    "46": {
+      "issue": "Cụm \"lộ ra vài phần tình thái thiếu nữ\" không tự nhiên; \"tình thái\" không đúng ngữ cảnh.",
+      "suggestion": "Thay bằng \"lộ ra vài nét tình cảm thiếu nữ\" hoặc \"lộ ra một vài dấu hiệu của cô gái trẻ\"."
+    },
+    "47": {
+      "issue": "Dùng từ \"tâm thần\" không chuẩn; nên dùng \"tâm hồn\" hoặc \"tâm trí\".",
+      "suggestion": "Sửa thành \"thu liễm tâm hồn\" hoặc \"thu liễm tâm trí\"."
+    },
+    "49": {
+      "issue": "Câu dài có nhiều lỗi: \"đạo nhân quả mạnh nhất thiên hạ, có phần thần kỳ Bỉ Ngạn\" không mạch lạc; \"làm lộ bí mật di tích\" sai cấu trúc; thiếu từ \"của\" sau \"di tích\".",
+      "suggestion": "Sửa thành \"...đã thành Pháp Thân, đạo nhân quả mạnh nhất thiên hạ, có phần thần kỳ Bỉ Ngạn; nếu ta và ngươi thề giao ước, ngay tức thì hắn sẽ cảm nhận được, lộ bí mật của di tích Tề Thiên Đại Thánh Cửu Đầu.\""
+    },
+    "50": {
+      "issue": "Cụm \"không hiểu sao lại thấy hãnh diện thay\" có từ thừa \"thay\".",
+      "suggestion": "Xóa \"thay\": \"không hiểu sao lại thấy hãnh diện\"."
+    },
+    "51": {
+      "issue": "Cụm \"đi vòng qua Ngài\" không tự nhiên; \"đi vòng qua\" không phù hợp với ngữ cảnh.",
+      "suggestion": "Thay bằng \"đi qua Ngài\" hoặc \"được Ngài truyền đạt\"."
+    },
+    "54": {
+      "issue": "Cụm \"quay sang bên kia\" không rõ nghĩa; nên dùng \"quay sang phía kia\".",
+      "suggestion": "Sửa thành \"quay sang phía kia\"."
+    },
+    "55": {
+      "issue": "\"Lâu thuyền\" là lỗi chính tả; từ đúng là \"Chiếc thuyền\" hoặc \"Lầu thuyền\" tùy ngữ cảnh.",
+      "suggestion": "Sửa thành \"Chiếc thuyền khởi động, du ngoạn giữa sao trời.\""
+    }
+  }
+}

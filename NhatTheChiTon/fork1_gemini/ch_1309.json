@@ -1,0 +1,93 @@
+{
+  "id": 1309,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 21,
+  "flagged": {
+    "0": {
+      "issue": "VI line 40: “bần đạo” mis‑translates “贫道”. “贫道” is a humble self‑reference of a monk, not “bần đạo”.",
+      "suggestion": "Replace “bần đạo” with “tôi” or “tôi, một vị tăng”."
+    },
+    "1": {
+      "issue": "VI line 42: “lấy một địch ba” mis‑translates “要以一敌三”. The meaning is “đánh một mình chống ba người”.",
+      "suggestion": "Change to “đánh một mình chống ba người” or “đối đầu một người với ba người”."
+    },
+    "2": {
+      "issue": "“寒意袭来，毛骨悚然，有了强烈到无法承受的危险之意。” → “hàn ý ập đến, lông tóc dựng đứng” contains nonsensical “hàn ý” and literal “lông tóc dựng đứng”.; VI line 45: “ba trọng môn hộ khác” is garbled. The Chinese says “另外三重门户” – “ba cổng khác”.",
+      "suggestion": "Replace with “ba cổng khác”."
+    },
+    "3": {
+      "issue": "VI line 48: “khó mà với tới” contains a typo; should be “khó mà tới”.",
+      "suggestion": "Correct to “khó mà tới”."
+    },
+    "4": {
+      "issue": "“不急着回归现世，否则未来种种将悉数化成绝路。” → “bằng không mọi thứ trong tương lai sẽ đều hóa thành tuyệt lộ” sai nghĩa, “bằng không” không đúng.; VI line 50: “Thủy ba đong đưa” is a wrong translation of “水波荡漾”. It should describe “sóng nước lăn tăn”.",
+      "suggestion": "Replace with “Sóng nước lăn tăn”."
+    },
+    "5": {
+      "issue": "VI line 51: “đạo lực lượng” is an inaccurate rendering of “一道力量”.",
+      "suggestion": "Change to “một lực lượng” or “một sức mạnh”."
+    },
+    "6": {
+      "issue": "VI line 53: “Là hậu bối Mạnh Kỳ đã thất lễ.” mis‑translates “是晚辈孟浪了”. It should be a modest self‑admission, not “hậu bối”.",
+      "suggestion": "Replace with “Tôi là hạ bối, đã làm mất lễ”."
+    },
+    "7": {
+      "issue": "VI line 56: “đậm đậm hỏi” mis‑translates “淡淡问道”. “淡淡” means “nhẹ nhàng, thanh nhã”.",
+      "suggestion": "Replace with “đánh nhẹ hỏi”."
+    },
+    "8": {
+      "issue": "VI line 57: Missing closing quotation mark after the Chinese sentence and the translation is slightly awkward.",
+      "suggestion": "Add the closing quote and render as: “Ngươi có biết thuở trước ai đã trồng Phù Tang Cổ Thụ?”"
+    },
+    "9": {
+      "issue": "六个真言佛字的音譯錯誤： “ưng”“ma”“nê”“bây”“mi”“hùng”。",
+      "suggestion": "應譯為 “ứng”“ma”“nê”“bê”“mi”“hông” 或直接保留原音 “嗡”“嘛”“呢”“呗”“咪”“吽”。"
+    },
+    "13": {
+      "issue": "“至正不容外物的米粒金身” 翻譯為 “kim thân hạt gạo chí chính không dung ngoại vật” 用詞不當且不通順。",
+      "suggestion": "改為 “kim thân hạt gạo thuần khiết, không cho phép bất kỳ ngoại vật nào xâm nhập”."
+    },
+    "15": {
+      "issue": "“短暂失去了傲笑苦海的恐怖实力。” 翻譯為 “tạm thời mất đi thực lực kinh khủng ngạo cười khổ hải” 意義混亂。",
+      "suggestion": "改為 “tạm thời mất đi sức mạnh khủng khiếp, không còn khả năng cười nhạo khổ hải”."
+    },
+    "20": {
+      "issue": "“师弟静候几位师兄佳音。” 翻譯為 “Sư đệ hãy tĩnh tọa, chờ đợi tin lành từ các vị sư huynh.” “tĩnh tọa” 用詞不當。",
+      "suggestion": "改為 “Sư đệ hãy kiên nhẫn chờ tin tốt từ các sư huynh”."
+    },
+    "22": {
+      "issue": "句子 “除非能直接笼罩于它，否则岂是阵法可以隔绝？” 被譯為 “bằng không sao là trận pháp có thể cách ly?”，語意完全錯誤。",
+      "suggestion": "正確譯法應為 “Nếu không thể trực tiếp bao trùm nó, thì làm sao một trận pháp có thể ngăn cản được?”."
+    },
+    "23": {
+      "issue": "“不愧是太古第一杀阵。” 被譯為 “Đáng tiếc không phải là sát trận đệ nhất của Thái Cổ.”，意思相反。",
+      "suggestion": "應譯為 “Không hổ hận, thật là trận giết thứ nhất của thời đại cổ đại”."
+    },
+    "25": {
+      "issue": "“双方车马分明” 翻譯為 “Hai bên xe ngựa phân minh” 用詞不自然。",
+      "suggestion": "改為 “Hai bên ngựa và xe rõ ràng”."
+    },
+    "26": {
+      "issue": "整句譯文語序混亂，尤其 “我玉虚宫苏掌教身怀大道之树，合该建木之主” 被譯為 “Tô Chưởng Giáo của Ngọc Hư Cung ta thân mang Đại Đạo chi thụ, hợp lẽ phải là chủ nhân của Kiến Mộc”.",
+      "suggestion": "可譯為 “Ta, Tô Chưởng Giáo của Ngọc Hư Cung, mang trong mình Cây Đạo Đại, xứng đáng là chủ nhân của Kiến Mộc”."
+    },
+    "30": {
+      "issue": "“无耻之尤！” 被譯為 “Vô sỉ chi du!” 錯誤的音譯。",
+      "suggestion": "正確譯為 “Vô thẩm!” 或 “Thật là vô liêm!”."
+    },
+    "32": {
+      "issue": "“气极反笑道” 被譯為 “khí cực phản cười” 用詞不當。",
+      "suggestion": "改為 “cực kỳ cười nhạo”."
+    },
+    "35": {
+      "issue": "“层层叠叠又宛若空荡” 被譯為 “tầng tầng lớp lớp lại tựa như trống rỗng” 表達不清。",
+      "suggestion": "改為 “lớp lớp chồng lên nhau, như một khoảng không rỗng”."
+    },
+    "36": {
+      "issue": "“四大圆满瞬间就凑齐了三个” 被譯為 “Bốn vị viên mãn lập tức đã đủ ba vị” 句意錯亂。",
+      "suggestion": "正確譯為 “Bốn vị đại tạo hóa đã tập hợp ba người ngay lập tức”."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1360,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "0": {
+      "issue": "Câu \"trên mặt treo nụ cười từ hòa an nhiên\" (dòng 41) không tự nhiên, cấu trúc lủng lẳng và dùng từ \"từ\" không phù hợp.",
+      "suggestion": "Sửa thành \"trên mặt treo nụ cười hòa an nhiên\" hoặc \"trên mặt treo nụ cười ấm áp, an nhiên\"."
+    },
+    "1": {
+      "issue": "Câu \"Mưu tán, mưu tán\" (dòng 46) dịch sai nghĩa của \"谬赞\", không truyền đạt ý \"khen ngợi sai lầm\".",
+      "suggestion": "Thay bằng \"Khen ngợi sai lầm, khen ngợi sai lầm\" hoặc \"Khen ngợi vô căn, khen ngợi vô căn\"."
+    },
+    "2": {
+      "issue": "Câu \"Quán Âm nhìn hắn sâu sắc một cái\" (dòng 49) dùng từ \"một cái\" không cần thiết và gây cứng cáp.",
+      "suggestion": "Sửa thành \"Quán Âm nhìn hắn sâu sắc, không nói thêm lời nào\"."
+    },
+    "3": {
+      "issue": "Câu tiếng Việt có cấu trúc cứng và dùng từ không chuẩn: “sư bá Quảng Thành, sư bá Xích Tinh Tử” lặp “sư bá”, “hắn bỗng thấy có chút không hiểu nổi” không tự nhiên, “thu hoạch” nên là “thu hoạch” (đúng nhưng ngữ cảnh không rõ), “sư thúc chưởng giáo” không đúng thuật ngữ.; Cụm \"đại đồng tiểu dị\" (dòng 50) không có nghĩa trong tiếng Việt, gây rối cho câu.",
+      "suggestion": "Thay bằng \"đại đồng tiểu dị\" → \"đại đồng tiểu dị\" → \"đại đồng tiểu dị\"? Nên viết lại: \"cảnh tượng giống như Phật quốc trên mặt đất, đồng nhất và hài hòa\"."
+    },
+    "4": {
+      "issue": "Có các ký tự lạ và không liên quan trong bản dịch: “℃■长℃■风℃■文℃■学，w■ww.cfw≠x.ne≦t”.; Cụm \"khách quán\" (dòng 51) không đúng ngữ pháp; cách nói chuẩn là \"quán khách\".",
+      "suggestion": "Sửa thành \"tiến vào quán khách\"."
+    },
+    "5": {
+      "issue": "Câu \"mày mắt từ thiện\" (dòng 52) dùng từ không chuẩn; nên là \"mày mắt hiền từ\".",
+      "suggestion": "Sửa thành \"mày mắt hiền từ\"."
+    },
+    "6": {
+      "issue": "Lỗi từ “bần thần” (sai chính tả, không có nghĩa trong ngữ cảnh).; Cụm \"kiến văn phong phú\" (dòng 52) không hợp nghĩa; cần là \"kiến thức phong phú\".",
+      "suggestion": "Sửa thành \"kiến thức phong phú\"."
+    },
+    "7": {
+      "issue": "Câu hỏi \"Cứu độ thế nhân cũng bao gồm những người ở phía bắc sao?\" (dòng 54) cấu trúc lủng lẳng, từ \"sao\" không cần thiết.",
+      "suggestion": "Sửa thành \"Cứu độ thế nhân cũng bao gồm những người ở phía bắc không?\" hoặc \"Cứu độ thế nhân cũng bao gồm những người ở phía bắc sao?\" → \"Cứu độ thế nhân cũng bao gồm những người ở phía bắc?\""
+    },
+    "8": {
+      "issue": "Câu \"Lông mày hiền từ, mắt hiền hậu, lòng nhân ái khiêm nhường của hắn trong khoảnh khắc ấy đã vặn cong thành gớm ghiếc, để lại ấn tượng mặt mũi đáng ghê\" (dòng 57) có cách diễn đạt lủng lẳng, \"để lại ấn tượng mặt mũi đáng ghê\" không chuẩn.",
+      "suggestion": "Sửa thành \"Lông mày hiền từ, mắt hiền hậu, lòng nhân ái khiêm nhường của hắn trong khoảnh khắc ấy đã biến thành gớm ghiếc, để lại ấn tượng ghê rợn\"."
+    },
+    "9": {
+      "issue": "Cụm \"biến hóa khí cơ\" (dòng 59) không chuẩn, từ \"khí cơ\" không có trong tiếng Việt.",
+      "suggestion": "Thay bằng \"cảm nhận được sự biến chuyển của khí lực\" hoặc \"cảm nhận được sự thay đổi của khí vận\"."
+    },
+    "10": {
+      "issue": "Câu dịch “Tham nhiều cũng sẽ trở nên tạp.” không tự nhiên, nghĩa không rõ.; Câu \"Sau khi Kim Mẫu bội ước\" (dòng 61) dịch sai nghĩa của \"背盟\", nghĩa là \"phá vỡ lời thề\" chứ không phải \"bội ước\".",
+      "suggestion": "Sửa thành \"Sau khi Kim Mẫu phá vỡ lời thề\"."
+    },
+    "16": {
+      "issue": "Một số từ chưa chuẩn: “phong thần” nên là “Phong Thần”, “từ Hàng Đạo Nhân” trong câu trước đã được dịch, không cần lặp lại “hắn thừa nhận”.",
+      "suggestion": "Sửa thành: “Hắn thừa nhận mình là Từ Hàng Đạo Nhân trước Phong Thần, và là Quán Âm Bồ Tát sau Phong Thần. Tề Hoàn Công vừa kinh ngạc, vừa cho rằng điều này là điều đương nhiên. Tuy nhiên, sau khi hắn thoát khỏi Linh Sơn, tại sao không trở về Tây Phương Cực Lạc mà lại ẩn cư tại Thiên Trụ Sơn?”"
+    },
+    "35": {
+      "issue": "Câu “Nam Mô Đại Bi Đại Bi Quán Tự Tại Bồ Tát” lặp từ “Đại Bi”.",
+      "suggestion": "Sửa thành “Nam Mô Đại Bi Quán Tự Tại Bồ Tát”."
+    }
+  }
+}

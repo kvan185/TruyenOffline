@@ -1,0 +1,37 @@
+{
+  "id": 1301,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "0": {
+      "issue": "VI translation of [40] misrepresents \"玄鸟后裔\" as \"hậu duệ Huyền Nữ\" and uses the wrong name \"Thành Đường\" instead of \"Thành Thương\".",
+      "suggestion": "Sửa thành: \"Thành Thương nửa thần nửa người, hậu duệ chim Ngạ, thời ấy có Linh Bảo Thiên Tôn và Yêu Hoàng hỗ trợ…\""
+    },
+    "1": {
+      "issue": "VI translation of [42] uses the unnatural phrase \"đừng làm kinh động\" for \"不要惊扰\".",
+      "suggestion": "Thay bằng \"đừng làm phiền\" hoặc \"đừng gây rối\"."
+    },
+    "2": {
+      "issue": "VI translation of [43] repeats the same unnatural phrase \"Đừng làm kinh động\" and misspells the name \"Lưu La\" (should be \"Lưu Lao\").",
+      "suggestion": "Sửa thành: \"Đừng làm phiền? Mạnh Kỳ cùng Lưu Lao sững sờ nhìn nhau.\""
+    },
+    "24": {
+      "issue": "Câu dịch bị rối loạn trật tự từ và sai tên nhân vật (Tưỡng Thiên thay vì Hình Thiên).",
+      "suggestion": "Ta nhớ lại chủ nhân của thanh kiếm này, thủ hạ của ngài ấy là Hình Thiên, bị Thiên Đế chém đầu mà không chết, không ngờ sau lại bị trấn áp tại đây, giờ đây lại có thêm vài phần quỷ dị."
+    },
+    "27": {
+      "issue": "Lỗi dịch tên nhân vật 'Lục Thiên Tộc Long' (sai so với các đoạn khác là Lục Thiên Tổ Long) và 'Kim Ô ban đầu' (最初金乌).",
+      "suggestion": "Mặc dù Lục Thiên Tổ Long, Sơ Đại Kim Ô cùng các cựu thần Cửu Thiên đều từng tranh đoạt ngôi vị chí tôn với Thiên Đế..."
+    },
+    "31": {
+      "issue": "Lỗi dịch tên 'Lục Thiên Tộc Long' và 'Kim Ô ban đầu'.",
+      "suggestion": "Sau đó, họ không biết đã qua bao nhiêu tầng giam giữ các cựu thần cố quỷ như Lục Thiên Tổ Long, Sơ Đại Kim Ô..."
+    },
+    "34": {
+      "issue": "Lỗi dịch tên 'Kim Ngô diệt vong ban đầu' (最初金乌遗蜕).",
+      "suggestion": "...rõ ràng vượt trội hơn di thể của Lục Thiên Tổ Long và Sơ Đại Kim Ô đã bị tước đoạt quyền bính."
+    }
+  }
+}

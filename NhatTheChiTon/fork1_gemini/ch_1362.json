@@ -1,0 +1,97 @@
+{
+  "id": 1362,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "VI: “Nhược ngã đắc chứng Bồ Đề” – “Nhược ngã” không đúng nghĩa, gây nhầm lẫn.",
+      "suggestion": "Sửa thành “Nếu ngã đắc chứng Bồ Đề”."
+    },
+    "1": {
+      "issue": "VI: “bất chợt mắt sáng rực” – cách diễn đạt không tự nhiên, thiếu từ “lên”.",
+      "suggestion": "Sửa thành “bất chợt mắt sáng lên”."
+    },
+    "2": {
+      "issue": "VI: “chấn động” – dùng từ không phù hợp với ngữ cảnh, nên dùng “xúc động”.",
+      "suggestion": "Sửa thành “xúc động”."
+    },
+    "5": {
+      "issue": "VI: Câu dài “Hư Hòa gặp quỷ dị lôi kiếp tro bay khói tan...”, ngữ pháp lủng lẳng, một số từ không dịch đúng (ví dụ “Hư Hòa” → “Hư Hòa” không phải tên riêng, “quỷ dị lôi kiếp” không hợp nghĩa).",
+      "suggestion": "Chia câu thành các câu ngắn, sửa thành: “‘Hư Hòa gặp quỷ dị, lôi kiếp tro bay, khói tan…’”."
+    },
+    "7": {
+      "issue": "VI: “khắc rõ danh hiệu” – “rõ” thừa, cách nói không chuẩn.",
+      "suggestion": "Sửa thành “khắc danh hiệu”."
+    },
+    "9": {
+      "issue": "VI: “trong lòng toàn thần quán chú” – cấu trúc lủng lẳng, không có nghĩa rõ ràng.",
+      "suggestion": "Sửa thành “trong lòng tập trung toàn tâm”."
+    },
+    "10": {
+      "issue": "VI: “Tiếng ma sát xát xát” – lặp từ “xát” không cần thiết.",
+      "suggestion": "Sửa thành “Tiếng ma sát vang lên”."
+    },
+    "12": {
+      "issue": "VI: “thọ tận mà vong” – thiếu từ “không”, gây hiểu lầm.",
+      "suggestion": "Sửa thành “thọ tận mà không vong”."
+    },
+    "14": {
+      "issue": "VI: “sóng nước lóe lên” – không khớp với hình ảnh “độ ánh sáng”.",
+      "suggestion": "Sửa thành “ánh sáng lóe lên”."
+    },
+    "17": {
+      "issue": "VI: “có phiền tiền bối” – “tiền bối” không đúng, nên là “phiền toái”.",
+      "suggestion": "Sửa thành “có phiền toái”."
+    },
+    "19": {
+      "issue": "VI: “Phục Hoàng thân khu” – dịch sai, không có nghĩa.",
+      "suggestion": "Sửa thành “Phục Hoàng thân thể”."
+    },
+    "32": {
+      "issue": "VI: “bảo nhai độ thế” – từ “nhai” sai, nghĩa không rõ.",
+      "suggestion": "Sửa thành “bảo thuyền độ thế”."
+    },
+    "34": {
+      "issue": "VI: “đầu gậy đánh thức” – diễn đạt lủng lẳng, không cần “đánh thức”.",
+      "suggestion": "Sửa thành “đầu gậy”."
+    },
+    "35": {
+      "issue": "VI: “hai giáo nguồn xuất một lưu” – câu không trôi chảy, nên dùng “cùng một nguồn”.",
+      "suggestion": "Sửa thành “hai giáo đều xuất phát từ cùng một nguồn”."
+    },
+    "36": {
+      "issue": "VI: “các thần sứ dưới chân vị cứu thế ấy” – “đứng dưới chân” không hợp ngữ pháp.",
+      "suggestion": "Sửa thành “các thần sứ dưới vị cứu thế ấy”."
+    },
+    "38": {
+      "issue": "VI: “đúng vị” – từ “đúng” không phù hợp trong ngữ cảnh này.",
+      "suggestion": "Sửa thành “đúng vị”."
+    },
+    "42": {
+      "issue": "Câu tiếng Việt không tự nhiên, lặp từ và dùng từ không phù hợp: “Thần mở mắt nửa khép nửa mở, hít thở báo ứng của đại nguyện, … tích lũy thu hoạch từ sự hồi đáp”.",
+      "suggestion": "Thần mở mắt nửa mở, hít thở đáp ứng của đại nguyện, tu luyện Pháp Báo song thân, tích lũy kết quả từ hồi đáp, chờ cơ duyên để thoát khỏi biển khổ."
+    },
+    "43": {
+      "issue": "Câu dịch có từ ngữ không chuẩn: “diện trang phục thời thượng cổ cuối đời” và “rời khỏi nơi bế quan”.",
+      "suggestion": "Diện trang phục thời cổ cuối đời, rời khỏi nơi bế quan, lánh vào tầng sâu nhất của Cửu U, lách qua Thất Sát Đạo Nhân, chui vào lõi di tích Minh Hải, nơi gần nhất với bản nguyên của Cửu U."
+    },
+    "44": {
+      "issue": "Câu dịch không chuẩn về cách diễn đạt: “ngồi xếp bằng”, “cảm ngộ ý niệm chí ác, chí tà, chí trọc, chí uế”.",
+      "suggestion": "Hắn ngồi kiết già, dáng vẻ như đang cảm ngộ ý niệm ác, tà, trọc và uế, dường như muốn mượn đó để tu hành."
+    },
+    "45": {
+      "issue": "Câu dịch lặp từ và không tự nhiên: “liếc mắt nhìn một cái”.",
+      "suggestion": "Đối với hành động của Ma Quân, Cửu Loạn Thiên Tôn, Thất Sát Đạo Nhân và những người khác chỉ liếc mắt, không có phản ứng gì thêm, vì điều đó quá bình thường."
+    },
+    "49": {
+      "issue": "Tên nhân vật dịch sai: “Mê Lợi” thay vì “Di Lặc”.",
+      "suggestion": "Khi Di Lặc đang nằm nghiêng tu hành bất chợt toàn thân rung lên, ngồi thẳng lên, bằng giọng vang dội tráng lệ, đọc lên kinh văn."
+    },
+    "54": {
+      "issue": "Câu dịch có từ ngữ không chuẩn: “thất bại thời thượng cổ”.",
+      "suggestion": "Sau khi trải qua thất bại thời cổ, tử kiếp thời trung cổ, khổ nạn thời cận cổ, Di Lặc được thọ ký làm Phật tương lai cuối cùng cũng tìm được cơ duyên, muốn bước ra bờ bỉ ngạn."
+    }
+  }
+}

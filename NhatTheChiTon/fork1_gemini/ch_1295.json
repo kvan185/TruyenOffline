@@ -1,0 +1,37 @@
+{
+  "id": 1295,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "4": {
+      "issue": "Dịch chưa mượt và sót nghĩa đoạn '头顶庆云笼罩，身周幽光如水' (Đầu đội khánh vân bao phủ, quanh thân u quang như nước).; Cụm 'khí thanh thanh' lặp từ, 'gợi lên ngọn lửa' chưa đúng nghĩa với việc khêu bấc/chỉnh ngọn đèn.",
+      "suggestion": "khí chất thanh nhã... đang khêu một ngọn đèn thủy tinh vàng, châm bấc đèn"
+    },
+    "15": {
+      "issue": "Đoạn dịch bị lỗi lặp từ 'thứ nhất... thứ hai...' và cụm từ tối nghĩa 'lần này này nọ'.",
+      "suggestion": "Thân thể pháp thân và bản tính chân linh tách rời, cái trước bất tử, có người bảo hộ, cái sau ẩn giấu ở nơi nào đó trong tiên giới, trì hoãn thời gian, tiêu trừ già nua... như sa vào hết vòng luân hồi này đến vòng luân hồi khác"
+    },
+    "27": {
+      "issue": "Lỗi dùng từ 'lưỡng lự khẽ thốt' (hơi ngập ngừng) và 'đến tận cuối kịch' (đến tận kiếp mạt).",
+      "suggestion": "hơi thổn thức cất lời: \"Không có Bỉ Ngạn bảo trợ, chưa chạm tới đỉnh cao Tạo Hóa của Bỉ Ngạn, muốn sống qua vạn cổ, đến tận thời mạt kiếp..."
+    },
+    "30": {
+      "issue": "Dịch sai tên địa danh '凌霄殿' (Lăng Tiêu Điện) và lỗi 'tưởng chừng vạn cổ trôi qua...'",
+      "suggestion": "Điện Lăng Tiêu từ lâu đã rơi rụng vào bụi đất... tưởng chừng vạn cổ trôi qua"
+    },
+    "32": {
+      "issue": "Từ 'vãng sinh' dùng chưa chuẩn xác cho bối cảnh chiến đấu đại năng tu tiên (nên dùng 'tọa hóa' hoặc '陨落 = vẫn lạc/mất').",
+      "suggestion": "Tử Vi Tinh Chủ chính vì thế mà vẫn lạc triệt để."
+    },
+    "33": {
+      "issue": "Tương tự lỗi trên, từ 'vãng sinh' không hợp bối cảnh thần ma Thiên Đình.",
+      "suggestion": "Cuối cùng hắn cũng rơi xuống bụi trần, vẫn lạc triệt để, hóa thành Quang Âm Đao rồi!"
+    },
+    "41": {
+      "issue": "Câu 'không phải oan gia bất ngộ đầu' giữ nguyên cấu trúc Hán Việt, đọc cứng nhắc và không thuần Việt.",
+      "suggestion": "Thật đúng là oan gia ngõ hẹp."
+    }
+  }
+}

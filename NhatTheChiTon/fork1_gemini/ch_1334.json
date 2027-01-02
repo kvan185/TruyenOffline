@@ -1,0 +1,101 @@
+{
+  "id": 1334,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Từ 'Cửu Hầm' sai nghĩa và sai tên địa danh, bản gốc là Cửu U (九幽). 'tim chợt xôn xao' không hợp ngữ cảnh sợ hãi/lạnh sống lưng.; Từ 'Ngọc Hồ' sai tên, bản gốc là Dao Trì (瑶池).; Cụm 'u hoài treo lơ lửng' dịch chưa chuẩn chữ '高渺漠然' (cao xa mờ ảo, lạnh lùng).",
+      "suggestion": "Sửa thành 'cao xa, lạnh lùng'."
+    },
+    "4": {
+      "issue": "Cụm 'linh hồn âm u không rời' dịch chưa mượt '阴魂不散' (âm hồn bất tán / âm hồn không tan).; Từ 'xoáy ảo' dịch chưa thoát nghĩa '无形漩涡' (vô hình toàn涡 / dòng xoáy vô hình).",
+      "suggestion": "Sửa thành 'dòng xoáy vô hình'."
+    },
+    "5": {
+      "issue": "Cụm 'Tứ mục giao tiếp, thị tuyến va chạm' lạm dụng từ Hán Việt và cấu trúc cứng nhắc.",
+      "suggestion": "Sửa thành 'Bốn mắt nhìn nhau, ánh mắt chạm vào nhau'."
+    },
+    "6": {
+      "issue": "Cụm 'quả tinh linh' dịch sai chữ '晶莹果实' (quả sáng long lanh / quả trong suốt).",
+      "suggestion": "Sửa thành 'quả trong suốt long lanh'."
+    },
+    "8": {
+      "issue": "Cụm 'phồn hoa phất thị' bị lỗi gõ phím/chính tả (phường thị).",
+      "suggestion": "Sửa thành 'phường thị phồn hoa'."
+    },
+    "9": {
+      "issue": "Lỗi lọt tên tiếng Anh 'Lin Tố Hà' thay vì 'Lâm Tố Hà'. Lỗi 'bấm nút ẩn sáng' cho 'bấm hạ độn quang', 'Đền Truyền' cho 'Truyền Tống Điện', 'bùa pháp' cho 'pháp trận/trận pháp', 'Cây Cổ Phục Sang' sai tên Phù Tang Cổ Thụ.",
+      "suggestion": "Sửa thành: Lâm Tố Hà, hạ độn quang, Truyền Tống Điện, trận pháp, Phù Tang cổ thụ."
+    },
+    "22": {
+      "issue": "Từ '圈垩子' (khoen tròn/vòng ngọc - Kim Cương Trác) bị dịch thành 'vòng tròn có vết nứt' do lỗi chữ Hán, và lặp lỗi '圈垩子' thành 'vòng垩子'.",
+      "suggestion": "Sửa thành 'vòng ngọc' hoặc giữ nguyên 'Kim Cương Trác' tùy ngữ cảnh (hoặc 'chiếc vòng')."
+    },
+    "24": {
+      "issue": "Từ 'stones/đá' xuất hiện vô lý ('vào trong đá'). Bản gốc là '琢内' (trong trác - vòng).; Cụm 'đèn du khách' dịch sai '游子灯' (Du Tử Đăng - đèn người con xa xứ).",
+      "suggestion": "Sửa thành 'Du Tử Đăng'."
+    },
+    "25": {
+      "issue": "Lỗi lọt tên tiếng Anh 'Lin Tố Hà'.",
+      "suggestion": "Sửa thành 'Lâm Tố Hà'."
+    },
+    "26": {
+      "issue": "Cụm 'lại có thể lồng được' chưa hay.",
+      "suggestion": "Sửa thành 'lại có thể thu phục/nhốt được'."
+    },
+    "28": {
+      "issue": "Từ 'Phật Tát' là lỗi chính tả gõ nhầm của Bồ Tát.",
+      "suggestion": "Sửa thành 'Bồ Tát'."
+    },
+    "31": {
+      "issue": "Cụm 'hiệp sĩ của Dược Sư Vương Phật' dịch sai chữ '胁侍' (hiếp thị / thị giả hầu cận bên cạnh).; Cụm 'Cửu Linh Nguyên Thánh – cưỡi của Thái Ất...' thiếu chữ 'tọa kỵ'.",
+      "suggestion": "Sửa thành 'tọa kỵ của Thái Ất Cứu Khổ Thiên Tôn'."
+    },
+    "39": {
+      "issue": "Cụm 'hình như sư tử' dịch chưa thoát ý '形如狮子' (hình dạng như sư tử).",
+      "suggestion": "Sửa thành 'hình dáng như sư tử'."
+    },
+    "41": {
+      "issue": "Tên thần thông “Tấu Lý Càn Khôn” không khớp với 原文 “袖里乾坤”.",
+      "suggestion": "Dùng “Túy Lý Kiền Khôn” hoặc “Túy Lý Kiền Khôn?”"
+    },
+    "42": {
+      "issue": "Câu “Thân ảnh đáp xuống” không tự nhiên; “đáp” không phù hợp với ngữ cảnh.; “đưa tay vào trong ngực” dịch sai nghĩa của “将手伸出了怀里”.",
+      "suggestion": "Dùng “đưa tay ra khỏi ngực” hoặc “đưa tay ra khỏi vòng tay”."
+    },
+    "43": {
+      "issue": "“trong ngực lại trống rỗng” không đúng, 原文 nói “怀里”.",
+      "suggestion": "Thay bằng “trong vòng tay lại trống rỗng”."
+    },
+    "44": {
+      "issue": "Nhiều lỗi dịch: “Truyền Thuyền Điện” → “Truyền Tống Điện”, “truyền tuyền trận” → “truyền tống trận”, “hòa thượng tuấn lãng mặc áo cà sa cổ xưa” diễn đạt lủng củng, “đàn” → “đàn”.",
+      "suggestion": "Sửa thành: “đi vào Truyền Tống Điện”, “bước vào truyền tống trận”, “hòa thượng tuấn lãng mặc áo cà sa cổ xưa”."
+    },
+    "46": {
+      "issue": "“dòng trường hà” không đúng, 原文 “长河”.",
+      "suggestion": "Thay bằng “dòng sông dài”."
+    },
+    "47": {
+      "issue": "“Khóe miệng Ngài” không chuẩn, 原文 “嘴角”.",
+      "suggestion": "Dùng “Môi Ngài” hoặc “Môi Ngài nở nụ cười”."
+    },
+    "50": {
+      "issue": "Cụm “đón gió dài ra” không hợp nghĩa.",
+      "suggestion": "Thay bằng “vươn ra, bao trùm”."
+    },
+    "53": {
+      "issue": "“Cửu U” không đúng, 原文 “九幽”.",
+      "suggestion": "Dùng “Cửu Hầu”."
+    },
+    "57": {
+      "issue": "“đám khánh vân hỗn độn” dịch sai, 原文 “混混沌沌的庆云”.",
+      "suggestion": "Dùng “đám mây hỗn độn” hoặc “đám mây lẫn lộn”."
+    },
+    "59": {
+      "issue": "“ấn ký” bị viết thành “đánh ký” và có dấu “(” thừa.",
+      "suggestion": "Sửa thành “dấu ấn”."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 1283,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "29": {
+      "issue": "Lỗi chính tả 'mạt thiên quá hải' (chữ mạt sai, đúng phải là mông)",
+      "suggestion": "mông thiên quá hải"
+    },
+    "36": {
+      "issue": "Lỗi dùng từ 'sẽ đến 'hành văn cứng', gốc là '到…的影响' (chịu ảnh hưởng của)",
+      "suggestion": "cũng sẽ chịu ảnh hưởng của"
+    },
+    "40": {
+      "issue": "VI: “Tiền đồ của họ rộng mở” dịch sai nghĩa của 前途光明 (tương lai sáng).",
+      "suggestion": "Dùng “Tương lai của họ sáng sủa” hoặc “Đường đời họ rực rỡ”."
+    },
+    "42": {
+      "issue": "VI: Câu “bầu không khí chết chóc đến cực điểm” cứng và không tự nhiên; “tốn tận một canh giờ mới đặt chân lên đỉnh” lủng lẳng; “cảm giác nhìn xuống vạn giới cùng hoang dã cổ xưa ập đến” cấu trúc lủng củng, ngữ pháp không chuẩn.",
+      "suggestion": "Sửa thành: “Trong không gian chết lặng đến mức tối đa, họ mất cả một giờ mới lên tới đỉnh. Khi nhìn ra, biển mây bao phủ khắp nơi, nhẹ nhàng bay bổng nhưng cũng đầy sự tĩnh lặng. Đặt chân lên đó có thể đi lại, và đứng trên cao, cảm giác nhìn xuống mọi thế giới cùng sự hoang dã, cổ xưa tràn về.”"
+    },
+    "43": {
+      "issue": "VI: “cảm khái” không đúng, nên là “cảm thán”.",
+      "suggestion": "Thay “cảm khái” bằng “cảm thán”."
+    },
+    "44": {
+      "issue": "VI: “Kim Lân Tiên Tử mắt tinh” thiếu từ “mắt”; “hút về” không đúng nghĩa của 摄; “trường kiếm” nên là “trường kiếm”; “hai chữ triện thượng cổ” không khớp với “两枚上古篆字”.",
+      "suggestion": "Sửa thành: “Kim Lân Tiên Tử mắt tinh, phát hiện trong biển mây phía trước ẩn một vật, liền đưa tay lấy về. Đó là một thanh trường kiếm gỉ sét, u ám vô sáng, không có linh tính, như đã chết từ lâu, trên thân kiếm khắc hai chữ篆古字 — thấp hơn “Cửu Thiên Chính Văn” một tầng bậc.”"
+    },
+    "46": {
+      "issue": "VI: “Hổ chết uy còn” câu cú cứng, không tự nhiên; nên diễn đạt rõ hơn.",
+      "suggestion": "Thay thành: “Hổ chết vẫn còn uy lực, dù Cửu Tiêu đã bị hư hỏng, chất liệu của nó vẫn không tầm thường, ta sẽ thu lại trước, rồi ra ngoài sẽ phân phối.”"
+    },
+    "48": {
+      "issue": "VI: “ngưng trọng” không phải từ đúng, nên là “nghiêm trọng” hoặc “nặng nề”.",
+      "suggestion": "Thay “ngưng trọng” bằng “nghiêm trọng”."
+    },
+    "51": {
+      "issue": "VI: “da đầu tê dại” dịch sai 头皮发麻, nghĩa là “da đầu râm ran, cảm giác tê”.",
+      "suggestion": "Sửa thành: “Hà Mộ cảm thấy da đầu râm ran, đồng thời trong lòng chợt động, Cửu Phượng không tiếc tiêu hao tích lũy, dùng một câu nói làm pháp để Thái Cổ Tiên Giới vĩnh cửu, nhằm nuôi dưỡng vật thể này?”"
+    },
+    "52": {
+      "issue": "VI: Dòng thiếu dấu câu đóng ngoặc và có dấu câu không chuẩn.",
+      "suggestion": "Thêm dấu đóng ngoặc “)” sau câu và dùng dấu hỏi “?” cuối câu: “Chẳng lẽ đây chính là cơ duyên mà sư phụ đã nói?”"
+    }
+  }
+}

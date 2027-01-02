@@ -1,0 +1,65 @@
+{
+  "id": 1313,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "13": {
+      "issue": "Dịch sai và lạm dụng Hán Việt đoạn đầu câu của Cố Tiểu Tang, đọc cực kỳ gượng gạo.",
+      "suggestion": "“Không hổ là Thiên Đế áp đảo một thời, ba hang thỏ khôn mà bố cục thật giả lẫn lộn.”"
+    },
+    "15": {
+      "issue": "Sai nghĩa từ '真假' (thật giả) và '末劫' (mạt kiếp) thành 'thật giá trị' và 'Vong tận', đồng thời dịch dở cụm '学佛沙弥', '听道童子'.",
+      "suggestion": "“Nếu Hàn Quảng thực sự là Thiên Đế tái sinh, cỏ trên mộ đã sớm xanh tốt um tùm, nếu không thì cũng là sa-di học Phật ở thế giới Cực Lạc, đồng tử nghe đạo trong Đâu Suất Cung, sao lại cho hắn nhiều cơ hội như vậy?” Cố Tiểu Tang khuôn mặt rọi sáng bởi ánh thanh quang, lại có vài phần thần thánh và uy nghi của hoàng giả, “Mạt kiếp không cần một vị Thiên Đế hàng thật giá thật.”"
+    },
+    "17": {
+      "issue": "Dịch sai '光阴刀' thành 'Quang Âm Dao'.",
+      "suggestion": "“Ta đoán được, nhưng đám người Bỉ Ngạn sao lại không đoán được? Cho nên những gì ta đoán đều là sai, chỉ cảm thấy Ngọc Hoàng Sơn, di hài Thiên Đình và Quang Âm Đao có lẽ ẩn chứa manh mối.”"
+    },
+    "20": {
+      "issue": "Dịch lủng củng, lạm dụng từ Hán Việt ở vế 'tôn cổ Phật trong Bồ Đề Tịnh Thổ đối với sự việc của Phật Quốc trên mặt đất... nhưng đều không vui khi thấy Nhân Hoàng thành sự, chiếm giữ then chốt của tận kiếp.'",
+      "suggestion": "“...Thái độ của vị Phật Tổ ở Tây Phương Cực Lạc thế giới và vị cổ Phật trong Bồ Đề Tịnh Thổ đối với chuyện Phật Quốc trên mặt đất tuy không hoàn toàn nhất trí, nhưng đều không vui khi thấy Nhân Hoàng thành sự, chiếm giữ then chốt của mạt kiếp. Hơn nữa, ngươi đã diệt một trong tam thi của vị cổ Phật kia, nhân quả giữa đôi bên cực nặng, vào thời khắc then chốt, bọn họ nhất định sẽ chặn đứng Đâu Suất Cung và vị ở Phù Tang cổ thụ kia.”"
+    },
+    "21": {
+      "issue": "Dịch '帝者成道有大恩' lủng củng và hơi cứng.",
+      "suggestion": "“...Đặc biệt là vị ở Chân Không Gia Hương có đại ân với việc thành đạo của vị đế giả ở Phù Tang cổ thụ, xưa nay vốn có giao tình, nếu ả ta gây khó dễ cho ngươi, vị ở Phù Tang cổ thụ e rằng chỉ có thể đứng ngoài cuộc, không bên nào giúp. Như vậy, vị cổ lão Thiên Tôn ở Đâu Suất Cung và Yêu Hoàng đều sẽ bị kéo chân không rảnh tay.”"
+    },
+    "25": {
+      "issue": "Xưng hô 'Chồng ơi' chưa phù hợp với văn phong tiên hiệp cổ trang.",
+      "suggestion": "“Phu quân, ngươi biết thời điểm những người ở Bỉ Ngạn trở về là khi nào sao? Hơn nữa, dù có biết, đó cũng chỉ là dự định ban đầu của bọn họ. Đã đến cảnh giới gần như vi phạm thường lý này, chẳng lẽ lại không tìm được cách nào để trở về sớm một khoảng thời gian hay sao?”"
+    },
+    "27": {
+      "issue": "Dịch '究竟根本' thành 'quyền củ' hoặc lủng củng.",
+      "suggestion": "“Và đây vẫn chỉ là phân tích bình thường. Thiên ý vì sao khó lường, suy cho cùng chính là vì người ở Bỉ Ngạn có thể nhìn thấu mọi khả năng trong tương lai, những gì bọn họ biết và nắm giữ vượt xa những kẻ khác. Tựa hồ như không thể đo lường, khó lòng tưởng tượng, đơn giản chỉ vì ngươi hiểu biết chưa đủ nhiều.”"
+    },
+    "32": {
+      "issue": "Xưng hô 'Chồng ơi' không hợp ngữ cảnh.",
+      "suggestion": "Cố Tiểu Tang bật cười phì một tiếng, quả thực như trăng sáng phá mây: “Phu quân, chính ngươi cũng nói là ngoại trừ vị ở Phù Tang cổ thụ cơ mà? Vì sao lại phải trừ khử ngài ấy chứ?”"
+    },
+    "34": {
+      "issue": "Xưng hô 'chồng ơi' lặp lại.",
+      "suggestion": "Cố Tiểu Tang mỉm cười nhạt: “Bỉ Ngạn coi trọng nhất là nhân quả, phu quân hẳn là đã từng nghe qua những lời đại loại như vậy. Vì sao lại coi trọng? Nhân quả chưa giải, còn bàn gì chuyện làm giảm cầu không? Mà mỗi một đại nhân vật có thể chứng đạo Bỉ Ngạn đều một lòng hướng đạo, tầm mắt chỉ đặt vào đạo quả! Cho nên, trước khi nhân quả thành đạo của ngươi đối với vị ở Phù Tang cổ thụ được thanh toán triệt để, ngài ấy dù không giúp ngươi thì cũng tuyệt đối không hại ngươi. Tỷ như, ngươi đã gánh vác thân phận Lý Đam, truyền đạo phong thần, trước khi vị ở Đâu Suất Cung ban cho ngươi đầy đủ lợi ích, ngài ấy cũng sẽ không dễ dàng ra tay với ngươi.”"
+    },
+    "35": {
+      "issue": "Xưng hô 'Chồng ơi' không phù hợp.",
+      "suggestion": "“Phu quân, đối mặt với kiếp số này, một mặt ngươi phải nhanh chóng nâng cao bản thân, mặt khác phải kết giao rộng rãi, thêm nhiều bạn bè, bớt kẻ thù đi.”"
+    },
+    "36": {
+      "issue": "Thiếu từ trong câu hỏi của Mạnh Kỳ '具体有含义？'",
+      "suggestion": "Mạnh Kỳ khẽ gật đầu, trong lòng đã có suy tính, tiếp tục hỏi: “Tám chữ châm ngôn của vị ở Phù Tang cổ thụ rốt cuộc có hàm ý cụ thể là gì?”"
+    },
+    "38": {
+      "issue": "Xưng hô 'Chồng ơi' không hợp văn phong.",
+      "suggestion": "“Đi đến đường cùng, mười chết không sống...” Cố Tiểu Tang lẩm bẩm tám chữ này, rồi hỏi ngược lại: “Phu quân, chưa bàn đến việc nó có phải là châm ngôn hay không, chỉ riêng tám chữ này, ngươi có thể liên tưởng đến điều gì?”"
+    },
+    "42": {
+      "issue": "Câu tiếng Việt “Lúc này, Cố Tiểu Tang lười biếng che miệng ngáp dài:” có cấu trúc lủng củng, từ “lười biếng” và “ngáp dài” không phù hợp, gây cảm giác cứng và không tự nhiên.",
+      "suggestion": "“Lúc này, Cố Tiểu Tang lười biếng, che miệng và ngáp dài.” hoặc “Lúc này, Cố Tiểu Tang lười biếng, che miệng rồi ngáp dài.”"
+    },
+    "43": {
+      "issue": "Câu “đã bế quan thành công, cần phải ra ngoài rèn luyện, chuẩn bị cho bản thân.” dùng “cần phải” không khớp với ngữ cảnh đã hoàn thành việc bế quan; nên dùng “nên” hoặc “để”.",
+      "suggestion": "“đã bế quan thành công, nên ra ngoài rèn luyện, chuẩn bị cho bản thân.”"
+    }
+  }
+}

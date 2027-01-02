@@ -1,0 +1,109 @@
+{
+  "id": 1333,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 25,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề “Đầu Thạch Vấn Lộ” không phản ánh đúng nghĩa của 投石问路 (nghĩa là “đặt câu hỏi bằng cách ném đá” hoặc “hỏi đường bằng cách ném đá”).",
+      "suggestion": "Dịch thành “Đặt Đá Hỏi Đường” hoặc “Hỏi Đường Bằng Đá”."
+    },
+    "2": {
+      "issue": "Có lỗi chính tả và dùng từ không chuẩn: “há” → “hả”, “cưỡng cầu” không đúng ngữ cảnh (nên là “cưỡng ép” hoặc “cưỡng bức”).",
+      "suggestion": "Sửa thành “... dù có duyên đến mấy, hả có thể cưỡng ép?”"
+    },
+    "5": {
+      "issue": "Dòng chứa ký tự rác và không có nghĩa: “￡∟Vạn￡∟Thư￡∟Ba, ww↗w.w⊥anshub◎a.c＋om”.",
+      "suggestion": "Xóa toàn bộ đoạn rác; nếu cần chèn nội dung thực, hãy viết lại câu phù hợp."
+    },
+    "6": {
+      "issue": "Dịch “九幽魔神” thành “thần ma chín âm” sai; đúng là “Cửu Ức Ma Thần”.",
+      "suggestion": "Sửa thành “... đến từ Cửu Ức Ma Thần…”."
+    },
+    "13": {
+      "issue": "Câu “đáp một tiếng” không tự nhiên; nên dùng “đáp lại”.",
+      "suggestion": "Sửa thành “đáp lại”."
+    },
+    "17": {
+      "issue": "Câu “Thoát quang lại khởi” không hợp ngữ pháp, gây cứng cáp.",
+      "suggestion": "Sửa thành “Ánh sáng thoát lại, lướt qua mặt biển, rẽ sóng, thẳng tiến về phía đảo.”"
+    },
+    "18": {
+      "issue": "Câu dịch quá rối và không đúng nghĩa: “trải qua ức vạn kiếp số”, “hai mươi bốn vòng Phật quang viên mãn sau đầu nhẹ nhàng lay động”.",
+      "suggestion": "Sửa thành “Trong Tịnh Thổ Phật Quốc, trải qua hàng tỷ kiếp, Nhân Đăng ngắm nhìn cảnh tượng, hai mươi bốn vòng Phật quang viên mãn nhẹ nhàng lay động, khuấy động vô lượng gợn sóng.”"
+    },
+    "20": {
+      "issue": "Câu dịch \"đã trở thành một dị bảo\" không chuẩn, nên dùng \"đã trở thành một bảo vật kỳ lạ\". \"e rằng\" không tự nhiên, nên dùng \"có thể\".",
+      "suggestion": "Thanh lục ngọc hạp kia trộn lẫn chút tàn cặn của Đông Hoàng, lại được Tô Mạnh – kẻ giả danh Bỉ Ngạn – luyện chế, giờ đã trở thành một bảo vật kỳ lạ. Bản thân hắn cũng khó lòng xuyên thấu qua nó để nhìn rõ vật bên trong; có thể ngay cả các đại nhân vật của Bỉ Ngạn cũng khó mà nhìn thấu."
+    },
+    "21": {
+      "issue": "Dịch \"Tặng vật gì chẳng quan trọng\" không tự nhiên; \"cái\" thiếu, nên là \"cái tặng gì\".",
+      "suggestion": "A Nan khẽ cười: “Tặng gì chẳng quan trọng, quan trọng là hành động ‘tặng’ ấy.”"
+    },
+    "22": {
+      "issue": "Dịch \"Ý là sao?\" thiếu dấu câu và không đồng nhất với ngữ cảnh; nên là \"Ý là sao?\" (có dấu hỏi).",
+      "suggestion": "“Ý là sao?” Nhiên Đăng dường như đã hiểu phần nào toan tính của Tô Mạnh."
+    },
+    "23": {
+      "issue": "Câu \"Thanh Đế hẳn đã trực tiếp ra tay tiếp ứng\" dùng từ \"tiếp ứng\" không chuẩn; nên là \"đáp trả\" hoặc \"can thiệp\". \"Sự tình đã rõ mồn một\" là cách diễn đạt cứng, nên dùng \"Tình hình đã rõ ràng\".",
+      "suggestion": "Nếu thực sự quan trọng, chỉ cần ngọc hạp bị kẻ phàm nhân kia mang ra khỏi Cửu U, Thanh Đế hẳn sẽ trực tiếp ra tay đáp trả. Tất nhiên, cũng sẽ có những kẻ Bỉ Ngạn khác can thiệp, dẫn đến một cuộc đối kháng mới. Nhưng giờ đây, Thanh Đế vẫn ngồi yên tại Đông Phương Lưu Ly Thế Giới, không hề nhúc nhích. Tình hình đã rõ ràng."
+    },
+    "25": {
+      "issue": "Cụm \"kế ‘đá ném thử đường’ của hắn\" không mượt; nên dùng \"kế hoạch ‘đá ném thử đường’ của hắn\". \"cười híp mắt\" không chuẩn, nên là \"cười mỉm mắt\". \"đặt nền móng vững chắc nhất\" nên là \"đặt nền móng vững chắc\".",
+      "suggestion": "Đúng vậy, kế hoạch ‘đá ném thử đường’ của hắn, cái ‘hỏi’ chính là giới hạn của từng kẻ Bỉ Ngạn. Lần này thành công, sẽ có lần thứ hai, thứ ba, thậm chí nhiều hơn. A Nan không hề tỏ ra tức giận, cười mỉm mắt giải thích: “Tô Mạnh muốn chứng đạo Bỉ Ngạn, bắt buộc phải quay về Chân Thực Giới, đưa ‘quá khứ’ bị thu vào Cửu U trở lại, kết nối thượng nguồn của con sông thời gian lớn nhất và quan trọng nhất, nhìn thấu các nhánh tương lai của nó, để đặt nền móng vững chắc.”"
+    },
+    "26": {
+      "issue": "Câu \"Nếu ngươi dám trở lại dạng thật\" dịch không đúng nghĩa; nên là \"Nếu ngươi dám trở lại dạng thật\" → \"Nếu ngươi dám trở lại dạng thật\" là đúng, nhưng \"Vô Sinh Lão Mẫu nhất định không do dự giơ tay\" không tự nhiên; nên là \"Vô Sinh Lão Mẫu chắc chắn sẽ không do dự can thiệp\".",
+      "suggestion": "Nếu ngươi dám trở lại dạng thật, Vô Sinh Lão Mẫu chắc chắn sẽ không do dự can thiệp, tái diễn lại cuộc đấu tranh hàng trăm năm trước; khi hai bên gần như cân bằng, sẽ có lợi cho ta, lúc ấy, không thể tránh được người đồng đạo như ngươi, khao khát tiêu diệt Tô Mạnh rồi nhanh chóng giải thoát ta ra."
+    },
+    "27": {
+      "issue": "Câu \"đạo hữu hành sự quá tuyệt\" không tự nhiên; nên là \"đạo hữu hành vi quá tuyệt\". \"mũi tên của muôn người\" dịch sai, nên là \"đích của muôn người\". \"Tiếp Dẫn Phật Tổ\" nên là \"Tiếp Dẫn Phật Tổ\" (không cần dịch). \"Kim Hoàng\" nên giữ nguyên \"Kim Hoàng\".",
+      "suggestion": "Đạo hữu hành vi quá tuyệt, từ xưa đến nay luôn là đích của muôn người. Không chỉ Tiếp Dẫn Phật Tổ và Bồ Đề Cổ Phật không muốn thấy ngươi sớm thoát khốn, mà Kim Hoàng cũng vậy. Vậy nên giới hạn mà Tô Mạnh thử thách chính là điều này? Khi hắn làm đến mức độ nào, mấy vị Bỉ Ngạn sẽ mặc nhận hoặc dung thứ cho ngươi sớm giải thoát?"
+    },
+    "28": {
+      "issue": "Cụm \"chém ra ‘quá khứ chi thân’\" không chuẩn; nên là \"chém ra ‘cơ thể quá khứ’\". \"chém ra đạo quả hư ảo\" nên là \"cắt ra đạo quả hư ảo\". \"sẽ khá nhiêu khê\" là lỗi chính tả; nên là \"sẽ khá khó khăn\".",
+      "suggestion": "Chính là ý đó. A Nan vỗ tay cười: “Dù Tô Mạnh muốn thoát khỏi khổ hải, bắt buộc phải quay về Chân Thực Giới, nhưng chưa chắc phải do bản tôn đích thân trở về. Cắt ra ‘cơ thể quá khứ’, cắt ra đạo quả hư ảo tương ứng ở trạng thái bán ngưng tụ, rồi đưa chúng ra khỏi Cửu U, nhờ người che chở, cũng có thể làm được. Chỉ là sẽ khá khó khăn, có nguy cơ mất kiểm soát. Tất nhiên, Tô Mạnh không thể trực tiếp đưa ‘chúng’ đến giới vực Phù Tang Cổ Thụ, điều đó chắc chắn sẽ gây ra sự can thiệp trực tiếp của Vô Sinh Lão Mẫu.”"
+    },
+    "29": {
+      "issue": "Câu \"hư hư thực thực, thật thật giả giả\" lặp lại không cần thiết; nên là \"hư thực, thật giả\". \"điều này chắc chắn sẽ gây ra sự can thiệp trực tiếp\" nên là \"điều này chắc chắn sẽ gây ra sự can thiệp của Vô Sinh Lão Mẫu\".",
+      "suggestion": "Hắn sẽ chia nhỏ sự việc thành nhiều bước, hư thực, thật giả. Thông qua từng lần thử nghiệm như việc đưa thanh lục ngọc hạp đến giới vực Phù Tang Cổ Thụ, hắn sẽ dò ra giới hạn dung thứ của các kẻ Bỉ Ngạn, đại khái nắm rõ phạm vi mà họ đích thân ra tay. Một mặt củng cố quan hệ liên minh với Thanh Đế, một mặt lợi dụng cơ hội này để bố trí cho việc trở về thực sự. Tuy nhiên, nhiều bố trí có lẽ đã nằm sẵn trong thanh lục ngọc hạp rồi."
+    },
+    "30": {
+      "issue": "Dịch \"Cổ Phật\" không cần dịch, nên giữ nguyên \"Cổ Phật\". \"đã hiểu rõ tâm tư\" nên là \"đã thấu hiểu tâm tư\".",
+      "suggestion": "Nhiên Đăng Cổ Phật lặng lẽ lắng nghe, không xen lời, đã thấu hiểu tâm tư của Tô Mạnh. Hắn đang đi trên một con đường rất nguy hiểm."
+    },
+    "31": {
+      "issue": "Câu \"có khả năng không nhỏ để thoát thân\" dịch không chuẩn; nên là \"có khả năng không nhỏ để thoát khỏi\". \"đòn chí mạng\" nên là \"đòn chí mạng\" (đúng), nhưng câu dài cần tách để mượt.",
+      "suggestion": "Nếu thời đại hiện tại không có Ma Phật, các kẻ Bỉ Ngạn có thể ra tay mà không cần kiêng dè, không lo gây ra biến số, thì hắn tuyệt đối không có cơ hội ‘trở về’ Chân Thực Giới. Nhưng thực tế không phải vậy. Các kẻ Bỉ Ngạn phải tính đến việc nếu đích thân ra tay, gây ra đối kháng toàn diện, Ma Phật có khả năng không nhỏ để thoát khỏi, mang lại biến đổi lớn nhất và khó lường nhất. Có sự cân nhắc này, cũng tạo ra khoảng trống cho Tô Mạnh ‘đá ném thử đường’. Tuy nhiên, cách làm này rất dễ dẫn đến tự thiêu; nếu thực sự giải phóng Ma Phật, đó sẽ là đòn chí mạng đối với hắn."
+    },
+    "32": {
+      "issue": "Câu \"Thảo nào Di Lặc chỉ sai Đại Luân Kim Cang ngăn cản\" dịch sai; nên là \"Đáng lẽ Di Lặc chỉ để Đại Luân Kim Cang ngăn cản\". \"thì tốt nhất\" nên là \"thì tốt hơn\".",
+      "suggestion": "“Đáng lẽ Di Lặc chỉ để Đại Luân Kim Cang ngăn cản...” Nhiên Đăng khẽ thở dài. Nếu có thể giải quyết sự việc mà không cần thông qua các đại nhân vật Bỉ Ngạn thì tốt hơn. “Hành trình sắp tới của vị thí chủ kia chắc chắn sẽ đầy rẫy tranh đấu ngầm và công khai...”."
+    },
+    "34": {
+      "issue": "Câu \"Khi phải quyết đoán mà không quyết đoán\" lặp từ; nên là \"Khi phải quyết đoán mà không quyết đoán\" → \"Khi phải quyết đoán mà không quyết đoán\" vẫn lặp, nên sửa thành \"Khi phải quyết đoán mà không thực hiện, sẽ gây rối loạn\".",
+      "suggestion": "Nhiên Đăng đã hạ quyết tâm. Vài lần bỏ lỡ cơ hội trước đó đã dạy Ngài một bài học: Khi phải quyết đoán mà không thực hiện, sẽ gây rối loạn!"
+    },
+    "36": {
+      "issue": "Câu \"đã hạ quyết tâm\" nên là \"đã hạ quyết tâm\" (đúng), nhưng \"rồi mới lên tiếng\" nên là \"mới lên tiếng\".",
+      "suggestion": "Nhiên Đăng rơi vào im lặng, mãi lâu sau mới lên tiếng: “Đạo hữu, trước đây ngươi không phải luôn dụ dỗ ta giúp ngươi thoát khốn sao?”"
+    },
+    "37": {
+      "issue": "Cụm \"Thời thế đã khác\" không đúng nghĩa; nên là \"此一时彼一时」 dịch là \"Thời điểm này khác thời điểm khác\". \"Ma Phật A Nan\" không cần dịch \"Ma Phật\" vì A Nan không phải Ma Phật; nên giữ \"A Nan\". \"đánh dấu\" \"đánh dấu\" không cần. \"trở thành\" nên là \"đến\". \"tro bay khói tan\" không chuẩn; nên là \"tro bay trong kết thúc cuối cùng\".",
+      "suggestion": "“此一时彼一时.” A Nan cười khẩy: “Nếu ta mượn cơ hội này để thoát khốn, hy vọng của Tô Mạnh sẽ bị dập tắt hoàn toàn, hắn sẽ không dám bước ra khỏi Cửu U. Ở trong Cửu U, hắn là giả Bỉ Ngạn, lại có Tuyệt Dao và Nhân Hoàng Kiếm; ta thắng được nhưng không giết được hắn. Đến lúc đó, chỉ biết trơ mắt chờ đợi sự kết thúc của kỷ nguyên. Trong tình trạng không hoàn hảo, cả hai bên sẽ tro bay trong kết thúc cuối cùng, cùng nhau diệt vong. Điều này rất phù hợp với tâm trạng của hắn.”"
+    },
+    "38": {
+      "issue": "Câu \"giọng điệu của A Nan mang theo chút âm lãnh\" dịch không tự nhiên; nên là \"giọng điệu của A Nan mang theo chút lạnh lẽo\".",
+      "suggestion": "Nói đến đây, giọng điệu của A Nan mang theo chút lạnh lẽo:"
+    },
+    "39": {
+      "issue": "Câu \"Ta muốn để lại cho hắn hy vọng, khiến hắn bước ra khỏi Cửu U, xung kích Bỉ Ngạn\" không mượt; nên là \"Ta muốn để lại cho hắn hy vọng, khiến hắn bước ra khỏi Cửu U, xông vào Bỉ Ngạn\".",
+      "suggestion": "“Ta muốn để lại cho hắn hy vọng, khiến hắn bước ra khỏi Cửu U, xông vào Bỉ Ngạn.”"
+    },
+    "45": {
+      "issue": "Từ 'quang âm' (thời gian) không khớp với nghĩa '幽光' (u quang / ánh sáng u ám).",
+      "suggestion": "vệt u quang từ trên cao rơi xuống cấp tốc"
+    }
+  }
+}

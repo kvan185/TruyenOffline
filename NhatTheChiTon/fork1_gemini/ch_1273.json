@@ -1,0 +1,117 @@
+{
+  "id": 1273,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "3": {
+      "issue": "VI: “Càng gần đại đạo càng khó hành, khổ hải vô biên, hà xứ thị ngạn?” – “hà xứ” sai, nên là “hả xứ”.",
+      "suggestion": "Càng gần đại đạo càng khó hành, khổ hải vô biên, hả xứ thị ngạn?"
+    },
+    "4": {
+      "issue": "VI: “lạc vào Ni Hoàn” không khớp ngữ cảnh; “lạc” nghĩa là lạc lối, ở đây cần “rơi vào” hoặc “đổ vào”.",
+      "suggestion": "rơi vào Ni Hoàn"
+    },
+    "6": {
+      "issue": "VI: “chưởng giáo sư đệ thân thành tạo hóa” có đại từ “thân” không cần, gây lặp “đệ”.",
+      "suggestion": "chưởng giáo sư đệ thành tạo hóa"
+    },
+    "11": {
+      "issue": "VI: “mi tâm” là dịch sai; đúng là “mặt trán”.",
+      "suggestion": "đầu trán"
+    },
+    "13": {
+      "issue": "VI: “âm hỏa thân” dịch không đúng; nguyên bản “阴火焚身” nghĩa là “bị lửa âm thiêu đốt”.",
+      "suggestion": "bị lửa âm thiêu đốt"
+    },
+    "16": {
+      "issue": "VI: “tân quan thượng ngạch nhiệm tam ba hỏa” câu dịch cứng, cấu trúc Hán chưa được truyền tải tự nhiên.",
+      "suggestion": "tân quan thượng ngạch, nhiệm ba hỏa"
+    },
+    "17": {
+      "issue": "VI: “căn phòng khuê phòng” lặp “phòng”; nên là “căn phòng thanh nhã”.; VI: “thần tình kích động” dịch sai; “神情激动” nghĩa là “cảm xúc hưng phấn”.; VI: “đôi mắt hơi sung huyết” dịch không chuẩn; “略有充血” nên là “có chút đỏ mắt”.",
+      "suggestion": "có chút đỏ mắt"
+    },
+    "18": {
+      "issue": "VI: “cưới ngươi nhập môn” dịch sai; “娶你入门” nghĩa là “cưới bạn vào môn”.",
+      "suggestion": "cưới bạn vào môn"
+    },
+    "19": {
+      "issue": "VI: “năng lực ẩn nấp thiên cơ, tâm huyết lai triều” câu lủng lẳng, không truyền tải nghĩa “隐匿天机，心血来潮”.",
+      "suggestion": "ẩn giấu thiên cơ, hứng thú bất ngờ"
+    },
+    "22": {
+      "issue": "VI: “Oanh long!” dịch không đúng; 原文“轰隆！” chỉ âm thanh “rầm rầm”.",
+      "suggestion": "Rầm rầm!"
+    },
+    "23": {
+      "issue": "VI: “tỏa ra mùi khét lẹt” “糊味” chỉ mùi khét chung, không cần “lẹt”.",
+      "suggestion": "tỏa ra mùi khét"
+    },
+    "24": {
+      "issue": "VI: “không biết trời cao đất dày” dịch không tự nhiên; 原文“天南地北” nghĩa là “không biết gì cả”.",
+      "suggestion": "không biết gì cả"
+    },
+    "27": {
+      "issue": "VI: “môi mấp máy” dịch sai; “唇翕动” chỉ “môi mở ra”.",
+      "suggestion": "môi mở ra"
+    },
+    "30": {
+      "issue": "VI: “lão thiên gia” dịch không chuẩn; 原文“老天爷” là “Thượng Đế”.",
+      "suggestion": "Thượng Đế"
+    },
+    "31": {
+      "issue": "VI: “Thiếu nữ ngẩn ngơ thất thần” không tự nhiên; nên “Thiếu nữ bối rối”.",
+      "suggestion": "Thiếu nữ bối rối"
+    },
+    "32": {
+      "issue": "VI: “đôi mắt cao hơn đỉnh” dịch không chuẩn; 原文“眼高于顶” là “cái mắt ngẩng lên cao”.",
+      "suggestion": "cái mắt ngẩng lên cao"
+    },
+    "33": {
+      "issue": "VI: “trà trộn vào Lục Phiến Môn” dịch sai; “混入六扇门” nghĩa là “xâm nhập vào Lục Phiến Môn”.",
+      "suggestion": "xâm nhập vào Lục Phiến Môn"
+    },
+    "35": {
+      "issue": "VI: “đương kim thiên tử” dịch sai; 原文“当今天子” là “đại đế hiện thời”.",
+      "suggestion": "đại đế hiện thời"
+    },
+    "36": {
+      "issue": "VI: “bổ đầu” dịch không chuẩn; 原文“捕头” là “đầu bắt”.; VI: “bốn phương tám hướng đã bị vây kín mít” câu lủng lẳng, “mít” không cần.",
+      "suggestion": "bốn phương đã bị vây kín"
+    },
+    "38": {
+      "issue": "VI: “biểu cảm đều là mơ hồ” dịch không tự nhiên; 原文“表情皆是茫然” nên là “cả mặt đều bối rối”.",
+      "suggestion": "cả mặt đều bối rối"
+    },
+    "39": {
+      "issue": "VI: “xung quanh phòng lại không có bố trí giám thị hoặc nghe lén” câu dịch cứng; 原文“房间左近又无监视窥听的布置” nên là “gần phòng không có thiết bị giám sát hay nghe lén”.",
+      "suggestion": "gần phòng không có thiết bị giám sát hay nghe lén"
+    },
+    "41": {
+      "issue": "“Đạo Causal” và “Đao Nhất Lưu Ly Đăng” là các dịch không chuẩn; “Causal” không có trong ngữ cảnh, còn “Đao Nhất Lưu Ly Đăng” là dịch sai của “一琉璃灯”.",
+      "suggestion": "Dùng “đạo nhân” hoặc “đạo nhân” tùy ngữ cảnh, và dịch “一琉璃灯” thành “đèn một lớp lụa ly” hoặc “đèn lụa ly”."
+    },
+    "43": {
+      "issue": "Câu “cáo con xanh Kiều” lộn trật tự từ; nên là “cáo xanh Kiều”.",
+      "suggestion": "Sửa thành “cáo xanh Kiều”."
+    },
+    "47": {
+      "issue": "Tên “Hạo Thiên Khuyển” sai chính tả; đúng là “Hào Thiên Kiên”.",
+      "suggestion": "Sửa thành “Hào Thiên Kiên”."
+    },
+    "52": {
+      "issue": "Tên nhân vật “齐锦绣” được dịch thành “Tề Thâm Tú”, không khớp với từ điển (应为 Tề Kim Tú).",
+      "suggestion": "Sửa thành “Tề Kim Tú”."
+    },
+    "60": {
+      "issue": "Tên “于半山” bị dịch thành “Ương Bán Sơn”, sai chữ “Ương”.",
+      "suggestion": "Sửa thành “Vu Bán Sơn”."
+    },
+    "61": {
+      "issue": "Câu cuối có dấu ngoặc mở “（” thừa, gây lỗi cú pháp.",
+      "suggestion": "Xóa dấu ngoặc mở “（”."
+    }
+  }
+}

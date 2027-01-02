@@ -1,0 +1,141 @@
+{
+  "id": 1330,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 33,
+  "flagged": {
+    "2": {
+      "issue": "“gánh gánh gió bụi” có từ “gánh” lặp lại, gây lặp thừa.",
+      "suggestion": "Xóa một “gánh”: “liền gánh gió bụi truyền tới”."
+    },
+    "3": {
+      "issue": "Sự không nhất quán đại từ: dùng “hắn” và “mình” trong cùng câu; câu cú cứng, “siêu viễn” không tự nhiên; “bẫy truyền chuyển” không phù hợp ngữ cảnh.",
+      "suggestion": "Đồng nhất đại từ (ví dụ dùng “hắn” cho toàn bộ), sửa “siêu viễn” thành “siêu viễn truyền” và “bẫy truyền chuyển” thành “bẫy truyền chuyển giao tiếp”."
+    },
+    "7": {
+      "issue": "“货比百垩家” dịch sai, “百垩家” không có nghĩa; câu quá dài, cấu trúc lủng lẳng; “俗世风貌” dịch là “phong thái tục thế” không tự nhiên.",
+      "suggestion": "Sửa thành “có thể tự do so sánh hàng hoá với hàng trăm nhà”, và “phong thái thời đại thần thoại thời cổ”."
+    },
+    "9": {
+      "issue": "Thêm “a” không cần thiết ở cuối câu “Đó đều là cường giả không kém gì mình a!”.",
+      "suggestion": "Xóa “a”: “Đó đều là cường giả không kém gì mình!”."
+    },
+    "12": {
+      "issue": "“hít ngược một hơi khí lạnh” không tự nhiên; “hít ngược” sai nghĩa.",
+      "suggestion": "Sửa thành “hít một hơi lạnh”."
+    },
+    "14": {
+      "issue": "Dịch cụm “九牛二虎的工夫” thành “như trâu chín bò hai” không đúng; “污秽破坏苍天与大地” dịch thành “ô uế phá hoại hoàn toàn thương thiên cùng đại địa” sai nghĩa; “污秽” và “thương thiên” không phù hợp.",
+      "suggestion": "Dịch “九牛二虎的工夫” là “công sức khổng lồ”, và “污秽破坏苍天与大地” là “ô uế phá hoại trời và đất”."
+    },
+    "16": {
+      "issue": "“mắt trước đột nhiên tối tăm” dịch không chính xác; nên là “trước mắt”.",
+      "suggestion": "Sửa thành “trước mắt đột nhiên tối tăm”."
+    },
+    "17": {
+      "issue": "“hắc ý” không đúng, nên là “bóng tối”.",
+      "suggestion": "Thay “hắc ý” bằng “bóng tối”."
+    },
+    "19": {
+      "issue": "“Ánh sáng bóng tối trước mắt loé lên” dịch lủng lẳng, không rõ nghĩa.",
+      "suggestion": "Sửa thành “Ánh sáng và bóng tối trước mắt loé lên”."
+    },
+    "22": {
+      "issue": "“mỹ luân mỹ hoán” không phải là cách dịch của “美轮美奂”.",
+      "suggestion": "Dùng “đẹp lộng lẫy” hoặc “tuyệt mỹ”."
+    },
+    "23": {
+      "issue": "“xoa xoa thái dương” dịch sai, “揉了揉额角” nghĩa là “xoa trán”.",
+      "suggestion": "Sửa thành “xoa trán”."
+    },
+    "24": {
+      "issue": "“chỗ bọn lão đầu” dịch không chuẩn; nên là “ở chỗ bọn lão”.",
+      "suggestion": "Thay thành “ở chỗ bọn lão”."
+    },
+    "27": {
+      "issue": "“cơ quan” dịch sai cho “机关”, nghĩa là “cơ chế” hoặc “cỗ máy”.",
+      "suggestion": "Sửa thành “cơ chế” hoặc “cỗ máy”."
+    },
+    "28": {
+      "issue": "Câu dịch hoàn toàn sai, không truyền tải ý nghĩa gốc; “在马路中垩央发呆” và “赶着投胎啊” bị dịch nhầm.",
+      "suggestion": "Dịch lại: “Đồ điên! Đứng giữa đường mà ngẩn ngơ! Đang vội vã tái sinh à!”"
+    },
+    "30": {
+      "issue": "“phóng linh giác ra” không tự nhiên; “灵觉探出” nên dịch là “đánh thức linh cảm”.",
+      "suggestion": "Sửa thành “đánh thức linh cảm”."
+    },
+    "32": {
+      "issue": "“容色生平仅见” dịch không đúng; nên là “gương mặt hiếm thấy”.",
+      "suggestion": "Thay thành “gương mặt hiếm thấy”."
+    },
+    "35": {
+      "issue": "Câu hỏi “Rất ngon sao?” không tự nhiên; nên hỏi “Ngon không?”.",
+      "suggestion": "Sửa thành “Ngon không?”."
+    },
+    "37": {
+      "issue": "“khiến người nghe thấy đói bụng” dịch sai; “让人闻之肚饿” nghĩa là “khiến người cảm thấy đói”.",
+      "suggestion": "Sửa thành “khiến người cảm thấy đói”."
+    },
+    "39": {
+      "issue": "“一垩本正经道” dịch thành “một bản chính kinh nói” không đúng; nên là “một cách nghiêm túc nói”.",
+      "suggestion": "Thay thành “một cách nghiêm túc nói”."
+    },
+    "40": {
+      "issue": "VI: “Danh cầm khóa?” dịch sai, “古琴” là “đàn cầm” (không có “khóa”).",
+      "suggestion": "VI: “Đàn cầm?”"
+    },
+    "44": {
+      "issue": "VI: “mua xong tấu bánh” dùng từ “tấu” không đúng nghĩa; “bộ đạo bào” sai, nên là “bộ đạo áo”.",
+      "suggestion": "VI: “cho đến khi thiếu nữ mua xong bánh chiên, hắn mới dọc theo con phố, thong thả bước đi, bộ đạo áo trên người thu hút không ít ánh nhìn.”"
+    },
+    "46": {
+      "issue": "VI: “chơi những vật như mạ treo…” câu dịch lủng lẳng, không rõ nghĩa; “râu năm sợi dài” dịch sai “五络长须”.",
+      "suggestion": "VI: “Trong bóng râm của những cây xanh, một vài lão già tựa vào một bàn, chơi các vật dụng như mạ treo… Một người mặt màu nhạt vàng, râu dài, có phần hương tiên đạo xương; một người mặt thanh gầy, hồng hào khỏe mạnh; một người biểu cảm lạnh lùng, không mỉm cười; một người thì luôn cười mắt nhắm, khiến người khác cảm thấy thân thiện.”"
+    },
+    "51": {
+      "issue": "VI: “Tu bừa tu bừa thôi, giờ già rồi, nghỉ hưu rồi, rảnh rỗi tụ tập đánh mấy ván bài là đủ rồi.” câu lủng lẳng, “Vị lão nhân cười híp mắt, dễ gần ấy nói với giọng lão khí hoành thu, tùy ý chỉ về phía bên cạnh” không khớp với nguyên văn.",
+      "suggestion": "VI: “Tu tu bừa, giờ đã già, nghỉ hưu, rảnh rỗi tụ tập đánh bài là đủ rồi.” Ông lão cười mắt nhắm, dễ gần, nói với giọng lão khí, chỉ về phía bên cạnh, “Không giống như thanh niên, có sức phấn đấu.”"
+    },
+    "52": {
+      "issue": "VI: “bộ kình trang màu ngà” dịch không chuẩn, “鹅黄色劲装” nên là “bộ trang phục màu vàng vịt”.",
+      "suggestion": "VI: “Hướng mà ông ta chỉ, có một thiếu nữ mặc bộ trang phục màu vàng vịt, đang tập trung vung thanh kiếm trong tay, để lại cho Lâm Tố Hà một bóng lưng vô cùng mỹ lệ.”"
+    },
+    "54": {
+      "issue": "VI: “Vị lão giả trung niên nói ban đầu mỉm cười đáp” cấu trúc câu lủng lẳng, “phi dã” nên dịch là “không phải”.",
+      "suggestion": "VI: “Không phải, không phải, nàng ấy đang rèn luyện kiếm thuật, muốn đoạt giải quán quân tại Hội Kiếm Đạo Đệ Nhất năm nay.” Người lão trung niên mỉm cười đáp."
+    },
+    "55": {
+      "issue": "VI: “khóe miệng co giật một cái” không tự nhiên; “mấy vị lão nhân gia” dịch sai “老人家”.",
+      "suggestion": "VI: “Lâm Tố Hà khóe miệng co giật, cảm thấy bị mấy vị lão già trêu chọc.”"
+    },
+    "56": {
+      "issue": "VI: “cơ quan xe” dịch sai “机关车”, nên là “xe cơ khí” hoặc “xe tự động”. “đường lớn” không cần; “từng chiếc cơ quan xe từng đoàn” lặp từ.",
+      "suggestion": "VI: “Hắn lại hỏi thêm vài câu, đều không nắm được ý chính, bèn bước ra khỏi khu vườn nhỏ, trở lại đường phố, lúc này, những chiếc xe cơ khí đang chạy thành hàng, phong tỏa hai bên đường, không cho bất kỳ ai qua lại.”"
+    },
+    "57": {
+      "issue": "VI: “thị sát” sai, nên là “thị sát” → “thị sát” (đúng) nhưng “Tổng tài” nên là “Tổng giám đốc”.",
+      "suggestion": "VI: “Tổng giám đốc của Đại Chu Tập đoàn đến đây thăm quan……”"
+    },
+    "58": {
+      "issue": "VI: “thao túng ăn mặc ở đi của bách tính” câu lủng lẳng, “bách tính” không đúng, nên là “bách dân”.",
+      "suggestion": "VI: “Tổng giám đốc của Đại Chu Tập đoàn? Lâm Tố Hà nheo tai lén nghe, hiểu rõ địa vị của vị “tổng giám đốc” này, hơn năm phần mười thương nghiệp trong nước bị hắn độc quyền, thao túng ăn mặc, chỗ ở và sinh hoạt của bách dân.”"
+    },
+    "59": {
+      "issue": "VI: “cơ quan xe đen kịt” dịch sai “黑沉沉的机关车”, nên là “xe cơ khí màu đen”. “nhìn xuyên qua thủy tinh” không khớp với “看穿了琉璃”.",
+      "suggestion": "VI: “Một chiếc xe cơ khí màu đen chạy qua, trước sau trái phải đều có người hộ tống, nhưng Lâm Tố Hà mắt lực thế nào, lập tức nhìn xuyên qua kính, thấy được người đàn ông trên ghế sau.”"
+    },
+    "60": {
+      "issue": "VI: “ngồi như cổ chung” dịch sai “坐如古钟”, nên là “ngồi như chiếc chuông cổ”.",
+      "suggestion": "VI: “Hắn thân hình cao lớn uy nghi, ngồi như chiếc chuông cổ, gương mặt sắc lẹm tựa dao rìu tạc, môi mỏng, toát lên vài phần vô tình cùng lạnh lẽo.”"
+    },
+    "62": {
+      "issue": "VI: “đương thế Nhân Hoàng Cao Lãm” dịch sai “当世人皇高览”, nên là “Nhân Hoàng Cao Lãm”.",
+      "suggestion": "VI: “Đây, chẳng phải chính là Đương Thế Nhân Hoàng Cao Lãm mà những lão nhân kia từng nhắc đến sao?”"
+    },
+    "64": {
+      "issue": "VI: “cảnh tượng trước mắt Lâm Tố Hà lập tức trở nên mơ hồ” câu dài, “cả người hắn ngày càng cao vút” không tự nhiên; “đôi mắt mà mọi cảm xúc đều bị chôn vùi trong bóng tối thâm u” dịch lủng lẳng.",
+      "suggestion": "VI: “Ý niệm vừa khởi lên, cảnh tượng trước mắt Lâm Tố Hà lập tức trở nên mơ hồ, như phủ một lớp sương mù. Cơ thể hắn dần cao lên, như đang nhìn xuống mọi sự vật, rồi hắn thấy một ngọn núi đen kịt, một viên ngọc phát ra hào quang ngũ sắc, một quả chuông tím phình xẹp như trái tim, và một đôi mắt chôn sâu trong bóng tối, nơi mọi cảm xúc đều bị nhấn chìm.”"
+    }
+  }
+}

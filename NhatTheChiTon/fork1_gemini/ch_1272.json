@@ -1,0 +1,101 @@
+{
+  "id": 1272,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề VI “Khổ Hải Vô Biên Đạo Tác Chu” không phản ánh đúng nghĩa của CN “苦海无涯道做舟”.",
+      "suggestion": "Đổi thành “Khổ Hải Vô Biên Đạo Là Thuyền”."
+    },
+    "1": {
+      "issue": "“hân huyên” (混沌) không chuẩn; “nhị viên” (泥丸) dịch sai; “khánh vân” nên giữ nguyên.",
+      "suggestion": "Sửa thành “chỉ thấy sau lưng hắn hàn huyên bốc lên, sắc màu u ám, huyền diệu, rồi đậu viên mở ra, khí xung tới trời, giao thoa với hàn huyên tạo thành một đóa Khánh Vân hỗn độn…”."
+    },
+    "3": {
+      "issue": "Cụm “hơi chút xú tư” không chuẩn nghĩa.",
+      "suggestion": "Thay bằng “hơi chút xúc cảm”."
+    },
+    "4": {
+      "issue": "Câu dịch “Quả thật là đại giang hậu lãng thôi tiền lãng” lủng lẳng, không truyền tải câu thành ngữ “大江后浪推前浪”.",
+      "suggestion": "Dịch: “Quả thật là sông lớn, sóng sau đẩy sóng trước”."
+    },
+    "5": {
+      "issue": "“sơ sinh ngưu đố bất phạ hổ” sai chữ “phạ”.",
+      "suggestion": "Sửa thành “sơ sinh ngưu đố bất sợ hổ”."
+    },
+    "9": {
+      "issue": "Câu “có thể xem là chí cao xa” lủng lẳng; “có chí cao xa” chuẩn hơn.",
+      "suggestion": "Sửa thành “có chí cao xa”."
+    },
+    "10": {
+      "issue": "“phật môn chi không” sai từ; nên là “pháp môn chi không”.",
+      "suggestion": "Thay bằng “pháp môn chi không”."
+    },
+    "11": {
+      "issue": "Câu “đều không đơn giản và qua loa đại khái” không đúng nghĩa; “đều không đơn giản và không qua loa”.",
+      "suggestion": "Sửa thành “đều không đơn giản và không qua loa”."
+    },
+    "12": {
+      "issue": "“Oanh long!” không phù hợp với tiếng động “轰隆”.",
+      "suggestion": "Dùng “Hoành long!” hoặc “Rầm!”."
+    },
+    "13": {
+      "issue": "“Xích Tinh Tử thắt đai tử thược quanh eo” là dịch lỗi, không có trong nguyên bản.",
+      "suggestion": "Sửa thành “Xích Tinh Tử đeo vòng cổ, đôi mắt bỗng khép lại…”."
+    },
+    "16": {
+      "issue": "“địa hỏa phong thủy tứ liệt” không chuẩn; nên là “địa hỏa phong thủy tứ tấn”.",
+      "suggestion": "Sửa thành “địa hỏa phong thủy tứ tấn”."
+    },
+    "20": {
+      "issue": "“hư ảo chi đạo” sai cấu trúc.",
+      "suggestion": "Thay bằng “hư ảo đạo”."
+    },
+    "21": {
+      "issue": "Nhiều thuật ngữ dịch sai: “tâm chí cổ xưa nhất, nguyên thủy nhất, tử khí lượn lờ”; “Phiên Thiên chi tượng” nên là “Phiên Thiên Ấn”.",
+      "suggestion": "Sửa thành “tâm chí cổ xưa, nguyên thủy, tử khí lượn lờ… Phiên Thiên Ấn, Ngũ Đức Phượng Hoàng, Hư Không Kim Long, Hỏa Ngọn Tịch Phương, Thời Quang Chư Long, chư thần thiên lôi…”."
+    },
+    "25": {
+      "issue": "“sư thúc Dương Tiễn” dịch sai tên “师侄杨戬”.",
+      "suggestion": "Thay bằng “sư chú Dương Kiểm”."
+    },
+    "29": {
+      "issue": "“đẩy dấn” là lỗi đánh máy; nên là “đẩy đẩy”.",
+      "suggestion": "Sửa thành “tiếp tục đẩy đẩy”."
+    },
+    "35": {
+      "issue": "“bàn Cổ Phan” không đúng; nguyên bản “盘古幡”.",
+      "suggestion": "Dịch thành “cờ Pán Cổ”."
+    },
+    "36": {
+      "issue": "“đạo hạnh tiên tôn” sai từ; nên là “đạo hành tiên tôn”.",
+      "suggestion": "Thay bằng “đạo hành tiên tôn”."
+    },
+    "37": {
+      "issue": "Câu “khai phá tạo thế chi đạo ngưng tụ” lủng lẳng.",
+      "suggestion": "Sửa thành “khai phá tạo thế chi đạo ngưng tụ”."
+    },
+    "43": {
+      "issue": "Vietnamese translation of “盘古幡” rendered as “Bàn Cổ Phán”, which is a mistranslation of the proper noun “Pangu Flag”.",
+      "suggestion": "Replace “Bàn Cổ Phán” with “Cờ Pangu” (or keep the original “盘古幡” in brackets)."
+    },
+    "44": {
+      "issue": "Onomatopoeia “轰隆！” incorrectly translated as “Oanh long!”. The correct Vietnamese rendering of this sound is “Hồng long!”.",
+      "suggestion": "Change “Oanh long!” to “Hồng long!”."
+    },
+    "47": {
+      "issue": "Same error as id 44 – “轰隆！” rendered as “Oanh long!”.",
+      "suggestion": "Replace with “Hồng long!”."
+    },
+    "52": {
+      "issue": "Chinese phrase “算出天机” was translated as “tính toán thiên cơ”. “算出” means “to deduce/foresee”, not “to calculate”. The phrase should convey “to divine the heavenly secret”.",
+      "suggestion": "Replace “tính toán thiên cơ” with “phán đoán thiên cơ” or “đoán ra thiên cơ”."
+    },
+    "53": {
+      "issue": "The term “苏孟之‘耳’” was translated as “tai” of Tô Mạnh, which is a literal but confusing rendering. In context it refers to “the ear (i.e., the listening/monitoring) of Tô Mạnh”. The translation should clarify the meaning.",
+      "suggestion": "Render as “‘tai’ của Tô Mạnh (nghĩa là sự giám sát/đánh giá của Tô Mạnh)”."
+    }
+  }
+}

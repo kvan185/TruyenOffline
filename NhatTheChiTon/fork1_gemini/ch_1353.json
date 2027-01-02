@@ -1,0 +1,85 @@
+{
+  "id": 1353,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 1,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "Dính từ convert: 'đem'; Trong câu \"文殊、菩萨、观音并称\" thiếu \"文殊菩萨\" và \"普贤菩萨\"; cấu trúc không chuẩn.",
+      "suggestion": "Sửa thành \"文殊菩萨、普贤菩萨、观音菩萨并称\"."
+    },
+    "6": {
+      "issue": "Dịch \"须弥山\" thành \"núi Tu Di\" không đúng; tên núi nên là \"núi Từ Mi\".",
+      "suggestion": "Thay \"núi Tu Di\" bằng \"núi Từ Mi\"."
+    },
+    "14": {
+      "issue": "Cụm \"kết già tọa\" không đúng ngữ pháp tiếng Việt; nên là \"ngồi kiết già\".",
+      "suggestion": "Sửa thành \"ngồi kiết già\"."
+    },
+    "16": {
+      "issue": "Từ \"áo\" trong \"sinh tử áo nghĩa\" là lỗi đánh máy; đúng là \"ảo\".",
+      "suggestion": "Sửa thành \"sinh tử ảo nghĩa\"."
+    },
+    "20": {
+      "issue": "Cụm \"Bỉ Ngạn giả\" thừa từ \"giả\"; không cần thiết.",
+      "suggestion": "Xóa bỏ \"giả\" thành \"Bỉ Ngạn\"."
+    },
+    "33": {
+      "issue": "Câu \"vì nếu không cẩn thận có thể gặp sấm sét, không có thiên tai mà bị trừng phạt\" sai ngữ pháp, thiếu liên từ \"thì\".",
+      "suggestion": "Sửa thành \"vì nếu không cẩn thận có thể gặp sấm sét, thì sẽ không có thiên tai mà bị trừng phạt\"."
+    },
+    "40": {
+      "issue": "“động” dùng để chỉ hang động không phù hợp trong ngữ cảnh “ra ngoài động”.",
+      "suggestion": "Thay “động” bằng “hang” → “hướng ra ngoài hang”."
+    },
+    "41": {
+      "issue": "Câu “chớp mắt một chút” không khớp với nghĩa “không chớp mắt”.",
+      "suggestion": "Xóa “một chút” → “vẫn không chớp mắt”."
+    },
+    "45": {
+      "issue": "“chống chọi với mưa bão” không tự nhiên, dùng từ “đối mặt” hoặc “vượt qua” sẽ mượt hơn.",
+      "suggestion": "Thay thành “đối mặt với mưa bão”."
+    },
+    "46": {
+      "issue": "“ánh mắt thâm trầm” là cách diễn đạt cứng, không chuẩn trong tiếng Việt.",
+      "suggestion": "Dùng “ánh mắt sâu thẳm” hoặc “ánh mắt trầm tư”."
+    },
+    "47": {
+      "issue": "“Hậu bối” là cách dịch sai, nên dùng “Hạ bối”.",
+      "suggestion": "Thay “Hậu bối” bằng “Hạ bối”."
+    },
+    "48": {
+      "issue": "“bần đạo” là dịch sai của “贫道”, nên dùng “tôi” hoặc “tôi, đạo sĩ”.; “thanh thúy” không phản ánh đúng “清越” (trong trẻo, thanh cao).",
+      "suggestion": "Dùng “giọng thanh trong” hoặc “giọng trong trẻo”."
+    },
+    "49": {
+      "issue": "“bất cam” viết sai, đúng là “bất cám”.",
+      "suggestion": "Sửa thành “bất cám”."
+    },
+    "51": {
+      "issue": "“đạo quang” là lỗi đánh máy, đúng là “đoạt quang”.",
+      "suggestion": "Thay “đạo quang” bằng “đoạt quang”."
+    },
+    "55": {
+      "issue": "“động” dùng cho “hang” không thống nhất với các câu trước.",
+      "suggestion": "Thay “động” bằng “hang”."
+    },
+    "56": {
+      "issue": "“trải đủ mọi cách” không chuẩn, nên là “thử đủ mọi cách”.",
+      "suggestion": "Thay “trải” bằng “thử”."
+    },
+    "58": {
+      "issue": "“nghiêng tai lắng nghe” không tự nhiên, nên là “nghiêng tai”.",
+      "suggestion": "Xóa “lắng nghe” → “nghiêng tai”."
+    },
+    "59": {
+      "issue": "“lùi tán” sai, câu thành ngữ đúng là “lùi tán”.",
+      "suggestion": "Sửa thành “chư tà lùi tán”."
+    },
+    "62": {
+      "issue": "“giấc mộng vàng” không khớp với “黄粱” (Hoàng Lương), nên dùng “giấc mộng Hoàng Lương”.",
+      "suggestion": "Thay “giấc mộng vàng” bằng “giấc mộng Hoàng Lương”."
+    }
+  }
+}

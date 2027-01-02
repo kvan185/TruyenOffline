@@ -1,0 +1,129 @@
+{
+  "id": 1332,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 30,
+  "flagged": {
+    "0": {
+      "issue": "Trong bản dịch tiếng Việt, cụm \"Phật gia\" không phù hợp; nên dùng \"Phật\" để phản ánh đúng nghĩa của câu gốc \"我佛\".",
+      "suggestion": "Sửa thành: “Nam Mô A Di Đà Phật, ngọc hộp trong lòng thí chủ có duyên với Phật.”"
+    },
+    "1": {
+      "issue": "Câu dịch “làm giảm cầu không” (CN: 做减求空) không truyền đạt đúng nghĩa “giảm bớt tham vọng, tìm không” và gây hiểu lầm.",
+      "suggestion": "Dịch là “làm giảm tham vọng, tìm không” hoặc “giảm bớt tham vọng để đạt không”."
+    },
+    "2": {
+      "issue": "Trong câu 2, “trảm ra Thánh Phật” (CN: 斩出圣佛) dùng từ “trảm” không chuẩn, gây cấu trúc cứng.",
+      "suggestion": "Dùng “đánh xuất Thánh Phật” hoặc “tạo ra Thánh Phật”."
+    },
+    "3": {
+      "issue": "Câu 3 “điều của Nguyên Thủy sư phụ dường như gián tiếp hơn” (CN: 元始老师的方法似乎更加间接) dịch sai “phương pháp” thành “điều”.",
+      "suggestion": "Dịch: “phương pháp của Nguyên Thủy sư phụ dường như càng gián tiếp hơn”."
+    },
+    "4": {
+      "issue": "Câu 4 “trảm ra Kim Tàn Tử” (CN: 斩出了金蝉子) dịch không đúng nghĩa “斩出” = “tạo ra, sinh ra”.",
+      "suggestion": "Dịch: “tạo ra Kim Tàn Tử”."
+    },
+    "5": {
+      "issue": "Câu 5 “Kim Tàn Thoát Khôi” (CN: 金蝉脱壳之事) dịch sai, “脱壳” nghĩa là “rời bỏ vỏ”.",
+      "suggestion": "Dịch: “sự rời bỏ vỏ của Kim Tàn”."
+    },
+    "6": {
+      "issue": "Câu 5 “trảm ra” lặp lại nhiều lần, gây cứng và không tự nhiên.",
+      "suggestion": "Thay bằng “tạo ra” hoặc “sinh ra” tùy ngữ cảnh."
+    },
+    "7": {
+      "issue": "Câu 6 “Sản phẩm của việc làm giảm cầu không chẳng phải lẽ ra phải do bản thân trảm ra trực tiếp sao?” (CN: 做减求空的产物不是应该直接由本身斩出吗？) dịch không mượt, “lẽ ra” không cần.",
+      "suggestion": "Dịch: “Sản phẩm của việc làm giảm cầu không không phải do bản thân trực tiếp tạo ra sao?”"
+    },
+    "8": {
+      "issue": "Câu 7 “mượn ‘vật’ của những kẻ Bỉ Ngạn khác để gánh chịu quả vị làm giảm cầu không của bản thân” (CN: 借其他彼岸者之‘物’来承载自身做减求空的果) dùng “gánh chịu” không phù hợp.",
+      "suggestion": "Dùng “đảm đương” hoặc “chịu đựng”."
+    },
+    "9": {
+      "issue": "Câu 8 “Thì ra là vậy.” Mạnh Kỳ khẽ thở dài một tiếng. (CN: “原来如此。”孟奇轻叹一声。) “thở dài” không đúng nghĩa “轻叹”.",
+      "suggestion": "Dịch: “Mạnh Kỳ nhẹ nhàng thở một hơi.”"
+    },
+    "10": {
+      "issue": "Câu 9 “Dù thân đã thành Bỉ Ngạn, đạo trình vẫn còn mênh mông.” (CN: 即使身成彼岸，道途亦是漫漫。) “đạo trình” không chuẩn, nên là “đạo đường”.",
+      "suggestion": "Dịch: “Dù đã thành Bỉ Ngạn, con đường đạo vẫn còn dài.”"
+    },
+    "11": {
+      "issue": "Câu 10 “tung tích” (CN: 下落) dịch không chuẩn, “tung tích” thường dùng cho “tàn tích”.",
+      "suggestion": "Dùng “vị trí” hoặc “dòng chảy”."
+    },
+    "12": {
+      "issue": "Câu 10 “địa vị” “địa vị” không xuất hiện, nhưng “天意” dịch thành “Thiên Ý” chưa rõ nghĩa, nên giữ nguyên “thiên ý”.",
+      "suggestion": "Dịch: “khi tính toán thiên ý”."
+    },
+    "13": {
+      "issue": "Câu 11 “có một vị biết được” thiếu danh từ chỉ người, gây lủng lẳng.",
+      "suggestion": "Dịch: “chỉ có một vị thần biết được”."
+    },
+    "14": {
+      "issue": "Câu 13 “Cửu U” (CN: 九幽) dịch không thống nhất với các đoạn khác (đã dùng “Cửu U” ở trên, nhưng ở đây nên giữ “Cửu U” hoặc “Cửu Dương”).",
+      "suggestion": "Kiểm tra thuật ngữ thống nhất, dùng “Cửu U”."
+    },
+    "15": {
+      "issue": "Câu 14 “đánh dấu ấn ký” (CN: 烙印痕迹) dịch thành “dấu vết ấn ký” chưa tự nhiên.",
+      "suggestion": "Dịch: “dấu ấn”."
+    },
+    "16": {
+      "issue": "Câu 14 “đăng lâm Bỉ Ngạn” (CN: 登临彼岸) dịch không chuẩn, nên là “đạt tới Bỉ Ngạn”.",
+      "suggestion": "Dịch: “đạt Bỉ Ngạn”."
+    },
+    "17": {
+      "issue": "Câu 15 “đại nhân vật” (CN: 大人物) dịch không tự nhiên, nên là “nhân vật quan trọng”.",
+      "suggestion": "Dịch: “số lượng nhân vật quan trọng”."
+    },
+    "18": {
+      "issue": "Câu 16 “đối với các Bỉ Ngạn Giả” (CN: 彼岸者们) dịch thừa “giả”.",
+      "suggestion": "Dịch: “đối với những người đã đạt Bỉ Ngạn”."
+    },
+    "19": {
+      "issue": "Câu 16 “đối với ta, không cùng trời chung” (CN: 与我不同戴天) dịch sai, “不同戴天” là “không cùng trời chung”.",
+      "suggestion": "Dịch: “không cùng trời chung”."
+    },
+    "20": {
+      "issue": "Câu 17 “có thể nói là ý chí kiên định” (CN: 算是心意坚定) dịch không chính xác, “算是” nghĩa là “có thể coi là”.; “Tiểu sư thúc” sai từ; “thúc” không phải là từ phù hợp cho “小师叔”.",
+      "suggestion": "Sửa thành “Tiểu sư chú”."
+    },
+    "21": {
+      "issue": "Câu 18 “Phong ấn” (CN: 封印) dịch thành “Phong ấn” không đúng, nên là “huy ấn”.",
+      "suggestion": "Dịch: “huy ấn”."
+    },
+    "22": {
+      "issue": "Câu 18 “Kim Hoàng” (CN: 金皇) dịch không thống nhất với “魔皇” đã được quy ước là “Yêu Hoàng”.",
+      "suggestion": "Giữ “Yêu Hoàng” hoặc “Ma Hoàng” tùy ngữ cảnh; không nên dùng “Kim Hoàng”."
+    },
+    "23": {
+      "issue": "Câu 19 “trạng thái đều rất có vấn đề” (CN: 状态都很成问题) dịch không tự nhiên.",
+      "suggestion": "Dịch: “tình trạng đều gặp vấn đề”."
+    },
+    "24": {
+      "issue": "“Tiểu sư thúc” vẫn còn sai; “đạo bào” không chuẩn; “xé trời bay lên” cấu trúc cứng, không tự nhiên.",
+      "suggestion": "Sửa thành “Tiểu sư chú, đợi ngươi củng cố lần đột phá nhỏ trước đó… Dương Kiện vỗ nhẹ áo choàng, chậm rãi đứng dậy, hóa thành một luồng sáng gần như hỗn độn, vươn lên trời.”"
+    },
+    "26": {
+      "issue": "“đỉnh đầu Ni Hoàn mở ra” không rõ nghĩa; “quả thực trong suốt lấp lánh ánh sóng bắn ra” câu cứng, lủng lẳng; “trường hà” nên là “trường hà” (đúng nhưng cách diễn đạt chưa mượt).",
+      "suggestion": "Sửa thành “đỉnh đầu Nị Hoàn mở ra, một quả thực trong suốt lấp lánh ánh sáng, xung quanh quấn quanh một dòng sông ảo ảnh, chảy xiết nhưng còn khuyết thiếu.”"
+    },
+    "27": {
+      "issue": "“trường hà” và “Cổ Xà” cách dịch chưa mượt, “trường hà” nên là “dòng sông” để tránh lặp từ “trường”.",
+      "suggestion": "Sửa thành “dòng sông” và “Cổ Xà” → “Rắn cổ” nếu muốn giữ nghĩa “古蛇”."
+    },
+    "36": {
+      "issue": "“cực kỳ ngưng trọng” dùng từ không chuẩn; nên dùng “cực kỳ nghiêm trọng”.",
+      "suggestion": "Sửa thành “cực kỳ nghiêm trọng”."
+    },
+    "37": {
+      "issue": "“tinh hà vũ tinh” không chuẩn; “ánh sáng ẩn mình xé bầu trời” cấu trúc cứng, không tự nhiên.",
+      "suggestion": "Sửa thành “thu lại tinh hà vũ tinh, giấu kín hòm ngọc xanh lục, ánh sáng chói lóa xé bầu trời, lao thẳng tới hòn đảo gần nhất có bùa truyền chuyển.”"
+    },
+    "38": {
+      "issue": "“đạo quang mang đạm kim lưu ly” dùng từ không chính xác; “đậm” phù hợp hơn “đạm”.",
+      "suggestion": "Sửa thành “đạo quang mang đậm kim lưu ly”."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 1342,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "6": {
+      "issue": "VI: “bẫng” là lỗi chính tả, nên là “bằng”.",
+      "suggestion": "Sửa thành “nhẹ bằng”."
+    },
+    "10": {
+      "issue": "VI: “trong gian nhà cỏ” cấu trúc cồng kềnh, không tự nhiên cho bối cảnh nhà tranh.",
+      "suggestion": "Sửa thành “trong căn nhà tranh” hoặc “trong ngôi nhà tranh”."
+    },
+    "12": {
+      "issue": "VI: Dùng “ta” thay cho “tôi” không phù hợp trong ngữ cảnh tự sự.",
+      "suggestion": "Thay “ta” bằng “tôi”."
+    },
+    "15": {
+      "issue": "VI: “Nghi hoặc” sai từ, nên là “nghi ngờ”.",
+      "suggestion": "Sửa thành “nghi ngờ”."
+    },
+    "17": {
+      "issue": "VI: “Kỷ Hưng” không đồng nhất với tên nhân vật đã dùng “Kỳ Hưng”.",
+      "suggestion": "Thống nhất thành “Kỳ Hưng”."
+    },
+    "18": {
+      "issue": "VI: Câu “sư tổ nhập mộng mượn điểm?” cú pháp lủng lẳng, nghĩa không rõ.",
+      "suggestion": "Có thể viết lại: “Sư tổ có phải nhập mộng để mượn sức mạnh không?”"
+    },
+    "19": {
+      "issue": "VI: “Cửu U” không phải thuật ngữ chuẩn, thường dùng “Cửu Dương”.",
+      "suggestion": "Thay thành “Cửu Dương”."
+    },
+    "20": {
+      "issue": "VI: “hô hấp” không phù hợp với ngữ cảnh tu luyện, nên là “thở”.",
+      "suggestion": "Sửa thành “đợi đến khi sư phụ Hạ Mộ hoàn tất việc thở”."
+    },
+    "22": {
+      "issue": "VI: “phi đốn” là lỗi đánh máy, đúng là “phi đột”.",
+      "suggestion": "Sửa thành “phi đột”."
+    },
+    "23": {
+      "issue": "VI: “bặt vô âm tín” là cụm từ không tồn tại, gây rối cho câu.",
+      "suggestion": "Thay bằng “không có kết quả nào”."
+    },
+    "27": {
+      "issue": "VI: “chụp lấy” không phù hợp với mô tả tay lông xù, nên dùng “bắt lấy”.",
+      "suggestion": "Sửa thành “bắt lấy”."
+    },
+    "38": {
+      "issue": "VI: “tam thập tam thiên” không phải cách diễn đạt chuẩn, thường dùng “ba mươi ba thiên”.",
+      "suggestion": "Sửa thành “ba mươi ba thiên”."
+    },
+    "39": {
+      "issue": "VI: Câu chưa hoàn thiện, thiếu phần kết thúc sau “khắc tên hiệu:”.",
+      "suggestion": "Hoàn thiện câu, ví dụ: “...khắc tên hiệu: Ngọc Hư Tô Mạnh”."
+    },
+    "42": {
+      "issue": "Câu “Thần binh cường hãn nhất của Nguyên Thủy Thiên Tôn!” dùng từ “cường hãn” không tự nhiên trong tiếng Việt.",
+      "suggestion": "Thay thành “Thần binh cực mạnh nhất của Nguyên Thủy Thiên Tôn!”"
+    },
+    "43": {
+      "issue": "Câu dịch có nhiều lỗi: “ảo ảnh do Đại Đạo diễn hóa” không đúng ngữ pháp; “chẳng phải chính phẩm” nên là “không phải là chính phẩm”; “ý vị cổ xưa, phong trần lại không kém phần nào” câu cú cứng và lủng lẳng.",
+      "suggestion": "“Tuy nhiên, trước mắt Mạnh Kỳ chỉ là ảo ảnh do Đại Đạo diễn hoá, không phải là chính phẩm, nhưng ý vị cổ xưa, phong trần không kém phần nào.”"
+    },
+    "44": {
+      "issue": "Nhiều lỗi từ ngữ: “chém ra sao?” không phù hợp; “vận chuyển Vô Cực Ấn” nên là “vận hành Vô Cực Ấn”; “cây Bàn Cổ Phi đang hiện hình” nên là “cây Bàn Cổ Phi hiện hình”.",
+      "suggestion": "“Đây là ‘Khai Thiên Quả’ do Nguyên Thủy Thiên Tôn chém ra? Giống như ‘Đạo Nhất Ấn’ thuở trước? Mãi đến hôm nay mới trao cho ta, có phải lo ta từ chối, không muốn gánh vác sao? Ánh mắt Mạnh Kỳ thâm trầm, không gợn chút sóng gió, tay phải vươn ra, nắm chặt cây Bàn Cổ Phi hiện hình, vận hành Vô Cực Ấn.”"
+    },
+    "45": {
+      "issue": "Câu “có lẽ ba năm năm năm” lặp từ “năm” gây nhầm lẫn; “cảm giác về Mạnh Kỳ ngày càng phiêu diêu, hư ảo” cấu trúc không mượt.",
+      "suggestion": "“Lại chẳng biết bao lâu trôi qua, có lẽ ba năm hoặc năm năm, Bàn Cổ Phi đã biến mất, cảm giác về Mạnh Kỳ ngày càng phiêu diêu, hư ảo.”"
+    },
+    "47": {
+      "issue": "“Ánh mắt chợt giao nhau” không đúng, nên là “gặp nhau”.",
+      "suggestion": "“Ánh mắt chợt gặp nhau, hư vô bên ngoài Cửu U đột ngột sôi sục, rồi lại trở về hỗn độn.”"
+    },
+    "50": {
+      "issue": "Câu “lưng đeo đao, vai mang kiếm” không tự nhiên; “quang minh chính đại” lủng lẳng; “cũng chẳng đợi đến” nên là “cũng không đợi đến”.",
+      "suggestion": "“Hắn mím chặt môi, thần tình lãnh đạm, lưng mang đao, vai cầm kiếm, từng bước một hướng về phía ngoài Cửu U, dường như không che giấu hành động của bản thân, muốn thoát khỏi khổ hải một cách quang minh, chính đại, cũng không đợi đến cơ hội Di Lặc xung kích Bỉ Ngạn.”"
+    },
+    "52": {
+      "issue": "Câu dịch có lỗi: “từng đạo ánh mắt cao siêu” nên là “từng ánh mắt cao siêu”; “giới vực cổ thụ Phù Tang” chưa rõ nghĩa; dấu ngoặc mở “(” không đóng.",
+      "suggestion": "“Đâu Suất Cung, Yêu Hoàng Điện, Cực Lạc Thế Giới, Bồ Đề Tịnh Thổ, Chân Không Gia Hương, đỉnh Linh Sơn, cùng với giới vực cổ thụ Phù Tang, từng ánh mắt cao siêu, khó lường nhìn sang.”"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "range": "1-1262",
-  "compiled_chapters": 1263,
-  "chapters_with_qc_left": 34,
+  "range": "1263-1363",
+  "compiled_chapters": 1363,
+  "chapters_with_qc_left": 36,
   "details": [
     {
       "id": 81,
@@ -350,6 +350,51 @@
           "id": 54,
           "type": "CONVERTISM",
           "issue": "Dính từ convert: 'đem'"
+        }
+      ]
+    },
+    {
+      "id": 1278,
+      "issues": [
+        {
+          "id": 4,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 10,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 24,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        }
+      ]
+    },
+    {
+      "id": 1281,
+      "issues": [
+        {
+          "id": 1,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 3,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 10,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
+        },
+        {
+          "id": 13,
+          "type": "MODERN_PRONOUN_LEAK",
+          "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại"
         }
       ]
     }

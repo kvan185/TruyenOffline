@@ -1,0 +1,85 @@
+{
+  "id": 1310,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "0": {
+      "issue": "VI: “Ngay cả tiền bối sinh ra từ cổ thụ Phù Tang cũng không rõ sao?” Mạnh Kỳ nghi hoặc hỏi.",
+      "suggestion": "“Ngay cả tiền bối sinh ra từ cổ thụ Phù Tang cũng không rõ sao?” Mạnh Kỳ nghi ngờ hỏi."
+    },
+    "1": {
+      "issue": "Dịch nhầm tên trận pháp '诛仙阵' (Tru Tiên Trận) thành 'Trừ Tiên'.; VI: “Tất nhiên, nếu không thì các vị Cổ Lão quan sát cái gì? Chỉ là ta mơ hồ cảm giác, một trong hai căn cơ của cổ thụ Phù Tang, Đông Hoàng Thái Nhất bị Hạo Thiên Thượng Đế giết chết, chưa chắc đã thực sự diệt vong.”",
+      "suggestion": "“Tất nhiên, nếu không thì các vị Cổ Lão quan sát cái gì? Chỉ là ta mơ hồ cảm nhận, một trong hai căn cốt của cổ thụ Phù Tang, Đông Hoàng Thái Nhất bị Hạo Thiên Thượng Đế giết chết, chưa chắc đã thực sự diệt vong.”"
+    },
+    "2": {
+      "issue": "Cụm từ 'ánh sáng thanh minh chết chóc' dịch cứng và chưa thuần phong cách tiên hiệp.",
+      "suggestion": "Có thể dịch là 'vào trong ánh sáng thanh minh mang theo tử khí tịch diệt'."
+    },
+    "3": {
+      "issue": "Dịch nhầm '诛仙阙' (Tru Tiên Khuyết) thành 'Trừ Tiên Khuyết'.",
+      "suggestion": "Đổi 'Trừ Tiên Khuyết' thành 'Tru Tiên Khuyết'."
+    },
+    "4": {
+      "issue": "Dịch '诛仙之剑' thành 'kiếm trừ tiên' là sai tên kiếm.",
+      "suggestion": "Đổi 'kiếm trừ tiên' thành 'Tru Tiên kiếm'."
+    },
+    "6": {
+      "issue": "Dịch nhầm '诛绝陷戮' (Tru, Lãnh/Tuyệt, Hãm, Lục) thành 'Trừ, Tuyệt, Hiểm, Lục'.",
+      "suggestion": "Đổi thành 'Tru, Tuyệt, Hãm, Lục'."
+    },
+    "7": {
+      "issue": "Dịch '诛仙剑阵' thành 'trận pháp Trừ Tiên Kiếm' và 'kiếm phá vỡ địa hỏa thủy phong' chưa mượt.",
+      "suggestion": "Đổi thành 'Tru Tiên Kiếm Trận!' và 'trận kiếm phá vỡ địa hỏa thủy phong'."
+    },
+    "8": {
+      "issue": "Dịch nhầm '泥丸宫' (nê hoàn cung) thành 'nhị hoàn cung'.",
+      "suggestion": "Đổi 'nhị hoàn cung' thành 'nê hoàn cung'."
+    },
+    "11": {
+      "issue": "Dịch '阵法 Trừ Tiên Kiếm' lặp lại lỗi tên.",
+      "suggestion": "Đổi thành 'Tru Tiên Kiếm Trận'."
+    },
+    "12": {
+      "issue": "Dịch 'Hiểm Tiên' (thực chất là Hãm Tiên), 'Nạp Đăng Cổ Phật' (Nhiên Đăng Cổ Phật), 'nhanh hay chậm của dòng thời gian loạn lưu' chưa thoát ý.",
+      "suggestion": "Đổi 'Hiểm Tiên' thành 'Hãm Tiên', 'Nạp Đăng Cổ Phật' thành 'Nhiên Đăng Cổ Phật'."
+    },
+    "15": {
+      "issue": "Dịch nhầm '燃灯古佛' (Nhiên Đăng Cổ Phật) thành 'Nạp Đăng Cổ Phật'.",
+      "suggestion": "Đổi 'Nạp Đăng Cổ Phật' thành 'Nhiên Đăng Cổ Phật'."
+    },
+    "16": {
+      "issue": "Dịch 'một dải kéo', 'ấn âm âm dương Ngọc ảo', 'dùng ảo để đổi thực' bị lạm dụng cấu trúc và sai từ (Đạo sĩ Đốt Đèn -> Nhiên Đăng đạo nhân / Đạo nhân Nhiên Đăng).",
+      "suggestion": "Sửa lại cho mượt mà, đúng thuật ngữ Ngọc Hư (玉虚阴阳之印 = Ngọc Hư Âm Dương ấn)."
+    },
+    "17": {
+      "issue": "Dịch 'Trừ Tiên Kiếm Trận' và 'yếm phất phất' (thực ra là yêm/tay áo phất phất hoặc áo bay phấp phới).",
+      "suggestion": "Đổi thành 'Tru Tiên Kiếm Trận' và 'tay áo phấp phới'."
+    },
+    "19": {
+      "issue": "Dịch nhầm '泥丸' (nê hoàn) thành 'nhị hoàn'.",
+      "suggestion": "Đổi 'nhị hoàn' thành 'nê hoàn'."
+    },
+    "21": {
+      "issue": "Cụm 'nạp nhập dung bao' dịch thô, sai ngữ pháp tiếng Việt.",
+      "suggestion": "Đổi thành 'dung nạp vào trong'."
+    },
+    "22": {
+      "issue": "Dịch sai tên '三霄娘娘' (Tam Tiêu Nương Nương) thành 'Tam Tiểu Nương Nương', 'mệnh lệnh Dòng Hằng Hoàng Hà khởi động' là dịch máy lỗi.",
+      "suggestion": "Đổi 'Tam Tiểu' thành 'Tam Tiêu', sửa lại đoạn Cửu Khúc Hoàng Hà Trận phát động."
+    },
+    "23": {
+      "issue": "Câu 'hỏa thượng tiếu dầu, tất cả tỳ vũ nhi phá' do dịch máy giữ nguyên âm Hán Việt sai lệch.",
+      "suggestion": "Dịch thoát ý: 'chúng ta nếu thừa nước đục thả câu, tất sẽ phá vỡ được ngay'."
+    },
+    "32": {
+      "issue": "Dịch 'sự lạc của bản thân' (陨落 = vẫn lạc / vẫn vong / ngã xuống).",
+      "suggestion": "Đổi 'sự lạc' thành 'sự vẫn lạc' hoặc 'việc ngã xuống'."
+    },
+    "34": {
+      "issue": "Dịch 'chưa thực sự lạc' thành 'chưa thực sự vẫn lạc'.",
+      "suggestion": "Đổi 'lạc' thành 'vẫn lạc'."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1299,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "0": {
+      "issue": "VI line 41: “một đôi” is incorrect usage; should be “một chút” or “một vài”.",
+      "suggestion": "“Ta rất hứng thú với những chuyện của Thiên Đình thượng cổ, muốn thỉnh giáo Cửu Thiên Huyền Nữ một chút.”"
+    },
+    "1": {
+      "issue": "VI line 43: Câu dịch không mạch lạc, “Thánh Chủ Từ Nguyên Diệu Đạo Trước hay Sau khi phong ấn tầng chín của chín tầng trời” và “xe ngựa Bắc Đẩu” không đúng ngữ cảnh.",
+      "suggestion": "“Thánh Chủ Từ Nguyên Diệu Đạo, trước hay sau khi phong ấn tầng chín của Cửu Trọng Thiên, Bà đã từng vào nơi này chưa? Bà có biết xe ngựa Bắc Đẩu vẫn mang dấu vết của Thiên Đế không?”"
+    },
+    "2": {
+      "issue": "VI line 47: “gặp Hi” sai; nhân vật 羲才 nên dịch là “Hải Tài” hoặc “Hải Tài”. Cụm “miễn cưỡng đoán ra” không tự nhiên.",
+      "suggestion": "“Lưu La lắc đầu: ‘Chuyện này ta không biết, tới sau này gặp Hải Tài mới cố gắng đoán ra, khó mà xác định chính xác thời điểm.’”"
+    },
+    "3": {
+      "issue": "VI line 49: “chưa linh nhục phân ly” sai; nên là “chưa linh hồn phân ly”.",
+      "suggestion": "“Đã phong cấm, nhưng đối với ta – kẻ chưa linh hồn phân ly để tiến vào giấc ngủ, và là người am hiểu từng chi tiết của Tiên Giới cùng thủ đoạn thường dùng của hắn – tự nhiên có thể tìm ra cách vòng qua.”"
+    },
+    "4": {
+      "issue": "VI line 54: “đang thai nghén trong đầu Thọ Tinh” không hợp lý; nên là “trong người Thọ Tinh”.",
+      "suggestion": "“Nhìn thấy quả huyết đào quái dị đang thai nghén trong người Thọ Tinh!”"
+    },
+    "5": {
+      "issue": "VI line 56: “từng bước thu đất” dịch sai; “步步缩地” nghĩa là “bước bước rút đất” hoặc “bước bước tiến lại”.",
+      "suggestion": "“Mạnh Kỳ bước bước rút lại, đã đến trước cửa Hắc Ngục Thiên Lao, cảm nhận được sự nghiêm ngặt và kinh khủng nơi đây.”"
+    }
+  }
+}

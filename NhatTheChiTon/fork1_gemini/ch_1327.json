@@ -1,0 +1,81 @@
+{
+  "id": 1327,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "4": {
+      "issue": "Duplicate word \"đoạt\" in Vietnamese translation.",
+      "suggestion": "Replace \"đoạt đoạt\" with a single \"đoạt\"."
+    },
+    "7": {
+      "issue": "Incorrect phrase \"che mắt\" (to hide) – should be \"che giấu\".",
+      "suggestion": "Change to \"che giấu\"."
+    },
+    "9": {
+      "issue": "Trailing back‑tick at the end of the line and awkward wording \"một trận hoảng hốt\".",
+      "suggestion": "Remove the back‑tick and replace \"một trận hoảng hốt\" with \"một cảnh hoảng hốt\" or \"một khoảnh khắc hoảng hốt\"."
+    },
+    "11": {
+      "issue": "Unclear expression \"Thần không biết quỷ không hay?\".",
+      "suggestion": "Rewrite as \"Thần không biết, quỷ không hay?\" or better \"Thần không biết, quỷ không nhận ra?\""
+    },
+    "14": {
+      "issue": "Wrong term \"dư ba\" (should be \"dư chấn\" – after‑shock).",
+      "suggestion": "Replace with \"dư chấn\"."
+    },
+    "15": {
+      "issue": "Trailing back‑tick at the end of the line.",
+      "suggestion": "Remove the back‑tick."
+    },
+    "16": {
+      "issue": "Phrase \"phá cục\" is unnatural in Vietnamese.",
+      "suggestion": "Use \"phá vỡ\" or \"đập tan\" instead."
+    },
+    "22": {
+      "issue": "Incorrect translation of \"金皇\" as \"Kim Thủy\"; should be \"Kim Hoàng\".",
+      "suggestion": "Replace \"Kim Thủy\" with \"Kim Hoàng\"."
+    },
+    "24": {
+      "issue": "Typo \"Chứng bỉ ngạn\" – should be \"Chứng bì ngạn\".",
+      "suggestion": "Correct to \"Chứng bì ngạn\"."
+    },
+    "28": {
+      "issue": "Nonsensical translation \"Ngọc Hư chí bảo, Thiên Địa Trung Ương Ngũ Kỷ Hạnh Hoàng Kỳ!\" does not convey the original meaning.",
+      "suggestion": "Rewrite as \"Ngọc Hư chí bảo, trung tâm thiên địa, cờ Ngũ Kỷ Hạnh Hoàng!\" or a more natural phrasing that matches the source."
+    },
+    "34": {
+      "issue": "Wrong place name \"Cửu Hầm\"; should be \"Cửu U\".",
+      "suggestion": "Replace \"Cửu Hầm\" with \"Cửu U\"."
+    },
+    "40": {
+      "issue": "Câu tiếng Việt \"xưa nay chưa từng tồn tại\" không tự nhiên; \"xưa nay\" là cách diễn đạt lủng củng.",
+      "suggestion": "Mà ký ức về nó, từ trước tới nay chưa từng tồn tại trong đầu óc Cố Tiểu Tang…"
+    },
+    "41": {
+      "issue": "Câu \"hùng hồn chém\" không chuẩn, \"ánh trừng\" sai chính tả, cấu trúc câu lủng củng.",
+      "suggestion": "Rìu to lớn thô bạo, tay mảnh trắng tinh xinh đẹp, hai thứ đối lập mạnh, tạo nên hình ảnh ấn tượng sâu sắc, hùng hồn chém vào Tề Thiên Đại Thánh, như án trừng từ đại đạo!"
+    },
+    "42": {
+      "issue": "Tên địa danh \"Cửu U\" không đúng; nên là \"Cửu Ứ\". Cấu trúc \"tiếng rít sắc bén liên hồi\" hơi cứng.",
+      "suggestion": "Cửu Ứ khắp nơi vang lên tiếng rền rĩ, tiếng rít sắc bén liên hồi, dường như cảm nhận được mối nguy hiểm cực lớn."
+    },
+    "43": {
+      "issue": "Câu \"bỗng chốc tối sầm\" không tự nhiên; \"vô cùng vô tận\" là thừa; \"trường giang\" không phù hợp ngữ cảnh.",
+      "suggestion": "Đúng lúc này, trong Chân Thực Giới, thiên địa bỗng tối sầm, như bị hắc sắc huyền thủy vô tận nhấn chìm, dòng sông thời gian và mệnh vận lại hiện rõ, đặt mình trong đó, lặng lẽ trôi chảy."
+    },
+    "44": {
+      "issue": "Câu \"bỗng chốc chậm lại\" lặp ý; \"vầng trăng viên mãn chưa từng gợn sóng\" không hợp lý; \"phiêu diêu\" sai chính tả.",
+      "suggestion": "Thiên Tru Trục đang rơi xuống chậm lại, từ trong vầng trăng viên mãn chưa từng gợn sóng ấy truyền ra giọng nói phiêu diệu thần thánh của Kim Hoàng:"
+    },
+    "46": {
+      "issue": "Dịch \"Bắt được cơ hội tốt quá!\" không đúng nghĩa; câu gốc là \"抓住好机会！\".",
+      "suggestion": "Nắm bắt cơ hội tốt quá!"
+    },
+    "47": {
+      "issue": "Câu \"mỗi bên đều có ràng buộc, mỗi bên đều có trọng sự\" lặp và không tự nhiên; \"xung kích\" không phù hợp ngữ cảnh.",
+      "suggestion": "Bỉ Ngạn mỗi phía đều có ràng buộc, mỗi phía đều có trọng sự, không còn cơ hội nào thích hợp hơn để đột phá đến tận cùng Khổ Hải nữa!"
+    }
+  }
+}

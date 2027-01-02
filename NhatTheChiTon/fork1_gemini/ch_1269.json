@@ -1,0 +1,113 @@
+{
+  "id": 1269,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "1": {
+      "issue": "VI: “vài sát na trước” – từ “sát na” không tồn tại, gây lỗi chính tả.",
+      "suggestion": "Sửa thành “vài sảnh trước” hoặc “vài giây trước” tùy ngữ cảnh."
+    },
+    "5": {
+      "issue": "VI: “Hỗn Độn Kỳ Điểm” – dịch không chuẩn, gây lủng củng nghĩa.",
+      "suggestion": "Sửa thành “điểm hỗn độn”."
+    },
+    "9": {
+      "issue": "VI: “Rào rào!” – không phản ánh âm thanh tiếng “哗啦” trong tiếng Việt.",
+      "suggestion": "Dùng “Rầm rầm!” hoặc “Rao rao!” tùy ngữ cảnh."
+    },
+    "10": {
+      "issue": "VI: “đao Bất Vấn Tiền Trần” và “kiếm Bất Cầu Lai Thế” – cách dịch không đồng nhất với thuật ngữ đã khóa.",
+      "suggestion": "Giữ nguyên “đao ‘Không Hỏi Tiền Trần’” và “kiếm ‘Không Cầu Lai Thế’”."
+    },
+    "12": {
+      "issue": "VI: “chu quang trì hoãn” – cách diễn đạt không tự nhiên.",
+      "suggestion": "Sửa thành “chu quang chậm lại”."
+    },
+    "13": {
+      "issue": "VI: “đại thần thông giả” – thừa “giả” không cần thiết.",
+      "suggestion": "Sửa thành “đại thần thông”."
+    },
+    "16": {
+      "issue": "VI: “cạy mở” – lỗi chính tả, nên là “cất mở”.",
+      "suggestion": "Sửa thành “cất mở”."
+    },
+    "17": {
+      "issue": "VI: “mẩn thiên quá hải” – cụm từ không có nghĩa, gây rối câu.",
+      "suggestion": "Sửa thành “màn thiên quá hải” hoặc “màn thiên qua hải” tùy ngữ cảnh."
+    },
+    "24": {
+      "issue": "VI: “ta không thể” – đại từ “ta” không phù hợp với ngôi thứ ba.",
+      "suggestion": "Sửa thành “không thể”."
+    },
+    "25": {
+      "issue": "VI: “Ngài còn chưa để vào mắt!” – cách diễn đạt lủng củng, không tự nhiên.",
+      "suggestion": "Sửa thành “Ngài vẫn chưa để ý tới!”."
+    },
+    "27": {
+      "issue": "VI: “Bàn Cổ Phán” – dịch sai “盘古幡”， nên là “cờ Pán Cổ”.",
+      "suggestion": "Sửa thành “cờ Pán Cổ”."
+    },
+    "37": {
+      "issue": "VI: “các vị Tà Ngạn giả” – dùng từ “Tà Ngạn” không đúng, nên là “Bỉ Ngạn”.",
+      "suggestion": "Sửa thành “các vị Bỉ Ngạn giả”."
+    },
+    "38": {
+      "issue": "VI: “không quá mười đầu ngón tay” – cách diễn đạt không chuẩn, gây nhầm lẫn.",
+      "suggestion": "Sửa thành “không quá mười người”."
+    },
+    "40": {
+      "issue": "Câu dịch VI không chính xác và lủng lẳng: “Huyết Sắc Sơn Mạch” không phản ánh “赤色山脉”, “cùng Ma Hoàng Chưởng do Cửu U sở hữu” lộn cấu trúc và “Cửu U” (九幽) bị dịch sai.",
+      "suggestion": "Lùi xa hơn nữa, liên quan đến Sơn Mạch Hắc Sắc và Chưởng Ma Hoàng thuộc Cửu U, mọi thứ lại mờ mịt, khó mà nhìn thấu."
+    },
+    "41": {
+      "issue": "Dịch “thân tại ngoại Cửu U” lủng lẳng, “há là vị ấy có thể” sai ngữ pháp.",
+      "suggestion": "Còn về trước đó, Mạnh Kỳ đang ở bên ngoài Cửu U, quá khứ sao có thể để hắn can thiệp được."
+    },
+    "42": {
+      "issue": "“bạo tử tại chỗ” không tự nhiên, nên dùng “bị giết chết ngay tại chỗ”.",
+      "suggestion": "Nếu đổi thành chân chính Bỉ Ngạn, Mạnh Kỳ trong “Sinh Tử Nguyên Điểm” đã bị giết chết ngay tại chỗ!"
+    },
+    "43": {
+      "issue": "“thỏ vọt ưng lặn” là dịch literal vô nghĩa của “兔起鹘落”. “hai đại hóa thân tự bạo” cũng không đúng.",
+      "suggestion": "Biến hóa này nhanh như thỏ, rơi như chim ưng; đợi đến khi Cửu Loạn Thiên Tôn, Huyền Minh Quỷ Đế và những kẻ khác từ hai hóa thân tự hủy của Mạnh Kỳ trở về, ý thức quét qua, sự việc đã kết thúc."
+    },
+    "44": {
+      "issue": "Câu dịch hơi lủng lẳng, “nơi ẩn thân rất có thể chính là Sinh Tử Nguyên Điểm” không trôi chảy.",
+      "suggestion": "“Đó là Nguyên Hoàng Tô Mạnh của Ngọc Hư Cung, hắn đã mang đi Phong Thần Bảng.” Hắc Thiên Đế ý thức lạnh lẽo truyền âm, “Hừ, hắn chắc chắn đang ẩn nấp ở đâu đó, chưa rời khỏi Cửu U; nơi ẩn thân rất có thể là Sinh Tử Nguyên Điểm. Chúng ta dùng ý thức bao phủ mọi nơi, kiên nhẫn chờ hắn lộ diện.”"
+    },
+    "46": {
+      "issue": "“phát giác” sai chính tả, phải là “phát hiện”.",
+      "suggestion": "Nhưng mà, hắn lại phát hiện Mạnh Kỳ thân mang Phong Thần Bảng!"
+    },
+    "49": {
+      "issue": "“sinh cơ phồn thịnh” không đúng, nên là “sinh khí phồn thịnh”. “vận chuyển Âm Dương Ấn” nên là “vận hành”. “phản phệ của Thời Quang Trường Hà” dịch sai “时光长河的反噬”.",
+      "suggestion": "Trong Sinh Tử Nguyên Điểm, Mạnh Kỳ vội vàng nhảy vào giữa sinh khí phồn thịnh, đồng thời vận hành Âm Dương Ấn, nhờ đó sửa chữa bản thân. Vừa rồi sự trả đũa của dòng thời gian khiến Pháp Thân của hắn suýt sụp đổ, thương tích cực nặng."
+    },
+    "50": {
+      "issue": "“thân tâm Mạnh Kỳ thoáng một trận sảng khoái” câu cú không tự nhiên.",
+      "suggestion": "Nhớ lại quá trình kinh hiểm vừa rồi, thân tâm Mạnh Kỳ cảm thấy một luồng sảng khoái."
+    },
+    "51": {
+      "issue": "“thật sự quá đáng tự hào” dùng từ “quá đáng” không hợp nghĩa.",
+      "suggestion": "Mình vậy mà có thể tạm thời thoát khỏi tay Ngụy Bỉ Ngạn, thật sự tự hào!"
+    },
+    "52": {
+      "issue": "Câu dịch lủng lẳng, “tiếng cười lớn của Mạnh Kỳ mà tiêu tan đi nhiều, không còn là cố gắng gạt bỏ.”",
+      "suggestion": "“Ha ha!” Nỗi uất ức trầm mặc trước đó tan biến phần lớn theo tiếng cười lớn của Mạnh Kỳ, không còn là nỗ lực gạt bỏ nữa."
+    },
+    "53": {
+      "issue": "“thân thủ dị xứ” không có nghĩa, “có thể một lần nhưng không thể hai lần” mơ hồ.",
+      "suggestion": "Mình quả nhiên vẫn thích thách thức mạnh giả, nhưng nếu trải nghiệm này quá nhiều, chắc chắn sẽ gây ra thương tích nghiêm trọng; có thể làm một lần, nhưng không thể làm hai lần."
+    },
+    "55": {
+      "issue": "Tên “Tào Mạnh Đức” sai, đúng là “Tào Mạnh Đắc”.",
+      "suggestion": "“Đừng học Tào Mạnh Đắc, kẻo cười ra kẻ thù mới.”"
+    },
+    "56": {
+      "issue": "“đôi chân mang giày được luyện chế từ long lân” dịch không chuẩn, “long lân” nên là “rồng vảy”.",
+      "suggestion": "Lời chưa dứt, hắn bỗng nhiên nhìn thấy một đôi chân, một đôi chân đứng sâu trong Sinh Tử Nguyên Điểm, một đôi chân mang giày được luyện chế từ rồng vảy!"
+    }
+  }
+}

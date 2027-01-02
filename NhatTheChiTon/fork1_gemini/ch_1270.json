@@ -1,0 +1,89 @@
+{
+  "id": 1270,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 3,
+  "flagged_count": 20,
+  "flagged": {
+    "2": {
+      "issue": "Sai tên chiêu thức: 'Nguyên Khởi' (元始) phải là 'Nguyên Thủy'.",
+      "suggestion": "Thái Thượng Vô Cực Nguyên Thủy Khánh Vân."
+    },
+    "5": {
+      "issue": "Dịch sai từ tượng thanh: '叮咚' (đinh đông/đinh đang) dịch thành 'kim đồng' là vô nghĩa.",
+      "suggestion": "tiếng đàn đinh đang du dương."
+    },
+    "10": {
+      "issue": "Sai thuật ngữ: '易道' (Dịch đạo - đạo trong Kinh Dịch) dịch thành 'dị đạo'.",
+      "suggestion": "thiên cơ Dịch đạo xuất sắc hơn người."
+    },
+    "11": {
+      "issue": "Dịch quá sát nghĩa gây vô lý: '脑海' (não hải) ở đây chỉ vị trí phía sau/trên đầu nơi bảo vật lơ lửng, dịch 'trong đầu' nghe như vật nằm trong não.",
+      "suggestion": "phía sau đầu lơ lửng một cuộn đồ."
+    },
+    "15": {
+      "issue": "Sai từ vựng: '蚊虫' là con muỗi, không phải con ruồi.",
+      "suggestion": "khiến Mạnh Kỳ giống như một con muỗi."
+    },
+    "26": {
+      "issue": "Sai nghiêm trọng tên chiêu thức và từ vựng: '太上' dịch thành 'Thượng Đế', '轰然' (ầm ầm/vang dội) dịch thành 'hoành tráng'.",
+      "suggestion": "Thái Thượng Vô Cực Nguyên Thủy Khánh Vân sụp đổ ầm ầm."
+    },
+    "33": {
+      "issue": "Lỗi chính tả, sai tên riêng và lậm cấu trúc: 'ngay ngừng' (lỗi word-by-word), 'Vũ Hoàng' (sai tên Phục Hoàng), 'bị rối loạn' (sai nghĩa 纠缠 - vướng chân/kiềm chế), 'lớn lên thật' (dịch sai cụm 开大了).",
+      "suggestion": "Mạnh Kỳ lập tức dừng hành động... Phục Hoàng đuổi theo, Thanh Đế cũng bị vướng chân ở đây... thì mọi chuyện sẽ trở nên tồi tệ."
+    },
+    "36": {
+      "issue": "Câu văn lủng củng: 'người thực sự của Bỉ Ngạn'.",
+      "suggestion": "Bỉ Ngạn giả thực thụ."
+    },
+    "41": {
+      "issue": "Dính từ convert: 'đem'; Dịch thô cấu trúc Hán Việt: 'hán thủ' (gật đầu), 'mấy lão gia chính thị mục dĩ đãi' (đang trừng mắt chờ xem), 'vi phòng ý ngoại' (đề phòng ngoài ý muốn).",
+      "suggestion": "Thanh Đế khẽ gật đầu, giọng nói thanh nhã đáp: “Ta bị Phục Hoàng quấy nhiễu việc che giấu, khiến ngươi lâm vào cảnh nguy hiểm. Hiện giờ mấy lão già ở Cửu U đang trừng mắt chờ xem kịch vui, để đề phòng ngoài ý muốn, chi bằng ngươi đưa Phong Thần Bảng cho ta, ta sẽ đi thẳng từ Sinh Tử Nguyên Điểm về giới vực Phù Tang Cổ Thụ, rồi chuyển giao cho Cao Lãm.”"
+    },
+    "43": {
+      "issue": "Dịch lậm Hán Việt: 'tối vi thoạt đạt', 'lao phạn'.",
+      "suggestion": "“Hành sự như vậy là thỏa đáng nhất, chỉ là sợ làm phiền đến tiền bối.”"
+    },
+    "44": {
+      "issue": "Lậm Hán Việt: 'thân chu quang sắc khởi' (quang cảnh quanh thân dâng lên).",
+      "suggestion": "Thanh Đế cất Phong Thần Bảng đi, luồng sáng quanh thân dâng lên, dường như sắp độn ra khỏi Sinh Tử Nguyên Điểm. Mạnh Kỳ ngẩn ra, cất lời: “Thanh Đế tiền bối, còn ta thì sao?”"
+    },
+    "48": {
+      "issue": "Dịch sát từ từng chữ Hán giữ nguyên dạng: 'đạm đạm tiếu ý', 'tự hữu hảo xử cho ngươi, chỉ là hảo xử này'.",
+      "suggestion": "Trên mặt Thanh Đế lộ ra một nụ cười nhạt: “Lưu ngươi lại, tự khắc sẽ có ích lợi cho ngươi, chỉ là ích lợi này cần trải qua chút ma luyện mới có thể cảm nhận sâu sắc.”"
+    },
+    "49": {
+      "issue": "Lậm Hán Việt: 'phúc phi vô năng' (thầm mắng không thôi), 'khó ẩn hào khí' (khó giấu vẻ tò mò), 'hảo xử'.",
+      "suggestion": "Một điểm ma luyện? Đối mặt với Hắc Thiên Đế, Cửu Loạn Thiên Tôn, Huyền Minh Quỷ Đế, Cửu U Huyết Ma mà gọi là một điểm ma luyện ư? Mạnh Kỳ thiếu điều thầm mắng không thôi, nhưng cũng khó giấu được vẻ tò mò: “Tiền bối, là ích lợi gì vậy?”"
+    },
+    "54": {
+      "issue": "Dính từ convert: 'đem'; Dịch sai nghĩa/lậm Hán Việt: 'Người' (lẽ ra là Ngài/Hắn tùy ngôi xưng), 'tận số chú thuật vào trong' (dốc toàn bộ tâm huyết/lĩnh hội dung nhập vào trong), 'huy phi yên diệt' (tro bay khói diệt).",
+      "suggestion": "Ngài đã đem đạo của Hạo Thiên Kính mà bản thân lĩnh ngộ cùng thể hội khi từng sử dụng Hạo Thiên Kính dung nhập toàn bộ vào trong. Sau một lần dùng, mảnh vỡ Hạo Thiên Kính này sẽ tro bay khói diệt."
+    },
+    "55": {
+      "issue": "Dịch lủng củng, sai ngữ pháp: 'Nguyên thủy gương Hạo Thiên', 'lâu lâu, rồi mới thở dài dài'.",
+      "suggestion": "Nguyên Sơ Hạo Thiên Kính vốn là tuyệt thế Bỉ Ngạn cực kỳ cường đại, năm sáu phần huyền diệu kia cũng không phải chuyện đùa; dù có đánh không lại mấy lão già kia, dựa vào vật này để thoát thân thì vẫn có chút nắm chắc… Mạnh Kỳ xoa xoa mặt gương, thầm lẩm bẩm. Đợi đến khi bóng dáng Thanh Đế biến mất đã lâu, hắn mới dài dằng dặc thở dài một hơi."
+    },
+    "57": {
+      "issue": "Lậm Hán Việt: 'can nhiễu chi sự', 'tri giác mình', 'kích thối', 'tuần hoàn'.",
+      "suggestion": "Phục Hoàng không dám trực diện Bỉ Ngạn chân chính, chỉ có thể làm việc quấy nhiễu. Sau khi Hắc Thiên Đế phát hiện ra hắn, nếu Thanh Đế trực tiếp ra tay thì sẽ có thể nắm bắt cơ hội, trước khi mấy lão già kia kịp phản ứng, đánh lùi Hắc Thiên Đế, kéo bản thân ra khỏi Cửu U, hoàn toàn không cần qua trạm trung chuyển là Sinh Tử Nguyên Điểm."
+    },
+    "58": {
+      "issue": "Dịch tối nghĩa, lậm cấu trúc Hán: 'phi đắc', 'bỉ nhân vật đại nhân vật', 'tri thức'.",
+      "suggestion": "Còn vì sao nhất định phải qua trạm trung chuyển Sinh Tử Nguyên Điểm, Mạnh Kỳ chỉ có thể nghĩ đến một nguyên nhân: nơi này có thể che giấu sự dò xét của các đại nhân vật Bỉ Ngạn, mà không cần dùng đến sức mạnh của chính Thanh Đế. Nhờ vậy, chuyện Phong Thần Bảng rơi vào tay hắn ngoài bản thân hắn ra, hiện tại không một tồn tại nào hay biết!"
+    },
+    "59": {
+      "issue": "Dính từ convert: 'đem'; Dịch thô: 'cho Phong Thần Bảng', 'xé rách mặt da nhiều xấu xí'.",
+      "suggestion": "Nghĩ đến điểm này, Mạnh Kỳ liền không do dự giao Phong Thần Bảng cho Thanh Đế, trở mặt thành thù thì quá mức khó coi."
+    },
+    "62": {
+      "issue": "Dịch thốt từ '哎' thành 'Hừ' nghe giống như đang tức giận thay vì cảm thán.",
+      "suggestion": "Ai, thiên ý khó lường... Mạnh Kỳ lại thở dài một tiếng."
+    },
+    "63": {
+      "issue": "Dịch lủng củng, tối nghĩa.",
+      "suggestion": "Phần lợi ích trong tay này e rằng chính là nhân quả mà Thanh Đế phải trả vì việc đó."
+    }
+  }
+}

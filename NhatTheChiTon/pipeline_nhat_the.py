@@ -564,7 +564,21 @@ def process_chapter(ch_id: int, terms: dict, groq_pool: KeyPool, gemini_pool: Ke
                 except Exception:
                     raw_g = ""
             if not raw_g and groq_pool is not None and groq_pool.alive_count() > 0:
-                raw_g = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_fork1, sub_pairs)
+                try:
+                    raw_g = call_groq(groq_pool, MODEL_FORK2_GROQ, sys_fork1, sub_pairs)
+                except RuntimeError as e:
+                    if "HTTP 413" in str(e):
+                        sub_notes = []
+                        end_i = min(start_i + 40, len(cn_lines))
+                        for half_i in range(start_i, end_i, 20):
+                            half_pairs = "\n".join(
+                                f"[{i}] CN: {cn_lines[i]}\n    VI: {vi_lines[i]}"
+                                for i in range(half_i, min(half_i + 20, end_i))
+                            )
+                            sub_notes.extend(extract_json_notes(call_groq(groq_pool, MODEL_FORK2_GROQ, sys_fork1, half_pairs)))
+                        raw_g = json.dumps({"notes": sub_notes}, ensure_ascii=False)
+                    else:
+                        raise
             if not raw_g:
                 raise RuntimeError("Fork 1 failed: both Gemini and Groq pools unavailable.")
             for n in extract_json_notes(raw_g):

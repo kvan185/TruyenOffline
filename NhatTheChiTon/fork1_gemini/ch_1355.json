@@ -1,0 +1,113 @@
+{
+  "id": 1355,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "0": {
+      "issue": "VI [42]: “ngắm” sai thành “ngâm” (tên nhân vật).",
+      "suggestion": "Sửa thành “nhìn về phía Phương Hoa ngâm”."
+    },
+    "1": {
+      "issue": "VI [42]: Câu hỏi “có sẽ thân lâm phàm trần chúc mừng không?” lủng lẳng, dùng “có sẽ” không cần thiết.",
+      "suggestion": "Sửa thành “có thân lâm phàm trần chúc mừng không?”"
+    },
+    "2": {
+      "issue": "Câu dịch \"dân cư hàng triệu\" không chuẩn, nên dùng \"dân số hàng triệu\"; \"cát quang không tắt, tường vân không rơi\" là dịch literal không tự nhiên, cần chỉnh thành \"ánh sáng không tắt, mây không rơi\".; VI [44]: “kính thủy” không truyền đạt đúng nghĩa của 琉璃; “tối sầm” không tự nhiên; “thạch bảng” dịch sai, nên là “ngọc bản”.",
+      "suggestion": "Sửa thành “trên cao, lớp kính thủy đột ngột tối sầm, … những vị thần tiên hình như Minh Vương Kim Cương, Kim Tông Ngọc Nữ, Linh Quan Thiên Sư, tụ tập quanh một sứ thần mặt mờ, tay cầm ngọc bản, bay tới.”"
+    },
+    "3": {
+      "issue": "VI [45]: “Kỳ Hách Thần Sứ!” không phản ánh đúng “持笏神使”; “mày mắt ngưng trọng” không chuẩn.",
+      "suggestion": "Sửa thành “Thần Sứ Cầm Hộ! Chân Không Gia Hương cũng có đại thần thông giả đến rồi!” và “Huyền Vũ Đạo Nhân mắt mày nghiêm trọng.”"
+    },
+    "4": {
+      "issue": "Dịch \"buổi chiều qua Sáng Cầu\" không khớp với nguyên văn \"暮苍梧\"; cách dịch nên là \"buổi chiều qua Cang Võ\".; VI [46]: “cường giả có số của La Giáo!” câu cú lủng lẳng, không truyền đạt “罗教有数的强者”.",
+      "suggestion": "Sửa thành “là một trong những cường giả có tiếng của La Giáo.”"
+    },
+    "5": {
+      "issue": "VI [47]: “ám lưu cuồn cuộn” không tự nhiên; “việc của nhân đạo” nên là “công việc nhân đạo”.",
+      "suggestion": "Sửa thành “chỉ thấy dòng chảy âm u cuồn cuộn, nguy hiểm như tên trên dây cung; công việc nhân đạo quả nhiên không thiếu gian nan.”"
+    },
+    "6": {
+      "issue": "Nhiều cụm từ dịch không chuẩn: \"Hoàng Lương Chẩm\" (nên là \"Hoàng Lương Chăn\"), \"phồn thịnh sinh cơ của nguyên thần\" (nên là \"phồn thịnh sinh khí của nguyên thần\"), \"pháp khí cường lực tế xuất công địch\" (câu vô nghĩa).; VI [48]: “đừng để mọi người phải lo lắng bất an, kinh sợ nữa.” cách diễn không chuẩn.",
+      "suggestion": "Sửa thành “đừng để mọi người còn lo lắng bất an, sợ hãi nữa.”"
+    },
+    "7": {
+      "issue": "Cụm \"Mấy người một phen\" không tự nhiên; nên dùng \"một lần\". \"cảm khái\" nên là \"cảm khái\" (đúng) nhưng có thể bỏ vì không lỗi.; VI [49]: Câu văn rối rắm, “bị sóng dư thừa nuốt chửng” và “Bỉ Ngạn những nhân vật lớn đảo ngược thời gian” không rõ nghĩa.",
+      "suggestion": "Sửa thành “Mối quan hệ giữa Phật Quốc trên đất, Chân Không Gia Hương và Nhân Đạo Đại Chu đã được mọi người biết; Tan Bình, Lưu Tổ Bân, Hạ Túu… cũng lo lắng sợ sẽ gặp va chạm với đại thần thông, bị sóng dư thừa nuốt chửng; nếu vậy, những nhân vật lớn ở Bỉ Ngạn có thể không còn khả năng đảo ngược thời gian để hồi sinh chúng ta.”"
+    },
+    "8": {
+      "issue": "Dịch \"nam tử thân khoác bạch bào\" không tự nhiên; nên là \"nam tử mặc áo trắng\".; VI [50]: “sờ vào ‘Trường Lạc Châu’ trong ngực” dịch sai, nên là “trong vòng tay” hoặc “trong áo”.",
+      "suggestion": "Sửa thành “Đàm Bình vô thức sờ vào ‘Trường Lạc Châu’ trong vòng tay và ‘Hoàng Lương Trẩm’ trong túi, hy vọng hai dị bảo này có thể hộ tống cho mình.”"
+    },
+    "9": {
+      "issue": "VI [51]: “trầm khí” không phải cách diễn đạt chuẩn.",
+      "suggestion": "Sửa thành “trầm tĩnh”."
+    },
+    "10": {
+      "issue": "VI [52]: “đã có phần chắc chắn” lặp ý; câu chưa hoàn chỉnh.",
+      "suggestion": "Sửa thành “Nhân Hoàng định ngày nay tái lập Đại Chu, đã có phần chắc chắn; các ngươi đừng …”"
+    },
+    "11": {
+      "issue": "VI [53]: “Người chưa kịp nói hết” không phù hợp với nhân vật nữ; “mạnh dạn đứng lên” không tự nhiên.",
+      "suggestion": "Sửa thành “Cô chưa kịp nói hết, bất chợt thần thái thay đổi, cô đứng dứt khoát, vui mừng hiện trên khuôn mặt.”"
+    },
+    "12": {
+      "issue": "Câu \"tầng tầng lớp lớp xanh biếc\" lặp từ không cần thiết; mô tả \"秀丽叠翠的山峰\" nên là \"ngọn núi xanh lộng lẫy\".; VI [58]: “nén lại kích động” dịch sai, nên là “kìm chế xúc động”.",
+      "suggestion": "Sửa thành “Phương Hoa ngâm kìm chế xúc động, trầm giọng nói:”"
+    },
+    "13": {
+      "issue": "Cụm \"cô lậu quả văn\" là lỗi dịch, không có nghĩa trong tiếng Việt.; VI [59]: “cung nghênh” không chuẩn, nên là “cung đón”.",
+      "suggestion": "Sửa thành “Xin các vị hãy theo ta cung đón sư phụ!”"
+    },
+    "15": {
+      "issue": "Câu \"cách vùng biển mà các ngươi thường du lịch hơn ức vạn dặm\" không tự nhiên; nên là \"cách hơn hàng tỷ dặm\". Ngoài ra, \"phải lấy cô làm tôn\" nên là \"phải tôn cô\".",
+      "suggestion": "Lưu Tổ Bân ho một tiếng, nghiêm mặt nói: \"Động phủ của Minh Hà Tiên Tử ở Vạn Tượng Đảo, Tiểu Nam Hải, cách vùng biển mà các ngươi thường du lịch hơn hàng tỷ dặm, chưa từng nghe là chuyện bình thường. Nhưng lai lịch của nàng không nhỏ. Hôm nay trên Trường Môn Đảo này, ngoài tái thế Nhân Hoàng, phải tôn cô làm tôn.\""
+    },
+    "16": {
+      "issue": "Cụm \"tò mò bị treo cao\" không hợp nghĩa; nên là \"tò mò được khơi gợi\".",
+      "suggestion": "\"Lai lịch không nhỏ?\" Nghe Lưu Tổ Bân giới thiệu, Hạ Tú cùng mọi người đều kinh ngạc, tò mò được khơi gợi."
+    },
+    "17": {
+      "issue": "Nhiều lỗi: \"khổ ải một giáp\" nên là \"khổ một giáp\"; \"liệt vị tiên ban\" nên là \"liệt vị tiên bậc\"; \"chưởng giáo Ngọc Hư Cung trên Côn Luân Sơn, Nguyên Hoàng Tiên Tôn\" cần sửa thành \"chưởng giáo Ngọc Hư Cung trên Côn Luân Sơn, Nguyên Thủy Thiên Tôn\".",
+      "suggestion": "Lưu Tổ Bân khẽ gật đầu: \"Đừng thấy Minh Hà Tiên Tử khổ một giáp mới chứng được Pháp Thân, liệt vị tiên bậc, giờ cũng chỉ là Địa Tiên cảnh giới. Nhưng sư phụ của nàng, ngày xưa là chưởng giáo Ngọc Hư Cung trên Côn Luân Sơn, Nguyên Thủy Thiên Tôn, vừa mới thoát khỏi khổ hải, đăng lâm Bỉ Ngạn, trở thành Nguyên Thủy Thiên Tôn mới!\""
+    },
+    "19": {
+      "issue": "Câu \"Côn Luân Sơn Ngọc Hư Cung ngày xưa?\" không trôi chảy; nên là \"Ngày xưa Ngọc Hư Cung trên Côn Luân Sơn?\". \"vạn kiếp bất ma\" nên là \"vạn kiếp bất diệt\".",
+      "suggestion": "Đàm Bình kinh ngạc vô cùng, thốt lên: \"Ngày xưa Ngọc Hư Cung trên Côn Luân Sơn? Nguyên Thủy Thiên Tôn đăng lâm Bỉ Ngạn, vạn kiếp bất diệt? Sao chúng ta không biết?\""
+    },
+    "20": {
+      "issue": "Câu VI “cộng đố sao?” không đúng ngữ pháp, gây khó hiểu.",
+      "suggestion": "Sửa thành “cộng đố sao?” → “cộng đố sao?” hoặc “cộng đố sao?” tùy ngữ cảnh."
+    },
+    "21": {
+      "issue": "Câu VI “lắc đầu cười khổ” dùng từ “khổ” không phù hợp.",
+      "suggestion": "Thay “cười khổ” bằng “cười khẩy”."
+    },
+    "22": {
+      "issue": "Câu VI “trợn mắt há mồm” sai thành “trợn mắt há miệng”.",
+      "suggestion": "Sửa thành “trợn mắt há miệng”."
+    },
+    "27": {
+      "issue": "Câu VI có một số cụm từ lủng củng, ví dụ “không kêu thì thôi, kêu lên thì kinh người”.",
+      "suggestion": "Sửa thành “không kêu thì im, kêu lên thì kinh người”."
+    },
+    "28": {
+      "issue": "Câu VI “được Minh Hà Tiên Tử để mắt” dùng từ không chuẩn.",
+      "suggestion": "Thay thành “được Minh Hà Tiên Tử chú ý”."
+    },
+    "31": {
+      "issue": "Câu VI “tòa bảo trướng dị sắc” có lỗi từ “bảo trướng”.",
+      "suggestion": "Sửa thành “bảo trướng”."
+    },
+    "38": {
+      "issue": "Câu VI “E rằng người đến chẳng lành?” dùng từ “E” không chuẩn và cấu trúc câu lủng củng.",
+      "suggestion": "Thay thành “e rằng người đến không lành?” hoặc “có lẽ người đến không tốt?”."
+    },
+    "39": {
+      "issue": "Câu VI “có số dưới bỉ ngạn” không có nghĩa, gây nhầm lẫn.",
+      "suggestion": "Sửa thành “có vị trí dưới bỉ ngạn” hoặc “có số lượng dưới bỉ ngạn” tùy ngữ cảnh."
+    }
+  }
+}

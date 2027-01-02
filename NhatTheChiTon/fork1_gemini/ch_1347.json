@@ -1,0 +1,45 @@
+{
+  "id": 1347,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 98,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "80": {
+      "issue": "Cụm \"vẻ tự trào sâu sắc\" không tự nhiên, \"tự trào\" lủng lẳng và \"sâu sắc\" thừa.",
+      "suggestion": "…lóe lên vẻ tự trào."
+    },
+    "84": {
+      "issue": "Cụm \"phôi thai Đạo Quả\" không đúng nghĩa; \"phôi thai\" là từ dùng cho sinh vật, còn \"đạo quả\" là trạng thái.",
+      "suggestion": "…chỉ còn một bước là chạm tới hình thái của Đạo Quả."
+    },
+    "85": {
+      "issue": "Tên kiếm bị lặp từ \"Thanh Thanh\".",
+      "suggestion": "Thanh Bình Kiếm"
+    },
+    "88": {
+      "issue": "Câu dịch \"không tồn tại chuyện ta mạnh lên thì Ngài sẽ yếu đi, không thể viên mãn\" cú pháp lủng lẳng, không truyền đạt ý của câu gốc.",
+      "suggestion": "Nếu như vậy, chắc không có trường hợp tôi mạnh lên thì Ngài yếu đi, không thể hoàn thiện; \"Trăng Rằm Trong Suốt\" lúc trước chỉ là ảo ảnh do Kim Hoàng tạo ra."
+    },
+    "89": {
+      "issue": "Từ \"đạo tiêu\" không đúng nghĩa; \"道标\" nghĩa là \"đạo chỉ\" (điểm chỉ đường).",
+      "suggestion": "…ta không phải là đạo chỉ của Kim Hoàng, vậy ta là ai?"
+    },
+    "93": {
+      "issue": "Câu dịch \"ta sao có thể giết đi sản vật của ta làm giảm cầu không?\" không truyền đạt nghĩa của câu gốc và ngữ pháp lủng lẳng.",
+      "suggestion": "\"An tâm đi, tôi sao có thể giết sản phẩm của mình, thứ được sinh ra từ việc giảm bớt và hướng tới không?\""
+    },
+    "94": {
+      "issue": "Nhiều phần dịch không khớp với nguyên bản: \"nhà Thương của Thành Đường\" (cần là \"thời đại Thương của Thành Trương\"), \"Kim Ô sơ khai\" (cần là \"Kim Ngọ\"), và cách diễn đạt chung còn rối rắm.",
+      "suggestion": "Lời chưa dứt, trong dòng sông Thời Gian lập tức dâng lên sóng gió kinh hoàng, thân ảnh Mạnh Kỳ không chút dừng lại, vượt qua thời đại Thương của Thành Trương, vượt qua Kim Ngọ sơ khai, vượt qua Lục Thiên Tổ Long, lao thẳng đến thời điểm khai thiên lập địa."
+    },
+    "95": {
+      "issue": "Cụm \"chém toạc hư vô\" không chuẩn; \"toạc\" không phù hợp trong ngữ cảnh.",
+      "suggestion": "…hắn vung đao, ánh sáng lóe lên, chém xuyên hư vô, đặt chân vào cõi Hỗn Độn giữa hai kỷ nguyên."
+    },
+    "96": {
+      "issue": "Âm thanh \"轰隆\" được dịch thành \"Oanh long\" không đúng; \"Oanh long\" là từ chỉ tiếng chim, không phải tiếng nổ.",
+      "suggestion": "Rầm rầm!"
+    }
+  }
+}

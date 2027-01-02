@@ -1,0 +1,141 @@
+{
+  "id": 1326,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 33,
+  "flagged": {
+    "1": {
+      "issue": "“bạo viên” dịch không đúng, từ gốc “暴猿” nghĩa là “bạo khỉ”.",
+      "suggestion": "Thay “bạo viên” bằng “bạo khỉ”."
+    },
+    "3": {
+      "issue": "Câu “Mạnh Kỳ mất lý trí, cảm ứng được biến cố, bản năng muốn phóng ra từng sợi huyết quản quỷ dị quái dị quấn lấy đối phương” lủng lẳng, cấu trúc không tự nhiên và có từ “quái dị” lặp lại.",
+      "suggestion": "Mạnh Kỳ mất lý trí, cảm nhận được biến cố, bản năng muốn phóng ra những mạch huyết quỷ dị quấn lấy đối phương."
+    },
+    "5": {
+      "issue": "“Hoàng Kim Tỏa Tử Giáp” viết sai chữ “Giáp” (nên là “Giáp”). Đồng thời “bạo viên” lại xuất hiện.",
+      "suggestion": "Hoàng Kim Tỏa Tử Giáp, bạo khỉ..."
+    },
+    "6": {
+      "issue": "Cụm “vòng bảo quang viên mãn vô tì” không khớp với nguyên bản “圆满无暇宝光”。",
+      "suggestion": "vòng ánh sáng bảo quang trọn vẹn, không tì vết"
+    },
+    "9": {
+      "issue": "“đạo văn” (所有的道纹) dịch sai, đúng là “đạo văn” (hình vân của đạo).; “tử hạm” (狂暴恐怖又绚烂到了极点的紫霞) dịch không chính xác, nên là “tuyệt hạ” hoặc “vầng hồng tím”.",
+      "suggestion": "tuyệt hạ"
+    },
+    "11": {
+      "issue": "“Tục Sắc Vân Giới Kỳ” không phản ánh nghĩa của “素色云界旗”.",
+      "suggestion": "cờ mây trắng nhạt"
+    },
+    "12": {
+      "issue": "“bạo khỉ” và “tử hạ” (紫霞) dịch không nhất quán; “tử hạ” không phải là từ thích hợp cho “紫霞”.",
+      "suggestion": "bạo khỉ và tuyệt hạ"
+    },
+    "14": {
+      "issue": "“Tương lai muôn vàn” dùng từ “muôn vàn” không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "Tương lai vô số"
+    },
+    "15": {
+      "issue": "“đã chiếm hữu” nên là “đã bị chiếm hữu”.; “phi cổ lão” (非古老者) dịch không chuẩn, nghĩa là “kẻ không phải người cổ xưa”.",
+      "suggestion": "kẻ không phải người xưa"
+    },
+    "19": {
+      "issue": "“Oanh long!” không phù hợp với tiếng Việt; “轰隆” thường dịch là “Ốc ầm!” hoặc “Rầm rầm!”.",
+      "suggestion": "Rầm rầm!"
+    },
+    "20": {
+      "issue": "Câu “Sấm sét xé toạc trời xanh” lủng lẳng, không truyền tải hình ảnh “晴天霹雳”。",
+      "suggestion": "Sấm sét chớp rừng trời trong xanh"
+    },
+    "21": {
+      "issue": "“sống đao” (刀背) dịch sai, nên là “lưỡi dao” hoặc “bề mặt dao”.",
+      "suggestion": "lưỡi dao"
+    },
+    "22": {
+      "issue": "“lan tỏa khắp không gian này tới hàng tỷ dặm” câu văn không tự nhiên.",
+      "suggestion": "lan tỏa khắp không gian này tới hàng tỷ dặm"
+    },
+    "24": {
+      "issue": "“Đất ma đen bám lớp lớp nứt ra” dịch không mượt; “一层层破开” nghĩa là “từng lớp một mở ra”.",
+      "suggestion": "Đất ma đen mở ra từng lớp"
+    },
+    "25": {
+      "issue": "Câu “Nếu không phải Mạnh Kỳ, kẻ đã hóa thân thành quái vật điên cuồng, lại được Cửu U gia trì, cùng với sự bảo hộ của Tuyệt Đao đối với quá khứ và tương lai, thì hắn và Cố Tiểu Tang đã hóa thành tro bụi từ lâu.” cấu trúc rối và “từ lâu” không phù hợp.",
+      "suggestion": "Nếu không có Mạnh Kỳ – người đã hóa thân thành quái vật điên cuồng, được Cửu U gia trì và được Tuyệt Đao bảo hộ cả quá khứ lẫn tương lai – thì hắn và Cố Tiểu Tang đã hóa thành tro bụi."
+    },
+    "26": {
+      "issue": "“Khó khăn lắm mới đỡ được một chưởng này” dịch không đúng nghĩa của “艰难挡住了这一掌”.",
+      "suggestion": "Khó khăn mà vẫn kịp chắn được một chưởng này"
+    },
+    "28": {
+      "issue": "“đã đỡ được một kích chính diện của đại nhân vật Bỉ Ngạn” dịch sai “彼岸大人物”.",
+      "suggestion": "đã chặn được một đòn chí mạng của đại nhân vật Bỉ Ngạn"
+    },
+    "30": {
+      "issue": "“Trấn Nguyên Tử đang trấn thủ cơ quan” dịch không chính xác; “坐镇枢机的镇元子” nghĩa là “đang ngự trị vị trí trung tâm”.",
+      "suggestion": "Trấn Nguyên Tử đang ngự trị vị trí trung tâm"
+    },
+    "31": {
+      "issue": "“La Giáo ở Cửu U vẫn còn một vị giả Bỉ Ngạn như vậy!” câu không mượt, “伪彼岸” nên dịch là “giả Bỉ Ngạn”.",
+      "suggestion": "La Giáo ở Cửu U vẫn còn một vị giả Bỉ Ngạn như vậy!"
+    },
+    "33": {
+      "issue": "“Huyền Minh Quỷ Đế” (玄冥鬼帝) dịch đúng, nhưng “thân ảnh bỗng hiện ra trên không trung phía trên Trấn Nguyên Tử” nên là “hình hài hiện ra trên không trung phía trên Trấn Nguyên Tử”.",
+      "suggestion": "hình hài bỗng hiện ra trên không trung phía trên Trấn Nguyên Tử"
+    },
+    "34": {
+      "issue": "Câu “đoạn hậu hoạn cho lão mẫu” không rõ nghĩa; “断了老母后患” nghĩa là “cắt đứt hậu quả cho người mẹ già”.",
+      "suggestion": "cắt đứt hậu quả cho người mẹ già"
+    },
+    "35": {
+      "issue": "“Hắn không phải loại người như Cửu Loạn Thiên Tôn, lý trí thường không kìm nổi ma tính” câu lủng lẳng, nên đảo lại cấu trúc.",
+      "suggestion": "Hắn không phải là kiểu người như Cửu Loạn Thiên Tôn; lý trí thường không kìm hãm được ma tính của hắn."
+    },
+    "36": {
+      "issue": "“Tay áo xòe ra, càn khôn lập lại, dù Huyền Minh Quỷ Đế có lớn đến đâu cũng có thể bị thu vào, hắn bất giác co nhỏ lại, ném vào trong.” cấu trúc không mượt, “càn khôn” nên là “vũ trụ”.",
+      "suggestion": "Tay áo xòe ra, vũ trụ lại lập lại; dù Huyền Minh Quỷ Đế có to lớn đến đâu cũng có thể bị thu vào, hắn bất giác co lại và ném vào trong."
+    },
+    "37": {
+      "issue": "“Tay áo bao phủ trời đất trở về nguyên trạng” dịch không chuẩn; “袖袍归于原状” nghĩa là “cánh áo trở lại trạng thái ban đầu”.",
+      "suggestion": "Cánh áo trở lại trạng thái ban đầu"
+    },
+    "38": {
+      "issue": "“Cảnh tượng thường thấy ở phàm nhân lại xuất hiện trên một vị quỷ đế, một vị giả Bỉ Ngạn” câu không trôi chảy.",
+      "suggestion": "Cảnh tượng thường chỉ thấy ở người thường lại xuất hiện trên một vị quỷ đế và một vị giả Bỉ Ngạn"
+    },
+    "39": {
+      "issue": "Câu “Huyền Minh Quỷ Đế là con quỷ ác đầu tiên của kiếp này” dịch không chính xác; “本纪元第一只恶鬼” nghĩa là “quỷ ác đầu tiên của thời đại này”.",
+      "suggestion": "Huyền Minh Quỷ Đế là quỷ ác đầu tiên của thời đại này"
+    },
+    "42": {
+      "issue": "Cụm từ 'dưới sự phảng phất của' nghe rất gượng gạo và không tự nhiên trong tiếng Việt khi dịch từ '衬托下' (làm nền, tôn lên).",
+      "suggestion": "dưới sự tôn lên của tử điện ám lôi và bạch liên thanh diệm khắp không trung"
+    },
+    "43": {
+      "issue": "Từ 'cang thương' là lạm dụng âm Hán Việt của từ 沧桑 (thương tang / tang thương).",
+      "suggestion": "đôi mắt tang thương, lãnh đạm"
+    },
+    "45": {
+      "issue": "Cụm 'Cao không nơi sương đen' cấu trúc ngược và tối nghĩa.",
+      "suggestion": "Nơi cao không sương đen cuồn cuộn xoáy thành lốc xoáy"
+    },
+    "49": {
+      "issue": "Cụm 'dài hơi một tiếng' là dịch thô từ '长叹一声' (dài thở dài một tiếng / tiếng thở dài dài).",
+      "suggestion": "Hắn bỗng thở dài một tiếng"
+    },
+    "50": {
+      "issue": "Từ 'kẻ bất lương' trong tiếng Việt hiện đại thường chỉ tội phạm, không phù hợp với ngữ cảnh tiên hiệp chỉ người có ý đồ xấu cản đường.",
+      "suggestion": "tránh gặp phải Nhân Kiếp, bị kẻ mang ý đồ xấu cản đường"
+    },
+    "57": {
+      "issue": "Từ 'Thị giới' (视界) giữ nguyên văn Hán Việt, trong văn cảnh này dịch thoáng đi sẽ mượt hơn.",
+      "suggestion": "Ánh mắt của vị thần ấy khóa chặt vào Mạnh Kỳ"
+    },
+    "62": {
+      "issue": "'A Tu La Tocl Tổ' dịch chưa chuẩn xác tên nhân vật/thế lực 阿修罗始祖 (A Tu La Thủy Tổ / Thủy tổ A Tu La).",
+      "suggestion": "Thủy tổ A Tu La cùng những kẻ khác nhìn mà ngẩn người"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 1335,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "0": {
+      "issue": "CN: “佛祖做减求空的产物” phrase is awkward and likely a typo; the meaning is unclear.",
+      "suggestion": "Replace with “佛祖是减求空的产物” or a clearer expression such as “佛祖是通过减求空而产生的产物”."
+    },
+    "1": {
+      "issue": "Câu dịch \"thủy phong đang hoành hành\" (VI) không tự nhiên, cấu trúc lủng lẳng và không truyền đạt đúng nghĩa của \"肆掠的地火水风\".; VI translation of “原来如此” as “Nguyên lai như vậy.” is inaccurate; it should convey “Thì ra như vậy”.",
+      "suggestion": "Use “Thì ra như vậy.” instead of “Nguyên lai như vậy.”"
+    },
+    "2": {
+      "issue": "VI translation of 阿难 as “A Nan” is inconsistent with the established transliteration “A Nạn”.",
+      "suggestion": "Replace “A Nan” with “A Nạn”."
+    },
+    "3": {
+      "issue": "VI phrase “hô một tiếng sư phụ” is unnatural; “sư phụ” means “master/teacher”, but the Chinese says “老师”.",
+      "suggestion": "Change to “hô một tiếng thầy”."
+    },
+    "4": {
+      "issue": "VI translation of “结跏趺坐” as “kết già tọa” is incorrect; the proper term is “ngồi kiết gia phó”.",
+      "suggestion": "Replace “kết già tọa” with “ngồi kiết gia phó”."
+    },
+    "5": {
+      "issue": "VI sentence “Thân ảnh ẩn trong khe hở Cửu U hiện lên rõ mồn một” contains typo “mồn một”.",
+      "suggestion": "Correct to “một”."
+    },
+    "6": {
+      "issue": "VI uses “hồi cố” for “回溯”; the proper term is “hồi tưởng” or “hồi quy”.",
+      "suggestion": "Replace “hồi cố” with “hồi tưởng”."
+    },
+    "7": {
+      "issue": "Cụm từ \"gột rửa ký ức và linh tính\" (VI) không chuẩn; \"linh tính\" không phải từ thông dụng trong tiếng Việt.; VI translation of “万字符” as “từng chữ Vạn” is clumsy; it should refer to the “万” character.",
+      "suggestion": "Use “từng ký tự ‘Vạn’”."
+    },
+    "8": {
+      "issue": "\"một trượng sáu\" (VI) thiếu đơn vị đo chiều cao; nguyên bản \"丈六\" nghĩa là \"một trượng sáu tấc\" (≈1,8 m).; VI phrase “miễn cưỡng chống đỡ” sounds unnatural; the Chinese describes a hard‑fought resistance.",
+      "suggestion": "Replace with “cố gắng chống lại”."
+    },
+    "9": {
+      "issue": "VI translation of “彼岸者压世” as “Có người ở Bỉ Ngạn áp thế” misinterprets “压世” (pressing the world).",
+      "suggestion": "Change to “Có người ở Bỉ Ngạn đang áp lực lên thế gian”."
+    },
+    "15": {
+      "issue": "\"Hào bào\" (VI) không phải từ đúng cho \"玄袍\"; nghĩa là áo choàng màu huyền.",
+      "suggestion": "Thay bằng \"áo choàng huyền\" hoặc \"áo choàng thẫm màu\"."
+    },
+    "21": {
+      "issue": "Câu \"vết nứt vi bất khả tức\" (VI) là dịch máy, không có nghĩa trong tiếng Việt.; Cụm \"bốn mươi tòa Phật nha\" (VI) sai; \"tòa\" không dùng cho hàm răng, đúng là \"bốn mươi hàm Phật nha\".",
+      "suggestion": "Sửa thành \"bốn mươi hàm Phật nha\"."
+    },
+    "24": {
+      "issue": "\"đạo trường\" (VI) không phải cách dịch chuẩn cho \"道场\"; nghĩa là \"địa điểm tu hành\".",
+      "suggestion": "Thay bằng \"địa điểm tu hành\" hoặc \"đạo trường\" (được giữ nguyên nếu muốn phong cách cổ điển)."
+    },
+    "30": {
+      "issue": "Câu \"Là vị Ma Thần nào giá lâm?\" (VI) dịch sai; \"为何行此偷听之事？\" nghĩa là \"Sao lại làm việc nghe trộm này?\".",
+      "suggestion": "Dịch lại: \"Sao ngài lại làm việc nghe trộm này?\""
+    },
+    "31": {
+      "issue": "Cụm \"hồi chuyển Tịnh Độ\" (VI) không chuẩn; \"回转净土\" nghĩa là \"trở về Tịnh Độ\".",
+      "suggestion": "Thay bằng \"trở về Tịnh Độ\"."
+    },
+    "35": {
+      "issue": "Câu \"ngươi là Bỉ Ngạn giả, dựa vào Bát Cửu Huyền Công thành công Bỉ Ngạn giả\" (VI) lặp từ \"giả\" và cấu trúc lủng lẳng.",
+      "suggestion": "Viết lại: \"ngươi là Bỉ Ngạn giả, dựa vào Bát Cửu Huyền Công để đạt được Bỉ Ngạn giả\"."
+    },
+    "36": {
+      "issue": "Cụm \"Ngụy Bỉ Ngạn\" (VI) không khớp với tên đã khóa \"玉虚\" (Ngọc Hư).",
+      "suggestion": "Thay bằng \"Ngọc Hư\"."
+    },
+    "37": {
+      "issue": "Câu \"Mò phi ta lúc đó đã nhiên lạc?\" (VI) dịch sai; \"莫非我那个时候已然陨落？\" nghĩa là \"Có lẽ lúc đó tôi đã sụp đổ?\".",
+      "suggestion": "Dịch lại: \"Có lẽ lúc đó tôi đã sụp đổ?\""
+    },
+    "38": {
+      "issue": "Câu \"ngôn giản ý khái\" (VI) không chuẩn; nên dùng \"ngôn ngắn gọn, ý tóm tắt\".",
+      "suggestion": "Thay bằng \"ngôn ngắn gọn, ý tóm tắt\"."
+    },
+    "39": {
+      "issue": "Câu dịch \"cùng thấu\" và \"phân ngoại tương tự\" (VI) không rõ nghĩa; nguyên bản mô tả \"与佛祖气息分外相似\".",
+      "suggestion": "Dịch lại: \"và có mùi hương giống hệt khí của Phật Tổ\"."
+    }
+  }
+}

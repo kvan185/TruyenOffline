@@ -1,0 +1,65 @@
+{
+  "id": 1337,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "5": {
+      "issue": "“tuyệt không phải” dùng sai, nên là “tuy không phải”.",
+      "suggestion": "tuy không phải"
+    },
+    "6": {
+      "issue": "“cương phong vạn cổ không ngơi ngưng tụ” cấu trúc không tự nhiên, nên là “cương phong vạn cổ không ngừng tụ”.",
+      "suggestion": "cương phong vạn cổ không ngừng tụ"
+    },
+    "7": {
+      "issue": "“rưới xuống từng đốm thanh uy thần quang” cụm từ “thanh uy” không hợp nghĩa.",
+      "suggestion": "rưới xuống từng đốm ánh sáng thần quang"
+    },
+    "13": {
+      "issue": "Câu “đã thành Hoàng Đế Quỷ, Trấn Nguyên Tử” diễn đạt lủng lẳng, nên tách thành “đã trở thành Hoàng Đế Quỷ; Trấn Nguyên Tử”.",
+      "suggestion": "đã trở thành Hoàng Đế Quỷ; Trấn Nguyên Tử"
+    },
+    "14": {
+      "issue": "“kỳ phan” không đúng, phải là “cờ”.",
+      "suggestion": "cờ"
+    },
+    "16": {
+      "issue": "“Oanh long!” không phản ánh âm thanh 轰隆, nên dịch là “Bùng lên!” hoặc “Rầm rầm!”.",
+      "suggestion": "Bùng lên!"
+    },
+    "17": {
+      "issue": "“sống sượng” sai, nên là “sinh sượng”.; “Tố Sắc Vân Giới Kỳ” thừa “Kỳ”, nên là “Tố Sắc Vân Giới”.",
+      "suggestion": "Tố Sắc Vân Giới"
+    },
+    "19": {
+      "issue": "“mạch sơn sắc đỏ” không khớp với nguyên bản, nên là “đỉnh núi đỏ”.",
+      "suggestion": "đỉnh núi đỏ"
+    },
+    "20": {
+      "issue": "“Hơn trăm năm tu luyện” dịch sai, nguyên bản là “百多年的时光”.; Tên “Dương Tiễn” không khớp với “杨戬”, nên dùng “Dương Kiên”.",
+      "suggestion": "Dương Kiên"
+    },
+    "22": {
+      "issue": "Tên “Dương Tiễn” sai, đúng là “Dương Kiên”.",
+      "suggestion": "Dương Kiên"
+    },
+    "28": {
+      "issue": "Tên “Dương Tiễn” sai, đúng là “Dương Kiên”.",
+      "suggestion": "Dương Kiên"
+    },
+    "30": {
+      "issue": "“Vô Thượng Ma Thê” không đúng, nên là “Vô Thượng Ma Thể”.",
+      "suggestion": "Vô Thượng Ma Thể"
+    },
+    "32": {
+      "issue": "“Cửu Hầm” sai, đúng là “Cửu U”.",
+      "suggestion": "Cửu U"
+    },
+    "34": {
+      "issue": "Tên “Dương Kiện” sai, đúng là “Dương Kiên”.",
+      "suggestion": "Dương Kiên"
+    }
+  }
+}

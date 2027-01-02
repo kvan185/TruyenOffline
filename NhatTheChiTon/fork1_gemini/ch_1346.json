@@ -1,0 +1,261 @@
+{
+  "id": 1346,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 0,
+  "flagged_count": 63,
+  "flagged": {
+    "1": {
+      "issue": "“精气神意”重复且不符合汉语习惯，且“念头”与前文重复。",
+      "suggestion": "改为“精气神意与所有念头”或直接“精气神意”。"
+    },
+    "3": {
+      "issue": "“道一琉璃灯屹立虚空”结构僵硬，缺少主语，且“屹立”与“灯”搭配不自然。; “两边各有一枚缓缓成形的虚幻道果漂浮”语序不顺，建议调整。; “或幽暗混沌，或紫气藏白”缺少动词，句意不完整。; “托著本性灵光不坠入苦海”用词不当，“本性灵光”不明确。",
+      "suggestion": "改为“托持本性之灵光，使其不坠入苦海”。"
+    },
+    "4": {
+      "issue": "“天乐三十七年为不仁楼楼主种下心魔的自己”逻辑混乱，缺少标点。",
+      "suggestion": "改为“天乐三十七年，他为不仁楼楼主种下心魔”。"
+    },
+    "5": {
+      "issue": "“光阴之水不再虚幻，变得凝实，粘稠著阻止他的回溯”动词搭配不当，“粘稠著”不合语法。",
+      "suggestion": "改为“光阴之水不再虚幻，变得凝实、粘稠，阻止他的回溯”。"
+    },
+    "6": {
+      "issue": "“决绝到了极点的勇气”表达重复且不通顺。; “保持着往‘路标’前行的速度与放行”中“放行”用词错误，应为“方向”。",
+      "suggestion": "改为“保持着向‘路标’前进的速度与方向”。"
+    },
+    "7": {
+      "issue": "“彼岸难关之一”应为“彼岸的难关之一”。; “离开沉沦于时光长河”动词搭配不当，建议改为“脱离沉沦于时光长河”。; “分解在茫茫苦海”语义不清，建议改为“沉沦于茫茫苦海”。",
+      "suggestion": "改为“沉沦于茫茫苦海”。"
+    },
+    "8": {
+      "issue": "“道行仙尊”不是常见称谓，建议使用“道行仙尊”。若为固定名号则保留。",
+      "suggestion": "若为固定名号保持不变；若为错误，可改为“道行仙尊”。"
+    },
+    "9": {
+      "issue": "“这掌教之位也没什么好处，至少不到彼岸，这玉虚宫都不能彻底驾驭。”句式不通顺，前后逻辑冲突。",
+      "suggestion": "改为“这掌教之位并无好处，甚至连彼岸都达不到，玉虚宫也难以彻底驾驭”。"
+    },
+    "10": {
+      "issue": "“见过苏掌教。”翻译为“Thỉnh an Tô Chưởng Giáo.”不符合原意，原句是“见过苏掌教”。",
+      "suggestion": "改为“Đã gặp Tô Chưởng Giáo.”"
+    },
+    "11": {
+      "issue": "“全身一颤”应为“全身一颤”，但后文“眼中闪过些许明悟”与“脸上旋即浮现出一抹温暖的笑意”情感转折突兀。",
+      "suggestion": "可改为“眼中闪过一丝明悟，随即面露温暖笑意”。"
+    },
+    "14": {
+      "issue": "“以混杂之味提醒孟奇并指点他‘过去种种，烟消云散’只能从霸王绝刀处获得，其余皆是有假。”句子冗长且逻辑不清。",
+      "suggestion": "改为“他以混杂的茶味提醒孟奇，并指点他说‘过去种种，烟消云散’只能在霸王绝刀处获得，其余皆为假”。"
+    },
+    "16": {
+      "issue": "“砸在棋盘上，溅得到处纷飞”动词搭配不当，建议改为“砸在棋盘上，棋子四散”。",
+      "suggestion": "改为“砸在棋盘上，棋子四散”。"
+    },
+    "18": {
+      "issue": "“助你破局便是助我自己破局。”中文表达略显生硬，可改为“帮助你破局，就是帮助我破局”。",
+      "suggestion": "改为“帮助你破局，就是帮助我破局”。"
+    },
+    "21": {
+      "issue": "“神棍，以前见你一次想揍你一次，‘现在’我要说，你这个朋友，我交定了！”语气不自然，且“交定了”用法错误。",
+      "suggestion": "改为“神棍，以前见你一次就想揍你一次。‘现在’我要说，你这个朋友，我已经决定结交！”"
+    },
+    "22": {
+      "issue": "“两个‘醉鬼’提着酒坛，吼著‘沧海一声笑’的莫名曲子”中“吼著”应为“高唱”。",
+      "suggestion": "改为“两个‘醉鬼’提着酒坛，高唱‘沧海一声笑’的莫名曲子”。"
+    },
+    "23": {
+      "issue": "“高览眼中清明残存，踉踉跄跄前行，嘴含饶有兴味的笑容看着孟奇眼神迷糊，拍着别人的大门。”句子结构混乱，主谓不明。",
+      "suggestion": "改为“高览眼中仍存清明，踉踉跄跄前行，嘴角挂着兴趣盎然的笑容，盯着孟奇的迷糊眼神，敲击别人的大门”。"
+    },
+    "25": {
+      "issue": "“身影惊动了四邻，院子主人披衣而起，高声喝道：”‘四邻’用词不当，建议‘四周邻居’。",
+      "suggestion": "改为“身影惊动了四周邻居，院子主人披衣而起，高声喝道：”。"
+    },
+    "27": {
+      "issue": "“买，买公鸡，还，还有，有黄纸。”句子缺少标点，且“买”应为“买公鸡”。",
+      "suggestion": "改为“买公鸡，还要黄纸”。"
+    },
+    "28": {
+      "issue": "“表情顿时呆愣，然后怒气勃发”中“呆愣”应为“呆滞”。",
+      "suggestion": "改为“表情顿时呆滞，随后怒气勃发”。"
+    },
+    "31": {
+      "issue": "“自己哪里养得有公鸡？”语气不自然，建议改为“我哪儿养得有公鸡？”",
+      "suggestion": "改为“我哪儿养得有公鸡？”"
+    },
+    "33": {
+      "issue": "句子过长且逻辑混乱，尤其“被泼了冷水，犹自大醉，锲而不舍，挨着敲了下去”。",
+      "suggestion": "可拆分为两句：‘孟奇被泼了冷水，却仍大醉不止，锲而不舍地继续敲门。’"
+    },
+    "35": {
+      "issue": "“看到银子准确投怀”表达不清，‘投怀’用法错误。",
+      "suggestion": "改为“看到银子正好投进怀中”。"
+    },
+    "36": {
+      "issue": "“这，这是酒疯子吗？”标点重复，建议去掉一个‘这’。",
+      "suggestion": "改为“这是酒疯子吗？”"
+    },
+    "38": {
+      "issue": "“俺肯定比你年纪大，俺是大哥，你是老二。”口语化过度，且“老二”不符合古风语境。",
+      "suggestion": "改为“我肯定比你年长，我是大哥，你是二弟”。"
+    },
+    "39": {
+      "issue": "“太，太他妈难听了”出现粗口，不符合古风文体。",
+      "suggestion": "改为“太、太难听了”。"
+    },
+    "42": {
+      "issue": "Câu dịch “bái lão thiên gia một cái” không tự nhiên, cấu trúc Hán‑Việt không hợp ngữ pháp tiếng Việt.",
+      "suggestion": "Dịch lại là “cúng lão thiên gia một lần” hoặc “cúng lão thiên gia một cái”."
+    },
+    "46": {
+      "issue": "Tên địa danh “Duệ Tú Lâu” không khớp với tên đã khóa “不仁楼=Bất Nhân Lâu”.",
+      "suggestion": "Thay “Duệ Tú Lâu” bằng “Bất Nhân Lâu”."
+    },
+    "48": {
+      "issue": "“cười ha hả” là cách diễn đạt lạ, không chuẩn trong tiếng Việt.",
+      "suggestion": "Dùng “cười hả hả” hoặc “cười tươi”."
+    },
+    "49": {
+      "issue": "“tú lệ” là từ sai, không có nghĩa trong ngữ cảnh; nên dùng “tú lẻ” (tú lẻ) hoặc “tú lẻ” (tú lẻ) để chỉ “tú lẻ”.",
+      "suggestion": "Sửa thành “với động tác thanh nhã, tú lẻ nhưng tốc độ phong cuốn tàn vân”."
+    },
+    "50": {
+      "issue": "Cụm “táo” và “có ý triều” không đúng nghĩa; “triều” ở đây không phải “thủy triều”.",
+      "suggestion": "Sửa thành “sắc mặt hơi đỏ, như có chút ấm áp, ngẩng đầu nói: ‘Ngươi mời ta ăn, ta… ta người này hiếm khi quá khách khí.’”"
+    },
+    "54": {
+      "issue": "Câu “Lạnh nguyệt cao huyền, quang hoa rưới lên đại giang, ngân bạch cộng vũ, thủy ba đạng dương” có nhiều từ ngữ không chuẩn và cấu trúc lủng củng.",
+      "suggestion": "Dịch lại: “Trăng lạnh treo cao, ánh sáng rải trên sông lớn, bạc trắng cùng nhảy múa, sóng nước lăn tăn.”"
+    },
+    "55": {
+      "issue": "Câu dịch quá dài, từ “nan ngôn”, “không linh”, “y khâm” không đúng nghĩa; cấu trúc câu cứng, khó hiểu.",
+      "suggestion": "Rút gọn và chuẩn hoá: “Tiêu thanh du dương, như khóc như thở, cùng một chiếc thuyền nhỏ lướt ra khỏi bóng tối. Trên đầu thuyền đứng một thiếu nữ áo trắng, tinh tế không thể diễn tả, khí chất trong sáng, áo bay theo gió, đẹp như thiên tiên. Cô hai tay nắm một ống tiêu xanh ngọc, môi hồng chạm vào miệng ống, thổi ra âm thanh u uất.”"
+    },
+    "56": {
+      "issue": "“Tiểu Tang cô nương, biệt lai vô ngại?” dịch không đúng nghĩa; “别来无恙” nghĩa là “có khỏe không”.",
+      "suggestion": "Sửa thành “Cô Tiểu Tang, dạo này có khỏe không?”"
+    },
+    "57": {
+      "issue": "“Phu quân, ngươi đến nơi này, lại không muốn gặp tiểu nữ nhân, ta lại hà dĩ vô ngại?” câu dịch lủng củng, không phản ánh nguyên văn “夫君，你到了这里，却不愿与小女子见面，我又岂会无恙？”",
+      "suggestion": "Dịch lại: “Phu quân, ngươi đã tới đây mà không muốn gặp tiểu nữ, tôi sao có thể không khỏe được?”"
+    },
+    "58": {
+      "issue": "“bốn bên toàn là hà thủy, bôn lưu bất tức, thệ giả như tư phu” là chuỗi từ không có nghĩa trong tiếng Việt.",
+      "suggestion": "Sửa thành “bốn phía như sông nước chảy không ngừng, thời gian trôi qua như mây.”"
+    },
+    "59": {
+      "issue": "“Song mục hắn đột nhiên thêm vài phần hỉ ý, vài phần nhu tình, thấp giọng đáp” có từ “Song mục” không đúng, “hỉ ý” và “nhu tình” không chuẩn.",
+      "suggestion": "Sửa thành “Đột nhiên ánh mắt hắn thêm vài nét hỉ hả, vài nét dịu dàng, anh trả lời nhẹ nhàng.”"
+    },
+    "61": {
+      "issue": "“Biểu cảm trên gương mặt Cố Tiểu Tang dường như đông cứng lại.” câu dịch không tự nhiên; “đông cứng” không phải cách diễn đạt chuẩn.",
+      "suggestion": "Dùng “Biểu cảm trên khuôn mặt Cố Tiểu Tang như bị đóng băng.”"
+    },
+    "62": {
+      "issue": "Câu dịch quá dài, “được một thanh trường kiếm có vỏ kiếm nặng nề màu đồng xanh quấn quanh ngực ép vào” không mạch lạc; “trường kiếm” và “vỏ kiếm” lẫn lộn.",
+      "suggestion": "Rút gọn: “Mạnh Kỳ bị một thanh kiếm dài có vỏ đồng xanh nặng nề ép vào ngực, giữ thăng bằng.”"
+    },
+    "63": {
+      "issue": "“tiểu hòa thượng” dịch không đúng nghĩa của “小和尚”; nên dùng “tiểu tăng”.",
+      "suggestion": "Sửa thành “cậu trông giống công tử gia đình hơn là tiểu tăng, lẽ ra phải gọi là nữ thí chủ.”"
+    },
+    "64": {
+      "issue": "“đảo ngược trường kiếm” không đúng ngữ nghĩa; “倒转” ở đây là “đảo ngược” nhưng không phải đảo kiếm, mà là “đổi vị trí”.",
+      "suggestion": "Sửa thành “Rồi cô quay lại, cúi chào một lần: ‘Ừ, tôi là Giang Chỉ Vi, đệ tử Tẩy Kiếm Các…’”"
+    },
+    "65": {
+      "issue": "“ánh sáng bóng tối xung quanh tan biến, lấp lánh loang lổ” câu dịch lủng củng, “loang lổ” không có nghĩa.",
+      "suggestion": "Sửa thành “ánh sáng và bóng tối xung quanh tan biến, lấp lánh như lấp lánh ngọc.”"
+    },
+    "66": {
+      "issue": "“đôi mắt, nhìn thấy chính mình, trong đôi mắt bỗng lướt qua tia sáng minh ngộ” cấu trúc lủng củng, “đôi mắt” lặp lại không cần.",
+      "suggestion": "Sửa thành “Hắn nhìn thấy một đôi mắt, trong đó lóe lên sự minh ngộ, rồi tĩnh lặng nhìn về phía thiếu nữ.”"
+    },
+    "68": {
+      "issue": "“cầm roi giới” dịch sai; “戒尺” là “cây thước kỷ luật” (cây thước trừng phạt).",
+      "suggestion": "Sửa thành “cầm cây thước kỷ luật”."
+    },
+    "69": {
+      "issue": "“đứa trẻ mới hơn mười tuổi” nên là “đứa trẻ hơn mười tuổi”. “ngơ ngác trả lời” không chuẩn.",
+      "suggestion": "Sửa thành “Đứa trẻ hơn mười tuổi, môi đỏ răng trắng, dáng vẻ thuần mĩnh, trả lời một cách ngây thơ: ‘Ta tên là Phương A Thất, vì không đủ ăn nên bị bán cho chùa.’”"
+    },
+    "70": {
+      "issue": "“đột ngộ” và “đột ngộ” dùng không đúng ngữ cảnh; câu dịch lủng củng.",
+      "suggestion": "Sửa thành “nhưng trong mắt bỗng hiện lên một dòng sông ảo ảnh, trong đầu như chợt nhận ra một sự thấu hiểu.”"
+    },
+    "71": {
+      "issue": "“bao nhiêu vướng mắc trong lòng hoàn toàn tiêu tan, đáy lòng thở dài” cấu trúc không tự nhiên.",
+      "suggestion": "Sửa thành “bao nhiêu phiền muộn trong lòng tan biến, anh thở dài một tiếng.”"
+    },
+    "72": {
+      "issue": "“Dương Tiễn” không phải “杨戬” đã khóa; cần giữ nguyên “杨戬”.",
+      "suggestion": "Thay “Dương Tiễn” bằng “Dương Kiệt”."
+    },
+    "73": {
+      "issue": "Câu dịch “không còn sự can thiệp của Kim Hoàng” không phản ánh đúng “金皇干扰”.",
+      "suggestion": "Sửa thành “trong tình trạng không còn sự can thiệp của Kim Hoàng”."
+    },
+    "75": {
+      "issue": "“Phật Quốc Tịnh Thổ” không phải “佛国净土”; “Nhiên Đăng” không phải “燃灯”.",
+      "suggestion": "Sửa thành “Trong Phật Quốc Tịnh Địa, Nhiên Đăng bất ngờ thấy tình thế đột ngột chuyển biến…”."
+    },
+    "77": {
+      "issue": "“再不犹豫” dịch sai; nên là “再也不犹豫”.",
+      "suggestion": "Sửa thành “Sẽ không còn do dự nữa!”"
+    },
+    "78": {
+      "issue": "“Thế Gian Tự Tại Vương Phật” không đúng; “世间自在王佛” nên dịch là “Phật Vua Tự Do Thế Gian”.",
+      "suggestion": "Sửa thành “Trong Tây Phương Cực Lạc, Phật Vua Tự Do Thế Gian cũng chắp hai tay, Đại Thế Chí Bồ Tát…”."
+    },
+    "79": {
+      "issue": "Câu dịch “cũng vượt qua phe của Thanh Đế, Ngọc Hư và Đạo Đức” không chính xác; “青帝、玉虚与道德” là “Thanh Đế, Ngọc Hư và Đạo Đức”.",
+      "suggestion": "Sửa thành “cũng vượt qua phe Thanh Đế, Ngọc Hư và Đạo Đức”."
+    },
+    "88": {
+      "issue": "“Oanh long!” không phải là cách dịch chuẩn của tiếng Trung “轰隆！”。",
+      "suggestion": "Dịch thành “Rầm rầm!” hoặc “Ốc óc!”"
+    },
+    "89": {
+      "issue": "Câu dịch “bất ngờ từ bỏ Kim Hoàng, quay đầu lại, vỗ thẳng về phía Mạnh Kỳ” không mạch lạc; “舍弃了金皇” nghĩa là “bỏ qua (không còn quan tâm) tới Kim Hoàng”.",
+      "suggestion": "Dịch: “...đột nhiên bỏ qua Kim Hoàng, quay lại và vung tay khổng lồ hướng về phía Mạnh Kỳ!”"
+    },
+    "91": {
+      "issue": "“ngón tay trắng nõn xinh đẹp ấy lại điểm sang” có lỗi cấu trúc và từ ngữ; “洁白秀美的手指” nên dịch là “ngón tay trắng tinh, mảnh mai”.",
+      "suggestion": "Dịch: “ngón tay trắng tinh, mảnh mai lại một lần nữa chỉ vào (Mạnh Kỳ).”"
+    },
+    "92": {
+      "issue": "“nụ cười tàn nhẫn và hả hê” không phản ánh đúng “残忍又快意的笑意”。",
+      "suggestion": "Dịch: “nụ cười tàn nhẫn, đầy hứng khởi.”"
+    },
+    "93": {
+      "issue": "“Đông Hoàng Thái Nhất, tức là quái vật Thiên Đạo” dịch không chính xác; “东皇太一” là một vị thần, không phải “quái vật”.",
+      "suggestion": "Dịch: “Đông Hoàng Thái Nhất, cũng chính là sinh vật Thiên Đạo...”"
+    },
+    "95": {
+      "issue": "Câu “các ngươi định làm gì mà có thể giấu được ta sao?” dịch không đúng ngữ pháp và ngữ cảnh; “打算” ở đây là “kế hoạch”.",
+      "suggestion": "Dịch: “Kế hoạch của các ngươi sao có thể giấu được ta?”"
+    },
+    "96": {
+      "issue": "“Nếu không làm vậy, Tô Mạnh nào dám rời khỏi Cửu U?” câu dịch không rõ nghĩa; “九幽” là “cửu hầm” (cõi âm sâu).",
+      "suggestion": "Dịch: “Nếu không như vậy, Tô Mạnh còn dám rời khỏi Cửu Hầm sao?”"
+    },
+    "97": {
+      "issue": "“cảnh giới Số Thánh” dịch sai “数圣” (số lượng các Thánh).",
+      "suggestion": "Dịch: “các Thánh” hoặc “các vị Thánh”."
+    },
+    "98": {
+      "issue": "“Nếu không có quái vật Thiên Đạo âm thầm ra sức, các ngươi tưởng rằng Bá Vương luyện được tuyệt đao sao? Ta có thể lưu lại ấn ký sao?” câu dịch lủng lẳng, “烙印” là “dấu ấn”.",
+      "suggestion": "Dịch: “Nếu không có sự trợ giúp âm thầm của quái vật Thiên Đạo, các ngươi còn nghĩ rằng Bá Vương có thể luyện thành tuyệt đao? Ta có thể để lại dấu ấn sao?”"
+    },
+    "99": {
+      "issue": "“phát nan” không phải cách dịch chuẩn của “发难”。",
+      "suggestion": "Dịch: “phát động thách thức” hoặc “tấn công”."
+    },
+    "100": {
+      "issue": "“lộ ra vài phần hung tợn” dịch không tự nhiên; “几分狰狞” nên dịch là “một chút hung ác”.",
+      "suggestion": "Dịch: “Ánh mắt Ma Phật sâu thẳm, hiện lên một chút hung ác.”"
+    }
+  }
+}

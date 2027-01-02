@@ -1,0 +1,149 @@
+{
+  "id": 1298,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 35,
+  "flagged": {
+    "2": {
+      "issue": "“禁法垩” 多餘的字 “垩”。",
+      "suggestion": "改為 “禁法”。"
+    },
+    "4": {
+      "issue": "“混沌青莲子方复活归来” 句式不通，缺少主語或介詞。",
+      "suggestion": "改為 “混沌青蓮子方才復活歸來”。"
+    },
+    "5": {
+      "issue": "“在 sát na” 直譯自中文，出現了未翻譯的越南語詞彙。",
+      "suggestion": "改為 “tại thời khắc quyết định” 或 “ngay lập tức”."
+    },
+    "9": {
+      "issue": "譯文中出現多處不自然或錯譯：\n- “华盖所浸润” 翻為 “được hương cái thấm đẫm” 不符合原意；\n- “眉心则有枚枚万字符结成琉璃‘佛’字” 翻為 “giữa hai mày có từng chữ Vạn kết thành chữ ‘Phật’ bằng lưu ly” 失去原句的“万字符”。",
+      "suggestion": "可改為：\n“...được ánh sáng thuần trắng của hoa cài bao phủ, lan tỏa khắp không gian, xuyên qua hư vô, vượt qua giới hạn, mạnh mẽ mà ẩn hiện, rồi phát hiện trong bóng tối sâu thẳm một vị Phật cổ thanh nhã, mặc áo cà sa, da màu vàng nhạt, giữa trán có các ký tự ‘佛’ được tạo thành từ vô số hạt ngọc bích, trông như vị Phật Tự Tại của thế gian.”"
+    },
+    "12": {
+      "issue": "“观察著” 中的 “著” 應為 “着”。",
+      "suggestion": "改為 “quan sát着”。"
+    },
+    "14": {
+      "issue": "“距离远在祂们神识感应范围之外” 用詞不當，應為 “距离超出他们神识感应的范围”。",
+      "suggestion": "改為 “khoảng cách vượt quá phạm vi cảm ứng thần thức của họ”。"
+    },
+    "15": {
+      "issue": "“多宝天尊！ ” 前缺少逗號，且 “多宝天尊” 應保持原名，不需加 “！”。",
+      "suggestion": "改為 “...Thế Gian Tự Tại Vương Phật – chính là Đa Bảo Thiên Tôn”。"
+    },
+    "16": {
+      "issue": "“剑意内敛的同时，身后有着赤青黄白黑等诸色光华时隐时现” 翻譯為 “kiếm ý nội liễm” 不通順。",
+      "suggestion": "改為 “kiếm ý ẩn chứa, đồng thời phía sau hiện ra các sắc quang màu đỏ, xanh, vàng, trắng, đen luân chuyển, hiện hữu và ẩn hiện”."
+    },
+    "17": {
+      "issue": "“单刀直入” 翻為 “đơn đao trực nhập” 不符合越南語慣用說法。",
+      "suggestion": "改為 “đột nhập một mình”."
+    },
+    "18": {
+      "issue": "“非目前的自己与九天玄女能够力敌” 句子結構混亂，缺少主語。",
+      "suggestion": "改為 “không phải bản thân hiện tại và Cửu Thiên Huyền Nữ có thể đối kháng”."
+    },
+    "19": {
+      "issue": "“打又打不过，说又说不动” 直譯過於口語，缺乏文雅。",
+      "suggestion": "改為 “dù muốn đánh cũng không thắng, dẫu muốn nói cũng không được”."
+    },
+    "20": {
+      "issue": "“快近强弩之末” 直譯不通，原意應為 “sắp đến lúc sức mạnh cạn kiệt”。",
+      "suggestion": "改為 “sắp tới lúc sức mạnh cạn kiệt”."
+    },
+    "21": {
+      "issue": "“眼见要不了几息就将进入对方的神识感应范围” 中的 “要不了几息” 用法不當。",
+      "suggestion": "改為 “chỉ trong vài hơi thở là sẽ vào phạm vi cảm ứng thần thức của đối phương”."
+    },
+    "22": {
+      "issue": "“念头纷呈，互相碰撞，激发着灵感的火花” 翻為 “Ý niệm trăm chiều, va chạm lẫn nhau, kích thích tia lửa cảm hứng” 不夠貼切。",
+      "suggestion": "改為 “Những ý tưởng liên tục nảy sinh, va chạm lẫn nhau, khơi dậy những tia lửa cảm hứng”."
+    },
+    "23": {
+      "issue": "“效法之前吓退燃灯古佛的事情” 翻譯不清晰，缺少主語。",
+      "suggestion": "改為 “Học theo cách trước đây đã dọa lùi Nhiên Đăng Cổ Phật”."
+    },
+    "24": {
+      "issue": "長句過於冗長且語序混亂，導致譯文不通。",
+      "suggestion": "將句子拆分並調整語序，例如：\n“Nhưng Nhiên Đăng Cổ Phật đã đề cập rằng Thiên Đế có thể để lại hậu phương, chưa chắc đã hoàn toàn sụp đổ. Trong tim anh ta đã có mồi nhử. Sau đó, Cửu Thiên Huyền Nữ dùng lời này lừa dối, khiến anh ta chợt nhận ra nguy hiểm, hoảng loạn chạy trốn. Đa Bảo Thiên Tôn và các vị Phật Vua Tự Do dù có nghi ngờ Thiên Đế chưa hoàn toàn sụp đổ, khi đối mặt với Bắc Đẩu xe giáp, cũng không thể ngay lập tức liên tưởng tới việc hậu phương của Thiên Đế cuối cùng phát huy tác dụng, hồi sinh và trở lại, nên phản ứng đầu tiên của họ là gặp phải vật còn lại của Thiên Đế, giống như tấm bia đá nửa đoạn trước đây.”"
+    },
+    "26": {
+      "issue": "“咕噜如同气泡” 翻譯為 “ồ ồ như bong bóng” 不符合語感。",
+      "suggestion": "改為 “sôi sục như bong bóng”."
+    },
+    "27": {
+      "issue": "“中垩央” 中的 “垩” 為錯字，應為 “央”。",
+      "suggestion": "改為 “trung ương”."
+    },
+    "28": {
+      "issue": "“四周时光如水，原本的残留之感糅合，强横到极点的感觉继续喷垩薄而出” 中的 “垩” 為錯字，且語句不通。",
+      "suggestion": "改為 “thời gian quanh mình như nước chảy, cảm giác còn lại hòa quyện, sức mạnh tột độ tiếp tục bùng phát”."
+    },
+    "29": {
+      "issue": "“几有横扫八方之感” 翻譯為 “gần như có cảm giác hoành tảo bát phương” 用詞不當。",
+      "suggestion": "改為 “gần như có cảm giác quét sạch tám phương”."
+    },
+    "30": {
+      "issue": "“八垩九玄功” 中的 “垩” 為錯字，應為 “八”。",
+      "suggestion": "改為 “八九玄功”。"
+    },
+    "31": {
+      "issue": "“在后黄雀” 直譯為 “ở sau chim vàng” 不符合原意，應為 “trở thành chim vàng sau”.",
+      "suggestion": "改為 “trở thành chim vàng sau”."
+    },
+    "33": {
+      "issue": "“至高至大，至妙至微” 翻譯為 “chí cao chí đại, chí diệu chí vi” 用詞過於直譯且不自然。",
+      "suggestion": "改為 “cao cả và vĩ đại, tinh tế và sâu sắc”."
+    },
+    "34": {
+      "issue": "“满是岁月尘埃，又不乏生机的暗藏” 翻譯為 “đầy bụi bặm năm tháng, lại không thiếu sinh cơ ẩn chứa” 用詞不當。",
+      "suggestion": "改為 “tràn đầy bụi thời gian, nhưng vẫn ẩn chứa sinh khí”."
+    },
+    "38": {
+      "issue": "“十几二十万年以来未曾有过的战栗” 翻譯為 “mười mấy hai mươi vạn năm” 數字表達混亂。",
+      "suggestion": "改為 “trong hàng chục đến hàng trăm nghìn năm”."
+    },
+    "39": {
+      "issue": "“保命意识占垩据了上风” 中的 “垩” 為錯字，且語序不順。",
+      "suggestion": "改為 “ý thức bảo sinh chiếm ưu thế”."
+    },
+    "40": {
+      "issue": "Câu \"bị áp đè một thời kỳ khủng khiếp đẩy lùi\" không hợp ngữ pháp và gây nhầm lẫn; \"một thời kỳ\" không phù hợp trong ngữ cảnh.; Cụm \"mỗi chữ một lần lại rút lui\" lủng củng, không rõ nghĩa.",
+      "suggestion": "Viết lại thành \"mỗi chữ một lần lại rút lui\" → \"mỗi chữ một lần lại rút lui\" hoặc \"mỗi chữ lại rút lui một lần\"."
+    },
+    "41": {
+      "issue": "Cụm \"nụ cười ung dung tự tại nơi khóe miệng lập tức đông cứng tan rã\" mâu thuẫn (đông cứng vs tan rã).",
+      "suggestion": "Sửa thành \"nụ cười ung dung tự tại trên khóe miệng lập tức đông cứng, rồi tan rã\"."
+    },
+    "44": {
+      "issue": "Cụm \"hoảng hốt không chọn đường\" không tự nhiên, nghĩa không rõ.; Cụm \"trong khoảnh khắc biến mất\" lặp ý với \"hoảng hốt không chọn đường\".",
+      "suggestion": "Có thể bỏ \"trong khoảnh khắc\" hoặc gộp lại: \"hoảng hốt không biết đường đi, ngay lập tức biến mất\"."
+    },
+    "45": {
+      "issue": "Từ \"hồ tâm\" không tồn tại trong tiếng Việt, gây lỗi từ ngữ.; Cụm \"cuồng phong cự lãng\" không đúng, từ \"cự lãng\" không có nghĩa trong tiếng Việt.",
+      "suggestion": "Sửa thành \"cuồng phong cự lãng\" → \"cuồng phong cự lãng\" (nếu là tên riêng) hoặc thay bằng \"cơn bão phong lãng\" tùy ý."
+    },
+    "46": {
+      "issue": "Cụm \"Chúng nàng\" không tự nhiên, gây lỗi đại từ.",
+      "suggestion": "Sửa thành \"Họ không phải là những người trung thành với Thiên Đế!\""
+    },
+    "47": {
+      "issue": "Cụm \"Bắc Đẩu xa giá xé toạc hư vô\" có lỗi từ \"xa giá\" không tồn tại.; Cụm \"hoa cái thuần bạch\" sai từ, nên là \"hào thuần bạch\".",
+      "suggestion": "Sửa thành \"hào thuần bạch\"."
+    },
+    "50": {
+      "issue": "Cụm \"chớp mắt xa vời tới trời xa\" không tự nhiên, nghĩa lủng củng.",
+      "suggestion": "Sửa thành \"chợt bay tới trời xa\" hoặc \"đột nhiên bay lên trời xa\"."
+    },
+    "51": {
+      "issue": "Từ \"cùng\" trong \"cùng những gợn sóng đục còn sót lại\" không phù hợp.",
+      "suggestion": "Thay bằng \"và\" hoặc bỏ từ này: \"...trước mắt chỉ còn lại những gợn sóng đục còn sót lại\"."
+    },
+    "52": {
+      "issue": "Có dấu ngoặc mở \"（\" thừa cuối câu.",
+      "suggestion": "Xóa dấu ngoặc mở \"（\"."
+    }
+  }
+}

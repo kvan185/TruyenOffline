@@ -1,0 +1,49 @@
+{
+  "id": 1268,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 46,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "11": {
+      "issue": "Lỗi dịch tên chiêu thức/công pháp: Bát Ác Cửu thay vì Bát Ngải Cửu, và lộn xộn danh xưng 'Thánh Đạo Thanh Nguyên'.",
+      "suggestion": "Sửa thành: '...dựa vào Bát Cửu Huyền Công, người này sẽ chịu trách nhiệm việc che giấu phong ấn của Bồ Đề Cổ Phật.'"
+    },
+    "15": {
+      "issue": "Dịch sai từ '清源道君' (Thanh Nguyên Đạo Quân) thành 'Thánh Đạo Thanh Nguyên', và dịch thoát ý sai lệch cấu trúc câu.",
+      "suggestion": "Sửa thành: '— sau khi hóa thân 'Thanh Nguyên Đạo Quân' cầm Bảng Phong Thần, khí tức biến hóa của hắn có chút khác biệt với bản thân Mạnh Kỳ...'"
+    },
+    "21": {
+      "issue": "Dịch nhầm '两具化身' (hai cụ hóa thân) thành 'hai phách thân'.",
+      "suggestion": "Sửa thành: '...cuối cùng nhờ hai cỗ hóa thân ẩn nấp — những kẻ chắc chắn sẽ bị phát hiện đầu tiên — để cắt đứt...'"
+    },
+    "35": {
+      "issue": "Dịch nhầm '两具化身' thành 'hai phách thân' và lỗi đánh máy '玄妙鬼帝' thành 'Huyền Mạo Quỷ Đế'.",
+      "suggestion": "Sửa thành: '...đập vào hai cỗ hóa thân, hoàn toàn không màng đến các cường giả như Ma Quân và Huyền Minh Quỷ Đế.'"
+    },
+    "36": {
+      "issue": "Lại lặp lại lỗi dịch nhầm '两具化身' thành 'hai phách thân'.",
+      "suggestion": "Sửa thành: '...Mạnh Kỳ gần như có thể dự liệu hai cỗ hóa thân của mình sẽ tro bay khói tan trong hai ba sát na...'"
+    },
+    "41": {
+      "issue": "Đại từ không thống nhất: \"Ngài ấy\" (ngôi thứ ba kính) và \"hắn\" (ngôi thứ ba nam). Câu cũng lủng lẳng, \"chẳng hề bị che mờ mảy may\" không tự nhiên.",
+      "suggestion": "Sửa thành: \"Ngài ấy chẳng hề bị che mờ mấy, trực tiếp nhìn thấu bản thân mình!\""
+    },
+    "42": {
+      "issue": "Cụm \"đặc tính Bỉ Ngạn kích phát\" không chuẩn, nên dùng \"kích hoạt\". Câu \"từ từ chảy xiết\" mâu thuẫn (từ từ vs xiết).",
+      "suggestion": "Sửa thành: \"...đặc tính Bỉ Ngạn kích hoạt, dòng sông ảo ảnh quanh thân đột ngột hiện lên, chảy mạnh dần.\""
+    },
+    "43": {
+      "issue": "Lỗi chính tả \"sát na\" → \"sát nữa\". Tên địa danh cần viết hoa: \"Sơn Mạch Sắc Đỏ\".",
+      "suggestion": "Sửa thành: \"...hắn “nhìn thấy” bóng dáng của chính mình trong vài sát nữa trước đó, nối liền thành “một đường thẳng” từ Sơn Mạch Sắc Đỏ lên đến cao không Cửu U.\""
+    },
+    "44": {
+      "issue": "Tên gọi không nhất quán: \"Thiên Đế Đen\" nên đồng nhất với \"Hắc Thiên Đế\". Cụm \"vươn tới thượng lưu của dòng thời gian\" không tự nhiên, nên là \"vươn tới thượng nguồn của dòng thời gian\". Câu \"khi mới kéo dây quay sinh tử của các thiên giới\" cấu trúc lủng lẳng. \"hai thân thể đã ẩn dật của mình bị bắt gặp\" ngữ pháp sai.",
+      "suggestion": "Sửa thành: \"Còn bàn tay của Hắc Thiên Đế đang vươn tới quá khứ, vươn tới thượng nguồn của dòng thời gian, vươn tới lúc mới kéo dây quay sinh tử của các thiên giới, khiến hai thân thể ẩn dật của hắn bị lộ ra!\""
+    },
+    "45": {
+      "issue": "Dấu câu không khép: \"（\" không có dấu đóng, và thiếu dấu chấm hoặc dấu chấm than cuối câu.",
+      "suggestion": "Sửa thành: \"Trốn được hiện tại, trốn không được quá khứ!\""
+    }
+  }
+}

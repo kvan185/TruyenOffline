@@ -1,0 +1,41 @@
+{
+  "id": 1284,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 1,
+  "flagged_count": 8,
+  "flagged": {
+    "6": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "18": {
+      "issue": "Dùng đại từ 'Ngài' không phù hợp với nhân vật Hà Mộ đang tự nghĩ về bản thân mình.",
+      "suggestion": "Hắn suy nghĩ quay cuồng, khổ cực suy xét, nhưng không thể tìm thấy sư phụ có lời dặn dò và ám chỉ tương tự; vì thế thời thế tạo anh hùng, hơn nữa quan trọng hơn, chỉ dựa vào bản thân cũng thật không thể giải quyết được sự kỳ dị trước mắt."
+    },
+    "24": {
+      "issue": "Lỗi dịch cụm từ '汇成喷泉' (hội tụ thành đài phun nước) thành 'hội tụ thành phun nước'.",
+      "suggestion": "Trong khoảnh khắc, sắc tím, trắng, xanh, đen cùng huyền hoàng thủy sắc đồng loạt sáng lên, theo đàn tế xoáy lên, cuối cùng hội tụ thành đài phun nước, ngưng tụ thành một cánh cửa ảo ảnh phủ đầy hoa văn huyền ảo."
+    },
+    "36": {
+      "issue": "Dịch nhầm tên nhân vật '九头虫' (Cửu Đầu Trùng) thành Cửu Đầu Cống.",
+      "suggestion": "Cửu Đầu Trùng có lẽ muốn dùng những giọt máu cổ xưa này để ươm mầm thứ gì đó, nhưng bản thân đã vẫn lạc tại Linh Sơn, sau đó không còn nguồn cung cấp, khiến chúng trải qua vạn cổ cũng chưa thể dung hợp hoàn toàn... Thần thức Hà Mộ dao động, dường như đã hiểu được bố cục của thượng cổ yêu thần Cửu Phượng và nguyên nhân tình trạng hiện tại."
+    },
+    "42": {
+      "issue": "Cụm từ 'một mảnh mang máng' dịch từ '一片茫然' là sai nghĩa và lạm dụng cấu trúc, 'mặt mông lung' hoặc 'ngẩn ngơ' sẽ hợp lý hơn.",
+      "suggestion": "Bao gồm Hà Mộ, tất cả sinh linh tại đây đều trợn tròn mắt, ngẩn ngơ ngơ ngác."
+    },
+    "43": {
+      "issue": "Cách sắp xếp chủ ngữ và vị ngữ trong câu dịch chưa mượt, 'huy quang' của Phượng Hoàng bỗng mở mắt lạm cấu trúc Hán.",
+      "suggestion": "Trong Huyễn Tưởng Thiên, Ngũ Đức Phượng Hoàng đang tĩnh tọa trong điện các, cách không giáng lâm lực lượng bỗng mở bừng mắt, huy quang rực rỡ, vừa kinh hãi vừa nghi hoặc thốt lên:"
+    },
+    "47": {
+      "issue": "Dịch 'thanh long ngâm' thay vì 'long ngâm', đồng thời 'tràn ngập lời nói' chưa sát với '溢于言表' (hiện rõ trên nét mặt/ngoài lời nói).",
+      "suggestion": "Sâu trong ngọn núi hình tinh cầu ngưng tụ từ Băng Phách, tiếng rồng ngâm vang vọng khắp tinh không, sự phẫn nộ hiện rõ mồn một:"
+    },
+    "48": {
+      "issue": "'cách ly liên hệ' là văn phong cứng nhắc, lậm tiếng Trung.",
+      "suggestion": "“Kẻ nào cắt đứt liên hệ rồi?”"
+    }
+  }
+}

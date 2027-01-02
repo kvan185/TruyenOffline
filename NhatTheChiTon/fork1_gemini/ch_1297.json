@@ -1,0 +1,17 @@
+{
+  "id": 1297,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 40,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "21": {
+      "issue": "Thiếu chữ 'đến' hoặc 'tới' ở cuối câu khiến câu bị cụt nghĩa so với ngữ cảnh cảm thán.",
+      "suggestion": "Ngày xưa Thiên Đế xuất tuần chắc chắn không chỉ dừng ở tầng cao nhất của Cửu Trọng Thiên!"
+    },
+    "30": {
+      "issue": "Dùng từ 'kinh thiên động địa' cho phong thái của Thiên Đế là hơi quá đà so với từ gốc '怎样的风采' (phong thái như thế nào/ra sao).",
+      "suggestion": "“Chỉ là tàn tích mà đã có uy thế như vậy, ngày xưa khi áp chế thời thượng cổ, phong thái của Thiên Đế rốt cuộc ra sao…”"
+    }
+  }
+}

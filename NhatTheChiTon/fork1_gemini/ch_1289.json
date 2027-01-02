@@ -1,0 +1,41 @@
+{
+  "id": 1289,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "8": {
+      "issue": "Dùng từ 'bộc' cho 六扇门 (thần bộc) không chuẩn xác trong bối cảnh võ hiệp/quan lại lịch sử, phải là 'bổ đầu' hoặc 'thần bộ'.",
+      "suggestion": "\"Cố thần bộ, có một chuyện cần ngài quyết đoán.\""
+    },
+    "10": {
+      "issue": "Lỗi dịch tên riêng '阮家' (Nguyễn gia) thành 'Nguộn gia' ở câu sau, và 'Thủ trưởng Kim Trang' sai chức vụ 金章捕头 (Kim Chương Bổ Đầu).",
+      "suggestion": "Kim Chương Bổ Đầu trả lời một cách thẳng thắn: “Hai đệ tử chân truyền của Hoán Hoa Kiếm Phái hôm nay gây sự giữa phố..."
+    },
+    "13": {
+      "issue": "Lỗi dịch cụm '门规家矩' (môn quy gia pháp) thành 'môn quy gia cụ' (đồ gia dụng).",
+      "suggestion": "\"Quốc hữu quốc pháp, sao có thể vì môn quy gia pháp mà bỏ qua? Dưới trẫm Nhân Hoàng..."
+    },
+    "15": {
+      "issue": "Dùng 'Kim Chương Bộc Đầu' không chuẩn.",
+      "suggestion": "\"Thuộc hạ tuân mệnh.\" Kim Chương Bổ Đầu cung kính đáp."
+    },
+    "22": {
+      "issue": "Lỗi chính tả tên riêng 'Sù Ly' và 'họ Sù', đúng ra là 'Tô Li' (苏离) và 'họ Tô'.",
+      "suggestion": "...vẫn tôn Tô Li làm cha. Lấy tổ trạch họ Tô làm nhà ngoại..."
+    },
+    "27": {
+      "issue": "Thiếu động từ và dịch sai '助纣为劣' (giúp Trụ làm ác / trợ Trụ vi ngược).",
+      "suggestion": "“Hừ, ác thiếu dám giữa đường làm nhục con nhà lành, chết cũng đáng! Lục Phiến Môn chẳng lẽ muốn trợ Trụ vi ngược sao?”"
+    },
+    "35": {
+      "issue": "Lỗi gõ phím/chính tả tên họ '阮' (Nguyễn) bị dịch thành 'Nguộn'.",
+      "suggestion": "...nhớ mang theo Bát Vị Linh Lung Cao, Nguyệt Hạ Thanh Hoa Tử của ‘Thao Thiết Lâu’ nhà Nguyễn..."
+    },
+    "37": {
+      "issue": "Lỗi tương tự về họ '阮' (Nguyễn).",
+      "suggestion": "“Thao Thiết Lâu” của Nguyễn gia Lang Gia có mặt ở các châu phủ..."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 1340,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 35,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Câu dịch \"vầng trăng tròn đầy, trong trẻo\" không mượt, cấu trúc lủng lẳng.",
+      "suggestion": "Sửa thành \"vầng trăng tròn, trong trẻo\" hoặc \"vầng trăng tròn sáng, trong trẻo\"."
+    },
+    "4": {
+      "issue": "Dùng đại từ \"ta\" không nhất quán trong \"ký ức sau này của Ngài ta không còn nắm được\".",
+      "suggestion": "Xóa \"ta\" để thành \"ký ức sau này của Ngài không còn nắm được\"."
+    },
+    "5": {
+      "issue": "Cụm \"cội nguồn mưu tính, là chỗ sinh cơ của chúng ta\" cú pháp cứng, không tự nhiên.",
+      "suggestion": "Sửa thành \"cội nguồn mưu tính, là nơi sinh cơ của chúng ta\"."
+    },
+    "6": {
+      "issue": "Câu \"phép...\" không có trong bản gốc, nhưng bản dịch có nhiều cụm từ lủng lẳng như \"điều này có thể rút củi dưới đáy nồi\" gây khó hiểu.",
+      "suggestion": "Giữ nguyên thành ngữ \"rút củi dưới đáy nồi\" và bỏ các phần thừa như \"phép\"."
+    },
+    "7": {
+      "issue": "Dùng \"phu quân\" thay vì \"phú quân\" (đúng chuẩn tiếng Việt).",
+      "suggestion": "Thay \"phu quân\" bằng \"phú quân\"."
+    },
+    "9": {
+      "issue": "Dịch \"đạo quả\" thành \"chín quả\" sai nghĩa; \"道果雏形\" nghĩa là \"đạo quả sơ khai\".",
+      "suggestion": "Sửa thành \"đạo quả sơ khai\" hoặc \"đạo quả chưa hoàn thiện\"."
+    },
+    "15": {
+      "issue": "Dùng từ \"cưỡi\" (động từ) thay vì danh từ \"của\" gây lỗi ngữ pháp.",
+      "suggestion": "Thay \"cưỡi\" bằng \"của\" (\"cho ngài của\" → \"cho ngài\")"
+    },
+    "23": {
+      "issue": "Cụm \"phiến bia đá cổ phác\" không chuẩn; từ \"phác\" không tồn tại trong tiếng Việt.",
+      "suggestion": "Sửa thành \"phiến bia đá cổ phong\"."
+    },
+    "24": {
+      "issue": "Tên \"Thất Sát Bi\" không khớp với nguyên gốc \"七杀碑\" (bệ).",
+      "suggestion": "Sửa thành \"Thất Sát Bệ\"."
+    },
+    "26": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "27": {
+      "issue": "Cụm \"đạo một liu ly\" (道一琉璃灯) dịch không rõ nghĩa, cấu trúc lủng lẳng.",
+      "suggestion": "Sửa thành \"đèn liễu ly đạo một\" hoặc \"đèn liễu ly của đạo\" tùy ngữ cảnh."
+    },
+    "31": {
+      "issue": "Dịch \"Ta ư?\" không tự nhiên; \"ư\" thường dùng trong câu hỏi nhẹ nhàng, không phù hợp với ngữ cảnh.",
+      "suggestion": "Sửa thành \"Ta à?\" hoặc \"Ta sao?\""
+    }
+  }
+}

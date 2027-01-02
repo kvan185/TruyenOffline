@@ -1,0 +1,49 @@
+{
+  "id": 1304,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "0": {
+      "issue": "【43】中文原句 “再联想到天帝炼制分身是鬼皇之躯，事情真垩相感觉呼之欲出。” 中的 “垩相” 为错字，应为 “相”。",
+      "suggestion": "改为 “事情真相感觉呼之欲出”。"
+    },
+    "1": {
+      "issue": "【44】中文原句多处出现 “垩压” 错别字，正确应为 “镇压”。",
+      "suggestion": "将所有 “垩压” 改为 “镇压”。"
+    },
+    "2": {
+      "issue": "【45】越南文译文 “Thân là đại thần” 使用了第一人称 “Thân”，但原文是第三人称叙述，导致代词跳格。",
+      "suggestion": "改为 “Tôi là đại thần” 或者直接省略主语，使其保持客观叙述。"
+    },
+    "3": {
+      "issue": "【48】越南文译文 “Ngươi?” 使用了第二人称代词，原文为直接称呼 “你”，但上下文中人物是 “流罗”，应使用其专有称呼或保持中性。",
+      "suggestion": "改为 “Ngài?” 或者直接保留原文的 “Bạn?” 以避免代词跳格。"
+    },
+    "4": {
+      "issue": "【52】越南文译文中 “đối với nàng Đế hậu” 与原文 “对娘娘” 不符，且 “Đế hậu” 与上下文人物身份不匹配。",
+      "suggestion": "改为 “đối với nàng Nữ Hoàng” 或者直接译为 “đối với nàng”."
+    },
+    "5": {
+      "issue": "【52】译文 “tảng đá bên kia” 与原文 “他山之石” 意义不符，出现了意义缺失。",
+      "suggestion": "改为 “có ích như tấm gương bên kia” 或者 “như một viên đá quý bên kia”."
+    },
+    "6": {
+      "issue": "【54】越南文译文 “thoát thân sao?” 结构不通顺，原文意为 “逃出生天”。",
+      "suggestion": "改为 “thoát khỏi phong ấn và sinh tồn?” 或者更自然的 “thoát khỏi ngục tù?”."
+    },
+    "7": {
+      "issue": "【56】译文 “nắm bắt mơ hồ hành tung của gia tộc mình” 与原文 “模糊把握到自家的行踪” 意义不符，出现了词义错误。",
+      "suggestion": "改为 “mờ nhạt nắm bắt được hành trình của bản thân”."
+    },
+    "8": {
+      "issue": "【59】译文 “hướng về vị trí xa giá Bắc Đẩu mà quay lại” 语序混乱，原文 “往著北斗车驾位置赶回”。",
+      "suggestion": "改为 “tới vị trí xe ngựa Bắc Đẩu và quay lại”."
+    },
+    "9": {
+      "issue": "【63】越南文译文末尾出现多余的左括号 “（”。",
+      "suggestion": "删除该括号，使句子完整。"
+    }
+  }
+}

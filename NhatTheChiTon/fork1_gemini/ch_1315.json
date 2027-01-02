@@ -1,0 +1,49 @@
+{
+  "id": 1315,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "0": {
+      "issue": "Dịch Hán Việt thô tiêu đề chương 'Đại đoán tiểu cầu chứng'",
+      "suggestion": "Đại gan giả thiết, cẩn thận cầu chứng"
+    },
+    "8": {
+      "issue": "Lỗi dịch 'huyết thị' (thịt máu) và 'rắn bọ' (rắn rết)",
+      "suggestion": "Phần huyết nhục của Thái Cổ Hoàng giả, chưa bao giờ tiêu diệt hoàn toàn sinh khí, đây là thứ mà kẻ tạo hóa trọn vẹn đều tránh như rắn rết."
+    },
+    "14": {
+      "issue": "Lỗi dịch tên thần binh 'Bản Vương Tuyệt Dao'",
+      "suggestion": "Bá Vương Tuyệt Đao"
+    },
+    "21": {
+      "issue": "Giữ nguyên hán việt 'Hạ Ngã Ảnh Chiếu'",
+      "suggestion": "tha ngã chiếu rỗi"
+    },
+    "25": {
+      "issue": "Dịch cứng 'Trú thật ẩn náu'",
+      "suggestion": "Ẩn giấu thật sâu"
+    },
+    "31": {
+      "issue": "Lỗi chính tả 'tủa quanh'",
+      "suggestion": "vây quanh"
+    },
+    "42": {
+      "issue": "Từ 'ngược dòng lan tỏa' chưa thoát ý của '反向延伸来气息' (hướng ngược lại kéo dài/lan truyền khí tức do nhân quả).",
+      "suggestion": "mượn nhân quả liên hệ để lan tỏa ngược lại khí tức"
+    },
+    "44": {
+      "issue": "Cụm 'Nơi ấy rốt cuộc đã bị' chưa sát nghĩa '它竟然被' (không ngờ nó lại bị).",
+      "suggestion": "Nó không ngờ lại bị dời ra khỏi trường hà thời gian"
+    },
+    "48": {
+      "issue": "Từ 'Cánh tay trắng lông xù' chưa mượt bằng 'Nắm đấm trắng phủ đầy lông'. CN dùng '拳头'.",
+      "suggestion": "Nắm đấm trắng phủ đầy lông đột ngột hiện ra"
+    },
+    "50": {
+      "issue": "Tương tự câu 48, 'Cánh tay' ở đây là '拳头' (nắm đấm).",
+      "suggestion": "bỗng nhiên từ ngoài vực rơi xuống một nắm đấm khác tỏa ánh vàng nhạt, to lớn y hệt, cũng làm sụp đổ hư không, cũng xé toạc vạn vật, cực kỳ tương đồng."
+    }
+  }
+}

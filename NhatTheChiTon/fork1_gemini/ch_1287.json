@@ -1,0 +1,61 @@
+{
+  "id": 1287,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "5": {
+      "issue": "Dịch chưa thoát nghĩa cụm '支脉偏房闹分家，落到了嫡系之外'",
+      "suggestion": "sau khi các chi mạch phân gia, tài sản rơi vào tay người ngoài dòng chính"
+    },
+    "20": {
+      "issue": "Câu văn tiếng Việt lủng củng, lặp từ 'gia chủ'",
+      "suggestion": "chính là đương kim gia chủ Lô Dương Tống thị"
+    },
+    "29": {
+      "issue": "Dùng từ 'tổ điền' không hợp ngữ cảnh tu tiên/võ hiệp rộng lớn bằng 'tổ sản' hoặc 'tổ nghiệp'",
+      "suggestion": "Nơi đó từng là tổ sản của tộc họ Tống ta ở Lô Dương, trăm dặm quanh co, khoáng vật linh thảo, đều thuộc về ta!"
+    },
+    "35": {
+      "issue": "Cụm 'tự phụ thân phận' dịch từ '自矜身份' nhưng cấu trúc câu hơi lủng củng",
+      "suggestion": "nhưng vẫn tự phụ thân phận, hiếm khi thèm nhìn thẳng vào các hảo thủ cường giả bình thường"
+    },
+    "38": {
+      "issue": "Lỗi đánh máy/dịch sai nghĩa từ '精益求精' thành 'tinh cầu'",
+      "suggestion": "nhưng những người biết tận dụng nó lại bắt đầu ngày càng tinh thông, thành tựu của một người có thể sánh bằng hai ba người trước kia"
+    },
+    "41": {
+      "issue": "Câu dịch \"số lượng thần linh cấp Pháp Thân trở lên như Tiên Công, Tiên Bá, Tinh Quan, Thiên Sư\" không phản ánh đúng nghĩa của cụm \"法身以上神灵的数量极其有限\".",
+      "suggestion": "Dịch lại: \"số lượng các vị thần ở cấp trên Pháp Thân (như Tiên Công, Tiên Bá, Tinh Quan, Thiên Sư) cực kỳ hạn chế\"."
+    },
+    "42": {
+      "issue": "Câu \"tự chứng minh truyền thuyết\" dịch không chuẩn; \"自证传说\" nghĩa là \"tự chứng thực truyền thuyết\".; Cụm \"不复所在州城皆可领牧守之职\" dịch thành \"không còn được nhận chức giám thị ở mọi tỉnh thành\" không đúng; nghĩa là \"không còn được nhận chức giám sát (牧守) ở mọi quận, thành\".",
+      "suggestion": "Dịch lại: \"không còn được nhận chức giám sát (牧守) ở mọi quận, thành\"."
+    },
+    "44": {
+      "issue": "Cụm \"各家偏房支脉闹分家\" dịch thành \"các chi phái, phòng nhánh của từng nhà gây chia rẽ\"; từ \"偏房\" không phải \"phòng nhánh\" mà là \"nhánh phụ\".",
+      "suggestion": "Dịch lại: \"các gia tộc, nhánh phụ gây chia rẽ\"."
+    },
+    "46": {
+      "issue": "Cụm \"狂刀苏孟\" dịch thành \"thiên tư và sự khổ luyện như cuồng đao Tô Mạnh\"; \"狂刀\" nghĩa là \"cuồng đao\" chứ không phải \"thiên tư\".",
+      "suggestion": "Thay \"thiên tư\" bằng \"cuồng đao\": \"nếu tôi có cuồng đao Tô Mạnh\"."
+    },
+    "49": {
+      "issue": "\"歌妓曲声一缓\" dịch thành \"Tiếng hát của ca kỹ\"; \"歌妓\" là \"ca khúc\" (hoặc \"ca khúc của nữ ca sĩ\"), không phải \"ca kỹ\".",
+      "suggestion": "Dịch lại: \"Tiếng hát của ca khúc\" hoặc \"Tiếng ca của ca khúc\"."
+    },
+    "50": {
+      "issue": "Nhiều cụm dịch không đúng nghĩa: \n- \"眼看他宴宾客，眼看他楼塌了\" dịch thành \"Nhìn hắn yến tiệc khách khứa, nhìn hắn lầu sụp đổ\"; \"khứa\" không cần. \n- \"这青苔碧瓦堆\" dịch thành \"Đống ngói xanh rêu này\"; \"碧瓦\" là \"ngói xanh\" chứ không phải \"ngói\". \n- \"乌衣巷不姓王\" dịch thành \"Hắc Y Hạng không họ Vương nữa\"; nghĩa đúng là \"phố áo đen không còn họ Vương\".\n- \"莫愁湖鬼夜哭\" dịch thành \"Mịch Hồ quỷ khóc đêm\"; \"莫愁湖\" là \"Hồ Mạc Thùu\", không phải \"Mịch Hồ\".\n- \"凤凰台栖枭鸟\" dịch thành \"Phượng Hoàng Đài chim cú đậu\"; \"枭鸟\" là \"cú\" (không cần \"chim\").",
+      "suggestion": "Chỉnh lại toàn bộ câu sao cho sát nghĩa: \n\"Nhìn hắn tổ tiệc khách, nhìn lầu của hắn sụp đổ! Đống ngói xanh rêu này, tôi từng ngủ trong cơn phong lưu, đã chứng kiến năm mươi năm thịnh suy. Phố áo đen không còn họ Vương, Hồ Mạc Thùu có quỷ khóc vào đêm, Đài Phượng Hoàng có cú đậu. Giấc mơ núi tàn thật nhất, cảnh xưa khó buông, không tin bản đồ đã đổi! Bịa một khúc ‘Ai Giang Nam’, cất tiếng buồn đến già…\""
+    },
+    "54": {
+      "issue": "Câu \"瘦死的骆驼比马大\" dịch thành \"lạc đà gầy vẫn hơn ngựa\"; nghĩa đúng là \"lạc đà gầy chết còn to hơn ngựa\".",
+      "suggestion": "Thay \"lạc đà gầy vẫn hơn ngựa\" bằng \"lạc đà gầy chết còn to hơn ngựa\"."
+    },
+    "57": {
+      "issue": "Cụm \"君不见周郡王氏\" dịch thành \"quân bất kiến họ Vương ở Chu Quận\"; \"君不见\" nghĩa là \"bạn không thấy\" chứ không phải \"quân không thấy\".\n- \"总山长\" dịch thành \"Tổng Sơn Trưởng\"; nghĩa đúng là \"Tổng Đốc Sách\" (người đứng đầu thư viện).\n- \"专攻文武举之路\" dịch thành \"chuyên công đường Văn Vũ Cử\"; nên dịch là \"đặc biệt tập trung vào con đường thi Văn và Vũ\".",
+      "suggestion": "Dịch lại: \"Bạn không thấy họ Vương của Quận Châu hiện đang toàn lực phát triển ngành thư viện, với Vương Tải làm Tổng Đốc Sách, đặc biệt tập trung vào con đường thi Văn và Vũ, lại còn có vị thế rực rỡ?\""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1344,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "22": {
+      "issue": "Thiếu động từ 'tiêu diệt' hoặc 'vong mạng' ở vế sau, 'chưa từng tiêu diệt' nghe ngược nghĩa.",
+      "suggestion": "trong hầu hết những khả năng mà Mạnh Kỳ chưa từng vẫn lạc, đều là khung cảnh y hệt."
+    },
+    "34": {
+      "issue": "Tuyệt Đao bị dịch thành 'kiếm tuyệt'.",
+      "suggestion": "nắm lấy Tuyệt Đao, hô vang một tiếng..."
+    },
+    "35": {
+      "issue": "Cụm '让阻拦祂干扰孟奇' dịch sót và lủng củng ở cuối câu.",
+      "suggestion": "chém về phía Vô Sinh Lão Mẫu, ngăn cản ả ta quấy nhiễu Mạnh Kỳ."
+    },
+    "63": {
+      "issue": "Dịch sai tên bảo vật '冥海剑' (Minh Hải Kiếm) thành 'Kiếm Hắc Hải', và dịch '素色云界旗' (Tố Sắc Vân Giới Kỳ) thành 'cờ Mây Giới màu nhạt' (gây lủng củng và mất danh xưng pháp bảo).",
+      "suggestion": "Minh Hải Kiếm... Tố Sắc Vân Giới Kỳ"
+    },
+    "74": {
+      "issue": "Lỗi chính tả tên nhân vật 'Di Lệ' và thành ngữ 'bao vây Ngụy cứu Chiếu' (Chiếu là tên riêng hoặc dịch sai chữ Hán 赵 - Triệu).",
+      "suggestion": "Lúc này Di Lặc gặp khó, chính là chỗ A Di Đà Phật không thể không cứu, vây Ngụy cứu Triệu!"
+    }
+  }
+}

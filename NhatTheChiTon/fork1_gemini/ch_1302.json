@@ -1,0 +1,41 @@
+{
+  "id": 1302,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi lầm đại từ nhân xưng và dịch thô (\"ngươi không tiến mà lùi, mà đón cờ biểu nhạt trắng\"). Trong ngữ cảnh này Mạnh Kỳ đang đối đầu địch thủ, không dùng từ \"ngươi\" ở ngôi thứ hai như vậy, và vế sau bị lậm cấu trúc Hán.",
+      "suggestion": "bản thân không tiến mà lùi, nghênh đón cờ phướn nhạt trắng tiến lên một bước."
+    },
+    "28": {
+      "issue": "Dùng sai từ \"Huyễn Hư Đại Đạo\" thay cho \"Hư Huyễn Đại Đạo\" (虚幻大道).",
+      "suggestion": "Vô Cực Hỗn Độn ngưng tụ thành Hư Huyễn Đại Đạo lại cường hoành đến thế…"
+    },
+    "29": {
+      "issue": "Dùng sai từ \"Huyễn Hư Đại Đạo\" (tương tự câu 28) và tên nhân vật bị đánh máy nhầm thành \"Lưu Lo\".",
+      "suggestion": "hư huyễn đại đạo... không phải do kiến thức của Lưu La nông cạn!"
+    },
+    "30": {
+      "issue": "Dùng sai từ \"Huyễn Hư\" thay vì \"Hư Huyễn\" (Hư huyễn quả thực / Hư huyễn đạo quả).",
+      "suggestion": "đạo Vô Cực Hỗn Độn đã thành quả thực hư huyễn... đạo Vô Cực Hỗn Độn gần như ngưng tụ thành Hư Huyễn Đạo Quả."
+    },
+    "42": {
+      "issue": "Câu dịch bị sai nát nghĩa và lỗi chính tả trầm trọng: 'hậu thổ nàng công bất ngờ nguyện đại' (lỗi convert nát bét), 'thân thể làm ủng' (sai nghĩa của 鼎 - đỉnh/vạc), 'các giới Cửu Hầm' (phải là Cửu U).",
+      "suggestion": "Trong thời khắc quyết định, Hậu Thổ Nương Nương lại phát đại nguyện, muốn dùng quả đạo ảo của mình làm chất liệu, thân thể làm vạc, Lô Phong Hắc Ngục và các cõi Cửu U làm lửa..."
+    },
+    "43": {
+      "issue": "Dịch chữ '竟' thành 'kỳ (ngạc nhiên)' và giải thích trong ngoặc là lỗi lọt tiếng Trung/chú thích thô thiển.",
+      "suggestion": "Cửu Thiên Huyền Nữ khi kể chuyện về Hậu Thổ, đã dùng rất nhiều chữ “cạnh”, đủ thấy nàng hôm nay vẫn còn chút không dám tin."
+    },
+    "45": {
+      "issue": "Lỗi chính tả 'phàm diệt'.",
+      "suggestion": "...đã là trận chiến diệt vong Linh Sơn."
+    },
+    "53": {
+      "issue": "Cụm 'phi mị tiến lên' lậm cấu trúc Hán Việt cứng nhắc, không thuần việt.",
+      "suggestion": "Đao giả, cương mãnh cấp tiến, càn quét tiến lên!"
+    }
+  }
+}

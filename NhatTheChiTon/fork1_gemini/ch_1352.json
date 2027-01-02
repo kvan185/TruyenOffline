@@ -1,0 +1,177 @@
+{
+  "id": 1352,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 42,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề VI “Tuế Nguyệt Thành Hạch” sai chính tả – “Hạch” không phải từ phù hợp trong ngữ cảnh.",
+      "suggestion": "Sửa thành “Tuế Nguyệt Thành Hách” hoặc “Tuế Nguyệt Thành Hắc” tùy ý nghĩa mong muốn."
+    },
+    "1": {
+      "issue": "Câu “hắc bạch đoàn tụ” dùng từ không chuẩn, “đoàn tụ” thường chỉ người, không phù hợp với màu sắc.; Cụm “cầu bất đắc” không đúng nghĩa, gây lộn xộn ngữ nghĩa.",
+      "suggestion": "Dùng “cầu bất đạt” hoặc “cầu không thành”."
+    },
+    "3": {
+      "issue": "“hai tay chắp mười ngón” lặp “ngón” không cần thiết, gây cứng cáp.",
+      "suggestion": "Viết “hai tay chắp ngón”."
+    },
+    "5": {
+      "issue": "“ánh mắt chú ý của Mạnh Kỳ” dịch không chính xác, “ánh mắt chú ý” lủng lẳng.",
+      "suggestion": "Sửa thành “ánh mắt của Mạnh Kỳ”."
+    },
+    "6": {
+      "issue": "“đại nguyện” trong tiếng Việt thường dùng “nguyện” hoặc “đại nguyện” nhưng câu “lập đại nguyện” hơi cứng.",
+      "suggestion": "Có thể viết “lập nguyện lớn”."
+    },
+    "7": {
+      "issue": "“điều này” trong “điều này” dịch thành “chuyện này” không nhất quán với ngữ cảnh; câu dài, cấu trúc lủng lẳng, thiếu dấu câu.",
+      "suggestion": "Tách câu, thêm dấu chấm: “Theo chỉ thị của A Di Đà Phật, chuyến này mang đến nhân quả xá lợi do Nhiên Đăng trảm ra, giúp Nguyên Thủy Thiên Tôn Mạnh Kỳ hoàn thành Chư Quả Chi Nhân. Đoạn tuyệt thù oán trở ngại đạo, xem như đã đạt mục đích; có thể cáo từ. Còn việc trợ giúp bản thân lên bỉ ngạn, hiện vẫn quá sớm, cần chờ tình thế phát triển và cơ duyên đến.”"
+    },
+    "9": {
+      "issue": "“người ngươi hỗn loạn bao nhiêu” dịch không mượt, “người ngươi” lặp “ngươi”.",
+      "suggestion": "Sửa thành “Dù trong đầu ngươi hỗn loạn bao nhiêu”."
+    },
+    "10": {
+      "issue": "“Đạo nhất lưu ly đăng thành hình” cấu trúc không tự nhiên.",
+      "suggestion": "Viết “Ngài khắc một đèn lưu ly thành hình”."
+    },
+    "12": {
+      "issue": "“cảm giác bị khiên phách điểm hóa” dịch sai, “khiên phách” không phải từ trong tiếng Việt.",
+      "suggestion": "Thay bằng “cảm giác như bị một cú đấm mạnh làm tỉnh giấc”."
+    },
+    "13": {
+      "issue": "Câu “khi đột phá e rằng mười chết không sống” không rõ nghĩa, cấu trúc lủng lẳng.",
+      "suggestion": "Sửa thành “khi đột phá, e rằng sẽ chết chóc không còn sống”."
+    },
+    "14": {
+      "issue": "“không quên sơ tâm” dùng từ không chuẩn; “sơ tâm” thường là “đầu lòng”.",
+      "suggestion": "Viết “không quên nguyên tắc ban đầu”."
+    },
+    "15": {
+      "issue": "“Đa tạ Thiên Tôn chỉ điểm.” thiếu dấu câu cuối câu.",
+      "suggestion": "Thêm dấu chấm: “Đa tạ Thiên Tôn chỉ điểm.”"
+    },
+    "16": {
+      "issue": "“mở miệng chỉ điểm” cách diễn đạt không tự nhiên.",
+      "suggestion": "Viết “mở lời chỉ điểm”."
+    },
+    "18": {
+      "issue": "“Ý niệm sâu xa, nhưng trong Ngọc Thanh Điện không còn lời sau” câu không mạch lạc.",
+      "suggestion": "Sửa thành “Ý niệm sâu xa, nhưng trong Ngọc Thanh Điện không còn lời nói nào nữa”."
+    },
+    "19": {
+      "issue": "“Ngũ Kỷ Hạnh Hoàng Kỳ” dịch sai, từ “戊己杏黄旗” nên giữ nguyên “Cờ Hắc Hương”.",
+      "suggestion": "Sửa thành “cờ Hắc Hương”."
+    },
+    "20": {
+      "issue": "“vẫn giữ nguyên hình dạng Huyết Ma” diễn đạt lủng lẳng.",
+      "suggestion": "Viết “vẫn duy trì hình dạng Huyết Ma”."
+    },
+    "21": {
+      "issue": "“công chảy thời gian vô hình vô ảnh, không rõ nguồn cội” câu dài, lặp “vô”.",
+      "suggestion": "Rút gọn: “dòng sông thời gian vô hình, không rõ nguồn cội”."
+    },
+    "22": {
+      "issue": "“phiến Vạn Giới Thông Thức Phù” dịch không nhất quán với “符”.",
+      "suggestion": "Dùng “tấm Vạn Giới Thông Thức Phù”."
+    },
+    "23": {
+      "issue": "“vân sàng” không phải từ thông dụng, nên dùng “đám mây”.",
+      "suggestion": "Sửa thành “ngồi trên đám mây”."
+    },
+    "24": {
+      "issue": "“lão lóe lên một tia dị quang” cấu trúc không tự nhiên.",
+      "suggestion": "Viết “lão bừng lên một tia sáng dị quang”."
+    },
+    "25": {
+      "issue": "“đưa tay vào trong ngực” dịch sai, “ngực” không phải vị trí trong câu gốc.",
+      "suggestion": "Sửa thành “đưa tay vào trong áo”."
+    },
+    "26": {
+      "issue": "“trong lòng tay của chủ môn” lặp “lòng”.",
+      "suggestion": "Viết “trong lòng tay của chủ môn”."
+    },
+    "27": {
+      "issue": "“Vạn Giới Thông Thức Phù lại dùng được rồi?” câu hỏi lặp lại không cần thiết.",
+      "suggestion": "Giữ một câu: “Vạn Giới Thông Thức Phù lại dùng được!”"
+    },
+    "28": {
+      "issue": "“đã cách nhau một trăm sáu mươi tám năm” sai số, nguyên bản là “cách một trăm sáu mươi tám năm”.",
+      "suggestion": "Sửa thành “cách một trăm sáu mươi tám năm”."
+    },
+    "30": {
+      "issue": "“có phải không kết nối được với Vạn Giới Thông Thức Cầu không?” dịch sai “Cầu”.",
+      "suggestion": "Sửa thành “có phải không kết nối được với Vạn Giới Thông Thức?”."
+    },
+    "31": {
+      "issue": "“Hẹn gặp nhau sau năm mới của chúng ta thì tính sao?” câu không tự nhiên.",
+      "suggestion": "Viết “Hẹn gặp nhau sau Tết, thì sao?”."
+    },
+    "32": {
+      "issue": "“Bình Tân” không phải địa danh trong ngữ cảnh; nguyên bản “平津” nên giữ “Bình Tân” nếu dịch, nhưng cần thống nhất.",
+      "suggestion": "Giữ “Bình Tân” hoặc chuyển thành “Bình Tân (平津)”."
+    },
+    "33": {
+      "issue": "“Hải Ngoại Tiên Giới” dịch không chuẩn, nên giữ “Hải Ngoại Tiên Giới”.",
+      "suggestion": "Không thay đổi."
+    },
+    "35": {
+      "issue": "“cách một trăm sáu mươi năm” sai số, phải là “cách một trăm sáu mươi tám năm”.",
+      "suggestion": "Sửa thành “cách một trăm sáu mươi tám năm”."
+    },
+    "36": {
+      "issue": "“tầm mắt lão giả bỗng mờ đi” dùng “tầm mắt” không chuẩn.",
+      "suggestion": "Viết “tầm nhìn của lão giả bỗng mờ”."
+    },
+    "37": {
+      "issue": "Câu dài, cấu trúc lủng lẳng, “tiếng người” dịch thành “tiếng người” không cần.",
+      "suggestion": "Rút gọn: “Một trăm sáu mươi tám năm trước, lão tìm được người bạn đời, nhưng Vạn Giới Thông Thức Phù đột ngột mất tác dụng, hai bên không còn liên lạc. Gia tộc lo sợ La Giáo, di cư sang Hải Ngoại Tiên Giới. Lão để lại thư tín, nhưng chúng như chìm vào biển, không có hồi đáp, từ đó âm mưu đứt đoạn.”"
+    },
+    "38": {
+      "issue": "“bóng dáng gầy guộc ấy lặn lội đến Giang Đông” “lặn lội” không phù hợp.",
+      "suggestion": "Sửa thành “bóng dáng gầy guộc ấy đã lên Giang Đông”."
+    },
+    "39": {
+      "issue": "Tên “颖稚” dịch thành “Dĩnh Trí” không đúng; nên giữ “Dĩnh Trí”.",
+      "suggestion": "Không thay đổi."
+    },
+    "43": {
+      "issue": "“đồ tằng” không phải là cách dịch chuẩn cho “徒孙”。",
+      "suggestion": "Dùng “đồ tông” hoặc “đồ tông con” để chỉ cháu của đệ tử."
+    },
+    "49": {
+      "issue": "Câu dịch “đã khất nhiên trường thị” không có nghĩa, có từ tiếng Anh “spam” lẫn vào, và cấu trúc câu cứng, lủng lẳng.",
+      "suggestion": "Sửa thành: “đã đột nhiên biến mất” hoặc “đã biến mất một cách bất ngờ”. Thay “spam bài” bằng “đăng bài liên tục”."
+    },
+    "50": {
+      "issue": "“phong thái nhất” là cách dịch lủng lẳng, không truyền đạt ý “意气风发”。",
+      "suggestion": "Dùng “trong thời kỳ hăng say, tràn đầy nhiệt huyết” hoặc “trong thời kỳ hùng hồn nhất”."
+    },
+    "51": {
+      "issue": "“năm tháng thành hẻm” không đúng nghĩa, “成壑” nghĩa là “trở thành hố sâu, sâu thẳm”.",
+      "suggestion": "Dịch là “thời gian vô tình, năm tháng trở thành hố sâu” hoặc “thời gian vô tình, năm tháng sâu thẳm”."
+    },
+    "57": {
+      "issue": "Câu “Còn ai không?” dịch không đúng nguyên văn “还有人没？” (có còn ai không còn?).",
+      "suggestion": "Dịch là “Còn ai không còn?” hoặc “Còn ai chưa?” tùy ngữ cảnh."
+    },
+    "59": {
+      "issue": "“Tịnh Thổ Phật Quốc” sai dịch, đúng là “Tịnh Độ Phật Quốc”。; Cụm “cuối cùng cũng chờ được Vạn Giới Thông Thức Phù dùng lại” lủng lẳng, không truyền đạt ý “cuối cùng cũng được dùng lại”.",
+      "suggestion": "Dịch là “cuối cùng cũng có thể dùng lại Vạn Giới Thông Thức Phù”."
+    },
+    "62": {
+      "issue": "“kiết già” là lỗi chính tả, đúng là “kiệt già”.",
+      "suggestion": "Sửa thành “kiệt già”."
+    },
+    "64": {
+      "issue": "“đại hơn nhiều so với Phật quốc hiện tại của Huyền Bi” câu dịch lủng lẳng, nên dùng “rộng hơn rất nhiều”.",
+      "suggestion": "Sửa thành “rộng hơn rất nhiều so với Phật quốc hiện tại của Huyền Bi”."
+    },
+    "65": {
+      "issue": "“Tịnh Xá còn sót lại” không phản ánh đúng “残留的净土”。",
+      "suggestion": "Dùng “đất trời còn lại của Địa Tạng Bồ Tát” hoặc “địa ngục còn lại của Địa Tạng Bồ Tát”."
+    }
+  }
+}
