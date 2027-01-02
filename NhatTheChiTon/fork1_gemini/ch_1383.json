@@ -1,0 +1,29 @@
+{
+  "id": 1383,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 3,
+  "flagged_count": 5,
+  "flagged": {
+    "6": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "9": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "20": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Lỗi dịch nghĩa từ '琉璃' (Lưu Ly). Trong ngữ cảnh tiên hiệp, '琉璃' thường chỉ 'Lưu Ly' (một loại ngọc/quang minh vật chất), không phải 'Lưu Ly' (rượu vang đỏ - từ Hán Việt dùng cho rượu). Dịch thành 'lưu ly' gây hiểu nhầm về chất liệu.",
+      "suggestion": "phía Tây quang minh lưu ly bốc lên"
+    },
+    "42": {
+      "issue": "Lỗi đại từ 'Chúng'. CN dùng '祂们' (Hắn/Họ - dùng cho thần phật/tiên nhân), VI dùng 'Chúng' (thường dùng cho động vật hoặc người không kính trọng). Trong bối cảnh nói về các vị Thiên Tôn/Phật, cần dùng đại từ kính trọng hoặc ngôi thứ ba phù hợp.",
+      "suggestion": "Hắn/Họ không phải là không nhìn ra..."
+    }
+  }
+}

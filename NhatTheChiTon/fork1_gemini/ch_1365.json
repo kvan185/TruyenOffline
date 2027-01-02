@@ -1,0 +1,25 @@
+{
+  "id": 1365,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi chính tả: 'thần tình' là từ không có trong tiếng Việt, đúng phải là 'thần thái' hoặc 'biểu cảm'.",
+      "suggestion": "Chúng không dám suy nghĩ nhiều, thần thái phức tạp mà hành lễ:"
+    },
+    "19": {
+      "issue": "Sai nghĩa nghiêm trọng: '金皇' (Kim Hoàng - tên riêng/quy cách xưng hô của nhân vật) bị dịch thành 'hoàng kim' (vật liệu vàng). 'Kẻ hèn hạ, tầm thường' (小家子气) bị dịch thành 'hèn hạ, tầm thường hẳn lắm' nghe rất thô và sai ngữ cảnh văn phong tiên hiệp, nên dùng 'tầm thường' hoặc 'hẹp hòi'.",
+      "suggestion": "So với ngài, Kim Hoàng chi phối bố cục đến mức khiến người tuyệt vọng, cảm thấy lạnh đến tủy xương, thì hắn lại tỏ ra tầm thường hơn nhiều."
+    },
+    "36": {
+      "issue": "Lỗi cấu trúc câu và sai đại từ: 'đủ để dùng từ... để mô tả' rất lủng củng. 'Ta' (吾) trong lời thoại của Thiên Đế nên giữ nguyên hoặc dùng 'ta' cho đúng ngôi thứ nhất, bản dịch dùng 'ta' là đúng nhưng câu trước đó 'vị ấy' (指代 Thiên Đế) trong lời kể chuyện lại bị lẫn lộn với 'ngươi' (孟奇) ở câu sau, tuy nhiên lỗi chính là cụm 'đủ để dùng từ...'.",
+      "suggestion": "Thanh âm của Thiên Đế vô cùng hùng vĩ, vị ấy bình tĩnh nói: “Thời thế khác xưa, không có Đạo Quả làm mồi nhử, các bậc cổ xưa sao có thể lại đồng lòng ra tay, còn những tình huống khác, ta có gì phải sợ?”"
+    },
+    "41": {
+      "issue": "Sai nghĩa: '苍凉' (thương cảm/cô độc/cổ kính) bị dịch thành 'thương cảm' (compassion/sympathy) là không chính xác trong ngữ cảnh một vị thần tiên đang mỉa mai số phận. '苍凉' mang sắc thái bi tráng, cô độc, hoặc sự tàn lụi của thời gian, không phải sự thương hại.",
+      "suggestion": "vài phần giễu cợt, vài phần bi thương (hoặc: vài phần cô độc)"
+    }
+  }
+}

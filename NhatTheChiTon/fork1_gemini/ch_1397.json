@@ -1,0 +1,93 @@
+{
+  "id": 1397,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 1,
+  "flagged_count": 21,
+  "flagged": {
+    "0": {
+      "issue": "VI: “Thiên Địa Bùng” không phản ánh đúng nghĩa của 原文 “天地崩” (địa thiên sụp đổ).",
+      "suggestion": "Chương 48: Thiên Địa Sụp"
+    },
+    "1": {
+      "issue": "Dính từ convert: 'đem'; VI: “không không mông mông” là cụm từ lặp thừa, không có nghĩa; “côn trùng ngưng trong hổ phách” nên là “côn trùng ngưng trong hổ phách”.",
+      "suggestion": "…quét vào trạng thái vô hình, như côn trùng ngưng trong hổ phách, giữ nguyên tư thái ban đầu."
+    },
+    "2": {
+      "issue": "VI: “thứ hai bái” vị trí sai; “bái xuống” không hợp ngữ pháp.",
+      "suggestion": "Vô Sinh Lão Mẫu “bái thứ hai” không thể thực hiện được."
+    },
+    "3": {
+      "issue": "VI: Nhiều cụm từ dịch không chuẩn: “Thuyền Nhật Tịch” (原文 “末日之舟”) nên là “Thuyền Tận Nhật”; “đông hành” (原文 “簇拥”) nên là “được bao bọc”; “vô lượng lôi đình” (原文 “无量雷霆”) nên là “vô lượng sấm sét”.",
+      "suggestion": "Trong hư vô hắc ám, Thuyền Tận Nhật đã hợp nhất các đảo hải ngoại và dòng máu đỏ, dưới sự bao bọc của vô lượng sấm sét và hoa kim tím, xông qua các lớp hủy diệt..."
+    },
+    "4": {
+      "issue": "VI: “Hắn chết chóc nhìn chằm chằm Mạnh Kỳ” cụm “chết chóc” không hợp nghĩa; “bất cam, bất nguyện” lặp ý.",
+      "suggestion": "Hắn chết chóc nhìn chằm chằm Mạnh Kỳ, ánh mắt đầy nỗi đau bất cam, bất nguyện."
+    },
+    "6": {
+      "issue": "VI: “đánh tan ta, chịu Nguyên Thủy liên tiếp hạ ba trọng phong ấn” câu cú lủng củng, không truyền đạt nghĩa gốc; “e rằng một kiếp chỉ có thể xuất thủ một lần” “kiếp” không phù hợp.",
+      "suggestion": "Lần trước, Phật Tổ xuất tay, đánh bại ta, bị Nguyên Thủy Thiên Tôn phong ấn ba lần, khiến ta nhận ra: Phật Tổ dựa vào Kiến Mộc quả thực và pháp môn khai không để trở thành đạo quả bị hạn chế, không phải không có khả năng xuất tay, chỉ vì bị ràng buộc nặng nề, có lẽ chỉ có thể xuất tay một lần."
+    },
+    "7": {
+      "issue": "VI: “bao tang họa tâm” và “áp hòm đáy” là các cụm từ không tồn tại trong tiếng Việt; “tiêu hao hậu thủ của Tam Thanh” không rõ nghĩa.",
+      "suggestion": "Biết được điều này, ta làm sao không đề phòng khi thời khắc quyết định của Mạt Kiếp lại gặp lại sự trấn áp của Phật Tổ? Vì vậy, ta phớt lờ âm mưu của Vô Sinh Lão Mẫu, và giả vờ không đoán được những thủ đoạn tiềm ẩn của hắn, chỉ chờ hắn xuất hiện để lôi kéo lần xuất tay duy nhất của Phật Tổ, tiêu hao sức mạnh dự trữ của Tam Thanh."
+    },
+    "11": {
+      "issue": "VI: “vô thanh xé cổ” không đúng nghĩa; “tay phải nắm lấy tuyệt đao chi bính” cấu trúc lủng củng; “thanh đao bá đạo đến từ Ma Phật, thành từ Ma Phật này” lặp và không mạch lạc.",
+      "suggestion": "Đối mặt với tiếng gầm không lời của Ma Phật, Mạnh Kỳ đứng trên đầu thuyền, tay phải nắm chặt tay cầm của tuyệt đao, vừa cảm nhận vừa kiên định, rút ra một thanh đao bá đạo, nguồn gốc từ Ma Phật."
+    },
+    "19": {
+      "issue": "VI: “Oanh long!” không phản ánh âm thanh “轰隆” (tiếng gầm vang).",
+      "suggestion": "Hồng long!"
+    },
+    "23": {
+      "issue": "VI: Câu “điều Đạo quả cháy rụi, tự mình thiêu đốt thân thể, giam cầm và phong thánh cùng thế giới Tây Du” không rõ nghĩa và lủng củng; “lưỡi dao thời gian” nên là “lưỡi dao thời gian”.",
+      "suggestion": "Khi Thiên Đế chứng kiến Đạo quả bốc cháy, tự mình thiêu đốt thân thể, giam cầm và phong thánh cùng thế giới Tây Du, hắn mỉm cười nhẹ, rồi hình hài cuối cùng tan rã, lưỡi dao thời gian biến thành những tia lấp lánh, bay tứ phía, rải rác như tan vỡ, chỉ để lại những cành cây khô héo, cháy đen."
+    },
+    "38": {
+      "issue": "VI: “khí tức” sai từ; “treo minh nguyệt giao khiết” không có nghĩa; “ngón tay trắng nõn dài” lộn từ.",
+      "suggestion": "Kim Hoàng trốn ra, khí hơi suy yếu nhiều, rõ ràng chịu thương tích nặng, nhưng hắn không ẩn nấp, lại xuất hiện ở không trung, treo trăng sáng trong dị tượng Bỉ Ngạn; khi Cố Tiểu Tang vừa chứng ra dị tượng “Đắc Kiến Nguyên Thủy”, hắn đưa ra một ngón tay trắng dài, chỉ vào mày tâm của cô."
+    },
+    "46": {
+      "issue": "Câu tiếng Việt \"điểm ra một ngón tay\" không tự nhiên, dịch không đúng nghĩa của \"点出了一指\".",
+      "suggestion": "Dùng \"giơ một ngón tay\" hoặc \"đánh dấu một ngón tay\" cho phù hợp."
+    },
+    "48": {
+      "issue": "Cụm \"hai ngón tay cùng một vẻ thanh tú\" dịch sai, gây lủng lẳng và không truyền đạt nghĩa \"两根同样纤美的手指\".",
+      "suggestion": "Dịch là \"hai ngón tay mảnh mai, tinh tế\"."
+    },
+    "52": {
+      "issue": "Dịch \"Oanh long!\" cho \"轰隆！\" là lỗi dịch; \"轰隆\" là tiếng ồn vang, tiếng nổ.",
+      "suggestion": "Dùng \"Rầm rầm!\" hoặc \"Ồn ào!\"."
+    },
+    "53": {
+      "issue": "Câu \"phóng quốc Phật trên mặt đất trong lãnh thổ Đại Chu bay ra\" lủng lẳng, không rõ nghĩa và cấu trúc không mượt.",
+      "suggestion": "Dịch lại: \"Cố Tiểu Tang dùng bản năng chỉ một ngón tay, đưa quốc Phật trên mặt đất của Đại Chu bay ra, hướng về con thuyền tận thế.\""
+    },
+    "54": {
+      "issue": "Cụm \"kỷ nguyên trị thế của Hoàng Lão Quân\" dịch không đúng nghĩa của \"黄老君治世纪元\"; \"黄老君\" là Hoàng Lão Quân, nhưng \"治世\" nghĩa là \"cầm quyền\" nên nên dịch \"kỷ nguyên Hoàng Lão Quân trị thế\".; Cụm \"thành tựu cổ lão giả\" dịch không mượt; \"成就了古老者\" nên là \"đạt được vị \"Cổ Lão\"\".",
+      "suggestion": "Dùng \"đạt được vị Cổ Lão\"."
+    },
+    "56": {
+      "issue": "Câu \"Kim Hoàng cứ thế diệt vong rồi sao?\" dịch không khớp với \"金皇就这样陨落了？\"; \"陨落\" nghĩa là \"rơi xuống, sụp đổ\" chứ không phải \"diệt vong\".",
+      "suggestion": "Dịch là \"Kim Hoàng đã sụp đổ như vậy sao?\""
+    },
+    "57": {
+      "issue": "Câu \"Cứ thế đơn giản chết dưới tay mình sao?\" dịch không chính xác; \"就这样简简单单死在自己手上了？」 nghĩa là \"đơn giản chết vì chính mình\".",
+      "suggestion": "Dịch là \"Vậy là đơn giản chết vì chính mình sao?\""
+    },
+    "58": {
+      "issue": "Cụm \"ánh mắt bất giác trở nên đông cứng\" dịch không tự nhiên; \"视线不由自主变得凝固\" nên là \" ánh mắt không kiểm soát được bỗng trở nên cứng đờ\".",
+      "suggestion": "Dùng \"ánh mắt không kiểm soát được bỗng trở nên cứng đờ\"."
+    },
+    "63": {
+      "issue": "Câu \"Lục Hồn Phán của Ngài, bề ngoài hướng về Tương Công, thực chất nhắm vào A Di Đà Phật và Đạo Đức Thiên Tôn, liệu Ngài cũng đã dự liệu được sự ra tay của Phật Tổ?\" có lỗi dịch \"相公\" thành \"Tương Công\" (có nghĩa là \"công tử\"), không phù hợp ngữ cảnh; ở đây \"相公\" là một danh xưng lịch sử, nên nên giữ nguyên hoặc dịch là \"công tử\".",
+      "suggestion": "Dịch lại: \"Lục Hồn Phán của Ngài, bề ngoài hướng về công tử, thực chất nhắm vào A Di Đà Phật và Đạo Đức Thiên Tôn, liệu Ngài cũng đã dự đoán được sự ra tay của Phật Tổ?\""
+    },
+    "64": {
+      "issue": "Câu \"Chuyện này...\" dịch quá ngắn gọn, không phản ánh được cảm xúc của \"这……\" trong ngữ cảnh.",
+      "suggestion": "Có thể dịch là \"Thì...\" hoặc \"Thế thì...\" để giữ lại cảm giác ngập ngừng."
+    }
+  }
+}

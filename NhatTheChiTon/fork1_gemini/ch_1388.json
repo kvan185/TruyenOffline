@@ -1,0 +1,25 @@
+{
+  "id": 1388,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "40": {
+      "issue": "Lỗi dịch nghĩa nghiêm trọng: '回溯时光' (truy tố thời quang) bị dịch thành 'truy tố' (tố cáo/pháp lý), đúng phải là 'truy hồi' hoặc 'truy ngược'. Cụm 'nhấc tay là xong' hơi lóng, nên dùng 'chẳng qua là chuyện nhỏ' hoặc 'chẳng qua là nhấc tay là xong' (giữ nguyên cũng được nhưng 'truy tố' là lỗi chết người).",
+      "suggestion": "Thành tựu bỉ ngạn, truy hồi thời quang, chuyện này chẳng qua là nhấc tay là xong..."
+    },
+    "42": {
+      "issue": "Lỗi dịch nghĩa: '蒙着皎洁清辉' (mang theo ánh sáng trong trẻo, thanh khiết) bị dịch thành 'phủ lên ánh trăng thanh khiết'. '清辉' là ánh sáng chung (có thể là ngọc, trăng, v.v.), không nhất thiết là 'ánh trăng' (moonlight), tuy ngữ cảnh là Nguyệt Quang Bảo Hạp nhưng 'quang huy' là từ chung. Tuy nhiên, lỗi lớn hơn là '玄奥文字' (chữ huyền ảo) dịch thành 'chữ huyền ảo' là ổn, nhưng '蒙着' (che phủ/mang theo) dịch thành 'phủ lên' hơi cứng. Điểm chính: '皎洁' thường dùng cho trăng, nhưng ở đây là ánh sáng của hộp ngọc. Nên sửa cho sát nghĩa hơn.",
+      "suggestion": "...là một chiếc hộp ngọc hình dài, toả ra ánh sáng trong trẻo, thanh khiết, mang theo cảm giác thời gian ngưng đọng, trên đó khắc bốn chữ huyền ảo:"
+    },
+    "44": {
+      "issue": "Lỗi cấu trúc câu Hán: 'đại ca ý hạ thế nào?' là câu chữ Hán-Việt thô, không tự nhiên trong văn xuôi hiện đại. '意下如何' nên dịch là 'đại ca nghĩ sao?' hoặc 'đại ca thấy thế nào?'",
+      "suggestion": "“Vật này có thể đảo ngược thời gian, quay về quá khứ, đại ca nghĩ sao?” Mạnh Kỳ nhìn sâu vào Cao Lãm."
+    },
+    "46": {
+      "issue": "Lỗi chính tả/tên riêng: '晏然大嫂' (Yến Nhiên đại tẩu) - Trong từ điển khóa không có 'Yến Nhiên', nhưng '晏然' (Yến Nhiên) là tên. Tuy nhiên, '大嫂' (đại tẩu) là cách gọi vợ của anh/chị. Dịch 'Yến Nhiên đại tẩu' là chấp nhận được. Lỗi chính là '无聊想着' (nhàm chán nghĩ) - '无聊' ở đây mang nghĩa 'chán chường' hoặc 'không có việc gì làm', nhưng trong ngữ cảnh chờ đợi, 'nhàm chán' hơi lệch, nên dùng 'lặng lẽ nghĩ' hoặc 'trong lòng nghĩ'. Tuy nhiên, lỗi rõ nhất là '晏然' có thể là tên riêng, cần kiểm tra. Nếu '晏然' là tên, thì 'Yến Nhiên' là đúng. Nếu '晏然' là tính từ (yên ổn), thì dịch sai. Trong ngữ cảnh 'liên quan đến Yến Nhiên đại tẩu', 'Yến Nhiên' là tên vợ của Cao Lãm. Vậy 'Yến Nhiên' là đúng. Lỗi còn lại: '叫皇兄' (Gọi hoàng huynh) - '皇兄' là anh vua, nhưng ở đây Mạnh Kỳ gọi Cao Lãm là 'đại ca', và Cao Lãm là 'hoàng giả' (vua). 'Hoàng huynh' là cách gọi anh của vua, nhưng Mạnh Kỳ không phải em của vua, mà là bạn/đệ. 'Hoàng huynh' có thể là cách gọi thân mật. Tuy nhiên, 'Gọi hoàng huynh' nghe hơi lạ. Nên dùng 'Gọi hoàng ca' hoặc 'Gọi anh vua'. Nhưng 'hoàng huynh' là từ Hán-Việt, chấp nhận được.",
+      "suggestion": "Mạnh Kỳ không thúc giục, chờ đợi quyết định của hắn, trong lòng nhàn rỗi nghĩ, nếu không phải chuyện này liên quan đến Yến Nhiên đại tẩu, câu trả lời của đại ca chắc chắn là: “Gọi hoàng huynh!”"
+    }
+  }
+}

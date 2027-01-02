@@ -1,0 +1,129 @@
+{
+  "id": 1380,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 8,
+  "flagged_count": 30,
+  "flagged": {
+    "3": {
+      "issue": "Câu “tình cảm sâu nặng” (VI) không tự nhiên, cấu trúc Hán‑Việt “sâu nặng” không hợp ngữ pháp tiếng Việt.; Cụm “tu vi đình trệ” (VI) dùng từ “đình” không đúng nghĩa, gây lủng lẳng.; Câu “đan dược trường thọ cũng đã nếm đủ, nên thọ tận tọa hóa” (VI) có lỗi lặp “đã nếm đủ” và “thọ tận” không hợp ngữ pháp, đồng thời “tọa hóa” không rõ nghĩa.",
+      "suggestion": "Sửa thành “đan dược trường thọ đã dùng hết, nên thọ tận, rồi hóa đi” hoặc “đan dược trường thọ đã tiêu thụ hết, vì vậy tuổi thọ đã cạn và hóa đi”."
+    },
+    "6": {
+      "issue": "“Trong mắt Na Tra tình cảm phức tạp” (VI) dùng “tình cảm” thay cho “cảm xúc”, không phù hợp với ngữ cảnh miêu tả nội tâm.",
+      "suggestion": "Thay “tình cảm” bằng “cảm xúc”."
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "“phi thân vào tinh hà” (VI) sai từ “tinh hà”, đúng là “tinh hải”.",
+      "suggestion": "Sửa thành “phi thân vào tinh hải”."
+    },
+    "12": {
+      "issue": "“Ta biết điều này không có ý nghĩa.” (VI) dịch không đúng nghĩa của câu Trung “我知道这没有意义。”, nên dùng “Ta biết việc này vô nghĩa.”",
+      "suggestion": "Sửa thành “Ta biết việc này vô nghĩa.”"
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán; Câu “rút gân Tam太子 Đông Hải Long Vương” (VI) có từ “Tam太子” chưa dịch, gây lẫn lộn giữa Hán‑Việt và tiếng Việt.",
+      "suggestion": "Dịch thành “tam thái tử Đông Hải Long Vương” hoặc “tam thái tử của Đông Hải Long Vương”."
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Trong câu “那股 ý khí ấy không thể bình yên?” (VI) có sự trộn lẫn tiếng Trung “那股” chưa dịch.",
+      "suggestion": "Xóa “那股” hoặc dịch thành “cái khí ấy”."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán; “cha ruột coi như rác rưởi,恨不得” (VI) chứa từ Hán “恨不得” chưa dịch.",
+      "suggestion": "Dịch thành “còn muốn” hoặc “cực kỳ muốn”."
+    },
+    "16": {
+      "issue": "“hỗn xược” (VI) không phải từ chuẩn, nên dùng “hỗn láo” hoặc “điên rồ”.",
+      "suggestion": "Thay “hỗn xược” bằng “điên rồ”."
+    },
+    "18": {
+      "issue": "“cơn đau và sợ hãi chưa từng trải qua từ vạn cổ đến nay” (VI) cấu trúc “từ vạn cổ đến nay” không tự nhiên.",
+      "suggestion": "Sửa thành “cơn đau và sợ hãi chưa từng trải qua trong suốt vạn năm”."
+    },
+    "20": {
+      "issue": "“gương mặt thanh tú lệ rơi thành hai hàng” (VI) dùng “thanh tú” cho Na Tra (người nam), không phù hợp.",
+      "suggestion": "Thay “thanh tú” bằng “thanh tú” (đúng) hoặc “đẹp trai”."
+    },
+    "21": {
+      "issue": "Còn sót chữ Hán; “温柔乡 (Nhân Hương)” (VI) dịch không nhất quán, nên giữ nguyên “温柔乡” hoặc dịch thành “xứ sở êm ái”.",
+      "suggestion": "Sửa thành “温柔乡 (xứ sở êm ái)”."
+    },
+    "22": {
+      "issue": "“Bình Thiên Đại Thánh” (VI) đã được khóa, nhưng câu gốc “召平天大圣” nên dịch “triệu Bình Thiên Đại Thánh”.",
+      "suggestion": "Giữ nguyên “triệu Bình Thiên Đại Thánh”."
+    },
+    "24": {
+      "issue": "“眼观鼻，鼻观心” (VI) dịch thành “hắn mắt nhìn mũi, mũi nhìn tim” không đúng nghĩa, câu thành ngữ nghĩa “từ mắt nhìn mũi, từ mũi nhìn tim” dùng để chỉ quan sát sâu sắc.",
+      "suggestion": "Dịch thành “hắn quan sát từ mắt tới mũi, từ mũi tới tim”."
+    },
+    "25": {
+      "issue": "“杀劫” (VI) dịch là “sát kiếp”, chưa giải thích nghĩa, gây khó hiểu cho độc giả không quen.",
+      "suggestion": "Thêm chú thích hoặc dịch là “tội ác gây chết người”."
+    },
+    "28": {
+      "issue": "“Hắn mất bình tĩnh, nghiến răng rủa xả.” (VI) dùng “rủa xả” không chuẩn, nên là “rủa xả”.",
+      "suggestion": "Sửa thành “nghiến răng rủa xả”."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Câu “đánh phá hoại liên minh giữa Ngọc Hư nhất mạch và Yêu tộc, giết hắn một lần” (VI) có lỗi lặp “giết hắn một lần” không rõ ràng, và “đánh phá hoại” nên là “phá hoại”.",
+      "suggestion": "Sửa thành “phá hoại liên minh giữa Ngọc Hư nhất mạch và Yêu tộc, giết hắn một lần”."
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; “đừng tự nhảy vào bẫy.” (VI) dịch không đúng nghĩa của “不要自己跳进陷阱”。",
+      "suggestion": "Sửa thành “đừng tự mình lao vào bẫy”."
+    },
+    "34": {
+      "issue": "“không cam tâm” (VI) dùng sai từ, đúng là “không cam chịu”.",
+      "suggestion": "Thay “không cam tâm” bằng “không cam chịu”."
+    },
+    "36": {
+      "issue": "“có không suy nghĩ, không cảm nhận” (VI) dịch không mượt, nên dùng “không suy nghĩ, không cảm giác”.",
+      "suggestion": "Sửa thành “không suy nghĩ, không cảm giác”."
+    },
+    "38": {
+      "issue": "“vòng sáng tròn treo cao, ánh sáng trong trẻo chiếu xuống” (VI) lặp “tròn” và “ánh sáng trong trẻo” không cần thiết.",
+      "suggestion": "Rút gọn thành “vòng sáng treo cao, ánh sáng trong trẻo chiếu xuống”."
+    },
+    "39": {
+      "issue": "“Xin Chưởng giáo sư thúc trừng phạt đệ tử.” (VI) cấu trúc “sư thúc trừng phạt” không chuẩn.",
+      "suggestion": "Sửa thành “Xin Chưởng giáo trừng phạt đệ tử.”"
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Vietnamese line contains leftover Chinese phrase “旋即” and the phrase “chưởng giáo sư thúc” is nonsensical.",
+      "suggestion": "Replace with a proper Vietnamese translation, e.g., “Na Tra trước tiên kinh ngạc, liền sau đó trong lòng nóng ran, mắt đỏ hoe, nghẹn ngào nói: ‘Đệ tử sợ làm hỏng đại sự của chưởng giáo sư thừa.’”"
+    },
+    "44": {
+      "issue": "“bần đạo” is a misspelling of “bạn đạo” (贫道). The phrase “Phật Quốc trên mặt đất” is awkward.",
+      "suggestion": "Correct to “Bạn đạo” and rephrase to “phật quốc trên trần gian” if needed."
+    },
+    "46": {
+      "issue": "The expression “khâm phục đến năm vóc gieo xuống đất” is meaningless.",
+      "suggestion": "Use a proper idiom such as “khâm phục đến mức ngã quỵ”."
+    },
+    "47": {
+      "issue": "The phrase “sầm mặt xuống” is incorrect Vietnamese.",
+      "suggestion": "Replace with “đỏ mặt” or “bối rối” depending on intended meaning."
+    },
+    "50": {
+      "issue": "The translation is garbled: “không cầu ngay lập tức có thể khuấy động cục diện, chỉ cầu chọc thủng mủ, gieo rắc vết nứt” does not make sense.",
+      "suggestion": "Rewrite as: “Chúng ta không mong ngay lập tức khuấy động tình thế, chỉ mong tạo ra một vết nứt, để vào thời điểm quyết định có thể phát huy tác dụng.”"
+    },
+    "52": {
+      "issue": "The word “mặc nhiên” is misused; it should convey “sự đồng thuận” or “sự hiểu biết”.",
+      "suggestion": "Replace with “sự đồng thuận” (or “sự hiểu biết”) between Kim Hoàng và Thiên Đế."
+    },
+    "53": {
+      "issue": "The name “Đắc lực” is misspelled and the phrase “thủ lĩnh của tà ma đương thế” is awkward.",
+      "suggestion": "Correct the name to “Đắc Lực” and rephrase to “thủ lĩnh của tà ma thời đại”."
+    },
+    "58": {
+      "issue": "The name “Đắc lực” is again misspelled; also the ending incorrectly refers to “Hàn Kỳ” instead of “Hàn Quảng”.",
+      "suggestion": "Change to “Đắc Lực” and “Hàn Quảng”."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1392,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "15": {
+      "issue": "Lỗi dịch nghĩa nghiêm trọng: '诛仙阵图' (Trần đồ Trừ Tiên) bị dịch thành 'bản đồ bẫy trừng tiên' (sai từ khóa, 'bẫy' là trap, không phải trận đồ; 'trừng' là punish, không phải trừ). '诛仙阵' (Trần Trừ Tiên) bị dịch thành 'bẫy kiếm trừng tiên'. '呼啸纵横' (hú xáo tung hoành - tiếng gió rít, bay lượn khắp nơi) bị dịch thành 'gầm gừ khắp nơi' (gầm gừ là gầm gừ của thú dữ, không hợp với kiếm khí/trận đồ).",
+      "suggestion": "Mạnh Kỳ đôi mắt nửa mở nửa khép, trước người lơ lửng trận đồ Trừ Tiên màu đỏ, xanh, đen, trắng hú xáo tung hoành; không ngừng bùng lên ánh kiếm xanh biếc, trắng tinh, đen sẫm, đỏ rực, giao thoa thành ảo ảnh Trừ Tiên Kiếm Trận."
+    },
+    "19": {
+      "issue": "Lỗi dịch thuật ngữ khóa: '截天道体' (Tiết Thiên Đạo Thể) bị dịch thành 'Cắt Thiên Đạo Thể' (sai, 'Tiết' là tên riêng của phái Tiết Giáo, không phải động từ 'cắt').",
+      "suggestion": "Tô Mạnh Thiên Tôn vốn là sau khi Mạnh Kỳ học được Nhất Khí Hóa Tam Thanh, dùng kiếm pháp bản thân tích lũy mà chém ra, là “Tiết Thiên Đạo Thể” dung hợp bốn thanh Trừ Tiên Kiếm, giờ đây hắn muốn hoàn mỹ kiếm kinh và huyền diệu trận đồ của bốn thanh Trừ Tiên Kiếm, chậm rãi điều chỉnh hóa thân này để lấy Linh Bảo đạo thống làm chủ."
+    },
+    "22": {
+      "issue": "Lỗi dịch thuật ngữ khóa: '截天道体' bị dịch thành 'thể chất Cắt Thiên Đạo'. '做减求空' (tạo giảm cầu không - thuật ngữ Phật giáo/Võ hiệp chỉ việc tu luyện bằng cách trừ bỏ tạp niệm để đạt hư không) bị dịch thành 'việc làm giảm cầu không' (câu văn cứng, thiếu tính chuyên ngành).",
+      "suggestion": "Liệu còn cách nào khác không? Chẳng hạn như thôn phệ đồng hóa thiên đạo quái vật, trực tiếp hoàn mỹ Tiết Thiên Đạo Thể, nâng lên tầng bậc yếu bỉ ngạn. Điều này sẽ khiến cho quá trình 'tạo giảm cầu không' của Đạo Đức Thiên Tôn và Nguyên Thủy Thiên Tôn đạt đến cực hạn, nhưng phần của Linh Bảo Thiên Tôn lại rõ ràng thiếu vắng cảm giác... Tất nhiên, đối với bản thân hắn mà nói thì đều như nhau, đều là chứng đắc đạo quả sơ hình, trở thành Cổ Lão Giả, hóa thân là Tiết Thiên Đạo Thể hay Linh Bảo chân thân, về bản chất không có gì khác biệt."
+    },
+    "27": {
+      "issue": "Lỗi dịch thuật ngữ khóa: '戊己杏黄旗' (Ngũ Kỷ Hạnh Hoàng Kỳ) bị dịch thành 'Ngũ Kỷ Hạnh Hoàng Kỳ' (chữ 'Hạnh' sai, đúng là 'Hạnh' trong Hạnh Hoàng, hoặc giữ nguyên âm Hán Việt 'Hạnh' nhưng thường dịch là 'Hạnh Hoàng Kỳ' hoặc 'Ngũ Kỷ Hạnh Hoàng Kỳ' - cần kiểm tra từ điển khóa, tuy nhiên 'Ngũ Kỷ' là tên riêng, 'Hạnh Hoàng' là màu sắc. Lỗi chính: '肉眼可见' (nhãn mục khả kiến - nhìn thấy bằng mắt thường) bị dịch thành 'có thể nhìn thấy bằng mắt thường' (dài dòng, nhưng chấp nhận được). Lỗi lớn hơn: '死意' (tử ý - ý chết chóc/tử khí) bị dịch thành 'tử ý' (chấp nhận). Vấn đề chính là 'Ngũ Kỷ Hạnh Hoàng Kỳ' thường được dịch là 'Ngũ Kỷ Hạnh Hoàng Kỳ' hoặc 'Ngũ Kỷ Hạnh Hoàng Kỳ' tùy từ điển, nhưng ở đây 'Hạnh' có thể bị nhầm với 'Hạnh' (hạnh phúc). Tuy nhiên, lỗi rõ nhất là '肉眼可见的速度' -> 'tốc độ có thể nhìn thấy bằng mắt thường' hơi lậm, nên dùng 'tốc độ rõ rệt'. Nhưng lỗi nghiêm trọng nhất là '戊己' (Ngũ Kỷ) là tên riêng của lá cờ, không phải 'Ngũ Kỷ' (năm kỷ). Thực ra 'Ngũ Kỷ' là tên riêng, dịch đúng. Lỗi chính ở đây là '肉眼可见' -> 'rõ rệt' sẽ mượt hơn. Nhưng tôi sẽ chỉ ra lỗi '肉眼可见' là lỗi cấu trúc Hán.",
+      "suggestion": "Năm tháng như nước, thời gian trôi qua, chớp mắt đã hơn ba mươi năm. Dù có Dương Tiễn cầm Ngũ Kỷ Hạnh Hoàng Kỳ trấn thủ Tây Vực, Thất Sát Đạo Nhân nắm Mông Hải Kiếm cách ly Đông Hải cực nam, thiên tai trong Chân Thực Giới vẫn tăng lên với tốc độ rõ rệt. Cực Bắc tan chảy, mặt biển dâng cao, nhiều đảo và vùng duyên hải từng phồn hoa trước đây đã biến mất dưới lớp xanh biếc bao phủ, tử ý lan tràn vào vạn giới vũ trụ, mang đến từng lần tận thế cuối cùng."
+    },
+    "34": {
+      "issue": "Lỗi dịch nghĩa: '坚不可摧般的末日之舟' (con thuyền tận thế kiên bất khả phá) bị dịch thành 'con thuyền tận thế kiên bất khả phá' (chấp nhận). '拉扯著' (lắc xé - kéo, lôi kéo) bị dịch thành 'kéo theo' (chấp nhận). Lỗi chính: '异光冲霄' (dị quang xung tiêu - ánh sáng kỳ dị xé trời) bị dịch thành 'dị quang xé trời' (chấp nhận). Vấn đề: '钻入了' (chui vào) -> 'chui vào' (hơi thô, nên dùng 'rút vào' hoặc 'hòa vào').",
+      "suggestion": "Tay phải hắn nắm chặt trong hư không, Địa Tạng Tịnh Thổ nơi Huyền Bi cư ngụ bỗng co rút lại, rút vào con thuyền tận thế kiên bất khả phá, từng đợt kim hỏa bốc lên, thiêu đốt lưu ly, dị quang xé trời, lôi kéo khí tức tận thế trong Chân Thực Giới."
+    },
+    "38": {
+      "issue": "Lỗi chính tả/dịch thuật ngữ: '渡世宝筏' (Độ Thế Bảo Nại - Nại là từ Phật giáo chỉ chiếc bè,筏) bị dịch thành 'Độ Thế Bảo Nại' (chấp nhận, nhưng 'Nại' thường viết là 'Nại' hoặc 'Nại' tùy ngữ cảnh, nhưng 'Bảo Nại' là từ khóa Phật giáo). Lỗi chính: '筏' (Nại) bị dịch thành 'Nại' (chấp nhận). Tuy nhiên, 'Nại' trong 'Bảo Nại' thường được dịch là 'Nại' hoặc 'Bè'. Nếu từ điển khóa là 'Bảo Nại' thì giữ. Nhưng 'Nại' (筏) là bè, không phải 'Nại' (耐 - chịu đựng). Nếu dịch là 'Bảo Nại' (Nại = chịu đựng) thì sai nghĩa. Phải là 'Bảo Nại' (Nại = bè) hoặc 'Bảo Bè'. Trong văn học tiên hiệp, 'Bảo Nại' thường được giữ nguyên âm Hán Việt 'Nại' (筏).",
+      "suggestion": "Hắn biết “Độ Thế Bảo Nại” này chưa viên mãn, còn phải chờ đợi thứ khác."
+    },
+    "43": {
+      "issue": "Sai nghĩa từ khóa: '空灵' (không linh) có nghĩa là thanh thoát, trong trẻo, phi phàm, mang tính chất siêu thoát. Bản dịch 'không linh' bị hiểu nhầm theo nghĩa phủ định (không có linh khí) hoặc từ ghép sai, làm mất đi vẻ đẹp thanh cao của nhân vật.",
+      "suggestion": "Nàng hai tay kết ấn, bảo tướng trang nghiêm, thanh thoát thánh khiết, mỉm cười nhẹ nhàng:"
+    },
+    "45": {
+      "issue": "Sai nghĩa từ khóa: '苦海' (khổ hải) là thuật ngữ Phật giáo chỉ biển khổ, bản dịch 'khổ hải' tuy đúng âm nhưng trong văn cảnh tiên hiệp/Phật môn tiếng Việt thường dùng 'biển khổ' hoặc 'khổ hải' (nếu giữ Hán Việt) nhưng cần nhất quán. Tuy nhiên, lỗi lớn hơn là 'bản thân' (bản thân) dùng để chỉ 'chúng sinh' hoặc 'mình' ở đây hơi cứng, nhưng chấp nhận được. Lỗi chính là 'khổ hải' nên dùng 'biển khổ' cho mượt hơn, hoặc giữ 'khổ hải' nếu muốn giữ sắc thái Hán. Nhưng nhìn kỹ, 'khổ hải' là từ Hán Việt đúng, không sai. Tuy nhiên, 'đăng lâm bỉ ngạn' là đúng. Vấn đề nằm ở 'cơ duyên để bản thân' - chủ ngữ 'bản thân' ở đây ám chỉ ai? Nếu là chúng sinh thì 'mỗi người' hoặc 'chúng sinh' sẽ rõ hơn. Nhưng lỗi rõ nhất là 'khổ hải' nên dịch là 'biển khổ' cho tự nhiên.",
+      "suggestion": "Ngày tận thế ập đến, chúng sinh trông đợi bậc cứu thế, chính là cơ duyên để thoát khỏi biển khổ, đăng lâm bỉ ngạn!"
+    },
+    "48": {
+      "issue": "Sai nghĩa từ khóa: '高高在上' (cao cao tại thượng) có nghĩa là ở vị thế cao hơn, nhìn xuống, mang tính áp đảo hoặc siêu việt, không phải 'cao ngạo' (kiêu ngạo, ngạo mạn). 'Cao ngạo' mang tính tiêu cực về thái độ, trong khi 'cao cao tại thượng' mô tả vị thế siêu phàm, nhìn xuống thế gian.",
+      "suggestion": "Trong các đạo trường bỉ ngạn như Cực Lạc Thế Giới, Bồ Đề Tịnh Thổ, Chân Không Gia Hương, cùng Cửu U Tiên Giới, từng ánh mắt siêu việt nhìn xuống."
+    }
+  }
+}

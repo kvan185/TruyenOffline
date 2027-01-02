@@ -1,0 +1,37 @@
+{
+  "id": 1395,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 7,
+  "flagged_count": 7,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "25": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung: '酷似' (cực kỳ giống) chưa được dịch, gây lỗi chính tả/cấu trúc.",
+      "suggestion": "Thay '酷似' bằng 'cực kỳ giống' hoặc 'giống hệt'."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1375,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "40": {
+      "issue": "Câu \"công sức một mà hiệu quả gấp đôi\" không tự nhiên, cấu trúc ngữ pháp lủng lẳng; thiếu chủ ngữ cho mệnh đề \"mai sau khi có thể truy ngược quá khứ thì sánh ngang...\".",
+      "suggestion": "Sửa thành: \"công sức một mà hiệu quả gấp đôi\" → \"công sức một mà hiệu quả gấp đôi\" hoặc \"công sức ít mà hiệu quả gấp đôi\"; thêm chủ ngữ: \"khi có thể truy ngược quá khứ, mình sẽ sánh ngang với thần linh chi thê\"."
+    },
+    "41": {
+      "issue": "Dịch sai nghĩa của \"苍天如戏\" thành \"trời xanh như trò đùa\"; nghĩa đúng là \"trời như một vở kịch\".",
+      "suggestion": "Thay \"trời xanh như trò đùa\" bằng \"trời như một vở kịch\"."
+    },
+    "42": {
+      "issue": "Cụm \"thời thượng cổ\" không đúng, gây nhầm lẫn; \"hỉ ý trào dâng\" có lỗi chính tả (nên là \"hỉ ý trào dâng\"), và \"đại duyên cơ\" thừa từ \"cơ\".",
+      "suggestion": "Sửa thành: \"Trở về thời cổ rồi sao?\"; \"hỉ ý trào dâng\" giữ nguyên; \"đại duyên\" thay cho \"đại duyên cơ\"."
+    },
+    "43": {
+      "issue": "Cụm \"điểm tỉnh\" không chuẩn, nên dùng \"đánh tỉnh\"; cách diễn \"Thủy Thần vẫn còn tồn tại \"hiện tại\"\" không tự nhiên; dấu ngoặc kép không cần thiết.",
+      "suggestion": "Sửa thành: \"đi tìm Thủy Thần vẫn còn tồn tại ở thời hiện tại, đánh tỉnh vị thần ấy\"."
+    },
+    "46": {
+      "issue": "Cụm \"lông tóc dựng đứng\" thiếu động từ, nên có \"lông tóc dựng đứng lên\"; cách diễn \"có cảm giác như rơi vào La Phong Hắc Ngục\" hơi cồng kềnh.",
+      "suggestion": "Sửa thành: \"lông tóc dựng đứng lên, như rơi vào La Phong Hắc Ngục\"."
+    },
+    "47": {
+      "issue": "Cụm \"tiên thiên thần linh\" thừa từ, nên dùng \"tiên thiên thần linh\" hoặc \"tiên thiên thần\"; \"sát thương lực khủng khiếp đến nhường nào\" không chuẩn, nên là \"sát thương khủng khiếp\".",
+      "suggestion": "Sửa thành: \"Thân là tiên thiên thần linh, từng chứng kiến sự kiện Phong Thần, hắn làm sao không biết câu nói này chứa đựng ác ý sâu sắc và sát thương khủng khiếp\"."
+    },
+    "49": {
+      "issue": "Câu \"Tiếp theo hơi bí\" không rõ nghĩa; \"chương lúc bảy giờ tối nay xin nghỉ phép\" cấu trúc lủng lẳng; \"bù ba chương\" không hợp ngữ cảnh.",
+      "suggestion": "Sửa thành: \"ps: Phần tiếp theo sẽ tạm dừng, chương dự kiến vào lúc 7 giờ tối nay sẽ tạm nghỉ để suy nghĩ kỹ, ngày mai sẽ bổ sung ba chương\"."
+    }
+  }
+}

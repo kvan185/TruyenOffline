@@ -1,0 +1,45 @@
+{
+  "id": 1366,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "42": {
+      "issue": "Câu tiếng Việt lủng lẳng, cấu trúc không tự nhiên; dùng từ \"không trách được\" không đúng ngữ pháp.",
+      "suggestion": "“Chẳng lẽ vị ấy không phải là cường giả sinh ra ở kiếp tận, mà là Luyện Khí Sĩ thượng cổ, lịch kiếp chuyển thế? Không thể trách tốc độ tăng tiến lại nhanh đến như vậy!”"
+    },
+    "43": {
+      "issue": "Cụm \"cho đến mấy ngàn năm trước\" không chuẩn, gây nhầm lẫn thời gian.",
+      "suggestion": "“...đã xuất hiện từ thời thượng cổ, trung cổ cho đến vài ngàn năm trước!”"
+    },
+    "44": {
+      "issue": "Dịch sai \"nghi hoặc\" (nên là \"nghi ngờ\") và \"kinh hãi\" (nên là \"kinh hoàng\").",
+      "suggestion": "“Giữa một tràng tranh luận đầy nghi ngờ và kinh hoàng, người đăng bài ban đầu mới lên tiếng: …”"
+    },
+    "46": {
+      "issue": "Câu dịch rườm rà, cấu trúc không mượt; cụm \"đến tận thuở sơ khai\" không tự nhiên.",
+      "suggestion": "“Nếu, nếu vị kia tại Ngọc Hư Cung mạnh mẽ đến thời kỳ sơ khai, liệu có phải là Nguyên Thủy Thiên Tôn chân chính, không còn Nguyên Thủy Thiên Tôn nào khác?”"
+    },
+    "49": {
+      "issue": "Cụm \"đến một chuyến\" không hợp ngữ cảnh; cách gọi \"Chưởng giáo lão gia\" chưa rõ nghĩa.",
+      "suggestion": "“Chưởng giáo lão gia gọi ngươi đến.”"
+    },
+    "50": {
+      "issue": "Cụm \"hằng ao ước\" không chuẩn, gây khó hiểu.",
+      "suggestion": "“...và cuối cùng cũng trở thành người gác cổng thực thụ của Ngọc Hư Cung như hằng mong ước.”"
+    },
+    "52": {
+      "issue": "Dịch không chính xác \"thu lại\" thay vì \"thu hồi\"; \"tầng u ám\" không tự nhiên.",
+      "suggestion": "“Hà Mộ không hiểu vì sao, bèn vào trong Ngọc Thanh Điện, cúi mình hành lễ với Mạnh Kỳ – người đã thu hồi mọi thần dị nhưng vẫn bao phủ bởi một bóng tối u ám: ‘Sư phụ triệu kiến, có gì dặn dò?’”"
+    },
+    "53": {
+      "issue": "Dịch sai \"thư giản\"; \"书简\" nghĩa là \"bức thư\" hoặc \"tờ thư\".",
+      "suggestion": "“Mạnh Kỳ đưa một ngón tay, một tờ thư bay ra:”"
+    },
+    "55": {
+      "issue": "Cụm \"dâng lên cảm giác\" không đúng; dấu ngoặc trống không cần thiết.",
+      "suggestion": "“Tinh Vực Yêu Tộc… Hà Mộ bỗng chốc ngẩn ngơ, gặp cảm giác không biết hôm nay là ngày nào.”"
+    }
+  }
+}

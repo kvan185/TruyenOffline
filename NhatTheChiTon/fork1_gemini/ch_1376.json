@@ -1,0 +1,105 @@
+{
+  "id": 1376,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "0": {
+      "issue": "VI: “Bất tín tà” – từ “tín” sai, phải là “tin”.",
+      "suggestion": "“Bất tin tà”"
+    },
+    "2": {
+      "issue": "VI: “thời thượng cổ” không hợp nghĩa, nên là “thời cổ”.; VI: “đãi ngộ” dịch không chuẩn, nên dùng “đãi ngộ”.; VI: “Đạo hữu xin lưu bộ” dịch sai, nguyên câu “道友请留步” nghĩa là “Đạo hữu, xin dừng lại”.",
+      "suggestion": "“Đạo hữu, xin dừng lại”"
+    },
+    "3": {
+      "issue": "VI: “cơ sớm” không đúng, “cơ” ở đây là “cơ hội”.",
+      "suggestion": "“cơ hội”"
+    },
+    "4": {
+      "issue": "VI: “tuyệt không xa lạ” dịch sai, nguyên câu “绝不陌生”。; VI: “các đồng liêu liệt” không có nghĩa, nên là “các đồng môn”.",
+      "suggestion": "“các đồng môn”"
+    },
+    "5": {
+      "issue": "VI: “Tiền xe chi giám” dịch sai, nguyên câu “前车之鉴”。",
+      "suggestion": "“bài học từ những sai lầm trước”"
+    },
+    "6": {
+      "issue": "VI: “sinh ra nghi hoặc” sai, phải là “suy nghĩ”.",
+      "suggestion": "“suy nghĩ”"
+    },
+    "7": {
+      "issue": "VI: “thu hồi ánh mắt” không chuẩn, nên là “thu hồi ánh nhìn”.",
+      "suggestion": "“thu hồi ánh nhìn”"
+    },
+    "11": {
+      "issue": "VI: “hít ngược một hơi khí lạnh” dùng “ngược” không đúng. ",
+      "suggestion": "“hít một hơi khí lạnh”"
+    },
+    "19": {
+      "issue": "VI: “ta lấy gì mà tham vọng” cấu trúc không chuẩn. ; VI: “ánh mắt đầy ngưng trọng” sai, phải là “ánh mắt đầy nặng trọng”.",
+      "suggestion": "“ánh mắt đầy nặng trọng”"
+    },
+    "23": {
+      "issue": "VI: “nhíu chặt mày” dùng “mày” sai, phải là “mắt”.",
+      "suggestion": "“nhíu chặt mắt”"
+    },
+    "33": {
+      "issue": "VI: “Dao Trì” dịch sai, nguyên câu “瑶池” nghĩa là “Đào Trì”.",
+      "suggestion": "“Đào Trì”"
+    },
+    "34": {
+      "issue": "VI: “không cam tâm chờ chết” dùng “cam tâm” không đúng, nên là “cầm tâm”.",
+      "suggestion": "“không cầm tâm chờ chết”"
+    },
+    "36": {
+      "issue": "VI: “giảm tốc độ dộn quang” sai, phải là “giảm tốc độ dồn quang”.",
+      "suggestion": "“giảm tốc độ dồn quang”"
+    },
+    "37": {
+      "issue": "VI: “chân đi giày cỏ” không hợp ngữ pháp, nên là “đi giày”.",
+      "suggestion": "“đi giày”"
+    },
+    "39": {
+      "issue": "VI: “Đến nước này, Đàm Bình ngược lại bình tĩnh lại” lặp “lại”, cấu trúc không chuẩn.",
+      "suggestion": "“Đến mức này, Đàm Bình ngược lại bình tĩnh, khẽ cười một tiếng:”"
+    },
+    "40": {
+      "issue": "Câu tiếng Việt lặp từ “đạo hữu” không cần thiết và gây lủng lẳng.",
+      "suggestion": "“Đạo hữu là ai, hóa ra là Thân Công Bảo.”"
+    },
+    "42": {
+      "issue": "Dùng “tà ác” không phù hợp với ngữ cảnh, nên dùng “nguy hiểm”.",
+      "suggestion": "“Ta không tin chỉ bằng câu ‘Đạo hữu xin dừng bước’ mà có thể nguy hiểm đến vậy!”"
+    },
+    "44": {
+      "issue": "“căn bản không muốn” sai thành “cơ bản không muốn”; “cứ vậy đi” lủng lẳng.",
+      "suggestion": "“‘Ngươi nói là vậy thì cứ như vậy.’ Đàm Bình cơ bản không muốn nói nhiều, tùy tiện hỏi: ‘Đạo hữu đến cõi này vì chuyện gì?’”"
+    },
+    "46": {
+      "issue": "Tên nhân vật không viết hoa đúng chuẩn; “thẳng tới đây” không tự nhiên.",
+      "suggestion": "“Thân Công Bảo khúc khích cười: ‘Ta đã nhận được một vật, muốn dâng cho Cố Tiểu Tang Quỷ Đế; vừa mới biết hắn dự định thăm Thủy Tổ, nay việc này trọng đại, nên đến đây ngay.’”"
+    },
+    "47": {
+      "issue": "“giật thót” không phải từ đúng, nên là “giật mình”.",
+      "suggestion": "“Trong lòng Đàm Bình bỗng giật mình, sinh ra một dự cảm không tốt.”"
+    },
+    "49": {
+      "issue": "Câu “Nén lại thôi thúc quay đầu bỏ đi” cú pháp không trôi chảy.",
+      "suggestion": "“Kiềm chế muốn quay đầu bỏ đi, Đàm Bình cẩn thận hỏi: ‘Vật gì?’”"
+    },
+    "50": {
+      "issue": "“lấy từ trong ngực ra” không hợp lý, nên là “lấy ra từ trong áo”.",
+      "suggestion": "“Thân Công Bảo mỉm cười lấy ra từ trong áo một vật, ánh vàng nhạt lấp lánh, trên đó viết ba chữ ‘Phong Thần Bảng’.”"
+    },
+    "56": {
+      "issue": "Nhiều lỗi: “Bần đạo” → “Bán đạo”; “hồi mã thương” → “hồi mã thương” (cần giữ nguyên hoặc sửa thành “hồi mã thương”); “Kì Sơn” → “Kỳ Sơn”; “toát mồ hôi hột” không chuẩn; “hồn phi phách tán” lủng lẳng.",
+      "suggestion": "“‘Bán đạo đã đánh hồi mã thương, đến Kỳ Sơn đoạt được Phong Thần Bảng…’ Lời của Thân Công Bảo vang vọng trong tai Đàm Bình, nhưng hắn đã phớt lờ phần sau, chỉ cảm thấy từ tầng cao nhất của Cửu Trọng Thiên, trong Diêu Trì, Cực Lạc Thế giới… có những ánh mắt đang nhìn tới, khiến bản thân toát mồ hôi hột, gần như hồn phi phách.”"
+    },
+    "57": {
+      "issue": "Cụm “kiếp tận chuyển thế” không tự nhiên.",
+      "suggestion": "“…bản thân chưa chắc đã sống đến kiếp tận, chuyển sinh nữa!”"
+    }
+  }
+}

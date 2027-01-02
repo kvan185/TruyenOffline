@@ -1,0 +1,93 @@
+{
+  "id": 1384,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 107,
+  "auto_qc_count": 14,
+  "flagged_count": 21,
+  "flagged": {
+    "3": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '唯有 tín ngưỡng' (chữ '唯有' chưa dịch).",
+      "suggestion": "Chỉ có tín ngưỡng"
+    },
+    "5": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '浩浩荡荡' chưa dịch.",
+      "suggestion": "hào hào đàng đàng"
+    },
+    "7": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '大礼参拜' chưa dịch.",
+      "suggestion": "lễ bái cung kính"
+    },
+    "14": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '欲滴' chưa dịch.",
+      "suggestion": "sắp nhỏ giọt"
+    },
+    "22": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: 'sát戮' (lục) chưa dịch.",
+      "suggestion": "sát lục"
+    },
+    "23": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: 'xộc云霄' (vân hào) và 'sát戮' (lục) chưa dịch.",
+      "suggestion": "xộc lên mây / sát lục"
+    },
+    "28": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: 'bất轨' (quy) chưa dịch.",
+      "suggestion": "bất quy"
+    },
+    "29": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '潇洒' (tiêu sái) chưa dịch.",
+      "suggestion": "tiêu sái"
+    },
+    "33": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán: '陨落' (dọa) chưa dịch.",
+      "suggestion": "dọa lạc"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán; Lọt từ Hán-Việt '匕' (bỉ) trong cụm 'Đồ cùng匕 hiện', gây khó đọc và không thống nhất với văn phong Việt hóa.",
+      "suggestion": "Đổi thành 'Đồ cùng bỉ hiện' hoặc diễn đạt lại cho mượt: 'Đã đến lúc lộ rõ bản chất'."
+    },
+    "52": {
+      "issue": "Còn sót chữ Hán; Lọt từ Hán-Việt '栗' (lặc) trong cụm 'lấy栗 trong lửa', không tự nhiên trong tiếng Việt.",
+      "suggestion": "Đổi thành 'lấy hạt dẻ trong lửa' hoặc 'lấy lợi trong lửa' (tùy ngữ cảnh, nhưng 'hạt dẻ' sát nghĩa gốc hơn cho thành ngữ này)."
+    },
+    "55": {
+      "issue": "Dịch cứng thành ngữ '李代桃僵' (Lý đại đào cương) thành 'Lý Đại Đào Tảo', sai nghĩa và sai chính tả (thiếu chữ Cương, thêm chữ Tảo thừa).",
+      "suggestion": "Đổi thành 'Lý đại đào cương' (giữ nguyên âm Hán-Việt chuẩn) hoặc diễn đạt nghĩa: 'thay thế người khác chịu tội/thiệt'."
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "63": {
+      "issue": "Sai tên riêng đã khóa: 'Thất Sát Đạo Nhân' thay vì 'Cửu Loạn Thiên Tôn'. CN ghi rõ là 九乱天尊.",
+      "suggestion": "Đổi 'Thất Sát Đạo Nhân' thành 'Cửu Loạn Thiên Tôn'."
+    },
+    "67": {
+      "issue": "Dịch '傀儡' (quải lặc - con rối) thành 'làm rối' nghe rất gượng và thiếu trang trọng trong bối cảnh tiên hiệp.",
+      "suggestion": "Đổi thành 'làm con rối' hoặc 'làm kẻ hầu hạ'/'làm công cụ'."
+    },
+    "71": {
+      "issue": "Dịch '暴猿' (bạo viên - khỉ bạo) thành 'khỉ bạo lực' hơi thừa từ, '暴' ở đây mang nghĩa hung hãn, dữ tợn.",
+      "suggestion": "Đổi thành 'con khỉ dữ tợn' hoặc 'con khỉ hung hãn'."
+    },
+    "72": {
+      "issue": "Dịch '轮风车般' (như xe gió) thành 'như xe gió xoay tròn' hơi lủng củng, '轮' là bánh xe, '风车' là xe gió (pinwheel).",
+      "suggestion": "Đổi thành 'như bánh xe gió' hoặc 'như xe gió quay cuồng'."
+    },
+    "75": {
+      "issue": "Dịch '蠕动' (nhục động - co rúc, bò lổm ngổ) thành 'co giật' không chính xác, 'co giật' mang nghĩa run rẩy do bệnh lý hoặc sợ hãi, còn 'nhục động' là chuyển động chậm, uốn éo như sâu bọ.",
+      "suggestion": "Đổi thành 'co rúc' hoặc 'uốn éo'."
+    },
+    "79": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "80": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '痛快' (thoái khoái/thoái khoái) chưa được dịch sang tiếng Việt.",
+      "suggestion": "Thay 'vô cùng痛快' bằng 'vô cùng sảng khoái' hoặc 'vô cùng hả hê'."
+    },
+    "101": {
+      "issue": "Dịch sai thuật ngữ '佛陀金身' (Phật Đà Kim Thân) thành 'Phật Tục Kim Thân'. 'Tục' là lỗi chính tả hoặc hiểu nhầm, đúng phải là 'Đà' (Buddha).",
+      "suggestion": "Thay 'Phật Tục Kim Thân' bằng 'Phật Đà Kim Thân' hoặc 'Kim Thân Phật Đà'."
+    }
+  }
+}

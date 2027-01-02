@@ -1,0 +1,57 @@
+{
+  "id": 1390,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "11": {
+      "issue": "Sai đại từ ngôi: CN dùng '他' (hắn/ông ấy - chỉ Mạnh Kỳ, nam giới), VI dịch thành 'Hắn' (thường dùng cho nhân vật phản diện hoặc ngôi thứ ba nam giới nhưng trong ngữ cảnh này, Mạnh Kỳ là chính diện, thường dùng 'Hắn' hoặc 'Ông' tùy phong cách, nhưng quan trọng hơn là 'Hắn' ở đây bị nhầm lẫn với cách xưng hô của các vị thần 'Ngài' ở các dòng khác, tuy nhiên lỗi chính là 'Hắn' dùng cho Mạnh Kỳ là chấp nhận được trong văn học, nhưng 'dự ảnh nguyên thủy' là dịch sai '元始投影' (bóng hình/phản chiếu của Nguyên Thủy). 'Dự ảnh' là từ Hán Việt ít dùng và không chuẩn xác cho '投影' (projection).",
+      "suggestion": "Thay 'dự ảnh nguyên thủy' bằng 'bóng hình của Nguyên Thủy' hoặc 'phản chiếu của Nguyên Thủy'. Giữ nguyên 'Hắn' hoặc đổi thành 'Ông' nếu muốn trang trọng hơn, nhưng 'Hắn' không sai ngữ pháp."
+    },
+    "20": {
+      "issue": "Sai đại từ ngôi: CN dùng '祂' (Ngài - chỉ Nguyên Thủy Thiên Tôn, thần linh), VI dịch thành 'hắn' (chỉ người thường/nam giới). Cần dùng 'Ngài' để thể hiện sự tôn kính và phân biệt với con người.",
+      "suggestion": "Thay 'Khoảng cách của hắn' thành 'Khoảng cách của Ngài'."
+    },
+    "23": {
+      "issue": "Sai đại từ ngôi: CN dùng '祂' (Ngài - chỉ các cổ lão giả/thần linh), VI dịch thành 'hắn' (chỉ người thường). Cụm 'khiến hắn với chư thiên...' nên dùng 'Ngài' hoặc 'họ' (nếu chỉ nhiều vị) nhưng ngữ cảnh là 'Bản tôn' (chính thể) của các vị thần, nên dùng 'Ngài' hoặc 'chính thể' cho rõ. Ngoài ra, 'làm phép trừ để cầu không' là dịch gượng ép cho '做减求空' (giảm bớt để cầu không/tịch diệt), nên dùng 'giảm bớt để cầu không' hoặc 'tịch diệt' cho đúng thuật ngữ Phật/Đạo.",
+      "suggestion": "Thay 'khiến hắn' thành 'khiến chính thể' hoặc 'khiến Ngài'. Thay 'làm phép trừ để cầu không' thành 'giảm bớt để cầu không' hoặc 'tịch diệt'."
+    },
+    "25": {
+      "issue": "Sai đại từ ngôi: CN dùng '祂' (Ngài - chỉ Linh Bảo Thiên Tôn), VI dịch thành 'hắn ấy'. Cần dùng 'Ngài' để tôn kính thần linh.",
+      "suggestion": "Thay 'hắn ấy' thành 'Ngài'."
+    },
+    "30": {
+      "issue": "Sai đại từ ngôi: CN dùng '祂' (Ngài - chỉ Kim Hoàng/Linh Bảo Thiên Tôn), VI dịch thành 'hắn ấy'. Cần dùng 'Ngài' hoặc 'Hắn' (nếu coi Kim Hoàng là thực thể độc lập) nhưng nhất quán với các dòng trước về cách xưng hô thần linh. 'Hắn ấy' nghe hơi thô và thiếu tôn kính trong bối cảnh tiên hiệp.",
+      "suggestion": "Thay 'hắn ấy' thành 'Ngài' hoặc 'Hắn' (tùy ngữ cảnh, nhưng 'Ngài' an toàn hơn cho thần linh)."
+    },
+    "45": {
+      "issue": "Lỗi chính tả/phiên âm: 'hân ôn' là sai, từ Hán Việt đúng là 'hân ôn' (氤氲) nhưng thường viết là 'hân ôn' hoặc 'hân ôn' tùy ngữ cảnh, tuy nhiên 'hân ôn' không phải từ chuẩn. Từ đúng là 'hân ôn' (氤氲) -> 'hân ôn' (sai) -> 'hân ôn' (đúng: hân ôn). Thực tế từ Hán Việt của 氤氲 là 'hân ôn'. Tuy nhiên, trong văn học thường dùng 'hân ôn' hoặc 'hân ôn'. Kiểm tra lại: 氤氲 = hân ôn. Vậy 'hân ôn' là đúng? Không, 氤 = hân, 氲 = ôn. Vậy 'hân ôn' là đúng. Nhưng câu 'hân ôn quấn quanh đỉnh núi' nghe hơi lạ, thường dùng 'hân ôn bao phủ'. Lỗi lớn hơn là 'tường vân đóa đóa' -> 'tường vân' (祥云) là mây lành, 'đóa đóa' (朵朵) là từng đóa. 'Tường vân đóa đóa' nghe rất cứng và sai cấu trúc từ ghép. Nên sửa thành 'mây lành lượn lờ' hoặc 'tường vân cuồn cuộn'. Ngoài ra, 'phiến lai' (遁来) là từ Hán Việt thuần, nên dùng 'bay đến' hoặc 'phiến đến' cho mượt. 'Phong loan' (峰峦) là từ Hán Việt, nên dùng 'đỉnh núi' hoặc 'núi non'.",
+      "suggestion": "Ngoài Bích Du Cung, có núi có nước, tường vân cuồn cuộn, hân ôn bao phủ đỉnh núi, tự thành một giới, vô số tiên thần yêu quái từ bốn phương tám hướng bay đến, đáp xuống các thung lũng và đỉnh núi, từ xa bái kiến Thượng Thanh Điện, lắng nghe từng câu từng chữ đại đạo luân âm."
+    },
+    "47": {
+      "issue": "Lỗi từ vựng: 'kết già đọa tọa' là cách viết sai chính tả của 'kết già đọa tọa' (跏趺坐). Từ đúng là 'kết già đọa tọa' hoặc 'kết già tọa'. 'Cao mịch' (高漠) là từ Hán Việt, nên dùng 'cao ngạo' hoặc 'lạnh lùng' cho tự nhiên. 'Hỗn độn nan minh' (混沌难明) là từ Hán Việt, nên dùng 'hỗn độn khó lường' hoặc 'hỗn độn mờ mịt'.",
+      "suggestion": "Mạnh Kỳ như một tiên thần bình thường đến nghe đạo, tùy ý kết già tọa, ngẩng mắt nhìn về phía Bích Du Cung, giao tiếp ánh mắt với Linh Bảo Thiên Tôn, nhìn thấy đôi mắt cao ngạo thâm trầm, hỗn độn khó lường kia."
+    },
+    "48": {
+      "issue": "Lỗi dịch nghĩa: 'không trống rỗng' (空荡) nên dịch là 'rỗng không' hoặc 'trống rỗng'. Cụm 'không có “không trống rỗng”' rất lủng củng. 'Cơ ngộ' (际遇) nên dùng 'gặp gỡ' hoặc 'định mệnh' hoặc 'hoàn cảnh'. 'Nắm bắt được một vài manh mối' là đúng nghĩa của 蛛丝马迹.",
+      "suggestion": "Ồ, không hề rỗng không, cũng không biến mất... Những thời đại khác nhau, những hoàn cảnh khác nhau, Mạnh Kỳ cảm thấy bản thân dường như đã nắm bắt được một vài manh mối."
+    },
+    "49": {
+      "issue": "Lỗi từ vựng: 'phiến xuất' (遁出) là từ Hán Việt, nên dùng 'bay đi' hoặc 'lẩn khuất'. 'Nguyên ấn' (烙印) nên dùng 'dấu ấn' hoặc 'ấn ký'.",
+      "suggestion": "Nghĩ một lát, thân ảnh hắn bay đi, đến Ngọc Hư Cung của thời đại này, định gặp lại một lần nữa dấu ấn của Nguyên Thủy."
+    },
+    "50": {
+      "issue": "Lỗi từ vựng: 'cổ lão u thâm' là từ Hán Việt, nên dùng 'cổ xưa thâm trầm'. 'Xuyên qua đại môn' nên dùng 'xuyên qua cổng lớn'. 'Trùng trùng chướng ngại' nên dùng 'trùng trùng trở ngại'. 'Tay chống tam bảo như ý' nên dùng 'tay nâng tam bảo như ý' (托 là nâng/chống lên).",
+      "suggestion": "Trên Côn Luân Sơn, Ngọc Hư Cung cổ xưa thâm trầm, Mạnh Kỳ không chút trở ngại xuyên qua cổng lớn, xuyên qua trùng trùng trở ngại, đến Ngọc Thanh Điện, nhìn thấy vị cổ lão Thiên Tôn tay nâng tam bảo như ý."
+    },
+    "51": {
+      "issue": "Lỗi từ vựng: 'tự hành phi khởi' là từ Hán Việt, nên dùng 'tự bay lên'. 'Hư hóa biến mất' nên dùng 'hóa hư biến mất' hoặc 'tan biến'. 'Lịch sử gia thân' là từ Hán Việt, nên dùng 'lịch sử đè nặng lên mình' hoặc 'gánh vác lịch sử'.",
+      "suggestion": "Không có bất ngờ, hai bên vừa chạm mặt, tam bảo như ý tự bay lên, thân ảnh Nguyên Thủy Thiên Tôn theo đó tan biến, Mạnh Kỳ chỉ thấy lịch sử đè nặng lên mình, gánh vác vai trò “Nguyên Thủy” từ thời khắc này cho đến trước khi Thiên Đình sụp đổ!"
+    },
+    "53": {
+      "issue": "Lỗi từ vựng: 'tư hữu sở tư' là từ Hán Việt, nên dùng 'suy tư' hoặc 'tư lự'.",
+      "suggestion": "“Phía này không có vấn đề...” Mạnh Kỳ suy tư, bất giác hồi đầu nhìn về phía Bích Du Cung."
+    }
+  }
+}

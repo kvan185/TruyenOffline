@@ -1,0 +1,49 @@
+{
+  "id": 1398,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "42": {
+      "issue": "Chinese phrase “道德老师之名” was left untranslated in the Vietnamese line.",
+      "suggestion": "Translate it as “tên Đạo Đức lão sư”."
+    },
+    "45": {
+      "issue": "Vietnamese translation is awkward and contains unclear pronouns and phrases: “kích bạn chém ra nhát đao ấy”, “ba kẻ liên thủ”, “đại đạo chi thụ”.",
+      "suggestion": "Rewrite as: “khi kích bạn chém ra nhát đao ấy, đã định sẵn chỉ có thể tranh giành cơ hội này. Khi Cố Tiểu Tang đạt Bỉ Ngạn, hắn sẽ không cho phép bất kỳ đột phá nào; các ngươi lại muốn đưa đạo hữu tới siêu thoát, ba người hợp lực, có Đạo Đại, hắn e rằng sẽ không thấy kỷ nguyên tiếp theo.”"
+    },
+    "47": {
+      "issue": "Verb “rước” is incorrect in the context “tự rước lấy cái chết”.",
+      "suggestion": "Replace with “tự đón lấy cái chết”."
+    },
+    "50": {
+      "issue": "Typo “cảm khái” should be “cảm kích” or “cảm thán”.",
+      "suggestion": "Use “cảm kích” (or “cảm thán”) instead of “cảm khái”."
+    },
+    "53": {
+      "issue": "Word “nghi hoặc” is a typo; should be “nghi ngờ”.",
+      "suggestion": "Change to “nghi ngờ”."
+    },
+    "60": {
+      "issue": "Phrase “sinh cơ” is incorrect; the proper term is “sinh khí”.",
+      "suggestion": "Replace “sinh cơ” with “sinh khí”."
+    },
+    "61": {
+      "issue": "Word “xâm lăng” is wrong; the correct term is “xâm lấn”.",
+      "suggestion": "Replace with “xâm lấn”."
+    },
+    "65": {
+      "issue": "The translation is confusing and contains nonsensical phrases such as “lá phan cổ xưa, hoang dã của Bàn Cổ”.",
+      "suggestion": "Rewrite to convey the intended meaning clearly, e.g.: “Mạnh Kỳ đứng ở mũi thuyền, nắm lấy cán Tuyệt Đao, biến hóa hình hài Đạo Quả sơ hình của mình thành một lá cờ cổ xưa của Bàn Cổ, hòa quyện với thanh đao bá đạo quấn quanh tia điện tím.”"
+    },
+    "69": {
+      "issue": "Phrase “tia sinh cơ” is inaccurate; should be “tia sinh khí”.",
+      "suggestion": "Replace with “tia sinh khí”."
+    },
+    "70": {
+      "issue": "Multiple wording issues: “WeChat công chúng” should be “WeChat công cộng”, “tài khoản … của ta” is awkward, “hoàn bản” should be “hoàn thành”.",
+      "suggestion": "Revise to: “PS: Ngày mai sẽ bắt đầu đăng tải ngoại truyện trên tài khoản WeChat công cộng, sẽ viết về câu chuyện của các nhân vật phụ. Vì trong phần chính đã khó hòa nhập, tốc độ dự kiến một đến hai bài mỗi tuần. Mong mọi người quan tâm tài khoản WeChat: wuzei1985. Ngoại truyện ngày mai là ‘Nếu một thế không phải huyền huyễn mà là đô thị’. Các thông tin khác sẽ được công bố trong lời cảm ơn hoàn thành vào tối nay hoặc ngày mai.”"
+    }
+  }
+}

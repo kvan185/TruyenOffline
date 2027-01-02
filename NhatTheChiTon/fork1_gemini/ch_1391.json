@@ -1,0 +1,21 @@
+{
+  "id": 1391,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 42,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "20": {
+      "issue": "Lỗi dịch nghĩa: '隔着碧游宫' (cách xa Bích Du Cung / nhìn từ xa qua Bích Du Cung) bị dịch thành 'Cách bức tường Bích Du Cung' (cách bức tường của cung điện), làm mất đi ý nghĩa không gian rộng lớn và sự xa cách giữa hai thực thể.",
+      "suggestion": "Từ xa, xuyên qua lớp tiên khí nghi ngút mịt mùng bao trùm Bích Du Cung, Mạnh Kỳ hướng mắt về phía vầng trăng thanh khiết đang rưới xuống ánh trăng trong trẻo."
+    },
+    "23": {
+      "issue": "Lỗi cấu trúc câu và sai nghĩa: '无须同化药师王佛与圣佛金身都具弱彼岸境界' bị dịch lộn xộn thành 'không cần phải đồng hóa Dược Sư Vương Phật và Thánh Phật Kim Thân đều ở cảnh giới yếu Bỉ Ngạn'. Nguyên văn ý là: Không cần phải đồng hóa (các thực thể) mà Dược Sư Vương Phật và Thánh Phật Kim Thân (đều đã đạt) cảnh giới yếu Bỉ Ngạn. Cụm '都具' (đều có/đều đạt) bị tách rời khỏi danh từ.",
+      "suggestion": "...diễn tấu đến viên mãn đại thần thông Nhất Khí Hóa Tam Thanh, không cần phải đồng hóa Dược Sư Vương Phật và Thánh Phật Kim Thân vốn đều đã đạt cảnh giới yếu Bỉ Ngạn, cũng sẽ giúp cho..."
+    },
+    "30": {
+      "issue": "Lỗi chính tả/tên riêng: '小桑' (Tiểu Tang) bị dịch thành 'tiểu Tàng'. Ngoài ra, 'thân thể yếu ảo' dịch '弱彼岸化身' (hóa thân yếu Bỉ Ngạn) chưa chuẩn xác về thuật ngữ võ hiệp/thần thoại, nên dùng 'hóa thân cảnh giới yếu Bỉ Ngạn' hoặc 'hóa thân yếu Bỉ Ngạn'.",
+      "suggestion": "...nếu như vậy, Tiểu Tang dù lên tới Bỉ Ngạn cũng cô độc không có trợ giúp, còn bị các Cổ Lão Giả khác hạn chế, khó mà đe dọa được hắn một chút nào?"
+    }
+  }
+}

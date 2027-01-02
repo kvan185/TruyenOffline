@@ -1,0 +1,101 @@
+{
+  "id": 1377,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 23,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề “Gậy Gậy” không phản ánh nghĩa của “闷棍”.",
+      "suggestion": "Chương 28: Gậy Đè (hoặc Gậy Cầm)."
+    },
+    "1": {
+      "issue": "Câu dịch “kế nghi binh, đánh đông kích tây, lừa trời qua biển” lủng lẳng, “mày mắt” sai từ.",
+      "suggestion": "…kế ngụ binh, đánh đông kích tây, lừa trời qua biển… mắt tràn đầy..."
+    },
+    "4": {
+      "issue": "“hệ trọng” sai nghĩa, phải là “nghiêm trọng”.",
+      "suggestion": "“Chuyện này nghiêm trọng, ta lập tức dẫn ngươi vào Vạn Thủy Tổ Phủ!”"
+    },
+    "5": {
+      "issue": "“cười ha hả” không chuẩn, nên là “cười ha ha”.",
+      "suggestion": "…cười ha ha: “Đạo hữu mời!”"
+    },
+    "6": {
+      "issue": "“đầu sau chợt dạ dày dữ dội” không hợp nghĩa; nên là “đầu sau chợt đau dữ dội”.",
+      "suggestion": "…đầu sau chợt đau dữ dội, mắt trước lập tức đen tuyền."
+    },
+    "10": {
+      "issue": "“phi thân ra ngoài giới” dùng từ không chuẩn.",
+      "suggestion": "…quay đầu phóng thân ra ngoài giới…"
+    },
+    "11": {
+      "issue": "Câu “đá cho Thân Công Bảo hai cú thật đau” cú pháp lủng lẳng.",
+      "suggestion": "Nếu không muốn trì hoãn, hắn thật sự muốn đá Thân Công Bảo hai cú mạnh."
+    },
+    "12": {
+      "issue": "“Cút đi, cái gì mà đạo hữu mời!” và “lấp nguồn nước mắt biển” không tự nhiên.",
+      "suggestion": "Cút đi, đạo hữu mời! Tin không, bây giờ ta kéo ngươi đi lấp nguồn nước mắt biển?"
+    },
+    "13": {
+      "issue": "“tầm mắt hắn hoa lên” dịch không chuẩn.",
+      "suggestion": "Ánh mắt hắn chói lên, trước mắt xuất hiện hai bóng người..."
+    },
+    "14": {
+      "issue": "Nhiều cụm từ dịch sai: “tiên thiên thần linh Thủy Tổ”, “hoàng bào huyền sắc”, “đạo văn”, “Ân Thương Thành Đường”.",
+      "suggestion": "…một bóng hình xanh thẫm gần như đen, dung mạo cổ xưa uy nghiêm, khí tức hoang dã mênh mông, chân đạp hai con hắc long, tai đeo rắn nước, tay xách thanh bát lăng phảng giống hệt Đàm Bình, chính là bản tôn của hắn, tiên thiên thần linh Thủy Tổ; một bóng hình khác mặc hoàng áo huyền sắc, khí tức hào dạt uy nghi, giữa mày có đạo văn mơ hồ đan xen, tựa quỷ tựa thần, tựa tiên tựa yêu, Đàm Bình chỉ cần nhìn thấy vị này, liền có cảm giác khí vận gia thân, âm đức dày nặng, không thể nhìn thẳng, rõ ràng là Thiên Đế ngang ngược một đời, cuối cùng ngăn cản, Thành Đường."
+    },
+    "15": {
+      "issue": "“奢遮人物” dịch thành “nhân vật kiệt xuất” không đúng nghĩa.",
+      "suggestion": "Hai vị này, một vị gần như là Tạo Hóa giả, một vị là đại thần thông giả hàng đầu…"
+    },
+    "20": {
+      "issue": "Câu dịch “Thanh Việt Giang Thủy Tiên? Hồ Đại Minh con rắn cái?” không tự nhiên, “con rắn cái” lạ.",
+      "suggestion": "…Người hậu duệ rơi rụng của ta và ai? Thanh Việt Giang Thủy Tiên? Hồ Đại Minh con rắn đực?"
+    },
+    "21": {
+      "issue": "“ba bốn trăm con huyết mạch” không đúng nghĩa; nên là “ba bốn trăm con con”.",
+      "suggestion": "…thời kỳ đỉnh thịnh từng có ba bốn trăm con."
+    },
+    "24": {
+      "issue": "“mang vẻ nghi hoặc” sai từ, phải là “mang vẻ nghi ngờ”.",
+      "suggestion": "…mang vẻ nghi ngờ..."
+    },
+    "28": {
+      "issue": "“Ai, xem ra là…” không chuẩn, nên là “À, xem ra là…”.",
+      "suggestion": "À, xem ra là sản vật của đoạn nghiệt duyên phàm trần, gia cẩu không thể ngoại dương, ta sẽ không tiễn Đế Quân ra khỏi Cửu Trọng Thiên."
+    },
+    "36": {
+      "issue": "Câu “Thân Công Bảo phản bội Ngọc Hư Cung, mò vào Cửu Trọng Thiên” dịch lủng lẳng.",
+      "suggestion": "Thân Công Bảo phản bội Ngọc Hư Cung, xâm nhập Cửu Trọng Thiên, là để tìm đến mình..."
+    },
+    "38": {
+      "issue": "Nhiều từ dùng sai: “hậu bối” (nên là “tôi”), “hậu bối nhất định” không hợp ngữ pháp.",
+      "suggestion": "“Xin Đế Quân lượng thứ, đạo hữu Thân Công Bảo tự ý rời khỏi Ngọc Hư Cung, tôi nhất định phải đưa vị ấy về Côn Luân Sơn, kẻo vị Thiên Tôn trách phạt, Đế Quân có lẽ không sợ, nhưng tôi và Thủy Tổ không gánh nổi cơn thịnh nộ của vị Thiên Tôn ấy.”"
+    },
+    "41": {
+      "issue": "Pronoun inconsistency: “phiền hai vị hãy truyền lời cho hắn” mixes “hai vị” (plural) with “hắn” (singular masculine).",
+      "suggestion": "Sử dụng cùng một đại từ, ví dụ: “phiền hai vị hãy truyền lời cho người” hoặc “phiền hai vị hãy truyền lời cho ngươi”."
+    },
+    "42": {
+      "issue": "Câu “vì vốn là kẻ thù thành đạo của Thiên Đế” cú pháp cứng và không rõ nghĩa.",
+      "suggestion": "Sửa thành “vì là kẻ thù đã đạt thành đạo của Thiên Đế”."
+    },
+    "45": {
+      "issue": "Cụm “tiên thiên thần linh” không chuẩn, gây lủng lẳng cho câu.",
+      "suggestion": "Thay bằng “tiên thiên thần linh” → “tiên thiên thần linh” hoặc “tiên thiên thần linh”."
+    },
+    "47": {
+      "issue": "Từ “phản hận” không đúng ngữ cảnh, nên dùng “phản kháng” hoặc “phản đối”.",
+      "suggestion": "Sửa thành “chống lại sự chỉnh sửa và phản kháng”."
+    },
+    "49": {
+      "issue": "Cụm “không thể chấp nhận trong lúc ngắn” lủng lẳng, không tự nhiên.",
+      "suggestion": "Sửa thành “không thể chấp nhận trong thời gian ngắn”."
+    },
+    "53": {
+      "issue": "Câu dài, cấu trúc rối và một số diễn đạt không chuẩn: “cách Bỉ Ngạn một bước cuối cùng”, “đã mở ra tầng trên cùng của Cửu Trọng Thiên”, “đã thành Bỉ Ngạn”.",
+      "suggestion": "Chia thành các câu ngắn hơn và chỉnh sửa: “Tuy rằng trong lịch sử và trong ký ức của Thủy Tổ, lúc này Thiên Đế còn cách Bỉ Ngạn một bước, chưa hoàn toàn mở ra tầng trên cùng của Cửu Trọng Thiên. Phải đợi đến khi Phong Thần hoàn tất, hạ gục Thành Đường, mới thực sự trở thành chủ nhân của thiên địa, mới bắt đầu áp đảo một đời. Khi đã đạt Bỉ Ngạn, quá khứ, hiện tại và tương lai hòa làm một; Thiên Đế trong lịch sử chính là Thiên Đế trong tương lai, là nhân vật lớn của Bỉ Ngạn, không còn sự khác biệt nào.”"
+    }
+  }
+}

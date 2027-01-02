@@ -1,0 +1,145 @@
+{
+  "id": 1382,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 34,
+  "flagged": {
+    "0": {
+      "issue": "VI đoạn [40] có lỗi chính tả \"e rằng\"; cấu trúc câu \"ai chiếm thượng phong, ai rơi vào thế hạ phong\" không tự nhiên.",
+      "suggestion": "Sửa thành \"vậy rằng\" và cân nhắc dùng \"ai chiếm ưu thế, ai rơi vào bất lợi\"."
+    },
+    "1": {
+      "issue": "Câu dịch \"thường nhân vô cảm mà sự căng thẳng bao trùm trong không khí thoắt chốc tan biến\" có cấu trúc lủng lẳng, dùng \"thường nhân\" không phù hợp và \"thoắt chốc\" không cần thiết.; VI đoạn [42] lặp từ \"nương nương\" gây thừa.",
+      "suggestion": "Xóa một \"nương\": \"…phụng pháp chỉ của Yêu Hoàng nương, đến đây hỗ trợ Nhân Hoàng!\""
+    },
+    "2": {
+      "issue": "Dịch \"cứu rút ngắn đi rất nhiều\" không đúng nghĩa; \"bị rút ngắn\" nên dùng \"đã bị rút ngắn\".; VI đoạn [43] cụm \"cục diện vừa rồi còn “nhàn nhã”\" không phù hợp ngữ cảnh, và \"nhàn nhã\" không truyền đạt ý \"đã nhẹ nhàng\".",
+      "suggestion": "Thay bằng \"cục diện vừa rồi còn ‘nhẹ nhàng’\" hoặc \"cục diện vừa rồi vẫn yên bình\"."
+    },
+    "3": {
+      "issue": "Câu \"đang kết thành một vòng trong trận pháp, hợp lực công kích Viêm Lăng Đảo – cửa ngõ dẫn đến Tam Tiêu Đảo\" lủng lẳng, \"cửa ngõ\" không cần thiết và \"công kích\" nên là \"tấn công\".; VI đoạn [46] dịch sai danh từ \"妖皇\" thành \"Yêu Thánh\"; nên giữ nguyên \"Yêu Hoàng\". Ngoài ra, \"cảm giác của các Đại Thánh yêu tộc\" không tự nhiên.",
+      "suggestion": "Sửa thành \"Ý chí của Yêu Hoàng thật kiên quyết… Ngài thực sự không chút quan tâm tới cảm giác của các Đại Thánh Yêu Tộc?\""
+    },
+    "4": {
+      "issue": "Dịch \"sóng trào tựa đỉnh\" không mạch lạc; \"đỉnh\" ở đây là \"đỉnh núi\".; VI đoạn [47] câu dịch không mạch lạc, cụm \"làm giảm cầu không tiến thêm một bước\" gây hiểu lầm và thiếu dấu ngoặc kép kết thúc.",
+      "suggestion": "Sửa thành \"Hay là muốn nhanh chóng đẩy mâu thuẫn lên đỉnh điểm, tranh thủ trước khi A Di Đà Phật và Vô Sinh Lão Mẫu làm giảm cầu không, tiến thêm một bước?\""
+    },
+    "6": {
+      "issue": "Cụm \"hội tụ các tiên nhân hải ngoại và những bậc mạnh ngoại cảnh trong một đại trận, nhưng vô công trở về\" không rõ nghĩa; \"vô công trở về\" nên là \"vô công trở lại\" hoặc \"không đạt được gì\".",
+      "suggestion": "Hội tụ các tiên nhân hải ngoại và những bậc mạnh ngoại cảnh trong một đại trận, nhưng vô công trở lại, không thể khắc chế các cấm pháp dày đặc của Đảo Viêm Lăng."
+    },
+    "7": {
+      "issue": "Dịch \"hô hấp nguyên khí\" không đúng; \"hô hấp\" là động từ không phù hợp, nên dùng \"hít thở\" hoặc \"hô hấp\" không cần thiết.",
+      "suggestion": "Hạ Tú hít thở nguyên khí, khôi phục sức mạnh, cảm thán về cuộc gặp gỡ vừa rồi."
+    },
+    "8": {
+      "issue": "Câu \"nàng trước đây chưa từng có trải nghiệm, hôm nay rốt cuộc cũng được chứng kiến\" lủng lẳng; \"rốt cuộc\" không cần.",
+      "suggestion": "Nàng trước đây chưa từng trải nghiệm, hôm nay cuối cùng cũng được chứng kiến."
+    },
+    "9": {
+      "issue": "Dịch \"đồng bạn xung quanh liền đồng thanh phụ họa tán đồng\" sai nghĩa; \"phụ họa\" không đúng, nên là \"đồng thanh\".",
+      "suggestion": "Lời vừa thốt ra, đồng bạn xung quanh liền đồng thanh tán đồng."
+    },
+    "10": {
+      "issue": "Câu \"Trận pháp còn cách xa cấp Truyền Thuyết mười vạn tám ngàn dặm\" dùng đơn vị không thống nhất; nên dùng \"mươi ngàn\" hoặc \"tám mươi ngàn\".",
+      "suggestion": "Trận pháp còn cách xa cấp Truyền Thuyết mười vạn tám nghìn dặm..."
+    },
+    "11": {
+      "issue": "Dịch \"tăng sự đồng cảm\" không đúng ngữ cảnh; \"đồng cảm\" nên là \"độ đồng bộ\" hoặc \"sự ăn ý\".",
+      "suggestion": "tăng sự ăn ý"
+    },
+    "12": {
+      "issue": "Câu \"đệ tử Ngọc Hư Cung Tôn Vũ, cho đến hiện tại có từng lộ diện, ra tay chưa?\" lủng lẳng; nên là \"đến nay đã từng lộ diện, ra tay chưa?\".",
+      "suggestion": "đến nay đã từng lộ diện, ra tay chưa?"
+    },
+    "13": {
+      "issue": "Dịch \"Lời của Đàm đại ca này ta phục!\" không tự nhiên; \"đại ca\" không phù hợp trong văn phong võ hiệp.",
+      "suggestion": "Lời của Đàm đại ca này tôi phục!"
+    },
+    "14": {
+      "issue": "Cụm \"tùy tiện ra tay là có thể dễ dàng đánh tan thế lực Tam Tiêu Đảo\" dùng \"tùy tiện\" không phù hợp; nên là \"tùy ý\" hoặc \"vô tư\".",
+      "suggestion": "tùy ý ra tay là có thể dễ dàng đánh tan..."
+    },
+    "15": {
+      "issue": "Câu \"có cấp số Bỉ Ngạn\" không đúng; nên là \"có cấp Bỉ Ngạn\".",
+      "suggestion": "có cấp Bỉ Ngạn"
+    },
+    "16": {
+      "issue": "Dịch \"đầu rung động\" cho \"嘴唇翕动\" không chính xác; nên là \"đôi môi rung động\".",
+      "suggestion": "Đàm Bình đôi môi rung động..."
+    },
+    "17": {
+      "issue": "Câu \"rất khó thể hội được nỗi lo lắng và sợ hãi\" dùng \"hội\" sai; nên là \"hiểu\".",
+      "suggestion": "rất khó hiểu được nỗi lo lắng và sợ hãi"
+    },
+    "18": {
+      "issue": "Dịch \"thiên cổ gian nan duy nhất tử\" không đúng; nên là \"thiên cổ gian nan duy nhất là chết\".",
+      "suggestion": "có thể nói ra “thiên cổ gian nan duy nhất là chết”"
+    },
+    "19": {
+      "issue": "Câu \"đương thế Nhân Hoàng phải kiêng dè những thần binh Bỉ Ngạn khác và những đại nhân vật Bỉ Ngạn khác\" lủng lẳng; nên là \"đương thế Nhân Hoàng phải cân nhắc các thần binh Bỉ Ngạn và các đại nhân Bỉ Ngạn khác\".",
+      "suggestion": "đương thế Nhân Hoàng phải cân nhắc các thần binh Bỉ Ngạn và các đại nhân Bỉ Ngạn khác"
+    },
+    "20": {
+      "issue": "Dịch \"đúng lúc họ nghỉ ngơi xong, chấn chỉnh tinh thần\" không tự nhiên; nên là \"khi họ vừa nghỉ ngơi xong, hít hào khí lực\".",
+      "suggestion": "khi họ vừa nghỉ ngơi xong, hít hào khí lực"
+    },
+    "21": {
+      "issue": "Cụm \"Thảm họa tận thế càng thêm sâu nặng\" không hợp nghĩa; nên là \"cơn thảm họa ngày càng trầm trọng\".",
+      "suggestion": "cơn thảm họa ngày càng trầm trọng"
+    },
+    "22": {
+      "issue": "Dịch \"không bao giờ nói lời dọa dẫm vô căn cứ\" không đúng; nên là \"không bao giờ đưa ra lời đe dọa vô căn cứ\".",
+      "suggestion": "không bao giờ đưa ra lời đe dọa vô căn cứ"
+    },
+    "24": {
+      "issue": "Tên bảo vật \"Băng Hỏa Thập Độc Thủy\" sai dịch; 原文 \"冰魄十绝水\" nên dịch \"Nước Băng Hồn Thập Độc\".",
+      "suggestion": "Nước Băng Hồn Thập Độc"
+    },
+    "26": {
+      "issue": "Câu \"cảm nhận được khí tức cường hãn như thú thúy hoang sơ\" lủng lẳng; nên là \"cảm nhận được khí mạnh mẽ như một sinh vật khổng lồ trong hoang dã\".",
+      "suggestion": "cảm nhận được khí mạnh mẽ như một sinh vật khổng lồ trong hoang dã"
+    },
+    "27": {
+      "issue": "Dịch \"nheo mắt lại\" không tự nhiên; nên là \"nhíu mắt\".",
+      "suggestion": "nhíu mắt"
+    },
+    "28": {
+      "issue": "Câu \"trực tiếp lao vào Huyền Hỏa Ngục Hải, lưu diễm bốc lên, mãnh liệt bao phủ lấy hắn\" dùng \"hắn\" không đúng, vì đang nói về Huyền Hỏa Ngục Hải (cái gì).",
+      "suggestion": "trực tiếp lao vào Huyền Hỏa Ngục Hải, lửa diễm bốc lên, mãnh liệt bao phủ nó"
+    },
+    "29": {
+      "issue": "Dịch \"càng thêm minh mẫn, càng thêm trong suốt\" lủng lẳng; nên là \"càng sáng rực, càng trong suốt\".",
+      "suggestion": "càng sáng rực, càng trong suốt"
+    },
+    "30": {
+      "issue": "Cụm \"ma ý bị chôn vùi dưới từng tầng cự thạch\" không chuẩn; nên là \"ý ma bị chôn vùi dưới lớp đá lớn\".",
+      "suggestion": "ý ma bị chôn vùi dưới lớp đá lớn"
+    },
+    "31": {
+      "issue": "Dịch \"đây chính là Bát Cửu Huyền Công, cùng là tuyệt thế\" lủng lẳng; nên là \"đây chính là Bát Cửu Huyền Công, một tuyệt thế\".",
+      "suggestion": "đây chính là Bát Cửu Huyền Công, một tuyệt thế"
+    },
+    "32": {
+      "issue": "Câu \"Quả không hổ là môn hạ Ngọc Hư\" dịch sai; 原文 \"不愧是玉虚门下\" nên là \"Không hổ là môn hạ Ngọc Hư\".",
+      "suggestion": "Không hổ là môn hạ Ngọc Hư"
+    },
+    "33": {
+      "issue": "Dịch \"để nhiều tiên thần và cường giả Ngoại Cảnh dưới trướng kết trận\" lủng lẳng; nên là \"để nhiều tiên thần và cường giả Ngoại Cảnh dưới trướng kết thành trận\".",
+      "suggestion": "để nhiều tiên thần và cường giả Ngoại Cảnh dưới trướng kết thành trận"
+    },
+    "34": {
+      "issue": "Câu \"màu xanh biếc chuyển thành vàng đục\" nên là \"màu xanh biếc chuyển sang vàng đục\".",
+      "suggestion": "màu xanh biếc chuyển sang vàng đục"
+    },
+    "36": {
+      "issue": "Dịch \"Sao vừa bắt đầu đã dùng Cửu Khúc Hoàng Hà Trận?\" không tự nhiên; nên là \"Sao mới bắt đầu đã dùng Cửu Khúc Hoàng Hà Trận?\".",
+      "suggestion": "Sao mới bắt đầu đã dùng Cửu Khúc Hoàng Hà Trận?"
+    },
+    "38": {
+      "issue": "Câu \"Dùng cách nói mà thầy thỉnh thoảng hay trêu đùa: Kịch bản này không đúng rồi!\" lủng lẳng; nên là \"Như thầy thỉnh thoảng trêu đùa: Kịch bản này không đúng!\".",
+      "suggestion": "Như thầy thỉnh thoảng trêu đùa: Kịch bản này không đúng!"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 1378,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 37,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Dòng CN có ký tự lạ \"｀｀し\" cuối câu.",
+      "suggestion": "Xóa bỏ ký tự \"｀｀し\" để câu sạch sẽ."
+    },
+    "8": {
+      "issue": "Dịch \"先天神灵\" thành \"Tiên Thiên Thần Linh\" gây thừa \"Thiên\".",
+      "suggestion": "Sửa thành \"Tiên Thần Linh\"."
+    },
+    "9": {
+      "issue": "Cũng dịch \"先天神灵\" thành \"Tiên Thiên Thần Linh\" tương tự lỗi trên.",
+      "suggestion": "Sửa thành \"Tiên Thần Linh\"."
+    },
+    "11": {
+      "issue": "Cụm \"双股战战\" được dịch là \"run rẩy hai chân\" không tự nhiên.",
+      "suggestion": "Dịch là \"run rẩy\" hoặc \"cả hai chân run rẩy\" tùy ngữ cảnh."
+    },
+    "13": {
+      "issue": "Cụm \"芥子环内\" dịch thành \"giới tử hoàn\" không đúng nghĩa.",
+      "suggestion": "Dịch là \"trong vòng đậu nành\" (hoặc \"trong vòng đậu nành\" tùy ngữ cảnh)."
+    },
+    "18": {
+      "issue": "Cụm \"有 chỗ xoay xở\" không chuẩn tiếng Việt.",
+      "suggestion": "Sửa thành \"có chỗ quay vòng\" hoặc \"có chỗ linh hoạt\"."
+    },
+    "19": {
+      "issue": "Tên \"申公豹\" dịch sai thành \"Thân Công Bảo\".",
+      "suggestion": "Giữ nguyên \"Thân Công Bảo\" hoặc dịch đúng là \"Thân Công Bảo\"."
+    },
+    "20": {
+      "issue": "Tên \"打神鞭\" dịch sai thành \"Trác Thần Thiến\".",
+      "suggestion": "Dịch đúng là \"Đánh Thần Khiên\" hoặc giữ nguyên \"打神鞭\"."
+    },
+    "26": {
+      "issue": "Câu dịch \"清源妙道真君杨戬前往道尊之渡世宝筏取走贫道原本身躯时\" hoàn toàn mất nghĩa, dịch hiện tại không truyền tải nội dung.",
+      "suggestion": "Dịch lại: \"Khi Tịnh Nguyên Diệu Đạo Chân Quân Dương Tiễn lên thuyền Bát Nhã của Đạo Tôn để lấy đi thân thể nguyên thủy của bần đạo…\""
+    },
+    "33": {
+      "issue": "Cụm \"火候\" dịch thành \"thời hỏa\" không tự nhiên.",
+      "suggestion": "Dịch là \"còn thiếu thời gian\" hoặc \"còn thiếu kinh nghiệm\" tùy ngữ cảnh."
+    },
+    "36": {
+      "issue": "Dòng cuối có dấu ngoặc mở \"(\" không có cặp đóng.",
+      "suggestion": "Xóa dấu \"(\" hoặc bổ sung dấu đóng nếu cần."
+    }
+  }
+}

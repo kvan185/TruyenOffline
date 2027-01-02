@@ -1,0 +1,81 @@
+{
+  "id": 1369,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "20": {
+      "issue": "Vietnamese translation missing negation “không”.",
+      "suggestion": "“Ta **không** biết gì cả!”"
+    },
+    "21": {
+      "issue": "Vietnamese uses “sinh cơ” instead of correct “sinh khí”; “cháy xèo xèo” is awkward; “mùi khét lẹt” is acceptable but could be smoother.",
+      "suggestion": "“Thi thể con lợn rơi xuống bề mặt ngôi sao, mất hết sinh **khí**, cháy **rực rỡ**, mùi khét **lan tỏa** khắp nơi.”"
+    },
+    "22": {
+      "issue": "Several awkward or incorrect phrases: “đóng chặt cánh cửa đồng” → “đóng chặt cửa đồng”; “chân tay sau lưng” → “chắp tay sau lưng”; “ẩn nấp khí tức” is nonsensical; “không thể thoát khỏi, và nàng cũng chẳng hề hay biết” should be “không thể tránh, và cô cũng không hề hay biết”.",
+      "suggestion": "“Người phụ nữ xinh đẹp, dáng vẻ uyển chuyển lại **đóng chặt cửa đồng**, **chắp tay** sau lưng, **bắt đầu** bước trên Ngân Hà. Mạnh Kỳ **đi bước** phía sau nàng. Dù nàng thay đổi hướng hay **ẩn nấp**, hắn cũng **không thể tránh**, và **cô** không hề hay biết.”"
+    },
+    "23": {
+      "issue": "Vietnamese “trang viên” is not the usual term for “庄子”.",
+      "suggestion": "“...tiến vào một **trang trại** khá sầm uất.”"
+    },
+    "26": {
+      "issue": "Awkward phrasing “thi hài của Trư Bát Giới mới không bị tro bay khói tan”.",
+      "suggestion": "“...thi hài của Trư Bát Giới mới không bị **tan biến**.”"
+    },
+    "27": {
+      "issue": "Chinese “脚步一抬” translated as “giơ chân”, which is unnatural.",
+      "suggestion": "“...Mạnh Kỳ **bước chân** một lần, quay trở lại thời điểm trước đó...”"
+    },
+    "28": {
+      "issue": "Vietnamese “kết già tọa” is incorrect; should be “ngồi kiết già”. Also “cánh cửa đồng” should be “cửa đồng”.",
+      "suggestion": "“...hắn xuất hiện ngay trước **cửa đồng**, **ngồi kiết già** trong hư không, chờ đợi sự việc xảy ra.”"
+    },
+    "30": {
+      "issue": "Phrase “自过自的” rendered as “cứ sống yên ổn” is acceptable, but “保持这幅模样” translated as “giữ nguyên bộ dạng này” is more natural than “giữ hình dạng này”.",
+      "suggestion": "“…ta cũng chỉ là một tên yêu quái họ Trư, có gì mà sợ? Nếu không phải để giữ **đường lui**, ta **giữ** **bộ dạng** này!”"
+    },
+    "31": {
+      "issue": "Vietnamese “Nói đoạn” is incorrect; should be “Nói lúc”.",
+      "suggestion": "“Nói **lúc** ấy, vị thần ấy đóng chặt cửa xe, ngồi vào vị trí người đánh xe, vung tay mở cánh cửa đồng dẫn ra Ngân Hà.”"
+    },
+    "33": {
+      "issue": "Vietnamese describes the Daoist as “áo hồng sâu thẳm”, while Chinese says “玄袍” (dark/black robe). Also “khí huyết sâu thẳm” is not the best translation for “气息幽深”.",
+      "suggestion": "“...đạo nhân **áo huyền** sâu thẳm, mặt non trẻ, dáng vẻ điển trai, đội vương miện cổ xưa, **khí thế** sâu thẳm vô cùng, như bao trùm mọi sự vật và mọi khả năng...”"
+    },
+    "39": {
+      "issue": "The phrase “能屈能伸” is rendered as “biết co biết duỗi”, which is acceptable but slightly stiff; a smoother version is “có thể uốn cong, có thể duỗi”.",
+      "suggestion": "“Trong nỗi run rẩy, vị thần ấy vội vàng hành lễ, **có thể uốn cong, có thể duỗi**.”"
+    },
+    "41": {
+      "issue": "Vietnamese translation says “bùng lên những tiếng sấm vang dội”, but sấm (thunder) is a sound, not something that “bùng lên”. The original Chinese describes visual thunder (雷霆) and bright silver light.",
+      "suggestion": "Replace with “bùng lên những tia sét chói lóa, bạc trắng rực rỡ, như pháo hoa nổ tung”."
+    },
+    "44": {
+      "issue": "Vietnamese phrase “nứt toác” is a typo; the correct word is “nứt toạc”.",
+      "suggestion": "Sửa thành “nứt toạc”."
+    },
+    "45": {
+      "issue": "The expression “nghịch chưởng” is unnatural in Vietnamese; the Chinese “逆掌” means “đảo ngược chưởng”.",
+      "suggestion": "Thay bằng “đảo ngược chưởng”."
+    },
+    "46": {
+      "issue": "Multiple clumsy or inaccurate renderings:\n- “trước thân tử điện” should be “trước thân điện”.\n- “cứng rắn chém tan” is awkward; better as “cắt đứt”.\n- “tôn Phật Đà lưu ly thanh lam” is acceptable but “tôn” can be omitted.\n- Overall sentence is overly literal and hard to read.",
+      "suggestion": "Mạnh Kỳ đã chuẩn bị sẵn, trước thân điện lóe lên một luồng điện tím rực rỡ, cắt đứt sương mù đỏ đen; đồng thời, thanh khí từ đỉnh đầu phóng ra, hóa thành một vị Phật Đà lưu ly thanh lam, miệng mỉm cười, ngón cái và ngón giữa chạm nhau như đang nhặt hoa, nhẹ nhàng vẫy ra, mang lại giác ngộ tức thời cho tâm linh và làm tạm dừng ánh sáng nội tại."
+    },
+    "49": {
+      "issue": "Vietnamese translation renders “猪嘴大汉的身躯” as “thân hình đại hán mũi lợn”, which is confusing and does not convey the original meaning of “the body of the pig‑like man”.",
+      "suggestion": "Sửa thành “thân hình của Bát Giới (đại hán) bỗng trở nên ảo ảnh, mất đi cốt lõi tồn tại, hóa thành những bọt nước li ti”."
+    },
+    "52": {
+      "issue": "The phrase “thân kim sắc một trượng sáu” misrepresents “丈六金身”. It should convey a golden body six zhang tall.",
+      "suggestion": "Thay bằng “thân kim vàng cao một trượng sáu”."
+    },
+    "54": {
+      "issue": "Redundant wording “lau lau” in “lau lau khóe miệng”.",
+      "suggestion": "Sử dụng “lau nhẹ khóe miệng”."
+    }
+  }
+}

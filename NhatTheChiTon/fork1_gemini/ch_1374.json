@@ -1,0 +1,105 @@
+{
+  "id": 1374,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "1": {
+      "issue": "Câu “cung kính hành lễ” lặp lại nghĩa, gây cứng cáp.",
+      "suggestion": "Dùng “cung kính” hoặc “hành lễ” một trong hai."
+    },
+    "4": {
+      "issue": "“mượn tay di vật” không hợp ngữ pháp, “tay” không cần thiết.",
+      "suggestion": "Sửa thành “mượn di vật”."
+    },
+    "5": {
+      "issue": "“hư ảnh ấn ký” không chuẩn, nên dùng “ảo ảnh ấn ký”.",
+      "suggestion": "Thay “hư ảnh” bằng “ảo ảnh”."
+    },
+    "6": {
+      "issue": "Câu dịch quá cứng và nhiều từ không tự nhiên: “Khí lành cuồn cuộn, mây lành rẽ lối”, “ý tím”, “đạo văn”.",
+      "suggestion": "Chỉnh thành: “Khí lành trào dâng, mây trắng lan tỏa, trước mắt Mạnh Kỳ và Cố Tiểu Tang hiện ra một cung điện như bị hỗn độn bao phủ, mang sắc tím ẩn hiện, kiến trúc cổ xưa thô mộc, Ngũ Đức và Ngũ Hành hoá thành thần thú, tiên禽 bao quanh. Trên bảng hiệu phía trên cánh cửa chính được khắc bằng đạo văn hai chữ lớn.”"
+    },
+    "8": {
+      "issue": "“ý vị thâm trường” sai thành ngữ, nên là “ý vị thâm sâu”.",
+      "suggestion": "Thay “thâm trường” bằng “thâm sâu”."
+    },
+    "10": {
+      "issue": "“đưa Mạnh Kỳ phu thê” chỉ một người, còn Cố Tiểu Tang bị bỏ sót.",
+      "suggestion": "Viết “đưa Mạnh Kỳ và Cố Tiểu Tang lên bậc thềm”."
+    },
+    "11": {
+      "issue": "“trên chính vị chủ tọa” cấu trúc không chuẩn, “bồ đoàn” nên là “bồ đài”.",
+      "suggestion": "Sửa thành “ở vị trí chủ tọa, bồ đài trống rỗng”."
+    },
+    "12": {
+      "issue": "“giọng điệu nghi hoặc” dùng sai từ, phải là “nghi ngờ”.",
+      "suggestion": "Thay “nghi hoặc” bằng “nghi ngờ”."
+    },
+    "14": {
+      "issue": "“chi tiết đến từng sợi lông tơ” không hợp ngữ pháp, gây cứng. ",
+      "suggestion": "Viết lại “từng chi tiết đều phản chiếu trong mắt Mạnh Kỳ”."
+    },
+    "16": {
+      "issue": "“ngoài Mạnh Kỳ phu thê” chỉ một người, thiếu Cố Tiểu Tang.",
+      "suggestion": "Thay thành “ngoài Mạnh Kỳ và Cố Tiểu Tang”."
+    },
+    "18": {
+      "issue": "“phu quân” sai chính tả, nên là “phú quân”.",
+      "suggestion": "Sửa thành “phú quân”."
+    },
+    "19": {
+      "issue": "“Cửu U” không phải tên địa danh chuẩn trong ngữ cảnh, có thể là “Cửu Dương”.",
+      "suggestion": "Kiểm tra nguồn gốc, nếu là “Cửu Dương” thì sửa lại; nếu đúng là “Cửu U” thì giữ nguyên."
+    },
+    "21": {
+      "issue": "Thiếu dấu thanh trong “thong dong”.",
+      "suggestion": "Sửa thành “thông dong”."
+    },
+    "22": {
+      "issue": "Câu dịch quá cứng và có từ ngữ không chuẩn: “Cổ miện trên đỉnh đầu hắn vừa chạm tới, một luồng thanh khí từ Ni Hoàn Cung xông ra, hóa thành một vị Sa Di bạch y môi đỏ răng trắng là Chân Định…”.",
+      "suggestion": "Cân nhắc viết lại: “Vương miện cổ trên đầu hắn vừa chạm tới, một luồng thanh khí từ Ni Hoàn Cung bùng lên, hoá thành vị Sa Di bạch y, môi đỏ răng trắng – Chân Định…”."
+    },
+    "27": {
+      "issue": "Dịch “善哉善哉” thành “Xá lợi xá lợi” không chính xác; “善哉” thường dịch là “tạ lợi”.",
+      "suggestion": "Sửa thành “Tạ lợi tạ lợi”."
+    },
+    "30": {
+      "issue": "Cụm “Đại Đạo Chi Thụ” nên viết thống nhất là “Đại Đạo Chi Thụ” (không cần viết tắt “Chi Thụ”).",
+      "suggestion": "Giữ nguyên “Đại Đạo Chi Thụ” hoặc viết đầy đủ “Cây Đạo Đại”."
+    },
+    "31": {
+      "issue": "Câu quá dài, cấu trúc lủng củng và dùng từ không chuẩn như “Cây Đạo Đại đồng đồng hành”.",
+      "suggestion": "Rút gọn và chỉnh lại: “Cây Đạo Đại đồng đồng hành cùng Hoàng Lão Quân sinh ra, dường như là tông đạo tôn tâm huyết ngưng tụ…”."
+    },
+    "34": {
+      "issue": "Cụm từ “độ thế bảo nhai” không có nghĩa, gây hiểu lầm.",
+      "suggestion": "Thay bằng “bảo thuyền cứu thế” hoặc “bảo thuyền vượt thế”."
+    },
+    "38": {
+      "issue": "Cụm “được duyên pháp của đạo hữu ngươi” lủng củng, không tự nhiên trong tiếng Việt.",
+      "suggestion": "Sửa thành “được duyên pháp của ngươi, đạo hữu”."
+    },
+    "42": {
+      "issue": "Câu dịch \"Lý đại đào cương\" không phản ánh đúng nghĩa của cụm từ Trung Quốc \"李代桃僵\" (nghĩa là \"đổi vị, lừa gạt\").",
+      "suggestion": "Dịch lại thành \"đổi vị lừa gạt\" hoặc \"đổi vị, lừa dối\"."
+    },
+    "46": {
+      "issue": "Câu \"nếu không ta đã có thể mượn đó chém ra ‘Tô Mạnh Thiên Tôn’\" lủng lẳng, cấu trúc không tự nhiên.",
+      "suggestion": "Sửa thành \"nếu không, ta đã có thể dùng nó để chém ra ‘Tô Mạnh Thiên Tôn’\"."
+    },
+    "47": {
+      "issue": "Câu \"làm giảm cầu không là Đông Hoàng Thái Nhất\" không có nghĩa, dịch sai cụm \"做减求空产物\".",
+      "suggestion": "Dịch lại thành \"sản phẩm khác của Đạo Tôn nhằm giảm bớt sự trống rỗng là Đông Hoàng Thái Nhất\"."
+    },
+    "50": {
+      "issue": "Mô tả \"dòng sông thời gian cuồn cuộn rồi lại êm đềm\" mâu thuẫn (cuồn cuộn vs êm đềm).",
+      "suggestion": "Sửa thành \"dòng sông thời gian dâng trào rồi lại êm đềm\" hoặc \"dòng sông thời gian chảy mạnh rồi lại êm đềm\"."
+    },
+    "51": {
+      "issue": "Cụm \"di tích tông đạo tôn\" không chuẩn, gây nhầm lẫn.",
+      "suggestion": "Sửa thành \"di tích Đạo Tôn\" hoặc \"di tích của Đạo Tôn\"."
+    }
+  }
+}

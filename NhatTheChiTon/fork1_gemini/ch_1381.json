@@ -1,0 +1,73 @@
+{
+  "id": 1381,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Sai nghĩa: '一时三刻' (một giờ ba khắc) bị dịch thành 'một khắc' (15 phút), làm sai lệch khoảng thời gian trong văn bản gốc.",
+      "suggestion": "rời khỏi động phủ trước một giờ ba khắc"
+    },
+    "6": {
+      "issue": "Lỗi chính tả/sai từ: 'không mông lung' là cách diễn đạt sai, '空蒙' (không mông) thường dùng để chỉ cảnh vật mờ ảo, sương mù, không phải 'không mông lung' (không mơ hồ).",
+      "suggestion": "nhuộm một lớp sương mù mờ ảo lên Càn Khôn trong tay áo"
+    },
+    "11": {
+      "issue": "Sai nghĩa: '五指虚握' (năm ngón tay nắm hờ/nắm không) bị dịch thành 'nắm chặt', mất đi ý nghĩa 'hư' (không thật, nắm hờ) của nguyên tác.",
+      "suggestion": "lộ ra một nắm đấm năm ngón nắm hờ đầy sức mạnh"
+    },
+    "14": {
+      "issue": "Sai nghĩa: '日月星辰' (mặt trời, mặt trăng, sao) bị dịch thành 'nhật nguyệt, tinh thần', 'tinh thần' là từ chỉ tâm trí, không phải sao (tinh).",
+      "suggestion": "chứa đựng sơn hà, nhật nguyệt, tinh tú"
+    },
+    "21": {
+      "issue": "Sai nghĩa: '素女' (Tố Nữ) là tên riêng của một cõi/loài, bị dịch thành 'cõi tiên nữ thuần khiết' (mô tả tính chất), làm mất tên riêng. '灰飞烟灭' (tro bay khói tan) bị dịch thành 'tan biến thành tro', thiếu phần 'khói' và hơi cứng.",
+      "suggestion": "Nửa cõi Tố Nữ sắp bị biển sấm ngập tràn... cảm nhận nỗi “sợ hãi” tro bay khói tan"
+    },
+    "23": {
+      "issue": "Sai tên riêng: '素女' (Tố Nữ) bị dịch thành 'Tu Nữ'.",
+      "suggestion": "ánh sáng gợn sóng từ nơi cao vô tận của Tố Nữ Tiên Giới trút xuống"
+    },
+    "26": {
+      "issue": "Sai nghĩa: '相当风光' (khá nổi bật/hoành tráng) bị dịch thành 'còn chưa được mạch Huyền Nữ thu nhận' (lẫn lộn với vế sau '还未被...'). Cụm '风光' ở đây chỉ sự thịnh vượng/nổi bật của dòng họ, không phải 'thu nhận'.",
+      "suggestion": "Trận chiến giữa Mạnh Kỳ và Thiên Đế đã diễn ra từ hàng ngàn năm trước, thời kỳ mà mạch Hoan Hỉ còn khá nổi bật, vào giai đoạn sơ kỳ Trung Cổ khi chúng chưa được mạch Huyền Nữ thu nhận, và cả trong thời Thượng Cổ khi Thiên Đình sụp đổ."
+    },
+    "29": {
+      "issue": "Sai tên riêng: '大慈大悲观世音菩萨' (Đại Từ Đại Bi Quán Thế Âm Bồ Tát) bị thiếu 'Đại Từ' trong bản dịch.",
+      "suggestion": "Đại Từ Đại Bi Quán Thế Âm Bồ Tát ngồi trên đài sen"
+    },
+    "33": {
+      "issue": "Sai nghĩa: '快美' (khoái mỹ - vẻ đẹp của sự khoái lạc) bị dịch thành 'khoái lạc', mất đi sắc thái 'mỹ' (đẹp/thú vị) và hơi thô so với văn phong tiên hiệp.",
+      "suggestion": "nghĩ đến khoái mỹ khi thân tâm đều được thỏa mãn"
+    },
+    "40": {
+      "issue": "Sai nghĩa động tác: '一指点出' (một ngón tay điểm ra) bị dịch thành 'điểm một chưởng' (chưởng là nắm đấm/bàn tay, không khớp với 'chỉ' - ngón tay).",
+      "suggestion": "Nàng khẽ điểm một ngón, trúng ngay giữa mi tâm của đồng nữ."
+    },
+    "43": {
+      "issue": "Sai nghĩa từ khóa: '琉璃' (Lâu Ly) là chất liệu thủy tinh/crystal trong Phật giáo, không phải 'lưu ly' (thường dùng cho ngọc lưu ly hoặc tên riêng). 'Phật quang lưu ly' nghe rất lạ và sai ngữ cảnh.",
+      "suggestion": "Bên ngoài, ánh sáng gợn sóng bỗng nhiên rực rỡ, nhưng lại bị nuốt chửng bởi hỗn độn mênh mông vô tận, được Phật quang Lâu Ly gia cố từng lớp."
+    },
+    "45": {
+      "issue": "Lỗi cấu trúc câu và sai nghĩa: '只是烙印的他' (chỉ là ấn ký của hắn) bị dịch thành 'chỉ là ấn ký, hắn đã rút ra...' làm mất đi tính từ mô tả trạng thái (hắn lúc đó chỉ là một ấn ký). 'Bá Vương Tuyệt Dao rực rỡ tử điện' bị đảo lộn trật tự, 'tử điện' (tử điện - sấm sét màu tím) là tính từ bổ nghĩa cho đao, không phải trạng thái rực rỡ chung chung.",
+      "suggestion": "Vài trăm năm trước, khi Mạnh Kỳ lần đầu tiến vào Thiên Trụ Sơn, bái kiến Bất Tử Yêu Thần, hay khi hắn dùng Cửu U hồi cố quang âm, đến khe hở hai giới nơi đây chất vấn Bất Tử Yêu Thần, khi đó chỉ là một ấn ký, hắn đã rút ra Bá Vương Tuyệt Dao tỏa sáng tử điện từ trong tay áo, vận chuyển Đạo Nhất Ấn, lừa trời qua biển, giao phó Bỉ Ngạn tuyệt thế này cho Bất Tử Yêu Thần."
+    },
+    "49": {
+      "issue": "Sai nghĩa nghiêm trọng: '肉色布施' (nhục sắc bố thí - dùng nhục dục/màu sắc để bố thí, thuật ngữ trong bối cảnh Hoan Hỉ/Thái Bổ) bị dịch thành 'phân phát màu thịt' (vô nghĩa). '大补小步药渣零嘴' (thuốc bổ đại bổ, thuốc渣 (bã thuốc) ăn vặt) bị dịch thành 'thuốc bổ nhỏ bé', mất đi ý nghĩa mỉa mai về việc dùng bã thuốc làm đồ ăn vặt trong bối cảnh tu luyện thái bổ.",
+      "suggestion": "Dòng thời gian gầm thét, trào dâng dữ dội, hình bóng Hoan Hỉ Bồ Tát trong lịch sử lần lượt biến thành ảo ảnh mộng ảo, di sản Đạo tông của nàng cũng như giấc mộng xuân, khi tỉnh dậy không còn dấu vết, lan tỏa tới thời kỳ cận cổ, tới thời điểm hiện tại, không còn các thiên nữ dùng nhục sắc bố thí khắp thế gian, cũng không còn sự phân chia kinh điển về bã thuốc đại bổ làm đồ ăn vặt, chỉ có thời gian thu hẹp, sinh ra các Đạo tông mới, phần nào thay thế vai trò của dòng Hoan Hỉ, khiến lịch sử thay đổi không nhiều."
+    },
+    "56": {
+      "issue": "Sai nghĩa thuật ngữ: '反噬' (phản thệ/phản kích - bị phản công lại, tổn thương ngược) bị dịch thành 'hồi đáp' (trả lời), hoàn toàn sai nghĩa trong bối cảnh tu luyện.",
+      "suggestion": "Nhưng đối với Ngài, điều ấy cũng gây ra phản kích, không thể thực hiện một cách dễ dàng."
+    },
+    "58": {
+      "issue": "Sai nghĩa: '算点醒' (tính toán để đánh thức/khơi gợi ký ức) bị dịch thành 'tỉnh ngộ' (sự giác ngộ đạo lý), không khớp với ngữ cảnh hồi tưởng ký ức bị xóa/giả tạo.",
+      "suggestion": "Thấy tình trạng này, Mạnh Kỳ thu hồi tay áo và Bá Vương Tuyệt Dao, để Bất Tử Yêu Thần trở về quỹ đạo ban đầu, đương nhiên, nàng cũng vì thế mà được khơi gợi lại ký ức quá khứ."
+    },
+    "61": {
+      "issue": "Sai nghĩa: '皎洁清辉' (ánh sáng trăng trong trẻo, rực rỡ) bị dịch thành 'ánh trăng... bay rớt' (rơi xuống), 'bay rớt' mang nghĩa tiêu cực hoặc vật lý rơi, không khớp với '清辉' (ánh sáng tỏa ra).",
+      "suggestion": "Chỉ là lúc này, trong Chân Không Gia Hương đã dung hợp Âm Tào Địa Phủ, có ánh trăng trong trẻo tỏa ra, khiến mọi căng thẳng đều tan biến vào hư vô."
+    }
+  }
+}

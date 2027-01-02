@@ -1,0 +1,145 @@
+{
+  "id": 1394,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 34,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch có chèn thừa từ “Cực Cực” và dịch sai cụm “元始庆云垂在孟奇眉心前的混沌幽光”。",
+      "suggestion": "Đối với Bỉ Ngạn mà nói, thời gian và không gian đều không còn là khoảng cách. Ma Phật vươn tay phải, bốn ngón co lại, dùng ngón cái điểm ra “Quyết Thánh Khí Trí”, ngay lúc ấy đã ấn tới trong Ngọc Hư Cung, chạm vào vầng sáng hỗn độn u ám mà Nguyên Thủy Cực Ngân buông xuống trước trán Mạnh Kỳ và đóa kim liên."
+    },
+    "2": {
+      "issue": "Câu dịch “màn nước hỗn độn u ám trước mái hiên nứt toác” không mượt và “toác” là lỗi chính tả; “ngón tay ‘Quyết Thánh Khí Trí’ của Ma Phật sắp điểm trúng tâm trạch hắn” dịch sai “指即将点中他的眉心”。",
+      "suggestion": "Ánh đỏ sẫm và đen kịt lóe lên, kim liên rơi xuống. Mạnh Kỳ dường như vẫn còn chịu ảnh hưởng của cuộc “tấn công bất ngờ” thành công của Hà Mộ và Cửu Ly vừa rồi, phản ứng chậm lại cho đến khi ánh sáng hỗn độn như màn nước trước mái hiên nứt ra, ngón tay “Quyết Thánh Khí Trí” của Ma Phật sắp chạm vào trán hắn, lúc ấy hắn mới đưa hai tay ra: một tay tuyệt đao ảo hình, điện tử sụp đổ, sinh diệt không ngừng; một tay dị quang bốc lên, màu tím‑trắng‑vàng, ba đức hiện ra, lần lượt chặn trước trán và đập vào thân thể tà ác của Ma Phật."
+    },
+    "4": {
+      "issue": "Dịch “Cho ta đi chết đi!” không đúng nghĩa của “给我去死！”.",
+      "suggestion": "Hãy chết đi cho ta!"
+    },
+    "5": {
+      "issue": "“sát na” là lỗi chính tả; “如来逆掌之‘万魔同舞’” nên dịch là “chưởng ngược Như Lai ‘Vạn Ma Đồng Vũ’”.",
+      "suggestion": "Bùm bùm bùm bùm bùm bùm! Tất cả các va chạm đồng thời trong chốc lát, hợp thành một tiếng, chính là chưởng ngược Như Lai “Vạn Ma Đồng Vũ”!"
+    },
+    "6": {
+      "issue": "“tử hạp” là lỗi đánh máy; “cơ thể ma quỷ ngập trong bóng tối đáng sợ” không khớp với “恐惧黑暗的魔躯”.",
+      "suggestion": "Từng đóa kim hoa công đức tàn lụi, từng dải phúc đức tím xám tan rã, từng chùm điện tím âm sét nổ tung, như pháo hoa rực rỡ, làm nổi bật thân thể ma quái đen tối và Mạnh Kỳ đang ngồi khoanh chân bất lực trên vân sàng."
+    },
+    "7": {
+      "issue": "“tam bảo cụ hiện” dịch không chuẩn; “分托人皮木鱼的诸多手臂” dịch sai, nghĩa là “các cánh tay của Ma Phật đang nâng đỡ người bì mộc ngư”.",
+      "suggestion": "Ánh sáng dị quang của hắn lên ba bảo hiện ra, chặn được nhiều cánh tay của Ma Phật đang nâng đỡ người bì mộc ngư; nhưng chưởng điện thần chặn trước trán không ngăn được ngón tay “Quyết Thánh Khí Trí”, bị chạm trúng trán, chỉ có thể nắm chặt cánh tay Ma Phật, ngăn cản ngón tay của Ngài tiến thêm một bước, nghiền nát linh hồn thật, lan tới bản tính linh quang."
+    },
+    "8": {
+      "issue": "“vạn tự ký hiệu” không đúng nghĩa; “红黑逆向万字符” nên dịch là “vạn tự ký hiệu đỏ‑đen ngược chiều”.",
+      "suggestion": "Dù vậy, sức mạnh “Quyết Thánh Khí Trí” dâng trào, hoá thành vạn tự ký hiệu đỏ‑đen ngược chiều, nuốt chửng và đồng hoá, liên tục đâm vào đạo thể của Mạnh Kỳ, như những chiếc răng sắc nhọn đang gặm nhấm."
+    },
+    "10": {
+      "issue": "Câu dịch dài, cấu trúc lủng củng, “Hạo Thiên chi huyết” dịch sai “昊天之血”.",
+      "suggestion": "Ngón tay ấy chậm rãi tiến về phía trước nhưng kiên định, chiếm ưu thế rõ rệt. Ba ấn “Vô Cực”, “Đạo Nhất” và “Khai Thiên” của Mạnh Kỳ lần lượt từ các huyệt đạo hoá thành thần linh đánh ra, nhưng do bị kiềm chế, trước đó đã bị ảnh hưởng bởi máu Hạo Thiên, chỉ cần cây cổ thụ Phù Tang đứng sau Ma Phật nhẹ nhàng lay động là chúng tan biến không dấu vết."
+    },
+    "11": {
+      "issue": "“điên cuồng và hung tợn lộ rõ” không mượt; “几尽失控” dịch sai, nghĩa là “gần như mất kiểm soát”.",
+      "suggestion": "Ma Phật một mắt đỏ một mắt đen, điên cuồng và hung dữ lộ rõ, dốc toàn lực, đè ép hai bàn tay của Mạnh Kỳ từ từ cong lại, gần như mất kiểm soát."
+    },
+    "12": {
+      "issue": "“để lại lại” lặp từ; “đúng thực sụp đổ” dịch sai “形同真正陨落”.",
+      "suggestion": "Ta đã hoàn toàn chôn vùi quá khứ, hiện tại và tương lai của Hoàng Thiên Đế, chỉ để lại một chút sinh khí và ký ức, dựa vào di truyền của Đông Hoàng từ di pháp của Đạo Tôn, lừa dối thiên hạ, gửi gắm tái sinh của bể sấm thời cổ, như thể thực sự đã sụp đổ, để trốn tránh định mệnh của thời đại cuối cùng của thời cổ, để lại làm chủ trời đất, chứng đạt quả đạo, cho ngày nay!"
+    },
+    "13": {
+      "issue": "“Cửu U” không phải “九幽”; “Bỉ Ngạn mạnh nhất” dịch sai “最强彼岸”.",
+      "suggestion": "Chỉ cần nuốt chửng ngươi, đạt được viên mãn, đồng hoá cảnh giới và thần thông của ngươi, sau khi luyện hoá Cửu Dương, lại có thêm sức mạnh của cổ thụ Phù Tang, khi tận thế ập đến, ta sẽ là Bỉ Ngạn mạnh nhất, là chìa khóa mở ra kỷ nguyên tiếp theo!"
+    },
+    "14": {
+      "issue": "“Tam Thanh” dịch không chuẩn; “三清” là “Tam Thanh”.",
+      "suggestion": "Hơn nữa, như vậy thì Tam Thanh không thể siêu thoát; nếu chúng không giúp ta, sẽ cùng nhau chìm đắm, chôn vùi trong tận kiếp!"
+    },
+    "15": {
+      "issue": "“Hằng tỷ năm” không đúng; “亿年” là “tỷ năm”.",
+      "suggestion": "Tỷ năm thời gian trôi qua, ta là một kẻ lẽ ra phải chết từ sớm, nhưng đã sống từ thời cổ tới thời hiện tại như một ác quỷ báo thù!"
+    },
+    "16": {
+      "issue": "“Bố trí” không đúng ngữ cảnh; “布置” ở đây là “chuẩn bị”.",
+      "suggestion": "Chuẩn bị nhiều năm, nhẫn nhịn nhiều năm, chờ đợi nhiều năm, lúc này, còn ai có thể cứu ngươi!"
+    },
+    "17": {
+      "issue": "“thánh” viết sai “thánh” thành “thánh”; “四十颗佛牙” nên dịch là “bốn mươi hàm răng Phật”.",
+      "suggestion": "\"Chân Định Như Lai\" thần thái thanh tĩnh, ngón cái và ngón giữa chạm nhau, nhẹ nhàng phẩy ra, mang theo thanh tịnh Phật quang, quét về phía Ma Phật, nhưng hào quang thuần bạch bùng nổ, không dung nạp bất kỳ tạp chất nào, lập tức trấn áp hắn tại chỗ, và thấy một miệng khổng lồ có bốn mươi hàm răng Phật mở ra nuốt chửng."
+    },
+    "18": {
+      "issue": "“vận chuyển” không đúng nghĩa; “运转” là “vận hành”. “Pháp Thiên Tượng Địa” dịch không chuẩn; nên là “pháp thiên tượng địa”.",
+      "suggestion": "Một nắm đấm nhạt vàng đột ngột tấn công, miệng khổng lồ đáng sợ quấn quanh hào quang thuần bạch bị đánh bay. “Thanh Nguyên Đạo Quân” vận hành, hiện ra pháp thiên tượng địa, chống lại Vô Thượng Chân Phật, nhưng trước mặt “Chân Định Như Lai” lại xuất hiện thêm một bàn tay khổng lồ đỏ sẫm hỗn loạn điên cuồng, chặn lại chưởng “Phổ Độ Chúng Sinh” của hắn."
+    },
+    "19": {
+      "issue": "“cổ thụ Phù Tang vốn có sụp đổ từng tấc” dịch không mượt; “青帝结跏趺坐” nên dịch là “Hoàng Đế Thanh ngồi kiết kiết”.",
+      "suggestion": "Vùng địa giới của cổ thụ Phù Tang vốn đang sụp đổ từng tấc, hòa quyện với hải ngoại tiên giới bị ma khí xâm nhiễm. Hoàng Đế Thanh ngồi kiết kiết, chống lại sự phản kích từ bản nguyên, chậm rãi rút chúng ra, không có thời gian để quan tâm đến chuyện khác."
+    },
+    "20": {
+      "issue": "Câu \"Sơn Hà Xã Tắc Đồ nhờ sự trấn áp của Nhân Hoàng Kiếm và Yêu Thánh Thương, lay lắt trói buộc Phong Thần Thế Giới\" có cấu trúc lủng củng, không rõ chủ ngữ và vị trí của các danh từ riêng.",
+      "suggestion": "Sửa thành: \"Sơn Hà Xã Tắc Đồ được Nhân Hoàng Kiếm và Yêu Thánh Thương trấn áp, khiến Phong Thần Thế Giới lay lắt, bị trói buộc.\""
+    },
+    "21": {
+      "issue": "Cụm \"Hai ánh mắt cao ngạo, đạm nhiên lộ ra\" không tự nhiên trong tiếng Việt; \"cao ngạo\" và \"đạm nhiên\" là từ đồng nghĩa gây lặp ý.",
+      "suggestion": "Viết lại: \"Hai ánh mắt lạnh lùng, đậm chất kiêu ngạo lộ ra\"."
+    },
+    "22": {
+      "issue": "Câu \"cố gắng dùng sự tồn tại của chính mình để kéo chân Bồ Đề Cổ Phật\" dùng từ \"kéo chân\" không đúng ngữ cảnh, gây hiểu lầm.",
+      "suggestion": "Thay bằng \"để kéo Bồ Đề Cổ Phật vào vòng tay\" hoặc \"để làm suy yếu Bồ Đề Cổ Phật\"."
+    },
+    "24": {
+      "issue": "Cụm \"thanh nhã mở miệng\" không hợp ngữ pháp; thường dùng \"thanh nhã nói\" hoặc \"bằng giọng thanh nhã\".",
+      "suggestion": "Sửa thành: \"thanh nhã nói:\""
+    },
+    "25": {
+      "issue": "Câu \"Ma Phật phản bội thành tính\" sai thành ngữ; đúng là \"phản bội bản tính\" hoặc \"phản bội tính cách\".",
+      "suggestion": "Viết lại: \"Ma Phật phản bội bản tính, ám thủ nhiều vô kể, hợp tác với hắn, ta sao có thể không đề phòng?\""
+    },
+    "26": {
+      "issue": "Cụm \"đột nhiên sinh ra dự cảm bất lành\" không tự nhiên; \"sinh ra\" không dùng với \"dự cảm\".",
+      "suggestion": "Thay bằng \"đột nhiên nảy ra một dự cảm bất lành\"."
+    },
+    "28": {
+      "issue": "Câu \"đây là con đường độc nhất vô nhị của ta, làm giảm cầu không\" không rõ nghĩa; \"làm giảm cầu không\" là dịch literal của \"做减求空之路\" nhưng không truyền đạt ý đúng.",
+      "suggestion": "Sửa thành: \"đây là con đường duy nhất của ta, nhằm giảm bớt khát vọng vô thường.\""
+    },
+    "29": {
+      "issue": "Câu \"định thử trong kiếp tận\" không hợp ngữ pháp; \"kiếp tận\" thường đi kèm với \"đến\" hoặc \"trong\" không phù hợp.",
+      "suggestion": "Viết lại: \"định thử trong thời kỳ tận thế\"."
+    },
+    "30": {
+      "issue": "Cụm \"biểu cảm thay đổi tức thì của Chuẩn Đề Đạo Nhân, Huyền Minh Quỷ Đế và Hắc Thiên Đế\" thiếu dấu phẩy phân tách các danh từ riêng, gây khó đọc.",
+      "suggestion": "Thêm dấu phẩy: \"biểu cảm thay đổi tức thì của Chuẩn Đề Đạo Nhân, Huyền Minh Quỷ Đế, và Hắc Thiên Đế\"."
+    },
+    "31": {
+      "issue": "Câu \"tại sao ta phải cứu Nguyên Thủy, Linh Bảo và Đạo Đức chứng đạo quả\" có lỗi lặp \"đạo\" và cấu trúc không mạch lạc.",
+      "suggestion": "Sửa thành: \"tại sao ta phải cứu Nguyên Thủy, Linh Bảo và những người đang theo Đạo Đức để đạt được chứng đạo quả\"."
+    },
+    "32": {
+      "issue": "Cụm \"thu lại tương lai, tại nút thắt hiện tại nhập vào bản thân\" không rõ nghĩa; \"nhập vào bản thân\" lủng củng.",
+      "suggestion": "Viết lại: \"thu lại tương lai, gắn vào thời điểm hiện tại trong thân mình\"."
+    },
+    "33": {
+      "issue": "Câu \"đăng lâm bỉ ngạn\" dùng từ \"đăng lâm\" không đúng; thường nói \"đăng lâm bỉ ngạn\" là \"đi tới bỉ ngạn\".",
+      "suggestion": "Sửa thành: \"đi tới bỉ ngạn\"."
+    },
+    "34": {
+      "issue": "Cụm \"chủ giáo Thiên Tôn của mình\" không nhất quán với danh từ đã dùng trước \"chủ giáo\"; nên dùng \"chủ giáo Thiên Tôn\" hoặc \"Thiên Tôn\".",
+      "suggestion": "Sửa thành: \"chủ giáo Thiên Tôn của mình\"."
+    },
+    "35": {
+      "issue": "Câu \"Ngay khi hắn sắp xa phi\" dùng từ \"xa phi\" không chuẩn; nên dùng \"đi xa\" hoặc \"rời đi\".",
+      "suggestion": "Viết lại: \"Ngay khi hắn sắp rời đi\"."
+    },
+    "36": {
+      "issue": "Câu \"Trước đây có thể lui, lần này lui nữa, còn có đường lui sao?\" lặp từ \"lui\" quá nhiều, gây rối.",
+      "suggestion": "Sửa thành: \"Trước đây có thể rút lui, lần này lại có lối thoát không?\""
+    },
+    "37": {
+      "issue": "Câu dài, cấu trúc phức tạp, có một số từ không cần thiết như \"đến lúc đó, mình chạy đến đâu, trốn ở đâu\"; đồng thời \"chịu tội\" dịch sai \"得罪\".",
+      "suggestion": "Rút gọn: \"Nếu Ma Phật thôn phệ và đồng hóa Chủ Giáo Thiên Tôn, hắn sẽ đạt viên mãn và tiến xa hơn. Khi đó, hắn sẽ trốn tới đâu, và có bỉ ngạn nào sẵn sàng chịu thua Ma Phật khi không liên quan đến tranh giành đạo quả?\""
+    },
+    "39": {
+      "issue": "Cụm \"cuộn trào sát tính cuồn cuộn\" lặp từ \"cuộn\" và \"sát tính\" không phù hợp; \"cuồn cuộn\" thường dùng cho nước, không cho tính cách.",
+      "suggestion": "Sửa thành: \"bùng nổ sức mạnh sát tính, thân thể hóa thành hắc mang, hợp nhất với Minh Hải Kiếm.\""
+    }
+  }
+}

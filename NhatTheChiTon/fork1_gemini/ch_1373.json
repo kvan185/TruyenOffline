@@ -1,0 +1,57 @@
+{
+  "id": 1373,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "33": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Câu dịch tiếng Việt có cấu trúc lủng củng, dùng từ \"giảm bớt và tìm không\" không chuẩn, và \"sản phẩm lớn khác\" không rõ nghĩa; \"Cố Tiểu Tang\" là tên riêng nên không nên dịch; \"Phật Tổ\" và \"Phật Vô Thượng\" không nhất quán với cách dịch chuẩn (Phật Tổ = 佛祖, Phật Vô Thượng = 无上真佛).",
+      "suggestion": "Như vậy, nhiều sự việc dường như có thể được giải thích; thần sấm ngày xưa nay là Ma Phật và mối quan hệ với Nguyên Thủy Thiên Tôn sâu sắc! Thậm chí có thể là nhờ hồ sấm thời cổ, từ thời đại trước lén lút “trốn qua” tới thời đại này, là nhân vật cổ xưa; hoặc cũng có thể là một sản phẩm khác của Nguyên Thủy Thiên Tôn trong việc giảm cầu không, một sản phẩm tương đối bình thường, như Cố Tiểu Tang đối với Phật Tổ, đối với Vô Thượng Chân Phật."
+    },
+    "41": {
+      "issue": "Câu tiếng Việt quá dài, lặp “cho nên” nhiều lần, gây rối; \"đại địch khủng bố\" không đúng ngữ cảnh; \"đạt tựu Bỉ Ngạn\" nên là \"đạt được Bỉ Ngạn\"; \"đối đầu với nguy cơ của Ngài\" không mạch lạc; \"đối kháng\" nên dùng \"đối đầu\"; \"để cho họ hoàn toàn siêu thoát\" không khớp với chủ ngữ (Thiên Đế).",
+      "suggestion": "Cho nên Thiên Đế mới nói rằng Ngài cũng không nắm rõ bí ẩn tiềm ẩn của Lôi Thần, vì vậy Ngài mới có thể dùng thân thể yếu nhỏ kiểm soát sản phẩm khác của Đạo Tôn làm giảm cầu không — Thiên Đạo quái vật. Nhờ đó Ngài mới biết được nhiều bí mật, nhận được sự tin tưởng của Đông Hoàng, Thiên Đế và Ma Chủ. Trên đỉnh Tịnh Độ Phong của A Nan, Ngài mới nói có đại địch khủng hoảng, cảm giác nguy cơ rất lớn, vì tận kiếp muốn hủy diệt tất cả sản phẩm của Đạo Tôn và Phật Tổ làm giảm cầu không, để họ hoàn toàn siêu thoát. Vì vậy Ngài đạt được Bỉ Ngạn khá dễ dàng, thậm chí chưa kịp gặp trở ngại nào."
+    },
+    "43": {
+      "issue": "Dịch \"lợi ích gì từ đó\" không khớp với \"攥取到任何好处\"; \"đối đầu với nguy cơ của Ngài\" dịch sai; \"các thế lực Bỉ Ngạn\" nên là \"các thế lực Bỉ Ngạn khác\"; câu dài, cú pháp lủng củng.",
+      "suggestion": "Nhưng trong lòng Mạnh Kỳ còn có nhiều nghi vấn hơn; nếu phán đoán này là đúng, thì làm sao giải thích việc Lôi Thần và A Nan nhiều lần phản bội? Ngài hầu như không thu được lợi ích gì từ đó, mà việc suy yếu đáng kể các thế lực Bỉ Ngạn khác và đối đầu với nguy cơ của Ngài lại càng trái ngược."
+    },
+    "44": {
+      "issue": "Câu dịch \"bí mật và địa điểm A Nan ẩn giấu ‘ta khác’\" không đúng nghĩa; \"ta khác\" (他我) nên dịch là \"người khác\" hoặc \"các vị\"; cấu trúc câu không mạch lạc.",
+      "suggestion": "Còn việc Nguyên Thủy Thiên Tôn vì sao có thể biết được bí mật và địa điểm A Nan ẩn giấu “người khác” lại càng trở thành một bí ẩn."
+    },
+    "45": {
+      "issue": "Câu \"độc lập\" không rõ đối tượng; \"phà báu độ thế\" dịch sai, nên là \"phà báu độ thế\" (渡世宝筏) hoặc \"phà cứu thế\"; \"có bí mật khác\" thiếu từ \"của\"; cấu trúc câu lủng củng.",
+      "suggestion": "Quan trọng hơn, sau khi mình độc lập, bí mật của Trái Đất chắc chắn sẽ bị phơi bày trước mắt những người Bỉ Ngạn; không khó nhận ra đây là phà báu độ thế của Đạo Tôn, vì sao Thiên Đế còn nói Lôi Thần có bí mật khác."
+    },
+    "46": {
+      "issue": "Câu dịch \"có nghi ngờ lớn\" không đúng; \"thông qua trải nghiệm bản thân\" nên là \"dựa trên trải nghiệm cá nhân\"; \"phán đoán\" nên là \"đánh giá\"; cấu trúc câu không tự nhiên.",
+      "suggestion": "Liệu Ngài có nghi ngờ lớn khi dựa trên trải nghiệm cá nhân để đánh giá Lôi Thần là sản phẩm của Đạo Tôn làm giảm cầu không?"
+    },
+    "47": {
+      "issue": "Dịch \"bảng đổi\" không chuẩn, nên là \"bảng đổi\" (兑换谱) -> \"bảng đổi\"; \"Thất Kiếm Cắt Trời\" nên là \"Thất Kiếm Cắt Trời\" (截天七剑) đúng; \"có thiếu\" cần bổ sung \"một phần\"; \"Cố Tiểu Tang\" là tên riêng không dịch.",
+      "suggestion": "Lúc này, Cố Tiểu Tang cũng truyền âm nói: “Thiếp nhớ trong bảng đổi của Lục Đạo Luân Hồi Chi Chủ, Thất Kiếm Cắt Trời có thiếu một phần.”"
+    },
+    "48": {
+      "issue": "Câu dịch \"có đủ lý do\" không khớp; \"căn bản không cần phải giấu diếm\" nên là \"không cần phải giấu diếm\"; \"đối với người Bỉ Ngạn cấp bậc như Ngài\" cấu trúc lủng củng; \"có đủ lý do\" thừa.",
+      "suggestion": "Nói cách khác, Ma Phật A Nan căn bản không nắm giữ tất cả Thất Kiếm Cắt Trời; việc thu thập toàn bộ Thất Kiếm Cắt Trời đối với người Bỉ Ngạn cấp bậc như Ngài chỉ là cái cớ, không cần phải giấu diếm."
+    },
+    "50": {
+      "issue": "Dịch \"bần đạo\" không chuẩn; \"bái kiến\" nên là \"bái gặp\"; câu thiếu dấu chấm hỏi cuối câu.",
+      "suggestion": "“Không biết bại đạo có thể bái gặp Đạo Tôn được không?”"
+    },
+    "51": {
+      "issue": "Câu dịch \"Ấn ký để lại bên trong là bị Thiên Đạo quái vật chiếm cứ\" không tự nhiên; nên dùng \"được\" thay \"bị\"; \"chiếm cứ\" nên là \"chiếm giữ\"; cấu trúc câu lủng củng.",
+      "suggestion": "Ấn ký để lại bên trong là do Thiên Đạo quái vật chiếm giữ, hay do Ma Phật A Nan?"
+    },
+    "52": {
+      "issue": "Dịch \"Tiên thần cổ lão hành lễ nói\" không chuẩn; \"Tại hạ đi thỉnh ý Đạo Tôn trước\" nên là \"Tôi sẽ đi thỉnh hỏi Đạo Tôn trước\"; thiếu dấu câu cuối câu.",
+      "suggestion": "Tiên thần cổ lão hành lễ nói: “Tôi sẽ đi thỉnh hỏi Đạo Tôn trước.”"
+    }
+  }
+}

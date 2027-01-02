@@ -1,0 +1,69 @@
+{
+  "id": 1387,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 15,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi chính tả/phiên âm: 'tứ diện sở ca' là cách viết sai của thành ngữ 'tứ diện sở ca' (四面楚歌 - Tứ diện Sở ca). Trong tiếng Việt, thành ngữ này thường được giữ nguyên âm Hán Việt là 'Tứ diện Sở ca' hoặc dịch nghĩa là 'bốn mặt đều là quân địch'. Việc viết 'sở' (thanh mẫu o) thay vì 'sở' (thanh mẫu o, nhưng chữ Hán là 楚 - Sở) là lỗi chính tả nghiêm trọng, gây hiểu nhầm về từ gốc.",
+      "suggestion": "Sửa 'tứ diện sở ca' thành 'Tứ diện Sở ca' hoặc 'bốn mặt đều là quân địch'."
+    },
+    "4": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu: 'lưỡi kiếm lấp lánh như lưỡi gươm sắc' là lỗi lặp từ vô nghĩa (lưỡi kiếm... như lưỡi gươm). Nguyên văn '厉芒' (lệ mang) chỉ ánh sáng sắc bén, hung dữ, không phải là hình ảnh lưỡi kiếm. Ngoài ra, 'thân pháp hoá ánh sáng' dịch sai '道体化光' (đạo thể hóa quang - thân thể đạo sĩ hóa thành ánh sáng), 'thân pháp' là thuật ngữ võ thuật khác.",
+      "suggestion": "Sửa thành: 'Trong mắt Thất Sát Đạo Nhân, lệ mang (ánh sáng hung lệ) lóe lên, chứa đựng ý nghĩa giết chóc thuần khiết và nguyên sơ nhất; đạo thể hóa thành ánh sáng, hòa lẫn vào Minh Hải Kiếm ác, dậy lên một luồng kiếm mang u ám có thể tiêu diệt vạn vật...'"
+    },
+    "12": {
+      "issue": "Lỗi dịch nghĩa: 'xấu xa' dịch từ '邪异' (tà dị - tà dị, kỳ quái, quỷ dị). 'Xấu xa' mang nghĩa đạo đức, không phù hợp với ngữ cảnh mô tả bàn tay của Ma Phật mang tính chất quỷ dị, tà ác. Ngoài ra, 'đỏ đen' dịch từ '红黑光泽' (hồng hắc quang sắc - ánh sáng đỏ đen), nên dùng 'ánh sáng đỏ đen' hoặc 'quang sắc đỏ đen' cho đúng.",
+      "suggestion": "Sửa 'đen tối, xấu xa, lấp lánh ánh đỏ đen' thành 'đen kịt, tà dị, lấp lánh quang sắc đỏ đen'."
+    },
+    "14": {
+      "issue": "Lỗi dịch nghĩa: 'đồ chơi' dịch từ '傀儡' (quải lôi - quải lôi/khôi lôi). Trong ngữ cảnh tiên hiệp, 'quải lôi' thường được dịch là 'khôi lôi' hoặc 'con rối', mang ý nghĩa bị thao túng hoàn toàn, không phải 'đồ chơi' (nghĩa nhẹ hơn, mang tính giải trí).",
+      "suggestion": "Sửa 'biến Thất Sát Đạo Nhân thành đồ chơi của mình' thành 'biến Thất Sát Đạo Nhân thành khôi lôi của mình'."
+    },
+    "21": {
+      "issue": "Lỗi dịch nghĩa: 'tương tư kị dè' là lỗi dịch sai hoàn toàn. Nguyên văn '彼此顾忌' (bỉ cố kị) nghĩa là 'lẫn nhau kiêng kỵ', 'lẫn nhau e ngại'. 'Tương tư' nghĩa là nhớ nhung, hoàn toàn sai nghĩa.",
+      "suggestion": "Sửa 'tương tư kị dè' thành 'lẫn nhau kiêng kỵ' hoặc 'lẫn nhau e ngại'."
+    },
+    "30": {
+      "issue": "Lỗi dịch nghĩa nghiêm trọng: 'những giọt sương' dịch từ '点点滴滴' (điểm điểm tích tích - từng chút một, chi tiết nhỏ). 'Giọt sương' là hình ảnh cụ thể, không khớp với nghĩa trừu tượng của 'từng chút một'. Ngoài ra, 'bàn tay khổng lồ của Pháp Thân' dịch sai '佛光巨掌' (Phật quang cự chưởng - bàn tay khổng lồ tỏa Phật quang). 'Pháp Thân' là '法身', còn 'Phật quang' là ánh sáng của Phật.",
+      "suggestion": "Sửa 'những giọt sương mà Kiếm Biển Âm truyền lại' thành 'từng chi tiết nhỏ mà Minh Hải Kiếm truyền lại'; sửa 'bàn tay khổng lồ của Pháp Thân' thành 'bàn tay khổng lồ tỏa Phật quang'."
+    },
+    "35": {
+      "issue": "Lỗi dịch nghĩa: 'ánh sáng ngọc ngà' dịch từ '明净圆满' (minh tịnh viên mãn - sáng sủa, trong sạch, viên mãn). 'Ngọc ngà' là hình dung vật chất, không khớp với ý nghĩa tâm linh/tinh thần của 'minh tịnh'. Ngoài ra, 'mỏng manh' dịch từ '飘渺' (phiêu miểu - phiêu diêu, huyền ảo), 'mỏng manh' mang nghĩa dễ vỡ, không đúng.",
+      "suggestion": "Sửa 'ánh sáng ngọc ngà trong sáng trọn vẹn' thành 'ánh sáng minh tịnh viên mãn'; sửa 'mỏng manh mà bao la' thành 'phiêu diêu mà bao la'."
+    },
+    "37": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "40": {
+      "issue": "Lỗi dịch nghĩa và cấu trúc câu cứng. \"Đầu khi bàng hô\" (当头棒喝) là thành ngữ chỉ lời cảnh tỉnh đột ngột, mạnh mẽ, không phải \"quát lớn như tiếng chuông cảnh tỉnh\" (lặp ý và sai hình ảnh). \"Thần thái mỉm cười\" là cách nói lậm cấu trúc Hán, nên dùng \"nét cười\" hoặc \"vẻ mặt\".",
+      "suggestion": "Đúng lúc ấy, nét cười trên gương mặt Mạnh Kỳ trở nên trang nghiêm, hắn quát lớn như một tiếng sấm cảnh tỉnh:"
+    },
+    "42": {
+      "issue": "Lỗi dịch nghĩa. \"Có ngươi không có ta\" (有你没我) nghĩa là mâu thuẫn đối đầu, không thể cùng tồn tại, không phải \"sống không thấy mặt nhau\" (cách nói quá mức và thiếu chính xác trong ngữ cảnh võ hiệp). \"Mối thù không đội trời chung\" đã bao hàm ý nghĩa này, thêm cụm sau là thừa và sai lệch.",
+      "suggestion": "Quả thật, Nguyên Thủy Thiên Tôn Tô Mạnh và Ma Phật là mối thù không đội trời chung, không thể cùng tồn tại! Thất Sát Đạo Nhân tâm tư xoay chuyển nhanh như chớp, rốt cuộc cũng hạ quyết tâm, cúi đầu cung kính khấu đầu:"
+    },
+    "44": {
+      "issue": "Lỗi dịch nghĩa. \"Vô Cực kéo co\" (无极拉扯) trong ngữ cảnh này nghĩa là sự co rút, thu nhỏ không gian/thời gian do lực Vô Cực, không phải \"kéo co\" (tug-of-war). \"Co rút lại\" đã đủ nghĩa, thêm \"kéo co\" gây hiểu nhầm.",
+      "suggestion": "“Tốt!” Mạnh Kỳ cười ha hả, Thái Thượng Vô Cực Nguyên Thủy Khánh Vân trên đỉnh đầu bay ra, tay áo phất lên, liền thu Thất Sát Đạo Nhân cùng Minh Hải Kiếm vào trong, khiến quá khứ và tương lai của hắn bị lực Vô Cực co rút lại, tránh khỏi bàn tay khổng lồ đang khép lại của Ma Phật, tránh khỏi thanh quang của bia đá phủ xuống, tránh khỏi tiếng “phóng hạ đồ đao” của A Di Đà Phật, cuộn thành một quả cầu hỗn độn, theo bản thể, cũng rơi vào trong tay áo."
+    },
+    "49": {
+      "issue": "Lỗi dịch nghĩa. \"Cây gỗ héo úa không còn sức sống\" (凋零不堪的建木) dịch sai bản chất. \"Kiến Mộc\" (建木) là cây thần thoại, \"điêu linh bất kham\" nghĩa là tàn lụi, héo hon, không phải \"cây gỗ\" (gỗ thường). \"Tầng chín của thiên đàng\" (九重天) nên dịch là \"Cửu Trọng Thiên\" hoặc \"tầng trời thứ chín\" để giữ đúng thuật ngữ tiên hiệp.",
+      "suggestion": "Khi hạ phục Thất Sát Đạo Nhân không thành, Thiên Đế không hề tỏ ra沮丧, mà trở lại Cửu Trọng Thiên, lên đỉnh cao nhất, quay về bên cây Kiến Mộc đang tàn lụi héo hon."
+    },
+    "50": {
+      "issue": "Lỗi chính tả và dùng từ. \"Mãnh liệt chém xuống dưới tiên giới\" thiếu giới từ, nên là \"chém xuống phía dưới tiên giới\". \"Dao quang lấp lánh\" (粼粼刀光) dịch là \"lấp lánh\" được, nhưng \"khuấy động năm tháng huyền ảo vi diệu\" (搅动了玄奥微妙的岁月) nên dịch sát hơn là \"xáo trộn dòng thời gian huyền ảo, vi diệu\".",
+      "suggestion": "Ánh mắt của hắn thâm trầm, bỗng dưng đưa tay phải ra, mãnh liệt chém xuống phía dưới tiên giới một đạo dao quang lấp lánh, xáo trộn dòng thời gian huyền ảo, vi diệu."
+    },
+    "52": {
+      "issue": "Lỗi dịch nghĩa. \"Sống sót bằng cách này\" (茍活) nghĩa là sống lay lắt, tồn tại tạm bợ, không phải \"sống sót\" (survive). \"Khó có thể sống sót\" nghe như sẽ chết, trong khi \"sống sót\" (苟活) nhấn mạnh sự tồn tại yếu ớt, không bền vững.",
+      "suggestion": "Trong quá trình này, cảnh giới càng thấp, chịu ảnh hưởng của vạn cổ quang âm càng nhỏ, mà đến tầng bậc Truyền Thuyết, đã khó có thể tồn tại lay lắt bằng cách này."
+    },
+    "53": {
+      "issue": "Lỗi dịch nghĩa. \"Chết chóc cô quạnh\" (死寂落寞) nên dịch là \"chết chóc, cô quạnh\" hoặc \"im lìm, cô quạnh\". \"Bừng lên sắc màu của sự sống\" (焕发了生的色彩) nên dịch là \"bừng lên sắc màu sinh khí\".",
+      "suggestion": "Vô số Thiên Binh Thiên Tướng, Tinh Quan Thần Quân trở về, giống như đã ngủ một giấc từ thời thượng cổ đến thời điểm hiện tại, khiến tiên giới im lìm, cô quạnh lại bừng lên sắc màu sinh khí, náo nhiệt và ồn ào, chỉ có tầng thứ ba và tầng thứ hai bị Mạnh Kỳ phá hủy, cùng chiến trường giao thủ với Bỉ Ngạn không thể khôi phục lại được."
+    }
+  }
+}

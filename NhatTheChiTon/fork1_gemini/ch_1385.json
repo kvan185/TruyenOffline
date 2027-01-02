@@ -1,0 +1,53 @@
+{
+  "id": 1385,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "40": {
+      "issue": "Sai nghĩa từ vựng: '遁出' (đoạn xuất/đoạn ra) mang nghĩa rời đi bằng thuật pháp, không phải 'lẩn trốn' (trốn chạy vì sợ hãi). '故作姿态' là giả vờ làm bộ, 'giả tạo' hơi chung chung và thiếu sắc thái.",
+      "suggestion": "Thấy bốn vị Bỉ Ngạn đồng loạt xuất hiện, Ngài bỗng nhiên bình thản hành lễ, từ trận nhãn đoạn xuất khỏi Tam Tiêu Đảo, quy hồi Chân Không Gia Hương, chẳng hề có chút do dự hay giả vờ làm bộ nào."
+    },
+    "42": {
+      "issue": "Sai tên riêng/đại từ: 'Chư Tiên Kiếm' là tên trận (Chư Tiên Kiếm Trận), không phải tên thanh kiếm. Thanh kiếm màu xanh là 'Xanh Thanh Chư Tiên Kiếm' hoặc đơn giản là 'Chư Tiên Kiếm màu xanh' nhưng ngữ cảnh 'trói chặt thanh Chư Tiên Kiếm màu xanh' nghe như tên riêng bị sai. Hơn nữa, 'trói chặt' (套住) nên dùng 'xỏ vào' hoặc 'bao trùm' cho đúng hình ảnh vòng tròn (quyền). 'Ý chí kết thúc' dịch '终结之意' hơi cứng, nên là 'ý chí kết liễu' hoặc 'khí tức kết liễu'.",
+      "suggestion": "A Di Đà Phật chắp tay, khẽ niệm một tiếng từ bi, ánh sáng đỏ và đen liền thu lại, hóa thành những thanh cổ kiếm, rơi vào trong tay Ngài; Đạo Đức Thiên Tôn ném ra một vòng tròn sáng lóa, xỏ vào thanh Chư Tiên Kiếm màu xanh, đồng thời vung áo thu lại trận đồ tràn ngập khí tức kết liễu."
+    },
+    "43": {
+      "issue": "Sai chính tả/từ vựng: 'tử khí' (紫气) nên viết hoa 'Tử Khí' hoặc giữ nguyên nhưng cần nhất quán, tuy nhiên lỗi lớn là 'kiếm mang' (剑芒) nên là 'kiếm mang' (mang = hào quang/mũi kiếm), chấp nhận được. Lỗi chính tả: 'triện văn' (篆文) nên viết hoa 'Triện Văn' hoặc giữ nguyên, nhưng 'đạo văn' (道纹) nên là 'Đạo Văn'. Lỗi cấu trúc: 'cắt đứt tương lai, xuyên suốt vô số kỷ nguyên trong quá khứ' dịch '断绝著未来，贯通著以往' hơi lủng củng. 'Đạo văn' hóa thành 'triện văn' là đúng nghĩa (hóa thành chữ triện).",
+      "suggestion": "Ánh sáng trắng cố gắng đoạn xuất, bị Tử Khí quấn lấy, bị Thanh Đế nắm chặt, chỉ thấy kiếm mang cắt đứt tương lai, xuyên suốt vô số kỷ nguyên trong quá khứ, từng Đạo Văn hóa thành những hình dạng khác nhau nhưng cùng một ý nghĩa của Triện Văn:"
+    },
+    "44": {
+      "issue": "Sai âm Hán Việt: '戮' (lục) đọc là 'Lục' trong 'Lục Tiên' (戮仙) là đúng, nhưng cần kiểm tra ngữ cảnh. '戮仙' thường được dịch là 'Lục Tiên' (giết tiên) hoặc 'Lục Tiên Kiếm'. Tuy nhiên, trong ngữ cảnh tên kiếm/trận, 'Lục Tiên' là chấp nhận được. Nhưng nếu là tên riêng 'Lục Tiên' thì cần nhất quán. Lỗi chính tả nhỏ: không có lỗi lớn, nhưng 'Lục Tiên' có thể gây nhầm lẫn với 'Lục' (sáu). Nên giữ nguyên nếu là tên riêng.",
+      "suggestion": "Không cần sửa nếu 'Lục Tiên' là tên riêng đã khóa. Tuy nhiên, nếu là động từ 'giết tiên', nên là 'Lục Tiên!'. Giữ nguyên."
+    },
+    "45": {
+      "issue": "Sai âm Hán Việt: '轰隆' (hông long) là tiếng nổ lớn, dịch là 'Oanh long' là sai. 'Oanh' (轰) là đúng, nhưng 'long' (隆) nên là 'Long' hoặc 'Oanh Long'. Tuy nhiên, 'Oanh long' nghe không tự nhiên. Nên dùng 'Oanh Long!' hoặc 'Ầm ầm!'.",
+      "suggestion": "Oanh Long!"
+    },
+    "46": {
+      "issue": "Sai nghĩa: '逆向万字符' (ký hiệu vạn tự ngược) nên là 'ký hiệu Vạn Tự ngược'. '巨口' (cái miệng khổng lồ) nên là 'khẩu khổng lồ' hoặc 'miệng khổng lồ'. '笑容悠然' (nụ cười ung dung) nên là 'nụ cười ung dung'. Lỗi cấu trúc: 'biến thành Ma Phật A Nan với nụ cười ung dung' hơi dài. Nên là 'biến thành Ma Phật A Nan, nụ cười ung dung'.",
+      "suggestion": "Cửu U biến mất, cái miệng khổng lồ do ký hiệu Vạn Tự ngược tạo thành hóa thành xoáy, đỏ đen xen kẽ, đan xen thành một, rồi một điểm ở trung tâm kéo dài ra, nhanh chóng biến thành Ma Phật A Nan, nụ cười ung dung."
+    },
+    "47": {
+      "issue": "Sai nghĩa: '晦涩' (hối sắc) là tối tăm, khó hiểu, không phải 'u ám'. '身影重重' (thân ảnh trùng trùng) nên là 'thân ảnh chồng chéo' hoặc 'thân ảnh trùng điệp'. '时光长河条条支流的合并' (sự hợp nhất của các nhánh trong dòng sông thời gian) nên là 'sự hợp nhất của các nhánh trong dòng thời gian'.",
+      "suggestion": "Khí tức của Ma Phật A Nan tối tăm và cổ xưa, giống như tà ma cổ xưa nhất tồn tại từ trước khi trời đất hình thành, thân ảnh trùng điệp, dường như xuyên suốt vô số kỷ nguyên, mang theo sự hợp nhất của các nhánh trong dòng thời gian."
+    },
+    "48": {
+      "issue": "Sai nghĩa: '黑色瀑布飞挂' (thác nước đen bay lơ lửng) nên là 'thác nước đen bay lơ lửng' hoặc 'thác nước đen treo lơ lửng'. '属于魔佛一部分的九幽' (Cửu U thuộc về một phần của Ma Phật) nên là 'Cửu U thuộc về một phần của Ma Phật'. '传送和造化' (truyền tống và Tạo Hóa) nên là 'truyền tống và Tạo Hóa'.",
+      "suggestion": "Ngài nhìn Mạnh Kỳ trong Ngọc Hư Cung, mỉm cười, phun ra một hơi, liền thấy thác nước đen bay lơ lửng, từ đó sinh ra một Cửu U hoàn toàn mới, thuộc về một phần của Ma Phật, bên trong từng tà ma ác quỷ lại lần nữa thành hình, bao gồm A Tu La Tổ Sư cùng truyền tống và Tạo Hóa!"
+    },
+    "49": {
+      "issue": "Sai nghĩa: '琉璃剔透' (lưu ly trong suốt) nên là 'lưu ly trong suốt'. '万劫不磨' (vạn kiếp bất mài) nên là 'vạn kiếp bất mài'. '异常强横' (cường hãn dị thường) nên là 'cường hãn dị thường'. '贯通古今' (xuyên suốt cổ kim) nên là 'xuyên suốt cổ kim'.",
+      "suggestion": "Đúng lúc này, Ngài nhìn thấy một tôn Phật màu xanh vàng bay vào Ngọc Hư Cung, lưu ly trong suốt, vạn kiếp bất mài, bất sinh bất diệt, cường hãn dị thường, xuyên suốt cổ kim."
+    },
+    "50": {
+      "issue": "Sai nghĩa: '目光顿时沉了下来' (ánh mắt lập tức trầm xuống) nên là 'ánh mắt lập tức trầm xuống'. '变得冷冽' (trở nên lạnh lẽo) nên là 'trở nên lạnh lẽo'.",
+      "suggestion": "“Thánh Phật...” Ánh mắt của Ma Phật lập tức trầm xuống, trở nên lạnh lẽo."
+    },
+    "51": {
+      "issue": "Sai nghĩa: '刚摆脱了' (vừa thoát khỏi) nên là 'vừa thoát khỏi'. '眼中则满是贪婪与愤恨' (trong mắt thì tràn đầy tham lam và phẫn hận) nên là 'trong mắt thì tràn đầy tham lam và phẫn hận'.",
+      "suggestion": "Trong mắt vị Vô Thượng Chân Phật vừa thoát khỏi Chân Định Như Lai và Chuẩn Đề Đạo Nhân thì tràn đầy tham lam và phẫn hận."
+    }
+  }
+}

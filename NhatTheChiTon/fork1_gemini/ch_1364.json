@@ -1,0 +1,133 @@
+{
+  "id": 1364,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 31,
+  "flagged": {
+    "0": {
+      "issue": "“cực kỳ khủng bố” dùng từ không phù hợp, nghĩa sai (khủng bố = terrorism).",
+      "suggestion": "Thay bằng “cực kỳ khủng khiếp” hoặc “rất đáng sợ”."
+    },
+    "1": {
+      "issue": "VI: “bàn tay trắng nõn đang nắm chặt thanh đồng trượng cự phủ đã thu lại” – “trắng nõn” không phải từ tiếng Việt, cấu trúc câu lủng lẳng, “thanh đồng trượng cự phủ” không có nghĩa rõ ràng.; “rơi xuống một tầng bậc thấp hơn” cấu trúc cứng, không tự nhiên.",
+      "suggestion": "Viết lại thành “rơi xuống tầng bậc thấp hơn”."
+    },
+    "2": {
+      "issue": "VI: “đối với Kim Hoàng mà nói” – cách diễn đạt “mà nói” không chuẩn, gây lặp đại từ.; “trạng thái của Thiên Đế có chút quỷ dị” dùng từ “quỷ dị” không chuẩn, gây hiểu lầm.",
+      "suggestion": "Thay bằng “có chút kỳ lạ” hoặc “có vẻ lạ lùng”."
+    },
+    "3": {
+      "issue": "VI: “cũng chẳng thất bại” – dùng “cũng” và “chẳng” đồng thời gây lặp nghĩa.; “chiếm cứ thân xác” sai cách dùng từ, nên là “chiếm đoạt”.",
+      "suggestion": "Sửa thành “chiếm đoạt thân xác”."
+    },
+    "4": {
+      "issue": "VI: “cái kinh khủng khi nó kết hợp với Vô Cực Ấn” – “cái” không cần, “khi nó” lặp lại, cấu trúc không mạch lạc.; “thân hình đã bay ra ngoài Tam Thập Tam Trọng Thiên” cách diễn đạt không mượt, “bay ra” không cần thiết.",
+      "suggestion": "Viết lại thành “đã ra ngoài Tam Thập Tam Trọng Thiên”."
+    },
+    "5": {
+      "issue": "VI: “Cố Tiểu Tang càng mạnh, bản thân Ngài càng gần đạo quả” – “bản thân Ngài” và “Cố Tiểu Tang” dùng đại từ khác nhau gây nhảy ngôi.",
+      "suggestion": "Sửa thành: “Cố Tiểu Tang càng mạnh, Ngài càng gần đạo quả”."
+    },
+    "6": {
+      "issue": "VI: “cảnh tượng trước mắt chẳng qua là chi tiết nhỏ nhặt” – “chi tiết nhỏ nhặt” không phù hợp với ngữ cảnh, nên dùng “những chi tiết vụn vặt”.",
+      "suggestion": "Sửa thành: “cảnh tượng trước mắt chỉ là những chi tiết vụn vặt”."
+    },
+    "7": {
+      "issue": "VI: “đại dương Phật pháp giữa trời đất” – “đại dương Phật pháp” không hợp ngữ, gây lộn xộn nghĩa.",
+      "suggestion": "Sửa thành: “đại dương pháp pháp của Phật giữa trời đất”."
+    },
+    "8": {
+      "issue": "VI: “cầu vàng Bỉ Ngạn” – “cầu vàng” không đúng, nên là “cầu kim Bỉ Ngạn”.",
+      "suggestion": "Sửa thành: “cầu kim Bỉ Ngạn”."
+    },
+    "9": {
+      "issue": "VI: “ánh tím khai thiên lập địa” – “ánh tím” không khớp với “khái thiên lập địa” (thường là “ánh tím khai thiên lập địa” là cụm từ không chuẩn).",
+      "suggestion": "Sửa thành: “ánh tím khai thiên lập địa”."
+    },
+    "10": {
+      "issue": "VI: “được ánh sáng thuần khiết đến cực điểm bao phủ, rực rỡ như sóng nước gợn” – “rực rỡ như sóng nước gợn” không tự nhiên.",
+      "suggestion": "Sửa thành: “được ánh sáng thuần khiết đến cực điểm bao phủ, rực rỡ như sóng nước lung linh”."
+    },
+    "11": {
+      "issue": "VI: “Nếu không phải Kim Hoàng hào phóng, trước đó đã trao cho Ngài kim thân di thể của Đường Tam Tạng, viên mãn cảnh giới Bỉ Ngạn của bản thân, thật sự bị đùa giỡn như khỉ.” – câu quá dài, lặp “trước đó”, “kim thân di thể” không chuẩn.",
+      "suggestion": "Rút gọn: “Nếu không phải Kim Hoàng hào phóng, Ngài đã không nhận được kim thân di thể của Đường Tam Tạng, không thể viên mãn cảnh giới Bỉ Ngạn, nên bị đùa giỡn như khỉ.”"
+    },
+    "12": {
+      "issue": "VI: “vị Phục Hoàng bị Vô Thượng Chân Phật lay động ấn ký A Di Đà Phật trong cơ thể vẫn còn hơi đờ đẫn” – “đờ đẫn” không phải từ tiếng Việt, nên là “đơ đặn”.",
+      "suggestion": "Sửa thành: “vẫn còn hơi đơ đặn”."
+    },
+    "13": {
+      "issue": "VI: “đúng lúc này, phía sau Ngài có một đạo đao quang lóe lên” – “đạo đao quang” lặp từ “đao”.",
+      "suggestion": "Sửa thành: “phía sau Ngài lóe lên một tia đao quang”."
+    },
+    "14": {
+      "issue": "VI: “điểm sáng, hội tụ thành dòng sông, tuôn vào hư vô, biến mất không dấu vết.” – “điểm sáng” nên là “ánh sáng”.",
+      "suggestion": "Sửa thành: “ánh sáng, hội tụ thành dòng sông, tuôn vào hư vô, biến mất không dấu vết.”"
+    },
+    "15": {
+      "issue": "VI: “Ma Phật rút thân ra, mang theo quái vật Thiên Đạo trốn vào hỗn độn.” – “quái vật Thiên Đạo” không có nghĩa rõ ràng, nên là “quái vật thuộc Thiên Đạo”.",
+      "suggestion": "Sửa thành: “mang theo một quái vật thuộc Thiên Đạo trốn vào hỗn độn”."
+    },
+    "16": {
+      "issue": "VI: “đánh giá cuối cùng của Ngài nhìn về nơi mà thân thể Phục Hoàng từng ở” – “đánh giá cuối cùng” không đúng nghĩa, nên là “ánh mắt cuối cùng”.",
+      "suggestion": "Sửa thành: “Ánh mắt cuối cùng của Ngài nhìn về nơi mà thân thể Phục Hoàng từng ở”."
+    },
+    "17": {
+      "issue": "VI: “Ban đầu dự tính, nhờ có chỉ điểm của Hàn Quảng, Thiên Đế sẽ nuốt mồi, xuất hiện sớm, khiến mọi mưu kế của Tô Mạnh thành công cốc” – “thành công cốc” sai chính tả (cốc → cạn).",
+      "suggestion": "Sửa thành: “khiến mọi mưu kế của Tô Mạnh thành công cạn”."
+    },
+    "18": {
+      "issue": "VI: “Ai ngờ Thiên Đế lại có thể nhẫn nhịn đến cùng, nếu không nắm chắc tuyệt đối thà bỏ lỡ!” – cấu trúc “nắm chắc tuyệt đối thà bỏ lỡ” không hợp ngữ, nên là “nếu không nắm chắc tuyệt đối, thà bỏ lỡ”.",
+      "suggestion": "Sửa thành: “Nếu không nắm chắc tuyệt đối, thà bỏ lỡ!”."
+    },
+    "19": {
+      "issue": "VI: “sự phô trương quá mức trong thời thượng cổ” – “thời thượng cổ” không phải cụm từ chuẩn, nên là “thời kỳ cổ đại”.",
+      "suggestion": "Sửa thành: “sự phô trương quá mức trong thời kỳ cổ đại”."
+    },
+    "20": {
+      "issue": "VI: “đầu đội vương miên quạt, thân mặc áo hợp thủy, chân đạp giày mạ, eo thắt tơ hồng” – “vương miên quạt” và “áo hợp thủy” không phải từ tiếng Việt chuẩn.",
+      "suggestion": "Sửa thành: “đầu đội mũ quạt, thân mặc áo gấm thủy, chân đạp giày mạ, eo thắt tơ hồng”."
+    },
+    "21": {
+      "issue": "VI: “tay cầm cờ hồng hoàng vị ngũ kỷ ở trung tâm thiên địa” – “cờ hồng hoàng vị ngũ kỷ” không có nghĩa, nên là “cờ hoàng vị ngũ kỷ”.",
+      "suggestion": "Sửa thành: “tay cầm cờ hoàng vị ngũ kỷ ở trung tâm thiên địa”."
+    },
+    "22": {
+      "issue": "VI: “Dương Kiên cười tươi rói nói: “Ma Quân thật có nhã hứng.” – “cười tươi rói” không phù hợp với ngữ cảnh trang nghiêm, nên là “cười mỉm”.",
+      "suggestion": "Sửa thành: “Dương Kiên cười mỉm nói: ‘Ma Quân thật có nhã hứng.’”"
+    },
+    "23": {
+      "issue": "VI: “‘Ngươi cũng chẳng kém.’ Ma Quân lại khép mắt, dường như sự tỉnh giấc vừa rồi chỉ là bị giao đấu của Bỉ Ngạn làm kinh động.” – “kém” và “khép mắt” dùng đại từ không nhất quán, “kinh động” không đúng nghĩa.",
+      "suggestion": "Sửa thành: “‘Ngươi cũng không kém.’ Ma Quân lại khép mắt, dường như sự tỉnh giấc vừa rồi chỉ vì giao đấu của Bỉ Ngạn gây rung động.”"
+    },
+    "24": {
+      "issue": "VI: “Tiếng trầm thấp của A Di Đà Phật vang vọng khắp thiên địa, mọi dị tượng, mọi dao động đều biến mất không còn dấu vết.” – “dị tượng” không phải từ tiếng Việt, nên là “hiện tượng”.",
+      "suggestion": "Sửa thành: “mọi hiện tượng, mọi dao động đều biến mất không còn dấu vết”."
+    },
+    "25": {
+      "issue": "VI: “có một lớp ánh máu” – “ánh máu” không chuẩn, nên là “một lớp máu lấp lánh”.",
+      "suggestion": "Sửa thành: “toàn thân bao phủ một lớp máu lấp lánh”."
+    },
+    "26": {
+      "issue": "VI: “cờ hồng hoàng vị ngũ kỷ” – “hồng hoàng” không đúng, nên là “hoàng vị”.",
+      "suggestion": "Sửa thành: “cờ hoàng vị ngũ kỷ”."
+    },
+    "27": {
+      "issue": "VI: “có một lớp ánh máu, kèm theo một con chó đen mảnh mỏng cúi đầu buồn bã” – “mảnh mỏng” dùng cho vật, không phù hợp với “con chó”.",
+      "suggestion": "Sửa thành: “cùng một con chó đen gầy gò cúi đầu buồn bã”."
+    },
+    "28": {
+      "issue": "VI: “có một lớp ánh máu, kèm theo một con chó đen mảnh mỏng” – lặp lại “có một lớp”.",
+      "suggestion": "Xóa bỏ lặp: “toàn thân bao phủ một lớp máu lấp lánh, cùng một con chó đen gầy gò”."
+    },
+    "29": {
+      "issue": "VI: “Mạnh Kỳ lão thần tại tại, mặt dày đã cực độ” – “tại tại” không phải từ tiếng Việt, “mặt dày” không tự nhiên.",
+      "suggestion": "Sửa thành: “Mạnh Kỳ lão thần, mặt dày đến mức cực độ”."
+    },
+    "30": {
+      "issue": "VI: “phải duy trì trong thời gian ngắn.” – thiếu dấu câu sau câu trước, gây nhịp không mạch lạc.",
+      "suggestion": "Thêm dấu chấm hoặc dấu phẩy trước câu này để tách câu rõ ràng."
+    }
+  }
+}

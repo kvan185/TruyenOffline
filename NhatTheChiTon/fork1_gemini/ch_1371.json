@@ -1,0 +1,89 @@
+{
+  "id": 1371,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 3,
+  "flagged_count": 20,
+  "flagged": {
+    "0": {
+      "issue": "VI: “Bá mẫu tốt.” – “Bá” sai, phải là “Bà”.",
+      "suggestion": "Sửa thành “Bà mẫu tốt.”"
+    },
+    "1": {
+      "issue": "Câu dịch \"bên ngoài lớp chướng ngại thời không dày đặc tựa như tường kính\" không đúng nghĩa; từ \"thời không dày đặc\" sai, cần dịch là \"thời không như tường pha lê\".; VI: “ánh mắt nghi hoặc” – “nghi hoặc” không đúng, nên là “nghi ngờ”.",
+      "suggestion": "Sửa thành “ánh mắt nghi ngờ”."
+    },
+    "2": {
+      "issue": "VI: “yêu nữ này” – “yêu” sai, phải là “yểu”.",
+      "suggestion": "Sửa thành “yểu nữ này”."
+    },
+    "3": {
+      "issue": "Câu \"một người một người lại mất đi sẹo trắng, bớt nếp nhăn\" không đúng nghĩa; \"mất đi sẹo trắng\" vô nghĩa, cần dịch \"một người một người lại mất đi sẹo trắng\" → \"một người một người lại mất đi sẹo trắng\" nên sửa thành \"một người một người lại mất đi sẹo trắng\"? Actually cần dịch \"褪去了斑白，少了皱纹\" là \"bỏ đi màu xám, ít nếp nhăn\".; VI: “con trai mẹ rất có nội hàm” – “nội hàm” không phù hợp trong ngữ cảnh, nên dùng “nội lực” hoặc “nội dung”.",
+      "suggestion": "Sửa thành “con trai mẹ rất có nội lực” hoặc “con trai mẹ rất có nội dung”."
+    },
+    "4": {
+      "issue": "Cụm \"mỗi cử chỉ đều sinh tư\" không đúng; \"sinh tư\" không có nghĩa trong tiếng Việt.; VI: “Mạnh Kỳ mở mắt nói dối.” – “mở mắt” không tự nhiên, nên là “mở miệng”.",
+      "suggestion": "Sửa thành “Mạnh Kỳ mở miệng nói dối.”"
+    },
+    "5": {
+      "issue": "Câu \"Trang phục nơi này có một vị bẩm phong cách khác\" có từ \"bẩm\" không đúng và cấu trúc câu lủng lẳng.; VI: “Mẹ hắn” – đại từ “hắn” không phù hợp khi nói về mẹ, gây nhầm lẫn.",
+      "suggestion": "Sửa thành “Mẹ”."
+    },
+    "6": {
+      "issue": "VI: “hắt một cái hắt xì” – lặp từ “hắt”, cách diễn đạt không chuẩn.",
+      "suggestion": "Sửa thành “hắt một tiếng hắt xì”."
+    },
+    "7": {
+      "issue": "VI: Dòng cuối có dấu ngoặc mở “(” không có cặp đóng, gây lỗi cú pháp.",
+      "suggestion": "Xóa dấu ngoặc mở hoặc thêm dấu đóng phù hợp."
+    },
+    "8": {
+      "issue": "Cụm \"sâu sắc hổ thẹn\" sai; \"hổ thẹn\" không phải từ đúng, nên dùng \"xấu hổ\".",
+      "suggestion": "sâu sắc xấu hổ"
+    },
+    "12": {
+      "issue": "Dịch \"sức tự chế mạnh mẽ của Bỉ Ngạn\" sai; \"tự chế\" không đúng nghĩa, cần là \"tự kiểm soát\".",
+      "suggestion": "sức tự kiểm soát mạnh mẽ của Bỉ Ngạn"
+    },
+    "15": {
+      "issue": "Cụm \"nhận một loạt ánh mắt rửa tắm\" dịch sai \"洗礼\"; nên là \"đón nhận ánh mắt rửa lễ\" hoặc \"đón nhận ánh mắt rửa lễ\".",
+      "suggestion": "đón nhận ánh mắt rửa lễ"
+    },
+    "20": {
+      "issue": "Dịch \"ho nhẹ một tiếng\" không đúng với \"咳嗽了一声\"; cần là \"khóc một tiếng\".",
+      "suggestion": "khóc một tiếng"
+    },
+    "21": {
+      "issue": "Dịch \"Con khỉ con\" cho \"小兔崽子\" không phù hợp; nên dùng \"thằng nhóc\" hoặc \"đồ nhóc\".",
+      "suggestion": "đồ nhóc"
+    },
+    "24": {
+      "issue": "Dịch \"biết giấu giếm\" cho \"打埋伏\" sai; nghĩa đúng là \"đặt bẫy\".",
+      "suggestion": "đặt bẫy"
+    },
+    "26": {
+      "issue": "Cụm \"hậu thiên chi tính\" không có nghĩa; cần dịch \"tính sau thiên\" (hậu thiên tính).",
+      "suggestion": "tính sau thiên"
+    },
+    "31": {
+      "issue": "Cụm \"lơ đãng hóa niệm\" không đúng; \"hóa niệm\" không có nghĩa trong ngữ cảnh.",
+      "suggestion": "lơ đãng"
+    },
+    "34": {
+      "issue": "Dịch \"tà dương\" cho \"夕阳\" sai; nên là \"hoàng hôn\".",
+      "suggestion": "hoàng hôn"
+    },
+    "54": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "55": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "56": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    }
+  }
+}

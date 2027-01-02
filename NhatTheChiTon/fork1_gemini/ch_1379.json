@@ -1,0 +1,49 @@
+{
+  "id": 1379,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "40": {
+      "issue": "Sai tên riêng: 'Na Trát' không đúng với từ điển khóa (Nà Zhà = Na Tra). Lỗi chính tả: 'lánh lờ' (có thể là 'lánh lóe' hoặc 'lấp lóe', nhưng 'lánh lờ' không có nghĩa rõ ràng trong ngữ cảnh ánh sáng).",
+      "suggestion": "Đổi 'Na Trát' thành 'Na Tra'. Sửa 'lánh lờ' thành 'lấp lóe' hoặc 'lánh lóe' tùy ngữ cảnh, nhưng 'lấp lóe' phổ biến hơn cho ánh sáng."
+    },
+    "41": {
+      "issue": "Sai đại từ: CN dùng '祂' (Hắn/Thần - dùng cho thần linh), VI dùng 'hắn' (thường dùng cho người thường hoặc nam giới). Trong bối cảnh tiên hiệp, nên dùng 'Hắn' (viết hoa) hoặc 'Thần' để phân biệt, nhưng quan trọng hơn là 'hắn' ở đây dễ gây nhầm lẫn với nhân vật nam bình thường. Tuy nhiên, lỗi lớn hơn là 'thanh bích tuệ quang' dịch gượng, '青碧' là màu xanh biếc, '慧光' là tuệ quang. 'Thanh bích' nghe rất Hán Việt và cứng. Ngoài ra, 'Bồ Đề lay động' dịch '菩提摇曳' hơi thiếu chủ ngữ rõ ràng (cây Bồ Đề).",
+      "suggestion": "Sửa 'hắn' thành 'Hắn' (nếu coi là thần linh) hoặc giữ nguyên nhưng cần nhất quán. Sửa 'thanh bích tuệ quang' thành 'đạo tuệ quang xanh biếc' hoặc 'đạo quang xanh biếc'. Sửa 'Bồ Đề lay động' thành 'cây Bồ Đề lay động'."
+    },
+    "42": {
+      "issue": "Sai tên riêng: 'Na Tra' đúng, nhưng cần kiểm tra lại dòng 40 đã sửa. Dòng này ổn.",
+      "suggestion": "Không cần sửa."
+    },
+    "46": {
+      "issue": "Sai tên riêng: 'Càn Khôn Giới' không có trong từ điển khóa, CN là '昆仑界' (Kunlun Jie = Côn Luân Giới). 'Càn Khôn' là khái niệm khác (Qian Kun).",
+      "suggestion": "Đổi 'Càn Khôn Giới' thành 'Côn Luân Giới'."
+    },
+    "47": {
+      "issue": "Sai nghĩa/lỗi dịch: CN '祂女色' (Hắn mê nữ sắc) bị dịch thành 'Hắn mê đắm nữ sắc' (đúng nghĩa), nhưng câu '被镇压在灵山万古后' (bị trấn áp ở Linh Sơn vạn cổ sau) bị dịch lộn cấu trúc thời gian. CN nghĩa là: Sau khi bị trấn áp ở Linh Sơn suốt vạn cổ... VI dịch: 'bị trấn áp ở Linh Sơn vạn cổ' (thiếu từ 'sau khi' hoặc cấu trúc thời gian rõ ràng). Ngoài ra, '姘头' (tình nhân/ngoại tình) dịch thành 'tình nhân' là ổn, nhưng 'nguyên phối' (vợ chính) và 'tình nhân' (vợ lẽ/ngoại tình) cần phân biệt rõ. CN '原配与姘头' = vợ chính và vợ lẽ/ngoại tình. VI 'nguyên phối và tình nhân' là chấp nhận được. Lỗi chính: 'vạn cổ' là thời gian dài, không phải 'vạn cổ sau' (sau vạn cổ).",
+      "suggestion": "Sửa 'bị trấn áp ở Linh Sơn vạn cổ' thành 'sau khi bị trấn áp ở Linh Sơn suốt vạn cổ'."
+    },
+    "48": {
+      "issue": "Sai từ vựng: 'Hải Đường Xuân Thử' là thành ngữ chỉ cảnh ngủ dậy sau đêm xuân, dịch thành 'cảnh tượng Hải Đường Xuân Thử' là giữ nguyên Hán Việt, nhưng 'diễm lệ' (旖旎) dịch là 'diễm lệ' hơi thiếu, nên dùng 'mê hoặc' hoặc 'dịu dàng'. 'Dị hương' (异香) dịch là 'dị hương' (hương lạ) là đúng, nhưng 'một phái dị hương lan tỏa' nghe cứng. 'Phái' ở đây là 'một loại' (một phái = một loại), không phải 'phái' (sect).",
+      "suggestion": "Sửa 'một phái dị hương lan tỏa' thành 'một mùi hương lạ lan tỏa'. Sửa 'diễm lệ' thành 'mê hoặc' hoặc 'dịu dàng'."
+    },
+    "50": {
+      "issue": "Lỗi dịch âm: '咕噜' (gū lū) là tiếng ọc ọc trong bụng hoặc tiếng nuốt nước bọt, VI dịch 'Ồ ồ' là sai. 'Yết hầu' (喉头) dịch là 'yết hầu' đúng, nhưng 'chuyển động' (蠕动) nên là 'chuyển động' hoặc 'lên xuống'.",
+      "suggestion": "Sửa 'Ồ ồ' thành 'Ùm ừm' hoặc 'Ùm ực' (tiếng nuốt nước bọt). Sửa 'yết hầu Ngưu Ma Vương chuyển động' thành 'yết hầu Ngưu Ma Vương lên xuống'."
+    },
+    "56": {
+      "issue": "Sai tên riêng: 'Ngựa Ma Vương' sai, phải là 'Ngưu Ma Vương'. Lỗi dịch nghĩa: '所有“他我”都失去了力量' (mọi 'hắn và ta' đều mất sức mạnh) dịch thành 'mọi “ta và ngươi” đều mất hết sức mạnh' là sai. CN '他我' ở đây có thể là cách nói ẩn dụ cho 'mọi người' hoặc 'cả hai bên', nhưng 'ta và ngươi' là sai. Nên dịch là 'mọi người' hoặc 'cả hai'.",
+      "suggestion": "Sửa 'Ngựa Ma Vương' thành 'Ngưu Ma Vương'. Sửa 'mọi “ta và ngươi”' thành 'mọi người' hoặc 'cả hai'."
+    },
+    "57": {
+      "issue": "Sai từ vựng: '姹种' (chá chủng) dịch thành 'chá chủng' là giữ nguyên Hán Việt, nhưng 'chá chủng' không có nghĩa rõ trong tiếng Việt. '姹' là đẹp, '种' là giống/hạt. Có thể dịch là 'hạt giống' hoặc 'giống'. 'Tam Sinh Tam Thế Vong Tình Thủy' là tên riêng, giữ nguyên.",
+      "suggestion": "Sửa 'chá chủng' thành 'hạt giống' hoặc 'giống'."
+    },
+    "58": {
+      "issue": "Lỗi dịch: '伸开' (thân khai) dịch thành 'dang rộng' là sai. CN '伸开' ở đây có thể là 'mở ra' (cửa) hoặc 'giơ ra'. Trong ngữ cảnh 'bước đến cửa động phủ, thân khai', có thể là 'mở cửa' hoặc 'giơ tay'. Nhưng 'dang rộng' không phù hợp. Nên là 'mở ra' hoặc 'giơ ra'.",
+      "suggestion": "Sửa 'dang rộng' thành 'mở ra' hoặc 'giơ ra'."
+    }
+  }
+}

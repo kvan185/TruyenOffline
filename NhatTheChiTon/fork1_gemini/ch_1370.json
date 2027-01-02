@@ -1,0 +1,77 @@
+{
+  "id": 1370,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề CN \"苦海难逃\" được dịch sang VN là \"Khổ Hải Nan Đào\" – nghĩa không đúng; nghĩa đúng là \"Khó Hải Nan Thoát\".",
+      "suggestion": "Sửa VI thành: \"Chương 21: Khó Hải Nan Thoát\"."
+    },
+    "6": {
+      "issue": "Trong VI, \"tay cầm gậy sắt nặng nề\" không khớp với từ gốc CN \"金箍棒\" (cây kim cương).",
+      "suggestion": "Thay \"gậy sắt\" bằng \"cây kim cương\" hoặc \"kim cương\"."
+    },
+    "8": {
+      "issue": "Câu VI \"Tay che mắt\" không phản ánh đúng nghĩa của CN \"手搭凉棚\" (đặt tay lên mái che).",
+      "suggestion": "Sửa thành: \"Đặt tay lên mái che, Tề Thiên Đại Thánh và Đấu Chiến Thắng Phật hiện ra ánh sáng kỳ dị, tìm manh mối…\""
+    },
+    "14": {
+      "issue": "Câu VI \"Hắn muốn liên kết với bản thân vào Đại Lôi Âm Tự\" không rõ nghĩa và dịch không chính xác câu Hán \"祂恨不得与本尊联入大雷音寺\".",
+      "suggestion": "Sửa thành: \"Hắn muốn nhập thể cùng bản thân vào Đại Lôi Âm Tự, nhưng cũng hiểu rằng điều đó vô ích.\""
+    },
+    "19": {
+      "issue": "Câu VI \"từ bi làm gốc\" không truyền đạt đúng nghĩa của Hán \"慈悲为怀\".",
+      "suggestion": "Sửa thành: \"với lòng từ bi trong tim\"."
+    },
+    "28": {
+      "issue": "Câu VI \"cây kim cô bổng\" sai chính tả; từ đúng là \"kim cương\".",
+      "suggestion": "Sửa thành \"cây kim cương\"."
+    },
+    "36": {
+      "issue": "Câu VI \"tự nhiên sẽ có vị Thiên Hà Thủy Sư chi thủ mới\" dịch không mạch lạc và không đúng nghĩa của Hán \"自有新的天河水师之首来维持进程\".",
+      "suggestion": "Sửa thành: \"sẽ có vị tướng thủy quân mới của thiên hà đến để duy trì tiến trình.\""
+    },
+    "40": {
+      "issue": "Câu dịch \"Đã không cứu vãn được nữa rồi…\" không tự nhiên, dùng từ \"cứu vãn\" không phù hợp trong ngữ cảnh.",
+      "suggestion": "Đã không thể cứu được nữa…"
+    },
+    "41": {
+      "issue": "Câu \"Mạnh Kỳ ngồi nhìn vào Tề Thiên Đại Thánh...\" sai nghĩa: 原文 \"看着历史里挣扎的齐天大圣与当前痛苦的孙悟空\" nghĩa là \"nhìn hai người (Tề Thiên Đại Thánh và Tôn Ngộ Không hiện thời) đang vật lộn trong lịch sử và trong hiện tại\". Dịch \"ngồi nhìn vào\" không cần \"ngồi\" và \"hiện thời\" nên dịch lại.",
+      "suggestion": "Mạnh Kỳ nhìn hai người – Tề Thiên Đại Thánh đang vật lộn trong lịch sử và Tôn Ngộ Không hiện thời đầy đau khổ – rồi nhẹ nhàng thở dài."
+    },
+    "42": {
+      "issue": "Dịch \"Khổ hải a…\" không tự nhiên, \"a\" là âm thanh không cần dịch.",
+      "suggestion": "“Khổ hải… ”"
+    },
+    "44": {
+      "issue": "Câu dịch quá dài, cấu trúc lủng lẳng, có nhiều lỗi ngữ pháp và từ ngữ không chuẩn: \"chuyện này không phải hoàn toàn vô thu hoạch\" → \"không phải không có thu hoạch nào\", \"kế hoạch phòng bị Thiên Đình\" không rõ nghĩa, \"liên thủ của các Cổ Lão giả\" lộn xộn, \"đảo ngược thời gian, thay đổi lịch sử để cứu Trư Bát Giới\" nên dùng \"đảo ngược thời gian để cứu Trư Bát Giới\". Ngoài ra, \"có quan trọng gì\" nên là \"có ý nghĩa gì\".",
+      "suggestion": "Tất nhiên, đối với hắn, việc này không phải là vô thu hoạch. Thái độ của Ma Phật cho thấy một vấn đề quan trọng: hắn vẫn đang giấu một bí mật vô cùng trọng đại. Việc giết Trư Bát Giới để bịt miệng không phải vì lo sợ Thiên Đình sẽ bị các Cổ Lão tấn công, mà chỉ vì đối phương có thể dò ra một vài manh mối. Nếu không, khi hắn đảo ngược thời gian để cứu Trư Bát Giới, hắn hoàn toàn không cần can thiệp. Thiên Đình sụp đổ đã là định mệnh, còn liên quan tới các Bỉ Ngạn giả, không phải một vụ rò rỉ nhỏ có thể thay đổi được. Nếu chuyện chỉ dừng lại ở đó, sự sống hay chết của Trư Bát Giới có ý nghĩa gì?"
+    },
+    "45": {
+      "issue": "Câu dịch \"các Bỉ Ngạn giả khác\" nên là \"các Bỉ Ngạn giả\" (không cần \"khác\"). \"Lôi Thần mượn tay Cao Thúy Lan\" dịch không đúng: 原文 \"雷神借高翠兰之手\" nghĩa là \"Lôi Thần dùng tay Cao Thúy Lan\". \"kế hoạch phòng bị Thiên Đình bị lộ\" lộn xộn, nên là \"kế hoạch ngăn Thiên Đình bị tấn công bị lộ\". \"đại thần thông của Tạo Hóa\" nên là \"pháp thân của Tạo Hóa\". \"thi hài của một tiểu Thiên Tiên\" nên là \"xác của một thiên tiên nhỏ\". Cuối câu \"nào ngờ lại trúng đích\" không tự nhiên.",
+      "suggestion": "Trước đó, Ngài chắc chắn đã che giấu một số manh mối, khiến các Bỉ Ngạn giả tin rằng Lôi Thần dùng tay Cao Thúy Lan giết Thiên Bồng Nguyên Soái để ngăn Thiên Đình bị tấn công, nên không ai chú ý đến việc này. Còn hắn, vì kiến thức chưa đủ, chưa nghĩ ra cách mượn thể ra tay, và còn băn khoăn tại sao pháp thân của Tạo Hóa không thể tiêu diệt xác của một thiên tiên nhỏ, nên mới đến đây thăm dò, không ngờ lại trúng đích."
+    },
+    "46": {
+      "issue": "Dịch \"Ánh mắt thâm trầm\" không đúng với 原文 \"目光深深\" (ánh mắt sâu sắc). \"trở về Ngọc Hư Cung trong Càn Khôn Giới\" không cần \"trong Càn Khôn Giới\" vì \"昆仑界\" đã là \"cõi Kunlun\"; nên dịch là \"trở về Ngọc Hư Cung thuộc Cõi Kunlun\". \"hiện ra bên cạnh Cố Tiểu Tang đang tu luyện thân xác Bạch Liên Thần Thân\" không chính xác: 原文 \"顾小桑旁边\" chỉ là \"bên cạnh Cố Tiểu Tang\"; \"修炼著那具白莲神身\" nghĩa là \"đang tu luyện thân thể Bạch Liên Thần\".",
+      "suggestion": "Ánh mắt sâu sắc, Mạnh Kỳ trở về Ngọc Hư Cung thuộc Cõi Kunlun, hiện ra bên cạnh Cố Tiểu Tang đang tu luyện thân thể Bạch Liên Thần."
+    },
+    "48": {
+      "issue": "Dịch \"cảm nhận được chút biến đổi trong lịch sử\" không tự nhiên; \"cảm nhận\" nên là \"nhận thấy\". \"Nơi liên quan đến Ma Phật?\" dịch không đúng ngữ cảnh, 原文 \"与魔佛有关的地方？\" là câu hỏi của Cố Tiểu Tang, nên dịch là \"Có phải là nơi liên quan đến Ma Phật?\"",
+      "suggestion": "Cố Tiểu Tang cũng nhận thấy một chút biến đổi trong lịch sử, nghiêng đầu, mỉm cười: “Có phải là nơi liên quan đến Ma Phật?”"
+    },
+    "49": {
+      "issue": "Câu dịch dài, cấu trúc lủng lẳng, nhiều từ không chuẩn: \"đúng vậy, cũng là nơi ta thực sự ra đời\" nên là \"đúng vậy, cũng là nơi tôi sinh ra\". \"Độ Thế Bảo Phạt\" nên giữ nguyên \"Độ Thế Bảo Phạt\". \"Phu nhân muốn truy ngược thời gian ở đó\" không đúng, 原文 \"为夫想回溯那里的时光\" nghĩa là \"tôi muốn quay lại thời gian ở đó\". \"vị đạo hữu nào đã để lại\" nên là \"đạo hữu nào đã để lại\". \"vì sao Ma Phật lại yên tâm giấu ‘hắn ta’ của phu nhân ở đó\" không rõ nghĩa; 原文 \"为何魔佛会将为夫这个‘他我’放心藏在那里\" nghĩa là \"tại sao Ma Phật lại yên tâm giấu tôi (tôi và hắn) ở đó\". Cuối câu \"cũng có thể mượn cơ hội này để thể ngộ bí mật của việc quay về quá khứ\" nên là \"cũng có thể dùng cơ hội này để hiểu được bí mật của việc quay về quá khứ\".",
+      "suggestion": "“Đúng vậy, đây cũng là nơi tôi sinh ra, một ‘Độ Thế Bảo Phạt’. Tôi muốn quay lại thời gian ở đó, xem cuối cùng là đạo hữu nào đã để lại ‘Độ Thế Bảo Phạt’ này, và tại sao Ma Phật lại yên tâm giấu tôi ở đó. Còn ngươi, cũng có thể dùng cơ hội này để hiểu bí mật của việc quay về quá khứ.” Mạnh Kỳ chậm rãi nói."
+    },
+    "50": {
+      "issue": "Câu dịch \"tay phải chống cằm, ánh mắt lưu ly\" không đúng: 原文 \"右手托著脸颊，眼波流媚\" nghĩa là \"tay phải đặt lên má, ánh mắt quyến rũ\". \"Nghe vậy, Cố Tiểu Tang ung dung quay người\" không cần \"ung dung\"; \"quay người\" đã có trong 原文 \"好整以暇转身\" (quay người một cách thư thái).",
+      "suggestion": "Nghe vậy, Cố Tiểu Tang quay người, tay phải đặt lên má, ánh mắt quyến rũ, cười duyên."
+    },
+    "51": {
+      "issue": "Câu dịch \"từ vô mai cẩu hợp\" không đúng nghĩa: 原文 \"从无媒茍合\" nghĩa là \"từ việc không có trung gian mà tự ý hợp lại\". Nên dịch là \"từ việc không có trung gian mà tự ý kết hợp\". \"gặp cha mẹ hai bên\" không đúng ngữ cảnh, 原文 \"见父母\" ở đây ám chỉ \"gặp cha mẹ (của người khác)\" trong bối cảnh \"đi đến nơi sinh ra\".",
+      "suggestion": "“Đây có phải là từ việc không có trung gian mà tự ý hợp lại, rồi gặp cha mẹ không?”"
+    }
+  }
+}

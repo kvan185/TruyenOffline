@@ -1,0 +1,93 @@
+{
+  "id": 1393,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 109,
+  "auto_qc_count": 8,
+  "flagged_count": 21,
+  "flagged": {
+    "3": {
+      "issue": "Dính từ convert: 'nham động'",
+      "suggestion": ""
+    },
+    "10": {
+      "issue": "Còn sót chữ Hán; Lọt từ tiếng Trung '冉冉' (nhiễm nhiễm) chưa được dịch sang tiếng Việt, gây lỗi chính tả/cấu trúc.",
+      "suggestion": "Thay 'nâng nàng冉冉 dâng lên' thành 'nâng nàng chầm chậm dâng lên' hoặc 'nâng nàng bay vút lên'."
+    },
+    "17": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "19": {
+      "issue": "Sai chính tả/phiên âm: 'Ngũ Kỷ Hạnh Hoàng Kỳ' là cách viết sai cho '戊己杏黄旗' (Ngũ Kỷ Hạnh Hoàng Kỳ -> Ngũ Kỷ Hạnh Hoàng Kỳ? Không, 戊=Ngũ, 己=Kỷ, 杏=Hạnh, 黄=Hoàng, 旗=Kỳ. Nhưng 'Ngũ Kỷ' nghe rất lạ, thường dịch là 'Ngũ Kỷ' hoặc giữ nguyên âm Hán Việt chuẩn. Tuy nhiên, lỗi lớn hơn là 'Minh Hải Kiếm' (冥海剑) -> 'Minh Hải' là âm Hán Việt đúng, nhưng 'Ngũ Kỷ Hạnh Hoàng Kỳ' cần kiểm tra lại. Thực tế 戊 (Ngũ) 己 (Kỷ). Nhưng trong văn học, 'Ngũ Kỷ' ít dùng, thường là 'Ngũ Kỷ' hoặc 'Ngũ Kỷ'. Lỗi chính tả rõ ràng nhất là 'Ngũ Kỷ' viết hoa lộn xộn hoặc sai âm. Hãy xem xét lại: 戊 (Ngũ) 己 (Kỷ). 'Ngũ Kỷ' là đúng âm. Nhưng 'Hạnh Hoàng' (杏黄) là đúng. Vấn đề là 'Ngũ Kỷ' nghe như tên riêng. Lỗi chính tả thực sự là 'Ngũ Kỷ' -> 'Ngũ Kỷ' (không có lỗi chính tả rõ ràng nếu chấp nhận âm Hán Việt). Tuy nhiên, 'Minh Hải Kiếm' -> 'Minh Hải' (冥) là đúng. \n\nKiểm tra lại dòng 19: 'Ngũ Kỷ Hạnh Hoàng Kỳ'. 戊 (Ngũ) 己 (Kỷ). Đúng. \nNhưng nhìn kỹ: 'Ngũ Kỷ' -> 'Ngũ Kỷ'. \nCó lỗi chính tả không? 'Ngũ Kỷ' viết hoa. \nLỗi khác: 'Minh Hải Kiếm' -> 'Minh Hải' (冥). \nThực ra, lỗi chính tả rõ ràng nhất trong tập này là dòng 10 (冉冉). \nDòng 19: 'Ngũ Kỷ Hạnh Hoàng Kỳ' -> 'Ngũ Kỷ' (戊己). \nCó thể chấp nhận. \nNhưng dòng 32: 'phủ kín蒼 thiên' -> Lọt chữ Hán '蒼' (Xanh/Thiên). Cần dịch là 'xanh' hoặc 'trời xanh'.",
+      "suggestion": "Thay 'phủ kín蒼 thiên' thành 'phủ kín trời xanh' hoặc 'phủ kín cửu tiêu'."
+    },
+    "32": {
+      "issue": "Còn sót chữ Hán; Lọt chữ Hán '蒼' trong cụm 'phủ kín蒼 thiên'.",
+      "suggestion": "Thay 'phủ kín蒼 thiên' thành 'phủ kín trời xanh' hoặc 'phủ kín cửu tiêu'."
+    },
+    "43": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '浩浩荡荡' (hạo hạo đàng đàng) chưa dịch sang tiếng Việt.",
+      "suggestion": "Thay '浩浩荡荡' bằng 'hạo hạo đàng đàng' hoặc 'lớn lao'."
+    },
+    "45": {
+      "issue": "Dịch sai nghĩa '承附' (chéng fù - nâng đỡ/chứa đựng) thành 'chắp nhận' (lỗi chính tả/dùng từ lạ). 'Quang Âm Chi Dao' nên dịch là 'Thanh Quang Chi Dao' hoặc 'Thời Quang Chi Dao' cho tự nhiên hơn, nhưng lỗi chính là 'chắp nhận'.",
+      "suggestion": "Thay 'chắp nhận' bằng 'nâng đỡ' hoặc 'chứa đựng'. Ví dụ: 'nắm giữ Kiến Mộc nâng đỡ vạn giới giáng xuống'."
+    },
+    "46": {
+      "issue": "Cấu trúc câu lộn xộn, sai chủ ngữ. 'kẻ dẫn đầu đánh vào... chính là Nguyên Thủy Thiên Tôn' bị tách rời khỏi ngữ cảnh 'ngắm nhìn'. Ý gốc: Người đang lãnh đạm nhìn xuống Ngài (Thiên Đế) chính là Nguyên Thủy Thiên Tôn (người đã từng đánh vào Cửu Trọng Thiên).",
+      "suggestion": "Sửa lại cho rõ nghĩa: 'Ánh mắt của Ngài u lạnh rợn người, dường như quay về quá khứ, khi kẻ dẫn đầu đánh vào tầng trên cùng của Cửu Trọng Thiên, lãnh đạm nhìn xuống chính Ngài, chính là Nguyên Thủy Thiên Tôn.'"
+    },
+    "47": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Lọt tiếng Trung '定住了' (định trụ liễu - giữ chặt/định lại).",
+      "suggestion": "Thay '定住了' bằng 'định lại' hoặc 'giữ chặt'."
+    },
+    "58": {
+      "issue": "Dịch sai từ '迷惑' (mê hoặc - bối rối/không hiểu) thành 'mê hoặc' (thường mang nghĩa bị quyến rũ/sai lầm). Trong ngữ cảnh Thất Sát Đạo Nhân không hiểu ý Ma Phật, nên dùng 'bối rối' hoặc 'hoang mang'.",
+      "suggestion": "Thay 'mê hoặc' bằng 'bối rối' hoặc 'hoang mang'."
+    },
+    "61": {
+      "issue": "Dịch sai '正真' (chính chân - thực sự/quả thật) thành 'chính là' (là). Câu 'Đạo hữu chính là tự tin đầy đủ' nghe rất cứng và sai ngữ pháp. Ý gốc: 'Đạo hữu quả thật rất tự tin'.",
+      "suggestion": "Thay 'chính là' bằng 'quả thật' hoặc 'thực sự'. Ví dụ: 'Đạo hữu quả thật rất tự tin.'"
+    },
+    "70": {
+      "issue": "Dịch sai '执意' (chấp ý - kiên quyết/quyết tâm) thành 'chấp niệm' (chấp niệm - sự bám víu tâm linh). 'Chấp niệm' không phù hợp với ngữ cảnh một câu nói mang tính thách thức/không cam lòng.",
+      "suggestion": "Thay 'chấp niệm' bằng 'kiên quyết' hoặc 'quyết tâm'."
+    },
+    "73": {
+      "issue": "Dịch sai '本纪元' (bản kỷ nguyên - kỷ nguyên hiện tại/này) thành 'bản nguyên kiếp' (bản nguyên - nguyên thủy). 'Bản nguyên kiếp' là thuật ngữ khác, không đúng với 'kỷ nguyên này'.",
+      "suggestion": "Thay 'bản nguyên kiếp' bằng 'kỷ nguyên này' hoặc 'kỷ nguyên hiện tại'."
+    },
+    "79": {
+      "issue": "Dịch sai '遁回' (độn hồi - bay về/quay về) thành 'đào tẩu' (chạy trốn). 'Đào tẩu' mang nghĩa tiêu cực, không đúng với hành động di chuyển về nút thắt thời gian.",
+      "suggestion": "Thay 'đào tẩu' bằng 'bay về' hoặc 'quay về'."
+    },
+    "83": {
+      "issue": "Cụm 'ngược lại hỏi' dịch cứng từ '反问道', nghe không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "dùng 'ngược chất vấn' hoặc 'ngược hỏi' cho gọn và đúng ngữ cảnh đối đầu."
+    },
+    "86": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "87": {
+      "issue": "Cụm 'bóng dáng tuyệt đối không thể ám sát mình' dịch gượng, cấu trúc tiếng Việt lộn xộn, dễ gây hiểu nhầm là 'bóng dáng không thể bị ám sát' thay vì 'người không thể nào ám sát được hắn'.",
+      "suggestion": "đổi thành 'bóng dáng mà hắn tuyệt đối không ngờ tới có thể ám sát mình' hoặc 'bóng dáng bất khả tư nghị dám ám sát hắn'."
+    },
+    "94": {
+      "issue": "Lỗi chính tả/đánh máy: 'Cành cổ thụ' (Cành) thay vì 'Cây cổ thụ' (Cây). CN là '那株' (cây đó).",
+      "suggestion": "Sửa 'Cành' thành 'Cây'."
+    },
+    "96": {
+      "issue": "Cụm 'tuyệt thánh khế trí' dịch sai nghĩa. '弃智' là từ bỏ trí tuệ (theo nghĩa Đạo gia: bỏ đi trí xảo, trở về với chân đạo), không phải 'khế trí' (khế ước trí tuệ?). '绝圣弃智' là thành ngữ cố định.",
+      "suggestion": "Sửa thành 'tuyệt thánh khế trí' -> 'tuyệt thánh bỏ trí' hoặc giữ nguyên 'tuyệt thánh khế trí' nếu chấp nhận cách dịch Hán Việt cứng, nhưng 'khế' ở đây là sai nghĩa. Nên dùng 'tuyệt thánh bỏ trí' hoặc 'tuyệt thánh khế trí' (nếu 'khế' được hiểu là 'bỏ' trong ngữ cảnh cổ ngữ, nhưng thường dịch là 'bỏ'). Tuy nhiên, 'khế' thường là 'khế ước'. Nên sửa thành 'tuyệt thánh bỏ trí'."
+    },
+    "108": {
+      "issue": "Câu cuối 'Một khi đã phản bội, thà cứ chìm đắm' dịch gượng từ '一直背叛，干脆沉沦'. '一直' là 'luôn luôn/vẫn', '干脆' là 'quyết liệt/thà'. Nghĩa gốc: 'vẫn tiếp tục phản bội, thà cứ chìm đắm'. Bản dịch hiện tại hơi mất đi sắc thái 'vẫn tiếp tục' và 'thà'.",
+      "suggestion": "Sửa thành 'Vẫn tiếp tục phản bội, thà cứ chìm đắm, quyết tâm dùng Ma Đạo để đăng lâm đỉnh phong!'"
+    }
+  }
+}

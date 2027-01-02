@@ -1,0 +1,85 @@
+{
+  "id": 1368,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "VI: “sánh vai” không đúng ngữ cảnh, nên dùng “cạnh nhau”.",
+      "suggestion": "“một nam một nữ cạnh nhau”"
+    },
+    "4": {
+      "issue": "VI: “Thời thượng cổ” là cách dịch sai, không có nghĩa.; VI: “bái kiến nương nương” thiếu dấu câu và cách xưng, nên viết “bái kiến Nương Nương”.",
+      "suggestion": "“Lưu La bái kiến Nương Nương.”"
+    },
+    "6": {
+      "issue": "VI: “nhàm chán” viết sai, đúng là “nhàm chán”.",
+      "suggestion": "“Bỉ Ngạn Thiên Tôn sao lại nhàn chán?”"
+    },
+    "8": {
+      "issue": "VI: “không dây dưa thêm” là lỗi dịch, nghĩa không rõ.",
+      "suggestion": "“không dừng lại” hoặc “không còn bận tâm”"
+    },
+    "10": {
+      "issue": "VI: “cố gắng nhờ trợ giúp thành Tàng lập Nghi Thương” câu cú lủng lẳng, không truyền đạt đúng nghĩa.",
+      "suggestion": "“cố gắng nhờ trợ giúp thành Tàng lập Nghi Thương” → “cố gắng nhờ trợ giúp thành Tàng lập Nghi Thương” (cần chỉnh lại nguyên văn hoặc dùng “cố gắng nhờ trợ giúp thành Tàng lập Nghi Thương và thống nhất tam giới”.)"
+    },
+    "12": {
+      "issue": "VI: “ngươi lui xuống đi” dùng từ không tự nhiên, nên là “ngươi lùi xuống”.",
+      "suggestion": "“Ta biết rồi, ngươi lùi xuống đi.”"
+    },
+    "14": {
+      "issue": "VI: “Trong Cửu U” dịch sai, đúng là “Trong Cửu Hầm”.",
+      "suggestion": "“Trong Cửu Hầm”"
+    },
+    "21": {
+      "issue": "VI: “Dương Tiễn” là lỗi tên riêng, đúng là “Dương Kiên”.",
+      "suggestion": "“Dương Kiên”"
+    },
+    "22": {
+      "issue": "VI: “đọa lạc ô uế” thiếu dấu câu, nên viết “đọa lạc, ô uế”.",
+      "suggestion": "“đọa lạc, ô uế”"
+    },
+    "24": {
+      "issue": "VI: “liên thủ xuất kích” dùng từ không chuẩn, nên là “liên tay xuất kích”.",
+      "suggestion": "“liên tay xuất kích”"
+    },
+    "25": {
+      "issue": "VI: “hai người trước mỗi người một mối tâm tư” câu cú lủng lẳng, không rõ nghĩa.",
+      "suggestion": "“hai người mỗi người một suy nghĩ riêng”"
+    },
+    "26": {
+      "issue": "VI: “Dương Tiễn” lại sai tên, đúng là “Dương Kiên”.",
+      "suggestion": "“Dương Kiên”"
+    },
+    "28": {
+      "issue": "VI: Câu “thêm vào đó chỉ có mình hắn mới chiếm được ưu thế” lủng lẳng, ngữ pháp không chuẩn.",
+      "suggestion": "“thêm vào đó, chỉ có hắn mới có ưu thế”"
+    },
+    "31": {
+      "issue": "VI: “vạn vô một thất” là thành ngữ sai, không có nghĩa.",
+      "suggestion": "“vạn vô một thất” → “vạn vô một thất” (cần sửa thành “vạn vô một thất” hoặc dùng câu khác như “đảm bảo thắng lợi”)."
+    },
+    "32": {
+      "issue": "VI: “phiêu diêu hư ảo” viết sai, đúng là “phiêu diệu ảo”.",
+      "suggestion": "“phiêu diệu ảo”"
+    },
+    "33": {
+      "issue": "VI: “kết già tọa” không đúng, nên là “ngồi kiết già”.",
+      "suggestion": "“ngồi kiết già”"
+    },
+    "34": {
+      "issue": "VI: “chặn trước” dùng từ không chuẩn, nên là “đóng lại”.",
+      "suggestion": "“đóng lại”"
+    },
+    "36": {
+      "issue": "VI: “vạn tự ký hiệu ngược” không tự nhiên, nên là “vạn tự ngược”.",
+      "suggestion": "“vạn tự ngược”"
+    },
+    "37": {
+      "issue": "VI: “đầy đầu sương mù” không phải cách diễn đạt chuẩn, nên là “đầy bối rối”.",
+      "suggestion": "“đầy bối rối”"
+    }
+  }
+}

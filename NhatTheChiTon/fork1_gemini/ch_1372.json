@@ -1,0 +1,77 @@
+{
+  "id": 1372,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 1,
+  "flagged_count": 17,
+  "flagged": {
+    "1": {
+      "issue": "VI: “ghé sát tai hắn” dùng từ “ghé” không phù hợp với ngữ cảnh “nói vào tai”.",
+      "suggestion": "Sửa thành “nói vào tai hắn” hoặc “đưa lời vào tai hắn”."
+    },
+    "2": {
+      "issue": "VI: “phụ thân” dịch sai, nguyên bản “父亲” nghĩa là “bố”.",
+      "suggestion": "Thay “phụ thân” bằng “bố”."
+    },
+    "4": {
+      "issue": "VI: “Thành tựu Bỉ Ngạn” dịch không đúng nghĩa của “成就彼岸”.",
+      "suggestion": "Dịch là “đạt được bờ bên kia” hoặc “có được thành tựu ở bờ bên kia”."
+    },
+    "8": {
+      "issue": "VI: “mẫu thân” dùng để chỉ mẹ, không chuẩn. ",
+      "suggestion": "Thay bằng “mẹ”."
+    },
+    "13": {
+      "issue": "VI: “khẽ cười khẽ” lặp từ không cần thiết.",
+      "suggestion": "Viết “khẽ cười” hoặc “cười nhẹ”."
+    },
+    "14": {
+      "issue": "VI: “tiếng thái rau” không phải cách diễn đạt chuẩn cho tiếng chảo, tiếng dao.",
+      "suggestion": "Sửa thành “tiếng cắt rau”, “tiếng xào chảo” hoặc “tiếng dao cắt”."
+    },
+    "15": {
+      "issue": "VI: “phụ thân Mạnh Kỳ” dịch sai, nguyên bản “老爸” nghĩa là “bố”.",
+      "suggestion": "Thay “phụ thân” bằng “bố”."
+    },
+    "17": {
+      "issue": "VI: “cũng chẳng thấy ông trong mấy chục năm qua” dùng “ông” không phù hợp, nên là “ông ấy” hoặc “ông ta”.",
+      "suggestion": "Sửa thành “cũng chẳng thấy ông ấy trong mấy chục năm qua”."
+    },
+    "18": {
+      "issue": "VI: “mèo mù vớ cá rán” là thành ngữ không tồn tại trong tiếng Việt, gây hiểu lầm.",
+      "suggestion": "Thay bằng “mèo mù bắt được chuột chết” hoặc “mèo mù gặp may”."
+    },
+    "19": {
+      "issue": "VI: “lão gia tử” không phải cách gọi chuẩn cho “老爷子”.",
+      "suggestion": "Dùng “lão ông” hoặc “ông già”."
+    },
+    "20": {
+      "issue": "VI: Nội dung mô tả “bức ảnh tắm trần khi mới hai ba tuổi” quá thô tục, không phù hợp với phong cách văn xuôi.",
+      "suggestion": "Cắt bỏ hoặc thay bằng “kỷ niệm hài hước thời thơ ấu”."
+    },
+    "24": {
+      "issue": "VI: “lải nhải” không đúng nghĩa, nên là “lải nhải”.",
+      "suggestion": "Sửa thành “lải nhải”."
+    },
+    "30": {
+      "issue": "VI: “tự tri” dịch không chuẩn cho “自知之明”.",
+      "suggestion": "Dùng “tự nhận thức” hoặc “tự biết mình”."
+    },
+    "31": {
+      "issue": "VI: “người đầy nghi hoặc” sai chính tả, nên là “người đầy nghi ngờ”.",
+      "suggestion": "Sửa thành “người đầy nghi ngờ”."
+    },
+    "34": {
+      "issue": "VI: “trăng lưỡi liềm cong như bị ai kéo chạy vụt” diễn đạt lủng lẳng, không mượt.",
+      "suggestion": "Sửa thành “trăng lưỡi liềm cong như bị ai kéo nhanh”."
+    },
+    "38": {
+      "issue": "VI: “bà cô làm việc ngẩn người” không tự nhiên.",
+      "suggestion": "Sửa thành “bà cô làm việc ngạc nhiên”."
+    },
+    "39": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; VI: “phần tương ứng với Mạnh Kỳ có chút khác biệt so với Mạnh Tiểu Kỳ” gây nhầm lẫn, không có nhân vật “Mạnh Tiểu Kỳ”.",
+      "suggestion": "Xóa hoặc chỉnh lại thành “phần tương ứng với Mạnh Kỳ có chút khác biệt để tránh gây rắc rối cho em trai”."
+    }
+  }
+}

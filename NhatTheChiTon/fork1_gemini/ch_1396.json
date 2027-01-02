@@ -1,0 +1,69 @@
+{
+  "id": 1396,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "4": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phán' (Phán) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phan - 幡). Ngoài ra, 'Vương Hoàng' trong 'Vương Hoàng trên đỉnh đầu' là dịch sai, CN là '金皇' (Kim Hoàng), không phải Vương Hoàng.",
+      "suggestion": "Sửa 'Vương Hoàng' thành 'Kim Hoàng'. Sửa 'Lục Hồn Phán' thành 'Lục Hồn Phan'."
+    },
+    "7": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phan' (Phan) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phan' thành 'Lục Hồn Phán'."
+    },
+    "11": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phan' (Phan) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phan' thành 'Lục Hồn Phán'."
+    },
+    "13": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phan' (Phan) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phan' thành 'Lục Hồn Phán'."
+    },
+    "16": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phan' (Phan) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phan' thành 'Lục Hồn Phán'."
+    },
+    "24": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phiến' (Phiến) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phiến' thành 'Lục Hồn Phán'."
+    },
+    "33": {
+      "issue": "Sai tên riêng: 'Bạo Vương Kiệt Đao' là phiên âm sai, đúng phải là 'Bá Vương Tuyệt Dao' (霸王绝刀).",
+      "suggestion": "Sửa 'Bạo Vương Kiệt Đao' thành 'Bá Vương Tuyệt Dao'."
+    },
+    "34": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phiến' (Phiến) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phiến' thành 'Lục Hồn Phán'."
+    },
+    "36": {
+      "issue": "Sai tên riêng: 'Lục Hồn Phiến' (Phiến) là lỗi chính tả, đúng phải là 'Lục Hồn Phán' (Phán - 幡).",
+      "suggestion": "Sửa 'Lục Hồn Phiến' thành 'Lục Hồn Phán'."
+    },
+    "41": {
+      "issue": "Sai đại từ ngôi: CN dùng '祂' (Hắn - dùng cho thần linh/thực thể cao cấp), VI dịch thành 'hắn' (thường dùng cho người thường hoặc nam giới bình thường). Trong ngữ cảnh tiên hiệp, '祂' thường được giữ nguyên hoặc dịch là 'Ngài'/'Hắn' (viết hoa) để thể hiện sự tôn kính hoặc bản chất phi nhân. Tuy nhiên, lỗi nghiêm trọng hơn là '刷开' (quét/vung mạnh) bị dịch là 'vung lên' hơi thiếu sức nặng, nhưng chấp nhận được. Lỗi chính là đại từ 'hắn' nhỏ thường cho một thực thể mạnh như Yêu Thánh.",
+      "suggestion": "Thay 'hắn' bằng 'Ngài' hoặc 'Hắn' (viết hoa) để phù hợp với '祂'."
+    },
+    "42": {
+      "issue": "Sai nghĩa thuật ngữ: '做减求空' (làm giảm cầu không - thuật ngữ Đạo giáo/Bát Quái chỉ việc giảm bớt dương khí để cầu đạt hư không) bị dịch là 'làm giảm cầu không' (lặp từ, không rõ nghĩa) hoặc 'làm giảm cầu không trước đó'. Cụm 'nỗ lực làm giảm cầu không' nghe rất lậm và sai nghĩa chuyên ngành. '做减' là hành động giảm bớt, '求空' là cầu đạt hư không. Dịch sát nghĩa hơn là 'nỗ lực tu hành theo đạo lý giảm bớt để cầu hư không' hoặc đơn giản là 'nỗ lực tu đạo giảm cầu không'.",
+      "suggestion": "Thay 'nỗ lực làm giảm cầu không' bằng 'nỗ lực tu đạo giảm bớt cầu hư không' hoặc 'nỗ lực thực hiện đạo lý giảm cầu không'."
+    },
+    "43": {
+      "issue": "Sai nghĩa: '顶替妖皇后吸收烙印' (thay thế Yêu Hoàng rồi hấp thụ ấn ký). VI dịch 'thay thế Yêu Hoàng rồi hấp thụ ấn ký cũng vậy'. Câu này hơi cụt. '亦然' nghĩa là 'cũng như vậy'. Ý là việc hồi quy quá khứ dễ, và việc thay thế + hấp thụ ấn ký cũng dễ như vậy. VI dịch 'cũng vậy' nhưng đặt sau 'hấp thụ ấn ký', làm câu văn hơi lủng củng. Ngoài ra, '道果相对有缺' (đạo quả tương đối có khuyết) dịch là 'đạo quả tương đối có khuyết' nghe rất Hán Việt thô, nên sửa thành 'đạo quả còn thiếu sót' hoặc 'đạo quả chưa hoàn thiện'.",
+      "suggestion": "Sửa 'đạo quả tương đối có khuyết' thành 'đạo quả còn thiếu sót'. Sửa câu 'thay thế Yêu Hoàng rồi hấp thụ ấn ký cũng vậy' thành 'việc thay thế Yêu Hoàng và hấp thụ ấn ký cũng dễ dàng như vậy'."
+    },
+    "46": {
+      "issue": "Sai tên riêng/Thuật ngữ: '末日之舟' (Thuyền Mạt Nhật - Thuyền của ngày tận thế). VI dịch là 'Thuyền Hạ Nhật'. 'Hạ' (夏) là mùa hè, 'Mạt' (末) là cuối cùng. 'Mạt Nhật' là ngày tận thế. 'Hạ Nhật' là ngày mùa hè. Đây là lỗi sai nghĩa nghiêm trọng về tên riêng/đối tượng.",
+      "suggestion": "Thay 'Thuyền Hạ Nhật' bằng 'Thuyền Mạt Nhật'."
+    },
+    "50": {
+      "issue": "Sai nghĩa: '留有烙印的自己' (bản thân mình đang lưu lại ấn ký). VI dịch 'bản thân mình đang lưu lại ấn ký'. Câu này hơi khó hiểu. Ý là cây bồ đề phớt lờ chủ nhân (Hàn Quảng) dù chủ nhân đã để lại ấn ký lên cây. VI dịch 'hoàn toàn phớt lờ bản thân mình đang lưu lại ấn ký' nghe như cây phớt lờ 'hành động lưu ấn ký' chứ không phải phớt lờ 'con người'. Nên sửa cho rõ: 'phớt lờ chủ nhân đã lưu lại ấn ký' hoặc 'phớt lờ bản thân người đã khắc ấn ký'.",
+      "suggestion": "Thay 'hoàn toàn phớt lờ bản thân mình đang lưu lại ấn ký' bằng 'hoàn toàn phớt lờ chủ nhân đã lưu lại ấn ký'."
+    },
+    "51": {
+      "issue": "Sai nghĩa: '淡金佛' (Phật sắc vàng nhạt). VI dịch 'một bàn tay Phật sắc vàng nhạt'. CN là '淡金佛' (Buddha of pale gold / Pale Gold Buddha), có thể hiểu là hình ảnh Phật màu vàng nhạt hoặc một vị Phật cụ thể. VI dịch thành 'bàn tay Phật' (hand of Buddha) là thêm từ 'bàn tay' không có trong CN (CN chỉ nói '被...佛掌握住' - bị vị Phật màu vàng nhạt nắm lấy). Tuy nhiên, '淡金佛' có thể là tên riêng hoặc mô tả. Nếu là mô tả, 'vị Phật màu vàng nhạt' là đúng. VI dịch 'bàn tay Phật sắc vàng nhạt' là sai cấu trúc, vì CN nói bị 'Phật' nắm, không phải bị 'bàn tay' nắm (dù thực tế là tay nắm, nhưng chủ ngữ hành động là Phật). Hơn nữa, '淡金' là màu vàng nhạt, không phải 'sắc vàng nhạt' (có thể hiểu là màu vàng nhạt). Lỗi chính là thêm từ 'bàn tay' làm thay đổi chủ thể hành động trong câu bị động.",
+      "suggestion": "Thay 'bị một bàn tay Phật sắc vàng nhạt đột ngột hiện ra trên không trung nắm lấy' bằng 'bị một vị Phật màu vàng nhạt đột ngột hiện ra trên không trung nắm lấy'."
+    }
+  }
+}

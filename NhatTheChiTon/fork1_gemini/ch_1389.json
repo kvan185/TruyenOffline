@@ -1,0 +1,69 @@
+{
+  "id": 1389,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "0": {
+      "issue": "VI [40]: “ngẩng cao đầu nhỏ” – cấu trúc không hợp ngữ pháp, nghĩa lẫn lộn.",
+      "suggestion": "Sửa thành “ngẩng cao đầu” hoặc “ngẩng cao đầu nhẹ”."
+    },
+    "1": {
+      "issue": "“đáy mắt” không đúng ngữ pháp, nên là “đôi mắt”.; VI [42]: “đỉnh núi Tu Di” – dịch không chính xác, “须弥山” thường được dịch là “Sư Di” (Sư Mi).",
+      "suggestion": "Thay “đỉnh núi Tu Di” bằng “đỉnh núi Sư Di”."
+    },
+    "2": {
+      "issue": "VI [44]: “một nấm mồ” – từ “nấm” không phù hợp, gây nhầm lẫn.",
+      "suggestion": "Thay “nấm mồ” bằng “ngôi mộ”."
+    },
+    "3": {
+      "issue": "VI [45]: “vì trước mặt có thêm một vị Thiên Tôn áo đen mũ cổ” – dịch sai nghĩa của “玄袍古冠”.",
+      "suggestion": "Sửa thành “vì trước mặt có thêm một vị Thiên Tôn áo dạ, cổ vương miện”."
+    },
+    "4": {
+      "issue": "VI [49]: “dụ hoặc của Ma Phật” – “或” ở đây là “dỗ dỗ”, không phải “hoặc”.",
+      "suggestion": "Sửa thành “dỗ dỗ của Ma Phật”."
+    },
+    "5": {
+      "issue": "“liên lạc khí” dịch không chính xác, từ “khí” không phù hợp với ngữ cảnh vật phẩm.; VI [52]: “cung trang đứng thẳng” – cách diễn đạt không tự nhiên, “đứng thẳng” không phù hợp với mỹ nhân.",
+      "suggestion": "Thay “đứng thẳng” bằng “đứng duyên dáng”."
+    },
+    "6": {
+      "issue": "VI [54]: “hồn phách” – từ “phách” không đúng, gây hiểu lầm.",
+      "suggestion": "Thay “hồn phách” bằng “hồn luyến”."
+    },
+    "7": {
+      "issue": "VI [59]: “khi mình là sản phẩm làm giảm cầu không gặp ấn ký của Ngài” – câu dịch không rõ nghĩa, cấu trúc lủng lẳng.",
+      "suggestion": "Cải thiện thành “khi mình là một thực thể giảm bớt mong muốn, gặp được ấn ký của Ngài”."
+    },
+    "8": {
+      "issue": "VI [60]: “Thời Quang Tuyền Nguyên” – cụm từ “Nguyên” thừa, gây lỗi ngữ pháp.",
+      "suggestion": "Sửa thành “Thời Quang Tuyền”."
+    },
+    "9": {
+      "issue": "VI [61]: Dấu ngoặc mở “(” không có dấu đóng, gây lỗi dấu câu.",
+      "suggestion": "Xóa dấu ngoặc mở hoặc thêm dấu đóng phù hợp."
+    },
+    "12": {
+      "issue": "Câu chứa ký tự lạ, tiếng Anh và ký tự Hán không liên quan, gây rối và không thể hiểu được.",
+      "suggestion": "Xóa bỏ các ký tự lạ, giữ lại mô tả cảnh chiến đấu bằng tiếng Việt mạch lạc."
+    },
+    "18": {
+      "issue": "“đạo kiếm quang” không tự nhiên, cách diễn đạt chuẩn là “ánh kiếm” hoặc “vầng sáng kiếm”.",
+      "suggestion": "đổi thành “ánh kiếm”."
+    },
+    "20": {
+      "issue": "Câu “khuôn mặt tuấn mỹ vô song ấy quen thuộc đến lạ” cú pháp cứng, lặp “đến”.",
+      "suggestion": "đổi thành “khuôn mặt tuấn mỹ vô song, quen thuộc đến lạ”."
+    },
+    "23": {
+      "issue": "“phong đao sương kiếm” là cách dịch lủng củng, không rõ nghĩa.",
+      "suggestion": "đổi thành “có vài vết sẹo như gió băng, kiếm găm”."
+    },
+    "31": {
+      "issue": "“执著” viết sai, đúng là “执着”.",
+      "suggestion": "sửa thành “执着”."
+    }
+  }
+}
