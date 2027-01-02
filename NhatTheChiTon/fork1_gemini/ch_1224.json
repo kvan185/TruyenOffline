@@ -1,0 +1,49 @@
+{
+  "id": 1224,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "18": {
+      "issue": "Dùng từ 'dấu ấn ta‑ngươi' không chuẩn xác và lậm QT.",
+      "suggestion": "Đổi thành 'dấu ấn tha ngã'."
+    },
+    "22": {
+      "issue": "Lỗi đánh máy 'một‑đầu'.",
+      "suggestion": "Sửa thành 'lần lượt' hoặc 'lại đồng loạt'."
+    },
+    "25": {
+      "issue": "Lỗi dịch 'từ tương lai chi lưu' (未来支流) thành 'chi lưu tương lai', và 'truyền từ'.",
+      "suggestion": "Sửa thành 'truyền đến từ vô số nhánh sông tương lai'."
+    },
+    "28": {
+      "issue": "Dùng 'áo chàm kỳ quái' cho 青色怪袍 (thanh sắc quái bào - áo bào màu xanh có kiểu dáng kỳ lạ).",
+      "suggestion": "Sửa thành 'khoác đạo bào màu xanh kỳ lạ'."
+    },
+    "31": {
+      "issue": "Dùng 'áo chàm' cho 青袍.",
+      "suggestion": "Sửa thành 'khoác đạo bào màu xanh'."
+    },
+    "46": {
+      "issue": "Lỗi chính tả '糟了', phải là trúng kế hoặc gặp phải, dịch 'trị tội' hoặc 'mắc mưu' thay vì 'tươi xốp/tệ hại'.",
+      "suggestion": "nghi ngờ Thanh Đế đã mắc mưu Đinh Đầu Thất Tiễn Thư của Lục Áp, đúng lúc Đấng ấy xung kích Bỉ Ngạn!"
+    },
+    "52": {
+      "issue": "Lỗi gõ phím '镇垩压', chữ 垩 bị thừa.",
+      "suggestion": "Mạnh Kỳ dùng Vô Cực và Nguyên Tâm trấn áp tâm linh, kinh ngạc tự nhủ."
+    },
+    "59": {
+      "issue": "Thành ngữ '渔翁得利' dịch thô là 'lợi lợn như ngư dân', và 'Bảng phong thần' trái với từ điển Phong Thần Bảng.",
+      "suggestion": "“Muốn ngư ông đắc lợi, đoạt lấy quyền kiểm soát Phong Thần Bảng?”"
+    },
+    "64": {
+      "issue": "Thiếu chữ ở tên riêng Lục Áp (Lục Á)",
+      "suggestion": "Ma Hoàng Chưởng cực kỳ tà ác, ô uế, chính là thần binh mạnh nhất để làm ô uế bảo vật, cướp đoạt quyền kiểm soát, mà có “Cẩm Tú Sơn Hà Đồ” cách ly, lực lượng Lục Áp có thể truyền vào ít ỏi vô cùng!"
+    },
+    "66": {
+      "issue": "Dịch sai nghĩa chữ '高览' (Cao Lãm thành cao nhân).",
+      "suggestion": "Ta không muốn cúi đầu dưới trướng Cao Lãm, lại không muốn cùng hổ mưu bì, đành phải chọn con đường thứ ba!"
+    }
+  }
+}

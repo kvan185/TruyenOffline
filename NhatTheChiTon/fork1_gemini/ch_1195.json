@@ -1,0 +1,73 @@
+{
+  "id": 1195,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "5": {
+      "issue": "Dịch sai '截教余脉' (di mạch của Tiết Giáo -> di mạch của Tiệt Giáo) và '一网打尽' (nhất võ đánh tận -> một mẻ hốt gọn / quét sạch sành sã).",
+      "suggestion": "bao gồm cả suy đoán Cao Lãm liên minh với di mạch của Tiệt Giáo, dẫn xà xuất động, một mẻ hốt gọn, nhưng hoàn toàn không ngờ lại là “Ma Sư” Hàn Quảng."
+    },
+    "7": {
+      "issue": "Dịch sai '附属宇宙' (phụ thuộc vũ trụ -> vũ trụ phụ thuộc), '他我投影' (Hạ Ngã Dự Ảnh -> Tha Ngã Phóng Ảnh), '神躯' (thần khư -> thần khu / thể xác thần), và '灭宇湿婆' (Diệt Vũ Thấp Bà -> Diệt Thế Thấp Bà).",
+      "suggestion": "hơn nữa trong vũ trụ phụ thuộc của Ngọc Hư Cung, khi mình biến “Thế Tạo Phạn Thiên” thành “Tha Ngã Phóng Ảnh”, Hàn Quảng ngoài việc hấp thu thể xác thần đang ngủ, còn đoạt được “Diệt Thế Thấp Bà”, điều này có khả năng không nhỏ là “Phóng Ảnh của Linh Bảo”."
+    },
+    "14": {
+      "issue": "Dịch sai '小桑' (tiểu Tàng -> Tiểu Tang).",
+      "suggestion": "rồi mới ngồi lại bàn bạc kỹ lưỡng với Tiểu Tang."
+    },
+    "35": {
+      "issue": "Đoạn này bịa đặt và sai lệch hoàn toàn tên nhân vật, vật phẩm do lạm dụng dịch máy sai (Trừng Tiên -> Tru Tiên, Hoàng Tử -> Thiên Tử/Hoàng huynh, Tổ Tạo Ma Đạo -> Ma đạo thủy tổ).",
+      "suggestion": "“Thím ta là quan cấp cao Lục Phiến Môn, người thầm thì cho ta biết, Nguyên Hoàng có bốn kiếm Tru Tiên của Linh Bảo Thiên Tôn; đương kim Hoàng đế thì nhận được Tru Tiên Trận đồ, và năm món đầy đủ có thể lập nên đệ nhất sát trận Thái Cổ, đủ để bảo vệ đại Chu yên bình, chẳng khác gì lần này, vốn không có thảm họa ở phía bắc Cam Châu, nhưng khi Ma đạo thủy tổ lợi dụng Nguyên Hoàng và đương kim Hoàng đế đang tập trung đối phó La Giáo, yêu tộc và tà phật, hắn thừa nước đục thả câu, sận loạn phát khó, nên mới sinh ra bi kịch. Tuy vậy, qua kinh nghiệm này, trong tương lai chắc chắn sẽ không còn chuyện tương tự xảy ra.”"
+    },
+    "36": {
+      "issue": "Dịch sai '当今天子' (Thiên Đế đương triều -> Đương kim Hoàng đế / Hoàng thượng).",
+      "suggestion": "“Ta là tử đệ của thế gia ngàn năm, bậc trưởng bối trong nhà giữ chức vụ quan trọng ở Chính Sự Đường, theo lời ông ấy, đương kim Hoàng đế còn có được di thê của Nhân Hoàng! Nhân Hoàng mới là nhân vật thực sự, là kẻ siêu thoát đã đăng lâm Bỉ Ngạn, di thê của ngài cường hãn đến nhường nào, nhất định sẽ khiến Đại Chu yên ổn, bọn tiểu nhân không dám toan tính nữa!”"
+    },
+    "37": {
+      "issue": "Dịch sai '魔道始祖' (Tổ Sư Ma Đạo -> Ma đạo thủy tổ) và '当今天子' (Thiên Đế đương triều -> đương kim Hoàng đế).",
+      "suggestion": "“Các ngươi không biết, lần này do Ma đạo thủy tổ và Mai Sơn Đại Thánh đột kích, Nguyên Hoàng, đương kim Hoàng đế và các đại năng tiên nhân đã thực sự liều mạng, bọn họ không bỏ đi, dù chết cũng bảo vệ chúng ta!”"
+    },
+    "41": {
+      "issue": "Cụm từ 'dao头 huyết huyết' là lỗi gõ phím hoặc lặp từ vô nghĩa.",
+      "suggestion": "Sửa thành 'đao đầu liếm huyết'."
+    },
+    "43": {
+      "issue": "Cụm 'tất cả diễn đàn đều bật lên trực tiếp, mọi kênh trực tiếp đều biến thành cùng một cảnh tượng' nghe lủng củng và văn phong hiện đại quá mức.",
+      "suggestion": "Sửa thành 'tất cả các diễn đàn đều phát sóng trực tiếp, mọi màn hình livestream đều chuyển thành cùng một cảnh tượng'."
+    },
+    "44": {
+      "issue": "Cụm 'tầng nhất là Đại Đạo Hóa Thân' sai số thứ tự.",
+      "suggestion": "Sửa thành 'tầng thứ nhất là Đại Đạo Hóa Thân'."
+    },
+    "45": {
+      "issue": "Các lỗi: 'bức hào' (sai nghĩa của 阵法 - trận pháp), 'áo hoàng phục màu hắc' (lủng củng), 'ngọc nhân hoàng' (sai/thiếu nghĩa của 人皇之间 - kiếm Nhân Hoàng / ngọc bội Nhân Hoàng tùy ngữ cảnh, nhưng ở đây là kiếm).",
+      "suggestion": "Sửa thành 'Trên đài có bố trí trận pháp...', 'khoác áo bào đen', 'hai tay nâng binh khí Nhân Hoàng / kiếm Nhân Hoàng'."
+    },
+    "55": {
+      "issue": "Dùng từ 'hộ ấu' lặp lại 3 lần là tiếng Trung chưa dịch nghĩa sang tiếng Việt.",
+      "suggestion": "Sửa thành 'hộ mệnh phương thiên địa nhân tộc, bảo vệ hữu tình chúng sinh, che chở văn minh chi quang, nhân đạo chi huy!'"
+    },
+    "56": {
+      "issue": "Cụm 'bức hào' lặp lại lỗi dịch sai từ trận pháp/kết giới.",
+      "suggestion": "Sửa thành 'hào quang của kết giới lung linh'."
+    },
+    "58": {
+      "issue": "Cụm 'Xương trời' là lỗi đánh máy từ 'Xanh trời' hoặc dịch sai '苍天'.",
+      "suggestion": "Sửa thành 'Bầu trời càng thêm xanh biếc'."
+    },
+    "61": {
+      "issue": "Thành ngữ '星星之火，可以燎原' dịch là 'Lửa nhỏ có thể thiêu rụi cả đồng bằng' chưa sát nghĩa thành ngữ gốc tiếng Việt.",
+      "suggestion": "Sửa thành 'Đốm lửa nhỏ có thể cháy nguyên cả đồng cỏ' hoặc dùng thành ngữ 'Lửa tinh quang có thể cháy lan đồng cỏ'."
+    },
+    "64": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãm'.",
+      "suggestion": "Sửa thành 'Cao Lán'."
+    },
+    "65": {
+      "issue": "Lỗi chính tả tên nhân vật 'Cao Lãm'.",
+      "suggestion": "Sửa thành 'Cao Lán'."
+    }
+  }
+}

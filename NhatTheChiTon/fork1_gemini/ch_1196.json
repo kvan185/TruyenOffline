@@ -1,0 +1,17 @@
+{
+  "id": 1196,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "44": {
+      "issue": "Lọt chữ '势吅力' trong bản gốc chưa được xóa sạch.",
+      "suggestion": "kiểm tra lại văn bản gốc."
+    },
+    "64": {
+      "issue": "Lọt ký tự lạ '自冇身' và '几十万年的吅阴影', dịch 'bóng âm phủ' chưa mượt bằng 'bóng tối'.",
+      "suggestion": "bóng tối bao trùm trên đỉnh đầu nhà họ Vương suốt mấy chục vạn năm."
+    }
+  }
+}

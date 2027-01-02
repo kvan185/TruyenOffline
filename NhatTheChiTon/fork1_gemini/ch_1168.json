@@ -1,0 +1,117 @@
+{
+  "id": 1168,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "0": {
+      "issue": "【40】“Vạn Giới Thông Thức Cầu” dịch sai “万界通识球”。",
+      "suggestion": "Dùng “Vạn Giới Thông Thức Quả” hoặc “Vạn Giới Thông Thức Bóng” để phản ánh “球”."
+    },
+    "1": {
+      "issue": "【40】Câu “có thể giao thông với các nơi trong Chân Thực Giới cùng vô số vũ trụ bên dưới” cấu trúc cứng, dùng “giao thông” không phù hợp.",
+      "suggestion": "Sửa thành “có thể giao tiếp với mọi nơi trong Chân Thực Giới và vô số vũ trụ phía dưới”."
+    },
+    "2": {
+      "issue": "【42】“thậm chí còn không bằng” không tự nhiên, nên dùng “còn chưa bằng”.",
+      "suggestion": "Thay “thậm chí còn không bằng” bằng “còn chưa bằng”."
+    },
+    "3": {
+      "issue": "【42】“ai ngờ Vạn Giới Thông Thức Phù lại có thể biến nơi chân trời thành trước mắt” câu cú lủng lẳng.",
+      "suggestion": "Sửa thành “ai ngờ Vạn Giới Thông Thức Phù lại có thể biến chân trời thành trước mắt”."
+    },
+    "4": {
+      "issue": "【45】“Im lặng một hồi” nên viết “Im lặng một lúc”.",
+      "suggestion": "Thay “Im lặng một hồi” bằng “Im lặng một lúc”."
+    },
+    "5": {
+      "issue": "【45】“Tề Thâm Tú thoát khỏi phần giới thiệu” dùng từ “thoát” không hợp ngữ cảnh.",
+      "suggestion": "Sửa thành “Tề Thâm Tú rời phần giới thiệu”."
+    },
+    "6": {
+      "issue": "【45】“thu được tri thức hiện tại” dùng “thu” không chuẩn.",
+      "suggestion": "Thay bằng “thu thập tri thức hiện tại”."
+    },
+    "7": {
+      "issue": "【45】“quang mạc” nên là “màn quang”.",
+      "suggestion": "Sửa thành “trên màn quang”."
+    },
+    "8": {
+      "issue": "【45】“Giới thiệu cao nhân liệt vị tiên ban” thứ tự từ ngữ lộn xộn.",
+      "suggestion": "Viết lại thành “Giới thiệu các cao nhân liệt vị trong tiên ban”."
+    },
+    "9": {
+      "issue": "【47】“Thánh địa Đạo môn: Ngọc Hư Cung, Côn Luân Sơn” vị trí địa danh đảo ngược.",
+      "suggestion": "Sửa thành “Thánh địa Đạo môn: Côn Luân Sơn, Ngọc Hư Cung”."
+    },
+    "10": {
+      "issue": "【47】“đệ nhất nhân đương thế” dùng “đương thế” không chuẩn.",
+      "suggestion": "Thay bằng “đệ nhất nhân đương thời”."
+    },
+    "11": {
+      "issue": "【47】“có dị ngôn chỉ hắn là Nguyên Thủy Thiên Tôn chuyển thế” từ “dị ngôn” sai.",
+      "suggestion": "Thay bằng “có dư ngôn chỉ hắn là Nguyên Thủy Thiên Tôn chuyển thế”."
+    },
+    "12": {
+      "issue": "【48】“Đệ nhất nhân đương thế” lặp lại lỗi ở trên.",
+      "suggestion": "Thay bằng “đệ nhất nhân đương thời”."
+    },
+    "13": {
+      "issue": "【48】“cường hoành” nên là “cường hùng”.",
+      "suggestion": "Sửa thành “cường hùng”."
+    },
+    "14": {
+      "issue": "【48】“lai lịch” dùng sai từ, nên là “lịch sử”.",
+      "suggestion": "Thay “lai lịch” bằng “lịch sử”."
+    },
+    "15": {
+      "issue": "【48】“nghi là” thiếu “nghĩ”.",
+      "suggestion": "Sửa thành “nghi ngờ là”."
+    },
+    "16": {
+      "issue": "【49】“thiên địa nguyên bản của bọn họ” cách diễn đạt không tự nhiên.",
+      "suggestion": "Thay bằng “thiên địa gốc của họ”."
+    },
+    "17": {
+      "issue": "【49】“ngồi trên tất cả tiên thần” nên là “ngự trên tất cả tiên thần”.",
+      "suggestion": "Sửa thành “ngự trên tất cả tiên thần”."
+    },
+    "18": {
+      "issue": "【50】“đi Đạo Cung hoàn nguyện kính hương” cấu trúc lủng lẳng.",
+      "suggestion": "Sửa thành “đi Đạo Cung hoàn nguyện, dâng hương”."
+    },
+    "19": {
+      "issue": "【50】“phát hiện tượng tạc” nên là “phát hiện tượng tự”.",
+      "suggestion": "Thay “tượng tạc” bằng “tượng tự”."
+    },
+    "20": {
+      "issue": "【55】“Ừ.” dùng dấu chấm không cần thiết trong lời thoại.",
+      "suggestion": "Có thể bỏ dấu chấm, viết “Ừ”."
+    },
+    "21": {
+      "issue": "【57】“nơi trước có nghi là Tạo Hóa” câu không trôi chảy.",
+      "suggestion": "Sửa thành “nơi trước được cho là Tạo Hóa”."
+    },
+    "22": {
+      "issue": "【57】“ít nhất có Nguyệt Quang Bồ Tát Truyền Thuyết trấn áp” cấu trúc lủng lẳng.",
+      "suggestion": "Viết lại: “ít nhất có Nguyệt Quang Bồ Tát Truyền Thuyết đã trấn áp”."
+    },
+    "23": {
+      "issue": "【58】“đại năng Truyền Thuyết đã tỉnh thức đã có ba vị” lặp từ “đã”.",
+      "suggestion": "Sửa thành “đại năng Truyền Thuyết đã tỉnh thức, có ba vị”."
+    },
+    "24": {
+      "issue": "【60】“trực tiếp sắc phong nhân tộc thành thần linh” câu vô nghĩa.",
+      "suggestion": "Sửa thành “trực tiếp phong ấn nhân tộc thành thần linh”."
+    },
+    "25": {
+      "issue": "【60】“cưỡi lên quyền bính thiên địa” dùng từ không chuẩn.",
+      "suggestion": "Thay bằng “cưỡi lên quyền lực thiên địa”."
+    },
+    "26": {
+      "issue": "【63】Tên nhân vật sai: “Thâm Túu” thay vì “Tề Thâm Tú”.",
+      "suggestion": "Sửa thành “Tề Thâm Tú”."
+    }
+  }
+}

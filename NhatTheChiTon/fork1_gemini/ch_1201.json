@@ -1,0 +1,73 @@
+{
+  "id": 1201,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi chính tả \"Tĩnh ố\" (dư dấu huyền), chữ 垩 là chữ Hán bị lẫn vào.",
+      "suggestion": "Tĩnh Tọa"
+    },
+    "2": {
+      "issue": "Lỗi lặp từ \"ngẩng đầu ngắm vầng trăng lạnh lẽo\", và câu chữ có vẻ cứng nhắc.",
+      "suggestion": "ngẩng nhìn vầng trăng cô tịch"
+    },
+    "18": {
+      "issue": "Lỗi chính tả tên nhân vật: \"Hô Đẩu\" thay vì \"Hồ Đấu\" ở đoạn sau.",
+      "suggestion": "Hồ Đấu"
+    },
+    "22": {
+      "issue": "Lỗi gõ sai tên nhân vật: \"Hô Đẩu\".",
+      "suggestion": "Hồ Đấu"
+    },
+    "23": {
+      "issue": "Lỗi gõ sai tên nhân vật: \"Hô Đẩu\".",
+      "suggestion": "Hồ Đấu"
+    },
+    "25": {
+      "issue": "Lỗi gõ sai tên nhân vật: \"Hô Đẩu\".",
+      "suggestion": "Hồ Đấu"
+    },
+    "28": {
+      "issue": "Lỗi gõ sai tên nhân vật: \"Hô Đẩu\".",
+      "suggestion": "Hồ Đấu"
+    },
+    "31": {
+      "issue": "Lỗi thừa chữ Hán \"Tỏa\" trong \"Tỏa quang lóe lên\".",
+      "suggestion": "Độn quang lóe lên"
+    },
+    "33": {
+      "issue": "Lỗi đánh máy có chữ Hán thừa \"垩\" trong \"trấn垩 áp\".",
+      "suggestion": "trấn áp"
+    },
+    "34": {
+      "issue": "Lỗi đánh máy có chữ Hán thừa \"垩\" trong \"占垩据\".",
+      "suggestion": "chiếm cứ"
+    },
+    "38": {
+      "issue": "Lỗi gõ sai tên nhân vật: \"Hô Đẩu\".",
+      "suggestion": "Hồ Đấu"
+    },
+    "41": {
+      "issue": "Dịch nhầm '魏王府' thành 'Phủ Tụy Vương'.",
+      "suggestion": "Phủ Ngụy Vương"
+    },
+    "48": {
+      "issue": "Cụm '瓶罐' dịch là 'bình can' là sai nghĩa (can là gan). Phải là bình lọ/vại.; Cụm '丹水煮身' dịch là 'đan thủy trảm thân' là sai chữ và sai nghĩa (煮 là nấu, đan thủy là nước luyện đan/thuốc nước).",
+      "suggestion": "đan thủy nấu thân"
+    },
+    "50": {
+      "issue": "Đại từ nhảy ngôi đột ngột ('Ta nỗ lực như vậy...'), trong khi văn bản dùng góc nhìn ngôi thứ ba hoặc xưng hô 'mình' ở các câu trước.",
+      "suggestion": "Bản thân nỗ lực như vậy, bản thân không chịu thua như vậy, bản thân chịu khổ đau như vậy..."
+    },
+    "52": {
+      "issue": "Dịch nhầm '魏王府' thành 'phủ Tụy Vương'.",
+      "suggestion": "rời khỏi Phủ Ngụy Vương"
+    },
+    "57": {
+      "issue": "Câu '卑职之名常被世人念叨' dịch 'hạ vị danh tiếng...' nghe lủng củng, thuần Hán.",
+      "suggestion": "tên tuổi hạ quan thường được người đời nhắc đến"
+    }
+  }
+}

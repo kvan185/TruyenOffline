@@ -1,0 +1,81 @@
+{
+  "id": 1194,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Dịch nhầm '章鱼' (bạch tuộc) thành 'bạch tuộc rình rập', cụm 'như bạch tuộc rình rập' làm đứt mạch văn miêu tả sự vươn dài xúc tu.; Cụm 'như được thấm thía vị ngọt' không sát nghĩa '醍醐灌顶' (quán đỉnh, bừng tỉnh, sảng khoái).",
+      "suggestion": "như được rót nước cam lồ, sảng khoái thấu xương tủy,"
+    },
+    "3": {
+      "issue": "Lỗi Hán Việt thô 'bách xích can đầu cập một bước'.",
+      "suggestion": "còn có thể tiến thêm một bước,"
+    },
+    "4": {
+      "issue": "Dịch thoát ly cấu trúc gốc khiến câu tiếng Việt lủng củng, lộn xộn vị trí 'quanh quẩn quỷ ác thần linh'.",
+      "suggestion": "quanh mình ma quỷ tà thần không dám có hành động gì,"
+    },
+    "5": {
+      "issue": "Cụm 'từ từ chảy, sửa chữa' chưa mượt mà trong văn cảnh tiên hiệp.",
+      "suggestion": "từ từ vận chuyển, liên tục sửa chữa"
+    },
+    "8": {
+      "issue": "Cụm 'nó đều là một vầng hắc nhật bao la' lặp từ 'mỗi' phía trước.",
+      "suggestion": "đều là một vầng hắc nhật bao la,"
+    },
+    "13": {
+      "issue": "Lỗi nhảy ngôi xưng hô 'thần thân ở Cửu U' (Đại Tự Tại Thiên Tử là ma đầu, không xưng thần).",
+      "suggestion": "hắn thân ở Cửu U,"
+    },
+    "15": {
+      "issue": "Lỗi dịch xưng hô ngô nghê 'Hạ khách' trong thoại của Đại Tự Tại Thiên Tử.",
+      "suggestion": "Bản tọa"
+    },
+    "16": {
+      "issue": "Lỗi tương tự, xưng 'hạ khách' và dùng dấu hỏi cuối câu kể.",
+      "suggestion": "Bản tọa"
+    },
+    "18": {
+      "issue": "Lỗi gõ nhầm 'Ấn Thiên Đảo' và 'diệt thối' (遺蜕 là di tượng/nhục thân/xác bỏ lại).",
+      "suggestion": "Phạm Thiên Ấn... di thối của Nhân Hoàng,"
+    },
+    "19": {
+      "issue": "Lỗi xưng hô 'hạ khách'.",
+      "suggestion": "Bản tọa"
+    },
+    "21": {
+      "issue": "Lỗi xưng hô 'Ngài' và 'hạ cố' không phù hợp với Ma đầu.",
+      "suggestion": "hắn... ngươi"
+    },
+    "25": {
+      "issue": "Lỗi xưng hô 'Ngài' cho Ma đầu Hoàng Tuyền.",
+      "suggestion": "hắn"
+    },
+    "29": {
+      "issue": "Dịch sai chữ '背景' (bối ảnh - bóng lưng/bóng dáng) thành 'background' (bối cảnh).",
+      "suggestion": "bóng lưng hắn,"
+    },
+    "33": {
+      "issue": "Cụm 'lần lượt dâng hương cho tiên Phật' chưa chuẩn văn phong.",
+      "suggestion": "đều hướng về tiên Phật dâng hương."
+    },
+    "41": {
+      "issue": "Cụm 'tự bạo tự khí' giữ nguyên từ Hán Việt nhưng không mượt trong ngữ cảnh tiếng Việt (tự暴自弃 nghĩa là tự buông xuôi, chán chường), đồng thời vế sau 'thay vì... mà là...' bị lệch cấu trúc do dịch thiếu từ.",
+      "suggestion": "Điểm duy nhất đáng lo là Ma Quân và Nhiên Đăng Cổ Phật sớm tỉnh giấc, biết đâu sẽ chán nản buông xuôi, lại gây thêm sóng gió, chứ không tìm cách bù đắp."
+    },
+    "42": {
+      "issue": "'ánh sáng bóng tối lay động' dịch sát chữ '光影浮动' (quang ảnh phù động - bóng sáng lung linh/chập chờn), dùng 'bóng tối' ở đây không phù hợp ngữ cảnh.",
+      "suggestion": "Vừa định bước vào Phong Thiên Đài, trước mắt hắn ánh sáng chập chờn, xuất hiện một tầng kết giới, chỉ thấy Mạnh Kỳ nghiêm mặt nói:"
+    },
+    "46": {
+      "issue": "Thiếu từ ở cụm cuối 'quyền kiểm soát'. Bản gốc là '封天台的控制' (quyền kiểm soát Phong Thiên Đài).",
+      "suggestion": "“Câu hỏi gì?” Cao Lãm đạm nhiên hỏi, vậy mà không chọn cách trực tiếp lấy lại quyền kiểm soát Phong Thiên Đài."
+    },
+    "49": {
+      "issue": "Dịch sai tên bảo vật Tru Tiên Trận Đồ (诛仙阵图) thành Trảm Tiên Trận Đồ.",
+      "suggestion": "“Câu hỏi thứ nhất, Tru Tiên Trận Đồ là do ai cho mượn?”"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 1139,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "mây giường là dịch thô từ 云床",
+      "suggestion": "sân mây / thềm mây"
+    },
+    "4": {
+      "issue": "Nhân Khối Hỗn Độn dịch sai từ 混沌之核; Thần Mẹ Hắc Ám chưa mượt, thường gọi là Mẹ Hắc Ám",
+      "suggestion": "Mẹ Hắc Ám"
+    },
+    "8": {
+      "issue": "lọt chữ '垩' nguyên bản tiếng Trung vào bản dịch",
+      "suggestion": "bỏ chữ '垩' hoặc dịch thoát nghĩa"
+    },
+    "9": {
+      "issue": "hiện thân nhân tính dịch chưa chuẩn từ 人类化身 (hóa thân nhân loại); Vua Pháp Vô Diện không khớp với Vô Diện Pháp Lão",
+      "suggestion": "Vô Diện Pháp Lão"
+    },
+    "16": {
+      "issue": "còn sót lại lỗi gõ phách '警垩察'",
+      "suggestion": "cảnh sát"
+    },
+    "18": {
+      "issue": "xe mô tô bán đấu là dịch sai từ 偏斗摩托 (xe mô tô có thuyền/xe ba gác máy)",
+      "suggestion": "xe mô tô ba bánh / xe sidecar"
+    },
+    "19": {
+      "issue": "còn sót lỗi gõ phách '警垩察'",
+      "suggestion": "cảnh sát"
+    },
+    "20": {
+      "issue": "Tân Tô Cách Lan Trường không đồng nhất với Tân Scotland (New Scotland Yard); còn sót lỗi gõ phách '巡垩警'",
+      "suggestion": "tuần cảnh"
+    },
+    "21": {
+      "issue": "Tân Tô Cách Lan Trường",
+      "suggestion": "Tân Scotland"
+    },
+    "22": {
+      "issue": "còn sót lỗi gõ phách '巡垩警'",
+      "suggestion": "tuần cảnh"
+    },
+    "25": {
+      "issue": "còn sót lỗi gõ phách '警垩察'",
+      "suggestion": "cảnh sát"
+    },
+    "29": {
+      "issue": "thiếu từ dịch 'cùng Cố Lương đi lên lầu nhà hàng'",
+      "suggestion": "cùng Cố Lương bước vào tửu lâu"
+    },
+    "30": {
+      "issue": "đánh trúng gọi là dịch sai từ 打着召唤",
+      "suggestion": "vẫy tay chào"
+    },
+    "38": {
+      "issue": "còn sót lỗi gõ phách '警垩察'",
+      "suggestion": "cảnh sát"
+    },
+    "40": {
+      "issue": "Cụm từ 'cao cấp thanh tra' cấu trúc ngược, lậm văn phong Trung.",
+      "suggestion": "cao cấp thanh tra -> thanh tra cao cấp"
+    },
+    "41": {
+      "issue": "Từ 'sao băng' không khớp với chữ '星辉' (tinh huy: ánh sao).",
+      "suggestion": "huy hiệu sao băng -> huy hiệu ánh sao"
+    },
+    "49": {
+      "issue": "Câu văn bị lủng củng đoạn 'hướng về phía xa xa'",
+      "suggestion": "hướng về phía xa xa -> phóng tầm mắt về phía xa / lái đi xa"
+    },
+    "52": {
+      "issue": "Dùng từ 'Rút lui' chưa tự nhiên trong ngữ cảnh hạ lệnh cho cấp dưới trong phủ.",
+      "suggestion": "Rút lui đi -> Lui xuống đi"
+    }
+  }
+}

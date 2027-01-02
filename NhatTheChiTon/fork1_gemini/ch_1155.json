@@ -1,0 +1,177 @@
+{
+  "id": 1155,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 89,
+  "auto_qc_count": 0,
+  "flagged_count": 42,
+  "flagged": {
+    "2": {
+      "issue": "Câu dịch \"bảo đảm lớn nhất để thành tựu Truyền Thuyết\" không tự nhiên, dùng từ \"bảo đảm\" không đúng ngữ cảnh.",
+      "suggestion": "Sửa thành \"đảm bảo lớn nhất để đạt được Truyền Thuyết\"."
+    },
+    "5": {
+      "issue": "Câu \"chẳng phải bản thân ngay cả sức phản kháng cũng không có sao?\" lủng lẳng, dùng từ \"cũng không có sao\" không hợp nghĩa.",
+      "suggestion": "Sửa thành \"chẳng phải bản thân sẽ không có ngay cả sức phản kháng?\""
+    },
+    "8": {
+      "issue": "Cụm \"sư trưởng bạn hữu\" không rõ nghĩa; \"trở mắt nhìn\" sai, phải là \"trở mắt\".",
+      "suggestion": "Sửa thành \"sư trưởng và bạn hữu\" và \"chỉ có thể trơ mắt nhìn\"."
+    },
+    "9": {
+      "issue": "Câu \"lực bất tòng tâm\" không có nghĩa; \"想做做不到\" dịch không chính xác; cấu trúc câu rối rắm.",
+      "suggestion": "Sửa thành \"... chỉ cần giả thuyết một chút thôi, cũng có thể cảm nhận rõ ràng cảm giác bất lực!\""
+    },
+    "15": {
+      "issue": "\"tâm hải Mạnh Kỳ niệm đầu chập chùng\" dùng từ \"tâm hải\" và \"niệm đầu\" không chuẩn.",
+      "suggestion": "Sửa thành \"tâm trí Mạnh Kỳ dao động, suy nghĩ chập chờn\"."
+    },
+    "19": {
+      "issue": "Cụm \"hà tất phải thử\" là lỗi đánh máy, không có nghĩa.",
+      "suggestion": "Sửa thành \"vậy tại sao phải thử\"."
+    },
+    "22": {
+      "issue": "\"tiền đồ và tính mạng\" không đúng, nên là \"tiền bạc và tính mạng\".",
+      "suggestion": "Sửa thành \"tiền bạc và tính mạng\"."
+    },
+    "24": {
+      "issue": "\"Thần sắc\" là dịch sai, đúng là \"Thần tình\".",
+      "suggestion": "Sửa thành \"Thần tình Tề Chính Ngôn\"."
+    },
+    "31": {
+      "issue": "\"thần sắc ngữ khí\" là cách diễn đạt lủng lẳng, không chuẩn.",
+      "suggestion": "Sửa thành \"cử chỉ và giọng điệu của Cố Tiểu Tang thật chân thực\"."
+    },
+    "32": {
+      "issue": "\"con ngươi sâu thẳm\" dùng đại từ \"con ngươi\" không phù hợp trong mô tả mắt.",
+      "suggestion": "Sửa thành \"đôi mắt sâu thẳm\"."
+    },
+    "33": {
+      "issue": "Câu \"Năm năm tuổi tuổi hoa tương tự, tuổi tuổi năm năm người khác biệt\" hoàn toàn vô nghĩa.",
+      "suggestion": "Sửa thành \"Năm nào hoa vẫn tươi, nhưng người thì thay đổi theo thời gian\"."
+    },
+    "34": {
+      "issue": "\"cổ kim\" là lỗi chữ, phải là \"cổ kính\"; \"Rào rào\" không phù hợp với âm thanh của nước chảy.",
+      "suggestion": "Sửa thành \"cổ kính\" và \"Rào rào\" → \"Rào rào\" có thể giữ, nhưng tốt hơn là \"Rào rào\" → \"Rào rào\" (để giữ âm thanh) hoặc \"Rào rào\" → \"Rào rào\"."
+    },
+    "37": {
+      "issue": "Câu \"Yêu nữ thì phải là yêu nữ\" và \"thân lụa thong dong\" không tự nhiên, ngữ pháp lủng lẳng.",
+      "suggestion": "Sửa thành \"Yêu nữ là như vậy, là người mà ngươi nghĩ đã chết, không còn cơ hội hồi sinh, nhưng lại xuất hiện trong ánh đèn mờ ảo với áo trắng, váy lụa nhẹ nhàng trở lại\"."
+    },
+    "40": {
+      "issue": "Câu tiếng Việt không tự nhiên, dùng \"ta\" cho nhân vật thứ ba và \"đó\" không cần thiết.",
+      "suggestion": "Là chắc chắn về tương lai của mình, hay tin tưởng vào thực lực và khả năng ứng biến mà mình có thể đạt tới?"
+    },
+    "41": {
+      "issue": "Cụm \"bay bổng\" không phù hợp, \"ngẩn người hồi lâu\" lủng lẳng.",
+      "suggestion": "Suy nghĩ của Mạnh Kỳ bay bổng, cuối cùng vẫn quay trở lại với \"thực lực võ đạo\", ngẩn người trong một thời gian dài."
+    },
+    "42": {
+      "issue": "\"ánh bạc\" không đúng ngữ cảnh, \"phấp phới\" không mô tả áo choàng, \"bóng lưng tiêu sơ\" lủng lẳng, \"thong dong\" không khớp với \"đi về phía bắc\".",
+      "suggestion": "Trăng sáng dần lên, ánh sáng bạc rải xuống, trong bầu không khí tĩnh lặng, hắn mặc áo xanh bay nhẹ, bóng lưng cô đơn, sải bước qua sông, tiến về phía bắc."
+    },
+    "45": {
+      "issue": "Câu không mạch lạc, \"枯坐几月\" dịch sai, \"斩杀狼王之地\" không rõ nghĩa.",
+      "suggestion": "Sau nhiều tháng ngồi chờ kiên nhẫn săn mồi, cuối cùng đã giết chết lãnh địa của Lãnh Vương."
+    },
+    "46": {
+      "issue": "\"对坐\" dịch sai thành \"đối ẩm\", \"白莲\" và \"青灯\" không cần dịch đen, \"一语成谶的所在\" dịch không rõ.",
+      "suggestion": "Ngồi đối diện trên hồ, ngươi bạch liên, ta thanh đèn, không ngờ lời nói đã thành tiên tri."
+    },
+    "47": {
+      "issue": "\"tắm mình trong ánh bình minh\" không tự nhiên, \"đôi thuyền chài\" nên là \"các thuyền chài\".",
+      "suggestion": "Sóng nước lấp lánh, tắm trong ánh bình minh, bên bờ có những chiếc thuyền chài và những lâu thuyền trang trí hoa lệ."
+    },
+    "48": {
+      "issue": "\"hít thở làn gió mát trên hồ\" không tự nhiên, \"hồi tưởng lại những chuyện đã qua\" nên là \"hồi tưởng quá khứ\".",
+      "suggestion": "Mạnh Kỳ hít thở gió mát trên hồ, hồi tưởng quá khứ, xung quanh có vài du khách qua lại."
+    },
+    "50": {
+      "issue": "\"Cuồng Đao trảm Lang Vương\" dùng \"trảm\" không chuẩn, \"đăng lâm hạng nhất Nhân Bảng\" lủng lẳng, \"Nguyên Hoàng\" nên là \"Nhân Hoàng\" (theo từ điển).",
+      "suggestion": "Đúng vậy, Cuồng Đao tiêu diệt Lang Vương tại Ba Ngạn Cốc, nơi này chứng kiến hắn lần đầu lên Nhân Bảng hạng nhất, và chứng kiến hắn từ Cuồng Đao trở thành Nhân Hoàng."
+    },
+    "52": {
+      "issue": "\"mai phục\" sai, đúng là \"mai phục\" → \"mai phục\" (ambush) nên dịch là \"mai phục\"; \"dính vào nhân quả thì làm sao có chuyện may mắn thoát khỏi\" cấu trúc cứng, \"đại thắng toàn diện\" không tự nhiên.",
+      "suggestion": "Phải, khi đó hắn hóa thân thành Cực Ác Thiên Ma, thâm nhập hang ổ địch, chiến đấu với các vị tông sư, còn gặp mai phục, nhưng do nhân quả nên không thể tránh, cuối cùng thắng lợi rực rỡ."
+    },
+    "54": {
+      "issue": "\"thấp thỏm không yên\" không chuẩn, \"thả lỏng tâm trạng\" nên là \"thư giãn\".",
+      "suggestion": "Trước đây ngươi luôn lo lắng, sao đột nhiên lại thư giãn?"
+    },
+    "55": {
+      "issue": "Câu quá rối, \"Hắc hắc\" không cần, \"đại năng Truyền Thuyết\" nên là \"đại năng Truyền Thuyết\", \"không sợ yêu tộc và La Giáo\" dịch sai \"妖族\" → \"yêu tộc\", \"lo bò trắng răng\" không đúng nghĩa, \"Bải Hạp\" không có trong từ điển.",
+      "suggestion": "Hehe, Nhân Hoàng có di tộc hỗ trợ, nghe nói có nhiều đại năng Truyền Thuyết, không sợ yêu tộc và La Giáo, sao chúng ta còn lo lắng? Nhanh lên, chụp cho ta và Ba Ngạn Cốc một tấm, trước có Cuồng Đao vô địch, nay có Danh Kiếm Bải Hạp."
+    },
+    "58": {
+      "issue": "\"bệnh trạng\" không phù hợp, \"má hồng hây hây\" lủng lẳng, \"cổ linh tinh quái\" không đúng nghĩa.",
+      "suggestion": "Họ chỉ quan tâm đến thực lực và chiến tích của hắn, còn hắn, ngoài những điều đó, trước mắt hiện lên một cô thiếu nữ áo trắng, má hồng, tinh nghịch."
+    },
+    "62": {
+      "issue": "\"có thực lực\" dịch sai, \"cái chết nhẹ tựa lông hồng\" không rõ nghĩa, \"nhiệt huyết hào sảng\" không tự nhiên.",
+      "suggestion": "Vạn dặm độc hành, báo tin cho Thiếu Lâm, dựa vào thực lực, gây chấn động bằng chiến tích, nhưng khó quên là tinh thần coi chết như trở về, nhiệt huyết hào sảng."
+    },
+    "63": {
+      "issue": "\"có lợi\" dịch sai, \"quán triệt trong lòng\" không chuẩn, \"ân cừu thống khoái\" lủng lẳng.",
+      "suggestion": "Đêm trăng lên đường, cõng người thương, một kiếm một người, dựa vào thực lực, thu được lợi ích, và trong tim là cảm giác khoái cảm của công lý và trả thù."
+    },
+    "64": {
+      "issue": "\"thực lực thấp kém\" không tự nhiên, \"tiểu sư đệ\" nên là \"đệ tử trẻ\".",
+      "suggestion": "Trong Thiếu Lâm Tự, dù thực lực còn yếu, điều khó quên là sư phụ và các đệ tử trẻ."
+    },
+    "66": {
+      "issue": "\"Nếu không có võ đạo, ta sẽ là một Mạnh Kỳ như thế nào?\"\" không khớp ngôi, nên dùng \"tôi\" hoặc \"ta\" thống nhất.",
+      "suggestion": "Nếu không có võ đạo, tôi sẽ trở thành Mạnh Kỳ như thế nào?"
+    },
+    "68": {
+      "issue": "\"hai chữ \"buông bỏ\"\" không cần \"hai chữ\", \"phá pháp ngã\" dịch không chuẩn.",
+      "suggestion": "Cho đến lúc này, hắn dường như mới hiểu được lời sư phụ Huyền Bi thường nhắc tới \"buông bỏ\", tức là \"phá pháp ngã\"."
+    },
+    "71": {
+      "issue": "\"Một bước bước ra\" lặp từ, \"đạp lên đại dương\" không hợp, \"cất tiếng vang dội\" nên là \"cất thanh thanh\".",
+      "suggestion": "Một bước ra, dẫm lên đại dương, giẫm trên sóng nước, từng bước tiến về phía trước, khi trời sáng, hắn đã đến một hòn đảo tiên mây mù bao phủ, cất thanh thanh: \"Ngọc Hư Tô Mạnh, cầu gặp Hỗn Nguyên Tiên Tử.\""
+    },
+    "73": {
+      "issue": "Tên \"苏掌教\" đã được khóa, nên không dịch thành \"Tô Chưởng Giáo\".",
+      "suggestion": "“Tô Chưởng Giáo đến đây có việc gì?”"
+    },
+    "74": {
+      "issue": "\"Tô mỗ\" không đúng, nên là \"Tô Mạnh\"; \"có một việc muốn nhờ Tiên tử giúp đỡ\" nên là \"có việc muốn nhờ Tiên tử giúp\"; \"có hậu báo\" nên là \"có báo đáp\".",
+      "suggestion": "Mạnh Kỳ chắp tay nói: “Tô Mạnh có một việc muốn nhờ Tiên tử giúp, nếu sau này may mắn còn sống, sẽ có báo đáp.”"
+    },
+    "75": {
+      "issue": "\"không đáp ứng cũng không từ chối\" không tự nhiên.",
+      "suggestion": "“Việc gì?” Bích Cảnh Tuyền không trả lời cũng không từ chối."
+    },
+    "76": {
+      "issue": "\"gọt bỏ tu vi trên người Tô mỗ\" không chuẩn, nên là \"cắt bỏ toàn bộ tu vi của Tô Mạnh\".",
+      "suggestion": "“Xin Tiên tử dùng Hỗn Nguyên Kim Đấu cắt bỏ toàn bộ tu vi của Tô Mạnh.” Mạnh Kỳ nghiêm sắc nói."
+    },
+    "78": {
+      "issue": "\"Không bỏ cái ta, sao thấy được bản ngã?\"\" không hợp ngữ pháp, nên là \"Nếu không bỏ mình, sao có thể thấy bản ngã?\".",
+      "suggestion": "Mạnh Kỳ mỉm cười: “Nếu không bỏ mình, sao có thể thấy bản ngã?”"
+    },
+    "79": {
+      "issue": "\"có những nguy hiểm này khác\" cấu trúc lủng lẳng, nên là \"có những nguy hiểm này và những nguy hiểm khác\".",
+      "suggestion": "Trên con đường võ đạo luôn có những nguy hiểm này và những nguy hiểm khác, không đối mặt với một, cuối cùng cũng phải đối mặt với những nguy hiểm còn lại."
+    },
+    "80": {
+      "issue": "Câu dịch \"định trụ Nê Hoàn của Mạnh Kỳ\" không đúng nghĩa; 原文 \"定住了孟奇泥丸\" nghĩa là \"định住了孟奇的泥丸\" (định住了孟奇的泥丸).",
+      "suggestion": "Dịch lại thành \"định住了孟奇的泥丸\" → \"định住 (giữ cố) viên đá Nê Hoàn của Mạnh Kỳ\" hoặc \"định住 viên đá Nê Hoàn của Mạnh Kỳ\"."
+    },
+    "81": {
+      "issue": "Nhiều cụm từ dịch sai: \"vận chuyển Thái Thượng Vô Cực Nguyên Thủy Khánh Vân\" không khớp với 原文 \"运转太上无极元始庆云\"; \"phai nhạt đi những quy tắc dung hợp\" không tự nhiên; cấu trúc câu cứng, lủng lẳng.",
+      "suggestion": "Dịch lại: \"Mạnh Kỳ không vận hành Thái Thượng Vô Cực Nguyên Thủy Khánh Vân để chống đỡ, hắn cảm nhận đạo lực của mình bị tước nhanh chóng, cảm nhận Pháp Thân mà hắn đã khổ công tu luyện dần phai nhạt, các quy tắc hòa nhập tan biến, trở lại thành thân phàm, những thực lực võ đạo quen thuộc, những thứ hắn dựa dẫm và dường như đã trở thành tay chân của mình đều tan biến, chỉ còn lại Chư Quả Chi Nhân bên mình, nhưng không có thực lực, làm sao có thể vận hành được nó?\""
+    },
+    "85": {
+      "issue": "Dịch \"Quả thực là xấu hổ đến mức không còn gì để nói!\" không phản ánh nghĩa gốc \"简直是大写的尴尬！\" (nghĩa là \"thật là một sự ngượng ngùng to lớn\").",
+      "suggestion": "Dịch lại: \"Thật là một sự ngượng ngùng to lớn!\" hoặc \"Thật là một tình huống cực kỳ bối rối!\""
+    },
+    "87": {
+      "issue": "Từ \"kẻ biến thái\" không đúng nghĩa; 原文 \"暴露狂\" nghĩa là \"người thích phô trương, người khoe thân (exhibitionist)\".",
+      "suggestion": "Dịch lại: \"... xuất hiện một kẻ khoe thân...\" hoặc \"... xuất hiện một người thích phô trương...\""
+    },
+    "88": {
+      "issue": "Cụm \"ngẩn người hồi lâu\" không tự nhiên; 原文 \"呆了半响\" nghĩa là \"ngơ ngác một lúc\".",
+      "suggestion": "Dịch lại: \"... ngơ ngác một lúc, rồi mới ném ra một bộ y phục đệ tử nam bình thường.\""
+    }
+  }
+}

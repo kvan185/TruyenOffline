@@ -1,0 +1,101 @@
+{
+  "id": 1147,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 1,
+  "flagged_count": 23,
+  "flagged": {
+    "1": {
+      "issue": "Dùng 'Phật Tộc' không hợp văn phong tiên hiệp, đây là Phật giáo",
+      "suggestion": "Từng tôn kim thân Phật đà tiêu tan"
+    },
+    "9": {
+      "issue": "Dùng 'chúng Phật Tộc' chưa chuẩn văn phong",
+      "suggestion": "thì tất cả chư Phật, Bồ Tát, La Hán, Kim Cang và Minh Vương"
+    },
+    "11": {
+      "issue": "Lỗi gõ phì thừa chữ 'này': 'lần này này'",
+      "suggestion": "mang theo vài phần tàn khốc"
+    },
+    "20": {
+      "issue": "Dịch thiếu mượt cụm '娑婆净土'",
+      "suggestion": "Tịnh độ Sa Bà"
+    },
+    "23": {
+      "issue": "Dịch '离开本身净土' chưa thoát nghĩa",
+      "suggestion": "rời khỏi tịnh thổ của bản thân"
+    },
+    "27": {
+      "issue": "Từ '嗡嗡嗡' dịch là 'ùng ùng ùng' chưa sát âm",
+      "suggestion": "Ông ông ông"
+    },
+    "30": {
+      "issue": "'黄泉骸骨' dịch thành 'Hồn Quan' là sai tên vật phẩm/sinh vật",
+      "suggestion": "bộ xương Hoàng Tuyền"
+    },
+    "39": {
+      "issue": "Cụm '太离般木雕泥偶' dịch thoáng quá thành 'như Thái Ly, thành hình nộm gỗ đất' làm méo nghĩa",
+      "suggestion": "tránh được kết cục biến thành tượng gỗ hình bùn giống như Thái Ly"
+    },
+    "40": {
+      "issue": "Dùng từ 'bán không' (Hán Việt sống sượng), 'cây như ý tím đậm phúc đức' cấu trúc lủng củng.",
+      "suggestion": "Nàng nghiến chặt răng, xòe đôi cánh, hoa văn Ngũ Đức rực sáng, ngưng tụ thành một bức đồ án âm dương cá đen trắng quấn quýt cùng một cây như ý tím đậm mang phúc đức thâm hậu, cùng Linh Lung Bảo Tháp thiên địa huyền hoàng bay lên không trung, nghênh kích bàn tay đang ấn xuống."
+    },
+    "41": {
+      "issue": "Dùng từ 'thanh âm thanh thúy' lặp từ và cứng nhắc.",
+      "suggestion": "Đồng thời, nàng ngẩng đầu hót khẽ, phát ra một âm thanh trong trẻo khiến trăm chim cúi đầu, xuyên thấu những khe hở xung quanh, đánh thức Thái Ly, Phi Tưởng cùng các yêu thần khác."
+    },
+    "42": {
+      "issue": "Còn sót chữ Hán; Lỗi gõ phím 'phân崩 ly tích' (lẫn chữ Hán), 'bất túc thân hậu' dịch sai nghĩa gốc (phúc đức không đủ thâm hậu).",
+      "suggestion": "Đạo Đức Đồ Án, vạn vật sơ định, không sinh sóng gió, công kích tự tiêu; Phúc Đức Như Ý khu cát tránh hung, tử kiếp cuồn cuộn như đi trên đất bằng; Công Đức Kim Tháp vạn pháp bất xâm, khó thể công phá, đều là thần thông phòng ngự bậc nhất trong tam giới, lẽ ra phải kiên cố kim thành, vậy mà bàn tay khổng lồ sắc vàng nhạt gần màu thịt vừa chạm, huyền hoàng nhuốm sát niệm, đạo đức tan rã, phúc đức không đủ thâm hậu, đồng loạt sụp đổ, vậy mà ngay cả một thoáng chốc cũng không chặn nổi."
+    },
+    "43": {
+      "issue": "Dùng từ 'bán không' và 'thân trọng thương' thiếu từ.",
+      "suggestion": "Phụt! Giữa những mảnh vỡ của Linh Lung Bảo Tháp, Thái Cực Đồ Án, Phúc Đức Như Ý, Huy Quang phun ra một ngụm Phượng Hoàng chân huyết, từ không trung rơi xuống đất, nện ra một hố sâu, chỉ riêng lực phản chấn đã khiến nàng trọng thương, khó lòng đối kháng, đành trơ mắt nhìn bàn tay khổng lồ rơi xuống."
+    },
+    "44": {
+      "issue": "Dùng 'Gia Diệp di thối' sai từ Hán Việt (遗蜕 là di thối/thể xác bỏ lại, không phải di thối).",
+      "suggestion": "Đây lại chỉ là một kích do đối phương phân tâm vào thể xác bỏ lại của Ca Diếp, đây lại là lúc đối phương ngay cả chân thân cũng chưa lộ diện, chỉ thò ra một bàn tay."
+    },
+    "46": {
+      "issue": "Dùng từ 'áo hồng hào' dịch sai '霞帔' (hạ phượng/khăn quàng vai của phượng hoàng/áo choàng rực rỡ).",
+      "suggestion": "Bàn tay khổng lồ che phủ bầu trời rơi vào ánh sáng thần, nhẹ nhàng khựng lại, như bị quét rơi, nhưng ngay tức khắc lại kéo theo năm sắc thần quang hạ xuống, tựa như khoác lên mình tầng mây rực rỡ!"
+    },
+    "48": {
+      "issue": "Dùng 'Lạc Già đôi mắt', 'thùy cố' (ân sủng/chiếu cố), 'chân thân Khổng Tước' (CN ghi 鲲鹏 - Côn Peng là Côn Bằng, không phải Khổng Tước).",
+      "suggestion": "Lạc Già bắn ra đạo quang từ đôi mắt, khí vận gia thân, mệnh vận chiếu cố, nhưng dưới một chưởng, nửa gợn sóng cũng không nổi lên, chỉ bị chưởng phong quét trúng liền mất đi sự che chở, nện thẳng xuống mặt đất đỉnh núi, giãy giụa không đứng dậy nổi. Phi Tưởng sắc mặt ngưng trọng, lộ vẻ chùn bước, hiện nguyên hình Côn Bằng, định tung một cánh bên đông một cánh bên tây, vượt chín vạn dặm để trốn chạy."
+    },
+    "50": {
+      "issue": "Dịch nhầm Côn Bằng thành Khổng Tước.",
+      "suggestion": "Đùng! Côn Bằng khổng lồ rơi xuống đất, chấn động Linh Sơn rung chuyển, hình thù như một bãi bùn nhão, khí tức suy yếu đi rất nhiều."
+    },
+    "51": {
+      "issue": "Lỗi gõ phím 'Hạc quang' thay vì '霞光' (Hà quang/Ánh ráng).",
+      "suggestion": "Hà quang tiêu tán phần lớn, sự thu nhỏ của Kim Cổng Bổng chợt khựng lại."
+    },
+    "54": {
+      "issue": "Dịch lủng củng cụm 'giáo chủ Ngọc Hư Thượng Tô Mạnh'.",
+      "suggestion": "Trên vai hài cốt, Ngọc Hư chưởng giáo Tô Mạnh khoác đạo bào màu xanh, hai bên tóc mai điểm bạc, ngũ quan tuấn tú mà chững chạc đang ngồi khoanh chân, hiện ra một đóa khánh vân hỗn độn."
+    },
+    "60": {
+      "issue": "Lỗi viết hoa, trật tự từ 'Huy quang và các yêu thần phi tưởng' (Phi Tưởng là tên riêng yêu thần).",
+      "suggestion": "Huy Quang và Phi Tưởng cùng các yêu thần chỉ thấy đôi chân của bộ xương lún sâu vào mặt đất đỉnh núi, trong khi Ngọc Hư chưởng giáo Tô Mạnh áo xanh phấp phới, đứng vững không suy suyển."
+    },
+    "65": {
+      "issue": "Thêm thắt 'dùng thần thức thu về' không có trong bản gốc.",
+      "suggestion": "Viên bảo thạch khiến Mạnh Kỳ có cảm giác quen thuộc lạ lùng, hắn cẩn thận nâng lên, vươn tay chạm vào, cảm nhận được những cảm xúc đau khổ, giằng xé, áy náy..."
+    },
+    "69": {
+      "issue": "Dịch sai '娑婆净土' (Ta Bà tịnh thổ) thành 'Địa Tạng thuần khiết'.",
+      "suggestion": "Lòng áy náy đối với Yêu Thánh, lòng áy náy đối với Ta Bà Tịnh Thổ từng chút một trào dâng, trong lòng Mạnh Kỳ chợt động, trong tay xuất hiện một thanh trường đao quấn đầy tử điện."
+    },
+    "70": {
+      "issue": "Dùng từ 'kiếm dài', 'thân chính' không đúng vũ khí và ngữ cảnh.",
+      "suggestion": "Tuyệt Đao thế mà lại từ bản tôn truyền tới phân thân, bỗng chốc bùng nổ điện mang, hút lấy giọt nước mắt kia vào."
+    },
+    "71": {
+      "issue": "Dùng 'Tuyệt Dao' (lỗi gõ phím chữ đao thành ao).",
+      "suggestion": "Thiện niệm của A Nan vừa nhập vào liền va chạm kịch liệt với ấn ký của Ma Phật, chớp lấy cơ hội này, sức mạnh Tuyệt Đao bùng phát, điện từ bùng nổ, mang theo uy thế bàng bạc phá tan một tầng áp chế!"
+    }
+  }
+}

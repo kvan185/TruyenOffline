@@ -1,0 +1,85 @@
+{
+  "id": 1182,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "21": {
+      "issue": "Dịch sai tên kiếm thành Trừ Tiên Tứ Kiếm.",
+      "suggestion": "Tru Tiên Tứ Kiếm"
+    },
+    "22": {
+      "issue": "Dịch sai tên kiếm thành Trừng Tiên.",
+      "suggestion": "Tru Tiên"
+    },
+    "23": {
+      "issue": "Dịch sai tên kiếm thành Trừ Tiên Tứ Kiếm.",
+      "suggestion": "Tru Tiên Tứ Kiếm"
+    },
+    "24": {
+      "issue": "Lỗi chính tả tên riêng Phong Ma Vương.",
+      "suggestion": "Bằng Ma Vương"
+    },
+    "27": {
+      "issue": "Dịch sai tên kiếm trận thành Trừ Tiên Kiếm Trận.",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "30": {
+      "issue": "Dịch sai tên kiếm trận thành Trừ Tiên Kiếm Trận.",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "35": {
+      "issue": "Từ '太日' (Thái Nhật) bị dịch sai thành 'taih rạng rỡ' / mặt trời rạng rỡ.",
+      "suggestion": "Thái Dương"
+    },
+    "45": {
+      "issue": "Tên kiếm trận dịch chưa chuẩn theo từ điển/quy ước võ hiệp (Truy Tiên tứ kiếm/Tru Tiên kiếm trận).",
+      "suggestion": "Tru Tiên Tứ Kiếm"
+    },
+    "47": {
+      "issue": "Lỗi dịch tên kiếm trận (Trừ Tiên Tứ Kiếm, Trừ Tiên Kiếm Trận).",
+      "suggestion": "Tru Tiên Tứ Kiếm... Tru Tiên Kiếm Trận"
+    },
+    "48": {
+      "issue": "Dịch sai nghĩa từ '不愧是' (Không hổ là/Xứng đáng là).",
+      "suggestion": "“Không hổ là thần binh tuyệt thế duy nhất của quá khứ và tương lai…”"
+    },
+    "53": {
+      "issue": "Dịch sai đại từ xưng hô '施主' và cụm từ '着相', '无耻是空'.",
+      "suggestion": "“Thí chủ chấp tướng rồi, đến cảnh giới như chúng ta, vô sỉ là không, đại thiện là không, gian xảo là không, từ bi là không..."
+    },
+    "56": {
+      "issue": "Lỗi dịch tên kiếm trận.",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "58": {
+      "issue": "Lỗi chính tả 'xui động'.",
+      "suggestion": "thôi động"
+    },
+    "60": {
+      "issue": "Lỗi chính tả viết hoa tùy tiện và dịch thừa chữ 'bái'.",
+      "suggestion": "Trên Phong Thiên Đài"
+    },
+    "61": {
+      "issue": "Dịch '身前' (trước người) thành 'trước ngực'.",
+      "suggestion": "vỗ vào Nhân Hoàng Ấn trước người, nói:"
+    },
+    "63": {
+      "issue": "Lỗi chính tả 'Tuyệt Dao' (phải là Tuyệt Đao).",
+      "suggestion": "Tuyệt Đao"
+    },
+    "64": {
+      "issue": "Lỗi chính tả 'Tuyệt Dao' và tên nhân vật '紫薇' (Tử Vi -> Tử Vi tinh chủ / hoặc giữ nguyên Tử Vi nhưng bản dịch trước thường là Tô Vi hoặc giữ nguyên Tử Vi, kiểm tra lại ngữ cảnh đây là Giang Chỉ Vi nhận đao). Chỗ này bản gốc là '紫薇' (Tử Vi). Lưu ý lỗi chính tả 'Tuyệt Dao'.",
+      "suggestion": "“Tử Vi, ngươi cầm Tuyệt Đao nam hạ..."
+    },
+    "65": {
+      "issue": "Cụm từ '利剑出鞘' dịch là 'kiếm lợi xuất thê' là sai nghĩa và cứng nhắc.",
+      "suggestion": "tựa như lợi kiếm xuất vỏ."
+    },
+    "67": {
+      "issue": "Lỗi chính tả 'Quang Âm Dao' (phải là Quang Âm Đao).",
+      "suggestion": "mượn Quang Âm Đao"
+    }
+  }
+}

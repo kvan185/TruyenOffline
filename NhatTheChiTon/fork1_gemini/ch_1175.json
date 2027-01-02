@@ -1,0 +1,69 @@
+{
+  "id": 1175,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "13": {
+      "issue": "Dịch cụm '把孟奇剑客化身所衍大阵冲得分崩离析' bị lủng củng, sai trật tự từ tiếng Việt.",
+      "suggestion": "mắt thấy đại trận do kiếm khách Mạnh Kỳ diễn hóa sắp bị đánh cho tan rã."
+    },
+    "16": {
+      "issue": "Dịch sai tên bảo物 '黄泉骸骨' (Hoàng Tuyền hài cốt) thành 'Hào Cốt Hoàng Tuyền'.",
+      "suggestion": "Mạnh Kỳ đặt hài cốt Hoàng Tuyền lên người kiếm khách"
+    },
+    "17": {
+      "issue": "Dịch sai tên nhân vật '卷帘' (Quyển Liêm) thành 'Cuộn Liền', và '烛九阴' (Chúc Cửu Âm) thành 'Chử Cửu Âm'.",
+      "suggestion": "So với Quyển Liêm và Bảo Bình... do Chúc Cửu Âm..."
+    },
+    "27": {
+      "issue": "Dịch nhầm '卷帘' (Quyển Liêm) thành 'Cuộn Liễn'.",
+      "suggestion": "Phát hiện Chưởng Đăng, Bảo Bình và Quyển Liêm đều đã ổn định trận cước"
+    },
+    "32": {
+      "issue": "Dịch sai tên '太上无极元始庆云' (Thái Thượng Vô Cực Nguyên Sĩ Khánh Vân / Nguyên Thủy Khánh Vân) thành 'Thái Thượng Vô Cực Nguyên Khởi Khánh Vân', và '泥丸' (Nê Hoàn) thành 'Ni Hoàn'.",
+      "suggestion": "Nê Hoàn mở ra, bay ra Thái Thượng Vô Cực Nguyên Sĩ Khánh Vân u u ám ám"
+    },
+    "36": {
+      "issue": "Từ '嚣张' dịch là 'Xảo trương' là sai nghĩa tiếng Việt.",
+      "suggestion": "Hống hách!"
+    },
+    "38": {
+      "issue": "Dịch ngược cụm 'Đánh Ấn Nguyên Tâm' thành 'Đánh Ấn Nguyên Tâm', trong khi tên gốc là '元心印' (Nguyên Tâm Ấn).",
+      "suggestion": "những cảm xúc tiêu cực bị Nguyên Tâm Ấn phóng đại."
+    },
+    "40": {
+      "issue": "Hôm nay ta sẽ cho ngươi thấy chưa sát nghĩa với '今日便让你见识一下' (hôm nay liền cho ngươi mở rộng tầm mắt/kiến thức)",
+      "suggestion": "hôm nay liền cho ngươi kiến thức một chút thế nào là Vô Cực Ấn hoàn chỉnh có tổng cương!"
+    },
+    "43": {
+      "issue": "Đế Hoàng Ấp là sai, 玺 (tỷ/ngọc tỷ) bị dịch nhầm thành ấp",
+      "suggestion": "một tay cầm Nhân Hoàng Kiếm, một tay nâng Đế Hoàng Tỷ"
+    },
+    "44": {
+      "issue": "Câu dịch lủng củng, sai tên nhân vật (少玄=Thiếu Huyền), 'chi phong' là lọt âm Hán Việt của 敕封 (sắc phong), 'ít huyền' là dịch máy từ 少玄",
+      "suggestion": "“Nhân đạo tức thiên, sắc phong thần quỷ, nay trẫm Cao Lãm, với thân phận thống trị Đại Chu cùng vạn phương thiên tử, cáo tri chư thiên: Hậu duệ Nhân Hoàng Thiếu Huyền, công cao đức dày, huệ trạch nhân tộc, thương xót sinh linh, xứng đáng làm chủ chư tinh, tôn vị tử khí, đặc biệt sắc phong!”"
+    },
+    "45": {
+      "issue": "Lỗi gõ phím 'thể吅내' lọt vào bản dịch VI",
+      "suggestion": "xuyên vào thể nội Thiếu Huyền"
+    },
+    "47": {
+      "issue": "'Khi phong Thiên Đài chưa hoàn thành toàn công' sai ngữ pháp và cấu trúc. 'bát phương' sai chữ 五 (ngũ)",
+      "suggestion": "Phong Thiên Đài tuy chưa đại công cáo thành, nhưng mấy vạn năm luyện chế và tu cất..."
+    },
+    "50": {
+      "issue": "Hệ Nga là dịch sai tên 羲娥 (Hy Nô), Thần Tôn bộ Thủy sai bản gốc 雷部天尊 (Lôi Bộ Thiên Tôn)",
+      "suggestion": "“……Hậu duệ Nhân Hoàng Hy Nô, nhân tâm từ bi, hộ vệ nhân tộc, phá chông gai, soi sáng vạn giới, xứng làm Lôi Bộ Thiên Tôn, chấp chưởng hình phạt!”"
+    },
+    "54": {
+      "issue": "Nhân Chủng Đại là dịch thô chữ 人种袋 (túi Nhân Chủng)",
+      "suggestion": "một tay xòe ra, một tay xách Nhân Chủng Đạt vươn ra."
+    },
+    "56": {
+      "issue": "Câu dịch cực kỳ lủng củng, lạm dụng từ và sai nghĩa 'các nhạc kim bát Phật'",
+      "suggestion": "Kim bác - Phật khí từng được hấp thụ hương khói dưới tòa hắn ngày trước, ngay cả Tôn Ngộ Không giữa thời Tây Du cũng từng bị nhốt..."
+    }
+  }
+}

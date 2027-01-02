@@ -1,0 +1,89 @@
+{
+  "id": 1151,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "11": {
+      "issue": "Dịch chưa thoát ý và sai thứ tự cụm từ",
+      "suggestion": "\"Khi ấy yêu tộc còn chưa tới, thế nhưng toàn bộ người trong thành đều vô cớ sợ hãi...\""
+    },
+    "16": {
+      "issue": "Dịch sai từ 'Bộc' thay vì 'Bộ' (Bổ đầu/Thần bổ)",
+      "suggestion": "Các vị Thần Bổ và Kim Chương Bổ Đầu phụ trách tập trung trước mặt Tổng Bổ Đầu Tư Mã Thạch..."
+    },
+    "18": {
+      "issue": "Dịch nhầm 'Phong hiệu' thành động từ ra lệnh",
+      "suggestion": "\"Phong tỏa, không cho phép bàn luận chuyện Tây Cảnh...\""
+    },
+    "19": {
+      "issue": "Dùng từ 'Bộc' không đúng",
+      "suggestion": "...Phi Long Thần Bổ lão luyện Triệu Minh Xá đồng tình."
+    },
+    "20": {
+      "issue": "Dùng từ 'Bộc' không đúng",
+      "suggestion": "...Một vị Thần Bổ vừa thăng chức lập tức lên tiếng phản bác..."
+    },
+    "22": {
+      "issue": "Dùng từ 'Bộc' không đúng và lỗi đánh máy địa danh",
+      "suggestion": "Thần Bổ Cao Cung nghi hoặc hỏi, tuổi tác của hắn khá lớn, trong họ Cao ở Trường Lạc có thứ tự rất cao..."
+    },
+    "24": {
+      "issue": "Dùng sai chức vị (Bộc Đầu thay vì Bổ Đầu)",
+      "suggestion": "Thân là Tổng Bổ Đầu của Lục Phiến Môn..."
+    },
+    "27": {
+      "issue": "Lỗi văn phong 'Sáng biết như vậy'",
+      "suggestion": "\"Sớm biết thế, ban đầu khi yêu tộc xâm phạm Tây Cảnh...\""
+    },
+    "30": {
+      "issue": "Dịch sai cụm từ 'thần bắt Kim Chương'",
+      "suggestion": "...thảo luận với một số Thần Bổ và Kim Chương..."
+    },
+    "31": {
+      "issue": "Dùng từ 'Bộc' không đúng",
+      "suggestion": "...một vị Thần Bổ không kìm được lên tiếng hỏi: “Tổng Bổ Đầu..."
+    },
+    "33": {
+      "issue": "Dịch từ '他我' thành 'Hạ Ta' chưa chuẩn nghĩa",
+      "suggestion": "...đã hấp thu không ít ‘Tha Ngã’..."
+    },
+    "35": {
+      "issue": "Dịch từ '他我' không nhất quán",
+      "suggestion": "Không rõ “Ta là Ta”, dù hấp thu nhiều “Tha Ngã” đến đâu, cũng không thể thực sự hoàn thành chất biến."
+    },
+    "36": {
+      "issue": "Dùng từ 'Bộc' không đúng",
+      "suggestion": "Nghe lời của Tư Mã Thạch, các Thần Bổ và Kim Chương rơi vào im lặng..."
+    },
+    "37": {
+      "issue": "Lỗi gõ sai tên nhân vật (Cao Lẫm thay vì Cao Lãm)",
+      "suggestion": "...nhìn thấy Cao Lãm mặc hoàng bào huyền hoàng..."
+    },
+    "38": {
+      "issue": "Dịch cứng nhắc và sai cách xưng hô",
+      "suggestion": "\"Tham kiến bệ hạ!\" Tư Mã Thạch và mọi người trước tiên kinh ngạc, liền hành lễ..."
+    },
+    "39": {
+      "issue": "Lỗi gõ sai tên nhân vật và dịch tên thần sứ",
+      "suggestion": "Cao Lãm khẽ gật đầu, chắp tay sau lưng nói: “Thế sự nan liệu, nếu cho trẫm thêm mười năm thời gian... để Quyển Liêm Thần Sứ sớm trở về..."
+    },
+    "40": {
+      "issue": "Dùng từ 'thù địch' làm danh từ chỉ đối tượng cảm ứng nghe văn phong hiện đại, không hợp chất võ hiệp.",
+      "suggestion": "Thay 'thù địch' thành 'địch thủ' hoặc 'kẻ địch'."
+    },
+    "42": {
+      "issue": "Từ '锲和' trong bản gốc (thực ra là 契合 - khế hợp) bị dịch thành 'thuận theo ý mình', mặc dù nghĩa thoát ý nhưng cấu trúc 'phát triển nào luôn thuận theo ý mình' nghe hơi lậm văn phong hiện đại/báo chí.",
+      "suggestion": "Có thể dịch mượt hơn: 'Nào có chuyện gì lúc nào cũng khế hợp với tâm ý bản thân?'"
+    },
+    "43": {
+      "issue": "Cụm 'thêm một thanh trường kiếm' dịch từ '多了一口' ở văn cảnh này có nghĩa là trong tay bỗng xuất hiện/thêm ra, dịch là 'thêm một' nghe hơi văn nói.",
+      "suggestion": "Sửa thành: 'trong tay liền nhiều thêm một thanh trường kiếm sắc vàng nhạt cùng vài trang kim thư ẩn chứa hào quang mờ ảo'."
+    },
+    "46": {
+      "issue": "Câu văn dài, lặp lại từ 'Chân Thực Giới' và ngắt nhịp chưa được thuần thục chất văn học cổ phong.",
+      "suggestion": "Tinh chỉnh lại nhịp điệu: 'Nhân Hoàng di tộc vốn đã lụi tàn trong Ma Phật chi loạn, nhưng nhờ Cao Lãm chỉ điểm, đã kim thiền thoát xác, dời đến sâu thẳm vũ trụ Chân Thực Giới. Mấy vạn năm qua, truyền thừa không dứt, cường giả lớp lớp xuất hiện, thủ hộ bí mật do Nhân Hoàng lưu lại và chưa từng can thiệp vào Chân Thực Giới. Nay tích lũy thâm hậu, sau khi trói buộc của thiên địa được nới lỏng, lại càng thêm phần khủng bố.'"
+    }
+  }
+}

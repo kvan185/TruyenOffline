@@ -1,0 +1,81 @@
+{
+  "id": 1171,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "40": {
+      "issue": "“e rằng khó mà tái lai!” có từ lóng “e” không phù hợp trong văn phong cổ trang.",
+      "suggestion": "Thay “e” bằng “nếu” → “nếu rằng khó mà tái lai!”"
+    },
+    "41": {
+      "issue": "“hài nhi” bị viết thành “hái nhi”.",
+      "suggestion": "Sửa thành “hài nhi”."
+    },
+    "43": {
+      "issue": "“ngôn xuất pháp tùy sao?” câu dịch cứng, không tự nhiên.",
+      "suggestion": "Dịch thành “ngôn xuất pháp tùy ý?”"
+    },
+    "44": {
+      "issue": "“thu hồi hữu thủ” không tự nhiên, cách diễn đạt không chuẩn.",
+      "suggestion": "Sử dụng “rút lại tay”."
+    },
+    "45": {
+      "issue": "“băng lên mây vải” sai chữ, nên là “bùng lên mây vải”.",
+      "suggestion": "Sửa thành “bùng lên mây vải”."
+    },
+    "46": {
+      "issue": "“trăm vị tràn ngập” nghĩa lủng lẳng, không hợp ngữ cảnh.",
+      "suggestion": "Viết lại “tràn ngập hương vị đa dạng”."
+    },
+    "48": {
+      "issue": "“lập sinh từ cho Nguyên Hoàng” cấu trúc sai.",
+      "suggestion": "Sửa thành “lập thờ sinh cho Nguyên Hoàng”."
+    },
+    "51": {
+      "issue": "“tái nhợt” không đúng nghĩa, nên là “nhợt nhạt”.",
+      "suggestion": "Thay “tái nhợt” bằng “nhợt nhạt”."
+    },
+    "53": {
+      "issue": "“Chủ đề thật biết đùa!” không phản ánh nguyên gốc “楼主”.",
+      "suggestion": "Dịch thành “Bài đăng thật biết đùa!”."
+    },
+    "54": {
+      "issue": "“định đoạt” dùng sai, nghĩa là “xác định”.",
+      "suggestion": "Thay “định đoạt” bằng “định đoán”."
+    },
+    "58": {
+      "issue": "“Chân núi Côn Luân” dịch không chuẩn, thiếu giới từ.",
+      "suggestion": "Sửa thành “Dưới chân Côn Luân”."
+    },
+    "59": {
+      "issue": "Tên “Vu Bán Sơn” thiếu dấu “ũ”.",
+      "suggestion": "Viết đúng là “Vũ Bán Sơn”."
+    },
+    "61": {
+      "issue": "“đầy lòng hỉ duyệt” cách diễn đạt lạ, không tự nhiên.",
+      "suggestion": "Thay bằng “đầy hân hoan”."
+    },
+    "63": {
+      "issue": "Dòng cuối có ký tự “冇” thừa, không thuộc nội dung.",
+      "suggestion": "Xóa ký tự “冇”."
+    },
+    "66": {
+      "issue": "Tên “Sở” không khớp với nguyên gốc “苏”.",
+      "suggestion": "Sửa thành “Su”."
+    },
+    "70": {
+      "issue": "“phục sinh bằng cá” không hợp ngữ cảnh, gây hiểu lầm.",
+      "suggestion": "Xóa cụm “bằng cá”, chỉ để lại “phục sinh”."
+    },
+    "75": {
+      "issue": "“thành khẩn đáp” sai từ, nên là “thành khẩn trả lời”.",
+      "suggestion": "Sửa thành “thành khẩn trả lời”."
+    },
+    "78": {
+      "issue": "“thườn thượt” là lỗi chính tả.",
+      "suggestion": "Sửa thành “thở thở”."
+    }
+  }
+}

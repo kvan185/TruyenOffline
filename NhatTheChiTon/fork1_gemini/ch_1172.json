@@ -1,0 +1,117 @@
+{
+  "id": 1172,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "2": {
+      "issue": "Câu dịch \"Tuy nghi hoặc khó tan, thấp thỏm bất an\" dùng từ \"thấp thỏm\" không chuẩn, gây cứng cáp.",
+      "suggestion": "Thay \"thấp thỏm\" bằng \"bấp bênh\" hoặc \"bối rối\"."
+    },
+    "4": {
+      "issue": "Câu \"chấn động khiến đầu óc bọn họ ù ù\" có từ \"ù ù\" không chuẩn trong tiếng Việt.",
+      "suggestion": "Thay bằng \"rung lên\" hoặc \"đập dồn\"."
+    },
+    "6": {
+      "issue": "Dùng đại từ \"Hắn\" gây nhảy ngôi, không rõ chỉ ai (Nguyên Hoàng).",
+      "suggestion": "Dùng \"Nguyên Hoàng\" hoặc \"ông\" để giữ nhất quán."
+    },
+    "7": {
+      "issue": "Cụm \"lệ ức hào quang\" không có nghĩa, dịch sai \"亿万毫光\".",
+      "suggestion": "Dịch là \"hào quang rực rỡ\" hoặc \"ánh sáng vô tận\"."
+    },
+    "8": {
+      "issue": "Câu \"Bốn con mắt\" không hợp ngữ pháp, nên là \"bốn mắt\".",
+      "suggestion": "Sửa thành \"bốn mắt của Vũ Bán Sơn và Tề Thâm Tú\"."
+    },
+    "14": {
+      "issue": "Tên nhóm \"‘玉虚门下’的武道交流群\" dịch thành \"‘Ngọc Hư Môn Hạ’\" có từ \"Hạ\" thừa.",
+      "suggestion": "Xóa \"Hạ\", để thành \"Ngọc Hư Môn\"."
+    },
+    "17": {
+      "issue": "Câu \"Mạnh Kỳ sâu thẳm nhìn họ một ánh mắt\" cấu trúc lủng lẳng, không tự nhiên.",
+      "suggestion": "Dịch lại: \"Mạnh Kỳ nhìn họ sâu thẳm một ánh mắt\"."
+    },
+    "18": {
+      "issue": "Câu \"được, có thể luyện linh giác\" có dấu phẩy thừa, gây ngắt câu không cần thiết.",
+      "suggestion": "Xóa dấu phẩy: \"được có thể luyện linh giác\"."
+    },
+    "20": {
+      "issue": "Từ \"kim tước\" không đúng, nguyên bản là \"金书\" (kim thư).",
+      "suggestion": "Thay \"kim tước\" bằng \"kim thư\"."
+    },
+    "22": {
+      "issue": "Câu \"đích thân tìm đến cửa?\" không tự nhiên, từ \"cửa\" không phù hợp với ngữ cảnh.",
+      "suggestion": "Sửa thành \"đích thân đến gặp\"."
+    },
+    "24": {
+      "issue": "Cụm \"ba khấu cửu bái\" sai chữ \"cửu\" (có nghĩa chín), nên là \"ba khấu chín bái\".",
+      "suggestion": "Sửa thành \"ba khấu chín bái\"."
+    },
+    "26": {
+      "issue": "Câu \"có thể đầu thai vào nhà khánh dư\" dịch sai, không truyền đạt nghĩa \"có thể vào gia tộc danh tiếng\".",
+      "suggestion": "Dịch lại: \"có thể gia nhập gia tộc danh tiếng\"."
+    },
+    "28": {
+      "issue": "Cụm \"tâm triều phùng bãi\" không chuẩn, gây cứng cáp.",
+      "suggestion": "Thay bằng \"tâm hồn dâng trào\" hoặc \"tâm hồn phấn khởi\"."
+    },
+    "29": {
+      "issue": "Cụm \"ngoại cảnh thiên\" không hợp ngữ pháp, gây lộn xộn.",
+      "suggestion": "Sửa thành \"ngoại cảnh của môn pháp\"."
+    },
+    "30": {
+      "issue": "Câu \"hai trọng thiên đầu tiên của Ngoại Cảnh\" lủng lẳng, không rõ nghĩa.",
+      "suggestion": "Sửa thành \"hai cấp độ đầu tiên của ngoại cảnh\"."
+    },
+    "32": {
+      "issue": "Từ \"thương thành\" dịch sai \"商城\" (thị trường), nên là \"thương trường\".",
+      "suggestion": "Thay \"thương thành\" bằng \"thương trường\"."
+    },
+    "36": {
+      "issue": "Câu \"Sự sự giai tu hành\" không chuẩn, từ \"giai\" thừa.",
+      "suggestion": "Sửa thành \"Sự việc đều là tu hành\"."
+    },
+    "38": {
+      "issue": "Cụm \"đổi sang Nguyên Hoàng tệ\" không tự nhiên, nên là \"đổi sang tiền Nguyên Hoàng\".",
+      "suggestion": "Thay \"Nguyên Hoàng tệ\" bằng \"tiền Nguyên Hoàng\"."
+    },
+    "39": {
+      "issue": "Tên dịch vụ \"Ngọc Hư Khuyển Tốc\" sai, nguyên bản là \"玉虚快递\" (giao hàng nhanh Ngọc Hư).",
+      "suggestion": "Sửa thành \"Giao hàng nhanh Ngọc Hư\"."
+    },
+    "44": {
+      "issue": "Dịch nhầm chữ 快递 (kuàidì - dịch vụ chuyển phát/快递) thành 'Thụ' thay vì 'Express/Chuyển Phát'. Trùng lặp với từ điển đã khóa Ngọc Hư Cung, ở đây 玉虚快递 là Ngọc Hư Khoái Địch.",
+      "suggestion": "Không dịch là Ngọc Hư Thụ, nên giữ là Ngọc Hư Khoái Địch hoặc Ngọc Hư Chuyển Phát."
+    },
+    "45": {
+      "issue": "Cụm 'thần thông đại đạo' lậm cấu trúc Hán ngược nghĩa, tiếng Việt thường nói 'đại thần thông'.",
+      "suggestion": "Quả là đại thần thông của tiên gia!"
+    },
+    "47": {
+      "issue": "Từ 'du lịch' mang sắc thái hiện đại, đi lại trong bối cảnh tiên hiệp nên dùng 'du lịch' (nếu đi chơi) hoặc 'du ngoạn', 'vân du'.",
+      "suggestion": "Chúng ta tiếp theo sẽ đi đâu du ngoạn?"
+    },
+    "49": {
+      "issue": "Cụm 'đi đi lại lại' (行行复行行) trong ngữ cảnh này dịch chưa chuẩn, 'hành hành phục hành hành' là đi mãi đi mãi, bước đi không ngừng.",
+      "suggestion": "Dọc đường bình an, đi mãi không ngừng, hai người đã đến đế quốc Đại Chu, thành Trường Lạc."
+    },
+    "50": {
+      "issue": "Lặp từ 'kinh ngạc' (bị kinh ngạc... càng khiến người ta kinh ngạc và kinh ngạc hơn).",
+      "suggestion": "Chưa kịp vào thành, bọn họ đã bị choáng ngợp bởi thành trì uy nghi và dòng người đông đúc nườm nượp, càng khiến người ta ngỡ ngàng hơn là bên cạnh thành sừng sững một tòa tế đài cao trăm trượng..."
+    },
+    "51": {
+      "issue": "Câu văn bị lủng củng, 'Xung quanh tế đài bao quanh bởi...' trùng lặp từ.",
+      "suggestion": "Xung quanh tế đài lại được bao bọc bởi năm tế đài nhỏ hơn..."
+    },
+    "56": {
+      "issue": "Cụm 'phái Truyền Thuyết đại năng' lậm cấu trúc tiếng Trung, tính từ đặt trước danh từ.",
+      "suggestion": "phái đại năng Truyền Thuyết cùng nhiều tiên nhân luyện chế xây dựng..."
+    },
+    "60": {
+      "issue": "Cụm 'Phật gia La Giáo' chưa mượt, La Giáo là ngoại đạo, Phật gia là Phật môn.",
+      "suggestion": "Phật môn, La Giáo, Yêu tộc Ma Môn há lại để mặc Đại Chu dùng nhân đạo thống thiên?"
+    }
+  }
+}

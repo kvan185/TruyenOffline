@@ -1,0 +1,53 @@
+{
+  "id": 1183,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "4": {
+      "issue": "Lặp từ 'Giới' trong 'Thai Tạng Giới Giới'",
+      "suggestion": "Sửa thành 'Thai Tạng Giới'."
+    },
+    "5": {
+      "issue": "Dịch sai '诛仙四剑' (Truyện Tiên Tứ Kiếm) thành 'Trừ Tiên Tứ Kiếm'; 'Mi Lệ' là lỗi dịch tên Di Lặc (弥勒)",
+      "suggestion": "Sửa thành 'Tr诛仙四剑' và 'Di Lặc'."
+    },
+    "9": {
+      "issue": "Dịch sai '诛仙' thành 'Trừ Tiên'",
+      "suggestion": "Sửa thành 'Truy诛仙'."
+    },
+    "14": {
+      "issue": "Dịch sai '诛仙门户' (Truyên Tiên Môn Hộ) thành 'Trừ Tiên Môn Hộ'",
+      "suggestion": "Sửa thành 'Truy诛仙 Môn Hộ'."
+    },
+    "16": {
+      "issue": "Dịch sai '绝刀' (Tuyệt Đao) thành 'Tuyệt Dao'; '诛仙剑阵' thành 'Trừ Tiên Kiếm Trận'",
+      "suggestion": "Sửa thành 'Tuyệt Đao' và 'Truy诛仙 Kiếm Trận'."
+    },
+    "20": {
+      "issue": "Dịch cứng '剑 trảm tiên' thay vì bám sát bản gốc '诛仙之剑' (Truyên Tiên Chi Kiếm)",
+      "suggestion": "Sửa thành 'kiếm Truy诛仙'."
+    },
+    "29": {
+      "issue": "Dịch sai '妖物' (yêu vật) thành 'yêu vật sa đoạ'",
+      "suggestion": "Sửa thành 'yêu vật'."
+    },
+    "42": {
+      "issue": "Chủ môn Hư Đạo Nhân là cấu trúc Hán Việt gượng gạo, 'ngài đã tới ngưỡng phá vỡ tới Pháp Thân' lủng củng.",
+      "suggestion": "đổi 'chủ môn Hư Đạo Nhân' thành 'chưởng môn Huyền Thiên Tông Hư Đạo Nhân' hoặc 'chưởng môn Hư Đạo Nhân', sửa 'ngưỡng phá vỡ tới Pháp Thân' thành 'ngưỡng cửa đột phá Pháp Thân'."
+    },
+    "43": {
+      "issue": "lậm cấu trúc Hán 'khẩn cấp với đại sự chính đạo' và 'tỉnh ngộ đến tầng bậc Thiên Tiên'.",
+      "suggestion": "đổi thành 'xưa nay luôn nhiệt tâm với việc chính đạo... mới thức tỉnh đến cấp độ Thiên Tiên'."
+    },
+    "44": {
+      "issue": "Bảo vật vô tri vô giác không dùng từ 'tỉnh ngộ' hay 'tỉnh'.",
+      "suggestion": "đổi 'tỉnh ngộ' thành 'thức tỉnh'."
+    },
+    "50": {
+      "issue": "'Chúng kết thành kết界' lọt chữ Hán, 'Chúng' ở đây chỉ các tôn kim thân Phật Tổ nhưng dịch đại từ mơ hồ.",
+      "suggestion": "đổi 'Chúng' thành 'Họ' hoặc 'Bọn họ'."
+    }
+  }
+}

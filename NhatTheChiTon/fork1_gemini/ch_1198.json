@@ -1,0 +1,53 @@
+{
+  "id": 1198,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "11": {
+      "issue": "Cấu trúc 'ta thấy' lọt vào câu văn, sai đại từ nhân xưng và ngữ cảnh.",
+      "suggestion": "Dưới chân cành mây tụ lại, đôi tay xé toạc hư không..."
+    },
+    "12": {
+      "issue": "Lỗi ngữ pháp 'quá nhạy cảm sao?' kết hợp với 'có chạm tất ứng' chưa mượt.",
+      "suggestion": "\"Chẳng lẽ là ảo giác?\" Mạnh Kỳ khẽ nhíu mày, năng lực có cảm ứng tất ứng của Bát Cửu Huyền Công lại nhạy bén đến thế sao?"
+    },
+    "18": {
+      "issue": "Dịch thoát ý nhưng cụm 'ngoài bốn loại lực lượng này' chưa liên kết tốt với vế trước.",
+      "suggestion": "Chúng tỏa ra cảm giác cổ xưa xa xôi, giống như địa hỏa phong thủy thuở khai thiên lập địa chưa bị Thái Cực Đồ định hình. Ngoài bốn loại lực lượng này ra, vật chất sinh rồi diệt, diệt rồi sinh..."
+    },
+    "21": {
+      "issue": "Lỗi chính tả 'bíp địa', 'hạng thái'.",
+      "suggestion": "“Đây có phải là mảnh vụn của quá khứ? Có phải vùng giới này là địa hỏa phong thủy khi khai thiên lập địa?” Mạnh Kỳ tràn đầy nghi ngờ, tình trạng tương tự thế này hắn vẫn là lần đầu gặp."
+    },
+    "23": {
+      "issue": "Lỗi chính tả 'tinh hằng' (nên là hằng tinh), 'đóng băng' lặp từ, và dấu chấm lửng bị lỗi font tiếng Trung '真吅实'.",
+      "suggestion": "Qua khỏi vùng địa hỏa phong thủy có thể xé nát bản thân lúc này, Mạnh Kỳ phát hiện phía trước càng thêm quỷ dị, trong sâu thẳm u ám tựa như kính vạn hoa, phủ đầy những mảnh vỡ đủ màu sắc, mảnh vỡ lấy chân thật làm chủ, phảng phất chút hư ảo, có nơi tràn ngập sự chết chóc, hằng tinh thiêu rụi như bị \"băng\" phong ấn..."
+    },
+    "34": {
+      "issue": "Thành ngữ 'rõ ràng như nước đen nước trắng' lậm văn phong Trung và không đúng nghĩa '泾渭分明' (rạch ròi, phân minh).",
+      "suggestion": "Quá khứ và tương lai đều bị đập tan? Chỉ một câu nói ấy, Mạnh Kỳ bỗng nhiên sáng tỏ, địa hỏa phong thủy vừa thấy quả thực là địa hỏa phong thủy từ thuở khai thiên lập địa, thuộc về quá khứ, còn những mảnh vỡ hình kính vạn hoa kia đều là những khả năng khác nhau của ngày tận thế trong tương lai, chúng vốn chẳng liên quan gì đến nhau, rạch ròi phân minh..."
+    },
+    "38": {
+      "issue": "Lỗi dịch từ 'Khai Phái' thay vì 'Khai Phá' hoặc 'Khai Thiên'.",
+      "suggestion": "Nguyên Thủy Thiên Tôn tượng trưng cho Vô và Khai Phá, Linh Bảo Thiên Tôn tượng trưng cho Hữu và Kết Thúc!"
+    },
+    "39": {
+      "issue": "Lỗi đại từ 'Hắn chúng'.",
+      "suggestion": "Giọng nói của Cố Tiểu Tang hư không linh động: “Ngài ấy vậy mà từng giao thủ ở Thanh Vi Thiên, sau khi Thiên Đình sụp đổ...”"
+    },
+    "40": {
+      "issue": "Dịch cụm '三十三天外大罗之所' thành 'Đại La Chi Sở Ngoại Tam Thập Tam Thiên' bị lộn trật tự và lậm cấu trúc Hán Việt ngược.",
+      "suggestion": "Đại La chi sở ngoài Ba Mươi Ba Tầng Trời"
+    },
+    "43": {
+      "issue": "Dịch '最早消失的那位' thành 'vị tiên biến mất sớm nhất' bị thừa chữ 'tiên' không có trong bản gốc.",
+      "suggestion": "vị biến mất sớm nhất"
+    },
+    "50": {
+      "issue": "Dịch '降临回出口' thành 'hạ phàm trở về lối ra' chưa chuẩn nghĩa trong ngữ cảnh tu chân không gian.",
+      "suggestion": "giáng lâm trở lại lối ra"
+    }
+  }
+}

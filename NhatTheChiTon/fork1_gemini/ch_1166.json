@@ -1,0 +1,57 @@
+{
+  "id": 1166,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 2,
+  "flagged_count": 12,
+  "flagged": {
+    "7": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "“Vô phương” dịch sai nghĩa của “无妨”.",
+      "suggestion": "Dùng “Không sao” hoặc “Không vấn đề gì” để phản ánh đúng nghĩa."
+    },
+    "45": {
+      "issue": "“Tên quan mang đậm khí tượng Đạo gia” câu cú cứng và dịch sai “观名”.",
+      "suggestion": "Dịch là “Tên đạo quan mang đậm không khí Đạo gia…”."
+    },
+    "53": {
+      "issue": "“nén chặt gợn sóng trong lòng” dùng từ không tự nhiên, dịch sai “心湖涟漪”.",
+      "suggestion": "Dùng “nén chặt sóng gợn trong tim” hoặc “giữ bình tĩnh”."
+    },
+    "55": {
+      "issue": "“quả không hổ là Tiên giới!” câu dịch lộn nghĩa, “不愧是仙界” bị dịch sai. ",
+      "suggestion": "Dịch là “đúng là Tiên giới!” hoặc “xứng đáng là Tiên giới!”."
+    },
+    "58": {
+      "issue": "Tên nhân vật “Tề Kim Tú” không khớp với nguồn gốc “齐锦绣”.",
+      "suggestion": "Sửa thành “Tề Thêu Kim”."
+    },
+    "61": {
+      "issue": "Tên nhân vật “Tề Thâm Tú” không khớp với “齐锦绣”.",
+      "suggestion": "Sửa thành “Tề Thêu Kim”."
+    },
+    "62": {
+      "issue": "Tên nhân vật “Vũ Bán Sơn” không khớp với “于半山”.",
+      "suggestion": "Sửa thành “Từ Bán Sơn”."
+    },
+    "63": {
+      "issue": "Tên nhân vật “Vũ Bán Sơn” tiếp tục không khớp. ",
+      "suggestion": "Sửa thành “Từ Bán Sơn”."
+    },
+    "65": {
+      "issue": "Còn sót chữ Hán; “đạo thân ảnh” là cách dịch cứng, không tự nhiên cho “身影”.",
+      "suggestion": "Dùng “hình bóng” hoặc “hình ảnh”."
+    },
+    "68": {
+      "issue": "“lòng dạ” là cách diễn đạt không chuẩn, nên dùng “tâm hồn” hoặc “tâm trí”.",
+      "suggestion": "Sửa thành “tâm hồn” hoặc “tâm trí”."
+    },
+    "71": {
+      "issue": "Dòng kết thúc có dấu ngoặc mở “(” nhưng không có dấu đóng, gây lỗi cú pháp. ",
+      "suggestion": "Xóa dấu ngoặc mở hoặc bổ sung dấu đóng “)”."
+    }
+  }
+}

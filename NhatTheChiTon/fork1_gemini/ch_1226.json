@@ -1,0 +1,45 @@
+{
+  "id": 1226,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "17": {
+      "issue": "Lỗi gõ chữ: 'kim cừu gậy' sai chính tả tên binh khí Như Ý Kim Cô Bổng.",
+      "suggestion": "gậy Như Ý Kim Cô"
+    },
+    "18": {
+      "issue": "Lỗi dịch tên: 'Lục Á' bị dịch sai thành Lục Á (cần kiểm tra xem có phải Lục Áp đạo nhân hay không, nhưng nếu là Lục Áp thì phải chuẩn xác, ở đây bản dịch ghi 'Lục Á' thiếu chữ p).",
+      "suggestion": "Lục Áp"
+    },
+    "23": {
+      "issue": "Lỗi dịch tên: 'Tề Thiên Ngộ Đại Thánh' lậm thành Ngộ Không, tên chuẩn trong từ điển là Tề Thiên Đại Thánh.",
+      "suggestion": "Tề Thiên Đại Thánh"
+    },
+    "24": {
+      "issue": "Lỗi dịch tên: 'Tề Thiên Ngộ Đại Thánh' lậm thành Ngộ Không, tên chuẩn trong từ điển là Tề Thiên Đại Thánh.",
+      "suggestion": "Tề Thiên Đại Thánh"
+    },
+    "32": {
+      "issue": "Lỗi dịch tên: 'Lục Á' thiếu chữ p so với Lục Áp đạo nhân.",
+      "suggestion": "Lục Áp"
+    },
+    "37": {
+      "issue": "Lỗi đại từ nhân xưng: dịch '阻止自己了' thành 'ngăn cản ta' trong khi câu văn đang dùng ngôi thứ ba (Triệu Hằng).",
+      "suggestion": "ngăn cản hắn"
+    },
+    "45": {
+      "issue": "Lỗi chính tả tên bảo vật: '锦绣山河图' bị dịch nhầm thành 'Thêu Thêu Sơn Hà Đồ', trong khi từ điển đã khóa là Cẩm Tú Sơn (hoặc Cẩm Tú Sơn Hà Đồ tùy ngữ cảnh, nhưng ở đây là Cẩm Tú Sơn Hà Đồ).",
+      "suggestion": "lực lượng bị “Cẩm Tú Sơn Hà Đồ” cách ly"
+    },
+    "58": {
+      "issue": "Lỗi đánh máy tên cây: '扶桑古树' bị dịch thành 'cây cổ Phụ Tạng'.",
+      "suggestion": "quả kỳ lạ do cây cổ Phù Tang kết thành"
+    },
+    "60": {
+      "issue": "Từ '沧桑' dịch là 'sầu muộn' chưa chuẩn, trong ngữ cảnh tu tiên võ hiệp thường dùng 'cổ xưa tang thương' hoặc 'đầy tang thương'. Đồng thời '身成青金' dịch là 'thân làm ngọc lam' chưa thoát nghĩa gốc (thân hóa thanh kim / sắc xanh ánh vàng).",
+      "suggestion": "một bóng ảo Phật cổ xưa đầy tang thương, thân hóa thanh kim"
+    }
+  }
+}

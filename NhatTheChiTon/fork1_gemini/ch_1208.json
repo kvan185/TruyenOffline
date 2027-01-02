@@ -1,0 +1,77 @@
+{
+  "id": 1208,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 96,
+  "auto_qc_count": 1,
+  "flagged_count": 17,
+  "flagged": {
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "24": {
+      "issue": "Cụm từ 'cơ quan liệt xe' là lỗi convert/gõ nhầm tiếng Việt.",
+      "suggestion": "đoàn xe cơ quan"
+    },
+    "25": {
+      "issue": "Tên nhân vật 'Mâu Kình' bị dịch sai âm so với các đoạn trước 'Mao Cật'.",
+      "suggestion": "Mao Cật"
+    },
+    "26": {
+      "issue": "Tên nhân vật 'Lỗn Nhã Thiến' bị thừa chữ n.",
+      "suggestion": "Lỗ Nhã Thiến"
+    },
+    "29": {
+      "issue": "Tên nhân vật 'Mâu Kình' bị dịch sai âm so với các đoạn trước 'Mao Cật'.",
+      "suggestion": "Mao Cật"
+    },
+    "33": {
+      "issue": "Tên nhân vật 'Lỗn Nhã Thiến' bị thừa chữ n.",
+      "suggestion": "Lỗ Nhã Thiến"
+    },
+    "35": {
+      "issue": "Tên nhân vật 'Mâu Kình' bị dịch sai âm so với các đoạn trước 'Mao Cật'.",
+      "suggestion": "Mao Cật"
+    },
+    "36": {
+      "issue": "Tên nhân vật 'Lỗn Nhã Thiến' bị thừa chữ n.",
+      "suggestion": "Lỗ Nhã Thiến"
+    },
+    "37": {
+      "issue": "Tên nhân vật 'Mâu Kình' bị dịch sai âm so với các đoạn trước 'Mao Cật'.",
+      "suggestion": "Mao Cật"
+    },
+    "38": {
+      "issue": "Tên nhân vật 'Lỗn Nhã Thiến' bị thừa chữ n.",
+      "suggestion": "Lỗ Nhã Thiến"
+    },
+    "62": {
+      "issue": "Dịch chưa chuẩn nghĩa câu '以抹杀威胁'",
+      "suggestion": "Dùng mối đe dọa tiêu diệt / lấy việc diệt sát để uy hiếp"
+    },
+    "70": {
+      "issue": "Lỗi chính tả tên nhân vật 'Do Cảnh Hoa'",
+      "suggestion": "Dư Cảnh Hoa"
+    },
+    "71": {
+      "issue": "Lỗi chính tả tên nhân vật 'Mao Cánh'",
+      "suggestion": "Mao Kính"
+    },
+    "72": {
+      "issue": "Lỗi chính tả tên nhân vật 'Do Cảnh Hoa'",
+      "suggestion": "Dư Cảnh Hoa"
+    },
+    "73": {
+      "issue": "Lỗi chính tả tên nhân vật 'Mao Cánh'",
+      "suggestion": "Mao Kính"
+    },
+    "81": {
+      "issue": "Tên riêng Lục Á Đạo Quân nên dịch chuẩn theo phong cách kiếm hiệp/tiên hiệp là Lục Áp Đạo Quân.",
+      "suggestion": "“Lục Áp Đạo Quân, bất tường.”"
+    },
+    "91": {
+      "issue": "Từ 'diệt sát' ở đây dịch từ '抹杀' (mạt sát) trong văn cảnh hệ thống Luân Hồi mang ý nghĩa xóa sổ, xóa bỏ, dùng 'diệt sát' nghe chưa chuẩn xác bằng 'xóa sổ'.",
+      "suggestion": "“Nhưng, nhưng Tiên Tích chẳng sợ bị Lục Đạo xóa sổ sao?”"
+    }
+  }
+}

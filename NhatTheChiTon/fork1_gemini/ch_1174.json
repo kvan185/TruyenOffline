@@ -1,0 +1,45 @@
+{
+  "id": 1174,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "9": {
+      "issue": "Câu dịch lủng củng, dùng từ Hán Việt gượng gạo ('kinh hạ thế', 'dâng tạng lại có gì đức nào', 'đắm lún').",
+      "suggestion": "“Cha ơi, chưa tới Tạo Hóa, không thấy biển khổ, dẫu tay cầm kinh văn giáng thế, Phụng Điển lại có tài đức gì khiến người ta trầm luân? Chỉ là mượn việc lập nên quy luật thiên địa, nửa thật nửa giả hù dọa mà thôi.”"
+    },
+    "11": {
+      "issue": "Từ 'Cuộn Rèm' chưa mượt so với tên thần sứ, và cụm 'cross-over' tiếng lóng Hán ở 'trang nghiêm bước ra'.",
+      "suggestion": "tiếp đó trong mắt bốn đại thần sứ Phụng Điển, Bảo Bình, Chưởng Đăng, Quyển Liêm, hắn đứng thẳng dậy, tựa như thần linh từ sâu thẳm hỗn mang bước ra..."
+    },
+    "18": {
+      "issue": "Câu dịch thô, 'hạt đất' là dịch sai từ 'nê hoàn' (泥丸 - cung Nê Hoàn).",
+      "suggestion": "Một luồng thanh khí xông ra từ nê hoàn, thẳng lên mây xanh, tản mác khắp nơi."
+    },
+    "19": {
+      "issue": "Tên 'Sa Ngộ Tịnh' có thể là nhầm lẫn do convert (bản gốc có thể là Chúc Dung/Thủy Tổ gì đó tùy ngữ cảnh, nhưng nếu giữ nguyên thì kiểm tra lại; ngoài ra 'phình ra' nghe không hợp văn phong tiên hiệp).",
+      "suggestion": "Bên cạnh Sa Ngộ Tịnh, từng dải thiên hà rực rỡ kết nối thành vũ trụ thâm u, khí tức hào hãn khủng bố cuồn cuộn lan ra..."
+    },
+    "25": {
+      "issue": "Lỗi chính tả 'trợ著' (tư liệu gốc bị dính chữ Hán/lỗi font), 'Thập Phương' bị gõ thừa dấu.",
+      "suggestion": "Thần sứ Chưởng Đăng nâng đèn lưu ly, ngọn đèn sáng rực, soi thấu Thập Phương Vạn Giới..."
+    },
+    "27": {
+      "issue": "Lỗi gõ phím 'Chư Long' (lẽ ra là Chúc Long), 'Tịch Phương' (lẽ ra là Bì Phương).",
+      "suggestion": "hắn có ba đầu, sáu tay, một đầu ngạo nghễ nhìn quanh, con mắt tuệ giữa mày mở ra, một đầu biến thành Chúc Long, đôi mắt mở khép khiến đông hạ luân phiên, một đầu hóa thành Bì Phương, nuốt chửng đèn lửa tán loạn..."
+    },
+    "48": {
+      "issue": "Lỗi dịch sai tên nhân vật (Đại Diệu Tướng) thành tên lạ (Đại Diệu Tương) và tên nhân vật (Thiếu Huyền, Hy Nga) thành tên sai (Thiểu Huyền, Hê Ngọ).",
+      "suggestion": "Đại Mạo Xương Bồ Tát nghiêng bình bảo, bên trong chảy ra một dải sông Hằng rực rỡ lộng lẫy, vô tận, bao la, tràn về phía Thiếu Huyền và Hy Nga."
+    },
+    "60": {
+      "issue": "Lỗi lọt chữ 'Hạo' trong 'Vương Hạo Đạo' (王道 - Vương đạo).",
+      "suggestion": "Qua vài hơi thở, bọn họ bỗng cảm nhận được khí tức uy nghiêm, lẫm liệt của Vương đạo, nhìn thấy một đạo kiếm mang sắc vàng nhạt từ trong hoàng cung bay lên, mang theo sức mạnh của chúng sinh, cuồn cuộn chém vào một vùng bóng tối mênh mông."
+    },
+    "62": {
+      "issue": "Lỗi dịch sai tên nhân vật Tề Cẩm Tú thành Tề Thâm Tú.",
+      "suggestion": "Tề Cẩm Tú vừa định lên tiếng, bỗng khựng lại, ngón tay phải chỉ lên không trung:"
+    }
+  }
+}

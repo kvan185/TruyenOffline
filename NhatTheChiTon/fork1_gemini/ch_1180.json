@@ -1,0 +1,21 @@
+{
+  "id": 1180,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "40": {
+      "issue": "Dịch sai '诛仙四剑' thành 'Trừ Tiên Tứ Kiếm' (phải là Tru Tiên Tứ Kiếm), cụm '无处不在' dịch thô 'vô xứ bất tại'.",
+      "suggestion": "Đã có Tru Tiên Tứ Kiếm... phong cấm khắp mọi nơi..."
+    },
+    "41": {
+      "issue": "Dịch sai '诛仙剑阵' thành 'Trừ Tiên Kiếm Trận', lặp từ 'hoành ngang dọc dọc'.",
+      "suggestion": "Tru Tiên Kiếm Trận bao trùm cương vực Đại Chu?... nơi nơi đều có kiếm khí tung hoành."
+    },
+    "43": {
+      "issue": "Dính rác '请访问m.' cuối câu.",
+      "suggestion": "Đến cảnh giới Truyền Thuyết, quả nhiên mọi thứ đều không còn như trước!"
+    }
+  }
+}

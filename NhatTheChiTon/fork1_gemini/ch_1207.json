@@ -1,0 +1,61 @@
+{
+  "id": 1207,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 1,
+  "flagged_count": 13,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi lặp tên nhân vật 'Khôi Ly' ở đây và 'Tiêu Ly' ở câu 25, 30 do dịch không nhất quán từ chữ 焦离 (Tiêu Ly). Ngoài ra cụm 'bản thân đặc dị' lậm cấu trúc Hán.",
+      "suggestion": "Đổi Khôi Ly thành Tiêu Ly cho thống nhất. Sửa 'bản thân đặc dị' thành 'sự khác thường trên người'."
+    },
+    "10": {
+      "issue": "Dịch sai tên nhân vật Luan Nghi Tiên và Tảnh Hoa (lẽ ra phải là Lỗn/Lỗ Nhã Thiến và Dư Cảnh Hoa), lỗi chính tả 'vô liêm' thành thiếu chữ, 'ta' không hợp ngữ cảnh nhóm.",
+      "suggestion": "Sửa lại tên cho đúng mạch nhân vật và dịch 'Lục Đạo dù tàn nhẫn vô sỉ đến đâu, cũng không thể sai chúng ta đối phó với nhân vật cấp Thần Ma'."
+    },
+    "13": {
+      "issue": "Cụm 'yên vị' dịch sai nghĩa chữ 陨落 (v陨落 = vẫn lạc/陨落 = chết).",
+      "suggestion": "Sửa 'yên vị' thành 'vẫn lạc'."
+    },
+    "21": {
+      "issue": "Lỗi dịch tên nhân vật 'Do Cảnh Hoa' (lẽ ra là Dư Cảnh Hoa như các câu trên).",
+      "suggestion": "Sửa 'Do Cảnh Hoa' thành 'Dư Cảnh Hoa'."
+    },
+    "24": {
+      "issue": "Lỗi dịch tên nhân vật 'Do Cảnh Hoa'.",
+      "suggestion": "Sửa 'Do Cảnh Hoa' thành 'Dư Cảnh Hoa'."
+    },
+    "25": {
+      "issue": "Lỗi dịch tên nhân vật 'Tiêu Ly' (chữ 焦离 trong toàn bộ chương này từ đầu đã dịch là Khôi Ly hoặc Tiêu Ly lung tung).",
+      "suggestion": "Thống nhất dịch là Tiêu Ly."
+    },
+    "26": {
+      "issue": "Lỗi dịch tên nhân vật 'Do Cảnh Hoa'.",
+      "suggestion": "Sửa 'Do Cảnh Hoa' thành 'Dư Cảnh Hoa'."
+    },
+    "30": {
+      "issue": "Lỗi dịch tên nhân vật 'Tiêu Ly'.",
+      "suggestion": "Thống nhất dịch là Tiêu Ly."
+    },
+    "44": {
+      "issue": "Dịch chưa mượt và lậm cấu trúc 'cấp bậc trân bảo'",
+      "suggestion": "“Về mặt cao cấp cũng vậy, những trân bảo cấp bậc thần binh, pháp bảo và tiên đan, Vạn Giới Thương Thành rất ít...”"
+    },
+    "45": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Cụm 'trong différents' hoặc 'phân tích不同当中' bị dịch lỏng nghĩa, lậm Hán Việt",
+      "suggestion": "Bọn họ vừa bàn tán vừa phân tích các điểm khác biệt, Du Cảnh Hoa bỗng nhiên lên tiếng:"
+    },
+    "47": {
+      "issue": "Câu 'sự vật trong Ác Mộng Thế Giới tổng bất khả năng đều là do Nguyên Hoàng Tiên Tôn thân tạo' lậm cấu trúc Trung, sai văn phong tiếng Việt",
+      "suggestion": "“...sự vật trong Ác Mộng Thế Giới chắc chắn không thể đều do một tay Nguyên Hoàng Tiên Tôn chế tạo.”"
+    },
+    "57": {
+      "issue": "Lỗi nhảy tên nhân vật (Dư Tảnh Hoa) và lậm câu thành ngữ Hán Việt 'ngực có thành trúc bảo'",
+      "suggestion": "Du Cảnh Hoa đầy tự tin nói: “Thị trấn biên viễn thực lực có hạn, chúng ta có thể thao túng tâm linh, che mắt quan phủ, mạo danh hộ tịch của những kẻ có ngoại hình tương tự, rồi đưa họ vào diện ẩn hộ mới nhập tịch...”"
+    },
+    "59": {
+      "issue": "Cụm 'dân chúng Đại Chu' đặt sau 'hàng thật giá thật' nghe ngược và cứng",
+      "suggestion": "Sau một hồi bận rộn, bọn họ đã trở thành bách tính Đại Chu “hàng thật giá thật”, hướng mắt nhìn về phía đông nam, vừa do dự vừa căng thẳng:"
+    }
+  }
+}

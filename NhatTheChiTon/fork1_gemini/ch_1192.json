@@ -1,0 +1,89 @@
+{
+  "id": 1192,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "4": {
+      "issue": "Dịch sai tên '金箍棒' (Kim Cô Bổng thành Kim Cốt Bang)",
+      "suggestion": "Kim Cô Bổng"
+    },
+    "9": {
+      "issue": "Dịch sai tên '金箍棒' (Kim Cô Bổng thành Kim Cốt Bang)",
+      "suggestion": "Kim Cô Bổng"
+    },
+    "16": {
+      "issue": "Dịch sai tên '翻天印' (Phiên Thiên Ấn thành Phi Thiên Ấn)",
+      "suggestion": "Phiên Thiên Ấn"
+    },
+    "17": {
+      "issue": "Dịch sai tên '翻天印' (Phiên Thiên Ấn thành Phi Thiên Ấn)",
+      "suggestion": "Phiên Thiên Ấn"
+    },
+    "18": {
+      "issue": "Dịch sai tên '翻天印' (Phiên Thiên Ấn thành Phi Thiên Ấn)",
+      "suggestion": "Phiên Thiên Ấn"
+    },
+    "20": {
+      "issue": "Dịch sai tên '金箍棒' (Kim Cô Bổng thành Kim Cốt Bang) và '翻天印' (Phiên Thiên Ấn thành Phiên Thiên Ấn)",
+      "suggestion": "Kim Cô Bổng... Phiên Thiên Ấn"
+    },
+    "21": {
+      "issue": "Dịch sai tên '金箍棒' (Kim Cô Bổng thành Kim Cốt Bang) và '翻天印' (Phiên Thiên Ấn thành Phiên Thiên Ấn)",
+      "suggestion": "Kim Cô Bổng... Phiên Thiên Ấn"
+    },
+    "23": {
+      "issue": "Dịch sai '火尖枪' (Hỏa Tiệm Thương thành Hỏa Khiên Thương)",
+      "suggestion": "Hỏa Tiệm Thương"
+    },
+    "26": {
+      "issue": "Dịch sai nát nghĩa và lậm convert: 'water' / 'hẫng hại' / 'mảng Kiếm Truyền Tinh Giáp'",
+      "suggestion": "Nếu là trạng thái ở Linh Sơn, ngài nào sợ hãi Tr诛仙剑阵 (Tru Tiên Kiếm Trận) nước chuẩn này, nhưng sự đời khó lường, hiện tại ngài ấy mới dựa vào việc nuốt chửng Pháp Hoa Lâm Đại Bồ Tát để hồi phục đến tầng bậc mới bước vào Tạo Hóa."
+    },
+    "37": {
+      "issue": "Lỗi gõ chữ 'Tru Tiên Kiếm Trận' thành 'Truy Tiên Kiếm Trận'",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "41": {
+      "issue": "Dùng từ 'buông bỏ' không hợp ngữ cảnh chiến đấu, chữ 放弃 ở đây là từ bỏ/buông tay.",
+      "suggestion": "Nhân Hoàng không hề từ bỏ, kiếm quang liên tục chém vào quá khứ lấy mười sát na làm giới hạn, va chạm kịch liệt với xá lợi của Di Lặc."
+    },
+    "42": {
+      "issue": "Cụm 'quẩn quanh trong chốc lát' dịch từ 短暂纠缠 chưa chính xác, 纠缠 ở đây là dây dưa, vướng bận.",
+      "suggestion": "Dần dần, nụ cười trên mặt Di Lặc đông cứng lại, tòa sen trắng bên dưới bắt đầu héo úa, việc điều khiển \"Quá Khứ Xá Lợi\" để phòng thủ như vậy là gánh nặng cực lớn đối với cảnh giới thực lực hiện tại của Ngài, căn bản không thể duy trì lâu dài, chỉ có thể dây dưa trong chốc lát."
+    },
+    "46": {
+      "issue": "Lỗi lặp từ và cứng nhắc khi dịch các cụm lặp trong tiếng Trung (一尊尊 -> một tôn một tôn, 一枚枚 -> một viên một viên, 层层 -> lớp lớp giới giới lụa thủy). Từ 琉璃 kết giới bị dịch thành 'giới giới lụa thủy'.",
+      "suggestion": "Vạn Phật Đại Trận liền lập tức xuất hiện một mức độ hỗn loạn nhất định, ánh kiếm rơi xuống, từng tôn kim thân Phật Đà hư影 tan biến, từng枚 vạn tự vỡ nát, từng lớp lưu ly kết giới tan thành mây khói, tiến vào đoạn cuối."
+    },
+    "48": {
+      "issue": "Từ 'Phật Tỏa' là lỗi chính tả gõ nhầm (phải là Phật Đà), từ 'Liêu Ly' là dịch sai màu/chất liệu (phải là Lưu Ly).",
+      "suggestion": "Đột nhiên, kiếm trận bị xé toạc, một vầng Đại Nhật giáng xuống, bên trong dường như thông với một phương tịnh độ Phật quốc trải dài hàng ức vạn kiếp ở nơi vô cùng xa xôi, mà ở trung tâm tịnh độ, trên đỉnh núi Tu Di, phía trên Tứ Thiền Thiên, dường như có một tôn cổ lão trí tuệ kim thân Phật Đà đang ngồi, sau đầu có Phật quang viên mãn vô tỳ, tạo thành \"Đại Nhật\", trong lòng bàn tay nâng một ngọn đèn cổ lưu ly chứa đựng vô số sắc thái nhân quả!"
+    },
+    "49": {
+      "issue": "Dùng từ 'Liêu Ly' sai chính tả.",
+      "suggestion": "Đèn sáng lên, tuyến sao dày đặc, di thể của Nhân Hoàng rơi vào dị thứ vũ trụ, chỉ có vũ trụ của tuyến nhân quả, bốn phía u ám, lấp lánh rực rỡ, lạnh lẽo chết chóc, hắn không có linh trí nên nhất thời không tìm được đường trở về, còn Vạn Phật Đại Trận bị lưu ly cổ đèn chiếu vào, lập tức ổn định."
+    },
+    "53": {
+      "issue": "Dùng từ 'Liêu Ly' sai chính tả.",
+      "suggestion": "Nhân quả vũ trụ... Mạnh Kỳ chứng kiến cảnh này, trong mắt đột nhiên hiện ra một ngọn đèn lưu ly."
+    },
+    "55": {
+      "issue": "Cụm 'nhật lớn trọn vẹn' dịch thoát ý kém, và 'tia sáng mảnh li ti' không mượt cho Cương/Hào quang (毫光).",
+      "suggestion": "Khi ấy, trong hư không nhảy lên một quả bầu đỏ tía, một tia hào quang vút lên trời, bên trong hiện ra một vật, có mày có mắt, lạnh lẽo sát phạt, trong mắt bắn ra hai đạo bạch quang, thẳng tắp rơi về phía vầng đại nhật viên mãn như Phật quang."
+    },
+    "56": {
+      "issue": "Tên nhân vật 陆压 chuẩn âm Hán Việt là Lục Áp, không phải Lục Á.",
+      "suggestion": "\"Lục Áp!\""
+    },
+    "58": {
+      "issue": "Cấu trúc 'cùng liên습 của một mạch' lậm văn phong Trung, tối nghĩa.",
+      "suggestion": "Lục Áp bị Nguyên Thủy Thiên Tôn phong ấn suốt vạn cổ vậy mà lại giúp đỡ Nhân Hoàng cùng nhất mạch Ngọc Hư!"
+    },
+    "59": {
+      "issue": "Tuyệt Dao là lỗi chính tả tên binh khí (phải là Tuyệt Đao - 绝刀).",
+      "suggestion": "Lúc này, kiếm trận điên cuồng hoành hành, Bát Cửu hóa thân của Mạnh Kỳ lại xuất hiện ở Giang Đông, một tay xách Tuyệt Đao, một tay nắm Đại Trí Tuệ Kiếm!"
+    }
+  }
+}

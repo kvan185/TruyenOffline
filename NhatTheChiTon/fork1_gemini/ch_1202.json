@@ -1,0 +1,81 @@
+{
+  "id": 1202,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 79,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'vì' sai chính tả (phải là 'vị')",
+      "suggestion": "Trăng sáng sao thưa, từng vì lấp lánh -> Trăng sáng sao thưa, từng vị lấp lánh"
+    },
+    "3": {
+      "issue": "Dịch 'Vua Tấn' chưa mượt và chuẩn xưng hô võ hiệp bằng 'Tấn Vương'",
+      "suggestion": "và làm Vua Tấn của Đại Chu -> và làm Tấn Vương của Đại Chu"
+    },
+    "15": {
+      "issue": "Lỗi ngắt câu và dấu chấm câu bất hợp lý",
+      "suggestion": "Biết lúc này nhắc đến Tần Vương không hay. Nhanh chóng chuyển đề tài. -> biết lúc này nhắc đến Tần Vương không hay, bèn nhanh chóng chuyển đề tài."
+    },
+    "18": {
+      "issue": "Câu văn lủng củng, lạm dụng cấu trúc Hán Việt 'làm Nhân Hoàng'",
+      "suggestion": "thuận miệng từ biệt Tiền Lưu Thủ, bảo hắn ở lại làm Nhân Hoàng"
+    },
+    "26": {
+      "issue": "Dịch sai nghĩa và tối nghĩa đoạn 'Đến nơi bàn thượng hoàng ngày nay... thư ký'",
+      "suggestion": "Ký hiệu đặc chế này có thể liên thông trực tiếp với Trường Lạc Hoàng Cung, xuất hiện trên án thư của đương kim thiên tử, là quyền hạn chỉ những đại thần trấn giữ vùng đất mới có. Bản thân hắn tuy không phải tổng quản hay thứ sử một châu..."
+    },
+    "32": {
+      "issue": "Dùng chữ 'tư' bị lỗi font/lẫn tiếng Trung (třng)",
+      "suggestion": "lần sau dùng chữ 'đợi' tiếng Việt chuẩn"
+    },
+    "36": {
+      "issue": "Dịch cứng nhắc 'hai luồng ánh sáng tẩu thoát'",
+      "suggestion": "Sau đó, hai đạo độn quang bay lên, rời khỏi Lưu Thủ Phủ, thẳng hướng hoàng lăng."
+    },
+    "37": {
+      "issue": "Dịch sai họ 'Thần Đô Triệu thị' thành 'Thần Đô Tần Thị' và dùng từ 'địa phong bá địa'",
+      "suggestion": "vì Thần Đô Triệu thị vẫn còn, vẫn là nền tảng thế gia... chiếm giữ những bảo địa phong thủy nhất."
+    },
+    "40": {
+      "issue": "Dịch thô cấu trúc '不肖子弟', lạm dụng từ gốc Hán.",
+      "suggestion": "“Bất tiếu điệu tử Triệu Hằng hôm nay đến tạ tội.”"
+    },
+    "48": {
+      "issue": "Dịch sai '魔皇爪' thành 'Ma Hoàng Chưởng' (phải là tróng/móng vuốt của Ma Hoàng).",
+      "suggestion": "Cho dù có bao nhiêu người tán dương hắn, chỉ riêng ba chữ Ma Hoàng Trảo, đã khiến ta e ngại không dám nhìn thẳng."
+    },
+    "50": {
+      "issue": "Dịch sai '绝刀' thành 'Tuyệt Dao' (phải là Tuyệt Đao của Bá Vương).; Dịch sai '魔皇之爪' thành 'Ma Hoàng chi chưởng'.",
+      "suggestion": "thân mang Ma Hoàng chi trảo;"
+    },
+    "51": {
+      "issue": "Giữ nguyên cụm Hán Việt khó hiểu 'tự trợ giả thiên trợ chi'.",
+      "suggestion": "có lẽ chính là kẻ tự giúp mình thì trời sẽ giúp."
+    },
+    "53": {
+      "issue": "Dịch thô '没有情绪变化地道', không thuần Việt.",
+      "suggestion": "Tề Chính Ngôn điềm nhiên đáp:"
+    },
+    "58": {
+      "issue": "Nhầm lẫn tên họ nhân vật Nhậm/阮 (Nguyễn trong bối cảnh阮家 - nhà Nguyễn /阮玉书阮籍...).",
+      "suggestion": "Trong Lang Gia Thành, bên ngoài tổ trạch nhà Nguyễn."
+    },
+    "70": {
+      "issue": "Dịch thô cụm Hán Việt '累卵' (lũy noãn - trứng chồng lên nhau).",
+      "suggestion": "“Mệnh như trứng chồng đầu ngọn gió, sinh tử khó lường...”"
+    },
+    "72": {
+      "issue": "Dịch thô '遁光' thành 'Thoát quang'.",
+      "suggestion": "Độn quang xé toạc trời cao, hắn và Hồ Đẩu thẳng tiến về Trường Lạc, bước vào phủ đệ của mình."
+    },
+    "73": {
+      "issue": "Dịch thô '内景' thành 'nội cảnh' trong ngữ cảnh tu tiên võ hiệp này.",
+      "suggestion": "rồi vận chuyển nội ngoại cảnh / vận chuyển công pháp,"
+    },
+    "75": {
+      "issue": "Dịch thô cụm '铅云密布' (chì vân mật bố).",
+      "suggestion": "Cao không bỗng chốc tối sầm, mây đen dày đặc, một đạo lôi đình bỗng nhiên chém xuống."
+    }
+  }
+}

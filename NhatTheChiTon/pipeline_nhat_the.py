@@ -232,7 +232,8 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str, js
 
     for cur_model in fallback_models:
         consec_503 = 0
-        for round_wait in (0, 5, 15):
+        consec_429 = 0
+        for round_wait in (0, 5):
             if round_wait:
                 time.sleep(round_wait)
             attempts = max(1, pool.alive_count())
@@ -283,13 +284,16 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str, js
                         if "PerDay" in body or "per_day" in body.lower():
                             _mark_gemini_model_dead(cur_model, key)
                             continue
-                        pool.mark_cooldown(key, 45.0)
+                        consec_429 += 1
+                        pool.mark_cooldown(key, 180.0)
+                        if consec_429 >= 4:
+                            break
                         continue
                     raise RuntimeError(last_err)
                 except Exception as e:
                     last_err = str(e)
                     time.sleep(0.5)
-            if tried_live == 0 or consec_503 >= 3:
+            if tried_live == 0 or consec_503 >= 3 or consec_429 >= 4:
                 break
     raise RuntimeError(f"Gemini failed ({model}): {last_err}")
 

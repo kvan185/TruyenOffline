@@ -1,0 +1,65 @@
+{
+  "id": 1212,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Dịch sai từ '长垩老' thành 'Trường Ngại lão nhân', đúng ra là Trưởng lão.",
+      "suggestion": "Trưởng lão Truyền Thuyết"
+    },
+    "20": {
+      "issue": "Nhảy tên nhân vật: 'Việt Tử Khanh' bị đổi thành 'Việt Tử Khuynh'.",
+      "suggestion": "Việt Tử Khanh"
+    },
+    "23": {
+      "issue": "Nhảy tên nhân vật: 'Việt Tử Khanh' bị đổi thành 'Việt Tử Khuynh'.",
+      "suggestion": "Việt Tử Khanh"
+    },
+    "29": {
+      "issue": "Nhảy tên nhân vật: '越子倾' là Việt Tử Khanh, không phải Việt Tử Khuynh.",
+      "suggestion": "Việt Tử Khanh"
+    },
+    "31": {
+      "issue": "Nhảy tên nhân vật: '越子倾' là Việt Tử Khanh.",
+      "suggestion": "Việt Tử Khanh"
+    },
+    "33": {
+      "issue": "Dịch sai nghiêm trọng '黄巾力士' thành 'hùng sĩ Hoàng Kiềm', '报身力士' thành 'hùng sĩ báo thân', và '高览' (Cao Lãm - tên nhân vật) thành 'cao lâm'.",
+      "suggestion": "hoàng cân lực sĩ... lực sĩ báo thân... Cao Lãm"
+    },
+    "35": {
+      "issue": "Dịch sai '越子倾' thành 'Ngươi Trẻ', và '天师层次' thành cấp Thiên Sư (trong bối cảnh tu tiên là Thiên Tiên).",
+      "suggestion": "Việt Tử Khanh... cấp Thiên Tiên"
+    },
+    "38": {
+      "issue": "Nhảy tên nhân vật: '越子倾' bị dịch thành 'Việt Tử Khuynh'.",
+      "suggestion": "Việt Tử Khanh"
+    },
+    "41": {
+      "issue": "Dùng từ 'nhân ấu' chưa chính xác và lặp, trong khi bản gốc là '人偶' (nhân ngẫu / con rối người). Ngoài ra 'thanh ngọc' nên dịch trước hoặc thoát ý là 'búp bê ngọc xanh'.",
+      "suggestion": "Đổi 'nhân ấu thanh ngọc' thành 'búp bê ngọc xanh', và các chỗ sau sửa thành 'con rối' hoặc 'búp bê'."
+    },
+    "44": {
+      "issue": "Từ 'thế tử' (thường chỉ con trai thế tử/hoặc phong hiệu) không đúng nghĩa '替死' (thế mạng / chết thay).",
+      "suggestion": "Còn hiệu quả chết thay hay gì đó, đó chỉ là tiện thể."
+    },
+    "47": {
+      "issue": "Lỗi dịch sót và lộn xộn cụm '学着越子倾之前的样子' thành 'cách của Ngươi Trước khi'.",
+      "suggestion": "Học theo dáng vẻ trước đó của Vu Tử Khuynh, đặt lên đỉnh đầu con rối ngọc xanh."
+    },
+    "53": {
+      "issue": "Lại lỗi dịch 'nhân ấu' cho từ 人偶 (con rối).",
+      "suggestion": "dùng giọng điệu còn giống con rối hơn cả con rối nói:"
+    },
+    "58": {
+      "issue": "Lỗi gõ phím '长垩老' lọt dấu trong bản convert.",
+      "suggestion": "trưởng lão"
+    },
+    "61": {
+      "issue": "Lỗi gõ phím '大垩事' và dịch sai '越子倾' (Việt Tử Khuynh -> Vu Tử Khuynh), '考验' (khảo nghiệm) bị dịch nhầm thành 'Bọn khảo nghiệm'.",
+      "suggestion": "Vu Tử Khuynh lắc đầu nói: “Thứ chúng ta muốn, ngươi chắc chắn sẽ không đồng ý, đã thế thì cũng chẳng phải chuyện lớn gì..."
+    }
+  }
+}

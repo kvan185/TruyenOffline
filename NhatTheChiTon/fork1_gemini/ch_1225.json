@@ -1,0 +1,73 @@
+{
+  "id": 1225,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 74,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "Dịch tiêu đề chương quá cứng và sai lệch cấu trúc",
+      "suggestion": "Chương 60: Đồ cùng chủ hiện"
+    },
+    "2": {
+      "issue": "Dịch '锦绣山河图' không đồng nhất (lúc dịch Cẩm Tú Sơn Hà Đồ, lúc dịch Thêu Thêu Sơn Hà Đồ)",
+      "suggestion": "Cẩm Tú Sơn Hà Đồ"
+    },
+    "9": {
+      "issue": "Lỗi gõ phím '大垩事'",
+      "suggestion": "đại sự"
+    },
+    "10": {
+      "issue": "Nhầm lẫn đại từ nhân xưng và tên nhân vật (Hàn Quảng tự xưng là 'ta' nhưng bản dịch dùng 'ta và Lục Ác', đồng thời nhầm Triệu Hằng thành Trương Hằng)",
+      "suggestion": "Dẫu ta và Lục Áp đều không ngờ Triệu Hằng sẽ cấu kết với Tề Chính Ngôn..."
+    },
+    "13": {
+      "issue": "Nhầm tên nhân vật 'Trương Hằng', lặp lỗi 'Lục Ác', và dịch '钉头七箭书' không chuẩn",
+      "suggestion": "Cái gọi là hậu thủ rất đơn giản, Triệu Hằng từng lâm vào luân hồi... trong tay ta đã giấu một “Triệu Hằng thảo nhân” được chế tạo từ Đinh Đầu Thất Tiễn Thư..."
+    },
+    "14": {
+      "issue": "Lỗi gõ phím '大垩事'",
+      "suggestion": "đại sự"
+    },
+    "17": {
+      "issue": "Tên kiếm trận Tru Tiên bị dịch nhầm thành 'Trừ Tiên', các kiếm Tru, Huyết, Hãm, Lục dịch sai",
+      "suggestion": "Hắn ném Tru Tiên Trận Đồ lên không trung, lập tức liên kết bốn thanh tiên kiếm Tru, Tuyệt, Hãm, Lục..."
+    },
+    "19": {
+      "issue": "Dịch sai tên kiếm và đoạn 'rời khỏi tay chủ'",
+      "suggestion": "...suýt làm cho bốn kiếm Tru, Tuyệt, Hãm, Lục rời khỏi sự kiểm soát..."
+    },
+    "20": {
+      "issue": "Lỗi gõ phím '巨垩浪' và dịch '锦绣山河图' không thống nhất",
+      "suggestion": "...dậy sóng lớn kinh hoàng, bằng thế lực ảo ảnh xuyên qua “Cẩm Tú Sơn Hà Đồ”."
+    },
+    "23": {
+      "issue": "Dịch '锦绣山河图' thành 'Thêu Thêu Sơn Hà Đồ'",
+      "suggestion": "“Cẩm Tú Sơn Hà Đồ”"
+    },
+    "24": {
+      "issue": "Lỗi gõ phím '巨垩浪' và 'huy vân'",
+      "suggestion": "...theo những con sóng lớn cuồn cuộn ấp đến... xông ra khỏi tường vân."
+    },
+    "31": {
+      "issue": "Lỗi dịch thừa chữ 'Cung' và 'Thêu Thêu Sơn Hà Đồ'",
+      "suggestion": "...cầu vàng trong thành Trường Lạc... xuyên thủng “Cẩm Tú Sơn Hà Đồ”..."
+    },
+    "37": {
+      "issue": "Câu văn lủng củng 'theo dõi tụng niệm'",
+      "suggestion": "...đều dâng trào cảm xúc, đồng thanh tụng niệm:"
+    },
+    "53": {
+      "issue": "Dư thừa từ 'quả dị quả kỳ dị' do lặp từ dịch.",
+      "suggestion": "trong tay xuất hiện quả dị kỳ lạ lấy được từ cổ thụ Phù Tang."
+    },
+    "64": {
+      "issue": "Lỗi dịch nghĩa câu thành ngữ '图穷匕见' (đồ cùng bích kiến), biến thành từ vô nghĩa.",
+      "suggestion": "“Đông phong đã tới, tự nhiên phải ngả bài.”"
+    },
+    "73": {
+      "issue": "Lỗi dịch nghĩa cụm từ '图穷匕见' ở cuối chương.",
+      "suggestion": "Ngả bài, giải phóng Ma Phật!"
+    }
+  }
+}

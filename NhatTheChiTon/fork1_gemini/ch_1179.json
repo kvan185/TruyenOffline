@@ -1,0 +1,85 @@
+{
+  "id": 1179,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 101,
+  "auto_qc_count": 0,
+  "flagged_count": 19,
+  "flagged": {
+    "2": {
+      "issue": "Cụm từ \"đứng trên đài mặt\" nghe rất kỳ và lậm cấu trúc Hán (上得台面).",
+      "suggestion": "có thể đổi thành \"đường hoàng xuất hiện\" hoặc \"đứng vững trên mặt trận\" hoặc \"còn có thể gánh vác đại sự\"."
+    },
+    "16": {
+      "issue": "Từ \"khoác áo huyền\" chưa thuận tai tiếng Việt",
+      "suggestion": "khoác hắc bào"
+    },
+    "20": {
+      "issue": "Cụm \"một mạch Ngọc Hư\" dịch từ 玉虚一脉, nhưng ở câu 5 dịch là \"dòng dõi Ngọc Hư\", nên thống nhất.",
+      "suggestion": "dòng dõi Ngọc Hư"
+    },
+    "28": {
+      "issue": "Từ \"ly ly tiên đăng\" hoặc \"Ly Ly Chi Đăng\" bị dịch âm cứng nhắc từ 琉璃 (Lưu Ly).",
+      "suggestion": "Lưu Ly Tiên Đăng / Lưu Ly Chi Đăng"
+    },
+    "34": {
+      "issue": "Cụm \"đồng môn một trường\" là lỗi lẹm convert (同门一场 nghĩa là \"từng là đồng môn một trận/một phen\").",
+      "suggestion": "dù sao cũng từng là đồng môn một phen"
+    },
+    "41": {
+      "issue": "Cụm 'Ánh sáng tẩu thoát chớp một lúc' dịch nghĩa và dùng từ rất cứng nhắc, không hợp văn phong tiên hiệp.",
+      "suggestion": "Độn quang lóe lên, bay vụt ra khỏi Ngọc Thanh Điện."
+    },
+    "49": {
+      "issue": "Lỗi lặp từ 'Thanh Vi Giới' ở đầu câu gốc nhưng bản dịch bị lặp 'Thanh Vi Giới Thanh Vi Giới', nghe gượng gạo.",
+      "suggestion": "Nhưng Thanh Vi Giới kia chứ, nghe tên thì giống như một phần của Ngọc Thanh Cảnh Thanh Vi Thiên..."
+    },
+    "53": {
+      "issue": "'Vĩ kiếp đã đến' không sát nghĩa bằng 'Mạt kiếp', và cấu trúc 'phải đi vào chính đề' hơi thô.",
+      "suggestion": "Mạt kiếp đã đến, nói thẳng vào vấn đề chính luôn đi, một mạch Ngọc Hư không thể mãi rắn mất đầu..."
+    },
+    "56": {
+      "issue": "'nhìn Mạnh Kỳ một cái sâu sắc' là cấu trúc lậm ngoại ngữ.",
+      "suggestion": "Xích Tinh Tử thâm trầm nhìn Mạnh Kỳ một cái rồi cười nói..."
+    },
+    "62": {
+      "issue": "'ngỡ như là chỉ định của hoàng thượng' là từ Hán Việt/cổ phong lệch pha ngữ cảnh tiên hiệp (钦定 dịch thoát là khâm điểm hoặc định sẵn).",
+      "suggestion": "...nhanh đến mức khiến hắn ngỡ như là được định đoạt từ trước, nghi ngờ có điều khuất tất."
+    },
+    "65": {
+      "issue": "Đại từ nhảy ngôi và dịch sai từ (Hừ… ngài cười khẩy và nói -> không khớp với hành động lướt qua nửa câu sau và cười khổ).",
+      "suggestion": "Ơ... Nửa câu sau khiến Mạnh Kỳ bỏ ý định từ chối. Hắn cười khổ nói:"
+    },
+    "75": {
+      "issue": "Cụm 'đã tạm giữ vị trí Chưởng giáo rồi mà chẳng có lấy một bảo vật nào?' dịch khá văn nói hiện đại",
+      "suggestion": "Vừa dứt lời, hắn mới sực nhớ ra, mẹ kiếp, đã lên ngôi tạm đại diện Chưởng giáo mà đến cả một món bảo vật nhậm chức cũng không có sao?"
+    },
+    "79": {
+      "issue": "Đoạn 'không thành phủ极深地最后发言，掌控局势' bị dịch lỗi nghĩa nát bét thành 'không hề sâu sắc, lại là người phát biểu cuối cùng...'",
+      "suggestion": "Không đợi người khác lên tiếng, cũng không đợi những kẻ thâm sâu mưu lược lên tiếng tổng kết ở cuối để nắm giữ đại cục, Mạnh Kỳ tranh thủ cướp lời:..."
+    },
+    "83": {
+      "issue": "Dịch sai tên bảo bối Tru Tiên Tứ Kiếm thành Trừ Tiên Tứ Kiếm.",
+      "suggestion": "Điều này có nghĩa là ta có thể mượn được Tru Tiên Tứ Kiếm, Phiên Thiên Ấn cùng các thần binh pháp bảo, còn kèm theo một tia lực lượng của nguyên chủ?"
+    },
+    "85": {
+      "issue": "Dịch thừa từ 'tiểu điệt' không khớp văn cảnh xưng hô (Na Tra gọi Mạnh Kỳ là tiểu sư thúc).",
+      "suggestion": "“Tiểu sư thúc, chiến đấu với yêu tộc sao có thể thiếu được ta?”"
+    },
+    "86": {
+      "issue": "Dịch thừa từ 'tiểu điệt' trong câu thoại của Na Tra.",
+      "suggestion": "“Ta sẽ đi dạo một vòng khắp các giới, nếu có chuyện, nhất định sẽ lên trận!”"
+    },
+    "88": {
+      "issue": "Cụm từ 'thần thông rời khỏi' lậm cấu trúc và không mượt.",
+      "suggestion": "Bàn tính xong xuôi, Quảng Thành Tử cùng mọi người lần lượt rời khỏi Ngọc Thanh Điện, trở về nơi cư ngụ..."
+    },
+    "90": {
+      "issue": "Xưng hô 'Chưởng Giáo thúc thúc' chưa chuẩn bằng 'Chưởng Giáo sư thúc' như các câu trước.",
+      "suggestion": "“Chưởng Giáo sư thúc, Nhị Lang bảo ta tạm thời theo ngài.”"
+    },
+    "91": {
+      "issue": "Lỗi chính tả tiếng Việt 'difficult/nám' -> 'lắm'.",
+      "suggestion": "Hóa ra nó nịnh bợ đến vậy là vì muốn lấy lòng chủ nhân tạm thời… Mạnh Kỳ rốt cuộc cũng hiểu được sự nhiệt tình của Hạo Thiên Khuyển, đứng dậy cười nói: “Trước tiên hãy theo bần đạo về Côn Luân Sơn đi.”"
+    }
+  }
+}

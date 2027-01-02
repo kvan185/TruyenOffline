@@ -1,0 +1,37 @@
+{
+  "id": 1200,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "16": {
+      "issue": "Sai đại từ nhân xưng ‘Hạ Ta’ trong văn cảnh dịch ‘tเขา我’",
+      "suggestion": "Đổi ‘Hạ Ta’ thành ‘tha ngã’ hoặc ‘ta khác’ theo thuật ngữ tiên hiệp"
+    },
+    "18": {
+      "issue": "Sai từ ‘Hạ Ta’ tương tự câu 16",
+      "suggestion": "Đổi ‘Hạ Ta’ thành ‘tha ngã’"
+    },
+    "20": {
+      "issue": "Câu dịch lủng củng, lọt tiếng Việt gượng gạo ‘Nàng tiểu ăn vị...’",
+      "suggestion": "Sửa thành: Tiểu Tiếu Tiếu tích lũy đã đủ... hoặc Tiểu Tham Ăn..."
+    },
+    "33": {
+      "issue": "Dùng sai từ ‘Hạ Ấn’ và ‘Chu Quang’",
+      "suggestion": "Sửa ‘Hạ Ấn’ thành ‘tha ngã ấn lặc’, ‘Chu Quang’ thành ‘trụ quang’"
+    },
+    "40": {
+      "issue": "Dịch nhầm '王大神棍' (Vương đại thần côn - tên giễu cợt Vương Tư Viễn là tên lừa đảo/thần côn) thành 'Vương Đại Thần Cốc'.",
+      "suggestion": "Vương đại thần côn tuyệt đối không xa lạ gì với quái vật Thiên Đạo..."
+    },
+    "41": {
+      "issue": "Cụm '行冇此' do lỗi gõ phím tiếng Trung (gõ nhầm chữ 冇), bản dịch viết 'làm ra những chuyện điên cuồng, quyết liệt như vậy' tuy thoát ý nhưng cấu trúc hơi văn xuôi hiện đại.",
+      "suggestion": "Vương Tư Viễn im lặng chốc lát, rồi ho kịch liệt mấy tiếng: “Nếu có thể rõ lai lịch của vị ấy, ta cần gì phải chôn vùi quá khứ của Vương gia, làm ra chuyện điên cuồng quyết liệt nhường này?”"
+    },
+    "44": {
+      "issue": "Lỗi chính tả 'Xà Bà Tịnh Độ' (娑婆净土 phải là 'Sa Bà Tịnh Độ').",
+      "suggestion": "ngươi có thể hỏi các Phật Tổ, Bồ Tát của Sa Bà Tịnh Độ năm xưa..."
+    }
+  }
+}

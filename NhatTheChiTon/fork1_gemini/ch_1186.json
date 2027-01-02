@@ -1,0 +1,81 @@
+{
+  "id": 1186,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "6": {
+      "issue": "Lỗi gõ sai tên kiếm trận (Trừ Tiên Kiếm Trận -> Tru Tiên Kiếm Trận)",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "7": {
+      "issue": "Lỗi gõ sai tên kiếm trận (Trừ Tiên Kiếm Trận -> Tru Tiên Kiếm Trận)",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "9": {
+      "issue": "Lỗi gõ sai tên kiếm trận (Trừ Tiên Kiếm Trận -> Tru Tiên Kiếm Trận)",
+      "suggestion": "Tru Tiên Kiếm Trận"
+    },
+    "13": {
+      "issue": "Từ 'mãnh để' bị gõ lội thành 'mãnh gộ', lọt chữ vô nghĩa 'mãnh mỗ'",
+      "suggestion": "bỗng nhiên"
+    },
+    "15": {
+      "issue": "Dịch nhầm '牛魔王' (Ngưu Ma Vương) thành 'Bò Ma Vương', '九幽' (Cửu U) thành 'Cửu Hầm'",
+      "suggestion": "Ngưu Ma Vương, Cửu U"
+    },
+    "17": {
+      "issue": "Lỗi gõ sai tên 'ngưu hoàng' hoặc dịch chưa chuẩn",
+      "suggestion": "ngưu hoàng"
+    },
+    "25": {
+      "issue": "Dịch 'cymbal' (chũm chọe/bạt) thành từ tiếng Anh giữ nguyên 'cymbal' hoặc dịch cứng",
+      "suggestion": "bạt"
+    },
+    "30": {
+      "issue": "Dịch '江东' (Giang Đông) thành 'Giang Hư'",
+      "suggestion": "Giang Đông"
+    },
+    "35": {
+      "issue": "Cụm 'tọa cọc cá' dịch cứng từ '稳坐钓鱼台' (ngồi vững trên đài câu cá)",
+      "suggestion": "ngồi vững như thái sơn"
+    },
+    "37": {
+      "issue": "Lỗi gõ sai tên kiếm (Trừ Tiên Tứ Kiếm -> Tru Tiên Tứ Kiếm)",
+      "suggestion": "Tru Tiên Tứ Kiếm"
+    },
+    "39": {
+      "issue": "Dịch nhầm '蛟魔王' (Giao Ma Vương) thành 'Kiều Ma Vương', lộn ngôi xưng hô (ta sẽ tấn công -> hãy tấn công) và dịch sai đoạn cuối '妖圣枪' (Yêu Thánh Thương)",
+      "suggestion": "Giao Ma Vương, hãy mãnh liệt tấn công chúng; nhưng phải đề phòng Yêu Thánh Thương..."
+    },
+    "41": {
+      "issue": "Dịch nhầm '江吅芷微' thành 'Giang Cẩn Chi Vi' (thực tế tên nhân vật đã khóa là Giang Chỉ Vi). Lỗi gõ chữ có ký tự lạ '吅'.",
+      "suggestion": "Giang Chỉ Vi"
+    },
+    "42": {
+      "issue": "Dịch nhầm '江吅芷微' thành 'Giang Cẩn Chi Vi' và '冇江吅芷微' thành 'Giang Cẩn Chi Vi'.",
+      "suggestion": "Giang Chỉ Vi"
+    },
+    "44": {
+      "issue": "Cụm '奢遮' dịch là 'hung hãn' chưa chính xác nghĩa văn hóa (lợi hại, ghê gớm, tài giỏi); '诛仙剑阵' nên dịch là 'Trụ Tiên Kiếm Trận' hoặc giữ nguyên 'Tru Tiên Kiếm Trận' thay vì 'Chư Tiên Kiếm Trận'.",
+      "suggestion": "lợi hại/ghê gớm; Tru Tiên Kiếm Trận"
+    },
+    "45": {
+      "issue": "Dịch nhầm '江吅芷微' thành 'Giang Cẩn Chi Vi'.",
+      "suggestion": "Giang Chỉ Vi"
+    },
+    "48": {
+      "issue": "Dịch '诸多投影' (rất nhiều cái bóng/phân thân) thành 'vô số hình ảnh' nghe không tự nhiên; '主场作战' dịch 'chủ trường tác chiến' lậm Hán Việt.",
+      "suggestion": "nhiều đạo hư ảnh/phân thân; chiến đấu trên sân nhà"
+    },
+    "52": {
+      "issue": "Dịch '孤狗难鸣' (chơi chữ 'cô cẩu nan minh' từ cô chưởng nan minh) thành 'đơn độc khó kêu' nghe rất cứng và tối nghĩa.",
+      "suggestion": "cô độc khó chống"
+    },
+    "57": {
+      "issue": "Dịch '逗比大哥' (đại ca tấu hài / đại ca ngốc nghếch hài hước) thành 'anh em họ hàng' là sai hoàn toàn nghĩa.",
+      "suggestion": "đại ca tấu hài"
+    }
+  }
+}

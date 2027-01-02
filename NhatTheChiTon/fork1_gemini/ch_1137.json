@@ -1,0 +1,49 @@
+{
+  "id": 1137,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "21": {
+      "issue": "Dịch nhầm tên nhân vật Cố Lương thành Gu Lương",
+      "suggestion": "Cố Lương"
+    },
+    "31": {
+      "issue": "Dịch thoát ý hoặc tối nghĩa đoạn '佛组织的六道轮回'",
+      "suggestion": "“Lục Đạo Luân Hồi của Phật môn sao?”"
+    },
+    "32": {
+      "issue": "Dịch sai tên vật phẩm '舍利子' (Xá lợi tử) thành 'thánh xá', và lỗi tên nhân vật 'Gu Lương'",
+      "suggestion": "Xá lợi tử / Cố Lương"
+    },
+    "33": {
+      "issue": "Dịch sai danh hiệu '天灾与风暴之神'",
+      "suggestion": "Thần Thiên Tai và Phong Bạo"
+    },
+    "42": {
+      "issue": "Từ 'Thích hợp' dịch chưa chuẩn ngữ cảnh '正好' ở đây (vừa hay, đúng lúc lắm).",
+      "suggestion": "Đúng lúc quá!"
+    },
+    "44": {
+      "issue": "Cụm 'từ mật mã' nghe ngược và lậm cấu trúc Hán.",
+      "suggestion": "Dựa vào tài liệu và mật mã giải ra từ điện báo"
+    },
+    "46": {
+      "issue": "Cụm 'di truyền cốt lõi' sai nghĩa từ '核心传承' (truyền thừa cốt lõi).",
+      "suggestion": "nơi ở của Giáo Chủ và truyền thừa cốt lõi"
+    },
+    "54": {
+      "issue": "Câu tiếng Việt bị thiếu từ ở đoạn 'tràn đầy sát khí nguyên thủy và [thiếu từ] của vũ đạo'.",
+      "suggestion": "nhảy những điệu múa tràn đầy sát khí nguyên thủy, từng người dần say mê"
+    },
+    "55": {
+      "issue": "Dùng từ 'tự hủy' chưa mượt bằng 'tự tàn hại' hoặc 'tự hành hạ'.",
+      "suggestion": "rõ ràng là dùng việc tự tàn hại để lấy lòng Nghịch Phật"
+    },
+    "63": {
+      "issue": "Cụm 'phát thanh' dịch chưa chuẩn từ '发音' (phát âm).",
+      "suggestion": "Cố Lương thông qua thần sứ Nghịch Phật Giáo phát âm, tiểu vũ trụ vận chuyển, nhiễu loạn tinh thần."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1214,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "15": {
+      "issue": "Dùng từ 'kiếm' không đúng với vũ khí trong văn gốc (刀法 - đao pháp, Đáy là Tuyệt Đao)",
+      "suggestion": "Đổi 'pháp kiếm' thành 'đao pháp'."
+    },
+    "26": {
+      "issue": "Lỗi dịch tên vũ khí (Kiệt Đao -> Tuyệt Đao) và lỗi đánh máy ('băng thành' -> 'băng bích')",
+      "suggestion": "Sửa lại thành: 'người hợp nhất với Tuyệt Đao, hòa lẫn cùng đao quang', và 'băng bích thực sự dày bao nhiêu'."
+    },
+    "48": {
+      "issue": "Dùng từ 'Thần Tộc Cổ Đăng' chưa chuẩn, bản gốc '神格古灯' là thần cách cổ đăng (đèn cổ thần cách).",
+      "suggestion": "Đèn cổ Thần Cách"
+    },
+    "57": {
+      "issue": "Dùng 'Thần Tộc' không chuẩn xác theo văn cảnh '神格等物' (thần cách và những thứ khác).",
+      "suggestion": "Thần cách"
+    },
+    "61": {
+      "issue": "Dịch nhầm '绝刀' (Tuyệt Đao) thành 'Kiệt Đao'.",
+      "suggestion": "Tuyệt Đao"
+    }
+  }
+}

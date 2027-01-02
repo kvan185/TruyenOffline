@@ -1,0 +1,69 @@
+{
+  "id": 1176,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "14": {
+      "issue": "Dùng từ 'Thuyền Nhật Thực' cho '末日之舟' (Mạt Nhật Chi Châu) là sai nghĩa và lạm dụng dịch nghĩa cứng nhắc.",
+      "suggestion": "Đổi thành Thuyền Mạt Nhật hoặc Thuyền Tận Thế."
+    },
+    "18": {
+      "issue": "Cụm 'Hảo ảnh cao ngạo' dịch sai từ '高览虚影' (hư ảnh Cao Lãm), 'hảo ảnh' nghe rất ngang và không chuẩn.",
+      "suggestion": "Đổi thành Hư ảnh của Cao Lãm."
+    },
+    "21": {
+      "issue": "Dịch '肉掌' thành 'thịt chưởng' nghe rất thô và cứng.",
+      "suggestion": "Đổi thành bàn tay bằng thịt hoặc bàn tay."
+    },
+    "22": {
+      "issue": "Dịch '肉掌' thành 'thịt chưởng' tương tự như trên.",
+      "suggestion": "Đổi thành bàn tay."
+    },
+    "25": {
+      "issue": "Dịch '真吅实界' (Chân Thực Giới) thành 'Chân Không Gia Hương' là sai hoàn toàn vì Chân Không Gia Hương là từ khóa khác (Vacuum Hometown của La Giáo).",
+      "suggestion": "Đổi thành Chân Thực Giới."
+    },
+    "26": {
+      "issue": "Dịch '肉掌' thành 'thịt chưởng'.",
+      "suggestion": "Đổi thành bàn tay."
+    },
+    "27": {
+      "issue": "Lặp lại lỗi dịch '真吅实界' thành 'Chân Không Gia Hương'.",
+      "suggestion": "Đổi thành Chân Thực Giới."
+    },
+    "28": {
+      "issue": "Lặp lại lỗi dịch '真吅实界' thành 'Chân Không Gia Hương'.",
+      "suggestion": "Đổi thành Chân Thực Giới."
+    },
+    "30": {
+      "issue": "Dịch '九幽邪魔' thành 'Cửu Hầm ác ma' (lỗi chính tả Cửu Hầm thay vì Cửu U) và '国 Phật' thành 'quốc Phật' lộn trật tự.",
+      "suggestion": "Đổi thành ma đầu Cửu U và Phật quốc."
+    },
+    "42": {
+      "issue": "Dùng 'vô tình vô cảm' chưa sát nghĩa '面无表情' (nét mặt không cảm xúc/vô biểu tình) trong ngữ cảnh thần tượng.",
+      "suggestion": "Thần tượng Thiên Tôn của Mạnh Kỳ nét mặt vô cảm, bước tới một bước..."
+    },
+    "47": {
+      "issue": "Dịch Hán Việt 'mị thiên quá hải' không thuần Việt bằng 'qua mặt trời xanh/che đậy trời đất'.",
+      "suggestion": "Chư Quả Chi Nhân quả nhiên có thể qua mặt trời xanh!"
+    },
+    "54": {
+      "issue": "Lặp từ 'ấn' (ấn Vô Cực ấn xuống), câu hơi lủng củng.",
+      "suggestion": "nhưng Vô Cực Ấn giáng xuống chẳng hề chậm trễ mảy may, thậm chí còn vặn vẹo cảm quan về phương hướng hư không và phán đoán thời gian nhanh chậm của hắn..."
+    },
+    "60": {
+      "issue": "'vật lộn' nghe không hợp ngữ cảnh tu tiên/đấu pháp ('不再做挣扎' là không giãy giụa/kháng cự nữa).; 'xoáy ầm ầm' chưa mượt và sát '幽幽暗暗的漩涡' (xoáy nước u ám/âm u).",
+      "suggestion": "...hóa thành một cỗ xoáy nước u ám."
+    },
+    "66": {
+      "issue": "Dùng từ 'thân xác' cho '自身' ở đây chưa chuẩn bằng bản thân/chính mình, vì Pháp Thân/Chân Linh có thể cháy rụi toàn diện.",
+      "suggestion": "Đúng lúc hắn chuẩn bị thiêu đốt bản thân, vận chuyển Vô Cực..."
+    },
+    "71": {
+      "issue": "'quả Cổ Chung Côn Luân' nghe ngang và lạ tai ('昆仑古钟' là cổ chung Côn Lُن).",
+      "suggestion": "Ai đã đánh chuông cổ Côn Lُن thực sự bên trong Ngọc Hư Cung?"
+    }
+  }
+}

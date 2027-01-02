@@ -1,0 +1,57 @@
+{
+  "id": 1204,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 1,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Dịch sai từ '高云' (Cao Vân) thành 'cao vũ'.",
+      "suggestion": "Đổi 'cao vũ' thành 'Cao Vân'."
+    },
+    "4": {
+      "issue": "Dịch sai chức vụ '蓬州刺史' (Bồng Châu Thứ Sỉ) thành 'Thượng Thư Phùng Châu'.; Dịch sai '金章捕头' (Kim Chương Bộ Đầu) thành 'Trưởng Đầu Kim Chương'.",
+      "suggestion": "Đổi 'Trưởng Đầu Kim Chương' thành 'Bộ đầu Kim Chương'."
+    },
+    "14": {
+      "issue": "Dịch sai '琴心天成' (cầm tâm thiên thành) thành 'tấu tâm thiên thành', và '赫赫有名' (hách hách hữu danh) thành 'hắc hắc hữu danh'.",
+      "suggestion": "Đổi thành 'cầm tâm thiên thành' và 'hức hức nổi danh' hoặc 'nổi danh lừng lẫy'."
+    },
+    "23": {
+      "issue": "Dịch sai '阮家祖宅' (tổ trạch nhà Nguyễn) thành 'tổ tiên nhà Nguyễn'.",
+      "suggestion": "Đổi 'tổ tiên nhà Nguyễn' thành 'tổ trạch nhà Nguyễn'."
+    },
+    "30": {
+      "issue": "Dịch sai '栖凤琴' (Tê Phượng Cầm) thành 'đàn Cư Phong', và '神兵之属' (thần binh chi thuộc) thành 'vũ khí thần'.",
+      "suggestion": "Đổi thành 'Tê Phượng Cầm' và 'thần binh'."
+    },
+    "44": {
+      "issue": "Dùng từ 'Đế Quân' không khớp với đại từ '酆都大帝' (Phong Đô Đại Đế) ở các câu khác và nguyên tác.",
+      "suggestion": "Phong Đô Đại Đế bí ẩn không hành động, mà phát ra tiếng vang trầm hùng phóng khoáng:"
+    },
+    "46": {
+      "issue": "Lỗi chính tả 'Li Lý' (đáng lẽ là Lưu Ly); Cụm 'trận sấm thách' nghe cứng và lạ.",
+      "suggestion": "trận sấm sét."
+    },
+    "48": {
+      "issue": "Còn sót chữ Hán; Còn sót chữ Hán '直言'; Dùng từ 'bí mật sinh tử' không mượt bằng 'sinh tử bí ảo/bí ẩn'.",
+      "suggestion": "Ngươi không phải người tu luyện sinh tử ảo diệu,"
+    },
+    "50": {
+      "issue": "Cụm 'vạn bất khả năng' lậm cấu trúc Hán văn.",
+      "suggestion": "thì tuyệt đối không thể nào vượt qua hắn, áp chế hắn,"
+    },
+    "56": {
+      "issue": "Từ 'Hừ' không phản ánh đúng sắc thái '嘿' (Hắc/cười nhạt) trong ngữ cảnh này.",
+      "suggestion": "Hừm,"
+    },
+    "57": {
+      "issue": "Dùng từ 'Đạo Nhất Lưu Ly Đăng' chưa đồng bộ với 'Lưu Ly Cổ Đăng' ở các câu trên.",
+      "suggestion": "gắn ngọn lửa của lưu ly cổ đăng Đạo Nhất lên đó,"
+    },
+    "66": {
+      "issue": "Cụm 'tại Lang Gia, Nguyễn gia' và 'lão gia Nguyễn' chưa thật sự mượt mà thuần Việt.",
+      "suggestion": "Tại Lang Gia Nguyễn gia, Nguyễn lão gia tử đầu tóc bạc phơ cảm nhận được khí tức tiên nhân, cuối cùng cũng thở phào nhẹ nhõm, đôi mắt đục ngầu, lệ già giàn giụa:"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 1215,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'đất bùn' và 'đá tảng' trong ngoặc kép nhưng cấu trúc câu gốc mang ý ẩn dụ không gian nội tại của Lôi Trì, từ 'dội' thiếu túc từ.",
+      "suggestion": "Các 'đất bùn', 'đá tảng' quanh ao cổ đều phi thường, chịu sự đập kích liên tục của lôi thủy cùng chấn động không dứt..."
+    },
+    "5": {
+      "issue": "Dùng từ 'quy tắc điện từ' (điện từ quy tắc) nghe hơi mang màu sắc vật lý hiện đại, trong tiên hiệp thường dùng 'quy tắc lôi điện' hoặc 'quy tắc điện từ' thuần văn phong hơn.",
+      "suggestion": "mang đến cho chúng quy tắc lôi điện"
+    },
+    "6": {
+      "issue": "Dịch nhầm '绝刀' (Tuyệt Đao) thành 'Kiếm Tuyệt'.",
+      "suggestion": "tin tức truyền từ Tuyệt Đao"
+    },
+    "12": {
+      "issue": "Cụm 'từ trong từng cột băng bỗng bay ra từng món vật liệu' lặp từ 'từ... từng... từng'.",
+      "suggestion": "từ trong từng cột băng bỗng bay ra các loại vật liệu"
+    },
+    "13": {
+      "issue": "Câu văn dịch bị lủng củng, lậm cấu trúc 'đem...'.",
+      "suggestion": "Mạnh Kỳ đem những gì tâm đắc và thu hoạch được qua thực tiễn đó để không ngừng sửa đổi, hoàn thiện."
+    },
+    "18": {
+      "issue": "Từ 'thanh liệt' dịch chưa chuẩn nghĩa của '清亮' trong ngữ cảnh ánh sáng/cảnh sắc.",
+      "suggestion": "tuyết quang bùng phát, làm sáng rực cả một cõi"
+    },
+    "20": {
+      "issue": "Cụm 'hình thức trừng phạt' dịch từ '惩戒之道' chưa thoát ý cảnh tiên hiệp.",
+      "suggestion": "đạo băng tuyết và trừng phạt"
+    },
+    "29": {
+      "issue": "Dịch thoát quang thành 'Thoát quang', trong khi 遁光 là độn quang.",
+      "suggestion": "Độn quang lóe lên"
+    },
+    "33": {
+      "issue": "Cụm 'Báo Thân Hình Hoàng Cân Lực Sĩ' dịch sát chữ nhưng không mượt, 报身型 ở đây là kiểu báo thân/pháp thân.",
+      "suggestion": "Hoàng Cân Lực Sĩ dạng báo thân"
+    },
+    "37": {
+      "issue": "Cụm 'Báo Thân Lực Sĩ' chưa chuẩn xác với bối cảnh.",
+      "suggestion": "Hoàng Cân Lực Sĩ dạng báo thân"
+    },
+    "41": {
+      "issue": "Cụm 'bi hoan ly hợp' trong tiếng Việt thường dùng 'ly hợp bi hoan' hoặc 'tan hợp buồn vui', nhưng 'bi hoan ly hợp' cũng chấp nhận được, tuy nhiên cấu trúc Hán Việt nguyên bản sắp xếp hơi ngược nhịp văn học thuần Việt.",
+      "suggestion": "chứng kiến biết bao thế hệ tan hợp buồn vui."
+    },
+    "47": {
+      "issue": "Câu dịch 'tuy trên con đường Thời Quang còn không bằng Nguyên Thủy chiếu ứng hiển hóa ra Sáng Thế Phạm Thiên' lậm cấu trúc Hán, đọc lên rất cứng và khó hiểu.",
+      "suggestion": "tuy đạo về thời gian chưa sánh bằng Sáng Thế Phạm Thiên do Nguyên Thủy chiếu ứng hiển hóa, nhưng..."
+    }
+  }
+}

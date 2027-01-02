@@ -1,0 +1,113 @@
+{
+  "id": 1181,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 68,
+  "auto_qc_count": 0,
+  "flagged_count": 26,
+  "flagged": {
+    "0": {
+      "issue": "Song Lập dịch chưa chính xác nghĩa và sát Hán",
+      "suggestion": "Tứ Kiếm Đứng Song Song"
+    },
+    "2": {
+      "issue": "Dùng từ 'kiếm khí' không khớp với chữ '身躯' (thân hình) ở vế trước",
+      "suggestion": "thân hình không hề cong vênh hay run rẩy"
+    },
+    "4": {
+      "issue": "Dịch nhầm '羲娥' thành Hê Nghi và '陛下' thành Thượng thọ",
+      "suggestion": "Hy Nga, Bệ hạ"
+    },
+    "5": {
+      "issue": "Dịch nhầm tên '羲娥' thành Hê Nghi và '地上佛国' thành Pháp Quốc",
+      "suggestion": "Hy Nga, Phật quốc nhân gian"
+    },
+    "9": {
+      "issue": "Dịch không nhất quán tên nhân vật '少玄' (chỗ này dịch là Tiểu Huyền, các đoạn khác dịch Thiệu Huyền)",
+      "suggestion": "Thiếu Huyền"
+    },
+    "10": {
+      "issue": "Dịch '佛国' thành Pháp Quốc",
+      "suggestion": "Phật quốc"
+    },
+    "19": {
+      "issue": "Dịch sai tên nhân vật '高览' thành Cao Lạn",
+      "suggestion": "Cao Lãm"
+    },
+    "22": {
+      "issue": "Dịch '碧游' thành Bích Du không sai nhưng tên thường dùng là Bích Dục hoặc giữ nguyên âm Hán Việt chuẩn, tuy nhiên 'Bích Du' chấp nhận được. Tạm bỏ qua nếu không quá nghiêm trọng, nhưng lỗi dịch '佛国' thành Pháp Quốc lặp lại.",
+      "suggestion": "Phật quốc"
+    },
+    "25": {
+      "issue": "Lọt cụm từ tiếng Trung '木已成舟' và lỗi dịch '下身段' (hạ thân đoạn) thành 'hạ thân đoạn', '佛国' thành Pháp Quốc",
+      "suggestion": "ván đã đóng thuyền, hạ mình"
+    },
+    "30": {
+      "issue": "Dịch không nhất quán tên nhân vật '少玄' thành Thiệu Huyền",
+      "suggestion": "Thiếu Huyền"
+    },
+    "36": {
+      "issue": "Lỗi chính tả 'Trừ Tiên Tứ Kiếm'",
+      "suggestion": "诛仙四剑 phải dịch là Tru Tiên Tứ Kiếm"
+    },
+    "37": {
+      "issue": "Dịch không nhất quán tên nhân vật '少玄' thành Thiệu Huyền",
+      "suggestion": "Thiếu Huyền"
+    },
+    "40": {
+      "issue": "Dùng từ 'Đỉnh' làm động từ ở đầu câu nghe cứng và lậm cấu trúc Hán (登临)",
+      "suggestion": "Đặt chân lên Phong Thiên Đài"
+    },
+    "42": {
+      "issue": "Tru诛仙 dịch là 'Trừ Tiên' thay vì 'Trụ Tiên' hoặc '诛仙' đã quen thuộc trong phong cách kiếm hiệp/tiên hiệp (Tru Tiên kiếm trận)",
+      "suggestion": "“Nhân danh Chưởng giáo Ngọc Hư, thỉnh sư huynh Quảng Thành của Cửu Tiên Sơn cho mượn Tru Tiên chi kiếm!”"
+    },
+    "43": {
+      "issue": "Cụm 'bạch nguyệt' lạm dụng từ Hán Việt, thông thường gọi là trăng sáng hoặc minh nguyệt",
+      "suggestion": "trăng sáng"
+    },
+    "44": {
+      "issue": "Lỗi lặp từ và cứng nhắc: 'đẩy sơn sơn đảo ngọc trụ' (推金山倒玉柱)",
+      "suggestion": "khí thế đổ lở non vàng ngọc trụ"
+    },
+    "48": {
+      "issue": "Lỗi lặp từ 'sơn sơn': 'tư thế chống trời sơn sơn ầm ầm rơi xuống'",
+      "suggestion": "với tư thế chống trời ầm ầm rơi xuống"
+    },
+    "50": {
+      "issue": "Lỗi dịch tên kiếm Tru Tiên thành Trừ Tiên",
+      "suggestion": "“Tru Tiên!”"
+    },
+    "51": {
+      "issue": "Dùng từ 'lợi lâm vô tỳ' không thuần Việt, 'lợi lâm' là dịch âm/Hán Việt gượng gạo của 凌厉",
+      "suggestion": "sắc bén vô song"
+    },
+    "53": {
+      "issue": "Lỗi dịch tên kiếm Tru Tiên",
+      "suggestion": "“Tru Tiên kiếm?”"
+    },
+    "56": {
+      "issue": "Dùng 'khí kiếm lợi lâm' tương tự câu 51, chưa mượt",
+      "suggestion": "kiếm khí sắc bén"
+    },
+    "58": {
+      "issue": "Hãm Tiên (陷仙) dịch là Hiểm Tiên không chính xác",
+      "suggestion": "“Hãm Tiên!”"
+    },
+    "59": {
+      "issue": "Dịch nhầm Lục Tiên (戮仙) thành Lục Tiên (chữ Lục khác nhau, 戮 là lục sát, còn 戮仙 là Lục Tiên kiếm). 'Thương vông' là lỗi đánh máy của thương khung.",
+      "suggestion": "hóa thành một thanh Lục Tiên chi kiếm, trên băng nguyên cực bắc, màu đen thẳng tắp, xuyên thủng thương khung và đại địa"
+    },
+    "61": {
+      "issue": "Long Nhạc (长乐) bị dịch thành Long Nhạc, thực chất tên thành là Trường Lạc.",
+      "suggestion": "bao trùm Trường Lạc, Thần Đô, Giang Đông, và hai mươi bảy châu của Đại Chu"
+    },
+    "62": {
+      "issue": "Lỗi dịch tên Tru Tiên Tứ Kiếm",
+      "suggestion": "“Tru Tiên Tứ Kiếm...”"
+    },
+    "67": {
+      "issue": "Lỗi dịch tên Tru Tiên Tứ Kiếm",
+      "suggestion": "“Tru Tiên Tứ Kiếm?”"
+    }
+  }
+}

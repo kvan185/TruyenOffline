@@ -1,0 +1,65 @@
+{
+  "id": 1188,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 80,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "3": {
+      "issue": "Tên nhân vật '弥勒' bị dịch sai thành 'Mức Lợi' thay vì Di Lặc (ở các câu sau dịch đúng là Di Lặc).",
+      "suggestion": "Sửa 'Mức Lợi' thành 'Di Lặc'."
+    },
+    "5": {
+      "issue": "Tên nhân vật '弥勒' bị dịch sai thành 'Mức Lợi'.",
+      "suggestion": "Sửa 'Mức Lợi' thành 'Di Lặc'."
+    },
+    "14": {
+      "issue": "Cụm 'vô tì nhất' dùng Hán Việt quá cứng, 'vô tì' ít dùng trong văn cảnh này.",
+      "suggestion": "Có thể đổi thành 'vô khuyết nhất' hoặc 'hoàn mỹ nhất'."
+    },
+    "20": {
+      "issue": "Tên nhân vật '弥勒' bị dịch sai thành 'Mức Lợi'.",
+      "suggestion": "Sửa 'Mức Lợi' thành 'Di Lặc'."
+    },
+    "30": {
+      "issue": "Câu 'tôn Phật thuần khiết trắng kia thân tuần lại hiện Vạn Phật hư ảnh' lủng củng, lậm cấu trúc Hán.",
+      "suggestion": "Sửa thành: 'vị Phật thuần trắng kia quanh thân lại hiện hư ảnh vạn Phật'."
+    },
+    "38": {
+      "issue": "Tên 'Hào Thiên Kiên' bị gõ sai chính tả và dịch sai từ '哮天犬' (Hạo Thiên Khuyển).",
+      "suggestion": "Sửa thành 'Hạo Thiên Khuyển'."
+    },
+    "49": {
+      "issue": "Dùng từ 'mảng kiếm' và đại từ 'tôi/ta' chưa chuẩn văn phong, lỗi dịch '头戴平天冠身穿明黄袍的高览' (Cao Lãn đội mũ bình thiên, mặc hoàng bào sáng).",
+      "suggestion": "Mạnh Kỳ ngồi ngay ngắn trong đó, điều khiển kiếm trận, bỗng thấy trong lòng vui mừng, ngước nhìn lên không trung, chỉ thấy Cao Lãn đầu đội bình thiên quan, mình mặc minh hoàng bào đang bay trở về."
+    },
+    "52": {
+      "issue": "Lẫn lộn đại từ nhân xưng 'ngươi' (đáng lẽ phải là 'hắn' hoặc giữ nguyên góc nhìn ngôi thứ ba).",
+      "suggestion": "Hắn vừa toan tiến lại gần Phong Thiên Đài, thì thấy bốn màu kiếm khí đan xen, đỏ xanh đen trắng dọc ngang, tạo thành một “bức tường”, chặn đứng bản thân ở bên ngoài."
+    },
+    "61": {
+      "issue": "Sai tên riêng 'Cao Lãm' (phải là Cao Lãn), 'mưu kế lừa lấy Tứ Kiếm Trừ Tiên' (Tru Tiên tứ kiếm).",
+      "suggestion": "Cao Lãn này chính là Viên Hồng biến thành, định lừa lấy Tru Tiên tứ kiếm, nghe vậy một trận tức tối, suýt chút nữa hộc ra một ngụm máu tươi."
+    },
+    "63": {
+      "issue": "Sai tên riêng 'Cao Lãm'.",
+      "suggestion": "Mạnh Kỳ nhìn Cao Lãn biến thành con vượn trắng lớn, trong lòng thầm cười, biến ai không biến, lại đi biến thành kẻ điên, kẻ điên là dễ bắt chước lắm đấy?"
+    },
+    "65": {
+      "issue": "Dùng từ 'mảng kiếm' thay vì 'kiếm trận', 'tim ngài ngập lạnh' cứng nhắc.",
+      "suggestion": "Hắn đang toan vận chuyển kiếm trận để áp chế Viên Hồng, rồi dùng bảo vật, phóng ra hóa thân để kéo dài thời gian với vị Đại Thánh này, thì trong lòng bỗng dâng lên một luồng khí lạnh, mang theo cảm giác nguy hiểm khôn tả."
+    },
+    "66": {
+      "issue": "Dịch '审查间' thành 'xét nghiệm' là sai nghĩa (phải là lúc đang suy xét/kiểm tra lại tâm niệm).",
+      "suggestion": "Trong lúc tâm niệm vừa chuyển, kiếm khách áo trắng đã bay ra khỏi tầng mây, làm xong chuẩn bị,"
+    },
+    "76": {
+      "issue": "Lỗi ngữ pháp '污秽了剑气' (làm ô uế/làm vẩn đục kiếm khí).",
+      "suggestion": "Nó điểm trúng hóa thân kiếm khách, làm vẩn đục kiếm khí, trực tiếp kéo hắn xuống Cửu U, hóa thành một vũng máu mủ!"
+    },
+    "79": {
+      "issue": "Dịch nhầm đại từ '祂' (Ngôi thứ ba số ít chỉ thần ma: Hắn/Y/Ngài) thành 'Ngươi'.",
+      "suggestion": "Hắn quả nhiên đã tới!"
+    }
+  }
+}

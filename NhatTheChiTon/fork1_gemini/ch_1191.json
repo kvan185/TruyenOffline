@@ -1,0 +1,81 @@
+{
+  "id": 1191,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 18,
+  "flagged": {
+    "1": {
+      "issue": "Dùng từ 'di tể' không chuẩn xác, nguyên tác dùng '遗蜕' (di tể/di thể). Ở đây dùng 'di thể' phù hợp hơn.",
+      "suggestion": "Còn di thể của Nhân Hoàng thì sao?"
+    },
+    "3": {
+      "issue": "Thiếu vế dịch '哪本典籍' (cuốn điển tịch nào).",
+      "suggestion": "Đúng vậy, bất kể truyền thuyết hay cuốn điển tịch nào cũng chỉ nhắc đến việc Nhân Hoàng tọa hóa..."
+    },
+    "9": {
+      "issue": "Lỗi gõ phím 'sự吅件' và 'tránhó', 'trường hợp chữ Hán bị lỗi hiển thị/ký tự lạ'.",
+      "suggestion": "Xem ra có đôi bàn tay vô hình cố tình che giấu chuyện này, và không phải là xóa bỏ sự kiện một cách đơn giản thô bạo..."
+    },
+    "10": {
+      "issue": "Dịch '彼岸大人物的遗蜕' thành 'di thừa của nhân vật đại ở Bỉ Ngạn' bị lộn xộn trật tự từ và dùng sai từ 'di thừa'.",
+      "suggestion": "“Xem ra hôm nay bản tọa có thể tận mắt chứng kiến di thể của đại nhân vật Bỉ Ngạn.”"
+    },
+    "15": {
+      "issue": "Cụm 'từ từ rút ra Nhân Hoàng Kiếm' lậm cấu trúc Hán.",
+      "suggestion": "Ánh mắt sâu thẳm mang theo tia sắc bén của Cao Lãm thu lại, nhìn xuống phía dưới nơi Viên Hồng, Ngưu Ma Vương cùng các đại thần thông giả đang cố sức phá vây kiếm trận nhưng vẫn nguy trong một chốc, tay phải chậm rãi rút ra Nhân Hoàng Kiếm."
+    },
+    "20": {
+      "issue": "Từ 'khí thế hoàng tử' không hợp với bối cảnh Nhân Hoàng.",
+      "suggestion": "Thân thể này mặc áo huyền, tóc buộc tùy ý, không có bất kỳ trang sức hoàng đế nào, nhưng hắn ngồi yên lặng nơi ấy vẫn toát lên một khí thế đế vương khiến người phải khâm phục, đôi mắt mở ra, có trọng đồng, trông như tỉnh dậy, tuy nhiên bên trong lại một vùng chết lặng."
+    },
+    "24": {
+      "issue": "Lỗi chính tả 'Cửu Hầm'.",
+      "suggestion": "Ở đây, không có Cửu U, cũng không có Cửu Trùng Thiên cao ngự trên vạn giới, chúng như hòa nhập vào Nhân Đạo Thiên Đàng, không còn phân biệt nhau."
+    },
+    "26": {
+      "issue": "Cụm 'là chiến đấu dã dày' là lỗi gõ phím/chính tả.",
+      "suggestion": "Huy quang rực rỡ, bờ biển khổ đau cuối cùng là quá khứ bao nhiêu, là Nhân Hoàng rèn kiếm, là xông pha gai góc, là ngọn lửa sao, là浴血奋战 (chiến đấu đẫm máu), là trải qua khổ nạn, cuối cùng chấm dứt Yêu loạn trên đất..."
+    },
+    "31": {
+      "issue": "Tên kiếm trận bị dịch sai thành 'Trừ Tiên' thay vì '诛仙' (Tru Tiên).",
+      "suggestion": "Ánh vàng nhạt lóe lên, di thể Nhân Hoàng bước vào trong Tru Tiên Kiếm Trận."
+    },
+    "35": {
+      "issue": "Dịch nhầm '魔皇' (Ma Hoàng) thành 'Ma Hoàng' nhưng phía trước bị dịch thành 'Ma Hoàng như bị phản kháng...' (nguyên tác: 魔君像是多元宇宙的反噬打中 - Ma Quân giống như bị phản phệ của đa nguyên vũ trụ đánh trúng).",
+      "suggestion": "Nhân Hoàng! Ma Quân như bị phản phệ của đa nguyên vũ trụ đánh trúng, suýt ngẩn ngơ tại chỗ, thiếu chút nữa đã bị bốn đạo kiếm khí đỏ xanh đen trắng do Mạnh Kỳ chém ra bao phủ."
+    },
+    "41": {
+      "issue": "Dịch 'dàn kiếm giết người' nghe thô và cứng.",
+      "suggestion": "Đổi thành 'kiếm trận sát phạt'."
+    },
+    "43": {
+      "issue": "Dùng 'Ma Quân' thay vì 'Ma Hoàng' không đồng nhất với tên đã khóa, và 'cao vút' lạm dụng từ Hán Việt.",
+      "suggestion": "Sửa 'Ma Quân' thành 'Ma Hoàng', 'không trung cao vút' thành 'tầng không trung'."
+    },
+    "45": {
+      "issue": "Lặp từ 'đối với' và cấu trúc Hán Việt 'giáng lâm'.",
+      "suggestion": "Sửa thành 'Ma Hoàng đã giao thủ với Nhân Hoàng không biết bao nhiêu lần, vô cùng quen thuộc với các thủ đoạn thần thông của đối phương, vừa thấy tư thế này liền dự cảm nguy hiểm chí mạng sắp ập đến.'"
+    },
+    "51": {
+      "issue": "Cụm 'thân xác đẫm máu sát thương' sai nghĩa và lủng củng so với gốc '鲜血杀戮的躯体' (thân xác đẫm máu và sát khí).",
+      "suggestion": "Sửa thành 'thân xác đẫm máu tràn ngập sát khí'."
+    },
+    "52": {
+      "issue": "Cụm 'tỉnh dậy toàn thân' lủng củng.",
+      "suggestion": "Sửa thành 'tỉnh giấc toàn bộ chân thân'."
+    },
+    "61": {
+      "issue": "Dịch 'đóng cửa hiện tại' thành 'hiện tại' không mượt, và 'mật bế thời không' nên dịch thoáng hơn.",
+      "suggestion": "Sửa 'mở ra thời không phong kín hiện tại'."
+    },
+    "66": {
+      "issue": "Dùng từ 'di cốt' không đồng nhất với từ 'di thể' ở các câu trên.",
+      "suggestion": "Sửa 'di cốt' thành 'di thể'."
+    },
+    "68": {
+      "issue": "Lỗi gõ chữ Hán '真吅实界' lọt vào bản dịch thành 'Chân Thực Giới' (cần dịch thoát ý).",
+      "suggestion": "Sửa thành 'tựa như chống đỡ cả Chân Thật Giới'."
+    }
+  }
+}

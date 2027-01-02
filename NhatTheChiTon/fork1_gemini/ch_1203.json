@@ -1,0 +1,65 @@
+{
+  "id": 1203,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 86,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "9": {
+      "issue": "Dùng từ 'phủ Hoàng Vương' sai tên (trong bài là Tấn Vương phủ) và 'bùa pháp kích động' chưa chuẩn.",
+      "suggestion": "chém đốt hết mọi cây cối trong Tấn Vương phủ thành tro đen, khiến chúng bốc lên ngọn lửa rực rỡ, làm cho trận pháp ứng động."
+    },
+    "16": {
+      "issue": "Cụm 'cắt thanh lôi thành bốn mảnh năm vụn' nghe trúc trắc và sai thành ngữ.",
+      "suggestion": "cắt nát thanh lôi thành vô số mảnh."
+    },
+    "30": {
+      "issue": "Câu 'hỉ sự Vương gia, quan ải này một, một phá, liệt danh tiên ban' bị lặp từ và chưa mượt.",
+      "suggestion": "“Cung, cung hỉ Vương gia, hỉ sự Vương gia, quan ải này vừa phá, chính thức liệt danh tiên ban!”"
+    },
+    "35": {
+      "issue": "Từ 'an ủi gật đầu' dịch từ '欣慰颔首' chưa chuẩn trong văn cảnh tu tiên.",
+      "suggestion": "mỉm cười hài lòng gật đầu."
+    },
+    "38": {
+      "issue": "Dùng từ 'câu kết' mang sắc thái tiêu cực trong tiếng Việt, bản gốc là '勾连' (câu liên/kết nối).",
+      "suggestion": "tựa như có thể liên kết với một nơi kỳ quái nào đó"
+    },
+    "42": {
+      "issue": "Lỗi chính tả/dịch nghĩa từ '正式成员一多' và '正式成员'",
+      "suggestion": "Đổi 'chính thức viên' thành 'thành viên chính thức' ở cả hai chỗ cho tự nhiên và đúng văn phong."
+    },
+    "43": {
+      "issue": "Dùng từ 'dự bị viên'",
+      "suggestion": "Đổi 'dự bị viên' thành 'thành viên dự bị'."
+    },
+    "48": {
+      "issue": "Dùng từ 'phi chính thức viên'",
+      "suggestion": "Đổi 'phi chính thức viên' thành 'thành viên không chính thức'."
+    },
+    "49": {
+      "issue": "Dịch sai tên danh hiệu '碧霞元君' thành 'Bích Hạc Nguyên Quân'",
+      "suggestion": "Đổi 'Bích Hạc Nguyên Quân' thành 'Bích T霞 Nguyên Quân' hoặc giữ nguyên theo QT là Bích Xia (nhưng ở đây chuẩn xác Hán Việt là Bích Hà Nguyên Quân). Hãy sửa thành 'Bích Hà Nguyên Quân'."
+    },
+    "62": {
+      "issue": "Lỗi cứng nhắc, lậm cấu trúc '叶玉琦心弦一动'",
+      "suggestion": "Đổi 'Diệp Ngọc Kỳ tâm string rung động' thành 'Tim Diệp Ngọc Kỳ khẽ rung lên'."
+    },
+    "79": {
+      "issue": "Lỗi cấu trúc câu 'tỉnh tỉnh Nguyên quân'",
+      "suggestion": "Đổi 'xem có thể tỉnh tỉnh Nguyên quân được không' thành 'xem có thể điểm hóa được Nguyên Quân hay không'."
+    },
+    "80": {
+      "issue": "Dịch thừa chữ 'giọng', 'dài giọng thở than' nghe không tự nhiên trong văn phong võ hiệp.",
+      "suggestion": "Diệp Ngọc Kỳ bỗng nhiên dài tiếng thở dài:"
+    },
+    "82": {
+      "issue": "Lỗi dịch từ '祥云' (tường vân -> mây lành/mây cát tường), 'mây vải' là sai nghĩa.",
+      "suggestion": "Cô cúi đầu nghiêm trang hướng về lối ra phía Ngọc Hư Cung trên Côn Luân Sơn, rồi đạp lên mây lành, rời khỏi Bích Du Cung."
+    },
+    "84": {
+      "issue": "'tỳ phòng' là phòng đàn tì bà, nhưng Nguyễn Ngọc Thư đánh cổ cầm, dùng 'cầm phòng' chuẩn hơn.",
+      "suggestion": "Ngồi trong phòng đàn một hồi lâu, nàng bỗng gảy dây đàn, tiên âm từng hồi, tựa như suối chảy róc rách, trong trẻo không tì vết, vang tận trời cao."
+    }
+  }
+}

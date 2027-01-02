@@ -1,0 +1,53 @@
+{
+  "id": 1184,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "6": {
+      "issue": "Dịch sai tên bảo vật '定海珠' (Định Hải Châu) thành 'Định Châu Châu'.",
+      "suggestion": "Định Hải Châu"
+    },
+    "14": {
+      "issue": "Cụm 'thành thành' (thành trong thành?) và 'bát pháp bảo thành' sai nghĩa, dịch vụng từ '知晓光阴刀尚未苏醒到传说层次后' hoặc đoạn '城池内多处禁法节点破损...让护城大阵难以开启'.",
+      "suggestion": "Sửa lại đoạn 'trong thành nhiều điểm cấm pháp... khiến hộ thành đại trận khó lòng mở ra'."
+    },
+    "18": {
+      "issue": "Dùng từ 'Trừ Tiên Kiếm Trận' thay vì đúng tên Tru Tiên Kiếm Trận, và 'nắm giữ rất lớn' cứng nhắc.",
+      "suggestion": "Tru Tiên Kiếm Trận / nắm chắc phần thắng rất lớn"
+    },
+    "21": {
+      "issue": "Lỗi dịch '众生光芒迸发，恰好在奉典神使等挡于外面' thành 'mọi sinh linh phát sáng rực rỡ, vừa đúng lúc các thần sứ cúng dâng đứng ngoài'.",
+      "suggestion": "Hộ thành đại trận cuối cùng cũng miễn cưỡng mở ra, hào quang chúng sinh bùng phát, vừa vặn chặn các vị phụng điển thần sứ ở bên ngoài."
+    },
+    "26": {
+      "issue": "'Thần sứ cúng dâng' lủng củng và không chuẩn tên gọi '奉典神使' (Phụng Điển Thần Sứ).",
+      "suggestion": "Phụng Điển Thần Sứ"
+    },
+    "27": {
+      "issue": "'Hương khí bạo dạn mạnh mẽ' là lỗi dịch thô từ '霸道刚猛的气息' (khí息 bá đạo cương mãnh).",
+      "suggestion": "khí tức bá đạo cương mãnh"
+    },
+    "28": {
+      "issue": "'Thần sứ Bảo Bình khàn khàn một tiếng' do nhầm lẫn từ '冷哼' (lạnh lùng hừ một tiếng).",
+      "suggestion": "Thần sứ Bảo Bình hừ lạnh một tiếng"
+    },
+    "36": {
+      "issue": "Nhân vật Văn Thù Quảng Pháp Thiên Tôn là nam, bản dịch gọi là 'sư tỷ' hoặc 'Văn Thù Quảng Pháp sư tỷ' (hoặc trong phong thần bản gốc đổi giới tính, nhưng ở đây cần xem xét bản dịch có nhầm lẫn không. Nếu convert từ bản nam thành tỷ thì kiểm tra lại).",
+      "suggestion": "Kiểm tra lại Văn Thù Quảng Pháp sư huynh/sư tỷ theo bản gốc."
+    },
+    "37": {
+      "issue": "Cụm 'bạch thủ tiên tiên' lọt chữ Hán chưa dịch.",
+      "suggestion": "bàn tay thon thả ngọc ngà"
+    },
+    "39": {
+      "issue": "'kiếm bích' là dịch sai từ '剑柄' (chuôi kiếm).",
+      "suggestion": "chuôi kiếm"
+    },
+    "40": {
+      "issue": "Tên riêng 'Lục Vô Danh' sai với từ điển bắt buộc 'Lục Đại Tiên Sinh' (chỗ này CN viết là 陆无名 hay là bản dịch dịch nhầm? Dù CN là 陆无名, từ điển quy định 陆大先生 - nhưng ở đây nguyên tác là 陆无名 (hoặc Tô Vô Danh giả dạng), tuy nhiên theo từ điển: 陆大先生=Lục Đại Tiên Sinh, nếu nguyên tác thực tế là 陆无名 (Lục Vô Danh) thì kiểm tra lại xem có nhầm lẫn tên không. Tuy nhiên, trong danh sách từ điển khóa: 陆大先生=Lục Đại Tiên Sinh, 陆无名 không nằm trong từ điển khóa, nhưng tên nhân vật này là Tô Vô Danh đổi mặt hoặc Lục Đại Tiên Sinh. Ta soi lỗi khác: 'hiện ra trên không trung thành Nam Châu' cấu trúc hơi thuần Việt chưa hay). Sửa: 'trực tiếp xuất hiện phía trên thành Nam Châu'.",
+      "suggestion": "trực tiếp xuất hiện phía trên thành Nam Châu"
+    }
+  }
+}

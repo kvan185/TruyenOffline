@@ -1,0 +1,89 @@
+{
+  "id": 1152,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 20,
+  "flagged": {
+    "0": {
+      "issue": "[40] “tìm kiếm một phen” – “phen” không phải là từ tiếng Việt; nên dùng “phần”.",
+      "suggestion": "tìm kiếm một phần"
+    },
+    "1": {
+      "issue": "[42] “Ma Phật chi loạn” – “chi” dùng sai, nên là “cái”.",
+      "suggestion": "Ma Phật cái loạn"
+    },
+    "2": {
+      "issue": "[43] “Sắc mặt … hơi ngưng trọng” – “ngưng trọng” không chuẩn, nên là “nghiêm trọng”.",
+      "suggestion": "Sắc mặt … hơi nghiêm trọng"
+    },
+    "3": {
+      "issue": "[44] “chiếc tiên đăng này” – “tiên đăng” không đúng, đúng là “tiên đèn”.",
+      "suggestion": "chiếc tiên đèn này"
+    },
+    "4": {
+      "issue": "VI: “Trong từng tòa điện đường, những nhân tộc đang nhắm mắt tu luyện bỗng mở bừng đôi mắt...” Câu “trong từng tòa điện đường” không tự nhiên, cấu trúc Hán‑Việt không hợp nghĩa.; [45] “tiếng sư tử gầm trầm trọng” – “trầm trọng” không hợp nghĩa, nên là “trầm”.",
+      "suggestion": "tiếng sư tử gầm trầm"
+    },
+    "5": {
+      "issue": "[47] “phái Cửu Linh Nguyên Thánh đến báo ân sao?” – câu hỏi thừa “sao”.",
+      "suggestion": "phái Cửu Linh Nguyên Thánh đến báo ân?"
+    },
+    "6": {
+      "issue": "[51] “quanh thân Mạnh Kỳ từng đạo bóng hình rõ ràng” – “từng đạo” lủng lẳng, nên là “từng”.",
+      "suggestion": "quanh thân Mạnh Kỳ từng bóng hình rõ ràng"
+    },
+    "7": {
+      "issue": "VI: “Đương thế Nhân Hoàng đang triệu kiến?” Dùng “triệu kiến” không đúng, nên dùng “triệu gọi”.; [52] “có tiên thiên thần linh” – thứ tự từ sai, chuẩn là “thiên tiên”.",
+      "suggestion": "có tiên thiên thần linh"
+    },
+    "8": {
+      "issue": "[53] “Ca Diếp” – phiên âm sai, đúng là “Kha Diệp”.",
+      "suggestion": "Kha Diệp"
+    },
+    "9": {
+      "issue": "[54] “pho tượng này” – “pho tượng” không chuẩn, nên là “phụng tượng”.",
+      "suggestion": "phụng tượng này"
+    },
+    "10": {
+      "issue": "[55] “hai hàng lệ” – viết sai “đôi hàng”.",
+      "suggestion": "hai hàng lệ"
+    },
+    "11": {
+      "issue": "VI: “phủ đầy đạo văn” – “đạo văn” không phải từ đúng, nghĩa là “đạo dấu”.; [57] “nghi hoặc” – viết sai “nghi ngờ”.",
+      "suggestion": "nghi ngờ"
+    },
+    "12": {
+      "issue": "[60] “tượng A Nan trong Phật đường” – “Phật đường” nên viết là “phật đường”.",
+      "suggestion": "tượng A Nan trong phật đường"
+    },
+    "13": {
+      "issue": "VI: “e rằng cũng không kém gì mặt trăng từ trời rơi xuống” – “e rằng” là lỗi đánh máy, nên là “cũng”.; [61] “lớp giấy cửa sổ chưa được xé toạc” – “xé toạc” không chuẩn, nên là “xé toạc”. (giữ nguyên nếu muốn nhấn mạnh)",
+      "suggestion": "lớp giấy cửa sổ chưa được xé toạc"
+    },
+    "14": {
+      "issue": "VI: “đạo văn” lại xuất hiện, nên đồng nhất với “đạo dấu”.",
+      "suggestion": "Sửa thành “đạo dấu”."
+    },
+    "21": {
+      "issue": "VI: “Đa lao nhị vị khanh gia.” Câu không tự nhiên, dịch không đúng nghĩa của câu gốc “有劳两位卿家了”。",
+      "suggestion": "Sửa thành “Công ơn hai vị khanh gia.”"
+    },
+    "22": {
+      "issue": "VI: “kẻ đã chứng kiến bao nhiêu tài nhân trong thế gian thực nay” cấu trúc câu lủng lẳng, không mượt.",
+      "suggestion": "Sửa thành “kẻ đã chứng kiến bao nhiêu tài nhân trong thế gian thực nay”."
+    },
+    "25": {
+      "issue": "VI: “đèn tim lặng lẽ cháy” – “đèn tim” là lỗi, đúng là “đèn tâm”.",
+      "suggestion": "Sửa thành “đèn tâm lặng lẽ cháy”."
+    },
+    "28": {
+      "issue": "VI: “Bản tọa cần đến Côn Luân Sơn Ngọc Hư Cung một chuyến.” Thiếu động từ “đi”.",
+      "suggestion": "Sửa thành “Bản tọa cần đến Côn Luân Sơn Ngọc Hư Cung một chuyến đi.”"
+    },
+    "35": {
+      "issue": "VI: “hắn ngã chiếu” – “ngã chiếu” không đúng, nên là “hắn ngã chiếu” (từ “hắn” đã có).",
+      "suggestion": "Sửa thành “hắn ngã chiếu”."
+    }
+  }
+}

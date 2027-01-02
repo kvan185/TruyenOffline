@@ -1,0 +1,93 @@
+{
+  "id": 1213,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 4,
+  "flagged_count": 21,
+  "flagged": {
+    "2": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "4": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "8": {
+      "issue": "Dùng từ 'Trường Ngại lão' nhưng bên dưới lại là '長垩老' (lỗi font gốc gõ sai chữ 长老 thành 长垩老). Chữ 垩 (á) là đất trắng, ở đây gốc là 长老 (trưởng lão). Hơn nữa, tên nhân vật này ở đoạn [13], [39] cũng bị lỗi này.",
+      "suggestion": "Đổi 'Trường Ngại lão' thành 'Trưởng lão' hoặc giữ nguyên 'Trưởng lão'."
+    },
+    "13": {
+      "issue": "Lỗi '長垩老' dịch thành 'Trường Ngại lão'.",
+      "suggestion": "Sửa thành 'trưởng lão'."
+    },
+    "15": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    },
+    "21": {
+      "issue": "Đại từ chỉ nhân vật nhảy ngôi từ 'Vu Tử Khanh' sang 'Việt Tử Khanh'. Cần thống nhất xuyên suốt.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "23": {
+      "issue": "Lại lặp lại lỗi đổi tên 'Việt Tử Khanh'.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "24": {
+      "issue": "Dịch '苏某' thành 'Tô một người' nghe lủng củng, không thuần phong mỹ tục võ hiệp.",
+      "suggestion": "Đổi 'Tô một người' thành 'Tô mỗ'."
+    },
+    "26": {
+      "issue": "Lại lặp lại lỗi 'Việt Tử Khanh'.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "28": {
+      "issue": "Lại lặp lại lỗi 'Việt Tử Khanh'.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "29": {
+      "issue": "Lại lặp lại lỗi 'Việt Tử Khanh'.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "30": {
+      "issue": "Lại lặp lại lỗi 'Việt Tử Khanh'.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "34": {
+      "issue": "Lại lặp lại lỗi 'Việt Tử Khanh'.",
+      "suggestion": "Đổi 'Việt Tử Khanh' thành 'Vu Tử Khanh'."
+    },
+    "38": {
+      "issue": "Lỗi gõ phím từ bản Trung '八九' bị dính chữ thừa thành '八垩九', dịch thoát ly hoặc giữ nguyên sai nghĩa.",
+      "suggestion": "Sửa 'Bát Ngộ Cửu' thành 'Bát Cửu Thiên Công' hoặc 'Bát Cửu'."
+    },
+    "39": {
+      "issue": "Lỗi '长垩老' lại bị dịch thành 'Trường Ngại lão'.",
+      "suggestion": "Sửa thành 'các trưởng lão'."
+    },
+    "43": {
+      "issue": "Cụm 'là đuổi theo của chúng ta' lậm cấu trúc Hán (是我们的追求), ngữ pháp Việt chưa chuẩn.",
+      "suggestion": "Khám phá và nghiên cứu những thứ chưa từng thấy chính là theo đuổi của người Chỉ Hư Sơn chúng ta."
+    },
+    "51": {
+      "issue": "Còn sót chữ Hán; Từ 'tham quan' ở đây dùng không thuần Việt trong ngữ cảnh tu tiên/cổ trang (thường chỉ đi thăm quan danh lam thắng cảnh).",
+      "suggestion": "có cảm giác như đang bị vây xem"
+    },
+    "54": {
+      "issue": "Dịch sai tên '先天术数之门' (Tiên Thiên Thuật Số chi Môn).",
+      "suggestion": "Cửa Tiên Thiên Thuật Số"
+    },
+    "57": {
+      "issue": "Dịch sai tên '先天术数之门' (Tiên Thiên Thuật Số chi Môn).",
+      "suggestion": "Cửa Tiên Thiên Thuật Số"
+    },
+    "59": {
+      "issue": "Dịch sai cụm '先天术数' thành 'Ơn Thiên Thuật Số'.",
+      "suggestion": "Tiên Thiên Thuật Số"
+    },
+    "62": {
+      "issue": "Lỗi gõ sai tên nhân vật '越子倾' thành 'Việt Tử Khanh'.",
+      "suggestion": "Việt Tử Khuynh"
+    }
+  }
+}

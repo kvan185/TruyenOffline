@@ -1,0 +1,53 @@
+{
+  "id": 1209,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 70,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "21": {
+      "issue": "Dịch cụm '价值连城' thành 'giá trị bách thảo' là sai nghĩa. 价值连城 nghĩa là giá trị liên thành, quý giá vô cùng.",
+      "suggestion": "Đổi thành 'giá trị liên thành'."
+    },
+    "29": {
+      "issue": "Cụm 'tổng có cơ hội' lậm cấu trúc tiếng Trung (总有机会).",
+      "suggestion": "Đổi thành 'kiểu gì cũng sẽ có cơ hội'."
+    },
+    "48": {
+      "issue": "Cụm 'nghe hai hơi thở' dịch thô, tiếng Việt thường dùng 'nghe ngóng một lúc/hai nhịp'",
+      "suggestion": "Cốc cốc cốc, tiếng gõ cửa vang lên, Khôi Ly lắng tai nghe ngóng hai nhịp, bước tới, chửi rủa lẩm bẩm:"
+    },
+    "52": {
+      "issue": "Cụm 'mục định tính' (定性) dịch sai nghĩa thành 'tính định'",
+      "suggestion": "Uống một lúc, men rượu dâng lên, Lão Trương bắt đầu chỉ trỏ chuyện trong phủ, cuối cùng chép miệng: 'Đám tiểu tử bây giờ, không ai có chủ kiến, đều trông chờ vào Tinh Hỏa Thần Công để nổi danh..."
+    },
+    "60": {
+      "issue": "Lỗi dùng lẫn lộn dấu ngoặc kép thẳng và ngoặc kép cong tiếng Việt",
+      "suggestion": "Ta luôn thắc mắc, trong thủ sách có Lục Đạo, có Thần Thoại, sao lại không có Tiên Tích? Trước đây ta nghe nói Tiên Tích cũng thuộc về Lục Đạo."
+    },
+    "61": {
+      "issue": "Lỗi dùng lẫn lộn dấu ngoặc kép",
+      "suggestion": "Lão Trương hừ một tiếng: 'Sao có thể có tin tức về Tiên Tích? Lục Phiến Môn sớm đã…'"
+    },
+    "63": {
+      "issue": "Lỗi dùng lẫn lộn dấu ngoặc kép",
+      "suggestion": "“Đại ca Trương, ý huynh là nói Tiên Tích và Đại Chu chúng ta có quan hệ không tệ sao?” Khôi Ly giả vờ kinh ngạc, mấy người như Dư Cảnh Hoa bên cạnh cũng dựng tai lên lắng nghe."
+    },
+    "64": {
+      "issue": "Lỗi dùng lẫn lộn dấu ngoặc kép",
+      "suggestion": "Lão Trương ngửa cổ uống một ngụm rượu, huýt một khúc nhạc ngắn: 'Không chỉ là không tệ…'"
+    },
+    "65": {
+      "issue": "Lỗi dùng lẫn lộn dấu ngoặc kép",
+      "suggestion": "Hắn hạ thấp giọng nói: 'Ngay cả Tấn Vương điện hạ cũng là người của Tiên Tích!'"
+    },
+    "66": {
+      "issue": "Lỗi dùng lẫn lộn dấu ngoặc kép",
+      "suggestion": "“Cái gì?” Khôi Ly thực sự kinh hãi, sắc mặt biến đổi."
+    },
+    "69": {
+      "issue": "Dư thừa dấu ngoặc đơn mở (",
+      "suggestion": "Lại một thành viên cấp Thần Ma?"
+    }
+  }
+}

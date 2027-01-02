@@ -1,0 +1,69 @@
+{
+  "id": 1219,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'trảm sát' chưa phù hợp với ngữ cảnh '抹杀' (bôi xóa, xóa sổ hoàn toàn dấu vết tồn tại).",
+      "suggestion": "việc ngăn cản hay xóa sổ hắn hoàn toàn không cần thiết"
+    },
+    "10": {
+      "issue": "Lỗi gõ sai chính tả 'lão ụ' và 'Thủ Bộ Chi Tường'.",
+      "suggestion": "lão bà mặc áo đen... 'Chỉ Lộ Chi Tường'"
+    },
+    "16": {
+      "issue": "Lỗi gõ sai chính tả 'lão ụ'.",
+      "suggestion": "bên cạnh lão bà mặc áo đen Hoang Diêu"
+    },
+    "17": {
+      "issue": "Dùng từ 'lấy xảo' nghe cứng và Hán Việt thô. '魔佛烙印' đã đổi thành 'Ma Phật Ấn Ký'. Tuyệt Dao là lỗi tên riêng so với nguyên tác Tuyệt Đao.",
+      "suggestion": "Chỉ là mượn chút mưu mẹo mà thôi, lấy ‘Ma Phật Ấn Ký’ trong Tuyệt Đao làm ‘biến số’ ngoại lai"
+    },
+    "20": {
+      "issue": "Lỗi dịch cụm '代因受果玉偶' (Đại Nhân Thụ Quả Ngọc Ngẫu - tượng ngọc thay nhân gánh quả). Dịch thành 'đại nhân chịu quả ngọc ngẫu' là sai nghĩa và lủng củng.",
+      "suggestion": "nhưng do thiếu vắng ‘vật chất bỉ ngạn’, mà ngọc ngẫu thay nhân gánh quả lại không thể gánh vác những sợi dây nhân quả phức tạp, đồ sộ đến vậy"
+    },
+    "21": {
+      "issue": "Dịch nhầm tên sông '宿命之河' thành 'Sát Mệnh Chi Hà'.",
+      "suggestion": "cũng khó lòng thuận lợi vượt qua ‘Tố Mệnh Chi Hà’ ở cảnh giới Truyền Thuyết."
+    },
+    "22": {
+      "issue": "Tên nhân vật '越子倾' bị dịch lệch thành 'Việt Tử Khanh' (trong khi ở câu 10, 24, 30 dịch là Việt Tử Khuynh). Cần đồng nhất.",
+      "suggestion": "Phát hiện Hoang Diêu, Việt Tử Khuynh và những người khác đang nóng lòng muốn hỏi"
+    },
+    "23": {
+      "issue": "Lỗi dịch nhầm tên sông '宿命之河' thành 'Sát Mệnh Chi Hà'.",
+      "suggestion": "“Ta vượt qua ‘Tố Mệnh Chi Hà’, mở cửa đá bí địa"
+    },
+    "24": {
+      "issue": "Tên '越子倾' bị dịch thành 'Việt Tử Khanh'. Cần đồng nhất là Việt Tử Khuynh.",
+      "suggestion": "Mỗ Phi, Hoang Diêu, Việt Tử Khuynh và những người khác lập tức trở nên kinh ngạc"
+    },
+    "29": {
+      "issue": "Dịch sai nát tên nhân vật 越子倾 thành 'Ngươi Khinh' và 'tín hiệu chủ môn' thay vì chưởng môn lệnh.",
+      "suggestion": "Sau khi cảm ơn Mạnh Kỳ, hắn quay đầu nhìn về Việt Tử Khuynh: “Tử Khuynh, cầm lấy chưởng môn lệnh của ta, vào trung tâm trọng địa"
+    },
+    "30": {
+      "issue": "Tên '越子倾' bị dịch thành 'Việt Tử Khanh'.",
+      "suggestion": "“Vâng, sư phụ.” Việt Tử Khuynh không chút do dự đáp lời"
+    },
+    "37": {
+      "issue": "Lỗi gõ nhặt chữ 'Thị Hư Sơn' thay vì 'Chỉ Hư Sơn' (đã khóa từ điển nhưng bản dịch lọt chữ).",
+      "suggestion": "đều chứng tỏ Chỉ Hư Sơn khai phái tổ sư đã cùng người cùng vật bị giết thảm"
+    },
+    "40": {
+      "issue": "Cụm 'tích lũy và hiệu đính' chưa mượt văn phong tiên hiệp, 'đời tiền bối bản môn' lủng củng.",
+      "suggestion": "Lúc này, Mỗ Phi lên tiếng: “Ta từng nghe Tử Khanh nhắc đến, Tô Chưởng Giáo đến bản môn là muốn cầu xin Tổ Sư suy diễn các loại tương lai, đáng tiếc hiện tại bí địa đã bị hủy, những thứ ấy đều đã tro bay khói tan. Nhưng nếu Tô Chưởng Giáo không chê, các khả năng tương lai do các đời bản môn tích lũy và hiệu đính, ta đều nguyện dâng đủ.”"
+    },
+    "46": {
+      "issue": "Cụm 'Còn về phần về Tử Khanh' bị lặp từ và lủng củng.",
+      "suggestion": "Còn về phần Tử Khanh, rõ ràng là tự cho rằng mình có khả năng vượt qua mọi khảo nghiệm, nên mới giấu giếm chuyện này, hết sức xúi giục bản thân."
+    },
+    "50": {
+      "issue": "Dịch '血脉' (huyết dịch/máu) thành 'huyết mạch' không chính xác trong bối cảnh thần thoại.",
+      "suggestion": "Thanh Đế từng nhận được cốt lõi Hạo Thiên Kính, tu bổ thành vật tuyệt thế, mà Phù Tang cổ thụ lại được nuôi lớn bằng máu của Đông Hoàng Thái Nhất và Hạo Thiên Thượng Đế. Ngài chọn nơi này chứng đạo, liệu có thâm ý sâu xa nào khác không?"
+    }
+  }
+}

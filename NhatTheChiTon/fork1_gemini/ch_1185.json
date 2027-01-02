@@ -1,0 +1,49 @@
+{
+  "id": 1185,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "12": {
+      "issue": "Dùng 'Trừ Tiên Kiếm Trận' thay vì '诛仙剑阵'",
+      "suggestion": "Tr诛仙剑阵 trong nguyên tác là Tru Tiên Kiếm Trận, không phải Trừ Tiên."
+    },
+    "13": {
+      "issue": "Dịch nhầm '枪挑星河，轮燃三昧，绫荡长空' thành các từ ngữ khó hiểu như 'thúng chọc dải ngân hà, bánh cháy tam ma, dải lụa lướt dài bầu trời' và 'lâm lộn'.",
+      "suggestion": "Sửa lại: thương chọc ngân hà, bánh xe cháy tam muội, dải lụa tung bay đầy trời; bằng sức mạnh của một người sống sờ sờ áp chế Ngưu Ma Vương, Bằng Ma Vương, Giao Ma Vương cùng các đại thánh thượng cổ khác... vô cùng chật vật."
+    },
+    "16": {
+      "issue": "Dùng 'Trừ Tiên Kiếm Trận' sai tên kiếm trận kinh điển.",
+      "suggestion": "Sửa lại thành 'Tru Tiên Kiếm Trận'."
+    },
+    "20": {
+      "issue": "Dùng 'Trừ Tiên Kiếm Trận'.",
+      "suggestion": "Sửa lại thành 'Tru Tiên Kiếm Trận'."
+    },
+    "21": {
+      "issue": "Dùng 'Trừ Tiên Kiếm Trận'.",
+      "suggestion": "Sửa lại thành 'Tru Tiên Kiếm Trận'."
+    },
+    "43": {
+      "issue": "Lỗi chính tả 'lâm lộn' và dịch sai 'bảo命神通' (thần thông bảo mạng) thành 'pháp bảo sinh'",
+      "suggestion": "khá chật vật; nếu không có đặc tính truyền thuyết “hình chiếu bất tử, bản thể không diệt” cùng thần thông bảo mạng của bản thân"
+    },
+    "45": {
+      "issue": "Thành ngữ '压箱底手段' dịch thô 'giấu trong đáy hòm'",
+      "suggestion": "phải tung ra át chủ bài rồi!"
+    },
+    "51": {
+      "issue": "Cụm 'nghiêng người nhẹ' lậm cấu trúc",
+      "suggestion": "chỉ kịp hơi nghiêng người, né được cổ"
+    },
+    "53": {
+      "issue": "Dùng 'Hạo Thiên' cụt lủn do thiếu chữ Khuyển",
+      "suggestion": "Đóng cửa, thả Hạo Thiên Khuyển!"
+    },
+    "57": {
+      "issue": "Từ '把握著' bị lẫn chữ Hán giản thể '著'",
+      "suggestion": "Nắm giữ cục diện chiến trường, Mạnh Kỳ không hề vui mừng vì vị Phật tổ tương lai bị chó cắn"
+    }
+  }
+}

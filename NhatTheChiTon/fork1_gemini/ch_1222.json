@@ -1,0 +1,53 @@
+{
+  "id": 1222,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "8": {
+      "issue": "Cụm 'tu tâm trí phúc' dịch sai nghĩa từ '推心置腹' (tư tâm trí phúc - thành khẩn, hết lòng với người)",
+      "suggestion": "đem lòng thành đối đãi / lấy dạ chân tình"
+    },
+    "11": {
+      "issue": "Lỗi gõ phím '垩' trong từ 'tiên đại vĩ đại' (天垩大的好事 -> thiên đại đích hảo sự)",
+      "suggestion": "to tát lớn lao"
+    },
+    "19": {
+      "issue": "Lỗi dịch tên, chính tả: 'Đầu Đèn Cổ Phật' (đúng ra là Nhiên Đăng Cổ Phật - 燃灯古佛); 'Xích Tinh Ác Tử' (đúng ra là Xích Tinh Tử - 赤精子)",
+      "suggestion": "Nhiên Đăng Cổ Phật / Xích Tinh Tử"
+    },
+    "21": {
+      "issue": "Lỗi lặp từ hoặc sai chính tả 'Thêu Thêu Sơn Hà Đồ'",
+      "suggestion": "Thêu Tú Sơn Hà Đồ"
+    },
+    "32": {
+      "issue": "Lỗi gõ phím chữ '垩' trong 'trong c垩hng' (trung ương)",
+      "suggestion": "trung ương"
+    },
+    "36": {
+      "issue": "Lỗi dịch từ '砰然心动' (bính nhiên tâm động - tim đập thình thịch / động tâm)",
+      "suggestion": "xao xuyến động tâm / tim đập thình thịch"
+    },
+    "39": {
+      "issue": "Lỗi trật tự từ 'Dài sông thời gian'",
+      "suggestion": "Dòng sông thời gian"
+    },
+    "43": {
+      "issue": "Từ 'tú lệ' (俊秀) thường dùng cho nữ giới, miêu tả nam giới hoặc đạo nhân nên dùng 'tuấn tú' hoặc 'tuấn nhã'.",
+      "suggestion": "Đây là một vị đạo nhân trẻ tuổi tuấn tú xuất trần, hắn xõa tóc buông lơi, khoác trên mình một bộ quái bào màu xanh."
+    },
+    "44": {
+      "issue": "Cụm 'ánh mắt dư quang' lậm cấu trúc Hán (余光).",
+      "suggestion": "Bước chân vừa đặt xuống, vị đạo nhân tuấn tú này đã đến phía trên thung lũng được tạo thành bởi rễ cây và cành nhánh, đang chuẩn bị đi qua, thì khóe mắt chợt bắt gặp những chữ lớn bằng lưu ly vàng trên vách đá:"
+    },
+    "47": {
+      "issue": "Cụm 'về phía đến' lậm cấu trúc Hán (来处).",
+      "suggestion": "Đột nhiên, hắn quay đầu nhìn về nơi mình tới, như xuyên thấu hư ảo, nhìn thấy dòng nhánh, đôi mắt từ từ khép lại, rất lâu sau mới thấp giọng nói:"
+    },
+    "51": {
+      "issue": "Từ 'phù trác' là gượng ép, trong tiếng Việt thường dùng 'bùa chú' hoặc 'phù triện'.",
+      "suggestion": "Con người cỏ được đặt trên đài, trên đầu một ngọn đèn, dưới chân một ngọn đèn, tràn đầy cảm giác quỷ bí đáng sợ, trên người dán những tấm bùa chú kỳ dị, viết vô số văn tự, trong đó nổi bật nhất là hai chữ thần văn thượng cổ:"
+    }
+  }
+}

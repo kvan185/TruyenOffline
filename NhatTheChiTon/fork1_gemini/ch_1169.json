@@ -1,0 +1,125 @@
+{
+  "id": 1169,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "1": {
+      "issue": "VI: “men theo” should be “mèn theo”; “tràn trề” typo, should be “tràn đầy”.",
+      "suggestion": "Đêm đã khuya, Vu Bán Sơn và Tề Thâm Tú bước chân lên Côn Luân Sơn, mèn theo con đường quen thuộc từ trước mà đi lên, dọc đường linh khí tràn đầy, kỳ hoa dị thảo mọc đầy."
+    },
+    "2": {
+      "issue": "VI: “cùng” used incorrectly for “cùng” (end); should be “cùng”. Also “đạo quán” should be “đạo quan”.",
+      "suggestion": "Không biết tự lúc nào đã đi được một canh giờ, phía trước vẫn là đường núi quanh co, chẳng thấy đâu là cùng, cũng chẳng thấy đâu là đạo quan, đối lập rõ rệt với lần trước rời núi nhanh chóng."
+    },
+    "9": {
+      "issue": "VI: “không kìm được thở dài một tiếng” missing “tiếng”.",
+      "suggestion": "Vu Bán Sơn không kìm được tiếng thở dài một tiếng."
+    },
+    "10": {
+      "issue": "VI: “dài giọng than thở” unnatural; should be “thở dài”.",
+      "suggestion": "Tề Thâm Tú sững sờ nhìn Côn Luân Sơn, thở dài: “Tiên duyên quả thật có thể gặp mà không thể cầu.”"
+    },
+    "12": {
+      "issue": "VI: “cốt cách hoàng tuyền” likely typo; should be “cốt hài hoàng tuyền”.",
+      "suggestion": "Trước thân, công đức chi khí từ Vạn Giới Thông Thức Phù lượn lờ, hình ảnh đồng tiền đồng hư ảo bay lượn, cốt hài hoàng tuyền đứng sừng sững giữa đó, tiếng nước róc rách không ngớt."
+    },
+    "19": {
+      "issue": "VI: “lỗ xứ tay trái” incorrect phrase; should be “kẽ tay trái”.",
+      "suggestion": "Vì vậy sau khi giao du ngắn ngủi, Cố Tiểu Tang lẩn vào kẽ tay trái của Mạnh Kỳ, nhờ hắn che giấu, chờ cơ hội Truyền Thuyết..."
+    },
+    "35": {
+      "issue": "VI: “爱意” should be “ái ý” (Vietnamese transliteration).",
+      "suggestion": "… luôn không tiếc lời biểu đạt “ái ý”, biểu đạt “tình cảm”,..."
+    },
+    "37": {
+      "issue": "VI: “长长哦了一声” missing quotation marks around “哦”.",
+      "suggestion": "“Ồ.” Cố Tiểu Tang kéo dài tiếng ‘ồ’,..."
+    },
+    "41": {
+      "issue": "“今生果的隐秘作用” literal translation “bí mật tác dụng của Kim Sinh Quả” is inaccurate; “今生果” is a proper noun (fruit of this life) and should be kept as “Kim Sinh Quả” without adding “bí mật”. Also “tác dụng” already implies function, “bí mật” is redundant.",
+      "suggestion": "Nàng từ đâu mà biết được tác dụng ẩn của Kim Sinh Quả?"
+    },
+    "42": {
+      "issue": "“扶桑古树界域” rendered as “cổ thụ Phù Tang giới vực” – “Phù Tang” is a transliteration of “扶桑”, not a meaning. Should keep “Phù Tang” as a proper name, not translate “古树” separately.",
+      "suggestion": "Vì sao nàng có thể tiến vào giới vực Cổ Thụ Phù Tang, đăng lâm đỉnh cao?"
+    },
+    "43": {
+      "issue": "Câu “bố cục tựa như tiên tri” dịch không chuẩn; “布局之能” nghĩa là “khả năng bố trí, sắp đặt”. “Tiên tri” không phù hợp.",
+      "suggestion": "Vì sao nàng có thể thường xuyên thể hiện năng lực bố trí như dự đoán, ngay cả Kim Hoàng – vị đại nhân vật Bỉ Ngạn chưa bị phong ấn – cũng vấp ngã?"
+    },
+    "45": {
+      "issue": "“妖异血桃” dịch thành “quả huyết đào yêu dị” không chính xác; “妖异” nghĩa là “kỳ dị, quái dị”. “血桃” là “huyết đào”. Cụm “妖异血桃” nên dịch là “quả đào huyết kỳ dị”.",
+      "suggestion": "Mạnh Kỳ thậm chí còn nghi ngờ việc nàng chọn ẩn thân ở huyệt đạo tay trái không phải ngẫu nhiên, mà là vì quả đào huyết kỳ dị từ Bàn Đào Viên cũng đang ở tay trái của chính hắn!"
+    },
+    "46": {
+      "issue": "Câu “rốt cuộc có bí mật gì, thì tạm thời chưa thể biết được” không mượt; “tạm thời chưa thể biết được” nên là “tạm thời chưa được biết”.",
+      "suggestion": "Nhưng rốt cuộc có bí mật gì, thì tạm thời chưa được biết."
+    },
+    "48": {
+      "issue": "“岂止非凡？” dịch thành “há chỉ là phi phàm?” sai nghĩa; “岂止非凡” nghĩa là “không chỉ phi thường”.",
+      "suggestion": "Kinh nghiệm và kiến thức của đại nhân vật Bỉ Ngạn không chỉ phi thường?"
+    },
+    "49": {
+      "issue": "“夫君” dịch là “phu quân” nhưng trong ngữ cảnh là “chồng”. Câu “Phu quân quả thật là kiên trì, khó mà từ bỏ” không tự nhiên; nên dùng “chồng”.",
+      "suggestion": "Cố Tiểu Tang khẽ cười: “Chồng thật là kiên trì, khó mà từ bỏ, thiếp còn định đợi sau này tìm được cách rồi mới cùng chồng chia sẻ quả đó.”"
+    },
+    "50": {
+      "issue": "Câu dịch quá dài, “huyết dịch” không đúng; “血浇灌” là “tưới bằng máu”. “内景诸天” dịch là “Nội Cảnh Chư Thiên” đúng, nhưng “tàn phá của Hạo Thiên Thượng Đế hoặc Đông Hoàng Thái Nhất” không phản ánh “残破的‘内景诸天’”.",
+      "suggestion": "Nàng dừng một nhịp rồi nói: “Cổ thụ Phù Tang được tưới bằng máu của Hạo Thiên Thượng Đế và Đông Hoàng Thái Nhất, dùng sự hủy diệt của kỷ nguyên trước làm dưỡng chất; quả kết ra dĩ nhiên phi thường, nhưng ngay cả vị kia cũng khó biết rõ tác dụng cụ thể, chỉ nghi ngờ bên trong có thể chứa ‘Nội Cảnh Chư Thiên’ tàn dư của Hạo Thiên Thượng Đế hoặc Đông Hoàng Thái Nhất.”"
+    },
+    "52": {
+      "issue": "Câu “đến giai đoạn Bỉ Ngạn, Chân Thực Giới nội cảnh thành hình” dịch không mạch lạc; “内景真实界成形” nên là “Nội Cảnh Chân Thực Giới đã thành hình”.",
+      "suggestion": "“Nội Cảnh Chư Thiên?” Mạnh Kỳ gật đầu trầm ngâm, đến giai đoạn Bỉ Ngạn, Nội Cảnh Chân Thực Giới đã thành hình, liệu có thăng hoa thành một “Chư Thiên Vạn Giới” khác không?"
+    },
+    "54": {
+      "issue": "“Đêm khuya tĩnh lặng” không khớp với “夜色宁静”; nên là “Đêm yên tĩnh”. “cầm quả trên tay” nên là “cầm quả trong tay”.",
+      "suggestion": "Đêm yên tĩnh, Mạnh Kỳ cầm quả trong tay, chăm chú quan sát, Cố Tiểu Tang thì khẽ ngân nga một khúc, tựa như đồng dao, hoạt bát nhẹ nhàng, rõ ràng là do đã qua mặt Kim Hoàng, phục sinh thành công nên tâm tình vui vẻ."
+    },
+    "55": {
+      "issue": "“Nghe một lúc” không tự nhiên; nên là “Nghe một lúc rồi”.",
+      "suggestion": "Nghe một lúc rồi, Mạnh Kỳ cười nói: “Sao giống như một cô nương nhỏ, còn ngân nga đồng dao.”"
+    },
+    "57": {
+      "issue": "Câu “Mạnh Kỳ niệm đầu thông minh, ký ức quá khứ có chạm là sinh.” không có nghĩa; “念头通明” nghĩa là “tư tưởng trong suốt, sáng suốt”.",
+      "suggestion": "“Mẫu thân ngươi? Lần đầu tiên bị A Nan Phá Giới Đao ảnh hưởng, ngươi dường như cũng đã nhìn thấy mẫu thân?” Mạnh Kỳ suy nghĩ sáng suốt, ký ức quá khứ chợt hiện ra."
+    },
+    "58": {
+      "issue": "“Ừ.” dịch không tự nhiên; “恩” thường dịch là “Ừ, vâng”.",
+      "suggestion": "“Ừ, vâng.” Cố Tiểu Tang đáp khẽ, rồi cười khúc khích nói: “Chồng ơi, còn nhớ thỏa thuận trước đây của chúng ta không?”"
+    },
+    "59": {
+      "issue": "Câu “cơ thể Mạnh Kỳ rùng mình, lòng dạ dao động, không nhịn được nuốt nước bọt” không mượt; “rùng mình” nên là “rùng rợn”. “độ dạ” không cần. “nuốt nước bọt” nên là “nuốt một giọt nước bọt”.",
+      "suggestion": "“Nếu phục sinh, đêm đêm tận hưởng hoan lạc…” Nàng kéo dài âm cuối, giọng điệu kiều mị, đoạt hồn, khiến Mạnh Kỳ rùng rợn, tim đập nhanh, không nhịn được nuốt một giọt nước bọt, rồi liền thấy năm ngón tay trái của mình khẽ động, từ từ đi xuống."
+    },
+    "60": {
+      "issue": "“Hắn giật giật khóe mắt” không đúng; “眼角抽动” là “mắt chớp”.",
+      "suggestion": "“Dừng lại!” Mắt hắn chớp lại, nói."
+    },
+    "61": {
+      "issue": "Câu “Đây là kiểu gì mà đêm đêm hoan lạc? Với tay trái của mình sao!” dịch không tự nhiên; nên là “Cái gì mà gọi là đêm đêm hoan lạc? Liệu là với tay trái của mình sao?”.",
+      "suggestion": "Cái gì mà gọi là đêm đêm hoan lạc? Liệu là với tay trái của mình sao!"
+    },
+    "62": {
+      "issue": "“tỏ vẻ ‘oan ức’” dịch không phù hợp; “委屈” nghĩa là “cảm thấy bất công, buồn bã”.",
+      "suggestion": "Cố Tiểu Tang bày tỏ “bất công”: “Thiếp không dám ra ngoài, chỉ có cách này để an ủi phu quân...”"
+    },
+    "63": {
+      "issue": "“dùng tay phải lau nhẹ lên trán” không đúng với “右手抹了抹额头”; “抹” là “chà nhẹ”.",
+      "suggestion": "Mạnh Kỳ dùng tay phải chà nhẹ lên trán, rồi nghiêm màu nhìn Xương Tủy Hoàng Tuyền:"
+    },
+    "64": {
+      "issue": "“Có vài chuyện, giờ có thể làm rồi.” câu không mượt; nên là “Có một số việc, giờ có thể thực hiện”.",
+      "suggestion": "“Có một số việc, giờ có thể thực hiện.”"
+    },
+    "65": {
+      "issue": "Câu dịch dài, “bản thân hắn qua đó không đến được Truyền Thuyết” không rõ nghĩa; “自己过去不到传说” nghĩa là “trước đây hắn chưa từng đạt tới truyền thuyết”.",
+      "suggestion": "La Thắng Y, khi được tái sinh, đã bị Địa Phủ giam giữ, trước đây hắn chưa từng đạt tới truyền thuyết, khó can thiệp; giờ có thể mượn Xương Tủy Hoàng Tuyền để đo lường Địa Phủ một lần!"
+    },
+    "66": {
+      "issue": "“Phùng Đô Đại Đế tổng không thể nào luôn luôn tỉnh thức được chứ!” câu không tự nhiên; nên là “Phùng Đô Đại Đế không thể luôn luôn tỉnh thức được”.",
+      "suggestion": "Phùng Đô Đại Đế không thể luôn luôn tỉnh thức được."
+    }
+  }
+}

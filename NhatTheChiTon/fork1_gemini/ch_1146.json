@@ -1,0 +1,77 @@
+{
+  "id": 1146,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'kiếm dài' cho trường hợp này chưa chuẩn, bản gốc là trường đao.",
+      "suggestion": "một thanh đao dài màu tím trong suốt"
+    },
+    "14": {
+      "issue": "Cụm 'ánh hào quang khiến ta tim rung lên' lủng củng và dịch thoát ý sai tên nhân vật (Huy Quang).",
+      "suggestion": "khiến Huy Quang thấy tim đập loạn nhịp"
+    },
+    "23": {
+      "issue": "Cụm 'chưa chắc chắn ngăn được' chưa mượt.",
+      "suggestion": "cũng chưa chắc đã chặn nổi"
+    },
+    "28": {
+      "issue": "Lỗi dịch nhầm tên nhân vật 'Thanh Cừu' (Thanh Khâu).",
+      "suggestion": "Thanh Khâu"
+    },
+    "32": {
+      "issue": "Dùng chữ Hán Việt 'Kim Tàn Thoát Khôi' sai chính tả thành ngữ 'Kim thiền thoát xác' (金蝉脱壳).",
+      "suggestion": "Kim thiền thoát xác?"
+    },
+    "33": {
+      "issue": "Cấu trúc 'trong não' nghe rất lậm convert/cứng nhắc.",
+      "suggestion": "trong đầu"
+    },
+    "34": {
+      "issue": "Dùng sai 'Kim Tàn Tử' thay vì tên chuẩn (Kim Thiền Tử) và lỗi 'Kim Tàn Thoát Khôi'.",
+      "suggestion": "Nếu Kim Thiền Tử có thể là sản phẩm của Phật Tổ làm phép trừ để cầu không, vậy phàm thai của hắn vì sao lại kim thiền thoát xác?"
+    },
+    "35": {
+      "issue": "Lỗi 'Kim Tàn Thoát Khôi'.",
+      "suggestion": "làm phép trừ cầu không, kim thiền thoát xác, trốn khỏi Đại Đạo?"
+    },
+    "36": {
+      "issue": "Dùng sai 'Kim Tàn Tử'.",
+      "suggestion": "Nhưng vì sao Kim Thiền Tử lại tự xưng là đệ nhị đồ đệ của Phật Tổ?"
+    },
+    "38": {
+      "issue": "Dùng từ 'xác Tàn' không chuẩn và cụm 'Kim Tàn Thoát Khôi'.",
+      "suggestion": "đi đến bên chiếc ve lột, trong mắt hiện lên tuệ quang, cẩn thận quan sát vết nứt... nhìn là biết không phải mới kim thiền thoát xác"
+    },
+    "39": {
+      "issue": "Lỗi tương tự về 'Kim Tàn Thoát Khôi' và 'xác Tàn'.",
+      "suggestion": "Phàm thai của Đường Tăng trôi dạt đến đây rồi lập tức kim thiền thoát xác? Mạnh Kỳ như có như không suy nghĩ, tay phải vươn ra, kết ấn Vô Úy Ấn, phóng ra Lưu Ly Kim Quang, bọc lấy lớp vỏ ve, không ngừng thu nhỏ, hóa thành một hạt bằng ngón cái, rồi thu vào, định mang về để Bản Tôn dùng “Chư Quả Chi Nhân” quan sát, xem sợi dây nhân quả của lớp vỏ ve nối về phương nào."
+    },
+    "41": {
+      "issue": "Dùng từ 'vạn chữ vạn' lặp và chưa thuần Việt cho '万字符'.",
+      "suggestion": "Hang động tràn ngập ánh sáng lưu ly do các chữ Vạn màu vàng nhạt tạo thành..."
+    },
+    "44": {
+      "issue": "Dịch Hán Việt 'Kim Thiền Thoát Khôi' không thoát nghĩa (khoác xác ve).",
+      "suggestion": "Chẳng lẽ là thứ được sinh ra sau khi kim thiền thoát xác?"
+    },
+    "45": {
+      "issue": "Cụm 'tay chắp thần chưởng' không mượt và hơi cứng.",
+      "suggestion": "Mang theo nghi hoặc ấy, Mạnh Kỳ hiện ra Như Lai Kim Thân chưa hoàn chỉnh, hóa thành một vị Phật, tay kết thần chưởng, cẩn thận độn vào trong..."
+    },
+    "46": {
+      "issue": "Dịch sai '有泪佛陀' (Phật Đà rơi lệ / Phật Đà đẫm lệ) thành 'có lệ'.",
+      "suggestion": "Ngoài ra, từng tôn Phật Đà đẫm lệ đều ở nơi này!"
+    },
+    "51": {
+      "issue": "Lỗi ngữ pháp 'theo đó tro bay' do lạm dụng từ gốc Hán.",
+      "suggestion": "Từng tôn Phật Đà Kim Thân theo đó hóa thành tro bụi, tất cả đều chỉ còn lớp vỏ, giống như bị ai đó hấp thụ, nuốt chửng tinh hoa Pháp Thân!"
+    },
+    "58": {
+      "issue": "Dịch sai '金箍棒' (Kim Cô Bổng) thành 'Kim Cốt Bang'.",
+      "suggestion": "...giữa chấn động dường như có cộng hưởng với Kim Cô Bổng, một hít một thở, một lay động."
+    }
+  }
+}

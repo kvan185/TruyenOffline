@@ -1,0 +1,33 @@
+{
+  "id": 1140,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi gõ phì từ convert Trung-Việt: \"hạ ư ấn ký\"",
+      "suggestion": "hắn ngã ấn ký"
+    },
+    "3": {
+      "issue": "Lỗi gõ phì từ convert Trung-Việt: \"hạ ư\", \"Biến Hình Kim Cang\" (Transformer nên giữ là Biến Hình Kim Cương hoặc để nguyên)",
+      "suggestion": "hắn ngã"
+    },
+    "9": {
+      "issue": "Dùng từ hiện đại \"Chủ sư\" không hợp văn phong tiên hiệp, \"người phát thanh\" thay bằng streamer/chủ phòng, \"lại thích hợp làm người phát thanh. Chỉ việc biểu diễn lời nói\" chưa mượt",
+      "suggestion": "Chưởng giáo lão gia / kẻ phát sóng"
+    },
+    "14": {
+      "issue": "Dùng từ \"stream\" lọt tiếng Anh không hợp bối cảnh cổ trang/tiên hiệp",
+      "suggestion": "phát sóng trực tiếp"
+    },
+    "19": {
+      "issue": "Lỗi dịch tên tộc: \"chủ tướng họ Hồ của Thanh Cửu\" sai hoàn toàn",
+      "suggestion": "thiếu chủ Thanh丘 hồ tộc (hoặc thiếu chủ Thanh Khâu hồ tộc)"
+    },
+    "25": {
+      "issue": "Dùng từ hiện đại \"trực tiếp\" cho livestream/phát sóng",
+      "suggestion": "phát sóng trực tiếp"
+    }
+  }
+}

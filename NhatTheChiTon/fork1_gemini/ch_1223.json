@@ -1,0 +1,41 @@
+{
+  "id": 1223,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 45,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "4": {
+      "issue": "Dùng từ 'đời đại' và 'một phách ma khu' (bản gốc 一具魔躯 nghĩa là một cỗ ma khu/thân xác ma)",
+      "suggestion": "Đổi 'đời đại' thành 'đời', 'một phách ma khu' thành 'một cỗ ma khu'"
+    },
+    "7": {
+      "issue": "Dùng từ 'cưỡi thú' chưa tự nhiên trong văn phong võ hiệp",
+      "suggestion": "Đổi 'cưỡi thú' thành 'tọa kỵ'"
+    },
+    "18": {
+      "issue": "Dịch '水意化雨' là 'nước biến thành mưa' chưa hay, '蛟魔王显身为昂藏大汉，提起蹈海叉' dịch 'Vương Ma Rồng' (thay vì Giao Ma Vương) và 'nâng cọc Đào Hải'",
+      "suggestion": "Đổi 'Vương Ma Rồng' thành 'Giao Ma Vương', 'nâng cọc Đào Hải' thành 'xách Đào Hải Xa'"
+    },
+    "23": {
+      "issue": "Dịch '手下败将' thành 'Kẻ thua kẻ dưới' lủng củng và cụm 'chân dưới gió hỏa thành bánh' sai nghĩa (风火成轮: phong hỏa thành luân)",
+      "suggestion": "Đổi thành '“Kẻ bại trận dưới tay!”... chân giẫm phong hỏa luân'"
+    },
+    "27": {
+      "issue": "Dịch '太离' (Thái Ly) nhầm thành 'Thái Tri', '五根尾羽' là năm chiếc lông đuôi nhưng dịch thành 'năm chiếc đuôi lông di'",
+      "suggestion": "Đổi 'Thái Ly' thành tên đúng trong ngữ cảnh (hoặc giữ nguyên phiên âm Thái Ly nếu là tên nhân vật), 'năm chiếc đuôi lông di' thành 'năm chiếc lông đuôi'"
+    },
+    "37": {
+      "issue": "Dịch '耀世双星' thành 'Yêu Thế Song Tinh' sai nghĩa (耀世 là chiếu rạng thế gian, ở câu [35] dịch là 'sao đôi sáng rạng rỡ')",
+      "suggestion": "Đổi 'Yêu Thế Song Tinh' thành 'Diệu Thế Song Tinh' hoặc 'Dao Thế Song Tinh'"
+    },
+    "38": {
+      "issue": "Dùng cụm 'ngư tử võ phá' (lỗi gõ phím từ ngư tử võ phá -> ngư tử võng phá / cá chết lưới rách)",
+      "suggestion": "Đổi 'ngư tử võ phá' thành 'cá chết lưới rách'"
+    },
+    "40": {
+      "issue": "Cụm 'đoạn cuối' nghe hơi văn phong hiện đại/bình dân, chưa đủ độ kiếm hiệp thâm trầm.",
+      "suggestion": "đoạn đường cuối cùng"
+    }
+  }
+}

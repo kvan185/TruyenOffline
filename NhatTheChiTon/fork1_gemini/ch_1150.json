@@ -1,0 +1,57 @@
+{
+  "id": 1150,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 75,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "41": {
+      "issue": "“多赖” được dịch là “đa tạ” không chuẩn; nghĩa là “nhiều nhờ”.",
+      "suggestion": "Dịch là “nhiều nhờ” hoặc “có phần nhờ”."
+    },
+    "43": {
+      "issue": "“血食” dịch thành “huyết thực” không đúng ngữ cảnh; “仇敌” dịch thành “cừu địch” sai nghĩa.",
+      "suggestion": "Dùng “huyết ăn” cho “血食” và “kẻ thù” cho “仇敌”."
+    },
+    "44": {
+      "issue": "“阿难投影” dịch thành “Ả Nan Ảnh” sai; thuật ngữ chuẩn là “Án Nạn” hoặc “Annan”.",
+      "suggestion": "Thay bằng “Án Nạn” hoặc “Annan”."
+    },
+    "46": {
+      "issue": "Nhiều lỗi dịch: “金箍棒” thành “Kim Cô Bàng”; “妖气” thành “yêu khí” (đúng nhưng cần thống nhất); “菩提妙树镇垩压着的五指山” dịch thành “Bồ Đề Diệu Thụ trấn áp” không rõ nghĩa; “收起黄泉骸骨” dịch thành “thu Hồn Quan Xương cốt” không đúng; cấu trúc câu rối rắm.",
+      "suggestion": "Sửa thành: “cây gậy kim cương”, “yêu khí”, “ngọn núi Ngũ Chỉ Sơn bị Bồ Đề Diệu Thụ trấn áp”, “thu thập hài thiêng của Hoàng Ngục”."
+    },
+    "50": {
+      "issue": "Câu dịch rối và nhiều lỗi: “ngắn thì ba năm năm năm” lặp từ; “Yêu Hoàng và Yêu Thánh Thương” chưa rõ; “đâm xuyên qua một hai khe hở hư không” không tự nhiên; “bay qua Linh Vân Độ đã bị dư ba phá hủy” nghĩa lộn xộn; “Ngọc Hư Cung ở Chân Thực Giới” cần thống nhất cách dịch.",
+      "suggestion": "Sửa lại câu cho mạch lạc, ví dụ: “...đi qua một hoặc hai khe hở hư không, nhanh chóng trở về chân núi, bay qua Đường Vân Độ đã bị phá hủy, rời khỏi Linh Sơn, trở về Ngọc Hư Cung trong Chân Thực Giới.”"
+    },
+    "51": {
+      "issue": "“阿难投影” lại dịch thành “Ả Nan Ảnh” sai.",
+      "suggestion": "Dùng “Án Nạn” hoặc “Annan”."
+    },
+    "58": {
+      "issue": "“气息” dịch thành “hơi thở” nhưng trong ngữ cảnh nên là “năng lượng”.",
+      "suggestion": "Dùng “năng lượng” hoặc “khí lực”."
+    },
+    "67": {
+      "issue": "“气息不展却让人心悸” dịch thành “khí tức không triển khai nhưng khiến người ta kinh tâm” không tự nhiên.",
+      "suggestion": "Dịch là “dù không bộc lộ khí lực nhưng vẫn làm người cảm thấy tim đập mạnh”."
+    },
+    "68": {
+      "issue": "“卷帘” dịch thành “Khuải Liêm” sai; nghĩa đúng là “cuốn rèm”.",
+      "suggestion": "Dịch là “Thần Sứ Cuốn Rèm của La Giáo”."
+    },
+    "69": {
+      "issue": "“垩波” dịch thành “gợn sóng” không chính xác; “倒卷” dịch thành “đảo cuốn” không tự nhiên.",
+      "suggestion": "Dùng “sóng” cho “波” và “đảo ngược” cho “倒卷”."
+    },
+    "70": {
+      "issue": "“百念千回” dịch thành “trăm mối ngàn tơ” sai nghĩa.",
+      "suggestion": "Dịch là “hàng trăm suy nghĩ, ngàn lần dao động”."
+    },
+    "73": {
+      "issue": "“垩江湖茶楼” dịch thành “Giang Hồ Trà Lâu” chưa rõ; nên giữ “Giang Hồ” và “Trà Lâu”.",
+      "suggestion": "Dịch là “trà lâu Giang Hồ”."
+    }
+  }
+}

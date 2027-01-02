@@ -1,0 +1,53 @@
+{
+  "id": 1220,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 44,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "2": {
+      "issue": "Sai cấu trúc cụm từ 'thân ảnh nhất đản' (nhất đản = một thoáng, một cái chớp mắt)",
+      "suggestion": "Thân ảnh lóe lên"
+    },
+    "3": {
+      "issue": "Dịch sai từ 'chưa kịp dừng bước' cho chữ '未曾停留'",
+      "suggestion": "Không hề dừng lại"
+    },
+    "7": {
+      "issue": "Câu dịch bị cụt ý ở cuối câu '骈起'",
+      "suggestion": "Hắn giơ tay phải lên, kết ấn ngón tay"
+    },
+    "8": {
+      "issue": "Lỗi dùng từ 'lũ thú dữ' và 'không cho lưu ngôn chi sự'",
+      "suggestion": "thú dữ, không hề có ý định che giấu hay lưu lại lời nhắn"
+    },
+    "11": {
+      "issue": "Lỗi chính tả chữ 'tố mệnh'",
+      "suggestion": "túc mệnh"
+    },
+    "18": {
+      "issue": "Lỗi lọt tiếng Trung 'quả垩然' và 'tố mệnh'",
+      "suggestion": "quả nhiên '诚不欺我' (quả nhiên không lừa ta), Sông Túc Mệnh"
+    },
+    "22": {
+      "issue": "Lỗi lọt ký tự Trung Quốc '垩'",
+      "suggestion": "mồ hôi"
+    },
+    "23": {
+      "issue": "Lỗi lọt ký tự Trung Quốc '垩'",
+      "suggestion": "quả nhiên"
+    },
+    "40": {
+      "issue": "Cụm 'chẳng phải không ai có thể tường thuật' dịch cứng và tối nghĩa so với '绝非无人可以道也' (hoàn toàn không phải là không thể diễn tả/nói rõ).",
+      "suggestion": "gian nan và trắc trở trong đó tuyệt đối không phải không thể diễn tả."
+    },
+    "42": {
+      "issue": "Từ 'rơi' trong 'chí này không rơi' lậm văn phong hiện đại, không hợp khẩu khí võ hiệp.",
+      "suggestion": "chí này không sa!"
+    },
+    "43": {
+      "issue": "Thiếu động từ cho vế 'một vệt kim sắc nhạt'.",
+      "suggestion": "hiện lên một vệt kim quang nhạt."
+    }
+  }
+}

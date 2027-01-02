@@ -1,0 +1,117 @@
+{
+  "id": 1164,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 107,
+  "auto_qc_count": 0,
+  "flagged_count": 27,
+  "flagged": {
+    "5": {
+      "issue": "VI: “Đột nhiên, hắn phát giác thư phòng vô cớ sáng hơn, theo trực giác liền nhìn ra ngoài cửa sổ.” – “thư phòng” không phải từ đúng, nên là “phòng”. Cụm “phòng vô cớ sáng hơn” cũng lủng lẳng, nên dùng “phòng bỗng sáng hơn một cách không rõ nguyên nhân”.",
+      "suggestion": "Đột nhiên, hắn phát giác phòng bỗng sáng hơn một cách không rõ nguyên nhân, theo trực giác liền nhìn ra ngoài cửa sổ."
+    },
+    "13": {
+      "issue": "VI: “Ngô Diễn Bình bỗng đứng dậy…” – Tên nhân vật đã được dịch là “Ngũ Diên Bình” ở các câu trước, không nên thay đổi thành “Ngô Diễn Bình”.",
+      "suggestion": "Ngũ Diên Bình bỗng đứng dậy…"
+    },
+    "20": {
+      "issue": "VI: “Thư mời vừa phát ra, ánh mắt hướng về cõi tiên giới…” – “Thư mời” không phù hợp ngữ cảnh; ở đây là một bài đăng trên diễn đàn.",
+      "suggestion": "Bài đăng vừa xuất hiện, ánh mắt hướng về cõi tiên giới…"
+    },
+    "24": {
+      "issue": "VI: “Cũng tùy người mà khác, nhưng số lượng chỉ có vài loại: “Vạn Giới Lai Triều” cho người bình thường, “Chúng Tinh Cung Nguyệt” cho người xuất sắc, “Tinh Diệu Thành Hải” cho người cường cực nhất thời.” – “Chúng Tinh Cung Nguyệt” là bản dịch sai của “众星拱月”.",
+      "suggestion": "…“Vạn Giới Lai Triều” cho người bình thường, “Đại Thập Tinh Cung Nguyệt” cho người xuất sắc, “Tinh Diệu Thành Hải” cho người cường cực nhất thời."
+    },
+    "27": {
+      "issue": "VI: “Hàn Quảng đứng trong ma quật…” – “ma quật” không phải từ đúng; đúng là “ma cung”.",
+      "suggestion": "Hàn Quảng đứng trong ma cung…"
+    },
+    "28": {
+      "issue": "VI: “Càng có nhiều cảm xúc khác, hắn càng phác họa nụ cười, nhẹ nhàng thì thầm:” – Câu cú lủng lẳng, “cảm xúc khác” không rõ nghĩa, cấu trúc không tự nhiên.",
+      "suggestion": "Càng cảm thấy nhiều cảm xúc, hắn càng nở nụ cười nhẹ, thì thầm: “…”."
+    },
+    "37": {
+      "issue": "VI: “Tề Chính Ngôn bước ra khỏi học đường…” – “học đường” không phù hợp với bối cảnh của một học viện hay giảng đường trong tiểu thuyết võ hiệp; nên dùng “học viện”.",
+      "suggestion": "Tề Chính Ngôn bước ra khỏi học viện…"
+    },
+    "39": {
+      "issue": "VI: “tích lũy của phi tượng và không tượng” – Cụm “phi tượng và không tượng” không hợp ngữ pháp và gây nhầm lẫn; nên diễn đạt rõ ràng hơn.",
+      "suggestion": "tích lũy về việc nhận ra hiện tượng và không hiện tượng đã sâu thẳm không thể sâu hơn"
+    },
+    "42": {
+      "issue": "“khảo nghiệm cái ta của chính mình” không tự nhiên, lặp từ “cái”.; “tựa hồ sâu thẳm” thiếu dấu “a” trong “tựa”.",
+      "suggestion": "“tựa hồ sâu thẳm”"
+    },
+    "44": {
+      "issue": "“Là hắn sao?” không đúng ngữ cảnh, câu hỏi nên là “Có phải hắn không?”",
+      "suggestion": "“Có phải hắn không?”"
+    },
+    "49": {
+      "issue": "“Thần sắc Mạnh Kỳ” dùng từ “Thần sắc” không phù hợp, gây cứng cáp.",
+      "suggestion": "“Thái thái Mạnh Kỳ” hoặc “Mạnh Kỳ không thay đổi”"
+    },
+    "53": {
+      "issue": "“Oanh long!” không phản ánh âm thanh 轰隆, dịch sai.",
+      "suggestion": "“Rầm rầm!” hoặc “Ốc óc!”"
+    },
+    "55": {
+      "issue": "同上, “Oanh long!” dịch sai.",
+      "suggestion": "“Rầm rầm!”"
+    },
+    "57": {
+      "issue": "“thời thượng cổ” dùng từ “thượng” không đúng, nên là “thời cổ”.",
+      "suggestion": "“thời cổ”"
+    },
+    "62": {
+      "issue": "“Cửa ải Đại Đạo” thêm từ “ải” không có trong nguyên bản.",
+      "suggestion": "“Cửa Đại Đạo”"
+    },
+    "68": {
+      "issue": "“có người an ủi kinh ngạc” dịch sai nghĩa, “an ủi” không phù hợp.",
+      "suggestion": "“có người ngạc nhiên, có người hân hoan, có người thì chấn động”"
+    },
+    "69": {
+      "issue": "“nan đề” không chuẩn, nên là “nạn đề” hoặc “vấn đề khó”.",
+      "suggestion": "“khó đề” hoặc “vấn đề khó”"
+    },
+    "70": {
+      "issue": "Câu dịch “cường thế chứng minh duy nhất chư giới đến nhường này!” cú pháp lủng lẳng, không tự nhiên.",
+      "suggestion": "“cường thế chứng minh mình là duy nhất trong chư giới”"
+    },
+    "75": {
+      "issue": "“Tinh Diệu Thành Hải” không khớp với 原文 “星耀成海”.",
+      "suggestion": "“Sao chiếu thành hải” hoặc “Sao tỏa thành biển”"
+    },
+    "80": {
+      "issue": "Vietnamese translation “đè nặng khiến” is awkward and missing a preposition; “các vũ trụ chen chúc nhau lại hiện ra Cửu U và Tiên Giới” mis‑translates 九幽 as “Cửu U”.",
+      "suggestion": "…đè nặng lên Đông Phương Lưu Ly Tịnh Thổ…; …các vũ trụ chen chúc nhau hiện ra Cửu Huy và Tiên Giới…"
+    },
+    "82": {
+      "issue": "Vietnamese “Thứ, thứ... thứ bốn dị tượng?” is redundant and unnatural; the Chinese original asks “第，第四种异象？” which should be “Thứ bốn dị tượng?”.",
+      "suggestion": "“Thứ bốn dị tượng?” Ngũ Diên Bình há hốc mồm, không dám tin vào mắt mình."
+    },
+    "87": {
+      "issue": "Phrase “Sâu trong Chân Thực Giới” is unnatural.",
+      "suggestion": "Trong sâu thẳm của Chân Thực Giới, một ngôi sao trông có vẻ bình thường…"
+    },
+    "93": {
+      "issue": "Sentence is clumsy: “Nghe nói người của bản môn nếu chứng được Nguyên Thủy Chân Thân, khi đạt đến Truyền Thuyết sẽ xuất hiện dị tượng này…”.",
+      "suggestion": "“Nghe nói, nếu người của môn này chứng được Nguyên Thủy Chân Thân, khi đạt tới Truyền Thuyết sẽ xuất hiện dị tượng này…”"
+    },
+    "96": {
+      "issue": "“đi xuống đỉnh núi” contradicts context; they are leaving the peak.",
+      "suggestion": "Họ vội vàng rời đỉnh núi, tiến sâu vào trong núi."
+    },
+    "103": {
+      "issue": "Multiple awkward expressions: “Thuyền Nhật Thực” mis‑translates 末日之舟; “Thiếu Huyền và Hy Nga trầm tâm tĩnh khí, giao cảm với Tuyệt Dao” is unclear; “điểm” missing punctuation.",
+      "suggestion": "Trong bóng tối đen kịt không còn ánh sáng của Du Tử Đăng, Thuyền Tận Ngày mãi không thể tới được bờ, Thiếu Huyền và Hy Nga tĩnh tâm, giao tiếp với Tuyệt Dao, tìm cách phá vỡ giới hạn quái dị do Thần Sứ Trướng Đăng tạo ra."
+    },
+    "105": {
+      "issue": "Tên vũ khí “紫电长刀” should be “Đao Trường Tử Điện”, not “Tử Điện Trường Dao”. Also “thoát khỏi sự kiểm soát của hắn” uses ambiguous pronoun.",
+      "suggestion": "Đúng lúc này, Đao Trường Tử Điện trong tay Thiếu Huyền bỗng nhiên tỏa sáng rực rỡ, thoát khỏi kiểm soát của anh, tự bay lên, hướng về phía cao."
+    },
+    "106": {
+      "issue": "Trailing parenthesis “(” at the end of the Chinese line is unmatched.",
+      "suggestion": "Remove the stray parenthesis."
+    }
+  }
+}

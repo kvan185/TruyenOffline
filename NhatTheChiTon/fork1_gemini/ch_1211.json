@@ -1,0 +1,41 @@
+{
+  "id": 1211,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "31": {
+      "issue": "Dịch đảo ngược trật tự cụm từ '外道六师之中的止虚山'.",
+      "suggestion": "Sửa thành 'Chỉ Hư Sơn trong Ngoại Đạo Lục Sư'."
+    },
+    "42": {
+      "issue": "Dịch '文字' thành 'chữ cái' nghe giống bảng chữ cái alphabet, trong ngữ cảnh văn học tiên hiệp chữ Hán nên dùng là 'văn tự' hoặc 'chữ viết'.",
+      "suggestion": "hóa thành từng chữ màu vàng lưu ly, liên tiếp bay vào quang mạc."
+    },
+    "43": {
+      "issue": "Dịch '文字' thành 'chữ cái' không phù hợp văn cảnh.",
+      "suggestion": "những chữ viết ban đầu phồng lên và tách khỏi quang mạc"
+    },
+    "47": {
+      "issue": "Cụm 'hồ đồ lộn xộn' dịch từ '胡搅蛮缠' (hồ giảo man triền) chưa sát nghĩa, từ này chỉ việc quấn lấy vô lý, ăn vạ, làm càn.",
+      "suggestion": "lại lời lẽ gay gắt, kích động, gần như vô lý quậy phá."
+    },
+    "50": {
+      "issue": "Lỗi đánh máy có chứa ký tự lạ '广吅场舞'.",
+      "suggestion": "giống như thấy một mỹ nhân cổ điển thanh nhã bỗng nhiên nhảy múa quảng trường"
+    },
+    "53": {
+      "issue": "Lỗi đánh máy có chứa ký tự lạ '江吅东'.",
+      "suggestion": "khi gặp gỡ ở Giang Đông, Việt Tử Khuynh ít nhất cũng có thực lực Ngoại Cảnh trung du rồi."
+    },
+    "58": {
+      "issue": "Đại từ nhân xưng bị lẫn lộn, bản gốc hỏi Mạnh Kỳ (nam) nhưng bản dịch dùng từ 'cô': 'cô muốn chọn của vị nào?'.",
+      "suggestion": "ngài muốn chọn của vị nào?"
+    },
+    "61": {
+      "issue": "Sử dụng chữ Hán phồn thể '著' lọt vào bản dịch tiếng Việt.",
+      "suggestion": "Mạnh Kỳ nghiền ngẫm hai chữ ấy."
+    }
+  }
+}

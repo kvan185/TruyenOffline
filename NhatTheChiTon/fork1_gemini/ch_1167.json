@@ -1,0 +1,137 @@
+{
+  "id": 1167,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 82,
+  "auto_qc_count": 0,
+  "flagged_count": 32,
+  "flagged": {
+    "0": {
+      "issue": "Dòng 40: Tên nhân vật không khớp với bản gốc. CN là 齐锦绣 nhưng VI dịch thành “Tề Thâm Túu”.; Chinese: “自身离开的那座山峰” dùng “自身” không tự nhiên, nên dùng “自己”。",
+      "suggestion": "改为 “自己离开的那座山峰”。"
+    },
+    "1": {
+      "issue": "Dòng 41: “tòa lâu lâu” là lỗi đánh máy, không có nghĩa.; Vietnamese: “Hai người bỗng giật mình quay đầu nhìn lại” có lặp “quay đầu” và “nhìn lại” gây thừa thãi.",
+      "suggestion": "Xóa một trong hai, ví dụ: “Hai người bỗng giật mình quay đầu nhìn”."
+    },
+    "2": {
+      "issue": "Dòng 42: Câu “cúi đầu khổ đọc” không đúng ngữ pháp, nghĩa lạ.; Vietnamese: “ngọn núi nơi mình vừa rời khỏi” cấu trúc không chuẩn, nên dùng “ngọn núi mà mình vừa rời”.",
+      "suggestion": "Sửa thành “ngọn núi mà mình vừa rời”."
+    },
+    "3": {
+      "issue": "VI translation of “外景、绝顶和宗师” is inaccurate and the phrase “bốn chữ \"liệt vị tiên ban\"” is mistranslated.; Dòng 42: “ánh sáng bóng tối lay động” là cách diễn đạt cồng kềnh, không tự nhiên.",
+      "suggestion": "Viết lại: “ánh sáng và bóng tối trên tường lay động”."
+    },
+    "4": {
+      "issue": "Dòng 44: Nhân vật “Ngũ Sơn” không xuất hiện trong CN; đúng là “半山”.",
+      "suggestion": "Thay “Ngũ Sơn” bằng “Bán Sơn”."
+    },
+    "5": {
+      "issue": "Dòng 45: “Phải một lúc lâu” là cách diễn không chuẩn.",
+      "suggestion": "Sửa thành “Sau một lúc”."
+    },
+    "6": {
+      "issue": "Dòng 45: “đây chính là thần thông của tiên nhân a!” có từ “a” thừa.",
+      "suggestion": "Bỏ “a”."
+    },
+    "7": {
+      "issue": "Dòng 47: “tự trào một tiếng” không đúng, nên là “tự trào lên một tiếng”.",
+      "suggestion": "Sửa thành “tự trào lên một tiếng”."
+    },
+    "8": {
+      "issue": "Dòng 48: “Vu Bán Sơn tai khẽ động” không tự nhiên, nên là “tai khẽ rung”.",
+      "suggestion": "Thay “động” bằng “rung”."
+    },
+    "9": {
+      "issue": "Vietnamese phrase “kính sợ và ngưỡng mộ” does not match original “畏惧和向往”.; Dòng 48: Tên “Thâm Túu” không khớp với CN (齐锦绣).",
+      "suggestion": "Sửa thành “Tề Kim Túu”."
+    },
+    "10": {
+      "issue": "Dòng 49: “chủ nhân thư phở” là dịch sai của 书铺店家.",
+      "suggestion": "Thay bằng “chủ tiệm sách”."
+    },
+    "11": {
+      "issue": "Dòng 49: Tên nhân vật sai, nên sửa thành “Tề Kim Túu”.",
+      "suggestion": "Sửa tên."
+    },
+    "12": {
+      "issue": "Dòng 51: Tên nhân vật sai (Tề Thâm Túu).",
+      "suggestion": "Sửa thành “Tề Kim Túu”."
+    },
+    "13": {
+      "issue": "Multiple translation errors: “cỗ cơ cấu thay đổi vị trí” for “代步机关”, “Ngọu Ngưu Lưu Mã” for “木牛流马”, and awkward phrasing “không giống thường thường, còn có khí thế mạnh mẽ, thường gặp hơn”.; Dòng 51: “lật xem Tinh Hỏa” không rõ nghĩa, gây rối.",
+      "suggestion": "Viết lại: “tiếp tục lật xem sách ‘Tinh Hỏa’”."
+    },
+    "14": {
+      "issue": "Dòng 52: “Cửu Khổng” là dịch sai, đúng là “Cửu Kiệu”.",
+      "suggestion": "Thay “Cửu Khổng” bằng “Cửu Kiệu”."
+    },
+    "15": {
+      "issue": "Dòng 54: “ba tầng thiên thê!” có lỗi chính tả “thê”.",
+      "suggestion": "Sửa thành “ba tầng thiên tháp”."
+    },
+    "16": {
+      "issue": "Incorrect translation of “身上哪会缺阿堵物？” as “trên người nào thiếu thứ này?”. The phrase is idiomatic meaning “tôi sẽ không thiếu gì trên người”.; Dòng 55: Tên nhân vật sai (Tề Thâm Túu).",
+      "suggestion": "Sửa thành “Tề Kim Túu”."
+    },
+    "17": {
+      "issue": "Dòng 56: “đặt cuốn sách trong tay xuống” lặp thừa “trong tay”.",
+      "suggestion": "Sửa thành “đặt cuốn sách xuống”."
+    },
+    "18": {
+      "issue": "Awkward phrasing “Thần công có thể chỉ thẳng tiên ban vậy mà ở bên đường nơi nào cũng có thể mua được?”; Dòng 56: Tên nhân vật sai (Vu Bán Sơn).",
+      "suggestion": "Giữ nguyên “Vu Bán Sơn” vì đúng với CN."
+    },
+    "19": {
+      "issue": "Typo “trợn mắt há mồm” should be “trở mắt há miệng”.; Dòng 57: Tên nhân vật sai (Tề Thâm Túu).",
+      "suggestion": "Sửa thành “Tề Kim Túu”."
+    },
+    "20": {
+      "issue": "Dòng 58: “tiên gia a!” có từ “a” thừa.",
+      "suggestion": "Bỏ “a”."
+    },
+    "21": {
+      "issue": "Dòng 62: “hà tất phải” là lỗi đánh máy, không có nghĩa.",
+      "suggestion": "Sửa thành “phải”."
+    },
+    "22": {
+      "issue": "Dòng 64: Tên nhân vật sai (Vu Bán Sơn và Tề Thâm Tú).",
+      "suggestion": "Sửa thành “Vu Bán Sơn và Tề Kim Túu”."
+    },
+    "23": {
+      "issue": "Mis‑translation of “天资横溢之辈” as “kẻ thiên tư ngang ngược”.; Dòng 67: “bỗng chỉ mạnh” là lỗi dịch, nghĩa không rõ.",
+      "suggestion": "Sửa thành “bỗng chỉ mạnh vào”."
+    },
+    "24": {
+      "issue": "Incorrect address “Cửa hàng ơi” for “店家”.; Dòng 73: “đệ tử Ngọc Hư Môn” không đồng nhất với “Ngọc Hư Cung” đã dùng trước đó.",
+      "suggestion": "Giữ thống nhất: dùng “Ngọc Hư Cung” hoặc “Ngọc Hư Môn” tùy ngữ cảnh, nhưng cần nhất quán."
+    },
+    "25": {
+      "issue": "Subject mis‑identified: “Đệ tử ôm sách” instead of “店家捧著本书”.",
+      "suggestion": "Change to “Chủ cửa hàng cầm cuốn sách”."
+    },
+    "26": {
+      "issue": "Wrong name “Tề Thâm Tú” for “齐锦绣”.",
+      "suggestion": "Replace with “Tề Kim Túu”."
+    },
+    "34": {
+      "issue": "Mis‑translation of “店家忍不住打断了他们” as “Đệ tử không nhịn được ngắt lời họ”.",
+      "suggestion": "Replace with “Chủ cửa hàng không kìm được mà ngắt lời họ”."
+    },
+    "35": {
+      "issue": "Wrong names: “Tề Thâm Tú” and “Vu Bán Sơn” swapped, and “đệ tử” used for shopkeeper.",
+      "suggestion": "Correct to “Tề Kim Túu liếc nhìn Vu Bán Sơn, cắn chặt răng, lấy túi tiền, đưa bạc cho chủ cửa hàng, mua vài cuốn bí kíp”."
+    },
+    "37": {
+      "issue": "Phrase “thực thực tại tại” is ungrammatical.",
+      "suggestion": "Replace with “thực sự”."
+    },
+    "38": {
+      "issue": "Incorrect verb “cất kỹ” for “揣好”.",
+      "suggestion": "Replace with “cất”."
+    },
+    "39": {
+      "issue": "Punctuation and wording of the final line are awkward.",
+      "suggestion": "Revise to: “‘Thần công tùy tay có được, khí tượng tiên giới quả thật khác thường…’ Vu Bán Sơn thở dài một tiếng sau một lúc lâu.”"
+    }
+  }
+}

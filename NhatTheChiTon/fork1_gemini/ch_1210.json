@@ -1,0 +1,53 @@
+{
+  "id": 1210,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 76,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "21": {
+      "issue": "Lọt pinyin và dịch sai tên họ nhân vật阮 (Nguyễn)",
+      "suggestion": "Biết nhà họ Nguyễn ở Lang Gia chứ? Gia chủ Nguyễn Tiên Tử là 'Hằng Nga Tiên Tử' của Tiên Tích..."
+    },
+    "31": {
+      "issue": "Dịch sót/sai nghĩa cụm '之前她又了自己等人' và tên người '俞景华' (Doãn Cảnh Hoa / Dư Cảnh Hoa không nhất quán)",
+      "suggestion": "nếu không phải khi Doãn Cảnh Hoa giao lưu với thành viên Tiên Tích, đối phương tình cờ nhắc đến danh hiệu này, trước đó bọn họ còn chưa từng nghe qua..."
+    },
+    "40": {
+      "issue": "Dùng từ 'mộng mị thế giới' không mượt, và 'Lỗn Nhã Thiến' là lỗi chính tả tên nhân vật.",
+      "suggestion": "Trong thế giới ác mộng, kẻ có thể so tài sức mạnh với Lục Đạo mà không bị khuất phục, đại nhân vật như vậy chẳng có bao nhiêu đâu…"
+    },
+    "47": {
+      "issue": "Cụm từ 'Lướt nhìn Vu Cảnh Hoa' bị đảo hoặc dịch lủng củng 'Hắn nhác thấy Vu Cảnh Hoa'.",
+      "suggestion": "Mao Cẩn thở dài một tiếng, liếc nhìn Vu Cảnh Hoa: “Cũng chỉ có đại nhân vật như vậy..."
+    },
+    "48": {
+      "issue": "Lỗi chính tả tên nhân vật 'Lỗn Nhã Thiến'.",
+      "suggestion": "“Ta đã đoán là hắn.” Lan Nhã Thiến cảm khái nói."
+    },
+    "53": {
+      "issue": "Cụm 'làm kêu cọt kẹt chiếc giường gỗ' nghe rất thô và văn nói.",
+      "suggestion": "Vu Cảnh Hoa và những người khác đều có phản ứng, có người làm rung chuyển giường gỗ, có người khẽ kêu một tiếng..."
+    },
+    "62": {
+      "issue": "Lỗi chính tả tên nhân vật 'Mao Cật'.",
+      "suggestion": "Mao Cẩn cũng gật đầu phụ họa: “Đúng vậy, chắc chắn là Tiên Tích..."
+    },
+    "63": {
+      "issue": "Lỗi chính tả tên nhân vật 'Lỗn Nhã Thiến', cấu trúc 'nghiêm trang nói' chưa tự nhiên.",
+      "suggestion": "Ha ha, mấy người bật cười một tiếng, tâm tình được xoa dịu nhờ sự hài hước của Mao Cẩn, rồi Lan Nhã Thiến thu hồi nụ cười, nghiêm nghị nói:"
+    },
+    "65": {
+      "issue": "Nhảy tên nhân vật 'Doãn Cảnh Hoa' (trước đó dùng Vu Cảnh Hoa).",
+      "suggestion": "Lại thêm hai tháng rưỡi, Vu Cảnh Hoa cuối cùng cũng tìm được cơ hội trà trộn vào Tấn Vương phủ."
+    },
+    "67": {
+      "issue": "Dịch '星火神功' thành 'Thánh Công Hỏa Tinh' và 'Người mẫu mẫm họ Triệu' rất buồn cười và sai lệch nghĩa.",
+      "suggestion": "Bà mụ họ Triệu này vừa bước vừa lải nhải: “Giờ nay lòng dạ mọi người đều hoang dã, ngày một khó tìm người chịu làm việc thực thụ, kể cả phủ vương gia chúng ta cũng không giữ nổi người, còn những kẻ không bắt kịp Thần công Tinh Hỏa, tính tình ổn trọng cũng ngày càng già nua..."
+    },
+    "69": {
+      "issue": "Nhảy tên nhân vật 'Doãn Cảnh Hoa'.",
+      "suggestion": "Vu Cảnh Hoa bỏ ngoài tai lời lải nhải của bà mụ Triệu, chỉ chăm chú quan sát cánh cửa phụ phía trước."
+    }
+  }
+}

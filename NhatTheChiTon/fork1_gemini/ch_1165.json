@@ -1,0 +1,125 @@
+{
+  "id": 1165,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 102,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "12": {
+      "issue": "VI: “Oanh long!” does not match CN “轰隆！”, which is an onomatopoeia for a booming sound.",
+      "suggestion": "Replace with “Rầm rầm!” or “Ốc óc!”"
+    },
+    "13": {
+      "issue": "VI: “Phù Tang” is a misspelling of the proper name “扶桑”.",
+      "suggestion": "Correct to “Phụ Tạng” (or keep the established transliteration “Phụ Tạng”)."
+    },
+    "20": {
+      "issue": "VI: “bản thân tất sẽ chết không còn manh giáp” is grammatically broken and unclear.",
+      "suggestion": "Rewrite as “bản thân sẽ chết chắc chắn” or “có thể chết chắc chắn”."
+    },
+    "21": {
+      "issue": "VI adds an unwarranted color “xanh biếc” to “特制玉匣”, which in Chinese only says “special jade box”.",
+      "suggestion": "Remove the color descriptor: “đưa quả dị vật vào trong chiếc hộp ngọc đặc chế”."
+    },
+    "27": {
+      "issue": "VI: “mượn sức mấy chữ” is a nonsensical translation of “借助‘夫君孟奇之墓’几个字”.",
+      "suggestion": "Translate as “nhờ vào vài chữ ‘夫君孟奇之墓’”."
+    },
+    "31": {
+      "issue": "VI repeats “giới” (“giới giới thai tàng”) and mis‑translates “胎藏结界”.",
+      "suggestion": "Correct to “giới giới thai tạng” or simply “giới thai tạng”."
+    },
+    "33": {
+      "issue": "VI: “một nhiếp” mis‑interprets the verb “一摄”, which means “nhấc lên” (to lift).",
+      "suggestion": "Replace with “nhấc lên”."
+    },
+    "40": {
+      "issue": "Vietnamese translation uses feminine pronoun “nàng” for “夫君” (husband), causing gender mismatch.",
+      "suggestion": "Replace “nàng” with a neutral or masculine pronoun, e.g., “ông” or “anh”."
+    },
+    "41": {
+      "issue": "Chinese source “坟在，自己却在。” is likely a typo; intended meaning unclear, leading to a nonsensical Vietnamese translation.",
+      "suggestion": "Verify the original Chinese; if it should be “坟在，自己却不在。” translate as “Mộ vẫn còn, còn mình thì không còn.”"
+    },
+    "45": {
+      "issue": "Chinese phrase “故布疑阵” is mistranslated as “nghi trận cũ”. Also Vietnamese wording “không kìm được cảm xúc thất vọng và u uất trào dâng” is awkward.",
+      "suggestion": "Translate as “cố bố nghi trận”. Revise Vietnamese to “nhưng vẫn không kìm được cảm xúc thất vọng và u sầu dâng trào.”"
+    },
+    "50": {
+      "issue": "Vietnamese translates “匍匐” (cúi mình) as “phủ phục”, which is incorrect.",
+      "suggestion": "Use “cúi mình” – e.g., “Đại Thanh Căn đã cúi mình trước cửa, chờ đợi sự trở về của hắn.”"
+    },
+    "51": {
+      "issue": "Chinese “恭贺老爷” means “Chúc mừng ông”, but Vietnamese renders it as “Cung hạ lão gia”. Also “诸界唯一” is mistranslated.",
+      "suggestion": "Translate as “‘Chúc mừng ông đã tự chứng minh truyền thuyết, duy nhất trong mọi chư giới!’ Đại Thanh Căn hô to.”"
+    },
+    "55": {
+      "issue": "Vietnamese phrase “Thế sự nổi trôi” does not convey Chinese “世事浮沉”.",
+      "suggestion": "Replace with “Thế sự biến đổi liên miên, cảnh tượng này năm nào cũng thấy, hoa sen vẫn nở rực rỡ vào mùa hè.”"
+    },
+    "60": {
+      "issue": "Vietnamese “khí chất không linh thoát tục” misinterprets Chinese “气质空灵脱俗”.",
+      "suggestion": "Use “khí chất siêu linh, thoát tục.”"
+    },
+    "69": {
+      "issue": "Vietnamese uses “hậu thủ” for Chinese “后手”, which in context means “bộ phận, phương án dự phòng”.",
+      "suggestion": "Replace with “phương án dự phòng” or “bộ phận hỗ trợ”."
+    },
+    "70": {
+      "issue": "Chinese contains a typo “一冇枚青莲子”. The translation assumes correct meaning but the source is erroneous.",
+      "suggestion": "Confirm the intended text (likely “一枚青莲子”) and correct accordingly."
+    },
+    "80": {
+      "issue": "Câu \"rốt cuộc\" không phù hợp trong ngữ cảnh, gây lủng lẳng.",
+      "suggestion": "Rất nhiều sự việc cuối cùng cũng hiển lộ ra bộ mặt chân thực vốn có."
+    },
+    "81": {
+      "issue": "Cụm \"sự thăng hoa về cảnh giới tâm cảnh\" lặp ý và không tự nhiên.",
+      "suggestion": "Đây chính là sự thăng hoa của cảnh giới tâm linh mà Truyền Thuyết mang lại."
+    },
+    "82": {
+      "issue": "Dùng đại từ \"e\" không đúng, gây nhầm lẫn về người nói.",
+      "suggestion": "… tôi rằng cũng là do tình thế bức bách."
+    },
+    "83": {
+      "issue": "Cụm \"khẽ rung lên\" không phù hợp với lông mi.",
+      "suggestion": "Lông mi của Cố Tiểu Tang khẽ rung động, nàng nhẹ nhàng cười:"
+    },
+    "85": {
+      "issue": "Cụm \"tấu thỉnh\" không đúng nghĩa, nên dùng từ chỉ yêu cầu.",
+      "suggestion": "Nếu bị Độ Thế Pháp Vương biết được chuyện này, hắn sẽ đề nghị Vô Sinh Lão Mẫu, thì ngươi sẽ tự trói buộc chính mình."
+    },
+    "86": {
+      "issue": "Câu \"có thể tương hỗ thức tỉnh\" không tự nhiên.",
+      "suggestion": "có thể hỗ trợ nhau thức tỉnh"
+    },
+    "88": {
+      "issue": "Câu dài, cấu trúc lủng lẳng, cụm \"không muốn mưu cầu lợi ích cùng hổ\" không tự nhiên.",
+      "suggestion": "Ta chỉ muốn biết, khi ngươi từ chối lời đề nghị hợp tác của Ma Phật, có bao nhiêu phần là tự tin vào kế hoạch đã thành công, không cần hắn giúp đỡ; bao nhiêu phần là không muốn hợp tác với hổ; và bao nhiêu phần là thương xót cho cảnh đồng bệnh của ta?"
+    },
+    "90": {
+      "issue": "Cụm \"ánh mắt chuyển sang\" không chuẩn.",
+      "suggestion": "Mạnh Kỳ vừa định mở miệng, Cố Tiểu Tang dời ánh mắt sang, chăm chú nhìn vào gương mặt hắn:"
+    },
+    "93": {
+      "issue": "Câu \"cười mà như không\" lủng lẳng.",
+      "suggestion": "Cố Tiểu Tang cười mà không:"
+    },
+    "94": {
+      "issue": "Dùng đại từ \"e\" sai, và cụm \"chân linh\" không chuẩn.",
+      "suggestion": "Bản tính linh quang của thiếp được nuôi dưỡng trong thân linh của phu quân, do phu quân ươm mầm mà sinh ra, tôi rằng phải gọi phu quân một tiếng..."
+    },
+    "97": {
+      "issue": "Cụm \"từ từ mở ra\" thừa thãi.",
+      "suggestion": "Miệng Mạnh Kỳ mở ra, mất đi vẻ ung dung điềm tĩnh của một đại năng trong Truyền Thuyết."
+    },
+    "98": {
+      "issue": "Cụm \"từng đạo quang\" không chuẩn, nên dùng \"từng dải ánh sáng\".",
+      "suggestion": "từng dải ánh sáng rực rỡ rơi xuống"
+    },
+    "99": {
+      "issue": "Câu \"buông ngàn cây hoa\" và \"lại thổi rơi\" không tự nhiên.",
+      "suggestion": "Đông phong đêm đổ ngàn cây hoa, rồi gió thổi rơi, sao như mưa."
+    }
+  }
+}

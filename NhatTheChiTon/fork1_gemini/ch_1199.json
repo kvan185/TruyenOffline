@@ -1,0 +1,57 @@
+{
+  "id": 1199,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "26": {
+      "issue": "Lỗi đánh máy/chính tả chữ '镇垩压'.",
+      "suggestion": "trấn áp"
+    },
+    "27": {
+      "issue": "Lỗi đánh máy/chính tả chữ '镇垩压'.",
+      "suggestion": "trấn áp"
+    },
+    "28": {
+      "issue": "Lỗi đánh máy/chính tả chữ '镇垩压'.",
+      "suggestion": "trấn áp"
+    },
+    "30": {
+      "issue": "Lỗi đánh máy/chính tả chữ '垩'.",
+      "suggestion": "tay"
+    },
+    "33": {
+      "issue": "Lỗi đánh máy/chính tả chữ '垩'.",
+      "suggestion": ""
+    },
+    "45": {
+      "issue": "Dịch cụm '处心积虑' thành 'Chốn tâm kế' là sai nghĩa và cứng nhắc.",
+      "suggestion": "Mưu tính từ lâu / Đầy tâm cơ"
+    },
+    "47": {
+      "issue": "Dịch '不为己甚' và '交融' thành 'không vì mình, cười mỉm giao du' là sai nghĩa hoàn toàn.",
+      "suggestion": "Mạnh Kỳ sớm đã quen với việc nàng trêu chọc, không chấp nhặt, mỉm cười trao đổi vài câu về chuyện của Chuẩn Đề rồi chuyển hướng nói..."
+    },
+    "51": {
+      "issue": "Dịch '共鸣' (cộng minh/đồng điệu) thành 'Âm hưởng' và 'quy垩模' thành 'quy tắc' là sai.",
+      "suggestion": "Cộng hưởng, nếu Cao Lán xây dựng Phong Thiên Đài thành công, lấy nhân đạo thống trị thiên hạ, tự nhiên sẽ cộng hưởng hòa quyện với Cửu Trọng Thiên... lập ra một Thiên Đình có quy mô nhất định..."
+    },
+    "59": {
+      "issue": "Lỗi OCR/ký tự lạ '不垩行'.",
+      "suggestion": "Bản thân không được, Tề Chính Ngôn không được, Vương đại công tử cũng không được..."
+    },
+    "60": {
+      "issue": "Dịch '自身早有准备' thành 'ta đã sẵn sàng' (sai đại từ nhân xưng vì đang kể chuyện ngôi thứ ba về Cố Tiểu Tang).",
+      "suggestion": "Cố Tiểu Tang không hề che giấu việc bản thân đã sớm chuẩn bị, mắt chuyển động nói:"
+    },
+    "62": {
+      "issue": "Lỗi OCR '占垩据'.",
+      "suggestion": "Chính vì đã nhìn thấy những tương lai bị các vị Bỉ Ngạn chiếm cứ..."
+    },
+    "63": {
+      "issue": "Dịch cụm '芳踪飘渺' (hướng thơm/bóng hồng phiêu miểu) thành 'phương trượng phiêu miểu' là sai nghĩa do nhầm lẫn mặt chữ.",
+      "suggestion": "...người trước bóng hồng phiêu miểu khó tìm, người sau..."
+    }
+  }
+}

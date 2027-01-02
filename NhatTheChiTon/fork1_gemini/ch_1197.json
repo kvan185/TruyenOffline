@@ -1,0 +1,41 @@
+{
+  "id": 1197,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Lặp từ 'điên đảo' (điên đảo điên đảo)",
+      "suggestion": "Sửa thành 'một cảm giác điên đảo hỗn loạn' hoặc bỏ bớt một từ."
+    },
+    "5": {
+      "issue": "Dùng sai tên riêng: Lục Ác (đã có từ điển Lục Áp)",
+      "suggestion": "Lục Áp"
+    },
+    "9": {
+      "issue": "Dịch cứng cấu trúc và tối nghĩa: 'đại đạo cây' (thực tế là大道之树)",
+      "suggestion": "cây đại đạo"
+    },
+    "21": {
+      "issue": "Dịch thô và cứng nhắc: 'bỉ nhau bỉ nhau'",
+      "suggestion": "'bỉ cực thái lai' hoặc giữ nguyên 'bỉ bỉ' / 'cùng một giuộc' (nhưng câu gốc là 彼此彼此 - bỉ thử bỉ thử, dịch thoát ý là 'chúng ta như nhau cả thôi')"
+    },
+    "49": {
+      "issue": "Lặp từ 'sụp đổ' và dịch cụm '水到渠成坍塌' thành 'sụp đổ một cách thuận theo tự nhiên' là sai nghĩa gốc (chữ 'tác' hoặc 'thành' trong văn cảnh này diễn tả việc thiên quan nước chảy thành sông, tự nhiên đả thông).",
+      "suggestion": "trong lòng đầy uất ức và thở dài, cảm xúc ấy dường như mới mẻ theo năm tháng, nhưng theo tiếng sấm chấn động thiên địa, toàn thân hắn run lên, chỉ thấy đạo thiên quan vĩnh hằng bất biến kia ầm ầm tan vỡ, nước chảy thành sông mà đả thông."
+    },
+    "51": {
+      "issue": "Câu hỏi '至极而返？' dịch là 'cực kỳ mà trở về sao?' nghe rất cứng và tối nghĩa.",
+      "suggestion": "Đây là diệu dụng của Tạo Hóa, vật cực tất phản sao?"
+    },
+    "58": {
+      "issue": "Cụm 'xanh trời như vừa được rửa' cú pháp bị ngược và thô.",
+      "suggestion": "trên mặt biển Vong Huyên Dương u ám, màn sương mù bao phủ vạn cổ bị cuồng phong thổi tan, không bao giờ xuất hiện nữa, tử điện thanh lôi đánh liên hồi bỗng chốc dừng lại, những xoáy nước đáng sợ và kẽ hở hư không ẩn sâu trong bóng tối lần lượt khôi phục và lành lặn, đại hải bi ba vạn khoảnh, bầu trời trong xanh như vừa được gột rửa..."
+    },
+    "60": {
+      "issue": "Dùng từ 'phiến bia trắng trống' lặp và lủng củng.",
+      "suggestion": "Chỉnh đốn lại một chút, Mạnh Kỳ lần nữa vận chuyển Chư Quả Chi Nhân, hiện ra dòng sông thời gian, thao túng vận mệnh, vươn tay chộp lấy tấm bia vô danh."
+    }
+  }
+}

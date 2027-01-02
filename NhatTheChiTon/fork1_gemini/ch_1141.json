@@ -1,0 +1,21 @@
+{
+  "id": 1141,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 3,
+  "flagged": {
+    "12": {
+      "issue": "Từ 'tàng quang' (韬光) được dùng ở dạng động từ Hán Việt chưa hoàn chỉnh trong ngữ cảnh này.",
+      "suggestion": "ẩn mình cất giấu tài năng"
+    },
+    "31": {
+      "issue": "Dùng 'hồng bào chuyển thành bạch y' nhưng đoạn trước nói 'hồng裙' (váy đỏ).",
+      "suggestion": "quần đỏ chuyển thành áo trắng"
+    },
+    "35": {
+      "issue": "Tên nhân vật 'Thanh Kiều' bị lệch so với '青丘' (Thanh Khâu) đã xuất hiện xuyên suốt các chương trước.",
+      "suggestion": "Thanh Khâu"
+    }
+  }
+}

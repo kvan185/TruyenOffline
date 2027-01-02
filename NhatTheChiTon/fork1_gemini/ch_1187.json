@@ -1,0 +1,69 @@
+{
+  "id": 1187,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 66,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'thánh tích' không phù hợp với '舍利子' (xá lợi tử) trong bối cảnh Phật giáo tiên hiệp.; Cụm 'khí kiếm quanh' sai trật tự từ và lậm cấu trúc, '占垩据' bị dính rác chữ '垩'.",
+      "suggestion": "định lại bốn sắc kiếm khí xung quanh, triệt tiêu áp chế..."
+    },
+    "3": {
+      "issue": "Dính rác chữ '垩' từ bản gốc (诸天垩大圣), 'Tà Bà Tịnh Độ' dịch sai âm Phạn của '娑婆净土'.",
+      "suggestion": "Tà Bà Tịnh Độ -> Sa Bà Tịnh Độ, chư thiên đại thánh..."
+    },
+    "4": {
+      "issue": "Giữ nguyên từ Hán Việt 'vạn kiếp bất ma' trong ngữ cảnh này hơi cứng, nhưng nếu theo văn phong tiên hiệp thì tạm chấp nhận; tuy nhiên 'ngay cả khi Linh Sơn đặc biệt' chưa mượt bằng 'cho dù Linh Sơn đặc biệt'.",
+      "suggestion": ""
+    },
+    "13": {
+      "issue": "Dính rác chữ '垩' trong từ '收垩复'.",
+      "suggestion": "thu phục"
+    },
+    "18": {
+      "issue": "Cụm 'Ngay cả khi' hoặc 'nếu là... ngoài ra' cấu trúc câu tiếng Việt chưa được mượt mà ở đoạn sau.",
+      "suggestion": "Năm ngón tay phải lần lượt co lại thành quyền..."
+    },
+    "21": {
+      "issue": "Cụm 'thân chu vi u ám hiện ra' lậm cấu trúc ngữ pháp tiếng Trung.",
+      "suggestion": "thân hình xung quanh hiện lên vẻ u ám..."
+    },
+    "25": {
+      "issue": "Cụm từ 'thị như vô thính' là tiếng Hán lọt vào bản dịch (视若无睹 - thị nhược vô đổ).",
+      "suggestion": "Do đó, bọn chúng làm như không thấy..."
+    },
+    "31": {
+      "issue": "Dính rác chữ '垩' trong '八垩九化身' và lỗi dịch tên công pháp 'Bát Ngộ Cửu' (phải là Bát Cửu / Bát Cửu Huyền Công).",
+      "suggestion": "Bát Cửu hóa thân... Bát Cửu Huyền Công"
+    },
+    "33": {
+      "issue": "Tên nhân vật 'Chư Cửu Âm' nên dịch chuẩn là Chúc Long / Chúc Cửu Âm.",
+      "suggestion": "Chúc Cửu Âm"
+    },
+    "35": {
+      "issue": "Lỗi dịch tên công pháp 'Bát Ngộ Cửu Huyền Công' và từ 'manh can' (mạnh làm càn).",
+      "suggestion": "Bát Cửu Huyền Công không chỉ có liều lĩnh đánh càn..."
+    },
+    "37": {
+      "issue": "Dính rác chữ '垩' trong '镇垩压'.",
+      "suggestion": "có Di Lặc trấn áp..."
+    },
+    "52": {
+      "issue": "Bát Ngạ Cửu Hóa Thân và Đệ Nhất Ca ca là lỗi dịch bậy và lọt tiếng Việt trong cấu trúc Hán Việt/tên riêng (八垩九 = Bát Cửu, 逗比大哥 = Đậu Bỉ đại ca / đại ca ngốc nghếch). Lỗi lọt chữ '垩' do OCR.",
+      "suggestion": "Dọc ngang như thế này: Lần này có thể trì hoãn đến khi đại ca ngốc nghếch trở về... Mạnh Kỳ căn bản không có ý tưởng dùng Bát Cửu Biến hóa thân để chiến thắng Di Lặc, chỉ định trì hoãn."
+    },
+    "58": {
+      "issue": "Lỗi OCR '中垩央' thành 'trung ương', cần sửa thành 'ở chính giữa' hoặc 'ở trung tâm'.",
+      "suggestion": "Nhưng đúng lúc này, khí tức của ba Đại Thần Sử bỗng giao hội, hòa lẫn vào nhau, ở chính giữa hóa thành một xoáy nước u ám."
+    },
+    "60": {
+      "issue": "Dịch '诛仙剑阵之外' thành 'ngoài bệ pháp chém tiên' là sai tên pháp bảo/trận pháp kinh điển (Tru Tiên Kiếm Trận).",
+      "suggestion": "Trong bầu trời sao mênh mông, ngoài Tru Tiên Kiếm Trận, con khỉ khổng lồ lông trắng mắt hiện ánh huyền, lặng lẽ nhìn sự phát triển bên trong."
+    },
+    "64": {
+      "issue": "Dịch sai '弥勒尊号' (diệu hiệu/danh hiệu Di Lặc) thành 'danh hiệu Mạnh Kỳ', và lỗi chính tả 'Hào Thiên Kiên' thay vì 'Hạo Thiên Khuyển'.",
+      "suggestion": "Ngay lập tức ngài phát hiện suy nghĩ cảm xúc sai lầm, khẽ tụng danh hiệu Di Lặc, hồi phục thanh tịnh, dự định hợp lực cùng Đại Diệu Tướng, tóm gọn Hạo Thiên Khuyển."
+    }
+  }
+}

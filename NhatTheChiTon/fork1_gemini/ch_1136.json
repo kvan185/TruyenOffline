@@ -1,0 +1,65 @@
+{
+  "id": 1136,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 81,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "16": {
+      "issue": "Dịch chưa thoát nghĩa '心花怒放' (tâm hoa nộ phóng -> lòng vui mừng khôn xiết / vui nở hoa).",
+      "suggestion": "“Liệu thần bão tố và thiên tai chỉ là hiện thân của một vị hiện hữu vĩ đại nào đó?” Cố Lương ngạc nhiên, rồi lập tức vui mừng khôn xiết."
+    },
+    "17": {
+      "issue": "Dịch sai từ '空乘' (tiếp viên hàng không? Không hợp bối cảnh xe ngựa, có thể bản gốc là '空车' - xe trống, hoặc dịch nhầm).",
+      "suggestion": "Hắn đeo Nhãn Cầu Nguyện. Dọn dẹp phòng, bước ra khỏi căn hộ, đứng dưới ánh đèn đường rực rỡ, chờ đợi cỗ xe ngựa trống."
+    },
+    "19": {
+      "issue": "Câu bị ngắt quãng bởi dấu chấm giữa chừng: 'sau khi có Tiểu Vũ Trụ của chòm sao Xử Nữ sau. Hắn cảm thấy...' hoặc tương tự.",
+      "suggestion": "Chờ rất lâu, Cố Lương cuối cùng cũng đợi được cỗ xe ngựa không có hành khách, nếu là trước đây, hắn chắc chắn sẽ bực bội nóng vội, nhưng sau khi có Tiểu Vũ Trụ của chòm sao Xử Nữ, hắn cảm thấy mình đặc biệt tận hưởng khoảng thời gian rảnh rỗi hiếm hoi này."
+    },
+    "23": {
+      "issue": "Lỗi chính tả '木纳' phải là ngây ngô/đần độn, bản dịch dùng 'đần độn' nhưng kiểm tra từ '木讷' (mộc nạp: chậm chạp, ít nói, thật thà).",
+      "suggestion": "Phu xe gật đầu vẻ thật thà: “Đúng vậy, đã tin ba đời rồi.”"
+    },
+    "35": {
+      "issue": "Lỗi đánh máy '点' bị sót trong 'gật đầu' (gật đầu điểm -> gật đầu).",
+      "suggestion": "“Không tệ, muốn tìm ra Nghịch Phật Giáo thì không thể thiếu hiểu biết về mặt này.” Lâm Đồng gật đầu, sau đó khóe môi cong lên, nửa cười nửa không, “Nhưng còn một vấn đề.”"
+    },
+    "37": {
+      "issue": "Lỗi chính tả 'Ngắm mắt' -> 'Nhắm mắt'.",
+      "suggestion": "Lâm Đồng ánh mắt chuyển động: “Sao ngươi cứ nhắm mắt hoài? Nhắm mắt cũng đọc được tài liệu sao?”"
+    },
+    "43": {
+      "issue": "Câu gốc '随口问著组员' (hỏi tùy tiện thành viên trong nhóm), VI dịch 'tiện miệng hỏi các thành viên trong nhóm' dùng dấu phẩy hơi ngắt quãng, từ 'tiện miệng' dịch thoáng nhưng chưa thật tự nhiên.",
+      "suggestion": "tiện miệng hỏi mấy người trong nhóm:"
+    },
+    "55": {
+      "issue": "Lỗi dịch tên nhân vật: '林峰高级督察' bị dịch thành 'Cao cấp giám sát Lâm Phong' (trong khi các đoạn trước nhân vật này tên Lý Phong, đồng thời chức vụ '高级督察' nên dịch là 'Cao cấp đốc tra' thay vì 'Cao cấp giám sát', tương tự cho '王妍督察').",
+      "suggestion": "Cao cấp đốc tra Lý Phong... Đốc tra Vương Nghiên..."
+    },
+    "63": {
+      "issue": "Cụm '不可磨灭的韵味' dịch là 'phong vị bất khả miệt' lậm từ Hán Việt khó hiểu.",
+      "suggestion": "tràn đầy dư vị bất diệt"
+    },
+    "66": {
+      "issue": "Cấu trúc '冲着：' (xông lên/chạy lên), VI dịch 'chạy lên' rồi thừa dấu hai chấm và nội dung trong ngoặc kép không khớp logic động tác.",
+      "suggestion": "kéo Cố Lương chạy xộc lên: “Đến tầng ba, nhảy sang mái nhà chung cư khác để chờ viện binh!”"
+    },
+    "70": {
+      "issue": "Cụm '大日光辉' dịch thành 'đại nhật quang uy' nghe cứng và lạ tai.",
+      "suggestion": "hào quang đại nhật"
+    },
+    "76": {
+      "issue": "Lỗi tên nhân vật: '顾良寒毛耸立' bị dịch lọt chữ 'Cố lông tóc dựng đứng' (thừa chữ Cố và lậm Hán Việt).",
+      "suggestion": "Cố Lương dựng tóc gáy,"
+    },
+    "78": {
+      "issue": "Cụm '深邃一闪而逝' dịch thành 'Thâm uy nhất hiện nhất diệt' bị tối nghĩa và lậm văn phong convert.",
+      "suggestion": "Ánh sáng thâm trầm chớp lóe rồi vụt tắt,"
+    },
+    "79": {
+      "issue": "Cụm '处女座黄金圣衣' nên dịch chuẩn theo thuật ngữ Saint Seiya (Thánh Seiya) đã quen thuộc trong văn học võ hiệp/tiên hiệp hệ thống phương Tây.",
+      "suggestion": "Kim Cương Thánh y Xử Nữ"
+    }
+  }
+}

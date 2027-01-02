@@ -1,0 +1,77 @@
+{
+  "id": 1189,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "16": {
+      "issue": "Tên nhân vật Giang Chi Vi bị cắt đôi thành Giang Huyền Chi; dịch sai Hê Ngọ thay vì Hy Nga; lọt chữ Hán/lỗi tên Kiếm Thông và Kiếm Khôn (giữ nguyên Tuyệt Đạo - Huệ Kiếm).",
+      "suggestion": "Sửa lại: Giang Chi Vi cùng Lục Vô Danh cầm Tuyệt Đao Huệ Kiếm..."
+    },
+    "20": {
+      "issue": "Lỗi chính tả tên trận pháp Trừ Tiên Kiếm Trận (phải là Tru Tiên Kiếm Trận giống các chương khác).",
+      "suggestion": "Sửa lại: Tru Tiên Kiếm Trận"
+    },
+    "22": {
+      "issue": "Lỗi chính tả Trừ Tiên Kiếm Trận.",
+      "suggestion": "Sửa lại: Tru Tiên Kiếm Trận"
+    },
+    "23": {
+      "issue": "Tên nhân vật Giang Chi Vi lại bị cắt thành Giang Hân, Chi Vi.",
+      "suggestion": "Sửa lại: Giang Chi Vi"
+    },
+    "25": {
+      "issue": "Tên nhân vật Giang Chi Vi bị tách rời thành Giang Hân, Chi Vi.",
+      "suggestion": "Sửa lại: Giang Chi Vi"
+    },
+    "28": {
+      "issue": "Dịch sai Ma Chủ (thực chất là 魔君 - Ma Quân), và Thân Thất Diệt Diêm Ma (thực chất là 六灭阎魔身 - Lục Diệt Diêm Ma Thân).",
+      "suggestion": "Sửa lại: đầu của Ma Quân... chính là 'Lục Diệt Diêm Ma Thân' của hắn"
+    },
+    "29": {
+      "issue": "Dịch cứng nhắc biểu cảm 'Wa ya ya!' thành tiếng kêu phiên âm không hợp văn phong tiên hiệp.",
+      "suggestion": "Sửa lại: oai oái gầm lên một tiếng"
+    },
+    "42": {
+      "issue": "Thiếu dịch từ '另外的大圣' (Đại Thánh khác / Vị Đại Thánh còn lại).",
+      "suggestion": "“Trời giúp ta đây!” Vị Đại Thánh khác cười ha hả."
+    },
+    "44": {
+      "issue": "Dịch đảo ngược trật tự '奉典神使' (Phụng Điển Thần Sử).",
+      "suggestion": "Các vị Phụng Điển Thần Sử và những người khác ban đầu ngỡ ngàng, rồi liền cười to."
+    },
+    "47": {
+      "issue": "Cụm '无穷高处恐怖蕴含' dịch bị cứng và lủng củng, 'chân thực giới một mảnh tan vỡ' chưa mượt.",
+      "suggestion": "Chân Thực Giới vỡ nát một góc, đa nguyên vũ trụ chấn động, từ nơi cao vút vô cùng ẩn chứa uy thế khủng bố, ầm ầm giáng xuống một đạo thanh quang."
+    },
+    "51": {
+      "issue": "Lỗi '见冇状' (do lỗi gõ chữ Trung Quốc có ký tự lạ '冇'), dịch thành 'Thấy không có phản ứng' là sai nghĩa gốc (见状 = thấy vậy / thấy thế).",
+      "suggestion": "Thấy vậy, bên trong Phong Thiên Đài đang chao đảo sắp sụp đổ..."
+    },
+    "53": {
+      "issue": "Lỗi chính tả 'Cửu Uu'.",
+      "suggestion": "Cửu U hoan hỉ, tà thần tán tụng, huyết hoàng cùng hắc vụ đảo cuốn, tiêu diệt thanh mang, mang theo bản tính linh quang của Ma Quân, phản xung lên trên."
+    },
+    "54": {
+      "issue": "Lỗi chính tả 'Cửu Uu'.",
+      "suggestion": "Cửu U hoan hỉ..."
+    },
+    "55": {
+      "issue": "Dịch '枢机结界' thành 'Túc Cơ Kết Giết' là sai âm Hán Việt (Sơ Kiêm/Sơ Cơ).",
+      "suggestion": "Viên Hồng cùng Ma Quân ha hả cười vang, đồng thời ra tay, một gậy một chưởng, đánh lên trên Sơ Kiêm Kết Giới (hoặc Sơ Cơ Kết Giới), khiến nó từng tấc tan rã."
+    },
+    "67": {
+      "issue": "Dịch '一张图卷' thành 'một cuộn đồ họa' nghe hiện đại và văn phong kém.",
+      "suggestion": "Hàn Quảng mỉm cười, đưa tay ra, ném xuống một tấm đồ uyển (hoặc bức tranh cuộn). Đỏ xanh đen trắng, cổ xưa tang thương, tràn ngập ý niệm diệt thế."
+    },
+    "70": {
+      "issue": "Tên bảo vật trong từ điển là 'Tru Tiên', dịch là 'Truy Tiên' là lệch.",
+      "suggestion": "Chính là Tru Tiên Trận Đồ của Linh Bảo Thiên T尊 thuở trước!"
+    },
+    "71": {
+      "issue": "Thiếu chủ ngữ rõ ràng khi '落往了' (rơi về hướng...).",
+      "suggestion": "Trận đồ lóe lên, rơi thẳng xuống Phong Thiên Đài."
+    }
+  }
+}

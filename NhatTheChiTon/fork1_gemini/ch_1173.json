@@ -1,0 +1,53 @@
+{
+  "id": 1173,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "41": {
+      "issue": "Dịch 皓月 thành bạch nguyệt là không chuẩn văn phong tiên hiệp, nên dịch là trăng sáng hoặc minh nguyệt.",
+      "suggestion": "Trước mặt là Thuyền Nhật Mạt tĩnh lặng trôi dạt, Hy Nga ngẩng đầu nhìn những vì sao trên cao rực rỡ tựa trăng sáng, xuyên qua cương phong cùng sương mù, nàng thấy rõ Ngọc Vũ Quỳnh Lâu phía trên."
+    },
+    "42": {
+      "issue": "Dịch sai nguyên tác đoạn '当初真吅实界碎片所化'. Chân Không Gia Hương là tên giáo phái (La Giáo), còn mảnh vỡ là của 真实界 (Chân Thực Giới). Dịch thành Chân Không Gia Hương là sai nghiêm trọng.",
+      "suggestion": "Đây đều là những vì sao đang chìm trong giấc ngủ của Truyền Thuyết đại năng, thậm chí là Tạo Hóa đại thần thông, thuở trước là mảnh vỡ của Chân Thực Giới hóa thành!"
+    },
+    "44": {
+      "issue": "Lặp lại lỗi dịch 真实界 thành Chân Không Gia Hương ở câu 42.",
+      "suggestion": "Sự hồi quy sớm của bọn họ cũng cần một quá trình, nếu không tổn thương bản thân cực lớn, giống như Sa Ngộ Tịnh, cho nên trong vòng một năm rưỡi tới, Chân Thực Giới vẫn còn có thể miễn cưỡng duy trì nguyên trạng."
+    },
+    "45": {
+      "issue": "Cụm '不会眼睁睁看着' dịch là 'không cam lòng nhìn chằm chằm' là sai nghĩa và cứng nhắc. Đúng nghĩa là 'sẽ không trơ mắt nhìn' hoặc 'không ngồi nhìn mặc kệ'.",
+      "suggestion": "Thiệu Huyền lộ ra một nụ cười khổ: “Những vị đã hồi quy sớm, e rằng sẽ không trơ mắt nhìn đâu.”"
+    },
+    "47": {
+      "issue": "Lặp lại lỗi dịch 真实界 thành Chân Không Gia Hương.",
+      "suggestion": "Nếu Phong Thiên Đài xây dựng thành công, nhờ vào đặc thù của Chân Thực Giới, lập tức có thể bức xạ vô số vũ trụ, giáng hạ nhân đạo ấn ký, giúp đương thế Nhân Hoàng Cao Lãm trong thời gian ngắn nhất tích lũy đủ số lượng “Hạ Ngã Ấn Ký”."
+    },
+    "50": {
+      "issue": "Tề Thâm Tú (齐锦绣) bị dịch sai tên thành Tề Thâm Tú hoặc nhầm lẫn, nhưng ở đây '齐锦绣' nên dịch là Tề Cẩm Tú.",
+      "suggestion": "Trong Trường Lạc Thành, Vũ Bán Sơn cùng Tề Cẩm Tú tìm khách điếm ở lại, đang chuyên tâm tu luyện."
+    },
+    "51": {
+      "issue": "Cụm '小题大做' (tiểu đề đại tác) bị dịch thô nguyên văn Hán Việt thành 'tiểu đề đại tác' trong khi tiếng Việt có câu tương đương rất mượt là 'làm ầm i' hoặc 'làm quá lên'.",
+      "suggestion": "Qua mấy ngày nghiên cứu, Vũ Bán Sơn phát hiện phương hướng tu luyện “Nguyên Thủy Kim Chương” của bản thân có hạn, bởi Huyền Quan Vô Hối, may mà phẩm giai công pháp vốn thấp, có thể được Vô Cực Ấn bao dung vạn vật, thăng hoa lên, đi con đường này miễn cưỡng được, nếu không chỉ có thể nhắm đến Bát Cửu Huyền Công."
+    },
+    "53": {
+      "issue": "Từ '抵御' (hoặc nguyên tác là 销金窟般的地方/抵御 - lưu ý chữ Hán có thể lỗi OCR nhưng nghĩa ở đây là nơi tiêu kim quật/phố ăn chơi) dịch thành 'đến kinh đô thiên hạ, lại kề cận nơi tiêu kim quật như Trường Lạc' bị lặp Trường Lạc và sai từ 'đối kháng/địch giữ' (抵御). Xét ngữ cảnh Trường Lạc Thành là kinh đô, '销金窟' là chốn ăn chơi.",
+      "suggestion": "Tuy đêm đã khuya, nhưng là kinh đô thiên hạ, lại kề cận chốn tiêu kim quật ăn chơi sa đọa, sự tĩnh lặng này ngược lại rất bất thường."
+    },
+    "54": {
+      "issue": "Dịch '自己小题大做' thành 'mình là tiểu đề đại tác' là lạm dụng từ Hán Việt khó hiểu.",
+      "suggestion": "Quanh một vòng, thấy không có dị thường, Vũ Bán Sơn cảm thấy mình đã làm quá lên, đang định quay người, hắn bỗng nhiên sững sờ."
+    },
+    "58": {
+      "issue": "Cụm '心中一动' dịch thành 'trong lòng bọn họ động' là thiếu từ, tối nghĩa.",
+      "suggestion": "Thiệu Huyền cùng Hy Nga dường như đang trò chuyện tùy tiện, thực ra cảnh giác tứ phía, bỗng nhiên, trong lòng bọn họ khẽ động, đồng loạt đứng dậy, chỉ thấy sắc lưu ly nhạt phủ khắp lân cận, từng đóa hoa sen trắng hương thơm thanh khiết bỗng nhiên xuất hiện, từ từ nở rộ, ý niệm thanh tịnh lan tỏa vô biên."
+    },
+    "59": {
+      "issue": "Tên '弥勒' (Di Lặc) bị dịch nhầm thành 'Mật Lê'.",
+      "suggestion": "“Di Lặc!” Thiệu Huyền cùng Hy Nga ánh mắt ngưng trọng, mỗi người một tay ấn lên Thuyền Nhật Mạt."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1138,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "2": {
+      "issue": "Cụm từ 'di truyền cốt lõi' lạm dụng từ Hán Việt, không mượt trong văn phong tiên hiệp/huyền huyễn.",
+      "suggestion": "Đổi thành 'truyền thừa cốt lõi'."
+    },
+    "18": {
+      "issue": "Từ 'vận chuyển tiểu vũ trụ' dùng chưa chính xác trong ngữ cảnh tu luyện/năng lực.",
+      "suggestion": "Đổi thành 'vận chuyển tiểu vũ trụ' hoặc 'vận chuyển khí tức tiểu vũ trụ' thành 'vận chuyển tiểu vũ trụ'."
+    },
+    "22": {
+      "issue": "Từ 'tấu báo' mang văn phong cổ trang triều đình, không phù hợp bối cảnh thế giới hiện đại/giả tưởng.",
+      "suggestion": "Đổi thành 'bẩm báo'."
+    },
+    "24": {
+      "issue": "Cụm 'Cảnh vụ Tổng giám đốc cùng Tứ Đại Cự Đầu' cấu trúc Hán Việt cứng nhắc và lộn xộn.",
+      "suggestion": "Đổi thành 'Giám đốc cảnh sát và Tứ đại cự đầu'."
+    },
+    "28": {
+      "issue": "Lỗi chính tả 'Cảnh sát đường' do gõ nhầm từ chữ Hán hoặc convert.",
+      "suggestion": "Đổi thành 'Sở cảnh sát'."
+    }
+  }
+}

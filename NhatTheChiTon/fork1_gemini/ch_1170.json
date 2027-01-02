@@ -1,0 +1,57 @@
+{
+  "id": 1170,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "40": {
+      "issue": "Chinese line has duplicate verb “做做什么”。",
+      "suggestion": "改为 “苏孟，你究竟想做什么？”"
+    },
+    "41": {
+      "issue": "Chinese name typo “江吅东王氏”。",
+      "suggestion": "改为 “江东王氏”。"
+    },
+    "42": {
+      "issue": "Vietnamese translation “Bàn tay khổng lồ trắng nõn như ngọc” 用词不自然。",
+      "suggestion": "改为 “Bàn tay khổng lồ trắng như ngọc”。"
+    },
+    "47": {
+      "issue": "Vietnamese phrase “trả mối ác cảm” 用词不当。",
+      "suggestion": "改为 “trả thù” 或 “đền bù”."
+    },
+    "48": {
+      "issue": "Chinese typo “巨吅大损失”。",
+      "suggestion": "改为 “巨大损失”。"
+    },
+    "51": {
+      "issue": "Vietnamese “Tô Mạnh thế đã thành” 用词错误，應為 “Tô Mạnh đã thành”. 同时 “ít đắc tội” 表达不清。",
+      "suggestion": "改为 “Tô Mạnh đã thành, trước khi Đại Đế trở về thì nên ít gây tội với hắn.”"
+    },
+    "52": {
+      "issue": "Vietnamese “vọng đến từ ngoài trời” 用词略显别扭。",
+      "suggestion": "改为 “vọng đến từ ngoài trời”."
+    },
+    "54": {
+      "issue": "Vietnamese “Trong giọng nói” 与原文语境不符。",
+      "suggestion": "改为 “Trong lời nói”。"
+    },
+    "56": {
+      "issue": "Chinese typo “冇出神”。; Vietnamese “lâu lâu mới tỉnh lại khỏi trạng thái xuất thần” 表达不自然。",
+      "suggestion": "改为 “lâu lâu mới tỉnh lại”。"
+    },
+    "57": {
+      "issue": "Chinese typo “江吅东孙姓世家”。",
+      "suggestion": "改为 “江东孙姓世家”。"
+    },
+    "58": {
+      "issue": "Vietnamese “lúc này vừa đúng giờ ngọ mà trời tối sầm” 语序不顺。",
+      "suggestion": "改为 “lúc này vừa là giờ ngọ mà trời tối sầm”。"
+    },
+    "66": {
+      "issue": "Vietnamese “y hệt tên gia bộc” 用词错误。",
+      "suggestion": "改为 “giống tên gia bộc”。"
+    }
+  }
+}

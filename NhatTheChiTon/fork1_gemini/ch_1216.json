@@ -1,0 +1,77 @@
+{
+  "id": 1216,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 59,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "2": {
+      "issue": "Tên riêng '越子倾' bị dịch sai thành 'Vu Tử Khanh'.",
+      "suggestion": "Đổi 'Vu Tử Khanh' thành 'Việt Tử Khanh'."
+    },
+    "20": {
+      "issue": "Tên riêng '越子倾' bị dịch sai thành 'Việt Tử Khuynh'.; Cụm '从而再织当下状态和信息' dịch là 'từ đó tái trí trạng thái' nghe cứng và tối nghĩa.",
+      "suggestion": "Đổi 'tái trí' thành 'dệt lại' hoặc 'tái tạo'."
+    },
+    "24": {
+      "issue": "Cụm '始终缘悭一面' bị dịch sai nghĩa thành 'luôn duyên hờn một mặt'. '缘悭一面' là duyên mỏng không gặp mặt.",
+      "suggestion": "Đổi thành 'luôn vô duyên gặp mặt' hoặc 'luôn bỏ lỡ nhau'."
+    },
+    "25": {
+      "issue": "Từ '法垩门' (lỗi font chữ Hán '法垩门' thực chất là '法门') bị dịch là 'thuật xảo trá', chưa chuẩn xác với văn cảnh tiên hiệp.",
+      "suggestion": "Đổi thành 'pháp môn lấy xảo làm đường' hoặc 'pháp môn đi đường tắt'."
+    },
+    "31": {
+      "issue": "Cụm '传说长垩老' chứa chữ Hán rác '垩', dịch là 'Trường Ác Lão' là sai tên nhân vật hoặc từ ngữ.",
+      "suggestion": "Đổi thành 'trưởng lão Truyền Thuyết'."
+    },
+    "33": {
+      "issue": "Lỗi chính tả 'lão ụ hắc y'.",
+      "suggestion": "Sửa thành 'lão妪' thành 'lão phụ' hoặc 'lão bà'."
+    },
+    "34": {
+      "issue": "Lỗi chính tả 'lão ụ hắc y'.",
+      "suggestion": "Sửa thành 'lão phụ hắc y' hoặc 'lão bà hắc y'."
+    },
+    "36": {
+      "issue": "Lỗi chính tả 'lão ụ hắc y'.",
+      "suggestion": "Sửa thành 'lão phụ hắc y' hoặc 'lão bà hắc y'."
+    },
+    "39": {
+      "issue": "Lỗi chính tả 'lão ụ hắc y'.",
+      "suggestion": "Sửa thành 'lão phụ hắc y' hoặc 'lão bà hắc y'."
+    },
+    "40": {
+      "issue": "Dịch nhầm chữ 'nhân ấu' (nhân ngẫu/con rối) từ từ '人偶'.",
+      "suggestion": "nàng lại trở thành một “con rối” hoàn mỹ vô khuyết"
+    },
+    "43": {
+      "issue": "Câu gốc '祂们犹是如此' dịch thành 'Nguyện Ngài còn như vậy' là sai nghĩa và cứng nhắc.",
+      "suggestion": "Đến các vị ấy còn như vậy, huống hồ là Tô Mạnh?"
+    },
+    "44": {
+      "issue": "Cụm 'phủ thủ lập tại đó' lậm cấu trúc Hán Việt, không tự nhiên.",
+      "suggestion": "Mạnh Kỳ chắp tay đứng lặng, vẫn đang suy nghĩ cách vượt qua..."
+    },
+    "45": {
+      "issue": "Giữ nguyên cụm 'trường hà đông khứ' là lọt tiếng Hán, chưa chuyển ngữ hoàn toàn.",
+      "suggestion": "Trước mắt hắn là dòng sông dài hướng về đông, cuồn cuộn chảy..."
+    },
+    "49": {
+      "issue": "Từ 'Quả垩然如此' có lỗi gõ phìa chữ Hán, và 'diệt thế thạch tinh' nên dịch thuần Việt hơn.",
+      "suggestion": "“Quả nhiên là như vậy... ngay cả vẫn thạch diệt thế, tà ma xâm nhập cũng đều được tính toán..."
+    },
+    "50": {
+      "issue": "Lặp từ 'nhưng không thấy ... cũng không thấy' lủng củng.",
+      "suggestion": "Suy nghĩ vừa nảy sinh đã bị chặn đứng, nhưng Mạnh Kỳ vốn không vui mừng nay cũng chẳng hề chán nản:"
+    },
+    "51": {
+      "issue": "Cụm 'gợn lên gợn sóng và con sóng' lủng củng, lặp nghĩa.",
+      "suggestion": "thì có thể như tảng đá lớn ném vào ao, làm dấy lên những gợn sóng lăn tăn..."
+    },
+    "57": {
+      "issue": "Cụm 'làm bài trên đó' là dịch thô từ '做文章' (làm văn chương / làm rùm beng / lợi dụng thủ đoạn).",
+      "suggestion": "có thể lợi dụng điểm này không?"
+    }
+  }
+}

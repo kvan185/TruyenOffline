@@ -1,0 +1,29 @@
+{
+  "id": 1206,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "25": {
+      "issue": "Tên nhân vật '俞景华' bị dịch nhầm thành 'Do Cảnh Hoa' (chữ 俞 ở đây là họ Du).",
+      "suggestion": "Du Cảnh Hoa"
+    },
+    "29": {
+      "issue": "Tên nhân vật '俞景华' bị dịch nhầm thành 'Do Cảnh Hoa'.",
+      "suggestion": "Du Cảnh Hoa"
+    },
+    "33": {
+      "issue": "Tên nhân vật '俞景华' bị dịch nhầm thành 'Do Cảnh Hoa'.",
+      "suggestion": "Du Cảnh Hoa"
+    },
+    "34": {
+      "issue": "Tên nhân vật '俞景华' bị dịch nhầm thành 'Do Cảnh Hoa'.",
+      "suggestion": "Du Cảnh Hoa"
+    },
+    "48": {
+      "issue": "Dịch '卑鄙无耻' thành 'thấp hèn vô sỉ' chưa sát ngữ cảnh chửi rủa trong võ hiệp tiên hiệp, thường dùng 'vô sỉ đê tiện' hoặc 'ti tiện vô sỉ'.",
+      "suggestion": "Lục Đạo vẫn đê tiện vô sỉ như mọi khi!"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": 1148,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "0": {
+      "issue": "Dòng 40: Phiên âm tiếng Việt không khớp với chữ Hán; \"啰\" được dịch là \"la\" thay vì \"luó\".",
+      "suggestion": "Sửa thành \"A, luó, bǐ, zhě, nà\" hoặc giữ nguyên âm Hán: \"A, luó, bǐ, zhě, nà\"."
+    },
+    "1": {
+      "issue": "“Nham nghiệt” dịch sai nghĩa của 妖孽 (yêu tộc).; Dòng 41: Dịch sai \"中指\" (ngón giữa) thành \"ngón giữa\" nhưng trong tiếng Việt thường gọi là \"ngón trỏ\"; cấu trúc \"vì thế mà\" cứng.",
+      "suggestion": "Sửa thành \"Một tay nâng lên, ngón cái chạm ngón trỏ, người xem vì vậy mà mỉm cười.\""
+    },
+    "2": {
+      "issue": "Dòng 43: Câu \"có chỉ thiên xúc địa duy ngã độc tôn\" lủng lẳng, không rõ nghĩa; cần tách dấu câu.",
+      "suggestion": "Sửa thành \"có chỉ thiên, xúc địa, duy ngã độc tôn\"."
+    },
+    "3": {
+      "issue": "“Oanh long!” không phản ánh âm thanh 轰隆！ (tiếng gầm).; Dòng 45: Dùng từ \"lực lượng\" không phù hợp, nên dùng \"sức mạnh\"; cụm \"cửu cửu quy nhất\" lặp lại không cần.",
+      "suggestion": "Sửa thành \"hợp nhất với sức mạnh Như Lai Thần Chưởng\"."
+    },
+    "4": {
+      "issue": "Dòng 51: Từ \"đón\" không đúng ngữ cảnh; nên dùng \"đối\" hoặc \"đối mặt\".",
+      "suggestion": "Sửa thành \"đối với Như Lai Thần Chưởng cửu cửu quy nhất mà chém xuống.\""
+    },
+    "5": {
+      "issue": "Câu “Huy Quang gắng sức vùng vẫy đứng dậy” lủng lẳng, không đúng nghĩa của 竭力挣扎站起.; Dòng 53: Dịch câu \"再吃俺老孙一棒！\" không chính xác; nghĩa là \"Ăn tiếp một gậy nữa của ta, Lão Tôn!\"",
+      "suggestion": "Sửa thành \"Ăn tiếp một gậy nữa của ta, Lão Tôn!\""
+    },
+    "6": {
+      "issue": "Dòng 54: Nhiều lỗi dịch: \"Cao không\" nên là \"Không gian cao\"; \"kinh thiên\" không hợp nghĩa; \"địa hỏa phong thủy tứ liệt\" lủng lẳng; cấu trúc câu rối rắm.",
+      "suggestion": "Sửa thành: \"Không gian cao tối tăm, như quy hư vô, không còn không gian, cũng dường như không còn thời gian. Mạnh Kỳ không còn nhìn thấy cảnh giao đấu ở đó nữa, chỉ nghe tiếng ầm ầm vang dội. Linh Sơn bán không hoàn toàn sụp đổ, tầng tầng sụp xuống, địa hỏa phong thủy tứ liệt liền bị hư ám nuốt chửng, từng đóa hoa quang rực rỡ tựa như thần sứ đẹp nhất, dải sét bùng phát, chiếu sáng Linh Sơn sắp hủy diệt; chúng đều ôm trọn một tầng thiên địa, nhưng tầng thiên địa này vừa khai mở đã rơi vào phá diệt, hoa rơi sét tiêu.\""
+    },
+    "7": {
+      "issue": "Dòng 55: Cụm \"sắc mặt không kìm được mà tái nhợt\" không chuẩn; \"tái nhợt\" không có nghĩa.",
+      "suggestion": "Sửa thành \"sắc mặt không kìm được mà nhợt nhạt\"."
+    },
+    "8": {
+      "issue": "Dòng 56: \"liên thủ\" không đúng, nên là \"liên hợp\" hoặc \"liên minh\".",
+      "suggestion": "Sửa thành \"bọn họ liên hợp\"."
+    },
+    "9": {
+      "issue": "Dòng 57: \"nguy cục\" là lỗi chính tả; đúng là \"nguy cơ\".",
+      "suggestion": "Sửa thành \"vượt qua nguy cơ\"."
+    },
+    "10": {
+      "issue": "“Kim Cốt Bang như con chim én trở về tổ” dịch sai  游子归家 (người lữ hành trở về nhà).; Dòng 59: Cụm \"chém về phía bán không dư ba\" lủng lẳng, không rõ nghĩa.",
+      "suggestion": "Sửa thành \"chém về phía không gian còn lại\"."
+    },
+    "11": {
+      "issue": "Dòng 63: \"thanh bào phiêu đãng\" không chuẩn; nên là \"thanh bào phiêu lãng\".",
+      "suggestion": "Sửa thành \"Mạnh Kỳ thanh bào phiêu lãng\"."
+    },
+    "12": {
+      "issue": "Dòng 67: Dịch sai \"玉虚掌教\" thành \"Ngọc Hư chưởng giáo\"; nên là \"Đạo giáo Tô Mạnh\"; \"đảo tảo\" là lỗi, đúng là \"hoành tảo\".",
+      "suggestion": "Sửa thành \"vạn vạn không ngờ Đạo giáo Tô Mạnh còn có bảo vật đáy hòm như vậy, đơn giản có thể hoành tảo chư thiên vạn giới hiện tại, tự mình cùng hắn tổ đội là đang đùa giỡn sao?\""
+    },
+    "13": {
+      "issue": "“Kiêu ngạo như Thái Ly” dịch sai từ 骄傲如太离; “vẻ kích động hiếm thấy” không tự nhiên.; Dòng 70: Dấu ngoặc mở \"(\" không có dấu đóng; \"bình tĩnh lại\" không cần \"lại\".",
+      "suggestion": "Sửa thành \"... nhưng cuối cùng vẫn bình tĩnh.\" và xóa dấu ngoặc mở."
+    },
+    "16": {
+      "issue": "Câu “cũng không hề nể nang” không đúng nghĩa của 也丝毫不手软 (không hề nhượng bộ).",
+      "suggestion": "Dịch là “cũng không hề nhượng bộ”."
+    },
+    "17": {
+      "issue": "Dịch “vô hài Hoàng Hạc Toàn, kiếm độc bạo” không khớp với 黄垩泉骸骨、霸王绝刀.",
+      "suggestion": "Dịch là “dựa vào hài hài Hoàng Hạc Toàn, kiếm độc Bạo Vương và võ đạo của mình”."
+    },
+    "18": {
+      "issue": "“Ta đéo” là thô tục, không phù hợp với ngữ cảnh và không phản ánh 我垩艸 (ta ảo).",
+      "suggestion": "Dùng “Ta ảo” hoặc “Ta đây”."
+    },
+    "22": {
+      "issue": "Câu dịch “Kim Hoàng để Sa Vô Tịch sớm khiêng thi thể bí ẩn trong Vạn Phật Đại Trận ra ngoài” không đúng nghĩa của 原文, gây hiểu lầm.",
+      "suggestion": "Dịch là “Kim Hoàng để Sa Vô Tịch sớm mang ra thi thể bí ẩn trong Vạn Phật Đại Trận”."
+    },
+    "25": {
+      "issue": "“Tam Giới Vạn Phương Ta Vi Tôn” dịch sai cụm 三界万方我为尊 (tôi là chúa tể của ba giới và vạn phương).",
+      "suggestion": "Dịch là “tôi là chúa tể của ba giới và vạn phương”."
+    },
+    "28": {
+      "issue": "“kẻ chưa tới Truyền Thuyết” không chính xác, nên là “kẻ chưa đạt tới truyền thuyết”.",
+      "suggestion": "Sửa thành “kẻ chưa đạt tới truyền thuyết”."
+    },
+    "32": {
+      "issue": "Câu dịch “thăm dò vào chỗ thâm vi” lủng lẳng, không phản ánh 原文 “探入幽微”.",
+      "suggestion": "Dịch là “khảo sát vào những khu vực sâu thẳm”."
+    },
+    "34": {
+      "issue": "“đường tinh tuyến rực rỡ mà mình nhận ra” không tự nhiên, dịch không đúng “璀璨星线”.",
+      "suggestion": "Dịch là “một dải sao lấp lánh”."
+    },
+    "37": {
+      "issue": "Nhiều từ dịch sai: “Kim Chi Đại Bằng Minh Vương” (金翅大鹏明王) và “đầu búi năm búi trí tuệ” (头挽五大智慧髻).",
+      "suggestion": "Dùng “Kim Chi Đại Bàng Minh Vương” và “với năm búi trí tuệ”."
+    },
+    "38": {
+      "issue": "Bản dịch quá lỏng lẻo, nhiều cụm từ không đúng nghĩa (ví dụ: “ngọn lửa trên cao cuộn lên, thu lại” cho 高空火海一卷，收了起来).",
+      "suggestion": "Dịch lại toàn bộ câu: “Trong chớp mắt, khi ánh sáng thuần khiết xuất hiện, lửa trên cao cuộn lên, thu lại, biến thành áo choàng đỏ rực, bao quanh một con khỉ vàng dữ dội; nó đội vương miện tím vàng lông chim phượng, mặc áo giáp sắt vàng, chân đi trên giày mây tơ, mắt bắn ra hai tia sáng vàng, xuyên thấu ánh sáng thuần khiết, rồi nâng Kim Cốt Bang, hiện ra pháp thiên tượng địa, đặt chân xa Linh Sơn, đầu trên trời cao, khí thở dữ dội, uy lực khủng khiếp, khiến không gian tự nứt, mỗi vết nứt mở ra các vũ trụ, các thế giới khác nhau, những bóng hình trở lại.”"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": 1218,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "8": {
+      "issue": "Lỗi chính tả 'lão ụ'",
+      "suggestion": "lão bà"
+    },
+    "12": {
+      "issue": "Sai tên riêng 'Việt tử Khuynh' và trật tự cấu trúc",
+      "suggestion": "Việt Tử Khuynh không còn là búp bê nữa, trong mắt ngọn lửa điên cuồng bốc lên, như đang tranh cãi với người mà nói:"
+    },
+    "15": {
+      "issue": "Lỗi chính tả 'lão ụ', 'đứa' thừa chữ, và cụm từ Hán Việt bị cắt xén",
+      "suggestion": "Báo Thân Lực Sĩ hiển hiện, tiêu trừ tiếng ồn, lão bà áo đen nhíu mày bạc, tự nói tự nghe: \"Với nghiên cứu của chúng ta về sông số mệnh, có thể xác nhận rằng ngoài bỉ ngạn hoặc những kẻ kiệt xuất chủ tu thời gian đại đạo của cảnh giới Tạo Hóa, không ai có thể hoành độ thành công..."
+    },
+    "18": {
+      "issue": "Lỗi dùng từ 'đối với' lậm văn phong hiện đại/ngoại ngữ",
+      "suggestion": "Nói đến đây, sắc mặt hắn trở nên nghiêm túc, bảo lão bà áo đen cùng các trưởng lão đệ tử xung quanh rằng:"
+    },
+    "19": {
+      "issue": "Lỗi chính tả 'lão ụ'",
+      "suggestion": "Lão bà áo đen miễn cưỡng gật đầu"
+    },
+    "20": {
+      "issue": "Dịch sai tên địa danh/sông ngòi (Sát Mệnh Chi Hà thay vì sông Số Mệnh)",
+      "suggestion": "Đây chính là \"Sông Số Mệnh\" từng khiến bao thế hệ cường giả của Chỉ Hư Sơn phải đau đầu!"
+    },
+    "21": {
+      "issue": "Dịch sai tên sông ngòi",
+      "suggestion": "Sau khi vượt qua sông Số Mệnh, Mạnh Kỳ cảm thấy đầu óc đau nhức như muốn nứt ra..."
+    },
+    "27": {
+      "issue": "Dịch sai tên sông ngòi",
+      "suggestion": "Có người dùng diệu pháp lách qua sông Số Mệnh, đến đây và tiến hành phá hoại?"
+    },
+    "28": {
+      "issue": "Hành văn lủng củng, lậm cấu trúc",
+      "suggestion": "Hoặc đơn giản là vị đại nhân vật bỉ ngạn nào đó? Tuy nhiên, với năng lực của bỉ ngạn đại nhân vật, cách vô vàn thời gian, chỉ cần búng tay một cái là có thể san bằng nơi này, khiến chẳng còn gì tìm thấy."
+    },
+    "40": {
+      "issue": "Từ 'giao thông' trong ngữ cảnh tu tiên võ hiệp thường dùng sai nghĩa (communication/giao lưu ở đây mang ý liên lạc, kết nối), 'hồi truy' thuần Hán Việt cứng nhắc.",
+      "suggestion": "Các phiến ngọc sau xác nhận suy đoán của hắn, có các chữ như “cố thông”, “hồi tưởng”, “quá khứ”, “tương lai”… nhưng cũng chỉ còn lại bấy nhiêu, hoàn toàn không nhìn ra nội dung cụ thể, khiến Mạnh Kỳ vô cùng tiếc nuối thở dài."
+    },
+    "43": {
+      "issue": "Chữ '冇' trong bản Trung là lỗi gõ phì từ, nghĩa chuẩn là '陨落' (vận lạc/tọa hóa/ngã xuống). Dùng 'diệt vong' chưa sát nghĩa Phàm nhân/Tiên hiệp.",
+      "suggestion": "“……Truyền thuyết sau khi Tạo Hóa ngã xuống, giữa thiên địa thường vẫn còn lưu lại dấu vết, gánh vác vận thế nhất định, Bỉ Ngạn cũng thế, Hạo Thiên Thượng Đế cùng Đông Hoàng Thái Nhất thời Thái Cổ, Hậu Thổ Thiên Đế thời Thượng Cổ, v.v., vẫn còn sót lại……”"
+    },
+    "45": {
+      "issue": "Đại từ xưng hô 'Dư' giữ nguyên Hán Việt nhưng đoạn văn đang dịch thoát, kết cấu 'chế thành một vật, đặt tại nơi ngủ say' có phần lậm cấu trúc Hán.",
+      "suggestion": "“……Ta chém đứt tay trái, luyện thành một vật, đặt ở nơi mình chìm vào giấc ngủ, để cảm ứng và tìm kiếm những dấu vết ấn ký kia……”"
+    },
+    "46": {
+      "issue": "'Kinh qua mấy vạn năm, dư được đánh thức...' câu văn hơi cứng, xưng hô 'dư' có thể chuyển về 'ta' hoặc 'bổn tọa' tùy sắc thái ngữ cảnh.",
+      "suggestion": "“Trải qua mấy vạn năm, ta từ trong giấc ngủ say bị đánh thức, hóa ra việc tìm kiếm lâu nay cuối cùng cũng có thu hoạch!”"
+    },
+    "47": {
+      "issue": "Cấu trúc 'dư Bỉ Ngạn có thể kỳ vọng' hoặc 'dư có thể kỳ vọng vào Bỉ Ngạn' lậm văn phong convert.",
+      "suggestion": "“Nếu có thể nghiên cứu thấu triệt những vết tích ấn ký này, Bỉ Ngạn trong tầm tay!”"
+    },
+    "49": {
+      "issue": "Cụm 'toàn bộ là thương tích, hoang tàn' nghe không thuận tai trong tiếng Việt khi miêu tả cảnh vật đổ nát.",
+      "suggestion": "Đôi mắt Mạnh Kỳ ẩn chứa vẻ ngưng trọng, lại lần nữa quan sát xung quanh, vẫn chỉ thấy một mảnh tiêu điều, hoang tàn."
+    }
+  }
+}

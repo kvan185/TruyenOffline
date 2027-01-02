@@ -1,0 +1,69 @@
+{
+  "id": 1205,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "2": {
+      "issue": "Tên nhân vật/địa điểm dịch sai: 'họ Ruan' (阮家 - Nguyễn gia), 'ngọc vũ cung' (玉宇琼楼 - ngọc vũ quỳnh lâu)",
+      "suggestion": "Sửa lại thành 'họ Nguyễn', 'ngọc vũ quỳnh lâu'."
+    },
+    "3": {
+      "issue": "Dịch nhầm tên nhân vật 何暮 thành Hạc Mộ",
+      "suggestion": "Đổi Hạc Mộ thành Hà Mộ."
+    },
+    "5": {
+      "issue": "Dịch nhầm tên nhân vật 方华吟 thành Phương Hoa ngâm",
+      "suggestion": "Đổi Phương Hoa ngâm thành Phương Hoa Diên (hoặc Phương Hoa Ngâm tùy theo quy ước dịch tên, nhưng ở đoạn dưới dịch là Phương Hoa Diên, cần thống nhất)."
+    },
+    "14": {
+      "issue": "Dịch sai cụm '赴汤蹈火' (phụ thang đạo hỏa) và '油锅' (vạc dầu) thành 'phò tang đạo hỏa', 'dầu cao'",
+      "suggestion": "Sửa thành 'phụ thang đạo hỏa, lên đao sơn xuống vạc dầu'."
+    },
+    "20": {
+      "issue": "Dịch sai tên nhân vật 何暮 thành Hà Mộ, 'hải não' lạm dụng từ Hán Việt",
+      "suggestion": "Sửa Hà Mộ thành Hà Mộ (hoặc giữ nhất quán), 'hải não' thành 'đầu óc' hoặc 'tâm trí'."
+    },
+    "21": {
+      "issue": "Từ 'bất giác' không hợp ngữ cảnh 'không hiểu'",
+      "suggestion": "Sửa thành 'không hiểu' hoặc 'thắc mắc'."
+    },
+    "27": {
+      "issue": "Cụm 'phạm vi ký hiệu chung của vạn giới hiện nay' dịch sai nghĩa chữ 万界通识符",
+      "suggestion": "Sửa thành 'Vạn Giới Thông Thức Phù'."
+    },
+    "28": {
+      "issue": "Lỗi ngữ pháp 'trong时光里'",
+      "suggestion": "Sửa thành 'trong thời gian'."
+    },
+    "34": {
+      "issue": "Giữ nguyên tiếng Anh 'Laplace’s Demon' kết hợp phiên âm Hán-Việt trong ngoặc đơn gây gượng gạo trong truyện tiên hiệp",
+      "suggestion": "Chỉ dùng phiên âm 'Yêu tinh Laplace' hoặc 'Ác ma Laplace'."
+    },
+    "40": {
+      "issue": "Dịch sai tên nhân vật '哮天犬' thành 'Hào Thiên Kiên', phải là 'Hao Thiên Khuyển'.",
+      "suggestion": "chỉ có Hao Thiên Khuyển mất một lúc lâu"
+    },
+    "41": {
+      "issue": "Dịch sai đại từ '为师' (vi sư - ta/ta làm thầy) thành 'tại hạ'.",
+      "suggestion": "tổng hợp lại giao cho vi sư làm lần thẩm tra cuối cùng."
+    },
+    "42": {
+      "issue": "Dịch sai tên nhân vật '何暮' thành 'Hạc Mộ' (trong câu 40 đã dịch đúng là Hà Mộ).",
+      "suggestion": "Hà Mộ và các đệ tử lập tức đáp lời."
+    },
+    "46": {
+      "issue": "Dịch lủng củng và sai trật tự cụm '他我印记' (Tha Ngã ấn ký), không nên tách rời và dịch ngược nghĩa thành 'hắn ngã ấn ký'.",
+      "suggestion": "để lại “Tha Ngã ấn ký” trong mỗi bong bóng vũ trụ được phát hiện."
+    },
+    "55": {
+      "issue": "Thiếu giới từ trong cấu trúc '勾勒于了左手那张宝座' (hiện ra ở chiếc ngai vàng bên trái).",
+      "suggestion": "một bóng người hiện ra ở chiếc ngai vàng bên trái"
+    },
+    "63": {
+      "issue": "Dịch thừa từ và lủng củng cụm '留下了一个又一个他我印记' thành 'để lại từng dấu ấn 'ngã' một'.",
+      "suggestion": "để lại từng đạo Tha Ngã ấn ký"
+    }
+  }
+}

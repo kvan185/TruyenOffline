@@ -1,0 +1,53 @@
+{
+  "id": 1149,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 1,
+  "flagged_count": 11,
+  "flagged": {
+    "40": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại; Câu dịch \"trăm thước sào đầu\" không truyền đạt đúng nghĩa của 成语 \"百尺竿头\"; \"cái mạnh nhất\" và \"cái mạnh hơn\" dùng đại từ không phù hợp.",
+      "suggestion": "Dịch lại: \"... họ cuối cùng cũng hiểu rằng ngay cả khi đã đứng trên đỉnh cao, vẫn có thể tiến thêm một bước nữa; không có người mạnh nhất, chỉ có người mạnh hơn.\""
+    },
+    "41": {
+      "issue": "Thiếu đối tượng sau \"thoát khỏi\"; cấu trúc \"bản chất cao siêu của nó thật không thể sánh bằng\" cứng và lủng lẳng.",
+      "suggestion": "Dịch lại: \"Dẫu vậy, quái vật vẫn có thể thoát khỏi sự kiềm chế; bản chất siêu việt của nó không thể sánh được với bất cứ điều gì.\""
+    },
+    "42": {
+      "issue": "\"màu thanh kim\" không phản ánh màu \"青金色\" (xanh lam kim); \"lòng bàn tay chứa đựng từng tầng Tịnh Độ\" là câu cứng.",
+      "suggestion": "Dịch lại: \"Đột nhiên, một bàn tay khổng lồ màu xanh lam kim từ hư vô thò ra, lòng bàn tay chứa đầy Tịnh Độ, bao dung Tam Giới và Mười Phương, ngay lập tức ấn lên thân quái vật kim quang.\""
+    },
+    "43": {
+      "issue": "Cụm \"thịt nát tro bay khói tan\" không mạch lạc.",
+      "suggestion": "Dịch lại: \"Một tiếng \"bốp\", quái vật hóa thành thịt băm, thịt băm lại biến thành thịt nát và tan biến thành khói.\""
+    },
+    "47": {
+      "issue": "Cụm \"thân thể đứt đuôi\" dịch không chính xác nghĩa của \"断尾之躯\".",
+      "suggestion": "Dịch lại: \"Ngươi có thân thể bị cắt đuôi, ta có thân thể Phật Tổ!\""
+    },
+    "48": {
+      "issue": "Câu \"yêu khí xung thiên từ gần đó phun trào mà ra\" không rõ nghĩa; cấu trúc lủng lẳng.",
+      "suggestion": "Dịch lại: \"Mạnh Kỳ chưa kịp suy nghĩ, liền cảm nhận được yêu khí xung thiên bốc lên từ gần đó, biến bốn phía thành một khung cảnh mờ ảo, u ám.\""
+    },
+    "49": {
+      "issue": "Từ \"ngang ngược\" không phản ánh nghĩa của \"健壮强横\"; cách diễn đạt còn lủng lẳng.",
+      "suggestion": "Dịch lại: \"Từ hố lớn do Kim Cốt Bàng để lại, một bóng đen khổng lồ bước ra đầu tiên, thân hình cường tráng, mạnh mẽ, đầu mọc sừng trâu; mỗi bước chân như chấn động vạn giới, khiến Mạnh Kỳ bản năng nín thở.\""
+    },
+    "51": {
+      "issue": "Cụm \"ngẩng đầu nhìn lên\" lặp ý; nên dùng một trong hai.",
+      "suggestion": "Dịch lại: \"Bóng đen ngẩng đầu, cười ha hả, lộ ra hai hàng răng trắng muốt, lấp lánh:\""
+    },
+    "53": {
+      "issue": "Từ \"kích động\" không phù hợp với ngữ cảnh, nên dùng \"hưng phấn\"; câu hơi cứng.",
+      "suggestion": "Dịch lại: \"‘Bình Thiên Đại Thánh!’ Nghe câu nói ấy, Phi Tưởng thốt lên, La Già Huy Quang cùng các yêu thần khác cũng bộc lộ vẻ hưng phấn, vì đây đều là những Đại Thánh trong truyền thuyết!\""
+    },
+    "54": {
+      "issue": "Từ \"đờ đẫn\" không đúng nghĩa; nên dùng \"bối rối\" hoặc \"ngơ ngác\".",
+      "suggestion": "Dịch lại: \"Nghe thấy ‘tuyên bố’ của Ngưu Ma Vương, Mạnh Kỳ lập tức tỉnh lại từ sự chấn động, khóe miệng co giật nhẹ, mặt đầy bối rối, không kìm được tay trái chống trán, khẽ thở dài tự lẩm bẩm:\""
+    },
+    "55": {
+      "issue": "Câu chưa đóng ngoặc và dấu ngoặc kép không khép; thiếu phần kết thúc câu.",
+      "suggestion": "Hoàn chỉnh: \"‘Phong cách quê mùa…’\""
+    }
+  }
+}

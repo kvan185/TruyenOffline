@@ -1,0 +1,49 @@
+{
+  "id": 1177,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 71,
+  "auto_qc_count": 0,
+  "flagged_count": 10,
+  "flagged": {
+    "8": {
+      "issue": "Dịch sai '花纹' (hoa văn) thành 'Hình hoa', '撑天神山' dịch thiếu, '大魔' hoặc '神使' lọt 'Huy Ấn Phán Trời' (lệch tên Phiên Thiên Ấn), '时代前' (上个纪元) dịch là 'thời đại trước' (sầu muộn - lệch nghĩa 沧桑).",
+      "suggestion": "Hoa văn cổ xưa của Phiên Thiên Ấn lóe lên, bao quanh thân ấn, thân ấn mang theo khí tức tang thương như thời đại trước..."
+    },
+    "15": {
+      "issue": "Lỗi dịch tên thần sử ('Thần Thánh Tối Cao', 'Thủa Đèn', 'Cuộn Rèm'), lọt tên sai 'Huy Ấn Phán Trời', dịch sai '无言' thành 'không một lời lẽ'.",
+      "suggestion": "Đập vỡ xoáy ốc, tan rã thanh quang, Phiên Thiên Ấn bay lên rồi lại giáng xuống, đập về phía Phụng Điển, Chưởng Đăng, Bảo Bình và Cuộn Rèm bốn đại thần sử, không hề dây dưa, ra tay không chút lưu tình!"
+    },
+    "26": {
+      "issue": "Dịch nhầm '金箍棒' (Kim Cô Bổng) thành 'Kim Cốt Bang'.",
+      "suggestion": "Đúng lúc Sa Ngộ Tịnh bị đè nén đến mức khó cử động, chỉ có thể trơ mắt nhìn Phiên Thiên Ấn giáng xuống, trước mắt bỗng có một cây Kim Cô Bổng từ trong hư không chui ra, đập vào bên cạnh Phiên Thiên Ấn, đánh cho nó khựng lại."
+    },
+    "32": {
+      "issue": "Dịch '二十七州疆域' (cương vực 27 châu) thành 'vùng đất bảy mươi bốn tỉnh'.",
+      "suggestion": "Mà phá vỡ bức tranh cuộn chẳng khác nào trực tiếp đối kháng với cốt lõi Chân Thực Giới, đối kháng với cương vực hai mươi bảy châu..."
+    },
+    "38": {
+      "issue": "Dịch lủng củng và sai tên '封天台' (Phong Thiên Đài) thành 'Đình Thiên Đài', '锦绣山河图' (Cẩm Tú Sơn Hà Đồ) thành 'Bản đồ Cẩm Tú Sơn sông hồ'.",
+      "suggestion": "Cẩm Tú Sơn Hà Đồ trên Phong Thiên Đài dựa vào quyền b柄 Nhân Hoàng, tương ứng với các châu trong cương vực, một khi không thuộc Đại Chu quản hạt, lập tức sẽ không thể cộng hưởng và quán thông, nếu cuối cùng chỉ còn lại một nơi như Trường Lạc, vậy Cẩm Tú Sơn Hà Đồ búng tay một cái là phá vỡ!"
+    },
+    "39": {
+      "issue": "Dịch sai '人种袋' (Nhân Chủng Đại - túi Nhân Chủng) thành 'Nhân Chủng Đai'.",
+      "suggestion": "Di Lặc thu lại bàn tay và Nhân Chủng Đại, mỉm cười nói: “Cao thí chủ, Phật quốc cũng sẽ hiện thế.”"
+    },
+    "42": {
+      "issue": "Dịch sai thứ tự và tên nhân vật: 妖族鹏魔王 (Yêu tộc Bằng Ma Vương) bị dịch thành 'Vương Phong Ma Vương của yêu tộc'.",
+      "suggestion": "Thay 'Vương Phong Ma Vương của yêu tộc' thành 'Bằng Ma Vương của yêu tộc'."
+    },
+    "48": {
+      "issue": "Dịch sai tên bảo vật 番天印 thành 'Huy Ấn Phán Trời'. Bảo vật này đã có tên chuẩn là Phiên Thiên Ấn.; Cụm từ 'thiên phong đạo cốt' lậm Hán, tiếng Việt chuẩn là 'tiên phong đạo cốt'.",
+      "suggestion": "Thay 'thiên phong đạo cốt' thành 'tiên phong đạo cốt'."
+    },
+    "61": {
+      "issue": "Dịch sai nghĩa từ 渊源 (duyên nguyên/nguồn gốc/quan hệ sâu xa) thành 'duyên cừu' (duyên nợ và thù hận). Vô Sinh Lão Mẫu và Ngọc Hư nhất mạch có quan hệ sâu xa/thâm nguồn chứ không phải thù hận.",
+      "suggestion": "Thay 'có chút duyên cừu' thành 'có chút duyên phận' hoặc 'có chút thâm tình/gốc gác'."
+    },
+    "68": {
+      "issue": "Lỗi dịch tên kiếp nạn: 历经波劫 (lịch kinh ba kiếp / trải qua sóng gió kiếp nạn) bị dịch thành 'Kinh qua Ba Tà'.",
+      "suggestion": "Thay 'Kinh qua Ba Tà' thành 'Trải qua kiếp nạn'."
+    }
+  }
+}
