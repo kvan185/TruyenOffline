@@ -1,0 +1,97 @@
+{
+  "id": 1260,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 77,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "0": {
+      "issue": "Sai tên riêng do nhầm lẫn giữa Tôn Vũ và Tô Mạnh",
+      "suggestion": "Nhận thấy của Tôn Vũ"
+    },
+    "1": {
+      "issue": "Nhầm lẫn nhân vật Tôn Vũ thành Tô Mạnh",
+      "suggestion": "Bậc đá phủ rêu xanh, lối nhỏ dẫn vào thầm lặng, quanh co bảy vòng tám khúc; khi Tôn Vũ bước vào núi, mắt ngay mất dấu Ngọc Hư Cung, thực sự như không nhận ra mặt thật của núi Lô, cảm giác trang nghiêm, uy nghi tự nhiên dâng lên."
+    },
+    "6": {
+      "issue": "Nhầm lẫn nhân vật Tô Mạnh thành Tôn Vũ",
+      "suggestion": "Lại một bước nữa, Tôn Vũ thấy đạo quan đột nhiên u ám, bốn phía không gian lượn lờ, vặn vẹo, như có linh tính riêng; khoảng cách vốn bất biến lúc này gần trong gang tấc, lúc khác lại xa như chân trời."
+    },
+    "22": {
+      "issue": "Nhầm lẫn nhân vật Tôn Vũ thành Tô Mạnh",
+      "suggestion": "Tôn Vũ sợ hãi nhảy lên, theo tiếng nhìn, chỉ thấy loài cây vẫy cành lá khắp thân, sống dậy."
+    },
+    "25": {
+      "issue": "Dịch sai từ lóng hoặc sai nghĩa gốc đoạn nói về Ngọc Hư Cung",
+      "suggestion": "Đại Thanh Căn nghe vậy liền cười tít mắt: “Ha ha, không cần xưng hô sư huynh với ta, ta chỉ là tên môn phòng nhỏ bé của Ngọc Hư Cung, thuở trước từng nghe đạo dưới trướng Nguyên Thủy Thiên Tôn đại lão gia, nay phụ trách việc chuyển phát Ngọc Hư, thỉnh thoảng quản lý một phần công năng của Vạn Giới Thông Thức Cầu, sau này còn phải gọi ngươi một tiếng tiểu lão gia đấy.”"
+    },
+    "34": {
+      "issue": "Lỗi ngữ pháp tiếng Việt đại từ nhân xưng",
+      "suggestion": "“Ngươi phải gọi ta là sư huynh!”"
+    },
+    "36": {
+      "issue": "Dịch cứng nhắc",
+      "suggestion": "Tôn Vũ run rẩy một cái, sau đó vui vẻ nói: “Gặp qua Hạo Thiên sư huynh.”"
+    },
+    "37": {
+      "issue": "Dịch cứng cấu trúc Trung Hoa",
+      "suggestion": "Trực tiếp có một vị Truyền Thuyết đại năng làm sư huynh, khí phái của Ngọc Hư Cung đủ thấy là thế nào!"
+    },
+    "42": {
+      "issue": "Câu dịch lủng củng, dùng từ 'não' không tự nhiên trong văn phong võ hiệp, 'lễ nghi dâng lễ' sai nghĩa.",
+      "suggestion": "Trong lúc suy nghĩ rối ren, Tôn Vũ dùng lý trí đè nén cảm xúc, hít sâu một hơi, đem ký ức quá khứ phong ấn trong sâu thẳm tâm trí, hai gối quỳ rạp, hành đại lễ bái kiến:"
+    },
+    "47": {
+      "issue": "Dịch sai 'tại hạ' (tự xưng khiêm tốn của người ngoài) cho ngôi '为师' (vì thầy/ta là thầy).",
+      "suggestion": "“Kẻ bái nhập Ngọc Hư Cung, cần tuân thủ bảy điều giới luật: Thứ nhất, không được khi sư diệt tổ; thứ hai, không được làm điều phi pháp; thứ ba…… Nếu có vi phạm, đừng trách vi sư tự tay thanh lý môn hộ. Những giới luật trên, ngươi có nguyện tuân thủ không?”"
+    },
+    "50": {
+      "issue": "Dịch lủng củng 'đối diện tượng pho tượng'.",
+      "suggestion": "“Rất tốt, hướng về phía tượng phổ khai phái tổ sư Nguyên Thủy Thiên Tôn và vi sư ba khấu chín bái là chính thức nhập môn.” Mạnh Kỳ mỉm cười nói."
+    },
+    "52": {
+      "issue": "Sai chính tả 'thân hình' thành 'thân ảnh' hoặc 'tiếng chuông' thành 'thân ảnh du dương'.",
+      "suggestion": "Hà Mộ gõ vang cổ chung trong đại điện, tiếng chuông du dương, vang tận mây xanh."
+    },
+    "58": {
+      "issue": "Lỗi gõ phím/chính tả tên riêng và Hán Việt: 'Phương Hoa Diên', 'trọc công tử'.",
+      "suggestion": "Rồi hắn lại chỉ về phía ba người đang ngồi hai bên: “Đây là nhị sư tỷ Phương Hoa Yến, cũng là Đại Tông Sư; tam sư huynh Vũ Bán Sơn, vừa bước vào Tông Sư, sau này hãy thân cận nhiều hơn; tứ sư tỷ Tề Cẩm Tú, tuyệt đỉnh cao thủ.”"
+    },
+    "59": {
+      "issue": "Dịch nhầm '翻天印' (Phiên Thiên Ấn) thành 'Phi Thiên Ấn', và '诛仙剑阵' (Trúc Tiên Kiếm Trận) thành 'Trừ Tiên'.",
+      "suggestion": "Dị tượng mà Tôn Vũ vừa thấy, là do công hạnh của Mạnh Kỳ viên mãn, lần lượt tinh luyện và thăng hoa Tứ Tượng Ấn, Hư Không Ấn, Mậu Kỷ Ấn, Phiên Thiên Ấn và Nguyên Tâm Ấn, nạp vào Vô Cực Hỗn Độn cận đạo, đồng thời một phần bốn môn kiếm pháp của Trúc Tiên Kiếm Trận cũng dung nhập vào ý nghĩa “Tối Chung”, vì thế mới có dị tượng hiện ra."
+    },
+    "60": {
+      "issue": "Nhiều lỗi tên riêng và từ Hán Việt: 'Hạc Mộ' (Hà Mộ), 'bão đọc' (bội đọc/đọc nhiều), 'hắc hắc hữu danh' (hách hách hữu danh).",
+      "suggestion": "Tôn Vũ đưa mắt nhìn qua, chỉ thấy đại sư huynh Hà Mộ thanh tú, mang vài phần khí chất đọc sách nhiều năm; nhị sư tỷ Phương Hoa Yến dung mạo hơi cương nghị, nhưng lại vô cùng phù hợp với tính cách kiên định quả quyết, không hề khó coi. Cả hai đều là nhân vật hách hách hữu danh trên Địa Bảng giang hồ hiện tại."
+    },
+    "61": {
+      "issue": "Lỗi dịch '浊公子' (trọc công tử/công tử phong lưu/trọc thế công tử) thành 'phiến phiến trọc công tử', và lỗi chính tả 'Thâm Túu'.",
+      "suggestion": "Còn tam sư huynh Vũ Bán Sơn dung mạo tựa công tử phong lưu, thực ra lại chín chắn ổn trọng; tứ sư tỷ Tề Cẩm Tú là mỹ phụ cung trang, ôn nhu nhã nhặn."
+    },
+    "63": {
+      "issue": "Lỗi đánh máy chữ '垩' trong Bát Cửu Huyền Công.",
+      "suggestion": "“Bản môn có hai đại căn bản công pháp, một là Nguyên Thủy Kim Chương, hai là Bát Cửu Huyền Công. Ngươi muốn tu luyện môn nào, hay là kiêm tu?”"
+    },
+    "65": {
+      "issue": "Lỗi đánh máy chữ '垩'.",
+      "suggestion": "“Tham đa bất lạm, đệ tử muốn học Bát Cửu Huyền Công.”"
+    },
+    "66": {
+      "issue": "Lỗi đánh máy chữ '垩'.",
+      "suggestion": "Bát Cửu kim thân bất bại, lực đại vô cùng, biến hóa đa đoan, vừa vặn phù hợp với con đường Thiết Quyền Vô Địch mà hắn yêu thích."
+    },
+    "69": {
+      "issue": "Dịch '琐事' (tạp sự/việc vặt) thành 'Tàn sự', dịch '办理' thành 'xử lý' thay vì lo liệu, dịch câu cú lủng củng.",
+      "suggestion": "Mạnh Kỳ lắc đầu cười khổ: “Cần gì phải chấp nhất ngoại tướng? Việc vặt tự có Đại Thanh Căn lo liệu, các ngươi là sư huynh sư tỷ thì tiện tay giúp một tay là được. Được rồi, các ngươi đều lui về tu luyện đi.”"
+    },
+    "70": {
+      "issue": "Dịch '悬赏' (nhiệm vụ treo thưởng/bảng treo thưởng) thành 'điều thưởng thức' là sai nghĩa hoàn toàn.",
+      "suggestion": "Vài ngày sau, trong Vạn Giới Thương Thành bỗng nhiên xuất hiện một nhiệm vụ treo thưởng:"
+    },
+    "71": {
+      "issue": "Dịch '幼年' (ấu niên/còn nhỏ) thành 'thời ấu niên' nghe văn phong hiện đại, lủng củng.",
+      "suggestion": "“Giá cao thu mua tiên cầm thụy thú non, có huyết thống tương ứng cũng được!”"
+    }
+  }
+}

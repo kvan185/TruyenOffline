@@ -1,0 +1,33 @@
+{
+  "id": 1241,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "40": {
+      "issue": "“sương móc” không phải là cách diễn đạt chuẩn, gây hiểu lầm.",
+      "suggestion": "Thay “sương móc” bằng “sương mù” hoặc “sương mỏng”."
+    },
+    "44": {
+      "issue": "“xưng “cô” (độc tôn)” dịch không chính xác; “称孤道寡” nghĩa là tự xưng cô độc, không có người đồng hành.",
+      "suggestion": "Thay bằng “tự xưng cô độc” hoặc “tự gọi mình là cô đơn”."
+    },
+    "46": {
+      "issue": "Cụm “nguy cấp như tóc treo bên miệng” không có nghĩa, dịch sai nguyên văn “危在旦夕”.",
+      "suggestion": "Dùng “nguy cấp như bờ vực” hoặc “nguy hiểm đến mức có thể sụp đổ trong chốc lát”."
+    },
+    "49": {
+      "issue": "Thiếu dấu ngoặc kép đóng và dấu chấm câu cuối câu, gây câu không hoàn chỉnh.",
+      "suggestion": "Thêm dấu “?” hoặc “!” cuối câu và đóng ngoặc kép: “… có phải không?”"
+    },
+    "51": {
+      "issue": "“toàn thân toát ra hàn ý” là lỗi dịch; “hàn ý” không phù hợp ngữ cảnh.",
+      "suggestion": "Thay bằng “toàn thân toát ra lạnh” hoặc “toàn thân bốc lên hơi lạnh”."
+    },
+    "55": {
+      "issue": "Câu có dấu mở ngoặc “（” không có dấu đóng, và “đương kim Thiên tử” không chuẩn; “đương hoàng đế” là cách nói đúng.",
+      "suggestion": "Xóa dấu mở ngoặc thừa, đóng ngoặc nếu cần, và sửa thành “đương hoàng đế”."
+    }
+  }
+}

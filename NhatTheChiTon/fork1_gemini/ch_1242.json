@@ -1,0 +1,17 @@
+{
+  "id": 1242,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 2,
+  "flagged": {
+    "38": {
+      "issue": "Đại từ và ngôi xưng lộn xộn trong câu thoại: 'Vân Tập Chân Nhân đừng lo' (gọi Lý Trọng Khang là Chân Nhân nhưng đang đối thoại với Lý Trọng Khang) và 'dọa Vân Tập các ngươi'.",
+      "suggestion": "Sửa thành: \"Chân nhân chớ lo, sự việc này chưa chắc Vân Tập đã đoán như thần; có lẽ hắn đã cài gián điệp cạnh đương kim thiên tử hoặc Đại sư, nên mới biết trước tin tức quan trọng này, mượn đó để hù dọa các ngài, từ đó chi phối đạo môn.\""
+    },
+    "46": {
+      "issue": "Cụm từ 'giết thời gian/đợi' hay 'chỉ đến khi' dùng chữ 'chỉ đến' chưa mượt bằng 'cho đến khi'.",
+      "suggestion": "Đổi 'giá trị' hoặc giữ nguyên vì câu đã khá mượt."
+    }
+  }
+}

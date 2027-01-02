@@ -1,0 +1,53 @@
+{
+  "id": 1252,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch lủng củng, dùng từ 'bờ biển xa' sai ngữ cảnh 'tây du thế giới' và cấu trúc Hán Việt 'trời đất nhân tiên'.",
+      "suggestion": "Thiên hạ cưỡi mây đạp gió, ra vào chốn u minh, vốn là năng lực của Nhân Tiên; khi đạt đến cảnh giới Truyền Thuyết, chỉ một ý nghĩ lướt qua là thiên nhai biến thành gang tấc, Mạnh Kỳ rời Côn Luân Sơn liền xuất hiện ngay trong thế giới Tây Du."
+    },
+    "5": {
+      "issue": "Dùng từ 'hải thị nhân lâu' (lỗi gõ sai chính tả 'thận lâu' thành 'nhân lâu').",
+      "suggestion": "ngưng tụ giữa không trung thành ảo ảnh lầu son, diễn tả đủ loại cảnh tượng bi thảm."
+    },
+    "12": {
+      "issue": "Cụm 'hành xác, ác quỷ chấp niệm' chưa mượt và đúng sắc thái tu tiên.",
+      "suggestion": "thành thây khô di động hoặc ác quỷ chấp niệm."
+    },
+    "14": {
+      "issue": "Lỗi ngữ pháp 'quanh nơi xôn xao lay chuyển' và câu văn cứng nhắc.",
+      "suggestion": "mặt đất xung quanh rung chuyển dữ dội. Đá vụn rơi xuống, 'biển mây' tách sang hai bên, lộ ra một con đường sâu hút không thấy điểm cuối."
+    },
+    "15": {
+      "issue": "Dùng từ 'áo hợp thủy' (thủy hợp phục là đạo bào) và 'nhẹ nhào' (lỗi chính tả).",
+      "suggestion": "đầu đội mũ Phù Diêu, thân mặc đạo bào Thủy Hợp, tiêu sái mà thong thả, chớp mắt đã biến mất như thể hoa mắt."
+    },
+    "17": {
+      "issue": "Giữ nguyên 'nhàn đình tín bộ' nghe lậm Hán Việt thô.",
+      "suggestion": "còn vượt qua cả việc tản bộ thong thả!"
+    },
+    "29": {
+      "issue": "Dùng 'Đất Tịnh Phong Lịch' chưa chuẩn tên tịnh thổ của Dược Sư Phật.",
+      "suggestion": "Đông Phương Lưu Ly Tịnh Thổ"
+    },
+    "31": {
+      "issue": "Dùng từ 'thất bảo chạn' (chạn là cái tủ đựng thức ăn, ở đây là cái chén/trản).",
+      "suggestion": "thất bảo trản"
+    },
+    "33": {
+      "issue": "Dùng từ 'hất' không phù hợp với hành động múc nước bằng chén.",
+      "suggestion": "Múc một gáo này quả thật giống như lật sông đảo biển"
+    },
+    "34": {
+      "issue": "Lặp lại lỗi dùng từ 'chạn'.",
+      "suggestion": "Đặt thất bảo trản dưới cây song thọ khô vinh"
+    },
+    "35": {
+      "issue": "Dùng từ 'chặt' sai chính tả/nghĩa của từ '至于' (trợ vu/ở vào khoảng...).",
+      "suggestion": "nhưng lại không lớn theo gió, mà thu nhỏ lại chỉ bằng hai bàn tay, nằm ở hai bên thất bảo trản."
+    }
+  }
+}

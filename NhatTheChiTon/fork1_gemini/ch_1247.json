@@ -1,0 +1,53 @@
+{
+  "id": 1247,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 64,
+  "auto_qc_count": 0,
+  "flagged_count": 11,
+  "flagged": {
+    "5": {
+      "issue": "Cụm 'dời dài ra đi' là lỗi dịch máy tối nghĩa, sai hoàn toàn.",
+      "suggestion": "phủi tay bỏ đi"
+    },
+    "7": {
+      "issue": "Lỗi gõ phím 'Kinh Ngạch thành' (chữ '垩' bị lọt vào).",
+      "suggestion": "Kinh thành"
+    },
+    "10": {
+      "issue": "Lỗi gõ phím 'Kinh Ngạch thành' (chữ '垩' bị lọt vào).",
+      "suggestion": "Kinh thành"
+    },
+    "11": {
+      "issue": "Lỗi gõ phím 'Kinh Ác Thành' (sai tên thành trì).",
+      "suggestion": "Kinh thành"
+    },
+    "13": {
+      "issue": "Cụm 'bẫy bẫy' bị lặp từ.",
+      "suggestion": "bẫy rập"
+    },
+    "14": {
+      "issue": "Lỗi gõ phím 'Kinh Ngạch thành' (chữ '垩' bị lọt vào).",
+      "suggestion": "Kinh thành"
+    },
+    "17": {
+      "issue": "Lỗi gõ phím 'Kinh Ngạch thành' (chữ '垩' bị lọt vào).",
+      "suggestion": "Kinh thành"
+    },
+    "25": {
+      "issue": "Cụm 'hữu tay một chạm' sai ngữ pháp Việt (Hán Việt lộn xộn).",
+      "suggestion": "tay phải vung lên"
+    },
+    "30": {
+      "issue": "Câu 'với ngài lẽ ra phải hội hợp' lậm cấu trúc Hán, đọc cứng nhắc.",
+      "suggestion": "lẽ ra ngài phải hội hợp ở nơi khác mới đúng"
+    },
+    "51": {
+      "issue": "Chữ '垩' bị lọt vào từ tiếng Trung trong từ '果垩然'.",
+      "suggestion": "quả nhiên"
+    },
+    "59": {
+      "issue": "Chữ '垩' bị lọt vào từ tiếng Trung trong từ '八垩九'.",
+      "suggestion": "Bát Cửu"
+    }
+  }
+}

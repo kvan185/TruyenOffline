@@ -1,0 +1,181 @@
+{
+  "id": 1243,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 72,
+  "auto_qc_count": 1,
+  "flagged_count": 43,
+  "flagged": {
+    "1": {
+      "issue": "Dính từ convert: 'đem'",
+      "suggestion": ""
+    },
+    "2": {
+      "issue": "“rịn ra” là lỗi chính tả; đúng phải là “rình ra”.",
+      "suggestion": "Thay “rịn ra” bằng “rình ra”."
+    },
+    "4": {
+      "issue": "“胡，胡说八道……” dịch không khớp; “胡说八道” nghĩa là “nói báng bối”, không cần “胡，胡”.",
+      "suggestion": "Dịch thành “‘Hồ, nói báng bối…’”."
+    },
+    "5": {
+      "issue": "“ngự phong phi độn” có lỗi đánh máy; đúng là “ngự phong phi độ”.",
+      "suggestion": "Sửa thành “ngự phong phi độ”."
+    },
+    "6": {
+      "issue": "“không sai một ly” dùng sai từ; “ly” là đơn vị đo, nên dùng “li”.",
+      "suggestion": "Thay “không sai một ly” bằng “không sai một li”."
+    },
+    "7": {
+      "issue": "“không màng thân phận” không tự nhiên; nên dùng “không màng danh tính”.",
+      "suggestion": "Thay “không màng thân phận” bằng “không màng danh tính”."
+    },
+    "8": {
+      "issue": "“thanh phong quanh thân cuộn lên” cấu trúc cứng, không tự nhiên.; “sương phòng” dịch sai; 原文 “厢房” là “phòng phụ”.",
+      "suggestion": "Thay “sương phòng” bằng “phòng phụ”."
+    },
+    "11": {
+      "issue": "“tiếng cười già nua trầm đục” dịch không chính xác; “trầm đục” không phù hợp với “苍老沉哑的笑言”.",
+      "suggestion": "Dùng “tiếng cười già nua trầm đậm”."
+    },
+    "14": {
+      "issue": "Câu “còn lâu mới bằng việc tự nhận lỗi” không đúng ngữ pháp và nghĩa.",
+      "suggestion": "Sửa thành “còn kém so với việc tự nhận lỗi”."
+    },
+    "15": {
+      "issue": "“đạo bào” không phải từ đúng; nên là “áo đạo”.; “dung nhan thanh tú” không khớp với “容颜清癯”; nên là “dung nhan thanh nhã”.",
+      "suggestion": "Thay “dung nhan thanh tú” bằng “dung nhan thanh nhã”."
+    },
+    "16": {
+      "issue": "“không nhịn được” dùng sai từ; đúng là “không kìm được”.",
+      "suggestion": "Thay “không nhịn được” bằng “không kìm được”."
+    },
+    "19": {
+      "issue": "“一臂擎天” dịch không chính xác; nghĩa là “một cánh tay nâng trời”.",
+      "suggestion": "Dịch thành “một cánh tay nâng trời”."
+    },
+    "21": {
+      "issue": "“phong ấn cách ly” nên viết là “phong ấn cách ly”.",
+      "suggestion": "Sửa thành “phong ấn cách ly”."
+    },
+    "22": {
+      "issue": "“ngồi như ngồi trên đống lửa” dịch sai; 原文 “如坐针毡” nghĩa là “ngồi như ngồi trên kim”.",
+      "suggestion": "Dịch thành “ngồi như ngồi trên kim”."
+    },
+    "34": {
+      "issue": "“Nam vô bất孕 bất dục khoa Quán Thế Âm Bồ Tát” có lỗi dịch và cấu trúc; không nên dùng “bất dục khoa”.",
+      "suggestion": "Dịch thành “Nam mô Quán Thế Âm Bồ Tát, chư vị không sinh con”."
+    },
+    "35": {
+      "issue": "“điều kiện” dịch không chính xác; 原文 “天人相感” nghĩa là “thiên nhân cảm ứng”.",
+      "suggestion": "Thay “điều kiện” bằng “thiên nhân cảm ứng”."
+    },
+    "36": {
+      "issue": "“không tiếc kho tàng của Tàng Thiên Quán và tư khố của bản thân” câu dài, cú pháp không tự nhiên.",
+      "suggestion": "Rút gọn thành “không tiếc tài nguyên của Tàng Thiên Quán và kho tàng cá nhân”."
+    },
+    "38": {
+      "issue": "“đánh cắp thứ phi thường” dịch không chuẩn; 原文 “非比尋常之物” nghĩa là “vật không bình thường”.",
+      "suggestion": "Dùng “vật không bình thường”."
+    },
+    "39": {
+      "issue": "“tiêu trường tương trường” là lỗi dịch; không có nghĩa trong tiếng Việt.",
+      "suggestion": "Xóa bỏ hoặc thay bằng “đối thủ sẽ suy yếu”."
+    },
+    "40": {
+      "issue": "Câu dịch \"các cao thủ kinh nghiệm trong việc đối phó với lôi kiếp\" không tự nhiên; \"kinh nghiệm\" thừa, \"đối phó với lôi kiếp\" không hợp ngữ pháp.",
+      "suggestion": "Những cao thủ trong việc đối phó với lôi kiếp nghe vậy đều khẽ gật đầu..."
+    },
+    "41": {
+      "issue": "Dịch \"e rằng không dễ dàng\" dùng đại từ \"e\" không phù hợp, gây nhảy ngôi.",
+      "suggestion": "tôi cho rằng không dễ dàng"
+    },
+    "42": {
+      "issue": "\"phụ hoàng\" nên viết là \"phụ hoàng\" (đúng), nhưng \"cảm thấy khá là ngại ngùng\" không tự nhiên; \"ngại ngùng\" không phù hợp với ngữ cảnh.",
+      "suggestion": "cảm thấy hơi bối rối"
+    },
+    "44": {
+      "issue": "\"ánh mắt đã chuyển sang ngoài cửa\" không khớp với \"hắn chưa nói hết lời\"; nên dùng \"ánh mắt hướng về phía cửa\".",
+      "suggestion": "ánh mắt hướng về phía cửa"
+    },
+    "45": {
+      "issue": "\"Từng ánh mắt đổ dồn về phía hắn\" cấu trúc cứng, nên dùng \"Ánh mắt của mọi người đổ dồn về phía hắn\".",
+      "suggestion": "Ánh mắt của mọi người đổ dồn về phía hắn"
+    },
+    "46": {
+      "issue": "\"Mạnh Kỳ mở cửa phòng\" sai nghĩa, nguyên bản là \"mở cửa phòng\" (đúng), nhưng ngữ cảnh là mở cửa phòng (cửa phòng) rồi bước ra sân, nên dịch \"Mạnh Kỳ mở cửa phòng, nhận lấy túi...\" là hợp lý.",
+      "suggestion": "Mạnh Kỳ mở cửa phòng, nhận lấy túi..."
+    },
+    "48": {
+      "issue": "\"đầy đầu sương mù\" không phải cách diễn đạt chuẩn, nên dùng \"đầu óc bối rối\".",
+      "suggestion": "đầu óc bối rối"
+    },
+    "49": {
+      "issue": "\"kết già đọa tọa\" là lỗi dịch Hán, không có nghĩa trong tiếng Việt.",
+      "suggestion": "ngồi khoanh mình"
+    },
+    "50": {
+      "issue": "\"đầy nghi hoặc\" sai chính tả, phải là \"đầy nghi ngờ\"; \"phóng ra điện mang\" không tự nhiên.",
+      "suggestion": "đầy nghi ngờ, nhưng vẫn hai tay phóng ra tia điện"
+    },
+    "51": {
+      "issue": "Câu dịch quá dài, \"phát ra tiếng ‘phụt’ vỡ vụn\" không đúng nghĩa; nguyên bản mô tả tiếng nổ \"噗的一声破碎\".",
+      "suggestion": "cùng tiếng nổ \"pú\" vỡ vụn"
+    },
+    "52": {
+      "issue": "\"đột ngột chui vào trong cơ thể\" dùng từ \"chui\" thô, không phù hợp văn phong.",
+      "suggestion": "đột ngột xâm nhập vào cơ thể"
+    },
+    "54": {
+      "issue": "\"độ lôi kiếp\" dịch sai, phải là \"đón lôi kiếp\" hoặc \"vượt lôi kiếp\".",
+      "suggestion": "đây là muốn vượt lôi kiếp"
+    },
+    "55": {
+      "issue": "\"thu hết lôi mang lại\" không tự nhiên; nên \"thu hết lôi mang\".",
+      "suggestion": "thu hết lôi mang"
+    },
+    "57": {
+      "issue": "\"Thân là Tạo Thế Thần\" dùng từ \"Thân\" không cần thiết, gây nhảy ngôi.",
+      "suggestion": "Là Tạo Thế Thần"
+    },
+    "59": {
+      "issue": "Câu \"Không có sức mạnh nào có thể thẩm nhập thì sao?\" thiếu dấu chấm hỏi cuối câu và cấu trúc hơi cứng.",
+      "suggestion": "Nếu không có sức mạnh nào có thể thẩm nhập thì sao?"
+    },
+    "61": {
+      "issue": "Câu quá dài, có nhiều lỗi: \"nhục thân\" nên là \"nhân thân\"; \"chỉ là âm khí mênh mông\" không mạch lạc; \"truyền thuyết\" đã được khóa nên không nên dịch thành \"Truyền Thuyết\" ở đây; \"hổ thẹn\" nên là \"xấu hổ\".",
+      "suggestion": "Vân Tập là Lục Kiếp Chân Nhân, thân xác cực kỳ mạnh mẽ, nên sau khi chết không thối rữa, nhưng âm khí lan rộng đã áp chế sức mạnh. Cần dùng trận pháp để trung hòa tử khí, rồi mới phát huy. Thêm vào đó, bản chất của Truyền Thuyết có thể khắc ghi lôi văn, và Mạnh Kỳ đã nắm bắt được bản chất sức mạnh. Nếu không thể nhanh chóng vượt qua một lần lôi kiếp, sẽ thật xấu hổ trước cha mẹ quê hương và danh hiệu đại năng."
+    },
+    "62": {
+      "issue": "\"Oanh long\" không phải cách dịch của \"轰隆\"; nên là \"Ồn ầm\" hoặc \"Rầm rầm\".",
+      "suggestion": "Rầm rầm!"
+    },
+    "63": {
+      "issue": "\"tiếng lách cách không dứt\" sai chính tả và không đúng nghĩa; nên \"tiếng nổ liên tiếp không ngừng\".",
+      "suggestion": "tiếng nổ liên tiếp không ngừng"
+    },
+    "64": {
+      "issue": "\"đầy mạo thanh khu\" lỗi chính tả; \"thích mặc hắc bào\" không tự nhiên; \"âm khí quỷ vật bị chí dương chí chính thương tổn\" câu rối và dùng từ \"chí\" không đúng.",
+      "suggestion": "dáng vẻ thanh tú, mặc áo đen, xuất hiện trước mắt mọi người. Toàn thân nhiều chỗ hư hỏng, như âm khí quỷ vật bị ánh dương thuần chính tấn công."
+    },
+    "65": {
+      "issue": "Câu dịch rối, \"hai tay kết ấn, hắc bạch lưu chuyển\" không mạch lạc; \"Âm Dương Ấn vừa đột phá không lâu hơi vận chuyển\" là lỗi dịch Hán; \"sinh cơ ầm ầm\" không đúng nghĩa.",
+      "suggestion": "Mạnh Kỳ chuẩn bị sẵn, hai tay kết ấn, năng lượng âm dương lưu thông, nhanh chóng tiêu diệt tử khí, sinh ra sức sống mới, rồi hư hỏng được khôi phục."
+    },
+    "66": {
+      "issue": "\"Ta đã làm phiền các ngươi\" không khớp với nguyên bản \"耽搁诸位了\" (đã làm phiền các vị).",
+      "suggestion": "\"Ta đã làm phiền các vị, chúng ta tiếp tục thảo luận kế sách.\""
+    },
+    "68": {
+      "issue": "\"Quả thật chỉ đánh rớt một chút……\" dịch sai nghĩa; \"đánh rớt\" không đúng, nên là \"chỉ là một chút thôi…\".",
+      "suggestion": "Quả thật chỉ là một chút thôi…"
+    },
+    "70": {
+      "issue": "\"lôi kiếp mà mọi người trọng thị đối phó\" cấu trúc lủng lẳng, nên \"lôi kiếp mà mọi người coi trọng như thế\".",
+      "suggestion": "Đây còn là lôi kiếp mà mọi người coi trọng như vậy sao…"
+    },
+    "71": {
+      "issue": "Câu cuối có dấu ngoặc mở \"(\" không đóng, và \"đầu tiên\" nên là \"lần đầu\".",
+      "suggestion": "Trong khoảnh khắc, họ đều quên một vấn đề quan trọng: Vân Tập Chân Nhân sao có thể vượt qua lần đầu của lôi kiếp."
+    }
+  }
+}

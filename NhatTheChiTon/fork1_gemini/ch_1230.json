@@ -1,0 +1,73 @@
+{
+  "id": 1230,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 56,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "0": {
+      "issue": "Tiêu đề “Ma Chùy Sa Mạc” không phản ánh đúng nghĩa của “葬神沙漠”.",
+      "suggestion": "Dịch là “Tạng Thần Sa Mạc”."
+    },
+    "3": {
+      "issue": "Câu “động thiên của chính mình vỡ nát, khí tức rò rỉ ra ngoài” lủng lẳng, không tự nhiên và có cấu trúc Hán cứng.",
+      "suggestion": "“Những thần linh tự mình vỡ vỡ, năng lực rò rỉ ra bên ngoài”."
+    },
+    "10": {
+      "issue": "“nhãn khiếu” là cách dịch không chuẩn, gây lộn tiếng Anh/tiếng Hán.",
+      "suggestion": "Dùng “mắt” hoặc “nhãn”."
+    },
+    "11": {
+      "issue": "“ràng buộc hồn phách” sai nghĩa; “phách” không xuất hiện trong nguyên bản.",
+      "suggestion": "“ràng buộc linh hồn”."
+    },
+    "15": {
+      "issue": "“mẫu thân” dùng cho mẹ, không chuẩn trong tiếng Việt cổ.",
+      "suggestion": "Thay bằng “mẹ”."
+    },
+    "17": {
+      "issue": "“dầu cạn đèn tắt” là cách diễn đạt lủng lẳng, không tự nhiên.",
+      "suggestion": "“đầu cạn, đèn tắt”."
+    },
+    "19": {
+      "issue": "“linh vị” sai; đúng là “linh cữu”.",
+      "suggestion": "Sửa thành “linh cữu”."
+    },
+    "23": {
+      "issue": "“Vạn Giới Thông Thức Thiên Địa” không khớp với tên đã khóa “Vạn Giới Thông Thức Phù”.",
+      "suggestion": "Giữ nguyên “Vạn Giới Thông Thức Phù”."
+    },
+    "26": {
+      "issue": "“bản giấy trong ngực” lủng lẳng, không hợp ngữ cảnh.",
+      "suggestion": "“bản giấy trong tay”."
+    },
+    "30": {
+      "issue": "“Alo” là tiếng Anh, không phù hợp.",
+      "suggestion": "Dùng “Alo” → “Alo?” hoặc “Có ai không?”."
+    },
+    "32": {
+      "issue": "Câu “sinh con trai không có mông” dịch sai, gây hiểu lầm và không lịch sự.",
+      "suggestion": "Xóa câu này hoặc thay bằng “đùa cợt”."
+    },
+    "36": {
+      "issue": "Dịch “知子莫若父” thành “Tri tử mạc nhược phụ” sai nghĩa.",
+      "suggestion": "Dịch đúng: “Biết con hơn cha”."
+    },
+    "44": {
+      "issue": "Câu gốc '难道就是你之前说的魂魄绑定？' được dịch thành 'chẳng lẽ đó là hồn phách ràng buộc mà cha nói trước đây?', trong khi đoạn hội thoại đang xưng hô cha con (老爷子 là cha, 田万哲 là con), vế trước lão gia tử gọi con là 'bạn', vế sau lại xưng là 'cha nói trước đây' ngược ngôi xưng.",
+      "suggestion": "\"Chẳng lẽ đó là liên kết hồn phách mà con từng nói trước đây?\""
+    },
+    "47": {
+      "issue": "Cụm từ 'nồi dầu chiên' hơi ngược thứ tự hành động, và 'thảm kêu' là lỗi lạm cấu trúc Hán (thảm 惨 - thảm thiết/thảm sầu, không nên dùng làm động từ trực tiếp như tiếng Trung).",
+      "suggestion": "\"tiếng thảm thiết kinh hoàng này chính là âm thanh của một hồn ma bị ném vào vạc dầu chiên...\""
+    },
+    "49": {
+      "issue": "'mỗi ngày đốt cho ta bản cập nhật liên tục' nghe rất cứng và lậm văn phong convert. Bản cập nhật truyện/truyện ra từng kỳ gọi là 'liên tái' hoặc 'truyện ra hàng ngày'.",
+      "suggestion": "\"con nhớ mỗi ngày đốt cho ta mấy chương truyện mới ra, ghi hình các chương trình phát trực tiếp giúp ta...\""
+    },
+    "54": {
+      "issue": "'bạch nến' là từ Hán Việt dùng trực tiếp (cây nến trắng / nến trắng sẽ mượt hơn).",
+      "suggestion": "nến trắng nhẹ nhàng lay động"
+    }
+  }
+}

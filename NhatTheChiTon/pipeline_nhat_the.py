@@ -301,10 +301,14 @@ def call_gemini(pool: KeyPool, model: str, sys_prompt: str, user_prompt: str, js
 def call_llm_text(groq_pool: KeyPool, gemini_pool: KeyPool, groq_model: str, sys_prompt: str, user_prompt: str):
     groq_err = None
     if groq_pool is not None and groq_pool.alive_count() > 0:
-        try:
-            return call_groq(groq_pool, groq_model, sys_prompt, user_prompt)
-        except Exception as e:
-            groq_err = e
+        groq_models = [groq_model]
+        if groq_model == MODEL_PASS1 and MODEL_FORK2_GROQ != MODEL_PASS1:
+            groq_models.append(MODEL_FORK2_GROQ)
+        for gm in groq_models:
+            try:
+                return call_groq(groq_pool, gm, sys_prompt, user_prompt)
+            except Exception as e:
+                groq_err = e
     if gemini_pool is not None and gemini_pool.alive_count() > 0:
         return call_gemini(
             gemini_pool,

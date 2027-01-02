@@ -1,0 +1,45 @@
+{
+  "id": 1248,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 65,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "41": {
+      "issue": "Câu \"Liên hệ vừa đứt, Luân Hồi chi lực lập tức hậu kế vô lực\" không tự nhiên; \"hậu kế vô lực\" không đúng nghĩa.",
+      "suggestion": "Viết lại: \"Liên hệ vừa đứt, Luân Hồi chi lực lập tức mất sức, không còn khả năng tiếp nối.\""
+    },
+    "42": {
+      "issue": "Cụm \"lui về phía sau một bước\" không chuẩn, nên dùng \"lùi lại một bước\".",
+      "suggestion": "Thay \"lui về phía sau một bước\" bằng \"lùi lại một bước\"."
+    },
+    "44": {
+      "issue": "Dịch \"đầu vào cuộc chiến mô phỏng vũ trụ\" sai; từ \"投入\" nghĩa là \"đầu tư\".",
+      "suggestion": "Sửa thành \"đầu tư vào cuộc chiến mô phỏng vũ trụ\"."
+    },
+    "48": {
+      "issue": "Cụm \"cảnh đẹp tái hiện phong thái tiên cảnh\" không mượt; \"vô cảm giác\" không đúng ngữ pháp.",
+      "suggestion": "Viết lại: \"cảnh đẹp như tiên cảnh\" và \"đã vô cảm\"."
+    },
+    "49": {
+      "issue": "Nhiều lỗi: \"đạo thân ảnh\" (nên là \"đạo thân ảnh\"), \"trùng trùng tang diệp\" (có thể giữ), \"mặc thanh bào\" (sai, nên là \"mặc thanh áo\"), \"buông tóc\" ok, \"đại nhân vật Bỉ Ngạn\" không tự nhiên.",
+      "suggestion": "Sửa thành: \"Một đạo thân ảnh đứng dưới lớp lá dày đặc, mặc thanh áo, buông tóc, dung mạo tuấn tú, ôn nhuận như ngọc, mang hương khí khiến người thích thú như cỏ cây sinh phát, chính là đại nhân vật Bỉ Ngạn duy nhất hiện thời có thể đi lại trong hồng trần, một trong Ngũ Đế thượng cổ – Thanh Đế Thái Hạo!\""
+    },
+    "50": {
+      "issue": "Dịch \"Thần kỳ quanh thân hắn hoàn toàn không có\" không đúng nghĩa của 原文 \"祂周身毫无神异\".",
+      "suggestion": "Viết lại: \"Xung quanh người hắn không có gì thần kỳ, trông chỉ như một phàm nhân bình thường.\""
+    },
+    "54": {
+      "issue": "Cụm \"một tia thanh quang\" không chuẩn; \"thanh quang\" nên là \"sáng\". \"sinh cơ\" sai, nên là \"sinh khí\".",
+      "suggestion": "Sửa thành: \"một tia sáng từ trong tay áo hắn bay ra, rơi vào lòng bàn tay Mạnh Kỳ, ngưng tụ thành một hạt giống lục bảo tràn đầy sinh khí.\""
+    },
+    "63": {
+      "issue": "Từ \"kinh sư\" không đúng ngữ cảnh; nên là \"kinh đô\" hoặc \"thủ đô\".",
+      "suggestion": "Thay \"kinh sư\" bằng \"kinh đô\"."
+    },
+    "64": {
+      "issue": "Câu \"đã mang Luân Hồi Ấn rời đi xa\" không chuẩn; nên là \"đã mang Luân Hồi Ấn ra đi xa\". Ngoài ra có dấu ngoặc mở \"(!\" thừa.",
+      "suggestion": "Sửa thành: \"đã mang Luân Hồi Ấn ra đi xa\" và bỏ dấu ngoặc thừa."
+    }
+  }
+}

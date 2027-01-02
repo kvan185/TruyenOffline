@@ -1,0 +1,77 @@
+{
+  "id": 1227,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 53,
+  "auto_qc_count": 0,
+  "flagged_count": 17,
+  "flagged": {
+    "0": {
+      "issue": "VI [40]: “vận chuyển Chư Quả Chi Nhân” dùng từ không phù hợp; nên là “vận hành Chư Quả Chi Nhân”.",
+      "suggestion": "Thay “vận chuyển” bằng “vận hành”."
+    },
+    "1": {
+      "issue": "VI [41]: “thanh khí thanh tịnh” lặp từ, gây thừa thãi.",
+      "suggestion": "Xóa một “thanh” → “thanh khí tịnh”."
+    },
+    "2": {
+      "issue": "VI [41]: “ngưng tụ thành một cành Bồ Đề cây” cú pháp lộn xộn.",
+      "suggestion": "Sửa thành “ngưng tụ thành một cành cây Bồ Đề”."
+    },
+    "3": {
+      "issue": "VI [41]: “gắn liền thất bảo Phật gia” thiếu giới từ.",
+      "suggestion": "Thêm “với” → “gắn liền với thất bảo Phật gia”."
+    },
+    "4": {
+      "issue": "VI [42]: “vang lên” viết sai thành “vang lên”.",
+      "suggestion": "Sửa thành “vang lên”."
+    },
+    "5": {
+      "issue": "VI [44]: “công bại suy thành” không chuẩn; nên là “công bại suy sụp”.",
+      "suggestion": "Thay “suy thành” bằng “suy sụp”."
+    },
+    "6": {
+      "issue": "VI [44]: “không kìm được nảy sinh ý niệm bi quan” câu cứng, dùng từ không tự nhiên.",
+      "suggestion": "Sửa thành “không kìm được nỗi bi quan”."
+    },
+    "7": {
+      "issue": "VI [44]: “Cao Lãn” phiên âm không thống nhất; nguyên bản “高览” thường dịch là “Cao Lán”.",
+      "suggestion": "Sửa thành “Cao Lán”."
+    },
+    "8": {
+      "issue": "VI [44]: “mượn sức Ma Hoàng trảo mà đào tẩu” cấu trúc câu lủng lẳng, thiếu liên từ.",
+      "suggestion": "Sửa thành “mượn sức Ma Hoàng trảo để đào tẩu”."
+    },
+    "9": {
+      "issue": "VI [46]: “chân thực giới” không chuẩn; nên là “thế giới chân thực”.",
+      "suggestion": "Thay “chân thực giới” bằng “thế giới chân thực”."
+    },
+    "10": {
+      "issue": "VI [47]: “thuộc về tướng mà ai cũng có thể chứng kiến” diễn đạt không mượt.",
+      "suggestion": "Sửa thành “thuộc về hình ảnh mà mọi người đều có thể chứng kiến”."
+    },
+    "11": {
+      "issue": "VI [49]: “ngưng trọng” không đúng; nên là “ngừng trầm”.",
+      "suggestion": "Thay “ngưng trọng” bằng “ngừng trầm”."
+    },
+    "12": {
+      "issue": "VI [51]: “giãy giụa” viết sai; đúng là “giằng giã”.",
+      "suggestion": "Sửa thành “giằng giã”."
+    },
+    "13": {
+      "issue": "VI [51]: “tỏa ra khí tức” dùng từ không hợp; nên là “tỏa ra khí”.",
+      "suggestion": "Xóa “tức” → “tỏa ra khí”."
+    },
+    "26": {
+      "issue": "Lỗi Hán Việt thô \"Chiếu Xuy Thập Phương\", chữ 彻 trong Hán Việt đọc là triệt không phải xuy",
+      "suggestion": "Chiếu Triệt Thập Phương"
+    },
+    "27": {
+      "issue": "Dùng từ \"Đệ nhị\" nghe ngang và lậm cấu trúc",
+      "suggestion": "Càng thâm hậu"
+    },
+    "29": {
+      "issue": "Dùng từ \"hoàn lão hoàn đồng\" và lỗi gõ phím \"真吅实\"",
+      "suggestion": "cải lão hoàn đồng"
+    }
+  }
+}

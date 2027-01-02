@@ -1,0 +1,25 @@
+{
+  "id": 1236,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 4,
+  "flagged": {
+    "36": {
+      "issue": "Câu văn dịch cứng nhắc, dùng từ '咕隆冒泡' (sủi tăm ùng ục) chưa thoát ý tiếng Việt tự nhiên cho văn cảnh tư duy hỗn độn.",
+      "suggestion": "Những mảnh ghép ấy liên tục sủi bọt, sôi sục dung hợp với nhau."
+    },
+    "40": {
+      "issue": "Từ '發祥' trong ngữ cảnh này (dần dần biến đổi/phát triển thành chư thiên vạn giới khác) bị dịch thành 'phát tường' là lỗi gõ phò hoặc sai nghĩa.",
+      "suggestion": "dần dần diễn hóa thành một ‘chư thiên vạn giới’ khác"
+    },
+    "43": {
+      "issue": "Câu '用最简单不够准确的形容来说' dịch thoát ý nhưng 'đơn giản nhất, dù không chính xác' chưa mượt mà văn phong võ hiệp.",
+      "suggestion": "Dùng cách hình dung đơn giản nhất nhưng không đủ chính xác mà nói"
+    },
+    "50": {
+      "issue": "Cụm từ 'ý đồ không tốt' mang văn phong hiện đại, lạm dụng cấu trúc Hán Việt, câu văn hơi cứng.",
+      "suggestion": "Ánh mắt hắn tràn ngập ý đồ bất chính, cuộc trò chuyện kéo dài dường như là để chờ đợi việc chuẩn bị thỏa đáng!"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 1253,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 16,
+  "flagged": {
+    "1": {
+      "issue": "Thiếu sót tên bản nhạc: 'Hỗn Thanh Liên' ở câu [30] nhưng thực chất đây là '混沌青莲' (Hỗn Độn Thanh Liên), dịch là Hỗn Thanh Liên là sai nghĩa.",
+      "suggestion": "Sửa thành Hỗn Độn Thanh Liên."
+    },
+    "6": {
+      "issue": "Lỗi dùng từ Hán Việt cứng nhắc 'đấm chân' cho cụm '拳脚' (quyền cước - tức võ công quyền cước, đấm đá).; Dịch '书童' thành 'sách tử' là sai hoàn toàn.",
+      "suggestion": "Đổi 'sách tử' thành 'thư đồng'."
+    },
+    "17": {
+      "issue": "Dịch '书童' thành 'sách tử'.",
+      "suggestion": "Đổi 'sách tử' thành 'thư đồng'."
+    },
+    "20": {
+      "issue": "Cụm '孙家主老怀安慰道' bị dịch thành 'Chủ gia họ Tôn lão hủ an ủi' là lủng củng và sai từ '老怀安慰' (lão hoài an ủi - lòng dạ người già được an ủi).",
+      "suggestion": "Sửa thành: Gia chủ họ Tôn mỉm cười an ủi bảo..."
+    },
+    "23": {
+      "issue": "Lỗi nhảy ngôi xưng hô: 'Đa nhi vâng lệnh' trong khi tên nhân vật là Tôn Vũ, bố gọi là Vũ nhi.",
+      "suggestion": "Sửa thành: 'Hài nhi vâng lệnh.'"
+    },
+    "29": {
+      "issue": "Cụm '东海尽头' dịch thành 'Cuối cùng Đông Hải' là sai ngữ pháp.",
+      "suggestion": "Sửa thành: Tận cùng Đông Hải..."
+    },
+    "31": {
+      "issue": "Cụm '清新欲滴' dịch là 'trong trẻo như giọt sương' chưa sát nghĩa thanh tân tươi tắn như muốn nhỏ nước.",
+      "suggestion": "Sửa thành: tươi tắn mơn mởn..."
+    },
+    "33": {
+      "issue": "Cụm '两侧有淡色宫装女子' dịch thành 'hai bên có các nàng áo cung nhẹ màu nhạt' nghe rất lủng củng, lạm dụng từ Hán Việt.",
+      "suggestion": "Sửa thành: hai bên là các nữ tử mặc cung trang nhạt màu..."
+    },
+    "37": {
+      "issue": "Dịch sai tên nhân vật '三霄娘娘' thành 'Tam Tiêu Niệm Niệm'.",
+      "suggestion": "Sửa thành: Tam Tiêu Nương Nương."
+    },
+    "40": {
+      "issue": "Thiếu sót từ 'nhất vị vị' (từng vị)",
+      "suggestion": "Thấy cảnh tượng ấy, từng vị đạo bào tu sĩ hay đồng tử đều lộ vẻ hân hoan..."
+    },
+    "45": {
+      "issue": "Dịch cụm '九华山所衍星辰' và 'du hý tinh hà' chưa mượt, lậm convert.",
+      "suggestion": "Chòm sao do Cửu Hoa Sơn trên cao sinh ra tỏa sáng rực rỡ, tự nhiên khiến người trong Chân Thực Giới cảm nhận được, nhưng họ đã quen với chuyện này... có thể cưỡi phi thiên thần khí của Mặc Gia đến nơi, thông qua việc du ngoạn tinh hà."
+    },
+    "48": {
+      "issue": "Lỗi ngữ pháp '随时发了又一位' và 'cược' (thiếu từ)",
+      "suggestion": "Thấy quen không lạ, cũng chẳng cần để ý, những người đang chơi Vạn Giới Thông Thức Phù đều cúi đầu xuống, sau khi đăng bài hoặc tin tức về việc một vị Đại Thần Thông giả hoàn toàn thức tỉnh, tiếp tục bàn tán về “sòng bạc” đang hot nhất hiện nay:"
+    },
+    "52": {
+      "issue": "Dịch '事半而功倍' ngược nghĩa (đáng lẽ là 'nửa công gấp bội' hoặc 'làm ít công nhiều') và 'hình ảnh chiếu ta' nghe không thuần Việt bằng 'tha ngã'.",
+      "suggestion": "Qua nhiều năm tháng, hắn mượn vũ trụ trong cổ giếng của Ngọc Hư Cung, luyện ra không ít khí tức cổ xưa, khiến việc tu luyện tha ngã chiếu rọi khắp vạn giới đạt hiệu quả gấp bội với một nửa công sức..."
+    },
+    "53": {
+      "issue": "Dịch '琴音渐畅' là 'đàn âm dần trở nên sảng khoái' là sai nghĩa (sảng khoái là chỉ tinh thần con người, đây là tiếng đàn mượt mà/thanh thoát).",
+      "suggestion": "Trong tiểu viện Lang Gia, tiếng đàn của Nguyễn Ngọc Thư dần trở nên trôi chảy, mang theo phong vị riêng..."
+    },
+    "55": {
+      "issue": "Dịch '一身漆黑深邃的手指' (một ngón tay đen nhánh sâu thẳm) thành 'một bàn tay đen thui sâu thẳm thò ra' là sai số lượng (ngón tay thành bàn tay).",
+      "suggestion": "Đúng lúc này, một ngón tay đen nhánh sâu thẳm vươn ra, chọc vào điểm quỷ dị ấy..."
+    },
+    "56": {
+      "issue": "Dịch '苏道友' (Tô đạo hữu) thành 'Sư huynh' là sai xưng hô.",
+      "suggestion": "“Tô đạo hữu, đã đến lúc rồi!”"
+    }
+  }
+}

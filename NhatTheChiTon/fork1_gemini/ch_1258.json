@@ -1,0 +1,61 @@
+{
+  "id": 1258,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 58,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "41": {
+      "issue": "Vietnamese translation has several inaccuracies: “bừng sáng” does not convey “霍然开朗”; “ba xác đại nhân” misinterprets “三尸之一”; “rối bời” is a typo; the phrase “trước đây vì thành công mưu kế tới Bỉ Ngạn” is awkward.",
+      "suggestion": "“Trân Võ Đại Đế cười mà không nói lời, Mạnh Kỳ ngay lập tức cảm thấy bừng sáng, vì đã thành công trong kế hoạch tới Bỉ Ngạn – một trong ba xác – nên trước đây vui mừng và tự hào, nhưng giờ đã chuyển thành những cảm xúc rối bời, khó diễn tả.”"
+    },
+    "42": {
+      "issue": "Chinese source contains a typo “真垩相” (should be “真相”).",
+      "suggestion": "Correct Chinese to “这才是酆都大帝败亡生死原点的真相……”"
+    },
+    "44": {
+      "issue": "Vietnamese phrasing is unnatural: “hai tay chắp sau lưng” and “bình hòa lên tiếng”.",
+      "suggestion": "“Chân Võ Đại Đế hai tay đặt sau lưng, bước ra khỏi nơi sâu thẳm, bình thản lên tiếng:”"
+    },
+    "45": {
+      "issue": "“bế quan” is a mistranslation of “闭关” (to close off for cultivation).",
+      "suggestion": "“Chuyện nơi này đã xong, lão đạo sẽ tự thiền lại.”"
+    },
+    "46": {
+      "issue": "Redundant “động” and duplicated “che giấu”.",
+      "suggestion": "“Mạnh Kỳ trong lòng động, vội vàng nói: ‘Xin tiền bối giúp che giấu chuyện vừa rồi.’”"
+    },
+    "47": {
+      "issue": "Multiple awkward expressions: “không giữ được Phong Đô Đại Đế” should be “không thể giữ lại Phong Đô Đại Đế”; “chứng Truyền Thuyết” should be “chứng thực Truyền Thuyết”; “đại nhân vật Bỉ Ngạn” is clumsy; “xung kích Bỉ Ngạn” unclear.",
+      "suggestion": "“Ban đầu bản thân và Cố Tiểu Tang đã chuẩn bị sẵn, dù không thể giữ lại Phong Đô Đại Đế, việc nàng hồi sinh đã khó giữ bí mật, nhưng ít nhất khi chứng thực Truyền Thuyết không bị Kim Hoàng can thiệp, và đã đặt nền móng vững chắc. Sau này, có thể dựa vào thế lực Ngọc Hư Cung, tạm thời xoay xở với các thần sứ La Giáo, tranh thủ sớm có sự hỗ trợ từ các đại nhân Bỉ Ngạn khác, để đối kháng với Kim Hoàng trở về, rồi tự mình nỗ lực xâm nhập Bỉ Ngạn.”"
+    },
+    "48": {
+      "issue": "Phrase “xuất hiện chuyển cơ” is incorrect; “nửa cái hậu thuẫn” is redundant.",
+      "suggestion": "“Giờ đây Phong Đô Đại Đế vong tại tay Chân Võ, sự việc lại xuất hiện chuyển biến, dường như có thể giữ bí mật thêm một thời gian; hơn nữa nếu Chân Võ Đại Đế có thể đăng lâm Bỉ Ngạn, bản thân lại có thêm nửa hậu thuẫn!”"
+    },
+    "49": {
+      "issue": "“ha hả cười một tiếng” is not idiomatic; “hạng hay nhai lưỡi” is awkward.",
+      "suggestion": "“Chân Võ Đại Đế cười khẩy một tiếng: ‘Sơ tiểu hữu cứ yên tâm, lão đạo không phải người hay nhai lưỡi.’”"
+    },
+    "51": {
+      "issue": "“thân ảnh” should be “hình ảnh”; “vẻ không linh thánh khiết” is malformed; “pho tượng thần hoàn mỹ” should be “phụng tượng thần hoàn mỹ”.",
+      "suggestion": "“Mạnh Kỳ thầm thở phào, quay đầu nhìn Cố Tiểu Tang, chỉ thấy nàng vẫn giữ vẻ thanh khiết, tựa như một phụng tượng thần hoàn mỹ.”"
+    },
+    "52": {
+      "issue": "Subject mismatch and awkward phrasing: “Ngươi” vs “Bạn”; “thuận miệng hỏi” is not appropriate.",
+      "suggestion": "“Bạn có nghĩ đến việc Chân Võ Đại Đế đã tỉnh dậy sớm không?” Mạnh Kỳ hỏi."
+    },
+    "55": {
+      "issue": "Several clumsy parts: “với nhân quả giữa phu quân ngươi và hắn” is confusing; “kẻ bị đối phó trước chắc chắn là Phong Đô có uy hiếp lớn hơn” is nonsensical.",
+      "suggestion": "“Chỉ là nếu Chân Võ không tỉnh, kế hoạch của chúng ta vẫn có thể thành công; nếu hắn đã sớm hồi phục, với nhân quả giữa ngươi và hắn, việc giúp ai là hiển nhiên, ngay cả khi hắn tỉnh dậy mất lý trí, biến thành một sinh vật giống quái vật thiên đạo, dựa vào bản năng, kẻ sẽ bị đối phó trước chắc chắn là Phong Đô, vì nó có uy hiếp lớn hơn.”"
+    },
+    "56": {
+      "issue": "Vietnamese translation “Nếu đã như vậy, hà tất phải bàn luận?” is unintelligible.",
+      "suggestion": "“Nếu như vậy, còn cần bàn luận gì nữa?”"
+    },
+    "57": {
+      "issue": "The phrase “cố vấn sinh tư” is meaningless; missing closing parenthesis.",
+      "suggestion": "“Cô ấy mỉm cười dần nở rộ, duyên dáng và thu hút.”"
+    }
+  }
+}

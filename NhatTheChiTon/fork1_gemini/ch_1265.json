@@ -1,0 +1,97 @@
+{
+  "id": 1265,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 22,
+  "flagged": {
+    "1": {
+      "issue": "Cụm từ 'hương khí hoàng đạo' dịch từ 王道气息 chưa chuẩn, vương đạo thiên về chính trị/cai trị hơn là hoàng đạo, và 气息 là khí tức.",
+      "suggestion": "khí tức vương đạo"
+    },
+    "2": {
+      "issue": "Cụm 'việc này mật thiết' (事情机密) hơi cứng ngắc, và 'đi qua lại' (来来回回) chưa mượt.",
+      "suggestion": "việc này cơ mật, đi lại nhiều lần dễ bị phát hiện"
+    },
+    "3": {
+      "issue": "Cụm 'sao biển' dịch từ 星海 (tinh hải) không chuẩn, tinh hải là biển sao.",
+      "suggestion": "vô lượng biển sao"
+    },
+    "4": {
+      "issue": "Từ 'sư đồng' (师姐 dịch nhầm), 'Cửu Hầm' (九幽 phải là Cửu U), 'áo tay' (trong tay áo), 'thay đổi gió' (đổi chiều gió/nương gió biến hóa).",
+      "suggestion": "các sư huynh sư tỷ, ống tay áo, nương gió biến hóa, Cửu U"
+    },
+    "5": {
+      "issue": "Cụm 'hợp tống liên hoành' là lỗi chính tả (hợp tung liên hoành), 'tương lai bất định'.",
+      "suggestion": "chiến lược hợp tung liên hoành"
+    },
+    "7": {
+      "issue": "Cụm 'bùn thối' (污秽) chưa sát nghĩa (uế thổ/sự dơ bẩn/ô uế), 'triều sinh tâm tiêu cực' (心灵潮汐 dịch thành triều sinh tâm tiêu cực là sai ngữ pháp), 'Thực Thế Giới' (lỗi lộn trật tự Chân Thực Giới).",
+      "suggestion": "sự ô uế và đọa đày, triều汐 tâm lý tiêu cực, Chân Thực Giới"
+    },
+    "8": {
+      "issue": "Lỗi dịch 'Cửu Hầm' thay vì 'Cửu U', và 'lối tắt' (近道 dịch là gần đạo/gần kề đại đạo).",
+      "suggestion": "Cửu U, (không phải đạo chân thật, chỉ là vật cận đạo...)"
+    },
+    "9": {
+      "issue": "Lỗi 'ngắn thời' (khoảnh khắc/thoáng chốc) và 'Cửu Hầm'.",
+      "suggestion": "Cửu U, thoắt cái trở thành đại thần thông giả"
+    },
+    "11": {
+      "issue": "Cụm 'giả đại thần thông' (伪大神通者) dịch là đại thần thông giả hoặc ngụy đại thần thông.",
+      "suggestion": "ngụy đại thần thông"
+    },
+    "17": {
+      "issue": "Cụm 'khi vừa nhìn, Mạnh Kỳ bất chợt cảm thấy tim chợt động, ấn nút ẩn sáng' dịch sai bét chữ 按下了遁光 (thu lại độn quang).",
+      "suggestion": "Vừa nhìn thấy, Mạnh Kỳ bỗng nhiên tâm động, thu lại độn quang, dừng bước."
+    },
+    "18": {
+      "issue": "Cụm 'không lành lẽo' và lỗi 'Cửu Hầm'.",
+      "suggestion": "không lành, Cửu U"
+    },
+    "23": {
+      "issue": "Lỗi gõ sai 'Cửu Hư' thay cho Cửu U.",
+      "suggestion": "Cửu U"
+    },
+    "24": {
+      "issue": "Lỗi tên nhân vật 'Thiên Hạ Đạo Nhân' (thiếu sát nghĩa của 天杀道人 - Thất Sát hoặc Thiên Sát), và 'Cửu Hư'.",
+      "suggestion": "Thiên Sát Đạo Nhân, Cửu U"
+    },
+    "29": {
+      "issue": "Lỗi 'Thiên Hạ Đạo Nhân' và dịch cấu trúc lủng củng.",
+      "suggestion": "Thiên Sát Đạo Nhân"
+    },
+    "31": {
+      "issue": "Lỗi dịch 'Cửu Hư Huyết Ma' và xưng hô 'Ngài' chưa nhất quán.",
+      "suggestion": "Cửu U huyết ma"
+    },
+    "32": {
+      "issue": "Lỗi 'Thời gian Thiên Hạ Đạo Nhân' (phải là Thiên Sát Đạo Nhân thuở trước).",
+      "suggestion": "Thuở trước, nếu Thiên Sát Đạo Nhân không thua..."
+    },
+    "33": {
+      "issue": "Lỗi 'Cửu Hư Huyết Ma' và 'ta dễ dàng' (nhảy ngôi từ góc nhìn Mạnh Kỳ).",
+      "suggestion": "Cửu U huyết ma, dễ dàng phân biệt được"
+    },
+    "36": {
+      "issue": "Lỗi 'Cửu Hư' và 'Đại Tự Tự Truyện' (Đại Tự Tại Thiên Tử dịch sai thành Đại Tự Tự Truyện).",
+      "suggestion": "Cửu U, Đại Tự Tại Thiên Tử"
+    },
+    "37": {
+      "issue": "Lỗi 'Cửu Hư', 'gần đường' (cận đạo), 'động thổ' (động tĩnh).",
+      "suggestion": "Cửu U, cận đạo, có động tĩnh"
+    },
+    "38": {
+      "issue": "Lỗi 'Địa Đỏ' (chưa thống nhất với 赤色山脉 - dãy núi đỏ ở trên) và 'Cửu Hư'.",
+      "suggestion": "vùng đất đỏ, Cửu U"
+    },
+    "40": {
+      "issue": "Cụm 'tấn vào phạm vi sáu giác quan' dịch chưa thoát nghĩa của '六种感觉窥视区域' (khu vực bị sáu giác quan thăm dò/nhìn trộm).",
+      "suggestion": "nhân lúc nó chưa tới gần khu vực bị sáu giác quan thăm dò"
+    },
+    "42": {
+      "issue": "'vùng núi non sắc đỏ' lậm cấu trúc Hán Việt, 'cảm giác rình rập' chưa mượt.",
+      "suggestion": "vùng núi màu đỏ, sắp sửa xuyên qua từng khu vực bị thần thức dò xét"
+    }
+  }
+}

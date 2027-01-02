@@ -1,0 +1,29 @@
+{
+  "id": 1256,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 54,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "20": {
+      "issue": "Dùng sai tên riêng đã khóa ('Thái Thượng Vô Cực Nguyên Khởi Khánh Vân' thay vì 'Thái Thượng Vô Cực Nguyên始庆云' hay dịch chuẩn trong hệ thống là 'Thái Thượng Vô Cực Nguyên Thủy Khánh Vân'). Ngoài ra lỗi gõ tiếng Việt 'được/đối' hoặc 'bởi/với'.",
+      "suggestion": "Thái Thượng Vô Cực Nguyên Thủy Khánh Vân"
+    },
+    "23": {
+      "issue": "Lọt từ tiếng Anh 'hắc hole' vào bản dịch tiếng Việt.",
+      "suggestion": "hắc động"
+    },
+    "33": {
+      "issue": "Lọt từ tiếng Anh 'hắc hole' vào bản dịch tiếng Việt.",
+      "suggestion": "hắc động"
+    },
+    "43": {
+      "issue": "Từ 'triệu hồi' chưa sát nghĩa với 'shuàichū' (quét/quật ra) của Thất Bảo Diệu Thụ.",
+      "suggestion": "quét ra Thất Bảo Diệu Thụ"
+    },
+    "52": {
+      "issue": "Dùng từ 'diễn xướng' cho võ học/thần thông nghe không tự nhiên bằng 'diễn dịch' hoặc 'diễn hóa'.",
+      "suggestion": "diễn hóa Vô Sinh!"
+    }
+  }
+}

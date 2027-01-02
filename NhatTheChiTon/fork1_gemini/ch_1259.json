@@ -1,0 +1,133 @@
+{
+  "id": 1259,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 47,
+  "auto_qc_count": 3,
+  "flagged_count": 31,
+  "flagged": {
+    "1": {
+      "issue": "Câu dịch “tâm niệm phi chuyển” không đúng ngữ pháp và không truyền tải nghĩa của “念头飞转着”.",
+      "suggestion": "Thay thành “tâm trí xoay vòng” hoặc “suy nghĩ liên tục xoay tròn”."
+    },
+    "2": {
+      "issue": "“hương thanh nhã xông vào mũi” dịch không tự nhiên; “清香扑鼻” nên dịch là “hương thơm lan tỏa”.",
+      "suggestion": "Dịch lại: “đột nhiên cảm thấy hương thơm lan tỏa”."
+    },
+    "3": {
+      "issue": "“chúng ta nên vợ chồng đôi lứa về nhà rồi” dịch không khớp với câu gốc “我们该夫妻双双把家还了”。",
+      "suggestion": "Dịch: “chúng ta nên cùng nhau đưa gia đình về nhà”."
+    },
+    "4": {
+      "issue": "“ấm hương nhuyễn ngọc” (“温香软玉”) không có nghĩa rõ ràng, dịch sai. “软玉” là “ngọc mềm”, “温香” là “hương ấm”.",
+      "suggestion": "Dịch: “hương ấm và ngọc mềm”."
+    },
+    "5": {
+      "issue": "“cúi đầu, như đang nhịn cười” dùng “nhịn cười” không chuẩn, nên là “cười khẽ”.",
+      "suggestion": "Thay thành “cúi đầu, như đang cười khẽ”."
+    },
+    "6": {
+      "issue": "“một bàn tay to lớn” dịch không tự nhiên; “大手” chỉ “bàn tay to”.",
+      "suggestion": "Dịch: “một bàn tay to”."
+    },
+    "7": {
+      "issue": "“cừu thù Ma Phật” (“宿仇魔佛”) dịch sai, “宿仇” nghĩa là “kẻ thù lâu năm”.",
+      "suggestion": "Dịch: “kẻ thù lâu năm là Ma Phật”."
+    },
+    "8": {
+      "issue": "“đại địch Kim Hoàng” (“大敌金皇”) dịch không chính xác; “金皇” là “Hoàng Kim”.",
+      "suggestion": "Dịch: “đối thủ lớn là Hoàng Kim”."
+    },
+    "9": {
+      "issue": "“bị chói lóa mắt” (“被闪花了眼睛”) dịch không chuẩn; “闪花” nghĩa là “bị chói mắt”.",
+      "suggestion": "Dịch: “bị chói mắt”."
+    },
+    "10": {
+      "issue": "“có mắt sắp bị chói mù” (“眼睛快被闪瞎的感觉”) dùng “chói mù” không tự nhiên.",
+      "suggestion": "Dịch: “cảm giác mắt sắp bị chói”."
+    },
+    "11": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) dịch không đúng; “左手窍” là “cửa huyệt tay trái”.",
+      "suggestion": "Dịch: “cửa huyệt tay trái”."
+    },
+    "12": {
+      "issue": "“hạt sen xanh hỗn độn” (“混沌青莲子”) dịch không chuẩn; “青莲子” là “táo sen xanh”.",
+      "suggestion": "Dịch: “táo sen xanh hỗn độn”."
+    },
+    "13": {
+      "issue": "“hành trăm dặm người chỉ tới nửa chín mươi” (“行百里者半九十”) dịch sai, câu thành ngữ nghĩa “đi trăm dặm, chỉ còn nửa chín mươi”.",
+      "suggestion": "Dịch: “đi trăm dặm, chỉ còn nửa chín mươi”."
+    },
+    "14": {
+      "issue": "“phép thuật” (“造化”) dịch là “tạo hóa”, không phải “phép thuật”.",
+      "suggestion": "Giữ nguyên “Tạo Hóa”."
+    },
+    "15": {
+      "issue": "“đi qua môn phòng và đại điện” (“穿过门房与大殿”) dịch không mượt; “门房” là “cổng phòng”.",
+      "suggestion": "Dịch: “băng qua cổng phòng và đại điện”."
+    },
+    "16": {
+      "issue": "“điểm giao nhau như những đoạn hành” (“葱段般的五指交叉相扣”) dịch không đúng; “葱段” nghĩa là “như khúc hành”.",
+      "suggestion": "Dịch: “ngón tay giao nhau như những khúc hành”."
+    },
+    "17": {
+      "issue": "“có một lỗ tay trái” (“左手窍的宇宙”) dịch không rõ nghĩa; “左手窍的宇宙” là “vũ trụ trong cửa huyệt tay trái”.",
+      "suggestion": "Dịch: “vũ trụ trong cửa huyệt tay trái”."
+    },
+    "18": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) lặp lại trong câu 16, gây nhầm lẫn.",
+      "suggestion": "Xem lại cách dịch để tránh lặp từ “cửa huyệt”."
+    },
+    "19": {
+      "issue": "“điểm sinh tử” (“生死原点”) dịch không chuẩn; “原点” là “điểm gốc”.",
+      "suggestion": "Dịch: “điểm gốc sinh tử”."
+    },
+    "20": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) xuất hiện ở nhiều nơi, nhưng dịch không nhất quán.",
+      "suggestion": "Đồng nhất dịch là “cửa huyệt tay trái”."
+    },
+    "21": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) trong câu 16 và 17 gây hiểu lầm vì không rõ là gì.",
+      "suggestion": "Thêm chú thích hoặc dùng từ “cửa huyệt”."
+    },
+    "22": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) không cần dịch thành “lỗ”, nên dùng “cửa”.",
+      "suggestion": "Sửa thành “cửa huyệt”."
+    },
+    "23": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) trong câu 16 và 17 không cần lặp lại “cửa huyệt”.",
+      "suggestion": "Rút gọn hoặc dùng đại từ thay thế."
+    },
+    "24": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) gây rối trong ngữ cảnh, nên dịch là “cửa huyệt tay trái”.",
+      "suggestion": "Sửa toàn bộ các câu liên quan."
+    },
+    "25": {
+      "issue": "“có một lỗ tay trái” (“左手窍”) không cần dịch thành “lỗ”.",
+      "suggestion": "Dùng “cửa huyệt”."
+    },
+    "29": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "30": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "32": {
+      "issue": "Lọt đại từ hiện đại ('tôi'/'anh ấy'/'cô ấy'/'Cô + Họ') trong bối cảnh cổ đại",
+      "suggestion": ""
+    },
+    "41": {
+      "issue": "Từ 'phóng viên' mang màu sắc hiện đại không phù hợp với văn phong tiên hiệp.",
+      "suggestion": "Tôn Vũ nắm chặt lệnh bài của Ngọc Hư Môn, khẽ gật đầu, rồi đại lễ bái biệt phụ thân, bước lên con đường nhập sơn. Phía sau hắn là từng nhóm người đến phỏng vấn và quần chúng vây quanh."
+    },
+    "43": {
+      "issue": "Lỗi đánh máy 'gần như thì thầm' (chữ 'gần như' nhưng tiếng Trung là 近乎 - hầu như/gần như u mê/như kẻ mất hồn).",
+      "suggestion": "“Ngọc Hư Cung...” Phía sau không biết ai thốt lên một câu như kẻ mất hồn."
+    },
+    "44": {
+      "issue": "Câu 'nơi mây sâu không biết chỗ' lậm cấu trúc Hán, chưa thoát ý.",
+      "suggestion": "Đây chính là tiên gia thánh địa chốn mây mù mịt mờ!"
+    }
+  }
+}

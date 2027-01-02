@@ -1,0 +1,105 @@
+{
+  "id": 1228,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 43,
+  "auto_qc_count": 0,
+  "flagged_count": 24,
+  "flagged": {
+    "0": {
+      "issue": "CN: “出现于了扶桑古树界域” – “于了” dùng đồng thời sai, nên chỉ dùng một giới từ.",
+      "suggestion": "改为 “出现于扶桑古树界域”。"
+    },
+    "1": {
+      "issue": "CN: “腐朽焕发生机” – “腐朽” (sự thối rữa) và “焕发” (tái sinh) mâu thuẫn, gây lủng lẳng nghĩa.",
+      "suggestion": "改为 “腐朽中焕发新生” hoặc “枯萎焕发生机”。"
+    },
+    "2": {
+      "issue": "Câu dịch \"dĩ nhu khắc cương, dĩ huyễn vi thực\" dùng từ \"dĩ\" không đúng ngữ pháp và gây cứng cáp.; CN: “岁月的尘埃尽数消减” – “尘埃” thường không đi với “岁月”，cụm từ không tự nhiên.",
+      "suggestion": "改为 “岁月的尘埃尽数消散”。"
+    },
+    "3": {
+      "issue": "CN: “短短刹那便复归了上古鼎盛时的仙意盎然局面” – “短短刹那” 与 “刹那” 重复，且 “复归了…局面” 用词拗口。",
+      "suggestion": "改为 “刹那间便复归上古鼎盛时的仙意盎然”。"
+    },
+    "4": {
+      "issue": "\"kiếm Biển Hắc\" không khớp với nguyên bản \"冥海剑\" (Kiếm Hắc Hải).; VI: “cây Phù Tang” – “Phù Tang” là phiên âm của “扶桑”， nên giữ nguyên “Phù Tang”。",
+      "suggestion": "改为 “cây Phù Tang”。"
+    },
+    "5": {
+      "issue": "Cụm \"ba thước ba tấc ba phân\" không tự nhiên trong tiếng Việt và không cần thiết.; VI: “sự mục rữa dần dần hồi sinh” – “mục rữa” không chuẩn, nên dùng “tàn lụi” hoặc “hư hỏng”。",
+      "suggestion": "改为 “cây cối tàn lụi dần hồi sinh”。"
+    },
+    "6": {
+      "issue": "\"Trên không Nam Hoang\" không tự nhiên; nên dùng \"Trên bầu trời Nam Hoang\" hoặc \"Trên không trung Nam Hoang\".; VI: “bụi bặm của thời gian tan biến hết thảy” – “bụi bặm” không phù hợp với “thời gian”，cụm từ không tự nhiên.",
+      "suggestion": "改为 “bụi bặm thời gian tan biến hết thảy”。"
+    },
+    "7": {
+      "issue": "VI: “cảnh tượng tiên ý ngời ngời, thịnh vượng tột cùng của thời thượng cổ” – “thời thượng cổ” không đúng nghĩa, gây lủng lẳng; “ngời ngời” lặp từ.",
+      "suggestion": "改为 “cảnh tượng tiên ý rực rỡ, thịnh vượng tột cùng của thời cổ”。"
+    },
+    "8": {
+      "issue": "CN: “横跨亿万劫的东方琉璃净土若隐若现” – “横跨亿万劫的” 修饰 “东方琉璃净土” 语义不清，建议改为 “跨越亿万劫的东方琉璃净土”。",
+      "suggestion": "改为 “跨越亿万劫的东方琉璃净土若隐若现”。"
+    },
+    "9": {
+      "issue": "\"Thần sắc Tề Chính Ngôn\" không hợp ngữ pháp; \"Thần sắc\" là danh từ, cần có từ chỉ trạng thái.; CN: “有一轮浩荡圆满佛光升起于中央” – “浩荡圆满” 用词不当，佛光不宜用 “圆满”。",
+      "suggestion": "改为 “有一道浩瀚圆润的佛光从中央升起”。"
+    },
+    "10": {
+      "issue": "Câu \"trong tình trạng chưa hợp nhất Phong Thần Đài, Phong Thần Bảng có hại mà không có lợi\" lủng củng và không mạch lạc.; VI: “đi qua ức vạn kiếp” – “ức” không phải từ Việt, nên dùng “vượt”.",
+      "suggestion": "改为 “vượt qua vạn kiếp”。"
+    },
+    "11": {
+      "issue": "\"sắc phong cấp bậc Tử Vi Tinh Chủ\" dùng từ \"sắc phong\" không đúng nghĩa.; VI: “vầng Phật quang hùng tráng viên mãn” – “vầng” thường dùng cho trăng, sao; “phật quang” nên là “ánh Phật”.",
+      "suggestion": "改为 “ánh Phật hùng tráng, viên mãn”。"
+    },
+    "12": {
+      "issue": "CN: “有点醒和果实两重帮助” – “有点醒” 语义不明，可能想表达 “有觉醒”。",
+      "suggestion": "改为 “有觉醒与果实两重帮助”。"
+    },
+    "13": {
+      "issue": "\"Đại Tự Tại Thiên Tử\" là bản dịch không nhất quán với \"大自在天子\" đã dịch ở các câu khác.; CN: “青帝算是我的大靠山了” – “大靠山” 口语化，文中应使用更雅致的表达。",
+      "suggestion": "改为 “青帝可谓是我的坚强后盾”。"
+    },
+    "14": {
+      "issue": "CN: “东方琉璃净土圆满” – “圆满” 用法不当，建议改为 “已达圆满”。",
+      "suggestion": "改为 “东方琉璃净土已达圆满”。"
+    },
+    "15": {
+      "issue": "\"Đế Thiên Tự Do\" không khớp với \"大自在天子\"; gây nhầm lẫn với bản dịch ở trên.; CN: “齐师兄和赵老五手里又有封神榜” – “师兄” 与 “老五” 同称不统一，建议统一称呼或加说明。",
+      "suggestion": "改为 “齐师兄与赵老五手中各持封神榜”。"
+    },
+    "16": {
+      "issue": "CN: “借助八宝功德池，似乎能复活冲和前辈了” – “冲和前辈” 人名不明确，且缺少标点。",
+      "suggestion": "改为 “借助八宝功德池，似乎能复活冲和前辈”。"
+    },
+    "17": {
+      "issue": "VI: “Có hai lớp trợ giúp là tỉnh thức và quả thực” – “tỉnh thức” 与 “quả thực” 对应不明，原文应为 “觉醒与果实”。",
+      "suggestion": "改为 “Có hai lớp trợ giúp là giác ngộ và quả thực”。"
+    },
+    "18": {
+      "issue": "Cụm \"địa hỏa phong thủy\" không tự nhiên và không phản ánh nghĩa của \"地火风水\".; VI: “Thanh Đế có thể xem là đại hậu thuẫn của ta” – “đại hậu thuẫn” 直译不自然，建议 “đại hậu thuẫn” → “đại hậu phương”.",
+      "suggestion": "改为 “Thanh Đế có thể xem là đại hậu phương của ta”。"
+    },
+    "19": {
+      "issue": "VI: “đã viên mãn” 用于 “Đông Phương Lưu Ly Tịnh Thổ” 不合语境。",
+      "suggestion": "改为 “đã đạt tới trạng thái hoàn hảo”。"
+    },
+    "20": {
+      "issue": "VI: “Tiểu Thương” – 对应原文 “小桑”，应译为 “Tiểu Tàng”。",
+      "suggestion": "改为 “Tiểu Tàng”。"
+    },
+    "21": {
+      "issue": "VI: “Kim Hoàng” – 对应原文 “金皇”，应译为 “Kim Hoàng”。（此处已正确）",
+      "suggestion": "保持不变。"
+    },
+    "25": {
+      "issue": "\"nhược chư hữu tình\" là cách dịch lủng củng, không truyền đạt nghĩa \"những chúng sinh hành tà đạo\".",
+      "suggestion": "Sửa thành \"những chúng sinh hành tà đạo\"."
+    },
+    "34": {
+      "issue": "\"ánh mắt giao nhau\" không đúng; nên dùng \"giao nhìn\" hoặc \"đối mặt\".",
+      "suggestion": "Sửa thành \"giao nhìn\"."
+    }
+  }
+}

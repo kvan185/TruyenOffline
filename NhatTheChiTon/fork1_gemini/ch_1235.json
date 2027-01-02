@@ -1,0 +1,33 @@
+{
+  "id": 1235,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 55,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "40": {
+      "issue": "Thiếu nghĩa chữ '浑浊' (đục ngầu/vẩn đục). Cụm 'A Tu La Tổ Tộc' trong từ điển đã khóa là 孟奇=Mạnh Kỳ, 真慧=Chân Tuệ, 真实界=Chân Thực Giới, 彼岸=Bỉ Ngạn, 血杀道人=Huyết Sát Đạo Nhân (tên nhân vật này là 阿修罗始祖 - A Tu La Thủy Tổ).",
+      "suggestion": "Ánh mắt vẩn đục của A Tu La Thủy Tổ trong sát na lóe lên tinh quang, giọng điệu thản nhiên:"
+    },
+    "44": {
+      "issue": "Sai tên nhân vật (阿修罗始祖 = A Tu La Thủy Tổ). '参破' dịch là 'tham phá' nghe cứng và Hán Việt.",
+      "suggestion": "A Tu La Thủy Tổ cười một tiếng: “Muốn ta cùng đạo hữu buông đao, sinh khởi thiện ý, e rằng không kém gì nhìn thấu đại bí sinh tử, còn phải tìm kiếm sinh linh khác phù hợp hơn.”"
+    },
+    "47": {
+      "issue": "Lỗi lậm cấu trúc Hán trong cách sắp xếp vị trí định ngữ: 'khoác trên mình cẩm bào' đứng sau bổ nghĩa cho bóng lưng.",
+      "suggestion": "Phật hiệu vang lên, thiền âm văng vẳng, A Tu La Thủy Tổ nhìn bóng lưng già nua mặc cẩm bào của Mạnh Kỳ, trong lòng dâng lên từng đợt gợn sóng."
+    },
+    "48": {
+      "issue": "'bất tri niên' để lọt tiếng Hán, chưa được Việt hóa mượt mà.",
+      "suggestion": "Nếu không phải vừa rồi cái chết tà u ô uế của “Hoàng Tuyền Chân Thân” vẫn còn rành rành trước mắt, mình e rằng đã tưởng đối phương là một vị khổ hạnh tăng chân chính, bạn bạn cùng thanh đăng cổ Phật chẳng biết tuệ nguyệt đã qua bao lâu."
+    },
+    "51": {
+      "issue": "Câu kinh Phật '我见如来，如来即我' dịch nửa Hán Việt nửa Việt chưa chuẩn văn phong tiên hiệp.",
+      "suggestion": "Ta thấy Như Lai, Như Lai chính là ta!"
+    },
+    "52": {
+      "issue": "Cụm '万字符' dịch là 'vạn tự ký' không thuận tai trong ngữ cảnh Phật giáo.",
+      "suggestion": "Phật diện vừa hiện, lưu ly tịnh quang từ thanh đăng trào ra, trước mặt Mạnh Kỳ và A Tu La Thủy Tổ huyễn hóa thành một cánh cửa vàng óng khắc đầy ký hiệu chữ vạn."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1238,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 69,
+  "auto_qc_count": 0,
+  "flagged_count": 7,
+  "flagged": {
+    "34": {
+      "issue": "Đại từ '祂' ở đây chỉ A Tu La Tổ Sư (được dùng thống nhất ở các câu khác), nhưng VI lại dùng 'hắn'.",
+      "suggestion": "Nhưng Ngài cũng phải trả giá không nhỏ..."
+    },
+    "39": {
+      "issue": "Câu văn lặp từ 'cân bằng' (phá vỡ sự cân bằng... mất đi sự cân bằng).",
+      "suggestion": "...phá vỡ sự cân bằng của bộ hài cốt này, khiến nó trở nên lệch lạc..."
+    },
+    "49": {
+      "issue": "Lỗi dịch cụm '祂们太贪心了' (Hắn/Bọn chúng quá tham lam) thành 'Chúng chúng quá tham lam', và đoạn sau 'cũng chỉ có thể phản kháng bản thân, chịu một thời gian thương tích liên tục' dịch chưa chuẩn nghĩa gốc ý thức bị phản phệ.",
+      "suggestion": "Bọn chúng quá tham lam... cũng chỉ có thể phản phệ bản tôn, gánh chịu thương thế liên tục trong một khoảng thời gian"
+    },
+    "54": {
+      "issue": "Cụm 'đấm một quyền vào tường, tất yếu sẽ chịu lực phản tác động tương ứng của bức tường' câu văn hơi lủng củng, lậm cấu trúc.",
+      "suggestion": "giống như đấm một quyền vào tường, tất sẽ chịu lực phản ứng tương ứng từ bức tường"
+    },
+    "57": {
+      "issue": "Lỗi gõ phìa 'cuộn đồ bản đen trắng' và lỗi dịch 'tiêu diêu' (tiêu diêu tự tại) thay vì tiêu trừ/tiêu mi灭.",
+      "suggestion": "hóa thành họa đồ đen trắng, cùng sấm sét đồng thời tiêu trừ"
+    },
+    "60": {
+      "issue": "Cụm 'sinh tử chân tuế' là gõ nhầm chính tả của 'sinh tử chân tủy' (生死真髓).",
+      "suggestion": "chân tủy sinh tử cận đạo"
+    },
+    "68": {
+      "issue": "Cụm 'sinh bất sinh tử bất tử' lặp từ lủng củng và thừa ngoặc đơn cuối câu.",
+      "suggestion": "Đang ở trạng thái sống không ra sống chết không ra chết đột nhiên mở trừng mắt"
+    }
+  }
+}

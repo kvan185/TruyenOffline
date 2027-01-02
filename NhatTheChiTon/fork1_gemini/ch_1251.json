@@ -1,0 +1,29 @@
+{
+  "id": 1251,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 41,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "4": {
+      "issue": "Dịch nhầm tên nhân vật '酆都大帝' (Phong Đô Đại Đế) thành 'Cố Tiểu Tang đại đế'.",
+      "suggestion": "dùng Phong Đô Đại Đế"
+    },
+    "27": {
+      "issue": "Dịch nhầm tên nhân vật '酆都大帝' (Phong Đô Đại Đế) thành 'Cố Tiểu Tang đại đế', đồng thời nhầm đại từ nhân xưng của Chân Võ chém ai.",
+      "suggestion": "Phong Đô Đại Đế đại diện cho luân hồi và cái chết thuần khiết, Chân Võ thì được gọi là Hắc Đế... Chân Võ sẽ rút kiếm chém về phía Phong Đô Đại Đế"
+    },
+    "28": {
+      "issue": "Lọt từ tiếng Anh 'Rely' vào câu tiếng Việt.",
+      "suggestion": "Dựa vào...?"
+    },
+    "29": {
+      "issue": "Dùng từ 'chân tuấn' không đúng nghĩa sát bản gốc của '阴阳印真髓' (chân tủy của Âm Dương Ấn).",
+      "suggestion": "chân tủy Âm Dương Ấn"
+    },
+    "36": {
+      "issue": "Dùng từ 'chân tuấn' sai nghĩa tương tự lỗi số 29.",
+      "suggestion": "chân tủy Âm Dương Ấn"
+    }
+  }
+}

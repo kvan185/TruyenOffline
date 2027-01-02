@@ -1,0 +1,69 @@
+{
+  "id": 1261,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "4": {
+      "issue": "Dịch sai tên nhân vật Hạo Thiên Khuyển thành Hào Thiên Kiên",
+      "suggestion": "Hạo Thiên Khuyển"
+    },
+    "10": {
+      "issue": "Câu văn lủng củng, dùng từ 'tiến gần đến thạch cầu' và 'Hư Không Ấn' chưa mượt",
+      "suggestion": "Dung nhập hư không, tựa như vô hình, Hạo Thiên Khuyển rón rén cất bước, áp sát thạch cầu xem có cơ hội trà trộn hay không. Thế nhưng, thạch cầu không chỉ có phán quan và âm soái canh giữ mà còn mở ra cấm pháp cường hãn, đề phòng mọi thủ đoạn ẩn nấp. Với mức độ lĩnh ngộ Hư Không Ấn của Hạo Thiên Khuyển, muốn thần không biết quỷ không hay vượt qua cũng vô cùng gian nan."
+    },
+    "16": {
+      "issue": "Cụm từ 'Nếu không biết điều' (若非知道好歹) dịch chưa chuẩn, ở đây ý là 'Nếu không biết nặng nhẹ/biết điều độ'.",
+      "suggestion": "Nếu không biết nặng nhẹ, nó thật muốn sủa vang mấy tiếng để bày tỏ sự đắc ý."
+    },
+    "17": {
+      "issue": "Dùng từ 'thủy hoàng tuyền' ngược trật tự Hán Việt",
+      "suggestion": "Hoàng tuyền chi thủy"
+    },
+    "20": {
+      "issue": "Dùng từ 'quan tòa' không hợp bối cảnh tiên hiệp âm phủ",
+      "suggestion": "phán quan"
+    },
+    "21": {
+      "issue": "Dịch '元心印' thành 'Dấu Nguyên Tâm' nghe rất thô",
+      "suggestion": "Nguyên Tâm Ấn"
+    },
+    "22": {
+      "issue": "Dịch '大帝' thành 'Đế Đại' bị ngược từ, và 'sụp đổ' không hợp cho nhân vật chết",
+      "suggestion": "Đại Đế... vẫn không ngờ lại vẫn mạng sớm thế."
+    },
+    "24": {
+      "issue": "Dịch sai nát bét tên bảo vật và nhân vật: 'Bản Đồ Thần Linh Quỷ Thần' (鬼神真灵图), 'Hoàng Thánh Cửu Linh' (九灵元圣), 'Thánh Vòng Quay' (转轮王 - Chuyển Luân Vương)",
+      "suggestion": "Quỷ Thần Chân Linh Đồ... Cửu Linh Nguyên Thánh... Chuyển Luân Vương"
+    },
+    "25": {
+      "issue": "Dịch lộn xộn tên nhân vật và xưng hô chó Hào Thiên",
+      "suggestion": "Cửu Linh Nguyên Thánh đã trở thành địa phủ chi chủ mới? Hạo Thiên Khuyển nghe vậy không khỏi ngẩn ra."
+    },
+    "27": {
+      "issue": "Dịch 'ngựa cưỡi' (坐骑 - tọa kỵ) sai, Cửu Linh Nguyên Thánh là sư tử chứ không phải ngựa",
+      "suggestion": "thú cưỡi"
+    },
+    "32": {
+      "issue": "Dịch sai tè le tên địa danh và đoạn cuối: 'Hoàng Côn này' (lỗi), 'Âm Tạch Địa Phủ', 'Thượng Giảng Tiên Tôn'",
+      "suggestion": "vượt qua Hoàng tuyền nơi này, rời khỏi Âm tào địa phủ, trở về Ngọc Hư Cung trên Côn Luân Sơn, đem những tai nghe mắt thấy tường thuật lại một lượt trước mặt chưởng giáo tiên tôn Mạnh Kỳ."
+    },
+    "36": {
+      "issue": "Dịch 'địa ngục thuần khiết' và 'dao cắt' lủng củng, không chuẩn văn phong tiên hiệp",
+      "suggestion": "tạm thời không khơi mào chuyện Địa Ngục Tịnh Tôn của sư phụ, tránh để Thiên ý như đao."
+    },
+    "37": {
+      "issue": "Dịch 'ba xác rơi' (三尸之一陨落 - Tam thi chi nhất vẫn lạc)",
+      "suggestion": "một trong tam thi vẫn lạc"
+    },
+    "38": {
+      "issue": "Dịch 'Bảng Thần Đệ' sai",
+      "suggestion": "Phong Thần Bảng"
+    },
+    "39": {
+      "issue": "Dịch 'khối quan trọng' và câu cuối lủng củng, lậm convert",
+      "suggestion": "Dựa vào đây để suy đoán, Bồ Đề Cổ Phật tạm thời nhường lại Âm tào địa phủ, nhưng lại nắm chặt mấu chốt Quỷ Thần Chân Linh Đồ để chờ đợi thời cơ, chứ không chỉ tranh chấp vào lúc Thanh Đế hành tẩu thế gian."
+    }
+  }
+}

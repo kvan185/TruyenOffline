@@ -1,0 +1,69 @@
+{
+  "id": 1257,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 50,
+  "auto_qc_count": 0,
+  "flagged_count": 15,
+  "flagged": {
+    "2": {
+      "issue": "Cụm 'như thể được hô sinh' dịch thoát ý nhưng nghe hơi gượng gạo, từ 'huozhe' hoặc 'huo guo lai' ở đây nghĩa là sống lại.; Từ 'vô sinh' ở cuối câu là tên chiêu thức/khái niệm, nhưng xét ngữ cảnh có thể viết hoa 'Vô Sinh' cho đồng bộ với 'Vô Cực'.",
+      "suggestion": "vô cực do Mạnh Kỳ khai ra và Vô Sinh do Cố Tiểu Tang điểm ra"
+    },
+    "5": {
+      "issue": "Lỗi gõ chữ có ký tự lạ '吅' xuất hiện nhiều lần trong câu (吅阴森, 吅阴阳印, v.v.).",
+      "suggestion": "Loại bỏ các ký tự lỗi hiển thị '吅'."
+    },
+    "9": {
+      "issue": "Dịch đảo ngược trật tự tên nhân vật 'Đấng Đế Phong Đô', trong khi các câu sau dùng 'Phong Đô Đại Đế'.",
+      "suggestion": "Phong Đô Đại Đế"
+    },
+    "10": {
+      "issue": "Cụm 'để Ngài bị chém đôi' hoặc 'khiến Ngài một đao lưỡng đoạn' sẽ thuận miệng hơn.",
+      "suggestion": "khiến Ngài một đao lưỡng đoạn"
+    },
+    "17": {
+      "issue": "Có lỗi đánh máy 'có 冇 ý' (chứa chữ Hán 冇).",
+      "suggestion": "có ý hoặc vô ý"
+    },
+    "20": {
+      "issue": "Lỗi gõ phím lặp chữ/ký tự lạ 'Ấm Âm Dương Ấn' và 'Ấm Âm Dương Sinh Tử'.",
+      "suggestion": "Âm Dương Ấn và Âm Dương sinh tử"
+    },
+    "24": {
+      "issue": "Dịch sót cụm tiếng Anh 'Thiên Địa Hometown' thay vì dịch nghĩa hoặc giữ Hán Việt.",
+      "suggestion": "Thiên Địa Gia Hương"
+    },
+    "31": {
+      "issue": "Dùng từ 'Trả lại' không hợp ngữ cảnh '付出代意义' (trả giá/bỏ ra cái giá).",
+      "suggestion": "Trả cái giá"
+    },
+    "34": {
+      "issue": "Dịch 'Đế Phong Đô' ngược với phần lớn văn bản dùng 'Phong Đô Đại Đế', và 'cây Đạo đại' là dịch lỗi từ '大道之树' (Đại Đạo Chi Thụ).",
+      "suggestion": "Phong Đô Đại Đế ... Đại Đạo Chi Thụ"
+    },
+    "37": {
+      "issue": "Dịch 'Lưỡng Thế Lập' thiếu chữ (两世并立 - Lưỡng thế tề lập / Lưỡng thế bính lập) và 'Vĩnh Hằng Quy Khẩu' (sai nghĩa từ 归宿 - quy túc/bến đỗ).",
+      "suggestion": "Lưỡng thế bính lập ... Vĩnh Hằng Quy Túc"
+    },
+    "39": {
+      "issue": "Lỗi gõ phím có chứa chữ Hán '冇' trong 'ban đầu 冇和最终'.",
+      "suggestion": "ban đầu và cuối cùng"
+    },
+    "40": {
+      "issue": "Cụm 'đạt đến vĩnh hằng, chẳng thể siêu thoát khỏi trói buộc' hơi cứng; từ 'lạc thú' chưa lột tả hết ý 'cực lạc' trong Phật môn/tiên hiệp.",
+      "suggestion": "chẳng thể đạt đến vĩnh hằng, chẳng thể siêu thoát xiềng xích, tất cả hội tụ thành một biển khổ hư ảo. Thân chìm trong biển khổ, tất không thể đạt tới cõi cực lạc."
+    },
+    "41": {
+      "issue": "Cụm 'Một ải quan' nghe lặp từ và thuần Việt hóa chưa mượt trong văn tiên hiệp.",
+      "suggestion": "Quan ải Tạo Hóa lại phá vỡ thêm một tầng!"
+    },
+    "43": {
+      "issue": "Dịch '紫色阳和的剑光' thành 'kiếm quang tím biếc của Dương Hòa' là hiểu lầm '阳和' (Dương Hòa - tính chất ấm áp, sinh khí của mặt trời) thành tên riêng hoặc danh từ khác.",
+      "suggestion": "đã bị một đạo kiếm quang tím ngắt mang theo ý vị dương hòa chém trúng."
+    },
+    "47": {
+      "issue": "Từ 'thanh tú' (dùng cho nữ hoặc thư sinh trẻ) chưa hợp để tả Đãng Ma Thiên Tôn; '衮袍' nên dịch là áo衮 (cổn bào) hoặc hoàng bào thay vì long bào.",
+      "suggestion": "Đồng tử Phong Đô Đại Đế phản chiếu hình ảnh một bóng người, mặc cổn bào, đội Bình Thiên Quan, dung mạo thanh gầy, đôi mắt thâm trầm..."
+    }
+  }
+}

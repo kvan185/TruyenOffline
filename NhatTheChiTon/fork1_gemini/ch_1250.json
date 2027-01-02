@@ -1,0 +1,45 @@
+{
+  "id": 1250,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 49,
+  "auto_qc_count": 0,
+  "flagged_count": 9,
+  "flagged": {
+    "2": {
+      "issue": "Lỗi dịch từ 'bát cấp' (thực tế gốc là cửu phẩm: 功成九品); Lỗi dịch từ Hán Việt 'không gian' (thực tế gốc là 愈发空灵 - càng thêm không linh/thoát tục)",
+      "suggestion": "Càng thêm u tịch/thoát tục"
+    },
+    "5": {
+      "issue": "Dùng sai từ Hán Việt 'quyên phòng' và 'cẩu thả' (hơi thô trong ngữ cảnh này)",
+      "suggestion": "Khuê phòng / lỗ mãng"
+    },
+    "7": {
+      "issue": "Thiếu sót nghĩa đoạn cuối câu do dùng từ 'chính thức'",
+      "suggestion": "Sự chung đụng đứng đắn"
+    },
+    "21": {
+      "issue": "Lỗi lọt tiếng lóng hiện đại 'Chồng ơi'",
+      "suggestion": "Phu quân"
+    },
+    "23": {
+      "issue": "Lỗi dịch cụm từ và dính chữ 'tiền tứ...'",
+      "suggestion": "Không đáng để nhắc tới. Lần trước tiến vào..."
+    },
+    "40": {
+      "issue": "Từ 'đạo tiêu' là dịch âm/sai nghĩa của '道标' (đạo tiêu / mốc định hướng). Trong ngữ cảnh này nên dùng 'mốc định hướng' hoặc 'cọc tiêu'.",
+      "suggestion": "dù có mượn mốc định hướng “Chư Thiên Sinh Tử Luân”"
+    },
+    "43": {
+      "issue": "Cụm từ 'thái biểu' trong tiếng Việt không có nghĩa, đây là lỗi gõ lộn từ 'tỏ bày' hoặc 'tỏ tình'.",
+      "suggestion": "nhưng kiểu tỏ tình ngượng ngùng, dịu dàng như vậy"
+    },
+    "44": {
+      "issue": "Thiếu dịch từ '证' (chứng), nên là 'chứng đắc' hoặc 'đột phá'.",
+      "suggestion": "rồi tìm cơ hội bên trong chứng đắc Truyền Thuyết chi cảnh."
+    },
+    "47": {
+      "issue": "Câu gốc '若非她没有隐瞒这件事情' nghĩa là 'Nếu không phải nàng không giấu giếm chuyện này' (tức là nàng có nói ra), bản dịch 'Nếu nàng không giấu diếm' đã làm trái nghĩa.",
+      "suggestion": "Nếu nàng không chủ động tiết lộ chuyện này, ta e là đã không đoán ra"
+    }
+  }
+}

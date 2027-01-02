@@ -1,0 +1,113 @@
+{
+  "id": 1246,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 2,
+  "flagged_count": 26,
+  "flagged": {
+    "6": {
+      "issue": "Hoàng hạc ngưng tụ dịch từ 晚霞凝聚 (vân vụ/mây chiều ngưng tụ).",
+      "suggestion": "Mây chiều ngưng tụ"
+    },
+    "7": {
+      "issue": "Dịch nhầm tên riêng và lỗi lộn xộn đại từ nhân xưng (Bối Đạo Thông, Vua Nguyên Phúc, dạ dày).",
+      "suggestion": "Vương Nguyên Phúc, quận thủ Hàm Bình, tu sĩ võ đạo, đã vượt qua một lần lôi kiếp, là môn sinh của Bồi Đạo Thông trước khi ông ta làm Thái sư, luôn trung thành tận tụy, thề chết đi theo, cho nên dù có lấn cấn hoạn lộ, cũng có thể dưới sự giúp đỡ của Bồi Đạo Thông mà vượt qua lễ rửa lôi kiếp, có được thần thông."
+    },
+    "9": {
+      "issue": "Lỗi dịch từ hực sắc (赤色 - xích sắc/màu đỏ) và quan đi (quan triều/công đường).",
+      "suggestion": "hóa thành một đạo xích sắc diễm trụ, oanh nhiên đánh về phía Hàm Bình quận thành... bên trong công đường ở phía dưới"
+    },
+    "10": {
+      "issue": "Lỗi dịch 'hực sắc'.",
+      "suggestion": "Xích sắc hỏa trụ"
+    },
+    "11": {
+      "issue": "Lỗi dịch 'quan triều'.",
+      "suggestion": "công đường"
+    },
+    "13": {
+      "issue": "Lỗi chính tả 'nham ca'.",
+      "suggestion": "nham thạch"
+    },
+    "16": {
+      "issue": "Lỗi dùng từ 'quang trụ'.",
+      "suggestion": "cột sáng"
+    },
+    "17": {
+      "issue": "Lỗi dịch 'Thái sư Bối mặt cơ bắp' và 'xé người trong miệng'.",
+      "suggestion": "Thái sư Bồi, cơ bắp trên mặt như co giật, giọng trầm thấp uy nghiêm mà nghiến răng ken két, hận không thể ăn tươi nuốt sống người trong miệng, xương tan thịt nát."
+    },
+    "18": {
+      "issue": "Lỗi dịch 'xui phát mi tâm' và 'ngân tử thụ đồng'.",
+      "suggestion": "để thôi thúc mi tâm. Nứt ra một khe hở, hiện ra đồng tử dựng đứng màu bạc tím"
+    },
+    "19": {
+      "issue": "Lỗi dịch 'Thánh Quyền Ngọc Hoàng', 'Mắt Tìm Thiên Tiên', 'Dễ Đạo', 'nguồn âm thác'.",
+      "suggestion": "Ngọc Hoàng Thần Quyền... Sưu Thiên Tiên Đồng... Dịch đạo... âm tuyền"
+    },
+    "20": {
+      "issue": "Lỗi dịch 'Đồng tử ngân tử'.",
+      "suggestion": "Đồng tử dựng đứng màu bạc tím"
+    },
+    "21": {
+      "issue": "Lỗi dịch 'Thái Sư Tề'.",
+      "suggestion": "Thái sư Bồi"
+    },
+    "22": {
+      "issue": "Lỗi dịch tên chiêu thức.",
+      "suggestion": "Sưu Thiên Tiên Đồng"
+    },
+    "23": {
+      "issue": "Lỗi logic bối cảnh.",
+      "suggestion": "Hứa Thiên Sư khi xưa cũng không cách nào ẩn nấp thành công dưới con mắt này, chẳng thể đào thoát!"
+    },
+    "24": {
+      "issue": "Lỗi dịch 'Tề Đạo Thông' và ngắt câu chưa mượt.",
+      "suggestion": "Bồi Đạo Thông hít sâu một hơi, điều Lôi Long hạ xuống phủ đệ quận thủ. Tiếp quản nơi này, mượn nhờ trận pháp bố trí, chờ đợi tin tức truyền về từ khắp nơi."
+    },
+    "25": {
+      "issue": "Lỗi dịch 'Thái Sư Tề'.",
+      "suggestion": "Thái sư Bồi"
+    },
+    "27": {
+      "issue": "Lỗi dịch 'Tề Đạo Thông'.",
+      "suggestion": "Bồi Đạo Thông"
+    },
+    "29": {
+      "issue": "Lỗi dịch 'Tề Đạo Thông'.",
+      "suggestion": "Bồi Đạo Thông"
+    },
+    "30": {
+      "issue": "Lỗi dịch 'thành Phó Lê' và 'quan triều'.",
+      "suggestion": "thành Phủ Lê, chỉ thấy công đường tổn hại một nửa"
+    },
+    "32": {
+      "issue": "Lỗi dịch 'Tần Giả Tiên' (thực ra là tên thật của nhân vật, không phải giả tiên) và 'trung tâm có thể biến thiên nhật'.",
+      "suggestion": "Tần Bố chính sứ Tần Giả Tiên là thầy của Bệ hạ thời còn ở Đông Cung... trung tâm sáng như nhật nguyệt"
+    },
+    "33": {
+      "issue": "Lỗi dịch 'Tề Đạo Thông'.",
+      "suggestion": "Bồi Đạo Thông"
+    },
+    "36": {
+      "issue": "Lỗi dịch 'gió cường'.",
+      "suggestion": "gió mạnh"
+    },
+    "39": {
+      "issue": "Lỗi dịch 'Thư truyền kiếm'.",
+      "suggestion": "Phi kiếm truyền thư"
+    },
+    "49": {
+      "issue": "Còn sót chữ Hán; Dùng sai từ Hán-Việt 'xa遁' (xả độn) thành chữ nghĩa không rõ.; Dùng từ 'chìm nó xuống' chưa tự nhiên trong văn cảnh.",
+      "suggestion": "ném nó xuống hoặc dìm nó xuống"
+    },
+    "52": {
+      "issue": "Dùng sai từ 'tinh diễm' (không hợp nghĩa tinh莹剔透).",
+      "suggestion": "trong suốt như ngọc"
+    },
+    "59": {
+      "issue": "Còn sót chữ Hán",
+      "suggestion": ""
+    }
+  }
+}

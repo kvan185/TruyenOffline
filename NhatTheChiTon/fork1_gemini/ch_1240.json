@@ -1,0 +1,65 @@
+{
+  "id": 1240,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 48,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "3": {
+      "issue": "Dịch chưa chuẩn và lủng củng đoạn miêu tả ngoại hình A Tu La Tổ Sư: 'không có thần khí, chảy ra nước thối đen máu như đang rên rỉ... năng lượng sinh ra từ huyết thị không thấy dấu hiệu nào của sự rụng rình hồi phục'",
+      "suggestion": "Chỉnh lại: 'gần một nửa trống rỗng không có thần quang, chảy mủ máu đen hệt như đang khóc rên... vì cảnh giới và năng lực sinh sôi huyết nhục của thể phách nửa thần nửa ma, lại chẳng thấy chút dấu hiệu nhúc nhích khôi phục nào'"
+    },
+    "16": {
+      "issue": "Dịch sai nghĩa thành phần đoạn cuối và lọt tiếng Việt chưa mượt: 'cảm thụ bề mặt đạo sinh tử', 'tinh tinh tử', 'Ấn Dương Kính'",
+      "suggestion": "Chỉnh lại: 'cảm ngộ da lông của sinh tử đạo, ... từ Âm Dương Kính của Xích Tinh Tử, một mặt chiếu người chết, một mặt chiếu người sống, là có thể thấy rõ.'"
+    },
+    "17": {
+      "issue": "Lỗi 'sự rụng rình': 'đều có sự rụng rình, sinh ra một loạt ký hiệu kỳ dị'",
+      "suggestion": "Chỉnh lại: 'đều có sự nhúc nhích, huyễn sinh ra từng đạo phù hiệu quỷ dị.'"
+    },
+    "22": {
+      "issue": "Dịch cứng nhắc và sai tên vật phẩm: 'vòng sinh tử thiên hạ', 'ta chắc chắn không thèm ngó lơ nó', 'lừa dối được Phong Đô Đại Đế không thành vấn đề'",
+      "suggestion": "Chỉnh lại: 'Chư Thiên Sinh Tử Luân... chắc chắn sẽ chướng mắt nó... qua mặt Phong Đô Đại Đế cũng không thành vấn đề'"
+    },
+    "26": {
+      "issue": "Dịch lủng củng: 'vật liệu luyện chế tuyệt thế chi vật bản thân có nhất định linh tính'",
+      "suggestion": "Chỉnh lại: 'bản thân vật liệu luyện chế tuyệt thế chi vật đã có linh tính nhất định'"
+    },
+    "28": {
+      "issue": "Dịch tối nghĩa: 'cũng là để mạt thiên quá hải, chờ đợi cơ hội bí mật ban cho sư phụ.'",
+      "suggestion": "Chỉnh lại: 'cũng là để qua mặt trời đất, chờ đợi cơ hội âm thầm truyền thụ cho sư phụ.'"
+    },
+    "33": {
+      "issue": "Đảo trật tự tên gọi và xưng hô chưa tự nhiên: 'Tiền bối Tô rốt cuộc đã bước ra một步 này.'",
+      "suggestion": "Chỉnh lại: 'Tô tiền bối rốt cuộc cũng bước ra bước này rồi.'"
+    },
+    "34": {
+      "issue": "Dùng từ hiện đại không hợp văn phong tiên hiệp: 'anh trai hài hước'",
+      "suggestion": "Chỉnh lại: 'đại ca hài hước' hoặc 'vị đại ca bựa nhân kia'"
+    },
+    "35": {
+      "issue": "Dịch lủng củng: 'Sau hiện tượng “thiên giới xuyên không” lạ lùng'",
+      "suggestion": "Chỉnh lại: 'Sau dị tượng \"Tiên giới hoành không\"...'"
+    },
+    "36": {
+      "issue": "Dịch lủng củng: 'đợi đến khi “Tinh Diệu Thành Hải” xuất hiện rồi biến mất như không mất tiền'",
+      "suggestion": "Chỉnh lại: 'đợi cho dị tượng \"Tinh Diệu Thành Hải\" xuất hiện rồi lại biến mất'"
+    },
+    "41": {
+      "issue": "Tên riêng '方华吟' bị tách dịch sai thành 'Phương Hoa ngâm' thay vì Phương Hoa Ngâm.",
+      "suggestion": "Phương Hoa Ngâm"
+    },
+    "42": {
+      "issue": "Tên riêng '齐锦绣' bị dịch thành 'Tề Thâm Túu' sai chính tả.",
+      "suggestion": "Tề Cẩm Tú"
+    },
+    "44": {
+      "issue": "Tên riêng '方华吟' bị tách dịch sai thành 'Phương Hoa ngâm' thay vì Phương Hoa Ngâm.",
+      "suggestion": "Phương Hoa Ngâm"
+    },
+    "45": {
+      "issue": "Cụm '水磨工夫' dịch thô là 'công phu mài nước', thuần Việt hơn nên dùng 'công phu mài giũa' hoặc 'công phu từ từ mài giũa'.",
+      "suggestion": "là công phu mài giũa"
+    }
+  }
+}

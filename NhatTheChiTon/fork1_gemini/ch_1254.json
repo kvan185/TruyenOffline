@@ -1,0 +1,57 @@
+{
+  "id": 1254,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 52,
+  "auto_qc_count": 0,
+  "flagged_count": 12,
+  "flagged": {
+    "2": {
+      "issue": "Dùng từ 'chủ đề khúc' lậm văn phong Nhật Bản/Anime, không phù hợp võ hiệp tiên hiệp.",
+      "suggestion": "Thay 'chủ đề khúc' thành 'khúc chủ đề' hoặc 'khúc nhạc chính'."
+    },
+    "3": {
+      "issue": "Đại từ nhảy ngôi đột ngột: đang tả Nguyễn Ngọc Thư nghe nhạc bỗng chuyển thành Mạnh Kỳ.",
+      "suggestion": "Khí息如被凝固的阮玉书听得微微一怔 -> Hơi thở như thể đông lại, Nguyễn Ngọc Thư nghe thấy bỗng ngỡ ngàng..."
+    },
+    "9": {
+      "issue": "Tên riêng 'Cây Cổ Phụ Tùng' dịch sai nghĩa chữ Hán 扶桑古树 (Phù Tang cổ thụ).; Lỗi trật tự từ: 'bên phải tay phải'.",
+      "suggestion": "bàn tay phải rực lên ánh xanh"
+    },
+    "23": {
+      "issue": "Lỗi dịch '记忆里的深处' thành 'sâu trong ký ức', thực chất là sâu trong đoạn đường/khu vực ghi nhớ của trí óc hoặc không gian trí nhớ.; Tên nhân vật bị đổi trật tự: 'Đế Phong Đô' thay vì 'Phong Đô Đại Đế' đã dùng ở các câu trước.",
+      "suggestion": "hơi tụt sau Phong Đô Đại Đế nửa bước"
+    },
+    "29": {
+      "issue": "Cụm từ 'sinh giả nhàn đình tín bộ' (生似闲庭信步) dịch là 'tựa như nhàn đình tín步' bị lọt tiếng Hán chưa thuần Việt.",
+      "suggestion": "tựa như đi dạo nhàn nhã trong sân."
+    },
+    "34": {
+      "issue": "Đại từ lộn xộn ở cuối câu: 'trước mặt hắn' (chỉ Chân Võ Đại Đế, trong khi chủ ngữ vế trước là Mạnh Kỳ và Phong Đô).",
+      "suggestion": "đã đi đến trước mặt ngài!"
+    },
+    "37": {
+      "issue": "Dùng sai từ Hán Việt 'Hậu Thủ' viết hoa lửng lơ hoặc cấu trúc câu lủng củng.",
+      "suggestion": "Chân Võ Đại Đế có bố trí hậu thủ là suối Vàng..."
+    },
+    "39": {
+      "issue": "Thành ngữ '事半而功倍' (công sức bỏ ra một nửa nhưng hiệu quả gấp bội) bị dịch ngược thành 'công sức gấp đôi mà hiệu quả gấp bội'.",
+      "suggestion": "thì việc ít mà kết quả gấp bội."
+    },
+    "40": {
+      "issue": "Cụm từ 'bát ngát cửu bất phóng' là dịch sai nghĩa hoàn toàn từ '八垩九不放' (chữ 垩 là lỗi OCR phổ biến của chữ 垩/压/戛 v.v., trong văn cảnh này là bát chín phần mười không buông/không bỏ xuống cái nào). 'Túi đựng hết thảy' cũng rất lủng củng.",
+      "suggestion": "Đồng tu cả chín ấn, hầu như không buông bỏ ấn nào, dường như muốn ở cảnh giới Tạo Hóa mà bao dung kiêm thu, dùng Vô Cực Ấn, Khai Thiên Ấn và Đạo Nhất Ấn để bao hàm tất cả mọi ngoại hiển chi đạo..."
+    },
+    "42": {
+      "issue": "Lỗi chính tả 'Hồn Độn chi đạo'.",
+      "suggestion": "Hỗn Độn chi đạo"
+    },
+    "49": {
+      "issue": "Lỗi dịch sai 'Tấu Lý Càn Khôn' (chữ Hán là 袖里乾坤 - Tụ Lý Càn Khôn: càn khôn trong tay áo).",
+      "suggestion": "trong Tụ Lý Càn Khôn giấu Quảng Thành, Văn Thù thì đã sao?"
+    },
+    "50": {
+      "issue": "Lỗi dịch sai 'Tấu Lý Càn Khôn' và để nguyên cụm Hán Việt khó hiểu 'thiện mạc đại yên' (善莫大焉: không gì lớn bằng thiện ấy / thật là đại thiện).",
+      "suggestion": "không dùng Tụ Lý Càn Khôn ngầm mang Quảng Thành Tử cùng những người khác vào trong, nếu không, một trận tiêu diệt đại bộ phận cường giả của Ngọc Hư Cung thì quả là công đức vô lượng (hoặc: thật là đại thiện)!"
+    }
+  }
+}

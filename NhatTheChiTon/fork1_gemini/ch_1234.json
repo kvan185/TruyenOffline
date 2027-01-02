@@ -1,0 +1,33 @@
+{
+  "id": 1234,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 62,
+  "auto_qc_count": 0,
+  "flagged_count": 6,
+  "flagged": {
+    "21": {
+      "issue": "Sai sót tên nhân vật ở phần đầu: Bản dịch dùng 'Xulun và Blanton' ở các chương trước, nhưng đoạn này lại đổi thành 'Tu Luân'.; Dịch sai nghĩa cụm '灵山佛祖所修': 'thứ mà Phật Tổ Linh Sơn tu luyện' sai hoàn toàn về ngữ cảnh miếu đá do Phật Tổ xây/phóng.",
+      "suggestion": "Do Phật Tổ Linh Sơn tu tạo"
+    },
+    "45": {
+      "issue": "Dịch nhầm '青灯佛意' thành 'Phật ý từ ngọn thanh đèn' (thanh đèn là từ lặp hoặc sai chính tả của thanh đăng), đồng thời tên riêng '血杀道人' đã khóa nhưng từ '百臂邪魔' (Bách Tỉ Ma Xà) dịch sai nghĩa vì 邪魔 là tà ma chứ không phải xà (rắn).",
+      "suggestion": "Sửa thành: '...ngọn thanh đăng... Khi giết tên Bách Tỉ Tà Ma đầu tiên...'"
+    },
+    "46": {
+      "issue": "Dịch sai '赤霞' (xích hà - ánh ráng đỏ) thành 'xích hạc' (hạc đỏ).",
+      "suggestion": "Sửa thành: 'Huyết Sát Đạo Nhân hóa thành một đạo xích hà...'"
+    },
+    "47": {
+      "issue": "Lỗi đánh máy/sai nghĩa: '阿修罗不足' (bộ lạc A Tu La) dịch thành 'A Tu La bất túc', và '赤霞' lại bị dịch nhầm thành 'Chích hạc'.",
+      "suggestion": "Sửa thành: 'Xích hà vừa tiến gần đến bộ lạc A Tu La...'"
+    },
+    "57": {
+      "issue": "Lỗi dịch từ '青灯' (thanh đăng) thành 'thanh đèn' ở cuối câu.",
+      "suggestion": "Sửa thành: '...thắp sáng ngọn thanh đăng.'"
+    },
+    "60": {
+      "issue": "Dịch '一声微笑' (một tiếng cười mỉm/tiếng cười khẽ) thành 'Một tiếng cười nhẹ' tuy tạm được nhưng '微笑' là cười mỉm, hoặc có thể dịch là tiếng cười phát ra.",
+      "suggestion": "Sửa thành: 'Một tiếng cười khẽ truyền ra...'"
+    }
+  }
+}

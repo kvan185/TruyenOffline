@@ -1,0 +1,125 @@
+{
+  "id": 1244,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 67,
+  "auto_qc_count": 0,
+  "flagged_count": 29,
+  "flagged": {
+    "2": {
+      "issue": "“豆子般大小的雨滴” dịch là “hạt mưa to bằng hạt đậu” nhưng “豆子般大小” nghĩa là “cỡ hạt đậu”, không phải “to”.",
+      "suggestion": "Dịch là “hạt mưa cỡ hạt đậu”."
+    },
+    "5": {
+      "issue": "“声声震神” được dịch thành “tiếng tiếng chấn động thần trí”, thừa “tiếng”.",
+      "suggestion": "Dịch là “tiếng chấn động thần trí”."
+    },
+    "8": {
+      "issue": "“他们念头纷呈” dịch là “trăm mối tơ vò”, cách diễn đạt không tự nhiên, nghĩa là “nhiều suy nghĩ, rối rắm”.",
+      "suggestion": "Dịch là “họ có nhiều suy nghĩ rối bời”."
+    },
+    "9": {
+      "issue": "“Cửu Vương gia” thừa “gia”, gây nhầm lẫn.",
+      "suggestion": "Dùng “Cửu Vương”."
+    },
+    "10": {
+      "issue": "“登垩基称帝” dịch là “đăng cơ xưng đế”; “权柄” dịch sai thành “quyền bính”.",
+      "suggestion": "Dịch là “đăng cơ xưng đế” và “quyền bình”."
+    },
+    "12": {
+      "issue": "“e rằng” là lỗi đánh máy, nghĩa không rõ.",
+      "suggestion": "Sửa thành “tôi cho rằng”."
+    },
+    "14": {
+      "issue": "“惊疑” dịch sai thành “kinh nghi”; nghĩa đúng là “bối rối, hoài nghi”.",
+      "suggestion": "Dịch là “bối rối”."
+    },
+    "15": {
+      "issue": "“不能道里计” và “螳臂当车” dịch không chính xác, gây nghĩa lạ (“đo đếm bằng dặm”, “đom đóm muốn soi mặt trời”).",
+      "suggestion": "Dịch là “không thể đo lường bằng lời nói” và “đừng làm việc vô vọng như bọ ngựa chạm xe”."
+    },
+    "24": {
+      "issue": "Tên “裴道通” bị dịch thành “Bùi Đạo Thông”, sai họ.",
+      "suggestion": "Giữ nguyên “Bối Đạo Thông”."
+    },
+    "25": {
+      "issue": "“一丝不茍” viết sai, đúng là “一丝不苟”.",
+      "suggestion": "Sửa thành “一丝不苟”."
+    },
+    "28": {
+      "issue": "Tên “裴道通” lại bị dịch thành “Bùi Đạo Thông” và “e rằng” lỗi đánh máy.",
+      "suggestion": "Sửa thành “Bối Đạo Thông” và “tôi cho rằng”."
+    },
+    "30": {
+      "issue": "Câu “尊者何以教我？” dịch là “tôn giả có thể chỉ giáo cho tại hạ?” không tự nhiên.",
+      "suggestion": "Dịch là “Thưa tôn giả, ngài có thể chỉ dạy cho tôi như thế nào?”."
+    },
+    "37": {
+      "issue": "“静观其变。” dịch là “Tĩnh quan kỳ biến.”, cách dịch không đúng nghĩa.",
+      "suggestion": "Dịch là “Quan sát sự biến đổi một cách bình tĩnh.”"
+    },
+    "40": {
+      "issue": "VI: “đại sư tùy tùng đông đúc” là cụm từ không tự nhiên, không truyền đạt đúng nghĩa của câu gốc “大师随从众多”.; VI: “Xích Chu đại phố” không khớp với địa danh gốc “朱雀大街”.",
+      "suggestion": "Thay thành “đại phố Chu Tước”."
+    },
+    "42": {
+      "issue": "VI: “bỗng mở bừng đôi mắt” là cách diễn đạt lủng củng, không chuẩn.; VI: “tôn vinh một vị thần linh chí cao vô thượng” không đúng ngữ cảnh, gây lủng củng.",
+      "suggestion": "Sửa thành “như đang quây quần thờ phụng một vị thần linh tối cao”."
+    },
+    "43": {
+      "issue": "VI: “đạo nhân” không phù hợp trong ngữ cảnh võ hiệp, nên dùng “đạo sĩ”.; VI: “đang tận hưởng mọi thứ của thiên nhiên” là cách diễn không tự nhiên.",
+      "suggestion": "Sửa thành “đang tận hưởng thiên nhiên”."
+    },
+    "46": {
+      "issue": "VI: “ngân mang giao hội” là cụm từ không tồn tại, gây hiểu lầm.; VI: “một thần tiễn có cảm giác thực chất” không rõ nghĩa.",
+      "suggestion": "Sửa thành “một mũi tên thần có cảm giác thực thể”."
+    },
+    "49": {
+      "issue": "VI: “Oanh long!” không phải là cách dịch chuẩn cho 轰隆！",
+      "suggestion": "Dùng “Rầm rầm!” hoặc “Ốc óc!”."
+    },
+    "51": {
+      "issue": "VI: “không hay biết” là cách diễn lủng củng.",
+      "suggestion": "Sửa thành “không hề nhận ra”."
+    },
+    "52": {
+      "issue": "VI: Lặp lại “Oanh long!” cùng vấn đề như id 49.",
+      "suggestion": "Dùng “Rầm rầm!”."
+    },
+    "53": {
+      "issue": "VI: “đạo sấm sét” không hợp ngữ pháp, nên là “cơn sấm sét”.",
+      "suggestion": "Sửa thành “Lại một cơn sấm sét giáng xuống”."
+    },
+    "54": {
+      "issue": "VI: “quấn quanh điện mang” là cụm từ không đúng.",
+      "suggestion": "Sửa thành “quấn quanh điện”."
+    },
+    "55": {
+      "issue": "VI: “Oanh long long!” không chuẩn.",
+      "suggestion": "Dùng “Rầm rầm!”."
+    },
+    "56": {
+      "issue": "VI: “Xương trời nổi giận” không đúng, nên là “Thiên đình nổi giận”.; VI: “năm đạo kim sắc sấm sét” là cách diễn lủng củng.",
+      "suggestion": "Sửa thành “năm cơn sấm sét kim sắc đồng loạt”."
+    },
+    "60": {
+      "issue": "VI: “Bồi Đạo Thông” sai họ tên, phải là “Bùi Đạo Thông”.; VI: “khí thế huy hoàng khiến hắn có cảm giác bị đoạt đi” câu cú lủng củng, không mạch lạc.",
+      "suggestion": "Sửa thành “khí thế hùng mạnh khiến hắn cảm thấy bị áp đảo”."
+    },
+    "61": {
+      "issue": "VI: “lôi đình” là lỗi đánh máy, phải là “sấm sét”.; VI: “lôi đình thành biển” không hợp ngữ pháp.",
+      "suggestion": "Sửa thành “sấm sét thành biển”."
+    },
+    "63": {
+      "issue": "VI: “đội nón lên đầu” không khớp với “đội nón lá”.",
+      "suggestion": "Sửa thành “đội nón lá”."
+    },
+    "65": {
+      "issue": "VI: “Bối Đạo Thông” sai họ tên, phải là “Bùi Đạo Thông”.; VI: “khí khí” lặp từ, gây rối.",
+      "suggestion": "Xóa một “khí”."
+    },
+    "66": {
+      "issue": "VI: “khí tức lôi đình” là lỗi đánh máy, nên là “khí lôi đình”.; VI: Dấu ngoặc mở “（” không có dấu đóng, gây lỗi cú pháp.",
+      "suggestion": "Xóa dấu ngoặc mở hoặc thêm dấu đóng phù hợp."
+    }
+  }
+}

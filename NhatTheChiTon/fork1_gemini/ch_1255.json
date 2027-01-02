@@ -1,0 +1,65 @@
+{
+  "id": 1255,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "1": {
+      "issue": "Lỗi gõ phìm (typo) trong bản dịch: 'tĩnh mịch, âm hàn' nhưng có ký tự lạ '吅' bị lọt vào bản gốc tiếng Trung.",
+      "suggestion": "Bỏ qua lỗi OCR bên nguồn nếu không ảnh hưởng, nhưng kiểm tra lại từ '吅阴寒' trong bản gốc."
+    },
+    "4": {
+      "issue": "Dịch sai tên bảo vật: '袖里乾坤' là 'Tay áo càn khôn' (hoặc giữ nguyên khái niệm), không thể dịch là 'Tấu Lý Càn Khôn'.",
+      "suggestion": "Vì '袖里乾坤' là thần thông Tay Áo Càn Khôn, hãy sửa lại cho đúng nghĩa."
+    },
+    "5": {
+      "issue": "Lặp lại lỗi dịch sai '袖里乾坤' thành 'Tấu Lý Càn Khôn', và '生死簿' ở đoạn sau dịch là 'Sinh Tử Bộ', đoạn dưới lại dịch là 'Sinh Tử Bạc' không đồng nhất.",
+      "suggestion": "Sửa thành 'Tay Áo Càn Khôn' và thống nhất gọi là 'Sinh Tử Bộ'."
+    },
+    "14": {
+      "issue": "Lỗi gõ phìm lọt ký tự '吅' từ bản gốc: 'cạy mở nguyên điểm sinh tử'.",
+      "suggestion": "Đảm bảo không bị lọt các ký tự rác."
+    },
+    "17": {
+      "issue": "Lỗi gõ phìm lọt ký tự '冇' trong bản gốc tiếng Trung: '亲耳冇听闻' -> 'Đế Thượng Phong Đô' dịch ngược ngôi thứ và sai trật tự.",
+      "suggestion": "Sửa 'Đế Thượng Phong Đô' thành 'Phong Đô Đại Đế' cho khớp với các câu khác."
+    },
+    "22": {
+      "issue": "Thiếu từ trong câu tiếng Việt: 'Giọng nói của hắn mang theo một ý vị cổ xưa, thâm trầm.' -> Thiếu chữ 'rất' hoặc cấu trúc chưa mượt.",
+      "suggestion": "Sửa thành: 'Giọng nói của hắn mang đậm ý vị cổ xưa.'"
+    },
+    "25": {
+      "issue": "Lại lọt ký tự '吅' và bất nhất tên bảo vật ('Sinh Tử Bạc' thay vì 'Sinh Tử Bộ').",
+      "suggestion": "Sửa 'Sinh Tử Bạc' thành 'Sinh Tử Bộ'."
+    },
+    "30": {
+      "issue": "Lỗi lặp lại tên bảo vật 'Sinh Tử Bạc'.",
+      "suggestion": "Sửa thành 'Sinh Tử Bộ'."
+    },
+    "39": {
+      "issue": "Dịch sai tên bảo vật '七宝妙树' ở cuối câu thành 'Cây Thú Bảo Thất' rất lủng củng.",
+      "suggestion": "Sửa thành 'Thất Bảo Diệu Thụ'."
+    },
+    "43": {
+      "issue": "Dùng từ 'khóa chặt' cho 七宝妙树刷住 chưa chuẩn, '刷' trong phong cách tiên hiệp thường là quét, phất hoặc dùng thần thông thu/quét giữ.",
+      "suggestion": "Phong Đô Đại Đế dùng Thất Bảo Diệu Thụ quét giữ Đại Đạo chi Thụ và Sinh Tử Bút..."
+    },
+    "51": {
+      "issue": "Lỗi gõ phì hợp: '建吅阴曹地府', chữ '吅' lọt vào văn bản.",
+      "suggestion": "CN: 建阴曹地府"
+    },
+    "52": {
+      "issue": "Lỗi gõ phì hợp: '脱出掌控冇', chữ '冇' thừa ở cuối câu.",
+      "suggestion": "CN: 脱出掌控"
+    },
+    "54": {
+      "issue": "Đảo trật tự từ 'đặc biệt Phạn văn' lậm cấu trúc Hán.",
+      "suggestion": "ta cố ý giải phong văn tự Phạn đặc biệt mà Chuẩn Đề Đạo Nhân đã đưa trước đó..."
+    },
+    "55": {
+      "issue": "Lỗi gõ phì hợp: '镇吅压' và 'đặc biệt Phạn văn' lậm cấu trúc.; Lỗi chính tả 'cảm thấy có vấn đề, phải duy trì tính liên tục!' và 'giống như lại có vấn đề'",
+      "suggestion": "...bất kỳ ai cũng sẽ cảm thấy có vấn đề, bắt buộc phải duy trì tính liên tục!"
+    }
+  }
+}

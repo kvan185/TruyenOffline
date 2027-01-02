@@ -1,0 +1,41 @@
+{
+  "id": 1232,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 8,
+  "flagged": {
+    "3": {
+      "issue": "Lỗi dịch tên vật phẩm và cụm từ 'Thượng giảng lão gia' (lỗi lọt chữ)",
+      "suggestion": "Sửa thành: 'Quả Thế Giới Thông Thức' thành 'Vạn Giới Thông Thức Cầu', và 'Thượng giảng lão gia' thành 'chưởng giáo lão gia' hoặc 'chưởng giáo老爷'."
+    },
+    "13": {
+      "issue": "Lỗi dịch sai cụm từ '掌教老爷' thành 'Thượng giảng lão gia'",
+      "suggestion": "Sửa 'Thượng giảng lão gia' thành 'chưởng giáo lão gia'."
+    },
+    "14": {
+      "issue": "Lỗi dịch sai cụm từ '掌教老爷' thành 'gia chủ nhà ta'",
+      "suggestion": "Sửa thành 'chưởng giáo lão gia'."
+    },
+    "18": {
+      "issue": "Lỗi dịch cấu trúc Hán Việt '他我投影' thành 'hắn ngã chiếu ảnh' nghe tối nghĩa",
+      "suggestion": "Sửa thành 'tha ngã chiếu ảnh'."
+    },
+    "30": {
+      "issue": "Lỗi dịch từ '结跏跌坐' (kết già phu tọa) sai chính tả thành 'đọa tọa' và dịch '光耀房舍' không mượt",
+      "suggestion": "Sửa thành 'kết già phu tọa, tỏa sáng phòng x舍' hoặc 'chiếu rọi phòng ốc'."
+    },
+    "41": {
+      "issue": "Dùng đại từ 'hắn' cho Nguyên Hoàng Tiên Tôn (Mạnh Kỳ) nghe kém tôn trọng và không phù hợp văn phong tiên hiệp khi nhắc đến nhân vật ở ngôi cao.",
+      "suggestion": "Thay 'hắn' bằng 'ông' hoặc 'ngài'."
+    },
+    "46": {
+      "issue": "Cụm từ 'một垩手' trong bản gốc có chữ thừa, bản dịch dịch thoát nhưng đoạn cuối giữ nguyên 'ám độ Trần Cang!' hơi lơi lỏng văn phong.",
+      "suggestion": "Sửa thành 'một tay, ngoài giúp sư phụ nâng cao [thực lực], trong thì ám độ Trần Cang!'"
+    },
+    "47": {
+      "issue": "Cụm từ 'hoàn toàn không có khí thế hoa lệ' dịch chữ '毫无烟花之气' chưa chính xác nghĩa gốc tiên hiệp (ý chỉ vô thanh vô tức, không vướng khói lửa trần tục / vết tích thủ đoạn).",
+      "suggestion": "Sửa thành 'hoàn toàn không nhiễm chút khói lửa trần tục'."
+    }
+  }
+}

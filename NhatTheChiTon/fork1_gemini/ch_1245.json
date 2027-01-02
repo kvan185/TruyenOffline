@@ -1,0 +1,173 @@
+{
+  "id": 1245,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 63,
+  "auto_qc_count": 0,
+  "flagged_count": 41,
+  "flagged": {
+    "1": {
+      "issue": "VI: “tỏa ra khí tức cực kỳ khủng bố” – dùng từ “khủng bố” sai ngữ cảnh, nghĩa là “terrorism”.",
+      "suggestion": "Sửa thành “tỏa ra khí tức cực kỳ khủng khiếp”."
+    },
+    "2": {
+      "issue": "VI: “vỡ vụn như bóng bọt” – “bóng bọt” không chuẩn, nên dùng “bọt biển” hoặc “bong bóng”.",
+      "suggestion": "Sửa thành “vỡ vụn như bọt biển” hoặc “vỡ vụn như bong bóng”."
+    },
+    "3": {
+      "issue": "VI: “một bước một lôi kiếp” – cấu trúc “lôi kiếp” không tự nhiên, nên dùng “lôi kiếp” → “lôi kiếp” (雷劫) thường dịch là “lôi kiếp”.",
+      "suggestion": "Giữ nguyên “một bước một lôi kiếp” hoặc “một bước một lôi kiếp”."
+    },
+    "5": {
+      "issue": "VI: “Bản thân nhờ phật đăng kia tôi luyện nâng cao” – “phật đăng” sai, đúng là “佛灯” → “đèn Phật”.; VI: “A Nan Tôn Giả” – không cần dịch, nên giữ nguyên “A Nan Tôn Giả”.; VI: “tốc độ phi thăng” – cụm từ không chuẩn, nên dùng “tốc độ phi thăng” → “tốc độ phi thăng” (có thể giữ).",
+      "suggestion": "Sửa thành “tốc độ phi thăng” hoặc “tốc độ phi thăng”."
+    },
+    "6": {
+      "issue": "VI: “đây còn là thiên địa mà mình nhận biết sao?” – cách diễn đạt cứng, nên “đây còn là thiên địa mà ta nhận biết sao?”.",
+      "suggestion": "Sửa thành “Đây còn là thiên địa mà ta nhận biết sao?”."
+    },
+    "7": {
+      "issue": "VI: “thế gian này còn có quang minh chính đại, trời xanh đất đỏ sao?” – “quang minh chính đại” không tự nhiên.",
+      "suggestion": "Sửa thành “Thế gian này còn có bầu trời trong xanh, đất đai thanh bình sao?”"
+    },
+    "8": {
+      "issue": "VI: “hồi vị những gì vừa thấy” – “hồi vị” không đúng, nên “hồi tưởng”.; VI: “không kìm được thần tâm lay động” – “thần tâm” lạ, nên “tâm hồn”.",
+      "suggestion": "Sửa thành “không kìm được tâm hồn lay động”."
+    },
+    "9": {
+      "issue": "VI: “có thắng toán không?” – “toán” sai, nên “có thắng lợi không?”.",
+      "suggestion": "Sửa thành “có thắng lợi không?”."
+    },
+    "10": {
+      "issue": "VI: “bốn chữ ‘bất tuân thường lý’” – dịch literal, không cần dịch, nên giữ nguyên “不循常理”.",
+      "suggestion": "Giữ nguyên “bốn chữ ‘不循常理’”."
+    },
+    "12": {
+      "issue": "VI: “đánh thức những pho tượng đất gỗ” – “pho tượng” không chuẩn, nên “phụng tượng”.",
+      "suggestion": "Sửa thành “đánh thức những tượng đất gỗ”."
+    },
+    "13": {
+      "issue": "VI: “từ kinh ngạc thất vọng, bi thương tuyệt vọng” – liệt kê cảm xúc lặp lại, nên gọn gàng hơn.",
+      "suggestion": "Sửa thành “từ kinh ngạc, thất vọng, bi thương đến tuyệt vọng”."
+    },
+    "15": {
+      "issue": "VI: “tại chỗ giết ta!” – “ta” không nhất quán với “bản thân”.",
+      "suggestion": "Sửa thành “tại chỗ giết mình!”."
+    },
+    "16": {
+      "issue": "VI: “đột phá kinh tục” – “kinh tục” không đúng, nên “kỳ tục”.",
+      "suggestion": "Sửa thành “đột phá kỳ tục”."
+    },
+    "17": {
+      "issue": "VI: “cường giả” – nên dùng “cường giả”.; VI: “nhìn thấu chân tướng” – “chân tướng” không chuẩn, nên “thấu hiểu bản chất”.",
+      "suggestion": "Sửa thành “nhìn thấu bản chất”."
+    },
+    "18": {
+      "issue": "VI: “ý nghĩa thực sự của việc Mạnh Kỳ nói ‘gặp gỡ Thái sư Bùi’” – câu dài, có thể rút gọn.",
+      "suggestion": "Sửa thành “ý nghĩa thực sự của câu ‘gặp gỡ Thái sư Bùi’ của Mạnh Kỳ”."
+    },
+    "19": {
+      "issue": "VI: “cố tình nói lắp bắp” – “cố tình” không hợp nghĩa, nên “cố tình” → “cố ý”.",
+      "suggestion": "Sửa thành “cố ý nói lắp bắp”."
+    },
+    "20": {
+      "issue": "VI: “Bối Đạo Thông” – tên nhân vật sai, đúng là “Bùi Đạo Thông”.",
+      "suggestion": "Sửa thành “Bùi Đạo Thông”."
+    },
+    "21": {
+      "issue": "VI: “thánh chỉ nghiêm khắc của Bệ hạ” – “thánh chỉ” không chuẩn, nên “sắc chỉ”.",
+      "suggestion": "Sửa thành “sắc chỉ nghiêm khắc của Bệ hạ”."
+    },
+    "22": {
+      "issue": "VI: “mắt chẳng hề chớp” – “chẳng hề”冗余, nên “không chớp mắt”.",
+      "suggestion": "Sửa thành “không chớp mắt”."
+    },
+    "23": {
+      "issue": "VI: “tiền vô cổ nhân” – dịch literal, nên “tiên phong”.; VI: “phi thăng” – không chuẩn, nên “phi thăng”.",
+      "suggestion": "Giữ nguyên “phi thăng”."
+    },
+    "24": {
+      "issue": "VI: “đè nặng bởi một ngọn núi” – diễn đạt cứng, nên “đè nặng như một ngọn núi”.",
+      "suggestion": "Sửa thành “đè nặng như một ngọn núi”."
+    },
+    "25": {
+      "issue": "VI: “bốc lên chín con long xà lôi đình khí thế hung hăng” – cấu trúc rối, nên “bỗng chốc xuất hiện chín con rồng sấm mạnh mẽ”.; VI: “hóa thành một đạo thần điện” – “đạo thần điện” không chuẩn, nên “hóa thành một tia sét”.",
+      "suggestion": "Sửa thành “hóa thành một tia sét”."
+    },
+    "27": {
+      "issue": "VI: “các vị Chân Nhân Đạo Môn tụ họp” – “Chân Nhân” nên giữ nguyên “真人”.; VI: “lôi hải đáp đất chấn nhiếp” – dịch literal, không tự nhiên.",
+      "suggestion": "Sửa thành “lôi hải đập đất, gây chấn động”."
+    },
+    "28": {
+      "issue": "VI: “đại dương lôi đình” – không chuẩn, nên “đại dương sấm”.",
+      "suggestion": "Sửa thành “đại dương sấm”."
+    },
+    "30": {
+      "issue": "VI: “đội nón lá” – “斗笠” là “nón cối”, không phải nón lá.; VI: “không thể lên nửa chút phản kháng” – cấu trúc lủng lẳng.",
+      "suggestion": "Sửa thành “khó có thể nảy sinh chút phản kháng nào”."
+    },
+    "31": {
+      "issue": "VI: “giọng điệu kích động” – “kích động” không phù hợp, nên “hồi hộp”.",
+      "suggestion": "Sửa thành “giọng điệu hồi hộp”."
+    },
+    "34": {
+      "issue": "VI: “nhục thể” – từ “nhục thể” không tồn tại, nên “thân thể”.",
+      "suggestion": "Sửa thành “thân thể”."
+    },
+    "35": {
+      "issue": "VI: “cường nỏ tận cùng” – dịch literal, nên “cánh cung cuối cùng”.",
+      "suggestion": "Sửa thành “cánh cung cuối cùng”."
+    },
+    "36": {
+      "issue": "VI: “hồn phách” – không có trong tiếng Việt, nên “hồn”.; VI: “trận pháp và thiên kiếp” – “天劫” dịch là “thiên kiếp”, nên giữ nguyên.; VI: “lôi văn” – nên “lôi văn”.; VI: “đánh dấu” – không có trong câu gốc, nên bỏ.",
+      "suggestion": "Xóa “đánh dấu”。"
+    },
+    "38": {
+      "issue": "VI: “loại giao phong” – “giao phong” không chuẩn, nên “giao chiến”.; VI: “có thể kiểm tra ý niệm” – “kiểm tra” không đúng, nên “thẩm định”.",
+      "suggestion": "Sửa thành “có thể thẩm định ý niệm”."
+    },
+    "39": {
+      "issue": "VI: “vô trung sinh hữu” – dịch literal, nên “từ hư không sinh hữu”.",
+      "suggestion": "Sửa thành “từ hư không sinh hữu”."
+    },
+    "40": {
+      "issue": "‘chư vị’ là lỗi chính tả, phải là ‘cư vị’. Câu ‘mỗi người một ngả đi’ cũng cứng và không tự nhiên.",
+      "suggestion": "Sửa thành: “Chuyện này dài dòng, mà nơi đây không tiện lưu lại lâu, cư vị cứ theo kế hoạch mỗi người một ngả.”"
+    },
+    "41": {
+      "issue": "Nhiều lỗi dịch: ‘suýt chút nữa đã dầu cạn đèn khô’ không truyền nghĩa của 油尽灯枯; ‘nán lại’ nên là ‘nằm lại’; ‘tất sẽ thảm bại’ là lỗi chính tả; câu ‘lấy khí tức lôi kiếp vừa dẫn đến làm màn che’ vô nghĩa; ‘nghịch chuyển sinh tử’ dịch không chuẩn; ‘bỏ chạy trối chết’ sai chính tả.",
+      "suggestion": "Sửa thành: “Vừa rồi vượt qua kiếp thứ bảy, hắn suýt cạn dầu, đèn tắt. Nếu còn lại ở chỗ cũ, chắc chắn sẽ thảm bại dưới tay Tề Đạo Thông, không thể thoát khỏi tay hắn. Vì vậy, nhân lúc đối phương kinh hãi, hỗn loạn, hắn dùng khí của kiếp lôi tới làm màn che, nghịch chuyển sinh tử, khôi phục một chút sức lực rồi nhanh chóng bỏ chạy.”"
+    },
+    "45": {
+      "issue": "‘thần sắc’ không đúng ngữ cảnh, nên là ‘thái sắc’; ‘bọn họ vẫn còn lưu lại vẻ ngơ ngác’ cách diễn đạt cứng.",
+      "suggestion": "Sửa thành: “Các đạo nhân, hiệp khách khác vội vàng theo sau chúc mừng, thái sắc họ vẫn còn ngơ ngác, hoàn toàn không biết chuyện gì đã xảy ra.”"
+    },
+    "46": {
+      "issue": "‘Một lát sau’ không tự nhiên, nên dùng ‘Một lúc sau’.",
+      "suggestion": "Sửa thành: “Một lúc sau, Lý Trọng Khang hỏi: ‘Tiền bối, chúng ta sắp mỗi người một ngả, không biết ngài định làm gì?’”"
+    },
+    "51": {
+      "issue": "‘quanh ấy’ cứng, nên là ‘xung quanh’; ‘ngưng tụ’ nên là ‘ngưng tụ’.",
+      "suggestion": "Sửa thành: “Hắn bất chợt nắm lấy, xung quanh lửa đỏ bốc lên từ hư không, ngưng tụ thành một con rồng lửa có phần linh hồn.”"
+    },
+    "52": {
+      "issue": "‘thành Kinh Á’ là lỗi đánh máy, phải là ‘Kinh Thành’.",
+      "suggestion": "Sửa thành: “Rồng lửa lắc đầu vẫy đuôi, quấn quanh hắn, trong chốc lát đã thoát khỏi Kinh Thành.”"
+    },
+    "54": {
+      "issue": "Câu dịch rối rắm, ‘một bước một kiếp chấn kinh’ không truyền nghĩa; ‘nỗi trầm trọng tự sinh’ không tự nhiên.",
+      "suggestion": "Sửa thành: “Với cảnh giới và sức mạnh của Tiêu Huyền, chuyện ở gần cung thành không thể che giấu trước hắn. Mạnh Kỳ một bước một kiếp đã làm hắn chấn động, khiến hắn lâu mới hồi thần, và khi hồi thần, gánh nặng sẽ tự đến.”"
+    },
+    "56": {
+      "issue": "‘thiên Ngoại Thiên lâm phàm’ trật tự từ không hợp; nên dùng ‘đạo môn tiên tôn của Thiên Ngoại’.",
+      "suggestion": "Sửa thành: “Vân Tập đã chết từ lâu, chỉ là một vị tiên tôn của đạo môn Thiên Ngoại, mượn xác hắn để đi, can thiệp vào việc diệt đạo, hưng Phật; nhờ đó mới liên tục vượt bảy kiếp, nhưng đây cũng là giới hạn hiện tại của hắn.”"
+    },
+    "60": {
+      "issue": "‘A Nạp’ là lỗi chính tả, phải là ‘A Nan’; cách diễn đạt ‘Tiên Tôn của Thiên Đạo Môn’ không chuẩn.",
+      "suggestion": "Sửa thành: “A Nan gật đầu, nói: ‘Hai ngày liên tục vượt qua bảy kiếp… Còn chuyện Tiên Tôn của đạo môn Thiên Ngoại, có gì đáng ngạc nhiên? Bần tăng chẳng cũng từ Tịnh Độ giáng lâm?’”"
+    },
+    "62": {
+      "issue": "‘Thái Sư Bùi’ không khớp với tên gốc 裴道通; dấu ngoặc mở ‘（’ thừa; cách diễn đạt ‘Sợ Tâm Lệnh’ chưa chuẩn.",
+      "suggestion": "Sửa thành: “‘Hắn tuy đã liên tục vượt qua bảy kiếp, nhưng điểm yếu vẫn chưa tiêu trừ, thân và thần vẫn chưa hợp nhất. Chỉ cần gặp chiếc ‘Lệnh Sợ Tâm’ của ta, ý thức và nhục thân sẽ lập tức tách rời, sức lực giảm mạnh. Tề Đạo Thông, ngươi cầm vật này bắt hắn lại và đưa về.’”"
+    }
+  }
+}

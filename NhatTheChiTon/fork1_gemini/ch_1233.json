@@ -1,0 +1,65 @@
+{
+  "id": 1233,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 57,
+  "auto_qc_count": 0,
+  "flagged_count": 14,
+  "flagged": {
+    "14": {
+      "issue": "Dịch cụm '粗厚沙哑的声音' thành 'Tiếng gầm khàn, dày dặn vang lên' nghe lủng củng và chưa sát nghĩa âm thanh trầm đục, khàn khàn.",
+      "suggestion": "Âm thanh trầm khàn vang lên"
+    },
+    "16": {
+      "issue": "Dịch '身材婀娜' thành 'thân hình e ấp' là sai nghĩa (e ấp chỉ tính tình/thái độ, còn婀娜 chỉ dáng người uyển chuyển, yểu điệu).",
+      "suggestion": "thân hình yểu điệu"
+    },
+    "20": {
+      "issue": "Dịch sai tên nhân vật '须伦' (Tu Luân ở các câu khác) thành 'Hoang Tuyền' (Hoang Tuyền là tên sông).",
+      "suggestion": "dẫu là Tổ Sư cũng chẳng thể ngang qua Hoàng Tuyền, liệu hắn có cái bản lĩnh ấy sao?"
+    },
+    "21": {
+      "issue": "Dịch sai từ '冥海' (Minh Hải) thành 'biển âm thầm', '两界桥' (Lưỡng Giới Kiều) thành 'cầu hai giới' thay vì song giới cầu/cầu lưỡng giới, '九幽' (Cửu U) thành 'chín âm'.",
+      "suggestion": "Hoàng Tuyền và Minh Hải xưa kia là những dị vật đứng đầu trong Cửu U... mười 'Lưỡng Giới Kiều'... mỗi tầng Cửu U có một chiếc..."
+    },
+    "23": {
+      "issue": "Dùng từ Hán Việt gượng gạo 'đặc biệt công pháp' và câu cụt nghĩa 'kéo người đến'.",
+      "suggestion": "Dù có công pháp, thần thông hoặc bảo vật đặc biệt hộ thể... oan hồn trầm luân trong Hoàng Tuyền cũng sẽ quấn lấy, kéo níu đối phương..."
+    },
+    "24": {
+      "issue": "Lỗi dịch tên nhân vật '须伦' thành 'Từ Lân' (trong khi ở câu 20 và các câu sau đều dịch là Tu Luân).",
+      "suggestion": "Tu Luân nói xong, bất ngờ thở dài: “Bố Lan..."
+    },
+    "25": {
+      "issue": "Dịch '阿修罗一族' thành 'Chủng tộc Á Xư La' lộn xộn, các đoạn sau dịch là A Tu La. Cụm 'ngươi vui trong đó' sai nghĩa với '乐在其中' (tận hưởng niềm vui trong đó/thấy làm thích thú).",
+      "suggestion": "Bộ tộc A Tu La sinh ra trong chiến đấu, lớn lên trong giết chóc, bản tính vốn thế, số mệnh đã định, lấy đó làm thú vui..."
+    },
+    "34": {
+      "issue": "Dịch '禅堂内' (trong thiền đường/chính điện) thành '禅堂' là không chuẩn, và '安 ninh hòa hợp' chưa mượt bằng 'an ninh tịnh thổ' hoặc 'an nhiên'.",
+      "suggestion": "trong đại điện..."
+    },
+    "36": {
+      "issue": "Lỗi chính tả/gõ sai 'mê lệ hồn chi thuật'.",
+      "suggestion": "mê hồn chi thuật"
+    },
+    "37": {
+      "issue": "Dùng sai từ 'vũng nước vàng đỏ' cho '血黄水渍' (vũng nước huyết hoàng/vàng máu).",
+      "suggestion": "vũng nước huyết hoàng ấy..."
+    },
+    "46": {
+      "issue": "Dùng sai đại từ xưng hô 'Đại hạ' (từ Hán Việt dịch nhầm từ 阁下 Géxià).",
+      "suggestion": "Các hạ là ai?"
+    },
+    "48": {
+      "issue": "Lậm cấu trúc Hán 'bí mật hóa thân'.",
+      "suggestion": "Hay là hóa thân bí mật của ai đó?"
+    },
+    "54": {
+      "issue": "Lỗi gõ phím 'lão già áo áo kim'.",
+      "suggestion": "Lúc ấy, lão giả áo gấm búng một ngón tay,"
+    },
+    "55": {
+      "issue": "Từ 'siết chặt hai mắt' không tự nhiên bằng 'nhắm chặt đôi mắt'.",
+      "suggestion": "Tu Luân và Bôn Lan càng nhắm chặt đôi mắt, lùi liền mấy bước."
+    }
+  }
+}

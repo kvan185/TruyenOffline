@@ -1,0 +1,61 @@
+{
+  "id": 1239,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 60,
+  "auto_qc_count": 0,
+  "flagged_count": 13,
+  "flagged": {
+    "8": {
+      "issue": "Đại từ nhảy ngôi và dịch chưa thoát ý '著了道' (trúng bẫy/dính bẫy).",
+      "suggestion": "Còn bản thân hắn lúc trước bị Chân Võ chế ngự, trong vô tri vô giác đã dính bẫy, in dấu mối liên hệ vi diệu, thực ra là chuyện quá đỗi bình thường."
+    },
+    "9": {
+      "issue": "Dùng 'hắn' gây rối loạn chủ ngữ vì câu trước đang nói về Chân Võ, câu này thực ra chỉ Hoàng Tuyền chuyển thế.",
+      "suggestion": "Vì vậy, khi đó Hoàng Tuyền không dám tiến gần, sợ bị đạo đồng hóa, sau khi trải qua ngàn gian vạn khổ, luân hồi chuyển thế, chuẩn bị đầy đủ rồi trở về, lại vừa vặn trở thành mồi nhử đánh thức hắn!"
+    },
+    "22": {
+      "issue": "Lỗi dịch nghĩa '炎阳' (diêm dương/mặt trời gay gắt) thành 'hán dương'.",
+      "suggestion": "Mỗi khớp xương của bộ hài cốt đều có gai nhọn nhô ra, nhưng trong kiếm quang, chúng tựa như băng tuyết gặp mặt trời gay gắt, trong sát na bốc hơi."
+    },
+    "24": {
+      "issue": "Lỗi chính tả 'Hồn Tuyền Hài Cốt' (tên nhân vật là Hoàng Tuyền).",
+      "suggestion": "do đó, ý chí do hắn phân thần hóa niệm sinh ra cũng dường như bị vô hình hỏa thiêu đốt, bị vô số kiếm mang khuấy động, nếu không còn Hoàng Tuyền hài cốt chống đỡ bên ngoài, e rằng đã sớm tiêu vong."
+    },
+    "28": {
+      "issue": "Lỗi dịch '死亡杀剑' (tử vong sát kiếm / thanh kiếm sát phạt mang khí tức tử vong) thành 'tử sát kiếm'.",
+      "suggestion": "Còn Huyết Sát Đạo Nhân lại càng không chịu nổi, dường như bị đông cứng trong không thời gian. Thanh sát kiếm mang khí tức tử vong đã được luyện qua kia, đạo văn mơ hồ lộn xộn, vết nứt hiện ra trên lưỡi kiếm và cán kiếm, thân xác tà thần bắt đầu trong suốt, không ngừng nhỏ giọt huyết châu."
+    },
+    "29": {
+      "issue": "Lỗi chính tả 'Hồn Tuyền Chuyển Thế Thân' và cụm từ 'huyết nhục không còn tấc nào'.",
+      "suggestion": "Còn Hoàng Tuyền chuyển thế thân chịu thiệt hại nặng nề nhất, ngay cả kêu la cũng không kịp đã tan tành, không chỉ huyết nhục chẳng còn, mà đạo đức pháp lý tu luyện ra cũng hoàn toàn tiêu vong, không còn dấu vết."
+    },
+    "36": {
+      "issue": "Cụm từ 'một cây xúc xích nướng sau khi leo lên đỉnh núi' lạc điệu văn phong tiên hiệp cổ trang.",
+      "suggestion": "Điều này tựa như nắng ấm mùa đông, đống lửa giữa trời băng tuyết, bát canh nóng hổi sau khi leo núi, khiến dương khí sung túc, vạn tà bất xâm, khiến Mạnh Kỳ cũng tỉnh táo trong sát na."
+    },
+    "41": {
+      "issue": "Cụm từ 'cố chấp duy trì' dịch từ '强自支撑著' không tự nhiên trong ngữ cảnh cố gắng gượng chống đỡ để cảm thụ.",
+      "suggestion": "cố gắng gượng chống đỡ để cảm thụ kiếm pháp."
+    },
+    "46": {
+      "issue": "Dùng 'thế lực sinh sôi' cho '新生蓬勃之势' nghe không suôn sẻ bằng khí thế hoặc sinh cơ.",
+      "suggestion": "dựa vào sinh cơ bừng bừng của sự tái sinh"
+    },
+    "50": {
+      "issue": "Cụm 'ý thức mà Mạnh Kỳ tham gia' dịch chưa thoát nghĩa của '孟奇参与的意识' (ý thức do Mạnh Kỳ phân chia/nhúng vào).",
+      "suggestion": "hút lấy một phần ý thức của Mạnh Kỳ."
+    },
+    "51": {
+      "issue": "Lỗi gõ chữ 'ngưỡng âm dương' (ảnh hưởng từ tiếng Trung hoặc gõ nhầm).",
+      "suggestion": "hình lưỡng nghi âm dương đan xen"
+    },
+    "54": {
+      "issue": "Lỗi chính tả từ 'Chiếp trượng'.",
+      "suggestion": "Chưởng trượng chư thiên sinh tử chi luân!"
+    },
+    "58": {
+      "issue": "Dùng từ 'thương tổn chí trọng' mang âm hưởng Hán Việt nặng nề, có thể thuần việt hơn.",
+      "suggestion": "nhưng bị thương cực nặng"
+    }
+  }
+}

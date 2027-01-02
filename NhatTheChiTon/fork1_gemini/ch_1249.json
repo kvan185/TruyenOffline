@@ -1,0 +1,29 @@
+{
+  "id": 1249,
+  "model_fork1": "gemini-3.5-flash-lite",
+  "lines": 51,
+  "auto_qc_count": 0,
+  "flagged_count": 5,
+  "flagged": {
+    "41": {
+      "issue": "Câu \"Nền móng của đa nguyên vũ trụ càng thêm hoàn thiện!\" không tự nhiên, cấu trúc \"càng thêm\" không phù hợp.",
+      "suggestion": "Nên viết: \"Nền móng của đa nguyên vũ trụ được hoàn thiện hơn nữa!\""
+    },
+    "44": {
+      "issue": "Cụm từ \"trăm suy nghìn nghĩ\" không chuẩn, gây lặp từ và không đúng nghĩa.",
+      "suggestion": "Thay bằng \"trăm suy nghìn ngẫm\" hoặc \"trăm suy nghìn suy nghĩ\"."
+    },
+    "46": {
+      "issue": "Từ \"nghi hoặc\" sai chính tả, phải là \"nghi ngờ\".",
+      "suggestion": "Sửa thành \"Tạm gác lại nỗi nghi ngờ này...\""
+    },
+    "48": {
+      "issue": "Câu \"Mạnh Kỳ một bước bước ra\" lặp từ \"bước\" không cần thiết.",
+      "suggestion": "Sửa thành \"Mạnh Kỳ một bước ra\"."
+    },
+    "50": {
+      "issue": "Nội dung \"Cảm nghĩ tác giả: Ái Tiềm Thủy Đích Ô Tặc: Chương tối nay sẽ ra vào lúc rạng sáng.\" không liên quan, có lỗi dịch và ngữ nghĩa.",
+      "suggestion": "Xóa hoặc thay bằng lời cảm nghĩ hợp lý, ví dụ: \"Cảm nghĩ tác giả: Cảm ơn độc giả đã đồng hành, chương tiếp theo sẽ ra mắt vào sáng sớm.\""
+    }
+  }
+}
